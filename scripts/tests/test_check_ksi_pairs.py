@@ -45,6 +45,12 @@ class TableTest(unittest.TestCase):
         self.assertEqual(t.complete["CA-7"], {"KSI-MLA-EVC"})
         self.assertIn("KSI-CMT-LMC", t.complete["CA-7(4)"])
         self.assertIn("KSI-IAM-AAM", t.allowed("AC-2(2)"))
+        # The rows for the controls the guides and kits cite (FedRAMP's list, read Nov 28, 2026).
+        self.assertIn("KSI-MLA-LET", t.complete["AU-2"])
+        self.assertIn("KSI-MLA-LET", t.complete["SI-4(4)"])
+        self.assertNotIn("KSI-MLA-LET", t.complete["SI-4"])
+        self.assertEqual(t.complete["SA-11"], {"KSI-SCR-MIT"})
+        self.assertEqual(t.complete["AC-16"], set())
 
 
 class ScanTest(unittest.TestCase):
