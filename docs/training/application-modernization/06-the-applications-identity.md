@@ -363,7 +363,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/app-modernization`, then t
 
     Record              Step Files KSIs
     ------              ---- ----- ----
-    record-002-WP4.json WP4      3 KSI-CNA-MAT KSI-CMT-VTD
+    record-002-WP4.json WP4      3 KSI-CMT-VTD
 
 
     Record              Step Files KSIs

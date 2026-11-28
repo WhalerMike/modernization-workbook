@@ -179,7 +179,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/sql-server-identity-code/s
    SQLPRD06 info     Arc-eligibility  Category 1 or 2 (run the Arc check)
 
    Wrote 4 files and manifest.json to C:/FMWLabs/results/data-platform-02-the-authentication-audit/lab1/<run>/audit
-   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-PIY-GIV, KSI-IAM-SNU, KSI-SVC-ACM
+   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-IAM-SNU, KSI-SVC-ACM
    ```
 
    SQLPRD06 already has Entra logins (`E` and `X`), runs as a gMSA and has no finding but its category. `vendorhr_app` on SQLFCI04 has a dated exception in `tests/fixtures/audit-day1/exceptions.json`; the audit reports it anyway, and Chapter 09's closure record applies the exception.
@@ -202,7 +202,6 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/sql-server-identity-code/s
        "CM-6"
      ],
      "ksis": [
-       "KSI-PIY-GIV",
        "KSI-IAM-SNU",
        "KSI-SVC-ACM"
      ],
@@ -272,7 +271,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/sql-server-identity-code/s
    SQLPRD06 info     Arc-eligibility  Category 1 or 2 (run the Arc check)
 
    Wrote 4 files and manifest.json to C:/FMWLabs/results/data-platform-02-the-authentication-audit/lab1/<run>/audit-day30
-   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-PIY-GIV, KSI-IAM-SNU, KSI-SVC-ACM
+   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-IAM-SNU, KSI-SVC-ACM
    ```
 
    On SQLPRD01, `sa` (renamed `sqladmin_disabled`), `CONTOSO\svc-payroll` and `payroll_report` are disabled, so `Disabled` is 3; the two superseded Windows groups were denied `CONNECT SQL` instead (Chapter 04 says why), so they leave the usable count without being counted as disabled. Nothing was dropped. SQLPRD06's `U` count went from 0 to 1, and no finding says so: a single audit doesn't compare runs. Chapter 09's drift check does.

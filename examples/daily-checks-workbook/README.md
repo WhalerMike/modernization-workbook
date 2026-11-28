@@ -85,8 +85,8 @@ deploy/main.json, main.bicep        the Microsoft.Insights/workbooks resource (2
 | Preflight | AC-6, CM-6 | KSI-IAM-ELP, KSI-SVC-ACM | `results.json` |
 | Plan and what-if | CM-3, CM-4 | KSI-CMT-LMC, KSI-CMT-RVP | `plan.json`, `parameters.json`, `whatif.json` |
 | Deploy | CM-3, CM-2 | KSI-CMT-LMC, KSI-SVC-ACM | `result.json`, the approved plan |
-| Reachability | CA-7, SI-4 | KSI-MLA-EVC, KSI-MLA-LET | `reach.json` |
-| Replication probe | CA-7, SI-4 | KSI-MLA-EVC, KSI-MLA-LET | `probe.json` |
+| Reachability | CA-7, SI-4 | KSI-MLA-EVC | `reach.json` |
+| Replication probe | CA-7, SI-4 | KSI-MLA-EVC | `probe.json` |
 | Rollback plan | CM-3, CP-2 | KSI-CMT-LMC, KSI-RPL-ARP | `rollback.json` |
 | Evidence | CA-7, AU-9 | KSI-MLA-EVC, KSI-MLA-OSM | `records/`, `records.csv`, `SHA256SUMS` |
 

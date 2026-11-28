@@ -7,7 +7,7 @@
 | Introduction | Title; why every later step depends on the audit; learning objectives and prerequisites |
 | Concepts | What the audit reads on each instance (scope, mode, logins by type, `sa`, the engine's account; a short list means a missing permission); the findings ranked by severity; the Arc-eligibility categories, the two layers and where the service account goes; what each category asks of you, and the program's NTLM backstop; how Runbook R03's script degrades instead of failing |
 | Lab | Try it: Lab 1 steps 1 to 7, the kit's audit on four fictional instances: the instances, the census and findings, the manifest and the count by severity, the day-30 rerun that shows no drift, the tests and the run list; Lab 2, a SELECT-only snapshot of a test instance, audited (not run by the authors) |
-| Check and summary | The federal requirement (AC-2, IA-5, CM-6; KSI-PIY-GIV, KSI-IAM-SNU, KSI-SVC-ACM) and evidence; two knowledge-check questions with answers; the summary and the next step |
+| Check and summary | The federal requirement (AC-2, IA-5, CM-6; KSI-IAM-SNU, KSI-SVC-ACM) and evidence; two knowledge-check questions with answers; the summary and the next step |
 
 | File | Use |
 |---|---|

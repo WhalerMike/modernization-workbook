@@ -84,8 +84,8 @@ The kit's outputs carry test IDs, titles and counts, but they still describe whe
 | Step | NIST SP 800-53 Rev. 5 | KSI | What the ISSO keeps |
 |---|---|---|---|
 | Normalize | CA-2, CA-7, CM-6 | KSI-PIY-RIS, KSI-MLA-EVC, KSI-SVC-ACM | `results.json`, `summary.json`, `dispositions.csv`, the source export's SHA-256 |
-| Register | CA-5, RA-7, CA-7 | KSI-MLA-EVC (none listed for CA-5 or RA-7) | `register.json`, `register.csv`, the exceptions file's SHA-256 |
+| Register | CA-5, RA-7, CA-7 | KSI-MLA-EVC; none for CA-5 or RA-7 | `register.json`, `register.csv`, the exceptions file's SHA-256 |
 | Compare | CA-7, CM-6 | KSI-MLA-EVC, KSI-SVC-ACM, KSI-CMT-RMV | `comparison.json`, `comparison.md` |
-| Evidence | AU-9, CA-7 | KSI-MLA-OSM, KSI-SVC-VRI, KSI-MLA-EVC | `records/`, `records.csv`, `SHA256SUMS` |
+| Evidence | AU-9, CA-7 | KSI-MLA-OSM, KSI-MLA-EVC | `records/`, `records.csv`, `SHA256SUMS` |
 
 The KSIs are those [Book 13, Appendix A](../../docs/books/b13-governance/appendix-a-requirements-mapping.md) lists for each control. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its own evidence up with them and doesn't report them. The records support these controls; the agency's assessor decides whether each is satisfied.

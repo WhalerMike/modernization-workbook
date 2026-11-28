@@ -255,7 +255,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/sql-server-identity-code/s
    SQLPRD06 info     Arc-eligibility  Category 1 or 2 (run the Arc check)
 
    Wrote 4 files and manifest.json to C:/FMWLabs/results/data-platform-10-deploying-to-test-and-production/lab1/<run>/test/audit
-   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-PIY-GIV, KSI-IAM-SNU, KSI-SVC-ACM
+   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-IAM-SNU, KSI-SVC-ACM
 
    Instance Version Agent                  Extension Entra           Category Next
    -------- ------- -----                  --------- -----           -------- ----

@@ -91,15 +91,15 @@ deploy/tests/                     Pester 5 and fixtures (fictional contoso.examp
 | Step | NIST SP 800-53 Rev 5 | KSIs | What the ISSO keeps |
 |---|---|---|---|
 | Baseline (Step 1) | CM-2, CM-6, CA-7 | KSI-SVC-ACM, KSI-MLA-EVC | `baseline/` run folder |
-| Exposure register (Step 2) | CM-8, SC-7 | KSI-CNA-MAT | `register.json`, `register.csv`, inside the boundary |
-| DDoS (Step 3) | SC-5, SI-4 | KSI-CNA-RVP, KSI-MLA-LET | `ddos/` run folder |
-| WAF (Step 4) | SC-7, SI-10 | KSI-CNA-MAT, KSI-CNA-RVP | `waf/` run folder, `plan-prevention.txt` |
+| Exposure register (Step 2) | CM-8, SC-7 | — | `register.json`, `register.csv`, inside the boundary |
+| DDoS (Step 3) | SC-5, SI-4, SI-4(4) | KSI-CNA-RVP, KSI-MLA-LET | `ddos/` run folder |
+| WAF (Step 4) | SC-7, SI-10 | KSI-CNA-MAT | `waf/` run folder, `plan-prevention.txt` |
 | Edge (Step 5) | SC-7, SC-8, CP-2 | KSI-CNA-MAT, KSI-SVC-SIN | `edge/` run folder |
 | Firewall (Step 6) | SC-7, SC-7(5), SI-4 | KSI-CNA-RNT, KSI-CNA-ULN | `firewall/` run folder, `plan-deny.txt` |
 | Private Link and DNS (Step 7) | SC-7, AC-4 | KSI-CNA-ULN | `private/` run folder |
 | Key Vault (Step 8) | SC-12, SC-28, IA-5 | KSI-SVC-ASM, KSI-IAM-SNU | `private/` run folder |
-| Policy (Step 9) | CM-2, CM-6, CA-7 | KSI-SVC-ACM, KSI-CNA-EIS, KSI-MLA-EVC | `policy/` run folder |
-| Drift and metrics (Steps 9, 10) | CM-6, CA-7, AU-6 | KSI-SVC-ACM, KSI-MLA-EVC, KSI-MLA-OSM | `drift/`, `metrics/` |
+| Policy (Step 9) | CM-2, CM-6, CA-7 | KSI-SVC-ACM, KSI-MLA-EVC | `policy/` run folder |
+| Drift and metrics (Steps 9, 10) | CM-6, CA-7, AU-6 | KSI-SVC-ACM, KSI-MLA-EVC | `drift/`, `metrics/` |
 | Evidence | CA-7, AU-9 | KSI-MLA-EVC, KSI-MLA-OSM | `records/`, `records.csv`, `SHA256SUMS` |
 | Preflight, plan, rollback | AC-6, CM-6; CM-3, CM-4; CM-3, CP-2 | KSI-IAM-ELP, KSI-SVC-ACM; KSI-CMT-LMC, KSI-CMT-RVP; KSI-CMT-LMC, KSI-RPL-ARP | `results.json`, `plan.json` |
 

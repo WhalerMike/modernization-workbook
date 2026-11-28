@@ -357,8 +357,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/azure-security-code/azure-
 
    ```text
    Record 1: Pass (BL, EXP, DDOS, WAF, EDGE, FW, PL, KV, POL, EVIDENCE)
-   Controls: AC-4, AU-9, CA-7, CM-2, CM-6, CM-8, CP-2, IA-5, SC-12, SC-28, SC-5, SC-7, SC-7(5), SC-8, SI-10, SI-4
-   KSIs:     KSI-CNA-EIS, KSI-CNA-MAT, KSI-CNA-RNT, KSI-CNA-RVP, KSI-CNA-ULN, KSI-IAM-SNU, KSI-MLA-EVC, KSI-MLA-LET, KSI-MLA-OSM, KSI-SVC-ACM, KSI-SVC-ASM, KSI-SVC-SIN
+   Controls: AC-4, AU-9, CA-7, CM-2, CM-6, CM-8, CP-2, IA-5, SC-12, SC-28, SC-5, SC-7, SC-7(5), SC-8, SI-10, SI-4, SI-4(4)
+   KSIs:     KSI-CNA-MAT, KSI-CNA-RNT, KSI-CNA-RVP, KSI-CNA-ULN, KSI-IAM-SNU, KSI-MLA-EVC, KSI-MLA-LET, KSI-MLA-OSM, KSI-SVC-ACM, KSI-SVC-ASM, KSI-SVC-SIN
    Written to C:\FMWLabs\results\azure-security-08\lab1\<run>/evidence: records/, runs/, records.csv, SHA256SUMS
    Record 2: Pass (DRIFT, EVIDENCE)
    Controls: AU-9, CA-7, CM-6

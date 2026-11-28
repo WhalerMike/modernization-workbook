@@ -252,7 +252,7 @@ $ Get-Content "$Run\audit\manifest.json"
   "mode": "read-only",
   "asOf": "2026-11-20",
   "controls": [ "AC-2", "IA-5", "CM-6" ],
-  "ksis": [ "KSI-PIY-GIV", "KSI-IAM-SNU", "KSI-SVC-ACM" ],
+  "ksis": [ "KSI-IAM-SNU", "KSI-SVC-ACM" ],
   "files": [ { "file": "findings.csv", "sha256": "da5b8ba35d5e2bbf58d70c67c0bd90b675b6b60f08f58ee2466e09394b383fa7" }, ...
 # Step 4: count the findings by severity
 $ Import-Csv "$Run\audit\findings.csv" | Group-Object Severity | Select-Object Name, Count
