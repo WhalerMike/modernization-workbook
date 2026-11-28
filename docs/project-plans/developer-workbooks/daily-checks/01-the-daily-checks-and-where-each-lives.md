@@ -467,7 +467,9 @@ az logout
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
 | Every daily check has a home: a table or a link-out (Lab 1, steps 1 to 3) | CA-7 (continuous monitoring: the monitoring each check does is visible) | KSI-MLA-EVC | Security operations; the manifest is in the repository |
-| The workspace has each table a tab reads (Lab 2, step 2) | CA-7, SI-4 (system monitoring) | KSI-MLA-EVC, KSI-MLA-LET | Security operations |
+| The workspace has each table a tab reads (Lab 2, step 2) | CA-7, SI-4 (system monitoring) | KSI-MLA-EVC | Security operations |
+
+KSI-MLA-LET appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AU-2, AU-12 and SI-4(4) among that indicator's related controls, not CA-7 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 The manifest itself is design, not evidence; the records the kit writes in later chapters are. The kit's records support these controls; the agency's assessor decides them. KSIs are FedRAMP 20x indicators for cloud service providers: the agency lines its own evidence up with them and doesn't report KSIs itself.
 

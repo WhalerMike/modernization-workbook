@@ -394,9 +394,11 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
 | Each WAF policy's mode, body inspection, rule sets and rate limit: `waf.json`, Lab 1 step 2 | SI-10, information input validation; SC-7, boundary protection | KSI-CNA-MAT | Platform owner |
-| Every internet-facing endpoint behind a WAF in prevention, or named: AZS-WAF-06, coverage in `summary.json` | SC-7 | KSI-CNA-RVP | Platform owner, with the application owners |
-| The switch to Prevention reviewed before it is run: `plan-prevention.txt`, never run by the kit | SC-7; the change goes through the guide's change record | KSI-CNA-MAT | Application owner |
-| Logs from every endpoint to the platform workspace: AZS-WAF-07, or none | SC-7 (the WAF's record of what it blocked) | KSI-CNA-RVP | Security monitor |
+| Every internet-facing endpoint behind a WAF in prevention, or named: AZS-WAF-06, coverage in `summary.json` | SC-7 | — | Platform owner, with the application owners |
+| The switch to Prevention reviewed before it is run: `plan-prevention.txt`, never run by the kit | SC-7; the change goes through the guide's change record | — | Application owner |
+| Logs from every endpoint to the platform workspace: AZS-WAF-07, or none | SC-7 (the WAF's record of what it blocked) | — | Security monitor |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-CNA-MAT lists SC-7(3), SC-7(4) and SC-7(5), not SC-7; KSI-CNA-RVP lists IR-4(2), SC-5 and SC-7(18), not SC-7. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 The controls are the guide's Step 4 row (SC-7, SI-10) and its KSIs; the guide notes KSI-CNA-MAT cites SI-10.[^azs04-guide]
 

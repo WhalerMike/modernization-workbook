@@ -34,9 +34,9 @@ The order puts what can block a sign-in last: inventory and owners, the app mana
 | Requirement | KSI | Evidence |
 |---|---|---|
 | CM-3 Configuration Change Control; CM-5; AC-5 | KSI-CMT-LMC (CM-3); KSI-IAM-JIT (CM-5, AC-5) | `S0-change-record-approvals-and-settings-file.json`: the change record and the settings file's SHA-256 |
-| IA-5, IA-5(2), IA-9; AC-6, AC-6(5) | KSI-IAM-SNU; KSI-IAM-ELP (none cites IA-9) | `PRE-preflight.json`, PF-02 and PF-05: the deployment identity with no secret, the reader app with reads only |
+| IA-5, IA-5(2), IA-9; AC-6, AC-6(5) | KSI-IAM-SNU; KSI-IAM-ELP; none cites IA-9 | `PRE-preflight.json`, PF-02 and PF-05: the deployment identity with no secret, the reader app with reads only |
 | CA-7, CM-2; CM-3(2), CM-4(2) | KSI-MLA-EVC; KSI-CMT-VTD | `PRE-preflight.json`, PF-09 and PF-08: the VK-NPI baseline before the change, workload policies not enforced |
-| AC-2, CM-8, IA-4; IA-5, IA-9; AC-3, AC-6; AU-2, AU-12 | KSI-PIY-GIV, KSI-IAM-SNU, KSI-IAM-ELP, KSI-MLA-LET, KSI-MLA-EVC (none cites IA-9) | `SMOKE-smoke-test.json`: ST-01 to ST-07 on the synthetic objects |
+| AC-2, CM-8, IA-4; IA-5, IA-9; AC-3, AC-6; AU-2, AU-12, CA-7 | KSI-PIY-GIV, KSI-IAM-SNU, KSI-IAM-ELP, KSI-MLA-LET, KSI-MLA-EVC; none cites IA-9 | `SMOKE-smoke-test.json`: ST-01 to ST-07 on the synthetic objects |
 | AU-9 Protection of Audit Information | KSI-MLA-OSM | `SHA256SUMS`, checked by `Test-NpiDeployEvidence.ps1` |
 | CM-3; CP-10 System Recovery and Reconstitution | KSI-CMT-RMV, KSI-RPL-ABO | `ROLLBACK-rollback.json`, written by an applied rollback; a dry run records `DryRun`, which the go/no-go doesn't accept |
 

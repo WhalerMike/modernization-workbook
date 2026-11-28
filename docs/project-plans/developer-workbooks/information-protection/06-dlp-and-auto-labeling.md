@@ -301,7 +301,9 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 | Requirement it supports | KSI | What the ISSO keeps |
 |---|---|---|
-| AC-4, MP-7, SI-4, IR-4 (DLP); AC-16, CM-12 (auto-labeling) | KSI-SVC-SIN, KSI-SVC-RUD, KSI-MLA-RVL; KSI-SVC-ACM | `results.csv`, `exceptions.csv`, the exception register |
+| AC-4, MP-7, SI-4, IR-4 (DLP); AC-16, CM-12 (auto-labeling) | KSI-MLA-RVL | `results.csv`, `exceptions.csv`, the exception register |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-SVC-ACM lists AC-2(4), AC-6(8) and CM-2, not AC-4, AC-16, CM-12 or IR-4; KSI-SVC-RUD lists IR-9, SI-8 and SI-8(2), not AC-4, AC-16, CM-12 or IR-4; KSI-SVC-SIN lists AC-11, AC-11(1) and AC-17(2), not AC-4, AC-16, CM-12 or IR-4. A row whose evidence supports none of an indicator's controls doesn't name it.
 
 The checks support these controls; the agency's assessor decides whether a control is satisfied.
 

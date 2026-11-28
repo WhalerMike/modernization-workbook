@@ -34,9 +34,11 @@ The OU tree scoped Group Policy, and Group Policy inheritance retires with it. G
 | CM-3; CM-6: one owner and one decision record per setting | KSI-CMT-VTD | The library in Git, and the decision records |
 | CM-3; AC-6: the sync shows what it would create, then writes only that, with read-only scope for the dry run | KSI-CMT-LMC; KSI-CMT-RMV; KSI-IAM-ELP | `out/sync-record.json` |
 | CM-3; CA-7: a library that differs from the tenant stops the release | KSI-MLA-EVC; KSI-CMT-VTD | The run log and the pull request |
-| SA-11; SR-3: Microsoft's sample is pinned and its behaviour tested | KSI-SCR-MIT; KSI-CMT-VTD | `snapshot.json` and `MicrosoftSamples.Tests.ps1` |
+| SA-11; SR-3: Microsoft's sample is pinned and its behaviour tested | KSI-SCR-MIT | `snapshot.json` and `MicrosoftSamples.Tests.ps1` |
 
 : Chapter 06's requirements, KSIs and evidence for this module {.striped .hover}
+
+KSI-CMT-VTD appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-3, CM-3(2) and CM-4(2) among that indicator's related controls, not SA-11 or SR-3, so a row whose evidence supports those controls doesn't name it.
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system and lines this evidence up with what its providers report against them; it doesn't report KSIs itself ([Book 00, Appendix B](../../books/b00-orientation/appendix-b-engagement-archetype.md)). Which output supports which control is the program's reading *(design guidance)*.
 

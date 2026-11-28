@@ -235,11 +235,13 @@ Disconnect-MgGraph
 
 | What the stage's evidence proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Logs and the emergency exclusion were in place before any change (preflight) | CM-4; CP-2 | KSI-CMT-VTD | The ISSO |
+| Logs and the emergency exclusion were in place before any change (preflight) | CM-4; CP-2 | — | The ISSO |
 | Each change was planned, approved by its hash and applied in order (plan) | CM-3, CM-4 | KSI-CMT-LMC, KSI-CMT-VTD | The change record |
 | The ring exited on measured criteria (smoke test) | CM-3, CM-4 | KSI-CMT-LMC, KSI-CMT-VTD | The technical program manager; the service owner approves |
 | The rollback was planned and rehearsed in the guide's order (rollback) | CP-2, CM-3 | KSI-CMT-LMC | The change record |
 | Every run is hashed and chained (evidence) | AU-9, AU-6 | KSI-MLA-OSM, KSI-MLA-RVL | The ISSO |
+
+KSI-CMT-VTD appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-3, CM-3(2) and CM-4(2) among that indicator's related controls, not CM-4 or CP-2, so a row whose evidence supports those controls doesn't name it and shows no KSI (—).
 
 The kit's records support these controls; the agency's assessor decides them. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report KSIs itself.
 

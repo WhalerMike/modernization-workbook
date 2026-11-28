@@ -324,9 +324,11 @@ Read for the guide on November 11, 2026; this chapter adds no new fact. Attack d
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
 | Identity and cloud-app alerts correlate with the endpoint's, by user (`priority.csv`) | SI-4, AU-6 (3) (correlate repositories) | KSI-MLA-OSM, KSI-MLA-RVL | The SOC lead, weekly |
-| Emergency access accounts flagged for a person (`priority.csv`, `EmergencyAccess`) | AC-2 (12) (account monitoring) | KSI-MLA-OSM | The IR lead |
+| Emergency access accounts flagged for a person (`priority.csv`, `EmergencyAccess`) | AC-2 (12) (account monitoring) | — | The IR lead |
 | Each device group's automation level matches the ladder (`groups.csv`) | IR-4 (1) (automated incident handling), SI-4 (7) (automated response) | KSI-INR-RIR | The SOC lead with the platform owner |
 | Exclusions approved and reviewed; emergency accounts excluded (`exclusions.csv`) | IR-4 (1) | KSI-INR-RIR | The authorizing official's register, quarterly |
+
+KSI-MLA-OSM appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-17(1), AC-20(1) and AU-2 among that indicator's related controls, not AC-2(12), so a row whose evidence supports that control doesn't name it and shows no KSI (—).
 
 The pairs are the guide's G8 and G9 rows. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. The kit's records support these controls; the assessor decides them *(design guidance)*.
 

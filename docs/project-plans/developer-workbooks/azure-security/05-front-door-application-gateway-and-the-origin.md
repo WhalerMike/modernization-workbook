@@ -393,10 +393,12 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Each origin's lock-down by configuration: `edge.json` origin rows, Lab 1 step 2, with the request test of Lab 2 step 5 | SC-7, boundary protection | KSI-CNA-MAT | Application owner |
+| Each origin's lock-down by configuration: `edge.json` origin rows, Lab 1 step 2, with the request test of Lab 2 step 5 | SC-7, boundary protection | — | Application owner |
 | TLS 1.2 minimum on every custom domain and gateway: AZS-EDGE-06 and AZS-EDGE-07, or none | SC-8, transmission confidentiality and integrity | KSI-SVC-SIN | Application owner, platform owner |
-| A second origin in every group: AZS-EDGE-08, or none, with the guide's failover test | CP-2, contingency plan | KSI-CNA-MAT | Application owner |
-| Classic profiles named before their retirement: AZS-EDGE-01 | SC-7 | KSI-CNA-MAT | Platform owner |
+| A second origin in every group: AZS-EDGE-08, or none, with the guide's failover test | CP-2, contingency plan | — | Application owner |
+| Classic profiles named before their retirement: AZS-EDGE-01 | SC-7 | — | Platform owner |
+
+KSI-CNA-MAT appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists SC-7(3), SC-7(4) and SC-7(5) among that indicator's related controls, not CP-2 or SC-7, so a row whose evidence supports those controls doesn't name it and shows no KSI (—).
 
 The controls are the guide's Step 5 row (SC-7, SC-8, CP-2) and its KSIs; the guide notes KSI-CNA-MAT and KSI-SVC-SIN cite SC-8.[^azs05-guide]
 

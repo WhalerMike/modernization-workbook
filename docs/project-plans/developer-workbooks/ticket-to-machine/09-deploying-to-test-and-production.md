@@ -752,8 +752,10 @@ Expect `Result: 27 of 27 present and passing: evidence complete`; production has
 | CM-3 Configuration Change Control; CM-3(4) Security and Privacy Representatives | An approved normal change, with the ISSO's acceptance of Stage 1's evidence, before anything is installed | KSI-CMT-RVP, KSI-CMT-LMC | The change record; `out/evidence/test/go-no-go-evidence.txt` |
 | SA-9 External System Services; FedRAMP use of authorized cloud services | Pre-flight fails in production without SailPoint's written feature confirmation and a Marketplace read within 30 days | KSI-SCR-MIT | `fedramp-products.json`; the `marketplace` and `features` rows of production's `preflight-*.json` |
 | AC-6; AC-2 and IA-5 for non-user accounts | Production's seven identities checked as in the test stage | KSI-IAM-ELP, KSI-IAM-JIT, KSI-IAM-SNU | The `roles` and `auth` rows of production's `preflight-*.json` |
-| CM-3(2); SA-10 | Installs the version Stage 1 tested, not a rebuild | KSI-CMT-VTD, KSI-CMT-RMV, KSI-SCR-MIT | The version on the production instance equals `deploy.app.version` and the source-control tag; `preflight-2-installed.json` |
+| CM-3(2); SA-10 | Installs the version Stage 1 tested, not a rebuild | KSI-CMT-VTD, KSI-SCR-MIT | The version on the production instance equals `deploy.app.version` and the source-control tag; `preflight-2-installed.json` |
 | OMB M-22-09, section III.A[^ttm09-m2209] | Console changes by people with phishing-resistant MFA (*design guidance*) | KSI-IAM-APM | The agency's sign-in records; not produced by the kit |
+
+KSI-CMT-RMV appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-2, CM-3 and CM-5 among that indicator's related controls, not CM-3(2) or SA-10, so a row whose evidence supports those controls doesn't name it.
 
 **Items 4 to 6: detection, workflows, smoke test, evidence.**
 

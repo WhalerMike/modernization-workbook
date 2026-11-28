@@ -731,11 +731,13 @@ Learn's operations guidance for Microsoft Entra Private Access and Internet Acce
 
 | Requirement | KSI | What the ISSO keeps |
 |---|---|---|
-| CA-7: assessment at a defined frequency, with changes between runs analyzed | KSI-MLA-EVC, KSI-SVC-ACM | The calendar; each `comparison.json` |
-| AU-9 and AU-11 (audit record retention): the evidence protected and kept | KSI-MLA-OSM, KSI-SVC-VRI | `records/`, `records.csv`, `SHA256SUMS`, the exports |
+| CA-7: assessment at a defined frequency, with changes between runs analyzed | KSI-MLA-EVC | The calendar; each `comparison.json` |
+| AU-9 and AU-11 (audit record retention): the evidence protected and kept | KSI-MLA-OSM | `records/`, `records.csv`, `SHA256SUMS`, the exports |
 | CA-5: the POA&M regenerated from each run | None listed | The register and the POA&M items |
 
 : Step 10 requirements and evidence {.striped .hover}
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md): KSI-SVC-ACM lists AC-2(4), AC-6(8) and CM-2, not CA-7; KSI-SVC-VRI lists AC-17(4), AC-18 and AU-9(3), not AU-9 or AU-11. A row whose evidence supports none of an indicator's controls doesn't name it.
 
 **Government-cloud availability.** The kit runs anywhere. Learn's playbook relies on Azure Automation, Logic Apps and Blob Storage in the agency's commercial Azure subscriptions.
 
@@ -895,11 +897,13 @@ The steps support these controls; they don't by themselves decide them. KSIs are
 | 5 Run | CA-2, CA-7, AU-9 | KSI-PIY-RIS, KSI-MLA-EVC, KSI-MLA-OSM | Export hashes |
 | 6 Read | CA-2 | KSI-PIY-RIS | Reading notes |
 | 7 Normalize | CA-2, CA-7, CM-6 | KSI-PIY-RIS, KSI-MLA-EVC, KSI-SVC-ACM | Results, summary, dispositions |
-| 8 Register | CA-5, RA-7, CA-7 | KSI-MLA-EVC (none listed for CA-5, RA-7) | Register; exceptions |
+| 8 Register | CA-5, RA-7, CA-7 | KSI-MLA-EVC; none for CA-5 or RA-7 | Register; exceptions |
 | 9 Reconcile | CA-7, CM-6 | KSI-MLA-EVC, KSI-SVC-ACM | Reconciliation table |
-| 10 Re-run | CA-7, AU-9, AU-11, CA-5 | KSI-MLA-EVC, KSI-MLA-OSM, KSI-SVC-VRI | Comparison; evidence records |
+| 10 Re-run | CA-7, AU-9, AU-11, CA-5 | KSI-MLA-EVC, KSI-MLA-OSM | Comparison; evidence records |
 
 : Requirements and KSIs by step {.striped .hover}
+
+KSI-SVC-VRI appears only beside a control it cites: [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) lists AC-17(4), AC-18 and AU-9(3) among that indicator's related controls, not AU-9, AU-11, CA-5 or CA-7, so a row whose evidence supports those controls doesn't name it.
 
 The Zero Trust Assessment is not a BOD 25-01 tool, and nothing in this guide reports to CISA; ScubaGear's reporting stays as [Book 11, Chapter 04](../b11-zero-trust/04-scuba-and-bod-25-01.md) describes. OMB M-22-09 asks agencies to move toward Zero Trust across the pillars; the assessment's evidence supports measuring that move, and the agency's own maturity targets are its design choices ([Book 11, Chapter 03](../b11-zero-trust/03-what-the-mandates-require.md)).
 

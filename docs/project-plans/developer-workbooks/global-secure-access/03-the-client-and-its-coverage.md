@@ -464,10 +464,12 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Client coverage against Intune's in-scope count (Lab 1, steps 2 and 4; Lab 2, step 4) | SI-4 (system monitoring); CM-8 | KSI-MLA-EVC, KSI-CNA-RNT | The endpoint engineer; the ISSO keeps the run |
+| Client coverage against Intune's in-scope count (Lab 1, steps 2 and 4; Lab 2, step 4) | SI-4 (system monitoring); CM-8 | — | The endpoint engineer; the ISSO keeps the run |
 | Each device's version, IPv4 preference, DNS-over-HTTPS policy and health (Lab 1, steps 3 and 4; Lab 2, steps 1 to 3) | CM-6 (configuration settings) | KSI-MLA-EVC | The endpoint engineer |
-| Users can't silently turn the client off, from ring 2 (Lab 1, step 5) | CM-7 (least functionality) | KSI-CNA-RNT | The endpoint engineer |
+| Users can't silently turn the client off, from ring 2 (Lab 1, step 5) | CM-7 (least functionality) | — | The endpoint engineer |
 | Client exclusions are owned and expire (Lab 1, step 4: GSA-CLI-07) | CM-6; CM-7 | KSI-MLA-EVC | The policy owner |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-CNA-RNT lists CM-7(1), SI-4(4) and SI-4(11), not CM-7, CM-8 or SI-4; KSI-MLA-EVC lists CM-2, CM-6 and CM-6(1), not CM-8 or SI-4. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 The kit's records support these controls; the agency's assessor decides them. The guide's requirements table also names the device inventory expectations of OMB M-22-09, which Book 05 carries.
 

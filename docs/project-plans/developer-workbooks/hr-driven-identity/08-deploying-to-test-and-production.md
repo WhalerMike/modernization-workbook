@@ -602,7 +602,7 @@ The check reads one user per worker by `employeeId` (a filterable property),[^hw
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| AC-2, AC-2(1) and IA-4(4) (G2, G3) | The joiner's account exists disabled before day one and is enabled on day one, with the worker type from the record | KSI-IAM-AAM (AC-2); KSI-IAM-JIT (AC-2(1)) | `smoke-joiner-*.json`; `smoke-mover-*.json` (the joiner's day one) |
+| AC-2, AC-2(1) and IA-4(4) (G2, G3) | The joiner's account exists disabled before day one and is enabled on day one, with the worker type from the record | KSI-IAM-AAM (IA-4(4)); KSI-IAM-JIT (AC-2(1)) | `smoke-joiner-*.json`; `smoke-mover-*.json` (the joiner's day one) |
 | IA-5, authenticator management (G3: the Temporary Access Pass bridge) | The pre-hire workflow issues the pass to the manager | KSI-IAM-APM | `smoke-joiner-*.json`; the pre-hire run in `exports/results/pre-hire.json` |
 | OMB M-22-09: enterprise identity drawn from HR | The account is made and changed only by the HR record through the middleware | KSI-IAM-AAM | The middleware's provenance and apply results; `smoke-joiner-*.json` |
 | PS-5 and AC-6 (G4) | The mover's organization code changes and the mover workflow completes | KSI-IAM-ELP | `smoke-mover-*.json` |

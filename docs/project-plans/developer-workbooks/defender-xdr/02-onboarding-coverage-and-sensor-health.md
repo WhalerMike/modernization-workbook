@@ -407,8 +407,10 @@ Rows 1 to 5 were read for the guide on November 11, 2026; row 6 on November 17, 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
 | Every in-scope device in the inventory is onboarded with an active sensor, excepted, or a ticket (Lab 1, steps 1 and 2: `coverage.csv`, `tickets.csv`) | CM-8 (system component inventory) | KSI-PIY-GIV | The operator weekly; the ISSO keeps 12 months |
-| The sensor is reporting, ring by ring (`by-ring.csv`, `summary.json`) | SI-4 (system monitoring) | KSI-MLA-OSM | The platform owner |
+| The sensor is reporting, ring by ring (`by-ring.csv`, `summary.json`) | SI-4 (system monitoring) | — | The platform owner |
 | A device Defender sees that the inventory doesn't list (`NotInInventory`) | CM-8 | KSI-PIY-GIV | The ISSO, as a finding |
+
+KSI-MLA-OSM appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists SI-4(2), SI-4(4) and SI-4(16) among that indicator's related controls, not SI-4, so a row whose evidence supports that control doesn't name it and shows no KSI (—).
 
 The pairs are the guide's G2 row. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. The kit's records support these controls; the assessor decides them *(design guidance)*.
 

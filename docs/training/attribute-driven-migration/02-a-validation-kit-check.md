@@ -32,11 +32,13 @@ Every gate in the guide ends with a **Validate** step, and most of them name a v
 | CM-6; CA-7; AC-2: an AD object can't take over a cloud account unnoticed | KSI-MLA-EVC | The run's `Results/ValidationResults.json` |
 | CM-6: a deviation is approved, documented and has an end | KSI-MLA-EVC | The window date in the run's options, and the change record |
 | AC-6: no standing Global Administrator identity for a scheduled check | KSI-IAM-ELP | The run's evidence block, which says the read came from an export; the kit's catalog |
-| SA-11; CM-7 Least Functionality: the kit can only read | KSI-CMT-VTD | The repository's test results, including `Safety.Tests.ps1` |
+| SA-11; CM-7 Least Functionality: the kit can only read | — | The repository's test results, including `Safety.Tests.ps1` |
 | SI-7 Software, Firmware, and Information Integrity; AU-3 (Lab 2) | KSI-SVC-VRI | `ValidationManifest.json`, with a SHA-256 for every file of the run |
 | CM-3; CM-5: the remediation is a write under change control, never the check | KSI-CMT-LMC | The change record the finding opens |
 
 : Chapter 03's requirements, KSIs and evidence for this module {.striped .hover}
+
+KSI-CMT-VTD appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-3, CM-3(2) and CM-4(2) among that indicator's related controls, not CM-7 or SA-11, so a row whose evidence supports those controls doesn't name it and shows no KSI (—).
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system and lines this evidence up with what its providers report against them; it doesn't report KSIs itself ([Book 00, Appendix B](../../books/b00-orientation/appendix-b-engagement-archetype.md)). Which output supports which control is the program's reading *(design guidance)*.
 

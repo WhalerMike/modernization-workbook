@@ -279,7 +279,7 @@ From Lab 1 of [Chapter 03 — What Each Tab Would Show](../../project-plans/deve
 
 From Lab 1 of [Chapter 03 — What Each Tab Would Show](../../project-plans/developer-workbooks/daily-checks/03-what-each-tab-would-show.md), run on the kit's fixtures ([the same output as text](https://github.com/WhalerMike/modernization-workbook/blob/main/data/kit-captures/dc/03-6.txt)); the lab's earlier steps come first. `$Run` is the lab's dated run folder under `C:\FMWLabs\results`, which its first steps set, so each run keeps its own results and the kit's folder stays as you unzipped it.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 CA-7, SI-4; FedRAMP 20x KSIs KSI-MLA-EVC, KSI-MLA-LET (step `PROBE` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/daily-checks-workbook/config/requirements.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 CA-7, SI-4; FedRAMP 20x KSIs KSI-MLA-EVC (step `PROBE` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/daily-checks-workbook/config/requirements.json)).
 
 :::
 
@@ -307,10 +307,12 @@ The workbook supports the monitoring the daily checks already do; it doesn't add
 | 4: Preflight | Settings, cloud, sign-in and scope were right | AC-6, CM-6 | KSI-IAM-ELP, KSI-SVC-ACM |
 | 3: Plan and what-if | The change was previewed and approved by hash | CM-3, CM-4 | KSI-CMT-LMC, KSI-CMT-RVP |
 | 4: Deploy | The approved plan, and only it, was deployed | CM-3, CM-2 | KSI-CMT-LMC, KSI-SVC-ACM |
-| 1, 4: Reachability | Each tab's tables answer, and how fresh they are | CA-7, SI-4 | KSI-MLA-EVC, KSI-MLA-LET |
+| 1, 4: Reachability | Each tab's tables answer, and how fresh they are | CA-7, SI-4 | KSI-MLA-EVC |
 | 4: Rollback plan | The way back was written before the change | CM-3, CP-2 | KSI-CMT-LMC, KSI-RPL-ARP |
-| 1: Replication probe | Every replication link's last result, sent to the workspace | CA-7, SI-4 | KSI-MLA-EVC, KSI-MLA-LET |
+| 1: Replication probe | Every replication link's last result, sent to the workspace | CA-7, SI-4 | KSI-MLA-EVC |
 | 6: Evidence | The records are hashed and chained | CA-7, AU-9 | KSI-MLA-EVC, KSI-MLA-OSM |
+
+KSI-MLA-LET appears only beside a control it cites: [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) lists AU-2, AU-12 and SI-4(4) among that indicator's related controls, not CA-7 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 Each control-to-KSI pair reuses one the [Azure Security Engineering guide](azure-security-implementation.md#requirements) verified on fedramp.gov's 2026 KSI pages. The records support these controls; the agency's assessor decides whether a control is satisfied. KSIs are FedRAMP 20x indicators for cloud service providers: the agency lines its own evidence up with what its providers report against them and doesn't report KSIs itself.
 

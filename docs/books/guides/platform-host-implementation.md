@@ -659,8 +659,8 @@ The steps build the controls Appendix B's [control crosswalk](../b10-cloud-bound
 
 | Step | What the evidence shows | NIST SP 800-53 Rev 5 | KSIs |
 |---|---|---|---|
-| M-001, PH-02 | Two published ports; every profile blocks inbound by default | SC-7, CM-7 | KSI-CNA-MAT, KSI-CNA-RNT |
-| M-002, PH-01 | Gitea only on loopback and 2222; nothing on 80 | CM-7, SC-7 | KSI-CNA-RNT, KSI-CNA-MAT |
+| M-001, PH-02 | Two published ports; every profile blocks inbound by default | SC-7, SC-7(5), CM-7 | KSI-CNA-MAT, KSI-CNA-RNT (SC-7(5)) |
+| M-002, PH-01 | Gitea only on loopback and 2222; nothing on 80 | CM-7, SC-7 | — |
 | M-001, M-002, PH-03 | Enterprise certificate, RSA 4096, in date; TLS 1.0 and 1.1 off | SC-8, SC-12 | KSI-SVC-SIN, KSI-SVC-ASM |
 | M-002, PH-04 | The reverse proxy as configured: one rule, no host rewrite, HSTS | CM-6, SC-8 | KSI-SVC-ACM, KSI-SVC-SIN |
 | M-002, PH-05 | The W3C log, hourly, with the fields the evidence needs | AU-2, AU-12 | KSI-MLA-LET |
@@ -668,10 +668,12 @@ The steps build the controls Appendix B's [control crosswalk](../b10-cloud-bound
 | M-001, M-002, PH-07 | The service runs as the gMSA, not a person | AC-6, IA-5 | KSI-IAM-ELP, KSI-IAM-SNU |
 | M-001, PH-08 | Only the gMSA and administrators can write the data | AC-3, AC-6 | KSI-IAM-ELP |
 | Release manifest, PH-09 | The running binary is the pinned one | CM-2, SI-7 | KSI-SVC-ACM, KSI-SVC-VRI |
-| M-005, M-006, PH-10 | Anonymous reads refused; webhooks to listed receivers; mirror fresh | AC-3, CA-7, SI-4 | KSI-IAM-ELP, KSI-MLA-EVC, KSI-MLA-LET |
+| M-005, M-006, PH-10 | Anonymous reads refused; webhooks to listed receivers; mirror fresh | AC-3, CA-7, SI-4 | KSI-IAM-ELP, KSI-MLA-EVC |
 | Backup, PH-11 | The newest dump is inside the recovery point | CP-9, CP-10 | KSI-RPL-ABO |
 | M-007, PH-12 | The host is in Arc's inventory and connected | CM-8, CA-7 | KSI-PIY-GIV, KSI-MLA-EVC |
 | Evidence | Records hashed and chained | AU-9 | KSI-MLA-OSM |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md): KSI-CNA-MAT lists SC-7(3), SC-7(4) and SC-7(5), not CM-7 or SC-7; KSI-CNA-RNT lists CM-7(1), SC-7(5) and SC-7(10), not CM-7 or SC-7; KSI-MLA-LET lists AU-2, AU-12 and SI-4(4), not AC-3, CA-7 or SI-4. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 The records support these controls; the agency's assessor decides whether a control is satisfied. KSIs are FedRAMP 20x indicators for cloud service providers: the agency lines its own evidence up with what its providers report against them and doesn't report KSIs itself.
 

@@ -959,18 +959,20 @@ The rows say which requirements each gate supports and with what. The gates supp
 
 | Gate | Requirement it supports | KSI | What the ISSO keeps |
 |---|---|---|---|
-| G1 | AC-2, AC-6 (least privilege for security tooling); AU-9 (4) access to audit tools | KSI-IAM-ELP, KSI-MLA-ALA | Role export, PIM report |
-| G2 | CM-8 (inventory), SI-4 (system monitoring); OMB M-22-09's device actions, including EDR deployed widely as M-22-01 describes ([Book 11, Chapter 03](../b11-zero-trust/03-what-the-mandates-require.md)) | KSI-PIY-GIV, KSI-MLA-OSM | Coverage file, exception register |
+| G1 | AC-2, AC-6 (least privilege for security tooling); AU-9 (4) access to audit tools | KSI-IAM-ELP | Role export, PIM report |
+| G2 | CM-8 (inventory), SI-4 (system monitoring); OMB M-22-09's device actions, including EDR deployed widely as M-22-01 describes ([Book 11, Chapter 03](../b11-zero-trust/03-what-the-mandates-require.md)) | KSI-PIY-GIV | Coverage file, exception register |
 | G3 | SI-3 (malicious code protection), SC-7 (boundary protection, host firewall), CM-6 (configuration settings), SI-7 (integrity, tamper protection) | KSI-SVC-ACM, KSI-CNA-EIS, KSI-MLA-EVC | Policy exports, device checks, audit results |
 | G4 | CM-7 (least functionality), CM-6, SI-3 | KSI-SVC-ACM, KSI-MLA-EVC | Rule-by-ring matrix, per-rule tests |
-| G5 | RA-5 (vulnerability monitoring), SI-2 (flaw remediation), CM-8 | KSI-MLA-EVC, KSI-PIY-GIV | Vulnerability query output; Book 12's queue |
+| G5 | RA-5 (vulnerability monitoring), SI-2 (flaw remediation), CM-8 | KSI-PIY-GIV | Vulnerability query output; Book 12's queue |
 | G6 | IR-4 (incident handling), IR-5 (monitoring), IR-6 (reporting), AU-6 | KSI-INR-RIR, KSI-INR-RPI, KSI-MLA-RVL | Incident exports with classification |
-| G7 | SI-4, AU-6 (1) and (3), CM-3 for rule changes | KSI-MLA-OSM, KSI-MLA-LET, KSI-CMT-LMC | Rule repository, test outputs, deployed-rules export |
+| G7 | SI-4, AU-6 (1) and (3), CM-3 for rule changes | KSI-MLA-OSM, KSI-CMT-LMC | Rule repository, test outputs, deployed-rules export |
 | G8 | SI-4, AU-6 (3) (correlate repositories), AC-2 (12) (account monitoring) | KSI-MLA-OSM, KSI-MLA-RVL | Correlation query output, sensor health |
 | G9 | IR-4 (1) (automated incident handling), SI-4 (7) (automated response) | KSI-INR-RIR | Device group levels, exclusions, Action center export |
 | G10 | CA-7 (continuous monitoring), AU-11, IR-3 (incident response testing) | KSI-MLA-EVC, KSI-INR-AAR | Monthly package, exercise record |
 
 : Requirements and KSIs by gate {.striped .hover}
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md): KSI-MLA-ALA lists AU-6(7), AU-12(3) and SI-11, not AC-2, AC-6 or AU-9(4); KSI-MLA-EVC lists CM-2, CM-6 and CM-6(1), not CM-8, RA-5 or SI-2; KSI-MLA-LET lists AU-2, AU-12 and SI-4(4), not AU-6(1), AU-6(3), CM-3 or SI-4; KSI-MLA-OSM lists SI-4(2), SI-4(4) and SI-4(16), not CM-8 or SI-4. A row whose evidence supports none of an indicator's controls doesn't name it.
 
 The closure map's two rows this guide addresses: **endpoint hardening** (prevention baselines and Attack Surface Reduction by staged rings, evidenced by policy and endpoint telemetry) is Gates 3 and 4, with Book 05 holding the baselines; **audit and visibility** (telemetry, retention, routing, detection and tests, evidenced by searchable synthetic events) is Gates 2, 7 and 10 and the [synthetic events](#synthetic-events), with Book 12 holding the workspace and retention.
 

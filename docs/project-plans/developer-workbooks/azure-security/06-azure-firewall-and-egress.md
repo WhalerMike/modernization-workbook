@@ -400,7 +400,7 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 |---|---|---|---|
 | Threat intelligence and IDPS in Deny on every policy: AZS-FW-01 and AZS-FW-02, or none | SC-7(5), deny by default, allow by exception; SI-4, system monitoring | KSI-CNA-RNT | Platform owner |
 | Every workload subnet's declared default route to the firewall, and the share that has one: `firewall.json` subnet rows, `egressPercent` in `summary.json` | SC-7, boundary protection | KSI-CNA-ULN | Platform owner |
-| Firewall logs to the platform workspace: AZS-FW-05, or none | SI-4 | KSI-CNA-RNT | Security monitor |
+| Firewall logs to the platform workspace: AZS-FW-05, or none | SI-4; SI-4(4), inbound and outbound traffic | KSI-CNA-RNT (SI-4(4)) | Security monitor |
 | The move to Deny reviewed before it is deployed: `plan-deny.txt`, never run by the kit | SC-7(5); the change goes through the guide's change record | KSI-CNA-RNT | Platform owner |
 
 The controls are the guide's Step 6 row (SC-7, SC-7(5), SI-4) and its KSIs; the guide notes KSI-CNA-RNT cites SC-7(5) and KSI-CNA-ULN cites SC-7.[^azs06-guide]

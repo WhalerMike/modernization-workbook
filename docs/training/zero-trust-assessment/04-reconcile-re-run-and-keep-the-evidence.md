@@ -24,9 +24,11 @@ A single run is a reading. A program needs the readings over time: which finding
 
 | Requirement | KSI | Evidence |
 |---|---|---|
-| CA-7: assessment at a defined frequency, changes between runs analyzed; correlation across tools | KSI-MLA-EVC, KSI-SVC-ACM | Each `comparison.json`; the reconciliation table |
-| AU-9 and AU-11: evidence protected and kept | KSI-MLA-OSM, KSI-SVC-VRI | `records/`, `records.csv`, `SHA256SUMS`, the exports |
+| CA-7: assessment at a defined frequency, changes between runs analyzed; correlation across tools | KSI-MLA-EVC | Each `comparison.json`; the reconciliation table |
+| AU-9 and AU-11: evidence protected and kept | KSI-MLA-OSM | `records/`, `records.csv`, `SHA256SUMS`, the exports |
 | CA-5: the POA&M regenerated from each run | None listed | The register and the POA&M items |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-SVC-ACM lists AC-2(4), AC-6(8) and CM-2, not CA-7; KSI-SVC-VRI lists AC-17(4), AC-18 and AU-9(3), not AU-9 or AU-11. A row whose evidence supports none of an indicator's controls doesn't name it.
 
 ## Learning objectives (1 minute)
 

@@ -33,11 +33,13 @@ Every later gate trusts the attributes HR sends. A bad HR record becomes bad acc
 | SI-10; IA-4 Identifier Management | — | `quarantine.json`, in the access-controlled audit store, because it holds personal data |
 | CM-3 Configuration Change Control; AU-3 Content of Audit Records | KSI-CMT-LMC | `provenance.json`: every batch tied by hash to its extract and mapping |
 | AC-2; CM-3, for a mass disable | — | The change record that carries the `--confirm-large-delta` confirmation |
-| SA-11 Developer Testing and Evaluation; SR-3 Supply Chain Controls and Processes | KSI-CMT-VTD; KSI-SCR-MIT | The test results, and the pinned sample's `snapshot.json` |
+| SA-11 Developer Testing and Evaluation; SR-3 Supply Chain Controls and Processes | KSI-SCR-MIT | The test results, and the pinned sample's `snapshot.json` |
 | AC-6 Least Privilege; IA-5 Authenticator Management (Lab 2) | KSI-IAM-ELP; KSI-IAM-SNU | The app registration and its consent record |
 | AU-6 Audit Record Review; AC-2 (Lab 2) | KSI-MLA-RVL | The findings queue, and the reconciliation report |
 
 : Chapter 01's requirements, KSIs and evidence for this module {.striped .hover}
+
+KSI-CMT-VTD appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-3, CM-3(2) and CM-4(2) among that indicator's related controls, not SA-11 or SR-3, so a row whose evidence supports those controls doesn't name it.
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system: it lines this evidence up with what its providers report against the indicators, and doesn't report KSIs itself ([Book 00, Appendix B](../../books/b00-orientation/appendix-b-engagement-archetype.md)). Which output supports which control is the program's reading *(design guidance)*.
 

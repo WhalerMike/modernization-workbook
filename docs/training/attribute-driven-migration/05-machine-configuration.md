@@ -31,13 +31,15 @@ Gate 5 sets the conventions the server track builds on: once connected, an Arc s
 |---|---|---|
 | SR-3; SA-10 Developer Configuration Management: the build uses pinned module versions | KSI-SCR-MIT | The repository: `RequiredModules.psd1` |
 | SA-11; CM-3(2): the package check refuses build-host data | KSI-CMT-VTD | The check output |
-| SA-10; SI-7; CM-2: the same commit gives the same cleaned MOF hash, and the hashes identify what shipped | KSI-SVC-VRI; KSI-CMT-LMC | `provenance.json`, in the evidence store |
+| SA-10; SI-7; CM-2: the same commit gives the same cleaned MOF hash, and the hashes identify what shipped | KSI-SVC-VRI | `provenance.json`, in the evidence store |
 | CM-6; SI-7: the definition carries the package's `contentHash`, and Arc servers are a stated choice | KSI-SVC-ACM; KSI-SVC-VRI | The published definition |
 | CM-3; CM-6: a version that didn't rise, a mode in the wrong case and an enforcing definition with no owner filter are refused | KSI-CMT-VTD | The pull request's check run |
 | SI-7: the published blob is the built package, byte for byte (Lab 2) | KSI-SVC-VRI | The change record |
 | AC-6; IA-5: machines read the package with their own identity, and no SAS goes in the definition (Lab 2) | KSI-IAM-ELP; KSI-IAM-SNU | The Azure role assignment record |
 
 : Chapter 07's requirements, KSIs and evidence for this module {.striped .hover}
+
+KSI-CMT-LMC appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-3, CM-3(1) and CM-3(2) among that indicator's related controls, not CM-2, SA-10 or SI-7, so a row whose evidence supports those controls doesn't name it.
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system and lines this evidence up with what its providers report against them; it doesn't report KSIs itself ([Book 00, Appendix B](../../books/b00-orientation/appendix-b-engagement-archetype.md)). Which output supports which control is the program's reading *(design guidance)*.
 

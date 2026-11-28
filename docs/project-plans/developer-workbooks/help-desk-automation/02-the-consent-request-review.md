@@ -328,7 +328,9 @@ The controls and KSIs are `config/requirements.json` for `consent-requests`.[^ht
 | The review reads with `ConsentRequest.Read.All` only and can't decide a request (Lab 1, step 1; Lab 2, step 1) | AC-6 | KSI-IAM-ELP | The identity governance approver; the ISSO keeps the app's permission list |
 | Every pending request, its permissions, requesters and age, on a schedule (Lab 1, steps 3, 4 and 8: `register.json`, `register.csv`, the dated run folder) | CA-7; AC-20; SA-9 | KSI-IAM-ELP | The ISSO, with the run folders |
 | Requests overdue or asking for broad permissions, sent to the approver (Lab 1, steps 5 and 7: `findings.json`) | AC-6; AC-20; SA-9 | KSI-IAM-ELP | The identity governance approver |
-| The run's files are the ones it wrote (Lab 1, step 6: `manifest.json`) | CA-7 | KSI-IAM-ELP | The ISSO |
+| The run's files are the ones it wrote (Lab 1, step 6: `manifest.json`) | CA-7 | — | The ISSO |
+
+KSI-IAM-ELP appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-2(5), AC-2(6) and AC-2(7) among that indicator's related controls, not CA-7, so a row whose evidence supports that control doesn't name it and shows no KSI (—).
 
 KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them ([Book 00, Appendix B](../../../books/b00-orientation/appendix-b-engagement-archetype.md)). The mapping is the program's *(design guidance)*. The review's records support these controls; the assessor decides them.
 

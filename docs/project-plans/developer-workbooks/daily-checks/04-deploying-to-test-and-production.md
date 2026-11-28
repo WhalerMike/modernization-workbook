@@ -186,10 +186,12 @@ The first command runs `repadmin /showrepl * /csv` and writes `probe.json` witho
 | 3: Validate | The template matches the manifest and carries no IDs | CM-2, CM-3 | KSI-SVC-ACM, KSI-CMT-LMC |
 | 4, 5: Plan and approval | The change was previewed and approved by hash | CM-3, CM-4 | KSI-CMT-LMC, KSI-CMT-RVP |
 | 6: Deploy | The approved plan, and only it, was deployed | CM-3, CM-2 | KSI-CMT-LMC, KSI-SVC-ACM |
-| 8: Reachability | Each tab's tables answer, with their age | CA-7, SI-4 | KSI-MLA-EVC, KSI-MLA-LET |
+| 8: Reachability | Each tab's tables answer, with their age | CA-7, SI-4 | KSI-MLA-EVC |
 | 9: Rollback plan | The way back was written before the change | CM-3, CP-2 | KSI-CMT-LMC, KSI-RPL-ARP |
-| The replication probe | Every replication link's last result, sent to the workspace | CA-7, SI-4 | KSI-MLA-EVC, KSI-MLA-LET |
+| The replication probe | Every replication link's last result, sent to the workspace | CA-7, SI-4 | KSI-MLA-EVC |
 | 10: Evidence | The records are hashed and chained | CA-7, AU-9 | KSI-MLA-EVC, KSI-MLA-OSM |
+
+KSI-MLA-LET appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AU-2, AU-12 and SI-4(4) among that indicator's related controls, not CA-7 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 The kit's records support these controls; the agency's assessor decides them. KSIs are FedRAMP 20x indicators for cloud service providers, framed as in Chapter 01. The workbook itself, and any screenshot of it, is never on this list.
 

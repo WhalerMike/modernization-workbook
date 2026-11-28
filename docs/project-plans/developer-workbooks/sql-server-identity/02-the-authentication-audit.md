@@ -463,9 +463,11 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 | What the step does | NIST SP 800-53 Rev 5 | FedRAMP 20x KSI | Evidence the ISSO keeps |
 |---|---|---|---|
-| Counts every usable login by type on every audited instance (Lab 1, step 2; Lab 2, step 4) | Supports AC-2 (Account Management) | KSI-PIY-GIV, KSI-IAM-SNU | `census.csv`, `census.json` and `manifest.json` |
+| Counts every usable login by type on every audited instance (Lab 1, step 2; Lab 2, step 4) | Supports AC-2 (Account Management) | KSI-IAM-SNU | `census.csv`, `census.json` and `manifest.json` |
 | Finds `sa` enabled, usable SQL logins and password-bearing service accounts (same steps) | Supports IA-5 (Authenticator Management) | KSI-IAM-SNU | `findings.csv`, `findings.json` and `manifest.json` |
 | Finds mixed mode and a mode changed without a restart (same steps) | Supports CM-6 (Configuration Settings) | KSI-SVC-ACM | `findings.csv` and `manifest.json` |
+
+KSI-PIY-GIV appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-2(2), CM-7(5) and CM-8 among that indicator's related controls, not AC-2, so a row whose evidence supports that control doesn't name it.
 
 The controls and KSIs are the `AUDIT` step's in `config/requirements.json`. The run's files provide evidence for these controls; the agency still sets their parameters, policy and procedures, and the assessor decides whether each is satisfied. KSIs are FedRAMP 20x indicators for cloud service providers, framed as in Chapter 01.
 

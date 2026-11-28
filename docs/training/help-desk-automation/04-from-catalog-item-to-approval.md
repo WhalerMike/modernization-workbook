@@ -24,7 +24,9 @@ In this module you read the kit's templates for both systems and the fixture que
 |---|---|---|
 | AC-2; AC-6; CM-3: a request carries only typed variables | KSI-CMT-LMC | The catalog item definitions |
 | AC-2; IA-5; IA-12: each task approved in SailPoint by its own scheme | KSI-IAM-JIT | The access profiles |
-| IA-5; IA-12: a reset waits for recorded verification | KSI-IAM-JIT; KSI-IAM-SUS | The verification fields and the hand-off |
+| IA-5; IA-12: a reset waits for recorded verification | — | The verification fields and the hand-off |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-IAM-JIT lists IA-4, IA-4(4) and IA-7, not IA-5 or IA-12; KSI-IAM-SUS lists AC-2, AC-2(1) and AC-2(3), not IA-5 or IA-12. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 The configuration supports these controls; the assessor decides them *(design guidance for the KSI mapping)*.
 

@@ -20,9 +20,11 @@ Three of the desk's standing chores answer questions a read-only job can answer 
 
 | Requirement | KSI | Evidence |
 |---|---|---|
-| CA-7; SI-4; AU-6; CP-9: synchronization and service health every morning | KSI-MLA-EVC; KSI-MLA-OSM | `status.json`, `report.md`, `findings.json` |
+| CA-7; SI-4; AU-6; CP-9: synchronization and service health every morning | KSI-MLA-EVC | `status.json`, `report.md`, `findings.json` |
 | AC-2; AC-6; AC-6(7): custom roles against the approved register | KSI-IAM-ELP; KSI-IAM-JIT | `roles.json`, `findings.json` |
 | AU-2; AU-6; AU-9; AU-11: event logs forwarded, not written to a share | KSI-MLA-OSM; KSI-MLA-LET; KSI-MLA-RVL | `servers.json`, `findings.json`, the data collection rule |
+
+KSI-MLA-OSM appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists AU-6(1), AU-6(3) and AU-6(4) among that indicator's related controls, not AU-6, CA-7, CP-9 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 The outputs support these controls; the assessor decides them. KSIs are FedRAMP 20x indicators for cloud service providers; the mapping is the program's *(design guidance)*.
 

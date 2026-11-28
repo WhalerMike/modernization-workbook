@@ -530,8 +530,10 @@ Remove-Item -Recurse -Force out/ia-test, out/plan-ia, out/ia-after, out/check-ia
 |---|---|---|---|
 | Web access is filtered by an identity-aware profile with the acceptable-use categories and threat intelligence (Lab 1, step 4; Lab 2, steps 2, 3 and 5) | SC-7, SC-7(5) (deny by default), SI-3 (malicious code protection) | KSI-CNA-ULN, KSI-CNA-RNT, KSI-CNA-MAT | The platform owner; the policy owner approves categories |
 | Every bypass has an owner, an approver and an end date (Lab 1, steps 4 and 5) | SC-7(5); CM-6 | KSI-CNA-MAT | The policy owner keeps the register |
-| QUIC is blocked by the interim path (Lab 1, step 4; Lab 2, step 4) | SC-7 | KSI-CNA-RNT | The endpoint engineer |
+| QUIC is blocked by the interim path (Lab 1, step 4; Lab 2, step 4) | SC-7 | — | The endpoint engineer |
 | Inspection from a dedicated CA, renewed in time, within an approved privacy scope, under 1% failures (Lab 1, step 6) | SC-8 (transmission confidentiality), SC-12, SC-17 (PKI certificates), SI-4 | KSI-SVC-SIN, KSI-SVC-ASM, KSI-CNA-MAT | The platform owner; the privacy officer keeps the approval |
+
+KSI-CNA-RNT appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists SC-7(5), SC-7(10) and SC-7(18) among that indicator's related controls, not SC-7, so a row whose evidence supports that control doesn't name it and shows no KSI (—).
 
 TIC 3.0's Remote User Use Case, Pattern 3, and its Web PEP capabilities are the guide's reading for these steps. The kit's records support these controls; the agency's assessor decides them.
 

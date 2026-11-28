@@ -24,8 +24,10 @@ Each morning the operator runbook asks for twelve checks: synchronization (with 
 
 | Requirement | KSI | Evidence |
 |---|---|---|
-| CA-7, SI-4: the monitoring each check does is visible, and each tab's tables answer | KSI-MLA-EVC, KSI-MLA-LET | The reachability record (Module 2) |
+| CA-7, SI-4: the monitoring each check does is visible, and each tab's tables answer | KSI-MLA-EVC | The reachability record (Module 2) |
 | CM-2, CM-3: the template is the reviewed build and carries no IDs | KSI-SVC-ACM, KSI-CMT-LMC | The validation record and the template's SHA-256 |
+
+KSI-MLA-LET appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists AU-2, AU-12 and SI-4(4) among that indicator's related controls, not CA-7 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 The steps support these controls and provide evidence for them; the assessor decides whether each is satisfied. KSIs are FedRAMP 20x indicators for cloud service providers: the agency lines its own evidence up with them and doesn't report KSIs itself.
 

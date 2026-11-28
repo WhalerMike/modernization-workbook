@@ -16,7 +16,7 @@
   "steps": {
     "DECISION":  { "title": "Decision and licensing (guide Step 1)", "guideStep": 1, "controls": ["PL-2", "SA-9", "CA-3"], "ksis": [] },
     "BASELINE":  { "title": "Reference architecture and configuration export (guide Step 2)", "guideStep": 2, "controls": ["SC-7", "AC-4", "CM-2", "CM-8"], "ksis": ["KSI-CNA-ULN", "KSI-PIY-GIV"] },
-    "CLIENT":    { "title": "Client deployment and coverage (guide Step 3)", "guideStep": 3, "controls": ["CM-6", "CM-7", "SI-4"], "ksis": ["KSI-MLA-EVC", "KSI-CNA-RNT"] },
+    "CLIENT":    { "title": "Client deployment and coverage (guide Step 3)", "guideStep": 3, "controls": ["CM-6", "CM-7", "SI-4"], "ksis": ["KSI-MLA-EVC"] },
     "TRAFFIC":   { "title": "Microsoft traffic and source IP restoration (guide Step 4)", "guideStep": 4, "controls": ["AC-17", "AU-3", "SI-4"], "ksis": ["KSI-IAM-ELP", "KSI-MLA-OSM"] },
     "INTERNET":  { "title": "Internet traffic and bypass governance (guide Step 5)", "guideStep": 5, "controls": ["SC-7", "SC-7(5)", "SI-3", "SI-4"], "ksis": ["KSI-CNA-ULN", "KSI-CNA-RNT", "KSI-CNA-MAT"] },
     "PRIVATE":   { "title": "Private applications (guide Step 6)", "guideStep": 6, "controls": ["AC-3", "AC-6", "AC-17", "AC-17(3)"], "ksis": ["KSI-IAM-ELP", "KSI-CNA-ULN", "KSI-CNA-MAT"] },
@@ -27,7 +27,7 @@
     "RINGS":     { "title": "Coexistence, rings and rollback (guide Step 11)", "guideStep": 11, "controls": ["CM-3", "CM-4", "CP-2"], "ksis": ["KSI-CMT-LMC", "KSI-CMT-VTD"] },
     "TELEMETRY": { "title": "Telemetry and evidence (guide Step 12)", "guideStep": 12, "controls": ["AU-2", "AU-6", "AU-12", "SI-4"], "ksis": ["KSI-MLA-OSM", "KSI-MLA-LET", "KSI-MLA-RVL"] },
     "PLAN":      { "title": "A change planned as a file and approved by its hash (guide Step 11's change safety)", "guideStep": 11, "controls": ["CM-3", "CM-4"], "ksis": ["KSI-CMT-LMC", "KSI-CMT-VTD"] },
-    "PRE":       { "title": "Preflight before a stage", "guideStep": 11, "controls": ["CM-4", "CP-2"], "ksis": ["KSI-CMT-VTD"] },
+    "PRE":       { "title": "Preflight before a stage", "guideStep": 11, "controls": ["CM-4", "CP-2"], "ksis": [] },
     "SMOKE":     { "title": "Smoke test and ring exit (go/no-go)", "guideStep": 11, "controls": ["CM-3", "CM-4"], "ksis": ["KSI-CMT-LMC", "KSI-CMT-VTD"] },
     "RB":        { "title": "Rollback plan in the guide's order", "guideStep": 11, "controls": ["CM-3", "CP-2"], "ksis": ["KSI-CMT-LMC"] },
     "EVIDENCE":  { "title": "Record the run as hashed, chained evidence", "guideStep": 12, "controls": ["AU-9", "AU-6"], "ksis": ["KSI-MLA-OSM", "KSI-MLA-RVL"] }

@@ -352,11 +352,13 @@ Read for the guide on November 11, 2026; this chapter adds no provider fact. The
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| High and critical vulnerabilities by software and update (`vulnerabilities.csv`) | RA-5 (vulnerability monitoring), SI-2 (flaw remediation) | KSI-MLA-EVC | The vulnerability manager, into Book 12's queue |
+| High and critical vulnerabilities by software and update (`vulnerabilities.csv`) | RA-5 (vulnerability monitoring), SI-2 (flaw remediation) | — | The vulnerability manager, into Book 12's queue |
 | Every exposed device has an owner, or is a finding (`exposed.csv`, `unowned.csv`) | CM-8 | KSI-PIY-GIV | The vulnerability manager; the ISSO for the inventory gap |
-| Exposure Management recorded as not applicable in GCC, with the interim path (`exposure-management.json`) | RA-5 | KSI-MLA-EVC | The ISSO, in the closure register |
+| Exposure Management recorded as not applicable in GCC, with the interim path (`exposure-management.json`) | RA-5 | — | The ISSO, in the closure register |
 | Every incident owned inside its window and closed with a classification (`incidents.csv`, `findings.csv`) | IR-4 (incident handling), IR-5 (incident monitoring), AU-6 (review and analysis) | KSI-INR-RIR, KSI-MLA-RVL | The SOC lead, monthly |
-| The incident record with its alerts, for the reporting decision (`raw/incidents.json`) | IR-6 (incident reporting) | KSI-INR-RPI | The IR lead |
+| The incident record with its alerts, for the reporting decision (`raw/incidents.json`) | IR-6 (incident reporting) | — | The IR lead |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-INR-RPI lists IR-3, IR-4 and IR-4(1), not IR-6; KSI-MLA-EVC lists AC-19, RA-3 and SI-7(7), not RA-5 or SI-2. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 The pairs are the guide's G5 and G6 rows. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. The kit's records support these controls; the assessor decides them *(design guidance)*.
 

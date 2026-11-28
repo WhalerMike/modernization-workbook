@@ -212,7 +212,7 @@ endModule(SL);
   const s = content(SS, "The federal requirement and evidence for Module 3");
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [5.6, 2.9, 3.65], ["Requirement (NIST SP 800-53 Rev. 5)", "KSI", "Evidence"], [
-    ["G5: RA-5 vulnerability monitoring, SI-2 flaw remediation, CM-8", "KSI-MLA-EVC, KSI-PIY-GIV", "Vulnerability query output; the remediation queue"],
+    ["G5: RA-5 vulnerability monitoring, SI-2 flaw remediation, CM-8", "KSI-PIY-GIV", "Vulnerability query output; the remediation queue"],
     ["G6: IR-4 incident handling, IR-5 monitoring, IR-6 reporting, AU-6", "KSI-INR-RIR, KSI-INR-RPI, KSI-MLA-RVL", "Incident exports with classification"],
   ], { fontSize: 12.5, limit: 4.6 });
   callout(s, "Claim", b + 0.3, 1.0, "FaScaleBalanced", HEX.navy, "The evidence supports the controls; ",

@@ -397,7 +397,7 @@ Import-Csv "$Run/week1/ddos/findings.csv" | ForEach-Object { "{0} {1,-7} {2}: {3
 
 From Lab 1 of [Chapter 03 — DDoS Protection](../../project-plans/developer-workbooks/azure-security/03-ddos-protection.md), run on the kit's fixtures ([the same output as text](https://github.com/WhalerMike/modernization-workbook/blob/main/data/kit-captures/azs/03-6.txt)); the lab's earlier steps come first. `$Run` is the lab's dated run folder under `C:\FMWLabs\results`, which its first steps set, so each run keeps its own results and the kit's folder stays as you unzipped it.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 SC-5, SI-4; FedRAMP 20x KSIs KSI-CNA-RVP, KSI-MLA-LET (step `DDOS` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/azure-security/config/requirements.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 SC-5, SI-4, SI-4(4); FedRAMP 20x KSIs KSI-CNA-RVP, KSI-MLA-LET (step `DDOS` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/azure-security/config/requirements.json)).
 
 :::
 
@@ -423,7 +423,7 @@ Import-Csv "$Run/week1/ddos/findings.csv" | ForEach-Object { "{0} {1,-7} {2}: {3
 
 From Lab 1 of [Chapter 03 — DDoS Protection](../../project-plans/developer-workbooks/azure-security/03-ddos-protection.md), run on the kit's fixtures ([the same output as text](https://github.com/WhalerMike/modernization-workbook/blob/main/data/kit-captures/azs/03-6.txt)); the lab's earlier steps come first. `$Run` is the lab's dated run folder under `C:\FMWLabs\results`, which its first steps set, so each run keeps its own results and the kit's folder stays as you unzipped it.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 SC-5, SI-4; FedRAMP 20x KSIs KSI-CNA-RVP, KSI-MLA-LET (step `DDOS` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/azure-security/config/requirements.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 SC-5, SI-4, SI-4(4); FedRAMP 20x KSIs KSI-CNA-RVP, KSI-MLA-LET (step `DDOS` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/azure-security/config/requirements.json)).
 
 :::
 
@@ -1033,17 +1033,19 @@ The steps support these controls and indicators; they don't by themselves decide
 | Step | NIST SP 800-53 Rev. 5 | KSI | What the ISSO keeps |
 |---|---|---|---|
 | 1 Baseline | CM-2, CM-6, CA-7 | KSI-SVC-ACM, KSI-MLA-EVC | Initiative assignments, compliance export |
-| 2 Exposure | CM-8, SC-7 | KSI-CNA-MAT | The dated register |
-| 3 DDoS | SC-5, SI-4 | KSI-CNA-RVP (cites SC-5), KSI-MLA-LET | Coverage, metrics and logs, simulation report |
-| 4 WAF | SC-7, SI-10 | KSI-CNA-MAT (cites SI-10), KSI-CNA-RVP | WAF exports, logs, blocked test |
+| 2 Exposure | CM-8, SC-7 | — | The dated register |
+| 3 DDoS | SC-5, SI-4, SI-4(4) | KSI-CNA-RVP (cites SC-5), KSI-MLA-LET (cites SI-4(4)) | Coverage, metrics and logs, simulation report |
+| 4 WAF | SC-7, SI-10 | KSI-CNA-MAT (cites SI-10) | WAF exports, logs, blocked test |
 | 5 Front Door and Application Gateway | SC-7, SC-8, CP-2 | KSI-CNA-MAT (cites SC-8), KSI-SVC-SIN (cites SC-8) | Origin lock-down test, TLS policy, failover test |
 | 6 Firewall | SC-7, SC-7(5), SI-4 | KSI-CNA-RNT (cites SC-7(5)), KSI-CNA-ULN (cites SC-7) | Firewall policy, routes, denied test |
 | 7 Private Link and DNS | SC-7, AC-4 | KSI-CNA-ULN (cites AC-4(21), SC-7) | Zones, endpoints, public-access state |
 | 8 Key Vault | SC-12, SC-28, IA-5 | KSI-SVC-ASM (cites SC-12, IA-5(2)), KSI-IAM-SNU | Vault posture, rotation policies, AuditEvent |
-| 9 Policy | CM-2, CM-6, CA-7 | KSI-SVC-ACM, KSI-CNA-EIS, KSI-MLA-EVC | Monthly export, exemption register |
-| 10 Operations | IR-4, CP-4, AU-6 | KSI-INR-RIR, KSI-INR-AAR, KSI-RPL-TRC, KSI-MLA-OSM | Review records, exercises, after-action reports |
+| 9 Policy | CM-2, CM-6, CA-7 | KSI-SVC-ACM, KSI-MLA-EVC | Monthly export, exemption register |
+| 10 Operations | IR-4, CP-4, AU-6 | KSI-INR-RIR, KSI-INR-AAR, KSI-RPL-TRC | Review records, exercises, after-action reports |
 
 : Requirements and KSIs by step {.striped .hover}
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md): KSI-CNA-EIS lists CA-2(1), CM-6(2) and CM-11, not CA-7, CM-2 or CM-6; KSI-CNA-MAT lists SC-7(3), SC-7(4) and SC-7(5), not CM-8 or SC-7; KSI-CNA-RVP lists SC-5, SC-7(18) and SI-8, not SC-7 or SI-10; KSI-MLA-OSM lists AU-6(1), AU-6(3) and AU-6(4), not AU-6, CP-4 or IR-4. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 SC-5, SC-7, CM-2, CM-6, CM-8, CA-7, IA-5, AU-6, IR-4 and CP-4 are in the Moderate baseline, as are SC-7(5), SC-8, SC-12, SC-28, SI-4, SI-10 and AC-4 *(as the workbook reads SP 800-53B; [Book 12, Appendix A](../b12-security-operations/appendix-a-requirements-mapping.md) and [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) carry the core mappings)*. The organization still sets each control's parameters, and the assessor decides whether each is satisfied.
 

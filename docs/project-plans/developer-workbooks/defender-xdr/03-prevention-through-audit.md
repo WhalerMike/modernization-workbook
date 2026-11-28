@@ -397,10 +397,12 @@ Read for the guide on November 11, 2026. One value is the kit's own and *not yet
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Antivirus and real-time protection on, in active mode, on every checked device (`device-checks.csv`) | SI-3 (malicious code protection) | KSI-SVC-ACM | The platform owner |
-| The host firewall on with inbound blocked (`Firewall` rows) | SC-7 (boundary protection) | KSI-CNA-EIS | The platform owner |
+| Antivirus and real-time protection on, in active mode, on every checked device (`device-checks.csv`) | SI-3 (malicious code protection) | — | The platform owner |
+| The host firewall on with inbound blocked (`Firewall` rows) | SC-7 (boundary protection) | — | The platform owner |
 | Network protection and controlled folder access at the ring's stage (`drift.csv`) | CM-6 (configuration settings) | KSI-SVC-ACM | The platform owner; drift reviewed weekly |
-| Tamper protection on; tampering attempts counted (`TamperProtection` rows, `events.csv`) | SI-7 (integrity) | KSI-MLA-EVC | The SOC |
+| Tamper protection on; tampering attempts counted (`TamperProtection` rows, `events.csv`) | SI-7 (integrity) | — | The SOC |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-CNA-EIS lists CA-2(1), SC-7(18) and SC-24, not SC-7; KSI-MLA-EVC lists AC-19, CA-7 and SI-7(7), not SI-7; KSI-SVC-ACM lists AC-2(4), AC-6(8) and SI-5, not SI-3. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 The pairs are the guide's G3 row. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. The kit's records support these controls; the assessor decides them *(design guidance)*.
 

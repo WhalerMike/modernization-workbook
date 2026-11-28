@@ -196,7 +196,7 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 ## Summary (2 minutes) {#ip-m2-summary}
 
-A small taxonomy with rights to groups; publication through a pilot with justified defaults; container labels for the places content lives; and the export checked against the design, never "fixed" by deleting a label. **Federal requirements:** G2 to G4 support AC-16, MP-3, AT-2, AC-3 and AC-21, with KSI-SVC-ACM and KSI-MLA-RVL, as the guide's [Requirements and KSIs](../../books/guides/information-protection-implementation.md#requirements-and-ksis) table sets out; the agency's assessor decides whether a control is satisfied.
+A small taxonomy with rights to groups; publication through a pilot with justified defaults; container labels for the places content lives; and the export checked against the design, never "fixed" by deleting a label. **Federal requirements:** G2 to G4 support AC-16, MP-3, AT-2, AC-3 and AC-21, as the guide's [Requirements and KSIs](../../books/guides/information-protection-implementation.md#requirements-and-ksis) table sets out, and name no KSI: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists none of these controls under KSI-SVC-ACM or KSI-MLA-RVL, and FedRAMP pairs AC-16 and MP-3 with no indicator; the agency's assessor decides whether a control is satisfied.
 
 ## Continue the path
 

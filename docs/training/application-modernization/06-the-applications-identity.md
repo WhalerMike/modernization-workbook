@@ -23,8 +23,10 @@ A modernized application is still exposed if its app registration sends tokens t
 | Requirement | KSI | Evidence |
 |---|---|---|
 | CM-8, System Component Inventory; CM-2, Baseline Configuration | KSI-PIY-GIV, KSI-SVC-ACM | The before snapshot |
-| SC-7, Boundary Protection; CM-3(2) | KSI-CNA-MAT, KSI-CMT-VTD | `wp4-redirect-check.csv`, the plan and `wp4-oauth-regression.csv` |
+| SC-7, Boundary Protection; CM-3(2) | KSI-CMT-VTD | `wp4-redirect-check.csv`, the plan and `wp4-oauth-regression.csv` |
 | AC-2, Account Management; AC-6, Least Privilege | KSI-IAM-ELP | `wp5-assignment-plan.json` and the assigned and unassigned tests |
+
+KSI-CNA-MAT appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists SC-7(3), SC-7(4) and SC-7(5) among that indicator's related controls, not CM-3(2) or SC-7, so a row whose evidence supports those controls doesn't name it.
 
 KSIs are FedRAMP 20x indicators for cloud service providers. The agency lines this evidence up with what its providers report against them; it doesn't report KSIs itself. Which file supports which indicator is the program's mapping *(design guidance)*.
 

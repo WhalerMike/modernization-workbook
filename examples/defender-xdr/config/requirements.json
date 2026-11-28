@@ -107,8 +107,7 @@
         "AU-9"
       ],
       "ksis": [
-        "KSI-IAM-ELP",
-        "KSI-MLA-ALA"
+        "KSI-IAM-ELP"
       ]
     },
     "COVERAGE": {
@@ -118,8 +117,7 @@
         "SI-4"
       ],
       "ksis": [
-        "KSI-PIY-GIV",
-        "KSI-MLA-OSM"
+        "KSI-PIY-GIV"
       ]
     },
     "PREVENTION": {
@@ -156,7 +154,6 @@
         "CM-8"
       ],
       "ksis": [
-        "KSI-MLA-EVC",
         "KSI-PIY-GIV"
       ]
     },
@@ -182,8 +179,6 @@
         "CM-3"
       ],
       "ksis": [
-        "KSI-MLA-OSM",
-        "KSI-MLA-LET",
         "KSI-CMT-LMC"
       ]
     },
@@ -195,7 +190,6 @@
         "AC-2"
       ],
       "ksis": [
-        "KSI-MLA-OSM",
         "KSI-MLA-RVL"
       ]
     },
@@ -259,8 +253,7 @@
         "SI-4"
       ],
       "ksis": [
-        "KSI-CMT-LMC",
-        "KSI-MLA-OSM"
+        "KSI-CMT-LMC"
       ]
     },
     "RB": {

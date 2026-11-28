@@ -445,10 +445,12 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Every public IP, Front Door profile, application gateway and public PaaS resource, with its owner: `register.json` and `register.csv`, Lab 1 step 1 | CM-8, system component inventory; SC-7, boundary protection | KSI-CNA-MAT | Platform owner, inside the boundary |
-| Ownerless and unattached exposures: AZS-EX-01 and AZS-EX-02 in `findings.csv` | CM-8 | KSI-CNA-MAT | Platform owner; workload owners for their rows |
-| What changed since last week, including the DNS record to remove: AZS-EX-03 and AZS-EX-04, Lab 1 step 5 | CM-8; SC-7 | KSI-CNA-MAT | Platform owner |
-| The register reconciled with Defender for Cloud: AZS-EX-05, or none | CM-8 | KSI-CNA-MAT | The ISSO, for the quarterly review |
+| Every public IP, Front Door profile, application gateway and public PaaS resource, with its owner: `register.json` and `register.csv`, Lab 1 step 1 | CM-8, system component inventory; SC-7, boundary protection | — | Platform owner, inside the boundary |
+| Ownerless and unattached exposures: AZS-EX-01 and AZS-EX-02 in `findings.csv` | CM-8 | — | Platform owner; workload owners for their rows |
+| What changed since last week, including the DNS record to remove: AZS-EX-03 and AZS-EX-04, Lab 1 step 5 | CM-8; SC-7 | — | Platform owner |
+| The register reconciled with Defender for Cloud: AZS-EX-05, or none | CM-8 | — | The ISSO, for the quarterly review |
+
+KSI-CNA-MAT appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists SC-7(3), SC-7(4) and SC-7(5) among that indicator's related controls, not CM-8 or SC-7, so a row whose evidence supports those controls doesn't name it and shows no KSI (—).
 
 The controls are the guide's Step 2 row (CM-8, SC-7) and its KSI.[^azs02-guide] CM-8 is in the Moderate baseline FIPS 200 requires.[^azs02-guide]
 
@@ -472,7 +474,7 @@ The controls are the guide's Step 2 row (CM-8, SC-7) and its KSI.[^azs02-guide] 
 
 Next, [Chapter 03](03-ddos-protection.md) traces each public IP in the register to its DDoS protection. The guide's [Step 2](../../../books/guides/azure-security-implementation.md#step-2-public-exposure-inventory) holds the register's review cadence.
 
-[^azs02-guide]: Azure Security Engineering, [Step 2: Public exposure inventory](../../../books/guides/azure-security-implementation.md#step-2-public-exposure-inventory) and [Federal requirements and KSIs](../../../books/guides/azure-security-implementation.md#requirements) (the four queries, the register's shape, CM-8, SC-7, KSI-CNA-MAT), with its sources read November 11, 2026.
+[^azs02-guide]: Azure Security Engineering, [Step 2: Public exposure inventory](../../../books/guides/azure-security-implementation.md#step-2-public-exposure-inventory) and [Federal requirements and KSIs](../../../books/guides/azure-security-implementation.md#requirements) (the four queries, the register's shape, CM-8 and SC-7), with its sources read November 11, 2026.
 [^azs02-arg-starter]: Microsoft Learn, "Starter Resource Graph query samples," section "List all public IP addresses," <https://learn.microsoft.com/azure/governance/resource-graph/samples/starter> (accessed Nov 11, 2026).
 [^azs02-ddos-secure]: Microsoft Learn, "Secure your Azure DDoS Protection deployment" (inventory with Resource Graph), <https://learn.microsoft.com/azure/ddos-protection/secure-ddos-protection> (accessed Nov 11, 2026).
 [^azs02-ddos-cost]: Microsoft Learn, "DDoS Protection cost optimization principles" (asset inventory; fewer public IPs; quarterly reviews), <https://learn.microsoft.com/azure/ddos-protection/ddos-optimization-guide> (accessed Nov 11, 2026).

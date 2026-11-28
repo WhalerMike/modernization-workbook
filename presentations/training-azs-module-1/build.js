@@ -274,7 +274,7 @@ endModule(SL);
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [5.6, 2.9, 3.65], ["Requirement (NIST SP 800-53 Rev. 5)", "KSI", "Evidence"], [
     ["Step 1: CM-2 baseline configuration, CM-6 configuration settings, CA-7 continuous monitoring", "KSI-SVC-ACM, KSI-MLA-EVC", "Initiative assignments, the compliance export"],
-    ["Step 2: CM-8 system component inventory, SC-7 boundary protection", "KSI-CNA-MAT", "The dated register, reconciled with Defender for Cloud"],
+    ["Step 2: CM-8 system component inventory, SC-7 boundary protection", "—", "The dated register, reconciled with Defender for Cloud"],
   ], { fontSize: 12.5, limit: 4.6 });
   callout(s, "Claim", b + 0.3, 1.0, "FaScaleBalanced", HEX.navy, "The steps support the controls; ",
     "the organization sets their parameters, and the assessor decides. KSIs are FedRAMP 20x indicators for cloud service providers that the agency lines its evidence up with.");

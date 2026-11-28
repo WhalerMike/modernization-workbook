@@ -22,8 +22,10 @@ Every five minutes, a scheduled task on the platform host, under its own gMSA, w
 |---|---|---|
 | AC-2; AC-6; CM-3: a typed change only after approval, through Module 1's checks | KSI-CMT-LMC; KSI-IAM-JIT | `evidence.json` and the plan |
 | IA-5; AC-2: a password reset that forces a change at next sign-in | KSI-IAM-JIT | `evidence.json` |
-| IA-5; IA-2; IA-12; SI-4: an authenticator reset with a single-use, 60-minute pass | KSI-IAM-JIT; KSI-IAM-SUS | `evidence.json` |
-| AC-2; AC-6; IA-5: a cloud account from an approved profile | KSI-IAM-AAM | `evidence.json` |
+| IA-5; IA-2; IA-12; SI-4: an authenticator reset with a single-use, 60-minute pass | KSI-IAM-SUS | `evidence.json` |
+| AC-2; AC-6; IA-5: a cloud account from an approved profile | — | `evidence.json` |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-IAM-AAM lists AC-2(2), AC-2(3) and AC-2(13), not AC-2, AC-6 or IA-5; KSI-IAM-JIT lists IA-4, IA-4(4) and IA-7, not IA-2, IA-5, IA-12 or SI-4. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 The pipeline's records support these controls; the assessor decides them *(design guidance for the KSI mapping)*.
 

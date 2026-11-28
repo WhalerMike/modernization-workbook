@@ -457,10 +457,12 @@ The connector pages carry no national cloud table; the product is available in G
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| The configuration export, each call with its permission, and a SHA-256 per file (Lab 1, steps 2 and 3; Lab 2, step 3: the collection folder) | CM-2 (baseline configuration), CM-8 (component inventory) | KSI-CNA-ULN, KSI-PIY-GIV | The platform owner; the ISSO keeps the folder |
+| The configuration export, each call with its permission, and a SHA-256 per file (Lab 1, steps 2 and 3; Lab 2, step 3: the collection folder) | CM-2 (baseline configuration), CM-8 (component inventory) | KSI-PIY-GIV | The platform owner; the ISSO keeps the folder |
 | Every connector group, suffix and the workspace are in the architecture record (Lab 1, step 4) | SC-7 (boundary protection), AC-4 (information flow) | KSI-CNA-ULN | The platform owner |
 | The network categories reach the workspace before the pilot (Lab 1, steps 4 and 5; Lab 2, step 1) | AU-2 (event logging), AU-12 (audit record generation) | KSI-MLA-OSM, KSI-MLA-LET | The security monitor |
 | A changed export is refused (Lab 1, step 6) | CM-2; AU-9 (protection of audit information) | KSI-MLA-OSM | The repository's tests |
+
+KSI-CNA-ULN appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-4(21), AC-12 and CM-11 among that indicator's related controls, not CM-2 or CM-8, so a row whose evidence supports those controls doesn't name it.
 
 The kit's records support these controls; the agency's assessor decides them. KSIs are FedRAMP 20x indicators for cloud service providers, framed as in Chapter 01.
 

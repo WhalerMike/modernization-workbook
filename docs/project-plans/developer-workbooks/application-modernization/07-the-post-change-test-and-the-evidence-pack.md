@@ -357,11 +357,13 @@ The record's controls and KSIs are the kit's `config/requirements.json`, step `W
 | `AGENT` | 04 | AC-6, AU-2, AU-12; OMB M-25-21 | KSI-IAM-ELP, KSI-MLA-LET |
 | `A11Y` | 05 | CM-3(2); Section 508, M-24-08 | KSI-CMT-VTD |
 | `SNAPSHOT` | 06 | CM-8, CM-2 | KSI-PIY-GIV, KSI-SVC-ACM |
-| `WP4` | 06 | SC-7, CM-3(2) | KSI-CNA-MAT, KSI-CMT-VTD |
+| `WP4` | 06 | SC-7, CM-3(2) | KSI-CMT-VTD |
 | `WP5` | 06 | AC-2, AC-6 | KSI-IAM-ELP |
 | `WP6` | 07 | CA-7, CM-8, AU-9 | KSI-MLA-EVC, KSI-PIY-GIV, KSI-MLA-OSM |
 
 : Every kit step, the controls its evidence supports and the KSIs it aligns to {.striped .hover}
+
+KSI-CNA-MAT appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists SC-7(3), SC-7(4) and SC-7(5) among that indicator's related controls, not CM-3(2) or SC-7, so a row whose evidence supports those controls doesn't name it.
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|

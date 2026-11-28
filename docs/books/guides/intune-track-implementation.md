@@ -341,7 +341,7 @@ On iOS and Android the client doesn't coexist with Microsoft Tunnel, so a mobile
 
 Needs a device with the client installed, so there's no captured output.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 CM-6, CM-7, SI-4; FedRAMP 20x KSIs KSI-MLA-EVC, KSI-CNA-RNT (step `CLIENT` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/global-secure-access/config/requirements.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 CM-6, CM-7, SI-4; FedRAMP 20x KSIs KSI-MLA-EVC (step `CLIENT` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/global-secure-access/config/requirements.json)).
 
 :::
 
@@ -367,7 +367,7 @@ Needs a device with the client installed, so there's no captured output.
 
 From Lab 1 of [Chapter 03 — The Client and Its Coverage](../../project-plans/developer-workbooks/global-secure-access/03-the-client-and-its-coverage.md), run on the kit's fixtures ([the same output as text](https://github.com/WhalerMike/modernization-workbook/blob/main/data/kit-captures/gsa/03-6.txt)); the lab's earlier steps come first. `$Run` is the lab's dated run folder under `C:\FMWLabs\results`, which its first steps set, so each run keeps its own results and the kit's folder stays as you unzipped it.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 CM-6, CM-7, SI-4; FedRAMP 20x KSIs KSI-MLA-EVC, KSI-CNA-RNT (step `CLIENT` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/global-secure-access/config/requirements.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 CM-6, CM-7, SI-4; FedRAMP 20x KSIs KSI-MLA-EVC (step `CLIENT` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/global-secure-access/config/requirements.json)).
 
 :::
 
