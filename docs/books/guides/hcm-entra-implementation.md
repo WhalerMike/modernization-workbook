@@ -160,7 +160,7 @@ The client reads `GET /auditLogs/provisioning`, filtered on `jobId`, `cycleId`, 
 
 Needs a tenant with the provisioning app, so there's no captured output.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 AC-2; FedRAMP 20x KSIs KSI-IAM-AAM (step `R-HR-1` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/deploy/requirements.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 AC-2 (step `R-HR-1` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/deploy/requirements.json)).
 
 :::
 

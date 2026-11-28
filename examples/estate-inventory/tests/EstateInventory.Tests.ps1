@@ -44,7 +44,7 @@ Describe 'A fixture run (Lab 1)' {
         foreach ($s in $script:Manifest.steps) { @($s.kitManifests | Where-Object sha256).Count | Should -BeGreaterThan 0 -Because $s.step }
     }
     It 'gives each step its controls and KSIs' {
-        ($script:Manifest.steps | Where-Object step -EQ 'privileged-access').ksi | Should -Be @('KSI-IAM-AAM', 'KSI-IAM-ELP')
+        ($script:Manifest.steps | Where-Object step -EQ 'privileged-access').ksi | Should -Be @('KSI-IAM-ELP')
         $script:Manifest.manifest.controls | Should -Contain 'AU-9'
     }
     It 'passes its own integrity check' { Test-EiRun -Path $script:Run | Should -BeNullOrEmpty }

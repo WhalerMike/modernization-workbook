@@ -24,7 +24,7 @@ A modernized application is still exposed if its app registration sends tokens t
 |---|---|---|
 | CM-8, System Component Inventory; CM-2, Baseline Configuration | KSI-PIY-GIV, KSI-SVC-ACM | The before snapshot |
 | SC-7, Boundary Protection; CM-3(2) | KSI-CNA-MAT, KSI-CMT-VTD | `wp4-redirect-check.csv`, the plan and `wp4-oauth-regression.csv` |
-| AC-2, Account Management; AC-6, Least Privilege | KSI-IAM-AAM, KSI-IAM-ELP | `wp5-assignment-plan.json` and the assigned and unassigned tests |
+| AC-2, Account Management; AC-6, Least Privilege | KSI-IAM-ELP | `wp5-assignment-plan.json` and the assigned and unassigned tests |
 
 KSIs are FedRAMP 20x indicators for cloud service providers. The agency lines this evidence up with what its providers report against them; it doesn't report KSIs itself. Which file supports which indicator is the program's mapping *(design guidance)*.
 
@@ -366,7 +366,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/app-modernization`, then t
 
     Record              Step Files KSIs
     ------              ---- ----- ----
-    record-003-WP5.json WP5      1 KSI-IAM-AAM KSI-IAM-ELP
+    record-003-WP5.json WP5      1 KSI-IAM-ELP
     ```
 
 Nothing to clean up: the kit's folder is as you unzipped it, and this run's results stay in `$Run`. List every run you've made of this lab:

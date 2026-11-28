@@ -617,13 +617,13 @@ Under FedRAMP 20x, the Consolidated Rules for 2026 (launched June 25, 2026)[^c10
 
 | Controls | FedRAMP 20x indicator | Where in this book |
 |---|---|---|
-| AC-2 | `KSI-IAM-AAM`, Automating Account Management | Lifecycle Workflows; access reviews |
+| AC-2(3), AC-6(7) | `KSI-IAM-AAM`, Automating Account Management | Lifecycle Workflows (leavers disabled); access reviews |
 | AC-6 | `KSI-IAM-ELP`, Ensuring Least Privilege; `KSI-IAM-JIT`, Authorizing Just-in-Time | Chapter 09 groups and PIM |
 | IA-2, IA-5 | `KSI-IAM-APM`, Adopting Passwordless Methods | Authentication strengths; the roadmap; the Authentication methods policy |
 | IA-5 (non-user) | `KSI-IAM-SNU`, Securing Non-User Authentication | Chapter 09 service account modernization |
 | AU-2 | `KSI-MLA-LET`, Logging Event Types; `KSI-MLA-RVL`, Reviewing Logs | Log Analytics integration; detection rules |
 
-The indicator IDs and titles are from FedRAMP's published indicator pages.[^c10-ksi-iam][^c10-ksi-mla] The control-to-indicator mapping is the program's.
+The indicator IDs and titles are from FedRAMP's published indicator pages.[^c10-ksi-iam][^c10-ksi-mla] The control-to-indicator mapping is the program's, and follows [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md): KSI-IAM-AAM is paired with AC-2's enhancement AC-2(3), disabling accounts, and with AC-6(7), reviewing privileges, not with AC-2 itself.
 
 ## The migration execution playbook
 

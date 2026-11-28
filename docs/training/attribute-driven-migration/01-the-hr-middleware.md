@@ -29,10 +29,10 @@ Every later gate trusts the attributes HR sends. A bad HR record becomes bad acc
 
 | Requirement | KSI | Evidence the ISSO keeps |
 |---|---|---|
-| SI-10 Information Input Validation; AC-2 Account Management | KSI-IAM-AAM | `validation-report.json`, keys and hashes only |
-| SI-10; IA-4 Identifier Management | KSI-IAM-AAM | `quarantine.json`, in the access-controlled audit store, because it holds personal data |
+| SI-10 Information Input Validation; AC-2 Account Management | — | `validation-report.json`, keys and hashes only |
+| SI-10; IA-4 Identifier Management | — | `quarantine.json`, in the access-controlled audit store, because it holds personal data |
 | CM-3 Configuration Change Control; AU-3 Content of Audit Records | KSI-CMT-LMC | `provenance.json`: every batch tied by hash to its extract and mapping |
-| AC-2; CM-3, for a mass disable | KSI-IAM-AAM | The change record that carries the `--confirm-large-delta` confirmation |
+| AC-2; CM-3, for a mass disable | — | The change record that carries the `--confirm-large-delta` confirmation |
 | SA-11 Developer Testing and Evaluation; SR-3 Supply Chain Controls and Processes | KSI-CMT-VTD; KSI-SCR-MIT | The test results, and the pinned sample's `snapshot.json` |
 | AC-6 Least Privilege; IA-5 Authenticator Management (Lab 2) | KSI-IAM-ELP; KSI-IAM-SNU | The app registration and its consent record |
 | AU-6 Audit Record Review; AC-2 (Lab 2) | KSI-MLA-RVL | The findings queue, and the reconciliation report |

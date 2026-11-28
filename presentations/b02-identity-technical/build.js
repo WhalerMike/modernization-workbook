@@ -944,7 +944,7 @@ Phase eight cuts off legacy authentication after thirty consecutive days with ze
     ["Graph activity", "Not retained; export only", "180 days"],
   ], { fontSize: 12 });
   table(s, "KSI", 1.5, [1.25, 2.6, 2.3], ["Controls", "FedRAMP 20x indicator", "Evidenced by"], [
-    ["AC-2", "KSI-IAM-AAM", "Workflows; reviews"],
+    ["AC-2(3), AC-6(7)", "KSI-IAM-AAM", "Workflows; reviews"],
     ["AC-6", "KSI-IAM-ELP, KSI-IAM-JIT", "Groups and PIM"],
     ["IA-2, IA-5", "KSI-IAM-APM", "Strengths; the roadmap"],
     ["IA-5 non-user", "KSI-IAM-SNU", "Service account work"],

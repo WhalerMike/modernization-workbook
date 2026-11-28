@@ -271,10 +271,10 @@ endModule(SL);
   const s = content(SS, "The federal requirement and evidence for Module 7");
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [4.6, 2.7, 4.85], ["Requirement", "KSI", "Evidence the ISSO keeps"], [
-    ["AC-2; PS-4: an honest callback, one effect per delivery", "KSI-IAM-AAM", "The task processing result in Lifecycle Workflows"],
+    ["AC-2; PS-4: an honest callback, one effect per delivery", "—", "The task processing result in Lifecycle Workflows"],
     ["CM-3(2): the definition passes; long retries refused", "KSI-CMT-VTD", "The pull request's check run"],
     ["CM-2; CM-6; AC-3: built from the registry, SAS off, PoP on", "KSI-CMT-RMV; KSI-IAM-SNU", "The repository and the deployment record"],
-    ["CM-6; PS-4; AC-2: read-backs match; the leaver blocks first", "KSI-MLA-EVC; KSI-IAM-AAM", "The check output, filed with the change"],
+    ["CM-6; PS-4; AC-2(3): read-backs match; the leaver blocks first", "KSI-MLA-EVC; KSI-IAM-AAM", "The check output, filed with the change"],
     ["AC-6: no tenant-wide Lifecycle Workflows permission", "KSI-IAM-ELP; KSI-IAM-SNU", "The extension's authorizedApps, and the check output"],
     ["AU-12; AC-2: an on-demand run completes (Lab 2)", "KSI-MLA-LET", "The Logic App run history and the task processing result"],
   ], { fontSize: 11.5, limit: 5.8 });

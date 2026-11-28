@@ -230,6 +230,7 @@ pairs:
     step: R-LCW-1
     controls:
     - AC-2
+    - AC-2(3)
     ksi:
     - KSI-IAM-AAM
     other: []
@@ -265,8 +266,7 @@ pairs:
     step: R-HR-1
     controls:
     - AC-2
-    ksi:
-    - KSI-IAM-AAM
+    ksi: []
     other: []
 - page: docs/books/guides/hcm-entra-implementation.md
   figure: fig-learn-progress-bar-quarantined
@@ -320,7 +320,6 @@ pairs:
     - AC-3
     - CM-3(2)
     ksi:
-    - KSI-IAM-AAM
     - KSI-IAM-ELP
     - KSI-CMT-VTD
     other: []
@@ -391,7 +390,6 @@ pairs:
     - AC-3
     - CM-3(2)
     ksi:
-    - KSI-IAM-AAM
     - KSI-IAM-ELP
     - KSI-CMT-VTD
     other: []

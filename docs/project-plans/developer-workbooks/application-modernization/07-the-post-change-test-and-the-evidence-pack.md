@@ -358,7 +358,7 @@ The record's controls and KSIs are the kit's `config/requirements.json`, step `W
 | `A11Y` | 05 | CM-3(2); Section 508, M-24-08 | KSI-CMT-VTD |
 | `SNAPSHOT` | 06 | CM-8, CM-2 | KSI-PIY-GIV, KSI-SVC-ACM |
 | `WP4` | 06 | SC-7, CM-3(2) | KSI-CNA-MAT, KSI-CMT-VTD |
-| `WP5` | 06 | AC-2, AC-6 | KSI-IAM-AAM, KSI-IAM-ELP |
+| `WP5` | 06 | AC-2, AC-6 | KSI-IAM-ELP |
 | `WP6` | 07 | CA-7, CM-8, AU-9 | KSI-MLA-EVC, KSI-PIY-GIV, KSI-MLA-OSM |
 
 : Every kit step, the controls its evidence supports and the KSIs it aligns to {.striped .hover}

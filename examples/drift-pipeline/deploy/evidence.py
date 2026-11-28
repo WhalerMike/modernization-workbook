@@ -189,7 +189,7 @@ def table(stage: str, step: str) -> str:
     lines = ["| Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |", "|---|---|---|---|"]
     for r in rows_for(stage, step):
         req = r["requirement"]
-        lines.append(f"| {req} | {r['does']} | {', '.join(r['ksis'])} | {r['evidence']} |")
+        lines.append(f"| {req} | {r['does']} | {', '.join(r['ksis']) or '—'} | {r['evidence']} |")
     return "\n".join(lines)
 
 
@@ -224,7 +224,7 @@ def main(argv: list[str] | None = None) -> int:
         return EXIT_ERROR
     for r in rep["rows"]:
         print(f"{'OK  ' if r['status'] == 'evidenced' else 'MISS'} {r['id']:<8} {r['step']:<10} "
-              f"{', '.join(r['ksis']):<40} {r['record'] or '-'}" + (f"  ({'; '.join(r['problems'])})" if r["problems"] else ""))
+              f"{', '.join(r['ksis']) or '-':<40} {r['record'] or '-'}" + (f"  ({'; '.join(r['problems'])})" if r["problems"] else ""))
     for p in rep["sums_problems"]:
         print(f"MISS SHA256SUMS: {p}")
     out = args.out or evidence_dir(s, args.settings).parent
