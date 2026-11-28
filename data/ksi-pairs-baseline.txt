@@ -50,9 +50,6 @@ docs/project-plans/developer-workbooks/defender-xdr/09-deploying-to-test-and-pro
 docs/project-plans/developer-workbooks/global-secure-access/02-configuration-export-and-logs-first.md d56d01f32bd05b20f6e89d989119d7e2ad6ae5d34d1222f28ce70c7c4b8ead29  # line 460: KSI-CNA-ULN with CM-2, CM-8
 docs/project-plans/developer-workbooks/global-secure-access/03-the-client-and-its-coverage.md 4148df9547d8393813b3a982cf51db4ccb15fc2d216a8cd1fa087744b15dff64  # line 467: KSI-MLA-EVC, KSI-CNA-RNT with SI-4, CM-8
 docs/project-plans/developer-workbooks/help-desk-automation/02-the-consent-request-review.md bc2021cad1be21c8701933b56774222c9eb7836c5c3cbe7339105728e7ef2dbc  # line 331: KSI-IAM-ELP with CA-7
-docs/project-plans/developer-workbooks/help-desk-automation/04-requests-in-servicenow-and-sailpoint.md 0af80dbf1e1b825d821335b4d7db1601c9ef5c4dfaa84d70761ee4f7e09a6ae8  # line 334: KSI-IAM-AAM with AC-2, AC-6, IA-5
-docs/project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md 0cc7c9b9b737cf02719710687a9f9e93cf2ffa2476cfbeb0cf02f69199d80ce6  # line 484: KSI-IAM-AAM with AC-2, AC-6, IA-5
-docs/project-plans/developer-workbooks/hr-driven-identity/08-deploying-to-test-and-production.md 15e63aa4ef0a6a2c2deca76e01108d04071d03a17602344b92398063abc5a075  # line 605: KSI-IAM-AAM with AC-2
 docs/project-plans/developer-workbooks/information-protection/02-the-baseline-export.md 2a64f90e178abf7cf98b517d9f9d9ba4b933f3c607048bf0e5b4210b8027e13e  # line 363: KSI-SVC-ACM with CM-3, CA-7
 docs/project-plans/developer-workbooks/information-protection/08-drift-metrics-and-the-monthly-evidence-run.md dc1d40a694373204c1ac7314a08d5a19cee18cd8ec03b71b932cae09de6e667c  # line 430: KSI-SVC-ACM with CM-3, CA-7
 docs/project-plans/developer-workbooks/non-person-identity/04-app-management-policies-and-certificate-rotation.md 0c287644e32acf01749f7878cd110147a79bfddc01853da3b570d06b2bddc77f  # line 787: KSI-SVC-ASM with IA-5
@@ -73,7 +70,6 @@ docs/training/daily-checks-dashboard/02-reading-deploying-and-the-evidence.md b5
 docs/training/data-platform/02-the-authentication-audit.md 023b425917343d5bf428cfc94248f98ec562bea8c5be790e310fab4b1468ec9a  # line 26: KSI-PIY-GIV with AC-2, IA-5, CM-6
 docs/training/defender-xdr/01-architecture-access-and-onboarding.md dfb56a7274da05736a372e2f7d895822c8508b7caf15821ae4c44a41ded73900  # line 28: KSI-MLA-OSM with CM-8, SI-4
 docs/training/defender-xdr/03-exposure-and-incidents.md 1b501e1555d9736718625533da0d8281a032fbf003cbd2429da8ba7daba88a46  # line 27: KSI-MLA-EVC with RA-5, SI-2, CM-8
-docs/training/help-desk-automation/05-the-pipeline-and-the-separate-channel.md 4fe32a508db5ed91af039bd5d7a67db1a54ba2f9572c5e991202e4727155656c  # line 26: KSI-IAM-AAM with AC-2, AC-6, IA-5
 docs/training/non-person-identity/11-deploying-to-test-and-production.md 73150f93fe1d0ebc5c47655451a9079b311a56e9fe2735e883bdfbea0282767d  # line 39: KSI-PIY-GIV, KSI-IAM-SNU, KSI-IAM-ELP, KSI-MLA-LET, KSI-MLA-EVC with IA-9
 docs/training/non-person-identity/11-deploying-to-test-and-production.md f084ef0cd41d41ef88a551db26bb17bf8736254a6c3a75bfec1324f318971346  # line 37: KSI-IAM-ELP with IA-9
 docs/training/privileged-access/06-pim-for-azure-resources.md 343af8e02c9e0f3ab7e621b1228056fcd6e3619599021f1a19269356c40a36f5  # line 40: KSI-IAM-JIT with CM-3, CM-4(2)
@@ -89,7 +85,6 @@ examples/defender-xdr/config/requirements.json 6f19addbfb13f191f02f4e5b45dc6bdb0
 examples/defender-xdr/config/requirements.json 701b305ec782a9277a53277151fdb95ac5d1a1ceccc349e537f62583f879ff05  # line 102: KSI-MLA-ALA with AC-2, AC-6, AU-9
 examples/defender-xdr/config/requirements.json b978783adcd70edc5f16dba6255fb0b84da713b2267a5d9fb98389e04e6856fd  # line 177: KSI-MLA-OSM, KSI-MLA-LET with SI-4, AU-6, CM-3
 examples/defender-xdr/config/requirements.json bb51c6aee6b3375ae572a3e1e71f55be1074352d4b763c499b317c2e3091e86d  # line 151: KSI-MLA-EVC with RA-5, SI-2, CM-8
-examples/help-desk-automation/config/requirements.json 2e1d2cd939009b91afa31398c1b6714cd67a154d41a018c7f67846be28dcf93f  # line 92: KSI-IAM-AAM with AC-2, AC-6, IA-5
 examples/information-protection/config/requirements.json 20f9295404de2e76e74e8361d0dd028bd6a5b610c99b55f4b1f0802a77068306  # line 30: KSI-SVC-ACM with CM-3, CA-7
 examples/information-protection/config/requirements.json 39585c42b80e9de3ef9b77055be4e9bffc43da8cb066e2d2f6fe0703eb3cd127  # line 39: KSI-CMT-LMC with CA-7
 examples/information-protection/config/requirements.json 85755b8815f4a71f8ec660e0fcbd1d7dd06b9292f758ac00f94ca1e0ffff89e4  # line 40: KSI-SVC-ACM with CA-7, CM-3

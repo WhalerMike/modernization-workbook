@@ -331,9 +331,9 @@ This chapter builds the front door; its evidence is the configuration that the p
 | A request can carry only typed variables, never a command (Lab 1, steps 1 and 2; Lab 2, step 4) | AC-2; AC-6; CM-3 | KSI-CMT-LMC | The ServiceNow administrator; the ISSO keeps the item definitions |
 | Each task is approved in SailPoint by its own scheme, two approvers for an authenticator reset (Lab 1, step 5; Lab 2, steps 2 and 3) | AC-2; IA-5; IA-12 | KSI-IAM-JIT | The identity governance engineer |
 | A reset waits for the agent's recorded verification (Lab 1, steps 3 and 4) | IA-5; IA-12 | KSI-IAM-JIT; KSI-IAM-SUS | The service desk lead |
-| A cloud account is created only from a named profile and an allowed usage location (Lab 1, step 1) | AC-2; AC-6; IA-5 | KSI-IAM-AAM | The identity governance engineer |
+| A cloud account is created only from a named profile and an allowed usage location (Lab 1, step 1) | AC-2; AC-6; IA-5 | — | The identity governance engineer |
 
-KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them ([Book 00, Appendix B](../../../books/b00-orientation/appendix-b-engagement-archetype.md)). The mapping is the program's *(design guidance)*. The configuration supports these controls; the assessor decides them.
+KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them ([Book 00, Appendix B](../../../books/b00-orientation/appendix-b-engagement-archetype.md)). The mapping is the program's *(design guidance)*. The configuration supports these controls; the assessor decides them. KSI-IAM-AAM appears only beside AC-2(3): [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-2(2), AC-2(3) and AC-2(13) among that indicator's related controls, not AC-2 itself, so the account-creation row, which disables no account, shows no KSI (—).
 
 ## Dangers
 

@@ -314,7 +314,7 @@ Get-Content (Join-Path $run.FullName 'queue.json') | ConvertFrom-Json | Format-T
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| IA-5; IA-2; IA-12; AC-2; CM-3 | Each task end to end, secret on a separate channel and cleared | KSI-IAM-JIT; KSI-IAM-SUS; KSI-IAM-AAM; KSI-CMT-LMC | The four tickets with their `evidence.json` |
+| IA-5; IA-2; IA-12; AC-2; CM-3 | Each task end to end, secret on a separate channel and cleared | KSI-IAM-JIT; KSI-IAM-SUS; KSI-CMT-LMC | The four tickets with their `evidence.json` |
 
 ### Step 1.10: Rehearse the rollback
 
