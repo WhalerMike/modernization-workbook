@@ -2462,7 +2462,7 @@
   - {title: 'Microsoft Learn, about_Environment_Variables', url: 'https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_environment_variables'}
   pages: [examples/help-desk-automation/README.md, docs/project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md, docs/project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md]
   prs: []
-  status: settled
+  status: proposed
   note: "Basis: drafted November 28, 2026 at the workbook owner's request. Writing Building Help Desk Automation, Chapters 04 to 06, showed that SailPoint's specification gives the status read no client-credentials option and that an environment variable can't be limited to one gMSA. Shown a recommendation to prove the token and fall back to a dedicated identity's personal access token, and to keep the secrets where only the gMSA can read them, he answered \"proceed with all\". Awaiting his approval of this amendment; until he approves it, WD-182's text stands. Not yet run against a live host or SailPoint tenant: whether the API client's token gets a 403, whether the one-time task can protect a secret as the gMSA (DPAPI keeps its key in the user's profile, which the task must load), and whether the gMSA's DPAPI key survives its automatic password change are proved in the test stage."
 - id: WD-185
   date: 2026-11-28
@@ -2501,5 +2501,5 @@
   - {title: 'Gitea Documentation, Gitea Runner', url: 'https://docs.gitea.com/runner/'}
   pages: [docs/books/guides/github-enterprise-server-on-hyper-v.md, docs/books/guides/platform-host-implementation.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, docs/books/b10-cloud-boundary/07-the-front-door.md]
   prs: []
-  status: settled
+  status: proposed
   note: "Basis: workbook owner decision, November 28, 2026. In his request (\"Portal - Git Server\") he set the rule: \"The requirement is GitHub and on-premises: use GitHub Enterprise Server (GHES) on Hyper-V, with Windows self-hosted runners\", and a small internal Git service uses Gitea on Windows Server 2025 and IIS. Shown a comparison of his Gitea deployment draft with the platform host guide and five open choices (Windows Server 2022 while GitHub's lists stop there, the Actions object store, a separate runner server for Gitea, generic examples in place of the draft's retired organizational-attribute model (WD-003), and WD-177 left as it is), he answered \"Go with your recommendations, draft WD-184\"; WD-184 and WD-185 were taken by then, so this is WD-186. Awaiting his approval of the drafted text. Not yet run: no GitHub Enterprise Server instance, Hyper-V host or runner was built for the guide, and a runner service under a gMSA is proved in a test stage."

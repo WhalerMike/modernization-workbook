@@ -484,9 +484,9 @@ The controls and KSIs are `config/requirements.json` for `typed-change`, `passwo
 | A cloud account was created from an approved profile with its groups only (Lab 1, step 4) | AC-2; AC-6; IA-5 | — | The identity governance engineer |
 | The pipeline runs under its own gMSA, never the assessment gMSA, with no secret in its settings, and its secrets protected for that gMSA only (Lab 1, steps 8 to 12) | AC-6; IA-5 | KSI-IAM-JIT | The platform lead |
 
-Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-IAM-AAM lists AC-2(2), AC-2(3) and AC-2(13), not AC-2, AC-6 or IA-5; KSI-IAM-JIT lists IA-4, IA-4(4) and IA-7, not IA-2, IA-5, IA-12 or SI-4. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
+KSI-IAM-JIT appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists IA-4, IA-4(4) and IA-7 among that indicator's related controls, not IA-2, IA-5, IA-12 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
-KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them ([Book 00, Appendix B](../../../books/b00-orientation/appendix-b-engagement-archetype.md)). The mapping is the program's *(design guidance)*. The pipeline's records support these controls; the assessor decides them.
+KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them ([Book 00, Appendix B](../../../books/b00-orientation/appendix-b-engagement-archetype.md)). The mapping is the program's *(design guidance)*. The pipeline's records support these controls; the assessor decides them. KSI-IAM-AAM appears only beside AC-2(3): [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-2(2), AC-2(3) and AC-2(13) among that indicator's related controls, not AC-2 itself, so the account-creation row, which disables no account, shows no KSI (—).
 
 ## Dangers
 
