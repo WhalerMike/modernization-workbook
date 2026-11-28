@@ -92,18 +92,18 @@ FLOW = [
     ("6. Register and certify", "SailPoint aggregates the account and correlates its owners; the ServiceNow task closes only on Chapter 12's re-read; the owners certify it on its tier's cadence (WD-166)."),
 ]
 
-# (event, what happens, who runs it, form or record). The Change kind and the name suggester are pending approval.
+# (event, what happens, who runs it, form or record). WD-185 (proposed) decides whether the pipeline takes over the change writes.
 LIFECYCLE = [
     ("Add", "A gMSA for a new workload: no old account, no parallel run. A dMSA only to supersede an existing account (Migration B); the pack refuses a new dMSA for a new workload (MSA-REQ-05)", "gMSA: the pipeline. dMSA: a Domain Admin", "Form 01 (new); form 02 (migration)"),
-    ("Change", "Add or remove a host, add or remove an SPN, change the risk tier or the end date. Pending approval: a Change request kind with ChangeType AddHost, RemoveHost, AddSpn, RemoveSpn, Tier or EndDate", "SailPoint approves; the pipeline rewrites the retriever group or tags; a person registers an SPN with setspn -S", "Form 07 (pending)"),
+    ("Change", "Add or remove a host, add or remove an SPN, change the risk tier or the end date: a Change request with ChangeType AddHost, RemoveHost, AddSpn, RemoveSpn, Tier or EndDate, written by Chapter 06's hashed change plan (group membership, setspn -S or -D, or the description's tags)", "SailPoint approves; a person sends the plan until WD-185 is decided; a dMSA host change is always a person's (WD-163)", "Form 07"),
     ("Migrate", "A: user account to gMSA, 30-day parallel run, then disable. B: user account to dMSA on Windows Server 2025, 30 days, then complete. C: AD to a Microsoft Entra workload identity when the workload moves", "A: the pipeline. B: a Domain Admin. C: Chapter 05's plan", "Form 02"),
-    ("Owner change", "A new owner or sponsor; a departing owner's HR event starts a transfer; an orphan is disabled first, then given 30 days to be claimed", "SailPoint approves; the pipeline rewrites the tags", "Form 03"),
+    ("Owner change", "A new owner or sponsor; a departing owner's HR event starts a transfer; an orphan is disabled first, then given 30 days to be claimed", "SailPoint approves; a person rewrites the tags until WD-185 is decided", "Form 03"),
     ("Retire and delete", "Disable and move to <holding-ou>; after 90 days with no sign-in a person uninstalls and deletes it; an account a dMSA superseded is never deleted (WD-167) [8]", "The pipeline disables; a person deletes", "Form 04; the decommission ticket"),
     ("Attest", "The two owners certify: R1 quarterly, R2 twice a year, R3 annually; a revoke opens a ServiceNow task (WD-166)", "SailPoint; the owners", "The campaign's decisions export"),
 ]
-LIFECYCLE_NOTE = ("Pending approval: the Change request kind (form 07) and the name suggester Get-MsaNameSuggestion, which proposes a "
-                  "standard name from the system's short name and role, are being added to the request pack in a separate change. They're "
-                  "part of the proposed solution, not yet in the published pack.")
+LIFECYCLE_NOTE = ("Changes to an existing account use the request pack's Change request (form 07), and Get-MsaNameSuggestion proposes "
+                  "every standard name from the system's short name and role. Who sends a change's writes waits on draft decision WD-185: "
+                  "three narrow rights for gmsa-msapipe, or a person, as today.")
 
 NAMING = [
     "gMSA: gmsa-<app>; dMSA: dmsa-<app>; -<role> only where one system needs more than one account (WD-159).",
@@ -111,6 +111,7 @@ NAMING = [
     "Role suffixes: -sql, -agt, -rs, -is, -web, -svc, -task. Nothing else (WD-173).",
     "15 characters or fewer before the $, shortened at <app>, never at the prefix or suffix [10] (WD-159).",
     "Retriever group DL-gMSA-<app>-Hosts; creator group DL-gMSA-Creators; the pipeline's own gMSA gmsa-msapipe (WD-159, WD-160).",
+    "Get-MsaNameSuggestion prints every name a request needs (account, retriever group, SPNs, the future Entra name, the tags); -CheckForest looks up clashes read only, and the checker names the expected name when it refuses one.",
 ]
 # WD-174's layers.
 ENFORCEMENT = [
@@ -177,7 +178,7 @@ ASSUMPTION = ("Assumption: <agency>'s domain controllers run Windows Server 2016
               "The Day 2 read of the domain controllers confirms or corrects this.")
 
 OPEN_ITEMS = [
-    "The Change request kind (form 07) and Get-MsaNameSuggestion are pending approval in the request pack.",
+    "WD-185 (proposed): does gmsa-msapipe get three narrow rights for change requests (retriever-group membership in its own OU, servicePrincipalName and description on the service-account gMSAs), or do people keep sending those writes? And when a standard name is taken, the system's short name changes, never a number.",
     "Custom security attributes in the GCC tenant: the tenant check hasn't been run (WD-176).",
     "SailPoint configuration: the request form's rules, the Access Request Submitted workflow and the daily saved search are to configure or build; the search's syntax for a name pattern isn't verified [16].",
     "ServiceNow: the change model's required fields and the data policy are to configure [16].",
@@ -192,6 +193,7 @@ DECISIONS_REQUESTED = [
     ("Authorizing official", "Accept the design for production at <agency>: gMSAs now, dMSAs when the domain controllers reach Windows Server 2025."),
     ("Change advisory board", "Approve the one-time setup as a standard change: <service-account-ou>, <holding-ou>, DL-gMSA-Creators and its delegated right, gmsa-msapipe, and the KDS root key if the forest has none."),
     ("Change advisory board", "Approve the pilot: <pilot-workload> on <pilot-hosts>, with a 30-day parallel run and the backout triggers below (WD-124, WD-150)."),
+    ("Authorizing official", "Decide WD-185: three narrow delegated rights for gmsa-msapipe so the pipeline sends change requests' writes, or people keep sending them."),
     ("Both", "Agree the first wave, <first-wave-systems>, to follow a clean pilot."),
 ]
 BACKOUT = ("Backout triggers (WD-150): the service fails to start or the application's test fails; Kerberos errors to the service after the SPN move; "
@@ -285,7 +287,7 @@ SLIDES = [
      "notes": "A request starts in the agency's system access management tool. SailPoint approves it. ServiceNow records the change, and it can't move to Implement without the SailPoint request and the account's name and system. Then the pipeline, running as its own gMSA, applies the Chapter 06 plan that was approved by its hash. The hosts install and test the account, and Group Policy restricts it. Finally SailPoint aggregates it, and its two owners certify it on its tier's cadence."},
     {"title": "The lifecycle",
      "table": (["Event", "Who runs it", "Form"], [(r[0], r[2], r[3]) for r in LIFECYCLE]),
-     "notes": "Every event in an account's life has a form and a runner. The pipeline adds a gMSA; a Domain Admin creates a dMSA, and only to supersede an existing account. Changes to hosts, SPNs, the tier or the end date use a Change request type that is pending approval in the request pack. Migrations take one of three paths. Deletes are always run by a person, 90 days after the disable. And the owners attest on the tier's cadence: quarterly, twice a year, or annually."},
+     "notes": "Every event in an account's life has a form and a runner. The pipeline adds a gMSA; a Domain Admin creates a dMSA, and only to supersede an existing account. Changes to hosts, SPNs, the tier or the end date use the request pack's Change request, form 07; a person sends those writes until draft decision WD-185 is decided. Migrations take one of three paths. Deletes are always run by a person, 90 days after the disable. And the owners attest on the tier's cadence: quarterly, twice a year, or annually."},
     {"title": "One naming standard, enforced in five places",
      "table": (["Where", "What it enforces"], [(e[0], e[1].split(";")[0]) for e in ENFORCEMENT]),
      "notes": "Every name is gmsa or dmsa, then the system's short name, with a role suffix only when one system needs more than one account, and fifteen characters or fewer. Decision WD-174 enforces that in five places: the request form, a workflow before any approver sees the request, the ServiceNow change record, a daily SailPoint search, and Chapter 12's reconciliation as the backstop. ServiceNow's required fields record completeness; they aren't an approval."},
@@ -309,12 +311,12 @@ SLIDES = [
      "notes": "Three prerequisites matter most. The forest needs exactly one KDS root key, at least ten hours old. A dMSA needs at least one Windows Server 2025 domain controller that the hosts can find, and Learn says extending the schema isn't enough; every host that uses it must run 2025 too. Our assumed baseline is Windows Server 2016 with 2019 as the minimum, so the proposal is gMSAs now and dMSAs later. Everything in the cloud stays in our GCC Moderate tenant."},
     {"title": "Open items and next steps",
      "bullets": [
-         "Pending approval: the Change request kind (form 07) and Get-MsaNameSuggestion.",
+         "To decide: WD-185, the pipeline's rights for change requests, and the rule for a name that's taken.",
          "Not yet run: the GCC tenant check for custom security attributes (WD-176).",
          "To configure: SailPoint's form rules, workflow and daily search; ServiceNow's required fields.",
          "dMSAs are read by Chapter 12 from AD: SailPoint's connector names gMSAs, not dMSAs.",
          "Owners needed for the Attribute Definition and Attribute Assignment Administrator roles.",
          "Next: approve the setup and the pilot; start in the test domain.",
      ],
-     "notes": "A few things are still open. The Change request type and the name suggester are pending approval. The GCC tenant check for custom security attributes hasn't run. SailPoint's form rules, workflow and daily search, and ServiceNow's required fields, still have to be configured. SailPoint's connector reaches gMSAs but not dMSAs, so Chapter 12 covers those. And the attribute administrator roles need owners. Next step: approve the setup and the pilot, and we start in the test domain."},
+     "notes": "A few things are still open. Draft decision WD-185 asks whether the pipeline gets three narrow rights to send change requests' writes, and sets the rule for a name that's already taken. The GCC tenant check for custom security attributes hasn't run. SailPoint's form rules, workflow and daily search, and ServiceNow's required fields, still have to be configured. SailPoint's connector reaches gMSAs but not dMSAs, so Chapter 12 covers those. And the attribute administrator roles need owners. Next step: approve the setup and the pilot, and we start in the test domain."},
 ]

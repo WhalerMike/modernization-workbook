@@ -72,7 +72,7 @@ The instance, its object store and its runners are on premises, inside the agenc
 |---|---|---|---|---|
 | 1 | The requirement that names GitHub, recorded with WD-186 | Program steward | The decision to build | Before Step 1 |
 | 2 | The GitHub Enterprise license file, sized to the unique users | Procurement, with GitHub | The instance | Step 3 |
-| 3 | A Windows Server 2022 Datacenter host that meets Hyper-V's hardware requirements, in its own OU | Infrastructure | The host | Step 1 |
+| 3 | A Windows Server 2022 Datacenter host with the hardware Hyper-V needs (Step 1), in its own OU | Infrastructure | The host | Step 1 |
 | 4 | Address, DNS name `github.fmp.corp.contoso.com` and a TLS certificate for it from the enterprise CA | Network; PKI ([Book 07](../b07-pki/index.md)) | The instance | Steps 2, 3 |
 | 5 | An Entra enterprise application from the gallery, SCIM provisioning, and a Conditional Access policy requiring MFA for it | Identity (Cloud Application Administrator; Conditional Access Administrator) | Sign-in | Step 4 |
 | 6 | An S3-compatible bucket and an access key, over TLS, inside the boundary | Storage | Actions | Step 5 |
