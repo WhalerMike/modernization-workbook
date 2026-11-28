@@ -235,7 +235,7 @@ endModule(SC);
     "$ python deploy/evidence.py check --settings $S",
     "OK   R-PF-1   preflight  KSI-CMT-VTD, KSI-CMT-LMC                 001-preflight.json",
     "OK   R-PF-2   preflight  KSI-IAM-SNU, KSI-IAM-ELP                 001-preflight.json",
-    "MISS R-HR-1   hr         KSI-IAM-AAM   002-hr.json  (only 'recorded' entries: the step has no passing record) ...",
+    "MISS R-HR-1   hr         -   002-hr.json  (only 'recorded' entries: the step has no passing record) ...",
     "evidence check: 2 of 17 requirement rows evidenced for test/CHG-TEST-0101; FAIL; ...",
     "$ (cd $E/evidence && sha256sum -c SHA256SUMS)",
     "001-preflight.json: OK ... 007-smoke.json: OK",

@@ -371,7 +371,7 @@ Get-DrMembers -Population $pop -Rule '(user.accountEnabled -eq true) -and (user.
 
 From Lab 1 of [Chapter 04 — Dynamic Rules as Code](../b19-developer-workbook/04-dynamic-rules-as-code.md), run on the kit's fixtures ([the same output as text](https://github.com/WhalerMike/modernization-workbook/blob/main/data/kit-captures/adm/04-2.txt)); the lab's earlier steps come first.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 AC-2, AC-3, CM-3(2); FedRAMP 20x KSIs KSI-IAM-AAM, KSI-IAM-ELP, KSI-CMT-VTD (step `R-DG-1` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/deploy/requirements.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 AC-2, AC-3, CM-3(2); FedRAMP 20x KSIs KSI-IAM-ELP, KSI-CMT-VTD (step `R-DG-1` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/deploy/requirements.json)).
 
 :::
 

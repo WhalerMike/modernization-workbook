@@ -54,7 +54,7 @@ Every step below has a requirements table: the requirement it supports, what the
 
 **What the KSI column means.** Key Security Indicators are FedRAMP 20x indicators for **cloud service providers**, each with its related SP 800-53 controls.[^c10-ksi] The agency authorizes its own system. It lines its evidence up with what its providers report against the KSIs; it doesn't report KSIs itself ([Book 00, Appendix B](../b00-orientation/appendix-b-engagement-archetype.md)). The KSI IDs in the tables are the ones this workbook already maps to the same controls: [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md), which reads FedRAMP's related-control lists, [Book 13, Chapter 04](../b13-governance/04-change-control-and-provenance.md), [Book 04, Chapter 10](../b04-access/10-access-as-code-and-evidence.md) and [Book 02, Chapter 10](../b02-identity/10-migrating-and-governing.md). No new KSI ID is introduced here.
 
-**The evidence is produced, not only named.** The rows live in [`deploy/requirements.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/deploy/requirements.json), and `evidence.py table` prints the tables below from it. Each step leaves an **evidence record** in the stage's `evidence/` folder: a JSON file with the time, the stage, the change record, the command, the result, the SHA-256 of each file it cites, and the controls, mandates and KSI IDs of the step's rows. `preflight.py`, `smoke_test.py` and `rollback.py` write theirs; the other steps end with an `evidence.py add` command. Each write refreshes `evidence/SHA256SUMS`, in the format `sha256sum -c` reads, as the drift pipeline's packager does ([Chapter 09](09-drift-pipelines-and-evidence.md#the-evidence-package)). `evidence.py check` then says whether every row of the stage has a passing record whose files still match, and production's pre-flight check refuses to promote without a passing check from the test stage.
+**The evidence is produced, not only named.** The rows live in [`deploy/requirements.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/deploy/requirements.json), and `evidence.py table` prints the tables below from it. Each step leaves an **evidence record** in the stage's `evidence/` folder: a JSON file with the time, the stage, the change record, the command, the result, the SHA-256 of each file it cites, and the controls, mandates and KSI IDs of the step's rows. `preflight.py`, `smoke_test.py` and `rollback.py` write theirs; the other steps end with an `evidence.py add` command. Each write refreshes `evidence/SHA256SUMS`, in the format `sha256sum -c` reads, as the drift pipeline's packager does ([Chapter 09](09-drift-pipelines-and-evidence.md#the-evidence-package)). `evidence.py check` then says whether every row of the stage has a passing record whose files still match, and production's pre-flight check refuses to promote without a passing check from the test stage. A row whose evidence supports AC-2 alone shows no KSI (—): [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) lists AC-2(2), AC-2(3) and AC-2(13) among KSI-IAM-AAM's related controls, not AC-2, so the leaver row pairs it with AC-2(3).
 
 ## Placeholders {#placeholders}
 
@@ -355,9 +355,9 @@ OK   R-PF-1   preflight  KSI-CMT-VTD, KSI-CMT-LMC                 001-preflight.
 OK   R-PF-2   preflight  KSI-IAM-SNU, KSI-IAM-ELP                 001-preflight.json
 MISS R-BL-1   baseline   KSI-CMT-RMV, KSI-MLA-EVC, KSI-SVC-ACM    -  (no evidence record for this step)
 MISS R-BL-2   baseline   KSI-IAM-ELP                              -  (no evidence record for this step)
-MISS R-HR-1   hr         KSI-IAM-AAM                              002-hr.json  (only 'recorded' entries: the step has no passing record)
+MISS R-HR-1   hr         -                                        002-hr.json  (only 'recorded' entries: the step has no passing record)
 MISS R-HR-2   hr         KSI-CMT-VTD, KSI-PIY-GIV                 002-hr.json  (only 'recorded' entries: the step has no passing record)
-MISS R-DG-1   rules      KSI-IAM-AAM, KSI-IAM-ELP, KSI-CMT-VTD    003-rules.json  (only 'recorded' entries: the step has no passing record)
+MISS R-DG-1   rules      KSI-IAM-ELP, KSI-CMT-VTD                 003-rules.json  (only 'recorded' entries: the step has no passing record)
 MISS R-LCW-1  lcw        KSI-IAM-AAM                              -  (no evidence record for this step)
 MISS R-GPO-1  gpo        KSI-CMT-LMC, KSI-CMT-RMV, KSI-SVC-ACM    004-gpo.json  (only 'recorded' entries: the step has no passing record)
 MISS R-GPO-2  gpo        KSI-PIY-GIV                              004-gpo.json  (only 'recorded' entries: the step has no passing record)
@@ -481,7 +481,7 @@ python "$env:ADM_DEPLOY/evidence.py" add --settings $env:ADM_SETTINGS --step bas
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| AC-2 Account Management | Creates and updates accounts only from HR records, five first, through the middleware's checks | KSI-IAM-AAM | hr-dryrun and batch provenance.json, apply-results.json, the provisioning log extract |
+| AC-2 Account Management | Creates and updates accounts only from HR records, five first, through the middleware's checks | — | hr-dryrun and batch provenance.json, apply-results.json, the provisioning log extract |
 | CM-3(2); CM-8 System Component Inventory | Dry run before sending; every record matched on the person key or quarantined | KSI-CMT-VTD, KSI-PIY-GIV | smoke-hr-dryrun/smoke-report.json (SM-07, SM-08) |
 
 : Requirements, KSIs and evidence for this step {.striped .hover}
@@ -558,7 +558,7 @@ python "$ADM_DEPLOY/evidence.py" add --settings "$ADM_SETTINGS" --step hr --comm
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| AC-2; AC-3; CM-3(2) | Groups created paused, every rule tested against named users before processing starts | KSI-IAM-AAM, KSI-IAM-ELP, KSI-CMT-VTD | dr-check-results.json, dr-evaluate-differences.txt (empty) |
+| AC-2; AC-3; CM-3(2) | Groups created paused, every rule tested against named users before processing starts | KSI-IAM-ELP, KSI-CMT-VTD | dr-check-results.json, dr-evaluate-differences.txt (empty) |
 
 : Requirements, KSIs and evidence for this step {.striped .hover}
 
@@ -626,7 +626,7 @@ python "$env:ADM_DEPLOY/evidence.py" add --settings $env:ADM_SETTINGS --step rul
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| AC-2 Account Management (leaver first) | The leaver workflow is created disabled, checked, and run on demand for one user | KSI-IAM-AAM | lcw-workflow.json, lcw-run.json |
+| AC-2 Account Management; AC-2(3) Disable Accounts (leaver first) | The leaver workflow is created disabled, checked, and run on demand for one user | KSI-IAM-AAM | lcw-workflow.json, lcw-run.json |
 
 : Requirements, KSIs and evidence for this step {.striped .hover}
 
@@ -1187,7 +1187,7 @@ Run these test-stage steps once, with `production.json` loaded and no `--wave`:
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| CM-3; AC-2; CM-6 | Each wave by attribute query, leaver first, smoke-tested before the next | KSI-CMT-LMC, KSI-IAM-AAM, KSI-SVC-ACM | smoke-wave-*/smoke-report.json per wave |
+| CM-3; AC-2; CM-6 | Each wave by attribute query, leaver first, smoke-tested before the next | KSI-CMT-LMC, KSI-SVC-ACM | smoke-wave-*/smoke-report.json per wave |
 
 : Requirements, KSIs and evidence for this step {.striped .hover}
 

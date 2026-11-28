@@ -276,9 +276,9 @@ Prefer Git Bash? Every step uses PowerShell variables or commands, so type `pwsh
    OK   R-PF-2   preflight  KSI-IAM-SNU, KSI-IAM-ELP                 001-preflight.json
    MISS R-BL-1   baseline   KSI-CMT-RMV, KSI-MLA-EVC, KSI-SVC-ACM    -  (no evidence record for this step)
    MISS R-BL-2   baseline   KSI-IAM-ELP                              -  (no evidence record for this step)
-   MISS R-HR-1   hr         KSI-IAM-AAM                              002-hr.json  (only 'recorded' entries: the step has no passing record)
+   MISS R-HR-1   hr         -                                        002-hr.json  (only 'recorded' entries: the step has no passing record)
    MISS R-HR-2   hr         KSI-CMT-VTD, KSI-PIY-GIV                 002-hr.json  (only 'recorded' entries: the step has no passing record)
-   MISS R-DG-1   rules      KSI-IAM-AAM, KSI-IAM-ELP, KSI-CMT-VTD    003-rules.json  (only 'recorded' entries: the step has no passing record)
+   MISS R-DG-1   rules      KSI-IAM-ELP, KSI-CMT-VTD                 003-rules.json  (only 'recorded' entries: the step has no passing record)
    MISS R-LCW-1  lcw        KSI-IAM-AAM                              -  (no evidence record for this step)
    MISS R-GPO-1  gpo        KSI-CMT-LMC, KSI-CMT-RMV, KSI-SVC-ACM    004-gpo.json  (only 'recorded' entries: the step has no passing record)
    MISS R-GPO-2  gpo        KSI-PIY-GIV                              004-gpo.json  (only 'recorded' entries: the step has no passing record)

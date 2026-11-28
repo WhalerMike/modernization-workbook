@@ -310,7 +310,7 @@ Every value that differs between environments lives in the settings file, and th
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| AC-2, account management (G1: one writer per state) | PF-03: the writer register passes WR-01 to WR-09 | KSI-IAM-AAM | `preflight-*.json`; `preflight/findings.json` |
+| AC-2, account management (G1: one writer per state) | PF-03: the writer register passes WR-01 to WR-09 | — | `preflight-*.json`; `preflight/findings.json` |
 | AC-5 and AC-6, separation of duties and least privilege | PF-02: every runbook role is a PIM eligibility, not a standing assignment; the reader identity holds only GET permissions | KSI-IAM-JIT, KSI-IAM-ELP | `preflight/exports/role-eligibility.json`; the reader app's permission list from `graph_export.py --list` |
 | CISA BOD 25-01, MS.AAD.7.5v1: highly privileged roles only through a privileged access management system | PF-02 | KSI-IAM-JIT | The same export; the tenant's ScubaGear report |
 | CM-3(2) and CM-6, changes tested and validated; settings verified | PF-04 and PF-05: jobs paused and schedules off before any change; PF-06 gates production on the test evidence | KSI-CMT-VTD, KSI-MLA-EVC | `preflight-*.json` with result `pass` |
@@ -605,7 +605,7 @@ The check reads one user per worker by `employeeId` (a filterable property),[^hw
 | AC-2, AC-2(1) and IA-4(4) (G2, G3) | The joiner's account exists disabled before day one and is enabled on day one, with the worker type from the record | KSI-IAM-AAM (AC-2); KSI-IAM-JIT (AC-2(1)) | `smoke-joiner-*.json`; `smoke-mover-*.json` (the joiner's day one) |
 | IA-5, authenticator management (G3: the Temporary Access Pass bridge) | The pre-hire workflow issues the pass to the manager | KSI-IAM-APM | `smoke-joiner-*.json`; the pre-hire run in `exports/results/pre-hire.json` |
 | OMB M-22-09: enterprise identity drawn from HR | The account is made and changed only by the HR record through the middleware | KSI-IAM-AAM | The middleware's provenance and apply results; `smoke-joiner-*.json` |
-| PS-5 and AC-6 (G4) | The mover's organization code changes and the mover workflow completes | KSI-IAM-AAM, KSI-IAM-ELP | `smoke-mover-*.json` |
+| PS-5 and AC-6 (G4) | The mover's organization code changes and the mover workflow completes | KSI-IAM-ELP | `smoke-mover-*.json` |
 | PS-4 and AC-2(3) (G6) | The leaver is disabled, the leave date set, the leaver workflow completed | KSI-IAM-ELP (PS-4); KSI-IAM-AAM (AC-2(3)); KSI-IAM-JIT, KSI-IAM-SUS (both) | `smoke-leaver-*.json` |
 | CM-4(2), verification of controls after a change | Each phase is checked from a fresh read of the tenant | KSI-CMT-VTD | The three records, each with its `exports/` |
 
@@ -941,7 +941,7 @@ Run the same five deploy steps as Stage 1 (*Deploy*, steps 1 to 5), in the produ
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| AC-2, AC-2(1), PS-4 and PS-5 (G2 to G6) | Only the first department is in scope, and every worker in it is checked against the day's HR extract | KSI-IAM-AAM (AC-2); KSI-IAM-JIT (AC-2(1), PS-4); KSI-IAM-ELP (PS-4, PS-5); KSI-IAM-SUS (PS-4) | `smoke-scope-*.json` with `smoke-first-scope/expectations.json` |
+| AC-2, AC-2(1), PS-4 and PS-5 (G2 to G6) | Only the first department is in scope, and every worker in it is checked against the day's HR extract | KSI-IAM-JIT (AC-2(1), PS-4); KSI-IAM-ELP (PS-4, PS-5); KSI-IAM-SUS (PS-4) | `smoke-scope-*.json` with `smoke-first-scope/expectations.json` |
 | OMB M-22-09 | Production accounts come only from the HR feed through the middleware | KSI-IAM-AAM | `scim-first-scope/provenance.json` and `apply-results.json` |
 | CM-3(2) and CM-4(2) | Schedules go on only after a clean scope check; scopes are only widened | KSI-CMT-VTD | The `smoke-scope-*.json` record dated before the schedules went on; the audit log's workflow updates |
 

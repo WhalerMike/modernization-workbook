@@ -306,6 +306,19 @@ class NonSiteTasks(unittest.TestCase):
             self.assertEqual(cc.non_site_tasks(mods(path))["claims"], ["*"], path)
         self.assertIn("unit-tests", cc.non_site_tasks(mods("scripts/check_claims.py")))
 
+    def test_ksi_pairs_checks_changed_pages_configs_and_decks(self):
+        t = cc.non_site_tasks(mods("docs/books/b14-compliance/appendix-i-closing-a-systems-authorization.md",
+                                   "docs/books/b19-developer-workbook/_verification/10-x.md",
+                                   "examples/drift-pipeline/deploy/requirements.json",
+                                   "presentations/b02-identity-technical/build.js", "STATUS.md"))
+        self.assertEqual(t["ksi-pairs"], ["docs/books/b14-compliance/appendix-i-closing-a-systems-authorization.md",
+                                          "examples/drift-pipeline/deploy/requirements.json",
+                                          "presentations/b02-identity-technical/build.js"])
+        for path in ("scripts/check_ksi_pairs.py", "data/ksi-pairs-baseline.txt",
+                     "docs/books/b13-governance/appendix-a-requirements-mapping.md"):
+            self.assertEqual(cc.non_site_tasks(mods(path))["ksi-pairs"], ["*"], path)
+        self.assertIn("unit-tests", cc.non_site_tasks(mods("scripts/check_ksi_pairs.py")))
+
     def test_claims_skips_deleted_files(self):
         self.assertNotIn("claims", cc.non_site_tasks([Change("D", "docs/books/b02-identity/old.md")]))
 
