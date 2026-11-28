@@ -34,6 +34,7 @@ The project plan and the decisions the program has made.
 |---|---|
 | [Decision WD-177](../about/decision-register.md#wd-177) | The reference design for the authoritative repository host. |
 | [Decision WD-178](../about/decision-register.md#wd-178) | The standby model, cold by default with an opt-in hot standby. |
+| [Decision WD-186](../about/decision-register.md#wd-186) | Which Git server a requirement gets, and where build runners run. |
 
 : Plan {.striped .hover}
 
@@ -44,6 +45,7 @@ The implementation guides, the developer workbook and its code.
 | Page | What it is |
 |---|---|
 | [The Platform Host: An Implementation Guide](../books/guides/platform-host-implementation.md) | The build, milestone by milestone, the backup and restore, and the read-only interface check with real lab output. |
+| [GitHub Enterprise Server on Hyper-V: An Implementation Guide](../books/guides/github-enterprise-server-on-hyper-v.md) | GitHub Enterprise Server on Hyper-V with Windows self-hosted runners, where the requirement names GitHub on premises. |
 
 : Build {.striped .hover}
 

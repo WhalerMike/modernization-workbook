@@ -95,7 +95,7 @@
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="../topics/platform-host.html">Platform Host</a></p>
     <p class="nl-tile-desc">The program&#x27;s one governed server</p>
-    <p class="nl-tile-count">6 pages</p>
+    <p class="nl-tile-count">7 pages</p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="../topics/information-protection.html">Information Protection</a></p>

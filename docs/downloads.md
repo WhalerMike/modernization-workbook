@@ -211,6 +211,7 @@ To get one chapter, open it and choose **Download (Word): this page** under its 
 | [Implementing Book 08 on Infoblox NIOS](books/guides/infoblox-nios-implementation.md) | [infoblox-nios-implementation-guide.docx](../downloads/infoblox-nios-implementation-guide.docx) |
 | [Information Protection with Microsoft Purview: An Implementation Guide](books/guides/information-protection-implementation.md) | [information-protection-implementation-guide.docx](../downloads/information-protection-implementation-guide.docx) |
 | [The Platform Host: An Implementation Guide](books/guides/platform-host-implementation.md) | [platform-host-implementation-guide.docx](../downloads/platform-host-implementation-guide.docx) |
+| [GitHub Enterprise Server on Hyper-V: An Implementation Guide](books/guides/github-enterprise-server-on-hyper-v.md) | [github-enterprise-server-on-hyper-v-guide.docx](../downloads/github-enterprise-server-on-hyper-v-guide.docx) |
 | [Privileged Access: An Implementation Guide](books/guides/privileged-access-implementation.md) | [privileged-access-implementation-guide.docx](../downloads/privileged-access-implementation-guide.docx) |
 | [Provider Notices: An Implementation Guide](books/guides/provider-notices-implementation.md) | [provider-notices-implementation-guide.docx](../downloads/provider-notices-implementation-guide.docx) |
 | [Requesting a Managed Service Account](books/guides/msa-request-pack.md) | [msa-request-pack-guide.docx](../downloads/msa-request-pack-guide.docx) |

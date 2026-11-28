@@ -223,6 +223,8 @@ website:
             text: "Guide: Daily Checks Dashboard"
           - href: docs/books/guides/platform-host-implementation.md
             text: "Guide: The Platform Host"
+          - href: docs/books/guides/github-enterprise-server-on-hyper-v.md
+            text: "Guide: GitHub Enterprise Server on Hyper-V"
           - href: docs/books/guides/zero-trust-assessment-implementation.md
             text: "Guide: Zero Trust Assessment Implementation"
           - href: docs/books/guides/ansible-configuration-automation.md
@@ -714,6 +716,7 @@ website:
             - docs/books/guides/global-secure-access-implementation.md
             - docs/books/guides/daily-checks-dashboard-implementation.md
             - docs/books/guides/platform-host-implementation.md
+            - docs/books/guides/github-enterprise-server-on-hyper-v.md
             - docs/books/guides/zero-trust-assessment-implementation.md
             - docs/books/guides/ansible-configuration-automation.md
             - docs/books/guides/effective-meetings.md

@@ -902,6 +902,31 @@
    "featured": false
   },
   {
+   "id": "docs/books/guides/github-enterprise-server-on-hyper-v.md",
+   "type": "Implementation guide",
+   "title": "GitHub Enterprise Server on Hyper-V: An Implementation Guide",
+   "description": "An implementation guide for the case where the requirement is GitHub, on premises (WD-186): GitHub Enterprise Server as a Hyper-V virtual machine on a Windows Server 2022 host, signed into through Microsoft Entra ID, with GitHub Actions…",
+   "url": "docs/books/guides/github-enterprise-server-on-hyper-v.html",
+   "count": 6,
+   "unit": "steps",
+   "reading_minutes": 18,
+   "reading_source": "estimate",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Intermediate",
+   "level_source": "audience",
+   "roles": [
+    "Identity engineer"
+   ],
+   "topics": [
+    "Entra ID",
+    "Active Directory"
+   ],
+   "status": "Draft",
+   "family": "github-enterprise-server-on-hyper-v",
+   "featured": false
+  },
+  {
    "id": "docs/books/guides/global-secure-access-implementation.md",
    "type": "Implementation guide",
    "title": "Global Secure Access & Zero Trust Network Engineering: An Implementation Guide",
@@ -1259,7 +1284,7 @@
    "url": "docs/books/guides/platform-host-implementation.html",
    "count": 8,
    "unit": "steps",
-   "reading_minutes": 38,
+   "reading_minutes": 43,
    "reading_source": "estimate",
    "videos": 0,
    "video_minutes": 0,
@@ -1981,7 +2006,7 @@
    "url": "docs/books/b10-cloud-boundary/index.html",
    "count": 13,
    "unit": "chapters",
-   "reading_minutes": 251,
+   "reading_minutes": 252,
    "reading_source": "estimate",
    "videos": 3,
    "video_minutes": 56,

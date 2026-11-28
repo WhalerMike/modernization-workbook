@@ -662,6 +662,11 @@ bundles:
     subtitle: "Federal Modernization Workbook companion guide"
     root: docs/books/guides
     pages: [platform-host-implementation.md]
+  - output: github-enterprise-server-on-hyper-v-guide.docx
+    title: "GitHub Enterprise Server on Hyper-V: An Implementation Guide"
+    subtitle: "Federal Modernization Workbook companion guide"
+    root: docs/books/guides
+    pages: [github-enterprise-server-on-hyper-v.md]
   - output: defender-xdr-implementation-guide.docx
     title: "Defender XDR Engineering & Operations: An Implementation Guide"
     subtitle: "Federal Modernization Workbook companion guide"

@@ -2203,6 +2203,12 @@
    "title": "Endpoints"
   }
  ],
+ "docs/books/guides/github-enterprise-server-on-hyper-v.md": [
+  {
+   "id": "platform-host",
+   "title": "Platform Host"
+  }
+ ],
  "docs/books/guides/global-secure-access-implementation.md": [
   {
    "id": "global-secure-access",
