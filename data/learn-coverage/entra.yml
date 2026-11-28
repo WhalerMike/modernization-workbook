@@ -11850,6 +11850,7 @@ pages:
   - docs/books/b04-access/_verification/05-applications-and-workload-identities.md
   - docs/books/guides/service-account-migration.md
   - docs/books/guides/snow-sailpoint-integration-kit.md
+  - docs/books/guides/snow-sailpoint-vendor-setup.md
   - docs/books/guides/ttm-servicenow-sailpoint.md
   - docs/images/learn/entra-identity-platform-how-to-add-credentials/snapshot.json
 - path: docs/identity-platform/how-to-add-redirect-uri.md
@@ -12780,6 +12781,8 @@ pages:
   coverage: cited
   note: ''
   cited_by:
+  - docs/books/guides/snow-sailpoint-vendor-setup.md
+  - docs/images/learn/entra-identity-platform-quickstart-configure-app-access-web-apis/snapshot.json
   - docs/project-plans/developer-workbooks/hr-driven-identity/08-deploying-to-test-and-production.md
 - path: docs/identity-platform/quickstart-configure-app-expose-web-apis.md
   url: https://learn.microsoft.com/entra/identity-platform/quickstart-configure-app-expose-web-apis
@@ -12932,11 +12935,12 @@ pages:
   ms_date: '2026-05-14'
   ms_topic: how-to
   description: Learn how to register your app in Microsoft Entra ID and configure it for single-tenant or multitenant use.
-  coverage: covered-uncited
+  coverage: cited
   note: 'App registration vs service principal, tenancy and inventory: Book 04 Ch05'
   workbook:
   - docs/books/b04-access/05-applications-and-workload-identities.md
-  cited_by: []
+  cited_by:
+  - docs/books/guides/snow-sailpoint-vendor-setup.md
 - path: docs/identity-platform/quickstart-single-page-app-sign-in.md
   url: https://learn.microsoft.com/entra/identity-platform/quickstart-single-page-app-sign-in
   title: Quickstart - Sign in users in a single-page app (SPA) and call the Microsoft Graph API
@@ -22319,7 +22323,9 @@ pages:
   - docs/books/b04-access/04-privileged-roles-and-tiers.md
   - docs/books/b04-access/05-applications-and-workload-identities.md
   - docs/books/b04-access/06-who-decides-access.md
+  - docs/books/guides/snow-sailpoint-vendor-setup.md
   - docs/books/guides/ttm-task-catalog.md
+  - docs/images/learn/identity-enterprise-apps-grant-admin-consent/snapshot.json
   - docs/training/ms-automation-foundations.md
 - path: docs/identity/enterprise-apps/grant-consent-single-user.md
   url: https://learn.microsoft.com/entra/identity/enterprise-apps/grant-consent-single-user

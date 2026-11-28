@@ -717,6 +717,11 @@ bundles:
     subtitle: "Federal Modernization Workbook companion guide"
     root: docs/books/guides
     pages: [snow-sailpoint-integration-kit.md]
+  - output: snow-sailpoint-vendor-setup-guide.docx
+    title: "ServiceNow and SailPoint, Click by Click: The Vendor Setup"
+    subtitle: "Federal Modernization Workbook companion guide"
+    root: docs/books/guides
+    pages: [snow-sailpoint-vendor-setup.md]
   - output: ttm-servicenow-sailpoint-guide.docx
     title: "Ticket-to-Machine on ServiceNow and SailPoint: An Example Implementation Guide"
     subtitle: "Federal Modernization Workbook companion guide"
