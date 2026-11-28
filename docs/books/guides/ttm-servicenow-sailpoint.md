@@ -316,7 +316,7 @@ This gate closes gaps 2 and 4 on paper before anything is connected. Every later
 
 Loop steps 1 and 2 for identity: SailPoint reads the sources, and the kit measures how far the directory is from HR before anything is fixed.
 
-**Prerequisites.** Gate 2 passed; the integration identities from Gate 1 in place with read permissions only.
+**Prerequisites.** Gate 2 passed; the integration identities from Gate 1 in place with read permissions only. Each screen, field and button the vendors document for these steps is in [Part A of the vendor setup guide](snow-sailpoint-vendor-setup.md#part-a).
 
 ### Steps
 
@@ -367,7 +367,7 @@ Loop steps 1 and 2 for identity: SailPoint reads the sources, and the kit measur
 
 Loop step 3: every drift event, request and residual manual step arrives in ServiceNow as a typed task with an owner, a clock and a severity, through one front door ([Book 13, Chapter 10](../b13-governance/10-ticket-to-machine.md#how-the-service-desk-fits)).
 
-**Prerequisites.** Gate 3 passed; the ServiceNow instance's state model and assignment groups agreed.
+**Prerequisites.** Gate 3 passed; the ServiceNow instance's state model and assignment groups agreed. Each screen, field and button the vendors document for these steps is in [Part B of the vendor setup guide](snow-sailpoint-vendor-setup.md#part-b).
 
 ### Steps
 
@@ -421,7 +421,7 @@ CM-3(1), automated documentation, notification and prohibition of changes, is wh
 
 Loop step 4: the ticket authorizes a machine. The fix runs through a connector under a service identity; a person's role stops at approval, except in the declared-exception lane.
 
-**Prerequisites.** Gate 4 passed; Gate 2's lanes in the record. The kit's Pass 1 doesn't actuate anything, so this gate is configuration of the products themselves.
+**Prerequisites.** Gate 4 passed; Gate 2's lanes in the record. The kit's Pass 1 doesn't actuate anything, so this gate is configuration of the products themselves. Each screen, field and button the vendors document for these steps is in [Part C of the vendor setup guide](snow-sailpoint-vendor-setup.md#part-c).
 
 ### Steps
 

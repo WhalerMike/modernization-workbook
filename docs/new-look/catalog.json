@@ -1224,6 +1224,33 @@
    "featured": false
   },
   {
+   "id": "docs/books/guides/snow-sailpoint-vendor-setup.md",
+   "type": "Implementation guide",
+   "title": "ServiceNow and SailPoint, Click by Click: The Vendor Setup",
+   "description": "Every screen, field and button the vendors document for connecting SailPoint's sources, opening ServiceNow's front door, actuating, and running the managed service account request, in the order a build team does them",
+   "url": "docs/books/guides/snow-sailpoint-vendor-setup.html",
+   "count": null,
+   "unit": "steps",
+   "reading_minutes": 46,
+   "reading_source": "estimate",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Advanced",
+   "level_source": "audience",
+   "roles": [
+    "Identity engineer",
+    "Cloud and platform engineer",
+    "Developer"
+   ],
+   "topics": [
+    "Non-person identity",
+    "ServiceNow and automation"
+   ],
+   "status": "Not tracked",
+   "family": "snow-sailpoint-vendor-setup",
+   "featured": false
+  },
+  {
    "id": "docs/books/guides/daily-checks-dashboard-implementation.md",
    "type": "Implementation guide",
    "title": "The Daily Checks on One Dashboard: An Implementation Guide",
