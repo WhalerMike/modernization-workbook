@@ -31,10 +31,10 @@ This module comes after Modules 4 to 6 because the path follows the gates: Chapt
 
 | Requirement | KSI | Evidence the ISSO keeps |
 |---|---|---|
-| AC-2; PS-4 Personnel Termination: the callback reports what really happened, at once, and a repeat delivery has one effect | KSI-IAM-AAM | The task processing result in Lifecycle Workflows |
+| AC-2; PS-4 Personnel Termination: the callback reports what really happened, at once, and a repeat delivery has one effect | — | The task processing result in Lifecycle Workflows |
 | CM-3(2): the program's definition passes, and retries that reach the timeout are refused | KSI-CMT-VTD | The pull request's check run |
 | CM-2; CM-6; AC-3: the deployment pieces are built from the reviewed registry, SAS off and proof-of-possession on | KSI-CMT-RMV; KSI-IAM-SNU | The repository and the deployment record |
-| CM-6; PS-4; AC-2: the extension read back matches the registry, and the leaver blocks before the custom task | KSI-MLA-EVC; KSI-IAM-AAM | The check output, filed with the change |
+| CM-6; PS-4; AC-2(3) Disable Accounts: the extension read back matches the registry, and the leaver blocks before the custom task | KSI-MLA-EVC; KSI-IAM-AAM | The check output, filed with the change |
 | AC-6: the callback identity holds no tenant-wide Lifecycle Workflows permission | KSI-IAM-ELP; KSI-IAM-SNU | The extension's `authorizedApps`, and the check output |
 | AU-12 Audit Record Generation; AC-2: an on-demand run completes, and run history holds no personal data (Lab 2) | KSI-MLA-LET | The Logic App run history and the task processing result |
 

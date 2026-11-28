@@ -331,7 +331,7 @@ The mapping is the program's. The controls are NIST SP 800-53 Rev. 5; the indica
 | Requirement | What this appendix contributes | FedRAMP 20x indicator |
 |---|---|---|
 | CM-8 (System Component Inventory) | The relying-party and claim-rule inventory, committed to Git | `KSI-PIY-GIV`, Generating Inventories |
-| AC-2 (Account Management), AC-3 (Access Enforcement) | Issuance authorization rules become assignments and Conditional Access, reviewed with every other application | `KSI-IAM-AAM`, Automating Account Management; `KSI-IAM-ELP`, Ensuring Least Privilege |
+| AC-2 (Account Management), AC-3 (Access Enforcement) | Issuance authorization rules become assignments and Conditional Access, reviewed with every other application | `KSI-IAM-ELP`, Ensuring Least Privilege |
 | IA-2 (Identification and Authentication) | Sign-in moves to Entra ID, under the phishing-resistant authentication strengths; the farm no longer vouches for MFA | `KSI-IAM-APM`, Adopting Passwordless Methods |
 | AU-2 (Event Logging), AU-6 (Audit Record Review) | AD FS auditing on; monthly token-issuance counts; federation changes watched | `KSI-MLA-LET`, Logging Event Types; `KSI-MLA-RVL`, Reviewing Logs |
 

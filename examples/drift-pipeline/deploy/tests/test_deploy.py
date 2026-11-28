@@ -380,7 +380,11 @@ def test_requirements_use_only_ksis_the_workbook_cites():
              "KSI-SVC-ACM", "KSI-SVC-VRI", "KSI-PIY-GIV", "KSI-PIY-RIS", "KSI-CED-RAT", "KSI-INR-RIR"}
     rows = ev.requirements()
     assert {k for r in rows for k in r["ksis"]} <= cited
-    assert all(r["controls"] and r["ksis"] and r["evidence"] for r in rows)
+    assert all(r["controls"] and r["evidence"] for r in rows)
+    # Book 13, Appendix A pairs KSI-IAM-AAM with AC-2's enhancements (AC-2(3) here), never with AC-2 alone.
+    assert all("AC-2(3)" in r["controls"] for r in rows if "KSI-IAM-AAM" in r["ksis"])
+    by_id = {r["id"]: r for r in rows}
+    assert by_id["R-HR-1"]["ksis"] == [] and by_id["R-LCW-1"]["controls"] == ["AC-2", "AC-2(3)"]
     assert len({r["id"] for r in rows}) == len(rows)
 
 

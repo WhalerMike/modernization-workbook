@@ -99,12 +99,13 @@ Work stays at work: fill this in with your agency's own records and tools, never
 |---|---|---|
 | Task M-7, CA-6 | The disposal strategy, the final plans and the closing decision | — |
 | CA-3 | Each agreement's dated termination | — |
-| AC-2, IA-5 | The removal change records | KSI-IAM-AAM |
+| AC-2, IA-5 | The removal change records | — |
+| AC-2(3) | The disables in those records: accounts no longer needed are disabled before they're removed | KSI-IAM-AAM |
 | MP-6, SR-12 | Sanitization and disposal records | — |
 | CM-8, PM-5 | The retired configuration items and inventory entries | KSI-PIY-GIV |
-| CA-5, CA-7 | The closed POA&M items and the monitoring scope change | KSI-CMT-LMC |
+| CA-5, CA-7 | The closed POA&M items and the monitoring scope change | KSI-MLA-EVC (CA-7) |
 
-The evidence supports those controls; the assessor decides them. KSIs are FedRAMP's provider indicators, which an agency lines its own evidence up with.
+The evidence supports those controls; the assessor decides them. KSIs are FedRAMP's provider indicators, which an agency lines its own evidence up with. Each KSI is the one [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) pairs with the row's control: KSI-IAM-AAM with AC-2(3), not AC-2; KSI-MLA-EVC with CA-7, while CA-5 has no indicator and KSI-CMT-LMC goes with CA-7(4), risk monitoring, which this row doesn't name.
 
 ## What is requirement and what is design
 

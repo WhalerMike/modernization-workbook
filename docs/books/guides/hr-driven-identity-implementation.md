@@ -527,7 +527,7 @@ python tools/lcwext.py check-workflow config/integrations.json --name cms-revoca
 
 From Lab 1 of [Chapter 05 — Lifecycle Workflows Custom Extensions](../b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md), run on the kit's fixtures ([the same output as text](https://github.com/WhalerMike/modernization-workbook/blob/main/data/kit-captures/adm/05-10.txt)); the lab's earlier steps come first.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 AC-2; FedRAMP 20x KSIs KSI-IAM-AAM (step `R-LCW-1` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/deploy/requirements.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 AC-2, AC-2(3); FedRAMP 20x KSIs KSI-IAM-AAM (step `R-LCW-1` in [requirements.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/deploy/requirements.json)).
 
 :::
 

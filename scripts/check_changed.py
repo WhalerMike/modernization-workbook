@@ -321,6 +321,7 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
             add("zta-coverage", p)
         if p in ("scripts/check_changed.py", "scripts/check_evidence_maps.py", "scripts/check_neutrality.py",
                  "scripts/check_claims.py", "scripts/check_identifiers.py", "scripts/zta_coverage.py",
+                 "scripts/check_ksi_pairs.py",
                  "scripts/generate_revisions.py", "scripts/deck_assets.py", "scripts/command_reference.py",
                  "scripts/run_example_tests.py", ".github/workflows/pr-checks.yml",
                  "scripts/build_catalog.py", "data/catalog-overrides.yml") or p.startswith(("scripts/tests/", "docs/new-look/")):
@@ -352,6 +353,13 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
             add("identifiers", p)
     if any(p in ("scripts/check_identifiers.py", "scripts/check_claims.py") for p in every):
         tasks["identifiers"] = ["*"]                # the checker or its page scope changed: every page
+    import check_ksi_pairs
+    for p in live:
+        if check_ksi_pairs.in_scope(p):
+            add("ksi-pairs", p)
+    if any(p in ("scripts/check_ksi_pairs.py", check_ksi_pairs.BASELINE.as_posix(),
+                 check_ksi_pairs.SOURCE.as_posix()) for p in every):
+        tasks["ksi-pairs"] = ["*"]                  # the checker, its baseline or Book 13's table changed: every file
     return tasks
 
 
@@ -1167,6 +1175,11 @@ class Checker:
             every_page = t["identifiers"] == ["*"]
             steps.append(("Organization identifiers: tenant names and GUIDs" + (" (every page)" if every_page else f" ({len(t['identifiers'])} page(s))"),
                           self.simple([PY, "scripts/check_identifiers.py"] + ([] if every_page else t["identifiers"]))))
+        if "ksi-pairs" in t:
+            every_file = t["ksi-pairs"] == ["*"]
+            steps.append(("Control-to-KSI pairings follow Book 13, Appendix A"
+                          + (" (every file)" if every_file else f" ({len(t['ksi-pairs'])} file(s))"),
+                          self.simple([PY, "scripts/check_ksi_pairs.py", "--check"] + ([] if every_file else t["ksi-pairs"]))))
         if "example-tests" in t:
             every_kit = t["example-tests"] == ["*"]
             steps.append(("Example kit tests" + (" (every kit)" if every_kit else f" ({', '.join(t['example-tests'])})"),

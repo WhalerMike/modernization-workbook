@@ -44,9 +44,9 @@ Exit code 0: every step passed (or, in a fixture run, was recorded). 2: a step e
 
 | Step | Controls | KSIs |
 |---|---|---|
-| `start-kit` | CM-8, AC-2 | KSI-PIY-GIV, KSI-IAM-AAM |
+| `start-kit` | CM-8, AC-2 | KSI-PIY-GIV |
 | `non-person-identity` | AC-2, CM-8, IA-4, IA-5 | KSI-PIY-GIV, KSI-IAM-SNU |
-| `privileged-access` | AC-2, AC-6 | KSI-IAM-AAM, KSI-IAM-ELP |
+| `privileged-access` | AC-2, AC-6 | KSI-IAM-ELP |
 | `validation-kit` | CA-7 | KSI-MLA-EVC |
 | the environment profile | CM-8 | KSI-PIY-GIV |
 | the manifest | AU-9, CA-7 | KSI-MLA-OSM, KSI-MLA-EVC |
