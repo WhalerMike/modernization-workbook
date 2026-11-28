@@ -274,7 +274,7 @@ The pack's `proposal/` folder is a neutral proposal to take the standard into pr
 
 : The production proposal {.striped .hover}
 
-It proposes gMSAs now and dMSAs once the domain controllers reach Windows Server 2025: a dMSA needs at least one Windows Server 2025 domain controller that the hosts can discover, and every host that uses it on Windows Server 2025.[^mrp-dmsa-faq] The workbook assumes a Windows Server 2016 baseline with Windows Server 2019 as the minimum, so the Day 2 read of the domain controllers confirms or corrects that. A test OU inside the production domain is still production: every production write goes through the approved Chapter 06 plan ([WD-168](../../about/decision-register.md#wd-168)), so the script's one write runs only in a test domain. The Change request kind and the name suggester it describes are pending approval.
+It proposes gMSAs now and dMSAs once the domain controllers reach Windows Server 2025: a dMSA needs at least one Windows Server 2025 domain controller that the hosts can discover, and every host that uses it on Windows Server 2025.[^mrp-dmsa-faq] The workbook assumes a Windows Server 2016 baseline with Windows Server 2019 as the minimum, so the Day 2 read of the domain controllers confirms or corrects that. A test OU inside the production domain is still production: every production write goes through the approved Chapter 06 plan ([WD-168](../../about/decision-register.md#wd-168)), so the script's one write runs only in a test domain. It describes the [Change request](#changes) and the [name suggester](#names-suggester) as part of the solution, with draft decision [WD-185](../../about/decision-register.md#wd-185) still to decide who sends a change's writes.
 
 ## Using Copilot at work
 
