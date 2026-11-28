@@ -95,9 +95,7 @@
         "AC-6",
         "IA-5"
       ],
-      "ksis": [
-        "KSI-IAM-AAM"
-      ]
+      "ksis": []
     },
     "typed-change": {
       "controls": [
