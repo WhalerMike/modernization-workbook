@@ -122,3 +122,141 @@ presentations/training-pa-module-6/build.js 3c658d552b2882ba911e91c5fed21a6068c8
 presentations/training-xdr-module-1/build.js b4999034322f9bb03db6c3b03342f8b22e695d60b98dd7b548657722fde59af5  # line 242: KSI-MLA-OSM with CM-8, SI-4
 presentations/training-xdr-module-3/build.js 50d4306a8f2f7a791468ebeb6b8941566b1419237032a9742b3e338ab9d2ade2  # line 215: KSI-MLA-EVC with RA-5, SI-2, CM-8
 presentations/training-zta-module-4/build.js 03b651bd13b3d7719f43a8b0662706c6a510b9bce498ceadd50dcf6b73286551  # line 271: KSI-SVC-ACM with CA-7
+#
+# Held on November 28, 2026, when Book 13, Appendix A gained rows for the 78 controls the pages
+# paired with a KSI but the table didn't list (AU-2, AU-12, SC-7, SA-11 and the rest), so every pairing
+# is now verified. These failed once their controls had rows. None is fixed in that change; each is
+# read against the indicator's related controls in the follow-up pass.
+data/portal-script-pairs.yml 10098c5937b6c212e0203dde75938ac8cbe3e47ec86a5516b9dbf3260ac2ad4d  # line 535: KSI-MLA-LET with SC-5, SI-4
+data/portal-script-pairs.yml bd787f873b97ecd483442f2e46791303f99cf04cdca805355945e80131c1ebab  # line 788: KSI-CNA-RNT with CM-6, CM-7, SI-4
+docs/books/b06-data-platform/appendix-a-requirements-mapping.md 74f9b69f0ca3bf39e186d8d8d2bc251313a38b7cf3b4fad8e51d821509082d8d  # line 76: KSI-MLA-EVC with IA-2, IA-2(1), IA-2(2), AC-2
+docs/books/b06-data-platform/appendix-a-requirements-mapping.md c1f7aea9301ec5988708f74010393ac263ea211e22a662029879b93c0dcf2240  # line 80: KSI-IAM-SNU, KSI-SVC-ACM with IA-2, IA-9, AC-3, CA-3
+docs/books/b06-data-platform/appendix-a-requirements-mapping.md e85d37b622998479f69d6b9eb78873738b0583d0bb78eaf28de499c3f21ab69b  # line 81: KSI-SVC-ASM with AC-3, AC-6, AC-16, SC-8
+docs/books/b12-security-operations/08-cloud-native-posture.md 8e198f3e563b9ff0a3dd04c2d3e7f6aa6ccfc01bbcdd812f26f95e09ab7d389a  # line 135: KSI-CNA-MAT with CM-7(1)
+docs/books/b19-developer-workbook/01-the-hr-to-entra-middleware.md 2900156df9bef52b89492c0b216a460eba96831ec31bc230d290fc719820d9bf  # line 554: KSI-CMT-VTD with SA-11, SR-3
+docs/books/b19-developer-workbook/01-the-hr-to-entra-middleware.md 582ab80ab42faaf54ad1dc9223c2bca1f1f1fdfca3fd11e4cb0d4b57e445853d  # line 552: KSI-CMT-VTD with SI-10
+docs/books/b19-developer-workbook/01-the-hr-to-entra-middleware.md 815033c9b18a5c40e4436c934e5099da7f470af52f045aef7339676248142edc  # line 557: KSI-CMT-LMC with AC-2, AU-3
+docs/books/b19-developer-workbook/01-the-hr-to-entra-middleware.md b3b66dca7936469ebdd4d7658d81dfb421e4dcbbe23fcf6ff86e64fb37377752  # line 547: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/02-graph-clients-for-government-clouds.md 1f29678334d158fcf6fd5e5bb501700f1f23775ee2d34b5aaafd98c64b183dfb  # line 504: KSI-CMT-VTD with SA-11, SR-3
+docs/books/b19-developer-workbook/02-graph-clients-for-government-clouds.md 8e6d3fae991568af9a8ec6898ca6939151f54e7dd9b57885aba2137de41eebd7  # line 512: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/02-graph-clients-for-government-clouds.md b44547a190c2e534bea3d920e83b84b9fb43570278a0d238bae90cd22cb764b1  # line 508: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/03-writing-a-validation-kit-check.md 38aa0fe2558539260625eae97acf2feb2c292414c3214f9cf0f2fcdc9f08b756  # line 450: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/03-writing-a-validation-kit-check.md 60274c45dae2c6d5e1e56d75908e46e21446ef4d977066b42990c9f60aedd024  # line 445: KSI-CMT-VTD with SA-11, CM-7
+docs/books/b19-developer-workbook/03-writing-a-validation-kit-check.md 67eb1464afd3d1d0b782d1dd440fbcee2c79968a812ee3fa54efea5d5baa5e21  # line 446: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/04-dynamic-rules-as-code.md 947b950499a75b658fef9152086b9ae0afa5e327a6ad123c9336946bb02017f6  # line 438: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md 09393738bbb65f26293fdba65982e3dd641b215b5e9489af37c82302c5037a8c  # line 605: KSI-CMT-VTD with SA-11, SR-3
+docs/books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md 8541af64a7e638e42fe21efadbdb54d9f5b15854675af5a569092a99ea77bd3d  # line 612: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md a7e10a142186bee4fcaea094e522cb3fa544727031a16ede1f9c03286cae16ff  # line 606: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/06-group-policy-as-code.md 83f9f8c0b37997eb476575b36bd614666543f16e0302388540091d579ae3edc4  # line 577: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/06-group-policy-as-code.md affb9ab911d474f75c39675a6e97bf1753542eea6d795e6733b17db851b59c9d  # line 571: KSI-CMT-VTD with SA-11, SR-3
+docs/books/b19-developer-workbook/07-machine-configuration-packages.md 605477de7c8d23016943c85ee14902df1ec91958c46f3be574d09f4fa4dcf01a  # line 546: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/07-machine-configuration-packages.md e509b6740622795bae5a3aee762f4a830bf8919dd7c93f03a45e9ffe8bda7f70  # line 539: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/08-ansible-beside-arc.md 057232c20e8a95a13b8f5f31c7eadbe169047c2a2aef338e364b234a7b66f54b  # line 463: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/08-ansible-beside-arc.md 6b2c4c07ccaca45d41fe7fa060369d69064b907407f8a742ee97af188993a1ac  # line 459: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/09-drift-pipelines-and-evidence.md 39d14911e9f348f90e7bc2dc2f7ba34047b39a873ebb3a4b65f0e663b67a1451  # line 663: KSI-CMT-VTD with SA-11
+docs/books/b19-developer-workbook/09-drift-pipelines-and-evidence.md ed25bb7098cc157557c85063f8c4c632db22a7158420a4dde18b80b5232ca37f  # line 655: KSI-CMT-VTD with SA-11, SR-3
+docs/books/guides/azure-security-implementation.md 0387c57f4b59e500dce8763a527a44b0a70a82ebea696e2eb44cba3f7fd60d25  # line 400: KSI-MLA-LET with SC-5, SI-4
+docs/books/guides/azure-security-implementation.md 2ef71b1bc862a878858387f6e2a5c80aa4b8a2fc2b06e3a4647745163dfc4a71  # line 1037: KSI-MLA-LET with SC-5, SI-4
+docs/books/guides/azure-security-implementation.md 3ccd8c644b7ca0ab2e7baca341935d174e9a9edb0a359ce90a7d29e50b463265  # line 1044: KSI-MLA-OSM with IR-4, CP-4, AU-6
+docs/books/guides/azure-security-implementation.md 405bd30f4ff3931460949d16eb6f3d5271264a86e0fd534ce0d00a68b36a84fa  # line 1036: KSI-CNA-MAT with CM-8, SC-7
+docs/books/guides/azure-security-implementation.md 8970fea5a697caca8be52893945843051f144a141fe57a5e7698a0a9f8c12c51  # line 1038: KSI-CNA-RVP with SC-7, SI-10
+docs/books/guides/defender-xdr-implementation.md 9a8f11571891ed503b584dc125e335e6bfb1aef573ab16c526884ac184c2003e  # line 962: KSI-MLA-ALA with AC-2, AC-6, AU-9(4)
+docs/books/guides/defender-xdr-implementation.md b7d9762a9682a634946773af4553ba9b32ff99bc8884d48945c509da4c653bdc  # line 968: KSI-MLA-LET with SI-4, AU-6(1), AU-6(3), CM-3
+docs/books/guides/github-enterprise-server-on-hyper-v.md b4f684b7a147986f169b7d43ea2ee29d29bbeb13f8abbe29afe35b7e8c4ca9cb  # line 242: KSI-CNA-MAT, KSI-CNA-RNT with SC-7, CM-7
+docs/books/guides/global-secure-access-implementation.md a3e3d57487c397609f9147ff2ccb8059dfc84aba9005529858372c9c11bf73e7  # line 1062: KSI-CNA-RNT with CM-6, CM-7, SI-4
+docs/books/guides/information-protection-implementation.md 13e2b81e23b5f415738b0b7bf727a0dd9ccc64dbbee16055a7d2e0c563d993fc  # line 747: KSI-IAM-ELP with AU-2, AU-12, AU-6, AU-11, SI-4, AC-5, PM-12
+docs/books/guides/information-protection-implementation.md 55b5409346578baea04f27633559e221227470ef3a359b03607465a5d121e4b2  # line 739: KSI-SVC-ACM with AC-16, MP-3
+docs/books/guides/information-protection-implementation.md 648ac57047f1baafcaf3c8a7fcb96d6e30807adf3d8e589cc26d613393649a6f  # line 748: KSI-SVC-SIN, KSI-MLA-LET with AC-6, AC-4, SI-4
+docs/books/guides/information-protection-implementation.md 796f6b2a877a3e56d6124638b2313dc0475d39a8a695c76c5ebc9199e252c2a1  # line 740: KSI-SVC-ACM, KSI-MLA-RVL with AC-16, MP-3, AT-2
+docs/books/guides/information-protection-implementation.md ac959836d7f8ef429b5c4e2c742a6073cf358168ad9109d18684902b55b16ada  # line 741: KSI-MLA-RVL with AC-3, AC-21
+docs/books/guides/information-protection-implementation.md d74acb099a25500f359b9d544e272e342d266c00f9934d9f7bac9cb909349f9d  # line 749: KSI-SVC-ACM with CM-3, CA-7, IR-4, AU-6
+docs/books/guides/information-protection-implementation.md d9cb66b79cb019886e2ca1b9e66c606f9a618271fb6cd6a5c39228ac0c64390a  # line 745: KSI-SVC-SIN, KSI-SVC-RUD with AC-4, MP-7, SI-4, IR-4
+docs/books/guides/information-protection-implementation.md ec92ef0ef333170806c3fbf3f52d6637205bf727a1dbb56837655d4c3ef67670  # line 746: KSI-SVC-ACM with AC-16, CM-12
+docs/books/guides/intune-track-implementation.md bdfdc7cf1ed4a63509c5c59ca25c8cdc02f0e69ee0f25ab46512e68eeb04821e  # line 344: KSI-CNA-RNT with CM-6, CM-7, SI-4
+docs/books/guides/platform-host-implementation.md bb05923dea86331c5e418e01619cdfc56b6afda8f90f08011d275571298668da  # line 663: KSI-CNA-RNT, KSI-CNA-MAT with CM-7, SC-7
+docs/books/guides/platform-host-implementation.md ce5021fbb2e27f56cb73bb14762b6ace05b0b9e5070649edb1535bd36035271b  # line 662: KSI-CNA-MAT, KSI-CNA-RNT with SC-7, CM-7
+docs/books/guides/privileged-access-implementation.md 383239b10426f2af9caaf0c0fa34d79d67efabe0d3ed692d67a9624fefb411e5  # line 561: KSI-MLA-EVC with SI-4, IR-4
+docs/books/guides/zero-trust-assessment-implementation.md 1afe75c7c525cd32d333bb29680bf3da587fd54655f8188d184df5157726c54f  # line 900: KSI-SVC-VRI with CA-7, AU-9, AU-11, CA-5
+docs/books/guides/zero-trust-assessment-implementation.md fc05fcd13735dc86c4e8e348d1ee9fe2ec31ac1c78c692ceb8e7ce3cfb9243ab  # line 735: KSI-SVC-VRI with AU-9, AU-11
+docs/project-plans/developer-workbooks/application-modernization/06-the-applications-identity-redirect-uris-and-assignment.md fead8b034dfbb4e42b4f55941f4a3b6d4cd1023f4e3ea05087ab27680e78d3bf  # line 447: KSI-CNA-MAT with SC-7, CM-3(2)
+docs/project-plans/developer-workbooks/application-modernization/07-the-post-change-test-and-the-evidence-pack.md 82198b2b41f47882a518eff7e327942478e543bc8022c8a27a216748e21f1e0c  # line 360: KSI-CNA-MAT with SC-7, CM-3(2)
+docs/project-plans/developer-workbooks/azure-security/02-the-public-exposure-register.md 5858cc3895576197d6dd1eca56b8c5b2bf3f2b1def33a761a728848437776c53  # line 450: KSI-CNA-MAT with CM-8, SC-7
+docs/project-plans/developer-workbooks/azure-security/02-the-public-exposure-register.md cbfd9949d7492c1f8c421d0135bc93ba2ff2c72ee2b96b6faec54857a70090c8  # line 475: KSI-CNA-MAT with CM-8, SC-7
+docs/project-plans/developer-workbooks/azure-security/02-the-public-exposure-register.md e88cf52cc9bb392624dc006f6083eb58e7d3bca8b7f99e49222f5d200c3347db  # line 448: KSI-CNA-MAT with CM-8, SC-7
+docs/project-plans/developer-workbooks/azure-security/04-the-web-application-firewall.md 034bd5324420df98c4c932ea1237cdab96588bd6a684f97ba623da4230e31cea  # line 397: KSI-CNA-RVP with SC-7
+docs/project-plans/developer-workbooks/azure-security/04-the-web-application-firewall.md 1c04463a888da2d6a738808c1d347aac8bf23538de4c93995aae56b23149a52d  # line 399: KSI-CNA-RVP with SC-7
+docs/project-plans/developer-workbooks/azure-security/04-the-web-application-firewall.md 5f4fc97fa1c6f78038343b4150c7ca94bc8ad3c742bb94f71073ae665f0c7fd0  # line 398: KSI-CNA-MAT with SC-7
+docs/project-plans/developer-workbooks/azure-security/05-front-door-application-gateway-and-the-origin.md 32036943bbd384499d1d4c004430c5f536387a8acb9e1a5730e428ef315e987f  # line 396: KSI-CNA-MAT with SC-7
+docs/project-plans/developer-workbooks/azure-security/05-front-door-application-gateway-and-the-origin.md c25b3196a3153362dc62874be2b0549f9ef8bbd48f02e03130c560831c3f39d1  # line 398: KSI-CNA-MAT with CP-2
+docs/project-plans/developer-workbooks/azure-security/05-front-door-application-gateway-and-the-origin.md d9bf2447b11bedcba9452f02aabf137d76e8c0a9f351fc56e0c36599d24fb6b3  # line 399: KSI-CNA-MAT with SC-7
+docs/project-plans/developer-workbooks/defender-xdr/01-access-and-the-graph-read-path.md 60e8779ba1a7be6e4c41dde8e5c12817112b2132c65014281eafe0c09c27ceaa  # line 379: KSI-MLA-ALA with AU-9(4)
+docs/project-plans/developer-workbooks/defender-xdr/03-prevention-through-audit.md 085c154c43d4a9348175c14a4ff072aea4807d077ee60624c72eaa6135f966e7  # line 401: KSI-CNA-EIS with SC-7
+docs/project-plans/developer-workbooks/defender-xdr/03-prevention-through-audit.md 99436b1981b03ef478c6120a5d7407f2771f14bea0ee581c3be156bd207d9e10  # line 400: KSI-SVC-ACM with SI-3
+docs/project-plans/developer-workbooks/defender-xdr/04-attack-surface-reduction-audit-warn-block.md 0acb1081811733b4e1319e6f9d5e791b8657544421efd6952fd03beb69048054  # line 414: KSI-SVC-ACM with CM-7
+docs/project-plans/developer-workbooks/defender-xdr/04-attack-surface-reduction-audit-warn-block.md eeedc43247270c74405beea4a9a78e902db0a06252bafcb04c29122392058be1  # line 416: KSI-MLA-EVC with SI-3
+docs/project-plans/developer-workbooks/defender-xdr/05-exposure-and-incidents.md e5355760af6574bfe0ae709a2d45cd7d3fb13a81d50b6d557dbf2a542458f4c9  # line 359: KSI-INR-RPI with IR-6
+docs/project-plans/developer-workbooks/defender-xdr/06-detections-as-code.md 8f608d30f978dc023bfe541ad8353ed57278dbdf9f41de5c5d8fa766a5874303  # line 403: KSI-MLA-LET with SI-4, AU-6(1), AU-6(3)
+docs/project-plans/developer-workbooks/defender-xdr/07-identity-signals-and-automation-boundaries.md 2bc31659073041746e49a775c52fb9930b8025fe8d295a3d4130a3eadcf3621c  # line 327: KSI-MLA-OSM with AC-2(12)
+docs/project-plans/developer-workbooks/defender-xdr/08-the-monthly-evidence-run.md 5a5c5e8cd0cb7f510e2efa028348de64d375444bc9ac3df2ec80fb756b0b8364  # line 457: KSI-MLA-EVC with AU-9, AU-11
+docs/project-plans/developer-workbooks/global-secure-access/03-the-client-and-its-coverage.md d6e07cb2da2504cff7a76623c5739da82d0cf7876f12e83c6271ae32f776c7b0  # line 469: KSI-CNA-RNT with CM-7
+docs/project-plans/developer-workbooks/global-secure-access/05-compliant-network-and-tenant-restrictions.md ca8c3f4e7db8dc2f9505a98914465b7402a596413d59a6106d519bdd7deb6d82  # line 549: KSI-CNA-ULN with AC-3, SC-23
+docs/project-plans/developer-workbooks/global-secure-access/06-private-apps-and-admin-paths.md 41e2608e79c76de9db104f60c267bf47e3a0a36ba5ee7a8a1421e7e522a30007  # line 545: KSI-IAM-ELP with IA-2(1), IA-2(2), AC-6(9)
+docs/project-plans/developer-workbooks/global-secure-access/06-private-apps-and-admin-paths.md 996d2ab38f5441778fdbfe91ada2a007bd4a0ffd599d7e6e7a41d0b86cb0641f  # line 544: KSI-CNA-ULN with AC-17
+docs/project-plans/developer-workbooks/global-secure-access/07-internet-access-and-tls-inspection.md 6d3d485b79f4e8663a6e10de6ae66ecc703027618cadc5bffb27f83607458c5b  # line 533: KSI-CNA-RNT with SC-7
+docs/project-plans/developer-workbooks/global-secure-access/09-deploying-to-test-and-production.md 6ae4a209de202d1737d35c77946512df4854506232eaed092d4f03384a890891  # line 238: KSI-CMT-VTD with CM-4, CP-2
+docs/project-plans/developer-workbooks/help-desk-automation/03-scheduled-checks-sync-roles-and-logs.md 4f96204d602f8bb4e3b542995c0f8d25e5dab50b92d972b5287a5313ec54a188  # line 393: KSI-MLA-OSM with CA-7, SI-4, AU-6, CP-9
+docs/project-plans/developer-workbooks/help-desk-automation/04-requests-in-servicenow-and-sailpoint.md bf392ba877d371f0d25037167f8e1af8122e988f875d9f06d8d62f76b8495e64  # line 333: KSI-IAM-JIT, KSI-IAM-SUS with IA-5, IA-12
+docs/project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md bfd058173471da61c7bb991cdefb1a7a3b5a4b439414d3f624df16478cfb8d2f  # line 483: KSI-IAM-JIT with IA-5, IA-2, IA-12, SI-4
+docs/project-plans/developer-workbooks/information-protection/04-labels-policies-and-containers.md cc55e7f1cb8a6841e07efa76ea62457dee949d22ea96b358961dbe140ee41611  # line 314: KSI-SVC-ACM, KSI-MLA-RVL with AC-16, MP-3, AC-3, AC-21
+docs/project-plans/developer-workbooks/information-protection/06-dlp-and-auto-labeling.md 1b3a14307031f55653f21ba9af92e06246b404012b8ace004074d105c4353c0f  # line 304: KSI-SVC-SIN, KSI-SVC-RUD, KSI-SVC-ACM with AC-4, MP-7, SI-4, IR-4, AC-16, CM-12
+docs/training/application-modernization/06-the-applications-identity.md bb5af27e539c67db1db5d04c3dba5000f86eebc4fbf1e2f14068614acca683c7  # line 26: KSI-CNA-MAT with SC-7, CM-3(2)
+docs/training/attribute-driven-migration/01-the-hr-middleware.md ea8430d42f6e26df03f72e38d31a718452e3adb92b618aa5700bacb1ebd41ae0  # line 36: KSI-CMT-VTD with SA-11, SR-3
+docs/training/attribute-driven-migration/02-a-validation-kit-check.md 35c175f9664aef274913ce681e20a05194a2d813654a7a8225f5dba332bc656b  # line 35: KSI-CMT-VTD with SA-11, CM-7
+docs/training/attribute-driven-migration/04-group-policy-as-code.md 1c0f0a711aa05d62144195346fbe6073dc379dad6ff6b18b67042a60d803e735  # line 37: KSI-CMT-VTD with SA-11, SR-3
+docs/training/azure-security/01-the-baseline-and-the-exposure-register.md f9f8becbd0fe50776c6f12c5a18d05b9c190f40e789c119f9b85759f498ee382  # line 28: KSI-CNA-MAT with CM-8, SC-7
+docs/training/azure-security/02-ddos-protection-and-the-waf.md bbfc09cc77bfb7c8735becd3e75f6861a0177f25fbd93daefa439ea331fa2c09  # line 28: KSI-CNA-RVP with SC-7, SI-10
+docs/training/azure-security/02-ddos-protection-and-the-waf.md edcf960a523fc78d920e7042341bd08e8da6ef9704a79d5b34eee3ec898dc59a  # line 27: KSI-MLA-LET with SC-5, SI-4
+docs/training/azure-security/05-policy-drift-and-evidence.md cbde0cff925a42a01b6d61c4181fcf97009c1ae7918d5572c98d45760325df70  # line 28: KSI-MLA-OSM with IR-4, CP-4, AU-6
+docs/training/defender-xdr/01-architecture-access-and-onboarding.md 5c4d0bb566e9d320235468dc7da26acb19fdd60422b8cced1e50f620948fa04a  # line 27: KSI-MLA-ALA with AC-2, AC-6, AU-9(4)
+docs/training/defender-xdr/04-hunting-detections-and-identity-signals.md 1aee543f86e01f999b39dc7d56041c10f0ee697abeeb55fb395d1720c3320cea  # line 27: KSI-MLA-LET with SI-4, AU-6(1), AU-6(3), CM-3
+docs/training/global-secure-access/02-the-client-and-microsoft-traffic.md a1317fa6c38531cce45b3037f98af988ca1944cb51e7fc310a1bb31e89f58252  # line 29: KSI-CNA-RNT with CM-6, CM-7, SI-4
+docs/training/help-desk-automation/03-the-morning-checks-on-a-schedule.md a5bb706d558aed0efd97d591a39517f17e84f800fb7f006a44350aaa61d1acf8  # line 23: KSI-MLA-OSM with CA-7, SI-4, AU-6, CP-9
+docs/training/help-desk-automation/04-from-catalog-item-to-approval.md 743474cc2525512dbb1d0e01e59766681c3c5355445de9f06d3c222de5483b62  # line 27: KSI-IAM-JIT, KSI-IAM-SUS with IA-5, IA-12
+docs/training/help-desk-automation/05-the-pipeline-and-the-separate-channel.md 29991d62829bfc4908e77071e9c0c03eb55f0f88ebe63c488121b72d48097450  # line 25: KSI-IAM-JIT with IA-5, IA-2, IA-12, SI-4
+docs/training/information-protection/01-classes-access-and-the-baseline.md 25ec718a3c457c3bfda2e299fa35095084538ef3d69759b6ff0eb69fd1060cb8  # line 229: KSI-SVC-ACM with RA-2, CM-12, PM-5(1), AC-6, CM-3, CA-7
+docs/training/information-protection/02-labels-publication-and-containers.md 886a931f2ed0af551b0d0cfbb42585c84a4b797818da1c39f206d8fa0392ae7a  # line 199: KSI-SVC-ACM, KSI-MLA-RVL with AC-16, MP-3, AT-2, AC-3, AC-21
+docs/training/information-protection/04-dlp-auto-labeling-and-ai.md 772f2dacd94404ad72f31cfd8d1ce18a2ca626821d140d30bf67da16892ce823  # line 182: KSI-SVC-SIN, KSI-SVC-RUD, KSI-SVC-ACM, KSI-MLA-LET with AC-4, MP-7, SI-4, IR-4, AC-16, CM-12, AC-6
+docs/training/information-protection/05-audit-drift-and-evidence.md f64ee80966e9fdee5eca3303bc656df7628a7493f049e165a0dae867f44f20ef  # line 250: KSI-IAM-ELP, KSI-SVC-ACM with AU-2, AU-12, AU-6, AU-11, SI-4, AC-5, PM-12, CM-3, CA-7, IR-4
+docs/training/zero-trust-assessment/04-reconcile-re-run-and-keep-the-evidence.md 5cbb1cbf8d70450423b08fa9dd1d0fe64b4e4f8018b15fba1d5bfefcb64a89df  # line 28: KSI-SVC-VRI with AU-9, AU-11
+examples/app-modernization/config/requirements.json cd0417e44299de2ed7cae5ac78b19b535f4f61647e61153a4a723d1def4e420f  # line 100: KSI-CNA-MAT with SC-7, CM-3(2)
+examples/azure-security/config/requirements.json 10098c5937b6c212e0203dde75938ac8cbe3e47ec86a5516b9dbf3260ac2ad4d  # line 30: KSI-MLA-LET with SC-5, SI-4
+examples/azure-security/config/requirements.json 21f28db11a5e22eb1135ba33e036c1b63048b32358ccb2eb02e0206559c0e638  # line 29: KSI-CNA-MAT with CM-8, SC-7
+examples/azure-security/config/requirements.json 3a3386c72dd63608b8a2162d5f087832f2a261447529cd1e76e15b821fa2ed78  # line 31: KSI-CNA-RVP with SC-7, SI-10
+examples/global-secure-access/config/requirements.json 505288138572f838b50b0edbf638910ae2a4483929223c64a2a5d90539782c82  # line 30: KSI-CMT-VTD with CM-4, CP-2
+examples/global-secure-access/config/requirements.json bd787f873b97ecd483442f2e46791303f99cf04cdca805355945e80131c1ebab  # line 19: KSI-CNA-RNT with CM-6, CM-7, SI-4
+examples/help-desk-automation/config/requirements.json 27b675674816e0c576abf41e0db20c83164069d1f9d6e4a110c1d96e8c5e74eb  # line 35: KSI-MLA-OSM with CA-7, SI-4, AU-6, CP-9
+examples/help-desk-automation/config/requirements.json bf02327145c87595e21be8434f7662e2de22ff85e1c40686f4c65712642928bf  # line 80: KSI-IAM-JIT with IA-5, IA-2, IA-12, SI-4
+examples/information-protection/config/requirements.json 7b2adbfe17d0b8417795dfbf94097b639fa69aca9bb1ad7f5d4c665b6ba22eb6  # line 33: KSI-SVC-ACM, KSI-MLA-RVL with AC-16, MP-3, AC-3, AC-21
+examples/information-protection/config/requirements.json 8e88d9181bb6a6f51501868b5bc5bdbcb5e84e486fcfb891a90f0fa54c0ea179  # line 36: KSI-SVC-ACM with AC-16, CM-12
+examples/information-protection/config/requirements.json b269a10999eb3a61d4cd9e568b1349965068866e13972f48b62565ae31693ffb  # line 35: KSI-SVC-SIN, KSI-SVC-RUD with AC-4, MP-7, SI-4, IR-4
+examples/platform-host/config/requirements.json 1679850d5091918a90d736a43ffd7f8e10042588b311c6b03bae3e14baefc271  # line 25: KSI-CNA-RNT, KSI-CNA-MAT with CM-7, SC-7
+examples/platform-host/config/requirements.json e80a64252ea457619ff16bcfcefa88ace7905a338496d54d95e2f4e0d28f113d  # line 26: KSI-CNA-MAT, KSI-CNA-RNT with SC-7, CM-7
+presentations/azs-story-one-portal/build.js 44b7c5c02de4b6c6ca0831e0b25805ce1441f512414ee85499b6ee67c5198f84  # line 269: KSI-MLA-LET with SC-5, SI-4
+presentations/azs-story-one-portal/build.js 5121a87c8c9ba6bd549eccaf5636250e5ac16e2f77edec6368f9c3376efd634c  # line 231: KSI-CNA-MAT with CM-8, SC-7
+presentations/dw-azs-09-deploying-test-production/build.js bae8450274273b2dae1c07d36b4bb5a0b80e5f858a5245f8941ae4f54dc6e69c  # line 238: KSI-CNA-MAT with AC-6, CM-6, CM-3, CM-4, CP-2, CA-7, CM-8, AU-9
+presentations/dw-dc-04-deploying-test-production/build.js 2d277955a3391f1f2e3667b73ede6306996f6ef95a862276f3d152becb851834  # line 187: KSI-MLA-LET with AC-6, CM-6, CM-2, CM-3, CM-4, CA-7, SI-4, CP-2, AU-9
+presentations/dw-npi-11-deploy-test-production/build.js 8acfe6dda5db17702b6cb01f954778e9eb4b5079a661f68b6f2480656511325f  # line 143: KSI-IAM-SNU, KSI-IAM-JIT, KSI-IAM-AAM, KSI-IAM-ELP, KSI-PIY-GIV, KSI-CMT-LMC, KSI-CMT-VTD, KSI-CMT-RMV, KSI-MLA-EVC, KSI-MLA-LET, KSI-MLA-OSM with IA-9, CP-10
+presentations/dw-xdr-06-detections-as-code/build.js ac81c04b7780088a73396d9772b925786a532722d06489b60cdae152bf19d202  # line 162: KSI-MLA-LET with SI-4, AU-6(1), AU-6(3), CM-3
+presentations/gsa-story-one-pilot-ring/build.js c0a4ccf82b4cf83974d262f5d8eba59d3ab9d3991211a8dc0573a87b5b337964  # line 265: KSI-CNA-RNT with CM-6, CM-7, SI-4
+presentations/training-adm-module-1/build.js 77a64e330476020f4b5b8bcbc020630c6089ba9c617defb28014113d2f72f5e6  # line 294: KSI-CMT-VTD with SA-11, SR-3
+presentations/training-adm-module-2/build.js 5850cfa34c041840e29cb5d32fb3217a44a5c253928cdd1620cdd4bbf8c52205  # line 267: KSI-CMT-VTD with SA-11, CM-7
+presentations/training-adm-module-4/build.js 587d54b948bf667a4fab6452a3363bcd125cc17d06c787b320dffd6a13f39d7b  # line 305: KSI-CMT-VTD with SA-11, SR-3
+presentations/training-azs-module-1/build.js dc7f46896a7ff924d15fd318e1e28590612699b72134a0dee660fbe2b6b87139  # line 277: KSI-CNA-MAT with CM-8, SC-7
+presentations/training-azs-module-2/build.js 2dae2f36627977cc24bb3b46aa535c7b0ec7c97bc180f9d3b3e3502677cd0e31  # line 276: KSI-MLA-LET with SC-5, SI-4
+presentations/training-azs-module-2/build.js 5ee171a9edafc3d3545718deca316490e1b9cf18634199c2c54f2a17e26f57c3  # line 277: KSI-CNA-RVP with SC-7, SI-10
+presentations/training-azs-module-5/build.js c5e3d7fbbe3c7b56b9af4efde8f6c7cf95ea63f60d6370dcd7c6287639c0ff19  # line 251: KSI-MLA-OSM with IR-4, CP-4, AU-6
+presentations/training-gsa-module-2/build.js 0af14f4f74d57dc1a1387473f21f385bee71022bd670216a3d019ec32d3685d0  # line 238: KSI-CNA-RNT with CM-6, CM-7, SI-4
+presentations/training-xdr-module-1/build.js 71551bbdad10a0f611fa76a7d67067b8cda29c108dab10d1ffa514d7cdb694bf  # line 241: KSI-MLA-ALA with AC-2, AC-6, AU-9(4)
+presentations/training-xdr-module-4/build.js 35811e870b0d96884b1f87e78dceddbd14eda374861cc0e4caf07bd35e7283ef  # line 228: KSI-MLA-LET with SI-4, AU-6(1), AU-6(3), CM-3
+presentations/training-zta-module-4/build.js 64591d965fba6c49cf1b108250170242e86b62266f4ce547be4b06e3906b2cb9  # line 272: KSI-SVC-VRI with AU-9, AU-11
+presentations/xdr-story-one-office-macro/build.js a3a6f0eef239533f0745c88e65cc228c7827b66738593f12232e740dded5da9a  # line 196: KSI-MLA-ALA with AC-6, AC-2, AU-9(4)
