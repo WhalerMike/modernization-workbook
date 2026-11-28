@@ -5,7 +5,7 @@
 # Book 13's table. This list only shrinks: fix a pairing and remove its entry (a full run fails on an
 # entry that no longer matches a mismatch).
 #
-# Emptied on November 28, 2026. The 248 entries held when the checker was added and when Book 13,
+# Emptied on November 28, 2026. The entries held when the checker was added and when Book 13,
 # Appendix A gained rows for the controls the guides and kits cite were read against the indicators'
-# related controls: where the evidence fit a control the indicator cites (SI-4(4), SC-7(5),
-# IA-4(4), CA-7), the page names it; otherwise the KSI was dropped. None is held.
+# related controls: where the evidence fit a control the indicator cites (SI-4(4), SC-7(5), CA-7),
+# the page names it; otherwise the KSI was dropped. None is held.
