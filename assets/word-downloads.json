@@ -1842,6 +1842,9 @@
  "docs/books/guides/snow-sailpoint-integration-kit.md": {
   "page": "snow-sailpoint-integration-kit.docx"
  },
+ "docs/books/guides/snow-sailpoint-vendor-setup.md": {
+  "page": "snow-sailpoint-vendor-setup.docx"
+ },
  "docs/books/guides/ttm-servicenow-sailpoint.md": {
   "page": "ttm-servicenow-sailpoint.docx"
  },

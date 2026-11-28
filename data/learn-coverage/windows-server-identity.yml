@@ -1706,6 +1706,7 @@ pages:
   - docs/books/b14-compliance/appendix-h-ad-forest-recovery.md
   - docs/books/guides/non-person-identity-implementation.md
   - docs/books/guides/service-account-migration.md
+  - docs/books/guides/snow-sailpoint-vendor-setup.md
   - docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md
   - docs/project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md
   - docs/reference/source-register.md
@@ -1753,6 +1754,7 @@ pages:
   - docs/books/guides/non-person-identity-implementation.md
   - docs/books/guides/platform-host-implementation.md
   - docs/books/guides/service-account-migration.md
+  - docs/books/guides/snow-sailpoint-vendor-setup.md
   - docs/project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md
   - docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md
   - docs/project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md

@@ -1,0 +1,24 @@
+{
+  "_comment": "Pinned, unmodified copies of images from a Microsoft Learn page, reused in the workbook under the repository's own license (Creative Commons Attribution 4.0 International), credited under each figure. Never edit these files: re-pin from a newer upstream commit with scripts/learn_images/pin.py in a reviewed pull request. scripts/tests/test_third_party_snapshots.py fails when a file stops matching its hash.",
+  "name": "Learn images: Grant tenant-wide admin consent to an application",
+  "upstream_repo": "https://github.com/MicrosoftDocs/entra-docs",
+  "commit": "bba1a4cf5d6cf8a652ea465e2d1457c652aa3340",
+  "commit_date": "2026-11-25",
+  "retrieved": "2026-11-28",
+  "license": "Creative Commons Attribution 4.0 International, as the repository's README grants for its documentation; the root LICENSE file, copied here, holds the MIT License text, which also permits this reuse.",
+  "documented_at": "https://learn.microsoft.com/entra/identity/enterprise-apps/grant-admin-consent",
+  "path_map": {
+    "LICENSE": "LICENSE (repository root)",
+    "grant-tenant-wide-admin-consent.png": "docs/identity/enterprise-apps/media/grant-tenant-wide-admin-consent/grant-tenant-wide-admin-consent.png"
+  },
+  "files": {
+    "LICENSE": {
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    },
+    "grant-tenant-wide-admin-consent.png": {
+      "bytes": 203595,
+      "sha256": "7eea781eb9827999ed31c7b259e0069c8ff8a1ee22a2db28887cd678372b030c"
+    }
+  }
+}

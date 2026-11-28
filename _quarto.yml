@@ -245,6 +245,8 @@ website:
             text: "Guide: Ticket-to-Machine on ServiceNow and SailPoint"
           - href: docs/books/guides/snow-sailpoint-integration-kit.md
             text: "Guide: ServiceNow and SailPoint Integration Kit"
+          - href: docs/books/guides/snow-sailpoint-vendor-setup.md
+            text: "Guide: ServiceNow and SailPoint, Click by Click"
           - href: docs/books/guides/ttm-task-catalog.md
             text: "Guide: Internal Ticket-to-Machine Task Catalog"
           - href: docs/books/guides/dp-consolidation.md
@@ -727,6 +729,7 @@ website:
             - docs/books/guides/cisco-sdwan-implementation.md
             - docs/books/guides/ttm-servicenow-sailpoint.md
             - docs/books/guides/snow-sailpoint-integration-kit.md
+            - docs/books/guides/snow-sailpoint-vendor-setup.md
             - docs/books/guides/ttm-task-catalog.md
             - docs/books/guides/dp-consolidation.md
             - docs/books/guides/dp-consolidation-implementation.md

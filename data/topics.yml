@@ -285,6 +285,8 @@ topics:
       build:
         - page: docs/books/guides/snow-sailpoint-integration-kit.md
           note: The integration example the developer workbook builds on.
+        - page: docs/books/guides/snow-sailpoint-vendor-setup.md
+          note: Each vendor screen, field and button for the integration and the managed service account flow.
         - page: docs/books/guides/ttm-task-catalog.md
         - page: docs/books/b15-day2-operations/12-the-day-two-runbook.md
           note: The everyday help desk and audit tasks the help desk automation pack scripts.
