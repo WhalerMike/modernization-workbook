@@ -1792,6 +1792,9 @@
   "page": "effective-meetings.docx",
   "title": "Meeting Templates and Leadership Briefs"
  },
+ "docs/books/guides/github-enterprise-server-on-hyper-v.md": {
+  "page": "github-enterprise-server-on-hyper-v.docx"
+ },
  "docs/books/guides/global-secure-access-implementation.md": {
   "page": "global-secure-access-implementation.docx"
  },

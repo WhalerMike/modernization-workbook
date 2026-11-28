@@ -32,7 +32,7 @@ How an agency on Microsoft 365 GCC (Moderate) builds the program's platform host
 
 ## How to read this guide {#how-to-read}
 
-**Where this guide sits.** The host is already described in three places, and this guide doesn't repeat them. [Book 01, Chapter 03](../b01-transformation-arc/03-platform-foundation.md) explains why the program has one governed server and what it does; it says the build procedures belong in a separate PowerShell-first runbook, which is this guide. [Book 00, Chapter 08](../b00-orientation/08-pre-flight-and-assessment.md#seven-build-milestones) sets the seven build milestones, M-001 to M-007, with their owners and gate criteria; the steps below follow them one for one. [Book 10, Appendix B](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md) lists every interface the finished host has, in six families (A to F), with illustrative configuration; the steps link to its sections instead of copying them. The two decisions behind the design are WD-177 (the reference design) and WD-178 (the standby model) in the [decision register](../../about/decision-register.md#wd-177).
+**Where this guide sits.** The host is already described in three places, and this guide doesn't repeat them. [Book 01, Chapter 03](../b01-transformation-arc/03-platform-foundation.md) explains why the program has one governed server and what it does; it says the build procedures belong in a separate PowerShell-first runbook, which is this guide. [Book 00, Chapter 08](../b00-orientation/08-pre-flight-and-assessment.md#seven-build-milestones) sets the seven build milestones, M-001 to M-007, with their owners and gate criteria; the steps below follow them one for one. [Book 10, Appendix B](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md) lists every interface the finished host has, in six families (A to F), with illustrative configuration; the steps link to its sections instead of copying them. The two decisions behind the design are WD-177 (the reference design) and WD-178 (the standby model) in the [decision register](../../about/decision-register.md#wd-177). [WD-186](../../about/decision-register.md#wd-186) adds which Git server a requirement gets: this design for the authoritative repository and for a small internal Git service, built from this guide; GitHub Enterprise Server on Hyper-V where the requirement names GitHub on premises, built from [GitHub Enterprise Server on Hyper-V](github-enterprise-server-on-hyper-v.md).
 
 **What this guide adds.** The commands for each milestone, in order; the federal requirement and KSI each step supports and the evidence it leaves; and the read-only interface check that Appendix B's conformance adapter (D.4) describes, built as a kit and run against a real Windows Server 2025 host.
 
@@ -212,7 +212,7 @@ The lab ran items 5 to 7 in their lab form (*lab output*):
    ```
 
 3. **Git for Windows** from the manifest, so `git.exe` is on the PATH for Gitea.
-4. **Gitea's configuration.** Copy `gitea.exe` to `D:\Gitea`, generate the three secrets with `gitea generate secret` (`SECRET_KEY`, `INTERNAL_TOKEN`, `JWT_SECRET`),[^phg-gitea-cli] and write `D:\Gitea\custom\conf\app.ini` with Appendix B's values ([A.2](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#a.2-ssh-git-transport-tcp-2222)): `HTTP_ADDR = 127.0.0.1`, `HTTP_PORT = 3000`, `START_SSH_SERVER = true` on 2222, `DISABLE_REGISTRATION = true`, `REQUIRE_SIGNIN_VIEW = true`, `INSTALL_LOCK = true`, `DISABLE_GIT_HOOKS = true`, and `RUN_USER = gmsa-fmpgitea$`. The `[database]` section names PostgreSQL in full production, or `DB_TYPE = sqlite3` with an absolute `PATH` in the single-host profile, as Gitea recommends for a Windows service.[^phg-gitea-winsvc] The lab's `Build-PhLabHost.ps1` writes the whole file and is the worked example. `app.ini` holds the secrets and, in full production, the database password, so the folder's ACL from Step 1 is what protects them.
+4. **Gitea's configuration.** Copy `gitea.exe` to `D:\Gitea`, generate the three secrets with `gitea generate secret` (`SECRET_KEY`, `INTERNAL_TOKEN`, `JWT_SECRET`),[^phg-gitea-cli] and write `D:\Gitea\custom\conf\app.ini` with Appendix B's values ([A.2](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#a.2-ssh-git-transport-tcp-2222)): `HTTP_ADDR = 127.0.0.1`, `HTTP_PORT = 3000`, `START_SSH_SERVER = true` on 2222, `DISABLE_REGISTRATION = true`, `REQUIRE_SIGNIN_VIEW = true`, `INSTALL_LOCK = true`, `DISABLE_GIT_HOOKS = true`, `[actions] ENABLED = false` (Gitea turns Actions on by default, and the host runs no runner; [Appendix B, A.3](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#a.3-gitea-web-ui-on-tcp-443)),[^phg-gitea-actions] and `RUN_USER = gmsa-fmpgitea$`. The `[database]` section names PostgreSQL in full production, or `DB_TYPE = sqlite3` with an absolute `PATH` in the single-host profile, as Gitea recommends for a Windows service.[^phg-gitea-winsvc] The lab's `Build-PhLabHost.ps1` writes the whole file and is the worked example. `app.ini` holds the secrets and, in full production, the database password, so the folder's ACL from Step 1 is what protects them.
 5. **Create the database schema, then register the service under the gMSA.** Gitea's Windows guidance registers the service with `sc.exe` and suggests a delayed start on a loaded system.[^phg-gitea-winsvc]
 
    ```powershell
@@ -313,7 +313,7 @@ So a contributor refused for an unsigned commit sees a server error, not the rea
 **Owner:** identity lead. **Authority:** *Gitea-documented* for the commands; *Design guidance* for the values. *Not run in the lab* (no domain).
 
 1. **The bind account.** A read-only account that can search the governed Users OU and nothing else. Gitea binds with a distinguished name and a password, so this one stays a user account kept under the managed service account standard's rules for accounts that can't be converted (WD-159).
-2. **Register the source with the Gitea CLI,** under the service identity, as [Appendix B, B.1](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#b.1-active-directory-over-ldaps-outbound-tcp-636) shows (`gitea admin auth add-ldap`, LDAPS on 636, the stewards group as the admin filter, `--synchronize-users`). There's no REST endpoint for authentication sources.[^phg-gitea-cli] Passing the bind password on the command line exposes it to anyone who can read process arguments, so run it once, from the signed runbook.
+2. **Register the source with the Gitea CLI,** under the service identity, as [Appendix B, B.1](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#b.1-active-directory-over-ldaps-outbound-tcp-636) shows (`gitea admin auth add-ldap`, LDAPS on 636, the stewards group as the admin filter, a user filter that leaves out disabled directory accounts, `--synchronize-users`), so the nightly synchronization disables a Gitea account when its directory account is disabled. There's no REST endpoint for authentication sources.[^phg-gitea-cli] Passing the bind password on the command line exposes it to anyone who can read process arguments, so run it once, from the signed runbook.
 3. **List what was registered:**
 
    ```powershell
@@ -379,6 +379,12 @@ The mirror is a quarantine copy: its syncs never pass through the receive hooks,
 
    ```powershell
    Invoke-RestMethod -Method Post -Uri "$base/repos/fmp/canon/branch_protections" -Headers $h -ContentType 'application/json' -Body (@{ rule_name = 'main'; enable_push = $false; require_signed_commits = $true; required_approvals = 1 } | ConvertTo-Json)
+   ```
+
+   **Code owners.** Gitea reads the first of `CODEOWNERS`, `docs/CODEOWNERS` and `.gitea/CODEOWNERS` it finds; each line is a Go regular expression for paths followed by users or `@org/team` names, not a glob, and matching owners are asked for a review.[^phg-codeowners] Commit `.gitea/CODEOWNERS` to `main` through a pull request, then make the owners' approval a condition of merging:
+
+   ```powershell
+   Invoke-RestMethod -Method Patch -Uri "$base/repos/fmp/canon/branch_protections/main" -Headers $h -ContentType 'application/json' -Body (@{ block_on_codeowner_reviews = $true } | ConvertTo-Json)
    ```
 
 2. **The hook bodies,** signed, deployed to each bare repository's `hooks` folder by the signed build, only for the rules Gitea can't express (marking checks, front matter, path-based signing). `DISABLE_GIT_HOOKS = true` stays: hooks aren't edited in the browser.
@@ -461,6 +467,49 @@ WD-178 makes a cold standby the default: a 24-hour recovery point and a 4-hour r
 **Authority:** WD-178; *Design guidance*. Not built in this guide.
 
 WD-178 allows a hot standby where the agency asks for more than a 24-hour recovery point: a second host kept close to the first, with failover gated by a witness so only one node ever accepts commits. Active-active isn't allowed: two writers would break the program's one-authoritative-record rule ([Book 13, Chapter 03](../b13-governance/03-one-authoritative-record.md)). A hot standby is a decision to record before it's built, with its own design for how the repositories and the database stay in step, what the witness is, and how a failover is tested. Until that decision exists, the standby is cold, built from Steps 1 and 2 and restored from the nightly dump.
+
+## Build pipelines: a runner server, not the host {#runner-server}
+
+**Authority:** WD-186; *Gitea-documented* for the runner. *Not run in the lab.*
+
+The platform host runs no build jobs: Actions is off (Step 2), and no runner registers with it. Where a repository on a Gitea service needs pipelines (a small internal service built from this guide, or the platform host after a recorded change to Appendix B's list), Gitea's runner runs on its own Windows Server 2025 server inside the boundary, under its own gMSA, as [WD-186](../../about/decision-register.md#wd-186) sets. On Windows its jobs run on the machine itself with host labels, as the runner's own user without isolation, so the server serves trusted repositories only.[^phg-gitea-runner]
+
+1. **The server and its gMSA.** A domain-joined Windows Server 2025 machine in the runner OU, in the retriever group of a gMSA requested for it (an example name is `gmsa-fmprunner$`), never `gmsa-fmpgitea$`. Install and test it as Step 1 does, and create its folder:
+
+   ```powershell
+   Install-WindowsFeature -Name RSAT-AD-Tools -IncludeAllSubFeature
+   Install-ADServiceAccount -Identity 'gmsa-fmprunner$'
+   Test-ADServiceAccount -Identity 'gmsa-fmprunner$'
+   New-Item -ItemType Directory -Force -Path 'D:\GiteaRunner' | Out-Null
+   icacls D:\GiteaRunner /inheritance:r /grant:r 'BUILTIN\Administrators:(OI)(CI)F' 'NT AUTHORITY\SYSTEM:(OI)(CI)F' 'CORP\gmsa-fmprunner$:(OI)(CI)M'
+   ```
+
+2. **The runner and its service wrapper, pinned.** Gitea publishes `gitea-runner-6.1.0-windows-amd64.exe` with a `.sha256` file, and says to run `gitea-runner daemon` under a service wrapper such as WinSW, because the runner has no service installer of its own.[^phg-gitea-runner] Add both to the release manifest, check them as the manifest section does, and put them in `D:\GiteaRunner` with the wrapper renamed `gitea-runner-svc.exe`.
+3. **Register the runner** with a token for the organization only, in PowerShell 7.6 with the token from Step 5, then on the runner server:[^phg-gitea-runner-reg]
+
+   ```powershell
+   (Invoke-RestMethod -Method Post -Uri "$base/orgs/fmp/actions/runners/registration-token" -Headers $h).token
+   ```
+
+   ```powershell
+   Set-Location D:\GiteaRunner
+   .\gitea-runner-6.1.0-windows-amd64.exe register --no-interactive --instance https://git.fmp.corp.contoso.com --token '<registration token>' --name $env:COMPUTERNAME --labels windows-2025:host
+   ```
+
+   Registration writes the runner's credentials to `.runner` in the folder; keep it there. A registration token registers any number of runners until it's reset, so reset it in the organization's runner settings once the runner is registered.[^phg-gitea-runner-reg]
+4. **The service, then the gMSA.** WinSW reads the XML file beside the renamed wrapper; `install` creates the service.[^phg-winsw] As with Gitea in Step 2, the account is set afterward with an empty password:
+
+   ```powershell
+   Set-Content -Path D:\GiteaRunner\gitea-runner-svc.xml -Encoding UTF8 -Value '<service><id>gitea-runner</id><name>Gitea runner</name><executable>D:\GiteaRunner\gitea-runner-6.1.0-windows-amd64.exe</executable><arguments>daemon</arguments><workingdirectory>D:\GiteaRunner</workingdirectory><log mode="roll"/></service>'
+   D:\GiteaRunner\gitea-runner-svc.exe install
+   sc.exe config gitea-runner obj= 'CORP\gmsa-fmprunner$' password= ''
+   Start-Service gitea-runner
+   Get-CimInstance -ClassName Win32_Service -Filter "Name='gitea-runner'" | Select-Object Name, StartName, State
+   ```
+
+5. **The Gitea service's side.** Set `[actions] ENABLED = true` only on a service whose repositories use the runner, and only after Appendix B (for the platform host) or that service's own interface list names the runner's inbound HTTPS connection.
+
+**Validate.** The runner shows as idle in the organization's runner settings, its service runs as the runner's gMSA, and a workflow in a test repository runs on it.
 
 ## Step 8: The interface check, and its evidence {#step-8}
 
@@ -661,6 +710,10 @@ R = does it; A = accountable; C = consulted; I = informed. The owners are Book 0
 | An unsigned commit refused with a server error | A contributor sees "Internal Server Error" and reports an outage | Sign commits before the first push; Gitea's log names the unverified commit (Step 2) |
 | A self-signed certificate left in production | Clients learn to skip certificate checks | The production settings refuse it; PH-03 |
 | A second writer | A hot standby that takes commits splits the record | Witness-gated failover only, after a recorded decision (WD-178) |
+| Actions left on by default | The host offers runner registration, a surface not on Appendix B's list | `[actions] ENABLED = false` (Step 2) |
+| A runner on the host | Jobs run with the host's rights, next to the authoritative record | A runner server of its own, under its own gMSA ([Build pipelines](#runner-server)) |
+| A registration token left valid | Anyone holding it registers more runners | Reset it once the runner is registered |
+| `CODEOWNERS` written as globs | Gitea reads regular expressions, so owners are never asked | Write each path as a Go regular expression and test it on a pull request |
 
 ## Implementation checklist {#checklist}
 
@@ -672,7 +725,8 @@ R = does it; A = accountable; C = consulted; I = informed. The owners are Book 0
 - [ ] Gitea runs as the gMSA, bound to loopback, with `RUN_USER` naming the same account.
 - [ ] IIS has one rewrite rule, ARR without host rewrite, HSTS, the enterprise certificate and an hourly W3C log; nothing answers on 80.
 - [ ] Directory and Entra sign-in work, and the Entra application requires assignment and MFA.
-- [ ] The organization, teams and mirror exist; `main` is protected; webhooks go only to listed receivers, each with a secret.
+- [ ] The organization, teams and mirror exist; `main` is protected and needs the code owners' approval; webhooks go only to listed receivers, each with a secret.
+- [ ] Actions is off on the host; any runner is on its own server under its own gMSA.
 - [ ] The host is in Arc with Book 05's tags, machine configuration assigned.
 - [ ] The nightly dump runs and a restore has been timed against 4 hours.
 - [ ] The interface check runs daily, has no findings, and its evidence folder passes `Test-PhEvidence`.
@@ -687,6 +741,7 @@ R = does it; A = accountable; C = consulted; I = informed. The owners are Book 0
 - **Steps 3, 4 and 7, and the PostgreSQL profile:** written from Learn and Gitea's documentation, not run (no domain, tenant or database server in the lab).
 - **Gitea's extra loopback listener.** In every lab run Gitea also listened on one loopback port in Windows' dynamic range (a different port each run), which its log doesn't mention. It isn't reachable from the network, so PH-01 notes it rather than failing; what Gitea uses it for is not yet specified.
 - **`azcmagent show --json`'s field names:** Learn documents `status` and `lastHeartbeat`; the resource name's field isn't listed, so PH-12 reports what the agent prints.
+- **Gitea's runner as a service under a gMSA,** through WinSW and `sc.exe`: neither Gitea nor Learn documents it, and the lab didn't build a runner server.
 - **The restore time:** the lab took a dump but didn't restore it; the 4-hour recovery time is WD-178's target until the agency's own test.
 
 ## Back to the books
@@ -734,4 +789,9 @@ This guide has not been published in an edition yet. Each edition is kept, with 
 [^phg-arc-connect]: Microsoft Learn, "Connect hybrid machines to Azure at scale" (service principal onboarding), <https://learn.microsoft.com/azure/azure-arc/servers/onboard-service-principal>, and "azcmagent connect," <https://learn.microsoft.com/azure/azure-arc/servers/azcmagent-connect> (both accessed Nov 26, 2026).
 [^phg-gitea-backup]: Gitea Documentation, "Backup and Restore," <https://docs.gitea.com/administration/backup-and-restore> (accessed Nov 26, 2026).
 [^phg-webhooks]: Gitea Documentation, "Webhooks," <https://docs.gitea.com/usage/webhooks> (accessed Nov 26, 2026).
+[^phg-gitea-actions]: Gitea Documentation, "Configuration Cheat Sheet," `[actions]` `ENABLED` (default `true`), <https://docs.gitea.com/administration/config-cheat-sheet> (accessed Nov 28, 2026).
+[^phg-codeowners]: Gitea Documentation, "Code Owners," <https://docs.gitea.com/usage/code-owners>, and the API definition's `EditBranchProtectionOption.block_on_codeowner_reviews`, <https://gitea.com/swagger.v1.json> (both accessed Nov 28, 2026).
+[^phg-gitea-runner]: Gitea Documentation, "Gitea Runner" and "Install from a binary" (the Windows binary and its `.sha256` file; "Run `gitea-runner daemon` with a service wrapper such as WinSW"; host labels; host jobs "run as the runner's user without isolation"), <https://docs.gitea.com/runner/> and <https://docs.gitea.com/runner/installation/binary/>, with release 6.1.0 at <https://dl.gitea.com/gitea-runner/6.1.0/> (all accessed Nov 28, 2026).
+[^phg-gitea-runner-reg]: Gitea Documentation, "Registration" (`register --no-interactive --instance --token --name --labels`; the `.runner` file; a token "can register any number of runners until it is reset"), <https://docs.gitea.com/runner/registration/>, and the API definition's `POST /orgs/{org}/actions/runners/registration-token`, <https://gitea.com/swagger.v1.json> (both accessed Nov 28, 2026).
+[^phg-winsw]: WinSW, release v2.14.0 (November 23, 2026), `WinSW-x64.exe`, and its installation guide (rename the executable, put the XML file beside it, run `install`), <https://github.com/winsw/winsw/releases/tag/v2.14.0> and <https://github.com/winsw/winsw/blob/v2.12.0/doc/installation.md> (both accessed Nov 28, 2026).
 [^phg-schtask]: Microsoft Learn, "New-ScheduledTaskPrincipal," <https://learn.microsoft.com/powershell/module/scheduledtasks/new-scheduledtaskprincipal> (accessed Nov 26, 2026).

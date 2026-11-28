@@ -133,6 +133,10 @@ NAME    = fmp_gitea
 
 [mirror]
 MIN_INTERVAL = 10m
+
+[actions]
+; Gitea turns Actions on by default; the host runs no runner and exposes no Actions surface
+ENABLED = false
 ```
 
 ### A.3 Gitea web UI, on TCP 443
@@ -142,6 +146,8 @@ Routed through IIS to Gitea's HTML surface: repository browsing, blame, raw file
 Anonymous access is off. `DISABLE_REGISTRATION = true` (Gitea's default) means only administrators create accounts, and `REQUIRE_SIGNIN_VIEW = true` (default `false`) forces sign-in to view any page or use the API.[^aB-gitea-cheat]
 
 Hook bodies aren't edited in the browser, and they aren't part of the webhook settings. Gitea does offer per-repository Git hook editing, but only when `DISABLE_GIT_HOOKS` is set to `false`, and Gitea's documentation warns that doing so lets users with the Git Hook privilege run arbitrary code on the host.[^aB-gitea-cheat] On a Tier 0 host the program keeps the default (`true`) and deploys hook bodies to disk through the signed build instead.
+
+Gitea Actions is on by default (`[actions] ENABLED`, default `true`), which adds the Actions pages and a runner registration endpoint to the web UI and the API.[^aB-gitea-runner] The host sets it to `false`: no runner registers with it and no job runs on it. Where a repository needs build pipelines, Gitea's runner runs on its own server inside the boundary, under its own gMSA, never on this host ([WD-186](../../about/decision-register.md#wd-186)); turning Actions on for it is a change to this list.
 
 ### A.4 Gitea REST API v1, `https://git.fmp.corp.contoso.com/api/v1/`
 
@@ -180,7 +186,7 @@ Separate from Gitea. When the optional API extra is installed, a Python (uvicorn
 
 ### B.1 Active Directory over LDAPS, outbound TCP 636
 
-The path for users whose identity is still only in the forest. Gitea's LDAP source binds with a least-privilege account, searches only the governed Users OU, and grants administrator rights through an LDAP filter on the canon stewards group. A successful bind creates a Gitea account on first sign-in. With user synchronization turned on, Gitea's `sync_external_users` job (on by default, nightly at midnight) also creates new users, updates existing ones and disables users no longer found in the source.[^aB-gitea-cheat] The host's own computer account uses Kerberos, separately, for domain services and Group Policy.
+The path for users whose identity is still only in the forest. Gitea's LDAP source binds with a least-privilege account, searches only the governed Users OU, and grants administrator rights through an LDAP filter on the canon stewards group. A successful bind creates a Gitea account on first sign-in. With user synchronization turned on, Gitea's `sync_external_users` job (on by default, nightly at midnight) also creates new users, updates existing ones and disables users no longer found in the source.[^aB-gitea-cheat] The user filter leaves out accounts disabled in the forest (the `ACCOUNTDISABLE` bit, 2, of `userAccountControl`, tested with the bitwise-AND matching rule `1.2.840.113556.1.4.803`), so the nightly synchronization disables a Gitea account once its directory account is disabled, not only once it's deleted.[^aB-ldap-disabled] The host's own computer account uses Kerberos, separately, for domain services and Group Policy.
 
 ```powershell
 # Illustrative: register the AD source with the Gitea CLI (run under the Gitea service identity)
@@ -196,7 +202,7 @@ $bindPw = Get-Secret -Name 'svc-fmp-ldap' -AsPlainText   # Microsoft.PowerShell.
     --bind-dn 'CN=svc-fmp-ldap,OU=ServiceAccounts,DC=corp,DC=contoso,DC=com' `
     --bind-password $bindPw `
     --user-search-base 'OU=Users,OU=ORG-IT-INF-PLATFORM,DC=corp,DC=contoso,DC=com' `
-    --user-filter '(&(objectCategory=person)(objectClass=user)(sAMAccountName=%[1]s))' `
+    --user-filter '(&(objectCategory=person)(objectClass=user)(sAMAccountName=%[1]s)(!(userAccountControl:1.2.840.113556.1.4.803:=2)))' `
     --admin-filter '(memberOf=CN=IT-INF-PLATFORM-CanonStewards,OU=Groups,DC=corp,DC=contoso,DC=com)' `
     --username-attribute 'sAMAccountName' `
     --email-attribute 'mail' `
@@ -530,7 +536,7 @@ The program evaluated alternatives before choosing Gitea behind IIS. The invento
 | Option | Interface change from the reference |
 |---|---|
 | IIS with `git-http-backend` (CGI) | No web UI, native LFS, OIDC, team model, REST API or webhooks; authentication collapses to IIS Windows Authentication. Kept for lab use (see below). |
-| GitHub Enterprise Server | A vendor-supplied Linux appliance with its own upgrade path and REST API; adds a licensing surface. |
+| GitHub Enterprise Server | A vendor-supplied Linux appliance with its own upgrade path and REST API; adds a licensing surface. Not the reference for the authoritative repository, but the product [WD-186](../../about/decision-register.md#wd-186) gives a requirement that names GitHub on premises: on Hyper-V, with Windows self-hosted runners on their own servers ([GitHub Enterprise Server on Hyper-V](../guides/github-enterprise-server-on-hyper-v.md)). |
 | GitLab self-managed, Bitbucket Data Center | Linux-first, with more components (clustered database, cache, background workers, web tier) to govern, without proportional governance value at this scale. |
 | Azure DevOps Server | Still a current product: its latest release shipped December 9, 2025, with an upgrade path from 2022, 2020, 2019 and TFS 2015.[^aB-ado-server] It wasn't retired after 2020, as is sometimes assumed. A heavier Windows and SQL Server footprint than this host needs. |
 | SaaS repositories (GitHub Enterprise Cloud, GitLab Dedicated for Government, Azure DevOps Services) | Available at various classes (GitHub Enterprise Cloud is listed at Class B, GitLab Dedicated for Government at Class C)[^aB-marketplace] but they move the authoritative copy outside a host the agency controls. The program keeps canon authority on-premises by design; that's a design choice, not a boundary prohibition. |
@@ -593,6 +599,8 @@ The conformance adapter's TLS inventory (D.4) duplicates what the CLM platform a
 [^aB-iis-hsts]: Microsoft Learn, "IIS 10.0 Version 1709 HTTP Strict Transport Security (HSTS) Support," <https://learn.microsoft.com/iis/get-started/whats-new-in-iis-10-version-1709/iis-10-version-1709-hsts> (accessed Oct 21, 2026).
 [^aB-iis-limits]: Microsoft Learn, "Request Limits `<requestLimits>`," <https://learn.microsoft.com/iis/configuration/system.webserver/security/requestfiltering/requestlimits/> (accessed Oct 21, 2026).
 [^aB-gitea-cheat]: Gitea Documentation, "Configuration Cheat Sheet" (`[server]`, `[service]`, `[security]`, `[database]`, `[mirror]`, `[cron.sync_external_users]`), <https://docs.gitea.com/administration/config-cheat-sheet> (accessed Oct 21, 2026).
+[^aB-ldap-disabled]: Microsoft Learn, "Search Filter Syntax" (`LDAP_MATCHING_RULE_BIT_AND`, `1.2.840.113556.1.4.803`), <https://learn.microsoft.com/windows/win32/adsi/search-filter-syntax>, and "Use the UserAccountControl flags to manipulate user account properties" (`ACCOUNTDISABLE`, 0x0002), <https://learn.microsoft.com/troubleshoot/windows-server/active-directory/useraccountcontrol-manipulate-account-properties> (both accessed Nov 28, 2026).
+[^aB-gitea-runner]: Gitea Documentation, "Configuration Cheat Sheet," `[actions]` `ENABLED` (default `true`), <https://docs.gitea.com/administration/config-cheat-sheet>, and "Gitea Runner" (host-mode jobs "run as the runner's user without isolation"), <https://docs.gitea.com/runner/> (both accessed Nov 28, 2026); the API definition, <https://gitea.com/swagger.v1.json>, lists `POST` registration-token paths for runners at the instance, organization, repository and user levels (accessed Nov 28, 2026).
 [^aB-gitea-api]: Gitea API definition (Swagger), version 29.0.0+dev, <https://gitea.com/swagger.v1.json> (accessed Oct 21, 2026). Checked: the paths in the A.4 table, absence of any `/admin/sources` path, `POST /user/keys`, `EditUserOption.prohibit_login`, the `token` authorization header, and the webhook `type` values.
 [^aB-gitea-mirror]: Gitea Documentation, "Repository Mirror," <https://docs.gitea.com/usage/repo-mirror> (accessed Oct 21, 2026). Pull mirroring: the repository "gets mirrored periodically from the remote repository," and **Synchronize Now** in the repository settings forces a sync.
 [^aB-gitea-mirror-ro]: Gitea source code, `routers/web/repo/githttp.go` (a push over HTTP(S) to a mirror is answered 403, "mirror repository is read-only") and `routers/private/serv.go` (write access over SSH to a mirror is refused, "Mirror Repository %s is read-only"), commit 0948aed, <https://github.com/go-gitea/gitea/blob/0948aed411afbcac956c3c9a76cadf5260c6452f/routers/web/repo/githttp.go#L202-L205> and <https://github.com/go-gitea/gitea/blob/0948aed411afbcac956c3c9a76cadf5260c6452f/routers/private/serv.go#L171-L175> (accessed Oct 21, 2026). The documentation doesn't state the rule; confirm it on the host's Gitea version with a test push to the mirror.

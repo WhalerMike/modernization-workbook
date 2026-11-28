@@ -835,9 +835,13 @@ topics:
           note: The reference design for the authoritative repository host.
         - page: docs/about/decision-register.md#wd-178
           note: The standby model, cold by default with an opt-in hot standby.
+        - page: docs/about/decision-register.md#wd-186
+          note: Which Git server a requirement gets, and where build runners run.
       build:
         - page: docs/books/guides/platform-host-implementation.md
           note: The build, milestone by milestone, the backup and restore, and the read-only interface check with real lab output.
+        - page: docs/books/guides/github-enterprise-server-on-hyper-v.md
+          note: GitHub Enterprise Server on Hyper-V with Windows self-hosted runners, where the requirement names GitHub on premises.
     downloads: [platform-host-implementation-guide.docx, platform-host-code.zip]
     members:
       - docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md
