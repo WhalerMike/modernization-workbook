@@ -38,7 +38,7 @@ Microsoft Entra's self-service account recovery with Verified ID Face Check is h
 
 **Placeholders.** The commands use these, explained once: `<ticket-id>` is the ITSM ticket number; `<user-upn>` is the user's sign-in name, for example `pat@contoso.example`; `<method-id>`, `<device-object-id>`, `<managed-device-id>` and `<key-id>` are identifiers the preceding command prints; `<emergency-account-object-id-1>` and `<emergency-account-object-id-2>` are the object IDs of the two emergency access accounts, held in the Book 04 register. Run every block in PowerShell 7 with the Microsoft Graph PowerShell SDK installed. In a GCC tenant, `Connect-MgGraph` uses the default environment.
 
-**Authority.** The runbook steps are the program's design (**Risk-based recommended**, for the risk that a recovery call is the cheapest account takeover); where a step rests on Microsoft's guidance or a federal requirement, the step says so and the note gives the source ([Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#authority-labels)).
+**Authority.** The runbook steps are the workbook's design (**Risk-based recommended**, for the risk that a recovery call is the cheapest account takeover); where a step rests on Microsoft's guidance or a federal requirement, the step says so and the note gives the source ([Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#authority-labels)).
 
 ### What the runbooks rely on in GCC
 
@@ -259,7 +259,7 @@ A recovery key unlocks the drive for whoever holds it. Reading one is recorded: 
    (Get-MgInformationProtectionBitlockerRecoveryKey -BitlockerRecoveryKeyId '<key-id>' -Property 'key').Key
    ```
 
-4. Read it to the verified user on the call, then treat it as disclosed: device support rotates the key through the device-management tool ([Book 05](../b05-devices/10-operating-and-evidencing-the-fleet.md)), and the ticket records that it did. That rotation is the program's position, not a Microsoft requirement.
+4. Read it to the verified user on the call, then treat it as disclosed: device support rotates the key through the device-management tool ([Book 05](../b05-devices/10-operating-and-evidencing-the-fleet.md)), and the ticket records that it did. That rotation is the workbook's recommended position, not a Microsoft requirement.
 5. If no key is found, Entra ID holds up to 200 recovery keys per device and silent encryption fails when the key can't be backed up,[^aB-bitlocker-intune] so a missing key is itself a device finding for Book 05's encryption report, not only a lost drive.
 
 **Escalate** to security operations when the requester isn't the registered user, when the device is reported stolen, or when the same device asks for recovery more than once in a week. **Evidence:** the ticket; the `KeyManagement` audit entry; the rotation record.

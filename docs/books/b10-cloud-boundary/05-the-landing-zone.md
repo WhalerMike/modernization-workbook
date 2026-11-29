@@ -51,7 +51,7 @@ Microsoft publishes accelerators that deploy the platform landing zone from infr
 
 ## The substrate beneath it
 
-A landing zone sits on top of four things that have to exist and be authoritative first. The Federal Modernization Program's design position, from Federal Compliance [Volume I](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_I_Book_00_Foundation_Transport_Overview.md), is that a control can't be scanned, an identity authorized or a package assembled until these planes are in place:
+A landing zone sits on top of four things that have to exist and be authoritative first. The workbook's recommended position, from Federal Compliance [Volume I](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_I_Book_00_Foundation_Transport_Overview.md), is that a control can't be scanned, an identity authorized or a package assembled until these planes are in place:
 
 | Plane | What it provides | Where the workbook covers it |
 |---|---|---|
@@ -118,7 +118,7 @@ Azure Policy ships built-in **Regulatory Compliance** initiatives for FedRAMP Mo
 
 ### Which exceptions
 
-A deliberate deviation is recorded as a **policy exemption**. Exemptions have two categories: **Mitigated**, when the policy's intent is met another way, and **Waiver**, when non-compliance is temporarily accepted. An optional `expiresOn` date ends the exemption, and the expired object is kept for the record.[^c05-exempt] That's a close fit for the exception record [Chapter 09](09-equivalents-and-exceptions.md) describes: a Mitigated exemption points to an in-boundary equivalent, and a Waiver points to a documented, time-limited exception. The program's rule is that every exemption carries an expiry date and a reference to the decision that authorized it.
+A deliberate deviation is recorded as a **policy exemption**. Exemptions have two categories: **Mitigated**, when the policy's intent is met another way, and **Waiver**, when non-compliance is temporarily accepted. An optional `expiresOn` date ends the exemption, and the expired object is kept for the record.[^c05-exempt] That's a close fit for the exception record [Chapter 09](09-equivalents-and-exceptions.md) describes: a Mitigated exemption points to an in-boundary equivalent, and a Waiver points to a documented, time-limited exception. The workbook's recommended rule is that every exemption carries an expiry date and a reference to the decision that authorized it.
 
 ## Enforcing without breaking things
 
@@ -126,7 +126,7 @@ Azure Policy evaluates a create or update request before it reaches the resource
 
 The program's rollout follows that guidance. Each boundary policy goes in at the intermediate root in audit mode, the compliance report is reviewed with the system owner and the information system security officer, non-compliant resources are either fixed or given an exemption, and only then does the effect change to Deny. A policy that blocks a production deployment on day one teaches teams to ask for exemptions instead of fixing designs. The commands for each stage (assignment with `--enforcement-mode DoNotEnforce`, the switch to `Default`, remediation tasks, exemptions with an expiry and the monthly compliance export) are in [Step 9 of the Azure Security Engineering implementation guide](../guides/azure-security-implementation.md#step-9-policy-and-drift), which applies the same rollout to the security policies.
 
-**Authority:** Microsoft-recommended (start with `audit` or `auditIfNotExists` before an enforcing effect;[^c05-overview] exemptions with a category and an expiry[^c05-exempt]); Risk-based recommended for the rings and the exemption rule below, which are the program's position, for the risk that a deny policy blocks a production deployment nobody tested.
+**Authority:** Microsoft-recommended (start with `audit` or `auditIfNotExists` before an enforcing effect;[^c05-overview] exemptions with a category and an expiry[^c05-exempt]); Risk-based recommended for the rings and the exemption rule below, which are the workbook's position, for the risk that a deny policy blocks a production deployment nobody tested.
 **Applies:** all subscriptions under the intermediate root; Environment-dependent: commercial Azure, where each built-in definition is looked up before it's assigned ([What a landing zone is](#what-a-landing-zone-is)).
 
 | How template | Boundary policy rollout |
@@ -197,7 +197,7 @@ Those classes describe what each region was assessed against, not who may use it
 
 The **Online** management group holds the workloads that face the internet, and its policy is where the boundary decides how they may be reached. This section covers selection and control patterns only: which ingress, firewall and DDoS service fits which need, the policy that keeps every public endpoint behind one of them, and the evidence. The engineering (WAF rule tuning, origin lock-down, TLS, health probes, Firewall rules, Private Link DNS, response exercises) belongs to the [Azure Security Engineering implementation guide](../guides/azure-security-implementation.md), and the network paths themselves to [Book 09](../b09-network/index.md).
 
-**Authority:** Microsoft-recommended for putting a web application firewall and DDoS protection in front of internet-facing web workloads;[^c05-ing-waf-afd] Mandated for knowing and attesting what is exposed, which BOD 26-04 asks of agencies quarterly for publicly exposed IP addresses and domains;[^c05-ing-bod2604] Risk-based recommended for the selection rules below, which are the program's position.
+**Authority:** Microsoft-recommended for putting a web application firewall and DDoS protection in front of internet-facing web workloads;[^c05-ing-waf-afd] Mandated for knowing and attesting what is exposed, which BOD 26-04 asks of agencies quarterly for publicly exposed IP addresses and domains;[^c05-ing-bod2604] Risk-based recommended for the selection rules below, which are the workbook's position.
 **Applies:** License-dependent (DDoS Protection and Front Door Premium are paid tiers) and Environment-dependent: commercial Azure; each service's availability in the chosen region is checked on Microsoft's products-by-region list when the design is written.
 
 ### Selection

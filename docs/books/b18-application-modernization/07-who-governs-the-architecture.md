@@ -24,7 +24,7 @@ The architecture review board: what it decides, what it doesn't, and who sits on
 
 The earlier chapters made a set of decisions on paper. [Chapter 02](02-triaging-the-portfolio.md) gave every application a disposition, [Chapter 03](03-the-target-reference-architecture.md) chose a target architecture, [Chapter 04](04-moving-the-data.md) set the rules for moving data, [Chapter 05](05-generative-and-agentic-ai.md) set them for AI, and [Chapter 06](06-compliance-by-design.md) said which controls apply. None of that survives contact with a few hundred delivery teams unless the decisions have owners. A team under schedule pressure will pick the framework it knows, skip the contract test that slows the build, or add a database the platform team has never seen. Each choice is defensible on its own. Across a portfolio they add up to a second legacy estate.
 
-Governance here means three things, and only three: who decides, what every change has to pass, and what record each pass leaves. The program's design keeps the machinery small, because a review process that takes longer than the work it reviews will be bypassed. It reuses what the workbook already runs: the program's decision rights in [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md), and the pull-request change path in [Book 13, Chapter 04](../b13-governance/04-change-control-and-provenance.md).
+Governance here means three things, and only three: who decides, what every change has to pass, and what record each pass leaves. The workbook's recommended design keeps the machinery small, because a review process that takes longer than the work it reviews will be bypassed. It reuses what the workbook already runs: the program's decision rights in [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md), and the pull-request change path in [Book 13, Chapter 04](../b13-governance/04-change-control-and-provenance.md).
 
 ![Four gates between a disposition and a release, the standards they check against, and the evidence each leaves.](../../images/diagrams/b18-application-modernization/svg/ch07-gates-and-evidence.svg){#fig-ch07-gates-and-evidence fig-alt="A vertical chain. At the top, a violet card for the architecture review board, standards and patterns: approved-technology list, reference patterns, decision records and exceptions. A dashed violet arrow labeled checks against leads to four gates in order. Gate 1, amber, disposition: triage score and the chosen R, with the owner's sign-off. Gate 2, amber, design review: decision record, interface contract, threat model, privacy check. Gate 3, blue, every change, pull request and CI: required reviewer, passing tests, scans, SBOM. Gate 4, blue, release: signed build with provenance, impact analysis, change record. An arrow leads to a green card, evidence store: each gate's output, kept with the system's authorization package. A dashed arrow leads to a violet pill: authorizing official accepts residual risk."}
 
@@ -38,7 +38,7 @@ Change control is just as explicit. CM-3 asks the organization to decide which c
 
 Funding has its own decider. FITARA forbids a covered CFO Act agency from entering into a contract for IT or IT services unless the agency CIO has reviewed and approved it, and OMB M-26-10 restated that on March 31, 2026.[^c07-m2610] An architecture board can recommend a technology. It can't buy one.
 
-What the rules leave open is how the review happens, how often and in what form. That is the program's design, set out below.
+What the rules leave open is how the review happens, how often and in what form. That is the workbook's recommended design, set out below.
 
 ## The architecture review board
 
@@ -80,7 +80,7 @@ The authorizing official, or a designated representative, can observe. They shou
 
 The board governs through three artifacts. They live in a repository, change by pull request and are versioned like code.
 
-**The approved-technology list.** Each technology the portfolio uses gets a tier. The program's design uses four: *adopt* (the default for new work), *trial* (allowed for named applications while the board evaluates it), *contain* (allowed where it already runs, not for new work) and *retire* (on a dated exit). For this book's target, Java and Spring Boot, React, Node.js for the narrow roles [Chapter 03](03-the-target-reference-architecture.md) gives it, PostgreSQL or SQL Server and OCI containers sit in *adopt*; Db2 and Oracle sit in *contain* or *retire*, depending on what the triage found. The list carries supported versions and their end-of-support dates, because SA-22 asks the organization to replace components when the vendor stops supporting them.[^c07-sp80053] A list without versions is a brochure.
+**The approved-technology list.** Each technology the portfolio uses gets a tier. The workbook's recommended design uses four: *adopt* (the default for new work), *trial* (allowed for named applications while the board evaluates it), *contain* (allowed where it already runs, not for new work) and *retire* (on a dated exit). For this book's target, Java and Spring Boot, React, Node.js for the narrow roles [Chapter 03](03-the-target-reference-architecture.md) gives it, PostgreSQL or SQL Server and OCI containers sit in *adopt*; Db2 and Oracle sit in *contain* or *retire*, depending on what the triage found. The list carries supported versions and their end-of-support dates, because SA-22 asks the organization to replace components when the vendor stops supporting them.[^c07-sp80053] A list without versions is a brochure.
 
 **Reference patterns.** A pattern is a runnable starting point, not a slide: a service template with the contract test already wired in, a front-end template with the identity library configured, a data-migration job with validation built in, an agent with an allow-list and an audit log. Agents follow one design standard: an agent reads and proposes, people approve and services apply, so no agent writes to a system of record. [Chapter 08](08-the-reference-implementation.md) is the book's example. Teams that start from a pattern inherit the review the pattern already passed, so Gate 2 for a standard service is short and Gate 2 for a design that departs from the pattern is where the board spends its time.
 
@@ -103,7 +103,7 @@ Gate 2 also decides when a change is significant enough to go back to the author
 
 ### How the four gates sit inside the five life-cycle gates {#four-gates-and-five-life-cycle-gates}
 
-[Book 14, Chapter 05](../b14-compliance/05-program-management-controls.md#mission-and-business-processes-and-the-enterprise-architecture-pm-11-pm-7) implements PM-7 as five review gates in a system's life cycle: concept, design, build, deploy and operate. Those gates belong to the system; the four gates here belong to an application inside it, and they run inside the system's gates rather than beside them. The mapping is the program's design.
+[Book 14, Chapter 05](../b14-compliance/05-program-management-controls.md#mission-and-business-processes-and-the-enterprise-architecture-pm-11-pm-7) implements PM-7 as five review gates in a system's life cycle: concept, design, build, deploy and operate. Those gates belong to the system; the four gates here belong to an application inside it, and they run inside the system's gates rather than beside them. The mapping is the workbook's recommended design.
 
 | Life-cycle gate (Book 14) | Application gate (this chapter) | What carries across |
 |---|---|---|
@@ -117,7 +117,7 @@ An application dispositioned *retire* or *retain* passes only Gate 1, so for it 
 
 ## Git and pipeline practice
 
-Gates 3 and 4 work only if the way teams use version control makes them cheap. The program's design rests on five practices.
+Gates 3 and 4 work only if the way teams use version control makes them cheap. The workbook's recommended design rests on five practices.
 
 1. **Trunk-based development or short-lived branches.** DORA's research, run by Google Cloud, describes trunk-based development as merging small batches into the main line at least once a day, with three or fewer active branches and no code freezes, and associates those practices with higher delivery performance.[^c07-dora-tbd] Long-lived branches turn every merge into an integration project, and every integration project into a reason to skip review.
 2. **Pull requests with required review.** Every change to the main branch arrives as a pull request reviewed by someone other than its author. SP 800-218, the Secure Software Development Framework, asks organizations to decide whether code review, code analysis or both apply, then perform them against the organization's secure coding standards and record what they find (practice PW.7).[^c07-ssdf]
@@ -131,11 +131,11 @@ OMB M-26-05 of January 23, 2026 rescinded M-22-18 and its companion M-23-16. Age
 
 ### Agile without skipping the gates
 
-Agile delivery and these gates aren't in tension if the gates are part of the team's definition of done rather than documents written at the end. A story isn't done until its pull request passed Gate 3. A release isn't done until Gate 4 has written its record. A design decision isn't made until it has a decision record. SA-3 asks for a defined life cycle with security and privacy roles named in it; it doesn't ask for a waterfall.[^c07-sp80053] The program's position is that the agency's SDLC policy should name these four gates and leave the cadence to the teams.
+Agile delivery and these gates aren't in tension if the gates are part of the team's definition of done rather than documents written at the end. A story isn't done until its pull request passed Gate 3. A release isn't done until Gate 4 has written its record. A design decision isn't made until it has a decision record. SA-3 asks for a defined life cycle with security and privacy roles named in it; it doesn't ask for a waterfall.[^c07-sp80053] The workbook's recommended position is that the agency's SDLC policy should name these four gates and leave the cadence to the teams.
 
 ## How the gates become evidence
 
-Each gate's output is already evidence; the work is keeping it where an assessor can find it. The program's design keeps every gate's output in, or linked from, the application's repository, and the evidence store collects it by system so it lines up with the system's authorization boundary.
+Each gate's output is already evidence; the work is keeping it where an assessor can find it. The workbook's recommended design keeps every gate's output in, or linked from, the application's repository, and the evidence store collects it by system so it lines up with the system's authorization boundary.
 
 | Evidence | Produced at | Kept where | Answers |
 |---|---|---|---|

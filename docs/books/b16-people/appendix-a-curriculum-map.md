@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this appendix
-One table per role family, mapping each role from the role models of [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md), [Book 01, Chapter 09](../b01-transformation-arc/09-who-leads-the-transformation.md), [Book 13, Chapter 09](../b13-governance/09-who-governs.md), [Book 14, Chapter 10](../b14-compliance/10-who-owns-compliance.md) and [Book 15, Chapter 10](../b15-day2-operations/10-who-runs-day-two.md) to the chapters it must read, its track, its assessment and its refresh cadence. The reading lists, assessments and cadences are the program's design. The agency should adjust them to its own role definitions and record the result in the learning management system as the assignment rules described in [Chapter 09](09-building-and-running-the-curriculum.md#what-the-learning-management-system-records).
+One table per role family, mapping each role from the role models of [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md), [Book 01, Chapter 09](../b01-transformation-arc/09-who-leads-the-transformation.md), [Book 13, Chapter 09](../b13-governance/09-who-governs.md), [Book 14, Chapter 10](../b14-compliance/10-who-owns-compliance.md) and [Book 15, Chapter 10](../b15-day2-operations/10-who-runs-day-two.md) to the chapters it must read, its track, its assessment and its refresh cadence. The reading lists, assessments and cadences are the workbook's recommended design. The agency should adjust them to its own role definitions and record the result in the learning management system as the assignment rules described in [Chapter 09](09-building-and-running-the-curriculum.md#what-the-learning-management-system-records).
 :::
 
 ## How to read the map

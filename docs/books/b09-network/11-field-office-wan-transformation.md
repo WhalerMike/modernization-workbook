@@ -135,7 +135,7 @@ Apart from cost and capacity, a distribution point and Intune carry different co
 | Transmission confidentiality (SC-8) | Available, by configuring the DP for HTTPS with a PKI certificate, but a per-server setting to verify | TLS to the service is the default |
 | System security plan footprint | Each DP is a component: its own inventory line, POA&M items and place in the boundary | Covered by the service's authorization, not a separate component |
 
-Since CIS stopped listing an IIS benchmark, the program uses the IIS STIGs as its IIS hardening baseline at Moderate.
+Since CIS stopped listing an IIS benchmark, the workbook recommends the IIS STIGs as the IIS hardening baseline at Moderate.
 
 None of this is a substitution. For as long as any distribution point exists, its baseline, scan cadence and SSP entries are a compliance program in addition to whatever covers the Intune-managed fleet. The cost model prices DP hardware and licensing; it doesn't price that labor. Consolidating to 24 servers cuts the component count to under 2 percent of 1,500, though the labor doesn't fall in strict proportion, and it doesn't fall to zero until the [retirement gates](#when-to-retire-the-last-distribution-point) close.
 
@@ -204,7 +204,7 @@ Every office gets two paths: a direct internet access (DIA) circuit sized to sea
 
 The throughput figures for the 8200 models are Cisco's published 1,400-byte IPsec numbers; Cisco rates them lower for mixed (IMIX) traffic, at 400 Mbps and 900 Mbps.[^c11-cisco8200] The 8300 and the 8500L hub platform are rated well above these circuits.[^c11-cisco8300][^c11-cisco8500]
 
-- **Symmetric and SLA-backed beats raw bandwidth.** A 20-seat office needs low jitter and a service-level agreement, not a gigabit. The program's position is that 300 Mbps of DIA serves voice, virtual desktop and Teams better than 1 Gbps of best-effort cable.
+- **Symmetric and SLA-backed beats raw bandwidth.** A 20-seat office needs low jitter and a service-level agreement, not a gigabit. The workbook's recommended position is that 300 Mbps of DIA serves voice, virtual desktop and Teams better than 1 Gbps of best-effort cable.
 - **5G is a continuity path, not a capacity path.** Carrier fixed-wireless plans commonly let the carrier prioritize traffic by plan and usage during congestion; read the plan's network-management terms before relying on it.[^c11-tmo] It will keep an office working through an outage. It won't carry a feature-update wave, and content policy should keep bulk downloads off the secondary path.
 - **Verify diversity physically.** Cable plus 5G is genuinely diverse. Two nominally different fiber providers often share one conduit into the building. Require documented physical path diversity per site.
 - **Confirm encrypted-throughput licensing.** On this platform family, ordering more than 250 Mbps of encrypted throughput requires an HSECK9 license on every model except the 8500 and 8500L.[^c11-ciscolic] Tier S offices at 300 Mbps therefore need it too. Buying 1 Gbps circuits against a 250 Mbps crypto entitlement is the most common, and most expensive, costing error with this class of edge.

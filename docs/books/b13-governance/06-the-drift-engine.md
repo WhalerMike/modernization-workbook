@@ -109,7 +109,7 @@ Every finding carries one of four severities. Critical, High, Medium and Low in 
 
 : Severity, its default rule and the response {.striped .hover}
 
-These severities and response windows are the program's defaults, not an external standard. SP 800-53's CA-7 leaves the monitoring frequencies and response actions to the organization to define,[^c06-sp80053] and the program's choice is this table.
+These severities and response windows are the workbook's recommended defaults, not an external standard. SP 800-53's CA-7 leaves the monitoring frequencies and response actions to the organization to define,[^c06-sp80053] and the workbook's recommendation is this table.
 
 Severity is computed, not argued. The default is a function of two inputs: the drift class, and whether the affected claim is in active use. A domain check may pin its own severity in the table of the book that owns it, as Book 00 does for Format (critical, and it halts the remediation pass) and Book 03 does for its HR classes. Where a check is pinned, the pinned value is what the engine uses; where it isn't, the default rule applies. Either way the result is a lookup, so two operators looking at the same finding get the same severity. That turns the question "is this serious?" into "did the classifier run correctly?", which can be tested.
 
@@ -133,7 +133,7 @@ Two independent settings govern every response, and confusing them is the most c
 
 A P3 finding is therefore not automatically something the engine fixes on its own. If the fix belongs to an operation class enumerated at L4 (re-applying a dynamic membership rule from the registry, say, if the program has enumerated that class), the engine fixes it and records the contract. If the class sits at L3, the engine generates a corrective plan, runs it dry, and executes once a person authorizes it. Tenant-wide role changes, Conditional Access enforcement changes, bulk device-state changes and network policy touching thousands of endpoints stay at L3 permanently, whatever the severity. A domain book can add permanent classes of its own: [Book 12, Chapter 11](../b12-security-operations/11-detection-engineering-and-response.md#the-response-ladder) keeps isolating a server at L3 or below, and so does disabling a privileged or emergency-access account. The source design's phrase "auto-remediate if deterministic" is read here as "remediate up to the ceiling": being deterministic is necessary for automatic remediation, not sufficient.
 
-Platforms offer the same distinction natively, and the program uses them that way. Azure Machine Configuration, for example, has three enforcement modes: Audit (only report on the state of the machine), Apply and Monitor (apply the configuration, then monitor for changes), and Apply and Autocorrect (bring the machine back into conformance if drift occurs).[^c06-machine-config] In the program's correspondence, Audit is an L1 posture and Apply and Autocorrect is L4 for that setting; choosing Autocorrect is a decision to enumerate that setting's class at L4, and it belongs in the record like any other. Autocorrect is reserved for low-risk settings, because it corrects drift without recording that drift happened ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md)). An autocorrected setting therefore leaves no remediation contract unless its drift is exported to the engine.
+Platforms offer the same distinction natively, and the workbook recommends using them that way. Azure Machine Configuration, for example, has three enforcement modes: Audit (only report on the state of the machine), Apply and Monitor (apply the configuration, then monitor for changes), and Apply and Autocorrect (bring the machine back into conformance if drift occurs).[^c06-machine-config] In the program's correspondence, Audit is an L1 posture and Apply and Autocorrect is L4 for that setting; choosing Autocorrect is a decision to enumerate that setting's class at L4, and it belongs in the record like any other. Autocorrect is reserved for low-risk settings, because it corrects drift without recording that drift happened ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md)). An autocorrected setting therefore leaves no remediation contract unless its drift is exported to the engine.
 
 SP 800-53 has controls for automatic response. CM-3(5) asks for organization-defined security responses to be implemented automatically when baseline configurations are changed in an unauthorized manner, and CM-6(2) asks for organization-defined actions in response to unauthorized changes to configuration settings. CM-6(2) is in the High baseline; CM-3(5) is in neither the Moderate nor the High baseline.[^c06-sp80053][^c06-sp80053b] Automatic response is something an agency chooses, and the ladder is how the program makes that choice explicit per class.
 
@@ -151,7 +151,7 @@ Every drift event the engine records, remediated automatically or by a person, l
 
 ::: {.callout-warning}
 ## Illustrative, not production code
-The record below shows the shape of a remediation contract in the program's design. Field names are illustrative, not a published schema, and the record has not been produced against a production estate.
+The record below shows the shape of a remediation contract in the workbook's recommended design. Field names are illustrative, not a published schema, and the record has not been produced against a production estate.
 :::
 
 ```yaml
@@ -190,7 +190,7 @@ In practice, authorization and identity drift are found today by the assessment 
 
 ## Why this isn't a configuration-drift tool
 
-Configuration-drift tools are useful, and the program uses the platforms' own. Three properties make the drift engine something different.
+Configuration-drift tools are useful, and the workbook recommends the platforms' own. Three properties make the drift engine something different.
 
 1. **Anchored to the record, not to a snapshot.** Drift is measured against a versioned record, so approved change is distinguishable from unapproved change and the expected state is reproducible.
 2. **Five classes with computed severity.** Operators don't triage. Severity is a function of class and liveness, or a pinned value from the owning book.

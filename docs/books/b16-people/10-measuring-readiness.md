@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-What the program measures to decide whether people are ready: completion for every role, demonstrated competence where the role carries risk, and signals from outside the learning management system, surveys, help desk ticket trends and sign-in method registration, that show whether behavior changed. Then readiness criteria per role and per gate, how the training records become evidence under AT-4 (the controls themselves are in [Book 14, Chapter 09](../b14-compliance/09-training-and-awareness-controls.md)), and what the steering committee should see. Every metric and target in this chapter is the program's design unless a footnote says otherwise.
+What the program measures to decide whether people are ready: completion for every role, demonstrated competence where the role carries risk, and signals from outside the learning management system, surveys, help desk ticket trends and sign-in method registration, that show whether behavior changed. Then readiness criteria per role and per gate, how the training records become evidence under AT-4 (the controls themselves are in [Book 14, Chapter 09](../b14-compliance/09-training-and-awareness-controls.md)), and what the steering committee should see. Every metric and target in this chapter is the workbook's recommended design unless a footnote says otherwise.
 :::
 
 [Chapter 09](09-building-and-running-the-curriculum.md) schedules training against the roadmap. This chapter asks whether it worked. Federal training requirements mostly ask for completion: a record that each person took the required course before access, at the required frequency. A modernization program needs more than that. At every gate someone has to decide whether the next division can move, and the question they are really asking is whether the help desk will verify before it resets, whether users will register a phishing-resistant method before the old one stops working, and whether the platform team can roll back the change if it fails. Completion can't answer those questions. The program measures them directly.
@@ -61,7 +61,7 @@ Two cautions. First, a behavior signal measures the whole system, not just train
 
 ## Readiness per gate
 
-Book 01 evaluates every gate from data and names who decides it.[^c10-roadmap] Workforce readiness is one of the criteria. The program's design adds these criteria to the gates; each is a query on the readiness record, not a judgment at the review. The master list of training criteria per gate is the table in [Chapter 08](08-who-owns-workforce-readiness.md#readiness-is-an-input-to-every-gate); this table summarizes it, and where the two differ, Chapter 08 governs.
+Book 01 evaluates every gate from data and names who decides it.[^c10-roadmap] Workforce readiness is one of the criteria. The workbook's recommended design adds these criteria to the gates; each is a query on the readiness record, not a judgment at the review. The master list of training criteria per gate is the table in [Chapter 08](08-who-owns-workforce-readiness.md#readiness-is-an-input-to-every-gate); this table summarizes it, and where the two differ, Chapter 08 governs.
 
 | Gate | Readiness criteria (design) | Decided by (Book 01) |
 |---|---|---|
@@ -112,7 +112,7 @@ SP 800-53's AT-6, training feedback, asks the agency to give feedback on trainin
 
 SP 800-50 Rev. 1 describes an assessment report for senior leadership, created at the end of a campaign and regularly through the year, analyzing attendance, feedback, measurements and other metrics, identifying action items and next steps, and "tailored for senior leadership using appropriate language," without unexplained technical jargon.[^c10-sp80050] The review with senior leadership agrees on changes, evaluates budget needs, and addresses new risks to include in the content.[^c10-sp80050] OPM requires agencies to evaluate their training programs annually against mission and performance goals.[^c10-cfr410]
 
-The program's design fits that report into the steering committee's rhythm from [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md#the-rhythm).
+The workbook's recommended design fits that report into the steering committee's rhythm from [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md#the-rhythm).
 
 | Cadence (design) | What the committee sees | Decision it supports |
 |---|---|---|
@@ -133,7 +133,7 @@ The report carries counts, not names. The per-person detail stays in the learnin
 
 ## Baselines and targets are design
 
-Every threshold in this chapter is the program's design, offered as a starting point. SP 800-50 Rev. 1's advice for measuring results is to "establish baseline metrics" before the learning program begins, to combine quantitative and qualitative measures, and to tell senior leadership that "it takes time to see the full impact of a learning program."[^c10-sp80050] The pilot is the program's baseline. Its completion, registration, ticket and survey figures set the first wave's thresholds; each wave's results adjust the next. A target that was never measured against a baseline is a guess, and the readiness report says which of its targets are still guesses.
+Every threshold in this chapter is the workbook's recommended design, offered as a starting point. SP 800-50 Rev. 1's advice for measuring results is to "establish baseline metrics" before the learning program begins, to combine quantitative and qualitative measures, and to tell senior leadership that "it takes time to see the full impact of a learning program."[^c10-sp80050] The pilot is the program's baseline. Its completion, registration, ticket and survey figures set the first wave's thresholds; each wave's results adjust the next. A target that was never measured against a baseline is a guess, and the readiness report says which of its targets are still guesses.
 
 ## What changes, in one table
 

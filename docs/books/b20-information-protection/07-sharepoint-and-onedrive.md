@@ -77,7 +77,7 @@ What it doesn't change matters as much, because each item below is a way a prote
 
 ## Decide: integration, legacy IRM and co-authoring
 
-| Decision | The program's position | Authority |
+| Decision | The workbook's recommended position | Authority |
 |---|---|---|
 | Label integration for Office files | On, before the first encrypting label reaches users beyond the pilot | Microsoft-recommended[^c07-spo-labels] |
 | PDF support | On, after the auto-labeling policies in [Chapter 09](09-auto-labeling-and-sensitive-information-types.md) have been simulated with PDFs in scope, because enabling PDFs can increase how many files existing auto-labeling policies label[^c07-spo-labels] | Microsoft-recommended, with the program's staging |

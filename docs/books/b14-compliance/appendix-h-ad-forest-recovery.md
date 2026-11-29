@@ -122,7 +122,7 @@ Restart-Service DFSR -PassThru
 Get-WinEvent -LogName 'DFS Replication' | Where-Object ID -EQ 4602 | Format-Table -AutoSize -Wrap
 ```
 
-The authoritative SYSVOL restore is for the first recovered domain controller only. The guide's warning words it as "the first DC to be restored in the forest root domain," while its step list asks for it on the first domain controller in each domain;[^aH-initial] the plan should state which the agency follows and test it. An authoritative restore on any further domain controller causes SYSVOL replication conflicts.[^aH-initial] SYSVOL still replicated by FRS is out of scope for the program's standard (it should have been migrated to DFS Replication); the guide refers to the BurFlags procedure for that case.[^aH-nonauth]
+The authoritative SYSVOL restore is for the first recovered domain controller only. The guide's warning words it as "the first DC to be restored in the forest root domain," while its step list asks for it on the first domain controller in each domain;[^aH-initial] the plan should state which the agency follows and test it. An authoritative restore on any further domain controller causes SYSVOL replication conflicts.[^aH-initial] SYSVOL still replicated by FRS is out of scope for the workbook's recommended standard (it should have been migrated to DFS Replication); the guide refers to the BurFlags procedure for that case.[^aH-nonauth]
 
 **3. Check the restored data** before going further. If it's damaged, restore another backup. If the domain controller holds an operations master role, add this registry value (REG_DWORD, `0`) so it doesn't wait for initial synchronization with partners that won't come back, and set it back to `1` when recovery is complete:[^aH-initial]
 
@@ -260,7 +260,7 @@ repadmin.exe /options DC_NAME -IS_GC
 
 The guide prints this command with an en dash before `IS_GC`; type a hyphen.
 
-**14. Recreate group managed service accounts** if their password generation details may have been exposed, after creating a new Key Distribution Service root key.[^aH-initial][^aH-determine] This is the one exception to the program's rule of a single root key per forest: a recovery step that replaces an exposed key, not a second key beside the first ([Service Accounts guide, A2](../guides/service-account-migration.md#migration-a)). If the old key is deleted and a new one created, restart the KDC on every domain controller: Learn's KDS page says a deleted key can stay cached and go on being used.[^aH-kds]
+**14. Recreate group managed service accounts** if their password generation details may have been exposed, after creating a new Key Distribution Service root key.[^aH-initial][^aH-determine] This is the one exception to the workbook's recommended rule of a single root key per forest: a recovery step that replaces an exposed key, not a second key beside the first ([Service Accounts guide, A2](../guides/service-account-migration.md#migration-a)). If the old key is deleted and a new one created, restart the KDC on every domain controller: Learn's KDS page says a deleted key can stay cached and go on being used.[^aH-kds]
 
 **15. Set the time source.** Configure the forest root PDC emulator to synchronize time from an external source.[^aH-initial]
 
@@ -330,7 +330,7 @@ When only one domain fails, recover its domain controllers as above, clean up th
 
 The rows support the controls; they don't satisfy them. The agency sets each control's parameters, owns the policy and procedures, and the assessor decides whether each is satisfied.[^aH-sp80053] The FedRAMP indicators bind cloud service providers; for the agency they are the vocabulary [Chapter 06](06-contingency-and-continuity.md#fedramps-recovery-planning-indicators) uses for its own evidence.[^aH-ksi]
 
-**Control states, recovery safety and evidence.** [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md)'s conventions apply to a recovery runbook as follows. **Authority:** Microsoft guidance for the sequence and commands; Mandated in substance for CP-2, CP-4 and CP-10 where the system's baseline selects them; the hybrid steps are program design (the table below). **Applies:** every forest that still holds domain controllers; Windows Server 2019 or later is the program's assumed minimum for domain controllers after January 12, 2027.
+**Control states, recovery safety and evidence.** [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md)'s conventions apply to a recovery runbook as follows. **Authority:** Microsoft guidance for the sequence and commands; Mandated in substance for CP-2, CP-4 and CP-10 where the system's baseline selects them; the hybrid steps are recommended design (the table below). **Applies:** every forest that still holds domain controllers; Windows Server 2019 or later is the program's assumed minimum for domain controllers after January 12, 2027.
 
 | State | This runbook | Evidence |
 |---|---|---|

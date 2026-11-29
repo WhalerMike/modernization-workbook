@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-How the program grades the two capstones that end the [compliance track](03-the-compliance-track.md) and the [implementation track](04-the-implementation-track.md): a four-level scale, a set of checks that apply to every submission, and a rubric for each of eight evidence areas. Then the closure reconstruction exam, the two credentials the program confers, and how they are renewed. The last part places the program's credentials beside the industry certifications people already hold and the NICE Framework's work roles. The scales, credentials and renewal rules are the program's design; the federal requirements and the external certifications are cited.
+How the program grades the two capstones that end the [compliance track](03-the-compliance-track.md) and the [implementation track](04-the-implementation-track.md): a four-level scale, a set of checks that apply to every submission, and a rubric for each of eight evidence areas. Then the closure reconstruction exam, the two credentials the program confers, and how they are renewed. The last part places the program's credentials beside the industry certifications people already hold and the NICE Framework's work roles. The scales, credentials and renewal rules are the workbook's recommended design; the federal requirements and the external certifications are cited.
 :::
 
 Federal training rules ask for more than completion. OMB Circular A-130 tells agencies to give users foundational and more advanced training and to "ensure that measures are in place to test the knowledge level" of those users, and to give role-based training to people with security and privacy roles before they get access or perform their duties.[^c05-a130] NIST SP 800-50 Rev. 1 is specific about what a good test looks like. It uses the four Kirkpatrick levels (reaction, learning, behavior and results) to evaluate training. For the second level, learning, it recommends "practical assessments that allow for the demonstration of knowledge and skill development and that mimic what will be experienced in the work role," using case studies, virtual labs, demonstrations and scenario-based exercises.[^c05-sp80050]
@@ -30,7 +30,7 @@ The program takes that literally. Every book before this one ends in a procedure
 
 ## The scale
 
-Every rubric in this chapter uses one four-level scale. It is the program's design, written in the language an assessor uses.
+Every rubric in this chapter uses one four-level scale. It is the workbook's recommended design, written in the language an assessor uses.
 
 | Level | Name | What it means |
 |---|---|---|
@@ -58,7 +58,7 @@ The last check exists because the source material for this chapter got one of th
 
 ## The eight evidence areas
 
-The compliance track organizes the books into eight evidence areas, and the implementation track builds one of them end to end. The areas and their anchor controls are the ones in [Chapter 03](03-the-compliance-track.md); the rubric adds the further controls a candidate is expected to place. Each row below names the books an answer draws on, the controls the candidate has to place, what earns level 2, and what level 3 adds. The control assignments are the program's design; the control names and baselines come from the SP 800-53 Release 5.2.0 catalog and the SP 800-53B baselines. Every control listed is in the Moderate baseline except two: the PM family, which isn't in any of the SP 800-53B system baselines, and AT-3(5), which is in the privacy baseline only.[^c05-sp80053]
+The compliance track organizes the books into eight evidence areas, and the implementation track builds one of them end to end. The areas and their anchor controls are the ones in [Chapter 03](03-the-compliance-track.md); the rubric adds the further controls a candidate is expected to place. Each row below names the books an answer draws on, the controls the candidate has to place, what earns level 2, and what level 3 adds. The control assignments are the workbook's recommended design; the control names and baselines come from the SP 800-53 Release 5.2.0 catalog and the SP 800-53B baselines. Every control listed is in the Moderate baseline except two: the PM family, which isn't in any of the SP 800-53B system baselines, and AT-3(5), which is in the privacy baseline only.[^c05-sp80053]
 
 | Area | Books | Controls to place | Level 2 evidence | Level 3 adds |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ The compliance track organizes the books into eight evidence areas, and the impl
 
 Three corrections were made to the source rubric while building this table. It listed IA-2(11) in the identity area; NIST withdrew that enhancement and incorporated it into IA-2(6).[^c05-sp80053] It listed AT-2(1) and AT-3(3), the practical-exercise enhancements, as training-area requirements; neither is in any SP 800-53B baseline, as [Book 14, Chapter 09](../b14-compliance/09-training-and-awareness-controls.md) also found. And it omitted AT-2(3), social engineering and mining, which the Moderate baseline does select.[^c05-sp80053] The continuity row keeps the source's one detail that a candidate often misses: CP-5 is withdrawn and incorporated into CP-2, so a candidate who assigns it a book has invented a control.[^c05-sp80053]
 
-The rule that a no-findings after-action report scores 0 is the program's design. An exercise that found nothing either tested nothing or recorded nothing, and either way it isn't evidence of readiness. The same reasoning drives the training row: Book 14, Chapter 09 builds the training record from one completion per person and course, and an answer that can show only a percentage hasn't shown the record.
+The rule that a no-findings after-action report scores 0 is the workbook's recommended design. An exercise that found nothing either tested nothing or recorded nothing, and either way it isn't evidence of readiness. The same reasoning drives the training row: Book 14, Chapter 09 builds the training record from one completion per person and course, and an answer that can show only a percentage hasn't shown the record.
 
 ## Scoring the compliance-track capstone
 
@@ -102,16 +102,16 @@ What the exam tests is the split the program turns on. Some closures can be read
 
 ## Two credentials
 
-The program confers two credentials. Both are competency credentials, not attendance certificates, and both are earned with artifacts. Their names and requirements are the program's design.
+The program confers two credentials. Both are competency credentials, not attendance certificates, and both are earned with artifacts. Their names and requirements are the workbook's recommended design.
 
 - **The practitioner credential** (implementation). It requires the implementation-track capstone at pass, plus the reconstruction exam done correctly for the area or areas the chosen build feeds. A practitioner has shown they can build a control and land the evidence that proves it.
-- **The assessor credential** (compliance). It requires the full reconstruction exam done correctly, with the tool-attestable and architecture-dependent split and the reasoning for each item, plus one of two routes through the capstone described in [Chapter 03](03-the-compliance-track.md). An ISSO or member of the compliance staff writes the compliance-track capstone and passes it. A control assessor doesn't write one; they score a submitted capstone against this rubric, and their scores are compared with a second assessor's. The program's design is that the two must agree within one level on every area and agree on the result. An assessor credential holder has shown they can trace and adjudicate the whole evidence model.
+- **The assessor credential** (compliance). It requires the full reconstruction exam done correctly, with the tool-attestable and architecture-dependent split and the reasoning for each item, plus one of two routes through the capstone described in [Chapter 03](03-the-compliance-track.md). An ISSO or member of the compliance staff writes the compliance-track capstone and passes it. A control assessor doesn't write one; they score a submitted capstone against this rubric, and their scores are compared with a second assessor's. The workbook's recommended design is that the two must agree within one level on every area and agree on the result. An assessor credential holder has shown they can trace and adjudicate the whole evidence model.
 
-A credential is a record before it is anything else. Each award is entered as one dated, per-person training record under AT-4, the same record [Book 14, Chapter 09](../b14-compliance/09-training-and-awareness-controls.md) uses as evidence for AT-2 and AT-3. SP 800-50 Rev. 1 warns that learning data can carry heightened sensitivity, because training records are often part of employment or contract records and can be tied to performance evaluations, and it tells program managers to manage the risks of processing that data, including in the learning management system.[^c05-sp80050] The program's design follows Book 14: per-person records stay in the system of record, and the summaries that leave it carry counts, not names.
+A credential is a record before it is anything else. Each award is entered as one dated, per-person training record under AT-4, the same record [Book 14, Chapter 09](../b14-compliance/09-training-and-awareness-controls.md) uses as evidence for AT-2 and AT-3. SP 800-50 Rev. 1 warns that learning data can carry heightened sensitivity, because training records are often part of employment or contract records and can be tied to performance evaluations, and it tells program managers to manage the risks of processing that data, including in the learning management system.[^c05-sp80050] The workbook's recommended design follows Book 14: per-person records stay in the system of record, and the summaries that leave it carry counts, not names.
 
 ## Recertification
 
-The source material defined the credentials but not how long they last. The program's design is that both expire after 12 months, and earlier when the procedure they certify changes materially, for example when a book's procedure is revised or a vendor retires the feature it depends on. Renewal is a short practical reassessment on what changed, scored on the same scale, not a repeat of the whole capstone.
+The source material defined the credentials but not how long they last. The workbook's recommended design is that both expire after 12 months, and earlier when the procedure they certify changes materially, for example when a book's procedure is revised or a vendor retires the feature it depends on. Renewal is a short practical reassessment on what changed, scored on the same scale, not a repeat of the whole capstone.
 
 That design follows the requirements and the market. AT-3 asks for role-based training before access, at an organization-defined frequency afterward, and when system changes require it; NIST sets no fixed interval.[^c05-sp80053] SP 800-50 Rev. 1 notes that people in role-based work may need "annual certifications or courses" to maintain their status.[^c05-sp80050] Microsoft's role-based and specialty certifications expire after one year and are renewed by passing a free online assessment on Microsoft Learn, available in the six months before expiry; a certification that lapses must be earned again by exam.[^c05-ms-renew] The program's annual cycle matches the cadence most of its candidates already keep.
 
@@ -127,7 +127,7 @@ People arrive with credentials already. The program's credentials are meant to s
 
 NIST SP 800-181 Rev. 1, published in November 2020, defines the NICE Framework as "a common, consistent lexicon that categorizes and describes cybersecurity work," built from task, knowledge and skill statements.[^c05-sp800181] The components themselves are versioned separately from that publication. The current release, version 2.2.0 of April 28, 2026, added a Cybersecurity Supply Chain Risk Management work role.[^c05-nice-news] Its data file lists five work role categories (Oversight and Governance, Design and Development, Implementation and Operation, Protection and Defense, and Investigation), 42 work roles and 11 competency areas, and links most work roles to a three-digit OPM cybersecurity code.[^c05-nice-json] Version 2.0.0, released March 5, 2025, had removed the Cyberspace Effects and Cyberspace Intelligence categories, cutting the count from seven categories to five.[^c05-nice-v2] Older role lists that show seven categories or 52 roles are out of date.
 
-The program maps its own roles to NICE work roles so that a credential, a position description and a training plan can all point at the same definition. The mapping is the program's design; the role names and codes are NIST's.[^c05-nice-json]
+The program maps its own roles to NICE work roles so that a credential, a position description and a training plan can all point at the same definition. The mapping is the workbook's recommended design; the role names and codes are NIST's.[^c05-nice-json]
 
 | Program role (where the books define it) | NICE work role | OPM code |
 |---|---|---|
@@ -159,7 +159,7 @@ SP 800-50 Rev. 1 tells managers to "encourage them to acquire industry-recognize
 | ISC2 CGRC | Governance, risk and compliance practice; two years of required work experience | 60 credits over each three-year cycle[^c05-isc2] |
 | ISACA CISA, CISM, CRISC | Audit and assessment; security management; IT risk and control[^c05-isaca] | Per ISACA's continuing education policy |
 
-Two uses follow, both the program's design. First, an industry certification can be a prerequisite for a track or can waive a module that teaches the same product skill. It can't waive a capstone, because no industry exam tests the agency's procedures or produces its evidence. Second, renewal cycles differ: one year for Microsoft, three for CompTIA and ISC2. The training record should hold each credential's own expiry date rather than assume the program's 12-month cycle, so that the readiness picture in [Chapter 10](10-measuring-readiness.md) is accurate.
+Two uses follow, both the workbook's recommended design. First, an industry certification can be a prerequisite for a track or can waive a module that teaches the same product skill. It can't waive a capstone, because no industry exam tests the agency's procedures or produces its evidence. Second, renewal cycles differ: one year for Microsoft, three for CompTIA and ISC2. The training record should hold each credential's own expiry date rather than assume the program's 12-month cycle, so that the readiness picture in [Chapter 10](10-measuring-readiness.md) is accurate.
 
 ## Score sheet
 

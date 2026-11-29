@@ -32,7 +32,7 @@ The five operating rules every step obeys are in [Chapter 02](02-day-two-is-wher
 
 ## The runbook at a glance
 
-The table is the program's design. NIST leaves almost every frequency here to the organization: CA-7 asks the organization to establish its own frequencies for monitoring and for assessing control effectiveness, and AC-6(7) asks for privilege reviews at an organization-defined frequency.[^c12-sp80053] Where another book in the workbook has already set a frequency, this table uses it.
+The table is the workbook's recommended design. NIST leaves almost every frequency here to the organization: CA-7 asks the organization to establish its own frequencies for monitoring and for assessing control effectiveness, and AC-6(7) asks for privilege reviews at an organization-defined frequency.[^c12-sp80053] Where another book in the workbook has already set a frequency, this table uses it.
 
 | Cadence | Step | What it proves | Controls it supports | Owner |
 |---|---|---|---|---|
@@ -53,13 +53,13 @@ The table is the program's design. NIST leaves almost every frequency here to th
 | Quarterly | Trend and evidence-quality review | Which controls drift repeatedly; which verdicts rest on manual evidence | CA-7 (CA-7(3) as design) | ISSM |
 | Quarterly | Known-bad event library refresh | The efficacy tests still reflect current attacker behavior and current schemas | CA-2, SI-4 | Detection engineering |
 
-: The operator runbook by cadence (program design) {.striped .hover}
+: The operator runbook by cadence (recommended design) {.striped .hover}
 
-The monthly regeneration and review match the cadence in [Book 14, Chapter 11](../b14-compliance/11-the-authorization-package.md#the-cadence). The Tier 0 monthly and other-privileged quarterly reviews are the program's choice in [Book 04, Chapter 09](../b04-access/09-access-governance.md) and [Book 04, Chapter 08](../b04-access/08-pim-self-request-with-approval.md), and they are never self-reviews. CA-7(3), Trend Analyses, isn't in any NIST baseline;[^c12-baselines] the quarterly trend review adopts it as a design choice, because a control that passed every month and then failed is a different finding from one that has always failed.
+The monthly regeneration and review match the cadence in [Book 14, Chapter 11](../b14-compliance/11-the-authorization-package.md#the-cadence). The Tier 0 monthly and other-privileged quarterly reviews are the workbook's recommendation in [Book 04, Chapter 09](../b04-access/09-access-governance.md) and [Book 04, Chapter 08](../b04-access/08-pim-self-request-with-approval.md), and they are never self-reviews. CA-7(3), Trend Analyses, isn't in any NIST baseline;[^c12-baselines] the quarterly trend review adopts it as a design choice, because a control that passed every month and then failed is a different finding from one that has always failed.
 
 ## Daily: the eight everyday tasks, governed
 
-The source runbook took eight tasks as they actually arrive at many service desks, by email, under standing administrator rights, closed with a reply, and rewrote each as a governed procedure. [Chapter 02](02-day-two-is-where-compliance-lives.md#what-changes-for-everyday-tasks) has the one-line summary of each. Here is the procedure an operator follows. The first five are request-driven; the last three are standing operations. The illustrative catalog item names are the program's design ([Chapter 05](05-the-service-catalogs.md)).
+The source runbook took eight tasks as they actually arrive at many service desks, by email, under standing administrator rights, closed with a reply, and rewrote each as a governed procedure. [Chapter 02](02-day-two-is-where-compliance-lives.md#what-changes-for-everyday-tasks) has the one-line summary of each. Here is the procedure an operator follows. The first five are request-driven; the last three are standing operations. The illustrative catalog item names are the workbook's recommended design ([Chapter 05](05-the-service-catalogs.md)).
 
 ### 1. Password reset
 
@@ -217,7 +217,7 @@ A note on the control the source cited here. It named AC-2(7), Privileged User A
 
 The eight procedures replace habits, and the last step of the move is enforcement: standing administrator rights leave day-to-day operations (task 8), and a request that arrives by email no longer gets actioned from the email. That step follows the workbook's implementation conventions ([Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md)); the role and scope configuration it relies on is [Chapter 04's](04-help-desk-authority-in-entra.md#b15-04-putting-the-authority-model-in-place), and the integration gate is [Chapter 06's](06-saas-integration-governance.md#b15-06-putting-the-gate-in-place).
 
-**Authority:** Risk-based recommended, the program's position, for the eight procedures. Mandated where the system's baseline selects the controls each task names (IA-5, AC-2, AC-6(7), AU-9 and the others above). Microsoft-recommended for archiving sign-in activity in a SIEM run by security operations (task 7, above).
+**Authority:** Risk-based recommended, the workbook's position, for the eight procedures. Mandated where the system's baseline selects the controls each task names (IA-5, AC-2, AC-6(7), AU-9 and the others above). Microsoft-recommended for archiving sign-in activity in a SIEM run by security operations (task 7, above).
 **Applies:** all tenants. License-dependent: just-in-time activation needs PIM (Entra ID P2 or Entra ID Governance; [Chapter 04](04-help-desk-authority-in-entra.md#b15-04-putting-the-authority-model-in-place)).
 
 | How-template step | Where this chapter covers it, or what it adds |
@@ -288,7 +288,7 @@ The daily work produces most of the evidence. The longer cycles check that the e
 
 The table at the top of this chapter is organized by step. An assessor, and the owner of each control family, reads it the other way: for identity, devices, applications, data and network, what happens every day, week, month, quarter and year, and who does it. The table below is that view, with the annual cycle the steps above leave out. Each row is a recurring task in the ITSM tool ([Chapter 05](05-the-service-catalogs.md)), generated on its schedule, assigned to its owner, and closed with an evidence record like every other task ([Chapter 11](11-attestation-and-the-compliance-app.md)), so the calendar and the evidence are the same thing.
 
-Each task carries its authority ([Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#authority-labels)). **M** is mandated: a CISA binding operational directive sets the frequency. **MS** is Microsoft-recommended. Everything else is the program's choice (**P**), inside the organization-defined frequencies NIST leaves open,[^c12-sp80053] and an agency should set its own and record why.
+Each task carries its authority ([Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#authority-labels)). **M** is mandated: a CISA binding operational directive sets the frequency. **MS** is Microsoft-recommended. Everything else is the workbook's recommendation (**P**), inside the organization-defined frequencies NIST leaves open,[^c12-sp80053] and an agency should set its own and record why.
 
 | Family | Daily | Weekly | Monthly | Quarterly | Annual |
 |---|---|---|---|---|---|
@@ -427,7 +427,7 @@ Everything above depends on automation: log sources, detection rules, deployment
 | Baseline conformance re-check | Does configuration still match the intended baseline after reconciliation? | Drift survives a reconciliation cycle | CM-6 |
 | Workflow tests | Do the ITSM flows still route, approve, escalate and close as designed? | A test in the non-production instance fails | CA-2; CM-3 |
 
-: The validation harnesses (program design) {.striped .hover}
+: The validation harnesses (recommended design) {.striped .hover}
 
 Every harness result is written to the evidence contract as assessment evidence ([Chapter 11](11-attestation-and-the-compliance-app.md#one-record-every-source)), so the checks on the automation are themselves part of the package.
 
@@ -491,7 +491,7 @@ As with the compliance application, the agency should use what its platforms shi
 
 ## Honest limits
 
-- **The runbook is design, not mandate.** Every frequency in it is the program's choice, within ranges NIST leaves to the organization, except the few a CISA directive sets, which the [family cadence](#the-cadence-by-control-family) marks M; an agency should set its own and record why.
+- **The runbook is design, not mandate.** Every frequency in it is the workbook's recommendation, within ranges NIST leaves to the organization, except the few a CISA directive sets, which the [family cadence](#the-cadence-by-control-family) marks M; an agency should set its own and record why.
 - **Some steps still need people.** Identity verification for a reset, the second approval on a high-risk task, the access review decision and the quarterly trend review are human judgments. The runbook makes them recorded and scheduled; it doesn't automate them away.
 - **The probe sees what the APIs expose.** Graph reports the last synchronization time and recorded conflicts, not every class of synchronization error; Connect Health reports more but needs its agent and, for full alert coverage, the default synchronization configuration.[^c12-connect-health]
 - **Evidence is only as good as the step that produced it.** A task closed by hand with a "done" note is still visible as a human-only closure. The runbook makes those visible; it can't make them good.

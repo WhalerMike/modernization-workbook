@@ -82,7 +82,7 @@ These are the controls the book's second half argues about: assessment that meas
 
 ### Provenance and integrity of the record: AU, SA, SR and SI
 
-Chapter 04's provenance and Chapter 07's evidence chain rest on these controls. None of them names a particular signing or hashing method; the method is the program's design.
+Chapter 04's provenance and Chapter 07's evidence chain rest on these controls. None of them names a particular signing or hashing method; the method is the workbook's recommended design.
 
 | Control | Title | What it asks, in short | NIST SP 800-53B | FedRAMP 2026 | Indicators | Carried in | Other books |
 |---|---|---|---|---|---|---|---|
@@ -245,9 +245,9 @@ AC-16, PM-5(1), PM-7, PM-12 and SI-4(7) are in no NIST baseline and no FedRAMP c
 
 ### Controls the surface slots report against
 
-[Chapter 11](11-reciprocity-and-one-authorization.md) describes the seven surface slots, the places where each platform's evidence lands, each with a primary control pair. The pairs are the program's design; the indicator mappings below are FedRAMP's, and they correct several the source material assumed.
+[Chapter 11](11-reciprocity-and-one-authorization.md) describes the seven surface slots, the places where each platform's evidence lands, each with a primary control pair. The pairs are the workbook's recommended design; the indicator mappings below are FedRAMP's, and they correct several the source material assumed.
 
-| Plane (program design) | Primary controls | Indicators that cite them | Source assumed |
+| Plane (recommended design) | Primary controls | Indicators that cite them | Source assumed |
 |---|---|---|---|
 | Identity | IA-2, AC-2 | KSI-IAM-APM, IAM-ELP, IAM-JIT, IAM-SNU, IAM-SUS | KSI-IAM |
 | Addressing | CM-8, AC-4 | CM-8: KSI-PIY-GIV. AC-4: KSI-IAM-ELP, IAM-JIT, IAM-SNU | KSI-PIY and KSI-CNA |

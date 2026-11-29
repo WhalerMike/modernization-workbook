@@ -50,7 +50,7 @@ A finding this page addresses is ready for closure when every applicable state h
 
 ## Defaults the agency can justify {#b20-03-defaults-the-agency-can-justify}
 
-A label policy can set a default label separately for five kinds of item: documents (and Loop components and pages), emails, meetings and calendar events, new groups and sites, and Power BI content. Users can change the default to match the content.[^c03-labels] The program's defaults, and the reason for each:
+A label policy can set a default label separately for five kinds of item: documents (and Loop components and pages), emails, meetings and calendar events, new groups and sites, and Power BI content. Users can change the default to match the content.[^c03-labels] The workbook's recommended defaults, and the reason for each:
 
 | Item | Default | Why this one | Never default to |
 |---|---|---|---|
@@ -60,7 +60,7 @@ A label policy can set a default label separately for five kinds of item: docume
 | New groups and sites | `Internal site` | New containers start private-to-the-agency, not public; owners raise the label for CUI work | `Public` container settings, or a label that blocks guests where a team needs them |
 | Power BI | `Internal`, with mandatory labeling | Reports are built from extracts of systems of record; a label travels with exports to Excel, PowerPoint and PDF | A CUI label: Power BI's default applies to every new item, CUI or not |
 
-: Default labels (program's design; every default has a decision record) {.striped .hover}
+: Default labels (the workbook's recommended design; every default has a decision record) {.striped .hover}
 
 Behaviors to know before choosing:
 
@@ -70,7 +70,7 @@ Behaviors to know before choosing:
 - **Power BI's default isn't retroactive and doesn't apply to service principals, APIs or B2B guests.** A new default applies to content created or edited after it is published.[^c03-pbi-default]
 - **The SharePoint document library default label is a separate, licensed feature** (E5/G5-level) and is still in development in GCC;[^c03-purview-sd][^c03-gcc] [Chapter 07](07-sharepoint-and-onedrive.md) covers it for commercial tenants and the interim path for government ones.
 
-**Authority:** Microsoft-recommended for the cautions (don't default to an encrypting label; pair mandatory labeling with a default) (Microsoft Learn, "Learn about sensitivity labels," accessed Nov 11, 2026). The choice of defaults is risk-based recommended, the program's position, for the risk that content stays unlabeled and invisible to DLP.
+**Authority:** Microsoft-recommended for the cautions (don't default to an encrypting label; pair mandatory labeling with a default) (Microsoft Learn, "Learn about sensitivity labels," accessed Nov 11, 2026). The choice of defaults is risk-based recommended, the workbook's position, for the risk that content stays unlabeled and invisible to DLP.
 **Applies:** License-dependent: manual labeling and label policies from Microsoft 365 E3/G3; Power BI labels with E3/G3 or EMS E3; the SharePoint library default with E5/G5-level plans.[^c03-purview-sd] Environment-dependent: see the availability table below.
 
 ### Mandatory labeling and the downgrade justification

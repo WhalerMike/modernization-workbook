@@ -59,11 +59,11 @@ Purview offers four kinds of classifier. Each climbs a rung in precision and in 
 | Exact data match (EDM) | Values from the agency's own table (hashed), confirmed by supporting fields nearby | Records the agency holds a list of: employee IDs with names, beneficiary or case numbers with dates of birth | Lowest: a match must be an actual row | Schema, hashed upload, refresh schedule |
 | Trainable classifier | Documents that resemble a category (case notes, budget working papers) | Categories with no pattern | Variable; needs real samples | Seed samples, train, test |
 
-: The classifier ladder (program design) {.striped .hover}
+: The classifier ladder (recommended design) {.striped .hover}
 
 ![The classifier ladder: each rung adds precision and effort, so the program climbs only as far as the false-positive rate requires, and labels are applied in two places, recommended in Office apps and applied by the service.](../../images/diagrams/b20-information-protection/svg/ch09-classifier-ladder.svg){#fig-ch09-classifier-ladder fig-alt="A diagram with four rung cards in a row, joined left to right by amber arrows. Rung 1, slate, built-in sensitive information type: Microsoft's patterns for common identifiers, tuned by confidence and count. Rung 2, blue, custom sensitive information type: the agency's own format, as a tested rule package. Rung 3, green, exact data match: a real row from the agency's hashed table, with the lowest false positives. Rung 4, violet, trainable classifier: documents that resemble a category, which needs real samples. A bold amber line below says each rung adds precision and effort, and to climb only as far as the false-positive rate requires. It leads to two cards: a blue card, client-side in Office apps, which recommends a label while the user works, CUI Basic, so the author learns the rule; and a green card, service-side auto-labeling policies, which apply the label without the user, at rest in SharePoint and OneDrive and in transit in Exchange. A note at the bottom says every classifier has a row in the classifier register: what it detects, which label or rule uses it, its owner, confidence and count, last tuning date and false-positive rate."}
 
-**Authority:** Risk-based recommended (the program's position: climb only as far as the false-positive rate requires). EDM is the rung to reach for when a pattern-based type produces more false positives than the policy owner accepts and the agency holds the source table: an EDM match has to be a real value from the agency's data, so a nine-digit number that isn't in the table doesn't match.[^c09-edm]
+**Authority:** Risk-based recommended (the workbook's position: climb only as far as the false-positive rate requires). EDM is the rung to reach for when a pattern-based type produces more false positives than the policy owner accepts and the agency holds the source table: an EDM match has to be a real value from the agency's data, so a nine-digit number that isn't in the table doesn't match.[^c09-edm]
 **Applies:** EDM and trainable classifiers are License-dependent; check the plan in the Purview service description.[^c09-licensing] Environment-dependent as shown in [Prerequisites](#prerequisites).
 
 The program keeps a **classifier register**, one row per classifier: what it detects, which label or DLP rule uses it, the policy owner, the confidence and count used, the last tuning date and the false-positive rate at that date. A classifier that nobody owns is a source of false positives nobody will fix.
@@ -88,7 +88,7 @@ The program's starting points, to be tuned against each simulation:
 | Alert only (security monitor) | Medium | 10 or more | Visibility, not action |
 | EDM-based type | High (EDM's generated rule) | 1 | An EDM match is already a real record |
 
-: Starting confidence and count (program design) {.striped .hover}
+: Starting confidence and count (recommended design) {.striped .hover}
 
 ## Custom types as code
 
@@ -164,7 +164,7 @@ The first test should return the high-confidence pattern and the second the low 
 
 EDM matches content against the agency's own table of values. The schema and the values are sensitive, so the EDM Upload Agent hashes them with a salt before upload and only hashes leave the agency.[^c09-edm] EDM supports DLP (SharePoint, OneDrive, Teams chat, Exchange, devices), service-side auto-labeling (SharePoint, OneDrive, Exchange), client-side auto-labeling, Insider Risk Management and eDiscovery.[^c09-edm]
 
-The program uses the **two-computer method** Microsoft names as best practice: one computer, in a secured enclave with no direct connection to the tenant, hashes the clear-text table; a second computer uploads only the hash and salt files, so the clear-text values are never on a computer connected to the tenant.[^c09-edm-upload] Both computers must run the same version of the EDM Upload Agent.[^c09-edm-upload]
+The workbook recommends the **two-computer method** Microsoft names as best practice: one computer, in a secured enclave with no direct connection to the tenant, hashes the clear-text table; a second computer uploads only the hash and salt files, so the clear-text values are never on a computer connected to the tenant.[^c09-edm-upload] Both computers must run the same version of the EDM Upload Agent.[^c09-edm-upload]
 
 Microsoft publishes the EDM Upload Agent for Commercial and GCC as one download.[^c09-edm-upload] Install that agent.
 
@@ -195,7 +195,7 @@ EdmUploadAgent.exe /GetSession /DataStoreName <datastore>
 
 After the upload, test the EDM type with `Test-DataClassification` and wait 24 hours before testing it in a DLP policy, as Microsoft advises.[^c09-edm-schema] Delete the clear-text export from the hashing computer when the hash is made; the data owner, not the platform owner, decides how long the hashing computer keeps anything.
 
-**Authority:** Microsoft-recommended (the two-computer method and the 24-hour wait). Risk-based recommended (the program's position): the refresh schedule follows the source system's change rate, and the data owner signs off each refresh, because a stale table produces false negatives silently.
+**Authority:** Microsoft-recommended (the two-computer method and the 24-hour wait). Risk-based recommended (the workbook's position): the refresh schedule follows the source system's change rate, and the data owner signs off each refresh, because a stale table produces false negatives silently.
 **Applies:** License-dependent; Environment-dependent: EDM is listed as Available in GCC, with the Commercial and GCC upload agent.[^c09-gcc]
 
 ## Trainable classifiers
@@ -216,7 +216,7 @@ Purview applies labels automatically in two places, and they complement each oth
 
 : Two places labels are applied automatically {.striped .hover}
 
-The program uses both: client-side **recommendation** for CUI Basic, so the author learns the rule; service-side **application** for content at rest and in mail, so the label doesn't depend on the author. A service-side policy that matches the same content as the default library label from [Chapter 07](07-sharepoint-and-onedrive.md) is checked for conflict in simulation, because simulation shows one policy's result and the enforced result is resolved only when all policies run.[^c09-autolabel]
+The workbook recommends both: client-side **recommendation** for CUI Basic, so the author learns the rule; service-side **application** for content at rest and in mail, so the label doesn't depend on the author. A service-side policy that matches the same content as the default library label from [Chapter 07](07-sharepoint-and-onedrive.md) is checked for conflict in simulation, because simulation shows one policy's result and the enforced result is resolved only when all policies run.[^c09-autolabel]
 
 ## How: service-side auto-labeling from simulation to rollout
 

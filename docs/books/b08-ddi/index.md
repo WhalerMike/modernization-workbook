@@ -66,9 +66,9 @@ Every chapter aligns to one sequence. It is the order in which the work is done,
 
 **Inventory → Coexist → Migrate authority → Federate clouds → Decommission AD DNS and DHCP → Harden and evidence**
 
-Five configuration decisions carry most of the risk along the way. Each is settled in [Chapter 08](08-reference-architecture.md) and checked in [Chapter 11](11-operating-the-control-plane.md):
+Five configuration decisions carry most of the risk along the way. [Chapter 08](08-reference-architecture.md) recommends a choice for each, with its reasons, and the agency's choice is checked in [Chapter 11](11-operating-the-control-plane.md):
 
-| Decision | Settled in | Phase |
+| Decision | Recommended in | Phase |
 |----|----|----|
 | 1. redirect-dns targets a network-addressable agency resolver | Ch 05, Ch 08 | Migrate authority |
 | 2. The agency resolver is the first hop; other resolvers are its forwarders | Ch 05, Ch 08 | Migrate authority |

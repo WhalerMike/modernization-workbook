@@ -31,7 +31,7 @@ The order keeps the retirement reversible as long as it can be: nothing is delet
 | **R1 Decide** | The disposition is recorded (Chapter 02's rubric), with the owner's agreement and the decision record; for a replace, the replacement is live | Application owner; architecture board ([Chapter 07](07-who-governs-the-architecture.md#four-gates)) | The decision record |
 | **R2 Quiet** | From the quiet date, no dependent system calls the application and no one signs in to it; users and dependent owners have been told | Application owner | The dependency map's edges ([Chapter 02](02-triaging-the-portfolio.md#recording-dependencies-as-an-evidence-map)) and the sign-in log |
 | **R3 Records** | The records officer has signed off: each record class migrated, transferred or scheduled for destruction ([Chapter 06](06-compliance-by-design.md#records-from-design-to-decommissioning)) | Records officer | The disposition and its authority |
-| **R4 Switch off** | Sign-in is disabled and the service stopped, reversibly, for the reversible window (the program's design: 30 days) | Application owner, through a change | The change record |
+| **R4 Switch off** | Sign-in is disabled and the service stopped, reversibly, for the reversible window (the workbook's recommended design: 30 days) | Application owner, through a change | The change record |
 | **R5 Remove** | After the window, every item in the footprint is removed by its owning team | Each owning team | The removal records |
 | **R6 Close** | The authorization is closed and the CMDB item retired ([Book 14](../b14-compliance/index.md), closing a retired system's authorization) | Authorizing official; asset manager | The closing decision and the plan's manifest |
 

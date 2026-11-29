@@ -104,13 +104,13 @@ An application in the portfolio is also an identity in the tenant: an app regist
 | **Conditional Access compatibility** | Whether Conditional Access can govern sign-in to it: a modern protocol (OpenID Connect, OAuth 2.0, SAML, or published through Application Proxy), or a legacy one that can't be targeted; and for an app that calls APIs as itself, whether it is a single-tenant service principal that workload identity Conditional Access can reach | The app's protocol from the sign-in logs; [Chapter 03](03-the-target-reference-architecture.md#applications-that-stay-on-premises-publishing-through-application-proxy) for publishing |
 | **Last activity** | The most recent sign-in as client or resource | The service principal sign-in activity report, or sign-in logs where the report isn't available |
 | **Data sensitivity** | The FIPS 199 confidentiality impact, already scored as a criterion | The triage record |
-| **Retirement candidate** | Yes when the disposition is retire, or when there has been no activity for 90 days (*design guidance*, settled as [WD-148](../../about/decision-register.md#wd-148)) | The triage record and last activity |
+| **Retirement candidate** | Yes when the disposition is retire, or when there has been no activity for 90 days (*design guidance*, the workbook's recommended threshold in [WD-148](../../about/decision-register.md#wd-148)) | The triage record and last activity |
 
 : Identity and access intake fields {.striped .hover}
 
 Microsoft's guidance on redirect URIs is to maintain ownership of every one, monitor their DNS records, avoid wildcards and insecure schemes, and keep the list small; a lapse in ownership of one redirect URI can lead to compromise of the application.[^c02-app-best] Wildcards are accepted only for apps that sign in work or school accounts and only through the manifest, and Microsoft strongly recommends absolute URIs instead.[^c02-reply-url] An abandoned domain, or a CNAME left pointing at a deprovisioned cloud resource, can be taken over, and whoever takes it can receive what the application sends there, OAuth credentials included.[^c02-dangling]
 
-**The attack-path rank.** The program's design is a simple additive score, calibrated the way the rubric is ([Calibrating the rubric](#calibrating-the-rubric)). Points accumulate:
+**The attack-path rank.** The workbook's recommended design is a simple additive score, calibrated the way the rubric is ([Calibrating the rubric](#calibrating-the-rubric)). Points accumulate:
 
 | Signal | Points |
 |---|---|
@@ -126,9 +126,9 @@ Microsoft's guidance on redirect URIs is to maintain ownership of every one, mon
 | Confidentiality impact high or moderate | 2 or 1 |
 | A retirement candidate that still holds a credential or permission | 1 |
 
-: Attack-path rank (program design) {.striped .hover}
+: Attack-path rank (recommended design) {.striped .hover}
 
-An application scoring 8 or more goes into the next factory wave whatever its disposition; 4 to 7 joins a wave within the planning horizon; below 4 is fixed with its own modernization or retirement. Ties go to the higher data sensitivity. The score and its thresholds are the program's settled starting point ([WD-148](../../about/decision-register.md#wd-148)), not a standard, and change after calibration.
+An application scoring 8 or more goes into the next factory wave whatever its disposition; 4 to 7 joins a wave within the planning horizon; below 4 is fixed with its own modernization or retirement. Ties go to the higher data sensitivity. The score and its thresholds are the workbook's recommended starting point ([WD-148](../../about/decision-register.md#wd-148)), not a standard, and change after calibration.
 
 **Rank the portfolio.** Run [Book 13, Chapter 14, Step 1](../b13-governance/14-application-secret-and-configuration-governance.md#application-governance-record) first; it writes `app-governance-tenant-<date>.csv`. The ranking below also reads `<record.csv>`, the governance record, which carries `Confidentiality`, `BusinessOwner`, `Disposition`, `SecretException` (the secret's exception ID) and `CaCompatible` (`No` where Conditional Access can't govern the app) for each `AppId`; `<owned-domains.txt>`, the agency's list of domains it controls, one per line; and `<out-dir>`, the evidence folder.
 
@@ -168,7 +168,7 @@ The output is one row per application with its score, its wave, and the redirect
 
 ## Recording dependencies as an evidence map
 
-Dependencies are the criterion a scoring sheet handles worst. A single score doesn't say what an application is connected to, on whose evidence, or which of those connections a move would break. The program's design is to record dependencies as an evidence map, a list of typed entities joined by typed, directed relationships, each relationship carrying its source. The dependency score is then computed from the map rather than estimated by the owner.
+Dependencies are the criterion a scoring sheet handles worst. A single score doesn't say what an application is connected to, on whose evidence, or which of those connections a move would break. The workbook's recommended design is to record dependencies as an evidence map, a list of typed entities joined by typed, directed relationships, each relationship carrying its source. The dependency score is then computed from the map rather than estimated by the owner.
 
 ### What goes on the map
 
@@ -216,7 +216,7 @@ The observed basis comes from the sources in the criteria table: network flows, 
 
 ## A scored rubric, not a study per application
 
-The program's design is a two-axis score, a set of decision rules and an override.
+The workbook's recommended design is a two-axis score, a set of decision rules and an override.
 
 ### Step 1: score two axes
 
@@ -253,7 +253,7 @@ The proposed disposition goes to the application owner for a fixed review window
 
 ### Calibrating the rubric
 
-Before applying the rubric to the portfolio, the program's design is to run it on a calibration set of thirty to fifty applications that experienced architects already know well, and to compare the rubric's answers with theirs. Where they disagree, the weights or thresholds change, not the architects' judgment of those applications. The calibration is repeated after the first wave, when the agency has real costs for each disposition.
+Before applying the rubric to the portfolio, the workbook's recommended design is to run it on a calibration set of thirty to fifty applications that experienced architects already know well, and to compare the rubric's answers with theirs. Where they disagree, the weights or thresholds change, not the architects' judgment of those applications. The calibration is repeated after the first wave, when the agency has real costs for each disposition.
 
 ### Keeping it honest
 
@@ -274,7 +274,7 @@ Triage produces decisions; capital planning funds them. The two have to connect,
 
 ## Honest limits
 
-- **The rubric is the program's design.** Federal policy requires capital planning, an inventory, an enterprise architecture with a transition plan and the phase-out of unsupported systems. It doesn't prescribe this rubric, these thresholds or these six names.
+- **The rubric is the workbook's recommended design.** Federal policy requires capital planning, an inventory, an enterprise architecture with a transition plan and the phase-out of unsupported systems. It doesn't prescribe this rubric, these thresholds or these six names.
 - **Scores are only as good as the inventory.** GAO notes that the extent of legacy IT across the government is unknown.[^c02-gao25] Many agencies will find their inventory is the first thing triage fixes.
 - **Vendor lists are written for cloud migration.** AWS's and Microsoft's strategies describe moving workloads into their clouds. The dispositions here are about the application's future regardless of where it runs, and an agency should read vendor guidance with that difference in mind.
 

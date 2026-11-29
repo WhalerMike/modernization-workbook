@@ -80,7 +80,7 @@ D = decides (accountable) · R = does the work · C = consulted · blank = infor
 | The unified naming and identity record that assessments resolve to | C | C | C | | C | D, R | C | | | |
 | Cross-pillar correlation and routing of findings | | D, R | C | | R | C | C | | | |
 | Control requirements and evidence standard per pillar | | C | D | C | C | C | C | C | C | |
-| Maturity target per pillar (program design, not a mandate) | C | D | C | C | R | | | | | |
+| Maturity target per pillar (recommended design, not a mandate) | C | D | C | C | R | | | | | |
 | Approved assessment tools and pinned versions | | C | D | | | | C | R | C | |
 | Assessment accounts, consent grants and their scope | | | D | | | R | C | R | | |
 | Assessment calendar and re-runs after remediation | | D | C | | C | | C | R | C | |

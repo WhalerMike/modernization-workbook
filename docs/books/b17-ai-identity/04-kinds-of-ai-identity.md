@@ -53,7 +53,7 @@ A managed identity can also serve as the credential for an app registration, thr
 
 Workload identity federation lets an app registration or a user-assigned managed identity trust tokens from an external identity provider and exchange them for Entra ID access tokens, so the workload holds no secret. Microsoft supports it for Kubernetes clusters on any cloud or on premises, GitHub Actions, Google Cloud, AWS through IAM outbound identity federation, SPIFFE and SPIRE, Azure Pipelines and other platforms that issue OpenID Connect tokens. The credential's issuer, subject and audience must match the external token exactly, and the federated credential flow doesn't accept tokens issued by Entra ID itself.[^c04-wif] An AI agent running on another cloud can therefore reach Microsoft Graph or an agency API without a stored secret, provided its home platform can issue a token Entra ID will trust.
 
-The order of preference among these credentials is settled in the workbook: a managed identity where the workload runs in Azure, a federated credential where it runs elsewhere, a certificate only where neither applies, and a secret only by exception ([Book 02, Chapter 09](../b02-identity/09-building-the-entra-target.md), [Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md)). Nothing about AI changes that order.
+The workbook recommends one order of preference among these credentials: a managed identity where the workload runs in Azure, a federated credential where it runs elsewhere, a certificate only where neither applies, and a secret only by exception ([Book 02, Chapter 09](../b02-identity/09-building-the-entra-target.md), [Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md)). Nothing about AI changes that order.
 
 ### Policy on workload identities
 
@@ -144,7 +144,7 @@ Three points need saying plainly.
 
 **Authorization is pending.** Microsoft's service description says that as of October 1, 2026, Agent 365 meets all FedRAMP High controls reviewed by its independent third-party assessor, and that final authorization by Microsoft's accrediting agency is pending.[^c04-a365-sd] An agency authorizing an AI system that depends on Agent 365 should check the service's current FedRAMP status itself rather than assume it ([Book 10, Chapter 03](../b10-cloud-boundary/03-what-changed-at-fedramp.md)). <!-- claims-ok: the vendor's statement, attributed, with authorization pending -->
 
-The program's position follows [Book 04, Chapter 03](../b04-access/03-the-conditional-access-model.md): it builds on capabilities that are generally available in the agency's own cloud, and records preview capabilities as watch items. Agent identities themselves meet that bar in commercial and, with the listed gaps, in GCC. Policies on agents' user accounts and agent risk conditions don't yet. Where agent identities aren't available, the same governance applies to the service principals and managed identities the agents run as instead: an owner of record, least-privilege grants, a credential without a stored secret, and a lifecycle that ends.
+The workbook's recommended position follows [Book 04, Chapter 03](../b04-access/03-the-conditional-access-model.md): it builds on capabilities that are generally available in the agency's own cloud, and records preview capabilities as watch items. Agent identities themselves meet that bar in commercial and, with the listed gaps, in GCC. Policies on agents' user accounts and agent risk conditions don't yet. Where agent identities aren't available, the same governance applies to the service principals and managed identities the agents run as instead: an owner of record, least-privilege grants, a credential without a stored secret, and a lifecycle that ends.
 
 ::: {.callout-note}
 ## Note for readers of Book 04
@@ -163,7 +163,7 @@ The common shape is the one this chapter started with. Each platform gives agent
 
 ## Classifying the AI estate
 
-The program classifies every AI system found in the inventory or in the directory by the kind of identity it uses. The classes and their consequences are program design:
+The program classifies every AI system found in the inventory or in the directory by the kind of identity it uses. The classes and their consequences are recommended design:
 
 | Kind | What the directory holds | Owner of record | Preferred credential | Policy surface | Ends when |
 |---|---|---|---|---|---|

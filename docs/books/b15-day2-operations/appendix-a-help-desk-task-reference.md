@@ -28,7 +28,7 @@ The reference behind [Chapter 04](04-help-desk-authority-in-entra.md): every ide
 |---|---|
 | Least-privileged role | The narrowest built-in or custom role that can do the task, from Microsoft's documentation.[^aA-by-task] "Not help desk" means the program routes the task elsewhere even if a help desk role could technically do it |
 | Scope | Where the program assigns the role: an administrative unit (AU), one application, or the tenant |
-| Approval | Who must approve in the ticket before the technician activates a role. All approvals are the program's design |
+| Approval | Who must approve in the ticket before the technician activates a role. All approvals are the workbook's recommended design |
 | Verify before | What the technician confirms before acting. "Target check" means the user holds no admin role, isn't a member or owner of a role-assignable group, and isn't in a restricted management AU ([Chapter 04](04-help-desk-authority-in-entra.md#whose-account-the-role-can-touch)) |
 | Evidence | The audit activity Microsoft logs for the change,[^aA-audit] plus the ticket record. Every activation also logs "Add member to role completed (PIM activation)"[^aA-audit] |
 
@@ -153,7 +153,7 @@ These are the program's starting service levels for help desk identity tickets, 
 
 ## Conditions a supervisor reports
 
-The service desk supervisor reports each of these to the identity governance officer within one business day of discovery (program design):
+The service desk supervisor reports each of these to the identity governance officer within one business day of discovery (recommended design):
 
 - A privileged activation whose ticket number doesn't match an assigned ticket.
 - A directory change by a help desk account with no approved ticket.

@@ -63,7 +63,7 @@ Every change that moves authority, whether one zone, one forwarder, one DHCP sco
 
 ![The per-zone cutover loop and its rollback point.](../../images/diagrams/b08-ddi/svg/ch10-cutover-loop.svg){#fig-ch10-cutover-loop fig-alt="Six steps top to bottom: lower the TTL ahead of the change and record the original value; export, transform and import with a dry run first, excluding SOA, apex NS and AD locator records; validate from every origin, forward and reverse; switch authority through delegation, forwarders and client resolver settings; hold and observe with query logs, drift checks and SRV checks; restore the TTL and close the change. Dashed red arrows from the validate and observe steps lead to a rollback point where the change is reverted and the old authority still answers."}
 
-1. **Lower the TTL ahead of the change.** Cached answers outlive the change by up to the old TTL, so reduce TTLs on the records that will move (the program uses 300 seconds, set at least 48 hours before cutover) and record the original values so they can be restored.
+1. **Lower the TTL ahead of the change.** Cached answers outlive the change by up to the old TTL, so reduce TTLs on the records that will move (the workbook recommends 300 seconds, set at least 48 hours before cutover) and record the original values so they can be restored.
 2. **Export, transform and import, dry run first.** Never migrate the SOA or apex NS records; the target platform creates its own. Leave Active Directory locator records (SRV and `_msdcs`) where domain controllers can still register them (see Phase 5).
 3. **Validate from every origin.** Query the moved names, forward and reverse, from on-premises, each cloud, and the branch path. A name that resolves only from where it was tested has not been validated.
 4. **Switch authority.** Change the delegation, the forwarders or the clients' resolver settings, one at a time.
@@ -276,7 +276,7 @@ Before the next SD-WAN or DDI change, whatever phase the program is in: audit ev
 
 The six phases already carry most of [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md)'s How template; this table says where each part is, and names the two the phases leave implicit.
 
-**Authority:** Risk-based recommended: the phases, gates and durations are the program's position, for the risk of a forest-wide outage from lost locator records; the controls they put in place carry their own authority ([Chapter 03](03-federal-requirements.md)). **Applies:** Environment-dependent: Azure Private DNS behaviors (autoregistration, no signing) shape the rollback and the signed-zone rule, and the GCC Moderate limits are in [Appendix C](appendix-c-applicability.md).
+**Authority:** Risk-based recommended: the phases, gates and durations are the workbook's position, for the risk of a forest-wide outage from lost locator records; the controls they put in place carry their own authority ([Chapter 03](03-federal-requirements.md)). **Applies:** Environment-dependent: Azure Private DNS behaviors (autoregistration, no signing) shape the rollback and the signed-zone rule, and the GCC Moderate limits are in [Appendix C](appendix-c-applicability.md).
 
 | How template | Where the migration carries it |
 |---|---|

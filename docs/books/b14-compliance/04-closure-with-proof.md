@@ -1,6 +1,6 @@
 ---
 title: "Chapter 04 — Closure: A Control Closes Only With Its Proof"
-description: "The program's rules for when a control counts as closed: the mechanism that supports it has to exist, and its proof has to be recorded; a closure without its proof doesn't count; a vendor roadmap is not a commitment; every operation travels the authorized path; and necessity claims are about mechanisms, not products. With the controls these rules help an agency show and the corrections made to the source claims."
+description: "The workbook's recommended rules for when a control counts as closed: the mechanism that supports it has to exist, and its proof has to be recorded; a closure without its proof doesn't count; a vendor roadmap is not a commitment; every operation travels the authorized path; and necessity claims are about mechanisms, not products. With the controls these rules help an agency show and the corrections made to the source claims."
 doc-type: workbook-chapter
 audience: [Executive, Technical, Customer]
 family: b14-compliance
@@ -28,7 +28,7 @@ What "closed" means in this book, as two tests: the mechanism that supports the 
 
 Federal assessment asks something harder. SP 800-53 has the assessor determine "the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome."[^c04-sp80053] Weaknesses found that way go into a plan of action and milestones that documents the planned remediation, and that plan is updated from assessments, audits and continuous monitoring.[^c04-sp80053] An authorizing official reading a plan of action needs to know which items are genuinely done. A program that closes items without proof makes that impossible.
 
-The program's answer is two tests, applied in order. Both are program design.
+The program's answer is two tests, applied in order. Both are recommended design.
 
 ![A control counts as closed only when it passes two tests: the mechanism that supports it exists, and its proof is recorded.](../../images/diagrams/b14-compliance/svg/ch04-when-a-control-closes.svg){#fig-ch04-when-a-control-closes fig-alt="A vertical flow. A slate card, a control claimed closed, one the system's baseline selects, leads to an amber card, test 1: does the mechanism exist, deployed and operating in the estate, not announced or planned. A dashed red arrow labeled no, or roadmap only leads to a red card: not closed, open, a plan-of-action item with a milestone. A green arrow labeled yes leads to a second amber card, test 2: is its proof recorded, meaning a verification payload, a time and the identity of the checking mechanism. A dashed amber arrow labeled no leads to an amber card: not counted, attested only, a flagged exception counted separately. A green arrow labeled yes leads to a green card: closed, counts, feeding control tests, monitoring and reports."}
 
@@ -57,13 +57,13 @@ The transport argument behind the second and third rows is [Book 09, Chapter 02]
 
 "No alternate closure path" is a claim about mechanism classes, never about vendors. "Only port-based authentication supports IA-3 for unmanaged network ports" names a protocol behavior. It doesn't name a product. Every product the series names is a deployed example of its mechanism, and for each layer there are certified alternatives that implement the same mechanism.
 
-The program's design follows from that: **many compliant paths exist before the agency chooses, and exactly one exists after.** The agency selects one implementation per layer, and once chosen it becomes the governed path. Two implementations of the same truth plane (two IPAM systems, two inventories, two identity sources) recreate the fragmented-truth problem the program exists to end ([Book 13, Chapter 03](../b13-governance/03-one-authoritative-record.md)). The choice is a decision with an owner ([Chapter 10](10-who-owns-compliance.md)), not a default that drifts.
+The workbook's recommended design follows from that: **many compliant paths exist before the agency chooses, and exactly one exists after.** The agency selects one implementation per layer, and once chosen it becomes the governed path. Two implementations of the same truth plane (two IPAM systems, two inventories, two identity sources) recreate the fragmented-truth problem the program exists to end ([Book 13, Chapter 03](../b13-governance/03-one-authoritative-record.md)). The choice is a decision with an owner ([Chapter 10](10-who-owns-compliance.md)), not a default that drifts.
 
 ## No closure counts without its proof
 
 The second test has its own rule, and [Book 13, Chapter 04](../b13-governance/04-change-control-and-provenance.md#no-closure-counts-unless-it-carries-its-proof) states it in full. In short: a remediation task, a daily check, a plan-of-action milestone or a control test closed by a person clicking "complete", with no machine-readable verification attached, is prose, not evidence. It asserts that work happened. It proves nothing an assessor can consume.
 
-The rule has three requirements, all program design:
+The rule has three requirements, all recommended design:
 
 1. **Every closure carries provenance.** The closing update carries the verification that justified it (the probe result, the posture query, the re-test output) with a timestamp and the identity of the checking mechanism. A closure record without that payload doesn't validate.
 2. **Human-only closure is an exception state, not a path.** Operations need an escape hatch, so it stays possible. It is visibly flagged, counted separately and never folded into control tests, continuous-monitoring evidence or service-level figures.
@@ -77,7 +77,7 @@ Verifying a closure is a read: probe the estate, attach the result, gate the clo
 
 ### The program holds itself to the same rule
 
-The series applies the rule to its own documents. Each series volume's book has a table of controls closed that is generated from the closure record and checked for drift, because hand-maintained numbers silently go wrong ([Chapter 03](03-the-baseline-and-the-crosswalk.md#a-hand-maintained-superset-and-a-generated-slice)). Beyond that, the program's design binds each closure claim to a named test that would disprove it, and it reports the share of claims that have one. That share is the program's own measure of how much of its closure story is proven rather than asserted. It is expected to rise, and it is published while it is low.
+The series applies the rule to its own documents. Each series volume's book has a table of controls closed that is generated from the closure record and checked for drift, because hand-maintained numbers silently go wrong ([Chapter 03](03-the-baseline-and-the-crosswalk.md#a-hand-maintained-superset-and-a-generated-slice)). Beyond that, the workbook's recommended design binds each closure claim to a named test that would disprove it, and it reports the share of claims that have one. That share is the program's own measure of how much of its closure story is proven rather than asserted. It is expected to rise, and it is published while it is low.
 
 ### What "closed" means when the evidence is continuous
 
@@ -93,7 +93,7 @@ Authorization status moves the same way. FedRAMP stopped accepting FedRAMP Ready
 
 ![Every vendor claim carries the date it was verified; before a plan or acquisition rests on it, it is confirmed again, and a changed claim goes back to the plan as an open item.](../../images/diagrams/b14-compliance/svg/ch04-dated-vendor-claims.svg){#fig-ch04-dated-vendor-claims fig-alt="Left to right. A slate card, written: a dated claim, that something ships, doesn't ship, or is certified at a class, as of a date. It leads to an amber card, before a decision: confirm again with the vendor and check status on the Marketplace. A green arrow leads to a green card, still true: the basis for the plan, re-dated in the record. A dashed red arrow leads to a red card, changed: an open item, with the plan revised and the gap reopened or closed."}
 
-The rule, stated once for every book in the series, is program design:
+The rule, stated once for every book in the series, is recommended design:
 
 1. **Every vendor capability claim is dated, not permanent.** A document's date code marks when its vendor claims were last verified. It never asserts that they are still current.
 2. **Confirm before you commit.** Before a claim becomes the basis of a project plan, a procurement action or an acquisition decision, confirm the current state directly with the vendor and, for authorization status, on the FedRAMP Marketplace. Don't assume it from the series' snapshot.
@@ -109,7 +109,7 @@ For compliance work, the source of truth that originates an operation is the con
 
 ### A source of truth for every object class
 
-Clause 1 needs a source of truth for every kind of object a closure can touch, including non-human ones, where most estates have never designated one. [Book 13, Chapter 04](../b13-governance/04-change-control-and-provenance.md#where-work-comes-from) gives the registry for people, contractors, devices, declared infrastructure, compliance work and migration work. The series extends it to object classes that compliance closures touch often. These rows are program design:
+Clause 1 needs a source of truth for every kind of object a closure can touch, including non-human ones, where most estates have never designated one. [Book 13, Chapter 04](../b13-governance/04-change-control-and-provenance.md#where-work-comes-from) gives the registry for people, contractors, devices, declared infrastructure, compliance work and migration work. The series extends it to object classes that compliance closures touch often. These rows are recommended design:
 
 | Object class | Source of truth | Projections (never truth) |
 |---|---|---|
@@ -129,7 +129,7 @@ Two rules make the registry work. Every non-human item anchors to a human owner 
 
 ## How the rules line up with the controls
 
-The rules are the program's design, not federal requirements. They are built to make the following controls easy to show. Statements are summarized from SP 800-53 Rev. 5, release 5.2.0; baselines are NIST SP 800-53B and FedRAMP's 2026 Rev5 control reference, cited separately.[^c04-sp80053][^c04-53b][^c04-fr-controls]
+The rules are the workbook's recommended design, not federal requirements. They are built to make the following controls easy to show. Statements are summarized from SP 800-53 Rev. 5, release 5.2.0; baselines are NIST SP 800-53B and FedRAMP's 2026 Rev5 control reference, cited separately.[^c04-sp80053][^c04-53b][^c04-fr-controls]
 
 | Control | What it asks, in short | NIST SP 800-53B | FedRAMP 2026 classes | Where the rules support it |
 |---|---|---|---|---|
@@ -149,7 +149,7 @@ The CA-5 row repeats the anomaly [Chapter 03](03-the-baseline-and-the-crosswalk.
 
 A Zero Trust assessment reports by pillar: identity, devices, networks, data, infrastructure, security operations. An authorization package is organized by SP 800-53 control. The two don't line up one to one, and a package that pretends they do invites the wrong conclusion in both directions: that a passed Zero Trust test settles a control, or that a control with no Zero Trust test has no evidence. NIST's own Zero Trust practice guide, SP 1800-35, maps Zero Trust principles and technologies to commonly used security standards and guidelines rather than treating Zero Trust as a control set of its own,[^c04-1800-35] and SP 800-53 Rev. 5 has no Zero Trust control or family ([Book 11, Appendix A](../b11-zero-trust/appendix-a-requirements-mapping.md#reading-the-controls)).
 
-The table below is a sample of how the program carries Zero Trust implementation evidence into a package, family by family. Each row names the family's intent in a phrase, the Zero Trust implementation that supports part of it, the evidence that implementation produces, and the caveat an assessor will raise. It is program design, a starting point for an agency's own mapping, not a crosswalk to adopt as written. The control-level list of what a Zero Trust program supports is [Book 11, Appendix A](../b11-zero-trust/appendix-a-requirements-mapping.md#nist-sp-800-53-controls-a-zero-trust-program-asserts); this book's [Appendix A](appendix-a-control-crosswalk.md) gives each control's baselines and the chapter that carries it.
+The table below is a sample of how the program carries Zero Trust implementation evidence into a package, family by family. Each row names the family's intent in a phrase, the Zero Trust implementation that supports part of it, the evidence that implementation produces, and the caveat an assessor will raise. It is recommended design, a starting point for an agency's own mapping, not a crosswalk to adopt as written. The control-level list of what a Zero Trust program supports is [Book 11, Appendix A](../b11-zero-trust/appendix-a-requirements-mapping.md#nist-sp-800-53-controls-a-zero-trust-program-asserts); this book's [Appendix A](appendix-a-control-crosswalk.md) gives each control's baselines and the chapter that carries it.
 
 | Family | Control intent, in short | Zero Trust implementation that supports part of it | Implementation evidence | Assessor caveat |
 |---|---|---|---|---|
@@ -162,7 +162,7 @@ The table below is a sample of how the program carries Zero Trust implementation
 | Incident Response (IR) | Incident handling, monitoring and reporting, a tested plan (IR-4, IR-5, IR-6, IR-8) | Response playbooks, automatic attack disruption decisions, incident queue ([Book 12, Chapter 11](../b12-security-operations/11-detection-engineering-and-response.md)) | Incident records with actions, approvers and times; exercise records | Tooling isn't the plan; IR-8 is assessed on the plan document, its review and its distribution |
 | Assessment, Authorization and Monitoring (CA) | Control assessments, plans of action, continuous monitoring (CA-2, CA-5, CA-7) | The Zero Trust assessment itself, run on a cadence with a normalized result register ([Book 11, Chapter 10](../b11-zero-trust/10-evidence-not-verdicts.md#a-normalized-result-taxonomy)) | Tool output with each result's disposition; the closure chain per finding; plan-of-action entries | A tool's pass is an input to the assessor, not a determination; a skipped or unlicensed test is a disposition, not a failure |
 
-: Sample Zero Trust evidence mapping to SP 800-53 families, with assessor caveats (program design) {.striped .hover}
+: Sample Zero Trust evidence mapping to SP 800-53 families, with assessor caveats (recommended design) {.striped .hover}
 
 ### Assessor caveats that apply to every row {#assessor-caveats}
 

@@ -105,9 +105,9 @@ CA-7 leaves the metrics to the organization. The program starts from the one fed
 
 Source: M-26-14, Appendix C, condensed.[^c12-m2614]
 
-Two features of the model need care. First, the retention element doesn't line up with the memo's own minimum baseline. Appendix B says retained logs "must be actively searchable for a minimum of 6 months" and retrievable for a year,[^c12-m2614] but the maturity model reaches 6 months searchable only at Level 4. An agency can be scored Advanced while missing the Appendix B minimum. The program's design treats Appendix B as the floor at every level and the maturity model as the measure of everything else. Second, the memo calls Level 1 "Initial" in the model and "Basic" in its agency actions table.[^c12-m2614] They are the same level.
+Two features of the model need care. First, the retention element doesn't line up with the memo's own minimum baseline. Appendix B says retained logs "must be actively searchable for a minimum of 6 months" and retrievable for a year,[^c12-m2614] but the maturity model reaches 6 months searchable only at Level 4. An agency can be scored Advanced while missing the Appendix B minimum. The workbook's recommended design treats Appendix B as the floor at every level and the maturity model as the measure of everything else. Second, the memo calls Level 1 "Initial" in the model and "Basic" in its agency actions table.[^c12-m2614] They are the same level.
 
-The program's metric set extends the model with the operational measures CA-7 and the other chapters need. Targets are the program's design unless a row cites otherwise.
+The program's metric set extends the model with the operational measures CA-7 and the other chapters need. Targets are the workbook's recommended design unless a row cites otherwise.
 
 | Metric | Definition | Source | Anchor |
 |---|---|---|---|
@@ -280,7 +280,7 @@ Source: FedRAMP, Key Security Indicators, Consolidated Rules for 2026 (control l
 
 Three things follow, and the source volumes got two of them wrong.
 
-**The indicators bind cloud service providers, not agencies.** They are the evidence a provider shows to earn and keep a FedRAMP certification. An agency's own systems are authorized by the agency under the RMF. The source volumes described the indicators as "the FedRAMP 20x KSI pipeline" an agency delivers its evidence to, and said FedRAMP's automation queries Sentinel's alert and incident tables and fails a workspace with no enabled rules. FedRAMP's published indicators say nothing of the kind; they state outcomes, not queries. The program uses the indicators in two ways instead. As a vocabulary: a metric set that would support KSI-MLA-OSM, RVL and LET for a provider is a reasonable standard for the agency's own SOC, and the mapping is the program's design choice. And as an input: when a system includes a certified cloud service, the agency **must** review each Ongoing Certification Report to understand how changes to the service may affect the risk tolerance in the agency's authorization,[^c12-fedramp-ccm] and providers must supply those reports every three months, covering accepted vulnerabilities, transformative changes and reportable incidents among other things.[^c12-fedramp-ccm] That review is an agency continuous-monitoring task; [Book 10, Chapter 11](../b10-cloud-boundary/11-the-authorization-package.md#keeping-the-package-current) assigns it.
+**The indicators bind cloud service providers, not agencies.** They are the evidence a provider shows to earn and keep a FedRAMP certification. An agency's own systems are authorized by the agency under the RMF. The source volumes described the indicators as "the FedRAMP 20x KSI pipeline" an agency delivers its evidence to, and said FedRAMP's automation queries Sentinel's alert and incident tables and fails a workspace with no enabled rules. FedRAMP's published indicators say nothing of the kind; they state outcomes, not queries. The workbook recommends using the indicators in two ways instead. As a vocabulary: a metric set that would support KSI-MLA-OSM, RVL and LET for a provider is a reasonable standard for the agency's own SOC, and the mapping is the workbook's recommended design choice. And as an input: when a system includes a certified cloud service, the agency **must** review each Ongoing Certification Report to understand how changes to the service may affect the risk tolerance in the agency's authorization,[^c12-fedramp-ccm] and providers must supply those reports every three months, covering accepted vulnerabilities, transformative changes and reportable incidents among other things.[^c12-fedramp-ccm] That review is an agency continuous-monitoring task; [Book 10, Chapter 11](../b10-cloud-boundary/11-the-authorization-package.md#keeping-the-package-current) assigns it.
 
 **The indicators are not a remediation clock for the agency.** FedRAMP's Vulnerability Detection and Response rules give providers graded timeframes by potential agency impact, internet reachability and likely exploitability, and say providers should not deploy new machine-based resources with known exploited vulnerabilities.[^c12-fedramp-vdr] They describe what to expect of a provider. The agency's own assets run on BOD 26-04's timelines.
 
@@ -294,7 +294,7 @@ SP 800-37's ongoing authorization depends on this discipline. It describes the a
 
 ## The reporting rhythm
 
-The metric set reaches each role on its own cadence. The frequencies are the program's design, chosen to sit between CA-7's "organization-defined" and the external clocks above.
+The metric set reaches each role on its own cadence. The frequencies are the workbook's recommended design, chosen to sit between CA-7's "organization-defined" and the external clocks above.
 
 | Audience | What they see | How often |
 |---|---|---|

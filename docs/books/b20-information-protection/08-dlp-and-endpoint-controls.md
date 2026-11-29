@@ -64,14 +64,14 @@ An outcome statement names five things: the data (a label, a sensitive informati
 | Unlabeled files holding Social Security numbers are found and labeled, not just blocked | SharePoint, OneDrive, Exchange | U.S. SSN sensitive information type, high confidence | Auto-label ([Chapter 09](09-auto-labeling-and-sensitive-information-types.md)); DLP block with override while the label catches up | Simulation |
 | Bulk movement of CUI is seen within the hour | SharePoint, endpoint | Volume of matches by one user in a window | Alert to the security monitor | Simulation |
 
-: Outcome statements become DLP rules (program design; the baseline set is Book 12, Chapter 09) {.striped .hover}
+: Outcome statements become DLP rules (recommended design; the baseline set is Book 12, Chapter 09) {.striped .hover}
 
-**Authority:** Risk-based recommended (the program's position: a DLP rule that can't be traced to an owner's outcome is a rule nobody can tune or defend). Microsoft-recommended for the staging itself: Microsoft's DLP planning guidance moves a policy through simulation without policy tips, simulation with policy tips, and full enforcement, in that order.[^c08-plan]
+**Authority:** Risk-based recommended (the workbook's position: a DLP rule that can't be traced to an owner's outcome is a rule nobody can tune or defend). Microsoft-recommended for the staging itself: Microsoft's DLP planning guidance moves a policy through simulation without policy tips, simulation with policy tips, and full enforcement, in that order.[^c08-plan]
 **Applies:** All tenants. Teams and device locations are License-dependent (below).
 
 Two design rules keep the set manageable:
 
-- **Label first, content second.** A rule that matches a sensitivity label acts on a decision someone already made and an auditor can trace. A rule that matches content directly (a Social Security number pattern, for example) is a safety net for content nobody labeled, and it produces most of the false positives. The program prefers label conditions and treats content conditions as the trigger for auto-labeling in [Chapter 09](09-auto-labeling-and-sensitive-information-types.md).
+- **Label first, content second.** A rule that matches a sensitivity label acts on a decision someone already made and an auditor can trace. A rule that matches content directly (a Social Security number pattern, for example) is a safety net for content nobody labeled, and it produces most of the false positives. The workbook recommends label conditions, with content conditions as the trigger for auto-labeling in [Chapter 09](09-auto-labeling-and-sensitive-information-types.md).
 - **One outcome, one owner.** A policy that serves three owners can't be tuned without a meeting. Separate policies per outcome cost little and make the rollback in [Rollback](#rollback) a single command.
 
 ![A DLP rule from the policy owner's outcome statement through simulation and enforcement rings, the endpoint action ladder on Windows, and an alert handled from triage to tuning.](../../images/diagrams/b20-information-protection/svg/ch08-dlp-simulation-to-incident.svg){#fig-ch08-dlp-simulation-to-incident fig-alt="A top-to-bottom diagram in three bands. At the top, an amber card, the outcome statement owned by the policy owner, naming the data, the boundary, the surface, the action and who learns of it, carried in the rule's comment, leads into ring 1 of a blue band, workload DLP, where simulation is the pilot. The band holds four ring cards left to right: ring 0, simulation on the team's mailboxes and sites; ring 1, simulation and then simulation with tips for the pilot group, until false positives are at or below the owner's number; ring 2, enforce for early adopters, with CUI Basic override allowed with justification; ring 3, enforce with the v2 policy for everyone in scope, no override for CUI. A note says a simulation runs up to 15 days and keeps its data 30 days, SharePoint and OneDrive are evaluated in full, and Exchange, Teams and devices only for new items. The second band, slate, is endpoint DLP on Windows 10 and 11 and Windows Server 2019 and later, a ladder of four actions: Allow, audit with no notice; Audit only, with notice; Block with override; and Block. The third band, violet, is an alert, with severity High on CUI rules, moving through five steps: triage, contain, assess, support and close. Dashed amber arrows lead from triage, labeled false positive, and from close, labeled root cause, to an amber card, tune: fix at the right layer, then copy, change, simulate, compare and switch."}
@@ -95,7 +95,7 @@ A policy tip tells the user, in the app, that the content conflicts with a polic
 
 Overrides are configured per rule and override all of the rule's actions; overriding the most restrictive matching rule also overrides the other rules the content matched.[^c08-tips] In PowerShell, `-NotifyAllowOverride` takes `WithoutJustification`, `WithJustification` or `FalsePositive`, and Microsoft notes that the override option appears only when the rule also sets `-BlockAccess $true` with an appropriate `-BlockAccessScope`.[^c08-tips]
 
-The program's position on overrides:
+The workbook's recommended position on overrides:
 
 | Data | Override | Why |
 |---|---|---|
@@ -103,7 +103,7 @@ The program's position on overrides:
 | CUI Basic, external send or share | With justification, during the first enforcement ring only; then none | Justifications from the first ring show the legitimate external flows the approved partner path ([Book 03, Chapter 15](../b03-hr-identity/15-external-partner-identity.md)) has to carry |
 | Content-only matches (no label), internal | With justification or false positive | The rule is a safety net; the user may know the content better than the pattern does |
 
-**Authority:** Risk-based recommended (the program's position). Microsoft documents the mechanisms and gives a comparable example: a rule that lets internal sharing of personal data proceed with a business justification and a rule that allows no override for external sharing.[^c08-tips]
+**Authority:** Risk-based recommended (the workbook's position). Microsoft documents the mechanisms and gives a comparable example: a rule that lets internal sharing of personal data proceed with a business justification and a rule that allows no override for external sharing.[^c08-tips]
 **Applies:** All tenants with DLP. Endpoint override text is a global setting ([Endpoint DLP on Windows](#endpoint-dlp-on-windows)).
 
 An override is not a failure of the control. It is the control working as designed, with a record. The failure is an override nobody reads. The weekly review in [Day-two ownership](#day-two-ownership) reads every override and false-positive report, and repeated overrides by one user feed the detection in [Book 12, Chapter 11](../b12-security-operations/11-detection-engineering-and-response.md) (FMP-DET-06) and, where licensed, Insider Risk Management ([Chapter 10](10-audit-insider-risk-and-communication-compliance.md)).
@@ -126,7 +126,7 @@ There are two kinds of DLP exception, and they belong in different places.
 - **Scope exceptions** take a population or location out of a policy: `-ExchangeSenderMemberOfException`, `-ExceptIfOneDriveSharedByMemberOf`, `-SharePointLocationException`, `-TeamsLocationException` or `-EndpointDlpLocationException`.[^c08-policy] A policy can't specify inclusions and exclusions for the same location in the same policy, and the Exchange and OneDrive group parameters don't accept Microsoft 365 Groups.[^c08-policy]
 - **Condition exceptions** take content or a context out of one rule: the `ExceptIf*` parameters of `New-DlpComplianceRule`, such as `-ExceptIfRecipientDomainIs` for a partner domain the agency has an agreement with.[^c08-rule]
 
-The program's rules for both:
+The workbook's recommended rules for both:
 
 - **Group-based, never named users.** An exception names a mail-enabled security group whose membership the identity lifecycle maintains ([Book 03](../b03-hr-identity/index.md)), so a person who changes jobs leaves the exception automatically.
 - **Registered and expiring.** Every exception has a row in the exception register with the outcome it departs from, the policy owner's approval, the compensating control and an expiry no later than one year out ([Chapter 12](12-operations-and-evidence.md#evidence-catalog)). An exception without a row is drift.
@@ -138,7 +138,7 @@ Endpoint DLP extends DLP to sensitive items on devices: copies to removable medi
 
 Onboarding is shared with Microsoft Defender for Endpoint. A device already onboarded to Defender for Endpoint appears in the Purview device list and needs no further step, and onboarding a device in Purview also onboards it to Defender for Endpoint.[^c08-onboard] Microsoft names Intune as the preferred onboarding method, followed by Configuration Manager, another MDM tool, a local script, a VDI package and Group Policy.[^c08-zt-intune] Two server details matter. Endpoint DLP isn't enabled for Windows servers when they're first onboarded; it has to be turned on for onboarded servers before server events appear in Activity explorer. And installing the supported Windows Server updates turns off classification on the server, so files on a server are protected only if they were classified before; Microsoft directs the Defender version that keeps that protection.[^c08-onboard]
 
-The business-justification options an endpoint user sees are a global endpoint DLP setting: default options and a free-text box, default options only, or free text only, with up to five customizable options, one of which can be the false-positive option.[^c08-endpoint-settings] The program uses default options plus free text, and customizes the false-positive option to name the help-desk route.
+The business-justification options an endpoint user sees are a global endpoint DLP setting: default options and a free-text box, default options only, or free text only, with up to five customizable options, one of which can be the false-positive option.[^c08-endpoint-settings] The workbook recommends default options plus free text, with the false-positive option to name the help-desk route.
 
 Endpoint actions start at **Allow** (audit only, no user notification), which exists only for the devices location, then **Audit only** with notifications, then **Block with override**, then **Block**.[^c08-deploy] The ring plan in [How: endpoint DLP on Windows devices](#how-endpoint-dlp-on-windows-devices) follows that ladder.
 
@@ -154,7 +154,7 @@ When a rule matches, it can send an alert, with the matched item, the content th
 | Support | Help desk | Answer the user's "why was I blocked" call with the approved script, never by removing the label or the rule ([Book 15](../b15-day2-operations/index.md)) |
 | Close | Security monitor | Record outcome, root cause and any tuning change; link the incident to the alert and the audit record |
 
-Microsoft notes that DLP feeds incident information to Insider Risk Management, and that the incident report severity must be **High** for that signal to reach it.[^c08-ref] The program sets High on the CUI rules so that, where Insider Risk Management is licensed, its data-leak policies see them ([Chapter 10](10-audit-insider-risk-and-communication-compliance.md)).
+Microsoft notes that DLP feeds incident information to Insider Risk Management, and that the incident report severity must be **High** for that signal to reach it.[^c08-ref] The workbook recommends High on the CUI rules so that, where Insider Risk Management is licensed, its data-leak policies see them ([Chapter 10](10-audit-insider-risk-and-communication-compliance.md)).
 
 ## How: workload DLP from simulation to enforcement
 

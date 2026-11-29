@@ -100,7 +100,7 @@ The model's Data pillar has five functions and three cross-cutting capabilities.
 
 ## FedRAMP's 2026 Key Security Indicators as an evidence vocabulary
 
-FedRAMP's indicators are written for cloud service providers. As in [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md#alignment-with-fedramps-key-security-indicators), the program borrows them as a vocabulary for its own evidence; the mapping is the program's design, not FedRAMP's.[^aA-ksi]
+FedRAMP's indicators are written for cloud service providers. As in [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md#alignment-with-fedramps-key-security-indicators), the program borrows them as a vocabulary for its own evidence; the mapping is the workbook's recommended design, not FedRAMP's.[^aA-ksi]
 
 | Indicator | FedRAMP's title | Book 20 evidence |
 |---|---|---|
@@ -118,7 +118,7 @@ FedRAMP's indicators are written for cloud service providers. As in [Book 12, Ch
 | KSI-INR-RIR | Reviewing Incident Response Procedures | Data-incident runbook reviews (Ch 12) |
 | KSI-CED-RAT | Reviewing All Training | Label and encrypted-mail training ([Book 16](../b16-people/index.md)) |
 
-: FedRAMP 2026 indicators used as an evidence vocabulary (program's design) {.striped .hover}
+: FedRAMP 2026 indicators used as an evidence vocabulary (the workbook's recommended design) {.striped .hover}
 
 ## The closure-map rows Book 20 carries
 

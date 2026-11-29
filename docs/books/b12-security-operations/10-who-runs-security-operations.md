@@ -46,7 +46,7 @@ The **TIC 3.0 Program Guidebook** supplies one more role and one more shift. OMB
 
 The program separates three kinds of involvement, as Book 01 does. A role *decides* when it is accountable for the outcome and can say no. A role *does* the work when it builds, configures, runs or remediates. A role is *consulted* when the decision can't be made well without its input, even though the decision isn't its to make.
 
-The split matters more in security operations than almost anywhere else, because nearly every consequential decision looks like an operational setting. Lowering a table's retention is a slider in a portal. Suppressing an analytics rule is a toggle. Excluding a subscription from a diagnostic-settings policy is one line in a template. Each is an edit an engineer can make in a minute, and each can remove evidence an assessor, an investigator or a court will later ask for. The program's rule is that the person whose role lets them make the change is rarely the person who decides it, and that every decision that narrows what the agency can see is recorded with its decider.
+The split matters more in security operations than almost anywhere else, because nearly every consequential decision looks like an operational setting. Lowering a table's retention is a slider in a portal. Suppressing an analytics rule is a toggle. Excluding a subscription from a diagnostic-settings policy is one line in a template. Each is an edit an engineer can make in a minute, and each can remove evidence an assessor, an investigator or a court will later ask for. The workbook's recommended rule is that the person whose role lets them make the change is rarely the person who decides it, and that every decision that narrows what the agency can see is recorded with its decider.
 
 ## The SOC is a common control provider
 
@@ -102,7 +102,7 @@ Retention splits in two. The CISO sets the security minimum: at least M-26-14's 
 
 ### Who owns each detection and playbook
 
-Every analytics rule and every playbook has exactly one owner, a named engineer in security engineering, recorded in the rule library next to the rule. The CISO decides coverage priorities; the owner decides how the rule is written, tested, tuned and retired; the SOC is consulted on every tuning change because it lives with the result. The ownership record is program design:
+Every analytics rule and every playbook has exactly one owner, a named engineer in security engineering, recorded in the rule library next to the rule. The CISO decides coverage priorities; the owner decides how the rule is written, tested, tuned and retired; the SOC is consulted on every tuning change because it lives with the result. The ownership record is recommended design:
 
 | Field | What it holds |
 |---|---|

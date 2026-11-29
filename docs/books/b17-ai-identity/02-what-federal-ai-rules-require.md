@@ -142,7 +142,7 @@ Put together, the rules give one answer. An AI system that operates as, or insid
 
 What M-25-21 adds for high-impact AI is a second, separate decision: the impact assessment, its independent review and the signature of the official accepting the risk of the AI use case. The memo is explicit that this decision doesn't supersede the authorization. A high-impact AI use case therefore needs both before it deploys, and they are made by people who may not be the same: the official accountable for the mission outcome, whom M-25-21 encourages agencies to choose, and the system's authorizing official.
 
-The program's design ties the two decisions to one record. Both depend on knowing what the AI system is, who owns it, which accounts it runs as and what those accounts can reach. That record is the AI system's identity record, and the evidence it carries is the subject of [Chapter 10](10-evidence-and-authorization.md). An inventoried, deployed use case whose ATO field says "No" is a finding against the agency's own authorization policy, not against M-25-21.
+The workbook's recommended design ties the two decisions to one record. Both depend on knowing what the AI system is, who owns it, which accounts it runs as and what those accounts can reach. That record is the AI system's identity record, and the evidence it carries is the subject of [Chapter 10](10-evidence-and-authorization.md). An inventoried, deployed use case whose ATO field says "No" is a finding against the agency's own authorization policy, not against M-25-21.
 
 ## Reading the rules as identity obligations
 

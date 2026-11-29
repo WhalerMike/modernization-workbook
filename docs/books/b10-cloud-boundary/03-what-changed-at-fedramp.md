@@ -154,7 +154,7 @@ FedRAMP hasn't fixed an end date for existing Rev5 certifications. Its notice sa
 
 ## What changes for the agency
 
-The program draws five working conclusions from the rules. They are the program's positions, built on the rule text above:
+The program draws five working conclusions from the rules. They are the workbook's recommended positions, built on the rule text above:
 
 1. **Stop describing the provider's service as "the boundary."** Describe the agency's system, the certified offerings it uses, and the obligations each provider carries. The word belongs to the agency.
 2. **Ask scope questions per service and per resource.** Minimum Assessment Scope is a data test, and security category can vary by resource. A refusal that rests on "it would raise the whole environment's level" needs to show which resource and which data.

@@ -80,7 +80,7 @@ The zip holds `hcm-entra` (Chapters 01, 02 and 09), `ms-automation` (02), `valid
 | Dangers | What breaks in production, and the guard the code has for it |
 | Checklist | What a reviewer checks before the code ships |
 
-*Design guidance* in this workbook is marked as such: it is the program's position, not a vendor statement. Preview and beta features carry their stage wherever they appear.
+*Design guidance* in this workbook is marked as such: it is the workbook's recommended position, not a vendor statement. Preview and beta features carry their stage wherever they appear.
 
 ## Chapters {#chapters-table}
 

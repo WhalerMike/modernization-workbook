@@ -32,7 +32,7 @@ This is a curriculum, not a second controls chapter. The awareness and training 
 
 ## Who the track is for
 
-The track has one body of content and several ways through it. The roles are the federal ones [Book 14, Chapter 10](../b14-compliance/10-who-owns-compliance.md) defines; the depth each needs is the program's design.
+The track has one body of content and several ways through it. The roles are the federal ones [Book 14, Chapter 10](../b14-compliance/10-who-owns-compliance.md) defines; the depth each needs is the workbook's recommended design.
 
 | Role | What the track gives them | Path |
 |---|---|---|
@@ -43,7 +43,7 @@ The track has one body of content and several ways through it. The roles are the
 | System owner | What their system must show and who produces it | Modules 0 and 9, and the modules for the areas they own |
 | Privacy and supply chain leads | The areas their programs depend on | Modules 0, 6, 8 and 9, with [Book 14, Chapters 07 and 08](../b14-compliance/07-supply-chain-risk-management.md) |
 
-The NICE Framework gives these roles a common vocabulary. Its current components, version 2.2.0, list Security Control Assessment, Systems Authorization, Systems Security Management, Privacy Compliance, Cybersecurity Policy and Planning and Technology Program Auditing among the work roles in its Oversight and Governance category.[^c03-nice] The program maps the ISSO and ISSM to Systems Security Management, the assessor to Security Control Assessment and the authorizing official's staff to Systems Authorization. That mapping is the program's design; an agency should set its own from its position descriptions and the coding rules in [Chapter 02](02-what-the-workforce-rules-require.md).
+The NICE Framework gives these roles a common vocabulary. Its current components, version 2.2.0, list Security Control Assessment, Systems Authorization, Systems Security Management, Privacy Compliance, Cybersecurity Policy and Planning and Technology Program Auditing among the work roles in its Oversight and Governance category.[^c03-nice] The program maps the ISSO and ISSM to Systems Security Management, the assessor to Security Control Assessment and the authorizing official's staff to Systems Authorization. That mapping is the workbook's recommended design; an agency should set its own from its position descriptions and the coding rules in [Chapter 02](02-what-the-workforce-rules-require.md).
 
 ## How each module is built
 
@@ -82,7 +82,7 @@ The module also walks the federal clock in [Book 14, Chapter 02](../b14-complian
 
 ## Modules 1 to 8 — the evidence areas
 
-The program organizes a system's evidence into eight areas, each fed by particular books and anchored on a few controls. The areas are the program's design, chosen because each has one kind of mechanism and one kind of record. They let a team divide the work and an assessor know where to look. They aren't a federal structure, and they don't replace the control-by-control view an assessment uses.
+The program organizes a system's evidence into eight areas, each fed by particular books and anchored on a few controls. The areas are the workbook's recommended design, chosen because each has one kind of mechanism and one kind of record. They let a team divide the work and an assessor know where to look. They aren't a federal structure, and they don't replace the control-by-control view an assessment uses.
 
 | Module | Evidence area | Built in | Anchor controls | Taught in |
 |---|---|---|---|---|
@@ -173,7 +173,7 @@ Each module follows the same pattern: read the book that built the mechanism clo
 
 **Practice.** Take one role population and trace it from the role-based training requirement to the training record ([Book 14, Chapter 09](../b14-compliance/09-training-and-awareness-controls.md#training-records-as-evidence-at-4)).
 
-**The discipline.** The training record is per person, dated and reproducible. A completion percentage on a dashboard doesn't evidence AT-4 by itself, because the people the percentage hides are the ones the control exists for. The program's suggested threshold is 95 percent completion per population, with every overdue person in a privileged tier treated as a finding; that number is the program's design, and the agency sets its own. This module is the one the track both teaches and produces: completing the compliance track creates role-based training records for the people who took it ([Chapter 10](10-measuring-readiness.md)).
+**The discipline.** The training record is per person, dated and reproducible. A completion percentage on a dashboard doesn't evidence AT-4 by itself, because the people the percentage hides are the ones the control exists for. The program's suggested threshold is 95 percent completion per population, with every overdue person in a privileged tier treated as a finding; that number is the workbook's recommended design, and the agency sets its own. This module is the one the track both teaches and produces: completing the compliance track creates role-based training records for the people who took it ([Chapter 10](10-measuring-readiness.md)).
 
 **Checkpoint:** the trace for one population, with the list of overdue people in privileged roles and what happens to each.
 

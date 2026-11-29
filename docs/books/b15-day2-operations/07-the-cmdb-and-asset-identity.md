@@ -32,7 +32,7 @@ This chapter covers how the CMDB is populated from the cloud and on-premises sur
 
 ## The CMDB is a projection, not the authority
 
-The program's position is short. Discovery and connectors **populate** the CMDB; the authoritative naming and addressing record **governs** identity. Where the two disagree, the CMDB is wrong by definition, and the disagreement is itself a finding. That is a design choice, and it is the same one the published books already make. [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md#the-join-key-authoritative-asset-identity-plus-time) keys every evidence record to the naming plane's authoritative name or address and gives the service management CMDB the role of workflow and correlation hub that reconciles *to* it. [Book 13, Chapter 03](../b13-governance/03-one-authoritative-record.md#who-is-authoritative-for-what) gives each class of fact one authoritative source and makes every other copy a pointer that knows where it came from. The CMDB is the most important of those pointers, because the most work flows through it.
+The workbook's recommended position is short. Discovery and connectors **populate** the CMDB; the authoritative naming and addressing record **governs** identity. Where the two disagree, the CMDB is wrong by definition, and the disagreement is itself a finding. That is a design choice, and it is the same one the published books already make. [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md#the-join-key-authoritative-asset-identity-plus-time) keys every evidence record to the naming plane's authoritative name or address and gives the service management CMDB the role of workflow and correlation hub that reconciles *to* it. [Book 13, Chapter 03](../b13-governance/03-one-authoritative-record.md#who-is-authoritative-for-what) gives each class of fact one authoritative source and makes every other copy a pointer that knows where it came from. The CMDB is the most important of those pointers, because the most work flows through it.
 
 | Layer | Owns | Realized by | Reconciles to |
 |---|---|---|---|
@@ -59,19 +59,19 @@ The enhancements describe what a mature inventory does. Several map directly to 
 | CM-8(4) | Identify, by name, position or role, the individuals responsible for administering each component | High | An owner and a managing group on every CI ([Chapter 10](10-who-runs-day-two.md)) |
 | CM-8(5) | Withdrawn; incorporated into CM-8 | — | — |
 | CM-8(6) | Include assessed configurations and approved deviations | Not selected | Configuration objects as CIs; exceptions linked to them |
-| CM-8(7) | Provide a centralized repository | Not selected | The CMDB, as the program's design |
+| CM-8(7) | Provide a centralized repository | Not selected | The CMDB, as the workbook's recommended design |
 | CM-8(8) | Track components by geographic location with automated mechanisms | Not selected | Location attributes, coordinated with privacy where it matters |
 | CM-8(9) | Assign components to a system and get an acknowledgement from defined personnel | Not selected | System association on every CI, acknowledged by the system owner |
 
 : CM-8 and its enhancements, with NIST SP 800-53B baselines {.striped .hover}
 
-The baseline column is read from NIST's SP 800-53B profiles: Moderate selects CM-8, CM-8(1) and CM-8(3); High adds CM-8(2) and CM-8(4).[^c07-sp80053b] Agencies may select the others, and the program uses CM-8(4), (6), (7) and (9) as design at every level because they are what make a CMDB usable for routing. CM-8(4) in particular is the reason a CI without an owner is a defect, not a missing nicety: its discussion says naming the responsible individuals lets the organization contact them "if some action is required," such as when the component is the source of a breach.[^c07-sp80053]
+The baseline column is read from NIST's SP 800-53B profiles: Moderate selects CM-8, CM-8(1) and CM-8(3); High adds CM-8(2) and CM-8(4).[^c07-sp80053b] Agencies may select the others, and the workbook recommends CM-8(4), (6), (7) and (9) as design at every level because they are what make a CMDB usable for routing. CM-8(4) in particular is the reason a CI without an owner is a defect, not a missing nicety: its discussion says naming the responsible individuals lets the organization contact them "if some action is required," such as when the component is the source of a breach.[^c07-sp80053]
 
 Two federal requirements push in the same direction. CISA's BOD 23-01 requires agencies to perform automated asset discovery every 7 days, to start vulnerability enumeration across all discovered assets every 14 days, and to feed results into the CDM Agency Dashboard within 72 hours of discovery completing.[^c07-bod2301] Discovery on that cadence produces exactly the stream of records a CMDB has to reconcile. And FedRAMP's 2026 Key Security Indicators ask cloud providers that "authoritative sources are used to automatically generate real-time inventories of all information resources when needed" (KSI-PIY-GIV), mapped to CM-8, CM-8(1), CM-8(2) and CM-8(4) among others.[^c07-ksi] The indicators bind providers, not agencies, but they describe the same discipline: the inventory is generated from an authority, not typed.
 
 ## Where configuration items come from
 
-The program's rule is that the CMDB is populated by connectors and discovery, never by hand entry, so it is reproducible and can be compared run to run. That follows CM-8(2) where it is selected and is good practice where it isn't.
+The workbook's recommended rule is that the CMDB is populated by connectors and discovery, never by hand entry, so it is reproducible and can be compared run to run. That follows CM-8(2) where it is selected and is good practice where it isn't.
 
 | Source surface | Mechanism | Representative CI classes |
 |---|---|---|
@@ -80,7 +80,7 @@ The program's rule is that the CMDB is populated by connectors and discovery, ne
 | Microsoft 365 and Entra ID | An integration over Microsoft Graph that the agency builds or acquires | Users, groups, devices, and policy objects as configuration CIs |
 | Security posture | Defender and Defender for Cloud findings, written as attributes and relationships on existing CIs | No new CI tree; findings attach to the asset they describe |
 
-ServiceNow describes Discovery as finding "computers, servers, printers, a variety of IP-enabled devices, and the applications that run on them," and updating the CMDB with what it finds. The MID Server runs the probes and patterns inside the network, starts every connection from inside the firewall, and doesn't retain discovery data.[^c07-sn-discovery] The Service Graph Connector for Microsoft Azure pulls Azure data into the CMDB; ServiceNow documents that the data is mapped to CMDB classes by its Robust Transform Engine and inserted through the Identification and Reconciliation Engine, and that events pulled from Azure can create and update the connector's CIs.[^c07-sn-sgc-azure] The program's design places the MID Server and the connector's credentials inside the authorization boundary, so the CMDB's reach into the estate is itself an assessed, least-privilege path.
+ServiceNow describes Discovery as finding "computers, servers, printers, a variety of IP-enabled devices, and the applications that run on them," and updating the CMDB with what it finds. The MID Server runs the probes and patterns inside the network, starts every connection from inside the firewall, and doesn't retain discovery data.[^c07-sn-discovery] The Service Graph Connector for Microsoft Azure pulls Azure data into the CMDB; ServiceNow documents that the data is mapped to CMDB classes by its Robust Transform Engine and inserted through the Identification and Reconciliation Engine, and that events pulled from Azure can create and update the connector's CIs.[^c07-sn-sgc-azure] The workbook's recommended design places the MID Server and the connector's credentials inside the authorization boundary, so the CMDB's reach into the estate is itself an assessed, least-privilege path.
 
 Azure Resource Graph is the other half of the Azure picture. Microsoft describes it as querying "at scale across a given set of subscriptions," with the last 14 days of resource configuration changes available, and lists keeping an up-to-date CMDB as a use for its change data: "instead of refreshing all resources and their full property sets on a scheduled frequency, you only receive their changes."[^c07-arg] A connector's full load and a change feed are complementary. The full load catches what the feed missed; the feed keeps the CMDB close to current between loads.
 
@@ -88,7 +88,7 @@ Azure Resource Graph is the other half of the Azure picture. Microsoft describes
 
 ## How the platform reconciles, and what the program adds
 
-ServiceNow already does much of the reconciliation work natively, and the program's design builds on it rather than replacing it. Its Identification and Reconciliation Engine (IRE) "prevents duplicate CIs by uniquely identifying CIs" and "reconciles CI attributes by allowing only authoritative data sources to write to CMDB." It uses three kinds of rule:[^c07-sn-ire][^c07-sn-recon]
+ServiceNow already does much of the reconciliation work natively, and the workbook's recommended design builds on it rather than replacing it. Its Identification and Reconciliation Engine (IRE) "prevents duplicate CIs by uniquely identifying CIs" and "reconciles CI attributes by allowing only authoritative data sources to write to CMDB." It uses three kinds of rule:[^c07-sn-ire][^c07-sn-recon]
 
 - **Identification rules** decide whether an incoming record is an existing CI or a new one. Where a source supplies its own name and native key, IRE can identify the CI from those without running the matching rules.
 - **Reconciliation rules** decide which discovery sources may update which attributes of a class, so that "discovery sources can't overwrite each other's updates." A rule on a parent class applies to its children unless a child rule overrides it. Data refresh rules decide when a CI is stale for a given source, so that a lower-priority authorized source can update it.
@@ -101,7 +101,7 @@ That machinery answers "is this the same CI the CMDB already has?" It doesn't an
 ![One incoming record: the platform identifies the CI and decides which source may write each attribute, then the program's pass matches it to the naming plane and either binds it or raises one of two exceptions.](../../images/diagrams/b15-day2-operations/svg/ch07-reconcile-pass.svg){#fig-ch07-reconcile-pass fig-alt="A vertical flow. A slate card, the incoming record from a connector or discovery, carrying a cloud resource ID, a hostname, an address and a time observed, leads to a blue card for the platform step: identify and reconcile attributes, where identification rules find the CI and reconciliation rules decide which source may write each attribute. That leads to a violet card for the program's pass: match to the naming plane, by the authoritative name or address first and the cloud resource ID second, never the reverse. Three arrows leave it. A green arrow labeled match leads to a green card, bound CI, which carries the authoritative identity and is trusted for routing. A red arrow labeled not authorized leads to a red card, shadow asset: nobody approved it, a CM-8 finding. An amber arrow labeled authorized, unrecorded leads to an amber card, naming-plane gap: fix in IPAM, never in the CMDB."}
 
 1. **Match.** The incoming asset is matched to an authoritative IPAM and DDI record by name or address. The authoritative key is tried first and the cloud resource ID second, never the reverse; otherwise the CMDB would make the cloud's identifier the truth.
-2. **Bind.** The matched CI carries the authoritative identity as its correlation key, so every task, change and evidence record attached to it inherits one traceable identity across surfaces. In the program's design that key is the `asset_id` of [Book 12's evidence contract](../b12-security-operations/02-the-evidence-contract.md#the-contract-one-record-every-source).
+2. **Bind.** The matched CI carries the authoritative identity as its correlation key, so every task, change and evidence record attached to it inherits one traceable identity across surfaces. In the workbook's recommended design that key is the `asset_id` of [Book 12's evidence contract](../b12-security-operations/02-the-evidence-contract.md#the-contract-one-record-every-source).
 3. **Flag.** An asset present on a surface but absent from the naming plane is a **reconciliation exception**. Either it is a shadow asset nobody authorized, which is a real finding under CM-8(3), or it is an authorized asset the naming plane never recorded, which is a defect in the naming plane. Either way it is raised, not absorbed.
 
 The exception queue is a compliance artifact in its own right: its size and age are the running measure of how completely the estate is enumerated. SP 800-128 makes the same point about monitoring in general: confirm "that all items in the component inventory can be identified and are associated with the appropriate system," and look for unapproved components, which "rarely have updated patches, are not configured using the approved baseline configurations, and are not assessed or included in the authorization to operate."[^c07-sp800128]
@@ -121,7 +121,7 @@ The identity half is the bound key from the reconcile pass. The time half is eas
 - **Defender's device inventory.** The `DeviceInfo` table's `Timestamp` is the "last date and time recorded for the device."[^c07-mde-deviceinfo]
 - **Azure Resource Graph.** It is a cache over Resource Manager with 14 days of change history.[^c07-arg]
 
-The program's rule is that every CI attribute that feeds evidence carries the time it was observed and the source that observed it, and that a join between a CMDB row and an evidence record uses the evidence record's `observed_at`, not the CMDB's refresh time. A row that says a server is patched, with no date, is a claim, not evidence.
+The workbook's recommended rule is that every CI attribute that feeds evidence carries the time it was observed and the source that observed it, and that a join between a CMDB row and an evidence record uses the evidence record's `observed_at`, not the CMDB's refresh time. A row that says a server is patched, with no date, is a claim, not evidence.
 
 ## Duplicate CIs
 
@@ -168,7 +168,7 @@ The same is true of control evidence generally. [Chapter 11](11-attestation-and-
 
 ## Measuring the inventory
 
-The program measures the CMDB with a small set of indicators, reviewed weekly by the CMDB owner and monthly by the CISO alongside the drift metrics of [Book 13, Chapter 09](../b13-governance/09-who-governs.md#cadence). The measures and targets are program design.
+The program measures the CMDB with a small set of indicators, reviewed weekly by the CMDB owner and monthly by the CISO alongside the drift metrics of [Book 13, Chapter 09](../b13-governance/09-who-governs.md#cadence). The measures and targets are recommended design.
 
 | Measure | What it shows | Direction |
 |---|---|---|

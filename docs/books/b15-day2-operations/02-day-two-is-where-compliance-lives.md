@@ -65,7 +65,7 @@ Each layer depends on the one before and neither later layer re-closes a control
 
 ### The deploy model
 
-Three principles govern the second layer in the program's design, and day-two operations inherit all three.
+Three principles govern the second layer in the workbook's recommended design, and day-two operations inherit all three.
 
 - **Everything as code, applied through a pipeline.** Landing zones, Conditional Access, data-protection policy, detection rules and playbooks are versioned files applied through a change-controlled pipeline, so the deployed state is reproducible, reviewable and comparable with its intended state. This is the precondition for CM-2 and CM-3 to mean much: CM-2 asks for a current baseline configuration maintained under configuration control, and a baseline that can't be re-derived from source is hard to show as either.[^c02-sp80053]
 - **In the boundary by construction.** Every component that processes identity-attributed or behavioral telemetry runs inside the agency's own authorized boundary, and every component a deployment depends on carries an authorization commensurate with the data it handles. The constraint is on where raw telemetry goes, not on whether it can be analyzed. Shipping it to an out-of-scope service for convenience recreates the flow the boundary forbids, as the agency's own finding.
@@ -75,12 +75,12 @@ Day-two work applies the same three rules to requests instead of deployments: th
 
 ## The coordination contract
 
-The third layer needs a system of record: somewhere a request becomes a task with an owner, an approval trail, a clock and a link to the asset it touches. The program's design divides the management plane in two to provide it.
+The third layer needs a system of record: somewhere a request becomes a task with an owner, an approval trail, a clock and a link to the asset it touches. The workbook's recommended design divides the management plane in two to provide it.
 
 1. **Actuation is platform-native.** Microsoft 365 is configured through Microsoft Graph, Conditional Access and its secure-baseline tooling; Azure through Azure Policy, Defender for Cloud and Update Manager; the other clouds and the agency's own virtualization estate through their own native services. The coordination platform doesn't patch a machine, flip a Conditional Access policy or rewrite a policy assignment as its main job.
 2. **Governance and evidence are unified.** Every native surface reports its control state into one workflow-and-evidence system, so that there is a single compliance picture, a single approval trail and a single feed into the authorization package. The coordination platform orchestrates who acts, when, under what approval, and with what evidence.
 
-The requirement is a contract, not a product. In the program's design it has four properties, and a fifth guardrail holds throughout:
+The requirement is a contract, not a product. In the workbook's recommended design it has four properties, and a fifth guardrail holds throughout:
 
 | Property | What it means for day-two work |
 |---|---|
@@ -94,7 +94,7 @@ The guardrail is what keeps coordination from becoming a second, competing inven
 
 ### ServiceNow as the reference platform, not a mandatory one
 
-The program's sources build the contract on ServiceNow, because many agencies already run their service desk, CMDB and governance-risk-compliance work there. The workbook names ServiceNow as the platform the sources describe, not as a requirement. An agency on a different stack can satisfy the same contract in either of two ways the program's design recognizes:
+The program's sources build the contract on ServiceNow, because many agencies already run their service desk, CMDB and governance-risk-compliance work there. The workbook names ServiceNow as the platform the sources describe, not as a requirement. An agency on a different stack can satisfy the same contract in either of two ways the workbook's recommended design recognizes:
 
 - **Another authorized workflow and configuration-database platform,** re-targeting the catalog and the control mappings as data rather than redesigning the loop. Atlassian Government Cloud, for example, is listed on the FedRAMP Marketplace as FedRAMP Certified at Class C (Moderate).[^c02-fr]
 - **A composed pipeline on tooling already inside the boundary,** such as work items in an authorized source-control or DevOps service, routing through workflow automation, and security-monitoring automation rules that turn drift into tasks. This is acceptable if all four properties and the guardrail demonstrably hold, and it trades an integrated CMDB and compliance surface for assembly effort.
@@ -105,13 +105,13 @@ Substituting the platform changes none of the control claims. What supports CM-3
 
 A reviewer is entitled to ask how a coordination platform sits relative to the boundary it coordinates. The FedRAMP Marketplace lists ServiceNow's government offering as Government Community Cloud (F1305072116), FedRAMP Certified at Class D (High).[^c02-fr] (The sources call it "ServiceNow Government Cloud"; the Marketplace name is Government Community Cloud.) Many agencies operate the systems it would coordinate at Moderate.
 
-The direction of that difference is conservative. In the release 5.2.0 baselines every control and enhancement in the moderate baseline is also in the high baseline,[^c02-baselines] so the platform's inheritable controls were assessed at or above the moderate bar. Customer-responsibility controls, including the instance's configuration, the workflow design and the connectors, remain the agency's either way. The program's design is that the agency records this treatment explicitly in its own authorization, either as a documented decision to use a High-certified coordination platform against a moderate system or by choosing a Moderate-certified alternative. The coordination loop is the same either way. Certification status changes; check the Marketplace at procurement, as [Book 10](../b10-cloud-boundary/index.md) explains.
+The direction of that difference is conservative. In the release 5.2.0 baselines every control and enhancement in the moderate baseline is also in the high baseline,[^c02-baselines] so the platform's inheritable controls were assessed at or above the moderate bar. Customer-responsibility controls, including the instance's configuration, the workflow design and the connectors, remain the agency's either way. The workbook's recommended design is that the agency records this treatment explicitly in its own authorization, either as a documented decision to use a High-certified coordination platform against a moderate system or by choosing a Moderate-certified alternative. The coordination loop is the same either way. Certification status changes; check the Marketplace at procurement, as [Book 10](../b10-cloud-boundary/index.md) explains.
 
 The second boundary rule is about execution. Any call that reaches an agency surface, whether Microsoft Graph, a cloud management API or an address-management grid, runs through a connector inside the boundary so that credentials and execution stay there. In ServiceNow that connector is the MID Server, which ServiceNow describes as an intermediary between the network and the instance: administrators install it on hosts inside the network, and applications use it to communicate with systems in that network and transfer results back through the firewall.[^c02-sn-mid] The service identity the connector uses carries only the read and task permissions its role needs, with any write scoped, logged and individually approved.
 
 ### What the platform already ships
 
-An honest account of the design has to say where the platform's own products already cover part of it. ServiceNow sells a Continuous Authorization and Monitoring application that, in its documentation's words, "employs the seven steps defined by the NIST Risk Management Framework," with a workspace for continuously monitoring compliance with the framework; it is a separate subscription that requires activation.[^c02-sn-cam] An agency that owns it already has a place for control assessments, plans of action and authorization tracking, and the program's design should feed it rather than duplicate it. [Chapter 11](11-attestation-and-the-compliance-app.md) sets the program's own compliance application beside ServiceNow's native products and treats the program's design as one option among them.
+An honest account of the design has to say where the platform's own products already cover part of it. ServiceNow sells a Continuous Authorization and Monitoring application that, in its documentation's words, "employs the seven steps defined by the NIST Risk Management Framework," with a workspace for continuously monitoring compliance with the framework; it is a separate subscription that requires activation.[^c02-sn-cam] An agency that owns it already has a place for control assessments, plans of action and authorization tracking, and the workbook's recommended design should feed it rather than duplicate it. [Chapter 11](11-attestation-and-the-compliance-app.md) sets the program's own compliance application beside ServiceNow's native products and treats the workbook's recommended design as one option among them.
 
 ## The day-two operating rules
 
@@ -172,7 +172,7 @@ The model rests on decisions other books have already made. [Book 13, Chapter 10
 
 ## Honest limits
 
-- **This is program design, not a federal requirement.** The three layers, the coordination contract and the operating rules are the program's way of supporting the controls, and evidencing them, at day-two volume. The controls themselves are the requirement; other designs can meet them.
+- **This is recommended design, not a federal requirement.** The three layers, the coordination contract and the operating rules are the program's way of supporting the controls, and evidencing them, at day-two volume. The controls themselves are the requirement; other designs can meet them.
 - **Automation doesn't remove judgment.** Verification of a caller, approval of an exception and acceptance of residual risk stay with people. Automation removes the steps that don't need judgment and records the ones that do.
 - **Some surfaces stay manual for a long time.** Where no integration action or connector can reach a system, the work is a declared, approved, recorded session, as [Book 13, Chapter 10](../b13-governance/10-ticket-to-machine.md#when-no-machine-can-reach-the-surface) describes. That makes the gap visible and bounded, not cheap.
 - **The platform's own products move.** ServiceNow's applications, certification status and integration actions change by release. Treat every product statement in this book as a dated observation and check it before it informs a plan.

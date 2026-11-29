@@ -30,7 +30,7 @@ The program's answer is a catalog. Every routine change is a **request** against
 
 ## The loop every item runs
 
-Every catalog item, identity or telephony, runs the same four steps. They are the program's design, the day-two form of the ticket-to-machine tempo in [Book 13, Chapter 10](../b13-governance/10-ticket-to-machine.md).
+Every catalog item, identity or telephony, runs the same four steps. They are the workbook's recommended design, the day-two form of the ticket-to-machine tempo in [Book 13, Chapter 10](../b13-governance/10-ticket-to-machine.md).
 
 1. **Request.** A typed item names the target (the identity record reconciled to the configuration database, [Chapter 07](07-the-cmdb-and-asset-identity.md)), the requester and the justification. Free text is for context, never for the target.
 2. **Approve.** The item carries the gate its control requires: self-service where policy allows it, the manager, identity operations, the resource owner or a security approver. The requester never approves their own request.
@@ -41,7 +41,7 @@ Every catalog item, identity or telephony, runs the same four steps. They are th
 
 ## The identity catalog
 
-The catalog has ten items in three families: lifecycle (joiner, mover, leaver, license, guest), credentials (password, MFA method, unlock) and access (groups and Conditional Access exceptions). Each binds to the control it exercises in NIST SP 800-53 Rev. 5 and to the approval that control calls for. The control column records the control each item exercises; the approval column is the program's design.
+The catalog has ten items in three families: lifecycle (joiner, mover, leaver, license, guest), credentials (password, MFA method, unlock) and access (groups and Conditional Access exceptions). Each binds to the control it exercises in NIST SP 800-53 Rev. 5 and to the approval that control calls for. The control column records the control each item exercises; the approval column is the workbook's recommended design.
 
 | Catalog item | Control | Approval gate | What the item enforces |
 |---|---|---|---|
@@ -56,7 +56,7 @@ The catalog has ten items in three families: lifecycle (joiner, mover, leaver, l
 | Conditional Access exception | AC-3 | Security approver | Mandatory expiry and review, using the governed exclusion groups [Book 04, Chapter 07](../b04-access/07-the-conditional-access-policy-library.md#prerequisites) defines |
 | Guest invitation | AC-2 | Agency business owner decides; the sponsor is a named role and requests; the application owner is consulted | A named sponsor and an expiry on every guest |
 
-: The help-desk catalog. Controls from SP 800-53 Rev. 5;[^c05-sp80053] approval gates and enforcement are program design. {.striped .hover}
+: The help-desk catalog. Controls from SP 800-53 Rev. 5;[^c05-sp80053] approval gates and enforcement are recommended design. {.striped .hover}
 
 Two of these items reuse patterns that already exist elsewhere, and the catalog deliberately invokes them rather than building second copies. The Conditional Access exception is a membership change to one of the governed exclusion groups [Book 04, Chapter 07](../b04-access/07-the-conditional-access-policy-library.md#prerequisites) defines, where every member carries an expiry and the emergency-access exclusion is already on every enforced policy; Conditional Access changes themselves go to security through change control ([Book 04, Chapter 06](../b04-access/06-who-decides-access.md)). The catalog item is a front door to that process, not a parallel path that could drift. Guest invitations follow the same sponsor-and-expiry pattern as any other external identity. Where an item's work also has a home in Microsoft Entra ID Governance, such as access packages and access reviews ([Book 04, Chapter 09](../b04-access/09-access-governance.md)), the catalog raises the request and the governance tooling carries the decision; the program doesn't rebuild what the platform already does.
 
@@ -72,7 +72,7 @@ Every identity operation the catalog fulfills is one of five verbs: **add, move,
 | Delete | Leaver: disable, revoke sessions and tokens, deprovision every connected application, reassign owned objects, including the person's service accounts and app registrations | HR separation event | The account is unusable everywhere, no sessions remain, connected applications have disabled the account, and nothing owned is left without an owner | AC-2, AC-2(3), IA-4 |
 | Reset | A credential event: password reset, MFA method reset, session revocation | A request checked against the authoritative identity | The person was re-proofed before issuance, the new credential meets policy, and the old one no longer works | IA-4, IA-5, AC-2 |
 
-: The five verbs at the help desk. Control numbers from SP 800-53 Rev. 5;[^c05-sp80053] the rest is program design. {.striped .hover}
+: The five verbs at the help desk. Control numbers from SP 800-53 Rev. 5;[^c05-sp80053] the rest is recommended design. {.striped .hover}
 
 The same five verbs govern every other kind of object the program manages, from devices to DNS records. At the help desk only the object changes (people, and on the delete row the non-human identities they own) and so do the checks.
 
@@ -108,7 +108,7 @@ The architecture choice belongs to the network and telecommunications design; [B
 | Voice routing or session border controller change | CM-3 | Change-controlled; a session border controller is a boundary-affecting component |
 | Call records and telephony administration telemetry | AU-2 | Call detail records and telephony administrator actions routed into the evidence store at onboarding |
 
-: The Teams Phone catalog. Controls from SP 800-53 Rev. 5;[^c05-sp80053] the items are program design. {.striped .hover}
+: The Teams Phone catalog. Controls from SP 800-53 Rev. 5;[^c05-sp80053] the items are recommended design. {.striped .hover}
 
 ### Emergency calling: configure as if the rules bind the agency
 
@@ -153,7 +153,7 @@ Microsoft lists dynamic emergency calling as available on all Teams clients in G
 
 The emergency items change what happens on every 911 call, so turning them on follows the workbook's implementation conventions ([Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md)). Most of each step is already above; the table says where.
 
-**Authority:** Risk-based recommended, the program's position: configure the system as if 47 CFR part 9 binds the agency ([Emergency calling](#emergency-calling-configure-as-if-the-rules-bind-the-agency) and its interpretation note). Microsoft-recommended for creating addresses with the map search and for turning off web PSTN calling where dynamic emergency calling is in use (above, read on the dates in the notes).
+**Authority:** Risk-based recommended, the workbook's position: configure the system as if 47 CFR part 9 binds the agency ([Emergency calling](#emergency-calling-configure-as-if-the-rules-bind-the-agency) and its interpretation note). Microsoft-recommended for creating addresses with the map search and for turning off web PSTN calling where dynamic emergency calling is in use (above, read on the dates in the notes).
 **Applies:** every Teams Phone deployment. Environment-dependent: dynamic emergency calling is available on all Teams clients in GCC (above).
 
 | How-template step | Where this section covers it, or what it adds |
@@ -202,11 +202,11 @@ A finding this page addresses is ready for closure when every applicable state h
 - [ ] **Exception:** unmapped address pools and any site without dynamic location, with the reason and approver
 - [ ] **Assessor-ready artifact:** the exports and test records filed for CM-3 and AU-2 in the package ([Chapter 11](11-attestation-and-the-compliance-app.md))
 
-The Zero Trust assessment-mapping block doesn't apply: emergency calling is a life-safety configuration, not a finding family a Zero Trust assessment raises. That is the program's settled position ([WD-150](../../about/decision-register.md#wd-150)).
+The Zero Trust assessment-mapping block doesn't apply: emergency calling is a life-safety configuration, not a finding family a Zero Trust assessment raises. That is the workbook's recommended position ([WD-150](../../about/decision-register.md#wd-150)).
 
 ### Call records are evidence, and they expire
 
-Call detail records and telephony administrator actions are the AU-2 half of the catalog. Microsoft Graph keeps a call record for 30 days after the call ends, and organizations can subscribe to call records as they are created to build their own reporting or alert on scenarios such as emergency calls.[^c05-callrecords] The PSTN usage report in the Teams admin center keeps detailed PSTN records for a period set by country; for most countries it is 365 days for Calling Plans and 150 days for Direct Routing.[^c05-pstn-report] Both windows are shorter than most audit periods. The program's design routes call records and telephony administrator actions into the evidence store when the service is onboarded, under the evidence contract in [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md), rather than relying on the portal's retention when an investigation needs them.
+Call detail records and telephony administrator actions are the AU-2 half of the catalog. Microsoft Graph keeps a call record for 30 days after the call ends, and organizations can subscribe to call records as they are created to build their own reporting or alert on scenarios such as emergency calls.[^c05-callrecords] The PSTN usage report in the Teams admin center keeps detailed PSTN records for a period set by country; for most countries it is 365 days for Calling Plans and 150 days for Direct Routing.[^c05-pstn-report] Both windows are shorter than most audit periods. The workbook's recommended design routes call records and telephony administrator actions into the evidence store when the service is onboarded, under the evidence contract in [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md), rather than relying on the portal's retention when an investigation needs them.
 
 ### Teams configuration drift joins the Microsoft 365 loop
 
@@ -216,7 +216,7 @@ The program doesn't build a separate loop for Teams. It extends the Microsoft 36
 
 ## Who does what
 
-The catalog only works if the roles behind it stay separate. The program's design, consistent with [Chapter 03](03-intake-triage-and-routing.md#who-executes-and-who-approves) and [Chapter 10](10-who-runs-day-two.md):
+The catalog only works if the roles behind it stay separate. The workbook's recommended design, consistent with [Chapter 03](03-intake-triage-and-routing.md#who-executes-and-who-approves) and [Chapter 10](10-who-runs-day-two.md):
 
 | Role | Owns |
 |---|---|
@@ -236,7 +236,7 @@ The catalog only works if the roles behind it stay separate. The program's desig
 - The emergency-address check is only as good as the address data behind it. The catalog validates against the Teams address service and the agency's own building records; someone has to keep those records current when offices move.
 - Media-path confidentiality and the accreditation of session border controllers belong to the network and telecommunications design. This chapter governs operational changes to that design, not its transport security.
 - Teams baseline coverage depends on the assessment tool's Teams checks.
-- The approval gates and the five-verb checks are the program's design. They are a defensible reading of SP 800-53, not the only one, and an agency's authorizing official may set different gates.
+- The approval gates and the five-verb checks are the workbook's recommended design. They are a defensible reading of SP 800-53, not the only one, and an agency's authorizing official may set different gates.
 
 ::: {.callout-tip}
 ## Continue the book

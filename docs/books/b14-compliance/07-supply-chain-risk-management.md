@@ -24,7 +24,7 @@ The NIST SP 800-53 supply chain controls (the SR family and PM-30), what each as
 
 A federal system is mostly other people's software. An operating system, a database engine, a web framework and the hundreds of open source packages underneath it arrive through procurement, package managers and cloud services. Each carries its own flaws, and the agency inherits them on the day it installs the product. Supply chain risk management is the discipline of keeping that inheritance visible: which components are in production, who produced them, which known vulnerabilities affect them, whether those vulnerabilities can be exploited where the component actually runs, and what the supplier has promised to tell the agency when something changes.
 
-The program treats this as an evidence problem, not a paperwork one. The project charter that seeded this chapter states the principles plainly: inventory before you remediate, because you can't prioritize what you haven't named; remediation urgency follows exploitability and exposure, not a single calendar; a new software-as-a-service product needs a recorded authorization status before anyone provisions it; component and vulnerability status flow into the evidence stream continuously; and supply chain risk acceptance has a named owner ([Book 00, Chapter 06](../b00-orientation/06-the-project-portfolio.md)). Those are program design positions. The rest of this chapter shows which of them federal requirements now compel and which the agency adopts by choice.
+The program treats this as an evidence problem, not a paperwork one. The project charter that seeded this chapter states the principles plainly: inventory before you remediate, because you can't prioritize what you haven't named; remediation urgency follows exploitability and exposure, not a single calendar; a new software-as-a-service product needs a recorded authorization status before anyone provisions it; component and vulnerability status flow into the evidence stream continuously; and supply chain risk acceptance has a named owner ([Book 00, Chapter 06](../b00-orientation/06-the-project-portfolio.md)). Those are recommended design positions. The rest of this chapter shows which of them federal requirements now compel and which the agency adopts by choice.
 
 ![The supply chain evidence pipeline: each build produces an SBOM, the SBOM is matched to known vulnerabilities, people decide exploitability, and the signed set lands in the evidence store and the remediation queue.](../../images/diagrams/b14-compliance/svg/ch07-evidence-pipeline.svg){#fig-ch07-evidence-pipeline fig-alt="Top to bottom. A slate card, sources: application code and dependencies, container images, infrastructure as code, and supplier-provided SBOMs. It leads to a blue card, SBOM generation in CI on every release, in SPDX or CycloneDX, carrying the CISA 2026 minimum elements. That leads to a blue card, vulnerability matching, which compares SBOM components with vulnerability databases and the CISA KEV catalog and produces a vulnerability disclosure report. That leads to an amber card, exploitability decision by people, producing VEX statements of not affected, affected, fixed or under investigation, each with a justification or action. That leads to a green card, sign and store: build provenance and signatures, immutable storage under the agency records schedule. Two arrows leave the green card: one to a violet card, the remediation queue governed by BOD 26-04 deadlines in Book 12 Chapter 06, and one to a violet card, the authorization package and continuous monitoring evidence."}
 
@@ -96,7 +96,7 @@ Three related facts have moved with it.
 - **The secure software development framework.** Executive Order 14306 of June 6, 2025 rewrote the software provisions of Executive Order 14144, directing NIST to stand up an industry consortium, publish a preliminary update to SP 800-218 by December 1, 2025, and publish a final version within 120 days of the preliminary one; the order's software provisions say nothing about attestation.[^c07-eo14306] NIST released SSDF version 1.2 (SP 800-218 Rev. 1) as an initial public draft on December 17, 2025, with comments closed January 30, 2026.[^c07-ssdf12] As of October 21, 2026 the current final publication is still SSDF version 1.1 of February 2022.[^c07-ssdf11]
 - **The attestation form.** CISA's page for the Secure Software Development Attestation Form, released March 11, 2024, is now marked as archived content that "may not reflect current policy or programs."[^c07-cisa-attest] An agency that still wants attestations asks for them in its contracts.
 
-The program's position follows directly. The inventory is mandatory, so the SBOM pipeline exists first to serve it: an SBOM is the most precise inventory of software the agency can have. For acquired software the agency decides, system by system, whether to write an SBOM-on-request clause into the contract, and for cloud services it asks for the runtime production environment, as M-26-05's footnote suggests.[^c07-m2605] This matches the charter's own principle that remediation timelines are risk-based rather than uniform: the federal rule has moved toward the program, not away from it.
+The workbook's recommended position follows directly. The inventory is mandatory, so the SBOM pipeline exists first to serve it: an SBOM is the most precise inventory of software the agency can have. For acquired software the agency decides, system by system, whether to write an SBOM-on-request clause into the contract, and for cloud services it asks for the runtime production environment, as M-26-05's footnote suggests.[^c07-m2605] This matches the charter's own principle that remediation timelines are risk-based rather than uniform: the federal rule has moved toward the program, not away from it.
 
 ## The evidence pipeline
 
@@ -123,7 +123,7 @@ CycloneDX can carry the same decisions in each vulnerability's `analysis` block.
 | Fixed | `fixed` | `fixed` | `resolved` (or `resolved_with_pedigree`) |
 | Under investigation | `under_investigation` | `under_investigation` | `in_triage` |
 
-: The program's normalization of exploitability statuses across formats. The values in each column are the formats' own; the row alignment is the program's design. {.striped .hover}
+: The program's normalization of exploitability statuses across formats. The values in each column are the formats' own; the row alignment is the workbook's recommended design. {.striped .hover}
 
 Sources for the column values: OpenVEX 0.2.0, CSAF 2.0 and the CycloneDX schema.[^c07-openvex][^c07-csaf][^c07-cdx-schema]
 
@@ -150,7 +150,7 @@ The 2026 minimum elements define seventeen data fields. Ten are new since 2021 (
 | Component License | `components[].licenses` |
 | Component Dependency Relationship | `dependencies` |
 
-: The CISA 2026 data fields and the CycloneDX fields that carry them. Field names are from the CycloneDX schema; the mapping is the program's design. {.striped .hover}
+: The CISA 2026 data fields and the CycloneDX fields that carry them. Field names are from the CycloneDX schema; the mapping is the workbook's recommended design. {.striped .hover}
 
 Sources: CISA's 2026 minimum elements, Appendix A, and the CycloneDX 1.7 schema.[^c07-cisa-sbom2026][^c07-cdx-schema] The source's table mapped the author to `metadata.author`; current CycloneDX schemas use `authors`, and the component-level `author` field is marked deprecated.[^c07-cdx-schema]
 
@@ -171,7 +171,7 @@ A scanner can say a vulnerable component is present; it can't say whether the vu
 5. **Sign and publish.** The statement is signed, stored with the SBOM and VDR, and shared with anyone downstream who consumes the software.
 6. **Review.** Every `under_investigation` and `not_affected` statement is revisited when the vulnerability record or the deployment changes, and on a fixed cycle the agency sets.
 
-Steps 2 through 6 are program design. The status and justification vocabularies come from the formats; the source's example used the justification `protected_by_mitigating_control`, which is a CycloneDX value and is invalid in OpenVEX, whose closest values are `inline_mitigations_already_exist` and `vulnerable_code_not_in_execute_path`.[^c07-openvex][^c07-cdx-schema]
+Steps 2 through 6 are recommended design. The status and justification vocabularies come from the formats; the source's example used the justification `protected_by_mitigating_control`, which is a CycloneDX value and is invalid in OpenVEX, whose closest values are `inline_mitigations_already_exist` and `vulnerable_code_not_in_execute_path`.[^c07-openvex][^c07-cdx-schema]
 
 ### Illustrative code
 
@@ -248,7 +248,7 @@ jobs:
           done
 ```
 
-Notes on the workflow. The SBOM action uploads SBOMs as release assets automatically when it runs on a release, which needs `contents: write` and `actions: read`.[^c07-sbom-action] The scan action's `fail-build` defaults to `true` with a `medium` severity cutoff;[^c07-scan-action] the program sets it to `false` here because the remediation deadline comes from BOD 26-04, not from a severity score, and a merge gate belongs in a separate pull-request workflow the team tunes deliberately. GitHub's attestation action needs `id-token: write`, `contents: read` and `attestations: write`, and consumers verify with `gh attestation verify`.[^c07-gh-attest-howto] The `az storage blob upload` command accepts `--auth-mode login` and `--tier`.[^c07-az-blob] The container must already have a time-based retention policy, set to the period in the agency's records schedule; the source's flat "seven years (NARA standard)" isn't carried, because retention comes from the schedule that covers the record.
+Notes on the workflow. The SBOM action uploads SBOMs as release assets automatically when it runs on a release, which needs `contents: write` and `actions: read`.[^c07-sbom-action] The scan action's `fail-build` defaults to `true` with a `medium` severity cutoff;[^c07-scan-action] the workbook recommends `false` here because the remediation deadline comes from BOD 26-04, not from a severity score, and a merge gate belongs in a separate pull-request workflow the team tunes deliberately. GitHub's attestation action needs `id-token: write`, `contents: read` and `attestations: write`, and consumers verify with `gh attestation verify`.[^c07-gh-attest-howto] The `az storage blob upload` command accepts `--auth-mode login` and `--tier`.[^c07-az-blob] The container must already have a time-based retention policy, set to the period in the agency's records schedule; the source's flat "seven years (NARA standard)" isn't carried, because retention comes from the schedule that covers the record.
 
 A vulnerability entry in the CycloneDX JSON report looks like this. The source's XML version nested the score in a `base` element and used a `patch_available` response; neither exists in the schema, where `score` is a number and the responses are `can_not_fix`, `will_not_fix`, `update`, `rollback` and `workaround_available`.[^c07-cdx-schema]
 
@@ -397,7 +397,7 @@ The source said Build Level 3 meant "hardened build, two-party review." That con
 
 ## The closure record
 
-What each control's closure rests on in the program's design, and what the pipeline can't supply:
+What each control's closure rests on in the workbook's recommended design, and what the pipeline can't supply:
 
 | Control | Closing evidence | Not supplied by the pipeline |
 |---|---|---|

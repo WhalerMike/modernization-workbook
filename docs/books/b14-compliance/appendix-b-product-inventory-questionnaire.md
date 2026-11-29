@@ -48,9 +48,9 @@ The **Feeds** column is pre-filled. It names the workbook book, and the chapter 
 
 FedRAMP covers cloud products and services that create, collect, process, store or maintain federal information on behalf of an agency, with listed exceptions, and agencies must promote the use of FedRAMP Certified services when a use is within that scope. Only the agency can decide whether a given use case falls within it.[^aB-scope] The 2026 rules certify services in classes: Class B covers the former Li-SaaS and Low baselines, Class C the Moderate baseline and Class D the High baseline.[^aB-ntc0004] A class describes what FedRAMP assessed. It doesn't replace the agency's own security categorization or risk decision, and agencies may use a certification package to authorize a service at any security category they deem appropriate under the Risk Management Framework.[^aB-use][^aB-ntc0004]
 
-The program's design turns that into one rule: name the security categorization of the system the dependency serves, then give every in-boundary dependency one of these dispositions.
+The workbook's recommended design turns that into one rule: name the security categorization of the system the dependency serves, then give every in-boundary dependency one of these dispositions.
 
-| Situation | Disposition (program design) |
+| Situation | Disposition (recommended design) |
 |---|---|
 | A cloud service, FedRAMP Certified at a class that matches the system's categorization | In scope. Record the FedRAMP ID, class and listing date. |
 | A cloud service certified at a higher class than the system needs | In scope. Record the class; the agency's authorization still documents its own use, configuration and integrations.[^aB-use] |
@@ -64,7 +64,7 @@ Two more rules from FedRAMP apply once a service is in use. Agencies must comple
 
 ### Selection: preference is earned by coverage, not ownership
 
-Where the agency already holds an enterprise agreement, that vendor's product is a natural first candidate for a role. The program's design treats it as the default only when it reaches every surface the role has to coordinate, across cloud platforms, network equipment and operating systems, at the required class. Where it covers only its own vendor's surfaces, or can't reach a surface at all, the product that coordinates the whole estate at the required class is the better choice. A license already paid for isn't, by itself, a reason to leave a surface uncovered.
+Where the agency already holds an enterprise agreement, that vendor's product is a natural first candidate for a role. The workbook's recommended design treats it as the default only when it reaches every surface the role has to coordinate, across cloud platforms, network equipment and operating systems, at the required class. Where it covers only its own vendor's surfaces, or can't reach a surface at all, the product that coordinates the whole estate at the required class is the better choice. A license already paid for isn't, by itself, a reason to leave a surface uncovered.
 
 ## Recording FedRAMP status
 

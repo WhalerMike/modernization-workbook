@@ -151,7 +151,7 @@ Two gaps show up when the table is read by column. The **Where** column is thin 
 
 ## Using the mappings
 
-The program's design for using the two frameworks is short.
+The workbook's recommended design for using the two frameworks is short.
 
 1. **File, don't redo.** Put the book's artifacts in the agency's architecture repository under the ADM phase and Zachman cell above. A triage record doesn't need to be rewritten as a "Phase B deliverable" to serve as one.
 2. **Answer the assessor with the A-130 triad.** For PM-7 and PL-8, show the baseline (the portfolio inventory and triage), the target (the reference architecture and patterns) and the transition plan (the wave plan), with decision records connecting each system to them. The framework labels help the enterprise architecture office; the triad is what the requirement asks for.

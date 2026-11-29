@@ -95,7 +95,7 @@ Four design choices are built into the table.
 - **Category sublabels only where they are needed.** CUI Basic category markings are optional unless agency policy requires them, and Specified markings are mandatory ([Chapter 01](01-data-inventory-and-classification.md#b20-01-the-federal-overlay-decisions)). A sublabel per category the agency doesn't use is noise.
 - **No expiry by default.** A label can expire encrypted content after a number of days; for records under a schedule, that is a records officer's decision, not a default ([Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md#mapping-cui-to-sensitivity-labels)).
 
-**Authority:** Microsoft-recommended for keeping the number of labels small (Microsoft Learn, "Learn about sensitivity labels," accessed Nov 11, 2026). Mandated for the CUI banner markings (32 CFR Part 2002, §2002.20(b)). The rest of the table is risk-based recommended, the program's design.
+**Authority:** Microsoft-recommended for keeping the number of labels small (Microsoft Learn, "Learn about sensitivity labels," accessed Nov 11, 2026). Mandated for the CUI banner markings (32 CFR Part 2002, §2002.20(b)). The rest of the table is risk-based recommended, the workbook's design.
 **Applies:** License-dependent: manual labeling is included from Microsoft 365 E3/G3 and Office 365 E3; automatic labeling needs E5/G5-level licensing ([Chapter 09](09-auto-labeling-and-sensitive-information-types.md)).[^c02-purview-sd]
 
 ### Scopes
@@ -120,9 +120,9 @@ When a labeled document is uploaded to a labeled site and the document's label h
 
 ## Encryption settings {#b20-02-encryption-settings}
 
-A label that encrypts grants usage rights to named users or groups, or lets the user assign them. The program's design:
+A label that encrypts grants usage rights to named users or groups, or lets the user assign them. The workbook's recommended design:
 
-| Setting | Program's choice | Why |
+| Setting | Recommended choice | Why |
 |---|---|---|
 | Assign permissions now, or let users assign | Assign now (administrator-defined) for every file label; **Do Not Forward** and **Encrypt-Only** user-assigned options only for email labels in [Chapter 06](06-exchange-message-encryption.md) | Users can't pick the right authorized-holder group under pressure; the label should |
 | Who gets rights | Mail-enabled security groups, Microsoft 365 groups or the tenant's domain; never individuals | Rights Management doesn't support non-email-enabled security groups or exclusions for protection[^c02-labels] |
@@ -130,9 +130,9 @@ A label that encrypts grants usage rights to named users or groups, or lets the 
 | Offline access | The tenant default, unless a class's owner sets a shorter period | Shorter periods make revocation faster and offline work harder |
 | Double Key Encryption | Only for the narrowest CUI Specified class whose authority requires it | It removes search, eDiscovery, co-authoring, web apps and Copilot for that content ([Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md#keys-the-agency-controls)) |
 
-: Encryption design (program's position) {.striped .hover}
+: Encryption design (the workbook's recommended position) {.striped .hover}
 
-Two Microsoft cautions shape the defaults in [Chapter 03](03-label-publication-and-defaults.md): a label that encrypts is usually a poor choice as the default label for documents, because external recipients may not be able to open it;[^c02-labels] and the label policy decides who can *see and apply* a label, while the encryption settings decide who can *open* what it protects, so the two have to name the same people.[^c02-labels] Encryption with administrator-defined permissions is also capped at 500 labels per tenant, far above the program's design.[^c02-labels]
+Two Microsoft cautions shape the defaults in [Chapter 03](03-label-publication-and-defaults.md): a label that encrypts is usually a poor choice as the default label for documents, because external recipients may not be able to open it;[^c02-labels] and the label policy decides who can *see and apply* a label, while the encryption settings decide who can *open* what it protects, so the two have to name the same people.[^c02-labels] Encryption with administrator-defined permissions is also capped at 500 labels per tenant, far above the workbook's recommended design.[^c02-labels]
 
 The encryption itself depends on the Rights Management service being active, and on the decision about the tenant key; [Chapter 05](05-rights-management-and-recovery.md) covers both and the recovery path when the only authorized holder is gone.
 
@@ -150,7 +150,7 @@ Test markings against the agency's templates and forms before publishing, as Mic
 
 ## Publishing policies {#b20-02-publishing-policies}
 
-A label does nothing until a label policy publishes it to users or groups. Policies decide who sees which labels and carry the defaults and mandatory-labeling settings that [Chapter 03](03-label-publication-and-defaults.md) configures. Policies are ordered too: a user in several policies gets all their labels, and for conflicting settings the policy with the highest order number wins.[^c02-labels] The program uses three policies:
+A label does nothing until a label policy publishes it to users or groups. Policies decide who sees which labels and carry the defaults and mandatory-labeling settings that [Chapter 03](03-label-publication-and-defaults.md) configures. Policies are ordered too: a user in several policies gets all their labels, and for conflicting settings the policy with the highest order number wins.[^c02-labels] The workbook recommends three policies:
 
 | Order | Policy | Labels | Who |
 |---|---|---|---|

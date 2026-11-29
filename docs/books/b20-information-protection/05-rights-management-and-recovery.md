@@ -24,7 +24,7 @@ last-reviewed: 2026-11-22
 What the Azure Rights Management service is for, and why activation is a decision even though most tenants arrive with it on. How to confirm and activate it, stage who can apply encryption, and connect to it. Licensing as a dependency, not a finding. The super user feature: what it can do, why Microsoft advises keeping it off, and how the program enables it only for a named recovery, approved through Privileged Identity Management. A decryption-continuity test the agency runs on a schedule, and the evidence the whole chapter leaves for the Rights Management part of closure-map row CM-13.
 :::
 
-Every sensitivity label that encrypts, and every encrypted message in [Chapter 06](06-exchange-message-encryption.md), depends on one tenant service: Azure Rights Management, the encryption technology that Microsoft Purview Information Protection uses. [Chapter 02](02-sensitivity-label-architecture.md) decides which labels encrypt and for whom; [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md#keys-the-agency-controls) explains the three meanings of "customer-managed key" and which one the program uses for the tenant root key. This chapter doesn't repeat either. It covers the service those decisions run on: whether it is on, who may use it to encrypt, and who can get content back out when the person who encrypted it is gone.
+Every sensitivity label that encrypts, and every encrypted message in [Chapter 06](06-exchange-message-encryption.md), depends on one tenant service: Azure Rights Management, the encryption technology that Microsoft Purview Information Protection uses. [Chapter 02](02-sensitivity-label-architecture.md) decides which labels encrypt and for whom; [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md#keys-the-agency-controls) explains the three meanings of "customer-managed key" and which one the workbook recommends for the tenant root key. This chapter doesn't repeat either. It covers the service those decisions run on: whether it is on, who may use it to encrypt, and who can get content back out when the person who encrypted it is gone.
 
 That last question is the reason the chapter exists. Rights Management grants usage rights to the people and groups a label names. When a file's only authorized holder leaves, when a label granted rights to a group that was later deleted, or when an investigator needs to read what a departing employee encrypted, somebody has to be able to open it. Microsoft's answer is the super user feature, which gives its holders full control of everything the tenant encrypted.[^c05-superuser] A permanent super user is a standing key to every protected record in the agency. A super user that nobody can enable when needed is an availability gap. The design below avoids both.
 
@@ -63,7 +63,7 @@ When the Azure Rights Management service is active, all users in the organizatio
 
 Record these in the decision record before anything changes. The [decision record template](01-data-inventory-and-classification.md#decision-record-template) has the license, cloud-availability, prerequisite and compensating-control fields.
 
-| Decision | The program's position | Authority |
+| Decision | The workbook's recommended position | Authority |
 |---|---|---|
 | Who may apply encryption during rollout | An onboarding group of the label pilot users ([Chapter 03](03-label-publication-and-defaults.md)), widened to all licensed users at enforcement; everyone can always open content encrypted for them | Microsoft-recommended for a phased deployment[^c05-activate] |
 | Tenant root key | Microsoft-managed or BYOK, per [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md#keys-the-agency-controls); decided before the first encrypting label is published, because Microsoft recommends completing BYOK before setting up Message Encryption[^c05-ome-setup] | Risk-based recommended |
@@ -81,7 +81,7 @@ The obvious design is a super user group whose membership is governed by PIM for
 
 PIM still governs the recovery, one level up. The recovery operator is *eligible* for a Microsoft Entra role that can manage the Rights Management service (Compliance Administrator or Compliance Data Administrator are the roles Learn names for its administration).[^c05-activate] Activating that role requires approval, justification and a ticket number, configured in PIM as [Book 04, Chapter 08](../b04-access/08-pim-self-request-with-approval.md) and [Appendix B](../b04-access/appendix-b-pim-role-settings.md) describe. While the role is active, the operator adds the named super user, enables the feature, does the recovery, removes the super user and disables the feature. Microsoft notes that PIM for Microsoft Entra roles, not PIM for Groups, avoids activation delays for administration in Microsoft Purview.[^c05-pim-groups] Every step is in the Rights Management admin log, and every decryption in the usage log ([Telemetry](#telemetry)).
 
-**Authority:** Risk-based recommended (the program's position, for the risk of a standing key to all encrypted content), built on Microsoft's recommendations to enable the feature only as needed and to add immediate super users individually.
+**Authority:** Risk-based recommended (the workbook's position, for the risk of a standing key to all encrypted content), built on Microsoft's recommendations to enable the feature only as needed and to add immediate super users individually.
 
 ## How: activate and stage the Rights Management service
 
@@ -164,7 +164,7 @@ Set-AipServiceOnboardingControlPolicy -UseRmsUserLicense $True
 Get-AipServiceOnboardingControlPolicy
 ```
 
-`-UseRmsUserLicense $True` limits encryption to correctly licensed users; `$False` with no group removes the onboarding control altogether.[^c05-activate] The program uses `$True`, so the license dependency is visible in the configuration.
+`-UseRmsUserLicense $True` limits encryption to correctly licensed users; `$False` with no group removes the onboarding control altogether.[^c05-activate] The workbook recommends `$True`, so the license dependency is visible in the configuration.
 
 **Change safety**
 
