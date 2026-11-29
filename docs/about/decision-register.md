@@ -1911,7 +1911,7 @@ There are **189** workbook entries: 178 recommended, 0 challenged, 11 superseded
 | | |
 |---|---|
 | **Options considered** | Follow Learn's structure only; Add federal requirements and evidence, and where agencies are today |
-| **Recommendation** | Every gate or module states the requirement it meets (OMB, CISA, NIST SP 800-53 Moderate, SP 800-63, FedRAMP) and the ISSO's evidence. It also gives the assumed starting state, a government-cloud availability check citing Learn with the date read, and an interim path. |
+| **Recommendation** | Every gate or module states the requirement it supports (OMB, CISA, NIST SP 800-53 Moderate, SP 800-63, FedRAMP) and the ISSO's evidence. It also gives the assumed starting state, a government-cloud availability check citing Learn with the date read, and an interim path. |
 | **Rationale** | Learn does not give a federal reader these two layers. Learn is used first for how Microsoft features work; federal primary sources for what is required. |
 | **Basis** | Workbook design |
 | **Sources** | [OMB, M-22-09 moving the government toward zero trust](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf); [NIST, SP 800-53 Rev. 5 security and privacy controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final); [NIST, SP 800-63-4 digital identity guidelines](https://csrc.nist.gov/pubs/sp/800/63/4/final) |

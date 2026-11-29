@@ -1347,7 +1347,7 @@
   date: 2026-11-01
   question: What must every implementation guide and training module carry beyond Microsoft Learn's content?
   options: [Follow Learn's structure only, 'Add federal requirements and evidence, and where agencies are today']
-  choice: Every gate or module states the requirement it meets (OMB, CISA, NIST SP 800-53 Moderate, SP 800-63, FedRAMP) and the ISSO's evidence. It also gives the assumed starting state, a government-cloud availability check citing Learn with the date read, and an interim path.
+  choice: Every gate or module states the requirement it supports (OMB, CISA, NIST SP 800-53 Moderate, SP 800-63, FedRAMP) and the ISSO's evidence. It also gives the assumed starting state, a government-cloud availability check citing Learn with the date read, and an interim path.
   rationale: Learn does not give a federal reader these two layers. Learn is used first for how Microsoft features work; federal primary sources for what is required.
   basis: workbook-design
   sources:
