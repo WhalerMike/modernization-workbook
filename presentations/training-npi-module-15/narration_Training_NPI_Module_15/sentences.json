@@ -123,23 +123,33 @@
   ],
   [
    23.025,
-   6.825,
-   "Second, the O Us: one for managed service accounts, and a holding O U for the disabled ones a migration retires."
+   19.688,
+   "Second, the O Us: one for managed service accounts, a holding O U for the disabled ones a migration retires, one that holds only the applications' retriever groups, so the pipeline's right to change group membership reaches only them, and a Tier 0 O U for the pipeline's own G M S A and its group, where the pipeline has no permission."
   ],
   [
-   29.85,
+   42.712,
    15.838,
    "Third, the creators group, and the right to create G M S A objects on that O U. Microsoft Learn names the right but gives no command, so the guide uses D S A C L S, which is design guidance: run it in a test domain first, then check it."
   ],
   [
-   45.688,
-   7.138,
-   "Fourth, the pipeline's own G M S A, made once by hand, by the standard, and then the group's only member."
+   58.55,
+   11.988,
+   "Fourth, the pipeline's own G M S A, made once by hand, by the standard, with its own group of the pipeline's runner hosts, both in the Tier 0 O U, and then the creators group's only member."
   ],
   [
-   52.825,
+   70.537,
+   8.062,
+   "If its group sat in the retriever-group O U, the pipeline could add a computer to it, and that computer could then read the pipeline's own password."
+  ],
+  [
+   78.6,
    4.362,
    "After that, nobody needs Domain Admins to create a G M S A."
+  ],
+  [
+   82.963,
+   8.075,
+   "And if your agency hasn't taken these settings as decisions yet, the request pack's forest readiness decision paper puts them to its working group first."
   ]
  ],
  "5": [
@@ -451,26 +461,21 @@
   ],
   [
    11.625,
-   12.762,
-   "Steps one to four are the setup: the K D S root key, backdated only in this single domain controller test domain and only if none exists, the two O Us, the creators group with its right, and the pipeline's G M S A."
+   14.713,
+   "Steps one to four are the setup: the K D S root key, backdated only in this single domain controller test domain and only if none exists, the four O Us, the creators group with its right, and the pipeline's G M S A, in the Tier 0 O U."
   ],
   [
-   24.387,
-   4.775,
-   "Step five creates the timesheet G M S A by hand, the way the pipeline would."
+   26.337,
+   13.55,
+   "Step five creates the timesheet G M S A by hand, the way the pipeline would, with its hosts' group in the retriever-group O U. Step six, on the host after a restart, installs and tests it, and sets a test service to run as it."
   ],
   [
-   29.163,
-   6.075,
-   "Step six, on the host after a restart, installs and tests it, and sets a test service to run as it."
-  ],
-  [
-   35.237,
+   39.888,
    5.975,
    "Step seven backs out the G M S A and its group, and keeps the setup, which is made once."
   ],
   [
-   41.212,
+   45.862,
    5.725,
    "In any domain with more than one domain controller, use Effective Immediately and wait ten hours."
   ]

@@ -1,65 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.425
+00:00:00.100 --> 00:00:02.725
 Each of these failures
 has a guard in the code.
 
 2
-00:00:02.425 --> 00:00:05.547
+00:00:02.725 --> 00:00:05.570
 The biggest is the one the
 chapter is built around:
 
 3
-00:00:05.547 --> 00:00:10.268
+00:00:05.570 --> 00:00:09.947
 an account left behind when A D retires,
 and the guard is the reconciliation,
 
 4
-00:00:10.268 --> 00:00:13.237
+00:00:09.947 --> 00:00:12.700
 rerun whenever the
 end-state decision changes.
 
 5
-00:00:13.237 --> 00:00:17.852
-Others are about the migration itself:
-completing too early, on a host that
+00:00:12.700 --> 00:00:16.081
+Others are about the migration:
+completing too early,
 
 6
-00:00:17.852 --> 00:00:22.088
-can't use the new account, or deleting
-the old one so there's no way back.
+00:00:16.081 --> 00:00:19.769
+on a host that can't use the new
+account, deleting the old one,
 
 7
-00:00:22.088 --> 00:00:25.710
+00:00:19.769 --> 00:00:23.610
+or starting a delegated account
+without its prerequisites,
+
+8
+00:00:23.610 --> 00:00:27.375
+the A E S keys and the domain
+controller's August 2025 update.
+
+9
+00:00:27.375 --> 00:00:30.976
 Then the quieter ones: reading
 the root key as a secret,
 
-8
-00:00:25.710 --> 00:00:30.074
-widening retrievers by hand, or
-a plan that changed after review.
-
-9
-00:00:30.074 --> 00:00:35.086
-Two come from the account standard: a write
-identity with more rights than it needs,
-
 10
-00:00:35.086 --> 00:00:40.170
-guarded by giving the pipeline's account
-only delegated rights and keeping Domain
+00:00:30.976 --> 00:00:34.987
+widening retrievers by hand, or
+a plan changed after review.
 
 11
-00:00:40.170 --> 00:00:43.117
-Admins with a person; and
-a write nobody approved,
+00:00:34.987 --> 00:00:39.658
+And two from the account standard: a write
+identity with more rights than it needs,
 
 12
-00:00:43.117 --> 00:00:48.275
-guarded by refusing any write without its
-SailPoint request and ServiceNow change.
+00:00:39.658 --> 00:00:41.262
+and a write nobody approved,
 
 13
-00:00:48.275 --> 00:00:51.000
+00:00:41.262 --> 00:00:44.887
+refused without its SailPoint
+request and ServiceNow change.
+
+14
+00:00:44.887 --> 00:00:47.500
 Each guard is a rule that runs every time.

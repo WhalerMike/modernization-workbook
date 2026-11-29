@@ -1,64 +1,64 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.050
+00:00:00.100 --> 00:00:04.300
 Next you read the island list and
 the reconciliation side by side.
 
 2
-00:00:04.050 --> 00:00:07.775
+00:00:04.300 --> 00:00:07.875
 Two rows aren't ready for
 hand-off, so the flag stays false.
 
 3
-00:00:07.775 --> 00:00:11.878
+00:00:07.875 --> 00:00:11.781
 The web front end carries the
 authorizing official's acceptance,
 
 4
-00:00:11.878 --> 00:00:14.538
+00:00:11.781 --> 00:00:14.313
 so it becomes ready once
 it has an S P N owner.
 
 5
-00:00:14.538 --> 00:00:17.725
+00:00:14.313 --> 00:00:17.374
 That's the point: an
 incomplete list never goes.
 
 6
-00:00:17.725 --> 00:00:19.050
+00:00:17.374 --> 00:00:18.700
 Then the write path.
 
 7
-00:00:19.050 --> 00:00:22.895
+00:00:18.700 --> 00:00:22.332
 A dry run as the pipeline reports
 four writes it would send,
 
 8
-00:00:22.895 --> 00:00:26.500
+00:00:22.332 --> 00:00:25.737
 and refuses the migration's
 completion, a person's step.
 
 9
-00:00:26.500 --> 00:00:30.048
+00:00:25.737 --> 00:00:28.889
 Applying it to the fake as
 the pipeline sends those four;
 
 10
-00:00:30.048 --> 00:00:34.213
+00:00:28.889 --> 00:00:32.588
 applying it as a person sends the
 completion and refuses the rest.
 
 11
-00:00:34.213 --> 00:00:36.600
+00:00:32.588 --> 00:00:34.699
 Each run reads every write back.
 
 12
-00:00:36.600 --> 00:00:40.863
+00:00:34.699 --> 00:00:38.650
 Finally you pass a hash nobody
 approved, and it refuses outright.
 
 13
-00:00:40.863 --> 00:00:44.300
+00:00:38.650 --> 00:00:42.310
 The full suite is five hundred
-forty-nine passing tests.
+sixty-seven passing tests.
