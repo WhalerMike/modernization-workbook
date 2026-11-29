@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 68ec95f1955060e52b4548230c65cff659f5232eaf5c42f169b2798c916302c3
-last-reviewed: 2026-11-25
+reviewed-sha256: 2b48c438bedce57dd5542f54666447bc0d7309ffc7f36a7ab8ccdb6265e6ebdf
+last-reviewed: 2026-11-28
 ---
 # Chapter 06 — Azure Firewall and Egress
 

@@ -57,8 +57,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 6a483060ba3350c06f9dbcf09c381ee9bb2a8059e260f610e5f72473c80a7ea9
-last-reviewed: 2026-11-27
+reviewed-sha256: fc6f225633f12900b0305eac21f5f4b2c82fdd6db913e7f3a84c08158b43182a
+last-reviewed: 2026-11-28
 ---
 # Training {.unnumbered}
 

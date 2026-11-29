@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 64a9cc33940ee7cd75082a7e1c9ee1b979270cf470c735b682fc661c87f8f249
-last-reviewed: 2026-11-25
+reviewed-sha256: 507df9045071e5395f843cc321cc7d5f14aacb33c0c7de6e7022ce744a2c8013
+last-reviewed: 2026-11-28
 ---
 # Chapter 12 — The Managed Service Account Standard
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c04cd6af007bd8d058c01e6053a1911cf8b1d0bd882f8241e19c396a49212e54
-last-reviewed: 2026-11-07
+reviewed-sha256: 04d4986e2c4fdd3ba417442924b564a29bea5aea74b06f6d6753745312d2bf4c
+last-reviewed: 2026-11-28
 ---
 # Chapter 07 — Evidence Records for Book 13 and the ISSO
 

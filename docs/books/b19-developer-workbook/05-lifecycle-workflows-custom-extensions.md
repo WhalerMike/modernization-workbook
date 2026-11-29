@@ -14,8 +14,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/05-lifecycle-workflows-custom-extensions.html
 review-status: approved
-reviewed-sha256: 3f5014dd7b1a0b7821badaa2fb4cd1ce48d9a532dba72ad7f9fcd3a02dad2e02
-last-reviewed: 2026-11-27
+reviewed-sha256: 3e430a69a4eca3e98de66c73fcd9f4c5db364dc8621e57cbf5f481f0d73b7d38
+last-reviewed: 2026-11-28
 ---
 # Chapter 05 — Lifecycle Workflows Custom Extensions
 

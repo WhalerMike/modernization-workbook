@@ -10,7 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
-review-status: pending
+review-status: approved
+reviewed-sha256: 0150410a12cf8be20e3032a9bc87d750d85e2ec66bbeaacdc6051c24a2ca6dba
+last-reviewed: 2026-11-28
 ---
 # Chapter 04 — Requests In: ServiceNow Catalog Items and the SailPoint Approval
 

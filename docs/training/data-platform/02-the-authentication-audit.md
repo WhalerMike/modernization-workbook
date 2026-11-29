@@ -8,8 +8,8 @@ research-book: "Book 06"
 series-order: 2
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 8228946b062072bf3106a007d15eaba34c07a9a06c683f79177a629da9d63469
-last-reviewed: 2026-11-27
+reviewed-sha256: 858c5979cfed4ff91f6c37d039370a406fda66fb3b7c67b1c7d6c1553eef4acd
+last-reviewed: 2026-11-28
 ---
 # Data Platform, Module 2: The Authentication Audit {.unnumbered}
 

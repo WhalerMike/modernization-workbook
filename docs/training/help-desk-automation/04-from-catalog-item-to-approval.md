@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 15"
 series-order: 4
-review-status: pending
+review-status: approved
+reviewed-sha256: e864e5f2a9bd5481e62b1e4c9176d38c2ea74a7ed55ceedf2da8dba4b4f99aa3
+last-reviewed: 2026-11-28
 ---
 # Module 4: From catalog item to approval {.unnumbered}
 

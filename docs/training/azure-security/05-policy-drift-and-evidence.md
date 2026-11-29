@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 10"
 series-order: 5
 review-status: approved
-reviewed-sha256: 6dec821a87281b333d182a58a3180ea0e45c1e589cec62fa085c132ee5dd187a
-last-reviewed: 2026-11-27
+reviewed-sha256: efe47655752702835dd36b4fbbb9c794485fb336b65060b04f36f49362edfaa1
+last-reviewed: 2026-11-28
 ---
 # Module 5: Policy, drift and evidence {.unnumbered}
 

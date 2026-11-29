@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: a6abec91ce44b13e24f980c4d2788d4554bcd5a6cb8ca5a5970fdb2984c3fbdf
-last-reviewed: 2026-11-27
+reviewed-sha256: a73d39b37a6222c06db7fbea4b9e818e68af735369891584832ea4db98a544e5
+last-reviewed: 2026-11-28
 ---
 # Chapter 01 — Privileged Inventory as Code
 

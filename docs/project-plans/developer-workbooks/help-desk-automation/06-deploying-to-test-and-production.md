@@ -10,7 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
-review-status: pending
+review-status: approved
+reviewed-sha256: 89d11136b7923942dfcc375b5a42bccdff8162ea8bdf33b5690f125082330083
+last-reviewed: 2026-11-28
 ---
 # Chapter 06 — Deploying to Test and Production
 

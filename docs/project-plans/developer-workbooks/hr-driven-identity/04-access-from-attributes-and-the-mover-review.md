@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: bf8fb8e114c6aa61d28bd56559c3c8c870f056f1ca7949a013f4547dc7191508
-last-reviewed: 2026-11-18
+reviewed-sha256: ece6c6414d2049ff342fd0e1a77110d57af0a7a748e343b5ea52c520f789275d
+last-reviewed: 2026-11-28
 ---
 # Chapter 04 — Access from Attributes and the Mover's Residual Review
 

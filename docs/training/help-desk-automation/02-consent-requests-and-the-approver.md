@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 15"
 series-order: 2
-review-status: pending
+review-status: approved
+reviewed-sha256: 5519da7495b4847b320ba2bda203111d27353c7459870f32af8da3a43ffa0c94
+last-reviewed: 2026-11-28
 ---
 # Module 2: Consent requests and the approver {.unnumbered}
 

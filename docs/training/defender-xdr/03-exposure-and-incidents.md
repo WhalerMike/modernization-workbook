@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 12"
 series-order: 3
 review-status: approved
-reviewed-sha256: 20f5fec75153ca74147e484e312baa41e29822f217d80017820399d63e5b426b
-last-reviewed: 2026-11-27
+reviewed-sha256: b29e06b364d2a1eee9461ab831bc2aca105787ebb9dfaf57984dce4725d1a1ba
+last-reviewed: 2026-11-28
 ---
 # Module 3: Exposure and incidents {.unnumbered}
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 84bdda88afbafdec472bdd39b23221049b18219cb366d4f65eacb4b08969546d
-last-reviewed: 2026-11-25
+reviewed-sha256: 7a23f44e041e197f426a972a0e036cc7d0f0a0156d2fbeed83be8cc1426a9f04
+last-reviewed: 2026-11-28
 ---
 # Chapter 07 — The Post-Change Test and the Evidence Pack
 

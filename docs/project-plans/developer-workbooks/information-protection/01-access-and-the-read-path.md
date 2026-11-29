@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: ebd7ade0e52f460ef3730f42b1b42ba44dffeac3592b113600b50fc872153451
-last-reviewed: 2026-11-25
+reviewed-sha256: 84c13bd1d981cca378027bda40aaa80f080c77d4a556952373927ea7c23e7271
+last-reviewed: 2026-11-28
 ---
 # Chapter 01 — Access and the Read Path
 

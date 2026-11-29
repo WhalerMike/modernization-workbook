@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 03"
 series-order: 7
 review-status: approved
-reviewed-sha256: 06aba95ceb0ad5893fbcbfbae66f8590d17aa27b90aa07ffccf252d6cf4863c2
-last-reviewed: 2026-11-25
+reviewed-sha256: df44ab771c39506d561123e5b580e73cc653b2bd0ede2997bbb9df536a640e91
+last-reviewed: 2026-11-28
 ---
 # Module 7: Find lifecycle drift and file the evidence {.unnumbered}
 

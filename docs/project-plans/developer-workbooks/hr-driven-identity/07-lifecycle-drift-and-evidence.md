@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c218224de273a386c6e8e28260efce6d29ffaec98bc5ac7d2c2da54945abd363
-last-reviewed: 2026-11-27
+reviewed-sha256: 9905515906b43b6da0f77e79489ebfdf6ee667e7459a2042cf93d315f18c9bf5
+last-reviewed: 2026-11-28
 ---
 # Chapter 07 — Lifecycle Drift, Metrics and Evidence
 

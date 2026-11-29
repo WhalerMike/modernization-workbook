@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 7
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: 7c8b17f18738d921bc40befa38a4fc35e6e43449c664147cbce85a12f7da968a
-last-reviewed: 2026-11-25
+reviewed-sha256: d39a1ba249ec323dba69ee351e6c44955a1790ef597e76d90817b4e4c8d2335a
+last-reviewed: 2026-11-28
 ---
 # Attribute-Driven Migration, Module 7: Extend Lifecycle Workflows {.unnumbered}
 

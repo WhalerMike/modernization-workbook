@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: ed0dc14bca16c979211455c05e4543227548ecd915c9bc36bc72f88d4860874b
-last-reviewed: 2026-11-27
+reviewed-sha256: 34f3e1dc41d054606af4d8a3050972b34b1412e5235895dac64b56fecf01b880
+last-reviewed: 2026-11-28
 ---
 # Chapter 05 — Certificate-Based Authentication Checks
 

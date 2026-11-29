@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c2b34aa35ad97365c290f6e6e91ac945757c8cabc022947b1d0d52c441a52343
-last-reviewed: 2026-11-25
+reviewed-sha256: 83f6cdcc7c7300702dc525790d2d601a986f440c435ca22b3f5580a1434923e6
+last-reviewed: 2026-11-28
 ---
 # Chapter 03 — The Client and Its Coverage
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 1e51cd79ec51219f24140d174915e40dbcd46dc9165d2595ffafe4e0177c8f48
-last-reviewed: 2026-11-25
+reviewed-sha256: 234d23107a1524759e2da846cef8278a70b290c20aef8f3d3fb659fd1a353e5d
+last-reviewed: 2026-11-28
 ---
 # Chapter 05 — Exposure and Incidents
 

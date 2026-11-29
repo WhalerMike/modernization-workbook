@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 6a87920619a93f1b11365b09f1fb3dcb30282ecaca2358d8d0dab7b6dc583633
-last-reviewed: 2026-11-25
+reviewed-sha256: bb859422b1520cf49c2a82c3354446f8b7857e09beed34f4badd6699fbc9df79
+last-reviewed: 2026-11-28
 ---
 # Chapter 06 — DLP and Auto-Labeling
 

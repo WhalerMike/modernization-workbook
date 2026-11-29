@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 18"
 series-order: 8
-review-status: pending
+review-status: approved
+reviewed-sha256: 06c03f10b3b2ed6e5e891b93bf667f67bf232725f9b7cb49cbc992ae58108f08
+last-reviewed: 2026-11-28
 ---
 # Module 8: Shutting down a retired application {.unnumbered}
 

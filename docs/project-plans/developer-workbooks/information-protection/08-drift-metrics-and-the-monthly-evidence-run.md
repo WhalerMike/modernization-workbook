@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c07c5163a244089e020c8b7d13a9e5fb0b7f87b134463bae52e6990f6bb289d5
-last-reviewed: 2026-11-25
+reviewed-sha256: 8114717c32b418171ab3dfb50a4bbf434bc3bad4c7ddc37fb3cfcd220d8695b0
+last-reviewed: 2026-11-28
 ---
 # Chapter 08 — Drift, Metrics and the Monthly Evidence Run
 

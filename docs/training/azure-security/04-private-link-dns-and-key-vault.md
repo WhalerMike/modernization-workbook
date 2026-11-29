@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 10"
 series-order: 4
 review-status: approved
-reviewed-sha256: d7577054458550c98c6b74b90e13acd582ab2fc384109c71dd4e8362163c7ab5
-last-reviewed: 2026-11-27
+reviewed-sha256: 851d125802150fd224315d41f808969b3b9700824fd42cb489664a1c0c691821
+last-reviewed: 2026-11-28
 ---
 # Module 4: Private Link, DNS and Key Vault {.unnumbered}
 

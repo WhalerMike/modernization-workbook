@@ -10,7 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
-review-status: pending
+review-status: approved
+reviewed-sha256: c8a39272e003ce9e563e206c9b483f6d23212545f055a7585052f249fadf4770
+last-reviewed: 2026-11-28
 ---
 # Chapter 01 — The Typed Change
 

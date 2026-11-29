@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 4
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: 1541fea7878479cdb9f1dd67f42c0c67cc170c672fbd5cddbac69ea9aeee90be
-last-reviewed: 2026-11-25
+reviewed-sha256: acba7638fa2059b2019f1eeefc8f63113e8176eadf76ae89c16f90112db031a9
+last-reviewed: 2026-11-28
 ---
 # Attribute-Driven Migration, Module 4: Move Group Policy as Code {.unnumbered}
 

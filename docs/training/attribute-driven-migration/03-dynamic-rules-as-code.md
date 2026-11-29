@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 3
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: f8710ddf325b7baefa6d891ddcd40d689374463e5f8776a5df675ba05bba97fa
-last-reviewed: 2026-11-25
+reviewed-sha256: e6da20b7db4cbe43b1c343c2c40cb79dc8b7916fd90f1ff80361e9cdb9d04700
+last-reviewed: 2026-11-28
 ---
 # Attribute-Driven Migration, Module 3: Keep Dynamic Rules as Code {.unnumbered}
 
