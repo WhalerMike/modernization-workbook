@@ -16,6 +16,9 @@
 !/examples/msa-request-pack/forms/*.docx
 # Its production proposal is a deliverable too (built by proposal/build_proposal.py).
 !/examples/msa-request-pack/proposal/*.docx
+# Its decision paper is a deliverable (built by decision-paper/build_decision_paper.py), with its styles and the copy the site serves.
+!/examples/msa-request-pack/decision-paper/*.docx
+!/docs/books/guides/files/MSA_Change_Decision_Paper.docx
 # Word lock files
 ~$*.docx
 # reference-mslearn.docx copies the deploy workflow makes under docs/ are covered by *.docx above
