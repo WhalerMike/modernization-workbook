@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 6
 review-status: approved
-reviewed-sha256: 3bc59aba718d5a878118b8e69084e05d5db948b7cba45cba8bc67b75e746a16c
-last-reviewed: 2026-11-28
+reviewed-sha256: cb3ec2dbd879819508e976fa74033610a76766eb12161c94cdb3857aeef72f7c
+last-reviewed: 2026-11-29
 ---
 # Module 6: Deploying to test and production (optional) {.unnumbered}
 

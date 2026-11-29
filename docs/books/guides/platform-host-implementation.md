@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 00"
 review-status: approved
-reviewed-sha256: 6d25330e0d20f86d52fbab11b58ed3296e12cac452d1af41217958539506f516
-last-reviewed: 2026-11-28
+reviewed-sha256: 46db395d29ee9c90c72e3dc0d8663cc7b1eea162b697011185b227747e36dcf6
+last-reviewed: 2026-11-29
 ---
 # The Platform Host: An Implementation Guide
 
