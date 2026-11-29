@@ -51,3 +51,16 @@ Mike asked for a change request type and a name suggester for the managed servic
 | MR-19 | The checker passes the twelve examples, refuses each MSA-REQ-07 and -08 case and reports the expected name on an NPI-STD-03 finding | Fill in and check | confirmed by running it (`tests/MsaRequestPack.Tests.ps1`, 15 passed, PowerShell 7) | — |
 | MR-20 | The suggester prints the same text in Windows PowerShell 5.1 and PowerShell 7, and its outputs on this page are its real output | Suggest the names | confirmed by running it in both (`tests/MsaNameSuggestion.Tests.ps1`, 10 passed in each) | — |
 | MR-21 | Chapter 06 plans each change type and a person's run sends it and re-reads it | Changes | confirmed by running it (`tests-msa-change/NpiMsaChange.Tests.ps1`, 22 passed) | — |
+
+## WD-185 settled on option 2 (November 29, 2026)
+
+Mike answered "Approve" to WD-185 on November 28, 2026 (PR #887), choosing option 2. The pages and the kit described option 1 until this update; the entries above are left as they were.
+
+**What the search of current content found (origin/main, November 29, 2026).** Option 1 (a person sends a change's writes) was still described in this guide's forms table, change table, rights paragraph, name clash text and questions list; in the pack's form 07 text, README and name suggester; in the production proposal's lifecycle, open items and decisions requested; in Chapter 06's call list and pages; and in the service accounts guide. The only other statement about group membership was the kit's "never writes group membership", which WD-185's choice already names and settles. Nothing else contradicted option 2.
+
+| # | Claim (short) | Where | Verdict | Source |
+|---|---|---|---|---|
+| MR-22 | A gMSA's change writes are the pipeline's (`-RunAs Pipeline`), with write of `member` on the retriever-group OU's groups and of `servicePrincipalName` and `description` on the service-account OU's gMSAs; a dMSA's stay with a person | Changes | design guidance (WD-185, WD-163) | decision register |
+| MR-23 | When the standard's name is taken, the system's short name on its record changes; the standard never adds a number; the suggester's clash message says so | Suggest the names | design guidance (WD-185); the message is the suggester's real output | `tests/MsaNameSuggestion.Tests.ps1`, 25 passed across the pack's Pester tests, PowerShell 7 |
+| MR-24 | Chapter 06 plans each change type, the pipeline's run sends a gMSA's change and re-reads it, and the writer keeps the gMSA and dMSA calls apart | Changes | confirmed by running it (`tests-msa-change/NpiMsaChange.Tests.ps1`, 23 passed) | — |
+| MR-25 | Form 07 and the production proposal rebuilt from `pack_schema.py` and `proposal_content.py`; WD-185 is in the proposal's decision table and no longer in its open items or decisions requested | The forms; Proposing it for production | confirmed by `build_pack.py --check`, `build_proposal.py --check` and `tests/test_proposal.py` (12 passed) | — |

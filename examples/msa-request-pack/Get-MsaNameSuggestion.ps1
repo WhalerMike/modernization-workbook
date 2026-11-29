@@ -18,7 +18,8 @@
       Tags             SystemId, Owner1, Owner2, Sponsor, Environment, Tier, EntraTarget
     Where a value breaks a rule, the suggestion fixes what a rule fixes (lowercase, drop characters
     the rule doesn't allow, shorten <app>) and says so in Findings. It never invents a number or a
-    suffix the standard doesn't have: a clash -CheckForest finds is reported, not renamed.
+    suffix the standard doesn't have: a clash -CheckForest finds is reported, not renamed. When the
+    standard's name is taken, the system's short name on its record changes (WD-185).
 
     -CheckForest looks up, read only, whether the account name, the retriever group and each SPN
     already exist: Get-ADObject with the ActiveDirectory module, by sAMAccountName or name and by
@@ -135,7 +136,7 @@ if ($CheckForest) {
         $bySpn = { param($s) @(Get-ADObject -LDAPFilter "(servicePrincipalName=$s)" -Properties samAccountName, objectClass @srv) }
     }
     foreach ($hit in @(& $byName "$account`$")) {
-        Add-Finding 'FOREST-NAME' 'Finding' "$account`$ already exists ($($hit.objectClass) $($hit.distinguishedName)). The standard has no numbering rule: if it's this system's account, ask for a change, not a new account; if it's another system's, one of the two needs a different short name on its record (WD-173 sets no rule for that case, WD-185 asks for one)"
+        Add-Finding 'FOREST-NAME' 'Finding' "$account`$ already exists ($($hit.objectClass) $($hit.distinguishedName)). The standard never adds a number: if it's this system's account, ask for a change, not a new account; if it's another system's or a leftover, this system's short name on its record changes, then ask again (WD-185)"
         $clashes += "$account`$"
     }
     if ($group) {

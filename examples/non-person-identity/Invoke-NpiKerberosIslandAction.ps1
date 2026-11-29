@@ -4,8 +4,9 @@
     Chapter 06's separate, reviewed write path: apply a Kerberos plan that a reviewer approved by its
     SHA-256, after SailPoint approved each write's request and ServiceNow recorded its change. A dry
     run unless -Apply. -RunAs says who is running it (WD-163): Pipeline is the pipeline's own gMSA
-    (gmsa-msapipe$, holding only the delegated rights on the service-account OUs), which sends the
-    gMSA creations, retriever changes, disables and moves; Person is a person signed in with the
+    (gmsa-msapipe$, holding only the delegated rights on the service-account OUs and the
+    retriever-group OU), which sends the gMSA creations, retriever changes, disables and moves, and
+    a gMSA's change request writes (WD-185); Person is a person signed in with the
     call's right, who sends the dMSA steps, and a pipeline step only with -TestDomain. A write the
     other one sends is reported as Refused. A live run goes against a read-write domain controller,
     and never deletes, uninstalls, undoes or resets anything.

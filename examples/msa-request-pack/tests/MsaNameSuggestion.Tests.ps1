@@ -61,7 +61,7 @@ Describe 'Names to the standard (WD-159, WD-160, WD-173, WD-175)' {
 Describe '-CheckForest: read-only lookups, reported as findings' {
     It 'a taken account name and an SPN another account holds are findings; an existing retriever group is information' {
         $s = Get-Suggestion @{ SystemId = 'SYS-0412'; AppShortName = 'payroll'; Environment = 'prod'; Hosts = @('PAY01'); ServiceClass = @('HTTP'); SpnHost = @('reports'); CheckForest = $true; ForestFixturePath = $script:Forest }
-        (Get-Rule $s 'FOREST-NAME')[0].Issue | Should -Match 'no numbering rule'
+        (Get-Rule $s 'FOREST-NAME')[0].Issue | Should -Match 'never adds a number'
         (Get-Rule $s 'FOREST-GROUP')[0].Severity | Should -Be 'Info'
         (Get-Rule $s 'FOREST-SPN')[0].Issue | Should -Match 'svc-reports'
         $s.AccountName | Should -Be 'gmsa-payroll$'

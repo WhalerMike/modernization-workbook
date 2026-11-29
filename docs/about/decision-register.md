@@ -3246,7 +3246,7 @@ There are **186** workbook decisions: 175 settled, 0 challenged, 11 superseded a
 | **Date** | 2026-11-28 |
 | **Status** | settled |
 | **Defined in** | — |
-| **Note** | Basis: drafted November 28, 2026 for the workbook owner, who asked for a change request type and a name suggester and answered "Proceed with all recommendations"; the recommendations included drafting, not settling, any right the pipeline doesn't hold. Approved November 28, 2026: shown the drafted text in the status report, he answered "Approve" and chose all three waiting decisions. Until the pages and the kit are updated, they still describe option 1 (a person sends a change's writes); that update follows this decision. |
+| **Note** | Basis: drafted November 28, 2026 for the workbook owner, who asked for a change request type and a name suggester and answered "Proceed with all recommendations"; the recommendations included drafting, not settling, any right the pipeline doesn't hold. Approved November 28, 2026: shown the drafted text in the status report, he answered "Approve" and chose all three waiting decisions. The pages and the kit now follow option 2 (updated November 29, 2026): the pipeline sends a gMSA's change writes with the three rights, a person sends a dMSA's, and the service accounts guide's Set it up once, step 5, delegates the rights. |
 
 [Agree, disagree or send evidence on WD-185](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-185%3A+)
 

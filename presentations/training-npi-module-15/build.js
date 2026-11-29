@@ -87,14 +87,14 @@ endModule(SI);
   tag(s, "How");
   const b = table(s, "Setup", 1.45, [3.0, 6.55, 2.6], ["Step", "What happens", "Who"], [
     ["1 The KDS root key", "One per forest, created on a domain controller; confirmed by Event ID 4004; then wait up to 10 hours", "Domain or Enterprise Admin"],
-    ["2 The OUs", "<service-account-ou> for managed service accounts; <holding-ou> for the disabled ones", "Domain Admin"],
+    ["2 The OUs", "<service-account-ou> for managed service accounts; <holding-ou> for the disabled ones; <retriever-group-ou> for the retriever groups only (WD-185)", "Domain Admin"],
     ["3 DL-gMSA-Creators", "The group, and the right to create msDS-GroupManagedServiceAccount objects on the OU, with dsacls (design guidance)", "Domain Admin"],
     ["4 gmsa-msapipe", "The pipeline's own gMSA, made once by hand by the standard, then the group's only member (WD-163)", "Domain Admin"],
   ], { fontSize: 12.5, limit: 5.2 });
   line(s, "After", "After the setup, nobody needs Domain Admins to create a gMSA: the pipeline does, through the approved plan.", b + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 15, Unit 1; Service Accounts guide, \"Set it up once\" and A2; Learn, Create a KDS root key; Manage gMSAs.");
   notes(s,
-`Unit 1 is the setup, and the order matters. First, the K D S root key, one per forest. A Domain Admin or Enterprise Admin creates it on a domain controller, confirms it with the K D S service's event forty oh oh four, and then waits: domain controllers wait up to ten hours before they allow a G M S A to be created, so the key replicates first. Second, the O Us: one for managed service accounts, and a holding O U for the disabled ones a migration retires. Third, the creators group, and the right to create G M S A objects on that O U. Microsoft Learn names the right but gives no command, so the guide uses D S A C L S, which is design guidance: run it in a test domain first, then check it. Fourth, the pipeline's own G M S A, made once by hand, by the standard, and then the group's only member. After that, nobody needs Domain Admins to create a G M S A.`,
+`Unit 1 is the setup, and the order matters. First, the K D S root key, one per forest. A Domain Admin or Enterprise Admin creates it on a domain controller, confirms it with the K D S service's event forty oh oh four, and then waits: domain controllers wait up to ten hours before they allow a G M S A to be created, so the key replicates first. Second, the O Us: one for managed service accounts, a holding O U for the disabled ones a migration retires, and one that holds only the retriever groups. Third, the creators group, and the right to create G M S A objects on that O U. Microsoft Learn names the right but gives no command, so the guide uses D S A C L S, which is design guidance: run it in a test domain first, then check it. Fourth, the pipeline's own G M S A, made once by hand, by the standard, and then the group's only member. After that, nobody needs Domain Admins to create a G M S A.`,
   `${M} — Unit 1 "Set up the forest once": Service Accounts guide, "Set it up once"; A2.`);
 }
 
@@ -286,7 +286,7 @@ endModule(SC);
   tag(s, "How");
   const b = table(s, "Lab2", 1.45, [2.0, 10.15], ["Step", "What you do"], [
     ["You need", "A test domain with one domain controller, never production; Domain Admin; a member server for <host>"],
-    ["1 to 4", "The KDS root key (backdated only here, and only if none exists), the two OUs, DL-gMSA-Creators with dsacls, then gmsa-msapipe"],
+    ["1 to 4", "The KDS root key (backdated only here, and only if none exists), the three OUs, DL-gMSA-Creators with dsacls, then gmsa-msapipe"],
     ["5", "The timesheet gMSA by hand, as the pipeline would: its hosts' group, New-ADServiceAccount, then read it back"],
     ["6", "On <host>, after a restart: Install-ADServiceAccount, Test-ADServiceAccount (True), a test service set to the gMSA"],
     ["7", "Back out the gMSA and its group; keep the setup, which is made once"],
@@ -295,7 +295,7 @@ endModule(SC);
     "no step's output in Lab 2 has been seen. In any domain with more than one DC, use -EffectiveImmediately and wait 10 hours.");
   sources(s, "Sources: Module 15, \"Exercise: Lab 2, your test domain\"; Service Accounts guide, \"Set it up once,\" A2 to A5.");
   notes(s,
-`Lab 2 does it for real, in a test domain with one domain controller, never production, as a Domain Admin, with a member server for the host. Nobody has run it yet, so no step's output has been seen. Steps one to four are the setup: the K D S root key, backdated only in this single domain controller test domain and only if none exists, the two O Us, the creators group with its right, and the pipeline's G M S A. Step five creates the timesheet G M S A by hand, the way the pipeline would. Step six, on the host after a restart, installs and tests it, and sets a test service to run as it. Step seven backs out the G M S A and its group, and keeps the setup, which is made once. In any domain with more than one domain controller, use Effective Immediately and wait ten hours.`,
+`Lab 2 does it for real, in a test domain with one domain controller, never production, as a Domain Admin, with a member server for the host. Nobody has run it yet, so no step's output has been seen. Steps one to four are the setup: the K D S root key, backdated only in this single domain controller test domain and only if none exists, the three O Us, the creators group with its right, and the pipeline's G M S A. Step five creates the timesheet G M S A by hand, the way the pipeline would. Step six, on the host after a restart, installs and tests it, and sets a test service to run as it. Step seven backs out the G M S A and its group, and keeps the setup, which is made once. In any domain with more than one domain controller, use Effective Immediately and wait ten hours.`,
   `${M} — Unit "Exercise: Lab 2, your test domain."`);
 }
 endModule(SL);
