@@ -28,6 +28,11 @@ OUTPUT = HERE / "msa-decision-paper.docx"
 # The same file, served on its own from the site's Downloads page.
 SITE_COPY = HERE.parents[2] / "docs" / "books" / "guides" / "files" / "MSA_Change_Decision_Paper.docx"
 REFERENCE = HERE / "reference.docx"
+# The workbook's Word table layout: balanced column widths, whole words, smaller type and landscape
+# pages for large tables, clean captions. The Table, Table Small and Table Caption styles in
+# reference.docx are copied from assets/reference-mslearn.docx: a bold header row on a pale band,
+# alternating grey rows, and rows that don't split across pages.
+TABLE_FILTER = HERE.parents[2] / "assets" / "landscape.lua"
 FIGURES = HERE / "figures"
 
 # The page's light-theme colors, so the figures read the same in Word.
@@ -69,7 +74,13 @@ def for_pandoc(html: str, figures: list[Path]) -> str:
     body = re.sub(r'<div class="diagram">\s*<svg[\s\S]*?</svg>\s*</div>|<svg[\s\S]*?</svg>',
                   lambda m: f'<img src="{next(figs).as_posix()}" style="width:6.5in" alt="Figure">', body)
     body = re.sub(r"<figcaption>([\s\S]*?)</figcaption>", r"<p><em>\1</em></p>", body)
+    # A <figure> becomes a two-column table in Word, the picture squeezed beside its caption;
+    # unwrapped, the picture takes the page width and its caption follows underneath.
+    body = re.sub(r"</?figure[^>]*>", "", body)
     body = re.sub(r'<div class="(?:eyebrow|num)">([\s\S]*?)</div>', r"<p><strong>\1</strong></p>", body)
+    # A source's kind is a separate label on the page; in Word it follows the link in brackets.
+    body = re.sub(r'<span class="kind">([\s\S]*?)</span>', r" (\1)", body)
+    body = re.sub(r"<dt>([\s\S]*?)</dt>", r"<dt><strong>\1</strong></dt>", body)
     body = re.sub(r'<span class="rec">([\s\S]*?)</span>', lambda m: f"<strong>[{m.group(1).strip()}]</strong> ", body)
     body = re.sub(r'<span class="fill">([\s\S]*?)</span>', r"\1", body)
     body = re.sub(r'<div class="meta">([\s\S]*?)</div>',
@@ -89,7 +100,7 @@ def main() -> int:
         prepared.write_text(for_pandoc(html, [f.relative_to(HERE) for f in figures]), encoding="utf-8")
         subprocess.run(["pandoc", str(prepared), "-f", "html", "-t", "docx", "--reference-doc", str(REFERENCE),
                         "--resource-path", str(HERE), "--metadata", "pagetitle=MSA Change Decision Paper",
-                        "--metadata", "title=", "-o", str(OUTPUT)], check=True)
+                        "--metadata", "title=", "--lua-filter", str(TABLE_FILTER), "-o", str(OUTPUT)], check=True)
     if SITE_COPY.parent.is_dir():
         shutil.copyfile(OUTPUT, SITE_COPY)
     print(f"{OUTPUT.name}: {len(figures)} figures, {OUTPUT.stat().st_size // 1024} KB")
