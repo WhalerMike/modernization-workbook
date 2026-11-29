@@ -45,3 +45,11 @@ Search before the change (origin/main and the WD-187 branch, November 29, 2026),
 |---|---|---|---|---|
 | 12 | A Tier 0 administrator creates both gMSAs and their groups by hand in the Tier 0 OU, where the program's pipeline has no permission | Step 1.1; decisions, approvals, evidence and checklist | design guidance (WD-187, WD-188) | decision register |
 | 13 | `gmsa-fmphelpdesk` is 16 characters before the `$`, over the standard's 15 (WD-159, WD-173) | the example name, used throughout | reported to the owner; not changed | `Test-NpiKrbNameStandard` |
+
+## WD-189: the pipeline's gMSA renamed (November 29, 2026)
+
+Mike chose "Rename to gmsa-fmphelpdsk (Recommended)" on November 29, 2026 (WD-189, amending WD-182, WD-184 and WD-188): `gmsa-fmphelpdesk` was 16 characters before the `$`, over the standard's 15 (WD-159, WD-173), and the Non-Person Identity kit's name check refused it. The account is now `gmsa-fmphelpdsk` (15) and its group `DL-gMSA-fmphelpdsk-Hosts`. Search before the change (origin/main, November 29, 2026, `git grep -i fmphelpdesk` and `fmphelpdsk`): 31 files used the old name, none the new one; no deck source, narration or slide named either. Every current use was renamed; the earlier revision notes above keep the old name, because they record what was searched and decided then, as do WD-182, WD-184 and WD-188.
+
+| # | Claim | Where | Verdict | Source |
+|---|---|---|---|---|
+| 14 | The pipeline's gMSA is `gmsa-fmphelpdsk`, 15 characters before the `$`, with `DL-gMSA-fmphelpdsk-Hosts`; row 13 is settled by the rename | The dry run; Steps 1.1, 1.3, 1.4 and 1.8 | design guidance (WD-189) | decision register; `Test-NpiKrbNameStandard` (tests-msa-change) |

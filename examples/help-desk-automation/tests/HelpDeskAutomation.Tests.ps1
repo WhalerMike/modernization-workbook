@@ -340,7 +340,7 @@ Describe 'The request pipeline on the platform host' {
     It 'registering is a dry run by default, under the pipeline''s own gMSA' {
         $r = & (Join-Path $script:Kit 'deploy/Register-HtRequestPipeline.ps1') -SettingsPath $script:RSettings
         $r.Registered | Should -BeFalse
-        $r.RunAs | Should -Be 'CONTOSO\gmsa-fmphelpdesk$'
+        $r.RunAs | Should -Be 'CONTOSO\gmsa-fmphelpdsk$'
     }
     It 'refuses to run the pipeline as the assessment gMSA' {
         $s = Get-Content $script:RSettings -Raw | ConvertFrom-Json -AsHashtable; $s.runAs = 'CONTOSO\gmsa-fmpassess$'
@@ -371,15 +371,15 @@ Describe 'The pipeline''s sign-in and secrets (WD-184)' {
     }
     It 'only the run-as account, SYSTEM, Administrators and the credential administrators may read a secret file' {
         $rules = @(
-            [pscustomobject]@{ Identity = 'CONTOSO\gmsa-fmphelpdesk$'; Rights = 'Read, Synchronize'; Type = 'Allow' }
+            [pscustomobject]@{ Identity = 'CONTOSO\gmsa-fmphelpdsk$'; Rights = 'Read, Synchronize'; Type = 'Allow' }
             [pscustomobject]@{ Identity = 'NT AUTHORITY\SYSTEM'; Rights = 'FullControl'; Type = 'Allow' }
             [pscustomobject]@{ Identity = 'contoso\tier0-admins'; Rights = 'FullControl'; Type = 'Allow' }
             [pscustomobject]@{ Identity = 'BUILTIN\Users'; Rights = 'ReadAndExecute, Synchronize'; Type = 'Allow' }
             [pscustomobject]@{ Identity = 'CONTOSO\gmsa-fmpgitea$'; Rights = 'Read'; Type = 'Allow' }
             [pscustomobject]@{ Identity = 'Everyone'; Rights = 'Read'; Type = 'Deny' }
         )
-        Test-HtSecretFileAccess -Rules $rules -Allowed 'CONTOSO\gmsa-fmphelpdesk$', 'CONTOSO\Tier0-Admins' | Should -Be @('BUILTIN\Users', 'CONTOSO\gmsa-fmpgitea$')
-        Test-HtSecretFileAccess -Rules $rules[0..2] -Allowed 'CONTOSO\gmsa-fmphelpdesk$', 'CONTOSO\Tier0-Admins' | Should -BeNullOrEmpty
+        Test-HtSecretFileAccess -Rules $rules -Allowed 'CONTOSO\gmsa-fmphelpdsk$', 'CONTOSO\Tier0-Admins' | Should -Be @('BUILTIN\Users', 'CONTOSO\gmsa-fmpgitea$')
+        Test-HtSecretFileAccess -Rules $rules[0..2] -Allowed 'CONTOSO\gmsa-fmphelpdsk$', 'CONTOSO\Tier0-Admins' | Should -BeNullOrEmpty
     }
     It 'signs in to ServiceNow and SailPoint with the secrets from their files, never an environment variable' {
         $r = Connect-HtRequestSystems -Settings $script:SignIn
@@ -420,7 +420,7 @@ Describe 'The pipeline''s sign-in and secrets (WD-184)' {
     It 'protecting a secret is a dry run by default, for the pipeline''s gMSA, and refuses the assessment gMSA' {
         $r = & (Join-Path $script:Kit 'deploy/Protect-HtPipelineSecret.ps1') -SettingsPath (Join-Path $script:Fx 'requests-settings.fixture.json') -System sailpoint
         $r.Applied | Should -BeFalse
-        $r.ProtectedFor | Should -Be 'CONTOSO\gmsa-fmphelpdesk$'
+        $r.ProtectedFor | Should -Be 'CONTOSO\gmsa-fmphelpdsk$'
         $r.SecretFile | Should -Be 'unused/sailpoint.secret'
         $s = Get-Content (Join-Path $script:Fx 'requests-settings.fixture.json') -Raw | ConvertFrom-Json -AsHashtable; $s.runAs = 'CONTOSO\gmsa-fmpassess$'
         $p = Join-Path $script:Tmp 'protect-assess.json'; $s | ConvertTo-Json | Set-Content $p
