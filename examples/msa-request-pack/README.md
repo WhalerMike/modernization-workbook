@@ -43,9 +43,10 @@ msa-request-pack/
     Invoke-MsaDay2ReadOnly.ps1        the read-only checks, one evidence file per step
     proposal-prompts.md               Copilot prompts: fill the placeholders, review for gaps, draft the board's summary
     proposal_content.py, build_proposal.py   the content in one place, and the build (python-docx and python-pptx)
-  decision-paper/                 a stand-alone decision paper for an agency's working group: six decisions on who changes a managed service account
-    msa-decision-paper.docx           the paper in Word, with a record to fill in for each decision
-    msa-decision-paper.html           its source, one page with the figures drawn inline
+  decision-paper/                 two stand-alone decision papers for an agency's working group, each with a record to fill in for each decision
+    forest-readiness-paper.docx       before the first gMSA: eight decisions for the Active Directory forest, and the read-only checks that show it's ready
+    msa-decision-paper.docx           six decisions on who changes a managed service account
+    *.html                            their sources, one page each with the figures drawn inline
     figures/, reference.docx, build_decision_paper.py   the figures, the Word styles, and the build (cairosvg and pandoc)
   tests/                          Pester and pytest; tests/fixtures/forest.json is what -CheckForest finds in the fictional forest
 non-person-identity/powershell/   the Non-Person Identity kit's Chapter 12 module the checker calls

@@ -337,6 +337,8 @@ A change to an account that already exists (S12) goes through the same rows: the
 
 ### Set it up once {#msa-standard-setup}
 
+Each setting below is the program's decision. An agency that hasn't made them its own takes them first with the request pack's [forest readiness decision paper](msa-request-pack.md#decision-paper): eight decisions for the forest, read-only checks, and a record to fill in.
+
 1. **The KDS root key.** One per forest, at least 10 hours old ([A2](#migration-a)).
 2. **The OUs.** `<service-account-ou>` for managed service accounts, `<holding-ou>` for disabled ones, `<retriever-group-ou>` for the applications' `DL-gMSA-<app>-Hosts` retriever groups and nothing else ([WD-185](../../about/decision-register.md#wd-185)), and `<tier0-service-account-ou>` for the pipeline's, the assessment account's and the help desk request pipeline's own gMSAs and groups, managed like the rest of Tier 0 ([WD-187](../../about/decision-register.md#wd-187), [WD-188](../../about/decision-register.md#wd-188)). `<tier0-service-account-ou>` is its own OU, never inside or above the other three.
 3. **The creator group and its right.** A Domain Admin creates the group and delegates the create right on the OU. Learn names the right but gives no delegation command, so this uses `dsacls`, whose `CC;<object type>` grants create-child for one object class:[^sam-dsacls] *(design guidance: run it in the test domain first, then confirm with the check below)*
