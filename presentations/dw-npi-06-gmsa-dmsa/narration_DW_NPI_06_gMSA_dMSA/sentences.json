@@ -1,673 +1,668 @@
 {
  "1": [
   [
-   0.05,
-   5.862,
+   0.1,
+   5.662,
    "Welcome to the Federal Modernization Workbook's developer workbook, Building Non-Person Identity."
   ],
   [
-   5.912,
-   5.938,
+   5.713,
+   5.638,
    "This is Chapter 6: group and delegated managed service accounts, and the Kerberos island."
   ],
   [
-   11.85,
-   12.312,
+   11.35,
+   11.162,
    "These accounts are good credentials with a known expiry date, the day the last domain controller is demoted, so the chapter makes sure every one of them moves, retires, or sits on a dated list before then."
   ],
   [
-   24.163,
-   8.912,
+   22.512,
+   8.537,
    "We'll start from Learn's own procedures, see what they leave out, then walk the plan, the island list, the write path, two labs and the dangers."
   ],
   [
-   33.075,
-   5.15,
+   31.05,
+   4.775,
    "One note before we begin: the code is illustrative, tested against fixtures."
   ]
  ],
  "2": [
   [
-   0.05,
-   2.413,
+   0.1,
+   2.45,
    "Why does this chapter have an end date built in?"
   ],
   [
-   2.462,
-   10.7,
+   2.5,
+   10.1,
    "Because a group managed service account only works while A D is in charge, and anything still running under one of these accounts loses its credential when the last domain controller goes."
   ],
   [
-   13.162,
-   6.463,
+   12.6,
+   5.737,
    "So every account must end up moving to a workload identity, retiring, or on a dated island list."
   ],
   [
-   19.625,
-   6.812,
+   18.337,
+   6.562,
    "The program's rules, as design guidance: each account's disposition is the owner's decision from Chapter 3."
   ],
   [
-   26.438,
-   6.675,
+   24.9,
+   6.25,
    "New accounts follow the managed service account standard, and a group account's retrievers are one group of its hosts."
   ],
   [
-   33.112,
-   4.188,
+   31.15,
+   3.712,
    "Every write carries its SailPoint request and ServiceNow change."
   ],
   [
-   37.3,
-   5.275,
+   34.862,
+   5.2,
    "The pipeline's own account sends what it can; a person sends the delegated account steps."
   ],
   [
-   42.575,
-   6.688,
+   40.062,
+   6.2,
    "And never delete: the old account is disabled and moved to a holding O U, and a person deletes it later."
   ]
  ],
  "3": [
   [
-   0.05,
-   2.475,
+   0.1,
+   2.3,
    "A quick grounding in what these accounts are."
   ],
   [
-   2.525,
-   8.225,
+   2.35,
+   8.075,
    "A group managed service account is a domain account whose password the domain controllers manage and rotate, and which several servers can fetch."
   ],
   [
-   10.75,
-   16.288,
+   10.425,
+   14.55,
    "Learn adds rules the plan respects: its name must be unique in the forest, its password interval can be set only when it's created, and a forest should have only one key distribution service root key, because more than one makes these accounts fail after a rotation."
   ],
   [
-   27.038,
-   12.387,
+   24.975,
+   11.688,
    "The delegated kind is new in Windows Server 2025: it takes over from an old-style service account, and once the move completes, the old password stops working and the old account is disabled."
   ],
   [
-   39.425,
-   4.475,
+   36.663,
+   4.112,
    "The workbook's migration path matrix says which target each account gets."
   ],
   [
-   43.9,
-   7.662,
+   40.775,
+   6.85,
    "And because everything here is an Active Directory command against the domain, the cloud choice doesn't change anything in this chapter."
   ]
  ],
  "4": [
   [
-   0.05,
-   12.125,
+   0.1,
+   11.575,
    "Here's what Microsoft gives you: four procedures, covering the delegated account walk-through, its limits, the group account walk-through, and the one-time root key that every managed password is derived from."
   ],
   [
-   12.175,
-   9.637,
+   11.625,
+   9.037,
    "These procedures liv only inside web pages, so the repository pins their source unmodified, with hashes a test checks and a weekly watch for changes."
   ],
   [
-   21.812,
-   8.062,
+   20.663,
+   7.638,
    "Then a harness runs each PowerShell block exactly as published, against stand-ins that accept only the parameters the real commands have."
   ],
   [
-   29.875,
-   3.25,
+   28.3,
+   2.85,
    "That last detail matters, as you'll see in a moment."
   ]
  ],
  "5": [
   [
-   0.05,
-   2.487,
+   0.1,
+   2.312,
    "This is where the stand-ins earn their keep."
   ],
   [
-   2.538,
-   4.15,
+   2.362,
+   3.837,
    "The creation steps are fine, and the code keeps them as its model."
   ],
   [
-   6.688,
-   9.15,
+   6.2,
+   8.475,
    "But the root key check uses a command that returns the key itself, the secret every managed password comes from, so the code reads only its start time."
   ],
   [
-   15.838,
-   3.913,
+   14.675,
+   3.763,
    "The backdated key is meant for a test lab, not production."
   ],
   [
-   19.75,
-   6.525,
+   18.438,
+   6.388,
    "And one step sets the migration state with a parameter the command simply doesn't have, so as published it fails."
   ],
   [
-   26.275,
-   11.488,
+   24.825,
+   10.688,
    "Placeholder names that change from step to step are replaced by names from reviewed data, held to the program's naming standard, and a group account's retrievers become one reviewed group of its hosts."
   ]
  ],
  "6": [
   [
-   0.05,
+   0.1,
    2.85,
    "The rest of the gaps are about timing and safety."
   ],
   [
    2.9,
-   8.6,
+   8.3,
    "The walk-through completes a migration with no wait, while the overview asks for weeks, so the code waits thirty days, the program's parallel run."
   ],
   [
-   11.5,
-   7.8,
+   11.2,
+   7.25,
    "It never checks the limits, like unconstrained delegation that silently stops working, so the code checks each one before planning."
   ],
   [
-   19.3,
-   2.65,
+   18.45,
+   2.375,
    "It restarts every service on the host."
   ],
   [
-   21.95,
-   6.562,
+   20.825,
+   6.225,
    "And the pages disagree on deleting the old account; the code takes the stricter side and has no delete at all."
   ],
   [
-   28.512,
-   5.662,
+   27.05,
+   5.4,
    "So the verdict: use Learn's commands and their order, but not the procedures as the program."
   ]
  ],
  "7": [
   [
-   0.05,
-   1.325,
+   0.1,
+   1.55,
    "So what does the code add?"
   ],
   [
-   1.375,
-   7.963,
-   "A module, two entry scripts kept strictly apart, one that only reads and one that writes, and its own list of allowed calls."
+   1.6,
+   6.85,
+   "A module, two entry scripts kept apart, one that only reads and one that writes, and its own list of allowed calls."
   ],
   [
-   9.338,
-   6.725,
+   8.45,
+   6.312,
    "It builds on Chapter 1's register and Chapter 3's decisions, and refuses either if its hash doesn't match."
   ],
   [
-   16.062,
-   1.887,
+   14.762,
+   1.775,
    "Then four reviewed files."
   ],
   [
-   17.95,
-   12.425,
-   "The first gives each re-platformed account's new account, workload and hosts, and the SailPoint request and ServiceNow change that approved its writes; Chapter 12 writes these rows for approved requests."
+   16.538,
+   10.625,
+   "The first gives each re-platformed account's new account, workload and hosts, and the SailPoint request and ServiceNow change that approved its writes; Chapter 12 writes these rows."
   ],
   [
-   30.375,
-   3.15,
+   27.163,
+   2.987,
    "The second says who may fetch each managed password."
   ],
   [
-   33.525,
-   9.762,
-   "The third is the forest's account standard: the service account O U, the holding O U, the creator group, the retriever group pattern and the thirty-day interval."
+   30.15,
+   12.113,
+   "The third is the forest's account standard: the O Us, the creator group, the retriever group pattern, the thirty-day interval, and, optionally, the Tier 0 O U, which no plan may write to."
   ],
   [
-   43.288,
+   42.263,
    2.562,
    "The fourth is the one program dates file."
   ],
   [
-   45.85,
-   5.575,
-   "The end state has no default: if the decision is missing, the run stops rather than guessing."
+   44.825,
+   4.3,
+   "The end state has no default: if the decision is missing, the run stops."
   ]
  ],
  "8": [
   [
-   0.05,
-   12.537,
+   0.1,
+   11.912,
    "The reader collects the root key's start time, every managed account with its password retrievers and migration state, and, for a delegated conversion, the domain controllers and each host's operating system."
   ],
   [
-   12.588,
-   1.425,
+   11.963,
+   1.488,
    "Then ten rules run."
   ],
   [
-   14.012,
-   9.575,
+   13.45,
+   8.738,
    "Some come from Learn: the root key must exist and be old enough, the migration's limits must hold, and managed accounts shouldn't sit in privileged groups."
   ],
   [
-   23.587,
-   11.037,
+   22.188,
+   10.562,
    "Others come from the project plan: every account needs a decision, an owner for its service principal names, an end date inside the program's deadline, and a reconciled destination."
   ],
   [
-   34.625,
-   16.175,
+   32.75,
+   15.05,
    "The account standard adds three checks: a new name must follow the naming standard, a group account's retrievers must be exactly one group of its hosts, and a write with no SailPoint request or ServiceNow change isn't planned at all; the plan records it as blocked."
   ],
   [
-   50.8,
+   47.8,
    2.1,
    "Every finding gets a stable I D."
   ]
  ],
  "9": [
   [
-   0.05,
-   6.75,
+   0.1,
+   6.088,
    "Each account becomes one action, or, for a superseded account, a disable and a move together."
   ],
   [
-   6.8,
-   18.438,
+   6.138,
+   17.012,
    "The group account path: create it in the service account O U with a thirty-day interval, outbound-only when the old account holds no service principal names; the server owner installs it and switches the service over; after a thirty-day parallel run, disable the old account and move it to the holding O U."
   ],
   [
-   25.238,
-   2.013,
+   23.15,
+   1.988,
    "The pipeline sends those writes."
   ],
   [
-   27.25,
-   6.025,
+   25.137,
+   6.112,
    "The delegated path: create it, start the migration, wait thirty days, then complete it."
   ],
   [
-   33.275,
-   3.425,
+   31.25,
+   3.4,
    "A person sends those, because they need Domain Admins."
   ],
   [
-   36.7,
-   5.037,
+   34.65,
+   4.463,
    "Each write carries who sends it, its request, its change and its controls."
   ],
   [
-   41.737,
-   6.562,
+   39.112,
+   6.4,
    "And because the same inputs always produce the same file, byte for byte, a reviewer approves one hash."
   ]
  ],
  "10": [
   [
-   0.05,
-   2.562,
+   0.1,
+   2.4,
    "Two outputs carry the chapter's end date."
   ],
   [
-   2.612,
-   14.475,
+   2.45,
+   14.012,
    "The island list holds every account that will stay on Kerberos, under the name it will end up with, along with its disposition from Chapter 3, its owner, its end date and the date that bounds it, and whether it's ready to hand to the program's retirement work."
   ],
   [
-   17.087,
-   5.112,
+   16.462,
+   4.9,
    "An account kept on Kerberos is ready only with the authorizing official's acceptance."
   ],
   [
-   22.2,
-   4.5,
+   21.363,
+   4.013,
    "The hand-off flag only turns true when every single row is ready."
   ],
   [
-   26.7,
-   6.2,
+   25.375,
+   5.812,
    "The reconciliation covers every managed account, existing or planned, and says where it ends up."
   ],
   [
-   32.9,
-   11.475,
+   31.188,
+   10.625,
    "When the program confirms its end-state decision, the program dates file changes in a reviewed pull request, and Chapter 3's run and this one are repeated well before A D retires."
   ]
  ],
  "11": [
   [
-   0.05,
-   6.15,
+   0.1,
+   5.287,
    "Writing to the domain lives in its own script, which refuses to run unless several things are true."
   ],
   [
-   6.2,
-   6.35,
+   5.338,
+   6.088,
    "The plan must be the exact one a reviewer approved, by hash, for this domain and less than a week old."
   ],
   [
-   12.55,
-   12.162,
+   11.425,
+   10.9,
    "Every write must be a declared call with only its allowed parameters, in the right O U, carrying its SailPoint request and ServiceNow change, and nothing that deletes or undoes exists to call."
   ],
   [
-   24.712,
-   2.025,
-   "Each call also says who sends it."
+   22.325,
+   1.675,
+   "Each call says who sends it."
   ],
   [
-   26.738,
-   9.35,
-   "Run as the pipeline's own account, it sends the creations, retriever changes, disables and moves, and refuses the delegated account steps."
+   24.0,
+   10.213,
+   "The pipeline's own account sends the creations, retriever changes, disables and moves, and a group account's approved changes to its hosts, service principal names and tags."
   ],
   [
-   36.087,
-   5.875,
-   "Run as a person, it sends those, and refuses the pipeline's, except in a test domain."
+   34.212,
+   3.525,
+   "A person sends the delegated account steps and their changes."
   ],
   [
-   41.962,
-   2.975,
+   37.737,
+   2.95,
    "So one approved plan is applied in two runs."
   ],
   [
-   44.938,
-   7.05,
-   "Before each write it checks the target again; after it, it reads it back, recording sent only when the change shows."
+   40.688,
+   5.013,
+   "After each write, it reads the target back, recording sent only when the change shows."
   ]
  ],
  "12": [
   [
-   0.05,
-   1.05,
+   0.1,
+   1.113,
    "Who's involved?"
   ],
   [
-   1.1,
-   1.738,
+   1.163,
+   1.788,
    "Developers build the code."
   ],
   [
-   2.837,
-   7.7,
+   2.95,
+   7.338,
    "Server and directory engineers own the pipeline that runs the write path, run its delegated account steps, and change the hosts."
   ],
   [
-   10.537,
-   8.012,
+   10.287,
+   7.15,
    "Application owners name each service principal name's owner and end date, and the security officer reviews the island list."
   ],
   [
-   18.55,
-   6.75,
+   17.438,
+   5.8,
    "The read task holds no domain administration, just a narrow delegated read of the root key's dates."
   ],
   [
-   25.3,
-   1.575,
-   "The write task is split."
+   23.238,
+   14.9,
+   "The pipeline's own account holds only delegated rights: create group accounts, set their retrievers, disable and move old ones, and, under decision W D one eighty-five, change a group account's hosts, service principal names and tags."
   ],
   [
-   26.875,
-   10.963,
-   "The pipeline's own group managed service account holds only delegated rights on the service account O Us, to create group accounts, set their retrievers, and disable and move old ones."
+   38.138,
+   6.662,
+   "It's in no privileged group, and it sits in a Tier 0 O U where it has no permission, so it can't change its own account."
   ],
   [
-   37.837,
-   1.725,
-   "It's in no privileged group."
-  ],
-  [
-   39.562,
-   7.537,
-   "The delegated account steps need Domain Admins under Learn's procedure, so they stay with a person, on a plan someone else approved."
+   44.8,
+   4.312,
+   "The delegated account steps need Domain Admins, so they stay with a person."
   ]
  ],
  "13": [
   [
-   0.05,
-   10.925,
+   0.1,
+   10.412,
    "Lab 1 needs only a laptop, PowerShell 7 and Pester, plus the runs of Chapters 1, 2 and 3: the register, the owners and the owners' decisions."
   ],
   [
-   10.975,
-   8.537,
+   10.463,
+   7.95,
    "First you run Learn's own procedures against the stand-ins, and you can read the test where the migration-state step fails, just as it would on a real server."
   ],
   [
-   19.512,
-   5.112,
+   18.413,
+   4.713,
    "Then you list what each task is allowed to run: the read task is only lookups."
   ],
   [
-   24.625,
-   2.675,
+   23.125,
+   2.5,
    "Then you run the check against a fictional estate."
   ],
   [
-   27.3,
-   7.85,
+   25.625,
+   6.95,
    "Nine accounts are in scope, with six findings and five planned writes: four for the pipeline to send and one for a person."
   ],
   [
-   35.15,
-   1.975,
+   32.575,
+   1.837,
    "And the hand-off isn't ready yet."
   ],
   [
-   37.125,
-   1.038,
+   34.413,
+   1.15,
    "Let's see why."
   ]
  ],
  "14": [
   [
-   0.05,
-   3.225,
+   0.1,
+   3.15,
    "Reading the findings is where the rules become concrete."
   ],
   [
-   3.275,
-   3.45,
+   3.2,
+   3.05,
    "Every decision here is the owner's, from Chapter 3."
   ],
   [
-   6.725,
-   13.275,
+   6.25,
+   12.938,
    "One web server account is trusted for unconstrained delegation, which stops working after a delegated migration, so its owner kept it on Kerberos, with the authorizing official's acceptance, but it has no S P N owner."
   ],
   [
-   20.0,
-   8.675,
+   19.188,
+   8.1,
    "Two group accounts still name computer accounts as retrievers, while their reviewed lists name one group of hosts each, so the plan corrects both."
   ],
   [
-   28.675,
-   6.612,
+   27.288,
+   6.112,
    "An intranet account being re-platformed has no owner and an end date years out, so it can't be reconciled."
   ],
   [
-   35.288,
-   9.525,
+   33.4,
+   9.037,
    "Meanwhile the plan completes a migration that started forty days ago, and creates two group accounts with a thirty-day interval; the print account's is outbound-only."
   ],
   [
-   44.812,
-   3.7,
+   42.438,
+   3.612,
    "Each write shows its request, its change, and who sends it."
   ]
  ],
  "16": [
   [
-   0.05,
-   8.075,
+   0.1,
+   7.075,
    "Lab 2 moves to a test domain, never production, with a Windows Server 2025 domain controller and member server."
   ],
   [
-   8.125,
-   10.725,
+   7.125,
+   10.012,
    "You make two test accounts, one for each path, record their decisions by running Chapters 2 and 3 over them, and create the group account's retriever group with the member server in it."
   ],
   [
-   18.85,
-   4.812,
+   17.137,
+   4.625,
    "The inputs name a test request, a test change and the test domain's O Us."
   ],
   [
-   23.663,
-   4.612,
+   21.762,
+   3.975,
    "You grant the reader only a narrow delegated read of the root key's dates."
   ],
   [
-   28.275,
-   3.438,
+   25.738,
+   3.487,
    "A second person reviews the plan and hands you its hash."
   ],
   [
-   31.712,
-   8.963,
+   29.225,
+   7.938,
    "You apply it as a person; the group account is the pipeline's step, so a person sends it only in a test domain, with the test domain switch."
   ],
   [
-   40.675,
-   4.525,
+   37.163,
+   4.312,
    "Then run the next plan to start the migration and watch the Kerberos events."
   ],
   [
-   45.2,
-   3.575,
+   41.475,
+   3.825,
    "After thirty days, complete it, or back it out by hand."
   ]
  ],
  "17": [
   [
-   0.05,
-   2.375,
+   0.1,
+   2.625,
    "Each of these failures has a guard in the code."
   ],
   [
-   2.425,
-   10.812,
+   2.675,
+   10.025,
    "The biggest is the one the chapter is built around: an account left behind when A D retires, and the guard is the reconciliation, rerun whenever the end-state decision changes."
   ],
   [
-   13.238,
-   8.85,
-   "Others are about the migration itself: completing too early, on a host that can't use the new account, or deleting the old one so there's no way back."
+   12.7,
+   14.675,
+   "Others are about the migration: completing too early, on a host that can't use the new account, deleting the old one, or starting a delegated account without its prerequisites, the A E S keys and the domain controller's August 2025 update."
   ],
   [
-   22.087,
-   7.987,
-   "Then the quieter ones: reading the root key as a secret, widening retrievers by hand, or a plan that changed after review."
+   27.375,
+   7.612,
+   "Then the quieter ones: reading the root key as a secret, widening retrievers by hand, or a plan changed after review."
   ],
   [
-   30.075,
-   18.2,
-   "Two come from the account standard: a write identity with more rights than it needs, guarded by giving the pipeline's account only delegated rights and keeping Domain Admins with a person; and a write nobody approved, guarded by refusing any write without its SailPoint request and ServiceNow change."
+   34.987,
+   9.9,
+   "And two from the account standard: a write identity with more rights than it needs, and a write nobody approved, refused without its SailPoint request and ServiceNow change."
   ],
   [
-   48.275,
-   2.663,
+   44.888,
+   2.587,
    "Each guard is a rule that runs every time."
   ]
  ],
  "18": [
   [
-   0.05,
-   1.35,
+   0.1,
+   1.575,
    "Here's what done looks like."
   ],
   [
-   1.4,
-   6.075,
+   1.625,
+   5.65,
    "Every Kerberos account has a reviewed decision, and the root key was checked without administrator rights."
   ],
   [
-   7.475,
-   6.475,
+   7.275,
+   6.075,
    "Retrievers match the reviewed list, one group per group account, and every new account follows the standard."
   ],
   [
-   13.95,
-   10.125,
+   13.35,
+   9.412,
    "Every write carried its SailPoint request and ServiceNow change, the pipeline's account held only its delegated rights, and a person sent the delegated account steps."
   ],
   [
-   24.075,
-   6.775,
-   "No migration broke the limits or finished early, and someone other than the person who applied each plan approved it."
+   22.762,
+   6.713,
+   "No migration broke the limits or finished early, and each plan was approved by someone other than the person who applied it."
   ],
   [
-   30.85,
-   1.925,
+   29.475,
+   2.087,
    "Nothing was deleted by this code."
   ],
   [
-   32.775,
-   7.612,
+   31.562,
+   6.737,
    "Every island account has an owner and an end date inside the deadline, and every managed account has a reconciled destination."
   ],
   [
-   40.388,
-   8.225,
+   38.3,
+   7.688,
    "Next, Chapter 7 turns to least privilege for service principals, and Chapter 12 covers the managed service account standard itself."
   ],
   [
-   48.612,
-   1.1,
+   45.987,
+   1.262,
    "Thanks for watching."
   ]
  ],
  "15": [
   [
-   0.05,
-   4.0,
+   0.1,
+   4.2,
    "Next you read the island list and the reconciliation side by side."
   ],
   [
-   4.05,
-   3.725,
+   4.25,
+   3.625,
    "Two rows aren't ready for hand-off, so the flag stays false."
   ],
   [
-   7.775,
-   6.763,
+   7.875,
+   6.438,
    "The web front end carries the authorizing official's acceptance, so it becomes ready once it has an S P N owner."
   ],
   [
-   14.537,
-   3.188,
+   14.312,
+   3.062,
    "That's the point: an incomplete list never goes."
   ],
   [
-   17.725,
+   17.375,
    1.325,
    "Then the write path."
   ],
   [
-   19.05,
-   7.45,
+   18.7,
+   7.037,
    "A dry run as the pipeline reports four writes it would send, and refuses the migration's completion, a person's step."
   ],
   [
-   26.5,
-   7.713,
+   25.738,
+   6.85,
    "Applying it to the fake as the pipeline sends those four; applying it as a person sends the completion and refuses the rest."
   ],
   [
-   34.212,
-   2.388,
+   32.587,
+   2.112,
    "Each run reads every write back."
   ],
   [
-   36.6,
-   4.263,
+   34.7,
+   3.95,
    "Finally you pass a hash nobody approved, and it refuses outright."
   ],
   [
-   40.862,
-   3.388,
-   "The full suite is five hundred forty-nine passing tests."
+   38.65,
+   3.65,
+   "The full suite is five hundred sixty-seven passing tests."
   ]
  ]
 }

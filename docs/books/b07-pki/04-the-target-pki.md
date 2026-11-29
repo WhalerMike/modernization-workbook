@@ -121,7 +121,7 @@ AD CS stays because some subjects can't be served by Cloud PKI and some protocol
 
 ### The issuer decision for internal server certificates
 
-[Chapter 02](02-what-ad-cs-holds-up.md) classified internal server TLS as BRIDGE until this chapter named its issuer. The program's decision:
+[Chapter 02](02-what-ad-cs-holds-up.md) classified internal server TLS as BRIDGE until this chapter named its issuer. The workbook's recommendation:
 
 - **Internal names** are issued by the retained AD CS hierarchy, requested and renewed through CyberArk Certificate Manager rather than by hand or by server autoenrollment. That gives every server certificate an owner, an expiry alert and automated renewal in one place ([Chapter 05](05-who-owns-the-certificate-estate.md)). The decision covers NPS and RADIUS servers, VPN gateways, Remote Desktop gateways and SQL Server as well as web servers. Domain controller certificates, which also serve LDAPS, stay on autoenrollment ([Chapter 07](07-coexistence-and-migration.md)).
 - **Names the internet must trust** are issued by a public CA, also through the CLM platform, because public lifetimes are on the shrinking CA/Browser Forum schedule ([Chapter 01](01-why-certificates-outlive-every-migration.md)).
@@ -170,7 +170,7 @@ The program's CLM platform is **CyberArk Certificate Manager** (now part of Palo
 Two facts from the vendor documentation and the FedRAMP Marketplace shape how the program deploys it.
 
 - **Its CA account is privileged.** To enroll through a Microsoft CA, Certificate Manager, Self-Hosted uses an account with Read, Issue and Manage Certificates, and Request Certificates permissions on the CA.[^c04-tpf-msca] Issue and Manage Certificates is the AD CS certificate-manager right, so the account falls under the ESC7 review in [Chapter 03](03-hardening-what-stays.md), and [Chapter 05](05-who-owns-the-certificate-estate.md) scopes it.
-- **The SaaS edition has no FedRAMP listing.** In the FedRAMP Marketplace dataset as of October 20, 2026, Palo Alto Networks' authorized packages for the identity platform it acquired, now named Idira, cover privileged access management, access management and endpoint privilege management. None of them is Certificate Manager or Next-Generation Trust Security.[^c04-fedramp] Until a certificate-management package is authorized, the program deploys **Certificate Manager, Self-Hosted** inside its own authorization boundary, alongside the CAs it manages. That's a program decision, to be revisited when the Marketplace changes.
+- **The SaaS edition has no FedRAMP listing.** In the FedRAMP Marketplace dataset as of October 20, 2026, Palo Alto Networks' authorized packages for the identity platform it acquired, now named Idira, cover privileged access management, access management and endpoint privilege management. None of them is Certificate Manager or Next-Generation Trust Security.[^c04-fedramp] Until a certificate-management package is authorized, the workbook recommends deploying **Certificate Manager, Self-Hosted** inside the agency's own authorization boundary, alongside the CAs it manages. That's the workbook's recommendation, to be revisited when the Marketplace changes.
 
 ::: {.callout-tip}
 ## Continue the book

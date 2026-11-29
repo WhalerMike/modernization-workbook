@@ -1,7 +1,7 @@
 ---
 title: "Decision Register"
-subtitle: "Every decision the workbook has made, why, and on what basis, so you can agree or disagree with each one"
-description: "The Federal Modernization Workbook's decision register: each editorial and design decision since the repository began, with the question, the options considered, the choice, the rationale, whether it rests on an external requirement, Microsoft Learn or the workbook's own design, its sources, the pages it affects, its date and its status; and the decision points the sample project plans leave to the adopting agency."
+subtitle: "Every recommendation the workbook makes, why, and the options considered, so you can agree or disagree with each one"
+description: "The Federal Modernization Workbook's decision register: each recommendation the workbook makes for an agency, and each editorial choice about the site, since the repository began, with the question, the options considered, the recommendation, the rationale, whether it rests on an external requirement, Microsoft Learn or the workbook's own design, its sources, the pages it affects, its date and its status; and the decision points the sample project plans leave to the adopting agency."
 doc-type: section-landing
 ---
 
@@ -9,13 +9,17 @@ doc-type: section-landing
 
 # Decision Register {.unnumbered}
 
-This register lists the decisions behind the workbook, from the repository's first pull request on, one entry each. Each entry gives the question, the options that were considered, the choice, the reason for it, its basis, its sources and the pages it shaped. The [Reviewers' Guide](reviewers-guide.md) explains how to check an entry and how to tell us you agree or disagree with it. Use the entry's ID when you do.
+This register lists the workbook's recommendations, from the repository's first pull request on, one entry each. Each entry is the workbook's recommendation for an agency: the question, the options that were considered, the recommended choice, the reasons for it, its basis, its sources and the pages that follow it. The agency that adopts the workbook decides for itself; the entry gives it the reasons and the options to decide with.
 
-There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded and 0 proposed. Below them are the **109** decision points the sample project plans leave to the agency that adopts them.
+Entries about the workbook itself, such as how the site and its Word downloads are made, are the editor's choices about the site, not advice to an agency.
+
+The [Reviewers' Guide](reviewers-guide.md) explains how to check an entry and how to tell us you agree or disagree with it. Use the entry's ID when you do.
+
+There are **189** workbook entries: 178 recommended, 0 challenged, 11 superseded and 0 proposed. Below them are the **109** decision points the sample project plans leave to the agency that adopts them.
 
 ::: {.callout-note}
 ## How to read the basis
-- **External requirement:** a federal requirement chose for us: a statute, an OMB memorandum, a CISA directive, a NIST publication or FedRAMP's rules. Disagree with the reading, not the requirement.
+- **External requirement:** a federal requirement chose for us: a statute, an OMB memorandum, a CISA directive, a NIST publication or FedRAMP's rules. The requirement isn't optional for an agency, even though the workbook's reading of it is a recommendation. Disagree with the reading, not the requirement.
 - **Microsoft Learn:** the choice follows Microsoft's own documentation for how the product works or should be configured.
 - **Workbook design:** the workbook's own judgment. No source makes this choice, so it is the kind most open to argument.
 :::
@@ -24,222 +28,223 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 
 | Status | Meaning |
 |---|---|
-| **settled** | Decided. The pages follow it. |
-| **challenged** | A reviewer has disagreed or asked for evidence in an open issue, and the workbook's editor hasn't ruled yet. The pages still follow the decision until then. |
-| **superseded** | Replaced by a later decision, named in the entry. Kept so the history stays readable. |
-| **proposed** | Drafted for the workbook's editor and not yet decided. The pages don't follow it: until it's settled, they follow the option the entry's note names. |
+| **recommended** | The workbook's recommendation. The pages follow it; an agency adopting the workbook decides for itself. |
+| **challenged** | A reviewer has disagreed or asked for evidence in an open issue, and the workbook's editor hasn't ruled yet. The pages still follow the recommendation until then. |
+| **superseded** | Replaced by a later entry, named in the entry. Kept so the history stays readable. |
+| **proposed** | Drafted for the workbook's editor and not yet accepted. The pages don't follow it: until it's recommended, they follow the option the entry's note names. |
 
-: Decision status {.striped}
+: Entry status {.striped}
 
-## The workbook's decisions at a glance {#index}
+## The workbook's recommendations at a glance {#index}
 
 | ID | Date | Question | Basis | Status |
 |---|---|---|---|---|
-| [WD-001](#wd-001) | 2026-10-18 | Should material about the original source system stay on the public site? | Workbook design | settled |
-| [WD-002](#wd-002) | 2026-10-18 | How are Word downloads produced? | Workbook design | settled |
-| [WD-003](#wd-003) | 2026-10-18 | Should the earlier organizational-attribute model (OrgPath, LocPath) and the governance-suite content stay in the workbook? | Workbook design | settled |
+| [WD-001](#wd-001) | 2026-10-18 | Should material about the original source system stay on the public site? | Workbook design | recommended |
+| [WD-002](#wd-002) | 2026-10-18 | How are Word downloads produced? | Workbook design | recommended |
+| [WD-003](#wd-003) | 2026-10-18 | Should the earlier organizational-attribute model (OrgPath, LocPath) and the governance-suite content stay in the workbook? | Workbook design | recommended |
 | [WD-004](#wd-004) | 2026-10-18 | Which cloud environments and platforms does each guidance set claim to cover? | Workbook design | superseded by WD-155 |
-| [WD-005](#wd-005) | 2026-10-18 | May the guidance rely on preview features? | Microsoft Learn | settled |
-| [WD-006](#wd-006) | 2026-10-18 | How are figures produced? | Workbook design | settled |
-| [WD-007](#wd-007) | 2026-10-18 | How does the database series define 'closed' to legacy authentication? | Microsoft Learn | settled |
-| [WD-008](#wd-008) | 2026-10-18 | Which sources may support a claim, and how are weaker ones shown? | Workbook design | settled |
-| [WD-009](#wd-009) | 2026-10-18 | Does the workbook pick a platform vendor in its platform-selection chapters? | Workbook design | settled |
-| [WD-010](#wd-010) | 2026-10-18 | How do chapters describe the order of migration work? | Workbook design | settled |
-| [WD-011](#wd-011) | 2026-10-18 | How long are the closing takeaway lists? | Workbook design | settled |
-| [WD-012](#wd-012) | 2026-10-18 | What happens to a page that is merged, replaced or deprecated? | Workbook design | settled |
-| [WD-013](#wd-013) | 2026-10-18 | How are the long series shortened? | Workbook design | settled |
-| [WD-014](#wd-014) | 2026-10-19 | How does the workbook describe Microsoft's position on on-premises Active Directory? | Microsoft Learn | settled |
-| [WD-015](#wd-015) | 2026-10-19 | In what order does a leaver's access end? | Microsoft Learn | settled |
-| [WD-016](#wd-016) | 2026-10-19 | Which attribute anchors a person across systems? | Workbook design | settled |
-| [WD-017](#wd-017) | 2026-10-19 | What does the HR-driven identity material propose? | Workbook design | settled |
-| [WD-018](#wd-018) | 2026-10-20 | How are statements of different certainty shown? | Workbook design | settled |
-| [WD-019](#wd-019) | 2026-10-20 | Where does contractor identity data come from? | Workbook design | settled |
-| [WD-020](#wd-020) | 2026-10-20 | Does the public repository carry agency-specific material? | Workbook design | settled |
+| [WD-005](#wd-005) | 2026-10-18 | May the guidance rely on preview features? | Microsoft Learn | recommended |
+| [WD-006](#wd-006) | 2026-10-18 | How are figures produced? | Workbook design | recommended |
+| [WD-007](#wd-007) | 2026-10-18 | How does the database series define 'closed' to legacy authentication? | Microsoft Learn | recommended |
+| [WD-008](#wd-008) | 2026-10-18 | Which sources may support a claim, and how are weaker ones shown? | Workbook design | recommended |
+| [WD-009](#wd-009) | 2026-10-18 | Does the workbook pick a platform vendor in its platform-selection chapters? | Workbook design | recommended |
+| [WD-010](#wd-010) | 2026-10-18 | How do chapters describe the order of migration work? | Workbook design | recommended |
+| [WD-011](#wd-011) | 2026-10-18 | How long are the closing takeaway lists? | Workbook design | recommended |
+| [WD-012](#wd-012) | 2026-10-18 | What happens to a page that is merged, replaced or deprecated? | Workbook design | recommended |
+| [WD-013](#wd-013) | 2026-10-18 | How are the long series shortened? | Workbook design | recommended |
+| [WD-014](#wd-014) | 2026-10-19 | How does the workbook describe Microsoft's position on on-premises Active Directory? | Microsoft Learn | recommended |
+| [WD-015](#wd-015) | 2026-10-19 | In what order does a leaver's access end? | Microsoft Learn | recommended |
+| [WD-016](#wd-016) | 2026-10-19 | Which attribute anchors a person across systems? | Workbook design | recommended |
+| [WD-017](#wd-017) | 2026-10-19 | What does the HR-driven identity material propose? | Workbook design | recommended |
+| [WD-018](#wd-018) | 2026-10-20 | How are statements of different certainty shown? | Workbook design | recommended |
+| [WD-019](#wd-019) | 2026-10-20 | Where does contractor identity data come from? | Workbook design | recommended |
+| [WD-020](#wd-020) | 2026-10-20 | Does the public repository carry agency-specific material? | Workbook design | recommended |
 | [WD-021](#wd-021) | 2026-10-20 | Should the interview presentation set ship an agency-specific edition beside the neutral one? | Workbook design | superseded by WD-020 |
-| [WD-022](#wd-022) | 2026-10-20 | How are book chapters verified before they publish? | Workbook design | settled |
-| [WD-023](#wd-023) | 2026-10-20 | How are topic pages organized into books? | Workbook design | settled |
-| [WD-024](#wd-024) | 2026-10-20 | Are administrative units restricted by default? | Microsoft Learn | settled |
-| [WD-025](#wd-025) | 2026-10-20 | Do the books reproduce the earlier PowerShell assessment modules? | Workbook design | settled |
-| [WD-026](#wd-026) | 2026-10-20 | How is the Conditional Access policy library numbered and extended? | Workbook design | settled |
-| [WD-027](#wd-027) | 2026-10-20 | Is there an external deadline that drives NTLM retirement in 2027? | Workbook design | settled |
-| [WD-028](#wd-028) | 2026-10-20 | Which cloud subscription hosts Arc for SQL Server in a GCC tenant? | Microsoft Learn | settled |
-| [WD-029](#wd-029) | 2026-10-20 | How many certificate-lifecycle platforms does the PKI book recommend? | Workbook design | settled |
-| [WD-030](#wd-030) | 2026-10-21 | How does the site present its standing relative to the government? | Workbook design | settled |
-| [WD-031](#wd-031) | 2026-10-21 | What does the public site publish while the books are still being built? | Workbook design | settled |
-| [WD-032](#wd-032) | 2026-10-21 | Which logging requirement do the books cite? | External requirement | settled |
-| [WD-033](#wd-033) | 2026-10-21 | What accessibility standard do presentations meet? | External requirement | settled |
-| [WD-034](#wd-034) | 2026-10-21 | Which book defines what each extensionAttribute slot holds? | Workbook design | settled |
-| [WD-035](#wd-035) | 2026-10-21 | How do book pages look and how is contrast handled? | External requirement | settled |
-| [WD-036](#wd-036) | 2026-10-21 | How should citations appear in the Word editions? | Workbook design | settled |
-| [WD-037](#wd-037) | 2026-10-21 | Where does a topic that fits no numbered book live? | Workbook design | settled |
-| [WD-038](#wd-038) | 2026-10-21 | How is an outside critique or a cross-chapter conflict turned into a fix? | Workbook design | settled |
-| [WD-039](#wd-039) | 2026-10-21 | How does the workbook describe its own authority? | Workbook design | settled |
-| [WD-040](#wd-040) | 2026-10-21 | When two chapters give different cadences or approvers for the same control, which wins? | Workbook design | settled |
+| [WD-022](#wd-022) | 2026-10-20 | How are book chapters verified before they publish? | Workbook design | recommended |
+| [WD-023](#wd-023) | 2026-10-20 | How are topic pages organized into books? | Workbook design | recommended |
+| [WD-024](#wd-024) | 2026-10-20 | Are administrative units restricted by default? | Microsoft Learn | recommended |
+| [WD-025](#wd-025) | 2026-10-20 | Do the books reproduce the earlier PowerShell assessment modules? | Workbook design | recommended |
+| [WD-026](#wd-026) | 2026-10-20 | How is the Conditional Access policy library numbered and extended? | Workbook design | recommended |
+| [WD-027](#wd-027) | 2026-10-20 | Is there an external deadline that drives NTLM retirement in 2027? | Workbook design | recommended |
+| [WD-028](#wd-028) | 2026-10-20 | Which cloud subscription hosts Arc for SQL Server in a GCC tenant? | Microsoft Learn | recommended |
+| [WD-029](#wd-029) | 2026-10-20 | How many certificate-lifecycle platforms does the PKI book recommend? | Workbook design | recommended |
+| [WD-030](#wd-030) | 2026-10-21 | How does the site present its standing relative to the government? | Workbook design | recommended |
+| [WD-031](#wd-031) | 2026-10-21 | What does the public site publish while the books are still being built? | Workbook design | recommended |
+| [WD-032](#wd-032) | 2026-10-21 | Which logging requirement do the books cite? | External requirement | recommended |
+| [WD-033](#wd-033) | 2026-10-21 | What accessibility standard do presentations meet? | External requirement | recommended |
+| [WD-034](#wd-034) | 2026-10-21 | Which book defines what each extensionAttribute slot holds? | Workbook design | recommended |
+| [WD-035](#wd-035) | 2026-10-21 | How do book pages look and how is contrast handled? | External requirement | recommended |
+| [WD-036](#wd-036) | 2026-10-21 | How should citations appear in the Word editions? | Workbook design | recommended |
+| [WD-037](#wd-037) | 2026-10-21 | Where does a topic that fits no numbered book live? | Workbook design | recommended |
+| [WD-038](#wd-038) | 2026-10-21 | How is an outside critique or a cross-chapter conflict turned into a fix? | Workbook design | recommended |
+| [WD-039](#wd-039) | 2026-10-21 | How does the workbook describe its own authority? | Workbook design | recommended |
+| [WD-040](#wd-040) | 2026-10-21 | When two chapters give different cadences or approvers for the same control, which wins? | Workbook design | recommended |
 | [WD-041](#wd-041) | 2026-10-21 | What does the narrator read on each slide? | Workbook design | superseded by WD-053 |
-| [WD-042](#wd-042) | 2026-10-21 | What happens to the working source pages once a book is written? | Workbook design | settled |
-| [WD-043](#wd-043) | 2026-10-21 | Which remediation clock binds an agency: the FedRAMP timeframes or the CISA directive? | External requirement | settled |
-| [WD-044](#wd-044) | 2026-10-21 | How does the workbook find out that a cited source has changed? | Workbook design | settled |
-| [WD-045](#wd-045) | 2026-10-21 | Are emergency access accounts excluded from Conditional Access policies? | Microsoft Learn | settled |
-| [WD-046](#wd-046) | 2026-10-22 | Who turns off an orphaned AI agent identity, and who sponsors one? | Workbook design | settled |
-| [WD-047](#wd-047) | 2026-10-22 | How long does a new policy run in report-only mode before enforcement? | Workbook design | settled |
+| [WD-042](#wd-042) | 2026-10-21 | What happens to the working source pages once a book is written? | Workbook design | recommended |
+| [WD-043](#wd-043) | 2026-10-21 | Which remediation clock binds an agency: the FedRAMP timeframes or the CISA directive? | External requirement | recommended |
+| [WD-044](#wd-044) | 2026-10-21 | How does the workbook find out that a cited source has changed? | Workbook design | recommended |
+| [WD-045](#wd-045) | 2026-10-21 | Are emergency access accounts excluded from Conditional Access policies? | Microsoft Learn | recommended |
+| [WD-046](#wd-046) | 2026-10-22 | Who turns off an orphaned AI agent identity, and who sponsors one? | Workbook design | recommended |
+| [WD-047](#wd-047) | 2026-10-22 | How long does a new policy run in report-only mode before enforcement? | Workbook design | recommended |
 | [WD-048](#wd-048) | 2026-10-22 | Where does material go that is not yet reviewed enough to join the books? | Workbook design | superseded by WD-103 |
 | [WD-049](#wd-049) | 2026-10-22 | How often does the narration name the workbook? | Workbook design | superseded by WD-054 |
-| [WD-050](#wd-050) | 2026-10-23 | Which federal frameworks and services are in scope for the program? | External requirement | settled |
-| [WD-051](#wd-051) | 2026-10-23 | How do wide tables and diagrams appear in Word and web editions? | Workbook design | settled |
-| [WD-052](#wd-052) | 2026-10-23 | How are certificates handled outside the PKI book? | Workbook design | settled |
-| [WD-053](#wd-053) | 2026-10-23 | What does the narrator say on each slide? | Workbook design | settled |
-| [WD-054](#wd-054) | 2026-10-23 | How often does the narration name the workbook? | Workbook design | settled |
-| [WD-055](#wd-055) | 2026-10-23 | Which length does a deck's label show? | Workbook design | settled |
-| [WD-056](#wd-056) | 2026-10-23 | How does a leader first meet the workbook? | Workbook design | settled |
-| [WD-057](#wd-057) | 2026-10-24 | Can the workbook name specific vendor products? | Workbook design | settled |
-| [WD-058](#wd-058) | 2026-10-24 | When may a drift task be closed? | Workbook design | settled |
-| [WD-059](#wd-059) | 2026-10-24 | What role does email play in ticket intake? | Workbook design | settled |
-| [WD-060](#wd-060) | 2026-10-24 | What must be true before an SD-WAN fabric carries traffic? | External requirement | settled |
-| [WD-061](#wd-061) | 2026-10-25 | What color is the site header? | Workbook design | settled |
-| [WD-062](#wd-062) | 2026-10-25 | Where do the narrated MP4s live? | Workbook design | settled |
-| [WD-063](#wd-063) | 2026-10-25 | How are project plans presented? | Workbook design | settled |
-| [WD-064](#wd-064) | 2026-10-25 | When the project plans exposed conflicting book text, how was it reconciled? | Workbook design | settled |
-| [WD-065](#wd-065) | 2026-10-25 | May new work add dependencies on Active Directory during the migration? | Microsoft Learn | settled |
-| [WD-066](#wd-066) | 2026-10-26 | When the assessment tool and the directive's published list conflict, which governs? | Workbook design | settled |
-| [WD-067](#wd-067) | 2026-10-27 | What may a kit script do, and what does the workbook claim about it? | Workbook design | settled |
-| [WD-068](#wd-068) | 2026-10-27 | How are downloadable kits published? | Workbook design | settled |
-| [WD-069](#wd-069) | 2026-10-27 | Which delegation risks do the audit kits check? | Workbook design | settled |
-| [WD-070](#wd-070) | 2026-10-28 | How should application modernization be framed? | Workbook design | settled |
-| [WD-071](#wd-071) | 2026-10-28 | How do kit downloads work for tools that refuse code attachments? | Workbook design | settled |
-| [WD-072](#wd-072) | 2026-10-29 | How may a team show that an application's transactions are reduced before its data is separated? | Workbook design | settled |
-| [WD-073](#wd-073) | 2026-10-29 | Where should contractor identities be sourced from for the HR-driven pipeline? | Workbook design | settled |
-| [WD-074](#wd-074) | 2026-10-29 | How is the identity migration organized so readers know which population a step applies to? | Workbook design | settled |
-| [WD-075](#wd-075) | 2026-10-29 | How much of the site does a pull request check render? | Workbook design | settled |
+| [WD-050](#wd-050) | 2026-10-23 | Which federal frameworks and services are in scope for the program? | External requirement | recommended |
+| [WD-051](#wd-051) | 2026-10-23 | How do wide tables and diagrams appear in Word and web editions? | Workbook design | recommended |
+| [WD-052](#wd-052) | 2026-10-23 | How are certificates handled outside the PKI book? | Workbook design | recommended |
+| [WD-053](#wd-053) | 2026-10-23 | What does the narrator say on each slide? | Workbook design | recommended |
+| [WD-054](#wd-054) | 2026-10-23 | How often does the narration name the workbook? | Workbook design | recommended |
+| [WD-055](#wd-055) | 2026-10-23 | Which length does a deck's label show? | Workbook design | recommended |
+| [WD-056](#wd-056) | 2026-10-23 | How does a leader first meet the workbook? | Workbook design | recommended |
+| [WD-057](#wd-057) | 2026-10-24 | Can the workbook name specific vendor products? | Workbook design | recommended |
+| [WD-058](#wd-058) | 2026-10-24 | When may a drift task be closed? | Workbook design | recommended |
+| [WD-059](#wd-059) | 2026-10-24 | What role does email play in ticket intake? | Workbook design | recommended |
+| [WD-060](#wd-060) | 2026-10-24 | What must be true before an SD-WAN fabric carries traffic? | External requirement | recommended |
+| [WD-061](#wd-061) | 2026-10-25 | What color is the site header? | Workbook design | recommended |
+| [WD-062](#wd-062) | 2026-10-25 | Where do the narrated MP4s live? | Workbook design | recommended |
+| [WD-063](#wd-063) | 2026-10-25 | How are project plans presented? | Workbook design | recommended |
+| [WD-064](#wd-064) | 2026-10-25 | When the project plans exposed conflicting book text, how was it reconciled? | Workbook design | recommended |
+| [WD-065](#wd-065) | 2026-10-25 | May new work add dependencies on Active Directory during the migration? | Microsoft Learn | recommended |
+| [WD-066](#wd-066) | 2026-10-26 | When the assessment tool and the directive's published list conflict, which governs? | Workbook design | recommended |
+| [WD-067](#wd-067) | 2026-10-27 | What may a kit script do, and what does the workbook claim about it? | Workbook design | recommended |
+| [WD-068](#wd-068) | 2026-10-27 | How are downloadable kits published? | Workbook design | recommended |
+| [WD-069](#wd-069) | 2026-10-27 | Which delegation risks do the audit kits check? | Workbook design | recommended |
+| [WD-070](#wd-070) | 2026-10-28 | How should application modernization be framed? | Workbook design | recommended |
+| [WD-071](#wd-071) | 2026-10-28 | How do kit downloads work for tools that refuse code attachments? | Workbook design | recommended |
+| [WD-072](#wd-072) | 2026-10-29 | How may a team show that an application's transactions are reduced before its data is separated? | Workbook design | recommended |
+| [WD-073](#wd-073) | 2026-10-29 | Where should contractor identities be sourced from for the HR-driven pipeline? | Workbook design | recommended |
+| [WD-074](#wd-074) | 2026-10-29 | How is the identity migration organized so readers know which population a step applies to? | Workbook design | recommended |
+| [WD-075](#wd-075) | 2026-10-29 | How much of the site does a pull request check render? | Workbook design | recommended |
 | [WD-076](#wd-076) | 2026-10-29 | Which configuration authority does the workbook treat as the baseline? | Workbook design | superseded by WD-155 |
-| [WD-077](#wd-077) | 2026-10-30 | What starts the leaver process for a contractor who holds a PIV card? | External requirement | settled |
-| [WD-078](#wd-078) | 2026-10-30 | How are overlaps between Intune, Arc, Ansible and Configuration Manager prevented? | Workbook design | settled |
-| [WD-079](#wd-079) | 2026-10-30 | How does the workbook keep agency and system names out of public pages? | Workbook design | settled |
-| [WD-080](#wd-080) | 2026-10-30 | How are the 'Authorities Closed Here' tables in the compliance volumes kept consistent? | Workbook design | settled |
-| [WD-081](#wd-081) | 2026-10-30 | How are research claims re-checked, and who approves substantive fixes? | Workbook design | settled |
-| [WD-082](#wd-082) | 2026-10-30 | How are application dependencies recorded for triage? | Workbook design | settled |
-| [WD-083](#wd-083) | 2026-10-30 | How should Group Policy be moved to Intune and Azure Policy? | Microsoft Learn | settled |
-| [WD-084](#wd-084) | 2026-10-30 | What does a chapter do when Microsoft's pages disagree or say nothing? | Workbook design | settled |
+| [WD-077](#wd-077) | 2026-10-30 | What starts the leaver process for a contractor who holds a PIV card? | External requirement | recommended |
+| [WD-078](#wd-078) | 2026-10-30 | How are overlaps between Intune, Arc, Ansible and Configuration Manager prevented? | Workbook design | recommended |
+| [WD-079](#wd-079) | 2026-10-30 | How does the workbook keep agency and system names out of public pages? | Workbook design | recommended |
+| [WD-080](#wd-080) | 2026-10-30 | How are the 'Authorities Closed Here' tables in the compliance volumes kept consistent? | Workbook design | recommended |
+| [WD-081](#wd-081) | 2026-10-30 | How are research claims re-checked, and who approves substantive fixes? | Workbook design | recommended |
+| [WD-082](#wd-082) | 2026-10-30 | How are application dependencies recorded for triage? | Workbook design | recommended |
+| [WD-083](#wd-083) | 2026-10-30 | How should Group Policy be moved to Intune and Azure Policy? | Microsoft Learn | recommended |
+| [WD-084](#wd-084) | 2026-10-30 | What does a chapter do when Microsoft's pages disagree or say nothing? | Workbook design | recommended |
 | [WD-085](#wd-085) | 2026-10-30 | Which Azure cloud does an agency with a Microsoft 365 GCC (Moderate) tenant use? | Microsoft Learn | superseded by WD-155 |
-| [WD-086](#wd-086) | 2026-10-30 | Do the multi-line telephone 911 rules bind a federal agency's softphone system? | External requirement | settled |
-| [WD-087](#wd-087) | 2026-10-30 | How is each developer workbook chapter built? | Workbook design | settled |
-| [WD-088](#wd-088) | 2026-10-30 | Can developer workbook pages publish without an editor's approval? | Workbook design | settled |
-| [WD-089](#wd-089) | 2026-10-30 | How do narrated videos play on the site? | Workbook design | settled |
-| [WD-090](#wd-090) | 2026-10-30 | Does the private DNS platform comparison cover Oracle Cloud Infrastructure? | Workbook design | settled |
+| [WD-086](#wd-086) | 2026-10-30 | Do the multi-line telephone 911 rules bind a federal agency's softphone system? | External requirement | recommended |
+| [WD-087](#wd-087) | 2026-10-30 | How is each developer workbook chapter built? | Workbook design | recommended |
+| [WD-088](#wd-088) | 2026-10-30 | Can developer workbook pages publish without an editor's approval? | Workbook design | recommended |
+| [WD-089](#wd-089) | 2026-10-30 | How do narrated videos play on the site? | Workbook design | recommended |
+| [WD-090](#wd-090) | 2026-10-30 | Does the private DNS platform comparison cover Oracle Cloud Infrastructure? | Workbook design | recommended |
 | [WD-091](#wd-091) | 2026-10-30 | Which government clouds must the developer workbooks fully resolve? | Workbook design | superseded by WD-155 |
-| [WD-092](#wd-092) | 2026-10-30 | How do the example code kits change a tenant? | Workbook design | settled |
-| [WD-093](#wd-093) | 2026-10-31 | What does the weekly source watch monitor? | Workbook design | settled |
-| [WD-094](#wd-094) | 2026-10-31 | Which line endings do the kits write so approved hashes match on every platform? | Workbook design | settled |
-| [WD-095](#wd-095) | 2026-10-31 | How are versions of the workbook frozen and archived? | Workbook design | settled |
-| [WD-096](#wd-096) | 2026-10-31 | How does the Start Kit survey directory attributes across domains? | Workbook design | settled |
-| [WD-097](#wd-097) | 2026-10-31 | Where do the generated decks and narration audio live? | Workbook design | settled |
-| [WD-098](#wd-098) | 2026-10-31 | Should every example command carry built-in help? | Workbook design | settled |
-| [WD-099](#wd-099) | 2026-10-31 | Does the cloud DNS comparison cover Oracle Cloud as well as AWS and Azure? | Workbook design | settled |
-| [WD-100](#wd-100) | 2026-10-31 | How does the source watcher fetch pages from a host that refuses Python's HTTP client? | Workbook design | settled |
-| [WD-101](#wd-101) | 2026-10-31 | How does the workbook use CISA's Hybrid Identity Solutions Guidance, and what does 'source of identity' mean in HR-driven identity? | External requirement | settled |
-| [WD-102](#wd-102) | 2026-11-01 | What narrated decks does a developer workbook get? | Workbook design | settled |
-| [WD-103](#wd-103) | 2026-11-01 | How should the workbook's pages be organized as the number of guides, labs and evaluations grows? | Workbook design | settled |
-| [WD-104](#wd-104) | 2026-11-01 | Where do the Attribute-Driven Migration developer workbook and implementation guide live? | Workbook design | settled |
-| [WD-105](#wd-105) | 2026-11-01 | What must every implementation guide and training module carry beyond Microsoft Learn's content? | Workbook design | settled |
-| [WD-106](#wd-106) | 2026-11-01 | When is an implementation guide finished? | Workbook design | settled |
-| [WD-107](#wd-107) | 2026-11-01 | Under what license is the workbook published? | Workbook design | settled |
-| [WD-108](#wd-108) | 2026-11-01 | How are lab outputs and Lab 1 slides produced? | Workbook design | settled |
-| [WD-109](#wd-109) | 2026-11-02 | How are lab steps written? | Workbook design | settled |
-| [WD-110](#wd-110) | 2026-11-02 | How are lab steps and kit outputs tied to federal requirements? | External requirement | settled |
-| [WD-111](#wd-111) | 2026-11-02 | How does a developer workbook take a kit from Lab 2 to production? | Workbook design | settled |
-| [WD-112](#wd-112) | 2026-11-02 | What happens to internal evaluation documents that name an agency and cite internal mail? | Workbook design | settled |
-| [WD-113](#wd-113) | 2026-11-02 | How can an agency practitioner build a task catalog without sending agency data to a public repository? | Workbook design | settled |
-| [WD-114](#wd-114) | 2026-11-02 | In what order does the privileged access guide sequence its gates? | Workbook design | settled |
-| [WD-115](#wd-115) | 2026-11-02 | How does the workbook treat Section 508 in application modernization? | External requirement | settled |
-| [WD-116](#wd-116) | 2026-11-02 | When is audit evidence a federal record? | External requirement | settled |
-| [WD-117](#wd-117) | 2026-11-02 | Where does the workbook handle privacy for identity work? | External requirement | settled |
-| [WD-118](#wd-118) | 2026-11-02 | How does the workbook show federal traceability to an ISSO, assessor or authorizing official? | External requirement | settled |
-| [WD-119](#wd-119) | 2026-11-02 | How does the PKI book frame PIV and cloud authentication? | External requirement | settled |
-| [WD-120](#wd-120) | 2026-11-02 | How is a learning path divided into modules? | Workbook design | settled |
-| [WD-121](#wd-121) | 2026-11-02 | How does the privileged access kit check CISA's global administrator count and PIM alert baselines? | External requirement | settled |
-| [WD-122](#wd-122) | 2026-11-03 | In what order does the orphan rule act on a non-person identity nobody will own? | Workbook design | settled |
-| [WD-123](#wd-123) | 2026-11-03 | Which target does the HR sync service account (svc-hrsync in the kit's fixtures) convert to? | Microsoft Learn | settled |
-| [WD-124](#wd-124) | 2026-11-03 | How long does the parallel run last before a converted account's legacy identity is disabled? | Microsoft Learn | settled |
-| [WD-125](#wd-125) | 2026-11-03 | Is the Windows Server 2025 dMSA one of the conversion targets in the implementation guide? | Microsoft Learn | settled |
-| [WD-126](#wd-126) | 2026-11-03 | Which gate numbers do the Non-Person Identity chapters use, the project plan's or the implementation guide's G1 to G6? | Workbook design | settled |
-| [WD-127](#wd-127) | 2026-11-03 | Do the test counts in the Non-Person Identity chapters' "The tests" sections need correcting? | Workbook design | settled |
-| [WD-128](#wd-128) | 2026-11-03 | What happens to a high-risk Active Directory account that is kept out of the first conversion wave? | Workbook design | settled |
-| [WD-129](#wd-129) | 2026-11-03 | Which pages does the review gate hold for the editor's approval? | Workbook design | settled |
-| [WD-130](#wd-130) | 2026-11-03 | How does the Attribute-Driven Migration smoke test treat VK-DG-03, a validation kit check that can only run with delegated permissions? | Workbook design | settled |
-| [WD-131](#wd-131) | 2026-11-03 | How does the narration refer to the workbook's books and sources? | Workbook design | settled |
-| [WD-132](#wd-132) | 2026-11-06 | Where does the External Partner Person class live in the workbook? | Workbook design | settled |
-| [WD-133](#wd-133) | 2026-11-06 | What does the workbook call the new class, and how does it relate to worker type and persona? | Workbook design | settled |
-| [WD-134](#wd-134) | 2026-11-06 | Which Entra user type do external partner persons receive? | Workbook design | settled |
-| [WD-135](#wd-135) | 2026-11-06 | Does the vendor-neutral standard or the Entra profile lead? | Workbook design | settled |
-| [WD-136](#wd-136) | 2026-11-06 | How much of the External Partner Person material ships in the first edition that carries it? | Workbook design | settled |
-| [WD-137](#wd-137) | 2026-11-06 | Does the workbook teach assurance selection for partner persons, or only cite it? | Workbook design | settled |
-| [WD-138](#wd-138) | 2026-11-06 | In what order are the 1,625 consistency findings fixed, given the partner additions? | Workbook design | settled |
-| [WD-139](#wd-139) | 2026-11-06 | When are the sources behind the new partner chapter checked? | Workbook design | settled |
-| [WD-140](#wd-140) | 2026-11-06 | Which Microsoft Entra route is the default for partners outside the agency's own organization? | Microsoft Learn | settled |
-| [WD-141](#wd-141) | 2026-11-06 | How does the Entra profile keep WD-134 (Guest by default) when the product default differs? | Microsoft Learn | settled |
-| [WD-142](#wd-142) | 2026-11-06 | When are the cloud pair for Government-cloud partners and the unverified source items settled? | Workbook design | settled |
-| [WD-143](#wd-143) | 2026-11-06 | When do the sources for the partner chapter enter the Source Register? | Workbook design | settled |
-| [WD-144](#wd-144) | 2026-11-06 | Does the drift pipeline keep the OSCAL Assessment Results and POA&M export added in | Workbook design | settled |
+| [WD-092](#wd-092) | 2026-10-30 | How do the example code kits change a tenant? | Workbook design | recommended |
+| [WD-093](#wd-093) | 2026-10-31 | What does the weekly source watch monitor? | Workbook design | recommended |
+| [WD-094](#wd-094) | 2026-10-31 | Which line endings do the kits write so approved hashes match on every platform? | Workbook design | recommended |
+| [WD-095](#wd-095) | 2026-10-31 | How are versions of the workbook frozen and archived? | Workbook design | recommended |
+| [WD-096](#wd-096) | 2026-10-31 | How does the Start Kit survey directory attributes across domains? | Workbook design | recommended |
+| [WD-097](#wd-097) | 2026-10-31 | Where do the generated decks and narration audio live? | Workbook design | recommended |
+| [WD-098](#wd-098) | 2026-10-31 | Should every example command carry built-in help? | Workbook design | recommended |
+| [WD-099](#wd-099) | 2026-10-31 | Does the cloud DNS comparison cover Oracle Cloud as well as AWS and Azure? | Workbook design | recommended |
+| [WD-100](#wd-100) | 2026-10-31 | How does the source watcher fetch pages from a host that refuses Python's HTTP client? | Workbook design | recommended |
+| [WD-101](#wd-101) | 2026-10-31 | How does the workbook use CISA's Hybrid Identity Solutions Guidance, and what does 'source of identity' mean in HR-driven identity? | External requirement | recommended |
+| [WD-102](#wd-102) | 2026-11-01 | What narrated decks does a developer workbook get? | Workbook design | recommended |
+| [WD-103](#wd-103) | 2026-11-01 | How should the workbook's pages be organized as the number of guides, labs and evaluations grows? | Workbook design | recommended |
+| [WD-104](#wd-104) | 2026-11-01 | Where do the Attribute-Driven Migration developer workbook and implementation guide live? | Workbook design | recommended |
+| [WD-105](#wd-105) | 2026-11-01 | What must every implementation guide and training module carry beyond Microsoft Learn's content? | Workbook design | recommended |
+| [WD-106](#wd-106) | 2026-11-01 | When is an implementation guide finished? | Workbook design | recommended |
+| [WD-107](#wd-107) | 2026-11-01 | Under what license is the workbook published? | Workbook design | recommended |
+| [WD-108](#wd-108) | 2026-11-01 | How are lab outputs and Lab 1 slides produced? | Workbook design | recommended |
+| [WD-109](#wd-109) | 2026-11-02 | How are lab steps written? | Workbook design | recommended |
+| [WD-110](#wd-110) | 2026-11-02 | How are lab steps and kit outputs tied to federal requirements? | External requirement | recommended |
+| [WD-111](#wd-111) | 2026-11-02 | How does a developer workbook take a kit from Lab 2 to production? | Workbook design | recommended |
+| [WD-112](#wd-112) | 2026-11-02 | What happens to internal evaluation documents that name an agency and cite internal mail? | Workbook design | recommended |
+| [WD-113](#wd-113) | 2026-11-02 | How can an agency practitioner build a task catalog without sending agency data to a public repository? | Workbook design | recommended |
+| [WD-114](#wd-114) | 2026-11-02 | In what order does the privileged access guide sequence its gates? | Workbook design | recommended |
+| [WD-115](#wd-115) | 2026-11-02 | How does the workbook treat Section 508 in application modernization? | External requirement | recommended |
+| [WD-116](#wd-116) | 2026-11-02 | When is audit evidence a federal record? | External requirement | recommended |
+| [WD-117](#wd-117) | 2026-11-02 | Where does the workbook handle privacy for identity work? | External requirement | recommended |
+| [WD-118](#wd-118) | 2026-11-02 | How does the workbook show federal traceability to an ISSO, assessor or authorizing official? | External requirement | recommended |
+| [WD-119](#wd-119) | 2026-11-02 | How does the PKI book frame PIV and cloud authentication? | External requirement | recommended |
+| [WD-120](#wd-120) | 2026-11-02 | How is a learning path divided into modules? | Workbook design | recommended |
+| [WD-121](#wd-121) | 2026-11-02 | How does the privileged access kit check CISA's global administrator count and PIM alert baselines? | External requirement | recommended |
+| [WD-122](#wd-122) | 2026-11-03 | In what order does the orphan rule act on a non-person identity nobody will own? | Workbook design | recommended |
+| [WD-123](#wd-123) | 2026-11-03 | Which target does the HR sync service account (svc-hrsync in the kit's fixtures) convert to? | Microsoft Learn | recommended |
+| [WD-124](#wd-124) | 2026-11-03 | How long does the parallel run last before a converted account's legacy identity is disabled? | Microsoft Learn | recommended |
+| [WD-125](#wd-125) | 2026-11-03 | Is the Windows Server 2025 dMSA one of the conversion targets in the implementation guide? | Microsoft Learn | recommended |
+| [WD-126](#wd-126) | 2026-11-03 | Which gate numbers do the Non-Person Identity chapters use, the project plan's or the implementation guide's G1 to G6? | Workbook design | recommended |
+| [WD-127](#wd-127) | 2026-11-03 | Do the test counts in the Non-Person Identity chapters' "The tests" sections need correcting? | Workbook design | recommended |
+| [WD-128](#wd-128) | 2026-11-03 | What happens to a high-risk Active Directory account that is kept out of the first conversion wave? | Workbook design | recommended |
+| [WD-129](#wd-129) | 2026-11-03 | Which pages does the review gate hold for the editor's approval? | Workbook design | recommended |
+| [WD-130](#wd-130) | 2026-11-03 | How does the Attribute-Driven Migration smoke test treat VK-DG-03, a validation kit check that can only run with delegated permissions? | Workbook design | recommended |
+| [WD-131](#wd-131) | 2026-11-03 | How does the narration refer to the workbook's books and sources? | Workbook design | recommended |
+| [WD-132](#wd-132) | 2026-11-06 | Where does the External Partner Person class live in the workbook? | Workbook design | recommended |
+| [WD-133](#wd-133) | 2026-11-06 | What does the workbook call the new class, and how does it relate to worker type and persona? | Workbook design | recommended |
+| [WD-134](#wd-134) | 2026-11-06 | Which Entra user type do external partner persons receive? | Workbook design | recommended |
+| [WD-135](#wd-135) | 2026-11-06 | Does the vendor-neutral standard or the Entra profile lead? | Workbook design | recommended |
+| [WD-136](#wd-136) | 2026-11-06 | How much of the External Partner Person material ships in the first edition that carries it? | Workbook design | recommended |
+| [WD-137](#wd-137) | 2026-11-06 | Does the workbook teach assurance selection for partner persons, or only cite it? | Workbook design | recommended |
+| [WD-138](#wd-138) | 2026-11-06 | In what order are the 1,625 consistency findings fixed, given the partner additions? | Workbook design | recommended |
+| [WD-139](#wd-139) | 2026-11-06 | When are the sources behind the new partner chapter checked? | Workbook design | recommended |
+| [WD-140](#wd-140) | 2026-11-06 | Which Microsoft Entra route is the default for partners outside the agency's own organization? | Microsoft Learn | recommended |
+| [WD-141](#wd-141) | 2026-11-06 | How does the Entra profile keep WD-134 (Guest by default) when the product default differs? | Microsoft Learn | recommended |
+| [WD-142](#wd-142) | 2026-11-06 | When are the cloud pair for Government-cloud partners and the unverified source items settled? | Workbook design | recommended |
+| [WD-143](#wd-143) | 2026-11-06 | When do the sources for the partner chapter enter the Source Register? | Workbook design | recommended |
+| [WD-144](#wd-144) | 2026-11-06 | Does the drift pipeline keep the OSCAL Assessment Results and POA&M export added in | Workbook design | recommended |
 | [WD-145](#wd-145) | 2026-11-11 | What does CP-001 rely on where Device Health Attestation is only planned? | Workbook design | superseded by WD-155 |
-| [WD-146](#wd-146) | 2026-11-11 | Where does the Tenant Creator role sit in the PIM tiers? | Workbook design | settled |
-| [WD-147](#wd-147) | 2026-11-11 | Are the program values Book 04 and Book 05 proposed confirmed? | Workbook design | settled |
-| [WD-148](#wd-148) | 2026-11-11 | Are the credential, test and triage thresholds in Books 02, 07, 08, 13, 17 and 18 confirmed? | Workbook design | settled |
-| [WD-149](#wd-149) | 2026-11-11 | Are the standing-privilege exception routes confirmed? | Workbook design | settled |
-| [WD-150](#wd-150) | 2026-11-11 | Are the design positions on emergency access, relay, break-glass, rollback, RADIUS failure, backout triggers and emergency calling confirmed? | Workbook design | settled |
-| [WD-151](#wd-151) | 2026-11-11 | Does the synchronization-account location restriction get a number in the Conditional Access library? | Workbook design | settled |
-| [WD-152](#wd-152) | 2026-11-11 | How long does the program plan for a federated domain's conversion to managed to take effect? | Microsoft Learn | settled |
-| [WD-153](#wd-153) | 2026-11-11 | Does the Windows LAPS policy move to automatic account management? | Microsoft Learn | settled |
-| [WD-154](#wd-154) | 2026-11-11 | How are group managed service accounts created and restricted? | Workbook design | settled |
-| [WD-155](#wd-155) | 2026-11-13 | Which Microsoft 365 cloud and which federal sources does the workbook cover? | Workbook design | settled |
+| [WD-146](#wd-146) | 2026-11-11 | Where does the Tenant Creator role sit in the PIM tiers? | Workbook design | recommended |
+| [WD-147](#wd-147) | 2026-11-11 | Are the program values Book 04 and Book 05 proposed confirmed? | Workbook design | recommended |
+| [WD-148](#wd-148) | 2026-11-11 | Are the credential, test and triage thresholds in Books 02, 07, 08, 13, 17 and 18 confirmed? | Workbook design | recommended |
+| [WD-149](#wd-149) | 2026-11-11 | Are the standing-privilege exception routes confirmed? | Workbook design | recommended |
+| [WD-150](#wd-150) | 2026-11-11 | Are the design positions on emergency access, relay, break-glass, rollback, RADIUS failure, backout triggers and emergency calling confirmed? | Workbook design | recommended |
+| [WD-151](#wd-151) | 2026-11-11 | Does the synchronization-account location restriction get a number in the Conditional Access library? | Workbook design | recommended |
+| [WD-152](#wd-152) | 2026-11-11 | How long does the program plan for a federated domain's conversion to managed to take effect? | Microsoft Learn | recommended |
+| [WD-153](#wd-153) | 2026-11-11 | Does the Windows LAPS policy move to automatic account management? | Microsoft Learn | recommended |
+| [WD-154](#wd-154) | 2026-11-11 | How are group managed service accounts created and restricted? | Workbook design | recommended |
+| [WD-155](#wd-155) | 2026-11-13 | Which Microsoft 365 cloud and which federal sources does the workbook cover? | Workbook design | recommended |
 | [WD-156](#wd-156) | 2026-11-15 | Where may a cloud provider's separate government cloud appear in the workbook? | Workbook design | superseded by WD-157 |
-| [WD-157](#wd-157) | 2026-11-16 | Where does the program's AWS estate run, and where may other providers' government clouds appear? | Workbook design | settled |
-| [WD-158](#wd-158) | 2026-11-18 | Do the New Look catalog's roles, levels and labels, the Azure Security workbook without pinned Microsoft samples, and the Azure Security chapter tours' length stand as built? | Workbook design | settled |
-| [WD-159](#wd-159) | 2026-11-20 | How are managed service accounts, their retriever groups and the creator group named? | Workbook design | settled |
-| [WD-160](#wd-160) | 2026-11-20 | Who may retrieve a gMSA's password? | Microsoft Learn | settled |
-| [WD-161](#wd-161) | 2026-11-20 | Where in Active Directory do gMSAs live? | Workbook design | settled |
-| [WD-162](#wd-162) | 2026-11-20 | Which system approves a request for a managed service account? | Workbook design | settled |
-| [WD-163](#wd-163) | 2026-11-20 | Who runs the Active Directory writes for a managed service account once SailPoint approves it? | Workbook design | settled |
-| [WD-164](#wd-164) | 2026-11-20 | How many owners does an Active Directory service account need? | Workbook design | settled |
-| [WD-165](#wd-165) | 2026-11-20 | What end date bounds an Active Directory service account that stays? | Workbook design | settled |
-| [WD-166](#wd-166) | 2026-11-20 | How often are managed service accounts attested? | Workbook design | settled |
-| [WD-167](#wd-167) | 2026-11-20 | How long is a disabled service account kept before it's deleted? | Workbook design | settled |
-| [WD-168](#wd-168) | 2026-11-20 | Do production service-account writes ever run by hand, and does the kit move a disabled account to a holding OU? | Workbook design | settled |
-| [WD-169](#wd-169) | 2026-11-20 | Where do the indicators for the service-account controls without a master row come from? | External requirement | settled |
-| [WD-170](#wd-170) | 2026-11-20 | How much of the service-account lifecycle should machines run? | External requirement | settled |
-| [WD-171](#wd-171) | 2026-11-24 | Does the Non-Person Identity track cover workload identities in AWS GovCloud (US) and Oracle Cloud? | Workbook design | settled |
-| [WD-172](#wd-172) | 2026-11-24 | Which tags join an AWS GovCloud (US) or OCI workload identity to its record, and does the validation kit check those identities? | Workbook design | settled |
-| [WD-173](#wd-173) | 2026-11-25 | What are the managed service account standard's detailed naming and configuration rules, beyond WD-159's prefixes and 15 characters? | Workbook design | settled |
-| [WD-174](#wd-174) | 2026-11-25 | Where is the managed service account standard enforced? | Workbook design | settled |
+| [WD-157](#wd-157) | 2026-11-16 | Where does the program's AWS estate run, and where may other providers' government clouds appear? | Workbook design | recommended |
+| [WD-158](#wd-158) | 2026-11-18 | Do the New Look catalog's roles, levels and labels, the Azure Security workbook without pinned Microsoft samples, and the Azure Security chapter tours' length stand as built? | Workbook design | recommended |
+| [WD-159](#wd-159) | 2026-11-20 | How are managed service accounts, their retriever groups and the creator group named? | Workbook design | recommended |
+| [WD-160](#wd-160) | 2026-11-20 | Who may retrieve a gMSA's password? | Microsoft Learn | recommended |
+| [WD-161](#wd-161) | 2026-11-20 | Where in Active Directory do gMSAs live? | Workbook design | recommended |
+| [WD-162](#wd-162) | 2026-11-20 | Which system approves a request for a managed service account? | Workbook design | recommended |
+| [WD-163](#wd-163) | 2026-11-20 | Who runs the Active Directory writes for a managed service account once SailPoint approves it? | Workbook design | recommended |
+| [WD-164](#wd-164) | 2026-11-20 | How many owners does an Active Directory service account need? | Workbook design | recommended |
+| [WD-165](#wd-165) | 2026-11-20 | What end date bounds an Active Directory service account that stays? | Workbook design | recommended |
+| [WD-166](#wd-166) | 2026-11-20 | How often are managed service accounts attested? | Workbook design | recommended |
+| [WD-167](#wd-167) | 2026-11-20 | How long is a disabled service account kept before it's deleted? | Workbook design | recommended |
+| [WD-168](#wd-168) | 2026-11-20 | Do production service-account writes ever run by hand, and does the kit move a disabled account to a holding OU? | Workbook design | recommended |
+| [WD-169](#wd-169) | 2026-11-20 | Where do the indicators for the service-account controls without a master row come from? | External requirement | recommended |
+| [WD-170](#wd-170) | 2026-11-20 | How much of the service-account lifecycle should machines run? | External requirement | recommended |
+| [WD-171](#wd-171) | 2026-11-24 | Does the Non-Person Identity track cover workload identities in AWS GovCloud (US) and Oracle Cloud? | Workbook design | recommended |
+| [WD-172](#wd-172) | 2026-11-24 | Which tags join an AWS GovCloud (US) or OCI workload identity to its record, and does the validation kit check those identities? | Workbook design | recommended |
+| [WD-173](#wd-173) | 2026-11-25 | What are the managed service account standard's detailed naming and configuration rules, beyond WD-159's prefixes and 15 characters? | Workbook design | recommended |
+| [WD-174](#wd-174) | 2026-11-25 | Where is the managed service account standard enforced? | Workbook design | recommended |
 | [WD-175](#wd-175) | 2026-11-25 | Which tags does every non-person identity carry for its move to Microsoft Entra, do owners go into AD, and does Entra's naming inform the managed service account names? | Workbook design | superseded by WD-176 |
-| [WD-176](#wd-176) | 2026-11-25 | Where do WD-175's tags live on the Entra side while no Microsoft Learn page confirms custom security attributes for Microsoft 365 GCC tenants? | Workbook design | settled |
-| [WD-177](#wd-177) | 2026-11-25 | What is the reference design for the host that holds the program's authoritative repository? | Workbook design | settled |
-| [WD-178](#wd-178) | 2026-11-25 | Which standby model does the platform host use? | Workbook design | settled |
-| [WD-179](#wd-179) | 2026-11-25 | Where does the Provider Notices kit run in production, as which identity, and how does each provider's reader sign in without a person? | Workbook design | settled |
-| [WD-180](#wd-180) | 2026-11-27 | Can the platform host run the estate inventory, the scheduled read-only run of the Start Kit, the non-person identity and privileged access inventories and the validation kit, and as which identities? | Workbook design | settled |
-| [WD-181](#wd-181) | 2026-11-27 | When the platform host runs several scheduled read-only assessments, which identities run them, and does each assessment set get its own permissions? | Workbook design | settled |
-| [WD-182](#wd-182) | 2026-11-27 | Where does an approved help desk request (a password reset, an authenticator reset, a cloud account or a typed change to a user) run, and as which identity? | Workbook design | settled |
-| [WD-183](#wd-183) | 2026-11-27 | How does the platform host's own dependence on Active Directory (its domain join, a read-only LDAP bind account and the gMSAs of WD-163 and WD-179 to WD-182) square with WD-065, which makes every new AD dependency after G0 a dated exception? | Workbook design | settled |
-| [WD-184](#wd-184) | 2026-11-28 | Amending WD-182: which SailPoint token does the help desk request pipeline use if its client-credentials token can't read the access request status, and where do its ServiceNow and SailPoint secrets live so that only `gmsa-fmphelpdesk$` can read them? | Workbook design | settled |
-| [WD-185](#wd-185) | 2026-11-28 | Which Active Directory rights does the pipeline's gMSA, gmsa-msapipe, get for a change to an existing managed service account (a host in its retriever group, an SPN, the tags in its description), and what name does a new account get when the standard's name is already taken? | Workbook design | settled |
-| [WD-186](#wd-186) | 2026-11-28 | Which Git server does a requirement get when it is GitHub on premises, and which when it is a small internal Git service, and where do their build runners run? | Workbook design | settled |
-| [WD-187](#wd-187) | 2026-11-29 | Where do the pipeline's own gMSA, gmsa-msapipe, and the assessment gMSA, gmsa-fmpassess, and their host groups live, now that WD-185 lets the pipeline write group membership in the retriever-group OU and SPNs and descriptions in the service-account OU? | Workbook design | settled |
-| [WD-188](#wd-188) | 2026-11-29 | Amending WD-187: does the help desk request pipeline's own gMSA, gmsa-fmphelpdesk, with its host group DL-gMSA-fmphelpdesk-Hosts, also go in the Tier 0 OU, and who creates the help desk automation's two gMSAs? | Workbook design | settled |
+| [WD-176](#wd-176) | 2026-11-25 | Where do WD-175's tags live on the Entra side while no Microsoft Learn page confirms custom security attributes for Microsoft 365 GCC tenants? | Workbook design | recommended |
+| [WD-177](#wd-177) | 2026-11-25 | What is the reference design for the host that holds the program's authoritative repository? | Workbook design | recommended |
+| [WD-178](#wd-178) | 2026-11-25 | Which standby model does the platform host use? | Workbook design | recommended |
+| [WD-179](#wd-179) | 2026-11-25 | Where does the Provider Notices kit run in production, as which identity, and how does each provider's reader sign in without a person? | Workbook design | recommended |
+| [WD-180](#wd-180) | 2026-11-27 | Can the platform host run the estate inventory, the scheduled read-only run of the Start Kit, the non-person identity and privileged access inventories and the validation kit, and as which identities? | Workbook design | recommended |
+| [WD-181](#wd-181) | 2026-11-27 | When the platform host runs several scheduled read-only assessments, which identities run them, and does each assessment set get its own permissions? | Workbook design | recommended |
+| [WD-182](#wd-182) | 2026-11-27 | Where does an approved help desk request (a password reset, an authenticator reset, a cloud account or a typed change to a user) run, and as which identity? | Workbook design | recommended |
+| [WD-183](#wd-183) | 2026-11-27 | How does the platform host's own dependence on Active Directory (its domain join, a read-only LDAP bind account and the gMSAs of WD-163 and WD-179 to WD-182) square with WD-065, which makes every new AD dependency after G0 a dated exception? | Workbook design | recommended |
+| [WD-184](#wd-184) | 2026-11-28 | Amending WD-182: which SailPoint token does the help desk request pipeline use if its client-credentials token can't read the access request status, and where do its ServiceNow and SailPoint secrets live so that only `gmsa-fmphelpdesk$` can read them? | Workbook design | recommended |
+| [WD-185](#wd-185) | 2026-11-28 | Which Active Directory rights does the pipeline's gMSA, gmsa-msapipe, get for a change to an existing managed service account (a host in its retriever group, an SPN, the tags in its description), and what name does a new account get when the standard's name is already taken? | Workbook design | recommended |
+| [WD-186](#wd-186) | 2026-11-28 | Which Git server does a requirement get when it is GitHub on premises, and which when it is a small internal Git service, and where do their build runners run? | Workbook design | recommended |
+| [WD-187](#wd-187) | 2026-11-29 | Where do the pipeline's own gMSA, gmsa-msapipe, and the assessment gMSA, gmsa-fmpassess, and their host groups live, now that WD-185 lets the pipeline write group membership in the retriever-group OU and SPNs and descriptions in the service-account OU? | Workbook design | recommended |
+| [WD-188](#wd-188) | 2026-11-29 | Amending WD-187: does the help desk request pipeline's own gMSA, gmsa-fmphelpdesk, with its host group DL-gMSA-fmphelpdesk-Hosts, also go in the Tier 0 OU, and who creates the help desk automation's two gMSAs? | Workbook design | recommended |
+| [WD-189](#wd-189) | 2026-11-29 | Amending WD-182, WD-184 and WD-188: the help desk request pipeline's gMSA, gmsa-fmphelpdesk, is 16 characters before the $, one over the naming standard's 15 (WD-159, WD-173), and the Non-Person Identity kit's name check refuses it. Is it renamed? | Workbook design | recommended |
 
-: Workbook decisions, oldest first {.striped .hover}
+: Workbook recommendations, oldest first {.striped .hover}
 
-## Each decision {#entries}
+## Each recommendation {#entries}
 
 ### WD-001: Should material about the original source system stay on the public site? {#wd-001}
 
 | | |
 |---|---|
 | **Options considered** | Keep it published; Take it off the site and neutralize names, hosts and paths |
-| **Choice** | Source-system runbooks, specs and security-package stubs come off the site. Branding, internal host names and personal paths are replaced with neutral placeholders such as example.internal. |
+| **Recommendation** | Source-system runbooks, specs and security-package stubs come off the site. Branding, internal host names and personal paths are replaced with neutral placeholders such as example.internal. |
 | **Rationale** | The folders describe the source system itself, not a modernization project, and the security-package pages were empty stubs. A neutral template set can be written later. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md), [How This Workbook Knows What It Says](sources-and-verification.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#7](https://github.com/WhalerMike/modernization-workbook/pull/7), [#8](https://github.com/WhalerMike/modernization-workbook/pull/8) |
 
 [Agree, disagree or send evidence on WD-001](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-001%3A+)
@@ -249,13 +254,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Commit hand-built DOCX files; Convert rendered pages back to Markdown and join them; Build every bundle from the source Markdown with one manifest-driven builder |
-| **Choice** | No DOCX files are committed. One builder reads an ordered manifest, fails on a missing page or image, and fills the table of contents so it shows when the file opens in Protected View. |
+| **Recommendation** | No DOCX files are committed. One builder reads an ordered manifest, fails on a missing page or image, and fills the table of contents so it shows when the file opens in Protected View. |
 | **Rationale** | The convert-back pipeline produced chopped text and broken figures, and committed copies duplicated what CI builds (about 51 MB removed). An empty table of contents never updates in Protected View. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/build_bundles.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/build_bundles.py), [`scripts/bundle-filter.lua`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/bundle-filter.lua), [Downloads](../downloads.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#9](https://github.com/WhalerMike/modernization-workbook/pull/9), [#10](https://github.com/WhalerMike/modernization-workbook/pull/10), [#12](https://github.com/WhalerMike/modernization-workbook/pull/12), [#16](https://github.com/WhalerMike/modernization-workbook/pull/16), [#44](https://github.com/WhalerMike/modernization-workbook/pull/44) |
 
 [Agree, disagree or send evidence on WD-002](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-002%3A+)
@@ -265,13 +270,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep and rename the concept; Delete pages that are mainly about it and reword the rest with generic terms |
-| **Choice** | Pages mainly about the model are deleted. Elsewhere only the affected sections are cut and reworded as plain attributes and dynamic groups. No replacement concept is invented. |
+| **Recommendation** | Pages mainly about the model are deleted. Elsewhere only the affected sections are cut and reworded as plain attributes and dynamic groups. No replacement concept is invented. |
 | **Rationale** | Stated as a change of plan. The PRs give the rule for deciding (delete pages that are mainly about it, cut sections elsewhere) but not a deeper reason. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [The Workbook Books](../books/index.md), [HR-Driven Identity](../books/b03-hr-identity/index.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#11](https://github.com/WhalerMike/modernization-workbook/pull/11), [#13](https://github.com/WhalerMike/modernization-workbook/pull/13), [#15](https://github.com/WhalerMike/modernization-workbook/pull/15), [#25](https://github.com/WhalerMike/modernization-workbook/pull/25) |
 
 [Agree, disagree or send evidence on WD-003](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-003%3A+)
@@ -281,7 +286,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Claim general coverage; State scope up front and list what is out of scope with fallbacks |
-| **Choice** | Each series gets an Applicability page stamped with a date. Commercial cloud including GCC-Moderate is in scope. Air-gapped networks and some platform configurations are out of scope as written, each with what still applies. |
+| **Recommendation** | Each series gets an Applicability page stamped with a date. Commercial cloud including GCC-Moderate is in scope. Air-gapped networks and some platform configurations are out of scope as written, each with what still applies. |
 | **Rationale** | Several features differ by cloud, for example GCC-Moderate uses the worldwide Graph endpoint. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Microsoft Graph national cloud deployments](https://learn.microsoft.com/graph/deployments); [Microsoft Learn, SQL Server enabled by Azure Arc overview](https://learn.microsoft.com/sql/sql-server/azure-arc/overview) |
@@ -298,13 +303,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Use previews where useful; Recommend only generally available features |
-| **Choice** | Designs rely on generally available features. Preview features are named and kept out of production, and per-feature FedRAMP coverage is to be confirmed against the agency's authorization boundary. |
+| **Recommendation** | Designs rely on generally available features. Preview features are named and kept out of production, and per-feature FedRAMP coverage is to be confirmed against the agency's authorization boundary. |
 | **Rationale** | The FedRAMP audit-scope list is per service, not per feature, and Microsoft's terms treat previews separately. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Entra ID preview program information](https://learn.microsoft.com/entra/fundamentals/licensing-preview-terms); [Microsoft Learn, Azure and Microsoft 365 services in FedRAMP audit scope](https://learn.microsoft.com/azure/azure-government/compliance/azure-services-in-fedramp-auditscope); [Microsoft Learn, Azure compliance offering for FedRAMP](https://learn.microsoft.com/azure/compliance/offerings/offering-fedramp) |
 | **Pages affected** | [Data Platform: SQL Server Identity](../books/b06-data-platform/index.md), [Access and Privilege](../books/b04-access/index.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#17](https://github.com/WhalerMike/modernization-workbook/pull/17) |
 
 [Agree, disagree or send evidence on WD-005](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-005%3A+)
@@ -314,13 +319,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep the AI-generated or dark-themed rasters; Redraw from text sources in one house style |
-| **Choice** | Figures are drawn from YAML sources by one shared renderer on a white background, at most 800 px wide, each with a caption and alt text. Word bundles embed the PNG versions. |
+| **Recommendation** | Figures are drawn from YAML sources by one shared renderer on a white background, at most 800 px wide, each with a caption and alt text. Word bundles embed the PNG versions. |
 | **Rationale** | The old rasters had unreadable text, vendor logos and factual errors such as wrong dates and labels. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`docs/images/diagrams/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/images/diagrams/README.md), [`scripts/diagrams/render.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/diagrams/render.py) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#18](https://github.com/WhalerMike/modernization-workbook/pull/18), [#29](https://github.com/WhalerMike/modernization-workbook/pull/29), [#32](https://github.com/WhalerMike/modernization-workbook/pull/32), [#35](https://github.com/WhalerMike/modernization-workbook/pull/35), [#37](https://github.com/WhalerMike/modernization-workbook/pull/37) |
 
 [Agree, disagree or send evidence on WD-006](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-006%3A+)
@@ -330,13 +335,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | A single engine mode that blocks Windows authentication; An evidenced operational posture with several conditions |
-| **Choice** | Closure is an 'Entra-exclusive operational posture' proved by evidence: no usable Windows logins outside break-glass, SQL authentication refused, Entra sign-ins observed, and no NTLM or Kerberos in the connection auth scheme. |
+| **Recommendation** | Closure is an 'Entra-exclusive operational posture' proved by evidence: no usable Windows logins outside break-glass, SQL authentication refused, Entra sign-ins observed, and no NTLM or Kerberos in the connection auth scheme. |
 | **Rationale** | No engine setting blocks Windows authentication. The documented disable-SQL-authentication option still leaves Windows authentication available. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Disable SQL authentication for SQL Server enabled by Azure Arc](https://learn.microsoft.com/sql/sql-server/azure-arc/disable-sql-authentication); [Microsoft Learn, Entra-only authentication with Azure SQL](https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-azure-ad-only-authentication?view=azuresql) |
 | **Pages affected** | [Data Platform: SQL Server Identity](../books/b06-data-platform/index.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#20](https://github.com/WhalerMike/modernization-workbook/pull/20) |
 
 [Agree, disagree or send evidence on WD-007](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-007%3A+)
@@ -346,13 +351,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Primary sources only; Primary plus labelled third-party sources |
-| **Choice** | Claims are footnoted to primary sources (vendor documentation, OMB, CISA, NIST, IETF). A claim with no primary source is reworded or softened. Third-party sources are allowed only when labelled 'Third-party source' and listed apart. |
+| **Recommendation** | Claims are footnoted to primary sources (vendor documentation, OMB, CISA, NIST, IETF). A claim with no primary source is reworded or softened. Third-party sources are allowed only when labelled 'Third-party source' and listed apart. |
 | **Rationale** | A footnote is placed only where the cited page supports the sentence, and every URL is fetched and checked before it is cited. |
 | **Basis** | Workbook design |
 | **Sources** | <https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf>; <https://csrc.nist.gov/pubs/sp/800/207/final> |
 | **Pages affected** | [How This Workbook Knows What It Says](sources-and-verification.md), [`docs/books/_book-writer-brief.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/books/_book-writer-brief.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#22](https://github.com/WhalerMike/modernization-workbook/pull/22), [#26](https://github.com/WhalerMike/modernization-workbook/pull/26), [#38](https://github.com/WhalerMike/modernization-workbook/pull/38), [#40](https://github.com/WhalerMike/modernization-workbook/pull/40) |
 
 [Agree, disagree or send evidence on WD-008](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-008%3A+)
@@ -362,13 +367,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Give a verdict per vendor; Give a decision framework with the evidence to request |
-| **Choice** | Platform selection is a set of dimensions (for example migration effort, HA/DR fit, licensing exposure, switching cost), each paired with the evidence to ask for. The stated goal is fewer authoritative platforms, not one vendor. |
+| **Recommendation** | Platform selection is a set of dimensions (for example migration effort, HA/DR fit, licensing exposure, switching cost), each paired with the evidence to ask for. The stated goal is fewer authoritative platforms, not one vendor. |
 | **Rationale** | The earlier tables mixed non-equivalent cells such as Low/High cost ratings and unsupported claims, so they were removed. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Data Platform: SQL Server Identity](../books/b06-data-platform/index.md), [DNS, DHCP and IPAM](../books/b08-ddi/index.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#24](https://github.com/WhalerMike/modernization-workbook/pull/24), [#41](https://github.com/WhalerMike/modernization-workbook/pull/41), [#65](https://github.com/WhalerMike/modernization-workbook/pull/65) |
 
 [Agree, disagree or send evidence on WD-009](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-009%3A+)
@@ -378,13 +383,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Each chapter describes its own order; One canonical dependency chain used in every chapter |
-| **Choice** | Each series states one chain (for example Inventory, Rationalize, Audit, Enable substrate, Introduce principals, Move applications, Remove legacy, Enforce retirement, Prove steady state). Chapters mark their place on it, and the arrows are dependencies, not a calendar. |
+| **Recommendation** | Each series states one chain (for example Inventory, Rationalize, Audit, Enable substrate, Introduce principals, Move applications, Remove legacy, Enforce retirement, Prove steady state). Chapters mark their place on it, and the arrows are dependencies, not a calendar. |
 | **Rationale** | Pass 3 was about architecture consistency across chapters. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [The Transformation Arc](../books/b01-transformation-arc/index.md), [DNS, DHCP and IPAM](../books/b08-ddi/index.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#24](https://github.com/WhalerMike/modernization-workbook/pull/24), [#28](https://github.com/WhalerMike/modernization-workbook/pull/28), [#41](https://github.com/WhalerMike/modernization-workbook/pull/41) |
 
 [Agree, disagree or send evidence on WD-010](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-010%3A+)
@@ -394,13 +399,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Open-ended lists; Exactly three numbered claims per chapter |
-| **Choice** | Each chapter closes with at most three numbered claims. Overclaims found while rewriting were removed. |
+| **Recommendation** | Each chapter closes with at most three numbered claims. Overclaims found while rewriting were removed. |
 | **Rationale** | Stated as part of the consistency pass; no further reason given. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [The Transformation Arc](../books/b01-transformation-arc/index.md), [DNS, DHCP and IPAM](../books/b08-ddi/index.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#24](https://github.com/WhalerMike/modernization-workbook/pull/24), [#28](https://github.com/WhalerMike/modernization-workbook/pull/28), [#41](https://github.com/WhalerMike/modernization-workbook/pull/41) |
 
 [Agree, disagree or send evidence on WD-011](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-011%3A+)
@@ -410,13 +415,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Delete it; Keep it with a deprecation banner; Archive the source and redirect the old address |
-| **Choice** | Duplicates are removed with a forwarding page at each old address. Replaced source pages move to an archive folder that is not built, with a README mapping old pages to new chapters. A page that must stay live gets a Deprecated banner and leaves navigation and search. |
+| **Recommendation** | Duplicates are removed with a forwarding page at each old address. Replaced source pages move to an archive folder that is not built, with a README mapping old pages to new chapters. A page that must stay live gets a Deprecated banner and leaves navigation and search. |
 | **Rationale** | Old links keep working and nothing is cut without a trace. The architecture landing page was kept with its body intact because content is not cut. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/redirects.yml`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/redirects.yml), [Identity and Directory](../books/b02-identity/index.md), [PKI and Certificates](../books/b07-pki/index.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#25](https://github.com/WhalerMike/modernization-workbook/pull/25), [#54](https://github.com/WhalerMike/modernization-workbook/pull/54), [#56](https://github.com/WhalerMike/modernization-workbook/pull/56), [#58](https://github.com/WhalerMike/modernization-workbook/pull/58) |
 
 [Agree, disagree or send evidence on WD-012](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-012%3A+)
@@ -426,13 +431,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave them as drafted; Cut repetition but keep every cited claim |
-| **Choice** | Repeated explanations are replaced with short 'Established in' callouts. Cuts of roughly 17 to 18 percent were made while all footnoted claims, tables and key callouts stayed. |
+| **Recommendation** | Repeated explanations are replaced with short 'Established in' callouts. Cuts of roughly 17 to 18 percent were made while all footnoted claims, tables and key callouts stayed. |
 | **Rationale** | Not stated beyond the word counts. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [The Transformation Arc](../books/b01-transformation-arc/index.md), [Data Platform: SQL Server Identity](../books/b06-data-platform/index.md) |
 | **Date** | 2026-10-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#31](https://github.com/WhalerMike/modernization-workbook/pull/31), [#36](https://github.com/WhalerMike/modernization-workbook/pull/36) |
 
 [Agree, disagree or send evidence on WD-013](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-013%3A+)
@@ -442,13 +447,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | AD DS is being deprecated or retired by Microsoft; AD DS is supported; cloud-first guidance makes retirement an agency decision |
-| **Choice** | No page says Microsoft is deprecating or forcing a move off AD DS. Pages say AD DS is supported in Windows Server 2025 and that retiring it is an agency decision driven by cloud-first investment, NTLM deprecation and protocol hardening. |
+| **Recommendation** | No page says Microsoft is deprecating or forcing a move off AD DS. Pages say AD DS is supported in Windows Server 2025 and that retiring it is an agency decision driven by cloud-first investment, NTLM deprecation and protocol hardening. |
 | **Rationale** | AD DS is supported in Windows Server 2025, which added new functional levels. The argument is kept where it rests on real drivers. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, What's new in Windows Server 2025](https://learn.microsoft.com/windows-server/get-started/whats-new-windows-server-2025) |
 | **Pages affected** | [The Transformation Arc](../books/b01-transformation-arc/index.md), [Identity and Directory](../books/b02-identity/index.md), [DNS, DHCP and IPAM](../books/b08-ddi/index.md) |
 | **Date** | 2026-10-19 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#23](https://github.com/WhalerMike/modernization-workbook/pull/23), [#26](https://github.com/WhalerMike/modernization-workbook/pull/26), [#39](https://github.com/WhalerMike/modernization-workbook/pull/39), [#75](https://github.com/WhalerMike/modernization-workbook/pull/75) |
 
 [Agree, disagree or send evidence on WD-014](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-014%3A+)
@@ -458,13 +463,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Disable and clean up in one pass; Block first, then revoke, reconcile and dispose |
-| **Choice** | Disable the account, revoke sessions, then revoke PIV, device and access in parallel, reconcile, then dispose. Privileged leavers get their own block path. Revoking sessions stops new tokens only; issued tokens last until they expire. |
+| **Recommendation** | Disable the account, revoke sessions, then revoke PIV, device and access in parallel, reconcile, then dispose. Privileged leavers get their own block path. Revoking sessions stops new tokens only; issued tokens last until they expire. |
 | **Rationale** | Not stated in the PRs beyond the ordering and the token-lifetime correction. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Revoke user access in Microsoft Entra ID](https://learn.microsoft.com/entra/identity/users/users-revoke-access); [Microsoft Learn, Lifecycle Workflows tasks and definitions](https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-tasks) |
 | **Pages affected** | [Chapter 08 — Joiner, Mover, Leaver](../books/b03-hr-identity/08-joiner-mover-leaver.md), [Appendix A — Lifecycle Rules](../books/b03-hr-identity/appendix-a-lifecycle-rules.md) |
 | **Date** | 2026-10-19 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#33](https://github.com/WhalerMike/modernization-workbook/pull/33), [#43](https://github.com/WhalerMike/modernization-workbook/pull/43), [#58](https://github.com/WhalerMike/modernization-workbook/pull/58) |
 
 [Agree, disagree or send evidence on WD-015](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-015%3A+)
@@ -474,13 +479,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | employeeId is the immutable anchor; A layered identifier model with an explicit enterprise identifier decision |
-| **Choice** | Identity uses layers: enterprise person, source, affiliation, directory and credential keys. The enterprise key is an explicit decision, and an existing enterprise ID is reused where one exists. |
+| **Recommendation** | Identity uses layers: enterprise person, source, affiliation, directory and credential keys. The enterprise key is an explicit decision, and an existing enterprise ID is reused where one exists. |
 | **Rationale** | Stated as replacing the single-anchor claim with a layered model. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 06 — The Canonical Workforce Identity Model](../books/b03-hr-identity/06-canonical-attribute-schema.md), [HR-Driven Identity](../books/b03-hr-identity/index.md) |
 | **Date** | 2026-10-19 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#43](https://github.com/WhalerMike/modernization-workbook/pull/43), [#49](https://github.com/WhalerMike/modernization-workbook/pull/49), [#53](https://github.com/WhalerMike/modernization-workbook/pull/53) |
 
 [Agree, disagree or send evidence on WD-016](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-016%3A+)
@@ -490,13 +495,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Describe implementing an existing HR integration; Propose using the HR platform move and the directory migration together to start HR-driven identity |
-| **Choice** | The series is framed as an opportunity to start HR-driven identity. The starting point is ticket-driven accounts, not an existing connector. Federal HR data standards supply the attribute layer for employees. |
+| **Recommendation** | The series is framed as an opportunity to start HR-driven identity. The starting point is ticket-driven accounts, not an existing connector. Federal HR data standards supply the attribute layer for employees. |
 | **Rationale** | The series had drifted toward 'implement' and was refocused on starting. |
 | **Basis** | Workbook design |
 | **Sources** | <https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision> |
 | **Pages affected** | [HR-Driven Identity](../books/b03-hr-identity/index.md), [Chapter 04 — Attribute Authority](../books/b03-hr-identity/04-attribute-authority.md) |
 | **Date** | 2026-10-19 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#45](https://github.com/WhalerMike/modernization-workbook/pull/45), [#46](https://github.com/WhalerMike/modernization-workbook/pull/46), [#48](https://github.com/WhalerMike/modernization-workbook/pull/48) |
 
 [Agree, disagree or send evidence on WD-017](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-017%3A+)
@@ -506,13 +511,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Write all statements as fact; Label each as verified, observation, proposal or assumption |
-| **Choice** | Claims in decks and the HR-driven identity book are labelled as verified public information, an observation, a proposal, or a planning assumption to validate with the data owners. Numeric gates are called proposed starting criteria. |
+| **Recommendation** | Claims in decks and the HR-driven identity book are labelled as verified public information, an observation, a proposal, or a planning assumption to validate with the data owners. Numeric gates are called proposed starting criteria. |
 | **Rationale** | Not stated beyond the review passes that applied the labels. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [HR-Driven Identity](../books/b03-hr-identity/index.md), [Appendix C — Acceptance and Cutover](../books/b03-hr-identity/appendix-c-acceptance-and-cutover.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#43](https://github.com/WhalerMike/modernization-workbook/pull/43), [#62](https://github.com/WhalerMike/modernization-workbook/pull/62), [#64](https://github.com/WhalerMike/modernization-workbook/pull/64), [#66](https://github.com/WhalerMike/modernization-workbook/pull/66) |
 
 [Agree, disagree or send evidence on WD-018](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-018%3A+)
@@ -522,13 +527,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Pull from several sources and merge; Give each contractor fact one authority |
-| **Choice** | Each contractor fact has one source. Access ends at the earliest of contract end, suitability withdrawn, PIV revoked, sponsor leaving or a missed recertification. A suitability register becomes an authority only after six questions are settled with its owner, starting with read-only reconciliation. |
+| **Recommendation** | Each contractor fact has one source. Access ends at the earliest of contract end, suitability withdrawn, PIV revoked, sponsor leaving or a missed recertification. A suitability register becomes an authority only after six questions are settled with its owner, starting with read-only reconciliation. |
 | **Rationale** | Contractors are not covered by the federal HR system, so their sources must be named explicitly. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [HR-Driven Identity](../books/b03-hr-identity/index.md), [Chapter 04 — Attribute Authority](../books/b03-hr-identity/04-attribute-authority.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#45](https://github.com/WhalerMike/modernization-workbook/pull/45), [#53](https://github.com/WhalerMike/modernization-workbook/pull/53), [#55](https://github.com/WhalerMike/modernization-workbook/pull/55) |
 
 [Agree, disagree or send evidence on WD-019](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-019%3A+)
@@ -538,13 +543,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Publish an agency-specific edition and an agency-neutral edition; Publish only the agency-neutral edition |
-| **Choice** | Public pages and decks never name an agency. Agency-specific decks, drafts and build kits were removed and kept in a private repository. Examples are generic, such as a 'Mainframe PIN' standing in for an enterprise ID. |
+| **Recommendation** | Public pages and decks never name an agency. Agency-specific decks, drafts and build kits were removed and kept in a private repository. Examples are generic, such as a 'Mainframe PIN' standing in for an enterprise ID. |
 | **Rationale** | The public bundle stays agency-agnostic. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md), [Presentations](../presentations/index.md), [HR-Driven Identity](../books/b03-hr-identity/index.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#49](https://github.com/WhalerMike/modernization-workbook/pull/49), [#52](https://github.com/WhalerMike/modernization-workbook/pull/52), [#58](https://github.com/WhalerMike/modernization-workbook/pull/58) |
 
 [Agree, disagree or send evidence on WD-020](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-020%3A+)
@@ -554,7 +559,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Both editions in the public repository |
-| **Choice** | Both editions were added together (status quo at the time). |
+| **Recommendation** | Both editions were added together (status quo at the time). |
 | **Rationale** | The PR called the agency-specific edition the internal interview version. It was removed the next day. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
@@ -571,13 +576,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Trust the source pages; Re-check every external claim and keep a record |
-| **Choice** | Every external claim is re-checked against Microsoft Learn or a primary federal source on a stated date and footnoted. Each chapter keeps a claims log and a carry-forward ledger in a _verification folder. Wrong claims in the source pages are corrected, not carried forward. |
+| **Recommendation** | Every external claim is re-checked against Microsoft Learn or a primary federal source on a stated date and footnoted. Each chapter keeps a claims log and a carry-forward ledger in a _verification folder. Wrong claims in the source pages are corrected, not carried forward. |
 | **Rationale** | The PRs list many corrections found this way, for example a deadline that did not exist and tools that do not exist. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [How This Workbook Knows What It Says](sources-and-verification.md), [Access and Privilege](../books/b04-access/index.md), [Devices and Endpoints](../books/b05-devices/index.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#56](https://github.com/WhalerMike/modernization-workbook/pull/56), [#58](https://github.com/WhalerMike/modernization-workbook/pull/58), [#59](https://github.com/WhalerMike/modernization-workbook/pull/59), [#60](https://github.com/WhalerMike/modernization-workbook/pull/60), [#61](https://github.com/WhalerMike/modernization-workbook/pull/61), [#63](https://github.com/WhalerMike/modernization-workbook/pull/63), [#65](https://github.com/WhalerMike/modernization-workbook/pull/65), [#71](https://github.com/WhalerMike/modernization-workbook/pull/71), [#75](https://github.com/WhalerMike/modernization-workbook/pull/75) |
 
 [Agree, disagree or send evidence on WD-022](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-022%3A+)
@@ -587,13 +592,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep separate guides and whitepapers; Consolidate each topic into one ordered book |
-| **Choice** | Each book answers one question and follows Why, What, Who, How, then appendices. Most books get a new Who chapter on ownership and decision rights. Source pages are archived and replaced by chapters. |
+| **Recommendation** | Each book answers one question and follows Why, What, Who, How, then appendices. Most books get a new Who chapter on ownership and decision rights. Source pages are archived and replaced by chapters. |
 | **Rationale** | Not stated in the PRs beyond the plan for an 18-book workbook; the books index holds the plan. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [The Workbook Books](../books/index.md), [Identity and Directory](../books/b02-identity/index.md), [Network and Transport](../books/b09-network/index.md), [Orientation and Program](../books/b00-orientation/index.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#56](https://github.com/WhalerMike/modernization-workbook/pull/56), [#58](https://github.com/WhalerMike/modernization-workbook/pull/58), [#59](https://github.com/WhalerMike/modernization-workbook/pull/59), [#60](https://github.com/WhalerMike/modernization-workbook/pull/60), [#61](https://github.com/WhalerMike/modernization-workbook/pull/61), [#63](https://github.com/WhalerMike/modernization-workbook/pull/63), [#65](https://github.com/WhalerMike/modernization-workbook/pull/65), [#71](https://github.com/WhalerMike/modernization-workbook/pull/71), [#75](https://github.com/WhalerMike/modernization-workbook/pull/75), [#79](https://github.com/WhalerMike/modernization-workbook/pull/79), [#80](https://github.com/WhalerMike/modernization-workbook/pull/80), [#85](https://github.com/WhalerMike/modernization-workbook/pull/85) |
 
 [Agree, disagree or send evidence on WD-023](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-023%3A+)
@@ -603,13 +608,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Restricted management everywhere; Unrestricted by default; restricted per unit |
-| **Choice** | Administrative units are unrestricted by default, and restricted management is chosen per unit. The overview book warns that restricted units cut members off from PIM, Lifecycle Workflows and access reviews. |
+| **Recommendation** | Administrative units are unrestricted by default, and restricted management is chosen per unit. The overview book warns that restricted units cut members off from PIM, Lifecycle Workflows and access reviews. |
 | **Rationale** | Recorded as a program decision in the identity book PR. The later overview book gives the access consequence. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Restricted management administrative units](https://learn.microsoft.com/entra/identity/role-based-access-control/admin-units-restricted-management); [Microsoft Learn, Administrative units in Microsoft Entra ID](https://learn.microsoft.com/entra/identity/role-based-access-control/administrative-units) |
 | **Pages affected** | [Chapter 05 — Delegation Without OUs](../books/b02-identity/05-delegation-without-ous.md), [The Transformation Arc](../books/b01-transformation-arc/index.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#56](https://github.com/WhalerMike/modernization-workbook/pull/56), [#75](https://github.com/WhalerMike/modernization-workbook/pull/75) |
 
 [Agree, disagree or send evidence on WD-024](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-024%3A+)
@@ -619,13 +624,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Reproduce them in the book; Keep them in the archive until a technical review |
-| **Choice** | Chapters are written governance-only or as detect-and-fix checklists. Read-only enumeration and AD CS assessment modules stay in the archive until they have had a technical review. |
+| **Recommendation** | Chapters are written governance-only or as detect-and-fix checklists. Read-only enumeration and AD CS assessment modules stay in the archive until they have had a technical review. |
 | **Rationale** | Pending technical review. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 07 — Read-Only Discovery](../books/b02-identity/07-read-only-discovery.md), [Chapter 03 — Hardening What Stays](../books/b07-pki/03-hardening-what-stays.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#56](https://github.com/WhalerMike/modernization-workbook/pull/56), [#63](https://github.com/WhalerMike/modernization-workbook/pull/63) |
 
 [Agree, disagree or send evidence on WD-025](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-025%3A+)
@@ -635,13 +640,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep the source CA-001 to CA-064 scheme; Use CA001 to CA017 from the identity book and add CA018 to CA038 |
-| **Choice** | The old scheme is retired with a mapping table. CA018 to CA038 add the CISA BOD 25-01 baseline. The admin sign-in from privileged workstations only gets its own block policy (CA025). CA017 requires an app protection policy only. |
+| **Recommendation** | The old scheme is retired with a mapping table. CA018 to CA038 add the CISA BOD 25-01 baseline. The admin sign-in from privileged workstations only gets its own block policy (CA025). CA017 requires an app protection policy only. |
 | **Rationale** | A grant policy scoped by a device filter does not apply on other devices, and the approved-client-app grant has been read-only since June 30, 2026. |
 | **Basis** | Workbook design |
 | **Sources** | [CISA, BOD 25-01 secure practices for cloud services](https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services); [CISA, BOD 25-01 required configurations](https://www.cisa.gov/resources-tools/services/bod-25-01-implementing-secure-practices-cloud-services-required-configurations); [CISA, ScubaGear Microsoft Entra ID secure configuration baseline](https://github.com/cisagov/ScubaGear/blob/main/PowerShell/ScubaGear/baselines/aad.md) |
 | **Pages affected** | [Chapter 07 — The Conditional Access Policy Library](../books/b04-access/07-the-conditional-access-policy-library.md), [Appendix A — Conditional Access Policy Templates](../books/b04-access/appendix-a-conditional-access-templates.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#59](https://github.com/WhalerMike/modernization-workbook/pull/59) |
 
 [Agree, disagree or send evidence on WD-026](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-026%3A+)
@@ -651,13 +656,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Cite a federal notice with an NTLM deadline; Treat 2027-04-01 as the program's own backstop |
-| **Choice** | The books say no external NTLM deadline exists. The date 2027-04-01 is the program's own backstop. The real 2027 dates are product support dates. |
+| **Recommendation** | The books say no external NTLM deadline exists. The date 2027-04-01 is the program's own backstop. The real 2027 dates are product support dates. |
 | **Rationale** | The cited federal notice does not exist. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Data Platform: SQL Server Identity](../books/b06-data-platform/index.md), [Devices and Endpoints](../books/b05-devices/index.md), [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Non-Person Identity: Zero Trust, SASE and Other Clouds](../books/guides/non-person-identity-zero-trust-sase.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#60](https://github.com/WhalerMike/modernization-workbook/pull/60), [#61](https://github.com/WhalerMike/modernization-workbook/pull/61) |
 
 [Agree, disagree or send evidence on WD-027](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-027%3A+)
@@ -667,13 +672,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | A subscription outside the GCC tenant; Commercial subscription in the GCC tenant |
-| **Choice** | The runbook uses a commercial subscription in the GCC tenant. |
+| **Recommendation** | The runbook uses a commercial subscription in the GCC tenant. |
 | **Rationale** | A GCC tenant's Entra ID is in the commercial cloud, and Entra authentication through Arc needs the subscription in that tenant. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, SQL Server enabled by Azure Arc overview](https://learn.microsoft.com/sql/sql-server/azure-arc/overview) |
 | **Pages affected** | [Data Platform: SQL Server Identity](../books/b06-data-platform/index.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#61](https://github.com/WhalerMike/modernization-workbook/pull/61) |
 
 [Agree, disagree or send evidence on WD-028](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-028%3A+)
@@ -683,13 +688,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Add a second lifecycle vendor; One lifecycle platform |
-| **Choice** | One vendor platform is the single lifecycle platform. No second certificate-lifecycle vendor is added. |
+| **Recommendation** | One vendor platform is the single lifecycle platform. No second certificate-lifecycle vendor is added. |
 | **Rationale** | Not stated in the PR. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [PKI and Certificates](../books/b07-pki/index.md), [Appendix C — Anatomy of the CLM Platform](../books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md) |
 | **Date** | 2026-10-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#63](https://github.com/WhalerMike/modernization-workbook/pull/63) |
 
 [Agree, disagree or send evidence on WD-029](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-029%3A+)
@@ -699,13 +704,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | No statement; A disclaimer on every page and every Word edition |
-| **Choice** | The site is named the Federal Modernization Workbook. A banner on every page, the footer and each Word title page say it is not an official federal publication and is independent technical analysis. |
+| **Recommendation** | The site is named the Federal Modernization Workbook. A banner on every page, the footer and each Word title page say it is not an official federal publication and is independent technical analysis. |
 | **Rationale** | Not stated in the PR beyond the wording of the disclaimer. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [The Workbook Books](../books/index.md), [Presentations](../presentations/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#5](https://github.com/WhalerMike/modernization-workbook/pull/5), [#68](https://github.com/WhalerMike/modernization-workbook/pull/68), [#69](https://github.com/WhalerMike/modernization-workbook/pull/69), [#85](https://github.com/WhalerMike/modernization-workbook/pull/85) |
 
 [Agree, disagree or send evidence on WD-030](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-030%3A+)
@@ -715,13 +720,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Publish every page; Publish only finished books, Presentations, site map and 404 |
-| **Choice** | Only completed books plus a Presentations page and a new home page are rendered. Everything else stays in the repository, unpublished, until the book that absorbs it exists. |
+| **Recommendation** | Only completed books plus a Presentations page and a new home page are rendered. Everything else stays in the repository, unpublished, until the book that absorbs it exists. |
 | **Rationale** | Not stated in the PR. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [The Workbook Books](../books/index.md), [Presentations](../presentations/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#67](https://github.com/WhalerMike/modernization-workbook/pull/67) |
 
 [Agree, disagree or send evidence on WD-031](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-031%3A+)
@@ -731,13 +736,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | OMB M-21-31 tiers and retention table; OMB M-26-14 requirements |
-| **Choice** | Books cite M-26-14 (May 22, 2026), which rescinded M-21-31. Tier and retention claims the new memo does not make were removed. Logs must be searchable for 6 months and retrievable for 1 year. |
+| **Recommendation** | Books cite M-26-14 (May 22, 2026), which rescinded M-21-31. Tier and retention claims the new memo does not make were removed. Logs must be searchable for 6 months and retrievable for 1 year. |
 | **Rationale** | M-26-14 rescinded M-21-31 effective immediately, and the books still presented the old tiers as current. |
 | **Basis** | External requirement |
 | **Sources** | [OMB, M-26-14 agency logging and network visibility](https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf); [OMB, M-21-31 investigative and remediation capabilities](https://www.whitehouse.gov/wp-content/uploads/2021/08/M-21-31-Improving-the-Federal-Governments-Investigative-and-Remediation-Capabilities-Related-to-Cybersecurity-Incidents.pdf) |
 | **Pages affected** | [DNS, DHCP and IPAM](../books/b08-ddi/index.md), [Network and Transport](../books/b09-network/index.md), [Identity and Directory](../books/b02-identity/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#70](https://github.com/WhalerMike/modernization-workbook/pull/70), [#71](https://github.com/WhalerMike/modernization-workbook/pull/71), [#75](https://github.com/WhalerMike/modernization-workbook/pull/75) |
 
 [Agree, disagree or send evidence on WD-032](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-032%3A+)
@@ -747,13 +752,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | No stated standard; Section 508 and WCAG 2.1 AA with captions on every narrated deck |
-| **Choice** | All decks pass an automated accessibility check run on every build (alt text, table headers, reading order, contrast, language). Narrated decks carry embedded closed captions plus a separate caption file. |
+| **Recommendation** | All decks pass an automated accessibility check run on every build (alt text, table headers, reading order, contrast, language). Narrated decks carry embedded closed captions plus a separate caption file. |
 | **Rationale** | Stated target: Section 508 and WCAG 2.1 AA. |
 | **Basis** | External requirement |
 | **Sources** | [GSA, Section508.gov](https://www.section508.gov/); [W3C, Web Content Accessibility Guidelines 2.1](https://www.w3.org/TR/WCAG21/) |
 | **Pages affected** | [Presentations](../presentations/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#74](https://github.com/WhalerMike/modernization-workbook/pull/74), [#81](https://github.com/WhalerMike/modernization-workbook/pull/81) |
 
 [Agree, disagree or send evidence on WD-033](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-033%3A+)
@@ -763,13 +768,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Each book defines its own use; One program-wide map; other books match or link it |
-| **Choice** | The HR-driven identity book carries the single map for users and devices. All other books, scripts and device filters match it. No slot has two meanings. |
+| **Recommendation** | The HR-driven identity book carries the single map for users and devices. All other books, scripts and device filters match it. No slot has two meanings. |
 | **Rationale** | The books disagreed; for example slot 10 was account type in two books and organization code in another. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 06 — The Canonical Workforce Identity Model](../books/b03-hr-identity/06-canonical-attribute-schema.md), [Access and Privilege](../books/b04-access/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#76](https://github.com/WhalerMike/modernization-workbook/pull/76) |
 
 [Agree, disagree or send evidence on WD-034](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-034%3A+)
@@ -779,13 +784,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Default theme; One house theme with link and label colors darkened to 4.5:1 |
-| **Choice** | All book pages, the books index and Presentations share one theme. Link and small-label colors are darkened to meet WCAG AA 4.5:1 contrast. The duplicate title heading is replaced by a hero header. |
+| **Recommendation** | All book pages, the books index and Presentations share one theme. Link and small-label colors are darkened to meet WCAG AA 4.5:1 contrast. The duplicate title heading is replaced by a hero header. |
 | **Rationale** | Not stated beyond the contrast target. |
 | **Basis** | External requirement |
 | **Sources** | [W3C, Web Content Accessibility Guidelines 2.1](https://www.w3.org/TR/WCAG21/) |
 | **Pages affected** | [The Workbook Books](../books/index.md), [Presentations](../presentations/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#82](https://github.com/WhalerMike/modernization-workbook/pull/82) |
 
 [Agree, disagree or send evidence on WD-035](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-035%3A+)
@@ -795,13 +800,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Word footnotes; Chapter endnotes in a Notes section |
-| **Choice** | Each chapter ends with a numbered Notes section, references are linked superscripts, and a source cited twice in a chapter is listed once. The web pages get a Notes heading. |
+| **Recommendation** | Each chapter ends with a numbered Notes section, references are linked superscripts, and a source cited twice in a chapter is listed once. The web pages get a Notes heading. |
 | **Rationale** | Not stated beyond the change itself; the PR says it moves footnotes to endnotes and shortens the bundles. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/bundle-filter.lua`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/bundle-filter.lua), [The Workbook Books](../books/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#83](https://github.com/WhalerMike/modernization-workbook/pull/83) |
 
 [Agree, disagree or send evidence on WD-036](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-036%3A+)
@@ -811,13 +816,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | A standalone companion guide outside the numbered books; Inside the closest numbered book (People) |
-| **Choice** | A standalone companion guide with its own Books-index section, which can move into the People book later |
+| **Recommendation** | A standalone companion guide with its own Books-index section, which can move into the People book later |
 | **Rationale** | The meetings guide is not tied to one book. The PR says it can move later. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Effective Meetings — Purpose, Agenda, Roles, and Follow-Through](../books/guides/effective-meetings.md), [The Workbook Books](../books/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#86](https://github.com/WhalerMike/modernization-workbook/pull/86) |
 
 [Agree, disagree or send evidence on WD-037](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-037%3A+)
@@ -827,13 +832,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Accept the critique as written; Check each claim against primary sources and apply only the fixes that hold up |
-| **Choice** | Each claim is checked on its own. Every factual change is researched independently and endnoted. Wording-only changes are logged as such in the chapter's verification file. |
+| **Recommendation** | Each claim is checked on its own. Every factual change is researched independently and endnoted. Wording-only changes are logged as such in the chapter's verification file. |
 | **Rationale** | In round 1, 137 critique claims were checked. 36 were wrong and 47 were already addressed, so only the verified fixes were applied. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [How This Workbook Knows What It Says](sources-and-verification.md), [Orientation and Program](../books/b00-orientation/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#87](https://github.com/WhalerMike/modernization-workbook/pull/87), [#89](https://github.com/WhalerMike/modernization-workbook/pull/89), [#106](https://github.com/WhalerMike/modernization-workbook/pull/106) |
 
 [Agree, disagree or send evidence on WD-038](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-038%3A+)
@@ -843,13 +848,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Present the program as federal policy; Say up front that it is guidance, not federal policy |
-| **Choice** | The orientation and arc books state early that the workbook is guidance, not federal policy |
+| **Recommendation** | The orientation and arc books state early that the workbook is guidance, not federal policy |
 | **Rationale** | Added after the external critique was checked claim by claim. No further reason is given in the PR. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 02 — How to Use This Workbook](../books/b00-orientation/02-how-to-use-this-workbook.md), [The Transformation Arc](../books/b01-transformation-arc/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#87](https://github.com/WhalerMike/modernization-workbook/pull/87) |
 
 [Agree, disagree or send evidence on WD-039](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-039%3A+)
@@ -859,13 +864,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave each chapter as written; Pick one cadence and one owner and align every chapter |
-| **Choice** | One answer everywhere. Contingency testing is a first-year tabletop, then an annual functional exercise with a restore. The CISO owns the supply chain strategy and the CIO approves the charter. The service desk verifies but never approves MFA or password resets. |
+| **Recommendation** | One answer everywhere. Contingency testing is a first-year tabletop, then an annual functional exercise with a restore. The CISO owns the supply chain strategy and the CIO approves the charter. The service desk verifies but never approves MFA or password resets. |
 | **Rationale** | The deck reviews found chapters that conflicted. Each was resolved to match the owner matrix in the book's governance chapter. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 06 — Contingency Planning and Business Continuity](../books/b14-compliance/06-contingency-and-continuity.md), [Chapter 03 — Intake, Triage and Routing](../books/b15-day2-operations/03-intake-triage-and-routing.md), [Chapter 10 — Who Owns Compliance](../books/b14-compliance/10-who-owns-compliance.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#87](https://github.com/WhalerMike/modernization-workbook/pull/87), [#99](https://github.com/WhalerMike/modernization-workbook/pull/99), [#101](https://github.com/WhalerMike/modernization-workbook/pull/101), [#103](https://github.com/WhalerMike/modernization-workbook/pull/103) |
 
 [Agree, disagree or send evidence on WD-040](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-040%3A+)
@@ -875,7 +880,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | The full speaker notes; A short spoken part that conveys the slide's intent |
-| **Choice** | Early decks voiced the speaker notes. |
+| **Recommendation** | Early decks voiced the speaker notes. |
 | **Rationale** | Replaced once the intent-first style was approved on a pilot. The PR does not frame it as a separate choice. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
@@ -892,13 +897,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep them live beside the book; Archive them and redirect the old URLs to the book |
-| **Choice** | Source pages and images used for a book are archived, with redirects to the new chapter |
+| **Recommendation** | Source pages and images used for a book are archived, with redirects to the new chapter |
 | **Rationale** | Not stated in the PR. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Archive](archive.md), [Security Operations and Telemetry](../books/b12-security-operations/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#91](https://github.com/WhalerMike/modernization-workbook/pull/91), [#102](https://github.com/WhalerMike/modernization-workbook/pull/102), [#104](https://github.com/WhalerMike/modernization-workbook/pull/104) |
 
 [Agree, disagree or send evidence on WD-042](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-042%3A+)
@@ -908,13 +913,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | FedRAMP remediation timeframes; BOD 26-04 for the agency; FedRAMP timeframes bind providers |
-| **Choice** | The agency's clock is BOD 26-04. FedRAMP timeframes and KSIs bind cloud providers, not agencies. Where an external clock is shorter or different in kind, it governs. |
+| **Recommendation** | The agency's clock is BOD 26-04. FedRAMP timeframes and KSIs bind cloud providers, not agencies. Where an external clock is shorter or different in kind, it governs. |
 | **Rationale** | Found when each book's claims were checked against primary sources. BOD 26-04 revoked BOD 22-01 and 19-02. |
 | **Basis** | External requirement |
 | **Sources** | [CISA, BOD 26-04 prioritizing security updates by risk](https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk); [CISA, BOD 26-04 implementation guidance](https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk); [FedRAMP, NTC-0014 response to BOD 26-04](https://www.fedramp.gov/notices/0014/) |
 | **Pages affected** | [Chapter 06 — Vulnerability Management](../books/b12-security-operations/06-vulnerability-management.md), [Chapter 02 — Day Two Is Where Compliance Lives or Dies](../books/b15-day2-operations/02-day-two-is-where-compliance-lives.md), [Chapter 10 — Operational Tempo: Ticket to Machine, Not Ticket to Human](../books/b13-governance/10-ticket-to-machine.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#91](https://github.com/WhalerMike/modernization-workbook/pull/91), [#96](https://github.com/WhalerMike/modernization-workbook/pull/96), [#97](https://github.com/WhalerMike/modernization-workbook/pull/97), [#100](https://github.com/WhalerMike/modernization-workbook/pull/100) |
 
 [Agree, disagree or send evidence on WD-043](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-043%3A+)
@@ -924,13 +929,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Manual re-checks by the editor; A weekly automated watcher over every cited URL and federal feeds |
-| **Choice** | A weekly workflow compares every cited source (Learn pages by ms.date, other HTML by text, PDFs by hash) and watches federal feeds. It opens one grouped issue only when something changed. |
+| **Recommendation** | A weekly workflow compares every cited source (Learn pages by ms.date, other HTML by text, PDFs by hash) and watches federal feeds. It opens one grouped issue only when something changed. |
 | **Rationale** | Not stated in the PR beyond the design. The book endnotes cite 1,766 unique sources, too many to re-check by hand. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/source_watch/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/source_watch/README.md), [`.github/workflows/source-watch.yml`](https://github.com/WhalerMike/modernization-workbook/blob/main/.github/workflows/source-watch.yml), [How This Workbook Knows What It Says](sources-and-verification.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#92](https://github.com/WhalerMike/modernization-workbook/pull/92), [#95](https://github.com/WhalerMike/modernization-workbook/pull/95), [#161](https://github.com/WhalerMike/modernization-workbook/pull/161) |
 
 [Agree, disagree or send evidence on WD-044](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-044%3A+)
@@ -940,13 +945,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Exclude them from every policy; Exclude them only from policies that block or restrict sign-in; report-only needs no exclusion |
-| **Choice** | Excluded from policies that block or restrict sign-in. Report-only policies need no exclusion. |
+| **Recommendation** | Excluded from policies that block or restrict sign-in. Report-only policies need no exclusion. |
 | **Rationale** | Made consistent across the training and access books and newly endnoted to Microsoft Learn. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Manage emergency access admin accounts](https://learn.microsoft.com/entra/identity/role-based-access-control/security-emergency-access); [Microsoft Learn, Plan a Conditional Access deployment](https://learn.microsoft.com/entra/identity/conditional-access/plan-conditional-access) |
 | **Pages affected** | [Chapter 06 — Vendor Training and Lab Environments](../books/b16-people/06-vendor-training-and-labs.md), [Access and Privilege](../books/b04-access/index.md) |
 | **Date** | 2026-10-21 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#103](https://github.com/WhalerMike/modernization-workbook/pull/103) |
 
 [Agree, disagree or send evidence on WD-045](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-045%3A+)
@@ -956,13 +961,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Automatic turn off on detection; A person turns off it once the orphan is confirmed |
-| **Choice** | A person turns off the agent after confirmation. A sponsor must be an agency employee, and a contractor may be the technical owner. Retiring one agent is the sponsor's decision and retiring a whole system is the system owner's. No production access before an authorization covers it. |
+| **Recommendation** | A person turns off the agent after confirmation. A sponsor must be an agency employee, and a contractor may be the technical owner. Retiring one agent is the sponsor's decision and retiring a whole system is the system owner's. No production access before an authorization covers it. |
 | **Rationale** | Aligned the lifecycle chapter, the deck and the ownership matrix after the deck review. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 05 — Owners, Sponsors and the AI Identity Lifecycle](../books/b17-ai-identity/05-owners-sponsors-and-lifecycle.md), [Chapter 08 — Who Owns AI Identity Governance](../books/b17-ai-identity/08-who-owns-ai-identity.md) |
 | **Date** | 2026-10-22 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#105](https://github.com/WhalerMike/modernization-workbook/pull/105) |
 
 [Agree, disagree or send evidence on WD-046](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-046%3A+)
@@ -972,13 +977,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | No minimum; At least a week |
-| **Choice** | Report-only for at least a week before enforcement |
+| **Recommendation** | Report-only for at least a week before enforcement |
 | **Rationale** | One of ten cross-chapter fixes in the orientation book. No separate reason is given. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Conditional Access report-only mode](https://learn.microsoft.com/entra/identity/conditional-access/concept-conditional-access-report-only); [Microsoft Learn, Plan a Conditional Access deployment, deploy policies](https://learn.microsoft.com/entra/identity/conditional-access/plan-conditional-access#deploy-conditional-access-policies) |
 | **Pages affected** | [Chapter 09 — Design, Pilot and Rollout](../books/b00-orientation/09-design-pilot-and-rollout.md) |
 | **Date** | 2026-10-22 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#106](https://github.com/WhalerMike/modernization-workbook/pull/106) |
 
 [Agree, disagree or send evidence on WD-047](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-047%3A+)
@@ -988,7 +993,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Straight into the books; A separate Research area with visible review status |
-| **Choice** | A Research area labeled on every page. Statuses are Draft, In review, Proved and Published. Types are explainer, product deep dive and implementation guide. Research stays out of the book tables, metrics and Word bundles. |
+| **Recommendation** | A Research area labeled on every page. Statuses are Draft, In review, Proved and Published. Types are explainer, product deep dive and implementation guide. Research stays out of the book tables, metrics and Word bundles. |
 | **Rationale** | Items are published for review before they join the books. Each page states it is not part of the books and not endorsed by any agency. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
@@ -1005,7 +1010,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | On the first book reference of every slide; Once per deck |
-| **Choice** | The first book reference on each slide was voiced with the workbook's full name. |
+| **Recommendation** | The first book reference on each slide was voiced with the workbook's full name. |
 | **Rationale** | Reversed the next day when narration was rewritten. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
@@ -1022,13 +1027,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Cover every federal framework that touches identity; State the scope: internal workforce identity in; public-facing services out; intranet accessibility rules and Section 508 still apply |
-| **Choice** | Public services and Login.gov are out of scope. IDEA section 3(c) intranets and Section 508 still apply. A funding and acquisition appendix ties the program's artifacts to the investment record. |
+| **Recommendation** | Public services and Login.gov are out of scope. IDEA section 3(c) intranets and Section 508 still apply. A funding and acquisition appendix ties the program's artifacts to the investment record. |
 | **Rationale** | Closes the gaps listed in the Federal Framework Crosswalk. Each added sentence is endnoted to a primary source checked on October 23, 2026. |
 | **Basis** | External requirement |
 | **Sources** | [OMB, M-26-18 scaling Login.gov for public services](https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf); [OMB, M-23-22 digital-first public experience](https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf); [Access Board, ICT standards under Section 508](https://www.access-board.gov/ict/) |
 | **Pages affected** | [Chapter 02 — How to Use This Workbook](../books/b00-orientation/02-how-to-use-this-workbook.md), [Appendix C — Funding and Acquiring the Program](../books/b00-orientation/appendix-c-funding-and-acquisition.md) |
 | **Date** | 2026-10-23 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#112](https://github.com/WhalerMike/modernization-workbook/pull/112), [#113](https://github.com/WhalerMike/modernization-workbook/pull/113), [#114](https://github.com/WhalerMike/modernization-workbook/pull/114) |
 
 [Agree, disagree or send evidence on WD-050](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-050%3A+)
@@ -1038,13 +1043,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave wide tables to overflow; Balance columns, switch to landscape, use 10 pt table text, and carry diagrams as vectors |
-| **Choice** | Wide or crowded tables go landscape automatically with a 10 pt table style. Diagrams are embedded as SVG with a PNG fallback. Phones get tables as labelled cards. Every Word edition gets a chapter header and a page-numbered footer. The site builds no PDF; browser print is the PDF route. |
+| **Recommendation** | Wide or crowded tables go landscape automatically with a 10 pt table style. Diagrams are embedded as SVG with a PNG fallback. Phones get tables as labelled cards. Every Word edition gets a chapter header and a page-numbered footer. The site builds no PDF; browser print is the PDF route. |
 | **Rationale** | The PR reports the PKI bundle fell from 171 to 162 pages and landscape pages from 23 to 16, with no mid-word breaks. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`assets/landscape.lua`](https://github.com/WhalerMike/modernization-workbook/blob/main/assets/landscape.lua), [`assets/fmw-theme.scss`](https://github.com/WhalerMike/modernization-workbook/blob/main/assets/fmw-theme.scss), [Downloads](../downloads.md) |
 | **Date** | 2026-10-23 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#113](https://github.com/WhalerMike/modernization-workbook/pull/113), [#116](https://github.com/WhalerMike/modernization-workbook/pull/116), [#118](https://github.com/WhalerMike/modernization-workbook/pull/118), [#119](https://github.com/WhalerMike/modernization-workbook/pull/119) |
 
 [Agree, disagree or send evidence on WD-051](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-051%3A+)
@@ -1054,13 +1059,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Each book handles its own certificates; Every book gets a certificates section mapped to the PKI book's classes, issuers and renewal engines |
-| **Choice** | 17 books gain a Certificates in this book section with a diagram. The PKI book makes the issuer decision. Monitoring covers three renewal engines, not one, and there is no single replacement CA. |
+| **Recommendation** | 17 books gain a Certificates in this book section with a diagram. The PKI book makes the issuer decision. Monitoring covers three renewal engines, not one, and there is no single replacement CA. |
 | **Rationale** | Conflicts with the PKI book were fixed without cutting content. The CLM platform appendix is linked from every section. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Appendix C — Anatomy of the CLM Platform](../books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md), [Chapter 10 — Retirement, Steady State and Measuring Success](../books/b00-orientation/10-retirement-steady-state-and-success.md) |
 | **Date** | 2026-10-23 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#115](https://github.com/WhalerMike/modernization-workbook/pull/115), [#117](https://github.com/WhalerMike/modernization-workbook/pull/117) |
 
 [Agree, disagree or send evidence on WD-052](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-052%3A+)
@@ -1070,13 +1075,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | The full speaker notes; One short conversational part per slide: the slide's purpose and one or two highpoints, then a lead-in to the next slide |
-| **Choice** | Intent-first narration kept in a narration file per deck. Notes keep the full detail and sources for presenters and are no longer read aloud. The build stops if a title no longer matches its slide. Applied to all book, executive, technical and research decks. |
+| **Recommendation** | Intent-first narration kept in a narration file per deck. Notes keep the full detail and sources for presenters and are no longer read aloud. The build stops if a title no longer matches its slide. Applied to all book, executive, technical and research decks. |
 | **Rationale** | Narrated editions now run 8 to 24 minutes instead of 25 to 72, so each still fits the briefing slot. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Presentations](../presentations/index.md) |
 | **Date** | 2026-10-23 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#115](https://github.com/WhalerMike/modernization-workbook/pull/115), [#121](https://github.com/WhalerMike/modernization-workbook/pull/121), [#123](https://github.com/WhalerMike/modernization-workbook/pull/123), [#124](https://github.com/WhalerMike/modernization-workbook/pull/124), [#125](https://github.com/WhalerMike/modernization-workbook/pull/125) |
 
 [Agree, disagree or send evidence on WD-053](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-053%3A+)
@@ -1086,13 +1091,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | On every slide; Once per deck, on slide 1 |
-| **Choice** | The workbook is named once per deck, on slide 1 |
+| **Recommendation** | The workbook is named once per deck, on slide 1 |
 | **Rationale** | Part of the intent-first rewrite. No separate reason is given. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Presentations](../presentations/index.md) |
 | **Date** | 2026-10-23 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#121](https://github.com/WhalerMike/modernization-workbook/pull/121) |
 
 [Agree, disagree or send evidence on WD-054](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-054%3A+)
@@ -1102,13 +1107,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | The live-talk length only; Both the live and the narrated length |
-| **Choice** | Labels give both, such as about 30 minutes live and 22 narrated. Narrated lengths come from the caption track. |
+| **Recommendation** | Labels give both, such as about 30 minutes live and 22 narrated. Narrated lengths come from the caption track. |
 | **Rationale** | Intent-first narration made the narrated editions shorter than the live talks. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Presentations](../presentations/index.md), [Network and Transport](../books/b09-network/index.md) |
 | **Date** | 2026-10-23 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#126](https://github.com/WhalerMike/modernization-workbook/pull/126) |
 
 [Agree, disagree or send evidence on WD-055](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-055%3A+)
@@ -1118,13 +1123,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Start from the books index; A Start Here page and a short narrated series that leads with a four-week Phase 0 pre-flight and no vendor decision |
-| **Choice** | A Start Here page plus a four-episode series of about 6 minutes each. The case rests on identity, the ask is Phase 0, and the finish line is Gate G1. Local numbers and the shape of the ask are labeled design guidance, and the page stays agency-neutral. |
+| **Recommendation** | A Start Here page plus a four-episode series of about 6 minutes each. The case rests on identity, the ask is Phase 0, and the finish line is Gate G1. Local numbers and the shape of the ask are labeled design guidance, and the page stays agency-neutral. |
 | **Rationale** | Four reasons are given: external clocks, every decision rests on identity, the HR side is being rebuilt anyway, and the access risk is already carried. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Start Here](../start-here.md), [Presentations](../presentations/index.md) |
 | **Date** | 2026-10-23 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#131](https://github.com/WhalerMike/modernization-workbook/pull/131), [#134](https://github.com/WhalerMike/modernization-workbook/pull/134) |
 
 [Agree, disagree or send evidence on WD-056](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-056%3A+)
@@ -1134,13 +1139,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Vendor-neutral only; Vendor-named research pages labeled as an example, not a recommendation |
-| **Choice** | The books stay vendor-neutral. Vendor-named companions live in Research, are labeled as an example or implementation guide, and say they are not an endorsement. |
+| **Recommendation** | The books stay vendor-neutral. Vendor-named companions live in Research, are labeled as an example or implementation guide, and say they are not an endorsement. |
 | **Rationale** | The ticket-to-machine example sits beside the vendor-neutral appendix and states it is an example, not a recommendation. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Ticket-to-Machine on ServiceNow and SailPoint: An Example Implementation Guide](../books/guides/ttm-servicenow-sailpoint.md), [Appendix B — Ticket-to-Machine Reference](../books/b13-governance/appendix-b-ticket-to-machine-reference.md), [Research has moved](../research/index.md) |
 | **Date** | 2026-10-24 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#107](https://github.com/WhalerMike/modernization-workbook/pull/107), [#137](https://github.com/WhalerMike/modernization-workbook/pull/137), [#138](https://github.com/WhalerMike/modernization-workbook/pull/138), [#143](https://github.com/WhalerMike/modernization-workbook/pull/143) |
 | **Note** | Research was retired by [WD-103](#wd-103), so the vendor-named companions no longer live there: each now sits in Guides, Training, Reference, Evaluations or Explainers by type, still labeled as an example and not an endorsement. |
 
@@ -1151,13 +1156,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | When the ticket or provisioning status says complete; Only when evidence is read back from the system of record |
-| **Choice** | A verifier closes a record only on evidence read back from the identity platform. Otherwise it reopens the record, with a grace period for aggregation lag. A completed provisioning event never closes a record by itself. |
+| **Recommendation** | A verifier closes a record only on evidence read back from the identity platform. Otherwise it reopens the record, with a grace period for aggregation lag. A completed provisioning event never closes a record by itself. |
 | **Rationale** | Closes gap 1 in the example: a ticket status is not a re-read. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Integrating ServiceNow and SailPoint: An Implementation Example (Pass 1)](../books/guides/snow-sailpoint-integration-kit.md), [Ticket-to-Machine on ServiceNow and SailPoint: An Example Implementation Guide](../books/guides/ttm-servicenow-sailpoint.md) |
 | **Date** | 2026-10-24 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#137](https://github.com/WhalerMike/modernization-workbook/pull/137), [#139](https://github.com/WhalerMike/modernization-workbook/pull/139) |
 
 [Agree, disagree or send evidence on WD-058](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-058%3A+)
@@ -1167,13 +1172,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Email can approve or close requests; Email starts intake only, as an option |
-| **Choice** | Email never approves, verifies a person or closes a record |
+| **Recommendation** | Email never approves, verifies a person or closes a record |
 | **Rationale** | Follows the day-two operations chapter on intake. Plan only, no code. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Integrating ServiceNow and SailPoint: An Implementation Example (Pass 1)](../books/guides/snow-sailpoint-integration-kit.md), [Chapter 03 — Intake, Triage and Routing](../books/b15-day2-operations/03-intake-triage-and-routing.md) |
 | **Date** | 2026-10-24 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#141](https://github.com/WhalerMike/modernization-workbook/pull/141) |
 
 [Agree, disagree or send evidence on WD-059](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-059%3A+)
@@ -1183,13 +1188,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Build first, harden afterward; Meet the emergency directive and the hunt and hardening steps first |
-| **Choice** | Compliance with ED 26-03 and its hunt and hardening steps comes before the fabric carries traffic, at the fixed-release floor for each software train. The default is a government-hosted controller (FedRAMP Moderate), with on-premises for High or isolated systems. Hosting does not remove the agency's obligations. |
+| **Recommendation** | Compliance with ED 26-03 and its hunt and hardening steps comes before the fabric carries traffic, at the fixed-release floor for each software train. The default is a government-hosted controller (FedRAMP Moderate), with on-premises for High or isolated systems. Hosting does not remove the agency's obligations. |
 | **Rationale** | Nine Catalyst SD-WAN vulnerabilities appear in the known-exploited catalog in 2026. |
 | **Basis** | External requirement |
 | **Sources** | [CISA, ED 26-03 mitigate vulnerabilities in Cisco SD-WAN](https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems); [CISA, ED 26-03 supplemental hunt and hardening guidance](https://www.cisa.gov/news-events/directives/supplemental-direction-ed-26-03-hunt-and-hardening-guidance-cisco-sd-wan-systems) |
 | **Pages affected** | [Building *Network and Transport*'s SD-WAN Design on Cisco Catalyst SD-WAN](../books/guides/cisco-sdwan-implementation.md), [Chapter 05 — SD-WAN, SASE and Governed-Path Transport](../books/b09-network/05-sd-wan-sase-and-governed-transport.md) |
 | **Date** | 2026-10-24 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#143](https://github.com/WhalerMike/modernization-workbook/pull/143), [#144](https://github.com/WhalerMike/modernization-workbook/pull/144) |
 
 [Agree, disagree or send evidence on WD-060](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-060%3A+)
@@ -1199,13 +1204,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | White navbar; Black navbar with white text |
-| **Choice** | Black top bar with white text, and black headers with white text on section landing pages. Chapters and research pages keep a light header. |
+| **Recommendation** | Black top bar with white text, and black headers with white text on section landing pages. Chapters and research pages keep a light header. |
 | **Rationale** | Not stated in the PR beyond restoring the earlier look. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`assets/fmw-theme.scss`](https://github.com/WhalerMike/modernization-workbook/blob/main/assets/fmw-theme.scss), [`assets/fmw-hero.lua`](https://github.com/WhalerMike/modernization-workbook/blob/main/assets/fmw-hero.lua) |
 | **Date** | 2026-10-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#111](https://github.com/WhalerMike/modernization-workbook/pull/111), [#147](https://github.com/WhalerMike/modernization-workbook/pull/147) |
 
 [Agree, disagree or send evidence on WD-061](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-061%3A+)
@@ -1215,13 +1220,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Commit them to the repo or site; Host them on a release and stream them into the site |
-| **Choice** | MP4s stay out of the repo (one Start Here video was the explicit exception) and stream from a release. The site publishes only captions and a manifest so players can load same-origin tracks. |
+| **Recommendation** | MP4s stay out of the repo (one Start Here video was the explicit exception) and stream from a release. The site publishes only captions and a manifest so players can load same-origin tracks. |
 | **Rationale** | The MP4s total about 12 GB, too big for the site host. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Videos](../presentations/watch.md), [Presentations](../presentations/index.md), [Start Here](../start-here.md) |
 | **Date** | 2026-10-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#133](https://github.com/WhalerMike/modernization-workbook/pull/133), [#134](https://github.com/WhalerMike/modernization-workbook/pull/134), [#153](https://github.com/WhalerMike/modernization-workbook/pull/153) |
 
 [Agree, disagree or send evidence on WD-062](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-062%3A+)
@@ -1231,13 +1236,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Prose schedules; Sample plans generated from data, with a computed critical path, float, decision points and gates |
-| **Choice** | A Projects section of sample plans built from the books. Each shows the critical path, near-critical items, decide-by weeks and gates. Downloads are Microsoft Project XML and CSV, then Azure Boards and Jira imports. |
+| **Recommendation** | A Projects section of sample plans built from the books. Each shows the critical path, near-critical items, decide-by weeks and gates. Downloads are Microsoft Project XML and CSV, then Azure Boards and Jira imports. |
 | **Rationale** | The plans are generated by a script, so the pages and downloads stay in step and can be checked. |
 | **Basis** | Workbook design |
 | **Sources** | <https://learn.microsoft.com/azure/devops/boards/queries/import-work-items-from-csv> |
 | **Pages affected** | [Projects](../project-plans/index.md), [Program Master Schedule: Phases 0 to 5 and Gates G0 to G5](../project-plans/program-master-schedule.md) |
 | **Date** | 2026-10-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#150](https://github.com/WhalerMike/modernization-workbook/pull/150), [#151](https://github.com/WhalerMike/modernization-workbook/pull/151), [#154](https://github.com/WhalerMike/modernization-workbook/pull/154), [#155](https://github.com/WhalerMike/modernization-workbook/pull/155), [#158](https://github.com/WhalerMike/modernization-workbook/pull/158) |
 
 [Agree, disagree or send evidence on WD-063](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-063%3A+)
@@ -1247,13 +1252,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Change the plan to match each book; Change the books so they agree |
-| **Choice** | Division waves act as the rings for each co-management workload. The full control assessment is at least annual (the statutory floor) with a quarterly evidence-quality review. The one-role pilot is the minimum, and gate G2 checks every pilot administrator. |
+| **Recommendation** | Division waves act as the rings for each co-management workload. The full control assessment is at least annual (the statutory floor) with a quarterly evidence-quality review. The one-role pilot is the minimum, and gate G2 checks every pilot administrator. |
 | **Rationale** | Each book chapter and its ledger were updated. The program plan was left unchanged. |
 | **Basis** | Workbook design |
 | **Sources** | [FISMA 2014, 44 U.S.C. 3554 agency responsibilities](https://www.law.cornell.edu/uscode/text/44/3554); [NIST, SP 800-137 information security continuous monitoring](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-137.pdf) |
 | **Pages affected** | [Chapter 12 — Governance at Scale and the Continuous-Monitoring Program](../books/b13-governance/12-governance-at-scale.md), [Chapter 08 — GPO to Intune Policy Migration](../books/b05-devices/08-gpo-to-intune-policy-migration.md), [Chapter 09 — Design, Pilot and Rollout](../books/b00-orientation/09-design-pilot-and-rollout.md) |
 | **Date** | 2026-10-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#156](https://github.com/WhalerMike/modernization-workbook/pull/156) |
 
 [Agree, disagree or send evidence on WD-064](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-064%3A+)
@@ -1263,13 +1268,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Allow them and retire later; Ask of every add or change whether it creates an AD dependency; a yes needs an approved, dated exception |
-| **Choice** | From G0 every change is screened for domain joins, Kerberos, NTLM or LDAP, service accounts, GPOs, AD groups, AD-integrated DNS, trusts and AD CS templates. A yes is an exception approved by the authorizing official, with an end date and the Entra alternative considered. Drift checks flag unexplained new AD objects. G0 also records a provisional end state: AD retired, or a dated Kerberos island for named workloads. |
+| **Recommendation** | From G0 every change is screened for domain joins, Kerberos, NTLM or LDAP, service accounts, GPOs, AD groups, AD-integrated DNS, trusts and AD CS templates. A yes is an exception approved by the authorizing official, with an end date and the Entra alternative considered. Drift checks flag unexplained new AD objects. G0 also records a provisional end state: AD retired, or a dated Kerberos island for named workloads. |
 | **Rationale** | Adopts two points from Microsoft's road-to-the-cloud guidance. The vendor article that prompted the change is not cited. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Road to the cloud: implement a cloud-first approach](https://learn.microsoft.com/entra/architecture/road-to-the-cloud-implement); [Microsoft Learn, Road to the cloud: transformation posture](https://learn.microsoft.com/entra/architecture/road-to-the-cloud-posture) |
 | **Pages affected** | [Chapter 04 — Change Control and Provenance](../books/b13-governance/04-change-control-and-provenance.md), [Chapter 12 — The Migration Roadmap](../books/b01-transformation-arc/12-migration-roadmap.md), [Chapter 08 — Pre-Flight: Platform and Assessment](../books/b00-orientation/08-pre-flight-and-assessment.md) |
 | **Date** | 2026-10-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#159](https://github.com/WhalerMike/modernization-workbook/pull/159) |
 
 [Agree, disagree or send evidence on WD-065](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-065%3A+)
@@ -1279,13 +1284,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | The newest tool release; The directive's published page until it is updated |
-| **Choice** | The books keep the directive's policy IDs and note the tool's renumbered ID beside them. The published page governs until it is updated. The assessment chapters are re-based on ScubaGear 2.0.0, and counts from the older release stay labeled as such. |
+| **Recommendation** | The books keep the directive's policy IDs and note the tool's renumbered ID beside them. The published page governs until it is updated. The assessment chapters are re-based on ScubaGear 2.0.0, and counts from the older release stay labeled as such. |
 | **Rationale** | The books were right against their source. The tool renumbered the same policy, and a crosswalk that called the books out of date was corrected. |
 | **Basis** | Workbook design |
 | **Sources** | [CISA, BOD 25-01 secure practices for cloud services](https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services); [CISA, ScubaGear Entra ID baseline, release 2.0.0](https://github.com/cisagov/ScubaGear/blob/v2.0.0/PowerShell/ScubaGear/baselines/aad.md); [CISA, ScubaGear README, release 2.0.0](https://github.com/cisagov/ScubaGear/blob/v2.0.0/README.md) |
 | **Pages affected** | [Chapter 04 — SCuBA and BOD 25-01](../books/b11-zero-trust/04-scuba-and-bod-25-01.md), [Chapter 05 — ScubaGear and Microsoft's Zero Trust Assessment](../books/b11-zero-trust/05-two-assessment-tools.md), [Access and Privilege](../books/b04-access/index.md) |
 | **Date** | 2026-10-26 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#152](https://github.com/WhalerMike/modernization-workbook/pull/152), [#161](https://github.com/WhalerMike/modernization-workbook/pull/161), [#162](https://github.com/WhalerMike/modernization-workbook/pull/162) |
 
 [Agree, disagree or send evidence on WD-066](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-066%3A+)
@@ -1295,13 +1300,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Scripts may change state if the reader opts in; Assessment kits are read-only, tested against fixtures, and labeled illustrative |
-| **Choice** | Kits are labeled illustrative and not proven against a live estate. The Start Kit is read-only. An automated test fails on any state-changing verb, file write outside the output path, or non-SELECT query. |
+| **Recommendation** | Kits are labeled illustrative and not proven against a live estate. The Start Kit is read-only. An automated test fails on any state-changing verb, file write outside the output path, or non-SELECT query. |
 | **Rationale** | Not stated in the PR beyond the safety design. Packaging found three defects in printed code, which were fixed in place and logged. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`examples/start-kit/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/start-kit/README.md), [Identity and Directory](../books/b02-identity/index.md), [Downloads](../downloads.md) |
 | **Date** | 2026-10-27 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#139](https://github.com/WhalerMike/modernization-workbook/pull/139), [#164](https://github.com/WhalerMike/modernization-workbook/pull/164), [#165](https://github.com/WhalerMike/modernization-workbook/pull/165), [#169](https://github.com/WhalerMike/modernization-workbook/pull/169) |
 
 [Agree, disagree or send evidence on WD-067](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-067%3A+)
@@ -1311,13 +1316,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Commit the zip to the repo; Release assets with a SHA-256, one Downloads tab listing everything |
-| **Choice** | The Help Desk Kit ships as a versioned release asset with its SHA-256 on the page. The Start Kit zip is rebuilt reproducibly on every deploy. One Downloads tab lists kits, Word editions and videos. |
+| **Recommendation** | The Help Desk Kit ships as a versioned release asset with its SHA-256 on the page. The Start Kit zip is rebuilt reproducibly on every deploy. One Downloads tab lists kits, Word editions and videos. |
 | **Rationale** | Hashes were checked against a fresh download, and the build is byte-identical for the same commit. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Downloads](../downloads.md), [Compliance Automation and Day-2 Operations](../books/b15-day2-operations/index.md) |
 | **Date** | 2026-10-27 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#164](https://github.com/WhalerMike/modernization-workbook/pull/164), [#166](https://github.com/WhalerMike/modernization-workbook/pull/166), [#167](https://github.com/WhalerMike/modernization-workbook/pull/167), [#168](https://github.com/WhalerMike/modernization-workbook/pull/168), [#170](https://github.com/WhalerMike/modernization-workbook/pull/170) |
 
 [Agree, disagree or send evidence on WD-068](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-068%3A+)
@@ -1327,13 +1332,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Only the checks already listed; Unconstrained Kerberos delegation in AD, and tenant-wide delegated consent in Entra |
-| **Choice** | The Start Kit reports unconstrained and constrained delegation, marking SQL Server accounts and privileged users who can be delegated. The Help Desk Kit reports apps consented to act as every user. |
+| **Recommendation** | The Start Kit reports unconstrained and constrained delegation, marking SQL Server accounts and privileged users who can be delegated. The Help Desk Kit reports apps consented to act as every user. |
 | **Rationale** | Entra has no Kerberos delegation, so tenant-wide delegated consent is its counterpart. Both stay read-only. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`examples/start-kit/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/start-kit/README.md), [Downloads](../downloads.md) |
 | **Date** | 2026-10-27 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#169](https://github.com/WhalerMike/modernization-workbook/pull/169), [#170](https://github.com/WhalerMike/modernization-workbook/pull/170) |
 
 [Agree, disagree or send evidence on WD-069](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-069%3A+)
@@ -1343,13 +1348,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | A rewrite program; A portfolio decision with six dispositions: retire, retain, rehost, replatform, refactor, rebuild |
-| **Choice** | Application modernization is a portfolio decision. The target reference architecture is Java 25 LTS, Spring Boot 4.1, React 19, OCI containers and the strangler fig pattern, shown by a runnable reference implementation. |
+| **Recommendation** | Application modernization is a portfolio decision. The target reference architecture is Java 25 LTS, Spring Boot 4.1, React 19, OCI containers and the strangler fig pattern, shown by a runnable reference implementation. |
 | **Rationale** | Not stated in the PR beyond the chapter framing. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Application Modernization](../books/b18-application-modernization/index.md), [Chapter 02 — Triaging the Portfolio](../books/b18-application-modernization/02-triaging-the-portfolio.md), [Chapter 03 — The Target Reference Architecture](../books/b18-application-modernization/03-the-target-reference-architecture.md) |
 | **Date** | 2026-10-28 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#173](https://github.com/WhalerMike/modernization-workbook/pull/173) |
 
 [Agree, disagree or send evidence on WD-070](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-070%3A+)
@@ -1359,13 +1364,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Commit .txt copies of scripts; Build a .txt copy beside every code file in the zip at build time |
-| **Choice** | The build adds a .txt copy of every script, code, configuration and data file to each kit zip. The copies are never committed, and a name collision fails the build. |
+| **Recommendation** | The build adds a .txt copy of every script, code, configuration and data file to each kit zip. The copies are never committed, and a name collision fails the build. |
 | **Rationale** | Microsoft 365 Copilot and some mail systems do not accept .ps1 or .py attachments. Build-time copies cannot drift from the originals. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/build_start_kit_zip.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/build_start_kit_zip.py), [Downloads](../downloads.md), [`examples/copilot-agent-pack/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/copilot-agent-pack/README.md) |
 | **Date** | 2026-10-28 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#175](https://github.com/WhalerMike/modernization-workbook/pull/175), [#176](https://github.com/WhalerMike/modernization-workbook/pull/176) |
 
 [Agree, disagree or send evidence on WD-071](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-071%3A+)
@@ -1375,13 +1380,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Accept estimates; Count round trips from packet captures, SQL connection polling or a named measuring tool, and refuse estimates |
-| **Choice** | The Start Kit gate passes an application only when every transaction is Reduced or WithinBudget. Estimates are refused and flagged. The kit never captures traffic. |
+| **Recommendation** | The Start Kit gate passes an application only when every transaction is Reduced or WithinBudget. Estimates are refused and flagged. The kit never captures traffic. |
 | **Rationale** | The arc chapters make 'profiled and reduced' a required check before a separation is approved. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`examples/start-kit/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/start-kit/README.md), [Chapter 10 — Analyzing the Estate](../books/b01-transformation-arc/10-analyzing-the-estate.md) |
 | **Date** | 2026-10-29 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#179](https://github.com/WhalerMike/modernization-workbook/pull/179) |
 
 [Agree, disagree or send evidence on WD-072](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-072%3A+)
@@ -1391,13 +1396,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Record contractors as contingent workers in the HR platform now; An agency-owned contractor system of record now; contingent workers later as a source swap |
-| **Choice** | Use an agency-owned contractor system of record now. Move to HR contingent workers later, only after the program office confirms scope, licensing and privacy. The pipeline enforces the end date. |
+| **Recommendation** | Use an agency-owned contractor system of record now. Move to HR contingent workers later, only after the program office confirms scope, licensing and privacy. The pipeline enforces the end date. |
 | **Rationale** | The HR 2.0 stated scope is civilian employees only, and the platform's projected end date has no effect on processing. |
 | **Basis** | Workbook design |
 | **Sources** | [FAR, 52.204-9 PIV of contractor personnel](https://www.acquisition.gov/far/52.204-9); [NIST, FIPS 201-3 PIV of federal employees and contractors](https://csrc.nist.gov/pubs/fips/201-3/final); [GSA, Identity Lifecycle Management Playbook](https://www.idmanagement.gov/playbooks/ilm/) |
 | **Pages affected** | [Contractors as Oracle Contingent Workers: Choosing the Contractor Source of Truth](../evaluations/oracle-contingent-worker-contractor-source.md), [Chapter 09 — Credentials and Certificates Across Joiner, Mover, Leaver](../books/b03-hr-identity/09-credentials-and-certificates.md) |
 | **Date** | 2026-10-29 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#181](https://github.com/WhalerMike/modernization-workbook/pull/181), [#194](https://github.com/WhalerMike/modernization-workbook/pull/194) |
 
 [Agree, disagree or send evidence on WD-073](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-073%3A+)
@@ -1407,13 +1412,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | One mixed series that moves between people and computers; Four tracks, each with its own source of truth |
-| **Choice** | Four tracks: HR for people, Intune for end-user devices, Azure Arc for servers, and non-person identities. Each has one source of truth and its own implementation guide. |
+| **Recommendation** | Four tracks: HR for people, Intune for end-user devices, Azure Arc for servers, and non-person identities. Each has one source of truth and its own implementation guide. |
 | **Rationale** | The material moved between HR-sourced people and computer-OU Group Policy without saying which population it was on. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Attribute-Driven Migration from Active Directory to Microsoft Entra ID](../books/guides/attribute-driven-migration.md), [Non-Person Identity Modernization: Service Accounts, Workload Identities and AI Agents](../project-plans/non-person-identity.md), [Attribute-Driven Migration: The Cross-Track Attribute Foundation](../project-plans/attribute-driven-migration.md) |
 | **Date** | 2026-10-29 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#187](https://github.com/WhalerMike/modernization-workbook/pull/187), [#191](https://github.com/WhalerMike/modernization-workbook/pull/191) |
 
 [Agree, disagree or send evidence on WD-074](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-074%3A+)
@@ -1423,13 +1428,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Render the full site on every PR (50 to 60 minutes); Three tiers: FULL, CHANGED and NONE, chosen by which files changed |
-| **Choice** | Small PRs render only the changed pages and check their links, footnotes, bundles and redirects. Build or layout changes trigger the full render. The deploy still renders the full site on every merge. Kit test suites also run in PR checks, and rendered pages are kept for 7 days. |
+| **Recommendation** | Small PRs render only the changed pages and check their links, footnotes, bundles and redirects. Build or layout changes trigger the full render. The deploy still renders the full site on every merge. Kit test suites also run in PR checks, and rendered pages are kept for 7 days. |
 | **Rationale** | Small PRs should not need a 50 to 60 minute full-site render. Kit tests had run only on one machine, so some platform claims were unchecked. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/check_changed.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/check_changed.py), [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md) |
 | **Date** | 2026-10-29 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#189](https://github.com/WhalerMike/modernization-workbook/pull/189), [#245](https://github.com/WhalerMike/modernization-workbook/pull/245), [#247](https://github.com/WhalerMike/modernization-workbook/pull/247) |
 
 [Agree, disagree or send evidence on WD-075](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-075%3A+)
@@ -1439,7 +1444,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Other hardening guides as the baseline; CISA SCuBA, NIST SP 800-53 Rev. 5 at Moderate, and CIS or vendor guidance |
-| **Choice** | The workbook is written for FedRAMP Moderate civilian agencies. Microsoft 365 and Google Workspace use CISA SCuBA and BOD 25-01. Hosts and network gear use CIS Benchmarks, the NIST National Checklist Program or vendor hardening guides. Items that apply only above Moderate stay as references labelled '(High only)'. |
+| **Recommendation** | The workbook is written for FedRAMP Moderate civilian agencies. Microsoft 365 and Google Workspace use CISA SCuBA and BOD 25-01. Hosts and network gear use CIS Benchmarks, the NIST National Checklist Program or vendor hardening guides. Items that apply only above Moderate stay as references labelled '(High only)'. |
 | **Rationale** | The audience is civilian Moderate agencies, so the configuration authority is CISA. |
 | **Basis** | Workbook design |
 | **Sources** | [CISA, BOD 25-01 secure practices for cloud services](https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services); [CISA, Secure Cloud Business Applications project](https://www.cisa.gov/resources-tools/services/secure-cloud-business-applications-scuba-project); [NIST, National Checklist Program](https://ncp.nist.gov/) |
@@ -1456,13 +1461,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | The card system's termination event; The contractor end date, with the card system as an input only |
-| **Choice** | The earliest end date wins, computed by the middleware. The end date starts the 18-hour clock. A card termination is a leaver input, and a reissue is not. No contractor record means no card. |
+| **Recommendation** | The earliest end date wins, computed by the middleware. The end date starts the 18-hour clock. A card termination is a leaver input, and a reissue is not. No contractor record means no card. |
 | **Rationale** | The PIV path is labelled design guidance, not yet validated, and PS-7(d) was checked against SP 800-53 Rev. 5. |
 | **Basis** | External requirement |
 | **Sources** | [NIST, FIPS 201-3 PIV of federal employees and contractors](https://csrc.nist.gov/pubs/fips/201-3/final); [NIST, SP 800-79-2 PIV card issuer authorization](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-79-2.pdf); [FAR, 52.204-9 PIV of contractor personnel](https://www.acquisition.gov/far/52.204-9) |
 | **Pages affected** | [Chapter 09 — Credentials and Certificates Across Joiner, Mover, Leaver](../books/b03-hr-identity/09-credentials-and-certificates.md), [Chapter 10 — From Attributes to Access](../books/b03-hr-identity/10-from-attributes-to-access.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#181](https://github.com/WhalerMike/modernization-workbook/pull/181), [#194](https://github.com/WhalerMike/modernization-workbook/pull/194), [#197](https://github.com/WhalerMike/modernization-workbook/pull/197) |
 
 [Agree, disagree or send evidence on WD-077](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-077%3A+)
@@ -1472,13 +1477,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Let several tools manage the same setting; One owning tool per setting and one patch owner per server, recorded as CMDB attributes |
-| **Choice** | Each setting has one config owner and each server one patch owner. Both are recorded in the CMDB and written as Arc tags. |
+| **Recommendation** | Each setting has one config owner and each server one patch owner. Both are recorded in the CMDB and written as Arc tags. |
 | **Rationale** | Update Manager only assesses servers that another tool patches, so patching needs a named owner. The patch-owner rule is labelled design guidance. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Ansible for Configuration Automation](../books/guides/ansible-configuration-automation.md), [Chapter 09 — Servers Under Azure Arc](../books/b05-devices/09-servers-under-azure-arc.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#182](https://github.com/WhalerMike/modernization-workbook/pull/182), [#204](https://github.com/WhalerMike/modernization-workbook/pull/204) |
 
 [Agree, disagree or send evidence on WD-078](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-078%3A+)
@@ -1488,13 +1493,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Rely on reviewers; An automated gate with a hashed term list, run on every PR and weekly |
-| **Choice** | A checker matches tracked files against salted hashes of banned terms and reports file and line only. It runs on PRs and weekly on main. Existing hits are excused by a shrink-only baseline. |
+| **Recommendation** | A checker matches tracked files against salted hashes of banned terms and reports file and line only. It runs on PRs and weekly on main. Existing hits are excused by a shrink-only baseline. |
 | **Rationale** | Logs and issues are public, so the terms are stored as hashes and not printed. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/check_neutrality.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/check_neutrality.py), [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#201](https://github.com/WhalerMike/modernization-workbook/pull/201), [#190](https://github.com/WhalerMike/modernization-workbook/pull/190) |
 
 [Agree, disagree or send evidence on WD-079](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-079%3A+)
@@ -1504,13 +1509,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Edit each table by hand; Generate every table from one data file and fail the check on drift |
-| **Choice** | Ten tables are generated from one spine data file by a script. A check fails if a table differs from the spine, so no one edits the tables by hand. |
+| **Recommendation** | Ten tables are generated from one spine data file by a script. A check fails if a table differs from the spine, so no one edits the tables by hand. |
 | **Rationale** | The pages already said the tables were generated, but the source files were missing. Without them a regeneration could bring back the old wording. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`data/federal-compliance-compliance-spine.yml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/federal-compliance-compliance-spine.yml), [`docs/compliance/Vol_I_Book_01_Cloud_Landing_Zone_IPAM_FedRAMP.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_I_Book_01_Cloud_Landing_Zone_IPAM_FedRAMP.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#193](https://github.com/WhalerMike/modernization-workbook/pull/193) |
 
 [Agree, disagree or send evidence on WD-080](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-080%3A+)
@@ -1520,13 +1525,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Fix every finding as it is found; Apply mechanical fixes; list substantive findings for the editor's approval; mark unproven claims 'pending proof' |
-| **Choice** | Each footnote is re-checked against sources opened raw. Mechanical fixes such as quotes and section numbers are applied. Substantive findings wait for approval. Unvalidated design lines carry one identical pending-proof note. |
+| **Recommendation** | Each footnote is re-checked against sources opened raw. Mechanical fixes such as quotes and section numbers are applied. Substantive findings wait for approval. Unvalidated design lines carry one identical pending-proof note. |
 | **Rationale** | About 160 rows were checked: 133 supported, 24 partly supported, 2 not supported. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [How This Workbook Knows What It Says](sources-and-verification.md), [`docs/about/_verification/verification-pass-2026-10.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/about/_verification/verification-pass-2026-10.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#197](https://github.com/WhalerMike/modernization-workbook/pull/197) |
 
 [Agree, disagree or send evidence on WD-081](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-081%3A+)
@@ -1536,13 +1541,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Free-text inventory; A structured evidence map with a schema, where every link is a claim with basis, date and confidence |
-| **Choice** | Dependencies go on an evidence map with eight entity types. Unevidenced links must be marked assumed and tied to an open question. A schema and a checker enforce this. |
+| **Recommendation** | Dependencies go on an evidence map with eight entity types. Unevidenced links must be marked assumed and tied to an open question. A schema and a checker enforce this. |
 | **Rationale** | A link is a claim, not a deployment fact. Dates and open questions keep the map honest. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 02 — Triaging the Portfolio](../books/b18-application-modernization/02-triaging-the-portfolio.md), [Chapter 10 — Analyzing the Estate](../books/b01-transformation-arc/10-analyzing-the-estate.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#200](https://github.com/WhalerMike/modernization-workbook/pull/200), [#201](https://github.com/WhalerMike/modernization-workbook/pull/201) |
 
 [Agree, disagree or send evidence on WD-082](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-082%3A+)
@@ -1552,13 +1557,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Build workbook-owned GPO conversion tooling; Adopt Microsoft's published tools and add only what they leave out |
-| **Choice** | Use Policy Analyzer, GPO2PolicyRules, Group Policy analytics Migrate and Intune security baselines. A community converter is mentioned only as a draft aid. |
+| **Recommendation** | Use Policy Analyzer, GPO2PolicyRules, Group Policy analytics Migrate and Intune security baselines. A community converter is mentioned only as a draft aid. |
 | **Rationale** | Not stated beyond: rather than building our own tooling, adopt what Microsoft already publishes. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Group Policy analytics in Intune](https://learn.microsoft.com/intune/device-configuration/import-group-policy-analytics); [Microsoft Learn, Migrate Group Policy to a Settings Catalog policy](https://learn.microsoft.com/intune/device-configuration/migrate-group-policy); [Microsoft Learn, Microsoft Security Compliance Toolkit](https://learn.microsoft.com/windows/security/operating-system-security/device-management/windows-security-configuration-framework/security-compliance-toolkit-10) |
 | **Pages affected** | [Chapter 08 — GPO to Intune Policy Migration](../books/b05-devices/08-gpo-to-intune-policy-migration.md), [Chapter 09 — Servers Under Azure Arc](../books/b05-devices/09-servers-under-azure-arc.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#204](https://github.com/WhalerMike/modernization-workbook/pull/204) |
 
 [Agree, disagree or send evidence on WD-083](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-083%3A+)
@@ -1568,13 +1573,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Pick one reading silently; Flag the conflict, label inferences, and keep the stricter figure in code |
-| **Choice** | Conflicts between Learn pages are recorded, not resolved. Inferences and program choices are labelled 'inference', 'interpretation' or 'design guidance'. Code keeps the stricter figure. |
+| **Recommendation** | Conflicts between Learn pages are recorded, not resolved. Inferences and program choices are labelled 'inference', 'interpretation' or 'design guidance'. Code keeps the stricter figure. |
 | **Rationale** | Example: the bulk upload rate is 40 requests per second on one page and 40 per 5 seconds on another. The code keeps the stricter one. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [How This Workbook Knows What It Says](sources-and-verification.md), [Chapter 07 — Cloud Private Endpoints, SDN and IPAM Consistency](../books/b08-ddi/07-cloud-private-endpoints-and-ipam.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#204](https://github.com/WhalerMike/modernization-workbook/pull/204), [#207](https://github.com/WhalerMike/modernization-workbook/pull/207), [#208](https://github.com/WhalerMike/modernization-workbook/pull/208), [#212](https://github.com/WhalerMike/modernization-workbook/pull/212), [#215](https://github.com/WhalerMike/modernization-workbook/pull/215) |
 
 [Agree, disagree or send evidence on WD-084](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-084%3A+)
@@ -1584,7 +1589,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | A separate Azure cloud; Commercial Azure |
-| **Choice** | The compliance volumes place the agency's Azure in commercial Azure, paired with the GCC tenant. |
+| **Recommendation** | The compliance volumes place the agency's Azure in commercial Azure, paired with the GCC tenant. |
 | **Rationale** | A GCC tenant's Entra ID is in the commercial cloud, so its subscriptions are commercial. The Arc guide and the books already said so. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Cloud feature availability for US Government customers](https://learn.microsoft.com/azure/security/fundamentals/feature-availability#microsoft-365-integration); [Microsoft Learn, Office 365 GCC service description](https://learn.microsoft.com/office365/servicedescriptions/office-365-platform-service-description/office-365-us-government/gcc) |
@@ -1601,13 +1606,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Treat the rules as not applying; Configure as if the rules bind the agency, and let counsel decide |
-| **Choice** | Configure Teams emergency calling as if the rules apply. The text is a labelled interpretation, and an HR-derived address is only the lowest-ranked location source. |
+| **Recommendation** | Configure Teams emergency calling as if the rules apply. The text is a labelled interpretation, and an HR-derived address is only the lowest-ranked location source. |
 | **Rationale** | The rules ask where the caller is, not the HR duty station. The statute defines the covered 'person' without naming government, and the FCC order does not address federal agencies. |
 | **Basis** | External requirement |
 | **Sources** | [FCC, Order 19-76 implementing Kari's Law and RAY BAUM'S Act](https://docs.fcc.gov/public/attachments/FCC-19-76A1.pdf); [U.S. Code, 47 U.S.C. 623 multi-line telephone systems](https://www.govinfo.gov/link/uscode/47/623?link-type=html); [Microsoft Learn, Emergency addresses for remote locations](https://learn.microsoft.com/microsoftteams/emergency-calling-dispatchable-location) |
 | **Pages affected** | [Chapter 10 — From Attributes to Access](../books/b03-hr-identity/10-from-attributes-to-access.md), [Chapter 05 — The Service Catalogs: ITSM and Teams Telephony](../books/b15-day2-operations/05-the-service-catalogs.md), [Chapter 07 — Cloud Private Endpoints, SDN and IPAM Consistency](../books/b08-ddi/07-cloud-private-endpoints-and-ipam.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#207](https://github.com/WhalerMike/modernization-workbook/pull/207), [#210](https://github.com/WhalerMike/modernization-workbook/pull/210) |
 
 [Agree, disagree or send evidence on WD-086](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-086%3A+)
@@ -1617,13 +1622,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Write original code; Start from Learn's procedure and Microsoft's own sample, pinned unmodified, and add only what it leaves out |
-| **Choice** | Each chapter pins the Microsoft sample with blob hashes checked against upstream, runs it unmodified against fakes, and uses a gap table in which a test pins each gap. A source-watch feed follows the upstream commits. |
+| **Recommendation** | Each chapter pins the Microsoft sample with blob hashes checked against upstream, runs it unmodified against fakes, and uses a gap table in which a test pins each gap. A source-watch feed follows the upstream commits. |
 | **Rationale** | Learn first, then Microsoft's sample, then workbook code only for what they leave to the developer. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft, entra-id-inbound-provisioning CSV2SCIM sample](https://github.com/AzureAD/entra-id-inbound-provisioning/tree/f2e8c59f0af497b066c3484fc36a4197c2b37711/PowerShell/CSV2SCIM); [Microsoft Learn, PowerShell samples for dynamic membership processing](https://learn.microsoft.com/entra/identity/users/groups-dynamic-membership-powershell-samples) |
 | **Pages affected** | [Building the Attribute-Driven Migration](../books/b19-developer-workbook/index.md), [Building Privileged Access](../project-plans/developer-workbooks/privileged-access/index.md), [Building Non-Person Identity](../project-plans/developer-workbooks/non-person-identity/index.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#208](https://github.com/WhalerMike/modernization-workbook/pull/208), [#213](https://github.com/WhalerMike/modernization-workbook/pull/213), [#215](https://github.com/WhalerMike/modernization-workbook/pull/215), [#216](https://github.com/WhalerMike/modernization-workbook/pull/216), [#217](https://github.com/WhalerMike/modernization-workbook/pull/217), [#218](https://github.com/WhalerMike/modernization-workbook/pull/218), [#219](https://github.com/WhalerMike/modernization-workbook/pull/219), [#222](https://github.com/WhalerMike/modernization-workbook/pull/222), [#223](https://github.com/WhalerMike/modernization-workbook/pull/223), [#228](https://github.com/WhalerMike/modernization-workbook/pull/228), [#230](https://github.com/WhalerMike/modernization-workbook/pull/230) |
 
 [Agree, disagree or send evidence on WD-087](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-087%3A+)
@@ -1633,13 +1638,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Publish on merge like other pages; Gate every workbook page on approval; weekly list of pages awaiting review |
-| **Choice** | Each page carries a review status. Approval records a hash of the body, and a changed body reopens review. The weekly Source watch lists unapproved pages. The gate covers all workbook folders, and chapter tours wait for approval. |
+| **Recommendation** | Each page carries a review status. Approval records a hash of the body, and a changed body reopens review. The weekly Source watch lists unapproved pages. The gate covers all workbook folders, and chapter tours wait for approval. |
 | **Rationale** | Requested as: add it to the weekly review, but gate changes to the developer series until reviewed. 31 pages were approved on October 31. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/source_watch/review_gate.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/source_watch/review_gate.py), [Developer Workbooks](../project-plans/developer-workbooks/index.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#208](https://github.com/WhalerMike/modernization-workbook/pull/208), [#214](https://github.com/WhalerMike/modernization-workbook/pull/214), [#248](https://github.com/WhalerMike/modernization-workbook/pull/248), [#252](https://github.com/WhalerMike/modernization-workbook/pull/252) |
 
 [Agree, disagree or send evidence on WD-088](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-088%3A+)
@@ -1649,13 +1654,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | MP4 only; YouTube embed when an ID exists, MP4 as fallback and download, with slide chapters |
-| **Choice** | A video with a YouTube ID plays from the privacy-enhanced domain. Otherwise the MP4 plays. Both show a jump-to-slide list built from the deck's advance times. |
+| **Recommendation** | A video with a YouTube ID plays from the privacy-enhanced domain. Otherwise the MP4 plays. Both show a jump-to-slide list built from the deck's advance times. |
 | **Rationale** | The release serves MP4s as application/octet-stream, which Safari and iOS will not play. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Presentations](../presentations/index.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#209](https://github.com/WhalerMike/modernization-workbook/pull/209) |
 
 [Agree, disagree or send evidence on WD-089](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-089%3A+)
@@ -1665,13 +1670,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | AWS, Azure, Google Cloud and NSX only; Add Oracle Cloud Infrastructure to the comparison |
-| **Choice** | OCI is added to the platform tables in the DDI chapters, and the limits and failure-behavior table covers it too. |
+| **Recommendation** | OCI is added to the platform tables in the DDI chapters, and the limits and failure-behavior table covers it too. |
 | **Rationale** | Not stated in the PR beyond extending the comparison. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 07 — Cloud Private Endpoints, SDN and IPAM Consistency](../books/b08-ddi/07-cloud-private-endpoints-and-ipam.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#212](https://github.com/WhalerMike/modernization-workbook/pull/212) |
 
 [Agree, disagree or send evidence on WD-090](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-090%3A+)
@@ -1681,7 +1686,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Resolve every research gap for every government cloud; Close gaps that matter for a GCC (Moderate) estate with commercial Azure and record the rest |
-| **Choice** | Gaps that affect a GCC estate are closed. Gaps that apply only outside a GCC estate stay open, each with a note on what would reopen it. |
+| **Recommendation** | Gaps that affect a GCC estate are closed. Gaps that apply only outside a GCC estate stay open, each with a note on what would reopen it. |
 | **Rationale** | The target estate is GCC with commercial Azure. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
@@ -1698,13 +1703,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Apply changes directly; Dry run by default; write only with an explicit apply flag, never delete, read back after writing |
-| **Choice** | Kits read first and show a diff. Writes need -Apply, and some need an approved plan hash. They create policies report-only, disable accounts instead of deleting them, and never send DELETE. |
+| **Recommendation** | Kits read first and show a diff. Writes need -Apply, and some need an approved plan hash. They create policies report-only, disable accounts instead of deleting them, and never send DELETE. |
 | **Rationale** | Not stated beyond the guard design. The non-person kit records a 30-day claim window before an orphaned account is disabled. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 02 — Ownership and the Orphan Rule](../project-plans/developer-workbooks/non-person-identity/02-ownership-and-the-orphan-rule.md), [Chapter 05 — Workload Identity Federation and Managed Identities](../project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md), [Building Privileged Access](../project-plans/developer-workbooks/privileged-access/index.md) |
 | **Date** | 2026-10-30 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#217](https://github.com/WhalerMike/modernization-workbook/pull/217), [#223](https://github.com/WhalerMike/modernization-workbook/pull/223), [#224](https://github.com/WhalerMike/modernization-workbook/pull/224), [#230](https://github.com/WhalerMike/modernization-workbook/pull/230), [#236](https://github.com/WhalerMike/modernization-workbook/pull/236) |
 
 [Agree, disagree or send evidence on WD-092](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-092%3A+)
@@ -1714,13 +1719,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Sources cited in books only; Also research pages, developer workbooks, Learn source commits, and pages past their review date |
-| **Choice** | The watch covers research and workbook citations, uses Learn's source commit to detect real changes, quotes changed lines where the source repository is public, and lists pages past their lifecycle review date. |
+| **Recommendation** | The watch covers research and workbook citations, uses Learn's source commit to detect real changes, quotes changed lines where the source repository is public, and lists pages past their lifecycle review date. |
 | **Rationale** | Otherwise a change to a cited Microsoft page would go unnoticed until the 90-day review. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/source_watch/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/source_watch/README.md), [`scripts/source_watch/review_dates.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/source_watch/review_dates.py) |
 | **Date** | 2026-10-31 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#188](https://github.com/WhalerMike/modernization-workbook/pull/188), [#214](https://github.com/WhalerMike/modernization-workbook/pull/214), [#244](https://github.com/WhalerMike/modernization-workbook/pull/244), [#246](https://github.com/WhalerMike/modernization-workbook/pull/246) |
 
 [Agree, disagree or send evidence on WD-093](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-093%3A+)
@@ -1730,13 +1735,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Platform default (CRLF on Windows); LF on every platform |
-| **Choice** | Kit writers emit LF and sort JSON output so file bytes are stable. Lab hashes in the chapters were regenerated. |
+| **Recommendation** | Kit writers emit LF and sort JSON output so file bytes are stable. Lab hashes in the chapters were regenerated. |
 | **Rationale** | A baseline or plan hash approved on one platform did not match a run on another. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 10 — Drift and Evidence for the ISSO](../project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md), [Chapter 05 — Workload Identity Federation and Managed Identities](../project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md) |
 | **Date** | 2026-10-31 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#240](https://github.com/WhalerMike/modernization-workbook/pull/240) |
 
 [Agree, disagree or send evidence on WD-094](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-094%3A+)
@@ -1746,13 +1751,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Rely on git history alone; Dated editions as tags plus Releases, per-book version histories, and an Archive page |
-| **Choice** | An edition is a tag edition-YYYY.MM with a Release holding the built files. A book is 1.0 in its first edition and goes up 0.1 per edition that changes it. Rewriting git history to shed binaries is documented as an option only and was not done. |
+| **Recommendation** | An edition is a tag edition-YYYY.MM with a Release holding the built files. A book is 1.0 in its first edition and goes up 0.1 per edition that changes it. Rewriting git history to shed binaries is documented as an option only and was not done. |
 | **Rationale** | Generated .pptx and .mp3 history is 2.2 GiB of a 2.43 GiB pack. A history rewrite would force every clone and open PR to be redone. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Archive](archive.md), [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md) |
 | **Date** | 2026-10-31 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#250](https://github.com/WhalerMike/modernization-workbook/pull/250) |
 
 [Agree, disagree or send evidence on WD-095](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-095%3A+)
@@ -1762,13 +1767,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Query one domain controller; Read Global Catalog attributes once per domain, read the rest from each domain's own controllers, and mark unreadable attributes 'not collected' |
-| **Choice** | The survey reads the partial attribute set from the schema at run time and never writes. A refused read is marked not collected, never empty. A shared export feeds the later checks. |
+| **Recommendation** | The survey reads the partial attribute set from the schema at run time and never writes. A refused read is marked not collected, never empty. A shared export feeds the later checks. |
 | **Rationale** | Learn's schema reference lists employeeID, employeeType and department as not in the Global Catalog by default. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Active Directory schema: Employee-ID attribute](https://learn.microsoft.com/windows/win32/adschema/a-employeeid); [Microsoft Learn, Active Directory schema: Employee-Type attribute](https://learn.microsoft.com/windows/win32/adschema/a-employeetype); [Microsoft Learn, Active Directory schema: Manager attribute](https://learn.microsoft.com/windows/win32/adschema/a-manager) |
 | **Pages affected** | [`examples/start-kit/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/start-kit/README.md), [Attribute-Driven Migration: An Implementation Guide](../books/guides/attribute-driven-migration-implementation.md) |
 | **Date** | 2026-10-31 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#251](https://github.com/WhalerMike/modernization-workbook/pull/251), [#253](https://github.com/WhalerMike/modernization-workbook/pull/253), [#254](https://github.com/WhalerMike/modernization-workbook/pull/254), [#255](https://github.com/WhalerMike/modernization-workbook/pull/255) |
 
 [Agree, disagree or send evidence on WD-096](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-096%3A+)
@@ -1778,13 +1783,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep them in git; Move them to an edition Release and keep only the sources in git; Rewrite git history to remove them |
-| **Choice** | Decks and audio live on the edition's Release, checked by size and sha256. Sources, captions and scripts stay in git. History is not rewritten; that stays a documented option. |
+| **Recommendation** | Decks and audio live on the edition's Release, checked by size and sha256. Sources, captions and scripts stay in git. History is not rewritten; that stays a documented option. |
 | **Rationale** | Not stated in the PR beyond this being the second of two revision-control changes. The editor approved it. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`presentations/_build/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/_build/README.md), [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md), [Archive](archive.md) |
 | **Date** | 2026-10-31 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#260](https://github.com/WhalerMike/modernization-workbook/pull/260) |
 
 [Agree, disagree or send evidence on WD-097](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-097%3A+)
@@ -1794,13 +1799,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Help only on some commands; A synopsis and at least one example on every public command, enforced in CI, with one generated page listing them |
-| **Choice** | Every exported function, script and Python tool has a synopsis and an example. CI fails if one is missing. The Command Reference page is generated at build time. |
+| **Recommendation** | Every exported function, script and Python tool has a synopsis and an example. CI fails if one is missing. The Command Reference page is generated at build time. |
 | **Rationale** | The PR answers whether commands have help and whether there is a guide. 310 functions had no synopsis. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Command Reference](../reference/commands.md), [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md) |
 | **Date** | 2026-10-31 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#261](https://github.com/WhalerMike/modernization-workbook/pull/261) |
 
 [Agree, disagree or send evidence on WD-098](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-098%3A+)
@@ -1810,13 +1815,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | AWS and Azure only; AWS, Azure and Oracle Cloud |
-| **Choice** | Add Oracle Cloud Infrastructure to every part of the cloud DNS evaluation, with its government-cloud scope and FedRAMP Marketplace status. |
+| **Recommendation** | Add Oracle Cloud Infrastructure to every part of the cloud DNS evaluation, with its government-cloud scope and FedRAMP Marketplace status. |
 | **Rationale** | Every cloud-platform comparison also covers Oracle Cloud, because the HR platform runs on it. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Cloud DNS on AWS, Azure and Oracle Cloud: Native Resolvers, Infoblox and BIND](../evaluations/cloud-dns-resolvers-infoblox-bind.md) |
 | **Date** | 2026-10-31 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#262](https://github.com/WhalerMike/modernization-workbook/pull/262) |
 
 [Agree, disagree or send evidence on WD-099](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-099%3A+)
@@ -1826,13 +1831,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave the host unwatched; Fetch that host with curl and keep the same headers and pacing |
-| **Choice** | Fetch cisa.gov and its subdomains with curl; fall back to the Python client with a warning if curl is missing. |
+| **Recommendation** | Fetch cisa.gov and its subdomains with curl; fall back to the Python client with a warning if curl is missing. |
 | **Rationale** | The watcher had never tracked the workbook's most-cited federal publisher, about 280 citations, because the host returned 403 to Python. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/source_watch/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/source_watch/README.md), [`data/source-watch/config.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/source-watch/config.json) |
 | **Date** | 2026-10-31 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#263](https://github.com/WhalerMike/modernization-workbook/pull/263) |
 
 [Agree, disagree or send evidence on WD-100](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-100%3A+)
@@ -1842,13 +1847,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Mention the guidance once; Cite it where it applies and tie it to the HR chapters in two short places; Add a full section to the HR book |
-| **Choice** | Cite the guidance in the identity chapters. In the HR book, read its 'source of identity' as the directory that governs sign-in, not the HR system of record, and add two short ties instead of a section. |
+| **Recommendation** | Cite the guidance in the identity chapters. In the HR book, read its 'source of identity' as the directory that governs sign-in, not the HR system of record, and add two short ties instead of a section. |
 | **Rationale** | The guidance is about authentication, not HR or provisioning. The workbook already covered nearly all of its substance but named it once. |
 | **Basis** | External requirement |
 | **Sources** | [CISA, Hybrid Identity Solutions Guidance](https://www.cisa.gov/resources-tools/services/hybrid-identity-solutions-guidance-hisg); [Microsoft Learn, Embrace cloud-first: convert group source of authority](https://learn.microsoft.com/en-us/entra/identity/hybrid/concept-source-of-authority-overview) |
 | **Pages affected** | [Chapter 09 — Credentials and Certificates Across Joiner, Mover, Leaver](../books/b03-hr-identity/09-credentials-and-certificates.md), [Identity and Directory](../books/b02-identity/index.md) |
 | **Date** | 2026-10-31 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#265](https://github.com/WhalerMike/modernization-workbook/pull/265), [#266](https://github.com/WhalerMike/modernization-workbook/pull/266) |
 
 [Agree, disagree or send evidence on WD-101](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-101%3A+)
@@ -1858,13 +1863,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | One deck per workbook; A story deck plus one tour per chapter |
-| **Choice** | Ticket-to-Machine gets one end-to-end story deck and eight chapter tours. Tours follow the chapter's sections and cite its footnotes. The same pattern covers the other developer workbooks. |
+| **Recommendation** | Ticket-to-Machine gets one end-to-end story deck and eight chapter tours. Tours follow the chapter's sections and cite its footnotes. The same pattern covers the other developer workbooks. |
 | **Rationale** | Not stated in the PR beyond the editor choosing this option. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Building Ticket-to-Machine](../project-plans/developer-workbooks/ticket-to-machine/index.md), [Learning path: Ticket-to-Machine on ServiceNow and SailPoint](../training/ticket-to-machine/index.md) |
 | **Date** | 2026-11-01 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#256](https://github.com/WhalerMike/modernization-workbook/pull/256), [#283](https://github.com/WhalerMike/modernization-workbook/pull/283) |
 
 [Agree, disagree or send evidence on WD-102](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-102%3A+)
@@ -1874,13 +1879,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep a Research section with mixed page types; One home per content type, matched to Microsoft Learn's types |
-| **Choice** | Retire Research. Move all 24 pages to Guides, Training, Reference, Evaluations or Explainers by type, keep each page's status label, and keep old URLs as aliases. Four rules against sprawl: a page does not change type, link don't repeat, one deck series per guide, new guides fill a named gap. |
+| **Recommendation** | Retire Research. Move all 24 pages to Guides, Training, Reference, Evaluations or Explainers by type, keep each page's status label, and keep old URLs as aliases. Four rules against sprawl: a page does not change type, link don't repeat, one deck series per guide, new guides fill a named gap. |
 | **Rationale** | To avoid sprawl and get closer to Microsoft Learn's content model. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md), [Research has moved](../research/index.md), [How This Workbook Knows What It Says](sources-and-verification.md) |
 | **Date** | 2026-11-01 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#269](https://github.com/WhalerMike/modernization-workbook/pull/269), [#271](https://github.com/WhalerMike/modernization-workbook/pull/271) |
 
 [Agree, disagree or send evidence on WD-103](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-103%3A+)
@@ -1890,13 +1895,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Under Projects, as a developer workbook and a project guide; Back in Books: the workbook as b19 Building the Attribute-Driven Migration, the guide under Books > Guides |
-| **Choice** | Restore the workbook as b19 Building the Attribute-Driven Migration and the implementation guide to Books > Guides. The Projects section stays for the other developer workbooks. |
+| **Recommendation** | Restore the workbook as b19 Building the Attribute-Driven Migration and the implementation guide to Books > Guides. The Projects section stays for the other developer workbooks. |
 | **Rationale** | Under the Learn-style content model, how-to guides live in Books > Guides. The editor asked for the workbook to return as b19. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Building the Attribute-Driven Migration](../books/b19-developer-workbook/index.md), [Attribute-Driven Migration: An Implementation Guide](../books/guides/attribute-driven-migration-implementation.md) |
 | **Date** | 2026-11-01 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#270](https://github.com/WhalerMike/modernization-workbook/pull/270) |
 
 [Agree, disagree or send evidence on WD-104](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-104%3A+)
@@ -1906,13 +1911,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Follow Learn's structure only; Add federal requirements and evidence, and where agencies are today |
-| **Choice** | Every gate or module states the requirement it meets (OMB, CISA, NIST SP 800-53 Moderate, SP 800-63, FedRAMP) and the ISSO's evidence. It also gives the assumed starting state, a government-cloud availability check citing Learn with the date read, and an interim path. |
+| **Recommendation** | Every gate or module states the requirement it supports (OMB, CISA, NIST SP 800-53 Moderate, SP 800-63, FedRAMP) and the ISSO's evidence. It also gives the assumed starting state, a government-cloud availability check citing Learn with the date read, and an interim path. |
 | **Rationale** | Learn does not give a federal reader these two layers. Learn is used first for how Microsoft features work; federal primary sources for what is required. |
 | **Basis** | Workbook design |
 | **Sources** | [OMB, M-22-09 moving the government toward zero trust](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf); [NIST, SP 800-53 Rev. 5 security and privacy controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final); [NIST, SP 800-63-4 digital identity guidelines](https://csrc.nist.gov/pubs/sp/800/63/4/final) |
 | **Pages affected** | [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md), [HR-Driven Identity: An Implementation Guide](../books/guides/hr-driven-identity-implementation.md), [Ticket-to-Machine on ServiceNow and SailPoint: An Example Implementation Guide](../books/guides/ttm-servicenow-sailpoint.md) |
 | **Date** | 2026-11-01 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#271](https://github.com/WhalerMike/modernization-workbook/pull/271), [#272](https://github.com/WhalerMike/modernization-workbook/pull/272), [#273](https://github.com/WhalerMike/modernization-workbook/pull/273) |
 
 [Agree, disagree or send evidence on WD-105](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-105%3A+)
@@ -1922,13 +1927,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | When the guide text is done; When it has the guide, a narrated deck series, a developer workbook with labs, and a training path |
-| **Choice** | A guide is finished only with all four pieces. Until then it names the missing pieces as planned. |
+| **Recommendation** | A guide is finished only with all four pieces. Until then it names the missing pieces as planned. |
 | **Rationale** | The editor asked that every implementation guide come with a full developer workbook with labs, and training. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md), [Training](../training/index.md), [HR-Driven Identity: An Implementation Guide](../books/guides/hr-driven-identity-implementation.md) |
 | **Date** | 2026-11-01 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#274](https://github.com/WhalerMike/modernization-workbook/pull/274), [#275](https://github.com/WhalerMike/modernization-workbook/pull/275), [#276](https://github.com/WhalerMike/modernization-workbook/pull/276), [#277](https://github.com/WhalerMike/modernization-workbook/pull/277), [#278](https://github.com/WhalerMike/modernization-workbook/pull/278), [#280](https://github.com/WhalerMike/modernization-workbook/pull/280) |
 
 [Agree, disagree or send evidence on WD-106](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-106%3A+)
@@ -1938,13 +1943,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | One license for everything; Content under CC BY-NC-ND 4.0 and code under MIT |
-| **Choice** | Content (docs, decks, narration, images, media) is CC BY-NC-ND 4.0. Code (examples, scripts, deck build kit, workflows) is MIT. Third-party samples keep their own licenses. The workbook is stated not to be government work. |
+| **Recommendation** | Content (docs, decks, narration, images, media) is CC BY-NC-ND 4.0. Code (examples, scripts, deck build kit, workflows) is MIT. Third-party samples keep their own licenses. The workbook is stated not to be government work. |
 | **Rationale** | The editor chose the split license and ownership. The PR says it is not legal advice and an IP attorney should review it before any sale or licensing deal. |
 | **Basis** | Workbook design |
 | **Sources** | <https://creativecommons.org/licenses/by-nc-nd/4.0/> |
 | **Pages affected** | [`LICENSE.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/LICENSE.md), [`README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/README.md) |
 | **Date** | 2026-11-01 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#279](https://github.com/WhalerMike/modernization-workbook/pull/279) |
 
 [Agree, disagree or send evidence on WD-107](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-107%3A+)
@@ -1954,13 +1959,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Hand-written example output; Run each Lab 1 command as written and capture the real output, checked in CI |
-| **Choice** | Lab 1 steps show what the kit really prints, drawn as terminal captures. A check fails when a capture no longer matches the kit. Tour slides use the same captures. Chapters whose steps need unavailable modules are left out of capture and say so. |
+| **Recommendation** | Lab 1 steps show what the kit really prints, drawn as terminal captures. A check fails when a capture no longer matches the kit. Tour slides use the same captures. Chapters whose steps need unavailable modules are left out of capture and say so. |
 | **Rationale** | Not stated in the PR beyond making each lab show real output. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Building Ticket-to-Machine](../project-plans/developer-workbooks/ticket-to-machine/index.md), [Labs](../training/labs.md), [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md) |
 | **Date** | 2026-11-01 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#288](https://github.com/WhalerMike/modernization-workbook/pull/288), [#291](https://github.com/WhalerMike/modernization-workbook/pull/291), [#293](https://github.com/WhalerMike/modernization-workbook/pull/293), [#294](https://github.com/WhalerMike/modernization-workbook/pull/294), [#295](https://github.com/WhalerMike/modernization-workbook/pull/295), [#296](https://github.com/WhalerMike/modernization-workbook/pull/296), [#297](https://github.com/WhalerMike/modernization-workbook/pull/297) |
 
 [Agree, disagree or send evidence on WD-108](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-108%3A+)
@@ -1970,13 +1975,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Prose steps the reader works out; Every step is a paste-ready command block or a numbered click path |
-| **Choice** | Every reader action is a bash or PowerShell block. Placeholders are listed once at the top of each lab. Each lab can be followed alone. Only portal-only actions and reader-prepared inputs stay as prose. A generated Labs page lists every lab. |
+| **Recommendation** | Every reader action is a bash or PowerShell block. Placeholders are listed once at the top of each lab. Each lab can be followed alone. Only portal-only actions and reader-prepared inputs stay as prose. A generated Labs page lists every lab. |
 | **Rationale** | Not stated in the PR; the PRs show the labs rewritten to remove steps a reader had to work out. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Labs](../training/labs.md), [Building HR-Driven Identity](../project-plans/developer-workbooks/hr-driven-identity/index.md), [Building Privileged Access](../project-plans/developer-workbooks/privileged-access/index.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#290](https://github.com/WhalerMike/modernization-workbook/pull/290), [#293](https://github.com/WhalerMike/modernization-workbook/pull/293), [#294](https://github.com/WhalerMike/modernization-workbook/pull/294), [#295](https://github.com/WhalerMike/modernization-workbook/pull/295), [#296](https://github.com/WhalerMike/modernization-workbook/pull/296), [#300](https://github.com/WhalerMike/modernization-workbook/pull/300) |
 
 [Agree, disagree or send evidence on WD-109](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-109%3A+)
@@ -1986,13 +1991,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | One requirements table per chapter; One row per scripted step or output file, with the control, a FedRAMP 20x KSI and the exact command or file that is the evidence |
-| **Choice** | Each scripted step gets a row naming its NIST SP 800-53 Moderate control, the KSI it aligns to and the evidence. Only KSI IDs the workbook already cites are used, and each pairing is checked against fedramp.gov. KSIs are described as provider-side indicators the agency aligns its own evidence to. |
+| **Recommendation** | Each scripted step gets a row naming its NIST SP 800-53 Moderate control, the KSI it aligns to and the evidence. Only KSI IDs the workbook already cites are used, and each pairing is checked against fedramp.gov. KSIs are described as provider-side indicators the agency aligns its own evidence to. |
 | **Rationale** | So an ISSO can see what each step proves. Controls not in the Moderate baseline are marked as such. |
 | **Basis** | External requirement |
 | **Sources** | [FedRAMP, Key Security Indicators, Consolidated Rules for 2026](https://www.fedramp.gov/2026/reference/key-security-indicators/); [NIST, SP 800-53 Rev. 5 security and privacy controls](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) |
 | **Pages affected** | [Building Ticket-to-Machine](../project-plans/developer-workbooks/ticket-to-machine/index.md), [Building the Attribute-Driven Migration](../books/b19-developer-workbook/index.md), [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md), [Privileged Access: An Implementation Guide](../books/guides/privileged-access-implementation.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#301](https://github.com/WhalerMike/modernization-workbook/pull/301), [#304](https://github.com/WhalerMike/modernization-workbook/pull/304), [#306](https://github.com/WhalerMike/modernization-workbook/pull/306), [#312](https://github.com/WhalerMike/modernization-workbook/pull/312), [#313](https://github.com/WhalerMike/modernization-workbook/pull/313), [#325](https://github.com/WhalerMike/modernization-workbook/pull/325) |
 
 [Agree, disagree or send evidence on WD-110](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-110%3A+)
@@ -2002,13 +2007,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave deployment to the reader; A runbook chapter: test stage first, go/no-go criteria, then production, with only a settings file changing between stages |
-| **Choice** | Each workbook gets a deployment chapter. One settings file per environment holds no secrets. Pre-flight checks block unsafe starts. Every script has a dry-run or fixture mode. Production follows in waves with first-week drift monitoring. Chapters say plainly they were not run against a live tenant and treat live results as expectations. |
+| **Recommendation** | Each workbook gets a deployment chapter. One settings file per environment holds no secrets. Pre-flight checks block unsafe starts. Every script has a dry-run or fixture mode. Production follows in waves with first-week drift monitoring. Chapters say plainly they were not run against a live tenant and treat live results as expectations. |
 | **Rationale** | Not stated in the PR beyond the runbook design. For privileged access, the order is built to prevent lockout. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 09 — Deploying to Test and Production](../project-plans/developer-workbooks/privileged-access/09-deploying-to-test-and-production.md), [Chapter 11 — Deploying to Test and Production](../project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md), [Chapter 08 — Deploying to a Test Tenant, Then to Production](../project-plans/developer-workbooks/hr-driven-identity/08-deploying-to-test-and-production.md), [Chapter 09 — Deploying to Test and Production](../project-plans/developer-workbooks/ticket-to-machine/09-deploying-to-test-and-production.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#302](https://github.com/WhalerMike/modernization-workbook/pull/302), [#307](https://github.com/WhalerMike/modernization-workbook/pull/307), [#308](https://github.com/WhalerMike/modernization-workbook/pull/308), [#311](https://github.com/WhalerMike/modernization-workbook/pull/311), [#315](https://github.com/WhalerMike/modernization-workbook/pull/315), [#329](https://github.com/WhalerMike/modernization-workbook/pull/329) |
 
 [Agree, disagree or send evidence on WD-111](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-111%3A+)
@@ -2018,13 +2023,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep them in the public repository; Remove them from the tree; leave history alone unless the owner decides to rewrite it |
-| **Choice** | Remove the two documents from the working tree. Their findings are handled in separate PRs. Removing them from history would need a rewrite and is left to the owner. |
+| **Recommendation** | Remove the two documents from the working tree. Their findings are handled in separate PRs. Removing them from history would need a rewrite and is left to the owner. |
 | **Rationale** | They name the agency and cite internal mail, so they do not belong in a public repository. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#309](https://github.com/WhalerMike/modernization-workbook/pull/309) |
 
 [Agree, disagree or send evidence on WD-112](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-112%3A+)
@@ -2034,13 +2039,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Collect agency tasks in the public workbook; Ship a neutral template and prompts that the practitioner fills in at work with an approved AI assistant |
-| **Choice** | Publish a fictional template, worked examples, a checker and copy-paste prompts for Microsoft 365 Copilot Chat. The agency's own tasks never come back to the public repository. |
+| **Recommendation** | Publish a fictional template, worked examples, a checker and copy-paste prompts for Microsoft 365 Copilot Chat. The agency's own tasks never come back to the public repository. |
 | **Rationale** | The pack is for use at work. Everything in it is fictional. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Building an internal Ticket-to-Machine task catalog](../books/guides/ttm-task-catalog.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#310](https://github.com/WhalerMike/modernization-workbook/pull/310) |
 
 [Agree, disagree or send evidence on WD-113](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-113%3A+)
@@ -2050,13 +2055,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Inventory, then PIM, then emergency access; Inventory, then emergency access first, then Conditional Access and PIM |
-| **Choice** | Gate 2 is emergency access. Pre-flight blocks unless emergency accounts are excluded from every Conditional Access policy in any state. Later modules carry lockout guard callouts. |
+| **Recommendation** | Gate 2 is emergency access. Pre-flight blocks unless emergency accounts are excluded from every Conditional Access policy in any state. Later modules carry lockout guard callouts. |
 | **Rationale** | The order is built to prevent lockout. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Privileged Access: An Implementation Guide](../books/guides/privileged-access-implementation.md), [Module 2: Emergency access first](../training/privileged-access/02-emergency-access-first.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#311](https://github.com/WhalerMike/modernization-workbook/pull/311), [#322](https://github.com/WhalerMike/modernization-workbook/pull/322), [#325](https://github.com/WhalerMike/modernization-workbook/pull/325) |
 
 [Agree, disagree or send evidence on WD-114](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-114%3A+)
@@ -2066,13 +2071,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave accessibility to the legacy exemption; Add an accessibility gate: modernization ends the exemption once a front end is altered |
-| **Choice** | Add a Section 508 gate to the application modernization book, with evidence and sign-off at architecture review gates 2 to 4. WCAG 2.0 AA is the legal standard; WCAG 2.2 is design guidance. Add accessible-content notes to the training, access and help-desk chapters, and state what the workbook's own accessibility check does not cover. |
+| **Recommendation** | Add a Section 508 gate to the application modernization book, with evidence and sign-off at architecture review gates 2 to 4. WCAG 2.0 AA is the legal standard; WCAG 2.2 is design guidance. Add accessible-content notes to the training, access and help-desk chapters, and state what the workbook's own accessibility check does not cover. |
 | **Rationale** | Closes the Section 508 gap found by an outside review. |
 | **Basis** | External requirement |
 | **Sources** | [Access Board, ICT standards under Section 508](https://www.access-board.gov/ict/); [Section508.gov, Applicability and conformance](https://www.section508.gov/develop/applicability-conformance/); [W3C, Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/) |
 | **Pages affected** | [Chapter 06 — Compliance by Design](../books/b18-application-modernization/06-compliance-by-design.md), [Chapter 09 — Building and Running the Curriculum](../books/b16-people/09-building-and-running-the-curriculum.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#314](https://github.com/WhalerMike/modernization-workbook/pull/314) |
 
 [Agree, disagree or send evidence on WD-115](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-115%3A+)
@@ -2082,13 +2087,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Treat evidence as operational data; Treat evidence as a federal record by default; confirm the category with the records officer |
-| **Choice** | A new chapter separates four things called a record. Evidence is treated as a federal record by default, and unscheduled means permanent. The chapter maps General Records Schedule items, covers legal holds, WORM storage and transfer at decommissioning, and labels each kit's likely records category as design guidance. |
+| **Recommendation** | A new chapter separates four things called a record. Evidence is treated as a federal record by default, and unscheduled means permanent. The chapter maps General Records Schedule items, covers legal holds, WORM storage and transfer at decommissioning, and labels each kit's likely records category as design guidance. |
 | **Rationale** | The workbook used 'record' architecturally and never separated it from a federal record. An outside review found the gap. |
 | **Basis** | External requirement |
 | **Sources** | [U.S. Code, 44 U.S.C. 3301 definition of records](https://www.govinfo.gov/content/pkg/USCODE-2023-title44/html/USCODE-2023-title44-chap33-sec3301.htm); [eCFR, 36 CFR Part 1222 creation and maintenance of records](https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1222); [NARA, General Records Schedules](https://www.archives.gov/records-mgmt/grs) |
 | **Pages affected** | [Chapter 13 — Records, Evidence and Retention](../books/b13-governance/13-records-evidence-and-retention.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#316](https://github.com/WhalerMike/modernization-workbook/pull/316) |
 
 [Agree, disagree or send evidence on WD-116](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-116%3A+)
@@ -2098,13 +2103,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave privacy to the privacy office; A dedicated chapter in the HR book plus short privacy sections in six other books |
-| **Choice** | Add a chapter on privacy for workforce identity (PII, SORN coverage, PIA triggers, minimization, disclosures, retention) and short privacy sections in the access, devices, telemetry, governance, AI and modernization books. Note that no PT control is in the Moderate baseline, so a Moderate system with PII carries the privacy baseline too. |
+| **Recommendation** | Add a chapter on privacy for workforce identity (PII, SORN coverage, PIA triggers, minimization, disclosures, retention) and short privacy sections in the access, devices, telemetry, governance, AI and modernization books. Note that no PT control is in the Moderate baseline, so a Moderate system with PII carries the privacy baseline too. |
 | **Rationale** | Makes privacy a design obligation of identity work, closing a gap found by an outside review. |
 | **Basis** | External requirement |
 | **Sources** | [NIST, SP 800-53B control baselines](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final); [OMB, Circular A-130 managing information as a strategic resource](https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/circulars/A130/a130revised.pdf); [U.S. Code, Privacy Act of 1974, 5 U.S.C. 552a](https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552a.htm) |
 | **Pages affected** | [Chapter 14 — Privacy for Workforce Identity](../books/b03-hr-identity/14-privacy-for-workforce-identity.md), [Federal Framework Crosswalk](../reference/federal-framework-crosswalk.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#317](https://github.com/WhalerMike/modernization-workbook/pull/317), [#320](https://github.com/WhalerMike/modernization-workbook/pull/320) |
 
 [Agree, disagree or send evidence on WD-117](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-117%3A+)
@@ -2114,13 +2119,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Rely on the existing crosswalk tables; Add an RMF task map, an M-19-17 and FICAM crosswalk, and an authority register |
-| **Choice** | Map all 47 SP 800-37 Rev 2 tasks, each marked Covered, Partial or Not covered. Add an M-19-17 and FICAM crosswalk marked Strong, Partial, Gap or Out of scope. Add a register of 24 authorities. Gaps are stated plainly. |
+| **Recommendation** | Map all 47 SP 800-37 Rev 2 tasks, each marked Covered, Partial or Not covered. Add an M-19-17 and FICAM crosswalk marked Strong, Partial, Gap or Out of scope. Add a register of 24 authorities. Gaps are stated plainly. |
 | **Rationale** | Makes federal traceability visible. |
 | **Basis** | External requirement |
 | **Sources** | [NIST, SP 800-37 Rev. 2 risk management framework](https://csrc.nist.gov/pubs/sp/800/37/r2/final) |
 | **Pages affected** | [RMF Map](../reference/rmf-map.md), [M-19-17 and FICAM Crosswalk](../reference/m-19-17-ficam-crosswalk.md), [Federal Framework Crosswalk](../reference/federal-framework-crosswalk.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#318](https://github.com/WhalerMike/modernization-workbook/pull/318) |
 
 [Agree, disagree or send evidence on WD-118](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-118%3A+)
@@ -2130,13 +2135,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Cloud authentication replaces the PIV credential; Cloud authentication is how the agency accepts the PIV credential |
-| **Choice** | Cover HSPD-12 and FIPS 201-3, derived PIV, Entra certificate-based authentication as acceptance of the PIV credential, and federation with other agencies. SP 800-157 Rev. 1 and SP 800-217 are treated as drafts. |
+| **Recommendation** | Cover HSPD-12 and FIPS 201-3, derived PIV, Entra certificate-based authentication as acceptance of the PIV credential, and federation with other agencies. SP 800-157 Rev. 1 and SP 800-217 are treated as drafts. |
 | **Rationale** | Closes the PIV and federation gap found by an outside review. |
 | **Basis** | External requirement |
 | **Sources** | [NIST, FIPS 201-3 PIV of federal employees and contractors](https://csrc.nist.gov/pubs/fips/201-3/final); [Microsoft Learn, Meet memo 22-09 multifactor authentication requirements](https://learn.microsoft.com/entra/standards/memo-22-09-multi-factor-authentication) |
 | **Pages affected** | [Chapter 09 — Federal Workforce Credentials: PIV, Derived PIV and Cloud Authentication](../books/b07-pki/09-federal-workforce-credentials.md), [Federal Framework Crosswalk](../reference/federal-framework-crosswalk.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#319](https://github.com/WhalerMike/modernization-workbook/pull/319) |
 
 [Agree, disagree or send evidence on WD-119](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-119%3A+)
@@ -2146,13 +2151,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | One module per gate; One module per workbook chapter |
-| **Choice** | The Attribute-Driven Migration and Non-Person Identity paths use one module per chapter, in gate order. A chapter already taught in another path is a prerequisite, not a repeat. A deployment chapter with no gate maps to 'every gate'. |
+| **Recommendation** | The Attribute-Driven Migration and Non-Person Identity paths use one module per chapter, in gate order. A chapter already taught in another path is a prerequisite, not a repeat. A deployment chapter with no gate maps to 'every gate'. |
 | **Rationale** | Chapters hold the exact-command labs and requirement tables. Two chapters per module would run about two hours, and some gates have no chapter. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Learning path: Non-Person Identity in Microsoft Entra ID](../training/non-person-identity/index.md), [Learning path: Building the Attribute-Driven Migration](../training/attribute-driven-migration/index.md), [Module 11: Deploy to test, then production](../training/non-person-identity/11-deploying-to-test-and-production.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#323](https://github.com/WhalerMike/modernization-workbook/pull/323), [#324](https://github.com/WhalerMike/modernization-workbook/pull/324), [#329](https://github.com/WhalerMike/modernization-workbook/pull/329) |
 
 [Agree, disagree or send evidence on WD-120](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-120%3A+)
@@ -2162,13 +2167,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave them as documented gaps; Add read-only checks that follow the CISA baseline and its reference implementation |
-| **Choice** | Flag fewer than two Global Administrators as well as the stricter ceiling of fewer than five. Check PIM alerts for the eight highly privileged roles and for PIM for Groups, where default recipients do not count. Group findings get their own rule IDs. A policy the check cannot read is a Finding, not the end of the run. |
+| **Recommendation** | Flag fewer than two Global Administrators as well as the stricter ceiling of fewer than five. Check PIM alerts for the eight highly privileged roles and for PIM for Groups, where default recipients do not count. Group findings get their own rule IDs. A policy the check cannot read is a Finding, not the end of the run. |
 | **Rationale** | Closes gaps the implementation guide listed as not covered. Not counting default recipients matches the reference implementation's own check. |
 | **Basis** | External requirement |
 | **Sources** | [CISA, ScubaGear Microsoft Entra ID secure configuration baseline](https://github.com/cisagov/ScubaGear/blob/main/PowerShell/ScubaGear/baselines/aad.md); [CISA, ScubaGear repository](https://github.com/cisagov/ScubaGear) |
 | **Pages affected** | [Chapter 04 — PIM for Microsoft Entra Roles as Code](../project-plans/developer-workbooks/privileged-access/04-pim-for-entra-roles-as-code.md), [Chapter 01 — Privileged Inventory as Code](../project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md), [Privileged Access: An Implementation Guide](../books/guides/privileged-access-implementation.md) |
 | **Date** | 2026-11-02 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#326](https://github.com/WhalerMike/modernization-workbook/pull/326), [#328](https://github.com/WhalerMike/modernization-workbook/pull/328), [#332](https://github.com/WhalerMike/modernization-workbook/pull/332), [#333](https://github.com/WhalerMike/modernization-workbook/pull/333) |
 
 [Agree, disagree or send evidence on WD-121](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-121%3A+)
@@ -2179,13 +2184,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 |---|---|
 | **Plan decision** | [D-NP2](../project-plans/non-person-identity.md#decision-points) in the non person identity plan |
 | **Options considered** | Give the office 30 days to find an owner, then suspend (the implementation guide's wording); Disable once the finding is confirmed, then a 30-day claim window (plan decision D-NP2) |
-| **Choice** | Disable first, then a 30-day claim window in which the office names an owner or the identity is retired. The implementation guide changes to match the plan and Chapter 02. |
+| **Recommendation** | Disable first, then a 30-day claim window in which the office names an owner or the identity is retired. The implementation guide changes to match the plan and Chapter 02. |
 | **Rationale** | The plan's decision D-NP2 and Chapter 02 already used this order. Disable-first is a non-person identity rule, not *Access and Privilege*'s. Access and Privilege, Chapter 06 gives the office 30 days and then suspends at day 31, which is the option rejected here. The identity is disabled, not deleted, so a claim within the window can restore it. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md), [Chapter 02 — Ownership and the Orphan Rule](../project-plans/developer-workbooks/non-person-identity/02-ownership-and-the-orphan-rule.md), [Non-Person Identity Modernization: Service Accounts, Workload Identities and AI Agents](../project-plans/non-person-identity.md), [Chapter 06 — Who Decides Access](../books/b04-access/06-who-decides-access.md#ownership-changes-and-orphaned-apps) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#321](https://github.com/WhalerMike/modernization-workbook/pull/321) |
 | **Note** | Raised as a discrepancy in #321 and decided by the workbook's editor on 2026-11-03. The changed gated pages go back through the review gate. |
 
@@ -2196,13 +2201,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | A managed identity (Chapter 05); A delegated managed service account, dMSA (Chapters 03 and 06) |
-| **Choice** | A dMSA. Chapter 05 changes so the fixtures, the chapters and the kit give one target. |
+| **Recommendation** | A dMSA. Chapter 05 changes so the fixtures, the chapters and the kit give one target. |
 | **Rationale** | Two chapters and the kit already took it to a dMSA. Microsoft Learn describes the dMSA as the way to replace an existing Active Directory service account in place, with its password disabled and its authentication bound to the machines that run it. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Delegated Managed Service Accounts overview](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview) |
 | **Pages affected** | [Chapter 05 — Workload Identity Federation and Managed Identities](../project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md), [Chapter 03 — The Migration Path Matrix as Code](../project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md), [Chapter 06 — gMSAs, dMSAs and the Kerberos Island](../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#321](https://github.com/WhalerMike/modernization-workbook/pull/321) |
 | **Note** | Raised as a discrepancy in #321 and decided by the workbook's editor on 2026-11-03. |
 
@@ -2213,13 +2218,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | 28 days (Chapter 06: four ticket lifetimes); 30 days (the implementation guide's Step 5) |
-| **Choice** | 30 days everywhere. Chapter 06 says 30 and explains that it covers four 7-day ticket lifetimes. |
+| **Recommendation** | 30 days everywhere. Chapter 06 says 30 and explains that it covers four 7-day ticket lifetimes. |
 | **Rationale** | Microsoft Learn recommends keeping a dMSA migration in its start state for four ticket lifetimes, 28 days; the default ticket renewal lifetime is 7 days. Thirty days covers that with margin and is the figure the guide already used. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, dMSA overview: migration flow](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview#migration-flow-for-dmsa); [Microsoft Learn, Max-Renew-Age attribute](https://learn.microsoft.com/windows/win32/adschema/a-maxrenewage) |
 | **Pages affected** | [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md#step-5-convert-with-a-parallel-run), [Chapter 06 — gMSAs, dMSAs and the Kerberos Island](../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#321](https://github.com/WhalerMike/modernization-workbook/pull/321) |
 | **Note** | Raised as a discrepancy in #321 and decided by the workbook's editor on 2026-11-03. Correction, November 22, 2026: the rationale's "default ticket renewal lifetime is 7 days" and the choice's "four 7-day ticket lifetimes" are not what Learn says. Learn's dMSA overview says to wait at least two ticket lifetimes ("equivalent to 14 days") after modifying the security descriptor before completing the migration, recommends keeping the service in the start state for four ticket lifetimes (28 days), and gives the default ticket renewal time as 10 hours. The entry's recorded wording is kept as decided. The decision, 30 days, is unchanged. |
 
@@ -2230,13 +2235,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave it out of the guide's Step 5 targets; Add it, as the developer workbook already uses it |
-| **Choice** | Add the Windows Server 2025 dMSA to the guide's Step 5 targets. |
+| **Recommendation** | Add the Windows Server 2025 dMSA to the guide's Step 5 targets. |
 | **Rationale** | The developer workbook converts accounts to it, and Microsoft Learn documents it as a Windows Server 2025 account type for replacing a traditional service account. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, What's new in Windows Server 2025](https://learn.microsoft.com/windows-server/get-started/whats-new-windows-server-2025); [Microsoft Learn, Delegated Managed Service Accounts overview](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview) |
 | **Pages affected** | [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md#step-5-convert-with-a-parallel-run) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#321](https://github.com/WhalerMike/modernization-workbook/pull/321) |
 | **Note** | Raised as a discrepancy in #321 and decided by the workbook's editor on 2026-11-03. |
 
@@ -2247,13 +2252,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Renumber the chapters to the guide's G1 to G6; Keep the plan's gate numbers and add a crosswalk |
-| **Choice** | The chapters keep the plan's gate numbers. The workbook's index gets a crosswalk to the guide's G1 to G6. |
+| **Recommendation** | The chapters keep the plan's gate numbers. The workbook's index gets a crosswalk to the guide's G1 to G6. |
 | **Rationale** | The chapters are built from the plan, so they keep its numbering; a crosswalk lets a reader of the guide find the same gate without renumbering approved pages. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Building Non-Person Identity](../project-plans/developer-workbooks/non-person-identity/index.md), [Non-Person Identity Modernization: Service Accounts, Workload Identities and AI Agents](../project-plans/non-person-identity.md), [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#321](https://github.com/WhalerMike/modernization-workbook/pull/321) |
 | **Note** | Raised as a discrepancy in #321 and decided by the workbook's editor on 2026-11-03. |
 
@@ -2264,13 +2269,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Correct them to the Lab 1 captures; No change |
-| **Choice** | No change: Chapters 01, 08 and 10 already give 513, the count the Lab 1 captures show. |
+| **Recommendation** | No change: Chapters 01, 08 and 10 already give 513, the count the Lab 1 captures show. |
 | **Rationale** | The discrepancy reported in #321 had already been fixed by the time it was decided. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 01 — Non-Person Identity Inventory as Code](../project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md), [Chapter 08 — Conditional Access for Workload Identities](../project-plans/developer-workbooks/non-person-identity/08-conditional-access-for-workload-identities.md), [Chapter 10 — Drift and Evidence for the ISSO](../project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#321](https://github.com/WhalerMike/modernization-workbook/pull/321) |
 | **Note** | Raised as a discrepancy in #321 and decided by the workbook's editor on 2026-11-03. |
 
@@ -2281,13 +2286,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Chapter 03's check warns on it; The guide's G2 check fails on it unless it is in wave 1 or retired |
-| **Choice** | G2 fails it. Chapter 03 changes so the kit's check fails, as the guide requires. |
+| **Recommendation** | G2 fails it. Chapter 03 changes so the kit's check fails, as the guide requires. |
 | **Rationale** | The guide's G2 check is the stricter rule, and the kit now enforces the gate as the guide states it. A warning would let the gate pass with the account still waiting. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md#step-2-decide-each-identitys-target), [Chapter 03 — The Migration Path Matrix as Code](../project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#321](https://github.com/WhalerMike/modernization-workbook/pull/321) |
 | **Note** | Raised as a discrepancy in #321 and decided by the workbook's editor on 2026-11-03. |
 
@@ -2298,13 +2303,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | The developer workbooks, Building the Attribute-Driven Migration and its implementation guide; Also every implementation guide (docs/books/guides/) and every training page (docs/training/) |
-| **Choice** | Extend the gate to docs/books/guides/ and docs/training/. |
+| **Recommendation** | Extend the gate to docs/books/guides/ and docs/training/. |
 | **Rationale** | Not recorded beyond the decision itself. The guides and learning paths are built from the same kits as the gated workbooks. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`scripts/source_watch/review_gate.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/source_watch/review_gate.py), [Training](../training/index.md) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#336](https://github.com/WhalerMike/modernization-workbook/pull/336) |
 | **Note** | Extends the review gate of [WD-088](#wd-088). Applied to review_gate.py in |
 
@@ -2315,13 +2320,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Fail the smoke test when the check can't run; Drop the check from the smoke test; Accept it as a documented exception, verified by hand at the first live run |
-| **Choice** | Accept VK-DG-03 as a documented exception in the smoke test, and verify it by hand at the first live run. |
+| **Recommendation** | Accept VK-DG-03 as a documented exception in the smoke test, and verify it by hand at the first live run. |
 | **Rationale** | The smoke test runs app-only, so a delegated-only check always ends in error there. Failing on it would block every run; dropping it would lose the check. A documented exception keeps it visible. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 10 — Deploying to Test and Production](../books/b19-developer-workbook/10-deploying-to-test-and-production.md), [Chapter 09 — Drift Pipelines and Evidence to the ISSO](../books/b19-developer-workbook/09-drift-pipelines-and-evidence.md) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#336](https://github.com/WhalerMike/modernization-workbook/pull/336) |
 
 [Agree, disagree or send evidence on WD-130](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-130%3A+)
@@ -2331,13 +2336,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep "Book NN" in narration; Name each book by its title and cite the original source |
-| **Choice** | Every remaining book number in the narration (190 changes) becomes the book's title, and narration names the original source, not the workbook's book number. |
+| **Recommendation** | Every remaining book number in the narration (190 changes) becomes the book's title, and narration names the original source, not the workbook's book number. |
 | **Rationale** | The editor asked that narration refer to the original source instead of a book number, and name a book by its title when it must name one. Facts with no outside source are called the workbook's guidance. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`presentations/_build/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/_build/README.md) |
 | **Date** | 2026-11-03 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-131](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-131%3A+)
@@ -2347,13 +2352,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | A stand-alone appendix book; Light edits to existing pages only; A new *HR-Driven Identity* chapter and a *Access and Privilege* appendix with the Microsoft Entra profile |
-| **Choice** | A new *HR-Driven Identity* chapter 15 holds the class, the authority split, the standard, the record and the gates. A new *Access and Privilege* appendix C holds the Microsoft Entra partner access profile. A short *HR-Driven Identity* appendix holds the partner record template. Other books get light edits and pointers, not new files. |
+| **Recommendation** | A new *HR-Driven Identity* chapter 15 holds the class, the authority split, the standard, the record and the gates. A new *Access and Privilege* appendix C holds the Microsoft Entra partner access profile. A short *HR-Driven Identity* appendix holds the partner record template. Other books get light edits and pointers, not new files. |
 | **Rationale** | It keeps the authoritative-source argument in the book that makes it. The workbook already handles partners as B2B guests across six chapters, so most of the proposal folds into existing pages. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`InBox/Public_GitHub_Proposal_External_Partner_Identity_Class_for_the_Federal_Modernization_Workbook.docx`](https://github.com/WhalerMike/modernization-workbook/blob/main/InBox/Public_GitHub_Proposal_External_Partner_Identity_Class_for_the_Federal_Modernization_Workbook.docx), [HR-Driven Identity](../books/b03-hr-identity/index.md), [Access and Privilege](../books/b04-access/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-132](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-132%3A+)
@@ -2363,13 +2368,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Use class, worker type and persona as three separate words; Make the class the parent, with worker type and persona as views of it |
-| **Choice** | External Partner Person is the class. Class is the parent term. Worker type stays the HR attribute, and the Externals persona becomes a view of the class and is renamed to match. |
+| **Recommendation** | External Partner Person is the class. Class is the parent term. Worker type stays the HR attribute, and the Externals persona becomes a view of the class and is renamed to match. |
 | **Rationale** | The workbook sorts people by worker type and by persona today. Without one rule, three overlapping words drift apart across the books. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [HR-Driven Identity](../books/b03-hr-identity/index.md), [Access and Privilege](../books/b04-access/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-133](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-133%3A+)
@@ -2379,13 +2384,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Member by default; Guest by default, with Member by exception |
-| **Choice** | Partner persons stay Guest by default. Member requires an exception record. |
+| **Recommendation** | Partner persons stay Guest by default. Member requires an exception record. |
 | **Rationale** | The workbook's internal baselines and its compliant-device policy scope Members and exclude guests. A partner synced as Member would fall into internal baselines by accident. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Access and Privilege](../books/b04-access/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-134](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-134%3A+)
@@ -2395,13 +2400,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | The neutral standard first and long; A short neutral standard in one chapter, with the Entra profile as the practical page |
-| **Choice** | The neutral standard stays short and sits in one chapter. The Entra profile is the main practical page. |
+| **Recommendation** | The neutral standard stays short and sits in one chapter. The Entra profile is the main practical page. |
 | **Rationale** | The workbook is Microsoft-first and cites Microsoft Learn. A long neutral standard would reverse that emphasis. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [HR-Driven Identity](../books/b03-hr-identity/index.md), [Access and Privilege](../books/b04-access/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-135](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-135%3A+)
@@ -2411,13 +2416,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Text, decks, videos and a kit example together; Text and the partner record first, with decks, videos and the kit example in the next regeneration |
-| **Choice** | The first edition carries the text and the record. Decks, videos and the kit example follow in the next regeneration. |
+| **Recommendation** | The first edition carries the text and the record. Decks, videos and the kit example follow in the next regeneration. |
 | **Rationale** | Decks and videos are the costly tail of the work, and the text can be reviewed on its own. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [HR-Driven Identity](../books/b03-hr-identity/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-136](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-136%3A+)
@@ -2427,13 +2432,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Cite NIST SP 800-63 and stop; Teach identity, authenticator and federation assurance selection briefly in the new chapter |
-| **Choice** | The new *HR-Driven Identity* chapter teaches assurance selection by transaction risk, briefly, with its sources. |
+| **Recommendation** | The new *HR-Driven Identity* chapter teaches assurance selection by transaction risk, briefly, with its sources. |
 | **Rationale** | Only *PKI and Certificates* mentions federation assurance today, and no chapter teaches how to choose a level. The proposal depends on it. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [HR-Driven Identity](../books/b03-hr-identity/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-137](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-137%3A+)
@@ -2443,13 +2448,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Fix everything first; Hold everything until the additions land; Fix findings on untouched and lightly touched pages first, and hold the 16 on pages the additions rewrite |
-| **Choice** | Findings on pages the additions leave alone, or touch lightly, are fixed first. The 16 findings on *Identity and Directory* chapter 10 and the *HR-Driven Identity* and *Governance, Drift and Evidence* indexes wait and are fixed together with the additions. |
+| **Recommendation** | Findings on pages the additions leave alone, or touch lightly, are fixed first. The 16 findings on *Identity and Directory* chapter 10 and the *HR-Driven Identity* and *Governance, Drift and Evidence* indexes wait and are fixed together with the additions. |
 | **Rationale** | Fixes on pages the additions do not rewrite are not wasted. Fixing the held pages first would spend effort on text that is about to change. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md), [HR-Driven Identity](../books/b03-hr-identity/index.md), [Governance, Drift and Evidence](../books/b13-governance/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-138](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-138%3A+)
@@ -2459,13 +2464,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | After the chapter is drafted; Before any chapter text is written |
-| **Choice** | About twelve primary sources are checked before any text for the new chapter is written, and the result goes in a verification note. |
+| **Recommendation** | About twelve primary sources are checked before any text for the new chapter is written, and the result goes in a verification note. |
 | **Rationale** | A source check can overturn a claim in the proposal, and finding that after drafting means rework. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [HR-Driven Identity](../books/b03-hr-identity/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-139](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-139%3A+)
@@ -2475,13 +2480,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Cross-tenant synchronization and entitlement management as equal options; Entitlement management with B2B guests as the default, cross-tenant synchronization as the exception |
-| **Choice** | Entitlement management with B2B collaboration guests is the default route for outside partners. Cross-tenant synchronization is the exception, used only with a recorded reason. |
+| **Recommendation** | Entitlement management with B2B collaboration guests is the default route for outside partners. Cross-tenant synchronization is the exception, used only with a recorded reason. |
 | **Rationale** | Microsoft's FAQ says cross-tenant synchronization is intended for use within an organization, for privacy reasons, and points to entitlement management for inviting B2B users across organizations. It pushes only internal members of the source tenant and does not collect user consent. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, What is cross-tenant synchronization?](https://learn.microsoft.com/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview); [Microsoft Learn, Govern access for external users in entitlement management](https://learn.microsoft.com/entra/id-governance/entitlement-management-external-users) |
 | **Pages affected** | [Access and Privilege](../books/b04-access/index.md), [HR-Driven Identity](../books/b03-hr-identity/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Refines [WD-135](#wd-135), which kept the Entra profile as the practical page; it does not change that choice. |
 
@@ -2492,13 +2497,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Accept the product default (external member); Set the userType mapping to Guest explicitly and require an exception record for Member |
-| **Choice** | The Entra profile states the userType mapping as a required setting, set to Guest. Member remains an exception that needs an exception record. |
+| **Recommendation** | The Entra profile states the userType mapping as a required setting, set to Guest. Member remains an exception that needs an exception record. |
 | **Rationale** | Cross-tenant synchronization creates external members by default, and an existing guest is not changed unless the mapping is set to Always. The workbook's Conditional Access library scopes Members separately from guests, so the default would move partners into the internal baselines. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Configure cross-tenant synchronization](https://learn.microsoft.com/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-configure); [Microsoft Learn, What is cross-tenant synchronization?](https://learn.microsoft.com/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview) |
 | **Pages affected** | [Access and Privilege](../books/b04-access/index.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | [WD-134](#wd-134) stands; this entry records how it is applied. |
 
@@ -2509,13 +2514,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | In the chapter draft; In a second source pass before any chapter text |
-| **Choice** | A second source pass settles the cloud pair for a partner in a Government cloud tenant, and the four unverified items (FIPS 201-3 eligibility, FedRAMP's current requirements, EO 14028's status, GRS 3.2 retention), before any chapter text is written. What it cannot settle stays listed as unverified. |
+| **Recommendation** | A second source pass settles the cloud pair for a partner in a Government cloud tenant, and the four unverified items (FIPS 201-3 eligibility, FedRAMP's current requirements, EO 14028's status, GRS 3.2 retention), before any chapter text is written. What it cannot settle stays listed as unverified. |
 | **Rationale** | Finding a wrong cloud pair or an outdated requirement after drafting means rework, as WD-139 already reasoned. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`docs/books/b03-hr-identity/_verification/15-external-partner-identity.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/books/b03-hr-identity/_verification/15-external-partner-identity.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-142](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-142%3A+)
@@ -2525,13 +2530,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Now; When the chapter is written and cites them |
-| **Choice** | The candidate sources enter the Source Register when the chapter is written and cites them in footnotes. |
+| **Recommendation** | The candidate sources enter the Source Register when the chapter is written and cites them in footnotes. |
 | **Rationale** | The register accepts a row only for a source the books cite in a footnote, so rows added now would have no citation to check against. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Source Register](../reference/source-register.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 
 [Agree, disagree or send evidence on WD-143](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-143%3A+)
@@ -2541,13 +2546,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Remove the export; Keep the export, with its pinned OSCAL 1.2.3 schemas, tests and the *Building the Attribute-Driven Migration* Chapter 09 lab step |
-| **Choice** | The export stays: the drift pipeline writes OSCAL 1.2.3 Assessment Results and a plan of action and milestones from a clean run, validated against the pinned schemas, and *Building the Attribute-Driven Migration* Chapter 09 carries a lab step that runs it. |
+| **Recommendation** | The export stays: the drift pipeline writes OSCAL 1.2.3 Assessment Results and a plan of action and milestones from a clean run, validated against the pinned schemas, and *Building the Attribute-Driven Migration* Chapter 09 carries a lab step that runs it. |
 | **Rationale** | It gives the ISSO the pipeline's evidence in the machine-readable form the federal assessment tools take and it is covered by its own tests. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 09 — Drift Pipelines and Evidence to the ISSO](../books/b19-developer-workbook/09-drift-pipelines-and-evidence.md) |
 | **Date** | 2026-11-06 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#393](https://github.com/WhalerMike/modernization-workbook/pull/393), [#401](https://github.com/WhalerMike/modernization-workbook/pull/401) |
 
 [Agree, disagree or send evidence on WD-144](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-144%3A+)
@@ -2557,7 +2562,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep the three boot-measured rules as the only check; Keep them, and add the checks that don't depend on attestation |
-| **Choice** | CP-001 and CP-002 keep Require BitLocker, Require Secure Boot and Require code integrity, with Defender for Endpoint checks planned where attestation was listed as only planned; superseded by WD-155. |
+| **Recommendation** | CP-001 and CP-002 keep Require BitLocker, Require Secure Boot and Require code integrity, with Defender for Endpoint checks planned where attestation was listed as only planned; superseded by WD-155. |
 | **Rationale** | Intune's government service description lists Windows Device Health Attestation as planned, not available, while the Windows compliance settings reference says those devices use it; the program plans on the narrower statement. Learn gives a replacement only for the encryption check, so the Secure Boot and code integrity reads are the program's design guidance. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Microsoft Intune for US Government service description](https://learn.microsoft.com/intune/fundamentals/government-service); [Microsoft Learn, Device compliance settings for Windows in Intune](https://learn.microsoft.com/intune/device-security/compliance/ref-windows-settings); [Microsoft Learn, Microsoft Defender for Endpoint for US Government customers](https://learn.microsoft.com/defender-endpoint/gov) |
@@ -2575,13 +2580,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Tier 2 without approval, like the other Tier 2 roles; Tier 2, eligible only, with approval required |
-| **Choice** | Tenant Creator is a Tier 2 role, eligible only and never active, with approval by PIM-Approvers-T2, an 8-hour activation, a ticket and 180-day eligibility, held through PRV-T2-TenantCreator with no administrative-unit scope. |
+| **Recommendation** | Tenant Creator is a Tier 2 role, eligible only and never active, with approval by PIM-Approvers-T2, an 8-hour activation, a ticket and 180-day eligibility, held through PRV-T2-TenantCreator with no administrative-unit scope. |
 | **Rationale** | The role lets its holder create tenants even when non-admin tenant creation is restricted, and the creator becomes Global Administrator of the new tenant, so an unapproved activation would put a tenant outside every policy. Microsoft recommends restricting tenant creation to the Tenant Creator role. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Microsoft Entra built-in roles: Tenant Creator](https://learn.microsoft.com/entra/identity/role-based-access-control/permissions-reference); [Microsoft Learn, Configure Microsoft Entra for Zero Trust: Protect tenants and isolate production systems](https://learn.microsoft.com/entra/fundamentals/zero-trust-protect-tenants) |
 | **Pages affected** | [Appendix B — PIM Role Settings Reference](../books/b04-access/appendix-b-pim-role-settings.md), [Chapter 09 — Access Governance: Packages, Reviews and Lifecycle](../books/b04-access/09-access-governance.md) |
 | **Date** | 2026-11-11 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 11, 2026. |
 
@@ -2592,13 +2597,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave them as values to confirm; Confirm them as the program's settled values |
-| **Choice** | Confirmed: a 4-hour administrator session; a quarterly sample of 25 user-consent grants; a partner tenant loses its allowlist entry after 90 days with no active access package assignment; the phishing-resistant authentication and recovery metric targets; a 1-day grace period on the mobile compliance policies, with Android passcode expiry left unset. |
+| **Recommendation** | Confirmed: a 4-hour administrator session; a quarterly sample of 25 user-consent grants; a partner tenant loses its allowlist entry after 90 days with no active access package assignment; the phishing-resistant authentication and recovery metric targets; a 1-day grace period on the mobile compliance policies, with Android passcode expiry left unset. |
 | **Rationale** | Each value was stated with its reason in its chapter and nothing found since argues for a different number; confirming them lets the evidence and drift checks treat them as baselines rather than proposals. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 07 — The Conditional Access Policy Library](../books/b04-access/07-the-conditional-access-policy-library.md), [Chapter 05 — Applications and Workload Identities](../books/b04-access/05-applications-and-workload-identities.md), [Appendix C — Partner Access Profile (Microsoft Entra)](../books/b04-access/appendix-c-partner-access-profile-entra.md), [Appendix D — Phishing-Resistant Authentication Runbooks](../books/b04-access/appendix-d-phishing-resistant-authentication-runbooks.md), [Chapter 10 — Operating and Evidencing the Fleet](../books/b05-devices/10-operating-and-evidencing-the-fleet.md) |
 | **Date** | 2026-11-11 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 11, 2026. The recovery-time target stays the CISO's to set from the drills. |
 
@@ -2609,13 +2614,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave them as design guidance to confirm; Confirm them as the program's settled thresholds |
-| **Choice** | Confirmed: an HSM-backed key for high-privilege applications; certificate renewal at 80% of lifetime; no redirect domain whose registration expires within 90 days; a yearly agent-disable test and a yearly federation recovery test; the secret rotation windows; the attack-path score with wave thresholds of 8 and 4; and the 90-day stale-application rule. |
+| **Recommendation** | Confirmed: an HSM-backed key for high-privilege applications; certificate renewal at 80% of lifetime; no redirect domain whose registration expires within 90 days; a yearly agent-disable test and a yearly federation recovery test; the secret rotation windows; the attack-path score with wave thresholds of 8 and 4; and the 90-day stale-application rule. |
 | **Rationale** | The thresholds are risk-based recommendations whose reasons the chapters give; confirming them fixes the values the drift checks and the remediation factory use. The score's thresholds still change after calibration. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Secure your Azure Key Vault certificates](https://learn.microsoft.com/azure/key-vault/certificates/secure-certificates) |
 | **Pages affected** | [Chapter 08 — Lifecycle, Monitoring and Decommissioning](../books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md), [Chapter 06 — DNS Identity, Certificates and DNSSEC](../books/b08-ddi/06-dns-identity-and-dnssec.md), [Chapter 06 — Credentials, Least Privilege and Access Policy for AI](../books/b17-ai-identity/06-credentials-and-least-privilege.md), [Chapter 09 — Building the Entra ID Target](../books/b02-identity/09-building-the-entra-target.md), [Chapter 14 — Applications, Secrets and Configuration Drift](../books/b13-governance/14-application-secret-and-configuration-governance.md), [Chapter 02 — Triaging the Portfolio](../books/b18-application-modernization/02-triaging-the-portfolio.md), [Appendix A — Identity Remediation Work Packages](../books/b18-application-modernization/appendix-a-identity-remediation-work-packages.md) |
 | **Date** | 2026-11-11 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 11, 2026. |
 
@@ -2626,13 +2631,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave the approvers, expiry limits and severities as proposed; Confirm them |
-| **Choice** | Confirmed: the approvers for each register category; at most one year for a service principal that can't activate and six months for Other; and the drift severities for an unregistered permanent assignment, an expired entry and a changed role setting. |
+| **Recommendation** | Confirmed: the approvers for each register category; at most one year for a service principal that can't activate and six months for Other; and the drift severities for an unregistered permanent assignment, an expired entry and a changed role setting. |
 | **Rationale** | The routes reuse *Governance, Drift and Evidence*'s split between a bounded exception the CISO approves and a risk acceptance the authorizing official decides; Microsoft recommends no permanent assignments other than the emergency accounts. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Plan a Privileged Identity Management deployment](https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-deployment-plan) |
 | **Pages affected** | [Chapter 14 — Applications, Secrets and Configuration Drift](../books/b13-governance/14-application-secret-and-configuration-governance.md) |
 | **Date** | 2026-11-11 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 11, 2026. |
 
@@ -2643,13 +2648,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave them as design guidance; Confirm them as program decisions |
-| **Choice** | Confirmed as program decisions: emergency accounts are kept out of every dynamic rule and wave, and excluded from the phishing-resistant authentication-strength policies; IP-restricted anonymous relay is the preferred relay method for a gMSA workload; SD-WAN's break-glass path is a local AAA account plus out-of-band access; the DirectAccess retirement keeps its rollback steps; 802.1X behavior when RADIUS is unreachable is set and tested per vendor; the backout triggers in the thirteen implementation guides stand; and the Zero Trust mapping block doesn't apply to emergency calling. |
+| **Recommendation** | Confirmed as program decisions: emergency accounts are kept out of every dynamic rule and wave, and excluded from the phishing-resistant authentication-strength policies; IP-restricted anonymous relay is the preferred relay method for a gMSA workload; SD-WAN's break-glass path is a local AAA account plus out-of-band access; the DirectAccess retirement keeps its rollback steps; 802.1X behavior when RADIUS is unreachable is set and tested per vendor; the backout triggers in the thirteen implementation guides stand; and the Zero Trust mapping block doesn't apply to emergency calling. |
 | **Rationale** | Each position protects a way back or a way in when something fails, and each chapter gives its reason; confirming them stops them being read as optional. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 10 — Deploying to Test and Production](../books/b19-developer-workbook/10-deploying-to-test-and-production.md), [HR-Driven Identity: An Implementation Guide](../books/guides/hr-driven-identity-implementation.md), [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Building *Network and Transport*'s SD-WAN Design on Cisco Catalyst SD-WAN](../books/guides/cisco-sdwan-implementation.md), [Chapter 05 — SD-WAN, SASE and Governed-Path Transport](../books/b09-network/05-sd-wan-sase-and-governed-transport.md), [Chapter 07 — Network Access Control: 802.1X and RADIUS](../books/b09-network/07-network-access-control.md), [Chapter 05 — The Service Catalogs: ITSM and Teams Telephony](../books/b15-day2-operations/05-the-service-catalogs.md), [Ansible for Configuration Automation](../books/guides/ansible-configuration-automation.md), [Azure Arc Track: Implementation Guide](../books/guides/arc-track-implementation.md), [Attribute-Driven Migration: An Implementation Guide](../books/guides/attribute-driven-migration-implementation.md), [Distribution Point Consolidation: An Implementation Guide](../books/guides/dp-consolidation-implementation.md), [Building *HR-Driven Identity*'s HR Pipeline: Oracle Fusion Cloud HCM to Microsoft Entra ID](../books/guides/hcm-entra-implementation.md), [Intune Track Implementation: Attribute-Driven Management of End-User Devices](../books/guides/intune-track-implementation.md), [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md), [Privileged Access: An Implementation Guide](../books/guides/privileged-access-implementation.md), [Provider Notices: An Implementation Guide](../books/guides/provider-notices-implementation.md), [Ticket-to-Machine on ServiceNow and SailPoint: An Example Implementation Guide](../books/guides/ttm-servicenow-sailpoint.md) |
 | **Date** | 2026-11-11 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 11, 2026. |
 
@@ -2660,13 +2665,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave it as an unnumbered procedure in *Identity and Directory*; Number it in *Access and Privilege*'s library |
-| **Choice** | It is CA039-SyncAccounts-LocationRestriction, in wave 4, with two forms under one number: a user form for the Directory Synchronization Accounts role while any legacy connector account exists (Entra ID P1, emergency access group excluded by the library's convention) and a workload form, CA039-SyncSP-LocationRestriction, for the Connect Sync service principal (Workload ID Premium). Both block any location except NL-SyncServerEgress and start in report-only. |
+| **Recommendation** | It is CA039-SyncAccounts-LocationRestriction, in wave 4, with two forms under one number: a user form for the Directory Synchronization Accounts role while any legacy connector account exists (Entra ID P1, emergency access group excluded by the library's convention) and a workload form, CA039-SyncSP-LocationRestriction, for the Connect Sync service principal (Workload ID Premium). Both block any location except NL-SyncServerEgress and start in report-only. |
 | **Rationale** | Microsoft's Zero Trust guidance says the directory sync account should be locked down to named locations; a numbered policy is exported, reviewed and drift-checked with the rest of the library. A Conditional Access policy targets either users or workload identities, so one number carries two forms. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Configure Microsoft Entra for Zero Trust: Protect identities and secrets](https://learn.microsoft.com/entra/fundamentals/zero-trust-protect-identities); [Microsoft Learn, Microsoft Entra Conditional Access for workload identities](https://learn.microsoft.com/entra/identity/conditional-access/workload-identity) |
 | **Pages affected** | [Chapter 07 — The Conditional Access Policy Library](../books/b04-access/07-the-conditional-access-policy-library.md), [Appendix A — Conditional Access Policy Templates](../books/b04-access/appendix-a-conditional-access-templates.md), [Chapter 09 — Building the Entra ID Target](../books/b02-identity/09-building-the-entra-target.md) |
 | **Date** | 2026-11-11 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 11, 2026. Extends [WD-026](#wd-026)'s numbering. |
 
@@ -2677,13 +2682,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | 60 minutes per domain; 4 hours for full effect |
-| **Choice** | The program plans on 4 hours for the change to take full effect, and cites both Learn figures: up to 60 minutes per domain from the migration guide, and up to 4 hours from the AD FS to Microsoft Entra FAQ. |
+| **Recommendation** | The program plans on 4 hours for the change to take full effect, and cites both Learn figures: up to 60 minutes per domain from the migration guide, and up to 4 hours from the AD FS to Microsoft Entra FAQ. |
 | **Rationale** | Planning on the longer figure keeps the change window, the help desk's watch and any rollback decision inside the period Microsoft gives for full effect. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Migrate from federation to cloud authentication](https://learn.microsoft.com/entra/identity/hybrid/connect/migrate-from-federation-to-cloud-authentication); [Microsoft Learn, AD FS to Microsoft Entra FAQ](https://learn.microsoft.com/windows-server/identity/ad-fs/decommission/ad-fs-to-azure-ad-faq) |
 | **Pages affected** | [Chapter 09 — Building the Entra ID Target](../books/b02-identity/09-building-the-entra-target.md), [Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md) |
 | **Date** | 2026-11-11 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 11, 2026. |
 
@@ -2694,13 +2699,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Manual mode on the built-in Administrator; Automatic mode, built-in account, name randomized; Automatic mode, custom account, built-in Administrator disabled; As the previous option, with the managed account disabled until needed |
-| **Choice** | ES-006 moves to automatic account management with a custom managed account (FMPLocalAdmin, enabled, name not randomized) and the built-in Administrator disabled. Devices below Windows 11, version 24H2 keep the earlier manual-mode profile until they cross the floor; the move runs through the hardening rings with a rollback to the manual profile. |
+| **Recommendation** | ES-006 moves to automatic account management with a custom managed account (FMPLocalAdmin, enabled, name not randomized) and the built-in Administrator disabled. Devices below Windows 11, version 24H2 keep the earlier manual-mode profile until they cross the floor; the move runs through the hardening rings with a rollback to the manual profile. |
 | **Rationale** | Microsoft recommends automatic mode at all times except rare cases, targeting a custom account with the built-in Administrator left unused and disabled. CP-001's 24H2 floor means every compliant workstation can take it. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Windows LAPS account management modes](https://learn.microsoft.com/windows-server/identity/laps/laps-concepts-account-management-modes); [Microsoft Learn, Configure policy settings for Windows LAPS](https://learn.microsoft.com/windows-server/identity/laps/laps-management-policy-settings); [Microsoft Learn, Windows Local Administrator Password Solution in Microsoft Entra ID](https://learn.microsoft.com/entra/identity/devices/howto-manage-local-admin-passwords) |
 | **Pages affected** | [Chapter 08 — GPO to Intune Policy Migration](../books/b05-devices/08-gpo-to-intune-policy-migration.md) |
 | **Date** | 2026-11-11 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 11, 2026. Learn doesn't state automatic mode's availability by cloud; the GCC pilot confirms it. |
 
@@ -2711,13 +2716,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave the three questions open; Adopt the guide's three recommendations |
-| **Choice** | gMSA containers run only on domain-joined hosts; a gMSA whose workload holds no SPN is created outbound-only (-RestrictToOutboundAuthenticationOnly) by default; and creating gMSAs is a right delegated on the service-account OU, not a Domain Admins task, with Domain Admins kept for the dMSA steps Learn says need it. |
+| **Recommendation** | gMSA containers run only on domain-joined hosts; a gMSA whose workload holds no SPN is created outbound-only (-RestrictToOutboundAuthenticationOnly) by default; and creating gMSAs is a right delegated on the service-account OU, not a Domain Admins task, with Domain Admins kept for the dMSA steps Learn says need it. |
 | **Rationale** | Learn's pattern for non-domain-joined container hosts brings back a stored domain password; outbound-only removes inbound authentication a no-SPN service doesn't need; and Learn allows the delegated create right, which keeps day-to-day work out of Domain Admins. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Manage group Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts); [Microsoft Learn, Create gMSAs for Windows containers](https://learn.microsoft.com/virtualization/windowscontainers/manage-containers/manage-serviceaccounts) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md) |
 | **Date** | 2026-11-11 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 11, 2026. The Non-Person Identity kit's Chapter 06 write path still names Domain Admins or a delegated right; naming the delegated group there is a kit change, not made here. |
 
@@ -2728,13 +2733,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | GCC Moderate as the target, with other clouds and their sources as side notes; GCC Moderate only, with civilian sources |
-| **Choice** | The workbook covers Microsoft 365 GCC Moderate only, with commercial Azure: no GCC High or DoD, and none of the DoD policy sources (its zero trust strategy and reference architecture, the cloud computing SRG and impact levels, the 8140 and 8570 workforce directives, CMMC, or STIGs framed as its material). Where a page needs an authority, it cites the civilian source: the CISA Zero Trust Maturity Model, OMB M-22-09, NIST SP 800-207, SP 800-53 and SP 800-63, or FedRAMP. |
+| **Recommendation** | The workbook covers Microsoft 365 GCC Moderate only, with commercial Azure: no GCC High or DoD, and none of the DoD policy sources (its zero trust strategy and reference architecture, the cloud computing SRG and impact levels, the 8140 and 8570 workforce directives, CMMC, or STIGs framed as its material). Where a page needs an authority, it cites the civilian source: the CISA Zero Trust Maturity Model, OMB M-22-09, NIST SP 800-207, SP 800-53 and SP 800-63, or FedRAMP. |
 | **Rationale** | GCC Moderate is the only environment the workbook is written for; other clouds and their sources added noise and kept creeping back into pages, decks and kits. |
 | **Basis** | Workbook design |
 | **Sources** | [CISA, Zero Trust Maturity Model](https://www.cisa.gov/zero-trust-maturity-model); [OMB, M-22-09 Moving the U.S. Government Toward Zero Trust Cybersecurity Principles](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf); [NIST, SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) |
 | **Pages affected** | [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md), [Federal Framework Crosswalk](../reference/federal-framework-crosswalk.md), [Source Register](../reference/source-register.md) |
 | **Date** | 2026-11-13 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#613](https://github.com/WhalerMike/modernization-workbook/pull/613), [#615](https://github.com/WhalerMike/modernization-workbook/pull/615), [#616](https://github.com/WhalerMike/modernization-workbook/pull/616), [#617](https://github.com/WhalerMike/modernization-workbook/pull/617) |
 | **Note** | Basis: workbook owner decision, November 13, 2026. Supersedes [WD-004](#wd-004), [WD-076](#wd-076), [WD-085](#wd-085), [WD-091](#wd-091) and [WD-145](#wd-145). The kits sweep PR applies it to the example code. On November 13, 2026 the owner also had the superseded entries' recorded wording rewritten to remove GCC High and DoD. |
 
@@ -2745,7 +2750,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Wherever a provider offers one, as an alternative location; Only where a workload runs there or the provider's commercial side lacks the same authorization |
-| **Choice** | A provider's separate government cloud stays only where a workload actually runs there or where the provider's commercial side lacks the same authorization. Oracle US Government Cloud (realm OC2, regions us-langley-1 and us-luke-1, hosts on oraclegovcloud.com) stays wherever HR or Oracle pages need it, because the HR platform may be built there; which realm the Oracle HCM application runs in is unconfirmed and isn't stated as fact. Oracle US Defense Cloud and Oracle's impact-level wording stay out. AWS GovCloud (US) and Google Assured Workloads appear only in cross-provider comparisons, named as the provider names them; the program's AWS and Google Cloud workloads run on the commercial offerings, and a vendor service that is itself hosted in AWS GovCloud (US) is still described as hosted there. Microsoft 365 GCC Moderate with commercial Azure stays the baseline (WD-155). |
+| **Recommendation** | A provider's separate government cloud stays only where a workload actually runs there or where the provider's commercial side lacks the same authorization. Oracle US Government Cloud (realm OC2, regions us-langley-1 and us-luke-1, hosts on oraclegovcloud.com) stays wherever HR or Oracle pages need it, because the HR platform may be built there; which realm the Oracle HCM application runs in is unconfirmed and isn't stated as fact. Oracle US Defense Cloud and Oracle's impact-level wording stay out. AWS GovCloud (US) and Google Assured Workloads appear only in cross-provider comparisons, named as the provider names them; the program's AWS and Google Cloud workloads run on the commercial offerings, and a vendor service that is itself hosted in AWS GovCloud (US) is still described as hosted there. Microsoft 365 GCC Moderate with commercial Azure stays the baseline (WD-155). |
 | **Rationale** | AWS's commercial US East/West Regions are FedRAMP Certified at Moderate and commercial Azure at High, so the program's Moderate systems don't need either provider's government cloud. The FedRAMP Marketplace lists no commercial OCI infrastructure offering, and the HR platform may be built in Oracle's government realm. |
 | **Basis** | Workbook design |
 | **Sources** | [AWS, FedRAMP](https://aws.amazon.com/compliance/fedramp/); [Oracle, Oracle US Government Cloud](https://docs.oracle.com/en-us/iaas/Content/General/Concepts/govfedramp.htm); [FedRAMP, Marketplace product data](https://www.fedramp.gov/marketplace/products.json) |
@@ -2763,13 +2768,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | AWS commercial Regions, with AWS GovCloud (US) only in comparisons (WD-156); AWS GovCloud (US) as the program's AWS environment |
-| **Choice** | The program's AWS estate runs in AWS GovCloud (US) (partition aws-us-gov, Regions us-gov-west-1 and us-gov-east-1). Pages, kits and decks name AWS GovCloud (US) as the program's AWS environment; scripts and examples default to us-gov-west-1 and use the aws-us-gov partition in ARNs and endpoints. One exception: the Amazon Connect contact center stays in AWS commercial Regions, because several Connect features (agent assist, agentic voice and the generative AI features of Contact Lens) aren't available in AWS GovCloud (US); the region decision is documented in the ATO. The rest of WD-156 stands: a provider's separate government cloud stays only where a workload actually runs there or where the provider's commercial side lacks the same authorization; Oracle US Government Cloud (realm OC2) stays wherever HR or Oracle pages need it, without stating which realm the Oracle HCM application runs in; Oracle US Defense Cloud and Oracle's impact-level wording stay out; Google Assured Workloads appears only in cross-provider comparisons. Microsoft 365 GCC Moderate with commercial Azure stays the baseline (WD-155). |
+| **Recommendation** | The program's AWS estate runs in AWS GovCloud (US) (partition aws-us-gov, Regions us-gov-west-1 and us-gov-east-1). Pages, kits and decks name AWS GovCloud (US) as the program's AWS environment; scripts and examples default to us-gov-west-1 and use the aws-us-gov partition in ARNs and endpoints. One exception: the Amazon Connect contact center stays in AWS commercial Regions, because several Connect features (agent assist, agentic voice and the generative AI features of Contact Lens) aren't available in AWS GovCloud (US); the region decision is documented in the ATO. The rest of WD-156 stands: a provider's separate government cloud stays only where a workload actually runs there or where the provider's commercial side lacks the same authorization; Oracle US Government Cloud (realm OC2) stays wherever HR or Oracle pages need it, without stating which realm the Oracle HCM application runs in; Oracle US Defense Cloud and Oracle's impact-level wording stay out; Google Assured Workloads appears only in cross-provider comparisons. Microsoft 365 GCC Moderate with commercial Azure stays the baseline (WD-155). |
 | **Rationale** | The workbook owner confirmed that the AWS estate is in AWS GovCloud (US), so WD-156's test (a workload actually runs there) puts AWS GovCloud in the pages as the program's environment. AWS lists GovCloud (US) as FedRAMP Certified Class D (formerly High), which includes the Moderate controls. |
 | **Basis** | Workbook design |
 | **Sources** | [AWS, AWS GovCloud (US) User Guide](https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/whatis.html); [AWS, FedRAMP](https://aws.amazon.com/compliance/fedramp/); [FedRAMP, Marketplace product data](https://www.fedramp.gov/marketplace/products.json) |
 | **Pages affected** | [`CONTRIBUTING.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/CONTRIBUTING.md), [Chapter 07 — Cloud Private Endpoints, SDN and IPAM Consistency](../books/b08-ddi/07-cloud-private-endpoints-and-ipam.md), [Chapter 05 — The Landing Zone](../books/b10-cloud-boundary/05-the-landing-zone.md), [Chapter 09 — Control Compliance Automation: AWS and VMware](../books/b15-day2-operations/09-control-automation-aws-and-vmware.md), [Cloud DNS on AWS, Azure and Oracle Cloud: Native Resolvers, Infoblox and BIND](../evaluations/cloud-dns-resolvers-infoblox-bind.md), [`docs/compliance/Vol_I_Book_06_Federal_Telecommunications_Modernization.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_I_Book_06_Federal_Telecommunications_Modernization.md) |
 | **Date** | 2026-11-16 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#642](https://github.com/WhalerMike/modernization-workbook/pull/642) |
 | **Note** | Basis: workbook owner decision, November 16, 2026. Supersedes [WD-156](#wd-156), whose rule it restates with AWS GovCloud (US) as the program's AWS environment. Restores the AWS GovCloud content that PR #627 and deck pass 3 changed to commercial Regions. The contact-center exception was confirmed by the workbook owner on November 16, 2026. |
 
@@ -2780,13 +2785,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Change them before approval; Accept them as built |
-| **Choice** | Accepted as built. The New Look catalog keeps its nine roles and their mapping, its levels (books Unrated; guides and workbooks derived from audience) and its content-type labels, and New Look stays a preview. Building Azure Security pins no Microsoft sample under examples/third_party: its chapters start from the guide's Learn commands and queries (its research gap 11). The Azure Security chapter tours keep their recorded length, about 8 to 10 minutes each. |
+| **Recommendation** | Accepted as built. The New Look catalog keeps its nine roles and their mapping, its levels (books Unrated; guides and workbooks derived from audience) and its content-type labels, and New Look stays a preview. Building Azure Security pins no Microsoft sample under examples/third_party: its chapters start from the guide's Learn commands and queries (its research gap 11). The Azure Security chapter tours keep their recorded length, about 8 to 10 minutes each. |
 | **Rationale** | The workbook owner accepted the open items with the approval of every waiting page on November 18, 2026; none needs a change. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`data/catalog-overrides.yml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/catalog-overrides.yml), [`docs/project-plans/developer-workbooks/azure-security/_verification/research-gaps.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/project-plans/developer-workbooks/azure-security/_verification/research-gaps.md), [Building Azure Security](../project-plans/developer-workbooks/azure-security/index.md) |
 | **Date** | 2026-11-18 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | [#647](https://github.com/WhalerMike/modernization-workbook/pull/647), [#648](https://github.com/WhalerMike/modernization-workbook/pull/648), [#650](https://github.com/WhalerMike/modernization-workbook/pull/650) |
 | **Note** | Basis: workbook owner decision, November 18, 2026. |
 
@@ -2797,13 +2802,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep the svc- prefix for every service account; A gmsa- or dmsa- prefix and an application short name, with matching group names |
-| **Choice** | A gMSA is named gmsa-<app> and a dMSA dmsa-<app>, where <app> is the system's short name, with a role suffix only where one system needs more than one account, and the whole name 15 characters or fewer before the trailing $ (the Non-Person Identity kit already refuses longer names). Each account's retriever group is DL-gMSA-<app>-Hosts. The group delegated the right to create gMSAs is DL-gMSA-Creators, and the pipeline's own gMSA is gmsa-msapipe. A user account kept as a service account keeps its svc- name until it's converted. |
+| **Recommendation** | A gMSA is named gmsa-<app> and a dMSA dmsa-<app>, where <app> is the system's short name, with a role suffix only where one system needs more than one account, and the whole name 15 characters or fewer before the trailing $ (the Non-Person Identity kit already refuses longer names). Each account's retriever group is DL-gMSA-<app>-Hosts. The group delegated the right to create gMSAs is DL-gMSA-Creators, and the pipeline's own gMSA is gmsa-msapipe. A user account kept as a service account keeps its svc- name until it's converted. |
 | **Rationale** | Learn requires a forest-unique name and states no maximum length, so the program keeps the kit's 15-character limit and tests a name in the test domain. A prefix by type lets the inventory, Defender for Identity's service-account list and SailPoint's correlation rules sort accounts without a lookup; the kit's fixtures already use gmsa- and dmsa-. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Manage group Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Chapter 06 — gMSAs, dMSAs and the Kerberos Island](../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (the gMSA standardization plan's D-1). Names [WD-154](#wd-154)'s delegated group. November 25, 2026: Learn's New-ADServiceAccount reference does recommend a sAMAccountName of 15 characters or less for older operating systems; the details are [WD-173](#wd-173). |
 
@@ -2814,13 +2819,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | A computer account or a group; Always a domain local group of the hosts |
-| **Choice** | Always a domain local security group of the hosts that run the workload (DL-gMSA-<app>-Hosts), never a single computer account, so that adding or removing a host is a reviewed group change and the group is the gMSA's blast radius. |
+| **Recommendation** | Always a domain local security group of the hosts that run the workload (DL-gMSA-<app>-Hosts), never a single computer account, so that adding or removing a host is a reviewed group change and the group is the gMSA's blast radius. |
 | **Rationale** | Learn recommends a security group of the hosts, and its containers page creates it as a domain local group. One rule makes the retriever list reviewable in SailPoint and Defender for Identity the same way for every account. |
 | **Basis** | Microsoft Learn |
 | **Sources** | [Microsoft Learn, Manage group Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts); [Microsoft Learn, Create gMSAs for Windows containers](https://learn.microsoft.com/virtualization/windowscontainers/manage-containers/manage-serviceaccounts) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Chapter 08 — Assessing the Forest](../books/b02-identity/08-assessing-the-forest.md), [Chapter 06 — gMSAs, dMSAs and the Kerberos Island](../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md), [Chapter 11 — Deploying to Test and Production](../project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (D-2). |
 
@@ -2831,13 +2836,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | The default Managed Service Accounts container; A dedicated service-account OU with the create right delegated there |
-| **Choice** | A dedicated service-account OU (<service-account-ou>), created with New-ADServiceAccount -Path, with the create right delegated there to DL-gMSA-Creators, as WD-154 set out. |
+| **Recommendation** | A dedicated service-account OU (<service-account-ou>), created with New-ADServiceAccount -Path, with the create right delegated there to DL-gMSA-Creators, as WD-154 set out. |
 | **Rationale** | Learn's two pages differ: the Entra page on securing gMSAs says gMSAs must be in the Managed Service Accounts container, while the New-ADServiceAccount reference takes any OU in -Path and uses that container only as the default. A dedicated OU lets the create right, Group Policy and SailPoint's aggregation scope cover service accounts and nothing else. Pages cite both Learn pages and say why the program uses the OU. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Secure group managed service accounts](https://learn.microsoft.com/entra/architecture/service-accounts-group-managed); [Microsoft Learn, New-ADServiceAccount](https://learn.microsoft.com/powershell/module/activedirectory/new-adserviceaccount) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (D-3). Keeps [WD-154](#wd-154) and adds the Learn pages that bear on it. |
 
@@ -2848,13 +2853,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | ServiceNow for low-risk requests and SailPoint for the rest, as the ticket-to-machine guide's example splits them; SailPoint for every request, reached through the agency's own access-request front end |
-| **Choice** | SailPoint approves every managed service account request, created, changed or retired, whatever its risk tier. Requests come in through the agency's system access management tool, its own front end to SailPoint (or SailPoint's request center where an agency has none). ServiceNow keeps the change record, the typed findings and the decommission ticket, and never approves the account. |
+| **Recommendation** | SailPoint approves every managed service account request, created, changed or retired, whatever its risk tier. Requests come in through the agency's system access management tool, its own front end to SailPoint (or SailPoint's request center where an agency has none). ServiceNow keeps the change record, the typed findings and the decommission ticket, and never approves the account. |
 | **Rationale** | The program follows an agency pattern in which identity approvals belong to SailPoint and are reached through an internal access-management tool. One approver system for one kind of request keeps the ticket-to-machine rule of one approver per authority class. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Ticket-to-Machine on ServiceNow and SailPoint: An Example Implementation Guide](../books/guides/ttm-servicenow-sailpoint.md), [Building an internal Ticket-to-Machine task catalog](../books/guides/ttm-task-catalog.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026. Applies to managed service accounts only; the ticket-to-machine guide's split stays as its example for other requests. |
 
@@ -2865,13 +2870,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | A person signed in with the delegated rights runs the approved plan; A pipeline runs the approved plan as its own gMSA with only the delegated rights, and a person runs the steps that need Domain Admins or delete |
-| **Choice** | After SailPoint approves and ServiceNow records the change, a pipeline runs the Non-Person Identity kit's hashed Chapter 06 plan as gmsa-msapipe, which holds only the delegated rights on the service-account OU: create gMSAs, write their retriever groups and PrincipalsAllowedToRetrieveManagedPassword, and disable and move superseded accounts in the service-account OUs. The authorizing official accepts that as an autonomous class. A person runs the dMSA steps (Domain Admins), Uninstall-ADServiceAccount on hosts, and every delete. SailPoint reads, correlates and certifies gMSAs and never writes them. |
+| **Recommendation** | After SailPoint approves and ServiceNow records the change, a pipeline runs the Non-Person Identity kit's hashed Chapter 06 plan as gmsa-msapipe, which holds only the delegated rights on the service-account OU: create gMSAs, write their retriever groups and PrincipalsAllowedToRetrieveManagedPassword, and disable and move superseded accounts in the service-account OUs. The authorizing official accepts that as an autonomous class. A person runs the dMSA steps (Domain Admins), Uninstall-ADServiceAccount on hosts, and every delete. SailPoint reads, correlates and certifies gMSAs and never writes them. |
 | **Rationale** | Automated account management (AC-2(1)) and a plan approved by its hash leave no portal clicks and a complete record, and the pipeline's identity is itself a gMSA with the narrowest rights. Steps that need Domain Admins or that can't be undone stay with a person. |
 | **Basis** | Workbook design |
 | **Sources** | [NIST SP 800-53 Rev. 5, AC-2(1) Automated System Account Management](https://csrc.nist.gov/projects/cprt/catalog#/cprt/framework/version/SP_800_53_5_2_0/home?element=AC-02(01)) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Chapter 06 — gMSAs, dMSAs and the Kerberos Island](../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md), [`examples/non-person-identity/config/calls-ch06.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/config/calls-ch06.json) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (D-4, with the automation choice). Replaces the kit's earlier rule that the write path is run by a person and never by a scheduled job or a service account. |
 
@@ -2882,13 +2887,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | One application owner; Two named technical owners and a federal-employee sponsor, as for every non-person identity |
-| **Choice** | Every non-person identity, Active Directory service accounts included, has two named technical owners and a sponsor who is a federal employee mastered in HR. |
+| **Recommendation** | Every non-person identity, Active Directory service accounts included, has two named technical owners and a sponsor who is a federal employee mastered in HR. |
 | **Rationale** | The service-account guide and the Non-Person Identity guide's record already ask for it; the sample plan's NP1.1 and Gate 1 asked for one application owner. One rule removes the conflict. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Non-Person Identity Modernization: Service Accounts, Workload Identities and AI Agents](../project-plans/non-person-identity.md), [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (D-5). |
 
@@ -2899,13 +2904,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Program G5; D08; Whatever the authorizing official accepts |
-| **Choice** | An end date the authorizing official accepts, recorded by program D08, and never later than program G5 (AD retired), or the Kerberos island's end-of-life date where D11 chooses an island. |
+| **Recommendation** | An end date the authorizing official accepts, recorded by program D08, and never later than program G5 (AD retired), or the Kerberos island's end-of-life date where D11 chooses an island. |
 | **Rationale** | D08 is when the program sets its legacy-authentication end dates and G5 is when AD retires; the Non-Person Identity kit's Chapter 06 already bounds a kept gMSA by G5 and the island by D11. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Chapter 06 — gMSAs, dMSAs and the Kerberos Island](../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (D-6). |
 
@@ -2916,13 +2921,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Quarterly for all; By the identity's risk tier |
-| **Choice** | Each gMSA, dMSA and remaining service account is certified by its two owners in a SailPoint certification campaign on its risk tier's cadence: quarterly for R1, twice a year for R2 and annually for R3. The owners confirm it's still needed, the owners and sponsor, the retriever group's members, its SPNs and that it's in no privileged group; a revoke opens a ServiceNow task. |
+| **Recommendation** | Each gMSA, dMSA and remaining service account is certified by its two owners in a SailPoint certification campaign on its risk tier's cadence: quarterly for R1, twice a year for R2 and annually for R3. The owners confirm it's still needed, the owners and sponsor, the retriever group's members, its SPNs and that it's in no privileged group; a revoke opens a ServiceNow task. |
 | **Rationale** | The cadence is the one Access and Privilege already sets for application access by risk tier, so one calendar covers both. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (D-7). |
 
@@ -2933,13 +2938,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | 30 days; 60 days; 90 days |
-| **Choice** | 90 days after it's disabled, with no sign-in seen in that time, then deleted through the decommission ticket. |
+| **Recommendation** | 90 days after it's disabled, with no sign-in seen in that time, then deleted through the decommission ticket. |
 | **Rationale** | The same 90 days as the program's service principal inactivity rule (VK-NPI-09) and Defender for Identity's stale service account assessment. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Security posture assessments for accounts (Defender for Identity)](https://learn.microsoft.com/defender-for-identity/security-posture-assessments/accounts) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (D-8). |
 
@@ -2950,13 +2955,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Allow hand runs in production; leave the move to a person; Every production write goes through the approved plan, and the plan also moves the disabled account |
-| **Choice** | Every production write for a managed service account goes through the approved Chapter 06 plan, including the deploy runbook's smoke-test account. DisableSuperseded disables the old account and moves it to the holding OU in the same plan. |
+| **Recommendation** | Every production write for a managed service account goes through the approved Chapter 06 plan, including the deploy runbook's smoke-test account. DisableSuperseded disables the old account and moves it to the holding OU in the same plan. |
 | **Rationale** | The service-account guide already says production AD writes go through the write path; the deploy chapter's hand-created account and the guide's move to the holding OU were the exceptions. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 11 — Deploying to Test and Production](../project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md), [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (D-9). |
 
@@ -2967,13 +2972,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Each page maps them; *Governance, Drift and Evidence*, Appendix A gets the rows, re-read from FedRAMP, and pages point to them |
-| **Choice** | The rows for IA-4, IA-5, IA-9, AC-2(1), AC-2(3), AC-2(4), AC-6(5), AC-6(7) and AU-6 are added to *Governance, Drift and Evidence*, Appendix A, from FedRAMP's Key Security Indicators re-read on November 20, 2026, with 'none' where FedRAMP lists none, and the Non-Person Identity and service-account pages use them. |
+| **Recommendation** | The rows for IA-4, IA-5, IA-9, AC-2(1), AC-2(3), AC-2(4), AC-6(5), AC-6(7) and AU-6 are added to *Governance, Drift and Evidence*, Appendix A, from FedRAMP's Key Security Indicators re-read on November 20, 2026, with 'none' where FedRAMP lists none, and the Non-Person Identity and service-account pages use them. |
 | **Rationale** | *Governance, Drift and Evidence*, Appendix A is the workbook's one control-to-indicator table; the pages had filled its gaps with mappings that disagreed. |
 | **Basis** | External requirement |
 | **Sources** | [FedRAMP, Key Security Indicators](https://www.fedramp.gov/2026/reference/key-security-indicators/) |
 | **Pages affected** | [Appendix A — Requirements Mapping: Controls, Mandates and Books](../books/b13-governance/appendix-a-requirements-mapping.md), [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md), [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026 (D-10). |
 
@@ -2984,13 +2989,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | People run the steps in the Microsoft portals and consoles; Machines run, check and record every step they can; people decide, approve and accept risk |
-| **Choice** | Machines and scripts run, verify and record every step they can: the request's checks, the plan, the AD writes, the re-read, the monitoring, the certification campaigns and the evidence. People decide, approve in SailPoint, accept risk and run the few steps that need Domain Admins or delete. Pages say that this supports the federal requirements better than work done by hand in a portal, and say where the limits are. |
+| **Recommendation** | Machines and scripts run, verify and record every step they can: the request's checks, the plan, the AD writes, the re-read, the monitoring, the certification campaigns and the evidence. People decide, approve in SailPoint, accept risk and run the few steps that need Domain Admins or delete. Pages say that this supports the federal requirements better than work done by hand in a portal, and say where the limits are. |
 | **Rationale** | NIST SP 800-53 has controls for automated account management, disabling and auditing (AC-2(1), AC-2(3), AC-2(4)), FedRAMP's indicators include automating account and secret management, and CISA's Zero Trust Maturity Model treats automation and orchestration as a cross-cutting capability. Separation of duties, approval by designated people and the governance of the automation's own identity still apply. |
 | **Basis** | External requirement |
 | **Sources** | [NIST SP 800-53 Rev. 5, AC-2 Account Management](https://csrc.nist.gov/projects/cprt/catalog#/cprt/framework/version/SP_800_53_5_2_0/home?element=AC-02); [FedRAMP, Key Security Indicators](https://www.fedramp.gov/2026/reference/key-security-indicators/); [CISA, Zero Trust Maturity Model](https://www.cisa.gov/zero-trust-maturity-model) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md) |
 | **Date** | 2026-11-20 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 20, 2026. |
 
@@ -3001,13 +3006,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Microsoft only (AD, Entra ID, Azure, Arc), with AWS and OCI left to each platform's team; The track also covers the program's AWS GovCloud (US) and OCI (OC2) workload identities through the same six gates |
-| **Choice** | The track covers them. Every IAM role, IAM user and its credentials, IAM Roles Anywhere trust anchor and profile, and OIDC provider in the program's AWS GovCloud (US) accounts, and every OCI user's credentials, dynamic group and workload principal in its OC2 tenancy, is inventoried, joined to a system record with two owners and a sponsor, given a target, held to the credential and privilege rules, and run through the lifecycle, like an Entra or AD identity. Platform-issued temporary credentials are the target: an IAM role or an OCI instance, resource or workload principal. A long-lived secret (an IAM user access key; an OCI API signing key, auth token or customer secret key) is an exception under [*Governance, Drift and Evidence*, Chapter 14](../books/b13-governance/14-application-secret-and-configuration-governance.md#secrets-governance)'s criteria. Federation between AWS GovCloud (US) and the program's Entra tenant, in either direction, is used only after a test in the program's accounts shows it works |
+| **Recommendation** | The track covers them. Every IAM role, IAM user and its credentials, IAM Roles Anywhere trust anchor and profile, and OIDC provider in the program's AWS GovCloud (US) accounts, and every OCI user's credentials, dynamic group and workload principal in its OC2 tenancy, is inventoried, joined to a system record with two owners and a sponsor, given a target, held to the credential and privilege rules, and run through the lifecycle, like an Entra or AD identity. Platform-issued temporary credentials are the target: an IAM role or an OCI instance, resource or workload principal. A long-lived secret (an IAM user access key; an OCI API signing key, auth token or customer secret key) is an exception under [*Governance, Drift and Evidence*, Chapter 14](../books/b13-governance/14-application-secret-and-configuration-governance.md#secrets-governance)'s criteria. Federation between AWS GovCloud (US) and the program's Entra tenant, in either direction, is used only after a test in the program's accounts shows it works |
 | **Rationale** | AWS says to require workloads to use temporary credentials with IAM roles, and Oracle recommends instance principals for software and rotating API keys every 90 days or less. The program's AWS estate is in AWS GovCloud (US) ([WD-157](#wd-157)) and its HR platform on OCI, so a Microsoft-only track leaves their non-person identities without an owner, a target or a review. AWS documents GovCloud (US) for outbound federation across AWS partitions, not to an outside relying party such as Entra, so that path waits for a test |
 | **Basis** | Workbook design |
 | **Sources** | [AWS, Security best practices in IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html); [AWS, IAM in AWS GovCloud (US)](https://docs.aws.amazon.com/govcloud-us/latest/UserGuide/govcloud-iam.html); [Oracle, IAM Credentials (Securing IAM)](https://docs.oracle.com/en-us/iaas/Content/Security/Reference/iam_security_topic-IAM_Credentials.htm); [Microsoft Learn, Workload identity federation](https://learn.microsoft.com/entra/workload-id/workload-identity-federation) |
 | **Pages affected** | [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md), [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Chapter 14 — Applications, Secrets and Configuration Drift](../books/b13-governance/14-application-secret-and-configuration-governance.md) |
 | **Date** | 2026-11-24 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 24, 2026 ("Yes, extend the track to AWS GovCloud and OCI"). The developer workbook's read-only AWS and OCI inventory kit and the training module follow in later changes. |
 
@@ -3018,13 +3023,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Tag keys left to each platform team, checked only by the developer workbook's Chapter 13 kit; The program's tag keys SystemId, Owner1, Owner2 and Sponsor on every AWS and OCI workload identity, exported by the guide's Step 1g and checked by a validation kit check, VK-NPI-10 |
-| **Choice** | Every IAM role, workload IAM user, OCI user that holds a credential and OCI dynamic group carries four tags: `SystemId` (the system record), `Owner1` and `Owner2` (the two human technical owners) and `Sponsor` (the federal sponsor). One key per owner: AWS tag values allow letters, numbers, spaces and `_ . : / = + - @`, so no comma or semicolon to list two people in one value. In OCI they're freeform tags or defined tags. The implementation guide's Step 1g exports them (`list-user-tags`, `list-role-tags`), because `ListUsers` and `ListRoles` return no tags, and the validation kit's VK-NPI-10 checks them, with the long-lived credentials, OIDC trusts and IAM Roles Anywhere CRLs, from the Step 1g and 1h exports |
+| **Recommendation** | Every IAM role, workload IAM user, OCI user that holds a credential and OCI dynamic group carries four tags: `SystemId` (the system record), `Owner1` and `Owner2` (the two human technical owners) and `Sponsor` (the federal sponsor). One key per owner: AWS tag values allow letters, numbers, spaces and `_ . : / = + - @`, so no comma or semicolon to list two people in one value. In OCI they're freeform tags or defined tags. The implementation guide's Step 1g exports them (`list-user-tags`, `list-role-tags`), because `ListUsers` and `ListRoles` return no tags, and the validation kit's VK-NPI-10 checks them, with the long-lived credentials, OIDC trusts and IAM Roles Anywhere CRLs, from the Step 1g and 1h exports |
 | **Rationale** | Step 1f names two owners and a sponsor for every non-person identity, and the AWS and OCI identities are joined to their records by tag, so the keys have to be fixed for a check to read them. Every other gate in the track names a VK-NPI check; without VK-NPI-10 the AWS and OCI identities would be proved only by a developer workbook kit |
 | **Basis** | Workbook design |
 | **Sources** | [AWS, IAM API Reference, ListRoles](https://docs.aws.amazon.com/IAM/latest/APIReference/API_ListRoles.html); [AWS, IAM API Reference, ListRoleTags](https://docs.aws.amazon.com/IAM/latest/APIReference/API_ListRoleTags.html); [Oracle, OCI Python SDK, DynamicGroup model](https://docs.oracle.com/en-us/iaas/tools/python/latest/api/identity/models/oci.identity.models.DynamicGroup.html) |
 | **Pages affected** | [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md), [Chapter 13 — Workload Identity Across AWS GovCloud (US) and OCI](../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md) |
 | **Date** | 2026-11-24 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 24, 2026, answering three questions from the Chapter 13 change: "VK-NPI-10 … - Yes", "Step 1g: whether its commands should also export tags. - Yes", "Tag names: the proposed SystemId, Owner1, Owner2 and Sponsor. - Yes"; asked to confirm, he chose "Add VK-NPI-10". [WD-175](#wd-175) (November 25, 2026) adds Environment, Tier and EntraTarget to these four keys. |
 
@@ -3035,13 +3040,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave the details to each engineer within WD-159; Fix the characters, a role list, a description format, the dMSA rows, the hosts' logon rights and the SPN form in the standard, and rename the forest-assessment gMSA to match |
-| **Choice** | Names use lowercase letters, digits and hyphens only; `<app>` is the short name on the system's record, starts with a letter and has no hyphen; a role suffix comes only from the list -sql, -agt, -rs, -is, -web, -svc and -task; the whole name stays 15 characters or fewer before the $, shortened at `<app>`. Each account's description is `SystemId <system-id>; <request-id>; <change-record>`, and owners stay in SailPoint and the register, not in AD. SPNs are only those named on the request, in Learn's `<service-class>/<host>[:<port>]` form, registered with `setspn -S` after approval. On the hosts, Group Policy grants Log on as a service (services and IIS application pools) or Log on as a batch job (scheduled tasks) and nothing else, and denies Remote Desktop and local sign-in to every managed service account. A dMSA is created only by Domain Admins; its retrievers are the hosts named on the request; `DelegatedMSAEnabled` is set by Group Policy. The forest-assessment gMSA becomes gmsa-fmpassess. |
+| **Recommendation** | Names use lowercase letters, digits and hyphens only; `<app>` is the short name on the system's record, starts with a letter and has no hyphen; a role suffix comes only from the list -sql, -agt, -rs, -is, -web, -svc and -task; the whole name stays 15 characters or fewer before the $, shortened at `<app>`. Each account's description is `SystemId <system-id>; <request-id>; <change-record>`, and owners stay in SailPoint and the register, not in AD. SPNs are only those named on the request, in Learn's `<service-class>/<host>[:<port>]` form, registered with `setspn -S` after approval. On the hosts, Group Policy grants Log on as a service (services and IIS application pools) or Log on as a batch job (scheduled tasks) and nothing else, and denies Remote Desktop and local sign-in to every managed service account. A dMSA is created only by Domain Admins; its retrievers are the hosts named on the request; `DelegatedMSAEnabled` is set by Group Policy. The forest-assessment gMSA becomes gmsa-fmpassess. |
 | **Rationale** | WD-159 fixed the prefixes and the length but not the characters, the suffixes or the attributes, so two engineers could make two different names for the same system and AD alone couldn't lead to an account's record. Learn's cmdlet reference recommends a sAMAccountName of 15 characters or less, DNS host names take letters, digits and hyphens, and Learn recommends denying Remote Desktop sign-in to all service accounts. Chapter 12's request check enforces the name rules (NPI-STD-03); Chapter 06's plan doesn't write the description yet. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, New-ADServiceAccount](https://learn.microsoft.com/powershell/module/activedirectory/new-adserviceaccount); [Microsoft Learn, Naming conventions in Active Directory for computers, domains, sites, and OUs](https://learn.microsoft.com/troubleshoot/windows-server/active-directory/naming-conventions-for-computer-domain-site-ou); [Microsoft Learn, Deny log on through Remote Desktop Services](https://learn.microsoft.com/previous-versions/windows/it-pro/windows-10/security/threat-protection/security-policy-settings/deny-log-on-through-remote-desktop-services); [Microsoft Learn, Setting up delegated Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-set-up-dmsa) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Chapter 12 — The Managed Service Account Standard](../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md), [Chapter 08 — Assessing the Forest](../books/b02-identity/08-assessing-the-forest.md), [Appendix B — Forest Assessment Module](../books/b02-identity/appendix-b-forest-assessment-module.md) |
 | **Date** | 2026-11-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 25, 2026. Asked which configuration and naming standards gMSAs and dMSAs need, he was shown five gaps and the svc-fmp-assess conflict and answered "Yes, details and clarity. Have SailPoint / ServiceNow enforce." The description format is replaced by [WD-175](#wd-175)'s tags, which also put the owners in AD. |
 
@@ -3052,13 +3057,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | By the approvers and Chapter 12's check after approval; In SailPoint and ServiceNow themselves: the request form, a workflow before approval, the change record's required fields and a daily search after creation, with Chapter 12 as the backstop |
-| **Choice** | SailPoint's request form requires every field and checks the app short name's pattern, the role list and the length; an Access Request Submitted workflow runs Chapter 12's request checks and denies a failing request before an approver sees it; a change for a managed service account can't move to Implement in ServiceNow without the SailPoint request ID, approval date, account name and system ID, and a data policy holds those fields mandatory for import and web service writes too; a saved SailPoint search lists every day the accounts in the service-account OU that break a rule or have no owner; Chapter 12's reconciliation stays the backstop. ServiceNow's required fields record completeness and aren't an approval (WD-162). |
+| **Recommendation** | SailPoint's request form requires every field and checks the app short name's pattern, the role list and the length; an Access Request Submitted workflow runs Chapter 12's request checks and denies a failing request before an approver sees it; a change for a managed service account can't move to Implement in ServiceNow without the SailPoint request ID, approval date, account name and system ID, and a data policy holds those fields mandatory for import and web service writes too; a saved SailPoint search lists every day the accounts in the service-account OU that break a rule or have no owner; Chapter 12's reconciliation stays the backstop. ServiceNow's required fields record completeness and aren't an approval (WD-162). |
 | **Rationale** | An approver can't be relied on to check a name's characters or a field's presence, and Chapter 12's check runs only after approval. SailPoint's forms validate fields with required flags, lengths and regular expressions, its Access Request Submitted trigger returns a preliminary approval or denial, and ServiceNow's change model transitions and data policies require fields, so each rule can be refused where it's entered. |
 | **Basis** | Workbook design |
 | **Sources** | [SailPoint, Identity Security Cloud, Forms](https://documentation.sailpoint.com/saas/help/forms/index.html); [SailPoint Developer Community, Access Request Submitted trigger](https://developer.sailpoint.com/docs/extensibility/event-triggers/triggers/access-request-submitted); [ServiceNow, Configure change model states](https://www.servicenow.com/docs/r/it-service-management/change-management/configure-change-model-states.html) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md) |
 | **Date** | 2026-11-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 25, 2026: "Have SailPoint / ServiceNow enforce." The workflow's service that runs Chapter 12's request check isn't built yet. |
 
@@ -3069,7 +3074,7 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Owners only in SailPoint and the register, tags per platform; One tag set on AD, Entra, Azure, AWS and OCI, with the owners in AD as a copy of SailPoint, and one short name per system across AD and Entra |
-| **Choice** | Every non-person identity carries seven tags: SystemId, Owner1, Owner2, Sponsor, Environment (prod, test, dev), Tier (R1, R2, R3) and EntraTarget (Chapter 03's targets, or Undecided). On an AD gMSA or dMSA they're key=value pairs in the description, with the request and change numbers, replacing WD-173's description format; SailPoint stays the source for owners and Chapter 12 flags an AD tag that disagrees with the register (NPI-STD-30). In Entra they're custom security attributes in the NonPersonIdentity attribute set, required on every service principal and managed identity (the Non-Person Identity guide's Step 1f); a user-assigned managed identity also carries them as Azure resource tags; AWS and OCI identities add Environment, Tier and EntraTarget to WD-172's four. The managed service account request pack's forms and checker collect them at request time. A system keeps one short name: its gMSA is gmsa-<app>, and the managed identity it moves to is id-<app>-<environment>-<region>-<###>, the Cloud Adoption Framework's form. |
+| **Recommendation** | Every non-person identity carries seven tags: SystemId, Owner1, Owner2, Sponsor, Environment (prod, test, dev), Tier (R1, R2, R3) and EntraTarget (Chapter 03's targets, or Undecided). On an AD gMSA or dMSA they're key=value pairs in the description, with the request and change numbers, replacing WD-173's description format; SailPoint stays the source for owners and Chapter 12 flags an AD tag that disagrees with the register (NPI-STD-30). In Entra they're custom security attributes in the NonPersonIdentity attribute set, required on every service principal and managed identity (the Non-Person Identity guide's Step 1f); a user-assigned managed identity also carries them as Azure resource tags; AWS and OCI identities add Environment, Tier and EntraTarget to WD-172's four. The managed service account request pack's forms and checker collect them at request time. A system keeps one short name: its gMSA is gmsa-<app>, and the managed identity it moves to is id-<app>-<environment>-<region>-<###>, the Cloud Adoption Framework's form. |
 | **Rationale** | Entra Connect's default rules don't sync gMSAs, so an account's record and owners reach Entra only if the step that creates the Entra identity copies them, which needs the same keys on both sides. Entra has no naming policy for workload identities; Learn's governance page asks for a naming convention, and the Cloud Adoption Framework puts constant information in names and the rest in tags. Custom security attributes are free, can be assigned to service principals and, by the Attribute Assignment Administrator role, to managed identities. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, What are custom security attributes in Microsoft Entra ID?](https://learn.microsoft.com/entra/fundamentals/custom-security-attributes-overview); [Microsoft Learn, Governing Microsoft Entra service accounts](https://learn.microsoft.com/entra/architecture/govern-service-accounts); [Microsoft Learn, Cloud Adoption Framework, Define your naming convention](https://learn.microsoft.com/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming); [Microsoft Learn, Microsoft Entra Connect Sync default configuration](https://learn.microsoft.com/entra/identity/hybrid/connect/concept-azure-ad-connect-sync-default-configuration) |
@@ -3087,13 +3092,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Custom security attributes now, after checking the tenant (WD-175); Treat custom security attributes as unavailable in GCC until a tenant check confirms them, with a stated fallback until then |
-| **Choice** | WD-175 stands except where its tags live in Entra. Custom security attributes are treated as unavailable in the program's GCC tenant until a tenant check confirms them, and the rule is program-wide: any design that relies on them (Conditional Access filters for applications, Azure ABAC conditions, Lifecycle Workflow scopes, HR attributes provisioned to them) states its fallback until then. Until the check confirms them, the seven tags live on a service principal as one npi:<Key>=<Value> string per key in its tags property, which Microsoft Graph can filter, with the whole key=value string, request and change included, in its notes; on a user-assigned managed identity as Azure resource tags; and on a system-assigned managed identity as Azure resource tags on the resource it belongs to, because that identity takes no tags of its own and a managed identity's service principal can't be updated directly. SailPoint and the register stay the source of record. The tenant check: in the GCC tenant, an Attribute Definition Administrator creates the NonPersonIdentity attribute set with one attribute, and an Attribute Assignment Administrator assigns it to a test service principal and reads it back; when that works, the workbook owner records it and custom security attributes become the Entra carrier, as WD-175 set, with the fallback's values copied across. The request pack's checker writes both forms. |
+| **Recommendation** | WD-175 stands except where its tags live in Entra. Custom security attributes are treated as unavailable in the program's GCC tenant until a tenant check confirms them, and the rule is program-wide: any design that relies on them (Conditional Access filters for applications, Azure ABAC conditions, Lifecycle Workflow scopes, HR attributes provisioned to them) states its fallback until then. Until the check confirms them, the seven tags live on a service principal as one npi:<Key>=<Value> string per key in its tags property, which Microsoft Graph can filter, with the whole key=value string, request and change included, in its notes; on a user-assigned managed identity as Azure resource tags; and on a system-assigned managed identity as Azure resource tags on the resource it belongs to, because that identity takes no tags of its own and a managed identity's service principal can't be updated directly. SailPoint and the register stay the source of record. The tenant check: in the GCC tenant, an Attribute Definition Administrator creates the NonPersonIdentity attribute set with one attribute, and an Attribute Assignment Administrator assigns it to a test service principal and reads it back; when that works, the workbook owner records it and custom security attributes become the Entra carrier, as WD-175 set, with the fallback's values copied across. The request pack's checker writes both forms. |
 | **Rationale** | Learn's Graph pages list the custom security attribute APIs for the worldwide service, which Microsoft 365 GCC tenants use, but Learn's US Government feature-availability page has no row for them and no page confirms them for GCC. A service principal's tags and notes are standard properties that the same worldwide endpoint updates in every cloud; tags accept free strings and can be filtered, and notes holds up to 1,024 characters for operational use. Azure Resource Manager supports tags on user-assigned managed identities but not on the system-assigned identity type. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Microsoft Graph national cloud deployments](https://learn.microsoft.com/graph/deployments); [Microsoft Learn, Create customSecurityAttributeDefinition (Microsoft Graph v1.0)](https://learn.microsoft.com/graph/api/directory-post-customsecurityattributedefinitions); [Microsoft Learn, servicePrincipal resource type (Microsoft Graph v1.0)](https://learn.microsoft.com/graph/api/resources/serviceprincipal); [Microsoft Learn, Update servicePrincipal (Microsoft Graph v1.0)](https://learn.microsoft.com/graph/api/serviceprincipal-update); [Microsoft Learn, Tag support for Azure resources](https://learn.microsoft.com/azure/azure-resource-manager/management/tag-support) |
 | **Pages affected** | [Requesting a Managed Service Account](../books/guides/msa-request-pack.md), [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Non-Person Identity: An Implementation Guide](../books/guides/non-person-identity-implementation.md) |
 | **Date** | 2026-11-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 25, 2026, on custom security attributes in GCC: "Lets say no until we can confirm yes." He chose to apply it in two pull requests: this one for [WD-175](#wd-175) and the non-person identity and managed service account pages, and a second for the other pages, decks and kits that rely on custom security attributes. |
 
@@ -3104,13 +3109,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Gitea behind IIS on Windows Server 2025, joined to AD and signed into through Microsoft Entra ID; IIS serving Git directly through the git-http-backend CGI; GitHub Enterprise Server; GitLab self-managed or Bitbucket Data Center; Azure DevOps Server; A SaaS repository (GitHub Enterprise Cloud, GitLab Dedicated for Government, Azure DevOps Services); Plain bare repositories over SSH |
-| **Choice** | Gitea behind IIS on Windows Server 2025 is the program's reference design: IIS terminates TLS on 443 and forwards to Gitea on loopback, Gitea runs as a Windows service under a gMSA with its own SSH listener, signs in through an LDAPS source and an Entra ID OpenID Connect source, and keeps its metadata in PostgreSQL (full production) or SQLite (single host). It is one well-understood way to meet the single-authoritative-writer requirement, not the only one. The CGI option stays for lab use only, and any other choice, or promoting a CGI host to production, is a recorded decision that supersedes this one. Appendix B of *Cloud Boundary and Landing Zone* lists the interfaces the design exposes, and any interface outside that list is a finding. |
+| **Recommendation** | Gitea behind IIS on Windows Server 2025 is the program's reference design: IIS terminates TLS on 443 and forwards to Gitea on loopback, Gitea runs as a Windows service under a gMSA with its own SSH listener, signs in through an LDAPS source and an Entra ID OpenID Connect source, and keeps its metadata in PostgreSQL (full production) or SQLite (single host). It is one well-understood way to meet the single-authoritative-writer requirement, not the only one. The CGI option stays for lab use only, and any other choice, or promoting a CGI host to production, is a recorded decision that supersedes this one. Appendix B of *Cloud Boundary and Landing Zone* lists the interfaces the design exposes, and any interface outside that list is a finding. |
 | **Rationale** | The requirement is one authoritative writer that the agency controls, on supported components it can harden as Tier 0. Gitea runs as a Windows service and documents IIS as its reverse proxy, and it brings a web UI, REST API, LFS, OpenID Connect and LDAP sign-in, teams, protected branches and signed webhooks that the CGI option lacks. GitHub Enterprise Server, GitLab and Bitbucket Data Center add Linux appliances or more components to govern without more governance value at this scale; Azure DevOps Server is current but needs a heavier Windows and SQL Server footprint; SaaS repositories move the authoritative copy off a host the agency controls, which is a design choice, not a boundary prohibition. |
 | **Basis** | Workbook design |
 | **Sources** | [Gitea Documentation, Reverse Proxies](https://docs.gitea.com/administration/reverse-proxies); [Gitea Documentation, Register as a Windows Service](https://docs.gitea.com/installation/windows-service); [Microsoft Learn, Reverse Proxy with URL Rewrite v2 and Application Request Routing](https://learn.microsoft.com/iis/extensions/url-rewrite-module/reverse-proxy-with-url-rewrite-v2-and-application-request-routing); [Microsoft Learn, Windows Server release information](https://learn.microsoft.com/windows/release-health/windows-server-release-info); [Microsoft Learn, Azure DevOps Server Release Notes](https://learn.microsoft.com/azure/devops/server/release-notes/azuredevopsserver?view=azure-devops) |
 | **Pages affected** | [Chapter 03 — The Platform Foundation](../books/b01-transformation-arc/03-platform-foundation.md), [Chapter 08 — Pre-Flight: Platform and Assessment](../books/b00-orientation/08-pre-flight-and-assessment.md), [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md), [The Platform Host: An Implementation Guide](../books/guides/platform-host-implementation.md) |
 | **Date** | 2026-11-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 25, 2026. Asked whether *Cloud Boundary and Landing Zone*'s Appendix B should have its own topic and be fully fleshed out, he was shown that *The Transformation Arc*, Chapter 03 asks for the reverse-proxy choice and the standby model to be recorded and that the register held neither; he answered "Go on Phase 1, use your recommendations". This records the design the books already describe; it doesn't change it. |
 
@@ -3121,13 +3126,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Cold standby with manual failover and stated recovery objectives; Hot standby with automatic, witness-gated failover; An active-active pair |
-| **Choice** | The baseline is a cold standby with manual failover, nightly backup and stated recovery objectives: a 24-hour recovery point and a 4-hour recovery time for a cold restore, with an off-premises copy for total-site loss. Where an agency needs high availability, it opts in to a hot standby with automatic, witness-gated failover, so only one node accepts commits at a time, aiming for near-zero data loss and a recovery time in minutes. Both nodes are Tier 0 assets. An active-active pair is ruled out, because two writers would diverge. |
+| **Recommendation** | The baseline is a cold standby with manual failover, nightly backup and stated recovery objectives: a 24-hour recovery point and a 4-hour recovery time for a cold restore, with an off-premises copy for total-site loss. Where an agency needs high availability, it opts in to a hot standby with automatic, witness-gated failover, so only one node accepts commits at a time, aiming for near-zero data loss and a recovery time in minutes. Both nodes are Tier 0 assets. An active-active pair is ruled out, because two writers would diverge. |
 | **Rationale** | The design's one requirement is a single authoritative writer, so replication serves recovery, not load-sharing. A cold standby meets the program's recovery objectives at the least cost and complexity; a witness keeps an automatic failover from producing two writers. Making the hot standby opt-in lets an agency pay for availability only where its own impact analysis asks for it. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [Chapter 03 — The Platform Foundation](../books/b01-transformation-arc/03-platform-foundation.md), [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md), [The Platform Host: An Implementation Guide](../books/guides/platform-host-implementation.md) |
 | **Date** | 2026-11-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 25, 2026, in the same answer as [WD-177](#wd-177). This records the standby model *The Transformation Arc*, Chapter 03 and *Cloud Boundary and Landing Zone*, Appendix B already describe. |
 
@@ -3138,13 +3143,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | An operator's workstation, run by hand each week; A Windows scheduled task on an agency-managed server inside the boundary, under a gMSA, with each reader signed in from a protected credential folder; Azure Automation, with a Hybrid Runbook Worker on the same kind of server; An Azure Functions timer or a Container Apps job, after refactoring the kit; The agency's existing enterprise scheduler |
-| **Choice** | The kit runs once a week as a Windows scheduled task on an agency-managed Windows Server member server inside the agency's boundary, not a domain controller or a person's workstation, under a group managed service account named and requested as the managed service account standard sets out (WD-159 to WD-163). The gMSA holds no role in any cloud: it can read only the run's credential folder on that server, which only it and the server's administrators can open, and each provider's reader signs in from that folder. Microsoft 365 and Azure use one Entra app, the reader app, with a certificate: application permissions ServiceMessage.Read.All and ServiceHealth.Read.All for Graph, and Reader and Service Health Security Reader on the subscriptions for Azure Resource Graph. OCI uses an API signing key for a reader user in the group that may read announcements; AWS GovCloud (US) uses IAM Roles Anywhere with a certificate, through AWS's credential helper; Google Cloud, an optional gate, has no unattended sign-in set until an agency enables it. The ServiceNow token stays in the environment variable the settings name. An operator's workstation runs the labs and the guide's Try it boxes only. |
+| **Recommendation** | The kit runs once a week as a Windows scheduled task on an agency-managed Windows Server member server inside the agency's boundary, not a domain controller or a person's workstation, under a group managed service account named and requested as the managed service account standard sets out (WD-159 to WD-163). The gMSA holds no role in any cloud: it can read only the run's credential folder on that server, which only it and the server's administrators can open, and each provider's reader signs in from that folder. Microsoft 365 and Azure use one Entra app, the reader app, with a certificate: application permissions ServiceMessage.Read.All and ServiceHealth.Read.All for Graph, and Reader and Service Health Security Reader on the subscriptions for Azure Resource Graph. OCI uses an API signing key for a reader user in the group that may read announcements; AWS GovCloud (US) uses IAM Roles Anywhere with a certificate, through AWS's credential helper; Google Cloud, an optional gate, has no unattended sign-in set until an agency enables it. The ServiceNow token stays in the environment variable the settings name. An operator's workstation runs the labs and the guide's Try it boxes only. |
 | **Rationale** | The workbook already runs kit automation this way: the Provider Notices runbook's Step 1.7 and the Defender XDR runbook register a Windows scheduled task, the Daily Checks guide runs its probe as a scheduled task on a server, and WD-163 makes a gMSA the identity of an automated job. Learn lists Task Scheduler tasks among the services a gMSA can run. The kit calls four providers' CLIs and keeps notices inside the boundary, so a server the agency already manages fits it without a rewrite; Azure Automation would still need such a server as a Hybrid Runbook Worker, and Functions or Container Apps would need the kit refactored. Learn documents az login with a service principal's certificate and Connect-MgGraph with a certificate; it documents the Arc agent's identity endpoint but no Learn page says az login --identity works on an Arc-enabled server, so the reader app's certificate is used for Azure until one does. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Manage group Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts); [Microsoft Learn, Sign in with Azure CLI using a service principal](https://learn.microsoft.com/cli/azure/authenticate-azure-cli-service-principal); [Microsoft Learn, Connect-MgGraph](https://learn.microsoft.com/powershell/module/microsoft.graph.authentication/connect-mggraph); [Microsoft Learn, Authenticate against Azure resources with Azure Arc-enabled servers](https://learn.microsoft.com/azure/azure-arc/servers/managed-identity-authentication); [Oracle, SDK and CLI configuration file](https://docs.oracle.com/en-us/iaas/Content/API/Concepts/sdkconfig.htm); [AWS, IAM Roles Anywhere, Get temporary security credentials (credential helper)](https://docs.aws.amazon.com/rolesanywhere/latest/userguide/credential-helper.html) |
 | **Pages affected** | [Provider Notices: An Implementation Guide](../books/guides/provider-notices-implementation.md), [Chapter 08 — Deploying to Test and Production](../project-plans/developer-workbooks/provider-notices/08-deploying-to-test-and-production.md), [Chapter 14 — Provider Notices in Day-Two Operations](../books/b15-day2-operations/14-provider-notices.md), [`examples/provider-notices/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/provider-notices/README.md) |
 | **Date** | 2026-11-25 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 25, 2026. Shown an outside review of the Provider Notices guide, which found it didn't say what the collector is or where it runs in production, and a recommended host, run-as identity and sign-in per provider, he answered "Go with all your recommendations, keep Google G5 optional". Shown that no Learn page confirms az login --identity on an Arc-enabled server, he chose the reader app's certificate for Azure. Not yet run on a live server: the gMSA task principal and each unattended sign-in are proved in the runbook's test stage. |
 
@@ -3155,13 +3160,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Not on the platform host: a separate assessment server inside the boundary, under the same gMSA and reader app; The platform host, at Tier A, as a scheduled task under the assessment gMSA, with the reader app signing in from a credential folder, and *Cloud Boundary and Landing Zone*, Appendix B extended to list each new plane; The platform host, with the Arc managed identity for Graph and Azure instead of a certificate; No schedule: run by hand from a privileged access workstation at each milestone |
-| **Choice** | The platform host runs the estate inventory (examples/estate-inventory) weekly as a Windows scheduled task under the assessment gMSA, gmsa-fmpassess$, at Tier A: the account holds default read in the forest and none of *Identity and Directory*, Chapter 08's Tier B delegations, which stay time-bound and for the first full assessment, run from the assessment workstation (*Identity and Directory*, Chapter 07). The host's nodes join DL-gMSA-fmpassess-Hosts, its only retriever group. The gMSA holds no role in any cloud; it can read the run's credential folder, D:\EstateInventory\credentials, which only it and the host's Tier 0 administrators can open. The cloud steps sign in as one Entra app, the estate inventory reader app, with a certificate kept there as a .pfx: the union of the three cloud kits' read-only Graph application permissions with admin consent, and Reader at the management group the settings name, nothing that writes. The run keeps its settings, the kits and its runs under D:\EstateInventory, which the gMSA can modify and nothing else on the host can read. *Cloud Boundary and Landing Zone*, Appendix B lists each new plane: the identity (B.4 and B.6), the run (D.6), its storage (E.4), the paths from the host to the domain controllers (ADWS, TCP 9389, and the others *Identity and Directory*, Chapter 08's table names for the reads a Tier A run makes) and management.azure.com and login.microsoftonline.com on the egress allowlist. The drift reporter keeps the Arc managed identity it is designed with (D.3); the estate inventory doesn't use it. |
+| **Recommendation** | The platform host runs the estate inventory (examples/estate-inventory) weekly as a Windows scheduled task under the assessment gMSA, gmsa-fmpassess$, at Tier A: the account holds default read in the forest and none of *Identity and Directory*, Chapter 08's Tier B delegations, which stay time-bound and for the first full assessment, run from the assessment workstation (*Identity and Directory*, Chapter 07). The host's nodes join DL-gMSA-fmpassess-Hosts, its only retriever group. The gMSA holds no role in any cloud; it can read the run's credential folder, D:\EstateInventory\credentials, which only it and the host's Tier 0 administrators can open. The cloud steps sign in as one Entra app, the estate inventory reader app, with a certificate kept there as a .pfx: the union of the three cloud kits' read-only Graph application permissions with admin consent, and Reader at the management group the settings name, nothing that writes. The run keeps its settings, the kits and its runs under D:\EstateInventory, which the gMSA can modify and nothing else on the host can read. *Cloud Boundary and Landing Zone*, Appendix B lists each new plane: the identity (B.4 and B.6), the run (D.6), its storage (E.4), the paths from the host to the domain controllers (ADWS, TCP 9389, and the others *Identity and Directory*, Chapter 08's table names for the reads a Tier A run makes) and management.azure.com and login.microsoftonline.com on the egress allowlist. The drift reporter keeps the Arc managed identity it is designed with (D.3); the estate inventory doesn't use it. |
 | **Rationale** | *Orientation and Program*, Chapter 08 already says continuous reassessment runs from the platform host at default read, and *The Transformation Arc*, Chapter 03 makes the host where assessment, planning and delivery run; Appendix B's closed list didn't yet name the run, so without this decision it would be a DRIFT-SCHEMA finding. A second server would add a Tier 0-adjacent machine to harden and watch for no gain, and a hand-run on a workstation gives no weekly evidence. The run is read-only: it uses the Tier A account, which *The Transformation Arc*, Chapter 10 reserves for continuous reassessment, and an app that holds no write permission, so it stays on the governance side of *The Transformation Arc*, Chapter 03's split and touches no target. It runs under its own gMSA, credential folder and output folder, apart from the Gitea service and the backup and drift identity, as that chapter requires of separate duties. Learn documents both sign-ins the run uses, Connect-AzAccount with a PKCS#12 certificate file and Connect-MgGraph with a certificate object, but shows an Arc-enabled server's managed identity only through its local token endpoint, not through Connect-AzAccount or Connect-MgGraph; so the reader app's certificate is used, as WD-179 chose for the Provider Notices run, until a Learn page confirms the managed identity for those cmdlets. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Connect-AzAccount](https://learn.microsoft.com/powershell/module/az.accounts/connect-azaccount); [Microsoft Learn, Connect-MgGraph](https://learn.microsoft.com/powershell/module/microsoft.graph.authentication/connect-mggraph); [Microsoft Learn, Authenticate against Azure resources with Azure Arc-enabled servers](https://learn.microsoft.com/azure/azure-arc/servers/managed-identity-authentication); [Microsoft Learn, Manage group Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts) |
 | **Pages affected** | [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md), [`examples/estate-inventory/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/estate-inventory/README.md) |
 | **Date** | 2026-11-27 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: drafted November 27, 2026 at the workbook owner's request. Shown that Appendix B's closed list didn't cover the estate inventory, and that *The Transformation Arc*, Chapter 03, *Orientation and Program*, Chapter 08, *Identity and Directory*, Chapter 07 and Appendix B disagreed about where the assessment runs, which identity calls Graph and whether Tier B runs on a schedule, he answered "Yes, draft the decision". Shown the draft, with the four conflicts it settles, he answered "Approve [WD-180](#wd-180)" (November 27, 2026). Not yet run on a live host: the gMSA task principal, the certificate file's sign-in without a password and the paths a Tier A run opens are proved in a test stage. |
 
@@ -3172,13 +3177,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | One reader app holding the union of every scheduled set's read permissions, as WD-180 does for the estate inventory; One reader app per assessment set, each holding only its own kit's read runs, under one assessment gMSA; One gMSA and one reader app per assessment set; No schedule beyond the estate inventory: the other sets run by hand from the assessment workstation |
-| **Choice** | Every scheduled read-only assessment on the platform host runs as a Windows scheduled task under the one assessment gMSA, gmsa-fmpassess$, at Tier A (WD-180): default read in the forest and nothing more. A run that needs an Active Directory right beyond default read, such as the non-person identity kit's read of the KDS root keys (Chapter 06), isn't scheduled; it runs by hand with a time-bound delegation, as *Identity and Directory*, Chapter 07 sets out. The gMSA holds no role in any cloud. Each assessment set the host schedules signs in to Microsoft Graph and Azure as its own reader app, an Entra app with a certificate in that set's credential folder, holding only the read rows its kit declares on the Permissions by Run page, as application permissions with admin consent, and Reader only at the scope its settings name: one app each for Non-Person Identity, Privileged Access, HR-Driven Identity, Ticket-to-Machine's Graph reads, Global Secure Access, Defender XDR, Azure Security, Information Protection and SQL Server Identity's Arc snapshot. The estate inventory keeps its single reader app (WD-180) and Provider Notices keeps WD-179's. SQL Server Identity's audit snapshot runs as gmsa-fmpassess$ through a Windows login on each instance holding only the read permissions the kit declares (VIEW SERVER STATE, or VIEW SERVER PERFORMANCE STATE and VIEW SERVER SECURITY STATE on SQL Server 2022 and later; VIEW ANY DEFINITION, or VIEW ANY SECURITY DEFINITION; CONNECT ANY DATABASE), never sysadmin. No scheduled identity holds a write permission: every run that changes something stays with the person or pipeline its kit's chapter names, and a run whose read Learn gives only a write permission for, such as Global Secure Access's connector-group reads (Directory.ReadWrite.All), isn't scheduled. The non-person identity kit's AWS and Oracle Cloud reads (Chapter 13) need their own sign-ins, which this decision doesn't set. *Cloud Boundary and Landing Zone*, Appendix B lists each set, its identities and its paths before the set is scheduled. |
+| **Recommendation** | Every scheduled read-only assessment on the platform host runs as a Windows scheduled task under the one assessment gMSA, gmsa-fmpassess$, at Tier A (WD-180): default read in the forest and nothing more. A run that needs an Active Directory right beyond default read, such as the non-person identity kit's read of the KDS root keys (Chapter 06), isn't scheduled; it runs by hand with a time-bound delegation, as *Identity and Directory*, Chapter 07 sets out. The gMSA holds no role in any cloud. Each assessment set the host schedules signs in to Microsoft Graph and Azure as its own reader app, an Entra app with a certificate in that set's credential folder, holding only the read rows its kit declares on the Permissions by Run page, as application permissions with admin consent, and Reader only at the scope its settings name: one app each for Non-Person Identity, Privileged Access, HR-Driven Identity, Ticket-to-Machine's Graph reads, Global Secure Access, Defender XDR, Azure Security, Information Protection and SQL Server Identity's Arc snapshot. The estate inventory keeps its single reader app (WD-180) and Provider Notices keeps WD-179's. SQL Server Identity's audit snapshot runs as gmsa-fmpassess$ through a Windows login on each instance holding only the read permissions the kit declares (VIEW SERVER STATE, or VIEW SERVER PERFORMANCE STATE and VIEW SERVER SECURITY STATE on SQL Server 2022 and later; VIEW ANY DEFINITION, or VIEW ANY SECURITY DEFINITION; CONNECT ANY DATABASE), never sysadmin. No scheduled identity holds a write permission: every run that changes something stays with the person or pipeline its kit's chapter names, and a run whose read Learn gives only a write permission for, such as Global Secure Access's connector-group reads (Directory.ReadWrite.All), isn't scheduled. The non-person identity kit's AWS and Oracle Cloud reads (Chapter 13) need their own sign-ins, which this decision doesn't set. *Cloud Boundary and Landing Zone*, Appendix B lists each set, its identities and its paths before the set is scheduled. |
 | **Rationale** | Each kit already declares its runs and their least privilege, and its tests fail on an undeclared call, so a reader app per set can hold exactly its kit's rows; a union app would hold every set's security reads in one certificate, so a stolen certificate would expose sign-ins, audit logs, PIM, incidents and labels at once, and the audit log couldn't tell which assessment read what. The cost is a certificate and an admin consent per set, which the rotation the non-person identity kit already checks (Chapter 04) covers. One gMSA is enough because, at Tier A, its only right is the default read every domain account has; a gMSA per set would add retriever groups and requests through SailPoint for no narrower right. A gMSA can't sign in to Microsoft Entra ID, so the cloud reads need an app; Learn documents certificate sign-in for Connect-MgGraph and Connect-AzAccount, which WD-179 and WD-180 already use. SQL Server accepts a gMSA as a Windows login, so no SQL password is stored. A right beyond default read on a schedule would put a Tier B delegation on a standing job, which *Identity and Directory*, Chapter 07 keeps time-bound. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Connect-MgGraph](https://learn.microsoft.com/powershell/module/microsoft.graph.authentication/connect-mggraph); [Microsoft Learn, Connect-AzAccount](https://learn.microsoft.com/powershell/module/az.accounts/connect-azaccount); [Microsoft Learn, Manage group Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts); [Microsoft Learn, Microsoft Graph permissions reference](https://learn.microsoft.com/graph/permissions-reference) |
 | **Pages affected** | [Permissions by Run](../reference/permissions-by-run.md), [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md) |
 | **Date** | 2026-11-27 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: drafted November 27, 2026 at the workbook owner's request. Asked whether PowerShell is still the right way to run assessments as scheduled tasks on the platform host, which identities several assessments need (gMSA, dMSA, Entra ID, Azure) and whether each assessment set uses its own permissions, and shown the choice between one union reader app and one per set, he answered "Yes, draft [WD-181](#wd-181) and add the platform column". Shown the draft, with one reader app per set and the runs it leaves unscheduled, he answered "Approve [WD-181](#wd-181)" (November 27, 2026). Not yet run on a live host: each reader app's certificate sign-in and the gMSA's Windows login on a SQL Server instance are proved in a test stage. |
 
@@ -3189,15 +3194,15 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | SailPoint performs the change itself through its own workflows and connectors; ServiceNow Flow Designer calls Microsoft Graph through a MID Server or an integration hub; A pipeline on the platform host works the ServiceNow items SailPoint has approved, runs the kit's pre-approved scripts under its own write gMSA and write app, and writes the result and evidence back to the ticket |
-| **Choice** | A pipeline on the platform host. Requests are ServiceNow catalog items that carry only typed variables, never a command. ServiceNow hands each to the agency's system access management tool, which submits it to SailPoint as a request for that task's requestable access profile; SailPoint's approval scheme decides it, with two approvers for an authenticator reset, and ServiceNow never approves (WD-174). A reset first needs the service desk agent's identity verification recorded on the ticket. Every five minutes the pipeline, a Windows scheduled task under its own gMSA (an example name is gmsa-fmphelpdesk$), never the assessment gMSA of WD-181, reads the items marked ready, re-reads each approval from SailPoint by its access request id instead of trusting the ticket, refuses one that isn't approved, was approved by its own requester, lacks the verification or names a user who holds a directory role, and runs the kit's script for the task. It signs in to Microsoft Graph as the help desk request worker app, an Entra app with a certificate holding only these tasks' application permissions (User.Read.All, RoleManagement.Read.Directory, User-PasswordProfile.ReadWrite.All with the User Administrator role, which covers nonadmin users only, UserAuthenticationMethod.ReadWrite.All, UserAuthMethod-TAP.ReadWrite.All, User.Create and GroupMember.ReadWrite.All), and to ServiceNow and SailPoint with client credentials whose secrets are in environment variables for its gMSA. A one-time secret (a temporary password or a single-use Temporary Access Pass) goes only to a restricted field the verifying agent reads to the person on a separate channel, and is cleared after two hours; it is never in the evidence, the work notes or an email. Each item gets its result, work notes and evidence. A user who holds a directory role, a phone that is the default MFA method, and anything the checks refuse go to a person. *Cloud Boundary and Landing Zone*, Appendix B lists the pipeline, its identities and paths before it runs. |
+| **Recommendation** | A pipeline on the platform host. Requests are ServiceNow catalog items that carry only typed variables, never a command. ServiceNow hands each to the agency's system access management tool, which submits it to SailPoint as a request for that task's requestable access profile; SailPoint's approval scheme decides it, with two approvers for an authenticator reset, and ServiceNow never approves (WD-174). A reset first needs the service desk agent's identity verification recorded on the ticket. Every five minutes the pipeline, a Windows scheduled task under its own gMSA (an example name is gmsa-fmphelpdesk$), never the assessment gMSA of WD-181, reads the items marked ready, re-reads each approval from SailPoint by its access request id instead of trusting the ticket, refuses one that isn't approved, was approved by its own requester, lacks the verification or names a user who holds a directory role, and runs the kit's script for the task. It signs in to Microsoft Graph as the help desk request worker app, an Entra app with a certificate holding only these tasks' application permissions (User.Read.All, RoleManagement.Read.Directory, User-PasswordProfile.ReadWrite.All with the User Administrator role, which covers nonadmin users only, UserAuthenticationMethod.ReadWrite.All, UserAuthMethod-TAP.ReadWrite.All, User.Create and GroupMember.ReadWrite.All), and to ServiceNow and SailPoint with client credentials whose secrets are in environment variables for its gMSA. A one-time secret (a temporary password or a single-use Temporary Access Pass) goes only to a restricted field the verifying agent reads to the person on a separate channel, and is cleared after two hours; it is never in the evidence, the work notes or an email. Each item gets its result, work notes and evidence. A user who holds a directory role, a phone that is the default MFA method, and anything the checks refuse go to a person. *Cloud Boundary and Landing Zone*, Appendix B lists the pipeline, its identities and paths before it runs. |
 | **Rationale** | The kit's scripts carry the checks *Compliance Automation and Day-2 Operations*, Chapter 12 requires (parameters travel, commands don't; verification before a reset; the plan's hash for a typed change); SailPoint's workflows and a ServiceNow flow can't run them, so either would need the checks rebuilt there. Re-reading the approval from SailPoint keeps a ticket field from standing in for an approval. A separate gMSA and app keep every write apart from the read-only assessments of WD-181, so a compromise of the reader can't change a user, and the worker app holds only the four tasks' permissions; refusing users with a directory role keeps the app's password and method rights to nonadmin users, as Learn says the User Administrator role does for passwords. The secret's separate channel is *Compliance Automation and Day-2 Operations*, Chapter 12's rule that two messages to one inbox are still one channel. Microsoft Learn documents each Graph call and its least privilege (Update user, List methods, the method deletes, Create temporaryAccessPassMethod, Create user, Add members), and SailPoint's v3 API specification documents the access request status and its approval details. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Update user](https://learn.microsoft.com/graph/api/user-update?view=graph-rest-1.0); [Microsoft Learn, Create temporaryAccessPassMethod](https://learn.microsoft.com/graph/api/authentication-post-temporaryaccesspassmethods?view=graph-rest-1.0); [Microsoft Learn, Configure Temporary Access Pass](https://learn.microsoft.com/entra/identity/authentication/howto-authentication-temporary-access-pass); [Microsoft Learn, Create user](https://learn.microsoft.com/graph/api/user-post-users?view=graph-rest-1.0); [SailPoint API specification v3, listAccessRequestStatus](https://github.com/sailpoint-oss/api-specs/blob/main/idn/v3/paths/access-request-status.yaml) |
 | **Pages affected** | [`examples/help-desk-automation/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/help-desk-automation/README.md), [Chapter 12 — The Day-Two Operator Runbook and Validation](../books/b15-day2-operations/12-the-day-two-runbook.md) |
 | **Date** | 2026-11-27 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
-| **Note** | Basis: drafted November 27, 2026 at the workbook owner's request. Shown three places an approved help desk request could run (SailPoint's own workflow, a ServiceNow flow, or a pipeline on the platform host), he answered "Option 3, draft [WD-182](#wd-182) and build phase 3". Shown the draft, with the pipeline, its checks and its identities, he answered "Approve [WD-182](#wd-182) and the Learn coverage map" (November 27, 2026). Not yet run against a live tenant, instance or SailPoint tenant: the worker app's permissions (Learn's table for the Temporary Access Pass names a read permission as least privileged for the page, so the create is declared with the write permission until a test tenant shows otherwise), the hand-off and the clearing job are proved in a test stage. [WD-184](#wd-184), drafted November 28, 2026 and awaiting his approval, would replace this decision's sentence on the ServiceNow and SailPoint sign-ins and their secrets. |
+| **Note** | Basis: drafted November 27, 2026 at the workbook owner's request. Shown three places an approved help desk request could run (SailPoint's own workflow, a ServiceNow flow, or a pipeline on the platform host), he answered "Option 3, draft [WD-182](#wd-182) and build phase 3". Shown the draft, with the pipeline, its checks and its identities, he answered "Approve [WD-182](#wd-182) and the Learn coverage map" (November 27, 2026). Not yet run against a live tenant, instance or SailPoint tenant: the worker app's permissions (Learn's table for the Temporary Access Pass names a read permission as least privileged for the page, so the create is declared with the write permission until a test tenant shows otherwise), the hand-off and the clearing job are proved in a test stage. [WD-184](#wd-184), drafted November 28, 2026 and awaiting his approval, would replace this decision's sentence on the ServiceNow and SailPoint sign-ins and their secrets. [WD-189](#wd-189) (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters. |
 
 [Agree, disagree or send evidence on WD-182](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-182%3A+)
 
@@ -3206,13 +3211,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | One WD-065 exception covering all of the platform host's AD dependencies, with an owner, an end date and the Entra alternative considered, cited by the platform host guide and *Cloud Boundary and Landing Zone*, Appendix B; A decision that the program's own G0 tooling is outside WD-065's screen; Redesign the host without Active Directory: no domain join, Entra sign-in only and no gMSAs |
-| **Choice** | The platform host's Active Directory dependencies are one WD-065 exception, recorded for the authorizing official to approve: the host's computer account and its own OU; the read-only LDAP bind account Gitea's directory sign-in uses over LDAPS; the gMSAs gmsa-fmpgitea$ (the Gitea service, backup and check), gmsa-fmpassess$ (WD-180, WD-181) and gmsa-fmphelpdesk$ (WD-182), each with its retriever group; and each gMSA's delegated rights, nothing more. Owner: the platform lead. End date: gate G5, or the end-of-life date of the documented Kerberos island if the agency keeps one. Entra alternative considered: an Entra-joined host signing in to Gitea through OpenID Connect only, and Microsoft Entra workload identities in place of the gMSAs, which needs the scheduled tasks to run as an Entra identity on the server, not available to a Windows scheduled task today. Any further AD object the host needs joins this exception through a change, so the weekly assessment's comparison with the G0 baseline explains each one and flags anything else as drift (*Governance, Drift and Evidence*, Chapter 04). The platform host guide and *Cloud Boundary and Landing Zone*, Appendix B, B.4 cite this exception, and it covers the gMSAs WD-180 to WD-182 add. |
+| **Recommendation** | The platform host's Active Directory dependencies are one WD-065 exception, recorded for the authorizing official to approve: the host's computer account and its own OU; the read-only LDAP bind account Gitea's directory sign-in uses over LDAPS; the gMSAs gmsa-fmpgitea$ (the Gitea service, backup and check), gmsa-fmpassess$ (WD-180, WD-181) and gmsa-fmphelpdesk$ (WD-182), each with its retriever group; and each gMSA's delegated rights, nothing more. Owner: the platform lead. End date: gate G5, or the end-of-life date of the documented Kerberos island if the agency keeps one. Entra alternative considered: an Entra-joined host signing in to Gitea through OpenID Connect only, and Microsoft Entra workload identities in place of the gMSAs, which needs the scheduled tasks to run as an Entra identity on the server, not available to a Windows scheduled task today. Any further AD object the host needs joins this exception through a change, so the weekly assessment's comparison with the G0 baseline explains each one and flags anything else as drift (*Governance, Drift and Evidence*, Chapter 04). The platform host guide and *Cloud Boundary and Landing Zone*, Appendix B, B.4 cite this exception, and it covers the gMSAs WD-180 to WD-182 add. |
 | **Rationale** | *The Transformation Arc*, Chapter 03 puts the platform host at G0 and WD-065 screens every change from G0, so the host's AD objects are exactly the dependencies WD-065 describes; leaving them uncited makes the gMSAs and computer account unexplained new AD objects, which *Governance, Drift and Evidence*, Chapter 04 counts as drift. One exception keeps the host's whole AD footprint in one dated record instead of one per gMSA, and ending it at G5 (or the island's end of life) ties it to the gate that retires the forest. Exempting the program's own tooling would leave the drift check blind to it; removing AD from the host would break the gMSA scheduled-task identities WD-179 to WD-182 rely on. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [The Platform Host: An Implementation Guide](../books/guides/platform-host-implementation.md), [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md), [Chapter 04 — Change Control and Provenance](../books/b13-governance/04-change-control-and-provenance.md) |
 | **Date** | 2026-11-27 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 27, 2026. Shown that the platform host guide adds a domain join, an LDAP bind account and gMSAs without citing [WD-065](#wd-065), and offered one exception, an exemption or an Entra-only host, he chose "One [WD-065](#wd-065) exception (Recommended)". The authorizing official's approval of the exception is the agency's; the workbook records the exception as program design. |
 
@@ -3223,15 +3228,15 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Keep WD-182 as written: an API client's client-credentials token, and the secrets in environment variables for the gMSA; Prove the API client's token in the test stage and, on a 403, use a personal access token of a dedicated non-human SailPoint identity; keep the secrets in Azure Key Vault, read through the platform host's Azure Arc managed identity; Prove the API client's token in the test stage and, on a 403, use a personal access token of a dedicated non-human SailPoint identity; keep the secrets in files protected with DPAPI in the gMSA's own scope, in the pipeline's credentials folder, which only the gMSA and the Tier 0 administrators can read |
-| **Choice** | WD-182 stands except for its sentence on the ServiceNow and SailPoint sign-ins, which this decision replaces. SailPoint: the pipeline first signs in with its SailPoint API client (client credentials). The test stage proves that token against the one read the pipeline needs, GET /v3/access-request-status filtered by accessRequestId eq, scope idn:access-request-status:read; the kit makes the same read once at every sign-in. If SailPoint answers 403, the pipeline instead uses a personal access token belonging to a dedicated non-human SailPoint identity that exists only for the pipeline, never a person's own account. The token holds only the idn:access-request-status:read scope, and its identity has the lowest user level the endpoint lists. SailPoint's specification lists only one, ORG_ADMIN, for reading other users' requests, so the scope limits what the token can do. The identity is requested and approved like any other, and the test stage records in the change record which token worked. Secrets: each secret (the ServiceNow OAuth client secret, and the SailPoint API client's secret or the personal access token's secret) is a file in D:\HelpDeskRequests\credentials\, protected with DPAPI in `gmsa-fmphelpdesk$`'s own scope, so only that account on that host can decrypt it. The folder is readable only by the gMSA, SYSTEM, the local Administrators and the host's Tier 0 administrators, with inheritance off, like the worker app's certificate beside it. A Tier 0 administrator types a secret once into deploy/Protect-HtPipelineSecret.ps1. The script stages the secret with DPAPI in the machine's scope, then runs a one-time scheduled task as the gMSA that protects it again in the gMSA's own scope and deletes the staged copy. No secret is ever an environment variable, a settings value or plain text on disk. The pipeline refuses a secret file that anyone else can read. A 403, a missing file or an unreadable file stops the run with HT-RQ-06 and leaves signin.json in the dated run folder. |
+| **Recommendation** | WD-182 stands except for its sentence on the ServiceNow and SailPoint sign-ins, which this decision replaces. SailPoint: the pipeline first signs in with its SailPoint API client (client credentials). The test stage proves that token against the one read the pipeline needs, GET /v3/access-request-status filtered by accessRequestId eq, scope idn:access-request-status:read; the kit makes the same read once at every sign-in. If SailPoint answers 403, the pipeline instead uses a personal access token belonging to a dedicated non-human SailPoint identity that exists only for the pipeline, never a person's own account. The token holds only the idn:access-request-status:read scope, and its identity has the lowest user level the endpoint lists. SailPoint's specification lists only one, ORG_ADMIN, for reading other users' requests, so the scope limits what the token can do. The identity is requested and approved like any other, and the test stage records in the change record which token worked. Secrets: each secret (the ServiceNow OAuth client secret, and the SailPoint API client's secret or the personal access token's secret) is a file in D:\HelpDeskRequests\credentials\, protected with DPAPI in `gmsa-fmphelpdesk$`'s own scope, so only that account on that host can decrypt it. The folder is readable only by the gMSA, SYSTEM, the local Administrators and the host's Tier 0 administrators, with inheritance off, like the worker app's certificate beside it. A Tier 0 administrator types a secret once into deploy/Protect-HtPipelineSecret.ps1. The script stages the secret with DPAPI in the machine's scope, then runs a one-time scheduled task as the gMSA that protects it again in the gMSA's own scope and deletes the staged copy. No secret is ever an environment variable, a settings value or plain text on disk. The pipeline refuses a secret file that anyone else can read. A 403, a missing file or an unreadable file stops the run with HT-RQ-06 and leaves signin.json in the dated run folder. |
 | **Rationale** | SailPoint's v3 specification lists listAccessRequestStatus only under userAuth, which its security scheme describes as a personal access token or the authorization code flow, with x-sailpoint-userLevels ORG_ADMIN and the note that "A user with ORG_ADMIN is required to call this API to get a list of statuses for other users". The applicationAuth (client credentials) scheme, "tokens that are not associated with a user", isn't listed. SailPoint's authentication page says the client-credentials grant "doesn't have a user context" and that calling most admin APIs with it often returns 403, which Building Ticket-to-Machine, Chapter 03 already records. It also says "PATs are implicitly granted the CLIENT_CREDENTIALS grant type", so the kit's sign-in code is the same for both tokens and only the identity changes. SailPoint's authorization page says a PAT's rights are its scopes, inside the outer limit of its user's level, so the single scope is what keeps an ORG_ADMIN token narrow. Environment variables can't do what WD-182 asked: Learn says each process's environment is built from the Machine and User scopes, so a machine variable reaches every process on the host, and a gMSA never signs in interactively to set a User-scope variable. Key Vault through Arc doesn't meet the rule either. Learn's Arc managed identity page says Arc-enabled servers use a system-assigned identity by default (user-assigned identities are in preview), and that any member of the local Administrators or Hybrid Agent Extension Applications group can get its token. The platform host guide and *Cloud Boundary and Landing Zone*, Appendix B, B.4 already put `gmsa-fmpgitea$` in that group for the backup and drift tasks, so the Gitea service account could read the pipeline's secrets too. DPAPI's current-user scope, which Learn says only the same user can decrypt, ties each secret to `gmsa-fmphelpdesk$` alone. Keeping the files in the ACL'd credentials folder is the pattern the estate inventory (WD-180) and the scheduled assessments (WD-181) use for their certificates, listed in Appendix B, E.4. |
 | **Basis** | Workbook design |
 | **Sources** | [SailPoint API specification v3, listAccessRequestStatus](https://github.com/sailpoint-oss/api-specs/blob/main/idn/v3/paths/access-request-status.yaml); [SailPoint API specification v3, security schemes (userAuth, applicationAuth)](https://github.com/sailpoint-oss/api-specs/blob/main/idn/sailpoint-api.v3.yaml); [SailPoint Developer Community, Authentication](https://developer.sailpoint.com/docs/api/authentication/); [SailPoint Developer Community, Authorization](https://developer.sailpoint.com/docs/api/authorization); [Microsoft Learn, Access Azure resources with managed identity on Azure Arc-enabled servers](https://learn.microsoft.com/azure/azure-arc/servers/managed-identity-authentication); [Microsoft Learn, ProtectedData class](https://learn.microsoft.com/dotnet/api/system.security.cryptography.protecteddata); [Microsoft Learn, about_Environment_Variables](https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_environment_variables) |
 | **Pages affected** | [`examples/help-desk-automation/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/help-desk-automation/README.md), [Chapter 05 — The Request Pipeline and the One-Time Secret](../project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md), [Chapter 06 — Deploying to Test and Production](../project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md), [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md) |
 | **Date** | 2026-11-28 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
-| **Note** | Basis: drafted November 28, 2026 at the workbook owner's request. Writing Building Help Desk Automation, Chapters 04 to 06, showed that SailPoint's specification gives the status read no client-credentials option and that an environment variable can't be limited to one gMSA. Shown a recommendation to prove the token and fall back to a dedicated identity's personal access token, and to keep the secrets where only the gMSA can read them, he answered "proceed with all". Approved November 28, 2026: shown the drafted text in the status report, he answered "Approve" and chose all three waiting decisions. [WD-182](#wd-182) stands as amended. Not yet run against a live host or SailPoint tenant: whether the API client's token gets a 403, whether the one-time task can protect a secret as the gMSA (DPAPI keeps its key in the user's profile, which the task must load), and whether the gMSA's DPAPI key survives its automatic password change are proved in the test stage. |
+| **Note** | Basis: drafted November 28, 2026 at the workbook owner's request. Writing Building Help Desk Automation, Chapters 04 to 06, showed that SailPoint's specification gives the status read no client-credentials option and that an environment variable can't be limited to one gMSA. Shown a recommendation to prove the token and fall back to a dedicated identity's personal access token, and to keep the secrets where only the gMSA can read them, he answered "proceed with all". Approved November 28, 2026: shown the drafted text in the status report, he answered "Approve" and chose all three waiting decisions. [WD-182](#wd-182) stands as amended. Not yet run against a live host or SailPoint tenant: whether the API client's token gets a 403, whether the one-time task can protect a secret as the gMSA (DPAPI keeps its key in the user's profile, which the task must load), and whether the gMSA's DPAPI key survives its automatic password change are proved in the test stage. [WD-189](#wd-189) (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters. |
 
 [Agree, disagree or send evidence on WD-184](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-184%3A+)
 
@@ -3240,13 +3245,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | No new right: a person signed in with each right sends a change's writes from the same hashed Chapter 06 plan, as the request pack's change request does until this is decided; Three delegated rights for gmsa-msapipe, each scoped to objects that hold only managed service accounts or their retriever groups: write member on the groups in a dedicated retriever-group OU, write servicePrincipalName on the gMSAs in the service-account OU, and write description on the same gMSAs; The same three rights granted per object, as access control entries on each retriever group and each gMSA when the pipeline creates them |
-| **Choice** | Option 2. (a) Write of the member attribute on group objects in a dedicated retriever-group OU, <retriever-group-ou>, which holds only DL-gMSA-<app>-Hosts groups, so the pipeline sends AddHost and RemoveHost for a gMSA (Set-ADGroup -Replace, the whole membership after the change). WD-163 already says the pipeline writes the accounts' retriever groups, while the kit and the service accounts guide say it never writes group membership; this would settle that reading. (b) Write of the servicePrincipalName property on msDS-GroupManagedServiceAccount objects in <service-account-ou>, so the pipeline sends setspn -S and setspn -D for the SPNs an approved request names. Learn's validated write to service principal name permits only SPNs that match the account's DNS host name, which a service SPN such as HTTP/payroll.corp.contoso.example on gmsa-payroll$ doesn't, so the narrower right isn't enough. (c) Write of description on the same objects, so the pipeline rewrites the seven tags for a Tier or EndDate change and for form 03's owner change, which the request pack guide already says the pipeline does. A dMSA's changes stay with a person (WD-163). Also proposed: when the standard's name for a new account is already taken, by another system's account or a leftover, the system's short name on its record changes; the standard never adds a number. WD-173 has no rule for that case; until one is decided, the name suggester reports the clash and suggests nothing. |
+| **Recommendation** | Option 2. (a) Write of the member attribute on group objects in a dedicated retriever-group OU, <retriever-group-ou>, which holds only DL-gMSA-<app>-Hosts groups, so the pipeline sends AddHost and RemoveHost for a gMSA (Set-ADGroup -Replace, the whole membership after the change). WD-163 already says the pipeline writes the accounts' retriever groups, while the kit and the service accounts guide say it never writes group membership; this would settle that reading. (b) Write of the servicePrincipalName property on msDS-GroupManagedServiceAccount objects in <service-account-ou>, so the pipeline sends setspn -S and setspn -D for the SPNs an approved request names. Learn's validated write to service principal name permits only SPNs that match the account's DNS host name, which a service SPN such as HTTP/payroll.corp.contoso.example on gmsa-payroll$ doesn't, so the narrower right isn't enough. (c) Write of description on the same objects, so the pipeline rewrites the seven tags for a Tier or EndDate change and for form 03's owner change, which the request pack guide already says the pipeline does. A dMSA's changes stay with a person (WD-163). Also proposed: when the standard's name for a new account is already taken, by another system's account or a leftover, the system's short name on its record changes; the standard never adds a number. WD-173 has no rule for that case; until one is decided, the name suggester reports the clash and suggests nothing. |
 | **Rationale** | The change request type plans every change through the same approved, hashed Chapter 06 plan, so the open question is only who sends the write. The pipeline holds none of the three rights today (Chapter 06's call list and the guide's Set it up once), so until this is decided every change write is a person's, declared runBy person in calls-ch06.json, which works now but leaves a person doing what a reviewed plan already fixes. The risks: a property write of servicePrincipalName lets the holder put any SPN on any gMSA in the OU, so a stolen pipeline credential could register an SPN another service needs; the plan sends only the SPNs an approved request names, setspn -S refuses a duplicate, and Chapter 12 reconciles every account, which limits but doesn't remove that risk. Delegating member write on the existing groups OU would also cover groups that aren't retriever groups, which is why the proposal moves the retriever groups to their own OU. Description is readable by every authenticated user and holds only names already in the directory (WD-175), so its write adds little risk. Per-object entries (option 3) scope each right to one object but leave accounts created before them without it and spread the delegation across hundreds of entries that are harder to review than one per OU. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, setspn](https://learn.microsoft.com/windows-server/administration/windows-commands/setspn); [Microsoft Learn, Validated-SPN validated writes](https://learn.microsoft.com/windows/win32/adschema/r-validated-spn); [Microsoft Learn, Set-ADGroup](https://learn.microsoft.com/powershell/module/activedirectory/set-adgroup); [Microsoft Learn, Set-ADServiceAccount](https://learn.microsoft.com/powershell/module/activedirectory/set-adserviceaccount); [Microsoft Learn, Manage group Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Requesting a Managed Service Account](../books/guides/msa-request-pack.md), [Chapter 06 — gMSAs, dMSAs and the Kerberos Island](../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md), [`examples/non-person-identity/config/calls-ch06.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/config/calls-ch06.json) |
 | **Date** | 2026-11-28 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: drafted November 28, 2026 for the workbook owner, who asked for a change request type and a name suggester and answered "Proceed with all recommendations"; the recommendations included drafting, not settling, any right the pipeline doesn't hold. Approved November 28, 2026: shown the drafted text in the status report, he answered "Approve" and chose all three waiting decisions. The pages and the kit now follow option 2 (updated November 29, 2026): the pipeline sends a gMSA's change writes with the three rights, a person sends a dMSA's, and the service accounts guide's Set it up once, step 5, delegates the rights. The rights reach only application objects: the pipeline's own gMSA, the assessment gMSA and their host groups sit in a Tier 0 OU the pipeline has no permission on ([WD-187](#wd-187), November 29, 2026). |
 
@@ -3257,13 +3262,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Gitea behind IIS for every requirement (WD-177 alone); GitHub Enterprise Server for every requirement, the authoritative repository included; By requirement: GitHub Enterprise Server on Hyper-V with Windows self-hosted runners where the requirement is GitHub on premises; Gitea behind IIS on Windows Server 2025 for a small internal Git service and for the authoritative repository, with any runner on its own server; A SaaS repository (GitHub Enterprise Cloud) |
-| **Choice** | By requirement. Where the requirement is GitHub, on premises, the agency runs GitHub Enterprise Server: GitHub's Hyper-V image (VHD) as a Generation 1 virtual machine on a Windows Server Hyper-V host from GitHub's supported list, which ends at Windows Server 2022 for release 3.22, so the host is Windows Server 2022 until GitHub lists 2025, checked at each feature release; sized from GitHub's table, with at least 25 percent more and no less than 8 vCPU and 64 GB of memory once GitHub Actions is on; signed into through SAML with Microsoft Entra ID, accounts provisioned by SCIM from Entra ID, and MFA from a Conditional Access policy on the application; licensed per unique user under the GitHub Enterprise plan, with the license file uploaded to the instance; kept on a release GitHub still supports. GitHub Actions stores its artifacts, logs and caches in an S3-compatible object store inside the agency's boundary (GitHub documents MinIO); Azure Blob storage in commercial Azure is allowed only as a documented exception. Its runners are Windows self-hosted runners on their own Windows Server 2022 virtual machines, never on the appliance or the platform host, each runner service under its own gMSA, in runner groups limited to named organizations or repositories, used with private repositories only, and ephemeral where the job allows. Where the requirement is a small internal Git service, the agency builds another instance of WD-177's design, Gitea behind IIS on Windows Server 2025, from the platform host guide. Where a Gitea repository needs build pipelines, Gitea's runner runs on its own Windows Server 2025 server under its own gMSA, never on the Gitea host. WD-177 is unchanged: the program's authoritative repository stays on Gitea, and moving it to GitHub Enterprise Server is a recorded decision that supersedes WD-177. |
+| **Recommendation** | By requirement. Where the requirement is GitHub, on premises, the agency runs GitHub Enterprise Server: GitHub's Hyper-V image (VHD) as a Generation 1 virtual machine on a Windows Server Hyper-V host from GitHub's supported list, which ends at Windows Server 2022 for release 3.22, so the host is Windows Server 2022 until GitHub lists 2025, checked at each feature release; sized from GitHub's table, with at least 25 percent more and no less than 8 vCPU and 64 GB of memory once GitHub Actions is on; signed into through SAML with Microsoft Entra ID, accounts provisioned by SCIM from Entra ID, and MFA from a Conditional Access policy on the application; licensed per unique user under the GitHub Enterprise plan, with the license file uploaded to the instance; kept on a release GitHub still supports. GitHub Actions stores its artifacts, logs and caches in an S3-compatible object store inside the agency's boundary (GitHub documents MinIO); Azure Blob storage in commercial Azure is allowed only as a documented exception. Its runners are Windows self-hosted runners on their own Windows Server 2022 virtual machines, never on the appliance or the platform host, each runner service under its own gMSA, in runner groups limited to named organizations or repositories, used with private repositories only, and ephemeral where the job allows. Where the requirement is a small internal Git service, the agency builds another instance of WD-177's design, Gitea behind IIS on Windows Server 2025, from the platform host guide. Where a Gitea repository needs build pipelines, Gitea's runner runs on its own Windows Server 2025 server under its own gMSA, never on the Gitea host. WD-177 is unchanged: the program's authoritative repository stays on Gitea, and moving it to GitHub Enterprise Server is a recorded decision that supersedes WD-177. |
 | **Rationale** | The workbook owner set the rule on November 28, 2026: GitHub on premises means GitHub Enterprise Server on Hyper-V with Windows self-hosted runners, and a small internal service means Gitea on Windows Server 2025 and IIS. WD-177 had ruled out GitHub Enterprise Server as the authoritative repository host; this decision doesn't reverse that, it gives the product a place where the requirement names GitHub. GitHub documents the Hyper-V install, its host list (Windows Server 2008 through 2022) and its sizing, and lists Windows Server 2016, 2019 and 2022 as runner hosts, not 2025, so a supported install runs on 2022, which is inside the workbook's server baseline. GitHub Actions on Enterprise Server needs external blob storage and has no GitHub-hosted runners; GitHub lists Azure Blob, Amazon S3, Google Cloud Storage and MinIO (Oracle Cloud Object Storage isn't on the list), and *Cloud Boundary and Landing Zone*, Chapter 07 sets the default that the runner, its state and its storage sit inside the boundary. Runners off the appliance and off the platform host keep execution apart from governance (*The Transformation Arc*, Chapter 03), settle the open question in *Cloud Boundary and Landing Zone*, Chapter 07 of where the runner sits, and keep the platform host's closed interface list (*Cloud Boundary and Landing Zone*, Appendix B) unchanged. GitHub warns that self-hosted runners don't run in clean virtual machines and recommends them only for private repositories, and Gitea warns that a host-mode runner runs jobs as its own user without isolation. The runner's configuration script checks a password for any account other than Network Service or a built-in account, which a gMSA doesn't have, so the runner is configured as Network Service and its service then changed to the gMSA, as the platform host guide does for Gitea. GitHub names Microsoft Entra ID among the identity providers it tests for SAML and a partner for SCIM, and Microsoft Learn documents the Entra single sign-on setup. |
 | **Basis** | Workbook design |
 | **Sources** | [GitHub Docs (Enterprise Server 3.22), Installing GitHub Enterprise Server on Hyper-V](https://docs.github.com/en/enterprise-server@3.22/admin/installing-your-enterprise-server/setting-up-a-github-enterprise-server-instance/installing-github-enterprise-server-on-hyper-v); [GitHub Docs (Enterprise Server 3.22), Getting started with GitHub Actions for GitHub Enterprise Server](https://docs.github.com/en/enterprise-server@3.22/admin/managing-github-actions-for-your-enterprise/getting-started-with-github-actions-for-your-enterprise/getting-started-with-github-actions-for-github-enterprise-server); [GitHub Docs (Enterprise Server 3.22), Self-hosted runners reference](https://docs.github.com/en/enterprise-server@3.22/actions/reference/runners/self-hosted-runners); [GitHub Docs (Enterprise Server 3.22), About licenses for GitHub Enterprise](https://docs.github.com/en/enterprise-server@3.22/billing/managing-your-license-for-github-enterprise/about-licenses-for-github-enterprise); [GitHub Docs (Enterprise Server 3.22), Configuring SAML single sign-on for your enterprise](https://docs.github.com/en/enterprise-server@3.22/admin/managing-iam/using-saml-for-enterprise-iam/configuring-saml-single-sign-on-for-your-enterprise); [Microsoft Learn, Configure GitHub Enterprise Server for Single Sign-on with Microsoft Entra ID](https://learn.microsoft.com/entra/identity/saas-apps/github-enterprise-server-tutorial); [Microsoft Learn, Install Hyper-V](https://learn.microsoft.com/windows-server/virtualization/hyper-v/get-started/install-hyper-v); [GitHub, actions/runner source, WindowsServiceControlManager.cs (the service account check)](https://github.com/actions/runner/blob/main/src/Runner.Listener/Configuration/WindowsServiceControlManager.cs); [Gitea Documentation, Gitea Runner](https://docs.gitea.com/runner/) |
 | **Pages affected** | [GitHub Enterprise Server on Hyper-V: An Implementation Guide](../books/guides/github-enterprise-server-on-hyper-v.md), [The Platform Host: An Implementation Guide](../books/guides/platform-host-implementation.md), [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md), [Chapter 07 — The Landing Zone Front Door](../books/b10-cloud-boundary/07-the-front-door.md) |
 | **Date** | 2026-11-28 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 28, 2026. In his request ("Portal - Git Server") he set the rule: "The requirement is GitHub and on-premises: use GitHub Enterprise Server (GHES) on Hyper-V, with Windows self-hosted runners", and a small internal Git service uses Gitea on Windows Server 2025 and IIS. Shown a comparison of his Gitea deployment draft with the platform host guide and five open choices (Windows Server 2022 while GitHub's lists stop there, the Actions object store, a separate runner server for Gitea, generic examples in place of the draft's retired organizational-attribute model ([WD-003](#wd-003)), and [WD-177](#wd-177) left as it is), he answered "Go with your recommendations, draft [WD-184](#wd-184)"; [WD-184](#wd-184) and [WD-185](#wd-185) were taken by then, so this is [WD-186](#wd-186). Approved November 28, 2026: shown the drafted text in the status report, he answered "Approve" and chose all three waiting decisions. Not yet run: no GitHub Enterprise Server instance, Hyper-V host or runner was built for the guide, and a runner service under a gMSA is proved in a test stage. |
 
@@ -3274,13 +3279,13 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave them where the setup put them: gmsa-msapipe and gmsa-fmpassess in the service-account OU, and their DL-gMSA-msapipe-Hosts and DL-gMSA-fmpassess-Hosts groups moved into the retriever-group OU with the application groups; A separate Tier 0 OU, <tier0-service-account-ou>, for the two gMSAs and their two groups, with no permission entry for the pipeline; the setup moves only the application retriever groups into the retriever-group OU, and the kit refuses any write to the four objects; Keep them in the shared OUs and add deny entries for the pipeline on each of the four objects |
-| **Choice** | Option 2. A new OU, <tier0-service-account-ou>, holds gmsa-msapipe, gmsa-fmpassess, DL-gMSA-msapipe-Hosts and DL-gMSA-fmpassess-Hosts and nothing else. The pipeline has no permission entry on it or on anything in it, and a Tier 0 administrator makes every change to those objects by hand. It is its own OU, never inside or above <service-account-ou>, <holding-ou> or <retriever-group-ou>. In the service accounts guide's Set it up once, a Domain Admin moves only the applications' DL-gMSA-<app>-Hosts groups into <retriever-group-ou>, never the pipeline's or the assessment account's, and a read-back confirms that the pipeline appears on exactly two OUs with three entries and nowhere on the Tier 0 OU. The Non-Person Identity kit refuses to plan or send any write that names one of the four objects or reaches into the Tier 0 OU named in ad-standard.json, and Chapter 12 reports a Tier 0 account or group outside that OU (NPI-STD-12, NPI-STD-17) and refuses a request for one (NPI-STD-03). WD-185's three rights are unchanged. |
+| **Recommendation** | Option 2. A new OU, <tier0-service-account-ou>, holds gmsa-msapipe, gmsa-fmpassess, DL-gMSA-msapipe-Hosts and DL-gMSA-fmpassess-Hosts and nothing else. The pipeline has no permission entry on it or on anything in it, and a Tier 0 administrator makes every change to those objects by hand. It is its own OU, never inside or above <service-account-ou>, <holding-ou> or <retriever-group-ou>. In the service accounts guide's Set it up once, a Domain Admin moves only the applications' DL-gMSA-<app>-Hosts groups into <retriever-group-ou>, never the pipeline's or the assessment account's, and a read-back confirms that the pipeline appears on exactly two OUs with three entries and nowhere on the Tier 0 OU. The Non-Person Identity kit refuses to plan or send any write that names one of the four objects or reaches into the Tier 0 OU named in ad-standard.json, and Chapter 12 reports a Tier 0 account or group outside that OU (NPI-STD-12, NPI-STD-17) and refuses a request for one (NPI-STD-03). WD-185's three rights are unchanged. |
 | **Rationale** | WD-185 gave the pipeline write of member on the groups in <retriever-group-ou>, and the setup moved every DL-gMSA-*-Hosts group there, including the pipeline's own. With that right, a stolen pipeline credential could add any computer to DL-gMSA-msapipe-Hosts, and that computer could then retrieve the pipeline's own password; the same holds for the assessment account's group. The SPN and description rights would also reach the pipeline's own account while it sat in <service-account-ou>. That is a self-control loop: an identity that can widen who may become it. Microsoft's enterprise access model says to enforce the hierarchy to prevent control of higher planes from lower planes, and expands Tier 0 into the control plane; the identity that writes every managed service account is a control-plane asset. A separate OU with no pipeline entry closes the loop with no new right and no change to WD-185's scope for application accounts. Deny entries on each object (option 3) would work, but they are easy to miss in a review and an inherited allow on a moved object can be misread; an OU the pipeline doesn't appear on at all is simpler to check, and the read-back checks it. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Enterprise access model](https://learn.microsoft.com/security/privileged-access-workstations/privileged-access-access-model); [Microsoft Learn, Manage group Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Requesting a Managed Service Account](../books/guides/msa-request-pack.md), [Chapter 08 — Assessing the Forest](../books/b02-identity/08-assessing-the-forest.md), [Chapter 06 — gMSAs, dMSAs and the Kerberos Island](../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md), [Module 15: Your first gMSA: set up the forest, then create a new gMSA](../training/non-person-identity/15-your-first-gmsa.md), [`examples/non-person-identity/config/calls-ch06.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/config/calls-ch06.json) |
 | **Date** | 2026-11-29 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
 | **Note** | Basis: workbook owner decision, November 29, 2026. He was asked: "Self-access gap: the paper recommends a separate Tier 0 OU for the pipeline's own account and host group, but the repo puts DL-gMSA-msapipe-Hosts in the OU the pipeline can write. What should happen?" He chose "Paper + fix repo (Recommended)", described as: "Keep the paper's recommendation, and in a second PR move gmsa-msapipe, gmsa-fmpassess and their groups to a Tier 0 OU across the guide, kit and proposal." The pages, the kit and the proposal follow this decision. Not yet run in a domain: the read-back is design guidance until it runs in the test domain. [WD-188](#wd-188) (November 29, 2026) extends this decision to the help desk request pipeline's gMSA, gmsa-fmphelpdesk, and its DL-gMSA-fmphelpdesk-Hosts group. |
 
@@ -3291,27 +3296,44 @@ There are **188** workbook decisions: 177 settled, 0 challenged, 11 superseded a
 | | |
 |---|---|
 | **Options considered** | Leave it to the managed service account standard: requested and approved in SailPoint and created by the program's pipeline, with DL-gMSA-fmphelpdesk-Hosts in the retriever-group OU the pipeline writes (WD-163, WD-185); Add it to WD-187's Tier 0 OU: a Tier 0 administrator creates and changes the account and its group by hand, the pipeline has no permission on them, and the kit refuses any write that names them |
-| **Choice** | Option 2. WD-187 stands, extended: <tier0-service-account-ou> also holds gmsa-fmphelpdesk and DL-gMSA-fmphelpdesk-Hosts, six objects in all. A Tier 0 administrator creates both by hand, puts the platform host in the group and makes every later change; neither is requested through the managed service account standard or created by the program's pipeline. The same holds for the assessment gMSA gmsa-fmpassess and its group, which WD-187 already moved, so the help desk automation's pages say a Tier 0 administrator creates its two gMSAs, not the pipeline. The Non-Person Identity kit refuses by name any planned or sent write that names gmsa-fmphelpdesk$ or DL-gMSA-fmphelpdesk-Hosts, and checks the Tier 0 name before the naming standard, so the refusal gives the Tier 0 reason. The read-back in the service accounts guide's Set it up once expects the six objects in the Tier 0 OU and no pipeline entry there. WD-185's three rights are unchanged. |
+| **Recommendation** | Option 2. WD-187 stands, extended: <tier0-service-account-ou> also holds gmsa-fmphelpdesk and DL-gMSA-fmphelpdesk-Hosts, six objects in all. A Tier 0 administrator creates both by hand, puts the platform host in the group and makes every later change; neither is requested through the managed service account standard or created by the program's pipeline. The same holds for the assessment gMSA gmsa-fmpassess and its group, which WD-187 already moved, so the help desk automation's pages say a Tier 0 administrator creates its two gMSAs, not the pipeline. The Non-Person Identity kit refuses by name any planned or sent write that names gmsa-fmphelpdesk$ or DL-gMSA-fmphelpdesk-Hosts, and checks the Tier 0 name before the naming standard, so the refusal gives the Tier 0 reason. The read-back in the service accounts guide's Set it up once expects the six objects in the Tier 0 OU and no pipeline entry there. WD-185's three rights are unchanged. |
 | **Rationale** | The help desk request pipeline runs as gmsa-fmphelpdesk$ and signs in to Microsoft Graph as the help desk request worker app, which holds the User Administrator role and the password and authentication method permissions (WD-182); only gmsa-fmphelpdesk$ can decrypt the pipeline's ServiceNow and SailPoint secrets (WD-184). If its host group sat in <retriever-group-ou>, WD-185's member right would let a stolen gmsa-msapipe$ credential add a computer to that group, and that computer could retrieve the help desk gMSA's password. From there it could reach the worker app's certificate and the secrets: a path from the identity that writes managed service accounts to one that resets users' passwords in Entra ID. Microsoft's enterprise access model says to prevent control of higher planes from lower planes. The Tier 0 OU WD-187 made closes the path with no new right. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Enterprise access model](https://learn.microsoft.com/security/privileged-access-workstations/privileged-access-access-model); [Microsoft Learn, Manage group Managed Service Accounts](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts) |
 | **Pages affected** | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Chapter 06 — Deploying to Test and Production](../project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md), [Module 6: Deploying to test and production (optional)](../training/help-desk-automation/06-deploying-to-test-and-production.md), [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md), [`examples/help-desk-automation/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/help-desk-automation/README.md), [`examples/non-person-identity/config/calls-ch06.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/config/calls-ch06.json) |
 | **Date** | 2026-11-29 |
-| **Status** | settled |
+| **Status** | recommended |
 | **Defined in** | — |
-| **Note** | Basis: workbook owner decision, November 29, 2026. Shown the recommendation that the help desk request pipeline's own gMSA and its host group go into the Tier 0 OU too, because the worker app it signs in as holds User Administrator and password-reset permissions, he answered "Do all recommended". [WD-187](#wd-187) was still in an open pull request; this entry amends it, as [WD-184](#wd-184) amends [WD-182](#wd-182), instead of rewriting its choice. Not yet run in a domain: the read-back is design guidance until it runs in the test domain. |
+| **Note** | Basis: workbook owner decision, November 29, 2026. Shown the recommendation that the help desk request pipeline's own gMSA and its host group go into the Tier 0 OU too, because the worker app it signs in as holds User Administrator and password-reset permissions, he answered "Do all recommended". [WD-187](#wd-187) was still in an open pull request; this entry amends it, as [WD-184](#wd-184) amends [WD-182](#wd-182), instead of rewriting its choice. Not yet run in a domain: the read-back is design guidance until it runs in the test domain. [WD-189](#wd-189) (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters. |
 
 [Agree, disagree or send evidence on WD-188](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-188%3A+)
 
+### WD-189: Amending WD-182, WD-184 and WD-188: the help desk request pipeline's gMSA, gmsa-fmphelpdesk, is 16 characters before the $, one over the naming standard's 15 (WD-159, WD-173), and the Non-Person Identity kit's name check refuses it. Is it renamed? {#wd-189}
+
+| | |
+|---|---|
+| **Options considered** | Keep gmsa-fmphelpdesk and record it as an exception to the standard; Rename it to gmsa-fmphelpdsk, 15 characters, with its host group DL-gMSA-fmphelpdsk-Hosts |
+| **Recommendation** | Option 2. The help desk request pipeline's gMSA is gmsa-fmphelpdsk$ and its host group DL-gMSA-fmphelpdsk-Hosts, shortened at <app> as WD-173 says. WD-182, WD-184 and WD-188 stand unchanged in every other respect: the account is still the pipeline's own gMSA, the only account that can decrypt the pipeline's ServiceNow and SailPoint secrets, and a Tier 0 object in <tier0-service-account-ou> that a Tier 0 administrator creates and changes by hand. Every page, the help desk automation kit's settings template, fixtures and tests, the Non-Person Identity kit's Tier 0 name lists and tests, the managed service account proposal and the kit captures use the new names. |
+| **Rationale** | WD-159 and WD-173 keep every gMSA name to 15 characters or fewer before the $, and Learn's New-ADServiceAccount reference recommends a sAMAccountName of 15 characters or less. The old example name was 16, so a request for it would fail the kit's own name check (NPI-STD-03). Shortening the short name keeps the account's meaning and the gmsa-<app> form. |
+| **Basis** | Workbook design |
+| **Sources** | [Microsoft Learn, New-ADServiceAccount](https://learn.microsoft.com/powershell/module/activedirectory/new-adserviceaccount) |
+| **Pages affected** | [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md), [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Chapter 05 — The Request Pipeline and the One-Time Secret](../project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md), [Chapter 06 — Deploying to Test and Production](../project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md), [Module 6: Deploying to test and production (optional)](../training/help-desk-automation/06-deploying-to-test-and-production.md), [Permissions by Run](../reference/permissions-by-run.md), [`examples/help-desk-automation/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/help-desk-automation/README.md), [`examples/non-person-identity/powershell/NpiCore/NpiCore.psm1`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/powershell/NpiCore/NpiCore.psm1) |
+| **Date** | 2026-11-29 |
+| **Status** | recommended |
+| **Defined in** | — |
+| **Note** | Basis: workbook owner decision, November 29, 2026. He was asked: "The help desk gMSA's name, gmsa-fmphelpdesk, is 16 characters, and the naming standard allows 15. Rename it?" He chose "Rename to gmsa-fmphelpdsk (Recommended)". [WD-182](#wd-182), [WD-184](#wd-184) and [WD-188](#wd-188) keep the old name in their text, as decided; this entry amends them, as [WD-184](#wd-184) amends [WD-182](#wd-182) and [WD-188](#wd-188) amends [WD-187](#wd-187), instead of rewriting them, and their notes point here. Not yet run in a domain. |
+
+[Agree, disagree or send evidence on WD-189](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-189%3A+)
+
 ## Decision points in the sample project plans {#plan-decisions}
 
-Each sample project plan names the decisions its project has to make, with the role that decides, the options and what happens if the decision is late. These are left to the agency that adopts the plan, so they have no choice here unless a workbook decision above settles the workbook's own default; that decision is named in the last column. Each plan's **Decision points** section has the decide-by week and float, and the plan's YAML in `data/project-plans/` is where each one is defined. IDs repeat across plans, so cite a plan decision with its plan, for example *Non-Person Identity Modernization, D-NP2*.
+Each sample project plan names the decisions its project has to make, with the role that decides, the options and what happens if the decision is late. These are left to the agency that adopts the plan, so they have no choice here unless a workbook entry above recommends a default; that entry is named in the last column. Each plan's **Decision points** section has the decide-by week and float, and the plan's YAML in `data/project-plans/` is where each one is defined. IDs repeat across plans, so cite a plan decision with its plan, for example *Non-Person Identity Modernization, D-NP2*.
 
 ### Attribute-Driven Migration {#plan-attribute-driven-migration}
 
 Defined in [the plan's decision points](../project-plans/attribute-driven-migration.md#decision-points) and [`data/project-plans/attribute-driven-migration.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/attribute-driven-migration.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-AT1 | Attribute schema: the store and the single writer for every attribute that drives access, in all four tracks | Data architect | Native properties first, then extension attributes 1–15 for what rules read, directory extensions for more slots, custom security attributes for sensitive values rules don't need (once a tenant check confirms them in GCC, WD-176), device properties, Azure tags and certificateUserIds (the store table); or a broader use of directory extensions from the start | [Source chapter](../books/guides/attribute-driven-migration.md#attributes) | Left to the agency |
 | D-AT2 | The coded slot register: which extension attribute carries which code, on users and on devices | Data architect, with HR for the code lists | The program attribute map (organization, worker type and position category in extensionAttribute10 to 12; region, cost center, division, account type, clearance and DoNotSync in their slots; device tier, role and environment on the device object); or an agency map that keeps the same rule: codes, never names, one writer per slot | [Source chapter](../books/b03-hr-identity/06-canonical-attribute-schema.md#program-attribute-map) | Left to the agency |
@@ -3328,7 +3350,7 @@ Defined in [the plan's decision points](../project-plans/attribute-driven-migrat
 
 Defined in [the plan's decision points](../project-plans/content-delivery.md#decision-points) and [`data/project-plans/content-delivery.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/content-delivery.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-C1 | Target distribution point count when co-management completes, and the fiscal year | Executive sponsor and CIO | A dated target count from the validated endpoint count and Microsoft's 4,000-clients-per-DP limit (about 24 in the worked case); keep the current count (then say why the office count, not the client count, sizes it) | [Source chapter](../books/guides/dp-consolidation-implementation.md#step-1-2) | Left to the agency |
 | D-C2 | Decision on the funding ask | Executive sponsor and CIO | Refresh in place; consolidate to a hub tier (the guide's recommendation where the circuits allow); cloud-first with Connected Cache, keeping a hub tier only until the five gates close | [Source chapter](../books/guides/dp-consolidation-implementation.md#step-2) | Left to the agency |
@@ -3347,7 +3369,7 @@ Defined in [the plan's decision points](../project-plans/content-delivery.md#dec
 
 Defined in [the plan's decision points](../project-plans/continuous-monitoring.md#decision-points) and [`data/project-plans/continuous-monitoring.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/continuous-monitoring.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-M1 | Where the record, schemas, rules and their code live | Program office (steward) | One repository and one merge gate for the record, schemas, runtime code and tests; several repositories | [Source chapter](../books/b13-governance/12-governance-at-scale.md#one-repository-one-merge-gate) | Left to the agency |
 | D-M2 | Pilot scope: the two emitting sources and the drift object class | CISO | Two of the identity, endpoint, network and data-platform sources; identity attributes or device posture as the object class | [Source chapter](../books/b13-governance/12-governance-at-scale.md#objectives-and-scope) | Left to the agency |
@@ -3363,7 +3385,7 @@ Defined in [the plan's decision points](../project-plans/continuous-monitoring.m
 
 Defined in [the plan's decision points](../project-plans/data-platform.md#decision-points) and [`data/project-plans/data-platform.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/data-platform.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-D1 | Retain, consolidate or retire, instance by instance | CIO and data leadership | Retain; consolidate into a target (the source is then retired); retire | [Source chapter](../books/b06-data-platform/06-retain-consolidate-retire.md#the-three-classifications) | Left to the agency |
 | D-D2 | Consolidation target for each consolidated workload | CIO and data leadership | SQL Server 2022 or 2025 on an Arc-enabled host; Azure SQL Managed Instance; Azure SQL Database or elastic pools. A dedicated target where a constraint blocks shared hosting | [Source chapter](../books/b06-data-platform/06-retain-consolidate-retire.md#target-state-options) | Left to the agency |
@@ -3382,7 +3404,7 @@ Defined in [the plan's decision points](../project-plans/data-platform.md#decisi
 
 Defined in [the plan's decision points](../project-plans/endpoint-device.md#decision-points) and [`data/project-plans/endpoint-device.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/endpoint-device.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-E1 | Path: manual, governed or retrofit | Executive sponsor and CIO | Manual (small estate or pilot, no control plane yet); governed (larger estate, or the authorizing official must sign); retrofit (estate already modernized by hand) | [Source chapter](../books/b05-devices/05-the-governed-manual-and-retrofit-paths.md#how-to-choose) | Left to the agency |
 | D-E2 | Settings with no Intune equivalent | CISO / ISSO | A Remediation script, reviewed later for a native replacement; a Configuration Manager baseline on co-managed devices; a dated exception with its GPO linked for that population only; a standing exception, accepted by the authorizing official | [Source chapter](../books/b05-devices/07-the-gpo-sunset-program.md#step-2-classify-each-setting) | Left to the agency |
@@ -3398,7 +3420,7 @@ Defined in [the plan's decision points](../project-plans/endpoint-device.md#deci
 
 Defined in [the plan's decision points](../project-plans/global-secure-access.md#decision-points) and [`data/project-plans/global-secure-access.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/global-secure-access.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-GA1 | Adopt Global Secure Access, per function: Microsoft traffic, internet, private, branch | Service owner, approved by the authorizing official | Adopt the function; keep the current VPN or SSE for it; run both with each traffic type sent to one service. Recorded with license count, availability quote, compensating controls and exit criteria | [Source chapter](../books/guides/global-secure-access-implementation.md#step-1-decision-and-licensing) | Left to the agency |
 | D-GA3 | Turn the compliant network policy On for ring 1 | Service owner | On, ring by ring; stay in report-only until every reportOnlyFailure is explained | [Source chapter](../books/guides/global-secure-access-implementation.md#step-7-compliant-network) | Left to the agency |
@@ -3413,7 +3435,7 @@ Defined in [the plan's decision points](../project-plans/global-secure-access.md
 
 Defined in [the plan's decision points](../project-plans/identity-lifecycle.md#decision-points) and [`data/project-plans/identity-lifecycle.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/identity-lifecycle.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-I1 | Enterprise person key, and how source keys map to it | ICAM governance body, with HR and identity engineering | The HCM person number; another HR key; a minted enterprise key | [Source chapter](../books/b03-hr-identity/04-attribute-authority.md) | Left to the agency |
 | D-I2 | Worker-type taxonomy and the three access-attribute code lists | HR | Employee, contractor, intern, volunteer, vendor, external, each with a license, access ceiling and retention | [Source chapter](../books/b03-hr-identity/12-execution-plan.md#phase-1-attribute-authority-and-schema) | Left to the agency |
@@ -3427,7 +3449,7 @@ Defined in [the plan's decision points](../project-plans/identity-lifecycle.md#d
 
 Defined in [the plan's decision points](../project-plans/information-protection.md#decision-points) and [`data/project-plans/information-protection.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/information-protection.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-IP1 | Tenant root key for Rights Management | Policy owner, with the CISO | Microsoft-managed key; bring your own key (BYOK), per *Security Operations and Telemetry*, Chapter 09. Decided before the first encrypting label is published | [Source chapter](../books/b20-information-protection/05-rights-management-and-recovery.md#b20-05-decide-activation-onboarding-and-recovery) | Left to the agency |
 | D-IP2 | Default labels and mandatory labeling for files, email, meetings and containers | Policy owner | A non-encrypting default per item type, with mandatory labeling and a justification for every downgrade; mandatory labeling with no default | [Source chapter](../books/b20-information-protection/03-label-publication-and-defaults.md#b20-03-defaults-the-agency-can-justify) | Left to the agency |
@@ -3445,7 +3467,7 @@ Defined in [the plan's decision points](../project-plans/information-protection.
 
 Defined in [the plan's decision points](../project-plans/network-access.md#decision-points) and [`data/project-plans/network-access.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/network-access.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-N1 | DDI platform model | Executive sponsor and CIO | SaaS policy plane; agency-operated DDI inside the boundary; cloud-native services managed as code (enough on its own for a single-cloud agency with no divisional delegation) | [Source chapter](../books/b08-ddi/12-selection-cost-and-residual-risk.md#comparing-the-platform-models) | Left to the agency |
 | D-N2 | Resolver path: the redirect-dns target and the forwarding chain order (Decisions 1 and 2) | DNS/DDI team | A DDI resolver at the branch; a forwarding proxy in a regional hub. Never a client loopback stub, and any SASE resolver is a forwarding target of the agency resolver, never the redirect target | [Source chapter](../books/b08-ddi/08-reference-architecture.md#decision-1-the-redirect-dns-destination) | Left to the agency |
@@ -3466,7 +3488,7 @@ Defined in [the plan's decision points](../project-plans/network-access.md#decis
 
 Defined in [the plan's decision points](../project-plans/non-person-identity.md#decision-points) and [`data/project-plans/non-person-identity.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/non-person-identity.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-NP1 | Source of record for non-person identities | CIO | The owning workload's record (the system inventory or CMDB entry and the application registration) and, for AI, the AI use-case inventory, with the register keyed to them; a separate identity register kept by the identity team | [Source chapter](../books/guides/attribute-driven-migration.md#non-person-identity-track) | Left to the agency |
 | D-NP2 | Orphan rule for identities nobody will own | CISO | Disable once the identity governance officer confirms the finding, then 30 days for the office to name an owner or retire it (a non-person identity rule, not *Access and Privilege*'s, which gives the office 30 days and then suspends; applied at once to agents because they can act); retire at once; keep running on a dated exception | [Source chapter](../books/b04-access/06-who-decides-access.md#ownership-changes-and-orphaned-apps) | [WD-122](#wd-122) |
@@ -3481,7 +3503,7 @@ Defined in [the plan's decision points](../project-plans/non-person-identity.md#
 
 Defined in [the plan's decision points](../project-plans/pki-certificates.md#decision-points) and [`data/project-plans/pki-certificates.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/pki-certificates.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-K1 | Issuer for internal server certificates, and the lifecycle platform's edition | Executive sponsor and CIO | Retained AD CS through the CLM platform, moving to a standalone issuing CA under the same root when the forest retires, and a public CA for names the internet trusts (*PKI and Certificates*'s position); Certificate Manager, Self-Hosted, inside the boundary until a certificate-management package is FedRAMP authorized | [Source chapter](../books/b07-pki/04-the-target-pki.md#the-issuer-decision-for-internal-server-certificates) | Left to the agency |
 | D-K2 | Device rings for SCEP and user populations for CBA | Endpoint engineering, with identity engineering | Follow the program's rollout waves; by site, region or device tier. Dynamic groups built from governed attributes | [Source chapter](../books/b07-pki/07-coexistence-and-migration.md#the-migration-playbook) | Left to the agency |
@@ -3494,7 +3516,7 @@ Defined in [the plan's decision points](../project-plans/pki-certificates.md#dec
 
 Defined in [the plan's decision points](../project-plans/privileged-access.md#decision-points) and [`data/project-plans/privileged-access.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/privileged-access.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-A1 | Privilege tier model | CISO | The program's four tiers as published (T0 control plane, T1 management plane, T2 scoped operations, read-only); the same boundaries with hour counts adapted to the agency's role inventory | [Source chapter](../books/b04-access/04-privileged-roles-and-tiers.md#the-programs-privilege-tiers) | Left to the agency |
 | D-A2 | Emergency access credentials and custody | CISO | Passkey (FIDO2) security keys or certificate-based authentication, different from the normal administrator methods; in either case retrieved only under dual custody by two senior administrators | [Source chapter](../books/b04-access/06-who-decides-access.md#emergency-access) | Left to the agency |
@@ -3510,7 +3532,7 @@ Defined in [the plan's decision points](../project-plans/privileged-access.md#de
 
 Defined in [the plan's decision points](../project-plans/program-master-schedule.md#decision-points) and [`data/project-plans/program-master-schedule.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/program-master-schedule.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D01 | Approve Phase 0 and name the sponsor and steward | Executive sponsor and CIO | Approve the four-week pre-flight; defer | [Source chapter](../start-here.md) | Left to the agency |
 | D11 | Provisional target end state: AD retired, or a dated Kerberos island | Executive sponsor and CIO | AD retired completely; a Kerberos island for named workloads, with an end date | [Source chapter](../books/b01-transformation-arc/12-migration-roadmap.md#phase-0-pre-flight-weeks-14) | Left to the agency |
@@ -3530,7 +3552,7 @@ Defined in [the plan's decision points](../project-plans/program-master-schedule
 
 Defined in [the plan's decision points](../project-plans/supply-chain-sbom.md#decision-points) and [`data/project-plans/supply-chain-sbom.yaml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/project-plans/supply-chain-sbom.yaml).
 
-| ID | Decision | Decides | Options | Basis | Workbook decision |
+| ID | Decision | Decides | Options | Basis | Workbook recommendation |
 |---|---|---|---|---|---|
 | D-S1 | Approve the supply chain charter and name the team (SR-2(1)) | CIO | A dedicated supply chain program office; matrixed representatives from information security, procurement, risk management, engineering, software development, IT, legal and HR | [Source chapter](../books/b14-compliance/10-who-owns-compliance.md#the-supply-chain-risk-lead) | Left to the agency |
 | D-S2 | Remediation timelines: risk-based or uniform | CISO | Risk-based, from BOD 26-04's four questions (publicly exposed, in the KEV catalog, exploitation automatable, partial or total control); one uniform calendar for every finding | [Source chapter](../books/b14-compliance/02-the-federal-clock.md#bod-26-04-risk-based-remediation) | Left to the agency |

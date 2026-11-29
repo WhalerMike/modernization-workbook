@@ -30,41 +30,85 @@ a G M S A to be created, so
 the key replicates first.
 
 7
-00:00:23.025 --> 00:00:26.127
+00:00:23.025 --> 00:00:26.019
 Second, the O Us: one for
 managed service accounts,
 
 8
-00:00:26.127 --> 00:00:29.850
-and a holding O U for the disabled
-ones a migration retires.
+00:00:26.019 --> 00:00:29.388
+a holding O U for the disabled
+ones a migration retires,
 
 9
-00:00:29.850 --> 00:00:35.100
+00:00:29.388 --> 00:00:32.832
+one that holds only the
+applications' retriever groups,
+
+10
+00:00:32.832 --> 00:00:37.099
+so the pipeline's right to change
+group membership reaches only them,
+
+11
+00:00:37.099 --> 00:00:40.392
+and a Tier 0 O U for the pipeline's
+own G M S A and its group,
+
+12
+00:00:40.392 --> 00:00:42.713
+where the pipeline has no permission.
+
+13
+00:00:42.713 --> 00:00:47.962
 Third, the creators group, and the right
 to create G M S A objects on that O U.
 
-10
-00:00:35.100 --> 00:00:40.794
+14
+00:00:47.962 --> 00:00:53.656
 Microsoft Learn names the right but gives
 no command, so the guide uses D S A C L S,
 
-11
-00:00:40.794 --> 00:00:45.688
+15
+00:00:53.656 --> 00:00:58.550
 which is design guidance: run it in
 a test domain first, then check it.
 
-12
-00:00:45.688 --> 00:00:49.257
-Fourth, the pipeline's own
-G M S A, made once by hand,
+16
+00:00:58.550 --> 00:01:02.940
+Fourth, the pipeline's own G M S A,
+made once by hand, by the standard,
 
-13
-00:00:49.257 --> 00:00:52.826
-by the standard, and then
-the group's only member.
+17
+00:01:02.940 --> 00:01:06.317
+with its own group of the
+pipeline's runner hosts,
 
-14
-00:00:52.826 --> 00:00:57.190
+18
+00:01:06.317 --> 00:01:10.538
+both in the Tier 0 O U, and then
+the creators group's only member.
+
+19
+00:01:10.538 --> 00:01:14.258
+If its group sat in the retriever-group
+O U, the pipeline could add a
+
+20
+00:01:14.258 --> 00:01:18.599
+computer to it, and that computer could
+then read the pipeline's own password.
+
+21
+00:01:18.599 --> 00:01:22.962
 After that, nobody needs Domain
 Admins to create a G M S A.
+
+22
+00:01:22.962 --> 00:01:26.968
+And if your agency hasn't taken these
+settings as decisions yet, the request
+
+23
+00:01:26.968 --> 00:01:31.060
+pack's forest readiness decision paper
+puts them to its working group first.

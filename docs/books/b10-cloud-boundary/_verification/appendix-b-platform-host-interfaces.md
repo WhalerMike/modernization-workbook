@@ -194,3 +194,7 @@ Drafted at the workbook owner's request ("Yes, draft the decision", November 27,
 ## Revision 2026-11-29 — the help desk gMSAs are Tier 0 (WD-187, WD-188)
 
 Mike answered "Do all recommended" on November 29, 2026 (WD-188, amending WD-187). B.4 now says the assessment gMSA and the help desk request pipeline's gMSA, with their retriever groups, are Tier 0 objects in their own OU, created and changed by hand by a Tier 0 administrator. Search before the change (origin/main and the WD-187 branch, November 29, 2026): B.4 was the only page that named `DL-gMSA-fmphelpdesk-Hosts`, and it said nothing about who creates either gMSA or where they live; no conflict.
+
+## Revision 2026-11-29 — the help desk gMSA's name fits the standard (WD-189)
+
+Mike chose "Rename to gmsa-fmphelpdsk (Recommended)" on November 29, 2026 (WD-189, amending WD-182, WD-184 and WD-188): `gmsa-fmphelpdesk` was 16 characters before the `$`, over the standard's 15 (WD-159, WD-173), and the Non-Person Identity kit's name check refused it. The account is now `gmsa-fmphelpdsk` (15) and its group `DL-gMSA-fmphelpdsk-Hosts`. Search before the change (origin/main, November 29, 2026, `git grep -i fmphelpdesk` and `fmphelpdsk`): 31 files used the old name, none the new one; no deck source, narration or slide named either. Every current use was renamed; the earlier revision notes above keep the old name, because they record what was searched and decided then, as do WD-182, WD-184 and WD-188. In this appendix: B.4, B.6, D.7's task table and E.4's folder rows. No fact other than the name changed.

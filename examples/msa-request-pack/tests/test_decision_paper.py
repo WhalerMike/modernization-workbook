@@ -74,7 +74,7 @@ def test_forest_paper_eight_decisions_each_with_a_record():
 
 def test_forest_paper_stands_alone():
     s = forest()
-    assert not re.search(r"WD-\d+|Book \d+|\bFMW\b|msapipe|fmpassess|fmphelpdesk|decision-register", s)
+    assert not re.search(r"WD-\d+|Book \d+|\bFMW\b|msapipe|fmpassess|fmphelpde?sk|decision-register", s)
     assert not re.search(r"\bUIAO\b|\bSAM\b", s)
     assert "satisf" not in s.lower()
     for url in set(re.findall(r'href="(https?://[^"]+)"', s)):

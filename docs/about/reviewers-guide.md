@@ -1,7 +1,7 @@
 ---
 title: "Reviewers' Guide"
-subtitle: "What the review gate is, what we ask outside reviewers to check, and how to agree or disagree with a decision"
-description: "A guide for outside reviewers of the Federal Modernization Workbook: the review gate that holds the developer workbooks, guides and training until the workbook's editor approves them, what draft and approved mean, the decision register, what to check (facts against their cited sources, and whether each design choice is reasonable), how to send feedback on a decision, and why approval stays with the workbook's editor."
+subtitle: "What the review gate is, what we ask outside reviewers to check, and how to agree or disagree with a recommendation"
+description: "A guide for outside reviewers of the Federal Modernization Workbook: the review gate that holds the developer workbooks, guides and training until the workbook's editor approves them, what draft and approved mean, the decision register of the workbook's recommendations, what to check (facts against their cited sources, and whether each recommended design choice is reasonable), how to send feedback on a recommendation, and why approval stays with the workbook's editor."
 doc-type: section-landing
 ---
 
@@ -9,7 +9,7 @@ doc-type: section-landing
 
 The workbook is written by a small team, and the same people write and check most pages. Outside review is how it catches what they miss. This guide is for anyone willing to do some: a federal identity engineer, an ISSO, an assessor, a project manager, or a reader who has found something wrong.
 
-You don't need to review everything. One chapter, one lab, or one decision you know well is worth checking. The two things we most want to hear are a fact that doesn't match its source and a design choice you think is wrong.
+You don't need to review everything. One chapter, one lab, or one recommendation you know well is worth checking. The two things we most want to hear are a fact that doesn't match its source and a design choice you think is wrong.
 
 ## What the review gate is {#review-gate}
 
@@ -59,9 +59,9 @@ Each chapter's claims log, in the `_verification` folder beside it on GitHub, li
 
 ### 2. Whether each design choice is reasonable
 
-Much of the workbook is design: a rule, an order of work, a threshold, a tool. Some choices follow a federal requirement, some follow Microsoft Learn, and some are the workbook's own judgment. The [Decision Register](decision-register.md) lists them all, from the repository's first pull request on, with the question, the options considered, the choice, the reason, the sources and the pages each one shaped. Each entry's **basis** says which kind it is:
+Much of the workbook is design: a rule, an order of work, a threshold, a tool. Some choices follow a federal requirement, some follow Microsoft Learn, and some are the workbook's own judgment. Each one is the workbook's recommendation: the agency that adopts the workbook decides for itself. The [Decision Register](decision-register.md) lists them all, from the repository's first pull request on, with the question, the options considered, the recommendation, the reason, the sources and the pages that follow it. Entries about the workbook itself, such as how its Word downloads are made, are the editor's choices about the site. Each entry's **basis** says which kind it is:
 
-- **External requirement:** check that the workbook reads the requirement correctly. The requirement itself isn't ours to change.
+- **External requirement:** check that the workbook reads the requirement correctly. The requirement itself isn't ours to change, and it isn't optional for an agency; only the workbook's reading of it is a recommendation.
 - **Microsoft Learn:** check that the choice matches Learn, and tell us if Learn has changed or says something different for the government clouds.
 - **Workbook design:** no source makes this choice, so these are the ones most open to argument. Tell us if a better option was missed, the reason doesn't hold, or the choice wouldn't work in an agency you know.
 
@@ -73,14 +73,14 @@ If a lab step doesn't run as written, a page contradicts another, or something r
 
 ## How to give feedback {#feedback}
 
-**On a decision.** Open a [decision feedback issue](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml) on GitHub. Each entry in the register has a link that opens one with its ID filled in. The form asks for:
+**On a recommendation.** Open a [decision feedback issue](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml) on GitHub. Each entry in the register has a link that opens one with its ID filled in. The form asks for:
 
-- the decision's ID, for example `WD-131`; for a project plan's decision point, the plan and its ID, for example *Non-Person Identity Modernization, D-NP2*;
+- the entry's ID, for example `WD-131`; for a project plan's decision point, the plan and its ID, for example *Non-Person Identity Modernization, D-NP2*;
 - whether you **agree**, **disagree**, or think it **needs evidence**;
 - the source or evidence behind your view, ideally a primary source with a link;
 - the pages affected, if you know them.
 
-Agreement is worth sending too. A decision that outside reviewers have checked and agreed with is stronger than one nobody has looked at.
+Agreement is worth sending too. A recommendation that outside reviewers have checked and agreed with is stronger than one nobody has looked at.
 
 **On a fact or a page.** Follow [Reporting an error](sources-and-verification.md#reporting-an-error): open an [issue](https://github.com/WhalerMike/modernization-workbook/issues), name the page and the sentence or footnote, and link the source that shows the problem.
 
@@ -88,19 +88,19 @@ Agreement is worth sending too. A decision that outside reviewers have checked a
 
 ## What happens to your feedback {#what-happens}
 
-1. A **disagree** or **needs evidence** issue on a decision sets that entry's status to **challenged**, with a link to your issue. The pages keep following the decision while it is challenged.
+1. A **disagree** or **needs evidence** issue on an entry sets its status to **challenged**, with a link to your issue. The pages keep following the recommendation while it is challenged.
 2. The workbook's editor reads the issue and the evidence and rules on it in the issue.
-3. If the decision stands, the entry goes back to **settled** and the issue records why. If it changes, a new entry records the new decision, the old one is marked **superseded** and points to it, and the pages change to match. Changed gated pages go back through the review gate.
+3. If the recommendation stands, the entry goes back to **recommended** and the issue records why. If it changes, a new entry records the new recommendation, the old one is marked **superseded** and points to it, and the pages change to match. Changed gated pages go back through the review gate.
 4. A corrected fact is re-checked against its source, fixed, and recorded in the chapter's claims log.
 
-Nothing in the register is deleted. A superseded decision stays, so you can see what was decided, when, and what replaced it.
+Nothing in the register is deleted. A superseded entry stays, so you can see what the workbook recommended, when, and what replaced it.
 
 ## Approval stays with the workbook's editor {#approval}
 
-Only the workbook's editor approves a gated page, by running `review_gate.py --approve` after reading it, in a reviewed pull request. Only the editor settles a challenged decision. Outside reviewers advise: your review can change what the editor approves, but it isn't an approval, and agreeing with a decision doesn't sign you up to it.
+Only the workbook's editor approves a gated page, by running `review_gate.py --approve` after reading it, in a reviewed pull request. Only the editor rules on a challenged entry. Outside reviewers advise: your review can change what the editor approves, but it isn't an approval, and agreeing with a recommendation doesn't sign you up to it.
 
 None of this is a federal review. The workbook is independent analysis, not reviewed or endorsed by any federal agency, and an approved page is the workbook's position, not an agency's.
 
 ## How the register stays current {#keeping-current}
 
-Each decision is one entry in [`data/decisions.yml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/decisions.yml), and [`scripts/decisions/build.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/decisions/build.py) writes the register from it and from the project plans. A new decision gets the next WD number in the pull request that makes it, and the pull request checks fail if the register is out of date. The entries before November 2026 were collected from the pull requests that made each decision. Where a pull request gave no reason, the entry says so instead of supplying one.
+Each recommendation is one entry in [`data/decisions.yml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/decisions.yml), and [`scripts/decisions/build.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/decisions/build.py) writes the register from it and from the project plans. A new entry gets the next WD number in the pull request that adds it, and the pull request checks fail if the register is out of date. The entries before November 2026 were collected from the pull requests that made each choice. Where a pull request gave no reason, the entry says so instead of supplying one.
