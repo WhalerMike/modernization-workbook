@@ -33,7 +33,7 @@ The design, in the books: why this topic matters and what the target is.
 
 ## Plan {#plan}
 
-The project plan and the decisions the program has made.
+The project plan and the workbook's recommendations, with their reasons and options.
 
 | Page | What it is |
 |---|---|
