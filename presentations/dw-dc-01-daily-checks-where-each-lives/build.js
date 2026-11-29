@@ -197,7 +197,7 @@ require("../_build/devwb.js")({
       body: [
         { table: { head: ["Output", "Supports", "KSI"], w: [6.0, 3.4, 2.75], rows: [
           ["Every daily check has a home: a table or a link-out (Lab 1)", "CA-7", "KSI-MLA-EVC"],
-          ["The workspace has each table a tab reads (Lab 2)", "CA-7, SI-4", "KSI-MLA-EVC, KSI-MLA-LET"],
+          ["The workspace has each table a tab reads (Lab 2)", "CA-7, SI-4", "KSI-MLA-EVC"],
         ] }, pt: 12 },
         { table: { head: ["Danger", "The guard"], w: [5.5, 6.65], rows: [
           ["A tab built on data GCC doesn't have", "Link-out tabs; the GCC note per tab"],

@@ -291,7 +291,7 @@ endModule(SL);
     ["SI-10; IA-4 Identifier Management", "—", "quarantine.json, in the access-controlled audit store"],
     ["CM-3 Change Control; AU-3", "KSI-CMT-LMC", "provenance.json: every batch tied by hash to its inputs"],
     ["AC-2; CM-3, for a mass disable", "—", "The change record with the --confirm-large-delta confirmation"],
-    ["SA-11; SR-3 Supply Chain", "KSI-CMT-VTD; KSI-SCR-MIT", "The test results, and the pinned sample's snapshot.json"],
+    ["SA-11; SR-3 Supply Chain", "KSI-SCR-MIT", "The test results, and the pinned sample's snapshot.json"],
     ["AC-6; IA-5 (Lab 2)", "KSI-IAM-ELP; KSI-IAM-SNU", "The app registration and its consent record"],
     ["AU-6; AC-2 (Lab 2)", "KSI-MLA-RVL", "The findings queue, and the reconciliation report"],
   ], { fontSize: 12, limit: 5.9 });

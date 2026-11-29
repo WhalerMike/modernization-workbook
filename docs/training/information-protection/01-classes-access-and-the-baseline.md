@@ -226,7 +226,7 @@ You read the tenant's type catalog and count one type's content, as the guide's 
 
 ## Summary (2 minutes) {#ip-m1-summary}
 
-Classes and decision records come first; GCC's gaps are decisions, not failures; one read path in the right tenant feeds every check; and the baseline export is the Configured evidence for the whole book. **Federal requirements:** this module's gates support RA-2, CM-12, PM-5(1) and AC-6 (G1) and CM-3 and CA-7 (the baseline), with KSI-PIY-GIV, KSI-IAM-ELP, KSI-SVC-ACM and KSI-CMT-LMC, as the guide's [Requirements and KSIs](../../books/guides/information-protection-implementation.md#requirements-and-ksis) table sets out; the agency's assessor decides whether a control is satisfied.
+Classes and decision records come first; GCC's gaps are decisions, not failures; one read path in the right tenant feeds every check; and the baseline export is the Configured evidence for the whole book. **Federal requirements:** this module's gates support RA-2, CM-12, PM-5(1) and AC-6 (G1) and CM-3 and CA-7 (the baseline), with KSI-PIY-GIV, KSI-IAM-ELP and KSI-CMT-LMC, as the guide's [Requirements and KSIs](../../books/guides/information-protection-implementation.md#requirements-and-ksis) table sets out; the agency's assessor decides whether a control is satisfied.
 
 ## Continue the path
 

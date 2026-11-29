@@ -27,7 +27,7 @@
     "PRE": { "title": "Preflight", "controls": [], "other": [], "ksis": [], "evidence": "Test-NpiDeployPreflight.ps1: PRE-preflight.json", "fromChecks": "PF-" },
     "S1.1": { "title": "Inventory and owners", "controls": ["AC-2", "CM-8", "IA-4"], "other": ["OMB M-22-09 §III.A"], "ksis": ["KSI-PIY-GIV", "KSI-IAM-SNU"], "evidence": "Chapter 01's and Chapter 02's run folders" },
     "S1.2": { "title": "App management policy", "controls": ["IA-5", "CM-6", "CM-3"], "other": ["SCuBA MS.AAD.5.5v1 to 5.7v1 (SHOULD)"], "ksis": ["KSI-IAM-SNU", "KSI-CMT-LMC"], "evidence": "Chapter 04's policy plan (test) or apply (production) run folder" },
-    "S1.3": { "title": "Federated credential and managed identity, parallel run", "controls": ["IA-5", "IA-9", "AC-2(3)"], "other": [], "ksis": ["KSI-IAM-SNU", "KSI-CMT-VTD"], "evidence": "Chapter 05's plan and apply run folders" },
+    "S1.3": { "title": "Federated credential and managed identity, parallel run", "controls": ["IA-5", "IA-9", "AC-2(3)"], "other": [], "ksis": ["KSI-IAM-SNU"], "evidence": "Chapter 05's plan and apply run folders" },
     "S1.4": { "title": "gMSA on a test host", "controls": ["IA-5", "IA-9"], "other": [], "ksis": ["KSI-IAM-SNU"], "evidence": "ST-07 in the smoke test" },
     "S1.5": { "title": "Workload Conditional Access, report-only", "controls": ["AC-3", "AC-6", "CM-3(2)", "CM-4(2)"], "other": [], "ksis": ["KSI-IAM-ELP", "KSI-CMT-VTD"], "evidence": "Chapter 08's plan and apply run folders" },
     "SMOKE": { "title": "Smoke test", "controls": [], "other": [], "ksis": [], "evidence": "Invoke-NpiDeploySmokeTest.ps1: SMOKE-smoke.json", "fromChecks": "ST-" },

@@ -27,7 +27,6 @@ PS> Get-Content out/queue-apply/RITM0010004/evidence.json
     "SI-4"
   ],
   "ksis": [
-    "KSI-IAM-JIT",
     "KSI-IAM-SUS"
   ]
 }

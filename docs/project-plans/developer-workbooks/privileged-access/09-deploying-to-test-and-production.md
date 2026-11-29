@@ -237,10 +237,12 @@ The run writes a `preflight` record, `Fail` here.
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| NIST SP 800-53 AC-2 Account Management | The emergency access accounts exist, are enabled, and are checked against the standard (PA-DEP-04) | KSI-IAM-ELP | `preflight/findings.json`; the `preflight` record |
+| NIST SP 800-53 AC-2 Account Management | The emergency access accounts exist, are enabled, and are checked against the standard (PA-DEP-04) | — | `preflight/findings.json`; the `preflight` record |
 | AC-6 Least Privilege | Licenses for PIM are present before any role is made eligible (PA-DEP-03) | KSI-IAM-ELP | The PA-DEP-03 Info row in `findings.json` |
 | CA-7 Continuous Monitoring; CM-4(2) Verification of Controls | Every Conditional Access policy and policy file excludes the emergency accounts, checked before the stage and after every policy change (PA-DEP-05, PA-DEP-06) | KSI-MLA-EVC, KSI-CMT-VTD | Every `preflight*/` folder and its record |
 | OMB M-22-09, phishing-resistant MFA; BOD 25-01 MS.AAD.3.6v1 | The emergency accounts hold only phishing-resistant methods (Chapter 02's PA-EA-06) | KSI-IAM-APM | `preflight/findings.json` with no PA-EA-06 Finding |
+
+KSI-IAM-ELP appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-2(5), AC-2(6) and AC-2(7) among that indicator's related controls, not AC-2, so a row whose evidence supports that control doesn't name it and shows no KSI (—).
 
 The same tenant with that exclusion added passes:
 
@@ -471,7 +473,9 @@ Record the step's evidence. The script judges the run folder as `deploy/requirem
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
 | NIST SP 800-53 AC-2 Account Management | A review series for the pilot role, with reviewers, a fallback and auto-apply | KSI-IAM-JIT | `reviews-plan/`; `reviews-apply/results.json`; the `access-reviews` record |
-| AC-6(7) Review of User Privileges | The role's privileges are reviewed on the program's schedule; the frequency is organization-defined | KSI-IAM-ELP | The decisions, read by Chapter 07's evidence mode after each instance |
+| AC-6(7) Review of User Privileges | The role's privileges are reviewed on the program's schedule; the frequency is organization-defined | — | The decisions, read by Chapter 07's evidence mode after each instance |
+
+KSI-IAM-ELP appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-6, AC-6(3) and AC-6(8) among that indicator's related controls, not AC-6(7), so a row whose evidence supports that control doesn't name it and shows no KSI (—).
 
 ### Step 1.7: smoke test with the synthetic administrator
 
@@ -567,9 +571,11 @@ It exits 1. A FAIL in Stage 1 is a no-go: roll back, fix, and run the stage agai
 |---|---|---|---|
 | NIST SP 800-53 AC-6 Least Privilege | The synthetic administrator holds no role until an approved activation, and loses it at the end time (Activate, Approve, Expire) | KSI-IAM-JIT | `smoke-activate/`, `smoke-approve/`, `smoke-expire/`, each `results.json`; their records |
 | AC-5 Separation of Duties | A different person approves; nobody approves their own request | KSI-IAM-JIT | `smoke-approve/results.json` and the approval in the audit log |
-| AC-2 Account Management; AC-6(7) Review of User Privileges | A reviewer decides the synthetic administrator's access, with a reason (Review) | KSI-IAM-ELP | `smoke-review/results.json`; its record |
+| AC-2 Account Management; AC-6(7) Review of User Privileges | A reviewer decides the synthetic administrator's access, with a reason (Review) | — | `smoke-review/results.json`; its record |
 | CM-4(2) Verification of Controls | After the change, the controls are shown to work as intended, against written expectations | KSI-CMT-VTD | All four `results.json`; the expected-result table in the change record |
 | BOD 25-01 MS.AAD.7.4v1 | The activation is time-bound; no permanent active assignment results | KSI-IAM-JIT | `smoke-expire/results.json` |
+
+KSI-IAM-ELP appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-2(5), AC-2(6) and AC-2(7) among that indicator's related controls, not AC-2 or AC-6(7), so a row whose evidence supports those controls doesn't name it and shows no KSI (—).
 
 ### Step 1.8: capture the evidence
 
@@ -905,7 +911,9 @@ The requirements are Stage 1's, Steps 1.1 to 1.6, now in production:
 | AC-5, AC-6, CM-5; BOD 25-01 MS.AAD.7.4v1 to MS.AAD.7.6v1 | Every role's settings, wave by wave, each read back with no difference | KSI-IAM-JIT, KSI-IAM-ELP | `pim-plan-w1/` to `pim-apply-w4/`, each `verify.csv` empty; the `pim-roles` record |
 | AC-2, AC-6; BOD 25-01 MS.AAD.7.5v1 | The production `PRV` groups under PIM for Groups | KSI-IAM-JIT, KSI-IAM-ELP | `groups-*/`; the `pim-groups` record |
 | AC-6, CM-5; FedRAMP agency use | Azure role policies and eligibility in the production subscriptions | KSI-IAM-JIT, KSI-IAM-ELP | `azure-dry/`, `azure-apply/`; the activity log; the `azure-roles` record |
-| AC-2, AC-6(7) | Review series for every privileged role | KSI-IAM-JIT, KSI-IAM-ELP | `reviews-*/`; the `access-reviews` record |
+| AC-2, AC-6(7) | Review series for every privileged role | KSI-IAM-JIT | `reviews-*/`; the `access-reviews` record |
+
+KSI-IAM-ELP appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-2(5), AC-2(6) and AC-2(7) among that indicator's related controls, not AC-2 or AC-6(7), so a row whose evidence supports those controls doesn't name it.
 
 ### Step 2.4: convert standing assignments to eligible in waves
 

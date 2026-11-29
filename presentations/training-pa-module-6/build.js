@@ -301,7 +301,7 @@ endModule(SL);
     ["AC-6, AC-6(1): each tier's role settings", "KSI-IAM-JIT", "The ~ lines in diff.txt against desired.json"],
     ["AC-6, AC-6(5), AC-2: standing privilege, service principals, root elevation, undeclared eligibility, Owners", "KSI-IAM-JIT, KSI-IAM-ELP", "PA-AZ-01 to 06 in findings.json"],
     ["CM-3: reviewed before it's made, with the back-out", "KSI-CMT-LMC, -RMV", "state.json, plan.json, diff.txt, manifest.json"],
-    ["CM-3, CM-4(2): in order, and nothing left after", "KSI-CMT-LMC, -VTD, KSI-IAM-JIT", "diff-after.txt from the apply"],
+    ["CM-3, CM-4(2): in order, and nothing left after", "KSI-CMT-LMC, -VTD", "diff-after.txt from the apply"],
     ["AC-6: least privilege for each identity", "KSI-IAM-ELP", "Reader; User Access Administrator; the refused write"],
   ], { fontSize: 11, limit: 4.9 });
   line(s, "BOD", "BOD 25-01's Entra ID policies cover Entra roles, not Azure roles, so the chapter claims none here.", b + 0.15, 0.45, 13);

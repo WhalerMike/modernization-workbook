@@ -76,7 +76,7 @@
       "title": "Access reviews",
       "controls": ["AC-2", "AC-6(7)"],
       "other": [],
-      "ksi": ["KSI-IAM-JIT", "KSI-IAM-ELP"],
+      "ksi": ["KSI-IAM-JIT"],
       "requiredFor": ["test", "production"],
       "check": "results-none-failed",
       "evidence": "reviews-plan/, reviews-apply/results.json with none failed"
@@ -116,7 +116,7 @@
       "title": "Smoke test: review",
       "controls": ["AC-2", "AC-6(7)", "CM-4(2)"],
       "other": [],
-      "ksi": ["KSI-IAM-ELP", "KSI-CMT-VTD"],
+      "ksi": ["KSI-CMT-VTD"],
       "requiredFor": ["test", "production"],
       "check": "self",
       "evidence": "smoke-review/results.json, every check passed"

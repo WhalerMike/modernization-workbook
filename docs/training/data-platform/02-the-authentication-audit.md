@@ -23,7 +23,7 @@ last-reviewed: 2026-11-28
 
 Module 1 decided which instances survive. Now you measure how each survivor authenticates: its mode, every usable login by type, the state of `sa`, and the account the engine runs as. Every later step, Arc, login migration and NTLM elimination, depends on that record, and it's re-run after every change to measure progress. In this module you audit four fictional instances, rank their findings, and rerun the audit thirty days later.
 
-**The federal requirement.** [Chapter 02's table](../../project-plans/developer-workbooks/sql-server-identity/02-the-authentication-audit.md#federal-requirements-and-evidence) maps the login census to NIST SP 800-53 AC-2, with KSI-PIY-GIV and KSI-IAM-SNU; the `sa`, SQL login and service-account findings to IA-5, with KSI-IAM-SNU; and the mode findings to CM-6, with KSI-SVC-ACM. Runbook R03 is read-only from start to finish, and its output [feeds continuous-monitoring closure](../../books/b06-data-platform/r03-the-authentication-audit.md#feeding-continuous-monitoring-closure). Each table's KSI column names the FedRAMP 20x Key Security Indicators to line your evidence up with; your cloud providers report against them, the agency doesn't. The run's files support these controls; the agency still sets each control's parameters, policy and procedures.
+**The federal requirement.** [Chapter 02's table](../../project-plans/developer-workbooks/sql-server-identity/02-the-authentication-audit.md#federal-requirements-and-evidence) maps the login census to NIST SP 800-53 AC-2, with KSI-IAM-SNU; the `sa`, SQL login and service-account findings to IA-5, with KSI-IAM-SNU; and the mode findings to CM-6, with KSI-SVC-ACM. Runbook R03 is read-only from start to finish, and its output [feeds continuous-monitoring closure](../../books/b06-data-platform/r03-the-authentication-audit.md#feeding-continuous-monitoring-closure). Each table's KSI column names the FedRAMP 20x Key Security Indicators to line your evidence up with; your cloud providers report against them, the agency doesn't. The run's files support these controls; the agency still sets each control's parameters, policy and procedures.
 
 ### Learning objectives
 
@@ -179,7 +179,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/sql-server-identity-code/s
    SQLPRD06 info     Arc-eligibility  Category 1 or 2 (run the Arc check)
 
    Wrote 4 files and manifest.json to C:/FMWLabs/results/data-platform-02-the-authentication-audit/lab1/<run>/audit
-   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-PIY-GIV, KSI-IAM-SNU, KSI-SVC-ACM
+   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-IAM-SNU, KSI-SVC-ACM
    ```
 
    SQLPRD06 already has Entra logins (`E` and `X`), runs as a gMSA and has no finding but its category. `vendorhr_app` on SQLFCI04 has a dated exception in `tests/fixtures/audit-day1/exceptions.json`; the audit reports it anyway, and Chapter 09's closure record applies the exception.
@@ -202,7 +202,6 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/sql-server-identity-code/s
        "CM-6"
      ],
      "ksis": [
-       "KSI-PIY-GIV",
        "KSI-IAM-SNU",
        "KSI-SVC-ACM"
      ],
@@ -272,7 +271,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/sql-server-identity-code/s
    SQLPRD06 info     Arc-eligibility  Category 1 or 2 (run the Arc check)
 
    Wrote 4 files and manifest.json to C:/FMWLabs/results/data-platform-02-the-authentication-audit/lab1/<run>/audit-day30
-   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-PIY-GIV, KSI-IAM-SNU, KSI-SVC-ACM
+   Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-IAM-SNU, KSI-SVC-ACM
    ```
 
    On SQLPRD01, `sa` (renamed `sqladmin_disabled`), `CONTOSO\svc-payroll` and `payroll_report` are disabled, so `Disabled` is 3; the two superseded Windows groups were denied `CONNECT SQL` instead (Chapter 04 says why), so they leave the usable count without being counted as disabled. Nothing was dropped. SQLPRD06's `U` count went from 0 to 1, and no finding says so: a single audit doesn't compare runs. Chapter 09's drift check does.

@@ -27,7 +27,6 @@ pairs:
     - AC-2(3)
     ksi:
     - KSI-IAM-SNU
-    - KSI-CMT-VTD
     other: []
 - page: docs/books/guides/service-account-migration.md
   figure: fig-learn-add-client-certificate
@@ -61,7 +60,6 @@ pairs:
     - AC-2(3)
     ksi:
     - KSI-IAM-SNU
-    - KSI-CMT-VTD
     other: []
 - page: docs/books/guides/non-person-identity-implementation.md
   figure: fig-learn-restrict-certificate-lifetime
@@ -536,6 +534,7 @@ pairs:
     controls:
     - SC-5
     - SI-4
+    - SI-4(4)
     ksi:
     - KSI-CNA-RVP
     - KSI-MLA-LET
@@ -555,6 +554,7 @@ pairs:
     controls:
     - SC-5
     - SI-4
+    - SI-4(4)
     ksi:
     - KSI-CNA-RVP
     - KSI-MLA-LET
@@ -684,7 +684,6 @@ pairs:
     - SI-4
     ksi:
     - KSI-MLA-EVC
-    - KSI-MLA-LET
     other: []
 - page: docs/books/guides/arc-track-implementation.md
   figure: fig-learn-connected-machine-agent
@@ -792,7 +791,6 @@ pairs:
     - SI-4
     ksi:
     - KSI-MLA-EVC
-    - KSI-CNA-RNT
     other: []
 - page: docs/books/guides/intune-track-implementation.md
   figure: fig-learn-global-secure-access-client-installed-connected
@@ -809,7 +807,6 @@ pairs:
     - SI-4
     ksi:
     - KSI-MLA-EVC
-    - KSI-CNA-RNT
     other: []
 - page: docs/books/guides/intune-track-implementation.md
   figure: fig-learn-01

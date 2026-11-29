@@ -375,11 +375,11 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/daily-checks-workbook-code
    ```text
    Record 1: reachability Fail (REACH, EVIDENCE)
    Controls: AU-9, CA-7, SI-4
-   KSIs:     KSI-MLA-EVC, KSI-MLA-LET, KSI-MLA-OSM
+   KSIs:     KSI-MLA-EVC, KSI-MLA-OSM
    Written to C:\FMWLabs\results\daily-checks-03\lab1\<run>/evidence: records/, runs/, records.csv, SHA256SUMS
    Record 2: probe Fail (PROBE, EVIDENCE)
    Controls: AU-9, CA-7, SI-4
-   KSIs:     KSI-MLA-EVC, KSI-MLA-LET, KSI-MLA-OSM
+   KSIs:     KSI-MLA-EVC, KSI-MLA-OSM
    Written to C:\FMWLabs\results\daily-checks-03\lab1\<run>/evidence: records/, runs/, records.csv, SHA256SUMS
    ```
 
@@ -490,10 +490,12 @@ Remove-Item -Recurse -Force <output-folder>/reach
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Each tab's tables answer, with their age (Lab 1, step 5; Lab 2, step 2: `reach.json`) | CA-7 (continuous monitoring), SI-4 (system monitoring) | KSI-MLA-EVC, KSI-MLA-LET | Security operations; the ISSO keeps the record |
-| A stale source is shown as STALE (Lab 1, steps 1 and 2) | SI-4 | KSI-MLA-LET | The repository's tests |
-| Every replication link's last result (Lab 1, step 4: `probe.json`) | CA-7, SI-4 | KSI-MLA-EVC, KSI-MLA-LET | Security operations; the ISSO keeps the record |
+| Each tab's tables answer, with their age (Lab 1, step 5; Lab 2, step 2: `reach.json`) | CA-7 (continuous monitoring), SI-4 (system monitoring) | KSI-MLA-EVC | Security operations; the ISSO keeps the record |
+| A stale source is shown as STALE (Lab 1, steps 1 and 2) | SI-4 | — | The repository's tests |
+| Every replication link's last result (Lab 1, step 4: `probe.json`) | CA-7, SI-4 | KSI-MLA-EVC | Security operations; the ISSO keeps the record |
 | The render is refused as evidence (Lab 1, step 6) | CA-7 (the evidence is the checks' records) | KSI-MLA-EVC | The repository's tests |
+
+KSI-MLA-LET appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AU-2, AU-12 and SI-4(4) among that indicator's related controls, not CA-7 or SI-4, so a row whose evidence supports those controls doesn't name it and shows no KSI (—).
 
 The kit's records support these controls; the agency's assessor decides them. KSIs are FedRAMP 20x indicators for cloud service providers, framed as in Chapter 01.
 

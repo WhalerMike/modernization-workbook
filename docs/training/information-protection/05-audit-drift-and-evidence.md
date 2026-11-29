@@ -247,7 +247,7 @@ You read audit and its retention, search the synthetic events and check that aud
 
 ## Summary (2 minutes) {#ip-m5-summary}
 
-Audit is the floor, proved by synthetic events found in time; people are watched only under a charter; drift is what no ticket explains; and production starts only from test evidence that passes. **Federal requirements:** G10 and G12 support AU-2, AU-12, AU-6, AU-11, SI-4, AC-5, PM-12, CM-3, CA-7 and IR-4, with KSI-MLA-LET, KSI-MLA-OSM, KSI-IAM-ELP, KSI-SVC-ACM, KSI-CMT-LMC and KSI-INR-RIR, as the guide's [Requirements and KSIs](../../books/guides/information-protection-implementation.md#requirements-and-ksis) table sets out; the agency's assessor decides whether a control is satisfied.
+Audit is the floor, proved by synthetic events found in time; people are watched only under a charter; drift is what no ticket explains; and production starts only from test evidence that passes. **Federal requirements:** G10 and G12 support AU-2, AU-12, AU-6, AU-11, SI-4, AC-5, PM-12, CM-3, CA-7 and IR-4, with KSI-MLA-LET, KSI-MLA-OSM, KSI-CMT-LMC and KSI-INR-RIR, as the guide's [Requirements and KSIs](../../books/guides/information-protection-implementation.md#requirements-and-ksis) table sets out; the agency's assessor decides whether a control is satisfied.
 
 ## Continue the path
 

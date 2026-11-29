@@ -1042,8 +1042,10 @@ Record the step's evidence:
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
 | AC-2, CM-8, IA-4; IA-5, IA-9; AC-3, AC-6; CM-3, CM-6 | Steps 1.1 to 1.5 in production, each recorded with the same `Write-NpiDeployEvidence.ps1` command | As in Steps 1.1 to 1.5 | Production's `S1.1`, `S1.2` (with `-RunPath "$out/policy-apply"`), `S1.3` and `S1.5` records |
-| IA-5; SCuBA MS.AAD.5.5v1 to 5.7v1 (SHOULD) | The tenant-wide app management policy applied | KSI-IAM-SNU, KSI-CMT-LMC | Production's `S1.2` record over `policy-apply`; the ScubaGear result |
+| IA-5; SCuBA MS.AAD.5.5v1 to 5.7v1 (SHOULD) | The tenant-wide app management policy applied | KSI-IAM-SNU | Production's `S1.2` record over `policy-apply`; the ScubaGear result |
 | AC-2(3) Disable Accounts | The legacy account disabled on day 31, never deleted | KSI-IAM-AAM | Production's `S1.3` record, re-run with `-RunPath "$out/federation", "$out/federation-apply", "$out/federation-day31"` and the day-31 apply folder |
+
+KSI-CMT-LMC appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AU-2, CA-7(4) and CM-3 among that indicator's related controls, not IA-5, so a row whose evidence supports that control doesn't name it.
 
 ### Step 2.3: Staged enable by ring {#step-23-staged-enable-by-wave}
 
@@ -1163,13 +1165,15 @@ Each stage's evidence folder, `<outputRoot>/evidence`, holds one record per requ
 | Both | The VK-NPI `ValidationResults.json` (PF-09) | The baseline before the change | G1–G6 | CA-7, CM-2 | KSI-MLA-EVC |
 | Both | `S1.1-inventory-and-owners.json` (`runs/S1.1/`) | Every non-person identity and its owners; SQL Server handed off | G1 | AC-2, CM-8, IA-4; M-22-09 §III.A | KSI-PIY-GIV, KSI-IAM-SNU |
 | Both | `S1.2-app-management-policy.json` (policy plan in test, apply in production) | The app management policy reviewed, then applied | G3 | IA-5, CM-3, CM-6; SCuBA MS.AAD.5.5v1 to 5.7v1 (SHOULD) | KSI-IAM-SNU, KSI-CMT-LMC |
-| Both | `S1.3-federated-credential-and-managed-identity-parallel-run.json` (`runs/S1.3/`), the conversion file and cutover log under `inputs/` | The pilot's federated credential and managed identity, the parallel run and, in production, the day-31 disable | G5 | IA-5, IA-9, AC-2(3) | KSI-IAM-SNU, KSI-IAM-AAM, KSI-CMT-VTD |
+| Both | `S1.3-federated-credential-and-managed-identity-parallel-run.json` (`runs/S1.3/`), the conversion file and cutover log under `inputs/` | The pilot's federated credential and managed identity, the parallel run and, in production, the day-31 disable | G5 | IA-5, IA-9, AC-2(3) | KSI-IAM-SNU, KSI-IAM-AAM |
 | Both | `S1.5-workload-conditional-access-report-only.json` (`runs/S1.5/`), the scope file under `inputs/` | Workload policies created report-only, assigned directly | G4 | AC-3, AC-6, CM-3(2), CM-4(2) | KSI-IAM-ELP, KSI-CMT-VTD |
 | Both | `SMOKE-smoke-test.json` (`runs/SMOKE/`) | Every control worked on objects nobody depends on | G1, G3, G4, G5 | AC-2, AC-3, AC-6, AU-2, AU-12, CA-7, CM-8, IA-4, IA-5, IA-9 | KSI-IAM-ELP, KSI-IAM-SNU, KSI-MLA-EVC, KSI-MLA-LET, KSI-PIY-GIV |
 | Test | `ROLLBACK-rollback.json` (`runs/ROLLBACK/`); `evidence-after-rollback/` | The rollback was rehearsed and returned the tenant to its starting state | All | CM-3, CP-10 | KSI-CMT-RMV, KSI-RPL-ABO |
 | Production | `S2.3-staged-enable-by-ring.json` (sign-in summaries, enforce runs), the D-NP5 record in the scope file | Each ring enforced only after a reviewed 14-day summary | G4 | AC-6, CM-3, CM-4(2) | KSI-IAM-ELP, KSI-CMT-LMC |
 | Production | `S2.5-first-week-drift-monitoring.json` (`runs/S2.5/`) and Chapter 10's packages | No unreviewed change after the deployment | G6 | CA-7, CM-3, AU-6 | KSI-MLA-EVC, KSI-CMT-LMC |
 | Both | `SHA256SUMS`, checked by `Test-NpiDeployEvidence.ps1` | Nobody edited the evidence afterwards | All | AU-9 | KSI-MLA-OSM |
+
+KSI-CMT-VTD appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-3, CM-3(2) and CM-4(2) among that indicator's related controls, not AC-2(3), IA-5 or IA-9, so a row whose evidence supports those controls doesn't name it.
 
 AU-6, AU-9, CA-7, CM-3 and CP-10 are the program's reading for the smoke test, the evidence folder, the drift runs and the rollback rehearsal, and every KSI alignment is the program's reading (*Design guidance*); the assessor and the authorizing official decide each control.
 

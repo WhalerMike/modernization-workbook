@@ -24,8 +24,10 @@ Before any prevention setting matters, two things have to be true: the right peo
 
 | Gate | Requirement it supports | KSI | Evidence |
 |---|---|---|---|
-| G1 | NIST SP 800-53 AC-2, AC-6 (least privilege for security tooling); AU-9 (4) | KSI-IAM-ELP, KSI-MLA-ALA | Role export, PIM report |
-| G2 | CM-8 (inventory), SI-4 (system monitoring); OMB M-22-09's device actions, including EDR deployed widely | KSI-PIY-GIV, KSI-MLA-OSM | Coverage file, exception register |
+| G1 | NIST SP 800-53 AC-2, AC-6 (least privilege for security tooling); AU-9 (4) | KSI-IAM-ELP | Role export, PIM report |
+| G2 | CM-8 (inventory), SI-4 (system monitoring); OMB M-22-09's device actions, including EDR deployed widely | KSI-PIY-GIV | Coverage file, exception register |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-MLA-ALA lists AU-6(7), AU-12(3) and SI-11, not AC-2, AC-6 or AU-9(4); KSI-MLA-OSM lists SI-4(2), SI-4(4) and SI-4(16), not CM-8 or SI-4. A row whose evidence supports none of an indicator's controls doesn't name it.
 
 KSIs are FedRAMP 20x indicators for cloud service providers. The agency lines its own evidence up with them; it doesn't report KSIs itself. The gates support these controls; the assessor decides whether each is satisfied.
 

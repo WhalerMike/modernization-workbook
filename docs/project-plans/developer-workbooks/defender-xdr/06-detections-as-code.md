@@ -400,9 +400,11 @@ Create and quotas were read for the guide on November 11, 2026; list, update and
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Each rule fires on its known-bad event and stays quiet in its known-good window (`tests.csv`) | SI-4 (system monitoring), AU-6 (1) and (3) | KSI-MLA-OSM, KSI-MLA-LET | The detection engineer, quarterly per rule |
+| Each rule fires on its known-bad event and stays quiet in its known-good window (`tests.csv`) | SI-4 (system monitoring), AU-6 (1) and (3) | KSI-MLA-OSM | The detection engineer, quarterly per rule |
 | Each change to a rule comes from a reviewed file, in a plan with a hash (`plan.json`, `plan.sha256`, `validation.csv`) | CM-3 (configuration change control) | KSI-CMT-LMC | The detection engineer; the approver signs the hash |
-| What is deployed matches the repository; orphans named (`deployed-rules.json`, the plan's `orphans`) | CM-3, SI-4 | KSI-CMT-LMC, KSI-MLA-OSM | The detection engineer |
+| What is deployed matches the repository; orphans named (`deployed-rules.json`, the plan's `orphans`) | CM-3, SI-4 | KSI-CMT-LMC | The detection engineer |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-MLA-LET lists AU-2, AU-12 and SI-4(4), not AU-6(1), AU-6(3) or SI-4; KSI-MLA-OSM lists SI-4(2), SI-4(4) and SI-4(16), not CM-3 or SI-4. A row whose evidence supports none of an indicator's controls doesn't name it.
 
 The pairs are the guide's G7 row. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. The kit's records support these controls; the assessor decides them *(design guidance)*.
 

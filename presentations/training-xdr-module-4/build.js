@@ -225,7 +225,7 @@ endModule(SL);
   const s = content(SS, "The federal requirement and evidence for Module 4");
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [5.6, 2.9, 3.65], ["Requirement (NIST SP 800-53 Rev. 5)", "KSI", "Evidence"], [
-    ["G7: SI-4 monitoring, AU-6 (1) and (3), CM-3 for rule changes", "KSI-MLA-OSM, KSI-MLA-LET, KSI-CMT-LMC", "Rule repository, test outputs, deployed-rules export"],
+    ["G7: SI-4 monitoring, AU-6 (1) and (3), CM-3 for rule changes", "KSI-MLA-OSM, KSI-CMT-LMC", "Rule repository, test outputs, deployed-rules export"],
     ["G8: SI-4, AU-6 (3) correlate repositories, AC-2 (12) account monitoring", "KSI-MLA-OSM, KSI-MLA-RVL", "Correlation query output, sensor health"],
   ], { fontSize: 12.5, limit: 4.6 });
   callout(s, "Claim", b + 0.3, 1.0, "FaScaleBalanced", HEX.navy, "The evidence supports the controls; ",

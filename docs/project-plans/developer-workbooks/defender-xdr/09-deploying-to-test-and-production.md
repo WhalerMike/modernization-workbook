@@ -246,9 +246,11 @@ The month's `metrics.md`, `records.csv` and `SHA256SUMS` go to the ISSO (Chapter
 |---|---|---|---|
 | Pre-flight (PF-01 to PF-07) | AC-6 (the session holds only the needed scopes), CM-3 (the change is checked before it runs) | KSI-IAM-ELP, KSI-CMT-LMC | `preflight/results.json`, its record |
 | Scheduled run | CA-7 | KSI-MLA-EVC | Each run's folder and record; the `scheduled-run` record |
-| Publish | CM-3, SI-4 | KSI-CMT-LMC, KSI-MLA-OSM | `publish/results.json`, the approved plan and its SHA-256 |
+| Publish | CM-3, SI-4 | KSI-CMT-LMC | `publish/results.json`, the approved plan and its SHA-256 |
 | Rollback | CM-3, IR-4 | KSI-CMT-LMC, KSI-INR-RIR | `rollback-plan/plan.json`, `rollback/results.json` |
 | Go/no-go | CA-7, AU-9 | KSI-MLA-EVC, KSI-MLA-OSM | The `-Check -Stage` output with the change record |
+
+KSI-MLA-OSM appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists SI-4(2), SI-4(4) and SI-4(16) among that indicator's related controls, not CM-3 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 The pairs are `config/requirements.json`'s, from the guide's rows. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. The kit's records support these controls; the assessor decides them *(design guidance)*.
 

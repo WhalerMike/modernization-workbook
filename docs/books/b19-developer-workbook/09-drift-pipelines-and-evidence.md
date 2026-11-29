@@ -652,7 +652,7 @@ This chapter turns the other chapters' outputs into continuous monitoring: a run
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Learn's sample workflows are checked as published: no schedule, tags not commits, one that doesn't parse (Lab 1, step 1: `workflow_lint.py --learn-samples`) | SA-11; SR-3 | KSI-SCR-MIT; KSI-CMT-VTD | The repository: `snapshot.json` and the test results |
+| Learn's sample workflows are checked as published: no schedule, tags not commits, one that doesn't parse (Lab 1, step 1: `workflow_lint.py --learn-samples`) | SA-11; SR-3 | KSI-SCR-MIT | The repository: `snapshot.json` and the test results |
 | The pipeline's workflow pins every action, and the job that reads the tenant can't write to the tracker (step 2: `0 finding(s)`) | SA-10; AC-6 | KSI-SCR-MIT; KSI-IAM-ELP | The workflow file in Git |
 | Each cloud's sign-in, audience and Graph host come from one table, and an unknown name stops the run (step 3: `cloud --name gcc`, then `--name usgov`, exit `1`) | CM-6; IA-5 | KSI-IAM-SNU | The repository |
 | The first run is a baseline, packaged (step 4: `out/day1/drift-report.json`, `EVIDENCE-MANIFEST.json`) | CA-7; CM-2 | KSI-MLA-EVC | The immutable evidence container |
@@ -660,8 +660,8 @@ This chapter turns the other chapters' outputs into continuous monitoring: a run
 | Each finding is opened or closed by fingerprint, with object IDs and no names (step 6: `out/day2/issues.json`) | CA-7: response actions; AU-6: reporting to the people who act | KSI-MLA-RVL | The issue tracker |
 | The package hashes every file, carries the other kits' provenance, and chains to the day before (step 7: `EVIDENCE-MANIFEST.json`, `SHA256SUMS`, `provenance/`; `verify`, `sha256sum -c`) | AU-9 (Protection of Audit Information); SI-7; CM-3 for the provenance of Chapters 01, 04 and 07 | KSI-SVC-VRI; KSI-CMT-LMC | The immutable evidence container |
 | An edit after packaging and runs out of order are refused (step 8: exit `1` twice) | SI-7; AU-9 | KSI-SVC-VRI | The test results |
-| The comparator, packager and linter pass (step 9: 139 tests) | SA-11 | KSI-CMT-VTD | The repository's test results |
-| The package becomes OSCAL 1.2.3 Assessment Results and a POA&M, with dispositions and risk status, valid against NIST's schema (step 10: `out/oscal/assessment-results.json`, `poam.json`). RMF tasks A-4, A-6 and M-4 | CA-2; CA-5; CA-7 | KSI-MLA-EVC; KSI-MLA-RVL | The evidence container |
+| The comparator, packager and linter pass (step 9: 139 tests) | SA-11 | — | The repository's test results |
+| The package becomes OSCAL 1.2.3 Assessment Results and a POA&M, with dispositions and risk status, valid against NIST's schema (step 10: `out/oscal/assessment-results.json`, `poam.json`). RMF tasks A-4, A-6 and M-4 | CA-2; CA-5; CA-7 | KSI-MLA-EVC | The evidence container |
 | The pipeline signs in with a federated credential; no secret is stored (Lab 2, step 1: `credential.json`, `az ad app federated-credential create`) | IA-5 | KSI-IAM-SNU | The app registration; the Entra audit log |
 | The pipeline identity reads the tenant and writes only to the evidence container (Lab 2, steps 2 and 3: Graph read permissions, Reader, and Storage Blob Data Contributor on the container) | AC-6 | KSI-IAM-ELP | The app registration and role assignments |
 | Evidence can be created and read, but not changed or deleted, until retention ends (Lab 2, step 3: the `drift-evidence` container's time-based retention, locked in production) | AU-9; AU-11 (Audit Record Retention) | KSI-MLA-OSM for AU-9 ([Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md)); AU-11 has no indicator pairing in this repository's verified mappings | The storage account |
@@ -671,6 +671,8 @@ This chapter turns the other chapters' outputs into continuous monitoring: a run
 | A package arrives every day, and a missing day breaks the chain (Lab 2, step 7) | CA-7: monitoring at a defined frequency | KSI-MLA-EVC | The evidence container |
 | The federated credential and the app are removed (Lab 2, step 8) | AC-2 | KSI-IAM-SNU | The Entra audit log |
 | GitHub Actions, Azure Storage and Microsoft Graph run on cloud services with FedRAMP Marketplace listings[^c09-fedramp] | SA-9 (External System Services); the agency confirms each service it uses is inside the listing's scope (design guidance) | None: the provider reports against the indicators for its own offering | The system security plan's list of external services |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md): KSI-CMT-VTD lists CM-3, CM-3(2) and CM-4(2), not SA-11 or SR-3; KSI-MLA-RVL lists AC-2(4), AC-6(9) and AU-2, not CA-2, CA-5 or CA-7. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system: it lines this evidence up with what Microsoft, GitHub and the other providers whose services the system uses report against the indicators, and doesn't report KSIs itself ([Book 00, Appendix B](../b00-orientation/appendix-b-engagement-archetype.md)). The control-by-control mapping is in Book 13's [Appendix A](../b13-governance/appendix-a-requirements-mapping.md) and Book 14's [Appendix A](../b14-compliance/appendix-a-control-crosswalk.md); the indicator pairings follow [Book 04, Chapter 10](../b04-access/10-access-as-code-and-evidence.md) and [Book 05, Chapter 10](../b05-devices/10-operating-and-evidencing-the-fleet.md).
 

@@ -302,7 +302,7 @@ endModule(SL);
     ["CM-3; CM-6: one owner and one decision record per setting", "KSI-CMT-VTD", "The library in Git, and the decisions"],
     ["CM-3; AC-6: dry run first, then only that; read-only dry run", "KSI-CMT-LMC; KSI-CMT-RMV; KSI-IAM-ELP", "out/sync-record.json"],
     ["CM-3; CA-7: a library that differs stops the release", "KSI-MLA-EVC; KSI-CMT-VTD", "The run log and the pull request"],
-    ["SA-11; SR-3: Microsoft's sample pinned and tested", "KSI-SCR-MIT; KSI-CMT-VTD", "snapshot.json and the sample tests"],
+    ["SA-11; SR-3: Microsoft's sample pinned and tested", "KSI-SCR-MIT", "snapshot.json and the sample tests"],
   ], { fontSize: 11.5, limit: 5.7 });
   line(s, "KSI", "KSIs are FedRAMP 20x indicators for providers; the agency lines its evidence up with them (design guidance).", b + 0.2, 0.45, 13.5);
   sources(s, "Sources: Module 4, Units 1 and 7; NIST SP 800-53 (the SP 800-53B Moderate baseline); FedRAMP, \"Key Security Indicators,\" FedRAMP Consolidated Rules for 2026.");

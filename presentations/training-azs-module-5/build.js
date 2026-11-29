@@ -247,8 +247,8 @@ endModule(SL);
   const s = content(SS, "The federal requirement and evidence for Module 5");
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [5.6, 2.9, 3.65], ["Requirement (NIST SP 800-53 Rev. 5)", "KSI", "Evidence"], [
-    ["Step 9: CM-2 baseline configuration, CM-6 configuration settings, CA-7 continuous monitoring", "KSI-SVC-ACM, KSI-CNA-EIS, KSI-MLA-EVC", "The monthly export, the exemption register"],
-    ["Step 10: IR-4 incident handling, CP-4 contingency plan testing, AU-6 audit record review", "KSI-INR-RIR, KSI-INR-AAR, KSI-RPL-TRC, KSI-MLA-OSM", "Review records, exercises, after-action reports"],
+    ["Step 9: CM-2 baseline configuration, CM-6 configuration settings, CA-7 continuous monitoring", "KSI-SVC-ACM, KSI-MLA-EVC", "The monthly export, the exemption register"],
+    ["Step 10: IR-4 incident handling, CP-4 contingency plan testing, AU-6 audit record review", "KSI-INR-RIR, KSI-INR-AAR, KSI-RPL-TRC", "Review records, exercises, after-action reports"],
   ], { fontSize: 12, limit: 4.8 });
   callout(s, "Claim", b + 0.3, 1.0, "FaScaleBalanced", HEX.navy, "The steps support the controls; ",
     "the organization sets their parameters, and the assessor decides. The cadence is the program's; the controls ask for the activity.");

@@ -248,9 +248,11 @@ Production's stage adds PLAN and DRIFT to the test stage's steps, so it passes f
 | Preflight (PRE) | `results.json`: settings, no secret, cloud and tenant, the reader's first query | AC-6, least privilege; CM-6, configuration settings | KSI-IAM-ELP, KSI-SVC-ACM |
 | Plan (PLAN) | `plan.json`, `plan.txt`, the approved SHA-256, `results.json` once applied | CM-3, configuration change control; CM-4, impact analyses | KSI-CMT-LMC, KSI-CMT-RVP |
 | Rollback (RB) | The rollback plan, its hash and its result | CM-3; CP-2, contingency plan | KSI-CMT-LMC, KSI-RPL-ARP |
-| Scheduled run (RUN and the area steps) | Every area's run folder, the register, the metrics | CA-7, continuous monitoring; CM-8, system component inventory; and each area's controls (Chapters 01 to 07) | KSI-MLA-EVC, KSI-CNA-MAT, and each area's |
+| Scheduled run (RUN and the area steps) | Every area's run folder, the register, the metrics | CA-7, continuous monitoring; CM-8, system component inventory; and each area's controls (Chapters 01 to 07) | KSI-MLA-EVC, and each area's |
 | Comparison (DRIFT) | `drift.json`, `drift.md` | CM-6; CA-7 | KSI-SVC-ACM, KSI-MLA-EVC |
 | Every record (EVIDENCE) | The chain, every file's SHA-256, `records.csv`, `SHA256SUMS` | CA-7; AU-9, protection of audit information | KSI-MLA-EVC, KSI-MLA-OSM |
+
+KSI-CNA-MAT appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-17(3), AC-18(1) and CA-9 among that indicator's related controls, not CA-7 or CM-8, so a row whose evidence supports those controls doesn't name it.
 
 The pairs are in [`config/requirements.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/azure-security/config/requirements.json): the area steps are the guide's table; PRE reuses *Building Privileged Access*'s AC-6 to KSI-IAM-ELP; PLAN, RB and EVIDENCE reuse the provider notices kit's. The evidence supports these controls; the assessor decides. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its own evidence up with them and doesn't report them.
 

@@ -24,8 +24,10 @@ Everything in Modules 1 to 4 can drift: a new public IP in a workload subscripti
 
 | Requirement | KSI | Evidence |
 |---|---|---|
-| Step 9: CM-2 (baseline configuration), CM-6 (configuration settings), CA-7 (continuous monitoring) | KSI-SVC-ACM, KSI-CNA-EIS, KSI-MLA-EVC | The monthly export, the exemption register |
-| Step 10: IR-4 (incident handling), CP-4 (contingency plan testing), AU-6 (audit record review) | KSI-INR-RIR, KSI-INR-AAR, KSI-RPL-TRC, KSI-MLA-OSM | Review records, exercises, after-action reports |
+| Step 9: CM-2 (baseline configuration), CM-6 (configuration settings), CA-7 (continuous monitoring) | KSI-SVC-ACM, KSI-MLA-EVC | The monthly export, the exemption register |
+| Step 10: IR-4 (incident handling), CP-4 (contingency plan testing), AU-6 (audit record review) | KSI-INR-RIR, KSI-INR-AAR, KSI-RPL-TRC | Review records, exercises, after-action reports |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-CNA-EIS lists CA-2(1), CM-6(2) and CM-11, not CA-7, CM-2 or CM-6; KSI-MLA-OSM lists AU-6(1), AU-6(3) and AU-6(4), not AU-6, CP-4 or IR-4. A row whose evidence supports none of an indicator's controls doesn't name it.
 
 KSIs are FedRAMP 20x indicators written for cloud service providers; the agency lines its own evidence up with them. The steps *support* these controls; the organization sets their parameters, and the assessor decides whether each is satisfied.
 

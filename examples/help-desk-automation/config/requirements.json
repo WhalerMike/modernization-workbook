@@ -40,8 +40,7 @@
         "CP-9"
       ],
       "ksis": [
-        "KSI-MLA-EVC",
-        "KSI-MLA-OSM"
+        "KSI-MLA-EVC"
       ]
     },
     "role-review": {
@@ -85,7 +84,6 @@
         "SI-4"
       ],
       "ksis": [
-        "KSI-IAM-JIT",
         "KSI-IAM-SUS"
       ]
     },

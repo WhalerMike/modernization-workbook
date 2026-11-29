@@ -456,17 +456,19 @@ Onboarding to Arc writes each server's owners into Azure from the CMDB, so the p
 |---|---|---|---|
 | The collections are the pinned versions, and nothing leaves the control node (Lab 1, step 1; Lab 2, step 3: `requirements.yml`, the dead proxy) | SR-3; SA-10 | KSI-SCR-MIT | The repository: `requirements.yml` and `snapshot.json` |
 | Each server's configuration and patch owner become groups and tags (step 2: `ansible-inventory --host aws01.contoso.example`) | CM-8 (System Component Inventory): accountability information per component | KSI-PIY-GIV, Generating Inventories | The CMDB export |
-| Microsoft's role can't dry-run a server without the agent (step 3: `failed=1`) | SA-11 | KSI-CMT-VTD | The test results: `test_microsoft_role.py` |
+| Microsoft's role can't dry-run a server without the agent (step 3: `failed=1`) | SA-11 | — | The test results: `test_microsoft_role.py` |
 | The wave is planned and written before anything runs (step 4: `reports/arc-wave-0-plan-<time>.json` and `.csv`) | CM-3; CM-4 | KSI-CMT-LMC | The change record |
 | The dry run shows what each server would get, without contacting it (step 5: `Would connect ...`) | CM-3(2) | KSI-CMT-VTD | The change record |
 | Production in the pilot, an unknown owner and a missing owner each stop or block (step 6: exit `2`, exit `1`, `no patch_owner`) | CM-8; CM-3 | KSI-PIY-GIV; KSI-CMT-VTD | The plan; the CMDB ticket for the missing owner |
-| The playbooks pass the linters and the tests (step 7: `tests/run_all.sh`) | SA-11 | KSI-CMT-VTD | The repository's test results |
+| The playbooks pass the linters and the tests (step 7: `tests/run_all.sh`) | SA-11 | — | The repository's test results |
 | The onboarding identity holds one role, on one resource group, with a managed identity (Lab 2, steps 1 and 2) | AC-6; IA-5 | KSI-IAM-ELP; KSI-IAM-SNU | The Azure role assignment record |
 | The lab server enters the inventory with both owners (Lab 2, step 4: `/tmp/lab-cmdb.csv`) | CM-8 | KSI-PIY-GIV | The CMDB |
 | The wave is planned, dry-run and connected, and each server's Arc resource ID is recorded (Lab 2, step 5: `reports/arc-wave-0-result-<time>.json`) | CM-8(1) (Updates During Installation and Removal); CM-3 | KSI-PIY-GIV; KSI-CMT-LMC | The change record; the evidence store |
 | The server is connected, its tags equal the CMDB's, and nothing enforcing is assigned (Lab 2, step 6: `azcmagent show`, VK-ARC-01, VK-ARC-07) | CM-8(1); CA-7 | KSI-PIY-GIV; KSI-MLA-EVC | The evidence store |
 | The server leaves Azure and the role assignment is removed (Lab 2, step 7: `azcmagent disconnect`, `az role assignment delete`) | CM-8(1); AC-6 | KSI-IAM-ELP | The back-out record filed with the change |
 | Azure Arc and Azure Resource Manager run on cloud services with FedRAMP Marketplace listings[^c08-fedramp] | SA-9 (External System Services); the agency confirms each service it uses is inside the listing's scope (design guidance) | None: the provider reports against the indicators for its own offering | The system security plan's list of external services |
+
+KSI-CMT-VTD appears only beside a control it cites: [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) lists CM-3, CM-3(2) and CM-4(2) among that indicator's related controls, not SA-11, so a row whose evidence supports that control doesn't name it and shows no KSI (—).
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system: it lines this evidence up with what Microsoft report against the indicators, and doesn't report KSIs itself ([Book 00, Appendix B](../b00-orientation/appendix-b-engagement-archetype.md)). The control-by-control mapping is in Book 13's [Appendix A](../b13-governance/appendix-a-requirements-mapping.md) and Book 14's [Appendix A](../b14-compliance/appendix-a-control-crosswalk.md); the indicator pairings follow [Book 04, Chapter 10](../b04-access/10-access-as-code-and-evidence.md) and [Book 05, Chapter 10](../b05-devices/10-operating-and-evidencing-the-fleet.md).
 

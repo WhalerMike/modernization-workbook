@@ -289,7 +289,7 @@ endModule(SL);
   const b = table(s, "Req", 1.45, [5.6, 2.95, 3.6], ["Requirement", "KSI", "Evidence the ISSO keeps"], [
     ["SR-3; SA-10: the build uses pinned module versions", "KSI-SCR-MIT", "The repository: RequiredModules.psd1"],
     ["SA-11; CM-3(2): the package check refuses build-host data", "KSI-CMT-VTD", "The check output"],
-    ["SA-10; SI-7; CM-2: same commit, same cleaned MOF hash", "KSI-SVC-VRI; KSI-CMT-LMC", "provenance.json, in the evidence store"],
+    ["SA-10; SI-7; CM-2: same commit, same cleaned MOF hash", "KSI-SVC-VRI", "provenance.json, in the evidence store"],
     ["CM-6; SI-7: contentHash in the definition; Arc a stated choice", "KSI-SVC-ACM; KSI-SVC-VRI", "The published definition"],
     ["CM-3; CM-6: bad version, mode case, no owner filter refused", "KSI-CMT-VTD", "The pull request's check run"],
     ["SI-7: the blob is the built package, byte for byte (Lab 2)", "KSI-SVC-VRI", "The change record"],

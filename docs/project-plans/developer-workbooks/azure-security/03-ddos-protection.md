@@ -408,7 +408,7 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
 | Every public IP's protection and the network it depends on: `ddos.json`, Lab 1 step 2; coverage in `summary.json` | SC-5, denial-of-service protection | KSI-CNA-RVP | Platform owner |
-| DDoS logs to the platform workspace and an enabled attack alert on each protected address: AZS-DD-04 and AZS-DD-05, or none | SI-4, system monitoring | KSI-MLA-LET | Security monitor |
+| DDoS logs to the platform workspace and an enabled attack alert on each protected address: AZS-DD-04 and AZS-DD-05, or none | SI-4, system monitoring; SI-4(4), inbound and outbound traffic | KSI-MLA-LET (SI-4(4)) | Security monitor |
 | Addresses no plan can protect, and the ones the kit couldn't resolve, named: AZS-DD-02 and AZS-DD-03 | SC-5 (the exception, with its decision record) | KSI-CNA-RVP | The ISSO, with the decision records |
 
 The controls are the guide's Step 3 row (SC-5, SI-4) and its KSIs; the guide notes KSI-CNA-RVP cites SC-5.[^azs03-guide] The simulation report, the fired alert and the after-action notes are the guide's test evidence; the kit doesn't produce them.

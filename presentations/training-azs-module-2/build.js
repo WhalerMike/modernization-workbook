@@ -273,8 +273,8 @@ endModule(SL);
   const s = content(SS, "The federal requirement and evidence for Module 2");
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [5.6, 2.9, 3.65], ["Requirement (NIST SP 800-53 Rev. 5)", "KSI", "Evidence"], [
-    ["Step 3: SC-5 denial-of-service protection, SI-4 system monitoring", "KSI-CNA-RVP (cites SC-5), KSI-MLA-LET", "Coverage, metrics and logs, the simulation report"],
-    ["Step 4: SC-7 boundary protection, SI-10 information input validation", "KSI-CNA-MAT (cites SI-10), KSI-CNA-RVP", "WAF exports, logs, the blocked test request"],
+    ["Step 3: SC-5 denial-of-service protection, SI-4 system monitoring, SI-4(4) inbound and outbound traffic", "KSI-CNA-RVP (cites SC-5), KSI-MLA-LET (cites SI-4(4))", "Coverage, metrics and logs, the simulation report"],
+    ["Step 4: SC-7 boundary protection, SI-10 information input validation", "KSI-CNA-MAT (cites SI-10)", "WAF exports, logs, the blocked test request"],
   ], { fontSize: 12.5, limit: 4.6 });
   callout(s, "Claim", b + 0.3, 1.0, "FaScaleBalanced", HEX.navy, "The steps support the controls; ",
     "the assessor decides. SC-5 itself is in the Moderate baseline; meeting it with Azure DDoS Protection on every public IP is Microsoft's recommendation.");

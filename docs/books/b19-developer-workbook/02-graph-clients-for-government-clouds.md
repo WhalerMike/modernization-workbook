@@ -501,17 +501,19 @@ A Graph client's evidence is about access: which identity, which permissions, wh
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Microsoft's pinned snippets run unchanged (Lab 1, step 1: `test_learn_sample.py`) | SA-11; SR-3: the sample is pinned, hashed and watched | KSI-SCR-MIT; KSI-CMT-VTD | The repository: `snapshot.json` and the test results |
+| Microsoft's pinned snippets run unchanged (Lab 1, step 1: `test_learn_sample.py`) | SA-11; SR-3: the sample is pinned, hashed and watched | KSI-SCR-MIT | The repository: `snapshot.json` and the test results |
 | Each cloud has one row of hosts, and an unknown name stops the run (step 2: `endpoints('gcc')`, `ValueError: unknown cloud 'usgov'`) | CM-6 (Configuration Settings); IA-5: the token, an authenticator, goes only to its own cloud's hosts | KSI-IAM-SNU | The repository: `tests/fixtures/clouds.json` |
 | A task's permissions are the union of its declared calls (step 3: `permissions_for(load_calls('pim-report'))`; step 5: `Get-FmwCallPermission`) | AC-6 | KSI-IAM-ELP | The repository: `graph-calls.json` |
 | A call the task didn't declare is refused before it is sent (step 4: `PermissionError`; step 5: `Assert-FmwGraphCall`) | AC-6; AC-3 (Access Enforcement) | KSI-IAM-ELP | The test results |
-| Both clients pass the rules (step 6: 86 pytest and 52 Pester tests) | SA-11 | KSI-CMT-VTD | The repository's test results |
+| Both clients pass the rules (step 6: 86 pytest and 52 Pester tests) | SA-11 | — | The repository's test results |
 | The app is registered in its own cloud with a certificate and one permission (Lab 2, steps 1 and 2: `Policy.Read.All`) | AC-6; IA-5 | KSI-IAM-ELP; KSI-IAM-SNU | The app registration and its consent record in the Entra audit log |
 | The Conditional Access configuration is read, one file per policy (Lab 2, step 3: `ca/<policy-id>.json`, `ca/named-locations.json`) | CM-2 (Baseline Configuration) and CM-6; BOD 25-01, whose required Microsoft Entra ID configurations are assessed against these policies[^c02-bod2501] ([Book 02, Appendix A](../b02-identity/appendix-a-federal-requirements-crosswalk.md)) | KSI-MLA-EVC; KSI-SVC-ACM, Automating Configuration Management | The evidence store; the lab's local copy is deleted |
 | A missing permission stops the run, and an unused one is a warning (Lab 2, step 4: `token lacks Application.Read.All`, then `warning: token also holds ...`) | AC-6 | KSI-IAM-ELP | The run log |
-| The PowerShell client gives the same files (Lab 2, step 5: `ca-ps`, `Compare-Object`) | SA-11 | KSI-CMT-VTD | The test record |
+| The PowerShell client gives the same files (Lab 2, step 5: `ca-ps`, `Compare-Object`) | SA-11 | — | The test record |
 | The test identity and its permissions are removed (Lab 2, step 6) | AC-2: accounts, including application identities, are removed when no longer needed | KSI-IAM-SNU | The Entra audit log |
 | Microsoft Graph and Azure Resource Manager run on cloud services with FedRAMP Marketplace listings[^c02-fedramp] | SA-9 (External System Services); the agency confirms each service it uses is inside the listing's scope (design guidance) | None: the provider reports against the indicators for its own offering | The system security plan's list of external services |
+
+KSI-CMT-VTD appears only beside a control it cites: [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) lists CM-3, CM-3(2) and CM-4(2) among that indicator's related controls, not SA-11 or SR-3, so a row whose evidence supports those controls doesn't name it and shows no KSI (—).
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system: it lines this evidence up with what Microsoft report against the indicators, and doesn't report KSIs itself ([Book 00, Appendix B](../b00-orientation/appendix-b-engagement-archetype.md)). The control-by-control mapping is in Book 13's [Appendix A](../b13-governance/appendix-a-requirements-mapping.md) and Book 14's [Appendix A](../b14-compliance/appendix-a-control-crosswalk.md); the indicator pairings follow [Book 04, Chapter 10](../b04-access/10-access-as-code-and-evidence.md) and [Book 05, Chapter 10](../b05-devices/10-operating-and-evidencing-the-fleet.md).
 

@@ -25,7 +25,9 @@ A landing zone decides what can be deployed. It doesn't decide what the internet
 | Requirement | KSI | Evidence |
 |---|---|---|
 | Step 1: CM-2 (baseline configuration), CM-6 (configuration settings), CA-7 (continuous monitoring) | KSI-SVC-ACM, KSI-MLA-EVC | Initiative assignments, the compliance export |
-| Step 2: CM-8 (system component inventory), SC-7 (boundary protection) | KSI-CNA-MAT | The dated register, reconciled with Defender for Cloud |
+| Step 2: CM-8 (system component inventory), SC-7 (boundary protection) | — | The dated register, reconciled with Defender for Cloud |
+
+KSI-CNA-MAT appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists SC-7(3), SC-7(4) and SC-7(5) among that indicator's related controls, not CM-8 or SC-7, so a row whose evidence supports those controls doesn't name it and shows no KSI (—).
 
 KSIs are FedRAMP 20x indicators written for cloud service providers. The agency lines its own evidence up with them; it doesn't report KSIs itself ([Book 00, Appendix B](../../books/b00-orientation/appendix-b-engagement-archetype.md)). The steps *support* these controls; the organization sets their parameters, and the assessor decides whether each is satisfied.
 

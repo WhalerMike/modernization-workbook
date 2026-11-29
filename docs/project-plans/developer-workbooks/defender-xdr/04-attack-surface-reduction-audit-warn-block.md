@@ -411,10 +411,12 @@ Rows 1 to 5 and 8 were read for the guide on November 11, 2026; the GUIDs, actio
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Each rule's stage on each ring, with the date it entered it (`matrix.csv`, `readiness.csv`) | CM-7 (least functionality) | KSI-SVC-ACM | The platform owner; the assessor reads the matrix |
+| Each rule's stage on each ring, with the date it entered it (`matrix.csv`, `readiness.csv`) | CM-7 (least functionality) | — | The platform owner; the assessor reads the matrix |
 | The value each ring is set to, now and next (`oma-uri/`) | CM-6 (configuration settings) | KSI-SVC-ACM | The change board, with the change record |
-| What devices enforce, and blocks per rule (`device-checks.csv`, `readiness.csv` `Blocks`) | SI-3 (malicious code protection) | KSI-MLA-EVC | The SOC lead, weekly |
+| What devices enforce, and blocks per rule (`device-checks.csv`, `readiness.csv` `Blocks`) | SI-3 (malicious code protection) | — | The SOC lead, weekly |
 | Exclusions with owners and expiry; expired ones listed (`exclusions-expired.csv`) | CM-6 | KSI-MLA-EVC | The policy owner, quarterly |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-MLA-EVC lists AC-19, CA-7 and SI-7(7), not SI-3; KSI-SVC-ACM lists CM-2, CM-2(2) and CM-7(1), not CM-7. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 The pairs are the guide's G4 row. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. The kit's records support these controls; the assessor decides them *(design guidance)*.
 

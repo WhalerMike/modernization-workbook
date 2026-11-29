@@ -444,8 +444,10 @@ The records' controls and KSIs are the kit's `config/requirements.json`, steps `
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
 | The application's identity as it was before the change: the rollback source and an inventory record (Lab 1, step 1) | CM-8, System Component Inventory; CM-2, Baseline Configuration | KSI-PIY-GIV, KSI-SVC-ACM | The identity platform team, in the pack |
-| No token can be sent to a host outside the agency's control, and the kept URIs still work (Lab 1, steps 3 to 6; Lab 2, steps 2 to 4) | SC-7, Boundary Protection; CM-3(2) | KSI-CNA-MAT, KSI-CMT-VTD | The technical owner tests; the pack holds the CSVs |
+| No token can be sent to a host outside the agency's control, and the kept URIs still work (Lab 1, steps 3 to 6; Lab 2, steps 2 to 4) | SC-7, Boundary Protection; CM-3(2) | KSI-CMT-VTD | The technical owner tests; the pack holds the CSVs |
 | Only assigned groups and clients can get a token (Lab 1, steps 7 and 8; Lab 2, step 5) | AC-2, Account Management; AC-6, Least Privilege | KSI-IAM-ELP | The business owner approves the list |
+
+KSI-CNA-MAT appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists SC-7(3), SC-7(4) and SC-7(5) among that indicator's related controls, not CM-3(2) or SC-7, so a row whose evidence supports those controls doesn't name it.
 
 KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. The kit's records support these controls; the agency's assessor decides them *(design guidance)*.
 

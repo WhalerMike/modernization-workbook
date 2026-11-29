@@ -230,7 +230,7 @@ SQLPRD01 info     Arc-eligibility  Category 1 or 2 (run the Arc check)
 SQLFCI04 info     Arc-eligibility  Category 3 (failover cluster instance)
 SQLPRD06 info     Arc-eligibility  Category 1 or 2 (run the Arc check)
 Wrote 4 files and manifest.json to C:/FMWLabs/results/data-platform-02/lab1/<run>/audit
-Evidence for AUDIT (...): AC-2, IA-5, CM-6; KSI-PIY-GIV, KSI-IAM-SNU, KSI-SVC-ACM
+Evidence for AUDIT (...): AC-2, IA-5, CM-6; KSI-IAM-SNU, KSI-SVC-ACM
 `), { label: `TRY IT  ·  ${CAP} (TRIMMED: "..." MARKS CUTS; TABLE RULES CUT)`, pt: 10.5 });
   line(s, "P06", "SQLPRD06 already has Entra logins (E and X), runs as a gMSA, and has no finding but its category.", c + 0.2, 0.45, 13.5);
   sources(s, "Sources: Module 2, \"Exercise: Lab 1,\" step 2; Chapter 02, Lab 1, step 2.");
@@ -252,7 +252,7 @@ $ Get-Content "$Run\audit\manifest.json"
   "mode": "read-only",
   "asOf": "2026-11-20",
   "controls": [ "AC-2", "IA-5", "CM-6" ],
-  "ksis": [ "KSI-PIY-GIV", "KSI-IAM-SNU", "KSI-SVC-ACM" ],
+  "ksis": [ "KSI-IAM-SNU", "KSI-SVC-ACM" ],
   "files": [ { "file": "findings.csv", "sha256": "da5b8ba35d5e2bbf58d70c67c0bd90b675b6b60f08f58ee2466e09394b383fa7" }, ...
 # Step 4: count the findings by severity
 $ Import-Csv "$Run\audit\findings.csv" | Group-Object Severity | Select-Object Name, Count
@@ -322,7 +322,7 @@ endModule(SL);
   const s = content(SS, "The federal requirement and the evidence the ISSO keeps");
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [3.8, 2.75, 2.4, 3.2], ["What the step does", "Requirement it supports", "KSIs", "Evidence the ISSO keeps"], [
-    ["Counts every usable login by type on every audited instance", "AC-2 Account Management", "KSI-PIY-GIV, KSI-IAM-SNU", "census.csv, census.json and manifest.json"],
+    ["Counts every usable login by type on every audited instance", "AC-2 Account Management", "KSI-IAM-SNU", "census.csv, census.json and manifest.json"],
     ["Finds sa enabled, usable SQL logins and password-bearing service accounts", "IA-5 Authenticator Management", "KSI-IAM-SNU", "findings.csv, findings.json and manifest.json"],
     ["Finds mixed mode and a mode changed without a restart", "CM-6 Configuration Settings", "KSI-SVC-ACM", "findings.csv and manifest.json"],
   ], { fontSize: 12.5, limit: 5.2 });

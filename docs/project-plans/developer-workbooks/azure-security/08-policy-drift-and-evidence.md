@@ -357,8 +357,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/azure-security-code/azure-
 
    ```text
    Record 1: Pass (BL, EXP, DDOS, WAF, EDGE, FW, PL, KV, POL, EVIDENCE)
-   Controls: AC-4, AU-9, CA-7, CM-2, CM-6, CM-8, CP-2, IA-5, SC-12, SC-28, SC-5, SC-7, SC-7(5), SC-8, SI-10, SI-4
-   KSIs:     KSI-CNA-EIS, KSI-CNA-MAT, KSI-CNA-RNT, KSI-CNA-RVP, KSI-CNA-ULN, KSI-IAM-SNU, KSI-MLA-EVC, KSI-MLA-LET, KSI-MLA-OSM, KSI-SVC-ACM, KSI-SVC-ASM, KSI-SVC-SIN
+   Controls: AC-4, AU-9, CA-7, CM-2, CM-6, CM-8, CP-2, IA-5, SC-12, SC-28, SC-5, SC-7, SC-7(5), SC-8, SI-10, SI-4, SI-4(4)
+   KSIs:     KSI-CNA-MAT, KSI-CNA-RNT, KSI-CNA-RVP, KSI-CNA-ULN, KSI-IAM-SNU, KSI-MLA-EVC, KSI-MLA-LET, KSI-MLA-OSM, KSI-SVC-ACM, KSI-SVC-ASM, KSI-SVC-SIN
    Written to C:\FMWLabs\results\azure-security-08\lab1\<run>/evidence: records/, runs/, records.csv, SHA256SUMS
    Record 2: Pass (DRIFT, EVIDENCE)
    Controls: AU-9, CA-7, CM-6
@@ -567,10 +567,12 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| The initiative's enforcement, exemptions with their expiry, compliance by assignment: the `policy` run folder | CM-2, baseline configuration; CM-6, configuration settings; CA-7, continuous monitoring | KSI-SVC-ACM, KSI-CNA-EIS, KSI-MLA-EVC | Policy owner, with the ISSO |
+| The initiative's enforcement, exemptions with their expiry, compliance by assignment: the `policy` run folder | CM-2, baseline configuration; CM-6, configuration settings; CA-7, continuous monitoring | KSI-SVC-ACM, KSI-MLA-EVC | Policy owner, with the ISSO |
 | What changed since last week, per area: `drift.json`, `drift.md` | CM-6; CA-7 | KSI-SVC-ACM, KSI-MLA-EVC | Platform owner, policy owner |
-| The guide's metrics with the numbers behind them: `metrics.json`, `metrics.csv` | CA-7; AU-6, audit record review, analysis and reporting | KSI-MLA-EVC, KSI-MLA-OSM | The ISSO |
+| The guide's metrics with the numbers behind them: `metrics.json`, `metrics.csv` | CA-7; AU-6, audit record review, analysis and reporting | KSI-MLA-EVC | The ISSO |
 | Every run hashed, chained and tagged with its controls and KSIs: `records/`, `records.csv`, `SHA256SUMS`, Lab 1 step 6 | CA-7; AU-9, protection of audit information | KSI-MLA-EVC, KSI-MLA-OSM | The ISSO, on agency storage |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-CNA-EIS lists CA-2(1), CM-6(2) and CM-11, not CA-7, CM-2 or CM-6; KSI-MLA-OSM lists AU-6(1), AU-6(3) and AU-6(4), not AU-6 or CA-7. A row whose evidence supports none of an indicator's controls doesn't name it.
 
 The controls are the guide's Step 9 and Step 10 rows (CM-2, CM-6, CA-7; IR-4, CP-4 and AU-6, of which the kit's metrics support AU-6) and their KSIs;[^azs08-guide] AU-9 to KSI-MLA-OSM is the provider notices kit's pair. The exercise, incident and after-action records the guide's Step 10 also asks for are people's work; the evidence folder is where they are filed beside the runs.
 

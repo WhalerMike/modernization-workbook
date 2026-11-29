@@ -241,7 +241,7 @@ Each control-to-KSI pair is one the platform host guide's requirements table alr
 
 | Step | What the evidence shows | NIST SP 800-53 Rev 5 | KSIs |
 |---|---|---|---|
-| 3 | Only the agency's published ports answer; administrative ports from the admin subnet only | SC-7, CM-7 | KSI-CNA-MAT, KSI-CNA-RNT |
+| 3 | Only the agency's published ports answer; administrative ports from the admin subnet only | SC-7, SC-7(5), CM-7 | KSI-CNA-MAT, KSI-CNA-RNT (SC-7(5)) |
 | 3 | The enterprise certificate on 443 | SC-8, SC-12 | KSI-SVC-SIN, KSI-SVC-ASM |
 | 2, 6 | The image and the runner package match the manifest's hashes | CM-2, SI-7 | KSI-SVC-ACM, KSI-SVC-VRI |
 | 4 | Sign-in only through Entra ID, for assigned users, with MFA | AC-3, IA-2 | KSI-IAM-ELP |

@@ -24,8 +24,10 @@ DDoS protection works at layers 3 and 4; a web application firewall works at lay
 
 | Requirement | KSI | Evidence |
 |---|---|---|
-| Step 3: SC-5 (denial-of-service protection), SI-4 (system monitoring) | KSI-CNA-RVP (cites SC-5), KSI-MLA-LET | Coverage, metrics and logs, the simulation report |
-| Step 4: SC-7 (boundary protection), SI-10 (information input validation) | KSI-CNA-MAT (cites SI-10), KSI-CNA-RVP | WAF exports, logs, the blocked test request |
+| Step 3: SC-5 (denial-of-service protection), SI-4 (system monitoring), SI-4(4) (inbound and outbound traffic) | KSI-CNA-RVP (cites SC-5), KSI-MLA-LET (cites SI-4(4)) | Coverage, metrics and logs, the simulation report |
+| Step 4: SC-7 (boundary protection), SI-10 (information input validation) | KSI-CNA-MAT (cites SI-10) | WAF exports, logs, the blocked test request |
+
+KSI-CNA-RVP appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists SC-5, SC-7(18) and SI-8 among that indicator's related controls, not SC-7 or SI-10, so a row whose evidence supports those controls doesn't name it.
 
 KSIs are FedRAMP 20x indicators written for cloud service providers; the agency lines its own evidence up with them. The steps *support* these controls, and the assessor decides whether each is satisfied.
 

@@ -49,7 +49,7 @@ Describe 'Requirements' {
     }
     It 'keeps the guide''s pairs for the gates' {
         @($Req.steps.ASR.controls) | Should -Be @('CM-7', 'CM-6', 'SI-3')
-        @($Req.steps.COVERAGE.ksis) | Should -Be @('KSI-PIY-GIV', 'KSI-MLA-OSM')
+        @($Req.steps.COVERAGE.ksis) | Should -Be @('KSI-PIY-GIV')
         @($Req.steps.INCIDENTS.controls) | Should -Be @('IR-4', 'IR-5', 'IR-6', 'AU-6')
     }
     It 'names only steps that exist in each stage' { foreach ($st in 'test', 'production') { foreach ($x in $Req.stages[$st]) { $Req.steps.Contains($x) | Should -BeTrue } } }

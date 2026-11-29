@@ -26,8 +26,10 @@ Everything after this module depends on two things: a client on every managed Wi
 
 | Requirement | KSI | Evidence |
 |---|---|---|
-| CM-6, CM-7, SI-4: managed devices carry the client and can't silently turn it off | KSI-MLA-EVC, KSI-CNA-RNT | The Intune app's assignment export and detection rule, remediation results, the device usage summary |
+| CM-6, CM-7, SI-4: managed devices carry the client and can't silently turn it off | KSI-MLA-EVC | The Intune app's assignment export and detection rule, remediation results, the device usage summary |
 | AC-17, AU-3, SI-4: Microsoft 365 and Entra traffic acquired, sign-ins carrying the real source IP | KSI-IAM-ELP, KSI-MLA-OSM | The profile export and its assignments, the signaling GET, the sign-in query result |
+
+KSI-CNA-RNT appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-7(1), SI-4(4) and SI-4(11) among that indicator's related controls, not CM-6, CM-7 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 The steps support these controls and provide evidence for them; the assessor decides whether each is satisfied. The program's mapping also lines Step 3 up with OMB M-22-09's device inventory expectations and Step 4 with TIC 3.0 Remote User Pattern 2.
 

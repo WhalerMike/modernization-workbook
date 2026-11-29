@@ -268,8 +268,8 @@ endModule(SL);
   const s = content(SS, "The federal requirement and evidence for Module 4");
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [5.6, 3.0, 3.55], ["Requirement (NIST SP 800-53 Rev. 5)", "KSI", "Evidence"], [
-    ["CA-7: assessment at a defined frequency, changes between runs analyzed; correlation across tools", "KSI-MLA-EVC, KSI-SVC-ACM", "Each comparison.json; the reconciliation table"],
-    ["AU-9 and AU-11: evidence protected and kept", "KSI-MLA-OSM, KSI-SVC-VRI", "records/, records.csv, SHA256SUMS, the exports"],
+    ["CA-7: assessment at a defined frequency, changes between runs analyzed; correlation across tools", "KSI-MLA-EVC", "Each comparison.json; the reconciliation table"],
+    ["AU-9 and AU-11: evidence protected and kept", "KSI-MLA-OSM", "records/, records.csv, SHA256SUMS, the exports"],
     ["CA-5: the POA&M regenerated from each run", "None listed", "The register and the POA&M items"],
   ], { fontSize: 12.5, limit: 4.6 });
   callout(s, "Claim", b + 0.3, 1.0, "FaScaleBalanced", HEX.navy, "The evidence supports the controls; ",

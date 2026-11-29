@@ -375,8 +375,10 @@ The mappings are the guide's [Requirements and KSIs](../../../books/guides/defen
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
 | Each Defender role holds exactly the designed permissions, Advanced live response only in Tier 0 (Lab 1, step 1: `results.csv`) | AC-6 (least privilege for security tooling) | KSI-IAM-ELP | The platform owner; the ISSO reviews it each quarter |
-| Every assignment is to a group PIM governs; no emergency access group holds a role (`results.csv`, `PIM` and `EMERGENCY` rows) | AC-2 (account management) | KSI-IAM-ELP | The ISSO, with the PIM report from [*Building Privileged Access*](../privileged-access/index.md) |
-| The read path to the security tooling works in the tenant's own cloud, with the permissions listed (`results.csv` `READ`, `permissions.csv`) | AU-9 (4) (access to audit tools by a subset of privileged users) | KSI-MLA-ALA | The platform owner |
+| Every assignment is to a group PIM governs; no emergency access group holds a role (`results.csv`, `PIM` and `EMERGENCY` rows) | AC-2 (account management) | — | The ISSO, with the PIM report from [*Building Privileged Access*](../privileged-access/index.md) |
+| The read path to the security tooling works in the tenant's own cloud, with the permissions listed (`results.csv` `READ`, `permissions.csv`) | AU-9 (4) (access to audit tools by a subset of privileged users) | — | The platform owner |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-IAM-ELP lists AC-2(5), AC-2(6) and AC-2(7), not AC-2; KSI-MLA-ALA lists AU-6(7), AU-12(3) and SI-11, not AU-9(4). A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. The kit's records support these controls; the agency's assessor decides them *(design guidance)*.
 

@@ -91,16 +91,16 @@ The fixtures carry the faults each chapter's lab finds:
 
 | Step | NIST SP 800-53 Rev 5 | KSIs | What the ISSO keeps |
 |---|---|---|---|
-| Export (G12) | CM-3, CA-7 | KSI-SVC-ACM, KSI-CMT-LMC | the snapshot folder and its manifest |
+| Export (G12) | CM-3, CA-7 | KSI-CMT-LMC | the snapshot folder and its manifest |
 | Access (G1, G10) | AC-5, AC-6 | KSI-IAM-ELP | `results.csv`, `role-groups.csv`, `permissions.csv` |
 | Inventory (G1) | RA-2, CM-12, PM-5(1) | KSI-PIY-GIV | `inventory.csv` |
-| Labels (G2 to G4) | AC-16, MP-3, AC-3, AC-21 | KSI-SVC-ACM, KSI-MLA-RVL | `labels.csv` |
+| Labels (G2 to G4) | AC-16, MP-3, AC-3, AC-21 | — | `labels.csv` |
 | Protection (G5 to G7) | SC-12, SC-13, SC-28, SC-8, AC-5, AC-6 | KSI-SVC-SIN, KSI-SVC-ASM, KSI-IAM-JIT | `results.csv`, `mail-flow-rules.csv` |
-| DLP (G8, G11) | AC-4, MP-7, SI-4, IR-4 | KSI-SVC-SIN, KSI-SVC-RUD, KSI-MLA-RVL | `exceptions.csv` |
-| Auto-labeling (G9) | AC-16, CM-12 | KSI-SVC-ACM | `results.csv` |
+| DLP (G8, G11) | AC-4, MP-7, SI-4, IR-4 | KSI-MLA-RVL | `exceptions.csv` |
+| Auto-labeling (G9) | AC-16, CM-12 | — | `results.csv` |
 | Audit (G10) | AU-2, AU-12, AU-6, AU-11, SI-4 | KSI-MLA-LET, KSI-MLA-OSM | `synthetic.csv`, `synthetic-search.json` |
-| Drift, metrics (G12) | CM-3, CA-7 | KSI-SVC-ACM, KSI-CMT-LMC | `drift.csv`, `metrics.md` |
-| Evidence | CA-7, CM-3 | KSI-SVC-ACM | `records/`, `records.csv`, `SHA256SUMS` |
+| Drift, metrics (G12) | CM-3, CA-7 | KSI-CMT-LMC | `drift.csv`, `metrics.md` |
+| Evidence | CA-7, CM-3 | — | `records/`, `records.csv`, `SHA256SUMS` |
 
 The pairs are the guide's *Requirements and KSIs* table, from Book 20, Appendix A. The kit's evidence supports these controls; the agency's assessor decides whether a control is satisfied. KSIs are FedRAMP's indicators for cloud service providers. The agency lines its own evidence up with them and doesn't report KSIs itself.
 

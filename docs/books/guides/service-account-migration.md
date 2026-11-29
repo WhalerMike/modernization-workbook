@@ -760,7 +760,7 @@ Assign the identity to the Azure resource that runs the workload, then change th
 
 From Lab 1 of [Chapter 05 — Workload Identity Federation and Managed Identities](../../project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md), run on the kit's fixtures ([the same output as text](https://github.com/WhalerMike/modernization-workbook/blob/main/data/kit-captures/npi/05-8.txt)); the lab's earlier steps come first.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 IA-5, IA-9, AC-2(3); FedRAMP 20x KSIs KSI-IAM-SNU, KSI-CMT-VTD (step `S1.3` in [requirements-ch11.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/config/requirements-ch11.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 IA-5, IA-9, AC-2(3); FedRAMP 20x KSIs KSI-IAM-SNU (step `S1.3` in [requirements-ch11.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/config/requirements-ch11.json)).
 
 :::
 
@@ -855,7 +855,7 @@ az ad app federated-credential create --id <app-id> --parameters credential.json
 
 From Lab 1 of [Chapter 05 — Workload Identity Federation and Managed Identities](../../project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md), run on the kit's fixtures ([the same output as text](https://github.com/WhalerMike/modernization-workbook/blob/main/data/kit-captures/npi/05-8.txt)); the lab's earlier steps come first.
 
-**Evidence this step supports:** NIST SP 800-53 Rev. 5 IA-5, IA-9, AC-2(3); FedRAMP 20x KSIs KSI-IAM-SNU, KSI-CMT-VTD (step `S1.3` in [requirements-ch11.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/config/requirements-ch11.json)).
+**Evidence this step supports:** NIST SP 800-53 Rev. 5 IA-5, IA-9, AC-2(3); FedRAMP 20x KSIs KSI-IAM-SNU (step `S1.3` in [requirements-ch11.json](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/config/requirements-ch11.json)).
 
 :::
 

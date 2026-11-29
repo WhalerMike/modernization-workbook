@@ -568,14 +568,14 @@ Moving Group Policy to Intune changes the baseline of every device, so the plan,
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
 | Every in-scope GPO is imported and ready, or listed (Lab 1, step 1: VK-INT-07, five rows) | CM-2; CA-7 | KSI-MLA-EVC | The run's `Results/ValidationResults.json` |
-| Microsoft's import sample, run twice, creates a duplicate without reading the tenant (step 2: two POSTs, no GET) | SA-11; SR-3 | KSI-SCR-MIT; KSI-CMT-VTD | The repository: `snapshot.json` and `MicrosoftSamples.Tests.ps1` |
+| Microsoft's import sample, run twice, creates a duplicate without reading the tenant (step 2: two POSTs, no GET) | SA-11; SR-3 | KSI-SCR-MIT | The repository: `snapshot.json` and `MicrosoftSamples.Tests.ps1` |
 | Each GPO setting has a disposition, and conflicts are shown (step 3: `Get-GpcMovePlan`) | CM-2; CM-6 | KSI-SVC-ACM | The plan saved with the pull request |
 | The library has one owner per setting and a decision record per setting (step 4: `Test-GpcLibrary`, GPC-02, GPC-06, GPC-08, GPC-09) | CM-3; CM-6: settings and deviations are documented | KSI-CMT-VTD | The library in Git; the decision records |
 | The sync shows what it would create, then writes only that, with the cloud, scopes, file hashes and created IDs (step 5: `out/sync-record.json`) | CM-3; AC-6: `Read.All` for the dry run, `ReadWrite.All` only with `-Apply` | KSI-CMT-LMC; KSI-CMT-RMV; KSI-IAM-ELP | The evidence store |
-| An unknown cloud name stops the run (step 5: `-Cloud usgov`, exit `1`) | CM-6 | KSI-CMT-VTD | The run log |
+| An unknown cloud name stops the run (step 5: `-Cloud usgov`, exit `1`) | CM-6 | — | The run log |
 | A library that differs from the tenant stops the release, and nothing is created (step 6: `Drift`, exit `2`) | CM-3; CA-7 | KSI-MLA-EVC; KSI-CMT-VTD | The run log; the pull request |
-| The module and the sample tests pass (step 7: 46 tests) | SA-11 | KSI-CMT-VTD | The repository's test results |
-| A test GPO is imported into Group Policy analytics (Lab 2, step 1) | CM-2 | KSI-CMT-LMC | The Intune audit log |
+| The module and the sample tests pass (step 7: 46 tests) | SA-11 | — | The repository's test results |
+| A test GPO is imported into Group Policy analytics (Lab 2, step 1) | CM-2 | — | The Intune audit log |
 | The gate runs live as a read-only operator (Lab 2, step 2: `out/vk`) | CA-7; AC-6 | KSI-MLA-EVC; KSI-IAM-ELP | The evidence store |
 | The live plan is saved, and every library setting is in it (Lab 2, step 3: `out/plan.csv`) | CM-2; CM-6 | KSI-SVC-ACM | The pull request |
 | The dry run asks for read only (Lab 2, step 4) | AC-6 | KSI-IAM-ELP | The Entra sign-in log |
@@ -584,6 +584,8 @@ Moving Group Policy to Intune changes the baseline of every device, so the plan,
 | A change made in the admin center is caught and named (Lab 2, step 7: exit `2`) | CA-7; CM-3 | KSI-MLA-EVC; KSI-CMT-LMC | The run log; the Intune audit log |
 | The created policies are deleted by the IDs the record kept (Lab 2, step 8) | CM-3 | KSI-CMT-LMC | The Intune audit log |
 | Intune and Microsoft Graph run on cloud services with FedRAMP Marketplace listings[^c06-fedramp] | SA-9 (External System Services); the agency confirms each service it uses is inside the listing's scope (design guidance) | None: the provider reports against the indicators for its own offering | The system security plan's list of external services |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md): KSI-CMT-LMC lists CM-3, CM-3(1) and CM-3(2), not CM-2; KSI-CMT-VTD lists CM-3, CM-3(2) and CM-6(2), not CM-6, SA-11 or SR-3. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system: it lines this evidence up with what Microsoft report against the indicators, and doesn't report KSIs itself ([Book 00, Appendix B](../b00-orientation/appendix-b-engagement-archetype.md)). The control-by-control mapping is in Book 13's [Appendix A](../b13-governance/appendix-a-requirements-mapping.md) and Book 14's [Appendix A](../b14-compliance/appendix-a-control-crosswalk.md); the indicator pairings follow [Book 04, Chapter 10](../b04-access/10-access-as-code-and-evidence.md) and [Book 05, Chapter 10](../b05-devices/10-operating-and-evidencing-the-fleet.md).
 

@@ -24,8 +24,10 @@ Two queues decide whether the platform you built is used: the vulnerabilities wa
 
 | Gate | Requirement it supports | KSI | Evidence |
 |---|---|---|---|
-| G5 | NIST SP 800-53 RA-5 (vulnerability monitoring), SI-2 (flaw remediation), CM-8 | KSI-MLA-EVC, KSI-PIY-GIV | Vulnerability query output; the remediation queue |
+| G5 | NIST SP 800-53 RA-5 (vulnerability monitoring), SI-2 (flaw remediation), CM-8 | KSI-PIY-GIV | Vulnerability query output; the remediation queue |
 | G6 | IR-4 (incident handling), IR-5 (monitoring), IR-6 (reporting), AU-6 | KSI-INR-RIR, KSI-INR-RPI, KSI-MLA-RVL | Incident exports with classification |
+
+KSI-MLA-EVC appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-2, CM-6 and CM-6(1) among that indicator's related controls, not CM-8, RA-5 or SI-2, so a row whose evidence supports those controls doesn't name it.
 
 ## Learning objectives (1 minute) {#xdr-m3-objectives}
 

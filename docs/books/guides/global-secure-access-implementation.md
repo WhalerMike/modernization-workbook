@@ -1059,7 +1059,7 @@ Controls are NIST SP 800-53 Rev. 5; the KSI column names FedRAMP 20x indicators 
 |---|---|---|---|---|
 | 1 Decision | The function, its availability, license, compensating controls and exit criteria are decided and approved | PL-2, SA-9, CA-3 | Not mapped (a decision record isn't mapped to an indicator) | TIC 3.0 use case selection; FedRAMP authorization use |
 | 2 Architecture | Boundaries, planes and flows are documented and exported | SC-7, AC-4, CM-2, CM-8 | KSI-CNA-ULN, KSI-PIY-GIV | TIC 3.0 Reference Architecture trust zones |
-| 3 Client | Managed devices carry the client and can't silently turn it off | CM-6, CM-7, SI-4 | KSI-MLA-EVC, KSI-CNA-RNT | M-22-09 device inventory and EDR expectations (with Book 05) |
+| 3 Client | Managed devices carry the client and can't silently turn it off | CM-6, CM-7, SI-4 | KSI-MLA-EVC | M-22-09 device inventory and EDR expectations (with Book 05) |
 | 4 Microsoft traffic | Microsoft 365 and Entra traffic is acquired and sign-ins carry the real source IP | AC-17, AU-3, SI-4 | KSI-IAM-ELP, KSI-MLA-OSM | TIC Remote User Pattern 2 |
 | 5 Internet traffic | Web access is filtered by identity-aware policy, bypasses are governed | SC-7, SC-7(5), SI-3, SI-4 | KSI-CNA-ULN, KSI-CNA-RNT, KSI-CNA-MAT | TIC Remote User Pattern 3 |
 | 6 Private apps | Each application is reachable only by its assigned group, on its ports, under Conditional Access | AC-3, AC-6, AC-17, AC-17(3) | KSI-IAM-ELP, KSI-CNA-ULN, KSI-CNA-MAT | M-22-09 application access without a VPN; TIC Remote User Pattern 1 |
@@ -1071,6 +1071,8 @@ Controls are NIST SP 800-53 Rev. 5; the KSI column names FedRAMP 20x indicators 
 | 12 Telemetry | Network logs are exported, fresh, reviewed and shared as agreed | AU-2, AU-6, AU-12, SI-4 | KSI-MLA-OSM, KSI-MLA-LET, KSI-MLA-RVL | OMB M-26-14; TIC 3.0 telemetry; CISA CLAW |
 
 : Federal requirements and KSIs, by step {.striped .hover}
+
+KSI-CNA-RNT appears only beside a control it cites: [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) lists CM-7(1), SI-4(4) and SI-4(11) among that indicator's related controls, not CM-6, CM-7 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 KSIs are FedRAMP's indicators for cloud service providers. The agency authorizes its own system and lines this evidence up with what its providers report; it doesn't report KSIs itself ([Book 00, Appendix B](../b00-orientation/appendix-b-engagement-archetype.md)).
 

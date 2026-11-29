@@ -311,7 +311,9 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 | Requirement it supports | KSI | What the ISSO keeps |
 |---|---|---|
-| AC-16 Security and Privacy Attributes; MP-3 Media Marking; AC-3 Access Enforcement; AC-21 Information Sharing | KSI-SVC-ACM, KSI-MLA-RVL | `labels.csv` and `results.csv`, with the plan they were checked against |
+| AC-16 Security and Privacy Attributes; MP-3 Media Marking; AC-3 Access Enforcement; AC-21 Information Sharing | — | `labels.csv` and `results.csv`, with the plan they were checked against |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-MLA-RVL lists AC-2(4), AC-6(9) and AU-2, not AC-3, AC-16, AC-21 or MP-3; KSI-SVC-ACM lists AC-2(4), AC-6(8) and CM-2, not AC-3, AC-16, AC-21 or MP-3. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 The check supports these controls; the agency's assessor decides whether a control is satisfied.
 

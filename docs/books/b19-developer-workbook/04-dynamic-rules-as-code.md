@@ -435,7 +435,7 @@ A dynamic rule is access policy, so a rule change is a configuration change and 
 | The guards keep disabled accounts and guests out (step 2: `Get-DrMembers`) | AC-2; AC-3 | KSI-IAM-ELP | The rule library and fixture in the repository |
 | Every rule passes its tests, and each changed rule's adds and removes are listed (step 3: `out/check-results.json`, exit `0`) | CM-3; CM-4 (Impact Analyses) | KSI-CMT-VTD; KSI-CMT-LMC | The pull request; the evidence package of [Chapter 09](09-drift-pipelines-and-evidence.md) |
 | A broken rule fails the check and shows whom it would add (step 4: exit `2`, `adds u06`) | CM-4; CM-3(2) | KSI-CMT-VTD | The pull request's check run |
-| The parser, linter, evaluator and pause code pass (step 5: 57 tests) | SA-11 | KSI-CMT-VTD | The repository's test results |
+| The parser, linter, evaluator and pause code pass (step 5: 57 tests) | SA-11 | — | The repository's test results |
 | The session asks for only what creating groups and evaluating rules need (Lab 2, step 1: `Group.ReadWrite.All`, `User.Read.All`) | AC-6 | KSI-IAM-ELP | The Entra sign-in and audit logs |
 | Groups are created from the reviewed library, paused (Lab 2, step 2: `New-MgGroup ... -MembershipRuleProcessingState 'Paused'`) | CM-3: only approved changes are implemented; CM-2 | KSI-CMT-RMV, Redeploying vs Modifying | The library commit; the Entra audit log |
 | The offline evaluator agrees with Graph's for every test (Lab 2, step 3: the loop prints disagreements) | CM-4(2) (Verification of Controls); SA-11 | KSI-CMT-VTD | The test record; a disagreement is a finding |
@@ -443,6 +443,8 @@ A dynamic rule is access policy, so a rule change is a configuration change and 
 | The incident pause records each collection's state first, and the resume touches only what it paused (Lab 2, step 5: `drill-manifest.json`) | CM-3: the change and its reversal are recorded | KSI-CMT-LMC | The incident or drill record |
 | Nothing is left paused that the record didn't pause before (Lab 2, step 6: `Get-DrDynamicCollections`) | CM-4(2) | KSI-CMT-VTD | The drill record |
 | Microsoft Entra ID and Microsoft Graph run on cloud services with FedRAMP Marketplace listings[^c04-fedramp] | SA-9 (External System Services); the agency confirms each service it uses is inside the listing's scope (design guidance) | None: the provider reports against the indicators for its own offering | The system security plan's list of external services |
+
+KSI-CMT-VTD appears only beside a control it cites: [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) lists CM-3, CM-3(2) and CM-4(2) among that indicator's related controls, not SA-11, so a row whose evidence supports that control doesn't name it and shows no KSI (—).
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system: it lines this evidence up with what Microsoft report against the indicators, and doesn't report KSIs itself ([Book 00, Appendix B](../b00-orientation/appendix-b-engagement-archetype.md)). The control-by-control mapping is in Book 13's [Appendix A](../b13-governance/appendix-a-requirements-mapping.md) and Book 14's [Appendix A](../b14-compliance/appendix-a-control-crosswalk.md); the indicator pairings follow [Book 04, Chapter 10](../b04-access/10-access-as-code-and-evidence.md) and [Book 05, Chapter 10](../b05-devices/10-operating-and-evidencing-the-fleet.md).
 

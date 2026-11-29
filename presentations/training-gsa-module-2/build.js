@@ -235,7 +235,7 @@ endModule(SL);
   const s = content(SS, "The federal requirement and evidence for Module 2");
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [5.0, 2.9, 4.25], ["Requirement (NIST SP 800-53 Rev. 5)", "KSI", "Evidence"], [
-    ["CM-6, CM-7, SI-4: managed devices carry the client and can't silently turn it off", "KSI-MLA-EVC, KSI-CNA-RNT", "App assignment and detection rule, remediation results, device usage summary"],
+    ["CM-6, CM-7, SI-4: managed devices carry the client and can't silently turn it off", "KSI-MLA-EVC", "App assignment and detection rule, remediation results, device usage summary"],
     ["AC-17, AU-3, SI-4: Microsoft traffic acquired, sign-ins carry the real source IP", "KSI-IAM-ELP, KSI-MLA-OSM", "Profile export and assignments, signaling GET, sign-in query result"],
   ], { fontSize: 12, limit: 4.6 });
   callout(s, "Claim", b + 0.3, 1.0, "FaScaleBalanced", HEX.navy, "The evidence supports the controls; ",

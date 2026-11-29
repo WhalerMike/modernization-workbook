@@ -541,9 +541,11 @@ Remove-Item -Recurse -Force out/pa-test, out/check-pa-test, out/plan-pa
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
 | Each app reaches one host and its ports, for one group (Lab 1, step 4; Lab 2, steps 2 and 3) | AC-3, AC-6 (least privilege), AC-17(3) (managed access control points) | KSI-IAM-ELP, KSI-CNA-ULN, KSI-CNA-MAT | The application owner; the platform owner |
-| Two active, current connectors per group (Lab 1, steps 3 and 4) | AC-17 | KSI-CNA-ULN | The platform owner (servers) |
-| Administrative paths require phishing-resistant authentication and a compliant device (Lab 1, steps 4 and 5) | IA-2(1), IA-2(2) (multi-factor authentication), AC-6(9) | KSI-IAM-APM, KSI-IAM-ELP | The privileged access owner |
+| Two active, current connectors per group (Lab 1, steps 3 and 4) | AC-17 | — | The platform owner (servers) |
+| Administrative paths require phishing-resistant authentication and a compliant device (Lab 1, steps 4 and 5) | IA-2(1), IA-2(2) (multi-factor authentication), AC-6(9) | KSI-IAM-APM | The privileged access owner |
 | Each app's policy, planned and approved by its hash (Lab 2, step 4) | CM-3 | KSI-CMT-LMC | The change record |
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md): KSI-CNA-ULN lists AC-4(21), AC-12 and AC-17(3), not AC-17; KSI-IAM-ELP lists AC-6, AC-6(3) and AC-6(8), not AC-6(9), IA-2(1) or IA-2(2). A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 M-22-09's application access without a VPN and its phishing-resistant MFA are the memo's requirements this step supports, as the guide's table says. The kit's records support these controls; the agency's assessor decides them.
 

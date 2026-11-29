@@ -392,10 +392,12 @@ The controls and KSIs are `config/requirements.json` for `sync-check`, `role-rev
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| Synchronization, provisioning errors and service health were read every morning, with what changed (Lab 1, steps 2 to 4; Lab 2, step 2: `status.json`, `report.md`, `findings.json`) | CA-7; SI-4; AU-6; CP-9 | KSI-MLA-EVC; KSI-MLA-OSM | The identity engineer; the ISSO keeps the run folders |
+| Synchronization, provisioning errors and service health were read every morning, with what changed (Lab 1, steps 2 to 4; Lab 2, step 2: `status.json`, `report.md`, `findings.json`) | CA-7; SI-4; AU-6; CP-9 | KSI-MLA-EVC | The identity engineer; the ISSO keeps the run folders |
 | Every custom role was compared with the approved register, with its permissions and holders (Lab 1, step 5; Lab 2, step 2: `roles.json`, `findings.json`) | AC-2; AC-6; AC-6(7) | KSI-IAM-ELP; KSI-IAM-JIT | The role owner; the ISSO |
 | Each listed server forwards its event logs to the workspace, not a share (Lab 1, steps 6 and 7; Lab 2, step 3: `servers.json`, the rule) | AU-2; AU-6; AU-9; AU-11 | KSI-MLA-OSM; KSI-MLA-LET; KSI-MLA-RVL | Security operations |
 | Each run is dated, hashed and ran on schedule (Lab 1, steps 8 and 9: the run folders, `manifest.json`) | CA-7; AU-6 | KSI-MLA-EVC | The ISSO |
+
+KSI-MLA-OSM appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AU-6(1), AU-6(3) and AU-6(4) among that indicator's related controls, not AU-6, CA-7, CP-9 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them ([Book 00, Appendix B](../../../books/b00-orientation/appendix-b-engagement-archetype.md)). The mapping is the program's *(design guidance)*. The checks' records support these controls; the assessor decides them.
 

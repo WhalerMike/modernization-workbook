@@ -179,7 +179,7 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 ## Summary (2 minutes) {#ip-m4-summary}
 
-DLP from outcomes, simulation as the pilot, and exceptions that expire; auto-labeling that labels only with approval; and AI governed by the labels and DLP already built. **Federal requirements:** G8, G9 and G11 support AC-4, MP-7, SI-4, IR-4, AC-16, CM-12 and AC-6, with KSI-SVC-SIN, KSI-SVC-RUD, KSI-MLA-RVL, KSI-SVC-ACM and KSI-MLA-LET, as the guide's [Requirements and KSIs](../../books/guides/information-protection-implementation.md#requirements-and-ksis) table sets out; the agency's assessor decides whether a control is satisfied.
+DLP from outcomes, simulation as the pilot, and exceptions that expire; auto-labeling that labels only with approval; and AI governed by the labels and DLP already built. **Federal requirements:** G8, G9 and G11 support AC-4, MP-7, SI-4, IR-4, AC-16, CM-12 and AC-6, with KSI-MLA-RVL for G8, as the guide's [Requirements and KSIs](../../books/guides/information-protection-implementation.md#requirements-and-ksis) table sets out; G9 and G11 name no KSI; the agency's assessor decides whether a control is satisfied.
 
 ## Continue the path
 

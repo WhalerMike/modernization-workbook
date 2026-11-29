@@ -482,9 +482,11 @@ The controls and KSIs are `config/requirements.json` for `typed-change`, `passwo
 |---|---|---|---|
 | A typed change ran only after SailPoint approved it, through Chapter 01's checks, plan and hash (Lab 1, steps 2 and 4; Lab 2, steps 3 and 4: `evidence.json`, the plan) | AC-2; AC-6; CM-3 | KSI-CMT-LMC; KSI-IAM-JIT | The ISSO, with the ticket's attachment |
 | A password reset forced a change at next sign-in, after recorded verification, and its secret reached only the restricted field (Lab 1, steps 3 to 5) | IA-5; AC-2 | KSI-IAM-JIT | The service desk lead |
-| An authenticator reset removed the old methods and issued a single-use, 60-minute pass, after verification and two approvals (Lab 1, steps 4 to 6) | IA-5; IA-2; IA-12; SI-4 | KSI-IAM-JIT; KSI-IAM-SUS | Security operations, which watches repeated resets |
+| An authenticator reset removed the old methods and issued a single-use, 60-minute pass, after verification and two approvals (Lab 1, steps 4 to 6) | IA-5; IA-2; IA-12; SI-4 | KSI-IAM-SUS | Security operations, which watches repeated resets |
 | A cloud account was created from an approved profile with its groups only (Lab 1, step 4) | AC-2; AC-6; IA-5 | — | The identity governance engineer |
 | The pipeline runs under its own gMSA, never the assessment gMSA, with no secret in its settings, and its secrets protected for that gMSA only (Lab 1, steps 8 to 12) | AC-6; IA-5 | KSI-IAM-JIT | The platform lead |
+
+KSI-IAM-JIT appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists IA-4, IA-4(4) and IA-7 among that indicator's related controls, not IA-2, IA-5, IA-12 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them ([Book 00, Appendix B](../../../books/b00-orientation/appendix-b-engagement-archetype.md)). The mapping is the program's *(design guidance)*. The pipeline's records support these controls; the assessor decides them. KSI-IAM-AAM appears only beside AC-2(3): [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-2(2), AC-2(3) and AC-2(13) among that indicator's related controls, not AC-2 itself, so the account-creation row, which disables no account, shows no KSI (—).
 

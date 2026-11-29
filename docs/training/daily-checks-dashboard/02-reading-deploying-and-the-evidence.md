@@ -25,8 +25,10 @@ A dashboard's most dangerous state isn't red. It is green over a source that sto
 | Requirement | KSI | Evidence |
 |---|---|---|
 | CM-3, CM-4: the deployment previewed with what-if and approved by hash | KSI-CMT-LMC, KSI-CMT-RVP | `plan.json`, `whatif.json`, the change record |
-| CA-7, SI-4: each tab's tables answer, with their age | KSI-MLA-EVC, KSI-MLA-LET | `reach.json` |
+| CA-7, SI-4: each tab's tables answer, with their age | KSI-MLA-EVC | `reach.json` |
 | CA-7, AU-9: the records hashed and chained | KSI-MLA-EVC, KSI-MLA-OSM | `records/`, `SHA256SUMS` |
+
+KSI-MLA-LET appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists AU-2, AU-12 and SI-4(4) among that indicator's related controls, not CA-7 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 The steps support these controls; the assessor decides whether each is satisfied. KSIs are framed as in Module 1.
 

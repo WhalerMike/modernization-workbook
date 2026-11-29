@@ -558,10 +558,12 @@ From Lab 1 of [Chapter 08 — Evidence and Drift for the ISSO](../../project-pla
 | AC-6(9), AC-2(4), AU-11: privileged functions logged and kept | KSI-MLA-LET, KSI-IAM-JIT, KSI-MLA-OSM | `pim-audit/events.json`, `requests.json`, `summary.json` |
 | AU-6; MS.AAD.7.5v1 and MS.AAD.7.6v1[^pag-bod] | KSI-MLA-RVL | PA-AUD-01 and PA-AUD-02 |
 | AC-5, CM-3 | KSI-IAM-JIT, KSI-CMT-LMC | PA-AUD-03 and PA-AUD-04, each reconciled with a reviewed change |
-| SI-4, IR-4: Tier 0 drift as an incident | KSI-MLA-EVC, KSI-IAM-SUS | Each Tier 0 incident by fingerprint, matched to its incident record |
+| SI-4, IR-4: Tier 0 drift as an incident | KSI-IAM-SUS | Each Tier 0 incident by fingerprint, matched to its incident record |
 | AU-9 | KSI-MLA-OSM | `EVIDENCE-MANIFEST.json`, `SHA256SUMS`, and `pa_evidence.py verify` output |
 
 : Gate 8 requirements and evidence. Mapping from [Chapter 08](../../project-plans/developer-workbooks/privileged-access/08-evidence-and-drift.md#federal-requirements-and-evidence) {.striped .hover}
+
+KSI-MLA-EVC appears only beside a control it cites: [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) lists AC-19, CA-7 and SI-7(7) among that indicator's related controls, not IR-4 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 **GCC availability.** List directoryAudits is available in the global service; Entra ID Governance in GCC.[^pag-availability]
 
@@ -611,7 +613,7 @@ Each gate's table names what the ISSO keeps. Together they make one file:
 
 | Gate | Evidence | Key requirements | KSIs |
 |---|---|---|---|
-| G1 | Inventory, findings, exceptions, manifest | AC-2, AC-6, AC-6(5); MS.AAD.7.1v1, 7.4v1 | KSI-IAM-JIT, KSI-IAM-ELP, KSI-MLA-OSM |
+| G1 | Inventory, findings, exceptions, manifest | AC-2, AC-6, AC-6(5); MS.AAD.7.1v1, 7.4v1 | KSI-IAM-JIT, KSI-IAM-ELP |
 | G2 | Emergency findings, drill records, the alert template and its firings | AC-2, AC-2(2), AC-2(4), IA-2(1), AU-6, SI-4; MS.AAD.3.6v1, 7.3v1 | KSI-IAM-JIT, KSI-IAM-APM, KSI-IAM-AAM, KSI-MLA-RVL, KSI-MLA-LET, KSI-IAM-SUS |
 | G3 | Policy files, check runs, plans, report-only review | IA-2(1), AC-3, AC-6(1), AC-6(10), CM-3, CM-4; MS.AAD.3.6v1 | KSI-IAM-APM, KSI-IAM-ELP, KSI-IAM-JIT, KSI-CMT-LMC |
 | G4 | Role files, plan, `before.json`, `verify.csv`, conversion tickets, the alert check's findings | AC-2, AC-3, AC-5, AC-6, AC-6(5), AU-6, CM-3, CM-4(2); MS.AAD.7.4v1, 7.5v1, 7.6v1, 7.7v1, 7.8v1 | KSI-IAM-JIT, KSI-MLA-RVL, KSI-CMT-LMC, KSI-CMT-VTD |
@@ -621,6 +623,8 @@ Each gate's table names what the ISSO keeps. Together they make one file:
 | G8 | Runs, drift reports, packages, period summary, incident records | CA-7, AC-6(9), AU-6, AU-9, AU-11, SI-4, IR-4; MS.AAD.7.5v1, 7.6v1 | KSI-MLA-EVC, KSI-MLA-RVL, KSI-MLA-OSM, KSI-IAM-SUS |
 
 : Evidence by gate {.striped .hover}
+
+KSI-MLA-OSM appears only beside a control it cites: [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) lists AC-17(1), AC-20(1) and AU-2 among that indicator's related controls, not AC-2, AC-6 or AC-6(5), so a row whose evidence supports those controls doesn't name it.
 
 Every control named is in the NIST SP 800-53B Moderate baseline.[^pag-moderate] AC-2(7) isn't, and an agency that tailors it in can point to the same rows ([Chapter 01](../../project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md#federal-requirements-and-evidence)). OMB M-22-09 asks agencies to move toward more granular, dynamically defined permissions; time-bound privilege is the program's choice, not its mandate ([Chapter 04](../../project-plans/developer-workbooks/privileged-access/04-pim-for-entra-roles-as-code.md#federal-requirements-and-evidence)). Book 04's [assessment evidence](../b04-access/08-pim-self-request-with-approval.md#assessment-evidence) and [control mapping](../b04-access/08-pim-self-request-with-approval.md#control-mapping-fedramp-moderate) carry the rest. File every check run with its date, tenant and kit version.
 

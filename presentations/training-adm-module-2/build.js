@@ -264,7 +264,7 @@ endModule(SL);
     ["CM-6; CA-7; AC-2: no takeover unnoticed", "KSI-MLA-EVC", "The run's Results/ValidationResults.json"],
     ["CM-6: a deviation is approved and has an end", "KSI-MLA-EVC", "The window date in the run's options, and the change record"],
     ["AC-6: no standing Global Administrator", "KSI-IAM-ELP", "The evidence block saying the read came from an export; the catalog"],
-    ["SA-11; CM-7: the kit can only read", "KSI-CMT-VTD", "The test results, including Safety.Tests.ps1"],
+    ["SA-11; CM-7: the kit can only read", "—", "The test results, including Safety.Tests.ps1"],
     ["SI-7; AU-3 (Lab 2)", "KSI-SVC-VRI", "ValidationManifest.json, a SHA-256 for every file of the run"],
     ["CM-3; CM-5: the remediation is a write", "KSI-CMT-LMC", "The change record the finding opens"],
   ], { fontSize: 12, limit: 5.6 });

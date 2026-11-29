@@ -24,8 +24,10 @@ A detection that lives only in a portal can't be reviewed, compared or rolled ba
 
 | Gate | Requirement it supports | KSI | Evidence |
 |---|---|---|---|
-| G7 | NIST SP 800-53 SI-4, AU-6 (1) and (3), CM-3 for rule changes | KSI-MLA-OSM, KSI-MLA-LET, KSI-CMT-LMC | Rule repository, test outputs, deployed-rules export |
+| G7 | NIST SP 800-53 SI-4, AU-6 (1) and (3), CM-3 for rule changes | KSI-MLA-OSM, KSI-CMT-LMC | Rule repository, test outputs, deployed-rules export |
 | G8 | SI-4, AU-6 (3) (correlate repositories), AC-2 (12) (account monitoring) | KSI-MLA-OSM, KSI-MLA-RVL | Correlation query output, sensor health |
+
+KSI-MLA-LET appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists AU-2, AU-12 and SI-4(4) among that indicator's related controls, not AU-6(1), AU-6(3), CM-3 or SI-4, so a row whose evidence supports those controls doesn't name it.
 
 ## Learning objectives (1 minute) {#xdr-m4-objectives}
 

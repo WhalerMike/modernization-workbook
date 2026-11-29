@@ -25,4 +25,4 @@ SQLFCI04 info     Arc-eligibility  Category 3 (failover cluster instance)
 SQLPRD06 info     Arc-eligibility  Category 1 or 2 (run the Arc check)
 
 Wrote 4 files and manifest.json to C:/FMWLabs/results/sql-server-identity-02/lab1/<run>/audit
-Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-PIY-GIV, KSI-IAM-SNU, KSI-SVC-ACM
+Evidence for AUDIT (Login census, authentication mode, sa and service-account findings): AC-2, IA-5, CM-6; KSI-IAM-SNU, KSI-SVC-ACM

@@ -546,9 +546,11 @@ The partners list (`/policies/crossTenantAccessPolicy/partners`) wasn't read on 
 
 | What the output proves | Requirement it supports | KSI it aligns to | Who keeps it |
 |---|---|---|---|
-| The compliant network policy as a reviewed file, with its exclusions (Lab 1, step 3; Lab 2, step 3: `plan.json`) | AC-3 (access enforcement), SC-23 (session authenticity) | KSI-IAM-ELP, KSI-CNA-ULN | The identity engineer |
+| The compliant network policy as a reviewed file, with its exclusions (Lab 1, step 3; Lab 2, step 3: `plan.json`) | AC-3 (access enforcement), SC-23 (session authenticity) | KSI-IAM-ELP | The identity engineer |
 | Report-only results read before enforcement, and enforcement only with `-AllowEnforce` (Lab 1, steps 3, 4 and 6; Lab 2, step 4) | AC-3; AC-12 (session termination); CM-4 | KSI-IAM-APM | The policy owner approves enforcement |
 | The TRv2 default blocks, partners are registered, tagging is on (Lab 1, steps 5 and 7; Lab 2, steps 5 and 6) | AC-20 (use of external systems), AC-20(1), AC-4 | KSI-IAM-ELP, KSI-CNA-MAT | The identity engineer, with the partner register |
+
+KSI-CNA-ULN appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-4(21), AC-12 and AC-17(3) among that indicator's related controls, not AC-3 or SC-23, so a row whose evidence supports those controls doesn't name it.
 
 The kit's records support these controls; the agency's assessor decides them.
 

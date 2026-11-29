@@ -736,19 +736,21 @@ The rows say which requirements each gate supports and with what. The gates supp
 | Gate | Requirement it supports | KSI | What the ISSO keeps |
 |---|---|---|---|
 | G1 | RA-2, CM-12, PM-5(1), AC-6; 32 CFR Part 2002; OMB M-22-09 data categorization | KSI-PIY-GIV, KSI-IAM-ELP | Class register, decision records, inventory export |
-| G2 | AC-16, MP-3; 32 CFR Part 2002 marking | KSI-SVC-ACM | Design table, `labels.json`, label test record |
-| G3 | AC-16, MP-3, AT-2 | KSI-SVC-ACM, KSI-MLA-RVL | `label-policies.json`, labeled sample, audit export |
-| G4 | AC-3, AC-21 | KSI-MLA-RVL | Container label export, site list with labels, test record |
+| G2 | AC-16, MP-3; 32 CFR Part 2002 marking | — | Design table, `labels.json`, label test record |
+| G3 | AC-16, MP-3, AT-2 | — | `label-policies.json`, labeled sample, audit export |
+| G4 | AC-3, AC-21 | — | Container label export, site list with labels, test record |
 | G5 | SC-12, SC-13, SC-28, AC-5, AC-6 | KSI-SVC-SIN, KSI-SVC-ASM, KSI-IAM-JIT | `aipservice-configuration.json`, PIM history, decryption-continuity record |
 | G6 | SC-8, SC-13, AC-4, AC-21; CISA BOD 25-01 | KSI-SVC-SIN | `irm-configuration.json`, transport rules, encrypted test record |
 | G7 | AC-3, SC-28 | KSI-SVC-SIN | Tenant settings, IRM library list, test record |
-| G8 | AC-4, MP-7, SI-4, IR-4; CISA BOD 25-01 | KSI-SVC-SIN, KSI-SVC-RUD, KSI-MLA-RVL | DLP exports, synthetic test per surface, exception register |
-| G9 | AC-16, CM-12; OMB M-22-09 automated categorization | KSI-SVC-ACM | Auto-labeling exports, rule packages, simulation precision record |
-| G10 | AU-2, AU-12, AU-6, AU-11, SI-4, AC-5, PM-12; OMB M-26-14; CISA BOD 25-01 | KSI-MLA-LET, KSI-MLA-OSM, KSI-IAM-ELP | Audit status, retention export, synthetic-event record, role register |
-| G11 | AC-6, AC-4, SI-4 | KSI-SVC-SIN, KSI-MLA-LET | Copilot DLP export, AI test record, audit export |
-| G12 | CM-3, CA-7, IR-4, AU-6 | KSI-SVC-ACM, KSI-CMT-LMC, KSI-INR-RIR | Baseline exports, drift results, metrics, exclusion register |
+| G8 | AC-4, MP-7, SI-4, IR-4; CISA BOD 25-01 | KSI-MLA-RVL | DLP exports, synthetic test per surface, exception register |
+| G9 | AC-16, CM-12; OMB M-22-09 automated categorization | — | Auto-labeling exports, rule packages, simulation precision record |
+| G10 | AU-2, AU-12, AU-6, AU-11, SI-4, AC-5, PM-12; OMB M-26-14; CISA BOD 25-01 | KSI-MLA-LET, KSI-MLA-OSM | Audit status, retention export, synthetic-event record, role register |
+| G11 | AC-6, AC-4, SI-4 | — | Copilot DLP export, AI test record, audit export |
+| G12 | CM-3, CA-7, IR-4, AU-6 | KSI-CMT-LMC, KSI-INR-RIR | Baseline exports, drift results, metrics, exclusion register |
 
 : Requirements and KSIs by gate {.striped .hover}
+
+Each KSI appears only beside a control it cites in [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md): KSI-IAM-ELP lists AC-2(5), AC-2(6) and AU-6(7), not AC-5, AU-2, AU-6 or AU-11; KSI-MLA-LET lists AU-2, AU-12 and SI-4(4), not AC-4, AC-6 or SI-4; KSI-MLA-RVL lists AC-2(4), AC-6(9) and AU-2, not AC-3, AC-16, AC-21 or AT-2; KSI-SVC-ACM lists AC-2(4), AC-6(8) and CM-2, not AC-16, AT-2, AU-6 or CA-7; KSI-SVC-RUD lists IR-9, SI-8 and SI-8(2), not AC-4, IR-4, MP-7 or SI-4; KSI-SVC-SIN lists AC-11, AC-11(1) and AC-17(2), not AC-4, AC-6, IR-4 or MP-7. A row whose evidence supports none of an indicator's controls doesn't name it, and a row left with no indicator shows —.
 
 ## Dangers and how to avoid them {#dangers}
 

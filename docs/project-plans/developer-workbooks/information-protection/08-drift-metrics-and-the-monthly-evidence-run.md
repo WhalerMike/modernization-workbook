@@ -427,7 +427,9 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 | Requirement it supports | KSI | What the ISSO keeps |
 |---|---|---|
-| CM-3 Configuration Change Control; CA-7 Continuous Monitoring | KSI-SVC-ACM, KSI-CMT-LMC | `drift.csv`, `metrics.md`, `records/`, `records.csv`, `SHA256SUMS` |
+| CM-3 Configuration Change Control; CA-7 Continuous Monitoring | KSI-CMT-LMC | `drift.csv`, `metrics.md`, `records/`, `records.csv`, `SHA256SUMS` |
+
+KSI-SVC-ACM appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-2, CM-2(2) and CM-2(3) among that indicator's related controls, not CA-7 or CM-3, so a row whose evidence supports those controls doesn't name it.
 
 The run supports these controls; the agency's assessor decides whether a control is satisfied. KSIs are FedRAMP's indicators for cloud service providers; the agency uses them as a vocabulary for its own evidence.
 

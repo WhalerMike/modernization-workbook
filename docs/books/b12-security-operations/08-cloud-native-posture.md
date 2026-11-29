@@ -132,7 +132,7 @@ FedRAMP's Consolidated Rules for 2026 launched on June 25, 2026 (the date of Fed
 | CSPM drift verdicts on cloud resources | **KSI-SVC-ACM** Automating Configuration Management: configuration "is managed using automation and persistently reviewed for drift" | CM-2, CM-6, CM-7(1) |
 | Policy that corrects drift automatically | **KSI-CNA-EIS** Enforcing Intended State: automated services "automatically enforce their intended operational state" | CM-6(2), SI-7 |
 | Infrastructure-as-code and template scanning | **KSI-MLA-EVC** Evaluating Configurations: configuration, "especially infrastructure as code, is persistently evaluated and tested" | CM-6, CM-6(1), RA-3 |
-| Internet exposure and attack-path findings | **KSI-CNA-MAT** Minimizing Attack Surface; **KSI-CNA-RNT** Restricting Network Traffic | SC-7 enhancements, CM-7(1) |
+| Internet exposure and attack-path findings | **KSI-CNA-MAT** Minimizing Attack Surface; **KSI-CNA-RNT** Restricting Network Traffic | SC-7(5) and other SC-7 enhancements; CM-7(1) for Restricting Network Traffic |
 | Admission control and redeploy-not-modify for containers | **KSI-CMT-RMV** Redeploying vs Modifying: changes are made "through the redeployment of version controlled resources rather than direct modification" | CM-2, CM-7, SI-3 |
 | Entitlement findings | **KSI-IAM-ELP** Ensuring Least Privilege | AC-6 |
 | Runtime detections reaching the SIEM | **KSI-MLA-OSM** Operating SIEM Capability: "centralized, tamper-resistant logging of events, activities, and changes" | AU-2, AU-9, AU-6 and SI-4 enhancements |

@@ -33,12 +33,14 @@ This module comes after Modules 4 to 6 because the path follows the gates: Chapt
 |---|---|---|
 | AC-2; PS-4 Personnel Termination: the callback reports what really happened, at once, and a repeat delivery has one effect | — | The task processing result in Lifecycle Workflows |
 | CM-3(2): the program's definition passes, and retries that reach the timeout are refused | KSI-CMT-VTD | The pull request's check run |
-| CM-2; CM-6; AC-3: the deployment pieces are built from the reviewed registry, SAS off and proof-of-possession on | KSI-CMT-RMV; KSI-IAM-SNU | The repository and the deployment record |
+| CM-2; CM-6; AC-3: the deployment pieces are built from the reviewed registry, SAS off and proof-of-possession on | KSI-CMT-RMV | The repository and the deployment record |
 | CM-6; PS-4; AC-2(3) Disable Accounts: the extension read back matches the registry, and the leaver blocks before the custom task | KSI-MLA-EVC; KSI-IAM-AAM | The check output, filed with the change |
-| AC-6: the callback identity holds no tenant-wide Lifecycle Workflows permission | KSI-IAM-ELP; KSI-IAM-SNU | The extension's `authorizedApps`, and the check output |
+| AC-6: the callback identity holds no tenant-wide Lifecycle Workflows permission | KSI-IAM-ELP | The extension's `authorizedApps`, and the check output |
 | AU-12 Audit Record Generation; AC-2: an on-demand run completes, and run history holds no personal data (Lab 2) | KSI-MLA-LET | The Logic App run history and the task processing result |
 
 : Chapter 05's requirements, KSIs and evidence for this module {.striped .hover}
+
+KSI-IAM-SNU appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-2, AC-2(2) and AC-6(5) among that indicator's related controls, not AC-3, AC-6, CM-2 or CM-6, so a row whose evidence supports those controls doesn't name it.
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system and lines this evidence up with what its providers report against them; it doesn't report KSIs itself ([Book 00, Appendix B](../../books/b00-orientation/appendix-b-engagement-archetype.md)). Which output supports which control is the program's reading *(design guidance)*.
 

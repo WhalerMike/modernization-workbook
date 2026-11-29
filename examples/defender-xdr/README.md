@@ -85,14 +85,14 @@ deploy/tests/                      Pester 5 and fixtures (fictional test and pro
 
 | Step | NIST SP 800-53 Rev 5 | KSIs | What the ISSO keeps |
 |---|---|---|---|
-| Access (G1) | AC-2, AC-6, AU-9 | KSI-IAM-ELP, KSI-MLA-ALA | `results.csv`, `permissions.csv` |
-| Coverage (G2) | CM-8, SI-4 | KSI-PIY-GIV, KSI-MLA-OSM | `coverage.csv`, `tickets.csv`, `by-ring.csv` |
+| Access (G1) | AC-2, AC-6, AU-9 | KSI-IAM-ELP | `results.csv`, `permissions.csv` |
+| Coverage (G2) | CM-8, SI-4 | KSI-PIY-GIV | `coverage.csv`, `tickets.csv`, `by-ring.csv` |
 | Prevention (G3) | SI-3, SC-7, CM-6, SI-7 | KSI-SVC-ACM, KSI-CNA-EIS, KSI-MLA-EVC | `device-checks.csv`, `drift.csv`, `events.csv` |
 | ASR (G4) | CM-7, CM-6, SI-3 | KSI-SVC-ACM, KSI-MLA-EVC | `matrix.csv`, `readiness.csv`, `device-checks.csv`, `oma-uri/` |
-| Exposure (G5) | RA-5, SI-2, CM-8 | KSI-MLA-EVC, KSI-PIY-GIV | `exposed.csv`, `unowned.csv`, `exposure-management.json` |
+| Exposure (G5) | RA-5, SI-2, CM-8 | KSI-PIY-GIV | `exposed.csv`, `unowned.csv`, `exposure-management.json` |
 | Incidents (G6) | IR-4, IR-5, IR-6, AU-6 | KSI-INR-RIR, KSI-INR-RPI, KSI-MLA-RVL | `incidents.csv`, `findings.csv` |
-| Detections (G7) | SI-4, AU-6, CM-3 | KSI-MLA-OSM, KSI-MLA-LET, KSI-CMT-LMC | `validation.csv`, `tests.csv`, `plan.json`, `deployed-rules.json` |
-| Signals (G8) | SI-4, AU-6, AC-2 | KSI-MLA-OSM, KSI-MLA-RVL | `priority.csv` |
+| Detections (G7) | SI-4, AU-6, CM-3 | KSI-CMT-LMC | `validation.csv`, `tests.csv`, `plan.json`, `deployed-rules.json` |
+| Signals (G8) | SI-4, AU-6, AC-2 | KSI-MLA-RVL | `priority.csv` |
 | Automation (G9) | IR-4, SI-4 | KSI-INR-RIR | `groups.csv`, `exclusions.csv`, `sensor.csv` |
 | Metrics (G10) | CA-7, AU-11, IR-3 | KSI-MLA-EVC, KSI-INR-AAR | `metrics.md`, `metrics.json` |
 | Evidence | CA-7, AU-9 | KSI-MLA-EVC, KSI-MLA-OSM | `records/`, `records.csv`, `SHA256SUMS` |

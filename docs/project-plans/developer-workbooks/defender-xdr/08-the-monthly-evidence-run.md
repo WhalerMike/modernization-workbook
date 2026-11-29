@@ -454,8 +454,10 @@ This chapter adds no new pair. The guide says its KSI mapping was carried from t
 |---|---|---|---|
 | The month's metrics, from the month's runs (`metrics.md`, `metrics.json`) | CA-7 (continuous monitoring) | KSI-MLA-EVC | The platform owner; the ISSO receives it |
 | Each run recorded with its controls, KSIs, check result and hashes (`records/`, `records.csv`) | CA-7, AU-9 | KSI-MLA-EVC, KSI-MLA-OSM | The ISSO |
-| Kept and unchanged (`SHA256SUMS`, `-Check`) | AU-9, AU-11 (retention) | KSI-MLA-OSM, KSI-MLA-EVC | The ISSO, to the evidence catalog's retention |
+| Kept and unchanged (`SHA256SUMS`, `-Check`) | AU-9, AU-11 (retention) | KSI-MLA-OSM | The ISSO, to the evidence catalog's retention |
 | The exercise's synthetic events (`Synthetic-event success`) | IR-3 (incident response testing) | KSI-INR-AAR | The SOC lead, quarterly |
+
+KSI-MLA-EVC appears only beside a control it cites: [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md) lists AC-19, CA-7 and CM-2 among that indicator's related controls, not AU-9 or AU-11, so a row whose evidence supports those controls doesn't name it.
 
 The pairs are the guide's G10 row. KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines its evidence up with them and doesn't report them. Each record carries that sentence as its claim. The kit's records support these controls; the assessor decides them *(design guidance)*.
 

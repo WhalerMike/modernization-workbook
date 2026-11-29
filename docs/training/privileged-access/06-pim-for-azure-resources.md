@@ -37,8 +37,10 @@ In this module you hold PIM for Azure resources as code. One reviewed file says 
 | AC-6 and AC-6(1): each tier's role settings | KSI-IAM-JIT | The `~` lines in `diff.txt` against `desired.json` |
 | AC-6, AC-6(5) and AC-2: standing privilege, service principals, root-scope elevation, undeclared eligibility, too many Owners | KSI-IAM-JIT, KSI-IAM-ELP | PA-AZ-01 to 06 in `findings.json` |
 | CM-3: the change reviewed before it's made, with the back-out | KSI-CMT-LMC, KSI-CMT-RMV | `state.json`, `plan.json` and `diff.txt`, with `manifest.json` |
-| CM-3 and CM-4(2): policies, then eligibility, then removals, and nothing left after | KSI-CMT-LMC, KSI-CMT-VTD, KSI-IAM-JIT | `diff-after.txt` from the apply |
+| CM-3 and CM-4(2): policies, then eligibility, then removals, and nothing left after | KSI-CMT-LMC, KSI-CMT-VTD | `diff-after.txt` from the apply |
 | AC-6, least privilege for each identity | KSI-IAM-ELP | Reader to plan; User Access Administrator to apply; a read client refuses a write |
+
+KSI-IAM-JIT appears only beside a control it cites: [Book 13, Appendix A](../../books/b13-governance/appendix-a-requirements-mapping.md) lists CM-5, CM-5(1) and CM-5(5) among that indicator's related controls, not CM-3 or CM-4(2), so a row whose evidence supports those controls doesn't name it.
 
 KSIs are FedRAMP 20x indicators for cloud service providers. The agency authorizes its own system and lines this evidence up with what its providers report against them; it doesn't report KSIs itself ([Book 00, Appendix B](../../books/b00-orientation/appendix-b-engagement-archetype.md)).
 

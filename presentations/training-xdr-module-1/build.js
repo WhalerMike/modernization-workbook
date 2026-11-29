@@ -238,8 +238,8 @@ endModule(SL);
   const s = content(SS, "The federal requirement and evidence for Module 1");
   tag(s, "Who");
   const b = table(s, "Req", 1.45, [5.6, 2.9, 3.65], ["Requirement (NIST SP 800-53 Rev. 5; OMB)", "KSI", "Evidence"], [
-    ["G1: AC-2 and AC-6, least privilege for security tooling; AU-9 (4)", "KSI-IAM-ELP, KSI-MLA-ALA", "Role export, PIM report"],
-    ["G2: CM-8 inventory and SI-4 monitoring; M-22-09's device actions, EDR deployed widely", "KSI-PIY-GIV, KSI-MLA-OSM", "Coverage file, exception register"],
+    ["G1: AC-2 and AC-6, least privilege for security tooling; AU-9 (4)", "KSI-IAM-ELP", "Role export, PIM report"],
+    ["G2: CM-8 inventory and SI-4 monitoring; M-22-09's device actions, EDR deployed widely", "KSI-PIY-GIV", "Coverage file, exception register"],
   ], { fontSize: 12.5, limit: 4.6 });
   callout(s, "Claim", b + 0.3, 1.0, "FaScaleBalanced", HEX.navy, "The evidence supports the controls; ",
     "the assessor decides. KSIs are FedRAMP 20x indicators for cloud service providers that the agency lines its evidence up with.");

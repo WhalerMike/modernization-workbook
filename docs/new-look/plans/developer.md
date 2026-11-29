@@ -17,24 +17,24 @@ review-status: pending
 
 ## Week 2: the attribute-driven migration
 
-- [Book 19 — Building the Attribute-Driven Migration](../../books/b19-developer-workbook/index.md) (Developer workbook, 11 chapters, about 8 hr 7 min). Why the Attribute-Driven Migration needs code with tests, not only runbooks: the HR middleware, Graph clients for GCC, validation kit checks, dynamic rules as code, Lifecycle Workflows extensions, Group Policy and machine configuration….
+- [Book 19 — Building the Attribute-Driven Migration](../../books/b19-developer-workbook/index.md) (Developer workbook, 11 chapters, about 8 hr 9 min). Why the Attribute-Driven Migration needs code with tests, not only runbooks: the HR middleware, Graph clients for GCC, validation kit checks, dynamic rules as code, Lifecycle Workflows extensions, Group Policy and machine configuration….
 - [Labs: Building the Attribute-Driven Migration (Book 19)](../../training/labs.md#adm) (Lab, 20 labs). 20 hands-on labs across 10 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building the Attribute-Driven Migration (Book 19).
 
-*Milestone 2: about 8 hr 7 min.*
+*Milestone 2: about 8 hr 9 min.*
 
 ## Week 3: identity workbooks
 
 - [Building HR-Driven Identity](../../project-plans/developer-workbooks/hr-driven-identity/index.md) (Developer workbook, 8 chapters, about 5 hr 28 min). A developer workbook for the Identity Lifecycle & Provisioning project.
-- [Building Privileged Access](../../project-plans/developer-workbooks/privileged-access/index.md) (Developer workbook, 9 chapters, about 7 hr 32 min). A developer workbook for the Privileged Access & Administrative Identity project.
+- [Building Privileged Access](../../project-plans/developer-workbooks/privileged-access/index.md) (Developer workbook, 9 chapters, about 7 hr 33 min). A developer workbook for the Privileged Access & Administrative Identity project.
 
-*Milestone 3: about 13 hr.*
+*Milestone 3: about 13 hr 1 min.*
 
 ## Week 4: Ticket-to-Machine
 
-- [Building Ticket-to-Machine](../../project-plans/developer-workbooks/ticket-to-machine/index.md) (Developer workbook, 9 chapters, about 5 hr 23 min). A developer workbook for the Ticket-to-Machine loop on ServiceNow and SailPoint.
+- [Building Ticket-to-Machine](../../project-plans/developer-workbooks/ticket-to-machine/index.md) (Developer workbook, 9 chapters, about 5 hr 24 min). A developer workbook for the Ticket-to-Machine loop on ServiceNow and SailPoint.
 - [Labs: Building Ticket-to-Machine](../../training/labs.md#ttm) (Lab, 16 labs). 16 hands-on labs across 8 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Ticket-to-Machine.
 
-*Milestone 4: about 5 hr 23 min.*
+*Milestone 4: about 5 hr 24 min.*
 
-**Whole plan:** about 29 hr 38 min of reading and video, plus the labs.
+**Whole plan:** about 29 hr 42 min of reading and video, plus the labs.
 
