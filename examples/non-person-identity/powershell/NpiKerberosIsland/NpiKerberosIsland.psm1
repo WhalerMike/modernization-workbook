@@ -290,7 +290,9 @@ function Import-NpiKrbInput {
     if (-not "$($std.retrieverGroupPattern)") { throw 'ad-standard.json: retrieverGroupPattern is required (WD-160).' }
     try { $null = [regex]::new("$($std.retrieverGroupPattern)") } catch { throw "ad-standard.json: retrieverGroupPattern isn't a valid regular expression." }
     if (($std.passwordIntervalDays -isnot [long] -and $std.passwordIntervalDays -isnot [int]) -or [int]$std.passwordIntervalDays -lt 1) { throw 'ad-standard.json: passwordIntervalDays must be a whole number of days, 1 or more.' }
-    $adStandard = [pscustomobject][ordered]@{ ServiceAccountOu = "$($std.serviceAccountOu)"; HoldingOu = "$($std.holdingOu)"; CreatorGroup = "$($std.creatorGroup)"; RetrieverGroupPattern = "$($std.retrieverGroupPattern)"; PasswordIntervalDays = [int]$std.passwordIntervalDays }
+    # WD-187: the Tier 0 OU, if the file names one, is its own OU, outside every OU the pipeline writes.
+    $tier0Ou = Get-NpiTier0Ou -Settings $std -Others @("$($std.serviceAccountOu)", "$($std.holdingOu)") -Source 'ad-standard.json'
+    $adStandard = [pscustomobject][ordered]@{ ServiceAccountOu = "$($std.serviceAccountOu)"; HoldingOu = "$($std.holdingOu)"; CreatorGroup = "$($std.creatorGroup)"; RetrieverGroupPattern = "$($std.retrieverGroupPattern)"; PasswordIntervalDays = [int]$std.passwordIntervalDays; Tier0Ou = $tier0Ou }
     $hashes = [ordered]@{ 'decisions.json' = $MatrixRun.Sha256 }
     foreach ($k in $files.Keys) { $hashes[(Split-Path $files[$k] -Leaf)] = Get-NpiFileHash -Path $files[$k] }
 
@@ -478,6 +480,13 @@ function Test-NpiKrbRetrieverShape {
     ''
 }
 
+function Add-NpiKrbTier0Ou {
+    # A plan's adStandard records the Tier 0 OU (WD-187) only when ad-standard.json names one, so a plan built from a file without it hashes as before.
+    param([Collections.Specialized.OrderedDictionary]$AdStandard, [string]$Tier0Ou)
+    if ($Tier0Ou) { $AdStandard['tier0ServiceAccountOu'] = $Tier0Ou }
+    $AdStandard
+}
+
 function Test-NpiKerberosIsland {
     <#
     .SYNOPSIS
@@ -607,6 +616,11 @@ function Test-NpiKerberosIsland {
                 if ($r.Type -in $script:ManagedTypes) { $blocked.Add("it's already a $($r.Type); keep it on the island, or move it to a workload identity") }
                 if (-not $new) { $blocked.Add("no row in kerberos-replatform.csv naming the new $($d.Target), its workload and its hosts") }
                 else { $bad = Test-NpiKrbNameStandard -Name $new -Target $d.Target; if ($bad) { $blocked.Add($bad) } }
+                # WD-187: the pipeline never creates, moves or retires a Tier 0 object.
+                $oldDn = if ($Domain.Users.ContainsKey($r.Name)) { "$($Domain.Users[$r.Name].DistinguishedName)" } else { '' }
+                foreach ($t in @($new, $r.Name, $oldDn) + @(if ($Inputs.Retrievers -and $new -and $Inputs.Retrievers.ContainsKey($new)) { $Inputs.Retrievers[$new] })) {
+                    $t0 = Test-NpiTier0Object -Value "$t" -Tier0Ou $std.Tier0Ou; if ($t0 -and -not $blocked.Contains($t0)) { $blocked.Add($t0) }
+                }
                 if ($new -and @($Inputs.Dispositions | Where-Object { $_.NewAccount -eq $new }).Count -gt 1) { $blocked.Add("$new is named by more than one account; each service account needs its own (Learn: one dMSA per service account)") }
                 if ($d.Target -eq 'dMSA') {
                     if ($r.Type -eq 'MSA') { $blocked.Add('an MSA or gMSA can''t be migrated to a dMSA (Learn): upgrade it to a gMSA') }
@@ -702,6 +716,9 @@ function Test-NpiKerberosIsland {
         $row = if ($byName.ContainsKey($name)) { $byName[$name] } else { $null }
         if ($row -and $row.Handoff -eq 'DataPlatform') { continue }
         if ($a.ObjectClass -eq 'msDS-DelegatedManagedServiceAccount' -and (Get-NpiKrbDelegatedState $a) -eq 1) { continue }
+        # WD-187: a Tier 0 account's retrievers are changed by hand by a Tier 0 administrator, never planned here.
+        $aDn = if ($a.PSObject.Properties['DistinguishedName']) { "$($a.DistinguishedName)" } else { '' }
+        if ((Test-NpiTier0Object -Value $name -Tier0Ou $std.Tier0Ou) -or (Test-NpiTier0Object -Value $aDn -Tier0Ou $std.Tier0Ou)) { continue }
         $have = @(Get-NpiKrbRetrieverList $a)
         $kind = if ($a.ObjectClass -eq 'msDS-GroupManagedServiceAccount') { 'gMSA' } else { 'dMSA' }
         $lbl = "$name ($kind)"
@@ -750,7 +767,7 @@ function Test-NpiKerberosIsland {
     $plan = [pscustomobject][ordered]@{
         planVersion = 2; task = 'kerberos-apply'; generated = $AsOf.ToString('o'); asOf = $AsOf.ToString('yyyy-MM-dd'); cloud = $Cloud; tenantId = $TenantId; domain = $DomainName
         registerSha256 = $RegisterSha256; inputs = $Inputs.Hashes; kds = $Domain.Kds.State; migrationWaitDays = $script:MigrationWaitDays; parallelRunDays = $script:ParallelRunDays
-        adStandard = [ordered]@{ serviceAccountOu = $std.ServiceAccountOu; holdingOu = $std.HoldingOu; creatorGroup = $std.CreatorGroup; passwordIntervalDays = $std.PasswordIntervalDays }
+        adStandard = (Add-NpiKrbTier0Ou ([ordered]@{ serviceAccountOu = $std.ServiceAccountOu; holdingOu = $std.HoldingOu; creatorGroup = $std.CreatorGroup; passwordIntervalDays = $std.PasswordIntervalDays }) $std.Tier0Ou)
         pipelineIdentity = "$((Get-NpiKrbTask -Task 'kerberos-apply').pipelineIdentity)"
         actions = $ordered
     }
@@ -805,8 +822,10 @@ function New-NpiKrbGmsaPlan {
     if (($std.passwordIntervalDays -isnot [long] -and $std.passwordIntervalDays -isnot [int]) -or [int]$std.passwordIntervalDays -lt 1) { throw 'ad-standard.json: passwordIntervalDays must be a whole number of days, 1 or more.' }
     $domainDn = ($Domain.Split('.') | ForEach-Object { "DC=$_" }) -join ','
     foreach ($k in 'serviceAccountOu', 'holdingOu') { if (-not "$($std[$k])".EndsWith(",$domainDn", [StringComparison]::OrdinalIgnoreCase)) { throw "ad-standard.json: $k $($std[$k]) isn't in $Domain; use the stage's own file." } }
+    $tier0Ou = Get-NpiTier0Ou -Settings $std -Others @("$($std.serviceAccountOu)", "$($std.holdingOu)") -Source 'ad-standard.json'
     $bad = Test-NpiKrbNameStandard -Name $Name -Target 'gMSA'; if ($bad) { throw $bad }
     $bad = Test-NpiKrbRetrieverShape -Retrievers @($RetrieverGroupDn) -Pattern "$($std.retrieverGroupPattern)"; if ($bad) { throw $bad }
+    foreach ($t in $Name, $RetrieverGroupDn) { $bad = Test-NpiTier0Object -Value $t -Tier0Ou $tier0Ou; if ($bad) { throw "Refusing to plan it: $bad." } }
     if (-not $RequestId) { throw 'No approved request: pass the SailPoint request (-RequestId) that approved this gMSA.' }
     if (-not $ChangeRecord) { throw 'No change record: pass the ServiceNow change (-ChangeRecord).' }
     $bad = Test-NpiKrbTags -Tags $Tags -RequestId $RequestId -ChangeRecord $ChangeRecord; if ($bad) { throw "Tags: $bad" }
@@ -821,7 +840,7 @@ function New-NpiKrbGmsaPlan {
     [pscustomobject][ordered]@{
         planVersion = 2; task = 'kerberos-apply'; generated = $AsOf.ToUniversalTime().ToString('o'); asOf = $AsOf.ToUniversalTime().ToString('yyyy-MM-dd'); cloud = $Cloud; tenantId = $TenantId; domain = $Domain
         registerSha256 = ''; inputs = $hashes; kds = ''; migrationWaitDays = $script:MigrationWaitDays; parallelRunDays = $script:ParallelRunDays
-        adStandard = [ordered]@{ serviceAccountOu = "$($std.serviceAccountOu)"; holdingOu = "$($std.holdingOu)"; creatorGroup = "$($std.creatorGroup)"; passwordIntervalDays = [int]$std.passwordIntervalDays }
+        adStandard = (Add-NpiKrbTier0Ou ([ordered]@{ serviceAccountOu = "$($std.serviceAccountOu)"; holdingOu = "$($std.holdingOu)"; creatorGroup = "$($std.creatorGroup)"; passwordIntervalDays = [int]$std.passwordIntervalDays }) $tier0Ou)
         pipelineIdentity = "$((Get-NpiKrbTask -Task 'kerberos-apply').pipelineIdentity)"
         actions = @($action)
     }
@@ -894,6 +913,7 @@ function New-NpiKrbChangePlan {
     $std = Get-Content -LiteralPath $AdStandardPath -Raw | ConvertFrom-Json -AsHashtable
     foreach ($k in 'serviceAccountOu', 'holdingOu') { if ("$($std[$k])" -notmatch '^OU=.+,DC=') { throw "ad-standard.json: $k must be an OU's distinguished name, not '$($std[$k])'." } }
     if (-not "$($std.retrieverGroupPattern)") { throw 'ad-standard.json: retrieverGroupPattern is required (WD-160).' }
+    $tier0Ou = Get-NpiTier0Ou -Settings $std -Others @("$($std.serviceAccountOu)", "$($std.holdingOu)") -Source 'ad-standard.json'
     $q = Get-Content -LiteralPath $RequestPath -Raw | ConvertFrom-Json -AsHashtable
     $get = { param([string]$k, $d = '') if ($q.ContainsKey($k) -and $null -ne $q[$k]) { $q[$k] } else { $d } }
     $id = "$(& $get 'requestId')"; $chg = "$(& $get 'changeRecord')"; $kind = "$(& $get 'requestKind')"; $type = "$(& $get 'changeType')"
@@ -907,6 +927,7 @@ function New-NpiKrbChangePlan {
     if ($chg -notmatch '^CHG\d{7}$') { throw "$id has no ServiceNow change record (CHG and seven digits): '$chg'." }
     if ($type -notin $script:ChangeTypes) { throw "changeType '$type' isn't one of $($script:ChangeTypes -join ', '): an owner or sponsor change uses form 03, a retirement form 04." }
     $bad = Test-NpiKrbNameStandard -Name $name -Target $acctType; if ($bad) { throw $bad }
+    $bad = Test-NpiTier0Object -Value $name -Tier0Ou $tier0Ou; if ($bad) { throw "Refusing $id`: $bad." }
     if ($name.TrimEnd('$') -notmatch "^(gmsa|dmsa)-$([regex]::Escape($app))(-[a-z0-9]+)?$") { throw "Account '$name' isn't built from appShortName '$app' (WD-159)." }
     if ($type -in 'AddHost', 'RemoveHost', 'AddSpn', 'RemoveSpn' -and -not $items.Count) { throw "$type names nothing in changeItems." }
     if ($type -in 'Tier', 'EndDate' -and $items.Count) { throw "$type takes its new value from riskTier or endDate; changeItems must be empty." }
@@ -917,6 +938,9 @@ function New-NpiKrbChangePlan {
     if (-not $acct) { throw "$name doesn't exist: a change request changes an existing account; ask for a new one with RequestKind New or Migrate." }
     $isGmsa = "$($acct.ObjectClass)" -eq 'msDS-GroupManagedServiceAccount'
     if (($isGmsa -and $acctType -ne 'gMSA') -or (-not $isGmsa -and $acctType -ne 'dMSA')) { throw "$name is a $($acct.ObjectClass) in AD, not the $acctType the request names." }
+    # WD-187: an account read from the Tier 0 OU, or one whose retriever is a Tier 0 group, is changed by hand, never planned.
+    $acctDn = if ($acct.PSObject.Properties['DistinguishedName']) { "$($acct.DistinguishedName)" } else { '' }
+    foreach ($t in @($acctDn) + @(Get-NpiKrbRetrieverList $acct)) { $bad = Test-NpiTier0Object -Value "$t" -Tier0Ou $tier0Ou; if ($bad) { throw "Refusing $id`: $bad." } }
 
     $actions = [Collections.Generic.List[object]]::new()
     $hashes = [ordered]@{ "requests/$(Split-Path -Leaf $RequestPath)" = Get-NpiFileHash -Path $RequestPath; 'ad-standard.json' = Get-NpiFileHash -Path $AdStandardPath }
@@ -1040,7 +1064,7 @@ function New-NpiKrbChangePlan {
     [pscustomobject][ordered]@{
         planVersion = 2; task = 'kerberos-apply'; generated = $AsOf.ToUniversalTime().ToString('o'); asOf = $AsOf.ToUniversalTime().ToString('yyyy-MM-dd'); cloud = $Cloud; tenantId = $TenantId; domain = $Domain
         registerSha256 = ''; inputs = $hashes; kds = ''; migrationWaitDays = $script:MigrationWaitDays; parallelRunDays = $script:ParallelRunDays
-        adStandard = [ordered]@{ serviceAccountOu = "$($std.serviceAccountOu)"; holdingOu = "$($std.holdingOu)"; creatorGroup = "$($std.creatorGroup)"; passwordIntervalDays = [int]$std.passwordIntervalDays; retrieverGroupPattern = "$($std.retrieverGroupPattern)" }
+        adStandard = (Add-NpiKrbTier0Ou ([ordered]@{ serviceAccountOu = "$($std.serviceAccountOu)"; holdingOu = "$($std.holdingOu)"; creatorGroup = "$($std.creatorGroup)"; passwordIntervalDays = [int]$std.passwordIntervalDays; retrieverGroupPattern = "$($std.retrieverGroupPattern)" }) $tier0Ou)
         pipelineIdentity = "$((Get-NpiKrbTask -Task 'kerberos-apply').pipelineIdentity)"
         change = [ordered]@{ requestId = $id; changeRecord = $chg; changeType = $type; account = $name; items = @($items) }
         actions = @($actions | Sort-Object ActionId)
@@ -1144,6 +1168,18 @@ function Assert-NpiKrbPlannedWrite {
             & $ou 'TargetPath' $(if ($std) { "$($std.holdingOu)" })
         }
     }
+    # WD-187: no write reaches a Tier 0 object, by name or by distinguished name: not the account, a parameter or what it held before.
+    $tier0Ou = if ($std) { Get-NpiTier0Ou -Settings $std -Source 'The plan''s adStandard' } else { '' }
+    $values = [Collections.Generic.List[string]]::new()
+    if ($Action.PSObject.Properties['Account']) { $values.Add("$($Action.Account)") }
+    foreach ($k in @($p.Keys | Where-Object { $_ -ne 'Description' })) {
+        foreach ($v in @($p[$k])) {
+            if ($v -is [Collections.IDictionary] -or $v -is [Management.Automation.PSCustomObject]) { $inner = ConvertTo-NpiKrbHashtable $v; foreach ($ik in $inner.Keys) { foreach ($iv in @($inner[$ik])) { $values.Add("$iv") } } }
+            else { $values.Add("$v") }
+        }
+    }
+    if ($Action.PSObject.Properties['Before']) { foreach ($v in @($Action.Before)) { if ($v -is [string]) { $values.Add($v) } } }
+    foreach ($v in $values) { $t0 = Test-NpiTier0Object -Value $v -Tier0Ou $tier0Ou; if ($t0) { throw "Action $($Action.ActionId): refusing it: $t0." } }
     $has = { param([string]$n) $Action.PSObject.Properties[$n] -and "$($Action.$n)" }
     if (-not (& $has 'RequestId')) { throw "Action $($Action.ActionId): no approved request: every write carries the SailPoint request (RequestId) that approved it." }
     if (-not (& $has 'ChangeRecord')) { throw "Action $($Action.ActionId): no change record: every write carries its ServiceNow change (ChangeRecord)." }

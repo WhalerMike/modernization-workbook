@@ -229,3 +229,80 @@ Describe 'Applying a change plan: the same write path, by its hash' {
         } finally { Pop-Location }
     }
 }
+
+Describe 'Tier 0 objects: the pipeline''s and the assessment account''s own gMSAs and groups (WD-187)' {
+    BeforeAll {
+        $script:T0 = 'OU=Tier 0 Service Accounts,DC=corp,DC=contoso,DC=example'
+        function New-Std([string]$Tier0Ou) {
+            $s = Get-Content $script:Std -Raw | ConvertFrom-Json -AsHashtable; $s.tier0ServiceAccountOu = $Tier0Ou
+            $p = Join-Path $script:Tmp ("ad-standard-{0}.json" -f [guid]::NewGuid()); [IO.File]::WriteAllText($p, ($s | ConvertTo-Json)); $p
+        }
+        function New-Tier0Plan([string]$Tier0Ou, $Fake = (New-Fake)) {
+            New-NpiKrbChangePlan -RequestPath (Get-Req 'REQ-2026-0406') -AdStandardPath (New-Std $Tier0Ou) -Reader (New-NpiKrbReader -AdInvoke $Fake.Invoke) -TenantId $script:Tenant -Domain corp.contoso.example -Cloud gcc -AsOf $script:AsOf -ProgramDatesPath $script:Dates
+        }
+    }
+    It 'names the four Tier 0 objects and anything in the Tier 0 OU, and nothing else' {
+        foreach ($v in 'gmsa-msapipe$', 'gmsa-fmpassess$', "CN=DL-gMSA-msapipe-Hosts,$script:T0", 'CN=DL-gMSA-fmpassess-Hosts,OU=Groups,DC=corp,DC=contoso,DC=example') { Test-NpiTier0Object -Value $v | Should -Match 'Tier 0 object' -Because $v }
+        Test-NpiTier0Object -Value "CN=gmsa-other,$script:T0" -Tier0Ou $script:T0 | Should -Match 'in the Tier 0 OU'
+        Test-NpiTier0Object -Value 'gmsa-payroll$' -Tier0Ou $script:T0 | Should -Be ''
+        Test-NpiTier0Object -Value 'CN=DL-gMSA-payroll-Hosts,OU=Retriever Groups,DC=corp,DC=contoso,DC=example' -Tier0Ou $script:T0 | Should -Be ''
+    }
+    It 'refuses a Tier 0 OU that is, or sits inside or above, an OU the pipeline writes' {
+        $sa = 'OU=Service Accounts,DC=corp,DC=contoso,DC=example'
+        { Get-NpiTier0Ou -Settings @{ tier0ServiceAccountOu = $sa } -Others @($sa) } | Should -Throw '*its own OU*'
+        { Get-NpiTier0Ou -Settings @{ tier0ServiceAccountOu = "OU=T0,$sa" } -Others @($sa) } | Should -Throw '*its own OU*'
+        { Get-NpiTier0Ou -Settings @{ tier0ServiceAccountOu = 'CN=Users,DC=corp,DC=contoso,DC=example' } } | Should -Throw '*distinguished name*'
+        Get-NpiTier0Ou -Settings @{ tier0ServiceAccountOu = $script:T0 } -Others @($sa) | Should -Be $script:T0
+        Get-NpiTier0Ou -Settings @{} | Should -Be ''
+    }
+    It 'New-NpiKrbChangePlan refuses a change to the pipeline''s own gMSA, and to an account whose retriever group is in the Tier 0 OU' {
+        $q = Edit-Req 'REQ-2026-0406' { param($q) $q.appShortName = 'msapipe'; $q.proposedName = 'gmsa-msapipe$' }
+        { New-Plan $q } | Should -Throw '*gmsa-msapipe$ is a Tier 0 object*'
+        { New-Tier0Plan 'OU=Groups,DC=corp,DC=contoso,DC=example' } | Should -Throw '*in the Tier 0 OU*'
+    }
+    It 'records the Tier 0 OU in the plan only when ad-standard.json names one, so plans without it hash as before' {
+        @((New-Plan (Get-Req 'REQ-2026-0406')).adStandard.Keys) | Should -Not -Contain 'tier0ServiceAccountOu'
+        (New-Tier0Plan $script:T0).adStandard.tier0ServiceAccountOu | Should -Be $script:T0
+    }
+    It 'the writer refuses any planned write that names a Tier 0 object or reaches into the Tier 0 OU' {
+        $fake = New-Fake -Write
+        $w = New-NpiKrbWriter -TenantId $script:Tenant -Domain corp.contoso.example -AdInvoke $fake.Invoke
+        $p = New-Tier0Plan $script:T0 $fake
+        $a = @($p.actions | Where-Object Write)[0]
+        { Assert-NpiKrbPlannedWrite -Writer $w -Action $a -Plan $p } | Should -Not -Throw
+        $a.Params.Identity = "CN=DL-gMSA-msapipe-Hosts,$script:T0"
+        { Assert-NpiKrbPlannedWrite -Writer $w -Action $a -Plan $p } | Should -Throw '*DL-gMSA-msapipe-Hosts is a Tier 0 object*'
+        $a.Params.Identity = "CN=DL-gMSA-payroll-Hosts,$script:T0"
+        { Assert-NpiKrbPlannedWrite -Writer $w -Action $a -Plan $p } | Should -Throw '*in the Tier 0 OU*'
+        $s = @((New-Plan (Get-Req 'REQ-2026-0408') $fake).actions | Where-Object Write)[0]; $s.Params.Account = 'gmsa-fmpassess$'
+        { Assert-NpiKrbPlannedWrite -Writer $w -Action $s -Plan $p } | Should -Throw '*gmsa-fmpassess$ is a Tier 0 object*'
+        $t = @((New-Plan (Get-Req 'REQ-2026-0410') $fake).actions | Where-Object Write)[0]; $t.Params.Identity = 'gmsa-msapipe$'
+        { Assert-NpiKrbPlannedWrite -Writer $w -Action $t -Plan $p } | Should -Throw '*Tier 0 object*'
+    }
+    It 'New-NpiKrbGmsaPlan won''t create a Tier 0 gMSA or give a new one a Tier 0 retriever group' {
+        $tags = 'SystemId=SYS-0900; Owner1=a@contoso.example; Owner2=b@contoso.example; Sponsor=c@contoso.example; Environment=prod; Tier=R3; EntraTarget=Undecided; Request=SP-REQ-1; Change=CHG-1'
+        $common = @{ AdStandardPath = (Join-Path $script:Kit 'tests/fixtures/deploy/kerberos-production/ad-standard.json'); RequestId = 'SP-REQ-1'; ChangeRecord = 'CHG-1'; Tags = $tags
+            TenantId = $script:Tenant; Domain = 'corp.contoso.example'; Cloud = 'gcc'; AsOf = $script:AsOf }
+        { New-NpiKrbGmsaPlan @common -Name 'gmsa-msapipe$' -RetrieverGroupDn 'CN=DL-gMSA-msapipe-Hosts,OU=Groups,DC=corp,DC=contoso,DC=example' } | Should -Throw '*Tier 0 object*'
+        { New-NpiKrbGmsaPlan @common -Name 'gmsa-newapp$' -RetrieverGroupDn 'CN=DL-gMSA-fmpassess-Hosts,OU=Groups,DC=corp,DC=contoso,DC=example' } | Should -Throw '*Tier 0 object*'
+    }
+    It 'Chapter 12 refuses a request for a Tier 0 account (NPI-STD-03) and wants the Tier 0 accounts and groups in the Tier 0 OU (NPI-STD-12, NPI-STD-17)' {
+        $q = Edit-Req 'REQ-2026-0406' { param($q) $q.appShortName = 'msapipe'; $q.proposedName = 'gmsa-msapipe$' }
+        $std = [pscustomobject]@{ Domain = 'corp.contoso.example'; ServiceAccountOu = 'OU=Service Accounts,DC=corp,DC=contoso,DC=example'; GroupOu = 'OU=Retriever Groups,DC=corp,DC=contoso,DC=example'; Tier0Ou = $script:T0; Path = ''; Sha256 = '' }
+        $r = Test-NpiStdRequest -Requests @([pscustomobject]@{ File = 'requests/x.json'; Request = (Get-Content $q -Raw | ConvertFrom-Json -AsHashtable) }) -Standard $std -AsOf 2026-11-27
+        @($r.Findings | Where-Object Rule -EQ 'NPI-STD-03').Issue | Should -Match 'Tier 0 object'
+        @($r.Changes) | Should -HaveCount 0
+        $acct = @{ name = 'gmsa-msapipe$'; objectClass = 'msDS-GroupManagedServiceAccount'; enabled = $true; 'msDS-ManagedPasswordInterval' = 30; KerberosEncryptionType = @('AES256'); ServicePrincipalNames = @(); memberOf = @()
+            RestrictToOutboundAuthenticationOnly = $true; PrincipalsAllowedToRetrieveManagedPassword = @("CN=DL-gMSA-msapipe-Hosts,$script:T0"); distinguishedName = "CN=gmsa-msapipe,$script:T0" }
+        $rec = Test-NpiStdReconciliation -Ad @($acct) -SailPoint @() -Register @() -Standard $std
+        @($rec.Findings | Where-Object Rule -In 'NPI-STD-12', 'NPI-STD-17') | Should -HaveCount 0
+        $acct.distinguishedName = 'CN=gmsa-msapipe,OU=Service Accounts,DC=corp,DC=contoso,DC=example'
+        $acct.PrincipalsAllowedToRetrieveManagedPassword = @('CN=DL-gMSA-msapipe-Hosts,OU=Retriever Groups,DC=corp,DC=contoso,DC=example')
+        $rec = Test-NpiStdReconciliation -Ad @($acct) -SailPoint @() -Register @() -Standard $std
+        @($rec.Findings | Where-Object Rule -EQ 'NPI-STD-17').Issue | Should -Match 'Tier 0 account outside the Tier 0 OU'
+        @($rec.Findings | Where-Object Rule -EQ 'NPI-STD-12').Issue | Should -Match 'could add a host'
+        $other = @{} + $acct; $other.name = 'gmsa-payroll$'; $other.distinguishedName = "CN=gmsa-payroll,$script:T0"
+        $rec = Test-NpiStdReconciliation -Ad @($other) -SailPoint @() -Register @() -Standard $std
+        @($rec.Findings | Where-Object Rule -EQ 'NPI-STD-17').Issue | Should -Match 'holds only the pipeline'
+    }
+}

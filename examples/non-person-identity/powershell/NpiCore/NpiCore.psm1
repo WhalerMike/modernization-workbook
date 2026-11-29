@@ -732,6 +732,59 @@ function Invoke-NpiFakeAd {
     throw "The fake refuses $Cmdlet"
 }
 
+# ----------------------------------------------------------------------------- Tier 0 objects (WD-187)
+
+# The pipeline's own gMSA, the assessment gMSA and their retriever groups. They live in the Tier 0 OU,
+# where the pipeline has no permission entry, and a Tier 0 administrator changes them by hand (WD-187).
+$script:Tier0Accounts = @('gmsa-msapipe', 'gmsa-fmpassess')
+$script:Tier0Groups = @('DL-gMSA-msapipe-Hosts', 'DL-gMSA-fmpassess-Hosts')
+
+function Get-NpiTier0Ou {
+    <#
+    .SYNOPSIS
+        Reads tier0ServiceAccountOu from a standard file's settings (WD-187) and checks it: an OU's
+        distinguished name, and not the same as, inside or above any OU named in -Others (the
+        service-account, holding and retriever-group OUs the pipeline can write). Returns '' when
+        the settings don't name one.
+    .EXAMPLE
+        # The Tier 0 OU from a Chapter 06 ad-standard.json, checked against its other OUs.
+        $std = Get-Content tests/fixtures/ch06/inputs/ad-standard.json -Raw | ConvertFrom-Json -AsHashtable
+        Get-NpiTier0Ou -Settings $std -Others @($std.serviceAccountOu, $std.holdingOu) -Source 'ad-standard.json'
+    #>
+    param($Settings, [string[]]$Others = @(), [string]$Source = 'the standard')
+    $v = if ($Settings -is [Collections.IDictionary]) { "$($Settings['tier0ServiceAccountOu'])" } elseif ($Settings -and $Settings.PSObject.Properties['tier0ServiceAccountOu']) { "$($Settings.tier0ServiceAccountOu)" } else { '' }
+    if (-not $v) { return '' }
+    if ($v -notmatch '^OU=.+,DC=') { throw "${Source}: tier0ServiceAccountOu must be an OU's distinguished name, not '$v'." }
+    foreach ($o in @($Others | Where-Object { $_ })) {
+        if ($o -ieq $v -or $o.EndsWith(",$v", [StringComparison]::OrdinalIgnoreCase) -or $v.EndsWith(",$o", [StringComparison]::OrdinalIgnoreCase)) {
+            throw "${Source}: tier0ServiceAccountOu must be its own OU, not $o or inside or above it: the pipeline has no permission there (WD-187)."
+        }
+    }
+    $v
+}
+
+function Test-NpiTier0Object {
+    <#
+    .SYNOPSIS
+        Says why a name or distinguished name is a Tier 0 object that no plan, check or write of
+        this kit may change (WD-187): the pipeline's gMSA gmsa-msapipe$, the assessment gMSA
+        gmsa-fmpassess$, their DL-gMSA-<name>-Hosts groups, or anything in -Tier0Ou. Returns ''
+        when it isn't one.
+    .EXAMPLE
+        # Both return a reason; a Tier 0 administrator changes these objects by hand.
+        Test-NpiTier0Object -Value 'gmsa-msapipe$'
+        Test-NpiTier0Object -Value 'CN=DL-gMSA-payroll-Hosts,OU=Tier 0 Service Accounts,DC=corp,DC=contoso,DC=example' -Tier0Ou 'OU=Tier 0 Service Accounts,DC=corp,DC=contoso,DC=example'
+    #>
+    param([string]$Value, [string]$Tier0Ou = '')
+    $v = "$Value".Trim()
+    if (-not $v) { return '' }
+    $cn = if ($v -match '^CN=([^,]+),') { $Matches[1] } else { $v }
+    $bare = $cn.TrimEnd('$')
+    if ($bare -in $script:Tier0Accounts -or $bare -in $script:Tier0Groups) { return "$cn is a Tier 0 object: a Tier 0 administrator changes it by hand, and the pipeline never writes it (WD-187)" }
+    if ($Tier0Ou -and ($v -ieq $Tier0Ou -or $v.EndsWith(",$Tier0Ou", [StringComparison]::OrdinalIgnoreCase))) { return "$v is in the Tier 0 OU ($Tier0Ou), where the pipeline has no permission (WD-187)" }
+    ''
+}
+
 # ----------------------------------------------------------------------------- findings and the run
 
 function New-NpiFinding {
@@ -904,4 +957,4 @@ function ConvertTo-NpiDirectoryEvidence {
 
 Export-ModuleMember -Function Write-NpiInputManifest, ConvertTo-NpiDirectoryEvidence, Get-NpiCloud, Get-NpiCallList, Get-NpiCall, Get-NpiTask, Get-NpiRequiredPermission, New-NpiReader, Resolve-NpiUri,
     Assert-NpiHost, Invoke-NpiList, Invoke-NpiGetOne, Invoke-NpiAdRead, New-NpiLiveInvoker, New-NpiLiveAdInvoker, New-NpiFixtureInvoker,
-    Invoke-NpiFake, Test-NpiLdapFilter, Test-NpiTransientError, Invoke-NpiRetry, Set-NpiProgressPreference, Write-NpiProgress, New-NpiFixtureAdInvoker, Invoke-NpiFakeAd, New-NpiFinding, Write-NpiJson, Get-NpiFileHash, Export-NpiRun
+    Invoke-NpiFake, Test-NpiLdapFilter, Test-NpiTransientError, Invoke-NpiRetry, Set-NpiProgressPreference, Write-NpiProgress, New-NpiFixtureAdInvoker, Invoke-NpiFakeAd, Get-NpiTier0Ou, Test-NpiTier0Object, New-NpiFinding, Write-NpiJson, Get-NpiFileHash, Export-NpiRun

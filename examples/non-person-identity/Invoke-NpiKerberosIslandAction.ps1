@@ -6,7 +6,9 @@
     run unless -Apply. -RunAs says who is running it (WD-163): Pipeline is the pipeline's own gMSA
     (gmsa-msapipe$, holding only the delegated rights on the service-account OUs and the
     retriever-group OU), which sends the gMSA creations, retriever changes, disables and moves, and
-    a gMSA's change request writes (WD-185); Person is a person signed in with the
+    a gMSA's change request writes (WD-185). Its own account, the assessment gMSA and their host
+    groups sit in the Tier 0 OU, where it has no permission, and any write to them is refused
+    (WD-187). Person is a person signed in with the
     call's right, who sends the dMSA steps, and a pipeline step only with -TestDomain. A write the
     other one sends is reported as Refused. A live run goes against a read-write domain controller,
     and never deletes, uninstalls, undoes or resets anything.
