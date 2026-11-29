@@ -1,141 +1,161 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.228
+00:00:00.100 --> 00:00:03.081
 Migration B moves the
 same kind of account to a
 
 2
-00:00:03.228 --> 00:00:07.325
+00:00:03.081 --> 00:00:06.925
 delegated managed service
 account, on Windows Server 2025.
 
 3
-00:00:07.325 --> 00:00:12.362
+00:00:06.925 --> 00:00:11.580
 A D M S A supersedes the old account:
 once the migration completes,
 
 4
-00:00:12.362 --> 00:00:17.874
+00:00:11.580 --> 00:00:16.730
 the old password can't be used, its
 S P Ns, delegation and authentication
 
 5
-00:00:17.874 --> 00:00:22.150
+00:00:16.730 --> 00:00:20.725
 policy move to the D M S A, and
 the old account is disabled.
 
 6
-00:00:22.150 --> 00:00:24.600
+00:00:20.725 --> 00:00:23.087
 Check Microsoft Learn's limits first.
 
 7
-00:00:24.600 --> 00:00:28.209
+00:00:23.087 --> 00:00:26.347
 At least one Windows Server
 2025 domain controller,
 
 8
-00:00:28.209 --> 00:00:32.741
+00:00:26.347 --> 00:00:30.440
 and every machine that uses the
 account updated to support D M S As;
 
 9
-00:00:32.741 --> 00:00:36.350
+00:00:30.440 --> 00:00:33.700
 one that isn't fails once
 the old account is disabled.
 
 10
-00:00:36.350 --> 00:00:40.161
-You can't migrate an M S A
-or a G M S A to a D M S A,
+00:00:33.700 --> 00:00:39.246
+You can't migrate an M S A or a G M S A to
+a D M S A, and unconstrained delegation
 
 11
-00:00:40.161 --> 00:00:44.550
-and unconstrained
-delegation stops working.
+00:00:39.246 --> 00:00:45.075
+stops working, as it does on a host where
+Credential Guard protects the D M S A.
 
 12
-00:00:44.550 --> 00:00:47.506
+00:00:45.075 --> 00:00:50.627
+And B0: since the 2026 R C 4 change,
+check that the old account has A E S keys;
+
+13
+00:00:50.627 --> 00:00:55.700
+if not, change its password before
+the migration, never during it.
+
+14
+00:00:55.700 --> 00:00:58.484
 Learn's minimum to create
 one is Domain Admins,
 
-13
-00:00:47.506 --> 00:00:50.150
+15
+00:00:58.484 --> 00:01:00.975
 Enterprise Admins or equivalent rights.
 
-14
-00:00:50.150 --> 00:00:52.905
+16
+00:01:00.975 --> 00:01:03.576
 After the attack called BadSuccessor,
 
-15
-00:00:52.905 --> 00:00:57.813
+17
+00:01:03.576 --> 00:01:08.209
 where anyone who could create a D M
 S A could take over another account,
 
-16
-00:00:57.813 --> 00:01:00.912
+18
+00:01:08.209 --> 00:01:11.135
 the program is stricter:
 Domain Admins only,
 
-17
-00:01:00.912 --> 00:01:06.250
+19
+00:01:11.135 --> 00:01:16.175
 and the August 2025 update on every
 Windows Server 2025 domain controller.
 
-18
-00:01:06.250 --> 00:01:07.591
+20
+00:01:16.175 --> 00:01:17.443
 B1 creates the D M S A.
 
-19
-00:01:07.591 --> 00:01:13.205
+21
+00:01:17.443 --> 00:01:22.751
 Learn's set-up page then sets a state
 attribute with a parameter the cmdlet doesn't
 
-20
-00:01:13.205 --> 00:01:18.400
+22
+00:01:22.751 --> 00:01:27.663
 have; for a migration, skip it, because
 starting the migration sets the state.
 
-21
-00:01:18.400 --> 00:01:21.441
+23
+00:01:27.663 --> 00:01:30.449
 B2 starts the migration,
 and on each host sets
 
-22
-00:01:21.441 --> 00:01:24.975
+24
+00:01:30.449 --> 00:01:33.687
 Learn's registry value and
 restarts the one service.
 
-23
-00:01:24.975 --> 00:01:28.484
+25
+00:01:33.687 --> 00:01:37.117
 B3: Learn says to wait at
 least two ticket lifetimes,
 
-24
-00:01:28.484 --> 00:01:33.163
+26
+00:01:37.117 --> 00:01:41.688
 equivalent to fourteen days, and
 recommends four, twenty-eight days.
 
-25
-00:01:33.163 --> 00:01:37.195
+27
+00:01:41.688 --> 00:01:45.580
 Delay if domain controllers are
 partitioned or replication is broken,
 
-26
-00:01:37.195 --> 00:01:41.775
+28
+00:01:45.580 --> 00:01:50.000
 and watch sites where replication takes
 longer than the ten-hour ticket renewal.
 
-27
-00:01:41.775 --> 00:01:45.024
+29
+00:01:50.000 --> 00:01:53.081
 The program waits thirty
 days: that's its own choice,
 
-28
-00:01:45.024 --> 00:01:47.113
+30
+00:01:53.081 --> 00:01:55.062
 longer than Learn's twenty-eight.
 
-29
-00:01:47.113 --> 00:01:50.330
+31
+00:01:55.062 --> 00:01:58.225
 Then complete it, and never
 delete the original account.
+
+32
+00:01:58.225 --> 00:02:00.664
+If the D M S A serves
+more than one device,
+
+33
+00:02:00.664 --> 00:02:04.490
+add the others to its retrievers
+by hand after the migration.

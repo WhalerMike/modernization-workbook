@@ -1,105 +1,129 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.137
+00:00:00.100 --> 00:00:03.175
 The guide lists the dangers
 and the guard for each.
 
 2
-00:00:03.137 --> 00:00:08.529
+00:00:03.175 --> 00:00:07.997
 Create a G M S A before the K D S root
 key replicates, and password retrieval
 
 3
-00:00:08.529 --> 00:00:13.650
+00:00:07.997 --> 00:00:12.625
 fails on hosts that ask another domain
 controller: wait the ten hours.
 
 4
-00:00:13.650 --> 00:00:17.122
+00:00:12.625 --> 00:00:15.700
 Create a second root key,
 and G M S As fail after
 
 5
-00:00:17.122 --> 00:00:20.875
+00:00:15.700 --> 00:00:19.025
 their next password
 rotation: one key per forest.
 
 6
-00:00:20.875 --> 00:00:25.449
+00:00:19.025 --> 00:00:23.158
 Leave an S P N on the old account,
 and Kerberos to the service
 
 7
-00:00:25.449 --> 00:00:30.213
+00:00:23.158 --> 00:00:27.463
 fails or falls back to N T L M: move
 the S P Ns in the switch window.
 
 8
-00:00:30.213 --> 00:00:33.239
+00:00:27.463 --> 00:00:30.293
 Switch a host that can't
 retrieve the password,
 
 9
-00:00:33.239 --> 00:00:36.425
+00:00:30.293 --> 00:00:33.274
 and the service won't start:
 test every host first.
 
 10
-00:00:36.425 --> 00:00:38.700
+00:00:33.274 --> 00:00:35.254
 Put a G M S A in a privileged group,
 
 11
-00:00:38.700 --> 00:00:43.425
+00:00:35.254 --> 00:00:39.363
 and every host that retrieves its
 password holds that privilege.
 
 12
-00:00:43.425 --> 00:00:48.990
+00:00:39.363 --> 00:00:44.852
 Complete a D M S A migration too early, or
 with a host not on Windows Server 2025,
 
 13
-00:00:48.990 --> 00:00:52.700
+00:00:44.852 --> 00:00:48.512
 and the service fails on
 the hosts it hasn't learned.
 
 14
-00:00:52.700 --> 00:00:56.550
+00:00:48.512 --> 00:00:52.263
 Delete the old account during the
 migration, and there's no way back.
 
 15
-00:00:56.550 --> 00:00:59.381
+00:00:52.263 --> 00:00:54.941
 Put a client secret on
 the new app registration,
 
 16
-00:00:59.381 --> 00:01:02.575
+00:00:54.941 --> 00:00:57.963
 and you have a password in
 a configuration file again.
 
 17
-00:01:02.575 --> 00:01:05.991
+00:00:57.963 --> 00:01:01.178
 Run a G M S A container on a
 host that isn't domain-joined,
 
 18
-00:01:05.991 --> 00:01:10.804
+00:01:01.178 --> 00:01:05.711
 and Learn's pattern for it keeps a stored
 domain password again; the program
 
 19
-00:01:10.804 --> 00:01:15.850
+00:01:05.711 --> 00:01:10.462
 allows domain-joined hosts only, and
 anything else needs a reviewed exception.
 
 20
-00:01:15.850 --> 00:01:19.613
+00:01:10.462 --> 00:01:13.693
+Migrate an account with no
+A E S keys to a D M S A,
+
+21
+00:01:13.693 --> 00:01:18.538
+and its tickets fail before the
+migration completes: check first.
+
+22
+00:01:18.538 --> 00:01:23.622
+Leave create-child rights on an O U in a
+domain with a Windows Server 2025 domain
+
+23
+00:01:23.622 --> 00:01:26.282
+controller, and whoever holds them could
+
+24
+00:01:26.282 --> 00:01:29.099
+create a D M S A and take
+over another account.
+
+25
+00:01:29.099 --> 00:01:32.505
 And a G M S A left behind
 when Active Directory retires
 
-21
-00:01:19.613 --> 00:01:23.520
+26
+00:01:32.505 --> 00:01:36.000
 loses its credential with
 the last domain controller.

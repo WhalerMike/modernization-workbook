@@ -1,109 +1,109 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.773
+00:00:00.100 --> 00:00:04.409
 The guide now carries a standard that
 every managed service account follows,
 
 2
-00:00:04.773 --> 00:00:08.462
+00:00:04.409 --> 00:00:07.775
 from request to retirement, with
 the same evidence each time.
 
 3
-00:00:08.462 --> 00:00:11.530
+00:00:07.775 --> 00:00:10.699
 It's the program's
 process, design guidance,
 
 4
-00:00:11.530 --> 00:00:16.263
+00:00:10.699 --> 00:00:15.287
 and its rule fits in one line:
 machines run the steps; people decide.
 
 5
-00:00:16.263 --> 00:00:20.619
+00:00:15.287 --> 00:00:19.192
 Every step a script can run, it
 runs: the request's checks, the plan,
 
 6
-00:00:20.619 --> 00:00:24.976
+00:00:19.192 --> 00:00:23.096
 the Active Directory writes, the
 re-read that closes the ticket,
 
 7
-00:00:24.976 --> 00:00:28.662
+00:00:23.096 --> 00:00:26.400
 the monitoring, the
 certifications and the evidence.
 
 8
-00:00:28.662 --> 00:00:31.785
+00:00:26.400 --> 00:00:29.405
 People decide, approve in
 SailPoint, accept risk,
 
 9
-00:00:31.785 --> 00:00:36.313
+00:00:29.405 --> 00:00:33.762
 and run the few steps that need Domain
 Admins or that delete something.
 
 10
-00:00:36.313 --> 00:00:37.000
+00:00:33.762 --> 00:00:34.476
 Why?
 
 11
-00:00:37.000 --> 00:00:42.016
+00:00:34.476 --> 00:00:39.268
 NIST special publication eight hundred
 fifty-three has enhancements written for it,
 
 12
-00:00:42.016 --> 00:00:43.853
+00:00:39.268 --> 00:00:41.023
 automated account management,
 
 13
-00:00:43.853 --> 00:00:47.950
+00:00:41.023 --> 00:00:44.938
 disabling accounts and automated
 audit, all in the Moderate baseline.
 
 14
-00:00:47.950 --> 00:00:52.812
+00:00:44.938 --> 00:00:49.425
 FedRAMP's indicators name automating
 account management and secret management.
 
 15
-00:00:52.812 --> 00:00:56.181
+00:00:49.425 --> 00:00:52.480
 CISA's Zero Trust Maturity
 Model makes automation
 
 16
-00:00:56.181 --> 00:00:59.237
+00:00:52.480 --> 00:00:55.250
 and orchestration a
 cross-cutting capability.
 
 17
-00:00:59.237 --> 00:01:03.649
+00:00:55.250 --> 00:00:59.370
 And a script leaves a record a person
 can't: the approved plan's hash,
 
 18
-00:01:03.649 --> 00:01:07.162
+00:00:59.370 --> 00:01:02.650
 the exact call, the re-read
 and a hashed evidence file.
 
 19
-00:01:07.162 --> 00:01:11.627
+00:01:02.650 --> 00:01:06.829
 The standard keeps automation's limits:
 approvals still come from people,
 
 20
-00:01:11.627 --> 00:01:16.239
+00:01:06.829 --> 00:01:11.146
 separation of duties keeps the approver,
 the pipeline's owner and the person
 
 21
-00:01:16.239 --> 00:01:20.850
+00:01:11.146 --> 00:01:15.462
 who deletes apart, and the pipeline's
 own identity gets the narrowest rights.
 
 22
-00:01:20.850 --> 00:01:24.530
+00:01:15.462 --> 00:01:19.080
 Automation supports a requirement;
 the assessor decides.

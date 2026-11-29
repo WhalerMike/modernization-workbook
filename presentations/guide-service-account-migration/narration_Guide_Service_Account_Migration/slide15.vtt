@@ -1,108 +1,137 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.579
+00:00:00.100 --> 00:00:03.563
 Migration C starts when the
 workload moves to Azure,
 
 2
-00:00:03.579 --> 00:00:08.750
+00:00:03.563 --> 00:00:08.637
 or gains a call to Graph or an Azure A P I,
 and only for what it reaches with OAuth.
 
 3
-00:00:08.750 --> 00:00:13.888
+00:00:08.637 --> 00:00:13.482
 Microsoft Learn's security best practices
 for application properties set the order:
 
 4
-00:00:13.888 --> 00:00:18.159
+00:00:13.482 --> 00:00:17.549
 a managed identity whenever possible;
 where the app doesn't run on Azure,
 
 5
-00:00:18.159 --> 00:00:22.067
+00:00:17.549 --> 00:00:21.271
 a platform that manages its own
 credentials, which is federation;
 
 6
-00:00:22.067 --> 00:00:25.902
+00:00:21.271 --> 00:00:24.925
 otherwise a certificate from a
 trusted certificate authority,
 
 7
-00:00:25.902 --> 00:00:28.725
+00:00:24.925 --> 00:00:27.613
 kept in a vault; and never
 a password credential.
 
 8
-00:00:28.725 --> 00:00:33.272
+00:00:27.613 --> 00:00:31.981
 C1: a workload moving to Azure gets
 a user-assigned managed identity,
 
 9
-00:00:33.272 --> 00:00:38.550
+00:00:31.981 --> 00:00:37.051
 created with the Azure C L I and given
 the narrowest role at the narrowest scope.
 
 10
-00:00:38.550 --> 00:00:41.713
+00:00:37.051 --> 00:00:39.938
 It outlives its resources,
 so it needs an owner.
 
 11
-00:00:41.713 --> 00:00:46.274
+00:00:39.938 --> 00:00:44.088
 C2: on an Arc-enabled server,
 use the server's own identity.
 
 12
-00:00:46.274 --> 00:00:50.561
+00:00:44.088 --> 00:00:47.927
 Learn says only local
 administrators and one local group
 
 13
-00:00:50.561 --> 00:00:54.312
+00:00:47.927 --> 00:00:51.287
 can request its tokens, so
 add the G M S A to that group.
 
 14
-00:00:54.312 --> 00:00:56.515
+00:00:51.287 --> 00:00:53.207
 C3: on a host with no Arc agent,
 
 15
-00:00:56.515 --> 00:01:01.400
+00:00:53.207 --> 00:00:57.463
 an app registration with a
 certificate, with two named owners.
 
 16
-00:01:01.400 --> 00:01:05.676
+00:00:57.463 --> 00:01:01.585
 C4: for C I C D or another
 cloud, a federated credential,
 
 17
-00:01:05.676 --> 00:01:10.150
+00:01:01.585 --> 00:01:05.900
 whose issuer, subject and
 audience must match exactly.
 
 18
-00:01:10.150 --> 00:01:15.462
+00:01:05.900 --> 00:01:08.796
+Each new identity carries
+the account's tags,
+
+19
+00:01:08.796 --> 00:01:11.457
+in the service principal's tags and notes,
+
+20
+00:01:11.457 --> 00:01:14.588
+or as Azure resource tags
+for a managed identity,
+
+21
+00:01:14.588 --> 00:01:18.815
+until a tenant check confirms custom
+security attributes in G C C;
+
+22
+00:01:18.815 --> 00:01:22.259
+and a user-assigned managed
+identity is named I D dash
+
+23
+00:01:22.259 --> 00:01:25.625
+the app's short name,
+environment, region and a number.
+
+24
+00:01:25.625 --> 00:01:31.287
 C5: after thirty days carrying traffic,
 retire what the cloud path replaced.
 
-19
-00:01:15.462 --> 00:01:20.678
+25
+00:01:31.287 --> 00:01:36.392
 Disable it, or, for a G M S A the workload
 no longer needs, record its retirement,
 
-20
-00:01:20.678 --> 00:01:23.539
+26
+00:01:36.392 --> 00:01:39.191
 and a person uninstalls it from its hosts
 
-21
-00:01:23.539 --> 00:01:26.651
+27
+00:01:39.191 --> 00:01:42.237
 before the decommission
 process deletes it.
 
-22
-00:01:26.651 --> 00:01:29.420
+28
+00:01:42.237 --> 00:01:44.662
 The code never uninstalls or deletes.

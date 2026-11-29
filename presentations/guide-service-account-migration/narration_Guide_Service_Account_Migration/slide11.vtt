@@ -1,119 +1,145 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.245
+00:00:00.100 --> 00:00:03.022
 Now the standard step by
 step, each with who runs it,
 
 2
-00:00:03.245 --> 00:00:06.050
+00:00:03.022 --> 00:00:05.587
 the control it supports
 and its indicators.
 
 3
-00:00:06.050 --> 00:00:08.050
-S1: the owner asks.
+00:00:05.587 --> 00:00:08.778
+S1: the owner asks, and the
+form and a workflow refuse
 
 4
-00:00:08.050 --> 00:00:12.567
+00:00:08.778 --> 00:00:12.250
+a request that breaks a rule
+before an approver sees it.
+
+5
+00:00:12.250 --> 00:00:16.355
 Once SailPoint approves, the developer
 workbook's Chapter 12 checks every
 
-5
-00:00:12.567 --> 00:00:17.375
+6
+00:00:16.355 --> 00:00:20.725
 field of the approved request against
 the standard, before anything is created.
 
-6
-00:00:17.375 --> 00:00:20.513
+7
+00:00:20.725 --> 00:00:23.575
 S2: the decision path gives the target.
 
-7
-00:00:20.513 --> 00:00:25.069
+8
+00:00:23.575 --> 00:00:27.671
 S3: SailPoint approves, and
 ServiceNow opens the change record;
 
-8
-00:00:25.069 --> 00:00:28.924
+9
+00:00:27.671 --> 00:00:31.137
 ServiceNow records the change
 and never approves it.
 
-9
-00:00:28.924 --> 00:00:34.319
+10
+00:00:31.137 --> 00:00:36.011
 S4: the pipeline runs the approved plan
 and creates the G M S A to the standard;
 
-10
-00:00:34.319 --> 00:00:37.625
+11
+00:00:36.011 --> 00:00:38.999
 that supports automated
 account management.
 
-11
-00:00:37.625 --> 00:00:43.662
+12
+00:00:38.999 --> 00:00:44.588
 S5: each host installs and tests it, and
 Group Policy limits log on as a service.
 
-12
-00:00:43.662 --> 00:00:48.825
+13
+00:00:44.588 --> 00:00:49.525
 S6: SailPoint aggregates it, and
 the ticket closes only on a re-read.
 
-13
-00:00:48.825 --> 00:00:53.428
+14
+00:00:49.525 --> 00:00:53.565
 S7: scheduled runs watch it
 with Defender for Identity;
 
-14
-00:00:53.428 --> 00:00:56.088
+15
+00:00:53.565 --> 00:00:55.900
 a G M S A nobody asked for is drift.
 
-15
-00:00:56.088 --> 00:00:58.625
+16
+00:00:55.900 --> 00:00:58.462
 S8: the two owners certify it.
 
-16
-00:00:58.625 --> 00:01:01.648
+17
+00:00:58.462 --> 00:01:01.352
 S9: an owner's departure
 starts a transfer;
 
-17
-00:01:01.648 --> 00:01:05.737
+18
+00:01:01.352 --> 00:01:05.262
 an orphan is disabled, then
 has thirty days to be claimed.
 
-18
-00:01:05.737 --> 00:01:11.419
+19
+00:01:05.262 --> 00:01:10.312
 S10: after the parallel run the pipeline
 disables the old account and moves it to
 
-19
-00:01:11.419 --> 00:01:14.777
+20
+00:01:10.312 --> 00:01:13.295
 the holding O U; after
 ninety days with no sign-in,
 
-20
-00:01:14.777 --> 00:01:17.274
+21
+00:01:13.295 --> 00:01:15.513
 a person uninstalls and deletes it.
 
-21
-00:01:17.274 --> 00:01:20.761
+22
+00:01:15.513 --> 00:01:18.898
 An account a D M S A
 superseded is the exception:
 
-22
-00:01:20.761 --> 00:01:23.788
+23
+00:01:18.898 --> 00:01:21.838
 it stays disabled, and it's never deleted.
 
-23
-00:01:23.788 --> 00:01:27.412
+24
+00:01:21.838 --> 00:01:25.175
 S11: when the workload moves, Migration C.
 
-24
-00:01:27.412 --> 00:01:31.705
+25
+00:01:25.175 --> 00:01:28.309
+S12: any change after
+that, a host, an S P N,
+
+26
+00:01:28.309 --> 00:01:33.163
+the risk tier or the end date,
+goes through a change request.
+
+27
+00:01:33.163 --> 00:01:39.175
+SailPoint approves it, Chapter 6's change
+plan makes it, and the pipeline sends
+
+28
+00:01:39.175 --> 00:01:44.625
+a G M S A's writes under decision W D one
+eighty-five; a person sends a D M S A's.
+
+29
+00:01:44.625 --> 00:01:48.755
 Two things aren't verified yet:
 ServiceNow's Active Directory spoke,
 
-25
-00:01:31.705 --> 00:01:36.670
+30
+00:01:48.755 --> 00:01:53.500
 so ServiceNow records and the plan writes,
 and SailPoint's export field names.

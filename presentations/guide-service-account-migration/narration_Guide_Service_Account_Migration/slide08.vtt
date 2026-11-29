@@ -59,70 +59,131 @@ sets its retriever group, and disables
 and moves a superseded account.
 
 13
-00:00:40.150 --> 00:00:44.413
-It never runs a D M S A step,
-an uninstall or a delete.
+00:00:40.150 --> 00:00:44.978
+For a change to a G M S A, decision
+W D one eighty-five gives it three
 
 14
-00:00:44.413 --> 00:00:48.270
+00:00:44.978 --> 00:00:50.363
+narrow writes: the members of its
+retriever group, its S P Ns, and its tags.
+
+15
+00:00:50.363 --> 00:00:55.512
+It never runs a D M S A step or
+change, an uninstall or a delete.
+
+16
+00:00:55.512 --> 00:00:59.735
 Those are a person's: a Domain
 Admin runs the D M S A steps,
 
-15
-00:00:48.270 --> 00:00:50.900
+17
+00:00:59.735 --> 00:01:05.013
+a person sends a D M S A's changes,
 and a person uninstalls and deletes.
 
-16
-00:00:50.900 --> 00:00:54.375
+18
+00:01:05.013 --> 00:01:08.488
 No person clicks through a portal
 to do what the pipeline does.
 
-17
-00:00:54.375 --> 00:00:58.995
+19
+00:01:08.488 --> 00:01:13.107
 CyberArk keeps the old account's password
 in its vault until the account is deleted,
 
-18
-00:00:58.995 --> 00:01:02.945
+20
+00:01:13.107 --> 00:01:17.057
 and an account kept on Kerberos until
 its end date; when a workload moves,
 
-19
-00:01:02.945 --> 00:01:06.762
+21
+00:01:17.057 --> 00:01:20.874
 its service comes off the vaulted
 account's usages in the same change.
 
-20
-00:01:06.762 --> 00:01:09.485
+22
+00:01:20.874 --> 00:01:23.597
 CyberArk never holds a
 G M S A or a D M S A,
 
-21
-00:01:09.485 --> 00:01:15.563
+23
+00:01:23.597 --> 00:01:29.675
 because Active Directory manages their
 passwords and no person ever knows them.
 
-22
-00:01:15.563 --> 00:01:20.085
-The pipeline's own identity, G M S A
-dash M S A pipe, is itself a G M S A,
-
-23
-00:01:20.085 --> 00:01:25.052
-with only the rights its calls need:
-membership of the creator group,
-
 24
-00:01:25.052 --> 00:01:30.728
+00:01:29.675 --> 00:01:33.646
+The pipeline's own identity,
+G M S A dash M S A pipe,
+
+25
+00:01:33.646 --> 00:01:38.663
+is itself a G M S A, but it doesn't
+sit in the service-account O U.
+
+26
+00:01:38.663 --> 00:01:42.405
+It and its hosts' group sit in a
+Tier 0 O U, with the assessment
+
+27
+00:01:42.405 --> 00:01:46.850
+account's and the help desk request
+pipeline's G M S As and their groups.
+
+28
+00:01:46.850 --> 00:01:50.447
+A Tier 0 administrator changes
+those six objects by hand,
+
+29
+00:01:50.447 --> 00:01:55.040
+the pipeline has no permission there,
+and it never writes its own account,
+
+30
+00:01:55.040 --> 00:01:58.637
+under decisions W D one
+eighty-seven and one eighty-eight.
+
+31
+00:01:58.637 --> 00:02:02.171
+Otherwise its member right could
+add a computer to its own group,
+
+32
+00:02:02.171 --> 00:02:06.171
+and that computer could read its
+password; Microsoft Learn's enterprise
+
+33
+00:02:06.171 --> 00:02:09.638
+access model keeps a lower plane
+from controlling a higher one.
+
+34
+00:02:09.638 --> 00:02:14.334
+Its rights are only the ones its calls
+need: membership of the creator group,
+
+35
+00:02:14.334 --> 00:02:19.182
 D L G M S A Creators, write of the retriever
 attribute on the accounts it creates,
 
-25
-00:01:30.728 --> 00:01:35.074
-and disable and move into the
-holding organizational unit.
+36
+00:02:19.182 --> 00:02:22.667
+disable and move into the
+holding organizational unit,
 
-26
-00:01:35.074 --> 00:01:38.690
+37
+00:02:22.667 --> 00:02:26.000
+and decision W D one
+eighty-five's three change writes.
+
+38
+00:02:26.000 --> 00:02:29.620
 It has two owners, a sponsor
 and its own certification.

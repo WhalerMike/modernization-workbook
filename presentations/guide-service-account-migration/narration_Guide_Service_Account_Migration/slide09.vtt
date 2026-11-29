@@ -1,103 +1,180 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.025
+00:00:00.100 --> 00:00:01.288
 The settings.
 
 2
-00:00:01.025 --> 00:00:05.304
+00:00:01.288 --> 00:00:04.746
 A G M S A is named G M S A dash
 and the system's short name,
 
 3
-00:00:05.304 --> 00:00:09.787
+00:00:04.746 --> 00:00:10.176
+with a role from the role list only where
+one system needs more than one account:
+
+4
+00:00:10.176 --> 00:00:12.849
+lowercase letters, digits and hyphens,
+
+5
+00:00:12.849 --> 00:00:16.525
 fifteen characters or fewer
 and unique in the forest.
 
-4
-00:00:09.787 --> 00:00:13.475
+6
+00:00:16.525 --> 00:00:19.987
 It lives in a dedicated
 service-account organizational unit.
 
-5
-00:00:13.475 --> 00:00:18.784
+7
+00:00:19.987 --> 00:00:24.835
 Learn's Entra page says G M S As belong in
 the Managed Service Accounts container,
 
-6
-00:00:18.784 --> 00:00:23.611
+8
+00:00:24.835 --> 00:00:29.242
 but the cmdlet takes any O U, and the
 program's own O U keeps the create right,
 
-7
-00:00:23.611 --> 00:00:27.713
+9
+00:00:29.242 --> 00:00:32.988
 Group Policy and SailPoint's
 scope on service accounts alone.
 
-8
-00:00:27.713 --> 00:00:32.512
+10
+00:00:32.988 --> 00:00:37.399
 Only the creator group may create one,
 and the pipeline is its only member.
 
-9
-00:00:32.512 --> 00:00:36.750
+11
+00:00:37.399 --> 00:00:41.413
 One domain local group of the workload's
 hosts retrieves its password.
 
-10
-00:00:36.750 --> 00:00:39.862
-A E S two-fifty-six only; thirty days,
-
-11
-00:00:39.862 --> 00:00:43.975
-stated at creation;
-outbound-only with no S P N.
-
 12
-00:00:43.975 --> 00:00:47.921
+00:00:41.413 --> 00:00:45.648
+A E S two-fifty-six only; thirty
+days, stated at creation;
+
+13
+00:00:45.648 --> 00:00:50.075
+only the S P Ns on the request,
+and outbound-only with none.
+
+14
+00:00:50.075 --> 00:00:54.200
+Its description carries the seven
+tags, with the request and change.
+
+15
+00:00:54.200 --> 00:00:57.976
 Two owners and a federal-employee
 sponsor, no privileged group,
 
-13
-00:00:47.921 --> 00:00:51.488
+16
+00:00:57.976 --> 00:01:01.388
 and a SailPoint certification
 on the risk tier's cadence.
 
-14
-00:00:51.488 --> 00:00:56.367
+17
+00:01:01.388 --> 00:01:06.004
 A disabled account waits ninety days, with
 no sign-in seen, before it's deleted;
 
-15
-00:00:56.367 --> 00:01:00.937
+18
+00:01:06.004 --> 00:01:10.326
 Defender for Identity's stale-account
 assessment uses ninety days too.
 
-16
-00:01:00.937 --> 00:01:05.738
-Setup happens once: the K D S root
-key, the two O Us, then a Domain Admin
+19
+00:01:10.326 --> 00:01:13.838
+An account a D M S A
+superseded is never deleted.
 
-17
-00:01:05.738 --> 00:01:10.894
-creates the creator group and delegates
-the create right with D S A C L S.
+20
+00:01:13.838 --> 00:01:17.908
+Each setting is the program's decision;
+an agency that hasn't made them its
 
-18
-00:01:10.894 --> 00:01:13.471
+21
+00:01:17.908 --> 00:01:22.250
+own takes them first with the request
+pack's forest readiness decision paper.
+
+22
+00:01:22.250 --> 00:01:24.737
+Setup happens once, in seven steps.
+
+23
+00:01:24.737 --> 00:01:26.525
+The K D S root key.
+
+24
+00:01:26.525 --> 00:01:31.721
+Four O Us: for service accounts, the
+holding O U, the applications' retriever
+
+25
+00:01:31.721 --> 00:01:36.150
+groups, and a Tier 0 O U of its own,
+never inside or above the others.
+
+26
+00:01:36.150 --> 00:01:39.144
+Then a Domain Admin
+creates the creator group
+
+27
+00:01:39.144 --> 00:01:41.980
+and delegates the create
+right with D S A C L S.
+
+28
+00:01:41.980 --> 00:01:44.265
 Learn gives no delegation command,
 
-19
-00:01:13.471 --> 00:01:16.938
+29
+00:01:44.265 --> 00:01:47.338
 so run it in the test domain
 first and confirm it.
 
-20
-00:01:16.938 --> 00:01:20.361
-Then the pipeline's own G
-M S A, SailPoint's Active
+30
+00:01:47.338 --> 00:01:53.008
+A Tier 0 administrator creates the pipeline's
+own G M S A by hand in the Tier 0 O U,
 
-21
-00:01:20.361 --> 00:01:24.820
-Directory source scoped to the
-O U, and Defender for Identity.
+31
+00:01:53.008 --> 00:01:58.138
+with its hosts' group, and the assessment
+and help desk G M S As beside it.
+
+32
+00:01:58.138 --> 00:02:02.900
+A Domain Admin moves the applications'
+retriever groups into their O U and grants
+
+33
+00:02:02.900 --> 00:02:06.952
+the pipeline its three change rights,
+one write of one attribute each,
+
+34
+00:02:06.952 --> 00:02:09.653
+scoped by schema G U I D,
+then reads them back and
+
+35
+00:02:09.653 --> 00:02:12.851
+checks that the pipeline holds
+nothing in the Tier 0 O U.
+
+36
+00:02:12.851 --> 00:02:15.444
+Then SailPoint's Active Directory source,
+
+37
+00:02:15.444 --> 00:02:18.050
+scoped to the O U, and
+Defender for Identity.
