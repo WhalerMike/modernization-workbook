@@ -1,72 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.100
+00:00:00.100 --> 00:00:01.213
 Who's involved?
 
 2
-00:00:01.100 --> 00:00:02.838
+00:00:01.213 --> 00:00:02.951
 Developers build the code.
 
 3
-00:00:02.838 --> 00:00:07.310
+00:00:02.951 --> 00:00:07.213
 Server and directory engineers own
 the pipeline that runs the write path,
 
 4
-00:00:07.310 --> 00:00:10.537
+00:00:07.213 --> 00:00:10.288
 run its delegated account
 steps, and change the hosts.
 
 5
-00:00:10.537 --> 00:00:15.328
+00:00:10.288 --> 00:00:14.563
 Application owners name each service
 principal name's owner and end date,
 
 6
-00:00:15.328 --> 00:00:18.549
+00:00:14.563 --> 00:00:17.437
 and the security officer
 reviews the island list.
 
 7
-00:00:18.549 --> 00:00:21.756
+00:00:17.437 --> 00:00:20.193
 The read task holds no
 domain administration,
 
 8
-00:00:21.756 --> 00:00:25.300
+00:00:20.193 --> 00:00:23.238
 just a narrow delegated read
 of the root key's dates.
 
 9
-00:00:25.300 --> 00:00:26.875
-The write task is split.
+00:00:23.238 --> 00:00:28.390
+The pipeline's own account holds only
+delegated rights: create group accounts,
 
 10
-00:00:26.875 --> 00:00:31.991
-The pipeline's own group managed service
-account holds only delegated rights on the
+00:00:28.390 --> 00:00:33.145
+set their retrievers, disable and move
+old ones, and, under decision W D one
 
 11
-00:00:31.991 --> 00:00:34.768
-service account O Us, to
-create group accounts,
+00:00:33.145 --> 00:00:38.138
+eighty-five, change a group account's
+hosts, service principal names and tags.
 
 12
-00:00:34.768 --> 00:00:37.838
-set their retrievers, and
-disable and move old ones.
+00:00:38.138 --> 00:00:41.173
+It's in no privileged group,
+and it sits in a Tier 0 O U
 
 13
-00:00:37.838 --> 00:00:39.562
-It's in no privileged group.
+00:00:41.173 --> 00:00:44.800
+where it has no permission, so
+it can't change its own account.
 
 14
-00:00:39.562 --> 00:00:43.788
-The delegated account steps need
-Domain Admins under Learn's procedure,
-
-15
-00:00:43.788 --> 00:00:47.160
-so they stay with a person, on
-a plan someone else approved.
+00:00:44.800 --> 00:00:49.130
+The delegated account steps need Domain
+Admins, so they stay with a person.

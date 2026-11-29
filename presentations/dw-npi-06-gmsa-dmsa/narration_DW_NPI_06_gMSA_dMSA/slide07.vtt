@@ -1,72 +1,72 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.375
+00:00:00.100 --> 00:00:01.650
 So what does the code add?
 
 2
-00:00:01.375 --> 00:00:04.544
-A module, two entry scripts
-kept strictly apart,
+00:00:01.650 --> 00:00:03.959
+A module, two entry scripts kept apart,
 
 3
-00:00:04.544 --> 00:00:09.338
+00:00:03.959 --> 00:00:08.450
 one that only reads and one that writes,
 and its own list of allowed calls.
 
 4
-00:00:09.338 --> 00:00:13.181
+00:00:08.450 --> 00:00:12.057
 It builds on Chapter 1's register
 and Chapter 3's decisions,
 
 5
-00:00:13.181 --> 00:00:16.063
+00:00:12.057 --> 00:00:14.762
 and refuses either if
 its hash doesn't match.
 
 6
-00:00:16.063 --> 00:00:17.949
+00:00:14.762 --> 00:00:16.537
 Then four reviewed files.
 
 7
-00:00:17.949 --> 00:00:22.609
+00:00:16.537 --> 00:00:21.030
 The first gives each re-platformed
 account's new account, workload and hosts,
 
 8
-00:00:22.609 --> 00:00:27.195
-and the SailPoint request and ServiceNow
-change that approved its writes;
+00:00:21.030 --> 00:00:24.239
+and the SailPoint request
+and ServiceNow change that
 
 9
-00:00:27.195 --> 00:00:30.375
-Chapter 12 writes these
-rows for approved requests.
+00:00:24.239 --> 00:00:27.163
+approved its writes; Chapter
+12 writes these rows.
 
 10
-00:00:30.375 --> 00:00:33.525
+00:00:27.163 --> 00:00:30.150
 The second says who may
 fetch each managed password.
 
 11
-00:00:33.525 --> 00:00:38.406
-The third is the forest's account standard:
-the service account O U, the holding
+00:00:30.150 --> 00:00:34.861
+The third is the forest's account
+standard: the O Us, the creator group,
 
 12
-00:00:38.406 --> 00:00:43.287
-O U, the creator group, the retriever
-group pattern and the thirty-day interval.
+00:00:34.861 --> 00:00:38.814
+the retriever group pattern,
+the thirty-day interval, and,
 
 13
-00:00:43.287 --> 00:00:45.850
-The fourth is the one program dates file.
+00:00:38.814 --> 00:00:42.263
+optionally, the Tier 0 O U,
+which no plan may write to.
 
 14
-00:00:45.850 --> 00:00:49.240
-The end state has no default:
-if the decision is missing,
+00:00:42.263 --> 00:00:44.825
+The fourth is the one program dates file.
 
 15
-00:00:49.240 --> 00:00:51.480
-the run stops rather than guessing.
+00:00:44.825 --> 00:00:49.130
+The end state has no default: if the
+decision is missing, the run stops.

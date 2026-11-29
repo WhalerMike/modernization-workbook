@@ -56,7 +56,7 @@ NTLMv1 found by the authentication audit or Phase A traffic analysis is a critic
 
 ## NTLMv2: the program's 2027-04-01 backstop
 
-NTLMv2 is what most SQL Server NTLM traffic in a modern estate uses. Phase B restricts it to documented exception lists; Phase C disables it at the 2027-04-01 hard cutover, the program's own backstop. That is a program decision, not a Microsoft deadline: Microsoft's stated plan is to disable network NTLM by default, not remove it, in the next major Windows release, subject to change.[^c14-plan] SQL Server NTLMv2 connections must move before that date either to Kerberos, as an interim posture, or to Entra ID OAuth 2.0 authentication, the final destination.
+NTLMv2 is what most SQL Server NTLM traffic in a modern estate uses. Phase B restricts it to documented exception lists; Phase C disables it at the 2027-04-01 hard cutover, the workbook's recommended backstop. That date is the workbook's recommendation, not a Microsoft deadline: Microsoft's stated plan is to disable network NTLM by default, not remove it, in the next major Windows release, subject to change.[^c14-plan] SQL Server NTLMv2 connections must move before that date either to Kerberos, as an interim posture, or to Entra ID OAuth 2.0 authentication, the final destination.
 
 Cloud Kerberos trust, which the Kerberos/NTLM-elimination program deploys for Windows Hello for Business, helps the interim posture on Entra-joined clients: the client gets a partial ticket-granting ticket from Entra ID and exchanges it with an on-premises domain controller for a full one, which it then uses for resources such as SQL Server.[^c14-entra-kerberos] It doesn't remove the domain controller from the path, which matters for Pattern Two below.
 

@@ -1,6 +1,6 @@
-# The workbook's decision register: one entry per decision the workbook's editor has made
-# about the workbook's content, method and design, oldest first, from the repository's first
-# pull request on. scripts/decisions/build.py turns it into docs/about/decision-register.md.
+# The workbook's decision register: one entry per recommendation the workbook makes for an
+# agency (the agency that adopts it decides), and per editorial choice about the site itself,
+# oldest first, from the repository's first pull request on. scripts/decisions/build.py turns it into docs/about/decision-register.md.
 #
 # Add a decision: append an entry with the next WD number, then run the build script.
 # Change a decision: add a new entry and set the old one to `status: superseded` with
@@ -12,14 +12,14 @@
 #   plan          optional: a project plan decision point it settles, as <plan slug>/<ID>
 #   question      the question, in one sentence
 #   options       the options considered
-#   choice        what was chosen
+#   choice        what the workbook recommends
 #   rationale     why, as recorded; "Not stated in the PR" where the record gives no reason
 #   basis         requirement (an external federal requirement), microsoft-learn, or
 #                 workbook-design (the workbook's own judgment)
 #   sources       original external sources, as {title, url}
 #   pages         repository paths of the main pages it shaped (an #anchor is allowed)
 #   prs           the pull requests that made or applied it
-#   status        settled | challenged | superseded
+#   status        recommended | challenged | superseded | proposed
 #   superseded_by, challenges, note: as above
 
 - id: WD-001
@@ -32,7 +32,7 @@
   sources: []
   pages: [CONTRIBUTING.md, docs/about/sources-and-verification.md]
   prs: [7, 8]
-  status: settled
+  status: recommended
 
 - id: WD-002
   date: 2026-10-18
@@ -44,7 +44,7 @@
   sources: []
   pages: [scripts/build_bundles.py, scripts/bundle-filter.lua, docs/downloads.md]
   prs: [9, 10, 12, 16, 44]
-  status: settled
+  status: recommended
 
 - id: WD-003
   date: 2026-10-18
@@ -56,7 +56,7 @@
   sources: []
   pages: [docs/books/index.md, docs/books/b03-hr-identity/index.md]
   prs: [11, 13, 15, 25]
-  status: settled
+  status: recommended
 
 - id: WD-004
   date: 2026-10-18
@@ -86,7 +86,7 @@
   - {title: 'Microsoft Learn, Azure compliance offering for FedRAMP', url: 'https://learn.microsoft.com/azure/compliance/offerings/offering-fedramp'}
   pages: [docs/books/b06-data-platform/index.md, docs/books/b04-access/index.md]
   prs: [17]
-  status: settled
+  status: recommended
 
 - id: WD-006
   date: 2026-10-18
@@ -98,7 +98,7 @@
   sources: []
   pages: [docs/images/diagrams/README.md, scripts/diagrams/render.py]
   prs: [18, 29, 32, 35, 37]
-  status: settled
+  status: recommended
 
 - id: WD-007
   date: 2026-10-18
@@ -112,7 +112,7 @@
   - {title: 'Microsoft Learn, Entra-only authentication with Azure SQL', url: 'https://learn.microsoft.com/en-us/azure/azure-sql/database/authentication-azure-ad-only-authentication?view=azuresql'}
   pages: [docs/books/b06-data-platform/index.md]
   prs: [20]
-  status: settled
+  status: recommended
 
 - id: WD-008
   date: 2026-10-18
@@ -124,7 +124,7 @@
   sources: ['https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf', 'https://csrc.nist.gov/pubs/sp/800/207/final']
   pages: [docs/about/sources-and-verification.md, docs/books/_book-writer-brief.md]
   prs: [22, 26, 38, 40]
-  status: settled
+  status: recommended
 
 - id: WD-009
   date: 2026-10-18
@@ -136,7 +136,7 @@
   sources: []
   pages: [docs/books/b06-data-platform/index.md, docs/books/b08-ddi/index.md]
   prs: [24, 41, 65]
-  status: settled
+  status: recommended
 
 - id: WD-010
   date: 2026-10-18
@@ -148,7 +148,7 @@
   sources: []
   pages: [docs/books/b01-transformation-arc/index.md, docs/books/b08-ddi/index.md]
   prs: [24, 28, 41]
-  status: settled
+  status: recommended
 
 - id: WD-011
   date: 2026-10-18
@@ -160,7 +160,7 @@
   sources: []
   pages: [docs/books/b01-transformation-arc/index.md, docs/books/b08-ddi/index.md]
   prs: [24, 28, 41]
-  status: settled
+  status: recommended
 
 - id: WD-012
   date: 2026-10-18
@@ -172,7 +172,7 @@
   sources: []
   pages: [scripts/redirects.yml, docs/books/b02-identity/index.md, docs/books/b07-pki/index.md]
   prs: [25, 54, 56, 58]
-  status: settled
+  status: recommended
 
 - id: WD-013
   date: 2026-10-18
@@ -184,7 +184,7 @@
   sources: []
   pages: [docs/books/b01-transformation-arc/index.md, docs/books/b06-data-platform/index.md]
   prs: [31, 36]
-  status: settled
+  status: recommended
 
 - id: WD-014
   date: 2026-10-19
@@ -197,7 +197,7 @@
   - {title: 'Microsoft Learn, What''s new in Windows Server 2025', url: 'https://learn.microsoft.com/windows-server/get-started/whats-new-windows-server-2025'}
   pages: [docs/books/b01-transformation-arc/index.md, docs/books/b02-identity/index.md, docs/books/b08-ddi/index.md]
   prs: [23, 26, 39, 75]
-  status: settled
+  status: recommended
 
 - id: WD-015
   date: 2026-10-19
@@ -211,7 +211,7 @@
   - {title: 'Microsoft Learn, Lifecycle Workflows tasks and definitions', url: 'https://learn.microsoft.com/en-us/entra/id-governance/lifecycle-workflow-tasks'}
   pages: [docs/books/b03-hr-identity/08-joiner-mover-leaver.md, docs/books/b03-hr-identity/appendix-a-lifecycle-rules.md]
   prs: [33, 43, 58]
-  status: settled
+  status: recommended
 
 - id: WD-016
   date: 2026-10-19
@@ -223,7 +223,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/06-canonical-attribute-schema.md, docs/books/b03-hr-identity/index.md]
   prs: [43, 49, 53]
-  status: settled
+  status: recommended
 
 - id: WD-017
   date: 2026-10-19
@@ -235,7 +235,7 @@
   sources: ['https://learn.microsoft.com/en-us/entra/identity/app-provisioning/plan-cloud-hr-provision']
   pages: [docs/books/b03-hr-identity/index.md, docs/books/b03-hr-identity/04-attribute-authority.md]
   prs: [45, 46, 48]
-  status: settled
+  status: recommended
 
 - id: WD-018
   date: 2026-10-20
@@ -247,7 +247,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/index.md, docs/books/b03-hr-identity/appendix-c-acceptance-and-cutover.md]
   prs: [43, 62, 64, 66]
-  status: settled
+  status: recommended
 
 - id: WD-019
   date: 2026-10-20
@@ -259,7 +259,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/index.md, docs/books/b03-hr-identity/04-attribute-authority.md]
   prs: [45, 53, 55]
-  status: settled
+  status: recommended
 
 - id: WD-020
   date: 2026-10-20
@@ -271,7 +271,7 @@
   sources: []
   pages: [CONTRIBUTING.md, docs/presentations/index.md, docs/books/b03-hr-identity/index.md]
   prs: [49, 52, 58]
-  status: settled
+  status: recommended
 
 - id: WD-021
   date: 2026-10-20
@@ -296,7 +296,7 @@
   sources: []
   pages: [docs/about/sources-and-verification.md, docs/books/b04-access/index.md, docs/books/b05-devices/index.md]
   prs: [56, 58, 59, 60, 61, 63, 65, 71, 75]
-  status: settled
+  status: recommended
 
 - id: WD-023
   date: 2026-10-20
@@ -308,7 +308,7 @@
   sources: []
   pages: [docs/books/index.md, docs/books/b02-identity/index.md, docs/books/b09-network/index.md, docs/books/b00-orientation/index.md]
   prs: [56, 58, 59, 60, 61, 63, 65, 71, 75, 79, 80, 85]
-  status: settled
+  status: recommended
 
 - id: WD-024
   date: 2026-10-20
@@ -322,7 +322,7 @@
   - {title: 'Microsoft Learn, Administrative units in Microsoft Entra ID', url: 'https://learn.microsoft.com/entra/identity/role-based-access-control/administrative-units'}
   pages: [docs/books/b02-identity/05-delegation-without-ous.md, docs/books/b01-transformation-arc/index.md]
   prs: [56, 75]
-  status: settled
+  status: recommended
 
 - id: WD-025
   date: 2026-10-20
@@ -334,7 +334,7 @@
   sources: []
   pages: [docs/books/b02-identity/07-read-only-discovery.md, docs/books/b07-pki/03-hardening-what-stays.md]
   prs: [56, 63]
-  status: settled
+  status: recommended
 
 - id: WD-026
   date: 2026-10-20
@@ -349,7 +349,7 @@
   - {title: 'CISA, ScubaGear Microsoft Entra ID secure configuration baseline', url: 'https://github.com/cisagov/ScubaGear/blob/main/PowerShell/ScubaGear/baselines/aad.md'}
   pages: [docs/books/b04-access/07-the-conditional-access-policy-library.md, docs/books/b04-access/appendix-a-conditional-access-templates.md]
   prs: [59]
-  status: settled
+  status: recommended
 
 - id: WD-027
   date: 2026-10-20
@@ -361,7 +361,7 @@
   sources: []
   pages: [docs/books/b06-data-platform/index.md, docs/books/b05-devices/index.md, docs/books/guides/service-account-migration.md, docs/books/guides/non-person-identity-zero-trust-sase.md]
   prs: [60, 61]
-  status: settled
+  status: recommended
 
 - id: WD-028
   date: 2026-10-20
@@ -374,7 +374,7 @@
   - {title: 'Microsoft Learn, SQL Server enabled by Azure Arc overview', url: 'https://learn.microsoft.com/sql/sql-server/azure-arc/overview'}
   pages: [docs/books/b06-data-platform/index.md]
   prs: [61]
-  status: settled
+  status: recommended
 
 - id: WD-029
   date: 2026-10-20
@@ -386,7 +386,7 @@
   sources: []
   pages: [docs/books/b07-pki/index.md, docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md]
   prs: [63]
-  status: settled
+  status: recommended
 
 - id: WD-030
   date: 2026-10-21
@@ -398,7 +398,7 @@
   sources: []
   pages: [docs/books/index.md, docs/presentations/index.md]
   prs: [5, 68, 69, 85]
-  status: settled
+  status: recommended
 
 - id: WD-031
   date: 2026-10-21
@@ -410,7 +410,7 @@
   sources: []
   pages: [docs/books/index.md, docs/presentations/index.md]
   prs: [67]
-  status: settled
+  status: recommended
 
 - id: WD-032
   date: 2026-10-21
@@ -424,7 +424,7 @@
   - {title: 'OMB, M-21-31 investigative and remediation capabilities', url: 'https://www.whitehouse.gov/wp-content/uploads/2021/08/M-21-31-Improving-the-Federal-Governments-Investigative-and-Remediation-Capabilities-Related-to-Cybersecurity-Incidents.pdf'}
   pages: [docs/books/b08-ddi/index.md, docs/books/b09-network/index.md, docs/books/b02-identity/index.md]
   prs: [70, 71, 75]
-  status: settled
+  status: recommended
 
 - id: WD-033
   date: 2026-10-21
@@ -438,7 +438,7 @@
   - {title: 'W3C, Web Content Accessibility Guidelines 2.1', url: 'https://www.w3.org/TR/WCAG21/'}
   pages: [docs/presentations/index.md]
   prs: [74, 81]
-  status: settled
+  status: recommended
 
 - id: WD-034
   date: 2026-10-21
@@ -450,7 +450,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/06-canonical-attribute-schema.md, docs/books/b04-access/index.md]
   prs: [76]
-  status: settled
+  status: recommended
 
 - id: WD-035
   date: 2026-10-21
@@ -463,7 +463,7 @@
   - {title: 'W3C, Web Content Accessibility Guidelines 2.1', url: 'https://www.w3.org/TR/WCAG21/'}
   pages: [docs/books/index.md, docs/presentations/index.md]
   prs: [82]
-  status: settled
+  status: recommended
 
 - id: WD-036
   date: 2026-10-21
@@ -475,7 +475,7 @@
   sources: []
   pages: [scripts/bundle-filter.lua, docs/books/index.md]
   prs: [83]
-  status: settled
+  status: recommended
 
 - id: WD-037
   date: 2026-10-21
@@ -487,7 +487,7 @@
   sources: []
   pages: [docs/books/guides/effective-meetings.md, docs/books/index.md]
   prs: [86]
-  status: settled
+  status: recommended
 
 - id: WD-038
   date: 2026-10-21
@@ -499,7 +499,7 @@
   sources: []
   pages: [docs/about/sources-and-verification.md, docs/books/b00-orientation/index.md]
   prs: [87, 89, 106]
-  status: settled
+  status: recommended
 
 - id: WD-039
   date: 2026-10-21
@@ -511,7 +511,7 @@
   sources: []
   pages: [docs/books/b00-orientation/02-how-to-use-this-workbook.md, docs/books/b01-transformation-arc/index.md]
   prs: [87]
-  status: settled
+  status: recommended
 
 - id: WD-040
   date: 2026-10-21
@@ -523,7 +523,7 @@
   sources: []
   pages: [docs/books/b14-compliance/06-contingency-and-continuity.md, docs/books/b15-day2-operations/03-intake-triage-and-routing.md, docs/books/b14-compliance/10-who-owns-compliance.md]
   prs: [87, 99, 101, 103]
-  status: settled
+  status: recommended
 
 - id: WD-041
   date: 2026-10-21
@@ -548,7 +548,7 @@
   sources: []
   pages: [docs/about/archive.md, docs/books/b12-security-operations/index.md]
   prs: [91, 102, 104]
-  status: settled
+  status: recommended
 
 - id: WD-043
   date: 2026-10-21
@@ -563,7 +563,7 @@
   - {title: 'FedRAMP, NTC-0014 response to BOD 26-04', url: 'https://www.fedramp.gov/notices/0014/'}
   pages: [docs/books/b12-security-operations/06-vulnerability-management.md, docs/books/b15-day2-operations/02-day-two-is-where-compliance-lives.md, docs/books/b13-governance/10-ticket-to-machine.md]
   prs: [91, 96, 97, 100]
-  status: settled
+  status: recommended
 
 - id: WD-044
   date: 2026-10-21
@@ -575,7 +575,7 @@
   sources: []
   pages: [scripts/source_watch/README.md, .github/workflows/source-watch.yml, docs/about/sources-and-verification.md]
   prs: [92, 95, 161]
-  status: settled
+  status: recommended
 
 - id: WD-045
   date: 2026-10-21
@@ -589,7 +589,7 @@
   - {title: 'Microsoft Learn, Plan a Conditional Access deployment', url: 'https://learn.microsoft.com/entra/identity/conditional-access/plan-conditional-access'}
   pages: [docs/books/b16-people/06-vendor-training-and-labs.md, docs/books/b04-access/index.md]
   prs: [103]
-  status: settled
+  status: recommended
 
 - id: WD-046
   date: 2026-10-22
@@ -601,7 +601,7 @@
   sources: []
   pages: [docs/books/b17-ai-identity/05-owners-sponsors-and-lifecycle.md, docs/books/b17-ai-identity/08-who-owns-ai-identity.md]
   prs: [105]
-  status: settled
+  status: recommended
 
 - id: WD-047
   date: 2026-10-22
@@ -615,7 +615,7 @@
   - {title: 'Microsoft Learn, Plan a Conditional Access deployment, deploy policies', url: 'https://learn.microsoft.com/entra/identity/conditional-access/plan-conditional-access#deploy-conditional-access-policies'}
   pages: [docs/books/b00-orientation/09-design-pilot-and-rollout.md]
   prs: [106]
-  status: settled
+  status: recommended
 
 - id: WD-048
   date: 2026-10-22
@@ -656,7 +656,7 @@
   - {title: 'Access Board, ICT standards under Section 508', url: 'https://www.access-board.gov/ict/'}
   pages: [docs/books/b00-orientation/02-how-to-use-this-workbook.md, docs/books/b00-orientation/appendix-c-funding-and-acquisition.md]
   prs: [112, 113, 114]
-  status: settled
+  status: recommended
 
 - id: WD-051
   date: 2026-10-23
@@ -668,7 +668,7 @@
   sources: []
   pages: [assets/landscape.lua, assets/fmw-theme.scss, docs/downloads.md]
   prs: [113, 116, 118, 119]
-  status: settled
+  status: recommended
 
 - id: WD-052
   date: 2026-10-23
@@ -680,7 +680,7 @@
   sources: []
   pages: [docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md, docs/books/b00-orientation/10-retirement-steady-state-and-success.md]
   prs: [115, 117]
-  status: settled
+  status: recommended
 
 - id: WD-053
   date: 2026-10-23
@@ -692,7 +692,7 @@
   sources: []
   pages: [docs/presentations/index.md]
   prs: [115, 121, 123, 124, 125]
-  status: settled
+  status: recommended
 
 - id: WD-054
   date: 2026-10-23
@@ -704,7 +704,7 @@
   sources: []
   pages: [docs/presentations/index.md]
   prs: [121]
-  status: settled
+  status: recommended
 
 - id: WD-055
   date: 2026-10-23
@@ -716,7 +716,7 @@
   sources: []
   pages: [docs/presentations/index.md, docs/books/b09-network/index.md]
   prs: [126]
-  status: settled
+  status: recommended
 
 - id: WD-056
   date: 2026-10-23
@@ -728,7 +728,7 @@
   sources: []
   pages: [docs/start-here.md, docs/presentations/index.md]
   prs: [131, 134]
-  status: settled
+  status: recommended
 
 - id: WD-057
   date: 2026-10-24
@@ -740,7 +740,7 @@
   sources: []
   pages: [docs/books/guides/ttm-servicenow-sailpoint.md, docs/books/b13-governance/appendix-b-ticket-to-machine-reference.md, docs/research/index.md]
   prs: [107, 137, 138, 143]
-  status: settled
+  status: recommended
   note: 'Research was retired by WD-103, so the vendor-named companions no longer live there: each now sits in Guides, Training, Reference, Evaluations or Explainers by type, still labeled as an example and not an endorsement.'
 
 - id: WD-058
@@ -753,7 +753,7 @@
   sources: []
   pages: [docs/books/guides/snow-sailpoint-integration-kit.md, docs/books/guides/ttm-servicenow-sailpoint.md]
   prs: [137, 139]
-  status: settled
+  status: recommended
 
 - id: WD-059
   date: 2026-10-24
@@ -765,7 +765,7 @@
   sources: []
   pages: [docs/books/guides/snow-sailpoint-integration-kit.md, docs/books/b15-day2-operations/03-intake-triage-and-routing.md]
   prs: [141]
-  status: settled
+  status: recommended
 
 - id: WD-060
   date: 2026-10-24
@@ -779,7 +779,7 @@
   - {title: 'CISA, ED 26-03 supplemental hunt and hardening guidance', url: 'https://www.cisa.gov/news-events/directives/supplemental-direction-ed-26-03-hunt-and-hardening-guidance-cisco-sd-wan-systems'}
   pages: [docs/books/guides/cisco-sdwan-implementation.md, docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md]
   prs: [143, 144]
-  status: settled
+  status: recommended
 
 - id: WD-061
   date: 2026-10-25
@@ -791,7 +791,7 @@
   sources: []
   pages: [assets/fmw-theme.scss, assets/fmw-hero.lua]
   prs: [111, 147]
-  status: settled
+  status: recommended
 
 - id: WD-062
   date: 2026-10-25
@@ -803,7 +803,7 @@
   sources: []
   pages: [docs/presentations/watch.md, docs/presentations/index.md, docs/start-here.md]
   prs: [133, 134, 153]
-  status: settled
+  status: recommended
 
 - id: WD-063
   date: 2026-10-25
@@ -815,7 +815,7 @@
   sources: ['https://learn.microsoft.com/azure/devops/boards/queries/import-work-items-from-csv']
   pages: [docs/project-plans/index.md, docs/project-plans/program-master-schedule.md]
   prs: [150, 151, 154, 155, 158]
-  status: settled
+  status: recommended
 
 - id: WD-064
   date: 2026-10-25
@@ -829,7 +829,7 @@
   - {title: 'NIST, SP 800-137 information security continuous monitoring', url: 'https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-137.pdf'}
   pages: [docs/books/b13-governance/12-governance-at-scale.md, docs/books/b05-devices/08-gpo-to-intune-policy-migration.md, docs/books/b00-orientation/09-design-pilot-and-rollout.md]
   prs: [156]
-  status: settled
+  status: recommended
 
 - id: WD-065
   date: 2026-10-25
@@ -843,7 +843,7 @@
   - {title: 'Microsoft Learn, Road to the cloud: transformation posture', url: 'https://learn.microsoft.com/entra/architecture/road-to-the-cloud-posture'}
   pages: [docs/books/b13-governance/04-change-control-and-provenance.md, docs/books/b01-transformation-arc/12-migration-roadmap.md, docs/books/b00-orientation/08-pre-flight-and-assessment.md]
   prs: [159]
-  status: settled
+  status: recommended
 
 - id: WD-066
   date: 2026-10-26
@@ -858,7 +858,7 @@
   - {title: 'CISA, ScubaGear README, release 2.0.0', url: 'https://github.com/cisagov/ScubaGear/blob/v2.0.0/README.md'}
   pages: [docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md, docs/books/b11-zero-trust/05-two-assessment-tools.md, docs/books/b04-access/index.md]
   prs: [152, 161, 162]
-  status: settled
+  status: recommended
 
 - id: WD-067
   date: 2026-10-27
@@ -870,7 +870,7 @@
   sources: []
   pages: [examples/start-kit/README.md, docs/books/b02-identity/index.md, docs/downloads.md]
   prs: [139, 164, 165, 169]
-  status: settled
+  status: recommended
 
 - id: WD-068
   date: 2026-10-27
@@ -882,7 +882,7 @@
   sources: []
   pages: [docs/downloads.md, docs/books/b15-day2-operations/index.md]
   prs: [164, 166, 167, 168, 170]
-  status: settled
+  status: recommended
 
 - id: WD-069
   date: 2026-10-27
@@ -894,7 +894,7 @@
   sources: []
   pages: [examples/start-kit/README.md, docs/downloads.md]
   prs: [169, 170]
-  status: settled
+  status: recommended
 
 - id: WD-070
   date: 2026-10-28
@@ -906,7 +906,7 @@
   sources: []
   pages: [docs/books/b18-application-modernization/index.md, docs/books/b18-application-modernization/02-triaging-the-portfolio.md, docs/books/b18-application-modernization/03-the-target-reference-architecture.md]
   prs: [173]
-  status: settled
+  status: recommended
 
 - id: WD-071
   date: 2026-10-28
@@ -918,7 +918,7 @@
   sources: []
   pages: [scripts/build_start_kit_zip.py, docs/downloads.md, examples/copilot-agent-pack/README.md]
   prs: [175, 176]
-  status: settled
+  status: recommended
 
 - id: WD-072
   date: 2026-10-29
@@ -930,7 +930,7 @@
   sources: []
   pages: [examples/start-kit/README.md, docs/books/b01-transformation-arc/10-analyzing-the-estate.md]
   prs: [179]
-  status: settled
+  status: recommended
 
 - id: WD-073
   date: 2026-10-29
@@ -945,7 +945,7 @@
   - {title: 'GSA, Identity Lifecycle Management Playbook', url: 'https://www.idmanagement.gov/playbooks/ilm/'}
   pages: [docs/evaluations/oracle-contingent-worker-contractor-source.md, docs/books/b03-hr-identity/09-credentials-and-certificates.md]
   prs: [181, 194]
-  status: settled
+  status: recommended
 
 - id: WD-074
   date: 2026-10-29
@@ -957,7 +957,7 @@
   sources: []
   pages: [docs/books/guides/attribute-driven-migration.md, docs/project-plans/non-person-identity.md, docs/project-plans/attribute-driven-migration.md]
   prs: [187, 191]
-  status: settled
+  status: recommended
 
 - id: WD-075
   date: 2026-10-29
@@ -969,7 +969,7 @@
   sources: []
   pages: [scripts/check_changed.py, CONTRIBUTING.md]
   prs: [189, 245, 247]
-  status: settled
+  status: recommended
 
 - id: WD-076
   date: 2026-10-29
@@ -1000,7 +1000,7 @@
   - {title: 'FAR, 52.204-9 PIV of contractor personnel', url: 'https://www.acquisition.gov/far/52.204-9'}
   pages: [docs/books/b03-hr-identity/09-credentials-and-certificates.md, docs/books/b03-hr-identity/10-from-attributes-to-access.md]
   prs: [181, 194, 197]
-  status: settled
+  status: recommended
 
 - id: WD-078
   date: 2026-10-30
@@ -1012,7 +1012,7 @@
   sources: []
   pages: [docs/books/guides/ansible-configuration-automation.md, docs/books/b05-devices/09-servers-under-azure-arc.md]
   prs: [182, 204]
-  status: settled
+  status: recommended
 
 - id: WD-079
   date: 2026-10-30
@@ -1024,7 +1024,7 @@
   sources: []
   pages: [scripts/check_neutrality.py, CONTRIBUTING.md]
   prs: [201, 190]
-  status: settled
+  status: recommended
 
 - id: WD-080
   date: 2026-10-30
@@ -1036,7 +1036,7 @@
   sources: []
   pages: [data/federal-compliance-compliance-spine.yml, docs/compliance/Vol_I_Book_01_Cloud_Landing_Zone_IPAM_FedRAMP.md]
   prs: [193]
-  status: settled
+  status: recommended
 
 - id: WD-081
   date: 2026-10-30
@@ -1048,7 +1048,7 @@
   sources: []
   pages: [docs/about/sources-and-verification.md, docs/about/_verification/verification-pass-2026-10.md]
   prs: [197]
-  status: settled
+  status: recommended
 
 - id: WD-082
   date: 2026-10-30
@@ -1060,7 +1060,7 @@
   sources: []
   pages: [docs/books/b18-application-modernization/02-triaging-the-portfolio.md, docs/books/b01-transformation-arc/10-analyzing-the-estate.md]
   prs: [200, 201]
-  status: settled
+  status: recommended
 
 - id: WD-083
   date: 2026-10-30
@@ -1075,7 +1075,7 @@
   - {title: 'Microsoft Learn, Microsoft Security Compliance Toolkit', url: 'https://learn.microsoft.com/windows/security/operating-system-security/device-management/windows-security-configuration-framework/security-compliance-toolkit-10'}
   pages: [docs/books/b05-devices/08-gpo-to-intune-policy-migration.md, docs/books/b05-devices/09-servers-under-azure-arc.md]
   prs: [204]
-  status: settled
+  status: recommended
 
 - id: WD-084
   date: 2026-10-30
@@ -1087,7 +1087,7 @@
   sources: []
   pages: [docs/about/sources-and-verification.md, docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md]
   prs: [204, 207, 208, 212, 215]
-  status: settled
+  status: recommended
 
 - id: WD-085
   date: 2026-10-30
@@ -1117,7 +1117,7 @@
   - {title: 'Microsoft Learn, Emergency addresses for remote locations', url: 'https://learn.microsoft.com/microsoftteams/emergency-calling-dispatchable-location'}
   pages: [docs/books/b03-hr-identity/10-from-attributes-to-access.md, docs/books/b15-day2-operations/05-the-service-catalogs.md, docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md]
   prs: [207, 210]
-  status: settled
+  status: recommended
 
 - id: WD-087
   date: 2026-10-30
@@ -1131,7 +1131,7 @@
   - {title: 'Microsoft Learn, PowerShell samples for dynamic membership processing', url: 'https://learn.microsoft.com/entra/identity/users/groups-dynamic-membership-powershell-samples'}
   pages: [docs/books/b19-developer-workbook/index.md, docs/project-plans/developer-workbooks/privileged-access/index.md, docs/project-plans/developer-workbooks/non-person-identity/index.md]
   prs: [208, 213, 215, 216, 217, 218, 219, 222, 223, 228, 230]
-  status: settled
+  status: recommended
 
 - id: WD-088
   date: 2026-10-30
@@ -1143,7 +1143,7 @@
   sources: []
   pages: [scripts/source_watch/review_gate.py, docs/project-plans/developer-workbooks/index.md]
   prs: [208, 214, 248, 252]
-  status: settled
+  status: recommended
 
 - id: WD-089
   date: 2026-10-30
@@ -1155,7 +1155,7 @@
   sources: []
   pages: [docs/presentations/index.md]
   prs: [209]
-  status: settled
+  status: recommended
 
 - id: WD-090
   date: 2026-10-30
@@ -1167,7 +1167,7 @@
   sources: []
   pages: [docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md]
   prs: [212]
-  status: settled
+  status: recommended
 
 - id: WD-091
   date: 2026-10-30
@@ -1192,7 +1192,7 @@
   sources: []
   pages: [docs/project-plans/developer-workbooks/non-person-identity/02-ownership-and-the-orphan-rule.md, docs/project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md, docs/project-plans/developer-workbooks/privileged-access/index.md]
   prs: [217, 223, 224, 230, 236]
-  status: settled
+  status: recommended
 
 - id: WD-093
   date: 2026-10-31
@@ -1204,7 +1204,7 @@
   sources: []
   pages: [scripts/source_watch/README.md, scripts/source_watch/review_dates.py]
   prs: [188, 214, 244, 246]
-  status: settled
+  status: recommended
 
 - id: WD-094
   date: 2026-10-31
@@ -1216,7 +1216,7 @@
   sources: []
   pages: [docs/project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md, docs/project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md]
   prs: [240]
-  status: settled
+  status: recommended
 
 - id: WD-095
   date: 2026-10-31
@@ -1228,7 +1228,7 @@
   sources: []
   pages: [docs/about/archive.md, CONTRIBUTING.md]
   prs: [250]
-  status: settled
+  status: recommended
 
 - id: WD-096
   date: 2026-10-31
@@ -1243,7 +1243,7 @@
   - {title: 'Microsoft Learn, Active Directory schema: Manager attribute', url: 'https://learn.microsoft.com/windows/win32/adschema/a-manager'}
   pages: [examples/start-kit/README.md, docs/books/guides/attribute-driven-migration-implementation.md]
   prs: [251, 253, 254, 255]
-  status: settled
+  status: recommended
 
 - id: WD-097
   date: 2026-10-31
@@ -1255,7 +1255,7 @@
   sources: []
   pages: [presentations/_build/README.md, CONTRIBUTING.md, docs/about/archive.md]
   prs: [260]
-  status: settled
+  status: recommended
 
 - id: WD-098
   date: 2026-10-31
@@ -1267,7 +1267,7 @@
   sources: []
   pages: [docs/reference/commands.md, CONTRIBUTING.md]
   prs: [261]
-  status: settled
+  status: recommended
 
 - id: WD-099
   date: 2026-10-31
@@ -1279,7 +1279,7 @@
   sources: []
   pages: [docs/evaluations/cloud-dns-resolvers-infoblox-bind.md]
   prs: [262]
-  status: settled
+  status: recommended
 
 - id: WD-100
   date: 2026-10-31
@@ -1291,7 +1291,7 @@
   sources: []
   pages: [scripts/source_watch/README.md, data/source-watch/config.json]
   prs: [263]
-  status: settled
+  status: recommended
 
 - id: WD-101
   date: 2026-10-31
@@ -1305,7 +1305,7 @@
   - {title: 'Microsoft Learn, Embrace cloud-first: convert group source of authority', url: 'https://learn.microsoft.com/en-us/entra/identity/hybrid/concept-source-of-authority-overview'}
   pages: [docs/books/b03-hr-identity/09-credentials-and-certificates.md, docs/books/b02-identity/index.md]
   prs: [265, 266]
-  status: settled
+  status: recommended
 
 - id: WD-102
   date: 2026-11-01
@@ -1317,7 +1317,7 @@
   sources: []
   pages: [docs/project-plans/developer-workbooks/ticket-to-machine/index.md, docs/training/ticket-to-machine/index.md]
   prs: [256, 283]
-  status: settled
+  status: recommended
 
 - id: WD-103
   date: 2026-11-01
@@ -1329,7 +1329,7 @@
   sources: []
   pages: [CONTRIBUTING.md, docs/research/index.md, docs/about/sources-and-verification.md]
   prs: [269, 271]
-  status: settled
+  status: recommended
 
 - id: WD-104
   date: 2026-11-01
@@ -1341,13 +1341,13 @@
   sources: []
   pages: [docs/books/b19-developer-workbook/index.md, docs/books/guides/attribute-driven-migration-implementation.md]
   prs: [270]
-  status: settled
+  status: recommended
 
 - id: WD-105
   date: 2026-11-01
   question: What must every implementation guide and training module carry beyond Microsoft Learn's content?
   options: [Follow Learn's structure only, 'Add federal requirements and evidence, and where agencies are today']
-  choice: Every gate or module states the requirement it meets (OMB, CISA, NIST SP 800-53 Moderate, SP 800-63, FedRAMP) and the ISSO's evidence. It also gives the assumed starting state, a government-cloud availability check citing Learn with the date read, and an interim path.
+  choice: Every gate or module states the requirement it supports (OMB, CISA, NIST SP 800-53 Moderate, SP 800-63, FedRAMP) and the ISSO's evidence. It also gives the assumed starting state, a government-cloud availability check citing Learn with the date read, and an interim path.
   rationale: Learn does not give a federal reader these two layers. Learn is used first for how Microsoft features work; federal primary sources for what is required.
   basis: workbook-design
   sources:
@@ -1356,7 +1356,7 @@
   - {title: 'NIST, SP 800-63-4 digital identity guidelines', url: 'https://csrc.nist.gov/pubs/sp/800/63/4/final'}
   pages: [CONTRIBUTING.md, docs/books/guides/hr-driven-identity-implementation.md, docs/books/guides/ttm-servicenow-sailpoint.md]
   prs: [271, 272, 273]
-  status: settled
+  status: recommended
 
 - id: WD-106
   date: 2026-11-01
@@ -1368,7 +1368,7 @@
   sources: []
   pages: [CONTRIBUTING.md, docs/training/index.md, docs/books/guides/hr-driven-identity-implementation.md]
   prs: [274, 275, 276, 277, 278, 280]
-  status: settled
+  status: recommended
 
 - id: WD-107
   date: 2026-11-01
@@ -1380,7 +1380,7 @@
   sources: ['https://creativecommons.org/licenses/by-nc-nd/4.0/']
   pages: [LICENSE.md, README.md]
   prs: [279]
-  status: settled
+  status: recommended
 
 - id: WD-108
   date: 2026-11-01
@@ -1392,7 +1392,7 @@
   sources: []
   pages: [docs/project-plans/developer-workbooks/ticket-to-machine/index.md, docs/training/labs.md, CONTRIBUTING.md]
   prs: [288, 291, 293, 294, 295, 296, 297]
-  status: settled
+  status: recommended
 
 - id: WD-109
   date: 2026-11-02
@@ -1404,7 +1404,7 @@
   sources: []
   pages: [docs/training/labs.md, docs/project-plans/developer-workbooks/hr-driven-identity/index.md, docs/project-plans/developer-workbooks/privileged-access/index.md]
   prs: [290, 293, 294, 295, 296, 300]
-  status: settled
+  status: recommended
 
 - id: WD-110
   date: 2026-11-02
@@ -1418,7 +1418,7 @@
   - {title: 'NIST, SP 800-53 Rev. 5 security and privacy controls', url: 'https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final'}
   pages: [docs/project-plans/developer-workbooks/ticket-to-machine/index.md, docs/books/b19-developer-workbook/index.md, docs/books/guides/non-person-identity-implementation.md, docs/books/guides/privileged-access-implementation.md]
   prs: [301, 304, 306, 312, 313, 325]
-  status: settled
+  status: recommended
 
 - id: WD-111
   date: 2026-11-02
@@ -1430,7 +1430,7 @@
   sources: []
   pages: [docs/project-plans/developer-workbooks/privileged-access/09-deploying-to-test-and-production.md, docs/project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md, docs/project-plans/developer-workbooks/hr-driven-identity/08-deploying-to-test-and-production.md, docs/project-plans/developer-workbooks/ticket-to-machine/09-deploying-to-test-and-production.md]
   prs: [302, 307, 308, 311, 315, 329]
-  status: settled
+  status: recommended
 
 - id: WD-112
   date: 2026-11-02
@@ -1442,7 +1442,7 @@
   sources: []
   pages: [CONTRIBUTING.md]
   prs: [309]
-  status: settled
+  status: recommended
 
 - id: WD-113
   date: 2026-11-02
@@ -1454,7 +1454,7 @@
   sources: []
   pages: [docs/books/guides/ttm-task-catalog.md]
   prs: [310]
-  status: settled
+  status: recommended
 
 - id: WD-114
   date: 2026-11-02
@@ -1466,7 +1466,7 @@
   sources: []
   pages: [docs/books/guides/privileged-access-implementation.md, docs/training/privileged-access/02-emergency-access-first.md]
   prs: [311, 322, 325]
-  status: settled
+  status: recommended
 
 - id: WD-115
   date: 2026-11-02
@@ -1481,7 +1481,7 @@
   - {title: 'W3C, Web Content Accessibility Guidelines 2.2', url: 'https://www.w3.org/TR/WCAG22/'}
   pages: [docs/books/b18-application-modernization/06-compliance-by-design.md, docs/books/b16-people/09-building-and-running-the-curriculum.md]
   prs: [314]
-  status: settled
+  status: recommended
 
 - id: WD-116
   date: 2026-11-02
@@ -1496,7 +1496,7 @@
   - {title: 'NARA, General Records Schedules', url: 'https://www.archives.gov/records-mgmt/grs'}
   pages: [docs/books/b13-governance/13-records-evidence-and-retention.md]
   prs: [316]
-  status: settled
+  status: recommended
 
 - id: WD-117
   date: 2026-11-02
@@ -1511,7 +1511,7 @@
   - {title: 'U.S. Code, Privacy Act of 1974, 5 U.S.C. 552a', url: 'https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552a.htm'}
   pages: [docs/books/b03-hr-identity/14-privacy-for-workforce-identity.md, docs/reference/federal-framework-crosswalk.md]
   prs: [317, 320]
-  status: settled
+  status: recommended
 
 - id: WD-118
   date: 2026-11-02
@@ -1524,7 +1524,7 @@
   - {title: 'NIST, SP 800-37 Rev. 2 risk management framework', url: 'https://csrc.nist.gov/pubs/sp/800/37/r2/final'}
   pages: [docs/reference/rmf-map.md, docs/reference/m-19-17-ficam-crosswalk.md, docs/reference/federal-framework-crosswalk.md]
   prs: [318]
-  status: settled
+  status: recommended
 
 - id: WD-119
   date: 2026-11-02
@@ -1538,7 +1538,7 @@
   - {title: 'Microsoft Learn, Meet memo 22-09 multifactor authentication requirements', url: 'https://learn.microsoft.com/entra/standards/memo-22-09-multi-factor-authentication'}
   pages: [docs/books/b07-pki/09-federal-workforce-credentials.md, docs/reference/federal-framework-crosswalk.md]
   prs: [319]
-  status: settled
+  status: recommended
 
 - id: WD-120
   date: 2026-11-02
@@ -1550,7 +1550,7 @@
   sources: []
   pages: [docs/training/non-person-identity/index.md, docs/training/attribute-driven-migration/index.md, docs/training/non-person-identity/11-deploying-to-test-and-production.md]
   prs: [323, 324, 329]
-  status: settled
+  status: recommended
 
 - id: WD-121
   date: 2026-11-02
@@ -1564,7 +1564,7 @@
   - {title: 'CISA, ScubaGear repository', url: 'https://github.com/cisagov/ScubaGear'}
   pages: [docs/project-plans/developer-workbooks/privileged-access/04-pim-for-entra-roles-as-code.md, docs/project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md, docs/books/guides/privileged-access-implementation.md]
   prs: [326, 328, 332, 333]
-  status: settled
+  status: recommended
 
 - id: WD-122
   date: 2026-11-03
@@ -1577,7 +1577,7 @@
   sources: []
   pages: [docs/books/guides/non-person-identity-implementation.md, docs/project-plans/developer-workbooks/non-person-identity/02-ownership-and-the-orphan-rule.md, docs/project-plans/non-person-identity.md, docs/books/b04-access/06-who-decides-access.md#ownership-changes-and-orphaned-apps]
   prs: [321]
-  status: settled
+  status: recommended
   note: 'Raised as a discrepancy in #321 and decided by the workbook''s editor on 2026-11-03. The changed gated pages go back through the review gate.'
 
 - id: WD-123
@@ -1591,7 +1591,7 @@
   - {title: 'Microsoft Learn, Delegated Managed Service Accounts overview', url: 'https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview'}
   pages: [docs/project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md, docs/project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md]
   prs: [321]
-  status: settled
+  status: recommended
   note: 'Raised as a discrepancy in #321 and decided by the workbook''s editor on 2026-11-03.'
 
 - id: WD-124
@@ -1606,7 +1606,7 @@
   - {title: 'Microsoft Learn, Max-Renew-Age attribute', url: 'https://learn.microsoft.com/windows/win32/adschema/a-maxrenewage'}
   pages: [docs/books/guides/non-person-identity-implementation.md#step-5-convert-with-a-parallel-run, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md]
   prs: [321]
-  status: settled
+  status: recommended
   note: 'Raised as a discrepancy in #321 and decided by the workbook''s editor on 2026-11-03. Correction, November 22, 2026: the rationale''s "default ticket renewal lifetime is 7 days" and the choice''s "four 7-day ticket lifetimes" are not what Learn says. Learn''s dMSA overview says to wait at least two ticket lifetimes ("equivalent to 14 days") after modifying the security descriptor before completing the migration, recommends keeping the service in the start state for four ticket lifetimes (28 days), and gives the default ticket renewal time as 10 hours. The entry''s recorded wording is kept as decided. The decision, 30 days, is unchanged.'
 
 - id: WD-125
@@ -1621,7 +1621,7 @@
   - {title: 'Microsoft Learn, Delegated Managed Service Accounts overview', url: 'https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview'}
   pages: [docs/books/guides/non-person-identity-implementation.md#step-5-convert-with-a-parallel-run]
   prs: [321]
-  status: settled
+  status: recommended
   note: 'Raised as a discrepancy in #321 and decided by the workbook''s editor on 2026-11-03.'
 
 - id: WD-126
@@ -1634,7 +1634,7 @@
   sources: []
   pages: [docs/project-plans/developer-workbooks/non-person-identity/index.md, docs/project-plans/non-person-identity.md, docs/books/guides/non-person-identity-implementation.md]
   prs: [321]
-  status: settled
+  status: recommended
   note: 'Raised as a discrepancy in #321 and decided by the workbook''s editor on 2026-11-03.'
 
 - id: WD-127
@@ -1647,7 +1647,7 @@
   sources: []
   pages: [docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md, docs/project-plans/developer-workbooks/non-person-identity/08-conditional-access-for-workload-identities.md, docs/project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md]
   prs: [321]
-  status: settled
+  status: recommended
   note: 'Raised as a discrepancy in #321 and decided by the workbook''s editor on 2026-11-03.'
 
 - id: WD-128
@@ -1660,7 +1660,7 @@
   sources: []
   pages: [docs/books/guides/non-person-identity-implementation.md#step-2-decide-each-identitys-target, docs/project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md]
   prs: [321]
-  status: settled
+  status: recommended
   note: 'Raised as a discrepancy in #321 and decided by the workbook''s editor on 2026-11-03.'
 
 - id: WD-129
@@ -1673,7 +1673,7 @@
   sources: []
   pages: [scripts/source_watch/review_gate.py, docs/training/index.md]
   prs: [336]
-  status: settled
+  status: recommended
   note: Extends the review gate of WD-088. Applied to review_gate.py in #336.
 
 - id: WD-130
@@ -1686,7 +1686,7 @@
   sources: []
   pages: [docs/books/b19-developer-workbook/10-deploying-to-test-and-production.md, docs/books/b19-developer-workbook/09-drift-pipelines-and-evidence.md]
   prs: [336]
-  status: settled
+  status: recommended
 
 - id: WD-131
   date: 2026-11-03
@@ -1698,7 +1698,7 @@
   sources: []
   pages: [presentations/_build/README.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-132
   date: 2026-11-06
@@ -1710,7 +1710,7 @@
   sources: []
   pages: [InBox/Public_GitHub_Proposal_External_Partner_Identity_Class_for_the_Federal_Modernization_Workbook.docx, docs/books/b03-hr-identity/index.md, docs/books/b04-access/index.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-133
   date: 2026-11-06
@@ -1722,7 +1722,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/index.md, docs/books/b04-access/index.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-134
   date: 2026-11-06
@@ -1734,7 +1734,7 @@
   sources: []
   pages: [docs/books/b04-access/index.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-135
   date: 2026-11-06
@@ -1746,7 +1746,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/index.md, docs/books/b04-access/index.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-136
   date: 2026-11-06
@@ -1758,7 +1758,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/index.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-137
   date: 2026-11-06
@@ -1770,7 +1770,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/index.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-138
   date: 2026-11-06
@@ -1782,7 +1782,7 @@
   sources: []
   pages: [docs/books/b02-identity/10-migrating-and-governing.md, docs/books/b03-hr-identity/index.md, docs/books/b13-governance/index.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-139
   date: 2026-11-06
@@ -1794,7 +1794,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/index.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-140
   date: 2026-11-06
@@ -1808,7 +1808,7 @@
   - {title: 'Microsoft Learn, Govern access for external users in entitlement management', url: 'https://learn.microsoft.com/entra/id-governance/entitlement-management-external-users'}
   pages: [docs/books/b04-access/index.md, docs/books/b03-hr-identity/index.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Refines WD-135, which kept the Entra profile as the practical page; it does not change that choice."
 
 - id: WD-141
@@ -1823,7 +1823,7 @@
   - {title: 'Microsoft Learn, What is cross-tenant synchronization?', url: 'https://learn.microsoft.com/entra/identity/multi-tenant-organizations/cross-tenant-synchronization-overview'}
   pages: [docs/books/b04-access/index.md]
   prs: []
-  status: settled
+  status: recommended
   note: "WD-134 stands; this entry records how it is applied."
 
 - id: WD-142
@@ -1836,7 +1836,7 @@
   sources: []
   pages: [docs/books/b03-hr-identity/_verification/15-external-partner-identity.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-143
   date: 2026-11-06
@@ -1848,7 +1848,7 @@
   sources: []
   pages: [docs/reference/source-register.md]
   prs: []
-  status: settled
+  status: recommended
 
 - id: WD-144
   date: 2026-11-06
@@ -1860,7 +1860,7 @@
   sources: []
   pages: [docs/books/b19-developer-workbook/09-drift-pipelines-and-evidence.md]
   prs: [393, 401]
-  status: settled
+  status: recommended
 
 - id: WD-145
   date: 2026-11-11
@@ -1891,7 +1891,7 @@
   - {title: 'Microsoft Learn, Configure Microsoft Entra for Zero Trust: Protect tenants and isolate production systems', url: 'https://learn.microsoft.com/entra/fundamentals/zero-trust-protect-tenants'}
   pages: [docs/books/b04-access/appendix-b-pim-role-settings.md, docs/books/b04-access/09-access-governance.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 11, 2026."
 
 - id: WD-147
@@ -1904,7 +1904,7 @@
   sources: []
   pages: [docs/books/b04-access/07-the-conditional-access-policy-library.md, docs/books/b04-access/05-applications-and-workload-identities.md, docs/books/b04-access/appendix-c-partner-access-profile-entra.md, docs/books/b04-access/appendix-d-phishing-resistant-authentication-runbooks.md, docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 11, 2026. The recovery-time target stays the CISO's to set from the drills."
 
 - id: WD-148
@@ -1918,7 +1918,7 @@
   - {title: 'Microsoft Learn, Secure your Azure Key Vault certificates', url: 'https://learn.microsoft.com/azure/key-vault/certificates/secure-certificates'}
   pages: [docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md, docs/books/b08-ddi/06-dns-identity-and-dnssec.md, docs/books/b17-ai-identity/06-credentials-and-least-privilege.md, docs/books/b02-identity/09-building-the-entra-target.md, docs/books/b13-governance/14-application-secret-and-configuration-governance.md, docs/books/b18-application-modernization/02-triaging-the-portfolio.md, docs/books/b18-application-modernization/appendix-a-identity-remediation-work-packages.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 11, 2026."
 
 - id: WD-149
@@ -1932,7 +1932,7 @@
   - {title: 'Microsoft Learn, Plan a Privileged Identity Management deployment', url: 'https://learn.microsoft.com/entra/id-governance/privileged-identity-management/pim-deployment-plan'}
   pages: [docs/books/b13-governance/14-application-secret-and-configuration-governance.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 11, 2026."
 
 - id: WD-150
@@ -1945,7 +1945,7 @@
   sources: []
   pages: [docs/books/b19-developer-workbook/10-deploying-to-test-and-production.md, docs/books/guides/hr-driven-identity-implementation.md, docs/books/guides/service-account-migration.md, docs/books/guides/cisco-sdwan-implementation.md, docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md, docs/books/b09-network/07-network-access-control.md, docs/books/b15-day2-operations/05-the-service-catalogs.md, docs/books/guides/ansible-configuration-automation.md, docs/books/guides/arc-track-implementation.md, docs/books/guides/attribute-driven-migration-implementation.md, docs/books/guides/dp-consolidation-implementation.md, docs/books/guides/hcm-entra-implementation.md, docs/books/guides/intune-track-implementation.md, docs/books/guides/non-person-identity-implementation.md, docs/books/guides/privileged-access-implementation.md, docs/books/guides/provider-notices-implementation.md, docs/books/guides/ttm-servicenow-sailpoint.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 11, 2026."
 
 - id: WD-151
@@ -1960,7 +1960,7 @@
   - {title: 'Microsoft Learn, Microsoft Entra Conditional Access for workload identities', url: 'https://learn.microsoft.com/entra/identity/conditional-access/workload-identity'}
   pages: [docs/books/b04-access/07-the-conditional-access-policy-library.md, docs/books/b04-access/appendix-a-conditional-access-templates.md, docs/books/b02-identity/09-building-the-entra-target.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 11, 2026. Extends WD-026's numbering."
 
 - id: WD-152
@@ -1975,7 +1975,7 @@
   - {title: 'Microsoft Learn, AD FS to Microsoft Entra FAQ', url: 'https://learn.microsoft.com/windows-server/identity/ad-fs/decommission/ad-fs-to-azure-ad-faq'}
   pages: [docs/books/b02-identity/09-building-the-entra-target.md, docs/books/b02-identity/10-migrating-and-governing.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 11, 2026."
 
 - id: WD-153
@@ -1991,7 +1991,7 @@
   - {title: 'Microsoft Learn, Windows Local Administrator Password Solution in Microsoft Entra ID', url: 'https://learn.microsoft.com/entra/identity/devices/howto-manage-local-admin-passwords'}
   pages: [docs/books/b05-devices/08-gpo-to-intune-policy-migration.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 11, 2026. Learn doesn't state automatic mode's availability by cloud; the GCC pilot confirms it."
 
 - id: WD-154
@@ -2006,7 +2006,7 @@
   - {title: 'Microsoft Learn, Create gMSAs for Windows containers', url: 'https://learn.microsoft.com/virtualization/windowscontainers/manage-containers/manage-serviceaccounts'}
   pages: [docs/books/guides/service-account-migration.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 11, 2026. The Non-Person Identity kit's Chapter 06 write path still names Domain Admins or a delegated right; naming the delegated group there is a kit change, not made here."
 
 - id: WD-155
@@ -2022,7 +2022,7 @@
   - {title: 'NIST, SP 800-207 Zero Trust Architecture', url: 'https://csrc.nist.gov/pubs/sp/800/207/final'}
   pages: [CONTRIBUTING.md, docs/reference/federal-framework-crosswalk.md, docs/reference/source-register.md]
   prs: [613, 615, 616, 617]
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 13, 2026. Supersedes WD-004, WD-076, WD-085, WD-091 and WD-145. The kits sweep PR applies it to the example code. On November 13, 2026 the owner also had the superseded entries' recorded wording rewritten to remove GCC High and DoD."
 
 - id: WD-156
@@ -2055,7 +2055,7 @@
   - {title: 'FedRAMP, Marketplace product data', url: 'https://www.fedramp.gov/marketplace/products.json'}
   pages: [CONTRIBUTING.md, docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md, docs/books/b10-cloud-boundary/05-the-landing-zone.md, docs/books/b15-day2-operations/09-control-automation-aws-and-vmware.md, docs/evaluations/cloud-dns-resolvers-infoblox-bind.md, docs/compliance/Vol_I_Book_06_Federal_Telecommunications_Modernization.md]
   prs: [642]
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 16, 2026. Supersedes WD-156, whose rule it restates with AWS GovCloud (US) as the program's AWS environment. Restores the AWS GovCloud content that PR #627 and deck pass 3 changed to commercial Regions. The contact-center exception was confirmed by the workbook owner on November 16, 2026."
 
 - id: WD-158
@@ -2068,7 +2068,7 @@
   sources: []
   pages: [data/catalog-overrides.yml, docs/project-plans/developer-workbooks/azure-security/_verification/research-gaps.md, docs/project-plans/developer-workbooks/azure-security/index.md]
   prs: [647, 648, 650]
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 18, 2026."
 
 - id: WD-159
@@ -2082,7 +2082,7 @@
   - {title: 'Microsoft Learn, Manage group Managed Service Accounts', url: 'https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts'}
   pages: [docs/books/guides/service-account-migration.md, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (the gMSA standardization plan's D-1). Names WD-154's delegated group. November 25, 2026: Learn's New-ADServiceAccount reference does recommend a sAMAccountName of 15 characters or less for older operating systems; the details are WD-173."
 
 - id: WD-160
@@ -2097,7 +2097,7 @@
   - {title: 'Microsoft Learn, Create gMSAs for Windows containers', url: 'https://learn.microsoft.com/virtualization/windowscontainers/manage-containers/manage-serviceaccounts'}
   pages: [docs/books/guides/service-account-migration.md, docs/books/b02-identity/08-assessing-the-forest.md, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md, docs/project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (D-2)."
 
 - id: WD-161
@@ -2112,7 +2112,7 @@
   - {title: 'Microsoft Learn, New-ADServiceAccount', url: 'https://learn.microsoft.com/powershell/module/activedirectory/new-adserviceaccount'}
   pages: [docs/books/guides/service-account-migration.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (D-3). Keeps WD-154 and adds the Learn pages that bear on it."
 
 - id: WD-162
@@ -2125,7 +2125,7 @@
   sources: []
   pages: [docs/books/guides/service-account-migration.md, docs/books/guides/ttm-servicenow-sailpoint.md, docs/books/guides/ttm-task-catalog.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026. Applies to managed service accounts only; the ticket-to-machine guide's split stays as its example for other requests."
 
 - id: WD-163
@@ -2139,7 +2139,7 @@
   - {title: 'NIST SP 800-53 Rev. 5, AC-2(1) Automated System Account Management', url: 'https://csrc.nist.gov/projects/cprt/catalog#/cprt/framework/version/SP_800_53_5_2_0/home?element=AC-02(01)'}
   pages: [docs/books/guides/service-account-migration.md, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md, examples/non-person-identity/config/calls-ch06.json]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (D-4, with the automation choice). Replaces the kit's earlier rule that the write path is run by a person and never by a scheduled job or a service account."
 
 - id: WD-164
@@ -2152,7 +2152,7 @@
   sources: []
   pages: [docs/project-plans/non-person-identity.md, docs/books/guides/non-person-identity-implementation.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (D-5)."
 
 - id: WD-165
@@ -2165,7 +2165,7 @@
   sources: []
   pages: [docs/books/guides/service-account-migration.md, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (D-6)."
 
 - id: WD-166
@@ -2178,7 +2178,7 @@
   sources: []
   pages: [docs/books/guides/service-account-migration.md, docs/books/guides/non-person-identity-implementation.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (D-7)."
 
 - id: WD-167
@@ -2192,7 +2192,7 @@
   - {title: 'Microsoft Learn, Security posture assessments for accounts (Defender for Identity)', url: 'https://learn.microsoft.com/defender-for-identity/security-posture-assessments/accounts'}
   pages: [docs/books/guides/service-account-migration.md, docs/books/guides/non-person-identity-implementation.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (D-8)."
 
 - id: WD-168
@@ -2205,7 +2205,7 @@
   sources: []
   pages: [docs/project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md, docs/books/guides/service-account-migration.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (D-9)."
 
 - id: WD-169
@@ -2219,7 +2219,7 @@
   - {title: 'FedRAMP, Key Security Indicators', url: 'https://www.fedramp.gov/2026/reference/key-security-indicators/'}
   pages: [docs/books/b13-governance/appendix-a-requirements-mapping.md, docs/books/guides/non-person-identity-implementation.md, docs/books/guides/service-account-migration.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026 (D-10)."
 
 - id: WD-170
@@ -2235,7 +2235,7 @@
   - {title: 'CISA, Zero Trust Maturity Model', url: 'https://www.cisa.gov/zero-trust-maturity-model'}
   pages: [docs/books/guides/service-account-migration.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 20, 2026."
 - id: WD-171
   date: 2026-11-24
@@ -2251,7 +2251,7 @@
   - {title: 'Microsoft Learn, Workload identity federation', url: 'https://learn.microsoft.com/entra/workload-id/workload-identity-federation'}
   pages: [docs/books/guides/non-person-identity-implementation.md, docs/books/guides/service-account-migration.md, docs/books/b13-governance/14-application-secret-and-configuration-governance.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 24, 2026 (\"Yes, extend the track to AWS GovCloud and OCI\"). The developer workbook's read-only AWS and OCI inventory kit and the training module follow in later changes."
 - id: WD-172
   date: 2026-11-24
@@ -2266,7 +2266,7 @@
   - {title: 'Oracle, OCI Python SDK, DynamicGroup model', url: 'https://docs.oracle.com/en-us/iaas/tools/python/latest/api/identity/models/oci.identity.models.DynamicGroup.html'}
   pages: [docs/books/guides/non-person-identity-implementation.md, docs/project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 24, 2026, answering three questions from the Chapter 13 change: \"VK-NPI-10 … - Yes\", \"Step 1g: whether its commands should also export tags. - Yes\", \"Tag names: the proposed SystemId, Owner1, Owner2 and Sponsor. - Yes\"; asked to confirm, he chose \"Add VK-NPI-10\". WD-175 (November 25, 2026) adds Environment, Tier and EntraTarget to these four keys."
 - id: WD-173
   date: 2026-11-25
@@ -2282,7 +2282,7 @@
   - {title: 'Microsoft Learn, Setting up delegated Managed Service Accounts', url: 'https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-set-up-dmsa'}
   pages: [docs/books/guides/service-account-migration.md, docs/project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md, docs/books/b02-identity/08-assessing-the-forest.md, docs/books/b02-identity/appendix-b-forest-assessment-module.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 25, 2026. Asked which configuration and naming standards gMSAs and dMSAs need, he was shown five gaps and the svc-fmp-assess conflict and answered \"Yes, details and clarity. Have SailPoint / ServiceNow enforce.\" The description format is replaced by WD-175's tags, which also put the owners in AD."
 - id: WD-174
   date: 2026-11-25
@@ -2297,7 +2297,7 @@
   - {title: 'ServiceNow, Configure change model states', url: 'https://www.servicenow.com/docs/r/it-service-management/change-management/configure-change-model-states.html'}
   pages: [docs/books/guides/service-account-migration.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 25, 2026: \"Have SailPoint / ServiceNow enforce.\" The workflow's service that runs Chapter 12's request check isn't built yet."
 - id: WD-175
   date: 2026-11-25
@@ -2332,7 +2332,7 @@
   - {title: 'Microsoft Learn, Tag support for Azure resources', url: 'https://learn.microsoft.com/azure/azure-resource-manager/management/tag-support'}
   pages: [docs/books/guides/msa-request-pack.md, docs/books/guides/service-account-migration.md, docs/books/guides/non-person-identity-implementation.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 25, 2026, on custom security attributes in GCC: \"Lets say no until we can confirm yes.\" He chose to apply it in two pull requests: this one for WD-175 and the non-person identity and managed service account pages, and a second for the other pages, decks and kits that rely on custom security attributes."
 
 - id: WD-177
@@ -2350,7 +2350,7 @@
   - {title: 'Microsoft Learn, Azure DevOps Server Release Notes', url: 'https://learn.microsoft.com/azure/devops/server/release-notes/azuredevopsserver?view=azure-devops'}
   pages: [docs/books/b01-transformation-arc/03-platform-foundation.md, docs/books/b00-orientation/08-pre-flight-and-assessment.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, docs/books/guides/platform-host-implementation.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 25, 2026. Asked whether Book 10's Appendix B should have its own topic and be fully fleshed out, he was shown that Book 01, Chapter 03 asks for the reverse-proxy choice and the standby model to be recorded and that the register held neither; he answered \"Go on Phase 1, use your recommendations\". This records the design the books already describe; it doesn't change it."
 
 - id: WD-178
@@ -2363,7 +2363,7 @@
   sources: []
   pages: [docs/books/b01-transformation-arc/03-platform-foundation.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, docs/books/guides/platform-host-implementation.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 25, 2026, in the same answer as WD-177. This records the standby model Book 01, Chapter 03 and Book 10, Appendix B already describe."
 
 - id: WD-179
@@ -2382,7 +2382,7 @@
   - {title: 'AWS, IAM Roles Anywhere, Get temporary security credentials (credential helper)', url: 'https://docs.aws.amazon.com/rolesanywhere/latest/userguide/credential-helper.html'}
   pages: [docs/books/guides/provider-notices-implementation.md, docs/project-plans/developer-workbooks/provider-notices/08-deploying-to-test-and-production.md, docs/books/b15-day2-operations/14-provider-notices.md, examples/provider-notices/README.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 25, 2026. Shown an outside review of the Provider Notices guide, which found it didn't say what the collector is or where it runs in production, and a recommended host, run-as identity and sign-in per provider, he answered \"Go with all your recommendations, keep Google G5 optional\". Shown that no Learn page confirms az login --identity on an Arc-enabled server, he chose the reader app's certificate for Azure. Not yet run on a live server: the gMSA task principal and each unattended sign-in are proved in the runbook's test stage."
 - id: WD-180
   date: 2026-11-27
@@ -2398,7 +2398,7 @@
   - {title: 'Microsoft Learn, Manage group Managed Service Accounts', url: 'https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts'}
   pages: [docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, examples/estate-inventory/README.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: drafted November 27, 2026 at the workbook owner's request. Shown that Appendix B's closed list didn't cover the estate inventory, and that Book 01, Chapter 03, Book 00, Chapter 08, Book 02, Chapter 07 and Appendix B disagreed about where the assessment runs, which identity calls Graph and whether Tier B runs on a schedule, he answered \"Yes, draft the decision\". Shown the draft, with the four conflicts it settles, he answered \"Approve WD-180\" (November 27, 2026). Not yet run on a live host: the gMSA task principal, the certificate file's sign-in without a password and the paths a Tier A run opens are proved in a test stage."
 - id: WD-181
   date: 2026-11-27
@@ -2414,7 +2414,7 @@
   - {title: 'Microsoft Learn, Microsoft Graph permissions reference', url: 'https://learn.microsoft.com/graph/permissions-reference'}
   pages: [docs/reference/permissions-by-run.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: drafted November 27, 2026 at the workbook owner's request. Asked whether PowerShell is still the right way to run assessments as scheduled tasks on the platform host, which identities several assessments need (gMSA, dMSA, Entra ID, Azure) and whether each assessment set uses its own permissions, and shown the choice between one union reader app and one per set, he answered \"Yes, draft WD-181 and add the platform column\". Shown the draft, with one reader app per set and the runs it leaves unscheduled, he answered \"Approve WD-181\" (November 27, 2026). Not yet run on a live host: each reader app's certificate sign-in and the gMSA's Windows login on a SQL Server instance are proved in a test stage."
 - id: WD-182
   date: 2026-11-27
@@ -2431,7 +2431,7 @@
   - {title: 'SailPoint API specification v3, listAccessRequestStatus', url: 'https://github.com/sailpoint-oss/api-specs/blob/main/idn/v3/paths/access-request-status.yaml'}
   pages: [examples/help-desk-automation/README.md, docs/books/b15-day2-operations/12-the-day-two-runbook.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: drafted November 27, 2026 at the workbook owner's request. Shown three places an approved help desk request could run (SailPoint's own workflow, a ServiceNow flow, or a pipeline on the platform host), he answered \"Option 3, draft WD-182 and build phase 3\". Shown the draft, with the pipeline, its checks and its identities, he answered \"Approve WD-182 and the Learn coverage map\" (November 27, 2026). Not yet run against a live tenant, instance or SailPoint tenant: the worker app's permissions (Learn's table for the Temporary Access Pass names a read permission as least privileged for the page, so the create is declared with the write permission until a test tenant shows otherwise), the hand-off and the clearing job are proved in a test stage. WD-184, drafted November 28, 2026 and awaiting his approval, would replace this decision's sentence on the ServiceNow and SailPoint sign-ins and their secrets. WD-189 (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters."
 - id: WD-183
   date: 2026-11-27
@@ -2443,7 +2443,7 @@
   sources: []
   pages: [docs/books/guides/platform-host-implementation.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, docs/books/b13-governance/04-change-control-and-provenance.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 27, 2026. Shown that the platform host guide adds a domain join, an LDAP bind account and gMSAs without citing WD-065, and offered one exception, an exemption or an Entra-only host, he chose \"One WD-065 exception (Recommended)\". The authorizing official's approval of the exception is the agency's; the workbook records the exception as program design."
 - id: WD-184
   date: 2026-11-28
@@ -2462,7 +2462,7 @@
   - {title: 'Microsoft Learn, about_Environment_Variables', url: 'https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_environment_variables'}
   pages: [examples/help-desk-automation/README.md, docs/project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md, docs/project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: drafted November 28, 2026 at the workbook owner's request. Writing Building Help Desk Automation, Chapters 04 to 06, showed that SailPoint's specification gives the status read no client-credentials option and that an environment variable can't be limited to one gMSA. Shown a recommendation to prove the token and fall back to a dedicated identity's personal access token, and to keep the secrets where only the gMSA can read them, he answered \"proceed with all\". Approved November 28, 2026: shown the drafted text in the status report, he answered \"Approve\" and chose all three waiting decisions. WD-182 stands as amended. Not yet run against a live host or SailPoint tenant: whether the API client's token gets a 403, whether the one-time task can protect a secret as the gMSA (DPAPI keeps its key in the user's profile, which the task must load), and whether the gMSA's DPAPI key survives its automatic password change are proved in the test stage. WD-189 (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters."
 - id: WD-185
   date: 2026-11-28
@@ -2479,7 +2479,7 @@
   - {title: 'Microsoft Learn, Manage group Managed Service Accounts', url: 'https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts'}
   pages: [docs/books/guides/service-account-migration.md, docs/books/guides/msa-request-pack.md, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md, examples/non-person-identity/config/calls-ch06.json]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: drafted November 28, 2026 for the workbook owner, who asked for a change request type and a name suggester and answered \"Proceed with all recommendations\"; the recommendations included drafting, not settling, any right the pipeline doesn't hold. Approved November 28, 2026: shown the drafted text in the status report, he answered \"Approve\" and chose all three waiting decisions. The pages and the kit now follow option 2 (updated November 29, 2026): the pipeline sends a gMSA's change writes with the three rights, a person sends a dMSA's, and the service accounts guide's Set it up once, step 5, delegates the rights. The rights reach only application objects: the pipeline's own gMSA, the assessment gMSA and their host groups sit in a Tier 0 OU the pipeline has no permission on (WD-187, November 29, 2026)."
 
 - id: WD-186
@@ -2501,7 +2501,7 @@
   - {title: 'Gitea Documentation, Gitea Runner', url: 'https://docs.gitea.com/runner/'}
   pages: [docs/books/guides/github-enterprise-server-on-hyper-v.md, docs/books/guides/platform-host-implementation.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, docs/books/b10-cloud-boundary/07-the-front-door.md]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 28, 2026. In his request (\"Portal - Git Server\") he set the rule: \"The requirement is GitHub and on-premises: use GitHub Enterprise Server (GHES) on Hyper-V, with Windows self-hosted runners\", and a small internal Git service uses Gitea on Windows Server 2025 and IIS. Shown a comparison of his Gitea deployment draft with the platform host guide and five open choices (Windows Server 2022 while GitHub's lists stop there, the Actions object store, a separate runner server for Gitea, generic examples in place of the draft's retired organizational-attribute model (WD-003), and WD-177 left as it is), he answered \"Go with your recommendations, draft WD-184\"; WD-184 and WD-185 were taken by then, so this is WD-186. Approved November 28, 2026: shown the drafted text in the status report, he answered \"Approve\" and chose all three waiting decisions. Not yet run: no GitHub Enterprise Server instance, Hyper-V host or runner was built for the guide, and a runner service under a gMSA is proved in a test stage."
 
 - id: WD-187
@@ -2516,7 +2516,7 @@
   - {title: 'Microsoft Learn, Manage group Managed Service Accounts', url: 'https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts'}
   pages: [docs/books/guides/service-account-migration.md, docs/books/guides/msa-request-pack.md, docs/books/b02-identity/08-assessing-the-forest.md, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md, docs/training/non-person-identity/15-your-first-gmsa.md, examples/non-person-identity/config/calls-ch06.json]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 29, 2026. He was asked: \"Self-access gap: the paper recommends a separate Tier 0 OU for the pipeline's own account and host group, but the repo puts DL-gMSA-msapipe-Hosts in the OU the pipeline can write. What should happen?\" He chose \"Paper + fix repo (Recommended)\", described as: \"Keep the paper's recommendation, and in a second PR move gmsa-msapipe, gmsa-fmpassess and their groups to a Tier 0 OU across the guide, kit and proposal.\" The pages, the kit and the proposal follow this decision. Not yet run in a domain: the read-back is design guidance until it runs in the test domain. WD-188 (November 29, 2026) extends this decision to the help desk request pipeline's gMSA, gmsa-fmphelpdesk, and its DL-gMSA-fmphelpdesk-Hosts group."
 
 - id: WD-188
@@ -2531,7 +2531,7 @@
   - {title: 'Microsoft Learn, Manage group Managed Service Accounts', url: 'https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts'}
   pages: [docs/books/guides/service-account-migration.md, docs/project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md, docs/training/help-desk-automation/06-deploying-to-test-and-production.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, examples/help-desk-automation/README.md, examples/non-person-identity/config/calls-ch06.json]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 29, 2026. Shown the recommendation that the help desk request pipeline's own gMSA and its host group go into the Tier 0 OU too, because the worker app it signs in as holds User Administrator and password-reset permissions, he answered \"Do all recommended\". WD-187 was still in an open pull request; this entry amends it, as WD-184 amends WD-182, instead of rewriting its choice. Not yet run in a domain: the read-back is design guidance until it runs in the test domain. WD-189 (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters."
 
 - id: WD-189
@@ -2545,5 +2545,5 @@
   - {title: 'Microsoft Learn, New-ADServiceAccount', url: 'https://learn.microsoft.com/powershell/module/activedirectory/new-adserviceaccount'}
   pages: [docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, docs/books/guides/service-account-migration.md, docs/project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md, docs/project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md, docs/training/help-desk-automation/06-deploying-to-test-and-production.md, docs/reference/permissions-by-run.md, examples/help-desk-automation/README.md, examples/non-person-identity/powershell/NpiCore/NpiCore.psm1]
   prs: []
-  status: settled
+  status: recommended
   note: "Basis: workbook owner decision, November 29, 2026. He was asked: \"The help desk gMSA's name, gmsa-fmphelpdesk, is 16 characters, and the naming standard allows 15. Rename it?\" He chose \"Rename to gmsa-fmphelpdsk (Recommended)\". WD-182, WD-184 and WD-188 keep the old name in their text, as decided; this entry amends them, as WD-184 amends WD-182 and WD-188 amends WD-187, instead of rewriting them, and their notes point here. Not yet run in a domain."

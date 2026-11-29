@@ -1,64 +1,64 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.612
+00:00:00.100 --> 00:00:02.500
 Two outputs carry the chapter's end date.
 
 2
-00:00:02.612 --> 00:00:06.284
+00:00:02.500 --> 00:00:06.004
 The island list holds every
 account that will stay on Kerberos,
 
 3
-00:00:06.284 --> 00:00:10.662
+00:00:06.004 --> 00:00:10.242
 under the name it will end up with, along
 with its disposition from Chapter 3,
 
 4
-00:00:10.662 --> 00:00:13.486
+00:00:10.242 --> 00:00:12.976
 its owner, its end date and
 the date that bounds it,
 
 5
-00:00:13.486 --> 00:00:17.087
+00:00:12.976 --> 00:00:16.462
 and whether it's ready to hand to
 the program's retirement work.
 
 6
-00:00:17.087 --> 00:00:19.535
+00:00:16.462 --> 00:00:18.808
 An account kept on Kerberos is ready only
 
 7
-00:00:19.535 --> 00:00:22.199
+00:00:18.808 --> 00:00:21.362
 with the authorizing
 official's acceptance.
 
 8
-00:00:22.199 --> 00:00:26.700
+00:00:21.362 --> 00:00:25.376
 The hand-off flag only turns true
 when every single row is ready.
 
 9
-00:00:26.700 --> 00:00:29.996
+00:00:25.376 --> 00:00:28.465
 The reconciliation covers
 every managed account,
 
 10
-00:00:29.996 --> 00:00:32.900
+00:00:28.465 --> 00:00:31.187
 existing or planned, and
 says where it ends up.
 
 11
-00:00:32.900 --> 00:00:36.167
+00:00:31.187 --> 00:00:34.213
 When the program confirms
 its end-state decision,
 
 12
-00:00:36.167 --> 00:00:39.992
+00:00:34.213 --> 00:00:37.755
 the program dates file changes
 in a reviewed pull request,
 
 13
-00:00:39.992 --> 00:00:44.375
+00:00:37.755 --> 00:00:41.830
 and Chapter 3's run and this one are
 repeated well before A D retires.

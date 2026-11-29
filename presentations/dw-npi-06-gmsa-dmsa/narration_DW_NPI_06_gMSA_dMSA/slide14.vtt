@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.275
+00:00:00.100 --> 00:00:03.250
 Reading the findings is where
 the rules become concrete.
 
 2
-00:00:03.275 --> 00:00:06.725
+00:00:03.250 --> 00:00:06.250
 Every decision here is the
 owner's, from Chapter 3.
 
 3
-00:00:06.725 --> 00:00:10.798
+00:00:06.250 --> 00:00:10.220
 One web server account is trusted
 for unconstrained delegation,
 
 4
-00:00:10.798 --> 00:00:15.852
+00:00:10.220 --> 00:00:15.145
 which stops working after a delegated
 migration, so its owner kept it on Kerberos,
 
 5
-00:00:15.852 --> 00:00:20.000
+00:00:15.145 --> 00:00:19.188
 with the authorizing official's
 acceptance, but it has no S P N owner.
 
 6
-00:00:20.000 --> 00:00:23.831
+00:00:19.188 --> 00:00:22.765
 Two group accounts still name
 computer accounts as retrievers,
 
 7
-00:00:23.831 --> 00:00:28.675
+00:00:22.765 --> 00:00:27.288
 while their reviewed lists name one group
 of hosts each, so the plan corrects both.
 
 8
-00:00:28.675 --> 00:00:32.138
+00:00:27.288 --> 00:00:30.490
 An intranet account being
 re-platformed has no owner
 
 9
-00:00:32.138 --> 00:00:35.287
+00:00:30.490 --> 00:00:33.400
 and an end date years out,
 so it can't be reconciled.
 
 10
-00:00:35.287 --> 00:00:40.050
+00:00:33.400 --> 00:00:37.919
 Meanwhile the plan completes a migration
 that started forty days ago, and creates
 
 11
-00:00:40.050 --> 00:00:44.813
+00:00:37.919 --> 00:00:42.437
 two group accounts with a thirty-day interval;
 the print account's is outbound-only.
 
 12
-00:00:44.813 --> 00:00:48.580
+00:00:42.437 --> 00:00:46.060
 Each write shows its request,
 its change, and who sends it.

@@ -132,7 +132,7 @@ ALTER ROLE [db_datareader] ADD MEMBER [sql-app-readers];
 
 ## Step 3 — The parallel run
 
-**Keep the Windows logins enabled** alongside the new Entra logins. Both work; nothing is removed. This is the side-by-side validation the program's decision requires, and it's what makes the cutover reversible. The program's sequence is create, validate, disable, observe for 30 days, then drop ([Chapter 11](11-three-principal-types.md)); this step covers validation, and the 30-day observation follows the disable in Step 4.
+**Keep the Windows logins enabled** alongside the new Entra logins. Both work; nothing is removed. This is the side-by-side validation the workbook recommends, and it's what makes the cutover reversible. The recommended sequence is create, validate, disable, observe for 30 days, then drop ([Chapter 11](11-three-principal-types.md)); this step covers validation, and the 30-day observation follows the disable in Step 4.
 
 Observe which authentication scheme connections actually use while both logins are enabled. Querying these views needs `VIEW SERVER STATE`, or `VIEW SERVER PERFORMANCE STATE` on SQL Server 2022 and later.[^r05-dm-exec-connections]
 
@@ -197,7 +197,7 @@ The Windows database users from Step 2 are still in place, so re-enabling the lo
 
 ## The `sa` account
 
-If the R03 audit flagged `sa` as enabled (`EntraIDBlockers`), remediate it here, independently of user migration. Confirm first that another `sysadmin` can sign in, such as the Entra admin set in [Runbook R04](r04-arc-deployment-and-managed-identity.md). Then disable `sa` and rename it: the program's standard is both ([Chapter 12](12-the-engine-authentication-decision.md)), and `ALTER LOGIN ... WITH NAME` renames a login.[^r05-alter-login-name] It's never a migration target; it's a finding to close.
+If the R03 audit flagged `sa` as enabled (`EntraIDBlockers`), remediate it here, independently of user migration. Confirm first that another `sysadmin` can sign in, such as the Entra admin set in [Runbook R04](r04-arc-deployment-and-managed-identity.md). Then disable `sa` and rename it: the workbook recommends both ([Chapter 12](12-the-engine-authentication-decision.md)), and `ALTER LOGIN ... WITH NAME` renames a login.[^r05-alter-login-name] It's never a migration target; it's a finding to close.
 
 ```sql
 ALTER LOGIN [sa] DISABLE;
@@ -216,7 +216,7 @@ SELECT SERVERPROPERTY('IsExternalAuthenticationOnly') AS sql_auth_disabled;   --
 
 This section applies the conventions of [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md) to the steps above and adds only what was missing.
 
-**Authority:** risk-based recommended for the parallel run and the disable-then-drop sequence, which are the program's decisions for a reversible cutover ([Chapter 12](12-the-engine-authentication-decision.md#decision-2-the-parallel-run-sequence-is-required)); Microsoft-recommended for auditing which principals connect before SQL authentication is disabled, and for keeping a working Entra administrative login first (Learn, "Disable SQL authentication for SQL Server enabled by Azure Arc," read Nov 11, 2026);[^r05-disable-sql] risk-based recommended for disabling and renaming `sa`, the program's standard ([Chapter 12](12-the-engine-authentication-decision.md#decision-3-sql-authentication-eliminated-sa-disabled-and-renamed)).
+**Authority:** risk-based recommended for the parallel run and the disable-then-drop sequence, which the workbook recommends for a reversible cutover ([Chapter 12](12-the-engine-authentication-decision.md#decision-2-the-parallel-run-sequence-is-required)); Microsoft-recommended for auditing which principals connect before SQL authentication is disabled, and for keeping a working Entra administrative login first (Learn, "Disable SQL authentication for SQL Server enabled by Azure Arc," read Nov 11, 2026);[^r05-disable-sql] risk-based recommended for disabling and renaming `sa`, the workbook's recommended standard ([Chapter 12](12-the-engine-authentication-decision.md#decision-3-sql-authentication-eliminated-sa-disabled-and-renamed)).
 **Applies:** instances that completed [Runbook R04](r04-arc-deployment-and-managed-identity.md). Environment-dependent: the Disable SQL Authentication setting needs SQL Server 2025 on Windows with a primary managed identity and extension version `1.1.3394.392` or later.[^r05-disable-sql]
 
 | How-section subsection | In this runbook |

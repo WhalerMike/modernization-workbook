@@ -13518,71 +13518,71 @@
     "Chapter 06: gMSAs, dMSAs and the Kerberos Island"
    ],
    [
-    42,
+    39,
     "Why every gMSA and dMSA needs an end date"
    ],
    [
-    95,
+    90,
     "What gMSAs and dMSAs are, and where the code runs"
    ],
    [
-    134,
+    141,
     "Learn's four procedures, pinned and run"
    ],
    [
-    172,
+    176,
     "What the procedures leave to you: the key and the steps"
    ],
    [
-    213,
+    216,
     "What they leave to you: limits, waits and deletes"
    ],
    [
-    250,
+    252,
     "The code, Chapter 03's decisions and four inputs"
    ],
    [
-    306,
+    305,
     "The check: ten rules, NPI-KRB-01 to NPI-KRB-10"
    ],
    [
-    363,
+    359,
     "The plan: one action per account"
    ],
    [
-    415,
+    409,
     "The island list and the reconciliation"
    ],
    [
-    453,
+    455,
     "The separate write path, and its refusals"
    ],
    [
-    509,
+    504,
     "Who builds, runs and reviews it, and with what rights"
    ],
    [
-    560,
+    558,
     "Lab 1: Learn's procedures, then the check"
    ],
    [
-    602,
+    597,
     "Lab 1: reading the findings and the plan"
    ],
    [
-    655,
+    647,
     "Lab 1: the island list, a dry run and a refusal"
    ],
    [
-    703,
+    694,
     "Lab 2: a test domain, a real migration"
    ],
    [
-    756,
+    743,
     "Dangers, and the guard for each"
    ],
    [
-    811,
+    794,
     "Done when: the chapter's checklist"
    ]
   ],
@@ -21958,51 +21958,51 @@
     "Set up the forest once, in this order"
    ],
    [
-    183,
+    217,
     "The KDS root key: one per forest, and the wait"
    ],
    [
-    226,
+    260,
     "A new gMSA for a new application"
    ],
    [
-    280,
+    314,
     "An SPN only when the new workload needs one"
    ],
    [
-    320,
+    354,
     "Try it: Learn's KDS and gMSA steps on the stand-ins"
    ],
    [
-    365,
+    398,
     "Try it: check the three requests (S1)"
    ],
    [
-    404,
+    437,
     "Try it: what goes to Chapter 06, with no old account"
    ],
    [
-    431,
+    465,
     "Try it: plan the timesheet gMSA (S4)"
    ],
    [
-    470,
+    504,
     "Try it: the same plan, before and after the setup"
    ],
    [
-    505,
+    539,
     "Lab 2: the setup and the gMSA in a test domain"
    ],
    [
-    556,
+    594,
     "The federal requirement and the evidence the ISSO keeps"
    ],
    [
-    622,
+    661,
     "Check yourself: two questions on your first gMSA"
    ],
    [
-    665,
+    703,
     "Summary: set up once, then the standard from day one"
    ]
   ],

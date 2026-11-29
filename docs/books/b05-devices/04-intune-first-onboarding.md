@@ -219,7 +219,7 @@ Doctrine carve-outs for cases that can't follow the main path. Each needs writte
 | C. Pre-2025 Windows servers | Windows Server 2019 and 2022 hosts whose OS upgrade isn't yet feasible | Entra ID sign-in for Arc-enabled Windows servers requires Windows Server 2025 or later with Desktop Experience.[^c04-arc-login] Arc-managed without Entra ID sign-in is an acceptable interim state. |
 | D. Windows endpoints that can't enroll | Instrument and laboratory PCs locked to a vendor's validated image, operational technology workstations, and hosts in disconnected enclaves | Some devices can't take MDM without breaking a vendor certification, and some can't reach the cloud at all. Recording them as governed exceptions is better than leaving them outside the inventory. |
 
-Exception C rests on Microsoft's support boundary, footnoted above, not on a program decision.
+Exception C rests on Microsoft's support boundary, footnoted above, not on a workbook recommendation.
 
 ### Path D under the compliant-device policies
 

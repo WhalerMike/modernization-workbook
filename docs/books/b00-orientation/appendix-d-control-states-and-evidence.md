@@ -156,7 +156,7 @@ A recommendation states its authority and where it applies. "Must" is kept for w
 |---|---|---|---|
 | **Mandated** | Authority | A law, OMB memorandum, CISA directive, NIST standard adopted by policy, or FedRAMP requirement requires it of the agency | The source and the passage, in a note |
 | **Microsoft-recommended** | Authority | Microsoft's documentation recommends it | The Learn page and the date read |
-| **Risk-based recommended** | Authority | The workbook recommends it as the program's position, for a stated risk | The risk, and that it is the program's position |
+| **Risk-based recommended** | Authority | The workbook recommends it, for a stated risk; the agency decides whether to adopt it | The risk, and that it is the workbook's recommendation |
 | **Optional** | Authority | It adds value but nothing depends on it | What it adds |
 | **License-dependent** | Applicability | It needs a license or add-on the agency may not hold | The license, from Learn |
 | **Environment-dependent** | Applicability | It depends on the cloud (commercial or GCC), the platform or the estate | Where it applies, and what to do where it doesn't |

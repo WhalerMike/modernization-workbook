@@ -62,7 +62,7 @@ The table summarizes each phase. Chapters 08 to 10 of this book walk through the
 
 The short project plan's first phase, charter and alignment, has no separate number here. It is the entry work of Phase 0: sponsor, project lead and domain leads named, scope and constraints confirmed, evidence and provenance expectations agreed, and a first risk register opened. Its exit test stays useful as Phase 0's first check: leadership can state the problem, the target outcome and how success will be measured.
 
-Who clears each gate is settled in [Book 01, Chapter 09](../b01-transformation-arc/09-who-leads-the-transformation.md) and summarized in [Chapter 07](07-who-runs-the-program.md) of this book. In short, the steward clears G0, G1 and G4 and co-signs G2 with the executive sponsor; the sponsor and steering committee clear G3; the sponsor and the CIO clear G5.
+The workbook's recommended gate authorities are set out in [Book 01, Chapter 09](../b01-transformation-arc/09-who-leads-the-transformation.md) and summarized in [Chapter 07](07-who-runs-the-program.md) of this book. In short, the steward clears G0, G1 and G4 and co-signs G2 with the executive sponsor; the sponsor and steering committee clear G3; the sponsor and the CIO clear G5.
 
 ## Mapping the master plan onto the gates
 

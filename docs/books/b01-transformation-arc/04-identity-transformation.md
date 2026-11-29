@@ -40,7 +40,7 @@ Federal zero trust policy points the same way. OMB M-22-09 requires agencies to 
 
 ## The four mechanisms
 
-Cloud identity platforms provide individually powerful tools. The program uses them together to replace what the OU tree did.
+Cloud identity platforms provide individually powerful tools. The workbook recommends using them together to replace what the OU tree did.
 
 | Mechanism | What it replaces |
 |-----------|------------------|
@@ -78,7 +78,7 @@ Organizational position is carried in attributes on every governed user object (
 
 Use a native Entra attribute wherever one exists (`department`, `jobTitle`, `employeeId`, `employeeType`, `employeeHireDate`, `employeeLeaveDateTime`, `employeeOrgData` and `manager`), and add an extension attribute only where a dynamic membership rule needs a value it can't read natively. Rules can read `department`, `jobTitle`, `employeeId` and `extensionAttribute1` through `15`, among others, plus directory extension properties; they can't read `employeeType`, `employeeOrgData` or `manager` (direct-reports groups use a separate rule form).[^c04-dyn-rules] [Book 03, Chapter 06](../b03-hr-identity/06-canonical-attribute-schema.md) fixes the carriers: coded organization, worker-type and position-category attributes for access targeting, and the date attributes that drive the lifecycle. The examples below follow it. Book 03 reserves `extensionAttribute2` and `extensionAttribute3` for hire and termination dates on AD-landed users, so don't use them for department or division.
 
-Entra ID has several places an attribute can live: native properties, the fifteen extension attributes, directory extensions, custom security attributes, and the device object's own properties, and dynamic rules can read only some of them. The companion guide's [attributes section](../guides/attribute-driven-migration.md#attributes) compares each store with Active Directory, attribute by attribute, and Book 03, Chapter 06 sets out [which store the program uses for what](../b03-hr-identity/06-canonical-attribute-schema.md#the-attribute-stores).
+Entra ID has several places an attribute can live: native properties, the fifteen extension attributes, directory extensions, custom security attributes, and the device object's own properties, and dynamic rules can read only some of them. The companion guide's [attributes section](../guides/attribute-driven-migration.md#attributes) compares each store with Active Directory, attribute by attribute, and Book 03, Chapter 06 sets out [which store the workbook recommends for what](../b03-hr-identity/06-canonical-attribute-schema.md#the-attribute-stores).
 
 `extensionAttribute1` through `15` exist in both landing zones. For synced users AD is the source and the Entra values are read-only; for cloud-only users they can be set directly.[^c04-onprem-ext] Once AD is no longer the source, HR-driven inbound provisioning writes the same values straight to Entra ID, so the attribute source has to be planned before AD retires. API-driven and HR-driven inbound provisioning are included with Microsoft Entra ID P1 and above, and need a P1 or higher license for every user they provision.[^c04-api-prov][^c04-hr]
 
