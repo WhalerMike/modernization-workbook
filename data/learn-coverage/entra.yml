@@ -2542,6 +2542,7 @@ pages:
   - docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md
   - docs/reference/source-register.md
   - docs/training/non-person-identity/_verification/learning-path.md
+  - examples/msa-request-pack/decision-paper/forest-readiness-paper.html
   - examples/msa-request-pack/proposal/proposal_content.py
   - examples/third_party/entra-service-account-pages/SNAPSHOT.md
   - examples/third_party/entra-service-account-pages/snapshot.json
