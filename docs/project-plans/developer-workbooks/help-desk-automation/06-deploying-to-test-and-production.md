@@ -42,7 +42,7 @@ Every command below was written against the kit's code and Microsoft Learn's, Se
 | Where each part runs, and as whom | [WD-181](../../../about/decision-register.md#wd-181) (the read-only jobs), [WD-182](../../../about/decision-register.md#wd-182) (the pipeline), and [WD-184](../../../about/decision-register.md#wd-184), a draft amendment to WD-182 awaiting approval (the pipeline's SailPoint token and where its secrets live) |
 | What the host lists for the help desk jobs and the pipeline | [Book 10, Appendix B](../../../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md): the tasks, schedules and paths in [D.7](../../../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md#d.7-help-desk-jobs-and-the-request-pipeline), the identities in [B.4](../../../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md#b.4-the-hosts-own-identities) and B.6, the folders in E.4 |
 | The host's Active Directory footprint, both gMSAs included | [WD-183](../../../about/decision-register.md#wd-183), one exception to WD-065, cited by the [platform host guide](../../../books/guides/platform-host-implementation.md) and [Book 10, Appendix B](../../../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md) |
-| How a gMSA is requested, approved and created | The managed service account standard: requested through the agency's system access management tool, approved in SailPoint, created by the program's pipeline ([WD-163](../../../about/decision-register.md#wd-163)) |
+| How a gMSA is requested, approved and created | The managed service account standard: requested through the agency's system access management tool, approved in SailPoint, created by the program's pipeline ([WD-163](../../../about/decision-register.md#wd-163)). This kit's two gMSAs are the exception: they are Tier 0 objects that a Tier 0 administrator creates by hand in the Tier 0 OU, where the program's pipeline has no permission ([WD-187](../../../about/decision-register.md#wd-187), [WD-188](../../../about/decision-register.md#wd-188)) |
 | Every permission each run needs | [Permissions by Run](../../../reference/permissions-by-run.md#help-desk-automation), built from the kit's `config/calls.json` |
 | The ServiceNow items and SailPoint profiles | [Chapter 04](04-requests-in-servicenow-and-sailpoint.md) |
 
@@ -71,7 +71,7 @@ Each step ends with what it supports. The controls and KSIs are the kit's [`conf
 | Approval | By | Before | Recorded in |
 |---|---|---|---|
 | The change record for the stage | Change advisory board | Step 1.1 | The change record |
-| The two gMSAs | SailPoint, through the managed service account standard | Step 1.1 | SailPoint; WD-183's exception |
+| The two gMSAs | A Tier 0 administrator, by hand in the Tier 0 OU (WD-187, WD-188) | Step 1.1 | The change record; WD-183's exception |
 | Promotion to production | ISSO and the change advisory board | Stage 2 | The go/no-go record |
 | Each catalog item turned on in production | Change manager | Step 2.4 | The change record |
 
@@ -148,7 +148,7 @@ The host's test stage, against a test tenant with Microsoft Entra Connect synchr
 
 ### Step 1.1: The two gMSAs
 
-Both were requested through the agency's system access management tool and approved in SailPoint, and the program's pipeline created them with the host in each retriever group (WD-163, WD-183). Install and test each on the host:[^ht06-gmsa]
+Both are Tier 0 objects. A Tier 0 administrator created them by hand, under the stage's change record, in `<tier0-service-account-ou>` with their groups `DL-gMSA-fmpassess-Hosts` and `DL-gMSA-fmphelpdesk-Hosts`, and added the host to each group. The program's pipeline has no permission in that OU, and the Non-Person Identity kit refuses any write to the two accounts or their groups, so a stolen pipeline credential can't add a computer that then retrieves either password ([WD-187](../../../about/decision-register.md#wd-187), [WD-188](../../../about/decision-register.md#wd-188)). WD-183's exception covers both. Install and test each on the host:[^ht06-gmsa]
 
 ```powershell
 Install-ADServiceAccount -Identity gmsa-fmpassess
@@ -161,7 +161,7 @@ Test-ADServiceAccount -Identity gmsa-fmphelpdesk
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
-| AC-6; IA-5 | Two service identities with no password anyone holds, one for reading and one for writing | KSI-IAM-JIT | The SailPoint approvals; WD-183's exception |
+| AC-6; IA-5 | Two service identities with no password anyone holds, one for reading and one for writing | KSI-IAM-JIT | The change record for the Tier 0 administrator's work; WD-183's exception |
 
 ### Step 1.2: The two apps
 
@@ -373,7 +373,7 @@ Each morning, read the last run's `queue.json` and the four jobs' latest folders
 
 | Evidence | From |
 |---|---|
-| The SailPoint approvals of both gMSAs, and WD-183's exception | Step 1.1 |
+| The change record for both gMSAs, created by a Tier 0 administrator in the Tier 0 OU, and WD-183's exception | Step 1.1 |
 | Each app's grants against the kit's declared permissions | Step 1.2 |
 | The folders' access | Step 1.3 |
 | The secret files' access, and which SailPoint token worked | Steps 1.4, 1.8 |
@@ -415,7 +415,7 @@ Not yet specified: whether the one-time task loads the gMSA's profile so DPAPI c
 
 ## Checklist
 
-- [ ] Both gMSAs approved in SailPoint, covered by WD-183, installed and tested on the host.
+- [ ] Both gMSAs created by a Tier 0 administrator in the Tier 0 OU, covered by WD-183, installed and tested on the host.
 - [ ] Each app holds only its kit's permissions; only the worker app holds a directory role, User Administrator.
 - [ ] Both credential folders readable only by their gMSA and Tier 0.
 - [ ] Neither settings file holds a secret or a placeholder; both secrets are DPAPI-protected files only the pipeline's gMSA can decrypt.

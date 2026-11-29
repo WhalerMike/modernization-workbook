@@ -164,9 +164,9 @@ function Import-NpiStdStandard {
     <#
     .SYNOPSIS
         Reads the reviewed standard settings (domain, serviceAccountOu, groupOu, and the optional
-        tier0ServiceAccountOu that holds the pipeline's and the assessment account's own gMSAs and
-        groups, WD-187) and returns them with the file's SHA-256. A missing value throws: there is
-        no default OU.
+        tier0ServiceAccountOu that holds the pipeline's, the assessment account's and the help desk
+        request pipeline's own gMSAs and groups, WD-187 and WD-188) and returns them with the
+        file's SHA-256. A missing value throws: there is no default OU.
     .EXAMPLE
         $std = Import-NpiStdStandard -Path tests/fixtures/ch12/standard.json
         $std.ServiceAccountOu
@@ -286,7 +286,7 @@ function Test-NpiStdRequest {
         elseif ($bare -cnotmatch '^[a-z0-9-]+$') { $why.Add('lowercase letters, digits and hyphens only (WD-173)') }
         elseif ($bare -match "^(?i)$prefix-$([regex]::Escape($app))-(.+)$" -and $Matches[1] -notmatch "^($roles)$") { $why.Add("role suffix '-$($Matches[1])' isn't one of $(($script:RoleSuffixes | ForEach-Object { "-$_" }) -join ', ') (WD-173)") }
         if ("$(Get-NpiStdProp $q 'requestKind' '')" -ne 'Change' -and $names.ContainsKey($name.ToLowerInvariant()) -and $names[$name.ToLowerInvariant()] -gt 1) { $why.Add('another request names the same account') }
-        # WD-187: the pipeline's and the assessment account's own gMSAs are Tier 0, changed by hand, never through a request.
+        # WD-187, WD-188: the pipeline's, the assessment account's and the help desk request pipeline's own gMSAs are Tier 0, changed by hand, never through a request.
         $t0 = Test-NpiTier0Object -Value $name; if ($t0) { $why.Add($t0) }
         if ($why.Count) { & $add 'NPI-STD-03' 'Finding' "Name '$name' isn't to the standard (WD-159): $($why -join '; ')" }
 
@@ -495,7 +495,7 @@ function Test-NpiStdReconciliation {
 
         $ret = @(Get-NpiStdProp $a 'PrincipalsAllowedToRetrieveManagedPassword' @() | Where-Object { $_ } | ForEach-Object { "$_" })
         $wantGroup = if ($r -and "$($r.AppShortName)") { Get-NpiStdRetrieverGroupDn -AppShortName "$($r.AppShortName)" -GroupOu $Standard.GroupOu } else { '' }
-        # WD-187: a Tier 0 account (the pipeline's or the assessment account's own) keeps its group in the Tier 0 OU, never in the OU the pipeline writes.
+        # WD-187: a Tier 0 account (the pipeline's, the assessment account's or the help desk request pipeline's own) keeps its group in the Tier 0 OU, never in the OU the pipeline writes.
         $isTier0 = [bool](Test-NpiTier0Object -Value $name)
         $retOk = $ret.Count -eq 1 -and (Get-NpiStdCn $ret[0]) -like 'DL-gMSA-*-Hosts' -and (-not $wantGroup -or $ret[0] -ieq $wantGroup)
         if ($retOk -and $isTier0) { $retOk = -not $ret[0].EndsWith($groupSuffix, [StringComparison]::OrdinalIgnoreCase) -and (-not $tier0Ou -or $ret[0].EndsWith(",$tier0Ou", [StringComparison]::OrdinalIgnoreCase)) }
@@ -525,7 +525,7 @@ function Test-NpiStdReconciliation {
         $inTier0 = $tier0Ou -and $dn.EndsWith(",$tier0Ou", [StringComparison]::OrdinalIgnoreCase)
         # WD-187: the Tier 0 accounts live in the Tier 0 OU, where the pipeline has no permission; nothing else does.
         if ($isTier0 -and ($inOu -or ($tier0Ou -and -not $inTier0))) { $f.Add((New-NpiFinding 'NPI-STD-17' 'Finding' $name $lbl "A Tier 0 account outside the Tier 0 OU$(if ($tier0Ou) { " ($tier0Ou)" }): $dn. A Tier 0 administrator moves it there by hand (WD-187)")) }
-        elseif ($inTier0 -and -not $isTier0) { $f.Add((New-NpiFinding 'NPI-STD-17' 'Finding' $name $lbl "In the Tier 0 OU ($tier0Ou), which holds only the pipeline's and the assessment account's own gMSAs and groups: $dn (WD-187)")) }
+        elseif ($inTier0 -and -not $isTier0) { $f.Add((New-NpiFinding 'NPI-STD-17' 'Finding' $name $lbl "In the Tier 0 OU ($tier0Ou), which holds only the pipeline's, the assessment account's and the help desk request pipeline's own gMSAs and groups: $dn (WD-187, WD-188)")) }
         elseif (-not $inOu -and -not $isTier0) { $f.Add((New-NpiFinding 'NPI-STD-17' 'Finding' $name $lbl "Not in the service-account OU ($($Standard.ServiceAccountOu)): $dn (WD-161)")) }
 
         $requestId = if ($r) { "$($r.RequestId)" } else { '' }

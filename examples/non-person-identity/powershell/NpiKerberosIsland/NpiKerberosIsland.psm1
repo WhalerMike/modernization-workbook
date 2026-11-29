@@ -823,9 +823,10 @@ function New-NpiKrbGmsaPlan {
     $domainDn = ($Domain.Split('.') | ForEach-Object { "DC=$_" }) -join ','
     foreach ($k in 'serviceAccountOu', 'holdingOu') { if (-not "$($std[$k])".EndsWith(",$domainDn", [StringComparison]::OrdinalIgnoreCase)) { throw "ad-standard.json: $k $($std[$k]) isn't in $Domain; use the stage's own file." } }
     $tier0Ou = Get-NpiTier0Ou -Settings $std -Others @("$($std.serviceAccountOu)", "$($std.holdingOu)") -Source 'ad-standard.json'
+    # WD-187, WD-188: a Tier 0 name or group is refused first, by name, before any other check.
+    foreach ($t in $Name, $RetrieverGroupDn) { $bad = Test-NpiTier0Object -Value $t -Tier0Ou $tier0Ou; if ($bad) { throw "Refusing to plan it: $bad." } }
     $bad = Test-NpiKrbNameStandard -Name $Name -Target 'gMSA'; if ($bad) { throw $bad }
     $bad = Test-NpiKrbRetrieverShape -Retrievers @($RetrieverGroupDn) -Pattern "$($std.retrieverGroupPattern)"; if ($bad) { throw $bad }
-    foreach ($t in $Name, $RetrieverGroupDn) { $bad = Test-NpiTier0Object -Value $t -Tier0Ou $tier0Ou; if ($bad) { throw "Refusing to plan it: $bad." } }
     if (-not $RequestId) { throw 'No approved request: pass the SailPoint request (-RequestId) that approved this gMSA.' }
     if (-not $ChangeRecord) { throw 'No change record: pass the ServiceNow change (-ChangeRecord).' }
     $bad = Test-NpiKrbTags -Tags $Tags -RequestId $RequestId -ChangeRecord $ChangeRecord; if ($bad) { throw "Tags: $bad" }
@@ -926,8 +927,8 @@ function New-NpiKrbChangePlan {
     if ("$(& $get 'status')" -ne 'APPROVED' -or -not "$(& $get 'approvedOn')" -or -not @(& $get 'approvers' @()).Count) { throw "$id isn't APPROVED in SailPoint with an approval date and approvers (WD-162)." }
     if ($chg -notmatch '^CHG\d{7}$') { throw "$id has no ServiceNow change record (CHG and seven digits): '$chg'." }
     if ($type -notin $script:ChangeTypes) { throw "changeType '$type' isn't one of $($script:ChangeTypes -join ', '): an owner or sponsor change uses form 03, a retirement form 04." }
-    $bad = Test-NpiKrbNameStandard -Name $name -Target $acctType; if ($bad) { throw $bad }
     $bad = Test-NpiTier0Object -Value $name -Tier0Ou $tier0Ou; if ($bad) { throw "Refusing $id`: $bad." }
+    $bad = Test-NpiKrbNameStandard -Name $name -Target $acctType; if ($bad) { throw $bad }
     if ($name.TrimEnd('$') -notmatch "^(gmsa|dmsa)-$([regex]::Escape($app))(-[a-z0-9]+)?$") { throw "Account '$name' isn't built from appShortName '$app' (WD-159)." }
     if ($type -in 'AddHost', 'RemoveHost', 'AddSpn', 'RemoveSpn' -and -not $items.Count) { throw "$type names nothing in changeItems." }
     if ($type -in 'Tier', 'EndDate' -and $items.Count) { throw "$type takes its new value from riskTier or endDate; changeItems must be empty." }

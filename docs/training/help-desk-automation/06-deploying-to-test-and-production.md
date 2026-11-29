@@ -16,7 +16,7 @@ last-reviewed: 2026-11-28
 
 ## Introduction (3 minutes)
 
-The other modules each prove one part. The runbook puts all of it on the platform host, under the identities [WD-181](../../about/decision-register.md#wd-181) and [WD-182](../../about/decision-register.md#wd-182) name, with [WD-183](../../about/decision-register.md#wd-183)'s exception covering the two gMSAs, and rehearses taking it off again. [WD-184](../../about/decision-register.md#wd-184), a draft amendment to WD-182 awaiting approval, sets the pipeline's two secrets as files only its gMSA can decrypt, and has the test stage prove its SailPoint token before the pipeline changes anything. It runs the same commands twice, test then production; only the settings files change.
+The other modules each prove one part. The runbook puts all of it on the platform host, under the identities [WD-181](../../about/decision-register.md#wd-181) and [WD-182](../../about/decision-register.md#wd-182) name, with [WD-183](../../about/decision-register.md#wd-183)'s exception covering the two gMSAs, and rehearses taking it off again. Both gMSAs are Tier 0 objects: a Tier 0 administrator creates them and their host groups by hand in the Tier 0 OU, where the program's pipeline has no permission ([WD-187](../../about/decision-register.md#wd-187), [WD-188](../../about/decision-register.md#wd-188)). [WD-184](../../about/decision-register.md#wd-184), a draft amendment to WD-182 awaiting approval, sets the pipeline's two secrets as files only its gMSA can decrypt, and has the test stage prove its SailPoint token before the pipeline changes anything. It runs the same commands twice, test then production; only the settings files change.
 
 **The federal requirement.**
 
