@@ -349,9 +349,9 @@
     "Azure",
     "ServiceNow and automation"
    ],
-   "status": "Draft",
+   "status": "Approved",
    "family": "help-desk-automation",
-   "featured": false
+   "featured": true
   },
   {
    "id": "docs/training/hr-driven-identity/index.md",
@@ -922,7 +922,7 @@
     "Entra ID",
     "Active Directory"
    ],
-   "status": "Draft",
+   "status": "Approved",
    "family": "github-enterprise-server-on-hyper-v",
    "featured": false
   },
@@ -1271,7 +1271,7 @@
     "Non-person identity",
     "ServiceNow and automation"
    ],
-   "status": "Not tracked",
+   "status": "Approved",
    "family": "snow-sailpoint-vendor-setup",
    "featured": false
   },
@@ -1545,7 +1545,7 @@
    "topics": [
     "ServiceNow and automation"
    ],
-   "status": "Draft",
+   "status": "Approved",
    "family": "help-desk-automation",
    "featured": false
   },
@@ -2697,7 +2697,7 @@
     "Azure",
     "ServiceNow and automation"
    ],
-   "status": "Draft",
+   "status": "Approved",
    "family": "help-desk-automation",
    "featured": false
   },
