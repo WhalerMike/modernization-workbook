@@ -193,7 +193,7 @@ Added at the program owner's request of November 20, 2026 for a gMSA standardiza
 | # | Claim (short) | Where | Verdict | Source |
 |---|---|---|---|---|
 | S1 | `New-ADServiceAccount -Path` takes any OU and defaults to the Managed Service Accounts container; `-ManagedPasswordIntervalInDays` is read-only after creation; `-RestrictToOutboundAuthenticationOnly`; `-KerberosEncryptionType` | Standard settings; A3 | verified | `sam-new-adsa` |
-| S2 | The Entra "Secure gMSAs" page says gMSAs must be in the Managed Service Accounts container: differs from S1; the program uses an OU (WD-161) and cites both | Standard settings | verified; the two pages differ, recorded | `sam-entra-gmsa`, `sam-new-adsa` |
+| S2 | The Entra "Secure gMSAs" page says gMSAs must be in the Managed Service Accounts container: differs from S1; the workbook recommends an OU (WD-161) and cites both | Standard settings | verified; the two pages differ, recorded | `sam-entra-gmsa`, `sam-new-adsa` |
 | S3 | `Move-ADObject -Identity -TargetPath` | A7 | verified (cmdlet reference) | `sam-move-adobject` |
 | S4 | `dsacls /G <principal>:CC;<object type>` grants create child for one object class; Learn gives no gMSA-specific delegation steps, so the combination is design guidance, run in the test domain first | Set it up once | verified (command reference); combination not on Learn, recorded | `sam-dsacls` |
 | S5 | Defender for Identity's Service Accounts page discovers gMSA, sMSA and user accounts with an SPN and a password that never expires; Type gMSA, sMSA or User; tags; classification rules | Set it up once; S7 | verified | `sam-mdi-sa` |

@@ -56,7 +56,7 @@ Modules 1 and 4, and PowerShell 7.1 or later with Pester 5. No AWS account, OCI 
 
 Read Chapter 13's [What AWS, Oracle and Microsoft say](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#what-aws-oracle-and-microsoft-say). Notice three things.
 
-- **The target is temporary credentials.** AWS says to require workloads to use temporary credentials with IAM roles and, where possible, not to create access keys. Oracle recommends instance principals, and rotating API keys every 90 days or less. The program makes every long-lived credential an exception with a replacement date ([WD-171](../../about/decision-register.md#wd-171)).
+- **The target is temporary credentials.** AWS says to require workloads to use temporary credentials with IAM roles and, where possible, not to create access keys. Oracle recommends instance principals, and rotating API keys every 90 days or less. The workbook recommends making every long-lived credential an exception with a replacement date ([WD-171](../../about/decision-register.md#wd-171)).
 - **GovCloud is not commercial AWS.** It has one IAM control plane and no global STS endpoint, no role between a GovCloud account and a standard one, and a root user with no console sign-in. IAM Roles Anywhere works, but it can't fetch revocation lists from a certificate's CRL distribution points, so CRLs have to be imported.
 - **OCI's workloads are principals.** An instance principal or a resource principal is authorized through a dynamic group, whose matching rule decides its members, and a dynamic group has no permissions until a policy names it. Anyone who can sign in to an instance acts with its rights.
 

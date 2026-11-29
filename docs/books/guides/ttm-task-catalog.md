@@ -27,7 +27,7 @@ What the task catalog pack is, and the one-way split between this public workboo
 
 ::: {.callout-important}
 ## Program design, with fictional examples
-The lanes, severities and response windows come from [Book 13, Appendix B](../b13-governance/appendix-b-ticket-to-machine-reference.md). They are the program's design, not federal requirements. Every example in the pack is invented and set at contoso.example.
+The lanes, severities and response windows come from [Book 13, Appendix B](../b13-governance/appendix-b-ticket-to-machine-reference.md). They are the workbook's recommended design, not federal requirements. Every example in the pack is invented and set at contoso.example.
 :::
 
 ## Download

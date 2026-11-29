@@ -370,7 +370,7 @@ You turn on auditing on a test CA, set the ESC6 flag on purpose, find it with th
 
     The backup holds the CA's private key: protect it as recovery material. Note the `AuditFilter` value for step 7.
 
-2. **Turn on CA auditing.** The program sets the audit subcategory by GPO; on a test CA, `auditpol` sets it locally.
+2. **Turn on CA auditing.** The workbook recommends setting the audit subcategory by GPO; on a test CA, `auditpol` sets it locally.
 
     ```powershell
     auditpol /set /subcategory:"Certification Services" /success:enable /failure:enable

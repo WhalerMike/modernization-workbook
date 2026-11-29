@@ -31,7 +31,7 @@ The emergency accounts hold Global Administrator as permanent active assignments
 - `-Apply` refuses a plan with any Finding, and the code never deletes a series: deleting a definition deletes its decisions, which are evidence.
 :::
 
-**The federal requirement.** The review series and their decisions are the evidence for the plan's tasks A2.7 and A3.7. They support NIST SP 800-53 AC-6(7) (review of user privileges), AC-2 (account review), AC-5 (separation of duties) and AU-11 (retention). AC-6(7) and AC-2 leave the frequency to the organization; monthly for Tier 0 and quarterly for the rest is the program's decision D-A6 *(design guidance)*. The full table is the chapter's [Federal requirements and evidence](../../project-plans/developer-workbooks/privileged-access/07-access-reviews-of-privileged-roles.md#federal-requirements-and-evidence).
+**The federal requirement.** The review series and their decisions are the evidence for the plan's tasks A2.7 and A3.7. They support NIST SP 800-53 AC-6(7) (review of user privileges), AC-2 (account review), AC-5 (separation of duties) and AU-11 (retention). AC-6(7) and AC-2 leave the frequency to the organization; monthly for Tier 0 and quarterly for the rest is the workbook's recommendation for decision D-A6, which the agency makes *(design guidance)*. The full table is the chapter's [Federal requirements and evidence](../../project-plans/developer-workbooks/privileged-access/07-access-reviews-of-privileged-roles.md#federal-requirements-and-evidence).
 
 | Requirement | KSI | Evidence |
 |---|---|---|

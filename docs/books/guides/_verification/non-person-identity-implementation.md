@@ -171,7 +171,7 @@ Mike, November 24, 2026, answering the Chapter 13 change's three questions: "VK-
 | # | Claim (short) | Where | Verdict | Source |
 |---|---|---|---|---|
 | R-24l | `ListRoles` and `ListUsers` don't return tags; `ListRoleTags` and `ListUserTags` do; `rolesanywhere list-crls` lists imported CRLs with their trust anchor | 1g (commands and item 6) | supported (AWS API reference, read Nov 24, 2026) | `npi-aws-tags` |
-| R-24m | Tag keys `SystemId`, `Owner1`, `Owner2`, `Sponsor`; one key per owner, because AWS tag keys and values allow only letters, numbers, spaces and `_ . : / = + - @` (no comma or semicolon) | 1f note under 1h; VK-NPI-10 | program decision (WD-172); the character set verified on AWS's "Tags for AWS Identity and Access Management resources" page, read Nov 24, 2026 | WD-172; `npi-aws-tagrules` |
+| R-24m | Tag keys `SystemId`, `Owner1`, `Owner2`, `Sponsor`; one key per owner, because AWS tag keys and values allow only letters, numbers, spaces and `_ . : / = + - @` (no comma or semicolon) | 1f note under 1h; VK-NPI-10 | workbook recommendation (WD-172); the character set verified on AWS's "Tags for AWS Identity and Access Management resources" page, read Nov 24, 2026 | WD-172; `npi-aws-tagrules` |
 | R-24n | VK-NPI-10: what it reads and reports, and its pass criteria at G1 and G3 | Validation kit table; G1 and G3 Validate; checklist; evidence | matches `examples/validation-kit` (`Invoke-VkNpi10`, its tests) | The validation kit |
 
 ## Revision 2026-11-24 — a third guide

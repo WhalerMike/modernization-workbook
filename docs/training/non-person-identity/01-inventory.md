@@ -65,7 +65,7 @@ Read the workbook chapter in this order:
 
 - [What the register has to hold](../../project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#what-the-register-has-to-hold): two AD collections, nine Graph collections and one Resource Manager one.
 - [The reader](../../project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#the-reader): its five rules, and why `Directory.Read.All` is held only to list delegated grants.
-- [Risk, targets, stale leads and the hand-off](../../project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#risk-targets-stale-leads-and-the-hand-off): the program's rule *(design guidance)*.
+- [Risk, targets, stale leads and the hand-off](../../project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#risk-targets-stale-leads-and-the-hand-off): the workbook's recommended rule *(design guidance)*.
 - [The findings](../../project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#the-findings): NPI-INV-01 to -09.
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
