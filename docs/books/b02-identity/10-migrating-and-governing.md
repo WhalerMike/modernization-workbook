@@ -47,7 +47,7 @@ The monthly and quarterly reviews of privileged roles are also the program's evi
 
 ### Entitlement management and access packages
 
-Access packages bundle resources (group memberships, application assignments, SharePoint site access) into units that people request, approvers approve, and policies expire. They replace "submit a ticket for group membership" with a governed, self-service workflow. The program uses four categories:
+Access packages bundle resources (group memberships, application assignments, SharePoint site access) into units that people request, approvers approve, and policies expire. They replace "submit a ticket for group membership" with a governed, self-service workflow. The workbook recommends four categories:
 
 - **Onboarding packages.** Baseline access for new hires: email, Teams, the intranet site, company-wide groups. Assigned by a Lifecycle Workflow on the hire date, or by an automatic assignment policy.
 - **Department packages.** Department resources (SharePoint sites, Teams channels, line-of-business applications), assigned from the organization code in `extensionAttribute10` ([program attribute map](../b03-hr-identity/06-canonical-attribute-schema.md#program-attribute-map)) through an automatic assignment policy.
@@ -149,7 +149,7 @@ The program's design response *(design guidance)*, with the full risk table in t
 
 ### Terms of use
 
-Terms of use record compliance attestation and are enforced through Conditional Access; the feature needs Entra ID P1.[^c10-entra-licensing] The program uses three:
+Terms of use record compliance attestation and are enforced through Conditional Access; the feature needs Entra ID P1.[^c10-entra-licensing] The workbook recommends three:
 
 - **Employee terms of use.** Re-accepted annually: acceptable use, data handling, security responsibilities.
 - **Guest and external terms of use.** Accepted on first access and quarterly after: data sharing terms and compliance boundaries.
@@ -408,7 +408,7 @@ Microsoft now requires MFA, outside any tenant policy, for user sign-ins to Azur
 
 Three consequences for this program:
 
-- **Emergency access accounts are in scope.** Microsoft's guidance is a passkey (FIDO2) or certificate-based authentication for them, which is already the program's standard ([Chapter 09](09-building-the-entra-target.md#emergency-access-accounts)).[^c10-mandatory-mfa]
+- **Emergency access accounts are in scope.** Microsoft's guidance is a passkey (FIDO2) or certificate-based authentication for them, which is already the workbook's recommended standard ([Chapter 09](09-building-the-entra-target.md#emergency-access-accounts)).[^c10-mandatory-mfa]
 - **User accounts used as service accounts are in scope; workload identities aren't.** A script that signs in to Azure as a user fails on its next write. Phase 4 below moves those scripts to managed identities or service principals.[^c10-mandatory-mfa]
 - **Federated sign-in needs an MFA claim Entra ID accepts.** While a domain is still federated, the identity provider must send the `multipleauthn` claim, or Entra ID has to perform MFA itself; setting `federatedIdpMfaBehavior` to `rejectMfaByFederatedIdp` ([Appendix D](appendix-d-migrating-ad-fs-applications.md#keeping-ad-fs-and-web-application-proxy-secure-until-they-retire)) does the latter.[^c10-mandatory-mfa][^c10-federated-mfa-claims]
 
@@ -466,7 +466,7 @@ Some applications won't reach single sign-on or passwordless sign-in soon: unman
 
 1. **Federate the application** through Entra ID with SAML or OpenID Connect where it supports either.
 2. **Use Entra ID's password-based SSO** for a web application with an HTML sign-in form. Entra ID stores the credentials encrypted in the directory and fills them in through the My Apps Secure Sign-in Extension. The user authenticates to Entra ID first, so the application gets Entra ID's pre-authentication, and an on-premises application can be published the same way through Application Proxy.[^c10-pwd-sso] Shared accounts work the same way: the group gets the application, Entra ID holds the password, and no one needs to know it.[^c10-shared-accounts]
-3. **Use an enterprise password manager** for the rest. CISA's selection points are end-to-end encryption, a zero-knowledge design in which the vendor can't read a vault, MFA on the vault (phishing-resistant, by this program's standard), role-based permissions, policy enforcement and SSO integration, and, for any product not hosted on premises, data stored on servers in the United States.[^c10-hisg] A vault is a single point of failure, both for a breach and for an outage, so pick a product with encryption at rest and a cached vault on the device.
+3. **Use an enterprise password manager** for the rest. CISA's selection points are end-to-end encryption, a zero-knowledge design in which the vendor can't read a vault, MFA on the vault (phishing-resistant, as the workbook recommends), role-based permissions, policy enforcement and SSO integration, and, for any product not hosted on premises, data stored on servers in the United States.[^c10-hisg] A vault is a single point of failure, both for a breach and for an outage, so pick a product with encryption at rest and a cached vault on the device.
 
 Treat every password in a vault or in password-based SSO as debt. Each one is a candidate for federation the next time its application is upgraded or re-procured.
 
@@ -544,7 +544,7 @@ AC-6(7), Review of User Privileges, is a review control, not a workstation contr
 
 ### Privileged access workstations
 
-Privileged access workstations (PAWs) are still part of the design; they just answer different requirements. A PAW is a hardened, separately managed device with no general productivity or browsing surface, used only for administration. Microsoft's guidance builds them with Intune and Windows Autopilot, identifies them with a dynamic device group, and enforces their use with Conditional Access device filters and compliance requirements.[^c10-paw] The program's standard:
+Privileged access workstations (PAWs) are still part of the design; they just answer different requirements. A PAW is a hardened, separately managed device with no general productivity or browsing surface, used only for administration. Microsoft's guidance builds them with Intune and Windows Autopilot, identifies them with a dynamic device group, and enforces their use with Conditional Access device filters and compliance requirements.[^c10-paw] The workbook's recommended standard:
 
 - Administration of privileged roles happens only from a PAW.
 - PAWs are Intune-managed from first boot, provisioned through Autopilot, and identified by a dynamic device group.
@@ -594,7 +594,7 @@ The PIM activation operation name comes from Microsoft's audit activity referenc
 
 ### Workbooks
 
-Microsoft Entra workbooks need the Log Analytics integration above. The program uses these public templates:[^c10-workbooks]
+Microsoft Entra workbooks need the Log Analytics integration above. The workbook recommends these public templates:[^c10-workbooks]
 
 - **Conditional Access insights and reporting:** policy impact, report-only analysis, failure reasons by policy.
 - **Conditional Access gap analyzer:** sign-ins, applications, and locations that no policy covered.
@@ -627,7 +627,7 @@ The indicator IDs and titles are from FedRAMP's published indicator pages.[^c10-
 
 ## The migration execution playbook
 
-The migration runs in eleven phases, grouped into five stages. Each phase has prerequisites, steps, validation criteria, a rollback procedure, and a duration estimate. Phases run in order, and as the program's rule *(risk-based recommended)*, a phase's validation criteria are met before the next begins. The one exception is Phase 8, which can run in parallel with Phase 7. The durations are the program's planning estimates, not measured results; the phase estimates add up to 43 to 68 weeks, counting Phase 10's initial setup.
+The migration runs in eleven phases, grouped into five stages. Each phase has prerequisites, steps, validation criteria, a rollback procedure, and a duration estimate. Phases run in order, and as the workbook recommends *(risk-based recommended)*, a phase's validation criteria are met before the next begins. The one exception is Phase 8, which can run in parallel with Phase 7. The durations are the program's planning estimates, not measured results; the phase estimates add up to 43 to 68 weeks, counting Phase 10's initial setup.
 
 Every rollback below assumes Active Directory itself is healthy: each one returns the tenant to a forest that still works. If the forest is lost (every domain controller compromised or unusable), no phase rollback applies; recover the forest first, pausing synchronization to Entra ID while you do, with [Book 14, Appendix H](../b14-compliance/appendix-h-ad-forest-recovery.md), the runbook for recovering Active Directory during the hybrid period. Rehearse it before Phase 1, because the hybrid period is when a forest failure also reaches the cloud.
 
@@ -754,7 +754,7 @@ Phase 4 is the **non-person identity track**: its inventory, owners and targets 
 | Element | Detail |
 |---|---|
 | Prerequisites | Phase 8 complete; PHS verified; every federated domain identified; staged rollout tested; every relying party other than Microsoft 365 migrated, retired or on a dated exception ([Appendix D](appendix-d-migrating-ad-fs-applications.md#retirement-criteria)) |
-| Steps | 1. Use staged rollout to move users from federation to PHS in waves; staged rollout tests cloud authentication but doesn't convert domains.[^c10-staged-rollout][^c10-adfs-faq] 2. Wave 1: the IT team, one week. 3. Wave 2: a pilot group, two weeks. 4. Wave 3: everyone else. 5. Document and back up the federation settings (`Get-MgDomainFederationConfiguration`). 6. Convert each domain with `Update-MgDomain -DomainId <domain> -AuthenticationType "Managed"`; conversion can take up to 60 minutes per domain,[^c10-federation-migration] and up to 4 hours to take full effect;[^c10-adfs-faq] the program plans the change window on **4 hours** (a program decision, [WD-152](../../about/decision-register.md#wd-152)). Don't use `Convert-MsolDomainToStandard`: the MSOnline module it belongs to is retired. 7. Decommission AD FS (servers, Web Application Proxy, certificates) once Appendix D's retirement criteria are all true, including 30 days with no token issuance (event 1200) on any server in the farm. 8. Remove the AD FS DNS records. 9. Update documentation and the Git records. |
+| Steps | 1. Use staged rollout to move users from federation to PHS in waves; staged rollout tests cloud authentication but doesn't convert domains.[^c10-staged-rollout][^c10-adfs-faq] 2. Wave 1: the IT team, one week. 3. Wave 2: a pilot group, two weeks. 4. Wave 3: everyone else. 5. Document and back up the federation settings (`Get-MgDomainFederationConfiguration`). 6. Convert each domain with `Update-MgDomain -DomainId <domain> -AuthenticationType "Managed"`; conversion can take up to 60 minutes per domain,[^c10-federation-migration] and up to 4 hours to take full effect;[^c10-adfs-faq] the workbook recommends planning the change window on **4 hours**, the longer figure, so the window and any rollback stay inside the period Microsoft gives for full effect ([WD-152](../../about/decision-register.md#wd-152): its options and reasons). Don't use `Convert-MsolDomainToStandard`: the MSOnline module it belongs to is retired. 7. Decommission AD FS (servers, Web Application Proxy, certificates) once Appendix D's retirement criteria are all true, including 30 days with no token issuance (event 1200) on any server in the farm. 8. Remove the AD FS DNS records. 9. Update documentation and the Git records. |
 | Validation | Every domain managed; every user authenticating through PHS; AD FS decommissioned; no authentication failures from the cutover |
 | Rollback | Re-federate the domain with `New-MgDomainFederationConfiguration`, which needs the AD FS infrastructure, so keep it recoverable for 90 days after decommission[^c10-federation-migration] |
 | Duration | 4–8 weeks |

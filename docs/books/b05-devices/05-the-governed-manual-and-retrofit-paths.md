@@ -377,7 +377,7 @@ Over the manual end state, the governed path delivers:
 - continuous, exportable evidence, anchored to provenance instead of assembled at audit time;
 - drift caught and classified by the loop instead of discovered by an incident.
 
-FedRAMP's Consolidated Rules for 2026 express security outcomes as 46 Key Security Indicators in 10 themes.[^c05-ksi] Early adoption of the rules has been optional since July 4, 2026, and they take mandatory effect for all stakeholders on January 1, 2027.[^c05-fedramp-cert] The indicators are written for cloud service offerings. The program uses them as a vocabulary for the evidence it produces. The mapping below is the program's own claim about a bounded slice of the catalog.
+FedRAMP's Consolidated Rules for 2026 express security outcomes as 46 Key Security Indicators in 10 themes.[^c05-ksi] Early adoption of the rules has been optional since July 4, 2026, and they take mandatory effect for all stakeholders on January 1, 2027.[^c05-fedramp-cert] The indicators are written for cloud service offerings. The workbook uses them as a vocabulary for the evidence the program produces. The mapping below is the workbook's own claim about a bounded slice of the catalog.
 
 | Key Security Indicator | Evidenced on the governed path by |
 |---|---|

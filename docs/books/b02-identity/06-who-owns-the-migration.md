@@ -205,7 +205,7 @@ Each importer wraps its records in a provenance envelope (`schema: fmp.import.v1
 
 A few non-Microsoft tools overlap parts of the assessment. The program treats them as inputs or cross-checks, not competitors.
 
-- ADRecon is an open-source PowerShell tool, licensed AGPL-3.0, that collects forest, domain, trust, site, OU, GPO, DNS, user, group, computer and SPN data. It writes CSV, XML, JSON, HTML and Excel output.[^c06-adrecon] The program uses it as a validation reference: the program's own collection should capture at least what ADRecon captures.
+- ADRecon is an open-source PowerShell tool, licensed AGPL-3.0, that collects forest, domain, trust, site, OU, GPO, DNS, user, group, computer and SPN data. It writes CSV, XML, JSON, HTML and Excel output.[^c06-adrecon] The workbook recommends it as a validation reference: the program's own collection should capture at least what ADRecon captures.
 - PingCastle is an Active Directory security assessment tool, now part of Netwrix.[^c06-pingcastle]
 - BloodHound Community Edition, from SpecterOps, maps attack paths through AD and Azure identity relationships using graph analysis. It's licensed Apache 2.0.[^c06-bloodhound]
 - Purple Knight, from Semperis, is a free assessment of AD, Entra ID and Okta against more than 200 indicators of exposure and compromise.[^c06-purpleknight]

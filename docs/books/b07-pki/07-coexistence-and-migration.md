@@ -111,7 +111,7 @@ The PKI guide's renewal rules stand, with two corrections:
 - **Existing AD CS certificates renew through autoenrollment** until their population moves. Don't revoke early.
 - **New Intune-enrolled devices get the Cloud PKI certificate** for every use case already moved, from their first check-in.
 - **A population moves at the profile assignment, and the old certificate leaves at its renewal.** Remove the AD CS autoenrollment permission or GPO link for that use case only after the population holds valid Cloud PKI certificates and the relying parties have accepted them.
-- **Lifetimes.** The PKI guide said to set Cloud PKI validity at or above the remaining AD CS validity to avoid gaps. The gap that matters is between a device getting its new certificate and losing its old one, so the program's rule is different: keep the AD CS certificate valid until the Cloud PKI one is in use, which the autoenrollment rule above already does. Set Cloud PKI leaf lifetimes by policy; Intune SCEP and PKCS profiles shouldn't go below five days, because a certificate that close to expiry can be rejected on install.[^c07-scep-infra]
+- **Lifetimes.** The PKI guide said to set Cloud PKI validity at or above the remaining AD CS validity to avoid gaps. The gap that matters is between a device getting its new certificate and losing its old one, so the workbook recommends a different rule: keep the AD CS certificate valid until the Cloud PKI one is in use, which the autoenrollment rule above already does. Set Cloud PKI leaf lifetimes by policy; Intune SCEP and PKCS profiles shouldn't go below five days, because a certificate that close to expiry can be rejected on install.[^c07-scep-infra]
 - **Removing a profile revokes.** When a SCEP profile assignment is removed from a group, or a device leaves the assigned group, Intune revokes and removes the SCEP certificate on Windows, iOS/iPadOS and macOS.[^c07-intune-remove] A rollback that "falls back to AD CS certificates" only works if those certificates still exist, which is another reason autoenrollment stays on until a wave's exit gate.
 - **Issuing CA renewal.** Cloud PKI now supports in-place renewal of eligible issuing CAs, so issuance continues without editing SCEP profiles or assignments.[^c07-cpki-renew] Plan it in the CA lifecycle calendar ([Chapter 08](08-lifecycle-monitoring-and-decommissioning.md)) rather than at the deadline.
 
@@ -226,7 +226,7 @@ AD CS autoenrollment stays on for pilot devices throughout the wave. That's what
 3. Convert each domain with `Update-MgDomain -DomainId <domain> -AuthenticationType "Managed"`, starting with a test domain or the domain with the fewest users, and confirm with `Get-MgDomain`.[^c07-fed-migrate][^c07-mig-best]
 4. Remove staged rollout groups for converted domains.
 5. Turn off AD FS certificate authentication for any relying parties that stay on AD FS.
-6. Keep AD FS restorable but out of the sign-in path for the rollback window (the program uses 30 days); a cold standby built from the Rapid Restore backup is the documented way to bring it back quickly.[^c07-adfs-rrt]
+6. Keep AD FS restorable but out of the sign-in path for the rollback window (the workbook recommends 30 days); a cold standby built from the Rapid Restore backup is the documented way to bring it back quickly.[^c07-adfs-rrt]
 7. Keep BRIDGE and RETAIN templates on AD CS: domain controllers, LDAPS, NPS, internal web and SQL Server TLS, and other servers.
 8. Revise AD CS operating procedures to cover BRIDGE and RETAIN scope only.
 

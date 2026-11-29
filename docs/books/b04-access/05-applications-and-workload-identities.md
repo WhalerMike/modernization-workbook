@@ -229,7 +229,7 @@ Get-MgServicePrincipal -All -Property 'id,appId,displayName' | ForEach-Object {
 } | Export-Csv (Join-Path $OutDir 'application-grants.csv') -NoTypeInformation
 ```
 
-The certification sample, the program's settled position ([WD-147](../../about/decision-register.md#wd-147), risk-based recommended): every application permission and every tenant-wide delegated grant to a permission not classified Low is certified each year by the application owner (the annual review in [Chapter 06](06-who-decides-access.md#review)); each quarter the IGO also draws a random sample of 25 user-consent grants, or all of them if there are fewer, and the owner of each app certifies or revokes. A grant to an app with no owner, or from an unverified publisher outside the agency, is revoked unless an owner is assigned within 30 days.
+The certification sample, the workbook's recommendation ([WD-147](../../about/decision-register.md#wd-147), risk-based recommended): every application permission and every tenant-wide delegated grant to a permission not classified Low is certified each year by the application owner (the annual review in [Chapter 06](06-who-decides-access.md#review)); each quarter the IGO also draws a random sample of 25 user-consent grants, or all of them if there are fewer, and the owner of each app certifies or revokes. A grant to an app with no owner, or from an unverified publisher outside the agency, is revoked unless an owner is assigned within 30 days.
 
 **Evidence checklist**
 
@@ -376,7 +376,7 @@ Workload identity is Microsoft's term for any identity assigned to software: app
 
 A managed identity is a service principal whose credential Azure manages. A system-assigned identity is created with an Azure resource, can be used only by that resource, and is deleted with it. A user-assigned identity is a standalone Azure resource that several resources can share and that must be deleted explicitly.[^c05-mi][^c05-uami-manage] Microsoft recommends user-assigned identities for most scenarios, partly because they let identity creation and role assignment be approved separately from resource deployment, and recommends system-assigned identities where audit logs must name the specific resource or where permissions must disappear with the resource.[^c05-mi-best]
 
-Microsoft suggests a managed identity instead of an app registration when the service runs in Azure, doesn't sign users in, isn't a web API that receives tokens, and doesn't operate across tenants.[^c05-best-practice] When those conditions hold, the program uses one.
+Microsoft suggests a managed identity instead of an app registration when the service runs in Azure, doesn't sign users in, isn't a web API that receives tokens, and doesn't operate across tenants.[^c05-best-practice] When those conditions hold, the workbook recommends one.
 
 The access-policy consequence is that managed identities fall outside two controls this book relies on. Conditional Access for workload identities doesn't cover them, and Microsoft points to access reviews instead.[^c05-ca-wid] A managed identity's access therefore has to be governed through its role assignments and permission grants, reviewed on the same cadence as the app registrations they replace.
 

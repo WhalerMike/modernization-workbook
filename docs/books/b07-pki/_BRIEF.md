@@ -22,7 +22,7 @@ drawing on the Federal Compliance book on certificates and tokens
   relevant.
 - **Vendor position for certificate lifecycle management.** Where the book discusses certificate lifecycle management
   or machine-identity tooling, the program's existing vendor is **CyberArk** (CyberArk Certificate Manager, formerly
-  Venafi). Present it as the program's choice for consolidation and don't recommend adding a second CLM vendor such as
+  Venafi). Present it as the workbook's recommendation for consolidation and don't recommend adding a second CLM vendor such as
   Keyfactor. Verify current CyberArk product names and capabilities on cyberark.com / docs.cyberark.com; keep the rest
   of the book vendor-neutral and Microsoft-native where Microsoft covers the need.
 - **Stay consistent with facts already verified in other books** (read the passages, link them):
