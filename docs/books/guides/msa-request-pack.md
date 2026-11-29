@@ -13,8 +13,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Books 02, 04, 13"
 review-status: approved
-reviewed-sha256: c56ee30f116ddafe39a6500c2949d0216eedae7abac2bc422bbced45b6e1b6f6
-last-reviewed: 2026-11-28
+reviewed-sha256: 5f942c98d5a388681ee64e48de0c414e12c452f3881773e5633a1f4e73b6f446
+last-reviewed: 2026-11-29
 ---
 # Requesting a Managed Service Account {.unnumbered}
 
