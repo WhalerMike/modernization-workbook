@@ -1,49 +1,49 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:06.322
+00:00:00.100 --> 00:00:06.077
 Lab 1 needs only a laptop, PowerShell 7
 and Pester, plus the runs of Chapters 1,
 
 2
-00:00:06.322 --> 00:00:10.975
+00:00:06.077 --> 00:00:10.512
 2 and 3: the register, the owners
 and the owners' decisions.
 
 3
-00:00:10.975 --> 00:00:15.141
+00:00:10.512 --> 00:00:14.343
 First you run Learn's own procedures
 against the stand-ins, and you can read
 
 4
-00:00:15.141 --> 00:00:19.512
+00:00:14.343 --> 00:00:18.413
 the test where the migration-state step
 fails, just as it would on a real server.
 
 5
-00:00:19.512 --> 00:00:24.624
+00:00:18.413 --> 00:00:23.126
 Then you list what each task is allowed
 to run: the read task is only lookups.
 
 6
-00:00:24.624 --> 00:00:27.300
+00:00:23.126 --> 00:00:25.625
 Then you run the check
 against a fictional estate.
 
 7
-00:00:27.300 --> 00:00:31.913
+00:00:25.625 --> 00:00:29.709
 Nine accounts are in scope, with six
 findings and five planned writes:
 
 8
-00:00:31.913 --> 00:00:35.150
+00:00:29.709 --> 00:00:32.575
 four for the pipeline to
 send and one for a person.
 
 9
-00:00:35.150 --> 00:00:37.125
+00:00:32.575 --> 00:00:34.412
 And the hand-off isn't ready yet.
 
 10
-00:00:37.125 --> 00:00:38.230
+00:00:34.412 --> 00:00:35.570
 Let's see why.

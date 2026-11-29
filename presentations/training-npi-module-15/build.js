@@ -87,15 +87,16 @@ endModule(SI);
   tag(s, "How");
   const b = table(s, "Setup", 1.45, [3.0, 6.55, 2.6], ["Step", "What happens", "Who"], [
     ["1 The KDS root key", "One per forest, created on a domain controller; confirmed by Event ID 4004; then wait up to 10 hours", "Domain or Enterprise Admin"],
-    ["2 The OUs", "<service-account-ou> for managed service accounts; <holding-ou> for the disabled ones; <retriever-group-ou> for the retriever groups only (WD-185)", "Domain Admin"],
+    ["2 The OUs", "<service-account-ou>; <holding-ou> for the disabled ones; <retriever-group-ou> for the retriever groups only (WD-185); <tier0-service-account-ou> for the pipeline's own gMSA and group, where the pipeline has no permission (WD-187)", "Domain Admin"],
     ["3 DL-gMSA-Creators", "The group, and the right to create msDS-GroupManagedServiceAccount objects on the OU, with dsacls (design guidance)", "Domain Admin"],
-    ["4 gmsa-msapipe", "The pipeline's own gMSA, made once by hand by the standard, then the group's only member (WD-163)", "Domain Admin"],
+    ["4 gmsa-msapipe", "The pipeline's own gMSA and its DL-gMSA-msapipe-Hosts group, made once by hand by the standard, both in <tier0-service-account-ou>; then the group's only member (WD-163, WD-187)", "Domain Admin"],
   ], { fontSize: 12.5, limit: 5.2 });
-  line(s, "After", "After the setup, nobody needs Domain Admins to create a gMSA: the pipeline does, through the approved plan.", b + 0.25, 0.45, 13.5);
-  sources(s, "Sources: Module 15, Unit 1; Service Accounts guide, \"Set it up once\" and A2; Learn, Create a KDS root key; Manage gMSAs.");
+  line(s, "After", "After the setup, nobody needs Domain Admins to create a gMSA: the pipeline does, through the approved plan.", b + 0.2, 0.45, 13.5);
+  line(s, "Paper", "Not yet decided at your agency? The request pack's forest readiness decision paper puts these settings to its working group first.", b + 0.7, 0.45, 12);
+  sources(s, "Sources: Module 15, Unit 1; Service Accounts guide, \"Set it up once\" and A2; request pack, forest readiness decision paper; Learn, Create a KDS root key; Manage gMSAs.");
   notes(s,
-`Unit 1 is the setup, and the order matters. First, the K D S root key, one per forest. A Domain Admin or Enterprise Admin creates it on a domain controller, confirms it with the K D S service's event forty oh oh four, and then waits: domain controllers wait up to ten hours before they allow a G M S A to be created, so the key replicates first. Second, the O Us: one for managed service accounts, a holding O U for the disabled ones a migration retires, and one that holds only the retriever groups. Third, the creators group, and the right to create G M S A objects on that O U. Microsoft Learn names the right but gives no command, so the guide uses D S A C L S, which is design guidance: run it in a test domain first, then check it. Fourth, the pipeline's own G M S A, made once by hand, by the standard, and then the group's only member. After that, nobody needs Domain Admins to create a G M S A.`,
-  `${M} — Unit 1 "Set up the forest once": Service Accounts guide, "Set it up once"; A2.`);
+`Unit 1 is the setup, and the order matters. First, the K D S root key, one per forest. A Domain Admin or Enterprise Admin creates it on a domain controller, confirms it with the K D S service's event forty oh oh four, and then waits: domain controllers wait up to ten hours before they allow a G M S A to be created, so the key replicates first. Second, the O Us: one for managed service accounts, a holding O U for the disabled ones a migration retires, one that holds only the applications' retriever groups, so the pipeline's right to change group membership reaches only them, and a Tier 0 O U for the pipeline's own G M S A and its group, where the pipeline has no permission. Third, the creators group, and the right to create G M S A objects on that O U. Microsoft Learn names the right but gives no command, so the guide uses D S A C L S, which is design guidance: run it in a test domain first, then check it. Fourth, the pipeline's own G M S A, made once by hand, by the standard, with its own group of the pipeline's runner hosts, both in the Tier 0 O U, and then the creators group's only member. If its group sat in the retriever-group O U, the pipeline could add a computer to it, and that computer could then read the pipeline's own password. After that, nobody needs Domain Admins to create a G M S A. And if your agency hasn't taken these settings as decisions yet, the request pack's forest readiness decision paper puts them to its working group first.`,
+  `${M} — Unit 1 "Set up the forest once": Service Accounts guide, "Set it up once"; A2; the request pack's forest readiness decision paper; decision register — WD-163, WD-185, WD-187.`);
 }
 
 // ================================================================== 5 KDS key
@@ -286,8 +287,8 @@ endModule(SC);
   tag(s, "How");
   const b = table(s, "Lab2", 1.45, [2.0, 10.15], ["Step", "What you do"], [
     ["You need", "A test domain with one domain controller, never production; Domain Admin; a member server for <host>"],
-    ["1 to 4", "The KDS root key (backdated only here, and only if none exists), the three OUs, DL-gMSA-Creators with dsacls, then gmsa-msapipe"],
-    ["5", "The timesheet gMSA by hand, as the pipeline would: its hosts' group, New-ADServiceAccount, then read it back"],
+    ["1 to 4", "The KDS root key (backdated only here, and only if none exists), the four OUs, DL-gMSA-Creators with dsacls, then gmsa-msapipe in the Tier 0 OU"],
+    ["5", "The timesheet gMSA by hand, as the pipeline would: its hosts' group in the retriever-group OU, New-ADServiceAccount, then read it back"],
     ["6", "On <host>, after a restart: Install-ADServiceAccount, Test-ADServiceAccount (True), a test service set to the gMSA"],
     ["7", "Back out the gMSA and its group; keep the setup, which is made once"],
   ], { fontSize: 12.5, limit: 5.2 });
@@ -295,7 +296,7 @@ endModule(SC);
     "no step's output in Lab 2 has been seen. In any domain with more than one DC, use -EffectiveImmediately and wait 10 hours.");
   sources(s, "Sources: Module 15, \"Exercise: Lab 2, your test domain\"; Service Accounts guide, \"Set it up once,\" A2 to A5.");
   notes(s,
-`Lab 2 does it for real, in a test domain with one domain controller, never production, as a Domain Admin, with a member server for the host. Nobody has run it yet, so no step's output has been seen. Steps one to four are the setup: the K D S root key, backdated only in this single domain controller test domain and only if none exists, the three O Us, the creators group with its right, and the pipeline's G M S A. Step five creates the timesheet G M S A by hand, the way the pipeline would. Step six, on the host after a restart, installs and tests it, and sets a test service to run as it. Step seven backs out the G M S A and its group, and keeps the setup, which is made once. In any domain with more than one domain controller, use Effective Immediately and wait ten hours.`,
+`Lab 2 does it for real, in a test domain with one domain controller, never production, as a Domain Admin, with a member server for the host. Nobody has run it yet, so no step's output has been seen. Steps one to four are the setup: the K D S root key, backdated only in this single domain controller test domain and only if none exists, the four O Us, the creators group with its right, and the pipeline's G M S A, in the Tier 0 O U. Step five creates the timesheet G M S A by hand, the way the pipeline would, with its hosts' group in the retriever-group O U. Step six, on the host after a restart, installs and tests it, and sets a test service to run as it. Step seven backs out the G M S A and its group, and keeps the setup, which is made once. In any domain with more than one domain controller, use Effective Immediately and wait ten hours.`,
   `${M} — Unit "Exercise: Lab 2, your test domain."`);
 }
 endModule(SL);
@@ -356,7 +357,7 @@ endModule(SS);
 backup();
 sourceSlide("Sources: Module 15 deck", [
   "Module page: docs/training/non-person-identity/15-your-first-gmsa.md (Non-Person Identity learning path, Module 15): Introduction and its requirement table, objectives, prerequisites, Units 1 and 2, Lab 1, Lab 2 (not run by anyone), knowledge check and summary.",
-  "What the module links: the companion guide Service Accounts, \"Set it up once,\" \"A new gMSA for a new workload,\" \"The standard's settings,\" \"The steps,\" A2 to A5, and their Microsoft Learn footnotes (Create a KDS root key; Manage gMSAs; gMSA overview; Create gMSAs for Windows containers; Setspn; sc.exe config); decisions WD-154, WD-159, WD-163 and WD-164. NIST SP 800-53; FedRAMP 20x KSIs.",
+  "What the module links: the companion guide Service Accounts, \"Set it up once,\" \"A new gMSA for a new workload,\" \"The standard's settings,\" \"The steps,\" A2 to A5, and their Microsoft Learn footnotes (Create a KDS root key; Manage gMSAs; gMSA overview; Create gMSAs for Windows containers; Setspn; sc.exe config); decisions WD-154, WD-159, WD-163, WD-164, WD-185 and WD-187; the request pack's forest readiness decision paper. NIST SP 800-53; FedRAMP 20x KSIs.",
   "Workbook Chapter 12, The Managed Service Account Standard (the request check), and Chapter 06, gMSAs, dMSAs and the Kerberos Island (the one-account plan and its dry run). Kit: examples/non-person-identity (Invoke-NpiGmsaStandard.ps1, New-NpiKrbGmsaPlan, Invoke-NpiKerberosIslandAction.ps1, tests/fixtures/m15, tests-m15).",
   "Lab output: run on the kit's fictional fixtures with -AsOf 2026-11-20 on November 24, 2026, and checked by tests-m15/NpiFirstGmsa.Tests.ps1 (9 passed); trimmed, wrapped and reflowed where the slides say so.",
 ]);

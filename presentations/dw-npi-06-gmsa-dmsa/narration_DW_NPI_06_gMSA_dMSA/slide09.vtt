@@ -1,63 +1,63 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.695
+00:00:00.100 --> 00:00:02.486
 Each account becomes one action, or,
 
 2
-00:00:02.695 --> 00:00:06.800
+00:00:02.486 --> 00:00:06.188
 for a superseded account, a
 disable and a move together.
 
 3
-00:00:06.800 --> 00:00:11.466
+00:00:06.188 --> 00:00:10.443
 The group account path: create it in the
 service account O U with a thirty-day
 
 4
-00:00:11.466 --> 00:00:16.358
+00:00:10.443 --> 00:00:14.956
 interval, outbound-only when the old
 account holds no service principal names;
 
 5
-00:00:16.358 --> 00:00:21.174
+00:00:14.956 --> 00:00:19.400
 the server owner installs it and switches
 the service over; after a thirty-day
 
 6
-00:00:21.174 --> 00:00:25.238
+00:00:19.400 --> 00:00:23.150
 parallel run, disable the old account
 and move it to the holding O U.
 
 7
-00:00:25.238 --> 00:00:27.251
+00:00:23.150 --> 00:00:25.138
 The pipeline sends those writes.
 
 8
-00:00:27.251 --> 00:00:30.830
+00:00:25.138 --> 00:00:28.769
 The delegated path: create
 it, start the migration,
 
 9
-00:00:30.830 --> 00:00:33.275
+00:00:28.769 --> 00:00:31.249
 wait thirty days, then complete it.
 
 10
-00:00:33.275 --> 00:00:36.700
+00:00:31.249 --> 00:00:34.650
 A person sends those, because
 they need Domain Admins.
 
 11
-00:00:36.700 --> 00:00:41.737
+00:00:34.650 --> 00:00:39.113
 Each write carries who sends it, its
 request, its change and its controls.
 
 12
-00:00:41.737 --> 00:00:45.498
+00:00:39.113 --> 00:00:42.780
 And because the same inputs
 always produce the same file,
 
 13
-00:00:45.498 --> 00:00:48.360
+00:00:42.780 --> 00:00:45.530
 byte for byte, a reviewer
 approves one hash.

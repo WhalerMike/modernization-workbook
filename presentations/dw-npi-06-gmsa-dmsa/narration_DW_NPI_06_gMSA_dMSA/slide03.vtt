@@ -1,66 +1,66 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.525
+00:00:00.100 --> 00:00:02.400
 A quick grounding in
 what these accounts are.
 
 2
-00:00:02.525 --> 00:00:06.536
+00:00:02.400 --> 00:00:06.287
 A group managed service account is
 a domain account whose password the
 
 3
-00:00:06.536 --> 00:00:10.750
+00:00:06.287 --> 00:00:10.425
 domain controllers manage and rotate,
 and which several servers can fetch.
 
 4
-00:00:10.750 --> 00:00:15.241
+00:00:10.425 --> 00:00:14.436
 Learn adds rules the plan respects:
 its name must be unique in the forest,
 
 5
-00:00:15.241 --> 00:00:18.666
+00:00:14.436 --> 00:00:17.496
 its password interval can be
 set only when it's created,
 
 6
-00:00:18.666 --> 00:00:22.928
+00:00:17.496 --> 00:00:21.304
 and a forest should have only one
 key distribution service root key,
 
 7
-00:00:22.928 --> 00:00:27.038
+00:00:21.304 --> 00:00:24.975
 because more than one makes these
 accounts fail after a rotation.
 
 8
-00:00:27.038 --> 00:00:30.255
+00:00:24.975 --> 00:00:28.011
 The delegated kind is new
 in Windows Server 2025:
 
 9
-00:00:30.255 --> 00:00:35.242
+00:00:28.011 --> 00:00:32.716
 it takes over from an old-style service
 account, and once the move completes,
 
 10
-00:00:35.242 --> 00:00:39.425
+00:00:32.716 --> 00:00:36.663
 the old password stops working
 and the old account is disabled.
 
 11
-00:00:39.425 --> 00:00:43.900
+00:00:36.663 --> 00:00:40.775
 The workbook's migration path matrix
 says which target each account gets.
 
 12
-00:00:43.900 --> 00:00:48.375
+00:00:40.775 --> 00:00:44.776
 And because everything here is an Active
 Directory command against the domain,
 
 13
-00:00:48.375 --> 00:00:51.562
+00:00:44.776 --> 00:00:47.640
 the cloud choice doesn't change
 anything in this chapter.

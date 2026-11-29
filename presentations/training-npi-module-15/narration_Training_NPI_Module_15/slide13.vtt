@@ -16,49 +16,59 @@ Nobody has run it yet, so no
 step's output has been seen.
 
 4
-00:00:11.624 --> 00:00:14.582
+00:00:11.624 --> 00:00:14.784
 Steps one to four are the
 setup: the K D S root key,
 
 5
-00:00:14.582 --> 00:00:20.029
+00:00:14.784 --> 00:00:20.602
 backdated only in this single domain controller
 test domain and only if none exists,
 
 6
-00:00:20.029 --> 00:00:24.387
-the two O Us, the creators group with
-its right, and the pipeline's G M S A.
+00:00:20.602 --> 00:00:23.761
+the four O Us, the creators
+group with its right,
 
 7
-00:00:24.387 --> 00:00:29.162
-Step five creates the timesheet G M S
-A by hand, the way the pipeline would.
+00:00:23.761 --> 00:00:26.338
+and the pipeline's G M
+S A, in the Tier 0 O U.
 
 8
-00:00:29.162 --> 00:00:31.512
-Step six, on the host after a restart,
+00:00:26.338 --> 00:00:29.252
+Step five creates the
+timesheet G M S A by hand,
 
 9
-00:00:31.512 --> 00:00:35.238
+00:00:29.252 --> 00:00:33.979
+the way the pipeline would, with its
+hosts' group in the retriever-group O U.
+
+10
+00:00:33.979 --> 00:00:36.263
+Step six, on the host after a restart,
+
+11
+00:00:36.263 --> 00:00:39.887
 installs and tests it, and sets
 a test service to run as it.
 
-10
-00:00:35.238 --> 00:00:38.406
+12
+00:00:39.887 --> 00:00:43.057
 Step seven backs out the
 G M S A and its group,
 
-11
-00:00:38.406 --> 00:00:41.212
+13
+00:00:43.057 --> 00:00:45.863
 and keeps the setup, which is made once.
 
-12
-00:00:41.212 --> 00:00:44.218
+14
+00:00:45.863 --> 00:00:48.868
 In any domain with more
 than one domain controller,
 
-13
-00:00:44.218 --> 00:00:46.940
+15
+00:00:48.868 --> 00:00:51.600
 use Effective Immediately
 and wait ten hours.
