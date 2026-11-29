@@ -51,7 +51,7 @@ SHARED = {"docs/training/labs.md", "docs/training/index.md"}
 # The hub's sections, in reading order.
 SECTIONS = [
     ("understand", "Understand", "The design, in the books: why this topic matters and what the target is."),
-    ("plan", "Plan", "The project plan and the decisions the program has made."),
+    ("plan", "Plan", "The project plan and the workbook's recommendations, with their reasons and options."),
     ("build", "Build", "The implementation guides, the developer workbook and its code."),
     ("learn", "Learn", "The learning path and its hands-on labs."),
     ("watch", "Watch", "Narrated videos. Each opens in the site's player, with chapters and captions."),

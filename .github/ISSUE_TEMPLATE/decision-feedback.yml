@@ -1,19 +1,19 @@
 name: Decision feedback
-description: Agree or disagree with a decision in the workbook's Decision Register, or ask for its evidence.
+description: Agree or disagree with a recommendation in the workbook's Decision Register, or ask for its evidence.
 title: "WD-NNN: "
 labels: ["question"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for reviewing the workbook. The [Decision Register](https://whalermike.github.io/modernization-workbook/docs/about/decision-register.html) lists every decision with its options, rationale, basis and sources, and the [Reviewers' Guide](https://whalermike.github.io/modernization-workbook/docs/about/reviewers-guide.html) explains what happens to this issue. Approval stays with the workbook's editor, who rules on each challenge here.
+        Thank you for reviewing the workbook. The [Decision Register](https://whalermike.github.io/modernization-workbook/docs/about/decision-register.html) lists every recommendation the workbook makes, with its options, rationale, basis and sources, and the [Reviewers' Guide](https://whalermike.github.io/modernization-workbook/docs/about/reviewers-guide.html) explains what happens to this issue. Approval stays with the workbook's editor, who rules on each challenge here.
 
         Please include only public information: no agency's internal documents, configuration, names or system details.
   - type: input
     id: decision
     attributes:
       label: Decision ID
-      description: "A workbook decision, for example WD-131. For a project plan's decision point, give the plan and its ID, for example: Non-Person Identity Modernization, D-NP2."
+      description: "A workbook entry, for example WD-131. For a project plan's decision point, give the plan and its ID, for example: Non-Person Identity Modernization, D-NP2."
       placeholder: WD-131
     validations:
       required: true

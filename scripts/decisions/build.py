@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Build the decision register from data/decisions.yml and the project plans.
 
-The register (docs/about/decision-register.md) lists two kinds of decision:
+The register (docs/about/decision-register.md) lists two kinds of entry:
 
-  The workbook's decisions   choices the workbook's editor made about its content,
-                             method and design, one entry each in data/decisions.yml,
-                             from the repository's first pull request on.
+  The workbook's recommendations  the workbook's recommendation on each question, with
+                             its reasons and the options considered, one entry each in
+                             data/decisions.yml, from the repository's first pull request
+                             on. The agency that adopts the workbook decides. Entries about
+                             the workbook itself (how the site and its downloads are made)
+                             are the editor's choices about the site.
   The plans' decision points the decisions each sample project plan leaves to the
                              agency that adopts it, read from the `kind: decision`
                              tasks in data/project-plans/*.yaml.
@@ -14,9 +17,9 @@ Add a decision by appending an entry to data/decisions.yml with the next WD
 number, then run this script. To change a decision, don't edit the old entry's
 choice: add a new entry and mark the old one `status: superseded` with
 `superseded_by`. A reviewer's challenge sets `status: challenged` and lists the
-issue in `challenges` until the editor settles it. A decision drafted for the
-editor and not yet decided is `status: proposed`; the pages don't follow it until
-it is settled.
+issue in `challenges` until the editor rules on it. An entry drafted for the
+editor and not yet accepted is `status: proposed`; the pages don't follow it until
+it is `status: recommended`.
 
     python scripts/decisions/build.py           # write the register
     python scripts/decisions/build.py --check   # exit 1 if the register is stale or an entry is invalid
@@ -48,7 +51,7 @@ BASIS = {
     "microsoft-learn": "Microsoft Learn",
     "workbook-design": "Workbook design",
 }
-STATUS = ("settled", "challenged", "superseded", "proposed")
+STATUS = ("recommended", "challenged", "superseded", "proposed")
 FIELDS = ("id", "date", "question", "options", "choice", "rationale", "basis", "sources", "pages", "prs", "status")
 ID = re.compile(r"WD-\d{3}")
 BOOK_REF = re.compile(r"\bBooks? (\d\d)(?:(?:, | and )(\d\d))*")
@@ -163,9 +166,11 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
     out = [
         "---",
         'title: "Decision Register"',
-        'subtitle: "Every decision the workbook has made, why, and on what basis, so you can agree or disagree with each one"',
-        'description: "The Federal Modernization Workbook\'s decision register: each editorial and design decision since the '
-        'repository began, with the question, the options considered, the choice, the rationale, whether it rests on an '
+        'subtitle: "Every recommendation the workbook makes, why, and the options considered, so you can agree or '
+        'disagree with each one"',
+        'description: "The Federal Modernization Workbook\'s decision register: each recommendation the workbook makes '
+        'for an agency, and each editorial choice about the site, since the repository began, with the question, the '
+        'options considered, the recommendation, the rationale, whether it rests on an '
         'external requirement, Microsoft Learn or the workbook\'s own design, its sources, the pages it affects, its date '
         'and its status; and the decision points the sample project plans leave to the adopting agency."',
         "doc-type: section-landing",
@@ -176,19 +181,27 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
         "",
         "# Decision Register {.unnumbered}",
         "",
-        "This register lists the decisions behind the workbook, from the repository's first pull request on, one entry "
-        "each. Each entry gives the question, the options that were considered, the choice, the reason for it, its "
-        "basis, its sources and the pages it shaped. The [Reviewers' Guide](reviewers-guide.md) explains how to check "
-        "an entry and how to tell us you agree or disagree with it. Use the entry's ID when you do.",
+        "This register lists the workbook's recommendations, from the repository's first pull request on, one entry "
+        "each. Each entry is the workbook's recommendation for an agency: the question, the options that were "
+        "considered, the recommended choice, the reasons for it, its basis, its sources and the pages that follow it. "
+        "The agency that adopts the workbook decides for itself; the entry gives it the reasons and the options to "
+        "decide with.",
         "",
-        f"There are **{len(entries)}** workbook decisions: {counts['settled']} settled, {counts['challenged']} "
+        "Entries about the workbook itself, such as how the site and its Word downloads are made, are the editor's "
+        "choices about the site, not advice to an agency.",
+        "",
+        "The [Reviewers' Guide](reviewers-guide.md) explains how to check an entry and how to tell us you agree or "
+        "disagree with it. Use the entry's ID when you do.",
+        "",
+        f"There are **{len(entries)}** workbook entries: {counts['recommended']} recommended, {counts['challenged']} "
         f"challenged, {counts['superseded']} superseded and {counts['proposed']} proposed. Below them are the **{plan_count}** decision points "
         f"the sample project plans leave to the agency that adopts them.",
         "",
         "::: {.callout-note}",
         "## How to read the basis",
         "- **External requirement:** a federal requirement chose for us: a statute, an OMB memorandum, a CISA directive, "
-        "a NIST publication or FedRAMP's rules. Disagree with the reading, not the requirement.",
+        "a NIST publication or FedRAMP's rules. The requirement isn't optional for an agency, even though the "
+        "workbook's reading of it is a recommendation. Disagree with the reading, not the requirement.",
         "- **Microsoft Learn:** the choice follows Microsoft's own documentation for how the product works or should be "
         "configured.",
         "- **Workbook design:** the workbook's own judgment. No source makes this choice, so it is the kind most open "
@@ -199,16 +212,17 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
         "",
         "| Status | Meaning |",
         "|---|---|",
-        "| **settled** | Decided. The pages follow it. |",
+        "| **recommended** | The workbook's recommendation. The pages follow it; an agency adopting the workbook "
+        "decides for itself. |",
         "| **challenged** | A reviewer has disagreed or asked for evidence in an open issue, and the workbook's editor "
-        "hasn't ruled yet. The pages still follow the decision until then. |",
-        "| **superseded** | Replaced by a later decision, named in the entry. Kept so the history stays readable. |",
-        "| **proposed** | Drafted for the workbook's editor and not yet decided. The pages don't follow it: until it's "
-        "settled, they follow the option the entry's note names. |",
+        "hasn't ruled yet. The pages still follow the recommendation until then. |",
+        "| **superseded** | Replaced by a later entry, named in the entry. Kept so the history stays readable. |",
+        "| **proposed** | Drafted for the workbook's editor and not yet accepted. The pages don't follow it: until it's "
+        "recommended, they follow the option the entry's note names. |",
         "",
-        ": Decision status {.striped}",
+        ": Entry status {.striped}",
         "",
-        "## The workbook's decisions at a glance {#index}",
+        "## The workbook's recommendations at a glance {#index}",
         "",
         "| ID | Date | Question | Basis | Status |",
         "|---|---|---|---|---|",
@@ -217,12 +231,12 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
         status = e["status"] + (f" by {e['superseded_by']}" if e["status"] == "superseded" else "")
         out.append(f"| [{e['id']}](#{e['id'].lower()}) | {e['date']} | {cell(e['question'])} | "
                    f"{BASIS[e['basis']]} | {status} |")
-    out += ["", ": Workbook decisions, oldest first {.striped .hover}", "", "## Each decision {#entries}", ""]
+    out += ["", ": Workbook recommendations, oldest first {.striped .hover}", "", "## Each recommendation {#entries}", ""]
     for e in entries:
         out += [f"### {e['id']}: {cell(e['question'])} {{#{e['id'].lower()}}}", ""]
         rows = [
             ("Options considered", "; ".join(cell(name_books(o, titles)) for o in e["options"])),
-            ("Choice", cell(name_books(e["choice"], titles))),
+            ("Recommendation", cell(name_books(e["choice"], titles))),
             ("Rationale", cell(name_books(e["rationale"], titles))),
             ("Basis", BASIS[e["basis"]]),
             ("Sources", "; ".join(source_link(s) for s in e["sources"]) or
@@ -251,21 +265,21 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
         "",
         "Each sample project plan names the decisions its project has to make, with the role that decides, the options "
         "and what happens if the decision is late. These are left to the agency that adopts the plan, so they have no "
-        "choice here unless a workbook decision above settles the workbook's own default; that decision is named in the "
+        "choice here unless a workbook entry above recommends a default; that entry is named in the "
         "last column. Each plan's **Decision points** section has the decide-by week and float, and the plan's YAML in "
         "`data/project-plans/` is where each one is defined. IDs repeat across plans, so cite a plan decision with its "
         "plan, for example *Non-Person Identity Modernization, D-NP2*.",
         "",
     ]
-    settled_by = {e["plan"]: e["id"] for e in entries if e.get("plan") and e["status"] != "superseded"}
+    recommended_by = {e["plan"]: e["id"] for e in entries if e.get("plan") and e["status"] != "superseded"}
     for plan in plans:
         out += [f"### {plan['title']} {{#plan-{plan['slug']}}}", "",
                 f"Defined in [the plan's decision points](../project-plans/{plan['slug']}.md#decision-points) "
                 f"and [`data/project-plans/{plan['slug']}.yaml`]({REPO}/blob/main/data/project-plans/{plan['slug']}.yaml).",
-                "", "| ID | Decision | Decides | Options | Basis | Workbook decision |", "|---|---|---|---|---|---|"]
+                "", "| ID | Decision | Decides | Options | Basis | Workbook recommendation |", "|---|---|---|---|---|---|"]
         for t in plan["rows"]:
             basis = f"[Source chapter]({t['source']})" if t.get("source") else "—"
-            wd = settled_by.get(f"{plan['slug']}/{t['id']}")
+            wd = recommended_by.get(f"{plan['slug']}/{t['id']}")
             out.append(f"| {t['id']} | {cell(name_books(t['name'], titles))} | {cell(t.get('owner', '—'))} | "
                        f"{cell(name_books(t.get('options', '—'), titles))} | {basis} | "
                        f"{f'[{wd}](#{wd.lower()})' if wd else 'Left to the agency'} |")
