@@ -34,3 +34,14 @@ Searched for "platform host", "gmsa-fmpassess", "gmsa-fmphelpdesk", "Register-Sc
 ## WD-184 amendment (November 28, 2026)
 
 N1 is answered by WD-184, drafted for the workbook owner's approval: DPAPI-protected files only the pipeline's gMSA can decrypt (Step 1.4). Not machine variables, because every process gets the Machine scope; and not Azure Key Vault behind the host's Arc managed identity, because Learn says Arc-enabled servers use a system-assigned identity by default and any member of Administrators or Hybrid Agent Extension Applications can get its token, and the platform host guide puts the Gitea service account in that group. Step 1.8 registers the pipeline with `-PipelineDryRun` first, so the SailPoint token is proved as the gMSA; a 403 leads to the dedicated identity's personal access token. The Appendix B gap is closed: Book 10, Appendix B, D.7 (with B.4, B.6, E.4 and the egress allowlist) lists the jobs, the pipeline, both gMSAs, both apps and their paths, and the approvals table no longer has a step for a missing entry.
+
+## WD-187 and WD-188: the two gMSAs are Tier 0 (November 29, 2026)
+
+Mike answered "Do all recommended" on November 29, 2026 (WD-188, amending WD-187). Step 1.1 said both gMSAs were "requested through the agency's system access management tool and approved in SailPoint, and the program's pipeline created them with the host in each retriever group (WD-163, WD-183)". WD-187 put `gmsa-fmpassess` and its group in the Tier 0 OU, and WD-188 adds `gmsa-fmphelpdesk` and `DL-gMSA-fmphelpdesk-Hosts`: a Tier 0 administrator creates both by hand, and the program's pipeline has no permission there. Step 1.1, the decisions table, the approvals table, Evidence the ISSO keeps and the go/no-go checklist now say so.
+
+Search before the change (origin/main and the WD-187 branch, November 29, 2026), for "fmpassess", "fmphelpdesk", "pipeline creat", "approved in SailPoint" and "DL-gMSA-fmphelpdesk-Hosts": the same claim was in this chapter only; the kit's README said the assessment gMSA is created by the pipeline and the pipeline's own gMSA is "requested and approved like any managed service account". Book 10, Appendix B, B.4 already named `DL-gMSA-fmphelpdesk-Hosts`, the only place that named the group. Training Module 06 didn't repeat the claim; it now says who creates the gMSAs.
+
+| # | Claim | Where | Verdict | Source |
+|---|---|---|---|---|
+| 12 | A Tier 0 administrator creates both gMSAs and their groups by hand in the Tier 0 OU, where the program's pipeline has no permission | Step 1.1; decisions, approvals, evidence and checklist | design guidance (WD-187, WD-188) | decision register |
+| 13 | `gmsa-fmphelpdesk` is 16 characters before the `$`, over the standard's 15 (WD-159, WD-173) | the example name, used throughout | reported to the owner; not changed | `Test-NpiKrbNameStandard` |

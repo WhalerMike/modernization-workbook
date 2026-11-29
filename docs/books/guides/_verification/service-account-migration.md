@@ -350,3 +350,14 @@ Mike chose "Paper + fix repo (Recommended)" on November 29, 2026 (WD-187). Sourc
 | J-53 | The pipeline's gMSA, the assessment gMSA and their two host groups sit in `<tier0-service-account-ou>`, with no pipeline entry; a Tier 0 administrator changes them by hand | Placeholders; Who does what; Set it up once, steps 2, 4 and 5 | design guidance (WD-187) | decision register |
 | J-54 | The enterprise access model enforces the hierarchy "to prevent control of higher planes from lower planes", and Tier 0 becomes the control plane | Who does what | supported by the source | `sam-eam` |
 | J-55 | Step 5 moves only the applications' retriever groups, and the new read-back expects no pipeline entry in the Tier 0 OU and the four objects inside it | Set it up once, step 5 | not run: no test domain yet; *design guidance: run it in the test domain first* | — |
+
+## Revision 2026-11-29 — the help desk request pipeline's gMSA joins the Tier 0 OU (WD-188)
+
+Mike answered "Do all recommended" on November 29, 2026 (WD-188, amending WD-187). No new source was read; the enterprise access model citation is J-54's.
+
+**What the search of current content found (origin/main and the WD-187 branch, November 29, 2026).** No page put `gmsa-fmphelpdesk` or `DL-gMSA-fmphelpdesk-Hosts` in an OU. The help desk developer workbook's Chapter 06, Step 1.1 said the program's pipeline created both help desk gMSAs, and the help desk kit's README said the pipeline's own gMSA is requested and approved like any other; both now say a Tier 0 administrator creates them (WD-187, WD-188).
+
+| # | Change | Where | Verdict | Source |
+|---|---|---|---|---|
+| J-56 | The help desk request pipeline's gMSA and its group are the fifth and sixth Tier 0 objects; step 5 leaves the group out of the move, and the read-back expects six rows | Placeholders; Who does what; Set it up once, steps 2, 4 and 5 | design guidance (WD-188) | decision register |
+| J-57 | Step 5's move and read-back with six objects | Set it up once, step 5 | not run: no test domain yet; *design guidance: run it in the test domain first* | — |

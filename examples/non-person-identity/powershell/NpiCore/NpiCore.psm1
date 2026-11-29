@@ -734,10 +734,11 @@ function Invoke-NpiFakeAd {
 
 # ----------------------------------------------------------------------------- Tier 0 objects (WD-187)
 
-# The pipeline's own gMSA, the assessment gMSA and their retriever groups. They live in the Tier 0 OU,
-# where the pipeline has no permission entry, and a Tier 0 administrator changes them by hand (WD-187).
-$script:Tier0Accounts = @('gmsa-msapipe', 'gmsa-fmpassess')
-$script:Tier0Groups = @('DL-gMSA-msapipe-Hosts', 'DL-gMSA-fmpassess-Hosts')
+# The pipeline's own gMSA, the assessment gMSA, the help desk request pipeline's gMSA and their retriever
+# groups. They live in the Tier 0 OU, where the pipeline has no permission entry, and a Tier 0
+# administrator changes them by hand (WD-187, WD-188).
+$script:Tier0Accounts = @('gmsa-msapipe', 'gmsa-fmpassess', 'gmsa-fmphelpdesk')
+$script:Tier0Groups = @('DL-gMSA-msapipe-Hosts', 'DL-gMSA-fmpassess-Hosts', 'DL-gMSA-fmphelpdesk-Hosts')
 
 function Get-NpiTier0Ou {
     <#
@@ -767,9 +768,9 @@ function Test-NpiTier0Object {
     <#
     .SYNOPSIS
         Says why a name or distinguished name is a Tier 0 object that no plan, check or write of
-        this kit may change (WD-187): the pipeline's gMSA gmsa-msapipe$, the assessment gMSA
-        gmsa-fmpassess$, their DL-gMSA-<name>-Hosts groups, or anything in -Tier0Ou. Returns ''
-        when it isn't one.
+        this kit may change (WD-187, WD-188): the pipeline's gMSA gmsa-msapipe$, the assessment
+        gMSA gmsa-fmpassess$, the help desk request pipeline's gMSA gmsa-fmphelpdesk$, their
+        DL-gMSA-<name>-Hosts groups, or anything in -Tier0Ou. Returns '' when it isn't one.
     .EXAMPLE
         # Both return a reason; a Tier 0 administrator changes these objects by hand.
         Test-NpiTier0Object -Value 'gmsa-msapipe$'
@@ -780,7 +781,7 @@ function Test-NpiTier0Object {
     if (-not $v) { return '' }
     $cn = if ($v -match '^CN=([^,]+),') { $Matches[1] } else { $v }
     $bare = $cn.TrimEnd('$')
-    if ($bare -in $script:Tier0Accounts -or $bare -in $script:Tier0Groups) { return "$cn is a Tier 0 object: a Tier 0 administrator changes it by hand, and the pipeline never writes it (WD-187)" }
+    if ($bare -in $script:Tier0Accounts -or $bare -in $script:Tier0Groups) { return "$cn is a Tier 0 object: a Tier 0 administrator changes it by hand, and the pipeline never writes it (WD-187, WD-188)" }
     if ($Tier0Ou -and ($v -ieq $Tier0Ou -or $v.EndsWith(",$Tier0Ou", [StringComparison]::OrdinalIgnoreCase))) { return "$v is in the Tier 0 OU ($Tier0Ou), where the pipeline has no permission (WD-187)" }
     ''
 }

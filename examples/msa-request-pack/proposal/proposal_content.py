@@ -14,7 +14,7 @@ SUBTITLE = "Group and delegated managed service accounts for <agency>: the decid
 AUDIENCE = "For the authorizing official and the change advisory board; the technical appendix is for the engineers who run it."
 STATUS = ("Neutral template from the Federal Modernization Workbook. Every <placeholder> is filled inside the agency, "
           "with the agency's tools, from the Day 2 evidence; nothing filled in goes back to the public workbook. The design is "
-          "the program's (decision register WD-123 to WD-176, WD-185 and WD-187), not a federal requirement. Where it says a step supports a "
+          "the program's (decision register WD-123 to WD-176, WD-185, WD-187 and WD-188), not a federal requirement. Where it says a step supports a "
           "control, the assessor decides.")
 
 GUIDE = "https://whalermike.github.io/modernization-workbook/docs/books/guides/service-account-migration.html"
@@ -40,7 +40,7 @@ SOURCES = [
     (15, "FedRAMP, \"Key Security Indicators,\" FedRAMP Consolidated Rules for 2026, https://www.fedramp.gov/2026/reference/key-security-indicators/"),
     (16, "Federal Modernization Workbook, Service Accounts guide: the managed service account standard, its settings, steps S1 to S11, enforcement, the change-safety rings and Dangers, " + GUIDE + "#msa-standard"),
     (17, "Federal Modernization Workbook, Requesting a Managed Service Account (the request pack: forms, checker and tags), " + PACK_GUIDE),
-    (18, "Federal Modernization Workbook, decision register, WD-123 to WD-176, WD-185 and WD-187, " + REGISTER),
+    (18, "Federal Modernization Workbook, decision register, WD-123 to WD-176, WD-185, WD-187 and WD-188, " + REGISTER),
     (19, "Federal Modernization Workbook, Book 13, Appendix A: controls behind service accounts and other non-person identities, https://whalermike.github.io/modernization-workbook/docs/books/b13-governance/appendix-a-requirements-mapping.html#controls-behind-service-accounts-and-other-non-person-identities"),
     (20, "Federal Modernization Workbook, Non-Person Identity learning path, Module 15: Your first gMSA, https://whalermike.github.io/modernization-workbook/docs/training/non-person-identity/15-your-first-gmsa.html"),
 ]
@@ -69,6 +69,7 @@ DECISIONS = [
     ("WD-163", "Who writes", "After approval and the change record, a pipeline runs the kit's hashed Chapter 06 plan as gmsa-msapipe, with only delegated rights on the OU; the authorizing official accepts it as an autonomous class; a person runs the dMSA steps, host uninstalls and every delete"),
     ("WD-185", "Change rights and taken names", "For a gMSA's change request, gmsa-msapipe writes member on the groups in a retriever-group OU that holds only DL-gMSA-<app>-Hosts groups, and servicePrincipalName and description on the gMSAs in <service-account-ou>; a dMSA's changes stay with a person; when the standard's name is taken, the system's short name on its record changes, never a number"),
     ("WD-187", "The pipeline's own accounts", "gmsa-msapipe, the assessment gMSA gmsa-fmpassess and their DL-gMSA-msapipe-Hosts and DL-gMSA-fmpassess-Hosts groups live in <tier0-service-account-ou>, where the pipeline has no permission, so it can't add a host that then reads its own password; a Tier 0 administrator changes them by hand, and the kit refuses any write to them"),
+    ("WD-188", "The help desk pipeline's account", "The help desk request pipeline's gMSA, gmsa-fmphelpdesk, and its DL-gMSA-fmphelpdesk-Hosts group live in the same Tier 0 OU, because the app it signs in as can reset passwords; the pipeline can't add a host to that group, and the kit refuses any write to them"),
     ("WD-168", "No hand writes in production", "Every production write goes through the approved Chapter 06 plan, the smoke-test account included; a superseded account is disabled and moved to the holding OU in the same plan"),
     ("WD-164", "Owners", "Two named technical owners and a sponsor who is a federal employee mastered in HR"),
     ("WD-165", "End date for an account that stays", "Accepted by the authorizing official, recorded by program D08, never later than program G5 (AD retired) or the Kerberos island's end of life"),
@@ -192,7 +193,7 @@ OPEN_ITEMS = [
 DECISIONS_REQUESTED = [
     ("Authorizing official", "Accept the pipeline, gmsa-msapipe running the approved Chapter 06 plan, as an autonomous class (WD-163), with its own owners and certification."),
     ("Authorizing official", "Accept the design for production at <agency>: gMSAs now, dMSAs when the domain controllers reach Windows Server 2025."),
-    ("Change advisory board", "Approve the one-time setup as a standard change: <service-account-ou>, <holding-ou>, <retriever-group-ou>, DL-gMSA-Creators and its delegated right, gmsa-msapipe and its three change rights (WD-185), <tier0-service-account-ou> for the pipeline's and the assessment account's own gMSAs and groups (WD-187), and the KDS root key if the forest has none."),
+    ("Change advisory board", "Approve the one-time setup as a standard change: <service-account-ou>, <holding-ou>, <retriever-group-ou>, DL-gMSA-Creators and its delegated right, gmsa-msapipe and its three change rights (WD-185), <tier0-service-account-ou> for the pipeline's, the assessment account's and the help desk request pipeline's own gMSAs and groups (WD-187, WD-188), and the KDS root key if the forest has none."),
     ("Change advisory board", "Approve the pilot: <pilot-workload> on <pilot-hosts>, with a 30-day parallel run and the backout triggers below (WD-124, WD-150)."),
     ("Both", "Agree the first wave, <first-wave-systems>, to follow a clean pilot."),
 ]
@@ -223,7 +224,7 @@ PLACEHOLDERS = [
     ("<holding-ou>", "The OU for disabled service accounts", "The setup change"),
     ("<groups-ou>", "The OU for DL-gMSA-Creators and the standard's other groups", "The setup change"),
     ("<retriever-group-ou>", "The OU that holds only the DL-gMSA-<app>-Hosts retriever groups (WD-185)", "The setup change"),
-    ("<tier0-service-account-ou>", "The Tier 0 OU for the pipeline's and the assessment account's own gMSAs and groups, where the pipeline has no permission (WD-187)", "The setup change"),
+    ("<tier0-service-account-ou>", "The Tier 0 OU for the pipeline's, the assessment account's and the help desk request pipeline's own gMSAs and groups, where the pipeline has no permission (WD-187, WD-188)", "The setup change"),
     ("<pilot-workload>", "The pilot's system and workload", "The application owner"),
     ("<pilot-hosts>", "The pilot's hosts", "The application owner; Day 2 step R4"),
     ("<first-wave-systems>", "The systems in the first wave", "The application owners"),
@@ -245,7 +246,7 @@ TECH_SETTINGS = [
     ("Tags", "SystemId, Owner1, Owner2, Sponsor, Environment, Tier, EntraTarget, with the request and change numbers, as key=value pairs in the description (WD-175)"),
     ("Logon rights", "Log on as a service or as a batch job only; deny Remote Desktop and local sign-in; all by Group Policy (WD-173)"),
     ("dMSA", "Domain Admins only; DelegatedMSAEnabled set by Group Policy; the August 2025 update on every Windows Server 2025 domain controller (WD-154, WD-173) [8] [13]"),
-    ("Pipeline rights", "gmsa-msapipe: member of DL-gMSA-Creators, write msDS-GroupMSAMembership on the accounts it creates, disable accounts and move them to <holding-ou> (WD-163); for a gMSA's change, write member on the groups in <retriever-group-ou> and servicePrincipalName and description on the gMSAs in <service-account-ou> (WD-185); nothing in <tier0-service-account-ou>, which holds its own account and group (WD-187); nothing else"),
+    ("Pipeline rights", "gmsa-msapipe: member of DL-gMSA-Creators, write msDS-GroupMSAMembership on the accounts it creates, disable accounts and move them to <holding-ou> (WD-163); for a gMSA's change, write member on the groups in <retriever-group-ou> and servicePrincipalName and description on the gMSAs in <service-account-ou> (WD-185); nothing in <tier0-service-account-ou>, which holds its own account and group and the other Tier 0 service accounts (WD-187, WD-188); nothing else"),
 ]
 TECH_COMMAND = ("New-ADServiceAccount -Name gmsa-<app> -DNSHostName gmsa-<app>.<domain-fqdn> -Path \"<service-account-ou>\" "
                 "-RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 "
