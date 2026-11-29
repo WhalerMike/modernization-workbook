@@ -319,7 +319,7 @@ So until it's tested in a sandbox, rely on the form's rules (D1) and Chapter 12'
 
 ### D5. The create, and SailPoint's alternative
 
-The program's pipeline creates the gMSA after approval and the change record, as decided. The Learn commands it runs, on a domain controller or a host with the AD module, as an account delegated to create `msDS-GroupManagedServiceAccount` objects (Account Operators can't by default):[^vs-gmsa-manage]
+In the workbook's recommended design, the pipeline creates the gMSA after approval and the change record ([WD-163](../../about/decision-register.md#wd-163)). The Learn commands it runs, on a domain controller or a host with the AD module, as an account delegated to create `msDS-GroupManagedServiceAccount` objects (Account Operators can't by default):[^vs-gmsa-manage]
 
 ```powershell
 # Once per forest: the KDS root key; wait for replication (up to 10 hours) and event 4004
@@ -330,7 +330,7 @@ Test-ADServiceAccount -Identity <gMSAName>   # on each host, after Install-ADSer
 
 The name must be unique in the forest and should be 15 characters or fewer; the password interval can be set only at creation.[^vs-gmsa-manage][^vs-new-adsa] Learn's pages for these steps have no screenshots.
 
-SailPoint's AD connector can create the gMSA itself, through IQService and the AD module: object type `msDS-GroupManagedServiceAccount`, with `sAMAccountName`, `dNSHostName`, `msDS-GroupMSAMembership` and `msDS-SupportedEncryptionTypes` (AES256 by default) among the create attributes.[^vs-ad-mis] The program uses the pipeline so the create runs Chapter 12's check and writes the evidence; the connector route is the alternative if that decision changes.
+SailPoint's AD connector can create the gMSA itself, through IQService and the AD module: object type `msDS-GroupManagedServiceAccount`, with `sAMAccountName`, `dNSHostName`, `msDS-GroupMSAMembership` and `msDS-SupportedEncryptionTypes` (AES256 by default) among the create attributes.[^vs-ad-mis] The workbook recommends the pipeline so the create runs Chapter 12's check and writes the evidence; the connector route is the alternative if that decision changes.
 
 ### D6. Watch the result
 

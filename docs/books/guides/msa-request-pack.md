@@ -26,8 +26,8 @@ What the request pack holds and the one-way split between this public workbook a
 :::
 
 ::: {.callout-important}
-## Program design, with fictional examples
-The rules are the [managed service account standard](service-account-migration.md#msa-standard) in the service accounts guide, decided as [WD-159 to WD-175](../../about/decision-register.md#wd-159). They are the program's design, not federal requirements. Every example in the pack is invented and set at contoso.example.
+## A recommended design, with fictional examples
+The rules are the [managed service account standard](service-account-migration.md#msa-standard) in the service accounts guide, the workbook's recommended standard, with the reasons and options for each rule in [WD-159 to WD-175](../../about/decision-register.md#wd-159). They are the workbook's recommendations, not federal requirements: an agency adopts them, or changes them, as its own, and the [decision papers](#decision-paper) put the main ones to its working group. Every example in the pack is invented and set at contoso.example.
 :::
 
 ## Download
@@ -169,7 +169,7 @@ The [Non-Person Identity guide's Step 1f](non-person-identity-implementation.md#
 
 Entra has no naming policy for app registrations, service principals or managed identities: its naming policy covers Microsoft 365 groups ([Book 04, Chapter 09](../b04-access/09-access-governance.md#microsoft-365-group-naming-policy)). Learn's governance page for Entra service accounts says to create a naming convention so they can be searched, sorted and filtered.[^mrp-govern] Azure's Cloud Adoption Framework names a user-assigned managed identity `id-<app>-<environment>-<region>-<###>`, and says to put only what stays constant in a name and the rest in tags.[^mrp-caf]
 
-So the program keeps one short name for a system everywhere *(design guidance, [WD-175](../../about/decision-register.md#wd-175))*:
+So the workbook recommends one short name for a system everywhere *(design guidance, [WD-175](../../about/decision-register.md#wd-175))*:
 
 | The system `payroll` | Name |
 |---|---|
@@ -263,11 +263,11 @@ The service isn't built yet (WD-174), so it has no interface to document here, a
 
 ## Proposing it for production {#production-proposal}
 
-The pack's `proposal/` folder is a neutral proposal to take the standard into production, for the authorizing official and the change advisory board, with a technical appendix for engineers. It restates nothing new: each part summarizes and links the page that holds it.
+The pack's `proposal/` folder is a neutral proposal to take the recommended standard into production, for the authorizing official and the change advisory board, with a technical appendix for engineers. It restates nothing new: each part summarizes and links the page that holds it.
 
 | File | What it holds |
 |---|---|
-| `msa-production-proposal.docx` | The problem; the decided design as one table of decisions ([WD-123 to WD-176](../../about/decision-register.md#wd-159), and [WD-185](../../about/decision-register.md#wd-185)); the flow from the agency's system access management tool through SailPoint, ServiceNow and the pipeline to certification; the lifecycle; the naming standard and its [five enforcement layers](service-account-migration.md#msa-standard-enforcement); rollout by the guide's [change-safety rings](service-account-migration.md#sam-control-states) with a 30-day parallel run; the controls the evidence supports, from [the standard's steps](service-account-migration.md#msa-standard-steps); the [dangers](service-account-migration.md#dangers) and their guards; the prerequisites; open items; the decisions requested; and one table of placeholders |
+| `msa-production-proposal.docx` | The problem; the proposed design as one table of decisions ([WD-123 to WD-176](../../about/decision-register.md#wd-159), and [WD-185](../../about/decision-register.md#wd-185)); the flow from the agency's system access management tool through SailPoint, ServiceNow and the pipeline to certification; the lifecycle; the naming standard and its [five enforcement layers](service-account-migration.md#msa-standard-enforcement); rollout by the guide's [change-safety rings](service-account-migration.md#sam-control-states) with a 30-day parallel run; the controls the evidence supports, from [the standard's steps](service-account-migration.md#msa-standard-steps); the [dangers](service-account-migration.md#dangers) and their guards; the prerequisites; open items; the decisions requested; and one table of placeholders |
 | `msa-production-proposal.pptx` | The same story in 12 slides, with speaker notes |
 | `day2-test-script.md`, `Invoke-MsaDay2ReadOnly.ps1` | Day 2 at work: read-only production checks (the KDS root key's age, never its value; domain controller versions and functional levels; user accounts used as services and their SPNs; existing managed accounts; who can create in the service-account OU), each saving an evidence file that fills a placeholder; then one gMSA in a test domain, [Module 15](../../training/non-person-identity/15-your-first-gmsa.md)'s steps, installed, tested and backed out |
 | `proposal-prompts.md` | Copilot prompts: fill the placeholders from the evidence, review the proposal for gaps, draft the board's summary |
@@ -278,11 +278,11 @@ It proposes gMSAs now and dMSAs once the domain controllers reach Windows Server
 
 ### A decision paper for the agency's working group {#decision-paper}
 
-The proposal presents the design as decided. Before it, an agency's working group may need to decide it for itself. The pack's `decision-paper/` folder is a stand-alone paper for that meeting: it assumes the reader hasn't read the workbook, cites only Microsoft Learn and Akamai's BadSuccessor research, and uses its own example names. It puts six questions to the group, each with options, a recommendation and a record to fill in: whether the automation makes account changes itself, with three narrow rights; where the automation's own account and other Tier 0 accounts live, so its rights can't reach them; one host group per gMSA; who changes a dMSA; who deletes an account; and what name a new account gets when the standard name is taken. It ends with a decision tree, the steps to put it in place, a record of decisions and a glossary. It suggests no waiting period before a delete: the agency fills that in (the program's own is 90 days, [WD-167](../../about/decision-register.md#wd-167)).
+The proposal presents the design as the agency's, ready for approval. The workbook's design is a recommendation, so before the proposal the agency's working group decides it for itself. The pack's `decision-paper/` folder is a stand-alone paper for that meeting: it assumes the reader hasn't read the workbook, cites only Microsoft Learn and Akamai's BadSuccessor research, and uses its own example names. It puts six questions to the group, each with options, a recommendation and a record to fill in: whether the automation makes account changes itself, with three narrow rights; where the automation's own account and other Tier 0 accounts live, so its rights can't reach them; one host group per gMSA; who changes a dMSA; who deletes an account; and what name a new account gets when the standard name is taken. It ends with a decision tree, the steps to put it in place, a record of decisions and a glossary. It suggests no waiting period before a delete: the agency fills that in (the workbook recommends 90 days, the same as Defender for Identity's stale service account assessment, [WD-167](../../about/decision-register.md#wd-167)).
 
 **[MSA_Change_Decision_Paper.docx](files/MSA_Change_Decision_Paper.docx)** is the same Word file on its own. Fill it in at work; nothing comes back.
 
-A second paper in the same folder comes first: **[Forest_Readiness_Decision_Paper.docx](files/Forest_Readiness_Decision_Paper.docx)**, *Before the first gMSA*. The service accounts guide's [Set it up once](service-account-migration.md#msa-standard-setup) and [Module 15](../../training/non-person-identity/15-your-first-gmsa.md) present the forest's settings as decided; this paper puts them to the agency as eight decisions, each with options, a recommendation and a record: who creates the KDS root key and when; the OU names and where they sit; who may create a gMSA; the password interval, which is set only at creation; the encryption types; gMSAs now and dMSAs when the domain controllers allow; where the Tier 0 accounts live; and the naming standard. It ends with five read-only checks to run in production first (KDS root keys, domain controller versions, functional levels, existing managed accounts, and who may create in the chosen OU) and the setup in order. Like the first paper, it stands alone and cites only Microsoft Learn and Akamai.
+A second paper in the same folder comes first: **[Forest_Readiness_Decision_Paper.docx](files/Forest_Readiness_Decision_Paper.docx)**, *Before the first gMSA*. The service accounts guide's [Set it up once](service-account-migration.md#msa-standard-setup) and [Module 15](../../training/non-person-identity/15-your-first-gmsa.md) present the forest's settings as the workbook recommends them; this paper puts them to the agency as eight decisions, each with options, a recommendation and a record: who creates the KDS root key and when; the OU names and where they sit; who may create a gMSA; the password interval, which is set only at creation; the encryption types; gMSAs now and dMSAs when the domain controllers allow; where the Tier 0 accounts live; and the naming standard. It ends with five read-only checks to run in production first (KDS root keys, domain controller versions, functional levels, existing managed accounts, and who may create in the chosen OU) and the setup in order. Like the first paper, it stands alone and cites only Microsoft Learn and Akamai.
 
 ## Using Copilot at work
 
@@ -290,9 +290,9 @@ A second paper in the same folder comes first: **[Forest_Readiness_Decision_Pape
 
 ## What couldn't be verified {#what-couldnt-be-verified}
 
-- Whether custom security attributes are available in Microsoft 365 GCC tenants: Learn's Graph pages list their APIs for the worldwide service, which GCC tenants use, but the feature-availability page for US Government has no row for them and no page confirms them for GCC. The program treats them as unavailable until a tenant check confirms them ([WD-176](../../about/decision-register.md#wd-176)).
-- Whether a managed identity's service principal takes `tags` or `notes`: Learn says it can't be modified directly ([Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md#two-objects-for-one-application)), so the program uses Azure resource tags, and custom security attributes once confirmed.
-- Whether AD's cloud extension attributes can be set on a gMSA: Learn's class pages don't list them, so the program uses the description.
+- Whether custom security attributes are available in Microsoft 365 GCC tenants: Learn's Graph pages list their APIs for the worldwide service, which GCC tenants use, but the feature-availability page for US Government has no row for them and no page confirms them for GCC. The workbook recommends treating them as unavailable until a tenant check confirms them ([WD-176](../../about/decision-register.md#wd-176)).
+- Whether a managed identity's service principal takes `tags` or `notes`: Learn says it can't be modified directly ([Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md#two-objects-for-one-application)), so the workbook recommends Azure resource tags, and custom security attributes once confirmed.
+- Whether AD's cloud extension attributes can be set on a gMSA: Learn's class pages don't list them, so the workbook recommends the description.
 - Which field names SailPoint's *Access Request Submitted* trigger passes for a form's values, for the *HTTP Request* action to send to the checking service: the trigger's page read doesn't list a form's fields.
 
 ## Questions for the program owner

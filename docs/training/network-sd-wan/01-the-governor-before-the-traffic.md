@@ -76,7 +76,7 @@ Read the guide's [Orientation](../../books/guides/cisco-sdwan-implementation.md#
 
 The kit's records use the former names' device types (`vmanage`, `vsmart`, `vbond`, `vedge`) because Manager's API still does, and map them to Book 09's terms.
 
-The program's choice, settled as [WD-060](../../about/decision-register.md#wd-060), is Cisco's FedRAMP-hosted control plane at Moderate by default, and on-premises for a High or isolated system, or where the authorizing official needs agency custody of forensic images. Hosting moves patching of the control plane to Cisco. It doesn't remove the gate: every 2026 advisory lists the government environment as affected, and the edges, the logs, administrator roles and single sign-on stay the agency's.
+The workbook's recommendation ([WD-060](../../about/decision-register.md#wd-060)), which the agency makes its own or changes, is Cisco's FedRAMP-hosted control plane at Moderate by default, and on-premises for a High or isolated system, or where the authorizing official needs agency custody of forensic images. Hosting moves patching of the control plane to Cisco. It doesn't remove the gate: every 2026 advisory lists the government environment as affected, and the edges, the logs, administrator roles and single sign-on stay the agency's.
 
 ## Exercise: Lab 1, fixtures, no fabric (13 minutes) {#nsw-m1-lab-1}
 You replay a fictional Manager's answers through the kit and read the fleet inventory it writes. The capture is `tests/fixtures`: the response bodies of Manager's device list and audit log, for a fictional Contoso fabric, on October 26, 2026.

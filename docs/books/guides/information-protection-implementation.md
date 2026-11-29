@@ -395,7 +395,7 @@ The Azure Rights Management service encrypts labeled content and mail. The agenc
 
 ## Step 6: Message encryption {#step-6-message-encryption}
 
-Mail that leaves the agency is encrypted by a label the sender chooses or by a mail flow rule for the approved scenarios, with branding, one-time passcodes and the sign-in options the program chose. Follow [Book 20, Chapter 06](../b20-information-protection/06-exchange-message-encryption.md): [the approved message scenarios](../b20-information-protection/06-exchange-message-encryption.md#decide-the-approved-message-scenarios) and [verify, brand and stage](../b20-information-protection/06-exchange-message-encryption.md#how-verify-brand-and-stage-message-encryption).
+Mail that leaves the agency is encrypted by a label the sender chooses or by a mail flow rule for the approved scenarios, with branding, one-time passcodes and the sign-in options the agency chose. Follow [Book 20, Chapter 06](../b20-information-protection/06-exchange-message-encryption.md): [the approved message scenarios](../b20-information-protection/06-exchange-message-encryption.md#decide-the-approved-message-scenarios) and [verify, brand and stage](../b20-information-protection/06-exchange-message-encryption.md#how-verify-brand-and-stage-message-encryption).
 
 **Done when.** `Test-IRMConfiguration` passes; each approved scenario has its rule, enforced for its scope; and the encrypted test passes with an external recipient.
 

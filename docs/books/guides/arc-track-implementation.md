@@ -228,7 +228,7 @@ Never a client secret in a startup script ([Book 05](../b05-devices/09-servers-u
 
 ### 3.2 Pick the method per population
 
-Microsoft's methods, and which tool fits which part of the estate, are tabled in [Book 05](../b05-devices/09-servers-under-azure-arc.md#choose-a-method). The program's rule is a certificate-based service principal deployed through the tool the server team already runs ([same section](../b05-devices/09-servers-under-azure-arc.md#choose-a-method)). In practice *(design guidance)*:
+Microsoft's methods, and which tool fits which part of the estate, are tabled in [Book 05](../b05-devices/09-servers-under-azure-arc.md#choose-a-method). The workbook recommends a certificate-based service principal deployed through the tool the server team already runs ([same section](../b05-devices/09-servers-under-azure-arc.md#choose-a-method)). In practice *(design guidance)*:
 
 | Population | Method | Notes |
 |---|---|---|
@@ -334,7 +334,7 @@ Treat a preview baseline as an assessment aid, not as the CM-2 baseline of recor
 
 ### 4.3 Assignment types and remediation
 
-Machine configuration has three assignment types, `Audit`, `ApplyAndMonitor` and `ApplyAndAutoCorrect`, and no "audit then remediate" mode; auto-correct repairs drift without recording that it happened ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#azure-machine-configuration-and-the-drift-export)). The program's rule is Book 12's: `Audit` or `ApplyAndMonitor` for every setting whose drift must be evidenced, `ApplyAndAutoCorrect` only for idempotent, low-risk settings, and the choice written in the baseline file. Remediation of `modify` and `deployIfNotExists` assignments on existing servers runs as a remediation task, which can be started even while the assignment is in `DoNotEnforce`.[^arc-enforcement] Treat noncompliance as a finding with an owner, not a failed deployment ([Book 05](../b05-devices/09-servers-under-azure-arc.md#azure-policy-and-machine-configuration)).
+Machine configuration has three assignment types, `Audit`, `ApplyAndMonitor` and `ApplyAndAutoCorrect`, and no "audit then remediate" mode; auto-correct repairs drift without recording that it happened ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#azure-machine-configuration-and-the-drift-export)). The workbook recommends Book 12's rule: `Audit` or `ApplyAndMonitor` for every setting whose drift must be evidenced, `ApplyAndAutoCorrect` only for idempotent, low-risk settings, and the choice written in the baseline file. Remediation of `modify` and `deployIfNotExists` assignments on existing servers runs as a remediation task, which can be started even while the assignment is in `DoNotEnforce`.[^arc-enforcement] Treat noncompliance as a finding with an owner, not a failed deployment ([Book 05](../b05-devices/09-servers-under-azure-arc.md#azure-policy-and-machine-configuration)).
 
 A server disconnected for more than 14 days loses its guest assignments locally and isn't reassigned ([Book 05](../b05-devices/09-servers-under-azure-arc.md#azure-policy-and-machine-configuration)), so the connection check in [Step 8](#step-8-operating-it) is part of the baseline's evidence.
 
@@ -547,7 +547,7 @@ A finding this page addresses is ready for closure when every applicable state h
 
 - **Emergency access:** not applicable to Entra sign-in (no step blocks one). The break-glass holders of Owner or Contributor on Arc scopes ([6.1](#azure-rbac-at-scope)) are the way back for a policy or role change, and are tested before wave 1 *(design guidance)*.
 - **Change window:** each wave and each switch of a policy to `Default` is its own change record, in the owning team's maintenance window, with the server platform owner on hand *(design guidance)*.
-- **Backout triggers:** set before the change, for example a legitimate connect denied by a tag policy, a service failure on a hardened build after a baseline assignment, or servers disconnected in the wave *(program decision, settled as [WD-150](../../about/decision-register.md#wd-150))*.
+- **Backout triggers:** set before the change, for example a legitimate connect denied by a tag policy, a service failure on a hardened build after a baseline assignment, or servers disconnected in the wave *(the workbook's recommendation, [WD-150](../../about/decision-register.md#wd-150), so each change has a way back when something fails)*.
 - **Post-change validation:** the gate's **Validate** step for the wave, run after each ring.
 
 ::: {.callout-note appearance="simple"}

@@ -528,7 +528,7 @@ module wafPolicy 'br/public:avm/res/network/application-gateway-web-application-
 | How template | This step |
 |---|---|
 | Prerequisites | Application Gateway WAF_v2 or Front Door Premium; the workspace; the inventory's list of HTTP endpoints |
-| Pilot | One application with its owner on call; detection mode for at least one full business cycle (two weeks is the program's default *(design guidance)*) |
+| Pilot | One application with its owner on call; detection mode for at least one full business cycle (two weeks is the workbook's recommended default *(design guidance)*) |
 | Report-only or audit phase | Detection mode; read `ApplicationGatewayFirewallLog` or `FrontDoorWebApplicationFirewallLog` for matches on legitimate traffic |
 | Enforcement | Prevention per application, in the rings of [Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#change-safety); then the policies "WAF should use the specified mode" in Step 9[^azs-waf-policy] |
 | Rollback | `policy-setting update --mode Detection` (Learn documents the reverse switch for false positives); minutes[^azs-waf-403] |

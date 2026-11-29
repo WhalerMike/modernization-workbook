@@ -190,7 +190,7 @@ Custom security attributes suit sensitive values that no rule reads, because rea
 
 : The nine stages of an attribute-driven migration {.striped .hover}
 
-The deciders come from the two responsibility matrices: [Book 02, Chapter 06](../b02-identity/06-who-owns-the-migration.md#the-responsibility-matrix) for the directory and [Book 03, Chapter 07](../b03-hr-identity/07-who-owns-workforce-identity.md#the-responsibility-matrix) for the data. Both are the program's recommended model, with one decider per row.
+The deciders come from the two responsibility matrices: [Book 02, Chapter 06](../b02-identity/06-who-owns-the-migration.md#the-responsibility-matrix) for the directory and [Book 03, Chapter 07](../b03-hr-identity/07-who-owns-workforce-identity.md#the-responsibility-matrix) for the data. Both are the workbook's recommended model, with one decider per row.
 
 ## Stage 0: read what the OU tree encodes
 
@@ -592,7 +592,7 @@ The tiers are how the inventory supports CM-8, System Component Inventory, in th
 #### AI agents
 
 - **Where they fit.** An AI agent is a non-person identity: most AI runs today as a service principal or managed identity, and Microsoft Entra Agent ID adds agent identities, which are special service principals ([Book 17, Chapter 04](../b17-ai-identity/04-kinds-of-ai-identity.md#agent-identities-microsoft-entra-agent-id)). Agent identities can't be members of dynamic membership groups; an agent's user account is a kind of user, and user rules include it unless they exclude it.[^adm-dyn-rules]
-- **Owner and sponsor.** A sponsor is required when an agent identity or blueprint is created ([Book 17, Chapter 04](../b17-ai-identity/04-kinds-of-ai-identity.md#the-object-model)). The program's rule is two named humans and a record: an HR-mastered federal sponsor, a small sponsoring group, a technical owner who isn't the sponsor, and an inventory record that names the same sponsor ([Book 17, Chapter 05](../b17-ai-identity/05-owners-sponsors-and-lifecycle.md#three-accountable-relationships)).
+- **Owner and sponsor.** A sponsor is required when an agent identity or blueprint is created ([Book 17, Chapter 04](../b17-ai-identity/04-kinds-of-ai-identity.md#the-object-model)). The workbook recommends two named humans and a record: an HR-mastered federal sponsor, a small sponsoring group, a technical owner who isn't the sponsor, and an inventory record that names the same sponsor ([Book 17, Chapter 05](../b17-ai-identity/05-owners-sponsors-and-lifecycle.md#three-accountable-relationships)).
 - **Credential rules.** No stored secrets, least-privilege access chosen by access mode, and no standing privileged roles ([Book 17, Chapter 06](../b17-ai-identity/06-credentials-and-least-privilege.md#no-stored-secrets)).
 - **Lifecycle.** Hangs from the sponsor and the inventory record: creation, sponsor change, reorganization, change of purpose, recertification by expiry, retirement and the orphaned agent ([Book 17, Chapter 05](../b17-ai-identity/05-owners-sponsors-and-lifecycle.md#the-lifecycle-event-by-event)).
 
