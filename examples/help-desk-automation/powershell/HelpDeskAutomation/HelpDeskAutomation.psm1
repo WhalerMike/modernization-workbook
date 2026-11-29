@@ -532,7 +532,7 @@ function Test-HtSecretFileAccess {
         Allowed are the account the pipeline runs as, SYSTEM, the local Administrators and the settings'
         credentialAdmins group. A Deny rule never counts. Returns the identities that shouldn't read the file.
     .EXAMPLE
-        Test-HtSecretFileAccess -Rules @([pscustomobject]@{ Identity = 'BUILTIN\Users'; Rights = 'Read'; Type = 'Allow' }) -Allowed 'CONTOSO\gmsa-fmphelpdesk$'
+        Test-HtSecretFileAccess -Rules @([pscustomobject]@{ Identity = 'BUILTIN\Users'; Rights = 'Read'; Type = 'Allow' }) -Allowed 'CONTOSO\gmsa-fmphelpdsk$'
     #>
     param([Parameter(Mandatory)][AllowEmptyCollection()][object[]]$Rules, [Parameter(Mandatory)][AllowEmptyCollection()][string[]]$Allowed)
     $ok = @(@($Allowed) + 'NT AUTHORITY\SYSTEM', 'BUILTIN\Administrators' | Where-Object { $_ } | ForEach-Object { $_.ToLowerInvariant() })

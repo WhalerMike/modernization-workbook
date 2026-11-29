@@ -77,11 +77,11 @@ RUN_HOST = {
     ("non-person-identity", "cloud-workload"): f"{GMSA}; AWS and Oracle Cloud sign-ins aren't decided (Chapter 13)",
     ("non-person-identity", "kerberos-apply"): "The pipeline's own gMSA, `gmsa-msapipe$`, after SailPoint approves (WD-163)",
     ("help-desk-automation", "typed-change-plan"): "On request, not scheduled: planned for each ticket before approval",
-    ("help-desk-automation", "request-queue"): "The request pipeline (WD-182): `gmsa-fmphelpdesk$` and the request worker app, after SailPoint approves",
-    ("help-desk-automation", "password-reset"): "The request pipeline (WD-182): `gmsa-fmphelpdesk$` and the request worker app, after SailPoint approves",
-    ("help-desk-automation", "authenticator-reset"): "The request pipeline (WD-182): `gmsa-fmphelpdesk$` and the request worker app, after SailPoint approves",
-    ("help-desk-automation", "account-create"): "The request pipeline (WD-182): `gmsa-fmphelpdesk$` and the request worker app, after SailPoint approves",
-    ("help-desk-automation", "typed-change-apply"): "The request pipeline (WD-182): `gmsa-fmphelpdesk$` and the request worker app, after SailPoint approves",
+    ("help-desk-automation", "request-queue"): "The request pipeline (WD-182): `gmsa-fmphelpdsk$` and the request worker app, after SailPoint approves",
+    ("help-desk-automation", "password-reset"): "The request pipeline (WD-182): `gmsa-fmphelpdsk$` and the request worker app, after SailPoint approves",
+    ("help-desk-automation", "authenticator-reset"): "The request pipeline (WD-182): `gmsa-fmphelpdsk$` and the request worker app, after SailPoint approves",
+    ("help-desk-automation", "account-create"): "The request pipeline (WD-182): `gmsa-fmphelpdsk$` and the request worker app, after SailPoint approves",
+    ("help-desk-automation", "typed-change-apply"): "The request pipeline (WD-182): `gmsa-fmphelpdsk$` and the request worker app, after SailPoint approves",
     ("sql-server-identity", "audit-snapshot"): f"{GMSA}, through a Windows login on each instance with the read permissions",
 }
 BY_HAND = "Not scheduled: run by the person or pipeline the kit's chapter names"

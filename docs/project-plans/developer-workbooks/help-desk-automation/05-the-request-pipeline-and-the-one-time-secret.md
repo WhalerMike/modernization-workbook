@@ -321,7 +321,7 @@ Remove-Item -Recurse -Force out
 
     <!-- capture:end -->
 
-    The secret file the settings name, protected for `CONTOSO\gmsa-fmphelpdesk$`, and `Applied` `False`.
+    The secret file the settings name, protected for `CONTOSO\gmsa-fmphelpdsk$`, and `Applied` `False`.
 
 12. **Run this chapter's tests:**
 

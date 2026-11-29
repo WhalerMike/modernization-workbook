@@ -51,3 +51,7 @@ Drafted for the workbook owner's approval; WD-182 stands until he approves it. C
 | W6 | The Process scope is built from the Machine and User scopes | verified Nov 28 | `ht05-env` |
 
 Not verified: whether SailPoint allows a lower user level than `ORG_ADMIN` for this read (the specification lists none); whether a gMSA's DPAPI key survives its automatic password change.
+
+## WD-189: the pipeline's gMSA renamed (November 29, 2026)
+
+Mike chose "Rename to gmsa-fmphelpdsk (Recommended)" on November 29, 2026 (WD-189, amending WD-182, WD-184 and WD-188): `gmsa-fmphelpdesk` was 16 characters before the `$`, over the standard's 15 (WD-159, WD-173), and the Non-Person Identity kit's name check refused it. The account is now `gmsa-fmphelpdsk` (15) and its group `DL-gMSA-fmphelpdsk-Hosts`. Search before the change (origin/main, November 29, 2026, `git grep -i fmphelpdesk` and `fmphelpdsk`): 31 files used the old name, none the new one; no deck source, narration or slide named either. Every current use was renamed; the earlier revision notes above keep the old name, because they record what was searched and decided then, as do WD-182, WD-184 and WD-188. In this chapter: Lab 1's expected output for the secret file (step 11). The kit's test fixture, settings template and tests use the new name, and the kit captures were regenerated with `python scripts/kit_captures.py ht`.

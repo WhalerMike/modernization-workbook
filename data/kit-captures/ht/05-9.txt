@@ -1,7 +1,7 @@
 PS> ./deploy/Register-HtRequestPipeline.ps1 -SettingsPath tests/fixtures/requests-settings.fixture.json | Format-List Task, When, RunAs, Registered
 Task       : FMW Help Desk - Request pipeline
 When       : every 5 minutes
-RunAs      : CONTOSO\gmsa-fmphelpdesk$
+RunAs      : CONTOSO\gmsa-fmphelpdsk$
 Registered : False
 PS> $s = Get-Content tests/fixtures/requests-settings.fixture.json -Raw | ConvertFrom-Json
 PS> $s.runAs = 'CONTOSO\gmsa-fmpassess$'

@@ -199,7 +199,7 @@ C:\FMWLabs\results\help-desk-automation-06-deploying-to-test-and-production\lab1
     ```text
     Task       : FMW Help Desk - Request pipeline
     When       : every 5 minutes
-    RunAs      : CONTOSO\gmsa-fmphelpdesk$
+    RunAs      : CONTOSO\gmsa-fmphelpdsk$
     Registered : False
     ```
 
@@ -247,8 +247,8 @@ The chapter's steps say what each command does and what to look for.
 ```powershell
 Install-ADServiceAccount -Identity gmsa-fmpassess
 Test-ADServiceAccount -Identity gmsa-fmpassess
-Install-ADServiceAccount -Identity gmsa-fmphelpdesk
-Test-ADServiceAccount -Identity gmsa-fmphelpdesk
+Install-ADServiceAccount -Identity gmsa-fmphelpdsk
+Test-ADServiceAccount -Identity gmsa-fmphelpdsk
 
 Import-Module D:\HelpDeskAutomation\help-desk-automation\powershell\HelpDeskAutomation\HelpDeskAutomation.psm1 -Force
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.Read.All', 'RoleManagement.Read.Directory' -NoWelcome
@@ -263,10 +263,10 @@ foreach ($app in '<reader-app-id>', '<worker-app-id>') {
 icacls D:\HelpDeskAutomation\credentials /inheritance:r /grant:r '<tier0-admins>:(OI)(CI)F' '<domain>\gmsa-fmpassess$:(OI)(CI)R'
 icacls D:\HelpDeskAutomation /grant '<domain>\gmsa-fmpassess$:(OI)(CI)RX'
 icacls D:\HelpDeskAutomation\runs /grant '<domain>\gmsa-fmpassess$:(OI)(CI)M'
-icacls D:\HelpDeskRequests\credentials /inheritance:r /grant:r '<tier0-admins>:(OI)(CI)F' '<domain>\gmsa-fmphelpdesk$:(OI)(CI)R'
-icacls D:\HelpDeskRequests /grant '<domain>\gmsa-fmphelpdesk$:(OI)(CI)RX'
-icacls D:\HelpDeskRequests\runs /grant '<domain>\gmsa-fmphelpdesk$:(OI)(CI)M'
-icacls D:\HelpDeskRequests\credentials\staging /grant '<domain>\gmsa-fmphelpdesk$:(OI)(CI)M'
+icacls D:\HelpDeskRequests\credentials /inheritance:r /grant:r '<tier0-admins>:(OI)(CI)F' '<domain>\gmsa-fmphelpdsk$:(OI)(CI)R'
+icacls D:\HelpDeskRequests /grant '<domain>\gmsa-fmphelpdsk$:(OI)(CI)RX'
+icacls D:\HelpDeskRequests\runs /grant '<domain>\gmsa-fmphelpdsk$:(OI)(CI)M'
+icacls D:\HelpDeskRequests\credentials\staging /grant '<domain>\gmsa-fmphelpdsk$:(OI)(CI)M'
 
 foreach ($sys in 'servicenow', 'sailpoint') { & D:\HelpDeskRequests\help-desk-automation\deploy\Protect-HtPipelineSecret.ps1 -SettingsPath D:\HelpDeskRequests\settings.json -System $sys | Format-List System, SecretFile, ProtectedFor, Applied }
 & D:\HelpDeskRequests\help-desk-automation\deploy\Protect-HtPipelineSecret.ps1 -SettingsPath D:\HelpDeskRequests\settings.json -System servicenow -Apply | Format-List System, SecretFile, ProtectedFor, Applied, TaskResult
@@ -321,7 +321,7 @@ Remove-AzDataCollectionRule -Name dcr-windows-events-identity-servers -ResourceG
 
 1. Which gMSA runs the four read-only jobs, and which runs the pipeline?
     a. One gMSA for all five tasks
-    b. `gmsa-fmpassess$` for the jobs; the pipeline's own gMSA, such as `gmsa-fmphelpdesk$`
+    b. `gmsa-fmpassess$` for the jobs; the pipeline's own gMSA, such as `gmsa-fmphelpdsk$`
     c. The operator's account
     d. The host's computer account
 2. Why are the pipeline's secrets DPAPI-protected files for its gMSA, not machine variables or Azure Key Vault behind the host's Arc identity?

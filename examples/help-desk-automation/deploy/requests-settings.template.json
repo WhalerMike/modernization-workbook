@@ -13,6 +13,6 @@
   "credentialAdmins": "<domain>\\<tier0-admins>",
   "runsPath": "D:\\HelpDeskRequests\\runs",
   "configPath": "D:\\HelpDeskRequests\\config",
-  "runAs": "<domain>\\gmsa-fmphelpdesk$",
+  "runAs": "<domain>\\gmsa-fmphelpdsk$",
   "kitPath": "D:\\HelpDeskRequests\\help-desk-automation"
 }

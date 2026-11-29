@@ -140,7 +140,7 @@ try { ./deploy/Invoke-HtScheduledRun.ps1 -Job sync -SettingsPath deploy/settings
 Remove-Item -Recurse -Force out
 ```
 
-The template's refusal was `Fill in the settings first: clientId, runAs, subscriptionId, tenantId.`; each job printed `exit code: 2`; the registration listed `FMW Help Desk - Sync check` (daily 06:30), `Consent requests` (daily 07:00), `Log forwarding` (daily 07:15) and `Role review` (weekly, Monday 07:30), each `CONTOSO\gmsa-fmpassess$` and `Registered` `False`; the pipeline printed ten items (four `dry-run`, one `waiting`, five refused) and exit code 2; and its registration printed `FMW Help Desk - Request pipeline`, `every 5 minutes`, `CONTOSO\gmsa-fmphelpdesk$`, `Registered` `False`.
+The template's refusal was `Fill in the settings first: clientId, runAs, subscriptionId, tenantId.`; each job printed `exit code: 2`; the registration listed `FMW Help Desk - Sync check` (daily 06:30), `Consent requests` (daily 07:00), `Log forwarding` (daily 07:15) and `Role review` (weekly, Monday 07:30), each `CONTOSO\gmsa-fmpassess$` and `Registered` `False`; the pipeline printed ten items (four `dry-run`, one `waiting`, five refused) and exit code 2; and its registration printed `FMW Help Desk - Request pipeline`, `every 5 minutes`, `CONTOSO\gmsa-fmphelpdsk$`, `Registered` `False`.
 
 ## Stage 1: test
 
@@ -148,13 +148,13 @@ The host's test stage, against a test tenant with Microsoft Entra Connect synchr
 
 ### Step 1.1: The two gMSAs
 
-Both are Tier 0 objects. A Tier 0 administrator created them by hand, under the stage's change record, in `<tier0-service-account-ou>` with their groups `DL-gMSA-fmpassess-Hosts` and `DL-gMSA-fmphelpdesk-Hosts`, and added the host to each group. The program's pipeline has no permission in that OU, and the Non-Person Identity kit refuses any write to the two accounts or their groups, so a stolen pipeline credential can't add a computer that then retrieves either password ([WD-187](../../../about/decision-register.md#wd-187), [WD-188](../../../about/decision-register.md#wd-188)). WD-183's exception covers both. Install and test each on the host:[^ht06-gmsa]
+Both are Tier 0 objects. A Tier 0 administrator created them by hand, under the stage's change record, in `<tier0-service-account-ou>` with their groups `DL-gMSA-fmpassess-Hosts` and `DL-gMSA-fmphelpdsk-Hosts`, and added the host to each group. The program's pipeline has no permission in that OU, and the Non-Person Identity kit refuses any write to the two accounts or their groups, so a stolen pipeline credential can't add a computer that then retrieves either password ([WD-187](../../../about/decision-register.md#wd-187), [WD-188](../../../about/decision-register.md#wd-188)). WD-183's exception covers both. Install and test each on the host:[^ht06-gmsa]
 
 ```powershell
 Install-ADServiceAccount -Identity gmsa-fmpassess
 Test-ADServiceAccount -Identity gmsa-fmpassess
-Install-ADServiceAccount -Identity gmsa-fmphelpdesk
-Test-ADServiceAccount -Identity gmsa-fmphelpdesk
+Install-ADServiceAccount -Identity gmsa-fmphelpdsk
+Test-ADServiceAccount -Identity gmsa-fmphelpdsk
 ```
 
 **Expected:** `True` from each test.
@@ -193,10 +193,10 @@ Only each gMSA and the Tier 0 administrators can read its credential folder; onl
 icacls D:\HelpDeskAutomation\credentials /inheritance:r /grant:r '<tier0-admins>:(OI)(CI)F' '<domain>\gmsa-fmpassess$:(OI)(CI)R'
 icacls D:\HelpDeskAutomation /grant '<domain>\gmsa-fmpassess$:(OI)(CI)RX'
 icacls D:\HelpDeskAutomation\runs /grant '<domain>\gmsa-fmpassess$:(OI)(CI)M'
-icacls D:\HelpDeskRequests\credentials /inheritance:r /grant:r '<tier0-admins>:(OI)(CI)F' '<domain>\gmsa-fmphelpdesk$:(OI)(CI)R'
-icacls D:\HelpDeskRequests /grant '<domain>\gmsa-fmphelpdesk$:(OI)(CI)RX'
-icacls D:\HelpDeskRequests\runs /grant '<domain>\gmsa-fmphelpdesk$:(OI)(CI)M'
-icacls D:\HelpDeskRequests\credentials\staging /grant '<domain>\gmsa-fmphelpdesk$:(OI)(CI)M'
+icacls D:\HelpDeskRequests\credentials /inheritance:r /grant:r '<tier0-admins>:(OI)(CI)F' '<domain>\gmsa-fmphelpdsk$:(OI)(CI)R'
+icacls D:\HelpDeskRequests /grant '<domain>\gmsa-fmphelpdsk$:(OI)(CI)RX'
+icacls D:\HelpDeskRequests\runs /grant '<domain>\gmsa-fmphelpdsk$:(OI)(CI)M'
+icacls D:\HelpDeskRequests\credentials\staging /grant '<domain>\gmsa-fmphelpdsk$:(OI)(CI)M'
 ```
 
 The `staging` folder is where Step 1.4's one-time task, running as the pipeline's gMSA, writes a secret it has protected; the gMSA can write nowhere else in its credential folder. Then the identity engineer places `reader.pfx` and `worker.pfx` in the two credential folders. **Expected:** `Successfully processed 1 files` after each `icacls`. The grants are *design guidance*.
@@ -207,7 +207,7 @@ The `staging` folder is where Step 1.4's one-time task, running as the pipeline'
 
 ### Step 1.4: The pipeline's client secrets
 
-The pipeline reads the ServiceNow and SailPoint secrets from two files, protected with DPAPI in the scope of `gmsa-fmphelpdesk$`, so only that account on this host can decrypt them ([WD-184](../../../about/decision-register.md#wd-184), awaiting approval).[^ht06-dpapi] They're never environment variables: a machine variable reaches every process on the host, and a gMSA never signs in to set its own.[^ht06-env] They aren't in Azure Key Vault behind the host's Arc managed identity either: any member of **Hybrid agent extension applications** can get that identity's token, and the Gitea service account is one ([Appendix B, B.4](../../../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md#b.4-the-hosts-own-identities)).[^ht06-arc-mi]
+The pipeline reads the ServiceNow and SailPoint secrets from two files, protected with DPAPI in the scope of `gmsa-fmphelpdsk$`, so only that account on this host can decrypt them ([WD-184](../../../about/decision-register.md#wd-184), awaiting approval).[^ht06-dpapi] They're never environment variables: a machine variable reaches every process on the host, and a gMSA never signs in to set its own.[^ht06-env] They aren't in Azure Key Vault behind the host's Arc managed identity either: any member of **Hybrid agent extension applications** can get that identity's token, and the Gitea service account is one ([Appendix B, B.4](../../../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md#b.4-the-hosts-own-identities)).[^ht06-arc-mi]
 
 As the operator, print what each run will do, then run it with `-Apply`. At each prompt the client's owner types its secret: the ServiceNow administrator for the OAuth client, the identity governance engineer for the SailPoint API client. The script stages the secret with DPAPI in the machine's scope, runs a one-time task as the gMSA that protects it again in the gMSA's scope, removes the task and moves the file into place:
 
@@ -296,7 +296,7 @@ if (Test-Path (Join-Path $run.FullName 'signin.json')) { Get-Content (Join-Path 
 Get-ScheduledTask -TaskPath '\FMW\' -TaskName 'FMW Help Desk - Request pipeline' | Get-ScheduledTaskInfo | Format-List LastRunTime, LastTaskResult, NextRunTime
 ```
 
-**Expected:** the task runs every five minutes under `<domain>\gmsa-fmphelpdesk$`, and `LastTaskResult` is 0 or 2. A 3 means a sign-in failed: read that run's `signin.json`.
+**Expected:** the task runs every five minutes under `<domain>\gmsa-fmphelpdsk$`, and `LastTaskResult` is 0 or 2. A 3 means a sign-in failed: read that run's `signin.json`.
 
 | Requirement | What this step does | KSI it aligns to | Evidence the ISSO keeps |
 |---|---|---|---|
