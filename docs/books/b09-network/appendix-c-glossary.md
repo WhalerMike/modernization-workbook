@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this appendix
-Definitions of the terms Book 09 uses, in alphabetical order, each in one or two sentences. Where a definition rests on an external fact, such as a standard, a directive or a product behavior, it carries a footnote. Where the book's sources used a term wrongly, the entry says so. Program design terms (phase inversion, governor, residual architecture) are the book's own and carry no footnote. [Appendix B](appendix-b-requirements-mapping.md) maps the requirements behind these terms to chapters and evidence.
+Definitions of the terms Book 09 uses, in alphabetical order, each in one or two sentences. Where a definition rests on an external fact, such as a standard, a directive or a product behavior, it carries a footnote. Where the book's sources used a term wrongly, the entry says so. Design terms (phase inversion, governor, residual architecture) are the book's own and carry no footnote. [Appendix B](appendix-b-requirements-mapping.md) maps the requirements behind these terms to chapters and evidence.
 :::
 
 ## A–C

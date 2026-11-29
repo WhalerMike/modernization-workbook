@@ -356,9 +356,9 @@ How-section coverage: the pilot is the lab drill; report-only and enforcement ar
 |---|---|---|
 | The recovery sequence, commands and registry values | Microsoft guidance | Active Directory Forest Recovery Guide[^aH-guide] |
 | Practise the plan at least yearly and when Enterprise Admins or Domain Admins membership changes | Microsoft guidance | Devise a plan[^aH-plan] |
-| Pausing Microsoft Entra Connect before reconnecting, and reviewing exports before resuming | Program design, using Microsoft's Connect procedures | [^aH-scheduler][^aH-filtering] |
-| Deciding at recovery which domain controllers are redeployed and which retire | Program design | [Book 00, Chapter 10](../b00-orientation/10-retirement-steady-state-and-success.md) |
-| The evidence rows | Program design | [Chapter 06](06-contingency-and-continuity.md) |
+| Pausing Microsoft Entra Connect before reconnecting, and reviewing exports before resuming | Recommended design, using Microsoft's Connect procedures | [^aH-scheduler][^aH-filtering] |
+| Deciding at recovery which domain controllers are redeployed and which retire | Recommended design | [Book 00, Chapter 10](../b00-orientation/10-retirement-steady-state-and-success.md) |
+| The evidence rows | Recommended design | [Chapter 06](06-contingency-and-continuity.md) |
 
 ::: {.callout-tip}
 ## Continue the book

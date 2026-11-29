@@ -23,7 +23,7 @@ The tables that [Chapter 10](10-ticket-to-machine.md) relies on: the coordinatio
 :::
 
 ::: {.callout-important}
-## Program design, with illustrative examples
+## Recommended design, with illustrative examples {#program-design-with-illustrative-examples}
 The lanes, ceilings, severities and response windows in this appendix are the workbook's recommended design, not federal requirements. Where a federal document says something relevant, it is cited. The worked examples are illustrative patterns, not records of a real engagement, and every identifier in them is invented. Product capabilities change quickly; confirm current behavior with each vendor before a plan, procurement or acquisition decision rests on this appendix.
 :::
 

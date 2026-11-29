@@ -174,7 +174,7 @@ The program classifies every AI system found in the inventory or in the director
 | Vendor-hosted AI | A multitenant service principal, or nothing | The integration's business owner | The vendor's | Consent, permissions, monitoring; outside workload Conditional Access | The integration is offboarded |
 | Unmanaged key | Nothing in the directory | None: a finding | Replace with one of the above | None | Never, until found |
 
-: The program's classes of AI identity. Program design; product behavior from Microsoft Learn. {.striped .hover}
+: The program's classes of AI identity. Recommended design; product behavior from Microsoft Learn. {.striped .hover}
 
 The last two rows are where most of the risk sits. A vendor-hosted AI service receives agency data through a consented application that the agency can see but can't put workload policy on, so its controls are the consent baseline and the authorization check in [Book 15, Chapter 06](../b15-day2-operations/06-saas-integration-governance.md). External partner persons are a separate class and are not AI identities: a partner's person is governed by [Book 03, Chapter 15](../b03-hr-identity/15-external-partner-identity.md), and an agent that acts for a partner would still need one of the identities above with its own sponsor. An unmanaged key has no identity at all, and [Chapter 07](07-monitoring-drift-and-shadow-ai.md) is about finding it. Everything above those rows has a place to record an owner, a credential to rotate or eliminate, and an object that can be disabled, and the next two chapters build on that: owners and lifecycle in [Chapter 05](05-owners-sponsors-and-lifecycle.md), credentials and access policy in [Chapter 06](06-credentials-and-least-privilege.md).
 

@@ -226,10 +226,10 @@ You are helping our risk executive prepare an optional impact-level prioritizati
 | The organization establishes a risk management strategy that includes a risk tolerance determination (P-2); a system-level assessment is conducted and updated (P-14) | NIST guidance | SP 800-37 Rev. 2[^aG-37] |
 | The agency has a risk management strategy and does risk assessments | Requirement of the control, where the agency applies SP 800-53 | PM-9 and RA-3, SP 800-53 Rev. 5[^aG-53] |
 | P-6 is optional | NIST guidance | SP 800-37 Rev. 2[^aG-37] |
-| The section lists of the three outlines | Program design, built from the elements NIST lists | — |
-| The mapping from register columns to risk rows | Program design | — |
-| The scoring worksheet's scale, formula, and factors 6 to 9 | Program design | — |
-| The Copilot prompts | Program design | — |
+| The section lists of the three outlines | Recommended design, built from the elements NIST lists | — |
+| The mapping from register columns to risk rows | Recommended design | — |
+| The scoring worksheet's scale, formula, and factors 6 to 9 | Recommended design | — |
+| The Copilot prompts | Recommended design | — |
 
 ::: {.callout-tip}
 ## Continue the book

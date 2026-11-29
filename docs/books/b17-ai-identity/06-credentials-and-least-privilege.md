@@ -176,7 +176,7 @@ Data boundaries for agents (sensitivity labels honored by agents, data loss prev
 | Tool registry | Agent 365 Tools page, approval and consent | Approved tools listed per agent; unregistered server is drift |
 | Data | Purview for agents where available; otherwise scoped permissions | In GCC, scoped permissions are the boundary; record the gap |
 
-: The three boundaries on what an agent can call. Program design built on the cited platform features. {.striped .hover}
+: The three boundaries on what an agent can call. Recommended design built on the cited platform features. {.striped .hover}
 
 ### At the network edge: Global Secure Access for AI traffic
 

@@ -178,7 +178,7 @@ The derived record follows the evidence contract in [Book 12, Chapter 02](../b12
 The record layout and script below are illustrative. They haven't been tested against a production learning management system or a real workforce. Field names, course identifiers and file layouts are examples; map them to the agency's own systems and review the script before running it.
 :::
 
-A derived training evidence record, as the program designs it:
+A derived training evidence record, as the workbook recommends it:
 
 ```json
 {

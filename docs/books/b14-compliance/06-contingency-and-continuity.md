@@ -503,14 +503,14 @@ FedRAMP's 2026 rules include four Recovery Planning indicators: KSI-RPL-ABO (bac
 | Functional exercise with a restore from backup for Moderate systems; full-scale with failover for High | NIST guidance | SP 800-34 Rev. 1[^c06-sp80034] |
 | MTD, RTO and RPO as defined above | NIST guidance | SP 800-34 Rev. 1[^c06-sp80034] |
 | Incident reports to CISA within one hour | Requirement | CISA federal incident notification guidelines[^c06-cisa-ir] |
-| Work recovery time as a planning value | Program design | — |
-| The seven working sections, the activation thresholds and the notification timetable | Program design | — |
-| Recovery priority order, acceptance criteria and expected durations | Program design, set from the agency's tests | — |
-| The 5-day after-action review and 30-day plan update | Program design | — |
-| The yearly cycle of tabletop, then functional exercises | Program design, within SP 800-34's recommendation | — |
-| The SD-WAN overlay as the CP-8 mechanism | Program design | [Book 09, Chapter 05](../b09-network/05-sd-wan-sase-and-governed-transport.md) |
-| Leave Conditional Access resilience defaults on; pause directory synchronization before reconnecting a recovered forest | Program design, using Microsoft's guidance | [Appendix H](appendix-h-ad-forest-recovery.md)[^c06-resdefaults] |
-| Native recovery per platform, unified by the evidence contract | Program design | [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md) |
+| Work recovery time as a planning value | Recommended design | — |
+| The seven working sections, the activation thresholds and the notification timetable | Recommended design | — |
+| Recovery priority order, acceptance criteria and expected durations | Recommended design, set from the agency's tests | — |
+| The 5-day after-action review and 30-day plan update | Recommended design | — |
+| The yearly cycle of tabletop, then functional exercises | Recommended design, within SP 800-34's recommendation | — |
+| The SD-WAN overlay as the CP-8 mechanism | Recommended design | [Book 09, Chapter 05](../b09-network/05-sd-wan-sase-and-governed-transport.md) |
+| Leave Conditional Access resilience defaults on; pause directory synchronization before reconnecting a recovered forest | Recommended design, using Microsoft's guidance | [Appendix H](appendix-h-ad-forest-recovery.md)[^c06-resdefaults] |
+| Native recovery per platform, unified by the evidence contract | Recommended design | [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md) |
 
 ::: {.callout-tip}
 ## Continue the book

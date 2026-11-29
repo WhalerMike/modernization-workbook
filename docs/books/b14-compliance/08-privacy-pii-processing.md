@@ -164,7 +164,7 @@ Web analytics are governed by OMB Memorandum M-10-22, which replaced M-03-22's t
 | Data received from another agency | Interagency exchange | Through the sending agency's SORN and routine use | No; the agreement governs | Agreement on file; routine use confirmed | Governed by the source SORN |
 | Employee records | Employment | Yes | No | Privacy Act statements on the personnel forms | Not applicable |
 
-: Consent mechanism matrix. Program design, with the web rows from M-10-22 and the telephone row from A-108. {.striped .hover}
+: Consent mechanism matrix. Recommended design, with the web rows from M-10-22 and the telephone row from A-108. {.striped .hover}
 
 Sources for the web and telephone rows: M-10-22 and A-108.[^c08-m1022][^c08-a108] A pre-checked box is not a choice; the opt-in control starts unchecked. That is recommended design, consistent with PT-4's requirement that consent mechanisms support informed decisions.[^c08-sp80053]
 
@@ -191,7 +191,7 @@ The source's table of "special categories" cited authorities that don't say what
 | Biometric data | Restricted | Encrypted separately from application data | System identity only; no routine human reads of raw data | Alert on any human read |
 | First Amendment information | Not collected unless authorized | — | — | — |
 
-: Specific-category control matrix. Program design; label names follow the agency's taxonomy from Book 12 Chapter 09. {.striped .hover}
+: Specific-category control matrix. Recommended design; label names follow the agency's taxonomy from Book 12 Chapter 09. {.striped .hover}
 
 Automatic labeling finds these categories in content. Microsoft Purview ships built-in sensitive information types for U.S. Social Security numbers, credit card numbers and U.S./U.K. passport numbers, among others.[^c08-purview-sit] [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md) maps them to labels and DLP policies; this chapter only requires that every category in the matrix has a matching classifier and policy, and that the PIA says which.
 
@@ -254,7 +254,7 @@ The program's privacy continuous monitoring strategy sets these cadences. They a
 | Breach response tabletop | SAOP | At least annually (M-17-12) | After-action report |
 | Privacy control assessment | Senior agency official for privacy, with the assessor supporting ([Chapter 10](10-who-owns-compliance.md)) | With the security assessment cycle | Privacy section of the assessment report |
 
-: Privacy continuous monitoring cadences. Program design, except the tabletop frequency, which M-17-12 sets. {.striped .hover}
+: Privacy continuous monitoring cadences. Recommended design, except the tabletop frequency, which M-17-12 sets. {.striped .hover}
 
 The breach tabletop frequency is M-17-12's.[^c08-m1712] Reporting a breach is an incident-response subject: the one-hour clock for notifying CISA is in [Chapter 09](09-training-and-awareness-controls.md) and [Book 12, Chapter 10](../b12-security-operations/10-who-runs-security-operations.md).
 
@@ -271,7 +271,7 @@ The breach tabletop frequency is M-17-12's.[^c08-m1712] Reporting a breach is an
 | Data-flow map | Every applicable scenario documented and compared with scan results | Before the authorization decision | Data owner and system privacy officer |
 | Privacy plan | Approved by the SAOP | Before authorization | SAOP |
 
-: Privacy milestones before go-live. Program design built on the cited requirements. {.striped .hover}
+: Privacy milestones before go-live. Recommended design built on the cited requirements. {.striped .hover}
 
 The SORN timing and SAOP approval come from A-108 and A-130.[^c08-a108][^c08-a130] [Chapter 11](11-the-authorization-package.md) shows where the privacy plan sits in the authorization package.
 
@@ -289,7 +289,7 @@ A system that gives external partner persons access holds personal data about pe
 | Web and communications owner | Privacy policy and notice publication |
 | Authorizing official | Accepting residual privacy risk, after the SAOP's review |
 
-: Privacy ownership. Program design, with SAOP duties from A-130. {.striped .hover}
+: Privacy ownership. Recommended design, with SAOP duties from A-130. {.striped .hover}
 
 The SAOP duties are A-130's.[^c08-a130] [Chapter 10](10-who-owns-compliance.md) puts these roles in the wider compliance picture.
 

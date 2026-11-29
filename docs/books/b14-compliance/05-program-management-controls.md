@@ -270,12 +270,12 @@ Three of the earlier material's claims about this strategy are corrected. The bi
 | The authorizing official and senior agency information security officer roles are reserved to government personnel; risk acceptance can't be delegated | NIST guidance | SP 800-37 Rev. 2, Appendix D[^c05-sp80037] |
 | Security testing at least annually | Requirement | 44 U.S.C. §3554(b)(5)[^c05-fisma] |
 | Federal incident reports to CISA within one hour | Requirement | CISA federal incident notification guidelines[^c05-cisa-ir] |
-| The six-section program plan template and the role matrix | Program design | — |
-| The risk scoring matrix and its 90/30/15-day response windows | Program design | — |
-| The three-layer inventory build and the 30-day reconciliation rule | Program design | — |
-| The five life-cycle gates for enterprise architecture | Program design | — |
-| The testing schedule's frequencies, except the annual floor | Program design | — |
-| The supply chain charter's roles and assessment triggers | Program design | — |
+| The six-section program plan template and the role matrix | Recommended design | — |
+| The risk scoring matrix and its 90/30/15-day response windows | Recommended design | — |
+| The three-layer inventory build and the 30-day reconciliation rule | Recommended design | — |
+| The five life-cycle gates for enterprise architecture | Recommended design | — |
+| The testing schedule's frequencies, except the annual floor | Recommended design | — |
+| The supply chain charter's roles and assessment triggers | Recommended design | — |
 
 ::: {.callout-tip}
 ## Continue the book

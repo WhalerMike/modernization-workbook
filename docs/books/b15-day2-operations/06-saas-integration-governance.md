@@ -255,7 +255,7 @@ A catalog that only tests the happy path proves nothing. The workbook's recommen
 | Lapsed authorization | The attestation item raises a task when the recorded verdict ages past its cadence or the Marketplace status changes. |
 | Offboarding is complete | Offboarding leaves no enabled provisioning job, no assignment and no valid signing certificate. |
 
-: Negative tests for the SaaS catalog. Program design. {.striped .hover}
+: Negative tests for the SaaS catalog. Recommended design. {.striped .hover}
 
 ## The Help Desk Kit audit
 

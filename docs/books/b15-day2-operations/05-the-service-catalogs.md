@@ -229,7 +229,7 @@ The catalog only works if the roles behind it stay separate. The workbook's reco
 | Facilities and the security desk | The accuracy of building and floor addresses, and receiving emergency notifications |
 | Counsel and the telecommunications office | The determination that the configuration meets the FCC rules |
 
-: Who does what in the catalogs. Program design. {.striped .hover}
+: Who does what in the catalogs. Recommended design. {.striped .hover}
 
 ## Honest limits
 

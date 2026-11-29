@@ -159,11 +159,11 @@ The overview is careful about the limit, and so is this chapter. Two regimes rea
 | An ATU or a joint authorization is how one package serves several organizations | NIST guidance | SP 800-37 Appendix F; CA-6(1), CA-6(2)[^c11-sp80037][^c11-sp80053] |
 | Transition to ongoing authorization when eligible | Requirement | OMB A-130 Appendix I[^c11-a130] |
 | Key Security Indicators bind providers | Requirement (on providers) | SDR-CSX-KSI, FRC-CSX-VVK[^c11-fr-rules] |
-| One package per shared service, configuration latitude table, latitude deviations as drift | Program design | — |
-| Reciprocity record and per-agency bundle with a signed manifest | Program design | — |
-| Reciprocity health checks and the 30/45/30-day cadence targets | Program design | — |
-| Indicator tags on program rule results; one evidence path | Program design | — |
-| Seven functional evidence areas and regime crosswalks | Program design | Integration overview (repository) |
+| One package per shared service, configuration latitude table, latitude deviations as drift | Recommended design | — |
+| Reciprocity record and per-agency bundle with a signed manifest | Recommended design | — |
+| Reciprocity health checks and the 30/45/30-day cadence targets | Recommended design | — |
+| Indicator tags on program rule results; one evidence path | Recommended design | — |
+| Seven functional evidence areas and regime crosswalks | Recommended design | Integration overview (repository) |
 
 The program builds the record, the hash-sealed bundle, the health checks and the cadence validation today. The signed manifest is target state, because signing is designed, not deployed ([Chapter 07](07-evidence-over-attestation.md)). Generating a complete OSCAL system security plan and plan of action and milestones for each consuming agency from the reciprocity record is a target, not yet built. [Book 14, Federal Compliance & Authorization](../b14-compliance/index.md), carries the package itself.
 

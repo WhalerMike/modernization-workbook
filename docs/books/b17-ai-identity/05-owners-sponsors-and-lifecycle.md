@@ -86,7 +86,7 @@ The table maps the human lifecycle events onto an AI identity. The events and th
 | **Creation** (joiner) | An approved inventory entry and a production handshake | Identity created from a governed blueprint with the program's sponsors and owner; access requested through access packages | Sponsor required at creation; access packages for agents[^c05-relationships][^c05-access-packages] |
 | **Sponsor moves or leaves** (mover, leaver of the human) | The sponsor's HR transfer or separation record | Sponsorship transferred or reassigned; new sponsor confirms within a grace period | Lifecycle Workflows sponsor tasks and templates[^c05-sponsor-tasks][^c05-lcw-templates] |
 | **Reorganization** | Organization attribute changes for the sponsoring office | Group sponsor membership re-derives; identity record re-placed | Dynamic membership groups as sponsors[^c05-relationships] |
-| **Change of purpose** | A new or widened use case | Treated as a new request: new inventory entry, new approval, new access | Program design |
+| **Change of purpose** | A new or widened use case | Treated as a new request: new inventory entry, new approval, new access | Recommended design |
 | **Recertification** | An access package assignment nearing its end date | Sponsor extends, which can trigger a new approval, or lets access expire | Expiry notifications to the sponsor[^c05-access-packages] |
 | **Retirement** (leaver) | The use case ends, or recertification fails | Disable, then delete; restore only within the soft-delete window | Disable, soft delete, cascade cleanup[^c05-deletion] |
 | **Orphaned** | No confirmed sponsor, no owner, no activity, or a deleted blueprint | Suspended (disabled) while the sponsoring office decides | Detected by the program's review; disable is native[^c05-best-practices] |
@@ -253,7 +253,7 @@ Where an agent feature isn't available in GCC, and for agents built on ordinary 
 | HR | Owns the sponsor's own joiner, mover and leaver events, which drive the agent's |
 | Authorizing official | Accepts the residual risk of agents running where native lifecycle features aren't available |
 
-: Lifecycle duties for an AI identity. Program design. Decision rights in general are set in [Chapter 08](08-who-owns-ai-identity.md). {.striped .hover}
+: Lifecycle duties for an AI identity. Recommended design. Decision rights in general are set in [Chapter 08](08-who-owns-ai-identity.md). {.striped .hover}
 
 ## Honest limits
 

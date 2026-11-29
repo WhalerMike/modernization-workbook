@@ -372,7 +372,7 @@ SR-6 asks the agency to assess suppliers; SR-8 asks for agreements under which s
 | Utilization and pricing | Whether the agency has asked the vendor for its utilization rates and prices paid, and whether contracts issued after March 31, 2026 carry the disclosure provision OMB M-26-10 requires |
 | Last review | Date and outcome of the most recent supplier assessment (SR-6) |
 
-: The supplier record. Program design. {.striped .hover}
+: The supplier record. Recommended design. {.striped .hover}
 
 The utilization and pricing row comes from OMB M-26-10. Effective March 31, 2026, agencies must request that current vendors, "This includes resellers, third-party vendors, and manufacturers," provide the agency's utilization rates and prices paid for IT products and services, and must "Include appropriate provisions in solicitations and contracts issued after the date of this memorandum to require IT vendors to disclose utilization and pricing information to the Government, without limiting the extent to which that information may be shared across agencies."[^c07-m2610] The memo gives no clause wording, so the contracting officer drafts it; [Book 00, Appendix C](../b00-orientation/appendix-c-funding-and-acquisition.md) has the acquisition checklist this fits into.
 
@@ -411,7 +411,7 @@ What each control's closure rests on in the workbook's recommended design, and w
 | SR-11 | Signed provenance and attestations for software | Anti-counterfeit policy for hardware, SR-11(1) training, SR-11(2) repair control |
 | SR-12 | None | Disposal records from property management |
 
-: How the supply chain controls close. Program design. {.striped .hover}
+: How the supply chain controls close. Recommended design. {.striped .hover}
 
 A control closes only when the mechanism that closes it exists and its proof is recorded ([Chapter 04](04-closure-with-proof.md)). For SR-12 the honest entry is that this pipeline closes nothing, and the closure record says which process does.
 
@@ -426,7 +426,7 @@ A control closes only when the mechanism that closes it exists and its proof is 
 | Supplier records and reviews | The supply chain team named under SR-2(1) |
 | Residual supply chain risk | The authorizing official, and no one else |
 
-: Ownership of supply chain decisions. Program design. {.striped .hover}
+: Ownership of supply chain decisions. Recommended design. {.striped .hover}
 
 The charter left the sponsor and lead "to be named" and asked only that supply chain risk acceptance have a named owner. Under SP 800-37 that owner is the authorizing official, who alone accepts residual risk; [Chapter 10](10-who-owns-compliance.md) and [Book 13, Chapter 09](../b13-governance/09-who-governs.md) set out the decision rights. The source's implementation checklist carried calendar targets from July to December 2026 that have passed; the sequence below is tied to the program's phases instead ([Book 01, Chapter 12](../b01-transformation-arc/12-migration-roadmap.md)).
 
