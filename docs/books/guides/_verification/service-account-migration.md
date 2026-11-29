@@ -361,3 +361,11 @@ Mike answered "Do all recommended" on November 29, 2026 (WD-188, amending WD-187
 |---|---|---|---|---|
 | J-56 | The help desk request pipeline's gMSA and its group are the fifth and sixth Tier 0 objects; step 5 leaves the group out of the move, and the read-back expects six rows | Placeholders; Who does what; Set it up once, steps 2, 4 and 5 | design guidance (WD-188) | decision register |
 | J-57 | Step 5's move and read-back with six objects | Set it up once, step 5 | not run: no test domain yet; *design guidance: run it in the test domain first* | — |
+
+## Revision 2026-11-29 — the help desk gMSA's name fits the standard (WD-189)
+
+Mike chose "Rename to gmsa-fmphelpdsk (Recommended)" on November 29, 2026 (WD-189, amending WD-182, WD-184 and WD-188): `gmsa-fmphelpdesk` was 16 characters before the `$`, over the standard's 15 (WD-159, WD-173), and the Non-Person Identity kit's name check refused it. The account is now `gmsa-fmphelpdsk` (15) and its group `DL-gMSA-fmphelpdsk-Hosts`. Search before the change (origin/main, November 29, 2026, `git grep -i fmphelpdesk` and `fmphelpdsk`): 31 files used the old name, none the new one; no deck source, narration or slide named either. Every current use was renamed; the earlier revision notes above keep the old name, because they record what was searched and decided then, as do WD-182, WD-184 and WD-188.
+
+| # | Change | Where | Verdict | Source |
+|---|---|---|---|---|
+| J-58 | The help desk request pipeline's gMSA and group are `gmsa-fmphelpdsk` and `DL-gMSA-fmphelpdsk-Hosts` in step 5's move and read-back | Set it up once, step 5 | design guidance (WD-189) | decision register |

@@ -3,7 +3,7 @@
 .SYNOPSIS
     Registers the request pipeline as a Windows scheduled task under its own gMSA, every five minutes. A dry run unless -Apply.
 .DESCRIPTION
-    WD-182: the pipeline runs under its own gMSA (an example name is gmsa-fmphelpdesk$), apart from the
+    WD-182: the pipeline runs under its own gMSA (an example name is gmsa-fmphelpdsk$), apart from the
     assessment gMSA gmsa-fmpassess$ that runs the read-only jobs (WD-181). Refuses a run-as account that
     isn't a gMSA, or that is the assessment gMSA. -PipelineDryRun registers the task with the pipeline's
     -DryRun, so the test stage proves the sign-ins and the SailPoint status read as the gMSA (WD-184)
