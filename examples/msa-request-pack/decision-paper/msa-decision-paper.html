@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSA Change Decision Paper</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column of decision-paper text; diagrams break out wider, each in its own scroll box. Directory-diagram look: OU containers, permission arrows, red for the risk, violet for Tier 0. */
+:root {
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --ink: #18202b;
+  --muted: #566273;
+  --line: #d5dbe3;
+  --accent: #1f5fa8;
+  --accent-soft: #e4eef9;
+  --risk: #b4321f;
+  --risk-soft: #fbe9e5;
+  --t0: #5b3fa0;
+  --t0-soft: #efe9fa;
+  --ok: #2c7a4b;
+  --ok-soft: #e3f3e8;
+  --f-head: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+  --f-mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11161d; --panel: #18202a; --ink: #e6ebf1; --muted: #9aa7b6; --line: #2f3a47;
+    --accent: #6fa8e8; --accent-soft: #1b2b3f; --risk: #ef7f6a; --risk-soft: #3a1f1a;
+    --t0: #b49cf0; --t0-soft: #2a2140; --ok: #6cc893; --ok-soft: #17301f; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11161d; --panel: #18202a; --ink: #e6ebf1; --muted: #9aa7b6; --line: #2f3a47;
+  --accent: #6fa8e8; --accent-soft: #1b2b3f; --risk: #ef7f6a; --risk-soft: #3a1f1a;
+  --t0: #b49cf0; --t0-soft: #2a2140; --ok: #6cc893; --ok-soft: #17301f; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 2.5rem 4rem;
+}
+.wrap { max-width: 1000px; margin: 0 auto; display: grid; gap: 2.5rem; }
+.col { max-width: 70ch; }
+h1, h2, h3 { font-family: var(--f-head); text-wrap: balance; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2rem, 5vw, 2.9rem); font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 1.6rem; font-weight: 600; margin-bottom: .6rem; }
+h3 { font-size: 1.15rem; font-weight: 600; margin: 1.1rem 0 .4rem; }
+p { margin: 0 0 .9rem; }
+ul.plain, ol.plain { margin: 0 0 .9rem; padding-left: 1.3rem; display: grid; gap: .4rem; }
+.eyebrow { font-family: var(--f-mono); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: .6rem; }
+.lede { font-size: 1.12rem; }
+code { font-family: var(--f-mono); font-size: .88em; background: var(--accent-soft); padding: .05em .35em; border-radius: 3px; overflow-wrap: anywhere; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+header { display: grid; gap: .9rem; }
+.meta { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: .9rem; color: var(--muted); }
+.meta b { color: var(--ink); font-weight: 600; }
+
+.ask { border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 1.25rem 1.4rem; display: grid; gap: 1rem; }
+.ask ol { margin: 0; padding-left: 1.4rem; display: grid; gap: .6rem; }
+.ask li::marker { font-family: var(--f-mono); color: var(--muted); }
+.rec { display: inline-block; font-family: var(--f-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; padding: .1rem .45rem; border-radius: 3px; background: var(--ok-soft); color: var(--ok); margin-right: .35rem; vertical-align: .1em; }
+
+.decision { border-top: 2px solid var(--ink); padding-top: 1.2rem; display: grid; gap: .3rem; }
+.decision .num { font-family: var(--f-mono); font-size: .8rem; color: var(--muted); letter-spacing: .06em; }
+.recbox { border-left: 4px solid var(--ok); background: var(--ok-soft); padding: .8rem 1rem; border-radius: 0 6px 6px 0; margin: .4rem 0 .9rem; }
+.recbox p:last-child { margin: 0; }
+
+figure { margin: 0; display: grid; gap: .7rem; }
+.diagram { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 1rem; }
+.diagram svg { display: block; width: 100%; min-width: 760px; height: auto; }
+figcaption { font-size: .9rem; color: var(--muted); max-width: 80ch; }
+
+svg text { font-family: var(--f-body); fill: var(--ink); }
+svg .mono { font-family: var(--f-mono); }
+svg .small { font-size: 12.5px; fill: var(--muted); }
+svg .lbl { font-size: 14px; }
+svg .ttl { font-family: var(--f-head); font-size: 16px; font-weight: 600; }
+svg .box { fill: var(--panel); stroke: var(--line); stroke-width: 1.5; }
+svg .q { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+svg .t0 { fill: var(--t0-soft); stroke: var(--t0); stroke-width: 1.5; }
+svg .riskbox { fill: var(--risk-soft); stroke: var(--risk); stroke-width: 1.5; }
+svg .okbox { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 1.5; }
+svg .ou { fill: none; stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 5 4; }
+svg .edge { fill: none; stroke: var(--muted); stroke-width: 1.6; }
+svg .edge-a { fill: none; stroke: var(--accent); stroke-width: 2; }
+svg .edge-r { fill: none; stroke: var(--risk); stroke-width: 2.2; }
+svg .edge-x { fill: none; stroke: var(--muted); stroke-width: 1.6; stroke-dasharray: 4 4; }
+svg .ah { fill: var(--muted); }
+svg .ah-a { fill: var(--accent); }
+svg .ah-r { fill: var(--risk); }
+svg .t-risk { fill: var(--risk); font-weight: 600; }
+svg .t-acc { fill: var(--accent); font-weight: 500; }
+svg .t-t0 { fill: var(--t0); font-weight: 600; }
+svg .t-ok { fill: var(--ok); font-weight: 600; }
+svg .yes, svg .no { font-family: var(--f-mono); font-size: 12px; font-weight: 500; }
+svg .yes { fill: var(--t0); } svg .no { fill: var(--accent); }
+
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); margin: .3rem 0 .9rem; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: .93rem; }
+th, td { text-align: left; vertical-align: top; padding: .7rem .85rem; border-bottom: 1px solid var(--line); }
+th { font-family: var(--f-head); font-weight: 600; font-size: .95rem; background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+td.opt { font-weight: 600; }
+tr.chosen td { background: var(--ok-soft); }
+table.record { min-width: 0; }
+table.record th { width: 11rem; }
+table.record td { color: var(--muted); }
+.fill { font-family: var(--f-mono); font-size: .85rem; color: var(--muted); }
+
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+.card { border: 1px solid var(--line); border-radius: 6px; background: var(--panel); padding: 1rem 1.15rem; min-width: 0; }
+.card h3 { margin-top: 0; }
+.card ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .35rem; }
+dl.gloss { display: grid; grid-template-columns: minmax(9rem, max-content) 1fr; gap: .55rem 1.2rem; margin: 0; }
+dl.gloss dt { font-weight: 600; }
+dl.gloss dd { margin: 0; min-width: 0; }
+@media (max-width: 560px) { dl.gloss { grid-template-columns: 1fr; } dl.gloss dd { margin-bottom: .5rem; } }
+
+.sources ol { padding-left: 1.3rem; display: grid; gap: .55rem; margin: 0; font-size: .93rem; }
+.sources .kind { font-family: var(--f-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-left: .3rem; }
+.note { font-size: .9rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: .9rem; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header class="col">
+  <div class="eyebrow">Decision paper · Managed service accounts in Active Directory</div>
+  <h1>Who may change a managed service account, and who may change the automation's own?</h1>
+  <p class="lede">This paper asks the agency's working group to settle how changes to managed service accounts are made once the agency automates them. It explains the accounts and the automation for readers new to them. It then puts six decisions to the group, each with its options and a recommendation. One decision closes a gap that would let the automation control its own access.</p>
+  <div class="meta">
+    <span><b>Agency</b> <span class="fill">&lt;agency&gt;</span></span>
+    <span><b>For</b> <span class="fill">&lt;working group&gt;</span>, <span class="fill">&lt;meeting date&gt;</span></span>
+    <span><b>Prepared by</b> <span class="fill">&lt;name, role&gt;</span></span>
+    <span><b>Status</b> proposal; nothing here has been decided or run in a test domain</span>
+  </div>
+</header>
+
+<section class="ask">
+  <h2>The six decisions</h2>
+  <ol>
+    <li><span class="rec">Recommend B</span><b>Does the automation make account changes itself?</b> Yes, with three narrow Active Directory rights, scoped to the OUs that hold only application service accounts and their host groups.</li>
+    <li><span class="rec">Recommend A</span><b>Where do the automation's own account and other Tier 0 service accounts live?</b> In a separate Tier 0 OU that none of the automation's rights reach.</li>
+    <li><span class="rec">Recommend A</span><b>How are hosts allowed to use a gMSA?</b> One security group of host computers per gMSA, never shared between accounts.</li>
+    <li><span class="rec">Recommend A</span><b>Who makes changes to a dMSA?</b> A person in Domain Admins, from the same reviewed plan the automation would use.</li>
+    <li><span class="rec">Recommend A</span><b>Who deletes an account or removes it from a host?</b> A person. The automation disables and moves; it never deletes.</li>
+    <li><span class="rec">Recommend B</span><b>What name does a new account get when the standard name is taken?</b> Change the system's short name on its record. Never add a number.</li>
+  </ol>
+  <p class="note" style="margin:0">Decision 2 matters most. If the group adopts decision 1 without decision 2, the automation can grant itself access, as the next sections show.</p>
+</section>
+
+<section class="col">
+  <div class="eyebrow">Part 1 · Background</div>
+  <h2>What a group managed service account is</h2>
+  <p>A service account is the identity a Windows service or scheduled task runs as. Traditional service accounts are ordinary user accounts with passwords that people set, record and rarely change. That makes them a common way into a network.</p>
+  <p>A <b>group managed service account (gMSA)</b> fixes that. Active Directory creates and rotates its password, by default every 30 days, and no person ever sees it. When you create a gMSA, you name the principals allowed to retrieve its password. That is usually one security group of host computers. Only computers in that group can ask a domain controller for the password and run a service as the account. Microsoft Learn's creation steps describe it as the group "that should have access to retrieve the gMSA's password."</p>
+  <p>This paper calls that group the account's <b>host group</b>. The examples follow a naming pattern of <code>DL-gMSA-&lt;app&gt;-Hosts</code>, so the payroll application's gMSA <code>gmsa-payroll$</code> has the host group <code>DL-gMSA-payroll-Hosts</code>. (The <code>$</code> at the end is part of every managed service account's name.)</p>
+</section>
+
+<figure>
+  <div class="diagram">
+  <svg viewBox="0 0 960 330" role="img" aria-labelledby="gTitle gDesc">
+    <title id="gTitle">How a gMSA's password reaches a host</title>
+    <desc id="gDesc">The gMSA object in Active Directory names its host group. A host computer that is a member of that group asks a domain controller for the password and runs the service as the account. A computer outside the group is refused.</desc>
+    <defs>
+      <marker id="gA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ah-a"/></marker>
+      <marker id="gM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+    </defs>
+    <rect x="20" y="20" width="400" height="290" rx="8" class="box"/>
+    <rect x="20" y="20" width="400" height="290" rx="8" class="ou"/>
+    <text x="40" y="48" class="ttl">Active Directory</text>
+    <rect x="45" y="70" width="350" height="96" rx="6" class="q"/>
+    <text x="65" y="98" class="lbl mono" style="font-weight:500">gmsa-payroll$</text>
+    <text x="65" y="120" class="small">password: generated and rotated by AD</text>
+    <text x="65" y="140" class="small">allowed to retrieve it: DL-gMSA-payroll-Hosts</text>
+    <rect x="45" y="190" width="350" height="96" rx="6" class="box"/>
+    <text x="65" y="218" class="lbl mono" style="font-weight:500">DL-gMSA-payroll-Hosts</text>
+    <text x="65" y="240" class="small">members: APP01, APP02</text>
+    <text x="65" y="260" class="small">change this list and you change who can</text>
+    <text x="65" y="276" class="small">run as the account</text>
+    <path d="M220,166 L220,188" class="edge" marker-end="url(#gM)"/>
+
+    <rect x="560" y="60" width="370" height="92" rx="6" class="okbox"/>
+    <text x="580" y="88" class="ttl">APP01, a member</text>
+    <text x="580" y="110" class="small">asks a domain controller for the password,</text>
+    <text x="580" y="128" class="small">then runs the Payroll service as gmsa-payroll$</text>
+    <path d="M558,104 L398,112" class="edge-a" marker-end="url(#gA)"/>
+    <text x="440" y="96" class="small t-acc">retrieves password</text>
+
+    <rect x="560" y="200" width="370" height="92" rx="6" class="riskbox"/>
+    <text x="580" y="228" class="ttl">WEB07, not a member</text>
+    <text x="580" y="250" class="small">asks for the password and is refused</text>
+    <path d="M558,244 L470,200" class="edge-x"/>
+    <circle cx="465" cy="197" r="11" class="riskbox"/>
+    <path d="M459,191 L471,203 M471,191 L459,203" class="edge-r" style="stroke-width:2"/>
+  </svg>
+  </div>
+  <figcaption>Figure 1. The host group decides which computers can use a gMSA. Server names are examples.</figcaption>
+</figure>
+
+<section class="col">
+  <h2>What a delegated managed service account is</h2>
+  <p>A <b>delegated managed service account (dMSA)</b> is newer. It arrived with Windows Server 2025. It is built to replace an existing traditional service account: the dMSA takes over that account's permissions, and the old account is then disabled. A dMSA's use is tied to the specific computers that use it, and it needs at least one Windows Server 2025 domain controller that the hosts can reach. The hosts that use it must also run Windows Server 2025.</p>
+  <p>In 2025, security researchers showed that a person who could create objects in an OU could use a dMSA to take over other accounts in the domain. They called the technique "BadSuccessor." Microsoft has since patched it, but it shows how much power a write right on an OU can carry.</p>
+
+  <h2>What the automation is</h2>
+  <p>The agency plans to automate managed service account changes, so people stop typing them by hand. In this paper the <b>automation</b> (also called the pipeline) is a scheduled job that:</p>
+  <ol class="plain">
+    <li>picks up a request once the account's owners have approved it in the identity governance tool (SailPoint in this design; the request itself is a ServiceNow ticket);</li>
+    <li>builds a written plan of the exact changes, which is checked and fingerprinted so it can't be altered after approval;</li>
+    <li>carries out the plan in Active Directory, and</li>
+    <li>writes the evidence back to the ticket.</li>
+  </ol>
+  <p>The automation runs as its own gMSA. This paper's example name for it is <code>gmsa-pipeline$</code>, with the host group <code>DL-gMSA-pipeline-Hosts</code>, which lists the servers the automation runs on. A second example, <code>gmsa-assess$</code>, is a read-only account that runs inventory and assessment scripts.</p>
+</section>
+
+<figure>
+  <div class="diagram">
+  <svg viewBox="0 0 960 200" role="img" aria-labelledby="fTitle fDesc">
+    <title id="fTitle">How a change flows</title>
+    <desc id="fDesc">A requester opens a ticket. The owners approve it in the identity governance tool. The automation builds and fingerprints a plan, carries it out in Active Directory, and writes the evidence back to the ticket.</desc>
+    <defs><marker id="fM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+    <rect x="15" y="40" width="165" height="100" rx="6" class="box"/>
+    <text x="97" y="72" text-anchor="middle" class="ttl">Request</text>
+    <text x="97" y="96" text-anchor="middle" class="small">a ticket names the</text>
+    <text x="97" y="114" text-anchor="middle" class="small">account and the change</text>
+    <path d="M180,90 L203,90" class="edge" marker-end="url(#fM)"/>
+    <rect x="205" y="40" width="165" height="100" rx="6" class="box"/>
+    <text x="287" y="72" text-anchor="middle" class="ttl">Approval</text>
+    <text x="287" y="96" text-anchor="middle" class="small">the owners approve in</text>
+    <text x="287" y="114" text-anchor="middle" class="small">the governance tool</text>
+    <path d="M370,90 L393,90" class="edge" marker-end="url(#fM)"/>
+    <rect x="395" y="40" width="165" height="100" rx="6" class="q"/>
+    <text x="477" y="72" text-anchor="middle" class="ttl">Plan</text>
+    <text x="477" y="96" text-anchor="middle" class="small">exact writes, checked</text>
+    <text x="477" y="114" text-anchor="middle" class="small">and fingerprinted</text>
+    <path d="M560,90 L583,90" class="edge" marker-end="url(#fM)"/>
+    <rect x="585" y="40" width="165" height="100" rx="6" class="okbox"/>
+    <text x="667" y="72" text-anchor="middle" class="ttl">Change</text>
+    <text x="667" y="96" text-anchor="middle" class="small">the automation, or a</text>
+    <text x="667" y="114" text-anchor="middle" class="small">person, writes to AD</text>
+    <path d="M750,90 L773,90" class="edge" marker-end="url(#fM)"/>
+    <rect x="775" y="40" width="165" height="100" rx="6" class="box"/>
+    <text x="857" y="72" text-anchor="middle" class="ttl">Evidence</text>
+    <text x="857" y="96" text-anchor="middle" class="small">results attached</text>
+    <text x="857" y="114" text-anchor="middle" class="small">to the ticket</text>
+    <text x="667" y="172" text-anchor="middle" class="small">Decisions 1, 4 and 5 decide who does this step</text>
+  </svg>
+  </div>
+  <figcaption>Figure 2. The same flow applies whether the automation or a person makes the change. Only the "Change" step differs.</figcaption>
+</figure>
+
+<section class="col">
+  <h2>What "Tier 0" means here</h2>
+  <p>Microsoft's enterprise access model sorts administrative control into planes. The <b>control plane</b>, formerly called Tier 0, holds everything that controls identity for the whole organization: domain controllers, domain administrators, and anything that can change them. The model's rule is to "prevent control of higher planes from lower planes." Anything that can change a Tier 0 asset must be protected as Tier 0 itself.</p>
+  <p>The automation creates and changes service accounts across the domain, so its own account belongs in Tier 0. The read-only assessment account sees the whole directory, so it belongs there too.</p>
+  <p class="note">Don't confuse this with the <b>risk tier</b> recorded on each service account (for example, R1 to R3). The risk tier rates one application's account; Tier 0 is the administrative plane. They're unrelated.</p>
+</section>
+
+<hr>
+
+<section class="col decision">
+  <div class="num">Part 2 · Decision 1</div>
+  <h2>Does the automation make account changes itself?</h2>
+  <p>Creating a gMSA needs one right that is commonly delegated: create gMSA objects in a chosen OU. Changing an existing gMSA needs more. The common changes are:</p>
+  <ul class="plain">
+    <li><b>Add or remove a host:</b> change the membership of the account's host group.</li>
+    <li><b>Add or remove a service principal name (SPN):</b> the name Kerberos uses to find the service, such as <code>HTTP/payroll.corp.contoso.example</code>. The standard tool is <code>setspn -S</code>, which checks for a duplicate before adding.</li>
+    <li><b>Change the account's record:</b> owners, sponsor, risk tier or end date, kept as tags in the account's <code>description</code> attribute.</li>
+  </ul>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr><td class="opt">A. People make every change</td><td>The automation only creates accounts. A person with the right permissions carries out each approved change from the same reviewed plan.</td><td>The automation holds the fewest rights.</td><td>Every host, SPN and owner change waits for a person. Typing by hand brings back the errors automation removes.</td></tr>
+      <tr class="chosen"><td class="opt">B. Three narrow rights, scoped by OU <span class="rec">Recommended</span></td><td>The automation gets three rights: (a) write <code>member</code> on groups in an OU that holds only host groups; (b) write <code>servicePrincipalName</code> and (c) write <code>description</code> on gMSA objects in the service-account OU. No other attribute, object type or OU.</td><td>Changes run as approved, with the same evidence every time. Each right covers one attribute on one kind of object.</td><td>The automation's account becomes more valuable to an attacker. Decision 2 is needed to keep it from reaching itself.</td></tr>
+      <tr><td class="opt">C. Rights on each object</td><td>No OU-wide rights. The automation is given rights on each group and gMSA as it creates them.</td><td>Most precise.</td><td>Many more permission entries to review. The automation would need the right to change permissions on new objects, which is broader than the three writes.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option B.</b> It is the smallest set of rights that lets the automation carry out approved changes, and it's easy to review: three entries on two OUs.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 1 record: filled in by the working group</caption>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Why the SPN right is a full write: Active Directory has a narrower "validated write" for SPNs. Learn describes it as allowing only SPNs that match the computer's DNS host name, and lists computers and standalone managed service accounts as the objects it applies to. A service SPN such as <code>HTTP/payroll.corp.contoso.example</code> on <code>gmsa-payroll$</code> doesn't match, so the narrower right wouldn't work. Option B limits the full write to gMSA objects in one OU instead.</p>
+</section>
+
+<section class="col decision">
+  <div class="num">Decision 2</div>
+  <h2>Where do the automation's own account and other Tier 0 accounts live?</h2>
+  <p>This is the gap. If the automation's own host group sits in the same OU as application host groups, right (a) lets the automation change who may use its own password. If its own account sits in the service-account OU, rights (b) and (c) reach its own SPNs and record.</p>
+</section>
+
+<figure>
+  <div class="diagram">
+  <svg viewBox="0 0 960 420" role="img" aria-labelledby="loopTitle loopDesc">
+    <title id="loopTitle">The self-control loop</title>
+    <desc id="loopDesc">If the automation's own host group is in the OU where it can write members, the automation can add any computer to that group. That computer can then retrieve the automation's password and act as the automation.</desc>
+    <defs>
+      <marker id="arR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah-r"/></marker>
+      <marker id="arM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+    </defs>
+    <rect x="40" y="60" width="270" height="96" rx="6" class="riskbox"/>
+    <text x="175" y="92" text-anchor="middle" class="ttl">gmsa-pipeline$</text>
+    <text x="175" y="114" text-anchor="middle" class="small">The automation's account: creates</text>
+    <text x="175" y="131" text-anchor="middle" class="small">and changes service accounts</text>
+
+    <rect x="650" y="60" width="270" height="96" rx="6" class="box"/>
+    <text x="785" y="92" text-anchor="middle" class="ttl mono" style="font-size:14.5px">DL-gMSA-pipeline-Hosts</text>
+    <text x="785" y="114" text-anchor="middle" class="small">The automation's own host group,</text>
+    <text x="785" y="131" text-anchor="middle" class="small">placed in the host-group OU</text>
+
+    <rect x="345" y="290" width="270" height="86" rx="6" class="box"/>
+    <text x="480" y="322" text-anchor="middle" class="ttl">Any computer</text>
+    <text x="480" y="344" text-anchor="middle" class="small">for example, one an attacker</text>
+    <text x="480" y="361" text-anchor="middle" class="small">already controls</text>
+
+    <path d="M310,88 L648,88" class="edge-r" marker-end="url(#arR)"/>
+    <text x="480" y="78" text-anchor="middle" class="lbl t-risk">1  writes member (right a)</text>
+
+    <path d="M700,156 L560,288" class="edge" marker-start="url(#arM)"/>
+    <text x="668" y="232" class="lbl">2  added as a member</text>
+
+    <path d="M400,288 L250,158" class="edge-r" marker-end="url(#arR)"/>
+    <text x="120" y="232" class="lbl t-risk">3  retrieves the automation's</text>
+    <text x="120" y="250" class="lbl t-risk">password; acts as the automation</text>
+
+    <path d="M90,60 C 60,10 260,10 230,58" class="edge-r" marker-end="url(#arR)"/>
+    <text x="300" y="30" class="lbl t-risk">also: changes its own SPNs and record</text>
+    <text x="300" y="47" class="small">(if it sits in the service-account OU, where rights b and c apply)</text>
+  </svg>
+  </div>
+  <figcaption>Figure 3. What happens if the automation's rights reach its own objects. Step 1 needs someone to tamper with the automation's request queue or credentials first. Nothing here has been tested; the risk follows from the rights as written.</figcaption>
+</figure>
+
+<section class="col">
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. Separate Tier 0 OU <span class="rec">Recommended</span></td><td>The automation's account, the assessment account and their host groups sit in their own OU, with no permission entry for the automation.</td><td>The rights can't reach those objects, whatever happens to one object's permissions. Easy to audit: one OU, and the automation has no entry on it.</td><td>One more OU. A Tier 0 administrator makes changes to those accounts by hand.</td></tr>
+      <tr><td class="opt">B. Same OUs, protect the objects</td><td>Leave everything together and turn off inherited permissions on the automation's own group and account.</td><td>No new OU.</td><td>Fragile: anyone who later resets the object to inherit permissions brings the loop back without noticing. Easy to forget for the next Tier 0 account.</td></tr>
+      <tr><td class="opt">C. Rights on each object</td><td>Decision 1's option C; nothing is inherited.</td><td>No loop by design.</td><td>The drawbacks of decision 1's option C.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> When the host groups move into their new OU, move only application host groups, by name. Don't use a wildcard such as <code>DL-gMSA-*-Hosts</code>, which would also catch the Tier 0 groups.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 2 record: filled in by the working group</caption>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<figure>
+  <div class="diagram">
+  <svg viewBox="0 0 960 470" role="img" aria-labelledby="ouTitle ouDesc">
+    <title id="ouTitle">Recommended OU layout</title>
+    <desc id="ouDesc">The automation has rights on the service-account OU and the host-group OU, and none on the Tier 0 service account OU, which holds its own account and group and the assessment account and group.</desc>
+    <defs><marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ah-a"/></marker></defs>
+    <rect x="345" y="20" width="270" height="62" rx="6" class="box"/>
+    <text x="480" y="47" text-anchor="middle" class="ttl">The automation, as gmsa-pipeline$</text>
+    <text x="480" y="67" text-anchor="middle" class="small">runs only approved, fingerprinted plans</text>
+
+    <rect x="20" y="150" width="290" height="295" rx="8" class="t0"/>
+    <text x="40" y="178" class="ttl t-t0">Tier 0 service accounts OU</text>
+    <text x="40" y="198" class="small">no entry for the automation</text>
+    <text x="40" y="236" class="lbl mono">gmsa-pipeline$</text>
+    <text x="40" y="260" class="lbl mono">DL-gMSA-pipeline-Hosts</text>
+    <text x="40" y="292" class="lbl mono">gmsa-assess$</text>
+    <text x="40" y="316" class="lbl mono">DL-gMSA-assess-Hosts</text>
+    <text x="40" y="360" class="small">Changed by a Tier 0 administrator,</text>
+    <text x="40" y="378" class="small">from the same request and</text>
+    <text x="40" y="396" class="small">approval, with the same evidence</text>
+
+    <rect x="335" y="150" width="290" height="295" rx="8" class="box"/>
+    <rect x="335" y="150" width="290" height="295" rx="8" class="ou"/>
+    <text x="355" y="178" class="ttl">Service-account OU</text>
+    <text x="355" y="198" class="small">application gMSAs only</text>
+    <text x="355" y="236" class="lbl mono">gmsa-payroll$</text>
+    <text x="355" y="260" class="lbl mono">gmsa-timesheet$</text>
+    <text x="355" y="284" class="lbl mono">gmsa-&lt;app&gt;$ …</text>
+    <text x="355" y="330" class="small">Automation may: create gMSAs;</text>
+    <text x="355" y="348" class="small">write servicePrincipalName (b)</text>
+    <text x="355" y="366" class="small">and description (c), on gMSA</text>
+    <text x="355" y="384" class="small">objects only</text>
+
+    <rect x="650" y="150" width="290" height="295" rx="8" class="box"/>
+    <rect x="650" y="150" width="290" height="295" rx="8" class="ou"/>
+    <text x="670" y="178" class="ttl">Host-group OU</text>
+    <text x="670" y="198" class="small">application host groups only</text>
+    <text x="670" y="236" class="lbl mono">DL-gMSA-payroll-Hosts</text>
+    <text x="670" y="260" class="lbl mono">DL-gMSA-timesheet-Hosts</text>
+    <text x="670" y="284" class="lbl mono">DL-gMSA-&lt;app&gt;-Hosts …</text>
+    <text x="670" y="330" class="small">Automation may: write member (a),</text>
+    <text x="670" y="348" class="small">always the whole list after</text>
+    <text x="670" y="366" class="small">the change</text>
+
+    <path d="M480,82 L480,146" class="edge-a" marker-end="url(#arA)"/>
+    <text x="490" y="120" class="small t-acc">rights b, c</text>
+    <path d="M590,82 L760,146" class="edge-a" marker-end="url(#arA)"/>
+    <text x="690" y="104" class="small t-acc">right a</text>
+    <path d="M370,82 L200,146" class="edge-x"/>
+    <circle cx="285" cy="114" r="11" class="riskbox"/>
+    <path d="M279,108 L291,120 M291,108 L279,120" class="edge-r" style="stroke-width:2"/>
+    <text x="150" y="104" class="small">no rights</text>
+  </svg>
+  </div>
+  <figcaption>Figure 4. Recommended layout: three OUs, and the automation's rights reach two. The agency chooses the real OU names.</figcaption>
+</figure>
+
+<section class="col decision">
+  <div class="num">Decision 3</div>
+  <h2>How are hosts allowed to use a gMSA?</h2>
+  <p>A gMSA's list of allowed retrievers can name computers directly, a group per account, or a group shared by several accounts.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. One host group per gMSA <span class="rec">Recommended</span></td><td>Each gMSA has its own group, named after it, and the group is used for nothing else.</td><td>Adding a host affects one account only. The group's members are exactly the computers that can use the account. Right (a) can be limited to these groups.</td><td>More groups to manage.</td></tr>
+      <tr><td class="opt">B. Shared groups by server role</td><td>One group, such as "all web servers", is allowed on several gMSAs.</td><td>Fewer groups.</td><td>Adding a server to the role gives it every account in that role. One change touches many accounts' access, so approval by one account's owner isn't enough.</td></tr>
+      <tr><td class="opt">C. Computers named on the account</td><td>The gMSA lists each computer directly.</td><td>No group at all.</td><td>Every host change rewrites the account itself, which needs a broader right than a group's membership. Learn's guidance uses a security group.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> It is what makes right (a) safe to delegate: the automation changes one account's hosts at a time, and always writes the whole list after the change, so the record shows exactly who may use the account.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 3 record: filled in by the working group</caption>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="col decision">
+  <div class="num">Decision 4</div>
+  <h2>Who makes changes to a dMSA?</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. A person in Domain Admins <span class="rec">Recommended</span></td><td>A Domain Admin creates the dMSA and makes its changes, from the same reviewed and fingerprinted plan, with the same evidence.</td><td>Keeps dMSA creation, the right that "BadSuccessor" abused, off the automation. dMSAs will be few at first, so the manual load is small.</td><td>Slower. Depends on a small group of people.</td></tr>
+      <tr><td class="opt">B. The automation</td><td>The automation gets rights to create and change dMSAs.</td><td>Same speed as gMSAs.</td><td>Puts a right with a known escalation history on a service account. Needs Windows Server 2025 domain controllers and hosts before it can be tested at all.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A</b>, to be revisited once the agency runs Windows Server 2025 domain controllers and has experience with dMSAs.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 4 record: filled in by the working group</caption>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="col decision">
+  <div class="num">Decision 5</div>
+  <h2>Who deletes an account or removes it from a host?</h2>
+  <p>Retiring an account has three steps: disable it, remove it from each host (<code>Uninstall-ADServiceAccount</code>, run on the host itself), and delete it.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. The automation disables; a person removes and deletes <span class="rec">Recommended</span></td><td>The automation disables the account and moves it to a holding OU. After a waiting period, a person removes it from the hosts and deletes it.</td><td>Disabling can be undone in seconds; a delete can't easily be. The automation never needs a delete right or sign-in rights on application hosts.</td><td>Retirement takes two steps and a person's time.</td></tr>
+      <tr><td class="opt">B. The automation does everything</td><td>The automation also uninstalls and deletes.</td><td>Fully automatic.</td><td>The automation would need delete rights, and administrative access to every host that uses a gMSA. A wrong request would remove a working account.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> The working group sets the waiting period: <span class="fill">&lt;days&gt;</span> days disabled, with no sign-in seen, before a person deletes the account.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 5 record: filled in by the working group</caption>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="col decision">
+  <div class="num">Decision 6</div>
+  <h2>What name does a new account get when the standard name is taken?</h2>
+  <p>gMSA names come from the system's short name on its record, such as <code>gmsa-payroll$</code>. Sometimes that name already exists: another system uses it, or an old account was left behind. Names must be unique in the forest.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr><td class="opt">A. Add a number</td><td><code>gmsa-payroll2$</code>.</td><td>Quick.</td><td>Nobody can tell from the name which system owns which account. Numbers multiply over time.</td></tr>
+      <tr class="chosen"><td class="opt">B. Change the system's short name <span class="rec">Recommended</span></td><td>The system's owner picks a different short name on its record, such as <code>payrollhr</code>, and every name built from it follows.</td><td>Every name still maps to one system record. A leftover account surfaces for cleanup.</td><td>Needs the record's owner to act before the account can be created.</td></tr>
+      <tr><td class="opt">C. Stop and resolve by hand</td><td>The request waits until someone decides.</td><td>Nothing automatic.</td><td>No rule, so each case is argued again.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option B.</b> A name-suggestion check can look the name up first, read only, and report the clash without suggesting a number.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 6 record: filled in by the working group</caption>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<hr>
+
+<section class="col">
+  <div class="eyebrow">Part 3 · If the recommendations are adopted</div>
+  <h2>The decision tree for every request</h2>
+  <p>Who carries out a change to a managed service account if the working group adopts all six recommendations. Start at the top for each approved request.</p>
+</section>
+
+<figure>
+  <div class="diagram">
+  <svg viewBox="0 0 960 700" role="img" aria-labelledby="treeTitle treeDesc">
+    <title id="treeTitle">Who carries out a managed service account change</title>
+    <desc id="treeDesc">A new account whose name is taken gets a new short name. A Tier 0 account or its group is changed by a Tier 0 administrator. A dMSA's change goes to a Domain Admin. A gMSA's change goes to the automation by change type, except retirement, where the automation disables and a person removes and deletes.</desc>
+    <defs><marker id="arT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+
+    <rect x="320" y="14" width="320" height="56" rx="28" class="box"/>
+    <text x="480" y="38" text-anchor="middle" class="ttl">An approved request</text>
+    <text x="480" y="57" text-anchor="middle" class="small">approved by the account's owners</text>
+    <path d="M480,70 L480,104" class="edge" marker-end="url(#arT)"/>
+
+    <rect x="300" y="106" width="360" height="60" rx="6" class="q"/>
+    <text x="480" y="132" text-anchor="middle" class="ttl">New account?</text>
+    <text x="480" y="152" text-anchor="middle" class="small">and is the standard name already taken?</text>
+    <path d="M660,136 L728,136" class="edge" marker-end="url(#arT)"/>
+    <text x="694" y="128" text-anchor="middle" class="yes">TAKEN</text>
+    <rect x="730" y="100" width="210" height="76" rx="6" class="box"/>
+    <text x="745" y="124" class="lbl">Change the system's short</text>
+    <text x="745" y="143" class="lbl">name on its record. Never</text>
+    <text x="745" y="162" class="lbl">add a number. (Decision 6)</text>
+    <path d="M480,166 L480,206" class="edge" marker-end="url(#arT)"/>
+    <text x="490" y="192" class="no">NO, OR A CHANGE</text>
+
+    <rect x="270" y="208" width="420" height="66" rx="6" class="q"/>
+    <text x="480" y="235" text-anchor="middle" class="ttl">Is the target a Tier 0 account or its group?</text>
+    <text x="480" y="256" text-anchor="middle" class="small mono">gmsa-pipeline$, gmsa-assess$, their host groups</text>
+    <path d="M270,241 L196,241" class="edge" marker-end="url(#arT)"/>
+    <text x="206" y="232" class="yes">YES</text>
+    <rect x="20" y="196" width="174" height="104" rx="6" class="t0"/>
+    <text x="34" y="220" class="lbl t-t0">A Tier 0 admin,</text>
+    <text x="34" y="240" class="lbl">by hand, in the</text>
+    <text x="34" y="260" class="lbl">Tier 0 OU. The</text>
+    <text x="34" y="280" class="lbl">automation can't.</text>
+    <path d="M480,274 L480,314" class="edge" marker-end="url(#arT)"/>
+    <text x="490" y="300" class="no">NO</text>
+
+    <rect x="330" y="316" width="300" height="56" rx="6" class="q"/>
+    <text x="480" y="341" text-anchor="middle" class="ttl">gMSA or dMSA?</text>
+    <text x="480" y="360" text-anchor="middle" class="small">dMSA needs Windows Server 2025</text>
+    <path d="M630,344 L728,344" class="edge" marker-end="url(#arT)"/>
+    <text x="650" y="335" class="yes">dMSA</text>
+    <rect x="730" y="306" width="210" height="76" rx="6" class="box"/>
+    <text x="745" y="330" class="lbl">A Domain Admin, from</text>
+    <text x="745" y="349" class="lbl">the same reviewed plan.</text>
+    <text x="745" y="368" class="lbl">(Decision 4)</text>
+    <path d="M480,372 L480,412" class="edge" marker-end="url(#arT)"/>
+    <text x="490" y="398" class="no">gMSA</text>
+
+    <rect x="330" y="414" width="300" height="56" rx="6" class="q"/>
+    <text x="480" y="439" text-anchor="middle" class="ttl">Which change?</text>
+    <text x="480" y="458" text-anchor="middle" class="small">the one change the request names</text>
+
+    <path d="M480,470 L480,500 M115,500 L845,500" class="edge"/>
+    <path d="M115,500 L115,532" class="edge" marker-end="url(#arT)"/>
+    <path d="M358,500 L358,532" class="edge" marker-end="url(#arT)"/>
+    <path d="M602,500 L602,532" class="edge" marker-end="url(#arT)"/>
+    <path d="M845,500 L845,532" class="edge" marker-end="url(#arT)"/>
+
+    <rect x="20" y="534" width="190" height="146" rx="6" class="okbox"/>
+    <text x="34" y="558" class="lbl t-ok">Add or remove a host</text>
+    <text x="34" y="584" class="small">Automation, right a:</text>
+    <text x="34" y="602" class="small">write member on the</text>
+    <text x="34" y="620" class="small">account's host group;</text>
+    <text x="34" y="638" class="small">the whole list after</text>
+    <text x="34" y="656" class="small">the change</text>
+
+    <rect x="263" y="534" width="190" height="146" rx="6" class="okbox"/>
+    <text x="277" y="558" class="lbl t-ok">Add or remove an SPN</text>
+    <text x="277" y="584" class="small">Automation, right b:</text>
+    <text x="277" y="602" class="small">setspn -S checks for</text>
+    <text x="277" y="620" class="small">a duplicate first;</text>
+    <text x="277" y="638" class="small">setspn -D removes</text>
+
+    <rect x="507" y="534" width="190" height="146" rx="6" class="okbox"/>
+    <text x="521" y="558" class="lbl t-ok">Owner, risk tier,</text>
+    <text x="521" y="576" class="lbl t-ok">end date</text>
+    <text x="521" y="602" class="small">Automation, right c:</text>
+    <text x="521" y="620" class="small">rewrite the record's</text>
+    <text x="521" y="638" class="small">tags in description</text>
+
+    <rect x="750" y="534" width="190" height="146" rx="6" class="box"/>
+    <text x="764" y="558" class="lbl" style="font-weight:600">Retire</text>
+    <text x="764" y="584" class="small">Automation disables</text>
+    <text x="764" y="602" class="small">and moves. A person</text>
+    <text x="764" y="620" class="small">removes it from hosts</text>
+    <text x="764" y="638" class="small">and deletes it.</text>
+    <text x="764" y="656" class="small">(Decision 5)</text>
+  </svg>
+  </div>
+  <figcaption>Figure 5. The tree assumes all six recommendations. If the group chooses differently, the branches change: under decision 1's option A, every green box becomes a person.</figcaption>
+</figure>
+
+<section class="col">
+  <h2>Putting it in place</h2>
+  <ol class="plain">
+    <li>Name and create the three OUs: Tier 0 service accounts, service accounts, and host groups.</li>
+    <li>Move the automation's and the assessment account's objects into the Tier 0 OU.</li>
+    <li>Move only application host groups, listed by name, into the host-group OU.</li>
+    <li>Grant the three rights on the two OUs, each inherited only by its own object type (groups for right a, gMSAs for rights b and c).</li>
+    <li>Read the permissions back and file the output with the change record. The automation should appear on exactly two OUs, with three entries, and nowhere on the Tier 0 OU.</li>
+    <li>Do all of it in a test domain first, then in production through a normal change.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="two">
+    <div class="card">
+      <h3>Not yet proven</h3>
+      <ul>
+        <li>None of these steps has run in a test domain.</li>
+        <li>The loop in Figure 3 follows from the rights as written. It hasn't been demonstrated.</li>
+        <li>dMSA behaviour needs Windows Server 2025 domain controllers and hosts to test.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>What the agency fills in</h3>
+      <ul>
+        <li>The real OU names and the names of the two Tier 0 accounts.</li>
+        <li>The waiting period before a delete (decision 5): no number is suggested.</li>
+        <li>Who holds Tier 0 administration for the two Tier 0 accounts.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="col">
+  <div class="eyebrow">Record</div>
+  <h2>Record of decisions</h2>
+  <p>Fill this in at the meeting. Where the group chooses differently from the recommendation, say why in that decision's record, and redraw the affected branches of Figure 5.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>#</th><th>Decision</th><th>Recommended</th><th>Chosen</th><th>Decided by</th><th>Date</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Does the automation make account changes itself?</td><td>B</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>2</td><td>Where do the automation's own account and other Tier 0 accounts live?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>3</td><td>How are hosts allowed to use a gMSA?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>4</td><td>Who makes changes to a dMSA?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>5</td><td>Who deletes an account or removes it from a host?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>6</td><td>What name does a new account get when the standard name is taken?</td><td>B</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="tablewrap">
+  <table class="record">
+    <tbody>
+      <tr><th scope="row">Waiting period before a delete</th><td>&lt;days&gt; days (decision 5)</td></tr>
+      <tr><th scope="row">Tier 0 OU name</th><td>&lt;distinguished name&gt; (decision 2)</td></tr>
+      <tr><th scope="row">Tier 0 administrators</th><td>&lt;group or names&gt;</td></tr>
+      <tr><th scope="row">Accepted by</th><td>&lt;name, role, date&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="col">
+  <div class="eyebrow">Glossary</div>
+  <h2>Terms used in this paper</h2>
+  <dl class="gloss">
+    <dt>gMSA</dt><dd>Group managed service account. Active Directory sets and rotates its password; only the computers its host group lists can retrieve it.</dd>
+    <dt>dMSA</dt><dd>Delegated managed service account. New in Windows Server 2025; replaces an existing service account and is tied to the computers that use it.</dd>
+    <dt>Host group</dt><dd>The security group of computers allowed to retrieve one gMSA's password. Example: <code>DL-gMSA-payroll-Hosts</code>.</dd>
+    <dt>OU</dt><dd>Organizational unit: a container in Active Directory. Permissions granted on an OU can be inherited by the objects inside it.</dd>
+    <dt>SPN</dt><dd>Service principal name. The name Kerberos uses to find the account that runs a service.</dd>
+    <dt>Tier 0</dt><dd>The control plane: everything that controls identity for the whole organization.</dd>
+    <dt>Risk tier</dt><dd>A rating on one service account's record, unrelated to Tier 0.</dd>
+    <dt>The automation</dt><dd>The scheduled job that carries out approved, fingerprinted change plans. Also called the pipeline.</dd>
+  </dl>
+</section>
+
+<hr>
+
+<section class="sources col">
+  <div class="eyebrow">Sources</div>
+  <h2>Where this comes from</h2>
+  <p>No single published document covers this case. Microsoft's enterprise access model sets the principle, and Learn's managed service account pages set the mechanism. The recommendations are this paper's own.</p>
+  <ol>
+    <li><a href="https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/group-managed-service-accounts-overview">Group Managed Service Accounts overview</a><span class="kind">Microsoft Learn</span>. What a gMSA is.</li>
+    <li><a href="https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts">Manage Group Managed Service Accounts</a><span class="kind">Microsoft Learn</span>. Creating a gMSA, the group allowed to retrieve its password, and controlling hosts through a security group.</li>
+    <li><a href="https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview">Delegated Managed Service Accounts overview</a> and <a href="https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq">FAQ</a><span class="kind">Microsoft Learn</span>. dMSAs and their Windows Server 2025 requirement.</li>
+    <li><a href="https://learn.microsoft.com/security/privileged-access-workstations/privileged-access-access-model">Securing privileged access: enterprise access model</a><span class="kind">Microsoft Learn</span>. The control plane, formerly Tier 0.</li>
+    <li><a href="https://learn.microsoft.com/windows-server/identity/ad-ds/plan/security-best-practices/implementing-least-privilege-administrative-models">Implementing least-privilege administrative models</a><span class="kind">Microsoft Learn</span>. Least privilege for privileged accounts and groups.</li>
+    <li><a href="https://learn.microsoft.com/windows/win32/adschema/r-validated-spn">Validated-SPN validated writes</a><span class="kind">Microsoft Learn</span>. Why the narrower SPN right isn't enough.</li>
+    <li><a href="https://learn.microsoft.com/windows-server/administration/windows-commands/setspn">setspn</a><span class="kind">Microsoft Learn</span>. Adding SPNs with a duplicate check.</li>
+    <li><a href="https://www.akamai.com/blog/security-research/abusing-dmsa-for-privilege-escalation-in-active-directory">BadSuccessor: abusing dMSA to escalate privileges in Active Directory</a> and <a href="https://www.akamai.com/blog/security-research/2025/aug/badsuccessor-is-dead-analyzing-badsuccessor-patch">its follow-up on the patch</a><span class="kind">Akamai, 2025</span>. Why OU rights near dMSAs need care.</li>
+  </ol>
+  <p class="note">Learn pages were read November 29, 2026. This template is neutral: fill in the angle-bracket fields inside the agency, and nothing filled in comes back to the public workbook. Names such as <code>gmsa-payroll$</code>, <code>APP01</code> and <code>corp.contoso.example</code> are examples, not real systems.</p>
+</section>
+
+</div>
+
+</body>
+</html>
