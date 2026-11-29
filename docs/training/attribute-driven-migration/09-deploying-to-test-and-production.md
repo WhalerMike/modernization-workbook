@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 9
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: 608697a3c8517c3d2800cd62afbcf8c2688c302ceb568d9f218837a987598fea
-last-reviewed: 2026-11-25
+reviewed-sha256: a7180e0afeedc49f31bc1d7d201d530743fb57cf21f4ba84dd8b18869b5e82e8
+last-reviewed: 2026-11-28
 ---
 # Attribute-Driven Migration, Module 9: Deploy to Test, then Production {.unnumbered}
 

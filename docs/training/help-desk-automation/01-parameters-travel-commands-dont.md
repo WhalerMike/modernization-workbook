@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 15"
 series-order: 1
-review-status: pending
+review-status: approved
+reviewed-sha256: 54a3418144184eee4f959459bc8ecfb334c9a9c853158235e93145ba4af384a0
+last-reviewed: 2026-11-28
 ---
 # Module 1: Parameters travel, commands don't {.unnumbered}
 

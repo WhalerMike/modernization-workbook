@@ -16,7 +16,9 @@ listing:
     sort: "series-order asc"
     sort-ui: false
     filter-ui: false
-review-status: pending
+review-status: approved
+reviewed-sha256: 9b76171d912eff35128d4e54f28ea5f54591e14eb6e9eba165da0ad6ff752f64
+last-reviewed: 2026-11-28
 ---
 # Learning path: Help Desk Automation {.unnumbered}
 

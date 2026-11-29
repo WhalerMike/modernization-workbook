@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 15"
 series-order: 3
-review-status: pending
+review-status: approved
+reviewed-sha256: 9e45852dc0c8a39ad24f887fdce0b9be188492b1650a48a6775aba362c5525dd
+last-reviewed: 2026-11-28
 ---
 # Module 3: The morning checks on a schedule {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 12"
 series-order: 2
 review-status: approved
-reviewed-sha256: 080c4f0aee928494e9eee0a3d45c27b159300d55941b658bc7cd6cfde589f459
-last-reviewed: 2026-11-27
+reviewed-sha256: 7c8694d31885ca8d15e4d3ce7baa043c01864ca535510be7205fa5f1a08e5279
+last-reviewed: 2026-11-28
 ---
 # Module 2: Prevention and Attack Surface Reduction {.unnumbered}
 

@@ -18,7 +18,9 @@ listing:
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
-review-status: pending
+review-status: approved
+reviewed-sha256: 94803971a2f282a7ed1b1d3034ad982f5facf069dcc1d2592bea3a40ed5d766b
+last-reviewed: 2026-11-28
 ---
 # Building Help Desk Automation {.unnumbered}
 

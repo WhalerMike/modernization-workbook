@@ -5,8 +5,8 @@ description: "What a laptop needs to run the learning paths' Lab 1s: Git and Git
 doc-type: section-landing
 fmw-eyebrow: "Training"
 review-status: approved
-reviewed-sha256: 8e3e701e3770fd72025e63c2b9070df39bdc550f59e6674d4bff6f45fbc5059f
-last-reviewed: 2026-11-25
+reviewed-sha256: bbe96489adca3e50d2fefeefe975a011c40c8e9a2741b1300b91c1e3dc61d293
+last-reviewed: 2026-11-28
 ---
 # Set Up for the Labs {.unnumbered}
 

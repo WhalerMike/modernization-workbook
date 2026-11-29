@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 529eb3d10579338a6d84cd0966c0fe9e8167a725ff77c9aff8dad4dd7563872f
-last-reviewed: 2026-11-18
+reviewed-sha256: 728be61faa3a561c1ca950791c55a541df004334605086988758ff3a4c03c404
+last-reviewed: 2026-11-28
 ---
 # Chapter 08 — Deploying to a Test Tenant, Then to Production
 

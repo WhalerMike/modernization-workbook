@@ -10,7 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
-review-status: pending
+review-status: approved
+reviewed-sha256: be9eeb3a3c1ee4e435a5fa1b38ee543c476c99eaac787c171bf1916bf63b6f11
+last-reviewed: 2026-11-28
 ---
 # Chapter 08 — Shutting Down a Retired or Replaced Application
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 10"
 series-order: 1
 review-status: approved
-reviewed-sha256: aca086b0e1e4449e644dc307990d6694dd0aabcc666a13a49f58539eeec674ec
-last-reviewed: 2026-11-27
+reviewed-sha256: efe542f7ae9b346c2fb9c2bea487f86906bc1c17e52db4d2e0a77738e80b66ab
+last-reviewed: 2026-11-28
 ---
 # Module 1: The baseline and the exposure register {.unnumbered}
 

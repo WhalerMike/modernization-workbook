@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 20"
 series-order: 3
 review-status: approved
-reviewed-sha256: 6ba1a70141fc2e9e62bc9c4f165aef64c31011f96487bccecdc5721b2721f733
-last-reviewed: 2026-11-27
+reviewed-sha256: 7313c97d5e944a7fb52785a7b4ff680a38635453fb4c73d674fdecd7ae839fc6
+last-reviewed: 2026-11-28
 ---
 # Module 3: Encryption and recovery {.unnumbered}
 

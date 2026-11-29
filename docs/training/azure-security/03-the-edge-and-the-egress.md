@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 10"
 series-order: 3
 review-status: approved
-reviewed-sha256: af75d406bd0379d3dee73860413bf11cebd16573e6c6a03d22c89cc9d12bb6c5
-last-reviewed: 2026-11-27
+reviewed-sha256: 32907cd5181f50b4f55a90aac9860d035676b69310fb3af672ef57e6629d46d1
+last-reviewed: 2026-11-28
 ---
 # Module 3: The edge and the egress {.unnumbered}
 
