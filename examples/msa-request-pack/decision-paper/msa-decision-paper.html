@@ -278,6 +278,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   </ul>
   <div class="tablewrap">
   <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
     <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
     <tbody>
       <tr><td class="opt">A. People make every change</td><td>The automation only creates accounts. A person with the right permissions carries out each approved change from the same reviewed plan.</td><td>The automation holds the fewest rights.</td><td>Every host, SPN and owner change waits for a person. Typing by hand brings back the errors automation removes.</td></tr>
@@ -290,6 +291,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <div class="tablewrap">
   <table class="record">
     <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 1 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
     <tbody>
       <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
       <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
@@ -352,6 +354,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
 <section class="col">
   <div class="tablewrap">
   <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
     <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
     <tbody>
       <tr class="chosen"><td class="opt">A. Separate Tier 0 OU <span class="rec">Recommended</span></td><td>The automation's account, the assessment account and their host groups sit in their own OU, with no permission entry for the automation.</td><td>The rights can't reach those objects, whatever happens to one object's permissions. Easy to audit: one OU, and the automation has no entry on it.</td><td>One more OU. A Tier 0 administrator makes changes to those accounts by hand.</td></tr>
@@ -364,6 +367,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <div class="tablewrap">
   <table class="record">
     <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 2 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
     <tbody>
       <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
       <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
@@ -437,6 +441,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <p>A gMSA's list of allowed retrievers can name computers directly, a group per account, or a group shared by several accounts.</p>
   <div class="tablewrap">
   <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
     <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
     <tbody>
       <tr class="chosen"><td class="opt">A. One host group per gMSA <span class="rec">Recommended</span></td><td>Each gMSA has its own group, named after it, and the group is used for nothing else.</td><td>Adding a host affects one account only. The group's members are exactly the computers that can use the account. Right (a) can be limited to these groups.</td><td>More groups to manage.</td></tr>
@@ -449,6 +454,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <div class="tablewrap">
   <table class="record">
     <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 3 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
     <tbody>
       <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
       <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
@@ -464,6 +470,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <h2>Who makes changes to a dMSA?</h2>
   <div class="tablewrap">
   <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
     <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
     <tbody>
       <tr class="chosen"><td class="opt">A. A person in Domain Admins <span class="rec">Recommended</span></td><td>A Domain Admin creates the dMSA and makes its changes, from the same reviewed and fingerprinted plan, with the same evidence.</td><td>Keeps dMSA creation, the right that "BadSuccessor" abused, off the automation. dMSAs will be few at first, so the manual load is small.</td><td>Slower. Depends on a small group of people.</td></tr>
@@ -475,6 +482,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <div class="tablewrap">
   <table class="record">
     <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 4 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
     <tbody>
       <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
       <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
@@ -491,6 +499,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <p>Retiring an account has three steps: disable it, remove it from each host (<code>Uninstall-ADServiceAccount</code>, run on the host itself), and delete it.</p>
   <div class="tablewrap">
   <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
     <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
     <tbody>
       <tr class="chosen"><td class="opt">A. The automation disables; a person removes and deletes <span class="rec">Recommended</span></td><td>The automation disables the account and moves it to a holding OU. After a waiting period, a person removes it from the hosts and deletes it.</td><td>Disabling can be undone in seconds; a delete can't easily be. The automation never needs a delete right or sign-in rights on application hosts.</td><td>Retirement takes two steps and a person's time.</td></tr>
@@ -502,6 +511,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <div class="tablewrap">
   <table class="record">
     <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 5 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
     <tbody>
       <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
       <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
@@ -518,6 +528,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <p>gMSA names come from the system's short name on its record, such as <code>gmsa-payroll$</code>. Sometimes that name already exists: another system uses it, or an old account was left behind. Names must be unique in the forest.</p>
   <div class="tablewrap">
   <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
     <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
     <tbody>
       <tr><td class="opt">A. Add a number</td><td><code>gmsa-payroll2$</code>.</td><td>Quick.</td><td>Nobody can tell from the name which system owns which account. Numbers multiply over time.</td></tr>
@@ -530,6 +541,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <div class="tablewrap">
   <table class="record">
     <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 6 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
     <tbody>
       <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
       <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
@@ -679,7 +691,8 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   <h2>Record of decisions</h2>
   <p>Fill this in at the meeting. Where the group chooses differently from the recommendation, say why in that decision's record, and redraw the affected branches of Figure 5.</p>
   <div class="tablewrap">
-  <table>
+  <table class="fmw-no-auto-landscape">
+    <colgroup><col style="width:5%"><col style="width:37%"><col style="width:18%"><col style="width:12%"><col style="width:16%"><col style="width:12%"></colgroup>
     <thead><tr><th>#</th><th>Decision</th><th>Recommended</th><th>Chosen</th><th>Decided by</th><th>Date</th></tr></thead>
     <tbody>
       <tr><td>1</td><td>Does the automation make account changes itself?</td><td>B</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
@@ -693,6 +706,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
   </div>
   <div class="tablewrap">
   <table class="record">
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
     <tbody>
       <tr><th scope="row">Waiting period before a delete</th><td>&lt;days&gt; days (decision 5)</td></tr>
       <tr><th scope="row">Tier 0 OU name</th><td>&lt;distinguished name&gt; (decision 2)</td></tr>
