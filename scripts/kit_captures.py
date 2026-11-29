@@ -234,6 +234,9 @@ $ErrorActionPreference = 'Continue'; $ProgressPreference = 'SilentlyContinue'
 [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false); $OutputEncoding = [Console]::OutputEncoding
 if ($PSVersionTable.PSVersion.Major -ge 7) { $PSStyle.OutputRendering = 'PlainText'; $ErrorView = 'ConciseView' }  # 7 only; Windows PowerShell 5.1 prints plain text
 function python { & $env:__PY @args }
+# Windows PowerShell 5.1 ships Pester 3; the labs need Pester 5 (see pester5()). Load the one found, so a
+# capture doesn't depend on which module path the parent process passed down.
+if ($env:__PESTER5) { Import-Module -Name $env:__PESTER5 -Force -ErrorAction Stop }
 # A lab's C:\FMWLabs paths point at the scratch copy (see fmw_map); the statement is shown as written.
 $__map = if ($env:__FMW_MAP) { @($env:__FMW_MAP | ConvertFrom-Json) } else { @() }
 function __fmw([string]$t) {
@@ -268,6 +271,32 @@ foreach ($__b in (Get-Content -Raw -LiteralPath $args[0] | ConvertFrom-Json)) {
 """
 
 
+PESTER_MIN = "5.5.0"
+
+
+def pester5(exe: str) -> str:
+    """Pester.psd1 for Windows PowerShell 5.1, Pester 5.5.0 or later; "" for PowerShell 7, which finds its own.
+
+    Windows ships Pester 3.4 in 5.1's module path. Pester 5 may be installed for 5.1 (Documents/WindowsPowerShell)
+    or only for PowerShell 7 (Documents/PowerShell); Pester 5 runs in both editions, so either copy will do.
+    Without this, a 5.1 capture passed or failed depending on whether its parent was PowerShell 7, whose
+    PSModulePath a child powershell.exe inherits."""
+    if exe != "powershell":
+        return ""
+    query = (f"Get-Module -ListAvailable -Name Pester | Where-Object Version -ge '{PESTER_MIN}' | "
+             "Sort-Object Version -Descending | Select-Object -First 1 -ExpandProperty Path")
+    for shell in ("powershell", "pwsh"):
+        if not shutil.which(shell):
+            continue
+        p = subprocess.run([shell, "-NoLogo", "-NoProfile", "-NonInteractive", "-Command", query],
+                           capture_output=True, text=True)
+        path = p.stdout.strip()
+        if path:
+            return path
+    raise SystemExit(f"kit captures: Windows PowerShell 5.1 labs need Pester {PESTER_MIN} or later, and none was found. "
+                     f"In Windows PowerShell: Install-Module Pester -MinimumVersion {PESTER_MIN} -Scope CurrentUser -SkipPublisherCheck")
+
+
 def run_pwsh(blocks: list[tuple[int, str]], cwd: Path, root: Path, exe: str = "pwsh") -> dict[int, list[tuple[str, str]]]:
     """Run PowerShell blocks in one session, statement by statement; per block, (statement, output) pairs.
 
@@ -277,7 +306,8 @@ def run_pwsh(blocks: list[tuple[int, str]], cwd: Path, root: Path, exe: str = "p
         driver.write_text(PS_DRIVER, encoding="utf-8")
         data.write_text(json.dumps([{"k": k, "code": c} for k, c in blocks]), encoding="utf-8")
         p = subprocess.run([exe, "-NoLogo", "-NoProfile", "-NonInteractive", "-File", str(driver), str(data)],
-                           cwd=cwd, capture_output=True, env=dict(env(), __FMW_MAP=json.dumps(fmw_map(root))))
+                           cwd=cwd, capture_output=True,
+                           env=dict(env(), __FMW_MAP=json.dumps(fmw_map(root)), __PESTER5=pester5(exe)))
     text = (p.stdout + p.stderr).decode("utf-8", "replace").replace("\r\n", "\n")
     shown, parts, cur = [], [], None
     for line in text.split("\n"):
