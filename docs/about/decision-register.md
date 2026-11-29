@@ -15,7 +15,7 @@ Entries about the workbook itself, such as how the site and its Word downloads a
 
 The [Reviewers' Guide](reviewers-guide.md) explains how to check an entry and how to tell us you agree or disagree with it. Use the entry's ID when you do.
 
-There are **188** workbook entries: 177 recommended, 0 challenged, 11 superseded and 0 proposed. Below them are the **109** decision points the sample project plans leave to the agency that adopts them.
+There are **189** workbook entries: 178 recommended, 0 challenged, 11 superseded and 0 proposed. Below them are the **109** decision points the sample project plans leave to the agency that adopts them.
 
 ::: {.callout-note}
 ## How to read the basis
@@ -227,6 +227,7 @@ There are **188** workbook entries: 177 recommended, 0 challenged, 11 superseded
 | [WD-186](#wd-186) | 2026-11-28 | Which Git server does a requirement get when it is GitHub on premises, and which when it is a small internal Git service, and where do their build runners run? | Workbook design | recommended |
 | [WD-187](#wd-187) | 2026-11-29 | Where do the pipeline's own gMSA, gmsa-msapipe, and the assessment gMSA, gmsa-fmpassess, and their host groups live, now that WD-185 lets the pipeline write group membership in the retriever-group OU and SPNs and descriptions in the service-account OU? | Workbook design | recommended |
 | [WD-188](#wd-188) | 2026-11-29 | Amending WD-187: does the help desk request pipeline's own gMSA, gmsa-fmphelpdesk, with its host group DL-gMSA-fmphelpdesk-Hosts, also go in the Tier 0 OU, and who creates the help desk automation's two gMSAs? | Workbook design | recommended |
+| [WD-189](#wd-189) | 2026-11-29 | Amending WD-182, WD-184 and WD-188: the help desk request pipeline's gMSA, gmsa-fmphelpdesk, is 16 characters before the $, one over the naming standard's 15 (WD-159, WD-173), and the Non-Person Identity kit's name check refuses it. Is it renamed? | Workbook design | recommended |
 
 : Workbook recommendations, oldest first {.striped .hover}
 
@@ -3201,7 +3202,7 @@ There are **188** workbook entries: 177 recommended, 0 challenged, 11 superseded
 | **Date** | 2026-11-27 |
 | **Status** | recommended |
 | **Defined in** | — |
-| **Note** | Basis: drafted November 27, 2026 at the workbook owner's request. Shown three places an approved help desk request could run (SailPoint's own workflow, a ServiceNow flow, or a pipeline on the platform host), he answered "Option 3, draft [WD-182](#wd-182) and build phase 3". Shown the draft, with the pipeline, its checks and its identities, he answered "Approve [WD-182](#wd-182) and the Learn coverage map" (November 27, 2026). Not yet run against a live tenant, instance or SailPoint tenant: the worker app's permissions (Learn's table for the Temporary Access Pass names a read permission as least privileged for the page, so the create is declared with the write permission until a test tenant shows otherwise), the hand-off and the clearing job are proved in a test stage. [WD-184](#wd-184), drafted November 28, 2026 and awaiting his approval, would replace this decision's sentence on the ServiceNow and SailPoint sign-ins and their secrets. |
+| **Note** | Basis: drafted November 27, 2026 at the workbook owner's request. Shown three places an approved help desk request could run (SailPoint's own workflow, a ServiceNow flow, or a pipeline on the platform host), he answered "Option 3, draft [WD-182](#wd-182) and build phase 3". Shown the draft, with the pipeline, its checks and its identities, he answered "Approve [WD-182](#wd-182) and the Learn coverage map" (November 27, 2026). Not yet run against a live tenant, instance or SailPoint tenant: the worker app's permissions (Learn's table for the Temporary Access Pass names a read permission as least privileged for the page, so the create is declared with the write permission until a test tenant shows otherwise), the hand-off and the clearing job are proved in a test stage. [WD-184](#wd-184), drafted November 28, 2026 and awaiting his approval, would replace this decision's sentence on the ServiceNow and SailPoint sign-ins and their secrets. [WD-189](#wd-189) (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters. |
 
 [Agree, disagree or send evidence on WD-182](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-182%3A+)
 
@@ -3235,7 +3236,7 @@ There are **188** workbook entries: 177 recommended, 0 challenged, 11 superseded
 | **Date** | 2026-11-28 |
 | **Status** | recommended |
 | **Defined in** | — |
-| **Note** | Basis: drafted November 28, 2026 at the workbook owner's request. Writing Building Help Desk Automation, Chapters 04 to 06, showed that SailPoint's specification gives the status read no client-credentials option and that an environment variable can't be limited to one gMSA. Shown a recommendation to prove the token and fall back to a dedicated identity's personal access token, and to keep the secrets where only the gMSA can read them, he answered "proceed with all". Approved November 28, 2026: shown the drafted text in the status report, he answered "Approve" and chose all three waiting decisions. [WD-182](#wd-182) stands as amended. Not yet run against a live host or SailPoint tenant: whether the API client's token gets a 403, whether the one-time task can protect a secret as the gMSA (DPAPI keeps its key in the user's profile, which the task must load), and whether the gMSA's DPAPI key survives its automatic password change are proved in the test stage. |
+| **Note** | Basis: drafted November 28, 2026 at the workbook owner's request. Writing Building Help Desk Automation, Chapters 04 to 06, showed that SailPoint's specification gives the status read no client-credentials option and that an environment variable can't be limited to one gMSA. Shown a recommendation to prove the token and fall back to a dedicated identity's personal access token, and to keep the secrets where only the gMSA can read them, he answered "proceed with all". Approved November 28, 2026: shown the drafted text in the status report, he answered "Approve" and chose all three waiting decisions. [WD-182](#wd-182) stands as amended. Not yet run against a live host or SailPoint tenant: whether the API client's token gets a 403, whether the one-time task can protect a secret as the gMSA (DPAPI keeps its key in the user's profile, which the task must load), and whether the gMSA's DPAPI key survives its automatic password change are proved in the test stage. [WD-189](#wd-189) (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters. |
 
 [Agree, disagree or send evidence on WD-184](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-184%3A+)
 
@@ -3303,9 +3304,26 @@ There are **188** workbook entries: 177 recommended, 0 challenged, 11 superseded
 | **Date** | 2026-11-29 |
 | **Status** | recommended |
 | **Defined in** | — |
-| **Note** | Basis: workbook owner decision, November 29, 2026. Shown the recommendation that the help desk request pipeline's own gMSA and its host group go into the Tier 0 OU too, because the worker app it signs in as holds User Administrator and password-reset permissions, he answered "Do all recommended". [WD-187](#wd-187) was still in an open pull request; this entry amends it, as [WD-184](#wd-184) amends [WD-182](#wd-182), instead of rewriting its choice. Not yet run in a domain: the read-back is design guidance until it runs in the test domain. |
+| **Note** | Basis: workbook owner decision, November 29, 2026. Shown the recommendation that the help desk request pipeline's own gMSA and its host group go into the Tier 0 OU too, because the worker app it signs in as holds User Administrator and password-reset permissions, he answered "Do all recommended". [WD-187](#wd-187) was still in an open pull request; this entry amends it, as [WD-184](#wd-184) amends [WD-182](#wd-182), instead of rewriting its choice. Not yet run in a domain: the read-back is design guidance until it runs in the test domain. [WD-189](#wd-189) (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters. |
 
 [Agree, disagree or send evidence on WD-188](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-188%3A+)
+
+### WD-189: Amending WD-182, WD-184 and WD-188: the help desk request pipeline's gMSA, gmsa-fmphelpdesk, is 16 characters before the $, one over the naming standard's 15 (WD-159, WD-173), and the Non-Person Identity kit's name check refuses it. Is it renamed? {#wd-189}
+
+| | |
+|---|---|
+| **Options considered** | Keep gmsa-fmphelpdesk and record it as an exception to the standard; Rename it to gmsa-fmphelpdsk, 15 characters, with its host group DL-gMSA-fmphelpdsk-Hosts |
+| **Recommendation** | Option 2. The help desk request pipeline's gMSA is gmsa-fmphelpdsk$ and its host group DL-gMSA-fmphelpdsk-Hosts, shortened at <app> as WD-173 says. WD-182, WD-184 and WD-188 stand unchanged in every other respect: the account is still the pipeline's own gMSA, the only account that can decrypt the pipeline's ServiceNow and SailPoint secrets, and a Tier 0 object in <tier0-service-account-ou> that a Tier 0 administrator creates and changes by hand. Every page, the help desk automation kit's settings template, fixtures and tests, the Non-Person Identity kit's Tier 0 name lists and tests, the managed service account proposal and the kit captures use the new names. |
+| **Rationale** | WD-159 and WD-173 keep every gMSA name to 15 characters or fewer before the $, and Learn's New-ADServiceAccount reference recommends a sAMAccountName of 15 characters or less. The old example name was 16, so a request for it would fail the kit's own name check (NPI-STD-03). Shortening the short name keeps the account's meaning and the gmsa-<app> form. |
+| **Basis** | Workbook design |
+| **Sources** | [Microsoft Learn, New-ADServiceAccount](https://learn.microsoft.com/powershell/module/activedirectory/new-adserviceaccount) |
+| **Pages affected** | [Appendix B — Platform Host Interface Reference](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md), [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md), [Chapter 05 — The Request Pipeline and the One-Time Secret](../project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md), [Chapter 06 — Deploying to Test and Production](../project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md), [Module 6: Deploying to test and production (optional)](../training/help-desk-automation/06-deploying-to-test-and-production.md), [Permissions by Run](../reference/permissions-by-run.md), [`examples/help-desk-automation/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/help-desk-automation/README.md), [`examples/non-person-identity/powershell/NpiCore/NpiCore.psm1`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/non-person-identity/powershell/NpiCore/NpiCore.psm1) |
+| **Date** | 2026-11-29 |
+| **Status** | recommended |
+| **Defined in** | — |
+| **Note** | Basis: workbook owner decision, November 29, 2026. He was asked: "The help desk gMSA's name, gmsa-fmphelpdesk, is 16 characters, and the naming standard allows 15. Rename it?" He chose "Rename to gmsa-fmphelpdsk (Recommended)". [WD-182](#wd-182), [WD-184](#wd-184) and [WD-188](#wd-188) keep the old name in their text, as decided; this entry amends them, as [WD-184](#wd-184) amends [WD-182](#wd-182) and [WD-188](#wd-188) amends [WD-187](#wd-187), instead of rewriting them, and their notes point here. Not yet run in a domain. |
+
+[Agree, disagree or send evidence on WD-189](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-189%3A+)
 
 ## Decision points in the sample project plans {#plan-decisions}
 
