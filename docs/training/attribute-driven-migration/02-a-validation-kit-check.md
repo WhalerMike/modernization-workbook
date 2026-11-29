@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 2
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: 8269a5df7ffd8907baa9db3ee53068a2c72cdae01b77e840f4e3d4fd4c2d664e
-last-reviewed: 2026-11-25
+reviewed-sha256: 4f4334e59b18714b2da50c89a6908a8d2ac8d76a2ec371c3ca29914e559211e0
+last-reviewed: 2026-11-28
 ---
 # Attribute-Driven Migration, Module 2: Write a Validation Kit Check {.unnumbered}
 

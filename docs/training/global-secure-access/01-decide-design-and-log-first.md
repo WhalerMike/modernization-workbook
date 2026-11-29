@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 1
 review-status: approved
-reviewed-sha256: 777f349db64ecb8fee16c33f0c281c340455d5ed09520e4b4cd27b08121ba5d6
-last-reviewed: 2026-11-27
+reviewed-sha256: 7b1ac5a62a022cc680e913589a16e5647b6f2fe6b73621ea84f8450f0340d2c6
+last-reviewed: 2026-11-28
 ---
 # Module 1: Decide, design and log first {.unnumbered}
 

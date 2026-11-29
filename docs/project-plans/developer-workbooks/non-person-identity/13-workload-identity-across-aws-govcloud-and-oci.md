@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 9e8fd053b3365960e9e2f5488f18f58c23eddda1a7615461485d2a7e3b301d87
-last-reviewed: 2026-11-24
+reviewed-sha256: 35a55d3968594bf0736f276c03f35c6fc7367f13160dd25079284f3f4a931e32
+last-reviewed: 2026-11-28
 ---
 # Chapter 13 — Workload Identity Across AWS GovCloud (US) and OCI
 

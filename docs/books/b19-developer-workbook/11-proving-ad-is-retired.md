@@ -8,10 +8,12 @@ book: B19
 part: How
 series-order: 11
 status: draft
-review-status: pending
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
+review-status: approved
+reviewed-sha256: 887d0c2794a0ed6a356c7d680fcc3ea2121dc251ca4fe6106b23adac04ba7d91
+last-reviewed: 2026-11-28
 ---
 # Chapter 11 — Proving AD Is Retired
 

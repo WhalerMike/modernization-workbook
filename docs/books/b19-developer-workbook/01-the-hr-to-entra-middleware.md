@@ -14,8 +14,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/01-the-hr-to-entra-middleware.html
 review-status: approved
-reviewed-sha256: 16d6ac8e8a40c1764d5240347929e1b2aeaebb792ad97eba44b320ac818a40c7
-last-reviewed: 2026-11-27
+reviewed-sha256: 3512a2f2e573fb3e440bad25204dc3280794a3d81056df812277af6cf63fa9a2
+last-reviewed: 2026-11-28
 ---
 # Chapter 01 — The HR-to-Entra Middleware
 

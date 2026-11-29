@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 18"
 series-order: 7
 review-status: approved
-reviewed-sha256: d6eace25a396c6840a719378ff5101a7e76c8b661e2ad5de4cea08ffb65ac891
-last-reviewed: 2026-11-25
+reviewed-sha256: 46ab853c6835ad2f1903292988f37267c617a7d63ffdb84d25296cb953eb93b8
+last-reviewed: 2026-11-28
 ---
 # Module 7: The evidence pack {.unnumbered}
 

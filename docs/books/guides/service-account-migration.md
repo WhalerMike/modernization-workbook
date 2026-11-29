@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 02"
 review-status: approved
-reviewed-sha256: 8674a0787e799da8c6ac744ff64d15887b9f530265aadbaa0078a32966e0e17d
-last-reviewed: 2026-11-25
+reviewed-sha256: a6f23c44ac82c2ea8ba15ee3e3db84a121334e76d51739767958a76ea9a86d30
+last-reviewed: 2026-11-28
 ---
 # Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 6
 review-status: approved
-reviewed-sha256: 986896c3bb6537a24388ceb3ba60fa728dd3a4da01a0bad065d484054233dca5
-last-reviewed: 2026-11-27
+reviewed-sha256: 21fdad79c13690cc6a13c14eb39f123485f158eeb01b7a96c775729fafa1fb66
+last-reviewed: 2026-11-28
 ---
 # Module 6: Rings, rollback and the evidence package {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 04"
 series-order: 1
 review-status: approved
-reviewed-sha256: 1eeae16d60ebc32f484013bdb648ad46c35cee1f6e579e500fb252adda326f4f
-last-reviewed: 2026-11-25
+reviewed-sha256: d331e1379220f4455349faa2655529912eac85da59f0e7bac083f5e7493cbe30
+last-reviewed: 2026-11-28
 ---
 # Module 1: Inventory every privileged assignment {.unnumbered}
 

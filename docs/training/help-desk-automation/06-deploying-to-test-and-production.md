@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 15"
 series-order: 6
-review-status: pending
+review-status: approved
+reviewed-sha256: 3bc59aba718d5a878118b8e69084e05d5db948b7cba45cba8bc67b75e746a16c
+last-reviewed: 2026-11-28
 ---
 # Module 6: Deploying to test and production (optional) {.unnumbered}
 

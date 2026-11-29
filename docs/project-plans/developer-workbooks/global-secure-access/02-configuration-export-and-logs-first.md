@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: b45fd2955a5c67a22a895809c517877e03dab4bf0bbf86992f7a8f069ec1b762
-last-reviewed: 2026-11-25
+reviewed-sha256: 8e17a695e37a95c318690e0fcea752111f5bfb53f9827a2314c602c74f68e2af
+last-reviewed: 2026-11-28
 ---
 # Chapter 02 — The Configuration Export and Logs First
 

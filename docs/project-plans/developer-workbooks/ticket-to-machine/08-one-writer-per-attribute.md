@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: aa4e24ee943c724fbb568453341c9f84e87c541994140edf4964dd88f885e84d
-last-reviewed: 2026-11-27
+reviewed-sha256: 2e771bba0e62bbc583d8022ef8df544c54303109928e3547bbbefb0a9dc46548
+last-reviewed: 2026-11-28
 ---
 # Chapter 08 — One Writer per Attribute
 

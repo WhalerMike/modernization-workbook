@@ -8,8 +8,8 @@ research-book: "Books 13, 15"
 series-order: 7
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 9c402845ac7cef21a4f457f89edbb49ad4aa47ebc2cf0aa41fa6d75415250caf
-last-reviewed: 2026-11-25
+reviewed-sha256: 5827da23a85da28e6763300c885eb1cd33297e9eee242e3226daaaf087abdf26
+last-reviewed: 2026-11-28
 ---
 # Ticket-to-Machine, Module 7: Evidence for the ISSO {.unnumbered}
 

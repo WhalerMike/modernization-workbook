@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 74d1c5bee1b3bc6f60d3450f03e30ef33bb915c1be8e665be9b7047ef8e25a5b
-last-reviewed: 2026-11-25
+reviewed-sha256: a34f41afa0512288740ac286cb440215ab391fcf61e042126b6db63d96c039ab
+last-reviewed: 2026-11-28
 ---
 # Chapter 05 — Rights Management and Message Encryption
 

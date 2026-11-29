@@ -11,7 +11,9 @@ lifecycle_review: 2027-05-01
 research-status: draft
 research-type: implementation guide
 research-book: "Book 10"
-review-status: pending
+review-status: approved
+reviewed-sha256: 272340e1404452b275c8416070b12c22a5e72b2c6236e56382038ec834320b37
+last-reviewed: 2026-11-28
 ---
 # GitHub Enterprise Server on Hyper-V: An Implementation Guide
 

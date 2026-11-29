@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 4bda74ed7a9aabd77c1f3f38f6fe8b6a83b856d4ce4357ee0a97361e29e64267
-last-reviewed: 2026-11-27
+reviewed-sha256: 11fc01fd9ec7a064587ed7a718d5dabcf78c1542d7164b52244e79a73fb9d2be
+last-reviewed: 2026-11-28
 ---
 # Chapter 10 — Drift and Evidence for the ISSO
 
