@@ -488,12 +488,12 @@ The source created a user account with a password typed at a prompt, and then sc
 - **A domain local group of the assessment hosts is the only retriever,** never a single computer account, so adding a host is a reviewed group change ([WD-160](../../about/decision-register.md#wd-160)). Learn recommends a security group of the hosts.[^c08-gmsa]
 - **AES256 only.** Learn says to always configure AES for managed service accounts.[^c08-gmsa-overview]
 - **Outbound-only.** The account holds no SPN, so it's created with `-RestrictToOutboundAuthenticationOnly`, the program's default for a no-SPN gMSA ([WD-154](../../about/decision-register.md#wd-154)).[^c08-gmsa]
-- **Created through the delegated right,** not by a Domain Admin: `DL-gMSA-Creators` holds the right on `<service-account-ou>`, and in production the pipeline runs the approved plan ([WD-154](../../about/decision-register.md#wd-154), [WD-163](../../about/decision-register.md#wd-163)).
+- **Kept in the Tier 0 OU,** not the service-account OU. The account and its group go in `<tier0-service-account-ou>` with the pipeline's own gMSA, where the pipeline has no permission, so a pipeline credential can't add a host that then retrieves this account's password. A Tier 0 administrator creates and changes them by hand, and the pipeline's plan refuses any write to them ([WD-187](../../about/decision-register.md#wd-187)).
 
 ```powershell
-New-ADGroup -Name "DL-gMSA-fmpassess-Hosts" -SamAccountName "DL-gMSA-fmpassess-Hosts" -GroupScope DomainLocal -Path "<groups-ou>"
+New-ADGroup -Name "DL-gMSA-fmpassess-Hosts" -SamAccountName "DL-gMSA-fmpassess-Hosts" -GroupScope DomainLocal -Path "<tier0-service-account-ou>"
 Add-ADGroupMember -Identity "DL-gMSA-fmpassess-Hosts" -Members "<assessment-host>$"
-New-ADServiceAccount -Name gmsa-fmpassess -DNSHostName gmsa-fmpassess.<domain-fqdn> -Path "<service-account-ou>" -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword "DL-gMSA-fmpassess-Hosts" -KerberosEncryptionType AES256
+New-ADServiceAccount -Name gmsa-fmpassess -DNSHostName gmsa-fmpassess.<domain-fqdn> -Path "<tier0-service-account-ou>" -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword "DL-gMSA-fmpassess-Hosts" -KerberosEncryptionType AES256
 ```
 
 A host picks up a new group membership after a restart,[^c08-containers] so restart each assessment host, then install and test the account on it, as [Appendix B](appendix-b-forest-assessment-module.md) does before scheduling the run. Its name, `gmsa-fmpassess`, follows the standard's naming rule ([WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173)); the source called it `svc-fmp-assess`.

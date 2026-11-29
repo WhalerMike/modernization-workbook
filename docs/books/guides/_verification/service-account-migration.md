@@ -338,3 +338,15 @@ Mike answered "Approve" to WD-185 on November 28, 2026 (PR #887). Sources read N
 | J-50 | `ActiveDirectoryAccessRule`'s object type is the schema GUID the rule applies to, its inherited object type the child class that can inherit it; `Descendents` covers the children and their descendants, not the object itself | Set it up once, step 5 | supported by the source | `sam-ad-ace` |
 | J-51 | The SPN right is the property write, because the validated write permits only SPNs compliant with the DNS host name | Set it up once, step 5 | supported by the source; that a service SPN falls outside it is the program's reading (as in the request pack's MR-17) | `sam-validated-spn` |
 | J-52 | The step 5 commands and their expected read-back | Set it up once, step 5 | not run: no test domain yet; *design guidance: run it in the test domain first* | — |
+
+## Revision 2026-11-29 — the pipeline's own account in a Tier 0 OU (WD-187)
+
+Mike chose "Paper + fix repo (Recommended)" on November 29, 2026 (WD-187). Sources read November 29, 2026.
+
+**What the search of current content found (origin/main, November 29, 2026).** Who does what said `gmsa-msapipe` "is itself a gMSA in the service-account OU"; Set it up once, step 4 created `DL-gMSA-msapipe-Hosts` without an OU, and step 5 moved every `DL-gMSA-*-Hosts` group from `<groups-ou>` into `<retriever-group-ou>`, the pipeline's own included. Book 02, Chapter 08 created `gmsa-fmpassess` in `<service-account-ou>` and its group in `<groups-ou>`; Module 15's Lab 2 created the pipeline's gMSA in the service-account OU. No page named a Tier 0 OU for service accounts, so `<tier0-service-account-ou>` is new here and the other pages link to WD-187. No page contradicts it beyond those placements, which this revision moves.
+
+| # | Change | Where | Verdict | Source |
+|---|---|---|---|---|
+| J-53 | The pipeline's gMSA, the assessment gMSA and their two host groups sit in `<tier0-service-account-ou>`, with no pipeline entry; a Tier 0 administrator changes them by hand | Placeholders; Who does what; Set it up once, steps 2, 4 and 5 | design guidance (WD-187) | decision register |
+| J-54 | The enterprise access model enforces the hierarchy "to prevent control of higher planes from lower planes", and Tier 0 becomes the control plane | Who does what | supported by the source | `sam-eam` |
+| J-55 | Step 5 moves only the applications' retriever groups, and the new read-back expects no pipeline entry in the Tier 0 OU and the four objects inside it | Set it up once, step 5 | not run: no test domain yet; *design guidance: run it in the test domain first* | — |

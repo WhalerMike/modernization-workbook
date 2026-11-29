@@ -163,8 +163,10 @@ function Get-NpiStdRequirement {
 function Import-NpiStdStandard {
     <#
     .SYNOPSIS
-        Reads the reviewed standard settings (domain, serviceAccountOu, groupOu) and returns them
-        with the file's SHA-256. A missing value throws: there is no default OU.
+        Reads the reviewed standard settings (domain, serviceAccountOu, groupOu, and the optional
+        tier0ServiceAccountOu that holds the pipeline's and the assessment account's own gMSAs and
+        groups, WD-187) and returns them with the file's SHA-256. A missing value throws: there is
+        no default OU.
     .EXAMPLE
         $std = Import-NpiStdStandard -Path tests/fixtures/ch12/standard.json
         $std.ServiceAccountOu
@@ -174,7 +176,8 @@ function Import-NpiStdStandard {
     if (-not (Test-Path -LiteralPath $Path)) { throw "Missing standard settings $Path." }
     $s = Get-Content -LiteralPath $Path -Raw | ConvertFrom-Json -AsHashtable
     foreach ($k in 'domain', 'serviceAccountOu', 'groupOu') { if (-not $s.ContainsKey($k) -or -not "$($s[$k])") { throw "$Path`: '$k' is required." } }
-    [pscustomobject]@{ Domain = "$($s.domain)"; ServiceAccountOu = "$($s.serviceAccountOu)"; GroupOu = "$($s.groupOu)"; Path = $Path; Sha256 = Get-NpiFileHash -Path $Path }
+    $tier0Ou = Get-NpiTier0Ou -Settings $s -Others @("$($s.serviceAccountOu)", "$($s.groupOu)") -Source $Path
+    [pscustomobject]@{ Domain = "$($s.domain)"; ServiceAccountOu = "$($s.serviceAccountOu)"; GroupOu = "$($s.groupOu)"; Tier0Ou = $tier0Ou; Path = $Path; Sha256 = Get-NpiFileHash -Path $Path }
 }
 
 function Import-NpiStdInput {
@@ -283,6 +286,8 @@ function Test-NpiStdRequest {
         elseif ($bare -cnotmatch '^[a-z0-9-]+$') { $why.Add('lowercase letters, digits and hyphens only (WD-173)') }
         elseif ($bare -match "^(?i)$prefix-$([regex]::Escape($app))-(.+)$" -and $Matches[1] -notmatch "^($roles)$") { $why.Add("role suffix '-$($Matches[1])' isn't one of $(($script:RoleSuffixes | ForEach-Object { "-$_" }) -join ', ') (WD-173)") }
         if ("$(Get-NpiStdProp $q 'requestKind' '')" -ne 'Change' -and $names.ContainsKey($name.ToLowerInvariant()) -and $names[$name.ToLowerInvariant()] -gt 1) { $why.Add('another request names the same account') }
+        # WD-187: the pipeline's and the assessment account's own gMSAs are Tier 0, changed by hand, never through a request.
+        $t0 = Test-NpiTier0Object -Value $name; if ($t0) { $why.Add($t0) }
         if ($why.Count) { & $add 'NPI-STD-03' 'Finding' "Name '$name' isn't to the standard (WD-159): $($why -join '; ')" }
 
         # NPI-STD-04 and 05: two owners and a federal-employee sponsor who isn't one of them (WD-164).
@@ -468,6 +473,7 @@ function Test-NpiStdReconciliation {
     $adNames = @{}
     $ouSuffix = ",$($Standard.ServiceAccountOu)"
     $groupSuffix = ",$($Standard.GroupOu)"
+    $tier0Ou = if ($Standard.PSObject.Properties['Tier0Ou']) { "$($Standard.Tier0Ou)" } else { '' }
     foreach ($a in @($Ad | Sort-Object { "$(Get-NpiStdProp $_ 'name' '')" })) {
         $name = "$(Get-NpiStdProp $a 'name' '')"; $key = $name.ToLowerInvariant(); $adNames[$key] = $true
         $cls = "$(Get-NpiStdProp $a 'objectClass' '')"
@@ -489,9 +495,14 @@ function Test-NpiStdReconciliation {
 
         $ret = @(Get-NpiStdProp $a 'PrincipalsAllowedToRetrieveManagedPassword' @() | Where-Object { $_ } | ForEach-Object { "$_" })
         $wantGroup = if ($r -and "$($r.AppShortName)") { Get-NpiStdRetrieverGroupDn -AppShortName "$($r.AppShortName)" -GroupOu $Standard.GroupOu } else { '' }
-        $retOk = $ret.Count -eq 1 -and (Get-NpiStdCn $ret[0]) -like 'DL-gMSA-*-Hosts' -and $ret[0].EndsWith($groupSuffix, [StringComparison]::OrdinalIgnoreCase) -and (-not $wantGroup -or $ret[0] -ieq $wantGroup)
+        # WD-187: a Tier 0 account (the pipeline's or the assessment account's own) keeps its group in the Tier 0 OU, never in the OU the pipeline writes.
+        $isTier0 = [bool](Test-NpiTier0Object -Value $name)
+        $retOk = $ret.Count -eq 1 -and (Get-NpiStdCn $ret[0]) -like 'DL-gMSA-*-Hosts' -and (-not $wantGroup -or $ret[0] -ieq $wantGroup)
+        if ($retOk -and $isTier0) { $retOk = -not $ret[0].EndsWith($groupSuffix, [StringComparison]::OrdinalIgnoreCase) -and (-not $tier0Ou -or $ret[0].EndsWith(",$tier0Ou", [StringComparison]::OrdinalIgnoreCase)) }
+        elseif ($retOk) { $retOk = $ret[0].EndsWith($groupSuffix, [StringComparison]::OrdinalIgnoreCase) }
+        if ($type -eq 'gMSA' -and -not $retOk -and $isTier0) { $f.Add((New-NpiFinding 'NPI-STD-12' 'Finding' $name $lbl "Retrievers ($(if ($ret.Count) { $ret -join '; ' } else { 'none' })) aren't one DL-gMSA-<name>-Hosts group in the Tier 0 OU$(if ($tier0Ou) { " ($tier0Ou)" }): in an OU the pipeline writes, the pipeline could add a host that then retrieves this account's password (WD-187)")) }
         # WD-160 is a gMSA rule: a dMSA learns its hosts during the migration (Learn), as Chapter 06 says.
-        if ($type -eq 'gMSA' -and -not $retOk) { $f.Add((New-NpiFinding 'NPI-STD-12' 'Finding' $name $lbl "Retrievers ($(if ($ret.Count) { $ret -join '; ' } else { 'none' })) aren't the one domain local group $(if ($wantGroup) { $wantGroup } else { 'DL-gMSA-<app>-Hosts' }) (WD-160)")) }
+        elseif ($type -eq 'gMSA' -and -not $retOk) { $f.Add((New-NpiFinding 'NPI-STD-12' 'Finding' $name $lbl "Retrievers ($(if ($ret.Count) { $ret -join '; ' } else { 'none' })) aren't the one domain local group $(if ($wantGroup) { $wantGroup } else { 'DL-gMSA-<app>-Hosts' }) (WD-160)")) }
 
         $interval = Get-NpiStdProp $a 'msDS-ManagedPasswordInterval'
         if ("$interval" -ne "$($script:PasswordIntervalDays)") { $f.Add((New-NpiFinding 'NPI-STD-13' 'Warn' $name $lbl "Password interval $(if ($null -ne $interval) { "$interval days" } else { 'not read' }), not $($script:PasswordIntervalDays): it can be set only at creation (Learn), so recreating the account is the fix")) }
@@ -511,7 +522,11 @@ function Test-NpiStdReconciliation {
         if ($priv.Count) { $f.Add((New-NpiFinding 'NPI-STD-16' 'Finding' $name $lbl "Member of $($priv -join ', '): remove it and grant only the rights its service needs (Learn); Chapter 07's privileged hand-off")) }
 
         $inOu = $dn.EndsWith($ouSuffix, [StringComparison]::OrdinalIgnoreCase)
-        if (-not $inOu) { $f.Add((New-NpiFinding 'NPI-STD-17' 'Finding' $name $lbl "Not in the service-account OU ($($Standard.ServiceAccountOu)): $dn (WD-161)")) }
+        $inTier0 = $tier0Ou -and $dn.EndsWith(",$tier0Ou", [StringComparison]::OrdinalIgnoreCase)
+        # WD-187: the Tier 0 accounts live in the Tier 0 OU, where the pipeline has no permission; nothing else does.
+        if ($isTier0 -and ($inOu -or ($tier0Ou -and -not $inTier0))) { $f.Add((New-NpiFinding 'NPI-STD-17' 'Finding' $name $lbl "A Tier 0 account outside the Tier 0 OU$(if ($tier0Ou) { " ($tier0Ou)" }): $dn. A Tier 0 administrator moves it there by hand (WD-187)")) }
+        elseif ($inTier0 -and -not $isTier0) { $f.Add((New-NpiFinding 'NPI-STD-17' 'Finding' $name $lbl "In the Tier 0 OU ($tier0Ou), which holds only the pipeline's and the assessment account's own gMSAs and groups: $dn (WD-187)")) }
+        elseif (-not $inOu -and -not $isTier0) { $f.Add((New-NpiFinding 'NPI-STD-17' 'Finding' $name $lbl "Not in the service-account OU ($($Standard.ServiceAccountOu)): $dn (WD-161)")) }
 
         $requestId = if ($r) { "$($r.RequestId)" } else { '' }
         if (-not $requestId) { $f.Add((New-NpiFinding 'NPI-STD-18' 'Finding' $name $lbl 'Unexplained: no approved request in the register for an account that exists in AD. Drift (Book 13, Chapter 04): find the change that made it, or open a request')) }

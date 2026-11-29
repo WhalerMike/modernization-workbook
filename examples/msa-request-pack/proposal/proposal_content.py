@@ -14,7 +14,7 @@ SUBTITLE = "Group and delegated managed service accounts for <agency>: the decid
 AUDIENCE = "For the authorizing official and the change advisory board; the technical appendix is for the engineers who run it."
 STATUS = ("Neutral template from the Federal Modernization Workbook. Every <placeholder> is filled inside the agency, "
           "with the agency's tools, from the Day 2 evidence; nothing filled in goes back to the public workbook. The design is "
-          "the program's (decision register WD-123 to WD-176, and WD-185), not a federal requirement. Where it says a step supports a "
+          "the program's (decision register WD-123 to WD-176, WD-185 and WD-187), not a federal requirement. Where it says a step supports a "
           "control, the assessor decides.")
 
 GUIDE = "https://whalermike.github.io/modernization-workbook/docs/books/guides/service-account-migration.html"
@@ -40,7 +40,7 @@ SOURCES = [
     (15, "FedRAMP, \"Key Security Indicators,\" FedRAMP Consolidated Rules for 2026, https://www.fedramp.gov/2026/reference/key-security-indicators/"),
     (16, "Federal Modernization Workbook, Service Accounts guide: the managed service account standard, its settings, steps S1 to S11, enforcement, the change-safety rings and Dangers, " + GUIDE + "#msa-standard"),
     (17, "Federal Modernization Workbook, Requesting a Managed Service Account (the request pack: forms, checker and tags), " + PACK_GUIDE),
-    (18, "Federal Modernization Workbook, decision register, WD-123 to WD-176 and WD-185, " + REGISTER),
+    (18, "Federal Modernization Workbook, decision register, WD-123 to WD-176, WD-185 and WD-187, " + REGISTER),
     (19, "Federal Modernization Workbook, Book 13, Appendix A: controls behind service accounts and other non-person identities, https://whalermike.github.io/modernization-workbook/docs/books/b13-governance/appendix-a-requirements-mapping.html#controls-behind-service-accounts-and-other-non-person-identities"),
     (20, "Federal Modernization Workbook, Non-Person Identity learning path, Module 15: Your first gMSA, https://whalermike.github.io/modernization-workbook/docs/training/non-person-identity/15-your-first-gmsa.html"),
 ]
@@ -68,6 +68,7 @@ DECISIONS = [
     ("WD-162", "Who approves", "SailPoint approves every request, created, changed or retired, whatever the risk tier; requests come in through the agency's system access management tool; ServiceNow records the change and never approves"),
     ("WD-163", "Who writes", "After approval and the change record, a pipeline runs the kit's hashed Chapter 06 plan as gmsa-msapipe, with only delegated rights on the OU; the authorizing official accepts it as an autonomous class; a person runs the dMSA steps, host uninstalls and every delete"),
     ("WD-185", "Change rights and taken names", "For a gMSA's change request, gmsa-msapipe writes member on the groups in a retriever-group OU that holds only DL-gMSA-<app>-Hosts groups, and servicePrincipalName and description on the gMSAs in <service-account-ou>; a dMSA's changes stay with a person; when the standard's name is taken, the system's short name on its record changes, never a number"),
+    ("WD-187", "The pipeline's own accounts", "gmsa-msapipe, the assessment gMSA gmsa-fmpassess and their DL-gMSA-msapipe-Hosts and DL-gMSA-fmpassess-Hosts groups live in <tier0-service-account-ou>, where the pipeline has no permission, so it can't add a host that then reads its own password; a Tier 0 administrator changes them by hand, and the kit refuses any write to them"),
     ("WD-168", "No hand writes in production", "Every production write goes through the approved Chapter 06 plan, the smoke-test account included; a superseded account is disabled and moved to the holding OU in the same plan"),
     ("WD-164", "Owners", "Two named technical owners and a sponsor who is a federal employee mastered in HR"),
     ("WD-165", "End date for an account that stays", "Accepted by the authorizing official, recorded by program D08, never later than program G5 (AD retired) or the Kerberos island's end of life"),
@@ -169,7 +170,7 @@ PREREQS = [
     ("Domain controllers for gMSA", "The KDS procedure runs on Windows Server 2012 or later domain controllers; the agency baseline is assumed to be Windows Server 2016 with Windows Server 2019 as the minimum, which meets it", "[5] [16]", "<dc-os-summary>"),
     ("Domain controllers for dMSA", "At least one Windows Server 2025 domain controller, discoverable by the hosts; extending the schema isn't enough; every host that uses the account on Windows Server 2025; the August 2025 update on every 2025 domain controller", "[8] [9] [13]", "<ws2025-dc-count> Windows Server 2025 domain controller(s)"),
     ("Functional level", "Learn names no functional level for dMSA; recorded for the record", "[16]", "Forest <forest-functional-level>; domain <domain-functional-level>"),
-    ("OUs and groups", "<service-account-ou>, <holding-ou>, <retriever-group-ou> holding only the retriever groups, DL-gMSA-Creators with the create right delegated on the OU; gmsa-msapipe created once by hand, with its three change rights", "[16] (WD-161, WD-185)", "<service-account-ou-status>"),
+    ("OUs and groups", "<service-account-ou>, <holding-ou>, <retriever-group-ou> holding only the retriever groups, DL-gMSA-Creators with the create right delegated on the OU; gmsa-msapipe created once by hand in <tier0-service-account-ou> with its own host group, with its three change rights and no permission on that OU", "[16] (WD-161, WD-185, WD-187)", "<service-account-ou-status>"),
     ("Cloud", "GCC Moderate only: the Entra side runs in the agency's Microsoft 365 GCC tenant", "(WD-176)", "<agency> tenant: GCC"),
     ("Tags in Entra", "Custom security attributes treated as unavailable in GCC until a tenant check confirms them; the fallback carries the tags", "[17] (WD-176)", "<csa-tenant-check>"),
     ("SailPoint and ServiceNow", "SailPoint's AD source scoped to <service-account-ou>; the request form, workflow and change-model fields configured", "[16] (WD-174)", "<enforcement-status>"),
@@ -191,7 +192,7 @@ OPEN_ITEMS = [
 DECISIONS_REQUESTED = [
     ("Authorizing official", "Accept the pipeline, gmsa-msapipe running the approved Chapter 06 plan, as an autonomous class (WD-163), with its own owners and certification."),
     ("Authorizing official", "Accept the design for production at <agency>: gMSAs now, dMSAs when the domain controllers reach Windows Server 2025."),
-    ("Change advisory board", "Approve the one-time setup as a standard change: <service-account-ou>, <holding-ou>, <retriever-group-ou>, DL-gMSA-Creators and its delegated right, gmsa-msapipe and its three change rights (WD-185), and the KDS root key if the forest has none."),
+    ("Change advisory board", "Approve the one-time setup as a standard change: <service-account-ou>, <holding-ou>, <retriever-group-ou>, DL-gMSA-Creators and its delegated right, gmsa-msapipe and its three change rights (WD-185), <tier0-service-account-ou> for the pipeline's and the assessment account's own gMSAs and groups (WD-187), and the KDS root key if the forest has none."),
     ("Change advisory board", "Approve the pilot: <pilot-workload> on <pilot-hosts>, with a 30-day parallel run and the backout triggers below (WD-124, WD-150)."),
     ("Both", "Agree the first wave, <first-wave-systems>, to follow a clean pilot."),
 ]
@@ -222,6 +223,7 @@ PLACEHOLDERS = [
     ("<holding-ou>", "The OU for disabled service accounts", "The setup change"),
     ("<groups-ou>", "The OU for DL-gMSA-Creators and the standard's other groups", "The setup change"),
     ("<retriever-group-ou>", "The OU that holds only the DL-gMSA-<app>-Hosts retriever groups (WD-185)", "The setup change"),
+    ("<tier0-service-account-ou>", "The Tier 0 OU for the pipeline's and the assessment account's own gMSAs and groups, where the pipeline has no permission (WD-187)", "The setup change"),
     ("<pilot-workload>", "The pilot's system and workload", "The application owner"),
     ("<pilot-hosts>", "The pilot's hosts", "The application owner; Day 2 step R4"),
     ("<first-wave-systems>", "The systems in the first wave", "The application owners"),
@@ -243,7 +245,7 @@ TECH_SETTINGS = [
     ("Tags", "SystemId, Owner1, Owner2, Sponsor, Environment, Tier, EntraTarget, with the request and change numbers, as key=value pairs in the description (WD-175)"),
     ("Logon rights", "Log on as a service or as a batch job only; deny Remote Desktop and local sign-in; all by Group Policy (WD-173)"),
     ("dMSA", "Domain Admins only; DelegatedMSAEnabled set by Group Policy; the August 2025 update on every Windows Server 2025 domain controller (WD-154, WD-173) [8] [13]"),
-    ("Pipeline rights", "gmsa-msapipe: member of DL-gMSA-Creators, write msDS-GroupMSAMembership on the accounts it creates, disable accounts and move them to <holding-ou> (WD-163); for a gMSA's change, write member on the groups in <retriever-group-ou> and servicePrincipalName and description on the gMSAs in <service-account-ou> (WD-185); nothing else"),
+    ("Pipeline rights", "gmsa-msapipe: member of DL-gMSA-Creators, write msDS-GroupMSAMembership on the accounts it creates, disable accounts and move them to <holding-ou> (WD-163); for a gMSA's change, write member on the groups in <retriever-group-ou> and servicePrincipalName and description on the gMSAs in <service-account-ou> (WD-185); nothing in <tier0-service-account-ou>, which holds its own account and group (WD-187); nothing else"),
 ]
 TECH_COMMAND = ("New-ADServiceAccount -Name gmsa-<app> -DNSHostName gmsa-<app>.<domain-fqdn> -Path \"<service-account-ou>\" "
                 "-RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 "
@@ -274,7 +276,7 @@ SLIDES = [
      "notes": "Here are the decisions. The authorizing official accepts the pipeline as an autonomous class, which decision WD-163 requires, and accepts the design for production. The change advisory board approves the one-time setup as a standard change and approves the pilot, with a 30-day parallel run and the backout triggers the program already set. Then both agree the first wave, after a clean pilot."},
     {"title": "The design is already decided",
      "table": (["Decision", "In short"], [(d[0] + " " + d[1], d[2]) for d in DECISIONS if d[0] in ("WD-159", "WD-160", "WD-161", "WD-162", "WD-163", "WD-164", "WD-166", "WD-167")]),
-     "notes": "None of this is new design. The program settled it in the decision register: the names, the host group that may retrieve each password, the dedicated OU, SailPoint as the only approver, the pipeline as the only writer for a gMSA, two owners and a federal sponsor, the attestation cadence, and the 90 days a disabled account waits before it's deleted. The full table, with every decision from WD-123 to WD-176 and WD-185, is in the proposal document."},
+     "notes": "None of this is new design. The program settled it in the decision register: the names, the host group that may retrieve each password, the dedicated OU, SailPoint as the only approver, the pipeline as the only writer for a gMSA, two owners and a federal sponsor, the attestation cadence, and the 90 days a disabled account waits before it's deleted. The full table, with every decision from WD-123 to WD-176, WD-185 and WD-187, is in the proposal document."},
     {"title": "How a request flows",
      "bullets": [
          "1. Request: the owner asks in the agency's system access management tool; the form's checks refuse a broken request.",

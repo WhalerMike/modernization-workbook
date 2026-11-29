@@ -55,9 +55,9 @@ By the end of this module you can:
 Read the standard's [Set it up once](../../books/guides/service-account-migration.md#msa-standard-setup), then the guide's [A2](../../books/guides/service-account-migration.md#migration-a) for the key. The order matters:
 
 1. **The KDS root key.** One per forest. A Domain Admin or Enterprise Admin creates it on a domain controller with `Add-KdsRootKey -EffectiveImmediately`, confirms it with the KDS service's Event ID 4004, and then waits: domain controllers wait up to 10 hours from its creation before they allow a gMSA to be created, so that the key replicates first. Learn's KDS page offers a key backdated 10 hours (`-EffectiveTime ((get-date).addhours(-10))`) only for a test environment with one domain controller; never use it in production. Create only one: Learn says more than one makes gMSAs fail after a password rotation.
-2. **The OUs.** `<service-account-ou>` for managed service accounts, `<holding-ou>` for the disabled ones a migration retires, and `<retriever-group-ou>` for the `DL-gMSA-<app>-Hosts` retriever groups and nothing else, so the pipeline's change right on group membership reaches only them ([WD-185](../../about/decision-register.md#wd-185)).
+2. **The OUs.** `<service-account-ou>` for managed service accounts, `<holding-ou>` for the disabled ones a migration retires, `<retriever-group-ou>` for the applications' `DL-gMSA-<app>-Hosts` retriever groups and nothing else, so the pipeline's change right on group membership reaches only them ([WD-185](../../about/decision-register.md#wd-185)), and `<tier0-service-account-ou>` for the pipeline's own gMSA and group, where the pipeline has no permission ([WD-187](../../about/decision-register.md#wd-187)).
 3. **`DL-gMSA-Creators` and its right.** A Domain Admin creates the group and delegates the right to create `msDS-GroupManagedServiceAccount` objects on `<service-account-ou>` with `dsacls`, because Learn names the right but gives no delegation command *(design guidance: run it in the test domain first, then check it)*. Its only member is the pipeline's gMSA ([WD-163](../../about/decision-register.md#wd-163)).
-4. **The pipeline's gMSA, `gmsa-msapipe`.** Created by hand once, by the standard, with its own `DL-gMSA-msapipe-Hosts` group of the pipeline's runner hosts, then added to `DL-gMSA-Creators`. Every gMSA after it is created by the pipeline through Chapter 06's approved plan.
+4. **The pipeline's gMSA, `gmsa-msapipe`.** Created by hand once, by the standard, with its own `DL-gMSA-msapipe-Hosts` group of the pipeline's runner hosts, both in `<tier0-service-account-ou>`, then added to `DL-gMSA-Creators`. If its group sat in `<retriever-group-ou>`, the pipeline could add a computer to it, and that computer could then read the pipeline's own password ([WD-187](../../about/decision-register.md#wd-187)). Every gMSA after it is created by the pipeline through Chapter 06's approved plan.
 
 Notice who does what: a person with Domain Admins does the setup once; after that, nobody needs Domain Admins to create a gMSA.
 
@@ -352,14 +352,15 @@ Get-KdsRootKey | Test-KdsRootKey
 New-ADOrganizationalUnit -Name "Service Accounts" -Path "<domain-dn>"
 New-ADOrganizationalUnit -Name "Disabled Service Accounts" -Path "<domain-dn>"
 New-ADOrganizationalUnit -Name "gMSA Retriever Groups" -Path "<domain-dn>"
+New-ADOrganizationalUnit -Name "Tier 0 Service Accounts" -Path "<domain-dn>"
 
 New-ADGroup -Name "DL-gMSA-Creators" -SamAccountName "DL-gMSA-Creators" -GroupScope DomainLocal -Path "<groups-ou>"
 dsacls "OU=Service Accounts,<domain-dn>" /G "<DOMAIN>\DL-gMSA-Creators:CC;msDS-GroupManagedServiceAccount"
 dsacls "OU=Service Accounts,<domain-dn>" | Select-String "DL-gMSA-Creators"
 
-New-ADGroup -Name "DL-gMSA-msapipe-Hosts" -SamAccountName "DL-gMSA-msapipe-Hosts" -GroupScope DomainLocal -Path "<groups-ou>"
+New-ADGroup -Name "DL-gMSA-msapipe-Hosts" -SamAccountName "DL-gMSA-msapipe-Hosts" -GroupScope DomainLocal -Path "OU=Tier 0 Service Accounts,<domain-dn>"
 Add-ADGroupMember -Identity "DL-gMSA-msapipe-Hosts" -Members "<runner-host>$"
-New-ADServiceAccount -Name gmsa-msapipe -DNSHostName gmsa-msapipe.<domain-fqdn> -Path "OU=Service Accounts,<domain-dn>" -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword "DL-gMSA-msapipe-Hosts" -KerberosEncryptionType AES256
+New-ADServiceAccount -Name gmsa-msapipe -DNSHostName gmsa-msapipe.<domain-fqdn> -Path "OU=Tier 0 Service Accounts,<domain-dn>" -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword "DL-gMSA-msapipe-Hosts" -KerberosEncryptionType AES256
 Add-ADGroupMember -Identity "DL-gMSA-Creators" -Members "gmsa-msapipe$"
 
 New-ADGroup -Name "DL-gMSA-timesheet-Hosts" -SamAccountName "DL-gMSA-timesheet-Hosts" -GroupScope DomainLocal -Path "OU=gMSA Retriever Groups,<domain-dn>"
@@ -401,6 +402,7 @@ Run `Add-KdsRootKey` only if the first command returned nothing: one key per for
 New-ADOrganizationalUnit -Name "Service Accounts" -Path "<domain-dn>"
 New-ADOrganizationalUnit -Name "Disabled Service Accounts" -Path "<domain-dn>"
 New-ADOrganizationalUnit -Name "gMSA Retriever Groups" -Path "<domain-dn>"
+New-ADOrganizationalUnit -Name "Tier 0 Service Accounts" -Path "<domain-dn>"
 ```
 
 **Step 3: `DL-gMSA-Creators` and its delegated right.**
@@ -416,9 +418,9 @@ dsacls "OU=Service Accounts,<domain-dn>" | Select-String "DL-gMSA-Creators"
 **Step 4: The pipeline's gMSA.**
 
 ```powershell
-New-ADGroup -Name "DL-gMSA-msapipe-Hosts" -SamAccountName "DL-gMSA-msapipe-Hosts" -GroupScope DomainLocal -Path "<groups-ou>"
+New-ADGroup -Name "DL-gMSA-msapipe-Hosts" -SamAccountName "DL-gMSA-msapipe-Hosts" -GroupScope DomainLocal -Path "OU=Tier 0 Service Accounts,<domain-dn>"
 Add-ADGroupMember -Identity "DL-gMSA-msapipe-Hosts" -Members "<runner-host>$"
-New-ADServiceAccount -Name gmsa-msapipe -DNSHostName gmsa-msapipe.<domain-fqdn> -Path "OU=Service Accounts,<domain-dn>" -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword "DL-gMSA-msapipe-Hosts" -KerberosEncryptionType AES256
+New-ADServiceAccount -Name gmsa-msapipe -DNSHostName gmsa-msapipe.<domain-fqdn> -Path "OU=Tier 0 Service Accounts,<domain-dn>" -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword "DL-gMSA-msapipe-Hosts" -KerberosEncryptionType AES256
 Add-ADGroupMember -Identity "DL-gMSA-Creators" -Members "gmsa-msapipe$"
 ```
 
