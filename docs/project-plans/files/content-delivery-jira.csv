@@ -43,7 +43,7 @@ Duration 5 working days · wk 5–6 · total float 0 · predecessors: D-C2
 Source: https://whalermike.github.io/modernization-workbook/docs/books/guides/dp-consolidation-implementation.html#step-2",fmw,fmw-content-delivery,fmw-id-c1.1,task,owner-budget-officer,critical-path,2027-02-04,2027-02-10,14,,
 14,Task,11,CG1 Gate 1 — Funding decision recorded,"CG1 · Gate · owner or approver: Executive sponsor and CIO
 Duration 0 working days · end of wk 6 · total float 0 · predecessors: C1.1
-Criteria: Option chosen with the decision table and worksheet as its evidence; budget submission revised; target DP count and fiscal year recorded; the decision filed in the program's decision register
+Criteria: Option chosen with the decision table and worksheet as its evidence; budget submission revised; target DP count and fiscal year recorded; the decision filed in the agency's decision register
 Source: https://whalermike.github.io/modernization-workbook/docs/books/guides/dp-consolidation-implementation.html#step-2",fmw,fmw-content-delivery,fmw-id-cg1,gate,owner-executive-sponsor-and-cio,critical-path,2027-02-11,2027-02-10,15,18,
 15,Task,11,"C1.2 Stage 1: Lab 2 run end to end in a test hierarchy, every change applied and then backed out from its plan.csv","C1.2 · Task · owner or approver: Configuration Manager team
 Duration 15 working days · wk 6–9 · total float 15 d · predecessors: CG1

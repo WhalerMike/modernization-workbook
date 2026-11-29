@@ -92,7 +92,7 @@ tasks:
   - {id: C1.1, phase: 1, name: "Budget submission revised to the chosen option, the worked case's planning assumptions replaced by Phase 0 data, and its consistency with Intune-first stated", dur: 5, after: [D-C2], owner: "Budget officer",
      source: "../books/guides/dp-consolidation-implementation.md#step-2"}
   - {id: CG1, kind: gate, phase: 1, name: "Gate 1 — Funding decision recorded", after: [C1.1], owner: "Executive sponsor and CIO",
-     criteria: "Option chosen with the decision table and worksheet as its evidence; budget submission revised; target DP count and fiscal year recorded; the decision filed in the program's decision register",
+     criteria: "Option chosen with the decision table and worksheet as its evidence; budget submission revised; target DP count and fiscal year recorded; the decision filed in the agency's decision register",
      source: "../books/guides/dp-consolidation-implementation.md#step-2"}
   # ------------------------------------------------- Stage 1: the test hierarchy
   - {id: C1.2, phase: 1, name: "Stage 1: Lab 2 run end to end in a test hierarchy, every change applied and then backed out from its plan.csv", dur: 15, after: [CG1], owner: "Configuration Manager team",

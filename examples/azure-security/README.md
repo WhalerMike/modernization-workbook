@@ -40,7 +40,7 @@ tests/fixtures/settings.lab.json   Lab 1's settings
 | `private` | 7, 8 | Central `privatelink` zones linked to the hub; zone groups; public access on resources with private endpoints; vaults on RBAC with purge protection, a closed firewall, a private endpoint and AuditEvent | AZS-PL-01 to 06, AZS-KV-01 to 06 |
 | `policy` | 9 | The security initiative and its enforce-by date, `notScopes`, exemptions with no expiry, expired or due soon, compliance by assignment | AZS-POL-01 to 06 |
 
-`config/rules.json` gives each rule's source: a Microsoft Learn statement (with the guide's footnote key) or the program's design guidance.
+`config/rules.json` gives each rule's source: a Microsoft Learn statement (with the guide's footnote key) or the workbook's design guidance, which the agency adopts or changes.
 
 ## Lab 1: fixtures, no subscription
 

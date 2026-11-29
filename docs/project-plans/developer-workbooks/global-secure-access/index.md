@@ -50,7 +50,7 @@ This workbook is that software, in the repository's [`examples/global-secure-acc
 | Federal requirements and evidence | What each output proves, the SP 800-53 controls it supports and the KSIs it aligns to |
 | Dangers and checklist | What breaks in production, the guard for it, and what a reviewer checks |
 
-*Design guidance* in this workbook is the program's position, not a vendor statement.
+*Design guidance* in this workbook is the workbook's recommendation, which the agency adopts or changes, not a vendor statement.
 
 ## Chapters
 

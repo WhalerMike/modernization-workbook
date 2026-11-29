@@ -99,7 +99,7 @@ function Test-NpiDeploySettings {
     if (-not $owner) { $p.Add('pilot.ownerUpn: missing; name the pilot application''s owner, who approves its parallel run and the day-31 disable') }
     elseif (-not $AllowPlaceholders -and $owner -notmatch '^[^@\s]+@[^@\s]+\.[^@\s]+$') { $p.Add("pilot.ownerUpn: '$owner' isn't a user principal name") }
     elseif ($owner -in @(@($Settings.operators) | ForEach-Object { "$($_.upn)" })) { $p.Add("pilot.ownerUpn: $owner is an operator; the application owner approves, an operator applies") }
-    # The smoke-test gMSA follows the program's standard (WD-159, WD-160) and is created through a Chapter 06 plan approved by its SailPoint request (WD-168).
+    # The smoke-test gMSA follows the workbook's recommended standard (WD-159, WD-160) and is created through a Chapter 06 plan approved by its SailPoint request (WD-168).
     $ad = if ($Settings.ad -is [Collections.IDictionary]) { $Settings.ad } else { @{} }
     if (-not $AllowPlaceholders) {
         if ("$($ad['gmsaName'])" -cnotmatch '^gmsa-[a-z0-9-]{1,10}$') { $p.Add("ad.gmsaName: '$($ad['gmsaName'])' isn't gmsa-<app> in lowercase, 15 characters or fewer (WD-159)") }

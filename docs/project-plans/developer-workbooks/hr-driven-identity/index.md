@@ -70,7 +70,7 @@ The target estate is Microsoft 365 GCC (Moderate) with commercial Azure. GCC use
 
 Chapter 08 is built differently: it is a runbook, not a gate, so it has no labs. It takes the code from the seven chapters to a live test environment and then to production, every step a command block or an exact admin center path, with its outputs shown from fixture mode and its live results written as expectations.
 
-*Design guidance* in this workbook is marked as such: it is the program's position, not a vendor statement. Preview and beta features carry their stage wherever they appear. None of the chapters pins a Microsoft sample under `examples/third_party`: Learn's procedures for these features are portal steps and request examples, which the chapters cite and the code follows, rather than runnable samples to keep.
+*Design guidance* in this workbook is marked as such: it is the workbook's recommendation, which the agency adopts or changes, not a vendor statement. Preview and beta features carry their stage wherever they appear. None of the chapters pins a Microsoft sample under `examples/third_party`: Learn's procedures for these features are portal steps and request examples, which the chapters cite and the code follows, rather than runnable samples to keep.
 
 ## Chapters
 

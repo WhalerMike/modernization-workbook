@@ -8,5 +8,5 @@ MAN-LINK   Manual      Portal: remove link 55555555-5555-4555-8555-000000000024 
 MAN-GROUPS Manual      Portal: remove the ring's groups from the traffic profiles' user and group assignments
 MAN-VPN    Manual      Agency change: restore the VPN route for the affected applications
 
-Plan SHA-256: 1c2f708df47c2d09602aab1df81b0e7ed12615a18465f0fa6448e446d69fd897
+Plan SHA-256: ea01da1dc06a82df8cd9980c770d0a73d8373398b7786bb37c49af66b051f940
 Dry run: nothing changed.

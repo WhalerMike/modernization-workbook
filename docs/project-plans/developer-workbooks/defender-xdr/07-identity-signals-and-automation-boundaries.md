@@ -73,7 +73,7 @@ Each row is pinned by a test in `tests/Checks.Tests.ps1`, *Chapter 07*.
 
 ::: {.callout-important}
 ## Illustrative code
-The two exports are files the operator makes from **Settings** > **Endpoints** > **Device groups** and **Settings** > **Microsoft Defender XDR** > **Automated response**, in the columns of `templates/`. The ladder's mapping is the program's design, and the authorizing official's attack disruption decision comes first (Book 12, Chapter 11).
+The two exports are files the operator makes from **Settings** > **Endpoints** > **Device groups** and **Settings** > **Microsoft Defender XDR** > **Automated response**, in the columns of `templates/`. The ladder's mapping is the workbook's recommendation, and the authorizing official's attack disruption decision comes first (Book 12, Chapter 11).
 :::
 
 ## Lab 1: fixtures, no tenant

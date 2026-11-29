@@ -10,11 +10,12 @@ an agency, a server, a tenant or a person: the angle-bracket placeholders are fi
 from __future__ import annotations
 
 TITLE = "Managed Service Account Production Proposal"
-SUBTITLE = "Group and delegated managed service accounts for <agency>: the decided design, how it runs, and the decisions requested"
+SUBTITLE = "Group and delegated managed service accounts for <agency>: the workbook's recommended design, how it runs, and the decisions requested"
 AUDIENCE = "For the authorizing official and the change advisory board; the technical appendix is for the engineers who run it."
 STATUS = ("Neutral template from the Federal Modernization Workbook. Every <placeholder> is filled inside the agency, "
           "with the agency's tools, from the Day 2 evidence; nothing filled in goes back to the public workbook. The design is "
-          "the program's (decision register WD-123 to WD-176, WD-185, WD-187 and WD-188), not a federal requirement. Where it says a step supports a "
+          "the workbook's recommendation (decision register WD-123 to WD-176, WD-185, WD-187 and WD-188), not a federal requirement; "
+          "the agency confirms or changes each part. Where it says a step supports a "
           "control, the assessor decides.")
 
 GUIDE = "https://whalermike.github.io/modernization-workbook/docs/books/guides/service-account-migration.html"
@@ -47,18 +48,18 @@ SOURCES = [
 
 SUMMARY = [
     "<agency> runs services on user accounts: passwords that people set and rarely change, SPNs spread across accounts nobody owns, and NTLM where Kerberos should be [1] [16]. Windows Server can manage the password instead: a group managed service account (gMSA) on any supported domain controller, and a delegated managed service account (dMSA) once a Windows Server 2025 domain controller is in the domain [3] [9].",
-    "The program has already decided how every managed service account is named, approved, created, watched, attested and retired (WD-159 to WD-176) [18]. This proposal asks the authorizing official and the change advisory board to accept that design for production at <agency>: gMSAs now, created by a pipeline from an approved, hashed plan; dMSAs when the domain controllers reach Windows Server 2025; one pilot workload first.",
+    "The workbook recommends how every managed service account is named, approved, created, watched, attested and retired (WD-159 to WD-176), and its decision register gives the reasons and the options for each [18]. This proposal asks the authorizing official and the change advisory board to accept that design, with any changes the agency makes, for production at <agency>: gMSAs now, created by a pipeline from an approved, hashed plan; dMSAs when the domain controllers reach Windows Server 2025; one pilot workload first.",
 ]
 
 PROBLEM = [
     ("Static passwords", "A user account used as a service has a password a person set, often never expiring, kept in service configurations and in people's memory. A gMSA's or dMSA's password is generated and rotated by Active Directory and no person knows it [3] [16]."),
     ("SPN sprawl", "SPNs sit on whatever account a service once ran as. An SPN can be on only one account; a missing or misplaced one breaks Kerberos or drops the service to NTLM [12] [16]."),
-    ("NTLM", "Services that fall back to NTLM keep a protocol the program is retiring: after its own backstop of April 1, 2027, an account kept in AD authenticates with Kerberos only (WD-027) [16] [18]."),
+    ("NTLM", "Services that fall back to NTLM keep a protocol the agency is retiring: after the workbook's recommended backstop of April 1, 2027, an account kept in AD authenticates with Kerberos only (WD-027) [16] [18]."),
     ("No owners", "Many service accounts have no named owner, so nobody certifies them and nobody can say whether they're still needed. Every non-person identity needs two named technical owners and a federal sponsor (WD-164) [18]."),
     ("Privilege", "Service accounts end up in privileged groups. Learn says they shouldn't be, and that each service should have its own account [2]."),
 ]
 
-# (WD id, topic, the decision in short). Checked against data/decisions.yml by the tests.
+# (WD id, topic, the workbook's recommendation in short). Checked against data/decisions.yml by the tests.
 DECISIONS = [
     ("WD-159", "Names", "gmsa-<app> or dmsa-<app>, a role suffix only where a system needs more than one account, 15 characters or fewer before the $; retrievers DL-gMSA-<app>-Hosts; creators DL-gMSA-Creators; the pipeline's gMSA gmsa-msapipe"),
     ("WD-173", "Naming and configuration detail", "Lowercase letters, digits and hyphens; role suffix from -sql, -agt, -rs, -is, -web, -svc, -task; SPNs only as named on the request, with setspn -S after approval; logon rights by Group Policy; Remote Desktop and local sign-in denied; a dMSA created only by Domain Admins"),
@@ -78,7 +79,7 @@ DECISIONS = [
     ("WD-124", "Parallel run", "30 days everywhere before a converted account's old identity is disabled"),
     ("WD-123", "dMSA as an in-place replacement", "An existing account that stays on premises can convert in place to a dMSA, which Learn describes as the way to replace an AD service account"),
     ("WD-125", "dMSA as a target", "The Windows Server 2025 dMSA is one of the conversion targets"),
-    ("WD-150", "Backout triggers", "The backout triggers set in the implementation guides stand as program decisions"),
+    ("WD-150", "Backout triggers", "The backout triggers in the implementation guides are recommended as firm triggers, not optional, because each protects a way back"),
     ("WD-169", "Where the indicators come from", "Book 13, Appendix A, read from FedRAMP's Key Security Indicators on November 20, 2026"),
     ("WD-170", "How much machines run", "Machines run, verify and record every step they can; people decide, approve, accept risk and run the Domain Admins and delete steps"),
     ("WD-174", "Where the standard is enforced", "The request form, a workflow before approval, the ServiceNow change record, a daily SailPoint search, and Chapter 12's reconciliation as the backstop"),
@@ -262,22 +263,22 @@ TECH_LINKS = [
 # The deck: (title, bullets or table, speaker notes). Built from the same facts as the proposal.
 SLIDES = [
     {"title": TITLE, "subtitle": "<agency>  ·  For the authorizing official and the change advisory board  ·  <proposal-date>",
-     "notes": "This proposal asks for one thing: to run managed service accounts in production at the agency by the design the program has already decided. Group managed service accounts now, created by a pipeline from an approved, hashed plan; delegated managed service accounts once the domain controllers reach Windows Server 2025. It starts with one pilot workload. Every fact in it comes from the workbook's service accounts guide, the decision register, or Microsoft Learn."},
+     "notes": "This proposal asks for one thing: to run managed service accounts in production at the agency by the design the workbook recommends, with any changes the agency makes. Group managed service accounts now, created by a pipeline from an approved, hashed plan; delegated managed service accounts once the domain controllers reach Windows Server 2025. It starts with one pilot workload. Every fact in it comes from the workbook's service accounts guide, the decision register, or Microsoft Learn."},
     {"title": "The problem: services run on user accounts",
      "bullets": [
          "Static passwords: set by a person, rarely changed, known to people and kept in service configurations.",
          "SPN sprawl: SPNs on accounts nobody owns; a misplaced SPN breaks Kerberos or drops the service to NTLM.",
-         "NTLM: the program's own backstop is April 1, 2027; after it, accounts kept in AD use Kerberos only (WD-027).",
+         "NTLM: the workbook's recommended backstop is April 1, 2027; after it, accounts kept in AD use Kerberos only (WD-027).",
          "No owners: nobody certifies the account or knows whether it's still needed (WD-164 needs two owners and a sponsor).",
          "Privilege: service accounts in privileged groups, which Learn says they shouldn't be.",
      ],
      "notes": "Today our services run as user accounts. A person set each password, and it rarely changes. SPNs sit on whatever account a service once used, and a misplaced SPN breaks Kerberos or drops the service to NTLM. Many of these accounts have no named owner, so nobody certifies them. And some sit in privileged groups, which Learn says service accounts shouldn't. Learn's own criteria for finding them are an SPN, delegation, and a password that never expires."},
     {"title": "What we're asking you to decide",
      "table": (["Who", "Decision"], DECISIONS_REQUESTED),
-     "notes": "Here are the decisions. The authorizing official accepts the pipeline as an autonomous class, which decision WD-163 requires, and accepts the design for production. The change advisory board approves the one-time setup as a standard change and approves the pilot, with a 30-day parallel run and the backout triggers the program already set. Then both agree the first wave, after a clean pilot."},
-    {"title": "The design is already decided",
-     "table": (["Decision", "In short"], [(d[0] + " " + d[1], d[2]) for d in DECISIONS if d[0] in ("WD-159", "WD-160", "WD-161", "WD-162", "WD-163", "WD-164", "WD-166", "WD-167")]),
-     "notes": "None of this is new design. The program settled it in the decision register: the names, the host group that may retrieve each password, the dedicated OU, SailPoint as the only approver, the pipeline as the only writer for a gMSA, two owners and a federal sponsor, the attestation cadence, and the 90 days a disabled account waits before it's deleted. The full table, with every decision from WD-123 to WD-176, WD-185 and WD-187, is in the proposal document."},
+     "notes": "Here are the decisions. The authorizing official accepts the pipeline as an autonomous class, as the workbook's WD-163 recommends, and accepts the design for production. The change advisory board approves the one-time setup as a standard change and approves the pilot, with a 30-day parallel run and the backout triggers the workbook recommends. Then both agree the first wave, after a clean pilot."},
+    {"title": "The recommended design",
+     "table": (["Recommendation", "In short"], [(d[0] + " " + d[1], d[2]) for d in DECISIONS if d[0] in ("WD-159", "WD-160", "WD-161", "WD-162", "WD-163", "WD-164", "WD-166", "WD-167")]),
+     "notes": "None of this is new design. The workbook recommends it in its decision register, with the reasons and the options for each, and the agency confirms or changes each one: the names, the host group that may retrieve each password, the dedicated OU, SailPoint as the only approver, the pipeline as the only writer for a gMSA, two owners and a federal sponsor, the attestation cadence, and the 90 days a disabled account waits before it's deleted. The full table, with every decision from WD-123 to WD-176, WD-185 and WD-187, is in the proposal document."},
     {"title": "How a request flows",
      "bullets": [
          "1. Request: the owner asks in the agency's system access management tool; the form's checks refuse a broken request.",
@@ -314,12 +315,12 @@ SLIDES = [
      "notes": "Three prerequisites matter most. The forest needs exactly one KDS root key, at least ten hours old. A dMSA needs at least one Windows Server 2025 domain controller that the hosts can find, and Learn says extending the schema isn't enough; every host that uses it must run 2025 too. Our assumed baseline is Windows Server 2016 with 2019 as the minimum, so the proposal is gMSAs now and dMSAs later. Everything in the cloud stays in our GCC Moderate tenant."},
     {"title": "Open items and next steps",
      "bullets": [
-         "Decided: WD-185 gives the pipeline three narrow rights for a gMSA's change; a taken name changes the short name, never a number.",
+         "Recommended: WD-185 gives the pipeline three narrow rights for a gMSA's change; a taken name changes the short name, never a number.",
          "Not yet run: the GCC tenant check for custom security attributes (WD-176).",
          "To configure: SailPoint's form rules, workflow and daily search; ServiceNow's required fields.",
          "dMSAs are read by Chapter 12 from AD: SailPoint's connector names gMSAs, not dMSAs.",
          "Owners needed for the Attribute Definition and Attribute Assignment Administrator roles.",
          "Next: approve the setup and the pilot; start in the test domain.",
      ],
-     "notes": "One thing is now settled: decision WD-185 gives the pipeline three narrow rights to send a gMSA's change writes, and when a name is already taken, the system's short name changes, never a number. A few things are still open. The GCC tenant check for custom security attributes hasn't run. SailPoint's form rules, workflow and daily search, and ServiceNow's required fields, still have to be configured. SailPoint's connector reaches gMSAs but not dMSAs, so Chapter 12 covers those. And the attribute administrator roles need owners. Next step: approve the setup and the pilot, and we start in the test domain."},
+     "notes": "One recommendation is new: the workbook's WD-185 gives the pipeline three narrow rights to send a gMSA's change writes, and when a name is already taken, the system's short name changes, never a number. A few things are still open. The GCC tenant check for custom security attributes hasn't run. SailPoint's form rules, workflow and daily search, and ServiceNow's required fields, still have to be configured. SailPoint's connector reaches gMSAs but not dMSAs, so Chapter 12 covers those. And the attribute administrator roles need owners. Next step: approve the setup and the pilot, and we start in the test domain."},
 ]
