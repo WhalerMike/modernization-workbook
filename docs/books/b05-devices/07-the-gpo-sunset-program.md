@@ -94,7 +94,7 @@ The tool has limits the program has to plan around:
 
 Group Policy analytics can also create a settings catalog policy directly from an imported GPO. Microsoft describes that migration as best effort. Some settings move to a different setting with a similar effect, some fail and are reported in notifications, and firewall rules and AppLocker settings can't be migrated this way at all; they belong in Endpoint security. When several imported GPOs set the same setting to different values, the migration stops and asks you to pick one.[^c07-gpa-migrate] The program treats that last behavior as a useful by-product: it surfaces the GPO-on-GPO conflicts that OU precedence used to hide.
 
-The program uses the readiness report as evidence that an equivalent *exists*, never as evidence that a setting is *needed*. A high MDM support percentage on a GPO full of obsolete settings is still a GPO full of obsolete settings. Microsoft's own tip on the migrate feature is not to include all Group Policy settings without reviewing them.[^c07-gpa-migrate]
+The workbook recommends using the readiness report as evidence that an equivalent *exists*, never as evidence that a setting is *needed*. A high MDM support percentage on a GPO full of obsolete settings is still a GPO full of obsolete settings. Microsoft's own tip on the migrate feature is not to include all Group Policy settings without reviewing them.[^c07-gpa-migrate]
 
 ## Step 2: Classify each setting
 

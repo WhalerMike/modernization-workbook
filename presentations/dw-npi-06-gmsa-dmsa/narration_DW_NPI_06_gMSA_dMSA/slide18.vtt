@@ -1,77 +1,77 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.400
+00:00:00.100 --> 00:00:01.675
 Here's what done looks like.
 
 2
-00:00:01.400 --> 00:00:04.130
+00:00:01.675 --> 00:00:04.164
 Every Kerberos account
 has a reviewed decision,
 
 3
-00:00:04.130 --> 00:00:07.475
+00:00:04.164 --> 00:00:07.275
 and the root key was checked
 without administrator rights.
 
 4
-00:00:07.475 --> 00:00:11.331
+00:00:07.275 --> 00:00:10.893
 Retrievers match the reviewed
 list, one group per group account,
 
 5
-00:00:11.331 --> 00:00:13.950
+00:00:10.893 --> 00:00:13.350
 and every new account
 follows the standard.
 
 6
-00:00:13.950 --> 00:00:18.866
+00:00:13.350 --> 00:00:17.920
 Every write carried its SailPoint request
 and ServiceNow change, the pipeline's
 
 7
-00:00:18.866 --> 00:00:21.287
+00:00:17.920 --> 00:00:20.170
 account held only its delegated rights,
 
 8
-00:00:21.287 --> 00:00:24.075
+00:00:20.170 --> 00:00:22.762
 and a person sent the
 delegated account steps.
 
 9
-00:00:24.075 --> 00:00:26.898
+00:00:22.762 --> 00:00:25.421
 No migration broke the
 limits or finished early,
 
 10
-00:00:26.898 --> 00:00:30.850
-and someone other than the person
-who applied each plan approved it.
+00:00:25.421 --> 00:00:29.475
+and each plan was approved by someone
+other than the person who applied it.
 
 11
-00:00:30.850 --> 00:00:32.775
+00:00:29.475 --> 00:00:31.562
 Nothing was deleted by this code.
 
 12
-00:00:32.775 --> 00:00:36.947
+00:00:31.562 --> 00:00:35.254
 Every island account has an owner
 and an end date inside the deadline,
 
 13
-00:00:36.947 --> 00:00:40.387
+00:00:35.254 --> 00:00:38.299
 and every managed account
 has a reconciled destination.
 
 14
-00:00:40.387 --> 00:00:44.387
+00:00:38.299 --> 00:00:42.038
 Next, Chapter 7 turns to least
 privilege for service principals,
 
 15
-00:00:44.387 --> 00:00:48.613
+00:00:42.038 --> 00:00:45.988
 and Chapter 12 covers the managed
 service account standard itself.
 
 16
-00:00:48.613 --> 00:00:49.780
+00:00:45.988 --> 00:00:47.260
 Thanks for watching.

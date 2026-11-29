@@ -218,7 +218,7 @@ C:\FMWLabs\results\help-desk-automation-05-the-pipeline-and-the-separate-channel
     ```text
     Task       : FMW Help Desk - Request pipeline
     When       : every 5 minutes
-    RunAs      : CONTOSO\gmsa-fmphelpdesk$
+    RunAs      : CONTOSO\gmsa-fmphelpdsk$
     Registered : False
 
     The request pipeline writes; it never runs as the assessment gMSA (WD-181, WD-182).

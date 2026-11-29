@@ -1,74 +1,73 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.894
+00:00:00.100 --> 00:00:02.545
 Writing to the domain
 lives in its own script,
 
 2
-00:00:02.894 --> 00:00:06.200
+00:00:02.545 --> 00:00:05.387
 which refuses to run unless
 several things are true.
 
 3
-00:00:06.200 --> 00:00:09.496
+00:00:05.387 --> 00:00:08.498
 The plan must be the exact
 one a reviewer approved,
 
 4
-00:00:09.496 --> 00:00:12.550
+00:00:08.498 --> 00:00:11.426
 by hash, for this domain
 and less than a week old.
 
 5
-00:00:12.550 --> 00:00:16.994
+00:00:11.426 --> 00:00:15.408
 Every write must be a declared call
 with only its allowed parameters,
 
 6
-00:00:16.994 --> 00:00:21.516
+00:00:15.408 --> 00:00:19.460
 in the right O U, carrying its
 SailPoint request and ServiceNow change,
 
 7
-00:00:21.516 --> 00:00:24.712
+00:00:19.460 --> 00:00:22.325
 and nothing that deletes
 or undoes exists to call.
 
 8
-00:00:24.712 --> 00:00:26.737
-Each call also says who sends it.
+00:00:22.325 --> 00:00:24.000
+Each call says who sends it.
 
 9
-00:00:26.737 --> 00:00:31.914
-Run as the pipeline's own account, it
-sends the creations, retriever changes,
+00:00:24.000 --> 00:00:27.984
+The pipeline's own account sends
+the creations, retriever changes,
 
 10
-00:00:31.914 --> 00:00:36.088
-disables and moves, and refuses
-the delegated account steps.
+00:00:27.984 --> 00:00:32.185
+disables and moves, and a group
+account's approved changes to its hosts,
 
 11
-00:00:36.088 --> 00:00:38.256
-Run as a person, it sends those,
+00:00:32.185 --> 00:00:34.213
+service principal names and tags.
 
 12
-00:00:38.256 --> 00:00:41.962
-and refuses the pipeline's,
-except in a test domain.
+00:00:34.213 --> 00:00:37.737
+A person sends the delegated
+account steps and their changes.
 
 13
-00:00:41.962 --> 00:00:44.937
+00:00:37.737 --> 00:00:40.687
 So one approved plan is
 applied in two runs.
 
 14
-00:00:44.937 --> 00:00:48.310
-Before each write it checks
-the target again; after it,
+00:00:40.687 --> 00:00:43.158
+After each write, it
+reads the target back,
 
 15
-00:00:48.310 --> 00:00:52.060
-it reads it back, recording sent
-only when the change shows.
+00:00:43.158 --> 00:00:45.720
+recording sent only when the change shows.

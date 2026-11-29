@@ -87,7 +87,7 @@ Shared and kiosk mobile devices follow the corporate rows with no user affinity;
 
 #### CP-006 and CP-007: iOS and iPadOS
 
-**Authority:** Microsoft-recommended (the iOS/iPadOS compliance example at enhanced security, level 2).[^c10-z-ios-compliance] **Applies:** all enrolled iOS and iPadOS devices; level 3 settings (a stricter OS floor and a Defender for Endpoint or mobile threat defense risk level) are **license-dependent** and are the program's choice for Tier 0 users only.
+**Authority:** Microsoft-recommended (the iOS/iPadOS compliance example at enhanced security, level 2).[^c10-z-ios-compliance] **Applies:** all enrolled iOS and iPadOS devices; level 3 settings (a stricter OS floor and a Defender for Endpoint or mobile threat defense risk level) are **license-dependent** and are the workbook's recommendation for Tier 0 users only.
 
 | Section | Setting | Value | Source |
 |---|---|---|---|
@@ -123,7 +123,7 @@ CP-007 applies the same table to personally owned devices enrolled with account-
 | System security | Number of days until password expires; passwords before reuse | Not configured (program choice) | Not configured |
 | Actions for noncompliance | Mark device noncompliant | 1 day (program choice) | 1 day |
 
-Microsoft's fully managed level 2 example sets a 365-day passcode expiry and a five-password reuse limit. The program leaves both unset, because it doesn't require periodic changes to memorized secrets anywhere else ([Book 16, Chapter 07](../b16-people/07-end-user-training.md#corrections-to-the-source-password-rules)); that departure from Microsoft's example is the program's risk-based position and is recorded in the exception register. Both mobile values in these tables, the 1-day grace period on **Mark device noncompliant** for CP-006 to CP-009 and the Android passcode expiry left unset, are the program's settled position ([WD-147](../../about/decision-register.md#wd-147), risk-based recommended). Microsoft also notes that the strong integrity check isn't supported by every device, and such devices are marked noncompliant,[^c10-z-android-managed] so the procurement list should carry only devices that pass it.
+Microsoft's fully managed level 2 example sets a 365-day passcode expiry and a five-password reuse limit. The program leaves both unset, because it doesn't require periodic changes to memorized secrets anywhere else ([Book 16, Chapter 07](../b16-people/07-end-user-training.md#corrections-to-the-source-password-rules)); that departure from Microsoft's example is the program's risk-based position and is recorded in the exception register. Both mobile values in these tables, the 1-day grace period on **Mark device noncompliant** for CP-006 to CP-009 and the Android passcode expiry left unset, are the workbook's recommendation ([WD-147](../../about/decision-register.md#wd-147), risk-based recommended). Microsoft also notes that the strong integrity check isn't supported by every device, and such devices are marked noncompliant,[^c10-z-android-managed] so the procurement list should carry only devices that pass it.
 
 ### Prerequisites
 
@@ -295,7 +295,7 @@ The program's position: use Autopatch where the license allows, and keep the rin
 
 ### Expedited quality updates {#expedited-quality-updates}
 
-The rings are for the monthly cadence. When a security update has to reach the fleet faster than the rings' deferrals allow, for example to address a vulnerability being exploited, the program uses an Intune **expedite policy**. An expedited update installs as soon as possible and bypasses the deferral settings, without pausing or editing the rings; it covers one update, is meant for targeted, time-bound use, and doesn't change how later quality updates are deployed. Only supported Windows security updates, and on Windows 11 the latest non-security update, can be expedited.[^c10-z-expedite]
+The rings are for the monthly cadence. When a security update has to reach the fleet faster than the rings' deferrals allow, for example to address a vulnerability being exploited, the workbook recommends an Intune **expedite policy**. An expedited update installs as soon as possible and bypasses the deferral settings, without pausing or editing the rings; it covers one update, is meant for targeted, time-bound use, and doesn't change how later quality updates are deployed. Only supported Windows security updates, and on Windows 11 the latest non-security update, can be expedited.[^c10-z-expedite]
 
 **Authority:** risk-based recommended, as the program's emergency path for a critical vulnerability; any federal remediation deadline that applies to the vulnerability is the requirement, and the expedite policy is one way to act on it. **Applies:** all tenants. GCC uses the commercial Intune instance, where expedite policies are available.[^c10-intune-gov]
 
@@ -471,7 +471,7 @@ A device leaves the fleet through a fixed sequence, because the order decides wh
 
 ![Retiring a corporate Windows device: back up what only the device object holds, act on the device, then remove the records in order.](../../images/diagrams/b05-devices/svg/ch10-retirement-sequence.svg){#fig-ch10-retirement-sequence fig-alt="Five cards top to bottom. A violet card, record: export the BitLocker recovery keys and the LAPS password, and record the reason and approval. A blue card, act on the device: wipe for reuse or disposal, or retire for a personal device; the action runs at next check-in. An amber card, deregister from Windows Autopilot if the device is leaving for good. A slate card, delete the Intune record; for Windows this triggers a retire if one hasn't run. A red card, delete the Entra device object last, after a disable period; this permanently deletes the recovery keys stored on it. A note beside the red card reads: hybrid joined devices are removed in Active Directory and the change syncs."}
 
-| Action | What it does on Windows | When the program uses it |
+| Action | What it does on Windows | When the workbook recommends it |
 |---|---|---|
 | Retire | Removes company apps, settings, Wi-Fi, VPN and certificate profiles and Intune-provisioned mail; keeps personal data; unjoins an Entra-joined device and removes its Entra record unless it's registered in Autopilot[^c10-retire] | Personally owned devices; devices leaving one user for another outside a rebuild |
 | Wipe | Factory reset; options keep the enrollment state and user account, or continue the wipe through power loss and overwrite free space[^c10-wipe] | Corporate devices being reused or disposed of; lost or stolen devices (the power-loss option) |
@@ -545,7 +545,7 @@ Drift is a difference between the policy library and a device's reported state t
 
 Intune's diagnostic settings send four log categories to a Log Analytics workspace: audit logs, operational logs (enrollment and noncompliance), device compliance organizational logs, and the IntuneDevices inventory. Audit and operational logs are sent immediately. Compliance organizational logs and IntuneDevices are exported once every 24 hours and can take up to 48 hours to arrive; Microsoft says not to rely on a fixed delivery time.[^c10-diag] Two consequences: these tables are for trends and evidence, not for minute-level alerts; and per-setting configuration status isn't among them, so the configuration part of the comparison comes from Microsoft Graph reports, not from Log Analytics.
 
-Three pitfalls shape these queries: don't hard-code compliance state strings, don't join on a `DeviceId` column, which `IntuneOperationalLogs` doesn't have, and don't look for configuration conflicts in that table, which records enrollment and noncompliance.[^c10-oplogs] The program uses these:
+Three pitfalls shape these queries: don't hard-code compliance state strings, don't join on a `DeviceId` column, which `IntuneOperationalLogs` doesn't have, and don't look for configuration conflicts in that table, which records enrollment and noncompliance.[^c10-oplogs] The workbook recommends these:
 
 ```kusto
 // Compliance trend over 30 days, by state, from the daily organizational export.
@@ -602,7 +602,7 @@ Endpoint analytics doesn't replace the update reports: patch latency is still me
 - **Attack chain interrupted:** exploitation of known vulnerabilities on devices that silently stopped updating (Initial Access and Execution through public exploits); management drift that leaves devices outside policy (Defense Evasion)
 :::
 
-**Authority:** Microsoft-recommended as a monitoring capability; the program uses it as risk-based recommended evidence of drift and delayed patching. **Applies:** Intune-managed, co-managed and Configuration Manager tenant-attached Windows devices on Pro, Pro Education, Enterprise or Education, Entra joined or hybrid joined, each with a valid Intune license.[^c10-z-ea-overview] **Environment-dependent:** endpoint analytics is available in all Intune locations in global Azure,[^c10-z-ea-data] which includes GCC (the commercial instance). The Advanced Analytics add-on (anomaly detection, battery health, resource performance, device query, device timeline and the read-only STIG audit baseline) is **license-dependent**: it needs a subscription beyond Intune Plan 1 or Plan 2.[^c10-z-aa]
+**Authority:** Microsoft-recommended as a monitoring capability; the workbook recommends it as risk-based evidence of drift and delayed patching. **Applies:** Intune-managed, co-managed and Configuration Manager tenant-attached Windows devices on Pro, Pro Education, Enterprise or Education, Entra joined or hybrid joined, each with a valid Intune license.[^c10-z-ea-overview] **Environment-dependent:** endpoint analytics is available in all Intune locations in global Azure,[^c10-z-ea-data] which includes GCC (the commercial instance). The Advanced Analytics add-on (anomaly detection, battery health, resource performance, device query, device timeline and the read-only STIG audit baseline) is **license-dependent**: it needs a subscription beyond Intune Plan 1 or Plan 2.[^c10-z-aa]
 
 ### Prerequisites
 
@@ -698,7 +698,7 @@ The program's evidence is the records the services keep, exported on a schedule 
 | CM-8 System Component Inventory | Keep an inventory that reflects the system, includes every component, has no duplicates or components of other systems, and is reviewed on a schedule | The weekly reconciliation of Intune, Entra ID and Defender inventories, with findings and their closure | Reconciliation output; `IntuneDevices` export |
 | SI-2 Flaw Remediation | Identify, report and correct flaws; test updates before installation; install security updates within a defined period of release; tie flaw remediation into configuration management | The ring table with its deferrals and deadlines; quality update compliance per ring; the Test and First ring results that gate Broad; expedite records | Update ring and quality update reports; Autopatch reports |
 
-Two notes on the update evidence in a GCC tenant. Windows Update for Business reports, the Log Analytics–based update reporting service, doesn't meet US Government Community Cloud compliance requirements, so the program uses Intune's own Windows update reports and Autopatch reports for SI-2 evidence.[^c10-wufb-reports] And SI-2's "within a defined period" is the organization's parameter; the ring table above is what sets it, so the assessor reads the ring deadlines, not a separate statement.
+Two notes on the update evidence in a GCC tenant. Windows Update for Business reports, the Log Analytics–based update reporting service, doesn't meet US Government Community Cloud compliance requirements, so the workbook recommends Intune's own Windows update reports and Autopatch reports for SI-2 evidence.[^c10-wufb-reports] And SI-2's "within a defined period" is the organization's parameter; the ring table above is what sets it, so the assessor reads the ring deadlines, not a separate statement.
 
 The program maps the policy library to a wider set of controls, as its own claim of where each control is implemented on the endpoint surface:
 
@@ -720,7 +720,7 @@ Two further mappings, SI-16 (memory protection) to Credential Guard and code int
 
 ### FedRAMP 20x Key Security Indicators
 
-FedRAMP's Consolidated Rules for 2026 express security outcomes as 46 Key Security Indicators in 10 themes.[^c10-ksi] Early adoption of the rules has been optional since July 4, 2026, and they take mandatory effect for all stakeholders on January 1, 2027.[^c10-fedramp-cert] The indicators are written for cloud service offerings, not for an agency's endpoint fleet. The program uses them as a vocabulary for the evidence this chapter produces; the mapping below is the program's own claim, carried from the intune-arc governed-path material and checked against FedRAMP's indicator pages.[^c10-ksi-svc][^c10-ksi-cmt][^c10-ksi-mla][^c10-ksi-piy][^c10-ksi-cna][^c10-ksi-iam]
+FedRAMP's Consolidated Rules for 2026 express security outcomes as 46 Key Security Indicators in 10 themes.[^c10-ksi] Early adoption of the rules has been optional since July 4, 2026, and they take mandatory effect for all stakeholders on January 1, 2027.[^c10-fedramp-cert] The indicators are written for cloud service offerings, not for an agency's endpoint fleet. The workbook uses them as a vocabulary for the evidence this chapter produces; the mapping below is the workbook's own claim, carried from the intune-arc governed-path material and checked against FedRAMP's indicator pages.[^c10-ksi-svc][^c10-ksi-cmt][^c10-ksi-mla][^c10-ksi-piy][^c10-ksi-cna][^c10-ksi-iam]
 
 | Key Security Indicator | Evidenced on the endpoint surface by |
 |---|---|

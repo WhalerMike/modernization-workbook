@@ -80,7 +80,7 @@
       ],
       "azureRoles": [],
       "adRights": [],
-      "pipelineIdentity": "gmsa-fmphelpdesk$ and the help desk request worker app (WD-182)",
+      "pipelineIdentity": "gmsa-fmphelpdsk$ and the help desk request worker app (WD-182)",
       "servicenowRole": "An integration user that reads the four catalog items' requested items and their variables, and writes only their automation state, work notes, one-time secret field and attachments",
       "iscScope": "idn:access-request-status:read (user level ORG_ADMIN to read others' requests)"
     },

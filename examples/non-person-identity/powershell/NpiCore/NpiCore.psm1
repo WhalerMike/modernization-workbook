@@ -737,8 +737,8 @@ function Invoke-NpiFakeAd {
 # The pipeline's own gMSA, the assessment gMSA, the help desk request pipeline's gMSA and their retriever
 # groups. They live in the Tier 0 OU, where the pipeline has no permission entry, and a Tier 0
 # administrator changes them by hand (WD-187, WD-188).
-$script:Tier0Accounts = @('gmsa-msapipe', 'gmsa-fmpassess', 'gmsa-fmphelpdesk')
-$script:Tier0Groups = @('DL-gMSA-msapipe-Hosts', 'DL-gMSA-fmpassess-Hosts', 'DL-gMSA-fmphelpdesk-Hosts')
+$script:Tier0Accounts = @('gmsa-msapipe', 'gmsa-fmpassess', 'gmsa-fmphelpdsk')
+$script:Tier0Groups = @('DL-gMSA-msapipe-Hosts', 'DL-gMSA-fmpassess-Hosts', 'DL-gMSA-fmphelpdsk-Hosts')
 
 function Get-NpiTier0Ou {
     <#
@@ -769,7 +769,7 @@ function Test-NpiTier0Object {
     .SYNOPSIS
         Says why a name or distinguished name is a Tier 0 object that no plan, check or write of
         this kit may change (WD-187, WD-188): the pipeline's gMSA gmsa-msapipe$, the assessment
-        gMSA gmsa-fmpassess$, the help desk request pipeline's gMSA gmsa-fmphelpdesk$, their
+        gMSA gmsa-fmpassess$, the help desk request pipeline's gMSA gmsa-fmphelpdsk$, their
         DL-gMSA-<name>-Hosts groups, or anything in -Tier0Ou. Returns '' when it isn't one.
     .EXAMPLE
         # Both return a reason; a Tier 0 administrator changes these objects by hand.

@@ -108,7 +108,7 @@ The template carries the setting, on a **Key Attestation** tab that appears only
 
 Attestation works only with an enterprise CA (not standalone), RSA keys and the Microsoft Platform Crypto Provider, and it doesn't support non-persistent certificate processing.[^c06-tpm-attest]
 
-**How it relates to the Intune paths.** Microsoft's attestation procedure is written for Windows clients enrolling against an enterprise CA's templates. Microsoft Learn doesn't say whether a SCEP request relayed by NDES and the Certificate Connector, or a Cloud PKI SCEP request, carries the attestation the CA needs, so whether an Intune-delivered certificate can carry the attestation OIDs is not yet specified; prove it in a lab before any relying party depends on the OID. PKCS can't carry it: the connector generates the key on the connector server, not in the device's TPM.[^c06-pkcs] So the program uses the TPM KSP setting for Intune SCEP, and where a relying party must *know* the key is in a TPM, it uses an AD CS template with attestation **Required** for the Windows devices that still enroll from AD CS and gates the relying party on the OID *(design guidance)*.
+**How it relates to the Intune paths.** Microsoft's attestation procedure is written for Windows clients enrolling against an enterprise CA's templates. Microsoft Learn doesn't say whether a SCEP request relayed by NDES and the Certificate Connector, or a Cloud PKI SCEP request, carries the attestation the CA needs, so whether an Intune-delivered certificate can carry the attestation OIDs is not yet specified; prove it in a lab before any relying party depends on the OID. PKCS can't carry it: the connector generates the key on the connector server, not in the device's TPM.[^c06-pkcs] So the workbook recommends the TPM KSP setting for Intune SCEP, and where a relying party must *know* the key is in a TPM, it uses an AD CS template with attestation **Required** for the Windows devices that still enroll from AD CS and gates the relying party on the OID *(design guidance)*.
 
 **Government clouds.** Attestation runs on the organization's own CA and doesn't depend on a cloud service. For attested certificates delivered through Intune or Cloud PKI in GCC, availability is not yet specified.
 
@@ -325,7 +325,7 @@ Staged rollout lets synchronized users in a federated domain sign in at Entra ID
 - Microsoft recommends separate groups for the CBA staged-rollout feature and for the CBA authentication method policy.[^c06-cba-migrate]
 - Staged rollout doesn't support Windows Hello for Business hybrid certificate trust with certificates issued through the federation server as registration authority, or smart card users in that model.[^c06-sro]
 
-The sequence the program uses:
+The recommended sequence:
 
 1. Configure the trust store with CRL URLs and turn on Require CRL validation.
 2. Set username bindings and authentication bindings. Pilot users can start on UPN binding with test certificates; production rules require high affinity.

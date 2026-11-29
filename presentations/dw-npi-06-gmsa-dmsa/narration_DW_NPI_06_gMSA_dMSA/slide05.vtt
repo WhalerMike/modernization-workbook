@@ -1,51 +1,51 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.537
+00:00:00.100 --> 00:00:02.412
 This is where the
 stand-ins earn their keep.
 
 2
-00:00:02.537 --> 00:00:06.688
+00:00:02.412 --> 00:00:06.199
 The creation steps are fine, and
 the code keeps them as its model.
 
 3
-00:00:06.688 --> 00:00:10.696
+00:00:06.199 --> 00:00:09.912
 But the root key check uses a
 command that returns the key itself,
 
 4
-00:00:10.696 --> 00:00:15.838
+00:00:09.912 --> 00:00:14.675
 the secret every managed password comes
 from, so the code reads only its start time.
 
 5
-00:00:15.838 --> 00:00:19.751
+00:00:14.675 --> 00:00:18.438
 The backdated key is meant for
 a test lab, not production.
 
 6
-00:00:19.751 --> 00:00:22.977
+00:00:18.438 --> 00:00:21.597
 And one step sets the migration
 state with a parameter
 
 7
-00:00:22.977 --> 00:00:26.275
+00:00:21.597 --> 00:00:24.826
 the command simply doesn't
 have, so as published it fails.
 
 8
-00:00:26.275 --> 00:00:31.178
+00:00:24.826 --> 00:00:29.387
 Placeholder names that change from step to
 step are replaced by names from reviewed
 
 9
-00:00:31.178 --> 00:00:33.630
+00:00:29.387 --> 00:00:31.668
 data, held to the
 program's naming standard,
 
 10
-00:00:33.630 --> 00:00:37.820
+00:00:31.668 --> 00:00:35.520
 and a group account's retrievers become
 one reviewed group of its hosts.

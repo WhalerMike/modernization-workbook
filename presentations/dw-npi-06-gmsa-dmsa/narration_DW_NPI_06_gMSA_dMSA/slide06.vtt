@@ -1,49 +1,49 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.900
+00:00:00.100 --> 00:00:02.950
 The rest of the gaps are
 about timing and safety.
 
 2
-00:00:02.900 --> 00:00:07.237
+00:00:02.950 --> 00:00:07.085
 The walk-through completes a migration
 with no wait, while the overview
 
 3
-00:00:07.237 --> 00:00:11.500
+00:00:07.085 --> 00:00:11.200
 asks for weeks, so the code waits thirty
 days, the program's parallel run.
 
 4
-00:00:11.500 --> 00:00:15.293
+00:00:11.200 --> 00:00:14.725
 It never checks the limits, like
 unconstrained delegation that
 
 5
-00:00:15.293 --> 00:00:19.300
+00:00:14.725 --> 00:00:18.450
 silently stops working, so the code
 checks each one before planning.
 
 6
-00:00:19.300 --> 00:00:21.950
+00:00:18.450 --> 00:00:20.825
 It restarts every service on the host.
 
 7
-00:00:21.950 --> 00:00:25.082
+00:00:20.825 --> 00:00:23.796
 And the pages disagree on
 deleting the old account;
 
 8
-00:00:25.082 --> 00:00:28.512
+00:00:23.796 --> 00:00:27.050
 the code takes the stricter
 side and has no delete at all.
 
 9
-00:00:28.512 --> 00:00:31.770
+00:00:27.050 --> 00:00:30.157
 So the verdict: use Learn's
 commands and their order,
 
 10
-00:00:31.770 --> 00:00:34.174
+00:00:30.157 --> 00:00:32.450
 but not the procedures as the program.

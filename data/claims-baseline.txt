@@ -7,5 +7,4 @@
 # Kept after the November 8, 2026 batch (Books 09, 14 and 15 rewritten):
 #   docs/about/decision-register.md   generated from data/decisions.yml; past decisions as recorded
 docs/about/decision-register.md 74ae80aac32f1a9a428f34106e140f36be66b8a2eb786b799d80fb7a75cd0977
-docs/about/decision-register.md f61c84612a313c90982bec7cec2cfd5c4e65f781c6510803555f07f5d9819a1c
 docs/about/decision-register.md 4e08505bda978eb0a095fff6bad7dd4f3ac714dbee4ea7a3e2a9f5edf942788c

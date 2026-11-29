@@ -72,7 +72,7 @@ Primary sources come first. Microsoft claims are checked on Microsoft Learn and 
 The books distinguish three kinds of statement, and it is worth learning to tell them apart.
 
 - **External fact.** Something a vendor or the government says. It is footnoted. If a book got it wrong, the fix is to correct the claim and its footnote.
-- **Program design position.** Something the Federal Modernization Program decides: that identity comes first, that a gate passes on evidence, that a particular attribute carries a particular meaning. These are stated as the program's position ("the program's position is…", "in the program's model…") and need no footnote, because the program is the source. They are open to argument, not to fact-checking.
+- **Program design position.** Something the workbook recommends for the program it describes: that identity comes first, that a gate passes on evidence, that a particular attribute carries a particular meaning. These are stated as the program's position ("the program's position is…", "in the program's model…") and need no footnote, because the workbook is the source. Each is a recommendation, not a decision made for the agency: the agency that adopts the workbook decides whether to follow it. They are open to argument, not to fact-checking.
 - **Illustrative example.** A worked example, a sample estate, a sample timeline or a framing pattern. These are labeled as illustrative. The case studies in the workbook are framing patterns, not real engagements: they describe a recognizable kind of agency without naming one, and no metric in them comes from a real program.
 
 The workbook is agency-agnostic throughout. Where an agency-specific fact helps, it appears only as a generic example.

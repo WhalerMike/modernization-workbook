@@ -1,6 +1,6 @@
 ---
 title: "Appendix C — Anatomy of the CLM Platform"
-description: "What the certificate lifecycle management platform is made of: the component types every CLM platform has, how they map to CyberArk Certificate Manager, Self-Hosted 26.1, the program's choice, its server roles and integrations, a two-site reference topology, and one certificate's journey through the components."
+description: "What the certificate lifecycle management platform is made of: the component types every CLM platform has, how they map to CyberArk Certificate Manager, Self-Hosted 26.1, the workbook's recommended choice, its server roles and integrations, a two-site reference topology, and one certificate's journey through the components."
 doc-type: workbook-chapter
 audience: [Executive, Technical, Customer]
 family: b07-pki
@@ -23,7 +23,7 @@ lifecycle_review: 2027-04-01
 - How they map to CyberArk Certificate Manager, Self-Hosted 26.1, the program's CLM platform ([Chapter 04](04-the-target-pki.md))
 - The platform's server roles, what it connects to, a two-site reference topology, and one certificate's journey through it
 
-The program chose CyberArk Certificate Manager, Self-Hosted as the CLM platform, the system of record for every certificate that Intune and the PIV system don't manage ([Chapter 04](04-the-target-pki.md)). This appendix describes what that platform is made of. The build itself, phase by phase, is in the implementation guide, [Certificate Lifecycle on CyberArk Certificate Manager](../guides/cyberark-certificate-lifecycle.md), which is under review; the component facts here come from CyberArk's 26.1 documentation, checked on October 23, 2026. The vendor's documentation links now open version 26.2, published under the Palo Alto Networks name (Palo Alto Networks Trust Protection Foundation); the sizing, hardware, database-latency, Message Bus, ACME, rolling-upgrade, Windows-services and Microsoft CA facts cited below read the same there, rechecked November 9, 2026.[^aC-sysreq][^aC-mbus]
+The workbook recommends CyberArk Certificate Manager, Self-Hosted as the CLM platform, the system of record for every certificate that Intune and the PIV system don't manage ([Chapter 04](04-the-target-pki.md)). This appendix describes what that platform is made of. The build itself, phase by phase, is in the implementation guide, [Certificate Lifecycle on CyberArk Certificate Manager](../guides/cyberark-certificate-lifecycle.md), which is under review; the component facts here come from CyberArk's 26.1 documentation, checked on October 23, 2026. The vendor's documentation links now open version 26.2, published under the Palo Alto Networks name (Palo Alto Networks Trust Protection Foundation); the sizing, hardware, database-latency, Message Bus, ACME, rolling-upgrade, Windows-services and Microsoft CA facts cited below read the same there, rechecked November 9, 2026.[^aC-sysreq][^aC-mbus]
 
 ## What every CLM platform is made of
 
