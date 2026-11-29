@@ -323,3 +323,18 @@ Mike, November 25, 2026: "Lets say no until we can confirm yes." Sources read No
 | # | Change | Where | Verdict | Source |
 |---|---|---|---|---|
 | J-46 | The Tags row and Migration C: until a tenant check confirms custom security attributes in GCC, the tags go in the service principal's `tags` and `notes`, or a managed identity's Azure resource tags (on the resource for a system-assigned one); custom security attributes once confirmed. Replaces J-45's custom security attributes | The standard's settings, Tags; Migration C | changed *(design guidance)* | WD-176 |
+
+## Revision 2026-11-29 — the pipeline's change rights (WD-185, option 2)
+
+Mike answered "Approve" to WD-185 on November 28, 2026 (PR #887). Sources read November 29, 2026.
+
+**What the search of current content found (origin/main, November 29, 2026).** The roles table and S12 said a person sends a change request's writes while WD-185 was a draft. Set it up once delegated only `DL-gMSA-Creators`'s create right, with no step for the change rights; no other page gave the delegation, so step 5 is new here and the other pages link to it. Placeholders: the deploy kit's `<gmsa-host-group-ou>` (`ad.gmsaRetrieverGroupPath`) names the OU a smoke-test retriever group is created in; it isn't renamed here, and whether a stage's settings point it at `<retriever-group-ou>` is left to the deployment.
+
+| # | Change | Where | Verdict | Source |
+|---|---|---|---|---|
+| J-47 | The pipeline sends a gMSA's change writes; a person a dMSA's (roles table, the pipeline's rights, S12) | Who does what; The steps | design guidance (WD-185, WD-163) | decision register |
+| J-48 | A third OU, `<retriever-group-ou>`, holds only the `DL-gMSA-<app>-Hosts` groups; a new gMSA's group is created there | Placeholders; Set it up once, step 2; A new gMSA, step 2 | design guidance (WD-185) | decision register |
+| J-49 | The schema GUIDs: `member` `bf9679c0-0de6-11d0-a285-00aa003049e2`, `servicePrincipalName` `f3a64788-5306-11d1-a9c5-0000f80367c1`, `description` `bf967950-0de6-11d0-a285-00aa003049e2` (System-Id-Guid); `group` `bf967a9c-0de6-11d0-a285-00aa003049e2` and `msDS-GroupManagedServiceAccount` `7b8b558a-93a5-4af7-adca-c017e67f1057` (Schema-Id-Guid) | Set it up once, step 5 | supported by the source | `sam-schema-guids` |
+| J-50 | `ActiveDirectoryAccessRule`'s object type is the schema GUID the rule applies to, its inherited object type the child class that can inherit it; `Descendents` covers the children and their descendants, not the object itself | Set it up once, step 5 | supported by the source | `sam-ad-ace` |
+| J-51 | The SPN right is the property write, because the validated write permits only SPNs compliant with the DNS host name | Set it up once, step 5 | supported by the source; that a service SPN falls outside it is the program's reading (as in the request pack's MR-17) | `sam-validated-spn` |
+| J-52 | The step 5 commands and their expected read-back | Set it up once, step 5 | not run: no test domain yet; *design guidance: run it in the test domain first* | — |

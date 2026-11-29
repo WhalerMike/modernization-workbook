@@ -73,7 +73,7 @@ When NPI-STD-03 refuses a name, its finding ends with the name `Get-MsaNameSugge
 
 ## Change an existing account
 
-A `Change` row changes one thing: `ChangeType` is `AddHost`, `RemoveHost`, `AddSpn`, `RemoveSpn`, `Tier` or `EndDate`, `ChangeItems` names the hosts or SPNs added or removed, and `Hosts` and `Spns` are the full lists after the change. An owner or sponsor change is form 03, a retirement form 04. The Non-Person Identity kit's Chapter 06 plans the approved change (`Invoke-NpiKerberosChange.ps1`): a host change as a change to `DL-gMSA-<app>-Hosts` (a dMSA's retrievers are its hosts), an SPN change as `setspn -S` or `setspn -D`, a tier or end date change as a rewrite of the tags. A person sends the write while WD-185, a draft that proposes the rights for the pipeline, is undecided.
+A `Change` row changes one thing: `ChangeType` is `AddHost`, `RemoveHost`, `AddSpn`, `RemoveSpn`, `Tier` or `EndDate`, `ChangeItems` names the hosts or SPNs added or removed, and `Hosts` and `Spns` are the full lists after the change. An owner or sponsor change is form 03, a retirement form 04. The Non-Person Identity kit's Chapter 06 plans the approved change (`Invoke-NpiKerberosChange.ps1`): a host change as a change to `DL-gMSA-<app>-Hosts` (a dMSA's retrievers are its hosts), an SPN change as `setspn -S` or `setspn -D`, a tier or end date change as a rewrite of the tags. For a gMSA the pipeline sends the write, with the three rights WD-185 delegates to it (write of `member` on the retriever-group OU's groups, and of `servicePrincipalName` and `description` on the service-account OU's gMSAs); a person sends a dMSA's (WD-163).
 
 ## Suggest the names
 
@@ -83,7 +83,7 @@ In Windows PowerShell 5.1 or PowerShell 7:
 ./Get-MsaNameSuggestion.ps1 -SystemId SYS-0233 -AppShortName hrdb -Role sql -AccountType gMSA -Environment prod -Hosts HRSQL01 -ServiceClass MSSQLSvc -Port 1433
 ```
 
-It prints the account name (WD-159, WD-173), its DNS host name, the retriever group (WD-160), the SPNs, the managed identity name it will move to (`id-<app>-<env>-<region>-001`) and the seven tags (WD-175), with a finding for anything that breaks a rule. `-CheckForest` adds read-only lookups (`Get-ADObject`; `-Server <dc>:3268` for the whole forest, or `-ForestFixturePath tests/fixtures/forest.json`) and reports a clash without renaming anything.
+It prints the account name (WD-159, WD-173), its DNS host name, the retriever group (WD-160), the SPNs, the managed identity name it will move to (`id-<app>-<env>-<region>-001`) and the seven tags (WD-175), with a finding for anything that breaks a rule. `-CheckForest` adds read-only lookups (`Get-ADObject`; `-Server <dc>:3268` for the whole forest, or `-ForestFixturePath tests/fixtures/forest.json`) and reports a clash without renaming anything: the standard never adds a number, so when its name is taken the system's short name on its record changes (WD-185).
 
 ## The tags
 
@@ -91,7 +91,7 @@ Every account carries the same seven tags (WD-175): `SystemId`, `Owner1`, `Owner
 
 ## Propose it for production
 
-`proposal/` holds a neutral production proposal: the problem, the decided design (WD-123 to WD-176), the request flow, the lifecycle, the naming standard and its five enforcement layers, the rollout phases, the controls the evidence supports, the risks and guards, the prerequisites, open items and the decisions requested, with every agency value a placeholder. Run `day2-test-script.md` at work to collect the evidence (Part R reads production and changes nothing; Part T runs only in a test domain), then fill the placeholders with `proposal-prompts.md`. Rebuild with `python proposal/build_proposal.py` (needs python-docx and python-pptx); `--check` needs the standard library only.
+`proposal/` holds a neutral production proposal: the problem, the decided design (WD-123 to WD-176, and WD-185), the request flow, the lifecycle, the naming standard and its five enforcement layers, the rollout phases, the controls the evidence supports, the risks and guards, the prerequisites, open items and the decisions requested, with every agency value a placeholder. Run `day2-test-script.md` at work to collect the evidence (Part R reads production and changes nothing; Part T runs only in a test domain), then fill the placeholders with `proposal-prompts.md`. Rebuild with `python proposal/build_proposal.py` (needs python-docx and python-pptx); `--check` needs the standard library only.
 
 ## Where to store the filled requests
 

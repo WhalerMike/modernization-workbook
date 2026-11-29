@@ -19,7 +19,8 @@
     disables and moves; a person for the dMSA steps (WD-163). New gMSAs follow the reviewed AD
     standard in ad-standard.json: their OU, password interval, name and retriever group. A change to
     an existing account (New-NpiKrbChangePlan: a host, an SPN, the tier or the end date) is planned
-    the same way, one approved change request at a time, and sent by a person while WD-185 is a draft.
+    the same way, one approved change request at a time: the pipeline sends a gMSA's change with the
+    three rights WD-185 delegates to it, and a person sends a dMSA's.
 
     Illustrative: tested against fixtures and a fake Active Directory, not a production domain.
 #>
@@ -868,8 +869,10 @@ function New-NpiKrbChangePlan {
           Tier, EndDate        the account's tags rewritten as its description, naming this request and
                                change (RewriteTags, WD-175); an end date also records RecordEndDate for
                                Chapter 03's decisions
-        Every write is runBy person while WD-185, the draft that would give gmsa-msapipe these rights,
-        is undecided. Throws instead of planning when any rule fails.
+        A gMSA's writes are runBy pipeline: gmsa-msapipe holds write of member on the retriever-group
+        OU's groups and of servicePrincipalName and description on the service-account OU's gMSAs
+        (WD-185). A dMSA's writes (SetDmsaRetrievers and the dMSA's SPN and tag calls) are runBy
+        person (WD-163). Throws instead of planning when any rule fails.
     .EXAMPLE
         # Plan adding PAY03 to gmsa-payroll$'s retriever group, from the fixtures.
         $fake = New-NpiKrbFixtureAdInvoker -EstatePath tests/fixtures/ch06/change/estate.json -KerberosPath tests/fixtures/ch06/change/ad-kerberos.json
@@ -991,10 +994,10 @@ function New-NpiKrbChangePlan {
             if (-not (Test-NpiKrbSameSet $computed $after)) { throw "The request's SPNs after the change ($($after -join ', ')) aren't AD's SPNs ($($now -join ', ')) with the change applied: correct the request." }
             foreach ($s in ($items | Sort-Object)) {
                 if ($type -eq 'AddSpn') {
-                    & $write "AddSpn:${name}:$s" 'AddSpn' 'krb-add-spn' ([ordered]@{ S = $s; Account = $name }) $now "krb-service-accounts: $s not yet on $name" "setspn -S $s $name, which checks for a duplicate before it adds the SPN (Learn); only the SPNs the request names (WD-173)"
+                    & $write "AddSpn:${name}:$s" 'AddSpn' $(if ($isGmsa) { 'krb-add-spn' } else { 'krb-add-dmsa-spn' }) ([ordered]@{ S = $s; Account = $name }) $now "krb-service-accounts: $s not yet on $name" "setspn -S $s $name, which checks for a duplicate before it adds the SPN (Learn); only the SPNs the request names (WD-173)"
                 } else {
                     $last = if (-not $after.Count) { '. It leaves no SPN: a gMSA with no SPN is outbound-only unless the register records why (WD-154, NPI-STD-15), and outbound-only is set at creation' } else { '' }
-                    & $write "RemoveSpn:${name}:$s" 'RemoveSpn' 'krb-remove-spn' ([ordered]@{ D = $s; Account = $name }) $now "krb-service-accounts: $s still on $name" "setspn -D $s $name (Learn)$last"
+                    & $write "RemoveSpn:${name}:$s" 'RemoveSpn' $(if ($isGmsa) { 'krb-remove-spn' } else { 'krb-remove-dmsa-spn' }) ([ordered]@{ D = $s; Account = $name }) $now "krb-service-accounts: $s still on $name" "setspn -D $s $name (Learn)$last"
                 }
             }
         }
@@ -1029,7 +1032,7 @@ function New-NpiKrbChangePlan {
                 if ($end -gt $bound) { throw "endDate $endText is after $(if ("$($dates.d11.decision)" -eq 'KerberosIsland') { "the island's end of life" } else { 'program G5' }) ($boundText) (WD-165)." }
             }
             $why = if ($type -eq 'Tier') { "Tier $(if ($old['Tier']) { "$($old['Tier']) to " })$($tags.Tier): the certification cadence follows (WD-166)" } else { "End date $(& $get 'endDate'), accepted by the authorizing official (WD-165)" }
-            & $write "RewriteTags:$name" 'RewriteTags' 'krb-set-tags' ([ordered]@{ Identity = $name; Description = $desc }) $was "krb-service-accounts: $name description still as read" "$why. The tags rewritten as the description, naming this request and change (WD-175)"
+            & $write "RewriteTags:$name" 'RewriteTags' $(if ($isGmsa) { 'krb-set-tags' } else { 'krb-set-dmsa-tags' }) ([ordered]@{ Identity = $name; Description = $desc }) $was "krb-service-accounts: $name description still as read" "$why. The tags rewritten as the description, naming this request and change (WD-175)"
             if ($type -eq 'EndDate') { & $note "RecordEndDate:$name" 'RecordEndDate' "Record EndDate $(& $get 'endDate') for $name in Chapter 03's decisions in a reviewed pull request: NPI-KRB-06 and the island list read it there" }
         }
     }
@@ -1123,10 +1126,16 @@ function Assert-NpiKrbPlannedWrite {
             if (-not $m.Count) { throw "Action $($Action.ActionId): refusing an empty retriever group: no host could run the service." }
             if (@($m | Where-Object { "$_" -notmatch '^CN=.+,DC=' }).Count) { throw "Action $($Action.ActionId): each member is a host's distinguished name." }
         }
-        { $_ -in 'krb-add-spn', 'krb-remove-spn' } {
-            $k = if ($_ -eq 'krb-add-spn') { 'S' } else { 'D' }
+        { $_ -in 'krb-add-spn', 'krb-remove-spn', 'krb-add-dmsa-spn', 'krb-remove-dmsa-spn' } {
+            $k = if ($_ -in 'krb-add-spn', 'krb-add-dmsa-spn') { 'S' } else { 'D' }
             if ("$($p[$k])" -notmatch $script:SpnPattern) { throw "Action $($Action.ActionId): -$k must be an SPN in Learn's <service-class>/<host>[:<port>] form." }
-            if ("$($p['Account'])" -cnotmatch '^(gmsa|dmsa)-[a-z0-9-]+\$$') { throw "Action $($Action.ActionId): setspn writes only a managed service account named to the standard." }
+            # The pipeline's SPN calls write a gMSA only; a dMSA's are a person's (WD-163, WD-185).
+            $prefix = if ($_ -in 'krb-add-spn', 'krb-remove-spn') { 'gmsa' } else { 'dmsa' }
+            if ("$($p['Account'])" -cnotmatch ('^' + $prefix + '-[a-z0-9-]+\$$')) { throw "Action $($Action.ActionId): $($call.id) writes only a $(if ($prefix -eq 'gmsa') { 'gMSA' } else { 'dMSA' }) named to the standard." }
+        }
+        { $_ -in 'krb-set-tags', 'krb-set-dmsa-tags' } {
+            $prefix = if ($_ -eq 'krb-set-tags') { 'gmsa' } else { 'dmsa' }
+            if ("$($p['Identity'])" -cnotmatch ('^' + $prefix + '-[a-z0-9-]+\$$')) { throw "Action $($Action.ActionId): $($call.id) writes only a $(if ($prefix -eq 'gmsa') { 'gMSA' } else { 'dMSA' }) named to the standard." }
         }
         { $_ -in 'krb-start-migration', 'krb-complete-migration' } { if ("$($p['SupersededAccount'])" -notmatch '^CN=.+,DC=') { throw "Action $($Action.ActionId): -SupersededAccount must be a distinguished name (Learn)." } }
         'krb-disable-superseded' { if ("$($p['Identity'])" -notmatch '^[0-9a-f-]{36}$') { throw "Action $($Action.ActionId): Disable-ADAccount takes the account's objectGUID." } }
@@ -1144,7 +1153,7 @@ function Assert-NpiKrbPlannedWrite {
         if ($bad) { throw "Action $($Action.ActionId): -Description: $bad." }
     }
     # A change request's tag rewrite names its own request and change too.
-    if ($call.id -eq 'krb-set-tags') {
+    if ($call.id -in 'krb-set-tags', 'krb-set-dmsa-tags') {
         $bad = Test-NpiKrbTags -Tags "$($p['Description'])" -RequestId "$($Action.RequestId)" -ChangeRecord "$($Action.ChangeRecord)"
         if ($bad) { throw "Action $($Action.ActionId): -Description: $bad." }
     }
@@ -1239,9 +1248,9 @@ function Invoke-NpiKrbPlan {
                 'krb-set-retriever-hosts' {
                     if (-not (Test-NpiKrbSameSet @(Get-NpiKrbGroupNow $Writer "$($p['Identity'])") @($a.Before))) { $outcome = 'Skipped'; $detail = 'The group''s members changed since the plan was reviewed; build a new plan' }
                 }
-                'krb-add-spn' { if (@(Get-NpiKrbSpnList (Get-NpiKrbAccountDetail $Writer "$($p['Account'])") | Where-Object { $_ -ieq "$($p['S'])" }).Count) { $outcome = 'Skipped'; $detail = 'Already registered on the account' } }
-                'krb-remove-spn' { if (-not @(Get-NpiKrbSpnList (Get-NpiKrbAccountDetail $Writer "$($p['Account'])") | Where-Object { $_ -ieq "$($p['D'])" }).Count) { $outcome = 'Skipped'; $detail = 'Not registered on the account' } }
-                'krb-set-tags' {
+                { $_ -in 'krb-add-spn', 'krb-add-dmsa-spn' } { if (@(Get-NpiKrbSpnList (Get-NpiKrbAccountDetail $Writer "$($p['Account'])") | Where-Object { $_ -ieq "$($p['S'])" }).Count) { $outcome = 'Skipped'; $detail = 'Already registered on the account' } }
+                { $_ -in 'krb-remove-spn', 'krb-remove-dmsa-spn' } { if (-not @(Get-NpiKrbSpnList (Get-NpiKrbAccountDetail $Writer "$($p['Account'])") | Where-Object { $_ -ieq "$($p['D'])" }).Count) { $outcome = 'Skipped'; $detail = 'Not registered on the account' } }
+                { $_ -in 'krb-set-tags', 'krb-set-dmsa-tags' } {
                     $o = Get-NpiKrbAccountDetail $Writer "$($p['Identity'])"
                     if ("$(if ($o.PSObject.Properties['Description']) { $o.Description })" -ne "$($a.Before)") { $outcome = 'Skipped'; $detail = 'The description changed since the plan was reviewed; build a new plan' }
                 }
@@ -1274,9 +1283,9 @@ function Invoke-NpiKrbPlan {
                     'krb-new-dmsa' { $o = Get-NpiKrbAccountOrNull $Writer "$($p['Name'])`$"; $verified = [bool]($o -and (Get-NpiKrbParentDn "$($o.DistinguishedName)") -eq "$($p['Path'])") }
                     { $_ -in 'krb-set-retrievers', 'krb-set-dmsa-retrievers' } { $verified = ((@(Get-NpiKrbRetrieverList (Get-NpiKrbAccountOrNull $Writer $p['Identity'])) -join '|').ToLowerInvariant() -eq ((@($p['PrincipalsAllowedToRetrieveManagedPassword']) | Sort-Object) -join '|').ToLowerInvariant()) }
                     'krb-set-retriever-hosts' { $verified = Test-NpiKrbSameSet @(Get-NpiKrbGroupNow $Writer "$($p['Identity'])") @((ConvertTo-NpiKrbHashtable $p['Replace'])['member']) }
-                    'krb-add-spn' { $verified = [bool]@(Get-NpiKrbSpnList (Get-NpiKrbAccountDetail $Writer "$($p['Account'])") | Where-Object { $_ -ieq "$($p['S'])" }).Count }
-                    'krb-remove-spn' { $verified = -not @(Get-NpiKrbSpnList (Get-NpiKrbAccountDetail $Writer "$($p['Account'])") | Where-Object { $_ -ieq "$($p['D'])" }).Count }
-                    'krb-set-tags' { $o = Get-NpiKrbAccountDetail $Writer "$($p['Identity'])"; $verified = "$(if ($o.PSObject.Properties['Description']) { $o.Description })" -ceq "$($p['Description'])" }
+                    { $_ -in 'krb-add-spn', 'krb-add-dmsa-spn' } { $verified = [bool]@(Get-NpiKrbSpnList (Get-NpiKrbAccountDetail $Writer "$($p['Account'])") | Where-Object { $_ -ieq "$($p['S'])" }).Count }
+                    { $_ -in 'krb-remove-spn', 'krb-remove-dmsa-spn' } { $verified = -not @(Get-NpiKrbSpnList (Get-NpiKrbAccountDetail $Writer "$($p['Account'])") | Where-Object { $_ -ieq "$($p['D'])" }).Count }
+                    { $_ -in 'krb-set-tags', 'krb-set-dmsa-tags' } { $o = Get-NpiKrbAccountDetail $Writer "$($p['Identity'])"; $verified = "$(if ($o.PSObject.Properties['Description']) { $o.Description })" -ceq "$($p['Description'])" }
                     'krb-start-migration' { $verified = (Get-NpiKrbDelegatedState (Get-NpiKrbAccountOrNull $Writer $p['Identity'])) -eq 1 }
                     'krb-complete-migration' { $verified = (Get-NpiKrbDelegatedState (Get-NpiKrbAccountOrNull $Writer $p['Identity'])) -eq 2 }
                     'krb-disable-superseded' { $verified = -not (Get-NpiKrbSupersededObject $Writer $a $p['Identity']).Enabled }

@@ -4,8 +4,9 @@
     Chapter 06: build the plan for one approved change to an existing gMSA or dMSA (a request pack
     row with RequestKind Change: AddHost, RemoveHost, AddSpn, RemoveSpn, Tier or EndDate). Reads
     only: the account, its retriever group and the hosts. Writes change-plan.json and a manifest.
-    A reviewer approves the plan's SHA-256; Invoke-NpiKerberosIslandAction.ps1 applies it. Every
-    change write is a person's (-RunAs Person) while WD-185 is a draft.
+    A reviewer approves the plan's SHA-256; Invoke-NpiKerberosIslandAction.ps1 applies it. A gMSA's
+    change writes are the pipeline's (-RunAs Pipeline), with the rights WD-185 delegates to it; a
+    dMSA's are a person's (-RunAs Person, WD-163).
 .EXAMPLE
     # Against the fixtures: add PAY03 to gmsa-payroll$'s retriever group.
     ./Invoke-NpiKerberosChange.ps1 -RequestPath tests/fixtures/ch06/change/requests/REQ-2026-0406.json -AdStandardPath tests/fixtures/ch06/inputs/ad-standard.json -ProgramDatesPath tests/fixtures/ch03/inputs/program-dates.json -Cloud gcc -TenantId c0ffee00-0000-4000-8000-000000000001 -Domain corp.contoso.example -FixturePath tests/fixtures/ch06/change/estate.json -KerberosFixturePath tests/fixtures/ch06/change/ad-kerberos.json -AsOf 2026-11-28T12:00:00Z -OutputPath out/change-0406

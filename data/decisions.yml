@@ -2480,7 +2480,7 @@
   pages: [docs/books/guides/service-account-migration.md, docs/books/guides/msa-request-pack.md, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md, examples/non-person-identity/config/calls-ch06.json]
   prs: []
   status: settled
-  note: "Basis: drafted November 28, 2026 for the workbook owner, who asked for a change request type and a name suggester and answered \"Proceed with all recommendations\"; the recommendations included drafting, not settling, any right the pipeline doesn't hold. Approved November 28, 2026: shown the drafted text in the status report, he answered \"Approve\" and chose all three waiting decisions. Until the pages and the kit are updated, they still describe option 1 (a person sends a change's writes); that update follows this decision."
+  note: "Basis: drafted November 28, 2026 for the workbook owner, who asked for a change request type and a name suggester and answered \"Proceed with all recommendations\"; the recommendations included drafting, not settling, any right the pipeline doesn't hold. Approved November 28, 2026: shown the drafted text in the status report, he answered \"Approve\" and chose all three waiting decisions. The pages and the kit now follow option 2 (updated November 29, 2026): the pipeline sends a gMSA's change writes with the three rights, a person sends a dMSA's, and the service accounts guide's Set it up once, step 5, delegates the rights."
 
 - id: WD-186
   date: 2026-11-28

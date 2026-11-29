@@ -574,10 +574,10 @@ Describe 'The separate write path' {
 }
 
 Describe 'Who sends each write (WD-163)' {
-    It 'every write call names runBy: the pipeline for the gMSA creation, retrievers, disable and move; a person for the dMSA steps and a change request''s writes (WD-185 is a draft)' {
+    It 'every write call names runBy: the pipeline for the gMSA creation, retrievers, disable, move and a gMSA''s change writes (WD-185); a person for the dMSA steps' {
         $by = @{}; foreach ($c in @((Get-NpiKrbCall -Task kerberos-apply) | Where-Object { $_.method -eq 'WRITE' })) { $by[$c.id] = $c.runBy }
-        @($by.Keys | Where-Object { $by[$_] -eq 'pipeline' } | Sort-Object) | Should -Be @('krb-disable-superseded', 'krb-move-superseded', 'krb-new-gmsa', 'krb-set-retrievers')
-        @($by.Keys | Where-Object { $by[$_] -eq 'person' } | Sort-Object) | Should -Be @('krb-add-spn', 'krb-complete-migration', 'krb-new-dmsa', 'krb-remove-spn', 'krb-set-dmsa-retrievers', 'krb-set-retriever-hosts', 'krb-set-tags', 'krb-start-migration')
+        @($by.Keys | Where-Object { $by[$_] -eq 'pipeline' } | Sort-Object) | Should -Be @('krb-add-spn', 'krb-disable-superseded', 'krb-move-superseded', 'krb-new-gmsa', 'krb-remove-spn', 'krb-set-retriever-hosts', 'krb-set-retrievers', 'krb-set-tags')
+        @($by.Keys | Where-Object { $by[$_] -eq 'person' } | Sort-Object) | Should -Be @('krb-add-dmsa-spn', 'krb-complete-migration', 'krb-new-dmsa', 'krb-remove-dmsa-spn', 'krb-set-dmsa-retrievers', 'krb-set-dmsa-tags', 'krb-start-migration')
         $t = Get-NpiKrbTask -Task kerberos-apply
         $t.pipelineIdentity | Should -Be 'gmsa-msapipe$'
         @($t.runAs) | Should -Be @('Pipeline', 'Person')

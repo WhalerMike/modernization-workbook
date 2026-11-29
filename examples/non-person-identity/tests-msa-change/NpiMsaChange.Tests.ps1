@@ -32,17 +32,21 @@ BeforeAll {
 AfterAll { Remove-Item -Recurse -Force $script:Tmp -ErrorAction SilentlyContinue }
 
 Describe 'The calls a change uses (config/calls-ch06.json)' {
-    It 'declares each change write for kerberos-apply, run by a person while WD-185 is a draft, with its controls and KSIs' {
-        foreach ($id in 'krb-set-retriever-hosts', 'krb-set-dmsa-retrievers', 'krb-add-spn', 'krb-remove-spn', 'krb-set-tags') {
+    It 'declares each change write for kerberos-apply: a gMSA''s run by the pipeline (WD-185), a dMSA''s by a person (WD-163), with its controls and KSIs' {
+        $want = [ordered]@{ 'krb-set-retriever-hosts' = 'pipeline'; 'krb-add-spn' = 'pipeline'; 'krb-remove-spn' = 'pipeline'; 'krb-set-tags' = 'pipeline'
+            'krb-set-dmsa-retrievers' = 'person'; 'krb-add-dmsa-spn' = 'person'; 'krb-remove-dmsa-spn' = 'person'; 'krb-set-dmsa-tags' = 'person' }
+        foreach ($id in $want.Keys) {
             $c = (Get-NpiKrbCall -Id $id)[0]
             $c.method | Should -Be 'WRITE' -Because $id
-            $c.runBy | Should -Be 'person' -Because $id
+            $c.runBy | Should -Be $want[$id] -Because $id
             @($c.tasks) | Should -Be @('kerberos-apply') -Because $id
             @($c.controls).Count | Should -BeGreaterThan 0 -Because $id
             @($c.ksis).Count | Should -BeGreaterThan 0 -Because $id
         }
         "$((Get-NpiKrbCall -Id krb-add-spn)[0].cmdlet) $(@((Get-NpiKrbCall -Id krb-add-spn)[0].allowedParams) -join ',')" | Should -Be 'setspn S,Account'
         "$((Get-NpiKrbCall -Id krb-remove-spn)[0].cmdlet) $(@((Get-NpiKrbCall -Id krb-remove-spn)[0].allowedParams) -join ',')" | Should -Be 'setspn D,Account'
+        "$((Get-NpiKrbCall -Id krb-add-dmsa-spn)[0].cmdlet) $(@((Get-NpiKrbCall -Id krb-add-dmsa-spn)[0].allowedParams) -join ',')" | Should -Be 'setspn S,Account'
+        "$((Get-NpiKrbCall -Id krb-remove-dmsa-spn)[0].cmdlet) $(@((Get-NpiKrbCall -Id krb-remove-dmsa-spn)[0].allowedParams) -join ',')" | Should -Be 'setspn D,Account'
         (Get-NpiKrbCall -Id krb-retriever-group)[0].cmdlet | Should -Be 'Get-ADGroup'
     }
     It 'still never declares a Remove- cmdlet or Add-ADGroupMember' {
@@ -87,7 +91,7 @@ Describe 'New-NpiKrbChangePlan: one plan per approved change' {
         $w | Should -HaveCount 1
         $w[0].Action | Should -Be 'SetRetrieverHosts'
         $w[0].Cmdlet | Should -Be 'Set-ADGroup'
-        $w[0].RunBy | Should -Be 'person'
+        $w[0].RunBy | Should -Be 'pipeline'
         $w[0].Params.Identity | Should -Be 'CN=DL-gMSA-payroll-Hosts,OU=Groups,DC=corp,DC=contoso,DC=example'
         @($w[0].Params.Replace.member) | Should -Be @('CN=PAY01,OU=Servers,DC=corp,DC=contoso,DC=example', 'CN=PAY02,OU=Servers,DC=corp,DC=contoso,DC=example', 'CN=PAY03,OU=Servers,DC=corp,DC=contoso,DC=example')
         @($w[0].Before) | Should -HaveCount 2
@@ -106,6 +110,7 @@ Describe 'New-NpiKrbChangePlan: one plan per approved change' {
         $w = @((New-Plan (Get-Req 'REQ-2026-0412')).actions | Where-Object Write)
         $w[0].Action | Should -Be 'SetDmsaRetrievers'
         $w[0].Cmdlet | Should -Be 'Set-ADServiceAccount'
+        $w[0].RunBy | Should -Be 'person'
         @($w[0].Params.PrincipalsAllowedToRetrieveManagedPassword) | Should -HaveCount 2
     }
     It 'AddSpn and RemoveSpn: setspn -S and setspn -D, one action per SPN' {
@@ -113,10 +118,12 @@ Describe 'New-NpiKrbChangePlan: one plan per approved change' {
         "$($a.Cmdlet) -S $($a.Params.S) $($a.Params.Account)" | Should -Be 'setspn -S HTTP/payroll-api.corp.contoso.example gmsa-payroll$'
         $d = @((New-Plan (Get-Req 'REQ-2026-0409')).actions | Where-Object Write)[0]
         "$($d.Cmdlet) -D $($d.Params.D) $($d.Params.Account)" | Should -Be 'setspn -D HTTP/payroll-old.corp.contoso.example gmsa-payroll$'
+        "$($a.Call) $($a.RunBy) $($d.Call) $($d.RunBy)" | Should -Be 'krb-add-spn pipeline krb-remove-spn pipeline'
     }
     It 'Tier: the tags rewritten with the new tier, naming this request and change (WD-175)' {
         $w = @((New-Plan (Get-Req 'REQ-2026-0410')).actions | Where-Object Write)[0]
         $w.Action | Should -Be 'RewriteTags'
+        "$($w.Call) $($w.RunBy)" | Should -Be 'krb-set-tags pipeline'
         $w.Params.Description | Should -Be 'SystemId=SYS-0412; Owner1=payroll.owner@contoso.example; Owner2=payroll.backup@contoso.example; Sponsor=finance.sponsor@contoso.example; Environment=prod; Tier=R1; EntraTarget=AppRegistrationFederated; Request=REQ-2026-0410; Change=CHG0041210'
         $w.Before | Should -Match 'Tier=R2; .*Request=REQ-2026-0402'
     }
@@ -155,11 +162,11 @@ Describe 'What New-NpiKrbChangePlan refuses' {
 }
 
 Describe 'Applying a change plan: the same write path, by its hash' {
-    It 'the pipeline refuses every change write (runBy person); a person sends it, and the re-read shows it' {
+    It 'a person outside a test domain is refused a gMSA''s change write (runBy pipeline); the pipeline sends it, and the re-read shows it' {
         $fake = New-Fake -Write
         $p = New-Plan (Get-Req 'REQ-2026-0406') $fake
-        (Invoke-Apply $p 'Pipeline' $fake).Results.Outcome | Should -Be @('Refused')
-        $run = Invoke-Apply $p 'Person' $fake
+        (Invoke-Apply $p 'Person' $fake).Results.Outcome | Should -Be @('Refused')
+        $run = Invoke-Apply $p 'Pipeline' $fake
         $run.Results.Outcome | Should -Be @('Sent')
         $run.Results[0].Verified | Should -BeTrue
         @($fake.Extra.groups | Where-Object Name -EQ 'DL-gMSA-payroll-Hosts')[0].member | Should -Contain 'CN=PAY03,OU=Servers,DC=corp,DC=contoso,DC=example'
@@ -168,19 +175,19 @@ Describe 'Applying a change plan: the same write path, by its hash' {
     It 'setspn -S, setspn -D and the tag rewrite each land and are verified' {
         foreach ($id in 'REQ-2026-0408', 'REQ-2026-0409', 'REQ-2026-0410') {
             $fake = New-Fake -Write
-            $run = Invoke-Apply (New-Plan (Get-Req $id) $fake) 'Person' $fake
+            $run = Invoke-Apply (New-Plan (Get-Req $id) $fake) 'Pipeline' $fake
             @($run.Results | Where-Object Outcome -EQ 'Sent') | Should -HaveCount 1 -Because $id
             $run.Results[0].Verified | Should -BeTrue -Because $id
         }
         $fake = New-Fake -Write
-        $null = Invoke-Apply (New-Plan (Get-Req 'REQ-2026-0410') $fake) 'Person' $fake
+        $null = Invoke-Apply (New-Plan (Get-Req 'REQ-2026-0410') $fake) 'Pipeline' $fake
         @($fake.Estate.ad.serviceAccounts | Where-Object SamAccountName -EQ 'gmsa-payroll$')[0].Description | Should -Match 'Tier=R1; .*Request=REQ-2026-0410'
     }
     It 'skips a write whose account changed after the plan was read' {
         $fake = New-Fake -Write
         $p = New-Plan (Get-Req 'REQ-2026-0406') $fake
         @($fake.Extra.groups | Where-Object Name -EQ 'DL-gMSA-payroll-Hosts')[0].member = @('CN=PAY01,OU=Servers,DC=corp,DC=contoso,DC=example')
-        $run = Invoke-Apply $p 'Person' $fake
+        $run = Invoke-Apply $p 'Pipeline' $fake
         $run.Results.Outcome | Should -Be @('Skipped')
         $run.Results[0].Detail | Should -Match 'changed since the plan was reviewed'
     }
@@ -200,6 +207,15 @@ Describe 'Applying a change plan: the same write path, by its hash' {
         $t = @((New-Plan (Get-Req 'REQ-2026-0410') $fake).actions | Where-Object Write)[0]; $t.RequestId = 'REQ-2026-0999'
         { Assert-NpiKrbPlannedWrite -Writer $w -Action $t -Plan $p } | Should -Throw '*tags name request*'
     }
+    It 'the pipeline''s SPN and tag calls write only a gMSA, and the dMSA''s calls only a dMSA (WD-163, WD-185)' {
+        $fake = New-Fake -Write
+        $w = New-NpiKrbWriter -TenantId $script:Tenant -Domain corp.contoso.example -AdInvoke $fake.Invoke
+        $p = New-Plan (Get-Req 'REQ-2026-0408') $fake
+        $a = @($p.actions | Where-Object Write)[0]; $a.Params.Account = 'dmsa-billing$'
+        { Assert-NpiKrbPlannedWrite -Writer $w -Action $a -Plan $p } | Should -Throw '*krb-add-spn writes only a gMSA*'
+        $t = @((New-Plan (Get-Req 'REQ-2026-0410') $fake).actions | Where-Object Write)[0]; $t.Call = 'krb-set-dmsa-tags'
+        { Assert-NpiKrbPlannedWrite -Writer $w -Action $t -Plan $p } | Should -Throw '*krb-set-dmsa-tags writes only a dMSA*'
+    }
     It 'the entry scripts build the plan and apply it, against the fixtures' {
         $out = Join-Path $script:Tmp 'entry'
         Push-Location $script:Kit
@@ -208,8 +224,8 @@ Describe 'Applying a change plan: the same write path, by its hash' {
             $text[0] | Should -Match '^REQ-2026-0408 AddSpn on gmsa-payroll\$: 1 write\(s\), SHA-256 [0-9a-f]{64}$'
             Join-Path $out 'manifest.json' | Should -Exist
             $sha = (Get-FileHash -Algorithm SHA256 (Join-Path $out 'change-plan.json')).Hash.ToLowerInvariant()
-            $apply = & ./Invoke-NpiKerberosIslandAction.ps1 -PlanPath (Join-Path $out 'change-plan.json') -ApprovedSha256 $sha -RunAs Person -FixturePath tests/fixtures/ch06/change/estate.json -KerberosFixturePath tests/fixtures/ch06/change/ad-kerberos.json -OutputPath (Join-Path $script:Tmp 'entry-apply') -Apply
-            $apply[0] | Should -Be 'Apply as Person: 1 Sent'
+            $apply = & ./Invoke-NpiKerberosIslandAction.ps1 -PlanPath (Join-Path $out 'change-plan.json') -ApprovedSha256 $sha -RunAs Pipeline -FixturePath tests/fixtures/ch06/change/estate.json -KerberosFixturePath tests/fixtures/ch06/change/ad-kerberos.json -OutputPath (Join-Path $script:Tmp 'entry-apply') -Apply
+            $apply[0] | Should -Be 'Apply as Pipeline: 1 Sent'
         } finally { Pop-Location }
     }
 }
