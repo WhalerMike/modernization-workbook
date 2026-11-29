@@ -30,7 +30,7 @@ NIST's guidance supports using outside material. SP 800-50 Rev. 1 tells learning
 
 ## Choosing vendor training
 
-The program's design is that a vendor course earns a place in the curriculum only when it meets four tests.
+The workbook's recommended design is that a vendor course earns a place in the curriculum only when it meets four tests.
 
 1. **It maps to a book procedure.** The course teaches a product skill that a specific chapter or runbook needs. The mapping table later in this chapter is the list.
 2. **It is current.** Vendors retire courses and certifications often, and an outdated one teaches a product that no longer exists. Microsoft retired the Azure Security Engineer Associate certification (AZ-500) and its renewal assessment on August 31, 2026, and introduced the Cloud and AI Security Engineer Associate (SC-500) as the transition path.[^c06-ms-az500] [Chapter 04](04-the-implementation-track.md) re-checks its Microsoft certifications at each program gate; the same check applies to every row here.
@@ -86,11 +86,11 @@ AWS has the same split. AWS GovCloud (US) is a pair of isolated U.S. regions for
 
 A commercial sandbox teaches the procedure, but it doesn't prove how the procedure behaves where the agency runs. Features arrive in the government clouds later or not at all, as [Book 10, Chapter 04](../b10-cloud-boundary/04-gcc-and-the-feature-gap.md) shows for GCC.
 
-The program's design is a two-step lab path. Learners practice in a commercial sandbox, where tenants are easy to get and safe to destroy. Before a gate in [Book 01, Chapter 12](../b01-transformation-arc/12-migration-roadmap.md) passes, the team rehearses the same procedure once in the agency's own non-production government tenant or subscription, and records any step that behaved differently. That rehearsal is where a feature gap from Book 10 turns up as a finding, not as a production surprise.
+The workbook's recommended design is a two-step lab path. Learners practice in a commercial sandbox, where tenants are easy to get and safe to destroy. Before a gate in [Book 01, Chapter 12](../b01-transformation-arc/12-migration-roadmap.md) passes, the team rehearses the same procedure once in the agency's own non-production government tenant or subscription, and records any step that behaved differently. That rehearsal is where a feature gap from Book 10 turns up as a finding, not as a production surprise.
 
 ## Lab tiers
 
-The labs fall into three tiers. The tiers and their names are the program's design.
+The labs fall into three tiers. The tiers and their names are the workbook's recommended design.
 
 | Tier | What it needs | Use it when |
 |---|---|---|
@@ -107,7 +107,7 @@ These rules apply to every lab in this book. Rules 2 and 3 are habits [Chapter 0
 3. **Emergency access first.** Before a lab removes standing access or enforces a sign-in policy, it creates the emergency access accounts and excludes them from every Conditional Access policy that blocks or restricts sign-in, as Microsoft recommends; report-only policies need no exclusion.[^c06-ca-plan]
 4. **Teardown is part of the lab.** Every lab ends by deleting what it created. A lab that leaves resources running becomes an unmanaged system with an unknown owner.
 5. **Keep the lab separate.** A lab tenant is not joined to production. It has no directory synchronization from the production forest, no federation trust with the production tenant, and no credentials that also work in production. SP 800-53 has a control for this, CM-4(1), which analyzes changes in a separate test environment before they reach production; NIST selects it only in the High baseline, so for a Moderate system it is the agency's choice.[^c06-sp80053] The program makes that choice for every lab.
-6. **No production data.** Labs use synthetic identities and synthetic records: invented names, no real Social Security numbers, no copies of production mailboxes or files. SP 800-53's SA-3(2) shows the price of doing otherwise: an organization that uses live data in a preproduction environment has to approve, document and control that use, and protect the environment at the same impact level as the live data.[^c06-sp80053] A lab that holds production data has become a production system, with everything that implies. The program's design is that labs don't.
+6. **No production data.** Labs use synthetic identities and synthetic records: invented names, no real Social Security numbers, no copies of production mailboxes or files. SP 800-53's SA-3(2) shows the price of doing otherwise: an organization that uses live data in a preproduction environment has to approve, document and control that use, and protect the environment at the same impact level as the live data.[^c06-sp80053] A lab that holds production data has become a production system, with everything that implies. The workbook's recommended design is that labs don't.
 7. **Lab artifacts stay in the lab.** Tenant names, object identifiers and exported logs from a lab don't go into the workbook or the curriculum materials, for the same reason [Book 04, Chapter 08](../b04-access/08-pim-self-request-with-approval.md) keeps tenant artifacts out of its pages. The evidence a lab produces goes where the rubric reads it, and the learner's completion goes into the training record.
 
 Costs stay small if labs are short. Microsoft Sentinel, for example, offers a free trial in which the first 10 GB a day ingested on the analytics tier is free for 31 days, though automation and some other charges still apply during the trial.[^c06-sentinel] A lab that seeds a handful of events into one workspace and tears it down fits easily inside that.

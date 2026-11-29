@@ -23,8 +23,8 @@ The tables that [Chapter 10](10-ticket-to-machine.md) relies on: the coordinatio
 :::
 
 ::: {.callout-important}
-## Program design, with illustrative examples
-The lanes, ceilings, severities and response windows in this appendix are the Federal Modernization Program's design, not federal requirements. Where a federal document says something relevant, it is cited. The worked examples are illustrative patterns, not records of a real engagement, and every identifier in them is invented. Product capabilities change quickly; confirm current behavior with each vendor before a plan, procurement or acquisition decision rests on this appendix.
+## Recommended design, with illustrative examples {#program-design-with-illustrative-examples}
+The lanes, ceilings, severities and response windows in this appendix are the workbook's recommended design, not federal requirements. Where a federal document says something relevant, it is cited. The worked examples are illustrative patterns, not records of a real engagement, and every identifier in them is invented. Product capabilities change quickly; confirm current behavior with each vendor before a plan, procurement or acquisition decision rests on this appendix.
 :::
 
 **Watch or present it:** a [narrated, self-running edition of this appendix](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.11.5/B13_Ticket_to_Machine_Narrated.pptx) (about 10 minutes, captions) walks through the loop, the lanes, the tempo and the worked examples; the deck, script and video are on the [Presentations](../../presentations/index.md#reference-b13) page. For the same loop on named products, see the draft example guide [Ticket-to-Machine on ServiceNow and SailPoint](../guides/ttm-servicenow-sailpoint.md), a companion to this vendor-neutral reference.
@@ -193,7 +193,7 @@ So routine issuance is protocol-enforced and engine-driven (see [Certificates in
 
 ## One front door for detection tools
 
-Many tools detect: native cloud posture engines, vulnerability scanners, entitlement-management tools for cloud identity, certificate inventories. The program's rule is that each is a detection engine feeding the one coordination layer, not a second coordination layer of its own. An entitlement tool that finds over-privileged cloud roles raises tasks in the same queue, under the same five clauses, as a posture engine that finds an open storage account. Access requests and recertifications can come from an identity governance front end; they land in the same record, correlated to the same request identifiers, with closure written back.
+Many tools detect: native cloud posture engines, vulnerability scanners, entitlement-management tools for cloud identity, certificate inventories. The workbook's recommended rule is that each is a detection engine feeding the one coordination layer, not a second coordination layer of its own. An entitlement tool that finds over-privileged cloud roles raises tasks in the same queue, under the same five clauses, as a posture engine that finds an open storage account. Access requests and recertifications can come from an identity governance front end; they land in the same record, correlated to the same request identifiers, with closure written back.
 
 Two cautions keep this honest. First, check each detection tool's actual platform coverage before counting on it; in the program's own research, coverage of on-premises virtualization platforms was the gap that recurred across tool categories, and it should be treated as open until a vendor's current documentation shows otherwise. Second, a reviewer will raise alternative architectures: a single multi-cloud posture engine in place of several native ones, or a compliance platform that generates the authorization package directly from machine-readable evidence. Neither changes the one-front-door rule, and both deserve a build-or-buy look before custom investment.
 

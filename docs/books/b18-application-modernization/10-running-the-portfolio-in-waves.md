@@ -42,7 +42,7 @@ The program already has a schedule and a set of gates. [Book 01, Chapter 12](../
 
 In this chapter, G0 to G5 are the program's gates; Gate 1 to Gate 4 are the application gates of [Chapter 07](07-who-governs-the-architecture.md). The gate authorities don't change. The steward clears G0, G1 and G4, the steward and executive sponsor clear G2, the sponsor and steering committee clear G3, and the sponsor and CIO clear G5 ([Book 01, Chapter 12](../b01-transformation-arc/12-migration-roadmap.md#gates-rollback-and-authority)). What changes is the evidence each gate reads. G2 for applications, for example, reads the pilot wave's validation reports, its gate records and the defects found after cut-over, not only the identity drift reports the program's own G2 names.
 
-The program's phase weeks are illustrative, and an application portfolio runs longer than the identity work. The program's design is to keep the phase sequence and gates and let the application waves extend Phase 3 for as long as the portfolio needs, with each wave reporting at the monthly gate review.
+The program's phase weeks are illustrative, and an application portfolio runs longer than the identity work. The workbook's recommended design is to keep the phase sequence and gates and let the application waves extend Phase 3 for as long as the portfolio needs, with each wave reporting at the monthly gate review.
 
 ## Planning waves
 
@@ -50,7 +50,7 @@ AWS's Prescriptive Guidance for large migrations and the Microsoft Cloud Adoptio
 
 **Start small and simple.** AWS recommends that the first waves hold few servers, low-complexity applications and lower environments, and that teams "fail fast," starting small and applying what they learn to later waves.[^c10-aws-wave] Microsoft's guidance is to begin with less complex, lower-risk workloads, move non-production environments before production, and schedule critical systems after the team has shown it can migrate.[^c10-caf-wave]
 
-**But include one hard case.** Microsoft also advises adding one or two complex workloads to each early wave, representative of common patterns such as multi-tier or database-dependent applications, to expose the problems mission-critical applications will raise.[^c10-caf-wave] The program's design takes both pieces of advice: a pilot wave of three to five simple applications plus one representative application with a Db2 or Oracle database and a real interface contract.
+**But include one hard case.** Microsoft also advises adding one or two complex workloads to each early wave, representative of common patterns such as multi-tier or database-dependent applications, to expose the problems mission-critical applications will raise.[^c10-caf-wave] The workbook's recommended design takes both pieces of advice: a pilot wave of three to five simple applications plus one representative application with a Db2 or Oracle database and a real interface contract.
 
 **Group by what must move together.** AWS calls the unit a *move group*: applications and servers that must migrate together, such as applications sharing a database or owned by the same person, and waves are built from one or more move groups.[^c10-aws-wave] Microsoft's guidance groups workloads by shared databases, APIs, authentication services and network connections, and suggests grouping components together when it isn't clear how critical a dependency is.[^c10-caf-plan] The program's input is the dependency map and score from [Chapter 02](02-triaging-the-portfolio.md): dependents move before or with what they depend on, and a master record moves last, or behind a stable interface. For application modernization the strongest grouping rule is the database. Applications that share a Db2 or Oracle schema move in one move group, or one of them goes first behind an interface the others call, which is the strangler-fig approach of [Chapter 03](03-the-target-reference-architecture.md).
 
@@ -58,19 +58,19 @@ AWS's Prescriptive Guidance for large migrations and the Microsoft Cloud Adoptio
 
 ### Three kinds of wave
 
-| Wave | What goes in it | Size (program design) | Exit test |
+| Wave | What goes in it | Size (recommended design) | Exit test |
 |---|---|---|---|
 | Pilot | Three to five low-complexity applications, plus one representative hard case | One factory team | Every application through all four gates of [Chapter 07](07-who-governs-the-architecture.md); every data migration validated; runbooks revised |
 | Factory waves | Move groups ranked by the triage score and the dependency score: value, risk, end-of-support date, funding, dependencies | Set by measured factory throughput, not by ambition | The wave's applications authorized and in production; replaced components scheduled for Phase 4 |
 | Long tail | Applications dispositioned *retain*, applications no team will fund, and applications too entangled to move yet | Not a wave; a managed list | Each has an owner, a reason and a review date |
 
-The long tail is where portfolios rot. An application dispositioned *retain* isn't finished; it's a decision with a date. The program's design gives every retained application a review date, and an application that reaches end of support while retained goes back to triage automatically.
+The long tail is where portfolios rot. An application dispositioned *retain* isn't finished; it's a decision with a date. The workbook's recommended design gives every retained application a review date, and an application that reaches end of support while retained goes back to triage automatically.
 
 ## The modernization factory
 
 A factory is the set of people, platform and repeatable procedures that turns each wave into a routine. AWS uses the same word: its guidance describes building standard operating procedures and automation into a repeatable pattern, "known as a *migration factory*," that is initialized and calibrated first and then run and improved wave by wave. It splits the work into workstreams for foundation, project governance, portfolio and migration, with the portfolio workstream collecting data, prioritizing and planning waves while the migration workstream does the cut-overs.[^c10-aws-phases]
 
-For application modernization the factory has five parts. Each is the program's design, built from earlier chapters.
+For application modernization the factory has five parts. Each is the workbook's recommended design, built from earlier chapters.
 
 | Part | What it is | Owned by |
 |---|---|---|
@@ -105,7 +105,7 @@ The modernization factory changes what an application is. A second, smaller line
 
 ## Metrics
 
-Executives need a few numbers that show whether the portfolio is moving, and engineers need a few that show whether the factory works. The program's design reports both at the monthly gate review.
+Executives need a few numbers that show whether the portfolio is moving, and engineers need a few that show whether the factory works. The workbook's recommended design reports both at the monthly gate review.
 
 | Metric | Definition | Source | Read by |
 |---|---|---|---|
@@ -136,7 +136,7 @@ Waves are also a funding structure. Each wave is a budget request small enough t
 
 A triage done once decays the way any inventory does. The rules point the same way. A-130 asks agencies to inventory software applications when obtained and update the inventory "on an ongoing basis," and to give systems that can't be protected "a high priority for upgrade, replacement, or retirement."[^c10-a130] SP 800-53 asks for a system inventory (PM-5) and a component inventory (CM-8) that are reviewed and updated, and for unsupported components to be replaced (SA-22).[^c10-sp80053] [Chapter 09](09-togaf-and-zachman.md) calls the same thing TOGAF's Phase H.
 
-The program's design for keeping the triage current:
+The workbook's recommended design for keeping the triage current:
 
 1. **Re-score on triggers, not only on a calendar.** An application goes back to triage when a component it depends on has a published end-of-support date within the planning horizon, when an incident or assessment finding touches it, when its run cost or user base changes materially, or when its mission changes.
 2. **Re-score the whole portfolio at least once a year,** aligned with the budget cycle so the next year's waves and funding requests use current scores.

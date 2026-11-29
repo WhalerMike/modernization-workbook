@@ -1,6 +1,6 @@
 ---
 title: "Appendix A — Requirements Mapping: AI Rules to Identity Controls"
-description: "A compliance-enabling map, not a compliance claim: the duties in OMB M-25-21 and M-25-22, the NIST AI Risk Management Framework functions and subcategories, and the NIST SP 800-53 Rev. 5 controls that govern an AI system's identity, each mapped to the identity control the program uses and the Book 17 chapter that carries it, with NIST baseline and FedRAMP 2026 class membership given as separate facts; then the other federal sources the book relies on, and the requirements the source material cited that don't say what was claimed."
+description: "A compliance-enabling map, not a compliance claim: the duties in OMB M-25-21 and M-25-22, the NIST AI Risk Management Framework functions and subcategories, and the NIST SP 800-53 Rev. 5 controls that govern an AI system's identity, each mapped to the identity control the workbook recommends and the Book 17 chapter that carries it, with NIST baseline and FedRAMP 2026 class membership given as separate facts; then the other federal sources the book relies on, and the requirements the source material cited that don't say what was claimed."
 doc-type: workbook-chapter
 audience: [Executive, Technical, Customer]
 family: b17-ai-identity
@@ -19,12 +19,12 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this appendix
-The duties OMB M-25-21 places on agencies, from the Chief AI Officer to the seven high-impact practices, and the acquisition terms in M-25-22, each mapped to the identity control the program uses and the chapter that carries it. The NIST AI Risk Management Framework's four functions and the subcategories that concern identity. The NIST SP 800-53 Rev. 5 controls that govern an AI system's identity, with their NIST SP 800-53B baselines and FedRAMP 2026 classes. Then the other federal sources the book relies on, the claims in the source material that the requirements don't support, and the source list.
+The duties OMB M-25-21 places on agencies, from the Chief AI Officer to the seven high-impact practices, and the acquisition terms in M-25-22, each mapped to the identity control the workbook recommends and the chapter that carries it. The NIST AI Risk Management Framework's four functions and the subcategories that concern identity. The NIST SP 800-53 Rev. 5 controls that govern an AI system's identity, with their NIST SP 800-53B baselines and FedRAMP 2026 classes. Then the other federal sources the book relies on, the claims in the source material that the requirements don't support, and the source list.
 :::
 
 ::: {.callout-important}
 ## Compliance-enabling, not a compliance claim
-This appendix helps an agency use the book's design in its own AI governance, security plans and authorization packages. It doesn't claim that following the book satisfies any requirement or control. Control selection, implementation statements and assessment belong to the agency and its assessors; the official who accepts risk for an AI use case and the authorizing official who accepts risk for the system are the only people who accept it. Requirement wording is summarized; the cited documents govern. The "identity control" column is the program's design, not federal text. Every source was checked between October 21 and November 2, 2026.
+This appendix helps an agency use the book's design in its own AI governance, security plans and authorization packages. It doesn't claim that following the book satisfies any requirement or control. Control selection, implementation statements and assessment belong to the agency and its assessors; the official who accepts risk for an AI use case and the authorizing official who accepts risk for the system are the only people who accept it. Requirement wording is summarized; the cited documents govern. The "identity control" column is the workbook's recommended design, not federal text. Every source was checked between October 21 and November 2, 2026.
 :::
 
 ## How to read the tables

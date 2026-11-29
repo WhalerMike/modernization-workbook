@@ -149,7 +149,7 @@ Claims like these circulate in proposals, vendor material and earlier drafts of 
 
 ## The design contract the program takes from the mandates
 
-The documents set a target and leave the architecture to the agency. The program fills that space with a short design contract that every book applies. These are the program's positions, consistent with the documents above but not required by them.
+The documents set a target and leave the architecture to the agency. The program fills that space with a short design contract that every book applies. These are the workbook's recommended positions, consistent with the documents above but not required by them.
 
 1. **Every decision is anchored to an identity that is verified, not assumed.** Every access decision, certificate event and governance decision traces to an identity proven by cryptographic evidence, independent corroboration or explicit governance authorization. Bindings are untrusted until one of those backs them.
 2. **Identity is necessary, not sufficient.** Decisions evaluate several signals together, as SP 800-207's tenets and M-22-09's device-signal floor describe, and they re-evaluate during a session.

@@ -61,9 +61,9 @@ Mail can be encrypted in three ways that all end at Rights Management: a sender 
 | Best for | Content whose classification is the point (CUI sublabels in [Chapter 02](02-sensitivity-label-architecture.md)) | Scenarios defined by who sends to whom (a partner domain, an office that always sends privacy data externally, a sender's opt-in keyword) |
 | What it can't do | Rely on the sender to remember | Encrypt inbound mail from outside the organization; such mail is delivered unencrypted[^c06-rules] |
 
-The program uses labels for classification and rules for scenarios. A message can match both; a rule that encrypts a message already encrypted by its label doesn't remove the label's protection.
+The workbook recommends labels for classification and rules for scenarios. A message can match both; a rule that encrypts a message already encrypted by its label doesn't remove the label's protection.
 
-**Authority:** Risk-based recommended (the program's position, so that encryption of approved scenarios doesn't depend on the sender), built on Microsoft's documented mail flow rule mechanism.[^c06-rules]
+**Authority:** Risk-based recommended (the workbook's position, so that encryption of approved scenarios doesn't depend on the sender), built on Microsoft's documented mail flow rule mechanism.[^c06-rules]
 **Applies:** License-dependent: Message Encryption for every sender ([Prerequisites](#prerequisites)); Advanced Message Encryption for custom templates, expiry and revocation. Environment-dependent: see the availability table.
 
 ## Decide: the approved message scenarios
@@ -312,7 +312,7 @@ Get-OMEMessageStatus -MessageId "<message-id>" | Format-Table -AutoSize Subject,
 
 ## Key takeaways
 
-- Labels carry classification; mail flow rules carry approved scenarios. The program uses both, and neither depends on a sender remembering.
+- Labels carry classification; mail flow rules carry approved scenarios. The workbook recommends both, and neither depends on a sender remembering.
 - `Test-IRMConfiguration` and an encrypted test to a mailbox the agency controls outside the tenant are the test evidence; the `Get-TransportRule` export is the configuration evidence. Together they are CM-13's minimum for mail.
 - Stage each rule in `Audit` with an incident report, then enforce by ring; disabling a rule is the rollback.
 - Advanced Message Encryption adds expiry and revocation but is license-dependent.

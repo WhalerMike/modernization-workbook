@@ -148,7 +148,7 @@ The authorizing official is outside day-two operations and above it. Four day-tw
 
 ## Who owns each catalog item and runbook
 
-Day-two artifacts are owned the way facts in the authoritative record are: the person who decides what an artifact says is not the person who builds it. The table is program design.
+Day-two artifacts are owned the way facts in the authoritative record are: the person who decides what an artifact says is not the person who builds it. The table is recommended design.
 
 | Artifact | Owner (decides what it says) | Builds and maintains it | Consulted | Reviewed |
 |---|---|---|---|---|
@@ -232,7 +232,7 @@ Two decisions sit above the matrix. How the service desk is staffed and funded b
 
 Day two is where separation of duties is tested hundreds of times a week, so the separations have to be enforced by the platform, not remembered by people.
 
-1. **Executors don't approve.** The service desk, cloud services, the platform owners acting as executors and the automation all act only against an approved, assigned ticket. The service desk supervisor approves routine credential work but never a ticket the supervisor executes. In the program's design the platform records approver and executor as different identities and refuses a ticket where they match ([Book 04, Chapter 06](../b04-access/06-who-decides-access.md#deciding-isnt-doing)).
+1. **Executors don't approve.** The service desk, cloud services, the platform owners acting as executors and the automation all act only against an approved, assigned ticket. The service desk supervisor approves routine credential work but never a ticket the supervisor executes. In the workbook's recommended design the platform records approver and executor as different identities and refuses a ticket where they match ([Book 04, Chapter 06](../b04-access/06-who-decides-access.md#deciding-isnt-doing)).
 2. **Nobody changes the gate they pass through.** The ITSM platform team can't approve changes to approval rules, routing or integrations; the CAB does. The service desk can't edit the routing that sends work to it.
 3. **The CMDB owner doesn't edit identity.** A naming-plane gap is fixed by the DDI team at the source; a CI's owner is set by the system owner. The CMDB owner keeps the model and the queue and has no write path around them.
 4. **The CAB doesn't accept risk.** It authorizes changes. A change that leaves a control unmet goes to the CISO or the authorizing official under the exception rows, with the CAB's record attached.

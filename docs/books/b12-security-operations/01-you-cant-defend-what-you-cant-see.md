@@ -63,7 +63,7 @@ Vendor architecture now makes the distinction concrete. Microsoft Sentinel store
 
 ## The six planes that must emit
 
-Telemetry is emitted by a plane only when someone has designed it to be. The program treats the estate as six planes, each with its own native logging, its own defaults and its own ways of going quiet. The planes are the program's design; the baseline activities in the third column are quoted from M-26-14's Appendix B, item 5.[^c01-m2614]
+Telemetry is emitted by a plane only when someone has designed it to be. The program treats the estate as six planes, each with its own native logging, its own defaults and its own ways of going quiet. The planes are the workbook's recommended design; the baseline activities in the third column are quoted from M-26-14's Appendix B, item 5.[^c01-m2614]
 
 | Plane | What it must emit (examples) | M-26-14 baseline activities it supports | Where this book covers it |
 |---|---|---|---|
@@ -128,7 +128,7 @@ BOD 23-01 (October 3, 2022) requires automated asset discovery every 7 days acro
 
 ### NIST continuous monitoring and FedRAMP's indicators
 
-NIST SP 800-137 defines information security continuous monitoring as "maintaining ongoing awareness of information security, vulnerabilities, and threats to support organizational risk management decisions."[^c01-sp800137] The definition is about awareness, which is to say analysis, not collection. FedRAMP's 2026 Key Security Indicators for cloud service providers say the same thing in their monitoring, logging and auditing theme: KSI-MLA-OSM asks for a SIEM or similar system used and persistently reviewed for centralized, tamper-resistant logging, and KSI-MLA-RVL is one line, "Logs are persistently reviewed and audited."[^c01-ksi] The indicators bind cloud service providers seeking FedRAMP certification, not agencies, but the program uses the same distinction for its own estate: review is the indicator, and storage is a means to it.
+NIST SP 800-137 defines information security continuous monitoring as "maintaining ongoing awareness of information security, vulnerabilities, and threats to support organizational risk management decisions."[^c01-sp800137] The definition is about awareness, which is to say analysis, not collection. FedRAMP's 2026 Key Security Indicators for cloud service providers say the same thing in their monitoring, logging and auditing theme: KSI-MLA-OSM asks for a SIEM or similar system used and persistently reviewed for centralized, tamper-resistant logging, and KSI-MLA-RVL is one line, "Logs are persistently reviewed and audited."[^c01-ksi] The indicators bind cloud service providers seeking FedRAMP certification, not agencies, but the workbook recommends the same distinction for an agency's own estate: review is the indicator, and storage is a means to it.
 
 ## What the program adds
 

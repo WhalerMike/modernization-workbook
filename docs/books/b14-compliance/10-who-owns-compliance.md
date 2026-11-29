@@ -66,7 +66,7 @@ The senior agency official for privacy has agency-wide responsibility and accoun
 
 The authorizing official is "the only organizational official who can accept the security and privacy risk to organizational operations, organizational assets, and individuals." The authorizing official approves plans, memorandums of agreement, and plans of action and milestones, and decides whether a significant change requires reauthorization. For federal agencies the role "is assigned to government personnel only."[^c10-sp80037] The RMF gives the authorizing official, or the designated representative, the approval of the system's categorization, the approval of its security and privacy plans, the selection of its assessor and approval of the assessment plan, the risk analysis and the risk response, and reserves to the authorizing official alone the authorization decision (R-4) and the ongoing authorization decision (M-6).[^c10-sp80037-tasks] The authorizing official also decides how independent the assessor must be.[^c10-sp80037]
 
-The **designated representative** coordinates and conducts the day-to-day work of managing risk on the authorizing official's behalf. The only thing the representative can't do is make and sign the authorization decision, "the acceptance of risk."[^c10-sp80037] In practice the representative is the person the system owner, ISSO and assessor deal with week to week, and the person who decides whether an item needs the authorizing official's own attention. The program's rule is the one [Book 13, Chapter 09](../b13-governance/09-who-governs.md#the-authorizing-officials-role) sets: the representative can prepare every risk acceptance and can attend every board, but every acceptance is signed by the authorizing official.
+The **designated representative** coordinates and conducts the day-to-day work of managing risk on the authorizing official's behalf. The only thing the representative can't do is make and sign the authorization decision, "the acceptance of risk."[^c10-sp80037] In practice the representative is the person the system owner, ISSO and assessor deal with week to week, and the person who decides whether an item needs the authorizing official's own attention. The workbook's recommended rule is the one [Book 13, Chapter 09](../b13-governance/09-who-governs.md#the-authorizing-officials-role) sets: the representative can prepare every risk acceptance and can attend every board, but every acceptance is signed by the authorizing official.
 
 Most agencies have several authorizing officials. Each accepts risk only for the systems and common controls they authorize, so the SOC's controls and the governance platform's controls need authorizing officials of their own when other systems inherit them ([Book 12, Chapter 10](../b12-security-operations/10-who-runs-security-operations.md#the-soc-is-a-common-control-provider)). A system that uses a FedRAMP-certified cloud service still needs the agency's own authorization decision, as [Book 13, Chapter 11](../b13-governance/11-reciprocity-and-one-authorization.md) explains.
 
@@ -82,7 +82,7 @@ SP 800-37's **system security officer** is the role most agencies call the infor
 
 The **ISSM**, the information system security manager, is a common title, not an RMF role. SP 800-37 allows for it in a footnote: organizations may define a system security manager or security manager role with responsibilities like a system security officer's, or with oversight of a security program, and ISSOs may report to it.[^c10-sp80037] SP 800-50 Rev. 1's example policies give the ISSM the authority to waive training-based account suspension and the duty to submit training plans and reports.[^c10-sp80050] In the program's model the ISSM oversees a portfolio of systems and their ISSOs: the ISSM rolls up their plans of action and milestones, reviews their posture reports before they reach the authorizing official, and acts as the CISO's named delegate for provider reports where the CISO chooses one. Agencies that don't use the title give those duties to the CISO's staff.
 
-SP 800-37 doesn't reserve the ISSO role to government personnel. The program's position, as in [Chapter 05](05-program-management-controls.md), is that a contractor may serve as ISSO with documented government oversight, provided the ISSO doesn't also assess the controls they manage.
+SP 800-37 doesn't reserve the ISSO role to government personnel. The workbook's recommended position, as in [Chapter 05](05-program-management-controls.md), is that a contractor may serve as ISSO with documented government oversight, provided the ISSO doesn't also assess the controls they manage.
 
 ### The control assessor
 
@@ -117,11 +117,11 @@ SP 800-37 marks six roles as inherent U.S. Government functions, assigned only t
 | Role | Government personnel only? | Program position |
 |---|---|---|
 | Authorizing official | Yes (SP 800-37, A-130) | Never delegated; signs every risk acceptance |
-| Designated representative | Not stated | A government official, because the role acts for the authorizing official; program design |
+| Designated representative | Not stated | A government official, because the role acts for the authorizing official; recommended design |
 | CIO, CISO, senior agency official for privacy | Yes (SP 800-37) | — |
 | Senior accountable official for risk management, risk executive (function) | Yes (SP 800-37) | — |
-| System owner | Not stated | A government official, because the role answers for the system to the authorizing official; program design |
-| ISSO, ISSM | Not stated | A contractor may serve, with documented government oversight; program design |
+| System owner | Not stated | A government official, because the role answers for the system to the authorizing official; recommended design |
+| ISSO, ISSM | Not stated | A contractor may serve, with documented government oversight; recommended design |
 | Control assessor | Not stated | Government or contracted, with the independence the authorizing official sets |
 | Contingency planning coordinator, supply chain risk lead | Not stated | Government or contractor; the approvals they need sit with government roles |
 
@@ -200,7 +200,7 @@ Two decisions sit above the matrix. The continuous monitoring strategy, with its
 The compliance roles check each other, so the separations matter as much as the assignments.
 
 1. **Nobody assesses their own work.** The assessor isn't the ISSO, the system owner or the engineer who implemented the controls being assessed. CA-2(1)'s impartiality test is the program's test.[^c10-sp80053]
-2. **The authorizing official isn't the system owner for the same system.** SP 800-37 allows one person to hold several roles if there's no conflict of interest.[^c10-sp80037] An official who owns a system's budget and schedule and also accepts its risk is judging their own delivery. The program's design keeps the two apart; where an agency can't, the risk executive (function) should review that system's acceptances.
+2. **The authorizing official isn't the system owner for the same system.** SP 800-37 allows one person to hold several roles if there's no conflict of interest.[^c10-sp80037] An official who owns a system's budget and schedule and also accepts its risk is judging their own delivery. The workbook's recommended design keeps the two apart; where an agency can't, the risk executive (function) should review that system's acceptances.
 3. **The CISO doesn't assess the CISO's common controls.** The CISO may serve as an assessor,[^c10-sp80037] but not over controls the CISO's office implements or provides for inheritance.
 4. **Requesters don't approve their own risk acceptances.** The system owner or ISSO who writes up a gap doesn't approve it. The bounded-exception and risk-acceptance split in [Book 13, Chapter 09](../b13-governance/09-who-governs.md#who-accepts-exceptions) applies to every compliance gap.
 5. **The privacy official's review isn't optional for systems with PII.** An authorization package for such a system without the privacy official's review is incomplete, whatever its security content.[^c10-a130][^c10-sp80037]

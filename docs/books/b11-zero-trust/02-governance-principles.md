@@ -120,7 +120,7 @@ Modeling the boundary has two parts.
 
 **Where each mandate stops.** Binding Operational Directive 25-01 covers cloud tenants that have a finalized SCuBA baseline, starting with Microsoft 365;[^c02-bod2501] it does not reach the network, other cloud platforms without a baseline, or the virtualization estate. The whole-agency requirement rests on the enterprise-wide guidance in Chapter 01, not on the directive's legal scope. [Chapter 04](04-scuba-and-bod-25-01.md) covers what the directive does reach, and [Book 10](../b10-cloud-boundary/index.md) covers the federal cloud boundary itself.
 
-Boundary exceptions are a governance object too. Where an agency deliberately uses a service outside its main cloud boundary, the program's design is to record each one as a named, discrete exception with its own authorizing decision, added to the boundary model at the same time as that decision, so that every exception is governed rather than glossed over.
+Boundary exceptions are a governance object too. Where an agency deliberately uses a service outside its main cloud boundary, the workbook's recommended design is to record each one as a named, discrete exception with its own authorizing decision, added to the boundary model at the same time as that decision, so that every exception is governed rather than glossed over.
 
 ## Governance decisions for this quarter
 

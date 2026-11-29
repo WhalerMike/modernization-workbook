@@ -26,7 +26,7 @@ Federal compliance is usually described as a list of obligations: a control base
 
 That is the difference between a promise and proof. A promise is a statement in a system security plan, backed by evidence someone gathered by hand for the last assessment. It was true on the day it was signed and has been aging since. Proof is a record the system itself produces: what the control covers, when it was last checked and what it found, in a form another reviewer can check again and get the same answer.
 
-The program's position, set out across this book, is that most of an agency's compliance debt isn't a shortage of staff or budget. It is a design mismatch. An estate built for a perimeter, with identity, addressing and evidence spread across separate tools, can describe its controls but can't prove them continuously, because nothing in the design produces the records. Adding reviewers to that estate makes the reporting heavier without making it truer. Rebuilding the parts that produce the records, chiefly authoritative asset identity, cryptographic identity and a single evidence contract, changes what the agency can show. That is a design position, not an external requirement, and the rest of the workbook argues it domain by domain.
+The workbook's recommended position, set out across this book, is that most of an agency's compliance debt isn't a shortage of staff or budget. It is a design mismatch. An estate built for a perimeter, with identity, addressing and evidence spread across separate tools, can describe its controls but can't prove them continuously, because nothing in the design produces the records. Adding reviewers to that estate makes the reporting heavier without making it truer. Rebuilding the parts that produce the records, chiefly authoritative asset identity, cryptographic identity and a single evidence contract, changes what the agency can show. That is a design position, not an external requirement, and the rest of the workbook argues it domain by domain.
 
 ![The same control stated two ways: a promise is a snapshot assembled for the assessment; proof is a record the system emits and anyone can re-check. Both reach the authorizing official, who alone accepts the residual risk.](../../images/diagrams/b14-compliance/svg/ch01-promise-and-proof.svg){#fig-ch01-promise-and-proof fig-alt="At the top, a slate card: one control in the system security plan, for example every component is in the inventory, CM-8. Two columns lead down from it. The red column, labeled a promise, has three cards: a statement that it is done, written by the control owner; evidence gathered by hand, screenshots and exports for the assessor; true on the day it is signed, ages until the next cycle. The green column, labeled proof, has three cards: the system emits the record, asset identity plus time; machine-readable and current, regenerated on a schedule; anyone can re-check it, assessor, ISSO or the next reviewer. A dashed red arrow labeled a snapshot and a solid green arrow labeled a record both lead to a violet card at the bottom: the authorizing official accepts the residual risk on what can be shown, at least annually tested, ideally on an ongoing basis."}
 
@@ -40,7 +40,7 @@ The program's position, set out across this book, is that most of an agency's co
 | Federal agency (authorizing official, ISSO, CISO, system owner) | Operates its own systems, on premises or on top of a certified cloud service, and authorizes each one | FISMA, OMB Circular A-130, NIST's standards and the Risk Management Framework, CISA's binding operational and emergency directives, OMB memoranda |
 | Assessor (an independent assessment organization, or the agency's own assessment function) | Tests either party's evidence | Whichever framework it assesses against |
 
-The table is a simplification, and the program uses it as one. An agency running its own tenant in a government cloud acts partly like a provider for the systems it hosts there, and an integrator building on a certified service for an agency sits in a fourth position. The common case is still the useful one: for any open compliance question, the first thing to settle is whether the answer starts with "we have to" or "our provider has to."
+The table is a simplification, and the workbook uses it as one. An agency running its own tenant in a government cloud acts partly like a provider for the systems it hosts there, and an integrator building on a certified service for an agency sits in a fourth position. The common case is still the useful one: for any open compliance question, the first thing to settle is whether the answer starts with "we have to" or "our provider has to."
 
 ### The provider's certification is evidence, not the agency's authorization
 
@@ -100,7 +100,7 @@ Put together, the requirement is not exotic. The agency must know, at least annu
 
 ### What the program counts as proof
 
-The program sets a definition, and it is a design choice, not a federal rule. A control counts as closed when four things are true:
+The workbook recommends a definition, and it is a design choice, not a federal rule. A control counts as closed when four things are true:
 
 1. **The evidence is produced by the system**, not assembled by staff for the assessment.
 2. **It is machine-readable**, so a reviewer or a tool can read it without interpretation.
@@ -119,7 +119,7 @@ The program's own reading of a typical estate, a framing pattern rather than any
 - **Authentication events (IA-2)** that legacy protocols don't record in a form the SIEM can tie to a user and device.
 - **Stored credentials (IA-5)** in database logins that no credential system inventories or rotates.
 
-Each of these becomes a plan of action and milestones item that comes back every cycle, because manual evidence assembly can close the paperwork but can't keep it closed. Each is closed, in the program's design, by a mechanism that produces its own record: an IPAM platform that creates the address, name and inventory entry together, a signed and validating resolver, a single log stream, token-based authentication, managed identities in place of stored passwords. The books on those domains carry the detail ([Book 08](../b08-ddi/index.md), [Book 02](../b02-identity/index.md), [Book 12](../b12-security-operations/index.md)).
+Each of these becomes a plan of action and milestones item that comes back every cycle, because manual evidence assembly can close the paperwork but can't keep it closed. Each is closed, in the workbook's recommended design, by a mechanism that produces its own record: an IPAM platform that creates the address, name and inventory entry together, a signed and validating resolver, a single log stream, token-based authentication, managed identities in place of stored passwords. The books on those domains carry the detail ([Book 08](../b08-ddi/index.md), [Book 02](../b02-identity/index.md), [Book 12](../b12-security-operations/index.md)).
 
 ## Why assessment tools aren't a roadmap
 
@@ -129,7 +129,7 @@ ScubaGear is a good example because its purpose is precise. CISA describes it as
 
 What a tool like this can't do follows from what it is. It measures a configuration against an intended state. It can tell an agency that DNSSEC isn't enabled; it can't design the naming platform that makes DNSSEC enforceable across every environment. It can score Zero Trust maturity as "Traditional"; it can't design the identity, policy and device chain that moves it to "Advanced." It covers the surface it was built for, a cloud tenant, and not the network, the data tier or the on-premises estate around it. A conformance tool measures drift from an intended state; it can't author one. Run against an estate with no target design, it measures drift from nothing.
 
-So the program puts assessment last, not first. The sequence below is the program's design, not a federal requirement:
+So the program puts assessment last, not first. The sequence below is the workbook's recommended design, not a federal requirement:
 
 | Phase | Activity | What it produces |
 |---|---|---|
@@ -149,7 +149,7 @@ Four limits keep this chapter's argument in proportion.
 - **This is guidance, not legal advice.** It is a way of sorting obligations and evidence, not a substitute for the agency's own legal, privacy and ISSO review of its posture.
 - **Moderate is where most civilian cloud systems sit, not where all of them sit.** High-impact systems and national security systems have their own baselines and rules, and are out of scope here.
 - **Proof doesn't remove judgment.** A record can show that a control ran and what it found. Whether the remaining risk is acceptable is still the authorizing official's decision, and no evidence pipeline makes it for them.
-- **The program's design isn't the only way to produce proof.** The four properties above can be met with many tools. What matters is that the evidence comes from the systems, stays current and can be checked again, not which product emits it.
+- **The workbook's recommended design isn't the only way to produce proof.** The four properties above can be met with many tools. What matters is that the evidence comes from the systems, stays current and can be checked again, not which product emits it.
 
 ## What leadership should take from this
 

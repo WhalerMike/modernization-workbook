@@ -190,7 +190,7 @@ Simulated phishing belongs to the awareness program, and [Book 14, Chapter 09](.
 
 The help desk becomes a target the moment users learn to trust it. CISA's advisory on the Scattered Spider group, last revised July 29, 2025, describes actors who posed as company IT or help desk staff by phone or text to get credentials from employees, convinced employees to share one-time passwords, and also posed as employees to the help desk. Its mitigations include phishing-resistant MFA for all services to the extent possible and continued "diligent employee training against vishing and spearphishing."[^c07-cisa-spider] Users can't verify a caller's identity, but they can know the rules the real help desk follows, and refuse anything outside them.
 
-The rules below are the program's design, consistent with the verification ladder in [Book 15, Chapter 03](../b15-day2-operations/03-intake-triage-and-routing.md#verify-the-person-before-a-sensitive-action). The agency should publish its own version, with its own contact channels, and repeat it in every wave's messages.
+The rules below are the workbook's recommended design, consistent with the verification ladder in [Book 15, Chapter 03](../b15-day2-operations/03-intake-triage-and-routing.md#verify-the-person-before-a-sensitive-action). The agency should publish its own version, with its own contact channels, and repeat it in every wave's messages.
 
 | The help desk will | The help desk will never |
 |---|---|
@@ -213,7 +213,7 @@ Microsoft's phishing-resistant deployment guidance gives a concrete cadence for 
 
 ![Training and messages around one migration wave, paced by help desk volume.](../../images/diagrams/b16-people/svg/ch07-wave-communications.svg){#fig-ch07-wave-communications fig-alt="A top-to-bottom sequence of six cards for one wave. First, a slate card at 60 to 45 days before enforcement: announce the change, explain why, open registration and name champions. Second, a blue card at 30 days: assign the wave's training modules, announce the enforcement date and the help desk's rules. Third, a blue card at 15 to 7 days: reminders with help desk contacts, drop-in sessions and a list of users not yet registered sent to managers. Fourth, an amber card, the wave's readiness check: registration rate, training completion and help desk ticket volume against the wave's thresholds, with an amber arrow labeled hold back to the reminders if the check fails. Fifth, a green card on enforcement day: the 24-hour notice and the enforcement itself, with floor support. Sixth, a violet card for the two weeks after: short follow-up lessons on what users got wrong, feedback collected, and the next wave's messages adjusted."}
 
-The program's wave calendar applies that cadence to each group. The days are relative to the wave's enforcement date and are program defaults.
+The program's wave calendar applies that cadence to each group. The days are relative to the wave's enforcement date and are the workbook's recommended defaults.
 
 | When | Users are told or asked to | Managers are told | Help desk and champions |
 |---|---|---|---|
@@ -246,7 +246,7 @@ A Zero Trust assessment can find that controls users depend on, such as Authenti
 - **Attack chain interrupted:** MFA fatigue and approval of an attacker's prompt (Credential Access); phishing that imitates encrypted-mail or reset notices (Initial Access); users working around a block or a data rule (Exfiltration)
 :::
 
-**Authority:** **Mandated** for the training itself: 5 CFR 930.301 requires training when the system environment or procedures change significantly, and AT-2 asks for literacy training when system changes require it (both above). **Risk-based recommended** for the module content and the measures below, as the program's design. **Applies:** the labeled-information subsection is **license-dependent** and **environment-dependent**, taught only where the agency has the Purview features licensed and published.
+**Authority:** **Mandated** for the training itself: 5 CFR 930.301 requires training when the system environment or procedures change significantly, and AT-2 asks for literacy training when system changes require it (both above). **Risk-based recommended** for the module content and the measures below, as the workbook's design. **Applies:** the labeled-information subsection is **license-dependent** and **environment-dependent**, taught only where the agency has the Purview features licensed and published.
 
 **Control states.** <!-- Book 00, Appendix D: Designed, Configured, Enforced, Evidenced, Operated -->
 
@@ -301,7 +301,7 @@ The program's checklist for every end-user module, as design:
 
 ## Keeping the material current and agency-neutral
 
-The training changes as fast as the products do. Microsoft renamed Azure AD, put its report add-ins into maintenance mode, changed Authenticator's push behavior and added passkey options within a few years, and every one of those changes broke a screenshot somewhere. The program's design keeps end-user material in short modules, each with an owner and a review date, built from templates in which the agency's names, addresses and contacts are placeholders filled in once. Product facts carry the date they were checked. A module whose review date has passed is withdrawn from the next wave until it is checked, because outdated instructions teach users to distrust all instructions.
+The training changes as fast as the products do. Microsoft renamed Azure AD, put its report add-ins into maintenance mode, changed Authenticator's push behavior and added passkey options within a few years, and every one of those changes broke a screenshot somewhere. The workbook's recommended design keeps end-user material in short modules, each with an owner and a review date, built from templates in which the agency's names, addresses and contacts are placeholders filled in once. Product facts carry the date they were checked. A module whose review date has passed is withdrawn from the next wave until it is checked, because outdated instructions teach users to distrust all instructions.
 
 ## What changes, in one table
 

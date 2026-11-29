@@ -58,7 +58,7 @@ PM-1 asks for one plan for the whole organization. It must give "an overview of 
 
 The plan is the document every other control is read against. A system security plan says which common controls a system inherits; the program plan says who provides them and how they're kept current. Without it there is no authoritative statement of what the program is trying to achieve, so an assessor has nothing to measure a system's tailoring decisions against.
 
-The program's template for the plan has six sections. The structure is the program's design; the content each section asks for comes from PM-1 and A-130.
+The program's template for the plan has six sections. The structure is the workbook's recommended design; the content each section asks for comes from PM-1 and A-130.
 
 | Section | What it holds |
 |---|---|
@@ -79,7 +79,7 @@ PM-2 is one sentence: appoint "a senior agency information security officer with
 
 PM-10 asks the organization to manage its systems' security and privacy state through authorization processes, to "designate individuals to fulfill specific roles and responsibilities within the organizational risk management process," and to integrate authorization into an organization-wide risk management program.[^c05-sp80053] SP 800-37 Rev. 2 makes role assignment the first task of the Risk Management Framework (Task P-1), with the head of agency, the CIO and the senior agency official for privacy primarily responsible.[^c05-sp80037]
 
-Two of those roles are reserved to government staff. SP 800-37 calls the authorizing official "an inherent U.S. Government function" that "is assigned to government personnel only," and says the same of the senior agency information security officer, which organizations may also call the chief information security officer.[^c05-sp80037] The authorizing official "is the only organizational official who can accept the security and privacy risk," and the one activity the official can't delegate to a designated representative is the authorization decision itself.[^c05-sp80037] The earlier template's note that the system security officer "may be a contractor with documented oversight" is the program's design position; SP 800-37 doesn't reserve that role. Its note that the assessor "must be FedRAMP-recognized" is corrected: a FedRAMP-recognized assessor is how a cloud provider is certified, while an agency selects the assessors for its own systems under CA-2, with CA-2(1) asking for independent assessors at the Moderate and High baselines.[^c05-sp80053]
+Two of those roles are reserved to government staff. SP 800-37 calls the authorizing official "an inherent U.S. Government function" that "is assigned to government personnel only," and says the same of the senior agency information security officer, which organizations may also call the chief information security officer.[^c05-sp80037] The authorizing official "is the only organizational official who can accept the security and privacy risk," and the one activity the official can't delegate to a designated representative is the authorization decision itself.[^c05-sp80037] The earlier template's note that the system security officer "may be a contractor with documented oversight" is the workbook's recommended position; SP 800-37 doesn't reserve that role. Its note that the assessor "must be FedRAMP-recognized" is corrected: a FedRAMP-recognized assessor is how a cloud provider is certified, while an agency selects the assessors for its own systems under CA-2, with CA-2(1) asking for independent assessors at the Moderate and High baselines.[^c05-sp80053]
 
 The role matrix below is the program's template. It names roles against activities; the PM-2 and PM-10 evidence is the same matrix with a named person in every cell that carries an R or an A, and the signed appointment of the senior agency information security officer.
 
@@ -116,7 +116,7 @@ The center of the strategy is the risk tolerance statement, signed by the head o
 
 [Appendix G](appendix-g-prepare-step-templates.md#template-1-risk-management-strategy-and-risk-tolerance-p-2) gives a fill-in outline for the strategy and the tolerance statement, and leaves every value to the agency.
 
-The program's starting register in [Book 00, Appendix A](../b00-orientation/appendix-a-risk-register-and-traceability.md) rates likelihood from Low to High and impact from Low to Critical, and says an agency can re-rate on whatever scale its risk assessment uses. For an agency register that scores numerically, the program's design is to score each risk as likelihood times impact, each on a 1-to-5 scale, and set a response window by score: document and monitor at 1–4, a POA&M within 90 days at 5–9, within 30 days at 10–15, and escalation to the authorizing official with a POA&M within 15 days at 16–25. Those thresholds are the program's design, not federal requirements. Where a federal timeline applies, it governs: a vulnerability in CISA's Known Exploited Vulnerabilities catalog carries the remediation timeline BOD 26-04 sets, whatever the register's score.[^c05-bod2604]
+The program's starting register in [Book 00, Appendix A](../b00-orientation/appendix-a-risk-register-and-traceability.md) rates likelihood from Low to High and impact from Low to Critical, and says an agency can re-rate on whatever scale its risk assessment uses. For an agency register that scores numerically, the workbook's recommended design is to score each risk as likelihood times impact, each on a 1-to-5 scale, and set a response window by score: document and monitor at 1–4, a POA&M within 90 days at 5–9, within 30 days at 10–15, and escalation to the authorizing official with a POA&M within 15 days at 16–25. Those thresholds are the workbook's recommended design, not federal requirements. Where a federal timeline applies, it governs: a vulnerability in CISA's Known Exploited Vulnerabilities catalog carries the remediation timeline BOD 26-04 sets, whatever the register's score.[^c05-bod2604]
 
 ## The plan of action and milestones process (PM-4)
 
@@ -130,7 +130,7 @@ PM-5 asks the organization to "develop and update" an inventory of organizationa
 
 The earlier material conflated two inventories, and this chapter separates them. PM-5 is the list of *systems*: each authorization boundary, with its owner, impact level, authorizing official and authorization status. The list of *components* inside a boundary is CM-8, a system-level control in all three NIST baselines.[^c05-sp80053] An assessor reads PM-5 first, to find out which systems exist, and then each system's CM-8 inventory, to find out what's in it. The two must agree: every component belongs to a system on the PM-5 list, and every system on the list has a component inventory.
 
-The program builds both from the same sources, in three layers. This is the program's design.
+The program builds both from the same sources, in three layers. This is the workbook's recommended design.
 
 - **Infrastructure.** A scheduled Azure Resource Graph query exports every resource in the subscriptions assigned to each boundary, tagged with the system's identifier from the PM-5 list.
 - **Software.** The build pipeline produces a software bill of materials for each deployed artifact ([Chapter 07](07-supply-chain-risk-management.md)). A monthly reconciliation compares the software inventory with the infrastructure inventory, and an unexplained difference that lasts 30 days becomes a POA&M item.
@@ -177,7 +177,7 @@ The PM-11 artifact is a register of mission and business processes, each with th
 
 PM-7 asks for an enterprise architecture developed and maintained "with consideration for information security, privacy, and the resulting risk."[^c05-sp80053] OMB requires agencies to develop an enterprise architecture and to "incorporate Federal information security and privacy requirements into the agency's enterprise architecture."[^c05-a130] Circular A-130 also says what the architecture contains: agencies "shall develop an enterprise architecture (EA) that describes the baseline architecture, target architecture, and a transition plan to get to the target architecture," aligned to the agency's information resources management strategic plan.[^c05-a130-ea] For the estate the workbook covers, the program's assessment, target estate and phase plan are that baseline, target and transition plan ([Book 00, Appendix C](../b00-orientation/appendix-c-funding-and-acquisition.md#the-program-as-the-enterprise-architecture)). SP 800-37 Task P-16 places each system within it.[^c05-sp80037]
 
-The program implements PM-7 as review gates in the system life cycle. A system passes five gates, and at each one the record shows the security and privacy review that happened. The gates are the program's design.
+The program implements PM-7 as review gates in the system life cycle. A system passes five gates, and at each one the record shows the security and privacy review that happened. The gates are the workbook's recommended design.
 
 1. **Concept.** Security categorization, a privacy threshold analysis, the proposed boundary and data flows.
 2. **Design.** Control selection and tailoring, a threat model, supply chain requirements written into the acquisition.
@@ -195,9 +195,9 @@ PM-6 is one sentence: "develop, monitor, and report on the results of informatio
 
 The two controls fit together. PM-31's metrics are the measures PM-6 reports, and a measure that isn't in the strategy is a number with no frequency, owner or response behind it. [Book 12, Chapter 12](../b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md) defines the program's metric set and the pipeline that produces it; [Book 13, Chapter 12](../b13-governance/12-governance-at-scale.md) explains why the organization-wide metrics have to stay comparable across programs. This chapter doesn't repeat them.
 
-The earlier material mapped each monitoring dimension to a FedRAMP Key Security Indicator theme, and two of the mappings were wrong: it put endpoint threats under the Policy and Inventory theme, which covers inventories and program reviews, not endpoints. The program no longer uses indicator themes to label the agency's own monitoring, because the indicators bind providers. The dimensions themselves stand as the program's design:
+The earlier material mapped each monitoring dimension to a FedRAMP Key Security Indicator theme, and two of the mappings were wrong: it put endpoint threats under the Policy and Inventory theme, which covers inventories and program reviews, not endpoints. The program no longer uses indicator themes to label the agency's own monitoring, because the indicators bind providers. The dimensions themselves stand as the workbook's recommended design:
 
-| Dimension | Cadence (program design) | Where it is built |
+| Dimension | Cadence (recommended design) | Where it is built |
 |---|---|---|
 | Identity anomalies | Real time | [Book 12, Chapter 03](../b12-security-operations/03-identity-telemetry.md) |
 | Network anomalies | Real time | [Book 12, Chapter 05](../b12-security-operations/05-from-log-warehouse-to-detection.md) |
@@ -215,7 +215,7 @@ FISMA sets the floor for testing: periodic testing and evaluation of the effecti
 | Activity | Frequency | Responsible | Evidence |
 |---|---|---|---|
 | Control assessment by an independent assessor | At least annually, as FISMA sets the floor[^c05-fisma] | Assessor, selected by the authorizing official | Assessment report |
-| Penetration test | Annually (program design); CA-8 is in the NIST High baseline only[^c05-sp80053] | Assessor | Test report |
+| Penetration test | Annually (recommended design); CA-8 is in the NIST High baseline only[^c05-sp80053] | Assessor | Test report |
 | Incident response tabletop | Twice a year | System security officer, SOC lead | After-action report |
 | Automated control monitoring | Continuous | DevSecOps, SOC | Monitoring dashboard and exported results |
 | Vulnerability scanning | Continuous | SOC | Scanner output ([Book 12, Chapter 06](../b12-security-operations/06-vulnerability-management.md)) |
@@ -227,7 +227,7 @@ The training plan covers role-based security awareness for all users, program pr
 
 ## Security contacts (PM-15)
 
-PM-15 asks the organization to "establish and institutionalize contact with selected groups and associations within the security and privacy communities" for three purposes: ongoing education and training, staying current with recommended practices and technologies, and sharing current threat, vulnerability and incident information.[^c05-sp80053] The artifact is a contact registry, kept by the senior agency information security officer and reviewed on a cadence the program sets (quarterly, in its design).
+PM-15 asks the organization to "establish and institutionalize contact with selected groups and associations within the security and privacy communities" for three purposes: ongoing education and training, staying current with recommended practices and technologies, and sharing current threat, vulnerability and incident information.[^c05-sp80053] The artifact is a contact registry, kept by the senior agency information security officer and reviewed on a cadence the agency sets (quarterly, as the workbook recommends).
 
 The earlier registry needed corrections. It listed email addresses for CISA's incident reporting and KEV teams; federal agencies report incidents to CISA through the CISA Incident Reporting Form, within one hour of the incident being identified by the agency's top-level computer security incident response team, security operations center or IT department.[^c05-cisa-ir] It listed the MS-ISAC as a federal threat-sharing membership; the MS-ISAC describes itself as the cybersecurity partner for "U.S. State, Local, Tribal, and Territorial (SLTT) government organizations," and moved to a member-funded model in 2025.[^c05-msisac] A federal agency's primary government channel is CISA. The registry the program keeps has four groups:
 
@@ -244,7 +244,7 @@ The evidence is the registry with its review dates, and a record that the contac
 
 PM-30 asks for "an organization-wide strategy for managing supply chain risks associated with the development, acquisition, maintenance, and disposal of systems, system components, and system services," implemented consistently and reviewed at a set frequency.[^c05-sp80053] OMB requires agencies to "develop supply chain risk management plans as described in NIST SP 800-161."[^c05-a130] The current edition is SP 800-161 Rev. 1, *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations*, published May 2022 and updated November 1, 2024.[^c05-sp800161]
 
-The strategy is the organizational commitment that turns a software-composition pipeline into a governed program. The pipeline produces bills of materials, vulnerability reports and exploitability statements; the strategy says who owns supply chain risk, how suppliers are assessed, what contracts require and how findings feed the risk register. [Chapter 07](07-supply-chain-risk-management.md) covers the pipeline, the formats and the supplier terms. This chapter covers only the strategy's governance shape, which is the program's design:
+The strategy is the organizational commitment that turns a software-composition pipeline into a governed program. The pipeline produces bills of materials, vulnerability reports and exploitability statements; the strategy says who owns supply chain risk, how suppliers are assessed, what contracts require and how findings feed the risk register. [Chapter 07](07-supply-chain-risk-management.md) covers the pipeline, the formats and the supplier terms. This chapter covers only the strategy's governance shape, which is the workbook's recommended design:
 
 | Role | Responsibility in the program's charter |
 |---|---|
@@ -270,12 +270,12 @@ Three of the earlier material's claims about this strategy are corrected. The bi
 | The authorizing official and senior agency information security officer roles are reserved to government personnel; risk acceptance can't be delegated | NIST guidance | SP 800-37 Rev. 2, Appendix D[^c05-sp80037] |
 | Security testing at least annually | Requirement | 44 U.S.C. §3554(b)(5)[^c05-fisma] |
 | Federal incident reports to CISA within one hour | Requirement | CISA federal incident notification guidelines[^c05-cisa-ir] |
-| The six-section program plan template and the role matrix | Program design | — |
-| The risk scoring matrix and its 90/30/15-day response windows | Program design | — |
-| The three-layer inventory build and the 30-day reconciliation rule | Program design | — |
-| The five life-cycle gates for enterprise architecture | Program design | — |
-| The testing schedule's frequencies, except the annual floor | Program design | — |
-| The supply chain charter's roles and assessment triggers | Program design | — |
+| The six-section program plan template and the role matrix | Recommended design | — |
+| The risk scoring matrix and its 90/30/15-day response windows | Recommended design | — |
+| The three-layer inventory build and the 30-day reconciliation rule | Recommended design | — |
+| The five life-cycle gates for enterprise architecture | Recommended design | — |
+| The testing schedule's frequencies, except the annual floor | Recommended design | — |
+| The supply chain charter's roles and assessment triggers | Recommended design | — |
 
 ::: {.callout-tip}
 ## Continue the book

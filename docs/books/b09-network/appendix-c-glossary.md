@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this appendix
-Definitions of the terms Book 09 uses, in alphabetical order, each in one or two sentences. Where a definition rests on an external fact, such as a standard, a directive or a product behavior, it carries a footnote. Where the book's sources used a term wrongly, the entry says so. Program design terms (phase inversion, governor, residual architecture) are the book's own and carry no footnote. [Appendix B](appendix-b-requirements-mapping.md) maps the requirements behind these terms to chapters and evidence.
+Definitions of the terms Book 09 uses, in alphabetical order, each in one or two sentences. Where a definition rests on an external fact, such as a standard, a directive or a product behavior, it carries a footnote. Where the book's sources used a term wrongly, the entry says so. Design terms (phase inversion, governor, residual architecture) are the book's own and carry no footnote. [Appendix B](appendix-b-requirements-mapping.md) maps the requirements behind these terms to chapters and evidence.
 :::
 
 ## A–C
@@ -237,7 +237,7 @@ SSE (security service edge)
 : The security services layer of SASE: the secure web gateway, cloud access security broker, firewall and zero trust network access functions that sit above SD-WAN and inspect and govern traffic. See [Chapter 02](02-transport-is-physics-control-is-compliance.md) and [Chapter 05](05-sd-wan-sase-and-governed-transport.md).
 
 STIG (Security Technical Implementation Guide)
-: A configuration guide for a specific product and version.[^aC-stig] It isn't part of the Moderate civilian baseline; since CIS stopped listing an IIS benchmark, the program uses the IIS STIGs as its IIS hardening baseline ([Chapter 11](11-field-office-wan-transformation.md)). See CIS Benchmarks, CM-6 and NCP.
+: A configuration guide for a specific product and version.[^aC-stig] It isn't part of the Moderate civilian baseline; since CIS stopped listing an IIS benchmark, the workbook recommends the IIS STIGs as the IIS hardening baseline ([Chapter 11](11-field-office-wan-transformation.md)). See CIS Benchmarks, CM-6 and NCP.
 
 ## T–Z
 

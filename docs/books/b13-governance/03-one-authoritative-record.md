@@ -60,7 +60,7 @@ A document registry lists every artifact, what it is and whether it is an author
 
 ### The consumer rule
 
-Runtime systems read the record. They don't write to it, except through the governed change process (a reviewed pull request) or tooling explicitly designated to do so. The program's design adds three rules for how code consumes the record:
+Runtime systems read the record. They don't write to it, except through the governed change process (a reviewed pull request) or tooling explicitly designated to do so. The workbook's recommended design adds three rules for how code consumes the record:
 
 1. **Resolve by a stable reference.** Code looks up a governance artifact through a stable, package-relative mechanism, so it can be found from any working directory of the installed system and survives installation and deployment.
 2. **Read-only at runtime.** A running service never edits the record it is enforcing. If it needs a different value, that is a change request, not a write.
@@ -120,7 +120,7 @@ The security and compliance plane follows the federal reference model. NIST SP 8
 
 ### Why six
 
-The cut is the program's design, and it isn't arbitrary. Each plane corresponds to a distinct authority boundary: one source of truth, one set of authoritative schemas, one class of drift findings. Six is the smallest cut that does three things:
+The cut is the workbook's recommended design, and it isn't arbitrary. Each plane corresponds to a distinct authority boundary: one source of truth, one set of authoritative schemas, one class of drift findings. Six is the smallest cut that does three things:
 
 1. **It names every authoritative source** an authorizing official needs to evaluate during review.
 2. **It maps cleanly to operational roles.** Every mission class lands inside exactly one plane, so every finding has one owning team.
@@ -167,7 +167,7 @@ Within the identity plane, where most of the directory-migration work happens, t
 
 ## The governance platform's own principles
 
-[Book 00](../b00-orientation/04-the-principles.md) states fifteen principles for the whole program. The governance platform that holds and enforces the record rests on a narrower set: three that apply wherever the platform is used, and three that bind only once the platform does more than record and report. All six are the program's design.
+[Book 00](../b00-orientation/04-the-principles.md) states fifteen principles for the whole program. The governance platform that holds and enforces the record rests on a narrower set: three that apply wherever the platform is used, and three that bind only once the platform does more than record and report. All six are the workbook's recommended design.
 
 The three that always apply:
 

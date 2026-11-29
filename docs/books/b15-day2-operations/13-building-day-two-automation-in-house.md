@@ -26,7 +26,7 @@ What federal staff can build on the ServiceNow instance the agency already owns 
 
 This chapter answers with a path the program considers workable: the agency's own staff build the compliance application from [Chapter 11](11-attestation-and-the-compliance-app.md#the-compliance-application-if-you-build-one) as a scoped application on the instance the agency already licenses, use approved AI coding assistants to draft the code, and put every line through the same review, testing and change control the agency would demand of a vendor. Nothing here is new technology. What makes it safe is discipline: a named reviewer, a sandbox that holds no real data, tests that run before anything moves, and a change record that someone other than the author approves.
 
-The chapter is program design except where a footnote says otherwise. It names ServiceNow and SailPoint because they are the platforms the workbook's examples use ([Chapter 11](11-attestation-and-the-compliance-app.md), [`examples/servicenow-sailpoint`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/servicenow-sailpoint)); it doesn't endorse either, and the same reasoning applies to any ITSM platform the agency already owns.
+The chapter is recommended design except where a footnote says otherwise. It names ServiceNow and SailPoint because they are the platforms the workbook's examples use ([Chapter 11](11-attestation-and-the-compliance-app.md), [`examples/servicenow-sailpoint`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/servicenow-sailpoint)); it doesn't endorse either, and the same reasoning applies to any ITSM platform the agency already owns.
 
 ![Sandbox to production: AI-drafted code starts in a developer sandbox with synthetic data, passes a named reviewer, is tested in sub-production, and reaches production only through an approved change, and every step leaves evidence.](../../images/diagrams/b15-day2-operations/svg/ch13-sandbox-to-production.svg){#fig-ch13-sandbox-to-production fig-alt="A vertical chain of cards. At the top, a slate card labeled environment 1, developer sandbox: a Personal Developer Instance or agency sandbox, synthetic data only, where AI-drafted code starts. An amber arrow leads to an amber card labeled gate 1, code review: a named reviewer reads every line, never the author. A blue arrow leads to a blue card labeled environment 2, sub-production: the update set is committed from source control and the Automated Test Framework suites run, with results attached. An amber arrow leads to an amber card labeled gate 2, change approval: the change advisory board authorizes the change record, CM-3. A green arrow leads to a green card labeled environment 3, production: the approved update set, committed by an implementer who isn't the author. A dashed violet arrow leads to a violet card at the bottom, evidence of the path: the review record, test results and change record join the ticket's evidence. A dashed arrow labeled defect, fix in a new update set, runs from sub-production back to the developer sandbox."}
 
@@ -85,7 +85,7 @@ Two other OMB documents are worth knowing about. M-25-22 covers acquiring AI, wh
 
 ### The rules
 
-These are program design. Each one closes a specific way AI-assisted code goes wrong.
+These are recommended design. Each one closes a specific way AI-assisted code goes wrong.
 
 1. **Only approved assistants.** The team uses AI tools the agency has approved under its AI-use policy and, where the tool is a cloud service, authorized like any other cloud service ([Book 13, Chapter 11](../b13-governance/11-reciprocity-and-one-authorization.md)). A personal account on a public chatbot is not an approved tool, however convenient.
 2. **A named person reviews every line before it is accepted.** The assistant drafts; a developer accepts the draft into the code only after reading it, and a second, named reviewer reads it again before it leaves the sandbox. "The AI wrote it" is never a reason a line was accepted. NIST's generative-AI profile takes the same position: its practices "do not distinguish between human-written and AI-generated source code, because it is assumed that all source code should be evaluated for vulnerabilities and other issues before use."[^c13-sp800218a]
@@ -111,9 +111,9 @@ The development path is the agency's ordinary system development life cycle, app
 | Sub-production | The agency's own test instance, inside its authorization boundary | Test data; never a production copy that hasn't been scrubbed under the agency's privacy rules | Update set committed from source control; full ATF suites; connector tests against non-production tenants |
 | Production | The agency's production instance | Real data | Only the approved update set, committed by an implementer who isn't the author |
 
-: The three environments (program design) {.striped .hover}
+: The three environments (recommended design) {.striped .hover}
 
-A PDI is a useful place to learn and to draft. ServiceNow describes the developer program as free, and says PDIs "cannot be clone targets or clone sources for customer or partner instances" because they belong to ServiceNow.[^c13-snow-pdi] That ownership is the reason the program allows only synthetic data in one: it is not the agency's system. PDIs are also temporary. ServiceNow's developer blog announced in July 2026 that a PDI 90 days or older with no explicit login in the past 10 days is eligible for reclamation, and advised developers to export update sets and connect scoped apps to source control so nothing is lost.[^c13-snow-pdi-2026] The program's rule is that nothing exists only in a PDI: the code lives in the agency's repository from the first day.
+A PDI is a useful place to learn and to draft. ServiceNow describes the developer program as free, and says PDIs "cannot be clone targets or clone sources for customer or partner instances" because they belong to ServiceNow.[^c13-snow-pdi] That ownership is the reason the program allows only synthetic data in one: it is not the agency's system. PDIs are also temporary. ServiceNow's developer blog announced in July 2026 that a PDI 90 days or older with no explicit login in the past 10 days is eligible for reclamation, and advised developers to export update sets and connect scoped apps to source control so nothing is lost.[^c13-snow-pdi-2026] The workbook's recommended rule is that nothing exists only in a PDI: the code lives in the agency's repository from the first day.
 
 ### Source control, update sets and tests
 
@@ -188,7 +188,7 @@ The rows below extend [Chapter 10's responsibility matrix](10-who-runs-day-two.m
 | Operate the application: schedules, queues, failures | | | D | R | C | | | C | |
 | Does the build change the instance's authorization? | C | D | R | C | | | C | | |
 
-: Building the automation in-house, added to Chapter 10's matrix (program design) {.striped .hover}
+: Building the automation in-house, added to Chapter 10's matrix (recommended design) {.striped .hover}
 
 Five rows need comment. The Chief AI Officer decides which assistants are approved because M-25-21 makes that office responsible for promoting AI adoption "through a governance and oversight process" and for maintaining the agency's AI use case inventory;[^c13-m2521] the CISO decides the coding standard because it is a security requirement. The code-review row gives the reviewer the decision, not the developer's supervisor: a supervisor under schedule pressure is the person most likely to wave a change through. The commit row repeats [Chapter 10](10-who-runs-day-two.md#keeping-the-roles-apart)'s rule that executors don't approve, turned the other way: the author doesn't execute. And the authorization row is there because a custom application with new connector identities may be a significant change to the instance; the authorizing official decides that, not the team that built it.
 
@@ -196,7 +196,7 @@ Five rows need comment. The Chief AI Officer decides which assistants are approv
 
 The program's model trains people the agency already has. M-25-21 points the same way: it tells agencies to leverage AI training programs and resources "to strengthen the technical skills of staff in AI and AI-enabling roles" and to develop additional hands-on training as needed (Section 2(e)(i)).[^c13-m2521] The SSDF asks for role-based training for everyone who contributes to secure development and periodic review of their proficiency (PO.2.2).[^c13-sp800218]
 
-A practical sequence, all program design:
+A practical sequence, all recommended design:
 
 1. **Platform fundamentals in a PDI.** Each new developer gets a PDI and works through the platform's scripting, table and flow basics with synthetic data. The developer program is free.[^c13-snow-pdi]
 2. **The agency's process before its code.** The secure coding standard, the AI rules, the repository, update sets and the change process, taught before the developer's first real change.

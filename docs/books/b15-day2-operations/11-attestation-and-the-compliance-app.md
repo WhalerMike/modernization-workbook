@@ -30,7 +30,7 @@ The gap between the two is attestation in the broad sense: the periodic control 
 
 ## System evidence first, attestation where no system can see
 
-The program's rule is simple to state. **A control is proven by evidence a system produced whenever a system can observe it. A person attests only to what no system can observe, and the package says which is which.** That is a design position, and federal guidance supports both halves of it.
+The workbook's recommended rule is simple to state. **A control is proven by evidence a system produced whenever a system can observe it. A person attests only to what no system can observe, and the package says which is which.** That is a design position, and federal guidance supports both halves of it.
 
 NIST's Risk Management Framework expects automation and expects it to fall short. In its appendix on ongoing authorization, SP 800-37 says organizations "may begin by generating security and privacy information from automated tools and fill in gaps by generating additional information from manual assessments," adjusting as more monitoring is automated.[^c11-sp80037] SP 800-137 makes the same point more bluntly: organization-wide monitoring "cannot be efficiently achieved through manual processes alone or through automated processes alone," and every implemented control, including management and operational controls, "must be regularly assessed for effectiveness, even if the monitoring of such controls cannot be automated or is not easily automated."[^c11-sp800137] Automation isn't optional, and neither is the human part.
 
@@ -47,7 +47,7 @@ Attestation in the bottom row isn't second-class evidence; it is the only eviden
 
 ## The attestation loop
 
-The program's design lifts control state from the task stream to evidence in four steps. Each step has an output an assessor can examine.
+The workbook's recommended design lifts control state from the task stream to evidence in four steps. Each step has an output an assessor can examine.
 
 | Step | Input | What happens | Output |
 |---|---|---|---|
@@ -56,7 +56,7 @@ The program's design lifts control state from the task stream to evidence in fou
 | 3. Gap | Any fail or partial | An issue is raised and becomes a POA&M item with one owner, a milestone and a required closure evidence type | An owned item linked to the work that will close it |
 | 4. Emit | Assessed control state and the POA&M | Both are exported in OSCAL and published to the continuous-monitoring stream | Machine-readable records the authorization package consumes |
 
-: The attestation loop (program design) {.striped .hover}
+: The attestation loop (recommended design) {.striped .hover}
 
 The control map deserves a sentence of its own. Which controls the platform attests, and which test or evidence category stands behind each, is defined once, in the program's authoritative control map, the same record that [Book 14, Chapter 11](../b14-compliance/11-the-authorization-package.md#the-evidence-contracts-five-rules) calls the first rule of the evidence contract. The ITSM platform's control records are a projection of that map. If the two disagree, the map wins and the platform is out of date; the same discipline the CMDB follows toward the authoritative network and asset records in [Chapter 07](07-the-cmdb-and-asset-identity.md).
 
@@ -68,7 +68,7 @@ What makes the verdict worth something is what it reads. A test that reads *acti
 
 ### The plan of action and milestones (CA-5)
 
-CA-5 asks for a POA&M that documents planned remediation of weaknesses found in assessment, updated at a defined frequency "based on the findings from control assessments, independent audits or reviews, and continuous monitoring activities."[^c11-sp80053] In the program's design every fail or partial from step 2 becomes a POA&M item with a single owner, a milestone date and a required closure evidence type. Because items are issues in the same platform as the remediation work, they inherit the same service levels, approvals and audit trail, and each one links back to the remediation task that will close it. Three rules follow, all program design:
+CA-5 asks for a POA&M that documents planned remediation of weaknesses found in assessment, updated at a defined frequency "based on the findings from control assessments, independent audits or reviews, and continuous monitoring activities."[^c11-sp80053] In the workbook's recommended design every fail or partial from step 2 becomes a POA&M item with a single owner, a milestone date and a required closure evidence type. Because items are issues in the same platform as the remediation work, they inherit the same service levels, approvals and audit trail, and each one links back to the remediation task that will close it. Three rules follow, all recommended design:
 
 - **A POA&M item closes on re-test, not on ticket closure.** When the linked task closes and the next control test passes, the item closes with that test's evidence. A closed task with a failing re-test reopens the item.
 - **A slipped milestone escalates.** It doesn't quietly move.
@@ -117,11 +117,11 @@ The program's recommendation is **buy the native applications first, and build o
 
 : Native ServiceNow coverage and the program's additions (as of October 2026) {.striped .hover}
 
-The bottom three rows are the reason a compliance application exists in the program's design at all. If the agency's platform team can deliver them as configuration of the native applications, it should, and skip the custom build. If the native applications can't be funded at all, [Chapter 13](13-building-day-two-automation-in-house.md) covers building the application in-house.
+The bottom three rows are the reason a compliance application exists in the workbook's recommended design at all. If the agency's platform team can deliver them as configuration of the native applications, it should, and skip the custom build. If the native applications can't be funded at all, [Chapter 13](13-building-day-two-automation-in-house.md) covers building the application in-house.
 
 ## The compliance application, if you build one
 
-Where the native applications leave gaps, the program's design is a scoped application in the agency's ServiceNow instance. A scoped application keeps the program's records, scripts and flows in their own namespace, packaged so they can be moved between instances as a unit. The design is a starter, not a finished product: an agency completes the connector settings and control map for its own tenant, pins API versions, and tests in a sub-production instance before anything reaches production. Where there is no funding for the native applications or an integrator, [Chapter 13](13-building-day-two-automation-in-house.md) shows how the agency's own staff can build it on the instance it already owns, with AI-assisted drafting, a named reviewer for every line and a sandbox-to-production path under change control.
+Where the native applications leave gaps, the workbook's recommended design is a scoped application in the agency's ServiceNow instance. A scoped application keeps the program's records, scripts and flows in their own namespace, packaged so they can be moved between instances as a unit. The design is a starter, not a finished product: an agency completes the connector settings and control map for its own tenant, pins API versions, and tests in a sub-production instance before anything reaches production. Where there is no funding for the native applications or an integrator, [Chapter 13](13-building-day-two-automation-in-house.md) shows how the agency's own staff can build it on the instance it already owns, with AI-assisted drafting, a named reviewer for every line and a sandbox-to-production path under change control.
 
 ### What it contains
 
@@ -148,7 +148,7 @@ The design keeps the same boundary discipline as every other automated path in t
 
 ### Standing it up
 
-The sequence below is the program's design, written for a sub-production instance.
+The sequence below is the workbook's recommended design, written for a sub-production instance.
 
 1. Create the scoped application, or import the update set, in sub-production.
 2. Add the three server-side scripts and the two outbound REST messages.
@@ -263,7 +263,7 @@ The pipeline is the same whatever the platform. Remediation records from the AWS
 
 ## What else the platform can carry
 
-The source material sketched a portfolio of further ServiceNow applications beyond the compliance application and the day-two catalog. The program's position on them is a sequence, not a schedule:
+The source material sketched a portfolio of further ServiceNow applications beyond the compliance application and the day-two catalog. The workbook's recommended position on them is a sequence, not a schedule:
 
 - **Identity and access governance** is the next candidate: joiner, mover and leaver automation driven by HR events, access certification campaigns, and identity evidence fed into the same attestation loop. It extends the day-two catalog's joiner, mover and leaver requests rather than duplicating them ([Chapter 05](05-the-service-catalogs.md)), and it depends on a reliable HR identity source ([Book 03](../b03-hr-identity/index.md)) and on the Entra ID work in [Book 02](../b02-identity/index.md). Microsoft's own access reviews and lifecycle workflows cover part of this ([Book 04, Chapter 09](../b04-access/09-access-governance.md)); the same buy-before-build test applies.
 - **Further candidates** are just-in-time privileged access, device compliance, extending the queues to the AWS estate, and analytics over the access evidence, which must stay advisory and never act on its own.

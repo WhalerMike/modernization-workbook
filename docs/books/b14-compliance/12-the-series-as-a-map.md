@@ -75,7 +75,7 @@ The repository volumes predate the re-verification the books went through, and s
 
 ## What the volumes depend on
 
-The order a reader meets the volumes isn't the order the estate needs them. The series makes two dependency claims, both the program's design, that explain most of the map.
+The order a reader meets the volumes isn't the order the estate needs them. The series makes two dependency claims, both the workbook's recommended design, that explain most of the map.
 
 **The naming and identity floor comes first.** The foundation volume's argument is that "you cannot inventory what you cannot name, authorize what you cannot identify," and that without that floor the controls claimed in later volumes don't degrade, they become impossible to evaluate. Authoritative asset identity from the naming plane is the join key the evidence contract runs on ([Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md)); the HR source of truth is what every account decision asserts ([Book 03](../b03-hr-identity/index.md)). The multi-cloud naming volume is read last only because it is the deepest implementation detail; in dependency order it sits near the root ([Book 08](../b08-ddi/index.md)).
 

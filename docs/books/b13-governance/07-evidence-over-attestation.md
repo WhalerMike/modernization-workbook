@@ -40,7 +40,7 @@ The two artifacts fail in different ways. An attestation can't be re-executed, o
 
 : Attestation and evidence {.striped .hover}
 
-The program's position is an inversion of the usual package. In a typical package, attestation is the substance and evidence is attached to support it. In the program's design, evidence is the substance and attestation is the human review layered on top: people sign for the rules, the decisions and the acceptance of risk, and the systems produce the proof of state. That is a design position. The next section shows how far federal guidance already goes in the same direction.
+The workbook's recommended position is an inversion of the usual package. In a typical package, attestation is the substance and evidence is attached to support it. In the workbook's recommended design, evidence is the substance and attestation is the human review layered on top: people sign for the rules, the decisions and the acceptance of risk, and the systems produce the proof of state. That is a design position. The next section shows how far federal guidance already goes in the same direction.
 
 ![The evidence chain: platform state becomes provenance-wrapped claims, sealed bundles and package artifacts, and an assessor can repeat the chain and compare.](../../images/diagrams/b13-governance/svg/ch07-evidence-chain.svg){#fig-ch07-evidence-chain fig-alt="Four numbered cards from top to bottom. Stage 1, slate, capture: an adapter reads a platform's native state, read-only, and records when and how. Stage 2, blue, normalize: each observation becomes a claim in the common record, wrapped in the provenance envelope with issuer, source classification, method, transformation chain and lineage hash. Stage 3, violet, assemble and seal: claims for one window are bundled, validated against the schema and sealed with a bundle hash computed over the claim hashes. Stage 4, green, emit: the sealed bundle produces the package artifacts, the system security plan entries, assessment results, plan of action and milestones items and component definitions. Beside the chain, an amber card labeled attestation, people sign for rules, decisions and risk acceptance, points with a dashed arrow to the package. A dashed violet arrow labeled assessor re-runs and compares hashes runs from the emit stage back up to the capture stage."}
 
@@ -69,11 +69,11 @@ The chain doesn't end at the package. A drift finding from [Chapter 06](06-the-d
 
 ## The provenance envelope
 
-Every claim carries a provenance envelope. The envelope is the program's design, and [Chapter 04](04-change-control-and-provenance.md) applies the same discipline to changes to the authoritative record.
+Every claim carries a provenance envelope. The envelope is the workbook's recommended design, and [Chapter 04](04-change-control-and-provenance.md) applies the same discipline to changes to the authoritative record.
 
 ::: {.callout-warning}
 ## Illustrative, not production code
-The envelope below shows the shape of the program's design. Field names are illustrative, not a published schema, and the example has not been produced against a production estate. Review any implementation against your own records and key-management requirements before relying on it.
+The envelope below shows the shape of the workbook's recommended design. Field names are illustrative, not a published schema, and the example has not been produced against a production estate. Review any implementation against your own records and key-management requirements before relying on it.
 :::
 
 ```yaml
@@ -156,7 +156,7 @@ Three things don't change, by design.
 
 An evidence package proves controls by showing what happened to whom. Access review results name reviewers and reviewees, provisioning records carry person keys, approval chains name approvers, and screenshots show whatever was on the screen. That makes the evidence store a store of PII, and often the most complete copy outside the systems it describes. Handing it to an assessor under contract is a disclosure to a contractor working for the agency, so the privacy office decides its basis and whether the Privacy Act's accounting of disclosures applies.[^c07-pa] Circular A-108 has the Senior Agency Official for Privacy review, before award, every contract that involves information that identifies and is about individuals.[^c07-a108]
 
-The provenance envelope helps: evidence can prove a control with a key and a hash rather than a name and a payload. The program's design is to collect the least identifying form that still lets an assessor verify the control, and to resolve keys to names only on request, inside the agency's boundary. A-130's minimization principle and SP 800-53 AU-3(3), SI-12(1) and SI-19, De-identification, all in the privacy baseline that applies at every impact level, are the requirements behind it.[^c07-a130][^c07-sp80053-priv] [Book 03, Chapter 14](../b03-hr-identity/14-privacy-for-workforce-identity.md) covers the identity side.
+The provenance envelope helps: evidence can prove a control with a key and a hash rather than a name and a payload. The workbook's recommended design is to collect the least identifying form that still lets an assessor verify the control, and to resolve keys to names only on request, inside the agency's boundary. A-130's minimization principle and SP 800-53 AU-3(3), SI-12(1) and SI-19, De-identification, all in the privacy baseline that applies at every impact level, are the requirements behind it.[^c07-a130][^c07-sp80053-priv] [Book 03, Chapter 14](../b03-hr-identity/14-privacy-for-workforce-identity.md) covers the identity side.
 
 | Obligation | What the engineer does | Who signs off |
 |---|---|---|
