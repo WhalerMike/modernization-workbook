@@ -138,7 +138,7 @@ An IP location, marked trusted. CIDR masks must be longer than /8, with up to 2,
 }
 ```
 
-A country location. The program's standard is the United States only, with travel handled by an exclusion group ([Chapter 07](07-the-conditional-access-policy-library.md)).
+A country location. The workbook recommends the United States only, with travel handled by an exclusion group ([Chapter 07](07-the-conditional-access-policy-library.md)).
 
 ```json
 {

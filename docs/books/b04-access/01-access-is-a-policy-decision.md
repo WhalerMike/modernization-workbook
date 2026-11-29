@@ -66,7 +66,7 @@ The last rule is the one that causes damage. Because an exclusion overrides ever
 
 ### Deploy as a decision, not a switch
 
-The same logic shapes how policies reach production. A policy that targets all users can lock out the whole organization, administrators included. Policies are evaluated in report-only mode as well as when enabled, so the program deploys every new policy in report-only first, measures its effect in the sign-in logs and the policy impact views, and promotes it to enforcement as a separate, reviewed change.[^c01-ca-policies][^c01-report-only] The emergency access exclusion is confirmed before any blocking or restricting policy is enforced. [Book 02, Chapter 09](../b02-identity/09-building-the-entra-target.md#testing-and-rollout) gives the staged rollout the program uses, and [Chapter 07](07-the-conditional-access-policy-library.md) the full policy library.
+The same logic shapes how policies reach production. A policy that targets all users can lock out the whole organization, administrators included. Policies are evaluated in report-only mode as well as when enabled, so the program deploys every new policy in report-only first, measures its effect in the sign-in logs and the policy impact views, and promotes it to enforcement as a separate, reviewed change.[^c01-ca-policies][^c01-report-only] The emergency access exclusion is confirmed before any blocking or restricting policy is enforced. [Book 02, Chapter 09](../b02-identity/09-building-the-entra-target.md#testing-and-rollout) gives the recommended staged rollout, and [Chapter 07](07-the-conditional-access-policy-library.md) the full policy library.
 
 ## What goes wrong when membership and location decide
 
