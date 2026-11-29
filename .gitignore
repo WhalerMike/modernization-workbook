@@ -19,6 +19,7 @@
 # Its decision paper is a deliverable (built by decision-paper/build_decision_paper.py), with its styles and the copy the site serves.
 !/examples/msa-request-pack/decision-paper/*.docx
 !/docs/books/guides/files/MSA_Change_Decision_Paper.docx
+!/docs/books/guides/files/Forest_Readiness_Decision_Paper.docx
 # Word lock files
 ~$*.docx
 # reference-mslearn.docx copies the deploy workflow makes under docs/ are covered by *.docx above

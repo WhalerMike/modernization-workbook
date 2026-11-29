@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forest Readiness Decision Paper</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column of decision-paper text; diagrams break out wider, each in its own scroll box. Directory-diagram look: OU containers, permission arrows, red for the risk, violet for Tier 0. */
+:root {
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --ink: #18202b;
+  --muted: #566273;
+  --line: #d5dbe3;
+  --accent: #1f5fa8;
+  --accent-soft: #e4eef9;
+  --risk: #b4321f;
+  --risk-soft: #fbe9e5;
+  --t0: #5b3fa0;
+  --t0-soft: #efe9fa;
+  --ok: #2c7a4b;
+  --ok-soft: #e3f3e8;
+  --f-head: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+  --f-mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11161d; --panel: #18202a; --ink: #e6ebf1; --muted: #9aa7b6; --line: #2f3a47;
+    --accent: #6fa8e8; --accent-soft: #1b2b3f; --risk: #ef7f6a; --risk-soft: #3a1f1a;
+    --t0: #b49cf0; --t0-soft: #2a2140; --ok: #6cc893; --ok-soft: #17301f; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11161d; --panel: #18202a; --ink: #e6ebf1; --muted: #9aa7b6; --line: #2f3a47;
+  --accent: #6fa8e8; --accent-soft: #1b2b3f; --risk: #ef7f6a; --risk-soft: #3a1f1a;
+  --t0: #b49cf0; --t0-soft: #2a2140; --ok: #6cc893; --ok-soft: #17301f; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 2.5rem 4rem;
+}
+.wrap { max-width: 1000px; margin: 0 auto; display: grid; gap: 2.5rem; }
+.col { max-width: 70ch; }
+h1, h2, h3 { font-family: var(--f-head); text-wrap: balance; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2rem, 5vw, 2.9rem); font-weight: 700; letter-spacing: -0.01em; }
+h2 { font-size: 1.6rem; font-weight: 600; margin-bottom: .6rem; }
+h3 { font-size: 1.15rem; font-weight: 600; margin: 1.1rem 0 .4rem; }
+p { margin: 0 0 .9rem; }
+ul.plain, ol.plain { margin: 0 0 .9rem; padding-left: 1.3rem; display: grid; gap: .4rem; }
+.eyebrow { font-family: var(--f-mono); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: .6rem; }
+.lede { font-size: 1.12rem; }
+code { font-family: var(--f-mono); font-size: .88em; background: var(--accent-soft); padding: .05em .35em; border-radius: 3px; overflow-wrap: anywhere; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+header { display: grid; gap: .9rem; }
+.meta { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: .9rem; color: var(--muted); }
+.meta b { color: var(--ink); font-weight: 600; }
+
+.ask { border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 1.25rem 1.4rem; display: grid; gap: 1rem; }
+.ask ol { margin: 0; padding-left: 1.4rem; display: grid; gap: .6rem; }
+.ask li::marker { font-family: var(--f-mono); color: var(--muted); }
+.rec { display: inline-block; font-family: var(--f-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; padding: .1rem .45rem; border-radius: 3px; background: var(--ok-soft); color: var(--ok); margin-right: .35rem; vertical-align: .1em; }
+
+.decision { border-top: 2px solid var(--ink); padding-top: 1.2rem; display: grid; gap: .3rem; }
+.decision .num { font-family: var(--f-mono); font-size: .8rem; color: var(--muted); letter-spacing: .06em; }
+.recbox { border-left: 4px solid var(--ok); background: var(--ok-soft); padding: .8rem 1rem; border-radius: 0 6px 6px 0; margin: .4rem 0 .9rem; }
+.recbox p:last-child { margin: 0; }
+
+figure { margin: 0; display: grid; gap: .7rem; }
+.diagram { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 1rem; }
+.diagram svg { display: block; width: 100%; min-width: 760px; height: auto; }
+figcaption { font-size: .9rem; color: var(--muted); max-width: 80ch; }
+
+svg text { font-family: var(--f-body); fill: var(--ink); }
+svg .mono { font-family: var(--f-mono); }
+svg .small { font-size: 12.5px; fill: var(--muted); }
+svg .lbl { font-size: 14px; }
+svg .ttl { font-family: var(--f-head); font-size: 16px; font-weight: 600; }
+svg .box { fill: var(--panel); stroke: var(--line); stroke-width: 1.5; }
+svg .q { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+svg .t0 { fill: var(--t0-soft); stroke: var(--t0); stroke-width: 1.5; }
+svg .riskbox { fill: var(--risk-soft); stroke: var(--risk); stroke-width: 1.5; }
+svg .okbox { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 1.5; }
+svg .ou { fill: none; stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 5 4; }
+svg .edge { fill: none; stroke: var(--muted); stroke-width: 1.6; }
+svg .edge-a { fill: none; stroke: var(--accent); stroke-width: 2; }
+svg .edge-r { fill: none; stroke: var(--risk); stroke-width: 2.2; }
+svg .edge-x { fill: none; stroke: var(--muted); stroke-width: 1.6; stroke-dasharray: 4 4; }
+svg .ah { fill: var(--muted); }
+svg .ah-a { fill: var(--accent); }
+svg .ah-r { fill: var(--risk); }
+svg .t-risk { fill: var(--risk); font-weight: 600; }
+svg .t-acc { fill: var(--accent); font-weight: 500; }
+svg .t-t0 { fill: var(--t0); font-weight: 600; }
+svg .t-ok { fill: var(--ok); font-weight: 600; }
+svg .yes, svg .no { font-family: var(--f-mono); font-size: 12px; font-weight: 500; }
+svg .yes { fill: var(--t0); } svg .no { fill: var(--accent); }
+
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); margin: .3rem 0 .9rem; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: .93rem; }
+th, td { text-align: left; vertical-align: top; padding: .7rem .85rem; border-bottom: 1px solid var(--line); }
+th { font-family: var(--f-head); font-weight: 600; font-size: .95rem; background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+td.opt { font-weight: 600; }
+tr.chosen td { background: var(--ok-soft); }
+table.record { min-width: 0; }
+table.record th { width: 11rem; }
+table.record td { color: var(--muted); }
+.fill { font-family: var(--f-mono); font-size: .85rem; color: var(--muted); }
+
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+.card { border: 1px solid var(--line); border-radius: 6px; background: var(--panel); padding: 1rem 1.15rem; min-width: 0; }
+.card h3 { margin-top: 0; }
+.card ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .35rem; }
+dl.gloss { display: grid; grid-template-columns: minmax(9rem, max-content) 1fr; gap: .55rem 1.2rem; margin: 0; }
+dl.gloss dt { font-weight: 600; }
+dl.gloss dd { margin: 0; min-width: 0; }
+@media (max-width: 560px) { dl.gloss { grid-template-columns: 1fr; } dl.gloss dd { margin-bottom: .5rem; } }
+
+.sources ol { padding-left: 1.3rem; display: grid; gap: .55rem; margin: 0; font-size: .93rem; }
+.sources .kind { font-family: var(--f-mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-left: .3rem; }
+.note { font-size: .9rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: .9rem; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 0; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header class="col">
+  <div class="eyebrow">Decision paper · Managed service accounts in Active Directory</div>
+  <h1>Before the first gMSA: eight decisions for the Active Directory forest</h1>
+  <p class="lede">A group managed service account (gMSA) needs a few things in the forest before the first one can be created, and some of its settings can never be changed afterwards. This paper puts the eight forest decisions to the agency's working group before any of that is built. Each has options, a recommendation and a record to fill in. It ends with read-only checks that show the forest is ready, and the setup in order.</p>
+  <div class="meta">
+    <span><b>Agency</b> <span class="fill">&lt;agency&gt;</span></span>
+    <span><b>For</b> <span class="fill">&lt;working group&gt;</span>, <span class="fill">&lt;meeting date&gt;</span></span>
+    <span><b>Prepared by</b> <span class="fill">&lt;name, role&gt;</span></span>
+    <span><b>Status</b> proposal; nothing here has been decided or run in a test domain</span>
+  </div>
+</header>
+
+<section class="ask">
+  <h2>The eight decisions</h2>
+  <ol>
+    <li><span class="rec">Recommend A</span><b>Who creates the KDS root key, and when?</b> One key, created early by a Tier 0 administrator as a change, and only if none exists.</li>
+    <li><span class="rec">Recommend A</span><b>What are the OUs called, and where do they sit?</b> Four dedicated OUs: service accounts, holding, host groups and Tier 0.</li>
+    <li><span class="rec">Recommend A</span><b>Who may create a gMSA?</b> A delegated group with only the gMSA create right, on one OU; dMSAs stay with Domain Admins.</li>
+    <li><span class="rec">Recommend A</span><b>What is the password interval?</b> 30 days, written out at creation.</li>
+    <li><span class="rec">Recommend A</span><b>Which encryption types may a gMSA use?</b> AES256 only, with recorded exceptions.</li>
+    <li><span class="rec">Recommend A</span><b>gMSAs now, and dMSAs when?</b> gMSAs now; dMSAs once domain controllers and hosts run Windows Server 2025.</li>
+    <li><span class="rec">Recommend A</span><b>Where do the Tier 0 service accounts live?</b> A separate Tier 0 OU that the automation's rights can't reach.</li>
+    <li><span class="rec">Recommend A</span><b>What is the naming standard?</b> gmsa-&lt;app&gt;, 15 characters or fewer, from the system's short name.</li>
+  </ol>
+  <p class="note" style="margin:0">Decisions 4, 5 and 8 are fixed when each account is created. Take them before the first gMSA, or every account created earlier keeps what it was given.</p>
+</section>
+
+<section class="col">
+  <div class="eyebrow">Part 1 · Background</div>
+  <h2>What the forest needs before the first gMSA</h2>
+  <p>A <b>gMSA</b> is a service account whose password Active Directory creates and changes by itself, by default every 30 days. No person ever sees it. Only the computers named in the account's host group can retrieve the password and run a service as the account.</p>
+  <p>Three things have to exist first: a <b>KDS root key</b>, the forest-wide secret every gMSA password is derived from; a <b>place</b> for the accounts and their host groups; and <b>someone allowed to create</b> them. Some of each account's settings, the password interval and the encryption types among them, are set at creation. That is why these decisions come before the first account, not after.</p>
+  <p>A <b>delegated managed service account (dMSA)</b> is a newer kind, introduced in Windows Server 2025, that replaces an existing service account in place. It has its own, stricter requirements (decision 6).</p>
+  <p>This paper is the companion of <i>Who may change a managed service account, and who may change the automation's own?</i>, which decides how accounts are changed once they exist. Decision 7 here and that paper's decision 2 are the same decision.</p>
+</section>
+
+<figure>
+  <div class="diagram">
+  <svg viewBox="0 0 960 360" role="img" aria-labelledby="seqTitle seqDesc">
+    <title id="seqTitle">From an empty forest to the first gMSA</title>
+    <desc id="seqDesc">Eight steps in two rows. Read the forest; decide the eight questions; create the KDS root key; wait 10 hours; create the OUs; delegate the create right; create the Tier 0 accounts by hand; create the first gMSA in a test domain, then in production. Each step names the decisions it depends on.</desc>
+    <defs><marker id="arS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+    <rect x="20" y="30" width="200" height="120" rx="8" class="q"/>
+    <text x="36" y="58" class="ttl">1 Read the forest</text>
+    <text x="36" y="82" class="small">KDS keys, domain controller</text>
+    <text x="36" y="100" class="small">versions, functional levels,</text>
+    <text x="36" y="118" class="small">existing gMSAs. Read only.</text>
+    <text x="36" y="140" class="small t-acc">feeds decisions 1, 6</text>
+
+    <rect x="255" y="30" width="200" height="120" rx="8" class="okbox"/>
+    <text x="271" y="58" class="ttl">2 Decide</text>
+    <text x="271" y="82" class="small">The eight decisions in</text>
+    <text x="271" y="100" class="small">this paper, each recorded.</text>
+    <text x="271" y="140" class="small t-ok">decisions 1 to 8</text>
+
+    <rect x="490" y="30" width="200" height="120" rx="8" class="t0"/>
+    <text x="506" y="58" class="ttl">3 KDS root key</text>
+    <text x="506" y="82" class="small">Only if none exists.</text>
+    <text x="506" y="100" class="small">A Tier 0 administrator,</text>
+    <text x="506" y="118" class="small">under a change record.</text>
+    <text x="506" y="140" class="small t-t0">decision 1</text>
+
+    <rect x="725" y="30" width="215" height="120" rx="8" class="box"/>
+    <text x="741" y="58" class="ttl">4 Wait 10 hours</text>
+    <text x="741" y="82" class="small">Domain controllers allow</text>
+    <text x="741" y="100" class="small">gMSAs only once the key</text>
+    <text x="741" y="118" class="small">has replicated.</text>
+    <text x="741" y="140" class="small">Learn</text>
+
+    <rect x="20" y="210" width="200" height="120" rx="8" class="t0"/>
+    <text x="36" y="238" class="ttl">5 Create the OUs</text>
+    <text x="36" y="262" class="small">Service accounts, holding,</text>
+    <text x="36" y="280" class="small">host groups, Tier 0.</text>
+    <text x="36" y="320" class="small t-t0">decisions 2, 7</text>
+
+    <rect x="255" y="210" width="200" height="120" rx="8" class="t0"/>
+    <text x="271" y="238" class="ttl">6 Delegate</text>
+    <text x="271" y="262" class="small">The gMSA create right to</text>
+    <text x="271" y="280" class="small">one group, on one OU.</text>
+    <text x="271" y="298" class="small">Read it back.</text>
+    <text x="271" y="320" class="small t-t0">decision 3</text>
+
+    <rect x="490" y="210" width="200" height="120" rx="8" class="t0"/>
+    <text x="506" y="238" class="ttl">7 Tier 0 accounts</text>
+    <text x="506" y="262" class="small">The automation's own</text>
+    <text x="506" y="280" class="small">gMSA, by hand, in the</text>
+    <text x="506" y="298" class="small">Tier 0 OU.</text>
+    <text x="506" y="320" class="small t-t0">decisions 4, 5, 7, 8</text>
+
+    <rect x="725" y="210" width="215" height="120" rx="8" class="okbox"/>
+    <text x="741" y="238" class="ttl">8 First gMSA</text>
+    <text x="741" y="262" class="small">In a test domain first,</text>
+    <text x="741" y="280" class="small">then in production through</text>
+    <text x="741" y="298" class="small">a normal change.</text>
+    <text x="741" y="320" class="small t-ok">decisions 4, 5, 8</text>
+
+    <path d="M220,90 L251,90" class="edge" marker-end="url(#arS)"/>
+    <path d="M455,90 L486,90" class="edge" marker-end="url(#arS)"/>
+    <path d="M690,90 L721,90" class="edge" marker-end="url(#arS)"/>
+    <path d="M832,150 L832,180 L120,180 L120,206" class="edge" marker-end="url(#arS)"/>
+    <path d="M220,270 L251,270" class="edge" marker-end="url(#arS)"/>
+    <path d="M455,270 L486,270" class="edge" marker-end="url(#arS)"/>
+    <path d="M690,270 L721,270" class="edge" marker-end="url(#arS)"/>
+  </svg>
+  </div>
+  <figcaption>Figure 1. From an empty forest to the first gMSA. The blue step only reads; purple steps need a Tier 0 administrator; green steps are the working group's and the application's. Steps 3 to 7 happen once per forest.</figcaption>
+</figure>
+
+<section class="col decision">
+  <div class="num">Part 2 · Decision 1</div>
+  <h2>Who creates the KDS root key, and when?</h2>
+  <p>A gMSA's password is derived from a forest-wide secret, the Key Distribution Services (KDS) root key. The forest needs exactly one before the first gMSA. Learn says domain controllers wait up to 10 hours after the key is created before they allow a gMSA to be created, so the key replicates first, and that more than one key makes gMSAs fail after a password change. The key needs Windows Server 2012 or later domain controllers.</p>
+  <p>Check first: a forest may already have a key, created by an earlier project. <code>Get-KdsRootKey</code> lists them, read only.</p>
+  <div class="tablewrap">
+  <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. One key, made early, as a change <span class="rec">Recommended</span></td><td>A Domain Admin or Enterprise Admin runs <code>Add-KdsRootKey -EffectiveImmediately</code> on a domain controller, under a change record, at least a day before the first gMSA is needed, and only if <code>Get-KdsRootKey</code> finds none.</td><td>The 10-hour wait is over before anyone needs a gMSA. One key, made once, with a record of who and when.</td><td>Needs a Tier 0 administrator and a change slot before any application is ready.</td></tr>
+      <tr><td class="opt">B. Make it when the first application asks</td><td>The key is created the day the first gMSA is requested.</td><td>No work until there is demand.</td><td>The first application waits at least 10 hours. Pressure to use the backdated key, which Learn allows only in a test environment with one domain controller.</td></tr>
+      <tr><td class="opt">C. Backdated key in production</td><td><code>Add-KdsRootKey -EffectiveTime ((Get-Date).AddHours(-10))</code>, so gMSAs can be created at once.</td><td>No wait.</td><td>Learn allows it only for a test environment with one domain controller. In production a gMSA can be created before the key reaches every domain controller, and fail.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> Read first, create only if none exists, and never create a second key. The backdated key is for a one-domain-controller test domain only.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 1 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Existing keys found</th><td>&lt;count, and creation date of each&gt;</td></tr>
+      <tr><th scope="row">Created by, and when</th><td>&lt;name, role, date, change record&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section class="col decision">
+  <div class="num">Decision 2</div>
+  <h2>What are the OUs called, and where do they sit?</h2>
+  <p>By default a new gMSA goes into the domain's <i>Managed Service Accounts</i> container. The <code>New-ADServiceAccount</code> cmdlet takes any OU in <code>-Path</code> and uses that container only as the default. One Learn page on gMSAs in Microsoft Entra says gMSAs must be in that container, so test the OU layout in a test domain first, including any tool that reads gMSAs.</p>
+  <p>A container can't take a Group Policy link or a narrowly scoped permission the way a dedicated OU can. The OUs below are what the other decisions rely on.</p>
+  <div class="tablewrap">
+  <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. Dedicated OUs <span class="fill">(four)</span> <span class="rec">Recommended</span></td><td>A service-account OU for application gMSAs, a holding OU for disabled ones, a host-group OU for the groups of hosts allowed to use each gMSA, and a Tier 0 OU for the automation's own accounts (decision 7). Each holds nothing else.</td><td>Permissions, Group Policy and tool scopes can each be aimed at one OU. Easy to audit.</td><td>Four OUs to create and name. Test that every tool that reads gMSAs finds them there.</td></tr>
+      <tr><td class="opt">B. The default container</td><td>Leave gMSAs in <i>Managed Service Accounts</i>.</td><td>No design work. Matches the Learn page above.</td><td>No Group Policy link. A create right there can't be separated from other uses. The automation's own account would sit beside the accounts it manages.</td></tr>
+      <tr><td class="opt">C. Inside each application's OU</td><td>Each gMSA sits with its application's servers.</td><td>The account sits near its hosts.</td><td>A create right on every application OU. Hard to find every gMSA, and every OU's permissions have to be reviewed for dMSA risk.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> Name them in the record below. The Tier 0 OU is its own OU, never inside or above the other three.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 2 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Service-account OU</th><td>&lt;distinguished name&gt;</td></tr>
+      <tr><th scope="row">Holding OU</th><td>&lt;distinguished name&gt;</td></tr>
+      <tr><th scope="row">Host-group OU</th><td>&lt;distinguished name&gt;</td></tr>
+      <tr><th scope="row">Tier 0 OU</th><td>&lt;distinguished name&gt; (decision 7)</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<figure>
+  <div class="diagram">
+  <svg viewBox="0 0 960 430" role="img" aria-labelledby="ouTitle2 ouDesc2">
+    <title id="ouTitle2">The four OUs and who may act in each</title>
+    <desc id="ouDesc2">Four OUs. The service-account OU holds application gMSAs, and the creator group may create gMSAs there. The host-group OU holds one host group per gMSA. The holding OU holds disabled accounts before deletion. The Tier 0 OU holds the automation's own gMSA and other Tier 0 accounts, changed only by Tier 0 administrators.</desc>
+    <rect x="20" y="20" width="450" height="185" rx="8" class="box"/>
+    <rect x="20" y="20" width="450" height="185" rx="8" class="ou"/>
+    <text x="40" y="50" class="ttl">Service-account OU</text>
+    <text x="40" y="70" class="small">application gMSAs only (decision 2)</text>
+    <text x="40" y="104" class="lbl mono">gmsa-payroll$   gmsa-timesheet$</text>
+    <text x="40" y="140" class="small">Create: the creator group (decision 3)</text>
+    <text x="40" y="160" class="small">Settings at creation: interval (decision 4),</text>
+    <text x="40" y="178" class="small">AES256 (decision 5), name (decision 8)</text>
+
+    <rect x="490" y="20" width="450" height="185" rx="8" class="box"/>
+    <rect x="490" y="20" width="450" height="185" rx="8" class="ou"/>
+    <text x="510" y="50" class="ttl">Host-group OU</text>
+    <text x="510" y="70" class="small">one group of hosts per gMSA, nothing else</text>
+    <text x="510" y="104" class="lbl mono">DL-gMSA-payroll-Hosts</text>
+    <text x="510" y="128" class="lbl mono">DL-gMSA-timesheet-Hosts</text>
+    <text x="510" y="164" class="small">Only computers in an account's group</text>
+    <text x="510" y="182" class="small">can retrieve its password</text>
+
+    <rect x="20" y="225" width="450" height="185" rx="8" class="box"/>
+    <rect x="20" y="225" width="450" height="185" rx="8" class="ou"/>
+    <text x="40" y="255" class="ttl">Holding OU</text>
+    <text x="40" y="275" class="small">disabled accounts, waiting to be deleted</text>
+    <text x="40" y="309" class="lbl mono">gmsa-oldapp$ (disabled)</text>
+    <text x="40" y="345" class="small">A person deletes after the agency's</text>
+    <text x="40" y="363" class="small">waiting period</text>
+
+    <rect x="490" y="225" width="450" height="185" rx="8" class="t0"/>
+    <text x="510" y="255" class="ttl t-t0">Tier 0 OU</text>
+    <text x="510" y="275" class="small">the automation's own accounts (decision 7)</text>
+    <text x="510" y="309" class="lbl mono">gmsa-pipeline$   DL-gMSA-pipeline-Hosts</text>
+    <text x="510" y="333" class="lbl mono">gmsa-assess$     DL-gMSA-assess-Hosts</text>
+    <text x="510" y="369" class="small">No permission for the automation; a Tier 0</text>
+    <text x="510" y="387" class="small">administrator changes these by hand</text>
+  </svg>
+  </div>
+  <figcaption>Figure 2. The four OUs of decision 2, with example names. The agency chooses the real OU names and where they sit in its tree; the Tier 0 OU is never inside or above the other three.</figcaption>
+</figure>
+
+<section class="col decision">
+  <div class="num">Decision 3</div>
+  <h2>Who may create a gMSA?</h2>
+  <p>Learn says a gMSA can be created by Domain Admins, or by an account delegated the right to create <code>msDS-GroupManagedServiceAccount</code> objects. Learn names the right but gives no command to delegate it; <code>dsacls</code> can, and the result should be read back.</p>
+  <div class="tablewrap">
+  <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. A delegated group, on one OU <span class="rec">Recommended</span></td><td>A group, such as <code>DL-gMSA-Creators</code>, gets only the right to create gMSA objects, only on the service-account OU. Its only member is the automation's account, which creates gMSAs from approved requests.</td><td>Nobody needs Domain Admins to create a gMSA. The right reaches one object type in one OU.</td><td>A Domain Admin sets it up once, and the delegation must be tested and read back.</td></tr>
+      <tr><td class="opt">B. Domain Admins only</td><td>Every gMSA is created by a Domain Admin.</td><td>No delegation to design.</td><td>Every new application waits on Tier 0 staff, who hold far more rights than the job needs.</td></tr>
+      <tr><td class="opt">C. An administrators' team group</td><td>The right is delegated to a group of server or application administrators.</td><td>Faster than Domain Admins.</td><td>People create accounts by hand, outside the request and approval flow, with no consistent evidence.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> Keep creating a dMSA with Domain Admins: a broad create-child right on an OU can also create a dMSA, which is what the 2025 BadSuccessor research abused, so review create rights on every OU.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 3 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Creator group</th><td>&lt;group name&gt;</td></tr>
+      <tr><th scope="row">Its members</th><td>&lt;the automation's account, or names&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section class="col decision">
+  <div class="num">Decision 4</div>
+  <h2>What is the password interval?</h2>
+  <p>Active Directory changes a gMSA's password automatically, by default every 30 days. Learn says the interval can be set only when the account is created: <code>New-ADServiceAccount -ManagedPasswordIntervalInDays</code>. Changing it later means a new account.</p>
+  <div class="tablewrap">
+  <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. 30 days, stated at creation <span class="rec">Recommended</span></td><td>Every gMSA is created with <code>-ManagedPasswordIntervalInDays 30</code>, written out even though it's the default.</td><td>The default Learn documents. Stated explicitly, so a review can see it.</td><td>None known.</td></tr>
+      <tr><td class="opt">B. Shorter, such as 7 days</td><td>A shorter interval for every gMSA, or for the highest-risk ones.</td><td>A stolen password is useful for less time.</td><td>No published guidance asks for it. More password changes to replicate. Can't be changed later without a new account.</td></tr>
+      <tr><td class="opt">C. Longer, such as 90 days</td><td>A longer interval.</td><td>Fewer changes.</td><td>A stolen password lasts longer. No benefit for an account nobody types.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> Decide it now: every account created before the decision keeps whatever interval it was given.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 4 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Interval</th><td>&lt;days&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section class="col decision">
+  <div class="num">Decision 5</div>
+  <h2>Which encryption types may a gMSA use?</h2>
+  <p>Kerberos tickets for a service account can be encrypted with AES256, AES128 or the older RC4. Learn's gMSA overview says to always configure AES. <code>New-ADServiceAccount -KerberosEncryptionType</code> sets it at creation.</p>
+  <div class="tablewrap">
+  <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. AES256 only <span class="rec">Recommended</span></td><td>Every gMSA is created with <code>-KerberosEncryptionType AES256</code>.</td><td>The strongest type, and the one attacks on service tickets find hardest to crack.</td><td>An old client or application that can't use AES256 fails to authenticate; find those before the first gMSA.</td></tr>
+      <tr><td class="opt">B. AES128 and AES256</td><td>Both AES types allowed.</td><td>Wider compatibility with older systems that support only AES128.</td><td>Weaker than A, for a case that is rare on supported Windows.</td></tr>
+      <tr><td class="opt">C. Allow RC4 as well</td><td>RC4 for applications that need it.</td><td>Works with very old software.</td><td>RC4 tickets are the ones Kerberoasting cracks. Contradicts Learn's advice to always configure AES.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> Where an application can't use AES256, record it as an exception with an end date; don't lower the standard for every account.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 5 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Encryption types</th><td>&lt;AES256, or the agreed set&gt;</td></tr>
+      <tr><th scope="row">Exceptions found</th><td>&lt;application, reason, end date&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section class="col decision">
+  <div class="num">Decision 6</div>
+  <h2>gMSAs now, and dMSAs when?</h2>
+  <p>A gMSA needs Windows Server 2012 or later domain controllers. A delegated managed service account (dMSA) replaces an existing service account in place, and needs more: Learn's dMSA pages say at least one Windows Server 2025 domain controller the hosts can find, that extending the schema isn't enough, and that every host using the dMSA runs Windows Server 2025.</p>
+  <p>So the domain controllers' versions decide what is possible. Check them first: <code>Get-ADDomainController -Filter * | Select-Object Name, OperatingSystem</code>, read only.</p>
+  <div class="tablewrap">
+  <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. gMSAs now, dMSAs later <span class="rec">Recommended</span></td><td>Start with gMSAs for new applications and for accounts that can be moved by hand. Plan dMSAs for when the domain controllers and the hosts reach Windows Server 2025.</td><td>Starts now, on any supported domain controller. Every gMSA is useful on its own.</td><td>Some old accounts wait for dMSAs, or move to a gMSA the slower way.</td></tr>
+      <tr><td class="opt">B. Wait and use dMSAs for everything</td><td>Hold all work until Windows Server 2025 is in place.</td><td>One method for every account.</td><td>Delays every benefit by the length of a domain controller and server upgrade. New applications get no managed account meanwhile.</td></tr>
+      <tr><td class="opt">C. One Windows Server 2025 domain controller now, for a dMSA pilot</td><td>Add a 2025 domain controller early, and pilot dMSAs on 2025 hosts.</td><td>Learns dMSAs early.</td><td>A dMSA still needs its hosts on 2025, and the August 2025 update on every 2025 domain controller. A pilot only.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A</b>, unless the read shows Windows Server 2025 domain controllers and hosts already in place.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 6 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Domain controller versions found</th><td>&lt;count by version&gt;</td></tr>
+      <tr><th scope="row">Forest and domain functional levels</th><td>&lt;forest level; domain level&gt;</td></tr>
+      <tr><th scope="row">Windows Server 2025 domain controllers expected</th><td>&lt;date, or none planned&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section class="col decision">
+  <div class="num">Decision 7</div>
+  <h2>Where do the Tier 0 service accounts live?</h2>
+  <p>Some gMSAs are themselves Tier 0: the account of the automation that creates and changes other gMSAs, and accounts that read the whole directory. If they sit in the OUs the automation can write to, the automation can grant itself access, for example by adding a computer to its own host group and reading its own password. The companion paper, <i>Who may change a managed service account</i>, explains this in full (its decision 2).</p>
+  <div class="tablewrap">
+  <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. A separate Tier 0 OU <span class="rec">Recommended</span></td><td>The Tier 0 gMSAs and their host groups sit in their own OU, with no permission entry for the automation. A Tier 0 administrator creates and changes them by hand.</td><td>The automation's rights can't reach them. One OU to audit.</td><td>One more OU. Those accounts are changed by hand.</td></tr>
+      <tr><td class="opt">B. With the other gMSAs</td><td>Tier 0 gMSAs sit in the service-account and host-group OUs.</td><td>No extra OU.</td><td>The automation can change who may use its own password.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> List the Tier 0 accounts by name in the record, so the automation can refuse any change that names them.</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 7 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Tier 0 accounts</th><td>&lt;names of the Tier 0 gMSAs and their host groups&gt;</td></tr>
+      <tr><th scope="row">Tier 0 administrators</th><td>&lt;group or names&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section class="col decision">
+  <div class="num">Decision 8</div>
+  <h2>What is the naming standard?</h2>
+  <p>A gMSA's name must be unique in the forest. The <code>-SamAccountName</code> parameter of <code>New-ADServiceAccount</code> is limited to 15 characters for compatibility with older operating systems, and Active Directory adds a <code>$</code>. A name made from the system's own short name makes every account traceable to the system that owns it.</p>
+  <div class="tablewrap">
+  <table>
+    <colgroup><col style="width:24%"><col style="width:28%"><col style="width:22%"><col style="width:26%"></colgroup>
+    <thead><tr><th>Option</th><th>How it works</th><th>For</th><th>Against</th></tr></thead>
+    <tbody>
+      <tr class="chosen"><td class="opt">A. A pattern from the system's short name <span class="rec">Recommended</span></td><td><code>gmsa-&lt;app&gt;</code> for a gMSA and <code>dmsa-&lt;app&gt;</code> for a dMSA, with <code>-&lt;role&gt;</code> only where one system needs more than one account; lowercase letters, digits and hyphens; 15 characters or fewer before the <code>$</code>. The host group is <code>DL-gMSA-&lt;app&gt;-Hosts</code>.</td><td>Every name says what it is and which system owns it. A checker can test a name before it's created.</td><td>Systems with long names need a shorter short name on their record.</td></tr>
+      <tr><td class="opt">B. Free-form names</td><td>Each team chooses names.</td><td>No rule to learn.</td><td>No way to tell a gMSA's owner from its name. Clashes and look-alike names.</td></tr>
+      <tr><td class="opt">C. A pattern with a number</td><td><code>gmsa-payroll1</code>, <code>gmsa-payroll2</code> when a name is taken.</td><td>Never blocked by a taken name.</td><td>Nobody can tell which number belongs to which system. Numbers multiply over time.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="recbox"><p><b>Recommendation: option A.</b> When a name is taken, change the system's short name on its record, never add a number (the companion paper's decision 6).</p></div>
+  <div class="tablewrap">
+  <table class="record">
+    <caption class="fill" style="text-align:left;padding:.5rem .85rem">Decision 8 record: filled in by the working group</caption>
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+    <tbody>
+      <tr><th scope="row">Option chosen</th><td>&lt;A, B or C&gt;</td></tr>
+      <tr><th scope="row">Pattern</th><td>&lt;pattern, if different from the recommendation&gt;</td></tr>
+      <tr><th scope="row">Where short names come from</th><td>&lt;the system inventory or record that owns them&gt;</td></tr>
+      <tr><th scope="row">Decided by</th><td>&lt;name, role&gt;</td></tr>
+      <tr><th scope="row">Date</th><td>&lt;date&gt;</td></tr>
+      <tr><th scope="row">Conditions or notes</th><td>&lt;anything the decision depends on, or a reason for differing from the recommendation&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+
+<section class="col">
+  <div class="eyebrow">Part 3 · Readiness</div>
+  <h2>Read the forest first</h2>
+  <p>Run these in production before the meeting. Each one only reads. They need the Active Directory PowerShell module and an ordinary domain account, except <code>Get-KdsRootKey</code>, which needs a Domain Admin or equivalent. File each output with the meeting's record.</p>
+  <div class="tablewrap">
+  <table>
+    <colgroup><col style="width:20%"><col style="width:45%"><col style="width:35%"></colgroup>
+    <thead><tr><th>Check</th><th>Command</th><th>What it tells you</th></tr></thead>
+    <tbody>
+      <tr><td>KDS root keys</td><td><code>Get-KdsRootKey | Select-Object KeyId, EffectiveTime, CreationTime</code></td><td>No rows: none yet (decision 1). One row: use it. More than one: stop and ask before any gMSA</td></tr>
+      <tr><td>Domain controller versions</td><td><code>Get-ADDomainController -Filter * | Select-Object Name, OperatingSystem</code></td><td>Every domain controller on Windows Server 2012 or later for gMSAs; any 2025 ones for dMSAs (decision 6)</td></tr>
+      <tr><td>Functional levels</td><td><code>(Get-ADForest).ForestMode; (Get-ADDomain).DomainMode</code></td><td>Recorded for decision 6</td></tr>
+      <tr><td>Existing managed accounts</td><td><code>Get-ADServiceAccount -Filter * -Properties ManagedPasswordIntervalInDays, KerberosEncryptionType | Select-Object Name, DistinguishedName, ManagedPasswordIntervalInDays, KerberosEncryptionType</code></td><td>Accounts made before the decisions; their OU, interval and encryption (decisions 2, 4, 5)</td></tr>
+      <tr><td>Who may create in the chosen OU</td><td><code>dsacls "&lt;service-account-ou&gt;"</code></td><td>Who holds create-child rights today, including rights that could create a dMSA (decision 3)</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="col">
+  <h2>Putting it in place</h2>
+  <ol class="plain">
+    <li>Run the read-only checks above in production and file their output.</li>
+    <li>Hold the working group meeting and fill in the eight records.</li>
+    <li>In a test domain, do steps 3 to 8 of Figure 1 end to end, with one test gMSA on one test host: <code>Install-ADServiceAccount</code> and <code>Test-ADServiceAccount</code> should return <code>True</code>.</li>
+    <li>Create the KDS root key in production, only if the check found none, under a change record. Wait at least 10 hours.</li>
+    <li>Create the four OUs. Delegate the gMSA create right on the service-account OU and read it back with <code>dsacls</code>.</li>
+    <li>A Tier 0 administrator creates the automation's own gMSA and host group in the Tier 0 OU, by hand.</li>
+    <li>Create the first application gMSA through the normal request, approval and change.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="two">
+    <div class="card">
+      <h3>Not yet proven</h3>
+      <ul>
+        <li>None of these steps has run in a test domain for this paper.</li>
+        <li>The dedicated OU in decision 2 against the Learn page that names the default container: test any tool that reads gMSAs.</li>
+        <li>dMSA behaviour needs Windows Server 2025 domain controllers and hosts to test.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>What the agency fills in</h3>
+      <ul>
+        <li>The OU names and where they sit.</li>
+        <li>Who holds Tier 0 administration, and the Tier 0 account names.</li>
+        <li>What the read-only checks found.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="col">
+  <div class="eyebrow">Record</div>
+  <h2>Record of decisions</h2>
+  <p>Fill this in at the meeting. Where the group chooses differently from the recommendation, say why in that decision's record.</p>
+  <div class="tablewrap">
+  <table class="fmw-no-auto-landscape">
+    <colgroup><col style="width:5%"><col style="width:35%"><col style="width:20%"><col style="width:12%"><col style="width:16%"><col style="width:12%"></colgroup>
+    <thead><tr><th>#</th><th>Decision</th><th>Recommended</th><th>Chosen</th><th>Decided by</th><th>Date</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Who creates the KDS root key, and when?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>2</td><td>What are the OUs called, and where do they sit?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>3</td><td>Who may create a gMSA?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>4</td><td>What is the password interval?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>5</td><td>Which encryption types may a gMSA use?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>6</td><td>gMSAs now, and dMSAs when?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>7</td><td>Where do the Tier 0 service accounts live?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+      <tr><td>8</td><td>What is the naming standard?</td><td>A</td><td>&lt;option&gt;</td><td>&lt;name&gt;</td><td>&lt;date&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="tablewrap">
+  <table class="record">
+    <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+    <tbody>
+      <tr><th scope="row">Readiness checks filed</th><td>&lt;where, date&gt;</td></tr>
+      <tr><th scope="row">KDS root key ready</th><td>&lt;key ID, date it became usable&gt;</td></tr>
+      <tr><th scope="row">Accepted by</th><td>&lt;name, role, date&gt;</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="col">
+  <div class="eyebrow">Glossary</div>
+  <h2>Terms used in this paper</h2>
+  <dl class="gloss">
+    <dt>gMSA</dt><dd>Group managed service account. Active Directory sets and changes its password; only the computers its host group lists can retrieve it.</dd>
+    <dt>dMSA</dt><dd>Delegated managed service account. New in Windows Server 2025; replaces an existing service account and is tied to the computers that use it.</dd>
+    <dt>KDS root key</dt><dd>Key Distribution Services root key. The one forest-wide secret every gMSA password is derived from.</dd>
+    <dt>Host group</dt><dd>The security group of computers allowed to retrieve one gMSA's password. Example: <code>DL-gMSA-payroll-Hosts</code>.</dd>
+    <dt>OU</dt><dd>Organizational unit: a container in Active Directory that can take permissions and Group Policy links.</dd>
+    <dt>Tier 0</dt><dd>The control plane: everything that controls identity for the whole organization.</dd>
+    <dt>The automation</dt><dd>The scheduled job that creates and changes gMSAs from approved requests.</dd>
+  </dl>
+</section>
+
+<hr>
+
+<section class="sources col">
+  <div class="eyebrow">Sources</div>
+  <h2>Where this comes from</h2>
+  <p>Microsoft Learn sets the mechanism and the limits. The recommendations are this paper's own.</p>
+  <ol>
+    <li><a href="https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/create-the-key-distribution-services-kds-root-key">Create the Key Distribution Services KDS Root Key</a><span class="kind">Microsoft Learn</span>. The 10-hour wait, Windows Server 2012 or later domain controllers, and the backdated key for a test environment only.</li>
+    <li><a href="https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts">Manage Group Managed Service Accounts</a><span class="kind">Microsoft Learn</span>. Who can create a gMSA, the delegated create right, forest-unique names, the interval set only at creation.</li>
+    <li><a href="https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/group-managed-service-accounts-overview">Group Managed Service Accounts overview</a><span class="kind">Microsoft Learn</span>. Always configure AES.</li>
+    <li><a href="https://learn.microsoft.com/powershell/module/activedirectory/new-adserviceaccount">New-ADServiceAccount</a><span class="kind">Microsoft Learn</span>. <code>-Path</code> and its default container, <code>-ManagedPasswordIntervalInDays</code>, <code>-KerberosEncryptionType</code>, and the 15-character <code>-SamAccountName</code>.</li>
+    <li><a href="https://learn.microsoft.com/entra/architecture/service-accounts-group-managed">Secure group managed service accounts</a><span class="kind">Microsoft Learn</span>. The page that names the Managed Service Accounts container.</li>
+    <li><a href="https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-set-up-dmsa">Setting up delegated Managed Service Accounts</a> and <a href="https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq">its FAQ</a><span class="kind">Microsoft Learn</span>. dMSA prerequisites: a Windows Server 2025 domain controller, hosts on 2025, and schema extension alone isn't enough.</li>
+    <li><a href="https://learn.microsoft.com/security/privileged-access-workstations/privileged-access-access-model">Securing privileged access: enterprise access model</a><span class="kind">Microsoft Learn</span>. The control plane, formerly Tier 0.</li>
+    <li><a href="https://www.akamai.com/blog/security-research/abusing-dmsa-for-privilege-escalation-in-active-directory">BadSuccessor: abusing dMSA to escalate privileges in Active Directory</a><span class="kind">Akamai, 2025</span>. Why create rights on OUs need review.</li>
+  </ol>
+  <p class="note">Learn pages were read November 29, 2026. This template is neutral: fill in the angle-bracket fields inside the agency, and nothing filled in comes back to the public workbook. Names such as <code>gmsa-payroll$</code> and <code>gmsa-pipeline$</code> are examples, not real systems.</p>
+</section>
+
+</div>
+
+</body>
+</html>
