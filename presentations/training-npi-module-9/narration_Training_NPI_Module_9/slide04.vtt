@@ -1,73 +1,73 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.825
+00:00:00.100 --> 00:00:05.512
 Unit 2 starts with what Microsoft Entra
 Agent I D is, in Microsoft Learn's words.
 
 2
-00:00:05.825 --> 00:00:09.670
+00:00:05.512 --> 00:00:09.027
 A blueprint holds the credentials
 and creates agent identities,
 
 3
-00:00:09.670 --> 00:00:11.663
+00:00:09.027 --> 00:00:10.875
 and it gets tokens on their behalf.
 
 4
-00:00:11.663 --> 00:00:15.987
+00:00:10.875 --> 00:00:15.050
 So a compromise of the blueprint's
 credential affects every agent under it.
 
 5
-00:00:15.987 --> 00:00:18.800
+00:00:15.050 --> 00:00:17.675
 That's why the blueprint is
 the credential boundary.
 
 6
-00:00:18.800 --> 00:00:23.138
+00:00:17.675 --> 00:00:21.825
 The agent identities hold the permissions,
 and they're what appears in the logs.
 
 7
-00:00:23.138 --> 00:00:27.114
+00:00:21.825 --> 00:00:25.802
 The pieces are at different stages,
 and Learn's release announcements,
 
 8
-00:00:27.114 --> 00:00:29.789
+00:00:25.802 --> 00:00:28.477
 its Conditional Access
 for agents page and the
 
 9
-00:00:29.789 --> 00:00:32.875
+00:00:28.477 --> 00:00:31.563
 Agent three sixty-five
 service description say which.
 
 10
-00:00:32.875 --> 00:00:34.873
+00:00:31.563 --> 00:00:33.497
 The core objects, blueprints,
 
 11
-00:00:34.873 --> 00:00:38.787
+00:00:33.497 --> 00:00:37.287
 agent identities and sponsors,
 are generally available.
 
 12
-00:00:38.787 --> 00:00:42.616
+00:00:37.287 --> 00:00:40.852
 Conditional Access for agents
 and agent risk are preview,
 
 13
-00:00:42.616 --> 00:00:46.763
+00:00:40.852 --> 00:00:44.713
 and the Graph properties for
 agent policies exist only in beta.
 
 14
-00:00:46.763 --> 00:00:50.750
+00:00:44.713 --> 00:00:48.087
 In G C C, a documented subset is listed.
 
 15
-00:00:50.750 --> 00:00:53.860
+00:00:48.087 --> 00:00:51.170
 So the program holds its
 decision about this as data.

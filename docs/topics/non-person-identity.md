@@ -22,9 +22,9 @@ Most of the pages below cover every kind of non-person identity. For group manag
 The forest needs a one-time setup first (the KDS root key and its 10-hour wait, the OUs and the creator group); after that, a new gMSA is a request.
 
 1. [Module 15: Your first gMSA: set up the forest, then create a new gMSA](../training/non-person-identity/15-your-first-gmsa.md): Start here. The one-time forest setup and a first gMSA, with a lab on fixtures and one on a test domain.
-2. [Service accounts guide: set it up once](../books/guides/service-account-migration.md#msa-standard-setup): The same one-time setup as the reference, with each command's source.
-3. [Service accounts guide: a new gMSA for a new workload](../books/guides/service-account-migration.md#msa-standard-new-gmsa): A gMSA for a workload that replaces no account.
-4. [Requesting a Managed Service Account](../books/guides/msa-request-pack.md): The request form and the checker to run before you submit it.
+2. [The standard: set it up once](../books/guides/msa-request-pack.md#msa-standard-setup): The same one-time setup as the reference, with each command's source.
+3. [The standard: a new gMSA for a new workload](../books/guides/msa-request-pack.md#msa-standard-new-gmsa): A gMSA for a workload that replaces no account.
+4. [The standard: fill in and check a request](../books/guides/msa-request-pack.md#fill-in-and-check-a-request): The request form and the checker to run before you submit it.
 
 ### Move an existing service account to a gMSA or dMSA
 
@@ -41,10 +41,9 @@ For a user account used as a service, or an sMSA, that a workload already runs a
 For the people who request, approve, create, attest and retire managed service accounts.
 
 1. [Module 13: Run the managed service account standard](../training/non-person-identity/13-the-managed-service-account-standard.md): Start here. Who does what, the settings, and the steps from request to retirement.
-2. [Service accounts guide: the managed service account standard](../books/guides/service-account-migration.md#msa-standard): The standard in full, with its settings and how SailPoint and ServiceNow enforce it.
-3. [Requesting a Managed Service Account](../books/guides/msa-request-pack.md): The forms, the checker, the tags and the names.
-4. [Chapter 12 — The Managed Service Account Standard](../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md): The kit's code that runs the standard's checks, for developers.
-5. [Vendor setup guide, Part D: the managed service account request](../books/guides/snow-sailpoint-vendor-setup.md#part-d): Each SailPoint and ServiceNow screen the request passes through.
+2. [The Managed Service Account Standard](../books/guides/msa-request-pack.md#msa-standard): The standard in full, with the workbook's recommended rules in one table, how SailPoint and ServiceNow enforce them, and the request forms.
+3. [Chapter 12 — The Managed Service Account Standard](../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md): The kit's code that runs the standard's checks, for developers.
+4. [Vendor setup guide, Part D: the managed service account request](../books/guides/snow-sailpoint-vendor-setup.md#part-d): Each SailPoint and ServiceNow screen the request passes through.
 
 Three videos cover the ground; the others under [Watch](#watch) go deeper:
 
@@ -90,7 +89,7 @@ The implementation guides, the developer workbook and its code.
 | [Building Non-Person Identity](../project-plans/developer-workbooks/non-person-identity/index.md) | A developer workbook for the Non-Person Identity Modernization project: a code-first companion for the developers who build its register of service accounts, service principals, managed identities and AI agents, the ownership check and… |
 | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md) | One service account at a time, from a user account to a gMSA, a dMSA or a Microsoft Entra workload identity; the detail under the implementation guide's Steps 2 and 5. |
 | [Non-Person Identity: Zero Trust, SASE and Other Clouds](../books/guides/non-person-identity-zero-trust-sase.md) | What keeping a service account costs in Zero Trust and SASE terms, against moving the workload to a Microsoft Entra workload identity, including AWS GovCloud (US) and Oracle Cloud. |
-| [Requesting a Managed Service Account](../books/guides/msa-request-pack.md) | The forms, CSV template and checker for requesting a gMSA or dMSA, and the tags every account carries for its move to Entra. |
+| [The Managed Service Account Standard](../books/guides/msa-request-pack.md) | The workbook's recommended standard for every gMSA and dMSA, from request to retirement, with the workbook's recommended rules in one table, and the forms, CSV template and checker for requesting one. |
 
 : Build {.striped .hover}
 
@@ -176,7 +175,7 @@ Word editions and code, rebuilt on every site deploy.
 |---|---|
 | [non-person-identity-implementation-guide.docx](../../downloads/non-person-identity-implementation-guide.docx) | Word edition: Non-Person Identity: An Implementation Guide |
 | [non-person-identity-zero-trust-sase-guide.docx](../../downloads/non-person-identity-zero-trust-sase-guide.docx) | Word edition: Non-Person Identity: Zero Trust, SASE and Other Clouds |
-| [msa-request-pack-guide.docx](../../downloads/msa-request-pack-guide.docx) | Word edition: Requesting a Managed Service Account |
+| [msa-request-pack-guide.docx](../../downloads/msa-request-pack-guide.docx) | Word edition: The Managed Service Account Standard |
 | [building-non-person-identity-bundle.docx](../../downloads/building-non-person-identity-bundle.docx) | Word edition: Building Non-Person Identity |
 | [b17-ai-identity-bundle.docx](../../downloads/b17-ai-identity-bundle.docx) | Word edition: Book 17 — AI Identity Governance |
 | [non-person-identity-code.zip](../../downloads/non-person-identity-code.zip) | Code: the scripts, tests and fixtures, as committed |

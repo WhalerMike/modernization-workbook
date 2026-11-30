@@ -12,17 +12,17 @@ last-reviewed: 2026-11-29
 ---
 # Module 15: Your first gMSA: set up the forest, then create a new gMSA {.unnumbered}
 
-*Part of the [Non-Person Identity learning path](index.md). The companion guide's [Set it up once](../../books/guides/service-account-migration.md#msa-standard-setup) and [A new gMSA for a new workload](../../books/guides/service-account-migration.md#msa-standard-new-gmsa), with workbook Chapters [06](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md) and [12](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md). About 60 minutes. Take it before Module 8.*
+*Part of the [Non-Person Identity learning path](index.md). The companion guide's [Set it up once](../../books/guides/msa-request-pack.md#msa-standard-setup) and [A new gMSA for a new workload](../../books/guides/msa-request-pack.md#msa-standard-new-gmsa), with workbook Chapters [06](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md) and [12](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md). About 60 minutes. Take it before Module 8.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-npi-module-15) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_15_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_15_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-15/Training_NPI_Module_15_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-15/Training_NPI_Module_15_Narrated.vtt).
 
 ## Introduction (3 minutes)
 
-Every other lab in this path starts from an account that already exists: a user account used as a service, an sMSA, a secret. This module starts from nothing. First the forest gets what every gMSA needs, once: a KDS root key, the OUs, a group that may create gMSAs, and the pipeline's own gMSA. Then a new application gets its gMSA from the start, by the [managed service account standard](../../books/guides/service-account-migration.md#msa-standard), with no SPN to move, no parallel run and no old account to disable.
+Every other lab in this path starts from an account that already exists: a user account used as a service, an sMSA, a secret. This module starts from nothing. First the forest gets what every gMSA needs, once: a KDS root key, the OUs, a group that may create gMSAs, and the pipeline's own gMSA. Then a new application gets its gMSA from the start, by the [managed service account standard](../../books/guides/msa-request-pack.md#msa-standard), with no SPN to move, no parallel run and no old account to disable.
 
 Take it after Module 1 and before Module 8. Module 8 converts the Kerberos accounts that already exist; this module sets up the forest they convert into.
 
-**The federal requirement.** The standard's [steps](../../books/guides/service-account-migration.md#msa-standard-steps) each name what they support; these are the rows this module's labs produce evidence for:
+**The federal requirement.** The standard's [steps](../../books/guides/msa-request-pack.md#msa-standard-steps) each name what they support; these are the rows this module's labs produce evidence for:
 
 | Step | Requirement it supports | KSIs | Evidence the ISSO keeps |
 |---|---|---|---|
@@ -47,12 +47,12 @@ By the end of this module you can:
 
 ## Prerequisites (1 minute)
 
-- [Module 1](01-inventory.md), and the guide's [standard's settings](../../books/guides/service-account-migration.md#msa-standard-settings).
+- [Module 1](01-inventory.md), and the [standard's settings](../../books/guides/msa-request-pack.md#msa-standard-settings).
 - PowerShell 7.1 or later with Pester 5. Lab 1 needs no domain or tenant.
 
 ## Unit 1: Set up the forest once (12 minutes)
 
-Read the standard's [Set it up once](../../books/guides/service-account-migration.md#msa-standard-setup), then the guide's [A2](../../books/guides/service-account-migration.md#migration-a) for the key. At an agency that hasn't taken these settings as decisions yet, the request pack's [forest readiness decision paper](../../books/guides/msa-request-pack.md#decision-paper) puts them to its working group first. The order matters:
+Read the standard's [Set it up once](../../books/guides/msa-request-pack.md#msa-standard-setup), then the guide's [A2](../../books/guides/service-account-migration.md#migration-a) for the key. At an agency that hasn't taken these settings as decisions yet, the request pack's [forest readiness decision paper](../../books/guides/msa-request-pack.md#decision-paper) puts them to its working group first. The order matters:
 
 1. **The KDS root key.** One per forest. A Domain Admin or Enterprise Admin creates it on a domain controller with `Add-KdsRootKey -EffectiveImmediately`, confirms it with the KDS service's Event ID 4004, and then waits: domain controllers wait up to 10 hours from its creation before they allow a gMSA to be created, so that the key replicates first. Learn's KDS page offers a key backdated 10 hours (`-EffectiveTime ((get-date).addhours(-10))`) only for a test environment with one domain controller; never use it in production. Create only one: Learn says more than one makes gMSAs fail after a password rotation.
 2. **The OUs.** `<service-account-ou>` for managed service accounts, `<holding-ou>` for the disabled ones a migration retires, `<retriever-group-ou>` for the applications' `DL-gMSA-<app>-Hosts` retriever groups and nothing else, so the pipeline's change right on group membership reaches only them ([WD-185](../../about/decision-register.md#wd-185)), and `<tier0-service-account-ou>` for the pipeline's own gMSA and group, where the pipeline has no permission ([WD-187](../../about/decision-register.md#wd-187)).
@@ -63,7 +63,7 @@ Notice who does what: a person with Domain Admins does the setup once; after tha
 
 ## Unit 2: A new gMSA for a new application (10 minutes)
 
-Read the guide's [A new gMSA for a new workload](../../books/guides/service-account-migration.md#msa-standard-new-gmsa). Follow one new application, `timesheet`, through it:
+Read the standard's [A new gMSA for a new workload](../../books/guides/msa-request-pack.md#msa-standard-new-gmsa). Follow one new application, `timesheet`, through it:
 
 - **S1 to S3.** Its owner asks for `gmsa-timesheet$` on hosts `TIME01` and `TIME02`, with two owners, a federal sponsor and no SPN. SailPoint approves; ServiceNow records the change. Chapter 12 checks every field, and the row it writes for Chapter 06 has no old account: its `SamAccountName` is the new gMSA itself.
 - **S4.** The pipeline runs Chapter 06's one-account plan: the gMSA in `<service-account-ou>`, AES256, 30 days, retrieved only by `DL-gMSA-timesheet-Hosts`, and outbound-only, because nothing authenticates to it with an SPN. The plan won't create it while the forest has no KDS root key.
@@ -491,10 +491,10 @@ Keep the KDS root key, the OUs, `DL-gMSA-Creators` and `gmsa-msapipe`: they're t
 
 ::: {.callout-tip collapse="true"}
 ## Check your answers
-1. **b.** Taught in [Set it up once](../../books/guides/service-account-migration.md#msa-standard-setup).
+1. **b.** Taught in [Set it up once](../../books/guides/msa-request-pack.md#msa-standard-setup).
 2. **b.** Taught in the guide's [A2](../../books/guides/service-account-migration.md#migration-a), from Learn's KDS and containers pages.
-3. **b.** Taught in [A new gMSA for a new workload](../../books/guides/service-account-migration.md#msa-standard-new-gmsa).
-4. **b.** Taught in [A new gMSA for a new workload](../../books/guides/service-account-migration.md#msa-standard-new-gmsa), step 5, and the standard's [settings](../../books/guides/service-account-migration.md#msa-standard-settings) ([WD-154](../../about/decision-register.md#wd-154)).
+3. **b.** Taught in [A new gMSA for a new workload](../../books/guides/msa-request-pack.md#msa-standard-new-gmsa).
+4. **b.** Taught in [A new gMSA for a new workload](../../books/guides/msa-request-pack.md#msa-standard-new-gmsa), step 5, and the standard's [settings](../../books/guides/msa-request-pack.md#msa-standard-settings) ([WD-154](../../about/decision-register.md#wd-154)).
 5. **b.** Taught in Lab 1, step 6: the plan's precheck reads the key.
 :::
 

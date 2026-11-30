@@ -1,60 +1,60 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.875
+00:00:00.100 --> 00:00:01.125
 To sum up.
 
 2
-00:00:00.875 --> 00:00:03.650
+00:00:01.125 --> 00:00:03.730
 You checked eight
 fictional A I identities,
 
 3
-00:00:03.650 --> 00:00:06.578
+00:00:03.730 --> 00:00:06.533
 filled the sponsor fields
 Chapter 2 recorded,
 
 4
-00:00:06.578 --> 00:00:10.509
+00:00:06.533 --> 00:00:10.295
 found an orphaned agent and four
 top-priority drift findings,
 
 5
-00:00:10.509 --> 00:00:14.825
+00:00:10.295 --> 00:00:14.425
 and applied a report-only agent policy
 to a fake by its approved hash.
 
 6
-00:00:14.825 --> 00:00:19.705
+00:00:14.425 --> 00:00:18.964
 The evidence an ISSO keeps from this
 module is the A I identities file,
 
 7
-00:00:19.705 --> 00:00:25.013
+00:00:18.964 --> 00:00:23.900
 the findings, the orphan candidates,
 the policy plan with its approved hash,
 
 8
-00:00:25.013 --> 00:00:29.209
+00:00:23.900 --> 00:00:27.802
 and the dry run's and apply's
 results and manifests, all dated;
 
 9
-00:00:29.209 --> 00:00:33.575
+00:00:27.802 --> 00:00:31.863
 the capability table for decision
 D N P six; and the test result.
 
 10
-00:00:33.575 --> 00:00:37.963
+00:00:31.863 --> 00:00:35.738
 Next is Module 10: find
 drift and file the evidence.
 
 11
-00:00:37.963 --> 00:00:42.076
+00:00:35.738 --> 00:00:39.352
 It keeps every gate's state true
 against an approved baseline,
 
 12
-00:00:42.076 --> 00:00:45.840
+00:00:39.352 --> 00:00:42.620
 and hands the ISSO evidence
 they can verify themselves.

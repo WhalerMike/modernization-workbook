@@ -1,77 +1,77 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.661
+00:00:00.100 --> 00:00:02.839
 The federal requirement, from NIST special
 
 2
-00:00:02.661 --> 00:00:05.925
+00:00:02.839 --> 00:00:06.262
 publication eight hundred
 fifty-three, revision five.
 
 3
-00:00:05.925 --> 00:00:11.841
+00:00:06.262 --> 00:00:11.615
 Internet Access supports S C seven, its
 enhancement five, S I three and S I four:
 
 4
-00:00:11.841 --> 00:00:17.288
+00:00:11.615 --> 00:00:16.588
 web access filtered by identity-aware
 policy, with bypasses governed.
 
 5
-00:00:17.288 --> 00:00:22.269
+00:00:16.588 --> 00:00:21.508
 The evidence is the filtering policy,
 profile and Conditional Access exports,
 
 6
-00:00:22.269 --> 00:00:25.488
+00:00:21.508 --> 00:00:24.687
 the blocked-category test,
 and the bypass register.
 
 7
-00:00:25.488 --> 00:00:31.154
+00:00:24.687 --> 00:00:29.560
 T L S inspection supports S C eight, S
 C twelve, S C seventeen and S I four:
 
 8
-00:00:31.154 --> 00:00:34.797
+00:00:29.560 --> 00:00:32.693
 encrypted web traffic inspected within an
 
 9
-00:00:34.797 --> 00:00:38.338
+00:00:32.693 --> 00:00:35.738
 approved privacy scope,
 with a governed C A.
 
 10
-00:00:38.338 --> 00:00:43.630
+00:00:35.738 --> 00:00:40.762
 The evidence is the certificate and chain,
 the trust profile's deployment status,
 
 11
-00:00:43.630 --> 00:00:47.026
+00:00:40.762 --> 00:00:43.987
 the policy export, the issuer
 check, the failure rate,
 
 12
-00:00:47.026 --> 00:00:49.712
+00:00:43.987 --> 00:00:46.537
 the privacy approval and the user notice.
 
 13
-00:00:49.712 --> 00:00:54.834
+00:00:46.537 --> 00:00:51.554
 The program's mapping lines Step 5 up with
 tick three point oh's Remote User Pattern
 
 14
-00:00:54.834 --> 00:00:57.169
+00:00:51.554 --> 00:00:53.841
 three, which CISA calls the riskiest,
 
 15
-00:00:57.169 --> 00:01:01.237
+00:00:53.841 --> 00:00:57.825
 and Step 9 with tick's web policy
 enforcement point capabilities.
 
 16
-00:01:01.237 --> 00:01:05.090
+00:00:57.825 --> 00:01:01.340
 The evidence supports the
 controls; the assessor decides.

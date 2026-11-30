@@ -246,7 +246,7 @@ Prefer Git Bash? Every step is PowerShell 7: type `pwsh` to start it, then run t
     ]
     ```
 
-    `CreateGmsa` for `svc-intranet` is the guide's step A3 under the [managed service account standard](../../books/guides/service-account-migration.md#msa-standard): a name, its DNS host name, the service-account OU (`-Path`), its one domain local group of hosts, `DL-gMSA-intranet-Hosts`, as the retrievers, `AES256` and the 30-day interval stated at creation. It isn't outbound-only, because it takes over `svc-intranet`'s SPNs. `CompleteDmsaMigration` for `svc-hrsync` is step B3, with the dMSA and the superseded account's distinguished name; its migration started 40 days before, more than the program's 30.
+    `CreateGmsa` for `svc-intranet` is the guide's step A3 under the [managed service account standard](../../books/guides/msa-request-pack.md#msa-standard): a name, its DNS host name, the service-account OU (`-Path`), its one domain local group of hosts, `DL-gMSA-intranet-Hosts`, as the retrievers, `AES256` and the 30-day interval stated at creation. It isn't outbound-only, because it takes over `svc-intranet`'s SPNs. `CompleteDmsaMigration` for `svc-hrsync` is step B3, with the dMSA and the superseded account's distinguished name; its migration started 40 days before, more than the program's 30.
 
 5. **Dry-run the plan with its approved hash, as the pipeline:**
 

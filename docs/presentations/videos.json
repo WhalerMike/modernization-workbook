@@ -152,23 +152,23 @@
     "Emergency access: the one standing exception"
    ],
    [
-    186,
+    183,
     "The first HR feed, for a foundation scope"
    ],
    [
-    223,
+    220,
     "Address management for Tier 0, Arc for pilot servers"
    ],
    [
-    263,
+    261,
     "Gate G1 is measured from data, not signature"
    ],
    [
-    300,
+    298,
     "What can go wrong in weeks five to eight"
    ],
    [
-    339,
+    337,
     "What leadership sees at Gate G1"
    ]
   ],
@@ -8841,63 +8841,63 @@
     "Part 2: Routing, the digest, evidence and rollback"
    ],
    [
-    51,
+    48,
     "Where Part 1 left off: one record, five providers"
    ],
    [
-    104,
+    101,
     "G5: Google Cloud Personalized Service Health"
    ],
    [
-    163,
+    157,
     "G5 in code: two incidents, one unverified call"
    ],
    [
-    216,
+    208,
     "G6: route every notice that needs action to an owner"
    ],
    [
-    275,
+    264,
     "G6 in code: day one makes twelve tasks, once"
    ],
    [
-    328,
+    314,
     "G6 in code: a week later, and the five clauses"
    ],
    [
-    382,
+    366,
     "G6: requirement, evidence, interim path, rollback"
    ],
    [
-    439,
+    420,
     "G7: preflight, the weekly run, and the go/no-go"
    ],
    [
-    498,
+    476,
     "G7 in code: the digest and the evidence chain"
    ],
    [
-    553,
+    530,
     "G7: what the ISSO keeps, and an edited file"
    ],
    [
-    608,
+    583,
     "Control states and change safety"
    ],
    [
-    665,
+    637,
     "Dangers, and how to avoid them"
    ],
    [
-    722,
+    691,
     "Evidence by gate: one file for the assessor"
    ],
    [
-    783,
+    749,
     "Rollback by gate, and what couldn't be verified"
    ],
    [
-    841,
+    804,
     "Done when: the guide's checklist"
    ]
   ],
@@ -9276,71 +9276,71 @@
     "ED 26-03: what it required, and when"
    ],
    [
-    155,
+    154,
     "Nine exploited flaws: a standing posture"
    ],
    [
-    204,
+    202,
     "The fixed-release floor, train by train"
    ],
    [
-    252,
+    251,
     "Hunt and harden: CISA's companion guidance"
    ],
    [
-    303,
+    302,
     "Hosted or on-premises, and why the gate stays"
    ],
    [
-    356,
+    355,
     "The 12-hub fabric on Catalyst SD-WAN"
    ],
    [
-    406,
+    405,
     "Path classes and lane discipline"
    ],
    [
-    461,
+    460,
     "Segmentation and network access control"
    ],
    [
-    515,
+    513,
     "Certificates and onboarding from the agency PKI"
    ],
    [
-    566,
+    564,
     "FIPS and Common Criteria: controllers vs edges"
    ],
    [
-    615,
+    611,
     "TIC 3.0 patterns on Catalyst"
    ],
    [
-    671,
+    667,
     "Secure Access, Global Secure Access and GCC"
    ],
    [
-    724,
+    720,
     "Evidence and telemetry the fabric emits"
    ],
    [
-    774,
+    770,
     "The phased build, mapped to Book 09's gates"
    ],
    [
-    823,
+    819,
     "Where this changes Book 09's planning"
    ],
    [
-    879,
+    875,
     "Risks and vendor asks"
    ],
    [
-    927,
+    924,
     "The example collector: read-only, illustrative"
    ],
    [
-    976,
+    972,
     "What to verify, decide, and read next"
    ]
   ],
@@ -18403,55 +18403,55 @@
     "Module 1: The baseline and the exposure register"
    ],
    [
-    40,
+    39,
     "Why: a landing zone isn't a defense on its own"
    ],
    [
-    86,
+    83,
     "What you'll be able to do in Module 1"
    ],
    [
-    138,
+    133,
     "Unit 1: the books design; the guide engineers"
    ],
    [
-    200,
+    191,
     "Labels, Skipped not Fail, and the order of the steps"
    ],
    [
-    261,
+    251,
     "Unit 2: the landing-zone security baseline, in audit"
    ],
    [
-    326,
+    312,
     "Unit 3: the exposure register, from Resource Graph"
    ],
    [
-    388,
+    373,
     "Where agencies are: GCC uses commercial Azure"
    ],
    [
-    443,
+    427,
     "The same controls on AWS, Google Cloud and Oracle"
    ],
    [
-    516,
+    497,
     "Lab 2, steps 1 to 4: sign in, initiatives, logs"
    ],
    [
-    581,
+    559,
     "Lab 2, steps 5 to 7: the inventory and its owners"
    ],
    [
-    633,
+    608,
     "The federal requirement and evidence for Module 1"
    ],
    [
-    691,
+    662,
     "Check yourself: two questions on Module 1"
    ],
    [
-    729,
+    697,
     "Summary: a baseline in audit, and a list with owners"
    ]
   ],
@@ -20334,51 +20334,51 @@
     "Module 4: Private apps and administrative paths"
    ],
    [
-    35,
+    33,
     "Why: from an address pool to one path per app"
    ],
    [
-    82,
+    78,
     "What you'll be able to do in Module 4"
    ],
    [
-    135,
+    129,
     "Unit 1: Quick Access is the bridge, per-app the goal"
    ],
    [
-    206,
+    196,
     "Connectors: on premises, and in every cloud network"
    ],
    [
-    257,
+    245,
     "Least privilege, measured: the Quick Access residual"
    ],
    [
-    321,
+    306,
     "Unit 2: administrative RDP as its own application"
    ],
    [
-    381,
+    361,
     "Unit 3: domain controllers, for as long as they remain"
    ],
    [
-    445,
+    421,
     "Lab 2, steps 1 to 5: one application, one path"
    ],
    [
-    501,
+    474,
     "Lab 2, steps 6 to 12: admin path, profile, tests"
    ],
    [
-    571,
+    537,
     "The federal requirement and evidence for Module 4"
    ],
    [
-    640,
+    603,
     "Check yourself: two questions on Module 4"
    ],
    [
-    678,
+    640,
     "Summary: one path per app, admin paths locked"
    ]
   ],
@@ -20409,47 +20409,47 @@
     "Module 5: Internet Access and TLS inspection"
    ],
    [
-    34,
+    32,
     "Why: an identity-aware web gateway, inspection last"
    ],
    [
-    79,
+    75,
     "What you'll be able to do in Module 5"
    ],
    [
-    134,
+    127,
     "Unit 1: security profiles, from Learn's Graph tutorial"
    ],
    [
-    196,
+    187,
     "Unit 2: Learn's limits, QUIC, and every bypass"
    ],
    [
-    275,
+    262,
     "Unit 3: TLS inspection, from a dedicated CA"
    ],
    [
-    351,
+    334,
     "Privacy, pinned applications and the 1% line"
    ],
    [
-    439,
+    418,
     "Lab 2, steps 1 to 5: a pilot security profile"
    ],
    [
-    493,
+    468,
     "Lab 2, steps 6 to 9: QUIC, issuer, TLS outcomes"
    ],
    [
-    556,
+    529,
     "The federal requirement and evidence for Module 5"
    ],
    [
-    626,
+    594,
     "Check yourself: two questions on Module 5"
    ],
    [
-    666,
+    631,
     "Summary: filtered by identity, inspected in scope"
    ]
   ],
@@ -21879,7 +21879,7 @@
     "The checks, VK-NPI-10, and what's still unknown"
    ],
    [
-    330,
+    329,
     "Try it: run Chapter 13's checks on the fixtures"
    ],
    [
@@ -21903,7 +21903,7 @@
     "Try it: the evidence, the tests, then clean up"
    ],
    [
-    599,
+    598,
     "Lab 2: a test account's and tenancy's exports"
    ],
    [
@@ -22146,39 +22146,39 @@
     "The orphan rule, D-NP2, and the orphaned-app policy"
    ],
    [
-    320,
+    317,
     "The check: NPI-OWN-01 to NPI-OWN-09"
    ],
    [
-    377,
+    375,
     "The orphan plan, and the separate write path"
    ],
    [
-    445,
+    442,
     "Try it: the permissions, and the ownership check"
    ],
    [
-    505,
+    502,
     "Try it: read the findings and the orphan plan"
    ],
    [
-    555,
+    552,
     "Try it: dry-run, apply, and a hash nobody approved"
    ],
    [
-    608,
+    605,
     "Lab 2: two test orphans in your own tenant"
    ],
    [
-    662,
+    659,
     "The federal requirement and evidence: G1 and G6"
    ],
    [
-    720,
+    717,
     "Check yourself: two questions on owners"
    ],
    [
-    762,
+    759,
     "Summary, and next: Module 3, decide the target"
    ]
   ],
@@ -22238,31 +22238,31 @@
     "Waves and rollback, D-NP4, and Gate 2"
    ],
    [
-    407,
+    405,
     "Try it: run Modules 1 and 2, then the matrix"
    ],
    [
-    476,
+    474,
     "Try it: read the proposals and the findings"
    ],
    [
-    537,
+    536,
     "Try it: the waves' rollback and the D-NP4 scope"
    ],
    [
-    603,
+    605,
     "Lab 2: run the matrix on your own test tenant"
    ],
    [
-    654,
+    656,
     "The federal requirement and evidence for Gate G2"
    ],
    [
-    712,
+    714,
     "Check yourself: two questions on the decision"
    ],
    [
-    758,
+    760,
     "Summary, and next: Module 4, the credential rules"
    ]
   ],
@@ -22758,63 +22758,63 @@
     "Module 9: Govern AI agent identities"
    ],
    [
-    48,
+    42,
     "Why agents add three things to every gate"
    ],
    [
-    107,
+    99,
     "What you'll be able to do in Module 9"
    ],
    [
-    155,
+    143,
     "Agent ID: blueprints, agent identities, and the stage"
    ],
    [
-    217,
+    198,
     "Decision D-NP6 as data: AgentId or Fallback mode"
    ],
    [
-    267,
+    241,
     "The program's rules the code holds, NP6.1 to NP6.7"
    ],
    [
-    325,
+    299,
     "The checks: NPI-AI-01 to NPI-AI-23"
    ],
    [
-    378,
+    352,
     "The agent CA plan and the separate write path"
    ],
    [
-    436,
+    410,
     "Try it: Learn's samples, permissions, D-NP6 by cloud"
    ],
    [
-    495,
+    460,
     "Try it: check eight AI identities, read the findings"
    ],
    [
-    555,
+    520,
     "Try it: the sponsor fields Chapter 02 recorded"
    ],
    [
-    606,
+    546,
     "Try it: dry-run, apply to the fake, and a refusal"
    ],
    [
-    660,
+    599,
     "Lab 2: one governed agent in your test tenant"
    ],
    [
-    717,
+    657,
     "The federal requirement and evidence for AI agents"
    ],
    [
-    781,
+    721,
     "Check yourself: two questions on agents"
    ],
    [
-    833,
+    773,
     "Summary, and next: Module 10, drift and evidence"
    ]
   ],

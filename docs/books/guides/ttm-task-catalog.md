@@ -105,7 +105,7 @@ The Controls sheet lists these task types with their usual drift class, lane and
 
 : Task types in the Controls sheet {.striped .hover}
 
-The five managed service account rows follow the [managed service account standard](service-account-migration.md#msa-standard): every request is approved in SailPoint, reached through the agency's system access management tool ([WD-162](../../about/decision-register.md#wd-162)); ServiceNow keeps the change record and the decommission ticket; and a pipeline runs the approved Active Directory plan, leaving the dMSA steps and every delete to a person ([WD-163](../../about/decision-register.md#wd-163)).
+The five managed service account rows follow the [managed service account standard](msa-request-pack.md#msa-standard): every request is approved in SailPoint, reached through the agency's system access management tool ([WD-162](../../about/decision-register.md#wd-162)); ServiceNow keeps the change record and the decommission ticket; and a pipeline runs the approved Active Directory plan, leaving the dMSA steps and every delete to a person ([WD-163](../../about/decision-register.md#wd-163)).
 
 Notes on the Microsoft tasks, from Microsoft Learn:
 

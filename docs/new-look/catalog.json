@@ -1193,33 +1193,6 @@
    "featured": false
   },
   {
-   "id": "docs/books/guides/msa-request-pack.md",
-   "type": "Implementation guide",
-   "title": "Requesting a Managed Service Account",
-   "description": "The forms, the CSV template and the checker an owner uses to ask for a gMSA or dMSA, and the tags every account carries for its move to Microsoft Entra",
-   "url": "docs/books/guides/msa-request-pack.html",
-   "count": null,
-   "unit": "steps",
-   "reading_minutes": 23,
-   "reading_source": "estimate",
-   "videos": 0,
-   "video_minutes": 0,
-   "level": "Intermediate",
-   "level_source": "audience",
-   "roles": [
-    "Identity engineer",
-    "Developer"
-   ],
-   "topics": [
-    "Entra ID",
-    "Active Directory",
-    "Non-person identity"
-   ],
-   "status": "Approved",
-   "family": "msa-request-pack",
-   "featured": false
-  },
-  {
    "id": "docs/books/guides/service-account-migration.md",
    "type": "Implementation guide",
    "title": "Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities",
@@ -1227,7 +1200,7 @@
    "url": "docs/books/guides/service-account-migration.html",
    "count": null,
    "unit": "steps",
-   "reading_minutes": 116,
+   "reading_minutes": 87,
    "reading_source": "estimate",
    "videos": 1,
    "video_minutes": 30,
@@ -1256,7 +1229,7 @@
    "url": "docs/books/guides/snow-sailpoint-vendor-setup.html",
    "count": null,
    "unit": "steps",
-   "reading_minutes": 46,
+   "reading_minutes": 47,
    "reading_source": "estimate",
    "videos": 0,
    "video_minutes": 0,
@@ -1301,6 +1274,33 @@
    ],
    "status": "Approved",
    "family": "daily-checks-dashboard",
+   "featured": false
+  },
+  {
+   "id": "docs/books/guides/msa-request-pack.md",
+   "type": "Implementation guide",
+   "title": "The Managed Service Account Standard",
+   "description": "How the workbook recommends every gMSA and dMSA be requested, approved, created, watched, attested and retired, with the forms, the CSV template and the checker an owner uses to ask for one, and the tags every account carries for its…",
+   "url": "docs/books/guides/msa-request-pack.html",
+   "count": null,
+   "unit": "steps",
+   "reading_minutes": 57,
+   "reading_source": "estimate",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Intermediate",
+   "level_source": "audience",
+   "roles": [
+    "Identity engineer",
+    "Developer"
+   ],
+   "topics": [
+    "Entra ID",
+    "Active Directory",
+    "Non-person identity"
+   ],
+   "status": "Approved",
+   "family": "msa-request-pack",
    "featured": false
   },
   {
