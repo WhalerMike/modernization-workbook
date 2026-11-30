@@ -246,7 +246,7 @@ format:
 ```{=html}
 <section class="mw-hero">
   <p class="hero-eyebrow">Identity · Devices · Data · Certificates · DNS · Network</p>
-  <h1>Every migration is a <em>governance</em> migration.</h1>
+  <h1>Every modernization is a <em>governance</em> modernization.</h1>
   <p class="hero-sub">The Federal Modernization Workbook is a set of topic books for moving a federal IT estate from Active Directory, Group Policy and on-premises infrastructure to cloud identity and governed hybrid operations. Each book opens with one question, answers it in four parts, and footnotes every external claim to a primary source.</p>
   <div class="hero-actions">
     <a class="btn-primary" href="docs/start-here.html">Start here: 7-minute briefing</a>
