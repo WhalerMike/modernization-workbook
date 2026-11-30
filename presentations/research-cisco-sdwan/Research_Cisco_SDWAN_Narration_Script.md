@@ -10,7 +10,7 @@ Most build plans start with hardware. This one starts with a directive, because 
 
 ## Slide 3 — ED 26-03: what it required, and when
 
-Emergency Directive 26-03 landed on February 25, 2026, and it was strict about order: identify every Manager and Controller, collect logs and forensic images, update to Cisco's fixed releases, hunt, harden, and report. The clock ran in hours. The inventory was due to CISA the next night, and the fixed releases by five PM on February 27. A March update added log delivery to CLAW, CISA's log warehouse, and a fourth report. Those deadlines are past, and whether a new fabric must report is a question for CISA. The program's position is simpler: a new build runs the same sequence anyway, because it's the best published definition of a clean control plane. And the list of flaws kept growing.
+Emergency Directive 26-03 landed on February 25, 2026, and it was strict about order: identify every Manager and Controller, collect logs and forensic images, update to Cisco's fixed releases, hunt, harden, and report. The clock ran in hours. The inventory was due to CISA the next night, and the fixed releases by five PM on February 27. A March update added log delivery to CLAW, CISA's log warehouse, and a fourth report. Those deadlines are past, and whether a new fabric must report is a question for CISA. The workbook's recommendation is simpler: a new build runs the same sequence anyway, because it's the best published definition of a clean control plane. And the list of flaws kept growing.
 
 ## Slide 4 — Nine exploited flaws: a standing posture
 

@@ -87,7 +87,7 @@ const W3 = 3.9, G3 = 0.225;
 {
   const s = content(SWHY, "Why this matters: a license is not a defended endpoint");
   tag(s, "Why");
-  const p1 = panel(s, "Goal", 0.6, 1.45, FULL, null, HEX.navy, HEX.navyTint, "THE GOAL (RISK-BASED RECOMMENDED: THE PROGRAM'S POSITION)", null, [
+  const p1 = panel(s, "Goal", 0.6, 1.45, FULL, null, HEX.navy, HEX.navyTint, "THE GOAL (RISK-BASED: THE WORKBOOK'S RECOMMENDATION)", null, [
     "Every Windows device onboarded and reporting; prevention enforced at the strength the design chose",
     "Every Attack Surface Reduction rule in block, or in a recorded exception",
     "Every alert in one incident queue with an owner; the evidence for all of it on request",
@@ -102,7 +102,7 @@ const W3 = 3.9, G3 = 0.225;
   line(s, "Closure", "Ready for closure when every applicable state has evidence. The authorizing official or assessor decides.", tb + 0.12, 0.4, 13.5);
   sources(s, "Sources: Guide, \"The track at a glance\" (goal, done when, control states); Book 00, App. D (control states); Book 11, Ch 10 (the closure chain).");
   notes(s,
-`Here's the goal the guide sets, as the program's own risk-based position. Every Windows device the agency owns is onboarded and reporting. Its prevention settings are enforced at the strength the design chose. Every Attack Surface Reduction rule is in block, or in a recorded exception. Every alert lands in one incident queue with an owner. And the evidence for all of it can be produced on request. The guide walks each feature through five control states. Designed is the decision record. Configured is the audit and pilot phase, shown by policy exports. Enforced is block mode on the rings, with the exclusion register. Evidenced is a test record and the event it produced. Operated is an owner, a cadence and drift alerts. A finding is ready for closure when every applicable state has evidence; the authorizing official or the assessor decides.`,
+`Here's the goal the guide sets, as the workbook's own risk-based recommendation. Every Windows device the agency owns is onboarded and reporting. Its prevention settings are enforced at the strength the design chose. Every Attack Surface Reduction rule is in block, or in a recorded exception. Every alert lands in one incident queue with an owner. And the evidence for all of it can be produced on request. The guide walks each feature through five control states. Designed is the decision record. Configured is the audit and pilot phase, shown by policy exports. Enforced is block mode on the rings, with the exclusion register. Evidenced is a test record and the event it produced. Operated is an owner, a cadence and drift alerts. A finding is ready for closure when every applicable state has evidence; the authorizing official or the assessor decides.`,
   `${G} — "The track at a glance" (goal, done when, control states); Book 00, Appendix D; Book 11, Chapter 10 — "The closure chain."`);
 }
 

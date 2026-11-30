@@ -1,3 +1,8 @@
+guide-service-account-migration — whole deck: the unrecorded Tier 0 OU changes (WD-185, WD-187, WD-188), whose MP4 export stalled, the help desk gMSA renamed gmsa-fmphelpdsk (WD-189), and the standard, rules, OU, outbound-only default, delegated create right, dMSA create rule and 30-day wait as the workbook's recommendations (narration of slides 1, 6 to 9, 11, 12, 14 and 17; slides 8, 12, 14 and the sources slide)
+attribute-driven-migration-deeper-dive-part-2 — high affinity in production and the card system's write after AD as the workbook's recommendation (narration); notes match
+attribute-driven-migration-deeper-dive-part-3 — the Kerberos island end state as the agency's decision, drift severities as the workbook's recommended defaults (narration); notes match
+attribute-driven-migration-technical-part-1 — "the schema carries coded copies" (narration); high affinity and the card system's write as recommendations (notes)
+attribute-driven-migration-technical-part-2 — high affinity in production as the workbook's recommendation (narration)
 b02-identity — delegation tiers and unrestricted AUs read as the workbook's recommendations (notes and narration)
 b02-identity-executive — assessment window, Cloud Sync and the missing layer read as the workbook's recommendations (notes and narration)
 b02-identity-technical — evidence-producing assessment, password hash sync and PIM authentication context read as recommendations (notes and narration)
@@ -27,6 +32,16 @@ b18-application-modernization-technical — slide 10 title becomes "One target: 
 dw-npi-03-migration-path-matrix — Workload ID Premium slide: "the program's position" becomes the workbook's recommendation (bullet, panel label, notes); narration unchanged
 dw-npi-09-ai-agents — rules slide narration: "the program's rules, the workbook's design" becomes "the workbook's recommended rules"
 dw-pa-02-emergency-access — notes only: "the program's position is Book 04's" becomes "the workbook recommends Book 04's standard"; narration unchanged
+guide-ansible-technical — self-managed controller and the controller as a privileged NPI as the workbook's recommendations (narration); managed identity first and a certificate credential (notes)
+guide-defender-xdr — the goal as the workbook's risk-based recommendation (goal slide panel heading and narration)
+guide-npi-zero-trust-sase — WD-027, WD-165 and WD-171 as the workbook's recommendations (narration); the NTLM backstop panel and the sources slide
+guide-zero-trust-assessment — a dedicated consent application and the design-guidance label as the workbook's recommendations (narration)
+hr-driven-identity-implementation-part-1 — the contractor system of record as the workbook's recommendation, which the agency decides (narration)
+non-person-identity-implementation-part-1 — notes only: GCC custom security attributes, the credential rules, the app management policy and the 60-day window as the workbook's recommendations (no spoken change; rebuild only)
+non-person-identity-implementation-part-2 — notes only: the managed service account standard, quarterly owner reviews and WD-164 as the workbook's recommendations (no spoken change; rebuild only)
+provider-notices-implementation-part-2 — notes only: backout triggers as the workbook's recommendation, WD-150 (no spoken change; rebuild only)
+research-cisco-sdwan — the clean-control-plane sequence for a new build as the workbook's recommendation (narration and notes)
+start-03-foundation-to-g1 — the emergency access panel heading reads "The recommended standard"; notes reworded (no spoken change)
 training-azs-module-1 — labels slide: risk-based recommended is the workbook's recommendation, not the program's position (slide and narration)
 training-gsa-module-4 — connectors: Windows Server 2019 or later is the recommended server standard, not the program's (slide and narration)
 training-gsa-module-5 — knowledge check: "in the program's position" becomes "in the workbook's recommendation" (slide and narration)
@@ -37,3 +52,4 @@ training-npi-module-9 — agents are checked against the workbook's recommended 
 training-pa-module-5 — the two ways to use role-assignable groups with PIM for Groups are the workbook's recommendation (objectives and Unit 1 narration)
 training-xdr-module-5 — remediation levels: table header and narration say the workbook recommends, which the agency adopts or changes
 training-zta-module-2 — dedicated application for consent: "the program uses one" becomes "the workbook recommends one" (slide and narration)
+ttm-story-one-drift-case — the Gate 7 slide reads "signing is the agency's choice"; notes reworded (no spoken change)
