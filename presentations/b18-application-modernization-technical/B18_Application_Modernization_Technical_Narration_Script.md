@@ -36,7 +36,7 @@ The rubric proposes; owners confirm. Each application's owner gets a fixed windo
 
 Module 2 is about what the changed applications land on, and how their data gets there. One shared target means the platform team, the security team and the authorizing official review one pattern instead of hundreds. We'll cover the layers, the support clocks, contracts and configuration, the strangler fig, and then the hardest part of most refactors: the data.
 
-## Slide 10 — One target: the layers and the program's choices
+## Slide 10 — One target: the layers and the recommended choices
 
 Here's the target. React front ends that only call A P I's. A thin Node layer where a front end needs one, and a gateway that also acts as the switch for incremental replacement. Java and Spring Boot services that each publish a contract and own their data. And everything in containers on Kubernetes. These are mainstream choices with big labor pools and long support windows, because these business rules will live for decades. And they're the program's design, not a federal rule. An agency built on .NET can keep the structure and swap the list. Next, the clocks.
 

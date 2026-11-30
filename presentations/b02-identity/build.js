@@ -241,11 +241,11 @@ Workbook: Book 02, Chapter 04 — The Hidden Migration Surface.`);
   s.addNotes(
 `[5:14–6:26]  The third change is delegation. In Active Directory, who can manage what was largely expressed by OUs. Entra ID has no OUs, so delegation has to be rebuilt on purpose.
 
-The program uses three tiers. Tier zero is tenant-wide control: Global Administrator and similar roles, plus break-glass accounts, all activated just in time. Tier one is service administration, such as Exchange, Intune and security. Tier two is departmental administration, like the help desk, scoped to administrative units.
+The workbook recommends three tiers. Tier zero is tenant-wide control: Global Administrator and similar roles, plus break-glass accounts, all activated just in time. Tier one is service administration, such as Exchange, Intune and security. Tier two is departmental administration, like the help desk, scoped to administrative units.
 
 The platform sets real limits, and the old design documents got several wrong. Administrative units can't be nested. Groups that hold roles can't have dynamic membership. Reader roles like Global Reader apply to the whole tenant. And restricted management is chosen when a unit is created; it can't be added later. It also takes those users and groups out of Entra ID Governance: no access reviews or lifecycle workflows for them.
 
-So the program's decision is that administrative units are unrestricted by default. Restricted management is a per-unit choice for sensitive accounts, recorded in the registry before the unit exists.
+So the workbook recommends that administrative units be unrestricted by default, so that no one is taken out of Entra ID Governance by accident. Restricted management is a per-unit choice for sensitive accounts, recorded in the registry before the unit exists.
 
 Workbook: Book 02, Chapter 05 — Delegation Without OUs.`);
 }

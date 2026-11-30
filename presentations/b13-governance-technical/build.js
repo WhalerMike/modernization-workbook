@@ -579,7 +579,7 @@ Be precise with an assessor about maturity. The model is complete; the engine is
   ], 14);
   sources(s, "Sources: NIST SP 800-53 Rev. 5 (CA-7, CM-3(5), CM-6(2)) and SP 800-53B; Microsoft Learn — Azure Machine Configuration. Severities and targets are program design. Book 13, Ch 06.");
   notes(s,
-`Every finding carries one of four severities, and the domain books' critical, high, medium and low are the same scale as P1 to P4. The targets, immediate, one hour, 24 hours and 72 hours, are the program's defaults: CA-7 leaves frequencies and responses to the organization, and this table is the program's choice.
+`Every finding carries one of four severities, and the domain books' critical, high, medium and low are the same scale as P1 to P4. The targets, immediate, one hour, 24 hours and 72 hours, are the workbook's recommended defaults: CA-7 leaves frequencies and responses to the organization, and this table is the workbook's recommendation.
 
 Severity is computed, not argued. The default is a function of the drift class and whether the claim is in active use. A domain check can pin its own severity in its book, as Book 00 does for Format, which is critical and halts the pass. Either way it's a lookup, so "is this serious?" becomes "did the classifier run correctly?", which can be tested.
 
@@ -883,7 +883,7 @@ SP 800-37 gives three mechanisms. An authorization to use: a customer accepts a 
 
 For cloud services, M-24-15 sets a presumption of adequacy: agencies must presume a FedRAMP package adequate at or below its impact level, but only while it's maintained by continuous monitoring. It doesn't replace the agency's decision; it can be set aside only for a demonstrable need or a substantially deficient package, documented and reported to FedRAMP. FedRAMP's 2026 rules make that enforceable: complete the ATO process, notify FedRAMP with the letter, don't demand materials beyond its requirements, have GRC tools that produce and ingest OSCAL, and never create a standalone ATO for a cloud offering. And review each quarterly Ongoing Certification Report.
 
-The program's position: one package and one provider decision cover a shared service, and each consuming agency's AO issues its own decision reusing it. Agencies differ in configuration, not packages: an election outside the latitude table is drift. One package concentrates risk by design, so its health is watched continuously.`,
+The workbook's recommendation: one package and one provider decision cover a shared service, and each consuming agency's AO issues its own decision reusing it. Agencies differ in configuration, not packages: an election outside the latitude table is drift. One package concentrates risk by design, so its health is watched continuously.`,
   "Book 13, Chapter 11 — Reciprocity, Indicators and One Authorization, \"What reciprocity means,\" \"What M-24-15 says about reuse,\" \"What FedRAMP's 2026 rules add,\" \"One package for a shared service.\"");
 }
 

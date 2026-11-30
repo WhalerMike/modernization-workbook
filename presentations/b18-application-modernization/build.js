@@ -284,7 +284,7 @@ Six criteria are scored from data the agency mostly holds already: mission criti
 {
   const s = content(S_WHAT, "One target architecture, replaced piece by piece");
   tag(s, "What");
-  table(s, ["Layer", "Program's choice", "As of October 28, 2026"], [
+  table(s, ["Layer", "Recommended", "As of October 28, 2026"], [
     [bold("Services"), "Java LTS with Spring Boot", "Java 25 is LTS; Spring Boot 4.1 current"],
     [bold("Front ends"), "React, kept thin", "React 19.3 (September 2026)"],
     [bold("Thin layers"), "Node.js, LTS releases only", "Node.js 26 enters LTS October 28"],
@@ -305,7 +305,7 @@ Six criteria are scored from data the agency mostly holds already: mission criti
   narrate(s,
 `If every refactor picks its own stack, the agency trades one legacy problem for many new ones. So the applications that change land on one target, and the platform team, the security team and the authorizing official review one pattern instead of hundreds.
 
-The program's choices are mainstream, with long support windows and large labor pools: Java and Spring Boot for services, React for thin front ends, Node.js only for thin layers like a backend-for-frontend, OpenAPI contracts written before the code, and containers on Kubernetes. Java 25 is the current long-term support release, and Spring Boot 4.1 is current. These are design choices, not federal requirements.
+The workbook's recommendations are mainstream, with long support windows and large labor pools: Java and Spring Boot for services, React for thin front ends, Node.js only for thin layers like a backend-for-frontend, OpenAPI contracts written before the code, and containers on Kubernetes. Java 25 is the current long-term support release, and Spring Boot 4.1 is current. These are design choices, not federal requirements.
 
 Versions are a snapshot. Recent Spring Boot generations get about thirteen months of open-source support, so the platform needs a funded upgrade cadence, or the modernized portfolio becomes the next legacy one.
 

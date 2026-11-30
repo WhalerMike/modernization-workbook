@@ -46,7 +46,7 @@
   },
   {
     "slide": 10,
-    "title": "One target: the layers and the program's choices",
+    "title": "One target: the layers and the recommended choices",
     "say": "Here's the target. React front ends that only call A P I's. A thin Node layer where a front end needs one, and a gateway that also acts as the switch for incremental replacement. Java and Spring Boot services that each publish a contract and own their data. And everything in containers on Kubernetes. These are mainstream choices with big labor pools and long support windows, because these business rules will live for decades. And they're the program's design, not a federal rule. An agency built on .NET can keep the structure and swap the list. Next, the clocks."
   },
   {
