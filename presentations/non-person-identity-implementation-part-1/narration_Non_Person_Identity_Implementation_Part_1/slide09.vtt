@@ -1,94 +1,94 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.850
+00:00:00.100 --> 00:00:03.350
 The second gate gives every
 identity one of five ends.
 
 2
-00:00:03.850 --> 00:00:04.850
+00:00:03.350 --> 00:00:04.300
 Retire it.
 
 3
-00:00:04.850 --> 00:00:08.073
+00:00:04.300 --> 00:00:07.330
 Convert it to a group
 managed service account,
 
 4
-00:00:08.073 --> 00:00:11.550
+00:00:07.330 --> 00:00:10.600
 or a delegated one on a
 Windows Server 2025 domain.
 
 5
-00:00:11.550 --> 00:00:16.450
+00:00:10.600 --> 00:00:15.175
 Or move it to a managed identity, a
 federated credential, or a certificate.
 
 6
-00:00:16.450 --> 00:00:19.795
+00:00:15.175 --> 00:00:18.692
 The workbook's migration matrix
 decides by account type,
 
 7
-00:00:19.795 --> 00:00:21.575
+00:00:18.692 --> 00:00:20.563
 and by where the workload runs.
 
 8
-00:00:21.575 --> 00:00:23.125
+00:00:20.563 --> 00:00:22.137
 No stored secrets.
 
 9
-00:00:23.125 --> 00:00:25.862
+00:00:22.137 --> 00:00:24.775
 Managed identities for workloads in Azure.
 
 10
-00:00:25.862 --> 00:00:30.265
+00:00:24.775 --> 00:00:29.078
 Federation where the workload
 already has a trusted issuer,
 
 11
-00:00:30.265 --> 00:00:34.226
+00:00:29.078 --> 00:00:32.950
 such as GitHub Actions,
 Kubernetes, Google Cloud or AWS.
 
 12
-00:00:34.226 --> 00:00:36.913
+00:00:32.950 --> 00:00:35.713
 And certificates only
 where neither applies.
 
 13
-00:00:36.913 --> 00:00:40.880
+00:00:35.713 --> 00:00:39.466
 A managed service account is upgraded
 to a group managed one first,
 
 14
-00:00:40.880 --> 00:00:44.126
+00:00:39.466 --> 00:00:42.537
 because neither can move to
 a delegated account later.
 
 15
-00:00:44.126 --> 00:00:47.680
+00:00:42.537 --> 00:00:45.823
 An app with a client secret
 moves to a managed identity,
 
 16
-00:00:47.680 --> 00:00:50.050
+00:00:45.823 --> 00:00:48.013
 then federation, then a certificate.
 
 17
-00:00:50.050 --> 00:00:51.812
+00:00:48.013 --> 00:00:49.850
 High-risk accounts go first.
 
 18
-00:00:51.812 --> 00:00:54.124
+00:00:49.850 --> 00:00:52.363
 And plan ahead for group managed accounts.
 
 19
-00:00:54.124 --> 00:00:58.426
+00:00:52.363 --> 00:00:56.454
 They need a key distribution root key,
 created once for the whole forest,
 
 20
-00:00:58.426 --> 00:01:02.363
+00:00:56.454 --> 00:01:00.220
 and domain controllers can wait up
 to ten hours after it's created.

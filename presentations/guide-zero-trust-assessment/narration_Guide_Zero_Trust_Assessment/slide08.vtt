@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.213
+00:00:00.100 --> 00:00:02.062
 Now how, starting with the host.
 
 2
-00:00:02.213 --> 00:00:06.462
+00:00:02.062 --> 00:00:06.125
 The report and export hold tenant
 information an attacker could use.
 
 3
-00:00:06.462 --> 00:00:11.337
+00:00:06.125 --> 00:00:10.823
 Learn says to share them only with authorized
 personnel, store the report securely,
 
 4
-00:00:11.337 --> 00:00:15.151
+00:00:10.823 --> 00:00:14.500
 and delete the generated folder
 when the assessment is complete.
 
 5
-00:00:15.151 --> 00:00:19.376
+00:00:14.500 --> 00:00:18.537
 The tool's guide adds that exports and
 logs can hold personal information,
 
 6
-00:00:19.376 --> 00:00:24.088
+00:00:18.537 --> 00:00:23.037
 and that deleting the report folder doesn't
 remove the PowerShell logging folder.
 
 7
-00:00:24.088 --> 00:00:28.999
+00:00:23.037 --> 00:00:27.738
 So open a clean PowerShell session on
 a dedicated host inside the boundary.
 
 8
-00:00:28.999 --> 00:00:33.696
+00:00:27.738 --> 00:00:31.935
 Learn says PowerShell seven; the
 tool's guide asks for seven point six,
 
 9
-00:00:33.696 --> 00:00:35.838
+00:00:31.935 --> 00:00:33.850
 for its pinned Exchange module.
 
 10
-00:00:35.838 --> 00:00:39.537
+00:00:33.850 --> 00:00:36.875
 Install and pin the version
 the decision record names.
 
 11
-00:00:39.537 --> 00:00:42.679
+00:00:36.875 --> 00:00:39.602
 Create a new, empty report
 folder for each run,
 
 12
-00:00:42.679 --> 00:00:46.838
+00:00:39.602 --> 00:00:43.213
 restricted to the run account
 and the evidence custodians.
 
 13
-00:00:46.838 --> 00:00:51.599
+00:00:43.213 --> 00:00:47.807
 In step ten, the unaltered export
 moves into the evidence repository,
 
 14
-00:00:51.599 --> 00:00:55.080
+00:00:47.807 --> 00:00:51.120
 the copy is hashed, and the
 local folder is deleted.

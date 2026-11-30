@@ -114,8 +114,8 @@
   ],
   [
    87.3,
-   3.862,
-   "That last one is the program's recommendation, design guidance."
+   3.775,
+   "That last one is the workbook's recommendation, design guidance."
   ]
  ],
  "3": [
@@ -248,16 +248,16 @@
   ],
   [
    63.337,
-   3.65,
-   "That's the program's decision W D one sixty-five."
+   3.875,
+   "That's the workbook's recommendation W D one sixty-five."
   ],
   [
-   66.987,
+   67.213,
    8.762,
    "The Zero Trust assessment guide, and the chapter Close Before You Assess, already count legacy authentication that service accounts still use as a finding."
   ],
   [
-   75.75,
+   75.975,
    9.512,
    "The island list, from the Non-Person Identity developer workbook's chapter on G M S As, D M S As and the Kerberos island, is that finding's evidence."
   ]
@@ -444,21 +444,21 @@
   ],
   [
    56.825,
-   10.0,
-   "Their target is an I A M role, and to call Microsoft A P Is, a federated credential, once it's tested; that's the program's decision W D one seventy-one."
+   10.162,
+   "Their target is an I A M role, and to call Microsoft A P Is, a federated credential, once it's tested; that's the workbook's recommendation W D one seventy-one."
   ],
   [
-   66.825,
+   66.987,
    7.95,
    "They get temporary credentials, with keys as exceptions, and people reach AWS through I A M Identity Center federated with Entra."
   ],
   [
-   74.775,
+   74.938,
    6.463,
    "O C I workloads use instance, resource or workload principals, or users with A P I keys."
   ],
   [
-   81.237,
+   81.4,
    8.887,
    "The target is a principal, with keys as exceptions, so there's no stored secret, and people reach O C I through its identity domain federated with Entra."
   ]
@@ -612,36 +612,36 @@
   ],
   [
    1.438,
-   5.138,
-   "The program's backstop for N T L M is April first, 2027."
+   5.213,
+   "The workbook recommends April first, 2027 as the backstop for N T L M."
   ],
   [
-   6.575,
-   5.65,
-   "It's the program's own date, not an external deadline; that's decision W D twenty-seven."
+   6.65,
+   5.662,
+   "It's the workbook's own date, not an external deadline; that's recommendation W D twenty-seven."
   ],
   [
-   12.225,
+   12.312,
    2.125,
    "It applies to service accounts too."
   ],
   [
-   14.35,
-   12.537,
-   "After that date, an account kept in Active Directory, as Keep or Keep Kerberos, authenticates with Kerberos only, never N T L M, and its end date still follows decision W D one sixty-five."
+   14.438,
+   12.113,
+   "After that date, an account kept in Active Directory, as Keep or Keep Kerberos, authenticates with Kerberos only, never N T L M, and its end date still follows W D one sixty-five."
   ],
   [
-   26.887,
+   26.55,
    8.688,
    "Microsoft's own position, on Microsoft Learn, is that N T L M is still supported, and that Kerberos is the preferred authentication method."
   ],
   [
-   35.575,
+   35.237,
    1.95,
    "And watch for the quiet failure."
   ],
   [
-   37.525,
+   37.188,
    7.35,
    "An S P N that's missing, or on the wrong account, is the usual way a service falls back to N T L M without anyone choosing it."
   ]
@@ -736,13 +736,13 @@
   ],
   [
    41.275,
-   12.537,
-   "And federation between platforms where a workload must call across, such as an AWS workload calling Microsoft Graph with a federated credential, once it's tested; that's decision W D one seventy-one."
+   12.025,
+   "And federation between platforms where a workload must call across, such as an AWS workload calling Microsoft Graph with a federated credential, once it's tested; that's W D one seventy-one."
   ],
   [
-   53.812,
-   3.7,
-   "This split is the program's recommendation, design guidance."
+   53.3,
+   3.675,
+   "This split is the workbook's recommendation, design guidance."
   ]
  ],
  "14": [

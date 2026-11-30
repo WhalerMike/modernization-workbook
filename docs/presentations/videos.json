@@ -7950,7 +7950,7 @@
     "The scorecard: risk, access, and the program's scores"
    ],
    [
-    366,
+    367,
     "What SASE does and doesn't do for a service account"
    ],
    [
@@ -7962,11 +7962,11 @@
     "The workloads: tasks, Linux, AWS GovCloud (US) and OCI"
    ],
    [
-    655,
+    656,
     "RHEL and Linux: a keytab, and Entra sign-in for people"
    ],
    [
-    721,
+    722,
     "The certificate map: SQL Server and IIS"
    ],
    [
@@ -7974,7 +7974,7 @@
     "The certificate map: Graph callers, AWS and RHEL"
    ],
    [
-    868,
+    869,
     "NTLM: the program's date, and Microsoft's position"
    ],
    [
@@ -7986,11 +7986,11 @@
     "For workloads: no single store; one record instead"
    ],
    [
-    1050,
+    1049,
     "Dangers, and how to avoid them"
    ],
    [
-    1121,
+    1120,
     "Checklist, and back to the track"
    ]
   ],
@@ -8187,59 +8187,59 @@
     "The Zero Trust Assessment: evidence, not a verdict"
    ],
    [
-    51,
+    50,
     "Why this matters: a score isn't a verdict"
    ],
    [
-    112,
+    107,
     "What the tool checks, and four things it isn't"
    ],
    [
-    172,
+    166,
     "Run it alongside ScubaGear, never instead"
    ],
    [
-    232,
+    223,
     "The ten steps on one page"
    ],
    [
-    291,
+    278,
     "GCC: the tool's defaults, the worldwide endpoints"
    ],
    [
-    345,
+    331,
     "Consent once, run as a reader: who does what"
    ],
    [
-    405,
+    388,
     "Step 2: a clean host and a protected output folder"
    ],
    [
-    464,
+    443,
     "Step 4: connect in the GCC tenant"
    ],
    [
-    512,
+    489,
     "Step 5: run it, then hash the export first"
    ],
    [
-    568,
+    541,
     "Steps 6 and 7: a skipped test is not a failed control"
    ],
    [
-    632,
+    600,
     "Step 8: the closure register routes every finding"
    ],
    [
-    695,
+    660,
     "Step 9: reconcile through the setting and the control"
    ],
    [
-    755,
+    717,
     "Step 10: re-run, compare and seal the evidence"
    ],
    [
-    815,
+    773,
     "Dangers, open questions and where training starts"
    ]
   ],
@@ -8377,47 +8377,47 @@
     "Part 1: Writers, sources and joiners"
    ],
    [
-    51,
+    53,
     "The seven gates on one page: done when, proved by"
    ],
    [
-    106,
+    108,
     "Before G1: what the gates assume, and where they run"
    ],
    [
-    174,
+    176,
     "G1: the lifecycle rows of the writer register"
    ],
    [
-    235,
+    237,
     "G1: version the scope, remove the other writers"
    ],
    [
-    293,
+    295,
     "G1 in code: check the register, scan the audit log"
    ],
    [
-    348,
+    350,
     "G1: requirement, evidence, availability, rollback"
    ],
    [
-    409,
+    410,
     "G2: employees from HR, contractors from their own source"
    ],
    [
-    471,
+    472,
     "G2: ship the contractor leaver first: the earliest end"
    ],
    [
-    529,
+    531,
     "G2 in code: extract, build the requests, reconcile"
    ],
    [
-    589,
+    591,
     "G2: requirement, evidence, availability, rollback"
    ],
    [
-    654,
+    655,
     "G3: few workflows, scoped by code, with limits"
    ],
    [
@@ -8429,11 +8429,11 @@
     "G3 in code: lint, plan, and measure day one"
    ],
    [
-    833,
+    834,
     "G3: requirement, evidence, availability, rollback"
    ],
    [
-    890,
+    888,
     "Handing G1–G3 to Part 2"
    ]
   ],
@@ -8611,7 +8611,7 @@
     "G2: requirement, evidence, availability, rollback"
    ],
    [
-    704,
+    705,
     "G3: the tenant policy blocks secrets, caps certificates"
    ],
    [
@@ -8619,7 +8619,7 @@
     "G3: the vault, the upload, and secrets by exception"
    ],
    [
-    829,
+    830,
     "G3 in code: compare the policy, plan the rotation"
    ],
    [
@@ -8667,63 +8667,63 @@
     "G4–G6 on one page: done when, validate with, rollback"
    ],
    [
-    120,
+    117,
     "G4: cut privilege across five surfaces"
    ],
    [
-    189,
+    185,
     "G4 in code: sweep the grants, ring the policies"
    ],
    [
-    247,
+    243,
     "G4: requirement, evidence, availability, rollback"
    ],
    [
-    308,
+    298,
     "G5: build the target, run in parallel, then disable"
    ],
    [
-    367,
+    356,
     "G5 in code: test the exchange, plan the Kerberos moves"
    ],
    [
-    423,
+    413,
     "G5: the managed service account standard"
    ],
    [
-    493,
+    478,
     "G5: requirement, evidence, availability, rollback"
    ],
    [
-    565,
+    551,
     "G6: owner change, orphans and owner reviews"
    ],
    [
-    619,
+    606,
     "G6: disable first, then delete"
    ],
    [
-    682,
+    666,
     "G6 in code: drift, the review cycle, the evidence chain"
    ],
    [
-    738,
+    718,
     "G6: requirement, evidence, availability, rollback"
    ],
    [
-    799,
+    778,
     "SQL Server: the engine, the instance, the applications"
    ],
    [
-    860,
+    840,
     "AI agents: sponsors, blueprints and gated creation"
    ],
    [
-    921,
+    898,
     "Evidence and rollback across the track"
    ],
    [
-    986,
+    959,
     "The dangers to keep in view, and where to go next"
    ]
   ],

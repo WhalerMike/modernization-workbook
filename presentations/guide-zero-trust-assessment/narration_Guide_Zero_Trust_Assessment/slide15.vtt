@@ -1,76 +1,76 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.913
+00:00:00.100 --> 00:00:02.125
 To close, the dangers.
 
 2
-00:00:01.913 --> 00:00:05.038
+00:00:02.125 --> 00:00:04.975
 Counting a skipped test
 as a failure or a pass.
 
 3
-00:00:05.038 --> 00:00:08.124
+00:00:04.975 --> 00:00:07.925
 Calling a finding fixed because
 the next run skipped it.
 
 4
-00:00:08.124 --> 00:00:10.725
+00:00:07.925 --> 00:00:10.463
 Treating the pass rate
 as a maturity score.
 
 5
-00:00:10.725 --> 00:00:14.087
+00:00:10.463 --> 00:00:13.613
 Running the Zero Trust
 Assessment instead of ScubaGear.
 
 6
-00:00:14.087 --> 00:00:19.351
+00:00:13.613 --> 00:00:18.400
 Global Administrator for every run, or
 consent on the shared Graph application.
 
 7
-00:00:19.351 --> 00:00:22.412
+00:00:18.400 --> 00:00:21.288
 And a report folder left
 on the host or shared.
 
 8
-00:00:22.412 --> 00:00:24.250
+00:00:21.288 --> 00:00:23.113
 Each has its guard in the steps.
 
 9
-00:00:24.250 --> 00:00:28.071
+00:00:23.113 --> 00:00:26.792
 The guide is plain about what it
 couldn't verify: G C C on Learn,
 
 10
-00:00:28.071 --> 00:00:32.751
+00:00:26.792 --> 00:00:31.296
 Azure Information Protection's
 environment name, which run roles apply,
 
 11
-00:00:32.751 --> 00:00:36.338
+00:00:31.296 --> 00:00:34.750
 and the export's schema, which
 Microsoft doesn't publish.
 
 12
-00:00:36.338 --> 00:00:38.250
+00:00:34.750 --> 00:00:36.613
 Nothing was run against a tenant.
 
 13
-00:00:38.250 --> 00:00:43.295
+00:00:36.613 --> 00:00:41.165
 To practice, start the learning path,
 The Zero Trust Assessment as Evidence:
 
 14
-00:00:43.295 --> 00:00:46.062
+00:00:41.165 --> 00:00:43.662
 four modules, each with a knowledge check.
 
 15
-00:00:46.062 --> 00:00:51.025
+00:00:43.662 --> 00:00:48.101
 Module one's first lab runs on the kit's
 fictional fixtures, with no tenant.
 
 16
-00:00:51.025 --> 00:00:51.840
+00:00:48.101 --> 00:00:49.010
 Thank you.

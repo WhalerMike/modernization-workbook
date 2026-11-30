@@ -1,55 +1,55 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.450
+00:00:00.100 --> 00:00:01.662
 Step four connects.
 
 2
-00:00:01.450 --> 00:00:05.947
+00:00:01.662 --> 00:00:06.106
 The tool signs in separately to
 Microsoft Graph, Azure, Exchange Online,
 
 3
-00:00:05.947 --> 00:00:10.977
+00:00:06.106 --> 00:00:11.131
 Security and Compliance, SharePoint
 Online and Azure Information Protection,
 
 4
-00:00:10.977 --> 00:00:13.950
+00:00:11.131 --> 00:00:14.101
 and a Graph connection
 doesn't grant the others.
 
 5
-00:00:13.950 --> 00:00:19.576
+00:00:14.101 --> 00:00:19.408
 Learn's get-started page shows only the
 commercial command, which G C C also uses,
 
 6
-00:00:19.576 --> 00:00:24.337
+00:00:19.408 --> 00:00:23.900
 because G C C uses the worldwide
 endpoints: the Global environment.
 
 7
-00:00:24.337 --> 00:00:29.837
+00:00:23.900 --> 00:00:29.075
 Then confirm the tenant and cloud with
 Get M G Context and Get A Z Context.
 
 8
-00:00:29.837 --> 00:00:32.741
+00:00:29.075 --> 00:00:31.503
 Pass the SharePoint
 admin U R L explicitly,
 
 9
-00:00:32.741 --> 00:00:36.475
+00:00:31.503 --> 00:00:34.625
 or the tool infers one from
 the tenant's initial domain.
 
 10
-00:00:36.475 --> 00:00:39.624
+00:00:34.625 --> 00:00:37.635
 If a service won't connect,
 connect the rest, run,
 
 11
-00:00:39.624 --> 00:00:43.920
+00:00:37.635 --> 00:00:41.690
 and record its tests as skipped,
 disconnected, with the reason.
