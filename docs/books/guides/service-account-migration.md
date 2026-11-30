@@ -512,13 +512,13 @@ Before you create it:
 - **The name is unique in the forest,** not just the domain; a duplicate fails even in another domain.[^sam-gmsa-manage]
 - **The password interval is set only now.** It defaults to 30 days and can't be changed later; to change it, create a new gMSA.[^sam-gmsa-manage] [^sam-understand]
 - **Who creates it.** Domain Admins, or an account delegated the right to create `msDS-GroupManagedServiceAccount` objects; Account Operators can't by default.[^sam-gmsa-manage] [^sam-containers] The workbook recommends the delegated right, so day-to-day work stays out of Domain Admins ([WD-154](../../about/decision-register.md#wd-154): its options and reasons; [below](#questions)). The right is delegated on `<service-account-ou>` to `DL-gMSA-Creators`, whose only member is the pipeline's `gmsa-msapipe` ([the standard](#msa-standard-setup), [WD-163](../../about/decision-register.md#wd-163)); a hand run in the test domain uses an account in the same group.
-- **Retrievers are a group.** Learn recommends a security group of the hosts; the hosts in it are the gMSA's blast radius.[^sam-gmsa-manage] The program's is always one domain local group, `DL-gMSA-<app>-Hosts` ([WD-160](../../about/decision-register.md#wd-160)).
+- **Retrievers are a group.** Learn recommends a security group of the hosts; the hosts in it are the gMSA's blast radius.[^sam-gmsa-manage] The workbook recommends always one domain local group per gMSA, `DL-gMSA-<app>-Hosts`, so a host added for one account can't use another ([WD-160](../../about/decision-register.md#wd-160): its options and reasons).
 - **The name and the OU.** `gmsa-<app>`, 15 characters or fewer, in `<service-account-ou>` ([the standard's settings](#msa-standard-settings)).
 
-Create the hosts' group and add the hosts, as Learn's containers page does:[^sam-containers]
+Create the hosts' group in `<retriever-group-ou>`, where the standard keeps the applications' retriever groups ([Set it up once](#msa-standard-setup), step 2), and add the hosts, as Learn's containers page does:[^sam-containers]
 
 ```powershell
-New-ADGroup -Name "<hosts-group>" -SamAccountName "<hosts-group>" -GroupScope DomainLocal
+New-ADGroup -Name "<hosts-group>" -SamAccountName "<hosts-group>" -GroupScope DomainLocal -Path "<retriever-group-ou>"
 Add-ADGroupMember -Identity "<hosts-group>" -Members "<host>$"
 ```
 
@@ -637,7 +637,7 @@ Disable-ADAccount -Identity <old-account>
 Move-ADObject -Identity <old-account-dn> -TargetPath "<holding-ou>"
 ```
 
-Chapter 06 plans both as `DisableSuperseded`, and the pipeline runs it ([WD-168](../../about/decision-register.md#wd-168)).[^sam-move-adobject] Deletion comes after 90 days disabled with no sign-in seen ([WD-167](../../about/decision-register.md#wd-167)), with its SPN and LDAP-bind dependencies checked first ([Non-Person Identity guide, Step 6](non-person-identity-implementation.md#step-6-run-the-lifecycle)). Learn's own deprovisioning order is the same shape: remove permissions, check related sign-ins, prevent sign-in, wait under a business policy for how long accounts stay disabled, then delete.[^sam-govern] The program's wait is its decommission rule. The ticket that deletes the account also deletes or archives its CyberArk entry, if it has one ([CyberArk hand-offs](#msa-standard-cyberark)).
+Chapter 06 plans them as two actions, `DisableSuperseded` and `MoveSuperseded`, and the pipeline runs both ([WD-168](../../about/decision-register.md#wd-168)).[^sam-move-adobject] Deletion comes after 90 days disabled with no sign-in seen ([WD-167](../../about/decision-register.md#wd-167)), with its SPN and LDAP-bind dependencies checked first ([Non-Person Identity guide, Step 6](non-person-identity-implementation.md#step-6-run-the-lifecycle)). Learn's own deprovisioning order is the same shape: remove permissions, check related sign-ins, prevent sign-in, wait under a business policy for how long accounts stay disabled, then delete.[^sam-govern] The program's wait is its decommission rule. The ticket that deletes the account also deletes or archives its CyberArk entry, if it has one ([CyberArk hand-offs](#msa-standard-cyberark)).
 
 ### An sMSA to a gMSA {#sam-smsa}
 
