@@ -1,0 +1,884 @@
+# The setup at the top of each lab, and the closing check of some, written by scripts/generate_labs.py
+# between lab-setup markers on the page. Edit this file, not the page; `python scripts/generate_labs.py`
+# rewrites the blocks and `--check` fails when a page differs.
+#
+# kits: one per kit folder a lab works in.
+#   folder     the kit's folder under C:\FMWLabs, where the learning path's "Get the code" unzips it
+#   requires   the kit file whose `#Requires -Version` line gives the edition the labs run in:
+#              7.x is PowerShell 7, 5.1 is Windows PowerShell 5.1 (the on-premises kits)
+#   edition    only for a kit with no PowerShell code (Python, Node.js): the shell its labs run in
+#   code       the page and anchor of the "Get the code" section the setup links
+#   any lab field below, as the default for the kit's labs
+#
+# labs: page -> lab number -> fields.
+#   kit        the kit above
+#   run        the results folder's name: C:\FMWLabs\results\<run>\lab<N>\<date and time>
+#              (no run: the lab makes no results folder)
+#   also       after "Every step runs in PowerShell 7", such as ", the Python commands included"
+#   flow       after "so you can follow it top to bottom in one window", such as which step's variables a later one uses
+#   note       sentences after the first one
+#   ps7        a 5.1 kit: "same" when PowerShell 7 prints the same output, or a sentence on how it differs
+#   maximize   true: tell the reader to maximize the window
+#   unzipped   in place of "it under" in "where you unzipped it under [Get the code]"
+#   code       null: no "Get the code" link
+#   data       the sentence saying which dates the data uses, so every run matches the page
+#   after      sentences after the results-folder paragraph
+#   date       false: no paragraph on the run's date
+#   gitbash    "pwsh" (the default): every step is PowerShell; false: no Git Bash paragraph; or the
+#              paragraph's own text, where {cd} is the `cd` to the kit's folder and {mkrun} makes the run folder
+#   gitbash_lead, gitbash_note   sentences before and after it
+#   folders    true: the lab uses more than one `examples` folder
+#   close_note in the closing check, what stays where (default: the kit's folder is as you unzipped it,
+#              and this run's results stay in `$Run`)
+kits:
+  app-modernization:
+    folder: app-modernization
+    requires: examples/app-modernization/powershell/AppModernization/AppModernization.psm1
+    code: docs/training/application-modernization/index.md#get-the-code
+  app-retirement:
+    folder: app-retirement
+    requires: examples/app-retirement/powershell/AppRetirement/AppRetirement.psm1
+  attribute-driven-migration-code/ad-retirement-evidence:
+    folder: attribute-driven-migration-code\ad-retirement-evidence
+    requires: examples/ad-retirement-evidence/powershell/AdRetirementEvidence/AdRetirementEvidence.psm1
+    code: docs/training/attribute-driven-migration/index.md#get-the-code
+  attribute-driven-migration-code/drift-pipeline:
+    folder: attribute-driven-migration-code\drift-pipeline
+    edition: '7'
+    code: docs/training/attribute-driven-migration/index.md#get-the-code
+    also: ', the Python commands included'
+  attribute-driven-migration-code/dynamic-rules:
+    folder: attribute-driven-migration-code\dynamic-rules
+    requires: examples/dynamic-rules/powershell/DynamicRules.psm1
+    code: docs/training/attribute-driven-migration/index.md#get-the-code
+  attribute-driven-migration-code/group-policy-as-code:
+    folder: attribute-driven-migration-code\group-policy-as-code
+    requires: examples/group-policy-as-code/powershell/GroupPolicyAsCode.psm1
+    code: docs/training/attribute-driven-migration/index.md#get-the-code
+  attribute-driven-migration-code/hcm-entra:
+    folder: attribute-driven-migration-code\hcm-entra
+    requires: examples/hcm-entra/powershell/HcmCorrelation.psm1
+    code: docs/training/attribute-driven-migration/index.md#get-the-code
+  attribute-driven-migration-code/lifecycle-extensions:
+    folder: attribute-driven-migration-code\lifecycle-extensions
+    edition: '7'
+    code: docs/training/attribute-driven-migration/index.md#get-the-code
+  attribute-driven-migration-code/machine-configuration:
+    folder: attribute-driven-migration-code\machine-configuration
+    requires: examples/machine-configuration/powershell/McPipeline.psm1
+    code: docs/training/attribute-driven-migration/index.md#get-the-code
+  attribute-driven-migration-code/validation-kit:
+    folder: attribute-driven-migration-code\validation-kit
+    requires: examples/validation-kit/powershell/ValidationKit/ValidationKit.psm1
+    code: docs/training/attribute-driven-migration/index.md#get-the-code
+    # Book 19, Chapter 03's Lab 1 prints the same output (data/kit-captures/adm/03-*) in both editions.
+    ps7: same
+  azure-security-code/azure-security:
+    folder: azure-security-code\azure-security
+    requires: examples/azure-security/powershell/AzureSecurity/AzureSecurity.psm1
+    code: docs/training/azure-security/index.md#get-the-code
+    data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  cisco-sdwan:
+    folder: cisco-sdwan
+    edition: '7'
+    code: docs/training/network-sd-wan/index.md#get-the-code
+    also: ', the Python commands included'
+    data: The data's date is the capture's own time, which stays the same, so every run's findings match this page.
+    gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and the `python` commands run the same there; every other command needs PowerShell 7 (type `pwsh` to start it).
+  daily-checks-workbook-code/daily-checks-workbook:
+    folder: daily-checks-workbook-code\daily-checks-workbook
+    requires: examples/daily-checks-workbook/powershell/DailyChecks/DailyChecks.psm1
+    code: docs/training/daily-checks-dashboard/index.md#get-the-code
+    data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  defender-xdr-code/defender-xdr:
+    folder: defender-xdr-code\defender-xdr
+    requires: examples/defender-xdr/powershell/DefenderXdr/DefenderXdr.psm1
+    code: docs/training/defender-xdr/index.md#get-the-code
+    data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  global-secure-access-code/global-secure-access:
+    folder: global-secure-access-code\global-secure-access
+    requires: examples/global-secure-access/powershell/GlobalSecureAccess/GlobalSecureAccess.psm1
+    code: docs/training/global-secure-access/index.md#get-the-code
+    data: The data's date is `-AsOf`, which stays the same, so every run's findings match this page.
+  help-desk-automation:
+    folder: help-desk-automation
+    requires: examples/help-desk-automation/powershell/HelpDeskAutomation/HelpDeskAutomation.psm1
+    code: docs/training/help-desk-automation/index.md#get-the-code
+    date: false
+    gitbash: false
+  hr-driven-identity-code/hr-lifecycle:
+    folder: hr-driven-identity-code\hr-lifecycle
+    edition: '7'
+    code: docs/training/hr-driven-identity/index.md#get-the-code
+    also: ', the Python commands included'
+    data: The data's date is `--as-of`, which stays the same, so every run's results match this page.
+    gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and every step runs the same there.
+  information-protection-code/information-protection:
+    folder: information-protection-code\information-protection
+    requires: examples/information-protection/powershell/InformationProtection/InformationProtection.psm1
+    code: docs/training/information-protection/index.md#get-the-code
+    data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  microsoft-automation-code/ms-automation:
+    folder: microsoft-automation-code\ms-automation
+    requires: examples/ms-automation/powershell/FmwArm.psm1
+    code: docs/training/ms-automation-arc.md#get-the-code
+    also: ', the Python commands included'
+    data: The data's date is `--as-of`, which stays the same, so every run's findings match this page.
+  non-person-identity-code/non-person-identity:
+    folder: non-person-identity-code\non-person-identity
+    requires: examples/non-person-identity/powershell/NpiAgentId/NpiAgentId.psm1
+    code: docs/training/non-person-identity/index.md#get-the-code
+    data: The data's dates are the fixtures' own, which stay the same, so every run's results match this page.
+  privileged-access-code/privileged-access:
+    folder: privileged-access-code\privileged-access
+    requires: examples/privileged-access/powershell/PaAccessReviews/PaAccessReviews.psm1
+    code: docs/training/privileged-access/index.md#get-the-code
+    data: The data's dates are the fixtures' own, and `-AsOf` where a step passes it; they stay the same, so every run's findings match this page.
+  provider-notices-code/provider-notices:
+    folder: provider-notices-code\provider-notices
+    requires: examples/provider-notices/powershell/ProviderNotices/ProviderNotices.psm1
+    code: docs/training/provider-notices/index.md#get-the-code
+    data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  sql-server-identity-code/sql-server-identity:
+    folder: sql-server-identity-code\sql-server-identity
+    requires: examples/sql-server-identity/powershell/SqlIdentity/SqlIdentity.psm1
+    code: docs/training/data-platform/index.md#get-the-code
+    maximize: true
+    data: The data's dates are the fixtures' own, so every run's output matches this page.
+    after: The kit prints the folders it writes with forward slashes (`C:/FMWLabs/results/...`), which Windows reads the same way.
+  start-kit:
+    folder: start-kit
+    requires: examples/start-kit/powershell/FMPADAssessment/FMPADAssessment.psm1
+    code: docs/training/dns-dhcp-ipam/index.md#get-the-code
+  ticket-to-machine-code/servicenow-sailpoint:
+    folder: ticket-to-machine-code\servicenow-sailpoint
+    requires: examples/servicenow-sailpoint/clients/powershell/Invoke-ReReadVerification.ps1
+    code: docs/training/ticket-to-machine/index.md#get-the-code
+    also: ', the Python commands included'
+  validation-kit:
+    folder: validation-kit
+    requires: examples/validation-kit/powershell/ValidationKit/ValidationKit.psm1
+    code: docs/training/pki/index.md#get-the-code
+  zta-results:
+    folder: zta-results
+    requires: examples/zta-results/powershell/ZtaResults/ZtaResults.psm1
+    code: docs/training/zero-trust-assessment/index.md#get-the-code
+labs:
+  docs/project-plans/developer-workbooks/azure-security/01-the-landing-zone-baseline.md:
+    1:
+      kit: azure-security-code/azure-security
+      run: azure-security-01
+  docs/project-plans/developer-workbooks/azure-security/02-the-public-exposure-register.md:
+    1:
+      kit: azure-security-code/azure-security
+      run: azure-security-02
+  docs/project-plans/developer-workbooks/azure-security/03-ddos-protection.md:
+    1:
+      kit: azure-security-code/azure-security
+      run: azure-security-03
+  docs/project-plans/developer-workbooks/azure-security/04-the-web-application-firewall.md:
+    1:
+      kit: azure-security-code/azure-security
+      run: azure-security-04
+  docs/project-plans/developer-workbooks/azure-security/05-front-door-application-gateway-and-the-origin.md:
+    1:
+      kit: azure-security-code/azure-security
+      run: azure-security-05
+  docs/project-plans/developer-workbooks/azure-security/06-azure-firewall-and-egress.md:
+    1:
+      kit: azure-security-code/azure-security
+      run: azure-security-06
+  docs/project-plans/developer-workbooks/azure-security/07-private-link-dns-and-key-vault.md:
+    1:
+      kit: azure-security-code/azure-security
+      run: azure-security-07
+  docs/project-plans/developer-workbooks/azure-security/08-policy-drift-and-evidence.md:
+    1:
+      kit: azure-security-code/azure-security
+      run: azure-security-08
+  docs/project-plans/developer-workbooks/daily-checks/01-the-daily-checks-and-where-each-lives.md:
+    1:
+      kit: daily-checks-workbook-code/daily-checks-workbook
+      run: daily-checks-01
+      data: This lab reads the kit's own files and nothing in them depends on the date, so every run's output matches this page.
+      close_note: this lab writes nothing into the kit's folder
+  docs/project-plans/developer-workbooks/daily-checks/02-the-workbook-template-and-its-validator.md:
+    1:
+      kit: daily-checks-workbook-code/daily-checks-workbook
+      run: daily-checks-02
+  docs/project-plans/developer-workbooks/daily-checks/03-what-each-tab-would-show.md:
+    1:
+      kit: daily-checks-workbook-code/daily-checks-workbook
+      run: daily-checks-03
+  docs/project-plans/developer-workbooks/defender-xdr/01-access-and-the-graph-read-path.md:
+    1:
+      kit: defender-xdr-code/defender-xdr
+      run: defender-xdr-01
+  docs/project-plans/developer-workbooks/defender-xdr/02-onboarding-coverage-and-sensor-health.md:
+    1:
+      kit: defender-xdr-code/defender-xdr
+      run: defender-xdr-02
+  docs/project-plans/developer-workbooks/defender-xdr/03-prevention-through-audit.md:
+    1:
+      kit: defender-xdr-code/defender-xdr
+      run: defender-xdr-03
+  docs/project-plans/developer-workbooks/defender-xdr/04-attack-surface-reduction-audit-warn-block.md:
+    1:
+      kit: defender-xdr-code/defender-xdr
+      run: defender-xdr-04
+  docs/project-plans/developer-workbooks/defender-xdr/05-exposure-and-incidents.md:
+    1:
+      kit: defender-xdr-code/defender-xdr
+      run: defender-xdr-05
+  docs/project-plans/developer-workbooks/defender-xdr/06-detections-as-code.md:
+    1:
+      kit: defender-xdr-code/defender-xdr
+      run: defender-xdr-06
+  docs/project-plans/developer-workbooks/defender-xdr/07-identity-signals-and-automation-boundaries.md:
+    1:
+      kit: defender-xdr-code/defender-xdr
+      run: defender-xdr-07
+  docs/project-plans/developer-workbooks/defender-xdr/08-the-monthly-evidence-run.md:
+    1:
+      kit: defender-xdr-code/defender-xdr
+      run: defender-xdr-08
+  docs/project-plans/developer-workbooks/global-secure-access/01-decision-licensing-and-gcc-availability.md:
+    1:
+      kit: global-secure-access-code/global-secure-access
+      run: global-secure-access-01
+  docs/project-plans/developer-workbooks/global-secure-access/02-configuration-export-and-logs-first.md:
+    1:
+      kit: global-secure-access-code/global-secure-access
+      run: global-secure-access-02
+  docs/project-plans/developer-workbooks/global-secure-access/03-the-client-and-its-coverage.md:
+    1:
+      kit: global-secure-access-code/global-secure-access
+      run: global-secure-access-03
+  docs/project-plans/developer-workbooks/global-secure-access/04-microsoft-traffic-and-change-plans.md:
+    1:
+      kit: global-secure-access-code/global-secure-access
+      run: global-secure-access-04
+  docs/project-plans/developer-workbooks/global-secure-access/05-compliant-network-and-tenant-restrictions.md:
+    1:
+      kit: global-secure-access-code/global-secure-access
+      run: global-secure-access-05
+  docs/project-plans/developer-workbooks/global-secure-access/06-private-apps-and-admin-paths.md:
+    1:
+      kit: global-secure-access-code/global-secure-access
+      run: global-secure-access-06
+  docs/project-plans/developer-workbooks/global-secure-access/07-internet-access-and-tls-inspection.md:
+    1:
+      kit: global-secure-access-code/global-secure-access
+      run: global-secure-access-07
+  docs/project-plans/developer-workbooks/global-secure-access/08-rings-metrics-and-evidence.md:
+    1:
+      kit: global-secure-access-code/global-secure-access
+      run: global-secure-access-08
+  docs/project-plans/developer-workbooks/information-protection/01-access-and-the-read-path.md:
+    1:
+      kit: information-protection-code/information-protection
+      run: information-protection-01
+  docs/project-plans/developer-workbooks/information-protection/02-the-baseline-export.md:
+    1:
+      kit: information-protection-code/information-protection
+      run: information-protection-02
+  docs/project-plans/developer-workbooks/information-protection/03-the-data-inventory.md:
+    1:
+      kit: information-protection-code/information-protection
+      run: information-protection-03
+  docs/project-plans/developer-workbooks/information-protection/04-labels-policies-and-containers.md:
+    1:
+      kit: information-protection-code/information-protection
+      run: information-protection-04
+  docs/project-plans/developer-workbooks/information-protection/05-rights-management-and-message-encryption.md:
+    1:
+      kit: information-protection-code/information-protection
+      run: information-protection-05
+  docs/project-plans/developer-workbooks/information-protection/06-dlp-and-auto-labeling.md:
+    1:
+      kit: information-protection-code/information-protection
+      run: information-protection-06
+  docs/project-plans/developer-workbooks/information-protection/07-audit-and-the-synthetic-events.md:
+    1:
+      kit: information-protection-code/information-protection
+      run: information-protection-07
+  docs/project-plans/developer-workbooks/information-protection/08-drift-metrics-and-the-monthly-evidence-run.md:
+    1:
+      kit: information-protection-code/information-protection
+      run: information-protection-08
+  docs/project-plans/developer-workbooks/information-protection/09-deploying-to-test-and-production.md:
+    1:
+      kit: information-protection-code/information-protection
+      run: information-protection-09
+      data: 'This lab writes nothing in it: the tests work in Pester''s own temporary drive, so the folder records only that you ran the lab.'
+  docs/project-plans/developer-workbooks/sql-server-identity/01-the-estate-and-the-consolidation-gate.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: sql-server-identity-01
+      maximize: false
+      unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+  docs/project-plans/developer-workbooks/sql-server-identity/02-the-authentication-audit.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: sql-server-identity-02
+      maximize: false
+      unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+  docs/project-plans/developer-workbooks/sql-server-identity/03-arc-and-the-engines-identity.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: sql-server-identity-03
+      maximize: false
+      unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+  docs/project-plans/developer-workbooks/sql-server-identity/04-entra-logins-and-the-parallel-run.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: sql-server-identity-04
+      maximize: false
+      unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+  docs/project-plans/developer-workbooks/sql-server-identity/05-groups-roles-and-the-perimeter.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: sql-server-identity-05
+      maximize: false
+      unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+  docs/project-plans/developer-workbooks/sql-server-identity/06-ntlm-and-the-spns.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: sql-server-identity-06
+      maximize: false
+      unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+  docs/project-plans/developer-workbooks/sql-server-identity/07-the-application-chain.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: sql-server-identity-07
+      maximize: false
+      unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+  docs/project-plans/developer-workbooks/sql-server-identity/08-ad-cs-dependencies.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: sql-server-identity-08
+      maximize: false
+      unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+  docs/project-plans/developer-workbooks/sql-server-identity/09-closure-drift-and-evidence.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: sql-server-identity-09
+      maximize: false
+      unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+  docs/training/application-modernization/01-the-contract-and-the-schema.md:
+    1:
+      kit: app-modernization
+      run: application-modernization-01-the-contract-and-the-schema
+      also: ', the Maven commands included'
+      data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+      after: Maven still writes its build and its test reports to `service/target` in the kit's folder, as every Maven build does; each run replaces them.
+  docs/training/application-modernization/02-moving-the-data.md:
+    1:
+      kit: app-modernization
+      run: application-modernization-02-moving-the-data
+      also: ', the Maven command included'
+      data: The data's date is the fixtures' and `-AsOf`, which stay the same, so every run's results match this page.
+      after: Maven still writes its build and its test reports to `migration/target` in the kit's folder, as every Maven build does; each run replaces them.
+  docs/training/application-modernization/03-proving-the-move.md:
+    1:
+      kit: app-modernization
+      run: application-modernization-03-proving-the-move
+      also: ', the Maven command included'
+      data: The data's date is the fixtures' and `-AsOf`, which stay the same, so every run's results match this page.
+      after: Maven still writes its build and its test reports to `migration/target` in the kit's folder, as every Maven build does; each run replaces them.
+  docs/training/application-modernization/04-an-agent-that-only-proposes.md:
+    1:
+      kit: app-modernization
+      run: application-modernization-04-an-agent-that-only-proposes
+      also: ', the Maven command included'
+      data: The data's date is the fixtures' and `-AsOf`, which stay the same, so every run's results match this page.
+      after: Maven still writes its build and its test reports to `service/target` in the kit's folder, as every Maven build does; each run replaces them.
+  docs/training/application-modernization/05-the-front-end-and-section-508.md:
+    1:
+      kit: app-modernization
+      run: application-modernization-05-the-front-end-and-section-508
+      also: ', the `npm` and `npx` commands included'
+      data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+      after: '`npm ci` still installs the packages in `web/node_modules` in the kit''s folder, where the tests and the build need them; each run replaces them.'
+  docs/training/application-modernization/06-the-applications-identity.md:
+    1:
+      kit: app-modernization
+      run: application-modernization-06-the-applications-identity
+      data: The data's date is the fixtures' and `-AsOf`, which stay the same, so every run's results match this page, plan hashes included.
+  docs/training/application-modernization/07-the-evidence-pack.md:
+    1:
+      kit: app-modernization
+      run: application-modernization-07-the-evidence-pack
+      data: The data's dates are the fixtures', `-ChangeTime`, `-Date` and `-AsOf`, which stay the same, so every run's results match this page.
+  docs/training/application-modernization/08-shutting-down-a-retired-application.md:
+    1:
+      kit: app-retirement
+      run: application-modernization-08-shutting-down-a-retired-application
+      code: null
+      data: The data's dates are the fixture's and `-AsOf`, which stay the same, so every run's results match this page, hashes included.
+      after: In a clone of the repository, use the `examples` folder of the same name.
+      gitbash: false
+  docs/training/attribute-driven-migration/01-the-hr-middleware.md:
+    1:
+      kit: attribute-driven-migration-code/hcm-entra
+      run: attribute-driven-migration-01-the-hr-middleware
+      also: ', the Python commands included'
+      data: The data's date is `--as-of`, which stays the same, so every run's results match this page.
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and steps 1, 2 and 7 run the same there; the others use PowerShell commands (type `pwsh` to start PowerShell 7).
+  docs/training/attribute-driven-migration/02-a-validation-kit-check.md:
+    1:
+      kit: attribute-driven-migration-code/validation-kit
+      run: attribute-driven-migration-02-a-validation-kit-check
+      data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  docs/training/attribute-driven-migration/03-dynamic-rules-as-code.md:
+    1:
+      kit: attribute-driven-migration-code/dynamic-rules
+      run: attribute-driven-migration-03-dynamic-rules-as-code
+      data: The rules and the population fixture stay the same, so every run's results match this page.
+      gitbash_note: Steps 3 and 4 also need Git for Windows (`git --version` prints its version).
+  docs/training/attribute-driven-migration/04-group-policy-as-code.md:
+    1:
+      kit: attribute-driven-migration-code/group-policy-as-code
+      run: attribute-driven-migration-04-group-policy-as-code
+      data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+      gitbash_lead: Step 1 runs in the validation kit's folder, and step 2 comes back; each starts with its `Set-Location`.
+      folders: true
+  docs/training/attribute-driven-migration/05-machine-configuration.md:
+    1:
+      kit: attribute-driven-migration-code/machine-configuration
+      run: attribute-driven-migration-05-machine-configuration
+      also: ' on Windows'
+      data: The configuration and the registry don't change, so every run's checks match this page.
+  docs/training/attribute-driven-migration/07-lifecycle-workflows-extensions.md:
+    1:
+      kit: attribute-driven-migration-code/lifecycle-extensions
+      run: attribute-driven-migration-07-lifecycle-workflows-extensions
+      also: ', the Python commands included'
+      data: The fixtures don't change, so every run's results match this page.
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and the `python` commands run the same there; the lines with `$LASTEXITCODE`, `Get-Content` or `Get-ChildItem` need PowerShell 7 (type `pwsh` to start it).
+  docs/training/attribute-driven-migration/08-drift-and-evidence.md:
+    1:
+      kit: attribute-driven-migration-code/drift-pipeline
+      run: attribute-driven-migration-08-drift-and-evidence
+      data: The fixture runs keep their own dates, so every run's results match this page.
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and the `python` commands of steps 1 to 3 and 9 run the same there; the rest use PowerShell variables and commands (type `pwsh` to start PowerShell 7).
+  docs/training/attribute-driven-migration/09-deploying-to-test-and-production.md:
+    1:
+      kit: attribute-driven-migration-code/drift-pipeline
+      run: attribute-driven-migration-09-deploying-to-test-and-production
+      data: The fixtures keep their own dates.
+  docs/training/attribute-driven-migration/10-proving-ad-is-retired.md:
+    1:
+      kit: attribute-driven-migration-code/ad-retirement-evidence
+      run: attribute-driven-migration-10-proving-ad-is-retired
+      date: false
+      gitbash: false
+  docs/training/data-platform/01-the-estate-and-the-consolidation-gate.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-01-the-estate-and-the-consolidation-gate
+  docs/training/data-platform/02-the-authentication-audit.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-02-the-authentication-audit
+  docs/training/data-platform/03-arc-and-the-engines-identity.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-03-arc-and-the-engines-identity
+  docs/training/data-platform/04-entra-logins-and-the-parallel-run.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-04-entra-logins-and-the-parallel-run
+  docs/training/data-platform/05-groups-roles-and-the-perimeter.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-05-groups-roles-and-the-perimeter
+  docs/training/data-platform/06-ntlm-and-the-spns.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-06-ntlm-and-the-spns
+  docs/training/data-platform/07-the-application-chain.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-07-the-application-chain
+  docs/training/data-platform/08-ad-cs-dependencies.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-08-ad-cs-dependencies
+  docs/training/data-platform/09-closure-drift-and-evidence.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-09-closure-drift-and-evidence
+  docs/training/data-platform/10-deploying-to-test-and-production.md:
+    1:
+      kit: sql-server-identity-code/sql-server-identity
+      run: data-platform-10-deploying-to-test-and-production
+  docs/training/dns-dhcp-ipam/01-read-the-naming-plane.md:
+    1:
+      kit: start-kit
+      run: dns-dhcp-ipam-01-read-the-naming-plane
+      ps7: PowerShell 7 runs the same commands and prints the same results, but with fewer blank lines between them than the output shown here.
+      data: The data's date is the fixtures', November 20, 2026, which stays the same, so every run's output matches this page.
+  docs/training/dns-dhcp-ipam/02-the-active-directory-dns-departure.md:
+    1:
+      kit: start-kit
+      run: dns-dhcp-ipam-02-the-active-directory-dns-departure
+      ps7: PowerShell 7 runs the same commands and prints the same results, but with fewer blank lines between them than the output shown here.
+      data: The data's date is the fixtures', November 20, 2026, which stays the same, so every run's output matches this page.
+  docs/training/dns-dhcp-ipam/03-dhcp-encrypted-dns-and-the-edge.md:
+    1:
+      kit: start-kit
+      run: dns-dhcp-ipam-03-dhcp-encrypted-dns-and-the-edge
+      ps7: PowerShell 7 runs the same commands and prints the same results, but with fewer blank lines between them than the output shown here.
+      data: The data's date is the fixtures', November 20, 2026, which stays the same, so every run's output matches this page.
+  docs/training/dns-dhcp-ipam/04-cloud-private-dns-and-one-address-plan.md:
+    1:
+      kit: start-kit
+      run: dns-dhcp-ipam-04-cloud-private-dns-and-one-address-plan
+      ps7: PowerShell 7 runs the same commands and prints the same results, but with fewer blank lines between them than the output shown here.
+      data: The data is the kit's fixtures, which stay the same, so every run's output matches this page.
+  docs/training/dns-dhcp-ipam/05-move-authority-zone-by-zone.md:
+    1:
+      kit: start-kit
+      run: dns-dhcp-ipam-05-move-authority-zone-by-zone
+      ps7: PowerShell 7 runs the same commands and prints the same results, but with fewer blank lines between them than the output shown here.
+      data: The data's date is `-AsOf 2026-11-20`, which stays the same, so every run's output matches this page.
+  docs/training/dns-dhcp-ipam/06-operate-the-control-plane-with-evidence.md:
+    1:
+      kit: start-kit
+      run: dns-dhcp-ipam-06-operate-the-control-plane-with-evidence
+      ps7: PowerShell 7 runs the same commands and prints the same results, but with fewer blank lines between them than the output shown here.
+      data: The data's date is `-AsOf 2026-11-20`, which stays the same, so every run's output matches this page.
+  docs/training/help-desk-automation/01-parameters-travel-commands-dont.md:
+    1:
+      kit: help-desk-automation
+      run: help-desk-automation-01-parameters-travel-commands-dont
+      data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+      after: In a clone of the repository, use `examples/help-desk-automation`.
+      date: true
+  docs/training/help-desk-automation/02-consent-requests-and-the-approver.md:
+    1:
+      kit: help-desk-automation
+      run: help-desk-automation-02-consent-requests-and-the-approver
+  docs/training/help-desk-automation/03-the-morning-checks-on-a-schedule.md:
+    1:
+      kit: help-desk-automation
+      run: help-desk-automation-03-the-morning-checks-on-a-schedule
+  docs/training/help-desk-automation/05-the-pipeline-and-the-separate-channel.md:
+    1:
+      kit: help-desk-automation
+      run: help-desk-automation-05-the-pipeline-and-the-separate-channel
+  docs/training/help-desk-automation/06-deploying-to-test-and-production.md:
+    1:
+      kit: help-desk-automation
+      run: help-desk-automation-06-deploying-to-test-and-production
+  docs/training/hr-driven-identity/01-one-writer-per-state.md:
+    1:
+      kit: hr-driven-identity-code/hr-lifecycle
+      run: hr-driven-identity-01-one-writer-per-state
+      data: The data's dates are `--since` and `--until`, which stay the same, so every run's findings match this page.
+  docs/training/hr-driven-identity/02-contractor-sources.md:
+    1:
+      kit: hr-driven-identity-code/hr-lifecycle
+      run: hr-driven-identity-02-contractor-sources
+  docs/training/hr-driven-identity/03-joiners-and-the-temporary-access-pass.md:
+    1:
+      kit: hr-driven-identity-code/hr-lifecycle
+      run: hr-driven-identity-03-joiners-and-the-temporary-access-pass
+  docs/training/hr-driven-identity/04-access-and-movers.md:
+    1:
+      kit: hr-driven-identity-code/hr-lifecycle
+      run: hr-driven-identity-04-access-and-movers
+      gitbash: 'Go to the folder with {cd}, make the run folder with {mkrun}, and every step runs the same there except one command: print the review sheet in step 5 with `cat "$Run/ch04/residual/residual-review.csv"`.'
+  docs/training/hr-driven-identity/05-certificate-based-authentication.md:
+    1:
+      kit: hr-driven-identity-code/hr-lifecycle
+      run: hr-driven-identity-05-certificate-based-authentication
+  docs/training/hr-driven-identity/06-separation-timing.md:
+    1:
+      kit: hr-driven-identity-code/hr-lifecycle
+      run: hr-driven-identity-06-separation-timing
+      gitbash: 'Go to the folder with {cd}, make the run folder with {mkrun}, and every step runs the same there except one command: read the intervals in step 4 with `cut -d, -f1,7,8,10 "$Run/ch06/intervals.csv"`.'
+  docs/training/hr-driven-identity/07-drift-and-evidence.md:
+    1:
+      kit: hr-driven-identity-code/hr-lifecycle
+      run: hr-driven-identity-07-drift-and-evidence
+      data: The data's dates are the `--as-of`, `--since` and `--until` values and the drift runs' names, such as `2026-11-01T0600Z`, which stay the same, so every run's findings and hashes match this page.
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and the Python commands run the same there; the others are `(cd "$Run/ch07/evidence/2026-11-02T0600Z" && sha256sum -c SHA256SUMS)` (step 5), `cat "$Run/ch07/periods/period-2026-10-01_2026-11-02/period-summary.md"` (step 6) and `cd` (step 7).
+      gitbash_lead: The lab also runs the evidence packager from `drift-pipeline`, the folder beside `hr-lifecycle`, with `../drift-pipeline/...` paths, so you stay in `hr-lifecycle` until step 7.
+      folders: true
+  docs/training/ms-automation-arc.md:
+    1:
+      kit: microsoft-automation-code/ms-automation
+      run: ms-automation-arc
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and steps 1 to 4 and 6 run the same there; steps 5, 7, 8 and 9 use PowerShell 7 commands (type `pwsh` to start it).
+  docs/training/ms-automation-entra.md:
+    1:
+      kit: microsoft-automation-code/ms-automation
+      run: ms-automation-entra
+      code: docs/training/ms-automation-entra.md#get-the-code
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and Steps 1 to 5 and 7 run the same there; Step 6 needs PowerShell 7 (type `pwsh` to start it).
+  docs/training/ms-automation-foundations.md:
+    1:
+      kit: microsoft-automation-code/ms-automation
+      run: ms-automation-foundations
+      code: docs/training/ms-automation-foundations.md#get-the-code
+      data: This lab reads only the kit's own code and tests, so every run's results match this page.
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and steps 1, 3 and 5 run the same there; steps 2, 4, 6 and 7 use PowerShell 7 commands (type `pwsh` to start it).
+  docs/training/ms-automation-intune.md:
+    1:
+      kit: microsoft-automation-code/ms-automation
+      run: ms-automation-intune
+      code: docs/training/ms-automation-intune.md#get-the-code
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and Steps 1 to 5 run there with `tee` in place of `Tee-Object`; Step 6 and the run listing in Step 7 need PowerShell 7 (type `pwsh` to start it).
+  docs/training/network-sd-wan/01-the-governor-before-the-traffic.md:
+    1:
+      kit: cisco-sdwan
+      run: network-sd-wan-01-the-governor-before-the-traffic
+  docs/training/network-sd-wan/02-gate-0-the-ed-26-03-and-kev-floor.md:
+    1:
+      kit: cisco-sdwan
+      run: network-sd-wan-02-gate-0-the-ed-26-03-and-kev-floor
+  docs/training/network-sd-wan/03-the-hunt-hardening-and-logs-off-the-box.md:
+    1:
+      kit: cisco-sdwan
+      run: network-sd-wan-03-the-hunt-hardening-and-logs-off-the-box
+  docs/training/network-sd-wan/04-path-classes-change-rings-and-the-evidence.md:
+    1:
+      kit: cisco-sdwan
+      run: network-sd-wan-04-path-classes-change-rings-and-the-evidence
+  docs/training/non-person-identity/01-inventory.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-01-inventory
+  docs/training/non-person-identity/02-owners-and-the-orphan-rule.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-02-owners-and-the-orphan-rule
+  docs/training/non-person-identity/03-decide-the-target.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-03-decide-the-target
+  docs/training/non-person-identity/04-credential-rules.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-04-credential-rules
+  docs/training/non-person-identity/05-least-privilege.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-05-least-privilege
+  docs/training/non-person-identity/06-conditional-access.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-06-conditional-access
+  docs/training/non-person-identity/07-federation-and-managed-identities.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-07-federation-and-managed-identities
+  docs/training/non-person-identity/08-gmsa-dmsa-and-the-kerberos-island.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-08-gmsa-dmsa-and-the-kerberos-island
+  docs/training/non-person-identity/09-ai-agent-identities.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-09-ai-agent-identities
+  docs/training/non-person-identity/10-drift-and-evidence.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-10-drift-and-evidence
+      folders: true
+  docs/training/non-person-identity/11-deploying-to-test-and-production.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-11-deploying-to-test-and-production
+  docs/training/non-person-identity/12-service-account-migration.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-12-service-account-migration
+  docs/training/non-person-identity/13-the-managed-service-account-standard.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-13-the-managed-service-account-standard
+  docs/training/non-person-identity/14-workload-identity-across-aws-govcloud-and-oci.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-14-workload-identity-across-aws-govcloud-and-oci
+  docs/training/non-person-identity/15-your-first-gmsa.md:
+    1:
+      kit: non-person-identity-code/non-person-identity
+      run: non-person-identity-15-your-first-gmsa
+  docs/training/pki/01-what-ad-cs-holds-up.md:
+    1:
+      kit: start-kit
+      run: pki-01-what-ad-cs-holds-up
+      code: docs/training/pki/index.md#get-the-code
+      ps7: PowerShell 7 runs the same commands, but prints dates and blank lines differently from the output shown here.
+      data: The data's date is the snapshot's, which stays the same, so every run's findings match this page.
+  docs/training/pki/02-hardening-what-stays.md:
+    1:
+      kit: start-kit
+      run: pki-02-hardening-what-stays
+      code: docs/training/pki/index.md#get-the-code
+      ps7: same
+      data: The data's date is the snapshot's, which stays the same, so every run's findings match this page.
+  docs/training/pki/03-the-target-pki-and-who-owns-it.md:
+    1:
+      kit: start-kit
+      run: pki-03-the-target-pki-and-who-owns-it
+      code: docs/training/pki/index.md#get-the-code
+      ps7: same
+      data: The snapshot is the data, and it doesn't change, so every run's results match this page.
+  docs/training/pki/04-device-and-user-certificates.md:
+    1:
+      kit: start-kit
+      run: pki-04-device-and-user-certificates
+      code: docs/training/pki/index.md#get-the-code
+      ps7: same
+      data: The snapshots are the data, and they don't change, so every run's results match this page.
+  docs/training/pki/05-coexistence-and-migration.md:
+    1:
+      kit: start-kit
+      run: pki-05-coexistence-and-migration
+      code: docs/training/pki/index.md#get-the-code
+      ps7: same
+      data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  docs/training/pki/06-lifecycle-monitoring-and-decommissioning.md:
+    1:
+      kit: start-kit
+      run: pki-06-lifecycle-monitoring-and-decommissioning
+      code: docs/training/pki/index.md#get-the-code
+      ps7: same
+      data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  docs/training/pki/07-piv-and-derived-piv.md:
+    1:
+      kit: validation-kit
+      run: pki-07-piv-and-derived-piv
+      ps7: same
+      data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  docs/training/privileged-access/01-privileged-inventory.md:
+    1:
+      kit: privileged-access-code/privileged-access
+      run: privileged-access-01-privileged-inventory
+  docs/training/privileged-access/02-emergency-access-first.md:
+    1:
+      kit: privileged-access-code/privileged-access
+      run: privileged-access-02-emergency-access-first
+  docs/training/privileged-access/03-conditional-access-and-the-activation-gate.md:
+    1:
+      kit: privileged-access-code/privileged-access
+      run: privileged-access-03-conditional-access-and-the-activation-gate
+      flow: ' (step 6 uses the `$repo` that step 4 loads)'
+  docs/training/privileged-access/04-pim-for-entra-roles.md:
+    1:
+      kit: privileged-access-code/privileged-access
+      run: privileged-access-04-pim-for-entra-roles
+      flow: ' (steps 4 to 6 use the `$lab` settings from step 3)'
+  docs/training/privileged-access/05-pim-for-groups.md:
+    1:
+      kit: privileged-access-code/privileged-access
+      run: privileged-access-05-pim-for-groups
+  docs/training/privileged-access/06-pim-for-azure-resources.md:
+    1:
+      kit: privileged-access-code/privileged-access
+      run: privileged-access-06-pim-for-azure-resources
+  docs/training/privileged-access/07-access-reviews.md:
+    1:
+      kit: privileged-access-code/privileged-access
+      run: privileged-access-07-access-reviews
+  docs/training/privileged-access/08-evidence-and-drift.md:
+    1:
+      kit: privileged-access-code/privileged-access
+      run: privileged-access-08-evidence-and-drift
+      also: ', with Pester 5'
+      flow: ': later steps use variables set in earlier ones'
+      note: Steps 1 to 4 run in the kit's `privileged-access` folder; steps 5 to 10 run in the `drift-pipeline` folder beside it, with Python 3.10 or later, pytest and PyYAML; step 11 runs in both.
+      folders: true
+  docs/training/provider-notices/01-why-provider-notices-go-unread.md:
+    1:
+      kit: provider-notices-code/provider-notices
+      run: provider-notices-01-why-provider-notices-go-unread
+  docs/training/provider-notices/02-azure-service-health-and-alerts.md:
+    1:
+      kit: provider-notices-code/provider-notices
+      run: provider-notices-02-azure-service-health-and-alerts
+  docs/training/provider-notices/03-microsoft-365-message-center.md:
+    1:
+      kit: provider-notices-code/provider-notices
+      run: provider-notices-03-microsoft-365-message-center
+  docs/training/provider-notices/04-oci-announcements.md:
+    1:
+      kit: provider-notices-code/provider-notices
+      run: provider-notices-04-oci-announcements
+  docs/training/provider-notices/05-aws-health-and-the-support-plan.md:
+    1:
+      kit: provider-notices-code/provider-notices
+      run: provider-notices-05-aws-health-and-the-support-plan
+  docs/training/provider-notices/06-google-incidents-and-the-maintenance-gap.md:
+    1:
+      kit: provider-notices-code/provider-notices
+      run: provider-notices-06-google-incidents-and-the-maintenance-gap
+  docs/training/provider-notices/07-routing-to-owners.md:
+    1:
+      kit: provider-notices-code/provider-notices
+      run: provider-notices-07-routing-to-owners
+  docs/training/provider-notices/08-digest-evidence-and-go-no-go.md:
+    1:
+      kit: provider-notices-code/provider-notices
+      run: provider-notices-08-digest-evidence-and-go-no-go
+  docs/training/provider-notices/09-deploying-to-test-and-production.md:
+    1:
+      kit: provider-notices-code/provider-notices
+      run: provider-notices-09-deploying-to-test-and-production
+  docs/training/ticket-to-machine/01-the-loop-and-the-typed-task.md:
+    1:
+      kit: ticket-to-machine-code/servicenow-sailpoint
+      run: ticket-to-machine-01-the-loop-and-the-typed-task
+      also: ', the Python and Node.js commands included'
+      data: The data's date is `--now`, which stays the same, so every run's results match this page.
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and Steps 1 to 4 run the same there, with `"$Run/day1.json"` in place of `"$Run\day1.json"`; list the runs with `ls`.
+  docs/training/ticket-to-machine/02-boundary-and-least-privilege.md:
+    1:
+      kit: ticket-to-machine-code/servicenow-sailpoint
+      gitbash: Go to the folder with {cd}; every step runs the same there.
+  docs/training/ticket-to-machine/03-one-writer-per-attribute.md:
+    1:
+      kit: ticket-to-machine-code/servicenow-sailpoint
+      gitbash: Go to the folder with {cd}; every step runs the same there.
+  docs/training/ticket-to-machine/04-sources-and-starting-drift.md:
+    1:
+      kit: ticket-to-machine-code/servicenow-sailpoint
+      run: ticket-to-machine-04-sources-and-starting-drift
+      data: The data's dates are the fixtures' own, which stay the same, so every run's results match this page.
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and Steps 1 to 5 run the same there, with `/` in place of `\` after `$Run`; list the runs with `ls`.
+  docs/training/ticket-to-machine/05-drift-to-a-typed-task.md:
+    1:
+      kit: ticket-to-machine-code/servicenow-sailpoint
+      also: ', the Python and Node.js commands included'
+      gitbash: Go to the folder with {cd}; every step runs the same there.
+  docs/training/ticket-to-machine/06-actuation-and-the-re-read.md:
+    1:
+      kit: ticket-to-machine-code/servicenow-sailpoint
+      run: ticket-to-machine-06-actuation-and-the-re-read
+      also: ', the Python and Node.js commands included'
+      data: The data's date is `--now`, which stays the same, so every run's results match this page.
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and Steps 1 to 4 run the same there, with `"$Run/reread.json"` in place of `"$Run\reread.json"`; list the runs with `ls`.
+  docs/training/ticket-to-machine/07-evidence-for-the-isso.md:
+    1:
+      kit: ticket-to-machine-code/servicenow-sailpoint
+      run: ticket-to-machine-07-evidence-for-the-isso
+      data: The data's dates are `--period` and `--generated-at`, which stay the same, so every run's results match this page.
+      gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and Steps 1 to 5 run the same there, with `/` in place of `\` after `$Run`; list the runs with `ls`.
+  docs/training/zero-trust-assessment/01-evidence-not-a-verdict.md:
+    1:
+      kit: zta-results
+  docs/training/zero-trust-assessment/03-from-results-to-a-closure-register.md:
+    1:
+      kit: zta-results
+      run: zero-trust-assessment-03-from-results-to-a-closure-register
+      data: The data's dates are the fixture exports' own (`run-2026-10-27` and `run-2026-11-10`), which stay the same, so every run's results match this page.
+  docs/training/zero-trust-assessment/04-reconcile-re-run-and-keep-the-evidence.md:
+    1:
+      kit: zta-results
+      run: zero-trust-assessment-04-reconcile-re-run-and-keep-the-evidence
+      data: The data's dates are the fixture exports' own, `-AsOf` and `-RunDate`, which stay the same, so every run's results match this page.
