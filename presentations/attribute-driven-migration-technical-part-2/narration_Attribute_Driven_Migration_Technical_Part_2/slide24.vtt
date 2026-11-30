@@ -1,53 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.216
+00:00:00.100 --> 00:00:03.147
 Administrative units are
 the delegation replacement,
 
 2
-00:00:03.216 --> 00:00:06.037
+00:00:03.147 --> 00:00:05.863
 so their limits shape the
 whole delegation model.
 
 3
-00:00:06.037 --> 00:00:08.665
+00:00:05.863 --> 00:00:08.440
 They don't nest, so the
 tree becomes a flat set,
 
 4
-00:00:08.665 --> 00:00:12.462
+00:00:08.440 --> 00:00:12.237
 and a role covering several units
 gets one assignment per unit.
 
 5
-00:00:12.462 --> 00:00:15.638
+00:00:12.237 --> 00:00:15.225
 They limit who can change
 members, not who can see them.
 
 6
-00:00:15.638 --> 00:00:18.062
+00:00:15.225 --> 00:00:17.750
 Only some roles can be scoped to a unit.
 
 7
-00:00:18.062 --> 00:00:21.521
+00:00:17.750 --> 00:00:20.880
 Dynamic units hold one
 object type each and
 
 8
-00:00:21.521 --> 00:00:24.500
+00:00:20.880 --> 00:00:23.575
 run in the global cloud, which G C C uses.
 
 9
-00:00:24.500 --> 00:00:28.822
+00:00:23.575 --> 00:00:27.690
 And restricting a unit takes its
 members out of governance automation,
 
 10
-00:00:28.822 --> 00:00:31.825
+00:00:27.690 --> 00:00:30.550
 so restriction is a deliberate
 choice, default no.
 
 11
-00:00:31.825 --> 00:00:34.010
+00:00:30.550 --> 00:00:32.880
 Next, Lifecycle Workflows.

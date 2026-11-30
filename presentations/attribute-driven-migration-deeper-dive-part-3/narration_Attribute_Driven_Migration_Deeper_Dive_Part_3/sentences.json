@@ -478,53 +478,53 @@
  ],
  "12": [
   [
-   0.05,
-   4.737,
+   0.1,
+   4.062,
    "Gate 9 keeps it all true, and without it everything slowly decays."
   ],
   [
-   4.787,
+   4.112,
    2.825,
    "It starts with the pilot, not after cut-over."
   ],
   [
-   7.612,
-   5.65,
+   6.938,
+   5.412,
    "First, the see-so decides severity and response times, decision D-AT8."
   ],
   [
-   13.262,
-   2.587,
+   12.35,
+   2.413,
    "Then two comparisons run on a schedule."
   ],
   [
-   15.85,
-   12.137,
+   14.762,
+   11.875,
    "On the left, H R against the directory: missing identities, stale access for people who've left, orphan accounts, attribute drift, unauthorized writes, credential drift and schema drift."
   ],
   [
-   27.988,
-   4.112,
-   "The severities are the program's defaults, not an external standard."
+   26.637,
+   4.388,
+   "The severities are the workbook's recommended defaults, not an external standard."
   ],
   [
-   32.1,
-   10.55,
+   31.025,
+   10.412,
    "On the right, the unit and role registry against the tenant: unit rules that drifted, paused processing, role assignments nobody approved, and restriction mismatches."
   ],
   [
-   42.65,
-   3.9,
+   41.438,
+   3.675,
    "Each track's own reconciliation feeds the same findings queue."
   ],
   [
-   46.55,
-   3.788,
+   45.112,
+   3.475,
    "Expect a burst of high-severity findings in the first month."
   ],
   [
-   50.337,
-   3.562,
+   48.587,
+   3.712,
    "That's the measurement finally working, not the pipeline failing."
   ]
  ],
@@ -656,58 +656,58 @@
  ],
  "16": [
   [
-   0.05,
-   3.837,
+   0.1,
+   3.763,
    "One honest slide about what the overview made look simpler than it is."
   ],
   [
-   3.888,
-   1.613,
+   3.812,
+   1.725,
    "This is design guidance."
   ],
   [
-   5.5,
-   2.788,
+   5.537,
+   2.763,
    "First, a mover reaches more than groups."
   ],
   [
-   8.287,
-   8.7,
+   8.3,
+   8.1,
    "Access that came from a package or a direct assignment doesn't leave when a rule stops matching, and losing a licensed group can take a mailbox with it."
   ],
   [
-   16.988,
-   2.875,
+   16.4,
+   2.538,
    "That's why the review of what's left is a control."
   ],
   [
-   19.863,
-   2.862,
+   18.938,
+   2.775,
    "Second, hybrid lasts longer than planned."
   ],
   [
-   22.725,
-   10.387,
-   "Retiring A D means clearing named dependencies, and the end state may be a dated Kerberos island, a program decision made at the start and revisited after rollout."
+   21.712,
+   9.963,
+   "Retiring A D means clearing named dependencies, and the end state may be a dated Kerberos island, a decision the agency makes at the start and revisits after rollout."
   ],
   [
-   33.112,
-   3.812,
+   31.675,
+   3.375,
    "An island with no end date goes to the authorizing official."
   ],
   [
-   36.925,
-   2.362,
+   35.05,
+   2.525,
    "Third, the numbers are proposals."
   ],
   [
-   39.288,
-   4.713,
+   37.575,
+   4.537,
    "Ninety-nine percent correlation is a starting point, not a federal requirement."
   ],
   [
-   44.0,
-   3.288,
+   42.112,
+   2.763,
    "Treat every threshold as a decision with an owner."
   ]
  ],

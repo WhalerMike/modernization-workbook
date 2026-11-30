@@ -1,82 +1,82 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.763
+00:00:00.100 --> 00:00:01.012
 Welcome.
 
 2
-00:00:00.763 --> 00:00:05.782
+00:00:01.012 --> 00:00:05.408
 This is the narrated briefing for a
 companion guide in the Federal Modernization
 
 3
-00:00:05.782 --> 00:00:09.178
+00:00:05.408 --> 00:00:08.415
 Workbook: Service Accounts,
 from user accounts to group
 
 4
-00:00:09.178 --> 00:00:13.312
+00:00:08.415 --> 00:00:12.076
 managed service accounts to
 Microsoft Entra workload identities.
 
 5
-00:00:13.312 --> 00:00:15.874
+00:00:12.076 --> 00:00:14.312
 The guide's idea fits in one line.
 
 6
-00:00:15.874 --> 00:00:18.819
+00:00:14.312 --> 00:00:17.278
 A service account's password
 is the one nobody changes,
 
 7
-00:00:18.819 --> 00:00:20.912
+00:00:17.278 --> 00:00:19.387
 because changing it breaks something.
 
 8
-00:00:20.912 --> 00:00:25.042
+00:00:19.387 --> 00:00:23.412
 Every step in the guide replaces a
 password someone has to keep with
 
 9
-00:00:25.042 --> 00:00:28.876
+00:00:23.412 --> 00:00:27.150
 a credential that Windows, or
 Microsoft Entra I D, keeps instead.
 
 10
-00:00:28.876 --> 00:00:34.553
+00:00:27.150 --> 00:00:32.310
 Every fact and command in this deck comes
 from the guide, which footnotes each one:
 
 11
-00:00:34.553 --> 00:00:38.621
+00:00:32.310 --> 00:00:36.006
 Microsoft Learn, read on November
 ninth and eleventh, 2026,
 
 12
-00:00:38.621 --> 00:00:42.774
-and for the managed service
-account standard, NIST, FedRAMP,
+00:00:36.006 --> 00:00:40.165
+and for the managed service account
+standard, NIST, FedRAMP, CISA,
 
 13
-00:00:42.774 --> 00:00:47.350
-CISA, SailPoint and Microsoft
-Learn, read on November twentieth.
+00:00:40.165 --> 00:00:45.325
+SailPoint and Microsoft Learn, read from
+November twentieth to the twenty-ninth.
 
 14
-00:00:47.350 --> 00:00:52.087
-Rules that are the program's own, not
+00:00:45.325 --> 00:00:50.100
+The workbook's own recommendations, not
 Microsoft's, are called design guidance.
 
 15
-00:00:52.087 --> 00:00:56.886
+00:00:50.100 --> 00:00:54.683
 We'll go in four parts: why this matters,
 what the kinds of service identity are,
 
 16
-00:00:56.886 --> 00:01:01.227
+00:00:54.683 --> 00:00:58.830
 who decides and the standard every
 managed service account follows,
 
 17
-00:01:01.227 --> 00:01:03.580
+00:00:58.830 --> 00:01:01.030
 and how each step and migration runs.

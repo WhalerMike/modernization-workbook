@@ -700,404 +700,408 @@ Deleting throws away the
 one-command rollback.
 
 145
-00:09:57.750 --> 00:10:02.487
+00:09:57.800 --> 00:10:01.862
 Gate 9 keeps it all true, and
 without it everything slowly decays.
 
 146
-00:10:02.487 --> 00:10:05.312
+00:10:01.862 --> 00:10:04.637
 It starts with the pilot,
 not after cut-over.
 
 147
-00:10:05.312 --> 00:10:10.962
+00:10:04.637 --> 00:10:10.050
 First, the CISO decides severity
 and response times, decision D-AT8.
 
 148
-00:10:10.962 --> 00:10:13.549
+00:10:10.050 --> 00:10:12.463
 Then two comparisons run on a schedule.
 
 149
-00:10:13.549 --> 00:10:17.328
+00:10:12.463 --> 00:10:16.158
 On the left, HR against the
 directory: missing identities,
 
 150
-00:10:17.328 --> 00:10:21.909
+00:10:16.158 --> 00:10:20.641
 stale access for people who've left,
 orphan accounts, attribute drift,
 
 151
-00:10:21.909 --> 00:10:25.687
+00:10:20.641 --> 00:10:24.337
 unauthorized writes, credential
 drift and schema drift.
 
 152
-00:10:25.687 --> 00:10:29.800
-The severities are the program's
+00:10:24.337 --> 00:10:28.725
+The severities are the workbook's recommended
 defaults, not an external standard.
 
 153
-00:10:29.800 --> 00:10:34.497
+00:10:28.725 --> 00:10:33.361
 On the right, the unit and role registry
 against the tenant: unit rules that
 
 154
-00:10:34.497 --> 00:10:36.269
+00:10:33.361 --> 00:10:35.109
 drifted, paused processing,
 
 155
-00:10:36.269 --> 00:10:40.350
+00:10:35.109 --> 00:10:39.137
 role assignments nobody approved,
 and restriction mismatches.
 
 156
-00:10:40.350 --> 00:10:44.250
+00:10:39.137 --> 00:10:42.813
 Each track's own reconciliation
 feeds the same findings queue.
 
 157
-00:10:44.250 --> 00:10:48.038
+00:10:42.813 --> 00:10:46.287
 Expect a burst of high-severity
 findings in the first month.
 
 158
-00:10:48.038 --> 00:10:51.899
+00:10:46.287 --> 00:10:50.320
 That's the measurement finally
 working, not the pipeline failing.
 
 159
-00:10:55.510 --> 00:10:59.635
+00:10:54.070 --> 00:10:58.195
 The rule that makes drift close for
 good is simple: fix at the source.
 
 160
-00:10:59.635 --> 00:11:03.030
+00:10:58.195 --> 00:11:01.590
 Close each finding in the
 HR record or the rule,
 
 161
-00:11:03.030 --> 00:11:07.497
+00:11:01.590 --> 00:11:06.057
 never in the copy, because the
 next cycle overwrites the copy.
 
 162
-00:11:07.497 --> 00:11:10.565
+00:11:06.057 --> 00:11:09.125
 Access reviews don't
 change dynamic membership,
 
 163
-00:11:10.565 --> 00:11:13.172
+00:11:09.125 --> 00:11:11.732
 so review the rule and its inputs instead.
 
 164
-00:11:13.172 --> 00:11:15.296
+00:11:11.732 --> 00:11:13.856
 Logs leave Entra ID from day one,
 
 165
-00:11:15.296 --> 00:11:18.972
+00:11:13.856 --> 00:11:17.532
 because its retention is
 short and never retroactive.
 
 166
-00:11:18.972 --> 00:11:23.796
+00:11:17.532 --> 00:11:22.356
 Then keep a limits register and review it
 with every design change: rule length,
 
 167
-00:11:23.796 --> 00:11:28.768
+00:11:22.356 --> 00:11:27.328
 the dynamic group ceiling, the workflow
 and extension budgets, restricted units,
 
 168
-00:11:28.768 --> 00:11:33.072
+00:11:27.328 --> 00:11:31.632
 where dynamic units are available,
 and the memberOf preview's end date.
 
 169
-00:11:33.072 --> 00:11:36.735
+00:11:31.632 --> 00:11:35.295
 Every new workflow, unit
 or rule spends a budget.
 
 170
-00:11:36.735 --> 00:11:40.220
+00:11:35.295 --> 00:11:38.780
 Finally, run a full drift
 cycle across the whole estate,
 
 171
-00:11:40.220 --> 00:11:44.980
+00:11:38.780 --> 00:11:43.540
 closing findings at the source until
 the nightly plan is zero-action.
 
 172
-00:11:48.730 --> 00:11:50.853
+00:11:47.290 --> 00:11:49.413
 Gate 9's proof isn't a one-time run;
 
 173
-00:11:50.853 --> 00:11:54.118
+00:11:49.413 --> 00:11:52.678
 it's a set of standing
 checks on the drift cadence.
 
 174
-00:11:54.118 --> 00:11:57.103
+00:11:52.678 --> 00:11:55.663
 For the HR track, the
 uncorrelated accounts,
 
 175
-00:11:57.103 --> 00:12:00.006
+00:11:55.663 --> 00:11:58.566
 the counts per code
 and the duplicate keys.
 
 176
-00:12:00.006 --> 00:12:02.444
+00:11:58.566 --> 00:12:01.004
 For groups and units, membership swings,
 
 177
-00:12:02.444 --> 00:12:05.843
+00:12:01.004 --> 00:12:04.403
 paused processing and unit
 rules against their groups.
 
 178
-00:12:05.843 --> 00:12:09.682
+00:12:04.403 --> 00:12:08.242
 Each track also runs its own
 standing checks in its own guide:
 
 179
-00:12:09.682 --> 00:12:14.673
+00:12:08.242 --> 00:12:13.233
 devices missing their provisioning
 attributes and stale devices for Intune,
 
 180
-00:12:14.673 --> 00:12:18.436
+00:12:13.233 --> 00:12:16.996
 seven checks for Arc servers
 from tags to role assignments,
 
 181
-00:12:18.436 --> 00:12:23.043
+00:12:16.996 --> 00:12:21.603
 and owners, credentials and AI agent
 sponsors for non-person identities.
 
 182
-00:12:23.043 --> 00:12:26.158
+00:12:21.603 --> 00:12:24.718
 The commands differ by
 track: delegated for HR,
 
 183
-00:12:26.158 --> 00:12:30.667
+00:12:24.718 --> 00:12:29.227
 certificate-based for Intune, Reader
 on the subscriptions for Arc.
 
 184
-00:12:30.667 --> 00:12:35.954
+00:12:29.227 --> 00:12:34.514
 Behind them sits the workbook's verification
 list, ending in zero drift findings.
 
 185
-00:12:35.954 --> 00:12:37.717
+00:12:34.514 --> 00:12:36.277
 This gate has no rollback.
 
 186
-00:12:37.717 --> 00:12:39.430
+00:12:36.277 --> 00:12:37.990
 It's the standing loop.
 
 187
-00:12:43.180 --> 00:12:46.968
+00:12:41.740 --> 00:12:45.528
 Be clear about where the kits
 stop, because an assessor will ask.
 
 188
-00:12:46.968 --> 00:12:51.634
+00:12:45.528 --> 00:12:50.194
 Every gate now has a kit check, but most
 leave a residual that no check reads,
 
 189
-00:12:51.634 --> 00:12:54.542
+00:12:50.194 --> 00:12:53.102
 and the gate names the
 evidence that stands in.
 
 190
-00:12:54.542 --> 00:12:59.668
+00:12:53.102 --> 00:12:58.228
 For this part, Gate 7's checks cover the
 membership change and the counts per code,
 
 191
-00:12:59.668 --> 00:13:04.405
+00:12:58.228 --> 00:13:02.965
 but nothing proves the mover workflow
 ran, so its own run history stands in.
 
 192
-00:13:04.405 --> 00:13:08.279
+00:13:02.965 --> 00:13:06.839
 Gate 8 has its per-wave checks,
 but nothing produces the seven-day
 
 193
-00:13:08.279 --> 00:13:12.518
+00:13:06.839 --> 00:13:11.078
 sole-source report, so the provisioning
 logs joined on the key stand in.
 
 194
-00:13:12.518 --> 00:13:16.696
+00:13:11.078 --> 00:13:15.256
 Gate 9 has the HR, group and track
 checks, but nothing compares role
 
 195
-00:13:16.696 --> 00:13:21.029
+00:13:15.256 --> 00:13:19.589
 assignments with the registry, so
 the registry diff in Git stands in.
 
 196
-00:13:21.029 --> 00:13:23.218
+00:13:19.589 --> 00:13:21.778
 The earlier gates follow the same pattern.
 
 197
-00:13:23.218 --> 00:13:27.304
+00:13:21.778 --> 00:13:25.864
 Sync, Conditional Access and the
 PIV binding each have a check now,
 
 198
-00:13:27.304 --> 00:13:31.391
+00:13:25.864 --> 00:13:29.951
 but the sync configuration, the
 report-only results and whether a
 
 199
-00:13:31.391 --> 00:13:35.705
+00:13:29.951 --> 00:13:34.265
 binding belongs to a current card
 still come from a report or a record.
 
 200
-00:13:35.705 --> 00:13:38.030
+00:13:34.265 --> 00:13:36.590
 Keep this table in the evidence packet.
 
 201
-00:13:38.030 --> 00:13:42.090
+00:13:36.590 --> 00:13:40.650
 It shows which gates were proved
 by code and which by a record.
 
 202
-00:13:45.840 --> 00:13:49.677
+00:13:44.450 --> 00:13:48.213
 One honest slide about what the
 overview made look simpler than it is.
 
 203
-00:13:49.677 --> 00:13:51.291
+00:13:48.213 --> 00:13:49.887
 This is design guidance.
 
 204
-00:13:51.291 --> 00:13:54.078
+00:13:49.887 --> 00:13:52.650
 First, a mover reaches more than groups.
 
 205
-00:13:54.078 --> 00:13:58.427
+00:13:52.650 --> 00:13:56.700
 Access that came from a package or a
 direct assignment doesn't leave when a
 
 206
-00:13:58.427 --> 00:14:02.777
+00:13:56.700 --> 00:14:00.750
 rule stops matching, and losing a licensed
 group can take a mailbox with it.
 
 207
-00:14:02.777 --> 00:14:05.653
+00:14:00.750 --> 00:14:03.288
 That's why the review of
 what's left is a control.
 
 208
-00:14:05.653 --> 00:14:08.515
+00:14:03.288 --> 00:14:06.063
 Second, hybrid lasts longer than planned.
 
 209
-00:14:08.515 --> 00:14:13.591
+00:14:06.063 --> 00:14:10.859
 Retiring AD means clearing named
 dependencies, and the end state may be a dated
 
 210
-00:14:13.591 --> 00:14:18.902
-Kerberos island, a program decision made
-at the start and revisited after rollout.
+00:14:10.859 --> 00:14:13.590
+Kerberos island, a
+decision the agency makes
 
 211
-00:14:18.902 --> 00:14:22.714
+00:14:13.590 --> 00:14:16.025
+at the start and revisits after rollout.
+
+212
+00:14:16.025 --> 00:14:19.400
 An island with no end date goes
 to the authorizing official.
 
-212
-00:14:22.714 --> 00:14:25.077
+213
+00:14:19.400 --> 00:14:21.925
 Third, the numbers are proposals.
 
-213
-00:14:25.077 --> 00:14:29.791
+214
+00:14:21.925 --> 00:14:26.462
 Ninety-nine percent correlation is a
 starting point, not a federal requirement.
 
-214
-00:14:29.791 --> 00:14:33.440
+215
+00:14:26.462 --> 00:14:29.530
 Treat every threshold as
 a decision with an owner.
 
-215
-00:14:37.190 --> 00:14:40.052
+216
+00:14:33.280 --> 00:14:36.142
 To close, the decisions
 and who makes them.
 
-216
-00:14:40.052 --> 00:14:44.206
+217
+00:14:36.142 --> 00:14:40.296
 The CISO signs off the mover
 proof and owns drift severity
 
-217
-00:14:44.206 --> 00:14:47.766
+218
+00:14:40.296 --> 00:14:43.856
 and every finding, while HR
 fixes every wrong value.
 
-218
-00:14:47.766 --> 00:14:50.478
+219
+00:14:43.856 --> 00:14:46.568
 The executive sponsor sets the wave plan,
 
-219
-00:14:50.478 --> 00:14:53.990
+220
+00:14:46.568 --> 00:14:50.080
 and identity engineering
 calls each wave's go or no-go.
 
-220
-00:14:53.990 --> 00:14:56.856
+221
+00:14:50.080 --> 00:14:52.946
 A population's cutover is signed by HR,
 
-221
-00:14:56.856 --> 00:15:00.740
+222
+00:14:52.946 --> 00:14:56.830
 the identity owner, the ISSO
 and the business owner.
 
-222
-00:15:00.740 --> 00:15:05.732
+223
+00:14:56.830 --> 00:15:01.822
 The GCC question needs a named owner
 and a date, a reorganization's release
 
-223
-00:15:05.732 --> 00:15:10.478
+224
+00:15:01.822 --> 00:15:06.568
 is agreed in advance, and every
 destructive step gets its own approval.
 
-224
-00:15:10.478 --> 00:15:15.560
+225
+00:15:06.568 --> 00:15:11.650
 The checklist fits in three lines: one
 mover proved with no ticket; waves by
 
-225
-00:15:15.560 --> 00:15:20.977
+226
+00:15:11.650 --> 00:15:17.067
 query with seven days of proof and the
 tree archived; drift closed at the source.
 
-226
-00:15:20.977 --> 00:15:25.577
+227
+00:15:17.067 --> 00:15:21.667
 Next, take each track's own guide,
 and the project plan for the dates.
 
-227
-00:15:25.577 --> 00:15:28.516
+228
+00:15:21.667 --> 00:15:24.606
 Make the attributes
 true, and keep them true.
 
-228
-00:15:28.516 --> 00:15:29.340
+229
+00:15:24.606 --> 00:15:25.430
 Thank you.

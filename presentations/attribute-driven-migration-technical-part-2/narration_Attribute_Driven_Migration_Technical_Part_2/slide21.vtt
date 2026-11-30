@@ -1,47 +1,47 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.175
+00:00:00.100 --> 00:00:02.425
 This is why the whole design exists.
 
 2
-00:00:02.175 --> 00:00:06.319
+00:00:02.425 --> 00:00:06.395
 HR records her move to accounts
 payable as a personnel action,
 
 3
-00:00:06.319 --> 00:00:08.025
+00:00:06.395 --> 00:00:08.050
 and nobody opens a ticket.
 
 4
-00:00:08.025 --> 00:00:12.650
+00:00:08.050 --> 00:00:12.075
 The record flows through the middleware
 to Active Directory and up through sync.
 
 5
-00:00:12.650 --> 00:00:14.882
+00:00:12.075 --> 00:00:14.040
 Her groups and units recompute,
 
 6
-00:00:14.882 --> 00:00:18.488
+00:00:14.040 --> 00:00:17.213
 usually within hours, but it
 can take more than a day.
 
 7
-00:00:18.488 --> 00:00:23.201
+00:00:17.213 --> 00:00:21.537
 A workflow swaps her access packages
 and starts a review of what's left.
 
 8
-00:00:23.201 --> 00:00:26.838
+00:00:21.537 --> 00:00:25.375
 Her laptop stays put, because
 device rules can't see her.
 
 9
-00:00:26.838 --> 00:00:29.987
+00:00:25.375 --> 00:00:28.313
 And a drift scan checks
 the result field by field.
 
 10
-00:00:29.987 --> 00:00:32.538
+00:00:28.313 --> 00:00:30.340
 Next, cutting over at scale.

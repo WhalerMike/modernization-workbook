@@ -1,58 +1,58 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.940
+00:00:00.100 --> 00:00:03.751
 The checklist turns the nine stages
 into something you can tick off,
 
 2
-00:00:03.940 --> 00:00:05.537
+00:00:03.751 --> 00:00:05.250
 and that's its whole purpose.
 
 3
-00:00:05.537 --> 00:00:08.194
+00:00:05.250 --> 00:00:07.557
 There's one row per stage, plus PIV,
 
 4
-00:00:08.194 --> 00:00:12.425
+00:00:07.557 --> 00:00:11.312
 and one each for the Intune,
 Arc and non-person tracks.
 
 5
-00:00:12.425 --> 00:00:14.000
+00:00:11.312 --> 00:00:13.050
 A few are easy to miss.
 
 6
-00:00:14.000 --> 00:00:16.712
+00:00:13.050 --> 00:00:15.713
 Export site links, not just O U links.
 
 7
-00:00:16.712 --> 00:00:19.262
+00:00:15.713 --> 00:00:18.213
 Match accounts before the first full sync.
 
 8
-00:00:19.262 --> 00:00:23.200
+00:00:18.213 --> 00:00:21.787
 Write every access rule on
 codes, and don't use member-of.
 
 9
-00:00:23.200 --> 00:00:26.312
+00:00:21.787 --> 00:00:24.900
 Decide unit restriction
 before the unit exists.
 
 10
-00:00:26.312 --> 00:00:28.350
+00:00:24.900 --> 00:00:26.638
 Pair every grant with a block.
 
 11
-00:00:28.350 --> 00:00:32.600
+00:00:26.638 --> 00:00:30.575
 Prove seven days of sole-source
 changes before closing the ticket path.
 
 12
-00:00:32.600 --> 00:00:34.650
+00:00:30.575 --> 00:00:32.825
 And route logs out from the first day.
 
 13
-00:00:34.650 --> 00:00:36.875
+00:00:32.825 --> 00:00:34.700
 Finally, who decides.

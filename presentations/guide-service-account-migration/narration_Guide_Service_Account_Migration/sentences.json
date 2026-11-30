@@ -1,425 +1,430 @@
 {
  "1": [
   [
-   0.05,
-   0.713,
+   0.1,
+   0.912,
    "Welcome."
   ],
   [
-   0.762,
-   12.55,
+   0.963,
+   11.113,
    "This is the narrated briefing for a companion guide in the Federal Modernization Workbook: Service Accounts, from user accounts to group managed service accounts to Microsoft Entra workload identities."
   ],
   [
-   13.312,
-   2.562,
+   12.075,
+   2.237,
    "The guide's idea fits in one line."
   ],
   [
-   15.875,
-   5.037,
+   14.312,
+   5.075,
    "A service account's password is the one nobody changes, because changing it breaks something."
   ],
   [
-   20.913,
-   7.963,
+   19.387,
+   7.763,
    "Every step in the guide replaces a password someone has to keep with a credential that Windows, or Microsoft Entra I D, keeps instead."
   ],
   [
-   28.875,
-   18.475,
-   "Every fact and command in this deck comes from the guide, which footnotes each one: Microsoft Learn, read on November ninth and eleventh, 2026, and for the managed service account standard, nist, fed-ramp, sis-uh, SailPoint and Microsoft Learn, read on November twentieth."
+   27.15,
+   18.175,
+   "Every fact and command in this deck comes from the guide, which footnotes each one: Microsoft Learn, read on November ninth and eleventh, 2026, and for the managed service account standard, nist, fed-ramp, sis-uh, SailPoint and Microsoft Learn, read from November twentieth to the twenty-ninth."
   ],
   [
-   47.35,
-   4.737,
-   "Rules that are the program's own, not Microsoft's, are called design guidance."
+   45.325,
+   4.775,
+   "The workbook's own recommendations, not Microsoft's, are called design guidance."
   ],
   [
-   52.087,
-   11.425,
+   50.1,
+   10.912,
    "We'll go in four parts: why this matters, what the kinds of service identity are, who decides and the standard every managed service account follows, and how each step and migration runs."
   ]
  ],
  "2": [
   [
-   0.05,
-   1.038,
+   0.1,
+   1.2,
    "Here's the problem."
   ],
   [
-   1.087,
-   6.362,
+   1.25,
+   5.55,
    "The most common service account in an older estate is an ordinary user account that a service runs as."
   ],
   [
-   7.45,
-   7.862,
+   6.8,
+   7.6,
    "An administrator sets its password by hand, under the domain's password policy, and it's rotated only if someone remembers to."
   ],
   [
-   15.312,
-   6.3,
+   14.4,
+   5.612,
    "When that account holds a service principal name, an S P N, it's highly exposed to Kerberoasting."
   ],
   [
-   21.613,
-   7.95,
+   20.012,
+   7.612,
    "Microsoft Learn's overview of delegated managed service accounts names Kerberoasting as the common issue with traditional service accounts."
   ],
   [
-   29.562,
-   10.95,
+   27.625,
+   10.4,
    "Learn's Entra guidance on securing user-based service accounts gives three ways to find them: an S P N on a user account, delegation, and a password that never expires."
   ],
   [
-   40.513,
-   9.713,
+   38.025,
+   9.35,
    "Once you've found one, record every host, service, application pool and scheduled task that uses it, every S P N, and every group it belongs to."
   ],
   [
-   50.225,
-   2.788,
+   47.375,
+   2.675,
    "That record is what the migration has to carry."
   ],
   [
-   53.013,
-   1.387,
+   50.05,
+   1.462,
    "So what could it become?"
   ]
  ],
  "3": [
   [
-   0.05,
-   5.575,
+   0.1,
+   5.075,
    "The guide compares twelve kinds of service identity in one table; here's the short form."
   ],
   [
-   5.625,
-   13.787,
+   5.125,
+   12.875,
    "On premises, Microsoft Learn names the user account used as a service, the standalone managed service account, the group managed service account, and, new in Windows Server 2025, the delegated managed service account."
   ],
   [
-   19.413,
-   15.438,
+   18.0,
+   14.4,
    "A standalone or group account has a two-hundred-forty-byte random password that Windows changes every thirty days by default; for a G M S A, the domain controllers compute it from the K D S root key, and the hosts allowed to retrieve it hold it."
   ],
   [
-   34.85,
-   6.1,
+   32.4,
+   5.562,
    "A D M S A ties its secret to the machine, and Learn says it helps prevent Kerberoasting."
   ],
   [
-   40.95,
-   6.013,
+   37.962,
+   5.725,
    "Virtual and computer accounts act as the computer on the network, so you can't tell which service used them."
   ],
   [
-   46.962,
-   21.125,
+   43.688,
+   19.775,
    "In Microsoft Entra I D: an app registration with a certificate you keep in a vault; system- and user-assigned managed identities, whose credentials Azure keeps; an Azure Arc-enabled server's own managed identity; a federated credential, signed by an outside issuer; and agent identities, which take their credentials from a blueprint."
   ],
   [
-   68.088,
-   2.612,
+   63.462,
+   2.587,
    "None of the cloud kinds speaks Kerberos."
   ]
  ],
  "4": [
   [
-   0.05,
-   1.825,
+   0.1,
+   2.025,
    "Three things follow from that table."
   ],
   [
-   1.875,
-   4.65,
+   2.075,
+   4.55,
    "First, nothing in Microsoft Entra I D speaks Kerberos for a service."
   ],
   [
-   6.525,
-   15.838,
+   6.625,
+   15.213,
    "A workload that authenticates with Kerberos or N T L M to an on-premises resource, a file share, a sequel Server login mapped to a Windows account, or a Kerberos-only application, keeps an Active Directory identity until that resource changes."
   ],
   [
-   22.363,
-   4.862,
+   21.837,
+   4.875,
    "Second, a G M S A is a better password, not a different protocol."
   ],
   [
-   27.225,
-   9.225,
+   26.712,
+   8.762,
    "It's long, random and rotated, but it still exists, every host allowed to retrieve it holds it, and it works only while Active Directory does."
   ],
   [
-   36.45,
-   5.763,
+   35.475,
+   5.225,
    "Third, managed identities are the end state only on Azure or on an Arc-enabled server."
   ],
   [
-   42.212,
-   6.638,
+   40.7,
+   6.25,
    "So a hybrid workload keeps its G M S A for Kerberos and gets a cloud identity for its cloud calls."
   ],
   [
-   48.85,
-   2.275,
+   46.95,
+   2.438,
    "Learn also documents special cases."
   ],
   [
-   51.125,
-   6.65,
+   49.388,
+   5.513,
    "Failover clusters don't support G M S As, though services on the Cluster service can use one."
   ],
   [
-   57.775,
-   4.525,
+   54.9,
+   4.25,
    "In Entra Domain Services, the K D S root key is pre-created."
   ],
   [
-   62.3,
-   7.162,
+   59.15,
+   6.375,
    "Cloud Sync's agent runs as a G M S A, and Connect Sync's account can be chosen only at installation."
   ]
  ],
  "5": [
   [
-   0.05,
-   1.337,
+   0.1,
+   1.712,
    "Now, who decides."
   ],
   [
-   1.387,
-   5.112,
+   1.762,
+   4.362,
    "Answer the guide's questions one to eight in order, and the first yes is the target."
   ],
   [
-   6.5,
-   6.5,
+   6.125,
+   5.675,
    "Each target lines up with a disposition the application owner records in the Non-Person Identity track."
   ],
   [
-   13.0,
-   4.25,
+   11.8,
+   3.9,
    "One: is the account disabled, unused or without an owner?"
   ],
   [
-   17.25,
+   15.7,
    1.0,
    "Retire it."
   ],
   [
-   18.25,
-   4.662,
+   16.7,
+   4.325,
    "Two: does the workload run on an Azure resource, or is it moving to one?"
   ],
   [
-   22.913,
-   2.938,
+   21.025,
+   2.875,
    "A managed identity, user-assigned preferred."
   ],
   [
-   25.85,
-   5.888,
+   23.9,
+   5.537,
    "Three: does it run in C I C D or on a platform with its own O I D C issuer?"
   ],
   [
-   31.738,
-   1.525,
+   29.438,
+   1.637,
    "A federated credential."
   ],
   [
-   33.263,
-   4.875,
+   31.075,
+   4.4,
    "Four: does it stay on premises but call Graph or Azure A P I's?"
   ],
   [
-   38.138,
-   4.825,
+   35.475,
+   4.463,
    "The Arc-enabled server's identity, or an app registration with a certificate."
   ],
   [
-   42.962,
-   6.575,
+   39.938,
+   6.3,
    "If it also needs Kerberos, it keeps going at question five, and takes two dispositions, one for each."
   ],
   [
-   49.538,
-   6.162,
+   46.237,
+   5.75,
    "Five: is it already a G M S A or D M S A, staying on premises?"
   ],
   [
-   55.7,
-   3.375,
-   "Keep it, with an S P N owner and an end date."
+   51.987,
+   7.1,
+   "Keep it, with an S P N owner where it has S P Ns, and an end date no later than the program's A D retirement."
   ],
   [
-   59.075,
-   8.012,
+   59.087,
+   7.375,
    "Six: must it stay a traditional account, because the service supports no managed account or relies on unconstrained delegation?"
   ],
   [
-   67.088,
-   3.812,
-   "Keep it on Kerberos, with the authorizing official's acceptance."
+   66.463,
+   5.987,
+   "Keep it on Kerberos, with the authorizing official's acceptance, an S P N owner and an end date."
   ],
   [
-   70.9,
-   8.762,
+   72.45,
+   8.025,
    "That comes before the D M S A question, because unconstrained delegation stops working once a D M S A migration completes."
   ],
   [
-   79.662,
-   9.075,
+   80.475,
+   8.463,
    "Seven: a traditional account that needs Kerberos, with a Windows Server 2025 domain controller and every host on 2025?"
   ],
   [
-   88.737,
-   7.787,
+   88.938,
+   7.55,
    "A D M S A, through Migration B. Eight: any other case that needs Kerberos, a standalone account included?"
   ],
   [
-   96.525,
-   3.05,
+   96.487,
+   2.725,
    "A G M S A, through Migration A."
   ],
   [
-   99.575,
-   7.338,
+   99.213,
+   6.612,
    "Then question nine, for every target from five to eight: does it need Kerberos to a resource with no Entra equivalent?"
   ],
   [
-   106.912,
-   2.7,
+   105.825,
+   2.737,
    "Then it also goes on the Kerberos island list."
   ],
   [
-   109.612,
-   14.213,
+   108.562,
+   13.412,
    "This lines up with Microsoft Learn: use a G M S A unless the service doesn't support one, then a standalone account, then a user account; and you can't migrate a standalone account or a G M S A to a D M S A."
   ]
  ],
  "6": [
   [
-   0.05,
-   5.138,
-   "These are the program's rules, design guidance, and they apply to a hand migration too."
+   0.1,
+   5.45,
+   "These are the track's rules, the workbook's recommendations, and they apply to a hand migration too."
   ],
   [
-   5.188,
-   10.963,
+   5.5,
+   10.65,
    "Every identity has two named technical owners and a sponsor who is a federal employee mastered in H R; a contractor can build or run a workload but can't be its only sponsor."
   ],
   [
    16.15,
-   3.138,
+   2.812,
    "No account moves without its reviewed disposition."
   ],
   [
-   19.288,
-   5.7,
+   18.962,
+   5.412,
    "The old account runs in parallel, and it's disabled no sooner than thirty days after the switch."
   ],
   [
-   24.988,
-   8.863,
+   24.375,
+   8.65,
    "An account a G M S A replaced is deleted only later, ninety days after the disable with no sign-in, through the decommission process."
   ],
   [
-   33.85,
-   7.975,
+   33.025,
+   7.463,
    "An account a D M S A superseded is never deleted: it stays disabled for as long as its D M S A exists."
   ],
   [
-   41.825,
-   11.012,
+   40.487,
+   10.675,
    "No client secrets: a cloud identity is a managed identity, a federated credential or a certificate, in that order, and Microsoft Learn says not to use password credentials."
   ],
   [
-   52.837,
-   7.338,
+   51.163,
+   6.4,
    "No privileged groups: Learn says service accounts shouldn't be members of them, and each service should have its own account."
   ],
   [
-   60.175,
-   12.488,
+   57.562,
+   9.912,
+   "No N T L M after April first, twenty twenty-seven: an account kept in Active Directory then authenticates with Kerberos only, so a missing S P N matters."
+  ],
+  [
+   67.475,
+   11.9,
    "And changes are reviewed: in production, each write is a plan approved by its hash, and a hand run happens only in a test domain, or for a request SailPoint approved, under its ServiceNow change record."
   ],
   [
-   72.662,
-   4.588,
+   79.375,
+   4.275,
    "SailPoint approves; ServiceNow records the change and never approves it."
   ],
   [
-   77.25,
-   2.375,
+   83.65,
+   2.425,
    "One place where Learn's own pages differ."
   ],
   [
-   79.625,
-   10.012,
+   86.075,
+   9.525,
    "Learn's Entra page on group managed service accounts ends its move by deleting the old account, while its page on setting up delegated accounts says never to delete the original."
   ],
   [
-   89.638,
-   11.613,
+   95.6,
+   11.075,
    "The program never deletes during the migration, deletes later only an account a G M S A replaced, and keeps the delegated page's rule for an account a D M S A superseded."
   ]
  ],
  "7": [
   [
-   0.05,
-   8.412,
+   0.1,
+   7.675,
    "The guide now carries a standard that every managed service account follows, from request to retirement, with the same evidence each time."
   ],
   [
-   8.463,
-   7.8,
-   "It's the program's process, design guidance, and its rule fits in one line: machines run the steps; people decide."
+   7.725,
+   10.65,
+   "It's the workbook's recommended standard, design guidance, which an agency adopts or changes as its own, and its rule fits in one line: machines run the steps; people decide."
   ],
   [
-   16.262,
-   12.4,
+   18.375,
+   11.113,
    "Every step a script can run, it runs: the request's checks, the plan, the Active Directory writes, the re-read that closes the ticket, the monitoring, the certifications and the evidence."
   ],
   [
-   28.663,
-   7.65,
+   29.488,
+   7.362,
    "People decide, approve in SailPoint, accept risk, and run the few steps that need Domain Admins or that delete something."
   ],
   [
-   36.312,
-   0.688,
+   36.85,
+   0.713,
    "Why?"
   ],
   [
-   37.0,
-   10.95,
+   37.562,
+   10.463,
    "nist special publication eight hundred fifty-three has enhancements written for it, automated account management, disabling accounts and automated audit, all in the Moderate baseline."
   ],
   [
-   47.95,
-   4.862,
+   48.025,
+   4.487,
    "fed-ramp's indicators name automating account management and secret management."
   ],
   [
-   52.812,
-   6.425,
+   52.513,
+   5.825,
    "sis-uh's Zero Trust Maturity Model makes automation and orchestration a cross-cutting capability."
   ],
   [
-   59.237,
-   7.925,
+   58.337,
+   7.4,
    "And a script leaves a record a person can't: the approved plan's hash, the exact call, the re-read and a hashed evidence file."
   ],
   [
-   67.162,
-   13.688,
+   65.737,
+   12.812,
    "The standard keeps automation's limits: approvals still come from people, separation of duties keeps the approver, the pipeline's owner and the person who deletes apart, and the pipeline's own identity gets the narrowest rights."
   ],
   [
-   80.85,
-   3.612,
+   78.55,
+   3.6,
    "Automation supports a requirement; the assessor decides."
   ]
  ],
@@ -451,657 +456,777 @@
   ],
   [
    40.15,
-   4.263,
-   "It never runs a D M S A step, an uninstall or a delete."
+   10.537,
+   "For a change to a G M S A, the workbook recommends three narrow writes, W D one eighty-five: the members of its retriever group, its S P Ns, and its tags."
   ],
   [
-   44.413,
-   6.487,
-   "Those are a person's: a Domain Admin runs the D M S A steps, and a person uninstalls and deletes."
+   50.688,
+   5.15,
+   "It never runs a D M S A step or change, an uninstall or a delete."
   ],
   [
-   50.9,
+   55.837,
+   9.5,
+   "Those are a person's: a Domain Admin runs the D M S A steps, a person sends a D M S A's changes, and a person uninstalls and deletes."
+  ],
+  [
+   65.338,
    3.475,
    "No person clicks through a portal to do what the pipeline does."
   ],
   [
-   54.375,
+   68.812,
    12.387,
    "CyberArk keeps the old account's password in its vault until the account is deleted, and an account kept on Kerberos until its end date; when a workload moves, its service comes off the vaulted account's usages in the same change."
   ],
   [
-   66.763,
+   81.2,
    8.8,
    "CyberArk never holds a G M S A or a D M S A, because Active Directory manages their passwords and no person ever knows them."
   ],
   [
-   75.562,
-   19.512,
-   "The pipeline's own identity, G M S A dash M S A pipe, is itself a G M S A, with only the rights its calls need: membership of the creator group, D L G M S A Creators, write of the retriever attribute on the accounts it creates, and disable and move into the holding organizational unit."
+   90.0,
+   8.988,
+   "The pipeline's own identity, G M S A dash M S A pipe, is itself a G M S A, but it doesn't sit in the service-account O U."
   ],
   [
-   95.075,
+   98.987,
+   8.188,
+   "It and its hosts' group sit in a Tier 0 O U, with the assessment account's and the help desk request pipeline's G M S As and their groups."
+  ],
+  [
+   107.175,
+   11.438,
+   "A Tier 0 administrator changes those six objects by hand, the pipeline has no permission there, and it never writes its own account, as W D one eighty-seven and one eighty-eight recommend."
+  ],
+  [
+   118.612,
+   11.0,
+   "Otherwise its member right could add a computer to its own group, and that computer could read its password; Microsoft Learn's enterprise access model keeps a lower plane from controlling a higher one."
+  ],
+  [
+   129.613,
+   15.938,
+   "Its rights are only the ones its calls need: membership of the creator group, D L G M S A Creators, write of the retriever attribute on the accounts it creates, disable and move into the holding organizational unit, and W D one eighty-five's three change writes."
+  ],
+  [
+   145.55,
    3.612,
    "It has two owners, a sponsor and its own certification."
   ]
  ],
  "9": [
   [
-   0.05,
-   0.975,
+   0.1,
+   1.188,
    "The settings."
   ],
   [
-   1.025,
-   8.762,
-   "A G M S A is named G M S A dash and the system's short name, fifteen characters or fewer and unique in the forest."
+   1.238,
+   15.287,
+   "A G M S A is named G M S A dash and the system's short name, with a role from the role list only where one system needs more than one account: lowercase letters, digits and hyphens, fifteen characters or fewer and unique in the forest."
   ],
   [
-   9.787,
-   3.688,
+   16.525,
+   3.462,
    "It lives in a dedicated service-account organizational unit."
   ],
   [
-   13.475,
-   14.238,
-   "Learn's Entra page says G M S As belong in the Managed Service Accounts container, but the cmdlet takes any O U, and the program's own O U keeps the create right, Group Policy and SailPoint's scope on service accounts alone."
+   19.988,
+   13.75,
+   "Learn's Entra page says G M S As belong in the Managed Service Accounts container, but the cmdlet takes any O U, and the workbook recommends the O U, so the create right, Group Policy and SailPoint's scope cover service accounts alone."
   ],
   [
-   27.712,
-   4.8,
+   33.737,
+   4.412,
    "Only the creator group may create one, and the pipeline is its only member."
   ],
   [
-   32.513,
-   4.237,
+   38.15,
+   4.013,
    "One domain local group of the workload's hosts retrieves its password."
   ],
   [
-   36.75,
-   7.225,
-   "A E S two-fifty-six only; thirty days, stated at creation; outbound-only with no S P N."
+   42.163,
+   8.662,
+   "A E S two-fifty-six only; thirty days, stated at creation; only the S P Ns on the request, and outbound-only with none."
   ],
   [
-   43.975,
-   7.513,
+   50.825,
+   4.125,
+   "Its description carries the seven tags, with the request and change."
+  ],
+  [
+   54.95,
+   7.188,
    "Two owners and a federal-employee sponsor, no privileged group, and a SailPoint certification on the risk tier's cadence."
   ],
   [
-   51.487,
-   9.45,
+   62.138,
+   8.938,
    "A disabled account waits ninety days, with no sign-in seen, before it's deleted; Defender for Identity's stale-account assessment uses ninety days too."
   ],
   [
-   60.938,
-   16.0,
-   "Setup happens once: the K D S root key, the two O Us, then a Domain Admin creates the creator group and delegates the create right with D S A C L S. Learn gives no delegation command, so run it in the test domain first and confirm it."
+   71.075,
+   3.513,
+   "An account a D M S A superseded is never deleted."
   ],
   [
-   76.938,
-   7.812,
-   "Then the pipeline's own G M S A, SailPoint's Active Directory source scoped to the O U, and Defender for Identity."
+   74.588,
+   11.062,
+   "Each setting is the workbook's recommendation, with its reason in the decision register; an agency that hasn't made them its own decides them first with the request pack's forest readiness decision paper."
+  ],
+  [
+   85.65,
+   2.487,
+   "Setup happens once, in seven steps."
+  ],
+  [
+   88.138,
+   1.788,
+   "The K D S root key."
+  ],
+  [
+   89.925,
+   9.625,
+   "Four O Us: for service accounts, the holding O U, the applications' retriever groups, and a Tier 0 O U of its own, never inside or above the others."
+  ],
+  [
+   99.55,
+   11.188,
+   "Then a Domain Admin creates the creator group and delegates the create right with D S A C L S. Learn gives no delegation command, so run it in the test domain first and confirm it."
+  ],
+  [
+   110.737,
+   10.8,
+   "A Tier 0 administrator creates the pipeline's own G M S A by hand in the Tier 0 O U, with its hosts' group, and the assessment and help desk G M S As beside it."
+  ],
+  [
+   121.537,
+   14.713,
+   "A Domain Admin moves the applications' retriever groups into their O U and grants the pipeline its three change rights, one write of one attribute each, scoped by schema G U I D, then reads them back and checks that the pipeline holds nothing in the Tier 0 O U."
+  ],
+  [
+   136.25,
+   5.188,
+   "Then SailPoint's Active Directory source, scoped to the O U, and Defender for Identity."
   ]
  ],
  "10": [
   [
-   0.05,
-   7.3,
+   0.1,
+   6.362,
    "Every step carries its federal requirement, the indicator it aligns to, and the evidence the I S S O keeps."
   ],
   [
-   7.35,
-   6.362,
+   6.412,
+   6.05,
    "The inventory supports A C two, account management, and C M eight, the component inventory."
   ],
   [
-   13.713,
-   8.938,
-   "The K D S root key supports I A five, authenticator management, with event forty-oh-four and the key's start time as evidence."
+   12.463,
+   10.463,
+   "The K D S root key supports I A five, authenticator management, with event forty-oh-four, Test K D S Root Key returning true, and the key's start time as evidence."
   ],
   [
-   22.65,
-   11.575,
+   22.925,
+   10.925,
    "Creating the account supports A C six, least privilege, I A five, and C M three, configuration change control: the evidence is the approved plan and the read-back."
   ],
   [
-   34.225,
-   10.713,
+   33.85,
+   9.85,
    "Installing and switching supports least privilege and privileged accounts: Test-A D Service Account on each host, the S P N listing, and the service's managed-account check."
   ],
   [
-   44.938,
-   2.888,
-   "The parallel run supports disabling accounts."
+   43.7,
+   6.55,
+   "The parallel run supports disabling accounts, and so does the retirement, with the decommission ticket as its record."
   ],
   [
-   47.825,
-   8.512,
+   50.25,
+   7.812,
    "The cloud identities support I A nine, service identification and authentication, which sits in no baseline and is tailored in."
   ],
   [
-   56.337,
-   6.775,
+   58.062,
+   6.612,
    "The controls are from the nist special publication eight hundred fifty-three, revision five, Moderate baseline."
   ],
   [
-   63.112,
-   9.375,
+   64.675,
+   9.338,
    "K S I's are fed-ramp twenty X indicators for cloud service providers; which evidence supports which indicator is the program's mapping, design guidance."
   ]
  ],
  "11": [
   [
-   0.05,
-   6.0,
+   0.1,
+   5.487,
    "Now the standard step by step, each with who runs it, the control it supports and its indicators."
   ],
   [
-   6.05,
-   2.0,
-   "S1: the owner asks."
+   5.537,
+   6.713,
+   "S1: the owner asks, and the form and a workflow refuse a request that breaks a rule before an approver sees it."
   ],
   [
-   8.05,
-   9.325,
+   12.25,
+   8.475,
    "Once SailPoint approves, the developer workbook's Chapter 12 checks every field of the approved request against the standard, before anything is created."
   ],
   [
-   17.375,
-   3.138,
+   20.725,
+   2.85,
    "S2: the decision path gives the target."
   ],
   [
-   20.512,
-   8.412,
+   23.575,
+   7.562,
    "S3: SailPoint approves, and ServiceNow opens the change record; ServiceNow records the change and never approves it."
   ],
   [
-   28.925,
-   8.7,
+   31.137,
+   7.862,
    "S4: the pipeline runs the approved plan and creates the G M S A to the standard; that supports automated account management."
   ],
   [
-   37.625,
-   6.037,
+   39.0,
+   5.588,
    "S5: each host installs and tests it, and Group Policy limits log on as a service."
   ],
   [
-   43.663,
-   5.162,
+   44.587,
+   4.938,
    "S6: SailPoint aggregates it, and the ticket closes only on a re-read."
   ],
   [
-   48.825,
-   7.263,
+   49.525,
+   6.375,
    "S7: scheduled runs watch it with Defender for Identity; a G M S A nobody asked for is drift."
   ],
   [
-   56.087,
-   2.538,
+   55.9,
+   2.562,
    "S8: the two owners certify it."
   ],
   [
-   58.625,
-   7.112,
+   58.462,
+   6.8,
    "S9: an owner's departure starts a transfer; an orphan is disabled, then has thirty days to be claimed."
   ],
   [
-   65.737,
-   11.537,
+   65.263,
+   10.25,
    "S10: after the parallel run the pipeline disables the old account and moves it to the holding O U; after ninety days with no sign-in, a person uninstalls and deletes it."
   ],
   [
-   77.275,
-   6.513,
+   75.513,
+   6.325,
    "An account a D M S A superseded is the exception: it stays disabled, and it's never deleted."
   ],
   [
-   83.787,
-   3.625,
-   "S11: when the workload moves, Migration C."
+   81.838,
+   11.325,
+   "S11: when the workload moves, Migration C. S12: any change after that, a host, an S P N, the risk tier or the end date, goes through a change request."
   ],
   [
-   87.412,
-   9.2,
+   93.162,
+   11.05,
+   "SailPoint approves it, Chapter 6's change plan makes it, and the pipeline sends a G M S A's writes under W D one eighty-five; a person sends a D M S A's."
+  ],
+  [
+   104.213,
+   8.85,
    "Two things aren't verified yet: ServiceNow's Active Directory spoke, so ServiceNow records and the plan writes, and SailPoint's export field names."
   ]
  ],
  "12": [
   [
-   0.05,
-   11.625,
+   0.1,
+   10.887,
    "Migration A moves a user account to a G M S A, in Microsoft Learn's order: K D S root key, create, install, switch, validate, retire."
   ],
   [
-   11.675,
    10.938,
+   9.863,
    "A1: read the account with Get-A D User, its S P Ns, delegation and groups, and on each host read the service's logon account with S C query config."
   ],
   [
-   22.613,
-   3.775,
+   20.8,
+   3.638,
    "A2: the forest needs one K D S root key."
   ],
   [
-   26.387,
-   12.8,
+   24.438,
+   8.775,
+   "Get K D S Root Key returns the key itself, so run it only as the admin who would create one, and Test K D S Root Key must return true."
+  ],
+  [
+   33.212,
+   12.537,
    "If there's none, a Domain Admin or Enterprise Admin creates it once, and Learn's K D S page says domain controllers wait up to ten hours before they allow a G M S A, so the key replicates first."
   ],
   [
-   39.188,
-   7.05,
+   45.75,
+   6.175,
    "Learn offers a key backdated ten hours for a test domain with one domain controller; never use it in production."
   ],
   [
-   46.237,
-   6.75,
+   51.925,
+   6.037,
    "And Learn's containers page says more than one key makes G M S As fail after a password rotation."
   ],
   [
-   52.987,
-   9.425,
+   57.962,
+   8.988,
    "A3: create a group of the hosts, then the G M S A with A E S two-fifty-six, which Learn's overview says to always configure."
   ],
   [
-   62.413,
-   9.588,
+   66.95,
+   8.725,
    "Its name must be unique in the forest, and its password interval can be set only now; the standard sets the name, the O U and the one retriever group."
   ],
   [
-   72.0,
-   7.75,
-   "For a workload that holds no S P N, the program's default is Learn's outbound-only variant; record that choice."
+   75.675,
+   9.938,
+   "For a workload that holds no S P N, the workbook recommends Learn's outbound-only variant, which removes inbound authentication it doesn't need; record that choice."
   ],
   [
-   79.75,
-   11.188,
-   "And the program creates G M S As under a delegated create right, which Learn allows, not as a Domain Admin: the creator group holds it, and the pipeline is its only member."
+   85.612,
+   11.363,
+   "And the workbook recommends creating G M S As under a delegated create right, which Learn allows, rather than as a Domain Admin: the creator group holds it, and the pipeline is its only member."
   ],
   [
-   90.938,
-   4.463,
+   96.975,
+   4.25,
    "A4: after a restart, install it on each host and test it."
   ],
   [
-   95.4,
-   4.737,
+   101.225,
+   4.638,
    "Test-A D Service Account must return true on every host before you switch."
   ]
  ],
  "13": [
   [
-   0.05,
-   9.613,
+   0.1,
+   3.95,
+   "Before the S P Ns move, check the old account's delegation."
+  ],
+  [
+   4.0,
+   4.513,
+   "Unconstrained delegation stops the move: that account stays on Kerberos."
+  ],
+  [
+   8.512,
+   9.262,
+   "Constrained delegation, and any back-end resource that trusted the old account, carries across to the G M S A in the same change, as a person's step."
+  ],
+  [
+   17.775,
+   8.812,
    "A5 happens in one change window, because an S P N left on the old account while the service runs as the G M S A breaks Kerberos to the service."
   ],
   [
-   9.662,
-   2.987,
+   26.587,
+   2.7,
    "Each S P N must have exactly one owner."
   ],
   [
-   12.65,
-   6.15,
+   29.288,
+   5.312,
    "Remove it from the old account, add it to the G M S A, and list it with set S P N."
   ],
   [
-   18.8,
-   1.988,
+   34.6,
+   2.138,
    "Then change the workload's identity."
   ],
   [
-   20.788,
-   6.8,
+   36.737,
+   6.338,
    "A G M S A logs on with a blank password, which Windows fills in, as Learn's Entra page says."
   ],
   [
-   27.587,
-   6.275,
+   43.075,
+   5.838,
    "For a Windows service, S C config sets the account, and the managed-account query must report true."
   ],
   [
-   33.862,
-   10.925,
+   48.913,
+   10.15,
    "A scheduled task gets a new principal with the password logon type, as Learn's assessment pages do it, and an I I S application pool gets identity type three with the blank password."
   ],
   [
-   44.788,
-   5.825,
+   59.062,
+   5.362,
    "The guide notes that Learn has no single page showing that last one end to end, so verify it."
   ],
   [
-   50.612,
-   7.487,
+   64.425,
+   7.812,
+   "If the old account is vaulted in CyberArk, take each switched service off its usages in the same change, and keep the account vaulted for the rollback."
+  ],
+  [
+   72.237,
+   7.0,
    "A6 is the thirty-day parallel run: test end to end, keep the old account enabled, and watch its logons stop."
   ],
   [
-   58.1,
-   8.9,
-   "A7 disables the old account and moves it to the holding organizational unit; Chapter 6 plans both as one step, and the pipeline runs it."
+   79.237,
+   8.3,
+   "A7 disables the old account and moves it to the holding organizational unit; Chapter 6 plans the two together, and the pipeline runs them."
   ],
   [
-   67.0,
-   6.5,
-   "Deletion comes only after ninety days disabled with no sign-in seen, through the decommission process."
+   87.537,
+   10.15,
+   "Deletion comes only after ninety days disabled with no sign-in seen, with its S P N and L D A P bind dependencies checked first, through the decommission process."
   ],
   [
-   73.5,
-   6.388,
+   97.688,
+   5.85,
    "To roll back, switch the workload back with the old password from the vault, and move the S P Ns back."
   ]
  ],
  "14": [
   [
-   0.05,
-   7.275,
+   0.1,
+   6.825,
    "Migration B moves the same kind of account to a delegated managed service account, on Windows Server 2025."
   ],
   [
-   7.325,
-   14.825,
+   6.875,
+   13.85,
    "A D M S A supersedes the old account: once the migration completes, the old password can't be used, its S P Ns, delegation and authentication policy move to the D M S A, and the old account is disabled."
   ],
   [
-   22.15,
-   2.45,
+   20.725,
+   2.362,
    "Check Microsoft Learn's limits first."
   ],
   [
-   24.6,
-   11.75,
+   23.087,
+   10.613,
    "At least one Windows Server 2025 domain controller, and every machine that uses the account updated to support D M S As; one that isn't fails once the old account is disabled."
   ],
   [
-   36.35,
-   8.2,
-   "You can't migrate an M S A or a G M S A to a D M S A, and unconstrained delegation stops working."
+   33.7,
+   11.375,
+   "You can't migrate an M S A or a G M S A to a D M S A, and unconstrained delegation stops working, as it does on a host where Credential Guard protects the D M S A."
   ],
   [
-   44.55,
-   5.6,
+   45.075,
+   10.625,
+   "And B0: since the 2026 R C 4 change, check that the old account has A E S keys; if not, change its password before the migration, never during it."
+  ],
+  [
+   55.7,
+   5.275,
    "Learn's minimum to create one is Domain Admins, Enterprise Admins or equivalent rights."
   ],
   [
-   50.15,
-   16.1,
-   "After the attack called BadSuccessor, where anyone who could create a D M S A could take over another account, the program is stricter: Domain Admins only, and the August 2025 update on every Windows Server 2025 domain controller."
+   60.975,
+   15.6,
+   "After the attack called BadSuccessor, where anyone who could create a D M S A could take over another account, the workbook recommends a stricter rule: Domain Admins only, and the August 2025 update on every Windows Server 2025 domain controller."
   ],
   [
-   66.25,
-   12.15,
+   76.575,
+   11.488,
    "B1 creates the D M S A. Learn's set-up page then sets a state attribute with a parameter the cmdlet doesn't have; for a migration, skip it, because starting the migration sets the state."
   ],
   [
-   78.4,
-   6.575,
+   88.062,
+   6.025,
    "B2 starts the migration, and on each host sets Learn's registry value and restarts the one service."
   ],
   [
-   84.975,
-   8.188,
+   94.088,
+   8.0,
    "B3: Learn says to wait at least two ticket lifetimes, equivalent to fourteen days, and recommends four, twenty-eight days."
   ],
   [
-   93.162,
-   8.613,
+   102.088,
+   8.312,
    "Delay if domain controllers are partitioned or replication is broken, and watch sites where replication takes longer than the ten-hour ticket renewal."
   ],
   [
-   101.775,
-   5.338,
-   "The program waits thirty days: that's its own choice, longer than Learn's twenty-eight."
+   110.4,
+   6.037,
+   "The workbook recommends thirty days, its parallel run for every conversion, which covers Learn's twenty-eight."
   ],
   [
-   107.112,
-   3.15,
+   116.438,
+   3.163,
    "Then complete it, and never delete the original account."
+  ],
+  [
+   119.6,
+   6.25,
+   "If the D M S A serves more than one device, add the others to its retrievers by hand after the migration."
   ]
  ],
  "15": [
   [
-   0.05,
-   8.7,
+   0.1,
+   8.537,
    "Migration C starts when the workload moves to Azure, or gains a call to Graph or an Azure A P I, and only for what it reaches with OAuth."
   ],
   [
-   8.75,
-   19.975,
+   8.588,
+   19.025,
    "Microsoft Learn's security best practices for application properties set the order: a managed identity whenever possible; where the app doesn't run on Azure, a platform that manages its own credentials, which is federation; otherwise a certificate from a trusted certificate authority, kept in a vault; and never a password credential."
   ],
   [
-   28.725,
-   9.825,
+   27.613,
+   9.438,
    "C1: a workload moving to Azure gets a user-assigned managed identity, created with the Azure C L I and given the narrowest role at the narrowest scope."
   ],
   [
-   38.55,
-   3.163,
+   37.05,
+   2.888,
    "It outlives its resources, so it needs an owner."
   ],
   [
-   41.712,
-   4.562,
+   39.938,
+   4.15,
    "C2: on an Arc-enabled server, use the server's own identity."
   ],
   [
-   46.275,
-   8.037,
+   44.087,
+   7.2,
    "Learn says only local administrators and one local group can request its tokens, so add the G M S A to that group."
   ],
   [
-   54.312,
-   7.088,
+   51.288,
+   6.175,
    "C3: on a host with no Arc agent, an app registration with a certificate, with two named owners."
   ],
   [
-   61.4,
-   8.75,
+   57.462,
+   8.438,
    "C4: for C I C D or another cloud, a federated credential, whose issuer, subject and audience must match exactly."
   ],
   [
-   70.15,
-   5.312,
+   65.9,
+   19.725,
+   "Each new identity carries the account's tags, in the service principal's tags and notes, or as Azure resource tags for a managed identity, until a tenant check confirms custom security attributes in G C C; and a user-assigned managed identity is named I D dash the app's short name, environment, region and a number."
+  ],
+  [
+   85.625,
+   5.662,
    "C5: after thirty days carrying traffic, retire what the cloud path replaced."
   ],
   [
-   75.463,
-   11.188,
+   91.287,
+   10.95,
    "Disable it, or, for a G M S A the workload no longer needs, record its retirement, and a person uninstalls it from its hosts before the decommission process deletes it."
   ],
   [
-   86.65,
-   2.712,
+   102.237,
+   2.425,
    "The code never uninstalls or deletes."
   ]
  ],
  "16": [
   [
-   0.05,
-   6.088,
+   0.1,
+   5.037,
    "One more move the guide covers, because mail breaks when an account becomes a G M S A."
   ],
   [
-   6.138,
-   6.138,
+   5.088,
+   5.438,
    "A G M S A has no mailbox and no password an S M T P client could type."
   ],
   [
-   12.275,
-   10.613,
+   10.525,
+   10.387,
    "And Microsoft Learn says basic-authentication S M T P submission to Exchange Online is scheduled for deprecation, so a stored mailbox password isn't the answer either."
   ],
   [
-   22.887,
-   1.875,
+   20.913,
+   2.062,
    "Choose by where the mail server is."
   ],
   [
-   24.762,
-   10.775,
+   22.975,
+   9.887,
    "On-premises Exchange: a dedicated receive connector that offers integrated Windows authentication, Kerberos, and Send As on a shared mailbox, never a person's."
   ],
   [
-   35.538,
-   1.0,
+   32.862,
+   0.988,
    "That's M1."
   ],
   [
-   36.538,
-   6.875,
+   33.85,
+   6.375,
    "A client that can't authenticate gets an anonymous relay limited to the workload's hosts' addresses, the weakest path."
   ],
   [
-   43.413,
-   1.038,
+   40.225,
+   1.075,
    "That's M2."
   ],
   [
-   44.45,
-   14.713,
+   41.3,
+   13.412,
    "Exchange Online: the workload sends through Microsoft Graph send mail as a workload identity, the app with a certificate from C3, or the Arc identity from C2, scoped to one shared mailbox with R B A C for Applications."
   ],
   [
-   59.163,
-   7.45,
+   54.712,
+   7.225,
    "Don't consent Mail dot Send in Entra I D: Learn says the two grants are a union, so an Entra grant removes the scope."
   ],
   [
-   66.612,
-   1.975,
+   61.938,
+   1.825,
    "Test the scope both ways."
   ],
   [
-   68.588,
-   11.938,
-   "In G C C, send mail runs on the worldwide Graph host, but Learn doesn't yet specify R B A C for Applications for government clouds, so test it in the tenant before relying on it."
+   63.763,
+   10.912,
+   "In G C C, send mail runs on the worldwide Graph host, but Learn doesn't yet specify R B A C for Applications in G C C, so test it in the tenant before relying on it."
   ],
   [
-   80.525,
-   3.212,
+   74.675,
+   2.962,
    "High Volume Email is listed for Worldwide only."
   ]
  ],
  "17": [
   [
-   0.05,
-   3.087,
+   0.1,
+   3.075,
    "The guide lists the dangers and the guard for each."
   ],
   [
-   3.138,
-   10.512,
+   3.125,
+   9.5,
    "Create a G M S A before the K D S root key replicates, and password retrieval fails on hosts that ask another domain controller: wait the ten hours."
   ],
   [
-   13.65,
-   7.225,
+   12.625,
+   6.4,
    "Create a second root key, and G M S As fail after their next password rotation: one key per forest."
   ],
   [
-   20.875,
-   9.338,
+   19.025,
+   8.438,
    "Leave an S P N on the old account, and Kerberos to the service fails or falls back to N T L M: move the S P Ns in the switch window."
   ],
   [
-   30.212,
-   6.213,
+   27.462,
+   5.812,
    "Switch a host that can't retrieve the password, and the service won't start: test every host first."
   ],
   [
-   36.425,
-   7.0,
+   33.275,
+   6.088,
    "Put a G M S A in a privileged group, and every host that retrieves its password holds that privilege."
   ],
   [
-   43.425,
-   9.275,
+   39.362,
+   9.15,
    "Complete a D M S A migration too early, or with a host not on Windows Server 2025, and the service fails on the hosts it hasn't learned."
   ],
   [
-   52.7,
-   3.85,
+   48.513,
+   3.75,
    "Delete the old account during the migration, and there's no way back."
   ],
   [
-   56.55,
-   6.025,
+   52.263,
+   5.7,
    "Put a client secret on the new app registration, and you have a password in a configuration file again."
   ],
   [
-   62.575,
-   13.275,
-   "Run a G M S A container on a host that isn't domain-joined, and Learn's pattern for it keeps a stored domain password again; the program allows domain-joined hosts only, and anything else needs a reviewed exception."
+   57.962,
+   12.637,
+   "Run a G M S A container on a host that isn't domain-joined, and Learn's pattern for it keeps a stored domain password again; the workbook recommends domain-joined hosts only, and anything else needs a reviewed exception."
   ],
   [
-   75.85,
-   7.612,
+   70.6,
+   8.075,
+   "Migrate an account with no A E S keys to a D M S A, and its tickets fail before the migration completes: check first."
+  ],
+  [
+   78.675,
+   10.562,
+   "Leave create-child rights on an O U in a domain with a Windows Server 2025 domain controller, and whoever holds them could create a D M S A and take over another account."
+  ],
+  [
+   89.237,
+   6.888,
    "And a G M S A left behind when Active Directory retires loses its credential with the last domain controller."
   ]
  ],
  "18": [
   [
-   0.05,
-   6.625,
+   0.1,
+   5.812,
    "In production, the same moves run as reviewed code, in the Non-Person Identity developer workbook."
   ],
   [
-   6.675,
-   5.463,
+   5.862,
+   4.775,
    "Chapter 12 runs the standard's checks, from the request to the ninety-day delete list."
   ],
   [
-   12.137,
-   3.0,
+   10.637,
+   2.812,
    "Chapter 3 records each account's disposition."
   ],
   [
-   15.137,
-   14.2,
+   13.45,
+   13.387,
    "Chapter 6 does Migration A as a plan: create the G M S A, wait for the host change and the thirty days, then disable the superseded account and move it to the holding organizational unit, and the pipeline runs it."
   ],
   [
-   29.337,
-   10.387,
+   26.837,
+   9.5,
    "It does Migration B as three planned actions, create, start and complete, with every limit Microsoft Learn sets checked first, and a Domain Admin runs them."
   ],
   [
-   39.725,
-   8.863,
+   36.337,
+   8.412,
    "Chapter 5 does Migration C, the identity and its credential, and tests a real token exchange, and Chapter 7 cuts its permissions."
   ],
   [
-   48.587,
-   5.662,
-   "Chapter 6 also keeps the island list and the reconciliation for what stays on Kerberos."
+   44.75,
+   11.25,
+   "Chapter 6 also keeps the island list and the reconciliation for what stays on Kerberos, and plans a new workload's G M S A, or a change to one, from the request pack's forms."
   ],
   [
-   54.25,
-   2.575,
+   56.0,
+   2.475,
    "What the code never does matters as much."
   ],
   [
-   56.825,
-   5.362,
+   58.475,
+   5.062,
    "It never runs a plan nobody approved, because each plan is sent only by its hash."
   ],
   [
-   62.188,
-   8.262,
+   63.538,
+   7.412,
    "And it never creates a K D S root key, never runs undo or reset, and never uninstalls or deletes an account."
   ],
   [
-   70.45,
-   9.7,
-   "To try it, take Modules 12 and 13 of the Non-Person Identity learning path: the migration, and the standard, on the kit's fixtures, with no tenant."
+   70.95,
+   14.738,
+   "To try it, take Modules 12, 13 and 15 of the Non-Person Identity learning path: the migration, the standard, and your first G M S A, the forest's setup and a new G M S A, on the kit's fixtures, with no tenant."
   ],
   [
-   80.15,
-   5.4,
+   85.688,
+   5.075,
    "Then Chapter 6's second lab, in a test domain, and the guide's checklist."
   ],
   [
-   85.55,
-   0.762,
+   90.763,
+   0.887,
    "Thank you."
   ]
  ]

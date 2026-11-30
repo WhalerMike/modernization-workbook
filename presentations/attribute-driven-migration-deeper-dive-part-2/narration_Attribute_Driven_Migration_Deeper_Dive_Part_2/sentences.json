@@ -236,43 +236,43 @@
  ],
  "6": [
   [
-   0.05,
-   4.287,
-   "Administrative units replace O U delegation, in three tiers."
+   0.1,
+   4.075,
+   "Administrative units take over O U delegation, in three tiers."
   ],
   [
-   4.338,
-   7.287,
+   4.125,
+   6.6,
    "Tier 1 is read-only visibility, and its reader roles can't be scoped to a unit, so they sit at tenant scope."
   ],
   [
-   11.625,
-   7.438,
+   10.725,
+   6.812,
    "Tier 2 is the department unit, whose rule lists the department's organization codes, the same roll-up its group uses."
   ],
   [
-   19.062,
-   6.088,
+   17.538,
+   5.763,
    "Tier 3 is the division unit, created on demand, reading the division code in slot 6."
   ],
   [
-   25.15,
-   8.012,
+   23.3,
+   7.287,
    "Scoped roles go to role-assignable groups whose members are eligible through pim, and each unit is created before the groups it holds."
   ],
   [
-   33.163,
-   2.825,
+   30.587,
+   2.438,
    "The decision you can't undo is restriction."
   ],
   [
-   35.987,
-   10.262,
+   33.025,
+   9.812,
    "Decide it before the unit exists, and default to no, because restriction takes members out of pim, entitlement management, Lifecycle Workflows and access reviews."
   ],
   [
-   46.25,
-   14.887,
+   42.837,
+   13.725,
    "VK-DG-07 reads two small files: one maps each unit to its group, and flags a unit whose rule doesn't match; the other records why a unit is restricted, and flags any restricted unit with no reason."
   ]
  ],
@@ -595,58 +595,58 @@
  ],
  "15": [
   [
-   0.05,
-   2.75,
+   0.1,
+   2.763,
    "The rest of Gate 6 is a short sequence."
   ],
   [
-   2.8,
-   6.463,
+   2.812,
+   6.138,
    "Measure coverage for every pilot card holder, and list the gaps by account, never by certificate value."
   ],
   [
-   9.262,
-   8.3,
-   "Name the writer: the card management system, not HR, because a reissued card changes the binding, while HR supplies the person."
+   8.95,
+   7.888,
+   "Name the writer: the card management system, not H R, because a reissued card changes the binding, while H R supplies the person."
   ],
   [
-   17.562,
-   1.875,
+   16.837,
+   1.825,
    "Decide the required affinity."
   ],
   [
-   19.438,
-   8.45,
-   "The tenant default is low, and sign-in is only as strong as the weakest binding allowed, so the program's position is high in production."
+   18.663,
+   7.6,
+   "The tenant default is low, and sign-in is only as strong as the weakest binding allowed, so the workbook recommends high in production."
   ],
   [
-   27.887,
-   5.487,
+   26.262,
+   5.425,
    "Pilot high affinity with a rule per issuer before you change the tenant, or people get locked out."
   ],
   [
-   33.375,
-   3.688,
+   31.688,
+   3.15,
    "Make the leaver remove the binding as well as revoke the card."
   ],
   [
-   37.062,
-   2.175,
+   34.837,
+   2.312,
    "And decide who writes it after A D."
   ],
   [
-   39.237,
-   8.012,
-   "The design is that the card system writes it through Graph at issuance, but that's unverified, and it's an open pilot in issue 130."
+   37.15,
+   8.588,
+   "The recommended design is that the card system writes it through Graph at issuance, but that's unverified, and it's an open pilot in issue 130."
   ],
   [
-   47.25,
-   9.838,
+   45.737,
+   8.925,
    "VK-piv-01 proves coverage: it lists pilot card holders with no value, or only low-affinity values, by account."
   ],
   [
-   57.087,
-   6.4,
+   54.663,
+   6.35,
    "It can't tell whether a value is a current card, so reconcile with the card system, and check the sign-in logs."
   ]
  ],

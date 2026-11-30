@@ -1,113 +1,125 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:06.626
+00:00:00.100 --> 00:00:06.258
 Migration A moves a user account to a
 G M S A, in Microsoft Learn's order:
 
 2
-00:00:06.626 --> 00:00:11.675
+00:00:06.258 --> 00:00:10.987
 K D S root key, create, install,
 switch, validate, retire.
 
 3
-00:00:11.675 --> 00:00:17.046
+00:00:10.987 --> 00:00:15.781
 A1: read the account with Get-A D User,
 its S P Ns, delegation and groups,
 
 4
-00:00:17.046 --> 00:00:22.613
+00:00:15.781 --> 00:00:20.801
 and on each host read the service's
 logon account with S C query config.
 
 5
-00:00:22.613 --> 00:00:26.388
+00:00:20.801 --> 00:00:24.438
 A2: the forest needs one K D S root key.
 
 6
-00:00:26.388 --> 00:00:30.995
+00:00:24.438 --> 00:00:28.608
+Get K D S Root Key returns the
+key itself, so run it only as the
+
+7
+00:00:28.608 --> 00:00:33.213
+admin who would create one, and Test
+K D S Root Key must return true.
+
+8
+00:00:33.213 --> 00:00:37.725
 If there's none, a Domain Admin or
 Enterprise Admin creates it once,
 
-7
-00:00:30.995 --> 00:00:35.091
+9
+00:00:37.725 --> 00:00:41.737
 and Learn's K D S page says
 domain controllers wait up to ten
 
-8
-00:00:35.091 --> 00:00:39.187
+10
+00:00:41.737 --> 00:00:45.749
 hours before they allow a G M S
 A, so the key replicates first.
 
-9
-00:00:39.187 --> 00:00:42.752
+11
+00:00:45.749 --> 00:00:48.871
 Learn offers a key backdated
 ten hours for a test domain
 
-10
-00:00:42.752 --> 00:00:46.238
+12
+00:00:48.871 --> 00:00:51.925
 with one domain controller;
 never use it in production.
 
-11
-00:00:46.238 --> 00:00:49.568
+13
+00:00:51.925 --> 00:00:54.904
 And Learn's containers
 page says more than one
 
-12
-00:00:49.568 --> 00:00:52.987
+14
+00:00:54.904 --> 00:00:57.962
 key makes G M S As fail
 after a password rotation.
 
-13
-00:00:52.987 --> 00:00:58.358
+15
+00:00:57.962 --> 00:01:03.084
 A3: create a group of the hosts, then
 the G M S A with A E S two-fifty-six,
 
-14
-00:00:58.358 --> 00:01:02.412
+16
+00:01:03.084 --> 00:01:06.950
 which Learn's overview
 says to always configure.
 
-15
-00:01:02.412 --> 00:01:07.330
+17
+00:01:06.950 --> 00:01:11.424
 Its name must be unique in the forest,
 and its password interval can be set
 
-16
-00:01:07.330 --> 00:01:12.001
+18
+00:01:11.424 --> 00:01:15.675
 only now; the standard sets the name,
 the O U and the one retriever group.
 
-17
-00:01:12.001 --> 00:01:14.316
-For a workload that holds no S P N,
-
-18
-00:01:14.316 --> 00:01:19.750
-the program's default is Learn's
-outbound-only variant; record that choice.
-
 19
-00:01:19.750 --> 00:01:25.303
-And the program creates G M S As under a
-delegated create right, which Learn allows,
+00:01:15.675 --> 00:01:20.532
+For a workload that holds no S P N, the
+workbook recommends Learn's outbound-only
 
 20
-00:01:25.303 --> 00:01:28.535
-not as a Domain Admin: the
-creator group holds it,
+00:01:20.532 --> 00:01:25.613
+variant, which removes inbound authentication
+it doesn't need; record that choice.
 
 21
-00:01:28.535 --> 00:01:30.938
-and the pipeline is its only member.
+00:01:25.613 --> 00:01:30.260
+And the workbook recommends creating G
+M S As under a delegated create right,
 
 22
-00:01:30.938 --> 00:01:35.401
+00:01:30.260 --> 00:01:33.212
+which Learn allows, rather
+than as a Domain Admin:
+
+23
+00:01:33.212 --> 00:01:36.975
+the creator group holds it, and
+the pipeline is its only member.
+
+24
+00:01:36.975 --> 00:01:41.225
 A4: after a restart, install
 it on each host and test it.
 
-23
-00:01:35.401 --> 00:01:40.200
+25
+00:01:41.225 --> 00:01:45.863
 Test-A D Service Account must return
 true on every host before you switch.
