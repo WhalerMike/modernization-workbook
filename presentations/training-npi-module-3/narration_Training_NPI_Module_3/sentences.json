@@ -491,110 +491,110 @@
  ],
  "7": [
   [
-   0.05,
-   1.212,
+   0.1,
+   1.488,
    "Three more pieces."
   ],
   [
-   1.262,
-   1.375,
+   1.538,
+   1.688,
    "First, the waves."
   ],
   [
-   2.638,
-   18.775,
+   3.225,
+   18.488,
    "Each wave's rollback is built from its members' targets: re-enable the legacy account and revert the application's configuration, and for a delegated managed service account, the undo command from Microsoft Learn's Setting up delegated Managed Service Accounts documentation, with the superseded account kept, never deleted."
   ],
   [
-   21.413,
-   5.45,
+   21.712,
+   5.35,
    "Second, decision D N P 4, on the Workload I D Premium license."
   ],
   [
-   26.863,
-   9.1,
+   27.062,
+   8.7,
    "Microsoft Learn's Conditional Access for workload identities documentation says it covers only single-tenant service principals registered in the tenant."
   ],
   [
-   35.962,
-   3.263,
+   35.763,
+   3.05,
    "Multitenant apps and managed identities aren't covered."
   ],
   [
-   39.225,
-   10.363,
-   "The program's position, which is design guidance, is to license the single-tenant service principals classified Tier 1, and the code counts who's eligible now and after conversion."
+   38.812,
+   9.912,
+   "The workbook recommends licensing the single-tenant service principals classified Tier 1, which is design guidance, and the code counts who's eligible now and after conversion."
   ],
   [
-   49.587,
-   1.1,
+   48.725,
+   1.2,
    "It buys nothing."
   ],
   [
-   50.688,
-   11.925,
+   49.925,
+   10.825,
    "Third, Gate 2 itself, the I S S O's: five criteria, each reported with its open findings, and the gate is met only when no finding of severity Finding is open."
   ]
  ],
  "10": [
   [
-   0.05,
-   2.938,
+   0.1,
+   2.575,
    "Step six prints each wave with its rollback."
   ],
   [
-   2.987,
-   10.6,
+   2.625,
+   9.675,
    "Wave 1 is Mail Automation, with a rollback owner, and its rollback re-enables the legacy credential, reverts the configuration and removes the federated credential."
   ],
   [
-   13.588,
-   7.425,
+   12.3,
+   6.95,
    "Wave 2 holds svc hrsync, svc intranet, a managed service account and Payroll Export."
   ],
   [
-   21.012,
-   6.987,
+   19.25,
+   6.55,
    "svc intranet is there because its owner re-platforms it to the group managed service account the matrix proposes."
   ],
   [
-   28.0,
-   2.487,
+   25.8,
+   2.288,
    "And the wave's rollback owner is empty."
   ],
   [
-   30.488,
-   3.65,
+   28.087,
+   3.212,
    "That's the N P I M A T oh eight finding."
   ],
   [
-   34.138,
-   11.137,
+   31.3,
+   10.537,
    "Notice the delegated managed account's rollback is the undo command from Microsoft Learn's delegated managed service account documentation, and the superseded account is kept, never deleted."
   ],
   [
-   45.275,
-   3.625,
+   41.837,
+   3.362,
    "Step seven reads the Workload I D Premium scope."
   ],
   [
-   48.9,
-   6.35,
+   45.2,
+   6.037,
    "Six single-tenant app registrations can be covered by Conditional Access today, and four after conversion."
   ],
   [
-   55.25,
-   7.75,
+   51.237,
+   7.287,
    "Payroll Export is one that leaves: its owner's decision moves it to a managed identity, and managed identities aren't covered."
   ],
   [
-   63.0,
-   4.0,
+   58.525,
+   3.4,
    "Step eight runs every test: five hundred eleven pass."
   ],
   [
-   67.0,
-   3.362,
+   61.925,
+   3.25,
    "Then delete the output, which names accounts and owners."
   ]
  ],

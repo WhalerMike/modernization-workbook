@@ -1,8 +1,3 @@
-training-gsa-module-5 — knowledge check: "in the program's position" becomes "in the workbook's recommendation" (slide and narration)
-training-npi-module-14 — WD-171 and WD-172 read as the workbook's recommendation: callout, rule line and two narration sentences
-training-npi-module-2 — D-NP2 is the orphan rule the workbook recommends ("Settled" callout becomes "Recommended"; objectives and narration)
-training-npi-module-3 — Workload ID Premium: "the program's position" becomes "the workbook recommends licensing" (narration)
-training-npi-module-9 — agents are checked against the workbook's recommended rules (welcome, intro and rules narration, intro slide)
 training-pa-module-5 — the two ways to use role-assignable groups with PIM for Groups are the workbook's recommendation (objectives and Unit 1 narration)
 training-xdr-module-5 — remediation levels: table header and narration say the workbook recommends, which the agency adopts or changes
 training-zta-module-2 — dedicated application for consent: "the program uses one" becomes "the workbook recommends one" (slide and narration)
