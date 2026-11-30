@@ -455,7 +455,7 @@ Rollback is defined before each phase. Pilot doesn't clean up: with Pilot Intune
   ], { label: "BUILT-IN DEFINITIONS (DEPLOY THE PREREQUISITE INITIATIVE FIRST) · CUSTOM PACKAGE REQUIREMENTS", pt: 11 });
   sources(s, "Sources: Book 05, Ch 09 \"Azure Policy and machine configuration,\" \"Moving server GPOs: adopt Microsoft's path\" (Microsoft Learn as footnoted there); Arc track guide, Step 4.");
   notes(s,
-`Servers have no Group Policy analytics: Microsoft publishes no tool that imports a GPO into machine configuration. What it publishes is a path, and the program adopts it rather than writing its own converter.
+`Servers have no Group Policy analytics: Microsoft publishes no tool that imports a GPO into machine configuration. What it publishes is a path, and the workbook recommends it rather than writing your own converter.
 
 Step one, audit beside Group Policy first. Microsoft's guidance is to let Group Policy keep enforcing while Azure Policy audits the same settings, then move enforcement over gradually, avoiding conflicting configurations. Two cautions come with it. Settings applied through Azure Policy don't appear in RSoP or gpresult, so the compliance reports become the record. And per-user settings, such as mapped drives, screensaver timeouts and MSI installs, stay with Group Policy, because Azure Policy isn't tied to user sign-in.
 
@@ -614,7 +614,7 @@ Measure coverage: for every pilot card holder, read certificateUserIds in Entra 
 
 Name the binding's writer: the card management system, not HR, because a reissued card changes the value. HR supplies the person: the record, the key and the joiner event.
 
-Decide the required affinity, D-AT6, which the CISO owns. The tenant's required affinity binding defaults to low, and with several bindings, sign-in is only as secure as the lowest-affinity one allowed. The program's position is high affinity in production. The options in the plan: high in production with a custom rule per issuer during the pilot; low until coverage is complete, with a dated end; or mixed by issuer.
+Decide the required affinity, D-AT6, which the CISO owns. The tenant's required affinity binding defaults to low, and with several bindings, sign-in is only as secure as the lowest-affinity one allowed. The workbook recommends high affinity in production. The options in the plan: high in production with a custom rule per issuer during the pilot; low until coverage is complete, with a dated end; or mixed by issuer.
 
 Pilot high affinity before changing the tenant, AT6.2. Switching the tenant to high affinity before every account's value is right locks people out. Use a custom rule on issuer or policy OID for the pilot cohort, raise the card's certificates from the single-factor default to multifactor with a binding rule, and require the phishing-resistant strength for CBA users.
 

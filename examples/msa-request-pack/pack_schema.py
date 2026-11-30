@@ -5,7 +5,7 @@ tests read the same column list, so the forms, the CSV and the checker can't dri
 
 Sources: the managed service account standard in the service accounts guide (WD-159 to WD-170,
 WD-173 naming and configuration, WD-174 enforcement, WD-175 tags) and Chapter 12's request import
-format. Everything here is program design, not a federal requirement. Every example is fictional.
+format. Everything here is the workbook's recommended design, not a federal requirement. Every example is fictional.
 Standard library only.
 """
 

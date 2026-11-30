@@ -1,6 +1,6 @@
 # Managed service account request pack
 
-> **Status: illustrative.** Forms, a CSV template and a checker, tested; every example is fictional. The rules are the program's managed service account standard (WD-159 to WD-175), which is program design, not a federal requirement.
+> **Status: illustrative.** Forms, a CSV template and a checker, tested; every example is fictional. The rules are the workbook's recommended managed service account standard (WD-159 to WD-175), which is the workbook's design, not a federal requirement; the agency adopts or changes it.
 
 ## What this pack is
 
@@ -96,7 +96,7 @@ Every account carries the same seven tags (WD-175): `SystemId`, `Owner1`, `Owner
 
 ## Propose it for production
 
-`proposal/` holds a neutral production proposal: the problem, the decided design (WD-123 to WD-176, and WD-185), the request flow, the lifecycle, the naming standard and its five enforcement layers, the rollout phases, the controls the evidence supports, the risks and guards, the prerequisites, open items and the decisions requested, with every agency value a placeholder. Run `day2-test-script.md` at work to collect the evidence (Part R reads production and changes nothing; Part T runs only in a test domain), then fill the placeholders with `proposal-prompts.md`. Rebuild with `python proposal/build_proposal.py` (needs python-docx and python-pptx); `--check` needs the standard library only.
+`proposal/` holds a neutral production proposal: the problem, the workbook's recommended design (WD-123 to WD-176, and WD-185), which the agency confirms or changes, the request flow, the lifecycle, the naming standard and its five enforcement layers, the rollout phases, the controls the evidence supports, the risks and guards, the prerequisites, open items and the decisions requested, with every agency value a placeholder. Run `day2-test-script.md` at work to collect the evidence (Part R reads production and changes nothing; Part T runs only in a test domain), then fill the placeholders with `proposal-prompts.md`. Rebuild with `python proposal/build_proposal.py` (needs python-docx and python-pptx); `--check` needs the standard library only.
 
 ## Where to store the filled requests
 

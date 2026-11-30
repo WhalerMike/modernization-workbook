@@ -50,7 +50,7 @@ function Get-XdrAsrReadiness {
     .SYNOPSIS
         For each ring and rule in the agency's ASR plan: the current stage, days in it, audit hits on the
         ring's devices and how many have no exclusion or decision, and the next stage with whether the rule
-        is ready for it. Audit needs the program's 30 days and no open hit; warn needs 14 days; a rule that
+        is ready for it. Audit needs the recommended 30 days and no open hit; warn needs 14 days; a rule that
         doesn't support warn goes from audit to block. A plan that puts such a rule in warn is an error.
     .EXAMPLE
         Get-XdrAsrReadiness -Plan $plan -Events $events -Inventory $inv -Register $reg -AsOf 2026-11-16T12:00:00Z

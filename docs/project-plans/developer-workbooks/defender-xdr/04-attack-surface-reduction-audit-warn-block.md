@@ -78,7 +78,7 @@ The readiness rules *(design guidance, from ES-005)*: a rule in audit is ready w
 
 ::: {.callout-important}
 ## Illustrative code
-Lab 1's estate is fictional and mid-rollout on purpose. Microsoft's own position is lighter than the program's: standard protection rules can go to block without extensive testing.[^xdr04-overview] The program runs all three stages; the kit enforces the program's stages, not Microsoft's minimum.
+Lab 1's estate is fictional and mid-rollout on purpose. Microsoft's own position is lighter than the workbook's recommendation: standard protection rules can go to block without extensive testing.[^xdr04-overview] The workbook recommends all three stages; the kit enforces those stages, not Microsoft's minimum.
 :::
 
 ## Lab 1: fixtures, no tenant

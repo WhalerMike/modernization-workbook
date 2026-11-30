@@ -57,7 +57,7 @@
   {
     "slide": 12,
     "title": "Gate 9: drift classes and the two comparisons",
-    "say": "Gate 9 keeps it all true, and without it everything slowly decays. It starts with the pilot, not after cut-over. First, the CISO decides severity and response times, decision D-AT8. Then two comparisons run on a schedule. On the left, HR against the directory: missing identities, stale access for people who've left, orphan accounts, attribute drift, unauthorized writes, credential drift and schema drift. The severities are the program's defaults, not an external standard. On the right, the unit and role registry against the tenant: unit rules that drifted, paused processing, role assignments nobody approved, and restriction mismatches. Each track's own reconciliation feeds the same findings queue. Expect a burst of high-severity findings in the first month. That's the measurement finally working, not the pipeline failing."
+    "say": "Gate 9 keeps it all true, and without it everything slowly decays. It starts with the pilot, not after cut-over. First, the CISO decides severity and response times, decision D-AT8. Then two comparisons run on a schedule. On the left, HR against the directory: missing identities, stale access for people who've left, orphan accounts, attribute drift, unauthorized writes, credential drift and schema drift. The severities are the workbook's recommended defaults, not an external standard. On the right, the unit and role registry against the tenant: unit rules that drifted, paused processing, role assignments nobody approved, and restriction mismatches. Each track's own reconciliation feeds the same findings queue. Expect a burst of high-severity findings in the first month. That's the measurement finally working, not the pipeline failing."
   },
   {
     "slide": 13,
@@ -77,7 +77,7 @@
   {
     "slide": 16,
     "title": "What the overview simplified",
-    "say": "One honest slide about what the overview made look simpler than it is. This is design guidance. First, a mover reaches more than groups. Access that came from a package or a direct assignment doesn't leave when a rule stops matching, and losing a licensed group can take a mailbox with it. That's why the review of what's left is a control. Second, hybrid lasts longer than planned. Retiring AD means clearing named dependencies, and the end state may be a dated Kerberos island, a program decision made at the start and revisited after rollout. An island with no end date goes to the authorizing official. Third, the numbers are proposals. Ninety-nine percent correlation is a starting point, not a federal requirement. Treat every threshold as a decision with an owner."
+    "say": "One honest slide about what the overview made look simpler than it is. This is design guidance. First, a mover reaches more than groups. Access that came from a package or a direct assignment doesn't leave when a rule stops matching, and losing a licensed group can take a mailbox with it. That's why the review of what's left is a control. Second, hybrid lasts longer than planned. Retiring AD means clearing named dependencies, and the end state may be a dated Kerberos island, a decision the agency makes at the start and revisits after rollout. An island with no end date goes to the authorizing official. Third, the numbers are proposals. Ninety-nine percent correlation is a starting point, not a federal requirement. Treat every threshold as a decision with an owner."
   },
   {
     "slide": 17,

@@ -408,7 +408,7 @@ section(M3);
   notes(s,
 `Gate 9 keeps the attributes true. Without it, everything slowly decays. It starts with the pilot, not after cut-over, and it's the plan's last gate.
 
-Step one is decision D-AT8: severity and response times, decided by the CISO. The plan's option is the program's classes with high severity closed in days and the rest on a dated plan, and possibly a stricter clock for unauthorized writes to the access slots. The severities on the slide are the program's defaults from Book 03, not an external standard.
+Step one is decision D-AT8: severity and response times, decided by the CISO. The plan's option is the program's classes with high severity closed in days and the rest on a dated plan, and possibly a stricter clock for unauthorized writes to the access slots. The severities on the slide are the workbook's recommended defaults from Book 03, not an external standard.
 
 Step two schedules two comparisons, plan task AT9.1. On the left, HR against the directory, Book 03's drift classes. Missing identity: an active HR record with no matching key. Stale access: the same key terminated in HR but enabled in the directory. Orphan account: an enabled account with no key. Attribute drift: a field-by-field comparison of the schema. Unauthorized write: an audit-log write to an HR-mastered attribute by anyone but the provisioning service. Credential drift: a valid PIV binding or certificate for a separated worker. And schema drift: a record that fails validation in the middleware. Expect a burst of high-severity findings in the first month; that's the measurement working.
 

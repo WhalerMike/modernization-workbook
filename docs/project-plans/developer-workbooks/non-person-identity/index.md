@@ -50,7 +50,7 @@ The target estate is Microsoft 365 GCC (Moderate) with commercial Azure, and an 
 | Dangers | What breaks in production, and the guard the code has for it |
 | Checklist | What a reviewer checks before the code ships |
 
-*Design guidance* in this workbook is marked as such: it is the workbook's recommendation, which the agency decides whether to adopt, not a vendor statement. Preview and beta features carry their stage wherever they appear.
+*Design guidance* in this workbook is marked as such: it is the workbook's recommendation, which the agency adopts or changes, not a vendor statement. Preview and beta features carry their stage wherever they appear.
 
 ## Chapters
 

@@ -1126,7 +1126,7 @@ The pattern to take away: every row names one writer. That's the same single-wri
 
 Microsoft Learn, October 29, 2026. By default the SAN Principal Name maps to userPrincipalName. The table is the binding policy: name and email fields, low affinity; subject and issuer-and-subject, also low, to certificateUserIds only; and subject key identifier, public-key hash and issuer-and-serial, high affinity. A note from the verification log: Microsoft's prose says three low-affinity mappings while its own table marks four; the guide and the chapters follow the table.
 
-High-affinity bindings use identifiers that can't be reused. The tenant's required affinity defaults to low, can be set to high or overridden by rules on issuer or policy OID, and when high applies the low bindings are dropped. With several bindings, CBA is only as secure as the lowest one. Setting the tenant to high before every user's value is right can lock users out. The program's position is high affinity in production.
+High-affinity bindings use identifiers that can't be reused. The tenant's required affinity defaults to low, can be set to high or overridden by rules on issuer or policy OID, and when high applies the low bindings are dropped. With several bindings, CBA is only as secure as the lowest one. Setting the tenant to high before every user's value is right can lock users out. The workbook recommends high affinity in production.
 
 And strength. The built-in phishing-resistant strength accepts multifactor CBA; the binding policy treats every certificate as single-factor by default, and issuer or OID rules raise PIV certificates to multifactor.`,
   `${G}, "PIV certificates as attributes": "Username binding," "Affinity," "Authentication strength"; verification log D6; Book 03, Chapter 09 — "Binding the PIV certificate to the Entra user"; Book 07, Chapter 06 — "Entra certificate-based authentication," "Username bindings and affinity."`);
@@ -1160,7 +1160,7 @@ It holds up to ten values of up to 1,024 characters, each unique in the tenant, 
 
 Where the binding comes from. HR supplies the person: the record, the key and the joiner event. The card management system supplies the binding, because a high-affinity value identifies one certificate and a reissue changes it. During hybrid it's written to altSecurityIdentities in AD, which strong certificate mapping also uses on domain controllers, and synced.
 
-After AD, the design is that the card management system writes the value through Graph at issuance. That's design guidance and unverified: an open pilot, workbook issue 130, asking which permission a workload needs and how the write behaves once source of authority has moved. Microsoft documents neither. Module 3 of this part puts all of this to work.`,
+After AD, the recommended design is that the card management system writes the value through Graph at issuance. That's design guidance and unverified: an open pilot, workbook issue 130, asking which permission a workload needs and how the write behaves once source of authority has moved. Microsoft documents neither. Module 3 of this part puts all of this to work.`,
   `${G}, "PIV certificates as attributes": "certificateUserIds," "Where the binding comes from"; verification log claims 70 and 74, "Could not verify"; Book 03, Chapter 09 — "Binding the PIV certificate," "The canonical leaver sequence"; Book 07, Chapter 06 — "Strong certificate mapping"; Chapter 07 — "AD CS chain into Entra ID."`);
 };
 

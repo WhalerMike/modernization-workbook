@@ -84,7 +84,7 @@ It writes `incidents.csv`, `findings.csv`, `by-severity.csv`, `summary.json`, `r
 
 ::: {.callout-important}
 ## Illustrative code
-The incident check reads; it never assigns, comments on or closes an incident. The guide's severity windows are the program's design, and the `VulnerabilitySeverityLevel` strings the exposure query filters on (`Critical`, `High`) are as the portal shows them; check them in the test tenant.
+The incident check reads; it never assigns, comments on or closes an incident. The guide's severity windows are the workbook's recommendation, which the agency adopts or changes, and the `VulnerabilitySeverityLevel` strings the exposure query filters on (`Critical`, `High`) are as the portal shows them; check them in the test tenant.
 :::
 
 ## Lab 1: fixtures, no tenant

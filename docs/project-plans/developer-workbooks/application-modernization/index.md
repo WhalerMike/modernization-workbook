@@ -68,7 +68,7 @@ There is no implementation guide for this topic, and none is needed: Book 18's C
 | Dangers | What breaks in production, and the guard the code has for it |
 | Checklist | What a reviewer checks before the code ships |
 
-*Design guidance* in this workbook is marked as such: it is the workbook's recommendation, which the agency decides whether to adopt, not a standard's.
+*Design guidance* in this workbook is marked as such: it is the workbook's recommendation, which the agency adopts or changes, not a standard's.
 
 ## Chapters
 

@@ -7,7 +7,7 @@ Neutral template from the Federal Modernization Workbook: every name below is a 
 ## The rules for today
 
 - **Part R first, and only reads.** Every Part R command is a `Get-` cmdlet, `Get-Acl` or `setspn -X`. Nothing writes to Active Directory, a host, SailPoint or ServiceNow.
-- **Part T only in a test domain.** The program sends every production write for a managed service account through the approved Chapter 06 plan, the smoke-test account included ([WD-168](https://whalermike.github.io/modernization-workbook/docs/about/decision-register.html#wd-168)). A "test OU" inside the production domain is still production: don't create anything there by hand today. If you have no test domain, stop after Part R; the proposal's Phase 0 asks for one.
+- **Part T only in a test domain.** The workbook recommends sending every production write for a managed service account through the approved Chapter 06 plan, the smoke-test account included, so that no production change goes unrecorded ([WD-168](https://whalermike.github.io/modernization-workbook/docs/about/decision-register.html#wd-168)). A "test OU" inside the production domain is still production: don't create anything there by hand today. If you have no test domain, stop after Part R; the proposal's Phase 0 asks for one.
 - **No secrets anywhere.** Don't run `Get-KdsRootKey` for this: it returns the root key's value as well as its ID. Step R1 reads the key's times only. Never paste a password, a key value or a token into Copilot, a ticket or an email.
 - **Microsoft Learn first.** Each command is Learn's; the service accounts guide's [A1 and A2](https://whalermike.github.io/modernization-workbook/docs/books/guides/service-account-migration.html#migration-a) and [Module 15](https://whalermike.github.io/modernization-workbook/docs/training/non-person-identity/15-your-first-gmsa.html) say why.
 
@@ -62,7 +62,7 @@ Done: C:\MsaDay2\2026-11-30T140501Z (summary.json holds every placeholder value;
 
 - R1 `one key` is what you want. `none found, or not readable by this account` means either no key or no read right: ask a Domain Admin to run R1's read (below) rather than `Get-KdsRootKey`. More than one key is a finding: Learn says gMSAs fail after a password rotation when a forest has more than one.
 - R2 decides the dMSA date: a dMSA needs at least one Windows Server 2025 domain controller the hosts can find, and every host that uses it on Windows Server 2025 ([Learn: dMSA FAQ](https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq)). With none, the proposal is gMSAs now.
-- R8 lists explicit rights only; inherited ones show on the OU they come from. Once a Windows Server 2025 domain controller exists, any holder could create a dMSA, which is why the program keeps that right to Domain Admins ([Who may create a dMSA](https://whalermike.github.io/modernization-workbook/docs/books/guides/service-account-migration.html#sam-dmsa-create-right)).
+- R8 lists explicit rights only; inherited ones show on the OU they come from. Once a Windows Server 2025 domain controller exists, any holder could create a dMSA, which is why the workbook recommends keeping that right with Domain Admins ([Who may create a dMSA](https://whalermike.github.io/modernization-workbook/docs/books/guides/service-account-migration.html#sam-dmsa-create-right)).
 
 R1's read alone, for a Domain Admin to run if your account can't read the key times:
 

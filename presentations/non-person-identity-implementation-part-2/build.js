@@ -116,7 +116,7 @@ G5, conversion, is done when converted identities authenticate without stored se
 
 G6, lifecycle, is done when the owner change, orphan, review and decommission paths run and leave records. VK-NPI-01, 02, 08 and 09 prove it; 09 is optional and preview. Rollback: reactivate the app registration or re-enable the service principal, and restore a deleted object within thirty days, then re-create its Conditional Access assignments, because a restore doesn't bring them back.
 
-Together they finish the track's done-when, which the guide takes from the companion guide's end state as design guidance: every service account and service principal has two named owners and a sponsor, a reason and a target, under decision WD-164; each is retired, re-platformed to a managed identity, gMSA or dMSA, made a certificate or federated-credential workload identity, or kept on Kerberos, the Kerberos island included, with an end date the authorizing official accepts, no later than program G5 or the island's end of life, under WD-165; none holds a password that never expires; and none is orphaned.`,
+Together they finish the track's done-when, which the guide takes from the companion guide's end state as design guidance: every service account and service principal has two named owners and a sponsor, a reason and a target, as WD-164 recommends; each is retired, re-platformed to a managed identity, gMSA or dMSA, made a certificate or federated-credential workload identity, or kept on Kerberos, the Kerberos island included, with an end date the authorizing official accepts, no later than program G5 or the island's end of life, under WD-165; none holds a password that never expires; and none is orphaned.`,
   `${IG}, "The path on one page"; "The track at a glance" — "Done when"; "Rollback"; "Validate (G4 Least privilege)," "Validate (G5 Conversion)," "Validate (G6 Lifecycle)."`);
 }
 endModule(S0);
@@ -330,7 +330,7 @@ Chapter 06 turns each Kerberos account's reviewed disposition into a plan: an MS
     c1 + 0.1, 0.4, 13);
   sources(s, "Sources: Service accounts guide, \"The managed service account standard\" (steps S1–S11); WD-162, 163, 166, 167; Developer workbook, Ch 06 (Lab 1, step 8), Ch 12; capture 06-9.");
   notes(s,
-`Every gMSA and dMSA the conversion creates follows the program's managed service account standard, from request to retirement. It's design guidance, settled in decisions WD-159 to WD-170, and the service accounts guide has it in full.
+`Every gMSA and dMSA the conversion creates follows the workbook's recommended managed service account standard, from request to retirement. It's design guidance, with its reasons and options in WD-159 to WD-170, and the service accounts guide has it in full.
 
 The request. The owner asks in the agency's system access management tool, its own front end to SailPoint. SailPoint approves it; the workbook's Chapter 12 then checks every field of the approved request against the standard before anything is created: the name, two owners and a federal-employee sponsor, the hosts' group, the SPNs, the risk tier.
 
@@ -419,7 +419,7 @@ Orphans. An application is orphaned when it has no named owner in the registry o
 
 Inactivity is a second orphan signal. Microsoft's service principal sign-in activity report gives the last time each service principal was used. The report is preview and its Graph API is beta. Workload ID Premium adds app health recommendations for unused and inactive workload identities.
 
-Owner reviews. App owners review their delegated and application permissions on a recurring cadence, quarterly by the program's standard. Microsoft recommends reviewing owners every few months and keeping at least two owners per app where possible. Each attestation covers four things: the owners are still valid, the permissions are still needed, unused credentials are removed, and the record matches. Privileged service principals also get G4's PIM access reviews. AD service accounts, gMSAs and dMSAs are certified by their two owners in a SailPoint certification campaign on the risk tier's cadence: quarterly for R1, twice a year for R2 and annually for R3, under WD-166; a revoke opens a ServiceNow task.`,
+Owner reviews. App owners review their delegated and application permissions on a recurring cadence, quarterly in the workbook's recommended standard. Microsoft recommends reviewing owners every few months and keeping at least two owners per app where possible. Each attestation covers four things: the owners are still valid, the permissions are still needed, unused credentials are removed, and the record matches. Privileged service principals also get G4's PIM access reviews. AD service accounts, gMSAs and dMSAs are certified by their two owners in a SailPoint certification campaign on the risk tier's cadence: quarterly for R1, twice a year for R2 and annually for R3, under WD-166; a revoke opens a ServiceNow task.`,
   `${IG}, Step 6 — "Owner change," "Orphans," "Access reviews of owners"; Book 04, Chapter 05 — "Ownership"; Chapter 06 — "Ownership changes and orphaned apps"; Book 17, Chapter 05 — "When the sponsor moves or leaves," "The orphaned agent."`);
 }
 

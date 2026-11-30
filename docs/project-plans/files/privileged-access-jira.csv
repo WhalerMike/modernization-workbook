@@ -66,7 +66,7 @@ If decided late: The pilot has no scope, and the program's Phase 2 PIM milestone
 Source: https://whalermike.github.io/modernization-workbook/docs/books/b00-orientation/06-the-project-portfolio.html#privileged-access-administrative-identity",fmw,fmw-privileged-access,fmw-id-d-a5,decision,owner-ciso,,2027-01-14,2027-01-13,24,,,,
 19,Task,9,D-A6 Access review cadence for privileged roles,"D-A6 · Decision · owner or approver: CISO
 Duration 0 working days · end of wk 2 · total float 62 d · predecessors: D-A1
-Options: Monthly for Tier 0 and quarterly for every other privileged role (the program's design); another organization-defined frequency, which AC-6(7) leaves to the agency
+Options: Monthly for Tier 0 and quarterly for every other privileged role (the workbook's recommendation); another organization-defined frequency, which AC-6(7) leaves to the agency
 If decided late: Reviews can't be scheduled, and the pilot gate's first-review criterion fails
 Source: https://whalermike.github.io/modernization-workbook/docs/books/b04-access/08-pim-self-request-with-approval.html#step-8-access-reviews-of-eligibility",fmw,fmw-privileged-access,fmw-id-d-a6,decision,owner-ciso,,2027-01-14,2027-01-13,32,,,,
 20,Task,9,A1.6 Role settings for every tier written as code from Appendix B and reviewed,"A1.6 · Task · owner or approver: Identity engineering

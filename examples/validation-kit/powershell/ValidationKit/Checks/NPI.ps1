@@ -314,7 +314,7 @@ function Invoke-VkNpi06 {
     .SYNOPSIS
         Implements VK-NPI-06: lists AD service accounts that are user objects rather than gMSAs or
         dMSAs, flagging passwords that never expire, passwords older than MaxPasswordAgeDays, and SPNs;
-        and checks each gMSA and dMSA against the program's standard (WD-159, WD-160, WD-161).
+        and checks each gMSA and dMSA against the workbook's recommended standard (WD-159, WD-160, WD-161), or the agency's version of it.
     .EXAMPLE
         # In fixture mode it reads adServiceAccounts.json; live, it reads AD unless -SkipAD.
         $ctx = Get-VkRunContext -FixturePath .\tests\fixtures\fail -AsOf '2026-10-29T00:00:00Z'

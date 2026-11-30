@@ -77,7 +77,7 @@
       "doc": "https://learn.microsoft.com/azure/templates/microsoft.aadiam/diagnosticsettings", "verified": true, "verifiedBy": "docs/books/b12-security-operations/_verification/03-identity-telemetry.md (row 25)", "fixture": "diagnostic-settings.json" },
     { "id": "law-query", "area": ["traffic", "compliant-network", "tenant-restrictions", "private-access", "internet-access", "tls", "telemetry"], "method": "QUERY", "tool": "az", "beta": false,
       "uri": "az monitor log-analytics query --workspace {workspaceGuid} --analytics-query {kql}",
-      "permissions": ["Read access to the workspace; Log Analytics Reader is the program's choice (design guidance)"], "roles": ["Log Analytics Reader"],
+      "permissions": ["Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance)"], "roles": ["Log Analytics Reader"],
       "doc": "https://learn.microsoft.com/cli/azure/monitor/log-analytics", "verified": true, "verifiedBy": "docs/books/guides/_verification/azure-security-implementation.md (row 70)", "fixture": "queries.json", "key": "query",
       "note": "An Azure CLI extension command; --workspace takes the workspace's GUID. The queries are the guide's, in config/queries.json." },
 

@@ -185,13 +185,13 @@ A step that ends in `Out-String -Width 250` prints its table at full width, as s
    Expected output:
 
    ```text
-   Call                    Method Permission                                                                                    Beta Verified
-   ----                    ------ ----------                                                                                    ---- --------
-   connector-groups        GET    Directory.ReadWrite.All                                                                       True     True
-   connector-group-members GET    Directory.ReadWrite.All                                                                       True     True
-   ca-policies             GET    Policy.Read.All                                                                              False     True
-   private-apps            GET    Application.Read.All                                                                          True    False
-   law-query               QUERY  Read access to the workspace; Log Analytics Reader is the program's choice (design guidance) False     True
+   Call                    Method Permission                                                                                             Beta Verified
+   ----                    ------ ----------                                                                                             ---- --------
+   connector-groups        GET    Directory.ReadWrite.All                                                                                True     True
+   connector-group-members GET    Directory.ReadWrite.All                                                                                True     True
+   ca-policies             GET    Policy.Read.All                                                                                       False     True
+   private-apps            GET    Application.Read.All                                                                                   True    False
+   law-query               QUERY  Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance) False     True
    ```
 
 2. **Collect the pilot tenant:**
@@ -221,7 +221,7 @@ A step that ends in `Out-String -Width 250` prints its table at full width, as s
    filtering-policies       GET     True  True      NetworkAccess.Read.All
    filtering-profiles       GET     True  True      NetworkAccess.Read.All
    forwarding-profiles      GET     True  True      NetworkAccess.Read.All
-   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the program's choice (design guidance)
+   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance)
    licenses                 GET     False True      LicenseAssignment.Read.All
    named-locations          GET     True  True      Policy.Read.All
    private-apps             GET     True  False     Application.Read.All
@@ -316,7 +316,7 @@ A step that ends in `Out-String -Width 250` prints its table at full width, as s
    MAN-ASSIGN Manual      Portal: Global Secure Access > Connect > Traffic forwarding > m365 profile > User and group assignments: add 22222222-2222-4222-8222-222222222201 (no Graph request on the pages read)
    MAN-ASSIGN Manual      Portal: Global Secure Access > Connect > Traffic forwarding > private profile > User and group assignments: add 22222222-2222-4222-8222-222222222201 (no Graph request on the pages read)
 
-   Plan SHA-256: 2777f111aa45294f53dba4390a5a0764ec78b412ab9a2accb04f7d46707bf224
+   Plan SHA-256: a9eb6cb49ae9938fda0bfbf1d743faa3ba513126881b91e45f722f645fd5bfbe
    Dry run: nothing changed.
    {
      "operator": "AND",
@@ -359,7 +359,7 @@ A step that ends in `Out-String -Width 250` prints its table at full width, as s
    filtering-policies       GET     True  True      NetworkAccess.Read.All
    filtering-profiles       GET     True  True      NetworkAccess.Read.All
    forwarding-profiles      GET     True  True      NetworkAccess.Read.All
-   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the program's choice (design guidance)
+   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance)
    licenses                 GET     False True      LicenseAssignment.Read.All
    named-locations          GET     True  True      Policy.Read.All
    private-apps             GET     True  False     Application.Read.All

@@ -34,7 +34,7 @@ Before the stages, a short primer, because every later slide leans on it. In AD,
 
 ## Slide 9 — The attributes you know, side by side
 
-These are the attributes your team already knows, and what each becomes. distinguishedName comes across, but never use it for policy, because it's the placement we're leaving. Rules can't read manager or employeeType, which is why the program keeps coded copies. The disabled bit becomes accountEnabled, and every access rule should require it. And two have no attribute at all: Kerberos service principal names stay in AD until the workloads move, and admin count gives way to roles and PIM. So where do the values live?
+These are the attributes your team already knows, and what each becomes. distinguishedName comes across, but never use it for policy, because it's the placement we're leaving. Rules can't read manager or employeeType, which is why the schema carries coded copies. The disabled bit becomes accountEnabled, and every access rule should require it. And two have no attribute at all: Kerberos service principal names stay in AD until the workloads move, and admin count gives way to roles and PIM. So where do the values live?
 
 ## Slide 10 — Attribute stores and who can read them
 

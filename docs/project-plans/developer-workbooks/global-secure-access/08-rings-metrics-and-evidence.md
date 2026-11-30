@@ -211,7 +211,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/global-secure-access-code/
    filtering-policies       GET     True  True      NetworkAccess.Read.All
    filtering-profiles       GET     True  True      NetworkAccess.Read.All
    forwarding-profiles      GET     True  True      NetworkAccess.Read.All
-   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the program's choice (design guidance)
+   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance)
    licenses                 GET     False True      LicenseAssignment.Read.All
    named-locations          GET     True  True      Policy.Read.All
    private-apps             GET     True  False     Application.Read.All
@@ -316,7 +316,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/global-secure-access-code/
    filtering-policies       GET     True  True      NetworkAccess.Read.All
    filtering-profiles       GET     True  True      NetworkAccess.Read.All
    forwarding-profiles      GET     True  True      NetworkAccess.Read.All
-   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the program's choice (design guidance)
+   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance)
    licenses                 GET     False True      LicenseAssignment.Read.All
    named-locations          GET     True  True      Policy.Read.All
    private-apps             GET     True  False     Application.Read.All
@@ -373,7 +373,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/global-secure-access-code/
    MAN-GROUPS Manual      Portal: remove the ring's groups from the traffic profiles' user and group assignments
    MAN-VPN    Manual      Agency change: restore the VPN route for the affected applications
 
-   Plan SHA-256: 1c2f708df47c2d09602aab1df81b0e7ed12615a18465f0fa6448e446d69fd897
+   Plan SHA-256: ea01da1dc06a82df8cd9980c770d0a73d8373398b7786bb37c49af66b051f940
    Dry run: nothing changed.
    ```
 

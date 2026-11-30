@@ -74,7 +74,7 @@ Three decisions settle it. [WD-181](../../../about/decision-register.md#wd-181):
 
 Chapter 06 is built differently: it is a runbook, so it has no labs. Its outputs from fixture mode are dated, and its live results are written as expectations.
 
-*Design guidance* in this workbook is marked as such: it is the workbook's recommendation, which the agency decides whether to adopt, not a vendor's statement. Where a vendor's documentation didn't settle a fact, the chapter says *not yet specified* and its verification log lists it.
+*Design guidance* in this workbook is marked as such: it is the workbook's recommendation, which the agency adopts or changes, not a vendor's statement. Where a vendor's documentation didn't settle a fact, the chapter says *not yet specified* and its verification log lists it.
 
 ## Chapters
 

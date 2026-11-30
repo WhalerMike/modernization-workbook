@@ -51,7 +51,7 @@ The target estate is Microsoft 365 GCC (Moderate) with commercial Azure: GCC pai
 | Dangers | What breaks in production, and the guard the code has for it |
 | Checklist | What a reviewer checks before the code ships |
 
-*Design guidance* marks the program's own positions. Every rule the kit reports names its source in [`config/rules.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/azure-security/config/rules.json): a Learn statement, with the guide's footnote key, or design guidance.
+*Design guidance* marks the workbook's own recommendations, which the agency adopts or changes. Every rule the kit reports names its source in [`config/rules.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/azure-security/config/rules.json): a Learn statement, with the guide's footnote key, or design guidance.
 
 ## Chapters
 

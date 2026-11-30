@@ -1,6 +1,6 @@
 ---
 title: "Chapter 05 — Rights Management and Message Encryption"
-description: "The protection side of the export against the plan: the Rights Management service enabled, the super user feature off at rest with no standing super users, the IRM and message encryption settings the program chose, each mail flow rule in the state and mode its stage says with the template it applies, and co-authoring on encrypted files. The super user feature is the one check that can't wait for the monthly run. Labs against fixtures and a test tenant."
+description: "The protection side of the export against the plan: the Rights Management service enabled, the super user feature off at rest with no standing super users, the IRM and message encryption settings the plan names, each mail flow rule in the state and mode its stage says with the template it applies, and co-authoring on encrypted files. The super user feature is the one check that can't wait for the monthly run. Labs against fixtures and a test tenant."
 doc-type: workbook-chapter
 audience: [Technical]
 family: dw-information-protection
