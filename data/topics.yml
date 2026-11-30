@@ -28,6 +28,10 @@
 #                        lists belongs too. A page that belongs shows the topic under its title.
 #   not_members          Globs taken back out of members, for a page inside a members glob that
 #                        another hub holds instead.
+#   start                Optional "start here" block shown before Understand: a heading, an intro,
+#                        routes (each a title, an optional intro and pages in reading order, as
+#                        {page, note, label} entries; label shortens a page's title) and videos (ids) to watch first. It only links pages;
+#                        it doesn't make them members.
 #   gaps                 For each column of the Topics page the topic has nothing in (book, plan,
 #                        guide, workbook, path, labs, videos, code): "Needed: ..." for a gap readers
 #                        need, or "Not needed, because ...". The test fails on a missing or stale one.
@@ -47,6 +51,63 @@ topics:
       identities (applications, service principals and managed identities) and AI agent
       identities: finding every one, giving it owners and a sponsor, deciding its target,
       setting its credential rules, cutting its privilege, migrating it and keeping the evidence.
+    start:
+      heading: "gMSAs: start here"
+      intro: >-
+        Most of the pages below cover every kind of non-person identity. For group managed service
+        accounts (gMSAs), pick the route that matches the job and read its pages in order. In this
+        workbook a *managed service account* means a gMSA or a Windows Server 2025 delegated managed
+        service account (dMSA); Microsoft's older standalone managed service account is called an
+        *sMSA* here, and the decision path replaces one with a gMSA.
+      routes:
+        - title: Create a new gMSA for a new workload
+          intro: The forest needs a one-time setup first (the KDS root key and its 10-hour wait, the OUs and the creator group); after that, a new gMSA is a request.
+          pages:
+            - page: docs/training/non-person-identity/15-your-first-gmsa.md
+              note: Start here. The one-time forest setup and a first gMSA, with a lab on fixtures and one on a test domain.
+            - page: docs/books/guides/service-account-migration.md#msa-standard-setup
+              label: "Service accounts guide: set it up once"
+              note: The same one-time setup as the reference, with each command's source.
+            - page: docs/books/guides/service-account-migration.md#msa-standard-new-gmsa
+              label: "Service accounts guide: a new gMSA for a new workload"
+              note: A gMSA for a workload that replaces no account.
+            - page: docs/books/guides/msa-request-pack.md
+              note: The request form and the checker to run before you submit it.
+        - title: Move an existing service account to a gMSA or dMSA
+          intro: For a user account used as a service, or an sMSA, that a workload already runs as.
+          pages:
+            - page: docs/books/guides/service-account-migration.md#decision-path
+              label: "Service accounts guide: the decision path"
+              note: Decide the target first; not every account should become a gMSA.
+            - page: docs/training/non-person-identity/08-gmsa-dmsa-and-the-kerberos-island.md
+              note: The conversion as the kit runs it, gated and planned.
+            - page: docs/training/non-person-identity/12-service-account-migration.md
+              note: The same migrations by hand, so you can see what the kit does.
+            - page: docs/books/guides/service-account-migration.md#migration-a
+              label: "Service accounts guide: Migration A"
+              note: The reference for a user account to a gMSA, step by step with Learn's commands. Migration B is the dMSA.
+            - page: docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md
+              note: The kit's code for the conversion, for developers.
+        - title: Run the managed service account standard
+          intro: For the people who request, approve, create, attest and retire managed service accounts.
+          pages:
+            - page: docs/training/non-person-identity/13-the-managed-service-account-standard.md
+              note: Start here. Who does what, the settings, and the steps from request to retirement.
+            - page: docs/books/guides/service-account-migration.md#msa-standard
+              label: "Service accounts guide: the managed service account standard"
+              note: The standard in full, with its settings and how SailPoint and ServiceNow enforce it.
+            - page: docs/books/guides/msa-request-pack.md
+              note: The forms, the checker, the tags and the names.
+            - page: docs/project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md
+              note: The kit's code that runs the standard's checks, for developers.
+            - page: docs/books/guides/snow-sailpoint-vendor-setup.md#part-d
+              label: "Vendor setup guide, Part D: the managed service account request"
+              note: Each SailPoint and ServiceNow screen the request passes through.
+      videos_intro: "Three videos cover the ground; the others under [Watch](#watch) go deeper:"
+      videos:
+        - Guide_Service_Account_Migration_Narrated
+        - Training_NPI_Module_15_Narrated
+        - DW_NPI_12_MSA_Standard_Narrated
     sections:
       understand:
         - page: docs/books/b02-identity/08-assessing-the-forest.md

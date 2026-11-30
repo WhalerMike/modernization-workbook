@@ -20,7 +20,7 @@ last-reviewed: 2026-11-28
 
 ## Introduction (3 minutes)
 
-Module 12 moved one account by hand. This module is about every account after that: how a gMSA is asked for, approved, created, watched, attested and retired the same way each time, with the same evidence. The standard is the workbook's recommendation: an agency adopts it, or changes it, as its own. It splits the work three ways. SailPoint approves, reached through the agency's system access management tool. ServiceNow records the change and the findings. Microsoft's tools create and enforce: Active Directory PowerShell through Chapter 06's approved plan, Group Policy, Defender for Identity and, when the workload moves, Microsoft Entra.
+Module 12 moved one account by hand. This module is about every account after that. *Managed service account* here means a group managed service account (gMSA) or a delegated managed service account (dMSA), not Microsoft's older standalone managed service account, which the workbook calls an *sMSA*. This module covers how a gMSA is asked for, approved, created, watched, attested and retired the same way each time, with the same evidence. The standard is the workbook's recommendation: an agency adopts it, or changes it, as its own. It splits the work three ways. SailPoint approves, reached through the agency's system access management tool. ServiceNow records the change and the findings. Microsoft's tools create and enforce: Active Directory PowerShell through Chapter 06's approved plan, Group Policy, Defender for Identity and, when the workload moves, Microsoft Entra.
 
 Take it after Modules 8 and 12.
 

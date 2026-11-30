@@ -28,6 +28,10 @@ What the request pack holds and the one-way split between this public workbook a
 ::: {.callout-important}
 ## A recommended design, with fictional examples
 The rules are the [managed service account standard](service-account-migration.md#msa-standard) in the service accounts guide, the workbook's recommended standard, with the reasons and options for each rule in [WD-159 to WD-175](../../about/decision-register.md#wd-159). They are the workbook's recommendations, not federal requirements: an agency adopts them, or changes them, as its own, and the [decision papers](#decision-paper) put the main ones to its working group. Every example in the pack is invented and set at contoso.example.
+
+Each section below starts with its status. **Workbook standard**: the workbook owner has decided it as the workbook's recommendation, under the decision named. **For the agency to decide**: material for the agency's own approval. **Example only**: invented, to show the shape. **On hold**, **not yet tested** and **open**: what the workbook can't yet confirm.
+
+*Managed service account* here means a group managed service account (gMSA) or a Windows Server 2025 delegated managed service account (dMSA), never Microsoft's older standalone managed service account, which this workbook calls an *sMSA*.
 :::
 
 ## Download
@@ -44,6 +48,8 @@ The rules are the [managed service account standard](service-account-migration.m
 
 ## Which form, and where it goes
 
+**Status: workbook standard** ([WD-162](../../about/decision-register.md#wd-162), [WD-163](../../about/decision-register.md#wd-163)).
+
 | You want to | Form | Then |
 |---|---|---|
 | A new account for a new workload | `01-new-account-request.docx`, and a row in the CSV with `RequestKind` `New` | The request goes to SailPoint, through the agency's system access management tool; its form and pre-approval workflow apply the same checks as the checker ([how it's enforced](service-account-migration.md#msa-standard-enforcement)) |
@@ -57,6 +63,8 @@ The rules are the [managed service account standard](service-account-migration.m
 : The forms {.striped .hover}
 
 ### Changes, and who runs each {#changes}
+
+**Status: workbook standard** ([WD-185](../../about/decision-register.md#wd-185)).
 
 A change request changes one thing on an account that already exists. Its CSV row is the account as it will be after the change: `Hosts` and `Spns` are the full lists after it, and `ChangeItems` names what's added or removed. Chapter 12 checks it, and [Chapter 06](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#a-change-to-an-existing-account)'s `New-NpiKrbChangePlan` reads the account in AD, refuses a request that doesn't match it, and plans the change under the same rule as every other write: a reviewer approves the plan's SHA-256, and the write carries the SailPoint request and the ServiceNow change *(design guidance)*.
 
@@ -74,6 +82,8 @@ A change request changes one thing on an account that already exists. Its CSV ro
 For a gMSA, the pipeline's own gMSA, `gmsa-msapipe`, sends these writes from the approved plan (`-RunAs Pipeline`). [WD-185](../../about/decision-register.md#wd-185) gives it three rights, each scoped to objects that hold only application managed service accounts or their retriever groups, never its own account or group, which sit in the Tier 0 OU ([WD-187](../../about/decision-register.md#wd-187)): write of `member` on the groups in a retriever-group OU that holds only `DL-gMSA-<app>-Hosts` groups, and write of `servicePrincipalName` and of `description` on the gMSAs in the service-account OU. The SPN right is the property write, because Learn's *Validated write to service principal name* covers only SPNs that match the account's DNS host name,[^mrp-validated-spn] which a service's SPN doesn't. The service accounts guide's [Set it up once](service-account-migration.md#msa-standard-setup), step 5, delegates them. A dMSA's changes stay with a person, signed in with each right (`-RunAs Person`, [WD-163](../../about/decision-register.md#wd-163)).
 
 ## Fill in and check a request
+
+**Status: workbook standard** ([WD-173](../../about/decision-register.md#wd-173)); the example rows are **example only**.
 
 1. Copy `request_template.csv` and add one row per request. The column list and the rules are in `copilot-prompts.md`; the twelve rows in `examples.csv` show a new IIS application pool, a payroll service with an SPN, a SQL Server engine and Agent pair with role suffixes, a dMSA migration, and one change of each type to those accounts.
 2. Copy `standard.json` and put your domain and OUs in it.
@@ -107,6 +117,8 @@ For a gMSA, the pipeline's own gMSA, `gmsa-msapipe`, sends these writes from the
 The checker runs [Chapter 12](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md)'s request check, NPI-STD-03 to -09, the same check SailPoint's pre-approval workflow runs. The approval and the change record (NPI-STD-01 and -02) don't exist before submission, so it skips them. Its own checks are MSA-REQ-01 to -08: `Migrate` without `Supersedes`, a role that doesn't fit the workload, the same person as both owners, `KeepKerberos` with no end date, a new dMSA, a tag that can't be written, a `Change` row with no known `ChangeType` (or a change type on another row), and change items that don't fit the row (an added host missing from `Hosts`, a removed SPN still in `Spns`, an SPN not in Learn's form, items on a tier change, an end date on an account that isn't kept on Kerberos). When a name breaks the standard (NPI-STD-03), the finding ends with the name the [suggester](#names-suggester) builds from the same fields, for example `expected name gmsa-payroll$`. It writes nothing to any system.
 
 ## Tags: one set, from AD to Entra {#tags}
+
+**Status: workbook standard** ([WD-175](../../about/decision-register.md#wd-175)); the Entra side is **on hold** until custom security attributes are confirmed in GCC ([WD-176](../../about/decision-register.md#wd-176)).
 
 Every account carries the same seven tags, from the day it's created to the day it moves to Entra ([WD-175](../../about/decision-register.md#wd-175)):
 
@@ -167,6 +179,8 @@ The [Non-Person Identity guide's Step 1f](non-person-identity-implementation.md#
 
 ## Names that line up with Entra {#names}
 
+**Status: workbook standard** ([WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173), [WD-175](../../about/decision-register.md#wd-175)).
+
 Entra has no naming policy for app registrations, service principals or managed identities: its naming policy covers Microsoft 365 groups ([Book 04, Chapter 09](../b04-access/09-access-governance.md#microsoft-365-group-naming-policy)). Learn's governance page for Entra service accounts says to create a naming convention so they can be searched, sorted and filtered.[^mrp-govern] Azure's Cloud Adoption Framework names a user-assigned managed identity `id-<app>-<environment>-<region>-<###>`, and says to put only what stays constant in a name and the rest in tags.[^mrp-caf]
 
 So the workbook recommends one short name for a system everywhere *(design guidance, [WD-175](../../about/decision-register.md#wd-175))*:
@@ -182,6 +196,8 @@ So the workbook recommends one short name for a system everywhere *(design guida
 The AD name doesn't carry the environment or the region: 15 characters leave no room, and the forest already says which environment an account is in. The tags carry them.
 
 ## Suggest the names {#names-suggester}
+
+**Status: workbook standard**: the suggester applies [WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173).
 
 `Get-MsaNameSuggestion.ps1` builds every name the standard sets for an account from a system's fields, so an owner doesn't have to know the rules to get them right: the account ([WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173)), its DNS host name, its retriever group ([WD-160](../../about/decision-register.md#wd-160)), the SPNs for its hosts and service classes, the Entra managed identity it will move to and its seven tags ([WD-175](../../about/decision-register.md#wd-175)). It runs in Windows PowerShell 5.1 and PowerShell 7 and prints the same text in both. It reads nothing but its parameters and `standard.json`, unless you add `-CheckForest`.
 
@@ -254,6 +270,8 @@ Forest           2 clash(es)
 
 ### SailPoint calling the same rules {#sailpoint-rules}
 
+**Status: workbook standard** ([WD-174](../../about/decision-register.md#wd-174)); **not yet tested** in a SailPoint tenant.
+
 SailPoint can't run the suggester itself, but it can apply the same rules at the two points [WD-174](../../about/decision-register.md#wd-174) sets, so the form, the workflow and the owner's own check agree *(design guidance)*:
 
 1. **The request form.** SailPoint's forms mark fields required, set a maximum length, check a regular expression with its own error message, and show or hide fields by condition.[^mrp-sp-forms] Give the app short name `^[a-z][a-z0-9]*$` and a maximum of 10 characters (15 less `gmsa-`). Make the role, the account type, the environment, the tier, the Entra target and the change type lists to pick from, with the values in `pack_schema.py`, and show the host and SPN item fields only for the change types that use them. The form can't check a short name and a role together against the 15 characters, or a clash in the forest; the workflow does.
@@ -262,6 +280,8 @@ SailPoint can't run the suggester itself, but it can apply the same rules at the
 The service isn't built yet (WD-174), so it has no interface to document here, and the pages read don't say which field names the trigger passes for a form's values: *not yet specified*. Build the service so it calls the pack's scripts rather than copying their rules, and the rules stay in one place. The screens for the form, the approvals and the trigger subscription, and what SailPoint's pages do and don't confirm about the trigger and the HTTP Request action's credentials in a FedRAMP tenant, are in [Part D of the vendor setup guide](snow-sailpoint-vendor-setup.md#part-d).
 
 ## Proposing it for production {#production-proposal}
+
+**Status: for the agency to decide.**
 
 The pack's `proposal/` folder is a neutral proposal to take the recommended standard into production, for the authorizing official and the change advisory board, with a technical appendix for engineers. It restates nothing new: each part summarizes and links the page that holds it.
 
@@ -278,6 +298,8 @@ It proposes gMSAs now and dMSAs once the domain controllers reach Windows Server
 
 ### A decision paper for the agency's working group {#decision-paper}
 
+**Status: for the agency to decide.**
+
 The proposal presents the design as the agency's, ready for approval. The workbook's design is a recommendation, so before the proposal the agency's working group decides it for itself. The pack's `decision-paper/` folder is a stand-alone paper for that meeting: it assumes the reader hasn't read the workbook, cites only Microsoft Learn and Akamai's BadSuccessor research, and uses its own example names. It puts six questions to the group, each with options, a recommendation and a record to fill in: whether the automation makes account changes itself, with three narrow rights; where the automation's own account and other Tier 0 accounts live, so its rights can't reach them; one host group per gMSA; who changes a dMSA; who deletes an account; and what name a new account gets when the standard name is taken. It ends with a decision tree, the steps to put it in place, a record of decisions and a glossary. It suggests no waiting period before a delete: the agency fills that in (the workbook recommends 90 days, the same as Defender for Identity's stale service account assessment, [WD-167](../../about/decision-register.md#wd-167)).
 
 **[MSA_Change_Decision_Paper.docx](files/MSA_Change_Decision_Paper.docx)** is the same Word file on its own. Fill it in at work; nothing comes back.
@@ -286,9 +308,13 @@ A second paper in the same folder comes first: **[Forest_Readiness_Decision_Pape
 
 ## Using Copilot at work
 
+**Status: example only.**
+
 `copilot-prompts.md` has six prompts: draft a row from what you know, find the SPNs a workload needs, check a row against the rules, explain a finding, draft a change row, and turn the suggester's output into a request. `proposal/proposal-prompts.md` has four for the [production proposal](#production-proposal). Use Microsoft 365 Copilot Chat signed in with your work account, follow your agency's AI-use policy on what you may paste, and run the checker on every row Copilot drafts: a suggestion isn't an approval, and it isn't evidence.
 
 ## What couldn't be verified {#what-couldnt-be-verified}
+
+**Status: open.**
 
 - Whether custom security attributes are available in Microsoft 365 GCC tenants: Learn's Graph pages list their APIs for the worldwide service, which GCC tenants use, but the feature-availability page for US Government has no row for them and no page confirms them for GCC. The workbook recommends treating them as unavailable until a tenant check confirms them ([WD-176](../../about/decision-register.md#wd-176)).
 - Whether a managed identity's service principal takes `tags` or `notes`: Learn says it can't be modified directly ([Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md#two-objects-for-one-application)), so the workbook recommends Azure resource tags, and custom security attributes once confirmed.

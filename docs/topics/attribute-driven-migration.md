@@ -80,7 +80,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 |---|---|
 | [Attribute-Driven Migration to Entra ID — deeper dive implementation, Part 1: reading the tree to flowing attributes](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_1_Narrated) | 15 |
 | [Attribute-Driven Migration to Entra ID — deeper dive implementation, Part 2: groups, targeting and moving Group Policy](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_2_Narrated) | 17 |
-| [Attribute-Driven Migration to Entra ID — deeper dive implementation, Part 3: proving it, cutting over and keeping it true](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_3_Narrated) | 16 |
+| [Attribute-Driven Migration to Entra ID — deeper dive implementation, Part 3: proving it, cutting over and keeping it true](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_3_Narrated) | 15 |
 | [Attribute-Driven Migration to Entra ID — technical deep dive, Part 1: the model and the HR track](../presentations/watch.html?v=Attribute_Driven_Migration_Technical_Part_1_Narrated) | 18 |
 | [Attribute-Driven Migration to Entra ID — technical deep dive, Part 2: devices, servers, non-person identities, and running it](../presentations/watch.html?v=Attribute_Driven_Migration_Technical_Part_2_Narrated) | 19 |
 | [Book 02 — Identity & Directory: executive briefing](../presentations/watch.html?v=B02_Identity_Executive_Narrated) | 16 |

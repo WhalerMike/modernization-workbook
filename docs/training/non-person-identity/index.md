@@ -121,6 +121,15 @@ Work through them in order. They follow the guide's gates, G1 to G6, with the gu
 
 : The modules of the Non-Person Identity learning path {.striped .hover}
 
+**If you're here for gMSAs.** The numbers follow the gates, so the gMSA modules aren't in reading order. Take them as **15, 8, 12, 13**:
+
+1. [Module 15: Your first gMSA](15-your-first-gmsa.md). The forest's one-time setup, then a new gMSA for a new workload.
+2. [Module 8: Convert Kerberos accounts to gMSAs and dMSAs](08-gmsa-dmsa-and-the-kerberos-island.md). Moving existing accounts, as the kit runs it.
+3. [Module 12: Migrate a service account by hand](12-service-account-migration.md). The same moves by hand.
+4. [Module 13: Run the managed service account standard](13-the-managed-service-account-standard.md). Every account after that, from request to retirement.
+
+Module 3 comes first if you haven't yet decided which accounts become gMSAs. The [Non-Person Identity topic](../../topics/non-person-identity.md#start-here) lists the guide pages to go with each route.
+
 **Total time:** about 14 hours 25 minutes, with each module's Lab 1. Lab 2, in your own test tenant, isn't counted: how long it takes depends on your tenant and your approvals.
 
 **Why fifteen modules.** The guide has six gates, but G1, G4 and G5 each need two workbook chapters, and every chapter's Lab 1 is 7 to 11 steps. A module that ran two of those labs would take two hours. So each module teaches one chapter, and the gate column shows where it sits in the guide. Chapter 11, the runbook, serves every gate, so it's a module of its own. Module 12 teaches a companion guide rather than a chapter: its lab reruns parts of Chapters 06 and 05. Module 13 teaches the same guide's standard, with Chapter 12's lab. Module 14 teaches Chapter 13, the guide's AWS GovCloud (US) and OCI steps. Module 15 fills a gap the others leave: every other lab starts from an account that already exists, so none taught the forest's one-time setup or a gMSA for a new application. The guide's [SQL Server](../../books/guides/non-person-identity-implementation.md#sql-server) section has no chapter of its own: Module 1 shows its accounts handed to the Data Platform plan.
