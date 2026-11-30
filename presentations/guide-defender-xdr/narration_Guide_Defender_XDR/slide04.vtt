@@ -1,72 +1,72 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.913
+00:00:00.100 --> 00:00:01.900
 What does G C C give you?
 
 2
-00:00:01.913 --> 00:00:07.089
+00:00:01.900 --> 00:00:06.666
 Microsoft Learn says Defender for
 Endpoint, prevention through remediation,
 
 3
-00:00:07.089 --> 00:00:11.788
+00:00:06.666 --> 00:00:11.038
 is available in G C C, and so is security
 settings management for servers.
 
 4
-00:00:11.788 --> 00:00:16.937
+00:00:11.038 --> 00:00:15.375
 G C C reads incidents and runs hunting
 through the worldwide Graph host.
 
 5
-00:00:16.937 --> 00:00:20.613
+00:00:15.375 --> 00:00:18.862
 Vulnerability Management is
 there, minus two features.
 
 6
-00:00:20.613 --> 00:00:24.726
+00:00:18.862 --> 00:00:22.822
 Defender for Identity and Defender
 for Cloud Apps are available,
 
 7
-00:00:24.726 --> 00:00:28.001
+00:00:22.822 --> 00:00:25.975
 with App Governance alerts
 listed as roadmap items.
 
 8
-00:00:28.001 --> 00:00:29.113
+00:00:25.975 --> 00:00:27.150
 Then the gaps.
 
 9
-00:00:29.113 --> 00:00:31.733
+00:00:27.150 --> 00:00:29.770
 Microsoft Security Exposure Management,
 
 10
-00:00:31.733 --> 00:00:36.001
+00:00:29.770 --> 00:00:34.038
 which holds attack paths and the
 exposure graph, is Public Cloud only.
 
 11
-00:00:36.001 --> 00:00:39.735
+00:00:34.038 --> 00:00:37.504
 Learn doesn't say whether
 Graph custom detection rules,
 
 12
-00:00:39.735 --> 00:00:44.850
+00:00:37.504 --> 00:00:42.251
 automatic attack disruption, or web
 content filtering on Windows reach G C C.
 
 13
-00:00:44.850 --> 00:00:48.562
+00:00:42.251 --> 00:00:45.909
 The guide's rule: not yet
 specified means Learn doesn't say,
 
 14
-00:00:48.562 --> 00:00:50.063
+00:00:45.909 --> 00:00:47.388
 not that it's available.
 
 15
-00:00:50.063 --> 00:00:54.670
+00:00:47.388 --> 00:00:51.700
 And an unlicensed feature is a licensing
 decision, not a failed control.

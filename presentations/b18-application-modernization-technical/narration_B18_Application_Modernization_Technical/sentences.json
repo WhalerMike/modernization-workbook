@@ -238,43 +238,43 @@
  ],
  "7": [
   [
-   0.05,
-   2.65,
+   0.1,
+   2.737,
    "This is where scores become a proposed decision."
   ],
   [
-   2.7,
-   5.787,
+   2.788,
+   5.388,
    "Seven rules run in order, and the first match wins, which keeps the cheapest answer on top."
   ],
   [
-   8.488,
-   6.8,
+   8.175,
+   6.463,
    "Retire, retain, rehost and replatform come first, and only then refactor and rebuild."
   ],
   [
-   15.287,
-   2.875,
+   14.637,
+   2.675,
    "The seventh rule is what makes this work at scale."
   ],
   [
-   18.163,
-   12.575,
+   17.312,
+   12.412,
    "High-impact systems headed for a rewrite, high-impact systems with open dependency questions, applications that hold a master record with many outside exchanges, and anything an owner disputes, get a deep study."
   ],
   [
-   30.738,
-   2.987,
+   29.725,
+   2.962,
    "Everything else gets a decision for the cost of scoring."
   ],
   [
-   33.725,
-   5.263,
+   32.688,
+   5.025,
    "So thousands of applications get decided, and the real analysis goes where it counts."
   ],
   [
-   38.987,
-   2.188,
+   37.712,
+   2.275,
    "Next, the people who confirm it."
   ]
  ],

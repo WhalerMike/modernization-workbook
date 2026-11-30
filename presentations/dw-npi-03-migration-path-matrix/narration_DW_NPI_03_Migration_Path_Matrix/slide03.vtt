@@ -1,43 +1,43 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.950
+00:00:00.100 --> 00:00:01.213
 Which cloud?
 
 2
-00:00:00.950 --> 00:00:04.011
+00:00:01.213 --> 00:00:04.005
 Most of this chapter never
 touches a cloud at all:
 
 3
-00:00:04.011 --> 00:00:08.450
+00:00:04.005 --> 00:00:08.126
 the matrix is offline logic over the
 files from the first two chapters.
 
 4
-00:00:08.450 --> 00:00:13.723
+00:00:08.126 --> 00:00:12.820
 It makes just two reads, both to
 Microsoft Graph, and for a GCC tenant like
 
 5
-00:00:13.723 --> 00:00:19.175
+00:00:12.820 --> 00:00:17.675
 this estate's, that's the worldwide
 endpoint, listed for the global service.
 
 6
-00:00:19.175 --> 00:00:21.735
+00:00:17.675 --> 00:00:20.080
 One open question is the licensing trial:
 
 7
-00:00:21.735 --> 00:00:26.705
+00:00:20.080 --> 00:00:24.748
 a GCC tenant signs in to the worldwide
 cloud, and whether the Workload ID Premium
 
 8
-00:00:26.705 --> 00:00:31.750
+00:00:24.748 --> 00:00:29.487
 trial is offered to it is something the
 chapter leaves to check in the test tenant.
 
 9
-00:00:31.750 --> 00:00:33.600
+00:00:29.487 --> 00:00:31.630
 Now, what Microsoft gives you.

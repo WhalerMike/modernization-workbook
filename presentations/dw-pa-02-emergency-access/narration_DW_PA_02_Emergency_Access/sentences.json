@@ -461,28 +461,28 @@
  ],
  "3": [
   [
-   0.05,
-   1.363,
+   0.1,
+   1.812,
    "Next, which cloud."
   ],
   [
-   1.413,
-   3.925,
+   1.863,
+   3.837,
    "The check reads Microsoft Graph, and the host depends on the tenant."
   ],
   [
-   5.338,
-   9.025,
+   5.7,
+   8.213,
    "For a G C C tenant like this estate's, that's the worldwide Graph endpoint, and the alert sits in Azure Monitor in a commercial subscription."
   ],
   [
-   14.363,
+   13.912,
    3.175,
    "It's deployed through the commercial Resource Manager host."
   ],
   [
-   17.538,
-   9.562,
+   17.087,
+   8.725,
    "And the two sign-in methods Learn wants for these accounts, passkeys and certificate-based authentication, are kept different from the methods normal administrators use."
   ]
  ]

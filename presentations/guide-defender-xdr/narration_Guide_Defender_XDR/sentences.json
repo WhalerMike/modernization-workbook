@@ -1,793 +1,793 @@
 {
  "1": [
   [
-   0.05,
-   0.713,
+   0.1,
+   0.912,
    "Welcome."
   ],
   [
-   0.762,
-   9.963,
+   0.963,
+   9.35,
    "This is the narrated briefing for a companion guide in the Federal Modernization Workbook: Defender X D R Engineering and Operations, an implementation guide."
   ],
   [
-   10.725,
-   3.675,
+   10.312,
+   3.575,
    "One thing first: the guide has been reviewed and approved."
   ],
   [
-   14.4,
-   2.15,
+   13.887,
+   2.0,
    "Its idea fits in a sentence."
   ],
   [
-   16.55,
-   13.088,
+   15.887,
+   12.425,
    "A Defender license is not a defended endpoint: the sensor has to be on every device and healthy, the prevention settings have to be enforced and not just configured, and every alert has to end in a decision someone can show."
   ],
   [
-   29.637,
-   9.45,
+   28.312,
+   8.912,
    "The guide covers Windows clients and Windows Server only, for a civilian agency at fed-ramp Moderate in Microsoft three sixty-five G C C."
   ],
   [
-   39.087,
-   7.112,
+   37.225,
+   6.125,
    "Its facts were read on Microsoft Learn on November eleventh, 2026, and nothing in it was run in a tenant."
   ],
   [
-   46.2,
-   3.5,
+   43.35,
+   4.062,
    "We'll go in four parts: why, what, who, and how."
   ]
  ],
  "2": [
   [
-   0.05,
-   4.5,
-   "Here's the goal the guide sets, as the program's own risk-based position."
+   0.1,
+   4.3,
+   "Here's the goal the guide sets, as the workbook's own risk-based recommendation."
   ],
   [
-   4.55,
-   4.225,
+   4.35,
+   3.9,
    "Every Windows device the agency owns is onboarded and reporting."
   ],
   [
-   8.775,
-   3.938,
+   8.25,
+   3.9,
    "Its prevention settings are enforced at the strength the design chose."
   ],
   [
-   12.713,
-   4.912,
+   12.15,
+   4.55,
    "Every Attack Surface Reduction rule is in block, or in a recorded exception."
   ],
   [
-   17.625,
-   3.5,
+   16.7,
+   2.8,
    "Every alert lands in one incident queue with an owner."
   ],
   [
-   21.125,
-   3.263,
+   19.5,
+   2.987,
    "And the evidence for all of it can be produced on request."
   ],
   [
-   24.387,
-   3.5,
+   22.488,
+   3.15,
    "The guide walks each feature through five control states."
   ],
   [
-   27.887,
-   2.038,
+   25.637,
+   2.062,
    "Designed is the decision record."
   ],
   [
-   29.925,
-   4.588,
+   27.7,
+   4.612,
    "Configured is the audit and pilot phase, shown by policy exports."
   ],
   [
-   34.513,
-   4.075,
+   32.312,
+   3.775,
    "Enforced is block mode on the rings, with the exclusion register."
   ],
   [
-   38.587,
-   3.25,
+   36.087,
+   3.05,
    "Evidenced is a test record and the event it produced."
   ],
   [
-   41.837,
-   3.638,
+   39.138,
+   3.587,
    "Operated is an owner, a cadence and drift alerts."
   ],
   [
-   45.475,
-   7.425,
+   42.725,
+   7.013,
    "A finding is ready for closure when every applicable state has evidence; the authorizing official or the assessor decides."
   ]
  ],
  "5": [
   [
-   0.05,
-   5.6,
+   0.1,
+   4.938,
    "Here's the path on one page: ten gates, each with a done-when and a validate step."
   ],
   [
-   5.65,
-   8.25,
+   4.987,
+   7.9,
    "Gate one, architecture and access: unified roles are active and the S O C reads incidents through Graph in its own cloud."
   ],
   [
-   13.9,
-   5.5,
+   12.887,
+   5.1,
    "Two, onboarding: every in-scope device has an active sensor, or an exception."
   ],
   [
-   19.4,
-   8.55,
+   17.988,
+   8.338,
    "Three, prevention: antivirus, firewall, tamper protection, network protection and controlled folder access, enforced."
   ],
   [
-   27.95,
-   5.138,
+   26.325,
+   5.062,
    "Four, Attack Surface Reduction: every rule through audit and warn into block."
   ],
   [
-   33.087,
-   4.088,
+   31.387,
+   3.65,
    "Five, exposure: vulnerabilities flow to an owner."
   ],
   [
-   37.175,
-   5.388,
+   35.038,
+   5.237,
    "Six, incidents: one queue, a severity table, everything classified."
   ],
   [
-   42.562,
-   6.175,
+   40.275,
+   5.263,
    "Seven, hunting: detections liv in a repository and deploy through Graph after a test."
   ],
   [
-   48.737,
-   3.888,
+   45.538,
+   3.75,
    "Eight, identity and cloud-app signals in the same incidents."
   ],
   [
-   52.625,
-   3.075,
+   49.288,
+   2.925,
    "Nine, automation set to the response ladder."
   ],
   [
-   55.7,
-   2.75,
+   52.212,
+   2.65,
    "Ten, metrics and evidence every month."
   ],
   [
-   58.45,
-   5.3,
+   54.862,
+   4.388,
    "Gates one and two come first; gate ten runs once the others have evidence."
   ]
  ],
  "6": [
   [
-   0.05,
-   0.838,
+   0.1,
+   1.175,
    "Now, who."
   ],
   [
-   0.887,
-   10.475,
+   1.225,
+   9.775,
    "The guide builds custom roles in Defender's unified role-based access control, assigned to groups that privileged identity management governs, so no one holds a standing role."
   ],
   [
-   11.363,
-   5.825,
+   11.0,
+   5.638,
    "A read role, called Security data basics, for analysts and the assessor's read-only account."
   ],
   [
-   17.188,
-   4.662,
+   16.637,
+   4.562,
    "A responder role that adds alerts, response and basic live response."
   ],
   [
-   21.85,
-   6.55,
+   21.2,
+   6.062,
    "A detection engineer role with Detection tuning, manage, which the custom detection A P I accepts."
   ],
   [
-   28.4,
-   3.525,
+   27.262,
+   3.4,
    "Advanced live response only for Tier zero analysts."
   ],
   [
-   31.925,
-   9.825,
+   30.663,
+   9.6,
    "Intune's Endpoint Security Manager creates the policies, and Microsoft Learn says activating unified roles needs at least Security Administrator in Entra I D."
   ],
   [
-   41.75,
-   4.65,
+   40.263,
+   4.463,
    "The RACI follows Security Operations and Telemetry and the devices book."
   ],
   [
-   46.4,
-   7.713,
+   44.725,
+   7.175,
    "The policy owner, an I S S O or see-so delegate, is accountable for decisions, policies and exclusions."
   ],
   [
-   54.112,
-   8.55,
+   51.9,
+   7.287,
    "The S O C owns incidents and detections, the help desk owns warn-mode unblock requests, and the assessor owns the assessment."
   ]
  ],
  "8": [
   [
-   0.05,
-   2.112,
+   0.1,
+   2.25,
    "Gate two proves the sensor is on."
   ],
   [
-   2.163,
-   18.188,
+   2.3,
+   16.988,
    "Clients onboard through Intune's E D R policy, ring zero, then one, then two and three; servers through Defender for Servers on Azure Arc. Microsoft Learn says Windows Server twenty nineteen needs a specific update before onboarding, so it reaches the right government environment."
   ],
   [
-   20.35,
-   5.6,
+   19.288,
+   5.325,
    "On a pilot device, query the sense service and read the onboarding state, which should be one."
   ],
   [
-   25.95,
-   4.675,
+   24.613,
+   4.487,
    "Across the fleet, run the coverage query through Graph and file the result."
   ],
   [
-   30.625,
-   11.137,
+   29.1,
+   10.287,
    "Learn lists five sensor health values: active; inactive, typically after seven days without contact; no sensor data; impaired communications; and misconfigured."
   ],
   [
-   41.763,
-   3.375,
+   39.388,
+   3.337,
    "A device that isn't active for seven days becomes a ticket."
   ],
   [
-   45.138,
-   5.513,
+   42.725,
+   4.888,
    "A device the sensor can't reach goes in the exception register with a compensating control."
   ],
   [
-   50.65,
-   8.037,
+   47.612,
+   7.275,
    "And rollback is an offboarding package, which expires seven days after download and must never go to a device with the onboarding one."
   ]
  ],
  "9": [
   [
-   0.05,
-   1.9,
+   0.1,
+   1.675,
    "Gate three is prevention."
   ],
   [
-   1.95,
-   12.188,
+   1.725,
+   12.0,
    "Antivirus, firewall and tamper protection carry the values from the devices book's policy library; the guide adds network protection, web protection and controlled folder access, and proves each one."
   ],
   [
-   14.137,
-   7.237,
+   13.725,
+   6.713,
    "Network protection and controlled folder access both have an audit mode, value two, that logs what they would block."
   ],
   [
-   21.375,
-   8.562,
+   20.438,
+   7.975,
    "Run them in audit on rings zero and one for at least two weeks, read the audit events weekly, and add allowed applications before enforcing."
   ],
   [
-   29.938,
-   7.088,
+   28.413,
+   6.787,
    "Antivirus, firewall and tamper protection have no audit mode, so they go straight to ring one with backout triggers."
   ],
   [
-   37.025,
-   3.938,
+   35.2,
+   3.837,
    "Then enforce ring by ring, with exit criteria for each."
   ],
   [
-   40.962,
-   8.225,
+   39.038,
+   7.85,
    "On a device, Microsoft Learn's commands show tamper and real-time protection, the modes, and the firewall profiles as enforced."
   ],
   [
-   49.188,
-   2.263,
+   46.888,
+   2.225,
    "Rollback sets the mode back to audit."
   ],
   [
-   51.45,
-   4.562,
+   49.112,
+   4.475,
    "Learn says tamper protection is turned off only from the console that set it."
   ]
  ],
  "10": [
   [
-   0.05,
-   2.4,
+   0.1,
+   2.388,
    "Gate four is Attack Surface Reduction."
   ],
   [
-   2.45,
-   5.175,
+   2.438,
+   4.487,
    "The devices book's policy names the rules; this guide carries each stage."
   ],
   [
-   7.625,
-   7.612,
+   6.925,
+   6.513,
    "Microsoft Learn recommends putting all rules in audit at once on ring one, to see which ones everyday business triggers."
   ],
   [
-   15.238,
-   4.875,
+   13.438,
+   4.287,
    "Audit for thirty days, and decide an exclusion or a fix for every hit."
   ],
   [
-   20.113,
-   4.95,
+   17.725,
+   4.388,
    "Then warn for fourteen days, which shows users the block with a way to proceed."
   ],
   [
-   25.062,
-   11.825,
+   22.113,
+   11.312,
    "Warn is friction, not a bypass: since platform four point eighteen point two six oh six oh, unblocking needs administrator approval, and a persistent need belongs in a per-rule exclusion."
   ],
   [
-   36.888,
-   9.162,
+   33.425,
+   8.9,
    "Two rules don't support warn, the credential-stealing rule for the local security authority and the Office code-injection rule, so they go from audit straight to block."
   ],
   [
-   46.05,
-   5.275,
+   42.325,
+   4.875,
    "Rollback moves a rule one stage back, but Microsoft says an exclusion is better."
   ],
   [
-   51.325,
-   7.312,
+   47.2,
+   6.763,
    "On servers, Learn lists a known issue where a rule shows compliant without being enforced, so check the device itself."
   ]
  ],
  "11": [
   [
-   0.05,
-   8.762,
+   0.1,
+   8.512,
    "Gate five covers what Defender adds to the vulnerability program that Security Operations and Telemetry runs, and what it can't do in a government cloud."
   ],
   [
-   8.812,
-   12.125,
+   8.562,
+   11.7,
    "Microsoft Learn says Security Exposure Management, which holds attack paths, the exposure graph and critical asset management, is available in Public Cloud only, not in U S Government clouds."
   ],
   [
-   20.938,
-   6.05,
+   20.262,
+   5.487,
    "So a Zero Trust Assessment test that needs it is recorded as not applicable in the tenant's cloud."
   ],
   [
-   26.988,
-   2.413,
+   25.75,
+   2.4,
    "That's a disposition, not a failure."
   ],
   [
-   29.4,
-   8.65,
+   28.15,
+   8.762,
    "What the government clouds do have is Vulnerability Management, core and premium, without two features, and Secure Score with some recommendations missing."
   ],
   [
-   38.05,
-   12.738,
+   36.913,
+   11.95,
    "The interim path for attack paths: prioritize by exposure level and internet-facing devices from the device info table, and use the Tier zero inventory from Access and Privilege as the critical-asset list."
   ],
   [
-   50.788,
-   5.362,
+   48.862,
+   5.312,
    "A vulnerability without an owner is a finding against the inventory control, C M eight."
   ],
   [
-   56.15,
-   3.138,
+   54.175,
+   3.05,
    "And Sentinel can't query the vulnerability tables."
   ]
  ],
  "12": [
   [
-   0.05,
-   1.625,
+   0.1,
+   1.762,
    "Gate six is incidents."
   ],
   [
-   1.675,
-   7.475,
+   1.812,
+   6.888,
    "Microsoft Learn says Defender X D R correlates alerts that share attack techniques or an attacker into one incident."
   ],
   [
-   9.15,
-   10.213,
+   8.7,
+   9.1,
    "The response ladder and device isolation belong to Security Operations and Telemetry; this gate fixes severity, triage, evidence and hand-off."
   ],
   [
-   19.363,
-   2.65,
+   17.8,
+   2.675,
    "The severity table is the program's design."
   ],
   [
-   22.012,
-   13.05,
+   20.475,
+   11.875,
    "A high incident is triaged within an hour and contained on a gated rung, where the playbook prepares and a named approver releases, with the incident response lead and the I S S O deciding on U S cert reporting."
   ],
   [
-   35.062,
-   4.0,
+   32.35,
+   3.737,
    "A medium one within twenty-four hours, enriched and ticketed."
   ],
   [
-   39.062,
-   5.625,
+   36.087,
+   5.088,
    "A low one within seventy-two hours, observed, with a tuning review if it recurs."
   ],
   [
-   44.688,
-   6.138,
+   41.175,
+   5.787,
    "Servers and privileged or emergency accounts are never contained by a playbook; a human decides."
   ],
   [
-   50.825,
-   4.737,
+   46.962,
+   4.35,
    "To validate, export the open incidents and one incident with its alerts."
   ],
   [
-   55.562,
-   6.15,
+   51.312,
+   5.6,
    "Every open incident has an owner, and every closed one carries a classification and determination."
   ]
  ],
  "15": [
   [
-   0.05,
-   1.675,
+   0.1,
+   1.775,
    "Gate ten makes it operate."
   ],
   [
-   1.725,
-   5.475,
+   1.825,
+   5.213,
    "The guide's metrics measure protected coverage and effectiveness, not whether a setting exists."
   ],
   [
-   7.2,
-   9.588,
+   7.037,
+   8.85,
    "Protected coverage is devices with an active sensor over the in-scope devices in the inventory, because a policy says nothing about devices that never checked in."
   ],
   [
-   16.788,
-   7.1,
+   15.887,
+   6.662,
    "Enforcement depth counts devices with every Attack Surface Reduction rule in block, because audit mode protects nothing."
   ],
   [
-   23.887,
-   5.838,
+   22.55,
+   5.162,
    "Mean time to triage and contain, by severity: detection that waits is a warehouse."
   ],
   [
-   29.725,
-   4.463,
+   27.712,
+   4.45,
    "Detection validity: a rule that can't be shown to fire isn't a control."
   ],
   [
-   34.188,
-   11.125,
+   32.163,
+   10.175,
    "And synthetic-event success: the detection test, the network protection test site, and each rule's demonstration, run on ring zero, each producing its expected event."
   ],
   [
-   45.312,
-   14.65,
+   42.337,
+   13.262,
    "The cadence is weekly for sensor health and drift, quarterly for tuning, exceptions and an exercise, and monthly for the evidence run, which runs the read-only queries, exports the incidents and hashes every file for the I S S O."
   ]
  ],
  "16": [
   [
-   0.05,
-   1.863,
+   0.1,
+   2.025,
    "To close, the dangers."
   ],
   [
-   1.913,
-   6.05,
+   2.075,
+   5.975,
    "A rule assigned to user groups never applies, because Defender management supports device objects only."
   ],
   [
-   7.963,
-   5.562,
+   8.05,
+   4.95,
    "Intune and Group Policy both setting a rule means Group Policy silently wins."
   ],
   [
-   13.525,
-   5.263,
+   13.0,
+   5.0,
    "A server's compliance report can show a rule enforced when it isn't, so check the server."
   ],
   [
-   18.788,
-   6.45,
+   18.0,
+   6.062,
    "Exposure Management assumed in a government cloud stalls the work, or makes an assessment test read as failed."
   ],
   [
-   25.238,
-   5.487,
+   24.062,
+   5.412,
    "Attack disruption containing a server or an emergency account means an outage or a lockout."
   ],
   [
-   30.725,
-   4.925,
+   29.475,
+   4.737,
    "And hunting evidence older than thirty days isn't there, so the monthly run files it."
   ],
   [
-   35.65,
-   13.375,
+   34.212,
+   12.938,
    "The guide is plain about what it couldn't verify: the detection rules A P I, attack disruption and web content filtering in government clouds, and the detection test on Windows ten and eleven, which Learn's page doesn't list."
   ],
   [
-   49.025,
-   1.7,
+   47.15,
+   1.688,
    "Nothing was run in a tenant."
   ],
   [
-   50.725,
-   5.7,
+   48.837,
+   5.612,
    "Next, read Security Operations and Telemetry and the devices book, which own the design."
   ],
   [
-   56.425,
-   0.762,
+   54.45,
+   0.887,
    "Thank you."
   ]
  ],
  "3": [
   [
-   0.05,
-   2.538,
+   0.1,
+   2.6,
    "The architecture has two trust boundaries."
   ],
   [
-   2.587,
-   6.9,
+   2.65,
+   6.25,
    "The agency's holds the devices, the S O C's Sentinel workspace, automation and the evidence store."
   ],
   [
-   9.488,
-   4.062,
+   8.9,
+   3.763,
    "Microsoft's holds Defender X D R and its control planes."
   ],
   [
-   13.55,
-   19.15,
+   12.662,
+   17.875,
    "For a G C C tenant, it has its own G C C service endpoints, and every crossing is authenticated by Entra I D. Intune is the recommended tool for Defender settings, through endpoint security policies, and they're assigned to Entra device groups, because Defender management supports device objects only."
   ],
   [
-   32.7,
-   5.275,
+   30.538,
+   4.763,
    "Automation levels, device groups and custom detections liv in the Defender portal."
   ],
   [
-   37.975,
-   6.688,
+   35.3,
+   6.037,
    "Telemetry flows to the tenant's instance, alerts become incidents, and advanced hunting keeps thirty days."
   ],
   [
-   44.663,
-   6.963,
+   41.337,
+   7.075,
    "Servers in A W S, Google Cloud or Oracle Cloud Infrastructure arrive the way Azure Arc reaches them."
   ],
   [
-   51.625,
-   5.263,
+   48.413,
+   5.05,
    "And use one control plane per setting: Group Policy wins over Intune by default."
   ]
  ],
  "4": [
   [
-   0.05,
-   1.863,
+   0.1,
+   1.8,
    "What does G C C give you?"
   ],
   [
-   1.913,
-   9.875,
+   1.85,
+   9.188,
    "Microsoft Learn says Defender for Endpoint, prevention through remediation, is available in G C C, and so is security settings management for servers."
   ],
   [
-   11.787,
-   5.15,
+   11.037,
+   4.338,
    "G C C reads incidents and runs hunting through the worldwide Graph host."
   ],
   [
-   16.938,
-   3.675,
+   15.375,
+   3.487,
    "Vulnerability Management is there, minus two features."
   ],
   [
-   20.613,
-   7.388,
+   18.863,
+   7.112,
    "Defender for Identity and Defender for Cloud Apps are available, with App Governance alerts listed as roadmap items."
   ],
   [
-   28.0,
-   1.113,
+   25.975,
+   1.175,
    "Then the gaps."
   ],
   [
-   29.113,
+   27.15,
    6.888,
    "Microsoft Security Exposure Management, which holds attack paths and the exposure graph, is Public Cloud only."
   ],
   [
-   36.0,
-   8.85,
+   34.038,
+   8.213,
    "Learn doesn't say whether Graph custom detection rules, automatic attack disruption, or web content filtering on Windows reach G C C."
   ],
   [
-   44.85,
-   5.213,
+   42.25,
+   5.138,
    "The guide's rule: not yet specified means Learn doesn't say, not that it's available."
   ],
   [
-   50.062,
-   4.55,
+   47.388,
+   4.3,
    "And an unlicensed feature is a licensing decision, not a failed control."
   ]
  ],
  "7": [
   [
-   0.05,
-   1.712,
+   0.1,
+   1.962,
    "Now how, gate by gate."
   ],
   [
-   1.762,
-   7.513,
+   2.013,
+   6.8,
    "Gate one builds the roles in the Defender portal, then activates unified role-based access control workload by workload."
   ],
   [
-   9.275,
-   2.8,
+   8.812,
+   2.587,
    "Create every role and assignment first."
   ],
   [
-   12.075,
-   4.175,
+   11.4,
+   4.225,
    "Rollback is to deactivate the workload, and the earlier roles return."
   ],
   [
-   16.25,
-   7.975,
+   15.625,
+   7.25,
    "Then connect the S O C's read path in the right cloud: G C C uses Global, the worldwide Graph endpoints."
   ],
   [
-   24.225,
-   9.95,
+   22.875,
+   9.575,
    "Microsoft Learn names Security Incident dot Read dot All as the least-privileged permission to list incidents, and the signed-in user also needs a reader or operator role."
   ],
   [
-   34.175,
-   3.45,
+   32.45,
+   3.1,
    "Threat Hunting dot Read dot All runs hunting queries."
   ],
   [
-   37.625,
+   35.55,
    2.487,
    "Validate by listing five incidents."
   ],
   [
-   40.112,
-   5.138,
+   38.038,
+   4.838,
    "A pass is a list, or an empty one in a new tenant, with no permission error."
   ],
   [
-   45.25,
-   8.35,
+   42.875,
+   7.888,
    "But watch the danger the guide names: a session connected to the wrong tenant or cloud returns nothing, and the empty list looks like a pass."
   ]
  ],
  "13": [
   [
-   0.05,
-   9.575,
+   0.1,
+   8.938,
    "Gate seven puts detections in a repository and deploys them through the Graph A P I, following the rule lifecycle in Security Operations and Telemetry."
   ],
   [
-   9.625,
-   6.237,
+   8.988,
+   6.088,
    "Each rule file starts disabled, and leaves out automated actions, because containment stays on the ladder."
   ],
   [
-   15.863,
-   7.412,
+   15.075,
+   6.85,
    "Every rule has a validation dataset: a known-bad event it must find, and a known-good window it must stay quiet in."
   ],
   [
-   23.275,
-   2.85,
+   21.925,
+   2.862,
    "A rule that can't be shown to fire isn't finished."
   ],
   [
-   26.125,
-   7.825,
+   24.788,
+   7.287,
    "Test the query against the last thirty days, which is all advanced hunting keeps, then post the file to the detection rules endpoint."
   ],
   [
-   33.95,
-   5.075,
+   32.075,
+   4.888,
    "Enabling is a change to the status in the repository, reviewed and redeployed."
   ],
   [
-   39.025,
-   17.075,
+   36.962,
+   16.05,
    "Microsoft Learn's hunting A P I is available on the worldwide Graph host that G C C uses, but the detection rules A P I has no national cloud table, so its G C C availability is not yet specified: create the rule in the portal from the same file."
   ],
   [
-   56.1,
-   4.112,
+   53.013,
+   4.162,
    "Pass: the deployed rules match the repository, exactly."
   ]
  ],
  "14": [
   [
-   0.05,
-   1.312,
+   0.1,
+   1.413,
    "Gates eight and nine."
   ],
   [
-   1.363,
-   6.188,
+   1.462,
+   5.162,
    "Gate eight puts identity and S A A S behavior into the same incidents as the endpoint."
   ],
   [
-   7.55,
-   10.188,
+   6.625,
+   9.975,
    "Defender for Identity's sensors go on domain controllers, A D F S, A D C S and Entra Connect servers, starting with one domain controller per domain."
   ],
   [
-   17.738,
-   4.65,
+   16.6,
+   4.275,
    "In G C C, the sensors reach the G C C sensor endpoint."
   ],
   [
-   22.387,
-   11.575,
+   20.875,
+   10.588,
    "Two gaps: App Governance alerts are roadmap items, and Cloud Apps behaviors aren't in G C C. Validate with a correlation query: users with alerts from more than one source."
   ],
   [
-   33.962,
-   3.95,
+   31.462,
+   3.625,
    "Gate nine sets Defender's automation to match the response ladder."
   ],
   [
-   37.913,
-   7.287,
+   35.087,
+   6.838,
    "Pilot ring one's device group at the semi level that requires approval for all folders, and review two weeks of approvals."
   ],
   [
-   45.2,
-   9.262,
+   41.925,
+   8.562,
    "Then workstations go to full, which Learn recommends, and servers stay at a semi level, because the program never isolates a server autonomously."
   ],
   [
-   54.462,
-   6.237,
+   50.487,
+   5.75,
    "Exclude the emergency access accounts and the S O C's own service accounts from attack disruption."
   ],
   [
-   60.7,
-   2.538,
+   56.237,
+   2.438,
    "Every disruption action can be undone."
   ]
  ]

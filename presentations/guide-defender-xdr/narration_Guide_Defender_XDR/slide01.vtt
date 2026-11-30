@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.763
+00:00:00.100 --> 00:00:01.012
 Welcome.
 
 2
-00:00:00.763 --> 00:00:05.894
+00:00:01.012 --> 00:00:05.780
 This is the narrated briefing for a
 companion guide in the Federal Modernization
 
 3
-00:00:05.894 --> 00:00:10.725
+00:00:05.780 --> 00:00:10.313
 Workbook: Defender X D R Engineering
 and Operations, an implementation guide.
 
 4
-00:00:10.725 --> 00:00:14.400
+00:00:10.313 --> 00:00:13.887
 One thing first: the guide has
 been reviewed and approved.
 
 5
-00:00:14.400 --> 00:00:16.550
+00:00:13.887 --> 00:00:15.887
 Its idea fits in a sentence.
 
 6
-00:00:16.550 --> 00:00:19.313
+00:00:15.887 --> 00:00:18.510
 A Defender license is
 not a defended endpoint:
 
 7
-00:00:19.313 --> 00:00:22.149
+00:00:18.510 --> 00:00:21.202
 the sensor has to be on
 every device and healthy,
 
 8
-00:00:22.149 --> 00:00:26.293
+00:00:21.202 --> 00:00:25.137
 the prevention settings have to be
 enforced and not just configured,
 
 9
-00:00:26.293 --> 00:00:29.638
+00:00:25.137 --> 00:00:28.312
 and every alert has to end in
 a decision someone can show.
 
 10
-00:00:29.638 --> 00:00:33.723
+00:00:28.312 --> 00:00:32.166
 The guide covers Windows
 clients and Windows Server only,
 
 11
-00:00:33.723 --> 00:00:39.087
+00:00:32.166 --> 00:00:37.224
 for a civilian agency at fed-ramp Moderate
 in Microsoft three sixty-five G C C.
 
 12
-00:00:39.087 --> 00:00:43.371
+00:00:37.224 --> 00:00:40.915
 Its facts were read on Microsoft
 Learn on November eleventh,
 
 13
-00:00:43.371 --> 00:00:46.199
+00:00:40.915 --> 00:00:43.350
 2026, and nothing in it
 was run in a tenant.
 
 14
-00:00:46.199 --> 00:00:49.750
+00:00:43.350 --> 00:00:47.420
 We'll go in four parts:
 why, what, who, and how.

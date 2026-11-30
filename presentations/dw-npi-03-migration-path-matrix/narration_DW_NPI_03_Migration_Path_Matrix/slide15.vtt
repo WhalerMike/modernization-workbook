@@ -39,6 +39,6 @@ Finally, run the whole suite:
 five hundred eleven tests pass,
 
 9
-00:00:28.124 --> 00:00:31.580
+00:00:28.124 --> 00:00:31.730
 and the run made just
 three requests, all reads.

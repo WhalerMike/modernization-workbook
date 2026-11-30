@@ -1,73 +1,73 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.588
+00:00:00.100 --> 00:00:02.700
 The architecture has two trust boundaries.
 
 2
-00:00:02.588 --> 00:00:06.922
+00:00:02.700 --> 00:00:06.576
 The agency's holds the devices,
 the S O C's Sentinel workspace,
 
 3
-00:00:06.922 --> 00:00:09.487
+00:00:06.576 --> 00:00:08.900
 automation and the evidence store.
 
 4
-00:00:09.487 --> 00:00:13.550
+00:00:08.900 --> 00:00:12.663
 Microsoft's holds Defender X
 D R and its control planes.
 
 5
-00:00:13.550 --> 00:00:16.911
+00:00:12.663 --> 00:00:15.799
 For a G C C tenant, it has its
 own G C C service endpoints,
 
 6
-00:00:16.911 --> 00:00:20.038
+00:00:15.799 --> 00:00:18.718
 and every crossing is
 authenticated by Entra I D.
 
 7
-00:00:20.038 --> 00:00:23.555
+00:00:18.718 --> 00:00:22.001
 Intune is the recommended
 tool for Defender settings,
 
 8
-00:00:23.555 --> 00:00:28.792
+00:00:22.001 --> 00:00:26.889
 through endpoint security policies, and
 they're assigned to Entra device groups,
 
 9
-00:00:28.792 --> 00:00:32.700
+00:00:26.889 --> 00:00:30.537
 because Defender management
 supports device objects only.
 
 10
-00:00:32.700 --> 00:00:37.975
+00:00:30.537 --> 00:00:35.301
 Automation levels, device groups and custom
 detections live in the Defender portal.
 
 11
-00:00:37.975 --> 00:00:40.559
+00:00:35.301 --> 00:00:37.632
 Telemetry flows to the tenant's instance,
 
 12
-00:00:40.559 --> 00:00:44.663
+00:00:37.632 --> 00:00:41.337
 alerts become incidents, and
 advanced hunting keeps thirty days.
 
 13
-00:00:44.663 --> 00:00:47.758
+00:00:41.337 --> 00:00:44.481
 Servers in A W S, Google
 Cloud or Oracle Cloud
 
 14
-00:00:47.758 --> 00:00:51.626
+00:00:44.481 --> 00:00:48.412
 Infrastructure arrive the
 way Azure Arc reaches them.
 
 15
-00:00:51.626 --> 00:00:56.950
+00:00:48.412 --> 00:00:53.470
 And use one control plane per setting:
 Group Policy wins over Intune by default.

@@ -1,82 +1,82 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.362
+00:00:00.100 --> 00:00:01.513
 Gates eight and nine.
 
 2
-00:00:01.362 --> 00:00:04.592
+00:00:01.513 --> 00:00:04.155
 Gate eight puts identity
 and S A A S behavior
 
 3
-00:00:04.592 --> 00:00:07.551
+00:00:04.155 --> 00:00:06.624
 into the same incidents as the endpoint.
 
 4
-00:00:07.551 --> 00:00:12.040
+00:00:06.624 --> 00:00:11.021
 Defender for Identity's sensors go
 on domain controllers, A D F S,
 
 5
-00:00:12.040 --> 00:00:17.738
+00:00:11.021 --> 00:00:16.600
 A D C S and Entra Connect servers, starting
 with one domain controller per domain.
 
 6
-00:00:17.738 --> 00:00:22.388
+00:00:16.600 --> 00:00:20.875
 In G C C, the sensors reach
 the G C C sensor endpoint.
 
 7
-00:00:22.388 --> 00:00:25.851
+00:00:20.875 --> 00:00:24.044
 Two gaps: App Governance
 alerts are roadmap items,
 
 8
-00:00:25.851 --> 00:00:28.470
+00:00:24.044 --> 00:00:26.439
 and Cloud Apps behaviors aren't in G C C.
 
 9
-00:00:28.470 --> 00:00:33.962
+00:00:26.439 --> 00:00:31.463
 Validate with a correlation query: users
 with alerts from more than one source.
 
 10
-00:00:33.962 --> 00:00:37.912
+00:00:31.463 --> 00:00:35.087
 Gate nine sets Defender's automation
 to match the response ladder.
 
 11
-00:00:37.912 --> 00:00:41.593
+00:00:35.087 --> 00:00:38.541
 Pilot ring one's device group
 at the semi level that requires
 
 12
-00:00:41.593 --> 00:00:45.200
+00:00:38.541 --> 00:00:41.925
 approval for all folders, and
 review two weeks of approvals.
 
 13
-00:00:45.200 --> 00:00:49.714
+00:00:41.925 --> 00:00:46.098
 Then workstations go to full, which
 Learn recommends, and servers stay
 
 14
-00:00:49.714 --> 00:00:54.462
+00:00:46.098 --> 00:00:50.487
 at a semi level, because the program
 never isolates a server autonomously.
 
 15
-00:00:54.462 --> 00:00:57.542
+00:00:50.487 --> 00:00:53.327
 Exclude the emergency
 access accounts and the S
 
 16
-00:00:57.542 --> 00:01:00.699
+00:00:53.327 --> 00:00:56.237
 O C's own service accounts
 from attack disruption.
 
 17
-00:01:00.699 --> 00:01:03.290
+00:00:56.237 --> 00:00:58.680
 Every disruption action can be undone.

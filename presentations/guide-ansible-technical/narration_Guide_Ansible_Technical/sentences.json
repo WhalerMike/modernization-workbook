@@ -576,38 +576,38 @@
  ],
  "17": [
   [
-   0.05,
-   4.287,
+   0.1,
+   4.062,
    "Think about what a controller holds: the keys to every host it manages."
   ],
   [
-   4.338,
-   8.575,
-   "That's more reach than almost any administrator, so the program treats it as a privileged non-person identity, and this is design guidance."
+   4.112,
+   8.7,
+   "That's more reach than almost any administrator, so the workbook recommends treating it as a privileged non-person identity, and this is design guidance."
   ],
   [
-   12.912,
-   2.212,
+   12.812,
+   1.962,
    "It gets two named human owners."
   ],
   [
-   15.125,
-   4.287,
+   14.775,
+   3.938,
    "Each credential does one job, in one scope, and expires."
   ],
   [
-   19.413,
-   10.162,
+   18.712,
+   9.537,
    "Where you can avoid it, no secret is stored in the controller at all: use a managed identity first, then certificates, and fetch anything left from your vault at run time."
   ],
   [
-   29.575,
-   6.675,
+   28.25,
+   6.375,
    "Launching a job that changes production is a privileged action, logged to a person and reviewed every quarter."
   ],
   [
-   36.25,
-   1.238,
+   34.625,
+   1.212,
    "That's the platform."
   ]
  ],
@@ -1032,38 +1032,38 @@
  ],
  "13": [
   [
-   0.05,
-   1.675,
+   0.1,
+   1.887,
    "Start with what you're authorizing."
   ],
   [
-   1.725,
-   8.738,
+   1.938,
+   8.113,
    "The current release has full support into 2027, with maintenance after that, and it installs only as containers or on OpenShift."
   ],
   [
-   10.463,
-   2.725,
+   10.05,
+   2.913,
    "On authorization, be careful with words."
   ],
   [
-   13.188,
-   7.475,
+   12.963,
+   7.412,
    "The self-managed platform isn't a cloud service, so it isn't on the fed-ramp Marketplace, and nobody publishes a statement about it."
   ],
   [
-   20.663,
-   5.4,
+   20.375,
+   5.013,
    "Neither managed offering is listed either, and both are published for commercial regions only."
   ],
   [
-   26.062,
-   8.35,
-   "So the program's default, which is design guidance, is to run it yourself, inside your own boundary, and authorize it like any other component."
+   25.387,
+   8.575,
+   "So the workbook's recommendation, which is design guidance, is to run it yourself, inside your own boundary, and authorize it like any other component."
   ],
   [
-   34.413,
-   3.038,
+   33.962,
+   2.825,
    "Then come the two questions every assessor asks."
   ]
  ]
