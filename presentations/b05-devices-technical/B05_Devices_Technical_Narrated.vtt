@@ -421,1483 +421,1487 @@ tier, which we'll come to in Module 3.
 Next, Windows in a GCC tenant.
 
 88
-00:05:37.950 --> 00:05:41.400
+00:05:38.000 --> 00:05:41.325
 Microsoft now ships two
 ways to provision Windows.
 
 89
-00:05:41.400 --> 00:05:44.277
+00:05:41.325 --> 00:05:44.000
 Autopilot device preparation is the newer,
 
 90
-00:05:44.277 --> 00:05:47.075
+00:05:44.000 --> 00:05:46.650
 simpler one, with near
 real-time reporting.
 
 91
-00:05:47.075 --> 00:05:49.687
+00:05:46.650 --> 00:05:49.038
 Classic Autopilot is more feature-rich.
 
 92
-00:05:49.687 --> 00:05:53.157
+00:05:49.038 --> 00:05:52.401
 The difference that matters
 most here is registration:
 
 93
-00:05:53.157 --> 00:05:56.249
+00:05:52.401 --> 00:05:55.399
 device preparation has none,
 so it has no group tag.
 
 94
-00:05:56.249 --> 00:06:02.475
+00:05:55.399 --> 00:06:01.512
 In a GCC tenant both are available, because
 GCC uses the commercial Intune service.
 
 95
-00:06:02.475 --> 00:06:07.096
-The program's default for standard hardware
-is classic Autopilot, user-driven,
+00:06:01.512 --> 00:06:05.802
+The workbook's recommended default for
+standard hardware is classic Autopilot,
 
 96
-00:06:07.096 --> 00:06:11.930
-with Entra join, because its registration
-carries the procurement attribute and
+00:06:05.802 --> 00:06:07.274
+user-driven, with Entra join,
 
 97
-00:06:11.930 --> 00:06:16.338
-the purchase order from the vendor to
-the device before it's ever powered on.
+00:06:07.274 --> 00:06:10.986
+because its registration carries
+the procurement attribute and the
 
 98
-00:06:16.338 --> 00:06:21.223
+00:06:10.986 --> 00:06:14.763
+purchase order from the vendor to the
+device before it's ever powered on.
+
+99
+00:06:14.763 --> 00:06:19.428
 Use device preparation where its advantages
 matter, such as a simpler policy,
 
-99
-00:06:21.223 --> 00:06:26.338
+100
+00:06:19.428 --> 00:06:24.312
 faster provisioning, or mixing Win32 and
 line-of-business apps in one deployment.
 
-100
-00:06:26.338 --> 00:06:29.901
+101
+00:06:24.312 --> 00:06:27.780
 And never use either with
 hybrid join for new devices.
 
-101
-00:06:31.770 --> 00:06:34.134
+102
+00:06:31.530 --> 00:06:33.894
 Here's how a procurement
 decision reaches a
 
-102
-00:06:34.134 --> 00:06:36.958
+103
+00:06:33.894 --> 00:06:36.718
 device's configuration
 without anyone touching it.
 
-103
-00:06:36.958 --> 00:06:41.244
+104
+00:06:36.718 --> 00:06:41.004
 The purchase order carries an
 organizational code and the serial number.
 
-104
-00:06:41.244 --> 00:06:45.638
+105
+00:06:41.004 --> 00:06:45.398
 The supplier registers the device at
 purchase, which is also what makes it
 
-105
-00:06:45.638 --> 00:06:49.958
+106
+00:06:45.398 --> 00:06:49.718
 zero-touch, after a one-time recorded
 approval by a Global Administrator.
 
-106
-00:06:49.958 --> 00:06:54.462
+107
+00:06:49.718 --> 00:06:54.222
 That group tag shows up on the Entra
 device, a dynamic group matches on it,
 
-107
-00:06:54.462 --> 00:06:58.508
+108
+00:06:54.222 --> 00:06:58.268
 and the profile, compliance and
 configuration follow the group.
 
-108
-00:06:58.508 --> 00:07:02.810
+109
+00:06:58.268 --> 00:07:02.570
 The tag holds a node identifier,
 never a free-text department name,
 
-109
-00:07:02.810 --> 00:07:07.908
+110
+00:07:02.570 --> 00:07:07.668
 so a reorganization changes a mapping
 table, not thousands of registrations.
 
-110
-00:07:07.908 --> 00:07:11.067
+111
+00:07:07.668 --> 00:07:10.827
 Enrollment restrictions
 are the enforcement point:
 
-111
-00:07:11.067 --> 00:07:14.872
+112
+00:07:10.827 --> 00:07:14.632
 block personal Windows enrollment,
 and an unregistered device
 
-112
-00:07:14.872 --> 00:07:18.820
+113
+00:07:14.632 --> 00:07:18.580
 simply fails to enroll, which is
 the quarantine pillar in practice.
 
-113
-00:07:18.820 --> 00:07:22.590
+114
+00:07:18.580 --> 00:07:22.350
 The slide covers naming and
 the Enrollment Status Page.
 
-114
-00:07:26.340 --> 00:07:31.478
+115
+00:07:26.100 --> 00:07:31.238
 A new device should arrive at a known baseline
 before anyone uses it, in two halves.
 
-115
-00:07:31.478 --> 00:07:33.428
+116
+00:07:31.238 --> 00:07:33.188
 Compliance decides access.
 
-116
-00:07:33.428 --> 00:07:38.266
+117
+00:07:33.188 --> 00:07:38.026
 The first step is a tenant-wide setting:
 mark devices with no compliance policy
 
-117
-00:07:38.266 --> 00:07:43.328
+118
+00:07:38.026 --> 00:07:43.088
 as not compliant, so an unassigned device
 can't pass Conditional Access by default.
 
-118
-00:07:43.328 --> 00:07:46.813
+119
+00:07:43.088 --> 00:07:46.573
 The Windows policy then
 requires the usual protections,
 
-119
-00:07:46.813 --> 00:07:49.853
+120
+00:07:46.573 --> 00:07:49.613
 like BitLocker, Secure
 Boot and current Defender.
 
-120
-00:07:49.853 --> 00:07:54.902
+121
+00:07:49.613 --> 00:07:54.662
 Configuration sets the device up, starting
 from Microsoft's security baselines.
 
-121
-00:07:54.902 --> 00:07:57.579
+122
+00:07:54.662 --> 00:07:57.339
 Because these devices
 never had Group Policy,
 
-122
-00:07:57.579 --> 00:08:00.678
+123
+00:07:57.339 --> 00:08:00.438
 there's nothing to conflict
 with, and that's the payoff.
 
-123
-00:08:00.678 --> 00:08:04.004
+124
+00:08:00.438 --> 00:08:03.764
 Four exception paths cover what
 can't follow the main path,
 
-124
-00:08:04.004 --> 00:08:07.816
+125
+00:08:03.764 --> 00:08:07.576
 from personal devices to Windows
 machines that can't enroll at all.
 
-125
-00:08:07.816 --> 00:08:13.128
+126
+00:08:07.576 --> 00:08:12.888
 Each needs written justification, a
 compensating control and an audit entry,
 
-126
-00:08:13.128 --> 00:08:15.810
+127
+00:08:12.888 --> 00:08:15.570
 and the last one is isolated first.
 
-127
-00:08:19.560 --> 00:08:22.960
+128
+00:08:19.320 --> 00:08:22.720
 Chapter 05 is how the
 existing estate gets there.
 
-128
-00:08:22.960 --> 00:08:28.150
+129
+00:08:22.720 --> 00:08:27.910
 The sources described three separate kits
 that repeated most of the same steps,
 
-129
-00:08:28.150 --> 00:08:33.025
+130
+00:08:27.910 --> 00:08:32.785
 because the destination is the same:
 servers in Arc, workstations in Intune,
 
-130
-00:08:33.025 --> 00:08:37.585
+131
+00:08:32.785 --> 00:08:37.345
 NTLM restricted after it's measured,
 and Conditional Access enforced.
 
-131
-00:08:37.585 --> 00:08:40.085
+132
+00:08:37.345 --> 00:08:39.845
 What differs is who holds
 the decision record.
 
-132
-00:08:40.085 --> 00:08:45.685
+133
+00:08:39.845 --> 00:08:45.445
 The rule all three obey: the control
 plane governs, the data plane executes.
 
-133
-00:08:45.685 --> 00:08:49.491
+134
+00:08:45.445 --> 00:08:49.251
 Every path runs four phases
 in order, observe, onboard,
 
-134
-00:08:49.491 --> 00:08:54.335
+135
+00:08:49.251 --> 00:08:54.095
 harden and watch, and nothing is
 restricted until it's been measured.
 
-135
-00:08:54.335 --> 00:08:57.435
+136
+00:08:54.095 --> 00:08:57.195
 The manual path suits
 small estates and pilots.
 
-136
-00:08:57.435 --> 00:09:01.310
+137
+00:08:57.195 --> 00:09:01.070
 The governed path puts an approval
 reference on every change.
 
-137
-00:09:01.310 --> 00:09:04.216
+138
+00:09:01.070 --> 00:09:03.976
 The retrofit adopts a
 hand-modernized estate,
 
-138
-00:09:04.216 --> 00:09:07.198
+139
+00:09:03.976 --> 00:09:06.958
 at the risk of blessing
 whatever drift is there.
 
-139
-00:09:07.198 --> 00:09:12.270
+140
+00:09:06.958 --> 00:09:12.030
 And the federal ceiling is human
 approval; autonomous action is refused.
 
-140
-00:09:16.020 --> 00:09:19.832
+141
+00:09:15.780 --> 00:09:19.592
 Three places in the shared
 runbook cause most of the outages.
 
-141
-00:09:19.832 --> 00:09:21.107
+142
+00:09:19.592 --> 00:09:20.867
 Precedence first.
 
-142
-00:09:21.107 --> 00:09:26.633
+143
+00:09:20.867 --> 00:09:26.393
 Existing devices usually enroll in Intune
 through Group Policy, with no reimage.
 
-143
-00:09:26.633 --> 00:09:31.277
+144
+00:09:26.393 --> 00:09:31.037
 But while the GPOs are still linked,
 overlaps are dangerous: Group Policy
 
-144
-00:09:31.277 --> 00:09:35.845
+145
+00:09:31.037 --> 00:09:35.605
 usually wins, and for some settings
 it's a race with no guaranteed winner.
 
-145
-00:09:35.845 --> 00:09:40.045
+146
+00:09:35.605 --> 00:09:39.805
 So document every overlap before
 Intune enforces anything.
 
-146
-00:09:40.045 --> 00:09:42.007
+147
+00:09:39.805 --> 00:09:41.767
 NTLM second.
 
-147
-00:09:42.007 --> 00:09:47.684
+148
+00:09:41.767 --> 00:09:47.444
 A common mistake is treating the strictest
 LAN Manager level as blocking NTLM;
 
-148
-00:09:47.684 --> 00:09:51.963
+149
+00:09:47.444 --> 00:09:51.723
 it doesn't, because domain
 controllers still accept NTLMv2.
 
-149
-00:09:51.963 --> 00:09:55.630
+150
+00:09:51.723 --> 00:09:55.390
 Blocking takes the Restrict
 NTLM policies, staged,
 
-150
-00:09:55.630 --> 00:10:00.171
+151
+00:09:55.390 --> 00:09:59.931
 and only after a fourteen to thirty
 day audit and owner sign-off.
 
-151
-00:10:00.171 --> 00:10:01.632
+152
+00:09:59.931 --> 00:10:01.392
 And SPNs third.
 
-152
-00:10:01.632 --> 00:10:08.007
+153
+00:10:01.392 --> 00:10:07.767
 A missing SPN is the silent case: Kerberos
 isn't tried and NTLM quietly works,
 
-153
-00:10:08.007 --> 00:10:12.070
+154
+00:10:07.767 --> 00:10:11.830
 until the NTLM block
 turns it into an outage.
 
-154
-00:10:15.820 --> 00:10:20.658
+155
+00:10:15.580 --> 00:10:20.418
 Module 2 is the GPO sunset, the
 program for the existing fleet.
 
-155
-00:10:20.658 --> 00:10:24.519
+156
+00:10:20.418 --> 00:10:24.279
 It replaces Group Policy on
 endpoints already deployed,
 
-156
-00:10:24.519 --> 00:10:29.283
+157
+00:10:24.279 --> 00:10:29.043
 and it's measured by GPOs retired with
 evidence, not by settings copied.
 
-157
-00:10:29.283 --> 00:10:35.150
+158
+00:10:29.043 --> 00:10:34.910
 Chapters 07 and 08 run it, and
 Appendix A is the crosswalk.
 
-158
-00:10:38.900 --> 00:10:44.070
+159
+00:10:38.660 --> 00:10:43.830
 The program keeps three efforts apart:
 Intune-first for new devices, this sunset
 
-159
-00:10:44.070 --> 00:10:49.475
+160
+00:10:43.830 --> 00:10:49.235
 for the existing fleet, and regenerate-not-copy
 as the way replacements are written.
 
-160
-00:10:49.475 --> 00:10:54.550
+161
+00:10:49.235 --> 00:10:54.310
 Microsoft's own advice is that assessing
 every setting is likely impractical,
 
-161
-00:10:54.550 --> 00:10:58.375
+162
+00:10:54.310 --> 00:10:58.135
 so the program runs seven steps,
 each with an exit condition.
 
-162
-00:10:58.375 --> 00:11:02.431
+163
+00:10:58.135 --> 00:11:02.191
 Step one: nothing is translated or
 retired until it's inventoried,
 
-163
-00:11:02.431 --> 00:11:07.238
+164
+00:11:02.191 --> 00:11:06.998
 including its targeting, because that's
 the part that doesn't survive the move.
 
-164
-00:11:07.238 --> 00:11:10.504
+165
+00:11:06.998 --> 00:11:10.264
 Group Policy analytics then
 shows, setting by setting,
 
-165
-00:11:10.504 --> 00:11:14.425
+166
+00:11:10.264 --> 00:11:14.185
 what's ready to migrate, what isn't
 supported and what's deprecated.
 
-166
-00:11:14.425 --> 00:11:17.213
+167
+00:11:14.185 --> 00:11:16.973
 Plan around its limits,
 which are on the slide.
 
-167
-00:11:17.213 --> 00:11:21.374
+168
+00:11:16.973 --> 00:11:21.134
 Its migrate step is, in
 Microsoft's words, best effort.
 
-168
-00:11:21.374 --> 00:11:24.697
+169
+00:11:21.134 --> 00:11:24.457
 So the program treats the
 readiness report as proof that
 
-169
-00:11:24.697 --> 00:11:28.090
+170
+00:11:24.457 --> 00:11:27.850
 an equivalent exists, never
 that a setting is needed.
 
-170
-00:11:31.840 --> 00:11:38.115
+171
+00:11:31.600 --> 00:11:37.875
 Step two gives every setting one tag:
 required, obsolete, high-risk or redundant.
 
-171
-00:11:38.115 --> 00:11:40.128
+172
+00:11:37.875 --> 00:11:39.888
 Only required settings move on.
 
-172
-00:11:40.128 --> 00:11:44.703
+173
+00:11:39.888 --> 00:11:44.463
 Each one then faces four questions
 in order, and the first yes decides.
 
-173
-00:11:44.703 --> 00:11:46.840
+174
+00:11:44.463 --> 00:11:46.600
 Is it still needed in the target model?
 
-174
-00:11:46.840 --> 00:11:51.340
+175
+00:11:46.600 --> 00:11:51.100
 Group Policy accumulated settings that
 existed only because it could set them.
 
-175
-00:11:51.340 --> 00:11:53.603
+176
+00:11:51.100 --> 00:11:53.363
 Does Intune have a native equivalent?
 
-176
-00:11:53.603 --> 00:11:54.514
+177
+00:11:53.363 --> 00:11:54.274
 Most do.
 
-177
-00:11:54.514 --> 00:11:56.615
+178
+00:11:54.274 --> 00:11:56.375
 Does a cloud pattern remove the need?
 
-178
-00:11:56.615 --> 00:12:01.011
+179
+00:11:56.375 --> 00:12:00.771
 Folder redirection, for example,
 becomes OneDrive Known Folder Move,
 
-179
-00:12:01.011 --> 00:12:03.865
+180
+00:12:00.771 --> 00:12:03.625
 and mapped printers
 become Universal Print.
 
-180
-00:12:03.865 --> 00:12:05.903
+181
+00:12:03.625 --> 00:12:05.663
 And can a script enforce and prove it?
 
-181
-00:12:05.903 --> 00:12:09.424
+182
+00:12:05.663 --> 00:12:09.184
 A setting that fails all four
 becomes a dated exception,
 
-182
-00:12:09.424 --> 00:12:12.564
+183
+00:12:09.184 --> 00:12:12.324
 and its GPO stays linked
 for that population only.
 
-183
-00:12:12.564 --> 00:12:16.206
+184
+00:12:12.324 --> 00:12:15.966
 The answers send settings to
 four landing zones in Intune,
 
-184
-00:12:16.206 --> 00:12:18.460
+185
+00:12:15.966 --> 00:12:18.220
 and the slide has their limits.
 
-185
-00:12:22.210 --> 00:12:25.691
+186
+00:12:21.970 --> 00:12:25.451
 While a population has both
 GPOs and Intune policies,
 
-186
-00:12:25.691 --> 00:12:27.985
+187
+00:12:25.451 --> 00:12:27.745
 three conflict systems are in play.
 
-187
-00:12:27.985 --> 00:12:32.673
+188
+00:12:27.745 --> 00:12:32.433
 Inside Intune, configuration policies
 have no precedence over each other.
 
-188
-00:12:32.673 --> 00:12:36.007
+189
+00:12:32.433 --> 00:12:35.767
 A conflict is reported and
 the setting might not apply,
 
-189
-00:12:36.007 --> 00:12:38.897
+190
+00:12:35.767 --> 00:12:38.657
 so each setting gets
 exactly one owning policy.
 
-190
-00:12:38.897 --> 00:12:43.589
+191
+00:12:38.657 --> 00:12:43.349
 The chapter also corrects earlier program
 material: there's no last-write-wins,
 
-191
-00:12:43.589 --> 00:12:48.136
+192
+00:12:43.349 --> 00:12:47.896
 and endpoint security doesn't
 automatically beat configuration profiles.
 
-192
-00:12:48.136 --> 00:12:53.407
+193
+00:12:47.896 --> 00:12:53.167
 Between Group Policy and MDM, Group Policy
 keeps winning unless you change that,
 
-193
-00:12:53.407 --> 00:12:56.522
+194
+00:12:53.167 --> 00:12:56.282
 and outside the core policy
 settings it's a race.
 
-194
-00:12:56.522 --> 00:12:59.227
+195
+00:12:56.282 --> 00:12:58.987
 Between Configuration Manager and Intune,
 
-195
-00:12:59.227 --> 00:13:03.434
+196
+00:12:58.987 --> 00:13:03.194
 the co-management slider decides,
 with a couple of traps on the slide.
 
-196
-00:13:03.434 --> 00:13:08.557
+197
+00:13:03.194 --> 00:13:08.317
 Disabling a GPO link is the moment
 production behavior changes, so it's gated:
 
-197
-00:13:08.557 --> 00:13:11.483
+198
+00:13:08.317 --> 00:13:11.243
 freeze, back up, prove
 the replacement works,
 
-198
-00:13:11.483 --> 00:13:15.260
+199
+00:13:11.243 --> 00:13:15.020
 then disable the link with
 one reversible command.
 
-199
-00:13:19.010 --> 00:13:24.017
+200
+00:13:18.770 --> 00:13:23.777
 Chapter 08 breaks the seven phases into
 working tasks, with durations from the
 
-200
-00:13:24.017 --> 00:13:29.410
+201
+00:13:23.777 --> 00:13:29.170
 program's reference plan for a large fleet
 that already runs Configuration Manager.
 
-201
-00:13:29.410 --> 00:13:34.138
+202
+00:13:29.170 --> 00:13:33.898
 First comes the inventory and classification,
 then co-management for a pilot,
 
-202
-00:13:34.138 --> 00:13:39.235
+203
+00:13:33.898 --> 00:13:38.995
 then building every policy unassigned, with
 the riskier protections in audit mode.
 
-203
-00:13:39.235 --> 00:13:43.490
+204
+00:13:38.995 --> 00:13:43.250
 The pilot is about five percent of
 the fleet, representative across
 
-204
-00:13:43.490 --> 00:13:47.973
+205
+00:13:43.250 --> 00:13:47.733
 tiers and regions, and the GPOs stay
 linked so conflicts can be measured.
 
-205
-00:13:47.973 --> 00:13:53.383
+206
+00:13:47.733 --> 00:13:53.143
 Then four waves of three weeks each, and
 finally the links and GPOs are disabled,
 
-206
-00:13:53.383 --> 00:13:56.047
+207
+00:13:53.143 --> 00:13:55.807
 kept ninety days, backed up and deleted.
 
-207
-00:13:56.047 --> 00:14:01.385
+208
+00:13:55.807 --> 00:14:01.145
 On these estimates, the program reaches the
 last phase in roughly thirty-four weeks.
 
-208
-00:14:01.385 --> 00:14:04.892
+209
+00:14:01.145 --> 00:14:04.652
 One reminder: rolling back
 a pilot means reassigning a
 
-209
-00:14:04.892 --> 00:14:09.060
+210
+00:14:04.652 --> 00:14:08.820
 policy with the old value, not
 just removing the assignment.
 
-210
-00:14:12.810 --> 00:14:17.622
+211
+00:14:12.570 --> 00:14:17.382
 The policy library has five types, and
 every policy is assigned to dynamic
 
-211
-00:14:17.622 --> 00:14:22.197
+212
+00:14:17.382 --> 00:14:21.957
 device groups built from attributes,
 which replaces OU-based scoping.
 
-212
-00:14:22.197 --> 00:14:26.740
+213
+00:14:21.957 --> 00:14:26.500
 Those attributes are the device's own
 extension attributes, written through
 
-213
-00:14:26.740 --> 00:14:30.786
+214
+00:14:26.500 --> 00:14:30.546
 Microsoft Graph, with one numbering
 and one fixed spelling per value.
 
-214
-00:14:30.786 --> 00:14:35.635
+215
+00:14:30.546 --> 00:14:35.395
 The correction that matters: assignment
 filters can't read extension attributes.
 
-215
-00:14:35.635 --> 00:14:38.621
+216
+00:14:35.395 --> 00:14:38.381
 Attribute targeting
 belongs in the group rule;
 
-216
-00:14:38.621 --> 00:14:42.297
+217
+00:14:38.381 --> 00:14:42.057
 filters work on Intune properties
 like join type or model.
 
-217
-00:14:42.297 --> 00:14:45.711
+218
+00:14:42.057 --> 00:14:45.471
 Three Microsoft facts shape
 every compliance policy.
 
-218
-00:14:45.711 --> 00:14:49.235
+219
+00:14:45.471 --> 00:14:48.995
 Noncompliance actions are
 scheduled in days, not hours.
 
-219
-00:14:49.235 --> 00:14:50.617
+220
+00:14:48.995 --> 00:14:50.377
 There's no block action;
 
-220
-00:14:50.617 --> 00:14:54.835
+221
+00:14:50.377 --> 00:14:54.595
 blocking is what Conditional Access
 does with a noncompliant device.
 
-221
-00:14:54.835 --> 00:14:58.040
+222
+00:14:54.595 --> 00:14:57.800
 And encryption and boot
 checks are measured at boot,
 
-222
-00:14:58.040 --> 00:15:00.723
+223
+00:14:57.800 --> 00:15:00.483
 so a newly encrypted
 device needs a restart.
 
-223
-00:15:00.723 --> 00:15:05.520
+224
+00:15:00.483 --> 00:15:05.280
 The slide has the compliance set,
 including a strict Tier 0 policy.
 
-224
-00:15:09.270 --> 00:15:12.786
+225
+00:15:09.080 --> 00:15:12.524
 Endpoint security policies
 aren't a higher-priority source;
 
-225
-00:15:12.786 --> 00:15:16.020
+226
+00:15:12.524 --> 00:15:15.692
 they have the same standing
 as configuration profiles.
 
-226
-00:15:16.020 --> 00:15:20.839
+227
+00:15:15.692 --> 00:15:20.372
 In the program's library, though, they
 own every Defender, BitLocker, firewall,
 
-227
-00:15:20.839 --> 00:15:23.210
+228
+00:15:20.372 --> 00:15:22.700
 account protection and LAPS setting,
 
-228
-00:15:23.210 --> 00:15:27.570
+229
+00:15:22.700 --> 00:15:26.980
 and the settings catalog profiles
 that duplicated them are retired.
 
-229
-00:15:27.570 --> 00:15:29.632
+230
+00:15:26.980 --> 00:15:28.755
 The slide walks through each one.
 
-230
-00:15:29.632 --> 00:15:30.858
+231
+00:15:28.755 --> 00:15:30.043
 A few highlights.
 
-231
-00:15:30.858 --> 00:15:35.393
+232
+00:15:30.043 --> 00:15:34.256
 Sending every file sample to Microsoft
 can upload organizational data,
 
-232
-00:15:35.393 --> 00:15:37.207
+233
+00:15:34.256 --> 00:15:35.942
 so that's the data owner's call.
 
-233
-00:15:37.207 --> 00:15:41.423
+234
+00:15:35.942 --> 00:15:40.302
 Silent encryption and a TPM PIN
 can't apply to the same device,
 
-234
-00:15:41.423 --> 00:15:44.120
+235
+00:15:40.302 --> 00:15:43.092
 so Tier 0 gets its own BitLocker policy.
 
-235
-00:15:44.120 --> 00:15:48.657
+236
+00:15:43.092 --> 00:15:47.367
 On an Entra-joined device, the
 firewall's domain profile doesn't apply.
 
-236
-00:15:48.657 --> 00:15:52.777
+237
+00:15:47.367 --> 00:15:51.224
 Attack surface reduction rules
 run in audit for thirty days,
 
-237
-00:15:52.777 --> 00:15:55.908
+238
+00:15:51.224 --> 00:15:54.155
 then warn for two weeks,
 then block, ring by ring.
 
-238
-00:15:55.908 --> 00:16:00.170
+239
+00:15:54.155 --> 00:15:58.001
 And Windows LAPS now manages a
 custom local administrator account,
 
-239
-00:16:00.170 --> 00:16:02.833
+240
+00:15:58.001 --> 00:16:00.405
 with the built-in Administrator disabled.
 
-240
-00:16:02.833 --> 00:16:05.237
+241
+00:16:00.405 --> 00:16:02.650
 Appendix A flags the crosswalk traps,
 
-241
-00:16:05.237 --> 00:16:04.050
+242
+00:16:02.650 --> 00:16:06.660
 such as a logon message breaking
 Autopilot pre-provisioning.
 
-242
-00:16:04.050 --> 00:16:06.308
+243
+00:16:10.410 --> 00:16:12.668
 Module 3 is servers under Azure Arc.
 
-243
-00:16:06.308 --> 00:16:08.799
+244
+00:16:12.668 --> 00:16:15.159
 Intune doesn't support Windows Server,
 
-244
-00:16:08.799 --> 00:16:12.225
+245
+00:16:15.159 --> 00:16:18.585
 so Arc takes over the job
 Group Policy did for servers.
 
-245
-00:16:12.225 --> 00:16:15.133
+246
+00:16:18.585 --> 00:16:21.493
 Arc gives a server an
 address in the control plane;
 
-246
-00:16:15.133 --> 00:16:19.110
+247
+00:16:21.493 --> 00:16:25.470
 what governs it is everything
 you then attach to that address.
 
-247
-00:16:22.860 --> 00:16:26.148
+248
+00:16:29.220 --> 00:16:32.508
 Arc is the management plane,
 not the identity plane.
 
-248
-00:16:26.148 --> 00:16:29.979
+249
+00:16:32.508 --> 00:16:36.339
 Onboarding doesn't change how
 a server authenticates users or
 
-249
-00:16:29.979 --> 00:16:33.884
+250
+00:16:36.339 --> 00:16:40.244
 whether it's domain-joined, so keep
 the two separate in every plan.
 
-250
-00:16:33.884 --> 00:16:38.695
+251
+00:16:40.244 --> 00:16:45.055
 What changes: the server becomes an
 Azure resource, with role-based access,
 
-251
-00:16:38.695 --> 00:16:43.110
+252
+00:16:45.055 --> 00:16:49.470
 tags and Azure Policy, and extensions
 that run with full privileges.
 
-252
-00:16:43.110 --> 00:16:47.422
+253
+00:16:49.470 --> 00:16:53.782
 What doesn't: its domain membership,
 its workload and where it runs.
 
-253
-00:16:47.422 --> 00:16:49.398
+254
+00:16:53.782 --> 00:16:55.758
 Arc isn't a migration to Azure.
 
-254
-00:16:49.398 --> 00:16:51.497
+255
+00:16:55.758 --> 00:16:57.857
 Two properties shape operations.
 
-255
-00:16:51.497 --> 00:16:53.223
+256
+00:16:57.857 --> 00:16:59.583
 Azure is the source of truth,
 
-256
-00:16:53.223 --> 00:16:56.673
+257
+00:16:59.583 --> 00:17:03.033
 so every change is checked
 before it reaches the server.
 
-257
-00:16:56.673 --> 00:16:58.922
+258
+00:17:03.033 --> 00:17:05.282
 And connection state is evidence.
 
-258
-00:16:58.922 --> 00:17:03.407
+259
+00:17:05.282 --> 00:17:09.767
 A server disconnected for fourteen
 days loses its baseline assignments,
 
-259
-00:17:03.407 --> 00:17:05.760
+260
+00:17:09.767 --> 00:17:12.120
 and after forty-five days it can expire.
 
-260
-00:17:05.760 --> 00:17:09.175
+261
+00:17:12.120 --> 00:17:15.535
 Plan cost by service, too;
 with the right licensing,
 
-261
-00:17:09.175 --> 00:17:14.280
+262
+00:17:15.535 --> 00:17:20.640
 several management services come at
 no extra cost, once you attest it.
 
-262
-00:17:18.030 --> 00:17:21.887
+263
+00:17:24.390 --> 00:17:28.247
 Here's why this matters: the Arc
 track is servers wherever they run,
 
-263
-00:17:21.887 --> 00:17:24.530
+264
+00:17:28.247 --> 00:17:30.890
 and the inventory needs
 everything else too.
 
-264
-00:17:24.530 --> 00:17:30.388
+265
+00:17:30.890 --> 00:17:36.748
 Arc covers Windows Server 2016 through
 2025, the supported Linux distributions,
 
-265
-00:17:30.388 --> 00:17:35.109
+266
+00:17:36.748 --> 00:17:41.469
 physical servers and any hypervisor,
 VMware VMs through vCenter,
 
-266
-00:17:35.109 --> 00:17:40.617
+267
+00:17:41.469 --> 00:17:46.977
 and AWS and Google Cloud instances, with
 Google's connector still in preview.
 
-267
-00:17:40.617 --> 00:17:42.266
+268
+00:17:46.977 --> 00:17:48.626
 Azure VMs don't need Arc.
 
-268
-00:17:42.266 --> 00:17:46.692
+269
+00:17:48.626 --> 00:17:53.052
 AIX, Solaris, the mainframe and
 network devices aren't covered.
 
-269
-00:17:46.692 --> 00:17:52.496
+270
+00:17:53.052 --> 00:17:58.856
 So every device lands in one of four tiers:
 Intune or Arc; its own tool, with the
 
-270
-00:17:52.496 --> 00:17:54.742
+271
+00:17:58.856 --> 00:18:01.102
 CMDB holding its attributes;
 
-271
-00:17:54.742 --> 00:17:59.142
+272
+00:18:01.102 --> 00:18:05.502
 discovered and monitored only;
 or segmented and retired.
 
-272
-00:17:59.142 --> 00:18:03.005
+273
+00:18:05.502 --> 00:18:09.365
 A device in no tier is a finding
 against the inventory control.
 
-273
-00:18:03.005 --> 00:18:05.540
+274
+00:18:09.365 --> 00:18:11.900
 Next, getting ready to onboard.
 
-274
-00:18:09.290 --> 00:18:12.428
+275
+00:18:15.650 --> 00:18:18.788
 Before the first server
 connects, settle four things.
 
-275
-00:18:12.428 --> 00:18:13.553
+276
+00:18:18.788 --> 00:18:19.913
 Roles first.
 
-276
-00:18:13.553 --> 00:18:15.456
+277
+00:18:19.913 --> 00:18:21.816
 Use the narrowest built-in roles,
 
-277
-00:18:15.456 --> 00:18:19.827
+278
+00:18:21.816 --> 00:18:26.187
 and remember that extensions run
 arbitrary scripts with full privileges.
 
-278
-00:18:19.827 --> 00:18:24.192
+279
+00:18:26.187 --> 00:18:30.552
 Microsoft says to treat any Contributor
 on an Arc resource as an indirect
 
-279
-00:18:24.192 --> 00:18:27.625
+280
+00:18:30.552 --> 00:18:33.985
 administrator of the server,
 so scope those roles tightly
 
-280
-00:18:27.625 --> 00:18:30.916
+281
+00:18:33.985 --> 00:18:37.276
 and hold them through
 Privileged Identity Management.
 
-281
-00:18:30.916 --> 00:18:35.905
+282
+00:18:37.276 --> 00:18:42.265
 Network: the agent only talks outbound
 over 443, with no inbound rule,
 
-282
-00:18:35.905 --> 00:18:40.628
+283
+00:18:42.265 --> 00:18:46.988
 and a private link scope keeps
 that traffic off public networks.
 
-283
-00:18:40.628 --> 00:18:44.627
+284
+00:18:46.988 --> 00:18:50.987
 Run the agent's connectivity check
 from a representative server first.
 
-284
-00:18:44.627 --> 00:18:47.708
+285
+00:18:50.987 --> 00:18:54.068
 Tags: settle one taxonomy
 at connection time,
 
-285
-00:18:47.708 --> 00:18:51.953
+286
+00:18:54.068 --> 00:18:58.313
 because tags drive policy scope,
 patching and cost reporting.
 
-286
-00:18:51.953 --> 00:18:55.351
+287
+00:18:58.313 --> 00:19:01.711
 And images: install the
 agent in your golden image,
 
-287
-00:18:55.351 --> 00:19:00.180
+288
+00:19:01.711 --> 00:19:06.540
 but never connect the image, or
 every clone shares one resource ID.
 
-288
-00:19:03.930 --> 00:19:05.718
+289
+00:19:10.290 --> 00:19:12.078
 Onboarding runs in waves.
 
-289
-00:19:05.718 --> 00:19:10.067
+290
+00:19:12.078 --> 00:19:16.427
 Each wave creates its credential,
 connects a set of servers, attaches the
 
-290
-00:19:10.067 --> 00:19:14.779
+291
+00:19:16.427 --> 00:19:21.139
 baseline on the same change, verifies,
 and then removes what onboarding needed.
 
-291
-00:19:14.779 --> 00:19:17.130
+292
+00:19:21.139 --> 00:19:23.490
 Microsoft supports many methods.
 
-292
-00:19:17.130 --> 00:19:21.371
+293
+00:19:23.490 --> 00:19:27.731
 The program recommends a dedicated
 service principal that signs in with a
 
-293
-00:19:21.371 --> 00:19:25.680
+294
+00:19:27.731 --> 00:19:32.040
 certificate, deployed through the
 automation the server team already runs.
 
-294
-00:19:25.680 --> 00:19:29.217
+295
+00:19:32.040 --> 00:19:35.577
 That credential is needed only
 while the connect command runs,
 
-295
-00:19:29.217 --> 00:19:31.530
+296
+00:19:35.577 --> 00:19:37.890
 so keep its life short
 and its scope small.
 
-296
-00:19:31.530 --> 00:19:33.824
+297
+00:19:37.890 --> 00:19:40.184
 Someone holding it could connect servers
 
-297
-00:19:33.824 --> 00:19:36.642
+298
+00:19:40.184 --> 00:19:43.002
 outside your organization
 into your subscription.
 
-298
-00:19:36.642 --> 00:19:40.042
+299
+00:19:43.002 --> 00:19:46.402
 Protect it in deployment,
 too: a secret in a hand-built
 
-299
-00:19:40.042 --> 00:19:44.231
+300
+00:19:46.402 --> 00:19:50.591
 startup script is readable by
 every domain user through SYSVOL.
 
-300
-00:19:44.231 --> 00:19:48.485
+301
+00:19:50.591 --> 00:19:54.845
 And for sensitive servers, set
 local controls Azure can't override,
 
-301
-00:19:48.485 --> 00:19:50.690
+302
+00:19:54.845 --> 00:19:57.050
 like an extension allowlist.
 
-302
-00:19:54.440 --> 00:19:57.672
+303
+00:20:00.800 --> 00:20:04.032
 A connected server is
 addressable, not yet governed.
 
-303
-00:19:57.672 --> 00:20:00.237
+304
+00:20:04.032 --> 00:20:06.597
 Three things get attached
 on the same change.
 
-304
-00:20:00.237 --> 00:20:03.525
+305
+00:20:06.597 --> 00:20:09.885
 Configuration, through
 Azure machine configuration,
 
-305
-00:20:03.525 --> 00:20:08.644
+306
+00:20:09.885 --> 00:20:15.004
 which audits or sets operating system
 settings and reports compliance per machine,
 
-306
-00:20:08.644 --> 00:20:11.204
+307
+00:20:15.004 --> 00:20:17.564
 scoped by Azure resource
 rather than by OU.
 
-307
-00:20:11.204 --> 00:20:15.884
+308
+00:20:17.564 --> 00:20:22.244
 Keep the customized baseline in the
 governance repository as policy-as-code,
 
-308
-00:20:15.884 --> 00:20:19.614
+309
+00:20:22.244 --> 00:20:25.974
 and treat noncompliance as a
 finding, not a failed deployment.
 
-309
-00:20:19.614 --> 00:20:23.339
+310
+00:20:25.974 --> 00:20:29.699
 Patching, through Azure Update
 Manager, which assesses daily,
 
-310
-00:20:23.339 --> 00:20:26.846
+311
+00:20:29.699 --> 00:20:33.206
 patches in maintenance windows
 and groups servers by tag.
 
-311
-00:20:26.846 --> 00:20:29.488
+312
+00:20:33.206 --> 00:20:35.848
 And protection, through
 Defender for Servers.
 
-312
-00:20:29.488 --> 00:20:32.908
+313
+00:20:35.848 --> 00:20:39.268
 The program's FedRAMP
 Moderate scope uses Plan 2,
 
-313
-00:20:32.908 --> 00:20:35.873
+314
+00:20:39.268 --> 00:20:42.233
 plus Defender for SQL on SQL hosts.
 
-314
-00:20:35.873 --> 00:20:39.839
+315
+00:20:42.233 --> 00:20:46.199
 Onboard Defender through Arc,
 rather than installing it directly,
 
-315
-00:20:39.839 --> 00:20:42.350
+316
+00:20:46.199 --> 00:20:48.710
 which gives you only Plan 1 function.
 
-316
-00:20:46.100 --> 00:20:49.621
+317
+00:20:52.460 --> 00:20:55.981
 Arc is also how many organizations
 keep end-of-support servers
 
-317
-00:20:49.621 --> 00:20:52.938
+318
+00:20:55.981 --> 00:20:59.298
 patched while they migrate, and
 the dates are the point here.
 
-318
-00:20:52.938 --> 00:20:55.235
+319
+00:20:59.298 --> 00:21:01.595
 As of October twentieth, 2026,
 
-319
-00:20:55.235 --> 00:21:01.648
+320
+00:21:01.595 --> 00:21:08.008
 Windows Server 2012 and 2012 R2 receive
 no further security updates through any
 
-320
-00:21:01.648 --> 00:21:05.189
+321
+00:21:08.008 --> 00:21:11.549
 channel, so any still
 running is a red finding:
 
-321
-00:21:05.189 --> 00:21:09.113
+322
+00:21:11.549 --> 00:21:15.473
 migrate, upgrade, or isolate
 it and record the risk.
 
-322
-00:21:09.113 --> 00:21:14.141
+323
+00:21:15.473 --> 00:21:20.501
 Windows Server 2016's end of
 support is January twelfth, 2027,
 
-323
-00:21:14.141 --> 00:21:19.874
+324
+00:21:20.501 --> 00:21:26.234
 so any host that remains is an exception:
 enroll it in ESUs before then.
 
-324
-00:21:19.874 --> 00:21:23.599
+325
+00:21:26.234 --> 00:21:29.959
 Arc servers can also use
 Entra ID for Remote Desktop,
 
-325
-00:21:23.599 --> 00:21:28.277
+326
+00:21:29.959 --> 00:21:34.637
 but only on Server 2025 or Windows
 11 24H2, and Conditional Access
 
-326
-00:21:28.277 --> 00:21:33.387
+327
+00:21:34.637 --> 00:21:39.747
 isn't supported there; the control is
 role-based access held through PIM.
 
-327
-00:21:33.387 --> 00:21:39.100
+328
+00:21:39.747 --> 00:21:45.460
 And rollback has an order: remove
 extensions, disconnect, then uninstall.
 
-328
-00:21:42.850 --> 00:21:46.238
+329
+00:21:49.210 --> 00:21:52.598
 Module 4 is operating
 and evidencing the fleet.
 
-329
-00:21:46.238 --> 00:21:51.335
+330
+00:21:52.598 --> 00:21:57.695
 Once the GPOs are gone, a device's state
 has to be proved from three records:
 
-330
-00:21:51.335 --> 00:21:56.601
+331
+00:21:57.695 --> 00:22:02.961
 the policy library, the status Intune
 and Defender report, and the audit log.
 
-331
-00:21:56.601 --> 00:21:59.250
+332
+00:22:02.961 --> 00:22:05.610
 Operating means keeping them in agreement.
 
-332
-00:22:03.000 --> 00:22:08.102
+333
+00:22:09.410 --> 00:22:14.612
 Compliance policies decide whether a device
 is compliant; Conditional Access decides
 
-333
-00:22:08.102 --> 00:22:12.575
+334
+00:22:14.612 --> 00:22:19.172
 what a noncompliant device can reach,
 and Access and Privilege owns that part.
 
-334
-00:22:12.575 --> 00:22:15.338
+335
+00:22:19.172 --> 00:22:21.834
 This book's job is making
 the signal accurate.
 
-335
-00:22:15.338 --> 00:22:18.412
+336
+00:22:21.834 --> 00:22:24.697
 Two tenant settings
 sit above every policy.
 
-336
-00:22:18.412 --> 00:22:23.688
-Devices with no compliance policy default
-to compliant, and the program flips that,
-
 337
-00:22:23.688 --> 00:22:27.663
-so a device that falls outside
-every group can't pass by default.
+00:22:24.697 --> 00:22:29.812
+Devices with no compliance policy default
+to compliant, and the workbook recommends
 
 338
-00:22:27.663 --> 00:22:31.559
+00:22:29.812 --> 00:22:34.422
+flipping that, so a device that falls
+outside every group can't pass by default.
+
+339
+00:22:34.422 --> 00:22:38.018
 And compliance status stays
 valid for thirty days by default;
 
-339
-00:22:31.559 --> 00:22:35.379
-the program uses fourteen, short
-enough that a device left in
-
 340
-00:22:35.379 --> 00:22:39.199
-a drawer loses access, long enough
-not to catch staff on leave.
+00:22:38.018 --> 00:22:41.895
+the workbook recommends fourteen,
+short enough that a device left
 
 341
-00:22:39.199 --> 00:22:40.972
-Read the dashboard carefully,
+00:22:41.895 --> 00:22:45.560
+in a drawer loses access, long
+enough not to catch staff on leave.
 
 342
-00:22:40.972 --> 00:22:44.800
+00:22:45.560 --> 00:22:47.241
+Read the dashboard carefully,
+
+343
+00:22:47.241 --> 00:22:50.872
 because some statuses hide devices
 from the noncompliant count.
 
-343
-00:22:44.800 --> 00:22:49.306
+344
+00:22:50.872 --> 00:22:55.220
 And on Tier 0, a Defender detection
 becomes a compliance failure,
 
-344
-00:22:49.306 --> 00:22:51.200
+345
+00:22:55.220 --> 00:22:57.010
 and so a loss of access.
 
-345
-00:22:54.950 --> 00:22:58.660
+346
+00:23:00.810 --> 00:23:04.200
 Intune manages Windows updates
 through four policy types,
 
-346
-00:22:58.660 --> 00:23:01.612
+347
+00:23:04.200 --> 00:23:06.898
 and the rings stage each
 month's quality update.
 
-347
-00:23:01.612 --> 00:23:05.312
+348
+00:23:06.898 --> 00:23:10.368
 The ring names follow Windows
 Autopatch, Test, First,
 
-348
-00:23:05.312 --> 00:23:09.613
+349
+00:23:10.368 --> 00:23:14.460
 Fast and Broad, from the engineering
 lab out to everyone else.
 
-349
-00:23:09.613 --> 00:23:11.675
+350
+00:23:14.460 --> 00:23:16.672
 The values are the program's design.
 
-350
-00:23:11.675 --> 00:23:16.795
+351
+00:23:16.672 --> 00:23:21.611
 With them, a quality update reaches every
 online device within about sixteen days
 
-351
-00:23:16.795 --> 00:23:21.538
+352
+00:23:21.611 --> 00:23:26.185
 of release, and an update that breaks an
 early ring can be paused before Broad.
 
-352
-00:23:21.538 --> 00:23:28.399
+353
+00:23:26.185 --> 00:23:32.535
 Autopatch automates all of this, and it's
 included for GCC customers with G3 or G5.
 
-353
-00:23:28.399 --> 00:23:32.425
+354
+00:23:32.535 --> 00:23:36.473
 It maintains its own rings, so
 don't assign yours to its devices.
 
-354
-00:23:32.425 --> 00:23:39.309
+355
+00:23:36.473 --> 00:23:43.181
 And version currency: 23H2 Enterprise
 stops receiving updates on November tenth,
 
-355
-00:23:39.309 --> 00:23:43.450
+356
+00:23:43.181 --> 00:23:46.750
 2026, so feature updates target 25H2 now.
 
-356
-00:23:49.520 --> 00:23:54.277
+357
+00:23:50.500 --> 00:23:55.257
 Intune, Entra ID and Defender each
 keep their own device inventory,
 
-357
-00:23:54.277 --> 00:23:57.045
+358
+00:23:55.257 --> 00:23:58.025
 and they disagree in predictable ways.
 
-358
-00:23:57.045 --> 00:24:00.757
+359
+00:23:58.025 --> 00:24:01.737
 The program reconciles them
 weekly on the Entra device ID.
 
-359
-00:24:00.757 --> 00:24:05.150
+360
+00:24:01.737 --> 00:24:06.130
 Every enrolled device needs an Entra
 object with its attributes set and
 
-360
-00:24:05.150 --> 00:24:09.470
+361
+00:24:06.130 --> 00:24:10.450
 a healthy Defender sensor, and a device
 missing from any one is a finding.
 
-361
-00:24:09.470 --> 00:24:13.145
+362
+00:24:10.450 --> 00:24:14.125
 That same comparison is the
 evidence for a complete inventory.
 
-362
-00:24:13.145 --> 00:24:18.346
+363
+00:24:14.125 --> 00:24:19.326
 Treat stale records with care: cleanup
 rules hide devices but don't delete them,
 
-363
-00:24:18.346 --> 00:24:23.307
+364
+00:24:19.326 --> 00:24:24.287
 and Entra's sign-in date isn't updated
 every time, so disable before deleting.
 
-364
-00:24:23.307 --> 00:24:25.254
+365
+00:24:24.287 --> 00:24:26.234
 Retirement follows a fixed order,
 
-365
-00:24:25.254 --> 00:24:28.382
+366
+00:24:26.234 --> 00:24:29.362
 because the order decides
 what can still be recovered.
 
-366
-00:24:28.382 --> 00:24:33.800
+367
+00:24:29.362 --> 00:24:34.780
 Export the BitLocker keys and LAPS password
 first, then wipe, deregister and delete,
 
-367
-00:24:33.800 --> 00:24:39.110
+368
+00:24:34.780 --> 00:24:40.090
 and delete the Entra object last, because
 that permanently removes its keys.
 
-368
-00:24:42.860 --> 00:24:47.025
+369
+00:24:43.840 --> 00:24:48.005
 Drift is a gap between the policy
 library and what a device reports,
 
-369
-00:24:47.025 --> 00:24:52.022
+370
+00:24:48.005 --> 00:24:53.002
 one the policy should have prevented, like
 BitLocker off or an OS below the floor.
 
-370
-00:24:52.022 --> 00:24:56.666
+371
+00:24:53.002 --> 00:24:57.646
 The program finds it with the same loop
 as the governed path: a daily export,
 
-371
-00:24:56.666 --> 00:25:00.701
+372
+00:24:57.646 --> 00:25:01.681
 a comparison with the library,
 classification, and remediation,
 
-372
-00:25:00.701 --> 00:25:03.898
+373
+00:25:01.681 --> 00:25:04.878
 with policy changes going
 through change control.
 
-373
-00:25:03.898 --> 00:25:05.209
+374
+00:25:04.878 --> 00:25:06.189
 The catch is timing.
 
-374
-00:25:05.209 --> 00:25:09.862
+375
+00:25:06.189 --> 00:25:10.842
 Intune's audit logs arrive in Log
 Analytics right away, but compliance and
 
-375
-00:25:09.862 --> 00:25:14.972
+376
+00:25:10.842 --> 00:25:15.952
 inventory data are exported once a day and
 can take up to forty-eight hours to land.
 
-376
-00:25:14.972 --> 00:25:19.111
+377
+00:25:15.952 --> 00:25:20.091
 So those tables are for trends and
 evidence, not minute-level alerts.
 
-377
-00:25:19.111 --> 00:25:22.607
+378
+00:25:20.091 --> 00:25:23.587
 That's why fleet-wide alerts
 come from the daily export,
 
-378
-00:25:22.607 --> 00:25:26.260
+379
+00:25:23.587 --> 00:25:27.240
 but Tier 0 noncompliance is
 polled from Graph every hour.
 
-379
-00:25:26.260 --> 00:25:29.570
+380
+00:25:27.240 --> 00:25:30.550
 Otherwise the alert would
 arrive two days late.
 
-380
-00:25:33.320 --> 00:25:35.195
+381
+00:25:34.300 --> 00:25:36.175
 Last, what the assessor reads.
 
-381
-00:25:35.195 --> 00:25:38.471
+382
+00:25:36.175 --> 00:25:39.451
 The evidence is the records
 the services already keep,
 
-382
-00:25:38.471 --> 00:25:42.401
+383
+00:25:39.451 --> 00:25:43.381
 exported on a schedule and retained,
 mapped to the configuration
 
-383
-00:25:42.401 --> 00:25:48.370
+384
+00:25:43.381 --> 00:25:49.350
 management and flaw remediation
 controls in NIST SP 800-53.
 
-384
-00:25:48.370 --> 00:25:52.682
+385
+00:25:49.350 --> 00:25:53.662
 Baseline configuration is the policy
 library under version control.
 
-385
-00:25:52.682 --> 00:25:55.545
+386
+00:25:53.662 --> 00:25:56.525
 Inventory is the weekly reconciliation.
 
-386
-00:25:55.545 --> 00:25:57.819
+387
+00:25:56.525 --> 00:25:58.799
 Flaw remediation is the ring table,
 
-387
-00:25:57.819 --> 00:26:01.270
+388
+00:25:58.799 --> 00:26:02.250
 whose deadlines set the
 organization's patch period.
 
-388
-00:26:01.270 --> 00:26:03.408
+389
+00:26:02.250 --> 00:26:04.388
 Two GCC facts matter.
 
-389
-00:26:03.408 --> 00:26:06.139
+390
+00:26:04.388 --> 00:26:07.119
 Intune in GCC uses the commercial service,
 
-390
-00:26:06.139 --> 00:26:11.369
+391
+00:26:07.119 --> 00:26:12.349
 and Windows Update for Business reports
 don't meet GCC compliance requirements,
 
-391
-00:26:11.369 --> 00:26:15.194
+392
+00:26:12.349 --> 00:26:16.174
 so patch evidence comes from
 Intune and Autopatch reports.
 
-392
-00:26:15.194 --> 00:26:20.253
+393
+00:26:16.174 --> 00:26:21.233
 So, from Monday: inventory and triage
 every GPO, set the compliance defaults,
 
-393
-00:26:20.253 --> 00:26:24.332
+394
+00:26:21.233 --> 00:26:25.312
 carry procurement into the group
 tag, onboard servers with a
 
-394
-00:26:24.332 --> 00:26:29.145
+395
+00:26:25.312 --> 00:26:30.125
 short-lived certificate principal,
 and reconcile inventories weekly.
 
-395
-00:26:29.145 --> 00:26:29.960
+396
+00:26:30.125 --> 00:26:30.940
 Thank you.

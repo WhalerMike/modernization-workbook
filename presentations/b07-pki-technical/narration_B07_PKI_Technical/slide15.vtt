@@ -1,64 +1,64 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.462
+00:00:00.100 --> 00:00:05.200
 Chapter 04 records what AD CS is
 kept for, and when each use ends.
 
 2
-00:00:05.462 --> 00:00:10.472
+00:00:05.200 --> 00:00:10.253
 Domain controller certificates stay
 until the last domain controller retires,
 
 3
-00:00:10.472 --> 00:00:13.538
+00:00:10.253 --> 00:00:13.375
 because servers can't get
 Cloud PKI certificates.
 
 4
-00:00:13.538 --> 00:00:16.738
+00:00:13.375 --> 00:00:16.404
 LDAPS, RADIUS and VPN server certificates,
 
 5
-00:00:16.738 --> 00:00:20.762
+00:00:16.404 --> 00:00:20.213
 network equipment and HSM-held
 code signing stay too.
 
 6
-00:00:20.762 --> 00:00:23.291
+00:00:20.213 --> 00:00:22.583
 That leaves internal server certificates,
 
 7
-00:00:23.291 --> 00:00:25.749
-and the program's
-decision has three parts.
+00:00:22.583 --> 00:00:25.350
+and the workbook's
+recommendation has three parts.
 
 8
-00:00:25.749 --> 00:00:28.560
+00:00:25.350 --> 00:00:27.990
 Internal names come from
 the retained AD CS,
 
 9
-00:00:28.560 --> 00:00:33.322
+00:00:27.990 --> 00:00:32.465
 but they're requested and renewed
 through CyberArk Certificate Manager,
 
 10
-00:00:33.322 --> 00:00:38.162
+00:00:32.465 --> 00:00:37.012
 so every one has an owner, an expiry
 alert and automated renewal in one place.
 
 11
-00:00:38.162 --> 00:00:42.363
+00:00:37.012 --> 00:00:41.038
 Internet-facing names come from a
 public CA, through the same platform.
 
 12
-00:00:42.363 --> 00:00:46.827
+00:00:41.038 --> 00:00:45.164
 And after Active Directory retires,
 issuance moves to a standalone
 
 13
-00:00:46.827 --> 00:00:50.640
+00:00:45.164 --> 00:00:48.626
 CA under the same root, so
 there's no new root to distribute.

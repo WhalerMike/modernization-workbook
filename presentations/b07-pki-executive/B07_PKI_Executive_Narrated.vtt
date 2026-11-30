@@ -439,597 +439,597 @@ service, with every ceremony dated.
 Servers still need an issuer.
 
 92
-00:06:05.260 --> 00:06:08.701
+00:06:05.310 --> 00:06:08.565
 Microsoft's issuers don't
 renew server certificates,
 
 93
-00:06:08.701 --> 00:06:11.047
+00:06:08.565 --> 00:06:10.785
 public certificates or appliances.
 
 94
-00:06:11.047 --> 00:06:13.937
+00:06:10.785 --> 00:06:13.424
 Something has to find those
 and renew them on time,
 
 95
-00:06:13.937 --> 00:06:15.910
+00:06:13.424 --> 00:06:15.260
 and that's the lifecycle platform.
 
 96
-00:06:15.910 --> 00:06:19.093
-The program uses CyberArk
-Certificate Manager,
+00:06:15.260 --> 00:06:18.689
+The workbook recommends
+CyberArk Certificate Manager,
 
 97
-00:06:19.093 --> 00:06:22.435
-from a vendor it already has,
-and adds no second tool.
+00:06:18.689 --> 00:06:22.410
+from a vendor the program already
+has, so it adds no second tool.
 
 98
-00:06:22.435 --> 00:06:27.240
+00:06:22.410 --> 00:06:26.979
 Server certificates for internal names
 come from the retained internal authority,
 
 99
-00:06:27.240 --> 00:06:30.810
+00:06:26.979 --> 00:06:30.373
 requested and renewed through
 the platform instead of by hand.
 
 100
-00:06:30.810 --> 00:06:32.860
+00:06:30.373 --> 00:06:32.348
 One fact shaped the deployment.
 
 101
-00:06:32.860 --> 00:06:37.712
+00:06:32.348 --> 00:06:36.932
 As of October 2026 the platform's
 cloud edition had no FedRAMP listing,
 
 102
-00:06:37.712 --> 00:06:42.397
+00:06:36.932 --> 00:06:41.359
 so the program runs the self-hosted
 edition inside its own boundary.
 
 103
-00:06:42.397 --> 00:06:45.611
+00:06:41.359 --> 00:06:44.474
 The decision for the sponsor
 and CIO: confirm that,
 
 104
-00:06:45.611 --> 00:06:48.510
+00:06:44.474 --> 00:06:47.285
 and revisit it when the
 Marketplace changes.
 
 105
-00:06:48.510 --> 00:06:50.170
+00:06:47.285 --> 00:06:49.020
 Then there's PIV.
 
 106
-00:06:53.920 --> 00:06:57.507
+00:06:52.770 --> 00:06:56.357
 PIV is the one part the
 migration doesn't re-issue.
 
 107
-00:06:57.507 --> 00:07:02.070
+00:06:56.357 --> 00:07:00.920
 Those certificates still come from the
 Federal PKI through the card system.
 
 108
-00:07:02.070 --> 00:07:07.201
+00:07:00.920 --> 00:07:06.051
 What changes is who trusts them: the federal
 root has to reach devices and servers,
 
 109
-00:07:07.201 --> 00:07:11.183
+00:07:06.051 --> 00:07:10.033
 and Entra ID has to check each
 card against its revocation list.
 
 110
-00:07:11.183 --> 00:07:12.569
+00:07:10.033 --> 00:07:11.419
 Two choices matter.
 
 111
-00:07:12.569 --> 00:07:16.744
+00:07:11.419 --> 00:07:15.594
 Every authority Entra trusts can
 sign in any user it's bound to,
 
 112
-00:07:16.744 --> 00:07:18.708
+00:07:15.594 --> 00:07:17.558
 so bindings have to be strong.
 
 113
-00:07:18.708 --> 00:07:21.581
+00:07:17.558 --> 00:07:20.431
 And a PIN-protected card
 counts as multifactor,
 
 114
-00:07:21.581 --> 00:07:26.519
+00:07:20.431 --> 00:07:25.369
 while a software certificate doesn't, so
 derived credentials need their own rule.
 
 115
-00:07:26.519 --> 00:07:30.911
+00:07:25.369 --> 00:07:29.761
 The decision for the CISO: require
 high-affinity bindings in production,
 
 116
-00:07:30.911 --> 00:07:34.582
+00:07:29.761 --> 00:07:33.432
 and send any weaker binding kept
 to the authorizing official.
 
 117
-00:07:34.582 --> 00:07:36.580
+00:07:33.432 --> 00:07:35.430
 So who owns all of this?
 
 118
-00:07:40.330 --> 00:07:44.782
+00:07:39.180 --> 00:07:43.632
 In most estates, the certificate
 authority belongs to whoever installed it,
 
 119
-00:07:44.782 --> 00:07:47.892
+00:07:43.632 --> 00:07:46.742
 and by default the domain's
 top administrators run it.
 
 120
-00:07:47.892 --> 00:07:49.367
+00:07:46.742 --> 00:07:48.217
 Nobody decided that.
 
 121
-00:07:49.367 --> 00:07:53.437
+00:07:48.217 --> 00:07:52.287
 In the target, the estate spreads
 across more systems, not fewer,
 
 122
-00:07:53.437 --> 00:07:57.818
+00:07:52.287 --> 00:07:56.668
 each with administrators holding
 a piece of what the agency trusts.
 
 123
-00:07:57.818 --> 00:08:00.993
+00:07:56.668 --> 00:07:59.843
 So the program separates who
 decides from who does the work.
 
 124
-00:08:00.993 --> 00:08:05.654
+00:07:59.843 --> 00:08:04.504
 The CISO sets issuance policy,
 trust anchors and binding strength.
 
 125
-00:08:05.654 --> 00:08:09.180
+00:08:04.504 --> 00:08:08.030
 The authorizing official accepts
 every standing exception.
 
 126
-00:08:09.180 --> 00:08:14.242
+00:08:08.030 --> 00:08:13.092
 The sponsor and CIO decide the hierarchy
 and when old authorities retire.
 
 127
-00:08:14.242 --> 00:08:19.009
+00:08:13.092 --> 00:08:17.859
 And their decision here: name one renewal
 owner for every certificate class,
 
 128
-00:08:19.009 --> 00:08:21.279
+00:08:17.859 --> 00:08:20.129
 recorded in the lifecycle platform.
 
 129
-00:08:21.279 --> 00:08:25.720
+00:08:20.129 --> 00:08:24.570
 Because an expiry is almost always
 an ownership failure first.
 
 130
-00:08:29.470 --> 00:08:33.190
+00:08:28.320 --> 00:08:32.040
 Certificate power is granted
 in four separate places:
 
 131
-00:08:33.190 --> 00:08:38.645
+00:08:32.040 --> 00:08:37.495
 the old authority's own permissions, Intune,
 Entra ID, and the lifecycle platform.
 
 132
-00:08:38.645 --> 00:08:40.457
+00:08:37.495 --> 00:08:39.307
 That's where hidden risk sits.
 
 133
-00:08:40.457 --> 00:08:44.332
+00:08:39.307 --> 00:08:43.182
 Several everyday console clicks
 are really risk decisions.
 
 134
-00:08:44.332 --> 00:08:46.720
+00:08:43.182 --> 00:08:45.570
 Leaving a template published just in case.
 
 135
-00:08:46.720 --> 00:08:50.553
+00:08:45.570 --> 00:08:49.403
 Trusting an authority in Entra
 without a revocation list,
 
 136
-00:08:50.553 --> 00:08:53.108
+00:08:49.403 --> 00:08:51.958
 so revoked certificates still sign in.
 
 137
-00:08:53.108 --> 00:08:55.220
+00:08:51.958 --> 00:08:54.070
 Leaving bindings at the weak default.
 
 138
-00:08:55.220 --> 00:08:57.578
+00:08:54.070 --> 00:08:56.428
 And the platform's own account can approve
 
 139
-00:08:57.578 --> 00:09:00.070
+00:08:56.428 --> 00:08:58.920
 certificates for every
 template it reaches.
 
 140
-00:09:00.070 --> 00:09:03.816
+00:08:58.920 --> 00:09:02.666
 The decision for the CISO: map
 every team in all four systems,
 
 141
-00:09:03.816 --> 00:09:07.263
+00:09:02.666 --> 00:09:06.113
 keep privileged roles eligible
 rather than permanent,
 
 142
-00:09:07.263 --> 00:09:11.758
+00:09:06.113 --> 00:09:10.608
 and make sure no one can both change
 and approve what an authority issues.
 
 143
-00:09:11.758 --> 00:09:13.760
+00:09:10.608 --> 00:09:12.610
 Then the migration itself.
 
 144
-00:09:17.510 --> 00:09:20.627
+00:09:16.360 --> 00:09:19.477
 The migration runs as six waves: assess,
 
 145
-00:09:20.627 --> 00:09:25.497
+00:09:19.477 --> 00:09:24.347
 build the foundation, pilot,
 scale, cut over, and decommission.
 
 146
-00:09:25.497 --> 00:09:29.850
+00:09:24.347 --> 00:09:28.700
 Each wave's exit gate is the next
 one's entry gate, and the durations,
 
 147
-00:09:29.850 --> 00:09:35.009
+00:09:28.700 --> 00:09:33.859
 about forty-four weeks for a single
 forest, are planning figures, not promises.
 
 148
-00:09:35.009 --> 00:09:38.023
+00:09:33.859 --> 00:09:36.873
 The rule that matters
 most is about going back.
 
 149
-00:09:38.023 --> 00:09:41.076
+00:09:36.873 --> 00:09:39.926
 No wave starts until its
 rollback has been rehearsed,
 
 150
-00:09:41.076 --> 00:09:44.547
+00:09:39.926 --> 00:09:43.397
 and no rollback depends on
 something that same wave retired.
 
 151
-00:09:44.547 --> 00:09:48.265
+00:09:43.397 --> 00:09:47.115
 That's why the old automatic
 enrollment stays on through the pilot,
 
 152
-00:09:48.265 --> 00:09:51.847
+00:09:47.115 --> 00:09:50.697
 and federation stays restorable
 for thirty days after cutover.
 
 153
-00:09:51.847 --> 00:09:57.473
+00:09:50.697 --> 00:09:56.323
 The decision for the sponsor and CIO: approve
 each gate before the next wave starts.
 
 154
-00:09:57.473 --> 00:10:00.500
+00:09:56.323 --> 00:09:59.350
 During all of this, both systems are live.
 
 155
-00:10:04.250 --> 00:10:07.475
+00:10:03.100 --> 00:10:06.325
 For most of the migration,
 both systems are production.
 
 156
-00:10:07.475 --> 00:10:11.573
+00:10:06.325 --> 00:10:10.423
 Devices carry certificates from
 both, servers trust both chains,
 
 157
-00:10:11.573 --> 00:10:15.063
+00:10:10.423 --> 00:10:13.913
 and two sets of revocation
 lists have to stay reachable.
 
 158
-00:10:15.063 --> 00:10:16.726
+00:10:13.913 --> 00:10:15.576
 Five rules keep that safe.
 
 159
-00:10:16.726 --> 00:10:19.363
+00:10:15.576 --> 00:10:18.213
 Each use case gets one issuer at a time.
 
 160
-00:10:19.363 --> 00:10:21.724
+00:10:18.213 --> 00:10:20.574
 Trust goes up before issuance moves.
 
 161
-00:10:21.724 --> 00:10:25.175
+00:10:20.574 --> 00:10:24.025
 Revocation is reachable
 wherever validation happens.
 
 162
-00:10:25.175 --> 00:10:27.737
+00:10:24.025 --> 00:10:26.587
 Nothing is revoked early to force a move.
 
 163
-00:10:27.737 --> 00:10:30.026
+00:10:26.587 --> 00:10:28.876
 And every move has a tested way back.
 
 164
-00:10:30.026 --> 00:10:32.681
+00:10:28.876 --> 00:10:31.531
 The book's warning is worth remembering:
 
 165
-00:10:32.681 --> 00:10:36.062
+00:10:31.531 --> 00:10:34.912
 most coexistence outages
 are revocation outages.
 
 166
-00:10:36.062 --> 00:10:40.288
+00:10:34.912 --> 00:10:39.138
 A list Entra ID can't reach within
 ten seconds fails the sign-in.
 
 167
-00:10:40.288 --> 00:10:44.270
+00:10:39.138 --> 00:10:43.120
 After the migration, the work
 becomes keeping it all renewed.
 
 168
-00:10:48.020 --> 00:10:49.820
+00:10:46.870 --> 00:10:48.670
 Migration ends on a date.
 
 169
-00:10:49.820 --> 00:10:51.170
+00:10:48.670 --> 00:10:50.020
 Certificates don't.
 
 170
-00:10:51.170 --> 00:10:53.039
+00:10:50.020 --> 00:10:51.889
 Every one reaches its expiry,
 
 171
-00:10:53.039 --> 00:10:57.633
+00:10:51.889 --> 00:10:56.483
 and every authority must keep publishing
 a revocation list until then.
 
 172
-00:10:57.633 --> 00:11:01.357
+00:10:56.483 --> 00:11:00.207
 So the program watches for trouble
 while it can still be fixed:
 
 173
-00:11:01.357 --> 00:11:06.104
+00:11:00.207 --> 00:11:04.954
 any certificate close to expiry with no
 renewal path, anything issued outside
 
 174
-00:11:06.104 --> 00:11:10.632
+00:11:04.954 --> 00:11:09.482
 policy, a trust store holding something
 unapproved, a list about to go stale.
 
 175
-00:11:10.632 --> 00:11:14.021
+00:11:09.482 --> 00:11:12.871
 The evidence is kept weekly,
 because an assessor asks how
 
 176
-00:11:14.021 --> 00:11:17.120
+00:11:12.871 --> 00:11:15.970
 long a finding stayed open,
 not just whether it's open.
 
 177
-00:11:17.120 --> 00:11:18.632
+00:11:15.970 --> 00:11:17.482
 One choice needs care.
 
 178
-00:11:18.632 --> 00:11:21.695
+00:11:17.482 --> 00:11:20.545
 Making a valid certificate
 a condition of access
 
 179
-00:11:21.695 --> 00:11:24.458
+00:11:20.545 --> 00:11:23.308
 turns a failed renewal
 into a locked-out user.
 
 180
-00:11:24.458 --> 00:11:27.569
+00:11:23.308 --> 00:11:26.419
 So the CISO decides
 the grace period first.
 
 181
-00:11:27.569 --> 00:11:30.080
+00:11:26.419 --> 00:11:28.930
 Then the old authority can retire.
 
 182
-00:11:33.830 --> 00:11:38.055
+00:11:32.680 --> 00:11:36.905
 Retirement is the last wave, and it
 happens one authority at a time.
 
 183
-00:11:38.055 --> 00:11:41.976
+00:11:36.905 --> 00:11:40.826
 The gate is strict: cutover done,
 thirty days with no incidents,
 
 184
-00:11:41.976 --> 00:11:45.205
+00:11:40.826 --> 00:11:44.055
 and everything that stays
 documented and running.
 
 185
-00:11:45.205 --> 00:11:48.918
+00:11:44.055 --> 00:11:47.767
 Even then, the addresses where
 certificates check their status
 
 186
-00:11:48.918 --> 00:11:52.630
+00:11:47.767 --> 00:11:51.480
 keep serving until the last
 certificate they cover has expired.
 
 187
-00:11:52.630 --> 00:11:57.018
+00:11:51.480 --> 00:11:55.868
 Under the recommended design, the root
 that signed the cloud issuer stays.
 
 188
-00:11:57.018 --> 00:12:01.870
+00:11:55.868 --> 00:12:00.720
 And the authority's records carry their
 own federal retention, measured in years,
 
 189
-00:12:01.870 --> 00:12:05.780
+00:12:00.720 --> 00:12:04.630
 so the records officer signs off
 before any archive is destroyed.
 
 190
-00:12:05.780 --> 00:12:10.544
+00:12:04.630 --> 00:12:09.394
 The decision for the sponsor and CIO:
 retire each authority only after its
 
 191
-00:12:10.544 --> 00:12:15.542
+00:12:09.394 --> 00:12:14.392
 gate passes, keeping one for domain
 controllers until the last of them is gone.
 
 192
-00:12:15.542 --> 00:12:17.210
+00:12:14.392 --> 00:12:16.060
 Now, the risks.
 
 193
-00:12:20.960 --> 00:12:23.110
+00:12:19.810 --> 00:12:21.960
 The risks fall into three groups.
 
 194
-00:12:23.110 --> 00:12:27.416
+00:12:21.960 --> 00:12:26.266
 Expiry: a certificate nobody owned,
 one that was never inventoried,
 
 195
-00:12:27.416 --> 00:12:30.860
+00:12:26.266 --> 00:12:29.710
 or the enrollment server's
 own certificates lapsing.
 
 196
-00:12:30.860 --> 00:12:35.760
+00:12:29.710 --> 00:12:34.610
 Revocation: a list Entra can't reach fails
 every sign-in for that authority, while
 
 197
-00:12:35.760 --> 00:12:40.735
+00:12:34.610 --> 00:12:39.585
 an authority trusted with no list at all
 lets revoked certificates keep working.
 
 198
-00:12:40.735 --> 00:12:44.792
+00:12:39.585 --> 00:12:43.642
 And trust: weak bindings let a
 look-alike certificate sign in,
 
 199
-00:12:44.792 --> 00:12:49.335
+00:12:43.642 --> 00:12:48.185
 and the new cloud issuer inherits
 any weakness in the old hierarchy.
 
 200
-00:12:49.335 --> 00:12:52.348
+00:12:48.185 --> 00:12:51.198
 Temporary exceptions
 are the CISO's to grant.
 
 201
-00:12:52.348 --> 00:12:56.323
+00:12:51.198 --> 00:12:55.173
 Standing ones, with no end
 date, are risk acceptances.
 
 202
-00:12:56.323 --> 00:12:59.255
+00:12:55.173 --> 00:12:58.105
 So the decision for the
 authorizing official:
 
 203
-00:12:59.255 --> 00:13:02.573
+00:12:58.105 --> 00:13:01.423
 accept each standing exception
 explicitly, or don't.
 
 204
-00:13:02.573 --> 00:13:04.790
+00:13:01.423 --> 00:13:03.640
 Let's pull the decisions together.
 
 205
-00:13:08.540 --> 00:13:10.115
+00:13:07.390 --> 00:13:08.965
 So, the decisions.
 
 206
-00:13:10.115 --> 00:13:13.150
+00:13:08.965 --> 00:13:12.000
 The sponsor and CIO run
 this as its own program,
 
 207
-00:13:13.150 --> 00:13:17.064
+00:13:12.000 --> 00:13:15.914
 adopt the four-issuer target
 anchored to the existing root,
 
 208
-00:13:17.064 --> 00:13:22.416
+00:13:15.914 --> 00:13:21.266
 confirm the self-hosted lifecycle platform,
 name a renewal owner for every class,
 
 209
-00:13:22.416 --> 00:13:27.528
+00:13:21.266 --> 00:13:26.378
 approve each wave's gate, and retire each
 authority only after its gate passes.
 
 210
-00:13:27.528 --> 00:13:32.639
+00:13:26.378 --> 00:13:31.489
 The CISO sets lifetimes and automated
 renewal, requires strong bindings,
 
 211
-00:13:32.639 --> 00:13:36.678
+00:13:31.489 --> 00:13:35.528
 owns one access model, and sets
 the compliance grace period.
 
 212
-00:13:36.678 --> 00:13:41.328
+00:13:35.528 --> 00:13:40.178
 The PKI team classifies every template
 and runs the root's revocation list
 
 213
-00:13:41.328 --> 00:13:46.053
+00:13:40.178 --> 00:13:44.903
 as a production service, and with the
 security team holds the hardening gate.
 
 214
-00:13:46.053 --> 00:13:49.502
+00:13:44.903 --> 00:13:48.352
 The authorizing official
 accepts each standing exception.
 
 215
-00:13:49.502 --> 00:13:51.191
+00:13:48.352 --> 00:13:50.041
 It starts with the inventory.
 
 216
-00:13:51.191 --> 00:13:55.640
+00:13:50.041 --> 00:13:54.490
 PKI and Certificates has the
 detail, every claim footnoted.
 
 217
-00:13:55.640 --> 00:13:56.470
+00:13:54.490 --> 00:13:55.320
 Thank you.

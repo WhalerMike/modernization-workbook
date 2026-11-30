@@ -352,43 +352,43 @@
  ],
  "9": [
   [
-   0.05,
-   5.787,
+   0.1,
+   5.475,
    "Microsoft's issuers don't renew server certificates, public certificates or appliances."
   ],
   [
-   5.838,
-   4.862,
+   5.525,
+   4.525,
    "Something has to find those and renew them on time, and that's the lifecycle platform."
   ],
   [
-   10.7,
-   6.525,
-   "The program uses CyberArk Certificate Manager, from a vendor it already has, and adds no second tool."
+   10.05,
+   7.15,
+   "The workbook recommends CyberArk Certificate Manager, from a vendor the program already has, so it adds no second tool."
   ],
   [
-   17.225,
-   8.375,
+   17.2,
+   7.963,
    "Server certificates for internal names come from the retained internal authority, requested and renewed through the platform instead of by hand."
   ],
   [
-   25.6,
-   2.05,
+   25.163,
+   1.975,
    "One fact shaped the deployment."
   ],
   [
-   27.65,
-   9.537,
+   27.137,
+   9.012,
    "As of October 2026 the platform's cloud edition had no fed-ramp listing, so the program runs the self-hosted edition inside its own boundary."
   ],
   [
-   37.188,
-   6.112,
+   36.15,
+   5.925,
    "The decision for the sponsor and C I O: confirm that, and revisit it when the Marketplace changes."
   ],
   [
-   43.3,
-   1.3,
+   42.075,
+   1.425,
    "Then there's piv."
   ]
  ],

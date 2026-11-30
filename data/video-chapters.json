@@ -1907,7 +1907,7 @@
    "Classify, then dispose: tags, questions, landing zones"
   ],
   [
-   742,
+   741,
    "Coexistence: who wins while GPOs and Intune both apply"
   ],
   [
@@ -1919,59 +1919,59 @@
    "The policy library: attribute targeting and the compliance set"
   ],
   [
-   909,
+   908,
    "Endpoint security settings, and the crosswalk traps"
   ],
   [
-   963,
+   970,
    "Module 3: Servers under Azure Arc"
   ],
   [
-   982,
+   989,
    "What Arc changes, and what it doesn't"
   ],
   [
-   1037,
+   1044,
    "Which servers Arc reaches, and four tiers for the rest"
   ],
   [
-   1089,
+   1095,
    "Before you onboard: roles, network, tags and images"
   ],
   [
-   1143,
+   1150,
    "Onboarding a wave with a least-privileged principal"
   ],
   [
-   1194,
+   1200,
    "The day-one baseline: configuration, patching and protection"
   ],
   [
-   1246,
+   1252,
    "Extended Security Updates, Entra ID sign-in and rollback"
   ],
   [
-   1302,
+   1309,
    "Module 4: Operating and evidencing the fleet"
   ],
   [
-   1322,
+   1329,
    "Making the compliance signal accurate"
   ],
   [
-   1374,
+   1380,
    "Windows updates: rings, Autopatch and version currency"
   ],
   [
-   1429,
+   1430,
    "Reconciling three inventories, and retiring a device in order"
   ],
   [
-   1482,
+   1483,
    "Drift detection: what the logs can tell you, and when"
   ],
   [
-   1533,
+   1534,
    "The evidence an assessor reads, and the GCC boundary facts"
   ]
  ],
@@ -2189,31 +2189,31 @@
    "R05 — Login migration and the parallel run"
   ],
   [
-   991,
+   993,
    "Module 5 — Runbooks R06–R10: NTLM to certificates"
   ],
   [
-   1015,
+   1017,
    "R06 — NTLM detection and remediation"
   ],
   [
-   1073,
+   1076,
    "R07 — Groups, admin units and the CA perimeter"
   ],
   [
-   1129,
+   1131,
    "R08 — Application chain and connection strings"
   ],
   [
-   1182,
+   1185,
    "R09 — Continuous monitoring and closure"
   ],
   [
-   1237,
+   1240,
    "R10 — Certificate discovery for AD CS"
   ],
   [
-   1302,
+   1305,
    "What to take back to the estate"
   ]
  ],
@@ -2255,39 +2255,39 @@
    "Servers renew through one lifecycle platform"
   ],
   [
-   413,
+   412,
    "PIV and certificate sign-in: trust, not issue"
   ],
   [
-   460,
+   459,
    "No one decided who owns the CA; now name one per row"
   ],
   [
-   509,
+   508,
    "Four permission systems, one access model"
   ],
   [
-   557,
+   556,
    "Six gated waves, each with a tested rollback"
   ],
   [
-   604,
+   603,
    "Coexistence: both PKIs are production"
   ],
   [
-   647,
+   646,
    "Monitoring turns expiries into signals, not outages"
   ],
   [
-   693,
+   692,
    "Retire AD CS last, CA by CA, with evidence"
   ],
   [
-   740,
+   739,
    "Risks that turn into outages or findings"
   ],
   [
-   788,
+   787,
    "Decisions to make, owners and timing"
   ]
  ],
@@ -2400,70 +2400,70 @@
   ],
   [
    624,
-   "The deployment-model decision, and the program's choice"
+   "The deployment-model decision, and the recommendation"
   ],
   [
    676,
    "What AD CS is kept for, and who issues server certificates"
   ],
   [
-   731,
+   729,
    "Federal PKI for PIV, and one lifecycle platform"
   ],
   [
-   785,
+   783,
    "Module 3: Device and user certificates"
   ],
   [
-   806,
+   804,
    "Three delivery paths, one trusted certificate profile first"
   ],
   [
-   858,
+   853,
    "NDES and the connector, and which profile for which use"
   ],
   [
-   911,
+   906,
    "Strong certificate mapping: Full Enforcement is the present"
   ],
   [
-   968,
+   963,
    "Entra CBA: the sign-in, the trust store and revocation"
   ],
   [
-   1019,
+   1015,
    "Username bindings, affinity and factors"
   ],
   [
-   1072,
+   1064,
    "Staged rollout, and moving off AD FS"
   ],
   [
-   1123,
+   1116,
    "Module 4: Coexistence, migration and retirement"
   ],
   [
-   1144,
+   1137,
    "Coexistence: five rules and trust in both directions"
   ],
   [
-   1197,
+   1190,
    "CRL availability: outages are revocation outages"
   ],
   [
-   1252,
+   1245,
    "Six gated waves, each with a tested rollback"
   ],
   [
-   1309,
+   1301,
    "The template matrix: classify by what was actually issued"
   ],
   [
-   1362,
+   1354,
    "Renewal at scale, monitoring and drift"
   ],
   [
-   1415,
+   1408,
    "Retire AD CS last, and hand the assessor the evidence"
   ]
  ],

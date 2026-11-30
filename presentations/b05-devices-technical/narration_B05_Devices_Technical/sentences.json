@@ -680,53 +680,53 @@
  ],
  "19": [
   [
-   0.05,
-   6.75,
+   0.1,
+   6.612,
    "Endpoint security policies aren't a higher-priority source; they have the same standing as configuration profiles."
   ],
   [
-   6.8,
-   11.55,
+   6.662,
+   11.338,
    "In the program's library, though, they own every Defender, BitLocker, firewall, account protection and LAPS setting, and the settings catalog profiles that duplicated them are retired."
   ],
   [
-   18.35,
-   2.062,
+   18.0,
+   1.775,
    "The slide walks through each one."
   ],
   [
-   20.413,
-   1.225,
+   19.775,
+   1.288,
    "A few highlights."
   ],
   [
-   21.637,
-   6.35,
+   21.062,
+   5.9,
    "Sending every file sample to Microsoft can upload organizational data, so that's the data owner's call."
   ],
   [
-   27.988,
-   6.912,
+   26.962,
+   7.15,
    "Silent encryption and a TPM pin can't apply to the same device, so Tier 0 gets its own BitLocker policy."
   ],
   [
-   34.9,
-   4.537,
+   34.112,
+   4.275,
    "On an Entra-joined device, the firewall's domain profile doesn't apply."
   ],
   [
-   39.438,
-   7.25,
+   38.388,
+   6.787,
    "Attack surface reduction rules run in audit for thirty days, then warn for two weeks, then block, ring by ring."
   ],
   [
-   46.688,
-   6.925,
+   45.175,
+   6.25,
    "And Windows LAPS now manages a custom local administrator account, with the built-in Administrator disabled."
   ],
   [
-   53.612,
-   6.362,
+   51.425,
+   5.938,
    "Appendix A flags the crosswalk traps, such as a logon message breaking Autopilot pre-provisioning."
   ]
  ],
@@ -993,38 +993,38 @@
  ],
  "28": [
   [
-   0.05,
-   9.575,
+   0.1,
+   9.762,
    "Compliance policies decide whether a device is compliant; Conditional Access decides what a noncompliant device can reach, and Access and Privilege owns that part."
   ],
   [
-   9.625,
-   2.763,
+   9.812,
+   2.712,
    "This book's job is making the signal accurate."
   ],
   [
-   12.387,
-   3.075,
+   12.525,
+   2.862,
    "Two tenant settings sit above every policy."
   ],
   [
-   15.463,
-   9.25,
-   "Devices with no compliance policy default to compliant, and the program flips that, so a device that falls outside every group can't pass by default."
+   15.387,
+   9.725,
+   "Devices with no compliance policy default to compliant, and the workbook recommends flipping that, so a device that falls outside every group can't pass by default."
   ],
   [
-   24.712,
-   11.537,
-   "And compliance status stays valid for thirty days by default; the program uses fourteen, short enough that a device left in a drawer loses access, long enough not to catch staff on leave."
+   25.113,
+   11.137,
+   "And compliance status stays valid for thirty days by default; the workbook recommends fourteen, short enough that a device left in a drawer loses access, long enough not to catch staff on leave."
   ],
   [
    36.25,
-   5.6,
+   5.312,
    "Read the dashboard carefully, because some statuses hide devices from the noncompliant count."
   ],
   [
-   41.85,
-   6.037,
+   41.562,
+   5.825,
    "And on Tier 0, a Defender detection becomes a compliance failure, and so a loss of access."
   ]
  ],
@@ -1151,80 +1151,80 @@
  ],
  "8": [
   [
-   0.05,
-   3.45,
+   0.1,
+   3.325,
    "Microsoft now ships two ways to provision Windows."
   ],
   [
-   3.5,
-   5.675,
+   3.375,
+   5.375,
    "Autopilot device preparation is the newer, simpler one, with near real-time reporting."
   ],
   [
-   9.175,
-   2.612,
+   8.75,
+   2.388,
    "Classic Autopilot is more feature-rich."
   ],
   [
-   11.787,
-   6.562,
+   11.137,
+   6.362,
    "The difference that matters most here is registration: device preparation has none, so it has no group tag."
   ],
   [
-   18.35,
-   6.225,
+   17.5,
+   6.112,
    "In a G C C tenant both are available, because G C C uses the commercial Intune service."
   ],
   [
-   24.575,
-   13.863,
-   "The program's default for standard hardware is classic Autopilot, user-driven, with Entra join, because its registration carries the procurement attribute and the purchase order from the vendor to the device before it's ever powered on."
+   23.613,
+   13.25,
+   "The workbook's recommended default for standard hardware is classic Autopilot, user-driven, with Entra join, because its registration carries the procurement attribute and the purchase order from the vendor to the device before it's ever powered on."
   ],
   [
-   38.438,
-   10.0,
+   36.862,
+   9.55,
    "Use device preparation where its advantages matter, such as a simpler policy, faster provisioning, or mixing Win32 and line-of-business apps in one deployment."
   ],
   [
-   48.438,
-   3.263,
+   46.413,
+   3.15,
    "And never use either with hybrid join for new devices."
   ]
  ],
  "29": [
   [
-   0.05,
-   6.662,
+   0.1,
+   6.088,
    "Intune manages Windows updates through four policy types, and the rings stage each month's quality update."
   ],
   [
-   6.713,
-   8.0,
+   6.138,
+   7.612,
    "The ring names follow Windows Autopatch, Test, First, Fast and Broad, from the engineering lab out to everyone else."
   ],
   [
-   14.713,
-   2.062,
+   13.75,
+   2.212,
    "The values are the program's design."
   ],
   [
-   16.775,
-   9.863,
+   15.963,
+   9.512,
    "With them, a quality update reaches every online device within about sixteen days of release, and an update that breaks an early ring can be paused before Broad."
   ],
   [
-   26.637,
-   6.862,
+   25.475,
+   6.35,
    "Autopatch automates all of this, and it's included for G C C customers with G3 or G5."
   ],
   [
-   33.5,
-   4.025,
+   31.825,
+   3.938,
    "It maintains its own rings, so don't assign yours to its devices."
   ],
   [
-   37.525,
-   10.225,
+   35.763,
+   9.963,
    "And version currency: 23H2 Enterprise stops receiving updates on November tenth, 2026, so feature updates target 25H2 now."
   ]
  ]

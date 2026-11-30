@@ -716,48 +716,48 @@
  ],
  "21": [
   [
-   0.05,
-   8.037,
+   0.1,
+   7.75,
    "Runbook R05 adds the Entra login beside the Windows one, watches both for thirty days, and disables before it drops."
   ],
   [
-   8.088,
-   7.95,
+   7.8,
+   7.15,
    "Don't start until the instance is on sequel Server 2022 or later, connected to Arc, and the estate is consolidated."
   ],
   [
-   16.038,
-   5.237,
+   14.95,
+   4.5,
    "The one piece of real judgment is mapping each Windows login to an Entra principal."
   ],
   [
-   21.275,
-   7.688,
+   19.45,
+   7.475,
    "The program builds that from the identity reconciliation, not a spreadsheet, prefers groups, and flags anything unresolved."
   ],
   [
-   28.962,
-   3.688,
+   26.925,
+   3.487,
    "Then create matching database users with the same permissions."
   ],
   [
-   32.65,
-   7.338,
+   30.413,
+   7.062,
    "During the thirty days, capture logins with sequel Server Audit, because a point-in-time query misses short connections."
   ],
   [
-   39.987,
-   4.263,
+   37.475,
+   3.875,
    "You exit when every application also shows up on its Entra login."
   ],
   [
-   44.25,
-   9.188,
+   41.35,
+   8.713,
    "Cutover is disabling the old login, so rollback is just re-enabling it, and the login is dropped only after thirty more days show nothing depends on it."
   ],
   [
-   53.438,
-   4.088,
+   50.062,
+   3.75,
    "And close an enabled SA here: disable it and rename it."
   ]
  ],

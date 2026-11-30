@@ -519,38 +519,38 @@
  ],
  "15": [
   [
-   0.05,
-   5.412,
+   0.1,
+   5.1,
    "Chapter 04 records what A D CS is kept for, and when each use ends."
   ],
   [
-   5.463,
-   8.075,
+   5.15,
+   8.225,
    "Domain controller certificates stay until the last domain controller retires, because servers can't get Cloud P K I certificates."
   ],
   [
-   13.537,
-   7.225,
+   13.375,
+   6.838,
    "LDAPS, radius and VPN server certificates, network equipment and HSM-held code signing stay too."
   ],
   [
-   20.762,
-   4.987,
-   "That leaves internal server certificates, and the program's decision has three parts."
+   20.212,
+   5.138,
+   "That leaves internal server certificates, and the workbook's recommendation has three parts."
   ],
   [
-   25.75,
-   12.412,
+   25.35,
+   11.662,
    "Internal names come from the retained A D CS, but they're requested and renewed through CyberArk Certificate Manager, so every one has an owner, an expiry alert and automated renewal in one place."
   ],
   [
-   38.163,
-   4.2,
+   37.013,
+   4.025,
    "Internet-facing names come from a public CA, through the same platform."
   ],
   [
-   42.362,
-   8.213,
+   41.038,
+   7.588,
    "And after Active Directory retires, issuance moves to a standalone CA under the same root, so there's no new root to distribute."
   ]
  ],
@@ -615,49 +615,49 @@
  ],
  "18": [
   [
-   0.05,
-   3.888,
+   0.1,
+   3.788,
    "Everything in Intune starts with the trusted certificate profile."
   ],
   [
-   3.938,
-   5.638,
+   3.837,
+   5.35,
    "It puts the root and issuing CA certificates on the device, so the device can build the chain."
   ],
   [
-   9.575,
-   3.913,
+   9.188,
+   3.85,
    "If the device doesn't trust the root, every other profile fails."
   ],
   [
-   13.488,
-   2.075,
+   13.037,
+   2.15,
    "Then there are three delivery paths."
   ],
   [
-   15.562,
-   8.738,
+   15.188,
+   8.25,
    "SCEP with Cloud P K I, where the device makes its own key, contrary to what the old guide said, and no on-premises servers are needed."
   ],
   [
-   24.3,
-   8.4,
+   23.438,
+   7.287,
    "SCEP with A D CS, which runs through NDES and the Intune connector, with the key still never leaving the device."
   ],
   [
-   32.7,
-   5.675,
+   30.725,
+   5.125,
    "And PKCS, where the connector generates the key on its own server and hands it over."
   ],
   [
-   38.375,
-   5.287,
+   35.85,
+   4.838,
    "That means the private key exists, however briefly, somewhere other than the device."
   ],
   [
-   43.663,
-   3.95,
-   "That trade is why the program prefers SCEP wherever it can."
+   40.688,
+   4.25,
+   "That trade is why the workbook recommends SCEP wherever it can be used."
   ]
  ],
  "19": [
@@ -778,43 +778,43 @@
  ],
  "22": [
   [
-   0.05,
-   3.8,
+   0.1,
+   3.612,
    "Username bindings are how a certificate gets tied to a user."
   ],
   [
-   3.85,
-   6.412,
+   3.663,
+   6.15,
    "Some certificate fields are high affinity, because they point to exactly one certificate, and others are low."
   ],
   [
-   10.262,
-   9.188,
+   9.812,
+   9.1,
    "The old guide classed issuer plus subject as high; Microsoft classes it as low, because a CA can issue several certificates with the same subject."
   ],
   [
-   19.45,
-   4.6,
+   18.913,
+   4.275,
    "And with several bindings, CBA is only as secure as the weakest one."
   ],
   [
-   24.05,
-   6.287,
-   "The program requires high affinity in production and allows a low-affinity binding only in a pilot."
+   23.188,
+   5.487,
+   "The workbook recommends high affinity in production, with a low-affinity binding only in a pilot."
   ],
   [
-   30.337,
-   5.075,
+   28.675,
+   4.713,
    "But switching the tenant to high before every user's values are correct locks people out."
   ],
   [
-   35.413,
-   9.725,
+   33.388,
+   9.4,
    "Separately, a certificate counts as multifactor only if a pin or biometric protects it, so a piv card qualifies and a software certificate doesn't."
   ],
   [
-   45.138,
-   2.85,
+   42.788,
+   2.625,
    "And never target CBA at all users."
   ]
  ],
