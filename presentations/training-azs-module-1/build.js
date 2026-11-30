@@ -103,7 +103,7 @@ endModule(SI);
   const p1 = panel(s, "Labels", 0.6, 1.45, W3, null, HEX.navy, HEX.navyTint, "AUTHORITY LABELS", null, [
     "Mandated: only where a federal source requires it",
     "Microsoft-recommended: where Learn recommends it",
-    "Risk-based recommended: the program's position",
+    "Risk-based recommended: the workbook's recommendation",
   ], 12.5);
   const p2 = panel(s, "Skip", 0.6 + W3 + G3, 1.45, W3, null, HEX.amber, HEX.amberTint, "SKIPPED, NOT FAIL", null, [
     "A feature the tenant isn't licensed for, or a cloud doesn't offer, is a licensing or environment decision",
@@ -118,7 +118,7 @@ endModule(SI);
     "Module 1 is Steps 1 and 2; Modules 2 to 4 pair Steps 3 to 8; Module 5 is Steps 9 and 10.");
   sources(s, "Sources: Module 1, Unit 1; Guide, \"How to read this guide\" (Labels), \"The path on one page\"; Zero Trust and Assessment, Ch. 10.");
   notes(s,
-`Two more things from the guide's opening. First, labels. Each step carries an authority label: Mandated only where a federal source requires it, Microsoft-recommended where Learn recommends it, and Risk-based recommended where it's the program's own position. Design guidance marks the program's choices in prose. And a control the tenant isn't licensed for, or a feature a cloud doesn't offer, is a licensing or environment decision, not a failed control. An assessment test that can't run against it is Skipped, not Fail, as Zero Trust and Assessment sets out. Second, order. Steps 1 and 2 come first. Steps 3 to 8 can run in parallel by workload once the inventory exists. Step 9 turns each of them into policy, and Step 10 runs from the start. This path follows that order: this module is Steps 1 and 2, the next three modules pair Steps 3 to 8, and Module 5 is Steps 9 and 10.`,
+`Two more things from the guide's opening. First, labels. Each step carries an authority label: Mandated only where a federal source requires it, Microsoft-recommended where Learn recommends it, and Risk-based recommended where it's the workbook's own recommendation. Design guidance marks the workbook's recommendations in prose. And a control the tenant isn't licensed for, or a feature a cloud doesn't offer, is a licensing or environment decision, not a failed control. An assessment test that can't run against it is Skipped, not Fail, as Zero Trust and Assessment sets out. Second, order. Steps 1 and 2 come first. Steps 3 to 8 can run in parallel by workload once the inventory exists. Step 9 turns each of them into policy, and Step 10 runs from the start. This path follows that order: this module is Steps 1 and 2, the next three modules pair Steps 3 to 8, and Module 5 is Steps 9 and 10.`,
   `${M} — Unit 1; guide, "How to read this guide" (Labels), "The path on one page"; Book 11, Chapter 10 (normalized result taxonomy).`);
 }
 
