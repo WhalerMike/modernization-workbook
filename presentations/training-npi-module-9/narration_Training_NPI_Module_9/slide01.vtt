@@ -1,49 +1,49 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.588
+00:00:00.100 --> 00:00:04.235
 Welcome to Module 9 of the
 Non-Person Identity learning path:
 
 2
-00:00:04.588 --> 00:00:06.675
+00:00:04.235 --> 00:00:06.137
 govern A I agent identities.
 
 3
-00:00:06.675 --> 00:00:10.030
+00:00:06.137 --> 00:00:09.088
 This module teaches the
 guide's A I agents section,
 
 4
-00:00:10.030 --> 00:00:12.813
+00:00:09.088 --> 00:00:11.575
 with Chapter 9 of the developer workbook.
 
 5
-00:00:12.813 --> 00:00:18.437
+00:00:11.575 --> 00:00:16.800
 A I agents are non-person identities, and
 they follow every gate before this module.
 
 6
-00:00:18.437 --> 00:00:22.695
+00:00:16.800 --> 00:00:21.280
 In it you'll check a fictional tenant's
-agents against the program's rules,
+agents against the workbook's recommended
 
 7
-00:00:22.695 --> 00:00:26.526
-and plan two report-only Conditional
-Access policies for agents.
+00:00:21.280 --> 00:00:25.225
+rules, and plan two report-only
+Conditional Access policies for agents.
 
 8
-00:00:26.526 --> 00:00:30.288
+00:00:25.225 --> 00:00:28.663
 Then you'll apply one of them to
 a fake, by its approved hash.
 
 9
-00:00:30.288 --> 00:00:35.113
+00:00:28.663 --> 00:00:33.200
 The tenant and its agents are fictional,
 and the apply changes only a fake.
 
 10
-00:00:35.113 --> 00:00:40.680
+00:00:33.200 --> 00:00:38.230
 The code is illustrative: tested against
 fixtures, not run against a live tenant.

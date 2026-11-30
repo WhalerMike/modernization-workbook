@@ -1,54 +1,54 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.875
+00:00:00.100 --> 00:00:01.125
 To sum up.
 
 2
-00:00:00.875 --> 00:00:06.136
+00:00:01.125 --> 00:00:05.870
 You published one application and one
 administrative host as their own Private
 
 3
-00:00:06.136 --> 00:00:11.162
+00:00:05.870 --> 00:00:10.450
 Access apps, each with only its segments,
 its own group, and a report-only policy.
 
 4
-00:00:11.162 --> 00:00:16.105
+00:00:10.450 --> 00:00:14.986
 You tested the reachable and refused
 ports, read the private sessions and
 
 5
-00:00:16.105 --> 00:00:20.724
+00:00:14.986 --> 00:00:19.225
 the policies' results, and, where a
 sensor exists, ran Learn's klist test.
 
 6
-00:00:20.724 --> 00:00:24.667
+00:00:19.225 --> 00:00:22.944
 The evidence an I S S O keeps from
 this module: the app, segment,
 
 7
-00:00:24.667 --> 00:00:30.058
+00:00:22.944 --> 00:00:28.030
 assignment and policy exports; the port
 test record and the Policy tester result;
 
 8
-00:00:30.058 --> 00:00:35.288
+00:00:28.030 --> 00:00:32.963
 the private session query; the administrative
 sign-in record; the klist record;
 
 9
-00:00:35.288 --> 00:00:39.713
+00:00:32.963 --> 00:00:37.138
 and the Quick Access residual list,
 which should shrink to nothing.
 
 10
-00:00:39.713 --> 00:00:43.833
+00:00:37.138 --> 00:00:40.807
 Next is Module 5, Internet
 Access and T L S inspection,
 
 11
-00:00:43.833 --> 00:00:46.390
+00:00:40.807 --> 00:00:43.030
 which come last in the run order.

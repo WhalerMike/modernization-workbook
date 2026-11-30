@@ -1,1013 +1,1012 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.588
+00:00:00.100 --> 00:00:04.235
 Welcome to Module 9 of the
 Non-Person Identity learning path:
 
 2
-00:00:04.588 --> 00:00:06.675
+00:00:04.235 --> 00:00:06.137
 govern A I agent identities.
 
 3
-00:00:06.675 --> 00:00:10.030
+00:00:06.137 --> 00:00:09.088
 This module teaches the
 guide's A I agents section,
 
 4
-00:00:10.030 --> 00:00:12.813
+00:00:09.088 --> 00:00:11.575
 with Chapter 9 of the developer workbook.
 
 5
-00:00:12.813 --> 00:00:18.437
+00:00:11.575 --> 00:00:16.800
 A I agents are non-person identities, and
 they follow every gate before this module.
 
 6
-00:00:18.437 --> 00:00:22.695
+00:00:16.800 --> 00:00:21.280
 In it you'll check a fictional tenant's
-agents against the program's rules,
+agents against the workbook's recommended
 
 7
-00:00:22.695 --> 00:00:26.526
-and plan two report-only Conditional
-Access policies for agents.
+00:00:21.280 --> 00:00:25.225
+rules, and plan two report-only
+Conditional Access policies for agents.
 
 8
-00:00:26.526 --> 00:00:30.288
+00:00:25.225 --> 00:00:28.663
 Then you'll apply one of them to
 a fake, by its approved hash.
 
 9
-00:00:30.288 --> 00:00:35.113
+00:00:28.663 --> 00:00:33.200
 The tenant and its agents are fictional,
 and the apply changes only a fake.
 
 10
-00:00:35.113 --> 00:00:40.980
+00:00:33.200 --> 00:00:38.530
 The code is illustrative: tested against
 fixtures, not run against a live tenant.
 
 11
-00:00:44.730 --> 00:00:46.480
+00:00:42.330 --> 00:00:44.205
 Why does this module exist?
 
 12
-00:00:46.480 --> 00:00:50.530
+00:00:44.205 --> 00:00:47.930
 Agents follow every gate before
 it, but they add three things.
 
 13
-00:00:50.530 --> 00:00:52.355
+00:00:47.930 --> 00:00:50.005
 First, an agent can act.
 
 14
-00:00:52.355 --> 00:00:56.642
+00:00:50.005 --> 00:00:54.042
 So an orphaned agent is disabled as
 soon as the finding is confirmed.
 
 15
-00:00:56.642 --> 00:00:59.892
+00:00:54.042 --> 00:00:56.951
 That's the program's orphan
 rule for every identity,
 
 16
-00:00:59.892 --> 00:01:02.368
+00:00:56.951 --> 00:00:59.167
 and agents are why it's the stricter one.
 
 17
-00:01:02.368 --> 00:01:07.280
+00:00:59.167 --> 00:01:03.830
 Second, Microsoft Learn's Agent I D
 documentation says a blueprint holds the
 
 18
-00:01:07.280 --> 00:01:09.931
+00:01:03.830 --> 00:01:06.347
 credentials for every agent made from it,
 
 19
-00:01:09.931 --> 00:01:13.206
+00:01:06.347 --> 00:01:09.455
 so one secret on a blueprint
 is every agent's secret.
 
 20
-00:01:13.206 --> 00:01:17.822
+00:01:09.455 --> 00:01:13.961
 And third, Learn's page on administrative
 relationships in Agent I D says that by
 
 21
-00:01:17.822 --> 00:01:21.180
+00:01:13.961 --> 00:01:17.238
 default the user who creates
 an agent becomes its sponsor,
 
 22
-00:01:21.180 --> 00:01:25.168
+00:01:17.238 --> 00:01:21.130
 and the guide adds that the creator
 becomes the blueprint's owner too.
 
 23
-00:01:25.168 --> 00:01:27.054
+00:01:21.130 --> 00:01:23.105
 So creation has to be gated.
 
 24
-00:01:27.054 --> 00:01:31.892
+00:01:23.105 --> 00:01:27.331
 In this module you check a fictional
-tenant's agents against the program's rules,
+tenant's agents against the workbook's
 
 25
-00:01:31.892 --> 00:01:35.629
-see the same rules run where the
-cloud has no agent identities,
+00:01:27.331 --> 00:01:31.897
+recommended rules, see the same rules run
+where the cloud has no agent identities,
 
 26
-00:01:35.629 --> 00:01:39.650
+00:01:31.897 --> 00:01:35.620
 and plan two report-only agent
 Conditional Access policies.
 
 27
-00:01:43.400 --> 00:01:46.279
+00:01:39.420 --> 00:01:42.235
 Here's what you'll be able to
 do by the end of this module,
 
 28
-00:01:46.279 --> 00:01:48.962
+00:01:42.235 --> 00:01:44.858
 which takes about sixty-five
 minutes with the lab.
 
 29
-00:01:48.962 --> 00:01:52.549
+00:01:44.858 --> 00:01:48.230
 You'll describe a blueprint, an
 agent identity and a sponsor,
 
 30
-00:01:52.549 --> 00:01:55.550
+00:01:48.230 --> 00:01:51.094
 and why the blueprint is
 the credential boundary.
 
 31
-00:01:55.550 --> 00:01:59.225
+00:01:51.094 --> 00:01:54.120
 You'll explain decision D N P six as data.
 
 32
-00:01:59.225 --> 00:02:02.739
+00:01:54.120 --> 00:01:57.336
 You'll run the A I identity
 check and read its findings,
 
 33
-00:02:02.739 --> 00:02:04.975
+00:01:57.336 --> 00:01:59.383
 including the top-priority drift.
 
 34
-00:02:04.975 --> 00:02:07.616
+00:01:59.383 --> 00:02:01.889
 You'll explain the
 ten-business-day sponsor rule,
 
 35
-00:02:07.616 --> 00:02:09.663
+00:02:01.889 --> 00:02:03.832
 and what happens to an orphaned agent.
 
 36
-00:02:09.663 --> 00:02:13.954
+00:02:03.832 --> 00:02:07.822
 And you'll show that the agent
 Conditional Access plan is report-only,
 
 37
-00:02:13.954 --> 00:02:16.062
+00:02:07.822 --> 00:02:09.782
 and runs only by its approved hash.
 
 38
-00:02:16.062 --> 00:02:21.424
+00:02:09.782 --> 00:02:15.038
 Before you start, finish Module 2, because
 the lab reads Chapter 2's ownership run,
 
 39
-00:02:21.424 --> 00:02:25.840
+00:02:15.038 --> 00:02:19.340
 and Module 6, on Conditional
 Access for workload identities.
 
 40
-00:02:29.590 --> 00:02:35.365
+00:02:23.140 --> 00:02:28.552
 Unit 2 starts with what Microsoft Entra
 Agent I D is, in Microsoft Learn's words.
 
 41
-00:02:35.365 --> 00:02:39.210
+00:02:28.552 --> 00:02:32.067
 A blueprint holds the credentials
 and creates agent identities,
 
 42
-00:02:39.210 --> 00:02:41.203
+00:02:32.067 --> 00:02:33.915
 and it gets tokens on their behalf.
 
 43
-00:02:41.203 --> 00:02:45.527
+00:02:33.915 --> 00:02:38.090
 So a compromise of the blueprint's
 credential affects every agent under it.
 
 44
-00:02:45.527 --> 00:02:48.340
+00:02:38.090 --> 00:02:40.715
 That's why the blueprint is
 the credential boundary.
 
 45
-00:02:48.340 --> 00:02:52.678
+00:02:40.715 --> 00:02:44.865
 The agent identities hold the permissions,
 and they're what appears in the logs.
 
 46
-00:02:52.678 --> 00:02:56.654
+00:02:44.865 --> 00:02:48.842
 The pieces are at different stages,
 and Learn's release announcements,
 
 47
-00:02:56.654 --> 00:02:59.329
+00:02:48.842 --> 00:02:51.517
 its Conditional Access
 for agents page and the
 
 48
-00:02:59.329 --> 00:03:02.415
+00:02:51.517 --> 00:02:54.603
 Agent three sixty-five
 service description say which.
 
 49
-00:03:02.415 --> 00:03:04.413
+00:02:54.603 --> 00:02:56.537
 The core objects, blueprints,
 
 50
-00:03:04.413 --> 00:03:08.327
+00:02:56.537 --> 00:03:00.327
 agent identities and sponsors,
 are generally available.
 
 51
-00:03:08.327 --> 00:03:12.156
+00:03:00.327 --> 00:03:03.892
 Conditional Access for agents
 and agent risk are preview,
 
 52
-00:03:12.156 --> 00:03:16.303
+00:03:03.892 --> 00:03:07.753
 and the Graph properties for
 agent policies exist only in beta.
 
 53
-00:03:16.303 --> 00:03:20.290
+00:03:07.753 --> 00:03:11.127
 In G C C, a documented subset is listed.
 
 54
-00:03:20.290 --> 00:03:23.700
+00:03:11.127 --> 00:03:14.510
 So the program holds its
 decision about this as data.
 
 55
-00:03:27.450 --> 00:03:31.991
+00:03:18.310 --> 00:03:22.797
 The program's decision D N P six is
 held as data, in a configuration
 
 56
-00:03:31.991 --> 00:03:36.875
+00:03:22.797 --> 00:03:27.622
 file with each capability's stage by
 cloud, and its status is proposed.
 
 57
-00:03:36.875 --> 00:03:39.138
+00:03:27.622 --> 00:03:29.848
 The code reads it and picks a mode.
 
 58
-00:03:39.138 --> 00:03:42.805
+00:03:29.848 --> 00:03:33.279
 In the worldwide and G C C clouds
 it runs in Agent I D mode:
 
 59
-00:03:42.805 --> 00:03:47.938
+00:03:33.279 --> 00:03:38.085
 it reads blueprints and agent identities
 and checks them against the rules.
 
 60
-00:03:47.938 --> 00:03:52.276
+00:03:38.085 --> 00:03:42.122
 Where a cloud has no agent
 identities, it runs in fallback mode.
 
 61
-00:03:52.276 --> 00:03:54.692
+00:03:42.122 --> 00:03:44.378
 It sends no agent identity read at all,
 
 62
-00:03:54.692 --> 00:03:59.213
+00:03:44.378 --> 00:03:48.598
 and applies the same rules to the
 service principals the agents run as.
 
 63
-00:03:59.213 --> 00:04:03.212
+00:03:48.598 --> 00:03:52.797
 So the rules don't change by cloud;
 only what the code reads does.
 
 64
-00:04:03.212 --> 00:04:06.199
+00:03:52.797 --> 00:03:55.859
 Preview features are
 reported, never enforced.
 
 65
-00:04:06.199 --> 00:04:08.090
+00:03:55.859 --> 00:03:57.820
 That's design guidance.
 
 66
-00:04:11.840 --> 00:04:14.265
-Here are the program's
-rules the code holds.
+00:04:01.620 --> 00:04:03.633
+Here are the rules the code holds.
 
 67
-00:04:14.265 --> 00:04:17.590
-They're the program's design
-guidance, not Microsoft's.
+00:04:03.633 --> 00:04:08.244
+They're the workbook's recommendations,
+labeled design guidance, not Microsoft's.
 
 68
-00:04:17.590 --> 00:04:21.752
+00:04:08.244 --> 00:04:12.282
 Creation is closed: users
 can't create agent blueprints.
 
 69
-00:04:21.752 --> 00:04:26.422
+00:04:12.282 --> 00:04:16.732
 Every production agent has a reviewed
 handshake before it exists, naming its
 
 70
-00:04:26.422 --> 00:04:31.091
+00:04:16.732 --> 00:04:21.182
 sponsor and group, a technical owner who
 isn't the sponsor, and its permissions.
 
 71
-00:04:31.091 --> 00:04:34.684
+00:04:21.182 --> 00:04:24.551
 Credentials prefer a managed
 identity, then federation,
 
 72
-00:04:34.684 --> 00:04:38.278
+00:04:24.551 --> 00:04:27.920
 then a certificate, and never
 a production client secret.
 
 73
-00:04:38.278 --> 00:04:43.372
+00:04:27.920 --> 00:04:32.876
 Least privilege means inheritance is never
 allow-all for application roles, because,
 
 74
-00:04:43.372 --> 00:04:47.175
+00:04:32.876 --> 00:04:36.576
 as Microsoft Learn's page on
 inheritable permissions explains,
 
 75
-00:04:47.175 --> 00:04:51.265
+00:04:36.576 --> 00:04:40.554
 any future grant to the blueprint
 then becomes a grant to every agent,
 
 76
-00:04:51.265 --> 00:04:53.991
+00:04:40.554 --> 00:04:43.207
 and no agent holds a
 standing privileged role.
 
 77
-00:04:53.991 --> 00:04:57.757
+00:04:43.207 --> 00:04:47.023
 Sponsors are federal employees,
 and on a move or leave the new
 
 78
-00:04:57.757 --> 00:05:01.977
+00:04:47.023 --> 00:04:51.296
 sponsor confirms within ten business
 days, or the agent is orphaned.
 
 79
-00:05:01.977 --> 00:05:03.891
+00:04:51.296 --> 00:04:53.257
 Two report-only policies.
 
 80
-00:05:03.891 --> 00:05:07.050
+00:04:53.257 --> 00:04:56.130
 And three kinds of drift are top priority.
 
 81
-00:05:10.800 --> 00:05:15.537
+00:04:59.880 --> 00:05:04.617
 The checks are twenty-three rules,
 N P I A I oh one to twenty-three.
 
 82
-00:05:15.537 --> 00:05:19.558
+00:05:04.617 --> 00:05:08.638
 The first three check that creation
 is closed, with a recent reading,
 
 83
-00:05:19.558 --> 00:05:22.574
+00:05:08.638 --> 00:05:11.654
 and flag an agent on an
 ordinary service principal.
 
 84
-00:05:22.574 --> 00:05:27.312
+00:05:11.654 --> 00:05:16.392
 Four to nine check the handshake, made
 before the agent existed, and the people:
 
 85
-00:05:27.312 --> 00:05:32.050
+00:05:16.392 --> 00:05:21.130
 a sponsor who's an enabled employee, and
 a technical owner who isn't the sponsor.
 
 86
-00:05:32.050 --> 00:05:34.225
+00:05:21.130 --> 00:05:23.305
 Ten and eleven are the credentials:
 
 87
-00:05:34.225 --> 00:05:37.600
+00:05:23.305 --> 00:05:26.680
 a client secret on a production
 blueprint is a finding.
 
 88
-00:05:37.600 --> 00:05:39.788
+00:05:26.680 --> 00:05:28.868
 Twelve to fifteen are privilege.
 
 89
-00:05:39.788 --> 00:05:43.158
+00:05:28.868 --> 00:05:32.238
 Sixteen and seventeen are
 the program's sponsor clock:
 
 90
-00:05:43.158 --> 00:05:47.950
+00:05:32.238 --> 00:05:37.030
 a move or leave unconfirmed after ten
 business days makes the agent orphaned.
 
 91
-00:05:47.950 --> 00:05:50.008
+00:05:37.030 --> 00:05:39.088
 The days skip federal holidays,
 
 92
-00:05:50.008 --> 00:05:53.650
+00:05:39.088 --> 00:05:42.730
 so a leaver on October ninth
 is due October twenty-sixth.
 
 93
-00:05:53.650 --> 00:05:56.056
+00:05:42.730 --> 00:05:45.136
 Eighteen to twenty check the two policies,
 
 94
-00:05:56.056 --> 00:05:59.650
+00:05:45.136 --> 00:05:48.730
 and twenty-one to twenty-three
 are the top-priority drift.
 
 95
-00:06:03.400 --> 00:06:07.498
+00:05:52.480 --> 00:05:56.578
 The only thing this chapter ever
 writes is the two agent policies,
 
 96
-00:06:07.498 --> 00:06:09.850
+00:05:56.578 --> 00:05:58.930
 report-only, and that's the kit's design.
 
 97
-00:06:09.850 --> 00:06:14.064
+00:05:58.930 --> 00:06:03.144
 The plan compares the two reviewed
 policies with the tenant's,
 
 98
-00:06:14.064 --> 00:06:17.038
+00:06:03.144 --> 00:06:06.118
 and says create, in place,
 or differs for each.
 
 99
-00:06:17.038 --> 00:06:20.185
+00:06:06.118 --> 00:06:09.265
 Where decision D N P six
 says agent Conditional
 
 100
-00:06:20.185 --> 00:06:23.575
+00:06:09.265 --> 00:06:12.655
 Access isn't published, it
 marks them not available.
 
 101
-00:06:23.575 --> 00:06:27.338
+00:06:12.655 --> 00:06:16.418
 And it refuses a reviewed file
 that isn't report-only Block.
 
 102
-00:06:27.338 --> 00:06:29.563
+00:06:16.418 --> 00:06:18.643
 The write path is a separate script.
 
 103
-00:06:29.563 --> 00:06:33.577
+00:06:18.643 --> 00:06:22.657
 It refuses to run unless the
 plan's hash is the approved one,
 
 104
-00:06:33.577 --> 00:06:37.424
+00:06:22.657 --> 00:06:26.504
 for this tenant and cloud, and
 no more than seven days old.
 
 105
-00:06:37.424 --> 00:06:42.050
+00:06:26.504 --> 00:06:31.130
 Every write creates a report-only
 policy with Block as the only grant.
 
 106
-00:06:42.050 --> 00:06:46.063
+00:06:31.130 --> 00:06:35.143
 It runs as a person with the
 Conditional Access Administrator role.
 
 107
-00:06:46.063 --> 00:06:48.000
+00:06:35.143 --> 00:06:37.080
 And it never turns a policy on.
 
 108
-00:06:48.000 --> 00:06:52.843
+00:06:37.080 --> 00:06:41.923
 Microsoft Learn's page on Conditional
 Access for agents lists the feature as
 
 109
-00:06:52.843 --> 00:06:58.270
+00:06:41.923 --> 00:06:47.292
 preview, so that waits until the agent
 targets leave preview in the agency's cloud.
 
 110
-00:07:02.020 --> 00:07:02.745
+00:06:50.820 --> 00:06:51.707
 Try it.
 
 111
-00:07:02.745 --> 00:07:08.420
+00:06:51.707 --> 00:06:56.933
 Lab 1 runs in the non-person identity
 folder of the examples, in PowerShell 7.
 
 112
-00:07:08.420 --> 00:07:12.699
+00:06:56.933 --> 00:07:00.842
 Its step one makes Chapter 1's register
 and Chapter 2's ownership run,
 
 113
-00:07:12.699 --> 00:07:15.220
+00:07:00.842 --> 00:07:03.146
 so the chapter's steps are one ahead here.
 
 114
-00:07:15.220 --> 00:07:18.432
+00:07:03.146 --> 00:07:06.158
 The ownership run's last
 line is its plan's hash.
 
 115
-00:07:18.432 --> 00:07:22.714
+00:07:06.158 --> 00:07:10.082
 Step two sends Microsoft Learn's
 Agent I D samples to the fake:
 
 116
-00:07:22.714 --> 00:07:27.682
+00:07:10.082 --> 00:07:14.633
 twelve pass, none fail, and forty-nine
 of the file's other tests aren't run.
 
 117
-00:07:27.682 --> 00:07:30.332
+00:07:14.633 --> 00:07:17.021
 Step three lists what each task needs.
 
 118
-00:07:30.332 --> 00:07:35.033
+00:07:17.021 --> 00:07:20.795
 The read task holds ten read
 permissions, and none ends in ReadWrite.
 
 119
-00:07:35.033 --> 00:07:38.457
+00:07:20.795 --> 00:07:24.107
 The write task holds only
 the two policy permissions.
 
 120
-00:07:38.457 --> 00:07:42.857
+00:07:24.107 --> 00:07:27.708
 Step four reads decision
 D N P six for each cloud.
 
 121
-00:07:42.857 --> 00:07:46.232
+00:07:27.708 --> 00:07:30.824
 The worldwide and G C C
 clouds run in Agent I D mode,
 
 122
-00:07:46.232 --> 00:07:52.570
+00:07:30.824 --> 00:07:36.670
 with agent identities generally available
 and agent Conditional Access in preview.
 
 123
-00:07:56.320 --> 00:08:01.057
+00:07:40.420 --> 00:07:45.157
 Step five checks the A I identities
 in G C C and builds the plan.
 
 124
-00:08:01.057 --> 00:08:05.588
+00:07:45.157 --> 00:07:49.688
 Eight are checked: four agent identities,
 three blueprints and one ordinary
 
 125
-00:08:05.588 --> 00:08:10.119
+00:07:49.688 --> 00:07:54.219
 service principal, and the two sponsor
 fields Chapter 2 recorded are filled.
 
 126
-00:08:10.119 --> 00:08:14.779
+00:07:54.219 --> 00:07:58.879
 There are twenty-two findings, four of
 them priority one and two priority two,
 
 127
-00:08:14.779 --> 00:08:19.733
+00:07:58.879 --> 00:08:03.833
 six warnings and four information items,
 and two orphan candidates for Chapter 2.
 
 128
-00:08:19.733 --> 00:08:24.000
+00:08:03.833 --> 00:08:08.100
 The policy plan: the block-unapproved
 policy is already in place,
 
 129
-00:08:24.000 --> 00:08:26.657
+00:08:08.100 --> 00:08:10.757
 and the high-risk policy is to be created.
 
 130
-00:08:26.657 --> 00:08:27.832
+00:08:10.757 --> 00:08:11.932
 Nothing is sent.
 
 131
-00:08:27.832 --> 00:08:31.132
+00:08:11.932 --> 00:08:15.232
 Step six groups the
 findings: sixteen rules.
 
 132
-00:08:31.132 --> 00:08:32.170
+00:08:15.232 --> 00:08:16.270
 Look for these.
 
 133
-00:08:32.170 --> 00:08:34.660
+00:08:16.270 --> 00:08:18.760
 A client secret on Case Triage Blueprint,
 
 134
-00:08:34.660 --> 00:08:37.808
+00:08:18.760 --> 00:08:21.908
 and on Correspondence
 Drafting's app registration.
 
 135
-00:08:37.808 --> 00:08:41.295
+00:08:21.908 --> 00:08:25.395
 Case Triage Blueprint
 inherits every Graph role.
 
 136
-00:08:41.295 --> 00:08:44.214
+00:08:25.395 --> 00:08:28.314
 Records Search's sponsor
 left on October ninth,
 
 137
-00:08:44.214 --> 00:08:47.282
+00:08:28.314 --> 00:08:31.382
 and nobody confirmed a new
 one by the twenty-sixth.
 
 138
-00:08:47.282 --> 00:08:49.033
+00:08:31.382 --> 00:08:33.133
 And the top-priority drift.
 
 139
-00:08:49.033 --> 00:08:52.710
+00:08:33.133 --> 00:08:36.810
 Benefits Q and A Agent passes every rule.
 
 140
-00:08:56.460 --> 00:09:00.448
+00:08:40.610 --> 00:08:44.377
 Step seven reads the sponsor
 fields Chapter 2 recorded,
 
 141
-00:09:00.448 --> 00:09:03.223
+00:08:44.377 --> 00:08:46.998
 now filled for all eight A I identities.
 
 142
-00:09:03.223 --> 00:09:07.794
+00:08:46.998 --> 00:08:51.293
 Case Triage Agent has carol as both
 its sponsor and its technical owner,
 
 143
-00:09:07.794 --> 00:09:11.747
+00:08:51.293 --> 00:08:55.048
 so whoever decides the agent
 should exist also holds its keys.
 
 144
-00:09:11.747 --> 00:09:13.710
+00:08:55.048 --> 00:08:57.035
 Records Search Agent is orphaned.
 
 145
-00:09:13.710 --> 00:09:19.440
+00:08:57.035 --> 00:09:02.410
 And Sandbox Helper has no sponsor, no
 inventory record and no handshake at all.
 
 146
-00:09:23.190 --> 00:09:28.002
+00:09:06.160 --> 00:09:10.972
 Step eight dry-runs the agent Conditional
 Access plan with its approved hash.
 
 147
-00:09:28.002 --> 00:09:30.246
+00:09:10.972 --> 00:09:13.216
 It would send exactly one request:
 
 148
-00:09:30.246 --> 00:09:35.215
+00:09:13.216 --> 00:09:18.185
 a POST to the beta Conditional Access
 endpoint on the cloud's own Graph host,
 
 149
-00:09:35.215 --> 00:09:39.302
+00:09:18.185 --> 00:09:22.272
 for the high-risk policy, because
 the other is already in place.
 
 150
-00:09:39.302 --> 00:09:43.615
+00:09:22.272 --> 00:09:26.585
 Step nine runs the same command with
 the apply switch, against the fake.
 
 151
-00:09:43.615 --> 00:09:47.292
+00:09:26.585 --> 00:09:30.262
 One write is sent, and the
 policy is created report-only,
 
 152
-00:09:47.292 --> 00:09:52.440
+00:09:30.262 --> 00:09:35.410
 with a reminder to review its report-only
 results before any change of state.
 
 153
-00:09:52.440 --> 00:09:57.203
+00:09:35.410 --> 00:09:40.173
 Then you pass a hash of zeros, one
 nobody approved, and the script refuses:
 
 154
-00:09:57.203 --> 00:10:02.128
+00:09:40.173 --> 00:09:45.098
 the plan's hash isn't the approved one,
 and it won't run a plan nobody reviewed.
 
 155
-00:10:02.128 --> 00:10:05.127
+00:09:45.098 --> 00:09:48.097
 Pasted line by line,
 your shell carries on.
 
 156
-00:10:05.127 --> 00:10:09.965
+00:09:48.097 --> 00:09:52.935
 Step ten runs every test: five
 hundred eleven pass, none fail.
 
 157
-00:10:09.965 --> 00:10:12.160
+00:09:52.935 --> 00:09:55.572
 Then delete the output folder.
 
 158
-00:10:15.910 --> 00:10:19.855
+00:09:59.340 --> 00:10:03.285
 Lab 2 moves to your own test
 tenant, worldwide or G C C,
 
 159
-00:10:19.855 --> 00:10:23.048
+00:10:03.285 --> 00:10:06.478
 never production, with fictional people.
 
 160
-00:10:23.048 --> 00:10:28.950
+00:10:06.478 --> 00:10:12.380
 It needs Agent three sixty-five, or
 Microsoft three sixty-five E seven,
 
 161
-00:10:28.950 --> 00:10:35.060
+00:10:12.380 --> 00:10:18.490
 with Entra I D P one, and P two for agent
 risk, and Chapters 1 and 2's Lab 2 runs.
 
 162
-00:10:35.060 --> 00:10:39.597
+00:10:18.490 --> 00:10:23.027
 Read the setting that lets users create
 agent blueprints, and set it to No.
 
 163
-00:10:39.597 --> 00:10:42.565
+00:10:23.027 --> 00:10:25.995
 Make one governed agent,
 with a sponsor who isn't
 
 164
-00:10:42.565 --> 00:10:45.760
+00:10:25.995 --> 00:10:29.190
 its owner and a managed
 identity as its credential.
 
 165
-00:10:45.760 --> 00:10:49.738
+00:10:29.190 --> 00:10:33.168
 Run the check with an app holding
 only the read task's permissions,
 
 166
-00:10:49.738 --> 00:10:54.748
+00:10:33.168 --> 00:10:38.178
 then dry-run and apply the plan as a person
 with Conditional Access Administrator.
 
 167
-00:10:54.748 --> 00:10:59.150
+00:10:38.178 --> 00:10:42.580
 To back it out, step six, in the
 admin center: delete the two policies,
 
 168
-00:10:59.150 --> 00:11:03.960
+00:10:42.580 --> 00:10:47.390
 remove the attribute, disable then
 delete the test agent and blueprint,
 
 169
-00:11:03.960 --> 00:11:05.998
+00:10:47.390 --> 00:10:49.428
 and delete the output folders.
 
 170
-00:11:05.998 --> 00:11:07.573
+00:10:49.428 --> 00:10:51.003
 The code deletes nothing.
 
 171
-00:11:07.573 --> 00:11:10.090
+00:10:51.003 --> 00:10:53.520
 The authors haven't run Lab 2.
 
 172
-00:11:13.840 --> 00:11:15.227
+00:10:57.270 --> 00:10:58.657
 The federal requirement.
 
 173
-00:11:15.227 --> 00:11:20.615
+00:10:58.657 --> 00:11:04.045
 The guide's A I agents section adds to
 the gates, and its evidence table carries
 
 174
-00:11:20.615 --> 00:11:26.003
+00:11:04.045 --> 00:11:09.433
 CISA's ScubaGear baseline policy for risky
 agents, M S dot A A D dot nine dot one.
 
 175
-00:11:26.003 --> 00:11:30.078
+00:11:09.433 --> 00:11:13.508
 The controls are NIST special
 publication eight hundred fifty-three's.
 
 176
-00:11:30.078 --> 00:11:32.841
+00:11:13.508 --> 00:11:16.271
 The module's table maps each lab step.
 
 177
-00:11:32.841 --> 00:11:38.565
+00:11:16.271 --> 00:11:21.995
 Account management and section three B
 five of O M B M twenty-five twenty-one:
 
 178
-00:11:38.565 --> 00:11:43.828
+00:11:21.995 --> 00:11:27.258
 the A I identities file, with a sponsor,
 group, owner and record for each.
 
 179
-00:11:43.828 --> 00:11:47.753
+00:11:27.258 --> 00:11:31.183
 Separation of duties: the
 handshake and sponsor findings.
 
 180
-00:11:47.753 --> 00:11:52.590
+00:11:31.183 --> 00:11:36.020
 Authenticators and least privilege:
 the credential and privilege findings.
 
 181
-00:11:52.590 --> 00:11:55.615
+00:11:36.020 --> 00:11:39.045
 Inventory and automated audit actions:
 
 182
-00:11:55.615 --> 00:11:58.915
+00:11:39.045 --> 00:11:42.345
 the drift findings, so
 no shadow A I identity.
 
 183
-00:11:58.915 --> 00:12:02.793
+00:11:42.345 --> 00:11:46.223
 Access enforcement and change
 control: the policy plan,
 
 184
-00:12:02.793 --> 00:12:06.503
+00:11:46.223 --> 00:11:49.933
 with the dry run's and the
 apply's results and manifest.
 
 185
-00:12:06.503 --> 00:12:09.964
+00:11:49.933 --> 00:11:53.394
 And external system services:
 the capabilities file.
 
 186
-00:12:09.964 --> 00:12:13.990
+00:11:53.394 --> 00:11:57.420
 Which file supports which K
 S I is the program's mapping.
 
 187
-00:12:17.740 --> 00:12:19.715
+00:12:01.170 --> 00:12:03.145
 Check yourself with two questions.
 
 188
-00:12:19.715 --> 00:12:23.865
+00:12:03.145 --> 00:12:07.295
 First: why is a client secret on
 a production blueprint a finding?
 
 189
-00:12:23.865 --> 00:12:24.835
+00:12:07.295 --> 00:12:08.265
 The answer is b.
 
 190
-00:12:24.835 --> 00:12:30.495
+00:12:08.265 --> 00:12:13.925
 Microsoft Learn's Agent I D documentation
 says the blueprint holds the credentials
 
 191
-00:12:30.495 --> 00:12:35.265
+00:12:13.925 --> 00:12:18.695
 for every agent made from it, so one
 leaked secret is every agent's secret.
 
 192
-00:12:35.265 --> 00:12:38.090
+00:12:18.695 --> 00:12:21.520
 That's why the blueprint is
 the credential boundary,
 
 193
-00:12:38.090 --> 00:12:40.653
+00:12:21.520 --> 00:12:24.083
 and why the program
 prefers a managed identity.
 
 194
-00:12:40.653 --> 00:12:42.577
+00:12:24.083 --> 00:12:26.007
 Second: a sponsor leaves.
 
 195
-00:12:42.577 --> 00:12:44.627
+00:12:26.007 --> 00:12:28.057
 When does the agent become orphaned?
 
 196
-00:12:44.627 --> 00:12:49.766
+00:12:28.057 --> 00:12:33.196
 The answer is c: when the new sponsor
 hasn't confirmed within ten business days.
 
 197
-00:12:49.766 --> 00:12:52.267
+00:12:33.196 --> 00:12:35.697
 That's the program's design guidance,
 
 198
-00:12:52.267 --> 00:12:56.603
+00:12:35.697 --> 00:12:40.033
 and N P I A I sixteen checks it,
 counting around federal holidays.
 
 199
-00:12:56.603 --> 00:13:00.640
+00:12:40.033 --> 00:12:44.070
 Then the orphaned agent goes to
 Chapter 2's orphan candidates.
 
 200
-00:13:00.640 --> 00:13:03.067
+00:12:44.070 --> 00:12:46.497
 The module page has three more questions,
 
 201
-00:13:03.067 --> 00:13:05.920
+00:12:46.497 --> 00:12:49.350
 each linked to the
 section that answers it.
 
 202
-00:13:09.670 --> 00:13:10.495
+00:12:53.150 --> 00:12:54.175
 To sum up.
 
 203
-00:13:10.495 --> 00:13:13.270
+00:12:54.175 --> 00:12:56.780
 You checked eight
 fictional A I identities,
 
 204
-00:13:13.270 --> 00:13:16.198
+00:12:56.780 --> 00:12:59.583
 filled the sponsor fields
 Chapter 2 recorded,
 
 205
-00:13:16.198 --> 00:13:20.129
+00:12:59.583 --> 00:13:03.345
 found an orphaned agent and four
 top-priority drift findings,
 
 206
-00:13:20.129 --> 00:13:24.445
+00:13:03.345 --> 00:13:07.475
 and applied a report-only agent policy
 to a fake by its approved hash.
 
 207
-00:13:24.445 --> 00:13:29.325
+00:13:07.475 --> 00:13:12.014
 The evidence an ISSO keeps from this
 module is the A I identities file,
 
 208
-00:13:29.325 --> 00:13:34.633
+00:13:12.014 --> 00:13:16.950
 the findings, the orphan candidates,
 the policy plan with its approved hash,
 
 209
-00:13:34.633 --> 00:13:38.829
+00:13:16.950 --> 00:13:20.852
 and the dry run's and apply's
 results and manifests, all dated;
 
 210
-00:13:38.829 --> 00:13:43.195
+00:13:20.852 --> 00:13:24.913
 the capability table for decision
 D N P six; and the test result.
 
 211
-00:13:43.195 --> 00:13:47.583
+00:13:24.913 --> 00:13:28.788
 Next is Module 10: find
 drift and file the evidence.
 
 212
-00:13:47.583 --> 00:13:51.696
+00:13:28.788 --> 00:13:32.402
 It keeps every gate's state true
 against an approved baseline,
 
 213
-00:13:51.696 --> 00:13:55.460
+00:13:32.402 --> 00:13:35.670
 and hands the ISSO evidence
 they can verify themselves.

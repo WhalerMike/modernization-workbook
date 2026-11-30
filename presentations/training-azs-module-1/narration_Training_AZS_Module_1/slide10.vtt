@@ -1,84 +1,84 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.575
+00:00:00.100 --> 00:00:04.300
 The lab runs the guide's own checks in
 a test subscription, never production.
 
 2
-00:00:04.575 --> 00:00:09.926
+00:00:04.300 --> 00:00:09.245
 Lab 1, on the module page, runs the kit on
 fictional fixtures with no subscription,
 
 3
-00:00:09.926 --> 00:00:13.413
+00:00:09.245 --> 00:00:12.500
 in the developer workbook,
 Building Azure Security.
 
 4
-00:00:13.413 --> 00:00:16.425
+00:00:12.500 --> 00:00:15.325
 This is Lab 2, and the
 authors haven't run it.
 
 5
-00:00:16.425 --> 00:00:19.769
+00:00:15.325 --> 00:00:18.543
 You need a test subscription
 where someone has applied Step
 
 6
-00:00:19.769 --> 00:00:22.712
+00:00:18.543 --> 00:00:21.375
 1 to a pilot management group,
 and Reader on that group.
 
 7
-00:00:22.712 --> 00:00:25.424
+00:00:21.375 --> 00:00:24.000
 Values you supply are in angle brackets.
 
 8
-00:00:25.424 --> 00:00:29.194
+00:00:24.000 --> 00:00:27.373
 Step one signs in to the cloud
 the subscription lives in
 
 9
-00:00:29.194 --> 00:00:32.800
+00:00:27.373 --> 00:00:30.600
 and adds the two Azure C L I
 extensions the guide needs.
 
 10
-00:00:32.800 --> 00:00:36.150
+00:00:30.600 --> 00:00:33.763
 Step two lists the policy
 assignments at the pilot group.
 
 11
-00:00:36.150 --> 00:00:38.552
+00:00:33.763 --> 00:00:35.943
 The guide's Validate step says you should
 
 12
-00:00:38.552 --> 00:00:41.025
+00:00:35.943 --> 00:00:38.188
 see the initiatives in
 do-not-enforce mode.
 
 13
-00:00:41.025 --> 00:00:45.703
+00:00:38.188 --> 00:00:42.891
 Step three lists the platform resources
 that need a diagnostic setting:
 
 14
-00:00:45.703 --> 00:00:50.849
+00:00:42.891 --> 00:00:48.065
 firewalls, application gateways, Front
 Door profiles, key vaults and public I Ps.
 
 15
-00:00:50.849 --> 00:00:54.825
+00:00:48.065 --> 00:00:52.063
 Step four takes one of them and
 lists its diagnostic settings.
 
 16
-00:00:54.825 --> 00:00:58.361
+00:00:52.063 --> 00:00:55.405
 Each should send its logs to
 the platform team's workspace;
 
 17
-00:00:58.361 --> 00:01:01.080
+00:00:55.405 --> 00:00:57.912
 one with none is a gap
 for the platform owner.
