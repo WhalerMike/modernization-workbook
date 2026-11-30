@@ -71,7 +71,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Book 11 — Zero Trust & Assessment: executive briefing](../presentations/watch.html?v=B11_Zero_Trust_Executive_Narrated) | 23 |
 | [Book 11 — Zero Trust & Assessment: presentation](../presentations/watch.html?v=B11_Zero_Trust_Narrated) | 14 |
 | [Book 11 — Zero Trust & Assessment: technical deep dive](../presentations/watch.html?v=B11_Zero_Trust_Technical_Narrated) | 20 |
-| [Companion guide — Zero Trust Assessment: An Implementation Guide](../presentations/watch.html?v=Guide_Zero_Trust_Assessment_Narrated) | 15 |
+| [Companion guide — Zero Trust Assessment: An Implementation Guide](../presentations/watch.html?v=Guide_Zero_Trust_Assessment_Narrated) | 14 |
 
 : Book and guide presentations {.striped .hover}
 

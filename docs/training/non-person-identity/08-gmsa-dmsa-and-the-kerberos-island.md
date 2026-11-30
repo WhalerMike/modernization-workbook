@@ -66,7 +66,7 @@ Read the guide's [Step 5](../../books/guides/non-person-identity-implementation.
 
 Read the workbook chapter in this order:
 
-- [The context the code depends on](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-context-the-code-depends-on): what a gMSA and a dMSA are, why the chapter has an end date built in, and the workbook's recommended rules *(design guidance)*, including the [managed service account standard](../../books/guides/service-account-migration.md#msa-standard) it recommends for every new account.
+- [The context the code depends on](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-context-the-code-depends-on): what a gMSA and a dMSA are, why the chapter has an end date built in, and the workbook's recommended rules *(design guidance)*, including the [managed service account standard](../../books/guides/msa-request-pack.md#msa-standard) it recommends for every new account.
 - [The check and the plan](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-check-and-the-plan): NPI-KRB-01 to -10, and one action per account.
 - [The island list and the reconciliation](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-island-list-and-the-reconciliation).
 - [The separate write path](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-separate-write-path): why the read holds no domain administration, why the pipeline's own gMSA sends the gMSA creations, retriever changes, disables and moves with only delegated rights, and why a person sends the dMSA steps, which need Domain Admins.

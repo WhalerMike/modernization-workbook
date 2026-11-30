@@ -41,7 +41,7 @@ The [Ticket-to-Machine guide](ttm-servicenow-sailpoint.md) says *what* each gate
 | [A. SailPoint sources](#part-a) | API access, the Entra and AD sources, the virtual appliance, the HR source, correlation, lifecycle states, Native Change Detection | [Step 3](ttm-servicenow-sailpoint.md#step-3-connect-the-sources-and-measure-the-starting-drift) | SailPoint administrator; Entra Privileged Role Administrator for consent; AD administrator |
 | [B. ServiceNow's front door](#part-b) | The Store installs, the account source for ServiceNow, the finding endpoint and the workflow that posts to it, the Service Catalog app, the Service Desk app | [Step 4](ttm-servicenow-sailpoint.md#step-4-open-the-front-door) | ServiceNow platform owner; SailPoint administrator |
 | [C. Actuation](#part-c) | The Microsoft Entra ID spoke; change records raised from requests | [Step 5](ttm-servicenow-sailpoint.md#step-5-actuate-on-the-native-surface) | ServiceNow platform owner; change manager |
-| [D. The managed service account request](#part-d) | The machine account subtype, its form and approvals, the pre-approval check, the change record's required fields, and the create | [How it's enforced](service-account-migration.md#msa-standard-enforcement) | SailPoint administrator; change manager; the pipeline's owner |
+| [D. The managed service account request](#part-d) | The machine account subtype, its form and approvals, the pre-approval check, the change record's required fields, and the create | [How it's enforced](msa-request-pack.md#msa-standard-enforcement) | SailPoint administrator; change manager; the pipeline's owner |
 
 : Four parts, in build order {.striped .hover}
 
@@ -284,7 +284,7 @@ For A0 and A1 tasks a ServiceNow flow performs directly ([Step 5](ttm-servicenow
 
 ## Part D: The managed service account request {#part-d}
 
-The standard's request flow and its [five enforcement layers](service-account-migration.md#msa-standard-enforcement) are decided; this part is where each is set. It needs the AD source (A6) with IQService (A5) and a **Managed Service Account Search Scope**.
+The standard's request flow and its [five enforcement layers](msa-request-pack.md#msa-standard-enforcement) are decided; this part is where each is set. It needs the AD source (A6) with IQService (A5) and a **Managed Service Account Search Scope**.
 
 ### D1. A subtype and a request form
 
@@ -307,7 +307,7 @@ Enforcement row 2 runs Chapter 12's request check on the submitted request, thro
 - The trigger is request-response: a synchronous answer within 10 seconds, or an acknowledgement within 10 seconds and an answer before the subscription's deadline (one hour by default). Only one subscription is allowed on it. **Admin** > **Event Triggers** > **+ Subscribe**, **Subscription Type** **HTTP**, **Integration URL**, **Response type**, **Authentication Type**, **Response Deadline**.[^vs-ars][^vs-ars-respond][^vs-triggers-ui]
 - On an entitlement, **Require Approval** > **Workflow** lists only enabled workflows that use this trigger.[^vs-entitlements]
 - The trigger's documented input is the request's ID, who it's for, who asked and the items requested. **It carries no form answers**, so the checking service would have to read them separately; the request pack already records that the field names weren't found ([what couldn't be verified](msa-request-pack.md#what-couldnt-be-verified)).
-- A machine account creation request is an account request, approved through the subtype's **Approval Settings**. No SailPoint page says this trigger fires on one, which the service accounts guide [already notes](service-account-migration.md#msa-standard-enforcement). What it documents firing on is the request for the creation entitlement (D2, step 3), which is an ordinary access request.
+- A machine account creation request is an account request, approved through the subtype's **Approval Settings**. No SailPoint page says this trigger fires on one, which the standard [already notes](msa-request-pack.md#msa-standard-enforcement). What it documents firing on is the request for the creation entitlement (D2, step 3), which is an ordinary access request.
 
 So until it's tested in a sandbox, rely on the form's rules (D1) and Chapter 12's check in the pipeline (enforcement row 6), and treat the pre-approval workflow as unproven.
 
@@ -319,14 +319,15 @@ So until it's tested in a sandbox, rely on the form's rules (D1) and Chapter 12'
 
 ### D5. The create, and SailPoint's alternative
 
-In the workbook's recommended design, the pipeline creates the gMSA after approval and the change record ([WD-163](../../about/decision-register.md#wd-163)). The Learn commands it runs, on a domain controller or a host with the AD module, as an account delegated to create `msDS-GroupManagedServiceAccount` objects (Account Operators can't by default):[^vs-gmsa-manage]
+In the workbook's recommended design, the pipeline creates the gMSA after approval and the change record ([WD-163](../../about/decision-register.md#wd-163)). It runs Learn's commands with the standard's settings, on a domain controller or a host with the AD module, as an account delegated to create `msDS-GroupManagedServiceAccount` objects (Account Operators can't by default).[^vs-gmsa-manage] The forest needs its KDS root key first, once, and up to 10 hours for it to replicate ([set it up once](msa-request-pack.md#msa-standard-setup)). For an account with no SPN, the create is the standard's [new gMSA for a new workload](msa-request-pack.md#msa-standard-new-gmsa), step 2, with the placeholders of the [service accounts guide](service-account-migration.md#placeholders):
 
 ```powershell
-# Once per forest: the KDS root key; wait for replication (up to 10 hours) and event 4004
-Add-KdsRootKey -EffectiveImmediately
-New-ADServiceAccount -Name <gMSAName> -DNSHostName <gMSAName>.<domain> -PrincipalsAllowedToRetrieveManagedPassword <HostGroup>
-Test-ADServiceAccount -Identity <gMSAName>   # on each host, after Install-ADServiceAccount
+New-ADGroup -Name "DL-gMSA-<app>-Hosts" -SamAccountName "DL-gMSA-<app>-Hosts" -GroupScope DomainLocal -Path "<retriever-group-ou>"
+Add-ADGroupMember -Identity "DL-gMSA-<app>-Hosts" -Members "<host>$"
+New-ADServiceAccount -Name gmsa-<app> -DNSHostName gmsa-<app>.<domain-fqdn> -Path "<service-account-ou>" -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword "DL-gMSA-<app>-Hosts" -KerberosEncryptionType AES256
 ```
+
+Then, on each host, `Install-ADServiceAccount` and `Test-ADServiceAccount`, which returns `True`. An account that needs an SPN drops `-RestrictToOutboundAuthenticationOnly` and registers the SPN after approval ([the standard's settings](msa-request-pack.md#msa-standard-settings)).
 
 The name must be unique in the forest and should be 15 characters or fewer; the password interval can be set only at creation.[^vs-gmsa-manage][^vs-new-adsa] Learn's pages for these steps have no screenshots.
 
@@ -375,7 +376,7 @@ A saved search sends the owners and the identity governance office a regular lis
 
 - [Ticket-to-Machine on ServiceNow and SailPoint](ttm-servicenow-sailpoint.md): the gates this page sets up.
 - [Integrating ServiceNow and SailPoint (Pass 1)](snow-sailpoint-integration-kit.md): the kit's three builds.
-- [Requesting a Managed Service Account](msa-request-pack.md) and [Non-Person Identity: Service Accounts](service-account-migration.md#msa-standard-enforcement): the request Part D configures.
+- [Requesting a Managed Service Account](msa-request-pack.md) and [Non-Person Identity: Service Accounts](msa-request-pack.md#msa-standard-enforcement): the request Part D configures.
 
 <!-- revisions:start: generated by scripts/generate_revisions.py from data/editions.yml; edit those, not this section -->
 

@@ -12,7 +12,7 @@ last-reviewed: 2026-11-28
 ---
 # Module 13: Run the managed service account standard {.unnumbered}
 
-*Part of the [Non-Person Identity learning path](index.md). The companion guide's [managed service account standard](../../books/guides/service-account-migration.md#msa-standard), with workbook [Chapter 12](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md). About 55 minutes.*
+*Part of the [Non-Person Identity learning path](index.md). The companion guide's [managed service account standard](../../books/guides/msa-request-pack.md#msa-standard), with workbook [Chapter 12](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md). About 55 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-npi-module-13) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_13_Narrated) (about 15 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_13_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-13/Training_NPI_Module_13_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-13/Training_NPI_Module_13_Narrated.vtt).
 
@@ -20,11 +20,11 @@ last-reviewed: 2026-11-28
 
 ## Introduction (3 minutes)
 
-Module 12 moved one account by hand. This module is about every account after that: how a gMSA is asked for, approved, created, watched, attested and retired the same way each time, with the same evidence. The standard is the workbook's recommendation: an agency adopts it, or changes it, as its own. It splits the work three ways. SailPoint approves, reached through the agency's system access management tool. ServiceNow records the change and the findings. Microsoft's tools create and enforce: Active Directory PowerShell through Chapter 06's approved plan, Group Policy, Defender for Identity and, when the workload moves, Microsoft Entra.
+Module 12 moved one account by hand. This module is about every account after that. *Managed service account* here means a group managed service account (gMSA) or a delegated managed service account (dMSA), not Microsoft's older standalone managed service account, which the workbook calls an *sMSA*. This module covers how a gMSA is asked for, approved, created, watched, attested and retired the same way each time, with the same evidence. The standard is the workbook's recommendation: an agency adopts it, or changes it, as its own. It splits the work three ways. SailPoint approves, reached through the agency's system access management tool. ServiceNow records the change and the findings. Microsoft's tools create and enforce: Active Directory PowerShell through Chapter 06's approved plan, Group Policy, Defender for Identity and, when the workload moves, Microsoft Entra.
 
 Take it after Modules 8 and 12.
 
-**The federal requirement.** The standard's [steps](../../books/guides/service-account-migration.md#msa-standard-steps) each name what they support; these are the rows this module's lab produces evidence for:
+**The federal requirement.** The standard's [steps](../../books/guides/msa-request-pack.md#msa-standard-steps) each name what they support; these are the rows this module's lab produces evidence for:
 
 | Step | Requirement it supports | KSIs | Evidence the ISSO keeps |
 |---|---|---|---|
@@ -50,15 +50,15 @@ Modules 8 and 12, and PowerShell 7.1 or later with Pester 5. No tenant or domain
 
 ## Unit 1: Who does what, and the settings (8 minutes)
 
-Read the standard's [Who does what](../../books/guides/service-account-migration.md#msa-standard-roles) and [settings](../../books/guides/service-account-migration.md#msa-standard-settings) tables. Notice three things. SailPoint approves every request, whatever the risk tier, and never writes a gMSA. ServiceNow never approves the account. The pipeline, as `gmsa-msapipe`, holds only the delegated rights it needs, and a person still runs the dMSA steps, the uninstall and every delete.
+Read the standard's [Who does what](../../books/guides/msa-request-pack.md#msa-standard-roles) and [settings](../../books/guides/msa-request-pack.md#msa-standard-settings) tables. Notice three things. SailPoint approves every request, whatever the risk tier, and never writes a gMSA. ServiceNow never approves the account. The pipeline, as `gmsa-msapipe`, holds only the delegated rights it needs, and a person still runs the dMSA steps, the uninstall and every delete.
 
 ## Unit 2: Machines run the steps (6 minutes)
 
-Read the callout [Machines run the steps; people decide](../../books/guides/service-account-migration.md#msa-standard). Automation lines up with the federal requirements better than the same work done by hand in a console or portal: NIST SP 800-53 has AC-2(1), AC-2(3) and AC-2(4) for automated account management, disabling and auditing, FedRAMP's KSI-IAM-AAM is *Automating Account Management*, and CISA's Zero Trust Maturity Model makes automation and orchestration a cross-cutting capability. It still has limits: designated people approve, separation of duties keeps the approver, the pipeline's owner and the person who deletes apart, the authorizing official accepts the pipeline, and the pipeline's own identity is governed.
+Read the callout [Machines run the steps; people decide](../../books/guides/msa-request-pack.md#msa-standard). Automation lines up with the federal requirements better than the same work done by hand in a console or portal: NIST SP 800-53 has AC-2(1), AC-2(3) and AC-2(4) for automated account management, disabling and auditing, FedRAMP's KSI-IAM-AAM is *Automating Account Management*, and CISA's Zero Trust Maturity Model makes automation and orchestration a cross-cutting capability. It still has limits: designated people approve, separation of duties keeps the approver, the pipeline's owner and the person who deletes apart, the authorizing official accepts the pipeline, and the pipeline's own identity is governed.
 
 ## Unit 3: The steps from request to retirement (8 minutes)
 
-Read the standard's [steps](../../books/guides/service-account-migration.md#msa-standard-steps), S1 to S11. Follow one gMSA through them: requested and checked (S1), decided (S2), approved and recorded (S3), created by the plan (S4), installed and restricted (S5), aggregated and closed on a re-read (S6), watched (S7), certified (S8), handed over when an owner leaves (S9), and retired (S10).
+Read the standard's [steps](../../books/guides/msa-request-pack.md#msa-standard-steps), S1 to S11. Follow one gMSA through them: requested and checked (S1), decided (S2), approved and recorded (S3), created by the plan (S4), installed and restricted (S5), aggregated and closed on a re-read (S6), watched (S7), certified (S8), handed over when an owner leaves (S9), and retired (S10).
 
 ![One gMSA through the standard, from the service account guide: S1 to S11, request to retirement, with people deciding and approving (amber) and the pipeline and scheduled runs doing the rest (blue).](../../images/diagrams/guides/svg/msa-standard-lifecycle.svg){#fig-msa-standard-lifecycle fig-alt="Eleven step cards in four rows of three, read left to right, colored by who acts: amber where a person decides or acts, blue where a machine or script runs the step. Row 1: S1 Request, amber, the owner asks in the access management tool and Chapter 12 checks every field; S2 Decide, amber, the application owner, where the decision path gives the target and Chapter 03 records it; S3 Approve, amber, approvers in SailPoint, while ServiceNow records the change and never approves. Row 2: S4 Create, blue, the pipeline, where gmsa-msapipe runs the approved plan: the gMSA, AES256, 30 days and its retriever group; S5 Install and restrict, blue, hosts and Group Policy, with Test-ADServiceAccount on each host and no privileged group; S6 Register and close, blue, SailPoint and Chapter 12, where the task closes only on the re-read of AD and SailPoint. Row 3: S7 Watch, blue, scheduled runs of Defender for Identity, VK-NPI-06 and Chapter 06, where an unrequested gMSA is drift; S8 Attest, amber, the two owners, through SailPoint certification by risk tier, where a revoke opens a task; S9 Owner change and orphans, blue, the HR-driven workflow, a transfer on the owner's HR event, and an orphan disabled first, then 30 days to claim. Row 4: S10 Retire, amber, the pipeline then a person: disable and move, after 90 days a person uninstalls and deletes, and a dMSA's old account is never deleted; S11 Move to Entra, blue, Chapter 05, Migration C, reached by a dashed arrow from S7 labeled workload moves. A note says blue means a machine or script runs the step and amber means a person decides or acts."}
 
@@ -371,11 +371,11 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 ::: {.callout-tip collapse="true"}
 ## Check your answers
-1. **b.** Taught in [Who does what](../../books/guides/service-account-migration.md#msa-standard-roles) ([WD-162](../../about/decision-register.md#wd-162)).
-2. **b.** Taught in [Who does what](../../books/guides/service-account-migration.md#msa-standard-roles) ([WD-163](../../about/decision-register.md#wd-163)); SailPoint never writes a gMSA, and ServiceNow's Active Directory spoke isn't used.
-3. **b.** Taught in [the settings](../../books/guides/service-account-migration.md#msa-standard-settings) ([WD-160](../../about/decision-register.md#wd-160)).
-4. **b.** Automation supports the requirements and provides evidence for them; the assessor decides. Taught in [Machines run the steps; people decide](../../books/guides/service-account-migration.md#msa-standard).
-5. **b.** Taught in [the settings](../../books/guides/service-account-migration.md#msa-standard-settings) ([WD-166](../../about/decision-register.md#wd-166)) and Chapter 12's [checks](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md#the-code-what-examplesnon-person-identity-adds).
+1. **b.** Taught in [Who does what](../../books/guides/msa-request-pack.md#msa-standard-roles) ([WD-162](../../about/decision-register.md#wd-162)).
+2. **b.** Taught in [Who does what](../../books/guides/msa-request-pack.md#msa-standard-roles) ([WD-163](../../about/decision-register.md#wd-163)); SailPoint never writes a gMSA, and ServiceNow's Active Directory spoke isn't used.
+3. **b.** Taught in [the settings](../../books/guides/msa-request-pack.md#msa-standard-settings) ([WD-160](../../about/decision-register.md#wd-160)).
+4. **b.** Automation supports the requirements and provides evidence for them; the assessor decides. Taught in [Machines run the steps; people decide](../../books/guides/msa-request-pack.md#msa-standard).
+5. **b.** Taught in [the settings](../../books/guides/msa-request-pack.md#msa-standard-settings) ([WD-166](../../about/decision-register.md#wd-166)) and Chapter 12's [checks](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md#the-code-what-examplesnon-person-identity-adds).
 :::
 
 ## Summary (2 minutes)

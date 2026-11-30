@@ -214,6 +214,7 @@ def hub_page(topic: dict) -> str:
         "and keep the evidence. [All topics](index.md) lists the others.",
         "",
     ]
+    lines += start_here(topic, hub)
     for key, heading, intro in SECTIONS:
         if key == "watch":
             if not vids:
@@ -259,6 +260,37 @@ def hub_page(topic: dict) -> str:
         lines += [f"| {label} | {cell(note)} |" for label, note in missing]
         lines += ["", ": Not here {.striped .hover}", ""]
     return "\n".join(lines).rstrip() + "\n"
+
+
+def start_here(topic: dict, hub: str) -> list[str]:
+    """A topic's optional "start here" block: routes through its pages in reading order, and the
+    videos to watch first. It links pages; it doesn't make them members."""
+    start = topic.get("start")
+    if not start:
+        return []
+    lines = [f"## {start['heading']} {{#start-here}}", "", start["intro"].strip(), ""]
+    for route in start.get("routes") or []:
+        lines += [f"### {route['title']}", ""]
+        if route.get("intro"):
+            lines += [route["intro"].strip(), ""]
+        for n, spec in enumerate(route["pages"], 1):
+            link, title, note = page_entry(spec, hub)
+            title = spec.get("label") or title  # a short name, when one page appears more than once
+            lines.append(f"{n}. [{title}]({link}){': ' + note if note else ''}")
+        lines.append("")
+    ids = start.get("videos") or []
+    if ids:
+        allv = {v["id"]: v for v in json.loads(VIDEOS.read_text(encoding="utf-8"))}
+        missing = [i for i in ids if i not in allv]
+        if missing:
+            raise SystemExit(f"data/topics.yml: {topic['id']}: start: no such video {missing}")
+        watch = rel("docs/presentations/watch.md", hub).replace(".md", ".html")
+        lines += [start.get("videos_intro", "Watch these first:").strip(), ""]
+        for i in ids:
+            v = allv[i]
+            lines.append(f"- [{v['title']}]({watch}?v={i}) ({v.get('minutes', '')} minutes)")
+        lines.append("")
+    return lines
 
 
 def kits(topic: dict) -> list[str]:

@@ -18,10 +18,10 @@ review-status: pending
 
 ## Week 2: privileged access
 
-- [Privileged Access in Microsoft Entra ID and Azure](../../training/privileged-access/index.md) (Learning path, 8 modules, 9 hr 14 min). Eight modules, one per chapter of the Privileged Access developer workbook, each with a lab on fixtures and a lab in your own test tenant.
+- [Privileged Access in Microsoft Entra ID and Azure](../../training/privileged-access/index.md) (Learning path, 8 modules, 9 hr 13 min). Eight modules, one per chapter of the Privileged Access developer workbook, each with a lab on fixtures and a lab in your own test tenant.
 - [Labs: Building Privileged Access](../../training/labs.md#pa) (Lab, 16 labs). 16 hands-on labs across 8 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Privileged Access.
 
-*Milestone 2: about 9 hr 14 min.*
+*Milestone 2: about 9 hr 13 min.*
 
 ## Week 3: HR-driven identity
 
@@ -33,9 +33,9 @@ review-status: pending
 ## Week 4: non-person identity
 
 - [Non-Person Identity in Microsoft Entra ID](../../training/non-person-identity/index.md) (Learning path, 15 modules, 18 hr 6 min). Fifteen modules: one per chapter of the developer workbook, in the order of the implementation guide's six gates, then the deployment runbook, then one service account migrated by hand, then the managed service account standard, then….
-- [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../../books/guides/service-account-migration.md) (Implementation guide, about 2 hr 20 min). A comparison and migration guide for every kind of service identity, on premises and in the cloud: a user account used as a service, a standalone MSA, a group managed service account (gMSA), a Windows Server 2025 delegated managed….
+- [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../../books/guides/service-account-migration.md) (Implementation guide, about 1 hr 57 min). A comparison and migration guide for every kind of service identity, on premises and in the cloud: a user account used as a service, a standalone MSA, a group managed service account (gMSA), a Windows Server 2025 delegated managed….
 
-*Milestone 4: about 20 hr 26 min.*
+*Milestone 4: about 20 hr 3 min.*
 
-**Whole plan:** about 53 hr 41 min of reading and video, plus the labs.
+**Whole plan:** about 53 hr 17 min of reading and video, plus the labs.
 

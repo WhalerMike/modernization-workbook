@@ -119,7 +119,7 @@ Mike's approval, Nov 13, 2026. The dates and events for each protocol now live i
 
 ## Revision 2026-11-20 — managed service account standard
 
-Aligned with the service account guide's [standard](../service-account-migration.md#msa-standard) and decisions WD-159 to WD-170. No new Learn fact: the dMSA prerequisites (every host on Windows Server 2025, a reachable Windows Server 2025 domain controller, no unconstrained delegation) are the service account guide's Migration B, footnoted there.
+Aligned with the service account guide's [standard](../msa-request-pack.md#msa-standard) and decisions WD-159 to WD-170. No new Learn fact: the dMSA prerequisites (every host on Windows Server 2025, a reachable Windows Server 2025 domain controller, no unconstrained delegation) are the service account guide's Migration B, footnoted there.
 
 | Change | Where | Basis |
 |---|---|---|

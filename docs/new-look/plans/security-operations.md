@@ -17,15 +17,15 @@ review-status: pending
 
 ## Week 2: Defender XDR
 
-- [Defender XDR Engineering and Operations](../../training/defender-xdr/index.md) (Learning path, 5 modules, about 2 hr 3 min). Five modules: architecture, access and onboarding; prevention and Attack Surface Reduction; exposure and incidents; hunting, detections as code and identity signals; and automation, operations and evidence, each with a lab in your own….
+- [Defender XDR Engineering and Operations](../../training/defender-xdr/index.md) (Learning path, 5 modules, about 2 hr 2 min). Five modules: architecture, access and onboarding; prevention and Attack Surface Reduction; exposure and incidents; hunting, detections as code and identity signals; and automation, operations and evidence, each with a lab in your own….
 
-*Milestone 2: about 2 hr 3 min.*
+*Milestone 2: about 2 hr 2 min.*
 
 ## Week 3: the identity-aware network
 
-- [Global Secure Access as the Identity-Aware Network](../../training/global-secure-access/index.md) (Learning path, 6 modules, 5 hr 46 min). Six modules, in the guide's run order: decide, design and log first; the client and Microsoft traffic; the compliant network and tenant restrictions; private applications and administrative paths; Internet Access and TLS inspection; and….
+- [Global Secure Access as the Identity-Aware Network](../../training/global-secure-access/index.md) (Learning path, 6 modules, 5 hr 45 min). Six modules, in the guide's run order: decide, design and log first; the client and Microsoft traffic; the compliant network and tenant restrictions; private applications and administrative paths; Internet Access and TLS inspection; and….
 
-*Milestone 3: about 5 hr 46 min.*
+*Milestone 3: about 5 hr 45 min.*
 
 ## Week 4: labs
 
@@ -41,5 +41,5 @@ review-status: pending
 
 *Milestone 5: about 1 hr 30 min.*
 
-**Whole plan:** about 16 hr 55 min of reading and video, plus the labs.
+**Whole plan:** about 16 hr 53 min of reading and video, plus the labs.
 
