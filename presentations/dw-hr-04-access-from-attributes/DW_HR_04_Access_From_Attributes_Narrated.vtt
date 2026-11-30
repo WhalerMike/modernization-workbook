@@ -385,417 +385,417 @@ Azure cloud that GCC uses.
 Nine tests cover this chapter,
 
 81
-00:05:25.664 --> 00:05:29.690
+00:05:25.664 --> 00:05:30.125
 and all fifty-seven of the
 kit's tests pass with no tenant.
 
 82
-00:05:33.440 --> 00:05:37.015
+00:05:34.570 --> 00:05:37.983
 The verified facts, each
 read on November first.
 
 83
-00:05:37.015 --> 00:05:41.278
+00:05:37.983 --> 00:05:42.157
 The automatic policy is generally
 available, with the limits we've seen.
 
 84
-00:05:41.278 --> 00:05:44.278
+00:05:42.157 --> 00:05:45.120
 Member-of rules are quarantined
 from November third.
 
 85
-00:05:44.278 --> 00:05:47.065
+00:05:45.120 --> 00:05:47.707
 The create call is in
 version one point oh.
 
 86
-00:05:47.065 --> 00:05:50.407
+00:05:47.707 --> 00:05:50.937
 And dynamic administrative
 units are available
 
 87
-00:05:50.407 --> 00:05:53.015
+00:05:50.937 --> 00:05:53.458
 in the global Azure cloud that GCC uses.
 
 88
-00:05:53.015 --> 00:05:58.017
+00:05:53.458 --> 00:05:58.257
 Two places where Learn stops are recorded
 so a later edit doesn't loosen the code:
 
 89
-00:05:58.017 --> 00:06:01.049
+00:05:58.257 --> 00:06:01.165
 the fallback approver is
 required, not optional,
 
 90
-00:06:01.049 --> 00:06:05.350
+00:06:01.165 --> 00:06:05.250
 and overlap is found only among
 the users the population holds.
 
 91
-00:06:09.100 --> 00:06:10.950
+00:06:09.000 --> 00:06:10.850
 What does this give the I S S O?
 
 92
-00:06:10.950 --> 00:06:16.593
+00:06:10.850 --> 00:06:16.493
 The reviewed policy files, the lint's
 clean run and the hash of each body sent,
 
 93
-00:06:16.593 --> 00:06:20.962
+00:06:16.493 --> 00:06:20.862
 for account management and
 least privilege, AC-2 and AC-6.
 
 94
-00:06:20.962 --> 00:06:25.812
+00:06:20.862 --> 00:06:25.712
 The member-of scan with zero rows, which
 the guide's validate step asks for.
 
 95
-00:06:25.812 --> 00:06:28.671
+00:06:25.712 --> 00:06:28.571
 A clean run of the
 privileged-package rule,
 
 96
-00:06:28.671 --> 00:06:34.962
+00:06:28.571 --> 00:06:34.862
 showing no privileged role reached by
 rule, which SCuBA requires under BOD 25-01.
 
 97
-00:06:34.962 --> 00:06:37.227
+00:06:34.862 --> 00:06:37.127
 And each mover's residual sheet,
 
 98
-00:06:37.227 --> 00:06:42.450
+00:06:37.127 --> 00:06:42.350
 the manager's decisions and the
 interval, for personnel transfer, PS-5.
 
 99
-00:06:42.450 --> 00:06:46.430
+00:06:42.350 --> 00:06:46.330
 Separation of duties stays in
 the package configuration.
 
 100
-00:06:50.180 --> 00:06:51.105
+00:06:50.080 --> 00:06:51.005
 Who does what?
 
 101
-00:06:51.105 --> 00:06:53.685
+00:06:51.005 --> 00:06:53.585
 Developers build the access automation;
 
 102
-00:06:53.685 --> 00:06:57.630
+00:06:53.585 --> 00:06:57.530
 they read Python and JSON and
 know dynamic membership rules.
 
 103
-00:06:57.630 --> 00:07:00.532
+00:06:57.530 --> 00:07:00.432
 Entitlement management
 owners keep the packages,
 
 104
-00:07:00.532 --> 00:07:05.093
+00:07:00.432 --> 00:07:04.993
 and only an Identity Governance
 Administrator can create an automatic policy.
 
 105
-00:07:05.093 --> 00:07:09.031
+00:07:04.993 --> 00:07:08.931
 Policy reviewers approve each file
 before it reaches the tenant.
 
 106
-00:07:09.031 --> 00:07:11.817
+00:07:08.931 --> 00:07:11.717
 The manager of record
 approves requests and
 
 107
-00:07:11.817 --> 00:07:14.605
+00:07:11.717 --> 00:07:14.505
 decides each item on a
 mover's residual sheet.
 
 108
-00:07:14.605 --> 00:07:18.381
+00:07:14.505 --> 00:07:18.281
 And the I S S O files the
 evidence: the lint runs,
 
 109
-00:07:18.381 --> 00:07:22.420
+00:07:18.281 --> 00:07:22.320
 the empty scan, the
 sheets and the intervals.
 
 110
-00:07:26.170 --> 00:07:29.657
+00:07:26.070 --> 00:07:29.557
 Lab 1 runs on a laptop
 with Python and no tenant.
 
 111
-00:07:29.657 --> 00:07:32.404
+00:07:29.557 --> 00:07:32.304
 Step one lists the reads
 and their permissions:
 
 112
-00:07:32.404 --> 00:07:37.192
+00:07:32.304 --> 00:07:37.092
 the assignment policies and the assignments
 under entitlement management read,
 
 113
-00:07:37.192 --> 00:07:40.008
+00:07:37.092 --> 00:07:39.908
 and the transitive
 memberships under user read.
 
 114
-00:07:40.008 --> 00:07:41.094
+00:07:39.908 --> 00:07:40.994
 Nothing writes.
 
 115
-00:07:41.094 --> 00:07:44.309
+00:07:40.994 --> 00:07:44.209
 Step two lints the program's
 three policy files,
 
 116
-00:07:44.309 --> 00:07:47.770
+00:07:44.209 --> 00:07:47.670
 evaluating each rule over
 the fixture population.
 
 117
-00:07:47.770 --> 00:07:50.270
+00:07:47.670 --> 00:07:50.170
 Zero findings, zero warnings.
 
 118
-00:07:50.270 --> 00:07:54.040
+00:07:50.170 --> 00:07:53.940
 That's the baseline every
 new policy file has to keep.
 
 119
-00:07:57.790 --> 00:08:02.503
+00:07:57.690 --> 00:08:02.403
 Step three lints five broken policies,
 and the lint exits with code two.
 
 120
-00:08:02.503 --> 00:08:05.291
+00:08:02.403 --> 00:08:05.191
 A rule using member-of
 would be quarantined.
 
 121
-00:08:05.291 --> 00:08:10.066
+00:08:05.191 --> 00:08:09.966
 Two Program Operations policies
 overlap on two employees of ORG-100,
 
 122
-00:08:10.066 --> 00:08:13.586
+00:08:09.966 --> 00:08:13.486
 because one rule reads the
 department name and the
 
 123
-00:08:13.586 --> 00:08:17.440
+00:08:13.486 --> 00:08:17.340
 other matches every employee;
 those two can lose access.
 
 124
-00:08:17.440 --> 00:08:22.815
+00:08:17.340 --> 00:08:22.715
 One automatic policy doesn't remove, and
 it also hands tier one access out by rule.
 
 125
-00:08:22.815 --> 00:08:25.703
+00:08:22.715 --> 00:08:25.603
 A request policy has no fallback approver.
 
 126
-00:08:25.703 --> 00:08:31.590
+00:08:25.603 --> 00:08:31.490
 And the department-name rule warns twice:
 no coded slot, and a thirty-day grace.
 
 127
-00:08:35.340 --> 00:08:38.854
+00:08:35.240 --> 00:08:38.754
 Step four scans an export
 of the tenant's policies:
 
 128
-00:08:38.854 --> 00:08:43.140
+00:08:38.754 --> 00:08:43.040
 four read, one uses member-of,
 the legacy shared drives policy.
 
 129
-00:08:43.140 --> 00:08:46.497
+00:08:43.040 --> 00:08:46.397
 Learn's own script runs the
 same test against a tenant;
 
 130
-00:08:46.497 --> 00:08:48.328
+00:08:46.397 --> 00:08:48.228
 this one runs in the pipeline.
 
 131
-00:08:48.328 --> 00:08:50.702
+00:08:48.228 --> 00:08:50.602
 Step five lists a mover's residual.
 
 132
-00:08:50.702 --> 00:08:55.696
+00:08:50.602 --> 00:08:55.596
 Jordan moved from ORG-100 to
 ORG-210 on October nineteenth:
 
 133
-00:08:55.696 --> 00:08:58.714
+00:08:55.596 --> 00:08:58.614
 eight items held, three go to review.
 
 134
-00:08:58.714 --> 00:09:01.886
+00:08:58.614 --> 00:09:01.786
 A requested package and
 two groups granted outside
 
 135
-00:09:01.886 --> 00:09:04.615
+00:09:01.786 --> 00:09:04.515
 any package land on the
 sheet for the manager.
 
 136
-00:09:04.615 --> 00:09:09.053
+00:09:04.515 --> 00:09:08.953
 The one finding: the review is still
 open thirteen days after the move.
 
 137
-00:09:09.053 --> 00:09:12.240
+00:09:08.953 --> 00:09:12.140
 Step six: fifty-seven tests pass.
 
 138
-00:09:15.990 --> 00:09:20.777
+00:09:15.890 --> 00:09:20.677
 Lab 2 uses a test tenant, never
 production; the authors haven't run it.
 
 139
-00:09:20.777 --> 00:09:22.566
+00:09:20.677 --> 00:09:22.466
 Export with a read-only app,
 
 140
-00:09:22.566 --> 00:09:27.116
+00:09:22.466 --> 00:09:27.016
 and run the member-of scan beside
 Learn's script: the lists must match.
 
 141
-00:09:27.116 --> 00:09:31.622
+00:09:27.016 --> 00:09:31.522
 Create one policy from a copy of the
 program's file, with a one-hour grace,
 
 142
-00:09:31.622 --> 00:09:35.740
+00:09:31.522 --> 00:09:35.640
 linted first and sent by an
 Identity Governance Administrator.
 
 143
-00:09:35.740 --> 00:09:38.982
+00:09:35.640 --> 00:09:38.882
 Move a test user through
 the pipeline, never by hand,
 
 144
-00:09:38.982 --> 00:09:42.302
+00:09:38.882 --> 00:09:42.202
 with the validation kit's
 snapshot before and after.
 
 145
-00:09:42.302 --> 00:09:46.741
+00:09:42.202 --> 00:09:46.641
 Run the residual, give the sheet to the
 test manager, and measure the interval.
 
 146
-00:09:46.741 --> 00:09:48.570
+00:09:46.641 --> 00:09:48.470
 Then back everything out.
 
 147
-00:09:52.320 --> 00:09:53.345
+00:09:52.220 --> 00:09:53.245
 The dangers.
 
 148
-00:09:53.345 --> 00:09:57.545
+00:09:53.245 --> 00:09:57.445
 Member-of in a rule after November
 third quietly stops removal;
 
 149
-00:09:57.545 --> 00:09:59.483
+00:09:57.445 --> 00:09:59.383
 the lint and the scan catch it.
 
 150
-00:09:59.483 --> 00:10:02.333
+00:09:59.383 --> 00:10:02.233
 Two policies a user can match lose access.
 
 151
-00:10:02.333 --> 00:10:05.919
+00:10:02.233 --> 00:10:05.819
 A rule on a display name
 drops everyone on a rename.
 
 152
-00:10:05.919 --> 00:10:11.195
+00:10:05.819 --> 00:10:11.095
 A policy that never removes, or a long
 grace, lets access outlive the move.
 
 153
-00:10:11.195 --> 00:10:14.307
+00:10:11.095 --> 00:10:14.207
 Privileged access by rule
 is standing privilege.
 
 154
-00:10:14.307 --> 00:10:17.049
+00:10:14.207 --> 00:10:16.949
 Hand-granted access on
 a mover stays forever,
 
 155
-00:10:17.049 --> 00:10:19.420
+00:10:16.949 --> 00:10:19.320
 which is what the residual sheet is for.
 
 156
-00:10:19.420 --> 00:10:21.070
+00:10:19.320 --> 00:10:20.970
 Never edit the hidden group.
 
 157
-00:10:21.070 --> 00:10:25.640
+00:10:20.970 --> 00:10:25.540
 And a rule the evaluator can't read
 raises an error instead of pretending.
 
 158
-00:10:29.390 --> 00:10:30.740
+00:10:29.290 --> 00:10:30.640
 Here's what done looks like.
 
 159
-00:10:30.740 --> 00:10:33.726
+00:10:30.640 --> 00:10:33.626
 Every policy in the tenant
 has a reviewed file,
 
 160
-00:10:33.726 --> 00:10:36.790
+00:10:33.626 --> 00:10:36.690
 and the lint is clean over
 a current population.
 
 161
-00:10:36.790 --> 00:10:40.328
+00:10:36.690 --> 00:10:40.228
 The member-of scan and Learn's
 script both come back empty.
 
 162
-00:10:40.328 --> 00:10:45.603
+00:10:40.228 --> 00:10:45.503
 Each package has one automatic policy,
 or two whose disjointness is recorded.
 
 163
-00:10:45.603 --> 00:10:48.383
+00:10:45.503 --> 00:10:48.283
 No privileged package is assigned by rule,
 
 164
-00:10:48.383 --> 00:10:51.164
+00:10:48.283 --> 00:10:51.064
 and every request has a fallback approver.
 
 165
-00:10:51.164 --> 00:10:54.891
+00:10:51.064 --> 00:10:54.791
 Every move has a residual sheet,
 a decision for each item,
 
 166
-00:10:54.891 --> 00:10:57.402
+00:10:54.791 --> 00:10:57.302
 and an interval within the threshold.
 
 167
-00:10:57.402 --> 00:11:01.652
+00:10:57.302 --> 00:11:01.552
 Next, Chapter 5 covers
 certificate-based authentication checks.
 
 168
-00:11:01.652 --> 00:11:02.820
+00:11:01.552 --> 00:11:02.720
 Thanks for watching.
