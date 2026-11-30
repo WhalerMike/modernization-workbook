@@ -121,8 +121,11 @@ class Primary(unittest.TestCase):
         text = (REPO / "docs/new-look/index.md").read_text(encoding="utf-8")
         for gone in ("research-status", "review-status", "what-differs", "What differs", "nl-types", "nl-chips", "Copy link"):
             self.assertNotIn(gone, text)
-        for way in ("I have a problem", "I have a role", "I want to learn"):
-            self.assertIn(way, text)
+        # Nov 30, 2026: the owner chose "Straight to Topics": no search box or start cards above
+        # the topics (search stays in the top menu).
+        for gone in ("nl-hero-search", "nl-start", "I have a problem"):
+            self.assertNotIn(gone, text)
+        self.assertLess(text.index("## Topics"), text.index("## Roles"))
 
     def test_three_or_four_featured_paths(self) -> None:
         site = bctx.Site(REPO)
