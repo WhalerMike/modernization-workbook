@@ -1,47 +1,47 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.525
+00:00:00.100 --> 00:00:01.737
 Unit 3 connects.
 
 2
-00:00:01.525 --> 00:00:06.215
+00:00:01.737 --> 00:00:06.144
 Learn's Zero Trust Assessment pages don't
 mention government clouds; the tool's
 
 3
-00:00:06.215 --> 00:00:11.050
+00:00:06.144 --> 00:00:10.738
 source does, and the guide matches its
 parameters to Learn's page for each service.
 
 4
-00:00:11.050 --> 00:00:13.418
+00:00:10.738 --> 00:00:12.988
 A G C C tenant, the workbook's baseline,
 
 5
-00:00:13.418 --> 00:00:18.313
+00:00:12.988 --> 00:00:17.638
 uses the worldwide Graph and Azure
 endpoints, so it connects with the tool's
 
 6
-00:00:18.313 --> 00:00:23.050
+00:00:17.638 --> 00:00:22.138
 defaults: the Global environment,
 and the default Exchange environment.
 
 7
-00:00:23.050 --> 00:00:25.250
+00:00:22.138 --> 00:00:24.249
 That's the same command as commercial.
 
 8
-00:00:25.250 --> 00:00:29.650
+00:00:24.249 --> 00:00:28.487
 Then confirm the session's tenant
 and cloud with Get M G Context.
 
 9
-00:00:29.650 --> 00:00:31.932
+00:00:28.487 --> 00:00:30.502
 And pass the SharePoint admin U R L;
 
 10
-00:00:31.932 --> 00:00:35.660
+00:00:30.502 --> 00:00:33.740
 otherwise the tool infers
 one from the initial domain.

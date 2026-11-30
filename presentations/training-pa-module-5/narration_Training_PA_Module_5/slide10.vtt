@@ -1,73 +1,73 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.162
+00:00:00.100 --> 00:00:02.275
 Step five prints the findings.
 
 2
-00:00:02.162 --> 00:00:06.008
+00:00:02.275 --> 00:00:05.960
 Two warnings are P G oh nine for
 groups the file doesn't list:
 
 3
-00:00:06.008 --> 00:00:10.013
+00:00:05.960 --> 00:00:09.850
 a legacy help desk group and an
 Intune administrators group.
 
 4
-00:00:10.013 --> 00:00:13.312
+00:00:09.850 --> 00:00:12.662
 Then P R V T0 Priv Role Admin.
 
 5
-00:00:13.312 --> 00:00:16.926
+00:00:12.662 --> 00:00:16.105
 It has a permanent active
 member the file doesn't grant,
 
 6
-00:00:16.926 --> 00:00:18.612
+00:00:16.105 --> 00:00:17.712
 which is oh six and oh nine.
 
 7
-00:00:18.612 --> 00:00:21.773
+00:00:17.712 --> 00:00:20.731
 It has an eligible owner
 with no active owner,
 
 8
-00:00:21.773 --> 00:00:24.763
+00:00:20.731 --> 00:00:23.587
 which is oh seven and oh
 nine: the owner trap.
 
 9
-00:00:24.763 --> 00:00:30.206
+00:00:23.587 --> 00:00:28.660
 And its member policy activates without
 approval, for eight hours instead of four,
 
 10
-00:00:30.206 --> 00:00:35.329
+00:00:28.660 --> 00:00:33.434
 and with M F A instead of the authentication
 context c1: four oh eight findings,
 
 11
-00:00:35.329 --> 00:00:39.812
+00:00:33.434 --> 00:00:37.612
 for the duration, the enablement
 rules, the context and the approval.
 
 12
-00:00:39.812 --> 00:00:43.607
+00:00:37.612 --> 00:00:41.275
 On the Azure owner group, P R
 V T1 Azure Owner Sub Workload:
 
 13
-00:00:43.607 --> 00:00:48.887
+00:00:41.275 --> 00:00:46.371
 it isn't role-assignable, which is a warning
 for a group that holds no Entra role,
 
 14
-00:00:48.887 --> 00:00:53.837
+00:00:46.371 --> 00:00:51.149
 and it has a nested group, the legacy
 help desk group, as an eligible member.
 
 15
-00:00:53.837 --> 00:00:57.940
+00:00:51.149 --> 00:00:54.960
 That's oh five, oh nine, and
 an oh eight for a policy rule.

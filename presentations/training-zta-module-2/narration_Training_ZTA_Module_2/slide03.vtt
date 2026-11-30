@@ -1,55 +1,55 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.963
+00:00:00.100 --> 00:00:02.863
 Here's what you'll be able to
 do by the end of this module.
 
 2
-00:00:02.963 --> 00:00:06.521
+00:00:02.863 --> 00:00:06.269
 You'll prepare a clean host with
 PowerShell seven point six,
 
 3
-00:00:06.521 --> 00:00:09.499
+00:00:06.269 --> 00:00:09.162
 the pinned module, and a
 restricted report folder.
 
 4
-00:00:09.499 --> 00:00:14.700
+00:00:09.162 --> 00:00:13.850
 You'll explain who consents, who runs, and
 why the two sources' role lists differ.
 
 5
-00:00:14.700 --> 00:00:18.416
+00:00:13.850 --> 00:00:17.206
 You'll review the delegated
 grant the consent leaves behind,
 
 6
-00:00:18.416 --> 00:00:20.125
+00:00:17.206 --> 00:00:18.750
 and say when not to revoke it.
 
 7
-00:00:20.125 --> 00:00:25.525
+00:00:18.750 --> 00:00:23.787
 You'll connect in Commercial or G C C, and
 confirm the session's tenant and cloud.
 
 8
-00:00:25.525 --> 00:00:28.362
+00:00:23.787 --> 00:00:26.525
 And you'll run the assessment
 and hash its export.
 
 9
-00:00:28.362 --> 00:00:32.525
+00:00:26.525 --> 00:00:30.666
 You need Module 1, and a skim of
 the Privileged Access implementation
 
 10
-00:00:32.525 --> 00:00:35.738
+00:00:30.666 --> 00:00:33.863
 guide's pim model, for the
 run account's eligible roles.
 
 11
-00:00:35.738 --> 00:00:39.170
+00:00:33.863 --> 00:00:36.740
 Lab 2 runs in a test
 tenant, never production.

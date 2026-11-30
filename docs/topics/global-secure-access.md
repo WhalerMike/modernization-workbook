@@ -93,8 +93,8 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Global Secure Access learning path, Module 1: Decide, design and log first](../presentations/watch.html?v=Training_GSA_Module_1_Narrated) | 12 |
 | [Global Secure Access learning path, Module 2: The client and Microsoft traffic](../presentations/watch.html?v=Training_GSA_Module_2_Narrated) | 11 |
 | [Global Secure Access learning path, Module 3: The compliant network and tenant restrictions](../presentations/watch.html?v=Training_GSA_Module_3_Narrated) | 12 |
-| [Global Secure Access learning path, Module 4: Private applications and administrative paths](../presentations/watch.html?v=Training_GSA_Module_4_Narrated) | 12 |
-| [Global Secure Access learning path, Module 5: Internet Access and TLS inspection](../presentations/watch.html?v=Training_GSA_Module_5_Narrated) | 12 |
+| [Global Secure Access learning path, Module 4: Private applications and administrative paths](../presentations/watch.html?v=Training_GSA_Module_4_Narrated) | 11 |
+| [Global Secure Access learning path, Module 5: Internet Access and TLS inspection](../presentations/watch.html?v=Training_GSA_Module_5_Narrated) | 11 |
 | [Global Secure Access learning path, Module 6: Rings, rollback and the evidence package](../presentations/watch.html?v=Training_GSA_Module_6_Narrated) | 12 |
 
 : Learning path modules {.striped .hover}

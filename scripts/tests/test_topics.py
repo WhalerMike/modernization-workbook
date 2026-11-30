@@ -43,7 +43,8 @@ class Topics(unittest.TestCase):
     def test_pages_and_anchors_exist(self):
         problems = []
         for t in self.topics:
-            for items in bt.entries(t).values():
+            start = [route["pages"] for route in (t.get("start") or {}).get("routes") or []]
+            for items in [*bt.entries(t).values(), *start]:
                 for spec in items:
                     path, _, anchor = spec["page"].partition("#")
                     if not (ROOT / path).exists():

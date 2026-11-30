@@ -78,7 +78,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 |---|---|
 | [Book 07 — PKI & Certificates: executive briefing](../presentations/watch.html?v=B07_PKI_Executive_Narrated) | 14 |
 | [Book 07 — PKI & Certificates: presentation](../presentations/watch.html?v=B07_PKI_Narrated) | 13 |
-| [Book 07 — PKI & Certificates: technical deep dive](../presentations/watch.html?v=B07_PKI_Technical_Narrated) | 25 |
+| [Book 07 — PKI & Certificates: technical deep dive](../presentations/watch.html?v=B07_PKI_Technical_Narrated) | 24 |
 
 : Book and guide presentations {.striped .hover}
 

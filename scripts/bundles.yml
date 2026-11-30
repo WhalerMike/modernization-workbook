@@ -708,7 +708,7 @@ bundles:
     root: docs/books/guides
     pages: [provider-notices-implementation.md]
   - output: msa-request-pack-guide.docx
-    title: "Requesting a Managed Service Account"
+    title: "The Managed Service Account Standard"
     subtitle: "Federal Modernization Workbook companion guide"
     root: docs/books/guides
     pages: [msa-request-pack.md]

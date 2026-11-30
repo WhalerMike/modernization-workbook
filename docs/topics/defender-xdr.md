@@ -60,7 +60,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Book 12 — Security Operations & Telemetry: executive briefing](../presentations/watch.html?v=B12_Security_Operations_Executive_Narrated) | 15 |
 | [Book 12 — Security Operations & Telemetry: presentation](../presentations/watch.html?v=B12_Security_Operations_Narrated) | 14 |
 | [Book 12 — Security Operations & Telemetry: technical deep dive](../presentations/watch.html?v=B12_Security_Operations_Technical_Narrated) | 19 |
-| [Companion guide — Defender XDR Engineering & Operations: An Implementation Guide](../presentations/watch.html?v=Guide_Defender_XDR_Narrated) | 17 |
+| [Companion guide — Defender XDR Engineering & Operations: An Implementation Guide](../presentations/watch.html?v=Guide_Defender_XDR_Narrated) | 16 |
 | [Building Defender XDR — One Office Macro, End to End: narrated story deck](../presentations/watch.html?v=XDR_Story_One_Office_Macro_Narrated) | 16 |
 
 : Book and guide presentations {.striped .hover}
@@ -85,7 +85,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Defender XDR learning path, Module 2: Prevention and Attack Surface Reduction](../presentations/watch.html?v=Training_XDR_Module_2_Narrated) | 13 |
 | [Defender XDR learning path, Module 3: Exposure and incidents](../presentations/watch.html?v=Training_XDR_Module_3_Narrated) | 11 |
 | [Defender XDR learning path, Module 4: Hunting, detections as code and identity signals](../presentations/watch.html?v=Training_XDR_Module_4_Narrated) | 12 |
-| [Defender XDR learning path, Module 5: Automation, operations and evidence](../presentations/watch.html?v=Training_XDR_Module_5_Narrated) | 12 |
+| [Defender XDR learning path, Module 5: Automation, operations and evidence](../presentations/watch.html?v=Training_XDR_Module_5_Narrated) | 11 |
 
 : Learning path modules {.striped .hover}
 

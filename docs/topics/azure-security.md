@@ -93,7 +93,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 
 | Video | Minutes |
 |---|---|
-| [Azure Security Engineering learning path, Module 1: The baseline and the exposure register](../presentations/watch.html?v=Training_AZS_Module_1_Narrated) | 13 |
+| [Azure Security Engineering learning path, Module 1: The baseline and the exposure register](../presentations/watch.html?v=Training_AZS_Module_1_Narrated) | 12 |
 | [Azure Security Engineering learning path, Module 2: DDoS protection and the web application firewall](../presentations/watch.html?v=Training_AZS_Module_2_Narrated) | 13 |
 | [Azure Security Engineering learning path, Module 3: The edge and the egress](../presentations/watch.html?v=Training_AZS_Module_3_Narrated) | 13 |
 | [Azure Security Engineering learning path, Module 4: Private Link, DNS and Key Vault](../presentations/watch.html?v=Training_AZS_Module_4_Narrated) | 11 |

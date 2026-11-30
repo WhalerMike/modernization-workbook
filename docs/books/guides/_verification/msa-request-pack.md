@@ -64,3 +64,12 @@ Mike answered "Approve" to WD-185 on November 28, 2026 (PR #887), choosing optio
 | MR-23 | When the standard's name is taken, the system's short name on its record changes; the standard never adds a number; the suggester's clash message says so | Suggest the names | design guidance (WD-185); the message is the suggester's real output | `tests/MsaNameSuggestion.Tests.ps1`, 25 passed across the pack's Pester tests, PowerShell 7 |
 | MR-24 | Chapter 06 plans each change type, the pipeline's run sends a gMSA's change and re-reads it, and the writer keeps the gMSA and dMSA calls apart | Changes | confirmed by running it (`tests-msa-change/NpiMsaChange.Tests.ps1`, 23 passed) | — |
 | MR-25 | Form 07 and the production proposal rebuilt from `pack_schema.py` and `proposal_content.py`; WD-185 is in the proposal's decision table and no longer in its open items or decisions requested | The forms; Proposing it for production | confirmed by `build_pack.py --check`, `build_proposal.py --check` and `tests/test_proposal.py` (12 passed) | — |
+
+## The page becomes the standard's home (November 30, 2026)
+
+Mike approved the gMSA documentation audit's recommendations on November 30, 2026 ("Proceed with all your recommendations"). The page is retitled *The Managed Service Account Standard* and now holds the standard, moved word for word from the service accounts guide with its anchors and footnotes; the guide's verification log keeps those sections' claims. Two things are new here:
+
+- **One table of the workbook's recommended rules.** "The standard's settings" gains six rows drawn from decisions the table didn't yet cover: who approves (WD-162), who writes Active Directory (WD-163, WD-168), the pipeline's change rights (WD-185), the program's own gMSAs in the Tier 0 OU, with the help desk gMSA's rename (WD-187 to WD-189, amending WD-182 and WD-184), where the rules are enforced (WD-174) and how much machines run (WD-170). Each row restates its decision's recommendation as read in the decision register on November 30, 2026.
+- **Status labels.** Each request pack section starts with its status: workbook recommendation, for the agency to decide, example only, on hold, not yet tested or open.
+
+The search before this change found no other page that states the standard's rules as one table; the developer workbook's Chapter 12 and the learning path's Module 13 link here.

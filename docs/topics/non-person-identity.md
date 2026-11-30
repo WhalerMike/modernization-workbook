@@ -13,6 +13,44 @@ Service accounts, managed service accounts (gMSA and dMSA), Microsoft Entra work
 
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
+## gMSAs: start here {#start-here}
+
+Most of the pages below cover every kind of non-person identity. For group managed service accounts (gMSAs), pick the route that matches the job and read its pages in order. In this workbook a *managed service account* means a gMSA or a Windows Server 2025 delegated managed service account (dMSA); Microsoft's older standalone managed service account is called an *sMSA* here, and the decision path replaces one with a gMSA.
+
+### Create a new gMSA for a new workload
+
+The forest needs a one-time setup first (the KDS root key and its 10-hour wait, the OUs and the creator group); after that, a new gMSA is a request.
+
+1. [Module 15: Your first gMSA: set up the forest, then create a new gMSA](../training/non-person-identity/15-your-first-gmsa.md): Start here. The one-time forest setup and a first gMSA, with a lab on fixtures and one on a test domain.
+2. [The standard: set it up once](../books/guides/msa-request-pack.md#msa-standard-setup): The same one-time setup as the reference, with each command's source.
+3. [The standard: a new gMSA for a new workload](../books/guides/msa-request-pack.md#msa-standard-new-gmsa): A gMSA for a workload that replaces no account.
+4. [The standard: fill in and check a request](../books/guides/msa-request-pack.md#fill-in-and-check-a-request): The request form and the checker to run before you submit it.
+
+### Move an existing service account to a gMSA or dMSA
+
+For a user account used as a service, or an sMSA, that a workload already runs as.
+
+1. [Service accounts guide: the decision path](../books/guides/service-account-migration.md#decision-path): Decide the target first; not every account should become a gMSA.
+2. [Module 8: Convert Kerberos accounts to gMSAs and dMSAs](../training/non-person-identity/08-gmsa-dmsa-and-the-kerberos-island.md): The conversion as the kit runs it, gated and planned.
+3. [Module 12: Migrate a service account, from a user account to a gMSA, a dMSA or Microsoft Entra](../training/non-person-identity/12-service-account-migration.md): The same migrations by hand, so you can see what the kit does.
+4. [Service accounts guide: Migration A](../books/guides/service-account-migration.md#migration-a): The reference for a user account to a gMSA, step by step with Learn's commands. Migration B is the dMSA.
+5. [Chapter 06 — gMSAs, dMSAs and the Kerberos Island](../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md): The kit's code for the conversion, for developers.
+
+### Run the managed service account standard
+
+For the people who request, approve, create, attest and retire managed service accounts.
+
+1. [Module 13: Run the managed service account standard](../training/non-person-identity/13-the-managed-service-account-standard.md): Start here. Who does what, the settings, and the steps from request to retirement.
+2. [The Managed Service Account Standard](../books/guides/msa-request-pack.md#msa-standard): The standard in full, with the workbook's recommended rules in one table, how SailPoint and ServiceNow enforce them, and the request forms.
+3. [Chapter 12 — The Managed Service Account Standard](../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md): The kit's code that runs the standard's checks, for developers.
+4. [Vendor setup guide, Part D: the managed service account request](../books/guides/snow-sailpoint-vendor-setup.md#part-d): Each SailPoint and ServiceNow screen the request passes through.
+
+Three videos cover the ground; the others under [Watch](#watch) go deeper:
+
+- [Companion guide — Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) (30 minutes)
+- [Non-Person Identity learning path, Module 15: Your first gMSA: set up the forest, then create a new gMSA](../presentations/watch.html?v=Training_NPI_Module_15_Narrated) (12 minutes)
+- [Building Non-Person Identity, Chapter 12 — The Managed Service Account Standard: narrated tour](../presentations/watch.html?v=DW_NPI_12_MSA_Standard_Narrated) (12 minutes)
+
 ## Understand {#understand}
 
 The design, in the books: why this topic matters and what the target is.
@@ -51,7 +89,7 @@ The implementation guides, the developer workbook and its code.
 | [Building Non-Person Identity](../project-plans/developer-workbooks/non-person-identity/index.md) | A developer workbook for the Non-Person Identity Modernization project: a code-first companion for the developers who build its register of service accounts, service principals, managed identities and AI agents, the ownership check and… |
 | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md) | One service account at a time, from a user account to a gMSA, a dMSA or a Microsoft Entra workload identity; the detail under the implementation guide's Steps 2 and 5. |
 | [Non-Person Identity: Zero Trust, SASE and Other Clouds](../books/guides/non-person-identity-zero-trust-sase.md) | What keeping a service account costs in Zero Trust and SASE terms, against moving the workload to a Microsoft Entra workload identity, including AWS GovCloud (US) and Oracle Cloud. |
-| [Requesting a Managed Service Account](../books/guides/msa-request-pack.md) | The forms, CSV template and checker for requesting a gMSA or dMSA, and the tags every account carries for its move to Entra. |
+| [The Managed Service Account Standard](../books/guides/msa-request-pack.md) | The workbook's recommended standard for every gMSA and dMSA, from request to retirement, with the workbook's recommended rules in one table, and the forms, CSV template and checker for requesting one. |
 
 : Build {.striped .hover}
 
@@ -79,7 +117,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Book 17 — AI Identity Governance: presentation](../presentations/watch.html?v=B17_AI_Identity_Narrated) | 13 |
 | [Book 17 — AI Identity Governance: technical deep dive](../presentations/watch.html?v=B17_AI_Identity_Technical_Narrated) | 21 |
 | [Companion guide — Non-Person Identity: Zero Trust, SASE and Other Clouds](../presentations/watch.html?v=Guide_NPI_Zero_Trust_SASE_Narrated) | 20 |
-| [Companion guide — Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) | 27 |
+| [Companion guide — Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) | 30 |
 | [Non-Person Identity — implementation, Part 1: inventory, decisions and credential rules](../presentations/watch.html?v=Non_Person_Identity_Implementation_Part_1_Narrated) | 17 |
 | [Non-Person Identity — implementation, Part 2: privilege, conversion and lifecycle](../presentations/watch.html?v=Non_Person_Identity_Implementation_Part_2_Narrated) | 17 |
 
@@ -106,8 +144,8 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | Video | Minutes |
 |---|---|
 | [Non-Person Identity learning path, Module 1: Inventory every non-person identity](../presentations/watch.html?v=Training_NPI_Module_1_Narrated) | 14 |
-| [Non-Person Identity learning path, Module 2: Owners, sponsors and the orphan rule](../presentations/watch.html?v=Training_NPI_Module_2_Narrated) | 14 |
-| [Non-Person Identity learning path, Module 3: Decide each identity's target](../presentations/watch.html?v=Training_NPI_Module_3_Narrated) | 14 |
+| [Non-Person Identity learning path, Module 2: Owners, sponsors and the orphan rule](../presentations/watch.html?v=Training_NPI_Module_2_Narrated) | 13 |
+| [Non-Person Identity learning path, Module 3: Decide each identity's target](../presentations/watch.html?v=Training_NPI_Module_3_Narrated) | 13 |
 | [Non-Person Identity learning path, Module 4: Set the credential rules](../presentations/watch.html?v=Training_NPI_Module_4_Narrated) | 14 |
 | [Non-Person Identity learning path, Module 5: Cut the privilege of service principals](../presentations/watch.html?v=Training_NPI_Module_5_Narrated) | 15 |
 | [Non-Person Identity learning path, Module 6: Conditional Access for workload identities](../presentations/watch.html?v=Training_NPI_Module_6_Narrated) | 15 |
@@ -137,7 +175,7 @@ Word editions and code, rebuilt on every site deploy.
 |---|---|
 | [non-person-identity-implementation-guide.docx](../../downloads/non-person-identity-implementation-guide.docx) | Word edition: Non-Person Identity: An Implementation Guide |
 | [non-person-identity-zero-trust-sase-guide.docx](../../downloads/non-person-identity-zero-trust-sase-guide.docx) | Word edition: Non-Person Identity: Zero Trust, SASE and Other Clouds |
-| [msa-request-pack-guide.docx](../../downloads/msa-request-pack-guide.docx) | Word edition: Requesting a Managed Service Account |
+| [msa-request-pack-guide.docx](../../downloads/msa-request-pack-guide.docx) | Word edition: The Managed Service Account Standard |
 | [building-non-person-identity-bundle.docx](../../downloads/building-non-person-identity-bundle.docx) | Word edition: Building Non-Person Identity |
 | [b17-ai-identity-bundle.docx](../../downloads/b17-ai-identity-bundle.docx) | Word edition: Book 17 — AI Identity Governance |
 | [non-person-identity-code.zip](../../downloads/non-person-identity-code.zip) | Code: the scripts, tests and fixtures, as committed |

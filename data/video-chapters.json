@@ -15553,47 +15553,47 @@
    "Module 5: Internet Access and TLS inspection"
   ],
   [
-   34,
+   32,
    "Why: an identity-aware web gateway, inspection last"
   ],
   [
-   79,
+   75,
    "What you'll be able to do in Module 5"
   ],
   [
-   134,
+   127,
    "Unit 1: security profiles, from Learn's Graph tutorial"
   ],
   [
-   196,
+   187,
    "Unit 2: Learn's limits, QUIC, and every bypass"
   ],
   [
-   275,
+   262,
    "Unit 3: TLS inspection, from a dedicated CA"
   ],
   [
-   351,
+   334,
    "Privacy, pinned applications and the 1% line"
   ],
   [
-   439,
+   418,
    "Lab 2, steps 1 to 5: a pilot security profile"
   ],
   [
-   493,
+   468,
    "Lab 2, steps 6 to 9: QUIC, issuer, TLS outcomes"
   ],
   [
-   556,
+   529,
    "The federal requirement and evidence for Module 5"
   ],
   [
-   626,
+   594,
    "Check yourself: two questions on Module 5"
   ],
   [
-   666,
+   631,
    "Summary: filtered by identity, inspected in scope"
   ]
  ],
@@ -16631,7 +16631,7 @@
    "The checks, VK-NPI-10, and what's still unknown"
   ],
   [
-   330,
+   329,
    "Try it: run Chapter 13's checks on the fixtures"
   ],
   [
@@ -16655,7 +16655,7 @@
    "Try it: the evidence, the tests, then clean up"
   ],
   [
-   599,
+   598,
    "Lab 2: a test account's and tenancy's exports"
   ],
   [
@@ -16825,39 +16825,39 @@
    "The orphan rule, D-NP2, and the orphaned-app policy"
   ],
   [
-   320,
+   317,
    "The check: NPI-OWN-01 to NPI-OWN-09"
   ],
   [
-   377,
+   375,
    "The orphan plan, and the separate write path"
   ],
   [
-   445,
+   442,
    "Try it: the permissions, and the ownership check"
   ],
   [
-   505,
+   502,
    "Try it: read the findings and the orphan plan"
   ],
   [
-   555,
+   552,
    "Try it: dry-run, apply, and a hash nobody approved"
   ],
   [
-   608,
+   605,
    "Lab 2: two test orphans in your own tenant"
   ],
   [
-   662,
+   659,
    "The federal requirement and evidence: G1 and G6"
   ],
   [
-   720,
+   717,
    "Check yourself: two questions on owners"
   ],
   [
-   762,
+   759,
    "Summary, and next: Module 3, decide the target"
   ]
  ],
@@ -16891,31 +16891,31 @@
    "Waves and rollback, D-NP4, and Gate 2"
   ],
   [
-   407,
+   405,
    "Try it: run Modules 1 and 2, then the matrix"
   ],
   [
-   476,
+   474,
    "Try it: read the proposals and the findings"
   ],
   [
-   537,
+   536,
    "Try it: the waves' rollback and the D-NP4 scope"
   ],
   [
-   603,
+   605,
    "Lab 2: run the matrix on your own test tenant"
   ],
   [
-   654,
+   656,
    "The federal requirement and evidence for Gate G2"
   ],
   [
-   712,
+   714,
    "Check yourself: two questions on the decision"
   ],
   [
-   758,
+   760,
    "Summary, and next: Module 4, the credential rules"
   ]
  ],
@@ -17255,63 +17255,63 @@
    "Module 9: Govern AI agent identities"
   ],
   [
-   48,
+   42,
    "Why agents add three things to every gate"
   ],
   [
-   107,
+   99,
    "What you'll be able to do in Module 9"
   ],
   [
-   155,
+   143,
    "Agent ID: blueprints, agent identities, and the stage"
   ],
   [
-   217,
+   198,
    "Decision D-NP6 as data: AgentId or Fallback mode"
   ],
   [
-   267,
+   241,
    "The program's rules the code holds, NP6.1 to NP6.7"
   ],
   [
-   325,
+   299,
    "The checks: NPI-AI-01 to NPI-AI-23"
   ],
   [
-   378,
+   352,
    "The agent CA plan and the separate write path"
   ],
   [
-   436,
+   410,
    "Try it: Learn's samples, permissions, D-NP6 by cloud"
   ],
   [
-   495,
+   460,
    "Try it: check eight AI identities, read the findings"
   ],
   [
-   555,
+   520,
    "Try it: the sponsor fields Chapter 02 recorded"
   ],
   [
-   606,
+   546,
    "Try it: dry-run, apply to the fake, and a refusal"
   ],
   [
-   660,
+   599,
    "Lab 2: one governed agent in your test tenant"
   ],
   [
-   717,
+   657,
    "The federal requirement and evidence for AI agents"
   ],
   [
-   781,
+   721,
    "Check yourself: two questions on agents"
   ],
   [
-   833,
+   773,
    "Summary, and next: Module 10, drift and evidence"
   ]
  ],
@@ -17581,55 +17581,55 @@
    "What you'll be able to do in Module 5"
   ],
   [
-   170,
+   167,
    "Two features meet in a PRV group"
   ],
   [
-   229,
+   223,
    "Three facts from Learn that shape the code"
   ],
   [
-   271,
+   264,
    "The file and the findings: PA-PG-01 to PA-PG-09"
   ],
   [
-   334,
+   343,
    "The plan's order, the guards, and who creates the groups"
   ],
   [
-   394,
+   403,
    "Try it: Microsoft's samples, and Learn's Example 1"
   ],
   [
-   445,
+   455,
    "Try it: four read permissions, and a dry run"
   ],
   [
-   492,
+   506,
    "Try it: read the findings"
   ],
   [
-   545,
+   565,
    "Try it: read the diff, rule by rule"
   ],
   [
-   599,
+   624,
    "Try it: a guard refuses, then apply to the fake"
   ],
   [
-   636,
+   675,
    "Lab 2: lab groups in your own test tenant"
   ],
   [
-   684,
+   723,
    "The federal requirement and the evidence for Module 5"
   ],
   [
-   742,
+   782,
    "Check yourself: two questions on the PRV groups"
   ],
   [
-   784,
+   823,
    "Summary, and next: Module 6, PIM for Azure resources"
   ]
  ],
@@ -19025,47 +19025,47 @@
    "Module 5: Automation, operations and evidence"
   ],
   [
-   48,
+   45,
    "Why: automation is where speed and outage meet"
   ],
   [
-   102,
+   97,
    "What you'll be able to do in Module 5"
   ],
   [
-   147,
+   139,
    "Unit 1: automation levels per device group"
   ],
   [
-   213,
+   204,
    "Attack disruption: exclude what must never be contained"
   ],
   [
-   279,
+   267,
    "Unit 2: the cadence and the monthly evidence run"
   ],
   [
-   343,
+   328,
    "Metrics measure coverage and effect, not settings"
   ],
   [
-   417,
+   399,
    "Lab 2, steps 1 and 2: sensor version, device groups"
   ],
   [
-   482,
+   461,
    "Lab 2, steps 3 to 5: the monthly run and its hashes"
   ],
   [
-   552,
+   526,
    "The federal requirement and evidence for Module 5"
   ],
   [
-   616,
+   586,
    "Check yourself: two questions on Module 5"
   ],
   [
-   659,
+   627,
    "Summary: bounded automation, evidence every month"
   ]
  ],
@@ -19133,55 +19133,55 @@
    "Module 2: Running the assessment safely"
   ],
   [
-   36,
+   33,
    "Why: read-only, but privileged, and its output is a map"
   ],
   [
-   88,
+   83,
    "What you'll be able to do in Module 2"
   ],
   [
-   132,
+   123,
    "Unit 1: a clean host and a protected report folder"
   ],
   [
-   180,
+   170,
    "Unit 2: consent and roles, two sources side by side"
   ],
   [
-   240,
+   227,
    "What consent leaves behind: a delegated grant"
   ],
   [
-   297,
+   281,
    "Unit 3: connect in GCC, the tenant's own cloud"
   ],
   [
-   336,
+   319,
    "Where agencies are: each service in GCC"
   ],
   [
-   376,
+   357,
    "Unit 4: the run, then hash the export first"
   ],
   [
-   424,
+   403,
    "Lab 2, steps 1 to 3: host, consent, review the grant"
   ],
   [
-   483,
+   457,
    "Lab 2, steps 4 to 6: connect, run, hash, back out"
   ],
   [
-   531,
+   504,
    "The federal requirement and evidence for Module 2"
   ],
   [
-   586,
+   555,
    "Check yourself: two questions on Module 2"
   ],
   [
-   626,
+   594,
    "Summary: a safe run, hashed before it's opened"
   ]
  ],

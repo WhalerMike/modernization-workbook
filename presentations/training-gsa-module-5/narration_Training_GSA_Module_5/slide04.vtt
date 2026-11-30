@@ -1,66 +1,66 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.263
+00:00:00.100 --> 00:00:04.050
 Unit 1 is security profiles,
 built with Learn's Graph tutorial.
 
 2
-00:00:04.263 --> 00:00:09.831
+00:00:04.050 --> 00:00:09.131
 A filtering policy blocks the categories
 the agency's acceptable-use policy names;
 
 3
-00:00:09.831 --> 00:00:15.238
+00:00:09.131 --> 00:00:14.113
 artificial intelligence is Learn's example,
 and the category list is the agency's.
 
 4
-00:00:15.238 --> 00:00:18.554
+00:00:14.113 --> 00:00:17.441
 A security profile groups
 web content filtering,
 
 5
-00:00:18.554 --> 00:00:22.275
+00:00:17.441 --> 00:00:21.175
 threat intelligence, T L S
 inspection and file policies.
 
 6
-00:00:22.275 --> 00:00:27.075
+00:00:21.175 --> 00:00:25.725
 A policy link puts the filtering policy
 into the profile, with logging on.
 
 7
-00:00:27.075 --> 00:00:30.173
+00:00:25.725 --> 00:00:28.703
 A Conditional Access policy
 assigns the profile:
 
 8
-00:00:30.173 --> 00:00:35.237
+00:00:28.703 --> 00:00:33.571
 it targets All internet resources with
 Global Secure Access, with the filtering
 
 9
-00:00:35.237 --> 00:00:40.300
+00:00:33.571 --> 00:00:38.438
 profile session control, scoped to the
 pilot, and with emergency access excluded.
 
 10
-00:00:40.300 --> 00:00:44.749
+00:00:38.438 --> 00:00:42.527
 The baseline profile applies to all
 traffic, last; the guide puts threat
 
 11
-00:00:44.749 --> 00:00:49.575
+00:00:42.527 --> 00:00:46.963
 intelligence filtering there, so it
 covers everyone in the internet profile.
 
 12
-00:00:49.575 --> 00:00:53.875
+00:00:46.963 --> 00:00:51.057
 And enable both profiles: the
 internet profile doesn't include the
 
 13
-00:00:53.875 --> 00:00:58.540
+00:00:51.057 --> 00:00:55.460
 Microsoft traffic profile's destinations,
 so full coverage needs both.
