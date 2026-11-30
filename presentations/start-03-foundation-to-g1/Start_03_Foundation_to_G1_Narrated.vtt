@@ -178,278 +178,278 @@ That makes the emergency
 accounts critical.
 
 39
-00:02:27.080 --> 00:02:32.517
+00:02:27.130 --> 00:02:32.020
 Emergency access accounts are how you
 get back in when everything else fails:
 
 40
-00:02:32.517 --> 00:02:35.291
+00:02:32.020 --> 00:02:34.542
 sign-in, multifactor, or a policy mistake.
 
 41
-00:02:35.291 --> 00:02:38.145
+00:02:34.542 --> 00:02:37.211
 They're the only standing
 administrator rights the
 
 42
-00:02:38.145 --> 00:02:41.171
+00:02:37.211 --> 00:02:40.055
 program accepts by design,
 so they're governed tightly.
 
 43
-00:02:41.171 --> 00:02:44.940
+00:02:40.055 --> 00:02:43.388
 Two cloud-only accounts, with
 phishing-resistant sign-in,
 
 44
-00:02:44.940 --> 00:02:49.993
+00:02:43.388 --> 00:02:47.855
 excluded from blocking policies through
 one group, and an alert on every use.
 
 45
-00:02:49.993 --> 00:02:52.486
+00:02:47.855 --> 00:02:50.280
 They're tested at least every ninety days.
 
 46
-00:02:52.486 --> 00:02:56.804
+00:02:50.280 --> 00:02:54.315
 And they must work before any
 administrator role becomes just-in-time,
 
 47
-00:02:56.804 --> 00:02:59.859
+00:02:54.315 --> 00:02:57.168
 or the agency can lock itself
 out of its own tenant.
 
 48
-00:02:59.859 --> 00:03:02.320
+00:02:57.168 --> 00:02:59.710
 Next, the first HR feed.
 
 49
-00:03:06.070 --> 00:03:11.283
+00:03:03.460 --> 00:03:08.673
 This is where HR starts to drive identity,
 for a first, limited group of people.
 
 50
-00:03:11.283 --> 00:03:12.533
+00:03:08.673 --> 00:03:09.923
 The order matters.
 
 51
-00:03:12.533 --> 00:03:17.070
+00:03:09.923 --> 00:03:14.460
 The feed is named as one of the
 agency's HR integration points.
 
 52
-00:03:17.070 --> 00:03:19.527
+00:03:14.460 --> 00:03:16.917
 The attribute authority map is signed,
 
 53
-00:03:19.527 --> 00:03:23.443
+00:03:16.917 --> 00:03:20.833
 and HR data is checked against
 reality and fixed at the source,
 
 54
-00:03:23.443 --> 00:03:28.357
+00:03:20.833 --> 00:03:25.747
 because a drifted feed produces drifted
 access faster than any ticket queue.
 
 55
-00:03:28.357 --> 00:03:33.045
+00:03:25.747 --> 00:03:30.435
 Joiner, mover and leaver are proven
 end to end in a test tenant.
 
 56
-00:03:33.045 --> 00:03:35.466
+00:03:30.435 --> 00:03:32.856
 Then the pilot group runs in shadow mode,
 
 57
-00:03:35.466 --> 00:03:39.560
+00:03:32.856 --> 00:03:36.950
 where the feed shows what it would
 do, before it's allowed to act.
 
 58
-00:03:43.310 --> 00:03:46.073
+00:03:40.700 --> 00:03:43.463
 Two infrastructure pieces
 join the foundation.
 
 59
-00:03:46.073 --> 00:03:47.897
+00:03:43.463 --> 00:03:45.287
 First, address management.
 
 60
-00:03:47.897 --> 00:03:50.887
+00:03:45.287 --> 00:03:48.277
 Many agencies track IP
 ranges in a spreadsheet,
 
 61
-00:03:50.887 --> 00:03:54.336
+00:03:48.277 --> 00:03:51.726
 and that's where conflicts
 and ghost records come from.
 
 62
-00:03:54.336 --> 00:03:59.551
+00:03:51.726 --> 00:03:56.941
 Phase one puts the platform host and
 the most critical infrastructure under
 
 63
-00:03:59.551 --> 00:04:04.360
+00:03:56.941 --> 00:04:01.750
 one governed address authority, so
 DNS and DHCP can later derive from it.
 
 64
-00:04:04.360 --> 00:04:05.922
+00:04:01.750 --> 00:04:03.312
 Second, servers.
 
 65
-00:04:05.922 --> 00:04:08.300
+00:04:03.312 --> 00:04:05.690
 Intune doesn't manage Windows Server,
 
 66
-00:04:08.300 --> 00:04:12.748
+00:04:05.690 --> 00:04:10.138
 so the platform host and a few pilot
 servers connect through Azure Arc.
 
 67
-00:04:12.748 --> 00:04:15.719
+00:04:10.138 --> 00:04:13.109
 Each gets a cloud identity,
 a security baseline,
 
 68
-00:04:15.719 --> 00:04:20.280
+00:04:13.109 --> 00:04:17.670
 patching and protection, without
 changing its domain membership.
 
 69
-00:04:24.030 --> 00:04:28.968
+00:04:21.420 --> 00:04:26.358
 Gate G one has a short list, and each
 line is a query, not an opinion.
 
 70
-00:04:28.968 --> 00:04:33.279
+00:04:26.358 --> 00:04:30.669
 Groups and administrative units
 match their registry, with no drift.
 
 71
-00:04:33.279 --> 00:04:38.280
+00:04:30.669 --> 00:04:35.670
 The sign-in logs show no one outside
 multifactor except the emergency accounts.
 
 72
-00:04:38.280 --> 00:04:41.693
+00:04:35.670 --> 00:04:39.083
 The emergency accounts
 have recent, logged tests.
 
 73
-00:04:41.693 --> 00:04:44.992
+00:04:39.083 --> 00:04:42.382
 The address inventory covers
 the critical infrastructure.
 
 74
-00:04:44.992 --> 00:04:49.267
+00:04:42.382 --> 00:04:46.657
 The provisioning logs show the HR feed
 running for the foundation group.
 
 75
-00:04:49.267 --> 00:04:51.843
+00:04:46.657 --> 00:04:49.233
 And high findings are
 fixed and re-scanned.
 
 76
-00:04:51.843 --> 00:04:55.356
+00:04:49.233 --> 00:04:52.746
 The steward decides, but only
 after the data says green.
 
 77
-00:04:55.356 --> 00:04:56.970
+00:04:52.746 --> 00:04:54.360
 So what can go wrong?
 
 78
-00:05:00.720 --> 00:05:03.195
+00:04:58.110 --> 00:05:00.585
 Most foundation failures are predictable.
 
 79
-00:05:03.195 --> 00:05:07.824
+00:05:00.585 --> 00:05:05.214
 A broad multifactor policy blocks
 an unusual but critical sign-in,
 
 80
-00:05:07.824 --> 00:05:11.107
+00:05:05.214 --> 00:05:08.497
 which is why everything
 runs report-only first.
 
 81
-00:05:11.107 --> 00:05:14.146
+00:05:08.497 --> 00:05:11.536
 An administrator role goes
 just-in-time before the
 
 82
-00:05:14.146 --> 00:05:17.546
+00:05:11.536 --> 00:05:14.936
 emergency accounts work, and
 the tenant locks itself out.
 
 83
-00:05:17.546 --> 00:05:22.495
+00:05:14.936 --> 00:05:19.885
 A policy aimed at a group silently misses
 everyone whose attribute is empty.
 
 84
-00:05:22.495 --> 00:05:25.620
+00:05:19.885 --> 00:05:23.010
 The HR feed automates
 on data nobody checked.
 
 85
-00:05:25.620 --> 00:05:29.402
+00:05:23.010 --> 00:05:26.792
 And if the HR connector breaks
 mid-rollout, the program stalls,
 
 86
-00:05:29.402 --> 00:05:32.145
+00:05:26.792 --> 00:05:29.535
 which is why the gate
 requires the feed first.
 
 87
-00:05:32.145 --> 00:05:36.030
+00:05:29.535 --> 00:05:33.420
 Rollback triggers halt the
 work before a problem spreads.
 
 88
-00:05:39.780 --> 00:05:44.080
+00:05:37.170 --> 00:05:41.470
 When gate G one passes, leadership
 can see a foundation that holds.
 
 89
-00:05:44.080 --> 00:05:46.542
+00:05:41.470 --> 00:05:43.932
 Everyone signs in with multifactor.
 
 90
-00:05:46.542 --> 00:05:51.329
+00:05:43.932 --> 00:05:48.719
 Administration is scoped by attributes
 instead of a tree nobody wrote down.
 
 91
-00:05:51.329 --> 00:05:54.255
+00:05:48.719 --> 00:05:51.645
 Emergency access is governed and tested.
 
 92
-00:05:54.255 --> 00:05:57.444
+00:05:51.645 --> 00:05:54.834
 HR is driving identity for
 a first group of people,
 
 93
-00:05:57.444 --> 00:06:02.343
+00:05:54.834 --> 00:05:59.733
 and the core servers and addresses are
 under management, all with zero drift.
 
 94
-00:06:02.343 --> 00:06:04.881
+00:05:59.733 --> 00:06:02.271
 That's what the pilot
 division builds on next.
 
 95
-00:06:04.881 --> 00:06:09.068
+00:06:02.271 --> 00:06:06.458
 The last episode steps back from
 the mechanics to the meeting itself.
 
 96
-00:06:09.068 --> 00:06:15.010
+00:06:06.458 --> 00:06:12.400
 Episode 4, Making the Case at Your Agency,
 turns all of this into a one-page ask.

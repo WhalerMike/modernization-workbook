@@ -149,34 +149,34 @@
  ],
  "5": [
   [
-   0.05,
-   8.113,
+   0.1,
+   7.412,
    "Emergency access accounts are how you get back in when everything else fails: sign-in, multifactor, or a policy mistake."
   ],
   [
-   8.162,
-   5.75,
+   7.463,
+   5.562,
    "They're the only standing administrator rights the program accepts by design, so they're governed tightly."
   ],
   [
-   13.912,
-   9.238,
-   "At least two cloud-only accounts, with phishing-resistant sign-in, excluded from blocking policies through one group, and an alert on every use."
+   13.025,
+   7.8,
+   "Two cloud-only accounts, with phishing-resistant sign-in, excluded from blocking policies through one group, and an alert on every use."
   ],
   [
-   23.15,
-   2.438,
+   20.825,
+   2.425,
    "They're tested at least every ninety days."
   ],
   [
-   25.587,
-   7.263,
+   23.25,
+   6.888,
    "And they must work before any administrator role becomes just-in-time, or the agency can lock itself out of its own tenant."
   ],
   [
-   32.85,
-   2.075,
-   "Next, the first HR feed."
+   30.137,
+   2.237,
+   "Next, the first H R feed."
   ]
  ],
  "6": [

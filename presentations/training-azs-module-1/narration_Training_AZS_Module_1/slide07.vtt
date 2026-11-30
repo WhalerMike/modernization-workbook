@@ -1,80 +1,80 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.938
+00:00:00.100 --> 00:00:03.662
 Unit 3 is Step 2, the
 public exposure inventory.
 
 2
-00:00:03.938 --> 00:00:07.696
+00:00:03.662 --> 00:00:07.345
 Learn's page, Secure your Azure
 DDoS Protection deployment,
 
 3
-00:00:07.696 --> 00:00:12.145
+00:00:07.345 --> 00:00:11.764
 recommends an inventory of every
 public I P and its protection status,
 
 4
-00:00:12.145 --> 00:00:15.213
+00:00:11.764 --> 00:00:14.812
 kept with Resource Graph,
 and a quarterly review.
 
 5
-00:00:15.213 --> 00:00:18.977
+00:00:14.812 --> 00:00:18.525
 The guide's four queries list
 public I Ps with their DDoS state,
 
 6
-00:00:18.977 --> 00:00:23.921
+00:00:18.525 --> 00:00:23.402
 Front Door profiles, application gateways
 with their web application firewall
 
 7
-00:00:23.921 --> 00:00:28.201
+00:00:23.402 --> 00:00:27.624
 policy, and pass resources whose
 public network access isn't disabled.
 
 8
-00:00:28.201 --> 00:00:31.875
+00:00:27.624 --> 00:00:31.263
 The first is built from Learn's
 starter Resource Graph query.
 
 9
-00:00:31.875 --> 00:00:35.308
+00:00:31.263 --> 00:00:34.554
 The register then adds what
 the queries can't: the owner,
 
 10
-00:00:35.308 --> 00:00:39.047
+00:00:34.554 --> 00:00:38.138
 the D N S names and certificates
 that point at each exposure,
 
 11
-00:00:39.047 --> 00:00:42.175
+00:00:38.138 --> 00:00:41.137
 and whether a web application
 firewall covers it.
 
 12
-00:00:42.175 --> 00:00:43.338
+00:00:41.137 --> 00:00:42.326
 Two cautions.
 
 13
-00:00:43.338 --> 00:00:47.598
+00:00:42.326 --> 00:00:46.670
 The public network access query is
 a starting list, not a complete one,
 
 14
-00:00:47.598 --> 00:00:50.962
+00:00:46.670 --> 00:00:50.100
 because the property's name
 and values vary by service.
 
 15
-00:00:50.962 --> 00:00:54.039
+00:00:50.100 --> 00:00:53.011
 And the register is a map
 of the attack surface:
 
 16
-00:00:54.039 --> 00:00:57.980
+00:00:53.011 --> 00:00:56.690
 it stays inside the boundary,
 never in a public repository.
