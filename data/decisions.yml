@@ -2557,6 +2557,6 @@
   basis: workbook-design
   sources: []
   pages: [index.qmd, docs/new-look/index.md, docs/new-look/about.md, newlook/_quarto-newlook.yml, scripts/newlook/render.py, scripts/newlook/assemble.py, scripts/newlook/postrender.py, data/site-addresses.txt, .github/workflows/quarto-pages.yml, .github/workflows/pr-checks.yml]
-  prs: [925]
+  prs: [925, 929]
   status: recommended
   note: "Basis: workbook owner decision, November 30, 2026. An editorial choice about the site itself, not a recommendation for agencies. He asked \"can we clean up New-Look, and make it the primary?\" and first chose \"Keep it at /classic/ (Recommended)\" and \"Both in one PR\" (PR 925). The same day he said \"Yes, add the WD amending WD-158\", asked for the headline to keep \"governance\" but say modernization, chose \"Straight to Topics\" for the home page, and then: \"Just archive the Classic view, so that it no longer needs to generate\" and \"Ensure nothing is left orphaned\". This entry amends WD-158, as WD-188 amends WD-187, instead of rewriting its choice."
