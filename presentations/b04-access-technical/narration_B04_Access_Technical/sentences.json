@@ -455,38 +455,38 @@
  ],
  "13": [
   [
-   0.05,
-   6.575,
+   0.1,
+   6.112,
    "Every control that blocks an administrative path also creates a way to lock the agency out of its own tenant."
   ],
   [
-   6.625,
-   7.675,
+   6.162,
+   7.475,
    "Emergency access accounts, break-glass, are the answer, and they're the only standing privilege the program accepts by design."
   ],
   [
-   14.3,
-   9.625,
-   "There are at least two, cloud-only, not tied to any one person, holding permanent Global Administrator, and signing in with a passkey or certificate."
+   13.637,
+   8.4,
+   "There are two, cloud-only, not tied to any one person, holding permanent Global Administrator, and signing in with a passkey or certificate."
   ],
   [
-   23.925,
-   8.088,
+   22.038,
+   7.4,
    "A password in a sealed envelope no longer works, because Microsoft's mandatory M F A now applies to the admin portals."
   ],
   [
-   32.013,
-   6.475,
+   29.438,
+   5.812,
    "They're excluded from every restrictive policy, and every use is a critical incident until it's reviewed."
   ],
   [
-   38.487,
-   9.225,
+   35.25,
+   9.0,
    "They're tested at least every ninety days, and because nist expects such accounts to disable automatically, the security plan records a documented deviation."
   ],
   [
-   47.712,
-   3.038,
+   44.25,
+   2.95,
    "And they exist before any approval is switched on."
   ]
  ],
@@ -746,48 +746,48 @@
  ],
  "21": [
   [
-   0.05,
-   5.9,
+   0.1,
+   5.325,
    "Entitlement management turns access into requests that someone approves and that end on a date."
   ],
   [
-   5.95,
-   10.463,
+   5.375,
+   9.625,
    "A catalog holds the resources for one business domain, an access package bundles them, and a policy says who may request, who approves, and when it expires."
   ],
   [
-   16.413,
-   3.337,
+   15.0,
+   3.212,
    "The approval chain follows the application's risk tier."
   ],
   [
-   19.75,
-   10.062,
+   18.212,
+   9.512,
    "Low-risk access goes to the manager and lasts a year, while the most sensitive tier adds a second stage with the identity governance office and expires in ninety days."
   ],
   [
-   29.812,
-   4.7,
+   27.725,
+   4.263,
    "External users get a stricter policy, and nothing ever lasts forever."
   ],
   [
-   34.513,
-   8.65,
+   31.988,
+   8.2,
    "Underneath, applications are assigned to groups, never users, and nested groups are prohibited, because only direct members get access."
   ],
   [
-   43.163,
-   7.213,
+   40.188,
+   6.675,
    "Group names end in the risk tier, written R1, R2 or R3 so it can't be read as a privilege tier."
   ],
   [
-   50.375,
-   4.925,
+   46.862,
+   4.2,
    "And privileged roles arrive through pim eligibility, never through a package."
   ],
   [
-   55.3,
-   2.987,
+   51.062,
+   2.788,
    "Next, keeping those grants honest over time."
   ]
  ],

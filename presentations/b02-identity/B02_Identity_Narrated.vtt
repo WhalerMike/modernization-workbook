@@ -413,435 +413,435 @@ order, not all at once.
 Next, delegation.
 
 87
-00:05:48.350 --> 00:05:50.388
+00:05:48.400 --> 00:05:50.588
 The third change is delegation.
 
 88
-00:05:50.388 --> 00:05:54.999
+00:05:50.588 --> 00:05:54.699
 In Active Directory, who could manage
 what was mostly expressed through OUs.
 
 89
-00:05:54.999 --> 00:05:59.850
+00:05:54.699 --> 00:05:59.088
 Entra ID has none, so delegation
 has to be rebuilt on purpose.
 
 90
-00:05:59.850 --> 00:06:03.713
-The program uses three tiers:
+00:05:59.088 --> 00:06:03.264
+The workbook recommends three tiers:
 tenant-wide control at Tier 0,
 
 91
-00:06:03.713 --> 00:06:07.577
+00:06:03.264 --> 00:06:06.910
 service administration like
 Exchange or Intune at Tier 1,
 
 92
-00:06:07.577 --> 00:06:13.050
+00:06:06.910 --> 00:06:12.075
 and departmental work like the help desk
 at Tier 2, scoped to administrative units.
 
 93
-00:06:13.050 --> 00:06:14.724
+00:06:12.075 --> 00:06:13.710
 The platform has real limits,
 
 94
-00:06:14.724 --> 00:06:17.862
+00:06:13.710 --> 00:06:16.775
 and the old design documents
 got several of them wrong.
 
 95
-00:06:17.862 --> 00:06:22.623
+00:06:16.775 --> 00:06:21.251
 Administrative units can't be nested,
 role-holding groups can't be dynamic,
 
 96
-00:06:22.623 --> 00:06:26.837
+00:06:21.251 --> 00:06:25.213
 and restricted management has to
 be chosen when a unit is created.
 
 97
-00:06:26.837 --> 00:06:30.741
+00:06:25.213 --> 00:06:28.830
 That last one also takes its
 users out of Entra ID Governance,
 
 98
-00:06:30.741 --> 00:06:34.176
+00:06:28.830 --> 00:06:32.013
 so no access reviews or
 lifecycle workflows for them.
 
 99
-00:06:34.176 --> 00:06:36.992
-So the program's default
-is unrestricted units,
+00:06:32.013 --> 00:06:35.256
+So the workbook recommends
+unrestricted units by default,
 
 100
-00:06:36.992 --> 00:06:42.340
+00:06:35.256 --> 00:06:40.130
 with restricted management a deliberate,
 recorded choice for sensitive accounts.
 
 101
-00:06:46.090 --> 00:06:50.428
+00:06:43.880 --> 00:06:48.218
 One more thing changes, and users
 will feel it: how they sign in.
 
 102
-00:06:50.428 --> 00:06:57.116
+00:06:48.218 --> 00:06:54.906
 M-22-09 requires phishing-resistant MFA,
 and it names PIV as the simplest route.
 
 103
-00:06:57.116 --> 00:06:59.103
+00:06:54.906 --> 00:06:56.893
 That flips the usual roadmap.
 
 104
-00:06:59.103 --> 00:07:02.214
+00:06:56.893 --> 00:07:00.004
 Older plans saved smart-card
 sign-in for last.
 
 105
-00:07:02.214 --> 00:07:04.955
+00:07:00.004 --> 00:07:02.745
 But federal staff already carry PIV cards,
 
 106
-00:07:04.955 --> 00:07:09.418
+00:07:02.745 --> 00:07:07.208
 so certificate-based authentication
 in Entra ID is the fastest path:
 
 107
-00:07:09.418 --> 00:07:13.803
+00:07:07.208 --> 00:07:11.593
 the credential's already issued,
 and no federation server is needed.
 
 108
-00:07:13.803 --> 00:07:18.609
+00:07:11.593 --> 00:07:16.399
 The book runs four waves: privileged
 accounts first, then card holders, then
 
 109
-00:07:18.609 --> 00:07:24.114
+00:07:16.399 --> 00:07:21.904
 managed Windows devices with Windows Hello,
 and finally everyone else with passkeys.
 
 110
-00:07:24.114 --> 00:07:27.187
+00:07:21.904 --> 00:07:24.977
 Along the way, SMS and
 voice codes go for staff,
 
 111
-00:07:27.187 --> 00:07:31.753
+00:07:24.977 --> 00:07:29.543
 and so do legacy protocols that
 send a password with every request.
 
 112
-00:07:31.753 --> 00:07:36.952
+00:07:29.543 --> 00:07:34.742
 Those are found in the sign-in logs, fixed,
 blocked, and watched for thirty days.
 
 113
-00:07:36.952 --> 00:07:39.458
+00:07:34.742 --> 00:07:37.248
 One thing stays on: password hash sync,
 
 114
-00:07:39.458 --> 00:07:43.653
+00:07:37.248 --> 00:07:41.443
 for leaked-credential
 detection and as a fallback.
 
 115
-00:07:47.620 --> 00:07:48.220
+00:07:45.410 --> 00:07:46.010
 Who.
 
 116
-00:07:48.220 --> 00:07:52.645
+00:07:46.010 --> 00:07:50.435
 Directory migrations fail more often
 on ownership than on technology,
 
 117
-00:07:52.645 --> 00:07:56.095
+00:07:50.435 --> 00:07:53.885
 so the book separates who
 decides from who does the work.
 
 118
-00:07:56.095 --> 00:07:59.978
+00:07:53.885 --> 00:07:57.768
 Deciding: the CIO and sponsor
 set scope, funding and sequence;
 
 119
-00:07:59.978 --> 00:08:02.618
+00:07:57.768 --> 00:08:00.408
 the CISO sets the control requirements;
 
 120
-00:08:02.618 --> 00:08:06.966
+00:08:00.408 --> 00:08:04.756
 and the authorizing official
 accepts any risk the program carries
 
 121
-00:08:06.966 --> 00:08:11.470
+00:08:04.756 --> 00:08:09.260
 instead of removing, like a service
 account that can't be converted yet.
 
 122
-00:08:11.470 --> 00:08:15.655
+00:08:09.260 --> 00:08:13.445
 Building and running: identity
 engineering builds the target,
 
 123
-00:08:15.655 --> 00:08:21.128
+00:08:13.445 --> 00:08:18.918
 from sync and authentication to PIM and
 administrative units; AD administrators
 
 124
-00:08:21.128 --> 00:08:26.520
+00:08:18.918 --> 00:08:24.310
 clean up the source and eventually retire
 it, and the ISSO assembles the evidence.
 
 125
-00:08:26.520 --> 00:08:29.714
+00:08:24.310 --> 00:08:27.504
 Then come the people
 who supply and accept:
 
 126
-00:08:29.714 --> 00:08:33.182
+00:08:27.504 --> 00:08:30.972
 HR, application owners,
 the help desk and users.
 
 127
-00:08:33.182 --> 00:08:35.232
+00:08:30.972 --> 00:08:33.022
 But one owner is usually missing.
 
 128
-00:08:35.232 --> 00:08:38.208
+00:08:33.022 --> 00:08:35.998
 Microsoft's tools each own
 a slice of the picture,
 
 129
-00:08:38.208 --> 00:08:42.595
+00:08:35.998 --> 00:08:40.385
 and nobody owns the gaps between them
 unless the program names someone.
 
 130
-00:08:42.595 --> 00:08:44.580
+00:08:40.385 --> 00:08:42.370
 Next, how it's done.
 
 131
-00:08:48.330 --> 00:08:51.587
+00:08:46.120 --> 00:08:49.377
 The book's How chapters follow five steps:
 
 132
-00:08:51.587 --> 00:08:54.843
+00:08:49.377 --> 00:08:52.633
 discover, assess, build,
 migrate and prove.
 
 133
-00:08:54.843 --> 00:08:59.348
+00:08:52.633 --> 00:08:57.138
 Discovery starts with the read-only
 access every employee already has,
 
 134
-00:08:59.348 --> 00:09:03.930
+00:08:57.138 --> 00:09:01.720
 and only then asks for narrow, time-bound
 access to what you still can't see.
 
 135
-00:09:03.930 --> 00:09:06.741
+00:09:01.720 --> 00:09:04.531
 The assessment covers
 the whole forest without
 
 136
-00:09:06.741 --> 00:09:09.342
+00:09:04.531 --> 00:09:07.132
 ever requesting rights
 that expose secrets.
 
 137
-00:09:09.342 --> 00:09:14.374
+00:09:07.132 --> 00:09:12.164
 For the build, the book recommends Cloud
 Sync unless something needs Connect Sync,
 
 138
-00:09:14.374 --> 00:09:17.777
+00:09:12.164 --> 00:09:15.567
 password hash sync everywhere,
 PIM for every admin role,
 
 139
-00:09:17.777 --> 00:09:20.367
+00:09:15.567 --> 00:09:18.157
 and a tested Conditional Access baseline.
 
 140
-00:09:20.367 --> 00:09:23.853
+00:09:18.157 --> 00:09:21.643
 Migration runs in waves,
 moving to phishing-resistant
 
 141
-00:09:23.853 --> 00:09:27.029
+00:09:21.643 --> 00:09:24.819
 sign-in and switching off
 legacy authentication.
 
 142
-00:09:27.029 --> 00:09:29.724
+00:09:24.819 --> 00:09:27.514
 And proof means drift
 checks and an evidence
 
 143
-00:09:29.724 --> 00:09:32.418
+00:09:27.514 --> 00:09:30.208
 bundle the authorizing
 official can rely on.
 
 144
-00:09:32.418 --> 00:09:37.326
+00:09:30.208 --> 00:09:35.116
 A few rules hold every time: never
 enforce an untested policy on everyone,
 
 145
-00:09:37.326 --> 00:09:40.107
+00:09:35.116 --> 00:09:37.897
 keep two cloud-only break-glass accounts,
 
 146
-00:09:40.107 --> 00:09:44.810
+00:09:37.897 --> 00:09:42.600
 and treat any closure as unproven
 until it carries its evidence.
 
 147
-00:09:48.560 --> 00:09:52.206
+00:09:46.350 --> 00:09:49.996
 Chapter 11 puts the steps together
 in a reference deployment.
 
 148
-00:09:52.206 --> 00:09:57.667
+00:09:49.996 --> 00:09:55.457
 It's a framing pattern, not a real engagement:
 a civilian agency with two forests,
 
 149
-00:09:57.667 --> 00:10:01.750
+00:09:55.457 --> 00:09:59.540
 a trust between them, and a
 fleet of SQL Server instances.
 
 150
-00:10:01.750 --> 00:10:05.007
+00:09:59.540 --> 00:10:02.797
 The figures are illustrative,
 but the mechanics are real.
 
 151
-00:10:05.007 --> 00:10:11.037
+00:10:02.797 --> 00:10:08.827
 It runs in five phases: discover,
 normalize, map, migrate and validate.
 
 152
-00:10:11.037 --> 00:10:12.438
+00:10:08.827 --> 00:10:10.228
 Two moments stand out.
 
 153
-00:10:12.438 --> 00:10:16.719
+00:10:10.228 --> 00:10:14.509
 Every account the registry can't tie
 to a real owner becomes a finding.
 
 154
-00:10:16.719 --> 00:10:19.828
+00:10:14.509 --> 00:10:17.618
 And every change is recorded
 with who asked for it,
 
 155
-00:10:19.828 --> 00:10:22.397
+00:10:17.618 --> 00:10:20.187
 on what authority, and
 a hash of the result.
 
 156
-00:10:22.397 --> 00:10:25.620
+00:10:20.187 --> 00:10:23.410
 What comes out is an evidence
 bundle for the authorizing
 
 157
-00:10:25.620 --> 00:10:29.263
+00:10:23.410 --> 00:10:27.053
 official and the assessor, who
 authorize the agency's own system.
 
 158
-00:10:29.263 --> 00:10:31.161
+00:10:27.053 --> 00:10:28.951
 And it belongs to the agency.
 
 159
-00:10:31.161 --> 00:10:33.643
+00:10:28.951 --> 00:10:31.433
 When the integrator leaves, the registry,
 
 160
-00:10:33.643 --> 00:10:38.242
+00:10:31.433 --> 00:10:36.032
 the findings and the evidence stay
 behind for the next authorization cycle.
 
 161
-00:10:38.242 --> 00:10:40.150
+00:10:36.032 --> 00:10:37.940
 So, what are we asking for?
 
 162
-00:10:43.900 --> 00:10:44.850
+00:10:41.690 --> 00:10:42.640
 Four asks.
 
 163
-00:10:44.850 --> 00:10:49.113
+00:10:42.640 --> 00:10:46.903
 Name the owners, including someone
 who owns the gaps between the tools.
 
 164
-00:10:49.113 --> 00:10:51.213
+00:10:46.903 --> 00:10:49.003
 Start read-only discovery now.
 
 165
-00:10:51.213 --> 00:10:53.546
+00:10:49.003 --> 00:10:51.336
 It needs no elevated access to begin,
 
 166
-00:10:53.546 --> 00:10:58.137
+00:10:51.336 --> 00:10:55.927
 so any request for more can follow
 the evidence instead of coming first.
 
 167
-00:10:58.137 --> 00:11:03.689
+00:10:55.927 --> 00:11:01.479
 Put the dates on the plan: Connect Sync
 has to be upgraded by April 7, 2027,
 
 168
-00:11:03.689 --> 00:11:10.199
+00:11:01.479 --> 00:11:07.989
 and NTLM and legacy authentication should
 come off wave by wave, not in one weekend.
 
 169
-00:11:10.199 --> 00:11:13.432
+00:11:07.989 --> 00:11:11.222
 And agree what done means:
 every control backed by
 
 170
-00:11:13.432 --> 00:11:16.900
+00:11:11.222 --> 00:11:14.690
 evidence an assessor can read,
 not a status in a ticket.
 
 171
-00:11:16.900 --> 00:11:21.200
+00:11:14.690 --> 00:11:18.990
 Identity matters because it's now
 where every access decision gets made.
 
 172
-00:11:21.200 --> 00:11:25.384
+00:11:18.990 --> 00:11:23.174
 Getting it right once, while the
 platform is being rebuilt anyway,
 
 173
-00:11:25.384 --> 00:11:28.638
+00:11:23.174 --> 00:11:26.428
 costs far less than rebuilding
 the same gaps twice.
 
 174
-00:11:28.638 --> 00:11:33.265
+00:11:26.428 --> 00:11:31.055
 Identity and Directory has the full
 argument and the runbooks, every claim
 
 175
-00:11:33.265 --> 00:11:35.877
+00:11:31.055 --> 00:11:33.667
 footnoted, and HR-Driven Identity picks up
 
 176
-00:11:35.877 --> 00:11:38.638
+00:11:33.667 --> 00:11:36.428
 where the directory's
 facts should come from.
 
 177
-00:11:38.638 --> 00:11:39.460
+00:11:36.428 --> 00:11:37.250
 Thank you.

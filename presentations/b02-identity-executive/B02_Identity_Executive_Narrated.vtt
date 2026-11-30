@@ -702,493 +702,498 @@ Next, a question every sponsor asks:
 doesn't Microsoft already do this?
 
 147
-00:09:24.400 --> 00:09:26.375
+00:09:24.450 --> 00:09:26.687
 Doesn't Microsoft already do this?
 
 148
-00:09:26.375 --> 00:09:30.253
+00:09:26.687 --> 00:09:30.308
 Microsoft's tools do their
 individual jobs well: sync,
 
 149
-00:09:30.253 --> 00:09:35.012
+00:09:30.308 --> 00:09:34.813
 attack detection, policy analysis,
 tenant baselines, governance.
 
 150
-00:09:35.012 --> 00:09:37.672
+00:09:34.813 --> 00:09:37.223
 But each one keeps its
 results in its own portal,
 
 151
-00:09:37.672 --> 00:09:39.787
+00:09:37.223 --> 00:09:39.138
 and none of them connects the picture.
 
 152
-00:09:39.787 --> 00:09:43.883
+00:09:39.138 --> 00:09:43.110
 No native tool inventories the
 OU tree and its delegation,
 
 153
-00:09:43.883 --> 00:09:48.575
+00:09:43.110 --> 00:09:47.662
 the trusts, DNS, the full Group
 Policy estate or certificate health.
 
 154
-00:09:48.575 --> 00:09:53.763
+00:09:47.662 --> 00:09:52.224
 And none keeps one record of the old estate,
 the new one and the drift between them.
 
 155
-00:09:53.763 --> 00:09:58.538
-So the program uses what Microsoft does
-well and builds only that missing layer.
+00:09:52.224 --> 00:09:54.839
+So the workbook recommends
+using what Microsoft
 
 156
-00:09:58.538 --> 00:10:00.750
-Every tool already has an owner.
+00:09:54.839 --> 00:09:57.325
+does well and building
+only that missing layer.
 
 157
-00:10:00.750 --> 00:10:03.987
+00:09:57.325 --> 00:09:59.238
+Every tool already has an owner.
+
+158
+00:09:59.238 --> 00:10:02.313
 The gaps between them don't,
 unless someone names one.
 
-158
-00:10:03.987 --> 00:10:08.826
+159
+00:10:02.313 --> 00:10:06.362
 The CISO owns evidence and drift,
 so the CISO names that owner.
 
-159
-00:10:08.826 --> 00:10:10.470
+160
+00:10:06.362 --> 00:10:08.260
 Now, how to begin.
 
-160
-00:10:14.220 --> 00:10:19.020
+161
+00:10:12.010 --> 00:10:16.810
 An assessment team rarely gets privileged
 access on day one, and it doesn't need to.
 
-161
-00:10:19.020 --> 00:10:23.161
+162
+00:10:16.810 --> 00:10:20.951
 An ordinary domain account can
 read most of what the plan needs:
 
-162
-00:10:23.161 --> 00:10:28.258
+163
+00:10:20.951 --> 00:10:26.048
 the forest's shape, the OU tree, groups,
 policy links and certificate templates.
 
-163
-00:10:28.258 --> 00:10:30.501
+164
+00:10:26.048 --> 00:10:28.291
 Read-only discovery changes nothing,
 
-164
-00:10:30.501 --> 00:10:34.120
+165
+00:10:28.291 --> 00:10:31.910
 and it applies least privilege
 to the assessors themselves.
 
-165
-00:10:34.120 --> 00:10:39.168
+166
+00:10:31.910 --> 00:10:36.958
 Whatever it can't see becomes a short
 written request: read only, specific,
 
-166
-00:10:39.168 --> 00:10:43.795
+167
+00:10:36.958 --> 00:10:41.585
 time-bound, for one named account,
 and an export wherever one will do.
 
-167
-00:10:43.795 --> 00:10:46.293
+168
+00:10:41.585 --> 00:10:44.083
 Never a blanket request for Domain Admin.
 
-168
-00:10:46.293 --> 00:10:50.775
+169
+00:10:44.083 --> 00:10:48.565
 Tell security operations first,
 because this looks like reconnaissance,
 
-169
-00:10:50.775 --> 00:10:54.008
+170
+00:10:48.565 --> 00:10:51.798
 and protect the output, because
 it's a map of the estate.
 
-170
-00:10:54.008 --> 00:10:58.819
+171
+00:10:51.798 --> 00:10:56.609
 The decision: start now, and elevate
 only through that narrow request.
 
-171
-00:10:58.819 --> 00:11:00.620
+172
+00:10:56.609 --> 00:10:58.410
 Then build the target.
 
-172
-00:11:04.370 --> 00:11:07.120
+173
+00:11:02.160 --> 00:11:04.910
 Building the target comes
 down to three choices.
 
-173
-00:11:07.120 --> 00:11:12.002
+174
+00:11:04.910 --> 00:11:09.792
 First, the sync engine: Cloud Sync by
 default, Connect Sync only where a
 
-174
-00:11:12.002 --> 00:11:17.483
+175
+00:11:09.792 --> 00:11:15.273
 forest genuinely needs it, and any
 Connect server upgraded before April 2027.
 
-175
-00:11:17.483 --> 00:11:20.888
+176
+00:11:15.273 --> 00:11:18.678
 Second, sign-in: keep password
 hash sync on everywhere,
 
-176
-00:11:20.888 --> 00:11:25.300
+177
+00:11:18.678 --> 00:11:23.090
 because it's the fallback when other
 methods fail, and Microsoft says
 
-177
-00:11:25.300 --> 00:11:29.557
+178
+00:11:23.090 --> 00:11:27.347
 agencies that had it recovered from
 ransomware in hours, not weeks.
 
-178
-00:11:29.557 --> 00:11:32.446
+179
+00:11:27.347 --> 00:11:30.236
 Federation servers become
 a retirement target.
 
-179
-00:11:32.446 --> 00:11:36.458
+180
+00:11:30.236 --> 00:11:34.248
 Third, and this one is the
 CISO's: privileged access.
 
-180
-00:11:36.458 --> 00:11:38.733
+181
+00:11:34.248 --> 00:11:36.523
 No one holds an admin role permanently.
 
-181
-00:11:38.733 --> 00:11:42.366
+182
+00:11:36.523 --> 00:11:40.156
 Roles are activated just in
 time, on cloud-only accounts,
 
-182
-00:11:42.366 --> 00:11:47.658
+183
+00:11:40.156 --> 00:11:45.448
 with fewer than five Global Administrators
 and two tested break-glass accounts.
 
-183
-00:11:47.658 --> 00:11:50.332
+184
+00:11:45.448 --> 00:11:48.122
 The CISO sets that model
 before the rollout.
 
-184
-00:11:50.332 --> 00:11:52.600
+185
+00:11:48.122 --> 00:11:50.390
 Next, how people sign in.
 
-185
-00:11:56.350 --> 00:11:59.225
+186
+00:11:54.140 --> 00:11:57.015
 Sign-in is where users feel the migration.
 
-186
-00:11:59.225 --> 00:12:04.693
+187
+00:11:57.015 --> 00:12:02.483
 M-22-09 requires phishing-resistant
 MFA, and its targets were due
 
-187
-00:12:04.693 --> 00:12:09.050
+188
+00:12:02.483 --> 00:12:06.840
 at the end of fiscal 2024, so this
 is a requirement now, not a goal.
 
-188
-00:12:09.050 --> 00:12:11.612
+189
+00:12:06.840 --> 00:12:09.402
 It names PIV as the simplest route.
 
-189
-00:12:11.612 --> 00:12:15.674
+190
+00:12:09.402 --> 00:12:13.464
 That flips the old roadmap,
 which saved smart cards for last.
 
-190
-00:12:15.674 --> 00:12:18.241
+191
+00:12:13.464 --> 00:12:16.031
 Your workforce already carries the cards,
 
-191
-00:12:18.241 --> 00:12:21.100
+192
+00:12:16.031 --> 00:12:18.890
 so certificate-based
 sign-in is the fastest win.
 
-192
-00:12:21.100 --> 00:12:25.175
+193
+00:12:18.890 --> 00:12:22.965
 Administrators go first,
 on security keys or PIV.
 
-193
-00:12:25.175 --> 00:12:30.188
+194
+00:12:22.965 --> 00:12:27.978
 Then card holders, managed Windows
 devices, and everyone else on passkeys,
 
-194
-00:12:30.188 --> 00:12:33.475
+195
+00:12:27.978 --> 00:12:31.265
 in parallel, in roughly
 twelve to eighteen weeks.
 
-195
-00:12:33.475 --> 00:12:36.700
+196
+00:12:31.265 --> 00:12:34.490
 Text messages and voice
 calls go away for staff.
 
-196
-00:12:36.700 --> 00:12:40.225
+197
+00:12:34.490 --> 00:12:38.015
 The CISO sets that requirement,
 administrators first.
 
-197
-00:12:40.225 --> 00:12:42.510
+198
+00:12:38.015 --> 00:12:40.300
 So how does the whole migration run?
 
-198
-00:12:46.260 --> 00:12:51.508
+199
+00:12:44.050 --> 00:12:49.298
 The migration runs as eleven phases in
 five waves: foundation, then objects,
 
-199
-00:12:51.508 --> 00:12:57.010
+200
+00:12:49.298 --> 00:12:54.800
 then privilege and policy, then
 authentication, then steady-state governance.
 
-200
-00:12:57.010 --> 00:12:58.593
+201
+00:12:54.800 --> 00:12:56.383
 Each phase has a rollback,
 
-201
-00:12:58.593 --> 00:13:02.060
+202
+00:12:56.383 --> 00:12:59.850
 and the next one doesn't start
 until its criteria are met.
 
-202
-00:13:02.060 --> 00:13:05.745
+203
+00:12:59.850 --> 00:13:03.535
 The program estimates forty-three
 to sixty-eight weeks in total,
 
-203
-00:13:05.745 --> 00:13:08.735
+204
+00:13:03.535 --> 00:13:06.525
 and those are planning
 estimates, not measurements.
 
-204
-00:13:08.735 --> 00:13:10.847
+205
+00:13:06.525 --> 00:13:08.637
 What leadership watches are the gates.
 
-205
-00:13:10.847 --> 00:13:15.322
+206
+00:13:08.637 --> 00:13:13.112
 Policies aren't enforced until
 registration passes ninety-five percent.
 
-206
-00:13:15.322 --> 00:13:19.586
+207
+00:13:13.112 --> 00:13:17.376
 Help desk volume has to return to
 normal within a week of each wave.
 
-207
-00:13:19.586 --> 00:13:23.524
+208
+00:13:17.376 --> 00:13:21.314
 And no policy aimed at everyone
 ever goes straight from off to on,
 
-208
-00:13:23.524 --> 00:13:26.572
+209
+00:13:21.314 --> 00:13:24.362
 because one mistake can
 lock out the whole agency.
 
-209
-00:13:26.572 --> 00:13:30.072
+210
+00:13:24.362 --> 00:13:27.862
 Identity engineering approves
 each wave on its gate.
 
-210
-00:13:30.072 --> 00:13:33.290
+211
+00:13:27.862 --> 00:13:31.080
 And the last step is
 retiring Active Directory.
 
-211
-00:13:37.040 --> 00:13:39.809
+212
+00:13:34.830 --> 00:13:37.599
 The sync engine is both
 the bridge to Entra ID
 
-212
-00:13:39.809 --> 00:13:42.878
+213
+00:13:37.599 --> 00:13:40.668
 and the tether that keeps
 Active Directory alive.
 
-213
-00:13:42.878 --> 00:13:46.840
+214
+00:13:40.668 --> 00:13:44.630
 As long as it runs, Active
 Directory is still in production.
 
-214
-00:13:46.840 --> 00:13:50.340
+215
+00:13:44.630 --> 00:13:48.130
 So it goes last, and only
 when six things are all true.
 
-215
-00:13:50.340 --> 00:13:53.865
+216
+00:13:48.130 --> 00:13:51.655
 Every user comes from HR
 or the designated source.
 
-216
-00:13:53.865 --> 00:13:56.290
+217
+00:13:51.655 --> 00:13:54.080
 Every group lives in Entra ID.
 
-217
-00:13:56.290 --> 00:13:59.390
+218
+00:13:54.080 --> 00:13:57.180
 No application uses on-premises sign-in.
 
-218
-00:13:59.390 --> 00:14:01.803
+219
+00:13:57.180 --> 00:13:59.593
 Every device is managed in the cloud.
 
-219
-00:14:01.803 --> 00:14:04.427
+220
+00:13:59.593 --> 00:14:02.217
 Every service account is a cloud identity.
 
-220
-00:14:04.427 --> 00:14:10.641
+221
+00:14:02.217 --> 00:14:08.431
 And certificates, DNS, network access and
 LDAP applications are moved and validated.
 
-221
-00:14:10.641 --> 00:14:14.581
+222
+00:14:08.431 --> 00:14:12.371
 The good news is that authority
 now moves one object at a time,
 
-222
-00:14:14.581 --> 00:14:16.315
+223
+00:14:12.371 --> 00:14:14.105
 so this happens gradually.
 
-223
-00:14:16.315 --> 00:14:20.003
+224
+00:14:14.105 --> 00:14:17.793
 The sponsor retires each
 component only after its gate.
 
-224
-00:14:20.003 --> 00:14:22.170
+225
+00:14:17.793 --> 00:14:19.960
 Finally, proving it worked.
 
-225
-00:14:25.920 --> 00:14:30.120
+226
+00:14:23.710 --> 00:14:27.910
 Everything ends in evidence, and the
 question is when it gets produced.
 
-226
-00:14:30.120 --> 00:14:32.239
+227
+00:14:27.910 --> 00:14:30.029
 In the book's reference deployment,
 
-227
-00:14:32.239 --> 00:14:35.745
+228
+00:14:30.029 --> 00:14:33.535
 it's produced as the work
 happens, not assembled afterward.
 
-228
-00:14:35.745 --> 00:14:39.907
+229
+00:14:33.535 --> 00:14:37.697
 Each phase ends in a signed
 readiness bundle, and those bundles,
 
-229
-00:14:39.907 --> 00:14:44.870
+230
+00:14:37.697 --> 00:14:42.660
 with every drift finding and its fix,
 build the evidence as the work happens.
 
-230
-00:14:44.870 --> 00:14:48.592
+231
+00:14:42.660 --> 00:14:46.382
 It goes to the agency's own
 assessor and authorizing official,
 
-231
-00:14:48.592 --> 00:14:52.532
+232
+00:14:46.382 --> 00:14:50.322
 and it lines up with the federal
 logging and cloud baseline rules.
 
-232
-00:14:52.532 --> 00:14:56.540
+233
+00:14:50.322 --> 00:14:54.330
 Most important, it belongs to the
 agency, so the next authorization,
 
-233
-00:14:56.540 --> 00:15:01.058
+234
+00:14:54.330 --> 00:14:58.848
 and the next engagement, start from the
 current record instead of from zero.
 
-234
-00:15:01.058 --> 00:15:05.233
+235
+00:14:58.848 --> 00:15:03.023
 The CISO owns that evidence,
 and the ISSO assembles it.
 
-235
-00:15:05.233 --> 00:15:07.470
+236
+00:15:03.023 --> 00:15:05.260
 Let's bring the decisions together.
 
-236
-00:15:11.220 --> 00:15:13.320
+237
+00:15:09.010 --> 00:15:11.110
 Here are the decisions in one place.
 
-237
-00:15:13.320 --> 00:15:17.039
+238
+00:15:11.110 --> 00:15:14.829
 The sponsor and CIO go first:
 plan against the dates,
 
-238
-00:15:17.039 --> 00:15:21.820
+239
+00:15:14.829 --> 00:15:19.610
 treat this as a governance event,
 and adopt the one-decider matrix.
 
-239
-00:15:21.820 --> 00:15:25.608
+240
+00:15:19.610 --> 00:15:23.398
 HR settles what the attributes
 mean before anything is mapped.
 
-240
-00:15:25.608 --> 00:15:29.108
+241
+00:15:23.398 --> 00:15:26.898
 Application owners chase down
 their old sign-in paths.
 
-241
-00:15:29.108 --> 00:15:33.170
+242
+00:15:26.898 --> 00:15:30.960
 Identity engineering approves the
 delegation model and each wave.
 
-242
-00:15:33.170 --> 00:15:36.582
+243
+00:15:30.960 --> 00:15:34.372
 The CISO names the gap owner,
 sets privileged access
 
-243
-00:15:36.582 --> 00:15:39.995
+244
+00:15:34.372 --> 00:15:37.785
 and phishing-resistant sign-in,
 and owns the evidence.
 
-244
-00:15:39.995 --> 00:15:43.158
+245
+00:15:37.785 --> 00:15:40.948
 The authorizing official
 keeps the legacy cutoff.
 
-245
-00:15:43.158 --> 00:15:48.020
+246
+00:15:40.948 --> 00:15:45.810
 And the sponsor retires Active Directory
 one gate at a time, sync engine last.
 
-246
-00:15:48.020 --> 00:15:50.270
+247
+00:15:45.810 --> 00:15:48.060
 None of this is a directory upgrade.
 
-247
-00:15:50.270 --> 00:15:52.892
+248
+00:15:48.060 --> 00:15:50.682
 Discover what Active Directory encodes,
 
-248
-00:15:52.892 --> 00:15:55.745
+249
+00:15:50.682 --> 00:15:53.535
 rebuild it explicitly,
 and prove it survived.
 
-249
-00:15:55.745 --> 00:15:58.420
+250
+00:15:53.535 --> 00:15:56.210
 Identity and Directory has the detail.
 
-250
-00:15:58.420 --> 00:15:59.240
+251
+00:15:56.210 --> 00:15:57.030
 Thank you.

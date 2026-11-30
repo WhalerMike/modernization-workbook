@@ -288,44 +288,44 @@
  ],
  "7": [
   [
-   0.05,
-   2.038,
+   0.1,
+   2.188,
    "The third change is delegation."
   ],
   [
-   2.087,
-   4.612,
+   2.237,
+   4.162,
    "In Active Directory, who could manage what was mostly expressed through O U's."
   ],
   [
-   6.7,
-   4.85,
-   "Entra ID has none, so delegation has to be rebuilt on purpose."
+   6.4,
+   4.388,
+   "Entra I D has none, so delegation has to be rebuilt on purpose."
   ],
   [
-   11.55,
-   13.2,
-   "The program uses three tiers: tenant-wide control at Tier 0, service administration like Exchange or Intune at Tier 1, and departmental work like the help desk at Tier 2, scoped to administrative units."
+   10.787,
+   12.988,
+   "The workbook recommends three tiers: tenant-wide control at Tier 0, service administration like Exchange or Intune at Tier 1, and departmental work like the help desk at Tier 2, scoped to administrative units."
   ],
   [
-   24.75,
-   4.812,
+   23.775,
+   4.7,
    "The platform has real limits, and the old design documents got several of them wrong."
   ],
   [
-   29.562,
-   8.975,
+   28.475,
+   8.438,
    "Administrative units can't be nested, role-holding groups can't be dynamic, and restricted management has to be chosen when a unit is created."
   ],
   [
-   38.538,
-   7.338,
-   "That last one also takes its users out of Entra ID Governance, so no access reviews or lifecycle workflows for them."
+   36.913,
+   6.8,
+   "That last one also takes its users out of Entra I D Governance, so no access reviews or lifecycle workflows for them."
   ],
   [
-   45.875,
-   7.8,
-   "So the program's default is unrestricted units, with restricted management a deliberate, recorded choice for sensitive accounts."
+   43.712,
+   7.812,
+   "So the workbook recommends unrestricted units by default, with restricted management a deliberate, recorded choice for sensitive accounts."
   ]
  ],
  "9": [

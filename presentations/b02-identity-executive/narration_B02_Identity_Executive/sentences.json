@@ -523,53 +523,53 @@
  ],
  "12": [
   [
-   0.05,
-   1.975,
+   0.1,
+   2.237,
    "Doesn't Microsoft already do this?"
   ],
   [
-   2.025,
-   8.637,
+   2.288,
+   8.175,
    "Microsoft's tools do their individual jobs well: sync, attack detection, policy analysis, tenant baselines, governance."
   ],
   [
-   10.662,
-   4.775,
+   10.463,
+   4.325,
    "But each one keeps its results in its own portal, and none of them connects the picture."
   ],
   [
-   15.438,
-   8.787,
+   14.787,
+   8.525,
    "No native tool inventories the O U tree and its delegation, the trusts, D N S, the full Group Policy estate or certificate health."
   ],
   [
-   24.225,
-   5.188,
+   23.312,
+   4.562,
    "And none keeps one record of the old estate, the new one and the drift between them."
   ],
   [
-   29.413,
-   4.775,
-   "So the program uses what Microsoft does well and builds only that missing layer."
+   27.875,
+   5.1,
+   "So the workbook recommends using what Microsoft does well and building only that missing layer."
   ],
   [
-   34.188,
-   2.212,
+   32.975,
+   1.913,
    "Every tool already has an owner."
   ],
   [
-   36.4,
-   3.237,
+   34.888,
+   3.075,
    "The gaps between them don't, unless someone names one."
   ],
   [
-   39.638,
-   4.838,
+   37.962,
+   4.05,
    "The see-so owns evidence and drift, so the see-so names that owner."
   ],
   [
-   44.475,
-   1.275,
+   42.013,
+   1.587,
    "Now, how to begin."
   ]
  ],
