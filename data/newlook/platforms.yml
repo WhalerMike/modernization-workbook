@@ -1,0 +1,767 @@
+# The platforms each Browse resource gives hands-on steps, configuration, code or a product-specific
+# design for, reviewed page by page on 2026-11-30. A product that is only mentioned, compared or
+# footnoted doesn't count. Vendor-neutral: no product-specific steps at all.
+#
+# Each entry: platforms (in the order below), other_clouds (a section of its own for AWS, Google Cloud
+# or OCI), confidence (low = a judgment call; see InBox/platform-review.md), and one piece of
+# evidence per platform as path:line and a short quote. Not yet read by any script: Browse's
+# "Hands-on steps for" filter (InBox/platform-review.md, option 1) will read `platforms` as is.
+#
+# Platforms: Microsoft, AWS, Google Cloud, Oracle, Cisco, Infoblox, ServiceNow, SailPoint, CyberArk, GitHub, Red Hat Ansible, VMware, Vendor-neutral.
+# Microsoft covers Entra ID, Intune, Azure (with Arc), Defender, Purview, Sentinel, Microsoft 365,
+# Windows Server, AD DS, Group Policy, SQL Server, Hyper-V and Microsoft Graph. Oracle covers OCI and
+# Oracle Fusion Cloud HCM; an Oracle database as a migration source doesn't count.
+
+resources:
+  docs/books/b00-orientation/index.md:
+    title: "Book 00 — Orientation & Program"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/b00-orientation/10-retirement-steady-state-and-success.md:111 — Import-Module ActiveDirectory, GroupPolicy"
+    note: "Mostly program and governance content; one AD/GPO-link PowerShell script."
+  docs/books/b01-transformation-arc/index.md:
+    title: "Book 01 — The Transformation Arc"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b01-transformation-arc/03-platform-foundation.md:85 — Import-Module ActiveDirectory, DnsServer"
+  docs/books/b02-identity/index.md:
+    title: "Book 02 — Identity & Directory"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b02-identity/09-building-the-entra-target.md:634 — Connect-MgGraph -Scopes Group.ReadWrite.All"
+  docs/books/b03-hr-identity/index.md:
+    title: "Book 03 — HR-Driven Identity"
+    platforms: ["Microsoft", "Oracle"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b03-hr-identity/08-joiner-mover-leaver.md:153 — Connect-MgGraph -Scopes LifecycleWorkflows.ReadWrite.All"
+      "Oracle": "docs/books/b03-hr-identity/05-the-provisioning-pipeline.md:50 — The source: Oracle Fusion Cloud HCM"
+  docs/books/b04-access/index.md:
+    title: "Book 04 — Access & Privilege"
+    platforms: ["Microsoft", "AWS", "VMware"]
+    other_clouds: true
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/b04-access/appendix-a-conditional-access-templates.md:27 — POST /identity/conditionalAccess/policies"
+      "AWS": "docs/books/b04-access/04-privileged-roles-and-tiers.md:202 — AWS (permission-set tier placements)"
+      "VMware": "docs/books/b04-access/04-privileged-roles-and-tiers.md:208 — VMware vSphere"
+    note: "AWS and vSphere sections are short tier-design paragraphs."
+  docs/books/b05-devices/index.md:
+    title: "Book 05 — Devices & Endpoints"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b05-devices/09-servers-under-azure-arc.md:106 — azcmagent check"
+  docs/books/b06-data-platform/index.md:
+    title: "Book 06 — Data Platform: SQL Server Identity"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b06-data-platform/16-groups-roles-and-membership.md:56 — CREATE LOGIN FROM EXTERNAL PROVIDER"
+  docs/books/b07-pki/index.md:
+    title: "Book 07 — PKI & Certificates"
+    platforms: ["Microsoft", "CyberArk"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b07-pki/03-hardening-what-stays.md:137 — certutil -setreg policy EditFlags"
+      "CyberArk": "docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md:47 — Inventory and renewal through CyberArk Certificate Manager"
+  docs/books/b08-ddi/index.md:
+    title: "Book 08 — DNS, DHCP & IPAM"
+    platforms: ["Microsoft", "AWS", "Google Cloud", "Oracle", "Cisco", "Infoblox", "VMware"]
+    other_clouds: true
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b08-ddi/10-migration-sequence.md:156 — az dns-resolver forwarding-rule create"
+      "AWS": "docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md:75 — aws route53resolver list-resolver-rule-associations"
+      "Google Cloud": "docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md:77 — gcloud dns policies list"
+      "Oracle": "docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md:78 — oci network vcn-dns-resolver-association get"
+      "Cisco": "docs/books/b08-ddi/05-edge-interception-and-bypass.md:29 — redirect-dns action of a centralized data policy"
+      "Infoblox": "docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md:274 — set a private scope's authority to Infoblox"
+      "VMware": "docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md:79 — get dns-forwarder stats"
+    note: "Google Cloud, OCI and NSX: one check command each plus table rows."
+  docs/books/b09-network/index.md:
+    title: "Book 09 — Network & Transport"
+    platforms: ["Microsoft", "Cisco"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md:187 — MicrosoftEntraPrivateNetworkConnectorInstaller.exe"
+      "Cisco": "docs/books/b09-network/07-network-access-control.md:169 — Example access port facing an endpoint (Cisco IOS XE style)"
+  docs/books/b10-cloud-boundary/index.md:
+    title: "Book 10 — Cloud Boundary & Landing Zone"
+    platforms: ["Microsoft", "AWS", "ServiceNow"]
+    other_clouds: true
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/b10-cloud-boundary/06-ipam-and-network-as-code.md:137 — Microsoft.Network/virtualNetworks@2024-05-01"
+      "AWS": "docs/books/b10-cloud-boundary/05-the-landing-zone.md:180 — The same pattern on AWS"
+      "ServiceNow": "docs/books/b10-cloud-boundary/07-the-front-door.md:69 — Building the loop on ServiceNow and Terraform"
+    note: "ServiceNow section is integration design without steps."
+  docs/books/b11-zero-trust/index.md:
+    title: "Book 11 — Zero Trust & Assessment"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b11-zero-trust/09-running-the-assessment.md:58 — Install-Module -Name ScubaGear"
+    note: "AWS, VMware and Google Workspace only as scope mentions."
+  docs/books/b12-security-operations/index.md:
+    title: "Book 12 — Security Operations & Telemetry"
+    platforms: ["Microsoft", "AWS"]
+    other_clouds: true
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/b12-security-operations/04-platform-and-m365-telemetry.md:58 — az monitor diagnostic-settings subscription create"
+      "AWS": "docs/books/b12-security-operations/07-patch-configuration-and-baselines.md:310 — Extending the contract to a second cloud: Red Hat on AWS"
+    note: "AWS section is an emission-contract design."
+  docs/books/b13-governance/index.md:
+    title: "Book 13 — Governance, Drift & Evidence"
+    platforms: ["Microsoft", "GitHub"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b13-governance/14-application-secret-and-configuration-governance.md:91 — Connect-MgGraph -Scopes Application.Read.All"
+      "GitHub": "docs/books/b13-governance/14-application-secret-and-configuration-governance.md:308 — gh api -X PATCH repos"
+  docs/books/b14-compliance/index.md:
+    title: "Book 14 — Federal Compliance & Authorization"
+    platforms: ["Microsoft", "AWS"]
+    other_clouds: true
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/b14-compliance/appendix-h-ad-forest-recovery.md:52 — wbadmin start systemstatebackup"
+      "AWS": "docs/books/b14-compliance/06-contingency-and-continuity.md:343 — Import-Module AWS.Tools.Route53"
+    note: "Mostly NIST control content; AWS is one Route 53 evidence script."
+  docs/books/b15-day2-operations/index.md:
+    title: "Book 15 — Compliance Automation & Day-2 Operations"
+    platforms: ["Microsoft", "AWS", "ServiceNow", "VMware"]
+    other_clouds: true
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b15-day2-operations/08-control-automation-m365-and-azure.md:139 — Read-only collector: Azure Policy FedRAMP Moderate states"
+      "AWS": "docs/books/b15-day2-operations/09-control-automation-aws-and-vmware.md:35 — AWS Config and conformance packs"
+      "ServiceNow": "docs/books/b15-day2-operations/13-building-day-two-automation-in-house.md:121 — Update sets are the unit that moves."
+      "VMware": "docs/books/b15-day2-operations/09-control-automation-aws-and-vmware.md:94 — Configuration: vSphere Configuration Profiles"
+  docs/books/b16-people/index.md:
+    title: "Book 16 — People: Training & Education"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/b16-people/07-end-user-training.md:76 — Register a passkey. The user opens Security info"
+    note: "Curriculum book; Microsoft content is end-user procedures only."
+  docs/books/b17-ai-identity/index.md:
+    title: "Book 17 — AI Identity Governance"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/b17-ai-identity/06-credentials-and-least-privilege.md:231 — Connect-MgGraph -Scopes AgentIdentity.EnableDisable.All"
+    note: "other_clouds only because an 'AWS and Google, briefly' heading exists; examples only."
+    corrected: "The 'AWS and Google, briefly' heading names them as examples only; a heading without coverage doesn't count."
+  docs/books/b18-application-modernization/index.md:
+    title: "Book 18 — Application Modernization"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b18-application-modernization/appendix-b-shutting-down-a-retired-application.md:62 — Connect-MgGraph -Scopes Application.ReadWrite.All"
+    note: "Oracle Database is a migration source, not OCI or Fusion."
+  docs/books/b20-information-protection/index.md:
+    title: "Book 20 — Information Protection & Microsoft Purview"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b20-information-protection/03-label-publication-and-defaults.md:128 — New-LabelPolicy -Name B20-Labels-Pilot"
+  docs/books/guides/attribute-driven-migration-implementation.md:
+    title: "Attribute-Driven Migration: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/attribute-driven-migration-implementation.md:336 — Gate 4: the dynamic group library and administrative units"
+    note: "Ansible appears only in lab and training links."
+  docs/books/guides/arc-track-implementation.md:
+    title: "Azure Arc Track: Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/arc-track-implementation.md:217 — Step 3: Onboarding at scale"
+    note: "AWS, Google Cloud and VMware appear only as rows in the Arc coverage and method tables."
+  docs/books/guides/azure-security-implementation.md:
+    title: "Azure Security Engineering"
+    platforms: ["Microsoft"]
+    other_clouds: true
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/guides/azure-security-implementation.md:557 — Step 5: Front Door and Application Gateway"
+    note: "The other-clouds heading (line 153) holds a comparison table only, with no steps for AWS, Google Cloud or OCI."
+  docs/books/guides/ttm-task-catalog.md:
+    title: "Building an internal Ticket-to-Machine task catalog"
+    platforms: ["Vendor-neutral"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Vendor-neutral": "docs/books/guides/ttm-task-catalog.md:49 — Download the pack at work and open catalog_template.xlsx"
+    note: "Generic spreadsheet catalog."
+  docs/books/guides/hcm-entra-implementation.md:
+    title: "Building Book 03's HR Pipeline: Oracle Fusion Cloud HCM to Microsoft Entra ID"
+    platforms: ["Microsoft", "Oracle"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/hcm-entra-implementation.md:96 — Part 1: The Entra side"
+      "Oracle": "docs/books/guides/hcm-entra-implementation.md:236 — Part 2: The Oracle side"
+    note: "The Oracle coverage is Fusion Cloud HCM, not OCI."
+  docs/books/guides/cisco-sdwan-implementation.md:
+    title: "Building Book 09's SD-WAN Design on Cisco Catalyst SD-WAN"
+    platforms: ["Microsoft", "Cisco"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/guides/cisco-sdwan-implementation.md:472 — Syslog reaches the Syslog table through the Azure Monitor Agent"
+      "Cisco": "docs/books/guides/cisco-sdwan-implementation.md:142 — Gate 0: Emergency Directive 26-03 and the KEV floor"
+    note: "Microsoft covers Global Secure Access design and Sentinel ingestion."
+  docs/books/guides/cyberark-certificate-lifecycle.md:
+    title: "Certificate Lifecycle on CyberArk Certificate Manager"
+    platforms: ["CyberArk"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "CyberArk": "docs/books/guides/cyberark-certificate-lifecycle.md:35 — 1. Build the platform | Architecture and high availability; FIPS posture"
+    note: "Short summary page for a deck."
+  docs/books/guides/defender-xdr-implementation.md:
+    title: "Defender XDR Engineering & Operations: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/defender-xdr-implementation.md:247 — Connect-MgGraph -Scopes SecurityIncident.Read.All"
+  docs/books/guides/dp-consolidation-implementation.md:
+    title: "Distribution Point Consolidation: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/dp-consolidation-implementation.md:552 — Step 8: co-management workload shifts"
+  docs/books/guides/github-enterprise-server-on-hyper-v.md:
+    title: "GitHub Enterprise Server on Hyper-V: An Implementation Guide"
+    platforms: ["Microsoft", "GitHub"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/github-enterprise-server-on-hyper-v.md:84 — Step 1: The Hyper-V host"
+      "GitHub": "docs/books/guides/github-enterprise-server-on-hyper-v.md:168 — Step 5: GitHub Actions and its object store"
+  docs/books/guides/global-secure-access-implementation.md:
+    title: "Global Secure Access & Zero Trust Network Engineering: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/global-secure-access-implementation.md:368 — Step 4: Microsoft traffic"
+    note: "Cisco appears only in the SSE comparison."
+  docs/books/guides/hr-driven-identity-implementation.md:
+    title: "HR-Driven Identity: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/hr-driven-identity-implementation.md:108 — API-driven inbound provisioning needs Entra ID P1"
+    note: "Oracle Fusion HCM named as the source only."
+  docs/books/guides/infoblox-nios-implementation.md:
+    title: "Implementing Book 08 on Infoblox NIOS"
+    platforms: ["Infoblox"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Infoblox": "docs/books/guides/infoblox-nios-implementation.md:34 — 1. Build the Grid | The Grid Master HA pair"
+    note: "Summary page for a deck."
+  docs/books/guides/information-protection-implementation.md:
+    title: "Information Protection with Microsoft Purview: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/information-protection-implementation.md:202 — Connect-IPPSSession"
+  docs/books/guides/snow-sailpoint-integration-kit.md:
+    title: "Integrating ServiceNow and SailPoint: An Implementation Example (Pass 1)"
+    platforms: ["Microsoft", "ServiceNow", "SailPoint"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/snow-sailpoint-integration-kit.md:124 — Drift client | Microsoft Graph"
+      "ServiceNow": "docs/books/guides/snow-sailpoint-integration-kit.md:128 — Scripted REST API | ServiceNow"
+      "SailPoint": "docs/books/guides/snow-sailpoint-integration-kit.md:123 — ISC workflows | ISC"
+  docs/books/guides/intune-track-implementation.md:
+    title: "Intune Track Implementation: Attribute-Driven Management of End-User Devices"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/intune-track-implementation.md:103 — Step 1.2: Autopilot registration and group tags"
+  docs/books/guides/non-person-identity-implementation.md:
+    title: "Non-Person Identity: An Implementation Guide"
+    platforms: ["Microsoft", "AWS", "Oracle"]
+    other_clouds: true
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/non-person-identity-implementation.md:156 — 1b. App registrations and service principals"
+      "AWS": "docs/books/guides/non-person-identity-implementation.md:189 — 1g. AWS GovCloud (US) workload identities"
+      "Oracle": "docs/books/guides/non-person-identity-implementation.md:222 — 1h. OCI workload identities"
+  docs/books/guides/non-person-identity-zero-trust-sase.md:
+    title: "Non-Person Identity: Zero Trust, SASE and Other Clouds"
+    platforms: ["Microsoft", "AWS", "Oracle"]
+    other_clouds: true
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/guides/non-person-identity-zero-trust-sase.md:58 — What SASE does and doesn't do for a service account"
+      "AWS": "docs/books/guides/non-person-identity-zero-trust-sase.md:79 — AWS GovCloud (US) workloads | IAM roles ... | An IAM role"
+      "Oracle": "docs/books/guides/non-person-identity-zero-trust-sase.md:80 — OCI workloads | Instance, resource or workload principals"
+    note: "Analysis page; AWS and OCI are table rows and recommendations, no steps."
+    corrected: "Reviewed by hand: the workloads table and the extend-Entra section give AWS GovCloud and OCI their own target designs and a decision (WD-171), which the rule counts as a design specific to the product."
+  docs/books/guides/privileged-access-implementation.md:
+    title: "Privileged Access: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/privileged-access-implementation.md:281 — Step 4: PIM for Microsoft Entra roles"
+  docs/books/guides/provider-notices-implementation.md:
+    title: "Provider Notices: An Implementation Guide"
+    platforms: ["Microsoft", "AWS", "Google Cloud", "Oracle"]
+    other_clouds: true
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/provider-notices-implementation.md:168 — Step 1: Azure Service Health"
+      "AWS": "docs/books/guides/provider-notices-implementation.md:470 — Step 4: AWS Health"
+      "Google Cloud": "docs/books/guides/provider-notices-implementation.md:550 — Step 5: Google Cloud Personalized Service Health"
+      "Oracle": "docs/books/guides/provider-notices-implementation.md:400 — Step 3: Oracle Cloud Infrastructure announcements"
+  docs/books/guides/service-account-migration.md:
+    title: "Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities"
+    platforms: ["Microsoft", "CyberArk"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/service-account-migration.md:200 — Migration A: a user account to a gMSA"
+      "CyberArk": "docs/books/guides/service-account-migration.md:169 — CyberArk across the migration"
+  docs/books/guides/snow-sailpoint-vendor-setup.md:
+    title: "ServiceNow and SailPoint, Click by Click: The Vendor Setup"
+    platforms: ["Microsoft", "ServiceNow", "SailPoint"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/snow-sailpoint-vendor-setup.md:60 — A2. Register SailPoint's app in Entra ID"
+      "ServiceNow": "docs/books/guides/snow-sailpoint-vendor-setup.md:177 — Part B: ServiceNow's front door"
+      "SailPoint": "docs/books/guides/snow-sailpoint-vendor-setup.md:50 — Part A: SailPoint sources"
+  docs/books/guides/daily-checks-dashboard-implementation.md:
+    title: "The Daily Checks on One Dashboard: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/daily-checks-dashboard-implementation.md:53 — Dashboards in Azure and Microsoft 365"
+  docs/books/guides/msa-request-pack.md:
+    title: "The Managed Service Account Standard"
+    platforms: ["Microsoft", "ServiceNow", "SailPoint", "CyberArk"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/guides/msa-request-pack.md:165 — New-ADGroup -Name DL-gMSA-Creators"
+      "ServiceNow": "docs/books/guides/msa-request-pack.md:131 — How SailPoint and ServiceNow enforce it"
+      "SailPoint": "docs/books/guides/msa-request-pack.md:545 — SailPoint calling the same rules"
+      "CyberArk": "docs/books/guides/msa-request-pack.md:71 — CyberArk hand-offs"
+    note: "The CyberArk hand-offs section is short."
+  docs/books/guides/platform-host-implementation.md:
+    title: "The Platform Host: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/platform-host-implementation.md:416 — Step 7 (M-007): Azure Arc"
+    note: "Gitea not in the vocabulary."
+  docs/books/guides/ttm-servicenow-sailpoint.md:
+    title: "Ticket-to-Machine on ServiceNow and SailPoint: An Example Implementation Guide"
+    platforms: ["Microsoft", "ServiceNow", "SailPoint"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/ttm-servicenow-sailpoint.md:463 — Connect-MgGraph"
+      "ServiceNow": "docs/books/guides/ttm-servicenow-sailpoint.md:429 — Use the ServiceNow Entra spoke for A0 and A1"
+      "SailPoint": "docs/books/guides/ttm-servicenow-sailpoint.md:324 — Connect Entra ID and Active Directory as SailPoint sources"
+  docs/books/guides/zero-trust-assessment-implementation.md:
+    title: "Zero Trust Assessment: An Implementation Guide"
+    platforms: ["Microsoft", "AWS"]
+    other_clouds: true
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/zero-trust-assessment-implementation.md:343 — Step 4: Connect in the GCC tenant"
+      "AWS": "docs/books/guides/zero-trust-assessment-implementation.md:648 — aws securityhub get-findings"
+    note: "OCI and Google Cloud get one line each."
+  docs/books/b19-developer-workbook/index.md:
+    title: "Book 19 — Building the Attribute-Driven Migration"
+    platforms: ["Microsoft", "GitHub", "Red Hat Ansible"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/b19-developer-workbook/01-the-hr-to-entra-middleware.md:370 — Connect-MgGraph -Scopes Application.ReadWrite.All"
+      "GitHub": "docs/books/b19-developer-workbook/09-drift-pipelines-and-evidence.md:507 — cp drift-pipeline.yml .github/workflows/drift.yml"
+      "Red Hat Ansible": "docs/books/b19-developer-workbook/08-ansible-beside-arc.md:245 — Run Microsoft's role, unchanged, in check mode"
+  docs/project-plans/developer-workbooks/application-modernization/index.md:
+    title: "Building Application Modernization"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/application-modernization/06-the-applications-identity-redirect-uris-and-assignment.md:323 — Connect-MgGraph -TenantId"
+    note: "Oracle Database and Db2 are legacy sources, not OCI or Fusion HCM."
+  docs/project-plans/developer-workbooks/azure-security/index.md:
+    title: "Building Azure Security"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/azure-security/01-the-landing-zone-baseline.md:363 — az cloud set --name AzureCloud"
+  docs/project-plans/developer-workbooks/defender-xdr/index.md:
+    title: "Building Defender XDR"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/defender-xdr/01-access-and-the-graph-read-path.md:323 — Connect-MgGraph -Scopes SecurityIncident"
+  docs/project-plans/developer-workbooks/global-secure-access/index.md:
+    title: "Building Global Secure Access"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/global-secure-access/01-decision-licensing-and-gcc-availability.md:433 — Connect-MgGraph -Environment Global"
+  docs/project-plans/developer-workbooks/help-desk-automation/index.md:
+    title: "Building Help Desk Automation"
+    platforms: ["Microsoft", "ServiceNow", "SailPoint"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/help-desk-automation/01-the-typed-change.md:332 — Connect-MgGraph"
+      "ServiceNow": "docs/project-plans/developer-workbooks/help-desk-automation/04-requests-in-servicenow-and-sailpoint.md:32 — Start with ServiceNow's and SailPoint's documentation"
+      "SailPoint": "docs/project-plans/developer-workbooks/help-desk-automation/04-requests-in-servicenow-and-sailpoint.md:230 — Lab 2: a SailPoint sandbox and a ServiceNow developer instance"
+  docs/project-plans/developer-workbooks/hr-driven-identity/index.md:
+    title: "Building HR-Driven Identity"
+    platforms: ["Microsoft", "Oracle"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/hr-driven-identity/01-the-writer-register-as-code.md:290 — Connect-MgGraph"
+      "Oracle": "docs/project-plans/developer-workbooks/hr-driven-identity/08-deploying-to-test-and-production.md:152 — hcm-pod-host, hcm-integration-user, hcm-assertion-key-name"
+    note: "Oracle Fusion HCM test pod setup appears only in the Ch08 runbook."
+  docs/project-plans/developer-workbooks/information-protection/index.md:
+    title: "Building Information Protection"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/information-protection/05-rights-management-and-message-encryption.md:229 — Connect-ExchangeOnline"
+  docs/project-plans/developer-workbooks/non-person-identity/index.md:
+    title: "Building Non-Person Identity"
+    platforms: ["Microsoft", "AWS", "Oracle", "SailPoint", "GitHub"]
+    other_clouds: true
+    confidence: low
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md:364 — Connect-MgGraph"
+      "AWS": "docs/project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md:292 — aws iam list-roles"
+      "Oracle": "docs/project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md:318 — oci iam dynamic-group list"
+      "SailPoint": "docs/project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md:301 — SailPoint's request and account exports"
+      "GitHub": "docs/project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md:447 — .github/workflows/npi-claims.yml"
+    note: "SailPoint is weaker: Ch12 reads SailPoint exports."
+  docs/project-plans/developer-workbooks/privileged-access/index.md:
+    title: "Building Privileged Access"
+    platforms: ["Microsoft", "GitHub"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md:319 — Connect-MgGraph"
+      "GitHub": "docs/project-plans/developer-workbooks/privileged-access/08-evidence-and-drift.md:175 — workflow/pa-evidence.yml is a sample GitHub Actions workflow"
+    note: "GitHub is a sample Actions workflow with no setup steps."
+  docs/project-plans/developer-workbooks/provider-notices/index.md:
+    title: "Building Provider Notices"
+    platforms: ["Microsoft", "AWS", "Google Cloud", "Oracle", "ServiceNow"]
+    other_clouds: true
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/provider-notices/01-the-notice-record-and-azure-service-health.md:314 — az role assignment create"
+      "AWS": "docs/project-plans/developer-workbooks/provider-notices/04-aws-health.md:274 — aws health describe-events"
+      "Google Cloud": "docs/project-plans/developer-workbooks/provider-notices/05-google-cloud-personalized-service-health.md:247 — gcloud services enable servicehealth.googleapis.com"
+      "Oracle": "docs/project-plans/developer-workbooks/provider-notices/03-oracle-cloud-infrastructure-announcements.md:252 — oci announce announcements list"
+      "ServiceNow": "docs/project-plans/developer-workbooks/provider-notices/06-routing-to-owners-and-ticket-to-machine-tasks.md:289 — Lab 2: a ServiceNow developer instance"
+  docs/project-plans/developer-workbooks/sql-server-identity/index.md:
+    title: "Building SQL Server Identity"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/sql-server-identity/02-the-authentication-audit.md:387 — Invoke-Sqlcmd -ServerInstance"
+  docs/project-plans/developer-workbooks/daily-checks/index.md:
+    title: "Building the Daily Checks Workbook"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/daily-checks/01-the-daily-checks-and-where-each-lives.md:414 — az cloud set --name AzureCloud"
+  docs/project-plans/developer-workbooks/ticket-to-machine/index.md:
+    title: "Building Ticket-to-Machine"
+    platforms: ["Microsoft", "ServiceNow", "SailPoint"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/ticket-to-machine/08-one-writer-per-attribute.md:253 — Export the inbound job's schema"
+      "ServiceNow": "docs/project-plans/developer-workbooks/ticket-to-machine/02-servicenow-client-and-least-privilege.md:196 — Lab 2: a ServiceNow developer instance"
+      "SailPoint": "docs/project-plans/developer-workbooks/ticket-to-machine/03-sailpoint-client-and-scopes.md:195 — Lab 2: a SailPoint sandbox tenant"
+  docs/books/guides/ansible-configuration-automation.md:
+    title: "Ansible for Configuration Automation"
+    platforms: ["Microsoft", "Cisco", "Infoblox", "Red Hat Ansible", "VMware"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/guides/ansible-configuration-automation.md:89 — Arc onboarding at scale"
+      "Cisco": "docs/books/guides/ansible-configuration-automation.md:356 — Cisco IOS facts and Infoblox Grid members"
+      "Infoblox": "docs/books/guides/ansible-configuration-automation.md:150 — Infoblox NIOS"
+      "Red Hat Ansible": "docs/books/guides/ansible-configuration-automation.md:162 — Ansible Automation Platform in a federal setting"
+      "VMware": "docs/books/guides/ansible-configuration-automation.md:148 — vmware.vmware.vms inventory plugin"
+    note: "AWS and Google only in a shared Cloud VMs paragraph."
+  docs/books/guides/attribute-driven-migration.md:
+    title: "Attribute-Driven Migration from Active Directory to Microsoft Entra ID"
+    platforms: ["Microsoft", "Oracle"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/guides/attribute-driven-migration.md:308 — Stage 4: materialize OU subtrees as dynamic groups"
+      "Oracle": "docs/books/guides/attribute-driven-migration.md:236 — Oracle Fusion Cloud HCM has no native Entra connector"
+    note: "Oracle is a design paragraph only."
+  docs/books/guides/charter-sign-off-sheet.md:
+    title: "Charter Sign-Off Sheet"
+    platforms: ["Vendor-neutral"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Vendor-neutral": "docs/books/guides/charter-sign-off-sheet.md:38 — The form"
+  docs/books/guides/dp-consolidation.md:
+    title: "Distribution Point Consolidation: A Decision Guide Before You Fund a Refresh"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/dp-consolidation.md:140 — Windows Update policies and device configuration workloads on Intune"
+  docs/books/guides/effective-meetings.md:
+    title: "Effective Meetings — Purpose, Agenda, Roles, and Follow-Through"
+    platforms: ["Vendor-neutral"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Vendor-neutral": "docs/books/guides/effective-meetings.md:48 — Is a meeting needed at all?"
+  docs/books/guides/brief-authorizing-official.md:
+    title: "For the Authorizing Official: Evidence over Attestation"
+    platforms: ["Vendor-neutral"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Vendor-neutral": "docs/books/guides/brief-authorizing-official.md:29 — The brief"
+  docs/books/guides/brief-chco.md:
+    title: "For the CHCO: HR 2.0 and the Contractor Source"
+    platforms: ["Vendor-neutral"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Vendor-neutral": "docs/books/guides/brief-chco.md:29 — The brief"
+  docs/books/guides/brief-cio.md:
+    title: "For the CIO: The Clocks and the Cost"
+    platforms: ["Vendor-neutral"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Vendor-neutral": "docs/books/guides/brief-cio.md:29 — The brief"
+  docs/books/guides/brief-ciso.md:
+    title: "For the CISO: Leavers and Account Findings"
+    platforms: ["Vendor-neutral"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Vendor-neutral": "docs/books/guides/brief-ciso.md:29 — The brief"
+  docs/books/guides/one-page-ask.md:
+    title: "The One-Page Ask"
+    platforms: ["Vendor-neutral"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Vendor-neutral": "docs/books/guides/one-page-ask.md:43 — The form"
+  docs/training/infoblox-training.md:
+    title: "Infoblox Training and Learning Paths"
+    platforms: ["Infoblox"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Infoblox": "docs/training/infoblox-training.md:31 — NIOS DDI Operations, then NIOS DDI Administration"
+    note: "Course list; Azure and AWS rows only link to Infoblox deployment docs."
+  docs/training/application-modernization/index.md:
+    title: "Learning path: Application Modernization"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/application-modernization/06-the-applications-identity.md:402 — New-MgApplication -DisplayName am-lab-wp4-wp5"
+    note: "Oracle here is the Oracle database as a migration source, not OCI or Fusion HCM."
+  docs/training/azure-security/index.md:
+    title: "Learning path: Azure Security Engineering"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/azure-security/03-the-edge-and-the-egress.md:56 — Unit 2: Azure Firewall and segmentation"
+    note: "Other clouds only in comparison paragraphs."
+  docs/training/attribute-driven-migration/index.md:
+    title: "Learning path: Building the Attribute-Driven Migration"
+    platforms: ["Microsoft", "GitHub", "Red Hat Ansible"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/attribute-driven-migration/03-dynamic-rules-as-code.md:303 — New-MgGroup -DisplayName"
+      "GitHub": "docs/training/attribute-driven-migration/08-drift-and-evidence.md:462 — cp drift-pipeline.yml .github/workflows/drift.yml"
+      "Red Hat Ansible": "docs/training/attribute-driven-migration/06-ansible-beside-arc.md:102 — ansible-playbook --check microsoft_role_check.yml"
+  docs/training/data-platform/index.md:
+    title: "Learning path: Data Platform and SQL Server Identity"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/data-platform/04-entra-logins-and-the-parallel-run.md:45 — CREATE LOGIN FROM EXTERNAL PROVIDER"
+  docs/training/defender-xdr/index.md:
+    title: "Learning path: Defender XDR Engineering and Operations"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/defender-xdr/01-architecture-access-and-onboarding.md:152 — Connect-MgGraph -Scopes SecurityIncident.Read.All"
+  docs/training/dns-dhcp-ipam/index.md:
+    title: "Learning path: DNS, DHCP and IPAM"
+    platforms: ["Microsoft", "AWS", "Oracle"]
+    other_clouds: true
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/dns-dhcp-ipam/02-the-active-directory-dns-departure.md:48 — Unit 1: What AD-integrated DNS actually is"
+      "AWS": "docs/training/dns-dhcp-ipam/04-cloud-private-dns-and-one-address-plan.md:277 — aws ec2 describe-vpcs --region us-gov-west-1"
+      "Oracle": "docs/training/dns-dhcp-ipam/04-cloud-private-dns-and-one-address-plan.md:280 — oci network vcn list"
+    note: "Infoblox only as see-also links."
+  docs/training/global-secure-access/index.md:
+    title: "Learning path: Global Secure Access as the Identity-Aware Network"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/global-secure-access/01-decide-design-and-log-first.md:178 — Connect-MgGraph -Scopes NetworkAccessPolicy"
+    note: "Other clouds named in one paragraph, no procedure."
+  docs/training/help-desk-automation/index.md:
+    title: "Learning path: Help Desk Automation"
+    platforms: ["Microsoft", "ServiceNow", "SailPoint"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/help-desk-automation/01-parameters-travel-commands-dont.md:309 — Connect-MgGraph"
+      "ServiceNow": "docs/training/help-desk-automation/05-the-pipeline-and-the-separate-channel.md:296 — PATCH service-now.com/api/now/table/sc_req_item"
+      "SailPoint": "docs/training/help-desk-automation/04-from-catalog-item-to-approval.md:240 — POST $isc/v3/access-profiles"
+  docs/training/hr-driven-identity/index.md:
+    title: "Learning path: HR-Driven Identity in Microsoft Entra ID"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/hr-driven-identity/01-one-writer-per-state.md:253 — Connect-MgGraph -Scopes Application.ReadWrite.All"
+  docs/training/information-protection/index.md:
+    title: "Learning path: Information Protection with Microsoft Purview"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/information-protection/01-classes-access-and-the-baseline.md:146 — Connect-IPPSSession"
+  path:ms-automation:
+    title: "Learning path: Microsoft Automation"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/ms-automation-arc.md:128 — Unit 3: Resource Graph"
+  docs/training/non-person-identity/index.md:
+    title: "Learning path: Non-Person Identity in Microsoft Entra ID"
+    platforms: ["Microsoft", "AWS", "Oracle", "GitHub"]
+    other_clouds: true
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/non-person-identity/07-federation-and-managed-identities.md:407 — federatedIdentityCredentials"
+      "AWS": "docs/training/non-person-identity/14-workload-identity-across-aws-govcloud-and-oci.md:413 — aws iam list-roles"
+      "Oracle": "docs/training/non-person-identity/14-workload-identity-across-aws-govcloud-and-oci.md:440 — oci iam policy list"
+      "GitHub": "docs/training/non-person-identity/07-federation-and-managed-identities.md:355 — .github/workflows/npi-claims.yml"
+  docs/training/pki/index.md:
+    title: "Learning path: PKI and Certificates"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/training/pki/01-what-ad-cs-holds-up.md:357 — certutil -view -restrict Disposition=20"
+    note: "CyberArk Certificate Manager named as renewal engine, no steps."
+  docs/training/privileged-access/index.md:
+    title: "Learning path: Privileged Access in Microsoft Entra ID and Azure"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/privileged-access/01-privileged-inventory.md:271 — Connect-MgGraph"
+  docs/training/provider-notices/index.md:
+    title: "Learning path: Provider Notices"
+    platforms: ["Microsoft", "AWS", "Google Cloud", "Oracle"]
+    other_clouds: true
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/provider-notices/02-azure-service-health-and-alerts.md:295 — az graph query ServiceHealthResources"
+      "AWS": "docs/training/provider-notices/05-aws-health-and-the-support-plan.md:303 — aws health describe-events"
+      "Google Cloud": "docs/training/provider-notices/06-google-incidents-and-the-maintenance-gap.md:304 — gcloud services enable servicehealth.googleapis.com"
+      "Oracle": "docs/training/provider-notices/04-oci-announcements.md:294 — oci announce announcements list"
+  docs/training/daily-checks-dashboard/index.md:
+    title: "Learning path: The Daily Checks on One Dashboard"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/daily-checks-dashboard/01-one-workbook-one-tab-per-check.md:162 — az cloud set --name AzureCloud"
+  docs/training/network-sd-wan/index.md:
+    title: "Learning path: The SD-WAN Governor and Its Evidence"
+    platforms: ["Cisco"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Cisco": "docs/training/network-sd-wan/01-the-governor-before-the-traffic.md:64 — Unit 3: The Catalyst fabric"
+  docs/training/zero-trust-assessment/index.md:
+    title: "Learning path: The Zero Trust Assessment as Evidence"
+    platforms: ["Microsoft", "AWS"]
+    other_clouds: true
+    confidence: low
+    evidence:
+      "Microsoft": "docs/training/zero-trust-assessment/02-running-the-assessment-safely.md:85 — Connect-ZtAssessment"
+      "AWS": "docs/training/zero-trust-assessment/04-reconcile-re-run-and-keep-the-evidence.md:302 — aws securityhub get-findings"
+    note: "AWS is one optional lab step."
+  docs/training/ticket-to-machine/index.md:
+    title: "Learning path: Ticket-to-Machine on ServiceNow and SailPoint"
+    platforms: ["Microsoft", "ServiceNow", "SailPoint"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/ticket-to-machine/03-one-writer-per-attribute.md:208 — servicePrincipals synchronization/jobs"
+      "ServiceNow": "docs/training/ticket-to-machine/01-the-loop-and-the-typed-task.md:331 — service-now.com/api/now/table"
+      "SailPoint": "docs/training/ticket-to-machine/03-one-writer-per-attribute.md:219 — /v3/sources provisioning-policies"
