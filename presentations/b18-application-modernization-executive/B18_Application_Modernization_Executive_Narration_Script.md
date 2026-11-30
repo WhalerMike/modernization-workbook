@@ -26,7 +26,7 @@ You can't study thousands of applications one by one; the studies would outlive 
 
 ## Slide 7 — One target architecture, and a budget to keep it current
 
-If every project picks its own stack, you trade one legacy problem for hundreds of new ones. So the applications that change land on one reference architecture: Java and Spring Boot services, React front ends, published A P I contracts, and containers. These are the program's choices, not a federal rule, picked for long support and a big labor pool. The catch is that stacks age fast; some frameworks get only about a year of open-source support per release. So approve one target and a way to change it, with the chief architect owning the list and upgrades budgeted as recurring work. How do you get there without a rewrite?
+If every project picks its own stack, you trade one legacy problem for hundreds of new ones. So the applications that change land on one reference architecture: Java and Spring Boot services, React front ends, published A P I contracts, and containers. These are the workbook's recommendations, not a federal rule, picked for long support and a big labor pool. The catch is that stacks age fast; some frameworks get only about a year of open-source support per release. So approve one target and a way to change it, with the chief architect owning the list and upgrades budgeted as recurring work. How do you get there without a rewrite?
 
 ## Slide 8 — Replace in increments behind a stable interface
 

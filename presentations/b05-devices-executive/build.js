@@ -675,7 +675,7 @@ Endpoint engineering makes each go or no-go on measured results; the sponsor set
 
 That's the management plane, not the identity plane. Onboarding doesn't change how the server authenticates users or whether it's domain joined; the target is servers running without a domain join, but the unjoin is planned separately for each workload, after its Kerberos and NTLM dependencies are known.
 
-A connected server is addressable, not yet governed. The day-one baseline attaches three things on the same change: machine configuration to audit the security baseline, Update Manager for patching, and Defender for Servers, where the program uses Plan 2. Onboard with a dedicated service principal that authenticates with a certificate and holds only the onboarding role, and remove the credential when the wave closes. And because extensions run with full privilege, anyone who is Contributor on the resource is effectively the server's administrator.
+A connected server is addressable, not yet governed. The day-one baseline attaches three things on the same change: machine configuration to audit the security baseline, Update Manager for patching, and Defender for Servers, where the workbook recommends Plan 2. Onboard with a dedicated service principal that authenticates with a certificate and holds only the onboarding role, and remove the credential when the wave closes. And because extensions run with full privilege, anyone who is Contributor on the resource is effectively the server's administrator.
 
 Two facts correct common assumptions. Licensing changes the bill most: with Software Assurance, patching, configuration and change tracking come at no extra cost, but only after each server's licensing is attested. And Entra ID sign-in works only on Windows Server 2025 with Desktop Experience, Entra-joins the server, and doesn't bring Conditional Access with it.
 
@@ -740,7 +740,7 @@ The decision on the 2012 hosts can't wait. Server infrastructure acts now, and t
 
 With those values a quality update reaches every online device within about 16 days of release, and an update that breaks the Test or First ring can be paused before it reaches Broad. That pause is an emergency stop, decided by the team running the ring.
 
-Windows Autopatch automates ring management and reporting. For government tenants it's included for GCC customers with Microsoft 365 G3 or G5 GCC. When Autopatch manages a device it maintains the rings itself, and administrators shouldn't add their own. The program's position: use it where licensed, and keep the ring table as the specification Autopatch is configured to.
+Windows Autopatch automates ring management and reporting. For government tenants it's included for GCC customers with Microsoft 365 G3 or G5 GCC. When Autopatch manages a device it maintains the rings itself, and administrators shouldn't add their own. The workbook's recommendation: use it where licensed, and keep the ring table as the specification Autopatch is configured to.
 
 This matters to assessors. NIST's SI-2 asks for security updates within a defined period of release, and that period is the agency's own parameter. The ring deadlines are what sets it, so the assessor reads them. In GCC, update evidence comes from Intune and Autopatch reports, because the Log Analytics–based reporting service doesn't meet GCC requirements.
 

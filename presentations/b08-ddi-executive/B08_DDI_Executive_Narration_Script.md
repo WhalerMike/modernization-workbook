@@ -30,7 +30,7 @@ Every control you buy assumes the query reaches it. Three ordinary things decide
 
 ## Slide 8 — Certificates and tokens fail when names do
 
-A certificate can be valid and unrevoked and still fail, because every check that makes it trustworthy starts with a DNS lookup. If the revocation names live only in Active Directory DNS, a cloud workload can't reach them, and the ticket gets opened as a certificate problem. The same goes for sign-in endpoints and wildcard names. DNSSEC protects the answers themselves. The program's position: sign your external zones always, validate on resolvers you control, and sign internal zones only where it's required. The CISO sets that. And moving a zone somewhere it can't be signed is a risk acceptance, so the authorizing official decides it. Next, addresses.
+A certificate can be valid and unrevoked and still fail, because every check that makes it trustworthy starts with a DNS lookup. If the revocation names live only in Active Directory DNS, a cloud workload can't reach them, and the ticket gets opened as a certificate problem. The same goes for sign-in endpoints and wildcard names. DNSSEC protects the answers themselves. The workbook's recommendation: sign your external zones always, validate on resolvers you control, and sign internal zones only where it's required. The CISO sets that. And moving a zone somewhere it can't be signed is a risk acceptance, so the authorizing official decides it. Next, addresses.
 
 ## Slide 9 — IPAM is the address record of the estate
 
@@ -54,7 +54,7 @@ Here's the matrix in one view. The sponsor and CIO decide the platform and when 
 
 ## Slide 14 — Most record changes need no change board
 
-Most DNS changes don't need a change board. Treat them all alike and you get either a six-week wait for a simple record, or no control at all. So the program uses three classes. Standard changes inside a delegated namespace are approved in advance. Records written by a policy need no approval each time, but the policy itself does. And high-impact changes, like zones, forwarding and wildcards, go to the board. One more point: the account the plane uses to write into each cloud is the most powerful identity in the design, so guard it. The DNS and DDI team adopts the classes before namespaces are delegated. Now, how to migrate.
+Most DNS changes don't need a change board. Treat them all alike and you get either a six-week wait for a simple record, or no control at all. So the workbook recommends three classes. Standard changes inside a delegated namespace are approved in advance. Records written by a policy need no approval each time, but the policy itself does. And high-impact changes, like zones, forwarding and wildcards, go to the board. One more point: the account the plane uses to write into each cloud is the most powerful identity in the design, so guard it. The DNS and DDI team adopts the classes before namespaces are delegated. Now, how to migrate.
 
 ## Slide 15 — Six phases, each closed by its evidence
 

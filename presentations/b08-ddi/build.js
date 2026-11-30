@@ -244,7 +244,7 @@ Third, rogue DHCP. One rogue server handing out its own resolver in option 6 mov
 
 If an agency CRL name exists only in AD DNS, a workload in AWS can't resolve it without a forwarding rule. The revocation check fails, the ticket is opened against PKI, and the root cause can take days to find.
 
-DNSSEC adds origin authentication and integrity, not encryption. The program's position follows NIST: sign external zones and the dot-gov delegations, always. Validate on every agency resolver, with the root trust anchor. And sign internal zones only where the system's authorization requires it; NIST calls internal signing of limited value for most organizations. Validation stays on agency resolvers because Azure DNS and Route 53 sign public zones only, and the default Azure resolver doesn't validate.`,
+DNSSEC adds origin authentication and integrity, not encryption. The workbook's recommendation follows NIST: sign external zones and the dot-gov delegations, always. Validate on every agency resolver, with the root trust anchor. And sign internal zones only where the system's authorization requires it; NIST calls internal signing of limited value for most organizations. Validation stays on agency resolvers because Azure DNS and Route 53 sign public zones only, and the default Azure resolver doesn't validate.`,
   "Book 08, Chapter 06 — DNS Identity, Certificates and DNSSEC.");
 }
 

@@ -57,7 +57,7 @@
   {
     "slide": 12,
     "title": "Microsoft supplies the tools; someone owns the gaps",
-    "say": "Doesn't Microsoft already do this? Microsoft's tools do their individual jobs well: sync, attack detection, policy analysis, tenant baselines, governance. But each one keeps its results in its own portal, and none of them connects the picture. No native tool inventories the OU tree and its delegation, the trusts, DNS, the full Group Policy estate or certificate health. And none keeps one record of the old estate, the new one and the drift between them. So the program uses what Microsoft does well and builds only that missing layer. Every tool already has an owner. The gaps between them don't, unless someone names one. The CISO owns evidence and drift, so the CISO names that owner. Now, how to begin."
+    "say": "Doesn't Microsoft already do this? Microsoft's tools do their individual jobs well: sync, attack detection, policy analysis, tenant baselines, governance. But each one keeps its results in its own portal, and none of them connects the picture. No native tool inventories the OU tree and its delegation, the trusts, DNS, the full Group Policy estate or certificate health. And none keeps one record of the old estate, the new one and the drift between them. So the workbook recommends using what Microsoft does well and building only that missing layer. Every tool already has an owner. The gaps between them don't, unless someone names one. The CISO owns evidence and drift, so the CISO names that owner. Now, how to begin."
   },
   {
     "slide": 13,

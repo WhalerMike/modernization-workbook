@@ -332,7 +332,7 @@ The rubric is program design. Leadership agrees it once and rules on what rule 7
     "React front ends; Node.js only where it fits",
     "OpenAPI contracts first; OCI containers on Kubernetes",
     "Spring Boot: about 13 months of open-source support",
-    "Program's choice: no federal rule names a stack",
+    "A recommendation: no federal rule names a stack",
   ], { x: 6.45, w: 6.3 });
   decision(s, "Approve one target stack and a way to change it, and budget platform upgrades as recurring work",
     "Chief architect owns the list; CIO funds upgrades", "Before the first refactor starts");
@@ -340,7 +340,7 @@ The rubric is program design. Leadership agrees it once and rules on what rule 7
   narrate(s,
 `If each project picks its own language, framework and hosting, the agency ends the decade with as many stacks as it started with, only newer. One reference architecture makes the common choices once, so the platform team, the security team and the authorizing official review one pattern instead of hundreds.
 
-The program's choices, checked October 28, 2026: Java on the current long-term support release, Java 25, with Spring Boot for services; React front ends kept thin, with business rules in services; Node.js only for thin backends-for-frontend, build tooling and event glue, on an LTS release; OpenAPI contracts written before the code; OCI containers on Kubernetes; PostgreSQL or SQL Server for data; secrets from a vault or, better, a workload identity. No federal rule names a stack; an agency with an established alternative, .NET for example, can substitute its own list.
+The workbook's recommendations, checked October 28, 2026: Java on the current long-term support release, Java 25, with Spring Boot for services; React front ends kept thin, with business rules in services; Node.js only for thin backends-for-frontend, build tooling and event glue, on an LTS release; OpenAPI contracts written before the code; OCI containers on Kubernetes; PostgreSQL or SQL Server for data; secrets from a vault or, better, a workload identity. No federal rule names a stack; an agency with an established alternative, .NET for example, can substitute its own list.
 
 The risk is the stack aging. Recent Spring Boot generations have had about thirteen months of open-source support: 3.5 is already outside it, and 4.0 leaves it at the end of 2026. Node.js release lines change this month, and Kubernetes maintains only its three newest minor releases. The approved list has to be maintained, not published once.
 

@@ -375,7 +375,7 @@ Only an authorization verdict, recorded before anything is configured and re-che
     "System owner", "Each reconcile pass; reviewed weekly");
   sources(s, "Sources: NIST SP 800-53 Rev. 5 (CM-8, CM-8(4), CM-8(9)); SP 800-128; ServiceNow CSDM and CMDB Data Manager. Book 15, Chapters 07 and 10. Measures are program design.");
   narrate(s,
-`The CMDB is the inventory every ticket points at, and the program's position on it is short. Discovery and connectors populate the CMDB; the authoritative naming and addressing record governs identity. Where the two disagree, the CMDB is wrong by definition, and the disagreement is itself a finding.
+`The CMDB is the inventory every ticket points at, and the workbook's recommendation on it is short. Discovery and connectors populate the CMDB; the authoritative naming and addressing record governs identity. Where the two disagree, the CMDB is wrong by definition, and the disagreement is itself a finding.
 
 Why not make the CMDB the authority? Because a scanner reports what it found, not what the agency decided should exist. NIST's configuration management guide says even automated inventories need people to enter the owner and the system association, and those human-decided facts are the identity.
 

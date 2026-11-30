@@ -716,7 +716,7 @@ An access policy that exists only as portal clicks can't be diffed, reviewed or 
     [k("Access review definitions"), yes("Yes"), yes("No"), yes("Yes"), yes("No")],
     [k("Lifecycle Workflows"), yes("Yes"), yes("No"), yes("Yes"), yes("No")],
   ], [2.6, 0.9, 1.35, 1.55, 1.2], { y: 1.5, fontSize: 11.5, rowH: [0.55, 0.38, 0.38, 0.38, 0.38, 0.38, 0.38, 0.38, 0.38] });
-  panel(s, "Choice", 8.45, 1.5, 4.3, 3.6, HEX.navyTint, HEX.navy, "The program's choice", [
+  panel(s, "Choice", 8.45, 1.5, 4.3, 3.6, HEX.navyTint, HEX.navy, "The recommendation", [
     "Write: Microsoft365DSC, the one declarative tool covering every class; pin its version",
     "Or Terraform where it covers, with Graph PowerShell for the rest",
     "Detect: the tenant monitor where it covers; a daily comparison for reviews and workflows",
