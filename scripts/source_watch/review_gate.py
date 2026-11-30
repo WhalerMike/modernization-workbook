@@ -61,6 +61,10 @@ CAPTURE_BLOCK = re.compile(r"^( *)<!-- capture:begin[^\n]*-->\n(?:(?!<!-- captur
 # box, and a "Try it" box after a gate's Validate callout), in the same form: navigation generated
 # from the workbook and learning path, not reviewed prose.
 LABS_BLOCK = re.compile(r"^( *)<!-- labs:begin[^\n]*-->\n(?:(?!<!-- labs:begin).)*?^\1<!-- labs:end -->\n\n", re.S | re.M)
+# The setup at the top of a lab, and its closing check, that scripts/generate_labs.py writes from
+# data/lab-setup.yml (the shell, the kit's folder, this run's results folder, Git Bash): the same
+# text on every lab, generated from per-kit data, not reviewed prose. Its kit captures go with it.
+SETUP_BLOCK = re.compile(r"^<!-- lab-setup:begin[^\n]*-->\n(?:(?!<!-- lab-setup:begin).)*?^<!-- lab-setup:end -->\n\n", re.S | re.M)
 # The version and revision history section scripts/generate_revisions.py writes from
 # data/editions.yml, with the blank lines around it: the page as it was without it is the
 # text before plus one blank line plus the text after (see generate_revisions.place).
@@ -87,13 +91,14 @@ def body_sha256(text: str) -> str:
     """sha256 of the body with trailing whitespace on each line and at the end removed,
     so an editor that trims spaces doesn't reopen a review. A generated tour block, between
     its begin and end markers, is left out: the tour build adds and updates it on approved
-    pages, and every other line still counts. So are a generated kit capture, generated lab links, and the generated
+    pages, and every other line still counts. So are a generated kit capture, generated lab links, a generated lab setup, and the generated
     version and revision history section, which each edition rewrites. The edition tag in a
     deck link is read as a fixed token, so a new edition doesn't reopen a review."""
     _, body = split(text)
     body = TOUR_BLOCK.sub("", body)
     body = CAPTURE_BLOCK.sub("", body)
     body = LABS_BLOCK.sub("", body)
+    body = SETUP_BLOCK.sub("", body)
     body = REVISIONS_BLOCK.sub("\n\n", body)
     body = EDITION_LINK.sub("/releases/download/edition/", body)
     lines =[line.rstrip() for line in body.split("\n")]
