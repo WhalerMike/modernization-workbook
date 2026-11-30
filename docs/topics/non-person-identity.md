@@ -41,7 +41,7 @@ For a user account used as a service, or an sMSA, that a workload already runs a
 For the people who request, approve, create, attest and retire managed service accounts.
 
 1. [Module 13: Run the managed service account standard](../training/non-person-identity/13-the-managed-service-account-standard.md): Start here. Who does what, the settings, and the steps from request to retirement.
-2. [The Managed Service Account Standard](../books/guides/msa-request-pack.md#msa-standard): The standard in full, with the rules in force in one table, how SailPoint and ServiceNow enforce them, and the request forms.
+2. [The Managed Service Account Standard](../books/guides/msa-request-pack.md#msa-standard): The standard in full, with the workbook's recommended rules in one table, how SailPoint and ServiceNow enforce them, and the request forms.
 3. [Chapter 12 — The Managed Service Account Standard](../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md): The kit's code that runs the standard's checks, for developers.
 4. [Vendor setup guide, Part D: the managed service account request](../books/guides/snow-sailpoint-vendor-setup.md#part-d): Each SailPoint and ServiceNow screen the request passes through.
 
@@ -89,7 +89,7 @@ The implementation guides, the developer workbook and its code.
 | [Building Non-Person Identity](../project-plans/developer-workbooks/non-person-identity/index.md) | A developer workbook for the Non-Person Identity Modernization project: a code-first companion for the developers who build its register of service accounts, service principals, managed identities and AI agents, the ownership check and… |
 | [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../books/guides/service-account-migration.md) | One service account at a time, from a user account to a gMSA, a dMSA or a Microsoft Entra workload identity; the detail under the implementation guide's Steps 2 and 5. |
 | [Non-Person Identity: Zero Trust, SASE and Other Clouds](../books/guides/non-person-identity-zero-trust-sase.md) | What keeping a service account costs in Zero Trust and SASE terms, against moving the workload to a Microsoft Entra workload identity, including AWS GovCloud (US) and Oracle Cloud. |
-| [The Managed Service Account Standard](../books/guides/msa-request-pack.md) | The standard every gMSA and dMSA follows from request to retirement, with the rules in force in one table, and the forms, CSV template and checker for requesting one. |
+| [The Managed Service Account Standard](../books/guides/msa-request-pack.md) | The workbook's recommended standard for every gMSA and dMSA, from request to retirement, with the workbook's recommended rules in one table, and the forms, CSV template and checker for requesting one. |
 
 : Build {.striped .hover}
 

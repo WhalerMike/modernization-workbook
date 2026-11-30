@@ -1280,7 +1280,7 @@
    "id": "docs/books/guides/msa-request-pack.md",
    "type": "Implementation guide",
    "title": "The Managed Service Account Standard",
-   "description": "How every gMSA and dMSA is requested, approved, created, watched, attested and retired, with the forms, the CSV template and the checker an owner uses to ask for one, and the tags every account carries for its move to Microsoft Entra",
+   "description": "How the workbook recommends every gMSA and dMSA be requested, approved, created, watched, attested and retired, with the forms, the CSV template and the checker an owner uses to ask for one, and the tags every account carries for its…",
    "url": "docs/books/guides/msa-request-pack.html",
    "count": null,
    "unit": "steps",

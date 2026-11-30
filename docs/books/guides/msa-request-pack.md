@@ -1,7 +1,7 @@
 ---
 title: "The Managed Service Account Standard"
-subtitle: "How every gMSA and dMSA is requested, approved, created, watched, attested and retired, with the forms, the CSV template and the checker an owner uses to ask for one, and the tags every account carries for its move to Microsoft Entra"
-description: "The managed service account standard (who does what, its settings in one table of the rules in force, how SailPoint and ServiceNow enforce it, the one-time setup, the steps S1 to S12 and a new gMSA for a new workload) and its request pack: seven Word forms (new account, migration, owner change, retirement, the SailPoint approver checklist, the ServiceNow change template and a change to an existing account), a CSV template with twelve fictional worked examples, Test-MsaRequest.ps1, which runs Chapter 12's request check before submission and writes each account's AD description tags and the Entra tags it will carry, and Get-MsaNameSuggestion.ps1, which builds every name the standard sets from a system's fields. Download it at work; nothing comes back."
+subtitle: "How the workbook recommends every gMSA and dMSA be requested, approved, created, watched, attested and retired, with the forms, the CSV template and the checker an owner uses to ask for one, and the tags every account carries for its move to Microsoft Entra"
+description: "The managed service account standard (who does what, its settings in one table of the workbook's recommended rules, how SailPoint and ServiceNow enforce it, the one-time setup, the steps S1 to S12 and a new gMSA for a new workload) and its request pack: seven Word forms (new account, migration, owner change, retirement, the SailPoint approver checklist, the ServiceNow change template and a change to an existing account), a CSV template with twelve fictional worked examples, Test-MsaRequest.ps1, which runs Chapter 12's request check before submission and writes each account's AD description tags and the Entra tags it will carry, and Get-MsaNameSuggestion.ps1, which builds every name the standard sets from a system's fields. Download it at work; nothing comes back."
 doc-type: workbook-guide
 audience: [Technical, Customer]
 family: guides
@@ -22,21 +22,21 @@ last-reviewed: 2026-11-29
 
 ::: {.callout-note}
 ## In this guide
-First the standard every managed service account follows from request to retirement: who does what, the settings as one table of the rules in force, how SailPoint and ServiceNow enforce them, the one-time setup in a forest, the steps S1 to S12, and a new gMSA for a new workload. Then the request pack that puts it to work: what the pack holds and the one-way split between this public workbook and your agency. Which form to use when, how a request moves through SailPoint and ServiceNow, and who runs each kind of change. How to fill in and check the CSV. The tags every account carries, in AD now and in Entra later, and how its name lines up with Entra's. How the name suggester builds the names, and how SailPoint's form and workflow can call the same rules. Then how to use Copilot, and what couldn't be verified.
+First the workbook's recommended standard for every managed service account, from request to retirement: who does what, the settings as one table of the workbook's recommended rules, how SailPoint and ServiceNow enforce them, the one-time setup in a forest, the steps S1 to S12, and a new gMSA for a new workload. Then the request pack that puts it to work: what the pack holds and the one-way split between this public workbook and your agency. Which form to use when, how a request moves through SailPoint and ServiceNow, and who runs each kind of change. How to fill in and check the CSV. The tags every account carries, in AD now and in Entra later, and how its name lines up with Entra's. How the name suggester builds the names, and how SailPoint's form and workflow can call the same rules. Then how to use Copilot, and what couldn't be verified.
 :::
 
 ::: {.callout-important}
 ## A recommended design, with fictional examples
 The rules are the [managed service account standard](#msa-standard) below, the workbook's recommended standard, with the reasons and options for each rule in [WD-159 to WD-189](../../about/decision-register.md#wd-159). Moving one existing account to a gMSA or dMSA is the [service accounts guide](service-account-migration.md)'s job; this page is every account after that. They are the workbook's recommendations, not federal requirements: an agency adopts them, or changes them, as its own, and the [decision papers](#decision-paper) put the main ones to its working group. Every example in the pack is invented and set at contoso.example.
 
-Each section below starts with its status. **Workbook standard**: the workbook owner has decided it as the workbook's recommendation, under the decision named. **For the agency to decide**: material for the agency's own approval. **Example only**: invented, to show the shape. **On hold**, **not yet tested** and **open**: what the workbook can't yet confirm.
+Each section below starts with its status. **Workbook recommendation**: what the workbook recommends to an agency, under the decision named, which gives the reasons and options; the agency decides. **For the agency to decide**: material for the agency's own approval. **Example only**: invented, to show the shape. **On hold**, **not yet tested** and **open**: what the workbook can't yet confirm.
 
 *Managed service account* here means a group managed service account (gMSA) or a Windows Server 2025 delegated managed service account (dMSA), never Microsoft's older standalone managed service account, which this workbook calls an *sMSA*.
 :::
 
 ## The managed service account standard {#msa-standard}
 
-**Status: workbook standard** ([WD-159 to WD-189](../../about/decision-register.md#wd-159)). The commands use the service accounts guide's placeholders, such as `<service-account-ou>` and `<tier0-service-account-ou>`: [replace them once, everywhere](service-account-migration.md#placeholders).
+**Status: workbook recommendation** ([WD-159 to WD-189](../../about/decision-register.md#wd-159)). The commands use the service accounts guide's placeholders, such as `<service-account-ou>` and `<tier0-service-account-ou>`: [replace them once, everywhere](service-account-migration.md#placeholders).
 
 The migrations below move one account. This section is the standard every managed service account follows from request to retirement, so that each one is asked for, approved, created, watched, attested and retired the same way, with the same evidence. It's the workbook's recommended standard *(design guidance)*, with the reasons and options for each rule in [WD-159 to WD-170](../../about/decision-register.md#wd-159). An agency adopts it, or changes it, as its own; the request pack's [decision papers](#decision-paper) put its main settings to the agency's working group. The products' facts are footnoted. The scripted version is the Non-Person Identity developer workbook's [Chapter 12](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md), with [Chapter 06](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md)'s write path. *Managed service account* here means a group managed service account (gMSA) or a Windows Server 2025 delegated managed service account (dMSA). Microsoft also writes "MSA" for the older standalone managed service account; this workbook calls that an *sMSA*, and the [decision path](service-account-migration.md#decision-path) replaces one with a gMSA.
 
@@ -78,7 +78,7 @@ A gMSA or dMSA is never onboarded in CyberArk; [CyberArk across the migration](s
 
 ### The standard's settings {#msa-standard-settings}
 
-This is the one table of the rules in force, with every amendment folded in: where a later decision changed an earlier one, the row says what holds now and cites both. The [decision register](../../about/decision-register.md#wd-159) keeps each decision's history, options and reasons.
+This is the one table of the workbook's recommended rules as they stand now, with every amendment folded in: where a later decision changed an earlier one, the row gives the current recommendation and cites both. They are recommendations to an agency, which adopts or changes each one as its own. The [decision register](../../about/decision-register.md#wd-159) keeps each decision's history, options and reasons.
 
 | Setting | The standard | Source |
 |---|---|---|
@@ -322,7 +322,7 @@ The learning path's [Module 15](../../training/non-person-identity/15-your-first
 
 ## Which form, and where it goes
 
-**Status: workbook standard** ([WD-162](../../about/decision-register.md#wd-162), [WD-163](../../about/decision-register.md#wd-163)).
+**Status: workbook recommendation** ([WD-162](../../about/decision-register.md#wd-162), [WD-163](../../about/decision-register.md#wd-163)).
 
 | You want to | Form | Then |
 |---|---|---|
@@ -338,7 +338,7 @@ The learning path's [Module 15](../../training/non-person-identity/15-your-first
 
 ### Changes, and who runs each {#changes}
 
-**Status: workbook standard** ([WD-185](../../about/decision-register.md#wd-185)).
+**Status: workbook recommendation** ([WD-185](../../about/decision-register.md#wd-185)).
 
 A change request changes one thing on an account that already exists. Its CSV row is the account as it will be after the change: `Hosts` and `Spns` are the full lists after it, and `ChangeItems` names what's added or removed. Chapter 12 checks it, and [Chapter 06](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#a-change-to-an-existing-account)'s `New-NpiKrbChangePlan` reads the account in AD, refuses a request that doesn't match it, and plans the change under the same rule as every other write: a reviewer approves the plan's SHA-256, and the write carries the SailPoint request and the ServiceNow change *(design guidance)*.
 
@@ -357,7 +357,7 @@ For a gMSA, the pipeline's own gMSA, `gmsa-msapipe`, sends these writes from the
 
 ## Fill in and check a request
 
-**Status: workbook standard** ([WD-173](../../about/decision-register.md#wd-173)); the example rows are **example only**.
+**Status: workbook recommendation** ([WD-173](../../about/decision-register.md#wd-173)); the example rows are **example only**.
 
 1. Copy `request_template.csv` and add one row per request. The column list and the rules are in `copilot-prompts.md`; the twelve rows in `examples.csv` show a new IIS application pool, a payroll service with an SPN, a SQL Server engine and Agent pair with role suffixes, a dMSA migration, and one change of each type to those accounts.
 2. Copy `standard.json` and put your domain and OUs in it.
@@ -392,7 +392,7 @@ The checker runs [Chapter 12](../../project-plans/developer-workbooks/non-person
 
 ## Tags: one set, from AD to Entra {#tags}
 
-**Status: workbook standard** ([WD-175](../../about/decision-register.md#wd-175)); the Entra side is **on hold** until custom security attributes are confirmed in GCC ([WD-176](../../about/decision-register.md#wd-176)).
+**Status: workbook recommendation** ([WD-175](../../about/decision-register.md#wd-175)); the Entra side is **on hold** until custom security attributes are confirmed in GCC ([WD-176](../../about/decision-register.md#wd-176)).
 
 Every account carries the same seven tags, from the day it's created to the day it moves to Entra ([WD-175](../../about/decision-register.md#wd-175)):
 
@@ -453,7 +453,7 @@ The [Non-Person Identity guide's Step 1f](non-person-identity-implementation.md#
 
 ## Names that line up with Entra {#names}
 
-**Status: workbook standard** ([WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173), [WD-175](../../about/decision-register.md#wd-175)).
+**Status: workbook recommendation** ([WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173), [WD-175](../../about/decision-register.md#wd-175)).
 
 Entra has no naming policy for app registrations, service principals or managed identities: its naming policy covers Microsoft 365 groups ([Book 04, Chapter 09](../b04-access/09-access-governance.md#microsoft-365-group-naming-policy)). Learn's governance page for Entra service accounts says to create a naming convention so they can be searched, sorted and filtered.[^mrp-govern] Azure's Cloud Adoption Framework names a user-assigned managed identity `id-<app>-<environment>-<region>-<###>`, and says to put only what stays constant in a name and the rest in tags.[^mrp-caf]
 
@@ -471,7 +471,7 @@ The AD name doesn't carry the environment or the region: 15 characters leave no 
 
 ## Suggest the names {#names-suggester}
 
-**Status: workbook standard**: the suggester applies [WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173).
+**Status: workbook recommendation**: the suggester applies [WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173).
 
 `Get-MsaNameSuggestion.ps1` builds every name the standard sets for an account from a system's fields, so an owner doesn't have to know the rules to get them right: the account ([WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173)), its DNS host name, its retriever group ([WD-160](../../about/decision-register.md#wd-160)), the SPNs for its hosts and service classes, the Entra managed identity it will move to and its seven tags ([WD-175](../../about/decision-register.md#wd-175)). It runs in Windows PowerShell 5.1 and PowerShell 7 and prints the same text in both. It reads nothing but its parameters and `standard.json`, unless you add `-CheckForest`.
 
@@ -544,7 +544,7 @@ Forest           2 clash(es)
 
 ### SailPoint calling the same rules {#sailpoint-rules}
 
-**Status: workbook standard** ([WD-174](../../about/decision-register.md#wd-174)); **not yet tested** in a SailPoint tenant.
+**Status: workbook recommendation** ([WD-174](../../about/decision-register.md#wd-174)); **not yet tested** in a SailPoint tenant.
 
 SailPoint can't run the suggester itself, but it can apply the same rules at the two points [WD-174](../../about/decision-register.md#wd-174) sets, so the form, the workflow and the owner's own check agree *(design guidance)*:
 
