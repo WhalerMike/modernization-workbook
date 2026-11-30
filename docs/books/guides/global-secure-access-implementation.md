@@ -633,7 +633,7 @@ Three points are particular to SQL Server:
 ## Assessment mapping: Step 6
 - **Microsoft Zero Trust pillar:** Networks
 - **CISA ZTMM pillar:** Networks (Network Traffic Management, as Learn's CISA networks-pillar page maps Private Access)
-- **Depends on:** Conditional Access and device compliance ([Book 04](../b04-access/index.md), [Book 05](../b05-devices/index.md)); connectors on the program's server standard
+- **Depends on:** Conditional Access and device compliance ([Book 04](../b04-access/index.md), [Book 05](../b05-devices/index.md)); connectors on the recommended server standard
 - **Attack chain interrupted:** a compromised user or device moving laterally across a VPN address pool (Lateral Movement, Discovery)
 :::
 

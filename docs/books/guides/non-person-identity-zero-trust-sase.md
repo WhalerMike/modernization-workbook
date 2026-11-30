@@ -100,7 +100,7 @@ Moving a service account or its SPN to Entra changes which certificates exist. E
 
 ## NTLM {#ntlm}
 
-The program's NTLM backstop is April 1, 2027, its own date rather than an external deadline ([WD-027](../../about/decision-register.md#wd-027); [Book 06](../b06-data-platform/index.md)). It applies to service accounts too: after that date, an account kept in AD (`Keep` or `KeepKerberos`) authenticates with Kerberos only, never NTLM, and its end date still follows WD-165. Microsoft's own position is that NTLM "is still supported" and Kerberos "is the preferred authentication method".[^zt-ntlm] An SPN that's missing or on the wrong account is the usual way a service falls back to NTLM without anyone choosing it ([SPNs and service accounts](service-account-migration.md#spns)).
+The workbook recommends April 1, 2027 as the NTLM backstop, a planning date of its own rather than an external deadline, because no federal notice sets one ([WD-027](../../about/decision-register.md#wd-027); [Book 06](../b06-data-platform/index.md)); the agency sets its own date. It applies to service accounts too: after that date, an account kept in AD (`Keep` or `KeepKerberos`) authenticates with Kerberos only, never NTLM, and its end date still follows WD-165. Microsoft's own position is that NTLM "is still supported" and Kerberos "is the preferred authentication method".[^zt-ntlm] An SPN that's missing or on the wrong account is the usual way a service falls back to NTLM without anyone choosing it ([SPNs and service accounts](service-account-migration.md#spns)).
 
 ## Should agencies extend Microsoft Entra ID across clouds? {#extend-entra}
 
