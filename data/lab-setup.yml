@@ -30,6 +30,8 @@
 #   folders    true: the lab uses more than one `examples` folder
 #   close_note in the closing check, what stays where (default: the kit's folder is as you unzipped it,
 #              and this run's results stay in `$Run`)
+#   close_tests true: the lab ends on its Pester run, so the closing check opens with its expected result
+#              (`FailedCount` 0)
 kits:
   app-modernization:
     folder: app-modernization
@@ -202,14 +204,17 @@ labs:
       run: daily-checks-01
       data: This lab reads the kit's own files and nothing in them depends on the date, so every run's output matches this page.
       close_note: this lab writes nothing into the kit's folder
+      close_tests: true
   docs/project-plans/developer-workbooks/daily-checks/02-the-workbook-template-and-its-validator.md:
     1:
       kit: daily-checks-workbook-code/daily-checks-workbook
       run: daily-checks-02
+      close_tests: true
   docs/project-plans/developer-workbooks/daily-checks/03-what-each-tab-would-show.md:
     1:
       kit: daily-checks-workbook-code/daily-checks-workbook
       run: daily-checks-03
+      close_tests: true
   docs/project-plans/developer-workbooks/defender-xdr/01-access-and-the-graph-read-path.md:
     1:
       kit: defender-xdr-code/defender-xdr
@@ -311,60 +316,70 @@ labs:
       kit: information-protection-code/information-protection
       run: information-protection-09
       data: 'This lab writes nothing in it: the tests work in Pester''s own temporary drive, so the folder records only that you ran the lab.'
+      close_note: the kit's folder is as you unzipped it
   docs/project-plans/developer-workbooks/sql-server-identity/01-the-estate-and-the-consolidation-gate.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: sql-server-identity-01
       maximize: false
       unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+      close_tests: true
   docs/project-plans/developer-workbooks/sql-server-identity/02-the-authentication-audit.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: sql-server-identity-02
       maximize: false
       unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+      close_tests: true
   docs/project-plans/developer-workbooks/sql-server-identity/03-arc-and-the-engines-identity.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: sql-server-identity-03
       maximize: false
       unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+      close_tests: true
   docs/project-plans/developer-workbooks/sql-server-identity/04-entra-logins-and-the-parallel-run.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: sql-server-identity-04
       maximize: false
       unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+      close_tests: true
   docs/project-plans/developer-workbooks/sql-server-identity/05-groups-roles-and-the-perimeter.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: sql-server-identity-05
       maximize: false
       unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+      close_tests: true
   docs/project-plans/developer-workbooks/sql-server-identity/06-ntlm-and-the-spns.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: sql-server-identity-06
       maximize: false
       unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+      close_tests: true
   docs/project-plans/developer-workbooks/sql-server-identity/07-the-application-chain.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: sql-server-identity-07
       maximize: false
       unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+      close_tests: true
   docs/project-plans/developer-workbooks/sql-server-identity/08-ad-cs-dependencies.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: sql-server-identity-08
       maximize: false
       unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+      close_tests: true
   docs/project-plans/developer-workbooks/sql-server-identity/09-closure-drift-and-evidence.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: sql-server-identity-09
       maximize: false
       unzipped: '`sql-server-identity-code.zip` under the learning path''s'
+      close_tests: true
   docs/training/application-modernization/01-the-contract-and-the-schema.md:
     1:
       kit: app-modernization
@@ -372,6 +387,7 @@ labs:
       also: ', the Maven commands included'
       data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
       after: Maven still writes its build and its test reports to `service/target` in the kit's folder, as every Maven build does; each run replaces them.
+      close_note: this run's results stay in `$Run`, and the kit's folder holds only Maven's `service/target`, which the next run replaces
   docs/training/application-modernization/02-moving-the-data.md:
     1:
       kit: app-modernization
@@ -379,6 +395,7 @@ labs:
       also: ', the Maven command included'
       data: The data's date is the fixtures' and `-AsOf`, which stay the same, so every run's results match this page.
       after: Maven still writes its build and its test reports to `migration/target` in the kit's folder, as every Maven build does; each run replaces them.
+      close_note: this run's results stay in `$Run`, and the kit's folder holds only Maven's `migration/target`, which the next run replaces
   docs/training/application-modernization/03-proving-the-move.md:
     1:
       kit: app-modernization
@@ -386,6 +403,7 @@ labs:
       also: ', the Maven command included'
       data: The data's date is the fixtures' and `-AsOf`, which stay the same, so every run's results match this page.
       after: Maven still writes its build and its test reports to `migration/target` in the kit's folder, as every Maven build does; each run replaces them.
+      close_note: this run's results stay in `$Run`, and the kit's folder holds only Maven's `migration/target`, which the next run replaces
   docs/training/application-modernization/04-an-agent-that-only-proposes.md:
     1:
       kit: app-modernization
@@ -393,6 +411,7 @@ labs:
       also: ', the Maven command included'
       data: The data's date is the fixtures' and `-AsOf`, which stay the same, so every run's results match this page.
       after: Maven still writes its build and its test reports to `service/target` in the kit's folder, as every Maven build does; each run replaces them.
+      close_note: this run's results stay in `$Run`, and the kit's folder holds only Maven's `service/target`, which the next run replaces
   docs/training/application-modernization/05-the-front-end-and-section-508.md:
     1:
       kit: app-modernization
@@ -400,6 +419,7 @@ labs:
       also: ', the `npm` and `npx` commands included'
       data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
       after: '`npm ci` still installs the packages in `web/node_modules` in the kit''s folder, where the tests and the build need them; each run replaces them.'
+      close_note: this run's results stay in `$Run`, and the kit's folder holds only `web/node_modules`, which the next `npm ci` replaces
   docs/training/application-modernization/06-the-applications-identity.md:
     1:
       kit: app-modernization
@@ -430,12 +450,14 @@ labs:
       kit: attribute-driven-migration-code/validation-kit
       run: attribute-driven-migration-02-a-validation-kit-check
       data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+      close_note: step 7 put the check back as you unzipped it, and this run's results stay in `$Run`
   docs/training/attribute-driven-migration/03-dynamic-rules-as-code.md:
     1:
       kit: attribute-driven-migration-code/dynamic-rules
       run: attribute-driven-migration-03-dynamic-rules-as-code
       data: The rules and the population fixture stay the same, so every run's results match this page.
       gitbash_note: Steps 3 and 4 also need Git for Windows (`git --version` prints its version).
+      close_note: the kit's folder is as you unzipped it, and this run's results, its copy of the rules and its git history stay in `$Run`
   docs/training/attribute-driven-migration/04-group-policy-as-code.md:
     1:
       kit: attribute-driven-migration-code/group-policy-as-code
@@ -449,6 +471,7 @@ labs:
       run: attribute-driven-migration-05-machine-configuration
       also: ' on Windows'
       data: The configuration and the registry don't change, so every run's checks match this page.
+      close_note: the kit's folder is as you unzipped it, and this run's modules, packages and builds stay in `$Run`
   docs/training/attribute-driven-migration/07-lifecycle-workflows-extensions.md:
     1:
       kit: attribute-driven-migration-code/lifecycle-extensions
@@ -467,6 +490,7 @@ labs:
       kit: attribute-driven-migration-code/drift-pipeline
       run: attribute-driven-migration-09-deploying-to-test-and-production
       data: The fixtures keep their own dates.
+      close_note: the kit's folder is as you unzipped it, and this run's settings and evidence stay in `$Run`
   docs/training/attribute-driven-migration/10-proving-ad-is-retired.md:
     1:
       kit: attribute-driven-migration-code/ad-retirement-evidence
@@ -519,6 +543,7 @@ labs:
       run: dns-dhcp-ipam-01-read-the-naming-plane
       ps7: PowerShell 7 runs the same commands and prints the same results, but with fewer blank lines between them than the output shown here.
       data: The data's date is the fixtures', November 20, 2026, which stays the same, so every run's output matches this page.
+      close_note: this lab only reads the kit's files, so the kit's folder is as you unzipped it, and `$Run` stays empty
   docs/training/dns-dhcp-ipam/02-the-active-directory-dns-departure.md:
     1:
       kit: start-kit
@@ -560,18 +585,22 @@ labs:
     1:
       kit: help-desk-automation
       run: help-desk-automation-02-consent-requests-and-the-approver
+      close_note: this run's results stay in `$Run`
   docs/training/help-desk-automation/03-the-morning-checks-on-a-schedule.md:
     1:
       kit: help-desk-automation
       run: help-desk-automation-03-the-morning-checks-on-a-schedule
+      close_note: this run's results stay in `$Run`
   docs/training/help-desk-automation/05-the-pipeline-and-the-separate-channel.md:
     1:
       kit: help-desk-automation
       run: help-desk-automation-05-the-pipeline-and-the-separate-channel
+      close_note: this run's results stay in `$Run`
   docs/training/help-desk-automation/06-deploying-to-test-and-production.md:
     1:
       kit: help-desk-automation
       run: help-desk-automation-06-deploying-to-test-and-production
+      close_note: this run's results stay in `$Run`
   docs/training/hr-driven-identity/01-one-writer-per-state.md:
     1:
       kit: hr-driven-identity-code/hr-lifecycle
@@ -631,6 +660,7 @@ labs:
       run: ms-automation-intune
       code: docs/training/ms-automation-intune.md#get-the-code
       gitbash: Go to the folder with {cd}, make the run folder with {mkrun}, and Steps 1 to 5 run there with `tee` in place of `Tee-Object`; Step 6 and the run listing in Step 7 need PowerShell 7 (type `pwsh` to start it).
+      close_note: the kit's folder is as you unzipped it, and this run's reports stay in `$Run`
   docs/training/network-sd-wan/01-the-governor-before-the-traffic.md:
     1:
       kit: cisco-sdwan
@@ -688,6 +718,7 @@ labs:
       kit: non-person-identity-code/non-person-identity
       run: non-person-identity-10-drift-and-evidence
       folders: true
+      close_note: the kit's folders are as you unzipped them, and this run's results stay in `$Run`
   docs/training/non-person-identity/11-deploying-to-test-and-production.md:
     1:
       kit: non-person-identity-code/non-person-identity
@@ -794,6 +825,7 @@ labs:
       flow: ': later steps use variables set in earlier ones'
       note: Steps 1 to 4 run in the kit's `privileged-access` folder; steps 5 to 10 run in the `drift-pipeline` folder beside it, with Python 3.10 or later, pytest and PyYAML; step 11 runs in both.
       folders: true
+      close_note: the kit's folders are as you unzipped them, and this run's results stay in `$Run`
   docs/training/provider-notices/01-why-provider-notices-go-unread.md:
     1:
       kit: provider-notices-code/provider-notices
