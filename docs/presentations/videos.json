@@ -6452,111 +6452,111 @@
     "The decision table: seven rules, first match wins"
    ],
    [
-    267,
+    273,
     "Owner review, the decision record and calibration"
    ],
    [
-    306,
+    311,
     "Module 2: The target architecture and the data"
    ],
    [
-    332,
-    "One target: the layers and the program's choices"
+    337,
+    "One target: the layers and the recommended choices"
    ],
    [
-    370,
+    376,
     "Support windows: build the upgrade cadence in"
    ],
    [
-    409,
+    415,
     "Contracts first, thin layers, configuration from outside"
    ],
    [
-    447,
+    453,
     "The strangler fig, and the NIST security references"
    ],
    [
-    485,
+    490,
     "Moving the data: convert, move, prove, then cut over"
    ],
    [
-    521,
+    526,
     "Schema conversion: the dangerous conversions succeed"
    ],
    [
-    558,
+    564,
     "The conversion tools as of October 2026"
    ],
    [
-    596,
+    602,
     "Proving nothing was lost: three checks, three blind spots"
    ],
    [
-    633,
+    638,
     "Cut-over and coexistence: one writer per table"
    ],
    [
-    670,
+    675,
     "Module 3: AI, compliance and governance"
    ],
    [
-    692,
+    698,
     "Where AI fits, behind one provider-neutral interface"
    ],
    [
-    730,
+    736,
     "Agent guardrails: read, propose, never write"
    ],
    [
-    769,
+    774,
     "Compliance by design: controls across the life cycle"
    ],
    [
-    808,
+    814,
     "Secure development, privacy, data and records"
    ],
    [
-    846,
+    851,
     "The architecture review board: one decider each"
    ],
    [
-    885,
+    890,
     "Four gates, and the evidence each one leaves"
    ],
    [
-    922,
+    928,
     "Module 4: Reference implementation, frameworks, waves"
    ],
    [
-    945,
+    951,
     "The reference implementation: one application in miniature"
    ],
    [
-    984,
+    990,
     "What the code shows: contract, three checks, guardrails"
    ],
    [
-    1020,
+    1026,
     "What was verified on October 28, 2026, and what wasn't"
    ],
    [
-    1059,
+    1064,
     "TOGAF: the ADM phases, and the chapters that do them"
    ],
    [
-    1098,
+    1104,
     "Zachman: the cells filled, and the gaps that show"
    ],
    [
-    1132,
+    1138,
     "The waves on the program's phases and gates"
    ],
    [
-    1170,
+    1176,
     "Move groups, the factory, metrics and funding"
    ],
    [
-    1209,
+    1215,
     "Decisions, owners, and what to start on Monday"
    ]
   ],
@@ -7483,11 +7483,11 @@
     "Versions, and authorization status as published"
    ],
    [
-    494,
+    493,
     "FIPS mode and baseline content: what's published"
    ],
    [
-    553,
+    552,
     "Where the controller can run"
    ],
    [
@@ -7495,55 +7495,55 @@
     "Sign-in, logging and content: the controls to set"
    ],
    [
-    642,
+    641,
     "The controller is a non-person identity"
    ],
    [
-    683,
+    681,
     "Module 3: Evidence and dangers"
    ],
    [
-    706,
+    704,
     "Evidence for CM-2, CM-3, CM-6, CM-7 and CM-8"
    ],
    [
-    747,
+    745,
     "Audit, privilege, supply chain, and the evidence store"
    ],
    [
-    783,
+    780,
     "Dangers: blast radius, inventory drift, credential sprawl"
    ],
    [
-    829,
+    827,
     "Dangers: two tools, Galaxy content, root and idempotence"
    ],
    [
-    872,
+    870,
     "Module 4: Adoption and the example playbooks"
    ],
    [
-    896,
+    893,
     "A phased path: read-only first, enforcement later"
    ],
    [
-    939,
+    936,
     "The CMDB-driven inventory: groups from attributes"
    ],
    [
-    979,
+    977,
     "Four example playbooks, and what each one proves"
    ],
    [
-    1021,
+    1018,
     "How the examples are tested, and what they don't prove"
    ],
    [
-    1060,
+    1058,
     "The adoption checklist, area by area"
    ],
    [
-    1096,
+    1093,
     "Decisions, owners, and where to start"
    ]
   ],
@@ -7665,63 +7665,63 @@
     "Defender XDR: from a license to a defended endpoint"
    ],
    [
-    53,
+    51,
     "Why this matters: a license is not a defended endpoint"
    ],
    [
-    110,
+    105,
     "Two boundaries, one control plane per setting"
    ],
    [
-    171,
+    162,
     "GCC: what's there and what Learn doesn't say"
    ],
    [
-    230,
+    218,
     "The ten gates on one page"
    ],
    [
-    298,
+    281,
     "Who does what: roles through PIM and the RACI"
    ],
    [
-    364,
+    344,
     "Gate 1: activate the roles, then read in the right cloud"
    ],
    [
-    422,
+    399,
     "Gate 2: prove the sensor is on and healthy everywhere"
    ],
    [
-    485,
+    458,
     "Gate 3: prevention goes through audit before it blocks"
    ],
    [
-    545,
+    516,
     "Gate 4: Attack Surface Reduction: audit, warn, block"
    ],
    [
-    608,
+    574,
     "Gate 5: exposure management without Exposure Management"
    ],
    [
-    671,
+    635,
     "Gate 6: one incident queue and a severity table"
    ],
    [
-    737,
+    696,
     "Gate 7: detections as code, tested before they're enabled"
    ],
    [
-    801,
+    757,
     "Gates 8 and 9: correlate the signals, bound the automation"
    ],
    [
-    868,
+    820,
     "Gate 10: measure protected coverage, not settings"
    ],
    [
-    932,
+    879,
     "Dangers, open questions and where to go next"
    ]
   ],
@@ -13241,63 +13241,63 @@
     "Which cloud: the Graph host, licenses and the trial"
    ],
    [
-    114,
+    112,
     "What Learn gives: a preference order and two tables"
    ],
    [
-    158,
+    156,
     "What Learn's tables miss: dMSA, retire, the facts"
    ],
    [
-    194,
+    192,
     "What they miss: federation, coverage, a record"
    ],
    [
-    232,
+    230,
     "The code and the inputs it reads"
    ],
    [
-    273,
+    271,
     "The proposal: scope first, then the matrix rows"
    ],
    [
-    311,
+    309,
     "The decision check: nine rules, NPI-MAT-01 to -09"
    ],
    [
-    352,
+    350,
     "Waves and their rollback (NP2.2)"
    ],
    [
-    388,
+    386,
     "The Workload ID Premium scope (D-NP4) and Gate 2"
    ],
    [
-    427,
+    425,
     "Who proposes, decides, approves, and what it reads"
    ],
    [
-    462,
+    460,
     "Lab 1: Learn's tables, then the matrix run"
    ],
    [
-    499,
+    497,
     "Lab 1: reading the proposals and the findings"
    ],
    [
-    536,
+    534,
     "Lab 1: the waves, the D-NP4 scope, the tests"
    ],
    [
-    571,
+    569,
     "Lab 2: a test tenant, read only"
    ],
    [
-    606,
+    604,
     "Dangers, and the guard for each"
    ],
    [
-    644,
+    642,
     "Done when: the chapter's checklist"
    ]
   ],
@@ -14383,55 +14383,55 @@
     "Which cloud: Graph host, alert subscription, methods"
    ],
    [
-    111,
+    109,
     "Microsoft's standard for emergency access accounts"
    ],
    [
-    146,
+    145,
     "Learn's sample alert, pinned and run offline"
    ],
    [
-    182,
+    180,
     "What the sample misses, and what the code adds"
    ],
    [
-    217,
+    216,
     "The code: four commands and two input files"
    ],
    [
-    254,
+    252,
     "The check: ten rules, PA-EA-01 to PA-EA-10"
    ],
    [
-    291,
+    290,
     "Every enforced policy, and where the sources differ"
    ],
    [
-    331,
+    330,
     "The alert: three legs and a reviewed template"
    ],
    [
-    372,
+    370,
     "Who builds it, who runs it, what it may read"
    ],
    [
-    406,
+    405,
     "Lab 1: run Learn's queries and the check offline"
    ],
    [
-    441,
+    439,
     "Lab 1: reading the findings and the guards"
    ],
    [
-    479,
+    477,
     "Lab 2: a test tenant, a real query, a drill"
    ],
    [
-    514,
+    513,
     "Dangers, and the guard for each"
    ],
    [
-    551,
+    549,
     "Done when: the chapter's checklist"
    ]
   ],

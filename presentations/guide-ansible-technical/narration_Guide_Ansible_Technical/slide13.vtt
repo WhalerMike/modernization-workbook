@@ -1,53 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.725
+00:00:00.100 --> 00:00:01.987
 Start with what you're authorizing.
 
 2
-00:00:01.725 --> 00:00:06.968
+00:00:01.987 --> 00:00:06.806
 The current release has full support
 into 2027, with maintenance after that,
 
 3
-00:00:06.968 --> 00:00:10.463
+00:00:06.806 --> 00:00:10.051
 and it installs only as
 containers or on OpenShift.
 
 4
-00:00:10.463 --> 00:00:13.188
+00:00:10.051 --> 00:00:12.963
 On authorization, be careful with words.
 
 5
-00:00:13.188 --> 00:00:15.964
+00:00:12.963 --> 00:00:15.716
 The self-managed platform
 isn't a cloud service,
 
 6
-00:00:15.964 --> 00:00:20.663
+00:00:15.716 --> 00:00:20.375
 so it isn't on the FedRAMP Marketplace,
 and nobody publishes a statement about it.
 
 7
-00:00:20.663 --> 00:00:23.124
+00:00:20.375 --> 00:00:22.659
 Neither managed offering is listed either,
 
 8
-00:00:23.124 --> 00:00:26.063
+00:00:22.659 --> 00:00:25.388
 and both are published for
 commercial regions only.
 
 9
-00:00:26.063 --> 00:00:30.310
-So the program's default, which is
+00:00:25.388 --> 00:00:30.026
+So the workbook's recommendation, which is
 design guidance, is to run it yourself,
 
 10
-00:00:30.310 --> 00:00:34.412
+00:00:30.026 --> 00:00:33.962
 inside your own boundary, and
 authorize it like any other component.
 
 11
-00:00:34.412 --> 00:00:37.510
+00:00:33.962 --> 00:00:36.790
 Then come the two questions
 every assessor asks.

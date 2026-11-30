@@ -1,70 +1,70 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.259
+00:00:00.100 --> 00:00:04.962
 Gate seven puts detections in a repository
 and deploys them through the Graph A P I,
 
 2
-00:00:05.259 --> 00:00:09.625
+00:00:04.962 --> 00:00:09.038
 following the rule lifecycle in
 Security Operations and Telemetry.
 
 3
-00:00:09.625 --> 00:00:13.452
+00:00:09.038 --> 00:00:12.724
 Each rule file starts disabled,
 and leaves out automated actions,
 
 4
-00:00:13.452 --> 00:00:15.862
+00:00:12.724 --> 00:00:15.076
 because containment stays on the ladder.
 
 5
-00:00:15.862 --> 00:00:20.310
+00:00:15.076 --> 00:00:19.185
 Every rule has a validation dataset:
 a known-bad event it must find,
 
 6
-00:00:20.310 --> 00:00:23.275
+00:00:19.185 --> 00:00:21.925
 and a known-good window
 it must stay quiet in.
 
 7
-00:00:23.275 --> 00:00:26.125
+00:00:21.925 --> 00:00:24.787
 A rule that can't be shown
 to fire isn't finished.
 
 8
-00:00:26.125 --> 00:00:30.907
+00:00:24.787 --> 00:00:29.241
 Test the query against the last thirty
 days, which is all advanced hunting keeps,
 
 9
-00:00:30.907 --> 00:00:33.950
+00:00:29.241 --> 00:00:32.075
 then post the file to the
 detection rules endpoint.
 
 10
-00:00:33.950 --> 00:00:39.025
+00:00:32.075 --> 00:00:36.963
 Enabling is a change to the status in
 the repository, reviewed and redeployed.
 
 11
-00:00:39.025 --> 00:00:44.895
+00:00:36.963 --> 00:00:42.479
 Microsoft Learn's hunting A P I is available
 on the worldwide Graph host that G C C
 
 12
-00:00:44.895 --> 00:00:50.053
+00:00:42.479 --> 00:00:47.328
 uses, but the detection rules A P I has
 no national cloud table, so its G C C
 
 13
-00:00:50.053 --> 00:00:56.100
+00:00:47.328 --> 00:00:53.012
 availability is not yet specified: create
 the rule in the portal from the same file.
 
 14
-00:00:56.100 --> 00:01:00.260
+00:00:53.012 --> 00:00:57.190
 Pass: the deployed rules
 match the repository, exactly.

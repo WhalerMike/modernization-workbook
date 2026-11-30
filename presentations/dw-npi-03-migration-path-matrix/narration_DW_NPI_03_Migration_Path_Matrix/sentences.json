@@ -478,28 +478,28 @@
  ],
  "3": [
   [
-   0.05,
-   0.9,
+   0.1,
+   1.113,
    "Which cloud?"
   ],
   [
-   0.95,
-   7.5,
+   1.163,
+   6.963,
    "Most of this chapter never touches a cloud at all: the matrix is offline logic over the files from the first two chapters."
   ],
   [
-   8.45,
-   10.725,
+   8.125,
+   9.55,
    "It makes just two reads, both to Microsoft Graph, and for a G C C tenant like this estate's, that's the worldwide endpoint, listed for the global service."
   ],
   [
-   19.175,
-   12.575,
+   17.675,
+   11.812,
    "One open question is the licensing trial: a G C C tenant signs in to the worldwide cloud, and whether the Workload I D Premium trial is offered to it is something the chapter leaves to check in the test tenant."
   ],
   [
-   31.75,
-   1.8,
+   29.488,
+   2.138,
    "Now, what Microsoft gives you."
   ]
  ],

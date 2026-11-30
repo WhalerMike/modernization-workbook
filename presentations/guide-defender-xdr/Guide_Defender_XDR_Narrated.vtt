@@ -1,1193 +1,1193 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.763
+00:00:00.100 --> 00:00:01.012
 Welcome.
 
 2
-00:00:00.763 --> 00:00:05.894
+00:00:01.012 --> 00:00:05.780
 This is the narrated briefing for a
 companion guide in the Federal Modernization
 
 3
-00:00:05.894 --> 00:00:10.725
+00:00:05.780 --> 00:00:10.313
 Workbook: Defender X D R Engineering
 and Operations, an implementation guide.
 
 4
-00:00:10.725 --> 00:00:14.400
+00:00:10.313 --> 00:00:13.887
 One thing first: the guide has
 been reviewed and approved.
 
 5
-00:00:14.400 --> 00:00:16.550
+00:00:13.887 --> 00:00:15.887
 Its idea fits in a sentence.
 
 6
-00:00:16.550 --> 00:00:19.313
+00:00:15.887 --> 00:00:18.510
 A Defender license is
 not a defended endpoint:
 
 7
-00:00:19.313 --> 00:00:22.149
+00:00:18.510 --> 00:00:21.202
 the sensor has to be on
 every device and healthy,
 
 8
-00:00:22.149 --> 00:00:26.293
+00:00:21.202 --> 00:00:25.137
 the prevention settings have to be
 enforced and not just configured,
 
 9
-00:00:26.293 --> 00:00:29.638
+00:00:25.137 --> 00:00:28.312
 and every alert has to end in
 a decision someone can show.
 
 10
-00:00:29.638 --> 00:00:33.723
+00:00:28.312 --> 00:00:32.166
 The guide covers Windows
 clients and Windows Server only,
 
 11
-00:00:33.723 --> 00:00:39.087
+00:00:32.166 --> 00:00:37.224
 for a civilian agency at fed-ramp Moderate
 in Microsoft three sixty-five G C C.
 
 12
-00:00:39.087 --> 00:00:43.371
+00:00:37.224 --> 00:00:40.915
 Its facts were read on Microsoft
 Learn on November eleventh,
 
 13
-00:00:43.371 --> 00:00:46.199
+00:00:40.915 --> 00:00:43.350
 2026, and nothing in it
 was run in a tenant.
 
 14
-00:00:46.199 --> 00:00:50.050
+00:00:43.350 --> 00:00:47.720
 We'll go in four parts:
 why, what, who, and how.
 
 15
-00:00:53.800 --> 00:00:58.300
-Here's the goal the guide sets, as
-the program's own risk-based position.
+00:00:51.520 --> 00:00:55.820
+Here's the goal the guide sets, as the
+workbook's own risk-based recommendation.
 
 16
-00:00:58.300 --> 00:01:02.525
+00:00:55.820 --> 00:00:59.670
 Every Windows device the agency
 owns is onboarded and reporting.
 
 17
-00:01:02.525 --> 00:01:06.463
+00:00:59.670 --> 00:01:03.570
 Its prevention settings are enforced
 at the strength the design chose.
 
 18
-00:01:06.463 --> 00:01:11.375
+00:01:03.570 --> 00:01:08.120
 Every Attack Surface Reduction rule is
 in block, or in a recorded exception.
 
 19
-00:01:11.375 --> 00:01:14.875
+00:01:08.120 --> 00:01:10.920
 Every alert lands in one
 incident queue with an owner.
 
 20
-00:01:14.875 --> 00:01:18.138
+00:01:10.920 --> 00:01:13.907
 And the evidence for all of it
 can be produced on request.
 
 21
-00:01:18.138 --> 00:01:21.637
+00:01:13.907 --> 00:01:17.058
 The guide walks each feature
 through five control states.
 
 22
-00:01:21.637 --> 00:01:23.675
+00:01:17.058 --> 00:01:19.119
 Designed is the decision record.
 
 23
-00:01:23.675 --> 00:01:28.263
+00:01:19.119 --> 00:01:23.732
 Configured is the audit and pilot
 phase, shown by policy exports.
 
 24
-00:01:28.263 --> 00:01:32.338
+00:01:23.732 --> 00:01:27.507
 Enforced is block mode on the
 rings, with the exclusion register.
 
 25
-00:01:32.338 --> 00:01:35.587
+00:01:27.507 --> 00:01:30.557
 Evidenced is a test record
 and the event it produced.
 
 26
-00:01:35.587 --> 00:01:39.225
+00:01:30.557 --> 00:01:34.145
 Operated is an owner, a
 cadence and drift alerts.
 
 27
-00:01:39.225 --> 00:01:43.593
+00:01:34.145 --> 00:01:38.270
 A finding is ready for closure when
 every applicable state has evidence;
 
 28
-00:01:43.593 --> 00:01:47.020
+00:01:38.270 --> 00:01:41.470
 the authorizing official
 or the assessor decides.
 
 29
-00:01:50.770 --> 00:01:53.308
+00:01:45.270 --> 00:01:47.870
 The architecture has two trust boundaries.
 
 30
-00:01:53.308 --> 00:01:57.642
+00:01:47.870 --> 00:01:51.746
 The agency's holds the devices,
 the S O C's Sentinel workspace,
 
 31
-00:01:57.642 --> 00:02:00.207
+00:01:51.746 --> 00:01:54.070
 automation and the evidence store.
 
 32
-00:02:00.207 --> 00:02:04.270
+00:01:54.070 --> 00:01:57.833
 Microsoft's holds Defender X
 D R and its control planes.
 
 33
-00:02:04.270 --> 00:02:07.631
+00:01:57.833 --> 00:02:00.969
 For a G C C tenant, it has its
 own G C C service endpoints,
 
 34
-00:02:07.631 --> 00:02:10.758
+00:02:00.969 --> 00:02:03.888
 and every crossing is
 authenticated by Entra I D.
 
 35
-00:02:10.758 --> 00:02:14.275
+00:02:03.888 --> 00:02:07.171
 Intune is the recommended
 tool for Defender settings,
 
 36
-00:02:14.275 --> 00:02:19.512
+00:02:07.171 --> 00:02:12.059
 through endpoint security policies, and
 they're assigned to Entra device groups,
 
 37
-00:02:19.512 --> 00:02:23.420
+00:02:12.059 --> 00:02:15.707
 because Defender management
 supports device objects only.
 
 38
-00:02:23.420 --> 00:02:28.695
+00:02:15.707 --> 00:02:20.471
 Automation levels, device groups and custom
 detections live in the Defender portal.
 
 39
-00:02:28.695 --> 00:02:31.279
+00:02:20.471 --> 00:02:22.802
 Telemetry flows to the tenant's instance,
 
 40
-00:02:31.279 --> 00:02:35.383
+00:02:22.802 --> 00:02:26.507
 alerts become incidents, and
 advanced hunting keeps thirty days.
 
 41
-00:02:35.383 --> 00:02:38.478
+00:02:26.507 --> 00:02:29.651
 Servers in A W S, Google
 Cloud or Oracle Cloud
 
 42
-00:02:38.478 --> 00:02:42.346
+00:02:29.651 --> 00:02:33.582
 Infrastructure arrive the
 way Azure Arc reaches them.
 
 43
-00:02:42.346 --> 00:02:47.970
+00:02:33.582 --> 00:02:38.940
 And use one control plane per setting:
 Group Policy wins over Intune by default.
 
 44
-00:02:51.720 --> 00:02:53.583
+00:02:42.740 --> 00:02:44.540
 What does G C C give you?
 
 45
-00:02:53.583 --> 00:02:58.759
+00:02:44.540 --> 00:02:49.306
 Microsoft Learn says Defender for
 Endpoint, prevention through remediation,
 
 46
-00:02:58.759 --> 00:03:03.458
+00:02:49.306 --> 00:02:53.678
 is available in G C C, and so is security
 settings management for servers.
 
 47
-00:03:03.458 --> 00:03:08.607
+00:02:53.678 --> 00:02:58.015
 G C C reads incidents and runs hunting
 through the worldwide Graph host.
 
 48
-00:03:08.607 --> 00:03:12.283
+00:02:58.015 --> 00:03:01.502
 Vulnerability Management is
 there, minus two features.
 
 49
-00:03:12.283 --> 00:03:16.396
+00:03:01.502 --> 00:03:05.462
 Defender for Identity and Defender
 for Cloud Apps are available,
 
 50
-00:03:16.396 --> 00:03:19.671
+00:03:05.462 --> 00:03:08.615
 with App Governance alerts
 listed as roadmap items.
 
 51
-00:03:19.671 --> 00:03:20.783
+00:03:08.615 --> 00:03:09.790
 Then the gaps.
 
 52
-00:03:20.783 --> 00:03:23.403
+00:03:09.790 --> 00:03:12.410
 Microsoft Security Exposure Management,
 
 53
-00:03:23.403 --> 00:03:27.671
+00:03:12.410 --> 00:03:16.678
 which holds attack paths and the
 exposure graph, is Public Cloud only.
 
 54
-00:03:27.671 --> 00:03:31.405
+00:03:16.678 --> 00:03:20.144
 Learn doesn't say whether
 Graph custom detection rules,
 
 55
-00:03:31.405 --> 00:03:36.520
+00:03:20.144 --> 00:03:24.891
 automatic attack disruption, or web
 content filtering on Windows reach G C C.
 
 56
-00:03:36.520 --> 00:03:40.232
+00:03:24.891 --> 00:03:28.549
 The guide's rule: not yet
 specified means Learn doesn't say,
 
 57
-00:03:40.232 --> 00:03:41.733
+00:03:28.549 --> 00:03:30.028
 not that it's available.
 
 58
-00:03:41.733 --> 00:03:46.640
+00:03:30.028 --> 00:03:34.640
 And an unlicensed feature is a licensing
 decision, not a failed control.
 
 59
-00:03:50.390 --> 00:03:55.990
+00:03:38.440 --> 00:03:43.378
 Here's the path on one page: ten gates,
 each with a done-when and a validate step.
 
 60
-00:03:55.990 --> 00:04:00.158
+00:03:43.378 --> 00:03:47.318
 Gate one, architecture and
 access: unified roles are active
 
 61
-00:04:00.158 --> 00:04:04.240
+00:03:47.318 --> 00:03:51.227
 and the S O C reads incidents
 through Graph in its own cloud.
 
 62
-00:04:04.240 --> 00:04:09.740
+00:03:51.227 --> 00:03:56.327
 Two, onboarding: every in-scope device
 has an active sensor, or an exception.
 
 63
-00:04:09.740 --> 00:04:13.928
+00:03:56.327 --> 00:04:00.412
 Three, prevention: antivirus,
 firewall, tamper protection,
 
 64
-00:04:13.928 --> 00:04:18.290
+00:04:00.412 --> 00:04:04.666
 network protection and controlled
 folder access, enforced.
 
 65
-00:04:18.290 --> 00:04:23.428
+00:04:04.666 --> 00:04:09.727
 Four, Attack Surface Reduction: every
 rule through audit and warn into block.
 
 66
-00:04:23.428 --> 00:04:27.515
+00:04:09.727 --> 00:04:13.377
 Five, exposure: vulnerabilities
 flow to an owner.
 
 67
-00:04:27.515 --> 00:04:32.903
+00:04:13.377 --> 00:04:18.615
 Six, incidents: one queue, a severity
 table, everything classified.
 
 68
-00:04:32.903 --> 00:04:36.303
+00:04:18.615 --> 00:04:21.513
 Seven, hunting: detections
 live in a repository
 
 69
-00:04:36.303 --> 00:04:39.077
+00:04:21.513 --> 00:04:23.878
 and deploy through Graph after a test.
 
 70
-00:04:39.077 --> 00:04:42.965
+00:04:23.878 --> 00:04:27.628
 Eight, identity and cloud-app
 signals in the same incidents.
 
 71
-00:04:42.965 --> 00:04:46.040
+00:04:27.628 --> 00:04:30.553
 Nine, automation set to
 the response ladder.
 
 72
-00:04:46.040 --> 00:04:48.790
+00:04:30.553 --> 00:04:33.202
 Ten, metrics and evidence every month.
 
 73
-00:04:48.790 --> 00:04:54.460
+00:04:33.202 --> 00:04:37.900
 Gates one and two come first; gate ten
 runs once the others have evidence.
 
 74
-00:04:58.210 --> 00:04:59.048
+00:04:41.700 --> 00:04:42.875
 Now, who.
 
 75
-00:04:59.048 --> 00:05:03.743
+00:04:42.875 --> 00:04:47.207
 The guide builds custom roles in Defender's
 unified role-based access control,
 
 76
-00:05:03.743 --> 00:05:07.716
+00:04:47.207 --> 00:04:50.915
 assigned to groups that privileged
 identity management governs,
 
 77
-00:05:07.716 --> 00:05:09.522
+00:04:50.915 --> 00:04:52.600
 so no one holds a standing role.
 
 78
-00:05:09.522 --> 00:05:12.121
+00:04:52.600 --> 00:04:55.114
 A read role, called Security data basics,
 
 79
-00:05:12.121 --> 00:05:15.348
+00:04:55.114 --> 00:04:58.238
 for analysts and the
 assessor's read-only account.
 
 80
-00:05:15.348 --> 00:05:20.010
+00:04:58.238 --> 00:05:02.799
 A responder role that adds alerts,
 response and basic live response.
 
 81
-00:05:20.010 --> 00:05:23.367
+00:05:02.799 --> 00:05:05.907
 A detection engineer role
 with Detection tuning,
 
 82
-00:05:23.367 --> 00:05:26.560
+00:05:05.907 --> 00:05:08.862
 manage, which the custom
 detection A P I accepts.
 
 83
-00:05:26.560 --> 00:05:30.085
+00:05:08.862 --> 00:05:12.262
 Advanced live response only
 for Tier zero analysts.
 
 84
-00:05:30.085 --> 00:05:34.887
+00:05:12.262 --> 00:05:16.955
 Intune's Endpoint Security Manager
 creates the policies, and Microsoft Learn
 
 85
-00:05:34.887 --> 00:05:39.910
+00:05:16.955 --> 00:05:21.863
 says activating unified roles needs at
 least Security Administrator in Entra I D.
 
 86
-00:05:39.910 --> 00:05:44.560
+00:05:21.863 --> 00:05:26.326
 The RACI follows Security Operations
 and Telemetry and the devices book.
 
 87
-00:05:44.560 --> 00:05:47.893
+00:05:26.326 --> 00:05:29.425
 The policy owner, an I S
 S O or see-so delegate,
 
 88
-00:05:47.893 --> 00:05:52.273
+00:05:29.425 --> 00:05:33.500
 is accountable for decisions,
 policies and exclusions.
 
 89
-00:05:52.273 --> 00:05:54.981
+00:05:33.500 --> 00:05:35.809
 The S O C owns incidents and detections,
 
 90
-00:05:54.981 --> 00:06:01.170
+00:05:35.809 --> 00:05:41.110
 the help desk owns warn-mode unblock requests,
 and the assessor owns the assessment.
 
 91
-00:06:04.920 --> 00:06:06.632
+00:05:44.910 --> 00:05:46.872
 Now how, gate by gate.
 
 92
-00:06:06.632 --> 00:06:09.637
+00:05:46.872 --> 00:05:49.543
 Gate one builds the roles
 in the Defender portal,
 
 93
-00:06:09.637 --> 00:06:14.145
+00:05:49.543 --> 00:05:53.623
 then activates unified role-based
 access control workload by workload.
 
 94
-00:06:14.145 --> 00:06:16.945
+00:05:53.623 --> 00:05:56.209
 Create every role and assignment first.
 
 95
-00:06:16.945 --> 00:06:21.120
+00:05:56.209 --> 00:06:00.435
 Rollback is to deactivate the
 workload, and the earlier roles return.
 
 96
-00:06:21.120 --> 00:06:25.207
+00:06:00.435 --> 00:06:04.151
 Then connect the S O C's read
 path in the right cloud:
 
 97
-00:06:25.207 --> 00:06:29.095
+00:06:04.151 --> 00:06:07.685
 G C C uses Global, the
 worldwide Graph endpoints.
 
 98
-00:06:29.095 --> 00:06:33.894
+00:06:07.685 --> 00:06:12.303
 Microsoft Learn names Security Incident
 dot Read dot All as the least-privileged
 
 99
-00:06:33.894 --> 00:06:35.658
+00:06:12.303 --> 00:06:14.000
 permission to list incidents,
 
 100
-00:06:35.658 --> 00:06:39.045
+00:06:14.000 --> 00:06:17.260
 and the signed-in user also
 needs a reader or operator role.
 
 101
-00:06:39.045 --> 00:06:42.495
+00:06:17.260 --> 00:06:20.360
 Threat Hunting dot Read dot
 All runs hunting queries.
 
 102
-00:06:42.495 --> 00:06:44.982
+00:06:20.360 --> 00:06:22.847
 Validate by listing five incidents.
 
 103
-00:06:44.982 --> 00:06:50.120
+00:06:22.847 --> 00:06:27.686
 A pass is a list, or an empty one in a
 new tenant, with no permission error.
 
 104
-00:06:50.120 --> 00:06:54.332
+00:06:27.686 --> 00:06:31.664
 But watch the danger the guide names:
 a session connected to the wrong
 
 105
-00:06:54.332 --> 00:06:58.830
+00:06:31.664 --> 00:06:35.890
 tenant or cloud returns nothing, and
 the empty list looks like a pass.
 
 106
-00:07:02.580 --> 00:07:04.692
+00:06:39.690 --> 00:06:41.940
 Gate two proves the sensor is on.
 
 107
-00:07:04.692 --> 00:07:08.805
+00:06:41.940 --> 00:06:45.731
 Clients onboard through Intune's
 E D R policy, ring zero, then one,
 
 108
-00:07:08.805 --> 00:07:13.313
+00:06:45.731 --> 00:06:49.941
 then two and three; servers through
 Defender for Servers on Azure Arc.
 
 109
-00:07:13.313 --> 00:07:17.978
+00:06:49.941 --> 00:06:54.299
 Microsoft Learn says Windows Server
 twenty nineteen needs a specific
 
 110
-00:07:17.978 --> 00:07:22.881
+00:06:54.299 --> 00:06:58.878
 update before onboarding, so it reaches
 the right government environment.
 
 111
-00:07:22.881 --> 00:07:25.643
+00:06:58.878 --> 00:07:01.505
 On a pilot device, query
 the sense service and
 
 112
-00:07:25.643 --> 00:07:28.480
+00:07:01.505 --> 00:07:04.203
 read the onboarding state,
 which should be one.
 
 113
-00:07:28.480 --> 00:07:33.155
+00:07:04.203 --> 00:07:08.690
 Across the fleet, run the coverage
 query through Graph and file the result.
 
 114
-00:07:33.155 --> 00:07:38.598
+00:07:08.690 --> 00:07:13.717
 Learn lists five sensor health values:
 active; inactive, typically after seven
 
 115
-00:07:38.598 --> 00:07:44.292
+00:07:13.717 --> 00:07:18.977
 days without contact; no sensor data;
 impaired communications; and misconfigured.
 
 116
-00:07:44.292 --> 00:07:47.668
+00:07:18.977 --> 00:07:22.315
 A device that isn't active for
 seven days becomes a ticket.
 
 117
-00:07:47.668 --> 00:07:50.167
+00:07:22.315 --> 00:07:24.531
 A device the sensor
 can't reach goes in the
 
 118
-00:07:50.167 --> 00:07:53.181
+00:07:24.531 --> 00:07:27.203
 exception register with
 a compensating control.
 
 119
-00:07:53.181 --> 00:07:57.125
+00:07:27.203 --> 00:07:30.773
 And rollback is an offboarding
 package, which expires seven days
 
 120
-00:07:57.125 --> 00:08:01.580
+00:07:30.773 --> 00:07:34.780
 after download and must never go to
 a device with the onboarding one.
 
 121
-00:08:05.330 --> 00:08:07.230
+00:07:38.580 --> 00:07:40.255
 Gate three is prevention.
 
 122
-00:08:07.230 --> 00:08:12.327
+00:07:40.255 --> 00:07:45.223
 Antivirus, firewall and tamper protection
 carry the values from the devices book's
 
 123
-00:08:12.327 --> 00:08:15.429
+00:07:45.223 --> 00:07:48.278
 policy library; the guide
 adds network protection,
 
 124
-00:08:15.429 --> 00:08:19.418
+00:07:48.278 --> 00:07:52.205
 web protection and controlled
 folder access, and proves each one.
 
 125
-00:08:19.418 --> 00:08:24.064
+00:07:52.205 --> 00:07:56.515
 Network protection and controlled
 folder access both have an audit mode,
 
 126
-00:08:24.064 --> 00:08:26.654
+00:07:56.515 --> 00:07:58.918
 value two, that logs
 what they would block.
 
 127
-00:08:26.654 --> 00:08:30.368
+00:07:58.918 --> 00:08:02.376
 Run them in audit on rings zero
 and one for at least two weeks,
 
 128
-00:08:30.368 --> 00:08:35.217
+00:08:02.376 --> 00:08:06.893
 read the audit events weekly, and add
 allowed applications before enforcing.
 
 129
-00:08:35.217 --> 00:08:39.023
+00:08:06.893 --> 00:08:10.537
 Antivirus, firewall and tamper
 protection have no audit mode,
 
 130
-00:08:39.023 --> 00:08:42.306
+00:08:10.537 --> 00:08:13.680
 so they go straight to ring
 one with backout triggers.
 
 131
-00:08:42.306 --> 00:08:46.243
+00:08:13.680 --> 00:08:17.517
 Then enforce ring by ring,
 with exit criteria for each.
 
 132
-00:08:46.243 --> 00:08:51.273
+00:08:17.517 --> 00:08:22.319
 On a device, Microsoft Learn's commands
 show tamper and real-time protection,
 
 133
-00:08:51.273 --> 00:08:54.467
+00:08:22.319 --> 00:08:25.368
 the modes, and the firewall
 profiles as enforced.
 
 134
-00:08:54.467 --> 00:08:56.731
+00:08:25.368 --> 00:08:27.593
 Rollback sets the mode back to audit.
 
 135
-00:08:56.731 --> 00:09:01.640
+00:08:27.593 --> 00:08:32.370
 Learn says tamper protection is turned
 off only from the console that set it.
 
 136
-00:09:05.390 --> 00:09:07.790
+00:08:36.170 --> 00:08:38.558
 Gate four is Attack Surface Reduction.
 
 137
-00:09:07.790 --> 00:09:12.965
+00:08:38.558 --> 00:08:42.995
 The devices book's policy names the
 rules; this guide carries each stage.
 
 138
-00:09:12.965 --> 00:09:17.655
+00:08:42.995 --> 00:08:47.008
 Microsoft Learn recommends putting all
 rules in audit at once on ring one,
 
 139
-00:09:17.655 --> 00:09:20.577
+00:08:47.008 --> 00:08:49.508
 to see which ones everyday
 business triggers.
 
 140
-00:09:20.577 --> 00:09:25.453
+00:08:49.508 --> 00:08:53.795
 Audit for thirty days, and decide an
 exclusion or a fix for every hit.
 
 141
-00:09:25.453 --> 00:09:30.403
+00:08:53.795 --> 00:08:58.183
 Then warn for fourteen days, which shows
 users the block with a way to proceed.
 
 142
-00:09:30.403 --> 00:09:32.269
+00:08:58.183 --> 00:08:59.969
 Warn is friction, not a bypass:
 
 143
-00:09:32.269 --> 00:09:37.170
+00:08:59.969 --> 00:09:04.658
 since platform four point eighteen point
 two six oh six oh, unblocking needs
 
 144
-00:09:37.170 --> 00:09:42.227
+00:09:04.658 --> 00:09:09.495
 administrator approval, and a persistent
 need belongs in a per-rule exclusion.
 
 145
-00:09:42.227 --> 00:09:46.709
+00:09:09.495 --> 00:09:13.848
 Two rules don't support warn, the
 credential-stealing rule for the local security
 
 146
-00:09:46.709 --> 00:09:49.250
+00:09:13.848 --> 00:09:16.316
 authority and the Office
 code-injection rule,
 
 147
-00:09:49.250 --> 00:09:51.390
+00:09:16.316 --> 00:09:18.395
 so they go from audit straight to block.
 
 148
-00:09:51.390 --> 00:09:56.665
+00:09:18.395 --> 00:09:23.270
 Rollback moves a rule one stage back, but
 Microsoft says an exclusion is better.
 
 149
-00:09:56.665 --> 00:10:00.092
+00:09:23.270 --> 00:09:26.440
 On servers, Learn lists a
 known issue where a rule shows
 
 150
-00:10:00.092 --> 00:10:04.340
+00:09:26.440 --> 00:09:30.350
 compliant without being enforced,
 so check the device itself.
 
 151
-00:10:08.090 --> 00:10:12.749
+00:09:34.150 --> 00:09:38.676
 Gate five covers what Defender adds to
 the vulnerability program that Security
 
 152
-00:10:12.749 --> 00:10:16.852
+00:09:38.676 --> 00:09:42.662
 Operations and Telemetry runs, and what
 it can't do in a government cloud.
 
 153
-00:10:16.852 --> 00:10:21.840
+00:09:42.662 --> 00:09:47.425
 Microsoft Learn says Security Exposure
 Management, which holds attack paths,
 
 154
-00:10:21.840 --> 00:10:25.063
+00:09:47.425 --> 00:09:50.535
 the exposure graph and
 critical asset management,
 
 155
-00:10:25.063 --> 00:10:28.977
+00:09:50.535 --> 00:09:54.312
 is available in Public Cloud only,
 not in U S Government clouds.
 
 156
-00:10:28.977 --> 00:10:31.965
+00:09:54.312 --> 00:09:57.021
 So a Zero Trust Assessment
 test that needs it is
 
 157
-00:10:31.965 --> 00:10:35.028
+00:09:57.021 --> 00:09:59.799
 recorded as not applicable
 in the tenant's cloud.
 
 158
-00:10:35.028 --> 00:10:37.441
+00:09:59.799 --> 00:10:02.200
 That's a disposition, not a failure.
 
 159
-00:10:37.441 --> 00:10:41.965
+00:10:02.200 --> 00:10:06.783
 What the government clouds do have is
 Vulnerability Management, core and premium,
 
 160
-00:10:41.965 --> 00:10:46.090
+00:10:06.783 --> 00:10:10.962
 without two features, and Secure Score
 with some recommendations missing.
 
 161
-00:10:46.090 --> 00:10:48.200
+00:10:10.962 --> 00:10:12.943
 The interim path for attack paths:
 
 162
-00:10:48.200 --> 00:10:53.552
+00:10:12.943 --> 00:10:17.963
 prioritize by exposure level and internet-facing
 devices from the device info table,
 
 163
-00:10:53.552 --> 00:10:56.265
+00:10:17.963 --> 00:10:20.509
 and use the Tier zero
 inventory from Access
 
 164
-00:10:56.265 --> 00:10:58.828
+00:10:20.509 --> 00:10:22.913
 and Privilege as the critical-asset list.
 
 165
-00:10:58.828 --> 00:11:01.698
+00:10:22.913 --> 00:10:25.755
 A vulnerability without
 an owner is a finding
 
 166
-00:11:01.698 --> 00:11:04.190
+00:10:25.755 --> 00:10:28.224
 against the inventory control, C M eight.
 
 167
-00:11:04.190 --> 00:11:07.690
+00:10:28.224 --> 00:10:31.590
 And Sentinel can't query
 the vulnerability tables.
 
 168
-00:11:11.440 --> 00:11:13.065
+00:10:35.390 --> 00:10:37.152
 Gate six is incidents.
 
 169
-00:11:13.065 --> 00:11:16.841
+00:10:37.152 --> 00:10:40.582
 Microsoft Learn says Defender
 X D R correlates alerts that
 
 170
-00:11:16.841 --> 00:11:20.540
+00:10:40.582 --> 00:10:43.990
 share attack techniques or an
 attacker into one incident.
 
 171
-00:11:20.540 --> 00:11:25.820
+00:10:43.990 --> 00:10:48.694
 The response ladder and device
 isolation belong to Security Operations
 
 172
-00:11:25.820 --> 00:11:30.753
+00:10:48.694 --> 00:10:53.090
 and Telemetry; this gate fixes
 severity, triage, evidence and hand-off.
 
 173
-00:11:30.753 --> 00:11:33.403
+00:10:53.090 --> 00:10:55.765
 The severity table is
 the program's design.
 
 174
-00:11:33.403 --> 00:11:37.881
+00:10:55.765 --> 00:10:59.840
 A high incident is triaged within an
 hour and contained on a gated rung,
 
 175
-00:11:37.881 --> 00:11:41.664
+00:10:59.840 --> 00:11:03.283
 where the playbook prepares
 and a named approver releases,
 
 176
-00:11:41.664 --> 00:11:46.452
+00:11:03.283 --> 00:11:07.640
 with the incident response lead and the
 I S S O deciding on U S cert reporting.
 
 177
-00:11:46.452 --> 00:11:50.452
+00:11:07.640 --> 00:11:11.377
 A medium one within twenty-four
 hours, enriched and ticketed.
 
 178
-00:11:50.452 --> 00:11:56.077
+00:11:11.377 --> 00:11:16.465
 A low one within seventy-two hours,
 observed, with a tuning review if it recurs.
 
 179
-00:11:56.077 --> 00:11:59.300
+00:11:16.465 --> 00:11:19.503
 Servers and privileged or
 emergency accounts are
 
 180
-00:11:59.300 --> 00:12:02.216
+00:11:19.503 --> 00:11:22.252
 never contained by a
 playbook; a human decides.
 
 181
-00:12:02.216 --> 00:12:06.952
+00:11:22.252 --> 00:11:26.602
 To validate, export the open incidents
 and one incident with its alerts.
 
 182
-00:12:06.952 --> 00:12:08.977
+00:11:26.602 --> 00:11:28.446
 Every open incident has an owner,
 
 183
-00:12:08.977 --> 00:12:13.470
+00:11:28.446 --> 00:11:32.520
 and every closed one carries a
 classification and determination.
 
 184
-00:12:17.220 --> 00:12:22.429
+00:11:36.320 --> 00:11:41.182
 Gate seven puts detections in a repository
 and deploys them through the Graph A P I,
 
 185
-00:12:22.429 --> 00:12:26.795
+00:11:41.182 --> 00:11:45.258
 following the rule lifecycle in
 Security Operations and Telemetry.
 
 186
-00:12:26.795 --> 00:12:30.622
+00:11:45.258 --> 00:11:48.944
 Each rule file starts disabled,
 and leaves out automated actions,
 
 187
-00:12:30.622 --> 00:12:33.032
+00:11:48.944 --> 00:11:51.296
 because containment stays on the ladder.
 
 188
-00:12:33.032 --> 00:12:37.480
+00:11:51.296 --> 00:11:55.405
 Every rule has a validation dataset:
 a known-bad event it must find,
 
 189
-00:12:37.480 --> 00:12:40.445
+00:11:55.405 --> 00:11:58.145
 and a known-good window
 it must stay quiet in.
 
 190
-00:12:40.445 --> 00:12:43.295
+00:11:58.145 --> 00:12:01.007
 A rule that can't be shown
 to fire isn't finished.
 
 191
-00:12:43.295 --> 00:12:48.077
+00:12:01.007 --> 00:12:05.461
 Test the query against the last thirty
 days, which is all advanced hunting keeps,
 
 192
-00:12:48.077 --> 00:12:51.120
+00:12:05.461 --> 00:12:08.295
 then post the file to the
 detection rules endpoint.
 
 193
-00:12:51.120 --> 00:12:56.195
+00:12:08.295 --> 00:12:13.183
 Enabling is a change to the status in
 the repository, reviewed and redeployed.
 
 194
-00:12:56.195 --> 00:13:02.065
+00:12:13.183 --> 00:12:18.699
 Microsoft Learn's hunting A P I is available
 on the worldwide Graph host that G C C
 
 195
-00:13:02.065 --> 00:13:07.223
+00:12:18.699 --> 00:12:23.548
 uses, but the detection rules A P I has
 no national cloud table, so its G C C
 
 196
-00:13:07.223 --> 00:13:13.270
+00:12:23.548 --> 00:12:29.232
 availability is not yet specified: create
 the rule in the portal from the same file.
 
 197
-00:13:13.270 --> 00:13:17.730
+00:12:29.232 --> 00:12:33.710
 Pass: the deployed rules
 match the repository, exactly.
 
 198
-00:13:21.480 --> 00:13:22.792
+00:12:37.510 --> 00:12:38.923
 Gates eight and nine.
 
 199
-00:13:22.792 --> 00:13:26.022
+00:12:38.923 --> 00:12:41.565
 Gate eight puts identity
 and S A A S behavior
 
 200
-00:13:26.022 --> 00:13:28.981
+00:12:41.565 --> 00:12:44.034
 into the same incidents as the endpoint.
 
 201
-00:13:28.981 --> 00:13:33.470
+00:12:44.034 --> 00:12:48.431
 Defender for Identity's sensors go
 on domain controllers, A D F S,
 
 202
-00:13:33.470 --> 00:13:39.168
+00:12:48.431 --> 00:12:54.010
 A D C S and Entra Connect servers, starting
 with one domain controller per domain.
 
 203
-00:13:39.168 --> 00:13:43.818
+00:12:54.010 --> 00:12:58.285
 In G C C, the sensors reach
 the G C C sensor endpoint.
 
 204
-00:13:43.818 --> 00:13:47.281
+00:12:58.285 --> 00:13:01.454
 Two gaps: App Governance
 alerts are roadmap items,
 
 205
-00:13:47.281 --> 00:13:49.900
+00:13:01.454 --> 00:13:03.849
 and Cloud Apps behaviors aren't in G C C.
 
 206
-00:13:49.900 --> 00:13:55.392
+00:13:03.849 --> 00:13:08.873
 Validate with a correlation query: users
 with alerts from more than one source.
 
 207
-00:13:55.392 --> 00:13:59.342
+00:13:08.873 --> 00:13:12.497
 Gate nine sets Defender's automation
 to match the response ladder.
 
 208
-00:13:59.342 --> 00:14:03.023
+00:13:12.497 --> 00:13:15.951
 Pilot ring one's device group
 at the semi level that requires
 
 209
-00:14:03.023 --> 00:14:06.630
+00:13:15.951 --> 00:13:19.335
 approval for all folders, and
 review two weeks of approvals.
 
 210
-00:14:06.630 --> 00:14:11.144
+00:13:19.335 --> 00:13:23.508
 Then workstations go to full, which
 Learn recommends, and servers stay
 
 211
-00:14:11.144 --> 00:14:15.892
+00:13:23.508 --> 00:13:27.897
 at a semi level, because the program
 never isolates a server autonomously.
 
 212
-00:14:15.892 --> 00:14:18.972
+00:13:27.897 --> 00:13:30.737
 Exclude the emergency
 access accounts and the S
 
 213
-00:14:18.972 --> 00:14:22.129
+00:13:30.737 --> 00:13:33.647
 O C's own service accounts
 from attack disruption.
 
 214
-00:14:22.129 --> 00:14:25.020
+00:13:33.647 --> 00:13:36.390
 Every disruption action can be undone.
 
 215
-00:14:28.770 --> 00:14:30.445
+00:13:40.190 --> 00:13:41.965
 Gate ten makes it operate.
 
 216
-00:14:30.445 --> 00:14:34.277
+00:13:41.965 --> 00:13:45.564
 The guide's metrics measure
 protected coverage and effectiveness,
 
 217
-00:14:34.277 --> 00:14:35.920
+00:13:45.564 --> 00:13:47.128
 not whether a setting exists.
 
 218
-00:14:35.920 --> 00:14:40.714
+00:13:47.128 --> 00:13:51.552
 Protected coverage is devices with an
 active sensor over the in-scope devices in
 
 219
-00:14:40.714 --> 00:14:45.508
+00:13:51.552 --> 00:13:55.977
 the inventory, because a policy says
 nothing about devices that never checked in.
 
 220
-00:14:45.508 --> 00:14:49.058
+00:13:55.977 --> 00:13:59.308
 Enforcement depth counts devices
 with every Attack Surface
 
 221
-00:14:49.058 --> 00:14:52.608
+00:13:59.308 --> 00:14:02.639
 Reduction rule in block, because
 audit mode protects nothing.
 
 222
-00:14:52.608 --> 00:14:58.445
+00:14:02.639 --> 00:14:07.802
 Mean time to triage and contain, by severity:
 detection that waits is a warehouse.
 
 223
-00:14:58.445 --> 00:15:02.908
+00:14:07.802 --> 00:14:12.252
 Detection validity: a rule that can't
 be shown to fire isn't a control.
 
 224
-00:15:02.908 --> 00:15:08.512
+00:14:12.252 --> 00:14:17.378
 And synthetic-event success: the detection
 test, the network protection test site,
 
 225
-00:15:08.512 --> 00:15:14.033
+00:14:17.378 --> 00:14:22.428
 and each rule's demonstration, run on ring
 zero, each producing its expected event.
 
 226
-00:15:14.033 --> 00:15:18.755
+00:14:22.428 --> 00:14:26.703
 The cadence is weekly for sensor health
 and drift, quarterly for tuning,
 
 227
-00:15:18.755 --> 00:15:23.719
+00:14:26.703 --> 00:14:31.196
 exceptions and an exercise, and monthly
 for the evidence run, which runs the
 
 228
-00:15:23.719 --> 00:15:29.040
+00:14:31.196 --> 00:14:36.000
 read-only queries, exports the incidents
 and hashes every file for the I S S O.
 
 229
-00:15:32.790 --> 00:15:34.653
+00:14:39.800 --> 00:14:41.825
 To close, the dangers.
 
 230
-00:15:34.653 --> 00:15:37.226
+00:14:41.825 --> 00:14:44.316
 A rule assigned to user
 groups never applies,
 
 231
-00:15:37.226 --> 00:15:40.703
+00:14:44.316 --> 00:14:47.750
 because Defender management
 supports device objects only.
 
 232
-00:15:40.703 --> 00:15:46.265
+00:14:47.750 --> 00:14:52.700
 Intune and Group Policy both setting a
 rule means Group Policy silently wins.
 
 233
-00:15:46.265 --> 00:15:48.972
+00:14:52.700 --> 00:14:55.271
 A server's compliance
 report can show a rule
 
 234
-00:15:48.972 --> 00:15:51.528
+00:14:55.271 --> 00:14:57.700
 enforced when it isn't,
 so check the server.
 
 235
-00:15:51.528 --> 00:15:55.497
+00:14:57.700 --> 00:15:01.430
 Exposure Management assumed in a
 government cloud stalls the work,
 
 236
-00:15:55.497 --> 00:15:57.978
+00:15:01.430 --> 00:15:03.762
 or makes an assessment
 test read as failed.
 
 237
-00:15:57.978 --> 00:16:00.649
+00:15:03.762 --> 00:15:06.397
 Attack disruption
 containing a server or an
 
 238
-00:16:00.649 --> 00:16:03.465
+00:15:06.397 --> 00:15:09.174
 emergency account means
 an outage or a lockout.
 
 239
-00:16:03.465 --> 00:16:06.797
+00:15:09.174 --> 00:15:12.379
 And hunting evidence older
 than thirty days isn't there,
 
 240
-00:16:06.797 --> 00:16:08.390
+00:15:12.379 --> 00:15:13.912
 so the monthly run files it.
 
 241
-00:16:08.390 --> 00:16:12.774
+00:15:13.912 --> 00:15:18.153
 The guide is plain about what it couldn't
 verify: the detection rules A P I,
 
 242
-00:16:12.774 --> 00:16:16.935
+00:15:18.153 --> 00:15:22.178
 attack disruption and web content
 filtering in government clouds,
 
 243
-00:16:16.935 --> 00:16:21.765
+00:15:22.178 --> 00:15:26.850
 and the detection test on Windows ten and
 eleven, which Learn's page doesn't list.
 
 244
-00:16:21.765 --> 00:16:23.465
+00:15:26.850 --> 00:15:28.538
 Nothing was run in a tenant.
 
 245
-00:16:23.465 --> 00:16:26.473
+00:15:28.538 --> 00:15:31.499
 Next, read Security
 Operations and Telemetry
 
 246
-00:16:26.473 --> 00:16:29.165
+00:15:31.499 --> 00:15:34.149
 and the devices book,
 which own the design.
 
 247
-00:16:29.165 --> 00:16:29.980
+00:15:34.149 --> 00:15:35.040
 Thank you.

@@ -1,8 +1,3 @@
-b18-application-modernization-technical — slide 10 title becomes "One target: the layers and the recommended choices"; column relabeled; three checks read as a recommendation (slides, notes, narration, README)
-dw-npi-03-migration-path-matrix — Workload ID Premium slide: "the program's position" becomes the workbook's recommendation (bullet, panel label, notes); narration unchanged
-dw-pa-02-emergency-access — notes only: "the program's position is Book 04's" becomes "the workbook recommends Book 04's standard"; narration unchanged
-guide-ansible-technical — self-managed controller and the controller as a privileged NPI as the workbook's recommendations (narration); managed identity first and a certificate credential (notes)
-guide-defender-xdr — the goal as the workbook's risk-based recommendation (goal slide panel heading and narration)
 guide-npi-zero-trust-sase — WD-027, WD-165 and WD-171 as the workbook's recommendations (narration); the NTLM backstop panel and the sources slide
 guide-zero-trust-assessment — a dedicated consent application and the design-guidance label as the workbook's recommendations (narration)
 hr-driven-identity-implementation-part-1 — the contractor system of record as the workbook's recommendation, which the agency decides (narration)
