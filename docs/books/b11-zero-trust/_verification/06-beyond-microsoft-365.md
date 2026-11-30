@@ -25,7 +25,7 @@ Checked October 21, 2026 by writer W2. Source: `docs/whitepapers/zero-trust-whol
 | 17 | BOD 23-01: 7-day discovery, 14-day enumeration, 72-hour CDM ingestion, cloud VMs in scope | One inventory | verified | BOD 23-01 page |
 | 18 | Source: CM-8 and BOD 23-01 "both require a single, authoritative accounting" | One inventory | restated-as-design | Neither says "one inventory"; the chapter presents the single-inventory reading as the program's, grounded in CM-8's no-duplicate-accounting item |
 | 19 | SC-20, SC-21, SC-22 statements | One naming authority | verified | SP 800-53 Rev. 5.2.0 |
-| 20 | Source: SC-20/21/22 "apply the same requirement regardless of whether a workload sits on-network, behind a CSP's native DNS..." | One naming authority | restated-as-design | The controls apply to the organization's resolution service; "authoritative before the fact" is the program's position |
+| 20 | Source: SC-20/21/22 "apply the same requirement regardless of whether a workload sits on-network, behind a CSP's native DNS..." | One naming authority | restated-as-design | The controls apply to the organization's resolution service; "authoritative before the fact" is the workbook's recommendation |
 | 21 | ZTMM Networks Traditional: macro-segmentation, bulk traffic VPN tunnels | No implicit trust | verified | ZTMM Table 4 |
 | 22 | M-22-09 "move away from ... broad enterprise-wide network" | No implicit trust | verified | M-22-09 §III.C.5 |
 | 23 | SP 800-207 assumption 1: private network not an implicit trust zone | No implicit trust | verified | SP 800-207 §2.2 |

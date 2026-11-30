@@ -332,7 +332,7 @@ Never run two Connect Sync servers in active (non-staging) mode against the same
 
 ### Choosing the sign-in method
 
-The sign-in method decides where passwords are validated. Microsoft's comparison and the program's position:[^c09-choose-authn]
+The sign-in method decides where passwords are validated. Microsoft's comparison and the workbook's recommendation:[^c09-choose-authn]
 
 | Criterion | Password hash sync (PHS) | Pass-through authentication (PTA) | Federation (AD FS) |
 |---|---|---|---|
@@ -383,9 +383,9 @@ CISA's Hybrid Identity Solutions Guidance, written under the SCuBA project, comp
 
 ### Managed authentication or federation: the decision record {#managed-or-federated-decision}
 
-The table above compares the methods; an agency that still federates a domain also has to write down why, what keeps the federation safe while it lasts, and what ends it. Microsoft's Zero Trust guidance for Entra ID lists "Use cloud authentication" as a recommendation, because an on-premises federation server is a central authentication point whose compromise lets an attacker forge tokens that impersonate any user, and it points to the migration to password hash sync as the remediation.[^c09-zt-cloud-authn] The program's position is the same: managed authentication with PHS is the target, and federation is kept only on a dated, signed exception.
+The table above compares the methods; an agency that still federates a domain also has to write down why, what keeps the federation safe while it lasts, and what ends it. Microsoft's Zero Trust guidance for Entra ID lists "Use cloud authentication" as a recommendation, because an on-premises federation server is a central authentication point whose compromise lets an attacker forge tokens that impersonate any user, and it points to the migration to password hash sync as the remediation.[^c09-zt-cloud-authn] The workbook recommends the same: managed authentication with PHS as the target, and federation kept only on a dated, signed exception.
 
-**Authority:** Microsoft-recommended (cloud authentication, from "Configure Microsoft Entra for Zero Trust: Protect identities and secrets," read Nov 11, 2026); the program's position (federation only by exception) is risk-based recommended, for the token-forgery risk above.
+**Authority:** Microsoft-recommended (cloud authentication, from "Configure Microsoft Entra for Zero Trust: Protect identities and secrets," read Nov 11, 2026); the workbook's recommendation (federation only by exception) is risk-based recommended, for the token-forgery risk above.
 **Applies:** all tenants with a federated domain. Environment-dependent: GCC tenants use the commercial service.
 
 #### The decision tree
@@ -860,7 +860,7 @@ PIM role settings are defined per role.[^c09-pim-settings] The workbook's recomm
 
 Every activation in the table requires the phishing-resistant authentication context described above.
 
-**Authority:** Risk-based recommended: the role values above are the program's position, for the risk of standing privilege. Microsoft-recommended where the text cites Learn (fewer than five Global Administrators, the authentication context for activation, named approvers). License-dependent: PIM needs Entra ID P2 or Entra ID Governance for every eligible user.
+**Authority:** Risk-based recommended: the role values above are the workbook's recommendation, for the risk of standing privilege. Microsoft-recommended where the text cites Learn (fewer than five Global Administrators, the authentication context for activation, named approvers). License-dependent: PIM needs Entra ID P2 or Entra ID Governance for every eligible user.
 
 **Rollout and evidence.** These standards are rolled out in Phase 5 of the [migration playbook](10-migrating-and-governing.md#phase-5-pim-rollout). The procedure that carries them through the workbook's How template, with rings, rollback, the evidence checklist and the control states, is Book 04's: the per-role settings in [Appendix B](../b04-access/appendix-b-pim-role-settings.md), activation with approval in [Chapter 08](../b04-access/08-pim-self-request-with-approval.md), and the [privileged access implementation guide](../guides/privileged-access-implementation.md)'s gates.
 
@@ -987,7 +987,7 @@ Conditional Access deployment follows three stages:
 Never switch a policy that targets all users from off straight to on. A misconfigured policy can lock out the whole organization, administrators included. Before enforcing any policy, confirm the break-glass exclusion group is excluded, and confirm both emergency accounts can still sign in.
 :::
 
-**Authority:** Risk-based recommended: the stages and durations are the program's position, for the risk of locking out the organization. Microsoft recommends at least a week in report-only, as a deployment tip rather than a product requirement ([Book 04, Chapter 07](../b04-access/07-the-conditional-access-policy-library.md#rollout-from-report-only-to-enforcement)).
+**Authority:** Risk-based recommended: the stages and durations are the workbook's recommendation, for the risk of locking out the organization. Microsoft recommends at least a week in report-only, as a deployment tip rather than a product requirement ([Book 04, Chapter 07](../b04-access/07-the-conditional-access-policy-library.md#rollout-from-report-only-to-enforcement)).
 
 **Change safety, rollback and evidence.** The three stages above are the rings. The per-policy cycle (pre-deployment check, report-only measurement, review and approval, ring-by-ring enforcement with a 48-hour watch), the rollback table that sets each policy back to report-only or off and never deletes it, the policy design matrix, the evidence checklist, the control states and the assessment mapping are kept once, in [Book 04, Chapter 07](../b04-access/07-the-conditional-access-policy-library.md#rollout-from-report-only-to-enforcement). The backout triggers for Phase 6 are in the [playbook](10-migrating-and-governing.md#b02-10-playbook-change-safety).
 

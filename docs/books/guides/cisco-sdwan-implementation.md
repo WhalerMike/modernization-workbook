@@ -159,7 +159,7 @@ CISA issued **ED 26-03, *Mitigate Vulnerabilities in Cisco SD-WAN Systems***, on
 | 5 | **Harden** using the supplemental guidance | Report by March 12, 2026 |
 | 6 | **Report** a summary, a detailed inventory with actions and results, hardening actions, and log delivery | February 26, March 5, March 12 and March 23, 2026 |
 
-The directive page still calls CLAW by its older name, "Cloud Logging Aggregation Warehouse"; [Chapter 03](../b09-network/03-what-tic-3-requires.md) explains the rename. The deadlines are past. The page isn't marked closed, and whether a fabric deployed after March 2026 must report under it is a question for CISA (vendor ask 12). The program's position is that a new deployment performs the same sequence anyway, because it's the best published definition of a clean control plane *(design guidance)*.
+The directive page still calls CLAW by its older name, "Cloud Logging Aggregation Warehouse"; [Chapter 03](../b09-network/03-what-tic-3-requires.md) explains the rename. The deadlines are past. The page isn't marked closed, and whether a fabric deployed after March 2026 must report under it is a question for CISA (vendor ask 12). The workbook recommends that a new deployment perform the same sequence anyway, because it's the best published definition of a clean control plane *(design guidance)*.
 
 The **supplemental hunt and hardening guidance** gives the background:[^cs-supp]
 

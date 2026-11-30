@@ -203,7 +203,7 @@ tasks:
   - {id: AT6.1, phase: 6, name: "Binding coverage measured: certificateUserIds or altSecurityIdentities present and correct for every pilot card holder; the card management system named as the binding writer", dur: 5, after: [ATG3], owner: "Identity engineering, with the PIV program office",
      source: "../books/guides/attribute-driven-migration.md#pki-binding"}
   - {id: D-AT6, kind: decision, phase: 6, name: "Required affinity binding for PIV", after: [AT6.1], owner: "CISO",
-     options: "High affinity in production (the workbook's recommendation), with a custom rule per issuer during the pilot; low affinity until coverage is complete, with a dated end; mixed by issuer",
+     options: "High affinity in production (the workbook's recommendation: a low-affinity binding lets any certificate with the same name sign in), with a custom rule per issuer during the pilot; low affinity until coverage is complete, with a dated end; mixed by issuer",
      late: "PIV sign-in goes to the pilot at the tenant default, which is low affinity",
      source: "../books/b07-pki/06-device-and-user-certificates.md#username-bindings-and-affinity"}
   - {id: AT6.2, phase: 6, name: "High affinity piloted on the pilot cohort before the tenant setting changes; multifactor binding rule by issuer or policy OID", dur: 5, after: [D-AT6], owner: "Identity engineering",

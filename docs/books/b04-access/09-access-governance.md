@@ -235,7 +235,7 @@ One exception to "Remove access" in the privileged rows: a review whose scope co
 
 ### Upon completion: auto-apply and the no-response default
 
-When a review ends, *auto apply results to resource* removes denied users automatically; without it, someone has to apply the results by hand.[^c09-create-review] The *if reviewers don't respond* setting decides what happens to users nobody reviewed: no change, remove access, approve access, or take the system's recommendations.[^c09-create-review] Microsoft warns that combining "remove access" or "take recommendations" with auto-apply can revoke all access to a resource if reviewers don't respond.[^c09-create-review] That is why the program sets "remove access" only where an unreviewed grant is riskier than a lost one (privileged roles and guests), and "no change, escalate" for business applications, where a mass removal would stop work.
+When a review ends, *auto apply results to resource* removes denied users automatically; without it, someone has to apply the results by hand.[^c09-create-review] The *if reviewers don't respond* setting decides what happens to users nobody reviewed: no change, remove access, approve access, or take the system's recommendations.[^c09-create-review] Microsoft warns that combining "remove access" or "take recommendations" with auto-apply can revoke all access to a resource if reviewers don't respond.[^c09-create-review] That is why the workbook recommends "remove access" only where an unreviewed grant is riskier than a lost one (privileged roles and guests), and "no change, escalate" for business applications, where a mass removal would stop work.
 
 For guest-only reviews, a denied guest can either lose only the reviewed membership, or be blocked from signing in for 30 days and then deleted from the tenant; within those 30 days an administrator can re-enable the account.[^c09-create-review][^c09-ar-guests] The program blocks and removes denied guests.
 
@@ -244,7 +244,7 @@ Two review-quality settings matter as much as the cadence:
 - **Decision helpers.** "No sign-in within 30 days" recommends denial for users who haven't signed in during the previous 30 days (for application reviews, sign-in to the application), and "user-to-group affiliation" recommends denial for users far from the rest of the group in the reporting structure.[^c09-create-review][^c09-ar-recs] The machine-learning affiliation recommendation needs Governance.[^c09-licensing]
 - **Justification and reminders.** "Justification required" makes reviewers state a reason for each decision; reminders go to all reviewers halfway through the review.[^c09-create-review]
 
-Bulk approval is the efficient and dangerous part of any review. The program requires justification on every review, and for privileged-role reviews it requires a decision per assignment: reviewers don't accept recommendations in bulk. The service can't prevent a bulk action, so the review history (below) is checked for privileged reviews where one reviewer recorded many identical decisions within minutes.
+Bulk approval is the efficient and dangerous part of any review. The workbook recommends requiring justification on every review and, for privileged-role reviews, a decision per assignment: reviewers don't accept recommendations in bulk. The service can't prevent a bulk action, so the review history (below) is checked for privileged reviews where one reviewer recorded many identical decisions within minutes.
 
 ### From a manual procedure to the service
 

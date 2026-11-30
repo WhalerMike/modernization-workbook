@@ -58,7 +58,7 @@ Which identity holds a password, a certificate or neither, and CyberArk's part f
 
 ## Start with the vendors' own reads
 
-AWS and Oracle each give a way to list what exists. Neither gives the program's view: one list, joined to owners, with every long-lived secret against its exception.
+AWS and Oracle each give a way to list what exists. Neither gives the view the workbook recommends: one list, joined to owners, with every long-lived secret against its exception.
 
 | What the vendor gives | What it leaves to you | What the kit adds |
 |---|---|---|

@@ -202,7 +202,7 @@ def lint(defs: list[tuple[str, dict[str, Any]]], population: list[dict[str, Any]
                 out.append(finding("AA-05", "Finding", fname, name, "automatic policy doesn't both create and remove assignments"))
             grace = _grace_days(auto.get("gracePeriodBeforeAccessRemoval"))
             if grace > STANDARD_MAX_GRACE_DAYS:
-                out.append(finding("AA-06", "Warn", fname, name, f"grace period {grace:g} days is over the program's {STANDARD_MAX_GRACE_DAYS}"))
+                out.append(finding("AA-06", "Warn", fname, name, f"grace period {grace:g} days is over the workbook's recommended {STANDARD_MAX_GRACE_DAYS} days"))
             scope = prog.get("expectedScope")
             if scope is None and tree is not None:
                 scope = sum(1 for u in population if evaluate(tree, u))

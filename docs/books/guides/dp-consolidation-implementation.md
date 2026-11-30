@@ -230,7 +230,7 @@ Copy-Item .\config\hub-design.example.csv .\config\hub-design.csv
 notepad .\config\hub-design.csv
 ```
 
-One row per hub: its region (matching `offices.csv`), its boundary group, its two pull DP servers and its source DPs in rank order. The servers run Windows Server 2019 or later, the workbook's minimum *(risk-based recommended: the program's server standard)*; Learn supports the distribution point role on Windows Server 2019, 2022 and 2025.[^dpi-siteos]
+One row per hub: its region (matching `offices.csv`), its boundary group, its two pull DP servers and its source DPs in rank order. The servers run Windows Server 2019 or later, the workbook's minimum *(risk-based recommended: the workbook's recommended server standard)*; Learn supports the distribution point role on Windows Server 2019, 2022 and 2025.[^dpi-siteos]
 
 ### Step 1.2: run the sizing {#step-1-2}
 

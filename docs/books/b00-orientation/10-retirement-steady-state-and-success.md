@@ -308,7 +308,7 @@ The operating cadence's certificate row therefore watches three engines, not one
 1. The master plan's cutover is Book 01's Phase 4 and gate G4; AD DS retirement (Phase 5, G5) is the step the master plan didn't take, and the program does.
 2. Retire only what the data shows is unused, and keep each rollback working until the next gate. The domain's own DNS zones, domain controller certificates and default account policies stay until the domain retires.
 3. Before any domain controller goes, retain its records and plan to sanitize its storage.
-4. Steady state is a loop: drift becomes a finding with an SLA, the finding an authorized plan, the plan evidence. The agency sets the SLA values; the program sets that there are some.
+4. Steady state is a loop: drift becomes a finding with an SLA, the finding an authorized plan, the plan evidence. The agency sets the SLA values; the workbook recommends that there be some.
 5. Measure success twice: delivery measures that turn green gate by gate, and outcome measures that operations keeps green after the project ends.
 
 ::: {.callout-tip}

@@ -504,7 +504,7 @@ Approvers have **24 hours** to act. A request not approved in that time expires 
 
 ### Extending and renewing
 
-Only Global Administrators and Privileged Role Administrators can extend or renew Microsoft Entra role assignments, and a user's own request to extend or renew is approved by them, not by the approver group configured on the role. Approval of extend and renew requests isn't supported through Graph.[^c08-renew][^c08-approval] Users can request an extension within 14 days of an assignment's expiry.[^c08-renew] The program's position is that renewal of eligibility goes through the access package and review in [Chapter 09](09-access-governance.md), not through ad hoc extensions, and the system security plan describes this second approval path.
+Only Global Administrators and Privileged Role Administrators can extend or renew Microsoft Entra role assignments, and a user's own request to extend or renew is approved by them, not by the approver group configured on the role. Approval of extend and renew requests isn't supported through Graph.[^c08-renew][^c08-approval] Users can request an extension within 14 days of an assignment's expiry.[^c08-renew] The workbook recommends that renewal of eligibility go through the access package and review in [Chapter 09](09-access-governance.md), not through ad hoc extensions, because an extension is approved by the administrators who hold the role rather than by its approver group; the system security plan then describes this second approval path.
 
 ### Approver design and separation of duties {#approver-design-and-separation-of-duties}
 

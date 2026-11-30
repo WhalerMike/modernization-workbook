@@ -47,7 +47,7 @@ The device compliance dashboard groups devices as **Compliant**, **In grace peri
 
 ### Defender risk as a compliance signal
 
-The Windows compliance policy can require a device to be at or under a Defender for Endpoint machine risk score.[^c10-win-compliance] The program sets it on Tier 0 (CP-002 in Chapter 08), so a Defender detection on a privileged access workstation becomes a compliance failure and, through Conditional Access, a loss of access.
+The Windows compliance policy can require a device to be at or under a Defender for Endpoint machine risk score.[^c10-win-compliance] The workbook recommends setting it on Tier 0 (CP-002 in Chapter 08), so a Defender detection on a privileged access workstation becomes a compliance failure and, through Conditional Access, a loss of access.
 
 ## Compliance architecture by platform and ownership {#compliance-architecture}
 
@@ -291,7 +291,7 @@ Update rings allow a quality deferral of 0 to 30 days, deadlines of 2 to 30 days
 
 Windows Autopatch automates update ring management, sequencing and reporting for Windows, Microsoft 365 Apps, Edge and Teams. It is available with Windows Enterprise E3 or E5 (including through Microsoft 365 F3, E3 or E5), Education A3 or A5, Enterprise VDA, and Microsoft 365 Business Premium.[^c10-autopatch-prereq] For GCC, it is included for customers with Microsoft 365 G3 GCC or G5 GCC.[^c10-autopatch-faq] Devices must be Entra joined or hybrid joined, and co-managed devices need the Windows Update policies and device configuration workloads set to Intune or Pilot Intune.[^c10-autopatch-prereq] When Autopatch manages a device, it creates and maintains the update rings; administrators shouldn't assign their own rings to those devices.[^c10-update-rings]
 
-The program's position: use Autopatch where the license allows, and keep the ring table above as the specification Autopatch's groups are configured to. Either way, the ring values are what the assessor reads for SI-2.
+The workbook recommends Autopatch where the license allows, because it maintains the rings for you, with the ring table above kept as the specification Autopatch's groups are configured to; without the license, the agency manages the rings itself. Either way, the ring values are what the assessor reads for SI-2.
 
 ### Expedited quality updates {#expedited-quality-updates}
 
@@ -423,7 +423,7 @@ The program reconciles them weekly on the Entra device ID. The Defender record c
 
 ### Stale records
 
-- **Intune cleanup rules** hide devices that haven't checked in for a set number of days, from 30 to 270, per platform. They don't wipe or retire anything, and a hidden device reappears if it checks in before its device certificate expires. Hidden devices aren't removed from Entra ID.[^c10-cleanup] The program sets 90 days for Windows.
+- **Intune cleanup rules** hide devices that haven't checked in for a set number of days, from 30 to 270, per platform. They don't wipe or retire anything, and a hidden device reappears if it checks in before its device certificate expires. Hidden devices aren't removed from Entra ID.[^c10-cleanup] The workbook recommends 90 days for Windows, so a device that has stopped checking in drops out of view within a quarter; the agency can choose any value from 30 to 270.
 - **Entra ID stale devices** are found by `approximateLastSignInDateTime`, which isn't updated on every sign-in; Microsoft advises not treating anything newer than about 21 days as stale, and disabling a device for a grace period before deleting it.[^c10-stale] Hybrid-joined devices are disabled or deleted in Active Directory and the change syncs; deleting one only in Entra ID brings it back as a new pending object.[^c10-stale]
 - **BitLocker keys go with the device object.** Deleting an Entra device deletes the recovery keys stored on it, with no way to recover them.[^c10-stale] The program exports keys for any device it deletes, into the key escrow record set, before the delete runs.
 

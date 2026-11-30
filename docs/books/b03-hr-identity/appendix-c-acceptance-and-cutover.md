@@ -66,7 +66,7 @@ When the proof holds, the manual path for creating and changing accounts in that
 
 Cutting a population over to HR-driven provisioning is an enforcement step: from then on the pipeline creates, changes and disables its accounts. The sections above are its procedure; this one adds what the workbook's How template asks ([Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#how-section-template)).
 
-**Authority:** Microsoft-recommended: API-driven inbound provisioning, its provisioning logs, and pausing a provisioning job (Chapter 05 and the notes here). The acceptance tests, the seven-day sole-source proof and the rings are risk-based recommended, the program's position for the risk of a separated person keeping access or an active one losing it.
+**Authority:** Microsoft-recommended: API-driven inbound provisioning, its provisioning logs, and pausing a provisioning job (Chapter 05 and the notes here). The acceptance tests, the seven-day sole-source proof and the rings are risk-based recommended, the workbook's recommendation for the risk of a separated person keeping access or an active one losing it.
 **Applies:** License-dependent: API-driven inbound provisioning is included from Entra ID P1; the Lifecycle Workflows that back it need Entra ID Governance ([Chapter 08](08-joiner-mover-leaver.md#b03-08-rollout-and-evidence)). Environment-dependent: none; a GCC tenant uses Entra ID in the commercial cloud.
 
 | Subsection | For the cutover |

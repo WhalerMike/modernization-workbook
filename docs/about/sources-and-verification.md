@@ -105,7 +105,7 @@ None of this makes the workbook right. In particular:
 - **Some sources can't be read in full.** Contracts, agency configuration and vendor pricing are often not public, and some pages refuse automated access. Those gaps are listed, not filled.
 - **Summaries can drift from the page.** Some checks were made with tools that summarize a page rather than return its exact text. A quote checked that way is weaker evidence until it is checked against the raw page, which is what the independent passes do.
 - **Absence is a search, not a proof.** "The source doesn't mention contractors" means a full-text search found nothing, which depends on the search.
-- **Design guidance is judgment.** Labelled or not, it is the program's view of how to build something, and it can be wrong in ways no source will reveal. That is why research has a Proved step.
+- **Design guidance is judgment.** Labelled or not, it is the workbook's recommendation for how to build something, which the agency decides whether to follow, and it can be wrong in ways no source will reveal. That is why research has a Proved step.
 - **The same people write and check most pages.** Independent passes and readers' reports are the counterweight.
 
 ## Reporting an error

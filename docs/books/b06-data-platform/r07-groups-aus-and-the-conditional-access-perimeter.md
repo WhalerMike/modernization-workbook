@@ -137,7 +137,7 @@ ALTER ROLE [app_reader] ADD MEMBER [SQL-PRD-APP01-AppDb-Reader];   -- a user-def
 GO
 ```
 
-Microsoft Entra authentication on SQL Server can also be configured without Azure Arc, by hand, on Windows;[^r07-entra-sql] the program requires the Arc path because it is the managed, repeatable one ([Runbook R04](r04-arc-deployment-and-managed-identity.md)). A display name that isn't unique in the tenant makes `CREATE LOGIN` fail; the `WITH OBJECT_ID` extension resolves it.[^r07-nonunique]
+Microsoft Entra authentication on SQL Server can also be configured without Azure Arc, by hand, on Windows;[^r07-entra-sql] the workbook recommends the Arc path because it is the managed, repeatable one ([Runbook R04](r04-arc-deployment-and-managed-identity.md)). A display name that isn't unique in the tenant makes `CREATE LOGIN` fail; the `WITH OBJECT_ID` extension resolves it.[^r07-nonunique]
 
 **`New-FMPGroupLoginScript`**, in the `FMPSqlServerMigration` module, generates these statements from the classified inventory, idempotent and dry-run, the way Runbook R05 generates per-principal logins from the audit CSV. It emits a `CREATE LOGIN ... FROM EXTERNAL PROVIDER` only for groups whose `becomes_sql_login` flag is true; mail-only distribution or Unified groups and `review` groups appear as commented-out lines, so a distribution list can never become a SQL Server login. Like the R05 emitter it has no `-Server` or `-Execute` surface. It opens no SQL connection, and the script is the deliverable.
 

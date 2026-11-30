@@ -52,7 +52,7 @@ Read the guide's [What the directive requires](../../books/guides/cisco-sdwan-im
 5. **Harden**, using the same guidance.
 6. **Report** to CISA.
 
-The deadlines are past. The program's position is that a new deployment performs the same sequence anyway, because it's the best published definition of a clean control plane. The guide turns it into [six gate lines](../../books/guides/cisco-sdwan-implementation.md#the-gate-as-a-checklist); this module covers lines 1 and 2, the inventory and the floor, and Module 3 covers the hunt, the logs and the hardening.
+The deadlines are past. The workbook recommends that a new deployment perform the same sequence anyway, because it's the best published definition of a clean control plane. The guide turns it into [six gate lines](../../books/guides/cisco-sdwan-implementation.md#the-gate-as-a-checklist); this module covers lines 1 and 2, the inventory and the floor, and Module 3 covers the hunt, the logs and the hardening.
 
 ## Unit 2: The floor, and the rule behind it (12 minutes)
 

@@ -177,7 +177,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/hr-driven-identity-code/hr
       AA-07 Finding: REQUEST with no fallback: request policy doesn't route to the manager with a fallback approver
       AA-09 Finding: AUTO infra admin eligibility: tier T1 access assigned by rule; privileged access is requested and activated through PIM
       AA-04 Warn: AUTO Program Ops by department name: rule reads no coded slot or worker type; write it on the codes HR owns
-      AA-06 Warn: AUTO Program Ops by department name: grace period 30 days is over the program's 14
+      AA-06 Warn: AUTO Program Ops by department name: grace period 30 days is over the workbook's recommended 14 days
     ```
 
     The exit code is 2 (type `$LASTEXITCODE` to see it). Find AA-01 (a rule on `memberOf`), AA-02 (two users match two automatic policies on one package) and AA-09 (tier T1 access assigned by rule).

@@ -194,7 +194,7 @@ Access to an enterprise application is granted through security groups, never by
 - Assignment doesn't cascade to nested groups. Only direct members of an assigned group get access.[^c06-assign][^c06-access-mgmt]
 - An app can be set to require assignment, so only assigned users and groups can sign in, and an app that requires assignment always needs admin consent for its permissions.[^c06-assign]
 
-The program sets **Assignment required** on every enterprise application, assigns only groups with direct members, and treats any nested group found in review as a finding to fix immediately.
+The workbook recommends setting **Assignment required** on every enterprise application, assigning only groups with direct members, and treating any nested group found in review as a finding to fix immediately.
 
 Access groups follow one naming convention so that reviews, alerts and the registry line up: `APP-<AppShortName>-<AccessRole>-<RiskTier>`, where the risk tier is `R1`, `R2` or `R3`, for example `APP-PAYROLL-USERS-R1`, `APP-PAYROLL-ADMINS-R1`, `APP-HRPORTAL-READONLY-R2` and `APP-PROJMGR-USERS-R3`. The short name matches the registry entry. Non-compliant names are flagged in review and renamed.
 

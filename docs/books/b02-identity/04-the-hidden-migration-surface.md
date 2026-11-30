@@ -274,7 +274,7 @@ Decommission domain controllers without redirecting time and authentication fail
 - Computers that aren't joined to a domain, which includes Microsoft Entra joined Windows devices, get time from `time.windows.com` by default.[^c04-w32time]
 - Intune can set the NTP source explicitly through the `ADMX_W32Time` policy area (Configure Windows NTP Client, `NtpServer`), whose default value is `time.windows.com,0x09`.[^c04-w32time-csp]
 
-The program's position is to set the time source by policy before any domain controller is decommissioned, rather than rely on defaults, and to choose the source deliberately: many agencies require an authoritative government time source. Microsoft notes that manually specified NTP sources aren't authenticated, unlike time inside the domain hierarchy.[^c04-w32time]
+The workbook recommends setting the time source by policy before any domain controller is decommissioned, rather than relying on defaults, and choosing the source deliberately: many agencies require an authoritative government time source. Microsoft notes that manually specified NTP sources aren't authenticated, unlike time inside the domain hierarchy.[^c04-w32time]
 
 ### DFS and file services (DM_080, medium)
 
