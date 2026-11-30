@@ -1,65 +1,65 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.901
+00:00:00.100 --> 00:00:04.797
 Every application that changes
 passes four gates: its disposition,
 
 2
-00:00:04.901 --> 00:00:08.712
+00:00:04.797 --> 00:00:08.487
 a design review, every pull
 request, and every release.
 
 3
-00:00:08.712 --> 00:00:12.863
+00:00:08.487 --> 00:00:11.988
 Two are meetings and two are
 automation, and that's deliberate.
 
 4
-00:00:12.863 --> 00:00:16.964
+00:00:11.988 --> 00:00:15.754
 The daily ones run in the pipeline,
 on protected branches that bind
 
 5
-00:00:16.964 --> 00:00:21.288
+00:00:15.754 --> 00:00:19.725
 administrators too, because a gate
 that's run as a meeting gets skipped.
 
 6
-00:00:21.288 --> 00:00:25.419
+00:00:19.725 --> 00:00:23.335
 Each gate leaves proof, so the evidence
 builds up as the work happens,
 
 7
-00:00:25.419 --> 00:00:28.813
+00:00:23.335 --> 00:00:26.300
 instead of screenshots the
 month before an assessment.
 
 8
-00:00:28.813 --> 00:00:33.139
+00:00:26.300 --> 00:00:30.426
 And the four run inside the system's
 own five life-cycle review gates,
 
 9
-00:00:33.139 --> 00:00:36.075
+00:00:30.426 --> 00:00:33.225
 from concept through
 operate, not beside them.
 
 10
-00:00:36.075 --> 00:00:39.663
+00:00:33.225 --> 00:00:36.443
 One threshold belongs to the
 authorizing official alone:
 
 11
-00:00:39.663 --> 00:00:43.700
+00:00:36.443 --> 00:00:40.063
 when a change is significant enough
 to reopen the authorization.
 
 12
-00:00:43.700 --> 00:00:46.638
+00:00:40.063 --> 00:00:42.887
 Set it early, and let
 design review apply it.
 
 13
-00:00:46.638 --> 00:00:47.963
+00:00:42.887 --> 00:00:44.500
 Now, how it runs.

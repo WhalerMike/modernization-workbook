@@ -1,8 +1,3 @@
-b16-people — "the program's position" becomes "the workbook's view" (notes)
-b16-people-executive — occupational code use reads as the workbook's recommendation (notes and narration)
-b17-ai-identity-technical — AI Administrator through PIM reads as a recommendation (notes)
-b18-application-modernization — "Program's choice" column becomes "Recommended"; stack reads as recommendations (slide and notes)
-b18-application-modernization-executive — stack bullet and narration read as the workbook's recommendations (slide, notes, narration)
 b18-application-modernization-technical — slide 10 title becomes "One target: the layers and the recommended choices"; column relabeled; three checks read as a recommendation (slides, notes, narration, README)
 dw-npi-03-migration-path-matrix — Workload ID Premium slide: "the program's position" becomes the workbook's recommendation (bullet, panel label, notes); narration unchanged
 dw-pa-02-emergency-access — notes only: "the program's position is Book 04's" becomes "the workbook recommends Book 04's standard"; narration unchanged

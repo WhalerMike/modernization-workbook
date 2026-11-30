@@ -196,756 +196,756 @@ behind requirements it already has.
 Let's look at those requirements.
 
 43
-00:02:26.550 --> 00:02:30.175
+00:02:26.600 --> 00:02:30.375
 FISMA is a staffing requirement
 as much as a course requirement.
 
 44
-00:02:30.175 --> 00:02:33.781
+00:02:30.375 --> 00:02:33.619
 The agency head must have enough
 trained people to comply,
 
 45
-00:02:33.781 --> 00:02:38.288
+00:02:33.619 --> 00:02:37.737
 and the CIO trains and oversees those
 with significant security duties.
 
 46
-00:02:38.288 --> 00:02:43.140
+00:02:37.737 --> 00:02:42.373
 OPM's rule names five audiences, from
 every user to IT operations staff,
 
 47
-00:02:43.140 --> 00:02:47.825
+00:02:42.373 --> 00:02:46.848
 and agencies must code their cyber
 positions to the NICE Framework,
 
 48
-00:02:47.825 --> 00:02:50.000
+00:02:46.848 --> 00:02:48.926
 NIST's vocabulary of work roles.
 
 49
-00:02:50.000 --> 00:02:52.163
+00:02:48.926 --> 00:02:51.063
 But those codes haven't been reliable.
 
 50
-00:02:52.163 --> 00:02:57.630
+00:02:51.063 --> 00:02:56.226
 GAO found most agencies had miscoded a
 share of their IT management positions,
 
 51
-00:02:57.630 --> 00:03:02.088
+00:02:56.226 --> 00:03:00.437
 so the program treats codes as one
 roster input, not settled fact.
 
 52
-00:03:02.088 --> 00:03:04.962
+00:03:00.437 --> 00:03:03.213
 Just as important is what
 the rules don't require.
 
 53
-00:03:04.962 --> 00:03:07.469
+00:03:03.213 --> 00:03:05.692
 There's no civilian certification mandate,
 
 54
-00:03:07.469 --> 00:03:10.812
+00:03:05.692 --> 00:03:08.999
 and no annual training number
 beyond the awareness floor.
 
 55
-00:03:10.812 --> 00:03:14.087
+00:03:08.999 --> 00:03:12.110
 Now, what the program actually teaches.
 
 56
-00:03:19.100 --> 00:03:21.625
+00:03:15.860 --> 00:03:18.385
 The program separates
 education from training.
 
 57
-00:03:21.625 --> 00:03:27.125
+00:03:18.385 --> 00:03:23.885
 Education builds the mental model, for
 everyone, before anyone touches a tool.
 
 58
-00:03:27.125 --> 00:03:31.675
+00:03:23.885 --> 00:03:28.435
 It teaches six ideas in order, because
 each depends on the one before.
 
 59
-00:03:31.675 --> 00:03:34.825
+00:03:28.435 --> 00:03:31.585
 For example: identity
 is the starting point,
 
 60
-00:03:34.825 --> 00:03:39.725
+00:03:31.585 --> 00:03:36.485
 one map replaces many inventories,
 and drift is the feedback signal.
 
 61
-00:03:39.725 --> 00:03:44.197
+00:03:36.485 --> 00:03:40.957
 Someone who holds those ideas understands
 why the help desk now asks for
 
 62
-00:03:44.197 --> 00:03:47.476
+00:03:40.957 --> 00:03:44.236
 verification, why a role is
 activated instead of held,
 
 63
-00:03:47.476 --> 00:03:49.637
+00:03:44.236 --> 00:03:46.397
 and why a screenshot isn't evidence.
 
 64
-00:03:49.637 --> 00:03:53.314
+00:03:46.397 --> 00:03:50.074
 Orientation comes in a few
 forms, including a walkthrough,
 
 65
-00:03:53.314 --> 00:03:57.987
+00:03:50.074 --> 00:03:54.747
 a self-serve written path, and a short
 briefing for auditors and assessors.
 
 66
-00:03:57.987 --> 00:04:01.824
+00:03:54.747 --> 00:03:58.584
 Then training follows, by role,
 in four tracks: compliance,
 
 67
-00:04:01.824 --> 00:04:06.640
+00:03:58.584 --> 00:04:03.400
 for people who evidence controls;
 implementation, for people who build;
 
 68
-00:04:06.640 --> 00:04:11.538
+00:04:03.400 --> 00:04:08.298
 vendor training and labs; and end-user
 training for everyone who signs in.
 
 69
-00:04:11.538 --> 00:04:14.090
+00:04:08.298 --> 00:04:10.850
 Let's take the compliance track first.
 
 70
-00:04:17.840 --> 00:04:22.978
+00:04:14.600 --> 00:04:19.738
 The compliance track is for the people
 who read evidence rather than build it:
 
 71
-00:04:22.978 --> 00:04:27.152
+00:04:19.738 --> 00:04:23.912
 ISSOs, compliance staff, assessors
 and authorizing officials.
 
 72
-00:04:27.152 --> 00:04:29.978
+00:04:23.912 --> 00:04:26.738
 It teaches one skill above all, tracing.
 
 73
-00:04:29.978 --> 00:04:34.421
+00:04:26.738 --> 00:04:31.181
 Given a control, name the mechanism
 that closes it, the book that built it,
 
 74
-00:04:34.421 --> 00:04:39.166
+00:04:31.181 --> 00:04:35.926
 the record it emits, and where that
 record sits in the authorization package.
 
 75
-00:04:39.166 --> 00:04:43.715
+00:04:35.926 --> 00:04:40.475
 Given a record, work back to its control
 and say whether it's still current.
 
 76
-00:04:43.715 --> 00:04:49.013
+00:04:40.475 --> 00:04:45.773
 A foundations module covers the essentials,
 like the Risk Management Framework,
 
 77
-00:04:49.013 --> 00:04:54.153
+00:04:45.773 --> 00:04:50.913
 who owes which proof, and why Moderate and
 FedRAMP's Class C are two facts, not one.
 
 78
-00:04:54.153 --> 00:04:58.840
+00:04:50.913 --> 00:04:55.600
 Then the modules follow the program's evidence
 areas, and each teaches a discipline.
 
 79
-00:04:58.840 --> 00:05:02.296
+00:04:55.600 --> 00:04:59.056
 For example, a policy
 screenshot can't show a sign-in
 
 80
-00:05:02.296 --> 00:05:05.752
+00:04:59.056 --> 00:05:02.512
 was phishing-resistant; only
 the sign-in record can.
 
 81
-00:05:05.752 --> 00:05:09.739
+00:05:02.512 --> 00:05:06.499
 The capstone is a continuous-monitoring
 narrative for one system.
 
 82
-00:05:09.739 --> 00:05:11.730
+00:05:06.499 --> 00:05:08.490
 Next, the builders.
 
 83
-00:05:15.480 --> 00:05:20.114
+00:05:12.240 --> 00:05:16.874
 The implementation track teaches the
 same estate from the engineer's chair,
 
 84
-00:05:20.114 --> 00:05:24.968
+00:05:16.874 --> 00:05:21.728
 in build modules from DNS and address
 management through to day-two operations.
 
 85
-00:05:24.968 --> 00:05:27.242
+00:05:21.728 --> 00:05:24.002
 The order is a real dependency chain.
 
 86
-00:05:27.242 --> 00:05:31.787
+00:05:24.002 --> 00:05:28.547
 You address before you identify,
 identify before you shape transport,
 
 87
-00:05:31.787 --> 00:05:36.567
+00:05:28.547 --> 00:05:33.327
 and so on, and day two comes last because
 it runs what everything else built.
 
 88
-00:05:36.567 --> 00:05:39.980
+00:05:33.327 --> 00:05:36.740
 Every module ends the same
 way: done means it works and
 
 89
-00:05:39.980 --> 00:05:43.392
+00:05:36.740 --> 00:05:40.152
 its evidence has landed where
 an assessor can read it.
 
 90
-00:05:43.392 --> 00:05:45.792
+00:05:40.152 --> 00:05:42.552
 And every lab teaches three habits.
 
 91
-00:05:45.792 --> 00:05:47.630
+00:05:42.552 --> 00:05:44.390
 Observe before you enforce.
 
 92
-00:05:47.630 --> 00:05:51.893
+00:05:44.390 --> 00:05:48.653
 Keep a way back in, with emergency
 access accounts created first.
 
 93
-00:05:51.893 --> 00:05:54.555
+00:05:48.653 --> 00:05:51.315
 And export the record, not a screenshot.
 
 94
-00:05:54.555 --> 00:05:58.405
+00:05:51.315 --> 00:05:55.165
 Certifications are examples,
 not proof, and they change.
 
 95
-00:05:58.405 --> 00:06:02.603
+00:05:55.165 --> 00:05:59.363
 One major Microsoft security exam
 was just retired and replaced,
 
 96
-00:06:02.603 --> 00:06:06.567
+00:05:59.363 --> 00:06:03.327
 so the program re-checks its
 certification list at every gate.
 
 97
-00:06:06.567 --> 00:06:09.080
+00:06:03.327 --> 00:06:05.840
 So how does the program certify people?
 
 98
-00:06:12.830 --> 00:06:15.605
+00:06:09.590 --> 00:06:12.365
 Federal guidance asks
 for more than completion.
 
 99
-00:06:15.605 --> 00:06:17.798
+00:06:12.365 --> 00:06:14.558
 It asks agencies to test knowledge,
 
 100
-00:06:17.798 --> 00:06:21.805
+00:06:14.558 --> 00:06:18.565
 ideally with practical assessments
 that mimic the actual work.
 
 101
-00:06:21.805 --> 00:06:24.837
+00:06:18.565 --> 00:06:21.597
 So the program certifies
 only what a person can show,
 
 102
-00:06:24.837 --> 00:06:27.305
+00:06:21.597 --> 00:06:24.065
 with an artifact someone else could check.
 
 103
-00:06:27.305 --> 00:06:30.655
+00:06:24.065 --> 00:06:27.415
 Every capstone is scored
 on one four-level scale.
 
 104
-00:06:30.655 --> 00:06:32.367
+00:06:27.415 --> 00:06:29.127
 At the bottom, it's missing.
 
 105
-00:06:32.367 --> 00:06:35.402
+00:06:29.127 --> 00:06:32.162
 In the middle, it names the
 right books but gets the
 
 106
-00:06:35.402 --> 00:06:39.104
+00:06:32.162 --> 00:06:35.864
 controls or evidence wrong, or
 it traces the chain correctly.
 
 107
-00:06:39.104 --> 00:06:42.659
+00:06:35.864 --> 00:06:39.419
 At the top, it's assessor-ready:
 a real, dated result,
 
 108
-00:06:42.659 --> 00:06:46.480
+00:06:39.419 --> 00:06:43.240
 with an honest statement of
 what isn't evaluated yet.
 
 109
-00:06:46.480 --> 00:06:49.647
+00:06:43.240 --> 00:06:46.407
 An after-action report with
 no findings scores zero,
 
 110
-00:06:49.647 --> 00:06:53.918
+00:06:46.407 --> 00:06:50.678
 and so does a training percentage
 with no per-person records behind it.
 
 111
-00:06:53.918 --> 00:06:58.087
+00:06:50.678 --> 00:06:54.847
 Two credentials follow, one for
 builders and one for assessors,
 
 112
-00:06:58.087 --> 00:06:59.931
+00:06:54.847 --> 00:06:56.691
 and both expire after a year.
 
 113
-00:06:59.931 --> 00:07:04.018
+00:06:56.691 --> 00:07:00.778
 An industry certification can waive
 a module, but never a capstone.
 
 114
-00:07:04.018 --> 00:07:06.790
+00:07:00.778 --> 00:07:03.550
 Next, vendor training and labs.
 
 115
-00:07:10.540 --> 00:07:12.463
+00:07:07.300 --> 00:07:09.223
 Vendors teach their products,
 
 116
-00:07:12.463 --> 00:07:16.077
+00:07:09.223 --> 00:07:12.837
 and this book names them as
 examples, never endorsements.
 
 117
-00:07:16.077 --> 00:07:20.626
+00:07:12.837 --> 00:07:17.386
 A vendor course earns a place only if it
 maps to a book procedure, it's current,
 
 118
-00:07:20.626 --> 00:07:23.193
+00:07:17.386 --> 00:07:19.953
 the agency can keep the completion record,
 
 119
-00:07:23.193 --> 00:07:26.640
+00:07:19.953 --> 00:07:23.400
 and the agency knows how the
 vendor handles learner data.
 
 120
-00:07:26.640 --> 00:07:29.514
+00:07:23.400 --> 00:07:26.274
 That record point matters,
 because exam records
 
 121
-00:07:29.514 --> 00:07:32.603
+00:07:26.274 --> 00:07:29.363
 tied to a work account vanish
 when the person leaves.
 
 122
-00:07:32.603 --> 00:07:36.190
+00:07:29.363 --> 00:07:32.950
 Lab environments are harder to
 get than most programs expect.
 
 123
-00:07:36.190 --> 00:07:37.915
+00:07:32.950 --> 00:07:34.675
 The free sandboxes are gone,
 
 124
-00:07:37.915 --> 00:07:41.890
+00:07:34.675 --> 00:07:38.650
 and the developer sandbox isn't
 offered in any government cloud.
 
 125
-00:07:41.890 --> 00:07:45.839
+00:07:38.650 --> 00:07:42.599
 So the program office arranges lab
 tenants, and before each gate the
 
 126
-00:07:45.839 --> 00:07:50.140
+00:07:42.599 --> 00:07:46.900
 team rehearses once in the agency's
 own non-production government tenant.
 
 127
-00:07:50.140 --> 00:07:54.460
+00:07:46.900 --> 00:07:51.220
 And every lab follows the same rules,
 starting with never production,
 
 128
-00:07:54.460 --> 00:07:57.340
+00:07:51.220 --> 00:07:54.100
 synthetic data only, and
 tear it down at the end.
 
 129
-00:07:57.340 --> 00:07:59.150
+00:07:54.100 --> 00:07:55.910
 Now, everyone else.
 
 130
-00:08:02.900 --> 00:08:05.004
+00:07:59.660 --> 00:08:01.764
 Every user will sign in differently.
 
 131
-00:08:05.004 --> 00:08:09.768
+00:08:01.764 --> 00:08:06.528
 Federal policy requires phishing-resistant
 sign-in for staff, contractors
 
 132
-00:08:09.768 --> 00:08:14.459
+00:08:06.528 --> 00:08:11.219
 and partners, and passwords, one-time
 codes and push approvals don't qualify.
 
 133
-00:08:14.459 --> 00:08:18.906
+00:08:11.219 --> 00:08:15.666
 So users learn a PIV card, Windows
 Hello for Business or a passkey,
 
 134
-00:08:18.906 --> 00:08:21.508
+00:08:15.666 --> 00:08:18.268
 with at least two methods registered.
 
 135
-00:08:21.508 --> 00:08:25.595
+00:08:18.268 --> 00:08:22.355
 The course is a handful of
 short modules, covering sign-in,
 
 136
-00:08:25.595 --> 00:08:29.333
+00:08:22.355 --> 00:08:26.093
 recovery, devices, where
 files now live, and reporting.
 
 137
-00:08:29.333 --> 00:08:33.878
+00:08:26.093 --> 00:08:30.638
 The last module matters most: what
 the help desk will and won't ask.
 
 138
-00:08:33.878 --> 00:08:37.492
+00:08:30.638 --> 00:08:34.252
 The help desk becomes a target
 the moment users trust it,
 
 139
-00:08:37.492 --> 00:08:40.867
+00:08:34.252 --> 00:08:37.627
 and attackers have posed as
 IT staff to exploit that.
 
 140
-00:08:40.867 --> 00:08:45.695
+00:08:37.627 --> 00:08:42.455
 So users learn that the real help desk
 never asks for a password, a PIN or a code,
 
 141
-00:08:45.695 --> 00:08:48.376
+00:08:42.455 --> 00:08:45.136
 never asks you to approve
 a prompt for them,
 
 142
-00:08:48.376 --> 00:08:51.824
+00:08:45.136 --> 00:08:48.584
 and never sends a pass to an
 address you give on the call.
 
 143
-00:08:51.824 --> 00:08:53.980
+00:08:48.584 --> 00:08:50.740
 Next, who owns all this.
 
 144
-00:08:57.730 --> 00:09:01.180
+00:08:54.490 --> 00:08:57.940
 Ask who owns training and
 three offices answer at once.
 
 145
-00:09:01.180 --> 00:09:05.905
+00:08:57.940 --> 00:09:02.665
 Between them, nobody owns whether people
 can do the new job on the day it changes.
 
 146
-00:09:05.905 --> 00:09:08.405
+00:09:02.665 --> 00:09:05.165
 So the program keeps one decider per row.
 
 147
-00:09:08.405 --> 00:09:14.030
+00:09:05.165 --> 00:09:10.790
 The sponsor and CIO fund the learning program
 and decide each wave's readiness plan.
 
 148
-00:09:14.030 --> 00:09:17.879
+00:09:10.790 --> 00:09:14.639
 The CISO owns the training
 policy, the completion threshold,
 
 149
-00:09:17.879 --> 00:09:22.030
+00:09:14.639 --> 00:09:18.790
 and the exact words users are taught
 about sign-in and the help desk.
 
 150
-00:09:22.030 --> 00:09:25.091
+00:09:18.790 --> 00:09:21.851
 The human capital office
 owns workforce strategy,
 
 151
-00:09:25.091 --> 00:09:28.080
+00:09:21.851 --> 00:09:24.840
 position coding, and the
 facts behind the rosters.
 
 152
-00:09:28.080 --> 00:09:31.717
+00:09:24.840 --> 00:09:28.477
 The training lead builds the
 curriculum and reports the numbers,
 
 153
-00:09:31.717 --> 00:09:33.468
+00:09:28.477 --> 00:09:30.228
 but never declares a wave ready.
 
 154
-00:09:33.468 --> 00:09:35.214
+00:09:30.228 --> 00:09:31.974
 Supervisors own completion,
 
 155
-00:09:35.214 --> 00:09:38.780
+00:09:31.974 --> 00:09:35.540
 and the help desk manager decides
 whether the desk is ready.
 
 156
-00:09:38.780 --> 00:09:41.242
+00:09:35.540 --> 00:09:38.002
 Contractors can build and deliver it all,
 
 157
-00:09:41.242 --> 00:09:43.993
+00:09:38.002 --> 00:09:40.753
 but government officials
 make the decisions.
 
 158
-00:09:43.993 --> 00:09:46.000
+00:09:40.753 --> 00:09:42.760
 Next, the calendar.
 
 159
-00:09:49.750 --> 00:09:54.125
+00:09:46.510 --> 00:09:50.885
 The curriculum runs on the roadmap's
 calendar, and the planning rule is simple.
 
 160
-00:09:54.125 --> 00:09:58.199
+00:09:50.885 --> 00:09:54.959
 No gate is scheduled without its
 training dates, and no wave without
 
 161
-00:09:58.199 --> 00:10:02.200
+00:09:54.959 --> 00:09:58.960
 its training window, so a wave that
 slips moves its training with it.
 
 162
-00:10:02.200 --> 00:10:05.750
+00:09:58.960 --> 00:10:02.510
 Each gate carries a training
 check beside its technical exit.
 
 163
-00:10:05.750 --> 00:10:09.081
+00:10:02.510 --> 00:10:05.841
 Early on, the help desk is
 trained on verification
 
 164
-00:10:09.081 --> 00:10:12.250
+00:10:05.841 --> 00:10:09.010
 and administrators on
 just-in-time activation.
 
 165
-00:10:12.250 --> 00:10:14.525
+00:10:09.010 --> 00:10:11.285
 Users are trained before their waves.
 
 166
-00:10:14.525 --> 00:10:19.012
+00:10:11.285 --> 00:10:15.772
 And by the last gate, no course still
 teaches an Active Directory procedure.
 
 167
-00:10:19.012 --> 00:10:22.800
+00:10:15.772 --> 00:10:19.560
 The help desk goes first: no
 technician gets a help desk role
 
 168
-00:10:22.800 --> 00:10:26.587
+00:10:19.560 --> 00:10:23.347
 until their training and
 verification check are on record.
 
 169
-00:10:26.587 --> 00:10:31.017
+00:10:23.347 --> 00:10:27.777
 Before each wave there's a countdown,
 starting with champions and managers,
 
 170
-00:10:31.017 --> 00:10:35.588
+00:10:27.777 --> 00:10:32.348
 then the help desk, then users with
 reminders, and finally the readiness check.
 
 171
-00:10:35.588 --> 00:10:37.238
+00:10:32.348 --> 00:10:33.998
 The timings are on the slide.
 
 172
-00:10:37.238 --> 00:10:39.030
+00:10:33.998 --> 00:10:35.790
 So how do you know it worked?
 
 173
-00:10:42.780 --> 00:10:45.517
+00:10:39.540 --> 00:10:42.277
 A completion record says
 someone finished a course.
 
 174
-00:10:45.517 --> 00:10:49.156
+00:10:42.277 --> 00:10:45.916
 Readiness says they can do the
 job on the day the change arrives.
 
 175
-00:10:49.156 --> 00:10:53.740
+00:10:45.916 --> 00:10:50.500
 The program measures four levels,
 following NIST's learning guide: how people
 
 176
-00:10:53.740 --> 00:10:56.964
+00:10:50.500 --> 00:10:53.724
 reacted, what they learned,
 how their behavior changed,
 
 177
-00:10:56.964 --> 00:10:58.755
+00:10:53.724 --> 00:10:55.515
 and what results the gates saw.
 
 178
-00:10:58.755 --> 00:11:03.367
+00:10:55.515 --> 00:11:00.127
 The rule is completion for everyone,
 and competence wherever a mistake is
 
 179
-00:11:03.367 --> 00:11:08.205
+00:11:00.127 --> 00:11:04.965
 a security event, like help desk
 technicians and privileged administrators.
 
 180
-00:11:08.205 --> 00:11:11.942
+00:11:04.965 --> 00:11:08.702
 For them, completion without a
 passing assessment doesn't count.
 
 181
-00:11:11.942 --> 00:11:15.532
+00:11:08.702 --> 00:11:12.292
 For end users, the most direct
 measure is sign-in method
 
 182
-00:11:15.532 --> 00:11:19.042
+00:11:12.292 --> 00:11:15.802
 registration by wave, and it
 costs nothing to collect.
 
 183
-00:11:19.042 --> 00:11:22.717
+00:11:15.802 --> 00:11:19.477
 A wave that isn't ready moves
 its date, not its threshold.
 
 184
-00:11:22.717 --> 00:11:27.245
+00:11:19.477 --> 00:11:24.005
 And the steering committee gets one
 page at every meeting, in counts,
 
 185
-00:11:27.245 --> 00:11:31.854
+00:11:24.005 --> 00:11:28.614
 not names, with privileged gaps
 counted, because each one is a finding.
 
 186
-00:11:31.854 --> 00:11:34.080
+00:11:28.614 --> 00:11:30.840
 That brings us to the decisions.
 
 187
-00:11:37.830 --> 00:11:39.205
+00:11:34.590 --> 00:11:35.965
 So, four decisions.
 
 188
-00:11:39.205 --> 00:11:45.063
+00:11:35.965 --> 00:11:41.823
 Put training in every gate, measured against
 a roster from HR and identity records,
 
 189
-00:11:45.063 --> 00:11:50.405
+00:11:41.823 --> 00:11:47.165
 not a headcount, and let a gate pass with
 a gap only as a named, dated exception.
 
 190
-00:11:50.405 --> 00:11:56.093
+00:11:47.165 --> 00:11:52.853
 Train and verify the help desk first,
 before any new role and before every wave.
 
 191
-00:11:56.093 --> 00:11:58.350
+00:11:52.853 --> 00:11:55.110
 Name the owners and keep them apart:
 
 192
-00:11:58.350 --> 00:12:01.854
+00:11:55.110 --> 00:11:58.614
 the human capital office and
 the CIO set competencies,
 
 193
-00:12:01.854 --> 00:12:07.305
+00:11:58.614 --> 00:12:04.065
 the CISO owns the security words, and the
 training lead reports while others decide.
 
 194
-00:12:07.305 --> 00:12:10.718
+00:12:04.065 --> 00:12:07.478
 And certify with artifacts,
 renewed every year.
 
 195
-00:12:10.718 --> 00:12:12.918
+00:12:07.478 --> 00:12:09.678
 The next step needs no procurement.
 
 196
-00:12:12.918 --> 00:12:16.701
+00:12:09.678 --> 00:12:13.461
 Build the role roster from HR
 records and role assignments,
 
 197
-00:12:16.701 --> 00:12:21.719
+00:12:13.461 --> 00:12:18.479
 name a training lead and an owner for each
 track, and brief the workforce office,
 
 198
-00:12:21.719 --> 00:12:26.506
+00:12:18.479 --> 00:12:23.266
 labor relations and the Section 508
 program manager before the first gate.
 
 199
-00:12:26.506 --> 00:12:29.268
+00:12:23.266 --> 00:12:26.028
 People, not tools, close the gap.
 
 200
-00:12:29.268 --> 00:12:34.129
+00:12:26.028 --> 00:12:30.889
 People: Training and Education has
 the detail, every claim footnoted.
 
 201
-00:12:34.129 --> 00:12:34.950
+00:12:30.889 --> 00:12:31.710
 Thank you.

@@ -4789,59 +4789,59 @@
    "Coded positions are the cleanest roster source"
   ],
   [
-   267,
+   265,
    "Education first, then a track for every role"
   ],
   [
-   312,
+   310,
    "Engineers: a build is done when its evidence lands"
   ],
   [
-   353,
+   351,
    "Certify what people can show, not attendance"
   ],
   [
-   396,
+   394,
    "Labs: practice everything, touch nothing real"
   ],
   [
-   441,
+   439,
    "Every user signs in differently by the last wave"
   ],
   [
-   484,
+   482,
    "The help desk is trained first, and is a target"
   ],
   [
-   526,
+   524,
    "Waves move on readiness, not on the calendar"
   ],
   [
-   566,
+   564,
    "Who owns workforce readiness: one decider per row"
   ],
   [
-   611,
+   609,
    "The training lead reports; others decide"
   ],
   [
-   654,
+   652,
    "Training runs on the roadmap, phase by phase"
   ],
   [
-   697,
+   695,
    "Keep the knowledge when people and contracts change"
   ],
   [
-   741,
+   739,
    "Readiness is measured on the job, not in the course"
   ],
   [
-   787,
+   785,
    "What the steering committee should see"
   ],
   [
-   831,
+   828,
    "Decisions to make, owners and timing"
   ]
  ],
@@ -4863,43 +4863,43 @@
    "What federal workforce rules require"
   ],
   [
-   199,
+   195,
    "Education first, then training by role"
   ],
   [
-   257,
+   254,
    "The compliance track teaches tracing"
   ],
   [
-   315,
+   312,
    "Implementation: done means the evidence landed"
   ],
   [
-   372,
+   369,
    "Certify what people can show"
   ],
   [
-   430,
+   427,
    "Vendor training, and labs that can't hurt production"
   ],
   [
-   482,
+   479,
    "Every user signs in differently"
   ],
   [
-   537,
+   534,
    "One decider per row; the reporter doesn't decide"
   ],
   [
-   589,
+   586,
    "Run training on the roadmap's calendar"
   ],
   [
-   642,
+   639,
    "Measure readiness, not attendance"
   ],
   [
-   697,
+   694,
    "Decisions to make, and next steps"
   ]
  ],
@@ -5093,75 +5093,75 @@
    "What's GA, what's preview, and what GCC has"
   ],
   [
-   546,
+   543,
    "Six kinds of AI identity, and where the risk sits"
   ],
   [
-   587,
+   584,
    "Module 3: Owners, lifecycle, credentials and privilege"
   ],
   [
-   610,
+   606,
    "Owner, sponsor and manager, and the program's rule"
   ],
   [
-   652,
+   648,
    "The sponsor's HR events have to reach the agent"
   ],
   [
-   691,
+   688,
    "Retirement and orphans: disable first, then delete"
   ],
   [
-   737,
+   733,
    "Credential order: no stored secrets on the blueprint"
   ],
   [
-   777,
+   774,
    "Least privilege: Microsoft's block list is only a floor"
   ],
   [
-   821,
+   817,
    "Conditional Access follows the token subject"
   ],
   [
-   870,
+   867,
    "Three boundaries on what an agent can call"
   ],
   [
-   912,
+   908,
    "Module 4: Monitoring, the scan and authorization"
   ],
   [
-   931,
+   928,
    "Where AI sign-ins and changes land in the logs"
   ],
   [
-   973,
+   970,
    "Shadow AI: four surfaces, one reconciliation"
   ],
   [
-   1015,
+   1011,
    "AI drift findings: class, severity and who decides"
   ],
   [
-   1058,
+   1054,
    "The inventory scan: answers first, then the directory"
   ],
   [
-   1098,
+   1095,
    "A central scan: CDM's split, not its tooling"
   ],
   [
-   1139,
+   1136,
    "Five questions the authorizing official asks"
   ],
   [
-   1183,
+   1179,
    "OSCAL, the AI clocks, and overlays still to come"
   ],
   [
-   1225,
+   1221,
    "Decisions, owners, and what to start on Monday"
   ]
  ],
@@ -5195,55 +5195,55 @@
    "One target architecture, and a budget to keep it current"
   ],
   [
-   302,
+   299,
    "Replace in increments behind a stable interface"
   ],
   [
-   343,
+   341,
    "Data moves once, and the move must be proven"
   ],
   [
-   385,
+   382,
    "Coexist without dual writes; settle the engine early"
   ],
   [
-   422,
+   419,
    "AI with an owner: agents read and propose"
   ],
   [
-   465,
+   462,
    "Compliance carried by the platform, not each app"
   ],
   [
-   508,
+   505,
    "Privacy and records come in at design review"
   ],
   [
-   550,
+   547,
    "One decider for every architecture decision"
   ],
   [
-   594,
+   591,
    "Four gates, and each one leaves proof"
   ],
   [
-   638,
+   639,
    "A reference implementation that states its limits"
   ],
   [
-   680,
+   681,
    "TOGAF is the order; Zachman is the checklist"
   ],
   [
-   722,
+   723,
    "Run the portfolio in waves on the program's gates"
   ],
   [
-   764,
+   765,
    "Fund by wave, and measure from records"
   ],
   [
-   807,
+   808,
    "Decisions to make, owners and timing"
   ]
  ],
@@ -5285,19 +5285,19 @@
    "One owner per decision, four gates per change"
   ],
   [
-   399,
+   403,
    "A reference implementation you can run"
   ],
   [
-   445,
+   448,
    "TOGAF gives the order; Zachman, the checklist"
   ],
   [
-   486,
+   490,
    "Run the portfolio in waves"
   ],
   [
-   528,
+   531,
    "Decisions to make, and next steps"
   ]
  ],

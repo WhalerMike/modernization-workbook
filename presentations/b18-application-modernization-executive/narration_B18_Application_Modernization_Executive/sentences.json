@@ -243,33 +243,33 @@
  ],
  "7": [
   [
-   0.05,
-   5.838,
+   0.1,
+   5.2,
    "If every project picks its own stack, you trade one legacy problem for hundreds of new ones."
   ],
   [
-   5.888,
-   10.475,
+   5.25,
+   10.05,
    "So the applications that change land on one reference architecture: Java and Spring Boot services, React front ends, published A P I contracts, and containers."
   ],
   [
-   16.363,
-   6.025,
-   "These are the program's choices, not a federal rule, picked for long support and a big labor pool."
+   15.3,
+   5.7,
+   "These are the workbook's recommendations, not a federal rule, picked for long support and a big labor pool."
   ],
   [
-   22.387,
-   6.763,
+   21.0,
+   6.175,
    "The catch is that stacks age fast; some frameworks get only about a year of open-source support per release."
   ],
   [
-   29.15,
-   7.775,
+   27.175,
+   7.075,
    "So approve one target and a way to change it, with the chief architect owning the list and upgrades budgeted as recurring work."
   ],
   [
-   36.925,
-   1.863,
+   34.25,
+   1.837,
    "How do you get there without a rewrite?"
   ]
  ],
@@ -534,43 +534,43 @@
  ],
  "15": [
   [
-   0.05,
-   8.662,
+   0.1,
+   8.387,
    "Every application that changes passes four gates: its disposition, a design review, every pull request, and every release."
   ],
   [
-   8.713,
-   4.15,
+   8.438,
+   3.55,
    "Two are meetings and two are automation, and that's deliberate."
   ],
   [
-   12.863,
-   8.425,
+   11.988,
+   7.737,
    "The daily ones run in the pipeline, on protected branches that bind administrators too, because a gate that's run as a meeting gets skipped."
   ],
   [
-   21.288,
-   7.525,
+   19.725,
+   6.575,
    "Each gate leaves proof, so the evidence builds up as the work happens, instead of screenshots the month before an assessment."
   ],
   [
-   28.812,
-   7.263,
+   26.3,
+   6.925,
    "And the four run inside the system's own five life-cycle review gates, from concept through operate, not beside them."
   ],
   [
-   36.075,
-   7.625,
+   33.225,
+   6.838,
    "One threshold belongs to the authorizing official alone: when a change is significant enough to reopen the authorization."
   ],
   [
-   43.7,
-   2.938,
+   40.062,
+   2.825,
    "Set it early, and let design review apply it."
   ],
   [
-   46.638,
-   1.325,
+   42.888,
+   1.587,
    "Now, how it runs."
   ]
  ],

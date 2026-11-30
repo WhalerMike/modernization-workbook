@@ -317,48 +317,48 @@
  ],
  "9": [
   [
-   0.05,
-   8.662,
+   0.1,
+   7.688,
    "An architecture only holds across thousands of applications if every decision has an owner and every change passes the same few gates."
   ],
   [
-   8.713,
-   4.062,
+   7.737,
+   3.913,
    "In the book's design, the review board reviews; it doesn't vote."
   ],
   [
-   12.775,
-   10.787,
+   11.65,
+   9.85,
    "The chief architect owns standards, the application owner owns the disposition, the authorizing official alone accepts risk, and the C I O approves what the agency buys."
   ],
   [
-   23.562,
-   2.025,
+   21.5,
+   2.188,
    "Every change passes four gates."
   ],
   [
-   25.587,
-   3.462,
+   23.688,
+   3.413,
    "The first two need human judgment, once per application."
   ],
   [
-   29.05,
-   4.388,
+   27.1,
+   4.0,
    "The last two run automatically, many times a day, in the pipeline."
   ],
   [
-   33.438,
-   7.088,
+   31.1,
+   6.388,
    "And all four run inside the system's own five life-cycle gates, from concept to operate, not beside them."
   ],
   [
-   40.525,
-   7.1,
+   37.487,
+   6.5,
    "And every gate leaves evidence behind, so the authorization package is assembled from proof that already exists."
   ],
   [
-   47.625,
-   1.087,
+   43.987,
+   1.238,
    "Let's see it running."
   ]
  ],
