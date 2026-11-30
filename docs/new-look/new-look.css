@@ -220,3 +220,5 @@ a.nl-chip:hover { border-color: var(--nl-teal); color: var(--nl-teal-text); }
   .fmw-new-look .nl-page.nl-browse.page-columns { grid-template-columns: minmax(0, 1fr); }
 }
 .fmw-new-look .nl-page.page-columns:not(.nl-browse) { display: block; }
+.nl-topic-intro { max-width: 52rem; margin: 0 0 1rem; color: var(--nl-muted); }
+.nl-group-reason { font-size: .8rem; line-height: 1.35; color: var(--nl-muted); margin: 0 0 .5rem; }
