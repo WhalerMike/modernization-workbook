@@ -236,12 +236,12 @@ endModule(SL);
 // ================================================================== 11 Check
 {
   const s = check(SS, "Check yourself: two questions on Module 5", [
-    { q: "Which CA issues the TLS inspection intermediate, in the program's position?", options: ["a. The CA that issues authentication certificates, to reuse its trust", "b. A dedicated issuing CA under the agency's root", "c. Any public CA"] },
+    { q: "Which CA issues the TLS inspection intermediate, in the workbook's recommendation?", options: ["a. The CA that issues authentication certificates, to reuse its trust", "b. A dedicated issuing CA under the agency's root", "c. Any public CA"] },
     { q: "What happens when the inspection certificate expires?", options: ["a. New sessions fall back to a Microsoft certificate", "b. All TLS inspection across the tenant stops; so renew 90 days ahead and deploy trust first", "c. Traffic is blocked until renewal"] },
   ], "1 b: a dedicated issuing CA. 2 b: all inspection stops, so renew early.");
   sources(s, "Sources: Module 5, \"Knowledge check,\" questions 4 and 5; Unit 3; Guide, Step 9.1, 9.3 and How-section.");
   notes(s,
-`Check yourself with two questions. First: which certificate authority issues the T L S inspection intermediate, in the program's position? The answer is b: a dedicated issuing C A under the agency's root, never the C A that issues authentication certificates. Second: what happens when the inspection certificate expires? The answer is b: all T L S inspection across the tenant stops, so the guide renews at least ninety days ahead and deploys trust before activation. The module page has three more questions, each linked to the unit that answers it.`,
+`Check yourself with two questions. First: which certificate authority issues the T L S inspection intermediate, in the workbook's recommendation? The answer is b: a dedicated issuing C A under the agency's root, never the C A that issues authentication certificates. Second: what happens when the inspection certificate expires? The answer is b: all T L S inspection across the tenant stops, so the guide renews at least ninety days ahead and deploys trust before activation. The module page has three more questions, each linked to the unit that answers it.`,
   `${M} — "Knowledge check," questions 4 and 5, and "Check your answers."`);
 }
 

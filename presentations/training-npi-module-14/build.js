@@ -56,11 +56,11 @@ const SS = "Check and summary";
     "Every long-lived credential an exception with a replace-by date",
     "Every trust no wider than its workload needs",
   ], 13.5);
-  callout(s, "Dec", Math.max(l, r) + 0.3, 1.2, "FaRoute", HEX.navy, "The program's decision: ",
+  callout(s, "Dec", Math.max(l, r) + 0.3, 1.2, "FaRoute", HEX.navy, "The workbook's recommendation: ",
     "WD-171 extends the track to AWS GovCloud (US) and OCI (OC2); WD-172 names the tags that join each identity to its record.");
   sources(s, "Sources: Module 14, \"Introduction\"; Chapter 13, \"In this chapter\"; decisions WD-171, WD-172.");
   notes(s,
-`Why does this matter? A workload in AWS or O C I that holds an access key is a service account with a password that never expires, sitting in a console nobody in identity governance opens. This module brings those identities under the same rules as the rest of the track. Each one is listed and joined to a record with two owners and a sponsor. Every long-lived credential is an exception with a replace-by date. And every trust is no wider than its workload needs. The program decided to extend the track to both clouds, and named the tags that join each identity to its record.`,
+`Why does this matter? A workload in AWS or O C I that holds an access key is a service account with a password that never expires, sitting in a console nobody in identity governance opens. This module brings those identities under the same rules as the rest of the track. Each one is listed and joined to a record with two owners and a sponsor. Every long-lived credential is an exception with a replace-by date. And every trust is no wider than its workload needs. The workbook recommends extending the track to both clouds, and names the tags that join each identity to its record.`,
   `${M} — Unit "Introduction"; workbook Chapter 13, "In this chapter."`);
 }
 
@@ -96,10 +96,10 @@ endModule(SI);
     ["OCI credentials", "Three API keys per user; auth tokens and customer secret keys never expire, two of each"],
     ["Microsoft", "Entra accepts workload tokens from AWS, signed with RS256 only; GovCloud to Entra is untested (WD-171)"],
   ], { fontSize: 12, limit: 5.9 });
-  line(s, "Rule", "The program's rule: every long-lived credential is an exception with a replacement date (WD-171).", b + 0.2, 0.45, 13.5);
+  line(s, "Rule", "Recommended: every long-lived credential is an exception with a replacement date (WD-171).", b + 0.2, 0.45, 13.5);
   sources(s, "Sources: Module 14, Unit 1; Chapter 13, \"What AWS, Oracle and Microsoft say\"; AWS IAM and GovCloud user guides; Oracle OCI documentation; Microsoft Learn.");
   notes(s,
-`Unit 1 is what the vendors say. AWS says to require workloads to use temporary credentials with IAM roles, and where possible not to create access keys at all. Oracle recommends instance principals, and rotating API keys every ninety days or less. AWS GovCloud isn't commercial AWS: it has one IAM control plane and no global S T S endpoint, no role between a GovCloud account and a standard one, and a root user with no console sign-in. IAM Roles Anywhere works there, but it can't fetch revocation lists from a certificate, so AWS says to import your C R Ls instead. In O C I, instance and resource principals act through a dynamic group, which has no permissions until a policy names it. Auth tokens and customer secret keys never expire. And Microsoft Learn says Entra accepts tokens from workloads in AWS, signed with R S two fifty-six only. Whether a GovCloud account's tokens work with Entra hasn't been tested, so the guide uses that path only after a test. The program's rule follows: every long-lived credential is an exception with a replacement date.`,
+`Unit 1 is what the vendors say. AWS says to require workloads to use temporary credentials with IAM roles, and where possible not to create access keys at all. Oracle recommends instance principals, and rotating API keys every ninety days or less. AWS GovCloud isn't commercial AWS: it has one IAM control plane and no global S T S endpoint, no role between a GovCloud account and a standard one, and a root user with no console sign-in. IAM Roles Anywhere works there, but it can't fetch revocation lists from a certificate, so AWS says to import your C R Ls instead. In O C I, instance and resource principals act through a dynamic group, which has no permissions until a policy names it. Auth tokens and customer secret keys never expire. And Microsoft Learn says Entra accepts tokens from workloads in AWS, signed with R S two fifty-six only. Whether a GovCloud account's tokens work with Entra hasn't been tested, so the guide uses that path only after a test. The workbook recommends making every long-lived credential an exception with a replacement date.`,
   `${M} — Unit 1 "What the vendors say, and the program's rule": Chapter 13, "What AWS, Oracle and Microsoft say."`);
 }
 

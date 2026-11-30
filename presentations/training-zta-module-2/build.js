@@ -125,7 +125,7 @@ endModule(SI);
   const r = panel(s, "Dedicated", 0.6 + W2 + G2, 1.45, W2, null, HEX.teal, HEX.tealTint, "A DEDICATED APPLICATION", null, [
     "Learn recommends a custom application to isolate the consent",
     "The tool accepts one with -ClientId",
-    "The program uses one (design guidance)",
+    "The workbook recommends one (design guidance)",
   ], 13);
   const tb = table(s, "Review", Math.max(l, r) + 0.2, [3.3, 8.85], ["When", "What to do"], [
     ["After every version change", "Review the grant: compare its scopes with Get-ZtGraphScope's list"],
@@ -133,7 +133,7 @@ endModule(SI);
   ], { fontSize: 12.5, limit: 6.5 });
   sources(s, "Sources: Module 2, Unit 2; Guide, Step 3 (What consent leaves behind); Graph PowerShell authentication cmdlets; Grant and revoke API permissions in Microsoft Entra ID.");
   notes(s,
-`Consent leaves something behind: a delegated permission grant, on the application the tool signs in through. By default that's the Microsoft Graph PowerShell application, which other scripts in the tenant share, so every script that uses it inherits the consent. Learn's page on the Graph PowerShell authentication commands recommends a custom application when you need to isolate the consent it holds, and the tool accepts one with the client I D parameter. The program uses a dedicated application; that's design guidance. Review the grant after every version change, and compare its scopes with the list Get Z T Graph Scope prints. When the tool is retired, revoke a dedicated application's grant, with Learn's revocation command. Never revoke the shared one without asking who else relies on it. Learn also notes that existing tokens stay valid for their lifetime after a grant is deleted.`,
+`Consent leaves something behind: a delegated permission grant, on the application the tool signs in through. By default that's the Microsoft Graph PowerShell application, which other scripts in the tenant share, so every script that uses it inherits the consent. Learn's page on the Graph PowerShell authentication commands recommends a custom application when you need to isolate the consent it holds, and the tool accepts one with the client I D parameter. The workbook recommends a dedicated application; that's design guidance. Review the grant after every version change, and compare its scopes with the list Get Z T Graph Scope prints. When the tool is retired, revoke a dedicated application's grant, with Learn's revocation command. Never revoke the shared one without asking who else relies on it. Learn also notes that existing tokens stay valid for their lifetime after a grant is deleted.`,
   `${M} — Unit 2; guide, Step 3 ("What consent leaves behind," steps 2 and 4); Microsoft Learn — "Authentication module cmdlets in Microsoft Graph PowerShell" (custom application), "Grant and revoke API permissions in Microsoft Entra ID."`);
 }
 
