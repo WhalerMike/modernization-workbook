@@ -93,7 +93,7 @@ Microsoft Entra ID Governance, which Lifecycle Workflows, entitlement management
 
 ## Narrated chapter tours
 
-Chapters 01 to 07 each have a narrated tour: a deck in Why, What, Who and How order, a self-running edition with captions, and a video. The tours were recorded on November 16, 2026 from the approved chapters, and a tour is re-recorded when its chapter changes. All of them are also on the [Watch page](../../../presentations/watch.md).
+Chapters 01 to 07 each have a narrated tour: a deck in Why, What, Who and How order, a self-running edition with captions, and a video. The tours were recorded between November 16, 2026 and November 30, 2026 from the approved chapters, and a tour is re-recorded when its chapter changes. All of them are also on the [Watch page](../../../presentations/watch.md).
 
 | # | Chapter | Watch | Length | Deck | Narrated deck |
 |---|---|---|---|---|---|

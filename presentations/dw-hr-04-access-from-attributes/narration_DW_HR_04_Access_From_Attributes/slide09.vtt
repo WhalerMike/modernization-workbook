@@ -39,6 +39,6 @@ Azure cloud that GCC uses.
 Nine tests cover this chapter,
 
 9
-00:00:27.714 --> 00:00:31.440
+00:00:27.714 --> 00:00:31.875
 and all fifty-seven of the
 kit's tests pass with no tenant.

@@ -7573,11 +7573,11 @@
    "The reads, the clouds and the tests"
   ],
   [
-   333,
+   334,
    "The verified facts, and where Learn stops"
   ],
   [
-   369,
+   368,
    "What the output proves, and for whom"
   ],
   [
@@ -8433,63 +8433,63 @@
    "Release stage by cloud, and D-NP6 as data"
   ],
   [
-   126,
+   127,
    "The program's rules, NP6.1 to NP6.7"
   ],
   [
-   167,
+   164,
    "Learn's Agent ID samples, pinned and sent to a fake"
   ],
   [
-   207,
+   204,
    "What the samples leave out: reads and sponsors"
   ],
   [
-   242,
+   239,
    "What they leave out: secrets, inheritance, CA"
   ],
   [
-   281,
+   278,
    "The code, its inputs and what it reads"
   ],
   [
-   319,
+   317,
    "The checks, part 1: creation, handshake, sponsors"
   ],
   [
-   357,
+   354,
    "The checks, part 2: privilege, sponsors, CA, drift"
   ],
   [
-   399,
+   396,
    "The agent CA plan and the separate write path"
   ],
   [
-   445,
+   443,
    "Who keeps the records, and what each task may hold"
   ],
   [
-   485,
+   481,
    "Lab 1: Learn's samples, D-NP6, then the check"
   ],
   [
-   523,
+   519,
    "Lab 1: reading the findings and the sponsor fields"
   ],
   [
-   562,
+   558,
    "Lab 1: a dry run, a refusal, and the tests"
   ],
   [
-   603,
+   599,
    "Lab 2: a test tenant, one governed agent"
   ],
   [
-   645,
+   641,
    "Dangers, and the guard for each"
   ],
   [
-   682,
+   679,
    "Done when: the chapter's checklist"
   ]
  ],

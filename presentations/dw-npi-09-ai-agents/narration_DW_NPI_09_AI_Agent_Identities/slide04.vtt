@@ -1,49 +1,49 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.928
-Here are the program's rules, the
-workbook's design for AI identities,
+00:00:00.100 --> 00:00:03.975
+Here are the workbook's recommended
+rules for AI identities,
 
 2
-00:00:04.928 --> 00:00:07.628
+00:00:03.975 --> 00:00:06.378
 each held as a finding with a stable ID.
 
 3
-00:00:07.628 --> 00:00:11.025
+00:00:06.378 --> 00:00:09.400
 Creation is closed, so an
 agent can't just appear.
 
 4
-00:00:11.025 --> 00:00:14.929
+00:00:09.400 --> 00:00:13.070
 Every production agent has a
 reviewed handshake before it exists,
 
 5
-00:00:14.929 --> 00:00:17.413
+00:00:13.070 --> 00:00:15.438
 naming who answers for
 it and what it may do.
 
 6
-00:00:17.413 --> 00:00:21.900
+00:00:15.438 --> 00:00:19.638
 Credentials prefer a managed identity,
 and never a production secret.
 
 7
-00:00:21.900 --> 00:00:25.779
+00:00:19.638 --> 00:00:23.129
 Inheritance never hands every
 future grant to every agent,
 
 8
-00:00:25.779 --> 00:00:28.788
+00:00:23.129 --> 00:00:25.837
 and no agent holds a
 standing privileged role.
 
 9
-00:00:28.788 --> 00:00:34.100
+00:00:25.837 --> 00:00:30.874
 Sponsors are real employees, and a transfer
 has ten business days to be confirmed.
 
 10
-00:00:34.100 --> 00:00:36.840
+00:00:30.874 --> 00:00:33.360
 And drift is watched, with priorities.
