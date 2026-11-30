@@ -58,1162 +58,1162 @@ Design guidance is labeled, and the
 workbook's code is illustrative,
 
 13
-00:00:44.450 --> 00:00:47.920
+00:00:44.450 --> 00:00:48.363
 tested against fixtures
 rather than a live tenant.
 
 14
-00:00:51.670 --> 00:00:53.907
+00:00:53.060 --> 00:00:55.297
 Here are all seven gates on one page.
 
 15
-00:00:53.907 --> 00:00:57.846
+00:00:55.297 --> 00:00:59.236
 The first is done when every
 account state and HR attribute has
 
 16
-00:00:57.846 --> 00:01:01.783
+00:00:59.236 --> 00:01:03.173
 exactly one recorded writer, and
 the other write paths are gone.
 
 17
-00:01:01.783 --> 00:01:04.504
+00:01:03.173 --> 00:01:05.894
 The second is done when
 employees come from HR,
 
 18
-00:01:04.504 --> 00:01:08.444
+00:01:05.894 --> 00:01:09.834
 and contractors come from a named
 source with an enforced end date.
 
 19
-00:01:08.444 --> 00:01:12.921
+00:01:09.834 --> 00:01:14.311
 The third is done when the pre-hire
 and day-one workflows run with limits,
 
 20
-00:01:12.921 --> 00:01:15.045
+00:01:14.311 --> 00:01:16.435
 and day-one readiness is measured.
 
 21
-00:01:15.045 --> 00:01:19.004
+00:01:16.435 --> 00:01:20.394
 Part 2 picks up from there:
 access assigned from attributes,
 
 22
-00:01:19.004 --> 00:01:24.012
+00:01:20.394 --> 00:01:25.402
 with a review of what a move leaves
 behind; PIV credentials tied to HR events;
 
 23
-00:01:24.012 --> 00:01:28.617
+00:01:25.402 --> 00:01:30.007
 separations that block access first
 and dispose of the account last;
 
 24
-00:01:28.617 --> 00:01:31.283
+00:01:30.007 --> 00:01:32.673
 and drift found and closed at the source.
 
 25
-00:01:31.283 --> 00:01:35.049
+00:01:32.673 --> 00:01:36.439
 Each gate names the validation
 kit checks that prove part of it,
 
 26
-00:01:35.049 --> 00:01:37.583
+00:01:36.439 --> 00:01:38.973
 and says plainly where
 no check exists yet.
 
 27
-00:01:37.583 --> 00:01:43.230
+00:01:38.973 --> 00:01:45.072
 Every threshold is a proposed starting
 point the agency approves or replaces.
 
 28
-00:01:46.980 --> 00:01:49.493
+00:01:48.850 --> 00:01:51.363
 The gates assume some things
 are already in place.
 
 29
-00:01:49.493 --> 00:01:51.105
+00:01:51.363 --> 00:01:52.975
 The HR pipeline is live,
 
 30
-00:01:51.105 --> 00:01:55.604
+00:01:52.975 --> 00:01:57.474
 with shadow differences explained
 and no unmatched creations.
 
 31
-00:01:55.604 --> 00:01:59.438
+00:01:57.474 --> 00:02:01.308
 The attribute foundation is done:
 the slot register is signed,
 
 32
-00:01:59.438 --> 00:02:02.068
+00:02:01.308 --> 00:02:03.938
 and the attributes are
 proven on the pilot.
 
 33
-00:02:02.068 --> 00:02:07.664
+00:02:03.938 --> 00:02:09.534
 The Federal Modernization Workbook's
 first-phase decisions for HR-driven identity
 
 34
-00:02:07.664 --> 00:02:12.942
+00:02:09.534 --> 00:02:14.812
 are made: the person key, the authority map,
 the worker types and the privacy basis.
 
 35
-00:02:12.942 --> 00:02:14.342
+00:02:14.812 --> 00:02:16.212
 Licensing matters.
 
 36
-00:02:14.342 --> 00:02:19.840
+00:02:16.212 --> 00:02:21.710
 Inbound provisioning needs Entra ID P1,
 but workflows, entitlement management,
 
 37
-00:02:19.840 --> 00:02:24.505
+00:02:21.710 --> 00:02:26.375
 access reviews and automatic
 assignment need Entra ID Governance.
 
 38
-00:02:24.505 --> 00:02:29.242
+00:02:26.375 --> 00:02:31.112
 Roles go through PIM, with the workflows
 administrator role behind approval.
 
 39
-00:02:29.242 --> 00:02:32.183
+00:02:31.112 --> 00:02:34.053
 And logs leave Entra ID
 before the first gate,
 
 40
-00:02:32.183 --> 00:02:36.317
+00:02:34.053 --> 00:02:38.187
 because its own retention is short
 and can't be recovered later.
 
 41
-00:02:36.317 --> 00:02:41.020
+00:02:38.187 --> 00:02:42.890
 As for where things run: the HR platform
 runs on Oracle Cloud Infrastructure,
 
 42
-00:02:41.020 --> 00:02:43.781
+00:02:42.890 --> 00:02:45.651
 and the lifecycle's
 automation runs in Azure.
 
 43
-00:02:43.781 --> 00:02:46.778
+00:02:45.651 --> 00:02:48.648
 Apps on AWS or Oracle Cloud only see these
 
 44
-00:02:46.778 --> 00:02:50.660
+00:02:48.648 --> 00:02:52.530
 changes through the access
 Entra ID grants them.
 
 45
-00:02:54.410 --> 00:02:56.398
+00:02:56.280 --> 00:02:58.268
 The first gate starts from one idea.
 
 46
-00:02:56.398 --> 00:02:59.167
+00:02:58.268 --> 00:03:01.037
 Whoever can write an attribute effectively
 
 47
-00:02:59.167 --> 00:03:01.935
+00:03:01.037 --> 00:03:03.805
 decides any access that
 a rule grants from it.
 
 48
-00:03:01.935 --> 00:03:05.677
+00:03:03.805 --> 00:03:07.547
 Account state works the same
 way, and two systems can set it:
 
 49
-00:03:05.677 --> 00:03:08.172
+00:03:07.547 --> 00:03:10.042
 the pipeline, and Lifecycle Workflows.
 
 50
-00:03:08.172 --> 00:03:11.285
+00:03:10.042 --> 00:03:13.155
 So the register gets a
 row for every transition,
 
 51
-00:03:11.285 --> 00:03:13.760
+00:03:13.155 --> 00:03:15.630
 each with one writer and one backstop.
 
 52
-00:03:13.760 --> 00:03:17.560
+00:03:15.630 --> 00:03:19.430
 Inbound provisioning creates the
 account, and nothing else does.
 
 53
-00:03:17.560 --> 00:03:20.510
+00:03:19.430 --> 00:03:22.380
 At hire, pick one writer
 to enable the account,
 
 54
-00:03:20.510 --> 00:03:25.773
+00:03:22.380 --> 00:03:27.643
 either the pipeline or the day-one workflow,
 and record the other as the backstop.
 
 55
-00:03:25.773 --> 00:03:28.393
+00:03:27.643 --> 00:03:30.263
 At separation, the pipeline disables the
 
 56
-00:03:28.393 --> 00:03:31.398
+00:03:30.263 --> 00:03:33.268
 account before the leaver
 workflow first runs.
 
 57
-00:03:31.398 --> 00:03:34.936
+00:03:33.268 --> 00:03:36.806
 Only the pipeline can re-enable
 a cancelled separation.
 
 58
-00:03:34.936 --> 00:03:39.935
+00:03:36.806 --> 00:03:41.805
 Deletion belongs to a separate post-separation
 workflow, never to a bulk upload.
 
 59
-00:03:39.935 --> 00:03:44.860
+00:03:41.805 --> 00:03:46.730
 The hire and leave dates, and the manager,
 are written only by provisioning.
 
 60
-00:03:44.860 --> 00:03:48.498
+00:03:46.730 --> 00:03:50.368
 HR, not IT, records a new supervisor.
 
 61
-00:03:48.498 --> 00:03:51.880
+00:03:50.368 --> 00:03:53.750
 And the certificate binding
 belongs to the card system.
 
 62
-00:03:55.630 --> 00:03:57.855
+00:03:57.500 --> 00:03:59.725
 Three more steps finish the first gate.
 
 63
-00:03:57.855 --> 00:04:02.009
+00:03:59.725 --> 00:04:03.879
 First, write down which records
 provision at all, including leave,
 
 64
-00:04:02.009 --> 00:04:05.855
+00:04:03.879 --> 00:04:07.725
 secondments and pre-hire lookahead,
 and version that filter.
 
 65
-00:04:05.855 --> 00:04:08.355
+00:04:07.725 --> 00:04:10.225
 Remember, someone on leave hasn't left.
 
 66
-00:04:08.355 --> 00:04:13.368
+00:04:10.225 --> 00:04:15.238
 Second, remove every other way to write
 these values: the help desk, self-service,
 
 67
-00:04:13.368 --> 00:04:15.065
+00:04:15.238 --> 00:04:16.935
 Exchange administrators,
 
 68
-00:04:15.065 --> 00:04:19.230
+00:04:16.935 --> 00:04:21.100
 and the permissions on Active
 Directory's organizational units.
 
 69
-00:04:19.230 --> 00:04:21.093
+00:04:21.100 --> 00:04:22.963
 One path is easy to miss.
 
 70
-00:04:21.093 --> 00:04:24.520
+00:04:22.963 --> 00:04:26.390
 Whoever can write the
 certificate mapping attribute in
 
 71
-00:04:24.520 --> 00:04:27.730
+00:04:26.390 --> 00:04:29.600
 AD decides which card can
 sign in as which synced user.
 
 72
-00:04:27.730 --> 00:04:31.145
+00:04:29.600 --> 00:04:33.015
 Third, save an audit query
 for each protected value,
 
 73
-00:04:31.145 --> 00:04:34.642
+00:04:33.015 --> 00:04:36.512
 one that finds writes by
 anyone but the named writer.
 
 74
-00:04:34.642 --> 00:04:36.854
+00:04:36.512 --> 00:04:38.724
 Gate seven will run those queries.
 
 75
-00:04:36.854 --> 00:04:39.580
+00:04:38.724 --> 00:04:41.450
 The interim path matters
 for most agencies.
 
 76
-00:04:39.580 --> 00:04:44.305
+00:04:41.450 --> 00:04:46.175
 Until AD retires, sync is a writer too,
 so record the sync agent's managed
 
 77
-00:04:44.305 --> 00:04:49.540
+00:04:46.175 --> 00:04:51.410
 service account as a writer, and review
 those permissions every quarter.
 
 78
-00:04:53.290 --> 00:04:56.797
+00:04:55.160 --> 00:04:58.667
 The workbook's first chapter
 turns the register into code,
 
 79
-00:04:56.797 --> 00:05:00.303
+00:04:58.667 --> 00:05:02.173
 and its lab runs on fictional
 audit records with no tenant.
 
 80
-00:05:00.303 --> 00:05:03.673
+00:05:02.173 --> 00:05:05.543
 The check reads the register
 itself: one writer per row,
 
 81
-00:05:03.673 --> 00:05:07.643
+00:05:05.543 --> 00:05:09.513
 every required transition present,
 no deletes by provisioning,
 
 82
-00:05:07.643 --> 00:05:10.714
+00:05:09.513 --> 00:05:12.584
 and the register signed
 with its scope versioned.
 
 83
-00:05:10.714 --> 00:05:13.315
+00:05:12.584 --> 00:05:15.185
 The program's own register
 comes back clean.
 
 84
-00:05:13.315 --> 00:05:16.953
+00:05:15.185 --> 00:05:18.823
 Then the scan compares a month of
 audit records with the register.
 
 85
-00:05:16.953 --> 00:05:19.127
+00:05:18.823 --> 00:05:20.997
 It finds eleven protected writes.
 
 86
-00:05:19.127 --> 00:05:22.180
+00:05:20.997 --> 00:05:24.050
 Five came from the right
 writer, one from the backstop,
 
 87
-00:05:22.180 --> 00:05:26.065
+00:05:24.050 --> 00:05:27.935
 four from a second writer, and one
 from a writer the register forbids.
 
 88
-00:05:26.065 --> 00:05:28.649
+00:05:27.935 --> 00:05:30.519
 So a help desk account disabled a leaver,
 
 89
-00:05:28.649 --> 00:05:33.190
+00:05:30.519 --> 00:05:35.060
 a fix-up script wrote a coded slot,
 and provisioning deleted an account.
 
 90
-00:05:33.190 --> 00:05:34.440
+00:05:35.060 --> 00:05:36.310
 Two limits apply.
 
 91
-00:05:34.440 --> 00:05:36.940
+00:05:36.310 --> 00:05:38.810
 The scan doesn't read Active Directory.
 
 92
-00:05:36.940 --> 00:05:41.059
+00:05:38.810 --> 00:05:42.929
 And the audit property names it
 matches aren't documented by Microsoft,
 
 93
-00:05:41.059 --> 00:05:44.710
+00:05:42.929 --> 00:05:46.580
 so confirm them in a test tenant
 before you trust the scan.
 
 94
-00:05:48.460 --> 00:05:50.697
+00:05:50.330 --> 00:05:52.567
 Here's the federal side of the first gate.
 
 95
-00:05:50.697 --> 00:05:55.448
+00:05:52.567 --> 00:05:57.318
 Account management and identifier management
 are both in the Moderate baseline.
 
 96
-00:05:55.448 --> 00:05:58.579
+00:05:57.318 --> 00:06:00.449
 For those, the ISSO keeps
 the signed register,
 
 97
-00:05:58.579 --> 00:06:02.472
+00:06:00.449 --> 00:06:04.342
 with its lifecycle rows and
 its versioned scope filter.
 
 98
-00:06:02.472 --> 00:06:06.124
+00:06:04.342 --> 00:06:07.994
 Audit review covers writes
 made outside the named writer,
 
 99
-00:06:06.124 --> 00:06:10.384
+00:06:07.994 --> 00:06:12.254
 and the evidence is the saved queries
 plus the AD auditing settings.
 
 100
-00:06:10.384 --> 00:06:14.023
+00:06:12.254 --> 00:06:15.893
 The feed also needs a privacy
 determination for each flow.
 
 101
-00:06:14.023 --> 00:06:16.835
+00:06:15.893 --> 00:06:18.705
 To validate, two kit checks
 confirm there are no
 
 102
-00:06:16.835 --> 00:06:19.935
+00:06:18.705 --> 00:06:21.805
 duplicate keys and that the
 key fields are filled in.
 
 103
-00:06:19.935 --> 00:06:22.373
+00:06:21.805 --> 00:06:24.243
 But they measure values, not writers.
 
 104
-00:06:22.373 --> 00:06:24.709
+00:06:24.243 --> 00:06:26.579
 Nothing in the kit
 reads who can write yet.
 
 105
-00:06:24.709 --> 00:06:29.204
+00:06:26.579 --> 00:06:31.074
 So the evidence for writers is the
 delegation export, the permission review,
 
 106
-00:06:29.204 --> 00:06:33.198
+00:06:31.074 --> 00:06:35.068
 and a clean run of the saved queries
 over the pilot's last thirty days.
 
 107
-00:06:33.198 --> 00:06:37.411
+00:06:35.068 --> 00:06:39.281
 Everything this gate uses is
 available in both government clouds.
 
 108
-00:06:37.411 --> 00:06:40.198
+00:06:39.281 --> 00:06:42.068
 To roll back, make a
 signed register change.
 
 109
-00:06:40.198 --> 00:06:45.370
+00:06:42.068 --> 00:06:47.240
 A removed permission comes back only
 through a recorded change, with an end date.
 
 110
-00:06:49.120 --> 00:06:52.808
+00:06:51.040 --> 00:06:54.502
 The second gate brings each
 population in from its own source.
 
 111
-00:06:52.808 --> 00:06:55.882
+00:06:54.502 --> 00:06:57.591
 For employees, the
 pipeline already exists.
 
 112
-00:06:55.882 --> 00:07:00.411
+00:06:57.591 --> 00:07:02.081
 This gate checks one thing: that the feed
 reads hires and separations by their
 
 113
-00:07:00.411 --> 00:07:04.870
+00:07:02.081 --> 00:07:06.502
 published date, so the pre-hire and
 pre-separation workflows have time to run.
 
 114
-00:07:04.870 --> 00:07:09.407
+00:07:06.502 --> 00:07:10.902
 Contractors are different, because
 they aren't in Federal HR 2.0.
 
 115
-00:07:09.407 --> 00:07:14.300
-The program's decision is an agency-owned
+00:07:10.902 --> 00:07:15.527
+The workbook recommends an agency-owned
 contractor system of record for now,
 
 116
-00:07:14.300 --> 00:07:17.282
-with Oracle's contingent
-worker as a later swap.
+00:07:15.527 --> 00:07:19.502
+with Oracle's contingent worker as
+a later swap; the agency decides.
 
 117
-00:07:17.282 --> 00:07:19.145
+00:07:19.502 --> 00:07:21.477
 Measure before you change anything.
 
 118
-00:07:19.145 --> 00:07:23.061
+00:07:21.477 --> 00:07:25.270
 Reconcile the contractor
 register, the card system and the
 
 119
-00:07:23.061 --> 00:07:27.057
+00:07:25.270 --> 00:07:29.140
 accounts in both directories,
 read-only, using the person key.
 
 120
-00:07:27.057 --> 00:07:32.225
+00:07:29.140 --> 00:07:34.090
 Then settle six questions with the
 register's owner: who owns it, what's in it,
 
 121
-00:07:32.225 --> 00:07:36.545
+00:07:34.090 --> 00:07:38.228
 how fresh it is, its privacy basis,
 the join key, and its coverage.
 
 122
-00:07:36.545 --> 00:07:40.764
+00:07:38.228 --> 00:07:42.230
 Contractors map into the same record,
 with their own worker type code,
 
 123
-00:07:40.764 --> 00:07:44.095
+00:07:42.230 --> 00:07:45.390
 the sponsor as manager, and
 their own provisioning app.
 
 124
-00:07:44.095 --> 00:07:47.670
+00:07:45.390 --> 00:07:49.010
 The contractor PIV path
 is still pending proof.
 
 125
-00:07:51.420 --> 00:07:54.470
+00:07:52.760 --> 00:07:55.810
 For contractors, ship the
 leaver before the joiner.
 
 126
-00:07:54.470 --> 00:07:58.920
+00:07:55.810 --> 00:08:00.260
 An end date in a spreadsheet that
 nobody updates keeps access alive.
 
 127
-00:07:58.920 --> 00:08:01.520
+00:08:00.260 --> 00:08:02.860
 So the middleware works
 out the earliest end.
 
 128
-00:08:01.520 --> 00:08:06.399
+00:08:02.860 --> 00:08:07.739
 That's the contract end, capped by the
 completion date; suitability withdrawn;
 
 129
-00:08:06.399 --> 00:08:09.982
+00:08:07.739 --> 00:08:11.322
 the card terminated; the sponsor
 gone past a grace period;
 
 130
-00:08:09.982 --> 00:08:12.345
+00:08:11.322 --> 00:08:13.685
 or a missed sponsor recertification.
 
 131
-00:08:12.345 --> 00:08:14.968
+00:08:13.685 --> 00:08:16.308
 Whichever comes first,
 the middleware sends
 
 132
-00:08:14.968 --> 00:08:17.733
+00:08:16.308 --> 00:08:19.073
 the leave date and disables
 the account itself.
 
 133
-00:08:17.733 --> 00:08:19.983
+00:08:19.073 --> 00:08:21.323
 The table comes from the workbook's lab.
 
 134
-00:08:19.983 --> 00:08:23.933
+00:08:21.323 --> 00:08:25.273
 Four fictional contractors go
 inactive, each for a different reason.
 
 135
-00:08:23.933 --> 00:08:26.772
+00:08:25.273 --> 00:08:28.112
 One of them had a card
 expiring in late October,
 
 136
-00:08:26.772 --> 00:08:31.032
+00:08:28.112 --> 00:08:32.372
 but a recertification that came due
 earlier, so the earlier date wins.
 
 137
-00:08:31.032 --> 00:08:32.999
+00:08:32.372 --> 00:08:34.339
 Two records are quarantined,
 
 138
-00:08:32.999 --> 00:08:37.095
+00:08:34.339 --> 00:08:38.435
 one with no contract end and one
 with a sponsor HR doesn't know.
 
 139
-00:08:37.095 --> 00:08:40.820
+00:08:38.435 --> 00:08:42.160
 Sponsors recertify through a
 twice-yearly access review.
 
 140
-00:08:40.820 --> 00:08:46.200
+00:08:42.160 --> 00:08:47.540
 Here's the design choice: if the sponsor
 doesn't respond, access is removed.
 
 141
-00:08:49.950 --> 00:08:53.204
+00:08:51.290 --> 00:08:54.544
 The workbook's second
 chapter builds this in code,
 
 142
-00:08:53.204 --> 00:08:56.300
+00:08:54.544 --> 00:08:57.640
 reusing the HR middleware
 that already exists.
 
 143
-00:08:56.300 --> 00:09:00.892
+00:08:57.640 --> 00:09:02.232
 The extract step takes nine fictional
 records and finds three active,
 
 144
-00:09:00.892 --> 00:09:04.138
+00:09:02.232 --> 00:09:05.478
 four past their earliest
 end, and two quarantined.
 
 145
-00:09:04.138 --> 00:09:09.175
+00:09:05.478 --> 00:09:10.515
 Every record carries its end date, so the
 leaver workflow fires on the right day.
 
 146
-00:09:09.175 --> 00:09:11.892
+00:09:10.515 --> 00:09:13.232
 The middleware turns that extract into one
 
 147
-00:09:11.892 --> 00:09:14.987
+00:09:13.232 --> 00:09:16.327
 batch of seven requests,
 including four disables.
 
 148
-00:09:14.987 --> 00:09:18.412
+00:09:16.327 --> 00:09:19.752
 Nothing is sent, because
 a dry run is its default.
 
 149
-00:09:18.412 --> 00:09:22.087
+00:09:19.752 --> 00:09:23.427
 Then the read-only reconciliation
 finds seven issues.
 
 150
-00:09:22.087 --> 00:09:25.481
+00:09:23.427 --> 00:09:26.821
 Four are accounts still enabled
 past their earliest end,
 
 151
-00:09:25.481 --> 00:09:28.513
+00:09:26.821 --> 00:09:29.853
 and they're exactly the four
 disables waiting to go.
 
 152
-00:09:28.513 --> 00:09:32.767
+00:09:29.853 --> 00:09:34.107
 The others are an orphan account, a card
 for someone the source doesn't know,
 
 153
-00:09:32.767 --> 00:09:35.487
+00:09:34.107 --> 00:09:36.827
 and a leave date that would
 fire on the wrong day.
 
 154
-00:09:35.487 --> 00:09:39.324
+00:09:36.827 --> 00:09:40.664
 Finally, the review step writes
 the sponsor review settings.
 
 155
-00:09:39.324 --> 00:09:43.113
+00:09:40.664 --> 00:09:44.453
 Once the disables go out, the
 next reconciliation is clean.
 
 156
-00:09:43.113 --> 00:09:46.220
+00:09:44.453 --> 00:09:47.560
 That clean re-run is the
 evidence for the gate.
 
 157
-00:09:49.970 --> 00:09:54.939
+00:09:51.310 --> 00:09:56.279
 On the federal side, account management and
 external personnel security call for the
 
 158
-00:09:54.939 --> 00:09:57.529
+00:09:56.279 --> 00:09:58.869
 source decision, the
 reconciliation report,
 
 159
-00:09:57.529 --> 00:10:01.658
+00:09:58.869 --> 00:10:02.998
 and how long each contractor's access
 took to block after their end date.
 
 160
-00:10:01.658 --> 00:10:04.549
+00:10:02.998 --> 00:10:05.889
 Identifying each person
 by status means the
 
 161
-00:10:04.549 --> 00:10:07.283
+00:10:05.889 --> 00:10:08.623
 worker type code appears on every account.
 
 162
-00:10:07.283 --> 00:10:11.183
+00:10:08.623 --> 00:10:12.523
 OMB's zero trust memo says
 enterprise identity draws on HR,
 
 163
-00:10:11.183 --> 00:10:14.271
+00:10:12.523 --> 00:10:15.611
 contract management
 and personnel security,
 
 164
-00:10:14.271 --> 00:10:19.308
+00:10:15.611 --> 00:10:20.648
 so the governance body signs a table
 that names one authority for each fact.
 
 165
-00:10:19.308 --> 00:10:23.036
+00:10:20.648 --> 00:10:24.376
 To validate, one kit check lists
 enabled accounts with no key,
 
 166
-00:10:23.036 --> 00:10:25.945
+00:10:24.376 --> 00:10:27.285
 which is where contractors
 without one show up.
 
 167
-00:10:25.945 --> 00:10:30.874
+00:10:27.285 --> 00:10:32.214
 No check reads end dates, so the
 evidence is the reconciliation re-run,
 
 168
-00:10:30.874 --> 00:10:33.295
+00:10:32.214 --> 00:10:34.635
 with no contractor past their end.
 
 169
-00:10:33.295 --> 00:10:36.639
+00:10:34.635 --> 00:10:37.979
 In GCC, API-driven
 inbound provisioning and
 
 170
-00:10:36.639 --> 00:10:39.983
+00:10:37.979 --> 00:10:41.323
 access reviews are the commercial service.
 
 171
-00:10:39.983 --> 00:10:42.602
+00:10:41.323 --> 00:10:43.942
 Until the contractor source is automated,
 
 172
-00:10:42.602 --> 00:10:46.870
+00:10:43.942 --> 00:10:48.210
 keep the contract end date as the
 leave date so the leaver still fires.
 
 173
-00:10:46.870 --> 00:10:49.495
+00:10:48.210 --> 00:10:50.835
 To roll back, pause the contractor app.
 
 174
-00:10:49.495 --> 00:10:51.130
+00:10:50.835 --> 00:10:52.410
 It keeps its state.
 
 175
-00:10:54.880 --> 00:10:57.592
+00:10:55.450 --> 00:10:58.162
 The third gate makes
 joiners ready on day one.
 
 176
-00:10:57.592 --> 00:11:02.168
+00:10:58.162 --> 00:11:02.738
 The account already exists, disabled,
 because the pipeline sent it early.
 
 177
-00:11:02.168 --> 00:11:05.951
+00:11:02.738 --> 00:11:06.521
 Build just a few workflows:
 pre-hire, day-one, mover,
 
 178
-00:11:05.951 --> 00:11:10.680
+00:11:06.521 --> 00:11:11.250
 leaver, post-leaver, and the
 rehire and conversion workflows.
 
 179
-00:11:10.680 --> 00:11:14.642
+00:11:11.250 --> 00:11:15.212
 Scope them by coded attributes,
 never one per organization.
 
 180
-00:11:14.642 --> 00:11:18.201
+00:11:15.212 --> 00:11:18.771
 Microsoft gives two different
 ceilings for workflows,
 
 181
-00:11:18.201 --> 00:11:21.992
+00:11:18.771 --> 00:11:22.562
 fifty on one page and a hundred
 on another, so budget to fifty.
 
 182
-00:11:21.992 --> 00:11:24.756
+00:11:22.562 --> 00:11:25.326
 A workflow can hold up
 to twenty-five tasks.
 
 183
-00:11:24.756 --> 00:11:27.994
+00:11:25.326 --> 00:11:28.564
 The tenant schedule runs
 every three hours by default
 
 184
-00:11:27.994 --> 00:11:30.730
+00:11:28.564 --> 00:11:31.300
 and can be set anywhere
 from one to twenty-four.
 
 185
-00:11:30.730 --> 00:11:35.017
+00:11:31.300 --> 00:11:35.587
 Every workflow shares it, so set
 it once, with the leaver in mind.
 
 186
-00:11:35.017 --> 00:11:37.318
+00:11:35.587 --> 00:11:37.888
 Set the hire time early in the day.
 
 187
-00:11:37.318 --> 00:11:41.154
+00:11:37.888 --> 00:11:41.724
 Give every scheduled workflow
 an execution limit a little
 
 188
-00:11:41.154 --> 00:11:44.442
+00:11:41.724 --> 00:11:45.012
 above a normal week, so an
 anomaly gets quarantined.
 
 189
-00:11:44.442 --> 00:11:48.830
+00:11:45.012 --> 00:11:49.400
 In the workbook's files, the day-one
 workflow doesn't enable the account.
 
 190
-00:11:48.830 --> 00:11:50.520
+00:11:49.400 --> 00:11:51.090
 The pipeline does.
 
 191
-00:11:54.270 --> 00:11:57.620
+00:11:54.840 --> 00:11:58.190
 A new hire needs a way to sign
 in before their card arrives.
 
 192
-00:11:57.620 --> 00:12:00.939
+00:11:58.190 --> 00:12:01.509
 The pre-hire workflow has a
 built-in task that creates
 
 193
-00:12:00.939 --> 00:12:04.182
+00:12:01.509 --> 00:12:04.752
 a Temporary Access Pass and
 emails it to the manager.
 
 194
-00:12:04.182 --> 00:12:05.820
+00:12:04.752 --> 00:12:06.390
 It starts on the hire date.
 
 195
-00:12:05.820 --> 00:12:09.157
+00:12:06.390 --> 00:12:09.727
 It needs the manager and the
 manager's email filled in.
 
 196
-00:12:09.157 --> 00:12:12.731
+00:12:09.727 --> 00:12:13.301
 And it only works for someone
 with no other sign-in methods,
 
 197
-00:12:12.731 --> 00:12:15.783
+00:12:13.301 --> 00:12:16.353
 no earlier sign-ins and no
 Entra role assignments.
 
 198
-00:12:15.783 --> 00:12:20.607
+00:12:16.353 --> 00:12:21.177
 So a rehire who kept their old methods
 won't qualify, and needs a separate path.
 
 199
-00:12:20.607 --> 00:12:24.256
+00:12:21.177 --> 00:12:24.826
 Microsoft recommends a pass
 sent to a new hire last no more
 
 200
-00:12:24.256 --> 00:12:27.982
+00:12:24.826 --> 00:12:28.552
 than twenty-four hours, and the
 tenant can force one-time use.
 
 201
-00:12:27.982 --> 00:12:30.939
+00:12:28.552 --> 00:12:31.509
 Day-one access comes from
 an onboarding package,
 
 202
-00:12:30.939 --> 00:12:34.708
+00:12:31.509 --> 00:12:35.278
 with department access assigned
 automatically in gate four.
 
 203
-00:12:34.708 --> 00:12:37.832
+00:12:35.278 --> 00:12:38.402
 Never add a new hire straight
 to an application group.
 
 204
-00:12:37.832 --> 00:12:41.682
+00:12:38.402 --> 00:12:42.252
 Then measure the share of hires who are
 fully ready at the start of day one.
 
 205
-00:12:41.682 --> 00:12:43.532
+00:12:42.252 --> 00:12:44.102
 The pass is only a bridge.
 
 206
-00:12:43.532 --> 00:12:48.420
+00:12:44.102 --> 00:12:48.990
 Once the card is bound, an account
 still running on a pass is a finding.
 
 207
-00:12:52.170 --> 00:12:56.183
+00:12:52.740 --> 00:12:56.753
 The workbook's third chapter keeps
 the workflows as reviewed files.
 
 208
-00:12:56.183 --> 00:12:58.894
+00:12:56.753 --> 00:12:59.464
 Its lint passes the program's six files.
 
 209
-00:12:58.894 --> 00:13:03.894
+00:12:59.464 --> 00:13:04.464
 Against three broken copies, it catches
 an offset outside Microsoft's range,
 
 210
-00:13:03.894 --> 00:13:07.862
+00:13:04.464 --> 00:13:08.432
 too many workflows for the
 budget, a missing execution limit,
 
 211
-00:13:07.862 --> 00:13:10.163
+00:13:08.432 --> 00:13:10.733
 a joiner that adds groups directly,
 
 212
-00:13:10.163 --> 00:13:14.845
+00:13:10.733 --> 00:13:15.415
 delete and disable in the same workflow,
 and a pass that lasts three days.
 
 213
-00:13:14.845 --> 00:13:18.695
+00:13:15.415 --> 00:13:19.265
 The plan step refuses to run
 if any file has a finding.
 
 214
-00:13:18.695 --> 00:13:21.770
+00:13:19.265 --> 00:13:22.340
 Then it compares each file
 with the tenant's export.
 
 215
-00:13:21.770 --> 00:13:26.376
+00:13:22.340 --> 00:13:26.946
 A missing workflow becomes a create,
 and a changed one becomes a new version,
 
 216
-00:13:26.376 --> 00:13:29.645
+00:13:26.946 --> 00:13:30.215
 because workflows are
 versioned, not edited in place.
 
 217
-00:13:29.645 --> 00:13:32.420
+00:13:30.215 --> 00:13:32.990
 It reads with one permission
 and sends nothing.
 
 218
-00:13:32.420 --> 00:13:36.957
+00:13:32.990 --> 00:13:37.527
 Execution limits aren't in the
 API, so record them in the file.
 
 219
-00:13:36.957 --> 00:13:41.271
+00:13:37.527 --> 00:13:41.841
 Last, readiness checks each hire
 for an enabled, licensed account,
 
 220
-00:13:41.271 --> 00:13:44.707
+00:13:41.841 --> 00:13:45.277
 the onboarding package, and
 a completed pre-hire run.
 
 221
-00:13:44.707 --> 00:13:47.107
+00:13:45.277 --> 00:13:47.677
 One of four fictional hires is ready.
 
 222
-00:13:47.107 --> 00:13:49.830
+00:13:47.677 --> 00:13:50.400
 Run it on an export from
 the start of the day.
 
 223
-00:13:53.580 --> 00:13:57.901
+00:13:54.200 --> 00:13:58.311
 On the federal side, automated account
 management calls for the workflow
 
 224
-00:13:57.901 --> 00:13:59.601
+00:13:58.311 --> 00:13:59.928
 definitions, their versions,
 
 225
-00:13:59.601 --> 00:14:03.355
+00:13:59.928 --> 00:14:03.500
 and run history exported before
 Entra's thirty-day view drops it.
 
 226
-00:14:03.355 --> 00:14:07.014
+00:14:03.500 --> 00:14:06.986
 Authenticator management requires
 that the first authenticator
 
 227
-00:14:07.014 --> 00:14:09.693
+00:14:06.986 --> 00:14:09.575
 is time-limited and goes
 to an accountable person.
 
 228
-00:14:09.693 --> 00:14:14.081
+00:14:09.575 --> 00:14:13.525
 So the ISSO keeps the pass
 policy and the task's settings.
 
 229
-00:14:14.081 --> 00:14:16.768
+00:14:13.525 --> 00:14:16.178
 To validate, one kit
 check flags hires whose
 
 230
-00:14:16.768 --> 00:14:19.755
+00:14:16.178 --> 00:14:19.125
 start date has passed with
 no processing record.
 
 231
-00:14:19.755 --> 00:14:24.867
+00:14:19.125 --> 00:14:24.088
 Another confirms execution limits are set,
 and counts workflows against the ceiling.
 
 232
-00:14:24.867 --> 00:14:29.017
+00:14:24.088 --> 00:14:28.001
 Add the run history for the last group
 of hires, and the readiness rate.
 
 233
-00:14:29.017 --> 00:14:32.606
+00:14:28.001 --> 00:14:31.394
 Lifecycle Workflows,
 entitlement management and the
 
 234
-00:14:32.606 --> 00:14:36.355
+00:14:31.394 --> 00:14:34.938
 Temporary Access Pass are the
 commercial service in GCC.
 
 235
-00:14:36.355 --> 00:14:39.867
+00:14:34.938 --> 00:14:38.112
 Before Governance is licensed,
 the pipeline enables the
 
 236
-00:14:39.867 --> 00:14:43.380
+00:14:38.112 --> 00:14:41.287
 account on the hire date and
 the help desk issues the pass.
 
 237
-00:14:43.380 --> 00:14:46.650
+00:14:41.287 --> 00:14:44.463
 To roll back, disable
 the workflow's schedule.
 
 238
-00:14:50.400 --> 00:14:55.300
+00:14:48.210 --> 00:14:53.110
 To close Part 1, here's what each gate
 leaves behind, and where Part 2 picks it up.
 
 239
-00:14:55.300 --> 00:15:00.087
+00:14:53.110 --> 00:14:57.897
 The first gate leaves the register, the
 scope filter and the saved audit queries.
 
 240
-00:15:00.087 --> 00:15:04.461
+00:14:57.897 --> 00:15:02.271
 The separation gate relies on its rule
 that the pipeline disables first,
 
 241
-00:15:04.461 --> 00:15:06.575
+00:15:02.271 --> 00:15:04.385
 and the drift gate runs its queries.
 
 242
-00:15:06.575 --> 00:15:09.207
+00:15:04.385 --> 00:15:07.017
 The second gate leaves
 the source decisions,
 
 243
-00:15:09.207 --> 00:15:12.338
+00:15:07.017 --> 00:15:10.148
 the authority table and
 the reconciliation reports.
 
 244
-00:15:12.338 --> 00:15:16.413
+00:15:10.148 --> 00:15:14.223
 The credentials gate reads contractor
 card events, and the separation
 
 245
-00:15:16.413 --> 00:15:20.350
+00:15:14.223 --> 00:15:18.160
 gate measures how fast contractors
 are blocked after their end date.
 
 246
-00:15:20.350 --> 00:15:23.625
+00:15:18.160 --> 00:15:21.435
 The third gate leaves the
 workflows and their run history.
 
 247
-00:15:23.625 --> 00:15:26.514
+00:15:21.435 --> 00:15:24.324
 The mover workflow, the
 end of the pass bridge,
 
 248
-00:15:26.514 --> 00:15:29.013
+00:15:24.324 --> 00:15:26.823
 and the leaver sequence all build on it.
 
 249
-00:15:29.013 --> 00:15:35.075
+00:15:26.823 --> 00:15:32.885
 Part 2 covers access and movers, credentials,
 separation, and drift and evidence.
 
 250
-00:15:35.075 --> 00:15:38.720
+00:15:32.885 --> 00:15:36.530
 To build Part 1's code,
 use the developer workbook,
 
 251
-00:15:38.720 --> 00:15:43.913
+00:15:36.530 --> 00:15:41.723
 Building HR-Driven Identity, chapters
 one to three, each with its labs.
 
 252
-00:15:43.913 --> 00:15:48.544
+00:15:41.723 --> 00:15:46.354
 And to learn it in order, use the
 learning path for HR-driven identity:
 
 253
-00:15:48.544 --> 00:15:53.490
+00:15:46.354 --> 00:15:51.300
 seven modules, one per gate, each with
 a fixture lab and a knowledge check.

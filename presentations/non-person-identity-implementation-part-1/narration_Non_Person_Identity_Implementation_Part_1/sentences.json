@@ -527,73 +527,73 @@
  ],
  "9": [
   [
-   0.05,
-   3.8,
+   0.1,
+   3.25,
    "The second gate gives every identity one of five ends."
   ],
   [
-   3.85,
+   3.3,
    1.0,
    "Retire it."
   ],
   [
-   4.85,
-   6.7,
+   4.3,
+   6.3,
    "Convert it to a group managed service account, or a delegated one on a Windows Server 2025 domain."
   ],
   [
-   11.55,
-   4.9,
+   10.6,
+   4.575,
    "Or move it to a managed identity, a federated credential, or a certificate."
   ],
   [
-   16.45,
-   5.125,
+   15.175,
+   5.388,
    "The workbook's migration matrix decides by account type, and by where the workload runs."
   ],
   [
-   21.575,
-   1.55,
+   20.562,
+   1.575,
    "No stored secrets."
   ],
   [
-   23.125,
-   2.737,
+   22.137,
+   2.638,
    "Managed identities for workloads in Azure."
   ],
   [
-   25.863,
-   8.363,
+   24.775,
+   8.175,
    "Federation where the workload already has a trusted issuer, such as GitHub Actions, Kubernetes, Google Cloud or AWS."
   ],
   [
-   34.225,
-   2.688,
+   32.95,
+   2.763,
    "And certificates only where neither applies."
   ],
   [
-   36.913,
-   7.213,
+   35.712,
+   6.825,
    "A managed service account is upgraded to a group managed one first, because neither can move to a delegated account later."
   ],
   [
-   44.125,
-   5.925,
+   42.538,
+   5.475,
    "An app with a client secret moves to a managed identity, then federation, then a certificate."
   ],
   [
-   50.05,
-   1.762,
+   48.013,
+   1.837,
    "High-risk accounts go first."
   ],
   [
-   51.812,
-   2.312,
+   49.85,
+   2.513,
    "And plan ahead for group managed accounts."
   ],
   [
-   54.125,
-   8.238,
+   52.362,
+   7.838,
    "They need a key distribution root key, created once for the whole forest, and domain controllers can wait up to ten hours after it's created."
   ]
  ],

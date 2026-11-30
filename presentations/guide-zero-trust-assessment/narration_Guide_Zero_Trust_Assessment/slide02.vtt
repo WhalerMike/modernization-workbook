@@ -1,78 +1,78 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.188
+00:00:00.100 --> 00:00:04.375
 Here's the idea the guide is built
 on: a score is not a verdict.
 
 2
-00:00:04.188 --> 00:00:07.751
+00:00:04.375 --> 00:00:07.644
 The report compares each setting
 with Microsoft's guidance,
 
 3
-00:00:07.751 --> 00:00:10.388
+00:00:07.644 --> 00:00:10.100
 and it reads configuration
 on the day it runs.
 
 4
-00:00:10.388 --> 00:00:12.877
+00:00:10.100 --> 00:00:12.574
 It can't tell you which
 finding to fix first,
 
 5
-00:00:12.877 --> 00:00:15.937
+00:00:12.574 --> 00:00:15.613
 what a skipped test means,
 or when a finding is closed.
 
 6
-00:00:15.937 --> 00:00:18.516
+00:00:15.613 --> 00:00:17.952
 Those decisions belong to named people,
 
 7
-00:00:18.516 --> 00:00:21.563
+00:00:17.952 --> 00:00:20.717
 and the report is the
 evidence they decide with,
 
 8
-00:00:21.563 --> 00:00:26.876
+00:00:20.717 --> 00:00:25.538
 as the Zero Trust and Assessment book argues
 in its chapter, Evidence, Not Verdicts.
 
 9
-00:00:26.876 --> 00:00:31.060
+00:00:25.538 --> 00:00:29.183
 So every run is scoped, authorized
 and pinned to a tool version,
 
 10
-00:00:31.060 --> 00:00:33.850
+00:00:29.183 --> 00:00:31.613
 and its output stays inside the boundary.
 
 11
-00:00:33.850 --> 00:00:38.675
+00:00:31.613 --> 00:00:36.113
 Every result is recorded twice, the
 tool's value and a normalized one.
 
 12
-00:00:38.675 --> 00:00:42.668
+00:00:36.113 --> 00:00:39.820
 Every finding gets an owner, a route
 to the page that remediates it,
 
 13
-00:00:42.668 --> 00:00:44.813
+00:00:39.820 --> 00:00:41.812
 and a weighted place in the backlog.
 
 14
-00:00:44.813 --> 00:00:47.700
+00:00:41.812 --> 00:00:44.512
 Every run is compared
 with the last and sealed.
 
 15
-00:00:47.700 --> 00:00:52.314
+00:00:44.512 --> 00:00:48.980
 A finding is ready for closure when
 every applicable state has evidence and
 
 16
-00:00:52.314 --> 00:00:57.140
+00:00:48.980 --> 00:00:53.590
 a reassessment shows a pass; the authorizing
 official or the assessor decides.

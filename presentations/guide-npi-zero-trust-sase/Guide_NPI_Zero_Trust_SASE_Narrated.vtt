@@ -209,1227 +209,1227 @@ but don't force one workload
 identity across them.
 
 43
-00:02:49.080 --> 00:02:53.260
-That last one is the program's
+00:02:49.080 --> 00:02:53.160
+That last one is the workbook's
 recommendation, design guidance.
 
 44
-00:02:57.060 --> 00:03:02.709
+00:02:56.960 --> 00:03:02.609
 CISA's Zero Trust Maturity Model defines
 an identity as attributes that describe,
 
 45
-00:03:02.709 --> 00:03:06.885
+00:03:02.609 --> 00:03:06.785
 quote, an agency user or entity,
 including non-person entities.
 
 46
-00:03:06.885 --> 00:03:10.860
+00:03:06.785 --> 00:03:10.760
 So service accounts are inside the
 Identity pillar, not beside it.
 
 47
-00:03:10.860 --> 00:03:15.437
+00:03:10.760 --> 00:03:15.337
 The guide scores three kinds of service
 identity against the pillar's functions:
 
 48
-00:03:15.437 --> 00:03:19.672
+00:03:15.337 --> 00:03:19.572
 authentication, identity stores, risk
 assessments and access management.
 
 49
-00:03:19.672 --> 00:03:21.057
+00:03:19.572 --> 00:03:20.957
 The stages are CISA's;
 
 50
-00:03:21.057 --> 00:03:25.060
+00:03:20.957 --> 00:03:24.960
 where each kind lands is the
 program's reading, design guidance.
 
 51
-00:03:25.060 --> 00:03:26.298
+00:03:24.960 --> 00:03:26.198
 Authentication.
 
 52
-00:03:26.298 --> 00:03:30.750
+00:03:26.198 --> 00:03:30.650
 CISA's Traditional stage is passwords
 or multi-factor authentication;
 
 53
-00:03:30.750 --> 00:03:33.422
+00:03:30.650 --> 00:03:33.322
 Optimal continuously validates identity.
 
 54
-00:03:33.422 --> 00:03:37.883
+00:03:33.322 --> 00:03:37.783
 A user account used as a service
 is Traditional: a static password,
 
 55
-00:03:37.883 --> 00:03:42.097
+00:03:37.783 --> 00:03:41.997
 often never expiring, and crackable
 offline if it holds an S P N.
 
 56
-00:03:42.097 --> 00:03:46.418
+00:03:41.997 --> 00:03:46.318
 A G M S A or a D M S A is better
 than Traditional on the credential,
 
 57
-00:03:46.418 --> 00:03:50.219
+00:03:46.318 --> 00:03:50.119
 because it's generated,
 rotated and unknown to people,
 
 58
-00:03:50.219 --> 00:03:54.885
+00:03:50.119 --> 00:03:54.785
 but its Kerberos access is static,
 with no continuous evaluation.
 
 59
-00:03:54.885 --> 00:03:58.971
+00:03:54.785 --> 00:03:58.871
 An Entra workload identity is
 token-based, short-lived and logged,
 
 60
-00:03:58.971 --> 00:04:02.073
+00:03:58.871 --> 00:04:01.973
 and a managed identity has
 no credential to steal.
 
 61
-00:04:02.073 --> 00:04:06.409
+00:04:01.973 --> 00:04:06.309
 Microsoft Learn says workloads can't
 perform multifactor authentication,
 
 62
-00:04:06.409 --> 00:04:09.300
+00:04:06.309 --> 00:04:09.200
 so the workload equivalent
 of phishing-resistant
 
 63
-00:04:09.300 --> 00:04:12.535
+00:04:09.200 --> 00:04:12.435
 multifactor authentication
 is having no stored secret.
 
 64
-00:04:12.535 --> 00:04:13.910
+00:04:12.435 --> 00:04:13.810
 Identity stores.
 
 65
-00:04:13.910 --> 00:04:16.791
+00:04:13.810 --> 00:04:16.691
 Traditional is self-managed,
 on-premises stores;
 
 66
-00:04:16.791 --> 00:04:21.185
+00:04:16.691 --> 00:04:21.085
 Optimal securely integrates them
 across all partners and environments.
 
 67
-00:04:21.185 --> 00:04:26.685
+00:04:21.085 --> 00:04:26.585
 The user account and the G M S A both live
 only in on-premises Active Directory.
 
 68
-00:04:26.685 --> 00:04:29.243
+00:04:26.585 --> 00:04:29.143
 The workload identity lives in Entra I D,
 
 69
-00:04:29.243 --> 00:04:33.980
+00:04:29.143 --> 00:04:33.880
 the program's integrated store, and
 federation reaches other clouds.
 
 70
-00:04:37.780 --> 00:04:39.193
+00:04:37.680 --> 00:04:39.093
 Risk assessments.
 
 71
-00:04:39.193 --> 00:04:42.530
+00:04:39.093 --> 00:04:42.430
 CISA's Optimal stage
 determines risk in real time.
 
 72
-00:04:42.530 --> 00:04:47.764
+00:04:42.430 --> 00:04:47.664
 For a user account or a G M S A, the
 only signal is Defender for Identity,
 
 73
-00:04:47.764 --> 00:04:52.530
+00:04:47.664 --> 00:04:52.430
 on domain controller traffic; a G
 M S A gets no Entra risk signal.
 
 74
-00:04:52.530 --> 00:04:56.689
+00:04:52.430 --> 00:04:56.589
 A workload identity gets Entra I D
 Protection's risk, and Conditional
 
 75
-00:04:56.689 --> 00:05:00.993
+00:04:56.589 --> 00:05:00.893
 Access for workload identities, for
 single-tenant service principals.
 
 76
-00:05:00.993 --> 00:05:02.417
+00:05:00.893 --> 00:05:02.317
 Access management.
 
 77
-00:05:02.417 --> 00:05:05.861
+00:05:02.317 --> 00:05:05.761
 Traditional is permanent
 access with periodic review;
 
 78
-00:05:05.861 --> 00:05:08.705
+00:05:05.761 --> 00:05:08.605
 Optimal is just-in-time
 and just-enough access.
 
 79
-00:05:08.705 --> 00:05:12.155
+00:05:08.605 --> 00:05:12.055
 A user account has standing
 group memberships and delegation.
 
 80
-00:05:12.155 --> 00:05:17.392
+00:05:12.055 --> 00:05:17.292
 A G M S A is standing too, scoped by its
 retriever group and the account's rights.
 
 81
-00:05:17.392 --> 00:05:21.706
+00:05:17.292 --> 00:05:21.606
 A workload identity's role assignments
 and app roles are still standing,
 
 82
-00:05:21.706 --> 00:05:26.092
+00:05:21.606 --> 00:05:25.992
 but they're visible, scoped per resource,
 and reviewable in Entra and Azure.
 
 83
-00:05:26.092 --> 00:05:28.655
+00:05:25.992 --> 00:05:28.555
 So what does this mean
 for the program's scores?
 
 84
-00:05:28.655 --> 00:05:32.844
+00:05:28.555 --> 00:05:32.744
 Every account kept on Kerberos, with
 the disposition Keep or Keep Kerberos,
 
 85
-00:05:32.844 --> 00:05:36.965
+00:05:32.744 --> 00:05:36.865
 holds the Identity pillar's identity
 stores function at Traditional for
 
 86
-00:05:36.965 --> 00:05:41.018
+00:05:36.865 --> 00:05:40.918
 that workload until its end date,
 whatever the rest of the estate reaches.
 
 87
-00:05:41.018 --> 00:05:44.667
-That's the program's
-decision W D one sixty-five.
+00:05:40.918 --> 00:05:44.792
+That's the workbook's
+recommendation W D one sixty-five.
 
 88
-00:05:44.667 --> 00:05:48.742
+00:05:44.792 --> 00:05:48.868
 The Zero Trust assessment guide, and
 the chapter Close Before You Assess,
 
 89
-00:05:48.742 --> 00:05:53.429
+00:05:48.868 --> 00:05:53.555
 already count legacy authentication that
 service accounts still use as a finding.
 
 90
-00:05:53.429 --> 00:05:58.514
+00:05:53.555 --> 00:05:58.639
 The island list, from the Non-Person
 Identity developer workbook's chapter
 
 91
-00:05:58.514 --> 00:06:03.250
+00:05:58.639 --> 00:06:03.370
 on G M S As, D M S As and the Kerberos
 island, is that finding's evidence.
 
 92
-00:06:07.050 --> 00:06:12.350
+00:06:07.170 --> 00:06:12.470
 The program's SASE is Microsoft's security
 service edge, Global Secure Access.
 
 93
-00:06:12.350 --> 00:06:14.650
+00:06:12.470 --> 00:06:14.770
 Three of its parts touch service accounts.
 
 94
-00:06:14.650 --> 00:06:19.788
+00:06:14.770 --> 00:06:19.908
 First, Private Access and application
 proxy, with Kerberos single sign-on.
 
 95
-00:06:19.788 --> 00:06:23.638
+00:06:19.908 --> 00:06:23.758
 The user signs in to Entra I
 D, under Conditional Access.
 
 96
-00:06:23.638 --> 00:06:27.231
+00:06:23.758 --> 00:06:27.351
 Then, in Microsoft Learn's words,
 the connector impersonates
 
 97
-00:06:27.231 --> 00:06:30.250
+00:06:27.351 --> 00:06:30.370
 the user to get a Kerberos
 token to the application.
 
 98
-00:06:30.250 --> 00:06:34.120
+00:06:30.370 --> 00:06:34.240
 That needs the connector and the
 application server domain joined,
 
 99
-00:06:34.120 --> 00:06:37.575
+00:06:34.240 --> 00:06:37.695
 and the application's S P N in
 the connector's delegation list.
 
 100
-00:06:37.575 --> 00:06:41.900
+00:06:37.695 --> 00:06:42.020
 The application keeps running as its
 service account, which holds the S P N;
 
 101
-00:06:41.900 --> 00:06:46.225
+00:06:42.020 --> 00:06:46.345
 Learn's example is a web service account
 that's a user or a computer account.
 
 102
-00:06:46.225 --> 00:06:50.926
+00:06:46.345 --> 00:06:51.046
 So moving that S P N to a G M S A, at
 step A5 of the service accounts guide,
 
 103
-00:06:50.926 --> 00:06:55.713
+00:06:51.046 --> 00:06:55.833
 means updating the connector's
 delegation entry in the same change.
 
 104
-00:06:55.713 --> 00:06:58.726
+00:06:55.833 --> 00:06:58.846
 Second, Private Access
 for domain controllers.
 
 105
-00:06:58.726 --> 00:07:03.326
+00:06:58.846 --> 00:07:03.446
 It puts Conditional Access and
 phishing-resistant multifactor authentication in
 
 106
-00:07:03.326 --> 00:07:07.006
+00:07:03.446 --> 00:07:07.126
 front of Kerberos to on-premises
 applications, for the users who are
 
 107
-00:07:07.006 --> 00:07:10.950
+00:07:07.126 --> 00:07:11.070
 synchronized from Active Directory,
 and its sensor starts in audit mode.
 
 108
-00:07:10.950 --> 00:07:12.438
+00:07:11.070 --> 00:07:12.558
 It's scoped to users.
 
 109
-00:07:12.438 --> 00:07:17.300
+00:07:12.558 --> 00:07:17.420
 Once it's enforced, Kerberos to a protected
 S P N from a device without the Global
 
 110
-00:07:17.300 --> 00:07:19.320
+00:07:17.420 --> 00:07:19.440
 Secure Access client is blocked,
 
 111
-00:07:19.320 --> 00:07:22.687
+00:07:19.440 --> 00:07:22.807
 so service-to-service Kerberos
 needs an S P N exclusion.
 
 112
-00:07:22.687 --> 00:07:25.607
+00:07:22.807 --> 00:07:25.727
 Third, the Global Secure
 Access client controls
 
 113
-00:07:25.607 --> 00:07:28.599
+00:07:25.727 --> 00:07:28.719
 network traffic at the
 end-user computing device.
 
 114
-00:07:28.599 --> 00:07:32.224
+00:07:28.719 --> 00:07:32.344
 A server-side workload's own
 traffic isn't in the SASE path;
 
 115
-00:07:32.224 --> 00:07:36.075
+00:07:32.344 --> 00:07:36.195
 its protection is its identity
 and its network segmentation.
 
 116
-00:07:36.075 --> 00:07:39.125
+00:07:36.195 --> 00:07:39.245
 So SASE and this track meet at the S P N.
 
 117
-00:07:39.125 --> 00:07:43.422
+00:07:39.245 --> 00:07:43.542
 A Kerberos application published
 through Private Access is Zero Trust at
 
 118
-00:07:43.422 --> 00:07:47.950
+00:07:43.542 --> 00:07:48.070
 the front door, and Traditional behind
 it, until its service account moves.
 
 119
-00:07:51.750 --> 00:07:53.407
+00:07:51.870 --> 00:07:53.527
 Now the workloads, one by one,
 
 120
-00:07:53.407 --> 00:07:57.513
+00:07:53.527 --> 00:07:57.633
 each with its target from the service
 accounts guide's decision path.
 
 121
-00:07:57.513 --> 00:08:02.829
+00:07:57.633 --> 00:08:02.949
 The SQL Server engine runs as
 a user account or a G M S A,
 
 122
-00:08:02.829 --> 00:08:04.812
+00:08:02.949 --> 00:08:04.932
 with an M S S Q L S V C S P N.
 
 123
-00:08:04.812 --> 00:08:07.660
+00:08:04.932 --> 00:08:07.780
 Its G M S A stays the
 Windows logon account,
 
 124
-00:08:07.660 --> 00:08:12.350
+00:08:07.780 --> 00:08:12.470
 and the instance gets an Entra
 identity: the Arc managed identity on
 
 125
-00:08:12.350 --> 00:08:17.124
+00:08:12.470 --> 00:08:17.244
 SQL Server 2025, or an app registration
 with a certificate on 2022.
 
 126
-00:08:17.124 --> 00:08:20.122
+00:08:17.244 --> 00:08:20.242
 Users and applications then
 sign in with Entra logins;
 
 127
-00:08:20.122 --> 00:08:23.586
+00:08:20.242 --> 00:08:23.706
 Microsoft Learn lists
 non-interactive mechanisms including
 
 128
-00:08:23.586 --> 00:08:27.050
+00:08:23.706 --> 00:08:27.170
 managed identities for SQL
 Server's Entra authentication.
 
 129
-00:08:27.050 --> 00:08:29.189
+00:08:27.170 --> 00:08:29.309
 Users reach it through Private Access,
 
 130
-00:08:29.189 --> 00:08:33.400
+00:08:29.309 --> 00:08:33.520
 but the engine's Kerberos stays on the
 island until its logins are Entra-only.
 
 131
-00:08:33.400 --> 00:08:36.549
+00:08:33.520 --> 00:08:36.669
 Applications that call SQL Server run as a
 
 132
-00:08:36.549 --> 00:08:39.450
+00:08:36.669 --> 00:08:39.570
 user account or a G M S
 A with a Windows login.
 
 133
-00:08:39.450 --> 00:08:43.935
+00:08:39.570 --> 00:08:44.055
 Their target is a managed identity, or
 a service principal with a certificate,
 
 134
-00:08:43.935 --> 00:08:46.038
+00:08:44.055 --> 00:08:46.158
 with an Entra login in SQL Server,
 
 135
-00:08:46.038 --> 00:08:49.262
+00:08:46.158 --> 00:08:49.382
 so the connection moves from
 Kerberos to an Entra token.
 
 136
-00:08:49.262 --> 00:08:52.462
+00:08:49.382 --> 00:08:52.582
 That's server to server, so
 it's not in the SASE path.
 
 137
-00:08:52.462 --> 00:08:56.187
+00:08:52.582 --> 00:08:56.307
 I I S sites and application pools run as a
 
 138
-00:08:56.187 --> 00:08:59.687
+00:08:56.307 --> 00:08:59.807
 user account or a G M S
 A with an H T T P S P N.
 
 139
-00:08:59.687 --> 00:09:04.987
+00:08:59.807 --> 00:09:05.107
 Their target is a G M S A now, and a managed
 identity when the site moves to Azure.
 
 140
-00:09:04.987 --> 00:09:10.053
+00:09:05.107 --> 00:09:10.173
 Users sign in with Entra through
 application proxy or Private Access,
 
 141
-00:09:10.053 --> 00:09:13.197
+00:09:10.173 --> 00:09:13.317
 with Kerberos single sign-on
 to the H T T P S P N,
 
 142
-00:09:13.197 --> 00:09:18.040
+00:09:13.317 --> 00:09:18.160
 and the pool's own calls to Microsoft
 A P Is use an Entra identity.
 
 143
-00:09:21.840 --> 00:09:24.851
+00:09:21.960 --> 00:09:24.971
 Scheduled tasks and Windows
 services often run as
 
 144
-00:09:24.851 --> 00:09:27.790
+00:09:24.971 --> 00:09:27.910
 a user account with a
 password that never expires.
 
 145
-00:09:27.790 --> 00:09:30.957
+00:09:27.910 --> 00:09:31.077
 Their target is a G M S A
 now, and an Azure Automation
 
 146
-00:09:30.957 --> 00:09:34.253
+00:09:31.077 --> 00:09:34.373
 runbook with a managed
 identity once the job moves.
 
 147
-00:09:34.253 --> 00:09:38.577
+00:09:34.373 --> 00:09:38.697
 The password goes; the identity moves
 to Entra only when the job does.
 
 148
-00:09:38.577 --> 00:09:40.490
+00:09:38.697 --> 00:09:40.610
 They're not in the SASE path.
 
 149
-00:09:40.490 --> 00:09:46.314
+00:09:40.610 --> 00:09:46.434
 Red Hat Enterprise Linux and other Linux
 services run on an Active Directory-joined
 
 150
-00:09:46.314 --> 00:09:48.893
+00:09:46.434 --> 00:09:49.013
 host, with S S S D and
 realm D and a keytab,
 
 151
-00:09:48.893 --> 00:09:53.802
+00:09:49.013 --> 00:09:53.922
 or with Red Hat's own Managed Service
 Account, made with A D C L I create M S A.
 
 152
-00:09:53.802 --> 00:09:58.526
+00:09:53.922 --> 00:09:58.646
 Their target is the platform's workload
 identity: an I A M role on E C 2,
 
 153
-00:09:58.526 --> 00:10:03.852
+00:09:58.646 --> 00:10:03.972
 an instance principal on O C I, or the
 Arc managed identity for calls to Azure.
 
 154
-00:10:03.852 --> 00:10:07.067
+00:10:03.972 --> 00:10:07.187
 A keytab on disk is a
 long-lived Kerberos key,
 
 155
-00:10:07.067 --> 00:10:11.889
+00:10:07.187 --> 00:10:12.009
 unlike a Windows G M S A; the platform
 identity has no stored secret.
 
 156
-00:10:11.889 --> 00:10:15.810
+00:10:12.009 --> 00:10:15.930
 Workloads in AWS GovCloud
 U S run as I A M roles,
 
 157
-00:10:15.810 --> 00:10:18.565
+00:10:15.930 --> 00:10:18.685
 or as I A M users with access keys.
 
 158
-00:10:18.565 --> 00:10:24.082
+00:10:18.685 --> 00:10:23.973
 Their target is an I A M role, and to call
 Microsoft A P Is, a federated credential,
 
 159
-00:10:24.082 --> 00:10:28.565
-once it's tested; that's the program's
-decision W D one seventy-one.
+00:10:23.973 --> 00:10:28.847
+once it's tested; that's the workbook's
+recommendation W D one seventy-one.
 
 160
-00:10:28.565 --> 00:10:32.090
+00:10:28.847 --> 00:10:32.372
 They get temporary credentials,
 with keys as exceptions,
 
 161
-00:10:32.090 --> 00:10:36.515
+00:10:32.372 --> 00:10:36.797
 and people reach AWS through I A M
 Identity Center federated with Entra.
 
 162
-00:10:36.515 --> 00:10:38.669
+00:10:36.797 --> 00:10:38.952
 O C I workloads use instance,
 
 163
-00:10:38.669 --> 00:10:42.978
+00:10:38.952 --> 00:10:43.261
 resource or workload principals,
 or users with A P I keys.
 
 164
-00:10:42.978 --> 00:10:47.566
+00:10:43.261 --> 00:10:47.849
 The target is a principal, with keys as
 exceptions, so there's no stored secret,
 
 165
-00:10:47.566 --> 00:10:52.180
+00:10:47.849 --> 00:10:52.450
 and people reach O C I through its
 identity domain federated with Entra.
 
 166
-00:10:55.980 --> 00:10:58.005
+00:10:56.250 --> 00:10:58.275
 Linux deserves a closer look.
 
 167
-00:10:58.005 --> 00:11:00.829
+00:10:58.275 --> 00:11:01.099
 Red Hat recommends joining a R H E L host
 
 168
-00:11:00.829 --> 00:11:03.793
+00:11:01.099 --> 00:11:04.063
 to Active Directory
 with S S S D and realm.
 
 169
-00:11:03.793 --> 00:11:09.197
+00:11:04.063 --> 00:11:09.467
 Its Managed Service Account is an Active
 Directory account that corresponds to a
 
 170
-00:11:09.197 --> 00:11:12.456
+00:11:09.467 --> 00:11:12.726
 specific computer, created
 with A D C L I create M S A,
 
 171
-00:11:12.456 --> 00:11:15.954
+00:11:12.726 --> 00:11:16.224
 and its Kerberos key is written
 to a keytab on the host.
 
 172
-00:11:15.954 --> 00:11:18.643
+00:11:16.224 --> 00:11:18.913
 That's a different thing
 from a Windows G M S A.
 
 173
-00:11:18.643 --> 00:11:23.192
+00:11:18.913 --> 00:11:23.462
 The key sits in a file, so it's a
 long-lived secret to protect and rotate.
 
 174
-00:11:23.192 --> 00:11:28.298
+00:11:23.462 --> 00:11:28.568
 For people, Microsoft Learn says Entra I
 D can be the sign-in for S S H on Azure
 
 175
-00:11:28.298 --> 00:11:32.651
+00:11:28.568 --> 00:11:32.921
 Linux virtual machines and on
 Azure Arc-enabled Linux servers,
 
 176
-00:11:32.651 --> 00:11:37.171
+00:11:32.921 --> 00:11:37.441
 and it lists R H E L seven point four
 to seven point nine, eight point
 
 177
-00:11:37.171 --> 00:11:41.942
+00:11:37.441 --> 00:11:42.212
 three and later, nine point oh and
 later, and ten point one as supported.
 
 178
-00:11:41.942 --> 00:11:46.798
+00:11:42.212 --> 00:11:47.068
 An R H E L instance in AWS GovCloud
 U S or O C I that's onboarded to Arc
 
 179
-00:11:46.798 --> 00:11:52.479
+00:11:47.068 --> 00:11:52.749
 can use the same Entra sign-in, so
 operators keep one identity across clouds.
 
 180
-00:11:52.479 --> 00:11:55.096
+00:11:52.749 --> 00:11:55.366
 That's design guidance,
 and the Arc track guide
 
 181
-00:11:55.096 --> 00:11:58.100
+00:11:55.366 --> 00:11:58.370
 covers onboarding other
 clouds' servers to Arc.
 
 182
-00:12:01.900 --> 00:12:06.850
+00:12:02.170 --> 00:12:07.120
 Moving a service account or its S P N to
 Entra changes which certificates exist.
 
 183
-00:12:06.850 --> 00:12:09.913
+00:12:07.120 --> 00:12:10.183
 Each row starts from what
 the workload holds today,
 
 184
-00:12:09.913 --> 00:12:14.287
+00:12:10.183 --> 00:12:14.557
 and an S P N needs no certificate, as
 the service accounts guide explains.
 
 185
-00:12:14.287 --> 00:12:15.988
+00:12:14.557 --> 00:12:16.258
 Start with SQL Server.
 
 186
-00:12:15.988 --> 00:12:20.666
+00:12:16.258 --> 00:12:20.936
 An engine running as a user account
 or a G M S A, with Windows logins,
 
 187
-00:12:20.666 --> 00:12:24.550
+00:12:20.936 --> 00:12:24.820
 has an optional T L S
 certificate; Kerberos needs none.
 
 188
-00:12:24.550 --> 00:12:28.994
+00:12:24.820 --> 00:12:29.264
 Add Entra logins, and every instance that
 takes them needs a T L S certificate
 
 189
-00:12:28.994 --> 00:12:33.650
+00:12:29.264 --> 00:12:33.920
 issued by a certificate authority, with
 the service account able to read its key.
 
 190
-00:12:33.650 --> 00:12:36.671
+00:12:33.920 --> 00:12:36.941
 CyberArk Certificate Manager
 issues and renews it,
 
 191
-00:12:36.671 --> 00:12:40.113
+00:12:36.941 --> 00:12:40.383
 from the program's Active
 Directory Certificate Services.
 
 192
-00:12:40.113 --> 00:12:45.423
+00:12:40.383 --> 00:12:45.693
 A SQL Server 2022 instance's Entra identity
 adds an app-registration certificate in
 
 193
-00:12:45.423 --> 00:12:50.225
+00:12:45.693 --> 00:12:50.495
 Key Vault, which Key Vault and the Arc
 extension handle when it's service-managed.
 
 194
-00:12:50.225 --> 00:12:54.488
+00:12:50.495 --> 00:12:54.758
 A SQL Server 2025 instance
 uses the Arc managed identity:
 
 195
-00:12:54.488 --> 00:12:58.325
+00:12:54.758 --> 00:12:58.595
 no certificate before, none
 after, and Azure handles it.
 
 196
-00:12:58.325 --> 00:13:01.882
+00:12:58.595 --> 00:13:02.152
 An I I S pool published through
 application proxy or Private
 
 197
-00:13:01.882 --> 00:13:05.937
+00:13:02.152 --> 00:13:06.207
 Access with Kerberos single sign-on
 keeps the same site certificate.
 
 198
-00:13:05.937 --> 00:13:10.425
+00:13:06.207 --> 00:13:10.695
 The connector reaches the S P N with
 Kerberos, so there's no new certificate.
 
 199
-00:13:10.425 --> 00:13:14.093
+00:13:10.695 --> 00:13:14.363
 CyberArk Certificate Manager
 handles the site's certificate,
 
 200
-00:13:14.093 --> 00:13:17.650
+00:13:14.363 --> 00:13:17.920
 and Microsoft handles the
 application proxy endpoint.
 
 201
-00:13:21.450 --> 00:13:23.037
+00:13:21.720 --> 00:13:23.307
 Now the rest of the map.
 
 202
-00:13:23.037 --> 00:13:26.748
+00:13:23.307 --> 00:13:27.018
 An application that calls
 Microsoft Graph as a user account,
 
 203
-00:13:26.748 --> 00:13:31.036
+00:13:27.018 --> 00:13:31.306
 moved to an app registration, gains
 an app-registration certificate,
 
 204
-00:13:31.036 --> 00:13:35.249
+00:13:31.306 --> 00:13:35.519
 at most a hundred and eighty days,
 renewed by its owner or by Key Vault.
 
 205
-00:13:35.249 --> 00:13:39.509
+00:13:35.519 --> 00:13:39.779
 The same application on Azure or on
 an Arc-enabled server moves to a
 
 206
-00:13:39.509 --> 00:13:44.000
+00:13:39.779 --> 00:13:44.270
 managed identity instead: none before,
 none after, and Azure handles it.
 
 207
-00:13:44.000 --> 00:13:49.081
+00:13:44.270 --> 00:13:49.351
 A workload outside AWS that uses an I A M
 user's secret key can move to I A M Roles
 
 208
-00:13:49.081 --> 00:13:52.710
+00:13:49.351 --> 00:13:52.980
 Anywhere, which needs an X
 dot five-oh-nine certificate
 
 209
-00:13:52.710 --> 00:13:55.775
+00:13:52.980 --> 00:13:56.045
 from the program's public
 key infrastructure.
 
 210
-00:13:55.775 --> 00:13:57.753
+00:13:56.045 --> 00:13:58.023
 The certificate platform issues it,
 
 211
-00:13:57.753 --> 00:14:01.050
+00:13:58.023 --> 00:14:01.320
 and GovCloud needs certificate
 revocation lists imported.
 
 212
-00:14:01.050 --> 00:14:04.233
+00:14:01.320 --> 00:14:04.503
 And a R H E L host's
 Active Directory keytab,
 
 213
-00:14:04.233 --> 00:14:09.382
+00:14:04.503 --> 00:14:09.652
 moved to the platform's workload
 identity, needs no certificate at
 
 214
-00:14:09.382 --> 00:14:13.875
+00:14:09.652 --> 00:14:14.145
 all for an I A M role or an O C I
 principal; AWS or O C I handles it.
 
 215
-00:14:13.875 --> 00:14:16.487
+00:14:14.145 --> 00:14:16.757
 So certificates change shape, not count.
 
 216
-00:14:16.487 --> 00:14:20.541
+00:14:16.757 --> 00:14:20.811
 A managed identity, an I A M role
 and an O C I principal need none;
 
 217
-00:14:20.541 --> 00:14:25.150
+00:14:20.811 --> 00:14:25.420
 an app registration and Roles
 Anywhere each need a certificate.
 
 218
-00:14:28.950 --> 00:14:30.337
+00:14:29.220 --> 00:14:30.607
 N T L M.
 
 219
-00:14:30.337 --> 00:14:35.426
-The program's backstop for N
-T L M is April first, 2027.
+00:14:30.607 --> 00:14:35.771
+The workbook recommends April first,
+2027 as the backstop for N T L M.
 
 220
-00:14:35.426 --> 00:14:38.915
-It's the program's own date,
+00:14:35.771 --> 00:14:39.016
+It's the workbook's own date,
 not an external deadline;
 
 221
-00:14:38.915 --> 00:14:41.075
-that's decision W D twenty-seven.
+00:14:39.016 --> 00:14:41.432
+that's recommendation W D twenty-seven.
 
 222
-00:14:41.075 --> 00:14:43.200
+00:14:41.432 --> 00:14:43.557
 It applies to service accounts too.
 
 223
-00:14:43.200 --> 00:14:48.537
+00:14:43.557 --> 00:14:49.009
 After that date, an account kept in Active
 Directory, as Keep or Keep Kerberos,
 
 224
-00:14:48.537 --> 00:14:51.756
+00:14:49.009 --> 00:14:52.297
 authenticates with Kerberos
 only, never N T L M,
 
 225
-00:14:51.756 --> 00:14:55.737
-and its end date still follows
-decision W D one sixty-five.
+00:14:52.297 --> 00:14:55.671
+and its end date still
+follows W D one sixty-five.
 
 226
-00:14:55.737 --> 00:15:00.624
+00:14:55.671 --> 00:15:00.557
 Microsoft's own position, on Microsoft
 Learn, is that N T L M is still supported,
 
 227
-00:15:00.624 --> 00:15:04.425
+00:15:00.557 --> 00:15:04.358
 and that Kerberos is the
 preferred authentication method.
 
 228
-00:15:04.425 --> 00:15:06.375
+00:15:04.358 --> 00:15:06.307
 And watch for the quiet failure.
 
 229
-00:15:06.375 --> 00:15:09.160
+00:15:06.307 --> 00:15:09.093
 An S P N that's missing,
 or on the wrong account,
 
 230
-00:15:09.160 --> 00:15:14.030
+00:15:09.093 --> 00:15:13.960
 is the usual way a service falls back
 to N T L M without anyone choosing it.
 
 231
-00:15:17.830 --> 00:15:21.555
+00:15:17.760 --> 00:15:21.485
 Should agencies extend Microsoft
 Entra I D across clouds?
 
 232
-00:15:21.555 --> 00:15:23.330
+00:15:21.485 --> 00:15:23.260
 For people, yes.
 
 233
-00:15:23.330 --> 00:15:28.273
+00:15:23.260 --> 00:15:28.203
 O M B memorandum M twenty-two oh-nine says
 agencies must employ centralized identity
 
 234
-00:15:28.273 --> 00:15:31.098
+00:15:28.203 --> 00:15:31.028
 management systems for
 agency users that can be
 
 235
-00:15:31.098 --> 00:15:34.205
+00:15:31.028 --> 00:15:34.135
 integrated into applications
 and common platforms.
 
 236
-00:15:34.205 --> 00:15:37.412
+00:15:34.135 --> 00:15:37.342
 And CISA's Optimal identity
 store securely integrates
 
 237
-00:15:37.412 --> 00:15:40.005
+00:15:37.342 --> 00:15:39.935
 stores across all partners
 and environments.
 
 238
-00:15:40.005 --> 00:15:44.680
+00:15:39.935 --> 00:15:44.610
 Entra I D can be that one store for the
 program's people in every cloud it uses.
 
 239
-00:15:44.680 --> 00:15:51.230
+00:15:44.610 --> 00:15:51.160
 In AWS GovCloud U S, I A M Identity Center
 connects your existing identity provider,
 
 240
-00:15:51.230 --> 00:15:56.143
+00:15:51.160 --> 00:15:56.073
 and it runs in GovCloud with FIPS
 endpoints and A W S U S Gov A R Ns.
 
 241
-00:15:56.143 --> 00:15:59.122
+00:15:56.073 --> 00:15:59.052
 The program's chapter on
 privileged roles and tiers
 
 242
-00:15:59.122 --> 00:16:02.031
+00:15:59.052 --> 00:16:01.961
 already uses its permission
 sets for human access.
 
 243
-00:16:02.031 --> 00:16:07.517
+00:16:01.961 --> 00:16:07.447
 In O C I, Oracle documents single
 sign-on and identity lifecycle management
 
 244
-00:16:07.517 --> 00:16:13.092
+00:16:07.447 --> 00:16:13.022
 between O C I I A M and Microsoft Entra
 I D, for tenancies with identity domains.
 
 245
-00:16:13.092 --> 00:16:17.942
+00:16:13.022 --> 00:16:17.872
 The program's O C two tenancy still
 has to confirm it has identity domains.
 
 246
-00:16:17.942 --> 00:16:21.348
+00:16:17.872 --> 00:16:21.278
 And on Linux hosts, Entra
 sign-in for S S H on
 
 247
-00:16:21.348 --> 00:16:25.160
+00:16:21.278 --> 00:16:25.090
 Azure and Arc-enabled
 Linux, R H E L included.
 
 248
-00:16:28.960 --> 00:16:33.348
+00:16:28.890 --> 00:16:33.278
 For workloads, the answer is no
 single store; one record instead.
 
 249
-00:16:33.348 --> 00:16:36.586
+00:16:33.278 --> 00:16:36.516
 M twenty-two oh-nine's sentence
 is about agency users.
 
 250
-00:16:36.586 --> 00:16:40.484
+00:16:36.516 --> 00:16:40.414
 A workload is safest with
 its own platform's identity,
 
 251
-00:16:40.484 --> 00:16:44.738
+00:16:40.414 --> 00:16:44.668
 which has no stored secret and
 never leaves that platform:
 
 252
-00:16:44.738 --> 00:16:49.347
+00:16:44.668 --> 00:16:49.277
 an I A M role in AWS, a principal in
 O C I, a managed identity in Azure.
 
 253
-00:16:49.347 --> 00:16:53.678
+00:16:49.277 --> 00:16:53.608
 Forcing an Entra identity onto an
 AWS workload would mean a secret
 
 254
-00:16:53.678 --> 00:16:58.323
+00:16:53.608 --> 00:16:58.253
 or a certificate where AWS would
 issue temporary credentials for free.
 
 255
-00:16:58.323 --> 00:17:00.714
+00:16:58.253 --> 00:17:00.644
 What the program extends across clouds for
 
 256
-00:17:00.714 --> 00:17:03.372
+00:17:00.644 --> 00:17:03.302
 workloads is the governance,
 not the credential.
 
 257
-00:17:03.372 --> 00:17:07.735
+00:17:03.302 --> 00:17:07.665
 One inventory, joined to a system
 record with two owners and a sponsor.
 
 258
-00:17:07.735 --> 00:17:10.135
+00:17:07.665 --> 00:17:10.065
 One exception rule for long-lived keys.
 
 259
-00:17:10.135 --> 00:17:14.546
+00:17:10.065 --> 00:17:14.516
 And federation between platforms
 where a workload must call across,
 
 260
-00:17:14.546 --> 00:17:19.499
+00:17:14.516 --> 00:17:19.513
 such as an AWS workload calling Microsoft
 Graph with a federated credential,
 
 261
-00:17:19.499 --> 00:17:22.672
+00:17:19.513 --> 00:17:22.090
 once it's tested; that's
-decision W D one seventy-one.
+W D one seventy-one.
 
 262
-00:17:22.672 --> 00:17:26.690
-This split is the program's
+00:17:22.090 --> 00:17:26.070
+This split is the workbook's
 recommendation, design guidance.
 
 263
-00:17:30.490 --> 00:17:32.528
+00:17:29.870 --> 00:17:31.908
 The guide lists five dangers.
 
 264
-00:17:32.528 --> 00:17:37.302
+00:17:31.908 --> 00:17:36.682
 Counting a G M S A as done for Zero Trust
 leaves the Identity pillar at Traditional
 
 265
-00:17:37.302 --> 00:17:41.407
+00:17:36.682 --> 00:17:40.787
 for that workload, unseen: score
 kept accounts against the scorecard,
 
 266
-00:17:41.407 --> 00:17:44.215
+00:17:40.787 --> 00:17:43.595
 and let the island list
 carry them to an end date.
 
 267
-00:17:44.215 --> 00:17:49.417
+00:17:43.595 --> 00:17:48.797
 Publishing a Kerberos application through
 Private Access and forgetting its service
 
 268
-00:17:49.417 --> 00:17:52.196
+00:17:48.797 --> 00:17:51.576
 account leaves the back
 end outside Zero Trust,
 
 269
-00:17:52.196 --> 00:17:54.333
+00:17:51.576 --> 00:17:53.713
 and an S P N move breaks single sign-on:
 
 270
-00:17:54.333 --> 00:17:58.609
+00:17:53.713 --> 00:17:57.989
 record the application's service account
 and S P N with the published app,
 
 271
-00:17:58.609 --> 00:18:01.815
+00:17:57.989 --> 00:18:01.195
 and move the connector's
 delegation in step A5's change.
 
 272
-00:18:01.815 --> 00:18:06.491
+00:18:01.195 --> 00:18:05.871
 Enforcing the domain controller sensor
 on an S P N a service uses blocks
 
 273
-00:18:06.491 --> 00:18:09.344
+00:18:05.871 --> 00:18:08.724
 service-to-service
 Kerberos: start in audit,
 
 274
-00:18:09.344 --> 00:18:13.227
+00:18:08.724 --> 00:18:12.607
 add S P N exclusions to the
 exception register, then enforce.
 
 275
-00:18:13.227 --> 00:18:18.750
+00:18:12.607 --> 00:18:18.130
 Treating a R H E L keytab like a G M S A
 leaves a long-lived key on disk unrotated:
 
 276
-00:18:18.750 --> 00:18:24.452
+00:18:18.130 --> 00:18:23.832
 inventory keytabs as secrets, and move
 the workload to its platform identity.
 
 277
-00:18:24.452 --> 00:18:29.045
+00:18:23.832 --> 00:18:28.425
 And one Entra identity for every cloud's
 workloads puts secrets or certificates
 
 278
-00:18:29.045 --> 00:18:33.364
+00:18:28.425 --> 00:18:32.744
 where the platform would issue temporary
 credentials: use native workload
 
 279
-00:18:33.364 --> 00:18:37.914
+00:18:32.744 --> 00:18:37.294
 identities, one governance record, and
 federation only to cross platforms.
 
 280
-00:18:41.710 --> 00:18:43.998
+00:18:41.090 --> 00:18:43.378
 To close, the guide's checklist.
 
 281
-00:18:43.998 --> 00:18:47.826
+00:18:43.378 --> 00:18:47.206
 Every account kept on Kerberos is
 scored against the Identity pillar,
 
 282
-00:18:47.826 --> 00:18:49.297
+00:18:47.206 --> 00:18:48.677
 with its end date and owner.
 
 283
-00:18:49.297 --> 00:18:54.439
+00:18:48.677 --> 00:18:53.819
 Every Kerberos application published
 through Private Access or application proxy
 
 284
-00:18:54.439 --> 00:18:56.467
+00:18:53.819 --> 00:18:55.847
 names its service account and S P N,
 
 285
-00:18:56.467 --> 00:18:59.798
+00:18:55.847 --> 00:18:59.178
 and the connector's delegation
 entry moves with any S P N.
 
 286
-00:18:59.798 --> 00:19:03.115
+00:18:59.178 --> 00:19:02.495
 S P N exclusions for
 service-to-service Kerberos are in the
 
 287
-00:19:03.115 --> 00:19:07.123
+00:19:02.495 --> 00:19:06.503
 exception register before the domain
 controller sensor is enforced.
 
 288
-00:19:07.123 --> 00:19:11.510
+00:19:06.503 --> 00:19:10.890
 Every SQL Server instance that takes
 Entra logins has a T L S certificate
 
 289
-00:19:11.510 --> 00:19:15.272
+00:19:10.890 --> 00:19:14.652
 from a certificate authority,
 which the service account can read.
 
 290
-00:19:15.272 --> 00:19:20.385
+00:19:14.652 --> 00:19:19.765
 No service account uses N T
 L M after April first, 2027.
 
 291
-00:19:20.385 --> 00:19:25.216
+00:19:19.765 --> 00:19:24.596
 And the program's people sign in to AWS,
 O C I and Linux hosts with Entra I D,
 
 292
-00:19:25.216 --> 00:19:30.047
+00:19:24.596 --> 00:19:29.427
 while workloads use their platform's
 identity, each joined to a record.
 
 293
-00:19:30.047 --> 00:19:32.719
+00:19:29.427 --> 00:19:32.099
 For the moves themselves,
 go back to the track:
 
 294
-00:19:32.719 --> 00:19:37.410
+00:19:32.099 --> 00:19:36.790
 the Non-Person Identity implementation
 guide, and the service accounts guide.
 
 295
-00:19:37.410 --> 00:19:38.300
+00:19:36.790 --> 00:19:37.680
 Thank you.

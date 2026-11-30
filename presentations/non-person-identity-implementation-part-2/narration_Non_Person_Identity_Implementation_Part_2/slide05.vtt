@@ -1,73 +1,73 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.126
+00:00:00.100 --> 00:00:04.762
 On the federal side, least privilege and
 the review of privileged accounts call for
 
 2
-00:00:05.126 --> 00:00:08.436
+00:00:04.762 --> 00:00:07.803
 the kit runs, with a justification
 for every high grant,
 
 3
-00:00:08.436 --> 00:00:10.937
+00:00:07.803 --> 00:00:10.100
 and the results of the PIM access reviews.
 
 4
-00:00:10.937 --> 00:00:15.302
+00:00:10.100 --> 00:00:14.163
 CISA's baseline requires that only
 administrators register apps,
 
 5
-00:00:15.302 --> 00:00:18.497
+00:00:14.163 --> 00:00:17.174
 that user consent is
 restricted, and that an admin
 
 6
-00:00:18.497 --> 00:00:22.238
+00:00:17.174 --> 00:00:20.700
 consent workflow is in place,
 so keep the ScubaGear report.
 
 7
-00:00:22.238 --> 00:00:24.863
+00:00:20.700 --> 00:00:23.250
 To validate, run three kit checks.
 
 8
-00:00:24.863 --> 00:00:29.913
+00:00:23.250 --> 00:00:27.737
 One lists every high-privilege grant,
 and each must be justified or removed.
 
 9
-00:00:29.913 --> 00:00:34.585
+00:00:27.737 --> 00:00:31.966
 One lists single-tenant apps
 outside a directly assigned policy,
 
 10
-00:00:34.585 --> 00:00:36.488
+00:00:31.966 --> 00:00:33.688
 and no Tier 1 app may be on it.
 
 11
-00:00:36.488 --> 00:00:39.912
+00:00:33.688 --> 00:00:36.938
 One looks for managed identities
 with broad Azure roles.
 
 12
-00:00:39.912 --> 00:00:44.176
+00:00:36.938 --> 00:00:41.451
 Workload ID Premium is needed to
 create or change these policies.
 
 13
-00:00:44.176 --> 00:00:48.137
+00:00:41.451 --> 00:00:45.287
 Without it, existing policies
 keep working but can't be edited.
 
 14
-00:00:48.137 --> 00:00:51.194
+00:00:45.287 --> 00:00:48.013
 To roll back, set the
 policy back to report-only,
 
 15
-00:00:51.194 --> 00:00:54.750
+00:00:48.013 --> 00:00:50.740
 and restore a removed
 grant through approval.

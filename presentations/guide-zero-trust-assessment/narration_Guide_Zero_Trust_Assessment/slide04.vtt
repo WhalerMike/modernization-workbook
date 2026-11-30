@@ -1,73 +1,73 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.100
+00:00:00.100 --> 00:00:03.300
 So run it alongside
 ScubaGear, never instead.
 
 2
-00:00:03.100 --> 00:00:07.781
+00:00:03.300 --> 00:00:07.220
 CISA's directive B O D twenty-five
 oh-one names CISA's SCuBA tools,
 
 3
-00:00:07.781 --> 00:00:11.075
+00:00:07.220 --> 00:00:10.013
 and the Zero Trust Assessment
 isn't one of them.
 
 4
-00:00:11.075 --> 00:00:15.572
+00:00:10.013 --> 00:00:14.438
 ScubaGear covers Exchange Online,
 Teams, SharePoint and Power Platform,
 
 5
-00:00:15.572 --> 00:00:18.344
+00:00:14.438 --> 00:00:17.167
 which the Zero Trust
 Assessment doesn't test,
 
 6
-00:00:18.344 --> 00:00:22.991
+00:00:17.167 --> 00:00:21.741
 and the Zero Trust and Assessment book
 counts twenty-two of the directive's
 
 7
-00:00:22.991 --> 00:00:27.787
+00:00:21.741 --> 00:00:26.462
 fifty mandatory Microsoft three sixty-five
 policies in those four products.
 
 8
-00:00:27.787 --> 00:00:31.450
+00:00:26.462 --> 00:00:29.962
 The Zero Trust Assessment
 brings breadth instead:
 
 9
-00:00:31.450 --> 00:00:34.850
+00:00:29.962 --> 00:00:33.212
 devices, network, data
 and security operations.
 
 10
-00:00:34.850 --> 00:00:39.630
+00:00:33.212 --> 00:00:37.960
 The two overlap mostly on Entra I D
 identity and email threat policies,
 
 11
-00:00:39.630 --> 00:00:42.350
+00:00:37.960 --> 00:00:40.662
 and a shared area isn't a duplicate check.
 
 12
-00:00:42.350 --> 00:00:44.149
+00:00:40.662 --> 00:00:42.319
 When both fail the same setting,
 
 13
-00:00:44.149 --> 00:00:48.646
+00:00:42.319 --> 00:00:46.459
 the ScubaGear finding is the directive's
 deviation and carries its reporting;
 
 14
-00:00:48.646 --> 00:00:53.213
+00:00:46.459 --> 00:00:50.663
 the Zero Trust Assessment finding is
 supporting evidence for the same control.
 
 15
-00:00:53.213 --> 00:00:55.490
+00:00:50.663 --> 00:00:52.990
 Nothing in this guide reports to CISA.

@@ -5,58 +5,58 @@ WEBVTT
 N T L M.
 
 2
-00:00:01.487 --> 00:00:06.576
-The program's backstop for N
-T L M is April first, 2027.
+00:00:01.487 --> 00:00:06.651
+The workbook recommends April first,
+2027 as the backstop for N T L M.
 
 3
-00:00:06.576 --> 00:00:10.065
-It's the program's own date,
+00:00:06.651 --> 00:00:09.896
+It's the workbook's own date,
 not an external deadline;
 
 4
-00:00:10.065 --> 00:00:12.225
-that's decision W D twenty-seven.
+00:00:09.896 --> 00:00:12.312
+that's recommendation W D twenty-seven.
 
 5
-00:00:12.225 --> 00:00:14.350
+00:00:12.312 --> 00:00:14.437
 It applies to service accounts too.
 
 6
-00:00:14.350 --> 00:00:19.687
+00:00:14.437 --> 00:00:19.889
 After that date, an account kept in Active
 Directory, as Keep or Keep Kerberos,
 
 7
-00:00:19.687 --> 00:00:22.906
+00:00:19.889 --> 00:00:23.177
 authenticates with Kerberos
 only, never N T L M,
 
 8
-00:00:22.906 --> 00:00:26.887
-and its end date still follows
-decision W D one sixty-five.
+00:00:23.177 --> 00:00:26.551
+and its end date still
+follows W D one sixty-five.
 
 9
-00:00:26.887 --> 00:00:31.774
+00:00:26.551 --> 00:00:31.437
 Microsoft's own position, on Microsoft
 Learn, is that N T L M is still supported,
 
 10
-00:00:31.774 --> 00:00:35.575
+00:00:31.437 --> 00:00:35.238
 and that Kerberos is the
 preferred authentication method.
 
 11
-00:00:35.575 --> 00:00:37.525
+00:00:35.238 --> 00:00:37.187
 And watch for the quiet failure.
 
 12
-00:00:37.525 --> 00:00:40.310
+00:00:37.187 --> 00:00:39.973
 An S P N that's missing,
 or on the wrong account,
 
 13
-00:00:40.310 --> 00:00:44.880
+00:00:39.973 --> 00:00:44.540
 is the usual way a service falls back
 to N T L M without anyone choosing it.

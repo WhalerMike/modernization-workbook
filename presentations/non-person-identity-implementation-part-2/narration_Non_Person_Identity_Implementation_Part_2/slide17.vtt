@@ -1,82 +1,82 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.812
+00:00:00.100 --> 00:00:01.862
 Keep five dangers in view.
 
 2
-00:00:01.812 --> 00:00:05.099
+00:00:01.862 --> 00:00:04.896
 Every app owner can add a
 credential and act as the app,
 
 3
-00:00:05.099 --> 00:00:08.087
+00:00:04.896 --> 00:00:07.700
 so keep owners to the two
 people who configure it.
 
 4
-00:00:08.087 --> 00:00:12.215
+00:00:07.700 --> 00:00:11.440
 Disabled isn't revoked, because
 issued tokens stay valid,
 
 5
-00:00:12.215 --> 00:00:15.551
+00:00:11.440 --> 00:00:14.463
 so in an incident, also
 remove the credentials.
 
 6
-00:00:15.551 --> 00:00:20.462
+00:00:14.463 --> 00:00:19.088
 A privileged service principal is a
 control-plane asset, not an ordinary app.
 
 7
-00:00:20.462 --> 00:00:24.520
+00:00:19.088 --> 00:00:22.707
 Workload Conditional Access
 silently skips managed identities,
 
 8
-00:00:24.520 --> 00:00:27.987
+00:00:22.707 --> 00:00:25.800
 multitenant apps, and anything
 assigned through a group.
 
 9
-00:00:27.987 --> 00:00:31.582
+00:00:25.800 --> 00:00:29.407
 And by default, whoever builds
 an agent becomes its sponsor,
 
 10
-00:00:31.582 --> 00:00:35.176
+00:00:29.407 --> 00:00:33.013
 so close blueprint creation
 and set the sponsor on purpose.
 
 11
-00:00:35.176 --> 00:00:40.313
+00:00:33.013 --> 00:00:38.000
 Where to go next: Part 1 covers inventory,
 decisions and credential rules.
 
 12
-00:00:40.313 --> 00:00:43.953
+00:00:38.000 --> 00:00:41.448
 The developer workbook,
 Building Non-Person Identity,
 
 13
-00:00:43.953 --> 00:00:47.837
+00:00:41.448 --> 00:00:45.125
 has chapters five to ten for
 these gates, each with its labs.
 
 14
-00:00:47.837 --> 00:00:49.724
+00:00:45.125 --> 00:00:46.913
 The Labs page lists them all.
 
 15
-00:00:49.724 --> 00:00:51.888
+00:00:46.913 --> 00:00:49.238
 A person leaves and HR tells you.
 
 16
-00:00:51.888 --> 00:00:54.888
+00:00:49.238 --> 00:00:52.162
 A service account's owner
 leaves and nothing tells you.
 
 17
-00:00:54.888 --> 00:00:57.140
+00:00:52.162 --> 00:00:54.360
 These gates build the record that does.

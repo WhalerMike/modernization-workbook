@@ -281,53 +281,53 @@
  ],
  "8": [
   [
-   0.05,
-   3.688,
+   0.1,
+   3.462,
    "The second gate brings each population in from its own source."
   ],
   [
-   3.737,
-   3.075,
+   3.513,
+   3.138,
    "For employees, the pipeline already exists."
   ],
   [
-   6.812,
-   8.988,
+   6.65,
+   8.912,
    "This gate checks one thing: that the feed reads hires and separations by their published date, so the pre-hire and pre-separation workflows have time to run."
   ],
   [
-   15.8,
-   4.537,
+   15.562,
+   4.4,
    "Contractors are different, because they aren't in Federal H R 2.0."
   ],
   [
-   20.337,
-   7.875,
-   "The program's decision is an agency-owned contractor system of record for now, with Oracle's contingent worker as a later swap."
+   19.962,
+   8.6,
+   "The workbook recommends an agency-owned contractor system of record for now, with Oracle's contingent worker as a later swap; the agency decides."
   ],
   [
-   28.212,
-   1.863,
+   28.562,
+   1.975,
    "Measure before you change anything."
   ],
   [
-   30.075,
-   7.912,
+   30.538,
+   7.662,
    "Reconcile the contractor register, the card system and the accounts in both directories, read-only, using the person key."
   ],
   [
-   37.987,
-   9.488,
+   38.2,
+   9.088,
    "Then settle six questions with the register's owner: who owns it, what's in it, how fresh it is, its privacy basis, the join key, and its coverage."
   ],
   [
-   47.475,
-   7.55,
+   47.288,
+   7.162,
    "Contractors map into the same record, with their own worker type code, the sponsor as manager, and their own provisioning app."
   ],
   [
-   55.025,
-   3.212,
+   54.45,
+   3.3,
    "The contractor piv path is still pending proof."
   ]
  ],
@@ -806,48 +806,48 @@
  ],
  "15": [
   [
-   0.05,
-   9.775,
+   0.1,
+   9.3,
    "On the federal side, automated account management calls for the workflow definitions, their versions, and run history exported before Entra's thirty-day view drops it."
   ],
   [
-   9.825,
-   6.338,
+   9.35,
+   6.125,
    "Authenticator management requires that the first authenticator is time-limited and goes to an accountable person."
   ],
   [
-   16.163,
-   4.388,
+   15.475,
+   3.95,
    "So the I S S O keeps the pass policy and the task's settings."
   ],
   [
-   20.55,
-   5.675,
+   19.425,
+   5.6,
    "To validate, one kit check flags hires whose start date has passed with no processing record."
   ],
   [
-   26.225,
-   5.112,
+   25.025,
+   4.963,
    "Another confirms execution limits are set, and counts workflows against the ceiling."
   ],
   [
-   31.337,
-   4.15,
+   29.988,
+   3.913,
    "Add the run history for the last group of hires, and the readiness rate."
   ],
   [
-   35.487,
-   7.338,
+   33.9,
+   6.938,
    "Lifecycle Workflows, entitlement management and the Temporary Access Pass are the commercial service in G C C."
   ],
   [
-   42.825,
-   7.025,
+   40.837,
+   6.35,
    "Before Governance is licensed, the pipeline enables the account on the hire date and the help desk issues the pass."
   ],
   [
-   49.85,
-   2.925,
+   47.188,
+   2.875,
    "To roll back, disable the workflow's schedule."
   ]
  ]

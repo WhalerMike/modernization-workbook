@@ -1,65 +1,65 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.788
+00:00:00.100 --> 00:00:01.875
 Does it work in G C C?
 
 2
-00:00:01.788 --> 00:00:07.063
+00:00:01.875 --> 00:00:06.550
 Microsoft Learn's three Zero Trust
 Assessment pages don't mention G C C.
 
 3
-00:00:07.063 --> 00:00:12.559
+00:00:06.550 --> 00:00:11.579
 But G C C uses the worldwide endpoints,
 so a G C C run uses the tool's defaults:
 
 4
-00:00:12.559 --> 00:00:17.324
+00:00:11.579 --> 00:00:15.937
 the Global environment, and the
 default Exchange environment.
 
 5
-00:00:17.324 --> 00:00:21.050
+00:00:15.937 --> 00:00:19.263
 Each service the tool signs
 in to is documented on Learn.
 
 6
-00:00:21.050 --> 00:00:24.041
+00:00:19.263 --> 00:00:22.261
 Microsoft Graph is graph
 dot microsoft dot com.
 
 7
-00:00:24.041 --> 00:00:27.185
+00:00:22.261 --> 00:00:25.413
 Exchange Online needs no
 environment parameter,
 
 8
-00:00:27.185 --> 00:00:30.712
+00:00:25.413 --> 00:00:28.950
 and Security and Compliance
 uses its default endpoint.
 
 9
-00:00:30.712 --> 00:00:33.762
+00:00:28.950 --> 00:00:31.937
 Azure is Azure Cloud,
 from the tool's source.
 
 10
-00:00:33.762 --> 00:00:37.999
+00:00:31.937 --> 00:00:36.235
 The SharePoint admin address is the
 tenant's admin dot sharepoint dot com,
 
 11
-00:00:37.999 --> 00:00:42.513
+00:00:36.235 --> 00:00:40.813
 and Azure Information Protection uses
 its default, from the tool's source only.
 
 12
-00:00:42.513 --> 00:00:47.388
+00:00:40.813 --> 00:00:45.275
 Where neither Learn nor the tool's source
 says, the guide says not yet specified.
 
 13
-00:00:47.388 --> 00:00:50.660
+00:00:45.275 --> 00:00:48.120
 And keep ScubaGear as the
 federal baseline tool.

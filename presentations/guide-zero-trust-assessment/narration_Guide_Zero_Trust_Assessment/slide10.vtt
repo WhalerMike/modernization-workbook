@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.350
+00:00:00.100 --> 00:00:01.562
 Step five runs it.
 
 2
-00:00:01.350 --> 00:00:05.050
+00:00:01.562 --> 00:00:04.687
 The assessment is read-only
 and stores its data locally.
 
 3
-00:00:05.050 --> 00:00:08.850
+00:00:04.687 --> 00:00:08.073
 On a large tenant it can take
 more than twenty-four hours,
 
 4
-00:00:08.850 --> 00:00:13.062
+00:00:08.073 --> 00:00:11.826
 and Learn says not to stop it, even
 if it logs warnings or errors.
 
 5
-00:00:13.062 --> 00:00:17.485
+00:00:11.826 --> 00:00:15.798
 The disable-telemetry switch
 suppresses the one telemetry event,
 
 6
-00:00:17.485 --> 00:00:21.425
+00:00:15.798 --> 00:00:19.338
 which carries the tenant I D;
 using it is the see-so's decision.
 
 7
-00:00:21.425 --> 00:00:25.000
+00:00:19.338 --> 00:00:22.424
 The no-browser switch keeps
 the report off a shared screen.
 
 8
-00:00:25.000 --> 00:00:30.753
+00:00:22.424 --> 00:00:27.640
 As soon as the run finishes, before
 anyone opens or copies anything,
 
 9
-00:00:30.753 --> 00:00:36.088
+00:00:27.640 --> 00:00:32.475
 hash the export, S H A two fifty-six,
 and hash every file into a C S V.
 
 10
-00:00:36.088 --> 00:00:38.787
+00:00:32.475 --> 00:00:35.187
 Those hashes show the
 output wasn't modified.
 
 11
-00:00:38.787 --> 00:00:42.605
+00:00:35.187 --> 00:00:38.914
 If the run fails, capture a support
 package in the same session,
 
 12
-00:00:42.605 --> 00:00:44.551
+00:00:38.914 --> 00:00:40.813
 to a separate protected folder.
 
 13
-00:00:44.551 --> 00:00:48.632
+00:00:40.813 --> 00:00:44.715
 Everything under the zt-export
 folder, including the jay-son
 
 14
-00:00:48.632 --> 00:00:52.610
+00:00:44.715 --> 00:00:48.480
 report data the kit reads, is
 assessment data, not just logs.

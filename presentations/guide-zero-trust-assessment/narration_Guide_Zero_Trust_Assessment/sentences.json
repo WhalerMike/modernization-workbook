@@ -1,736 +1,736 @@
 {
  "1": [
   [
-   0.05,
-   0.713,
+   0.1,
+   0.912,
    "Welcome."
   ],
   [
-   0.762,
-   8.512,
+   0.963,
+   7.9,
    "This is the narrated briefing for a companion guide in the Federal Modernization Workbook: Zero Trust Assessment, an implementation guide."
   ],
   [
-   9.275,
-   8.688,
+   8.863,
+   7.875,
    "Microsoft's Zero Trust Assessment tells you, test by test, how a tenant's configuration compares with Microsoft's Zero Trust guidance."
   ],
   [
-   17.962,
-   5.162,
+   16.738,
+   5.088,
    "It doesn't tell you what to fix first, what a skipped test means, or when a finding is closed."
   ],
   [
-   23.125,
-   3.263,
+   21.825,
+   3.188,
    "Those are the program's to decide, and the guide is how."
   ],
   [
-   26.387,
-   11.537,
+   25.012,
+   10.912,
    "Its facts come from Microsoft Learn's three Zero Trust Assessment pages and the tool's own source and guide at release three point one point oh, read on November eleventh, 2026."
   ],
   [
-   37.925,
-   2.913,
-   "The program's own rules are called design guidance."
+   35.925,
+   3.55,
+   "The workbook's own recommendations are called design guidance."
   ],
   [
-   40.837,
-   3.025,
+   39.475,
+   2.788,
    "Nothing in the guide was run against a lyve tenant."
   ],
   [
-   43.862,
-   3.5,
+   42.263,
+   4.062,
    "We'll go in four parts: why, what, who, and how."
   ]
  ],
  "2": [
   [
-   0.05,
-   4.138,
+   0.1,
+   4.275,
    "Here's the idea the guide is built on: a score is not a verdict."
   ],
   [
-   4.188,
-   6.2,
+   4.325,
+   5.775,
    "The report compares each setting with Microsoft's guidance, and it reads configuration on the day it runs."
   ],
   [
-   10.387,
-   5.55,
+   10.1,
+   5.513,
    "It can't tell you which finding to fix first, what a skipped test means, or when a finding is closed."
   ],
   [
-   15.938,
-   10.938,
+   15.613,
+   9.925,
    "Those decisions belong to named people, and the report is the evidence they decide with, as the Zero Trust and Assessment book argues in its chapter, Evidence, Not Verdicts."
   ],
   [
-   26.875,
-   6.975,
+   25.538,
+   6.075,
    "So every run is scoped, authorized and pinned to a tool version, and its output stays inside the boundary."
   ],
   [
-   33.85,
-   4.825,
+   31.613,
+   4.5,
    "Every result is recorded twice, the tool's value and a normalized one."
   ],
   [
-   38.675,
-   6.138,
+   36.112,
+   5.7,
    "Every finding gets an owner, a route to the page that remediates it, and a weighted place in the backlog."
   ],
   [
-   44.812,
-   2.888,
+   41.812,
+   2.7,
    "Every run is compared with the last and sealed."
   ],
   [
-   47.7,
-   9.375,
+   44.513,
+   9.075,
    "A finding is ready for closure when every applicable state has evidence and a reassessment shows a pass; the authorizing official or the assessor decides."
   ]
  ],
  "3": [
   [
-   0.05,
-   1.025,
+   0.1,
+   1.238,
    "What does it check?"
   ],
   [
-   1.075,
-   8.613,
+   1.288,
+   8.213,
    "Microsoft Learn says it tests hundreds of items from Microsoft's configuration guidance for Entra, Intune, Azure networking and Purview."
   ],
   [
-   9.688,
-   12.088,
+   9.5,
+   11.938,
    "Release three point one point oh holds three hundred sixty-four tests across seven pillars: identity, devices, network, data, infrastructure, security operations, and A I."
   ],
   [
-   21.775,
-   2.112,
+   21.438,
+   2.025,
    "The guide names four things it isn't."
   ],
   [
-   23.887,
-   3.788,
+   23.462,
+   3.538,
    "It isn't a verdict: a pass rate isn't a maturity stage."
   ],
   [
-   27.675,
-   3.525,
+   27.0,
+   3.362,
    "It isn't a substitute for ScubaGear, which comes next."
   ],
   [
-   31.2,
-   9.925,
+   30.363,
+   10.175,
    "It isn't a supported product: its read me calls it a community project maintained by Microsoft employees, provided as is, outside any Microsoft support program."
   ],
   [
-   41.125,
-   7.713,
+   40.538,
+   7.325,
    "And it isn't a detector: Learn's Global Secure Access guidance calls it a configuration-posture check, to be paired with alerts."
   ],
   [
-   48.837,
-   1.863,
+   47.862,
+   1.962,
    "In federal terms it's optional."
   ],
   [
-   50.7,
-   5.263,
+   49.825,
+   4.812,
    "The program runs it as risk-based recommended, for the breadth ScubaGear doesn't cover."
   ]
  ],
  "4": [
   [
-   0.05,
-   3.05,
+   0.1,
+   3.2,
    "So run it alongside ScubaGear, never instead."
   ],
   [
-   3.1,
-   7.975,
+   3.25,
+   6.763,
    "sis-uh's directive B O D twenty-five oh-one names sis-uh's scuba tools, and the Zero Trust Assessment isn't one of them."
   ],
   [
-   11.075,
-   16.712,
+   10.012,
+   16.45,
    "ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, which the Zero Trust Assessment doesn't test, and the Zero Trust and Assessment book counts twenty-two of the directive's fifty mandatory Microsoft three sixty-five policies in those four products."
   ],
   [
-   27.788,
-   7.062,
+   26.462,
+   6.75,
    "The Zero Trust Assessment brings breadth instead: devices, network, data and security operations."
   ],
   [
-   34.85,
-   7.5,
+   33.212,
+   7.45,
    "The two overlap mostly on Entra I D identity and email threat policies, and a shared area isn't a duplicate check."
   ],
   [
-   42.35,
-   10.863,
+   40.663,
+   10.0,
    "When both fail the same setting, the ScubaGear finding is the directive's deviation and carries its reporting; the Zero Trust Assessment finding is supporting evidence for the same control."
   ],
   [
-   53.212,
-   2.225,
+   50.663,
+   2.325,
    "Nothing in this guide reports to sis-uh."
   ]
  ],
  "5": [
   [
-   0.05,
-   5.05,
+   0.1,
+   4.375,
    "Here's the path on one page, each step with a done-when and a way to validate it."
   ],
   [
-   5.1,
-   4.35,
+   4.425,
+   4.287,
    "One: decide and scope, until the decision record is approved."
   ],
   [
-   9.45,
-   6.4,
+   8.713,
+   6.362,
    "Two: a clean host with PowerShell seven point six, the pinned module, and a protected report folder."
   ],
   [
-   15.85,
-   5.562,
+   15.075,
+   5.25,
    "Three: consent once, give the run account read roles only, and review the grants."
   ],
   [
-   21.413,
-   3.663,
+   20.325,
+   3.212,
    "Four: connect every service in the tenant's own cloud."
   ],
   [
-   25.075,
+   23.538,
    2.775,
    "Five: run it, and hash the export."
   ],
   [
-   27.85,
-   4.362,
+   26.312,
+   3.913,
    "Six: pillar owners read their tabs and note skips and errors."
   ],
   [
-   32.212,
-   2.612,
+   30.225,
+   2.462,
    "Seven: normalize every result."
   ],
   [
-   34.825,
-   4.688,
+   32.688,
+   4.45,
    "Eight: register every finding with an owner, a family and a page."
   ],
   [
-   39.513,
-   4.612,
+   37.138,
+   4.412,
    "Nine: reconcile overlapping findings through the setting and the control."
   ],
   [
-   44.125,
-   4.588,
+   41.55,
+   4.15,
    "Ten: re-run on a schedule, compare, and seal the evidence."
   ],
   [
-   48.712,
-   6.3,
+   45.7,
+   5.612,
    "Steps seven to ten run the guide's results kit, which reads files only and never touches the tenant."
   ]
  ],
  "6": [
   [
-   0.05,
-   1.738,
+   0.1,
+   1.775,
    "Does it work in G C C?"
   ],
   [
-   1.788,
-   5.275,
+   1.825,
+   4.725,
    "Microsoft Learn's three Zero Trust Assessment pages don't mention G C C."
   ],
   [
-   7.062,
-   10.262,
+   6.55,
+   9.387,
    "But G C C uses the worldwide endpoints, so a G C C run uses the tool's defaults: the Global environment, and the default Exchange environment."
   ],
   [
-   17.325,
-   3.725,
+   15.938,
+   3.325,
    "Each service the tool signs in to is documented on Learn."
   ],
   [
-   21.05,
-   9.662,
+   19.262,
+   9.688,
    "Microsoft Graph is graph dot microsoft dot com. Exchange Online needs no environment parameter, and Security and Compliance uses its default endpoint."
   ],
   [
-   30.712,
-   3.05,
+   28.95,
+   2.987,
    "Azure is Azure Cloud, from the tool's source."
   ],
   [
-   33.763,
-   8.75,
+   31.938,
+   8.875,
    "The SharePoint admin address is the tenant's admin dot sharepoint dot com, and Azure Information Protection uses its default, from the tool's source only."
   ],
   [
-   42.513,
-   4.875,
+   40.812,
+   4.463,
    "Where neither Learn nor the tool's source says, the guide says not yet specified."
   ],
   [
-   47.388,
-   3.225,
+   45.275,
+   2.837,
    "And keep ScubaGear as the federal baseline tool."
   ]
  ],
  "7": [
   [
-   0.05,
-   0.838,
+   0.1,
+   1.175,
    "Now, who."
   ],
   [
-   0.887,
-   9.65,
+   1.225,
+   8.613,
    "The first connection asks an administrator to consent to the tool's Microsoft Graph read permissions; later runs don't ask again unless a new version adds one."
   ],
   [
-   10.537,
-   1.637,
+   9.838,
+   1.725,
    "The sources differ on who."
   ],
   [
-   12.175,
-   2.087,
+   11.562,
+   2.263,
    "Learn says a Global Administrator."
   ],
   [
-   14.262,
-   9.175,
+   13.825,
+   9.088,
    "The tool's guide for three point one point oh says a Cloud Application Administrator or Application Administrator, and that consent assigns no runtime role."
   ],
   [
-   23.438,
-   5.025,
+   22.913,
+   4.612,
    "Learn lists twenty-one permissions; the source requests thirty-four, all read."
   ],
   [
-   28.462,
-   2.288,
+   27.525,
+   2.462,
    "The program follows the tool's guide."
   ],
   [
-   30.75,
-   3.987,
+   29.988,
+   3.538,
    "The consent administrator consents and doesn't run the assessment."
   ],
   [
-   34.737,
-   9.312,
+   33.525,
+   8.938,
    "The run account is a dedicated reader whose roles are activated through pim before each run; SharePoint Administrator is the one write-capable role it needs."
   ],
   [
-   44.05,
-   6.588,
-   "Consent lands on the shared Graph PowerShell application by default, so the program uses a dedicated one."
+   42.462,
+   6.425,
+   "Consent lands on the shared Graph PowerShell application by default, so the workbook recommends a dedicated one."
   ],
   [
-   50.638,
-   4.562,
+   48.888,
+   4.4,
    "The guide's RACI names who is responsible and accountable for each activity."
   ]
  ],
  "8": [
   [
-   0.05,
-   2.163,
+   0.1,
+   1.962,
    "Now how, starting with the host."
   ],
   [
-   2.212,
-   4.25,
+   2.013,
+   4.112,
    "The report and export hold tenant information an attacker could use."
   ],
   [
-   6.463,
-   8.688,
+   6.125,
+   8.375,
    "Learn says to share them only with authorized personnel, store the report securely, and delete the generated folder when the assessment is complete."
   ],
   [
-   15.15,
-   8.938,
+   14.5,
+   8.537,
    "The tool's guide adds that exports and logs can hold personal information, and that deleting the report folder doesn't remove the PowerShell logging folder."
   ],
   [
-   24.087,
-   4.912,
+   23.038,
+   4.7,
    "So open a clean PowerShell session on a dedicated host inside the boundary."
   ],
   [
-   29.0,
-   6.838,
+   27.738,
+   6.112,
    "Learn says PowerShell seven; the tool's guide asks for seven point six, for its pinned Exchange module."
   ],
   [
-   35.837,
-   3.7,
+   33.85,
+   3.025,
    "Install and pin the version the decision record names."
   ],
   [
-   39.538,
-   7.3,
+   36.875,
+   6.338,
    "Create a new, empty report folder for each run, restricted to the run account and the evidence custodians."
   ],
   [
-   46.837,
-   8.188,
+   43.212,
+   7.9,
    "In step ten, the unaltered export moves into the evidence repository, the copy is hashed, and the local folder is deleted."
   ]
  ],
  "9": [
   [
-   0.05,
-   1.4,
+   0.1,
+   1.562,
    "Step four connects."
   ],
   [
-   1.45,
-   12.5,
+   1.613,
+   12.488,
    "The tool signs in separately to Microsoft Graph, Azure, Exchange Online, Security and Compliance, SharePoint Online and Azure Information Protection, and a Graph connection doesn't grant the others."
   ],
   [
-   13.95,
-   10.387,
+   14.1,
+   9.8,
    "Learn's get-started page shows only the commercial command, which G C C also uses, because G C C uses the worldwide endpoints: the Global environment."
   ],
   [
-   24.337,
-   5.5,
+   23.9,
+   5.175,
    "Then confirm the tenant and cloud with Get M G Context and Get A Z Context."
   ],
   [
-   29.837,
-   6.638,
+   29.075,
+   5.55,
    "Pass the SharePoint admin U R L explicitly, or the tool infers one from the tenant's initial domain."
   ],
   [
-   36.475,
-   7.375,
+   34.625,
+   7.05,
    "If a service won't connect, connect the rest, run, and record its tests as skipped, disconnected, with the reason."
   ]
  ],
  "10": [
   [
-   0.05,
-   1.3,
+   0.1,
+   1.462,
    "Step five runs it."
   ],
   [
-   1.35,
-   3.7,
+   1.512,
+   3.175,
    "The assessment is read-only and stores its data locally."
   ],
   [
-   5.05,
-   8.012,
+   4.688,
+   7.138,
    "On a large tenant it can take more than twenty-four hours, and Learn says not to stop it, even if it logs warnings or errors."
   ],
   [
-   13.062,
-   8.363,
+   11.825,
+   7.513,
    "The disable-telemetry switch suppresses the one telemetry event, which carries the tenant I D; using it is the see-so's decision."
   ],
   [
-   21.425,
-   3.575,
+   19.337,
+   3.087,
    "The no-browser switch keeps the report off a shared screen."
   ],
   [
-   25.0,
-   11.088,
+   22.425,
+   10.05,
    "As soon as the run finishes, before anyone opens or copies anything, hash the export, S H A two fifty-six, and hash every file into a C S V."
   ],
   [
-   36.087,
-   2.7,
+   32.475,
+   2.712,
    "Those hashes show the output wasn't modified."
   ],
   [
-   38.788,
-   5.763,
+   35.188,
+   5.625,
    "If the run fails, capture a support package in the same session, to a separate protected folder."
   ],
   [
-   44.55,
-   8.0,
+   40.812,
+   7.65,
    "Everything under the zt-export folder, including the jay-son report data the kit reads, is assessment data, not just logs."
   ]
  ],
  "11": [
   [
-   0.05,
-   2.938,
+   0.1,
+   2.663,
    "Steps six and seven read the results."
   ],
   [
-   2.987,
+   2.712,
    2.05,
    "Each pillar owner reads their tab."
   ],
   [
-   5.037,
-   7.562,
+   4.763,
+   7.213,
    "Every test ends in one of six statuses: passed, failed, investigate, skipped, planned, or error."
   ],
   [
-   12.6,
-   6.575,
+   11.975,
+   6.5,
    "Investigate means a person needs to look, and skipped carries a reason, such as not licensed or not connected."
   ],
   [
-   19.175,
-   7.2,
+   18.475,
+   6.612,
    "The kit records every result twice: the tool's value, unchanged, and one of seven normalized results."
   ],
   [
-   26.375,
-   1.688,
+   25.087,
+   1.613,
    "That's the rule in the title."
   ],
   [
-   28.062,
+   26.7,
    3.675,
    "A skipped test is not a failed control, and it's not a pass."
   ],
   [
-   31.738,
-   5.838,
+   30.375,
+   5.312,
    "It goes in its own column, with its reason: a licensing decision, or a run to fix."
   ],
   [
-   37.575,
-   5.425,
+   35.688,
+   4.963,
    "Investigate counts as a finding until a recorded review confirms or dismisses it."
   ],
   [
-   43.0,
-   1.413,
+   40.65,
+   1.55,
    "Two federal cases."
   ],
   [
-   44.413,
-   6.188,
+   42.2,
+   5.263,
    "Not dot gov domain usually means the agency's dot gov domain isn't verified in the tenant."
   ],
   [
-   50.6,
-   8.988,
+   47.462,
+   7.888,
    "And each pillar owner notes every failed result whose feature may not be available in the tenant's cloud, so it's reviewed, not counted blindly."
   ]
  ],
  "12": [
   [
-   0.05,
-   2.575,
+   0.1,
+   2.487,
    "Step eight opens the closure register."
   ],
   [
-   2.625,
-   18.038,
+   2.538,
+   17.387,
    "Every finding gets one entry with the closure chain's fields, from the Zero Trust and Assessment book: the finding and tool version, the attack path, the owner, dependencies, the change, pilot, enforcement and test, the evidence, residual risk, reassessment and weighting."
   ],
   [
-   20.663,
-   6.237,
+   19.925,
+   5.9,
    "Each finding family routes to the page that remediates it, with the evidence that shows it's ready for closure."
   ],
   [
-   26.9,
-   5.812,
+   25.825,
+   5.175,
    "Emergency access goes to Access and Privilege, with a test sign-in that fired its alert."
   ],
   [
-   32.712,
-   6.013,
+   31.0,
+   5.487,
    "Conditional Access gaps go to its policy library, with a test sign-in blocked as designed."
   ],
   [
-   38.725,
-   2.962,
+   36.487,
+   2.763,
    "Skipped tests go to step seven's dispositions."
   ],
   [
-   41.688,
-   3.837,
+   39.25,
+   3.825,
    "A finding with no family goes to the Zero Trust program lead."
   ],
   [
-   45.525,
-   4.175,
+   43.075,
+   3.9,
    "The kit sets a default priority, and the owner writes the rationale."
   ],
   [
-   49.7,
-   6.325,
+   46.975,
+   5.463,
    "An exception with an expiry is the see-so's decision; one without is the authorizing official's."
   ],
   [
-   56.025,
-   2.862,
+   52.438,
+   2.763,
    "The kit never marks a finding ready for closure."
   ]
  ],
  "13": [
   [
-   0.05,
-   1.663,
+   0.1,
+   1.875,
    "Step nine reconciles."
   ],
   [
-   1.712,
-   11.713,
+   1.925,
+   11.463,
    "Tools with different identifiers can't be matched directly, so the program matches each to a common spine: the setting, and the control it supports in the nist special publication eight hundred fifty-three."
   ],
   [
-   13.425,
-   7.225,
+   13.387,
+   6.562,
    "Two tools failing the same setting under the same control are one finding, with two pieces of evidence and one owner."
   ],
   [
-   20.65,
-   5.25,
+   19.95,
+   4.588,
    "sis-uh maps every scuba policy to those controls in the fed-ramp High baseline."
   ],
   [
-   25.9,
-   11.025,
+   24.538,
+   10.562,
    "On AWS, Security Hub's standard for that publication supports a subset of it, with automated checks only, and each finding lists its related requirements: that's the spine."
   ],
   [
-   36.925,
-   10.463,
+   35.1,
+   9.613,
    "Its statuses map to the taxonomy, and A W S warns that a control with no resources passes at the account level, so a pass can mean nothing was evaluated."
   ],
   [
-   47.388,
-   9.3,
+   44.712,
+   9.088,
    "On the other clouds, Oracle Cloud Infrastructure's Cloud Guard and Google Cloud's Security Command Center are compared in Security Operations and Telemetry."
   ]
  ],
  "14": [
   [
-   0.05,
-   2.087,
+   0.1,
+   1.925,
    "Step ten makes it repeatable."
   ],
   [
-   2.138,
-   7.812,
+   1.975,
+   7.175,
    "The kit compares each run with the last: new, regressed, fixed, still open, and no longer evaluated."
   ],
   [
-   9.95,
-   1.988,
+   9.15,
+   2.013,
    "That last class matters most."
   ],
   [
-   11.938,
-   4.963,
+   11.162,
+   4.775,
    "A finding the tool skipped this time isn't fixed: fix the run and run it again."
   ],
   [
-   16.9,
-   5.25,
+   15.938,
+   4.787,
    "Runs from different tool versions are refused until someone records a review of the change."
   ],
   [
-   22.15,
-   11.213,
+   20.725,
+   10.475,
    "Then seal the evidence: each output folder becomes a chained record with its controls, every file's hash, and the previous record's hash, which the I S S O can check without the kit."
   ],
   [
-   33.362,
-   11.463,
+   31.2,
+   10.9,
    "The cadence is design guidance from the day-two runbook in Compliance Automation and Day-2 Operations: monthly, after each remediation wave, before a tool upgrade, and quarterly."
   ],
   [
-   44.825,
-   10.238,
+   42.1,
+   9.45,
    "Learn's weekly digest playbook comes with two cautions: report counts, not its pass rate, and whether it runs against three point one point oh isn't yet specified."
   ]
  ],
  "15": [
   [
-   0.05,
-   1.863,
+   0.1,
+   2.025,
    "To close, the dangers."
   ],
   [
-   1.913,
-   3.125,
+   2.075,
+   2.9,
    "Counting a skipped test as a failure or a pass."
   ],
   [
-   5.037,
-   3.087,
+   4.975,
+   2.95,
    "Calling a finding fixed because the next run skipped it."
   ],
   [
-   8.125,
-   2.6,
+   7.925,
+   2.538,
    "Treating the pass rate as a maturity score."
   ],
   [
-   10.725,
-   3.362,
+   10.463,
+   3.15,
    "Running the Zero Trust Assessment instead of ScubaGear."
   ],
   [
-   14.088,
-   5.263,
+   13.613,
+   4.787,
    "Global Administrator for every run, or consent on the shared Graph application."
   ],
   [
-   19.35,
-   3.062,
+   18.4,
+   2.888,
    "And a report folder left on the host or shared."
   ],
   [
-   22.413,
-   1.837,
+   21.288,
+   1.825,
    "Each has its guard in the steps."
   ],
   [
-   24.25,
-   12.088,
+   23.113,
+   11.637,
    "The guide is plain about what it couldn't verify: G C C on Learn, Azure Information Protection's environment name, which run roles apply, and the export's schema, which Microsoft doesn't publish."
   ],
   [
-   36.337,
-   1.913,
+   34.75,
+   1.863,
    "Nothing was run against a tenant."
   ],
   [
-   38.25,
-   7.812,
+   36.612,
+   7.05,
    "To practice, start the learning path, The Zero Trust Assessment as Evidence: four modules, each with a knowledge check."
   ],
   [
-   46.062,
-   4.963,
+   43.663,
+   4.438,
    "Module one's first lab runs on the kit's fictional fixtures, with no tenant."
   ],
   [
-   51.025,
-   0.762,
+   48.1,
+   0.887,
    "Thank you."
   ]
  ]

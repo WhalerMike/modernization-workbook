@@ -1,85 +1,85 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.183
+00:00:00.100 --> 00:00:02.912
 Every group managed or
 delegated managed service
 
 2
-00:00:03.183 --> 00:00:06.763
+00:00:02.912 --> 00:00:06.125
 account follows one standard,
 from request to retirement.
 
 3
-00:00:06.763 --> 00:00:11.229
+00:00:06.125 --> 00:00:10.119
 The owner asks in the agency's system
 access management tool, and the workbook's
 
 4
-00:00:11.229 --> 00:00:16.038
+00:00:10.119 --> 00:00:14.475
 twelfth chapter checks the request against
 the standard before anyone approves it.
 
 5
-00:00:16.038 --> 00:00:19.513
+00:00:14.475 --> 00:00:17.825
 SailPoint approves every
 request, whatever its risk.
 
 6
-00:00:19.513 --> 00:00:23.012
+00:00:17.825 --> 00:00:21.150
 ServiceNow keeps the change
 record, and never approves.
 
 7
-00:00:23.012 --> 00:00:26.812
+00:00:21.150 --> 00:00:24.677
 Then a pipeline runs the sixth
 chapter's approved plan as its
 
 8
-00:00:26.812 --> 00:00:30.687
+00:00:24.677 --> 00:00:28.275
 own group managed account, which
 holds only delegated rights.
 
 9
-00:00:30.687 --> 00:00:34.160
+00:00:28.275 --> 00:00:31.559
 It creates the account, sets
 who may retrieve its password,
 
 10
-00:00:34.160 --> 00:00:38.500
+00:00:31.559 --> 00:00:35.663
 and later disables the old account
 and moves it to the holding container.
 
 11
-00:00:38.500 --> 00:00:42.562
+00:00:35.663 --> 00:00:39.563
 A person runs the steps that need
 Domain Admins, and every delete.
 
 12
-00:00:42.562 --> 00:00:47.317
+00:00:39.563 --> 00:00:43.936
 The kit enforces the split: the
 pipeline's run refuses the person's step,
 
 13
-00:00:47.317 --> 00:00:50.187
+00:00:43.936 --> 00:00:46.575
 and the person's run
 refuses the pipeline's.
 
 14
-00:00:50.187 --> 00:00:54.951
+00:00:46.575 --> 00:00:50.925
 The two owners certify each account in
 SailPoint on its risk tier's cadence.
 
 15
-00:00:54.951 --> 00:00:59.000
+00:00:50.925 --> 00:00:54.787
 And a disabled account waits ninety
 days before a person deletes it.
 
 16
-00:00:59.000 --> 00:01:01.663
+00:00:54.787 --> 00:00:57.438
 Machines run the steps; people decide.
 
 17
-00:01:01.663 --> 00:01:05.780
+00:00:57.438 --> 00:01:01.750
 For the whole standard, see Chapter
 12 and the service accounts guide.

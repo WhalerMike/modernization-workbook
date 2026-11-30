@@ -58,48 +58,48 @@
  ],
  "2": [
   [
-   0.05,
-   2.538,
+   0.1,
+   2.575,
    "Here are Part 2's three gates on one page."
   ],
   [
-   2.587,
-   10.662,
+   2.625,
+   10.012,
    "The least privilege gate is done when every high-privilege grant is justified or removed, and every Tier 1 app registered in your own tenant has a workload Conditional Access policy."
   ],
   [
-   13.25,
-   8.938,
+   12.637,
+   8.525,
    "The conversion gate is done when converted identities sign in without stored secrets, and the legacy accounts are disabled after a clean parallel run."
   ],
   [
-   22.188,
-   7.388,
+   21.163,
+   7.15,
    "The lifecycle gate is done when the owner change, orphan, review and decommission paths have all run and left records."
   ],
   [
-   29.575,
-   4.475,
+   28.312,
+   4.225,
    "Each gate names the read-only kit checks that prove it, and each has a rollback."
   ],
   [
-   34.05,
-   1.825,
+   32.538,
+   1.837,
    "Together they finish the track."
   ],
   [
-   35.875,
-   5.175,
+   34.375,
+   4.912,
    "Every identity has two named owners, a sponsor, a reason and a target."
   ],
   [
-   41.05,
-   10.85,
+   39.288,
+   10.1,
    "Each one is retired, moved to a managed identity, given a certificate or a federated credential, or kept on Kerberos until an end date the authorizing official accepts."
   ],
   [
-   51.9,
-   4.7,
+   49.388,
+   4.275,
    "And none holds a password that never expires, or is left without an owner."
   ]
  ],
@@ -482,130 +482,130 @@
  ],
  "11": [
   [
-   0.05,
-   5.625,
+   0.1,
+   5.138,
    "Retirement always disables first, so nothing breaks silently, and deletes later."
   ],
   [
-   5.675,
-   1.85,
+   5.188,
+   1.938,
    "The mechanics differ by type."
   ],
   [
-   7.525,
-   4.362,
+   7.125,
+   4.112,
    "An Active Directory account is disabled and moved to a holding container."
   ],
   [
-   11.887,
-   10.25,
+   11.238,
+   9.675,
    "A migration moves its service principal names to the replacement, and the account is deleted ninety days after the disable, with no sign-in seen, through the decommission ticket."
   ],
   [
-   22.137,
+   20.913,
    2.462,
    "An app registration is deactivated."
   ],
   [
-   24.6,
-   5.3,
+   23.375,
+   5.1,
    "New tokens stop at once, but tokens already issued stay valid until they expire."
   ],
   [
-   29.9,
-   2.888,
+   28.475,
+   2.875,
    "A deleted app can be restored for thirty days."
   ],
   [
-   32.788,
-   3.538,
+   31.35,
+   3.438,
    "A service principal is blocked from signing in to this tenant."
   ],
   [
-   36.325,
-   4.8,
+   34.788,
+   4.562,
    "If it's deleted and restored, its Conditional Access policies don't come back."
   ],
   [
-   41.125,
-   6.0,
+   39.35,
+   5.825,
    "A managed identity loses its role assignments first, and once deleted, it can't be recovered."
   ],
   [
-   47.125,
-   3.688,
+   45.175,
+   3.875,
    "An agent can be disabled by its sponsor, but not re-enabled."
   ],
   [
-   50.812,
-   2.8,
+   49.05,
+   2.663,
    "Deleting a blueprint removes its agents too."
   ],
   [
-   53.612,
-   2.95,
+   51.712,
+   2.675,
    "Every deactivation shows in the audit log."
   ],
   [
-   56.562,
-   1.938,
+   54.388,
+   1.975,
    "File that entry with the decision."
   ]
  ],
  "12": [
   [
-   0.05,
-   3.975,
+   0.1,
+   3.688,
    "The workbook's tenth chapter turns this gate into a scheduled run."
   ],
   [
-   4.025,
-   5.263,
+   3.737,
+   4.8,
    "Each run compares every identity with a baseline that someone approved by its hash."
   ],
   [
-   9.287,
-   7.188,
+   8.537,
+   6.438,
    "On the second fixture day it finds seven ownerless orphan candidates, and two apps unused for over ninety days."
   ],
   [
-   16.475,
-   6.312,
+   14.975,
+   5.763,
    "It finds three accounts whose password never expires, and three credentials added outside the pipeline."
   ],
   [
-   22.788,
-   4.513,
+   20.738,
+   4.188,
    "A credential counts as the pipeline's only when two separate records agree."
   ],
   [
-   27.3,
-   4.963,
+   24.925,
+   4.537,
    "The review check finds an app whose last owner review was in May, too long ago."
   ],
   [
-   32.263,
-   5.338,
+   29.462,
+   4.525,
    "Then each run is packaged with a checksum for every file, chained to the day before."
   ],
   [
-   37.6,
-   3.538,
+   33.987,
+   3.625,
    "So a swapped package or a missing day shows up as a break."
   ],
   [
-   41.138,
-   3.475,
+   37.612,
+   3.188,
    "The period report is what the I S S O receives."
   ],
   [
-   44.612,
-   3.825,
+   40.8,
+   3.362,
    "Here the chain is unbroken, but the period isn't complete."
   ],
   [
-   48.438,
-   3.487,
+   44.163,
+   3.275,
    "Orphans and passwords that never expire are still open."
   ]
  ],
@@ -668,172 +668,172 @@
  ],
  "16": [
   [
-   0.05,
-   9.3,
+   0.1,
+   9.012,
    "Across the whole track, the evidence covers account management, least privilege, identifiers, authenticators, service identification and audit."
   ],
   [
-   9.35,
-   8.5,
+   9.062,
+   8.062,
    "It's the record, the tickets, the kit runs with their justifications, the access review results, the policy export, and the logs."
   ],
   [
-   17.85,
-   2.513,
+   17.125,
+   2.5,
    "Two sis-uh items sit across the track."
   ],
   [
-   20.363,
-   5.525,
+   19.625,
+   5.463,
    "ScubaGear also checks that apps have no passwords, and that credential lifetimes are capped."
   ],
   [
-   25.887,
-   6.875,
+   25.087,
+   6.6,
    "And it marks blocking risky A I agents as required, though sis-uh's own list didn't include it in late October."
   ],
   [
-   32.763,
-   4.987,
+   31.688,
+   4.9,
    "So record it now, and enforce it when agent risk is generally available in your cloud."
   ],
   [
-   37.75,
-   5.963,
+   36.587,
+   5.5,
    "Run the checks on the monitoring cadence, and file each run with its date, tenant and check version."
   ],
   [
-   43.712,
-   2.513,
+   42.087,
+   2.288,
    "Rollback is defined for every step."
   ],
   [
-   46.225,
-   4.925,
+   44.375,
+   4.65,
    "Part 1's steps roll back by re-deciding, or by an exception with an end date."
   ],
   [
-   51.15,
-   2.487,
+   49.025,
+   2.325,
    "Least privilege goes back to report-only."
   ],
   [
-   53.638,
-   2.425,
+   51.35,
+   2.25,
    "Conversion re-enables the old account."
   ],
   [
-   56.062,
-   4.325,
+   53.6,
+   3.962,
    "And decommissioning reactivates, or restores within thirty days."
   ]
  ],
  "17": [
   [
-   0.05,
+   0.1,
    1.762,
    "Keep five dangers in view."
   ],
   [
    1.812,
-   6.275,
+   5.888,
    "Every app owner can add a credential and act as the app, so keep owners to the two people who configure it."
   ],
   [
-   8.088,
-   7.463,
+   7.7,
+   6.763,
    "Disabled isn't revoked, because issued tokens stay valid, so in an incident, also remove the credentials."
   ],
   [
-   15.55,
-   4.912,
+   14.463,
+   4.625,
    "A privileged service principal is a control-plane asset, not an ordinary app."
   ],
   [
-   20.462,
-   7.525,
+   19.087,
+   6.713,
    "Workload Conditional Access silently skips managed identities, multitenant apps, and anything assigned through a group."
   ],
   [
-   27.988,
-   7.188,
+   25.8,
+   7.213,
    "And by default, whoever builds an agent becomes its sponsor, so close blueprint creation and set the sponsor on purpose."
   ],
   [
-   35.175,
-   5.138,
+   33.013,
+   4.987,
    "Where to go next: Part 1 covers inventory, decisions and credential rules."
   ],
   [
-   40.312,
-   7.525,
+   38.0,
+   7.125,
    "The developer workbook, Building Non-Person Identity, has chapters five to ten for these gates, each with its labs."
   ],
   [
-   47.837,
-   1.887,
+   45.125,
+   1.788,
    "The Labs page lists them all."
   ],
   [
-   49.725,
-   2.163,
+   46.913,
+   2.325,
    "A person leaves and H R tells you."
   ],
   [
-   51.888,
-   3.0,
+   49.237,
+   2.925,
    "A service account's owner leaves and nothing tells you."
   ],
   [
-   54.888,
+   52.163,
    2.188,
    "These gates build the record that does."
   ]
  ],
  "5": [
   [
-   0.05,
-   10.887,
+   0.1,
+   10.0,
    "On the federal side, least privilege and the review of privileged accounts call for the kit runs, with a justification for every high grant, and the results of the pim access reviews."
   ],
   [
-   10.938,
-   11.3,
+   10.05,
+   10.65,
    "sis-uh's baseline requires that only administrators register apps, that user consent is restricted, and that an admin consent workflow is in place, so keep the ScubaGear report."
   ],
   [
-   22.238,
-   2.625,
+   20.7,
+   2.55,
    "To validate, run three kit checks."
   ],
   [
-   24.863,
-   5.05,
+   23.25,
+   4.487,
    "One lists every high-privilege grant, and each must be justified or removed."
   ],
   [
-   29.913,
-   6.575,
+   27.738,
+   5.95,
    "One lists single-tenant apps outside a directly assigned policy, and no Tier 1 app may be on it."
   ],
   [
-   36.487,
-   3.425,
+   33.688,
+   3.25,
    "One looks for managed identities with broad Azure roles."
   ],
   [
-   39.913,
-   4.263,
+   36.938,
+   4.513,
    "Workload I D Premium is needed to create or change these policies."
   ],
   [
-   44.175,
-   3.962,
+   41.45,
+   3.837,
    "Without it, existing policies keep working but can't be edited."
   ],
   [
-   48.138,
-   6.112,
+   45.288,
+   5.45,
    "To roll back, set the policy back to report-only, and restore a removed grant through approval."
   ]
  ],
@@ -891,110 +891,110 @@
  ],
  "15": [
   [
-   0.05,
-   5.9,
+   0.1,
+   6.175,
    "A I agents follow this guide, with a few additions from the workbook's A I Identity Governance book."
   ],
   [
-   5.95,
-   2.638,
+   6.225,
+   2.65,
    "Every agent needs a sponsor when it's created."
   ],
   [
-   8.588,
-   5.85,
+   8.875,
+   5.463,
    "The blueprint holds the credentials, so one action on the blueprint reaches every agent made from it."
   ],
   [
-   14.438,
-   6.463,
+   14.338,
+   6.213,
    "Ordinary users can't create blueprints, and a production handshake comes before any agent goes lyve."
   ],
   [
-   20.9,
-   6.325,
+   20.55,
+   5.612,
    "No production blueprint holds a secret, and every A P I key is recorded as an exception."
   ],
   [
-   27.225,
-   5.688,
+   26.163,
+   5.6,
    "Access comes through packages with end dates, so a sponsor who does nothing lets access expire."
   ],
   [
-   32.913,
-   9.988,
+   31.762,
+   9.912,
    "The agent platform has been generally available since April 2026, with a partial subset in G C C. Agent Conditional Access is still in preview."
   ],
   [
-   42.9,
-   6.713,
+   41.675,
+   6.1,
    "The workbook's ninth chapter checks all of this, and here it finds twenty-two findings, four of them top priority."
   ],
   [
-   49.612,
-   6.525,
+   47.775,
+   5.862,
    "Where an agent feature isn't available in G C C, govern the service principals the agents run as."
   ]
  ],
  "8": [
   [
-   0.05,
-   6.713,
+   0.1,
+   6.025,
    "Every group managed or delegated managed service account follows one standard, from request to retirement."
   ],
   [
-   6.763,
-   9.275,
+   6.075,
+   8.4,
    "The owner asks in the agency's system access management tool, and the workbook's twelfth chapter checks the request against the standard before anyone approves it."
   ],
   [
-   16.038,
-   3.475,
+   14.475,
+   3.35,
    "SailPoint approves every request, whatever its risk."
   ],
   [
-   19.512,
-   3.5,
+   17.825,
+   3.325,
    "ServiceNow keeps the change record, and never approves."
   ],
   [
-   23.012,
-   7.675,
+   21.15,
+   7.125,
    "Then a pipeline runs the sixth chapter's approved plan as its own group managed account, which holds only delegated rights."
   ],
   [
-   30.688,
-   7.812,
+   28.275,
+   7.388,
    "It creates the account, sets who may retrieve its password, and later disables the old account and moves it to the holding container."
   ],
   [
-   38.5,
-   4.062,
+   35.663,
+   3.9,
    "A person runs the steps that need Domain Admins, and every delete."
   ],
   [
-   42.562,
-   7.625,
+   39.562,
+   7.013,
    "The kit enforces the split: the pipeline's run refuses the person's step, and the person's run refuses the pipeline's."
   ],
   [
-   50.188,
-   4.763,
+   46.575,
+   4.35,
    "The two owners certify each account in SailPoint on its risk tier's cadence."
   ],
   [
-   54.95,
-   4.05,
+   50.925,
+   3.862,
    "And a disabled account waits ninety days before a person deletes it."
   ],
   [
-   59.0,
-   2.663,
+   54.788,
+   2.65,
    "Machines run the steps; people decide."
   ],
   [
-   61.663,
-   4.05,
+   57.438,
+   4.312,
    "For the whole standard, see Chapter 12 and the service accounts guide."
   ]
  ]

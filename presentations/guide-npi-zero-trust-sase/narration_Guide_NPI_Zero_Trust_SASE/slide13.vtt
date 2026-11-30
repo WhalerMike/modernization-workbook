@@ -54,21 +54,21 @@ record with two owners and a sponsor.
 One exception rule for long-lived keys.
 
 12
-00:00:41.275 --> 00:00:45.686
+00:00:41.275 --> 00:00:45.726
 And federation between platforms
 where a workload must call across,
 
 13
-00:00:45.686 --> 00:00:50.639
+00:00:45.726 --> 00:00:50.723
 such as an AWS workload calling Microsoft
 Graph with a federated credential,
 
 14
-00:00:50.639 --> 00:00:53.812
+00:00:50.723 --> 00:00:53.300
 once it's tested; that's
-decision W D one seventy-one.
+W D one seventy-one.
 
 15
-00:00:53.812 --> 00:00:57.530
-This split is the program's
+00:00:53.300 --> 00:00:56.980
+This split is the workbook's
 recommendation, design guidance.

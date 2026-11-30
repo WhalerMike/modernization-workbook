@@ -1,81 +1,81 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.675
+00:00:00.100 --> 00:00:05.238
 Retirement always disables first, so
 nothing breaks silently, and deletes later.
 
 2
-00:00:05.675 --> 00:00:07.525
+00:00:05.238 --> 00:00:07.126
 The mechanics differ by type.
 
 3
-00:00:07.525 --> 00:00:11.887
+00:00:07.126 --> 00:00:11.237
 An Active Directory account is disabled
 and moved to a holding container.
 
 4
-00:00:11.887 --> 00:00:15.748
+00:00:11.237 --> 00:00:14.883
 A migration moves its service
 principal names to the replacement,
 
 5
-00:00:15.748 --> 00:00:19.048
+00:00:14.883 --> 00:00:17.997
 and the account is deleted
 ninety days after the disable,
 
 6
-00:00:19.048 --> 00:00:22.137
+00:00:17.997 --> 00:00:20.913
 with no sign-in seen, through
 the decommission ticket.
 
 7
-00:00:22.137 --> 00:00:24.599
+00:00:20.913 --> 00:00:23.375
 An app registration is deactivated.
 
 8
-00:00:24.599 --> 00:00:29.900
+00:00:23.375 --> 00:00:28.475
 New tokens stop at once, but tokens already
 issued stay valid until they expire.
 
 9
-00:00:29.900 --> 00:00:32.788
+00:00:28.475 --> 00:00:31.350
 A deleted app can be
 restored for thirty days.
 
 10
-00:00:32.788 --> 00:00:36.326
+00:00:31.350 --> 00:00:34.788
 A service principal is blocked
 from signing in to this tenant.
 
 11
-00:00:36.326 --> 00:00:41.125
+00:00:34.788 --> 00:00:39.350
 If it's deleted and restored, its
 Conditional Access policies don't come back.
 
 12
-00:00:41.125 --> 00:00:44.645
+00:00:39.350 --> 00:00:42.767
 A managed identity loses
 its role assignments first,
 
 13
-00:00:44.645 --> 00:00:47.125
+00:00:42.767 --> 00:00:45.175
 and once deleted, it can't be recovered.
 
 14
-00:00:47.125 --> 00:00:50.813
+00:00:45.175 --> 00:00:49.050
 An agent can be disabled by its
 sponsor, but not re-enabled.
 
 15
-00:00:50.813 --> 00:00:53.612
+00:00:49.050 --> 00:00:51.713
 Deleting a blueprint
 removes its agents too.
 
 16
-00:00:53.612 --> 00:00:56.562
+00:00:51.713 --> 00:00:54.387
 Every deactivation shows in the audit log.
 
 17
-00:00:56.562 --> 00:00:58.560
+00:00:54.387 --> 00:00:56.380
 File that entry with the decision.

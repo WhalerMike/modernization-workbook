@@ -76,1256 +76,1256 @@ and the code is tested against
 fixtures, not a live tenant.
 
 17
-00:01:00.310 --> 00:01:02.848
+00:01:00.360 --> 00:01:02.935
 Here are Part 2's three gates on one page.
 
 18
-00:01:02.848 --> 00:01:07.609
+00:01:02.935 --> 00:01:07.357
 The least privilege gate is done when
 every high-privilege grant is justified or
 
 19
-00:01:07.609 --> 00:01:10.381
+00:01:07.357 --> 00:01:09.960
 removed, and every Tier
 1 app registered in your
 
 20
-00:01:10.381 --> 00:01:13.509
+00:01:09.960 --> 00:01:12.897
 own tenant has a workload
 Conditional Access policy.
 
 21
-00:01:13.509 --> 00:01:18.158
+00:01:12.897 --> 00:01:17.330
 The conversion gate is done when converted
 identities sign in without stored
 
 22
-00:01:18.158 --> 00:01:22.448
+00:01:17.330 --> 00:01:21.422
 secrets, and the legacy accounts are
 disabled after a clean parallel run.
 
 23
-00:01:22.448 --> 00:01:25.988
+00:01:21.422 --> 00:01:24.849
 The lifecycle gate is done
 when the owner change, orphan,
 
 24
-00:01:25.988 --> 00:01:29.836
+00:01:24.849 --> 00:01:28.573
 review and decommission paths
 have all run and left records.
 
 25
-00:01:29.836 --> 00:01:34.310
+00:01:28.573 --> 00:01:32.797
 Each gate names the read-only kit checks
 that prove it, and each has a rollback.
 
 26
-00:01:34.310 --> 00:01:36.135
+00:01:32.797 --> 00:01:34.635
 Together they finish the track.
 
 27
-00:01:36.135 --> 00:01:41.310
+00:01:34.635 --> 00:01:39.547
 Every identity has two named owners,
 a sponsor, a reason and a target.
 
 28
-00:01:41.310 --> 00:01:46.695
+00:01:39.547 --> 00:01:44.561
 Each one is retired, moved to a managed
 identity, given a certificate or a federated
 
 29
-00:01:46.695 --> 00:01:52.160
+00:01:44.561 --> 00:01:49.648
 credential, or kept on Kerberos until an
 end date the authorizing official accepts.
 
 30
-00:01:52.160 --> 00:01:57.220
+00:01:49.648 --> 00:01:54.223
 And none holds a password that never
 expires, or is left without an owner.
 
 31
-00:02:01.020 --> 00:02:03.458
+00:01:58.020 --> 00:02:00.458
 Least privilege applies to software too,
 
 32
-00:02:03.458 --> 00:02:06.757
+00:02:00.458 --> 00:02:03.757
 and a workload can use its
 access faster than any person.
 
 33
-00:02:06.757 --> 00:02:09.245
+00:02:03.757 --> 00:02:06.245
 The guide cuts privilege in five places.
 
 34
-00:02:09.245 --> 00:02:11.145
+00:02:06.245 --> 00:02:08.145
 First, Graph permissions.
 
 35
-00:02:11.145 --> 00:02:14.245
+00:02:08.145 --> 00:02:11.245
 Prefer delegated permissions
 where a user is present.
 
 36
-00:02:14.245 --> 00:02:16.576
+00:02:11.245 --> 00:02:13.576
 Judge each grant by
 its type, not its name,
 
 37
-00:02:16.576 --> 00:02:20.107
+00:02:13.576 --> 00:02:17.107
 because Mail Send as an
 application permission is critical.
 
 38
-00:02:20.107 --> 00:02:23.258
+00:02:17.107 --> 00:02:20.258
 An application permission
 reaches across the whole tenant.
 
 39
-00:02:23.258 --> 00:02:26.664
+00:02:20.258 --> 00:02:23.664
 And removing a permission from
 the app doesn't revoke the grant,
 
 40
-00:02:26.664 --> 00:02:28.695
+00:02:23.664 --> 00:02:25.695
 so revoke it on the enterprise app too.
 
 41
-00:02:28.695 --> 00:02:30.820
+00:02:25.695 --> 00:02:27.820
 Second, directory roles.
 
 42
-00:02:30.820 --> 00:02:34.195
+00:02:27.820 --> 00:02:31.195
 No standing privileged role
 unless the record justifies it.
 
 43
-00:02:34.195 --> 00:02:37.620
+00:02:31.195 --> 00:02:34.620
 A privileged service principal
 is a control-plane asset.
 
 44
-00:02:37.620 --> 00:02:41.808
+00:02:34.620 --> 00:02:38.808
 Third, Azure roles, scoped to
 the one resource a workload uses.
 
 45
-00:02:41.808 --> 00:02:47.183
+00:02:38.808 --> 00:02:44.183
 Fourth, custom security attributes, so
 Conditional Access can pick apps by fact.
 
 46
-00:02:47.183 --> 00:02:52.245
+00:02:44.183 --> 00:02:49.245
 In G C C that waits for a tenant check,
 and until then each policy names its apps.
 
 47
-00:02:52.245 --> 00:02:55.732
+00:02:49.245 --> 00:02:52.732
 Fifth, workload Conditional
 Access, with real limits.
 
 48
-00:02:55.732 --> 00:02:57.557
+00:02:52.732 --> 00:02:54.557
 Block is the only control.
 
 49
-00:02:57.557 --> 00:03:01.010
+00:02:54.557 --> 00:02:58.010
 It covers only single-tenant
 apps, never managed identities,
 
 50
-00:03:01.010 --> 00:03:03.496
+00:02:58.010 --> 00:03:00.496
 and only when each one
 is assigned directly.
 
 51
-00:03:03.496 --> 00:03:06.040
+00:03:00.496 --> 00:03:03.032
 And new grants go through
 the tiered approval.
 
 52
-00:03:09.790 --> 00:03:13.102
+00:03:05.690 --> 00:03:09.002
 The workbook's seventh
 chapter sweeps every grant.
 
 53
-00:03:13.102 --> 00:03:15.432
+00:03:09.002 --> 00:03:11.332
 It reads app roles, delegated grants,
 
 54
-00:03:15.432 --> 00:03:19.315
+00:03:11.332 --> 00:03:15.215
 directory roles and Azure roles
 for each service principal.
 
 55
-00:03:19.315 --> 00:03:22.272
+00:03:15.215 --> 00:03:18.172
 On the fictional estate
 it finds eleven service
 
 56
-00:03:22.272 --> 00:03:25.377
+00:03:18.172 --> 00:03:21.277
 principals and twenty
 grants, with seven findings.
 
 57
-00:03:25.377 --> 00:03:28.566
+00:03:21.277 --> 00:03:24.466
 Three can grant themselves
 more, or hold an admin role,
 
 58
-00:03:28.566 --> 00:03:31.465
+00:03:24.466 --> 00:03:27.365
 so they go to the Privileged
 Access plan instead.
 
 59
-00:03:31.465 --> 00:03:36.277
+00:03:27.365 --> 00:03:32.177
 The plan has three writes: two app
 role removals and one narrowed grant.
 
 60
-00:03:36.277 --> 00:03:39.449
+00:03:32.177 --> 00:03:35.349
 Each removal goes through
 the resource, never the app,
 
 61
-00:03:39.449 --> 00:03:43.053
+00:03:35.349 --> 00:03:38.953
 and nothing is sent until a
 reviewer approves the plan's hash.
 
 62
-00:03:43.053 --> 00:03:48.102
+00:03:38.953 --> 00:03:44.002
 The eighth chapter keeps the two workload
 policies as reviewed files, one per ring.
 
 63
-00:03:48.102 --> 00:03:51.140
+00:03:44.002 --> 00:03:47.040
 Every policy is created
 in report-only mode.
 
 64
-00:03:51.140 --> 00:03:52.915
+00:03:47.040 --> 00:03:48.815
 Then it reads the sign-ins.
 
 65
-00:03:52.915 --> 00:03:54.078
+00:03:48.815 --> 00:03:49.978
 Ring one is ready.
 
 66
-00:03:54.078 --> 00:03:58.927
+00:03:49.978 --> 00:03:54.827
 Ring two isn't, because one workload
 signed in from outside its known networks.
 
 67
-00:03:58.927 --> 00:04:03.700
+00:03:54.827 --> 00:03:59.600
 Enforcement waits for the CISO's
 decision and a reviewed sign-in summary.
 
 68
-00:04:07.450 --> 00:04:12.526
+00:04:03.400 --> 00:04:08.062
 On the federal side, least privilege and
 the review of privileged accounts call for
 
 69
-00:04:12.526 --> 00:04:15.836
+00:04:08.062 --> 00:04:11.103
 the kit runs, with a justification
 for every high grant,
 
 70
-00:04:15.836 --> 00:04:18.337
+00:04:11.103 --> 00:04:13.400
 and the results of the PIM access reviews.
 
 71
-00:04:18.337 --> 00:04:22.702
+00:04:13.400 --> 00:04:17.463
 CISA's baseline requires that only
 administrators register apps,
 
 72
-00:04:22.702 --> 00:04:25.897
+00:04:17.463 --> 00:04:20.474
 that user consent is
 restricted, and that an admin
 
 73
-00:04:25.897 --> 00:04:29.638
+00:04:20.474 --> 00:04:24.000
 consent workflow is in place,
 so keep the ScubaGear report.
 
 74
-00:04:29.638 --> 00:04:32.263
+00:04:24.000 --> 00:04:26.550
 To validate, run three kit checks.
 
 75
-00:04:32.263 --> 00:04:37.313
+00:04:26.550 --> 00:04:31.037
 One lists every high-privilege grant,
 and each must be justified or removed.
 
 76
-00:04:37.313 --> 00:04:41.985
+00:04:31.037 --> 00:04:35.266
 One lists single-tenant apps
 outside a directly assigned policy,
 
 77
-00:04:41.985 --> 00:04:43.888
+00:04:35.266 --> 00:04:36.988
 and no Tier 1 app may be on it.
 
 78
-00:04:43.888 --> 00:04:47.312
+00:04:36.988 --> 00:04:40.238
 One looks for managed identities
 with broad Azure roles.
 
 79
-00:04:47.312 --> 00:04:51.576
+00:04:40.238 --> 00:04:44.751
 Workload ID Premium is needed to
 create or change these policies.
 
 80
-00:04:51.576 --> 00:04:55.537
+00:04:44.751 --> 00:04:48.587
 Without it, existing policies
 keep working but can't be edited.
 
 81
-00:04:55.537 --> 00:04:58.594
+00:04:48.587 --> 00:04:51.313
 To roll back, set the
 policy back to report-only,
 
 82
-00:04:58.594 --> 00:05:02.450
+00:04:51.313 --> 00:04:54.340
 and restore a removed
 grant through approval.
 
 83
-00:05:08.330 --> 00:05:11.225
+00:04:58.090 --> 00:05:00.985
 Conversion follows the
 fourth phase of the Federal
 
 84
-00:05:11.225 --> 00:05:13.918
+00:05:00.985 --> 00:05:03.678
 Modernization Workbook's
 directory migration.
 
 85
-00:05:13.918 --> 00:05:18.278
+00:05:03.678 --> 00:05:08.038
 It takes six to eight weeks, and the
 order is a managed identity first,
 
 86
-00:05:18.278 --> 00:05:21.393
+00:05:08.038 --> 00:05:11.153
 then a federated credential,
 then a certificate.
 
 87
-00:05:21.393 --> 00:05:23.331
+00:05:11.153 --> 00:05:13.091
 Step one builds the target.
 
 88
-00:05:23.331 --> 00:05:27.567
+00:05:13.091 --> 00:05:17.327
 A federated credential must be
 tested with a real token exchange.
 
 89
-00:05:27.567 --> 00:05:31.405
+00:05:17.327 --> 00:05:21.165
 Step two names two human owners
 and a rotation schedule.
 
 90
-00:05:31.405 --> 00:05:35.380
+00:05:21.165 --> 00:05:25.140
 Step three runs old and new
 side by side for thirty days.
 
 91
-00:05:35.380 --> 00:05:39.917
+00:05:25.140 --> 00:05:29.677
 The application uses the new identity,
 and the old account stays enabled.
 
 92
-00:05:39.917 --> 00:05:42.467
+00:05:29.677 --> 00:05:32.227
 Watch the new identity's
 sign-ins in Entra,
 
 93
-00:05:42.467 --> 00:05:45.842
+00:05:32.227 --> 00:05:35.602
 and the old account's logons
 on the domain controllers.
 
 94
-00:05:45.842 --> 00:05:49.442
+00:05:35.602 --> 00:05:39.202
 Step four disables the old
 account, but never deletes it.
 
 95
-00:05:49.442 --> 00:05:52.793
+00:05:39.202 --> 00:05:42.553
 An Active Directory account
 moves to a holding container.
 
 96
-00:05:52.793 --> 00:05:57.468
+00:05:42.553 --> 00:05:47.228
 A secret is removed only after the new
 credential has carried real traffic.
 
 97
-00:05:57.468 --> 00:06:03.350
+00:05:47.228 --> 00:05:53.110
 Step five records the result: the target,
 the date, and the disabled object's ID.
 
 98
-00:06:07.100 --> 00:06:11.575
+00:05:56.860 --> 00:06:01.335
 A federated credential with the wrong
 subject is created without any error.
 
 99
-00:06:11.575 --> 00:06:14.950
+00:06:01.335 --> 00:06:04.710
 It fails only later, when
 the token exchange runs.
 
 100
-00:06:14.950 --> 00:06:19.372
+00:06:04.710 --> 00:06:09.132
 So the workbook's fifth chapter
 tests every exchange before cutover,
 
 101
-00:06:19.372 --> 00:06:21.312
+00:06:09.132 --> 00:06:11.072
 against a fake token endpoint.
 
 102
-00:06:21.312 --> 00:06:23.149
+00:06:11.072 --> 00:06:12.909
 Here two of six tests fail.
 
 103
-00:06:23.149 --> 00:06:26.975
+00:06:12.909 --> 00:06:16.735
 One credential copied a sample's
 issuer with a trailing slash,
 
 104
-00:06:26.975 --> 00:06:29.300
+00:06:16.735 --> 00:06:19.060
 and wrote Production with a capital P.
 
 105
-00:06:29.300 --> 00:06:32.088
+00:06:19.060 --> 00:06:21.848
 Another copied an audience
 with a leading space.
 
 106
-00:06:32.088 --> 00:06:35.126
+00:06:21.848 --> 00:06:24.886
 The conversion records
 track each parallel run.
 
 107
-00:06:35.126 --> 00:06:38.611
+00:06:24.886 --> 00:06:28.371
 One has run forty days cleanly,
 and its owner approved,
 
 108
-00:06:38.611 --> 00:06:40.750
+00:06:28.371 --> 00:06:30.510
 so it's the one disable in the plan.
 
 109
-00:06:40.750 --> 00:06:42.462
+00:06:30.510 --> 00:06:32.222
 Another is on day fifteen.
 
 110
-00:06:42.462 --> 00:06:46.875
+00:06:32.222 --> 00:06:36.635
 A third still signed in with its old
 secret eight weeks after cutover.
 
 111
-00:06:46.875 --> 00:06:49.775
+00:06:36.635 --> 00:06:39.535
 The sixth chapter plans
 the Kerberos accounts.
 
 112
-00:06:49.775 --> 00:06:54.831
+00:06:39.535 --> 00:06:44.591
 It creates group managed service accounts,
 completes one migration, and builds
 
 113
-00:06:54.831 --> 00:06:59.650
+00:06:44.591 --> 00:06:49.410
 the island list of accounts that stay,
 each with an owner and an end date.
 
 114
-00:07:03.400 --> 00:07:06.533
+00:06:53.210 --> 00:06:56.022
 Every group managed or
 delegated managed service
 
 115
-00:07:06.533 --> 00:07:10.113
+00:06:56.022 --> 00:06:59.235
 account follows one standard,
 from request to retirement.
 
 116
-00:07:10.113 --> 00:07:14.579
+00:06:59.235 --> 00:07:03.229
 The owner asks in the agency's system
 access management tool, and the workbook's
 
 117
-00:07:14.579 --> 00:07:19.388
+00:07:03.229 --> 00:07:07.585
 twelfth chapter checks the request against
 the standard before anyone approves it.
 
 118
-00:07:19.388 --> 00:07:22.863
+00:07:07.585 --> 00:07:10.935
 SailPoint approves every
 request, whatever its risk.
 
 119
-00:07:22.863 --> 00:07:26.362
+00:07:10.935 --> 00:07:14.260
 ServiceNow keeps the change
 record, and never approves.
 
 120
-00:07:26.362 --> 00:07:30.162
+00:07:14.260 --> 00:07:17.787
 Then a pipeline runs the sixth
 chapter's approved plan as its
 
 121
-00:07:30.162 --> 00:07:34.037
+00:07:17.787 --> 00:07:21.385
 own group managed account, which
 holds only delegated rights.
 
 122
-00:07:34.037 --> 00:07:37.510
+00:07:21.385 --> 00:07:24.669
 It creates the account, sets
 who may retrieve its password,
 
 123
-00:07:37.510 --> 00:07:41.850
+00:07:24.669 --> 00:07:28.773
 and later disables the old account
 and moves it to the holding container.
 
 124
-00:07:41.850 --> 00:07:45.912
+00:07:28.773 --> 00:07:32.673
 A person runs the steps that need
 Domain Admins, and every delete.
 
 125
-00:07:45.912 --> 00:07:50.667
+00:07:32.673 --> 00:07:37.046
 The kit enforces the split: the
 pipeline's run refuses the person's step,
 
 126
-00:07:50.667 --> 00:07:53.537
+00:07:37.046 --> 00:07:39.685
 and the person's run
 refuses the pipeline's.
 
 127
-00:07:53.537 --> 00:07:58.301
+00:07:39.685 --> 00:07:44.035
 The two owners certify each account in
 SailPoint on its risk tier's cadence.
 
 128
-00:07:58.301 --> 00:08:02.350
+00:07:44.035 --> 00:07:47.897
 And a disabled account waits ninety
 days before a person deletes it.
 
 129
-00:08:02.350 --> 00:08:05.013
+00:07:47.897 --> 00:07:50.548
 Machines run the steps; people decide.
 
 130
-00:08:05.013 --> 00:08:09.430
+00:07:50.548 --> 00:07:55.160
 For the whole standard, see Chapter
 12 and the service accounts guide.
 
 131
-00:08:13.230 --> 00:08:18.152
+00:07:58.960 --> 00:08:03.882
 On the federal side, authenticator management
 calls for the kit runs on expiring
 
 132
-00:08:18.152 --> 00:08:22.928
+00:08:03.882 --> 00:08:08.658
 secrets and secret use, the tenth check's
 runs on long-lived keys in AWS GovCloud
 
 133
-00:08:22.928 --> 00:08:27.630
+00:08:08.658 --> 00:08:13.360
 and Oracle Cloud, the app management
 policy export, and the rotation calendar.
 
 134
-00:08:27.630 --> 00:08:31.197
+00:08:13.360 --> 00:08:16.927
 Service identification calls
 for each workload's permission
 
 135
-00:08:31.197 --> 00:08:34.605
+00:08:16.927 --> 00:08:20.335
 grants and its sign-in log, which
 also shows the parallel run.
 
 136
-00:08:34.605 --> 00:08:38.726
+00:08:20.335 --> 00:08:24.456
 The workbook adds three tests: no
 stored secrets where possible,
 
 137
-00:08:38.726 --> 00:08:42.380
+00:08:24.456 --> 00:08:28.110
 no outage during the run, and
 workload policies enforced.
 
 138
-00:08:42.380 --> 00:08:46.978
+00:08:28.110 --> 00:08:32.708
 To validate, one kit check confirms no
 high-risk account still has a password that
 
 139
-00:08:46.978 --> 00:08:49.517
+00:08:32.708 --> 00:08:35.247
 never expires, and that
 the wave's new managed
 
 140
-00:08:49.517 --> 00:08:52.330
+00:08:35.247 --> 00:08:38.060
 service accounts follow
 the standard's settings.
 
 141
-00:08:52.330 --> 00:08:56.030
+00:08:38.060 --> 00:08:41.760
 Another confirms the converted
 apps no longer hold secrets.
 
 142
-00:08:56.030 --> 00:08:59.261
+00:08:41.760 --> 00:08:44.991
 The estate is GCC with
 commercial Azure, so Graph,
 
 143
-00:08:59.261 --> 00:09:03.218
+00:08:44.991 --> 00:08:48.948
 Resource Manager and sign-in
 use the commercial endpoints.
 
 144
-00:09:03.218 --> 00:09:06.544
+00:08:48.948 --> 00:08:52.274
 A delegated managed service
 account needs Windows
 
 145
-00:09:06.544 --> 00:09:09.717
+00:08:52.274 --> 00:08:55.447
 Server 2025 on every host
 and a domain controller.
 
 146
-00:09:09.717 --> 00:09:13.326
+00:08:55.447 --> 00:08:59.056
 Until an account can move, it
 stays on the Kerberos island,
 
 147
-00:09:13.326 --> 00:09:15.092
+00:08:59.056 --> 00:09:00.822
 with an owner and an end date.
 
 148
-00:09:15.092 --> 00:09:18.642
+00:09:00.822 --> 00:09:04.372
 To roll back, re-enable the
 old account and revert the app.
 
 149
-00:09:18.642 --> 00:09:21.850
+00:09:04.372 --> 00:09:07.580
 That stays possible until
 the account is deleted.
 
 150
-00:09:25.600 --> 00:09:28.449
+00:09:11.330 --> 00:09:14.179
 A service account's events
 come from its owning
 
 151
-00:09:28.449 --> 00:09:31.225
+00:09:14.179 --> 00:09:16.955
 system and from credential
 expiry, not from HR.
 
 152
-00:09:31.225 --> 00:09:33.150
+00:09:16.955 --> 00:09:18.880
 The one exception is the sponsor.
 
 153
-00:09:33.150 --> 00:09:35.444
+00:09:18.880 --> 00:09:21.174
 When an owner leaves or changes roles,
 
 154
-00:09:35.444 --> 00:09:38.700
+00:09:21.174 --> 00:09:24.430
 the transfer starts at least
 ten business days ahead.
 
 155
-00:09:38.700 --> 00:09:42.579
+00:09:24.430 --> 00:09:28.309
 Make it a step in that person's
 HR mover and leaver workflows,
 
 156
-00:09:42.579 --> 00:09:44.400
+00:09:28.309 --> 00:09:30.130
 so nobody has to remember it.
 
 157
-00:09:44.400 --> 00:09:46.950
+00:09:30.130 --> 00:09:32.680
 An app with no named owner is an orphan.
 
 158
-00:09:46.950 --> 00:09:50.227
+00:09:32.680 --> 00:09:35.957
 It becomes Tier 1, the
 governance office takes it over,
 
 159
-00:09:50.227 --> 00:09:54.025
+00:09:35.957 --> 00:09:39.755
 and there are thirty days to find
 an owner or start retiring it.
 
 160
-00:09:54.025 --> 00:09:57.025
+00:09:39.755 --> 00:09:42.755
 On day thirty-one, access is suspended.
 
 161
-00:09:57.025 --> 00:10:00.951
+00:09:42.755 --> 00:09:46.681
 An AI agent is disabled as soon
 as the finding is confirmed,
 
 162
-00:10:00.951 --> 00:10:02.587
+00:09:46.681 --> 00:09:48.317
 because an agent can act.
 
 163
-00:10:02.587 --> 00:10:05.102
+00:09:48.317 --> 00:09:50.832
 Inactivity is a second orphan signal,
 
 164
-00:10:05.102 --> 00:10:09.238
+00:09:50.832 --> 00:09:54.968
 from a preview report of each
 service principal's last sign-in.
 
 165
-00:10:09.238 --> 00:10:12.626
+00:09:54.968 --> 00:09:58.356
 And owners review their app's
 permissions every quarter,
 
 166
-00:10:12.626 --> 00:10:15.790
+00:09:58.356 --> 00:10:01.968
 with at least two owners
 per app where possible.
 
 167
-00:10:19.540 --> 00:10:25.165
+00:10:06.430 --> 00:10:11.568
 Retirement always disables first, so
 nothing breaks silently, and deletes later.
 
 168
-00:10:25.165 --> 00:10:27.015
+00:10:11.568 --> 00:10:13.456
 The mechanics differ by type.
 
 169
-00:10:27.015 --> 00:10:31.377
+00:10:13.456 --> 00:10:17.567
 An Active Directory account is disabled
 and moved to a holding container.
 
 170
-00:10:31.377 --> 00:10:35.238
+00:10:17.567 --> 00:10:21.213
 A migration moves its service
 principal names to the replacement,
 
 171
-00:10:35.238 --> 00:10:38.538
+00:10:21.213 --> 00:10:24.327
 and the account is deleted
 ninety days after the disable,
 
 172
-00:10:38.538 --> 00:10:41.627
+00:10:24.327 --> 00:10:27.243
 with no sign-in seen, through
 the decommission ticket.
 
 173
-00:10:41.627 --> 00:10:44.089
+00:10:27.243 --> 00:10:29.705
 An app registration is deactivated.
 
 174
-00:10:44.089 --> 00:10:49.390
+00:10:29.705 --> 00:10:34.805
 New tokens stop at once, but tokens already
 issued stay valid until they expire.
 
 175
-00:10:49.390 --> 00:10:52.278
+00:10:34.805 --> 00:10:37.680
 A deleted app can be
 restored for thirty days.
 
 176
-00:10:52.278 --> 00:10:55.816
+00:10:37.680 --> 00:10:41.118
 A service principal is blocked
 from signing in to this tenant.
 
 177
-00:10:55.816 --> 00:11:00.615
+00:10:41.118 --> 00:10:45.680
 If it's deleted and restored, its
 Conditional Access policies don't come back.
 
 178
-00:11:00.615 --> 00:11:04.135
+00:10:45.680 --> 00:10:49.097
 A managed identity loses
 its role assignments first,
 
 179
-00:11:04.135 --> 00:11:06.615
+00:10:49.097 --> 00:10:51.505
 and once deleted, it can't be recovered.
 
 180
-00:11:06.615 --> 00:11:10.303
+00:10:51.505 --> 00:10:55.380
 An agent can be disabled by its
 sponsor, but not re-enabled.
 
 181
-00:11:10.303 --> 00:11:13.102
+00:10:55.380 --> 00:10:58.043
 Deleting a blueprint
 removes its agents too.
 
 182
-00:11:13.102 --> 00:11:16.052
+00:10:58.043 --> 00:11:00.717
 Every deactivation shows in the audit log.
 
 183
-00:11:16.052 --> 00:11:18.350
+00:11:00.717 --> 00:11:03.010
 File that entry with the decision.
 
 184
-00:11:22.100 --> 00:11:26.075
+00:11:06.810 --> 00:11:10.498
 The workbook's tenth chapter turns
 this gate into a scheduled run.
 
 185
-00:11:26.075 --> 00:11:31.338
+00:11:10.498 --> 00:11:15.247
 Each run compares every identity with a
 baseline that someone approved by its hash.
 
 186
-00:11:31.338 --> 00:11:35.918
+00:11:15.247 --> 00:11:19.350
 On the second fixture day it finds
 seven ownerless orphan candidates,
 
 187
-00:11:35.918 --> 00:11:38.525
+00:11:19.350 --> 00:11:21.685
 and two apps unused for over ninety days.
 
 188
-00:11:38.525 --> 00:11:41.790
+00:11:21.685 --> 00:11:24.666
 It finds three accounts
 whose password never expires,
 
 189
-00:11:41.790 --> 00:11:44.837
+00:11:24.666 --> 00:11:27.448
 and three credentials
 added outside the pipeline.
 
 190
-00:11:44.837 --> 00:11:49.351
+00:11:27.448 --> 00:11:31.636
 A credential counts as the pipeline's
 only when two separate records agree.
 
 191
-00:11:49.351 --> 00:11:54.313
+00:11:31.636 --> 00:11:36.172
 The review check finds an app whose last
 owner review was in May, too long ago.
 
 192
-00:11:54.313 --> 00:11:59.651
+00:11:36.172 --> 00:11:40.697
 Then each run is packaged with a checksum
 for every file, chained to the day before.
 
 193
-00:11:59.651 --> 00:12:03.188
+00:11:40.697 --> 00:11:44.322
 So a swapped package or a
 missing day shows up as a break.
 
 194
-00:12:03.188 --> 00:12:06.663
+00:11:44.322 --> 00:11:47.510
 The period report is
 what the ISSO receives.
 
 195
-00:12:06.663 --> 00:12:10.487
+00:11:47.510 --> 00:11:50.872
 Here the chain is unbroken,
 but the period isn't complete.
 
 196
-00:12:10.487 --> 00:12:14.330
+00:11:50.872 --> 00:11:54.460
 Orphans and passwords that
 never expire are still open.
 
 197
-00:12:18.080 --> 00:12:22.424
+00:11:58.210 --> 00:12:02.554
 On the federal side, account management
 calls for the identity record, the
 
 198
-00:12:22.424 --> 00:12:24.774
+00:12:02.554 --> 00:12:04.904
 owner-change and decommission tickets,
 
 199
-00:12:24.774 --> 00:12:27.480
+00:12:04.904 --> 00:12:07.610
 and the kit runs for
 owners and agent sponsors.
 
 200
-00:12:27.480 --> 00:12:32.743
+00:12:07.610 --> 00:12:12.873
 Identifier management calls for a record
 keyed by object ID, never reused.
 
 201
-00:12:32.743 --> 00:12:36.381
+00:12:12.873 --> 00:12:16.511
 Audit controls call for the
 logs routed out of Entra ID,
 
 202
-00:12:36.381 --> 00:12:40.343
+00:12:16.511 --> 00:12:20.473
 including every credential
 added and every deactivation.
 
 203
-00:12:40.343 --> 00:12:44.179
+00:12:20.473 --> 00:12:24.309
 To validate, run the owner
 and expiry checks every week.
 
 204
-00:12:44.179 --> 00:12:48.080
+00:12:24.309 --> 00:12:28.210
 A new app with fewer than two
 owners opens a ticket that week.
 
 205
-00:12:48.080 --> 00:12:52.168
+00:12:28.210 --> 00:12:32.298
 No agent may go past ten business
 days without a confirmed sponsor.
 
 206
-00:12:52.168 --> 00:12:56.455
+00:12:32.298 --> 00:12:36.585
 An optional preview check lists service
 principals idle for ninety days.
 
 207
-00:12:56.455 --> 00:13:01.155
+00:12:36.585 --> 00:12:41.285
 Then run one test owner change and
 one test decommission, end to end.
 
 208
-00:13:01.155 --> 00:13:06.505
+00:12:41.285 --> 00:12:46.635
 The sign-in activity report is listed for
 the commercial service, so GCC has it.
 
 209
-00:13:06.505 --> 00:13:09.798
+00:12:46.635 --> 00:12:49.928
 To roll back, reactivate,
 or restore within thirty
 
 210
-00:13:09.798 --> 00:13:14.292
+00:12:49.928 --> 00:12:54.422
 days and re-create the
 Conditional Access assignments.
 
 211
-00:13:19.680 --> 00:13:23.805
+00:12:59.040 --> 00:13:03.165
 SQL Server follows the same logic,
 with three kinds of principal.
 
 212
-00:13:23.805 --> 00:13:28.280
+00:13:03.165 --> 00:13:07.640
 The engine's service account works only
 while Active Directory is in charge.
 
 213
-00:13:28.280 --> 00:13:30.080
+00:13:07.640 --> 00:13:09.440
 Azure Arc doesn't replace it.
 
 214
-00:13:30.080 --> 00:13:33.243
+00:13:09.440 --> 00:13:12.603
 It only changes what
 Entra ID and Azure see.
 
 215
-00:13:33.243 --> 00:13:36.568
+00:13:12.603 --> 00:13:15.928
 The instance's own Entra
 identity is a managed
 
 216
-00:13:36.568 --> 00:13:40.681
+00:13:15.928 --> 00:13:20.041
 identity on SQL Server 2025,
 with no credential at all.
 
 217
-00:13:40.681 --> 00:13:45.683
+00:13:20.041 --> 00:13:25.043
 On SQL Server 2022 it's an app
 registration with a Key Vault certificate,
 
 218
-00:13:45.683 --> 00:13:47.943
+00:13:25.043 --> 00:13:27.303
 which needs a named renewal owner.
 
 219
-00:13:47.943 --> 00:13:53.596
+00:13:27.303 --> 00:13:32.956
 Application logins move from SQL passwords
 to Entra logins: a managed identity
 
 220
-00:13:53.596 --> 00:13:58.267
+00:13:32.956 --> 00:13:37.627
 first, then a certificate, and a
 secret only as a documented exception.
 
 221
-00:13:58.267 --> 00:14:01.105
+00:13:37.627 --> 00:13:40.465
 And the same thirty-day
 parallel run applies.
 
 222
-00:14:01.105 --> 00:14:02.617
+00:13:40.465 --> 00:13:41.977
 Two dangers stand out.
 
 223
-00:14:02.617 --> 00:14:07.955
+00:13:41.977 --> 00:13:47.315
 A renewed certificate that nobody uploaded
 fails at expiry, so automate the upload.
 
 224
-00:14:07.955 --> 00:14:12.661
+00:13:47.315 --> 00:13:52.021
 And on an Arc server, every allowed
 process presents the same identity,
 
 225
-00:14:12.661 --> 00:14:16.760
+00:13:52.021 --> 00:13:56.553
 so treat one login per server
 as the unit of attribution.
 
 226
-00:14:20.510 --> 00:14:22.206
+00:14:00.570 --> 00:14:02.345
 AI agents follow this guide,
 
 227
-00:14:22.206 --> 00:14:26.410
+00:14:02.345 --> 00:14:06.745
 with a few additions from the
 workbook's AI Identity Governance book.
 
 228
-00:14:26.410 --> 00:14:29.048
+00:14:06.745 --> 00:14:09.345
 Every agent needs a
 sponsor when it's created.
 
 229
-00:14:29.048 --> 00:14:31.233
+00:14:09.345 --> 00:14:11.385
 The blueprint holds the credentials,
 
 230
-00:14:31.233 --> 00:14:34.898
+00:14:11.385 --> 00:14:14.808
 so one action on the blueprint
 reaches every agent made from it.
 
 231
-00:14:34.898 --> 00:14:37.468
+00:14:14.808 --> 00:14:17.278
 Ordinary users can't create blueprints,
 
 232
-00:14:37.468 --> 00:14:41.361
+00:14:17.278 --> 00:14:21.021
 and a production handshake comes
 before any agent goes live.
 
 233
-00:14:41.361 --> 00:14:44.342
+00:14:21.021 --> 00:14:23.666
 No production blueprint holds a secret,
 
 234
-00:14:44.342 --> 00:14:47.685
+00:14:23.666 --> 00:14:26.632
 and every API key is
 recorded as an exception.
 
 235
-00:14:47.685 --> 00:14:50.456
+00:14:26.632 --> 00:14:29.361
 Access comes through
 packages with end dates,
 
 236
-00:14:50.456 --> 00:14:53.373
+00:14:29.361 --> 00:14:32.233
 so a sponsor who does
 nothing lets access expire.
 
 237
-00:14:53.373 --> 00:14:58.109
+00:14:32.233 --> 00:14:36.932
 The agent platform has been
 generally available since April 2026,
 
 238
-00:14:58.109 --> 00:15:00.089
+00:14:36.932 --> 00:14:38.897
 with a partial subset in GCC.
 
 239
-00:15:00.089 --> 00:15:03.361
+00:14:38.897 --> 00:14:42.144
 Agent Conditional Access
 is still in preview.
 
 240
-00:15:03.361 --> 00:15:06.237
+00:14:42.144 --> 00:14:44.759
 The workbook's ninth
 chapter checks all of this,
 
 241
-00:15:06.237 --> 00:15:10.073
+00:14:44.759 --> 00:14:48.245
 and here it finds twenty-two
 findings, four of them top priority.
 
 242
-00:15:10.073 --> 00:15:13.207
+00:14:48.245 --> 00:14:51.062
 Where an agent feature
 isn't available in GCC,
 
 243
-00:15:13.207 --> 00:15:17.397
+00:14:51.062 --> 00:14:54.410
 govern the service principals
 the agents run as.
 
 244
-00:15:21.990 --> 00:15:26.064
+00:14:58.210 --> 00:15:02.157
 Across the whole track, the
 evidence covers account management,
 
 245
-00:15:26.064 --> 00:15:31.290
+00:15:02.157 --> 00:15:07.222
 least privilege, identifiers, authenticators,
 service identification and audit.
 
 246
-00:15:31.290 --> 00:15:35.873
+00:15:07.222 --> 00:15:11.519
 It's the record, the tickets, the
 kit runs with their justifications,
 
 247
-00:15:35.873 --> 00:15:39.790
+00:15:11.519 --> 00:15:15.234
 the access review results, the
 policy export, and the logs.
 
 248
-00:15:39.790 --> 00:15:42.303
+00:15:15.234 --> 00:15:17.735
 Two CISA items sit across the track.
 
 249
-00:15:42.303 --> 00:15:45.317
+00:15:17.735 --> 00:15:20.715
 ScubaGear also checks that
 apps have no passwords,
 
 250
-00:15:45.317 --> 00:15:47.828
+00:15:20.715 --> 00:15:23.198
 and that credential lifetimes are capped.
 
 251
-00:15:47.828 --> 00:15:51.067
+00:15:23.198 --> 00:15:26.307
 And it marks blocking risky
 AI agents as required,
 
 252
-00:15:51.067 --> 00:15:54.702
+00:15:26.307 --> 00:15:29.797
 though CISA's own list didn't
 include it in late October.
 
 253
-00:15:54.702 --> 00:15:57.160
+00:15:29.797 --> 00:15:32.212
 So record it now, and
 enforce it when agent
 
 254
-00:15:57.160 --> 00:15:59.690
+00:15:32.212 --> 00:15:34.698
 risk is generally available in your cloud.
 
 255
-00:15:59.690 --> 00:16:02.224
+00:15:34.698 --> 00:15:37.034
 Run the checks on the monitoring cadence,
 
 256
-00:16:02.224 --> 00:16:05.653
+00:15:37.034 --> 00:15:40.197
 and file each run with its
 date, tenant and check version.
 
 257
-00:16:05.653 --> 00:16:08.165
+00:15:40.197 --> 00:15:42.485
 Rollback is defined for every step.
 
 258
-00:16:08.165 --> 00:16:13.090
+00:15:42.485 --> 00:15:47.135
 Part 1's steps roll back by re-deciding,
 or by an exception with an end date.
 
 259
-00:16:13.090 --> 00:16:15.577
+00:15:47.135 --> 00:15:49.460
 Least privilege goes back to report-only.
 
 260
-00:16:15.577 --> 00:16:18.003
+00:15:49.460 --> 00:15:51.710
 Conversion re-enables the old account.
 
 261
-00:16:18.003 --> 00:16:22.700
+00:15:51.710 --> 00:15:55.990
 And decommissioning reactivates,
 or restores within thirty days.
 
 262
-00:16:26.450 --> 00:16:28.212
+00:15:59.790 --> 00:16:01.552
 Keep five dangers in view.
 
 263
-00:16:28.212 --> 00:16:31.499
+00:16:01.552 --> 00:16:04.586
 Every app owner can add a
 credential and act as the app,
 
 264
-00:16:31.499 --> 00:16:34.487
+00:16:04.586 --> 00:16:07.390
 so keep owners to the two
 people who configure it.
 
 265
-00:16:34.487 --> 00:16:38.615
+00:16:07.390 --> 00:16:11.130
 Disabled isn't revoked, because
 issued tokens stay valid,
 
 266
-00:16:38.615 --> 00:16:41.951
+00:16:11.130 --> 00:16:14.153
 so in an incident, also
 remove the credentials.
 
 267
-00:16:41.951 --> 00:16:46.862
+00:16:14.153 --> 00:16:18.778
 A privileged service principal is a
 control-plane asset, not an ordinary app.
 
 268
-00:16:46.862 --> 00:16:50.920
+00:16:18.778 --> 00:16:22.397
 Workload Conditional Access
 silently skips managed identities,
 
 269
-00:16:50.920 --> 00:16:54.387
+00:16:22.397 --> 00:16:25.490
 multitenant apps, and anything
 assigned through a group.
 
 270
-00:16:54.387 --> 00:16:57.982
+00:16:25.490 --> 00:16:29.097
 And by default, whoever builds
 an agent becomes its sponsor,
 
 271
-00:16:57.982 --> 00:17:01.576
+00:16:29.097 --> 00:16:32.703
 so close blueprint creation
 and set the sponsor on purpose.
 
 272
-00:17:01.576 --> 00:17:06.713
+00:16:32.703 --> 00:16:37.690
 Where to go next: Part 1 covers inventory,
 decisions and credential rules.
 
 273
-00:17:06.713 --> 00:17:10.353
+00:16:37.690 --> 00:16:41.138
 The developer workbook,
 Building Non-Person Identity,
 
 274
-00:17:10.353 --> 00:17:14.237
+00:16:41.138 --> 00:16:44.815
 has chapters five to ten for
 these gates, each with its labs.
 
 275
-00:17:14.237 --> 00:17:16.124
+00:16:44.815 --> 00:16:46.603
 The Labs page lists them all.
 
 276
-00:17:16.124 --> 00:17:18.288
+00:16:46.603 --> 00:16:48.928
 A person leaves and HR tells you.
 
 277
-00:17:18.288 --> 00:17:21.288
+00:16:48.928 --> 00:16:51.852
 A service account's owner
 leaves and nothing tells you.
 
 278
-00:17:21.288 --> 00:17:23.540
+00:16:51.852 --> 00:16:54.050
 These gates build the record that does.

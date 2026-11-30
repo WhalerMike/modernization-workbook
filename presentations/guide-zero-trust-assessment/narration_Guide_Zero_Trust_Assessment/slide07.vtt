@@ -1,71 +1,72 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.888
+00:00:00.100 --> 00:00:01.275
 Now, who.
 
 2
-00:00:00.888 --> 00:00:05.712
+00:00:01.275 --> 00:00:05.531
 The first connection asks an administrator
 to consent to the tool's Microsoft
 
 3
-00:00:05.712 --> 00:00:10.537
+00:00:05.531 --> 00:00:09.838
 Graph read permissions; later runs don't
 ask again unless a new version adds one.
 
 4
-00:00:10.537 --> 00:00:12.174
+00:00:09.838 --> 00:00:11.563
 The sources differ on who.
 
 5
-00:00:12.174 --> 00:00:14.262
+00:00:11.563 --> 00:00:13.825
 Learn says a Global Administrator.
 
 6
-00:00:14.262 --> 00:00:19.202
+00:00:13.825 --> 00:00:18.719
 The tool's guide for three point one point
 oh says a Cloud Application Administrator
 
 7
-00:00:19.202 --> 00:00:23.437
+00:00:18.719 --> 00:00:22.913
 or Application Administrator, and
 that consent assigns no runtime role.
 
 8
-00:00:23.437 --> 00:00:28.463
+00:00:22.913 --> 00:00:27.525
 Learn lists twenty-one permissions; the
 source requests thirty-four, all read.
 
 9
-00:00:28.463 --> 00:00:30.750
+00:00:27.525 --> 00:00:29.987
 The program follows the tool's guide.
 
 10
-00:00:30.750 --> 00:00:34.737
+00:00:29.987 --> 00:00:33.526
 The consent administrator consents
 and doesn't run the assessment.
 
 11
-00:00:34.737 --> 00:00:39.250
+00:00:33.526 --> 00:00:37.856
 The run account is a dedicated reader
 whose roles are activated through pim
 
 12
-00:00:39.250 --> 00:00:44.049
+00:00:37.856 --> 00:00:42.463
 before each run; SharePoint Administrator
 is the one write-capable role it needs.
 
 13
-00:00:44.049 --> 00:00:48.442
+00:00:42.463 --> 00:00:46.426
 Consent lands on the shared Graph
 PowerShell application by default,
 
 14
-00:00:48.442 --> 00:00:50.638
-so the program uses a dedicated one.
+00:00:46.426 --> 00:00:48.887
+so the workbook recommends
+a dedicated one.
 
 15
-00:00:50.638 --> 00:00:55.250
+00:00:48.887 --> 00:00:53.300
 The guide's RACI names who is responsible
 and accountable for each activity.
