@@ -41,9 +41,9 @@
     </ul>
   </section>
   <section class="nl-topic-group">
-    <p class="nl-group-title" role="heading" aria-level="3">4. Retire Active Directory and what depended on it</p>
+    <p class="nl-group-title" role="heading" aria-level="3">4. Retire the legacy estate: Active Directory and what depended on it</p>
     <p class="nl-group-reason">Roadmap Phases 4 and 5 (weeks 37 to 48). M-26-15: TLS 1.3 by January 2, 2030; quantum risk mitigated by December 31, 2030.</p>
-    <ul class="nl-topic-list" aria-label="4. Retire Active Directory and what depended on it">
+    <ul class="nl-topic-list" aria-label="4. Retire the legacy estate: Active Directory and what depended on it">
       <li><a href="../topics/pki.html">PKI and Certificates</a> <span class="nl-topic-count">27 pages</span></li>
       <li><a href="../topics/application-modernization.html">Application Modernization</a> <span class="nl-topic-count">33 pages</span></li>
       <li><a href="../topics/information-protection.html">Information Protection</a> <span class="nl-topic-count">33 pages</span></li>
