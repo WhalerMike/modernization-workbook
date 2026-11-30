@@ -1,54 +1,54 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.760
+00:00:00.100 --> 00:00:03.490
 Intune manages Windows updates
 through four policy types,
 
 2
-00:00:03.760 --> 00:00:06.712
+00:00:03.490 --> 00:00:06.188
 and the rings stage each
 month's quality update.
 
 3
-00:00:06.712 --> 00:00:10.412
+00:00:06.188 --> 00:00:09.658
 The ring names follow Windows
 Autopatch, Test, First,
 
 4
-00:00:10.412 --> 00:00:14.713
+00:00:09.658 --> 00:00:13.750
 Fast and Broad, from the engineering
 lab out to everyone else.
 
 5
-00:00:14.713 --> 00:00:16.775
+00:00:13.750 --> 00:00:15.962
 The values are the program's design.
 
 6
-00:00:16.775 --> 00:00:21.895
+00:00:15.962 --> 00:00:20.901
 With them, a quality update reaches every
 online device within about sixteen days
 
 7
-00:00:21.895 --> 00:00:26.638
+00:00:20.901 --> 00:00:25.475
 of release, and an update that breaks an
 early ring can be paused before Broad.
 
 8
-00:00:26.638 --> 00:00:33.499
+00:00:25.475 --> 00:00:31.825
 Autopatch automates all of this, and it's
 included for GCC customers with G3 or G5.
 
 9
-00:00:33.499 --> 00:00:37.525
+00:00:31.825 --> 00:00:35.763
 It maintains its own rings, so
 don't assign yours to its devices.
 
 10
-00:00:37.525 --> 00:00:44.409
+00:00:35.763 --> 00:00:42.471
 And version currency: 23H2 Enterprise
 stops receiving updates on November tenth,
 
 11
-00:00:44.409 --> 00:00:48.250
+00:00:42.471 --> 00:00:45.740
 2026, so feature updates target 25H2 now.

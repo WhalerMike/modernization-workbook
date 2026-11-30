@@ -1,8 +1,3 @@
-b05-devices-executive — Defender for Servers Plan 2 and Autopatch read as recommendations (notes)
-b05-devices-technical — Autopilot default, naming, extension attributes, LAPS, 14-day compliance validity, cleanup and Autopatch read as recommendations; panel and table headers relabeled (slides, notes, narration)
-b06-data-platform-technical — disabling and renaming sa reads as the workbook's recommendation (notes)
-b07-pki-executive — self-hosted Certificate Manager, high-affinity CBA and the lifecycle platform read as recommendations (notes and narration)
-b07-pki-technical — slide 14 title becomes "The deployment-model decision, and the recommendation"; Tier 0 CAs, FIPS, TPM keys, server TLS, SCEP and high affinity read as recommendations (slides, notes, narration)
 b08-ddi — DNSSEC position reads as the workbook's recommendation (notes)
 b08-ddi-executive — DNSSEC panel title and position, and the three change classes, read as recommendations (slide, notes, narration)
 b08-ddi-technical — "Program's position" panels and "Settled as" column become "Recommended"; zone-signing keys read as a recommendation (slides, notes, narration)
