@@ -66,7 +66,7 @@ This crosswalk is the reference you'll come back to, the store table seen by obj
 
 ## Slide 17 — PIV: the certificate binding is an attribute
 
-PIV sign-in is attribute-driven too, which is easy to miss. Entra ID finds the user by matching a field on the certificate to a field on the account. Some matches are low affinity, like the name on the card, and some are high, tied to one specific certificate. Two highpoints. Certificate-based sign-in is only as strong as the weakest binding you allow, and the program's position is high affinity in production. But switch the whole tenant to high before every account's value is right, and you lock people out. Pilot it first. So where does that value come from?
+PIV sign-in is attribute-driven too, which is easy to miss. Entra ID finds the user by matching a field on the certificate to a field on the account. Some matches are low affinity, like the name on the card, and some are high, tied to one specific certificate. Two highpoints. Certificate-based sign-in is only as strong as the weakest binding you allow, and the workbook recommends high affinity in production. But switch the whole tenant to high before every account's value is right, and you lock people out. Pilot it first. So where does that value come from?
 
 ## Slide 18 — certificateUserIds: who writes it, and the open pilot
 
