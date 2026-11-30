@@ -270,16 +270,16 @@ New-ADGroup -Name "<hosts-group>" -SamAccountName "<hosts-group>" -GroupScope Do
 Add-ADGroupMember -Identity "<hosts-group>" -Members "<host>$"
 ```
 
-For a workload that holds an SPN, create the gMSA with AES only, which the overview says to always configure for managed service accounts:[^sam-gmsa-overview]
+For a workload that holds an SPN, create the gMSA in `<service-account-ou>` (`-Path`; without it, the cmdlet uses the Managed Service Accounts container[^sam-new-adsa]), with the 30-day interval stated, since it can't be changed later, and AES only, which the overview says to always configure for managed service accounts:[^sam-gmsa-overview]
 
 ```powershell
-New-ADServiceAccount -Name <gmsa-name> -DNSHostName <gmsa-name>.<domain-fqdn> -PrincipalsAllowedToRetrieveManagedPassword <hosts-group> -KerberosEncryptionType AES256
+New-ADServiceAccount -Name <gmsa-name> -DNSHostName <gmsa-name>.<domain-fqdn> -Path "<service-account-ou>" -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword <hosts-group> -KerberosEncryptionType AES256
 ```
 
 For a workload that holds no SPN, the workbook recommends Learn's outbound-only variant as the default, which restricts the gMSA to outbound authentication (here with the default 30 days, stated); record the choice in `kerberos-replatform.csv`. The workbook recommends it because it removes inbound authentication a no-SPN service doesn't need ([WD-154](../../about/decision-register.md#wd-154)); a no-SPN gMSA created without the restriction needs a recorded reason, such as a service that something authenticates to without an SPN of its own:[^sam-gmsa-manage]
 
 ```powershell
-New-ADServiceAccount -Name <gmsa-name> -DNSHostName <gmsa-name>.<domain-fqdn> -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword <hosts-group> -KerberosEncryptionType AES256
+New-ADServiceAccount -Name <gmsa-name> -DNSHostName <gmsa-name>.<domain-fqdn> -Path "<service-account-ou>" -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword <hosts-group> -KerberosEncryptionType AES256
 ```
 
 Read it back:[^sam-gmsa-manage]

@@ -319,14 +319,15 @@ So until it's tested in a sandbox, rely on the form's rules (D1) and Chapter 12'
 
 ### D5. The create, and SailPoint's alternative
 
-In the workbook's recommended design, the pipeline creates the gMSA after approval and the change record ([WD-163](../../about/decision-register.md#wd-163)). The Learn commands it runs, on a domain controller or a host with the AD module, as an account delegated to create `msDS-GroupManagedServiceAccount` objects (Account Operators can't by default):[^vs-gmsa-manage]
+In the workbook's recommended design, the pipeline creates the gMSA after approval and the change record ([WD-163](../../about/decision-register.md#wd-163)). It runs Learn's commands with the standard's settings, on a domain controller or a host with the AD module, as an account delegated to create `msDS-GroupManagedServiceAccount` objects (Account Operators can't by default).[^vs-gmsa-manage] The forest needs its KDS root key first, once, and up to 10 hours for it to replicate ([set it up once](msa-request-pack.md#msa-standard-setup)). For an account with no SPN, the create is the standard's [new gMSA for a new workload](msa-request-pack.md#msa-standard-new-gmsa), step 2, with the placeholders of the [service accounts guide](service-account-migration.md#placeholders):
 
 ```powershell
-# Once per forest: the KDS root key; wait for replication (up to 10 hours) and event 4004
-Add-KdsRootKey -EffectiveImmediately
-New-ADServiceAccount -Name <gMSAName> -DNSHostName <gMSAName>.<domain> -PrincipalsAllowedToRetrieveManagedPassword <HostGroup>
-Test-ADServiceAccount -Identity <gMSAName>   # on each host, after Install-ADServiceAccount
+New-ADGroup -Name "DL-gMSA-<app>-Hosts" -SamAccountName "DL-gMSA-<app>-Hosts" -GroupScope DomainLocal -Path "<retriever-group-ou>"
+Add-ADGroupMember -Identity "DL-gMSA-<app>-Hosts" -Members "<host>$"
+New-ADServiceAccount -Name gmsa-<app> -DNSHostName gmsa-<app>.<domain-fqdn> -Path "<service-account-ou>" -RestrictToOutboundAuthenticationOnly -ManagedPasswordIntervalInDays 30 -PrincipalsAllowedToRetrieveManagedPassword "DL-gMSA-<app>-Hosts" -KerberosEncryptionType AES256
 ```
+
+Then, on each host, `Install-ADServiceAccount` and `Test-ADServiceAccount`, which returns `True`. An account that needs an SPN drops `-RestrictToOutboundAuthenticationOnly` and registers the SPN after approval ([the standard's settings](msa-request-pack.md#msa-standard-settings)).
 
 The name must be unique in the forest and should be 15 characters or fewer; the password interval can be set only at creation.[^vs-gmsa-manage][^vs-new-adsa] Learn's pages for these steps have no screenshots.
 

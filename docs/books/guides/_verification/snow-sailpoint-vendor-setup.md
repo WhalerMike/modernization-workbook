@@ -45,3 +45,7 @@ New page, November 28, 2026. Mike asked: "For the ServiceNow and Sailpoint tasks
 | VS-20 | SailPoint's AD connector creates `msDS-GroupManagedServiceAccount` objects | D5 | supported by the source | SailPoint, AD provisioning and machine account attributes |
 
 Not run: there's no test tenant. Every step is from the vendor pages, read November 28, 2026.
+
+## Revision 2026-11-30 — D5's create follows the standard
+
+The new gMSA command test (`scripts/tests/test_gmsa_commands.py`) found D5's `New-ADServiceAccount` without the standard's OU, AES256 and 30-day interval: it was Learn's minimal form, with its own placeholder names, though the text says the pipeline runs it. D5 now shows the standard's create for an account with no SPN, with the service accounts guide's placeholders, and links the one-time KDS setup instead of repeating `Add-KdsRootKey`. Claim VS-19 (Account Operators and the 10-hour wait) is unchanged.
