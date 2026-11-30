@@ -96,7 +96,7 @@ topics:
               note: Start here. Who does what, the settings, and the steps from request to retirement.
             - page: docs/books/guides/msa-request-pack.md#msa-standard
               label: "The Managed Service Account Standard"
-              note: The standard in full, with the rules in force in one table, how SailPoint and ServiceNow enforce them, and the request forms.
+              note: The standard in full, with the workbook's recommended rules in one table, how SailPoint and ServiceNow enforce them, and the request forms.
             - page: docs/project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md
               note: The kit's code that runs the standard's checks, for developers.
             - page: docs/books/guides/snow-sailpoint-vendor-setup.md#part-d
@@ -131,7 +131,7 @@ topics:
         - page: docs/books/guides/non-person-identity-zero-trust-sase.md
           note: What keeping a service account costs in Zero Trust and SASE terms, against moving the workload to a Microsoft Entra workload identity, including AWS GovCloud (US) and Oracle Cloud.
         - page: docs/books/guides/msa-request-pack.md
-          note: The standard every gMSA and dMSA follows from request to retirement, with the rules in force in one table, and the forms, CSV template and checker for requesting one.
+          note: The workbook's recommended standard for every gMSA and dMSA, from request to retirement, with the workbook's recommended rules in one table, and the forms, CSV template and checker for requesting one.
       evidence:
         - page: docs/books/guides/non-person-identity-implementation.md#evidence
           note: The evidence each gate keeps for the ISSO.

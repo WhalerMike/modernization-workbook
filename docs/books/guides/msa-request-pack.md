@@ -1,7 +1,7 @@
 ---
 title: "The Managed Service Account Standard"
-subtitle: "How every gMSA and dMSA is requested, approved, created, watched, attested and retired, with the forms, the CSV template and the checker an owner uses to ask for one, and the tags every account carries for its move to Microsoft Entra"
-description: "The managed service account standard (who does what, its settings in one table of the rules in force, how SailPoint and ServiceNow enforce it, the one-time setup, the steps S1 to S12 and a new gMSA for a new workload) and its request pack: seven Word forms (new account, migration, owner change, retirement, the SailPoint approver checklist, the ServiceNow change template and a change to an existing account), a CSV template with twelve fictional worked examples, Test-MsaRequest.ps1, which runs Chapter 12's request check before submission and writes each account's AD description tags and the Entra tags it will carry, and Get-MsaNameSuggestion.ps1, which builds every name the standard sets from a system's fields. Download it at work; nothing comes back."
+subtitle: "How the workbook recommends every gMSA and dMSA be requested, approved, created, watched, attested and retired, with the forms, the CSV template and the checker an owner uses to ask for one, and the tags every account carries for its move to Microsoft Entra"
+description: "The managed service account standard (who does what, its settings in one table of the workbook's recommended rules, how SailPoint and ServiceNow enforce it, the one-time setup, the steps S1 to S12 and a new gMSA for a new workload) and its request pack: seven Word forms (new account, migration, owner change, retirement, the SailPoint approver checklist, the ServiceNow change template and a change to an existing account), a CSV template with twelve fictional worked examples, Test-MsaRequest.ps1, which runs Chapter 12's request check before submission and writes each account's AD description tags and the Entra tags it will carry, and Get-MsaNameSuggestion.ps1, which builds every name the standard sets from a system's fields. Download it at work; nothing comes back."
 doc-type: workbook-guide
 audience: [Technical, Customer]
 family: guides
@@ -22,7 +22,7 @@ last-reviewed: 2026-11-29
 
 ::: {.callout-note}
 ## In this guide
-First the standard every managed service account follows from request to retirement: who does what, the settings as one table of the rules in force, how SailPoint and ServiceNow enforce them, the one-time setup in a forest, the steps S1 to S12, and a new gMSA for a new workload. Then the request pack that puts it to work: what the pack holds and the one-way split between this public workbook and your agency. Which form to use when, how a request moves through SailPoint and ServiceNow, and who runs each kind of change. How to fill in and check the CSV. The tags every account carries, in AD now and in Entra later, and how its name lines up with Entra's. How the name suggester builds the names, and how SailPoint's form and workflow can call the same rules. Then how to use Copilot, and what couldn't be verified.
+First the workbook's recommended standard for every managed service account, from request to retirement: who does what, the settings as one table of the workbook's recommended rules, how SailPoint and ServiceNow enforce them, the one-time setup in a forest, the steps S1 to S12, and a new gMSA for a new workload. Then the request pack that puts it to work: what the pack holds and the one-way split between this public workbook and your agency. Which form to use when, how a request moves through SailPoint and ServiceNow, and who runs each kind of change. How to fill in and check the CSV. The tags every account carries, in AD now and in Entra later, and how its name lines up with Entra's. How the name suggester builds the names, and how SailPoint's form and workflow can call the same rules. Then how to use Copilot, and what couldn't be verified.
 :::
 
 ::: {.callout-important}
@@ -36,7 +36,7 @@ Each section below starts with its status. **Workbook recommendation**: what the
 
 ## The managed service account standard {#msa-standard}
 
-**Status: workbook standard** ([WD-159 to WD-189](../../about/decision-register.md#wd-159)). The commands use the service accounts guide's placeholders, such as `<service-account-ou>` and `<tier0-service-account-ou>`: [replace them once, everywhere](service-account-migration.md#placeholders).
+**Status: workbook recommendation** ([WD-159 to WD-189](../../about/decision-register.md#wd-159)). The commands use the service accounts guide's placeholders, such as `<service-account-ou>` and `<tier0-service-account-ou>`: [replace them once, everywhere](service-account-migration.md#placeholders).
 
 The migrations below move one account. This section is the standard every managed service account follows from request to retirement, so that each one is asked for, approved, created, watched, attested and retired the same way, with the same evidence. It's the workbook's recommended standard *(design guidance)*, with the reasons and options for each rule in [WD-159 to WD-170](../../about/decision-register.md#wd-159). An agency adopts it, or changes it, as its own; the request pack's [decision papers](#decision-paper) put its main settings to the agency's working group. The products' facts are footnoted. The scripted version is the Non-Person Identity developer workbook's [Chapter 12](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md), with [Chapter 06](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md)'s write path. *Managed service account* here means a group managed service account (gMSA) or a Windows Server 2025 delegated managed service account (dMSA). Microsoft also writes "MSA" for the older standalone managed service account; this workbook calls that an *sMSA*, and the [decision path](service-account-migration.md#decision-path) replaces one with a gMSA.
 
@@ -78,7 +78,7 @@ A gMSA or dMSA is never onboarded in CyberArk; [CyberArk across the migration](s
 
 ### The standard's settings {#msa-standard-settings}
 
-This is the one table of the rules in force, with every amendment folded in: where a later decision changed an earlier one, the row says what holds now and cites both. The [decision register](../../about/decision-register.md#wd-159) keeps each decision's history, options and reasons.
+This is the one table of the workbook's recommended rules as they stand now, with every amendment folded in: where a later decision changed an earlier one, the row gives the current recommendation and cites both. They are recommendations to an agency, which adopts or changes each one as its own. The [decision register](../../about/decision-register.md#wd-159) keeps each decision's history, options and reasons.
 
 | Setting | The standard | Source |
 |---|---|---|
