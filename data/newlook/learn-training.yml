@@ -105,7 +105,7 @@ topics:
       title: "Microsoft Certified: Azure Security Engineer Associate"
       url: https://learn.microsoft.com/credentials/certifications/azure-security-engineer/
       level: Intermediate
-  DNS and DDI:
+  "DNS, DHCP and IPAM":
     - uid: learn.wwl.implement-windows-server-dns
       kind: Module
       title: "Implement Windows Server DNS"
@@ -200,7 +200,7 @@ topics:
       title: "Microsoft Applied Skills: Implement information protection and data loss prevention by using Microsoft Purview"
       url: https://learn.microsoft.com/credentials/applied-skills/implement-information-protection-and-data-loss-prevention-by-using-microsoft-purview/
       level: Intermediate
-  Cloud provider notices:
+  Provider notices:
     - uid: learn.intro-to-azure-service-health
       kind: Module
       title: "Intro to Azure Service Health"

@@ -40,6 +40,8 @@ function Meta(meta)
   ctx = load_context()
   if ctx == nil or ctx["label"] == nil then return nil end
   local label = ctx["label"]
+  -- A page that sets its own eyebrow (the home page) keeps it.
+  if meta["nl-keep-eyebrow"] then return nil end
   local current = meta["fmw-eyebrow"] and stringify(meta["fmw-eyebrow"]) or ""
   -- The site name is in the navbar; the label takes its place.
   current = current:gsub("^Federal Modernization Workbook · ", "")

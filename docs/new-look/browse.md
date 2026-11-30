@@ -1,10 +1,8 @@
 ---
 title: "Browse the workbook"
 subtitle: "Every learning path, implementation guide, developer workbook, book, lab set and video series, with filters"
-description: "New Look preview: a catalog of the Federal Modernization Workbook. Filter learning paths, implementation guides, developer workbooks, books, labs and video series by type, role, topic, level and review status, search them, and share a filtered view by its address."
+description: "A catalog of the Federal Modernization Workbook. Filter learning paths, implementation guides, developer workbooks, books, labs and video series by type, role, topic, level and review status, search them, and share a filtered view by its address."
 doc-type: section-landing
-research-status: draft
-review-status: pending
 page-layout: full
 toc: false
 css: new-look.css
@@ -40,6 +38,7 @@ hide-description: true
         </select>
       </div>
     </div>
+    <p class="nl-stats">Each card is a whole learning path, guide, workbook, book, lab set or video series, and every count here counts cards. A <a href="../topics/index.html">topic page</a> lists every page on its subject.</p>
     <div class="nl-summary">
       <p class="nl-count" id="nl-count" role="status" aria-live="polite">Loading the catalog…</p>
       <ul class="nl-active" id="nl-active" aria-label="Active filters"></ul>

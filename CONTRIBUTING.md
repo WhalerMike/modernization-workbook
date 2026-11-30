@@ -122,6 +122,10 @@ python scripts/run_example_tests.py privileged-access   # one kit's suites (need
 
 Locally the changed files include uncommitted edits to tracked files (`--committed-only` leaves them out; `--include-untracked` adds new files). `--files a.md b.svg` (or `--files @list.txt`) plans for a given file list, `--max-pages N` moves the FULL threshold, and `--skip-docx` drops the slow per-page DOCX render from a local FULL run. A CHANGED run renders into `_site/` and puts back the books table that the pre-render step rewrites, so it leaves no edits behind. Run `git fetch origin main` first so the comparison is against the current `main`.
 
+### How the site is published
+
+The deploy workflow (`.github/workflows/quarto-pages.yml`) builds the same pages twice, in parallel. The site root serves the current design, built by `python scripts/newlook/render.py` (`newlook/_quarto-newlook.yml`); its home page is `docs/new-look/index.md`. The previous design (`_quarto.yml` with the `_quarto-classic.yml` profile, home page `index.qmd`) is kept under `/classic/` for comparison, and the pull-request check above renders pages in that design. `scripts/newlook/assemble.py` puts the two together, keeps every download and Word file at the root, forwards the old `/new-look/` preview addresses to the root, and fails the deploy if an address the site served before no longer resolves; the run's summary lists every address that changed. To see a page in the current design locally, run `python scripts/newlook/render.py docs/new-look` (or another page or folder) after `python scripts/command_reference.py` and `python scripts/generate_workbook_map.py`; the output is in `_site-newlook/`.
+
 ## Help for example commands
 
 Every command in `examples/` needs help, because the [Command Reference](docs/reference/commands.md) is built from it on every deploy:

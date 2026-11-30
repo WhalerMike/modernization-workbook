@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-"""Post-render step for the New Look build (scripts/newlook/render.py).
+"""Post-render step for the site's build (scripts/newlook/render.py).
 
-- Writes the New Look's index.html, which forwards to its home page,
-  docs/new-look/index.html (the current site's home page isn't rendered).
-- Points links to files only the current site publishes at the current site.
-  The deploy workflow builds the Word editions, kit zips and other downloads
-  into the current site's downloads/ folder, after the render, so a page's
-  relative link to them (../../downloads/x.zip) would miss under /new-look/.
-  Any relative link or source to a file that isn't a page and isn't in the
-  New Look's output becomes an absolute link to the current site.
+- Publishes the home page at the site root. The home page's source is
+  docs/new-look/index.md (index.qmd is the previous design's home and isn't
+  rendered here), so its rendered page is copied to index.html with every
+  relative link and source rebased from docs/new-look/ to the root.
+- Turns docs/new-look/index.html into a page that forwards to the root, so the
+  old address keeps working, and points links to it at the root instead.
+- Puts the root, not docs/new-look/index.html, in sitemap.xml.
+
+Links to files this build doesn't produce (the Word editions, kit zips and other
+downloads, which the deploy workflow builds into the site's downloads/ folder
+after the render) stay relative: scripts/newlook/assemble.py puts those files
+at the same paths at the site root, so the links resolve there.
 
 Runs as a Quarto post-render script; by hand: python scripts/newlook/postrender.py [--out _site-newlook]
 """
@@ -22,62 +26,113 @@ import re
 import sys
 from pathlib import Path
 
-CLASSIC_URL = "https://whalermike.github.io/modernization-workbook/"
-HOME = "docs/new-look/index.html"
-ATTR = re.compile(r'(\s(?:href|src)=")([^"#?:]+)((?:[?#][^"]*)?")')
+SITE_URL = "https://whalermike.github.io/modernization-workbook/"
+HOME_SRC = "docs/new-look/index.html"
+# Marks the forwarding page this script writes, so a later run doesn't publish it as the home page.
+STUB_MARK = "<!-- newlook postrender: forwards to the site root -->"
+ATTR = re.compile(r'(\s(?:href|src|action|poster|data-src)=")([^"#?:]*)((?:[?#][^"]*)?")')
+OFFSET = re.compile(r'(<meta name="quarto:offset" content=")([^"]*)(")')
 
-INDEX = """<!DOCTYPE html>
+STUB = """<!DOCTYPE html>
+{mark}
 <html lang="en"><head><meta charset="utf-8">
-<title>Federal Modernization Workbook (New Look preview)</title>
+<title>Federal Modernization Workbook</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{url}">
 <meta http-equiv="refresh" content="0; url={home}">
-<link rel="canonical" href="{home}">
-</head><body><p>The New Look preview's home page is <a href="{home}">here</a>.</p></body></html>
+<script>window.location.replace({home!r} + window.location.search + window.location.hash);</script>
+</head><body><p>The home page is at <a href="{home}">{url}</a>.</p></body></html>
 """
 
 
-def fix_links(html: str, page: str, out: Path) -> tuple[str, int]:
-    """Rewrite relative links to missing non-page files; page is the file's path under out."""
-    base = posixpath.dirname(page)
-    n = 0
+def rebase(html: str, src_dir: str, dst_dir: str = "") -> str:
+    """Rewrite a page's relative links and sources as seen from dst_dir instead of src_dir."""
 
     def sub(m: re.Match) -> str:
-        nonlocal n
         url = m.group(2)
-        if url.startswith(("/", "data:", "mailto:")) or url.endswith((".html", "/")) or not url.strip():
+        if not url or url.startswith(("/", "data:", "mailto:", "javascript:")):
             return m.group(0)
-        target = posixpath.normpath(posixpath.join(base, url))
-        if target.startswith("..") or (out / target).exists():
+        target = posixpath.normpath(posixpath.join(src_dir, url))
+        if target.startswith(".."):
             return m.group(0)
-        n += 1
-        return m.group(1) + CLASSIC_URL + target + m.group(3)
+        new = posixpath.relpath(target, dst_dir or ".")
+        if url.endswith("/") and not new.endswith("/"):
+            new += "/"
+        return m.group(1) + new + m.group(3)
 
-    return ATTR.sub(sub, html), n
+    html = ATTR.sub(sub, html)
+    depth = len([p for p in dst_dir.split("/") if p])
+    return OFFSET.sub(lambda m: m.group(1) + ("../" * depth or "./") + m.group(3), html)
+
+
+def retarget_home(html: str, page: str) -> str:
+    """Point a page's links to docs/new-look/index.html at the site root's index.html."""
+    base = posixpath.dirname(page)
+
+    def sub(m: re.Match) -> str:
+        url = m.group(2)
+        if not url or url.startswith(("/", "data:", "mailto:")):
+            return m.group(0)
+        if posixpath.normpath(posixpath.join(base, url)) != HOME_SRC:
+            return m.group(0)
+        return m.group(1) + posixpath.relpath("index.html", base or ".") + m.group(3)
+
+    return ATTR.sub(sub, html)
+
+
+def publish_home(out: Path) -> bool:
+    """Copy the rendered home page to index.html and leave a forwarding page in its place."""
+    src = out / HOME_SRC
+    if not src.exists():
+        return False
+    text = src.read_text(encoding="utf-8")
+    if STUB_MARK in text:
+        return False
+    home = rebase(retarget_home(text, HOME_SRC), posixpath.dirname(HOME_SRC))
+    home = home.replace(SITE_URL + HOME_SRC, SITE_URL)
+    (out / "index.html").write_text(home, encoding="utf-8")
+    src.write_text(STUB.format(mark=STUB_MARK, url=SITE_URL, home="../../index.html"), encoding="utf-8")
+    return True
+
+
+def fix_sitemap(out: Path) -> bool:
+    f = out / "sitemap.xml"
+    if not f.exists():
+        return False
+    text = f.read_text(encoding="utf-8")
+    new = text.replace(f"<loc>{SITE_URL}{HOME_SRC}</loc>", f"<loc>{SITE_URL}</loc>")
+    if new != text:
+        f.write_text(new, encoding="utf-8")
+    return new != text
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    ap.add_argument("--out", help="the New Look's output folder (default: Quarto's, else _site-newlook)")
+    ap.add_argument("--out", help="the build's output folder (default: Quarto's, else _site-newlook)")
     args = ap.parse_args(argv)
     out = Path(args.out or os.environ.get("QUARTO_PROJECT_OUTPUT_DIR") or "_site-newlook")
     if not out.is_dir():
         print(f"newlook postrender: {out} not found", file=sys.stderr)
         return 1
-    (out / "index.html").write_text(INDEX.format(home=HOME), encoding="utf-8")
     listed = os.environ.get("QUARTO_PROJECT_OUTPUT_FILES")
     files = [Path(f) for f in listed.splitlines() if f.endswith(".html")] if listed else list(out.rglob("*.html"))
-    changed = links = 0
+    changed = 0
     for f in files:
         f = f if f.is_absolute() or f.exists() else out / f
         if not f.exists():
             continue
         page = f.resolve().relative_to(out.resolve()).as_posix()
+        if page in (HOME_SRC, "index.html"):
+            continue
         text = f.read_text(encoding="utf-8")
-        new, n = fix_links(text, page, out)
-        if n:
+        new = retarget_home(text, page)
+        if new != text:
             f.write_text(new, encoding="utf-8")
             changed += 1
-            links += n
-    print(f"newlook postrender: index.html written; {links} link(s) in {changed} page(s) now point to the current site")
+    home = publish_home(out)
+    sitemap = fix_sitemap(out)
+    print(f"newlook postrender: home page {'published at index.html' if home else 'unchanged'}; "
+          f"links to it pointed at the root in {changed} page(s); sitemap {'updated' if sitemap else 'unchanged'}")
     return 0
 
 

@@ -1,4 +1,4 @@
-"""Tests for the New Look build: scripts/newlook/render.py, postrender.py,
+"""Tests for the site's build: scripts/newlook/render.py, postrender.py, assemble.py,
 build_context.py and verify_learn.py.
 
     python -m unittest discover -s scripts/tests -v
@@ -15,6 +15,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "newlook"))
 
+import assemble  # noqa: E402
 import build_context as bctx  # noqa: E402
 import postrender  # noqa: E402
 import render  # noqa: E402
@@ -74,19 +75,159 @@ class Compose(unittest.TestCase):
         self.assertIn("downloads/b02-identity-bundle.docx", text)
 
 
+class Primary(unittest.TestCase):
+    """The design is the site's main build: at the root, without the preview's extras."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.cfg = render.compose(REPO)
+
+    def test_published_at_the_root(self) -> None:
+        web = self.cfg["website"]
+        self.assertEqual(web["site-url"], "https://whalermike.github.io/modernization-workbook/")
+        self.assertNotIn("preview", web["title"].lower())
+        self.assertFalse((REPO / "newlook/preview-banner.html").exists())
+        self.assertNotIn("preview-banner", yaml.safe_dump(self.cfg["format"]["html"]))
+
+    def test_no_copy_link_buttons(self) -> None:
+        self.assertNotIn("assets/copy-link.html", yaml.safe_dump(self.cfg["format"]["html"]))
+
+    def test_footer_links_about_and_previous_design(self) -> None:
+        right = self.cfg["website"]["page-footer"]["right"]
+        hrefs = [i.get("href") for i in right]
+        self.assertIn("docs/new-look/about.md", hrefs)
+        self.assertIn("https://whalermike.github.io/modernization-workbook/classic/", hrefs)
+
+    def test_classic_profile(self) -> None:
+        prof = yaml.safe_load((REPO / "_quarto-classic.yml").read_text(encoding="utf-8"))
+        self.assertEqual(prof["website"]["site-url"], "https://whalermike.github.io/modernization-workbook/classic/")
+        banner = prof["format"]["html"]["include-before-body"][0]["file"]
+        text = (REPO / banner).read_text(encoding="utf-8")
+        self.assertIn("You're viewing the previous design.", text)
+        self.assertIn("Go to the current site", text)
+
+    def test_home_page_is_clean(self) -> None:
+        text = (REPO / "docs/new-look/index.md").read_text(encoding="utf-8")
+        for gone in ("research-status", "review-status", "what-differs", "What differs", "nl-types", "nl-chips", "Copy link"):
+            self.assertNotIn(gone, text)
+        for way in ("I have a problem", "I have a role", "I want to learn"):
+            self.assertIn(way, text)
+
+    def test_three_or_four_featured_paths(self) -> None:
+        site = bctx.Site(REPO)
+        featured = [i for i in site.catalog["items"] if i["type"] == "Learning path" and i["featured"]]
+        self.assertIn(len(featured), (3, 4))
+        paths = sum(1 for i in site.catalog["items"] if i["type"] == "Learning path")
+        self.assertIn(f"All {paths} learning paths", bctx.path_cards(site))
+
+    def test_every_topic_hub_is_on_the_home_page(self) -> None:
+        hubs = yaml.safe_load((REPO / "data/topics.yml").read_text(encoding="utf-8"))["topics"]
+        cards = bctx.topic_cards(REPO)
+        for t in hubs:
+            self.assertIn(f'../topics/{t["id"]}.html', cards)
+
+    def test_a_role_without_paths_gets_its_start_links(self) -> None:
+        tiles = bctx.role_tiles(bctx.Site(REPO))
+        self.assertNotIn("0 learning paths", tiles)
+        self.assertIn("../start-here.html", tiles)
+
+
 class PostRender(unittest.TestCase):
-    def test_missing_files_point_to_the_current_site(self) -> None:
+    def test_rebase_to_the_root(self) -> None:
+        page = ('<meta name="quarto:offset" content="../../"><a href="browse.html?type=Book">b</a> '
+                '<form action="search.html"></form> <script src="../../site_libs/x.js"></script> '
+                '<a href="../topics/pki.html#gates">t</a> <a href="#topics">here</a> <a href="https://example.org/a">e</a>')
+        new = postrender.rebase(page, "docs/new-look")
+        self.assertIn('content="./"', new)
+        self.assertIn('href="docs/new-look/browse.html?type=Book"', new)
+        self.assertIn('action="docs/new-look/search.html"', new)
+        self.assertIn('src="site_libs/x.js"', new)
+        self.assertIn('href="docs/topics/pki.html#gates"', new)
+        self.assertIn('href="#topics"', new)
+        self.assertIn('href="https://example.org/a"', new)
+
+    def test_publish_home_and_forward(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
+            (out / "docs/new-look").mkdir(parents=True)
+            (out / "docs/new-look/index.html").write_text('<a href="browse.html">b</a>', encoding="utf-8")
             (out / "docs/books").mkdir(parents=True)
-            (out / "docs/books/x.png").write_text("png")
-            page = ('<a href="../../downloads/kit.zip">zip</a> <img src="x.png"> '
-                    '<a href="other.html">page</a> <a href="https://example.org/a">ext</a> <a href="#top">top</a>')
-            new, n = postrender.fix_links(page, "docs/books/a.html", out)
-        self.assertEqual(n, 1)
-        self.assertIn('href="https://whalermike.github.io/modernization-workbook/downloads/kit.zip"', new)
-        self.assertIn('src="x.png"', new)
-        self.assertIn('href="other.html"', new)
+            (out / "docs/books/a.html").write_text('<a href="../new-look/index.html#paths">home</a> '
+                                                    '<a href="../../downloads/kit.zip">zip</a>', encoding="utf-8")
+            self.assertEqual(postrender.main(["--out", str(out)]), 0)
+            self.assertIn('href="docs/new-look/browse.html"', (out / "index.html").read_text(encoding="utf-8"))
+            stub = (out / "docs/new-look/index.html").read_text(encoding="utf-8")
+            self.assertIn("../../index.html", stub)
+            page = (out / "docs/books/a.html").read_text(encoding="utf-8")
+            self.assertIn('href="../../index.html#paths"', page)
+            # Downloads stay relative: the assembled site has them at the root.
+            self.assertIn('href="../../downloads/kit.zip"', page)
+            # A second run doesn't publish the forwarding page as the home page.
+            postrender.main(["--out", str(out)])
+            self.assertIn("browse.html", (out / "index.html").read_text(encoding="utf-8"))
+
+
+class Assemble(unittest.TestCase):
+    def build(self, root: Path, files: dict[str, str]) -> None:
+        for rel, text in files.items():
+            (root / rel).parent.mkdir(parents=True, exist_ok=True)
+            (root / rel).write_text(text, encoding="utf-8")
+
+    def test_assemble_keeps_every_address(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            classic, newlook, out = tmp / "classic", tmp / "newlook", tmp / "out"
+            self.build(classic, {
+                "index.html": "classic home",
+                "docs/books/a.html": '<img src="../images/x.png"> <a href="../../downloads/kit.zip">zip</a> '
+                                     '<a href="b.html">b</a> <link href="../../site_libs/s.css">',
+                "docs/books/b.html": "b", "docs/images/x.png": "png", "downloads/kit.zip": "zip",
+                "docs/books/a.docx": "docx", "site_libs/s.css": "css", "pagefind/pagefind-entry.json": "{}",
+                "old.html": "redirect stub", "llms.txt": "llms",
+            })
+            self.build(newlook, {
+                "index.html": "new home", "docs/books/a.html": "new a", "docs/books/b.html": "new b",
+                "docs/new-look/index.html": "stub", "docs/new-look/browse.html": "browse",
+                "docs/new-look/catalog.json": "{}", "docs/images/x.png": "png", "site_libs/s.css": "css",
+                "pagefind/pagefind-entry.json": "{\"new\": 1}", "old.html": "redirect stub",
+            })
+            result = assemble.assemble(classic, newlook, out)
+            d = assemble.diff(classic, newlook, out)
+            self.assertTrue(d["ok"], d)
+            self.assertEqual((out / "index.html").read_text(encoding="utf-8"), "new home")
+            for rel in ("downloads/kit.zip", "docs/books/a.docx", "llms.txt"):
+                self.assertTrue((out / rel).exists(), rel)
+            self.assertIn("new", (out / "pagefind/pagefind-entry.json").read_text(encoding="utf-8"))
+            # classic/: pages and styles kept; images and downloads point at the root's copy.
+            a = (out / "classic/docs/books/a.html").read_text(encoding="utf-8")
+            self.assertIn('src="../../../docs/images/x.png"', a)
+            self.assertIn('href="../../../downloads/kit.zip"', a)
+            self.assertIn('href="b.html"', a)
+            self.assertIn('href="../../site_libs/s.css"', a)
+            self.assertFalse((out / "classic/downloads/kit.zip").exists())
+            self.assertTrue((out / "classic/pagefind/pagefind-entry.json").exists())
+            # new-look/: every page forwards to the root.
+            fwd = (out / "new-look/docs/new-look/browse.html").read_text(encoding="utf-8")
+            self.assertIn("../../../docs/new-look/browse.html", fwd)
+            self.assertIn("../../../index.html", (out / "new-look/docs/new-look/index.html").read_text(encoding="utf-8"))
+            self.assertIn("new-look/docs/new-look/catalog.json", d["preview_files_dropped"])
+            self.assertIn("new-look/index.html", result["forwarded"])
+
+    def test_a_lost_address_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            classic, newlook, out = tmp / "classic", tmp / "newlook", tmp / "out"
+            self.build(classic, {"index.html": "c", "pagefind/fragment/old.pf": "x", "feed.xml": "x"})
+            self.build(newlook, {"index.html": "n", "docs/new-look/b.html": "b"})
+            assemble.assemble(classic, newlook, out)
+            (out / "feed.xml").unlink()
+            (out / "new-look/docs/new-look/b.html").unlink()
+            d = assemble.diff(classic, newlook, out)
+            self.assertFalse(d["ok"])
+            self.assertEqual(d["root_missing"], ["feed.xml"])
+            self.assertEqual(d["preview_pages_missing"], ["new-look/docs/new-look/b.html"])
+            # The old search index's pieces are replaced, not lost.
+            self.assertEqual(d["index_replaced"], ["pagefind/fragment/old.pf"])
 
 
 class Context(unittest.TestCase):

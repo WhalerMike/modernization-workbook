@@ -1,5 +1,5 @@
-/* New Look preview (docs/new-look/ only). Loaded by those two pages' front
-   matter, so nothing here reaches any other page. A catalog layout (filter
+/* The home page, Browse and Search (docs/new-look/ only). Loaded by those pages'
+   front matter, so nothing here reaches any other page. A catalog layout (filter
    rail, card grid, type labels, counts) in the workbook's own colors and fonts
    (assets/fmw-theme.scss). */
 
@@ -37,16 +37,41 @@ body.quarto-dark.fmw-new-look {
 .fmw-new-look main.content { max-width: 1280px; margin-left: auto; margin-right: auto; }
 .fmw-new-look .nl-page { color: var(--nl-ink); }
 .fmw-new-look .nl-page ul { list-style: none; margin: 0; padding: 0; }
-.fmw-new-look .nl-preview { max-width: 60rem; }
 
 /* ------------------------------------------------------------ home */
 
-/* The current home's pitch and main buttons (_intro.md), and its verification band (_checked.md). */
-.nl-intro { margin: .25rem 0 1.5rem; }
-.nl-intro-title { font-family: "DM Serif Display", Georgia, serif; font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.15; color: var(--nl-navy); margin: 0 0 .6rem; }
-.nl-intro-title em { color: var(--nl-teal-text); }
-.nl-intro-sub { font-size: 1.05rem; max-width: 46rem; margin: 0 0 1rem; }
-.nl-intro-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+/* The three ways in, under the search box (docs/new-look/index.md). */
+.nl-home { margin: .25rem 0 1rem; }
+.nl-home .nl-hero-search { margin: 0 auto 1.25rem; }
+.nl-start { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.nl-start-card {
+  position: relative; background: var(--nl-paper); border: 1px solid var(--nl-line);
+  border-top: 4px solid var(--nl-teal); border-radius: 8px; padding: 1rem 1.1rem; box-shadow: var(--nl-shadow);
+}
+.nl-start-card:hover { border-color: var(--nl-teal); }
+.nl-start-card p { margin: 0; font-size: .95rem; }
+.nl-start-card .nl-start-title { font-family: "DM Serif Display", Georgia, serif; font-size: 1.4rem; line-height: 1.2; margin: 0 0 .4rem !important; }
+.nl-start-title a { color: var(--nl-navy); text-decoration: none; }
+.nl-start-title a::after { content: ""; position: absolute; inset: 0; }
+.nl-start-title a:hover, .nl-start-title a:focus-visible { text-decoration: underline; }
+
+/* The topic hubs, by group (_topics.md). */
+.nl-topic-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem 1.5rem; }
+.nl-group-title { font-family: "IBM Plex Mono", monospace; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--nl-teal-text); font-weight: 500; margin: 0 0 .35rem; border-bottom: 1px solid var(--nl-line); padding-bottom: .3rem; }
+.nl-topic-list li { display: flex; justify-content: space-between; gap: .75rem; padding: .2rem 0; font-size: .95rem; }
+.nl-topic-count { font-family: "IBM Plex Mono", monospace; font-size: .75rem; color: var(--nl-muted); white-space: nowrap; padding-top: .2rem; }
+
+/* Roles (_roles.md): nine, in rows of three; the tile opens the reading plan, and its
+   links sit above the tile's link. */
+.nl-tiles.nl-role-tiles { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
+/* The featured learning paths (_paths.md): four in a row on a wide screen. */
+.nl-grid.nl-featured { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+.nl-tile-links { font-size: .88rem; margin: 0; position: relative; z-index: 1; }
+
+/* More ways in (_more.md). */
+.nl-more-ways p { margin: 0 0 .6rem; }
+.nl-quick-label { font-weight: 600; color: var(--nl-navy); }
+
 .nl-checked { background: var(--nl-paper2); border: 1px solid var(--nl-line); border-radius: 8px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
 .nl-checked-title { font-family: "DM Serif Display", Georgia, serif; font-size: 1.45rem; color: var(--nl-navy); margin: 0 0 .4rem; }
 .nl-checked-stats { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: .75rem 1.25rem; }
@@ -109,7 +134,7 @@ a.nl-chip:hover { border-color: var(--nl-teal); color: var(--nl-teal-text); }
   color: var(--nl-teal-text); margin: 0 0 .35rem; font-weight: 500;
 }
 .nl-type-book .nl-card-type, .nl-type-companion-guide .nl-card-type { color: var(--nl-amber-text); }
-.nl-type-video-series .nl-card-type, .nl-type-lab .nl-card-type { color: var(--nl-muted); }
+.nl-type-video-series .nl-card-type, .nl-type-lab-set .nl-card-type { color: var(--nl-muted); }
 .nl-card-title { font-family: inherit; font-size: 1.05rem; font-weight: 600; line-height: 1.35; margin: 0 0 .4rem; }
 .nl-card-title a { color: var(--nl-navy); text-decoration: none; }
 .nl-card-title a::after { content: ""; position: absolute; inset: 0; }
@@ -161,6 +186,10 @@ a.nl-chip:hover { border-color: var(--nl-teal); color: var(--nl-teal-text); }
   .nl-filter-toggle { display: inline-block; justify-self: start; }
   .nl-rail { display: none; position: static; max-height: none; overflow: visible; border: 1px solid var(--nl-line); border-radius: 8px; padding: .75rem 1rem; }
   .nl-rail.nl-rail-open { display: block; }
+}
+
+@media (max-width: 767.98px) {
+  .nl-start { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 575.98px) {

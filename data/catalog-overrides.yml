@@ -33,6 +33,12 @@ roles:
     blurb: HR and contractor data, AI governance and the records behind access.
   - name: Executive
     blurb: Why modernize, what it costs, and the decisions to bring.
+    # A role with no learning path of its own starts here instead (home page role tile).
+    start:
+      - text: "Start here: the 7-minute briefing"
+        href: docs/start-here.md
+      - text: Book presentations
+        href: docs/presentations/index.md
 
 # A role named on a page (lower case) matches the first rule whose pattern it
 # contains (Python regular expressions, case-insensitive).
@@ -56,8 +62,8 @@ topics:
   - [Defender XDR, "defender"]
   - [Global Secure Access, "global secure access|internet access|private access"]
   - [Azure, "\\bazure\\b|\\barc\\b|landing zone"]
-  - [DNS and DDI, "\\bdns\\b|dhcp|ipam|\\bddi\\b|infoblox"]
-  - [Network, "sd-wan|\\bwan\\b|network & transport|network and transport"]
+  - ["DNS, DHCP and IPAM", "\\bdns\\b|dhcp|ipam|\\bddi\\b|infoblox"]
+  - [Network and SD-WAN, "sd-wan|\\bwan\\b|network & transport|network and transport"]
   - [HR-driven identity, "\\bhr\\b|hr-driven|joiner|\\bhcm\\b|lifecycle workflows"]
   - [Privileged access, "privileged|emergency access"]
   - [Non-person identity, "non-person|service account|workload identit|managed identit|agent identit|ai identity"]
@@ -65,8 +71,8 @@ topics:
   - [PKI and certificates, "\\bpki\\b|certificate"]
   - [Security operations, "security operations|\\bsoc\\b|sentinel|telemetry|hunting"]
   - [Information protection, "purview|information protection"]
-  - [Data platform, "\\bsql\\b|data platform"]
-  - [Cloud provider notices, "provider notices|service health|message center"]
+  - [Data platform and SQL Server, "\\bsql\\b|data platform"]
+  - [Provider notices, "provider notices|service health|message center"]
   - [ServiceNow and automation, "servicenow|sailpoint|ticket-to-machine|ansible|microsoft automation|graph and azure foundations"]
   - [Application modernization, "application moderni"]
   - [Compliance and authorization, "complian|fedramp|authoriz|\\brmf\\b|800-53|governance, drift"]
@@ -80,8 +86,8 @@ topic-roles:
   Defender XDR: [Security operations, Endpoint engineer]
   Global Secure Access: [Cloud and platform engineer, Identity engineer]
   Azure: [Cloud and platform engineer]
-  DNS and DDI: [Cloud and platform engineer]
-  Network: [Cloud and platform engineer]
+  "DNS, DHCP and IPAM": [Cloud and platform engineer]
+  Network and SD-WAN: [Cloud and platform engineer]
   HR-driven identity: [Identity engineer, HR and governance analyst]
   Privileged access: [Identity engineer]
   Non-person identity: [Identity engineer, Developer]
@@ -89,8 +95,8 @@ topic-roles:
   PKI and certificates: [Identity engineer]
   Security operations: [Security operations]
   Information protection: [ISSO and assessor, Program lead and service owner]
-  Data platform: [Cloud and platform engineer]
-  Cloud provider notices: [Cloud and platform engineer, Program lead and service owner]
+  Data platform and SQL Server: [Cloud and platform engineer]
+  Provider notices: [Cloud and platform engineer, Program lead and service owner]
   ServiceNow and automation: [Developer, Cloud and platform engineer]
   Application modernization: [Developer, Program lead and service owner]
   Compliance and authorization: [ISSO and assessor]
@@ -126,13 +132,18 @@ items:
   docs/books/guides/brief-chco.md: {roles: [Executive, HR and governance analyst]}
   docs/books/guides/brief-cio.md: {roles: [Executive]}
   docs/books/guides/brief-ciso.md: {roles: [Executive, ISSO and assessor]}
-  docs/books/guides/infoblox-nios-implementation.md: {topics: [DNS and DDI]}
-  docs/training/infoblox-training.md: {topics: [DNS and DDI], roles: [Cloud and platform engineer, Security operations]}
-  docs/books/guides/cisco-sdwan-implementation.md: {topics: [Network]}
+  docs/books/guides/infoblox-nios-implementation.md: {topics: ["DNS, DHCP and IPAM"]}
+  docs/training/infoblox-training.md: {topics: ["DNS, DHCP and IPAM"], roles: [Cloud and platform engineer, Security operations]}
+  docs/books/guides/cisco-sdwan-implementation.md: {topics: [Network and SD-WAN]}
   docs/books/guides/dp-consolidation.md: {add-topics: [Intune and endpoints]}
   docs/books/guides/dp-consolidation-implementation.md: {add-topics: [Intune and endpoints]}
   docs/books/guides/brief-ciso.md: {add-topics: [Compliance and authorization]}
 
-# Learning paths shown first on the New Look home page. Leave empty to show every
-# approved learning path.
-featured: []
+# The learning paths the home page features (three or four, by their catalog id).
+# Every other path is one click away, on Browse. Left empty, every approved
+# learning path is featured.
+featured:
+  - docs/training/attribute-driven-migration/index.md
+  - docs/training/non-person-identity/index.md
+  - docs/training/defender-xdr/index.md
+  - docs/training/zero-trust-assessment/index.md
