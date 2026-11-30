@@ -9,14 +9,15 @@
 intro: >-
   In the order the workbook recommends an agency take them. HR-driven identity comes first,
   because the HR record becomes the authoritative source every later access decision reads.
-  The work with federal deadlines already running comes next, then the migration itself,
+  DNS, DHCP and IPAM come second, because so much of the other work relies on that
+  infrastructure being moved and governed. The work with federal deadlines already running comes next, then the migration itself,
   then retiring Active Directory and what depended on it. An agency sets its own order; the
   dates are from <a href="../books/b14-compliance/02-the-federal-clock.html">the federal clock</a>
   and <a href="../books/b01-transformation-arc/12-migration-roadmap.html">the migration roadmap</a>.
 groups:
-  - title: "1. HR-driven identity first"
-    reason: "Roadmap Phases 0 and 1 (weeks 1 to 8). No federal date of its own; everything after it depends on it."
-    topics: [hr-driven-identity, platform-host, microsoft-automation, privileged-access, compliance-evidence]
+  - title: "1. HR-driven identity and the core infrastructure first"
+    reason: "Roadmap Phases 0 and 1 (weeks 1 to 8). No federal date of its own; everything after it depends on it, and most other work relies on DNS, DHCP and IPAM."
+    topics: [hr-driven-identity, dns-dhcp-ipam, platform-host, microsoft-automation, privileged-access, compliance-evidence]
   - title: "2. Deadlines already running"
     reason: "M-26-14 logging Level 1 by December 18, 2026 and Level 2 by February 16, 2027; BOD 26-04 by December 7, 2026; FedRAMP's Consolidated Rules from January 1, 2027; BOD 26-02 edge devices by February 5, 2027."
     topics: [defender-xdr, daily-checks-dashboard, azure-security, zero-trust-assessment, provider-notices, network-sd-wan]
@@ -25,4 +26,4 @@ groups:
     topics: [attribute-driven-migration, non-person-identity, endpoints, data-platform, global-secure-access, ticket-to-machine, help-desk-automation]
   - title: "4. Retire Active Directory and what depended on it"
     reason: "Roadmap Phases 4 and 5 (weeks 37 to 48). M-26-15: TLS 1.3 by January 2, 2030; quantum risk mitigated by December 31, 2030."
-    topics: [pki, dns-dhcp-ipam, application-modernization, information-protection]
+    topics: [pki, application-modernization, information-protection]
