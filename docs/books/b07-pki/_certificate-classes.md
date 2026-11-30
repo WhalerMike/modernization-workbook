@@ -1,0 +1,3 @@
+<!-- Included by the book chapters that map their certificates to Book 07 with a Quarto include shortcode. Edit the paragraph here, once. Its links are written relative to a chapter in docs/books/<book>/, where they resolve. -->
+
+[Book 07](../b07-pki/index.md) gives each class of certificate one issuer and one renewal engine, and makes CyberArk Certificate Manager, Self-Hosted the system of record for every certificate that Intune and the PIV system don't manage ([Chapter 04](../b07-pki/04-the-target-pki.md), [Chapter 05](../b07-pki/05-who-owns-the-certificate-estate.md)). The certificates this book's systems depend on map to it as follows; [Book 07, Appendix C](../b07-pki/appendix-c-anatomy-of-the-clm-platform.md) describes the platform itself.

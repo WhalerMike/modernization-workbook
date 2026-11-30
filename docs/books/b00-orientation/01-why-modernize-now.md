@@ -82,7 +82,7 @@ The second set of clocks is the support lifecycle of what the estate runs. After
 | Exchange Server 2016 and 2019; Office 2016 and 2019 | October 14, 2025[^c01-eos2025] | Passed |
 | SQL Server 2016; SharePoint Server 2016 and 2019 | July 14, 2026[^c01-eos2026] | Passed |
 | Windows Server 2012 and 2012 R2, Extended Security Updates Year 3 | October 13, 2026[^c01-eos2026] | Passed |
-| Windows Server 2016 | January 12, 2027[^c01-eos2027] | The workbook's planning deadline; see the standard below |
+| Windows Server 2016 | January 12, 2027[^c01-eos2027] | The date the workbook's recommended standard plans around; see below |
 | SQL Server 2017 | October 12, 2027[^c01-eos2027] | About a year away |
 | Windows Server 2019; Microsoft Identity Manager 2016 | January 9, 2029[^c01-eos2029] | Within a typical program's horizon |
 
@@ -94,7 +94,7 @@ A vendor date is not a federal mandate on its own, but the two connect. BOD 26-0
 
 This workbook plans on Windows Server 2016 being gone from production by its January 12, 2027 end of support, with Windows Server 2019 as the minimum. Any 2016 server that remains is an exception, with Extended Security Updates through Azure Arc, a signed risk acceptance and a retirement date.
 
-This is the workbook's planning standard. It isn't a federal requirement, and it isn't a count of where agencies stand. An agency that still runs 2016 servers on that date can use everything here, and handles each of those servers as an exception.
+This is the workbook's recommended standard, a planning assumption that each agency adopts or changes as its own. It isn't a federal requirement, and it isn't a count of where agencies stand. An agency that still runs 2016 servers on that date can use everything here, and handles each of those servers as an exception.
 
 Microsoft doesn't offer the exception path as a way to stay. It calls Extended Security Updates a "last resort" and "a temporary bridge."[^c01-esu-faq] They deliver Critical and Important security updates for up to three years, through 2030, and they don't extend the product's lifecycle or add general technical support.[^c01-esu-faq][^c01-arc-esu] Enrollment through Azure Arc has been open since August 3, 2026, and billing begins January 13, 2027.[^c01-arc-esu] [Book 05, Chapter 09](../b05-devices/09-servers-under-azure-arc.md#extended-security-updates) covers the enrollment.
 

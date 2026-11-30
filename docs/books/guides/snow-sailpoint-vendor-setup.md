@@ -329,7 +329,7 @@ New-ADServiceAccount -Name gmsa-<app> -DNSHostName gmsa-<app>.<domain-fqdn> -Pat
 
 Then, on each host, `Install-ADServiceAccount` and `Test-ADServiceAccount`, which returns `True`. An account that needs an SPN drops `-RestrictToOutboundAuthenticationOnly` and registers the SPN after approval ([the standard's settings](msa-request-pack.md#msa-standard-settings)).
 
-The name must be unique in the forest and should be 15 characters or fewer; the password interval can be set only at creation.[^vs-gmsa-manage][^vs-new-adsa] Learn's pages for these steps have no screenshots.
+The name is `gmsa-<app>`, 15 characters or fewer before the `$`, as the [service accounts guide, Migration A](service-account-migration.md#migration-a) and [the standard's settings](msa-request-pack.md#msa-standard-settings) give it ([WD-159](../../about/decision-register.md#wd-159), [WD-173](../../about/decision-register.md#wd-173)). Learn requires the name to be unique in the forest, and the password interval can be set only at creation.[^vs-gmsa-manage][^vs-new-adsa] Learn's pages for these steps have no screenshots.
 
 SailPoint's AD connector can create the gMSA itself, through IQService and the AD module: object type `msDS-GroupManagedServiceAccount`, with `sAMAccountName`, `dNSHostName`, `msDS-GroupMSAMembership` and `msDS-SupportedEncryptionTypes` (AES256 by default) among the create attributes.[^vs-ad-mis] The workbook recommends the pipeline so the create runs Chapter 12's check and writes the evidence; the connector route is the alternative if that decision changes.
 

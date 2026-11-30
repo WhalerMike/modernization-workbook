@@ -258,7 +258,7 @@ Arc is also how many organizations keep end-of-support servers patched while the
 | SQL Server 2014 | ESU year 3 | ESUs available until July 2027[^c09-sql-esu] |
 | SQL Server 2016 | ESU year 1 (from July 14, 2026) | ESUs available until July 17, 2029[^c09-sql-esu] |
 
-Any Windows Server 2012 or 2012 R2 host still running now receives no further security updates through any channel. Treat it as a red finding: migrate or upgrade it, or isolate it and record the risk acceptance. Under the workbook's [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard), any Windows Server 2016 host that remains is an exception: connect and enroll it before January 12, 2027, record the signed risk acceptance and set its retirement date.
+Any Windows Server 2012 or 2012 R2 host still running now receives no further security updates through any channel. Treat it as a red finding: migrate or upgrade it, or isolate it and record the risk acceptance. Under the workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard), any Windows Server 2016 host that remains is an exception: connect and enroll it before January 12, 2027, record the signed risk acceptance and set its retirement date.
 
 ESUs through Arc are billed monthly through Azure, need no product keys on the server, and show coverage per server in the portal. Purchasing them needs Software Assurance through a volume licensing program, unless the servers are licensed through SPLA or a server subscription. Don't use Arc to deliver ESUs to VDI virtual machines; use Multiple Activation Keys instead.[^c09-esu] A server connected only for ESUs can run with a reduced endpoint list, and its extension allowlist can be set to `Allow/None` so the extension manager runs for billing without allowing any extension to install.[^c09-esu][^c09-agent-archive]
 
@@ -398,7 +398,7 @@ A finding this section addresses is ready for closure when every applicable stat
 
 ## Certificates in this book and the CLM platform {#certificates-and-the-clm-platform}
 
-[Book 07](../b07-pki/index.md) gives each class of certificate one issuer and one renewal engine, and makes CyberArk Certificate Manager, Self-Hosted the system of record for every certificate that Intune and the PIV system don't manage ([Chapter 04](../b07-pki/04-the-target-pki.md), [Chapter 05](../b07-pki/05-who-owns-the-certificate-estate.md)). The certificates this book's systems depend on map to it as follows; [Book 07, Appendix C](../b07-pki/appendix-c-anatomy-of-the-clm-platform.md) describes the platform itself.
+{{< include ../b07-pki/_certificate-classes.md >}}
 
 | Certificate | Book 07 class | Issued by | Renewed by | What the CLM platform does |
 |---|---|---|---|---|

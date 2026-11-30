@@ -429,7 +429,7 @@ Remove-Item -Recurse -Force out/lab2
 
 <!-- labs:end -->
 
-- **You need:** a test instance, never production: SQL Server 2022 or later, not a failover cluster instance, Arc-enabled in a commercial Azure (`AzureCloud`) test subscription, which is where a Microsoft 365 GCC (Moderate) tenant's Arc resources live, with Entra authentication configured and an Entra admin set (Module 3) and a certificate your client trusts. You also need PowerShell 7 with the `SqlServer` module (version 22 or later) and `Az.Accounts`; a Windows login with the exporter's read rights; the Entra admin account; a test user who is a member of the test Entra group; and a legacy Windows login on the instance that holds no server role.
+- **You need:** a test instance, never production: SQL Server 2022 or later, not a failover cluster instance, Arc-enabled in a commercial Azure (`AzureCloud`) test subscription, which is where a Microsoft 365 GCC (Moderate) tenant's Arc resources live, with Entra authentication configured and an Entra admin set (Module 3) and a certificate your client trusts. You also need PowerShell 7.1 or later with the `SqlServer` module (version 22 or later) and `Az.Accounts`; a Windows login with the exporter's read rights; the Entra admin account; a test user who is a member of the test Entra group; and a legacy Windows login on the instance that holds no server role.
 - **Back it out:** step 8 signs in as the Entra admin, drops the database users the script created, then the login, and deletes the lab's files. The Windows login was never touched. `DROP LOGIN` fails while the login is connected; wait for the member's session to close and run that line again.
 
 ## Unit 6: Knowledge check

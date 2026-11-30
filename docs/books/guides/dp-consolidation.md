@@ -43,7 +43,7 @@ This guide is for an agency weighing a distribution point refresh: the CIO who a
 3. Use the [decision table](#options) to choose an option, and record the decision.
 4. If you consolidate, follow the [implementation guide](dp-consolidation-implementation.md), which runs the work step by step with Configuration Manager commands and a scripts kit, on the schedule of the [Content Delivery Modernization project plan](../../project-plans/content-delivery.md).
 
-**Labels.** *(Design guidance)* marks the program's recommendations. Facts cite Microsoft Learn or a federal primary source, read on November 8, 2026 unless the note says otherwise, and logged in this guide's [verification file](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/books/guides/_verification/dp-consolidation.md). Every dollar figure is the worked case's planning estimate, not a quote. Server sizing assumes Windows Server 2019 as the minimum server standard, the workbook's planning assumption.
+**Labels.** *(Design guidance)* marks the program's recommendations. Facts cite Microsoft Learn or a federal primary source, read on November 8, 2026 unless the note says otherwise, and logged in this guide's [verification file](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/books/guides/_verification/dp-consolidation.md). Every dollar figure is the worked case's planning estimate, not a quote. Server sizing assumes the workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard), Windows Server 2019 at minimum.
 
 ## What a distribution point is, and what changed {#what-changed}
 

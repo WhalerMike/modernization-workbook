@@ -997,7 +997,7 @@ Where Connect Sync stays through the migration, because a Connect-only requireme
 
 ### The server
 
-- **Operating system.** A domain-joined Windows Server with the full GUI; Server Core isn't supported. Microsoft recommends Windows Server 2025 or 2022.[^c09-connect-prereq] The program's baseline is Windows Server 2019 at minimum, with 2016 gone by January 12, 2027 *(program assumption)*; a Connect server on 2016 moves to a new server by swing migration, below.
+- **Operating system.** A domain-joined Windows Server with the full GUI; Server Core isn't supported. Microsoft recommends Windows Server 2025 or 2022.[^c09-connect-prereq] The workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard) is Windows Server 2019 at minimum; a Connect server on 2016 moves to a new server by swing migration, below.
 - **Treat it as Tier 0.** Microsoft classifies the Connect server as a control-plane asset and lists hardening steps: deny NTLM, use Windows LAPS, require MFA for privileged users, and keep soft matching and hard-match takeover disabled.[^c09-connect-prereq] Anyone who administers the server can change what synced users look like in Entra ID.
 - **.NET Framework and TLS.** .NET Framework 4.7.2 and TLS 1.2 are the current minimums; from version 2.0, installation fails if TLS 1.2 isn't enabled.[^c09-connect-prereq][^c09-connect-hardening]
 - **Writable domain controllers.** The domain controllers Connect uses must be writable; read-only domain controllers aren't supported.[^c09-connect-prereq]

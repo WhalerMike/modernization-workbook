@@ -330,7 +330,7 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
             add("zta-coverage", p)
         if p in ("scripts/check_changed.py", "scripts/check_evidence_maps.py", "scripts/check_neutrality.py",
                  "scripts/check_claims.py", "scripts/check_identifiers.py", "scripts/zta_coverage.py",
-                 "scripts/check_ksi_pairs.py",
+                 "scripts/check_ksi_pairs.py", "scripts/check_facts.py",
                  "scripts/generate_revisions.py", "scripts/deck_assets.py", "scripts/command_reference.py",
                  "scripts/run_example_tests.py", ".github/workflows/pr-checks.yml",
                  "scripts/build_catalog.py", "data/catalog-overrides.yml") or p.startswith(("scripts/tests/", "docs/new-look/")):
@@ -369,6 +369,12 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
     if any(p in ("scripts/check_ksi_pairs.py", check_ksi_pairs.BASELINE.as_posix(),
                  check_ksi_pairs.SOURCE.as_posix()) for p in every):
         tasks["ksi-pairs"] = ["*"]                  # the checker, its baseline or Book 13's table changed: every file
+    import check_facts
+    for p in live:
+        if check_facts.in_scope(p):
+            add("facts", p)
+    if any(p in ("scripts/check_facts.py", check_facts.FACTS.as_posix(), check_facts.BASELINE.as_posix()) for p in every):
+        tasks["facts"] = ["*"]                      # the checker, the facts or the baseline changed: every page
     return tasks
 
 
@@ -1192,6 +1198,11 @@ class Checker:
             steps.append(("Control-to-KSI pairings follow Book 13, Appendix A"
                           + (" (every file)" if every_file else f" ({len(t['ksi-pairs'])} file(s))"),
                           self.simple([PY, "scripts/check_ksi_pairs.py", "--check"] + ([] if every_file else t["ksi-pairs"]))))
+        if "facts" in t:
+            every_page = t["facts"] == ["*"]
+            steps.append(("Shared facts match their home pages (data/facts.yml)"
+                          + (" (every page)" if every_page else f" ({len(t['facts'])} page(s))"),
+                          self.simple([PY, "scripts/check_facts.py", "--check"] + ([] if every_page else t["facts"]))))
         if "example-tests" in t:
             every_kit = t["example-tests"] == ["*"]
             steps.append(("Example kit tests" + (" (every kit)" if every_kit else f" ({', '.join(t['example-tests'])})"),

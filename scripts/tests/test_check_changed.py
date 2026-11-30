@@ -319,6 +319,16 @@ class NonSiteTasks(unittest.TestCase):
             self.assertEqual(cc.non_site_tasks(mods(path))["ksi-pairs"], ["*"], path)
         self.assertIn("unit-tests", cc.non_site_tasks(mods("scripts/check_ksi_pairs.py")))
 
+    def test_facts_checks_changed_pages(self):
+        t = cc.non_site_tasks(mods("docs/books/b02-identity/04-the-hidden-migration-surface.md",
+                                   "docs/books/b02-identity/_verification/04-x.md",
+                                   "docs/compliance/Vol_III_Book_06_SIEM_XDR_Detection.md", "STATUS.md"))
+        self.assertEqual(t["facts"], ["docs/books/b02-identity/04-the-hidden-migration-surface.md",
+                                      "docs/compliance/Vol_III_Book_06_SIEM_XDR_Detection.md"])
+        for path in ("scripts/check_facts.py", "data/facts.yml", "data/facts-baseline.txt"):
+            self.assertEqual(cc.non_site_tasks(mods(path))["facts"], ["*"], path)
+        self.assertIn("unit-tests", cc.non_site_tasks(mods("scripts/check_facts.py")))
+
     def test_claims_skips_deleted_files(self):
         self.assertNotIn("claims", cc.non_site_tasks([Change("D", "docs/books/b02-identity/old.md")]))
 

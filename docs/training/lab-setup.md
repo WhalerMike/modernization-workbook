@@ -25,7 +25,7 @@ On Windows, the install commands use the Windows Package Manager, `winget`, in P
 
 ## PowerShell 7 {#powershell-7}
 
-The kits' scripts say which PowerShell they need with `#Requires -Version`: 7.1 or later for most kits, 7.2 for Ticket-to-Machine and the HR-to-Entra middleware, and 7.5 for Microsoft Automation. Windows PowerShell 5.1, which comes with Windows, isn't enough. Install PowerShell 7 and Pester 5, in Windows PowerShell or PowerShell:
+The kits' scripts say which PowerShell they need with `#Requires -Version`: PowerShell 7.1 or later for most kits, the Microsoft Graph and Azure kits among them; 7.2 for Ticket-to-Machine and the HR-to-Entra middleware; and 7.5 for Microsoft Automation. Windows PowerShell 5.1, which comes with Windows, isn't enough for those. The on-premises scripts that declare `#Requires -Version 5.1`, such as the Start Kit, the validation kit and the AD retirement evidence kit, run in Windows PowerShell 5.1. Install PowerShell 7 and Pester 5.5 or later, in Windows PowerShell or PowerShell:
 
 ```powershell
 winget install --id Microsoft.PowerShell -e --source winget

@@ -9,9 +9,9 @@ hide-description: true
 
 ## Week 1: devices and endpoints
 
-- [Book 05 — Devices & Endpoints](../../books/b05-devices/index.md) (Book, 11 chapters, about 6 hr 49 min). Group Policy to Intune and Azure Arc: why the policy model can't move as it is, what replaces it, who owns the endpoint, and how to migrate.
+- [Book 05 — Devices & Endpoints](../../books/b05-devices/index.md) (Book, 11 chapters, about 6 hr 48 min). Group Policy to Intune and Azure Arc: why the policy model can't move as it is, what replaces it, who owns the endpoint, and how to migrate.
 
-*Milestone 1: about 6 hr 49 min.*
+*Milestone 1: about 6 hr 48 min.*
 
 ## Week 2: the Intune and Arc tracks
 
@@ -29,10 +29,10 @@ hide-description: true
 
 ## Week 4: automation
 
-- [Microsoft Automation](../../training/ms-automation-foundations.md) (Learning path, 4 modules, about 3 hr 8 min). Four modules on calling Microsoft Graph and Azure Resource Manager from scripts: endpoints, sign-in without a secret, permissions and paging, then read-only checks for Entra ID, Intune and Azure Arc on fixtures and in a test tenant.
+- [Microsoft Automation](../../training/ms-automation-foundations.md) (Learning path, 4 modules, about 3 hr 7 min). Four modules on calling Microsoft Graph and Azure Resource Manager from scripts: endpoints, sign-in without a secret, permissions and paging, then read-only checks for Entra ID, Intune and Azure Arc on fixtures and in a test tenant.
 - [Labs: Microsoft Automation learning path](../../training/labs.md#ms-automation) (Lab set, 8 labs). 8 hands-on labs across 4 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Microsoft Automation learning path.
 
-*Milestone 4: about 3 hr 8 min.*
+*Milestone 4: about 3 hr 7 min.*
 
-**Whole plan:** about 13 hr 29 min of reading and video, plus the labs.
+**Whole plan:** about 13 hr 27 min of reading and video, plus the labs.
 

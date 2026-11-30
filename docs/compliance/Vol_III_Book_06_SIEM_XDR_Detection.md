@@ -743,6 +743,10 @@ The AU-11 retention requirement — preserve audit records for a period sufficie
 **OMB M-26-14 event-logging maturity.** Beyond AU-11 and NARA GRS 3.2, OMB M-26-14 (22 May 2026), which rescinded M-21-31 and retired its EL0–EL3 tiers in favour of a five-level maturity model scored to the lowest watermark, sets an EL1 floor of **12 months of active (readily accessible) storage plus 18 months of cold storage** for in-scope logs — a longer active window than the 90-day interactive tier above. Two conformant options exist, and the choice must be recorded per table: (1) extend Tier 1 interactive retention to 12 months for the in-scope tables (SigninLogs, AuditLogs, and the other authentication, EDR, and DNS tables M-21-31 enumerates), accepting the added retention cost; or (2) where the asynchronous query-job latency of the Tier 2 archive is argued to satisfy "readily accessible" for a given table, document that determination and note the residual-risk acceptance explicitly. Map each in-scope table to its chosen option in the per-table retention configuration so an assessor can trace the M-21-31 EL1 decision.
 :::
 
+::: {.aan-important}
+**Superseded by Book 12.** The retention figures in the note above are M-21-31's, not M-26-14's. "12 months of active storage plus 18 months of cold storage" was M-21-31's requirement. M-26-14 sets a minimum of 6 months searchable and 1 year retrievable, with a five-level maturity model. The corrected statement, with its sources, is in [Book 12, Chapter 01](../books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md#omb-m-26-14-logging-and-network-visibility) and [Book 12, Appendix A](../books/b12-security-operations/appendix-a-requirements-mapping.md).
+:::
+
 ```powershell
 # Configure Azure Blob WORM storage with legal hold for AU-11 immutable retention
 $StorageRg       = "<storage-resource-group>"
