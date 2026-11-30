@@ -3149,47 +3149,47 @@
     "Certificates and tokens fail when names do"
    ],
    [
-    383,
+    382,
     "IPAM is the address record of the estate"
    ],
    [
-    428,
+    426,
     "Five settings carry almost all of the risk"
    ],
    [
-    474,
+    473,
     "Choosing the platform and the source of truth"
    ],
    [
-    519,
+    518,
     "One decider per decision, named on purpose"
    ],
    [
-    566,
+    564,
     "Who decides what for DNS, DHCP and IPAM"
    ],
    [
-    612,
+    611,
     "Most record changes need no change board"
    ],
    [
-    658,
+    655,
     "Six phases, each closed by its evidence"
    ],
    [
-    703,
+    700,
     "AD DNS retires through gates, not on a date"
    ],
    [
-    750,
+    747,
     "Operate it as one plane, and prove it"
    ],
    [
-    794,
+    791,
     "Price the meters; keep the residual risk on record"
    ],
    [
-    839,
+    836,
     "Decisions to make, owners and timing"
    ]
   ],
@@ -3343,59 +3343,59 @@
     "DNSSEC: sign external zones, validate on resolvers"
    ],
    [
-    766,
+    763,
     "Operating DNSSEC and moving signed zones"
    ],
    [
-    818,
+    815,
     "Module 3: Private endpoints, IPAM and the reference architecture"
    ],
    [
-    837,
+    835,
     "Five private DNS models, and Azure private endpoints"
    ],
    [
-    889,
+    886,
     "Forward the public zone; Private Resolver in the hub"
    ],
    [
-    941,
+    939,
     "IPAM is the authority for address blocks"
    ],
    [
-    992,
+    990,
     "The governed path, and five decisions that fail silently"
    ],
    [
-    1047,
+    1045,
     "The policy plane, and what federal clouds change"
    ],
    [
-    1108,
+    1111,
     "Module 4: Migration sequence and operating the control plane"
    ],
    [
-    1131,
+    1134,
     "Six phases, each closed by its validation, not by a date"
    ],
    [
-    1184,
+    1187,
     "Phases 1 and 2: sort every component, then coexist"
    ],
    [
-    1235,
+    1238,
     "Phase 3: move zones, scopes and clients, with a way back"
    ],
    [
-    1287,
+    1290,
     "Phases 4 and 5: prove it, then decommission by gate"
    ],
    [
-    1338,
+    1341,
     "Operating the plane: delegation, one API, telemetry"
    ],
    [
-    1390,
+    1394,
     "Keeping it honest: troubleshooting and the evidence checklist"
    ]
   ],
@@ -7644,7 +7644,7 @@
   "id": "Guide_Defender_XDR_Narrated",
   "title": "Companion guide — Defender XDR Engineering & Operations: An Implementation Guide",
   "group": "book",
-  "minutes": 17,
+  "minutes": 16,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Guide_Defender_XDR_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/guide-defender-xdr/Guide_Defender_XDR_Narrated.vtt",
@@ -8166,7 +8166,7 @@
   "id": "Guide_Zero_Trust_Assessment_Narrated",
   "title": "Companion guide — Zero Trust Assessment: An Implementation Guide",
   "group": "book",
-  "minutes": 15,
+  "minutes": 14,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Guide_Zero_Trust_Assessment_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/guide-zero-trust-assessment/Guide_Zero_Trust_Assessment_Narrated.vtt",

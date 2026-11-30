@@ -300,43 +300,43 @@
  ],
  "8": [
   [
-   0.05,
-   8.25,
+   0.1,
+   7.662,
    "A certificate can be valid and unrevoked and still fail, because every check that makes it trustworthy starts with a D N S lookup."
   ],
   [
-   8.3,
-   9.175,
-   "If the revocation names live only in Active Directory D N S, a cloud workload can't reach them, and the ticket gets opened as a certificate problem."
+   7.713,
+   8.738,
+   "If the revocation names liv only in Active Directory D N S, a cloud workload can't reach them, and the ticket gets opened as a certificate problem."
   ],
   [
-   17.475,
-   3.575,
+   16.45,
+   3.462,
    "The same goes for sign-in endpoints and wildcard names."
   ],
   [
-   21.05,
-   2.487,
+   19.913,
+   2.425,
    "DNSSEC protects the answers themselves."
   ],
   [
-   23.538,
-   8.75,
-   "The program's position: sign your external zones always, validate on resolvers you control, and sign internal zones only where it's required."
+   22.337,
+   8.475,
+   "The workbook's recommendation: sign your external zones always, validate on resolvers you control, and sign internal zones only where it's required."
   ],
   [
-   32.288,
-   1.462,
+   30.812,
+   1.587,
    "The see-so sets that."
   ],
   [
-   33.75,
-   6.062,
+   32.4,
+   5.862,
    "And moving a zone somewhere it can't be signed is a risk acceptance, so the authorizing official decides it."
   ],
   [
-   39.812,
-   1.4,
+   38.263,
+   1.775,
    "Next, addresses."
   ]
  ],
@@ -547,48 +547,48 @@
  ],
  "14": [
   [
-   0.05,
-   2.913,
+   0.1,
+   2.95,
    "Most D N S changes don't need a change board."
   ],
   [
-   2.962,
-   5.862,
+   3.0,
+   5.225,
    "Treat them all alike and you get either a six-week wait for a simple record, or no control at all."
   ],
   [
-   8.825,
-   2.45,
-   "So the program uses three classes."
+   8.225,
+   2.487,
+   "So the workbook recommends three classes."
   ],
   [
-   11.275,
-   4.6,
+   10.713,
+   4.4,
    "Standard changes inside a delegated namespace are approved in advance."
   ],
   [
-   15.875,
-   5.588,
+   15.113,
+   5.325,
    "Records written by a policy need no approval each time, but the policy itself does."
   ],
   [
-   21.462,
-   5.275,
+   20.438,
+   5.112,
    "And high-impact changes, like zones, forwarding and wildcards, go to the board."
   ],
   [
-   26.738,
-   8.1,
+   25.55,
+   7.3,
    "One more point: the account the plane uses to write into each cloud is the most powerful identity in the design, so guard it."
   ],
   [
-   34.837,
-   5.5,
+   32.85,
+   5.35,
    "The D N S and D D I team adopts the classes before namespaces are delegated."
   ],
   [
-   40.337,
-   1.387,
+   38.2,
+   1.663,
    "Now, how to migrate."
   ]
  ],

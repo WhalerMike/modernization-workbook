@@ -494,43 +494,43 @@
  ],
  "15": [
   [
-   0.05,
-   3.812,
+   0.1,
+   3.55,
    "DNSSEC lets a resolver verify that an answer is authentic."
   ],
   [
-   3.862,
-   6.6,
+   3.6,
+   6.138,
    "It doesn't encrypt anything; nist is explicit that DNSSEC and encrypted D N S are complements."
   ],
   [
-   10.463,
-   5.237,
+   9.738,
+   4.775,
    "Federal policy has required DNSSEC for agency domains since 2009."
   ],
   [
-   15.7,
-   9.963,
+   14.512,
+   9.225,
    "On internal zones, nist's new guidance is more cautious than the whitepaper was: signing them is likely of limited value, and recommended against unless required."
   ],
   [
-   25.663,
-   9.975,
+   23.738,
+   9.312,
    "So the program signs external zones always, validates on every agency resolver, and signs internal zones only where the system's authorization requires it."
   ],
   [
-   35.638,
-   1.625,
+   33.05,
+   1.688,
    "The platforms aren't equal."
   ],
   [
-   37.263,
-   6.3,
-   "Windows Server's default zone-signing key is below nist's floor, so the program uses stronger keys."
+   34.737,
+   6.388,
+   "Windows Server's default zone-signing key is below nist's floor, so the workbook recommends stronger keys."
   ],
   [
-   43.562,
-   7.375,
+   41.125,
+   7.338,
    "And Azure D N S and Route 53 sign public zones only, so neither gives the agency validation it controls."
   ]
  ],
@@ -1012,48 +1012,48 @@
  ],
  "22": [
   [
-   0.05,
-   2.3,
+   0.1,
+   2.325,
    "The policy plane isn't one box."
   ],
   [
-   2.35,
-   13.637,
+   2.375,
+   12.738,
    "It has three parts: an on-premises D N S and DHCP layer that replaces A D D N S, a management plane holding the system of record, and local resolvers that keep answering if management is unreachable."
   ],
   [
-   15.988,
-   3.375,
+   15.113,
+   3.513,
    "It overlays the cloud services; it doesn't replace them."
   ],
   [
-   19.363,
-   7.188,
+   18.625,
+   6.75,
    "Changes converge in seconds, not milliseconds, so an emergency block has to be verified where clients are served."
   ],
   [
-   26.55,
-   5.5,
+   25.375,
+   5.25,
    "Infoblox is the book's example, and its government cloud offering is certified at Moderate."
   ],
   [
-   32.05,
-   5.825,
+   30.625,
+   5.588,
    "The architecture stays the same in federal clouds; authorization and integrations change."
   ],
   [
-   37.875,
-   8.15,
+   36.212,
+   7.963,
    "A Moderate plane doesn't cover High systems, so use a service authorized at the right level, or keep the plane inside the agency's boundary."
   ],
   [
-   46.025,
-   15.838,
+   44.175,
+   15.125,
    "Microsoft 365 runs in G C C Moderate with commercial Azure, and government regions such as AWS GovCloud, where the program's AWS workloads run, host Moderate systems too, so their gaps matter at Moderate, and the slide lists them."
   ],
   [
-   61.862,
-   3.4,
+   59.3,
+   3.3,
    "The right-hand column is High only, kept for reference."
   ]
  ]
