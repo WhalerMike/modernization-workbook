@@ -1,63 +1,63 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.862
+00:00:00.100 --> 00:00:03.650
 DNSSEC lets a resolver verify
 that an answer is authentic.
 
 2
-00:00:03.862 --> 00:00:05.859
+00:00:03.650 --> 00:00:05.458
 It doesn't encrypt anything;
 
 3
-00:00:05.859 --> 00:00:10.462
+00:00:05.458 --> 00:00:09.738
 NIST is explicit that DNSSEC and
 encrypted DNS are complements.
 
 4
-00:00:10.462 --> 00:00:15.700
+00:00:09.738 --> 00:00:14.513
 Federal policy has required DNSSEC
 for agency domains since 2009.
 
 5
-00:00:15.700 --> 00:00:20.569
+00:00:14.513 --> 00:00:19.020
 On internal zones, NIST's new guidance is
 more cautious than the whitepaper was:
 
 6
-00:00:20.569 --> 00:00:25.663
+00:00:19.020 --> 00:00:23.737
 signing them is likely of limited value,
 and recommended against unless required.
 
 7
-00:00:25.663 --> 00:00:30.766
+00:00:23.737 --> 00:00:28.502
 So the program signs external zones
 always, validates on every agency resolver,
 
 8
-00:00:30.766 --> 00:00:35.638
+00:00:28.502 --> 00:00:33.050
 and signs internal zones only where
 the system's authorization requires it.
 
 9
-00:00:35.638 --> 00:00:37.263
+00:00:33.050 --> 00:00:34.738
 The platforms aren't equal.
 
 10
-00:00:37.263 --> 00:00:41.358
+00:00:34.738 --> 00:00:38.555
 Windows Server's default zone-signing
 key is below NIST's floor,
 
 11
-00:00:41.358 --> 00:00:43.563
-so the program uses stronger keys.
+00:00:38.555 --> 00:00:41.125
+so the workbook recommends stronger keys.
 
 12
-00:00:43.563 --> 00:00:47.116
+00:00:41.125 --> 00:00:44.661
 And Azure DNS and Route 53
 sign public zones only,
 
 13
-00:00:47.116 --> 00:00:51.000
+00:00:44.661 --> 00:00:48.480
 so neither gives the agency
 validation it controls.
