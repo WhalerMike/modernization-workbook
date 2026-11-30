@@ -346,10 +346,10 @@ So: the layers and the choices, with versions and support windows as of October 
 
 // ================================================================== 10 Layers
 {
-  const s = content(P1, "One target: the layers and the program's choices");
+  const s = content(P1, "One target: the layers and the recommended choices");
   tag(s, "What");
   const pic = img(s, "ch03-reference-architecture", 0.6, 1.5, 6.0, 3.95);
-  const tb = table(s, "Layers", 1.5, [1.55, 1.85, 2.6], ["Layer", "Program's choice", "As of October 2026"], [
+  const tb = table(s, "Layers", 1.5, [1.55, 1.85, 2.6], ["Layer", "Recommended", "As of October 2026"], [
     ["Services", "Java LTS and Spring Boot", "Java 25 LTS; Spring Boot 4.1.2"],
     ["Front ends", "React", "React 19.3 (Sept. 9, 2026)"],
     ["BFF, tooling, glue", "Node.js, LTS only", "Node.js 26 LTS scheduled Oct. 28, 2026"],
@@ -364,7 +364,7 @@ So: the layers and the choices, with versions and support windows as of October 
   notes(s,
 `The figure is the target, top to bottom. React front ends are served as static assets and call APIs only. A backend-for-frontend in Node.js, one per front end where needed, and an API gateway that handles authentication, rate limits and routing and doubles as the strangler-fig façade. Domain services in Java 25 and Spring Boot 4.1, each publishing an OpenAPI 3.2 contract, beside the legacy application still serving the functions not yet moved. Data, where each service owns its schema, on PostgreSQL or SQL Server. And the platform: OCI images on Kubernetes, configuration from the environment, secrets from a vault or replaced by a workload identity.
 
-The table is the program's choices and where they stood on October 28. Java 25 is the current long-term support release, generally available September 16, 2025; Java 27, out September 15, 2026, is a feature release not on vendors' LTS lists. Spring Boot 4.1.2 is current; it needs Java 17 or later and supports up to Java 27. Kubernetes 1.37 is the newest minor, and the project maintains the three most recent.
+The table is the workbook's recommended choices and where they stood on October 28. Java 25 is the current long-term support release, generally available September 16, 2025; Java 27, out September 15, 2026, is a feature release not on vendors' LTS lists. Spring Boot 4.1.2 is current; it needs Java 17 or later and supports up to Java 27. Kubernetes 1.37 is the newest minor, and the project maintains the three most recent.
 
 Why these? Large labor pools, long support windows and mature security, transaction and observability libraries, because the business rules of a refactored COBOL or PL/SQL application will need maintaining for decades. And they're the program's design: no federal policy names a language or framework. What A-130 requires is a target and a transition plan.`,
   "Book 18, Chapter 03 — The Target Reference Architecture, \"The layers and the choices,\" \"Services: Java and Spring Boot,\" \"Honest limits.\"");
@@ -572,7 +572,7 @@ Three things shape the plan, and the callout has them. Note especially that AI-a
   ], 13);
   sources(s, "Sources: AWS DMS user guide, Data validation (validation-only tasks, limitations); Book 18, Ch 08 (reference implementation). The three-check design is program design. Book 18, Ch 04.");
   notes(s,
-`A migration is complete when the agency can show the target holds the same facts as the source. No single check shows that, because each check shares an assumption with the process it checks. So the program uses three, chosen so their blind spots don't overlap.
+`A migration is complete when the agency can show the target holds the same facts as the source. No single check shows that, because each check shares an assumption with the process it checks. So the workbook recommends three, chosen so their blind spots don't overlap.
 
 Row counts catch missing or duplicated rows. An order-independent checksum over canonicalized rows catches any changed value, but shares the transform's assumptions when it's computed after it. An independent aggregate reconciliation, totals and counts per status computed in each database's own SQL, catches business-level differences, but misses errors that cancel.
 

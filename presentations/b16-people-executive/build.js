@@ -293,7 +293,7 @@ The decision follows A-130: the CHCO and the CIO set competency requirements tog
 
 The codes haven't been reliable. GAO's March 2019 review found 22 of the 24 agencies it reviewed had given a non-IT work role code to 15,779 positions in the GS-2210 IT management series, about 19 percent, and at six agencies the codes didn't match the duties for 63 of 120 sampled positions. The three newest NICE work roles have no OPM code yet.
 
-The program uses the code three ways, as design. As a roster input, beside the identity platform's role assignments and the system inventory; where they disagree, that's a finding for HR and the CIO's office together, not for the training office. As the link to a track, so a person who moves into a coded position is due for its training the day they move. And as a review trigger.
+The workbook recommends using the code three ways, as design guidance. As a roster input, beside the identity platform's role assignments and the system inventory; where they disagree, that's a finding for HR and the CIO's office together, not for the training office. As the link to a track, so a person who moves into a coded position is due for its training the day they move. And as a review trigger.
 
 The decision, in the program's design: HR classification staff and the CIO's office review the affected position descriptions and their codes when each workstream reaches its gate. No source requires a review at that moment.`,
   "Book 16, Chapter 02 (Coding the positions; How OPM implemented it; How well it has worked; What the program does with the codes; The work roles the modernized estate needs).");

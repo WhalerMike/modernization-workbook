@@ -387,9 +387,9 @@ That's the record the gate reads. Chapter 07's first wave doesn't exit until eve
   notes(s,
 `Three baselines close the module.
 
-The AD CS that remains keeps running for months or years for BRIDGE and RETAIN workloads. Remove every template those workloads don't need from each CA's issuance list; it's reversible. Alert on requests for templates that should no longer be requested. Keep CRL publication on schedule, and test it from representative client networks. Back up the CA before every change. Treat CA servers as Tier 0, the program's designation, because the CA can mint domain authentication credentials. And the program's position, a risk-based recommendation that supports SP 800-53 SC-12 and SC-13, which leave the mechanism to the organization, is FIPS 140-2 or 140-3 validated modules, CA keys held non-exportable in an HSM, and dual control for root ceremonies.
+The AD CS that remains keeps running for months or years for BRIDGE and RETAIN workloads. Remove every template those workloads don't need from each CA's issuance list; it's reversible. Alert on requests for templates that should no longer be requested. Keep CRL publication on schedule, and test it from representative client networks. Back up the CA before every change. Treat CA servers as Tier 0, as the workbook recommends, because the CA can mint domain authentication credentials. And the workbook's recommendation, risk-based and supporting SP 800-53 SC-12 and SC-13, which leave the mechanism to the organization, is FIPS 140-2 or 140-3 validated modules, CA keys held non-exportable in an HSM, and dual control for root ceremonies.
 
-Cloud PKI removes most of that attack surface but adds its own. Scope administrators with custom Intune roles and scope tags; there's no built-in Intune PKI Administrator role. EKUs are fixed at creation. On Windows, set the key storage provider to TPM, otherwise fail; a 4096-bit key can only live in the software provider, so the program uses 2048-bit RSA in the TPM. The program sets one-year validity. And don't build production CAs during a trial.
+Cloud PKI removes most of that attack surface but adds its own. Scope administrators with custom Intune roles and scope tags; there's no built-in Intune PKI Administrator role. EKUs are fixed at creation. On Windows, set the key storage provider to TPM, otherwise fail; a 4096-bit key can only live in the software provider, so the workbook recommends 2048-bit RSA in the TPM, with one-year validity. And don't build production CAs during a trial.
 
 Entra CBA is a relying party, so its hardening is about trust and binding. Require high-affinity bindings in production. Use a custom authentication strength that names issuers or policy OIDs, up to five of each, for sensitive resources. Require CRL validation; the program wants each trusted issuing CA to publish a CRL at least every twenty-four hours, because Entra caches it. And CA scoping, generally available since April 2026, ties each CA to one group, with up to thirty rules. A mistake can lock users out, so pilot it.`,
   "Book 07, Chapter 03 — Hardening What Stays, \"Hardening the AD CS that remains,\" \"Hardening Microsoft Cloud PKI,\" \"Hardening Entra certificate-based authentication.\"");
@@ -399,7 +399,7 @@ endModule("Module 1");
 // ================================================================== 11 Module 2 divider
 {
   const s = divider(P1, "Module 2: The target PKI", "Part 1 — Hardening and the target  ·  Chapter 04",
-    ["What Microsoft Cloud PKI can and can't issue", "Cloud root or bring-your-own-CA, and the program's choice", "Retained AD CS, Federal PKI for PIV, and one lifecycle platform"], 10);
+    ["What Microsoft Cloud PKI can and can't issue", "Cloud root or bring-your-own-CA, and the recommendation", "Retained AD CS, Federal PKI for PIV, and one lifecycle platform"], 10);
   notes(s,
 `Module 2: the target PKI. The guide this book replaces said Microsoft Cloud PKI eliminates the need for on-premises AD CS for most certificate use cases. That's true for devices and wrong for the estate.
 
@@ -476,7 +476,7 @@ One consequence matters more than any of these. Under BYOCA the private root CRL
 
 // ================================================================== 14 Decision matrix
 {
-  const s = D.content(P1, "The deployment-model decision, and the program's choice");
+  const s = D.content(P1, "The deployment-model decision, and the recommendation");
   tag(s, "Who");
   table(s, "Matrix", 1.5, [2.2, 2.65, 2.85], ["Criterion", "Cloud PKI root CA", "BYOCA"], [
     ["Existing private PKI", "Not required", "Required: a CA at any tier signs"],
@@ -528,7 +528,7 @@ Three program rules go with BYOCA. Harden first: the root's hierarchy passes the
 
 Domain controller and KDC certificates stay until the last domain controller retires: servers can't get Cloud PKI certificates, and smart card or certificate logon to the domain needs a domain controller certificate chaining to a CA in the forest's NTAuth store. LDAPS stays until LDAP-bound applications move. NPS, RADIUS and VPN gateway server certificates stay until RADIUS moves, and until then they fall under the server issuer decision. Network equipment through NDES and HSM-held code signing stay too. And S/MIME: delivery can move to Intune imported PKCS, but the issuer and its key history stay.
 
-That leaves internal server TLS, which Chapter 02 parked as BRIDGE until an issuer was named. The program's decision has three parts. Internal names are issued by the retained AD CS hierarchy, but requested and renewed through CyberArk Certificate Manager rather than by hand or by server autoenrollment, so every server certificate has an owner, an expiry alert and automated renewal in one place. That covers NPS and RADIUS servers, VPN and Remote Desktop gateways and SQL Server as well as web servers. Domain controller certificates, which also serve LDAPS, stay on autoenrollment. Names the internet must trust come from a public CA, also through the lifecycle platform, because public lifetimes are on the shrinking schedule. And after Active Directory: enterprise CAs need AD, and standalone CAs don't use templates. When the forest retires, server issuance moves to a standalone AD CS issuing CA under the same root, still driven by the lifecycle platform, which supports both kinds of Microsoft CA. That keeps server certificates on the existing chain with no new root to distribute.`,
+That leaves internal server TLS, which Chapter 02 parked as BRIDGE until an issuer was named. The workbook's recommendation has three parts. Internal names are issued by the retained AD CS hierarchy, but requested and renewed through CyberArk Certificate Manager rather than by hand or by server autoenrollment, so every server certificate has an owner, an expiry alert and automated renewal in one place. That covers NPS and RADIUS servers, VPN and Remote Desktop gateways and SQL Server as well as web servers. Domain controller certificates, which also serve LDAPS, stay on autoenrollment. Names the internet must trust come from a public CA, also through the lifecycle platform, because public lifetimes are on the shrinking schedule. And after Active Directory: enterprise CAs need AD, and standalone CAs don't use templates. When the forest retires, server issuance moves to a standalone AD CS issuing CA under the same root, still driven by the lifecycle platform, which supports both kinds of Microsoft CA. That keeps server certificates on the existing chain with no new root to distribute.`,
   "Book 07, Chapter 04 — The Target PKI, \"AD CS, retained for what only it can do\" and \"The issuer decision for internal server certificates.\"");
 }
 
@@ -556,7 +556,7 @@ That leaves internal server TLS, which Chapter 02 parked as BRIDGE until an issu
 
 Then lifecycle. Cloud PKI and Intune issue, renew and revoke what they put on managed devices. Everything else is the lifecycle platform's job, and for this program it's CyberArk Certificate Manager, now part of Palo Alto Networks, from the program's existing machine-identity vendor; the program doesn't add a second lifecycle vendor.
 
-Two facts shape how it's deployed. Its CA account is privileged: to enroll through a Microsoft CA it holds Read, Issue and Manage Certificates, and Request Certificates, so it falls under the ESC7 review. And in the FedRAMP Marketplace dataset as of October 20, 2026, none of Palo Alto Networks' authorized packages is Certificate Manager or Next-Generation Trust Security. Until one is, the program deploys Certificate Manager, Self-Hosted inside its own authorization boundary. That's a program decision, to revisit when the Marketplace changes.`,
+Two facts shape how it's deployed. Its CA account is privileged: to enroll through a Microsoft CA it holds Read, Issue and Manage Certificates, and Request Certificates, so it falls under the ESC7 review. And in the FedRAMP Marketplace dataset as of October 20, 2026, none of Palo Alto Networks' authorized packages is Certificate Manager or Next-Generation Trust Security. Until one is, the workbook recommends deploying Certificate Manager, Self-Hosted inside the agency's own authorization boundary. That's a recommendation to revisit when the Marketplace changes.`,
   "Book 07, Chapter 04 — The Target PKI, \"Federal PKI for PIV\" and \"Certificate lifecycle management.\"");
 }
 endModule("Module 2");
@@ -596,7 +596,7 @@ Then three paths. SCEP with Cloud PKI: the device generates its own key pair and
 
 SCEP with AD CS runs through two pieces of on-premises software: NDES as the registration authority, and the Certificate Connector, which adds the Intune policy module. The private key still never leaves the device.
 
-PKCS doesn't use NDES. The connector generates the key pair on its own server, requests the certificate, and hands the certificate and key to Intune as a PFX. So the template must allow export, and the private key exists, however briefly, somewhere other than the device that uses it. That's the trade PKCS makes for not needing NDES, and it's why the program prefers SCEP wherever a use case allows either.`,
+PKCS doesn't use NDES. The connector generates the key pair on its own server, requests the certificate, and hands the certificate and key to Intune as a PFX. So the template must allow export, and the private key exists, however briefly, somewhere other than the device that uses it. That's the trade PKCS makes for not needing NDES, and it's why the workbook recommends SCEP wherever a use case allows either.`,
   "Book 07, Chapter 06 — Device and User Certificates, \"The trusted certificate profile comes first,\" \"SCEP profiles,\" \"PKCS and imported PKCS profiles.\"");
 }
 
@@ -724,7 +724,7 @@ Revocation. Set each CA's base CRL URL, and the delta if published; without one,
   notes(s,
 `Username bindings map a certificate field to a user attribute. By default the SAN principal name maps to the user principal name. Microsoft classes subject key identifier, SHA-1 public key, and issuer and serial number as high affinity, and principal name, email, subject, and issuer and subject as low. The old guide classed issuer plus subject as high; Microsoft classes it as low, because a CA can issue several certificates with the same subject.
 
-How Entra ID evaluates them. In priority order, lowest number first, and only Graph shows the priority. If the tenant or a custom rule requires high affinity, every low-affinity binding is dropped. So with several bindings, CBA is only as secure as the lowest-affinity one. Configure one low-affinity binding at most. The program's position: production tenants require high affinity, using issuer and serial number or SKI in certificate user IDs. Low-affinity UPN binding is acceptable in a pilot. But setting the tenant-wide requirement to high before every user's values are correct locks those users out.
+How Entra ID evaluates them. In priority order, lowest number first, and only Graph shows the priority. If the tenant or a custom rule requires high affinity, every low-affinity binding is dropped. So with several bindings, CBA is only as secure as the lowest-affinity one. Configure one low-affinity binding at most. The workbook's recommendation: production tenants require high affinity, using issuer and serial number or SKI in certificate user IDs. Low-affinity UPN binding is acceptable in a pilot. But setting the tenant-wide requirement to high before every user's values are correct locks those users out.
 
 The authentication binding policy decides one factor or two. The default is single-factor; rules can be by issuer, by policy OID, or both. Issuer-and-OID rules beat OID rules, and OID rules beat issuer rules; a certificate whose OIDs map to both is single-factor. Microsoft says to treat a certificate as multifactor only if a PIN or biometric protects it, so a PIV card qualifies and a software certificate doesn't.
 

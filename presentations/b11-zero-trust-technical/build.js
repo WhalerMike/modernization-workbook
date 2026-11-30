@@ -612,7 +612,7 @@ SP 800-207's multi-cloud use case says there should be no difference between ent
 
 One inventory. CM-8 requires an inventory that accurately reflects the system, includes all components and has no duplicate accounting. M-22-09 requires reliable inventories through CDM, and BOD 23-01 makes discovery operational: every 7 days, vulnerability enumeration every 14 days across discovered assets, cloud-operated virtual machines included. As the program's inference, an inventory that can't double-count can't be three teams' lists reconciled by hand at audit time.
 
-One naming authority. SC-20 and SC-21 require integrity and origin authentication for name resolution, and SC-22 fault tolerance with internal and external roles separated. Each cloud and VMware ships its own private DNS, but the controls apply to the organization's resolution as a whole. The program's position: names are authoritative from one source before the fact, not reconciled after it.
+One naming authority. SC-20 and SC-21 require integrity and origin authentication for name resolution, and SC-22 fault tolerance with internal and external roles separated. Each cloud and VMware ships its own private DNS, but the controls apply to the organization's resolution as a whole. The workbook's recommendation: names are authoritative from one source before the fact, not reconciled after it.
 
 No implicit trust from any boundary. A site-to-site VPN, a default virtual network and a flat virtualized segment are the same mistake.
 
@@ -813,7 +813,7 @@ endModule("Module 3");
 
 Scope. BOD 25-01's tenant inventory, updated every first quarter, is ScubaGear's scope list. The Zero Trust Assessment reaches wider and its coverage depends on connections, permissions and licenses, so its scope is written per run, including which Azure subscriptions are tagged for its Infrastructure pillar.
 
-The host. ScubaGear runs only on Windows, because at least one Microsoft library it depends on is tied to Windows PowerShell 5. The Zero Trust Assessment needs PowerShell 7 and, for full coverage, Windows, since its SharePoint Online and Azure Information Protection checks are skipped elsewhere. Their dependencies conflict, and its guide recommends a dedicated virtual machine, so the program uses a separate clean host or session per tool, inside the authorization boundary.
+The host. ScubaGear runs only on Windows, because at least one Microsoft library it depends on is tied to Windows PowerShell 5. The Zero Trust Assessment needs PowerShell 7 and, for full coverage, Windows, since its SharePoint Online and Azure Information Protection checks are skipped elsewhere. Their dependencies conflict, and its guide recommends a dedicated virtual machine, so the workbook recommends a separate clean host or session per tool, inside the authorization boundary.
 
 Accounts. A dedicated, CISO-approved reader per tool and a separate one-time consent by an administrator authorized to grant it.
 
@@ -877,11 +877,11 @@ The Zero Trust Assessment is a community project maintained by Microsoft employe
 
 Four stages. The tool run writes its own unaltered output inside the boundary. Claim normalization wraps every result, Pass, Fail, Warning and N/A alike, in a provenance envelope: claim ID, issuer identity, source classification, extraction timestamp and lineage hash. Bundle assembly seals the claims from one run interval deterministically: the same tenant state, policy version and canon version produce a byte-identical bundle, so an assessor can re-run the assembly months later and check the hash. And the OSCAL artifact emits assessment-results observations and POA&M items.
 
-ScubaGear's registry entry declares it a conformance adapter with a policy mission class, interval evidence and three-year retention as the program's default. The control mapping lives in reviewed canon, not adapter code, starting from CISA's own mapping.
+ScubaGear's registry entry declares it a conformance adapter with a policy mission class, interval evidence and three-year retention as the workbook's recommended default. The control mapping lives in reviewed canon, not adapter code, starting from CISA's own mapping.
 
 The worked trace is illustrative, not a historical finding. MS.AAD.1.1v1, legacy authentication shall be blocked, a SHALL policy CISA maps to CM-7, returns Fail because no enabled Conditional Access policy blocks legacy authentication for all users. The adapter wraps it with the tenant's Entra ID as issuer, authoritative source classification and a SHA-256 lineage hash over the raw result. It joins its indicator, opens a POA&M item because it fails outside any accepted exception, and is sealed. The OSCAL observation cross-references that item, and the lineage hash walks back to the raw result without re-running ScubaGear.
 
-The drift classes on the right are the program's standard. Provenance, authorization and identity drift are P1, because each is load-bearing; configuration drift from a passing baseline starts at P3, P2 if it affects a live indicator.`,
+The drift classes on the right are the workbook's recommended standard. Provenance, authorization and identity drift are P1, because each is load-bearing; configuration drift from a passing baseline starts at P3, P2 if it affects a live indicator.`,
   "Book 11, Chapter 09 — Running the Assessment, \"ScubaGear as a registered adapter,\" \"The four-stage pipeline,\" \"Drift: what a finding can raise,\" \"A worked trace.\"");
 }
 

@@ -30,7 +30,7 @@ Every gap that read-only discovery couldn't close gets written down: what's miss
 
 ## Slide 8 — Module 2: Assessing the forest
 
-Module 2 is the full assessment of the forest. Chapter 08 fills the gap list with the privileged half of discovery. The program's position is that the assessment produces evidence, not just script output: fixed artifacts, a hashed manifest, and every run committed to Git.
+Module 2 is the full assessment of the forest. Chapter 08 fills the gap list with the privileged half of discovery. The workbook recommends an assessment that produces evidence, not just script output: fixed artifacts, a hashed manifest, and every run committed to Git.
 
 ## Slide 9 — Eight collection areas, each on the narrowest right
 
@@ -74,7 +74,7 @@ The first hybrid-period decision is the sync engine. Connect Sync is the long-st
 
 ## Slide 19 — Sign-in method and object matching
 
-The second decision is where passwords are checked. With password hash sync, it happens in the cloud, needs no extra infrastructure, and survives an on-premises outage. Pass-through authentication depends on on-premises agents, and federation with AD FS needs whole server farms. Microsoft recommends turning on password hash sync whichever method you choose, because it's the fallback, and organizations that had it on recovered from ransomware outages in hours rather than weeks. So the program prefers it everywhere, and AD FS becomes a decommission target. Then, matching. When sync meets an object that already exists in the cloud, a match overwrites the cloud copy, so clean AD first. And since July 1, 2026, sync can't hard-match onto cloud accounts with privileged roles, so don't plan to take over admins that way.
+The second decision is where passwords are checked. With password hash sync, it happens in the cloud, needs no extra infrastructure, and survives an on-premises outage. Pass-through authentication depends on on-premises agents, and federation with AD FS needs whole server farms. Microsoft recommends turning on password hash sync whichever method you choose, because it's the fallback, and organizations that had it on recovered from ransomware outages in hours rather than weeks. So the workbook recommends it everywhere, and AD FS as a decommission target. Then, matching. When sync meets an object that already exists in the cloud, a match overwrites the cloud copy, so clean AD first. And since July 1, 2026, sync can't hard-match onto cloud accounts with privileged roles, so don't plan to take over admins that way.
 
 ## Slide 20 — Groups and service accounts: one recorded decision per object
 
