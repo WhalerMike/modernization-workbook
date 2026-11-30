@@ -1,79 +1,79 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.313
+00:00:00.100 --> 00:00:03.212
 Step six reads the diff,
 one line per change.
 
 2
-00:00:03.313 --> 00:00:07.849
+00:00:03.212 --> 00:00:07.575
 A tilde is a change, a plus an
 addition, a minus a removal.
 
 3
-00:00:07.849 --> 00:00:09.763
+00:00:07.575 --> 00:00:09.625
 The policy rules come first.
 
 4
-00:00:09.763 --> 00:00:14.092
+00:00:09.625 --> 00:00:13.718
 The Tier 0 group's member activation
 goes from eight hours to four;
 
 5
-00:00:14.092 --> 00:00:18.824
+00:00:13.718 --> 00:00:18.189
 M F A leaves its enablement rules,
 which keep justification and a ticket;
 
 6
-00:00:18.824 --> 00:00:21.951
+00:00:18.189 --> 00:00:21.145
 the authentication context
 goes from off to c1;
 
 7
-00:00:21.951 --> 00:00:26.362
+00:00:21.145 --> 00:00:25.313
 and it goes from no approval to
 approval, by the same approver group.
 
 8
-00:00:26.362 --> 00:00:30.051
+00:00:25.313 --> 00:00:28.774
 The Azure owner group's eligible
 owners must now have an end.
 
 9
-00:00:30.051 --> 00:00:31.187
+00:00:28.774 --> 00:00:29.925
 Then the grants.
 
 10
-00:00:31.187 --> 00:00:36.687
+00:00:29.925 --> 00:00:35.134
 An Exchange admin member's end date
 moves out to April twenty twenty-seven,
 
 11
-00:00:36.687 --> 00:00:40.743
+00:00:35.134 --> 00:00:38.978
 on change C H G ten oh two, and
 a new active member is added,
 
 12
-00:00:40.743 --> 00:00:43.538
+00:00:38.978 --> 00:00:41.625
 on C H G ten oh five,
 each with its ticket.
 
 13
-00:00:43.538 --> 00:00:48.109
+00:00:41.625 --> 00:00:45.823
 Then the three removals: the Tier
 0 group's ungranted active member,
 
 14
-00:00:48.109 --> 00:00:51.350
+00:00:45.823 --> 00:00:48.800
 its eligible owner, and
 the nested legacy group.
 
 15
-00:00:51.350 --> 00:00:55.104
+00:00:48.800 --> 00:00:52.490
 Last, the plan names exactly the
 write permissions it would need:
 
 16
-00:00:55.104 --> 00:00:58.010
+00:00:52.490 --> 00:00:55.300
 the three PIM for Groups
 ReadWrite permissions.

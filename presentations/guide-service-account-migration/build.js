@@ -355,7 +355,7 @@ endModule(SWHO);
     "Get-KdsRootKey | Test-KdsRootKey   # expected: True; Get-KdsRootKey returns the key: run it only as the DA or EA",
     "Add-KdsRootKey -EffectiveImmediately",
     "# A3  The hosts' group, then the gMSA with AES256 (expected: msDS-GroupManagedServiceAccount, the group, AES256, 30)",
-    "New-ADGroup -Name \"<hosts-group>\" -SamAccountName \"<hosts-group>\" -GroupScope DomainLocal",
+    "New-ADGroup -Name \"<hosts-group>\" -SamAccountName \"<hosts-group>\" -GroupScope DomainLocal -Path \"<retriever-group-ou>\"",
     "Add-ADGroupMember -Identity \"<hosts-group>\" -Members \"<host>$\"",
     "New-ADServiceAccount -Name <gmsa-name> -DNSHostName <gmsa-name>.<domain-fqdn> `",
     "    -PrincipalsAllowedToRetrieveManagedPassword <hosts-group> -KerberosEncryptionType AES256",

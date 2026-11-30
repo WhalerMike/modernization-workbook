@@ -20038,47 +20038,47 @@
     "Module 5: Automation, operations and evidence"
    ],
    [
-    48,
+    45,
     "Why: automation is where speed and outage meet"
    ],
    [
-    102,
+    97,
     "What you'll be able to do in Module 5"
    ],
    [
-    147,
+    139,
     "Unit 1: automation levels per device group"
    ],
    [
-    213,
+    204,
     "Attack disruption: exclude what must never be contained"
    ],
    [
-    279,
+    267,
     "Unit 2: the cadence and the monthly evidence run"
    ],
    [
-    343,
+    328,
     "Metrics measure coverage and effect, not settings"
    ],
    [
-    417,
+    399,
     "Lab 2, steps 1 and 2: sensor version, device groups"
    ],
    [
-    482,
+    461,
     "Lab 2, steps 3 to 5: the monthly run and its hashes"
    ],
    [
-    552,
+    526,
     "The federal requirement and evidence for Module 5"
    ],
    [
-    616,
+    586,
     "Check yourself: two questions on Module 5"
    ],
    [
-    659,
+    627,
     "Summary: bounded automation, evidence every month"
    ]
   ],
@@ -23189,55 +23189,55 @@
     "What you'll be able to do in Module 5"
    ],
    [
-    170,
+    167,
     "Two features meet in a PRV group"
    ],
    [
-    229,
+    223,
     "Three facts from Learn that shape the code"
    ],
    [
-    271,
+    264,
     "The file and the findings: PA-PG-01 to PA-PG-09"
    ],
    [
-    334,
+    343,
     "The plan's order, the guards, and who creates the groups"
    ],
    [
-    394,
+    403,
     "Try it: Microsoft's samples, and Learn's Example 1"
    ],
    [
-    445,
+    455,
     "Try it: four read permissions, and a dry run"
    ],
    [
-    492,
+    506,
     "Try it: read the findings"
    ],
    [
-    545,
+    565,
     "Try it: read the diff, rule by rule"
    ],
    [
-    599,
+    624,
     "Try it: a guard refuses, then apply to the fake"
    ],
    [
-    636,
+    675,
     "Lab 2: lab groups in your own test tenant"
    ],
    [
-    684,
+    723,
     "The federal requirement and the evidence for Module 5"
    ],
    [
-    742,
+    782,
     "Check yourself: two questions on the PRV groups"
    ],
    [
-    784,
+    823,
     "Summary, and next: Module 6, PIM for Azure resources"
    ]
   ],
@@ -24928,55 +24928,55 @@
     "Module 2: Running the assessment safely"
    ],
    [
-    36,
+    33,
     "Why: read-only, but privileged, and its output is a map"
    ],
    [
-    88,
+    83,
     "What you'll be able to do in Module 2"
    ],
    [
-    132,
+    123,
     "Unit 1: a clean host and a protected report folder"
    ],
    [
-    180,
+    170,
     "Unit 2: consent and roles, two sources side by side"
    ],
    [
-    240,
+    227,
     "What consent leaves behind: a delegated grant"
    ],
    [
-    297,
+    281,
     "Unit 3: connect in GCC, the tenant's own cloud"
    ],
    [
-    336,
+    319,
     "Where agencies are: each service in GCC"
    ],
    [
-    376,
+    357,
     "Unit 4: the run, then hash the export first"
    ],
    [
-    424,
+    403,
     "Lab 2, steps 1 to 3: host, consent, review the grant"
    ],
    [
-    483,
+    457,
     "Lab 2, steps 4 to 6: connect, run, hash, back out"
    ],
    [
-    531,
+    504,
     "The federal requirement and evidence for Module 2"
    ],
    [
-    586,
+    555,
     "Check yourself: two questions on Module 2"
    ],
    [
-    626,
+    594,
     "Summary: a safe run, hashed before it's opened"
    ]
   ],

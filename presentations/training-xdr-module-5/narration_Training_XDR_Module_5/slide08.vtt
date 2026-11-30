@@ -1,80 +1,80 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.850
+00:00:00.100 --> 00:00:04.363
 Lab 2 runs the guide's validate steps
 in a test tenant, never production.
 
 2
-00:00:04.850 --> 00:00:07.850
+00:00:04.363 --> 00:00:07.087
 The authors haven't run
 them, as the page says.
 
 3
-00:00:07.850 --> 00:00:12.175
+00:00:07.087 --> 00:00:11.375
 Every step reads, apart from the evidence
 files it writes in your own folder.
 
 4
-00:00:12.175 --> 00:00:15.770
+00:00:11.375 --> 00:00:14.868
 You need Module 1's test tenant,
 reader account and test device,
 
 5
-00:00:15.770 --> 00:00:19.858
+00:00:14.868 --> 00:00:18.841
 an account that can view the Defender
 portal's settings, and the ladder
 
 6
-00:00:19.858 --> 00:00:24.087
+00:00:18.841 --> 00:00:22.950
 decision record for the test tenant, or
 the guide's Step 9 as the reference.
 
 7
-00:00:24.087 --> 00:00:26.437
+00:00:22.950 --> 00:00:25.138
 Step one runs on the test device.
 
 8
-00:00:26.437 --> 00:00:31.063
+00:00:25.138 --> 00:00:29.162
 It's Microsoft Learn's command that reads
 the sensor version from the registry.
 
 9
-00:00:31.063 --> 00:00:35.024
+00:00:29.162 --> 00:00:33.038
 Contain user needs ten point
 eight four seven zero or later.
 
 10
-00:00:35.024 --> 00:00:38.762
+00:00:33.038 --> 00:00:36.476
 Step two is a click path in the
 Defender portal for your cloud.
 
 11
-00:00:38.762 --> 00:00:44.026
+00:00:36.476 --> 00:00:41.337
 Open the devices page under automated
 responses and note each device group's level.
 
 12
-00:00:44.026 --> 00:00:47.825
+00:00:41.337 --> 00:00:44.899
 Then open the identities page
 and note the excluded users.
 
 13
-00:00:47.825 --> 00:00:50.263
+00:00:44.899 --> 00:00:47.387
 Compare both with the
 ladder decision record.
 
 14
-00:00:50.263 --> 00:00:53.466
+00:00:47.387 --> 00:00:50.346
 The guide's pass: every
 server group at a semi level,
 
 15
-00:00:53.466 --> 00:00:57.138
+00:00:50.346 --> 00:00:53.737
 every workstation group at
 full or a recorded exception,
 
 16
-00:00:57.138 --> 00:01:01.250
+00:00:53.737 --> 00:00:57.500
 and the emergency access accounts
 in the identity exclusions.

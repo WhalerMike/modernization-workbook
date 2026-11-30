@@ -1,72 +1,72 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.037
+00:00:00.100 --> 00:00:02.837
 Step three lists the
 permissions the read needs.
 
 2
-00:00:03.037 --> 00:00:07.450
+00:00:02.837 --> 00:00:06.862
 Four: Group dot Read Basic dot All,
 and the three PIM for Groups reads,
 
 3
-00:00:07.450 --> 00:00:12.825
+00:00:06.862 --> 00:00:11.825
 for assignment schedules, eligibility
 schedules and role management policies.
 
 4
-00:00:12.825 --> 00:00:14.500
+00:00:11.825 --> 00:00:13.412
 Nothing ends in ReadWrite.
 
 5
-00:00:14.500 --> 00:00:18.413
+00:00:13.412 --> 00:00:16.912
 Step four plans against the
 fictional tenant, as a dry run.
 
 6
-00:00:18.413 --> 00:00:20.597
+00:00:16.912 --> 00:00:19.020
 You give it the cloud, the fixture,
 
 7
-00:00:20.597 --> 00:00:24.075
+00:00:19.020 --> 00:00:22.376
 the desired state file, the
 date and an output folder.
 
 8
-00:00:24.075 --> 00:00:27.575
+00:00:22.376 --> 00:00:25.413
 The read raises eleven
 findings and three warnings.
 
 9
-00:00:27.575 --> 00:00:30.648
+00:00:25.413 --> 00:00:28.389
 The plan has ten changes:
 three assignments,
 
 10
-00:00:30.648 --> 00:00:33.550
+00:00:28.389 --> 00:00:31.200
 two eligibilities and five policy rules.
 
 11
-00:00:33.550 --> 00:00:36.450
+00:00:31.200 --> 00:00:34.064
 The guards all passed, so
 the plan could be applied,
 
 12
-00:00:36.450 --> 00:00:39.986
+00:00:34.064 --> 00:00:37.556
 but the run warns that it selects
 an authentication context,
 
 13
-00:00:39.986 --> 00:00:43.663
+00:00:37.556 --> 00:00:41.188
 so the apply will also need the
 Activation Gate Checked switch.
 
 14
-00:00:43.663 --> 00:00:46.086
+00:00:41.188 --> 00:00:43.482
 And it's a dry run, so nothing was sent:
 
 15
-00:00:46.086 --> 00:00:49.820
+00:00:43.482 --> 00:00:46.970
 review the diff and the plan,
 then run again with Apply.

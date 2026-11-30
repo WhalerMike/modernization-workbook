@@ -1,64 +1,64 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.239
+00:00:00.100 --> 00:00:02.108
 Step four connects as the reader,
 
 2
-00:00:02.239 --> 00:00:06.375
+00:00:02.108 --> 00:00:05.900
 after activating its roles in
 pim, in a new PowerShell session.
 
 3
-00:00:06.375 --> 00:00:09.875
+00:00:05.900 --> 00:00:09.300
 The command on the slide is
 for G C C and commercial.
 
 4
-00:00:09.875 --> 00:00:13.638
+00:00:09.300 --> 00:00:12.912
 Then confirm the session's
 tenant, environment and account.
 
 5
-00:00:13.638 --> 00:00:17.175
+00:00:12.912 --> 00:00:16.187
 Step five runs the assessment
 and hashes the export.
 
 6
-00:00:17.175 --> 00:00:20.912
+00:00:16.187 --> 00:00:19.925
 Keep the report folder:
 Modules 3 and 4 read it.
 
 7
-00:00:20.912 --> 00:00:24.188
+00:00:19.925 --> 00:00:23.213
 Step six backs it all out,
 when you finish the path.
 
 8
-00:00:24.188 --> 00:00:28.463
+00:00:23.213 --> 00:00:27.112
 Disconnect, and remove the reader's
 role assignments in the test tenant.
 
 9
-00:00:28.463 --> 00:00:32.402
+00:00:27.112 --> 00:00:31.022
 If you consented on a dedicated
 application, remove its grant as a
 
 10
-00:00:32.402 --> 00:00:36.487
+00:00:31.022 --> 00:00:35.076
 Cloud Application Administrator,
 with the grant I D from step three.
 
 11
-00:00:36.487 --> 00:00:39.807
+00:00:35.076 --> 00:00:37.837
 Don't revoke the shared
 Microsoft Graph PowerShell
 
 12
-00:00:39.807 --> 00:00:42.587
+00:00:37.837 --> 00:00:40.150
 grant if anything else
 in the tenant uses it.
 
 13
-00:00:42.587 --> 00:00:44.470
+00:00:40.150 --> 00:00:42.100
 Then delete the report folder.
