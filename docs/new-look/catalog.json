@@ -7,7 +7,7 @@
    "Developer workbook",
    "Book",
    "Companion guide",
-   "Lab",
+   "Lab set",
    "Video series"
   ],
   "role": [
@@ -28,8 +28,8 @@
    "Defender XDR",
    "Global Secure Access",
    "Azure",
-   "DNS and DDI",
-   "Network",
+   "DNS, DHCP and IPAM",
+   "Network and SD-WAN",
    "HR-driven identity",
    "Privileged access",
    "Non-person identity",
@@ -37,8 +37,8 @@
    "PKI and certificates",
    "Security operations",
    "Information protection",
-   "Data platform",
-   "Cloud provider notices",
+   "Data platform and SQL Server",
+   "Provider notices",
    "ServiceNow and automation",
    "Application modernization",
    "Compliance and authorization",
@@ -91,7 +91,17 @@
   },
   {
    "name": "Executive",
-   "blurb": "Why modernize, what it costs, and the decisions to bring."
+   "blurb": "Why modernize, what it costs, and the decisions to bring.",
+   "start": [
+    {
+     "text": "Start here: the 7-minute briefing",
+     "href": "docs/start-here.md"
+    },
+    {
+     "text": "Book presentations",
+     "href": "docs/presentations/index.md"
+    }
+   ]
   }
  ],
  "items": [
@@ -114,7 +124,7 @@
     "Cloud and platform engineer"
    ],
    "topics": [
-    "DNS and DDI"
+    "DNS, DHCP and IPAM"
    ],
    "status": "Approved",
    "family": null,
@@ -145,7 +155,7 @@
    ],
    "status": "Approved",
    "family": "application-modernization",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/azure-security/index.md",
@@ -170,11 +180,11 @@
    "topics": [
     "Defender XDR",
     "Azure",
-    "DNS and DDI"
+    "DNS, DHCP and IPAM"
    ],
    "status": "Approved",
    "family": "azure-security",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/attribute-driven-migration/index.md",
@@ -230,11 +240,11 @@
     "Entra ID",
     "Active Directory",
     "Azure",
-    "Data platform"
+    "Data platform and SQL Server"
    ],
    "status": "Approved",
    "family": "data-platform",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/defender-xdr/index.md",
@@ -247,7 +257,7 @@
    "reading_minutes": 61,
    "reading_source": "estimate",
    "videos": 5,
-   "video_minutes": 62,
+   "video_minutes": 61,
    "level": "Intermediate",
    "level_source": "page",
    "roles": [
@@ -285,11 +295,11 @@
    "topics": [
     "Active Directory",
     "Azure",
-    "DNS and DDI"
+    "DNS, DHCP and IPAM"
    ],
    "status": "Approved",
    "family": "dns-dhcp-ipam",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/global-secure-access/index.md",
@@ -302,7 +312,7 @@
    "reading_minutes": 275,
    "reading_source": "page",
    "videos": 6,
-   "video_minutes": 71,
+   "video_minutes": 70,
    "level": "Intermediate",
    "level_source": "page",
    "roles": [
@@ -320,7 +330,7 @@
    ],
    "status": "Approved",
    "family": "global-secure-access",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/help-desk-automation/index.md",
@@ -351,7 +361,7 @@
    ],
    "status": "Approved",
    "family": "help-desk-automation",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/hr-driven-identity/index.md",
@@ -379,7 +389,7 @@
    ],
    "status": "Approved",
    "family": "hr-driven-identity",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/information-protection/index.md",
@@ -407,7 +417,7 @@
    ],
    "status": "Approved",
    "family": "information-protection",
-   "featured": true
+   "featured": false
   },
   {
    "id": "path:ms-automation",
@@ -437,7 +447,7 @@
    ],
    "status": "Approved",
    "family": "ms-automation",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/non-person-identity/index.md",
@@ -493,7 +503,7 @@
    ],
    "status": "Approved",
    "family": "pki",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/privileged-access/index.md",
@@ -506,7 +516,7 @@
    "reading_minutes": 440,
    "reading_source": "page",
    "videos": 8,
-   "video_minutes": 114,
+   "video_minutes": 113,
    "level": "Intermediate",
    "level_source": "page",
    "roles": [
@@ -522,7 +532,7 @@
    ],
    "status": "Approved",
    "family": "privileged-access",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/provider-notices/index.md",
@@ -546,11 +556,11 @@
    ],
    "topics": [
     "Azure",
-    "Cloud provider notices"
+    "Provider notices"
    ],
    "status": "Approved",
    "family": "provider-notices",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/daily-checks-dashboard/index.md",
@@ -582,7 +592,7 @@
    ],
    "status": "Approved",
    "family": "daily-checks-dashboard",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/network-sd-wan/index.md",
@@ -604,11 +614,11 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Network"
+    "Network and SD-WAN"
    ],
    "status": "Approved",
    "family": "network-sd-wan",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/training/zero-trust-assessment/index.md",
@@ -621,7 +631,7 @@
    "reading_minutes": 180,
    "reading_source": "page",
    "videos": 4,
-   "video_minutes": 47,
+   "video_minutes": 46,
    "level": "Intermediate",
    "level_source": "page",
    "roles": [
@@ -662,7 +672,7 @@
    ],
    "status": "Approved",
    "family": "ticket-to-machine",
-   "featured": true
+   "featured": false
   },
   {
    "id": "docs/books/guides/attribute-driven-migration-implementation.md",
@@ -819,7 +829,7 @@
     "Cloud and platform engineer"
    ],
    "topics": [
-    "Network"
+    "Network and SD-WAN"
    ],
    "status": "Approved",
    "family": "cisco-sdwan",
@@ -860,7 +870,7 @@
    "reading_minutes": 56,
    "reading_source": "estimate",
    "videos": 1,
-   "video_minutes": 17,
+   "video_minutes": 16,
    "level": "Intermediate",
    "level_source": "audience",
    "roles": [
@@ -1000,7 +1010,7 @@
     "Cloud and platform engineer"
    ],
    "topics": [
-    "DNS and DDI"
+    "DNS, DHCP and IPAM"
    ],
    "status": "Approved",
    "family": "infoblox-nios",
@@ -1094,7 +1104,7 @@
    "reading_minutes": 73,
    "reading_source": "estimate",
    "videos": 2,
-   "video_minutes": 35,
+   "video_minutes": 34,
    "level": "Intermediate",
    "level_source": "audience",
    "roles": [
@@ -1186,7 +1196,7 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Cloud provider notices"
+    "Provider notices"
    ],
    "status": "Approved",
    "family": "provider-notices",
@@ -1200,7 +1210,7 @@
    "url": "docs/books/guides/msa-request-pack.html",
    "count": null,
    "unit": "steps",
-   "reading_minutes": 20,
+   "reading_minutes": 22,
    "reading_source": "estimate",
    "videos": 0,
    "video_minutes": 0,
@@ -1227,10 +1237,10 @@
    "url": "docs/books/guides/service-account-migration.html",
    "count": null,
    "unit": "steps",
-   "reading_minutes": 113,
+   "reading_minutes": 116,
    "reading_source": "estimate",
    "videos": 1,
-   "video_minutes": 27,
+   "video_minutes": 30,
    "level": "Intermediate",
    "level_source": "audience",
    "roles": [
@@ -1366,7 +1376,7 @@
    "reading_minutes": 49,
    "reading_source": "estimate",
    "videos": 1,
-   "video_minutes": 15,
+   "video_minutes": 14,
    "level": "Intermediate",
    "level_source": "audience",
    "roles": [
@@ -1529,7 +1539,7 @@
    "url": "docs/project-plans/developer-workbooks/help-desk-automation/index.html",
    "count": 6,
    "unit": "chapters",
-   "reading_minutes": 114,
+   "reading_minutes": 115,
    "reading_source": "estimate",
    "videos": 0,
    "video_minutes": 0,
@@ -1611,7 +1621,7 @@
    "url": "docs/project-plans/developer-workbooks/non-person-identity/index.html",
    "count": 13,
    "unit": "chapters",
-   "reading_minutes": 561,
+   "reading_minutes": 562,
    "reading_source": "estimate",
    "videos": 13,
    "video_minutes": 155,
@@ -1678,7 +1688,7 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Cloud provider notices"
+    "Provider notices"
    ],
    "status": "Approved",
    "family": "provider-notices",
@@ -1703,7 +1713,7 @@
     "Developer"
    ],
    "topics": [
-    "Data platform"
+    "Data platform and SQL Server"
    ],
    "status": "Approved",
    "family": "sql-server-identity",
@@ -1769,7 +1779,7 @@
    "url": "docs/books/b00-orientation/index.html",
    "count": 14,
    "unit": "chapters",
-   "reading_minutes": 259,
+   "reading_minutes": 260,
    "reading_source": "estimate",
    "videos": 2,
    "video_minutes": 38,
@@ -1821,10 +1831,10 @@
    "url": "docs/books/b02-identity/index.html",
    "count": 15,
    "unit": "chapters",
-   "reading_minutes": 464,
+   "reading_minutes": 465,
    "reading_source": "estimate",
    "videos": 3,
-   "video_minutes": 52,
+   "video_minutes": 51,
    "level": "Unrated",
    "level_source": "none",
    "roles": [
@@ -1941,7 +1951,7 @@
     "Executive"
    ],
    "topics": [
-    "Data platform"
+    "Data platform and SQL Server"
    ],
    "status": "Approved",
    "family": null,
@@ -1992,7 +2002,7 @@
     "Executive"
    ],
    "topics": [
-    "DNS and DDI"
+    "DNS, DHCP and IPAM"
    ],
    "status": "Approved",
    "family": null,
@@ -2018,7 +2028,7 @@
     "Executive"
    ],
    "topics": [
-    "Network",
+    "Network and SD-WAN",
     "Compliance and authorization"
    ],
    "status": "Approved",
@@ -2033,7 +2043,7 @@
    "url": "docs/books/b10-cloud-boundary/index.html",
    "count": 13,
    "unit": "chapters",
-   "reading_minutes": 252,
+   "reading_minutes": 253,
    "reading_source": "estimate",
    "videos": 3,
    "video_minutes": 56,
@@ -2137,7 +2147,7 @@
    "url": "docs/books/b14-compliance/index.html",
    "count": 21,
    "unit": "chapters",
-   "reading_minutes": 451,
+   "reading_minutes": 452,
    "reading_source": "estimate",
    "videos": 2,
    "video_minutes": 28,
@@ -2164,7 +2174,7 @@
    "url": "docs/books/b15-day2-operations/index.html",
    "count": 16,
    "unit": "chapters",
-   "reading_minutes": 427,
+   "reading_minutes": 428,
    "reading_source": "estimate",
    "videos": 4,
    "video_minutes": 56,
@@ -2179,7 +2189,7 @@
    ],
    "topics": [
     "Entra ID",
-    "Cloud provider notices",
+    "Provider notices",
     "Compliance and authorization"
    ],
    "status": "Draft",
@@ -2277,7 +2287,7 @@
    "url": "docs/books/b20-information-protection/index.html",
    "count": 13,
    "unit": "chapters",
-   "reading_minutes": 265,
+   "reading_minutes": 266,
    "reading_source": "estimate",
    "videos": 1,
    "video_minutes": 16,
@@ -2558,7 +2568,7 @@
   },
   {
    "id": "docs/training/labs.md#am",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Application Modernization",
    "description": "16 hands-on labs across 8 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Application Modernization.",
    "url": "docs/training/labs.html#am",
@@ -2585,7 +2595,7 @@
   },
   {
    "id": "docs/training/labs.md#azs",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Azure Security",
    "description": "16 hands-on labs across 8 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Azure Security.",
    "url": "docs/training/labs.html#azs",
@@ -2606,7 +2616,7 @@
    "topics": [
     "Defender XDR",
     "Azure",
-    "DNS and DDI"
+    "DNS, DHCP and IPAM"
    ],
    "status": "Approved",
    "family": "azure-security",
@@ -2614,7 +2624,7 @@
   },
   {
    "id": "docs/training/labs.md#xdr",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Defender XDR",
    "description": "16 hands-on labs across 8 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Defender XDR.",
    "url": "docs/training/labs.html#xdr",
@@ -2641,7 +2651,7 @@
   },
   {
    "id": "docs/training/labs.md#gsa",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Global Secure Access",
    "description": "16 hands-on labs across 8 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Global Secure Access.",
    "url": "docs/training/labs.html#gsa",
@@ -2672,7 +2682,7 @@
   },
   {
    "id": "docs/training/labs.md#ht",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Help Desk Automation",
    "description": "10 hands-on labs across 5 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Help Desk Automation.",
    "url": "docs/training/labs.html#ht",
@@ -2703,7 +2713,7 @@
   },
   {
    "id": "docs/training/labs.md#hr",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building HR-Driven Identity",
    "description": "14 hands-on labs across 7 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building HR-Driven Identity.",
    "url": "docs/training/labs.html#hr",
@@ -2731,7 +2741,7 @@
   },
   {
    "id": "docs/training/labs.md#ip",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Information Protection",
    "description": "18 hands-on labs across 9 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Information Protection.",
    "url": "docs/training/labs.html#ip",
@@ -2759,7 +2769,7 @@
   },
   {
    "id": "docs/training/labs.md#npi",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Non-Person Identity",
    "description": "24 hands-on labs across 12 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Non-Person Identity.",
    "url": "docs/training/labs.html#npi",
@@ -2789,7 +2799,7 @@
   },
   {
    "id": "docs/training/labs.md#pa",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Privileged Access",
    "description": "16 hands-on labs across 8 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Privileged Access.",
    "url": "docs/training/labs.html#pa",
@@ -2818,7 +2828,7 @@
   },
   {
    "id": "docs/training/labs.md#pn",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Provider Notices",
    "description": "14 hands-on labs across 7 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Provider Notices.",
    "url": "docs/training/labs.html#pn",
@@ -2838,7 +2848,7 @@
    ],
    "topics": [
     "Azure",
-    "Cloud provider notices"
+    "Provider notices"
    ],
    "status": "Approved",
    "family": "provider-notices",
@@ -2846,7 +2856,7 @@
   },
   {
    "id": "docs/training/labs.md#sql",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building SQL Server Identity",
    "description": "18 hands-on labs across 9 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building SQL Server Identity.",
    "url": "docs/training/labs.html#sql",
@@ -2862,7 +2872,7 @@
     "Cloud and platform engineer"
    ],
    "topics": [
-    "Data platform"
+    "Data platform and SQL Server"
    ],
    "status": "Approved",
    "family": "sql-server-identity",
@@ -2870,7 +2880,7 @@
   },
   {
    "id": "docs/training/labs.md#adm",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building the Attribute-Driven Migration (Book 19)",
    "description": "20 hands-on labs across 10 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building the Attribute-Driven Migration (Book 19).",
    "url": "docs/training/labs.html#adm",
@@ -2901,7 +2911,7 @@
   },
   {
    "id": "docs/training/labs.md#dc",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building the Daily Checks Workbook",
    "description": "6 hands-on labs across 3 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building the Daily Checks Workbook.",
    "url": "docs/training/labs.html#dc",
@@ -2921,7 +2931,7 @@
   },
   {
    "id": "docs/training/labs.md#ttm",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Building Ticket-to-Machine",
    "description": "16 hands-on labs across 8 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Ticket-to-Machine.",
    "url": "docs/training/labs.html#ttm",
@@ -2948,7 +2958,7 @@
   },
   {
    "id": "docs/training/labs.md#ddi",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: DNS, DHCP and IPAM learning path",
    "description": "12 hands-on labs across 6 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. The DNS, DHCP and IPAM learning path.",
    "url": "docs/training/labs.html#ddi",
@@ -2968,7 +2978,7 @@
    "topics": [
     "Active Directory",
     "Azure",
-    "DNS and DDI"
+    "DNS, DHCP and IPAM"
    ],
    "status": "Approved",
    "family": "dns-dhcp-ipam",
@@ -2976,7 +2986,7 @@
   },
   {
    "id": "docs/training/labs.md#ms-automation",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Microsoft Automation learning path",
    "description": "8 hands-on labs across 4 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Microsoft Automation learning path.",
    "url": "docs/training/labs.html#ms-automation",
@@ -3006,7 +3016,7 @@
   },
   {
    "id": "docs/training/labs.md#pki",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: PKI and Certificates learning path",
    "description": "14 hands-on labs across 7 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. The PKI and Certificates learning path.",
    "url": "docs/training/labs.html#pki",
@@ -3032,7 +3042,7 @@
   },
   {
    "id": "docs/training/labs.md#network-sd-wan",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: SD-WAN governor learning path",
    "description": "8 hands-on labs across 4 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. The SD-WAN governor learning path.",
    "url": "docs/training/labs.html#network-sd-wan",
@@ -3050,7 +3060,7 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Network"
+    "Network and SD-WAN"
    ],
    "status": "Approved",
    "family": "network-sd-wan",
@@ -3058,7 +3068,7 @@
   },
   {
    "id": "docs/training/labs.md#zta",
-   "type": "Lab",
+   "type": "Lab set",
    "title": "Labs: Zero Trust Assessment learning path",
    "description": "6 hands-on labs across 4 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. The Zero Trust Assessment learning path.",
    "url": "docs/training/labs.html#zta",
@@ -3094,7 +3104,7 @@
    "reading_minutes": null,
    "reading_source": null,
    "videos": 90,
-   "video_minutes": 1472,
+   "video_minutes": 1473,
    "level": "Unrated",
    "level_source": "none",
    "roles": [],
@@ -3114,7 +3124,7 @@
    "reading_minutes": null,
    "reading_source": null,
    "videos": 84,
-   "video_minutes": 849,
+   "video_minutes": 848,
    "level": "Unrated",
    "level_source": "none",
    "roles": [],
@@ -3154,7 +3164,7 @@
    "reading_minutes": null,
    "reading_source": null,
    "videos": 91,
-   "video_minutes": 1198,
+   "video_minutes": 1194,
    "level": "Unrated",
    "level_source": "none",
    "roles": [],

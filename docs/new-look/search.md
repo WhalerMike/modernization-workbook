@@ -1,10 +1,8 @@
 ---
 title: "Search"
 subtitle: "Full-text search of every page, with tabs by type of content and a filter by book"
-description: "New Look preview: full-text search of the workbook (Pagefind), with scope tabs for books, guides, training, workbooks, videos and reference, and filters by book and audience."
+description: "Full-text search of the workbook (Pagefind), with scope tabs for books, guides, training, workbooks, videos and reference, and filters by book and audience."
 doc-type: section-landing
-research-status: draft
-review-status: pending
 page-layout: full
 toc: false
 css: new-look.css

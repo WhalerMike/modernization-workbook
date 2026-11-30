@@ -1,14 +1,17 @@
-# New Look: the second build of the site, for Mike's review. The current site
-# (_quarto.yml) is unchanged and still publishes at the site root; the New Look
-# publishes the same source pages under /new-look/.
+# The site's design ("New Look"): the build published at the site root. It renders
+# the same source pages as _quarto.yml with its own navbar, CSS and filters. The
+# previous design (_quarto.yml on its own, with the _quarto-classic.yml profile) is
+# published under /classic/ for comparison; the deploy workflow
+# (.github/workflows/quarto-pages.yml) builds both and scripts/newlook/assemble.py
+# puts them together.
 #
 # Not a Quarto profile file on its own: Quarto merges a profile into _quarto.yml
 # and concatenates lists, so a profile can add a navbar item or a filter but
 # can't replace the navbar or the sidebars. scripts/newlook/render.py builds the
-# New Look's configuration instead: it reads _quarto.yml, replaces the navbar
-# (generated from the folders, so new books, guides, paths and workbooks appear
-# by themselves), adds to the sidebars and the lists below, and renders with it.
-# Render the New Look with:
+# configuration instead: it reads _quarto.yml, replaces the navbar (generated
+# from the folders, so new books, guides, paths and workbooks appear by
+# themselves), adds to the sidebars and the lists below, and renders with it.
+# Render it with:
 #
 #   python scripts/newlook/render.py                 # every page, into _site-newlook/
 #   python scripts/newlook/render.py docs/new-look   # some pages or folders
@@ -18,23 +21,22 @@
 # comment says "replaces".
 
 project:
-  # Replaces. The deploy workflow copies it to _site/new-look/.
+  # Replaces. The deploy workflow publishes it at the site root.
   output-dir: _site-newlook
   render:
     - "docs/new-look/**/*.md"
-  # index.qmd (the current site's home page) isn't rendered; the New Look's
-  # index.html forwards to docs/new-look/ (scripts/newlook/postrender.py).
+  # index.qmd (the previous design's home page) isn't rendered: the home page is
+  # docs/new-look/index.md, which scripts/newlook/postrender.py publishes as index.html.
   render-exclude:
     - "index.qmd"
   pre-render:
     # The Browse catalog (docs/new-look/catalog.json).
     - scripts/build_catalog.py
-    # What the New Look adds to each page (_newlook/context/), the GCC
-    # availability index and the reading plans (docs/new-look/).
+    # What the design adds to each page (_newlook/context/), the home page's parts,
+    # the GCC availability index and the reading plans (docs/new-look/).
     - scripts/newlook/build_context.py
   post-render:
-    # Forwarding home page; links to files only the current site publishes
-    # (downloads, Word editions) point there.
+    # The home page at the site root, and docs/new-look/index.html forwarding to it.
     - scripts/newlook/postrender.py
   resources:
     - "docs/new-look/catalog.json"
@@ -43,8 +45,8 @@ project:
 
 website:
   # Replaces.
-  site-url: https://whalermike.github.io/modernization-workbook/new-look/
-  title: "Federal Modernization Workbook (New Look preview)"
+  site-url: https://whalermike.github.io/modernization-workbook/
+  title: "Federal Modernization Workbook"
 
 format:
   html:
@@ -56,7 +58,5 @@ format:
       - newlook/newlook.lua
     css:
       - newlook/newlook.css
-    include-before-body:
-      - file: newlook/preview-banner.html
     include-after-body:
       - file: newlook/newlook-nav.html

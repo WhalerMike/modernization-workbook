@@ -20,9 +20,12 @@ links, docs/presentations/videos.json, docs/training/labs.md, the catalog
        pages and guides;
     9. portal-or-code tabs where data/newlook/tabs.yml supplies the portal side.
 - docs/new-look/gcc-availability.md: every page's GCC availability section.
-- docs/new-look/_topics.md: the topic cards that lead the home page (data/topics.yml).
-- docs/new-look/_intro.md and _checked.md: the current home page's pitch, main buttons
-  and "Built to be checked" band (index.qmd), so the two homes say the same thing.
+- The home page's parts (docs/new-look/index.md includes them): _topics.md, the topic
+  hubs by group (data/topics.yml and the Topics menu in _quarto.yml); _roles.md, the
+  roles and their reading plans; _paths.md, the featured learning paths; _more.md, the
+  catalog counts and the classic home's buttons; _checked.md, the classic home's
+  "Built to be checked" band. The home's title and subtitle are the classic home's
+  headline and pitch (index.qmd), so the two homes say the same thing.
 - docs/new-look/plans/*.md: reading plans by role (data/newlook/reading-plans.yml).
   Those pages are committed; `--check` fails if they're out of date.
 
@@ -51,13 +54,17 @@ ROOT = Path(os.environ.get("QUARTO_PROJECT_DIR") or Path(__file__).resolve().par
 CONTEXT = Path("_newlook/context")
 GCC_PAGE = Path("docs/new-look/gcc-availability.md")
 PLANS_DIR = Path("docs/new-look/plans")
-# The topic cards that lead the New Look home page (docs/new-look/index.md includes it).
+# The home page's generated parts (docs/new-look/index.md includes them): the topic
+# hubs by group, the roles, the featured learning paths, the catalog counts with the
+# classic home's buttons, and the classic home's "Built to be checked" band. The home's
+# title and subtitle are the classic home's headline and pitch (index.qmd), so the two
+# homes never disagree.
 TOPICS_INCLUDE = Path("docs/new-look/_topics.md")
-# The current home page's pitch, its main buttons and its verification band, read from
-# index.qmd so the two homes never disagree (docs/new-look/index.md includes both).
-INTRO_INCLUDE = Path("docs/new-look/_intro.md")
+ROLES_INCLUDE = Path("docs/new-look/_roles.md")
+PATHS_INCLUDE = Path("docs/new-look/_paths.md")
+MORE_INCLUDE = Path("docs/new-look/_more.md")
 CHECKED_INCLUDE = Path("docs/new-look/_checked.md")
-# The current home's buttons the New Look keeps, by their text.
+# The classic home's buttons the home page keeps, by their text.
 INTRO_BUTTONS = ("Start here: 7-minute briefing", "Start Kit scripts (.zip)", "Help Desk Kit (.zip)")
 GCC_ALIAS = "gcc-availability"
 # Folders and pages the New Look publishes (the current site's render list).
@@ -308,7 +315,7 @@ class Site:
         rows.append(("Modules", str(it["count"] or "")))
         rows.append(("Time", (("about " if it["reading_source"] == "estimate" else "") + duration(it["reading_minutes"])) if it["reading_minutes"] else ""))
         rows.append(("Video", duration(it["video_minutes"])))
-        lab = next((x for x in self.catalog["items"] if x["type"] == "Lab" and x.get("family") == it.get("family")), None)
+        lab = next((x for x in self.catalog["items"] if x["type"] == "Lab set" and x.get("family") == it.get("family")), None)
         if lab:
             rows.append(("Labs", f'<a href="{esc(href(p, lab["id"]))}">{lab["count"]} labs</a>'))
         rows.append(("Status", it["status"] if it["status"] != "Not tracked" else ""))
@@ -353,7 +360,7 @@ class Site:
                 if key:
                     groups[key].append((x["title"], x["id"]))
                     if x["type"] == "Learning path":
-                        lab = next((l for l in self.catalog["items"] if l["type"] == "Lab" and l.get("family") == x.get("family")), None)
+                        lab = next((l for l in self.catalog["items"] if l["type"] == "Lab set" and l.get("family") == x.get("family")), None)
                         if lab and (lab["title"], lab["id"]) not in groups["Labs"]:
                             groups["Labs"].append((lab["title"], lab["id"]))
             groups["Reference"] += [(self.title(q), q) for q in self.pages
@@ -362,7 +369,7 @@ class Site:
             groups["Overview"] += [(self.title(self.books[n]), self.books[n]) for n in books if n in self.books]
             for x in self.family_items(p):
                 key = {"Implementation guide": "Build", "Developer workbook": "Build", "Companion guide": "Overview",
-                       "Learning path": "Train", "Lab": "Labs", "Book": "Overview"}.get(x["type"])
+                       "Learning path": "Train", "Lab set": "Labs", "Book": "Overview"}.get(x["type"])
                 if key and (x["title"], x["id"]) not in groups[key]:
                     groups[key].append((x["title"], x["id"]))
             for _, text, ident in self.gcc_sections(p)[:1]:
@@ -412,7 +419,7 @@ class Site:
             rows.append(("Guide step", f"{self.title(g)}, {step.group(1).title()} {step.group(2)}" if step else self.title(g), target))
         if label in ("Implementation guide", "Guide"):
             for x in self.family_items(p):
-                if x["type"] in ("Developer workbook", "Learning path", "Lab"):
+                if x["type"] in ("Developer workbook", "Learning path", "Lab set"):
                     rows.append((x["type"], re.sub(r"^Learning path:\s*", "", x["title"]), x["id"]))
         for c in self.learn_cards(p, limit=2):
             rows.append((f"Microsoft Learn {c['kind'].lower()}", c["title"], c["url"]))
@@ -472,16 +479,14 @@ class Site:
             "---",
             'title: "GCC availability"',
             'subtitle: "Every section of the workbook that says what Microsoft 365 GCC (Moderate) and commercial Azure offer"',
-            'description: "New Look preview: an index of the workbook\'s government-cloud availability sections, by page, generated from the pages\' own headings."',
+            'description: "An index of the workbook\'s government-cloud availability sections, by page, generated from the pages\' own headings."',
             "doc-type: reference",
             "hide-description: true",
-            "research-status: draft",
-            "review-status: pending",
             "---",
             GENERATED,
             "",
             "The workbook covers Microsoft 365 GCC (Moderate) with commercial Azure. Pages say what is and isn't "
-            "available there in their own sections, under several headings. This index lists each one; in the New Look, "
+            "available there in their own sections, under several headings. This index lists each one; on this site, "
             f"every page's first such section also answers to `#{GCC_ALIAS}`.",
             "",
         ]
@@ -497,8 +502,8 @@ class Site:
         plans = self.data.get("reading-plans", {}).get("plans") or []
         index = ["---", 'title: "Reading plans"',
                  'subtitle: "A few weeks of reading and labs for each role, in order"',
-                 'description: "New Look preview: reading plans by role, each a few milestones of a week, built from the workbook\'s learning paths, guides, workbooks, books and labs."',
-                 "doc-type: section-landing", "hide-description: true", "research-status: draft", "review-status: pending", "---", GENERATED, "",
+                 'description: "Reading plans by role, each a few milestones of a week, built from the workbook\'s learning paths, guides, workbooks, books and labs."',
+                 "doc-type: section-landing", "hide-description: true", "---", GENERATED, "",
                  "Each plan is a short list of milestones, about a week each, following Microsoft Learn's advice for "
                  "a plan: no milestone over 14 days and no plan over 30 days. The times come from the pages: a learning "
                  "path's stated total, otherwise an estimate from its length. Nothing is tracked.", "",
@@ -506,8 +511,8 @@ class Site:
         for plan in plans:
             slug = plan["slug"]
             lines = ["---", f'title: "Reading plan: {plan["role"]}"', f'subtitle: "{plan["intro"]}"',
-                     f'description: "New Look preview: a reading plan for the {plan["role"].lower()} role, in milestones of about a week."',
-                     "doc-type: section-landing", "hide-description: true", "research-status: draft", "review-status: pending", "---", GENERATED, ""]
+                     f'description: "A reading plan for the {plan["role"].lower()} role, in milestones of about a week."',
+                     "doc-type: section-landing", "hide-description: true", "---", GENERATED, ""]
             total = 0
             for i, ms in enumerate(plan["milestones"], 1):
                 lines += [f"## {ms['name']}", ""]
@@ -536,36 +541,148 @@ class Site:
         return pages
 
 
+HOME = "docs/new-look/index.md"
+
+
+def _from(to: str) -> str:
+    """A link from the home page source (docs/new-look/) to a site path (a page source or .html)."""
+    return href(HOME, to)
+
+
+def topic_groups(root: Path = ROOT) -> list[tuple[str, list[dict]]]:
+    """The topic hubs (data/topics.yml), in the groups of the site's Topics menu (_quarto.yml).
+    A hub the menu doesn't list yet goes in a last group, "More topics"."""
+    topics = {t["id"]: t for t in yaml.safe_load((root / "data/topics.yml").read_text(encoding="utf-8"))["topics"]}
+    cfg = yaml.safe_load((root / "_quarto.yml").read_text(encoding="utf-8"))
+    menu = next((i.get("menu") or [] for i in cfg["website"]["navbar"].get("left", []) if i.get("text") == "Topics"), [])
+    groups: list[tuple[str, list[dict]]] = []
+    seen: set[str] = set()
+    for entry in menu:
+        text, link = str(entry.get("text") or ""), str(entry.get("href") or "")
+        if not link and text and text != "---":
+            groups.append((text, []))
+            continue
+        m = re.fullmatch(r"docs/topics/([^/]+)\.md", link)
+        if m and m.group(1) in topics and groups:
+            groups[-1][1].append(topics[m.group(1)])
+            seen.add(m.group(1))
+    rest = [t for i, t in topics.items() if i not in seen]
+    if rest:
+        groups.append(("More topics", rest))
+    return [(g, sorted(ts, key=lambda t: t["title"].lower())) for g, ts in groups if ts]
+
+
 def topic_cards(root: Path = ROOT) -> str:
-    """The New Look home's Topics section: one card per topic hub (data/topics.yml,
-    docs/topics/), with its subject line and how many pages belong to it."""
-    topics = yaml.safe_load((root / "data/topics.yml").read_text(encoding="utf-8"))["topics"]
+    """The home page's topics: every topic hub, by group, with how many pages belong to it."""
     members = json.loads((root / "assets/topic-members.json").read_text(encoding="utf-8"))
     count: dict[str, int] = {}
     for page_topics in members.values():
         for m in page_topics:
             count[m["id"]] = count.get(m["id"], 0) + 1
-    lines = ["<!-- Generated by scripts/newlook/build_context.py from data/topics.yml and",
-             "     assets/topic-members.json. Edit those, then run: python scripts/newlook/build_context.py -->",
-             "```{=html}", '<div class="nl-page"><ul class="nl-tiles nl-topic-tiles" aria-label="Topics">']
-    for t in topics:
-        summary = " ".join(str(t.get("summary") or "").split())
-        # The summary's subject: up to its first colon, or its first sentence.
-        short = re.split(r":\s|\.\s", summary, maxsplit=1)[0].rstrip(".")
-        if len(short) > 110:
-            short = short[:107].rsplit(" ", 1)[0].rstrip(",;(") + "…"
-        n = count.get(t["id"], 0)
-        lines += [
-            '  <li class="nl-tile">',
-            # A <p> with a heading role, not an <h3>: Quarto gives a written heading an id and
-            # an anchor link of its own, which covered the card and took a tap to #<id>.
-            f'    <p class="nl-tile-title" role="heading" aria-level="3"><a href="../topics/{esc(t["id"])}.html">{esc(t["title"])}</a></p>',
-            f'    <p class="nl-tile-desc">{esc(short)}</p>',
-            f'    <p class="nl-tile-count">{n} {"page" if n == 1 else "pages"}</p>',
-            "  </li>",
-        ]
-    lines += ["</ul>", '<p class="nl-more"><a href="../topics/index.html">Every topic, and what each one lacks</a></p></div>', "```"]
+    lines = ["<!-- Generated by scripts/newlook/build_context.py from data/topics.yml, the Topics menu in",
+             "     _quarto.yml and assets/topic-members.json. Edit those, then run: python scripts/newlook/build_context.py -->",
+             "```{=html}", '<div class="nl-page nl-topic-groups">']
+    for group, topics in topic_groups(root):
+        lines += ['  <section class="nl-topic-group">',
+                  f'    <p class="nl-group-title" role="heading" aria-level="3">{esc(group)}</p>',
+                  f'    <ul class="nl-topic-list" aria-label="{esc(group)}">']
+        for t in topics:
+            n = count.get(t["id"], 0)
+            lines.append(f'      <li><a href="{_from("docs/topics/" + t["id"] + ".md")}">{esc(t["title"])}</a>'
+                         f' <span class="nl-topic-count">{n} {"page" if n == 1 else "pages"}</span></li>')
+        lines += ["    </ul>", "  </section>"]
+    lines += ["</div>", '<p class="nl-more nl-page"><a href="' + _from("docs/topics/index.md") + '">All topics, compared</a>'
+              " · The count is the pages that belong to each topic.</p>", "```"]
     return "\n".join(lines)
+
+
+def _plural(n: int, one: str, many: str | None = None) -> str:
+    return f"{n} {one if n == 1 else (many or one + 's')}"
+
+
+def role_tiles(site: "Site") -> str:
+    """The home page's roles: each role's reading plan, and its learning paths on Browse.
+    A role with no learning path shows its `start` links (data/catalog-overrides.yml) instead."""
+    plans = {p["role"]: p["slug"] for p in site.data.get("reading-plans", {}).get("plans") or []}
+    items = site.catalog["items"]
+    lines = ["<!-- Generated by scripts/newlook/build_context.py from the catalog's roles (data/catalog-overrides.yml)",
+             "     and data/newlook/reading-plans.yml. Edit those, then run: python scripts/newlook/build_context.py -->",
+             "```{=html}", '<div class="nl-page"><ul class="nl-tiles nl-role-tiles" aria-label="Roles">']
+    for r in site.catalog["roles"]:
+        name = r["name"]
+        paths = sum(1 for i in items if i["type"] == "Learning path" and name in i["roles"])
+        plan = _from(f"{PLANS_DIR.as_posix()}/{plans[name]}.md") if name in plans else None
+        title = f'<a href="{plan}">{esc(name)}</a>' if plan else esc(name)
+        links = []
+        if paths:
+            q = "browse.html?type=Learning+path&role=" + name.replace(" ", "+")
+            links.append(f'<a href="{esc(q)}">{_plural(paths, "learning path")}</a>')
+        else:
+            links += [f'<a href="{_from(s["href"])}">{esc(s["text"])}</a>' for s in r.get("start") or []]
+        if plan:
+            links.append(f'<a href="{plan}">Reading plan</a>')
+        lines += ['  <li class="nl-tile">',
+                  f'    <p class="nl-tile-title" role="heading" aria-level="3">{title}</p>',
+                  f'    <p class="nl-tile-desc">{esc(r.get("blurb") or "")}</p>',
+                  f'    <p class="nl-tile-links">{" · ".join(links)}</p>',
+                  "  </li>"]
+    lines += ["</ul></div>", "```"]
+    return "\n".join(lines)
+
+
+def path_cards(site: "Site") -> str:
+    """The home page's featured learning paths (the catalog's `featured`), with each path's facts."""
+    items = site.catalog["items"]
+    paths = [i for i in items if i["type"] == "Learning path"]
+    featured = [i for i in paths if i.get("featured")]
+    lines = ["<!-- Generated by scripts/newlook/build_context.py from the catalog (featured: in",
+             "     data/catalog-overrides.yml). Edit that, then run: python scripts/newlook/build_context.py -->",
+             "```{=html}", '<div class="nl-page">', '  <ul class="nl-grid nl-featured" aria-label="Featured learning paths">']
+    for i in featured:
+        facts = []
+        if i.get("count"):
+            facts.append(_plural(i["count"], build_catalog_unit(i["unit"]), i["unit"]))
+        if i.get("reading_minutes"):
+            facts.append(("About " if i.get("reading_source") == "estimate" else "") + duration(i["reading_minutes"]) + " reading")
+        if i.get("video_minutes"):
+            facts.append(duration(i["video_minutes"]) + " of video")
+        title = re.sub(r"^Learning path:\s*", "", i["title"])
+        lines += ['    <li class="nl-card nl-type-learning-path">',
+                  f'      <p class="nl-card-title" role="heading" aria-level="3"><a href="{_from(i["url"])}">{esc(title)}</a></p>',
+                  f'      <p class="nl-card-desc">{esc(i.get("description") or "")}</p>']
+        if facts:
+            lines.append('      <ul class="nl-card-meta" aria-label="Details">' + "".join(f"<li>{esc(f)}</li>" for f in facts) + "</ul>")
+        lines.append("    </li>")
+    lines += ["  </ul>",
+              f'  <p class="nl-more"><a href="browse.html?type=Learning+path">All {_plural(len(paths), "learning path")}</a>'
+              " · each a short series of modules, in order, with a lab you run on a laptop and one you can repeat in a test tenant</p>",
+              "</div>", "```"]
+    return "\n".join(lines)
+
+
+UNIT_ONE = {"modules": "module", "chapters": "chapter", "labs": "lab", "videos": "video", "gates": "gate", "steps": "step"}
+
+
+def build_catalog_unit(unit: str) -> str:
+    return UNIT_ONE.get(unit, unit)
+
+
+def catalog_counts(site: "Site") -> str:
+    """One sentence of catalog counts, by type, each a link to Browse filtered to that type."""
+    items = site.catalog["items"]
+    parts = []
+    for t in site.catalog["facets"]["type"]:
+        mine = [i for i in items if i["type"] == t]
+        if not mine:
+            continue
+        q = "browse.html?type=" + t.replace(" ", "+")
+        text = _plural(len(mine), t.lower(), t.lower() if t.endswith("series") else None)
+        if t == "Lab set":
+            text += f" ({sum(i.get('count') or 0 for i in mine)} labs in all)"
+        parts.append(f'<a href="{esc(q)}">{esc(text)}</a>')
+    listed = ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else "".join(parts)
+    return (f'<a href="browse.html">Browse</a> lists {len(items)} items, each a whole learning path, guide, workbook, '
+            f"book, lab set or video series rather than a page: {listed}.")
 
 
 def _section(home: str, pattern: str) -> str:
@@ -575,37 +692,51 @@ def _section(home: str, pattern: str) -> str:
     return m.group(1)
 
 
-def _from_home(href: str) -> str:
-    """A link on the current home (index.qmd, at the site root) as seen from docs/new-look/."""
-    if re.match(r"[a-z]+:", href) or href.startswith("#"):
-        return href
-    return "../../" + href
+def _from_home(link: str) -> str:
+    """A link on the classic home (index.qmd, at the site root) as seen from docs/new-look/."""
+    if re.match(r"[a-z]+:", link) or link.startswith("#"):
+        return link
+    return "../../" + link
 
 
-def home_intro(root: Path = ROOT) -> tuple[str, str]:
-    """The New Look home's intro (the pitch and the three main buttons) and its
-    "Built to be checked" band, taken from the current home page (index.qmd)."""
+def home_pitch(root: Path = ROOT) -> tuple[str, str]:
+    """The classic home's headline and pitch (index.qmd), as Markdown for the home's front matter."""
     home = (root / "index.qmd").read_text(encoding="utf-8")
     hero = _section(home, r'<section class="mw-hero">(.*?)</section>')
-    h1 = _section(hero, r"<h1>(.*?)</h1>")
-    sub = _section(hero, r'<p class="hero-sub">(.*?)</p>')
+    h1 = re.sub(r"</?em>", "*", _section(hero, r"<h1>(.*?)</h1>"))
+    sub = " ".join(_section(hero, r'<p class="hero-sub">(.*?)</p>').split())
+    return h1, sub
+
+
+def home_more(site: "Site") -> str:
+    """Below the fold: the catalog counts, and the classic home's briefing and kit buttons (index.qmd)."""
+    home = (site.root / "index.qmd").read_text(encoding="utf-8")
+    hero = _section(home, r'<section class="mw-hero">(.*?)</section>')
     buttons = []
-    for href, attrs, text in re.findall(r'<a class="[^"]*" href="([^"]+)"([^>]*)>(.*?)</a>', hero):
+    for link, attrs, text in re.findall(r'<a class="[^"]*" href="([^"]+)"([^>]*)>(.*?)</a>', hero):
         if text in INTRO_BUTTONS:
             title = re.search(r'title="([^"]*)"', attrs)
-            cls = "btn btn-primary" if not buttons else "btn btn-outline-primary"
-            buttons.append(f'    <a class="{cls}" href="{_from_home(href)}"'
-                           + (f' title="{title.group(1)}"' if title else "") + f">{text}</a>")
+            buttons.append(f'<a href="{_from_home(link)}"' + (f' title="{title.group(1)}"' if title else "") + f">{text}</a>")
     missing = [b for b in INTRO_BUTTONS if b not in "".join(buttons)]
     if missing:
         raise SystemExit(f"index.qmd has no button {missing}: update INTRO_BUTTONS")
-    note = ["<!-- Generated by scripts/newlook/build_context.py from index.qmd (the current home page).",
-            "     Edit index.qmd, then run: python scripts/newlook/build_context.py -->"]
-    intro = note + ["```{=html}", '<div class="nl-page nl-intro">',
-                    f'  <p class="nl-intro-title" role="heading" aria-level="2">{h1}</p>',
-                    f'  <p class="nl-intro-sub">{sub}</p>', '  <div class="nl-intro-actions">',
-                    *buttons, "  </div>", "</div>", "```"]
+    links = [f'<a href="{_from(p)}">{t}</a>' for t, p in (
+        ("Reading plans", "docs/new-look/plans/index.md"), ("Full-text search", "docs/new-look/search.md"),
+        ("GCC availability", "docs/new-look/gcc-availability.md"), ("Workbook Map", "workbook-map.qmd"),
+        ("Downloads", "docs/downloads.md"))]
+    lines = ["<!-- Generated by scripts/newlook/build_context.py from the catalog and index.qmd (the classic home",
+             "     page's buttons). Run: python scripts/newlook/build_context.py -->",
+             "```{=html}", '<div class="nl-page nl-more-ways">',
+             f'  <p class="nl-counts">{catalog_counts(site)}</p>',
+             f'  <p class="nl-quick"><span class="nl-quick-label">Get started:</span> {" · ".join(buttons)}</p>',
+             f'  <p class="nl-quick"><span class="nl-quick-label">Also:</span> {" · ".join(links)}</p>',
+             "</div>", "```"]
+    return "\n".join(lines)
 
+
+def home_checked(root: Path = ROOT) -> str:
+    """The classic home's "Built to be checked" band (index.qmd)."""
+    home = (root / "index.qmd").read_text(encoding="utf-8")
     band = _section(home, r'<section class="mw-section band" id="by-the-numbers">(.*?)</section>')
     title = _section(band, r'<h2 class="section-title">(.*?)</h2>')
     body = _section(band, r'<p class="section-body">(.*?)</p>')
@@ -613,14 +744,26 @@ def home_intro(root: Path = ROOT) -> tuple[str, str]:
                        r'<div class="phase-desc">(.*?)</div>', band)
     if not stats:
         raise SystemExit("index.qmd's by-the-numbers band has no figures: update scripts/newlook/build_context.py")
-    checked = note + ["```{=html}", '<div class="nl-page nl-checked">',
-                      f'  <p class="nl-checked-title" role="heading" aria-level="2">{title}</p>',
-                      f'  <p>{body}</p>', '  <ul class="nl-checked-stats">']
+    checked = ["<!-- Generated by scripts/newlook/build_context.py from index.qmd (the classic home page).",
+               "     Edit index.qmd, then run: python scripts/newlook/build_context.py -->",
+               "```{=html}", '<div class="nl-page nl-checked">',
+               f'  <p class="nl-checked-title" role="heading" aria-level="2">{title}</p>',
+               f'  <p>{body}</p>', '  <ul class="nl-checked-stats">']
     for num, name, desc in stats:
         checked.append(f'    <li><span class="nl-checked-num">{num}</span> <span class="nl-checked-name">{name}</span>'
                        f' <span class="nl-checked-desc">{desc}</span></li>')
     checked += ["  </ul>", "</div>", "```"]
-    return "\n".join(intro), "\n".join(checked)
+    return "\n".join(checked)
+
+
+def home_page(root: Path = ROOT) -> str:
+    """docs/new-look/index.md with its title and subtitle set to the classic home's headline and pitch."""
+    text = (root / HOME).read_bytes().decode("utf-8")
+    h1, sub = home_pitch(root)
+    for key, value in (("title", h1), ("subtitle", sub)):
+        line = f"{key}: " + json.dumps(value, ensure_ascii=False)
+        text = re.sub(rf"(?m)^{key}: [^\r\n]*", lambda _m: line, text, count=1)
+    return text
 
 
 def build_catalog_url(path: str) -> str:
@@ -628,9 +771,10 @@ def build_catalog_url(path: str) -> str:
 
 
 def generated(site: Site) -> dict[Path, str]:
-    intro, checked = home_intro(site.root)
     out = {GCC_PAGE: site.gcc_page() + "\n", TOPICS_INCLUDE: topic_cards(site.root) + "\n",
-           INTRO_INCLUDE: intro + "\n", CHECKED_INCLUDE: checked + "\n"}
+           ROLES_INCLUDE: role_tiles(site) + "\n", PATHS_INCLUDE: path_cards(site) + "\n",
+           MORE_INCLUDE: home_more(site) + "\n", CHECKED_INCLUDE: home_checked(site.root) + "\n",
+           Path(HOME): home_page(site.root)}
     for name, text in site.plan_pages().items():
         out[PLANS_DIR / name] = text + "\n"
     return out

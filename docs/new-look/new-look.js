@@ -1,11 +1,14 @@
-// New Look preview (docs/new-look/): the home page tiles and the Browse catalog.
-// Reads catalog.json, built by scripts/build_catalog.py. Vanilla JavaScript, no
-// libraries. The Browse page keeps its filters in the address (?type=…&role=…&q=…)
-// so a filtered view can be shared.
+// The Browse catalog (docs/new-look/browse.md). Reads catalog.json, built by
+// scripts/build_catalog.py. Vanilla JavaScript, no libraries. The page keeps its
+// filters in the address (?type=…&role=…&q=…) so a filtered view can be shared.
+// (The home page's parts are static HTML: scripts/newlook/build_context.py.)
 (function () {
   "use strict";
 
-  var ROOT = "../../";
+  // The site root, from where this script is loaded (docs/new-look/new-look.js).
+  var SELF = document.currentScript ? document.currentScript.src : window.location.href;
+  var HERE = new URL(".", SELF).href;
+  var ROOT = new URL("../../", HERE).href;
   var GROUPS = [
     { key: "type", label: "Type" },
     { key: "role", label: "Role", field: "roles" },
@@ -42,7 +45,17 @@
 
   function slug(s) { return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
 
-  function card(item) {
+  // Level and status show on a card only when they differ among the cards shown:
+  // a label every card carries tells the reader nothing.
+  // (An unrated level and an untracked status show nothing, so they don't count.)
+  function varies(list, key) {
+    var seen = {};
+    list.forEach(function (i) { if (i[key] && i[key] !== "Unrated" && i[key] !== "Not tracked") seen[i[key]] = true; });
+    return Object.keys(seen).length > 1;
+  }
+
+  function card(item, show) {
+    show = show || { level: true, status: true };
     var li = el("li", { "class": "nl-card nl-type-" + slug(item.type) });
     li.appendChild(el("p", { "class": "nl-card-type" }, item.type));
     var h = el("h3", { "class": "nl-card-title" });
@@ -56,8 +69,8 @@
     if (item.video_minutes) meta.appendChild(el("li", null, duration(item.video_minutes) + " of video"));
     if (meta.children.length) li.appendChild(meta);
     var tags = el("p", { "class": "nl-card-tags" });
-    if (item.level && item.level !== "Unrated") tags.appendChild(el("span", { "class": "nl-level" }, item.level));
-    if (item.status === "Approved" || item.status === "Draft") {
+    if (show.level && item.level && item.level !== "Unrated") tags.appendChild(el("span", { "class": "nl-level" }, item.level));
+    if (show.status && (item.status === "Approved" || item.status === "Draft")) {
       tags.appendChild(el("span", { "class": "nl-badge nl-badge-" + item.status.toLowerCase() }, item.status));
     }
     if (tags.children.length) li.appendChild(tags);
@@ -65,61 +78,9 @@
   }
 
   function load() {
-    return fetch("catalog.json").then(function (r) {
+    return fetch(new URL("catalog.json", HERE).href).then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
-    });
-  }
-
-  // ---------------------------------------------------------------- home page
-
-  function home(cat) {
-    var items = cat.items;
-    var paths = items.filter(function (i) { return i.type === "Learning path"; });
-    var stats = document.getElementById("nl-stats");
-    if (stats) {
-      var labs = items.filter(function (i) { return i.type === "Lab"; }).reduce(function (n, i) { return n + (i.count || 0); }, 0);
-      stats.textContent = items.length + " items: " + paths.length + " learning paths, " + labs + " labs, and every guide, workbook, book and video series.";
-    }
-
-    var roles = document.getElementById("nl-roles");
-    (cat.roles || []).forEach(function (r) {
-      var mine = items.filter(function (i) { return i.roles.indexOf(r.name) >= 0; });
-      var mPaths = mine.filter(function (i) { return i.type === "Learning path"; }).length;
-      var li = el("li", { "class": "nl-tile" });
-      var a = el("a", { href: "browse.html?role=" + encodeURIComponent(r.name) }, r.name);
-      var h = el("h3", { "class": "nl-tile-title" });
-      h.appendChild(a);
-      li.appendChild(h);
-      li.appendChild(el("p", { "class": "nl-tile-desc" }, r.blurb));
-      li.appendChild(el("p", { "class": "nl-tile-count" }, mPaths + (mPaths === 1 ? " learning path" : " learning paths") + " · " + mine.length + " items"));
-      roles.appendChild(li);
-    });
-
-    var featured = document.getElementById("nl-featured");
-    items.filter(function (i) { return i.featured; }).forEach(function (i) { featured.appendChild(card(i)); });
-
-    var types = document.getElementById("nl-types");
-    cat.facets.type.forEach(function (t) {
-      var n = items.filter(function (i) { return i.type === t; }).length;
-      if (!n) return;
-      var li = el("li", { "class": "nl-tile nl-tile-small" });
-      var h = el("h3", { "class": "nl-tile-title" });
-      h.appendChild(el("a", { href: "browse.html?type=" + encodeURIComponent(t) }, t));
-      li.appendChild(h);
-      li.appendChild(el("p", { "class": "nl-tile-count" }, n + (n === 1 ? " item" : " items")));
-      types.appendChild(li);
-    });
-
-    var topics = document.getElementById("nl-topics");
-    cat.facets.topic.forEach(function (t) {
-      var n = items.filter(function (i) { return i.topics.indexOf(t) >= 0; }).length;
-      if (!n) return;
-      var li = el("li");
-      var a = el("a", { href: "browse.html?topic=" + encodeURIComponent(t), "class": "nl-chip" }, t + " ");
-      a.appendChild(el("span", { "class": "nl-chip-count" }, "(" + n + ")"));
-      li.appendChild(a);
-      topics.appendChild(li);
     });
   }
 
@@ -274,7 +235,8 @@
       });
 
       cards.textContent = "";
-      shown.forEach(function (i) { cards.appendChild(card(i)); });
+      var show = { level: varies(shown, "level"), status: varies(shown, "status") };
+      shown.forEach(function (i) { cards.appendChild(card(i, show)); });
 
       var n = shown.length;
       var filtered = state.q || GROUPS.some(function (g) { return state[g.key].length; });
@@ -338,14 +300,9 @@
   }
 
   function start() {
-    var isBrowse = !!document.getElementById("nl-browse");
-    var isHome = !!document.getElementById("nl-roles");
-    if (!isBrowse && !isHome) return;
-    load().then(function (cat) {
-      if (isBrowse) browse(cat);
-      if (isHome) home(cat);
-    }).catch(function () {
-      var target = document.getElementById(isBrowse ? "nl-count" : "nl-stats");
+    if (!document.getElementById("nl-browse")) return;
+    load().then(browse).catch(function () {
+      var target = document.getElementById("nl-count");
       if (target) target.textContent = "The catalog couldn't load. Every item is also listed on the Training, Books and Workbook Map pages.";
     });
   }

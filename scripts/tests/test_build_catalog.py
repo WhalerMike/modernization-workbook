@@ -11,6 +11,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
+import yaml
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import build_catalog as bc  # noqa: E402
@@ -107,6 +109,11 @@ class CatalogFromFixtures(unittest.TestCase):
         ]))
         write("data/video-durations.json", json.dumps({"V1": 600}))
         shutil.copy(REPO / bc.OVERRIDES, r / bc.OVERRIDES)
+        # The fixtures' paths aren't the site's featured ones: with none named, every
+        # approved path is featured.
+        cfg = yaml.safe_load((r / bc.OVERRIDES).read_text(encoding="utf-8"))
+        cfg["featured"] = []
+        (r / bc.OVERRIDES).write_text(yaml.safe_dump(cfg, allow_unicode=True), encoding="utf-8")
         self.cat = bc.Builder(r).build()
         self.by_id = {i["id"]: i for i in self.cat["items"]}
 
@@ -148,7 +155,7 @@ class CatalogFromFixtures(unittest.TestCase):
         self.assertEqual((b["type"], b["count"], b["status"], b["level"]), ("Book", 2, "Approved", "Unrated"))
         self.assertIn("Executive", b["roles"])
         lab = self.by_id["docs/training/labs.md#w"]
-        self.assertEqual((lab["type"], lab["count"], lab["unit"]), ("Lab", 3, "labs"))
+        self.assertEqual((lab["type"], lab["count"], lab["unit"]), ("Lab set", 3, "labs"))
         self.assertEqual(lab["url"], "docs/training/labs.html#w")
         self.assertEqual(lab["status"], "Approved")
         series = {i["id"]: i for i in self.cat["items"] if i["type"] == "Video series"}

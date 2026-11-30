@@ -59,7 +59,7 @@ ROOT = Path(os.environ.get("QUARTO_PROJECT_DIR") or Path(__file__).resolve().par
 OUTPUT = Path("docs/new-look/catalog.json")
 OVERRIDES = Path("data/catalog-overrides.yml")
 
-TYPES = ["Learning path", "Implementation guide", "Developer workbook", "Book", "Companion guide", "Lab", "Video series"]
+TYPES = ["Learning path", "Implementation guide", "Developer workbook", "Book", "Companion guide", "Lab set", "Video series"]
 LEVELS = ["Beginner", "Intermediate", "Advanced", "Unrated"]
 STATUSES = ["Approved", "Draft", "Not tracked"]
 WORDS_PER_MINUTE = 230
@@ -397,7 +397,7 @@ class Builder:
             # not counting the links to a lab's list of commands.
             labs = sum(len({t for t in re.findall(r"\]\(([^)\s]*#[^)\s]*lab-?[12][^)\s]*)\)", row)
                             if "commands" not in t}) for row in rows)
-            it = self.item(kind="Lab", source=f"docs/training/labs.md#{anchor}", url=f"docs/training/labs.md#{anchor}",
+            it = self.item(kind="Lab set", source=f"docs/training/labs.md#{anchor}", url=f"docs/training/labs.md#{anchor}",
                            meta=fake_meta, body="", count=labs, unit="labs", files=[], scope="",
                            status=(parent or {}).get("status") or status_of(meta),
                            level=((parent or {}).get("level", "Unrated"), "path"),

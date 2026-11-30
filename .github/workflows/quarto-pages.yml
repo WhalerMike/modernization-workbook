@@ -14,6 +14,13 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
+# Two builds of the same source pages, in parallel, put together by the assemble job
+# (scripts/newlook/assemble.py):
+# - newlook: the current design (newlook/_quarto-newlook.yml, scripts/newlook/render.py),
+#   published at the site root;
+# - build: the previous design (_quarto.yml with the _quarto-classic.yml profile),
+#   published under /classic/, plus every download, Word file and export the site
+#   serves, which assemble keeps at the root.
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -57,7 +64,9 @@ jobs:
           mkdir -p _site
 
       - name: Render HTML
-        run: quarto render --to html
+        # The previous design, for /classic/: its site URL, a "previous design" line on
+        # every page and a noindex tag (_quarto-classic.yml).
+        run: quarto render --to html --profile classic
 
       - name: Copy DOCX files into site
         run: |
@@ -142,17 +151,16 @@ jobs:
         # pagefind.yml); assets/site-search.html puts the search box in the navbar.
         run: npx --yes pagefind@1.5.2 --site _site
 
-      - name: Keep the current site for the assemble job
+      - name: Keep the previous design and the downloads for the assemble job
         uses: actions/upload-artifact@v4
         with:
           name: classic-site
           path: _site
           retention-days: 1
 
-  # The New Look preview (newlook/_quarto-newlook.yml, scripts/newlook/render.py):
-  # the same pages with a new navigation, rendered beside the current site, in
-  # parallel with it, and published under /new-look/. The current site's render
-  # above doesn't read anything the New Look adds.
+  # The current design (newlook/_quarto-newlook.yml, scripts/newlook/render.py): the
+  # same pages with a new navigation, rendered in parallel with the previous design
+  # and published at the site root. The render above doesn't read anything it adds.
   newlook:
     runs-on: ubuntu-latest
     steps:
@@ -173,40 +181,60 @@ jobs:
           python3 scripts/command_reference.py
           python3 scripts/generate_workbook_map.py
 
-      - name: Render the New Look
+      - name: Render the current design
         run: python3 scripts/newlook/render.py
 
-      - name: Build the New Look's search index
-        # Its own index, with the type, scope, book and audience filters the
-        # New Look puts on each page (docs/new-look/search.md uses them).
+      - name: Build the search index
+        # The root's index, with the type, scope, book and audience filters the
+        # design puts on each page (docs/new-look/search.md uses them).
         run: npx --yes pagefind@1.5.2 --site _site-newlook
 
-      - name: Keep the New Look for the assemble job
+      - name: Keep the current design for the assemble job
         uses: actions/upload-artifact@v4
         with:
           name: newlook-site
           path: _site-newlook
           retention-days: 1
 
-  # Puts the New Look under the current site's /new-look/ and uploads the
-  # Pages artifact. A failed New Look build doesn't hold back the current site.
+  # Puts the current design at the root and the previous design under /classic/,
+  # keeps every download and file only the previous design's build makes at the
+  # root, forwards the old /new-look/ preview pages to the root, and checks that
+  # every address the site served before still resolves (the job summary lists
+  # each change). It runs only when both builds succeed: otherwise the site
+  # already published stays as it is.
   assemble:
     runs-on: ubuntu-latest
     needs: [build, newlook]
-    if: ${{ always() && needs.build.result == 'success' }}
     steps:
-      - name: Get the current site
+      - name: Checkout the assemble script
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/newlook
+          sparse-checkout-cone-mode: true
+
+      - name: Get the previous design and the downloads
         uses: actions/download-artifact@v4
         with:
           name: classic-site
-          path: _site
+          path: classic-site
 
-      - name: Get the New Look
-        if: ${{ needs.newlook.result == 'success' }}
+      - name: Get the current design
         uses: actions/download-artifact@v4
         with:
           name: newlook-site
-          path: _site/new-look
+          path: newlook-site
+
+      - name: Put the site together and compare its addresses
+        run: python3 scripts/newlook/assemble.py --classic classic-site --newlook newlook-site --out _site --report url-diff.md --list
+
+      - name: Keep the address report
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: url-diff
+          path: url-diff.md
+          if-no-files-found: ignore
+          retention-days: 30
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -222,7 +250,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: assemble
-    if: ${{ always() && needs.assemble.result == 'success' }}
     steps:
       - name: Deploy to GitHub Pages
         id: deployment

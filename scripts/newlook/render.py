@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Render the New Look: the same source pages as the current site, with a new
-navigation, into _site-newlook/ (published under /new-look/).
+"""Render the site's design (the "New Look"): the same source pages as
+_quarto.yml, with a new navigation, into _site-newlook/. The deploy workflow
+publishes it at the site root, and the previous design (_quarto.yml on its own)
+under /classic/ (scripts/newlook/assemble.py).
 
-The current site's configuration, _quarto.yml, is not changed. Quarto profiles
+The previous design's configuration, _quarto.yml, is not changed. Quarto profiles
 can't express the New Look on their own: Quarto merges a profile into
 _quarto.yml and concatenates every list, so a profile can't replace the navbar
 or the sidebars. This script builds the New Look's configuration instead:
@@ -13,7 +15,9 @@ or the sidebars. This script builds the New Look's configuration instead:
    learning paths and workbooks appear in it by themselves.
 3. Keep the current sidebars, and add each book's Word edition to its section.
 4. Append the overlay's render list, pre- and post-render scripts, resources,
-   CSS and includes; drop the Word (docx) format.
+   CSS and includes; drop the Word (docx) format and the "Copy link" buttons
+   (assets/copy-link.html); add "About this design" and "Previous design" to the
+   footer.
 5. Write that configuration over _quarto.yml, run `quarto render`, and put
    _quarto.yml back, even when the render fails or is interrupted.
 
@@ -43,7 +47,10 @@ ROOT = Path(__file__).resolve().parents[2]
 BASE = "_quarto.yml"
 OVERLAY = "newlook/_quarto-newlook.yml"
 BACKUP = "_quarto.yml.classic"
-CLASSIC_URL = "https://whalermike.github.io/modernization-workbook/"
+SITE_URL = "https://whalermike.github.io/modernization-workbook/"
+CLASSIC_URL = SITE_URL + "classic/"
+# Includes of _quarto.yml this design leaves out.
+DROP_INCLUDES = {"assets/copy-link.html"}
 FRONT = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.S)
 
 
@@ -112,10 +119,9 @@ def navbar(root: Path, base_nav: dict) -> dict:
     topics = next((copy.deepcopy(i["menu"]) for i in base_nav.get("left", [])
                    if i.get("text") == "Topics" and i.get("menu")), None)
 
-    right = [{"href": CLASSIC_URL, "text": "Current site"}]
-    right += [copy.deepcopy(i) for i in base_nav.get("right", [])]
+    right = [copy.deepcopy(i) for i in base_nav.get("right", [])]
     return {
-        # Short: the New Look's navbar has more items than the current site's.
+        # Short: this navbar has more items than the previous design's.
         "title": "Workbook",
         "background": base_nav.get("background", "dark"),
         # Thirteen items: below xl (1,200px) they go in the menu button instead of
@@ -163,7 +169,7 @@ def sidebars(root: Path, base: list) -> list:
             href = str(it.get("href") or "")
             folder = href.rsplit("/", 1)[0]
             if it.get("section") and folder in editions and isinstance(it.get("contents"), list):
-                it["contents"].append({"href": CLASSIC_URL + "downloads/" + editions[folder],
+                it["contents"].append({"href": SITE_URL + "downloads/" + editions[folder],
                                        "text": "Word edition (.docx)"})
             if isinstance(it.get("contents"), list):
                 walk(it["contents"])
@@ -193,8 +199,16 @@ def compose(root: Path = ROOT) -> dict:
             web[k] = v
     web["navbar"] = navbar(root, base["website"].get("navbar", {}))
     web["sidebar"] = sidebars(root, base["website"].get("sidebar", [])) + list(oweb.get("sidebar") or [])
+    footer = web.get("page-footer")
+    if isinstance(footer, dict):
+        right = footer.get("right") or []
+        right = [right] if isinstance(right, (str, dict)) else list(right)
+        footer["right"] = [{"href": "docs/new-look/about.md", "text": "About this design"},
+                           {"href": CLASSIC_URL, "text": "Previous design"}] + right
 
     html = cfg["format"]["html"]
+    html["include-after-body"] = [i for i in html.get("include-after-body") or []
+                                  if not (isinstance(i, dict) and i.get("file") in DROP_INCLUDES)]
     ohtml = over.get("format", {}).get("html", {})
     for k, v in ohtml.items():
         if isinstance(v, list):
