@@ -99,7 +99,7 @@ endModule(SI);
   tag(s, "Who");
   const p1 = panel(s, "Conn", 0.6, 1.45, W3, null, HEX.navy, HEX.navyTint, "CONNECTORS", null, [
     "Outbound only; no inbound ports",
-    "Windows Server 2019 or later, the program's standard",
+    "Windows Server 2019 or later, the recommended standard",
     "At least two to a group",
   ], 12.5);
   const p2 = panel(s, "Clouds", 0.6 + W3 + G3, 1.45, W3, null, HEX.teal, HEX.tealTint, "AWS, GOOGLE CLOUD, OCI", null, [
@@ -114,7 +114,7 @@ endModule(SI);
     "an application in AWS, Google Cloud or Oracle Cloud Infrastructure is reached as an on-premises one is, through its own connector group in that cloud's network.");
   sources(s, "Sources: Module 4, Unit 1; Guide, A brief comparison, Step 6 How-section, What couldn't be verified; Microsoft Learn, What is Global Secure Access?");
   notes(s,
-`Where do connectors go? They're outbound only, with no inbound ports, they run on the program's server standard of Windows Server 2019 or later, and they come at least two to a group, so a patch or an outage doesn't take the applications down. Now the clouds. Learn describes Private Access as reaching private apps across hybrid and multicloud environments, through connectors on Windows Server hosts with line of sight to the application. So an application in A W S, Google Cloud, or Oracle Cloud Infrastructure gets a connector group in that cloud's network, exactly as an on-premises one does. But Learn has no connector procedure specific to any of those three clouds, so the guide marks it not yet specified, and it doesn't compare those providers' own access services.`,
+`Where do connectors go? They're outbound only, with no inbound ports, they run on the workbook's recommended server standard of Windows Server 2019 or later, and they come at least two to a group, so a patch or an outage doesn't take the applications down. Now the clouds. Learn describes Private Access as reaching private apps across hybrid and multicloud environments, through connectors on Windows Server hosts with line of sight to the application. So an application in A W S, Google Cloud, or Oracle Cloud Infrastructure gets a connector group in that cloud's network, exactly as an on-premises one does. But Learn has no connector procedure specific to any of those three clouds, so the guide marks it not yet specified, and it doesn't compare those providers' own access services.`,
   `${M} — Unit 1 (Where agencies are, across clouds); guide, "A brief comparison with other security service edge offerings," Step 6 How-section (connectors), "What couldn't be verified"; Microsoft Learn — "What is Global Secure Access?"`);
 }
 

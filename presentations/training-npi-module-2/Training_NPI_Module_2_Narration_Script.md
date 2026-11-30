@@ -10,7 +10,7 @@ Why does ownership matter so much? Because, as the program's guidance on app own
 
 ## Slide 3 — What you'll be able to do in Module 2
 
-Here's what you'll be able to do by the end of this module, which takes about sixty minutes with the lab. You'll state the program's ownership rule, and which owners the code counts as valid. You'll explain D N P 2, the orphan rule, and how it differs from the program's own policy for orphaned apps. You'll run the ownership check and read its findings and its orphan plan. And you'll show that the write path only dry-runs without the Apply switch, and refuses a plan whose hash nobody approved. Before you start, finish Module 1, because this module checks Module 1's register. And read the guide's record each identity joins to, for the owner and sponsor fields. Lab 1 needs PowerShell 7.1 or later with Pester 5, and a clone of the repository. No tenant.
+Here's what you'll be able to do by the end of this module, which takes about sixty minutes with the lab. You'll state the program's ownership rule, and which owners the code counts as valid. You'll explain D N P 2, the orphan rule the workbook recommends, and how it differs from Access and Privilege's own policy for orphaned apps. You'll run the ownership check and read its findings and its orphan plan. And you'll show that the write path only dry-runs without the Apply switch, and refuses a plan whose hash nobody approved. Before you start, finish Module 1, because this module checks Module 1's register. And read the guide's record each identity joins to, for the owner and sponsor fields. Lab 1 needs PowerShell 7.1 or later with Pester 5, and a clone of the repository. No tenant.
 
 ## Slide 4 — Owners and sponsors in the guide: Step 1f and Step 6
 
@@ -22,7 +22,7 @@ Unit 2 reads the rule the code holds. Microsoft Learn's enterprise application o
 
 ## Slide 6 — The orphan rule, D-NP2, and the orphaned-app policy
 
-Now the orphan rule itself. The plan's decision D N P 2, which the C I S O owns, says: disable the identity once the identity governance officer confirms the finding, then allow thirty days for the office to name an owner or retire it. Never delete. The program's own governance policy for orphaned apps runs the other way round: thirty days to assign an owner, then access is suspended on day thirty-one. And the program's rule for AI agents disables first, because an agent can act. The program settled on D N P 2, the stricter of the two: disable first, then thirty days to claim it. The guide's Orphans step and the code both follow it. Microsoft Learn's Governing Microsoft Entra service accounts documentation agrees on the shape: disable, but don't delete until the review is complete.
+Now the orphan rule itself. The plan's decision D N P 2, which the C I S O owns, says: disable the identity once the identity governance officer confirms the finding, then allow thirty days for the office to name an owner or retire it. Never delete. The program's own governance policy for orphaned apps runs the other way round: thirty days to assign an owner, then access is suspended on day thirty-one. And the program's rule for AI agents disables first, because an agent can act. The workbook recommends D N P 2, the stricter of the two: disable first, then thirty days to claim it. The guide's Orphans step and the code both follow it. Microsoft Learn's Governing Microsoft Entra service accounts documentation agrees on the shape: disable, but don't delete until the review is complete.
 
 ## Slide 7 — The check: NPI-OWN-01 to NPI-OWN-09
 

@@ -42,7 +42,7 @@ The federal requirement, from NIST special publication eight hundred fifty-three
 
 ## Slide 11 — Check yourself: two questions on Module 5
 
-Check yourself with two questions. First: which certificate authority issues the T L S inspection intermediate, in the program's position? The answer is b: a dedicated issuing C A under the agency's root, never the C A that issues authentication certificates. Second: what happens when the inspection certificate expires? The answer is b: all T L S inspection across the tenant stops, so the guide renews at least ninety days ahead and deploys trust before activation. The module page has three more questions, each linked to the unit that answers it.
+Check yourself with two questions. First: which certificate authority issues the T L S inspection intermediate, in the workbook's recommendation? The answer is b: a dedicated issuing C A under the agency's root, never the C A that issues authentication certificates. Second: what happens when the inspection certificate expires? The answer is b: all T L S inspection across the tenant stops, so the guide renews at least ninety days ahead and deploys trust before activation. The module page has three more questions, each linked to the unit that answers it.
 
 ## Slide 12 — Summary: filtered by identity, inspected in scope
 

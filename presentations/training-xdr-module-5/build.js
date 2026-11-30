@@ -77,7 +77,7 @@ endModule(SI);
 {
   const s = content(SC, "Unit 1: automation levels per device group");
   tag(s, "How");
-  const tb = table(s, "Levels", 1.45, [5.2, 6.95], ["Level (Microsoft Learn)", "Where the program uses it (risk-based recommended)"], [
+  const tb = table(s, "Levels", 1.45, [5.2, 6.95], ["Level (Microsoft Learn)", "Where the workbook recommends it (risk-based recommended)"], [
     ["Full - remediate threats automatically", "Workstation groups, after the pilot: Microsoft's recommended setting"],
     ["Semi - require approval for core folders", "A semi level for server groups"],
     ["Semi - require approval for non-temp folders", "A semi level for server groups"],
@@ -88,7 +88,7 @@ endModule(SI);
     "isolating a server is never autonomous in the program's ladder. Rollback: Settings > Microsoft Defender XDR > Automated responses > Devices.");
   sources(s, "Sources: Module 5, Unit 1; Guide, Step 9 (Pilot, Audit phase, Enforcement, Rollback); Learn, Configure automatic attack disruption; Exclude assets from automated responses.");
   notes(s,
-`Unit 1 is automated investigation and response, set per device group. Microsoft Learn lists five levels. Full, remediate threats automatically. Three semi levels, requiring approval for core folders, for non-temp folders, or for all folders. And no automated response. The program's choices are risk-based recommendations. The pilot puts ring one's workstation group at semi, require approval for all folders, so every remediation is proposed and an analyst approves it in the Action center. Those two weeks of pending actions, with the approval rate recorded, are the audit phase. Then workstation groups go to full, which Learn recommends. Server groups stay at a semi level, because isolating a server is never autonomous in the program's ladder. Rollback sets a device group back to a semi level, on the Devices page under automated responses in the Defender X D R settings. Learn says changing device groups needs Global Administrator or Security Administrator.`,
+`Unit 1 is automated investigation and response, set per device group. Microsoft Learn lists five levels. Full, remediate threats automatically. Three semi levels, requiring approval for core folders, for non-temp folders, or for all folders. And no automated response. The workbook's choices are risk-based recommendations, which the agency adopts or changes. The pilot puts ring one's workstation group at semi, require approval for all folders, so every remediation is proposed and an analyst approves it in the Action center. Those two weeks of pending actions, with the approval rate recorded, are the audit phase. Then workstation groups go to full, which Learn recommends. Server groups stay at a semi level, because isolating a server is never autonomous in the program's ladder. Rollback sets a device group back to a semi level, on the Devices page under automated responses in the Defender X D R settings. Learn says changing device groups needs Global Administrator or Security Administrator.`,
   `${M} — Unit 1 "Automation with approval boundaries"; guide, Step 9 (Prerequisites, Pilot, Report-only or audit phase, Enforcement, Rollback); Microsoft Learn — "Configure automatic attack disruption," "Exclude assets from automated responses."`);
 }
 

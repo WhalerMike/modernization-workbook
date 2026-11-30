@@ -29,6 +29,9 @@ b17-ai-identity-technical — AI Administrator through PIM reads as a recommenda
 b18-application-modernization — "Program's choice" column becomes "Recommended"; stack reads as recommendations (slide and notes)
 b18-application-modernization-executive — stack bullet and narration read as the workbook's recommendations (slide, notes, narration)
 b18-application-modernization-technical — slide 10 title becomes "One target: the layers and the recommended choices"; column relabeled; three checks read as a recommendation (slides, notes, narration, README)
+dw-npi-03-migration-path-matrix — Workload ID Premium slide: "the program's position" becomes the workbook's recommendation (bullet, panel label, notes); narration unchanged
+dw-npi-09-ai-agents — rules slide narration: "the program's rules, the workbook's design" becomes "the workbook's recommended rules"
+dw-pa-02-emergency-access — notes only: "the program's position is Book 04's" becomes "the workbook recommends Book 04's standard"; narration unchanged
 guide-ansible-technical — self-managed controller and the controller as a privileged NPI as the workbook's recommendations (narration); managed identity first and a certificate credential (notes)
 guide-defender-xdr — the goal as the workbook's risk-based recommendation (goal slide panel heading and narration)
 guide-npi-zero-trust-sase — WD-027, WD-165 and WD-171 as the workbook's recommendations (narration); the NTLM backstop panel and the sources slide
@@ -39,4 +42,14 @@ non-person-identity-implementation-part-2 — notes only: the managed service ac
 provider-notices-implementation-part-2 — notes only: backout triggers as the workbook's recommendation, WD-150 (no spoken change; rebuild only)
 research-cisco-sdwan — the clean-control-plane sequence for a new build as the workbook's recommendation (narration and notes)
 start-03-foundation-to-g1 — the emergency access panel heading reads "The recommended standard"; notes reworded (no spoken change)
+training-azs-module-1 — labels slide: risk-based recommended is the workbook's recommendation, not the program's position (slide and narration)
+training-gsa-module-4 — connectors: Windows Server 2019 or later is the recommended server standard, not the program's (slide and narration)
+training-gsa-module-5 — knowledge check: "in the program's position" becomes "in the workbook's recommendation" (slide and narration)
+training-npi-module-14 — WD-171 and WD-172 read as the workbook's recommendation: callout, rule line and two narration sentences
+training-npi-module-2 — D-NP2 is the orphan rule the workbook recommends ("Settled" callout becomes "Recommended"; objectives and narration)
+training-npi-module-3 — Workload ID Premium: "the program's position" becomes "the workbook recommends licensing" (narration)
+training-npi-module-9 — agents are checked against the workbook's recommended rules (welcome, intro and rules narration, intro slide)
+training-pa-module-5 — the two ways to use role-assignable groups with PIM for Groups are the workbook's recommendation (objectives and Unit 1 narration)
+training-xdr-module-5 — remediation levels: table header and narration say the workbook recommends, which the agency adopts or changes
+training-zta-module-2 — dedicated application for consent: "the program uses one" becomes "the workbook recommends one" (slide and narration)
 ttm-story-one-drift-case — the Gate 7 slide reads "signing is the agency's choice"; notes reworded (no spoken change)
