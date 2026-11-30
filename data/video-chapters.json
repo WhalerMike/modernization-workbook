@@ -897,31 +897,31 @@
    "Microsoft supplies the tools; someone owns the gaps"
   ],
   [
-   614,
+   611,
    "Start read-only, then ask for exactly what's missing"
   ],
   [
-   664,
+   662,
    "Build the target: Cloud Sync, PHS, no standing admin"
   ],
   [
-   716,
+   714,
    "Phishing-resistant sign-in: PIV first, not last"
   ],
   [
-   766,
+   763,
    "Eleven phases in five waves, each one gated"
   ],
   [
-   816,
+   814,
    "Retire Active Directory last, on six conditions"
   ],
   [
-   865,
+   863,
    "Evidence that comes out of operations"
   ],
   [
-   911,
+   908,
    "Decisions to make, owners and timing"
   ]
  ],
@@ -955,23 +955,23 @@
    "Delegation has to be rebuilt without OUs"
   ],
   [
-   406,
+   403,
    "Sign-in moves to phishing-resistant credentials"
   ],
   [
-   467,
+   465,
    "Who decides, who does the work"
   ],
   [
-   528,
+   526,
    "How: discover, assess, build, migrate, prove"
   ],
   [
-   588,
+   586,
    "What a reference deployment produces"
   ],
   [
-   643,
+   641,
    "What we're asking for"
   ]
  ],
@@ -1009,87 +1009,87 @@
    "Module 2: Assessing the forest"
   ],
   [
-   359,
+   358,
    "Eight collection areas, each on the narrowest right"
   ],
   [
-   412,
+   410,
    "Topology, OUs and Group Policy: what the inventory must get right"
   ],
   [
-   465,
+   463,
    "AD CS: the escalation patterns the assessment checks"
   ],
   [
-   518,
+   517,
    "Delegation, privileged groups and service accounts"
   ],
   [
-   568,
+   566,
    "Trusts: decode the bits, state the direction plainly"
   ],
   [
-   621,
+   620,
    "Every run is evidence: manifest, Git and drift"
   ],
   [
-   673,
+   671,
    "Module 3: Building the Entra ID target"
   ],
   [
-   694,
+   693,
    "Decompose first: where each AD construct lands, and its license"
   ],
   [
-   750,
+   748,
    "The attributes you know, side by side"
   ],
   [
-   799,
+   798,
    "Choosing the sync engine: Cloud Sync unless a Connect-only need applies"
   ],
   [
-   848,
+   847,
    "Sign-in method and object matching"
   ],
   [
-   904,
+   901,
    "Groups and service accounts: one recorded decision per object"
   ],
   [
-   961,
+   958,
    "Privileged access: no standing admin, two break-glass accounts"
   ],
   [
-   1014,
+   1011,
    "Conditional Access: personas, a baseline, and a staged rollout"
   ],
   [
-   1077,
+   1074,
    "Module 4: Migrating, governing and proving it"
   ],
   [
-   1098,
+   1095,
    "Governance runs as a loop: joiner, mover, leaver, review"
   ],
   [
-   1149,
+   1146,
    "Phishing-resistant authentication, then the legacy cutoff"
   ],
   [
-   1205,
+   1202,
    "The eleven-phase playbook: each phase gated on validation"
   ],
   [
-   1259,
+   1256,
    "Proving it: logs, FedRAMP 20x indicators and drift"
   ],
   [
-   1313,
+   1310,
    "Reference deployment: one estate, five gated phases"
   ],
   [
-   1371,
+   1368,
    "What the assessor receives, and what the agency keeps"
   ]
  ],
@@ -1645,63 +1645,63 @@
    "Break-glass: the one standing exception"
   ],
   [
-   664,
+   660,
    "Monitoring: what the sign-in logs must show"
   ],
   [
-   715,
+   712,
    "Module 3 — PIM self-request with approval"
   ],
   [
-   736,
+   732,
    "Eligible, requested, approved: the activation gate"
   ],
   [
-   790,
+   786,
    "Activation controls, set per role and by tier"
   ],
   [
-   843,
+   840,
    "Build it in order: emergency access first"
   ],
   [
-   896,
+   892,
    "Approvers, alerts and the record PIM leaves"
   ],
   [
-   950,
+   946,
    "Module 4 — Access governance"
   ],
   [
-   971,
+   967,
    "Access packages: who requests, who approves, how long"
   ],
   [
-   1026,
+   1025,
    "Reviews on a calendar, removals by default"
   ],
   [
-   1081,
+   1080,
    "Lifecycle events and guest access"
   ],
   [
-   1138,
+   1137,
    "Module 5 — Access as code, and the evidence"
   ],
   [
-   1158,
+   1157,
    "One file per object, one writer per class"
   ],
   [
-   1211,
+   1210,
    "Change control, and closing drift at the source"
   ],
   [
-   1265,
+   1264,
    "What the assessor reads"
   ],
   [
-   1320,
+   1319,
    "Taking it back to the tenant"
   ]
  ],

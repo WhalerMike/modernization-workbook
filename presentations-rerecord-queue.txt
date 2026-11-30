@@ -1,8 +1,3 @@
-b02-identity — delegation tiers and unrestricted AUs read as the workbook's recommendations (notes and narration)
-b02-identity-executive — assessment window, Cloud Sync and the missing layer read as the workbook's recommendations (notes and narration)
-b02-identity-technical — evidence-producing assessment, password hash sync and PIM authentication context read as recommendations (notes and narration)
-b04-access-executive — admin authentication strength and FIPS keys as recommendations; "The program's defaults" box becomes "Recommended defaults" (slide and notes)
-b04-access-technical — "The program's choice" panel becomes "The recommendation" (slide)
 b05-devices-executive — Defender for Servers Plan 2 and Autopatch read as recommendations (notes)
 b05-devices-technical — Autopilot default, naming, extension attributes, LAPS, 14-day compliance validity, cleanup and Autopatch read as recommendations; panel and table headers relabeled (slides, notes, narration)
 b06-data-platform-technical — disabling and renaming sa reads as the workbook's recommendation (notes)
@@ -49,3 +44,4 @@ training-zta-module-2 — dedicated application for consent: "the program uses o
 ttm-story-one-drift-case — the Gate 7 slide reads "signing is the agency's choice"; notes reworded (no spoken change)
 dw-npi-09-ai-agents — rules slide narration: "the program's rules, the workbook's design" becomes "the workbook's recommended rules"
 dw-hr-04-access-from-attributes — the AA-06 terminal output shown on the Lab 1 slide (PR #907); record after #907 merges
+guide-service-account-migration — slide 12: A3's New-ADGroup gains -Path <retriever-group-ou>, matching the guide after #908 (slide only; no spoken change)

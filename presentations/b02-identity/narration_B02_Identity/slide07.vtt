@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.088
+00:00:00.100 --> 00:00:02.288
 The third change is delegation.
 
 2
-00:00:02.088 --> 00:00:06.699
+00:00:02.288 --> 00:00:06.399
 In Active Directory, who could manage
 what was mostly expressed through OUs.
 
 3
-00:00:06.699 --> 00:00:11.550
+00:00:06.399 --> 00:00:10.788
 Entra ID has none, so delegation
 has to be rebuilt on purpose.
 
 4
-00:00:11.550 --> 00:00:15.413
-The program uses three tiers:
+00:00:10.788 --> 00:00:14.964
+The workbook recommends three tiers:
 tenant-wide control at Tier 0,
 
 5
-00:00:15.413 --> 00:00:19.277
+00:00:14.964 --> 00:00:18.610
 service administration like
 Exchange or Intune at Tier 1,
 
 6
-00:00:19.277 --> 00:00:24.750
+00:00:18.610 --> 00:00:23.775
 and departmental work like the help desk
 at Tier 2, scoped to administrative units.
 
 7
-00:00:24.750 --> 00:00:26.424
+00:00:23.775 --> 00:00:25.410
 The platform has real limits,
 
 8
-00:00:26.424 --> 00:00:29.562
+00:00:25.410 --> 00:00:28.475
 and the old design documents
 got several of them wrong.
 
 9
-00:00:29.562 --> 00:00:34.323
+00:00:28.475 --> 00:00:32.951
 Administrative units can't be nested,
 role-holding groups can't be dynamic,
 
 10
-00:00:34.323 --> 00:00:38.537
+00:00:32.951 --> 00:00:36.913
 and restricted management has to
 be chosen when a unit is created.
 
 11
-00:00:38.537 --> 00:00:42.441
+00:00:36.913 --> 00:00:40.530
 That last one also takes its
 users out of Entra ID Governance,
 
 12
-00:00:42.441 --> 00:00:45.876
+00:00:40.530 --> 00:00:43.713
 so no access reviews or
 lifecycle workflows for them.
 
 13
-00:00:45.876 --> 00:00:48.692
-So the program's default
-is unrestricted units,
+00:00:43.713 --> 00:00:46.956
+So the workbook recommends
+unrestricted units by default,
 
 14
-00:00:48.692 --> 00:00:53.740
+00:00:46.956 --> 00:00:51.530
 with restricted management a deliberate,
 recorded choice for sensitive accounts.
