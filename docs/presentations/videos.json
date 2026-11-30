@@ -4725,99 +4725,99 @@
     "Deploy from code; set retention in the workspace"
    ],
    [
-    289,
+    287,
     "Prove emission, and use Graph as a magnifying glass"
    ],
    [
-    327,
+    326,
     "Module 2: Platform telemetry to detection"
    ],
    [
-    346,
+    345,
     "Azure: the activity log and resource logs"
    ],
    [
-    384,
+    383,
     "Azure Policy keeps new resources emitting, not old ones"
    ],
    [
-    426,
+    424,
     "The unified audit log: verify, collect, deduplicate"
    ],
    [
-    464,
+    463,
     "Unified audit retention follows the user's license"
    ],
    [
-    504,
+    503,
     "From warehouse to detection: the MTTD floor"
    ],
    [
-    538,
+    537,
     "Connector paths, and the table each one lands in"
    ],
    [
-    576,
+    575,
     "Prove connectors deliver; split the work with XDR"
    ],
    [
-    611,
+    610,
     "Module 3: Vulnerability, patch and posture"
    ],
    [
-    633,
+    632,
     "BOD 26-04: four questions set the remediation clock"
    ],
    [
-    672,
+    671,
     "The daily queue: inputs, defaults and the record"
    ],
    [
-    712,
+    711,
     "Defender Vulnerability Management: prove the coverage"
    ],
    [
-    752,
+    751,
     "Actuation is platform-native; governance is unified"
    ],
    [
-    791,
+    790,
     "Baselines that record their own drift"
    ],
    [
-    831,
+    830,
     "Cloud posture: owned tool first, then one queue"
    ],
    [
-    871,
+    870,
     "Module 4: Data protection and who runs it"
    ],
    [
-    884,
+    883,
     "CUI to sensitivity labels: the Registry decides"
    ],
    [
-    925,
+    924,
     "DLP on three surfaces, simulated before enforced"
    ],
    [
-    965,
+    963,
     "Three meanings of customer-managed key"
    ],
    [
-    1007,
+    1003,
     "Who runs security operations: decide, do, consult"
    ],
    [
-    1044,
+    1040,
     "The responsibility matrix: rows that narrow visibility"
    ],
    [
-    1079,
+    1075,
     "Owners, roles and separations that keep evidence honest"
    ],
    [
-    1118,
+    1114,
     "Decisions to make, and what to run on Monday"
    ]
   ],
@@ -5504,43 +5504,43 @@
     "High-risk tasks need two approvers besides the executor"
    ],
    [
-    367,
+    366,
     "Consent says who may approve; only a verdict says whether"
    ],
    [
-    416,
+    415,
     "The inventory is only as good as its reconciliation"
    ],
    [
-    459,
+    458,
     "One loop on every cloud, closed on a re-test"
    ],
    [
-    505,
+    502,
     "Who runs day two: decisions away from the keyboard"
    ],
    [
-    551,
+    548,
     "Measure day-two health where the work happens"
    ],
    [
-    596,
+    594,
     "The CAB authorizes changes; it never accepts risk"
    ],
    [
-    637,
+    634,
     "Prove with systems; attest only what no system sees"
    ],
    [
-    681,
+    679,
     "Buy the native compliance apps first; build the gaps"
    ],
    [
-    730,
+    728,
     "The runbook checks the automation, not just the estate"
    ],
    [
-    775,
+    772,
     "Day-two decisions: owners and timing"
    ]
   ],
@@ -5734,15 +5734,15 @@
     "AWS: Config and Security Hub CSPM, not Audit Manager"
    ],
    [
-    1090,
+    1092,
     "VMware: the evidence the agency produces itself"
    ],
    [
-    1134,
+    1136,
     "Who runs day two: one decider per row"
    ],
    [
-    1180,
+    1182,
     "Decisions to make, and next steps for day two"
    ]
   ],
@@ -18382,7 +18382,7 @@
   "id": "Training_AZS_Module_1_Narrated",
   "title": "Azure Security Engineering learning path, Module 1: The baseline and the exposure register",
   "group": "training",
-  "minutes": 13,
+  "minutes": 12,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_AZS_Module_1_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/training-azs-module-1/Training_AZS_Module_1_Narrated.vtt",
@@ -20017,7 +20017,7 @@
   "id": "Training_XDR_Module_5_Narrated",
   "title": "Defender XDR learning path, Module 5: Automation, operations and evidence",
   "group": "training",
-  "minutes": 12,
+  "minutes": 11,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_XDR_Module_5_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/training-xdr-module-5/Training_XDR_Module_5_Narrated.vtt",
@@ -20313,7 +20313,7 @@
   "id": "Training_GSA_Module_4_Narrated",
   "title": "Global Secure Access learning path, Module 4: Private applications and administrative paths",
   "group": "training",
-  "minutes": 12,
+  "minutes": 11,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_GSA_Module_4_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/training-gsa-module-4/Training_GSA_Module_4_Narrated.vtt",
@@ -20388,7 +20388,7 @@
   "id": "Training_GSA_Module_5_Narrated",
   "title": "Global Secure Access learning path, Module 5: Internet Access and TLS inspection",
   "group": "training",
-  "minutes": 12,
+  "minutes": 11,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_GSA_Module_5_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/training-gsa-module-5/Training_GSA_Module_5_Narrated.vtt",
@@ -22100,7 +22100,7 @@
   "id": "Training_NPI_Module_2_Narrated",
   "title": "Non-Person Identity learning path, Module 2: Owners, sponsors and the orphan rule",
   "group": "training",
-  "minutes": 14,
+  "minutes": 13,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_2_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/training-npi-module-2/Training_NPI_Module_2_Narrated.vtt",
@@ -22188,7 +22188,7 @@
   "id": "Training_NPI_Module_3_Narrated",
   "title": "Non-Person Identity learning path, Module 3: Decide each identity's target",
   "group": "training",
-  "minutes": 14,
+  "minutes": 13,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_3_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/training-npi-module-3/Training_NPI_Module_3_Narrated.vtt",

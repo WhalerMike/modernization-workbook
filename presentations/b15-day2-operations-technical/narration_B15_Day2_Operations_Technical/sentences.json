@@ -972,43 +972,43 @@
  ],
  "26": [
   [
-   0.05,
-   4.2,
+   0.1,
+   4.162,
    "On AWS, the evidence path has changed under people's feet."
   ],
   [
-   4.25,
-   4.725,
+   4.213,
+   4.3,
    "Config conformance packs and Security Hub's posture checks are the foundation."
   ],
   [
-   8.975,
-   13.1,
+   8.512,
+   12.475,
    "Both run in GovCloud, where the program's AWS workloads are, and in the commercial Regions, but GovCloud has differences you need to test, so you test each remediation action before turning on automatic remediation."
   ],
   [
-   22.075,
-   4.925,
+   20.988,
+   4.612,
    "Security Hub keeps findings for only ninety days, so copy them out first."
   ],
   [
-   27.0,
-   10.613,
+   25.6,
+   10.075,
    "The big correction is Audit Manager: it closed to new customers in April 2026, has no GovCloud endpoint, and its fed-ramp framework is still on the old revision."
   ],
   [
-   37.612,
-   2.925,
+   35.675,
+   3.05,
    "Nobody should start a federal evidence program on it."
   ],
   [
-   40.538,
-   6.95,
+   38.725,
+   6.438,
    "And the ServiceNow connector most agencies used loses support in March 2027, so plan that move now."
   ],
   [
-   47.487,
-   1.837,
+   45.163,
+   1.75,
    "VMware is harder still."
   ]
  ]

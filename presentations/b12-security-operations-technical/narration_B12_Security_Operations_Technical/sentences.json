@@ -240,38 +240,38 @@
  ],
  "8": [
   [
-   0.05,
-   4.912,
+   0.1,
+   4.675,
    "A setting someone clicked once has no history, no review and no drift check."
   ],
   [
-   4.963,
-   7.0,
-   "So the program deploys this one from code, and keeps its list of logged categories in the repository as the record."
+   4.725,
+   7.175,
+   "So the workbook recommends deploying this one from code, and keeping its list of logged categories in the repository as the record."
   ],
   [
-   11.963,
-   1.062,
+   11.9,
+   1.15,
    "Then retention."
   ],
   [
-   13.025,
-   6.963,
+   13.05,
+   6.9,
    "Here's a trap that catches a lot of templates: the retention field on a diagnostic setting no longer does anything at all."
   ],
   [
-   19.988,
-   8.025,
+   19.95,
+   7.138,
    "Retention is set per table in the workspace, at least six months searchable and a year retrievable, in line with the logging memo."
   ],
   [
-   28.012,
-   4.125,
+   27.087,
+   3.962,
    "Of course, a setting that saved isn't proof anything is arriving."
   ],
   [
-   32.138,
-   1.038,
+   31.05,
+   1.025,
    "That's next."
   ]
  ],
@@ -895,38 +895,38 @@
  ],
  "28": [
   [
-   0.05,
-   7.338,
+   0.1,
+   6.987,
    "When someone says bring your own key, ask which one, because in Microsoft 365 it means three different things."
   ],
   [
-   7.388,
-   3.125,
+   7.037,
+   2.725,
    "One protects every encrypted label at the root."
   ],
   [
-   10.512,
-   2.3,
+   9.762,
+   2.15,
    "One encrypts the services at rest."
   ],
   [
-   12.812,
-   8.875,
+   11.912,
+   8.05,
    "And one, double key encryption, protects only the content you choose, at the cost of search, eDiscovery and co-authoring for that content."
   ],
   [
-   21.688,
-   4.013,
-   "The program uses that last one only for the narrowest categories."
+   19.962,
+   4.088,
+   "The workbook recommends that last one only for the narrowest categories."
   ],
   [
-   25.7,
-   10.162,
+   24.05,
+   9.4,
    "One operational trap: Customer Key keys must never expire, so a rotation policy that sets an expiry date can take Microsoft 365 down."
   ],
   [
-   35.862,
-   2.75,
+   33.45,
+   2.587,
    "Which brings us to people, and who decides."
   ]
  ],

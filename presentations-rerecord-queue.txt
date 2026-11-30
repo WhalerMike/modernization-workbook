@@ -1,8 +1,3 @@
-b11-zero-trust-technical — naming authority, clean hosts, ScubaGear retention and drift classes read as recommendations (notes)
-b12-security-operations-technical — AU-12(1), separate workspace, Purview evidence store, actuation, double key encryption and diagnostic settings from code read as recommendations (notes and narration)
-b13-governance-technical — response targets and shared-service packages read as recommendations (notes)
-b15-day2-operations-executive — CMDB position and two approvers read as recommendations (notes and narration)
-b15-day2-operations-technical — CM-8 enhancements, CMDB, ITSM paths, conformance packs and SaaS default read as recommendations (slide and notes)
 b16-people — "the program's position" becomes "the workbook's view" (notes)
 b16-people-executive — occupational code use reads as the workbook's recommendation (notes and narration)
 b17-ai-identity-technical — AI Administrator through PIM reads as a recommendation (notes)

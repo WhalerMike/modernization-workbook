@@ -1238,220 +1238,220 @@ Next, AWS, where the
 ground shifted this year.
 
 259
-00:17:22.040 --> 00:17:26.240
+00:17:22.090 --> 00:17:26.252
 On AWS, the evidence path has
 changed under people's feet.
 
 260
-00:17:26.240 --> 00:17:30.965
+00:17:26.252 --> 00:17:30.503
 Config conformance packs and Security
 Hub's posture checks are the foundation.
 
 261
-00:17:30.965 --> 00:17:34.538
+00:17:30.503 --> 00:17:33.904
 Both run in GovCloud, where the
 program's AWS workloads are,
 
 262
-00:17:34.538 --> 00:17:39.227
+00:17:33.904 --> 00:17:38.370
 and in the commercial Regions, but
 GovCloud has differences you need to test,
 
 263
-00:17:39.227 --> 00:17:44.065
+00:17:38.370 --> 00:17:42.977
 so you test each remediation action
 before turning on automatic remediation.
 
 264
-00:17:44.065 --> 00:17:48.990
+00:17:42.977 --> 00:17:47.590
 Security Hub keeps findings for only
 ninety days, so copy them out first.
 
 265
-00:17:48.990 --> 00:17:54.173
+00:17:47.590 --> 00:17:52.510
 The big correction is Audit Manager: it
 closed to new customers in April 2026,
 
 266
-00:17:54.173 --> 00:17:59.603
+00:17:52.510 --> 00:17:57.665
 has no GovCloud endpoint, and its FedRAMP
 framework is still on the old revision.
 
 267
-00:17:59.603 --> 00:18:02.527
+00:17:57.665 --> 00:18:00.715
 Nobody should start a federal
 evidence program on it.
 
 268
-00:18:02.527 --> 00:18:06.046
+00:18:00.715 --> 00:18:03.974
 And the ServiceNow
 connector most agencies used
 
 269
-00:18:06.046 --> 00:18:09.478
+00:18:03.974 --> 00:18:07.153
 loses support in March
 2027, so plan that move now.
 
 270
-00:18:09.478 --> 00:18:10.800
+00:18:07.153 --> 00:18:09.210
 VMware is harder still.
 
 271
-00:18:10.800 --> 00:18:14.475
+00:18:12.960 --> 00:18:16.635
 In the agency's own data center,
 there's nothing to inherit.
 
 272
-00:18:14.475 --> 00:18:18.924
+00:18:16.635 --> 00:18:21.084
 No provider operates the hypervisor,
 no one publishes a control mapping,
 
 273
-00:18:18.924 --> 00:18:23.150
+00:18:21.084 --> 00:18:25.310
 and an agent inside a virtual machine
 can't see the host underneath it.
 
 274
-00:18:23.150 --> 00:18:26.675
+00:18:25.310 --> 00:18:28.835
 So every piece of evidence
 is the agency's to produce.
 
 275
-00:18:26.675 --> 00:18:32.740
+00:18:28.835 --> 00:18:34.900
 The tools exist, but they're moving:
 Broadcom replaced its compliance feature
 
 276
-00:18:32.740 --> 00:18:38.425
+00:18:34.900 --> 00:18:40.585
 between versions 9.0 and 9.1, and the
 new one doesn't list an 800-53 benchmark.
 
 277
-00:18:38.425 --> 00:18:43.250
+00:18:40.585 --> 00:18:45.410
 Moving clusters to images unlocks both
 the patch and configuration tests.
 
 278
-00:18:43.250 --> 00:18:45.873
+00:18:45.410 --> 00:18:48.033
 And where no machine
 can reach, a recorded,
 
 279
-00:18:45.873 --> 00:18:48.650
+00:18:48.033 --> 00:18:50.810
 time-boxed session is
 a declared exception.
 
 280
-00:18:48.650 --> 00:18:51.110
+00:18:50.810 --> 00:18:53.270
 Finally, who runs all of this.
 
 281
-00:18:54.860 --> 00:18:59.172
+00:18:57.020 --> 00:19:01.332
 Day two is run by the people who touch
 the estate most and decide the least,
 
 282
-00:18:59.172 --> 00:19:03.772
+00:19:01.332 --> 00:19:05.932
 so the design puts every decision with
 someone who isn't holding the keyboard.
 
 283
-00:19:03.772 --> 00:19:05.897
+00:19:05.932 --> 00:19:08.057
 The slide shows one decider per row,
 
 284
-00:19:05.897 --> 00:19:10.144
+00:19:08.057 --> 00:19:12.304
 from the CISO's verification procedure
 to the change advisory board,
 
 285
-00:19:10.144 --> 00:19:14.098
+00:19:12.304 --> 00:19:16.258
 which authorizes changes even to
 the approval rules themselves.
 
 286
-00:19:14.098 --> 00:19:17.585
+00:19:16.258 --> 00:19:19.745
 Only the authorizing official
 accepts open-ended risk.
 
 287
-00:19:17.585 --> 00:19:19.886
+00:19:19.745 --> 00:19:22.046
 The separations on the
 right are the ones the
 
 288
-00:19:19.886 --> 00:19:22.622
+00:19:22.046 --> 00:19:24.782
 platform should enforce
 rather than leave to memory.
 
 289
-00:19:22.622 --> 00:19:25.178
+00:19:24.782 --> 00:19:27.338
 Above all, nobody approves their own work,
 
 290
-00:19:25.178 --> 00:19:28.034
+00:19:27.338 --> 00:19:30.194
 and nobody changes the
 gate they pass through.
 
 291
-00:19:28.034 --> 00:19:31.390
+00:19:30.194 --> 00:19:33.550
 Contractors can prepare every
 decision here except the
 
 292
-00:19:31.390 --> 00:19:34.673
+00:19:33.550 --> 00:19:36.833
 authorizing official's, which
 is a government-only role.
 
 293
-00:19:34.673 --> 00:19:36.730
+00:19:36.833 --> 00:19:38.890
 So, what to decide first?
 
 294
-00:19:40.480 --> 00:19:44.655
+00:19:42.640 --> 00:19:46.815
 Six decisions, each with a named
 owner, and the table shows who.
 
 295
-00:19:44.655 --> 00:19:49.271
+00:19:46.815 --> 00:19:51.431
 Two stand out: the verification ladder,
 because it protects every reset,
 
 296
-00:19:49.271 --> 00:19:53.417
+00:19:51.431 --> 00:19:55.577
 and the SaaS threshold, because
 it's a gate nothing else replaces.
 
 297
-00:19:53.417 --> 00:19:57.118
+00:19:55.577 --> 00:19:59.278
 The first step needs no procurement:
 measure before you build.
 
 298
-00:19:57.118 --> 00:20:01.962
+00:19:59.278 --> 00:20:04.122
 Run the read-only inventories and collectors
 against a test scope, size the work
 
 299
-00:20:01.962 --> 00:20:06.806
+00:20:04.122 --> 00:20:08.966
 from what they find, and start the move
 off the AWS connector before its deadline.
 
 300
-00:20:06.806 --> 00:20:10.117
+00:20:08.966 --> 00:20:12.277
 Then build only what the native
 tools don't already provide.
 
 301
-00:20:10.117 --> 00:20:15.331
+00:20:12.277 --> 00:20:17.491
 Operations is where modernization either
 becomes routine or quietly reverts.
 
 302
-00:20:15.331 --> 00:20:18.955
+00:20:17.491 --> 00:20:21.115
 The book has the detail,
 with every claim footnoted.
 
 303
-00:20:18.955 --> 00:20:19.770
+00:20:21.115 --> 00:20:21.930
 Thank you.
