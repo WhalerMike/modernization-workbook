@@ -939,7 +939,7 @@ Choose by where the mail server is:
 
 : Mail options by cloud {.striped .hover}
 
-RBAC for Applications is the mailbox-scoping step of M3; where the cloud's availability is unconfirmed, test `Test-ServicePrincipalAuthorization` in that tenant before relying on it, and don't fall back to an unscoped `Mail.Send` grant *(risk-based recommended: the program's position, because an unscoped grant can send as any user)*.
+RBAC for Applications is the mailbox-scoping step of M3; where the cloud's availability is unconfirmed, test `Test-ServicePrincipalAuthorization` in that tenant before relying on it, and don't fall back to an unscoped `Mail.Send` grant *(risk-based recommended: the workbook's recommendation, because an unscoped grant can send as any user)*.
 
 ### M1. On-premises Exchange: Kerberos and Send As {#sam-m1}
 

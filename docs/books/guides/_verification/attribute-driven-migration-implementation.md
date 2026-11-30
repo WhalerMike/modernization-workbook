@@ -87,7 +87,7 @@ The guide still states no Microsoft fact itself: rows 43 and 44 are the kits' fa
 
 ## Design guidance in the guide
 
-Labelled *(design guidance)* or stated as the program's position: the Mainframe PIN running example and its per-gate table (the identifier decision itself is the agency's); the device, server and non-person targeting conventions in Gate 5, including recording owners and sponsors by the enterprise person key; the mover proof as a gate before cut-over; and the post-AD binding writer (also marked unverified, an open pilot).
+Labelled *(design guidance)* or stated as the workbook's recommendation: the Mainframe PIN running example and its per-gate table (the identifier decision itself is the agency's); the device, server and non-person targeting conventions in Gate 5, including recording owners and sponsors by the enterprise person key; the mover proof as a gate before cut-over; and the post-AD binding writer (also marked unverified, an open pilot).
 
 ## Gaps recorded in the guide
 
@@ -118,7 +118,7 @@ Applied the conventions of Book 00, Appendix D (`docs/books/b00-orientation/appe
 | G-07 change safety | `#adm-control-states` | Rings adapted from the guide's pilot and waves, emergency access, change window, backout triggers *(design guidance)*, post-change validation |
 | G-08 assessment mapping | `#adm-assessment-mapping` | Microsoft and CISA pillars, dependencies, attack chain interrupted |
 
-**G-05 musts relabeled.** One: Gate 1, step 2, "`distinguishedName` ... must never drive policy" becomes "should never drive policy *(risk-based recommended: the program's position)*". The others are product constraints, descriptive ("what must not change") or the *required affinity* setting's name.
+**G-05 musts relabeled.** One: Gate 1, step 2, "`distinguishedName` ... must never drive policy" becomes "should never drive policy *(risk-based recommended: the workbook's recommendation)*". The others are product constraints, descriptive ("what must not change") or the *required affinity* setting's name.
 
 **G-03 re-verification.** None. The guide still adds no new external claims: the new section is carried from its own gates, Where the kits stop and Rollback at a glance, and from the privileged access guide's G2.
 

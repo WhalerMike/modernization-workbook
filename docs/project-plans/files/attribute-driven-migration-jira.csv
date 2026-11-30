@@ -207,7 +207,7 @@ Duration 5 working days · wk 9 · total float 8 d · predecessors: ATG3
 Source: https://whalermike.github.io/modernization-workbook/docs/books/guides/attribute-driven-migration.html#pki-binding",fmw,fmw-attribute-driven-migration,fmw-id-at6.1,task,owner-identity-engineering-with-the-piv-program-office,,2027-03-01,2027-03-05,56,,,,,
 56,Task,54,D-AT6 Required affinity binding for PIV,"D-AT6 · Decision · owner or approver: CISO
 Duration 0 working days · end of wk 9 · total float 8 d · predecessors: AT6.1
-Options: High affinity in production (the program's position), with a custom rule per issuer during the pilot; low affinity until coverage is complete, with a dated end; mixed by issuer
+Options: High affinity in production (the workbook's recommendation: a low-affinity binding lets any certificate with the same name sign in), with a custom rule per issuer during the pilot; low affinity until coverage is complete, with a dated end; mixed by issuer
 If decided late: PIV sign-in goes to the pilot at the tenant default, which is low affinity
 Source: https://whalermike.github.io/modernization-workbook/docs/books/b07-pki/06-device-and-user-certificates.html#username-bindings-and-affinity",fmw,fmw-attribute-driven-migration,fmw-id-d-at6,decision,owner-ciso,,2027-03-08,2027-03-05,57,,,,,
 57,Task,54,AT6.2 High affinity piloted on the pilot cohort before the tenant setting changes; multifactor binding rule by issuer or policy OID,"AT6.2 · Task · owner or approver: Identity engineering

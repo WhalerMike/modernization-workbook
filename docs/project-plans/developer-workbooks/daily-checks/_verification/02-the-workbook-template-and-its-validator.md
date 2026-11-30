@@ -11,7 +11,7 @@ Lab 1 was run with `python scripts/kit_captures.py dc` on Windows 11, PowerShell
 | 1 | Learn facts in this chapter | verified Nov 18, 2026 | dc02-arm (Gallery Template and ARM template tabs; instance properties; serializedData shape; mask embedded sensitive values); dc02-ref (2023-06-01; kind shared only; required properties); dc02-sources (Logs (Analytics) data source); dc02-clouds (Sentinel workbooks GA in Azure commercial) |
 | 2 | Kit behavior and lab output | verified by running the kit and its tests | `data/kit-captures/dc/`, `examples/daily-checks-workbook/tests`, `deploy/tests` |
 | 3 | Lab 2 behavior | not run | — |
-| 4 | Design guidance (tab fit, freshness limits, render rules, stage steps) | the program's position, labeled | `config/manifest.json`, `config/requirements.json` |
+| 4 | Design guidance (tab fit, freshness limits, render rules, stage steps) | the workbook's recommendation, labeled | `config/manifest.json`, `config/requirements.json` |
 | 5 | Ten parameters and nineteen queries after the three tabs added Nov 19, 2026; DC-V-01 to -10 unchanged | verified by running the kit (89 checks pass) | `data/kit-captures/dc/` |
 
 ## Federal requirements and evidence

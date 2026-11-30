@@ -1,5 +1,5 @@
 {
-  "_comment": "Chapter 07's reviewed list (Design guidance): the permissions the program treats as broad and tenant-wide, the narrower replacement Microsoft Learn documents for each class, the permissions that let an app grant itself more (escalation: handed to the Privileged Access plan, A3.4), the delegated scopes that are broad when consented for all users, and the Azure roles Learn calls privileged administrator roles. A change to this file is a reviewed change: the list is the program's position, the Learn page for each replacement is in 'replacements'.",
+  "_comment": "Chapter 07's reviewed list (Design guidance): the permissions the program treats as broad and tenant-wide, the narrower replacement Microsoft Learn documents for each class, the permissions that let an app grant itself more (escalation: handed to the Privileged Access plan, A3.4), the delegated scopes that are broad when consented for all users, and the Azure roles Learn calls privileged administrator roles. A change to this file is a reviewed change: the list is the workbook's recommendation, the Learn page for each replacement is in 'replacements'.",
   "resources": {
     "00000003-0000-0000-c000-000000000000": "Microsoft Graph",
     "00000002-0000-0ff1-ce00-000000000000": "Office 365 Exchange Online",

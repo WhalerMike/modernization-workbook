@@ -267,7 +267,7 @@ Keep the farm restorable for 90 days after decommission, as Phase 9 does, becaus
 
 Steps 1 to 7 are the procedure; this section adds what the workbook's How template asks of every procedure that enforces something ([Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#how-section-template)). The control here is that an application's sign-in, and the access rules that guard it, move from the farm to Entra ID, where Conditional Access and the program's authentication strengths apply.
 
-**Authority:** Microsoft-recommended: the four migration stages, testing before cutover, keeping the relying party trust to roll back, and disabling it before removing it (Learn pages cited in Steps 4 to 6). The 30-day measurement window and the retirement criteria are risk-based recommended, the program's position for the risk of retiring a farm that still issues tokens.
+**Authority:** Microsoft-recommended: the four migration stages, testing before cutover, keeping the relying party trust to roll back, and disabling it before removing it (Learn pages cited in Steps 4 to 6). The 30-day measurement window and the retirement criteria are risk-based recommended, the workbook's recommendation for the risk of retiring a farm that still issues tokens.
 **Applies:** every tenant with an AD FS farm. Environment-dependent: GCC tenants use the commercial Entra ID ([Availability in government clouds](#availability-in-government-clouds)); the read-only inventory works in every cloud.
 
 | Subsection | Where it is |

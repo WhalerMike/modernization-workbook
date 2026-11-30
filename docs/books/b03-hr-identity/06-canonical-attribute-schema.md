@@ -125,7 +125,7 @@ Entra ID gives a value five places to live, and they differ in who can write the
 
 : Where an attribute can live in Entra ID {.striped .hover}
 
-That is why the program mirrors values into extension slots. `employeeType` and `employeeOrgData` already hold the worker type, division and cost center, but no rule can read them, so the program attribute map copies each one as a code into a slot a rule can read (slots 5, 6 and 11 below). The program prefers extension attributes to directory extensions for the reason in design rule 4: the same slot exists in AD and in Entra ID, so one rule works in both landing zones. Custom security attributes are for sensitive values no rule needs, because anyone who can read a user can read its extension attributes.[^c06-csa] The guide's [attributes section](../guides/attribute-driven-migration.md#attributes) compares each store with Active Directory, attribute by attribute.
+That is why the program mirrors values into extension slots. `employeeType` and `employeeOrgData` already hold the worker type, division and cost center, but no rule can read them, so the program attribute map copies each one as a code into a slot a rule can read (slots 5, 6 and 11 below). The workbook recommends extension attributes over directory extensions for the reason in design rule 4: the same slot exists in AD and in Entra ID, so one rule works in both landing zones. Custom security attributes are for sensitive values no rule needs, because anyone who can read a user can read its extension attributes.[^c06-csa] The guide's [attributes section](../guides/attribute-driven-migration.md#attributes) compares each store with Active Directory, attribute by attribute.
 
 ## The schema
 

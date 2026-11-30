@@ -19,7 +19,7 @@ The answer in one paragraph: **the program builds on Cisco Catalyst SD-WAN, its 
 
 ::: {.callout-note}
 ## How to read this page
-Facts about products come from primary sources opened on October 24, 2026, and each one has a footnote: FedRAMP Marketplace data, CISA's Known Exploited Vulnerabilities (KEV) catalog and directives, NIST's validated-module lists, NIAP's Product Compliant List, GSA, and the vendors' own documentation. Statements marked **(inference)** are the research's reading of those sources. Statements marked **(design guidance)** are the program's position. Naming a product here is the program's own analysis, with the evidence for and against it. It is **not an endorsement by any agency**.
+Facts about products come from primary sources opened on October 24, 2026, and each one has a footnote: FedRAMP Marketplace data, CISA's Known Exploited Vulnerabilities (KEV) catalog and directives, NIST's validated-module lists, NIAP's Product Compliant List, GSA, and the vendors' own documentation. Statements marked **(inference)** are the research's reading of those sources. Statements marked **(design guidance)** are the workbook's recommendations; the agency decides whether to adopt them. Naming a product here is the program's own analysis, with the evidence for and against it. It is **not an endorsement by any agency**.
 :::
 
 ## The words this page uses

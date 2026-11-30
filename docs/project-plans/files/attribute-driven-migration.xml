@@ -1285,7 +1285,7 @@ Source: ../books/guides/attribute-driven-migration.md#pki-binding</Notes>
       <Milestone>1</Milestone>
       <Contact>CISO</Contact>
       <Notes>Owner or approver: CISO
-Options: High affinity in production (the program's position), with a custom rule per issuer during the pilot; low affinity until coverage is complete, with a dated end; mixed by issuer
+Options: High affinity in production (the workbook's recommendation: a low-affinity binding lets any certificate with the same name sign in), with a custom rule per issuer during the pilot; low affinity until coverage is complete, with a dated end; mixed by issuer
 If decided late: PIV sign-in goes to the pilot at the tenant default, which is low affinity
 Source: ../books/b07-pki/06-device-and-user-certificates.md#username-bindings-and-affinity</Notes>
       <PredecessorLink>

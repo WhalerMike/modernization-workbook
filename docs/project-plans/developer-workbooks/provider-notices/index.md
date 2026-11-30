@@ -72,7 +72,7 @@ The target estate is a civilian agency at FedRAMP Moderate in Microsoft 365 GCC 
 
 Chapter 08 is built differently: it is a runbook, not a gate, so it has no labs. It takes the kit from the seven chapters to a live test environment and then to production, every step a command block, with its outputs shown from fixture mode and its live results written as expectations.
 
-*Design guidance* in this workbook is marked as such: it is the program's position, not a provider's statement. Where a provider's documentation didn't settle a fact, the chapter says *not yet specified* and its verification log lists it.
+*Design guidance* in this workbook is marked as such: it is the workbook's recommendation, which the agency decides whether to adopt, not a provider's statement. Where a provider's documentation didn't settle a fact, the chapter says *not yet specified* and its verification log lists it.
 
 ## Chapters
 

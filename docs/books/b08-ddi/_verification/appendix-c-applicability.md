@@ -14,7 +14,7 @@ Checked October 20, 2026. Source: the existing series page "Applicability" (the 
 | 6 | M365 GCC-Moderate uses the Worldwide endpoint list → path consistency risk | Primary scope | verified (endpoint list); risk framing kept as program analysis | Learn, M365 URLs |
 | 7 | Moderate-only policy plane doesn't cover High systems | FedRAMP High | kept (follows from impact levels); "authorized" → "certified" | FedRAMP rules |
 | 9 | AWS VPC IPAM–Infoblox not in GovCloud | Government regions, table | verified; China Regions also excluded; source is the AWS announcement | AWS What's New, Nov 17, 2025 |
-| 13 | Air-gapped: no SaaS plane; no Protective DNS forwarding; local trust anchors; provider integrations only where an isolated region exists | Air-gapped | kept (program design position) | — |
+| 13 | Air-gapped: no SaaS plane; no Protective DNS forwarding; local trust anchors; provider integrations only where an isolated region exists | Air-gapped | kept (the workbook's recommendation) | — |
 | 14 | Quick reference: SaaS at Moderate "sufficient with agency ATO" | Table | corrected wording: sufficient for Moderate systems; agency authorizes its own system | FedRAMP rules |
 | 15 | Quick reference: Protective DNS required for FCEB egress | Table | verified (M-22-09 "already required"); footnoted under the table | M-22-09 |
 | 16 | Quick reference: Azure Private DNS DNSSEC signing not supported | Table | verified: signing requires the zone to be hosted by Azure Public DNS | Learn, How to sign your Azure Public DNS zone |

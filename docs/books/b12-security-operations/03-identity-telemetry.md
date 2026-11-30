@@ -95,7 +95,7 @@ Don't judge success in the first hour. Microsoft's general guidance is that logs
 
 ::: {.callout-note}
 ## The portal is right for the first tenant and wrong for the fleet
-A setting someone clicked once has no source of truth, no review trail and no drift detection. FedRAMP's Consolidated Rules for 2026 include KSI-MLA-EVC, *Evaluating Configurations*, which expects the configuration of machine-based information resources, especially infrastructure as code, to be continuously evaluated and tested, and KSI-MLA-LET, which expects a current list of the event types that will be logged.[^c03-ksi-mla] The program deploys the Entra setting from code (Path B or C), keeps the category list in the repository as that list, and compares the deployed setting against it on a schedule.
+A setting someone clicked once has no source of truth, no review trail and no drift detection. FedRAMP's Consolidated Rules for 2026 include KSI-MLA-EVC, *Evaluating Configurations*, which expects the configuration of machine-based information resources, especially infrastructure as code, to be continuously evaluated and tested, and KSI-MLA-LET, which expects a current list of the event types that will be logged.[^c03-ksi-mla] The workbook recommends deploying the Entra setting from code (Path B or C), keeping the category list in the repository as that list, and comparing the deployed setting against it on a schedule.
 :::
 
 ## Path B: tenant-scope Bicep

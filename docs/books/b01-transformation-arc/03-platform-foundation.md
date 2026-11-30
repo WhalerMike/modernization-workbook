@@ -128,7 +128,7 @@ That makes the host an active reconciliation control plane, not a passive regist
 | Advanced | Gated actuation | The host generates a corrective action; a person approves it before it runs, and a dry run comes first in production. |
 | Optimal | Autonomous within guardrails | The host closes the loop without a person for a named list of low-blast-radius operation classes. High-blast-radius operations stay gated permanently. |
 
-The program's target for federal production is **Advanced**: gated actuation is the posture an authorizing official can sign, and some operations, such as tenant-wide role changes or network policy that touches thousands of endpoints, stay gated at every stage. That target is the program's position, not a federal requirement; [Chapter 11](11-analysis-plan-delivery.md) sets out the actuation ladder behind it.
+The program's target for federal production is **Advanced**: gated actuation is the posture an authorizing official can sign, and some operations, such as tenant-wide role changes or network policy that touches thousands of endpoints, stay gated at every stage. That target is the workbook's recommendation, not a federal requirement, and the agency sets its own; [Chapter 11](11-analysis-plan-delivery.md) sets out the actuation ladder behind it.
 
 ## Integration surface
 

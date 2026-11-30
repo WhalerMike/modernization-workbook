@@ -75,7 +75,7 @@ An implementation guide is finished when it has its deck series, developer workb
 
 ## The track at a glance
 
-**The goal.** Every class of agency data has an owner and a label; every label is published with a default someone can justify; CUI is encrypted to the people allowed to read it, and the agency can still recover it; DLP stops CUI leaving by the paths the outcomes name; unlabeled sensitive content is found and labeled; every label, DLP and encryption event is audited and reaches the log platform; AI assistants see only what their users may see; and the evidence for all of it can be produced on request *(risk-based recommended: the program's position)*.
+**The goal.** Every class of agency data has an owner and a label; every label is published with a default someone can justify; CUI is encrypted to the people allowed to read it, and the agency can still recover it; DLP stops CUI leaving by the paths the outcomes name; unlabeled sensitive content is found and labeled; every label, DLP and encryption event is audited and reaches the log platform; AI assistants see only what their users may see; and the evidence for all of it can be produced on request *(risk-based recommended: the workbook's recommendation; each gate below gives its reason)*.
 
 **Done when** *(risk-based recommended)*:
 
@@ -133,7 +133,7 @@ Read on Microsoft Learn on November 24, 2026, from "Plan for Microsoft Purview c
 
 : Microsoft Purview in GCC, for the features this guide relies on (read Nov 24, 2026) {.striped .hover}
 
-**What isn't available in GCC, and the interim path.** Six features this design would use aren't available in GCC today. Each one gets a decision record ([Book 20, Chapter 01](../b20-information-protection/01-data-inventory-and-classification.md#decision-record-template)) naming the compensating control, and none is a failed control. The interim path is the Book 20 chapter's own where it gives one; the two marked *risk-based recommended* are the program's position.
+**What isn't available in GCC, and the interim path.** Six features this design would use aren't available in GCC today. Each one gets a decision record ([Book 20, Chapter 01](../b20-information-protection/01-data-inventory-and-classification.md#decision-record-template)) naming the compensating control, and none is a failed control. The interim path is the Book 20 chapter's own where it gives one; the two marked *risk-based recommended* are the workbook's recommendations.
 
 | Not available in GCC | Interim path | Where |
 |---|---|---|

@@ -333,7 +333,7 @@ You enable the internet profile for the pilot, build a security profile that blo
     b. An owner approval, a reason and an expiry, in the exception register.
     c. A TLS inspection rule.
 
-4. Which CA issues the TLS inspection intermediate, in the program's position?
+4. Which CA does the workbook recommend for issuing the TLS inspection intermediate?
     a. The CA that issues authentication certificates, to reuse its trust.
     b. A dedicated issuing CA under the agency's root.
     c. Any public CA.

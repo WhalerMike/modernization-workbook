@@ -410,7 +410,7 @@ Everything above is about tenants the agency doesn't own. An agency can also own
 
 Microsoft's tenant estate guidance names five logical tenant roles: the primary production tenant, collaborating production tenants, isolated tenants for critical production systems, isolated tenants for business partner access, and nonproduction tenants. Its rule is to operate as few tenants as security, compliance and operational requirements allow, because every additional tenant adds administration, its own account lifecycle and attack surface, and splitting people who still work together across tenants degrades collaboration and feature support.[^aC4-estate] Where several tenants source identities from the same Active Directory forest, the shared source can undermine the isolation the extra tenant was meant to give.[^aC4-estate-hybrid]
 
-The program's position, as design guidance:
+The workbook's recommendations, as design guidance, for the reasons above:
 
 - **One primary production tenant per Microsoft cloud.** Each additional tenant needs a tenant record naming its Learn pattern, the requirement that outweighs the overhead, its owner, its administration pattern (below) and its exit.
 - **The agency's own people are not partners.** People homed in a tenant the agency owns are its workforce, not External Partner Persons, so the sync exception above doesn't govern them. Cross-tenant synchronization is the intended tool within an organization;[^aC4-cts-overview] whether they arrive as Member or Guest is a tenant-strategy decision recorded in the tenant record, not a partner exception record.
@@ -478,7 +478,7 @@ The request is Learn's first step for investigating related tenants.[^aC4-tg-api
 
 The partner route controls who comes in. Tenant restrictions control which external tenants agency users can sign in to from agency devices and networks; they're configured in cross-tenant access settings but operate separately from inbound and outbound settings.[^aC4-trv2] Version 1 was a proxy header allowlist (`Restrict-Access-To-Tenants`) that protected only the authentication plane. Version 2 is a cloud policy: a default policy, plus a partner policy per allowed tenant. It's signalled by universal tenant restrictions through Global Secure Access, by a proxy header, or by Windows device management, which also gives data-plane protection on managed Windows devices.[^aC4-trv2] Migrating means keeping the v2 default that blocks external tenants, creating a partner policy for each tenant on the v1 allowlist, and removing the v1 headers from the proxy.[^aC4-trv2-migration]
 
-The program sets tenant restrictions v2 as the outbound counterpart of the partner list *(design guidance)*: default block; a partner policy for each agency-owned tenant and each partner tenant whose access package lists outbound use; and the Microsoft account tenant blocked. Signalling uses Windows device management on managed devices. Universal tenant restrictions depends on Global Secure Access ([Chapter 07](07-the-conditional-access-policy-library.md)).
+The workbook recommends tenant restrictions v2 as the outbound counterpart of the partner list *(design guidance)*: default block; a partner policy for each agency-owned tenant and each partner tenant whose access package lists outbound use; and the Microsoft account tenant blocked. Signalling uses Windows device management on managed devices. Universal tenant restrictions depends on Global Secure Access ([Chapter 07](07-the-conditional-access-policy-library.md)).
 
 ### GCC availability {#government-clouds}
 

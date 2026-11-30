@@ -24,7 +24,7 @@ The privileged half of discovery: what the full forest assessment collects, the 
 
 [Chapter 07](07-read-only-discovery.md) ends with a gap analysis: the list of things a read-only account couldn't see. This chapter fills most of those gaps. Five stay as administrator exports or SIEM reads, as recorded in that gap list: replication health, domain controller event logs, the issued-certificate database, Deleted Objects and fine-grained password policies. The full assessment reads the configuration partition, ACLs on OUs, every GPO's settings, DNS server configuration, the PKI containers and certificate authority (CA) settings, and the delegation flags on every account. Some of that needs rights beyond default read access, so the assessment is run deliberately, by a named account, on a schedule, and every run leaves the same evidence behind.
 
-The program's position is that the assessment is an evidence-producing process, not a set of scripts. Each run does three things:
+The workbook recommends treating the assessment as an evidence-producing process, not a set of scripts, so that every run can be compared with the last and proved unchanged later. Each run does three things:
 
 1. It collects a fixed set of artifacts into a fixed directory layout, so two runs can be compared file by file.
 2. It writes a manifest with a SHA-256 hash of every file, so anyone can prove later that an artifact wasn't changed.
@@ -88,7 +88,7 @@ Most of the forest is readable by any authenticated user. The parts that aren't 
 | `Get-FMPUserInventory`, `Get-FMPGroupInventory` | Authenticated user | Recursive expansion is slow in large forests |
 | `Get-FMPTrustMap` | Authenticated user to enumerate; Domain Admins to verify | `netdom` verification needs administrative credentials |
 
-The source guide recommended adding the assessment account to **DnsAdmins** for DNS read access. Don't. Microsoft treats DnsAdmins as a privileged group, because its members have administrative control over the DNS Server service, and Defender for Identity flags non-privileged members as a risk.[^c08-dnsadmins] Grant read permission on the DNS server object to a dedicated group instead. The same reasoning applies to the source's "Domain Admin for initial discovery." The program's position is that no assessment run uses a standing Domain Admins account; trust verification is the only step that needs those rights, and it runs separately under a just-in-time elevation.[^c08-attractive]
+The source guide recommended adding the assessment account to **DnsAdmins** for DNS read access. Don't. Microsoft treats DnsAdmins as a privileged group, because its members have administrative control over the DNS Server service, and Defender for Identity flags non-privileged members as a risk.[^c08-dnsadmins] Grant read permission on the DNS server object to a dedicated group instead. The same reasoning applies to the source's "Domain Admin for initial discovery." The workbook recommends that no assessment run use a standing Domain Admins account; trust verification is the only step that needs those rights, and it runs separately under a just-in-time elevation.[^c08-attractive]
 
 Trust verification needs those credentials because `netdom` requires domain administrator credentials for accurate verification.[^c08-netdom]
 

@@ -479,7 +479,7 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 Two places where the sources differ, recorded so a later edit doesn't loosen the code:
 
 - **Report-only policies.** Learn says report-only policies need no exclusion, and Book 04, Chapter 04 agrees; Book 04, Chapter 10's pre-merge check fails report-only policy files that don't exclude the group. The code reports them as Info and asks for the exclusion before enforcement (research gaps, row 5). Learn's report-only page doesn't mention emergency accounts; it warns that report-only policies requiring a compliant device can prompt users on macOS, iOS and Android to select a device certificate, and says to exclude those platforms from such policies.[^pa02-report-only]
-- **Individual emergency accounts.** Learn allows individual emergency accounts for administrators as an alternative to shared ones.[^pa02-emergency] Book 04's standard says the accounts aren't tied to an individual. The code checks neither, because Graph can't tell; the program's position is Book 04's. *Design guidance.*
+- **Individual emergency accounts.** Learn allows individual emergency accounts for administrators as an alternative to shared ones.[^pa02-emergency] Book 04's standard says the accounts aren't tied to an individual. The code checks neither, because Graph can't tell; the workbook recommends Book 04's shared accounts, and the agency may choose Learn's individual ones. *Design guidance.*
 
 ## Federal requirements and evidence
 

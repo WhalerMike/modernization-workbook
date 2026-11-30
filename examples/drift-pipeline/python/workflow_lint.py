@@ -3,7 +3,7 @@
 Reads the workflow as YAML and never runs it. The rules come from Learn's Azure Login page, the
 pinned Azure Login action.yml, Learn's federated credential pages, and GitHub's documentation
 for what Learn doesn't cover (schedule, OIDC claims, pinning). Rules marked design guidance are
-the program's positions.
+the workbook's recommendations.
 
     python workflow_lint.py <workflow.yml> [--learn-samples]
 

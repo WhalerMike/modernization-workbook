@@ -21,7 +21,7 @@ Checked October 21, 2026 by writer W2. Source: `docs/operational-guides/siem-tel
 | 13 | Keep custom security attribute logs separate from directory audit logs; readable only with Attribute Log Reader/Administrator | Categories | verified (new) | Learn, Manage access to custom security attributes; Configure diagnostic settings |
 | 14 | Tier labels Core / High value / Conditional | Categories | restated-as-design | Program tiering; no Microsoft tier labels used (Learn mentions tiers but shows none) |
 | 15 | MicrosoftServicePrincipalSignInLogs: complex, high volume, "not essential for security investigations," don't disable apps (tenant lock-out) | Warning | verified | Learn, identity logs you can stream |
-| 16 | "The ingestion cost is real and the analytic value is negative" | Warning | restated-as-design | Reworded as the program's position |
+| 16 | "The ingestion cost is real and the analytic value is negative" | Warning | restated-as-design | Reworded as the workbook's recommendation |
 | 17 | Non-interactive and SP sign-ins 5–10x interactive volume | Four sign-in streams | verified (new) | Learn, Stream logs to an event hub |
 | 18 | Graph activity log volume estimates (15 GiB/month at 1,000 users; 1,200 at 100,000); no filtering in diagnostic settings; transformations or Basic plan reduce cost | Four sign-in streams | verified (new) | Learn, Graph activity logs overview |
 | 19 | Route Graph activity logs to same workspace as SignInLogs to cross-reference | Four sign-in streams | verified | Learn, identity logs you can stream |

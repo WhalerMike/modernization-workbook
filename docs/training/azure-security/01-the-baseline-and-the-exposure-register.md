@@ -51,7 +51,7 @@ After this module, you'll be able to:
 Read the guide's [How to read this guide](../../books/guides/azure-security-implementation.md#how-to-read-this-guide), [Where each topic is covered](../../books/guides/azure-security-implementation.md#coverage) and [The track at a glance](../../books/guides/azure-security-implementation.md#the-track-at-a-glance). Three things to take away:
 
 - **The books design; the guide engineers.** Book 10 builds the hierarchy, the provisioning loop and the ownership of the boundary; Book 12 chooses the posture tool; Book 09 owns the agency's network edge. The guide adds the service-by-service engineering a Zero Trust assessment tests, and links to the books rather than restating them.
-- **Labels.** *Mandated* only where a federal source requires it, *Microsoft-recommended* where Learn recommends it, *Risk-based recommended* for the program's position. A feature the tenant isn't licensed for, or a cloud doesn't offer, is a licensing or environment decision: an assessment test that can't run against it is *Skipped*, not *Fail*.
+- **Labels.** *Mandated* only where a federal source requires it, *Microsoft-recommended* where Learn recommends it, *Risk-based recommended* for the workbook's recommendation, for a stated risk. A feature the tenant isn't licensed for, or a cloud doesn't offer, is a licensing or environment decision: an assessment test that can't run against it is *Skipped*, not *Fail*.
 - **Order.** Steps 1 and 2 come first; Steps 3 to 8 can run in parallel by workload once the inventory exists; Step 9 turns each of them into policy; Step 10 runs from the start. The rest of this path follows that order.
 
 ## Unit 2: The landing-zone security baseline (10 minutes) {#azs-m1-unit-2}

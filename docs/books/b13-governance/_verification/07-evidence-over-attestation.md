@@ -7,7 +7,7 @@ Checked October 21, 2026 by writer W4. Sources: `docs/executive-governance/ch06-
 | # | Claim (short) | Where | Verdict | Source |
 |---|---|---|---|---|
 | 1 | Attestation is a person signing a condition at a moment; necessary for accountability; not reproducible, not continuous, not re-executable | Two artifacts | restated-as-design | Source ch06 (program argument) |
-| 2 | Evidence primary, attestation the accountability wrapper | Two artifacts | restated-as-design | Source ch06; labeled as the program's position |
+| 2 | Evidence primary, attestation the accountability wrapper | Two artifacts | restated-as-design | Source ch06; labeled as the workbook's recommendation |
 | 3 | 800-53A methods: examine, interview, test | Federal guidance | verified | SP 800-53A Rev. 5, App. C |
 | 4 | 800-53A desired-state specification strategy; lockout 3 vs 5 example; "security-related information generated from ISCM activities is equivalent to security control assessment results"; three prerequisites; automated tools use the test method, supplementable by interview/examine/manual test | Federal guidance | verified (new) | SP 800-53A Rev. 5, App. F and footnote 64 |
 | 5 | 800-37: a comparable report from a management and reporting tool constitutes the assessment report | Federal guidance | verified (new) | SP 800-37 Rev. 2, footnote 108 |
