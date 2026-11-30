@@ -29,8 +29,9 @@ hide-description: true
       <div class="nl-field">
         <label for="nl-sort">Sort by</label>
         <select id="nl-sort">
-          <option value="type">Type, then title</option>
+          <option value="plan">The plan, as on the home page</option>
           <option value="relevance">Best match</option>
+          <option value="type">Type, then title</option>
           <option value="title">Title, A to Z</option>
           <option value="short">Shortest first</option>
           <option value="long">Longest first</option>
@@ -38,7 +39,7 @@ hide-description: true
         </select>
       </div>
     </div>
-    <p class="nl-stats">Each card is a whole learning path, guide, workbook, book, lab set or video series, and every count here counts cards. A <a href="../topics/index.html">topic page</a> lists every page on its subject.</p>
+    <p class="nl-stats">In the order the <a href="../../index.html#topics">home page</a> recommends: the gates first, then the work with federal deadlines running, the migration, and retiring Active Directory. Inside each topic, the book comes first, then its guides, its developer workbook, its learning path and labs. Each card is a whole book, guide, workbook, learning path, lab set or video series, and every count here counts cards; a <a href="../topics/index.html">topic page</a> lists every page on its subject.</p>
     <div class="nl-summary">
       <p class="nl-count" id="nl-count" role="status" aria-live="polite">Loading the catalog…</p>
       <ul class="nl-active" id="nl-active" aria-label="Active filters"></ul>

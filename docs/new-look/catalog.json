@@ -22,6 +22,31 @@
    "Executive"
   ],
   "topic": [
+   "The whole program",
+   "HR-Driven Identity",
+   "DNS, DHCP and IPAM",
+   "Non-Person Identity",
+   "Platform Host",
+   "Microsoft Automation",
+   "Privileged Access",
+   "Compliance and Evidence",
+   "Defender XDR",
+   "Daily Checks Dashboard",
+   "Azure Security",
+   "Zero Trust Assessment",
+   "Provider Notices",
+   "Network and SD-WAN",
+   "Attribute-Driven Migration",
+   "Endpoints",
+   "Data Platform and SQL Server",
+   "Global Secure Access",
+   "Ticket-to-Machine",
+   "Help Desk Automation",
+   "PKI and Certificates",
+   "Application Modernization",
+   "Information Protection"
+  ],
+  "subject": [
    "Entra ID",
    "Active Directory",
    "Intune and endpoints",
@@ -56,6 +81,61 @@
    "Not tracked"
   ]
  },
+ "topic_groups": [
+  {
+   "title": "0. Start here: the whole program",
+   "reason": "Orientation, the transformation arc and its roadmap, the people book, briefings for leaders and the video series: material for the whole program rather than one topic.",
+   "topics": [
+    "The whole program"
+   ]
+  },
+  {
+   "title": "1. The gates: HR-driven identity, the core infrastructure and managed service accounts",
+   "reason": "Roadmap Phases 0 and 1 (weeks 1 to 8). No federal date of their own; the topics after them depend on them.",
+   "topics": [
+    "HR-Driven Identity",
+    "DNS, DHCP and IPAM",
+    "Non-Person Identity",
+    "Platform Host",
+    "Microsoft Automation",
+    "Privileged Access",
+    "Compliance and Evidence"
+   ]
+  },
+  {
+   "title": "2. Deadlines already running",
+   "reason": "M-26-14 logging Level 1 by December 18, 2026 and Level 2 by February 16, 2027; BOD 26-04 by December 7, 2026; FedRAMP's Consolidated Rules from January 1, 2027; BOD 26-02 edge devices by February 5, 2027.",
+   "topics": [
+    "Defender XDR",
+    "Daily Checks Dashboard",
+    "Azure Security",
+    "Zero Trust Assessment",
+    "Provider Notices",
+    "Network and SD-WAN"
+   ]
+  },
+  {
+   "title": "3. Migrate identities, devices and access",
+   "reason": "Roadmap Phases 2 and 3 (weeks 9 to 36). Windows Server 2016 reaches end of support on January 12, 2027.",
+   "topics": [
+    "Attribute-Driven Migration",
+    "Endpoints",
+    "Data Platform and SQL Server",
+    "Global Secure Access",
+    "Ticket-to-Machine",
+    "Help Desk Automation"
+   ]
+  },
+  {
+   "title": "4. Retire Active Directory and what depended on it",
+   "reason": "Roadmap Phases 4 and 5 (weeks 37 to 48). M-26-15: TLS 1.3 by January 2, 2030; quantum risk mitigated by December 31, 2030.",
+   "topics": [
+    "PKI and Certificates",
+    "Application Modernization",
+    "Information Protection"
+   ]
+  }
+ ],
  "roles": [
   {
    "name": "Identity engineer",
@@ -124,11 +204,15 @@
     "Cloud and platform engineer"
    ],
    "topics": [
-    "DNS, DHCP and IPAM"
+    "DNS, DHCP and IPAM",
+    "Microsoft Automation"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "DNS, DHCP and IPAM"
+   ]
   },
   {
    "id": "docs/training/application-modernization/index.md",
@@ -151,11 +235,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Application modernization"
+    "Application Modernization"
    ],
    "status": "Approved",
    "family": "application-modernization",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Application modernization"
+   ]
   },
   {
    "id": "docs/training/azure-security/index.md",
@@ -178,13 +265,16 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Defender XDR",
-    "Azure",
-    "DNS, DHCP and IPAM"
+    "Azure Security"
    ],
    "status": "Approved",
    "family": "azure-security",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Defender XDR",
+    "Azure",
+    "DNS, DHCP and IPAM"
+   ]
   },
   {
    "id": "docs/training/attribute-driven-migration/index.md",
@@ -208,14 +298,17 @@
     "ISSO and assessor"
    ],
    "topics": [
+    "Attribute-Driven Migration"
+   ],
+   "status": "Approved",
+   "family": "attribute-driven-migration",
+   "featured": true,
+   "subjects": [
     "Entra ID",
     "Intune and endpoints",
     "Azure",
     "HR-driven identity"
-   ],
-   "status": "Approved",
-   "family": "attribute-driven-migration",
-   "featured": true
+   ]
   },
   {
    "id": "docs/training/data-platform/index.md",
@@ -237,14 +330,17 @@
     "Program lead and service owner"
    ],
    "topics": [
+    "Data Platform and SQL Server"
+   ],
+   "status": "Approved",
+   "family": "data-platform",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Active Directory",
     "Azure",
     "Data platform and SQL Server"
-   ],
-   "status": "Approved",
-   "family": "data-platform",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/defender-xdr/index.md",
@@ -265,13 +361,16 @@
     "Security operations"
    ],
    "topics": [
-    "Intune and endpoints",
-    "Defender XDR",
-    "Security operations"
+    "Defender XDR"
    ],
    "status": "Approved",
    "family": "defender-xdr",
-   "featured": true
+   "featured": true,
+   "subjects": [
+    "Intune and endpoints",
+    "Defender XDR",
+    "Security operations"
+   ]
   },
   {
    "id": "docs/training/dns-dhcp-ipam/index.md",
@@ -293,13 +392,16 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Active Directory",
-    "Azure",
     "DNS, DHCP and IPAM"
    ],
    "status": "Approved",
    "family": "dns-dhcp-ipam",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Active Directory",
+    "Azure",
+    "DNS, DHCP and IPAM"
+   ]
   },
   {
    "id": "docs/training/global-secure-access/index.md",
@@ -322,15 +424,18 @@
     "ISSO and assessor"
    ],
    "topics": [
+    "Global Secure Access"
+   ],
+   "status": "Approved",
+   "family": "global-secure-access",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Intune and endpoints",
     "Global Secure Access",
     "Azure",
     "Compliance and authorization"
-   ],
-   "status": "Approved",
-   "family": "global-secure-access",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/help-desk-automation/index.md",
@@ -354,14 +459,17 @@
     "Program lead and service owner"
    ],
    "topics": [
+    "Help Desk Automation"
+   ],
+   "status": "Approved",
+   "family": "help-desk-automation",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Intune and endpoints",
     "Azure",
     "ServiceNow and automation"
-   ],
-   "status": "Approved",
-   "family": "help-desk-automation",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/hr-driven-identity/index.md",
@@ -384,12 +492,15 @@
     "HR and governance analyst"
    ],
    "topics": [
-    "Entra ID",
-    "HR-driven identity"
+    "HR-Driven Identity"
    ],
    "status": "Approved",
    "family": "hr-driven-identity",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "HR-driven identity"
+   ]
   },
   {
    "id": "docs/training/information-protection/index.md",
@@ -411,13 +522,16 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Azure",
-    "Information protection",
-    "Compliance and authorization"
+    "Information Protection"
    ],
    "status": "Approved",
    "family": "information-protection",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure",
+    "Information protection",
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "path:ms-automation",
@@ -440,14 +554,18 @@
     "Developer"
    ],
    "topics": [
+    "Microsoft Automation",
+    "Attribute-Driven Migration"
+   ],
+   "status": "Approved",
+   "family": "ms-automation",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Intune and endpoints",
     "Azure",
     "ServiceNow and automation"
-   ],
-   "status": "Approved",
-   "family": "ms-automation",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/non-person-identity/index.md",
@@ -470,14 +588,17 @@
     "HR and governance analyst"
    ],
    "topics": [
+    "Non-Person Identity"
+   ],
+   "status": "Approved",
+   "family": "non-person-identity",
+   "featured": true,
+   "subjects": [
     "Entra ID",
     "Active Directory",
     "Azure",
     "Non-person identity"
-   ],
-   "status": "Approved",
-   "family": "non-person-identity",
-   "featured": true
+   ]
   },
   {
    "id": "docs/training/pki/index.md",
@@ -498,12 +619,15 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Active Directory",
-    "PKI and certificates"
+    "PKI and Certificates"
    ],
    "status": "Approved",
    "family": "pki",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Active Directory",
+    "PKI and certificates"
+   ]
   },
   {
    "id": "docs/training/privileged-access/index.md",
@@ -526,13 +650,16 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Entra ID",
-    "Azure",
-    "Privileged access"
+    "Privileged Access"
    ],
    "status": "Approved",
    "family": "privileged-access",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Azure",
+    "Privileged access"
+   ]
   },
   {
    "id": "docs/training/provider-notices/index.md",
@@ -555,12 +682,15 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Azure",
-    "Provider notices"
+    "Provider Notices"
    ],
    "status": "Approved",
    "family": "provider-notices",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure",
+    "Provider notices"
+   ]
   },
   {
    "id": "docs/training/daily-checks-dashboard/index.md",
@@ -583,16 +713,19 @@
     "Cloud and platform engineer"
    ],
    "topics": [
+    "Daily Checks Dashboard"
+   ],
+   "status": "Approved",
+   "family": "daily-checks-dashboard",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Active Directory",
     "Intune and endpoints",
     "Defender XDR",
     "Azure",
     "Security operations"
-   ],
-   "status": "Approved",
-   "family": "daily-checks-dashboard",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/network-sd-wan/index.md",
@@ -618,7 +751,10 @@
    ],
    "status": "Approved",
    "family": "network-sd-wan",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Network and SD-WAN"
+   ]
   },
   {
    "id": "docs/training/zero-trust-assessment/index.md",
@@ -639,13 +775,16 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Azure",
-    "Zero Trust",
-    "Compliance and authorization"
+    "Zero Trust Assessment"
    ],
    "status": "Approved",
    "family": "zero-trust-assessment",
-   "featured": true
+   "featured": true,
+   "subjects": [
+    "Azure",
+    "Zero Trust",
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "docs/training/ticket-to-machine/index.md",
@@ -668,11 +807,14 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "ServiceNow and automation"
+    "Ticket-to-Machine"
    ],
    "status": "Approved",
    "family": "ticket-to-machine",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "ServiceNow and automation"
+   ]
   },
   {
    "id": "docs/books/guides/attribute-driven-migration-implementation.md",
@@ -696,14 +838,17 @@
     "ISSO and assessor"
    ],
    "topics": [
+    "Attribute-Driven Migration"
+   ],
+   "status": "Approved",
+   "family": "attribute-driven-migration",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Active Directory",
     "Non-person identity",
     "PKI and certificates"
-   ],
-   "status": "Approved",
-   "family": "attribute-driven-migration",
-   "featured": false
+   ]
   },
   {
    "id": "docs/books/guides/arc-track-implementation.md",
@@ -723,11 +868,15 @@
     "Cloud and platform engineer"
    ],
    "topics": [
-    "Azure"
+    "Attribute-Driven Migration",
+    "Endpoints"
    ],
    "status": "Approved",
    "family": "arc-track",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure"
+   ]
   },
   {
    "id": "docs/books/guides/azure-security-implementation.md",
@@ -750,11 +899,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Azure"
+    "Azure Security"
    ],
    "status": "Approved",
    "family": "azure-security",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure"
+   ]
   },
   {
    "id": "docs/books/guides/ttm-task-catalog.md",
@@ -777,11 +929,14 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "ServiceNow and automation"
+    "Ticket-to-Machine"
    ],
    "status": "Approved",
    "family": "ticket-to-machine",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "ServiceNow and automation"
+   ]
   },
   {
    "id": "docs/books/guides/hcm-entra-implementation.md",
@@ -803,13 +958,16 @@
     "HR and governance analyst"
    ],
    "topics": [
-    "Entra ID",
-    "Azure",
-    "HR-driven identity"
+    "HR-Driven Identity"
    ],
    "status": "Approved",
    "family": "hcm-entra",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Azure",
+    "HR-driven identity"
+   ]
   },
   {
    "id": "docs/books/guides/cisco-sdwan-implementation.md",
@@ -833,7 +991,10 @@
    ],
    "status": "Approved",
    "family": "cisco-sdwan",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Network and SD-WAN"
+   ]
   },
   {
    "id": "docs/books/guides/cyberark-certificate-lifecycle.md",
@@ -853,11 +1014,14 @@
     "Identity engineer"
    ],
    "topics": [
-    "PKI and certificates"
+    "PKI and Certificates"
    ],
    "status": "Approved",
    "family": "cyberark-certificate-lifecycle",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "PKI and certificates"
+   ]
   },
   {
    "id": "docs/books/guides/defender-xdr-implementation.md",
@@ -882,7 +1046,10 @@
    ],
    "status": "Approved",
    "family": "defender-xdr",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Defender XDR"
+   ]
   },
   {
    "id": "docs/books/guides/dp-consolidation-implementation.md",
@@ -904,12 +1071,16 @@
     "Executive"
    ],
    "topics": [
-    "Intune and endpoints",
-    "Program and people"
+    "Network and SD-WAN",
+    "Endpoints"
    ],
    "status": "Approved",
    "family": "dp-consolidation",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Intune and endpoints",
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/guides/github-enterprise-server-on-hyper-v.md",
@@ -929,12 +1100,15 @@
     "Identity engineer"
    ],
    "topics": [
-    "Entra ID",
-    "Active Directory"
+    "Platform Host"
    ],
    "status": "Approved",
    "family": "github-enterprise-server-on-hyper-v",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Active Directory"
+   ]
   },
   {
    "id": "docs/books/guides/global-secure-access-implementation.md",
@@ -958,12 +1132,15 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Global Secure Access",
-    "Zero Trust"
+    "Global Secure Access"
    ],
    "status": "Approved",
    "family": "global-secure-access",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Global Secure Access",
+    "Zero Trust"
+   ]
   },
   {
    "id": "docs/books/guides/hr-driven-identity-implementation.md",
@@ -986,11 +1163,14 @@
     "HR and governance analyst"
    ],
    "topics": [
-    "HR-driven identity"
+    "HR-Driven Identity"
    ],
    "status": "Approved",
    "family": "hr-driven-identity",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "HR-driven identity"
+   ]
   },
   {
    "id": "docs/books/guides/infoblox-nios-implementation.md",
@@ -1014,7 +1194,10 @@
    ],
    "status": "Approved",
    "family": "infoblox-nios",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "DNS, DHCP and IPAM"
+   ]
   },
   {
    "id": "docs/books/guides/information-protection-implementation.md",
@@ -1036,11 +1219,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Information protection"
+    "Information Protection"
    ],
    "status": "Approved",
    "family": "information-protection",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Information protection"
+   ]
   },
   {
    "id": "docs/books/guides/snow-sailpoint-integration-kit.md",
@@ -1063,11 +1249,14 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "ServiceNow and automation"
+    "Ticket-to-Machine"
    ],
    "status": "Approved",
    "family": "ticket-to-machine",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "ServiceNow and automation"
+   ]
   },
   {
    "id": "docs/books/guides/intune-track-implementation.md",
@@ -1087,11 +1276,15 @@
     "Endpoint engineer"
    ],
    "topics": [
-    "Intune and endpoints"
+    "Attribute-Driven Migration",
+    "Endpoints"
    ],
    "status": "Approved",
    "family": "intune-track",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Intune and endpoints"
+   ]
   },
   {
    "id": "docs/books/guides/non-person-identity-implementation.md",
@@ -1114,11 +1307,14 @@
     "HR and governance analyst"
    ],
    "topics": [
-    "Non-person identity"
+    "Non-Person Identity"
    ],
    "status": "Approved",
    "family": "non-person-identity",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Non-person identity"
+   ]
   },
   {
    "id": "docs/books/guides/non-person-identity-zero-trust-sase.md",
@@ -1141,12 +1337,15 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Non-person identity",
-    "Zero Trust"
+    "Non-Person Identity"
    ],
    "status": "Approved",
    "family": "non-person-identity-zero-trust-sase",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Non-person identity",
+    "Zero Trust"
+   ]
   },
   {
    "id": "docs/books/guides/privileged-access-implementation.md",
@@ -1169,11 +1368,14 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Privileged access"
+    "Privileged Access"
    ],
    "status": "Approved",
    "family": "privileged-access",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Privileged access"
+   ]
   },
   {
    "id": "docs/books/guides/provider-notices-implementation.md",
@@ -1196,11 +1398,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Provider notices"
+    "Provider Notices"
    ],
    "status": "Approved",
    "family": "provider-notices",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Provider notices"
+   ]
   },
   {
    "id": "docs/books/guides/service-account-migration.md",
@@ -1223,13 +1428,16 @@
     "HR and governance analyst"
    ],
    "topics": [
-    "Entra ID",
-    "Active Directory",
-    "Non-person identity"
+    "Non-Person Identity"
    ],
    "status": "Approved",
    "family": "non-person-identity",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Active Directory",
+    "Non-person identity"
+   ]
   },
   {
    "id": "docs/books/guides/snow-sailpoint-vendor-setup.md",
@@ -1251,12 +1459,15 @@
     "Developer"
    ],
    "topics": [
-    "Non-person identity",
-    "ServiceNow and automation"
+    "Ticket-to-Machine"
    ],
    "status": "Approved",
    "family": "snow-sailpoint-vendor-setup",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Non-person identity",
+    "ServiceNow and automation"
+   ]
   },
   {
    "id": "docs/books/guides/daily-checks-dashboard-implementation.md",
@@ -1279,12 +1490,15 @@
     "Cloud and platform engineer"
    ],
    "topics": [
-    "Azure",
-    "Security operations"
+    "Daily Checks Dashboard"
    ],
    "status": "Approved",
    "family": "daily-checks-dashboard",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure",
+    "Security operations"
+   ]
   },
   {
    "id": "docs/books/guides/msa-request-pack.md",
@@ -1305,13 +1519,16 @@
     "Developer"
    ],
    "topics": [
-    "Entra ID",
-    "Active Directory",
-    "Non-person identity"
+    "Non-Person Identity"
    ],
    "status": "Approved",
    "family": "msa-request-pack",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Active Directory",
+    "Non-person identity"
+   ]
   },
   {
    "id": "docs/books/guides/platform-host-implementation.md",
@@ -1332,11 +1549,15 @@
     "Executive"
    ],
    "topics": [
-    "Program and people"
+    "Platform Host",
+    "Help Desk Automation"
    ],
    "status": "Approved",
    "family": "platform-host",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/guides/ttm-servicenow-sailpoint.md",
@@ -1359,11 +1580,14 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "ServiceNow and automation"
+    "Ticket-to-Machine"
    ],
    "status": "Approved",
    "family": "ticket-to-machine",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "ServiceNow and automation"
+   ]
   },
   {
    "id": "docs/books/guides/zero-trust-assessment-implementation.md",
@@ -1384,11 +1608,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Zero Trust"
+    "Zero Trust Assessment"
    ],
    "status": "Approved",
    "family": "zero-trust-assessment",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Zero Trust"
+   ]
   },
   {
    "id": "docs/books/b19-developer-workbook/index.md",
@@ -1413,14 +1640,17 @@
     "HR and governance analyst"
    ],
    "topics": [
+    "Attribute-Driven Migration"
+   ],
+   "status": "Approved",
+   "family": "attribute-driven-migration",
+   "featured": false,
+   "subjects": [
     "Active Directory",
     "Azure",
     "HR-driven identity",
     "ServiceNow and automation"
-   ],
-   "status": "Approved",
-   "family": "attribute-driven-migration",
-   "featured": false
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/application-modernization/index.md",
@@ -1443,11 +1673,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Application modernization"
+    "Application Modernization"
    ],
    "status": "Approved",
    "family": "application-modernization",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Application modernization"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/azure-security/index.md",
@@ -1471,11 +1704,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Azure"
+    "Azure Security"
    ],
    "status": "Approved",
    "family": "azure-security",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/defender-xdr/index.md",
@@ -1501,7 +1737,10 @@
    ],
    "status": "Approved",
    "family": "defender-xdr",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Defender XDR"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/global-secure-access/index.md",
@@ -1529,7 +1768,10 @@
    ],
    "status": "Approved",
    "family": "global-secure-access",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Global Secure Access"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/help-desk-automation/index.md",
@@ -1553,11 +1795,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "ServiceNow and automation"
+    "Help Desk Automation"
    ],
    "status": "Approved",
    "family": "help-desk-automation",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "ServiceNow and automation"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/hr-driven-identity/index.md",
@@ -1580,11 +1825,14 @@
     "HR and governance analyst"
    ],
    "topics": [
-    "HR-driven identity"
+    "HR-Driven Identity"
    ],
    "status": "Approved",
    "family": "hr-driven-identity",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "HR-driven identity"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/information-protection/index.md",
@@ -1607,11 +1855,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Information protection"
+    "Information Protection"
    ],
    "status": "Approved",
    "family": "information-protection",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Information protection"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/non-person-identity/index.md",
@@ -1634,11 +1885,14 @@
     "HR and governance analyst"
    ],
    "topics": [
-    "Non-person identity"
+    "Non-Person Identity"
    ],
    "status": "Approved",
    "family": "non-person-identity",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Non-person identity"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/privileged-access/index.md",
@@ -1661,11 +1915,14 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Privileged access"
+    "Privileged Access"
    ],
    "status": "Approved",
    "family": "privileged-access",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Privileged access"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/provider-notices/index.md",
@@ -1688,11 +1945,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Provider notices"
+    "Provider Notices"
    ],
    "status": "Approved",
    "family": "provider-notices",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Provider notices"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/sql-server-identity/index.md",
@@ -1713,11 +1973,14 @@
     "Developer"
    ],
    "topics": [
-    "Data platform and SQL Server"
+    "Data Platform and SQL Server"
    ],
    "status": "Approved",
    "family": "sql-server-identity",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Data platform and SQL Server"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/daily-checks/index.md",
@@ -1738,11 +2001,14 @@
     "Developer"
    ],
    "topics": [
-    "Azure"
+    "Daily Checks Dashboard"
    ],
    "status": "Approved",
    "family": "daily-checks",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure"
+   ]
   },
   {
    "id": "docs/project-plans/developer-workbooks/ticket-to-machine/index.md",
@@ -1765,11 +2031,15 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "ServiceNow and automation"
+    "Ticket-to-Machine",
+    "Help Desk Automation"
    ],
    "status": "Approved",
    "family": "ticket-to-machine",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "ServiceNow and automation"
+   ]
   },
   {
    "id": "docs/books/b00-orientation/index.md",
@@ -1790,11 +2060,14 @@
     "Executive"
    ],
    "topics": [
-    "Program and people"
+    "The whole program"
    ],
    "status": "Draft",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/b01-transformation-arc/index.md",
@@ -1816,12 +2089,15 @@
     "Executive"
    ],
    "topics": [
-    "Azure",
-    "Program and people"
+    "The whole program"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure",
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/b02-identity/index.md",
@@ -1842,12 +2118,15 @@
     "Executive"
    ],
    "topics": [
-    "Entra ID",
-    "Active Directory"
+    "Attribute-Driven Migration"
    ],
    "status": "Draft",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Active Directory"
+   ]
   },
   {
    "id": "docs/books/b03-hr-identity/index.md",
@@ -1869,13 +2148,16 @@
     "Executive"
    ],
    "topics": [
-    "Entra ID",
-    "Active Directory",
-    "HR-driven identity"
+    "HR-Driven Identity"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Active Directory",
+    "HR-driven identity"
+   ]
   },
   {
    "id": "docs/books/b04-access/index.md",
@@ -1896,12 +2178,15 @@
     "Executive"
    ],
    "topics": [
-    "Entra ID",
-    "Privileged access"
+    "Privileged Access"
    ],
    "status": "Draft",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Privileged access"
+   ]
   },
   {
    "id": "docs/books/b05-devices/index.md",
@@ -1924,13 +2209,16 @@
     "Executive"
    ],
    "topics": [
-    "Active Directory",
-    "Intune and endpoints",
-    "Azure"
+    "Endpoints"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Active Directory",
+    "Intune and endpoints",
+    "Azure"
+   ]
   },
   {
    "id": "docs/books/b06-data-platform/index.md",
@@ -1951,11 +2239,14 @@
     "Executive"
    ],
    "topics": [
-    "Data platform and SQL Server"
+    "Data Platform and SQL Server"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Data platform and SQL Server"
+   ]
   },
   {
    "id": "docs/books/b07-pki/index.md",
@@ -1976,12 +2267,15 @@
     "Executive"
    ],
    "topics": [
-    "Active Directory",
-    "PKI and certificates"
+    "PKI and Certificates"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Active Directory",
+    "PKI and certificates"
+   ]
   },
   {
    "id": "docs/books/b08-ddi/index.md",
@@ -2006,7 +2300,10 @@
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "DNS, DHCP and IPAM"
+   ]
   },
   {
    "id": "docs/books/b09-network/index.md",
@@ -2028,12 +2325,15 @@
     "Executive"
    ],
    "topics": [
-    "Network and SD-WAN",
-    "Compliance and authorization"
+    "Network and SD-WAN"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Network and SD-WAN",
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "docs/books/b10-cloud-boundary/index.md",
@@ -2055,12 +2355,15 @@
     "Executive"
    ],
    "topics": [
-    "Azure",
-    "Compliance and authorization"
+    "Azure Security"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure",
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "docs/books/b11-zero-trust/index.md",
@@ -2082,12 +2385,15 @@
     "Executive"
    ],
    "topics": [
-    "Zero Trust",
-    "Program and people"
+    "Zero Trust Assessment"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Zero Trust",
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/b12-security-operations/index.md",
@@ -2108,11 +2414,14 @@
     "Executive"
    ],
    "topics": [
-    "Security operations"
+    "Defender XDR"
    ],
    "status": "Draft",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Security operations"
+   ]
   },
   {
    "id": "docs/books/b13-governance/index.md",
@@ -2133,11 +2442,14 @@
     "Executive"
    ],
    "topics": [
-    "Compliance and authorization"
+    "Compliance and Evidence"
    ],
    "status": "Draft",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "docs/books/b14-compliance/index.md",
@@ -2159,12 +2471,15 @@
     "Executive"
    ],
    "topics": [
-    "Compliance and authorization",
-    "Program and people"
+    "Compliance and Evidence"
    ],
    "status": "Draft",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Compliance and authorization",
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/b15-day2-operations/index.md",
@@ -2188,13 +2503,16 @@
     "Executive"
    ],
    "topics": [
-    "Entra ID",
-    "Provider notices",
-    "Compliance and authorization"
+    "Compliance and Evidence"
    ],
    "status": "Draft",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Provider notices",
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "docs/books/b16-people/index.md",
@@ -2216,12 +2534,15 @@
     "Executive"
    ],
    "topics": [
-    "Compliance and authorization",
-    "Program and people"
+    "The whole program"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Compliance and authorization",
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/b17-ai-identity/index.md",
@@ -2244,12 +2565,15 @@
     "Executive"
    ],
    "topics": [
-    "Non-person identity",
-    "Compliance and authorization"
+    "Non-Person Identity"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Non-person identity",
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "docs/books/b18-application-modernization/index.md",
@@ -2272,12 +2596,15 @@
     "Executive"
    ],
    "topics": [
-    "Application modernization",
-    "Compliance and authorization"
+    "Application Modernization"
    ],
    "status": "Draft",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Application modernization",
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "docs/books/b20-information-protection/index.md",
@@ -2299,11 +2626,14 @@
     "Executive"
    ],
    "topics": [
-    "Information protection"
+    "Information Protection"
    ],
    "status": "Approved",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Information protection"
+   ]
   },
   {
    "id": "docs/books/guides/ansible-configuration-automation.md",
@@ -2325,11 +2655,15 @@
     "Executive"
    ],
    "topics": [
-    "ServiceNow and automation"
+    "Attribute-Driven Migration",
+    "Endpoints"
    ],
    "status": "Approved",
    "family": "ansible-configuration-automation",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "ServiceNow and automation"
+   ]
   },
   {
    "id": "docs/books/guides/attribute-driven-migration.md",
@@ -2354,12 +2688,15 @@
     "Executive"
    ],
    "topics": [
-    "Entra ID",
-    "Active Directory"
+    "Attribute-Driven Migration"
    ],
    "status": "Approved",
    "family": "attribute-driven-migration",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Active Directory"
+   ]
   },
   {
    "id": "docs/books/guides/charter-sign-off-sheet.md",
@@ -2380,11 +2717,14 @@
     "Executive"
    ],
    "topics": [
-    "Program and people"
+    "The whole program"
    ],
    "status": "Approved",
    "family": "charter-sign-off-sheet",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/guides/dp-consolidation.md",
@@ -2406,12 +2746,16 @@
     "Executive"
    ],
    "topics": [
-    "Intune and endpoints",
-    "Program and people"
+    "Network and SD-WAN",
+    "Endpoints"
    ],
    "status": "Approved",
    "family": "dp-consolidation",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Intune and endpoints",
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/guides/effective-meetings.md",
@@ -2432,11 +2776,14 @@
     "Executive"
    ],
    "topics": [
-    "Program and people"
+    "The whole program"
    ],
    "status": "Approved",
    "family": "effective-meetings",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/guides/brief-authorizing-official.md",
@@ -2457,12 +2804,15 @@
     "Executive"
    ],
    "topics": [
-    "Compliance and authorization",
-    "Program and people"
+    "The whole program"
    ],
    "status": "Approved",
    "family": "brief-authorizing-official",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Compliance and authorization",
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/guides/brief-chco.md",
@@ -2483,12 +2833,15 @@
     "Executive"
    ],
    "topics": [
-    "HR-driven identity",
-    "Program and people"
+    "The whole program"
    ],
    "status": "Approved",
    "family": "brief-chco",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "HR-driven identity",
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/guides/brief-cio.md",
@@ -2508,11 +2861,14 @@
     "Executive"
    ],
    "topics": [
-    "Program and people"
+    "The whole program"
    ],
    "status": "Approved",
    "family": "brief-cio",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/guides/brief-ciso.md",
@@ -2534,12 +2890,15 @@
     "Executive"
    ],
    "topics": [
-    "Compliance and authorization",
-    "Program and people"
+    "The whole program"
    ],
    "status": "Approved",
    "family": "brief-ciso",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Compliance and authorization",
+    "Program and people"
+   ]
   },
   {
    "id": "docs/books/guides/one-page-ask.md",
@@ -2560,11 +2919,14 @@
     "Executive"
    ],
    "topics": [
-    "Program and people"
+    "The whole program"
    ],
    "status": "Approved",
    "family": "one-page-ask",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Program and people"
+   ]
   },
   {
    "id": "docs/training/labs.md#am",
@@ -2587,11 +2949,14 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Application modernization"
+    "Application Modernization"
    ],
    "status": "Approved",
    "family": "application-modernization",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Application modernization"
+   ]
   },
   {
    "id": "docs/training/labs.md#azs",
@@ -2614,13 +2979,16 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Defender XDR",
-    "Azure",
-    "DNS, DHCP and IPAM"
+    "Azure Security"
    ],
    "status": "Approved",
    "family": "azure-security",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Defender XDR",
+    "Azure",
+    "DNS, DHCP and IPAM"
+   ]
   },
   {
    "id": "docs/training/labs.md#xdr",
@@ -2641,13 +3009,16 @@
     "Security operations"
    ],
    "topics": [
-    "Intune and endpoints",
-    "Defender XDR",
-    "Security operations"
+    "Defender XDR"
    ],
    "status": "Approved",
    "family": "defender-xdr",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Intune and endpoints",
+    "Defender XDR",
+    "Security operations"
+   ]
   },
   {
    "id": "docs/training/labs.md#gsa",
@@ -2670,15 +3041,18 @@
     "ISSO and assessor"
    ],
    "topics": [
+    "Global Secure Access"
+   ],
+   "status": "Approved",
+   "family": "global-secure-access",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Intune and endpoints",
     "Global Secure Access",
     "Azure",
     "Compliance and authorization"
-   ],
-   "status": "Approved",
-   "family": "global-secure-access",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/labs.md#ht",
@@ -2702,14 +3076,17 @@
     "Program lead and service owner"
    ],
    "topics": [
+    "Help Desk Automation"
+   ],
+   "status": "Approved",
+   "family": "help-desk-automation",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Intune and endpoints",
     "Azure",
     "ServiceNow and automation"
-   ],
-   "status": "Approved",
-   "family": "help-desk-automation",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/labs.md#hr",
@@ -2732,12 +3109,15 @@
     "HR and governance analyst"
    ],
    "topics": [
-    "Entra ID",
-    "HR-driven identity"
+    "HR-Driven Identity"
    ],
    "status": "Approved",
    "family": "hr-driven-identity",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "HR-driven identity"
+   ]
   },
   {
    "id": "docs/training/labs.md#ip",
@@ -2759,13 +3139,16 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Azure",
-    "Information protection",
-    "Compliance and authorization"
+    "Information Protection"
    ],
    "status": "Approved",
    "family": "information-protection",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure",
+    "Information protection",
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "docs/training/labs.md#npi",
@@ -2788,14 +3171,17 @@
     "HR and governance analyst"
    ],
    "topics": [
+    "Non-Person Identity"
+   ],
+   "status": "Approved",
+   "family": "non-person-identity",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Active Directory",
     "Azure",
     "Non-person identity"
-   ],
-   "status": "Approved",
-   "family": "non-person-identity",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/labs.md#pa",
@@ -2818,13 +3204,16 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Entra ID",
-    "Azure",
-    "Privileged access"
+    "Privileged Access"
    ],
    "status": "Approved",
    "family": "privileged-access",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Entra ID",
+    "Azure",
+    "Privileged access"
+   ]
   },
   {
    "id": "docs/training/labs.md#pn",
@@ -2847,12 +3236,15 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Azure",
-    "Provider notices"
+    "Provider Notices"
    ],
    "status": "Approved",
    "family": "provider-notices",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure",
+    "Provider notices"
+   ]
   },
   {
    "id": "docs/training/labs.md#sql",
@@ -2872,11 +3264,14 @@
     "Cloud and platform engineer"
    ],
    "topics": [
-    "Data platform and SQL Server"
+    "Data Platform and SQL Server"
    ],
    "status": "Approved",
    "family": "sql-server-identity",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Data platform and SQL Server"
+   ]
   },
   {
    "id": "docs/training/labs.md#adm",
@@ -2900,14 +3295,17 @@
     "ISSO and assessor"
    ],
    "topics": [
+    "Attribute-Driven Migration"
+   ],
+   "status": "Approved",
+   "family": "attribute-driven-migration",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Intune and endpoints",
     "Azure",
     "HR-driven identity"
-   ],
-   "status": "Approved",
-   "family": "attribute-driven-migration",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/labs.md#dc",
@@ -2924,10 +3322,13 @@
    "level": "Unrated",
    "level_source": "path",
    "roles": [],
-   "topics": [],
+   "topics": [
+    "Daily Checks Dashboard"
+   ],
    "status": "Approved",
    "family": "daily-checks",
-   "featured": false
+   "featured": false,
+   "subjects": []
   },
   {
    "id": "docs/training/labs.md#ttm",
@@ -2950,11 +3351,15 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "ServiceNow and automation"
+    "Ticket-to-Machine",
+    "Help Desk Automation"
    ],
    "status": "Approved",
    "family": "ticket-to-machine",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "ServiceNow and automation"
+   ]
   },
   {
    "id": "docs/training/labs.md#ddi",
@@ -2976,13 +3381,16 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Active Directory",
-    "Azure",
     "DNS, DHCP and IPAM"
    ],
    "status": "Approved",
    "family": "dns-dhcp-ipam",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Active Directory",
+    "Azure",
+    "DNS, DHCP and IPAM"
+   ]
   },
   {
    "id": "docs/training/labs.md#ms-automation",
@@ -3005,14 +3413,18 @@
     "Developer"
    ],
    "topics": [
+    "Microsoft Automation",
+    "Attribute-Driven Migration"
+   ],
+   "status": "Approved",
+   "family": "ms-automation",
+   "featured": false,
+   "subjects": [
     "Entra ID",
     "Intune and endpoints",
     "Azure",
     "ServiceNow and automation"
-   ],
-   "status": "Approved",
-   "family": "ms-automation",
-   "featured": false
+   ]
   },
   {
    "id": "docs/training/labs.md#pki",
@@ -3033,12 +3445,15 @@
     "ISSO and assessor"
    ],
    "topics": [
-    "Active Directory",
-    "PKI and certificates"
+    "PKI and Certificates"
    ],
    "status": "Approved",
    "family": "pki",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Active Directory",
+    "PKI and certificates"
+   ]
   },
   {
    "id": "docs/training/labs.md#network-sd-wan",
@@ -3064,7 +3479,10 @@
    ],
    "status": "Approved",
    "family": "network-sd-wan",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Network and SD-WAN"
+   ]
   },
   {
    "id": "docs/training/labs.md#zta",
@@ -3085,13 +3503,16 @@
     "Program lead and service owner"
    ],
    "topics": [
-    "Azure",
-    "Zero Trust",
-    "Compliance and authorization"
+    "Zero Trust Assessment"
    ],
    "status": "Approved",
    "family": "zero-trust-assessment",
-   "featured": false
+   "featured": false,
+   "subjects": [
+    "Azure",
+    "Zero Trust",
+    "Compliance and authorization"
+   ]
   },
   {
    "id": "videos:book",
@@ -3108,10 +3529,13 @@
    "level": "Unrated",
    "level_source": "none",
    "roles": [],
-   "topics": [],
+   "topics": [
+    "The whole program"
+   ],
    "status": "Not tracked",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": []
   },
   {
    "id": "videos:developer",
@@ -3128,10 +3552,13 @@
    "level": "Unrated",
    "level_source": "none",
    "roles": [],
-   "topics": [],
+   "topics": [
+    "The whole program"
+   ],
    "status": "Not tracked",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": []
   },
   {
    "id": "videos:interview",
@@ -3148,10 +3575,13 @@
    "level": "Unrated",
    "level_source": "none",
    "roles": [],
-   "topics": [],
+   "topics": [
+    "The whole program"
+   ],
    "status": "Not tracked",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": []
   },
   {
    "id": "videos:training",
@@ -3168,10 +3598,13 @@
    "level": "Unrated",
    "level_source": "none",
    "roles": [],
-   "topics": [],
+   "topics": [
+    "The whole program"
+   ],
    "status": "Not tracked",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": []
   },
   {
    "id": "videos:research",
@@ -3188,10 +3621,13 @@
    "level": "Unrated",
    "level_source": "none",
    "roles": [],
-   "topics": [],
+   "topics": [
+    "The whole program"
+   ],
    "status": "Not tracked",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": []
   },
   {
    "id": "videos:start",
@@ -3208,10 +3644,13 @@
    "level": "Unrated",
    "level_source": "none",
    "roles": [],
-   "topics": [],
+   "topics": [
+    "The whole program"
+   ],
    "status": "Not tracked",
    "family": null,
-   "featured": false
+   "featured": false,
+   "subjects": []
   }
  ]
 }

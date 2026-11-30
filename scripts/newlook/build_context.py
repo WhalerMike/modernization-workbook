@@ -263,7 +263,8 @@ class Site:
     def learn_cards(self, p: str, limit: int = 3) -> list[dict]:
         cfg = self.data.get("learn-training", {})
         owner = self.owner(p)
-        topics = owner["topics"] if owner else []
+        # The keyword subjects (data/catalog-overrides.yml), which learn-training.yml is keyed by.
+        topics = owner.get("subjects", []) if owner else []
         cards: list[dict] = []
         for prefix, extra in (cfg.get("pages") or {}).items():
             if p.startswith(prefix):
@@ -560,7 +561,8 @@ def topic_order(root: Path = ROOT) -> dict:
 def topic_groups(root: Path = ROOT) -> list[tuple[str, str, list[dict]]]:
     """The topic hubs (data/topics.yml) in the recommended implementation order
     (data/newlook/topic-order.yml), as (group, reason, topics). A hub the order doesn't
-    list yet goes in a last group, "More topics"."""
+    list yet goes in a last group, "More topics". A topic the group names in `gates` carries
+    that gate as `gate` ({text, page})."""
     topics = {t["id"]: t for t in yaml.safe_load((root / "data/topics.yml").read_text(encoding="utf-8"))["topics"]}
     order = topic_order(root)
     groups: list[tuple[str, str, list[dict]]] = []
@@ -569,7 +571,15 @@ def topic_groups(root: Path = ROOT) -> list[tuple[str, str, list[dict]]]:
         missing = [i for i in g["topics"] if i not in topics]
         if missing:
             raise SystemExit(f"{TOPIC_ORDER} names topics data/topics.yml doesn't have: {missing}")
-        groups.append((g["title"], g.get("reason", ""), [topics[i] for i in g["topics"]]))
+        gates = g.get("gates") or {}
+        stray = [i for i in gates if i not in g["topics"]]
+        if stray:
+            raise SystemExit(f"{TOPIC_ORDER}: gates for topics not in the group {g['title']!r}: {stray}")
+        for i, gate in gates.items():
+            if not (root / gate["page"].split("#")[0]).exists():
+                raise SystemExit(f"{TOPIC_ORDER}: the gate for {i} cites a page that doesn't exist: {gate['page']}")
+        groups.append((g["title"], g.get("reason", ""),
+                       [dict(topics[i], gate=gates[i]) if i in gates else topics[i] for i in g["topics"]]))
         seen.update(g["topics"])
     rest = [t for i, t in topics.items() if i not in seen]
     if rest:
@@ -597,8 +607,11 @@ def topic_cards(root: Path = ROOT) -> str:
                   f'    <ul class="nl-topic-list" aria-label="{esc(group)}">']
         for t in topics:
             n = count.get(t["id"], 0)
+            gate = t.get("gate")
+            note = (f'<span class="nl-topic-gate">{esc(gate["text"])} <a href="{_from(gate["page"])}">Why</a></span>'
+                    if gate else "")
             lines.append(f'      <li><a href="{_from("docs/topics/" + t["id"] + ".md")}">{esc(t["title"])}</a>'
-                         f' <span class="nl-topic-count">{n} {"page" if n == 1 else "pages"}</span></li>')
+                         f' <span class="nl-topic-count">{n} {"page" if n == 1 else "pages"}</span>{note}</li>')
         lines += ["    </ul>", "  </section>"]
     lines += ["</div>", '<p class="nl-more nl-page"><a href="' + _from("docs/topics/index.md") + '">All topics, compared</a>'
               " · The count is the pages that belong to each topic.</p>", "```"]

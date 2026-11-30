@@ -9,13 +9,17 @@
   var SELF = document.currentScript ? document.currentScript.src : window.location.href;
   var HERE = new URL(".", SELF).href;
   var ROOT = new URL("../../", HERE).href;
+  // Topic leads, grouped as on the home page (catalog.json topic_groups).
   var GROUPS = [
+    { key: "topic", label: "Topic", field: "topics", grouped: true },
     { key: "type", label: "Type" },
     { key: "role", label: "Role", field: "roles" },
-    { key: "topic", label: "Topic", field: "topics", fold: 8 },
     { key: "level", label: "Level" },
     { key: "status", label: "Status" }
   ];
+  // Inside a topic, "The plan" order reads the way a topic hub does: understand (the book),
+  // plan (the guides), build (the workbook), learn (the path and its labs), then watch.
+  var PLAN_TYPES = ["Book", "Implementation guide", "Companion guide", "Developer workbook", "Learning path", "Lab set", "Video series"];
   var UNIT_ONE = { modules: "module", chapters: "chapter", labs: "lab", videos: "video", gates: "gate", steps: "step" };
 
   function el(tag, attrs, text) {
@@ -88,7 +92,17 @@
 
   function browse(cat) {
     var items = cat.items;
-    var state = { q: "", sort: "type" };
+    var DEFAULT_SORT = "plan";
+    var state = { q: "", sort: DEFAULT_SORT };
+    var topicOrder = cat.facets.topic;
+    var groupOf = {};
+    (cat.topic_groups || []).forEach(function (g, gi) { g.topics.forEach(function (t) { groupOf[t] = gi; }); });
+    // An item sits under the first of its topics in the plan's order.
+    function firstTopic(i) {
+      var best = null;
+      i.topics.forEach(function (t) { if (best === null || topicOrder.indexOf(t) < topicOrder.indexOf(best)) best = t; });
+      return best;
+    }
     GROUPS.forEach(function (g) { state[g.key] = []; });
 
     var params = new URLSearchParams(window.location.search);
@@ -98,7 +112,7 @@
       });
     });
     state.q = params.get("q") || "";
-    state.sort = params.get("sort") || (state.q ? "relevance" : "type");
+    state.sort = params.get("sort") || (state.q ? "relevance" : DEFAULT_SORT);
 
     var search = document.getElementById("nl-search");
     var sort = document.getElementById("nl-sort");
@@ -112,9 +126,13 @@
     function terms() { return state.q.toLowerCase().split(/\s+/).filter(Boolean); }
 
     function text(i) {
-      return [i.title, i.description, i.type, i.level, i.status].concat(i.topics, i.roles).join(" ").toLowerCase();
+      return [i.title, i.description, i.type, i.level, i.status].concat(i.topics, i.subjects || [], i.roles).join(" ").toLowerCase();
     }
-    items.forEach(function (i) { i._text = text(i); i._title = i.title.toLowerCase(); });
+    items.forEach(function (i) {
+      i._text = text(i); i._title = i.title.toLowerCase();
+      i._topic = firstTopic(i);
+      i._rank = topicOrder.indexOf(i._topic);
+    });
 
     function score(i) {
       var t = terms();
@@ -147,7 +165,12 @@
       fs.appendChild(el("legend", { "class": "visually-hidden" }, g.label));
       var list = el("ul", { "class": "nl-facet-list" });
       boxes[g.key] = {};
+      var lastGroup = null;
       cat.facets[g.key].forEach(function (v, idx) {
+        if (g.grouped && cat.topic_groups && groupOf[v] !== lastGroup) {
+          lastGroup = groupOf[v];
+          list.appendChild(el("li", { "class": "nl-facet-group", "aria-hidden": "true" }, cat.topic_groups[lastGroup].title));
+        }
         var id = "nl-f-" + g.key + "-" + slug(v);
         var li = el("li", { "class": "nl-facet-item" });
         if (g.fold && idx >= g.fold) li.setAttribute("data-fold", "");
@@ -188,7 +211,7 @@
       var p = new URLSearchParams();
       GROUPS.forEach(function (g) { state[g.key].forEach(function (v) { p.append(g.key, v); }); });
       if (state.q) p.set("q", state.q);
-      if (state.sort !== (state.q ? "relevance" : "type")) p.set("sort", state.sort);
+      if (state.sort !== (state.q ? "relevance" : DEFAULT_SORT)) p.set("sort", state.sort);
       var qs = p.toString();
       window.history.replaceState(null, "", window.location.pathname + (qs ? "?" + qs : "") + window.location.hash);
     }
@@ -204,7 +227,8 @@
         if (by === "short") return (total(a) || 1e9) - (total(b) || 1e9) || a._title.localeCompare(b._title);
         if (by === "long") return total(b) - total(a) || a._title.localeCompare(b._title);
         if (by === "count") return (b.count || 0) - (a.count || 0) || a._title.localeCompare(b._title);
-        return typeOrder.indexOf(a.type) - typeOrder.indexOf(b.type) || a._title.localeCompare(b._title);
+        if (by === "type") return typeOrder.indexOf(a.type) - typeOrder.indexOf(b.type) || a._title.localeCompare(b._title);
+        return a._rank - b._rank || PLAN_TYPES.indexOf(a.type) - PLAN_TYPES.indexOf(b.type) || a._title.localeCompare(b._title);
       });
     }
 
@@ -236,7 +260,24 @@
 
       cards.textContent = "";
       var show = { level: varies(shown, "level"), status: varies(shown, "status") };
-      shown.forEach(function (i) { cards.appendChild(card(i, show)); });
+      // In the plan's order, each step of the plan and each topic gets a heading.
+      var heads = state.sort === "plan" && cat.topic_groups;
+      var lastG = null, lastT = null;
+      shown.forEach(function (i) {
+        if (heads && groupOf[i._topic] !== lastG) {
+          lastG = groupOf[i._topic];
+          var g = cat.topic_groups[lastG];
+          var gh = el("li", { "class": "nl-plan-step" });
+          gh.appendChild(el("h2", { "class": "nl-plan-step-title" }, g.title));
+          if (g.reason) gh.appendChild(el("p", { "class": "nl-plan-step-reason" }, g.reason));
+          cards.appendChild(gh);
+        }
+        if (heads && i._topic !== lastT) {
+          lastT = i._topic;
+          if (cat.topic_groups[lastG].topics.length > 1) cards.appendChild(el("li", { "class": "nl-plan-topic" }, i._topic));
+        }
+        cards.appendChild(card(i, show));
+      });
 
       var n = shown.length;
       var filtered = state.q || GROUPS.some(function (g) { return state[g.key].length; });
@@ -275,8 +316,8 @@
       timer = setTimeout(function () {
         var had = !!state.q;
         state.q = search.value.trim();
-        if (!had && state.q && state.sort === "type") { state.sort = "relevance"; sort.value = "relevance"; }
-        if (had && !state.q && state.sort === "relevance") { state.sort = "type"; sort.value = "type"; }
+        if (!had && state.q && state.sort === DEFAULT_SORT) { state.sort = "relevance"; sort.value = "relevance"; }
+        if (had && !state.q && state.sort === "relevance") { state.sort = DEFAULT_SORT; sort.value = DEFAULT_SORT; }
         update(true);
       }, 150);
     });
@@ -284,7 +325,7 @@
     document.getElementById("nl-clear").addEventListener("click", function () {
       GROUPS.forEach(function (g) { state[g.key] = []; });
       state.q = ""; search.value = "";
-      state.sort = "type"; sort.value = "type";
+      state.sort = DEFAULT_SORT; sort.value = DEFAULT_SORT;
       update(true);
     });
 

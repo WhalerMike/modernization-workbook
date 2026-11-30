@@ -130,7 +130,7 @@ class CatalogFromFixtures(unittest.TestCase):
         self.assertEqual(p["reading_source"], "page")
         self.assertEqual(p["video_minutes"], 10)  # 600 s from video-durations.json, not the manifest's 9
         self.assertEqual(p["roles"], ["Identity engineer", "ISSO and assessor"])
-        self.assertIn("Entra ID", p["topics"])
+        self.assertIn("Entra ID", p["subjects"])
         self.assertEqual(p["status"], "Approved")
         self.assertEqual(p["url"], "docs/training/widgets/index.html")
         self.assertTrue(p["featured"])
@@ -180,6 +180,19 @@ class CatalogFromFixtures(unittest.TestCase):
 
 
 class CommittedCatalog(unittest.TestCase):
+    def test_topics_are_the_home_pages_hubs_in_its_order(self) -> None:
+        """Browse's topics are the home page's topic hubs, in the home page's order, with
+        "The whole program" first; every hub is there, and nothing else."""
+        catalog = json.loads((REPO / "docs/new-look/catalog.json").read_text(encoding="utf-8"))
+        hubs = {t["id"]: t["title"] for t in yaml.safe_load((REPO / "data/topics.yml").read_text(encoding="utf-8"))["topics"]}
+        order = yaml.safe_load((REPO / "data/newlook/topic-order.yml").read_text(encoding="utf-8"))
+        listed = [hubs[i] for g in order["groups"] for i in g["topics"]]
+        rest = sorted((t for t in hubs.values() if t not in listed), key=str.lower)
+        self.assertEqual(catalog["facets"]["topic"], [bc.NO_TOPIC, *listed, *rest])
+        self.assertEqual([t for g in catalog["topic_groups"] for t in g["topics"]], catalog["facets"]["topic"])
+        for item in catalog["items"]:
+            self.assertTrue(item["topics"], item["id"])
+
     def test_overrides_name_only_known_roles_and_topics(self) -> None:
         b = bc.Builder(REPO)
         topics = {name for name, _ in b.topic_rules}
