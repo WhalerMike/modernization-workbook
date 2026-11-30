@@ -1,7 +1,2 @@
-training-pa-module-5 — the two ways to use role-assignable groups with PIM for Groups are the workbook's recommendation (objectives and Unit 1 narration)
-training-xdr-module-5 — remediation levels: table header and narration say the workbook recommends, which the agency adopts or changes
-training-zta-module-2 — dedicated application for consent: "the program uses one" becomes "the workbook recommends one" (slide and narration)
-ttm-story-one-drift-case — the Gate 7 slide reads "signing is the agency's choice"; notes reworded (no spoken change)
 dw-npi-09-ai-agents — rules slide narration: "the program's rules, the workbook's design" becomes "the workbook's recommended rules"
 dw-hr-04-access-from-attributes — the AA-06 terminal output shown on the Lab 1 slide (PR #907); record after #907 merges
-guide-service-account-migration — slide 12: A3's New-ADGroup gains -Path <retriever-group-ou>, matching the guide after #908 (slide only; no spoken change)

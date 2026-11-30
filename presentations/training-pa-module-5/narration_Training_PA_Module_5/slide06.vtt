@@ -1,98 +1,98 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.875
+00:00:00.100 --> 00:00:03.687
 Unit 2: the file, the
 findings and the guards.
 
 2
-00:00:03.875 --> 00:00:07.515
+00:00:03.687 --> 00:00:07.018
 The desired state is one
 file, P R V groups dot json,
 
 3
-00:00:07.515 --> 00:00:13.338
+00:00:07.018 --> 00:00:12.425
 with the tier policy beside it; the values
 are this workbook's design guidance.
 
 4
-00:00:13.338 --> 00:00:19.076
+00:00:12.425 --> 00:00:17.852
 Every member and owner policy selects
 Module 3's authentication context, c1,
 
 5
-00:00:19.076 --> 00:00:25.088
+00:00:17.852 --> 00:00:23.538
 as the Federal Modernization Workbook's
 Book 04, Access and Privilege, requires.
 
 6
-00:00:25.088 --> 00:00:30.391
+00:00:23.538 --> 00:00:28.661
 So, as in Module 4, the Apply switch also
 needs the Activation Gate Checked switch,
 
 7
-00:00:30.391 --> 00:00:33.525
+00:00:28.661 --> 00:00:31.688
 a person's statement that
 the gate's policy is On.
 
 8
-00:00:33.525 --> 00:00:38.775
+00:00:31.688 --> 00:00:36.151
 The read compares the tenant with it
 and raises rules P G oh one to oh nine.
 
 9
-00:00:38.775 --> 00:00:43.600
+00:00:36.151 --> 00:00:40.762
 Oh one is a name that doesn't follow
 the P R V pattern, the program's naming.
 
 10
-00:00:43.600 --> 00:00:47.610
+00:00:40.762 --> 00:00:44.570
 Oh two is a group that holds an
 Entra role but isn't role-assignable,
 
 11
-00:00:47.610 --> 00:00:50.358
+00:00:44.570 --> 00:00:47.178
 and oh three a dynamic
 or synchronized group;
 
 12
-00:00:50.358 --> 00:00:53.700
+00:00:47.178 --> 00:00:50.351
 Microsoft Learn says PIM for
 Groups can't manage those.
 
 13
-00:00:53.700 --> 00:00:56.442
+00:00:50.351 --> 00:00:52.971
 Oh four counts
 role-assignable groups against
 
 14
-00:00:56.442 --> 00:00:58.762
+00:00:52.971 --> 00:00:55.188
 Microsoft Learn's limit of five hundred.
 
 15
-00:00:58.762 --> 00:01:03.513
+00:00:55.188 --> 00:01:00.088
 Oh five is a group nested as a holder,
 or a service principal made eligible.
 
 16
-00:01:03.513 --> 00:01:06.825
+00:01:00.088 --> 00:01:03.225
 Oh six is an entry with
 no end or no ticket.
 
 17
-00:01:06.825 --> 00:01:08.712
+00:01:03.225 --> 00:01:05.187
 Oh seven is the owner trap.
 
 18
-00:01:08.712 --> 00:01:12.275
+00:01:05.187 --> 00:01:08.750
 Oh eight is a policy rule that
 differs from the reviewed setting.
 
 19
-00:01:12.275 --> 00:01:16.135
+00:01:08.750 --> 00:01:12.135
 And oh nine is anything the
 file doesn't grant or list:
 
 20
-00:01:16.135 --> 00:01:19.250
+00:01:12.135 --> 00:01:14.830
 anything outside the file is unreviewed.

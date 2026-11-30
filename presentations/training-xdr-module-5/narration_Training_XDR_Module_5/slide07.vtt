@@ -1,98 +1,98 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.428
+00:00:00.100 --> 00:00:03.394
 The metrics measure protected
 coverage and effectiveness,
 
 2
-00:00:03.428 --> 00:00:05.050
+00:00:03.394 --> 00:00:04.975
 not whether a setting exists.
 
 3
-00:00:05.050 --> 00:00:08.537
+00:00:04.975 --> 00:00:08.540
 They join Security Operations
 and Telemetry's metric set,
 
 4
-00:00:08.537 --> 00:00:10.862
+00:00:08.540 --> 00:00:10.950
 and the targets are the program's to set.
 
 5
-00:00:10.862 --> 00:00:12.901
+00:00:10.950 --> 00:00:13.000
 Four examples from the guide's seven.
 
 6
-00:00:12.901 --> 00:00:16.772
+00:00:13.000 --> 00:00:16.625
 Protected coverage is onboarded
 devices with an active sensor,
 
 7
-00:00:16.772 --> 00:00:20.498
+00:00:16.625 --> 00:00:20.113
 divided by in-scope devices in
 the inventory, because a policy
 
 8
-00:00:20.498 --> 00:00:24.662
+00:00:20.113 --> 00:00:24.012
 assigned to a group says nothing
 about devices that never checked in.
 
 9
-00:00:24.662 --> 00:00:29.525
+00:00:24.012 --> 00:00:28.832
 Enforcement depth is devices with every
 Attack Surface Reduction rule in block,
 
 10
-00:00:29.525 --> 00:00:32.862
+00:00:28.832 --> 00:00:32.141
 or an approved exception,
 divided by onboarded devices,
 
 11
-00:00:32.862 --> 00:00:36.200
+00:00:32.141 --> 00:00:35.450
 because audit mode is configured
 but protects nothing.
 
 12
-00:00:36.200 --> 00:00:39.726
+00:00:35.450 --> 00:00:38.834
 Detection validity is enabled
 detections with a passing
 
 13
-00:00:39.726 --> 00:00:43.325
+00:00:38.834 --> 00:00:42.288
 known-bad test this quarter,
 divided by enabled detections.
 
 14
-00:00:43.325 --> 00:00:46.598
+00:00:42.288 --> 00:00:45.402
 And synthetic-event success
 is events that produced
 
 15
-00:00:46.598 --> 00:00:49.275
+00:00:45.402 --> 00:00:47.950
 their expected alert,
 divided by events run.
 
 16
-00:00:49.275 --> 00:00:53.536
+00:00:47.950 --> 00:00:51.878
 The synthetic events, run on ring
 zero devices under a change record,
 
 17
-00:00:53.536 --> 00:00:57.112
+00:00:51.878 --> 00:00:55.175
 are the detection test, the
 network protection test site,
 
 18
-00:00:57.112 --> 00:01:00.461
+00:00:55.175 --> 00:00:58.261
 a controlled folder access
 write by an untrusted app,
 
 19
-00:01:00.461 --> 00:01:04.950
+00:00:58.261 --> 00:01:02.400
 a demonstration for each rule, and a
 custom detection's known-bad replay.
 
 20
-00:01:04.950 --> 00:01:09.770
+00:01:02.400 --> 00:01:06.890
 They show an assessor that telemetry,
 detection and routing work end to end.
