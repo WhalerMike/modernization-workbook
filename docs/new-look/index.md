@@ -18,6 +18,18 @@ hide-description: true
      classic home) and the included parts from the catalog and data files: run
      python scripts/newlook/build_context.py after editing either. -->
 
+```{=html}
+<div class="nl-page nl-why-governance">
+```
+
+**Why governance.** For twenty years Active Directory did governance that nobody wrote down. Where a user or a computer sat in the forest decided what it could reach, which settings it received and who could change it. Moving to Microsoft Entra ID, Intune and hybrid operations removes that machinery piece by piece, so each rule it carried has to be rebuilt on purpose: which system is authoritative for each identity, who approves access, and how every change is recorded and checked for drift. [Book 01](../books/b01-transformation-arc/index.md) makes the case, [Book 02, Chapter 02](../books/b02-identity/02-the-structural-problem.md#the-migration-is-a-governance-event) shows what moves, and [Book 13](../books/b13-governance/index.md) keeps it from decaying.
+
+**Federal requirements are the other half.** FISMA, the NIST SP 800-53 controls in the FedRAMP Moderate baseline, OMB memoranda and CISA directives already require an agency to know what it runs, control change and keep evidence. The workbook ties each step to those requirements, and its scripts produce the evidence that supports each control. [Book 14](../books/b14-compliance/index.md) covers the controls and the authorization package.
+
+```{=html}
+</div>
+```
+
 ## Topics {#topics}
 
 {{< include _topics.md >}}
