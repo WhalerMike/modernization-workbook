@@ -98,6 +98,14 @@ class Primary(unittest.TestCase):
         self.assertIn("docs/new-look/about.md", hrefs)
         self.assertFalse(any("/classic" in str(h) for h in hrefs), hrefs)
 
+    def test_later_renders_can_skip_the_design_prerender(self) -> None:
+        pre = self.cfg["project"]["pre-render"]
+        self.assertIn("scripts/newlook/build_context.py", pre)
+        again = render.compose(REPO, design_prerender=False)["project"]["pre-render"]
+        self.assertNotIn("scripts/newlook/build_context.py", again)
+        self.assertNotIn("scripts/build_catalog.py", again)
+        self.assertIn("scripts/command_reference.py", again)
+
     def test_archived_design_is_not_built(self) -> None:
         # WD-190: the previous design's profile and banner are gone; the deploy renders one design.
         self.assertFalse((REPO / "_quarto-classic.yml").exists())

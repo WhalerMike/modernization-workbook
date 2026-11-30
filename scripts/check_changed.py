@@ -909,7 +909,10 @@ class Checker:
             for i, target in enumerate(targets, 1):
                 say(f"[{i}/{len(targets)}] {target}")
                 t0 = time.monotonic()
-                code, lines = run([PY, *RENDER, target], REDIRECT_NOISE)
+                # The design's catalog and page context are built by the first render; later
+                # calls skip those pre-render scripts (render.py --no-design-prerender).
+                again = ["--no-design-prerender"] if i > 1 and not failed else []
+                code, lines = run([PY, *RENDER, *again, target], REDIRECT_NOISE)
                 warns += [f"{target}: {l.strip()}" for l in lines if re.match(r"\s*(WARN|WARNING)\b", l)]
                 say(f"  rendered in {time.monotonic() - t0:.1f}s" + ("" if code == 0 else f" (exit {code})"))
                 if code != 0:

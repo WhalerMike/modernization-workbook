@@ -179,7 +179,7 @@ def sidebars(root: Path, base: list) -> list:
     return bars
 
 
-def compose(root: Path = ROOT) -> dict:
+def compose(root: Path = ROOT, design_prerender: bool = True) -> dict:
     base = yaml.safe_load((root / BASE).read_text(encoding="utf-8"))
     over = yaml.safe_load((root / OVERLAY).read_text(encoding="utf-8")) or {}
     cfg = copy.deepcopy(base)
@@ -191,7 +191,10 @@ def compose(root: Path = ROOT) -> dict:
     for key in ("pre-render", "post-render", "resources"):
         have = proj.get(key) or []
         have = [have] if isinstance(have, str) else list(have)
-        proj[key] = have + [x for x in (oproj.get(key) or []) if x not in have]
+        add = oproj.get(key) or []
+        if key == "pre-render" and not design_prerender:
+            add = []
+        proj[key] = have + [x for x in add if x not in have]
 
     web, oweb = cfg["website"], over.get("website", {})
     for k, v in oweb.items():
@@ -219,13 +222,13 @@ def compose(root: Path = ROOT) -> dict:
     return cfg
 
 
-def render(targets: list[str], root: Path = ROOT) -> int:
+def render(targets: list[str], root: Path = ROOT, design_prerender: bool = True) -> int:
     base, backup = root / BASE, root / BACKUP
     if backup.exists():
         print(f"{BACKUP} exists: a New Look render was interrupted. Restore _quarto.yml from it "
               f"(or git checkout _quarto.yml), delete it, and run again.", file=sys.stderr)
         return 2
-    cfg = compose(root)
+    cfg = compose(root, design_prerender)
     shutil.copy2(base, backup)
 
     def restore(*_: object) -> None:
@@ -256,11 +259,15 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument("targets", nargs="*", help="pages or folders to render (default: every page)")
     ap.add_argument("--print-config", action="store_true", help="print the New Look configuration and exit")
+    ap.add_argument("--no-design-prerender", action="store_true",
+                    help="skip the design's own pre-render scripts (the Browse catalog and each page's context), "
+                         "when an earlier render in the same checkout already built them; "
+                         "scripts/check_changed.py uses it after its first render to keep the pull-request check fast")
     args = ap.parse_args(argv)
     if args.print_config:
-        sys.stdout.write(yaml.safe_dump(compose(), sort_keys=False, allow_unicode=True, width=200))
+        sys.stdout.write(yaml.safe_dump(compose(design_prerender=not args.no_design_prerender), sort_keys=False, allow_unicode=True, width=200))
         return 0
-    return render(args.targets)
+    return render(args.targets, design_prerender=not args.no_design_prerender)
 
 
 if __name__ == "__main__":

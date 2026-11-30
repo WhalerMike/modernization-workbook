@@ -31,9 +31,10 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    # The full tier renders the site twice (DOCX, then HTML in the site's design) and,
-    # when scripts/kit_captures.py changes, rechecks every workbook's captures; 60 minutes ran out.
-    timeout-minutes: 90
+    # The full tier renders the site twice (DOCX, about 12 minutes, then HTML in the site's
+    # design, about 47) and, when scripts/kit_captures.py changes, rechecks every workbook's
+    # captures; 60 minutes ran out, and the site's design renders slower than the archived one did.
+    timeout-minutes: 120
     env:
       # origin/main for a manual run, where there is no pull request base.
       BASE_REF: ${{ github.base_ref || 'main' }}
