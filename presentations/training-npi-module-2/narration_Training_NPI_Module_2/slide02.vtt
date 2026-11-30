@@ -54,6 +54,6 @@ In this module you check ownership as
 code, and you build the orphan rule
 
 12
-00:00:39.788 --> 00:00:44.300
+00:00:39.788 --> 00:00:44.250
 as a plan that a reviewer approves by
 its hash, before anything changes.

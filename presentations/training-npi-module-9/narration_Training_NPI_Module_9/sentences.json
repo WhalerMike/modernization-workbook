@@ -1,95 +1,95 @@
 {
  "2": [
   [
-   0.05,
-   1.75,
+   0.1,
+   1.875,
    "Why does this module exist?"
   ],
   [
-   1.8,
-   4.05,
+   1.925,
+   3.775,
    "Agents follow every gate before it, but they add three things."
   ],
   [
-   5.85,
-   1.825,
+   5.7,
+   2.075,
    "First, an agent can act."
   ],
   [
-   7.675,
-   4.287,
+   7.775,
+   4.037,
    "So an orphaned agent is disabled as soon as the finding is confirmed."
   ],
   [
-   11.963,
-   5.725,
+   11.812,
+   5.125,
    "That's the program's orphan rule for every identity, and agents are why it's the stricter one."
   ],
   [
-   17.688,
-   10.838,
+   16.938,
+   10.287,
    "Second, Microsoft Learn's Agent I D documentation says a blueprint holds the credentials for every agent made from it, so one secret on a blueprint is every agent's secret."
   ],
   [
-   28.525,
-   11.963,
+   27.225,
+   11.675,
    "And third, Learn's page on administrative relationships in Agent I D says that by default the user who creates an agent becomes its sponsor, and the guide adds that the creator becomes the blueprint's owner too."
   ],
   [
-   40.487,
-   1.887,
+   38.9,
+   1.975,
    "So creation has to be gated."
   ],
   [
-   42.375,
-   12.238,
-   "In this module you check a fictional tenant's agents against the program's rules, see the same rules run where the cloud has no agent identities, and plan two report-only agent Conditional Access policies."
+   40.875,
+   12.2,
+   "In this module you check a fictional tenant's agents against the workbook's recommended rules, see the same rules run where the cloud has no agent identities, and plan two report-only agent Conditional Access policies."
   ]
  ],
  "6": [
   [
-   0.05,
-   2.425,
-   "Here are the program's rules the code holds."
+   0.1,
+   2.013,
+   "Here are the rules the code holds."
   ],
   [
-   2.475,
-   3.325,
-   "They're the program's design guidance, not Microsoft's."
+   2.062,
+   4.662,
+   "They're the workbook's recommendations, labeled design guidance, not Microsoft's."
   ],
   [
-   5.8,
-   4.162,
+   6.725,
+   4.037,
    "Creation is closed: users can't create agent blueprints."
   ],
   [
-   9.963,
-   9.338,
+   10.762,
+   8.9,
    "Every production agent has a reviewed handshake before it exists, naming its sponsor and group, a technical owner who isn't the sponsor, and its permissions."
   ],
   [
-   19.3,
-   7.188,
+   19.663,
+   6.737,
    "Credentials prefer a managed identity, then federation, then a certificate, and never a production client secret."
   ],
   [
-   26.488,
-   15.713,
+   26.4,
+   15.287,
    "Least privilege means inheritance is never allow-all for application roles, because, as Microsoft Learn's page on inheritable permissions explains, any future grant to the blueprint then becomes a grant to every agent, and no agent holds a standing privileged role."
   ],
   [
-   42.2,
-   7.987,
+   41.688,
+   8.088,
    "Sponsors are federal employees, and on a move or leave the new sponsor confirms within ten business days, or the agent is orphaned."
   ],
   [
-   50.188,
-   1.913,
+   49.775,
+   1.962,
    "Two report-only policies."
   ],
   [
-   52.1,
-   2.8,
+   51.737,
+   2.562,
    "And three kinds of drift are top priority."
   ]
  ],
@@ -350,169 +350,169 @@
  ],
  "1": [
   [
-   0.05,
-   6.625,
+   0.1,
+   6.037,
    "Welcome to Module 9 of the Non-Person Identity learning path: govern A I agent identities."
   ],
   [
-   6.675,
-   6.138,
+   6.088,
+   5.487,
    "This module teaches the guide's A I agents section, with Chapter 9 of the developer workbook."
   ],
   [
-   12.812,
-   5.625,
+   11.575,
+   5.225,
    "A I agents are non-person identities, and they follow every gate before this module."
   ],
   [
-   18.438,
-   8.088,
-   "In it you'll check a fictional tenant's agents against the program's rules, and plan two report-only Conditional Access policies for agents."
+   16.8,
+   8.425,
+   "In it you'll check a fictional tenant's agents against the workbook's recommended rules, and plan two report-only Conditional Access policies for agents."
   ],
   [
-   26.525,
-   3.763,
+   25.225,
+   3.438,
    "Then you'll apply one of them to a fake, by its approved hash."
   ],
   [
-   30.288,
-   4.825,
+   28.663,
+   4.537,
    "The tenant and its agents are fictional, and the apply changes only a fake."
   ],
   [
-   35.112,
-   5.5,
+   33.2,
+   5.013,
    "The code is illustrative: tested against fixtures, not run against a lyve tenant."
   ]
  ],
  "3": [
   [
-   0.05,
-   5.562,
+   0.1,
+   5.438,
    "Here's what you'll be able to do by the end of this module, which takes about sixty-five minutes with the lab."
   ],
   [
-   5.612,
-   6.588,
+   5.487,
+   6.287,
    "You'll describe a blueprint, an agent identity and a sponsor, and why the blueprint is the credential boundary."
   ],
   [
-   12.2,
-   3.675,
+   11.775,
+   3.025,
    "You'll explain decision D N P six as data."
   ],
   [
-   15.875,
-   5.75,
+   14.8,
+   5.263,
    "You'll run the A I identity check and read its findings, including the top-priority drift."
   ],
   [
-   21.625,
-   4.688,
+   20.062,
+   4.45,
    "You'll explain the ten-business-day sponsor rule, and what happens to an orphaned agent."
   ],
   [
-   26.312,
-   6.4,
+   24.512,
+   5.95,
    "And you'll show that the agent Conditional Access plan is report-only, and runs only by its approved hash."
   ],
   [
-   32.712,
-   9.425,
+   30.462,
+   9.238,
    "Before you start, finish Module 2, because the lab reads Chapter 2's ownership run, and Module 6, on Conditional Access for workload identities."
   ]
  ],
  "4": [
   [
-   0.05,
-   5.775,
+   0.1,
+   5.412,
    "Unit 2 starts with what Microsoft Entra Agent I D is, in Microsoft Learn's words."
   ],
   [
-   5.825,
-   5.838,
+   5.463,
+   5.412,
    "A blueprint holds the credentials and creates agent identities, and it gets tokens on their behalf."
   ],
   [
-   11.662,
-   4.325,
+   10.875,
+   4.175,
    "So a compromise of the blueprint's credential affects every agent under it."
   ],
   [
-   15.988,
-   2.812,
+   15.05,
+   2.625,
    "That's why the blueprint is the credential boundary."
   ],
   [
-   18.8,
-   4.338,
+   17.675,
+   4.15,
    "The agent identities hold the permissions, and they're what appears in the logs."
   ],
   [
-   23.137,
+   21.825,
    9.738,
    "The pieces are at different stages, and Learn's release announcements, its Conditional Access for agents page and the Agent three sixty-five service description say which."
   ],
   [
-   32.875,
-   5.912,
+   31.562,
+   5.725,
    "The core objects, blueprints, agent identities and sponsors, are generally available."
   ],
   [
-   38.788,
-   7.975,
+   37.288,
+   7.425,
    "Conditional Access for agents and agent risk are preview, and the Graph properties for agent policies exist only in beta."
   ],
   [
-   46.763,
-   3.987,
+   44.712,
+   3.375,
    "In G C C, a documented subset is listed."
   ],
   [
-   50.75,
-   3.038,
+   48.087,
+   3.075,
    "So the program holds its decision about this as data."
   ]
  ],
  "5": [
   [
-   0.05,
-   9.425,
+   0.1,
+   9.312,
    "The program's decision D N P six is held as data, in a configuration file with each capability's stage by cloud, and its status is proposed."
   ],
   [
-   9.475,
-   2.263,
+   9.363,
+   2.275,
    "The code reads it and picks a mode."
   ],
   [
-   11.738,
-   8.8,
+   11.637,
+   8.238,
    "In the worldwide and G C C clouds it runs in Agent I D mode: it reads blueprints and agent identities and checks them against the rules."
   ],
   [
-   20.538,
-   4.338,
+   19.875,
+   4.037,
    "Where a cloud has no agent identities, it runs in fallback mode."
   ],
   [
-   24.875,
-   6.938,
+   23.913,
+   6.475,
    "It sends no agent identity read at all, and applies the same rules to the service principals the agents run as."
   ],
   [
-   31.812,
-   4.0,
+   30.387,
+   4.2,
    "So the rules don't change by cloud; only what the code reads does."
   ],
   [
-   35.812,
-   2.987,
+   34.587,
+   3.062,
    "Preview features are reported, never enforced."
   ],
   [
-   38.8,
-   1.538,
+   37.65,
+   1.65,
    "That's design guidance."
   ]
  ],
@@ -570,75 +570,75 @@
  ],
  "9": [
   [
-   0.05,
-   0.725,
+   0.1,
+   0.887,
    "Try it."
   ],
   [
-   0.775,
-   5.675,
+   0.938,
+   5.275,
    "Lab 1 runs in the non-person identity folder of the examples, in PowerShell 7."
   ],
   [
-   6.45,
-   6.8,
+   6.213,
+   6.213,
    "Its step one makes Chapter 1's register and Chapter 2's ownership run, so the chapter's steps are one ahead here."
   ],
   [
-   13.25,
-   3.212,
+   12.425,
+   3.013,
    "The ownership run's last line is its plan's hash."
   ],
   [
-   16.462,
-   9.25,
+   15.438,
+   8.475,
    "Step two sends Microsoft Learn's Agent I D samples to the fake: twelve pass, none fail, and forty-nine of the file's other tests aren't run."
   ],
   [
-   25.712,
-   2.65,
+   23.913,
+   2.388,
    "Step three lists what each task needs."
   ],
   [
-   28.363,
-   4.7,
+   26.3,
+   3.775,
    "The read task holds ten read permissions, and none ends in ReadWrite."
   ],
   [
-   33.062,
-   3.425,
+   30.075,
+   3.312,
    "The write task holds only the two policy permissions."
   ],
   [
-   36.487,
-   4.4,
+   33.388,
+   3.6,
    "Step four reads decision D N P six for each cloud."
   ],
   [
-   40.888,
-   9.363,
+   36.987,
+   8.65,
    "The worldwide and G C C clouds run in Agent I D mode, with agent identities generally available and agent Conditional Access in preview."
   ]
  ],
  "11": [
   [
-   0.05,
-   6.763,
+   0.1,
+   6.388,
    "Step seven reads the sponsor fields Chapter 2 recorded, now filled for all eight A I identities."
   ],
   [
-   6.812,
-   8.525,
+   6.438,
+   8.1,
    "Case Triage Agent has carol as both its sponsor and its technical owner, so whoever decides the agent should exist also holds its keys."
   ],
   [
-   15.338,
-   1.962,
+   14.537,
+   1.988,
    "Records Search Agent is orphaned."
   ],
   [
-   17.3,
-   5.362,
+   16.525,
+   5.075,
    "And Sandbox Helper has no sponsor, no inventory record and no handshake at all."
   ]
  ],
@@ -686,28 +686,28 @@
  ],
  "16": [
   [
-   0.05,
-   0.825,
+   0.1,
+   1.025,
    "To sum up."
   ],
   [
-   0.875,
-   13.95,
+   1.075,
+   13.35,
    "You checked eight fictional A I identities, filled the sponsor fields Chapter 2 recorded, found an orphaned agent and four top-priority drift findings, and applied a report-only agent policy to a fake by its approved hash."
   ],
   [
-   14.825,
-   18.75,
+   14.425,
+   17.438,
    "The evidence an I S S O keeps from this module is the A I identities file, the findings, the orphan candidates, the policy plan with its approved hash, and the dry run's and apply's results and manifests, all dated; the capability table for decision D N P six; and the test result."
   ],
   [
-   33.575,
-   4.388,
+   31.863,
+   3.875,
    "Next is Module 10: find drift and file the evidence."
   ],
   [
-   37.962,
-   7.825,
+   35.737,
+   6.875,
    "It keeps every gate's state true against an approved baseline, and hands the I S S O evidence they can verify themselves."
   ]
  ]

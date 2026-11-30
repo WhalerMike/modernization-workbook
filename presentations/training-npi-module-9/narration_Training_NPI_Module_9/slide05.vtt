@@ -1,53 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.591
+00:00:00.100 --> 00:00:04.587
 The program's decision D N P six is
 held as data, in a configuration
 
 2
-00:00:04.591 --> 00:00:09.475
+00:00:04.587 --> 00:00:09.412
 file with each capability's stage by
 cloud, and its status is proposed.
 
 3
-00:00:09.475 --> 00:00:11.738
+00:00:09.412 --> 00:00:11.638
 The code reads it and picks a mode.
 
 4
-00:00:11.738 --> 00:00:15.405
+00:00:11.638 --> 00:00:15.070
 In the worldwide and G C C clouds
 it runs in Agent I D mode:
 
 5
-00:00:15.405 --> 00:00:20.538
+00:00:15.070 --> 00:00:19.875
 it reads blueprints and agent identities
 and checks them against the rules.
 
 6
-00:00:20.538 --> 00:00:24.876
+00:00:19.875 --> 00:00:23.912
 Where a cloud has no agent
 identities, it runs in fallback mode.
 
 7
-00:00:24.876 --> 00:00:27.292
+00:00:23.912 --> 00:00:26.168
 It sends no agent identity read at all,
 
 8
-00:00:27.292 --> 00:00:31.813
+00:00:26.168 --> 00:00:30.388
 and applies the same rules to the
 service principals the agents run as.
 
 9
-00:00:31.813 --> 00:00:35.812
+00:00:30.388 --> 00:00:34.587
 So the rules don't change by cloud;
 only what the code reads does.
 
 10
-00:00:35.812 --> 00:00:38.799
+00:00:34.587 --> 00:00:37.649
 Preview features are
 reported, never enforced.
 
 11
-00:00:38.799 --> 00:00:40.390
+00:00:37.649 --> 00:00:39.310
 That's design guidance.

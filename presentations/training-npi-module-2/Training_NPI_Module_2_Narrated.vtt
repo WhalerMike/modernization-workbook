@@ -107,892 +107,893 @@ In this module you check ownership as
 code, and you build the orphan rule
 
 23
-00:01:26.458 --> 00:01:31.270
+00:01:26.458 --> 00:01:31.220
 as a plan that a reviewer approves by
 its hash, before anything changes.
 
 24
-00:01:34.660 --> 00:01:37.498
+00:01:34.710 --> 00:01:37.460
 Here's what you'll be able to
 do by the end of this module,
 
 25
-00:01:37.498 --> 00:01:39.885
+00:01:37.460 --> 00:01:39.772
 which takes about sixty
 minutes with the lab.
 
 26
-00:01:39.885 --> 00:01:42.260
+00:01:39.772 --> 00:01:41.934
 You'll state the program's ownership rule,
 
 27
-00:01:42.260 --> 00:01:44.635
+00:01:41.934 --> 00:01:44.147
 and which owners the code counts as valid.
 
 28
-00:01:44.635 --> 00:01:47.124
-You'll explain D N P 2, the orphan rule,
+00:01:44.147 --> 00:01:47.886
+You'll explain D N P 2, the orphan
+rule the workbook recommends,
 
 29
-00:01:47.124 --> 00:01:51.760
-and how it differs from the program's
-own policy for orphaned apps.
+00:01:47.886 --> 00:01:52.522
+and how it differs from Access and
+Privilege's own policy for orphaned apps.
 
 30
-00:01:51.760 --> 00:01:55.898
+00:01:52.522 --> 00:01:56.411
 You'll run the ownership check and
 read its findings and its orphan plan.
 
 31
-00:01:55.898 --> 00:02:00.238
+00:01:56.411 --> 00:02:00.505
 And you'll show that the write path
 only dry-runs without the Apply switch,
 
 32
-00:02:00.238 --> 00:02:02.986
+00:02:00.505 --> 00:02:03.098
 and refuses a plan whose
 hash nobody approved.
 
 33
-00:02:02.986 --> 00:02:08.610
+00:02:03.098 --> 00:02:08.186
 Before you start, finish Module 1, because
 this module checks Module 1's register.
 
 34
-00:02:08.610 --> 00:02:11.904
+00:02:08.186 --> 00:02:11.132
 And read the guide's record
 each identity joins to,
 
 35
-00:02:11.904 --> 00:02:14.073
+00:02:11.132 --> 00:02:13.073
 for the owner and sponsor fields.
 
 36
-00:02:14.073 --> 00:02:20.172
+00:02:13.073 --> 00:02:19.184
 Lab 1 needs PowerShell 7.1 or later with
 Pester 5, and a clone of the repository.
 
 37
-00:02:20.172 --> 00:02:21.450
+00:02:19.184 --> 00:02:20.530
 No tenant.
 
 38
-00:02:24.810 --> 00:02:26.298
+00:02:24.280 --> 00:02:25.768
 Unit 1 is the guide.
 
 39
-00:02:26.298 --> 00:02:31.348
+00:02:25.768 --> 00:02:30.818
 Step 1 f joins each identity to its
 record and names who answers for it.
 
 40
-00:02:31.348 --> 00:02:34.996
+00:02:30.818 --> 00:02:34.466
 In the program's design guidance,
 every app registration and
 
 41
-00:02:34.996 --> 00:02:38.936
+00:02:34.466 --> 00:02:38.406
 service principal gets two human
 owners, never service accounts.
 
 42
-00:02:38.936 --> 00:02:42.289
+00:02:38.406 --> 00:02:41.759
 The Owners list holds only the
 people who configure the app;
 
 43
-00:02:42.289 --> 00:02:47.080
+00:02:41.759 --> 00:02:46.550
 the business approver goes in the registry
 and in the service management reference,
 
 44
-00:02:47.080 --> 00:02:50.160
+00:02:46.550 --> 00:02:49.630
 because an owner can add a
 credential and act as the app.
 
 45
-00:02:50.160 --> 00:02:54.873
+00:02:49.630 --> 00:02:54.343
 And each identity gets a sponsor who
 is a federal employee mastered in HR.
 
 46
-00:02:54.873 --> 00:02:59.511
+00:02:54.343 --> 00:02:58.981
 A contractor can build or run a
 workload, but can't be its only sponsor.
 
 47
-00:02:59.511 --> 00:03:01.860
+00:02:58.981 --> 00:03:01.330
 Then Step 6 runs the lifecycle.
 
 48
-00:03:01.860 --> 00:03:04.516
+00:03:01.330 --> 00:03:03.986
 An owner who leaves or
 changes roles starts
 
 49
-00:03:04.516 --> 00:03:07.172
+00:03:03.986 --> 00:03:06.642
 a transfer at least ten
 business days ahead.
 
 50
-00:03:07.172 --> 00:03:09.723
+00:03:06.642 --> 00:03:09.193
 An app with no named owner is an orphan.
 
 51
-00:03:09.723 --> 00:03:14.441
+00:03:09.193 --> 00:03:13.911
 And decommissioning always disables
 first, then deletes; Microsoft Learn's
 
 52
-00:03:14.441 --> 00:03:19.900
+00:03:13.911 --> 00:03:19.370
 Deactivate an app registration documentation
 describes the reversible switch.
 
 53
-00:03:23.650 --> 00:03:26.237
+00:03:23.120 --> 00:03:25.707
 Unit 2 reads the rule the code holds.
 
 54
-00:03:26.237 --> 00:03:31.473
+00:03:25.707 --> 00:03:30.943
 Microsoft Learn's enterprise application
 ownership documentation recommends at least
 
 55
-00:03:31.473 --> 00:03:35.870
+00:03:30.943 --> 00:03:35.340
 two owners where possible, and its Get
 M G Service Principal Owner reference
 
 56
-00:03:35.870 --> 00:03:39.988
+00:03:35.340 --> 00:03:39.458
 describes a service principal's owners
 as users or service principals.
 
 57
-00:03:39.988 --> 00:03:43.474
+00:03:39.458 --> 00:03:42.944
 The program's rule is stricter,
 and it's design guidance.
 
 58
-00:03:43.474 --> 00:03:48.875
+00:03:42.944 --> 00:03:48.345
 Two human owners, never service accounts,
 and not service principals or guests:
 
 59
-00:03:48.875 --> 00:03:53.112
+00:03:48.345 --> 00:03:52.582
 the code counts an owner only if
 it's a user, a member, and enabled.
 
 60
-00:03:53.112 --> 00:03:55.831
+00:03:52.582 --> 00:03:55.301
 A service management
 reference that names a
 
 61
-00:03:55.831 --> 00:03:58.550
+00:03:55.301 --> 00:03:58.020
 record in the system
 inventory, not free text.
 
 62
-00:03:58.550 --> 00:04:02.194
+00:03:58.020 --> 00:04:01.664
 And for every Active Directory
 account, an application owner,
 
 63
-00:04:02.194 --> 00:04:05.267
+00:04:01.664 --> 00:04:04.737
 which comes from an owners
 file kept with the record,
 
 64
-00:04:05.267 --> 00:04:09.125
+00:04:04.737 --> 00:04:08.595
 because the directory has no owners
 attribute the code can trust.
 
 65
-00:04:09.125 --> 00:04:11.100
+00:04:08.595 --> 00:04:10.570
 Then disable, never delete.
 
 66
-00:04:11.100 --> 00:04:16.343
+00:04:10.570 --> 00:04:15.813
 Microsoft Learn's Deactivate an app
 registration procedure is on the beta endpoint,
 
 67
-00:04:16.343 --> 00:04:20.089
+00:04:15.813 --> 00:04:19.559
 so the code disables the tenant's
 service principal instead,
 
 68
-00:04:20.089 --> 00:04:21.880
+00:04:19.559 --> 00:04:21.350
 on version one point oh.
 
 69
-00:04:25.630 --> 00:04:27.330
+00:04:25.150 --> 00:04:27.025
 Now the orphan rule itself.
 
 70
-00:04:27.330 --> 00:04:30.876
+00:04:27.025 --> 00:04:30.210
 The plan's decision D N P 2,
 which the C I S O owns, says:
 
 71
-00:04:30.876 --> 00:04:36.905
+00:04:30.210 --> 00:04:35.708
 disable the identity once the identity
 governance officer confirms the finding,
 
 72
-00:04:36.905 --> 00:04:41.693
+00:04:35.708 --> 00:04:40.075
 then allow thirty days for the office
 to name an owner or retire it.
 
 73
-00:04:41.693 --> 00:04:42.705
+00:04:40.075 --> 00:04:41.162
 Never delete.
 
 74
-00:04:42.705 --> 00:04:47.704
+00:04:41.162 --> 00:04:45.654
 The program's own governance policy for
 orphaned apps runs the other way round:
 
 75
-00:04:47.704 --> 00:04:52.318
+00:04:45.654 --> 00:04:49.800
 thirty days to assign an owner, then
 access is suspended on day thirty-one.
 
 76
-00:04:52.318 --> 00:04:57.493
+00:04:49.800 --> 00:04:54.900
 And the program's rule for AI agents
 disables first, because an agent can act.
 
 77
-00:04:57.493 --> 00:05:01.516
-The program settled on D N P
-2, the stricter of the two:
+00:04:54.900 --> 00:04:58.652
+The workbook recommends D N
+P 2, the stricter of the two:
 
 78
-00:05:01.516 --> 00:05:04.868
+00:04:58.652 --> 00:05:01.637
 disable first, then
 thirty days to claim it.
 
 79
-00:05:04.868 --> 00:05:07.893
+00:05:01.637 --> 00:05:04.787
 The guide's Orphans step
 and the code both follow it.
 
 80
-00:05:07.893 --> 00:05:12.718
+00:05:04.787 --> 00:05:09.430
 Microsoft Learn's Governing Microsoft
 Entra service accounts documentation
 
 81
-00:05:12.718 --> 00:05:17.460
+00:05:09.430 --> 00:05:13.950
 agrees on the shape: disable, but don't
 delete until the review is complete.
 
 82
-00:05:20.340 --> 00:05:25.934
+00:05:17.700 --> 00:05:23.294
 The check reads each owner once,
 with only User dot Read dot All,
 
 83
-00:05:25.934 --> 00:05:30.102
+00:05:23.294 --> 00:05:27.462
 and applies nine rules, N P
 I O W N oh one to oh nine.
 
 84
-00:05:30.102 --> 00:05:33.739
+00:05:27.462 --> 00:05:31.099
 Oh one is an app registration
 or legacy service principal
 
 85
-00:05:33.739 --> 00:05:37.527
+00:05:31.099 --> 00:05:34.887
 with no valid human owner, which
 makes it an orphan candidate.
 
 86
-00:05:37.527 --> 00:05:40.140
+00:05:34.887 --> 00:05:37.500
 Oh two is one valid owner, not two.
 
 87
-00:05:40.140 --> 00:05:42.803
+00:05:37.500 --> 00:05:40.163
 Oh three, four and five are warnings:
 
 88
-00:05:42.803 --> 00:05:47.853
+00:05:40.163 --> 00:05:45.213
 an owner that's a service principal,
 a guest, or disabled or not found.
 
 89
-00:05:47.853 --> 00:05:50.626
+00:05:45.213 --> 00:05:47.986
 Oh six is no service management reference,
 
 90
-00:05:50.626 --> 00:05:54.589
+00:05:47.986 --> 00:05:51.949
 and oh seven a reference that
 names no record, or a retired one.
 
 91
-00:05:54.589 --> 00:05:57.725
+00:05:51.949 --> 00:05:55.085
 Oh eight is an Active
 Directory account with no valid
 
 92
-00:05:57.725 --> 00:06:01.502
+00:05:55.085 --> 00:05:58.862
 application owner in the owners
 file, another orphan candidate.
 
 93
-00:06:01.502 --> 00:06:03.687
+00:05:58.862 --> 00:06:01.047
 And oh nine, information only,
 
 94
-00:06:03.687 --> 00:06:08.602
+00:06:01.047 --> 00:06:05.962
 is an account Module 1 found only
 by a password that never expires.
 
 95
-00:06:08.602 --> 00:06:14.180
+00:06:05.962 --> 00:06:11.540
 The fields for AI sponsors are
 recorded, empty, for Module 9 to check.
 
 96
-00:06:17.930 --> 00:06:21.965
+00:06:15.290 --> 00:06:19.325
 The check's orphan candidates and
 the owners' claims become a plan,
 
 97
-00:06:21.965 --> 00:06:24.805
+00:06:19.325 --> 00:06:22.165
 one action each, and
 nothing in the plan writes.
 
 98
-00:06:24.805 --> 00:06:28.868
+00:06:22.165 --> 00:06:26.228
 Only two kinds of action can
 write, after review: Disable,
 
 99
-00:06:28.868 --> 00:06:32.755
+00:06:26.228 --> 00:06:30.115
 and AddOwner, for a claim
 that names an enabled member.
 
 100
-00:06:32.755 --> 00:06:36.912
+00:06:30.115 --> 00:06:34.272
 The rest only record: waiting
 for the officer's confirmation,
 
 101
-00:06:36.912 --> 00:06:41.567
+00:06:34.272 --> 00:06:38.927
 a claim window still open, a retirement
 candidate, a refused nominee.
 
 102
-00:06:41.567 --> 00:06:47.043
+00:06:38.927 --> 00:06:44.403
 The same inputs give the same plan, byte
 for byte, so a reviewer approves a hash.
 
 103
-00:06:47.043 --> 00:06:52.093
+00:06:44.403 --> 00:06:49.453
 Then a separate script, the only code in
 the example that can write, runs the plan.
 
 104
-00:06:52.093 --> 00:06:56.830
+00:06:49.453 --> 00:06:54.190
 It refuses unless the plan's hash is
 the approved one, the plan is for this
 
 105
-00:06:56.830 --> 00:07:01.729
+00:06:54.190 --> 00:06:59.089
 tenant and cloud and no more than seven
 days old, and each write is declared.
 
 106
-00:07:01.729 --> 00:07:05.491
+00:06:59.089 --> 00:07:02.851
 The only PATCH body it allows
 sets account enabled to false,
 
 107
-00:07:05.491 --> 00:07:07.180
+00:07:02.851 --> 00:07:04.540
 and it never sends a delete.
 
 108
-00:07:07.180 --> 00:07:10.024
+00:07:04.540 --> 00:07:07.384
 And a live run is a person's
 session, never an app's,
 
 109
-00:07:10.024 --> 00:07:14.763
+00:07:07.384 --> 00:07:12.123
 because Microsoft Learn's Graph
 permissions reference warns that this write
 
 110
-00:07:14.763 --> 00:07:17.607
+00:07:12.123 --> 00:07:14.967
 permission can let an app
 act as other entities,
 
 111
-00:07:17.607 --> 00:07:21.540
+00:07:14.967 --> 00:07:18.900
 and the program's rule is that
 disabling is never automatic.
 
 112
-00:07:25.290 --> 00:07:26.015
+00:07:22.650 --> 00:07:23.375
 Try it.
 
 113
-00:07:26.015 --> 00:07:29.341
+00:07:23.375 --> 00:07:26.701
 Lab 1 runs in the
 non-person identity folder,
 
 114
-00:07:29.341 --> 00:07:32.390
+00:07:26.701 --> 00:07:29.750
 in PowerShell 7, on the fictional estate.
 
 115
-00:07:32.390 --> 00:07:36.565
+00:07:29.750 --> 00:07:33.925
 Step one makes Module 1's register,
 because this check reads it.
 
 116
-00:07:36.565 --> 00:07:41.284
+00:07:33.925 --> 00:07:38.644
 Step two sends the samples from
 Microsoft Learn's Graph applications
 
 117
-00:07:41.284 --> 00:07:45.678
+00:07:38.644 --> 00:07:43.038
 tutorial to the fake: ten pass, and
 the twenty not run are Chapter 1's.
 
 118
-00:07:45.678 --> 00:07:48.328
+00:07:43.038 --> 00:07:45.688
 Step three lists what each task needs.
 
 119
-00:07:48.328 --> 00:07:53.889
+00:07:45.688 --> 00:07:51.249
 The ownership check needs only User dot Read
 dot All: it reads people, nothing else.
 
 120
-00:07:53.889 --> 00:07:55.464
+00:07:51.249 --> 00:07:52.824
 The write task is separate,
 
 121
-00:07:55.464 --> 00:07:59.040
+00:07:52.824 --> 00:07:56.400
 and it's the one that holds
 Application dot ReadWrite dot All.
 
 122
-00:07:59.040 --> 00:08:01.902
+00:07:56.400 --> 00:07:59.262
 Step four checks ownership
 and builds the plan.
 
 123
-00:08:01.902 --> 00:08:06.153
+00:07:59.262 --> 00:08:03.513
 Twenty-two identities are checked,
 and seven are orphan candidates.
 
 124
-00:08:06.153 --> 00:08:10.241
+00:08:03.513 --> 00:08:07.601
 That's twenty findings, three
 warnings and one information item.
 
 125
-00:08:10.241 --> 00:08:12.348
+00:08:07.601 --> 00:08:09.708
 The orphan plan has ten actions,
 
 126
-00:08:12.348 --> 00:08:15.915
+00:08:09.708 --> 00:08:13.275
 and three of them write: one
 AddOwner and two disables.
 
 127
-00:08:15.915 --> 00:08:17.090
+00:08:13.275 --> 00:08:14.450
 Nothing is sent.
 
 128
-00:08:17.090 --> 00:08:21.410
+00:08:14.450 --> 00:08:18.770
 And the plan's hash is the same
 on every run with these inputs.
 
 129
-00:08:25.160 --> 00:08:27.598
+00:08:22.520 --> 00:08:24.958
 Step five groups the findings by rule.
 
 130
-00:08:27.598 --> 00:08:33.134
+00:08:24.958 --> 00:08:30.494
 Two apps have no valid owner at all:
 Legacy Reports and Old SAML Connector.
 
 131
-00:08:33.134 --> 00:08:35.060
+00:08:30.494 --> 00:08:32.420
 Four have only one valid owner.
 
 132
-00:08:35.060 --> 00:08:38.455
+00:08:32.420 --> 00:08:35.815
 Build Pipeline's second
 owner is a service principal,
 
 133
-00:08:38.455 --> 00:08:41.773
+00:08:35.815 --> 00:08:39.133
 and Vendor Portal's is a guest,
 so each counts only one.
 
 134
-00:08:41.773 --> 00:08:46.086
+00:08:39.133 --> 00:08:43.446
 Six have no service management reference,
 three have a reference to a record
 
 135
-00:08:46.086 --> 00:08:50.535
+00:08:43.446 --> 00:08:47.895
 that isn't active, and five directory
 accounts have no valid application owner.
 
 136
-00:08:50.535 --> 00:08:53.135
+00:08:47.895 --> 00:08:50.495
 Step six reads the plan's ten actions.
 
 137
-00:08:53.135 --> 00:08:57.364
+00:08:50.495 --> 00:08:54.724
 Three write: Disable for svc
 backup and for Legacy Reports,
 
 138
-00:08:57.364 --> 00:09:00.447
+00:08:54.724 --> 00:08:57.807
 and AddOwner for HR
 Connector, from a claim.
 
 139
-00:09:00.447 --> 00:09:03.108
+00:08:57.807 --> 00:09:00.468
 svc reports is a retirement candidate:
 
 140
-00:09:03.108 --> 00:09:06.684
+00:09:00.468 --> 00:09:04.044
 it was disabled, and nobody
 claimed it in thirty days.
 
 141
-00:09:06.684 --> 00:09:11.610
+00:09:04.044 --> 00:09:08.970
 And the claim for Build Pipeline named
 a guest, so the nominee is refused.
 
 142
-00:09:15.360 --> 00:09:19.385
+00:09:12.720 --> 00:09:16.745
 Step seven computes the plan's hash
 and dry-runs the plan with it.
 
 143
-00:09:19.385 --> 00:09:23.850
+00:09:16.745 --> 00:09:21.210
 Without the Apply switch, the write
 path runs its prechecks and stops,
 
 144
-00:09:23.850 --> 00:09:28.549
+00:09:21.210 --> 00:09:25.909
 reporting three writes it would send:
 a directory disable for svc backup,
 
 145
-00:09:28.549 --> 00:09:32.465
+00:09:25.909 --> 00:09:29.825
 a PATCH that turns off the Legacy
 Reports service principal,
 
 146
-00:09:32.465 --> 00:09:35.285
+00:09:29.825 --> 00:09:32.645
 and a POST that adds an
 owner to HR Connector.
 
 147
-00:09:35.285 --> 00:09:39.035
+00:09:32.645 --> 00:09:36.395
 Step eight sends them to the
 fake with Apply: three sent.
 
 148
-00:09:39.035 --> 00:09:43.411
+00:09:36.395 --> 00:09:40.771
 In the results file, each disable
 tells the operator to record disabled
 
 149
-00:09:43.411 --> 00:09:48.010
+00:09:40.771 --> 00:09:45.370
 on October thirtieth, and that the
 claim window ends November twenty-ninth.
 
 150
-00:09:48.010 --> 00:09:51.199
+00:09:45.370 --> 00:09:48.559
 Then you run the same plan
 with a hash of all zeros,
 
 151
-00:09:51.199 --> 00:09:55.585
+00:09:48.559 --> 00:09:52.945
 which nobody approved, and it refuses
 to run a plan nobody reviewed.
 
 152
-00:09:55.585 --> 00:09:59.485
+00:09:52.945 --> 00:09:56.845
 Step nine runs every test:
 five hundred eleven pass.
 
 153
-00:09:59.485 --> 00:10:04.330
+00:09:56.845 --> 00:10:01.910
 Delete the output folder when you're done,
 because it names accounts and owners.
 
 154
-00:10:08.300 --> 00:10:12.543
+00:10:05.660 --> 00:10:09.903
 Lab 2 runs the rule in your own
 test tenant: worldwide or G C C,
 
 155
-00:10:12.543 --> 00:10:16.520
+00:10:09.903 --> 00:10:13.880
 with a test Active Directory
 domain, never production,
 
 156
-00:10:16.520 --> 00:10:20.763
+00:10:13.880 --> 00:10:18.123
 with fictional people, and with
 Module 1's Lab 2 already run.
 
 157
-00:10:20.763 --> 00:10:24.679
+00:10:18.123 --> 00:10:22.039
 Make two test orphans: an app
 registration with no owners,
 
 158
-00:10:24.679 --> 00:10:26.512
+00:10:22.039 --> 00:10:23.872
 and a test service account.
 
 159
-00:10:26.512 --> 00:10:30.237
+00:10:23.872 --> 00:10:27.597
 Run the check with an app that
 holds only User dot Read dot All.
 
 160
-00:10:30.237 --> 00:10:33.913
+00:10:27.597 --> 00:10:31.273
 Confirm both orphans as the
 identity governance officer.
 
 161
-00:10:33.913 --> 00:10:36.646
+00:10:31.273 --> 00:10:34.006
 Then have a second person
 approve the plan's hash,
 
 162
-00:10:36.646 --> 00:10:39.788
+00:10:34.006 --> 00:10:37.148
 which is the separation of
 duties the evidence records.
 
 163
-00:10:39.788 --> 00:10:41.629
+00:10:37.148 --> 00:10:38.989
 Dry-run the plan, then apply it,
 
 164
-00:10:41.629 --> 00:10:45.463
+00:10:38.989 --> 00:10:42.823
 signed in as a person with
 Cloud Application Administrator.
 
 165
-00:10:45.463 --> 00:10:49.186
+00:10:42.823 --> 00:10:46.546
 To back it out, step six turns
 the service principal back on,
 
 166
-00:10:49.186 --> 00:10:52.521
+00:10:46.546 --> 00:10:49.881
 enables the test account,
 deletes both test objects
 
 167
-00:10:52.521 --> 00:10:56.012
+00:10:49.881 --> 00:10:53.372
 and the test app's registration,
 and deletes the output.
 
 168
-00:10:56.012 --> 00:10:58.520
+00:10:53.372 --> 00:10:55.880
 The authors haven't run Lab 2.
 
 169
-00:11:02.270 --> 00:11:03.657
+00:10:59.630 --> 00:11:01.017
 The federal requirement.
 
 170
-00:11:03.657 --> 00:11:08.193
+00:11:01.017 --> 00:11:05.553
 Ownership is part of Gate 1 and
 the orphan rule part of Gate 6,
 
 171
-00:11:08.193 --> 00:11:11.340
+00:11:05.553 --> 00:11:08.700
 and the guide's validate
 steps name A C two,
 
 172
-00:11:11.340 --> 00:11:15.783
+00:11:08.700 --> 00:11:13.143
 A C two enhancement three, I A
 four and C M eight, among others.
 
 173
-00:11:15.783 --> 00:11:19.019
+00:11:13.143 --> 00:11:16.379
 The module's table maps
 each one to its evidence.
 
 174
-00:11:19.019 --> 00:11:23.033
+00:11:16.379 --> 00:11:20.393
 For account management, the ownership
 file and the owner findings.
 
 175
-00:11:23.033 --> 00:11:26.425
+00:11:20.393 --> 00:11:23.785
 For identifier management
 and the component inventory,
 
 176
-00:11:26.425 --> 00:11:29.745
+00:11:23.785 --> 00:11:27.105
 the findings that each identity
 names an active record.
 
 177
-00:11:29.745 --> 00:11:34.245
+00:11:27.105 --> 00:11:31.605
 For disabling accounts and change
 control, the orphan plan with its hash,
 
 178
-00:11:34.245 --> 00:11:36.945
+00:11:31.605 --> 00:11:34.305
 and the results and
 manifest from the apply.
 
 179
-00:11:36.945 --> 00:11:40.409
+00:11:34.305 --> 00:11:37.769
 For separation of duties,
 the officer's confirmations,
 
 180
-00:11:40.409 --> 00:11:43.257
+00:11:37.769 --> 00:11:40.617
 and the plan hash approved
 by a second person.
 
 181
-00:11:43.257 --> 00:11:46.933
+00:11:40.617 --> 00:11:44.293
 And for least privilege, the
 permission lists for the two tasks.
 
 182
-00:11:46.933 --> 00:11:51.377
+00:11:44.293 --> 00:11:48.737
 K S I's are FedRAMP twenty X indicators
 for cloud service providers;
 
 183
-00:11:51.377 --> 00:11:56.660
+00:11:48.737 --> 00:11:54.020
 the agency lines its evidence up with
 them, and the mapping is the program's.
 
 184
-00:12:00.410 --> 00:12:02.385
+00:11:57.770 --> 00:11:59.745
 Check yourself with two questions.
 
 185
-00:12:02.385 --> 00:12:05.510
+00:11:59.745 --> 00:12:02.870
 First: which owners does
 the code count as valid?
 
 186
-00:12:05.510 --> 00:12:09.148
+00:12:02.870 --> 00:12:06.508
 The answer is b: users who
 are members and enabled.
 
 187
-00:12:09.148 --> 00:12:13.062
+00:12:06.508 --> 00:12:10.422
 A guest or a service principal
 listed as an owner raises a warning,
 
 188
-00:12:13.062 --> 00:12:14.947
+00:12:10.422 --> 00:12:12.307
 and doesn't count toward the two.
 
 189
-00:12:14.947 --> 00:12:17.756
+00:12:12.307 --> 00:12:15.116
 Second: you run the
 orphan action script with
 
 190
-00:12:17.756 --> 00:12:20.336
+00:12:15.116 --> 00:12:17.696
 an approved hash that
 isn't the plan's hash.
 
 191
-00:12:20.336 --> 00:12:21.347
+00:12:17.696 --> 00:12:18.707
 What happens?
 
 192
-00:12:21.347 --> 00:12:22.573
+00:12:18.707 --> 00:12:19.933
 The answer is b.
 
 193
-00:12:22.573 --> 00:12:25.472
+00:12:19.933 --> 00:12:22.832
 It refuses to run a plan nobody reviewed.
 
 194
-00:12:25.472 --> 00:12:28.236
+00:12:22.832 --> 00:12:25.596
 You saw that refusal in
 step eight of the lab.
 
 195
-00:12:28.236 --> 00:12:30.617
+00:12:25.596 --> 00:12:27.977
 The module page has three more questions,
 
 196
-00:12:30.617 --> 00:12:34.400
+00:12:27.977 --> 00:12:31.760
 each linked to the section that
 answers it, including how the code
 
 197
-00:12:34.400 --> 00:12:38.680
+00:12:31.760 --> 00:12:36.040
 disables an orphaned app, and why
 the write path is a person's session.
 
 198
-00:12:42.430 --> 00:12:43.255
+00:12:39.790 --> 00:12:40.615
 To sum up.
 
 199
-00:12:43.255 --> 00:12:47.633
+00:12:40.615 --> 00:12:44.993
 You checked twenty-two identities
 for valid owners and active records,
 
 200
-00:12:47.633 --> 00:12:51.491
+00:12:44.993 --> 00:12:48.851
 built an orphan plan of ten actions
 with three writes, dry-ran it,
 
 201
-00:12:51.491 --> 00:12:56.017
+00:12:48.851 --> 00:12:53.377
 applied it to the fake, and saw the
 write path refuse a hash nobody approved.
 
 202
-00:12:56.017 --> 00:13:01.266
+00:12:53.377 --> 00:12:58.626
 The evidence an ISSO keeps from this module
 is the ownership file, the findings,
 
 203
-00:13:01.266 --> 00:13:06.030
+00:12:58.626 --> 00:13:03.390
 and the orphan plan with its approved
 hash; the officer's confirmations;
 
 204
-00:13:06.030 --> 00:13:11.117
+00:13:03.390 --> 00:13:08.477
 and the dry-run and apply folders, with
 their results and manifests, all dated.
 
 205
-00:13:11.117 --> 00:13:14.193
+00:13:08.477 --> 00:13:11.553
 Before you ship, work through
 the chapter's checklist.
 
 206
-00:13:14.193 --> 00:13:18.154
+00:13:11.553 --> 00:13:15.514
 Next is Module 3: decide
 each identity's target.
 
 207
-00:13:18.154 --> 00:13:21.806
+00:13:15.514 --> 00:13:19.166
 A matrix proposes where each
 identity should end up,
 
 208
-00:13:21.806 --> 00:13:26.040
+00:13:19.166 --> 00:13:23.400
 the application owner decides,
 and the ISSO checks the gate.

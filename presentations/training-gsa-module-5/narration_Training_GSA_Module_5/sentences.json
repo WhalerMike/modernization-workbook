@@ -1,465 +1,465 @@
 {
  "1": [
   [
-   0.05,
-   7.862,
+   0.1,
+   7.4,
    "Welcome to Module 5 of Global Secure Access as the Identity-Aware Network: Internet Access and T L S inspection."
   ],
   [
-   7.912,
-   4.675,
+   7.45,
+   4.088,
    "Internet Access is the identity-aware web gateway for remote users."
   ],
   [
-   12.588,
-   8.262,
+   11.537,
+   7.287,
    "T L S inspection comes last of all, because it's the step most likely to break applications and to read content the agency shouldn't."
   ],
   [
-   20.85,
-   9.8,
+   18.825,
+   9.175,
    "This module covers Steps 5 and 9 of the Global Secure Access implementation guide, and takes about fifty minutes, plus a lab in your own test tenant."
   ]
  ],
  "2": [
   [
-   0.05,
-   1.15,
+   0.1,
+   1.337,
    "Why does this matter?"
   ],
   [
-   1.2,
-   8.062,
+   1.387,
+   7.963,
    "With Internet Access, Conditional Access decides which security profile a user gets, and the profile decides what the user can reach."
   ],
   [
-   9.262,
-   8.637,
+   9.35,
+   7.888,
    "It comes late in the run order because it's separately licensed, and because an agency may keep its current gateway; that's a decision from Module 1."
   ],
   [
-   17.9,
-   2.538,
+   17.238,
+   2.487,
    "T L S inspection comes last of all."
   ],
   [
-   20.438,
-   9.912,
+   19.725,
+   9.613,
    "It's the step most likely to break applications, and the step most likely to read content the agency shouldn't, so it starts only after filtering works on server names alone."
   ],
   [
-   30.35,
-   10.838,
+   29.337,
+   10.45,
    "In this module you build a pilot security profile, govern every bypass, and then add inspection from a dedicated certificate authority, within a scope the privacy officer approved."
   ]
  ],
  "3": [
   [
-   0.05,
-   2.913,
+   0.1,
+   2.763,
    "Here's what you'll be able to do by the end of this module."
   ],
   [
-   2.962,
-   7.463,
+   2.812,
+   7.5,
    "You'll build a filtering policy, a security profile, the link between them, and the Conditional Access policy that assigns it."
   ],
   [
-   10.425,
-   6.213,
+   10.312,
+   5.85,
    "You'll explain why both the Microsoft and internet profiles are enabled, and what Learn's limits leave out."
   ],
   [
-   16.637,
-   5.763,
+   16.163,
+   5.312,
    "You'll govern every bypass and allow-list entry with an owner, a reason and an expiry."
   ],
   [
-   22.4,
-   5.975,
+   21.475,
+   5.625,
    "You'll choose the certificate authority for T L S inspection, and deploy trust before activation."
   ],
   [
-   28.375,
-   7.013,
+   27.1,
+   6.775,
    "And you'll set the privacy boundary, handle pinned applications, and read the T L S outcomes against the one percent line."
   ],
   [
-   35.388,
-   11.762,
+   33.875,
+   11.15,
    "You need Module 2, Network and Transport, chapter five, on Internet Access policy, and a skim of P K I and Certificates, chapter four, for the dedicated issuing C A."
   ],
   [
-   47.15,
-   3.163,
+   45.025,
+   2.825,
    "The lab runs in a test tenant, never production."
   ]
  ],
  "4": [
   [
-   0.05,
-   4.213,
+   0.1,
+   3.95,
    "Unit 1 is security profiles, built with Learn's Graph tutorial."
   ],
   [
-   4.263,
-   10.975,
+   4.0,
+   10.113,
    "A filtering policy blocks the categories the agency's acceptable-use policy names; artificial intelligence is Learn's example, and the category list is the agency's."
   ],
   [
-   15.238,
-   7.037,
+   14.113,
+   7.062,
    "A security profile groups web content filtering, threat intelligence, T L S inspection and file policies."
   ],
   [
-   22.275,
-   4.8,
+   21.175,
+   4.55,
    "A policy link puts the filtering policy into the profile, with logging on."
   ],
   [
-   27.075,
-   13.225,
+   25.725,
+   12.713,
    "A Conditional Access policy assigns the profile: it targets All internet resources with Global Secure Access, with the filtering profile session control, scoped to the pilot, and with emergency access excluded."
   ],
   [
-   40.3,
-   9.275,
+   38.438,
+   8.525,
    "The baseline profile applies to all traffic, last; the guide puts threat intelligence filtering there, so it covers everyone in the internet profile."
   ],
   [
-   49.575,
-   8.912,
+   46.962,
+   8.488,
    "And enable both profiles: the internet profile doesn't include the Microsoft traffic profile's destinations, so full coverage needs both."
   ]
  ],
  "5": [
   [
-   0.05,
-   0.838,
+   0.1,
+   1.125,
    "Unit 2."
   ],
   [
-   0.887,
-   17.887,
+   1.175,
+   17.837,
    "First, Learn's limits: two hundred fifty-six security profiles, a thousand policies, a thousand rules and eight thousand destinations per tenant; H T T P and H T T P S on ports eighty and four forty-three only; no I P version six, and no U D P."
   ],
   [
-   18.775,
-   1.663,
+   19.012,
+   1.6,
    "Second, QUIC."
   ],
   [
-   20.438,
-   3.775,
+   20.613,
+   3.337,
    "Internet Access doesn't forward QUIC end to end."
   ],
   [
-   24.212,
-   10.175,
+   23.95,
+   9.9,
    "Learn's newer guidance blocks it with the cloud firewall, which is preview; its T L S inspection page blocks outbound U D P four forty-three with Windows Firewall."
   ],
   [
-   34.388,
-   10.15,
+   33.85,
+   9.738,
    "Until the cloud firewall for clients is generally available, the guide uses the generally available path: a firewall rule delivered by Intune, piloted first."
   ],
   [
-   44.538,
-   10.363,
+   43.587,
+   10.025,
    "Third, every custom bypass and allow-list entry gets an owner's approval, a reason, and an expiry, in the exception register, as Learn's change guidance asks."
   ],
   [
-   54.9,
-   5.213,
+   53.612,
+   4.75,
    "Custom bypass doesn't work on remote networks; those are made on the branch equipment."
   ],
   [
-   60.112,
-   6.25,
+   58.362,
+   5.938,
    "And one gap: the pages read don't say whether a report-only policy applies a security profile."
   ],
   [
-   66.362,
-   7.85,
+   64.3,
+   7.537,
    "So the pilot is a policy set to on for the pilot group only, with an allow policy, with logging, for categories under review."
   ]
  ],
  "6": [
   [
-   0.05,
-   2.712,
+   0.1,
+   2.663,
    "Unit 3 is T L S inspection."
   ],
   [
-   2.763,
-   14.575,
+   2.712,
+   13.7,
    "It decrypts H T T P S at the service edge, so full U R L's, files and content can be filtered, then re-encrypts; it's the prerequisite for U R L rules, file and content policies, and A I prompt inspection."
   ],
   [
-   17.337,
-   4.1,
+   16.413,
+   4.15,
    "Learn offers a Microsoft-managed certificate, or the agency's own."
   ],
   [
-   21.438,
-   7.875,
+   20.562,
+   6.825,
    "With the agency's own, the agency signs an intermediate C A, and the service issues short-lived leaf certificates from it."
   ],
   [
-   29.312,
-   8.713,
+   27.387,
+   8.225,
    "Learn's limits: valid at least six months, only one active at a time, with server authentication and the C A extensions Learn lists."
   ],
   [
-   38.025,
-   0.988,
+   35.612,
+   1.012,
    "Which C A?"
   ],
   [
-   39.013,
-   4.95,
+   36.625,
+   4.688,
    "Learn's tutorial suggests a dedicated C A, not your production P K I."
   ],
   [
-   43.962,
-   14.325,
+   41.312,
+   12.963,
    "The program issues it from a dedicated issuing C A under the agency's root, never from the C A that issues authentication certificates, because a compromised inspection C A can impersonate any site to every managed device."
   ],
   [
-   58.288,
-   12.012,
+   54.275,
+   10.8,
    "Deploy trust before activation: the root and intermediate go to clients by Intune first, because an expired inspection certificate disables all T L S inspection across the tenant."
   ],
   [
-   70.3,
-   2.175,
+   65.075,
+   2.05,
    "Renew at least ninety days ahead."
   ]
  ],
  "7": [
   [
-   0.05,
-   2.025,
+   0.1,
+   2.263,
    "Three more things before you inspect."
   ],
   [
-   2.075,
-   12.838,
+   2.312,
+   12.438,
    "The privacy scope: Learn auto-creates a system bypass rule for incompatible destinations, and an editable recommended bypass for the Education, Finance, Government, and Health and Medicine categories."
   ],
   [
-   14.912,
-   7.875,
+   14.75,
+   7.375,
    "The guide keeps them, adds the categories the privacy officer names, and records the scope in the system's privacy documentation."
   ],
   [
-   22.788,
-   6.312,
+   22.125,
+   6.237,
    "Learn says to establish and communicate a T L S policy to users before inspection starts."
   ],
   [
-   29.1,
-   11.9,
+   28.363,
+   11.35,
    "Pinned applications fail under inspection; Learn's answer is a custom bypass for their destinations, without duplicating the system list, and developer tools with their own certificate stores need the root added."
   ],
   [
-   41.0,
-   6.862,
+   39.712,
+   6.3,
    "And the failure line: Microsoft's recommendation treats a failure rate above one percent as a systemic problem."
   ],
   [
-   47.862,
-   8.0,
+   46.013,
+   7.25,
    "Inspection doesn't negotiate H T T P two, and doesn't follow A I A or O C S P links."
   ],
   [
-   55.862,
-   8.838,
+   53.263,
+   8.613,
    "Learn's pages give the T L S status values differently in two places, so group by what your workspace actually holds before writing an alert."
   ],
   [
-   64.7,
-   1.363,
+   61.875,
+   1.337,
    "Where are agencies?"
   ],
   [
-   66.062,
-   9.562,
+   63.212,
+   8.863,
    "Internet Access and T L S inspection need an Internet Access or Suite license, and are available in G C C by Learn's product-wide statement."
   ],
   [
-   75.625,
-   8.225,
+   72.075,
+   8.012,
    "The cloud firewall for clients and the Explicit Forward Proxy are preview, and their G C C availability isn't yet specified."
   ]
  ],
  "8": [
   [
-   0.05,
-   4.825,
+   0.1,
+   4.4,
    "The lab runs in a test tenant, never production, and the authors haven't run it."
   ],
   [
-   4.875,
-   4.25,
+   4.45,
+   4.125,
    "You need Module 2's lab done and an Internet Access test license."
   ],
   [
-   9.125,
-   7.7,
+   8.575,
+   7.088,
    "Step one finds the internet profile with Learn's filtered request, enables it, and assigns the pilot group in the admin center."
   ],
   [
-   16.825,
-   6.362,
+   15.662,
+   6.25,
    "Step two creates the filtering policy, blocking Learn's example category, artificial intelligence."
   ],
   [
-   23.188,
-   5.75,
+   21.913,
+   5.225,
    "Step three creates the pilot security profile and links the policy to it, with logging on."
   ],
   [
-   28.938,
-   6.963,
+   27.137,
+   6.325,
    "Step four assigns the profile with Conditional Access, scoped to the pilot, with emergency access excluded."
   ],
   [
-   35.9,
-   8.037,
+   33.462,
+   7.787,
    "Step five tests it: on the pilot device, as a pilot user, browse to a site in that category and expect the block page."
   ],
   [
-   43.938,
-   5.537,
+   41.25,
+   5.287,
    "Then the guide's traffic query in the workspace should show a denied count on the pilot user's row."
   ]
  ],
  "9": [
   [
-   0.05,
-   10.088,
+   0.1,
+   9.562,
    "Step six adds the QUIC rule on the pilot device, Learn's Windows Firewall command; in production the same rule goes out through Intune, piloted first."
   ],
   [
-   10.137,
-   17.6,
+   9.613,
+   17.15,
    "Steps seven and eight need a T L S inspection certificate created, enabled and trusted on the test device, and a pilot T L S policy linked to the pilot security profile, never the baseline, as the guide's Step 9 describes, with the privacy officer's approval of the test scope."
   ],
   [
-   27.738,
-   9.525,
+   26.762,
+   8.75,
    "Step seven checks the issuer of an inspected site in the browser's certificate viewer: Microsoft Global Secure Access Intermediate, or your test chain."
   ],
   [
-   37.263,
-   9.412,
+   35.513,
+   8.387,
    "Step eight reads the T L S outcomes: T L S action reads bypassed or intercepted, and the failure share should stay under one percent."
   ],
   [
-   46.675,
-   3.112,
+   43.9,
+   3.125,
    "Step nine exports the profiles and policies."
   ],
   [
-   49.788,
-   1.35,
+   47.025,
+   1.5,
    "Keep it all in place."
   ],
   [
-   51.138,
-   8.637,
+   48.525,
+   7.825,
    "Module 6 removes it, and the T L S policy in Learn's order: the link from the profile, then the policy, then the certificate."
   ]
  ],
  "10": [
   [
-   0.05,
-   5.875,
+   0.1,
+   6.162,
    "The federal requirement, from nist special publication eight hundred fifty-three, revision five."
   ],
   [
-   5.925,
-   11.363,
+   6.213,
+   10.375,
    "Internet Access supports S C seven, its enhancement five, S I three and S I four: web access filtered by identity-aware policy, with bypasses governed."
   ],
   [
-   17.288,
-   8.2,
+   16.587,
+   8.1,
    "The evidence is the filtering policy, profile and Conditional Access exports, the blocked-category test, and the bypass register."
   ],
   [
-   25.488,
-   12.85,
+   24.688,
+   11.05,
    "T L S inspection supports S C eight, S C twelve, S C seventeen and S I four: encrypted web traffic inspected within an approved privacy scope, with a governed C A."
   ],
   [
-   38.337,
-   11.375,
+   35.737,
+   10.8,
    "The evidence is the certificate and chain, the trust profile's deployment status, the policy export, the issuer check, the failure rate, the privacy approval and the user notice."
   ],
   [
-   49.712,
-   11.525,
+   46.538,
+   11.287,
    "The program's mapping lines Step 5 up with tick three point oh's Remote User Pattern three, which sis-uh calls the riskiest, and Step 9 with tick's web policy enforcement point capabilities."
   ],
   [
-   61.237,
-   3.8,
+   57.825,
+   3.513,
    "The evidence supports the controls; the assessor decides."
   ]
  ],
  "11": [
   [
-   0.05,
-   1.975,
+   0.1,
+   2.05,
    "Check yourself with two questions."
   ],
   [
-   2.025,
-   6.612,
-   "First: which certificate authority issues the T L S inspection intermediate, in the program's position?"
+   2.1,
+   6.45,
+   "First: which certificate authority issues the T L S inspection intermediate, in the workbook's recommendation?"
   ],
   [
-   8.637,
-   8.688,
+   8.55,
+   7.688,
    "The answer is b: a dedicated issuing C A under the agency's root, never the C A that issues authentication certificates."
   ],
   [
-   17.325,
-   3.862,
+   16.238,
+   3.725,
    "Second: what happens when the inspection certificate expires?"
   ],
   [
-   21.188,
-   9.85,
+   19.962,
+   8.912,
    "The answer is b: all T L S inspection across the tenant stops, so the guide renews at least ninety days ahead and deploys trust before activation."
   ],
   [
-   31.038,
-   4.912,
+   28.875,
+   4.225,
    "The module page has three more questions, each linked to the unit that answers it."
   ]
  ],
  "12": [
   [
-   0.05,
-   0.825,
+   0.1,
+   1.025,
    "To sum up."
   ],
   [
-   0.875,
-   14.438,
+   1.075,
+   14.025,
    "You enabled the internet profile for the pilot, built a security profile with one blocked category and assigned it with Conditional Access, proved the block, added the QUIC rule, checked the inspection issuer, and read the T L S outcomes."
   ],
   [
-   15.312,
-   21.538,
+   15.1,
+   20.413,
    "The evidence an I S S O keeps from this module: the filtering profile, policy and Conditional Access exports; the blocked-category test and the traffic query; the bypass register; the certificate and chain, the trust profile's deployment status, the issuer check and the failure share; and the privacy approval and the user notice."
   ],
   [
-   36.85,
-   10.188,
+   35.513,
+   9.537,
    "Next is Module 6, rings, rollback and the evidence package, where the pilot becomes a migration, and where you roll the whole test tenant back in the guide's order."
   ]
  ]
