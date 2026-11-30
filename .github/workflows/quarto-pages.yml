@@ -14,15 +14,15 @@ concurrency:
   group: "pages"
   cancel-in-progress: false
 
-# Two builds of the same source pages, in parallel, put together by the assemble job
-# (scripts/newlook/assemble.py):
-# - newlook: the current design (newlook/_quarto-newlook.yml, scripts/newlook/render.py),
-#   published at the site root;
-# - build: the previous design (_quarto.yml with the _quarto-classic.yml profile),
-#   published under /classic/, plus every download, Word file and export the site
-#   serves, which assemble keeps at the root.
+# Two builds in parallel, put together by the assemble job (scripts/newlook/assemble.py):
+# - site: every page in the site's design (newlook/_quarto-newlook.yml,
+#   scripts/newlook/render.py), the exports for AI tools beside them and the search index;
+# - downloads: each page's Word file, the Word editions and chapter files, and every kit
+#   zip, at the paths the site serves them from.
+# The previous design (_quarto.yml with a "classic" profile) is archived: it isn't built
+# any more, and its brief /classic/ addresses forward to the same pages (WD-190).
 jobs:
-  build:
+  downloads:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -59,73 +59,66 @@ jobs:
         run: python3 scripts/generate_workbook_map.py
 
       - name: Render DOCX to temporary directory
-        run: |
-          quarto render --to docx --output-dir _docx
-          mkdir -p _site
+        # Each page's own Word file (_quarto.yml's docx format), at the page's path.
+        run: quarto render --to docx --output-dir _docx
 
-      - name: Render HTML
-        # The previous design, for /classic/: its site URL, a "previous design" line on
-        # every page and a noindex tag (_quarto-classic.yml).
-        run: quarto render --to html --profile classic
-
-      - name: Copy DOCX files into site
+      - name: Copy DOCX files into the downloads build
         run: |
+          mkdir -p _downloads
           find _docx -name '*.docx' | while read f; do
             rel="${f#_docx/}"
-            dest="_site/$rel"
+            dest="_downloads/$rel"
             mkdir -p "$(dirname "$dest")"
             cp "$f" "$dest"
           done
 
       - name: Create downloads folder
-        # The site publishes only the workbook books; their Word editions are
-        # built by the next step. (The old per-series ZIPs went with the
-        # unpublished pages.)
-        run: mkdir -p _site/downloads
+        # downloads/ at the site root: the Word editions and kit zips.
+        run: mkdir -p _downloads/downloads
 
       - name: Build Word bundles
         # Every downloads/*.docx bundle, built directly from the source
         # Markdown. Manifests live in scripts/bundles.yml. Fails on a missing
         # image or on a download link with no matching bundle.
-        # --chapters _site: every page in a bundle also gets its own Word file,
+        # --chapters _downloads: every page in a bundle also gets its own Word file,
         # built the same way, written over Quarto's per-page render at
-        # _site/<page>.docx (the page's "Other Formats > MS Word" link). It runs
-        # after "Copy DOCX files into site" so the chapter file wins.
-        run: python3 scripts/build_bundles.py --out _site/downloads --chapters _site
+        # <page>.docx (the page's "Download (Word)" link). It runs after "Copy DOCX
+        # files into the downloads build" so the chapter file wins.
+        run: python3 scripts/build_bundles.py --out _downloads/downloads --chapters _downloads
 
       - name: Build the Start Kit download
         # downloads/start-kit.zip: examples/start-kit as committed, linked from the home
         # page, Book 00 Chapter 08, Book 02 Chapters 04 and Appendix B, Book 06 Runbooks
         # R01 and R02, and Book 09 Chapter 07.
-        run: python3 scripts/build_start_kit_zip.py --out _site/downloads
+        run: python3 scripts/build_start_kit_zip.py --out _downloads/downloads
 
       - name: Build the Copilot agent pack download
         # downloads/copilot-agent-pack.zip: examples/copilot-agent-pack as committed,
         # linked from Book 15 Chapter 13 and the Downloads page.
-        run: python3 scripts/build_start_kit_zip.py --kit copilot-agent-pack --out _site/downloads
+        run: python3 scripts/build_start_kit_zip.py --kit copilot-agent-pack --out _downloads/downloads
 
       - name: Build the application modernization reference download
         # downloads/app-modernization.zip: examples/app-modernization as committed,
         # linked from the Downloads page.
-        run: python3 scripts/build_start_kit_zip.py --kit app-modernization --out _site/downloads
+        run: python3 scripts/build_start_kit_zip.py --kit app-modernization --out _downloads/downloads
 
       - name: Build the Ansible examples download
         # downloads/ansible-examples.zip: examples/ansible as committed, linked from the
         # Ansible companion guide and the Downloads page.
-        run: python3 scripts/build_start_kit_zip.py --kit ansible --out _site/downloads
+        run: python3 scripts/build_start_kit_zip.py --kit ansible --out _downloads/downloads
 
       - name: Build the validation kit download
         # downloads/validation-kit.zip: examples/validation-kit as committed, linked from
         # the track implementation guides, the Attribute-Driven Migration guide, Book 05
         # Chapter 10 and the Downloads page.
-        run: python3 scripts/build_start_kit_zip.py --kit validation-kit --out _site/downloads
+        run: python3 scripts/build_start_kit_zip.py --kit validation-kit --out _downloads/downloads
 
       - name: Build the Attribute-Driven Migration code download
         # downloads/attribute-driven-migration-code.zip: the examples folders the nine
         # chapters of the developer workbook Building the Attribute-Driven Migration build
         # on, with the pinned Microsoft samples (BUNDLES in build_start_kit_zip.py), linked
         # from that workbook's landing page and the Downloads page.
-        run: python3 scripts/build_start_kit_zip.py --kit attribute-driven-migration-code --out _site/downloads
+        run: python3 scripts/build_start_kit_zip.py --kit attribute-driven-migration-code --out _downloads/downloads
 
       - name: Build the other developer workbook and kit downloads
         # downloads/<name>.zip for the Ticket-to-Machine, HR-Driven Identity, Privileged
@@ -137,31 +130,19 @@ jobs:
         # the workbooks' landing pages and the Watch page.
         run: |
           for kit in ticket-to-machine-code hr-driven-identity-code privileged-access-code non-person-identity-code microsoft-automation-code cisco-sdwan ticket-to-machine-task-catalog dp-consolidation provider-notices-code zta-results global-secure-access-code azure-security-code defender-xdr-code daily-checks-workbook-code platform-host-code information-protection-code sql-server-identity-code msa-request-pack estate-inventory-code all-kits help-desk-automation ad-retirement-evidence app-retirement; do
-            python3 scripts/build_start_kit_zip.py --kit "$kit" --out _site/downloads
+            python3 scripts/build_start_kit_zip.py --kit "$kit" --out _downloads/downloads
           done
 
-      - name: Build the exports for AI tools
-        # llms.txt, a Markdown copy of every page beside its .html, llms-full/<area>.md
-        # (each book or section as one file) and downloads/fmw-knowledge-pack.zip,
-        # linked from the Downloads page.
-        run: python3 scripts/build_ai_exports.py --site _site
-
-      - name: Build the search index
-        # Pagefind indexes the finished HTML into _site/pagefind/ (settings in
-        # pagefind.yml); assets/site-search.html puts the search box in the navbar.
-        run: npx --yes pagefind@1.5.2 --site _site
-
-      - name: Keep the previous design and the downloads for the assemble job
+      - name: Keep the downloads for the assemble job
         uses: actions/upload-artifact@v4
         with:
-          name: classic-site
-          path: _site
+          name: downloads
+          path: _downloads
           retention-days: 1
 
-  # The current design (newlook/_quarto-newlook.yml, scripts/newlook/render.py): the
-  # same pages with a new navigation, rendered in parallel with the previous design
-  # and published at the site root. The render above doesn't read anything it adds.
-  newlook:
+  # The site's design (newlook/_quarto-newlook.yml, scripts/newlook/render.py): every
+  # page, published at the site root.
+  site:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -181,58 +162,71 @@ jobs:
           python3 scripts/command_reference.py
           python3 scripts/generate_workbook_map.py
 
-      - name: Render the current design
+      - name: Render the site
         run: python3 scripts/newlook/render.py
 
+      - name: Build the exports for AI tools
+        # llms.txt, a Markdown copy of every page beside its .html, llms-full/<area>.md
+        # (each book or section as one file) and downloads/fmw-knowledge-pack.zip,
+        # linked from the Downloads page.
+        run: python3 scripts/build_ai_exports.py --site _site-newlook
+
       - name: Build the search index
-        # The root's index, with the type, scope, book and audience filters the
-        # design puts on each page (docs/new-look/search.md uses them).
+        # The index, with the type, scope, book and audience filters the design
+        # puts on each page (docs/new-look/search.md uses them).
         run: npx --yes pagefind@1.5.2 --site _site-newlook
 
-      - name: Keep the current design for the assemble job
+      - name: Keep the site for the assemble job
         uses: actions/upload-artifact@v4
         with:
-          name: newlook-site
+          name: site
           path: _site-newlook
           retention-days: 1
 
-  # Puts the current design at the root and the previous design under /classic/,
-  # keeps every download and file only the previous design's build makes at the
-  # root, forwards the old /new-look/ preview pages to the root, and checks that
-  # every address the site served before still resolves (the job summary lists
-  # each change). It runs only when both builds succeed: otherwise the site
-  # already published stays as it is.
+  # Puts the site and the downloads together, forwards the /new-look/ and /classic/
+  # addresses of the earlier layouts to the same pages at the root, and checks every
+  # address in data/site-addresses.txt (every file the site served when the list was
+  # last refreshed) still resolves; the job summary lists what changed. It runs only
+  # when both builds succeed: otherwise the site already published stays as it is.
   assemble:
     runs-on: ubuntu-latest
-    needs: [build, newlook]
+    needs: [downloads, site]
     steps:
-      - name: Checkout the assemble script
+      - name: Checkout the assemble script and the address list
         uses: actions/checkout@v4
         with:
-          sparse-checkout: scripts/newlook
-          sparse-checkout-cone-mode: true
+          sparse-checkout: |
+            scripts/newlook/
+            data/site-addresses.txt
+          sparse-checkout-cone-mode: false
 
-      - name: Get the previous design and the downloads
+      - name: Get the site
         uses: actions/download-artifact@v4
         with:
-          name: classic-site
-          path: classic-site
+          name: site
+          path: site
 
-      - name: Get the current design
+      - name: Get the downloads
         uses: actions/download-artifact@v4
         with:
-          name: newlook-site
-          path: newlook-site
+          name: downloads
+          path: downloads
 
-      - name: Put the site together and compare its addresses
-        run: python3 scripts/newlook/assemble.py --classic classic-site --newlook newlook-site --out _site --report url-diff.md --list
+      - name: Put the site together and check its addresses
+        run: >-
+          python3 scripts/newlook/assemble.py --site site --downloads downloads --out _site
+          --baseline data/site-addresses.txt --report url-diff.md --addresses site-addresses.txt
 
       - name: Keep the address report
+        # site-addresses.txt is the published site's address list: copy it over
+        # data/site-addresses.txt to refresh the baseline on purpose.
         if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with:
           name: url-diff
-          path: url-diff.md
+          path: |
+            url-diff.md
+            site-addresses.txt
           if-no-files-found: ignore
           retention-days: 30
 

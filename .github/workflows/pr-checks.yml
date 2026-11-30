@@ -1,6 +1,7 @@
 name: Pull request checks
 
-# Tiered pre-merge check (scripts/check_changed.py). A pull request that edits
+# Tiered pre-merge check (scripts/check_changed.py). Pages render in the site's
+# design (scripts/newlook/render.py, into _site-newlook/). A pull request that edits
 # a few pages renders and checks just those pages and builds the Word bundles
 # that contain them; one that touches the site configuration, filters, theme,
 # build scripts, an included file, a listing page, the video manifest, or
@@ -30,7 +31,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    # The full tier renders the site twice (DOCX, then HTML: about 47 minutes for 681 pages) and,
+    # The full tier renders the site twice (DOCX, then HTML in the site's design) and,
     # when scripts/kit_captures.py changes, rechecks every workbook's captures; 60 minutes ran out.
     timeout-minutes: 90
     env:
@@ -99,16 +100,16 @@ jobs:
           python3 scripts/check_changed.py "${args[@]}"
 
       - name: Keep the rendered pages
-        # The CHANGED and FULL tiers render into _site/. Keep it for a week, so the pages
-        # can be looked at without a local render. The Word bundles and kit zips are left out.
+        # The CHANGED and FULL tiers render into _site-newlook/. Keep it for a week, so the
+        # pages can be looked at without a local render. The Word bundles and kit zips are left out.
         id: rendered
-        if: always() && hashFiles('_site/**/*.html') != ''
+        if: always() && hashFiles('_site-newlook/**/*.html') != ''
         uses: actions/upload-artifact@v4
         with:
           name: rendered-pages
           path: |
-            _site
-            !_site/downloads
+            _site-newlook
+            !_site-newlook/downloads
           retention-days: 7
           if-no-files-found: ignore
 
@@ -117,7 +118,7 @@ jobs:
         env:
           ARTIFACT_URL: ${{ steps.rendered.outputs.artifact-url }}
         run: |
-          pages=$(cd _site && find . -name '*.html' -not -path './site_libs/*' | sed 's|^\./||' | sort)
+          pages=$(cd _site-newlook && find . -name '*.html' -not -path './site_libs/*' | sed 's|^\./||' | sort)
           n=$(printf '%s\n' "$pages" | grep -c . || true)
           {
             echo "## Rendered pages"
