@@ -629,944 +629,944 @@ human sponsor at creation.
 Now, which clouds actually have this?
 
 134
-00:08:24.840 --> 00:08:28.715
+00:08:24.890 --> 00:08:28.877
 Your cloud decides what you can use,
 and this picture changes monthly.
 
 135
-00:08:28.715 --> 00:08:30.965
+00:08:28.877 --> 00:08:31.090
 The platform is generally available.
 
 136
-00:08:30.965 --> 00:08:35.636
+00:08:31.090 --> 00:08:35.621
 GCC has a documented subset: you can
 govern agent identity and access,
 
 137
-00:08:35.636 --> 00:08:40.553
+00:08:35.621 --> 00:08:40.390
 but not yet get Microsoft's audit and
 data protection for agent activity.
 
 138
-00:08:40.553 --> 00:08:42.487
+00:08:40.390 --> 00:08:42.150
 Anything not listed for GCC,
 
 139
-00:08:42.487 --> 00:08:46.777
+00:08:42.150 --> 00:08:46.052
 treat as unavailable until
 Microsoft confirms it in writing.
 
 140
-00:08:46.777 --> 00:08:51.716
+00:08:46.052 --> 00:08:50.839
 Licensing is its own trap, and the FedRAMP
 High authorization is still pending.
 
 141
-00:08:51.716 --> 00:08:56.170
+00:08:50.839 --> 00:08:55.000
 The program's rule is to build on what's
 generally available in your own cloud,
 
 142
-00:08:56.170 --> 00:08:58.715
+00:08:55.000 --> 00:08:57.377
 and to treat preview as
 something you watch.
 
 143
-00:08:58.715 --> 00:09:01.477
+00:08:57.377 --> 00:08:59.700
 So how do we classify all this?
 
 144
-00:09:06.880 --> 00:09:12.410
+00:09:03.450 --> 00:09:08.980
 Putting it together, the program sorts
 every AI system into six kinds of identity:
 
 145
-00:09:12.410 --> 00:09:16.703
+00:09:08.980 --> 00:09:13.273
 a delegated assistant,
 workload-identity AI, an agent identity,
 
 146
-00:09:16.703 --> 00:09:22.068
+00:09:13.273 --> 00:09:18.638
 an agent with its own user account, a
 vendor-hosted service, and an unmanaged key.
 
 147
-00:09:22.068 --> 00:09:25.833
+00:09:18.638 --> 00:09:22.403
 Each kind tells you who owns
 it, how it should authenticate,
 
 148
-00:09:25.833 --> 00:09:28.343
+00:09:22.403 --> 00:09:24.913
 what policy can reach it, and how it ends.
 
 149
-00:09:28.343 --> 00:09:30.642
+00:09:24.913 --> 00:09:27.212
 Most of the risk sits in the last two.
 
 150
-00:09:30.642 --> 00:09:34.617
+00:09:27.212 --> 00:09:31.187
 A vendor's service is visible
 but outside your workload policy.
 
 151
-00:09:34.617 --> 00:09:37.095
+00:09:31.187 --> 00:09:33.665
 A raw key isn't in the directory at all,
 
 152
-00:09:37.095 --> 00:09:40.068
+00:09:33.665 --> 00:09:36.638
 so it has no owner and no
 end until you find it.
 
 153
-00:09:40.068 --> 00:09:44.280
+00:09:36.638 --> 00:09:40.850
 Everything else can be governed,
 and Part 2 does exactly that.
 
 154
-00:09:48.030 --> 00:09:50.443
+00:09:44.600 --> 00:09:47.013
 Module 3 makes governance real.
 
 155
-00:09:50.443 --> 00:09:53.491
+00:09:47.013 --> 00:09:50.061
 We'll attach every agent
 to accountable people,
 
 156
-00:09:53.491 --> 00:09:56.697
+00:09:50.061 --> 00:09:53.267
 run its lifecycle from the
 sponsor's own HR events,
 
 157
-00:09:56.697 --> 00:10:01.310
+00:09:53.267 --> 00:09:57.880
 give it credentials with no stored
 secrets and only the access it needs,
 
 158
-00:10:01.310 --> 00:10:06.450
+00:09:57.880 --> 00:10:03.020
 and then bound what it can call, through
 policy, tool registration and data.
 
 159
-00:10:10.200 --> 00:10:15.187
+00:10:06.770 --> 00:10:11.757
 An agent has no hire date, so its lifecycle
 has to hang from a person who does.
 
 160
-00:10:15.187 --> 00:10:17.499
+00:10:11.757 --> 00:10:14.069
 Agent ID gives you three roles.
 
 161
-00:10:17.499 --> 00:10:19.737
+00:10:14.069 --> 00:10:16.307
 The owner holds the technical keys.
 
 162
-00:10:19.737 --> 00:10:22.332
+00:10:16.307 --> 00:10:18.902
 The sponsor answers for
 why the agent exists,
 
 163
-00:10:22.332 --> 00:10:25.838
+00:10:18.902 --> 00:10:22.408
 and can switch it off but
 deliberately can't switch it back on.
 
 164
-00:10:25.838 --> 00:10:29.663
+00:10:22.408 --> 00:10:26.233
 The manager places an agent's
 user account in the organization.
 
 165
-00:10:29.663 --> 00:10:32.102
+00:10:26.233 --> 00:10:28.672
 The catch is the defaults: left alone,
 
 166
-00:10:32.102 --> 00:10:35.925
+00:10:28.672 --> 00:10:32.495
 whoever built the agent ends
 up sponsoring and owning it.
 
 167
-00:10:35.925 --> 00:10:38.162
+00:10:32.495 --> 00:10:34.732
 So the program sets it on purpose.
 
 168
-00:10:38.162 --> 00:10:42.237
+00:10:34.732 --> 00:10:38.807
 An HR-mastered federal sponsor, a
 small group of stewards as backup,
 
 169
-00:10:42.237 --> 00:10:46.237
+00:10:38.807 --> 00:10:42.807
 a separate technical owner, and
 administrators sponsor nothing.
 
 170
-00:10:46.237 --> 00:10:48.660
+00:10:42.807 --> 00:10:45.230
 Here's how that drives the lifecycle.
 
 171
-00:10:52.410 --> 00:10:54.510
+00:10:48.980 --> 00:10:51.080
 The lifecycle mirrors a person's.
 
 172
-00:10:54.510 --> 00:10:59.035
+00:10:51.080 --> 00:10:55.605
 Nothing goes to production without an
 approved inventory entry and a handshake.
 
 173
-00:10:59.035 --> 00:11:03.860
+00:10:55.605 --> 00:11:00.430
 The event that matters most is the sponsor
 leaving, because the agent never does.
 
 174
-00:11:03.860 --> 00:11:08.766
+00:11:00.430 --> 00:11:05.336
 Lifecycle workflows can hand sponsorship
 to the manager, and the program hangs
 
 175
-00:11:08.766 --> 00:11:13.672
+00:11:05.336 --> 00:11:10.242
 that off HR's own events and gives the
 manager a short window to actually confirm.
 
 176
-00:11:13.672 --> 00:11:15.222
+00:11:10.242 --> 00:11:11.792
 Then there's a neat inversion.
 
 177
-00:11:15.222 --> 00:11:17.919
+00:11:11.792 --> 00:11:14.489
 Access comes in packages with end dates,
 
 178
-00:11:17.919 --> 00:11:22.248
+00:11:14.489 --> 00:11:18.818
 so if the sponsor ignores the
 renewal, the access simply expires.
 
 179
-00:11:22.248 --> 00:11:25.847
+00:11:18.818 --> 00:11:22.417
 Ignoring the review removes
 access instead of keeping it.
 
 180
-00:11:25.847 --> 00:11:28.160
+00:11:22.417 --> 00:11:24.730
 Now, how an agent ends.
 
 181
-00:11:31.910 --> 00:11:34.107
+00:11:28.480 --> 00:11:30.677
 Ending an agent takes two steps,
 
 182
-00:11:34.107 --> 00:11:38.248
+00:11:30.677 --> 00:11:34.818
 and the program keeps them apart:
 disable first, then delete.
 
 183
-00:11:38.248 --> 00:11:43.655
+00:11:34.818 --> 00:11:40.225
 Deleting a blueprint cascades to all
 its agents, slowly, and restores only
 
 184
-00:11:43.655 --> 00:11:48.973
+00:11:40.225 --> 00:11:45.543
 work for thirty days, so disable, record
 the decision, wait, and then delete.
 
 185
-00:11:48.973 --> 00:11:54.399
+00:11:45.543 --> 00:11:50.969
 An agent is orphaned when any of its
 anchors fails: no confirmed sponsor,
 
 186
-00:11:54.399 --> 00:11:59.273
+00:11:50.969 --> 00:11:55.843
 no owner, no activity, no inventory
 record, or a deleted blueprint.
 
 187
-00:11:59.273 --> 00:12:04.548
+00:11:55.843 --> 00:12:01.118
 A person disables it, never automation,
 and the office gets thirty days to decide.
 
 188
-00:12:04.548 --> 00:12:06.829
+00:12:01.118 --> 00:12:03.399
 Where agent features aren't available,
 
 189
-00:12:06.829 --> 00:12:11.535
+00:12:03.399 --> 00:12:08.105
 run the same lifecycle on application
 objects, and say honestly that it's weaker.
 
 190
-00:12:11.535 --> 00:12:13.420
+00:12:08.105 --> 00:12:09.990
 Next, credentials.
 
 191
-00:12:17.170 --> 00:12:19.921
+00:12:13.740 --> 00:12:16.491
 An agent can't do
 multifactor authentication,
 
 192
-00:12:19.921 --> 00:12:22.745
+00:12:16.491 --> 00:12:19.315
 so its credential has to
 be right from the start.
 
 193
-00:12:22.745 --> 00:12:27.157
+00:12:19.315 --> 00:12:23.727
 Because the blueprint holds the
 credential for every agent made from it,
 
 194
-00:12:27.157 --> 00:12:29.805
+00:12:23.727 --> 00:12:26.375
 the order matters: a
 managed identity first,
 
 195
-00:12:29.805 --> 00:12:33.702
+00:12:26.375 --> 00:12:30.272
 federation from the agent's own
 platform next, a certificate in a
 
 196
-00:12:33.702 --> 00:12:37.820
+00:12:30.272 --> 00:12:34.390
 vault only if neither works, and a
 client secret never in production.
 
 197
-00:12:37.820 --> 00:12:41.410
+00:12:34.390 --> 00:12:37.980
 The program enforces that with
 an app management policy that
 
 198
-00:12:41.410 --> 00:12:45.070
+00:12:37.980 --> 00:12:41.640
 already covers blueprints, so a
 production secret is a finding.
 
 199
-00:12:45.070 --> 00:12:47.995
+00:12:41.640 --> 00:12:44.565
 And watch the keys an
 agent uses for its tools.
 
 200
-00:12:47.995 --> 00:12:52.395
+00:12:44.565 --> 00:12:48.965
 An unavoidable key needs a vault,
 an owner and a rotation date.
 
 201
-00:12:52.395 --> 00:12:53.970
+00:12:48.965 --> 00:12:50.540
 Now, privilege.
 
 202
-00:12:57.720 --> 00:13:01.241
+00:12:54.290 --> 00:12:57.811
 Least privilege starts with
 choosing how the agent acts:
 
 203
-00:13:01.241 --> 00:13:05.437
+00:12:57.811 --> 00:13:02.007
 for a user when someone's present, as
 itself only when there's a reason,
 
 204
-00:13:05.437 --> 00:13:09.333
+00:13:02.007 --> 00:13:05.903
 and with its own user account only
 when it truly needs a mailbox.
 
 205
-00:13:09.333 --> 00:13:13.798
+00:13:05.903 --> 00:13:10.368
 Microsoft blocks the most dangerous
 roles and permissions for agents,
 
 206
-00:13:13.798 --> 00:13:16.144
+00:13:10.368 --> 00:13:12.714
 but that's a floor, not least privilege.
 
 207
-00:13:16.144 --> 00:13:19.658
+00:13:12.714 --> 00:13:16.228
 Agents can still hold roles that
 are privileged in your tenant,
 
 208
-00:13:19.658 --> 00:13:21.820
+00:13:16.228 --> 00:13:18.390
 so apply your own risk classification.
 
 209
-00:13:21.820 --> 00:13:25.414
+00:13:18.390 --> 00:13:21.984
 Keep inherited permissions
 narrow, because one broad
 
 210
-00:13:25.414 --> 00:13:29.408
+00:13:21.984 --> 00:13:25.978
 setting turns every future grant
 into a grant to every agent.
 
 211
-00:13:29.408 --> 00:13:32.096
+00:13:25.978 --> 00:13:28.666
 And no agent holds a
 standing privileged role.
 
 212
-00:13:32.096 --> 00:13:35.832
+00:13:28.666 --> 00:13:32.402
 If it seems to need one permanently,
 that's a design defect.
 
 213
-00:13:35.832 --> 00:13:37.450
+00:13:32.402 --> 00:13:34.020
 Next, policy.
 
 214
-00:13:41.250 --> 00:13:44.414
+00:13:37.820 --> 00:13:40.984
 Conditional Access follows
 the token's subject,
 
 215
-00:13:44.414 --> 00:13:46.787
+00:13:40.984 --> 00:13:43.357
 so one policy rarely covers an agent.
 
 216
-00:13:46.787 --> 00:13:50.227
+00:13:43.357 --> 00:13:46.797
 For autonomous agents, the
 recommended pattern is simple:
 
 217
-00:13:50.227 --> 00:13:53.788
+00:13:46.797 --> 00:13:50.358
 block every agent identity
 except the ones you've approved.
 
 218
-00:13:53.788 --> 00:13:58.049
+00:13:50.358 --> 00:13:54.619
 The program builds that in report-only
 mode and approves an agent only during
 
 219
-00:13:58.049 --> 00:14:02.112
+00:13:54.619 --> 00:13:58.682
 the production handshake, so the report
 shows every agent that skipped it.
 
 220
-00:14:02.112 --> 00:14:05.691
+00:13:58.682 --> 00:14:02.261
 In G C C, until custom security
 attributes are confirmed,
 
 221
-00:14:05.691 --> 00:14:10.437
+00:14:02.261 --> 00:14:07.007
 the handshake adds each approved agent
 to the policy's exclusions by name.
 
 222
-00:14:10.437 --> 00:14:14.750
+00:14:07.007 --> 00:14:11.320
 It stays in report-only until the agent
 targets leave preview in your cloud.
 
 223
-00:14:14.750 --> 00:14:19.375
+00:14:11.320 --> 00:14:15.945
 Plan around the known gaps, like the
 token exchange step that policy can't see.
 
 224
-00:14:19.375 --> 00:14:22.688
+00:14:15.945 --> 00:14:19.258
 And when risk detection flags
 an agent, tell its sponsor too,
 
 225
-00:14:22.688 --> 00:14:24.987
+00:14:19.258 --> 00:14:21.557
 because they know what normal looks like.
 
 226
-00:14:24.987 --> 00:14:27.100
+00:14:21.557 --> 00:14:23.670
 Now, tools and data.
 
 227
-00:14:30.850 --> 00:14:33.836
+00:14:27.420 --> 00:14:30.406
 An agent's reach is the sum
 of the tools it can call,
 
 228
-00:14:33.836 --> 00:14:36.225
+00:14:30.406 --> 00:14:32.795
 so the program draws three boundaries.
 
 229
-00:14:36.225 --> 00:14:39.738
+00:14:32.795 --> 00:14:36.308
 First, identity: what the
 agent can get a token for.
 
 230
-00:14:39.738 --> 00:14:43.816
+00:14:36.308 --> 00:14:40.386
 But the protocol many agent tools
 use makes authorization optional,
 
 231
-00:14:43.816 --> 00:14:45.963
+00:14:40.386 --> 00:14:42.533
 so some tools sit outside that layer.
 
 232
-00:14:45.963 --> 00:14:51.550
+00:14:42.533 --> 00:14:48.120
 Second, a registry of approved tools, so
 a call to anything unregistered is drift.
 
 233
-00:14:51.550 --> 00:14:56.491
+00:14:48.120 --> 00:14:53.061
 Third, data protection, which isn't
 available for agents in GCC yet, so there
 
 234
-00:14:56.491 --> 00:15:01.675
+00:14:53.061 --> 00:14:58.245
 your only data boundary is narrow
 permissions, and you should record that gap.
 
 235
-00:15:01.675 --> 00:15:06.375
+00:14:58.245 --> 00:15:02.945
 Anything outside all three, like
 a raw key, becomes a finding.
 
 236
-00:15:06.375 --> 00:15:08.320
+00:15:02.945 --> 00:15:04.890
 That takes us to monitoring.
 
 237
-00:15:12.070 --> 00:15:14.907
+00:15:08.640 --> 00:15:11.477
 Module 4 is about watching and proving.
 
 238
-00:15:14.907 --> 00:15:19.702
+00:15:11.477 --> 00:15:16.272
 We'll find where AI shows up in the
 logs, hunt shadow AI on four surfaces,
 
 239
-00:15:19.702 --> 00:15:22.982
+00:15:16.272 --> 00:15:19.552
 turn gaps into findings,
 run the inventory scan,
 
 240
-00:15:22.982 --> 00:15:27.970
+00:15:19.552 --> 00:15:24.540
 and package the evidence an
 authorizing official actually needs.
 
 241
-00:15:31.720 --> 00:15:35.196
+00:15:28.290 --> 00:15:31.766
 Monitoring starts with knowing
 where AI shows up in the logs,
 
 242
-00:15:35.196 --> 00:15:37.420
+00:15:31.766 --> 00:15:33.990
 and that's less obvious than you'd think.
 
 243
-00:15:37.420 --> 00:15:40.082
+00:15:33.990 --> 00:15:36.652
 An AI built on an ordinary app or managed
 
 244
-00:15:40.082 --> 00:15:43.308
+00:15:36.652 --> 00:15:39.878
 identity looks exactly
 like any other workload.
 
 245
-00:15:43.308 --> 00:15:46.532
+00:15:39.878 --> 00:15:43.102
 Nothing in the log says
 it's AI or who sponsors it.
 
 246
-00:15:46.532 --> 00:15:48.483
+00:15:43.102 --> 00:15:45.053
 Only your identity record can.
 
 247
-00:15:48.483 --> 00:15:52.920
+00:15:45.053 --> 00:15:49.490
 Agent ID objects are easier to spot,
 but some logs still don't separate
 
 248
-00:15:52.920 --> 00:15:57.670
+00:15:49.490 --> 00:15:54.240
 agents from apps, so your detections
 belong on the sign-in and audit tables.
 
 249
-00:15:57.670 --> 00:16:02.645
+00:15:54.240 --> 00:15:59.215
 Alert on things that happen outside your
 pipeline, like new credentials or grants.
 
 250
-00:16:02.645 --> 00:16:07.432
+00:15:59.215 --> 00:16:04.002
 And export everything on day one,
 because history starts when export does.
 
 251
-00:16:07.432 --> 00:16:09.770
+00:16:04.002 --> 00:16:06.340
 Next, what nobody declared.
 
 252
-00:16:13.520 --> 00:16:16.694
+00:16:10.090 --> 00:16:13.264
 For AI, a lot of what
 matters was never declared,
 
 253
-00:16:16.694 --> 00:16:20.370
+00:16:13.264 --> 00:16:16.940
 so discovery has to be standing,
 not a one-time cleanup.
 
 254
-00:16:20.370 --> 00:16:24.348
+00:16:16.940 --> 00:16:20.918
 Shadow AI shows up in four
 places: services people use,
 
 255
-00:16:24.348 --> 00:16:30.495
+00:16:20.918 --> 00:16:27.065
 apps holding consented access, agents on
 endpoints, and AI built in your own clouds.
 
 256
-00:16:30.495 --> 00:16:33.582
+00:16:27.065 --> 00:16:30.152
 Each needs a different tool,
 and none sees everything.
 
 257
-00:16:33.582 --> 00:16:37.921
+00:16:30.152 --> 00:16:34.491
 The test is the same everywhere:
 does this match an identity record?
 
 258
-00:16:37.921 --> 00:16:41.145
+00:16:34.491 --> 00:16:37.715
 Match on the record's key,
 never on a display name.
 
 259
-00:16:41.145 --> 00:16:42.782
+00:16:37.715 --> 00:16:39.352
 And remember the blind spot.
 
 260
-00:16:42.782 --> 00:16:46.375
+00:16:39.352 --> 00:16:42.945
 An agent using a raw key produces
 no identity signal at all,
 
 261
-00:16:46.375 --> 00:16:49.819
+00:16:42.945 --> 00:16:46.389
 which is why endpoint and
 network views aren't optional.
 
 262
-00:16:49.819 --> 00:16:51.550
+00:16:46.389 --> 00:16:48.120
 Now, the findings.
 
 263
-00:16:55.300 --> 00:16:59.675
+00:16:51.870 --> 00:16:56.245
 Every gap becomes a finding with
 a class, a severity and an owner.
 
 264
-00:16:59.675 --> 00:17:02.506
+00:16:56.245 --> 00:16:59.076
 The top one is the
 reason this book exists:
 
 265
-00:17:02.506 --> 00:17:05.587
+00:16:59.076 --> 00:17:02.157
 an agentic system with
 no governed identity.
 
 266
-00:17:05.587 --> 00:17:09.304
+00:17:02.157 --> 00:17:05.874
 It's the highest priority, and
 it's never fixed automatically,
 
 267
-00:17:09.304 --> 00:17:12.647
+00:17:05.874 --> 00:17:09.217
 because the right answer
 might be issuing an identity,
 
 268
-00:17:12.647 --> 00:17:16.363
+00:17:09.217 --> 00:17:12.933
 disabling the agent, or fixing
 a mislabeled inventory entry.
 
 269
-00:17:16.363 --> 00:17:18.626
+00:17:12.933 --> 00:17:15.196
 That's a decision, not a repair.
 
 270
-00:17:18.626 --> 00:17:22.880
+00:17:15.196 --> 00:17:19.450
 A missing authorization starts lower
 because the inventory can be wrong,
 
 271
-00:17:22.880 --> 00:17:25.112
+00:17:19.450 --> 00:17:21.682
 then rises once the records confirm it.
 
 272
-00:17:25.112 --> 00:17:29.655
+00:17:21.682 --> 00:17:26.225
 Each finding becomes one evidence
 record, keyed on the identity record,
 
 273
-00:17:29.655 --> 00:17:32.888
+00:17:26.225 --> 00:17:29.458
 and it closes only when a
 later look shows it's fixed.
 
 274
-00:17:32.888 --> 00:17:34.720
+00:17:29.458 --> 00:17:31.290
 Next, the scan.
 
 275
-00:17:38.470 --> 00:17:42.307
+00:17:35.040 --> 00:17:38.877
 The scan is cheap because it reads
 answers agencies already gave.
 
 276
-00:17:42.307 --> 00:17:44.777
+00:17:38.877 --> 00:17:41.347
 Load one year's inventory
 as a fixed input,
 
 277
-00:17:44.777 --> 00:17:48.045
+00:17:41.347 --> 00:17:44.615
 and report rows you can't read
 instead of skipping them.
 
 278
-00:17:48.045 --> 00:17:51.677
+00:17:44.615 --> 00:17:48.247
 Then run two kinds of checks:
 some on inventory answers alone,
 
 279
-00:17:51.677 --> 00:17:54.582
+00:17:48.247 --> 00:17:51.152
 and the important ones
 that need your directory.
 
 280
-00:17:54.582 --> 00:17:58.546
+00:17:51.152 --> 00:17:55.116
 On the public file, most live
 entries trip at least one check,
 
 281
-00:17:58.546 --> 00:18:02.833
+00:17:55.116 --> 00:17:59.403
 but those are answers to reconcile,
 not findings and not systems.
 
 282
-00:18:02.833 --> 00:18:07.092
+00:17:59.403 --> 00:18:03.662
 Prioritize agentic first, route
 every row to a named person,
 
 283
-00:18:07.092 --> 00:18:10.308
+00:18:03.662 --> 00:18:06.878
 and close only when a
 later look shows the fix.
 
 284
-00:18:10.308 --> 00:18:13.095
+00:18:06.878 --> 00:18:09.665
 Then each year, compare the two vintages.
 
 285
-00:18:13.095 --> 00:18:14.890
+00:18:09.665 --> 00:18:11.460
 Could this run centrally?
 
 286
-00:18:18.640 --> 00:18:23.565
+00:18:15.210 --> 00:18:20.135
 In principle, one operator could run the
 answer checks for every agency at once.
 
 287
-00:18:23.565 --> 00:18:27.677
+00:18:20.135 --> 00:18:24.247
 People call that CDM for AI,
 but CDM works differently.
 
 288
-00:18:27.677 --> 00:18:31.578
+00:18:24.247 --> 00:18:28.148
 Its tools run inside each
 agency and summaries flow up.
 
 289
-00:18:31.578 --> 00:18:34.002
+00:18:28.148 --> 00:18:30.572
 What carries over is the split between who
 
 290
-00:18:34.002 --> 00:18:36.703
+00:18:30.572 --> 00:18:33.273
 sees across agencies and
 who fixes inside them.
 
 291
-00:18:36.703 --> 00:18:41.024
+00:18:33.273 --> 00:18:37.594
 A central scan sees only what was
 published, so it can't tell whether a
 
 292
-00:18:41.024 --> 00:18:45.653
+00:18:37.594 --> 00:18:42.223
 credential exists, rotated or was revoked,
 and it can't see shadow AI at all.
 
 293
-00:18:45.653 --> 00:18:50.402
+00:18:42.223 --> 00:18:46.972
 That last tier, governing the credential
 itself, belongs to each agency.
 
 294
-00:18:50.402 --> 00:18:52.902
+00:18:46.972 --> 00:18:49.472
 A central scan starts the conversation.
 
 295
-00:18:52.902 --> 00:18:54.202
+00:18:49.472 --> 00:18:50.772
 It doesn't finish it.
 
 296
-00:18:54.202 --> 00:18:55.830
+00:18:50.772 --> 00:18:52.400
 Now, the package.
 
 297
-00:18:59.580 --> 00:19:03.301
+00:18:56.150 --> 00:18:59.871
 Everything ends in the authorization
 package, because that's what
 
 298
-00:19:03.301 --> 00:19:06.955
+00:18:59.871 --> 00:19:03.525
 the authorizing official reads,
 and only they can accept the risk.
 
 299
-00:19:06.955 --> 00:19:10.884
+00:19:03.525 --> 00:19:07.454
 First ask where the AI runs:
 inside an existing system,
 
 300
-00:19:10.884 --> 00:19:14.367
+00:19:07.454 --> 00:19:10.937
 as a new one, or on a
 provider's certified service.
 
 301
-00:19:14.367 --> 00:19:18.706
+00:19:10.937 --> 00:19:15.276
 Even then, the identities that service
 creates in your tenant are yours.
 
 302
-00:19:18.706 --> 00:19:22.412
+00:19:15.276 --> 00:19:18.982
 Then the package should answer
 five questions: who owns it,
 
 303
-00:19:22.412 --> 00:19:27.355
+00:19:18.982 --> 00:19:23.925
 how it authenticates, what it can reach,
 who's watching, and when its access ends.
 
 304
-00:19:27.355 --> 00:19:29.780
+00:19:23.925 --> 00:19:26.350
 One control deserves special attention.
 
 305
-00:19:29.780 --> 00:19:32.769
+00:19:26.350 --> 00:19:29.339
 Service authentication
 isn't in any baseline,
 
 306
-00:19:32.769 --> 00:19:36.230
+00:19:29.339 --> 00:19:32.800
 so a plan built only from
 the baseline never checks it.
 
 307
-00:19:36.230 --> 00:19:37.155
+00:19:32.800 --> 00:19:33.725
 Tailor it in.
 
 308
-00:19:37.155 --> 00:19:39.570
+00:19:33.725 --> 00:19:36.140
 Next, format and clocks.
 
 309
-00:19:43.320 --> 00:19:45.564
+00:19:39.890 --> 00:19:42.134
 The package should be machine-readable,
 
 310
-00:19:45.564 --> 00:19:48.895
+00:19:42.134 --> 00:19:45.465
 and the current version of
 OSCAL needs nothing AI-specific.
 
 311
-00:19:48.895 --> 00:19:54.344
+00:19:45.465 --> 00:19:50.914
 The AI system is a component, each identity
 it uses is a user with its privileges,
 
 312
-00:19:54.344 --> 00:19:57.195
+00:19:50.914 --> 00:19:53.765
 and the sponsor and owner are named roles.
 
 313
-00:19:57.195 --> 00:20:00.650
+00:19:53.765 --> 00:19:57.220
 Just remember that privileges
 in the plan are a description;
 
 314
-00:20:00.650 --> 00:20:03.345
+00:19:57.220 --> 00:19:59.915
 the proof is an observation
 from the directory.
 
 315
-00:20:03.345 --> 00:20:08.083
+00:19:59.915 --> 00:20:04.653
 AI adds a few clocks beside annual
 security testing: the yearly inventory,
 
 316
-00:20:08.083 --> 00:20:12.433
+00:20:04.653 --> 00:20:09.003
 a compliance plan every two years,
 and annual waiver certification.
 
 317
-00:20:12.433 --> 00:20:16.208
+00:20:09.003 --> 00:20:12.778
 And NIST's AI overlays aren't
 drafted yet, so don't wait.
 
 318
-00:20:16.208 --> 00:20:19.520
+00:20:12.778 --> 00:20:16.090
 Tailor your baseline now and
 compare when they arrive.
 
 319
-00:20:19.520 --> 00:20:21.590
+00:20:16.090 --> 00:20:18.160
 Let's close with decisions.
 
 320
-00:20:25.340 --> 00:20:27.669
+00:20:21.910 --> 00:20:24.239
 Every decision here has one owner.
 
 321
-00:20:27.669 --> 00:20:30.263
+00:20:24.239 --> 00:20:26.833
 The Chief AI Officer requires every live
 
 322
-00:20:30.263 --> 00:20:33.251
+00:20:26.833 --> 00:20:29.821
 inventory entry to link
 to an identity record.
 
 323
-00:20:33.251 --> 00:20:35.879
+00:20:29.821 --> 00:20:32.449
 The identity governance officer makes sure
 
 324
-00:20:35.879 --> 00:20:38.642
+00:20:32.449 --> 00:20:35.212
 that record exists before
 any credential does.
 
 325
-00:20:38.642 --> 00:20:42.100
+00:20:35.212 --> 00:20:38.670
 The CISO sets the credential,
 policy and logging rules,
 
 326
-00:20:42.100 --> 00:20:44.883
+00:20:38.670 --> 00:20:41.453
 the system owner decides
 what an AI may reach,
 
 327
-00:20:44.883 --> 00:20:49.622
+00:20:41.453 --> 00:20:46.192
 and the authorizing official decides
 when a change needs reauthorization.
 
 328
-00:20:49.622 --> 00:20:54.807
+00:20:46.192 --> 00:20:51.377
 And you can start Monday without buying
 anything: list your agents and their owners,
 
 329
-00:20:54.807 --> 00:20:58.639
+00:20:51.377 --> 00:20:55.209
 scan your own inventory, build
 the block policy in report-only,
 
 330
-00:20:58.639 --> 00:21:02.095
+00:20:55.209 --> 00:20:58.665
 export your logs, and tailor
 service authentication in.
 
 331
-00:21:02.095 --> 00:21:04.273
+00:20:58.665 --> 00:21:00.843
 An agent that acts is an account.
 
 332
-00:21:04.273 --> 00:21:06.051
+00:21:00.843 --> 00:21:02.621
 Give it an owner and an end.
 
 333
-00:21:06.051 --> 00:21:06.880
+00:21:02.621 --> 00:21:03.450
 Thank you.

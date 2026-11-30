@@ -314,766 +314,766 @@ once, then rule on what it sends up.
 Now, where the changed applications land.
 
 67
-00:04:19.780 --> 00:04:22.147
+00:04:19.830 --> 00:04:21.938
 If every project picks its own stack,
 
 68
-00:04:22.147 --> 00:04:25.618
+00:04:21.938 --> 00:04:25.030
 you trade one legacy problem
 for hundreds of new ones.
 
 69
-00:04:25.618 --> 00:04:30.775
+00:04:25.030 --> 00:04:29.928
 So the applications that change land on
 one reference architecture: Java and
 
 70
-00:04:30.775 --> 00:04:36.093
+00:04:29.928 --> 00:04:35.030
 Spring Boot services, React front ends,
 published A P I contracts, and containers.
 
 71
-00:04:36.093 --> 00:04:39.301
-These are the program's
-choices, not a federal rule,
+00:04:35.030 --> 00:04:38.344
+These are the workbook's
+recommendations, not a federal rule,
 
 72
-00:04:39.301 --> 00:04:42.118
+00:04:38.344 --> 00:04:40.730
 picked for long support
 and a big labor pool.
 
 73
-00:04:42.118 --> 00:04:44.216
+00:04:40.730 --> 00:04:42.646
 The catch is that stacks age fast;
 
 74
-00:04:44.216 --> 00:04:48.880
+00:04:42.646 --> 00:04:46.905
 some frameworks get only about a year
 of open-source support per release.
 
 75
-00:04:48.880 --> 00:04:51.522
+00:04:46.905 --> 00:04:49.309
 So approve one target
 and a way to change it,
 
 76
-00:04:51.522 --> 00:04:56.655
+00:04:49.309 --> 00:04:53.980
 with the chief architect owning the list
 and upgrades budgeted as recurring work.
 
 77
-00:04:56.655 --> 00:04:58.890
+00:04:53.980 --> 00:04:56.130
 How do you get there without a rewrite?
 
 78
-00:05:02.640 --> 00:05:06.531
+00:04:59.880 --> 00:05:03.771
 You replace in increments, with
 what's called the strangler fig.
 
 79
-00:05:06.531 --> 00:05:10.123
+00:05:03.771 --> 00:05:07.363
 A façade sits in front of the
 legacy application and routes
 
 80
-00:05:10.123 --> 00:05:13.565
+00:05:07.363 --> 00:05:10.805
 each request either to the old
 system or to a new service.
 
 81
-00:05:13.565 --> 00:05:16.562
+00:05:10.805 --> 00:05:13.802
 Functions move one at a time
 behind the same contract,
 
 82
-00:05:16.562 --> 00:05:20.240
+00:05:13.802 --> 00:05:17.480
 until nothing depends on the old
 system and it can be switched off.
 
 83
-00:05:20.240 --> 00:05:23.775
+00:05:17.480 --> 00:05:21.015
 Rollback stays possible until
 the old tables are removed,
 
 84
-00:05:23.775 --> 00:05:25.690
+00:05:21.015 --> 00:05:22.930
 so that's a deliberate last step.
 
 85
-00:05:25.690 --> 00:05:29.815
+00:05:22.930 --> 00:05:27.055
 It doesn't fit everything; the
 requests have to be interceptable.
 
 86
-00:05:29.815 --> 00:05:33.760
+00:05:27.055 --> 00:05:31.000
 So at design review, ask every
 refactor to name its façade,
 
 87
-00:05:33.760 --> 00:05:38.477
+00:05:31.000 --> 00:05:35.717
 its first function, its plan for
 shared data and when rollback ends.
 
 88
-00:05:38.477 --> 00:05:40.190
+00:05:35.717 --> 00:05:37.430
 Then, the data.
 
 89
-00:05:43.940 --> 00:05:48.903
+00:05:41.180 --> 00:05:46.143
 Code can move a piece at a time, but
 data moves once, and data errors hide.
 
 90
-00:05:48.903 --> 00:05:51.475
+00:05:46.143 --> 00:05:48.715
 A date that lost its
 time of day may not show
 
 91
-00:05:51.475 --> 00:05:54.341
+00:05:48.715 --> 00:05:51.581
 up until someone's record
 is wrong months later.
 
 92
-00:05:54.341 --> 00:05:58.016
+00:05:51.581 --> 00:05:55.256
 So the move isn't finished
 until it's proven, three ways,
 
 93
-00:05:58.016 --> 00:06:03.531
+00:05:55.256 --> 00:06:00.771
 chosen so their blind spots don't overlap:
 row counts, a checksum over every value,
 
 94
-00:06:03.531 --> 00:06:08.377
+00:06:00.771 --> 00:06:05.617
 and totals the business recognizes,
 computed separately on each side.
 
 95
-00:06:08.377 --> 00:06:11.448
+00:06:05.617 --> 00:06:08.688
 That last one matters,
 because a program office can
 
 96
-00:06:11.448 --> 00:06:14.591
+00:06:08.688 --> 00:06:11.831
 judge its monthly totals in
 a way it can't judge a hash.
 
 97
-00:06:14.591 --> 00:06:17.191
+00:06:11.831 --> 00:06:14.431
 The decision: no cut-over until the owner
 
 98
-00:06:17.191 --> 00:06:20.028
+00:06:14.431 --> 00:06:17.268
 and the authorizing
 official see all three.
 
 99
-00:06:20.028 --> 00:06:21.850
+00:06:17.268 --> 00:06:19.090
 And during the transition?
 
 100
-00:06:25.600 --> 00:06:28.354
+00:06:22.840 --> 00:06:25.594
 Old and new often run
 side by side for months,
 
 101
-00:06:28.354 --> 00:06:33.250
+00:06:25.594 --> 00:06:30.490
 and there's a tempting shortcut: have
 the application write to both databases.
 
 102
-00:06:33.250 --> 00:06:33.938
+00:06:30.490 --> 00:06:31.178
 Don't.
 
 103
-00:06:33.938 --> 00:06:38.787
+00:06:31.178 --> 00:06:36.027
 The two writes don't share a transaction,
 so under load the copies drift, quietly.
 
 104
-00:06:38.787 --> 00:06:42.663
+00:06:36.027 --> 00:06:39.903
 Instead, keep one writer per
 table and replicate from it.
 
 105
-00:06:42.663 --> 00:06:47.267
+00:06:39.903 --> 00:06:44.507
 One more thing: the target engine decides
 which conversion tools you can use,
 
 106
-00:06:47.267 --> 00:06:49.313
+00:06:44.507 --> 00:06:46.553
 and for Db2 the options are narrow.
 
 107
-00:06:49.313 --> 00:06:51.506
+00:06:46.553 --> 00:06:48.746
 So forbid dual writes as a standard,
 
 108
-00:06:51.506 --> 00:06:55.212
+00:06:48.746 --> 00:06:52.452
 and settle the engine before
 the wave plan commits to dates.
 
 109
-00:06:55.212 --> 00:06:58.920
+00:06:52.452 --> 00:06:56.160
 Now, the newest part of
 the architecture: AI.
 
 110
-00:07:02.670 --> 00:07:06.574
+00:06:59.910 --> 00:07:03.814
 AI belongs in the architecture as
 a component behind one interface,
 
 111
-00:07:06.574 --> 00:07:09.920
+00:07:03.814 --> 00:07:07.160
 so providers and models can
 change without changing code.
 
 112
-00:07:09.920 --> 00:07:14.276
+00:07:07.160 --> 00:07:11.516
 Most uses, like drafting text or
 answering from agency content,
 
 113
-00:07:14.276 --> 00:07:16.370
+00:07:11.516 --> 00:07:13.610
 change nothing by themselves.
 
 114
-00:07:16.370 --> 00:07:18.682
+00:07:13.610 --> 00:07:15.922
 Agents are different, because they act.
 
 115
-00:07:18.682 --> 00:07:22.229
+00:07:15.922 --> 00:07:19.469
 You can't count on a model
 refusing a hidden instruction,
 
 116
-00:07:22.229 --> 00:07:27.241
+00:07:19.469 --> 00:07:24.481
 so the design limits what a steered agent
 can do: an identity and a human sponsor,
 
 117
-00:07:27.241 --> 00:07:31.482
+00:07:24.481 --> 00:07:28.722
 a short list of allowed tools, a step
 limit, and an audit of every call.
 
 118
-00:07:31.482 --> 00:07:34.945
+00:07:28.722 --> 00:07:32.185
 And the big one: no agent
 writes to a system of record.
 
 119
-00:07:34.945 --> 00:07:39.408
+00:07:32.185 --> 00:07:36.648
 It proposes, a person approves,
 and the service applies the change.
 
 120
-00:07:39.408 --> 00:07:41.300
+00:07:36.648 --> 00:07:38.540
 Next, compliance.
 
 121
-00:07:45.050 --> 00:07:48.313
+00:07:42.290 --> 00:07:45.553
 Compliance is usually a
 package assembled at the end.
 
 122
-00:07:48.313 --> 00:07:50.722
+00:07:45.553 --> 00:07:47.962
 Modernization is the
 moment to change that,
 
 123
-00:07:50.722 --> 00:07:54.137
+00:07:47.962 --> 00:07:51.377
 because you're choosing the
 platform and the pipeline anyway.
 
 124
-00:07:54.137 --> 00:07:59.155
+00:07:51.377 --> 00:07:56.395
 A control the platform implements once
 is inherited by every application on it,
 
 125
-00:07:59.155 --> 00:08:03.412
+00:07:56.395 --> 00:08:00.652
 and a pipeline that keeps its results
 writes the evidence as it goes.
 
 126
-00:08:03.412 --> 00:08:08.736
+00:08:00.652 --> 00:08:05.976
 Circular A one-thirty also turns legacy
 into a compliance question: systems that
 
 127
-00:08:08.736 --> 00:08:12.152
+00:08:05.976 --> 00:08:09.392
 can't be protected, including
 unsupported software,
 
 128
-00:08:12.152 --> 00:08:14.376
+00:08:09.392 --> 00:08:11.616
 get top priority for replacement.
 
 129
-00:08:14.376 --> 00:08:18.537
+00:08:11.616 --> 00:08:15.777
 So a retained application on
 unsupported software is a finding.
 
 130
-00:08:18.537 --> 00:08:22.301
+00:08:15.777 --> 00:08:19.541
 It needs a plan, a risk
 acceptance and a review date.
 
 131
-00:08:22.301 --> 00:08:24.680
+00:08:19.541 --> 00:08:21.920
 And two officials need to hear early.
 
 132
-00:08:28.430 --> 00:08:31.068
+00:08:25.670 --> 00:08:28.308
 Those are the privacy
 and records officials.
 
 133
-00:08:31.068 --> 00:08:34.807
+00:08:28.308 --> 00:08:32.047
 Modernization changes how
 personal information flows,
 
 134
-00:08:34.807 --> 00:08:39.659
+00:08:32.047 --> 00:08:36.899
 and the events that reopen their work
 are predictable: a new database, a new
 
 135
-00:08:39.659 --> 00:08:44.830
+00:08:36.899 --> 00:08:42.070
 data flow, an AI feature, production data
 copied into test, and retiring a system.
 
 136
-00:08:44.830 --> 00:08:46.930
+00:08:42.070 --> 00:08:44.170
 Retirement is the sneaky one.
 
 137
-00:08:46.930 --> 00:08:50.611
+00:08:44.170 --> 00:08:47.851
 Switching off an application is
 a decision about its records,
 
 138
-00:08:50.611 --> 00:08:54.292
+00:08:47.851 --> 00:08:51.532
 and a migration that drops
 history may be destroying records.
 
 139
-00:08:54.292 --> 00:08:56.368
+00:08:51.532 --> 00:08:53.608
 These judgments can't be automated.
 
 140
-00:08:56.368 --> 00:08:59.668
+00:08:53.608 --> 00:08:56.908
 So name those events, and
 route them to the privacy and
 
 141
-00:08:59.668 --> 00:09:03.493
+00:08:56.908 --> 00:09:00.733
 records officials at design
 review, before anything is built.
 
 142
-00:09:03.493 --> 00:09:06.480
+00:09:00.733 --> 00:09:03.720
 That brings us to who
 governs the architecture.
 
 143
-00:09:10.230 --> 00:09:13.158
+00:09:07.470 --> 00:09:10.398
 A target architecture
 holds across hundreds
 
 144
-00:09:13.158 --> 00:09:15.855
+00:09:10.398 --> 00:09:13.095
 of teams only if each
 decision has an owner.
 
 145
-00:09:15.855 --> 00:09:19.062
+00:09:13.095 --> 00:09:16.302
 No federal rule demands an
 architecture review board,
 
 146
-00:09:19.062 --> 00:09:22.982
+00:09:16.302 --> 00:09:20.222
 but several demand what one
 produces: an enterprise architecture,
 
 147
-00:09:22.982 --> 00:09:26.617
+00:09:20.222 --> 00:09:23.857
 and controlled change with
 security and privacy at the table.
 
 148
-00:09:26.617 --> 00:09:29.180
+00:09:23.857 --> 00:09:26.420
 The rule here is one decider per decision.
 
 149
-00:09:29.180 --> 00:09:32.455
+00:09:26.420 --> 00:09:29.695
 The chief architect decides
 standards and designs.
 
 150
-00:09:32.455 --> 00:09:35.380
+00:09:29.695 --> 00:09:32.620
 Application owners decide dispositions.
 
 151
-00:09:35.380 --> 00:09:38.114
+00:09:32.620 --> 00:09:35.354
 The authorizing official
 alone accepts risk,
 
 152
-00:09:38.114 --> 00:09:40.992
+00:09:35.354 --> 00:09:38.232
 and observes the board
 rather than sitting on it.
 
 153
-00:09:40.992 --> 00:09:45.330
+00:09:38.232 --> 00:09:42.570
 And the CIO, not the board,
 approves what the agency buys.
 
 154
-00:09:45.330 --> 00:09:48.805
+00:09:42.570 --> 00:09:46.045
 So the CIO charters the
 board and names its chair.
 
 155
-00:09:48.805 --> 00:09:50.390
+00:09:46.045 --> 00:09:47.630
 Then come the gates.
 
 156
-00:09:54.140 --> 00:09:58.991
+00:09:51.430 --> 00:09:56.127
 Every application that changes
 passes four gates: its disposition,
 
 157
-00:09:58.991 --> 00:10:02.802
+00:09:56.127 --> 00:09:59.817
 a design review, every pull
 request, and every release.
 
 158
-00:10:02.802 --> 00:10:06.953
+00:09:59.817 --> 00:10:03.318
 Two are meetings and two are
 automation, and that's deliberate.
 
 159
-00:10:06.953 --> 00:10:11.054
+00:10:03.318 --> 00:10:07.084
 The daily ones run in the pipeline,
 on protected branches that bind
 
 160
-00:10:11.054 --> 00:10:15.378
+00:10:07.084 --> 00:10:11.055
 administrators too, because a gate
 that's run as a meeting gets skipped.
 
 161
-00:10:15.378 --> 00:10:19.509
+00:10:11.055 --> 00:10:14.665
 Each gate leaves proof, so the evidence
 builds up as the work happens,
 
 162
-00:10:19.509 --> 00:10:22.903
+00:10:14.665 --> 00:10:17.630
 instead of screenshots the
 month before an assessment.
 
 163
-00:10:22.903 --> 00:10:27.229
+00:10:17.630 --> 00:10:21.756
 And the four run inside the system's
 own five life-cycle review gates,
 
 164
-00:10:27.229 --> 00:10:30.165
+00:10:21.756 --> 00:10:24.555
 from concept through
 operate, not beside them.
 
 165
-00:10:30.165 --> 00:10:33.753
+00:10:24.555 --> 00:10:27.773
 One threshold belongs to the
 authorizing official alone:
 
 166
-00:10:33.753 --> 00:10:37.790
+00:10:27.773 --> 00:10:31.393
 when a change is significant enough
 to reopen the authorization.
 
 167
-00:10:37.790 --> 00:10:40.728
+00:10:31.393 --> 00:10:34.217
 Set it early, and let
 design review apply it.
 
 168
-00:10:40.728 --> 00:10:38.890
+00:10:34.217 --> 00:10:36.130
 Now, how it runs.
 
 169
-00:10:38.890 --> 00:10:42.740
+00:10:39.880 --> 00:10:43.730
 The book ships a small, runnable
 reference implementation:
 
 170
-00:10:42.740 --> 00:10:45.726
+00:10:43.730 --> 00:10:46.716
 a case service with a
 contract test, a front end,
 
 171
-00:10:45.726 --> 00:10:50.440
+00:10:46.716 --> 00:10:51.430
 a migration tool with all three checks,
 and an agent that can only propose.
 
 172
-00:10:50.440 --> 00:10:53.652
+00:10:51.430 --> 00:10:54.642
 Its tests prove the checks by
 breaking things on purpose.
 
 173
-00:10:53.652 --> 00:10:56.152
+00:10:54.642 --> 00:10:57.142
 Change one amount, and two checks fail.
 
 174
-00:10:56.152 --> 00:10:59.614
+00:10:57.142 --> 00:11:00.604
 Truncate one name, and only
 the checksum catches it.
 
 175
-00:10:59.614 --> 00:11:02.577
+00:11:00.604 --> 00:11:03.567
 Just as important, it says
 what it doesn't prove.
 
 176
-00:11:02.577 --> 00:11:06.790
+00:11:03.567 --> 00:11:07.780
 It has never run against a
 real Db2 or Oracle database,
 
 177
-00:11:06.790 --> 00:11:10.428
+00:11:07.780 --> 00:11:11.418
 a real model, or production,
 and it has no sign-in.
 
 178
-00:11:10.428 --> 00:11:12.789
+00:11:11.418 --> 00:11:13.779
 So copy the pattern, not the claim.
 
 179
-00:11:12.789 --> 00:11:16.530
+00:11:13.779 --> 00:11:17.520
 Next, the frameworks your
 architects already use.
 
 180
-00:11:20.280 --> 00:11:23.670
+00:11:21.270 --> 00:11:24.660
 Many architecture offices
 speak TOGAF or Zachman,
 
 181
-00:11:23.670 --> 00:11:25.930
+00:11:24.660 --> 00:11:26.920
 so the book maps its work onto both.
 
 182
-00:11:25.930 --> 00:11:28.434
+00:11:26.920 --> 00:11:29.424
 The short version: TOGAF
 tells you the order,
 
 183
-00:11:28.434 --> 00:11:31.842
+00:11:29.424 --> 00:11:32.832
 and Zachman tells you whether
 you've described everything.
 
 184
-00:11:31.842 --> 00:11:33.930
+00:11:32.832 --> 00:11:34.920
 But neither one is the requirement.
 
 185
-00:11:33.930 --> 00:11:38.668
+00:11:34.920 --> 00:11:39.658
 Circular A one-thirty asks for an
 enterprise architecture with a baseline,
 
 186
-00:11:38.668 --> 00:11:42.030
+00:11:39.658 --> 00:11:43.020
 a target and a transition
 plan, and names no framework.
 
 187
-00:11:42.030 --> 00:11:45.930
+00:11:43.020 --> 00:11:46.920
 The book already produces all
 three: the triaged portfolio,
 
 188
-00:11:45.930 --> 00:11:48.955
+00:11:46.920 --> 00:11:49.945
 the reference architecture,
 and the wave plan.
 
 189
-00:11:48.955 --> 00:11:51.653
+00:11:49.945 --> 00:11:52.643
 So file those artifacts
 under the phase and cell
 
 190
-00:11:51.653 --> 00:11:54.418
+00:11:52.643 --> 00:11:55.408
 your architects know,
 rather than rewriting them.
 
 191
-00:11:54.418 --> 00:11:56.931
+00:11:55.408 --> 00:11:57.921
 And don't try to buy
 compliance with a framework.
 
 192
-00:11:56.931 --> 00:11:58.500
+00:11:57.921 --> 00:11:59.490
 Now, the waves.
 
 193
-00:12:02.250 --> 00:12:06.338
+00:12:03.240 --> 00:12:07.328
 A disposition for every
 application is a list, not a plan.
 
 194
-00:12:06.338 --> 00:12:11.375
+00:12:07.328 --> 00:12:12.365
 Waves turn it into one, inside the
 program's existing phases and gates.
 
 195
-00:12:11.375 --> 00:12:16.603
+00:12:12.365 --> 00:12:17.593
 Start with a pilot of a few simple
 applications, plus one representative hard case,
 
 196
-00:12:16.603 --> 00:12:21.063
+00:12:17.593 --> 00:12:22.053
 so the first factory wave doesn't
 meet its first tangled database cold.
 
 197
-00:12:21.063 --> 00:12:26.050
+00:12:22.053 --> 00:12:27.040
 Group applications by what must move
 together, especially a shared database.
 
 198
-00:12:26.050 --> 00:12:29.512
+00:12:27.040 --> 00:12:30.502
 Plan a few waves ahead, but
 only the next one in detail.
 
 199
-00:12:29.512 --> 00:12:33.462
+00:12:30.502 --> 00:12:34.452
 And size the waves by the throughput
 you've measured, not by the schedule.
 
 200
-00:12:33.462 --> 00:12:38.550
+00:12:34.452 --> 00:12:39.540
 The factory is working if the fifth wave
 costs less per application than the first.
 
 201
-00:12:38.550 --> 00:12:40.540
+00:12:39.540 --> 00:12:41.530
 Finally, paying for it.
 
 202
-00:12:44.290 --> 00:12:46.494
+00:12:45.280 --> 00:12:47.484
 Waves are also a funding structure:
 
 203
-00:12:46.494 --> 00:12:50.065
+00:12:47.484 --> 00:12:51.055
 small enough to approve, with
 results soon enough to show.
 
 204
-00:12:50.065 --> 00:12:55.573
+00:12:51.055 --> 00:12:56.563
 The Technology Modernization Fund wants
 proposals that improve, retire or replace
 
 205
-00:12:55.573 --> 00:13:00.215
+00:12:56.563 --> 00:13:01.205
 systems, aiming for results within a
 year, and a wave plan fits that shape.
 
 206
-00:13:00.215 --> 00:13:05.377
+00:13:01.205 --> 00:13:06.367
 Working capital funds let the savings from
 one wave's retirements pay for the next.
 
 207
-00:13:05.377 --> 00:13:06.540
+00:13:06.367 --> 00:13:07.530
 Two cautions.
 
 208
-00:13:06.540 --> 00:13:11.165
+00:13:07.530 --> 00:13:12.155
 Report cost avoided only once the
 old system is actually switched off.
 
 209
-00:13:11.165 --> 00:13:13.640
+00:13:12.155 --> 00:13:14.630
 And re-score the portfolio every year,
 
 210
-00:13:13.640 --> 00:13:16.515
+00:13:14.630 --> 00:13:17.505
 with the budget cycle,
 so the list stays true.
 
 211
-00:13:16.515 --> 00:13:21.440
+00:13:17.505 --> 00:13:22.430
 The CIO, who advises on every
 program, should sign the wave plan.
 
 212
-00:13:21.440 --> 00:13:23.660
+00:13:22.430 --> 00:13:24.650
 Let's pull the decisions together.
 
 213
-00:13:27.410 --> 00:13:28.985
+00:13:28.400 --> 00:13:29.975
 So, the decisions.
 
 214
-00:13:28.985 --> 00:13:32.825
+00:13:29.975 --> 00:13:33.815
 The CIO approves no rewrite that
 waits on a single cut-over,
 
 215
-00:13:32.825 --> 00:13:36.585
+00:13:33.815 --> 00:13:37.575
 charters the architecture
 board, and signs the wave plan.
 
 216
-00:13:36.585 --> 00:13:40.205
+00:13:37.575 --> 00:13:41.195
 The program starts with an
 inventory and an agreed rubric,
 
 217
-00:13:40.205 --> 00:13:43.147
+00:13:41.195 --> 00:13:44.137
 and application owners
 sign each disposition.
 
 218
-00:13:43.147 --> 00:13:47.961
+00:13:44.137 --> 00:13:48.951
 The chief architect sets one target
 stack, asks every refactor how it will be
 
 219
-00:13:47.961 --> 00:13:49.947
+00:13:48.951 --> 00:13:50.937
 strangled, forbids dual writes,
 
 220
-00:13:49.947 --> 00:13:53.309
+00:13:50.937 --> 00:13:54.299
 and makes no-write agents
 with sponsors the standard.
 
 221
-00:13:53.309 --> 00:13:55.922
+00:13:54.299 --> 00:13:56.912
 No cut-over happens without three proofs.
 
 222
-00:13:55.922 --> 00:13:58.935
+00:13:56.912 --> 00:13:59.925
 Unsupported software is
 a finding with a plan.
 
 223
-00:13:58.935 --> 00:14:01.642
+00:13:59.925 --> 00:14:02.632
 Privacy and records come
 in at design review,
 
 224
-00:14:01.642 --> 00:14:06.472
+00:14:02.632 --> 00:14:07.462
 and the authorizing official decides
 when a change reopens the authorization.
 
 225
-00:14:06.472 --> 00:14:11.397
+00:14:07.462 --> 00:14:12.387
 Application Modernization has the
 detail, with every claim footnoted.
 
 226
-00:14:11.397 --> 00:14:12.220
+00:14:12.387 --> 00:14:13.210
 Thank you.

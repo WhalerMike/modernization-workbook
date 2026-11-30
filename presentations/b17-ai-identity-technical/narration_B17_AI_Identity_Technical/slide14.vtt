@@ -1,48 +1,48 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.925
+00:00:00.100 --> 00:00:04.087
 Your cloud decides what you can use,
 and this picture changes monthly.
 
 2
-00:00:03.925 --> 00:00:06.175
+00:00:04.087 --> 00:00:06.300
 The platform is generally available.
 
 3
-00:00:06.175 --> 00:00:10.846
+00:00:06.300 --> 00:00:10.831
 GCC has a documented subset: you can
 govern agent identity and access,
 
 4
-00:00:10.846 --> 00:00:15.763
+00:00:10.831 --> 00:00:15.600
 but not yet get Microsoft's audit and
 data protection for agent activity.
 
 5
-00:00:15.763 --> 00:00:17.697
+00:00:15.600 --> 00:00:17.360
 Anything not listed for GCC,
 
 6
-00:00:17.697 --> 00:00:21.987
+00:00:17.360 --> 00:00:21.262
 treat as unavailable until
 Microsoft confirms it in writing.
 
 7
-00:00:21.987 --> 00:00:26.926
+00:00:21.262 --> 00:00:26.049
 Licensing is its own trap, and the FedRAMP
 High authorization is still pending.
 
 8
-00:00:26.926 --> 00:00:31.380
+00:00:26.049 --> 00:00:30.210
 The program's rule is to build on what's
 generally available in your own cloud,
 
 9
-00:00:31.380 --> 00:00:33.925
+00:00:30.210 --> 00:00:32.587
 and to treat preview as
 something you watch.
 
 10
-00:00:33.925 --> 00:00:36.387
+00:00:32.587 --> 00:00:34.610
 So how do we classify all this?

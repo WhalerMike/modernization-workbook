@@ -1133,38 +1133,38 @@
  ],
  "14": [
   [
-   0.05,
-   3.875,
+   0.1,
+   3.987,
    "Your cloud decides what you can use, and this picture changes monthly."
   ],
   [
-   3.925,
-   2.25,
+   4.037,
+   2.263,
    "The platform is generally available."
   ],
   [
-   6.175,
-   9.588,
+   6.3,
+   9.3,
    "G C C has a documented subset: you can govern agent identity and access, but not yet get Microsoft's audit and data protection for agent activity."
   ],
   [
-   15.762,
-   6.225,
+   15.6,
+   5.662,
    "Anything not listed for G C C, treat as unavailable until Microsoft confirms it in writing."
   ],
   [
-   21.988,
-   4.938,
+   21.262,
+   4.787,
    "Licensing is its own trap, and the fed-ramp High authorization is still pending."
   ],
   [
-   26.925,
-   7.0,
+   26.05,
+   6.537,
    "The program's rule is to build on what's generally available in your own cloud, and to treat preview as something you watch."
   ],
   [
-   33.925,
-   1.962,
+   32.587,
+   2.0,
    "So how do we classify all this?"
   ]
  ]
