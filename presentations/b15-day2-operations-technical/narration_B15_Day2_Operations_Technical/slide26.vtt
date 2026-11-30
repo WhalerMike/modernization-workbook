@@ -1,60 +1,60 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.250
+00:00:00.100 --> 00:00:04.262
 On AWS, the evidence path has
 changed under people's feet.
 
 2
-00:00:04.250 --> 00:00:08.975
+00:00:04.262 --> 00:00:08.513
 Config conformance packs and Security
 Hub's posture checks are the foundation.
 
 3
-00:00:08.975 --> 00:00:12.548
+00:00:08.513 --> 00:00:11.914
 Both run in GovCloud, where the
 program's AWS workloads are,
 
 4
-00:00:12.548 --> 00:00:17.237
+00:00:11.914 --> 00:00:16.380
 and in the commercial Regions, but
 GovCloud has differences you need to test,
 
 5
-00:00:17.237 --> 00:00:22.075
+00:00:16.380 --> 00:00:20.987
 so you test each remediation action
 before turning on automatic remediation.
 
 6
-00:00:22.075 --> 00:00:27.000
+00:00:20.987 --> 00:00:25.600
 Security Hub keeps findings for only
 ninety days, so copy them out first.
 
 7
-00:00:27.000 --> 00:00:32.183
+00:00:25.600 --> 00:00:30.520
 The big correction is Audit Manager: it
 closed to new customers in April 2026,
 
 8
-00:00:32.183 --> 00:00:37.613
+00:00:30.520 --> 00:00:35.675
 has no GovCloud endpoint, and its FedRAMP
 framework is still on the old revision.
 
 9
-00:00:37.613 --> 00:00:40.537
+00:00:35.675 --> 00:00:38.725
 Nobody should start a federal
 evidence program on it.
 
 10
-00:00:40.537 --> 00:00:44.056
+00:00:38.725 --> 00:00:41.984
 And the ServiceNow
 connector most agencies used
 
 11
-00:00:44.056 --> 00:00:47.488
+00:00:41.984 --> 00:00:45.163
 loses support in March
 2027, so plan that move now.
 
 12
-00:00:47.488 --> 00:00:49.324
+00:00:45.163 --> 00:00:46.920
 VMware is harder still.

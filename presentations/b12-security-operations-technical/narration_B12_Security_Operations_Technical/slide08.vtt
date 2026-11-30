@@ -1,48 +1,49 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.962
+00:00:00.100 --> 00:00:04.775
 A setting someone clicked once has no
 history, no review and no drift check.
 
 2
-00:00:04.962 --> 00:00:07.522
-So the program deploys this one from code,
+00:00:04.775 --> 00:00:07.847
+So the workbook recommends
+deploying this one from code,
 
 3
-00:00:07.522 --> 00:00:11.963
-and keeps its list of logged categories
+00:00:07.847 --> 00:00:11.900
+and keeping its list of logged categories
 in the repository as the record.
 
 4
-00:00:11.963 --> 00:00:13.025
+00:00:11.900 --> 00:00:13.050
 Then retention.
 
 5
-00:00:13.025 --> 00:00:15.583
+00:00:13.050 --> 00:00:15.585
 Here's a trap that catches
 a lot of templates:
 
 6
-00:00:15.583 --> 00:00:19.988
+00:00:15.585 --> 00:00:19.950
 the retention field on a diagnostic
 setting no longer does anything at all.
 
 7
-00:00:19.988 --> 00:00:23.962
+00:00:19.950 --> 00:00:23.485
 Retention is set per table in the
 workspace, at least six months
 
 8
-00:00:23.962 --> 00:00:28.013
+00:00:23.485 --> 00:00:27.088
 searchable and a year retrievable,
 in line with the logging memo.
 
 9
-00:00:28.013 --> 00:00:32.137
+00:00:27.088 --> 00:00:31.049
 Of course, a setting that saved
 isn't proof anything is arriving.
 
 10
-00:00:32.137 --> 00:00:33.240
+00:00:31.049 --> 00:00:32.090
 That's next.

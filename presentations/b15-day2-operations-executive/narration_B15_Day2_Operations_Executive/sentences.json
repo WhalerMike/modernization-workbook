@@ -325,38 +325,38 @@
  ],
  "8": [
   [
-   0.05,
-   8.2,
+   0.1,
+   7.8,
    "Some tasks let one person take over an identity or open data to the wrong people, and the platform can't stop the misuse on its own."
   ],
   [
-   8.25,
-   7.7,
-   "For those, the program requires two approvers besides the person doing the work, both recorded before anyone elevates."
+   7.85,
+   7.338,
+   "For those, the workbook recommends two approvers besides the person doing the work, both recorded before anyone elevates."
   ],
   [
-   15.95,
-   12.3,
-   "The list is short: resets on accounts the desk can't normally touch, repairing a cloud account's link to its on-premises record, restoring accounts outside the HR process, and bulk changes."
+   15.188,
+   11.537,
+   "The list is short: resets on accounts the desk can't normally touch, repairing a cloud account's link to its on-premises record, restoring accounts outside the H R process, and bulk changes."
   ],
   [
-   28.25,
-   6.15,
+   26.725,
+   6.287,
    "The second approver checks that the requester was verified, the change is exact, and the urgency is real."
   ],
   [
-   34.4,
-   3.525,
+   33.013,
+   3.487,
    "A caller pressing for speed goes to the emergency process."
   ],
   [
-   37.925,
-   3.625,
+   36.5,
+   3.513,
    "The decision: never waive the second approver for urgency."
   ],
   [
-   41.55,
-   1.962,
+   40.013,
+   2.05,
    "Next, third-party apps."
   ]
  ],
@@ -755,33 +755,33 @@
  ],
  "11": [
   [
-   0.05,
-   12.113,
+   0.1,
+   11.662,
    "Control automation runs one loop everywhere: test the setting, spot the drift, raise a task against the asset, fix it on the native platform, and close it only when a re-test confirms the fix."
   ],
   [
-   12.162,
-   8.225,
+   11.713,
+   7.388,
    "The cloud tools already test most settings; your job is to own the result, and the coordination platform reads but never writes."
   ],
   [
-   20.387,
-   2.462,
+   19.1,
+   2.4,
    "The platforms differ in ways that matter."
   ],
   [
-   22.85,
-   12.387,
+   21.5,
+   11.375,
    "Some integrations need extra plans or reach only part of the estate, one AWS compliance service is in maintenance mode, and on your own VMware estate the evidence is entirely yours to build."
   ],
   [
-   35.237,
-   6.5,
+   32.875,
+   6.162,
    "The decision for the see-so: keep the platform's identity read-only, with every automated fix approved."
   ],
   [
-   41.737,
-   1.5,
+   39.038,
+   1.512,
    "Next, who runs it."
   ]
  ]

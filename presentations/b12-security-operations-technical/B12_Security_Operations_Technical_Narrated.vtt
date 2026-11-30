@@ -325,1118 +325,1119 @@ never by switching a stream off.
 Next, how to deploy it properly.
 
 69
-00:04:11.850 --> 00:04:16.762
+00:04:11.900 --> 00:04:16.575
 A setting someone clicked once has no
 history, no review and no drift check.
 
 70
-00:04:16.762 --> 00:04:19.322
-So the program deploys this one from code,
+00:04:16.575 --> 00:04:19.647
+So the workbook recommends
+deploying this one from code,
 
 71
-00:04:19.322 --> 00:04:23.763
-and keeps its list of logged categories
+00:04:19.647 --> 00:04:23.700
+and keeping its list of logged categories
 in the repository as the record.
 
 72
-00:04:23.763 --> 00:04:24.825
+00:04:23.700 --> 00:04:24.850
 Then retention.
 
 73
-00:04:24.825 --> 00:04:27.383
+00:04:24.850 --> 00:04:27.385
 Here's a trap that catches
 a lot of templates:
 
 74
-00:04:27.383 --> 00:04:31.788
+00:04:27.385 --> 00:04:31.750
 the retention field on a diagnostic
 setting no longer does anything at all.
 
 75
-00:04:31.788 --> 00:04:35.762
+00:04:31.750 --> 00:04:35.285
 Retention is set per table in the
 workspace, at least six months
 
 76
-00:04:35.762 --> 00:04:39.813
+00:04:35.285 --> 00:04:38.888
 searchable and a year retrievable,
 in line with the logging memo.
 
 77
-00:04:39.813 --> 00:04:43.937
+00:04:38.888 --> 00:04:42.849
 Of course, a setting that saved
 isn't proof anything is arriving.
 
 78
-00:04:43.937 --> 00:04:45.340
+00:04:42.849 --> 00:04:44.190
 That's next.
 
 79
-00:04:49.090 --> 00:04:50.890
+00:04:47.940 --> 00:04:49.740
 Saving a setting proves nothing.
 
 80
-00:04:50.890 --> 00:04:54.934
+00:04:49.740 --> 00:04:53.784
 So the program runs a completeness
 check a day after any change,
 
 81
-00:04:54.934 --> 00:04:59.990
+00:04:53.784 --> 00:04:58.840
 again at three days, and then daily, against
 a named list of the tables it expects.
 
 82
-00:04:59.990 --> 00:05:05.515
+00:04:58.840 --> 00:05:04.365
 The result to fear is stale: it worked,
 then stopped, and old data hides the gap.
 
 83
-00:05:05.515 --> 00:05:07.732
+00:05:04.365 --> 00:05:06.582
 Microsoft Graph is useful here,
 
 84
-00:05:07.732 --> 00:05:12.252
+00:05:06.582 --> 00:05:11.102
 but as a magnifying glass for one
 specific question, not as a feed.
 
 85
-00:05:12.252 --> 00:05:15.551
+00:05:11.102 --> 00:05:14.401
 And watch one silent trap:
 without the right permission,
 
 86
-00:05:15.551 --> 00:05:19.352
+00:05:14.401 --> 00:05:18.202
 sign-in records quietly drop
 their Conditional Access results.
 
 87
-00:05:19.352 --> 00:05:20.465
+00:05:18.202 --> 00:05:19.315
 That's identity.
 
 88
-00:05:20.465 --> 00:05:24.090
+00:05:19.315 --> 00:05:22.940
 Module 2 moves to the
 platform and the mailbox.
 
 89
-00:05:27.840 --> 00:05:32.957
+00:05:26.690 --> 00:05:31.807
 Module 2 covers the two planes the
 identity setting never touches,
 
 90
-00:05:32.957 --> 00:05:36.678
+00:05:31.807 --> 00:05:35.528
 Azure resources and the
 Microsoft 365 audit log.
 
 91
-00:05:36.678 --> 00:05:38.552
+00:05:35.528 --> 00:05:37.402
 Then it asks the real question:
 
 92
-00:05:38.552 --> 00:05:42.970
+00:05:37.402 --> 00:05:41.820
 what turns all this stored data
 into detections someone can show?
 
 93
-00:05:46.720 --> 00:05:50.095
+00:05:45.570 --> 00:05:48.945
 Azure has two planes, and
 they behave very differently.
 
 94
-00:05:50.095 --> 00:05:54.732
+00:05:48.945 --> 00:05:53.582
 The activity log is on by default and
 records who created and changed things,
 
 95
-00:05:54.732 --> 00:05:58.045
+00:05:53.582 --> 00:05:56.895
 but it's deleted after ninety
 days unless you export it.
 
 96
-00:05:58.045 --> 00:06:02.231
+00:05:56.895 --> 00:06:01.081
 Resource logs, what actually happened
 inside a key vault or a database,
 
 97
-00:06:02.231 --> 00:06:06.057
+00:06:01.081 --> 00:06:04.907
 aren't collected at all until each
 resource gets its own setting.
 
 98
-00:06:06.057 --> 00:06:10.445
+00:06:04.907 --> 00:06:09.295
 The engineering choice that pays off
 later is sending them to dedicated tables.
 
 99
-00:06:10.445 --> 00:06:13.835
+00:06:09.295 --> 00:06:12.685
 The shared table runs out of
 columns, and when it does,
 
 100
-00:06:13.835 --> 00:06:16.595
+00:06:12.685 --> 00:06:15.445
 a detection rule silently stops matching.
 
 101
-00:06:16.595 --> 00:06:19.270
+00:06:15.445 --> 00:06:18.120
 So how do you keep every
 new resource emitting?
 
 102
-00:06:19.270 --> 00:06:20.470
+00:06:18.120 --> 00:06:19.320
 Policy.
 
 103
-00:06:24.220 --> 00:06:27.797
+00:06:23.070 --> 00:06:26.647
 Azure Policy can make logging
 a property of the platform,
 
 104
-00:06:27.797 --> 00:06:30.233
+00:06:26.647 --> 00:06:29.083
 so new resources are never born silent.
 
 105
-00:06:30.233 --> 00:06:32.057
+00:06:29.083 --> 00:06:30.907
 But here's what catches teams out.
 
 106
-00:06:32.057 --> 00:06:35.766
+00:06:30.907 --> 00:06:34.616
 The policy fixes new and
 changed resources automatically,
 
 107
-00:06:35.766 --> 00:06:40.383
+00:06:34.616 --> 00:06:39.233
 and for everything that already existed,
 it only marks them non-compliant.
 
 108
-00:06:40.383 --> 00:06:44.070
+00:06:39.233 --> 00:06:42.920
 Nothing gets deployed until
 someone runs a remediation task.
 
 109
-00:06:44.070 --> 00:06:48.158
+00:06:42.920 --> 00:06:47.008
 So the dashboard trends green
 while the old estate stays dark.
 
 110
-00:06:48.158 --> 00:06:51.877
+00:06:47.008 --> 00:06:50.727
 The program's habit is simple:
 assign, run the remediation,
 
 111
-00:06:51.877 --> 00:06:55.596
+00:06:50.727 --> 00:06:54.446
 then compare the compliant
 count against the inventory.
 
 112
-00:06:55.596 --> 00:06:58.270
+00:06:54.446 --> 00:06:57.120
 That comparison is the
 real coverage number.
 
 113
-00:06:58.270 --> 00:07:02.340
+00:06:57.120 --> 00:07:01.190
 Next, the Microsoft 365 audit log.
 
 114
-00:07:06.090 --> 00:07:12.353
+00:07:04.940 --> 00:07:11.203
 The Microsoft 365 audit log is the plane
 most often assumed and least often checked.
 
 115
-00:07:12.353 --> 00:07:16.485
+00:07:11.203 --> 00:07:15.335
 Verify it's actually on, and do it
 in the right PowerShell session,
 
 116
-00:07:16.485 --> 00:07:18.902
+00:07:15.335 --> 00:07:17.752
 because the other one always says off.
 
 117
-00:07:18.902 --> 00:07:24.029
+00:07:17.752 --> 00:07:22.879
 Collecting it through Microsoft's API has
 a few rules that break almost every first
 
 118
-00:07:24.029 --> 00:07:28.486
+00:07:22.879 --> 00:07:27.336
 attempt: patience when you subscribe,
 a seven-day window to fetch content,
 
 119
-00:07:28.486 --> 00:07:31.978
+00:07:27.336 --> 00:07:30.828
 events that arrive out of order,
 and duplicates by design.
 
 120
-00:07:31.978 --> 00:07:35.394
+00:07:30.828 --> 00:07:34.244
 So the collector tracks what
 it's fetched, deduplicates,
 
 121
-00:07:35.394 --> 00:07:38.290
+00:07:34.244 --> 00:07:37.140
 and looks back over a
 trailing window every run.
 
 122
-00:07:38.290 --> 00:07:40.880
+00:07:37.140 --> 00:07:39.730
 Then there's how long Microsoft keeps it.
 
 123
-00:07:44.630 --> 00:07:46.205
+00:07:43.480 --> 00:07:45.055
 This one surprises people.
 
 124
-00:07:46.205 --> 00:07:50.352
+00:07:45.055 --> 00:07:49.202
 How long a Microsoft 365 audit
 record survives depends on the
 
 125
-00:07:50.352 --> 00:07:54.093
+00:07:49.202 --> 00:07:52.943
 license of the person who did
 the thing, not on the tenant.
 
 126
-00:07:54.093 --> 00:07:57.935
+00:07:52.943 --> 00:07:56.785
 Fully licensed users get a
 year for the core workloads;
 
 127
-00:07:57.935 --> 00:08:01.692
+00:07:56.785 --> 00:08:00.542
 everyone else, including
 every guest, gets six months.
 
 128
-00:08:01.692 --> 00:08:03.668
+00:08:00.542 --> 00:08:02.518
 Most federal tenants are mixed,
 
 129
-00:08:03.668 --> 00:08:07.618
+00:08:02.518 --> 00:08:06.468
 so they have a split retention
 horizon that no dashboard shows.
 
 130
-00:08:07.618 --> 00:08:11.743
+00:08:06.468 --> 00:08:10.593
 The program's answer is to stop treating
 that tier as the evidence store.
 
 131
-00:08:11.743 --> 00:08:15.638
+00:08:10.593 --> 00:08:14.488
 Collect everything into your own
 workspace, set retention there,
 
 132
-00:08:15.638 --> 00:08:18.668
+00:08:14.488 --> 00:08:17.518
 and write the license split
 into the security plan.
 
 133
-00:08:18.668 --> 00:08:20.980
+00:08:17.518 --> 00:08:19.830
 Now, what do we do with all this data?
 
 134
-00:08:24.730 --> 00:08:26.230
+00:08:23.580 --> 00:08:25.080
 Here's the heart of the book.
 
 135
-00:08:26.230 --> 00:08:30.592
+00:08:25.080 --> 00:08:29.442
 A place where logs are kept isn't the
 same as a capability that reads them.
 
 136
-00:08:30.592 --> 00:08:35.067
+00:08:29.442 --> 00:08:33.917
 A workspace with no rules can prove
 storage; it can't prove analysis.
 
 137
-00:08:35.067 --> 00:08:38.437
+00:08:33.917 --> 00:08:37.287
 So the program's rule is that
 no source counts as monitored
 
 138
-00:08:38.437 --> 00:08:42.017
+00:08:37.287 --> 00:08:40.867
 until an enabled rule reads it
 and someone owns what it raises.
 
 139
-00:08:42.017 --> 00:08:46.567
+00:08:40.867 --> 00:08:45.417
 The rule types also set a floor on how
 fast you can possibly detect anything.
 
 140
-00:08:46.567 --> 00:08:49.418
+00:08:45.417 --> 00:08:48.268
 And get ready for the
 assessor's favorite request:
 
 141
-00:08:49.418 --> 00:08:52.617
+00:08:48.268 --> 00:08:51.467
 show me an alert from last month,
 and what you did about it.
 
 142
-00:08:52.617 --> 00:08:55.050
+00:08:51.467 --> 00:08:53.900
 Next, how the data gets in.
 
 143
-00:08:58.800 --> 00:09:03.327
+00:08:57.650 --> 00:09:02.177
 Every source reaches Sentinel by its
 own path and lands in its own table,
 
 144
-00:09:03.327 --> 00:09:06.013
+00:09:02.177 --> 00:09:04.863
 and each path has one
 gotcha worth knowing.
 
 145
-00:09:06.013 --> 00:09:10.039
+00:09:04.863 --> 00:09:08.889
 Appliances like DNS and SASE
 come through a forwarder that
 
 146
-00:09:10.039 --> 00:09:13.663
+00:09:08.889 --> 00:09:12.513
 stamps its own time, which
 matters when you join on time.
 
 147
-00:09:13.663 --> 00:09:18.912
+00:09:12.513 --> 00:09:17.762
 Write DNS rules against the normalized
 parser, so they survive a vendor change.
 
 148
-00:09:18.912 --> 00:09:20.900
+00:09:17.762 --> 00:09:19.750
 And plan in the Defender portal,
 
 149
-00:09:20.900 --> 00:09:25.563
+00:09:19.750 --> 00:09:24.413
 because that's the only place Sentinel
 will be supported after March 2027.
 
 150
-00:09:25.563 --> 00:09:26.986
+00:09:24.413 --> 00:09:25.836
 In the government clouds,
 
 151
-00:09:26.986 --> 00:09:30.512
+00:09:25.836 --> 00:09:29.362
 check each connector in your own
 portal before you design on it.
 
 152
-00:09:30.512 --> 00:09:33.080
+00:09:29.362 --> 00:09:31.930
 But how do you know a
 connector's still working?
 
 153
-00:09:36.830 --> 00:09:40.587
+00:09:35.680 --> 00:09:39.437
 A connector that silently stops is
 worse than one you never set up,
 
 154
-00:09:40.587 --> 00:09:42.605
+00:09:39.437 --> 00:09:41.455
 because you believe you're covered.
 
 155
-00:09:42.605 --> 00:09:45.744
+00:09:41.455 --> 00:09:44.594
 Microsoft's health table
 only covers some connectors,
 
 156
-00:09:45.744 --> 00:09:47.906
+00:09:44.594 --> 00:09:46.756
 so the program checks the data itself:
 
 157
-00:09:47.906 --> 00:09:52.230
+00:09:46.756 --> 00:09:51.080
 when did each table last hear something,
 and is that longer than it should be?
 
 158
-00:09:52.230 --> 00:09:55.880
+00:09:51.080 --> 00:09:54.730
 Make that check a rule, so a
 quiet source opens an incident.
 
 159
-00:09:55.880 --> 00:09:58.505
+00:09:54.730 --> 00:09:57.355
 Then divide the work with Defender XDR.
 
 160
-00:09:58.505 --> 00:10:01.268
+00:09:57.355 --> 00:10:00.118
 Let Defender detect what
 its own sensors see,
 
 161
-00:10:01.268 --> 00:10:04.255
+00:10:00.118 --> 00:10:03.105
 and point Sentinel at
 everything Defender can't.
 
 162
-00:10:04.255 --> 00:10:05.255
+00:10:03.105 --> 00:10:04.105
 That's Part 1.
 
 163
-00:10:05.255 --> 00:10:07.850
+00:10:04.105 --> 00:10:06.700
 Part 2 starts with vulnerabilities.
 
 164
-00:10:11.600 --> 00:10:14.825
+00:10:10.450 --> 00:10:13.675
 Module 3 is about findings and the clock.
 
 165
-00:10:14.825 --> 00:10:18.688
+00:10:13.675 --> 00:10:17.538
 A vulnerability program
 is judged on one record:
 
 166
-00:10:18.688 --> 00:10:22.938
+00:10:17.538 --> 00:10:21.788
 which flaw, which asset, found
 when, due when, fixed when.
 
 167
-00:10:22.938 --> 00:10:27.295
+00:10:21.788 --> 00:10:26.145
 We'll see the new federal clock, hand the
 work to the platforms that can fix it,
 
 168
-00:10:27.295 --> 00:10:29.830
+00:10:26.145 --> 00:10:28.680
 and finish in the cloud control plane.
 
 169
-00:10:33.580 --> 00:10:39.080
+00:10:32.430 --> 00:10:37.930
 In June 2026, CISA replaced the old
 severity buckets with a smarter clock.
 
 170
-00:10:39.080 --> 00:10:42.784
+00:10:37.930 --> 00:10:41.634
 Four questions about each
 vulnerable asset set the deadline:
 
 171
-00:10:42.784 --> 00:10:46.197
+00:10:41.634 --> 00:10:45.047
 is it exposed to the internet,
 is the flaw being exploited,
 
 172
-00:10:46.197 --> 00:10:50.555
+00:10:45.047 --> 00:10:49.405
 can the attack be automated, and how
 much control does it give an attacker.
 
 173
-00:10:50.555 --> 00:10:52.737
+00:10:49.405 --> 00:10:51.587
 The answers range from three days,
 
 174
-00:10:52.737 --> 00:10:56.243
+00:10:51.587 --> 00:10:55.093
 plus a forensic check, down to
 fix it at the next upgrade.
 
 175
-00:10:56.243 --> 00:10:57.742
+00:10:55.093 --> 00:10:56.592
 Two points to hold onto.
 
 176
-00:10:57.742 --> 00:11:01.592
+00:10:56.592 --> 00:11:00.442
 The clock starts at the earliest
 moment, and there are no waivers.
 
 177
-00:11:01.592 --> 00:11:06.180
+00:11:00.442 --> 00:11:05.030
 By December, every externally
 reachable asset needs an exposure tag.
 
 178
-00:11:06.180 --> 00:11:08.490
+00:11:05.030 --> 00:11:07.340
 So, how do you run that daily?
 
 179
-00:11:12.240 --> 00:11:16.957
+00:11:11.090 --> 00:11:15.807
 The daily job joins four things: what
 the scanner found, CISA's list of
 
 180
-00:11:16.957 --> 00:11:22.502
+00:11:15.807 --> 00:11:21.352
 exploited flaws, CISA's data on automation
 and impact, and your own exposure tags.
 
 181
-00:11:22.502 --> 00:11:24.890
+00:11:21.352 --> 00:11:23.740
 Two design choices make it trustworthy.
 
 182
-00:11:24.890 --> 00:11:29.002
+00:11:23.740 --> 00:11:27.852
 When data is missing, the program
 assumes the stricter answer.
 
 183
-00:11:29.002 --> 00:11:32.097
+00:11:27.852 --> 00:11:30.947
 And it remembers when each
 finding was first seen,
 
 184
-00:11:32.097 --> 00:11:36.552
+00:11:30.947 --> 00:11:35.402
 because recalculating that every
 morning quietly resets every clock.
 
 185
-00:11:36.552 --> 00:11:40.598
+00:11:35.402 --> 00:11:39.448
 Report how many findings closed on
 time and how many are past due,
 
 186
-00:11:40.598 --> 00:11:45.865
+00:11:39.448 --> 00:11:44.715
 never a percentage of the open queue, which
 improves every time new findings arrive.
 
 187
-00:11:45.865 --> 00:11:48.920
+00:11:44.715 --> 00:11:47.770
 Next, proving the scanner sees everything.
 
 188
-00:11:52.670 --> 00:11:57.383
+00:11:51.520 --> 00:11:56.233
 The scanner choice comes down to one
 property: the sensor follows the inventory.
 
 189
-00:11:57.383 --> 00:12:02.120
+00:11:56.233 --> 00:12:00.970
 Enroll a server in Azure Arc, in a
 covered subscription, and it's scanned.
 
 190
-00:12:02.120 --> 00:12:04.108
+00:12:00.970 --> 00:12:02.958
 But enrollment isn't coverage.
 
 191
-00:12:04.108 --> 00:12:08.998
+00:12:02.958 --> 00:12:07.848
 An extension can fail, a sensor can go
 unhealthy, so the program checks daily
 
 192
-00:12:08.998 --> 00:12:14.283
+00:12:07.848 --> 00:12:13.133
 that every enrolled server is actually
 reporting, and treats any gap as a finding.
 
 193
-00:12:14.283 --> 00:12:17.752
+00:12:13.133 --> 00:12:16.602
 And lifecycle sets a hard
 edge: a server whose security
 
 194
-00:12:17.752 --> 00:12:21.683
+00:12:16.602 --> 00:12:20.533
 updates have ended can still be
 scanned, but nothing can fix it.
 
 195
-00:12:21.683 --> 00:12:26.294
+00:12:20.533 --> 00:12:25.144
 That's a decision for the authorizing
 official, not a row that ages forever.
 
 196
-00:12:26.294 --> 00:12:28.560
+00:12:25.144 --> 00:12:27.410
 Now, who actually does the fixing?
 
 197
-00:12:32.310 --> 00:12:35.172
+00:12:31.160 --> 00:12:34.022
 Only the platform that runs
 a workload can fix it.
 
 198
-00:12:35.172 --> 00:12:38.634
+00:12:34.022 --> 00:12:37.484
 So the program lets each
 platform patch with the tools
 
 199
-00:12:38.634 --> 00:12:42.248
+00:12:37.484 --> 00:12:41.098
 its support model expects, in
 every cloud and on premises.
 
 200
-00:12:42.248 --> 00:12:45.824
+00:12:41.098 --> 00:12:44.674
 What's unified is the record
 every one of them sends back,
 
 201
-00:12:45.824 --> 00:12:47.923
+00:12:44.674 --> 00:12:46.773
 keyed to the same asset identity.
 
 202
-00:12:47.923 --> 00:12:52.498
+00:12:46.773 --> 00:12:51.348
 One thing no single tool can reach is
 the hypervisor and firmware layer,
 
 203
-00:12:52.498 --> 00:12:55.135
+00:12:51.348 --> 00:12:53.985
 so don't let an overlay promise otherwise.
 
 204
-00:12:55.135 --> 00:12:59.029
+00:12:53.985 --> 00:12:57.879
 And remember, a finding closes
 only when both halves agree:
 
 205
-00:12:59.029 --> 00:13:03.897
+00:12:57.879 --> 00:13:02.747
 the platform says what it applied, and
 a later scan no longer sees the flaw.
 
 206
-00:13:03.897 --> 00:13:05.484
+00:13:02.747 --> 00:13:04.334
 Patching is half the job.
 
 207
-00:13:05.484 --> 00:13:07.700
+00:13:04.334 --> 00:13:06.550
 Configuration is the other.
 
 208
-00:13:11.450 --> 00:13:15.588
+00:13:10.300 --> 00:13:14.438
 A patch that drifts back out of its
 hardened settings hasn't stayed fixed.
 
 209
-00:13:15.588 --> 00:13:17.810
+00:13:14.438 --> 00:13:16.660
 So baselines are written as code,
 
 210
-00:13:17.810 --> 00:13:22.088
+00:13:16.660 --> 00:13:20.938
 rolled out in audit mode first,
 and every drift becomes a record.
 
 211
-00:13:22.088 --> 00:13:24.001
+00:13:20.938 --> 00:13:22.851
 There's one setting worth knowing well.
 
 212
-00:13:24.001 --> 00:13:26.994
+00:13:22.851 --> 00:13:25.844
 Azure's auto-correct mode
 fixes drift silently,
 
 213
-00:13:26.994 --> 00:13:30.987
+00:13:25.844 --> 00:13:29.837
 and Microsoft says it can't report
 that the drift ever happened.
 
 214
-00:13:30.987 --> 00:13:35.662
+00:13:29.837 --> 00:13:34.512
 That means an attacker's change can
 be quietly undone and leave no trace.
 
 215
-00:13:35.662 --> 00:13:38.403
+00:13:34.512 --> 00:13:37.253
 So use auto-correct only
 for low-risk settings,
 
 216
-00:13:38.403 --> 00:13:41.649
+00:13:37.253 --> 00:13:40.499
 and keep visible drift wherever
 you need the evidence.
 
 217
-00:13:41.649 --> 00:13:45.512
+00:13:40.499 --> 00:13:44.362
 And a server that drops out of the
 report isn't clean; it's a gap.
 
 218
-00:13:45.512 --> 00:13:47.700
+00:13:44.362 --> 00:13:46.550
 Next, the cloud itself.
 
 219
-00:13:51.450 --> 00:13:55.987
+00:13:50.300 --> 00:13:54.837
 A public storage bucket has no missing
 patch, so no scanner will ever flag it.
 
 220
-00:13:55.987 --> 00:13:59.488
+00:13:54.837 --> 00:13:58.338
 Cloud posture tools read the
 cloud's own settings instead.
 
 221
-00:13:59.488 --> 00:14:02.376
+00:13:58.338 --> 00:14:01.226
 The program's rule for
 choosing them is practical:
 
 222
-00:14:02.376 --> 00:14:06.814
+00:14:01.226 --> 00:14:05.664
 where you already own a platform's native
 tool, it's primary for that platform,
 
 223
-00:14:06.814 --> 00:14:10.900
+00:14:05.664 --> 00:14:09.750
 and a coordinating tool earns its
 role only where it actually reaches.
 
 224
-00:14:10.900 --> 00:14:15.014
+00:14:09.750 --> 00:14:13.864
 Check every listing against the
 FedRAMP Marketplace, not memory,
 
 225
-00:14:15.014 --> 00:14:18.975
+00:14:13.864 --> 00:14:17.825
 and know the gaps, like no Oracle
 coverage from Microsoft's tool.
 
 226
-00:14:18.975 --> 00:14:21.246
+00:14:17.825 --> 00:14:20.096
 For containers, enforce at the gate:
 
 227
-00:14:21.246 --> 00:14:25.475
+00:14:20.096 --> 00:14:24.325
 refuse the privileged or unscanned
 workload before it ever runs.
 
 228
-00:14:25.475 --> 00:14:27.960
+00:14:24.325 --> 00:14:26.810
 Module 4 turns to data.
 
 229
-00:14:31.710 --> 00:14:34.985
+00:14:30.560 --> 00:14:33.835
 Module 4 closes the book
 with two questions.
 
 230
-00:14:34.985 --> 00:14:36.585
+00:14:33.835 --> 00:14:35.435
 What is actually in the file?
 
 231
-00:14:36.585 --> 00:14:40.620
+00:14:35.435 --> 00:14:39.470
 And who decides what the security
 team sees, keeps and lets go?
 
 232
-00:14:44.370 --> 00:14:47.914
+00:14:43.220 --> 00:14:46.764
 Network and identity controls
 can all pass while a sensitive
 
 233
-00:14:47.914 --> 00:14:51.458
+00:14:46.764 --> 00:14:50.308
 file walks out the door, because
 nothing said what the file was.
 
 234
-00:14:51.458 --> 00:14:55.820
+00:14:50.308 --> 00:14:54.670
 A sensitivity label supplies that
 signal, and other tools can read it.
 
 235
-00:14:55.820 --> 00:15:00.480
+00:14:54.670 --> 00:14:59.330
 The federal rules are simpler than
 people think: there are only two levels,
 
 236
-00:15:00.480 --> 00:15:04.529
+00:14:59.330 --> 00:15:03.379
 Basic and Specified, and the CUI
 Registry decides which applies,
 
 237
-00:15:04.529 --> 00:15:06.745
+00:15:03.379 --> 00:15:05.595
 not how sensitive something feels.
 
 238
-00:15:06.745 --> 00:15:09.770
+00:15:05.595 --> 00:15:08.620
 Privacy Act records,
 for example, are Basic,
 
 239
-00:15:09.770 --> 00:15:12.795
+00:15:08.620 --> 00:15:11.645
 while taxpayer information is Specified.
 
 240
-00:15:12.795 --> 00:15:15.252
+00:15:11.645 --> 00:15:14.102
 The program maps those levels to labels,
 
 241
-00:15:15.252 --> 00:15:19.645
+00:15:14.102 --> 00:15:18.495
 encrypts to groups rather than people,
 and deploys the whole set as code.
 
 242
-00:15:19.645 --> 00:15:22.040
+00:15:18.495 --> 00:15:20.890
 Then the labels have to be enforced.
 
 243
-00:15:25.790 --> 00:15:28.178
+00:15:24.640 --> 00:15:27.028
 Labels only matter if
 something acts on them.
 
 244
-00:15:28.178 --> 00:15:31.402
+00:15:27.028 --> 00:15:30.252
 Data loss prevention acts in three places:
 
 245
-00:15:31.402 --> 00:15:36.928
+00:15:30.252 --> 00:15:35.778
 inside the Microsoft 365 services, on
 the device, and at the cloud session.
 
 246
-00:15:36.928 --> 00:15:40.203
+00:15:35.778 --> 00:15:39.053
 The program's minimum set of
 policies is on the slide.
 
 247
-00:15:40.203 --> 00:15:42.678
+00:15:39.053 --> 00:15:41.528
 The rollout discipline
 is the part to copy.
 
 248
-00:15:42.678 --> 00:15:47.147
+00:15:41.528 --> 00:15:45.997
 Every policy starts in simulation,
 measured against real content,
 
 249
-00:15:47.147 --> 00:15:50.478
+00:15:45.997 --> 00:15:49.328
 because a false-positive
 storm that stamps CUI on
 
 250
-00:15:50.478 --> 00:15:54.053
+00:15:49.328 --> 00:15:52.903
 routine files becomes an
 agency-wide help desk event.
 
 251
-00:15:54.053 --> 00:15:58.002
+00:15:52.903 --> 00:15:56.852
 And once enforcement starts, watch
 the people who keep overriding it.
 
 252
-00:15:58.002 --> 00:16:01.320
+00:15:56.852 --> 00:16:00.170
 Next, the encryption keys behind all this.
 
 253
-00:16:05.070 --> 00:16:08.450
+00:16:03.970 --> 00:16:07.189
 When someone says bring your
 own key, ask which one,
 
 254
-00:16:08.450 --> 00:16:12.408
+00:16:07.189 --> 00:16:10.957
 because in Microsoft 365 it
 means three different things.
 
 255
-00:16:12.408 --> 00:16:15.533
+00:16:10.957 --> 00:16:13.632
 One protects every
 encrypted label at the root.
 
 256
-00:16:15.533 --> 00:16:17.832
+00:16:13.632 --> 00:16:15.782
 One encrypts the services at rest.
 
 257
-00:16:17.832 --> 00:16:22.309
+00:16:15.782 --> 00:16:19.843
 And one, double key encryption,
 protects only the content you choose,
 
 258
-00:16:22.309 --> 00:16:26.707
+00:16:19.843 --> 00:16:23.832
 at the cost of search, eDiscovery
 and co-authoring for that content.
 
 259
-00:16:26.707 --> 00:16:30.721
-The program uses that last one
+00:16:23.832 --> 00:16:27.920
+The workbook recommends that last one
 only for the narrowest categories.
 
 260
-00:16:30.721 --> 00:16:35.236
+00:16:27.920 --> 00:16:32.098
 One operational trap: Customer
 Key keys must never expire,
 
 261
-00:16:35.236 --> 00:16:40.882
+00:16:32.098 --> 00:16:37.320
 so a rotation policy that sets an expiry
 date can take Microsoft 365 down.
 
 262
-00:16:40.882 --> 00:16:43.980
+00:16:37.320 --> 00:16:40.220
 Which brings us to
 people, and who decides.
 
 263
-00:16:47.730 --> 00:16:49.875
+00:16:43.970 --> 00:16:46.115
 Most agencies can name their SOC.
 
 264
-00:16:49.875 --> 00:16:53.212
+00:16:46.115 --> 00:16:49.452
 Fewer can say who decided
 a log source is collected,
 
 265
-00:16:53.212 --> 00:16:55.992
+00:16:49.452 --> 00:16:52.232
 or who accepted the risk
 when it went quiet.
 
 266
-00:16:55.992 --> 00:16:58.442
+00:16:52.232 --> 00:16:54.682
 In practice it's whoever
 holds the console.
 
 267
-00:16:58.442 --> 00:17:01.569
+00:16:54.682 --> 00:16:57.809
 The book separates three
 things: who decides,
 
 268
-00:17:01.569 --> 00:17:04.104
+00:16:57.809 --> 00:17:00.344
 who does the work, and who's consulted.
 
 269
-00:17:04.104 --> 00:17:06.643
+00:17:00.344 --> 00:17:02.883
 The CIO decides scope and funding.
 
 270
-00:17:06.643 --> 00:17:08.767
+00:17:02.883 --> 00:17:05.007
 The CISO sets the requirements.
 
 271
-00:17:08.767 --> 00:17:13.617
+00:17:05.007 --> 00:17:09.857
 Only the authorizing official accepts
 risk, including the risk of not seeing.
 
 272
-00:17:13.617 --> 00:17:17.680
+00:17:09.857 --> 00:17:13.920
 And the SOC runs the queue and
 owns the one-hour notice to CISA.
 
 273
-00:17:17.680 --> 00:17:20.400
+00:17:13.920 --> 00:17:16.640
 Let's look at the
 decisions that matter most.
 
 274
-00:17:24.150 --> 00:17:26.784
+00:17:20.390 --> 00:17:23.024
 These are the decisions
 that quietly shrink
 
 275
-00:17:26.784 --> 00:17:29.275
+00:17:23.024 --> 00:17:25.515
 what the agency can see,
 each with one owner.
 
 276
-00:17:29.275 --> 00:17:32.052
+00:17:25.515 --> 00:17:28.292
 The pattern to notice is
 that the person who can make
 
 277
-00:17:32.052 --> 00:17:34.700
+00:17:28.292 --> 00:17:30.940
 a change is rarely the
 person who should decide it.
 
 278
-00:17:34.700 --> 00:17:38.775
+00:17:30.940 --> 00:17:35.015
 Lowering retention looks like a
 slider, but it's a records decision.
 
 279
-00:17:38.775 --> 00:17:42.492
+00:17:35.015 --> 00:17:38.732
 Silencing a noisy rule with an
 end date is the CISO's call;
 
 280
-00:17:42.492 --> 00:17:47.238
+00:17:38.732 --> 00:17:43.478
 silencing it forever is a risk
 acceptance for the authorizing official.
 
 281
-00:17:47.238 --> 00:17:51.500
+00:17:43.478 --> 00:17:47.740
 And a playbook that disables accounts
 needs approval before it ever runs.
 
 282
-00:17:51.500 --> 00:17:55.670
+00:17:47.740 --> 00:17:51.910
 Next, how roles and separations
 keep the evidence honest.
 
 283
-00:17:59.420 --> 00:18:05.061
+00:17:55.660 --> 00:18:01.301
 Every rule and playbook gets exactly one
 named owner, with a test and a review date,
 
 284
-00:18:05.061 --> 00:18:08.682
+00:18:01.301 --> 00:18:04.922
 so a silent table can be
 traced to the rules it blinds.
 
 285
-00:18:08.682 --> 00:18:11.236
+00:18:04.922 --> 00:18:07.476
 Each team gets the least access it needs,
 
 286
-00:18:11.236 --> 00:18:14.332
+00:18:07.476 --> 00:18:10.572
 with powerful roles
 activated only when needed.
 
 287
-00:18:14.332 --> 00:18:17.486
+00:18:10.572 --> 00:18:13.726
 And because security
 operations keeps the record of
 
 288
-00:18:17.486 --> 00:18:20.783
+00:18:13.726 --> 00:18:17.023
 what everyone else did, its
 own separations matter most.
 
 289
-00:18:20.783 --> 00:18:23.270
+00:18:17.023 --> 00:18:19.510
 Nobody quietly shortens the record.
 
 290
-00:18:23.270 --> 00:18:26.220
+00:18:19.510 --> 00:18:22.460
 Platform owners can't
 silence their own logs.
 
 291
-00:18:26.220 --> 00:18:28.795
+00:18:22.460 --> 00:18:25.035
 The SOC doesn't assess itself.
 
 292
-00:18:28.795 --> 00:18:32.770
+00:18:25.035 --> 00:18:29.010
 And a contractor can prepare a risk
 acceptance, but never sign it.
 
 293
-00:18:32.770 --> 00:18:34.970
+00:18:29.010 --> 00:18:31.210
 Let's close with the decisions.
 
 294
-00:18:38.720 --> 00:18:41.345
+00:18:34.960 --> 00:18:37.585
 So here are the decisions,
 each with an owner.
 
 295
-00:18:41.345 --> 00:18:44.483
+00:18:37.585 --> 00:18:40.723
 Name what must emit and check
 it against what arrives.
 
 296
-00:18:44.483 --> 00:18:47.344
+00:18:40.723 --> 00:18:43.584
 Build the naming plane before
 the evidence pipeline.
 
 297
-00:18:47.344 --> 00:18:50.233
+00:18:43.584 --> 00:18:46.473
 Tag every exposed asset before December.
 
 298
-00:18:50.233 --> 00:18:53.832
+00:18:46.473 --> 00:18:50.072
 Decide your key strategy before
 labels encrypt anything.
 
 299
-00:18:53.832 --> 00:18:58.420
+00:18:50.072 --> 00:18:54.660
 And send every blind spot to the
 authorizing official with an end date.
 
 300
-00:18:58.420 --> 00:19:01.305
+00:18:54.660 --> 00:18:57.545
 The good news is that the
 first steps cost nothing:
 
 301
-00:19:01.305 --> 00:19:05.457
+00:18:57.545 --> 00:19:01.697
 run the checks from this session on
 Monday, and put an owner on every rule.
 
 302
-00:19:05.457 --> 00:19:07.674
+00:19:01.697 --> 00:19:03.914
 You can't defend what you can't see,
 
 303
-00:19:07.674 --> 00:19:11.120
+00:19:03.914 --> 00:19:07.360
 and a finding closes only
 when it's fixed, with proof.
 
 304
-00:19:11.120 --> 00:19:11.930
+00:19:07.360 --> 00:19:08.170
 Thank you.

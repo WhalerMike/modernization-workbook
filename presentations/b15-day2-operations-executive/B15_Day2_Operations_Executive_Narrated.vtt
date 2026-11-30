@@ -405,619 +405,619 @@ review its membership every quarter.
 Next, the tasks that need more.
 
 86
-00:05:20.440 --> 00:05:25.565
+00:05:20.490 --> 00:05:25.365
 Some tasks let one person take over an
 identity or open data to the wrong people,
 
 87
-00:05:25.565 --> 00:05:28.640
+00:05:25.365 --> 00:05:28.290
 and the platform can't stop
 the misuse on its own.
 
 88
-00:05:28.640 --> 00:05:32.411
-For those, the program requires
+00:05:28.290 --> 00:05:31.945
+For those, the workbook recommends
 two approvers besides the
 
 89
-00:05:32.411 --> 00:05:36.340
+00:05:31.945 --> 00:05:35.578
 person doing the work, both
 recorded before anyone elevates.
 
 90
-00:05:36.340 --> 00:05:40.710
+00:05:35.578 --> 00:05:39.677
 The list is short: resets on accounts
 the desk can't normally touch,
 
 91
-00:05:40.710 --> 00:05:44.594
+00:05:39.677 --> 00:05:43.320
 repairing a cloud account's
 link to its on-premises record,
 
 92
-00:05:44.594 --> 00:05:48.640
+00:05:43.320 --> 00:05:47.115
 restoring accounts outside the
 HR process, and bulk changes.
 
 93
-00:05:48.640 --> 00:05:52.258
+00:05:47.115 --> 00:05:50.813
 The second approver checks that
 the requester was verified,
 
 94
-00:05:52.258 --> 00:05:54.790
+00:05:50.813 --> 00:05:53.402
 the change is exact,
 and the urgency is real.
 
 95
-00:05:54.790 --> 00:05:58.315
+00:05:53.402 --> 00:05:56.890
 A caller pressing for speed
 goes to the emergency process.
 
 96
-00:05:58.315 --> 00:06:01.940
+00:05:56.890 --> 00:06:00.403
 The decision: never waive the
 second approver for urgency.
 
 97
-00:06:01.940 --> 00:06:04.270
+00:06:00.403 --> 00:06:02.760
 Next, third-party apps.
 
 98
-00:06:08.020 --> 00:06:10.421
+00:06:06.510 --> 00:06:08.911
 Connecting a cloud app to your directory
 
 99
-00:06:10.421 --> 00:06:13.033
+00:06:08.911 --> 00:06:11.523
 can quietly move data
 outside your boundary.
 
 100
-00:06:13.033 --> 00:06:17.907
+00:06:11.523 --> 00:06:16.397
 In the government cloud most agencies use,
 nothing in the app gallery is marked.
 
 101
-00:06:17.907 --> 00:06:21.219
+00:06:16.397 --> 00:06:19.709
 CISA's directive requires
 that only administrators
 
 102
-00:06:21.219 --> 00:06:24.383
+00:06:19.709 --> 00:06:22.873
 can approve app access, and
 the program applies that.
 
 103
-00:06:24.383 --> 00:06:26.646
+00:06:22.873 --> 00:06:25.136
 But that rule decides who approves.
 
 104
-00:06:26.646 --> 00:06:29.101
+00:06:25.136 --> 00:06:27.591
 It says nothing about
 whether the service on
 
 105
-00:06:29.101 --> 00:06:31.757
+00:06:27.591 --> 00:06:30.247
 the other end is authorized
 to hold federal data.
 
 106
-00:06:31.757 --> 00:06:36.971
+00:06:30.247 --> 00:06:35.461
 A tenant can pass every consent check and
 still send data to an uncertified service.
 
 107
-00:06:36.971 --> 00:06:39.023
+00:06:35.461 --> 00:06:37.513
 Only an authorization verdict,
 
 108
-00:06:39.023 --> 00:06:42.733
+00:06:37.513 --> 00:06:41.223
 recorded before anything is
 configured, closes that gap.
 
 109
-00:06:42.733 --> 00:06:47.007
+00:06:41.223 --> 00:06:45.497
 The decision for the identity governance
 officer: record each service's
 
 110
-00:06:47.007 --> 00:06:50.783
+00:06:45.497 --> 00:06:49.273
 authorization status first, and
 stop the request if it's missing.
 
 111
-00:06:50.783 --> 00:06:52.860
+00:06:49.273 --> 00:06:51.350
 Next, the inventory.
 
 112
-00:06:56.610 --> 00:07:00.455
+00:06:55.100 --> 00:06:58.945
 The program's rule: discovery
 fills the configuration database,
 
 113
-00:07:00.455 --> 00:07:05.098
+00:06:58.945 --> 00:07:03.588
 but the authoritative naming and addressing
 record decides what an asset is.
 
 114
-00:07:05.098 --> 00:07:09.634
+00:07:03.588 --> 00:07:08.124
 When they disagree, the database is
 wrong, and the gap is a finding.
 
 115
-00:07:09.634 --> 00:07:12.197
+00:07:08.124 --> 00:07:10.687
 This matters for patching and evidence.
 
 116
-00:07:12.197 --> 00:07:16.447
+00:07:10.687 --> 00:07:14.937
 A missing asset is never patched,
 while coverage still looks complete.
 
 117
-00:07:16.447 --> 00:07:19.210
+00:07:14.937 --> 00:07:17.700
 A duplicate lets the fix land on one copy.
 
 118
-00:07:19.210 --> 00:07:23.660
+00:07:17.700 --> 00:07:22.150
 And a connector that quietly returns
 half its records raises no error at all.
 
 119
-00:07:23.660 --> 00:07:28.801
+00:07:22.150 --> 00:07:27.291
 The decision for system owners: authorize
 or remove every unknown asset the
 
 120
-00:07:28.801 --> 00:07:33.860
+00:07:27.291 --> 00:07:32.350
 reconciliation finds, and fix identity
 at the source, never in the database.
 
 121
-00:07:33.860 --> 00:07:36.200
+00:07:32.350 --> 00:07:34.690
 Next, control automation.
 
 122
-00:07:39.950 --> 00:07:45.050
+00:07:38.490 --> 00:07:43.400
 Control automation runs one loop everywhere:
 test the setting, spot the drift,
 
 123
-00:07:45.050 --> 00:07:48.955
+00:07:43.400 --> 00:07:47.160
 raise a task against the asset,
 fix it on the native platform,
 
 124
-00:07:48.955 --> 00:07:52.063
+00:07:47.160 --> 00:07:50.152
 and close it only when a
 re-test confirms the fix.
 
 125
-00:07:52.063 --> 00:07:56.728
+00:07:50.152 --> 00:07:54.294
 The cloud tools already test most
 settings; your job is to own the result,
 
 126
-00:07:56.728 --> 00:08:00.287
+00:07:54.294 --> 00:07:57.491
 and the coordination platform
 reads but never writes.
 
 127
-00:08:00.287 --> 00:08:02.749
+00:07:57.491 --> 00:07:59.890
 The platforms differ in ways that matter.
 
 128
-00:08:02.749 --> 00:08:07.225
+00:07:59.890 --> 00:08:04.000
 Some integrations need extra plans
 or reach only part of the estate,
 
 129
-00:08:07.225 --> 00:08:10.582
+00:08:04.000 --> 00:08:07.082
 one AWS compliance service
 is in maintenance mode,
 
 130
-00:08:10.582 --> 00:08:15.137
+00:08:07.082 --> 00:08:11.265
 and on your own VMware estate the
 evidence is entirely yours to build.
 
 131
-00:08:15.137 --> 00:08:19.366
+00:08:11.265 --> 00:08:15.274
 The decision for the CISO: keep
 the platform's identity read-only,
 
 132
-00:08:19.366 --> 00:08:21.637
+00:08:15.274 --> 00:08:17.427
 with every automated fix approved.
 
 133
-00:08:21.637 --> 00:08:23.437
+00:08:17.427 --> 00:08:19.250
 Next, who runs it.
 
 134
-00:08:25.640 --> 00:08:30.278
+00:08:23.000 --> 00:08:27.638
 Day two is run by the people who touch
 the estate most and decide the least.
 
 135
-00:08:30.278 --> 00:08:34.003
+00:08:27.638 --> 00:08:31.363
 So every decision has to sit with
 someone who isn't at the keyboard.
 
 136
-00:08:34.003 --> 00:08:38.739
+00:08:31.363 --> 00:08:36.099
 A desk that approves its own resets
 has rebuilt the standing administrator.
 
 137
-00:08:38.739 --> 00:08:41.928
+00:08:36.099 --> 00:08:39.288
 The book separates
 deciding, doing and owning.
 
 138
-00:08:41.928 --> 00:08:43.402
+00:08:39.288 --> 00:08:40.762
 The desk executes.
 
 139
-00:08:43.402 --> 00:08:48.277
+00:08:40.762 --> 00:08:45.637
 Its supervisor approves only routine
 credential work for ordinary users.
 
 140
-00:08:48.277 --> 00:08:52.984
+00:08:45.637 --> 00:08:50.344
 Platform owners own the runbooks;
 control owners own the approval gates;
 
 141
-00:08:52.984 --> 00:08:56.278
+00:08:50.344 --> 00:08:53.638
 the platform team builds
 both and decides neither.
 
 142
-00:08:56.278 --> 00:09:01.931
+00:08:53.638 --> 00:08:59.291
 And because runbooks decay, the decision
 for the CIO is to give every catalog item,
 
 143
-00:09:01.931 --> 00:09:05.728
+00:08:59.291 --> 00:09:03.088
 runbook and workflow one
 named owner and a review date.
 
 144
-00:09:05.728 --> 00:09:07.600
+00:09:03.088 --> 00:09:04.960
 Next, measuring it.
 
 145
-00:09:11.350 --> 00:09:15.837
+00:09:08.710 --> 00:09:13.197
 How well the desk is staffed shows up in
 its numbers before it shows up in an audit.
 
 146
-00:09:15.837 --> 00:09:17.862
+00:09:13.197 --> 00:09:15.222
 Each measure says something specific.
 
 147
-00:09:17.862 --> 00:09:20.800
+00:09:15.222 --> 00:09:18.160
 Tickets past their service
 level show capacity.
 
 148
-00:09:20.800 --> 00:09:24.475
+00:09:18.160 --> 00:09:21.835
 A rising escalation share
 shows gaps in the runbooks.
 
 149
-00:09:24.475 --> 00:09:28.150
+00:09:21.835 --> 00:09:25.510
 Tickets sent back for missing
 evidence show slipping discipline.
 
 150
-00:09:28.150 --> 00:09:30.894
+00:09:25.510 --> 00:09:28.254
 Privileged elevations
 with no matching ticket
 
 151
-00:09:30.894 --> 00:09:33.363
+00:09:28.254 --> 00:09:30.723
 mean the queue and the
 roles have come apart.
 
 152
-00:09:33.363 --> 00:09:36.300
+00:09:30.723 --> 00:09:33.660
 And work done outside the
 front door is a side door.
 
 153
-00:09:36.300 --> 00:09:41.287
+00:09:33.660 --> 00:09:38.647
 Each problem has a different fix: more
 people, a better runbook, or training.
 
 154
-00:09:41.287 --> 00:09:45.501
+00:09:38.647 --> 00:09:42.861
 The platform produces the numbers,
 so nobody reports on their own work.
 
 155
-00:09:45.501 --> 00:09:50.862
+00:09:42.861 --> 00:09:48.222
 The decision for the CIO: staff and source
 the desk from these measures, monthly.
 
 156
-00:09:50.862 --> 00:09:52.950
+00:09:48.222 --> 00:09:50.310
 Next, the change board.
 
 157
-00:09:56.700 --> 00:10:00.238
+00:09:54.060 --> 00:09:57.598
 The change advisory board
 authorizes production changes.
 
 158
-00:10:00.238 --> 00:10:03.752
+00:09:57.598 --> 00:10:01.112
 But two decisions aren't the
 board's: letting a class of change
 
 159
-00:10:03.752 --> 00:10:07.549
+00:10:01.112 --> 00:10:04.909
 run without a person, and whether
 a change needs reauthorization.
 
 160
-00:10:07.549 --> 00:10:11.850
+00:10:04.909 --> 00:10:09.210
 Those are risk decisions, and risk
 belongs to the authorizing official.
 
 161
-00:10:11.850 --> 00:10:14.800
+00:10:09.210 --> 00:10:12.160
 The quietest way separation
 is lost is here.
 
 162
-00:10:14.800 --> 00:10:17.169
+00:10:12.160 --> 00:10:14.529
 An approval rule is just configuration,
 
 163
-00:10:17.169 --> 00:10:20.400
+00:10:14.529 --> 00:10:17.760
 and the team that runs the
 platform can usually edit it.
 
 164
-00:10:20.400 --> 00:10:24.137
+00:10:17.760 --> 00:10:21.497
 So the decision for the board:
 any change to approval rules,
 
 165
-00:10:24.137 --> 00:10:27.875
+00:10:21.497 --> 00:10:25.235
 routing or integrations is a
 normal change it authorizes.
 
 166
-00:10:27.875 --> 00:10:30.337
+00:10:25.235 --> 00:10:27.697
 Nobody changes the gate they pass through.
 
 167
-00:10:30.337 --> 00:10:33.550
+00:10:27.697 --> 00:10:30.910
 Next, proving it to an
 authorizing official.
 
 168
-00:10:37.300 --> 00:10:39.688
+00:10:34.660 --> 00:10:37.048
 A closed ticket proves
 someone did some work.
 
 169
-00:10:39.688 --> 00:10:42.165
+00:10:37.048 --> 00:10:39.525
 An assessed control proves the work held,
 
 170
-00:10:42.165 --> 00:10:45.663
+00:10:39.525 --> 00:10:43.023
 and only that belongs in front
 of an authorizing official.
 
 171
-00:10:45.663 --> 00:10:50.500
+00:10:43.023 --> 00:10:47.860
 The program's rule: if a system can
 observe a control, a system proves it.
 
 172
-00:10:50.500 --> 00:10:54.622
+00:10:47.860 --> 00:10:51.982
 People sign only for what no system
 can see, like a policy approval
 
 173
-00:10:54.622 --> 00:10:58.438
+00:10:51.982 --> 00:10:55.798
 or a physical inspection, and
 the package says which is which.
 
 174
-00:10:58.438 --> 00:11:02.245
+00:10:55.798 --> 00:10:59.605
 Day-two work feeds a loop:
 map each control to its tests,
 
 175
-00:11:02.245 --> 00:11:07.263
+00:10:59.605 --> 00:11:04.623
 test on a schedule, and turn every gap
 into a tracked plan-of-action item.
 
 176
-00:11:07.263 --> 00:11:12.110
+00:11:04.623 --> 00:11:09.470
 The decision for the system owner: close
 those items only on a passing re-test,
 
 177
-00:11:12.110 --> 00:11:16.112
+00:11:09.470 --> 00:11:13.472
 and escalate a slipped milestone
 instead of quietly moving it.
 
 178
-00:11:16.112 --> 00:11:18.110
+00:11:13.472 --> 00:11:15.470
 Next, build or buy.
 
 179
-00:11:21.860 --> 00:11:26.635
+00:11:19.220 --> 00:11:23.995
 Before anyone builds a compliance application,
 know what your platform already does.
 
 180
-00:11:26.635 --> 00:11:30.587
+00:11:23.995 --> 00:11:27.947
 ServiceNow's own applications
 already schedule control tests,
 
 181
-00:11:30.587 --> 00:11:35.209
+00:11:27.947 --> 00:11:32.569
 walk the federal risk framework, show
 every plan-of-action item in one place,
 
 182
-00:11:35.209 --> 00:11:39.310
+00:11:32.569 --> 00:11:36.670
 and import and export the
 machine-readable formats assessors use.
 
 183
-00:11:39.310 --> 00:11:44.404
+00:11:36.670 --> 00:11:41.764
 Some are separate subscriptions, and
 some don't reach every government cloud;
 
 184
-00:11:44.404 --> 00:11:46.872
+00:11:41.764 --> 00:11:44.232
 these are October 2026 observations.
 
 185
-00:11:46.872 --> 00:11:50.300
+00:11:44.232 --> 00:11:47.660
 What they don't do out of the
 box is specific to this design:
 
 186
-00:11:50.300 --> 00:11:55.188
+00:11:47.660 --> 00:11:52.548
 tie every finding to the authoritative
 asset, refuse to close work without proof,
 
 187
-00:11:55.188 --> 00:11:58.397
+00:11:52.548 --> 00:11:55.757
 and keep the control list in
 step with the agency's map.
 
 188
-00:11:58.397 --> 00:12:00.066
+00:11:55.757 --> 00:11:57.426
 The decision for the CIO:
 
 189
-00:12:00.066 --> 00:12:04.072
+00:11:57.426 --> 00:12:01.432
 configure the native apps first,
 and build only those gaps.
 
 190
-00:12:04.072 --> 00:12:07.010
+00:12:01.432 --> 00:12:04.370
 Next, checking the automation itself.
 
 191
-00:12:10.760 --> 00:12:14.779
+00:12:08.120 --> 00:12:12.139
 The most dangerous failure in
 automated operations is a silent one:
 
 192
-00:12:14.779 --> 00:12:19.373
+00:12:12.139 --> 00:12:16.733
 a log source that stops sending, or a
 detection that quietly stopped matching.
 
 193
-00:12:19.373 --> 00:12:22.410
+00:12:16.733 --> 00:12:19.770
 It carries false confidence
 into an authorization.
 
 194
-00:12:22.410 --> 00:12:25.173
+00:12:19.770 --> 00:12:22.533
 So the runbook checks
 the automation itself.
 
 195
-00:12:25.173 --> 00:12:30.178
+00:12:22.533 --> 00:12:27.538
 Every day, a completeness check confirms
 each log source is still sending,
 
 196
-00:12:30.178 --> 00:12:32.886
+00:12:27.538 --> 00:12:30.246
 and a dark source is treated as an outage.
 
 197
-00:12:32.886 --> 00:12:37.236
+00:12:30.246 --> 00:12:34.596
 Every week, harmless test events
 confirm the detections still fire,
 
 198
-00:12:37.236 --> 00:12:40.110
+00:12:34.596 --> 00:12:37.470
 and every hand-closed
 task gets a second look.
 
 199
-00:12:40.110 --> 00:12:43.810
+00:12:37.470 --> 00:12:41.170
 And a check that stops running
 looks exactly like one that passes.
 
 200
-00:12:43.810 --> 00:12:48.972
+00:12:41.170 --> 00:12:46.332
 The decision for the ISSO: confirm
 each month that every check ran.
 
 201
-00:12:48.972 --> 00:12:51.430
+00:12:46.332 --> 00:12:48.790
 Now, the decisions together.
 
 202
-00:12:55.180 --> 00:12:59.167
+00:12:52.540 --> 00:12:56.527
 So, the decisions together, and
 none of them is a procurement.
 
 203
-00:12:59.167 --> 00:13:03.500
+00:12:56.527 --> 00:13:00.860
 The CIO closes waves only after
 the everyday tasks run cleanly,
 
 204
-00:13:03.500 --> 00:13:07.750
+00:13:00.860 --> 00:13:05.110
 funds the operating layer, holds
 the platform to its contract,
 
 205
-00:13:07.750 --> 00:13:12.417
+00:13:05.110 --> 00:13:09.777
 gives every artifact an owner, and
 staffs the desk from its measures.
 
 206
-00:13:12.417 --> 00:13:16.843
+00:13:09.777 --> 00:13:14.203
 The CISO owns the verification ladder
 and keeps automation read-only.
 
 207
-00:13:16.843 --> 00:13:19.861
+00:13:14.203 --> 00:13:17.221
 The identity governance
 officer reviews the desk's
 
 208
-00:13:19.861 --> 00:13:23.442
+00:13:17.221 --> 00:13:20.802
 privileges and records a verdict
 before any app is connected.
 
 209
-00:13:23.442 --> 00:13:29.117
+00:13:20.802 --> 00:13:26.477
 System owners decide unknown assets and
 close plan-of-action items only on re-test.
 
 210
-00:13:29.117 --> 00:13:31.617
+00:13:26.477 --> 00:13:28.977
 The change board guards
 the approval rules.
 
 211
-00:13:31.617 --> 00:13:34.206
+00:13:28.977 --> 00:13:31.566
 The next step is free: run one reset,
 
 212
-00:13:34.206 --> 00:13:38.367
+00:13:31.566 --> 00:13:35.727
 one joiner and one leaver,
 and see what the record shows.
 
 213
-00:13:38.367 --> 00:13:40.717
+00:13:35.727 --> 00:13:38.077
 Make the governed path the easy path.
 
 214
-00:13:40.717 --> 00:13:41.550
+00:13:38.077 --> 00:13:38.910
 Thank you.

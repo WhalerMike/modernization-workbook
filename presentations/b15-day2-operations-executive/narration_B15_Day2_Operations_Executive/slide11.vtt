@@ -1,58 +1,58 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.150
+00:00:00.100 --> 00:00:05.010
 Control automation runs one loop everywhere:
 test the setting, spot the drift,
 
 2
-00:00:05.150 --> 00:00:09.055
+00:00:05.010 --> 00:00:08.770
 raise a task against the asset,
 fix it on the native platform,
 
 3
-00:00:09.055 --> 00:00:12.163
+00:00:08.770 --> 00:00:11.762
 and close it only when a
 re-test confirms the fix.
 
 4
-00:00:12.163 --> 00:00:16.828
+00:00:11.762 --> 00:00:15.904
 The cloud tools already test most
 settings; your job is to own the result,
 
 5
-00:00:16.828 --> 00:00:20.387
+00:00:15.904 --> 00:00:19.101
 and the coordination platform
 reads but never writes.
 
 6
-00:00:20.387 --> 00:00:22.849
+00:00:19.101 --> 00:00:21.500
 The platforms differ in ways that matter.
 
 7
-00:00:22.849 --> 00:00:27.325
+00:00:21.500 --> 00:00:25.610
 Some integrations need extra plans
 or reach only part of the estate,
 
 8
-00:00:27.325 --> 00:00:30.682
+00:00:25.610 --> 00:00:28.692
 one AWS compliance service
 is in maintenance mode,
 
 9
-00:00:30.682 --> 00:00:35.237
+00:00:28.692 --> 00:00:32.875
 and on your own VMware estate the
 evidence is entirely yours to build.
 
 10
-00:00:35.237 --> 00:00:39.466
+00:00:32.875 --> 00:00:36.884
 The decision for the CISO: keep
 the platform's identity read-only,
 
 11
-00:00:39.466 --> 00:00:41.737
+00:00:36.884 --> 00:00:39.037
 with every automated fix approved.
 
 12
-00:00:41.737 --> 00:00:43.237
+00:00:39.037 --> 00:00:40.560
 Next, who runs it.
