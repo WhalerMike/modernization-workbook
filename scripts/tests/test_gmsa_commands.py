@@ -1,11 +1,11 @@
-"""Every gMSA create command a page shows follows the managed service account standard.
+"""Every gMSA create command a page shows matches the workbook's recommended managed service account standard.
 
-The standard's settings (docs/books/guides/msa-request-pack.md#msa-standard-settings) say a gMSA is
-created in a named OU, with AES256 only, a 30-day password interval stated at creation, and a
+The standard's settings (docs/books/guides/msa-request-pack.md#msa-standard-settings) recommend that a
+gMSA be created in a named OU, with AES256 only, a 30-day password interval stated at creation, and a
 retriever group. Pages show the create command in many places (the standard, the service accounts
 guide, the learning path's labs, the kits' deploy pages, the vendor setup guide), each with its own
 account names. This test reads every PowerShell block on every page and fails on a gMSA create that
-leaves one of those settings out, so a copy can't drift from the standard.
+leaves one of those settings out, so a copy can't drift from the recommendation.
 
     python -m unittest discover -s scripts/tests -v
 """
@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 FENCE = re.compile(r"^( *)```powershell\n(.*?)^\1```", re.S | re.M)
-# A setting the standard requires, and how a create command shows it.
+# A setting the recommended standard names, and how a create command shows it.
 REQUIRED = {
     "-Path (the standard's OU)": re.compile(r"\s-Path\s"),
     "-KerberosEncryptionType AES256": re.compile(r"\s-KerberosEncryptionType\s+AES256\b"),
