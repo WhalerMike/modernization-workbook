@@ -369,3 +369,7 @@ Mike chose "Rename to gmsa-fmphelpdsk (Recommended)" on November 29, 2026 (WD-18
 | # | Change | Where | Verdict | Source |
 |---|---|---|---|---|
 | J-58 | The help desk request pipeline's gMSA and group are `gmsa-fmphelpdsk` and `DL-gMSA-fmphelpdsk-Hosts` in step 5's move and read-back | Set it up once, step 5 | design guidance (WD-189) | decision register |
+
+## Revision 2026-11-30 — the standard moves to its own page
+
+Mike approved the gMSA documentation audit's recommendations on November 30, 2026 ("Proceed with all your recommendations"). The managed service account standard (who does what, CyberArk hand-offs, the settings, enforcement, set it up once, the steps S1 to S12 and a new gMSA for a new workload) moved, word for word, to [The Managed Service Account Standard](../msa-request-pack.md#msa-standard), the widened request pack page, with the same anchors and footnotes. The claims in this log for those sections keep their numbers and verdicts and now describe text on that page. This guide keeps a short section that links each part, and every link in the workbook to `service-account-migration.md#msa-standard…` now points at the new page. The opening's "Which guide?" and "In this guide" boxes became one box, and the placeholder table moved, grouped by migration, to a Placeholders section at the end. No fact changed; footnotes the guide no longer uses were removed from it, and the same footnotes are on the new page.

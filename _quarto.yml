@@ -206,7 +206,7 @@ website:
           - href: docs/books/guides/non-person-identity-zero-trust-sase.md
             text: "Guide: Non-Person Identity — Zero Trust, SASE and Other Clouds"
           - href: docs/books/guides/msa-request-pack.md
-            text: "Guide: Non-Person Identity — Requesting a Managed Service Account"
+            text: "Guide: Non-Person Identity — The Managed Service Account Standard"
           - href: docs/books/guides/privileged-access-implementation.md
             text: "Guide: Privileged Access Implementation"
           - href: docs/books/guides/provider-notices-implementation.md

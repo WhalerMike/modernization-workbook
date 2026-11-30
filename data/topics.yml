@@ -65,13 +65,14 @@ topics:
           pages:
             - page: docs/training/non-person-identity/15-your-first-gmsa.md
               note: Start here. The one-time forest setup and a first gMSA, with a lab on fixtures and one on a test domain.
-            - page: docs/books/guides/service-account-migration.md#msa-standard-setup
-              label: "Service accounts guide: set it up once"
+            - page: docs/books/guides/msa-request-pack.md#msa-standard-setup
+              label: "The standard: set it up once"
               note: The same one-time setup as the reference, with each command's source.
-            - page: docs/books/guides/service-account-migration.md#msa-standard-new-gmsa
-              label: "Service accounts guide: a new gMSA for a new workload"
+            - page: docs/books/guides/msa-request-pack.md#msa-standard-new-gmsa
+              label: "The standard: a new gMSA for a new workload"
               note: A gMSA for a workload that replaces no account.
-            - page: docs/books/guides/msa-request-pack.md
+            - page: docs/books/guides/msa-request-pack.md#fill-in-and-check-a-request
+              label: "The standard: fill in and check a request"
               note: The request form and the checker to run before you submit it.
         - title: Move an existing service account to a gMSA or dMSA
           intro: For a user account used as a service, or an sMSA, that a workload already runs as.
@@ -93,11 +94,9 @@ topics:
           pages:
             - page: docs/training/non-person-identity/13-the-managed-service-account-standard.md
               note: Start here. Who does what, the settings, and the steps from request to retirement.
-            - page: docs/books/guides/service-account-migration.md#msa-standard
-              label: "Service accounts guide: the managed service account standard"
-              note: The standard in full, with its settings and how SailPoint and ServiceNow enforce it.
-            - page: docs/books/guides/msa-request-pack.md
-              note: The forms, the checker, the tags and the names.
+            - page: docs/books/guides/msa-request-pack.md#msa-standard
+              label: "The Managed Service Account Standard"
+              note: The standard in full, with the rules in force in one table, how SailPoint and ServiceNow enforce them, and the request forms.
             - page: docs/project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md
               note: The kit's code that runs the standard's checks, for developers.
             - page: docs/books/guides/snow-sailpoint-vendor-setup.md#part-d
@@ -132,7 +131,7 @@ topics:
         - page: docs/books/guides/non-person-identity-zero-trust-sase.md
           note: What keeping a service account costs in Zero Trust and SASE terms, against moving the workload to a Microsoft Entra workload identity, including AWS GovCloud (US) and Oracle Cloud.
         - page: docs/books/guides/msa-request-pack.md
-          note: The forms, CSV template and checker for requesting a gMSA or dMSA, and the tags every account carries for its move to Entra.
+          note: The standard every gMSA and dMSA follows from request to retirement, with the rules in force in one table, and the forms, CSV template and checker for requesting one.
       evidence:
         - page: docs/books/guides/non-person-identity-implementation.md#evidence
           note: The evidence each gate keeps for the ISSO.

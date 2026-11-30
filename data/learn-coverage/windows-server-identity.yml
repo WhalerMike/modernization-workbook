@@ -1708,6 +1708,7 @@ pages:
   - data/source-register.json
   - docs/books/b02-identity/08-assessing-the-forest.md
   - docs/books/b14-compliance/appendix-h-ad-forest-recovery.md
+  - docs/books/guides/msa-request-pack.md
   - docs/books/guides/non-person-identity-implementation.md
   - docs/books/guides/service-account-migration.md
   - docs/books/guides/snow-sailpoint-vendor-setup.md
@@ -1733,6 +1734,7 @@ pages:
   - docs/books/b02-identity/08-assessing-the-forest.md
   - docs/books/b06-data-platform/07-the-authentication-audit.md
   - docs/books/b06-data-platform/09-what-arc-provides-to-sql-server.md
+  - docs/books/guides/msa-request-pack.md
   - docs/books/guides/service-account-migration.md
   - docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md
   - docs/project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md
