@@ -186,12 +186,12 @@ A step that ends in `Out-String -Width 250` prints its table at full width, as s
    Expected output:
 
    ```text
-   Call               Method Permission                                                                                    Beta Verified
-   ----               ------ ----------                                                                                    ---- --------
-   filtering-profiles GET    NetworkAccess.Read.All                                                                        True     True
-   filtering-policies GET    NetworkAccess.Read.All                                                                        True     True
-   ca-policies        GET    Policy.Read.All                                                                              False     True
-   law-query          QUERY  Read access to the workspace; Log Analytics Reader is the program's choice (design guidance) False     True
+   Call               Method Permission                                                                                             Beta Verified
+   ----               ------ ----------                                                                                             ---- --------
+   filtering-profiles GET    NetworkAccess.Read.All                                                                                 True     True
+   filtering-policies GET    NetworkAccess.Read.All                                                                                 True     True
+   ca-policies        GET    Policy.Read.All                                                                                       False     True
+   law-query          QUERY  Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance) False     True
    ```
 
 2. **Read the GCC table's rows for Step 5.** Three features are previews with no stated GCC availability, each with an interim path:
@@ -244,7 +244,7 @@ A step that ends in `Out-String -Width 250` prints its table at full width, as s
    filtering-policies       GET     True  True      NetworkAccess.Read.All
    filtering-profiles       GET     True  True      NetworkAccess.Read.All
    forwarding-profiles      GET     True  True      NetworkAccess.Read.All
-   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the program's choice (design guidance)
+   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance)
    licenses                 GET     False True      LicenseAssignment.Read.All
    named-locations          GET     True  True      Policy.Read.All
    private-apps             GET     True  False     Application.Read.All
@@ -360,7 +360,7 @@ A step that ends in `Out-String -Width 250` prints its table at full width, as s
    filtering-policies       GET     True  True      NetworkAccess.Read.All
    filtering-profiles       GET     True  True      NetworkAccess.Read.All
    forwarding-profiles      GET     True  True      NetworkAccess.Read.All
-   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the program's choice (design guidance)
+   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance)
    licenses                 GET     False True      LicenseAssignment.Read.All
    named-locations          GET     True  True      Policy.Read.All
    private-apps             GET     True  False     Application.Read.All

@@ -69,7 +69,7 @@ The target estate is a civilian agency at FedRAMP Moderate in Microsoft 365 GCC 
 
 Chapter 09 is built differently: it is a runbook, not a gate, so it has no labs. It takes the kit to a live test tenant and then production, every step a command block, with fixture-mode output shown and the live results written as expectations.
 
-*Design guidance* in this workbook is marked as such: it is the program's position, not Microsoft's. Where Learn didn't settle a fact, the chapter says *not yet specified* and the [research gaps](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/project-plans/developer-workbooks/defender-xdr/_verification/research-gaps.md) list it.
+*Design guidance* in this workbook is marked as such: it is the workbook's recommendation, which the agency adopts or changes, not Microsoft's. Where Learn didn't settle a fact, the chapter says *not yet specified* and the [research gaps](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/project-plans/developer-workbooks/defender-xdr/_verification/research-gaps.md) list it.
 
 ## Where to start
 

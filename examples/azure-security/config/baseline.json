@@ -1,5 +1,5 @@
 {
-  "_comment": "The posture the checks compare against. Every value is the program's position (design guidance) unless the note says Learn; change it in a reviewed pull request, and record why. The settings file (one per environment) holds the estate's own IDs.",
+  "_comment": "The posture the checks compare against. Every value is the workbook's recommendation (design guidance) unless the note says Learn, and the agency adopts or changes it; change it in a reviewed pull request, and record why. The settings file (one per environment) holds the estate's own IDs.",
   "version": 1,
   "platformTypes": ["microsoft.network/azurefirewalls", "microsoft.network/applicationgateways", "microsoft.cdn/profiles", "microsoft.keyvault/vaults", "microsoft.network/publicipaddresses"],
   "requiredDefenderPlans": ["CloudPosture", "KeyVaults", "Arm"],

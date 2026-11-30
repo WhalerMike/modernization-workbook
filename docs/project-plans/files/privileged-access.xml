@@ -465,7 +465,7 @@ Source: ../books/b00-orientation/06-the-project-portfolio.md#privileged-access-a
       <Milestone>1</Milestone>
       <Contact>CISO</Contact>
       <Notes>Owner or approver: CISO
-Options: Monthly for Tier 0 and quarterly for every other privileged role (the program's design); another organization-defined frequency, which AC-6(7) leaves to the agency
+Options: Monthly for Tier 0 and quarterly for every other privileged role (the workbook's recommendation); another organization-defined frequency, which AC-6(7) leaves to the agency
 If decided late: Reviews can't be scheduled, and the pilot gate's first-review criterion fails
 Source: ../books/b04-access/08-pim-self-request-with-approval.md#step-8-access-reviews-of-eligibility</Notes>
       <PredecessorLink>

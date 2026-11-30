@@ -71,7 +71,7 @@ How they connect: the book chapters set what the loop must prove. The example gu
 | Dangers | What breaks in production, and the guard the code has for it |
 | Checklist | What a reviewer checks before the code ships |
 
-*Design guidance* marks the program's own positions; *(inference)* marks a mapping the vendor doesn't state. Where a vendor's documentation doesn't settle a point, the chapter says so under "What couldn't be verified" and the kit's README keeps it on the verify list.
+*Design guidance* marks the workbook's own recommendations, which the agency adopts or changes; *(inference)* marks a mapping the vendor doesn't state. Where a vendor's documentation doesn't settle a point, the chapter says so under "What couldn't be verified" and the kit's README keeps it on the verify list.
 
 ## Chapters {#chapters-table}
 

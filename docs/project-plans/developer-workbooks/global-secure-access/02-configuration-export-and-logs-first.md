@@ -224,7 +224,7 @@ A step that ends in `Out-String -Width 250` prints its table at full width, as s
    filtering-policies       GET     True  True      NetworkAccess.Read.All
    filtering-profiles       GET     True  True      NetworkAccess.Read.All
    forwarding-profiles      GET     True  True      NetworkAccess.Read.All
-   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the program's choice (design guidance)
+   law-query                QUERY   False True      Read access to the workspace; Log Analytics Reader is the workbook's recommendation (design guidance)
    licenses                 GET     False True      LicenseAssignment.Read.All
    named-locations          GET     True  True      Policy.Read.All
    private-apps             GET     True  False     Application.Read.All

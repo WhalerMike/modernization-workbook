@@ -75,7 +75,7 @@ Each decision is a zero-duration milestone in the network. *Decide by* is its la
 | D-A4 | Write path for access as code | Identity engineering | A1.6 | end of wk 10 | 27 d | Microsoft365DSC for every object class (the program's reference); Terraform azuread for the classes it covers, with Graph PowerShell for PIM role settings, access reviews and Lifecycle Workflows | Role settings can't be held as code, and the drift baseline waits |
 | D-A5 | First role class under just-in-time elevation | CISO | A2.1 | end of wk 11 | 47 d | Tier 0 control-plane roles; Tier 1 management-plane roles | The pilot has no scope, and the program's Phase 2 PIM milestone waits |
 | D-A7 | PAW enforcement for the administrator persona | CISO | A2.6 | end of wk 14 | 12 d | Enforce CA004 and CA025 for every administrator; enforce with a time-bound exclusion group for administrators whose PAW isn't issued; keep report-only and fix the causes first | Privileged roles stay usable from any device, and the pilot gate waits |
-| D-A6 | Access review cadence for privileged roles | CISO | A2.7 | end of wk 14 | 62 d | Monthly for Tier 0 and quarterly for every other privileged role (the program's design); another organization-defined frequency, which AC-6(7) leaves to the agency | Reviews can't be scheduled, and the pilot gate's first-review criterion fails |
+| D-A6 | Access review cadence for privileged roles | CISO | A2.7 | end of wk 14 | 62 d | Monthly for Tier 0 and quarterly for every other privileged role (the workbook's recommendation); another organization-defined frequency, which AC-6(7) leaves to the agency | Reviews can't be scheduled, and the pilot gate's first-review criterion fails |
 
 : Decision points, by decide-by date {.striped .hover}
 
@@ -218,7 +218,7 @@ Who owns what in this plan. Each row has one owner; consulted and informed parti
 
 - Every user with an eligible or time-bound assignment, every approver and every reviewer is licensed for Microsoft Entra ID P2 or Entra ID Governance ([Chapter 08](../books/b04-access/08-pim-self-request-with-approval.md#prerequisites)).
 - Privileged access workstations are built by the endpoint project as Tier 0 devices with their own compliance policy ([Book 05, Chapter 08](../books/b05-devices/08-gpo-to-intune-policy-migration.md#cp-002-tier-0-privileged-access-workstation-strict)) and labeled through the device role attribute.
-- The tier boundaries are the program's design; the hour counts and review cadences are a starting posture the agency adapts ([Chapter 04](../books/b04-access/04-privileged-roles-and-tiers.md#the-programs-privilege-tiers)).
+- The tier boundaries are the workbook's recommended design; the hour counts and review cadences are a starting posture the agency adapts ([Chapter 04](../books/b04-access/04-privileged-roles-and-tiers.md#the-programs-privilege-tiers)).
 - Two standing exceptions remain by design: the emergency access accounts and service principals that can't perform an activation ([Chapter 08](../books/b04-access/08-pim-self-request-with-approval.md#step-5-convert-standing-assignments-to-eligible)).
 - Durations are illustrative. Replace them with the agency's own estimates once the role inventory is in.
 

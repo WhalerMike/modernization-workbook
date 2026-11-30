@@ -34,7 +34,7 @@ critical_path_note: |
 assumptions:
   - "Every user with an eligible or time-bound assignment, every approver and every reviewer is licensed for Microsoft Entra ID P2 or Entra ID Governance ([Chapter 08](../books/b04-access/08-pim-self-request-with-approval.md#prerequisites))."
   - "Privileged access workstations are built by the endpoint project as Tier 0 devices with their own compliance policy ([Book 05, Chapter 08](../books/b05-devices/08-gpo-to-intune-policy-migration.md#cp-002-tier-0-privileged-access-workstation-strict)) and labeled through the device role attribute."
-  - "The tier boundaries are the program's design; the hour counts and review cadences are a starting posture the agency adapts ([Chapter 04](../books/b04-access/04-privileged-roles-and-tiers.md#the-programs-privilege-tiers))."
+  - "The tier boundaries are the workbook's recommended design; the hour counts and review cadences are a starting posture the agency adapts ([Chapter 04](../books/b04-access/04-privileged-roles-and-tiers.md#the-programs-privilege-tiers))."
   - "Two standing exceptions remain by design: the emergency access accounts and service principals that can't perform an activation ([Chapter 08](../books/b04-access/08-pim-self-request-with-approval.md#step-5-convert-standing-assignments-to-eligible))."
   - "Durations are illustrative. Replace them with the agency's own estimates once the role inventory is in."
 
@@ -100,7 +100,7 @@ tasks:
      late: "The pilot has no scope, and the program's Phase 2 PIM milestone waits",
      source: "../books/b00-orientation/06-the-project-portfolio.md#privileged-access-administrative-identity"}
   - {id: D-A6, kind: decision, phase: 1, name: "Access review cadence for privileged roles", after: [D-A1], owner: "CISO",
-     options: "Monthly for Tier 0 and quarterly for every other privileged role (the program's design); another organization-defined frequency, which AC-6(7) leaves to the agency",
+     options: "Monthly for Tier 0 and quarterly for every other privileged role (the workbook's recommendation); another organization-defined frequency, which AC-6(7) leaves to the agency",
      late: "Reviews can't be scheduled, and the pilot gate's first-review criterion fails",
      source: "../books/b04-access/08-pim-self-request-with-approval.md#step-8-access-reviews-of-eligibility"}
   - {id: A1.6, phase: 1, name: "Role settings for every tier written as code from Appendix B and reviewed", dur: 8, after: [D-A4, A1.4, A1.5], owner: "Identity engineering",

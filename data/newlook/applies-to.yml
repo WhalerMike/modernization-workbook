@@ -6,11 +6,11 @@
 default: "Microsoft 365 GCC (Moderate) with commercial Azure"
 
 prefixes:
-  # Book 15, Chapter 09: AWS and VMware. The program's AWS estate runs in AWS
-  # GovCloud (US); the Amazon Connect contact center stays in AWS commercial
-  # Regions (decision WD-157).
+  # Book 15, Chapter 09: AWS and VMware. The workbook's reference AWS estate runs
+  # in AWS GovCloud (US); the Amazon Connect contact center stays in AWS
+  # commercial Regions (the workbook's recommendation, WD-157).
   docs/books/b15-day2-operations/09-control-automation-aws-and-vmware.md: "AWS GovCloud (US), with the Amazon Connect contact center in AWS commercial Regions (WD-157); VMware; beside Microsoft 365 GCC (Moderate) with commercial Azure"
-  # Provider notices: one reader for every provider the program uses.
+  # Provider notices: one reader for every provider in the workbook's reference estate.
   docs/books/b15-day2-operations/14-provider-notices.md: "Microsoft 365 GCC (Moderate), commercial Azure, Oracle Cloud Infrastructure, AWS GovCloud (US) and Google Cloud"
   docs/books/guides/provider-notices-implementation.md: "Microsoft 365 GCC (Moderate), commercial Azure, Oracle Cloud Infrastructure, AWS GovCloud (US) and Google Cloud"
   docs/project-plans/developer-workbooks/provider-notices/: "Microsoft 365 GCC (Moderate), commercial Azure, Oracle Cloud Infrastructure, AWS GovCloud (US) and Google Cloud"

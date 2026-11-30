@@ -52,9 +52,10 @@ def doc_blocks() -> list[tuple]:
     b += [("h1", "1. Summary")] + [("p", p) for p in C.SUMMARY]
     b += [("h2", "Decisions requested"), ("table", ["Of", "Decision"], [list(r) for r in C.DECISIONS_REQUESTED])]
     b += [("h1", "2. The problem"), ("table", ["Problem", "What it means"], [list(r) for r in C.PROBLEM])]
-    b += [("h1", "3. The decided design"),
-          ("p", "Every row is a settled decision in the program's decision register [18]; the choice is shortened, not changed. WD-175's tags stand, except where they live in Entra, which WD-176 set."),
-          ("table", ["Decision", "Topic", "The choice, in short"], [list(r) for r in C.DECISIONS])]
+    b += [("h1", "3. The recommended design"),
+          ("p", "Every row is the workbook's recommendation in its decision register [18], shortened, not changed; the register gives each one's reasons and the options it weighed. "
+                "<agency> confirms or changes each row; the decisions requested above are the agency's own. WD-175's tags stand, except where they live in Entra, which WD-176 covers."),
+          ("table", ["Register entry", "Topic", "The recommendation, in short"], [list(r) for r in C.DECISIONS])]
     b += [("h1", "4. How a request flows"),
           ("p", "From the agency's system access management tool to SailPoint's certification, with no person writing to Active Directory for a gMSA [16]:")]
     b += [("bullets", [f"{s}: {t}" for s, t in C.FLOW])]
