@@ -357,925 +357,925 @@ edit them in AD or HR, not in Entra ID.
 Now the attributes themselves.
 
 76
-00:05:03.370 --> 00:05:07.616
+00:05:03.420 --> 00:05:07.407
 These are the attributes your team
 already knows, and what each becomes.
 
 77
-00:05:07.616 --> 00:05:10.975
+00:05:07.407 --> 00:05:10.708
 distinguishedName comes across,
 but never use it for policy,
 
 78
-00:05:10.975 --> 00:05:13.196
+00:05:10.708 --> 00:05:12.919
 because it's the placement we're leaving.
 
 79
-00:05:13.196 --> 00:05:15.795
+00:05:12.919 --> 00:05:15.494
 Rules can't read manager or employeeType,
 
 80
-00:05:15.795 --> 00:05:18.545
-which is why the program
-keeps coded copies.
+00:05:15.494 --> 00:05:18.295
+which is why the schema
+carries coded copies.
 
 81
-00:05:18.545 --> 00:05:23.536
+00:05:18.295 --> 00:05:22.920
 The disabled bit becomes accountEnabled,
 and every access rule should require it.
 
 82
-00:05:23.536 --> 00:05:28.190
+00:05:22.920 --> 00:05:27.488
 And two have no attribute at all:
 Kerberos service principal names stay
 
 83
-00:05:28.190 --> 00:05:32.840
+00:05:27.488 --> 00:05:32.057
 in AD until the workloads move, and
 admin count gives way to roles and PIM.
 
 84
-00:05:32.840 --> 00:05:34.750
+00:05:32.057 --> 00:05:34.100
 So where do the values live?
 
 85
-00:05:38.500 --> 00:05:41.695
+00:05:37.850 --> 00:05:41.045
 This is the store table, and
 both parts point back to it.
 
 86
-00:05:41.695 --> 00:05:45.836
+00:05:41.045 --> 00:05:45.186
 There are eight places an attribute can
 live, in the order to reach for them.
 
 87
-00:05:45.836 --> 00:05:47.508
+00:05:45.186 --> 00:05:46.858
 Native properties first.
 
 88
-00:05:47.508 --> 00:05:53.132
+00:05:46.858 --> 00:05:52.482
 Then extension attributes one to fifteen,
 which rules can read but anyone can see.
 
 89
-00:05:53.132 --> 00:05:55.908
+00:05:52.482 --> 00:05:55.258
 Directory extensions when
 you need more slots.
 
 90
-00:05:55.908 --> 00:06:00.720
+00:05:55.258 --> 00:06:00.070
 Custom security attributes for sensitive
 values that dynamic rules can't read.
 
 91
-00:06:00.720 --> 00:06:06.742
+00:06:00.070 --> 00:06:06.092
 Then device properties, Azure tags, and
 certificate user I Ds, the PIV binding.
 
 92
-00:06:06.742 --> 00:06:08.786
+00:06:06.092 --> 00:06:08.136
 Pick the store by who has to read it.
 
 93
-00:06:08.786 --> 00:06:10.310
+00:06:08.136 --> 00:06:09.660
 Now, the path.
 
 94
-00:06:14.060 --> 00:06:18.448
+00:06:13.410 --> 00:06:17.798
 Here's the whole path on one page,
 laid out this way for accountability.
 
 95
-00:06:18.448 --> 00:06:21.986
+00:06:17.798 --> 00:06:21.336
 Nine stages, from reading
 the tree to correcting drift.
 
 96
-00:06:21.986 --> 00:06:25.813
+00:06:21.336 --> 00:06:25.163
 Every stage has exactly one
 decider, taken from the books'
 
 97
-00:06:25.813 --> 00:06:29.722
+00:06:25.163 --> 00:06:29.072
 two responsibility matrices,
 and a gate that says it's done.
 
 98
-00:06:29.722 --> 00:06:34.316
+00:06:29.072 --> 00:06:33.666
 Identity engineering owns most of
 the plumbing, application owners own
 
 99
-00:06:34.316 --> 00:06:38.985
+00:06:33.666 --> 00:06:38.335
 their access rules, and the CISO owns
 the controls and the drift findings.
 
 100
-00:06:38.985 --> 00:06:40.539
+00:06:38.335 --> 00:06:39.889
 And the gates are the point:
 
 101
-00:06:40.539 --> 00:06:43.860
+00:06:39.889 --> 00:06:43.210
 nothing grants production
 access until it's been proved.
 
 102
-00:06:43.860 --> 00:06:45.820
+00:06:43.210 --> 00:06:45.170
 Stage zero first.
 
 103
-00:06:49.570 --> 00:06:53.340
+00:06:48.920 --> 00:06:52.690
 Stage zero matters because the
 target has to reproduce intent,
 
 104
-00:06:53.340 --> 00:06:56.820
+00:06:52.690 --> 00:06:56.170
 not structure, and you can't
 reproduce what you haven't read.
 
 105
-00:06:56.820 --> 00:06:58.558
+00:06:56.170 --> 00:06:57.908
 It's entirely read-only.
 
 106
-00:06:58.558 --> 00:07:01.765
+00:06:57.908 --> 00:07:01.115
 Capture each O U's placement,
 its Group Policy links,
 
 107
-00:07:01.765 --> 00:07:05.507
+00:07:01.115 --> 00:07:04.857
 and especially the permissions
 someone delegated by hand.
 
 108
-00:07:05.507 --> 00:07:10.202
+00:07:04.857 --> 00:07:09.552
 Then decide every group's fate, and
 split the Group Policy settings by track:
 
 109
-00:07:10.202 --> 00:07:14.820
+00:07:09.552 --> 00:07:14.170
 user settings go with people, computer
 settings with devices and servers.
 
 110
-00:07:14.820 --> 00:07:19.363
+00:07:14.170 --> 00:07:18.713
 Two traps: a policy linked at a site
 looks unlinked if you only search O U's,
 
 111
-00:07:19.363 --> 00:07:22.982
+00:07:18.713 --> 00:07:22.332
 and the protected-account
 marker overstates privilege.
 
 112
-00:07:22.982 --> 00:07:24.740
+00:07:22.332 --> 00:07:24.090
 Now the attributes.
 
 113
-00:07:28.490 --> 00:07:33.578
+00:07:27.840 --> 00:07:32.928
 Module 2 is the HR track: sourcing
 and proving the attributes of people.
 
 114
-00:07:33.578 --> 00:07:37.456
+00:07:32.928 --> 00:07:36.806
 Every mechanism later in this
 session reads these values,
 
 115
-00:07:37.456 --> 00:07:40.365
+00:07:36.806 --> 00:07:39.715
 so this is where the
 migration is won or lost.
 
 116
-00:07:40.365 --> 00:07:45.315
+00:07:39.715 --> 00:07:44.665
 We'll cover who owns each fact,
 Federal HR 2.0 as the coming source,
 
 117
-00:07:45.315 --> 00:07:49.599
+00:07:44.665 --> 00:07:48.949
 how HR data reaches Entra ID,
 the facts HR doesn't supply,
 
 118
-00:07:49.599 --> 00:07:54.350
+00:07:48.949 --> 00:07:53.700
 the schema and its single
 writer, and then proof and sync.
 
 119
-00:07:58.100 --> 00:08:01.513
+00:07:57.450 --> 00:08:00.863
 This is the most important
 ownership decision in the program.
 
 120
-00:08:01.513 --> 00:08:04.525
+00:08:00.863 --> 00:08:03.875
 Each fact has exactly
 one authoritative system.
 
 121
-00:08:04.525 --> 00:08:07.475
+00:08:03.875 --> 00:08:06.825
 HR owns who a worker
 is and where they sit.
 
 122
-00:08:07.475 --> 00:08:10.160
+00:08:06.825 --> 00:08:09.510
 The identity platform
 owns how they prove it,
 
 123
-00:08:10.160 --> 00:08:12.700
+00:08:09.510 --> 00:08:12.050
 and whether a request
 is allowed right now.
 
 124
-00:08:12.700 --> 00:08:15.488
+00:08:12.050 --> 00:08:14.838
 The card system owns the PIV credential.
 
 125
-00:08:15.488 --> 00:08:17.183
+00:08:14.838 --> 00:08:16.533
 Everything else is a copy,
 
 126
-00:08:17.183 --> 00:08:21.138
+00:08:16.533 --> 00:08:20.488
 and corrections flow back to
 the source, never into the copy.
 
 127
-00:08:21.138 --> 00:08:23.512
+00:08:20.488 --> 00:08:22.862
 The other decision is the person key.
 
 128
-00:08:23.512 --> 00:08:28.620
+00:08:22.862 --> 00:08:27.970
 Make it a key the agency controls, with
 the HR system's own number mapped to it,
 
 129
-00:08:28.620 --> 00:08:32.162
+00:08:27.970 --> 00:08:31.512
 so changing HR systems
 doesn't break every identity.
 
 130
-00:08:32.162 --> 00:08:33.890
+00:08:31.512 --> 00:08:33.240
 And that change is coming.
 
 131
-00:08:37.640 --> 00:08:41.159
+00:08:36.990 --> 00:08:40.509
 Federal HR 2.0 matters
 because it's about to become
 
 132
-00:08:41.159 --> 00:08:44.677
+00:08:40.509 --> 00:08:44.027
 the source for most federal
 employee attributes.
 
 133
-00:08:44.677 --> 00:08:50.715
+00:08:44.027 --> 00:08:50.065
 O M B and O P M are consolidating core
 HR onto one government-wide platform.
 
 134
-00:08:50.715 --> 00:08:57.428
+00:08:50.065 --> 00:08:56.778
 The contract went to Oracle in June 2026,
 and most agencies move in fiscal 2027.
 
 135
-00:08:57.428 --> 00:08:59.902
+00:08:56.778 --> 00:08:59.252
 Confirm that schedule
 with the program office.
 
 136
-00:08:59.902 --> 00:09:02.163
+00:08:59.252 --> 00:09:01.513
 Here's the highpoint: nothing from O P M
 
 137
-00:09:02.163 --> 00:09:05.227
+00:09:01.513 --> 00:09:04.577
 specifies how that platform
 feeds your directory.
 
 138
-00:09:05.227 --> 00:09:07.515
+00:09:04.577 --> 00:09:06.865
 The Entra design is yours to make.
 
 139
-00:09:07.515 --> 00:09:10.865
+00:09:06.865 --> 00:09:10.215
 The book's advice is to put the
 identity feed in front of the
 
 140
-00:09:10.865 --> 00:09:14.920
+00:09:10.215 --> 00:09:14.270
 steering committee early, because
 that window closes at go-live.
 
 141
-00:09:18.670 --> 00:09:21.395
+00:09:18.020 --> 00:09:20.745
 So how does the record
 actually reach Entra ID?
 
 142
-00:09:21.395 --> 00:09:24.718
+00:09:20.745 --> 00:09:24.068
 Oracle's platform has no
 native Entra connector,
 
 143
-00:09:24.718 --> 00:09:27.957
+00:09:24.068 --> 00:09:27.307
 so the path is A P I-driven
 inbound provisioning.
 
 144
-00:09:27.957 --> 00:09:31.717
+00:09:27.307 --> 00:09:31.067
 Middleware in your own boundary
 validates each HR event,
 
 145
-00:09:31.717 --> 00:09:35.396
+00:09:31.067 --> 00:09:34.746
 records its provenance, and
 posts it to Microsoft Graph.
 
 146
-00:09:35.396 --> 00:09:37.595
+00:09:34.746 --> 00:09:36.945
 Then it lands in one of two places.
 
 147
-00:09:37.595 --> 00:09:40.304
+00:09:36.945 --> 00:09:39.654
 For most users today
 that's Active Directory,
 
 148
-00:09:40.304 --> 00:09:43.233
+00:09:39.654 --> 00:09:42.583
 which syncs up, and the
 Entra copies are read-only.
 
 149
-00:09:43.233 --> 00:09:46.383
+00:09:42.583 --> 00:09:45.733
 For cloud-managed users
 it's Entra ID directly.
 
 150
-00:09:46.383 --> 00:09:49.170
+00:09:45.733 --> 00:09:48.520
 The two converge population by population.
 
 151
-00:09:49.170 --> 00:09:51.847
+00:09:48.520 --> 00:09:51.197
 It's included with the P1 and P2 licenses,
 
 152
-00:09:51.847 --> 00:09:57.150
+00:09:51.197 --> 00:09:56.500
 and it's been generally available in
 the government cloud since June 2025.
 
 153
-00:10:00.900 --> 00:10:04.367
+00:10:00.250 --> 00:10:03.717
 HR supplies most of the
 person, but not everything,
 
 154
-00:10:04.367 --> 00:10:08.088
+00:10:03.717 --> 00:10:07.438
 and every gap needs a named
 writer or it becomes drift.
 
 155
-00:10:08.088 --> 00:10:13.315
+00:10:07.438 --> 00:10:12.665
 Contractors aren't in the HR system, so
 each of their facts gets its own authority,
 
 156
-00:10:13.315 --> 00:10:16.087
+00:10:12.665 --> 00:10:15.437
 like the contract record
 or the PIV system.
 
 157
-00:10:16.087 --> 00:10:20.663
+00:10:15.437 --> 00:10:20.013
 Device attributes come from device
 provisioning, never from the user's record.
 
 158
-00:10:20.663 --> 00:10:25.274
+00:10:20.013 --> 00:10:24.624
 And where someone signs in from is
 a sign-in signal, not an HR fact.
 
 159
-00:10:25.274 --> 00:10:28.992
+00:10:24.624 --> 00:10:28.342
 On the right is the design
 that survives the HR cutover:
 
 160
-00:10:28.992 --> 00:10:34.113
+00:10:28.342 --> 00:10:33.463
 an agency-owned key, standard data
 elements, and one door into the directory.
 
 161
-00:10:34.113 --> 00:10:37.770
+00:10:33.463 --> 00:10:37.120
 That makes the switch a source
 swap rather than a redesign.
 
 162
-00:10:41.520 --> 00:10:44.986
+00:10:40.870 --> 00:10:44.336
 The schema is where names,
 codes and slots get fixed,
 
 163
-00:10:44.986 --> 00:10:47.132
+00:10:44.336 --> 00:10:46.482
 and every rule will depend on it.
 
 164
-00:10:47.132 --> 00:10:51.917
+00:10:46.482 --> 00:10:51.267
 The chain on the left is the ownership
 model: the standard defines the code,
 
 165
-00:10:51.917 --> 00:10:56.232
+00:10:51.267 --> 00:10:55.582
 HR owns each person's value, and
 one provisioning service writes it.
 
 166
-00:10:56.232 --> 00:10:59.128
+00:10:55.582 --> 00:10:58.478
 Access targeting uses three coded slots:
 
 167
-00:10:59.128 --> 00:11:02.620
+00:10:58.478 --> 00:11:01.970
 organization, worker type
 and position category.
 
 168
-00:11:02.620 --> 00:11:06.798
+00:11:01.970 --> 00:11:06.148
 Some native fields, like hire
 date, are readable only in preview,
 
 169
-00:11:06.798 --> 00:11:09.208
+00:11:06.148 --> 00:11:08.558
 so they stay out of production rules.
 
 170
-00:11:09.208 --> 00:11:12.833
+00:11:08.558 --> 00:11:12.183
 The panel under the table is the
 rule that holds it all together.
 
 171
-00:11:12.833 --> 00:11:15.508
+00:11:12.183 --> 00:11:14.858
 The provisioning service
 is the only writer.
 
 172
-00:11:15.508 --> 00:11:20.820
+00:11:14.858 --> 00:11:20.170
 Remove the help desk and self-service
 paths, and treat any other write as drift.
 
 173
-00:11:24.570 --> 00:11:28.658
+00:11:23.920 --> 00:11:28.008
 Stage two is the one teams want to
 skip, and it's the one you can't.
 
 174
-00:11:28.658 --> 00:11:31.692
+00:11:28.008 --> 00:11:31.042
 Everything downstream trusts these values,
 
 175
-00:11:31.692 --> 00:11:36.121
+00:11:31.042 --> 00:11:35.471
 so a bad HR record becomes bad
 access faster than any ticket queue.
 
 176
-00:11:36.121 --> 00:11:39.476
+00:11:35.471 --> 00:11:38.826
 Baseline HR against reality,
 fix errors at the source,
 
 177
-00:11:39.476 --> 00:11:44.358
+00:11:38.826 --> 00:11:43.708
 and match every enabled account to a
 worker record before the first full sync,
 
 178
-00:11:44.358 --> 00:11:48.095
+00:11:43.708 --> 00:11:47.445
 because that match is what
 prevents duplicate identities.
 
 179
-00:11:48.095 --> 00:11:50.562
+00:11:47.445 --> 00:11:49.912
 The threshold is the agency's own call;
 
 180
-00:11:50.562 --> 00:11:54.858
+00:11:49.912 --> 00:11:54.208
 ninety-nine percent on the pilot is
 a starting proposal, not a rule.
 
 181
-00:11:54.858 --> 00:11:58.232
+00:11:54.208 --> 00:11:57.582
 And expect a burst of serious
 findings in the first month.
 
 182
-00:11:58.232 --> 00:12:01.257
+00:11:57.582 --> 00:12:00.607
 That's the measurement working,
 not the program failing.
 
 183
-00:12:01.257 --> 00:12:02.810
+00:12:00.607 --> 00:12:02.160
 Then, sync.
 
 184
-00:12:06.560 --> 00:12:09.164
+00:12:05.910 --> 00:12:08.514
 Stage three is the plumbing between HR,
 
 185
-00:12:09.164 --> 00:12:14.372
+00:12:08.514 --> 00:12:13.722
 Active Directory and Entra ID while they
 coexist, and failures here are quiet.
 
 186
-00:12:14.372 --> 00:12:18.589
+00:12:13.722 --> 00:12:17.939
 The default sync engine is Cloud Sync
 unless you have a Connect-only need,
 
 187
-00:12:18.589 --> 00:12:20.697
+00:12:17.939 --> 00:12:20.047
 with password hash sync everywhere.
 
 188
-00:12:20.697 --> 00:12:23.606
+00:12:20.047 --> 00:12:22.956
 Then map the dates and
 the transitional fields,
 
 189
-00:12:23.606 --> 00:12:27.260
+00:12:22.956 --> 00:12:26.610
 and run in shadow mode until
 every difference is explained.
 
 190
-00:12:27.260 --> 00:12:28.385
+00:12:26.610 --> 00:12:27.735
 Three traps.
 
 191
-00:12:28.385 --> 00:12:33.560
+00:12:27.735 --> 00:12:32.910
 A soft or hard match can overwrite cloud
 values with stale on-premises ones.
 
 192
-00:12:33.560 --> 00:12:38.060
+00:12:32.910 --> 00:12:37.410
 Older Connect Sync servers
 stop syncing in April 2027.
 
 193
-00:12:38.060 --> 00:12:41.666
+00:12:37.410 --> 00:12:41.016
 And a provisioning record with a
 missing field can clear a value,
 
 194
-00:12:41.666 --> 00:12:43.435
+00:12:41.016 --> 00:12:42.785
 so always send the whole record.
 
 195
-00:12:43.435 --> 00:12:45.450
+00:12:42.785 --> 00:12:44.800
 Now, the mechanisms.
 
 196
-00:12:49.200 --> 00:12:52.900
+00:12:48.550 --> 00:12:52.250
 Module 3 puts the HR
 track's attributes to work.
 
 197
-00:12:52.900 --> 00:12:55.811
+00:12:52.250 --> 00:12:55.161
 Dynamic user groups
 replace the O U subtrees,
 
 198
-00:12:55.811 --> 00:13:01.475
+00:12:55.161 --> 00:13:00.825
 administrative units take over delegation,
 and Conditional Access targets personas.
 
 199
-00:13:01.475 --> 00:13:04.145
+00:13:00.825 --> 00:13:03.495
 Then the dangers of dynamic user groups,
 
 200
-00:13:04.145 --> 00:13:07.830
+00:13:03.495 --> 00:13:07.180
 their limits, and the
 decisions the HR track needs.
 
 201
-00:13:11.580 --> 00:13:15.317
+00:13:10.930 --> 00:13:14.667
 Stage four replaces walking the
 tree with evaluating a rule.
 
 202
-00:13:15.317 --> 00:13:18.352
+00:13:14.667 --> 00:13:17.702
 Instead of asking who sits
 under the Finance branch,
 
 203
-00:13:18.352 --> 00:13:20.468
+00:13:17.702 --> 00:13:19.818
 you ask who carries the Finance code.
 
 204
-00:13:20.468 --> 00:13:25.373
+00:13:19.818 --> 00:13:24.723
 Every governed group uses one of two
 patterns: a node query on one organization
 
 205
-00:13:25.373 --> 00:13:30.656
+00:13:24.723 --> 00:13:30.006
 code, or a functional query that crosses
 organization with something like position.
 
 206
-00:13:30.656 --> 00:13:36.180
+00:13:30.006 --> 00:13:35.530
 And every access rule explicitly leaves
 out disabled accounts, guests and agents.
 
 207
-00:13:36.180 --> 00:13:39.063
+00:13:35.530 --> 00:13:38.413
 Convert only the groups
 whose membership really
 
 208
-00:13:39.063 --> 00:13:41.805
+00:13:38.413 --> 00:13:41.155
 follows the organization,
 and flatten nesting.
 
 209
-00:13:41.805 --> 00:13:45.676
+00:13:41.155 --> 00:13:45.026
 The gate is strict: validate,
 shadow against the old group,
 
 210
-00:13:45.676 --> 00:13:49.217
+00:13:45.026 --> 00:13:48.567
 and pilot before any rule
 grants production access.
 
 211
-00:13:49.217 --> 00:13:51.980
+00:13:48.567 --> 00:13:51.330
 Next, who gets to manage these people.
 
 212
-00:13:55.730 --> 00:13:58.977
+00:13:55.080 --> 00:13:58.327
 Stage five moves delegation,
 and it matters because this
 
 213
-00:13:58.977 --> 00:14:02.155
+00:13:58.327 --> 00:14:01.505
 is where help desks and
 administrators get their reach.
 
 214
-00:14:02.155 --> 00:14:06.266
+00:14:01.505 --> 00:14:05.616
 In Entra ID, a role is assigned
 over an administrative unit,
 
 215
-00:14:06.266 --> 00:14:09.093
+00:14:05.616 --> 00:14:08.443
 so it applies only to that unit's members.
 
 216
-00:14:09.093 --> 00:14:12.973
+00:14:08.443 --> 00:14:12.323
 The figure is the three-tier
 model: readers across the tenant,
 
 217
-00:14:12.973 --> 00:14:15.767
+00:14:12.323 --> 00:14:15.117
 then department units,
 then division units.
 
 218
-00:14:15.767 --> 00:14:18.911
+00:14:15.117 --> 00:14:18.261
 Decide restriction for each
 unit before it exists,
 
 219
-00:14:18.911 --> 00:14:22.129
+00:14:18.261 --> 00:14:21.479
 with a default of no, because
 you can't change it later.
 
 220
-00:14:22.129 --> 00:14:23.517
+00:14:21.479 --> 00:14:22.867
 And remember the callout.
 
 221
-00:14:23.517 --> 00:14:26.992
+00:14:22.867 --> 00:14:26.342
 A unit limits who can change
 things, not who can see them.
 
 222
-00:14:26.992 --> 00:14:28.570
+00:14:26.342 --> 00:14:27.920
 Then, policy.
 
 223
-00:14:32.320 --> 00:14:35.132
+00:14:31.670 --> 00:14:34.482
 Stage six retires Group
 Policy inheritance,
 
 224
-00:14:35.132 --> 00:14:39.083
+00:14:34.482 --> 00:14:38.433
 and the risk is policies that
 look strict but restrict nothing.
 
 225
-00:14:39.083 --> 00:14:42.948
+00:14:38.433 --> 00:14:42.298
 Conditional Access targets
 personas built from attributes;
 
 226
-00:14:42.948 --> 00:14:47.344
+00:14:42.298 --> 00:14:46.694
 employees and contractors, for example,
 come from the worker type code.
 
 227
-00:14:47.344 --> 00:14:51.454
+00:14:46.694 --> 00:14:50.804
 The figure is the key pattern: a
 grant policy on its own doesn't
 
 228
-00:14:51.454 --> 00:14:55.645
+00:14:50.804 --> 00:14:54.995
 stop anyone outside the group, so
 pair every grant with a block.
 
 229
-00:14:55.645 --> 00:14:59.807
+00:14:54.995 --> 00:14:59.157
 Run everything in report-only
 first, then enforce in waves.
 
 230
-00:14:59.807 --> 00:15:05.571
+00:14:59.157 --> 00:15:04.921
 And watch for empty attributes, because a
 dynamic group silently misses those users.
 
 231
-00:15:05.571 --> 00:15:09.083
+00:15:04.921 --> 00:15:08.433
 Devices are the other half,
 and Part 2 takes them up.
 
 232
-00:15:09.083 --> 00:15:12.390
+00:15:08.433 --> 00:15:11.740
 First, the dangers of dynamic user groups.
 
 233
-00:15:16.140 --> 00:15:18.628
+00:15:15.490 --> 00:15:17.978
 Dynamic groups take away the ticket queue,
 
 234
-00:15:18.628 --> 00:15:22.040
+00:15:17.978 --> 00:15:21.390
 and with it the human check, so
 it's worth naming the dangers.
 
 235
-00:15:22.040 --> 00:15:25.621
+00:15:21.390 --> 00:15:24.971
 Whoever can write an attribute
 controls the access it grants,
 
 236
-00:15:25.621 --> 00:15:28.290
+00:15:24.971 --> 00:15:27.640
 so only the provisioning
 service writes them.
 
 237
-00:15:28.290 --> 00:15:31.343
+00:15:27.640 --> 00:15:30.693
 A rule edit can remove
 hundreds of people at once,
 
 238
-00:15:31.343 --> 00:15:34.702
+00:15:30.693 --> 00:15:34.052
 so validate, shadow and pilot
 it under change control.
 
 239
-00:15:34.702 --> 00:15:38.362
+00:15:34.052 --> 00:15:37.712
 Rules need guards against
 disabled accounts and guests,
 
 240
-00:15:38.362 --> 00:15:41.553
+00:15:37.712 --> 00:15:40.903
 codes instead of names, and
 a plan for empty values.
 
 241
-00:15:41.553 --> 00:15:46.927
+00:15:40.903 --> 00:15:46.277
 Removal is slow and doesn't revoke tokens,
 so urgent cases disable and revoke.
 
 242
-00:15:46.927 --> 00:15:48.952
+00:15:46.277 --> 00:15:48.302
 And watch the membership deltas.
 
 243
-00:15:48.952 --> 00:15:50.880
+00:15:48.302 --> 00:15:50.230
 Then, the limits.
 
 244
-00:15:54.630 --> 00:15:57.955
+00:15:53.980 --> 00:15:57.305
 Every design has edges, and
 these are the ones that bite.
 
 245
-00:15:57.955 --> 00:16:00.240
+00:15:57.305 --> 00:15:59.590
 Privileged groups can't be dynamic,
 
 246
-00:16:00.240 --> 00:16:05.205
+00:15:59.590 --> 00:16:04.555
 so privilege stays assigned and time-bound,
 and HR decides only eligibility.
 
 247
-00:16:05.205 --> 00:16:09.567
+00:16:04.555 --> 00:16:08.917
 Rules have size and count limits, and
 they can't read some native fields.
 
 248
-00:16:09.567 --> 00:16:13.738
+00:16:08.917 --> 00:16:13.088
 Then the date: the member-of
 preview ends on November 3,
 
 249
-00:16:13.738 --> 00:16:17.055
+00:16:13.088 --> 00:16:16.405
 2026, and groups that
 use it freeze in place.
 
 250
-00:16:17.055 --> 00:16:19.720
+00:16:16.405 --> 00:16:19.070
 And membership can lag by more than a day,
 
 251
-00:16:19.720 --> 00:16:23.355
+00:16:19.070 --> 00:16:22.705
 so an urgent removal means
 disable and revoke, not wait.
 
 252
-00:16:23.355 --> 00:16:26.320
+00:16:22.705 --> 00:16:25.670
 So, the decisions for the HR track.
 
 253
-00:16:30.070 --> 00:16:35.295
+00:16:29.420 --> 00:16:34.645
 Every decision here has one owner, and that's
 what keeps the HR track from stalling.
 
 254
-00:16:35.295 --> 00:16:39.245
+00:16:34.645 --> 00:16:38.595
 Identity engineering owns the
 plumbing and the delegation model.
 
 255
-00:16:39.245 --> 00:16:43.570
+00:16:38.595 --> 00:16:42.920
 The ICAM governance body owns the
 authority map and the person key.
 
 256
-00:16:43.570 --> 00:16:46.838
+00:16:42.920 --> 00:16:46.189
 HR owns the codes, the
 data architect the schema,
 
 257
-00:16:46.838 --> 00:16:50.107
+00:16:46.189 --> 00:16:49.457
 and application owners
 their own access rules.
 
 258
-00:16:50.107 --> 00:16:52.207
+00:16:49.457 --> 00:16:51.557
 The CISO owns the controls.
 
 259
-00:16:52.207 --> 00:16:57.675
+00:16:51.557 --> 00:16:57.025
 And you can start Monday without new tools:
 export the tree, name the HR feed early,
 
 260
-00:16:57.675 --> 00:17:02.396
+00:16:57.025 --> 00:17:01.746
 populate the person key, remove other
 writers, and route your logs out.
 
 261
-00:17:02.396 --> 00:17:03.820
+00:17:01.746 --> 00:17:03.170
 So what's left?
 
 262
-00:17:07.570 --> 00:17:09.782
+00:17:06.920 --> 00:17:09.132
 That's the model and the HR track.
 
 263
-00:17:09.782 --> 00:17:13.845
+00:17:09.132 --> 00:17:13.195
 Part 2 takes the other three
 tracks, and then runs the migration.
 
 264
-00:17:13.845 --> 00:17:18.748
+00:17:13.195 --> 00:17:18.098
 First the Intune and Arc tracks: what
 each tool covers, how devices and servers
 
 265
-00:17:18.748 --> 00:17:23.345
+00:17:18.098 --> 00:17:22.695
 get their attributes, and what to do
 with the devices neither one reaches.
 
 266
-00:17:23.345 --> 00:17:28.666
+00:17:22.695 --> 00:17:28.016
 Then the non-person track: service
 accounts, workload identities and AI agents,
 
 267
-00:17:28.666 --> 00:17:31.695
+00:17:28.016 --> 00:17:31.045
 each with an owner and
 a credential that ends.
 
 268
-00:17:31.695 --> 00:17:36.732
+00:17:31.045 --> 00:17:36.082
 And finally the cutover, drift, the
 limits and the decisions for every track.
 
 269
-00:17:36.732 --> 00:17:41.310
+00:17:36.082 --> 00:17:40.660
 Part 2 covers devices, servers
 and non-person identities.

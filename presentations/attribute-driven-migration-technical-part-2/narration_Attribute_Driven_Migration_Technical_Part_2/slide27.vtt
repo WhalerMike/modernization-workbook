@@ -1,54 +1,54 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.459
+00:00:00.100 --> 00:00:02.394
 Hybrid lasts longer than anyone plans,
 
 2
-00:00:02.459 --> 00:00:06.298
+00:00:02.394 --> 00:00:06.050
 so it helps to name exactly what
 still needs Active Directory.
 
 3
-00:00:06.298 --> 00:00:08.889
+00:00:06.050 --> 00:00:08.712
 Synced users' attributes
 are still written there.
 
 4
-00:00:08.889 --> 00:00:11.789
+00:00:08.712 --> 00:00:11.688
 Kerberos applications
 need groups written back.
 
 5
-00:00:11.789 --> 00:00:15.642
+00:00:11.688 --> 00:00:15.285
 D N S, D H C P and legacy
 apps keep the forest alive,
 
 6
-00:00:15.642 --> 00:00:20.812
+00:00:15.285 --> 00:00:20.113
 and Windows logins to SQL
 Server skip Conditional Access.
 
 7
-00:00:20.812 --> 00:00:23.939
+00:00:20.113 --> 00:00:23.325
 Hybrid-joined devices still
 need some domain policy.
 
 8
-00:00:23.939 --> 00:00:28.077
+00:00:23.325 --> 00:00:27.429
 Moving a population's source of
 authority has firm entry checks,
 
 9
-00:00:28.077 --> 00:00:31.590
+00:00:27.429 --> 00:00:30.913
 and whether that move works
 in G C C is still unverified.
 
 10
-00:00:31.590 --> 00:00:36.620
+00:00:30.913 --> 00:00:35.913
 So retiring AD means clearing a list of
 named dependencies, not reaching a date.
 
 11
-00:00:36.620 --> 00:00:37.937
+00:00:35.913 --> 00:00:37.220
 Here's the checklist.

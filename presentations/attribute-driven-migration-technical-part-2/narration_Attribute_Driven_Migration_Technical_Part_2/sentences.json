@@ -220,38 +220,38 @@
  ],
  "8": [
   [
-   0.05,
-   2.062,
+   0.1,
+   2.325,
    "Now the Arc track: servers."
   ],
   [
-   2.112,
-   1.863,
+   2.375,
+   1.988,
    "Arc isn't just for Windows either."
   ],
   [
-   3.975,
-   14.312,
+   4.362,
+   13.95,
    "It covers Windows Server 2016 through 2025, a long list of Linux distributions, physical servers and VMs on any hypervisor, VMware through vCenter, and AWS and Google Cloud instances."
   ],
   [
-   18.288,
-   16.613,
+   18.312,
+   15.875,
    "Two dates matter: Windows Server 2012 and several older Linux releases got their last new agent version, 1.69, in October 2026, while 2012 R2 still gets new versions, and the SCVMM integration is retiring."
   ],
   [
-   34.9,
-   4.55,
+   34.188,
+   4.362,
    "Azure VMs don't need Arc at all, because they're already Azure resources."
   ],
   [
-   39.45,
-   4.825,
+   38.55,
+   4.425,
    "And Unix, mainframes, network devices and sealed appliances are out."
   ],
   [
-   44.275,
-   2.862,
+   42.975,
+   2.712,
    "So here's how Arc makes a server attribute-driven."
   ]
  ],
@@ -417,85 +417,85 @@
  ],
  "14": [
   [
-   0.05,
-   3.6,
+   0.1,
+   3.438,
    "Before that, one map of every non-person identity."
   ],
   [
-   3.65,
-   14.075,
+   3.487,
+   12.637,
    "The four A D kinds, service accounts, M S As, g M S As and d M S As, liv only in Active Directory, and they're described only by A D attributes; none of them carries an Azure tag."
   ],
   [
-   17.725,
-   16.2,
+   16.125,
+   14.762,
    "Everything else lives in Entra I D: app registrations, managed identities, federated credentials and agent identities, each described by attributes on the object, such as its owners, the record it points to, and custom security attributes."
   ],
   [
-   33.925,
-   7.975,
+   30.887,
+   7.4,
    "Tags come in only where there's an Azure resource: a user-assigned managed identity, or the Arc machine behind a server's identity."
   ],
   [
-   41.9,
-   1.312,
+   38.288,
+   1.45,
    "The difference matters."
   ],
   [
-   43.212,
-   2.263,
+   39.737,
+   2.413,
    "Attributes are fields on the object."
   ],
   [
-   45.475,
-   5.062,
+   42.15,
+   5.05,
    "Tags are plain-text labels that Azure tools read, and they're never a security boundary."
   ],
   [
-   50.538,
-   2.8,
+   47.2,
+   2.638,
    "Now, how attributes reach applications."
   ]
  ],
  "15": [
   [
-   0.05,
-   3.487,
+   0.1,
+   3.413,
    "Applications and service principals are the partial answer."
   ],
   [
-   3.538,
-   3.837,
+   3.462,
+   3.5,
    "The table repeats the recap's store table for these consumers."
   ],
   [
-   7.375,
-   3.05,
+   6.963,
+   2.938,
    "Extension attributes drive dynamic groups."
   ],
   [
-   10.425,
-   9.463,
+   9.9,
+   9.387,
    "Custom security attributes can't, but Conditional Access can filter applications by them, and they suit sensitive values that only specific roles should read."
   ],
   [
-   19.887,
-   9.625,
+   19.288,
+   8.95,
    "For service principals, workload Conditional Access only blocks, applies only to direct assignment, and needs the Workload I D Premium license."
   ],
   [
-   29.512,
-   4.3,
+   28.238,
+   4.125,
    "And Microsoft documents no dynamic groups of service principals at all."
   ],
   [
-   33.812,
-   3.35,
+   32.362,
+   3.237,
    "So access codes stay in the user extension slots."
   ],
   [
-   37.163,
-   1.962,
+   35.6,
+   1.775,
    "Here's everything on one page."
   ]
  ],
@@ -533,144 +533,144 @@
  ],
  "18": [
   [
-   0.05,
-   9.45,
-   "The certificate user I Ds attribute, the last row of the store table, holds the binding, so who writes it matters as much as any HR field."
+   0.1,
+   8.613,
+   "The certificate user I Ds attribute, the last row of the store table, holds the binding, so who writes it matters as much as any H R field."
   ],
   [
-   9.5,
-   5.275,
+   8.662,
+   5.088,
    "For cloud-only users, a privileged authentication administrator or Graph writes it."
   ],
   [
-   14.775,
-   7.588,
+   13.75,
+   7.138,
    "For synced users, only Entra Connect can, from Active Directory, and Microsoft's page doesn't mention Cloud Sync."
   ],
   [
-   22.363,
-   6.763,
-   "HR supplies the person; the card management system supplies the binding, because a reissued card changes it."
+   20.887,
+   6.438,
+   "H R supplies the person; the card management system supplies the binding, because a reissued card changes it."
   ],
   [
-   29.125,
-   5.088,
+   27.325,
+   4.675,
    "After Active Directory is gone, the plan is for the card system to write it directly."
   ],
   [
-   34.212,
-   3.413,
+   32.0,
+   3.312,
    "Be clear that this is design guidance, and unverified."
   ],
   [
-   37.625,
-   3.325,
+   35.312,
+   2.862,
    "It's an open pilot, workbook issue one thirty."
   ],
   [
-   40.95,
-   1.05,
+   38.175,
+   1.188,
    "Now let's run it."
   ]
  ],
  "19": [
   [
-   0.05,
-   2.237,
+   0.1,
+   2.225,
    "Module 3 runs the migration."
   ],
   [
-   2.288,
-   12.3,
+   2.275,
+   11.275,
    "We'll follow one analyst through a reassignment with no ticket, cut over in phases, keep the attributes true with drift detection, and finish with the limits, the checklist and the decisions for every track."
   ]
  ],
  "20": [
   [
-   0.05,
-   3.975,
+   0.1,
+   3.688,
    "Here's the model working on one person, which is the best test of it."
   ],
   [
-   4.025,
-   4.825,
+   3.737,
+   4.725,
    "She's a budget analyst in a finance division, still mastered in Active Directory."
   ],
   [
-   8.85,
-   5.5,
-   "Her HR record becomes a handful of coded attributes, and every mechanism reads them."
+   8.463,
+   5.225,
+   "Her H R record becomes a handful of coded attributes, and every mechanism reads them."
   ],
   [
-   14.35,
-   4.875,
+   13.688,
+   4.7,
    "Her organization code puts her in the right groups, and in a database reader group."
   ],
   [
-   19.225,
-   4.225,
+   18.387,
+   3.875,
    "Her division puts her in the unit whose help desk can reset her password."
   ],
   [
-   23.45,
-   2.85,
+   22.262,
+   2.712,
    "Her worker type puts her in the employee persona."
   ],
   [
-   26.3,
-   3.763,
+   24.975,
+   3.625,
    "And her laptop is governed by its own attributes, not hers."
   ],
   [
-   30.062,
+   28.6,
    2.337,
    "Nobody assigned any of it by hand."
   ],
   [
-   32.4,
-   1.55,
-   "Now HR moves her."
+   30.938,
+   1.462,
+   "Now H R moves her."
   ]
  ],
  "21": [
   [
-   0.05,
-   2.125,
+   0.1,
+   2.325,
    "This is why the whole design exists."
   ],
   [
-   2.175,
-   5.85,
-   "HR records her move to accounts payable as a personnel action, and nobody opens a ticket."
+   2.375,
+   5.675,
+   "H R records her move to accounts payable as a personnel action, and nobody opens a ticket."
   ],
   [
-   8.025,
-   4.625,
+   8.05,
+   4.025,
    "The record flows through the middleware to Active Directory and up through sync."
   ],
   [
-   12.65,
-   5.838,
+   12.075,
+   5.138,
    "Her groups and units recompute, usually within hours, but it can take more than a day."
   ],
   [
-   18.488,
-   4.713,
+   17.212,
+   4.325,
    "A workflow swaps her access packages and starts a review of what's left."
   ],
   [
-   23.2,
-   3.638,
+   21.538,
+   3.837,
    "Her laptop stays put, because device rules can't see her."
   ],
   [
-   26.837,
-   3.15,
+   25.375,
+   2.938,
    "And a drift scan checks the result field by field."
   ],
   [
-   29.988,
-   2.05,
+   28.312,
+   2.013,
    "Next, cutting over at scale."
   ]
  ],
@@ -755,305 +755,305 @@
  ],
  "25": [
   [
-   0.05,
-   5.275,
+   0.1,
+   5.438,
    "Lifecycle Workflows carry joiner, mover and leaver, so it helps to know the pieces."
   ],
   [
-   5.325,
-   3.962,
+   5.487,
+   3.825,
    "A workflow has a trigger, a scope rule and a list of tasks."
   ],
   [
-   9.287,
-   4.05,
+   9.312,
+   3.663,
    "Custom task extensions call a Logic App to reach other systems."
   ],
   [
-   13.338,
-   4.763,
+   12.975,
+   4.075,
    "Scheduled runs happen on one tenant interval, every three hours by default."
   ],
   [
-   18.1,
-   5.237,
+   17.05,
+   4.825,
    "The limits are a hundred workflows, twenty-five tasks each and a hundred extensions."
   ],
   [
-   23.337,
-   2.413,
+   21.875,
+   2.388,
    "Two behaviors deserve the red box."
   ],
   [
-   25.75,
-   10.113,
+   24.262,
+   9.325,
    "Execution limits can quarantine a scheduled run that would touch too many people, but an on-demand run skips that guardrail, and it ignores the workflow's own conditions too."
   ],
   [
-   35.862,
-   1.788,
+   33.587,
+   1.9,
    "So what could break at our size?"
   ]
  ],
  "26": [
   [
-   0.05,
-   7.225,
+   0.1,
+   6.525,
    "At an agency our size, the limits bite in predictable ways, and this is the program's design guidance for each."
   ],
   [
-   7.275,
-   6.625,
+   6.575,
+   6.825,
    "A workflow per organization runs out of a hundred fast, so build a few general workflows that branch on codes."
   ],
   [
-   13.9,
-   3.288,
+   13.4,
+   2.825,
    "Build one reusable Logic App per integration."
   ],
   [
-   17.188,
-   6.213,
+   16.225,
+   5.7,
    "Treat every on-demand run as a change with a second person, because it can disable the wrong ten people."
   ],
   [
-   23.4,
-   5.675,
+   21.925,
+   5.3,
    "Size execution limits so a reorganization gets quarantined until someone approves it."
   ],
   [
-   29.075,
-   4.812,
+   27.225,
+   4.412,
    "For urgent terminations, don't wait for the schedule: disable and revoke."
   ],
   [
-   33.888,
-   5.975,
+   31.637,
+   5.513,
    "And until piv revoke and device retire are automated, keep a leaver checklist with owners."
   ],
   [
-   39.862,
-   1.925,
+   37.15,
+   2.175,
    "Next, what still needs A D."
   ]
  ],
  "27": [
   [
-   0.05,
-   6.287,
+   0.1,
+   5.95,
    "Hybrid lasts longer than anyone plans, so it helps to name exactly what still needs Active Directory."
   ],
   [
-   6.338,
-   2.6,
+   6.0,
+   2.712,
    "Synced users' attributes are still written there."
   ],
   [
-   8.938,
-   2.925,
+   8.713,
+   2.975,
    "Kerberos applications need groups written back."
   ],
   [
-   11.863,
-   8.85,
-   "D N S, D H C P and legacy apps keep the forest alive, and Windows logins to SQL Server skip Conditional Access."
+   11.688,
+   8.425,
+   "D N S, D H C P and legacy apps keep the forest alive, and Windows logins to sequel Server skip Conditional Access."
   ],
   [
-   20.712,
-   3.138,
+   20.113,
+   3.212,
    "Hybrid-joined devices still need some domain policy."
   ],
   [
-   23.85,
-   7.7,
+   23.325,
+   7.588,
    "Moving a population's source of authority has firm entry checks, and whether that move works in G C C is still unverified."
   ],
   [
-   31.55,
-   5.062,
+   30.913,
+   5.0,
    "So retiring A D means clearing a list of named dependencies, not reaching a date."
   ],
   [
-   36.612,
-   1.325,
+   35.913,
+   1.3,
    "Here's the checklist."
   ]
  ],
  "28": [
   [
-   0.05,
-   5.487,
+   0.1,
+   5.15,
    "The checklist turns the nine stages into something you can tick off, and that's its whole purpose."
   ],
   [
-   5.537,
-   6.888,
+   5.2,
+   6.112,
    "There's one row per stage, plus piv, and one each for the Intune, Arc and non-person tracks."
   ],
   [
-   12.425,
-   1.575,
+   11.312,
+   1.738,
    "A few are easy to miss."
   ],
   [
-   14.0,
-   2.712,
+   13.05,
+   2.663,
    "Export site links, not just O U links."
   ],
   [
-   16.712,
-   2.55,
+   15.713,
+   2.5,
    "Match accounts before the first full sync."
   ],
   [
-   19.262,
-   3.938,
+   18.212,
+   3.575,
    "Write every access rule on codes, and don't use member-of."
   ],
   [
-   23.2,
+   21.788,
    3.112,
    "Decide unit restriction before the unit exists."
   ],
   [
-   26.312,
-   2.038,
+   24.9,
+   1.738,
    "Pair every grant with a block."
   ],
   [
-   28.35,
-   4.25,
+   26.637,
+   3.938,
    "Prove seven days of sole-source changes before closing the ticket path."
   ],
   [
-   32.6,
-   2.05,
+   30.575,
+   2.25,
    "And route logs out from the first day."
   ],
   [
-   34.65,
-   1.725,
+   32.825,
+   1.875,
    "Finally, who decides."
   ]
  ],
  "17": [
   [
-   0.05,
-   4.412,
+   0.1,
+   3.962,
    "piv sign-in is attribute-driven too, which is easy to miss."
   ],
   [
-   4.463,
-   5.787,
+   4.013,
+   5.1,
    "Entra I D finds the user by matching a field on the certificate to a field on the account."
   ],
   [
-   10.25,
-   6.925,
+   9.113,
+   6.3,
    "Some matches are low affinity, like the name on the card, and some are high, tied to one specific certificate."
   ],
   [
-   17.175,
-   1.163,
+   15.412,
+   1.262,
    "Two highpoints."
   ],
   [
-   18.337,
-   8.162,
-   "Certificate-based sign-in is only as strong as the weakest binding you allow, and the program's position is high affinity in production."
+   16.675,
+   7.237,
+   "Certificate-based sign-in is only as strong as the weakest binding you allow, and the workbook recommends high affinity in production."
   ],
   [
-   26.5,
-   5.425,
+   23.913,
+   5.4,
    "But switch the whole tenant to high before every account's value is right, and you lock people out."
   ],
   [
-   31.925,
-   1.2,
+   29.312,
+   1.35,
    "Pilot it first."
   ],
   [
-   33.125,
-   1.825,
+   30.663,
+   2.0,
    "So where does that value come from?"
   ]
  ],
  "24": [
   [
-   0.05,
-   5.987,
+   0.1,
+   5.763,
    "Administrative units are the delegation replacement, so their limits shape the whole delegation model."
   ],
   [
-   6.037,
+   5.812,
    6.425,
    "They don't nest, so the tree becomes a flat set, and a role covering several units gets one assignment per unit."
   ],
   [
-   12.463,
-   3.175,
+   12.238,
+   2.987,
    "They limit who can change members, not who can see them."
   ],
   [
-   15.637,
-   2.425,
+   15.225,
+   2.525,
    "Only some roles can be scoped to a unit."
   ],
   [
-   18.062,
-   6.438,
+   17.75,
+   5.825,
    "Dynamic units hold one object type each and run in the global cloud, which G C C uses."
   ],
   [
-   24.5,
-   7.325,
+   23.575,
+   6.975,
    "And restricting a unit takes its members out of governance automation, so restriction is a deliberate choice, default no."
   ],
   [
-   31.825,
-   2.125,
+   30.55,
+   2.325,
    "Next, Lifecycle Workflows."
   ]
  ],
  "29": [
   [
-   0.05,
-   4.925,
+   0.1,
+   4.425,
    "Every decision here has one owner, and that's what keeps the migration from stalling."
   ],
   [
-   4.975,
-   6.112,
+   4.475,
+   5.362,
    "Identity engineering owns the plumbing, the delegation model and each wave's go or no-go."
   ],
   [
-   11.088,
-   4.325,
+   9.838,
+   3.938,
    "The eye-cam governance body owns the authority map and the person key."
   ],
   [
-   15.412,
-   8.425,
+   13.775,
+   7.763,
    "H R owns the codes, the data architect the schema, and application owners their own access rules and their service accounts' conversion."
   ],
   [
-   23.837,
-   3.4,
+   21.538,
+   3.212,
    "The see-so owns the controls and the drift findings."
   ],
   [
-   27.238,
-   10.2,
+   24.75,
+   9.95,
    "And you can start Monday without new tools: export the tree, name the H R feed early, populate the person key, remove other writers, and route your logs out."
   ],
   [
-   37.438,
-   2.938,
+   34.7,
+   2.763,
    "Make the attributes true, and keep them true."
   ],
   [
-   40.375,
-   0.762,
+   37.462,
+   0.887,
    "Thank you."
   ]
  ]

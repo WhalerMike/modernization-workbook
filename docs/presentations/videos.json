@@ -412,43 +412,43 @@
     "Administrative units: three tiers, restriction first"
    ],
    [
-    363,
+    358,
     "Conditional Access personas from slot 11"
    ],
    [
-    434,
+    429,
     "Device targeting: device slots, groups, filters"
    ],
    [
-    502,
+    497,
     "Moving device GPOs: adopt Microsoft's tools"
    ],
    [
-    573,
+    569,
     "The Migrate step, the pilot, and rollback"
    ],
    [
-    633,
+    629,
     "Moving server GPOs: audit beside Group Policy first"
    ],
    [
-    696,
+    692,
     "RHEL on AWS under Ansible: one owner per setting"
    ],
    [
-    757,
+    754,
     "What the overview simplified"
    ],
    [
-    818,
+    814,
     "PIV binding: certificateUserIds values and limits"
    ],
    [
-    878,
+    875,
     "Affinity, the binding's writer, and the open pilot"
    ],
    [
-    946,
+    940,
     "Decisions, owners, and on to Part 3"
    ]
   ],
@@ -458,7 +458,7 @@
   "id": "Attribute_Driven_Migration_Deeper_Dive_Part_3_Narrated",
   "title": "Attribute-Driven Migration to Entra ID — deeper dive implementation, Part 3: proving it, cutting over and keeping it true",
   "group": "book",
-  "minutes": 16,
+  "minutes": 15,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Attribute_Driven_Migration_Deeper_Dive_Part_3_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/attribute-driven-migration-deeper-dive-part-3/Attribute_Driven_Migration_Deeper_Dive_Part_3_Narrated.vtt",
@@ -528,23 +528,23 @@
     "Gate 9: drift classes and the two comparisons"
    ],
    [
-    655,
+    654,
     "Gate 9: fix at the source; logs; the limits register"
    ],
    [
-    708,
+    707,
     "Gate 9: the standing checks, track by track"
    ],
    [
-    763,
+    761,
     "Where the kits stop"
    ],
    [
-    825,
+    824,
     "What the overview simplified"
    ],
    [
-    877,
+    873,
     "Decisions, the checklist, and where to go next"
    ]
   ],
@@ -612,31 +612,31 @@
     "The attributes you know, side by side"
    ],
    [
-    338,
+    337,
     "Attribute stores and who can read them"
    ],
    [
-    374,
+    373,
     "Nine stages, each with a decider and a gate"
    ],
    [
-    409,
+    408,
     "Stage 0: read what the tree encodes before moving it"
    ],
    [
-    448,
+    447,
     "Module 2: Sourcing and proving the attributes"
    ],
    [
-    478,
+    477,
     "Stage 1: HR is the authority, one fact to one system"
    ],
    [
-    517,
+    516,
     "Federal HR 2.0: the coming source and what OPM leaves open"
    ],
    [
-    558,
+    557,
     "API-driven inbound provisioning and the two landing zones"
    ],
    [
@@ -644,23 +644,23 @@
     "What HR doesn't supply: contractors and other writers"
    ],
    [
-    641,
+    640,
     "The canonical schema, and one writer per attribute"
    ],
    [
-    684,
+    683,
     "Stage 2: prove the attributes true before use"
    ],
    [
-    726,
+    725,
     "Stage 3: map the attributes through sync"
    ],
    [
-    769,
+    768,
     "Module 3: HR-track mechanisms"
    ],
    [
-    791,
+    790,
     "Stage 4: OU subtrees become dynamic-group rules"
    ],
    [
@@ -668,23 +668,23 @@
     "Stage 5: delegation moves to administrative units"
    ],
    [
-    872,
+    871,
     "Stage 6: Conditional Access targets personas, not the tree"
    ],
    [
-    916,
+    915,
     "Dynamic user groups: the dangers, and how to avoid them"
    ],
    [
-    954,
+    953,
     "Limits: dynamic membership and latency"
    ],
    [
-    990,
+    989,
     "Part 1 decisions: the HR track, owners, where to start"
    ],
    [
-    1027,
+    1026,
     "What's in Part 2"
    ]
   ],
@@ -748,87 +748,87 @@
     "What Azure Arc covers"
    ],
    [
-    312,
+    318,
     "Beyond users: Azure Arc servers, through Resource Manager"
    ],
    [
-    352,
+    358,
     "Devices neither covers: the strategy"
    ],
    [
-    397,
+    403,
     "Module 2: The non-person track and PIV"
    ],
    [
-    420,
+    426,
     "Non-person track: service accounts, MSAs and gMSAs"
    ],
    [
-    466,
+    472,
     "Non-person track: workload identities and AI agents"
    ],
    [
-    513,
+    519,
     "Non-person identities: where they live, attributes or tags"
    ],
    [
-    556,
+    573,
     "Beyond users: service principals and custom attributes"
    ],
    [
-    596,
+    614,
     "The object-type crosswalk: stores, writers, consumers"
    ],
    [
-    635,
+    654,
     "PIV: the certificate binding is an attribute"
    ],
    [
-    674,
+    690,
     "certificateUserIds: who writes it, and the open pilot"
    ],
    [
-    693,
+    734,
     "Module 3: Running the migration"
    ],
    [
-    731,
+    751,
     "Worked example: one analyst, every mechanism"
    ],
    [
-    767,
+    788,
     "The mover event: one personnel action, no ticket"
    ],
    [
-    807,
+    822,
     "Stage 7: cut over in phases, wave by wave"
    ],
    [
-    846,
+    861,
     "Stage 8: detect drift and fix it at the source"
    ],
    [
-    886,
+    901,
     "Limits: administrative units"
    ],
    [
-    924,
+    938,
     "Lifecycle Workflows: the pieces and the limits"
    ],
    [
-    970,
+    977,
     "Lifecycle Workflows at our scale: what could break"
    ],
    [
-    1012,
+    1020,
     "What still needs AD during hybrid"
    ],
    [
-    1052,
+    1062,
     "The checklist, stage by stage"
    ],
    [
-    1097,
+    1100,
     "Decisions, owners, and where to start"
    ]
   ],
@@ -8000,7 +8000,7 @@
   "id": "Guide_Service_Account_Migration_Narrated",
   "title": "Companion guide — Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities",
   "group": "book",
-  "minutes": 27,
+  "minutes": 30,
   "mp4": "https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Guide_Service_Account_Migration_Narrated.mp4",
   "youtube": null,
   "vtt": "presentations/guide-service-account-migration/Guide_Service_Account_Migration_Narrated.vtt",
@@ -8021,71 +8021,71 @@
     "Service accounts: from user accounts to gMSAs and Entra ID"
    ],
    [
-    67,
+    65,
     "Why this matters: the password nobody changes"
    ],
    [
-    126,
+    120,
     "Twelve kinds of service identity, compared"
    ],
    [
-    200,
+    190,
     "What can move to Microsoft Entra ID, and what can't"
    ],
    [
-    274,
+    260,
     "The decision path: 1 to 8 in order, the first yes wins"
    ],
    [
-    402,
+    386,
     "The program's rules for every migration"
    ],
    [
-    507,
+    496,
     "The standard: machines run the steps; people decide"
    ],
    [
-    596,
+    582,
     "Who does what in the managed service account standard"
    ],
    [
-    698,
+    736,
     "The standard's settings, and the one-time setup"
    ],
    [
-    787,
+    881,
     "Requirements, KSIs and the evidence the ISSO keeps"
    ],
    [
-    864,
+    959,
     "The standard step by step, from request to retirement"
    ],
    [
-    964,
+    1076,
     "Migration A: a user account to a gMSA, steps A1 to A4"
    ],
    [
-    1068,
+    1186,
     "Migration A: switch, move the SPNs, run 30 days, disable"
    ],
    [
-    1152,
+    1294,
     "Migration B: a user account to a Windows Server 2025 dMSA"
    ],
    [
-    1267,
+    1423,
     "Migration C: to a Microsoft Entra workload identity"
    ],
    [
-    1360,
+    1532,
     "Sending mail once the workload runs as a gMSA"
    ],
    [
-    1448,
+    1614,
     "Dangers, and how to avoid them"
    ],
    [
-    1535,
+    1714,
     "Where the kit and the labs take over"
    ]
   ],
@@ -22134,51 +22134,51 @@
     "What you'll be able to do in Module 2"
    ],
    [
-    145,
+    144,
     "Owners and sponsors in the guide: Step 1f and Step 6"
    ],
    [
-    204,
+    203,
     "The rule the code holds: stricter than Learn's"
    ],
    [
-    266,
+    265,
     "The orphan rule, D-NP2, and the orphaned-app policy"
    ],
    [
-    321,
+    320,
     "The check: NPI-OWN-01 to NPI-OWN-09"
    ],
    [
-    379,
+    377,
     "The orphan plan, and the separate write path"
    ],
    [
-    446,
+    445,
     "Try it: the permissions, and the ownership check"
    ],
    [
-    506,
+    505,
     "Try it: read the findings and the orphan plan"
    ],
    [
-    556,
+    555,
     "Try it: dry-run, apply, and a hash nobody approved"
    ],
    [
-    609,
+    608,
     "Lab 2: two test orphans in your own tenant"
    ],
    [
-    663,
+    662,
     "The federal requirement and evidence: G1 and G6"
    ],
    [
-    721,
+    720,
     "Check yourself: two questions on owners"
    ],
    [
-    763,
+    762,
     "Summary, and next: Module 3, decide the target"
    ]
   ],
@@ -22226,7 +22226,7 @@
     "The decision in the guide: Step 2, condensed"
    ],
    [
-    221,
+    220,
     "The proposal: matrix rows M01 to M19"
    ],
    [
@@ -22238,7 +22238,7 @@
     "Waves and rollback, D-NP4, and Gate 2"
    ],
    [
-    408,
+    407,
     "Try it: run Modules 1 and 2, then the matrix"
    ],
    [
@@ -22246,23 +22246,23 @@
     "Try it: read the proposals and the findings"
    ],
    [
-    538,
+    537,
     "Try it: the waves' rollback and the D-NP4 scope"
    ],
    [
-    612,
+    603,
     "Lab 2: run the matrix on your own test tenant"
    ],
    [
-    663,
+    654,
     "The federal requirement and evidence for Gate G2"
    ],
    [
-    721,
+    712,
     "Check yourself: two questions on the decision"
    ],
    [
-    768,
+    758,
     "Summary, and next: Module 4, the credential rules"
    ]
   ],
@@ -22758,63 +22758,63 @@
     "Module 9: Govern AI agent identities"
    ],
    [
-    44,
+    48,
     "Why agents add three things to every gate"
    ],
    [
-    103,
+    107,
     "What you'll be able to do in Module 9"
    ],
    [
-    149,
+    155,
     "Agent ID: blueprints, agent identities, and the stage"
    ],
    [
-    207,
+    217,
     "Decision D-NP6 as data: AgentId or Fallback mode"
    ],
    [
-    251,
+    267,
     "The program's rules the code holds, NP6.1 to NP6.7"
    ],
    [
-    310,
+    325,
     "The checks: NPI-AI-01 to NPI-AI-23"
    ],
    [
-    363,
+    378,
     "The agent CA plan and the separate write path"
    ],
    [
-    421,
+    436,
     "Try it: Learn's samples, permissions, D-NP6 by cloud"
    ],
    [
-    476,
+    495,
     "Try it: check eight AI identities, read the findings"
    ],
    [
-    536,
+    555,
     "Try it: the sponsor fields Chapter 02 recorded"
    ],
    [
-    563,
+    606,
     "Try it: dry-run, apply to the fake, and a refusal"
    ],
    [
-    615,
+    660,
     "Lab 2: one governed agent in your test tenant"
    ],
    [
-    673,
+    717,
     "The federal requirement and evidence for AI agents"
    ],
    [
-    737,
+    781,
     "Check yourself: two questions on agents"
    ],
    [
-    789,
+    833,
     "Summary, and next: Module 10, drift and evidence"
    ]
   ],
@@ -23201,43 +23201,43 @@
     "The file and the findings: PA-PG-01 to PA-PG-09"
    ],
    [
-    354,
+    334,
     "The plan's order, the guards, and who creates the groups"
    ],
    [
-    414,
+    394,
     "Try it: Microsoft's samples, and Learn's Example 1"
    ],
    [
-    465,
+    445,
     "Try it: four read permissions, and a dry run"
    ],
    [
-    519,
+    492,
     "Try it: read the findings"
    ],
    [
-    581,
+    545,
     "Try it: read the diff, rule by rule"
    ],
    [
-    643,
+    599,
     "Try it: a guard refuses, then apply to the fake"
    ],
    [
-    697,
+    636,
     "Lab 2: lab groups in your own test tenant"
    ],
    [
-    745,
+    684,
     "The federal requirement and the evidence for Module 5"
    ],
    [
-    803,
+    742,
     "Check yourself: two questions on the PRV groups"
    ],
    [
-    845,
+    784,
     "Summary, and next: Module 6, PIM for Azure resources"
    ]
   ],

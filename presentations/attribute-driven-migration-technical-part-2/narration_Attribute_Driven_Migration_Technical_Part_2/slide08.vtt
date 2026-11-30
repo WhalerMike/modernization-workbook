@@ -1,54 +1,54 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.112
+00:00:00.100 --> 00:00:02.425
 Now the Arc track: servers.
 
 2
-00:00:02.112 --> 00:00:03.975
+00:00:02.425 --> 00:00:04.363
 Arc isn't just for Windows either.
 
 3
-00:00:03.975 --> 00:00:10.177
+00:00:04.363 --> 00:00:10.407
 It covers Windows Server 2016 through
 2025, a long list of Linux distributions,
 
 4
-00:00:10.177 --> 00:00:13.612
+00:00:10.407 --> 00:00:13.755
 physical servers and
 VMs on any hypervisor,
 
 5
-00:00:13.612 --> 00:00:18.287
+00:00:13.755 --> 00:00:18.312
 VMware through vCenter, and
 AWS and Google Cloud instances.
 
 6
-00:00:18.287 --> 00:00:25.034
+00:00:18.312 --> 00:00:24.758
 Two dates matter: Windows Server 2012 and
 several older Linux releases got their
 
 7
-00:00:25.034 --> 00:00:28.558
+00:00:24.758 --> 00:00:28.126
 last new agent version,
 1.69, in October 2026,
 
 8
-00:00:28.558 --> 00:00:34.901
+00:00:28.126 --> 00:00:34.187
 while 2012 R2 still gets new versions,
 and the SCVMM integration is retiring.
 
 9
-00:00:34.901 --> 00:00:39.450
+00:00:34.187 --> 00:00:38.550
 Azure VMs don't need Arc at all,
 because they're already Azure resources.
 
 10
-00:00:39.450 --> 00:00:44.275
+00:00:38.550 --> 00:00:42.975
 And Unix, mainframes, network devices
 and sealed appliances are out.
 
 11
-00:00:44.275 --> 00:00:47.137
+00:00:42.975 --> 00:00:45.700
 So here's how Arc makes a
 server attribute-driven.

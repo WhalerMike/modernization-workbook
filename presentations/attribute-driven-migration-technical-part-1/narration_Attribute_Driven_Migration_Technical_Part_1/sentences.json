@@ -277,34 +277,34 @@
  ],
  "9": [
   [
-   0.05,
-   4.237,
+   0.1,
+   3.987,
    "These are the attributes your team already knows, and what each becomes."
   ],
   [
-   4.287,
+   4.037,
    5.562,
    "distinguishedName comes across, but never use it for policy, because it's the placement we're leaving."
   ],
   [
-   9.85,
-   5.338,
-   "Rules can't read manager or employeeType, which is why the program keeps coded copies."
+   9.6,
+   5.375,
+   "Rules can't read manager or employeeType, which is why the schema carries coded copies."
   ],
   [
-   15.188,
-   4.975,
+   14.975,
+   4.625,
    "The disabled bit becomes accountEnabled, and every access rule should require it."
   ],
   [
-   20.163,
-   9.287,
+   19.6,
+   9.137,
    "And two have no attribute at all: Kerberos service principal names stay in A D until the workloads move, and admin count gives way to roles and pim."
   ],
   [
-   29.45,
-   1.625,
-   "So where do the values live?"
+   28.738,
+   1.725,
+   "So where do the values liv?"
   ]
  ],
  "10": [

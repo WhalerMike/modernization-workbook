@@ -1,107 +1,118 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.445
+00:00:00.100 --> 00:00:03.079
 In production, the same
 moves run as reviewed code,
 
 2
-00:00:03.445 --> 00:00:06.675
+00:00:03.079 --> 00:00:05.912
 in the Non-Person Identity
 developer workbook.
 
 3
-00:00:06.675 --> 00:00:09.129
+00:00:05.912 --> 00:00:08.007
 Chapter 12 runs the standard's checks,
 
 4
-00:00:09.129 --> 00:00:12.138
+00:00:08.007 --> 00:00:10.637
 from the request to the
 ninety-day delete list.
 
 5
-00:00:12.138 --> 00:00:15.137
+00:00:10.637 --> 00:00:13.449
 Chapter 3 records each
 account's disposition.
 
 6
-00:00:15.137 --> 00:00:18.687
+00:00:13.449 --> 00:00:16.797
 Chapter 6 does Migration A as
 a plan: create the G M S A,
 
 7
-00:00:18.687 --> 00:00:23.758
+00:00:16.797 --> 00:00:21.578
 wait for the host change and the thirty
 days, then disable the superseded
 
 8
-00:00:23.758 --> 00:00:29.337
+00:00:21.578 --> 00:00:26.837
 account and move it to the holding
 organizational unit, and the pipeline runs it.
 
 9
-00:00:29.337 --> 00:00:34.201
+00:00:26.837 --> 00:00:31.285
 It does Migration B as three planned
 actions, create, start and complete,
 
 10
-00:00:34.201 --> 00:00:39.724
+00:00:31.285 --> 00:00:36.337
 with every limit Microsoft Learn sets
 checked first, and a Domain Admin runs them.
 
 11
-00:00:39.724 --> 00:00:43.901
+00:00:36.337 --> 00:00:40.300
 Chapter 5 does Migration C, the
 identity and its credential,
 
 12
-00:00:43.901 --> 00:00:48.588
+00:00:40.300 --> 00:00:44.749
 and tests a real token exchange,
 and Chapter 7 cuts its permissions.
 
 13
-00:00:48.588 --> 00:00:51.418
-Chapter 6 also keeps
-the island list and the
+00:00:44.749 --> 00:00:50.083
+Chapter 6 also keeps the island list
+and the reconciliation for what stays on
 
 14
-00:00:51.418 --> 00:00:54.249
-reconciliation for what stays on Kerberos.
+00:00:50.083 --> 00:00:52.833
+Kerberos, and plans a
+new workload's G M S A,
 
 15
-00:00:54.249 --> 00:00:56.825
-What the code never does matters as much.
+00:00:52.833 --> 00:00:56.000
+or a change to one, from
+the request pack's forms.
 
 16
-00:00:56.825 --> 00:01:02.187
+00:00:56.000 --> 00:00:58.475
+What the code never does matters as much.
+
+17
+00:00:58.475 --> 00:01:03.537
 It never runs a plan nobody approved,
 because each plan is sent only by its hash.
 
-17
-00:01:02.187 --> 00:01:06.909
+18
+00:01:03.537 --> 00:01:07.773
 And it never creates a K D S root
 key, never runs undo or reset,
 
-18
-00:01:06.909 --> 00:01:10.450
+19
+00:01:07.773 --> 00:01:10.950
 and never uninstalls
 or deletes an account.
 
-19
-00:01:10.450 --> 00:01:15.470
-To try it, take Modules 12 and 13 of
+20
+00:01:10.950 --> 00:01:16.750
+To try it, take Modules 12, 13 and 15 of
 the Non-Person Identity learning path:
 
-20
-00:01:15.470 --> 00:01:20.150
-the migration, and the standard, on
-the kit's fixtures, with no tenant.
-
 21
-00:01:20.150 --> 00:01:25.550
+00:01:16.750 --> 00:01:20.458
+the migration, the standard,
+and your first G M S A,
+
+22
+00:01:20.458 --> 00:01:25.688
+the forest's setup and a new G M S A,
+on the kit's fixtures, with no tenant.
+
+23
+00:01:25.688 --> 00:01:30.763
 Then Chapter 6's second lab, in a test
 domain, and the guide's checklist.
 
-22
-00:01:25.550 --> 00:01:26.380
+24
+00:01:30.763 --> 00:01:31.660
 Thank you.

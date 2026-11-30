@@ -1,87 +1,87 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.800
+00:00:00.100 --> 00:00:02.863
 The rest of Gate 6 is a short sequence.
 
 2
-00:00:02.800 --> 00:00:05.724
+00:00:02.863 --> 00:00:05.589
 Measure coverage for
 every pilot card holder,
 
 3
-00:00:05.724 --> 00:00:09.263
+00:00:05.589 --> 00:00:08.950
 and list the gaps by account,
 never by certificate value.
 
 4
-00:00:09.263 --> 00:00:12.598
+00:00:08.950 --> 00:00:12.121
 Name the writer: the card
 management system, not HR,
 
 5
-00:00:12.598 --> 00:00:17.562
+00:00:12.121 --> 00:00:16.838
 because a reissued card changes the
 binding, while HR supplies the person.
 
 6
-00:00:17.562 --> 00:00:19.437
+00:00:16.838 --> 00:00:18.662
 Decide the required affinity.
 
 7
-00:00:19.437 --> 00:00:23.779
-The tenant default is low, and sign-in
-is only as strong as the weakest
+00:00:18.662 --> 00:00:22.080
+The tenant default is low, and
+sign-in is only as strong as the
 
 8
-00:00:23.779 --> 00:00:27.888
-binding allowed, so the program's
-position is high in production.
+00:00:22.080 --> 00:00:26.263
+weakest binding allowed, so the
+workbook recommends high in production.
 
 9
-00:00:27.888 --> 00:00:30.735
+00:00:26.263 --> 00:00:29.078
 Pilot high affinity with
 a rule per issuer before
 
 10
-00:00:30.735 --> 00:00:33.374
+00:00:29.078 --> 00:00:31.687
 you change the tenant, or
 people get locked out.
 
 11
-00:00:33.374 --> 00:00:37.063
+00:00:31.687 --> 00:00:34.838
 Make the leaver remove the binding
 as well as revoke the card.
 
 12
-00:00:37.063 --> 00:00:39.237
+00:00:34.838 --> 00:00:37.149
 And decide who writes it after AD.
 
 13
-00:00:39.237 --> 00:00:43.749
-The design is that the card system
-writes it through Graph at issuance,
+00:00:37.149 --> 00:00:42.348
+The recommended design is that the card
+system writes it through Graph at issuance,
 
 14
-00:00:43.749 --> 00:00:47.249
+00:00:42.348 --> 00:00:45.738
 but that's unverified, and it's
 an open pilot in issue 130.
 
 15
-00:00:47.249 --> 00:00:53.469
+00:00:45.738 --> 00:00:51.379
 VK-PIV-01 proves coverage: it lists
 pilot card holders with no value,
 
 16
-00:00:53.469 --> 00:00:57.088
+00:00:51.379 --> 00:00:54.662
 or only low-affinity values, by account.
 
 17
-00:00:57.088 --> 00:00:59.840
+00:00:54.662 --> 00:00:57.395
 It can't tell whether a
 value is a current card,
 
 18
-00:00:59.840 --> 00:01:03.550
+00:00:57.395 --> 00:01:01.030
 so reconcile with the card system,
 and check the sign-in logs.
