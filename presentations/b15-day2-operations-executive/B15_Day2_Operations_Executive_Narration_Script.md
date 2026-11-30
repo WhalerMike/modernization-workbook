@@ -30,7 +30,7 @@ The help desk executes approved work. It never decides what it executes. Technic
 
 ## Slide 8 — High-risk tasks need two approvers besides the executor
 
-Some tasks let one person take over an identity or open data to the wrong people, and the platform can't stop the misuse on its own. For those, the program requires two approvers besides the person doing the work, both recorded before anyone elevates. The list is short: resets on accounts the desk can't normally touch, repairing a cloud account's link to its on-premises record, restoring accounts outside the HR process, and bulk changes. The second approver checks that the requester was verified, the change is exact, and the urgency is real. A caller pressing for speed goes to the emergency process. The decision: never waive the second approver for urgency. Next, third-party apps.
+Some tasks let one person take over an identity or open data to the wrong people, and the platform can't stop the misuse on its own. For those, the workbook recommends two approvers besides the person doing the work, both recorded before anyone elevates. The list is short: resets on accounts the desk can't normally touch, repairing a cloud account's link to its on-premises record, restoring accounts outside the HR process, and bulk changes. The second approver checks that the requester was verified, the change is exact, and the urgency is real. A caller pressing for speed goes to the emergency process. The decision: never waive the second approver for urgency. Next, third-party apps.
 
 ## Slide 9 — Consent says who may approve; only a verdict says whether
 

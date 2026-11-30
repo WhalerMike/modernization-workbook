@@ -34,7 +34,7 @@ Here's the root decision. A brand-new cloud root means every server, gateway and
 
 ## Slide 9 — Servers renew through one lifecycle platform
 
-Microsoft's issuers don't renew server certificates, public certificates or appliances. Something has to find those and renew them on time, and that's the lifecycle platform. The program uses CyberArk Certificate Manager, from a vendor it already has, and adds no second tool. Server certificates for internal names come from the retained internal authority, requested and renewed through the platform instead of by hand. One fact shaped the deployment. As of October 2026 the platform's cloud edition had no FedRAMP listing, so the program runs the self-hosted edition inside its own boundary. The decision for the sponsor and CIO: confirm that, and revisit it when the Marketplace changes. Then there's PIV.
+Microsoft's issuers don't renew server certificates, public certificates or appliances. Something has to find those and renew them on time, and that's the lifecycle platform. The workbook recommends CyberArk Certificate Manager, from a vendor the program already has, so it adds no second tool. Server certificates for internal names come from the retained internal authority, requested and renewed through the platform instead of by hand. One fact shaped the deployment. As of October 2026 the platform's cloud edition had no FedRAMP listing, so the program runs the self-hosted edition inside its own boundary. The decision for the sponsor and CIO: confirm that, and revisit it when the Marketplace changes. Then there's PIV.
 
 ## Slide 10 — PIV and certificate sign-in: trust, not issue
 

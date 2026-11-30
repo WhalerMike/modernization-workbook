@@ -254,7 +254,7 @@ So the join key is the naming plane's authoritative name or address. CM-8 alread
 
 Time is easier to get wrong. AU-8 needs UTC or a recorded offset, and M-26-14 a traceable time source. If AWS VPC flow logs use a custom format without the start attribute, TimeGenerated becomes the ingestion time; GuardDuty findings export every six hours by default, stamped with their update time. Correlate on arrival time and the pipeline joins the wrong records, with no error.
 
-Identity plus time gives AU-12(1)'s system-wide, time-correlated trail. But AU-12(1) is in the High baseline only, in FedRAMP's workbook and NIST's SP 800-53B; at Moderate the program selects it by design. And coverage becomes a query: load the inventory as a Sentinel watchlist, join it to each plane's table, and every expected asset with no record is a finding.`,
+Identity plus time gives AU-12(1)'s system-wide, time-correlated trail. But AU-12(1) is in the High baseline only, in FedRAMP's workbook and NIST's SP 800-53B; at Moderate the workbook recommends selecting it by design. And coverage becomes a query: load the inventory as a Sentinel watchlist, join it to each plane's table, and every expected asset with no record is a finding.`,
   "Book 12, Chapter 02 — The Evidence Contract, \"The join key,\" \"Controls this chapter closes,\" \"Checking coverage against the inventory.\"");
 }
 
@@ -316,7 +316,7 @@ Disposition carries the closing rule: applied, when a later observation of the s
   notes(s,
 `Identity comes first because it's the join key for almost everything else, and its default misleads most. Entra ID records activity without any configuration, so the tenant looks instrumented. But with P1 or P2, audit and sign-in data is kept 30 days, seven on Free; Graph activity logs aren't kept unless routed; and an upgrade never recovers data that already expired. The fix is one tenant-level object, the Entra diagnostic setting.
 
-The category you tick isn't always the table you query: most tables carry an AAD prefix, and SignInLogs lands in SigninLogs with a lowercase i. Rules and retention settings must name the table. The tiers are design guidance: Core carries AU-2, AU-3 and AU-12 evidence for every tenant; High value needs ID Protection licensing; Conditional categories, such as AD FS sign-ins, custom security attributes and Global Secure Access, produce data only when the feature is deployed. Microsoft recommends a separate destination for custom security attribute logs, so the program uses a separate workspace with narrower access.
+The category you tick isn't always the table you query: most tables carry an AAD prefix, and SignInLogs lands in SigninLogs with a lowercase i. Rules and retention settings must name the table. The tiers are design guidance: Core carries AU-2, AU-3 and AU-12 evidence for every tenant; High value needs ID Protection licensing; Conditional categories, such as AD FS sign-ins, custom security attributes and Global Secure Access, produce data only when the feature is deployed. Microsoft recommends a separate destination for custom security attribute logs, so the workbook recommends a separate workspace with narrower access.
 
 Leave MicrosoftServicePrincipalSignInLogs off. Microsoft calls these preview logs high-volume and not essential for investigations, and warns that acting on them, for example by disabling applications, can cause tenant lock-out.
 
@@ -520,7 +520,7 @@ Audit Standard keeps records 180 days for anything generated from October 17, 20
 
 The trap: the one-year default applies only to users with an E5-level license. Microsoft says non-E5 and guest users are retained for 180 days. Federal tenants are rarely uniformly licensed, so most have a split horizon that no dashboard shows. A shorter custom policy shortens licensed users too, retention past 180 days needs the acting user's license, and policies aren't retroactive.
 
-So the program's position, design guidance, is that the Purview tier isn't the evidence store. A Management Activity API collector writes every record to the agency's own workspace at the M-26-14 baseline, and the licensing split goes in the system security plan. Sentinel's Microsoft 365 connector adds Exchange, SharePoint and Teams to OfficeActivity, free to ingest, but not every workload, so run both. Verify twice: the workspace shows the SIEM receiving; a tenant-side search shows the tenant recording.`,
+So the workbook recommends, as design guidance, that the Purview tier not be the evidence store. A Management Activity API collector writes every record to the agency's own workspace at the M-26-14 baseline, and the licensing split goes in the system security plan. Sentinel's Microsoft 365 connector adds Exchange, SharePoint and Teams to OfficeActivity, free to ingest, but not every workload, so run both. Verify twice: the workspace shows the SIEM receiving; a tenant-side search shows the tenant recording.`,
   "Book 12, Chapter 04 — Platform Telemetry, \"Retention: the tier that decides the evidence,\" \"Microsoft Sentinel ingestion,\" \"Verify Microsoft 365 emission.\"");
 }
 
@@ -729,7 +729,7 @@ Lifecycle sets the hard edge. For Windows Server 2012 R2, Extended Security Upda
     "the stack's record says what was applied, and a later scan of the same asset_id no longer sees it. SI-2 applies where the agency runs the OS or app.");
   sources(s, "Sources: CISA BOD 26-04 guidance; Microsoft Learn — Update Manager, Resource Graph; AWS Patch Manager, Inspector; Oracle OSMH, Ksplice; Broadcom vLCM; Red Hat. Book 12, Ch 07.");
   notes(s,
-`Only the platform that runs a workload can fix it; only a record every platform emits in the same shape can prove the estate is fixed. The program's position, design guidance: actuation is platform-native, governance is unified.
+`Only the platform that runs a workload can fix it; only a record every platform emits in the same shape can prove the estate is fixed. The workbook's recommendation, as design guidance: actuation is platform-native, governance is unified.
 
 Start with scope. SI-2 applies to the layers the agency operates. BOD 26-04's guidance draws the line: for on-premises systems and IaaS the agency retains full responsibility; for PaaS and SaaS the provider takes the layers it runs and must report outstanding vulnerabilities to the agency. So enumerate by service model first, and neither claim SI-2 evidence for a managed database the provider patches, nor skip it for an IaaS VM because it's in the cloud. CM-8 is the precondition: five platforms give five inventories, which join only on the naming plane's asset_id.
 

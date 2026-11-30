@@ -22,7 +22,7 @@ Federal workforce rules are less about courses than people expect. FISMA asks fo
 
 ## Slide 6 — Coded positions are the cleanest roster source
 
-Position codes matter because they're the cleanest way to know who needs role training. But they've been unreliable. In 2019, GAO found that 22 of 24 agencies had given about one in five of their IT management positions a non-IT code, and over half of sampled codes didn't match the duties. The program uses the code as one input to the roster, beside role assignments and the system inventory, and treats any disagreement as a finding for HR and the CIO's office. So the decision, as program design: HR classification and the CIO's office review the affected position descriptions and their codes as each workstream reaches its gate. Next, what the curriculum actually teaches.
+Position codes matter because they're the cleanest way to know who needs role training. But they've been unreliable. In 2019, GAO found that 22 of 24 agencies had given about one in five of their IT management positions a non-IT code, and over half of sampled codes didn't match the duties. The workbook recommends using the code as one input to the roster, beside role assignments and the system inventory, and treating any disagreement as a finding for HR and the CIO's office. So the recommendation: HR classification and the CIO's office review the affected position descriptions and their codes as each workstream reaches its gate. Next, what the curriculum actually teaches.
 
 ## Slide 7 — Education first, then a track for every role
 

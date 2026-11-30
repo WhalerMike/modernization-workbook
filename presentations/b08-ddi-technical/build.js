@@ -412,7 +412,7 @@ Every control in the policy plane, response policy zones, DNSSEC validation, log
     "Not overlay-tunnel DNS, fragments or the router's own queries",
     "Umbrella's local bypass list is a second copy of the namespace",
   ], 12.5);
-  panel(s, "Target", 6.75, 3.7, 6.0, 2.75, HEX.red, HEX.redTint, "THE PROGRAM'S POSITION", null, [
+  panel(s, "Target", 6.75, 3.7, 6.0, 2.75, HEX.red, HEX.redTint, "THE RECOMMENDATION", null, [
     "Target = a network-addressable agency resolver, never a loopback agent",
     "A SASE resolver (even one integrating with Protective DNS) sits behind it",
     "M365 INR: Worldwide commercial only, not GCC Moderate",
@@ -543,7 +543,7 @@ Geographic scoping: RFC 9525 allows a certificate wildcard only as the whole lef
 {
   const s = D.content(P1, "DNSSEC: sign external zones, validate on resolvers");
   tag(s, "How");
-  panel(s, "Policy", 0.6, 1.5, 4.55, 3.6, HEX.navy, HEX.navyTint, "WHAT POLICY AND NIST SAY", "The program's position", [
+  panel(s, "Policy", 0.6, 1.5, 4.55, 3.6, HEX.navy, HEX.navyTint, "WHAT POLICY AND NIST SAY", "The recommendation", [
     "M-08-23: DNSSEC on applicable systems, .gov domains signed",
     "SC-21: the agency's resolver must \"request and perform\" verification",
     "SP 800-81r3: root trust anchor, automated rollover",
@@ -565,7 +565,7 @@ The federal position. M-08-23 required DNSSEC by December 2009, with agency dot 
 
 So the program signs external zones always, validates on every agency resolver, and signs internal zones only where the system's authorization requires it.
 
-The platforms aren't equal. Windows Server uses a Key Master, can replicate keys in AD, and supports RFC 5011 rollover; its wizard's default 1,024-bit RSA zone-signing key is below NIST's floor, so the program uses ECDSA or RSA of at least 2,048 bits. Azure DNS and Route 53 sign public zones only; Azure's default resolver doesn't validate, and Route 53's ignores the DO and CD bits. Neither gives the agency validation it controls.`,
+The platforms aren't equal. Windows Server uses a Key Master, can replicate keys in AD, and supports RFC 5011 rollover; its wizard's default 1,024-bit RSA zone-signing key is below NIST's floor, so the workbook recommends ECDSA or RSA of at least 2,048 bits. Azure DNS and Route 53 sign public zones only; Azure's default resolver doesn't validate, and Route 53's ignores the DO and CD bits. Neither gives the agency validation it controls.`,
   "Book 08, Chapter 06 — DNS Identity, Certificates and DNSSEC, \"DNSSEC\" and \"DNSSEC on Windows Server, Azure and AWS.\"");
 }
 
@@ -728,7 +728,7 @@ IPv6: M-21-07's milestones have passed. Plan both protocols together; the Privat
     { head: "Client" }, { head: "SD-WAN edge" }, { head: "Agency resolver" },
     { head: "DDI policy plane" }, { head: "Optional SASE DNS" }, { head: "Protective DNS" },
   ], 11);
-  table(s, "Decisions", 2.45, [0.55, 3.15, 4.3, 4.15], ["#", "Decision", "Settled as", "Check in the running config"], [
+  table(s, "Decisions", 2.45, [0.55, 3.15, 4.3, 4.15], ["#", "Decision", "Recommended", "Check in the running config"], [
     ["1", "redirect-dns destination", "A network-addressable agency resolver, never a loopback stub", "Read every branch's data policy target"],
     ["2", "Forwarding chain order", "Agency resolver first; SASE DNS is its forwarding target", "Trace the order, not just the parts"],
     ["3", "Per-cloud conditional forwarding", "The plane holds every rule and pushes it to every resolver, branch too", "One name per namespace, every origin; compare"],
@@ -766,7 +766,7 @@ Decision 1, the redirect-dns destination: a DDI resolver or forwarding proxy at 
   ], { x: 5.2, fontSize: 11.5, firstColor: HEX.teal });
   sources(s, "Sources: Infoblox release notes and press release (vendor); FedRAMP Marketplace FR2017257053, MSO365MT; FedRAMP Consolidated Rules 2026; Microsoft Learn — private endpoint zone values, INR; AWS VPC IPAM and FedRAMP scope. Book 08, Ch 08; App. C.");
   notes(s,
-`The policy plane isn't one box. It has three parts, which products package differently. An on-premises DNS and DHCP layer hosts the internal zones that replace AD DNS, serves recursion, and applies response policy zones and DNSSEC. Grid members answer from local copies, so the program's position is that changes converge in seconds, not milliseconds, and an emergency block must be verified on the members serving the affected clients. A management plane, increasingly a cloud service, holds the system of record and pushes it everywhere. And local resolvers and agents keep resolving from local state if management is unreachable. It's overlay, not replacement: Route 53 and Azure Private DNS still serve their zones.
+`The policy plane isn't one box. It has three parts, which products package differently. An on-premises DNS and DHCP layer hosts the internal zones that replace AD DNS, serves recursion, and applies response policy zones and DNSSEC. Grid members answer from local copies, so the workbook's planning assumption is that changes converge in seconds, not milliseconds, and an emergency block must be verified on the members serving the affected clients. A management plane, increasingly a cloud service, holds the system of record and pushes it everywhere. And local resolvers and agents keep resolving from local state if management is unreachable. It's overlay, not replacement: Route 53 and Azure Private DNS still serve their zones.
 
 Infoblox is the book's example: the NIOS grid, and Universal DDI as the cloud plane. Its FedRAMP-listed offering is Infoblox Government Cloud, certified at Moderate; on-premises NIOS appliances aren't a FedRAMP cloud service and sit inside the agency's boundary. Chapter 12 evaluates other platforms against the same requirements.
 
