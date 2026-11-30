@@ -266,7 +266,7 @@ Prefer Git Bash? Every step is PowerShell 7: type `pwsh` to start it, then run t
       WouldSend  pipeline CreateGmsa            svc-intranet    New-ADServiceAccount
     ```
 
-    The program's rule that changes are reviewed: the write path sends only a plan whose SHA-256 was approved. The pipeline's gMSA sends the gMSA creations and retriever changes; the dMSA's completion, step B3, needs Domain Admins, so it's a person's and the pipeline refuses it ([WD-163](../../about/decision-register.md#wd-163)). `msa-print01$` is an sMSA, so it goes to a gMSA, never to a dMSA. No action deletes anything.
+    The workbook's recommended rule that changes are reviewed: the write path sends only a plan whose SHA-256 was approved. The pipeline's gMSA sends the gMSA creations and retriever changes; the dMSA's completion, step B3, needs Domain Admins, so it's a person's and the pipeline refuses it ([WD-163](../../about/decision-register.md#wd-163)). `msa-print01$` is an sMSA, so it goes to a gMSA, never to a dMSA. No action deletes anything.
 
 6. **Build Chapter 05's conversion plan (Migration C):**
 
@@ -461,7 +461,7 @@ Remove-Item -Recurse -Force out/kerberos-test*
 1. **b.** A dMSA needs every host that uses it on Windows Server 2025; otherwise the target is a gMSA. Taught in [The decision path](../../books/guides/service-account-migration.md#decision-path) and Migration B's [limits](../../books/guides/service-account-migration.md#migration-b).
 2. **c.** Taught in [Migration A](../../books/guides/service-account-migration.md#migration-a), step A2, and [Dangers](../../books/guides/service-account-migration.md#dangers).
 3. **b.** Taught in [Migration A](../../books/guides/service-account-migration.md#migration-a), step A4.
-4. **b.** The program follows the stricter reading. Taught in [The program's rules for every migration](../../books/guides/service-account-migration.md#rules).
+4. **b.** The workbook recommends the stricter reading. Taught in [The program's rules for every migration](../../books/guides/service-account-migration.md#rules).
 5. **b.** Nothing in Microsoft Entra ID speaks Kerberos for a service, and a managed identity needs an Azure resource or an Arc-enabled server. Taught in [The kinds of service identity compared](../../books/guides/service-account-migration.md#comparison) and [Migration C](../../books/guides/service-account-migration.md#migration-c), step C3 and **What can't move**.
 :::
 

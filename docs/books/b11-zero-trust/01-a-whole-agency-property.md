@@ -126,7 +126,7 @@ The program is an overlay, not a replacement identity platform. It is designed t
 | Enforcement | Pushes approved decisions into control points, such as session revocation and network or device controls |
 | Integration | Coordinates execution across the incumbent tools so controls are applied consistently end to end |
 
-One figure in the program's design is a target, not a measurement. The program sets an objective of under 120 seconds for leaver revocation across identity and the access surfaces that depend on it. That is a target-state objective; it should not be read as shipped production performance. [Book 03](../b03-hr-identity/index.md) covers the leaver process that feeds it, and [Book 04](../b04-access/index.md) and [Book 09](../b09-network/index.md) cover the session controls, including continuous access evaluation, that determine how fast revocation actually takes effect.
+One figure in the workbook's recommended design is a target, not a measurement. The workbook recommends an objective of under 120 seconds for leaver revocation across identity and the access surfaces that depend on it. That is a target-state objective; it should not be read as shipped production performance. [Book 03](../b03-hr-identity/index.md) covers the leaver process that feeds it, and [Book 04](../b04-access/index.md) and [Book 09](../b09-network/index.md) cover the session controls, including continuous access evaluation, that determine how fast revocation actually takes effect.
 
 ## How the rest of the book is organized
 

@@ -59,7 +59,7 @@ Confirm entitlements against the agency's own agreements; Book 05 carries the pr
 
 ### Step 0.2: the tenant's cloud
 
-The workbook assumes a Microsoft 365 GCC tenant at FedRAMP Moderate ([Book 14, Chapter 03](../b14-compliance/03-the-baseline-and-the-crosswalk.md#two-facts-not-one)). GCC uses the commercial Intune instance, so the admin center is `intune.microsoft.com` and Graph is `graph.microsoft.com` ([Book 05, Chapter 10](../b05-devices/10-operating-and-evidencing-the-fleet.md#gcc-moderate-boundary-facts)). Classic Windows Autopilot is available in GCC and is the program's default because its registration carries the group tag ([Chapter 04](../b05-devices/04-intune-first-onboarding.md#which-one-in-a-gcc-tenant)). Windows Update for Business reports don't meet GCC requirements, so update evidence comes from Intune and Autopatch reports ([Chapter 10](../b05-devices/10-operating-and-evidencing-the-fleet.md#reporting-and-the-evidence-an-assessor-reads)).
+The workbook assumes a Microsoft 365 GCC tenant at FedRAMP Moderate ([Book 14, Chapter 03](../b14-compliance/03-the-baseline-and-the-crosswalk.md#two-facts-not-one)). GCC uses the commercial Intune instance, so the admin center is `intune.microsoft.com` and Graph is `graph.microsoft.com` ([Book 05, Chapter 10](../b05-devices/10-operating-and-evidencing-the-fleet.md#gcc-moderate-boundary-facts)). Classic Windows Autopilot is available in GCC and is the workbook's recommended default because its registration carries the group tag ([Chapter 04](../b05-devices/04-intune-first-onboarding.md#which-one-in-a-gcc-tenant)). Windows Update for Business reports don't meet GCC requirements, so update evidence comes from Intune and Autopatch reports ([Chapter 10](../b05-devices/10-operating-and-evidencing-the-fleet.md#reporting-and-the-evidence-an-assessor-reads)).
 
 ### Step 0.3: roles
 
@@ -75,7 +75,7 @@ Assign least-privileged roles before anyone builds anything, and record them in 
 | Writing device extension attributes | The device provisioning service's application identity, app-only (Gate 1) | Keeps the writer a service, not a person |
 | Break-fix writes to device attributes | Intune Administrator, PIM-eligible only, with an approval | The least-privileged Entra role for delegated device updates[^iti-device-update] |
 
-Microsoft advises against Intune Administrator for day-to-day work because it grants read and write across Intune ([Book 05, Chapter 05](../b05-devices/05-the-governed-manual-and-retrofit-paths.md#prerequisites-licensing-and-roles)), so the program uses it only for break-fix, through PIM, and never as the endpoint team's working role *(design guidance)*.
+Microsoft advises against Intune Administrator for day-to-day work because it grants read and write across Intune ([Book 05, Chapter 05](../b05-devices/05-the-governed-manual-and-retrofit-paths.md#prerequisites-licensing-and-roles)), so the workbook recommends using it only for break-fix, through PIM, and never as the endpoint team's working role *(design guidance)*.
 
 ### Step 0.4: the coverage matrix and the tiers
 
@@ -215,7 +215,7 @@ Microsoft's guidance is that settings belonging to the user, such as email profi
 
 ### Step 2.4: one owning policy per setting
 
-Between configuration policies of any kind (settings catalog, endpoint security, security baselines) there's no precedence: a conflict is reported and the setting may not apply until it's resolved ([Chapter 08, policy types](../b05-devices/08-gpo-to-intune-policy-migration.md#policy-types)). The program's rule is that each setting has exactly one owning policy, and the same rule applies across tools ([Ansible guide](ansible-configuration-automation.md#one-owning-tool-per-setting)).
+Between configuration policies of any kind (settings catalog, endpoint security, security baselines) there's no precedence: a conflict is reported and the setting may not apply until it's resolved ([Chapter 08, policy types](../b05-devices/08-gpo-to-intune-policy-migration.md#policy-types)). The workbook recommends that each setting have exactly one owning policy, and the same rule applies across tools ([Ansible guide](ansible-configuration-automation.md#one-owning-tool-per-setting)).
 
 1. **Keep a setting register** in the repository: setting, owning policy ID (CP-, SC-, ES-, AP-), groups and filters, the GPO setting it replaces and the evidence method. It's [Chapter 07's decision record](../b05-devices/07-the-gpo-sunset-program.md#step-4-decide-and-record) plus the assignment.
 2. **Reject a policy at review** if any of its settings already has an owner, and keep compliance thresholds aligned with configured values ([coexistence](../b05-devices/07-the-gpo-sunset-program.md#coexistence-who-wins)).
@@ -459,7 +459,7 @@ Run from `examples/validation-kit` on the kit's own fixtures ([the same output a
 
 <!-- pair:end -->
 
-1. **Find candidates** with **VK-INT-02**: no sign-in or check-in beyond the threshold, and hybrid-joined devices that also have a registered or joined record. Microsoft advises at least 21 days, because the activity timestamp isn't updated on every sign-in;[^iti-stale-devices] the program uses 90 days for Windows in Intune.
+1. **Find candidates** with **VK-INT-02**: no sign-in or check-in beyond the threshold, and hybrid-joined devices that also have a registered or joined record. Microsoft advises at least 21 days, because the activity timestamp isn't updated on every sign-in;[^iti-stale-devices] the workbook recommends 90 days for Windows in Intune.
 2. **Retire in Intune first**, export BitLocker recovery keys (deleting the device deletes them), then disable the Entra object for a grace period before deleting it.[^iti-stale-devices]
 3. **Clean hybrid-joined devices in Active Directory** and let sync carry it, and don't delete system-managed Autopilot devices from Entra ID.[^iti-stale-devices]
 4. **Don't count on Intune cleanup rules**: they only hide records after 30 to 270 days and leave the Entra object.[^iti-intune-cleanup] Prevent the hybrid dual state at its source ([companion guide](attribute-driven-migration.md#dynamic-device-groups-intune-track)).
@@ -555,7 +555,7 @@ A finding this page addresses is ready for closure when every applicable state h
 
 - **Emergency access:** the compliant-device Conditional Access policies exclude the emergency access group, as Book 04 requires of every policy that blocks or restricts sign-in ([Book 04, Chapter 04](../b04-access/04-privileged-roles-and-tiers.md#emergency-access-accounts)); VK-CA-01 checks it.
 - **Change window:** each wave is its own change, with the help desk briefed and re-enable owners named in the entry criteria ([Step 5.1](#step-5.1-the-runbook-for-one-wave)).
-- **Backout triggers:** set per wave before it starts: a policy breaking an application, a rise in attributable tickets, unplanned membership changes in VK-DG-05, or a population blocked by compliant-device enforcement ([Step 5.2](#step-5.2-rollback)) *(program decision, settled as [WD-150](../../about/decision-register.md#wd-150))*.
+- **Backout triggers:** set per wave before it starts: a policy breaking an application, a rise in attributable tickets, unplanned membership changes in VK-DG-05, or a population blocked by compliant-device enforcement ([Step 5.2](#step-5.2-rollback)) *(the workbook's recommendation, [WD-150](../../about/decision-register.md#wd-150), so each change has a way back when something fails)*.
 - **Post-change validation:** the wave's exit criteria after each ring.
 
 ::: {.callout-note appearance="simple"}

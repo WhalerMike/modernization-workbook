@@ -30,7 +30,7 @@ What keeps the list short is tempo: the cadence at which detection, remediation,
 
 ## The program's tempo
 
-The program declares a response window for each severity. The severities come from the drift engine's classification in [Chapter 06](06-the-drift-engine.md), which sets severity from the drift class and whether the affected claim is in active use. The windows are the program's design, not an external standard.
+The program declares a response window for each severity. The severities come from the drift engine's classification in [Chapter 06](06-the-drift-engine.md), which sets severity from the drift class and whether the affected claim is in active use. The windows are the workbook's recommended design, not an external standard.
 
 | Severity | May a machine fix it? | Response window | Who is in the loop |
 |---|---|---|---|
@@ -65,7 +65,7 @@ The coordination pattern has five steps: test, detect drift, raise a typed task 
 
 The default shape of change management in most agencies is this: a ticket is raised, a person opens the console or runs a script because the ticket told them to, and the person replies "done." Adding a ticket in front of that doesn't change who is at the keyboard, what account they used or whether anything checked their work. The closure is an assertion, and [Book 00, Chapter 04](../b00-orientation/04-the-principles.md#principle-2) is explicit that a task closed by a person clicking "complete" with no machine-readable verification is prose, not evidence.
 
-The program's rule is that wherever a machine can reach the surface, the ticket authorizes a machine, not a person. A human approves the change. The platform executes it under a service identity, from a versioned plan, after a dry run, and re-reads the object to verify the result. The human's role stops at approval.
+The workbook's recommended rule is that wherever a machine can reach the surface, the ticket authorizes a machine, not a person. A human approves the change. The platform executes it under a service identity, from a versioned plan, after a dry run, and re-reads the object to verify the result. The human's role stops at approval.
 
 Running a change that way produces, without anyone assembling it, what an assessor checks for:
 
@@ -80,7 +80,7 @@ It also changes what people do. SP 800-137 encourages automating data collection
 
 ## Which operation classes qualify {#which-change-classes-qualify}
 
-An operation class, a kind of operation such as restoring a group rule, qualifies for a ticket to a machine when it passes all six tests. (The five change classes of [Chapter 04](04-change-control-and-provenance.md), move, add, change, deletion and reset, are a different cut: they name the kind of change, not the unit the ladder governs.) The tests are the program's design.
+An operation class, a kind of operation such as restoring a group rule, qualifies for a ticket to a machine when it passes all six tests. (The five change classes of [Chapter 04](04-change-control-and-provenance.md), move, add, change, deletion and reset, are a different cut: they name the kind of change, not the unit the ladder governs.) The tests are the workbook's recommended design.
 
 1. **A machine can reach the surface.** The platform exposes the change through an API or a management stack the execution layer can call under a scoped service identity.
 2. **The fix is deterministic.** The correct end state comes from the record, not from a judgment about context. If two careful engineers could reasonably choose different fixes, the class doesn't qualify.
@@ -143,7 +143,7 @@ The rule this section protects is short. The gap between a finding and a machine
 
 ## How the service desk fits
 
-The service desk is the front door, not a second governance system. In most agencies the IT service management platform already holds the tickets, the configuration items and the approval workflows. The program's design is to use it as the place where every finding becomes a typed task, and to keep one front door for every source: drift findings from the governance platform, posture and vulnerability findings from native tools, access requests from the identity governance tools, and the requests people raise themselves. Detection engines feed the front door; they don't each grow their own queue.
+The service desk is the front door, not a second governance system. In most agencies the IT service management platform already holds the tickets, the configuration items and the approval workflows. The workbook's recommended design is to use it as the place where every finding becomes a typed task, and to keep one front door for every source: drift findings from the governance platform, posture and vulnerability findings from native tools, access requests from the identity governance tools, and the requests people raise themselves. Detection engines feed the front door; they don't each grow their own queue.
 
 What changes is what happens after the ticket opens.
 

@@ -63,7 +63,7 @@ What Ansible isn't is a management plane with a record of its own. It doesn't en
 
 Book 05's onboarding standard allows one management plane per asset and no co-management for new assets ([Chapter 04](../b05-devices/04-intune-first-onboarding.md), pillar 4). Ansible makes that rule easy to break, because it can write to a server that Azure machine configuration already governs, and nothing in either tool notices. Machine configuration's auto-correct mode makes the collision worse: when a setting drifts, the agent corrects it, and Microsoft says there's no way to report that a drift was automatically corrected.[^ans-mc-remediation] Two tools that disagree on one setting can therefore flip it back and forth indefinitely while both report success. Microsoft's own warning on the point is narrow, about running machine configuration beside older Desired State Configuration versions, but the principle is general: "don't try to manage the same settings."[^ans-mc-dsc] Microsoft doesn't publish guidance on dividing settings between machine configuration and Ansible, Chef or Puppet.
 
-The program's rule *(design guidance)*:
+The workbook's recommended rule *(design guidance)*:
 
 1. **The owner is an attribute.** Every asset's CMDB record names the one tool that owns its configuration settings (`config_owner`: Intune, Arc machine configuration, Configuration Manager, Ansible or the platform's own controller). The CMDB is already the origin of business facts about devices and servers ([Book 05, Chapter 03](../b05-devices/03-where-device-and-server-data-lives.md#the-procurement-record-and-the-cmdb)); which tool owns the settings is one more.
 2. **Ansible reads anything and writes only what it owns.** Assessment playbooks may run anywhere the program allows. A playbook that changes a setting runs only against hosts whose `config_owner` is Ansible, enforced by building the inventory group from that attribute and by an assertion in the playbook itself.
@@ -178,7 +178,7 @@ Ansible Automation Platform 2.7 became generally available on June 2, 2026, with
 
 : Ansible Automation Platform and FedRAMP {.striped .hover}
 
-Red Hat's own page is explicit that "FedRAMP is only applicable to the products listed below," and the list holds only the two OpenShift Service on AWS architectures and Lightspeed, available through AWS GovCloud.[^ans-rh-fedramp] The marketplace's product data contained no Ansible offering on that date.[^ans-fedramp-mkt] So the program's default *(design guidance)* is self-managed Automation Platform inside the system boundary, authorized as an agency-operated component and hardened like any other, with the managed offerings considered only after their authorization status changes. Book 12 already excludes Red Hat Insights (now Red Hat Lightspeed) from the boundary by default until an authorization review admits it ([Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#extending-the-contract-to-a-second-cloud-red-hat-on-aws)).
+Red Hat's own page is explicit that "FedRAMP is only applicable to the products listed below," and the list holds only the two OpenShift Service on AWS architectures and Lightspeed, available through AWS GovCloud.[^ans-rh-fedramp] The marketplace's product data contained no Ansible offering on that date.[^ans-fedramp-mkt] So the workbook's recommended default *(design guidance)* is self-managed Automation Platform inside the system boundary, authorized as an agency-operated component and hardened like any other, with the managed offerings considered only after their authorization status changes. Book 12 already excludes Red Hat Insights (now Red Hat Lightspeed) from the boundary by default until an authorization review admits it ([Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#extending-the-contract-to-a-second-cloud-red-hat-on-aws)).
 
 ### FIPS mode
 
@@ -218,7 +218,7 @@ Automation hub serves Red Hat Certified collections, included in the subscriptio
 
 ### Credential plugins
 
-Automation Platform stores machine, cloud, network, source control and vault credentials, and fetches secrets at run time from external stores through credential plugins: AWS Secrets Manager, Centrify, CyberArk Central Credential Provider and Conjur, HashiCorp Vault (key-value and signed SSH certificates), Microsoft Azure Key Vault, and Thycotic.[^ans-aap-creds] Version 2.7 adds HashiCorp Vault credential types that authenticate with a short-lived token issued per job.[^ans-aap-vault-oidc] The program uses those to keep long-lived secrets out of the controller altogether.
+Automation Platform stores machine, cloud, network, source control and vault credentials, and fetches secrets at run time from external stores through credential plugins: AWS Secrets Manager, Centrify, CyberArk Central Credential Provider and Conjur, HashiCorp Vault (key-value and signed SSH certificates), Microsoft Azure Key Vault, and Thycotic.[^ans-aap-creds] Version 2.7 adds HashiCorp Vault credential types that authenticate with a short-lived token issued per job.[^ans-aap-vault-oidc] The workbook recommends them, to keep long-lived secrets out of the controller altogether.
 
 ### Credentials and the controller's identity {#credentials-and-the-controllers-identity}
 
@@ -332,7 +332,7 @@ A finding this page addresses is ready for closure when every applicable state h
 
 - **Emergency access:** not applicable to sign-in. The way back to a host is the platform's own break-fix access, kept outside the controller so a bad run can't remove it *(design guidance)*.
 - **Change window:** go-live per platform through the platform owner's change control (Phase 3), with the playbook's pull request as the change record.
-- **Backout triggers:** set before the run: the first failure in a batch (`any_errors_fatal`, or `max_fail_percentage` exceeded), a service failure on a canary host, or a second run that still reports changes *(program decision, settled as [WD-150](../../about/decision-register.md#wd-150))*.
+- **Backout triggers:** set before the run: the first failure in a batch (`any_errors_fatal`, or `max_fail_percentage` exceeded), a service failure on a canary host, or a second run that still reports changes *(the workbook's recommendation, [WD-150](../../about/decision-register.md#wd-150), so each change has a way back when something fails)*.
 - **Post-change validation:** the same playbook in check mode after each ring, and the second-run test.
 
 ::: {.callout-note appearance="simple"}

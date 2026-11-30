@@ -26,7 +26,7 @@ The five change classes (move, add, change, deletion and reset) and the five-cla
 
 [Chapter 01](01-why-governance-decays.md) argued that compliance decays because the estate keeps changing after the assessment, and [Chapter 03](03-one-authoritative-record.md) gave the program one record to measure the estate against. Neither helps if changes can bypass the record. Most drift isn't malicious. It's a help-desk technician fixing a group membership in the portal, an engineer applying a hotfix during an outage, a migration script run with a standing administrator account over a weekend. Each change may be correct. None of them leaves the record able to say who asked for it, who approved it or whether it worked.
 
-The program's answer is a single path for every operational change, with no second path for urgent or routine work. The path is the program's design. It is the same lifecycle [Book 00, Chapter 04](../b00-orientation/04-the-principles.md#principle-2) states as the second principle and [Book 01, Chapter 02](../b01-transformation-arc/02-the-problem.md#one-lifecycle-for-every-change) applies to the migration. This chapter is its full statement.
+The program's answer is a single path for every operational change, with no second path for urgent or routine work. The path is the workbook's recommended design. It is the same lifecycle [Book 00, Chapter 04](../b00-orientation/04-the-principles.md#principle-2) states as the second principle and [Book 01, Chapter 02](../b01-transformation-arc/02-the-problem.md#one-lifecycle-for-every-change) applies to the migration. This chapter is its full statement.
 
 ## Five change classes
 
@@ -98,7 +98,7 @@ The rule is enforced by measurement as well as by the question. The weekly asses
 
 The path above governs changes to the estate. Changes to the record itself (a rule, a delegation matrix, a schema, a plan) travel the same path in repository form: the change is a pull request, and the pull request is the authorization.
 
-The program's design for a pull request against the record:
+The workbook's recommended design for a pull request against the record:
 
 1. **The registry moves with the change.** The pull request updates the document registry entry for every artifact it adds, changes, supersedes or retires.
 2. **Doctrinal changes carry a decision record.** Superseding, retiring or changing the scope of a document needs a reviewed decision record in the same change. A direct commit with no decision record behind it is a drift signal ([Chapter 03](03-one-authoritative-record.md#changing-the-record-and-measuring-against-it)).
@@ -115,7 +115,7 @@ FedRAMP's 2026 change-management indicators point the same way for cloud service
 
 ## Two identities, not one
 
-The identity that decides a change and the identity that carries it out are kept apart. The governance layer validates plans, signs commits, enforces boundary rules and writes audit entries, but never touches a target. The execution layer takes an authorized plan, calls the adapters and writes back a structured result, but decides nothing. [Book 01, Chapter 03](../b01-transformation-arc/03-platform-foundation.md#separation-of-governance-and-execution) describes the split. The program's design gives each side its own:
+The identity that decides a change and the identity that carries it out are kept apart. The governance layer validates plans, signs commits, enforces boundary rules and writes audit entries, but never touches a target. The execution layer takes an authorized plan, calls the adapters and writes back a structured result, but decides nothing. [Book 01, Chapter 03](../b01-transformation-arc/03-platform-foundation.md#separation-of-governance-and-execution) describes the split. The workbook's recommended design gives each side its own:
 
 - **Service principal.** A compromised execution identity can't approve its own work, and a compromised governance identity can't reach the estate.
 - **Credential store.** No secret serves both sides.
@@ -176,7 +176,7 @@ Clause 4 is the strictest part of the path, and it gets its own rule. A remediat
 
 ![Closure provenance: a closure carrying its lineage and verification payload enters the evidence stream; a human-only closure is a flagged exception, counted separately; reports are derived from both and can be re-run.](../../images/diagrams/b13-governance/svg/ch04-closure-record.svg){#fig-ch04-closure-record fig-alt="Left to right. A slate card, lineage, lists what the close carries: originating record, authorization, just-in-time activation and verification payload. It leads to a violet card, the integrity-protected closure record, hashed and signed with time and checker identity. From there a green arrow leads to a green card, payload present: the evidence stream, which counts toward control tests and service levels; and a dashed amber arrow leads to an amber card, no payload: the exception state, human-only closure that is flagged, counted separately and never aggregated. Both lead to a violet card, reports as derivations, regenerated from closure records and diffed; the arrow from the exception state is dashed."}
 
-The rule has three requirements, all program design:
+The rule has three requirements, all recommended design:
 
 1. **Every closure carries provenance.** The closing update carries the verification payload that justified it, with a timestamp and the identity of the checking mechanism. The close *is* the contract: a closure without a payload doesn't validate.
 2. **Human-only closure is an exception state, not a path.** Operations need an escape hatch, so it stays possible. But it is visibly flagged, counted separately and never silently aggregated into control tests, continuous-monitoring evidence or service-level attainment. A pipeline that can't tell probe-backed closures from attested-only ones is attesting fiction.
@@ -190,7 +190,7 @@ A migration wave is the same path run many times. The modernization plan origina
 
 ## How the path lines up with the controls
 
-The path is the program's design, not a federal requirement. It is built to make the following controls easy to show. The statements below are summarized from SP 800-53 Rev. 5, release 5.2.0; baselines are NIST SP 800-53B and FedRAMP's 2026 Rev5 control reference.[^c04-sp80053][^c04-fedramp-cm][^c04-fedramp-au][^c04-fedramp-sa]
+The path is the workbook's recommended design, not a federal requirement. It is built to make the following controls easy to show. The statements below are summarized from SP 800-53 Rev. 5, release 5.2.0; baselines are NIST SP 800-53B and FedRAMP's 2026 Rev5 control reference.[^c04-sp80053][^c04-fedramp-cm][^c04-fedramp-au][^c04-fedramp-sa]
 
 | Control | What it asks | NIST baseline | FedRAMP Rev5 classes | Where the path supports it |
 |---|---|---|---|---|

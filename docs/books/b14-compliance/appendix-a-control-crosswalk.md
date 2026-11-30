@@ -1,6 +1,6 @@
 ---
 title: "Appendix A — Control Crosswalk"
-description: "The NIST SP 800-53 Rev. 5 controls the Federal Modernization Program addresses, family by family: each control's identifier and title, its NIST SP 800-53B baselines and its FedRAMP 2026 class membership as separate facts, the workbook book and chapter that carries it, and whether the program's design closes it, partly closes it or leaves it open."
+description: "The NIST SP 800-53 Rev. 5 controls the Federal Modernization Program addresses, family by family: each control's identifier and title, its NIST SP 800-53B baselines and its FedRAMP 2026 class membership as separate facts, the workbook book and chapter that carries it, and whether the workbook's recommended design closes it, partly closes it or leaves it open."
 doc-type: workbook-chapter
 audience: [Executive, Technical, Customer]
 family: b14-compliance
@@ -19,12 +19,12 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this appendix
-The reverse index for [Chapter 03](03-the-baseline-and-the-crosswalk.md): for every NIST SP 800-53 Rev. 5 control the program addresses, its title, the NIST SP 800-53B baselines that select it, the FedRAMP 2026 classes whose Rev5 baselines include it, the workbook chapter that builds or operates it, and its status in the program's design. Then what the crosswalk shows when the columns are read together, where it corrects its source, and the sources it was checked against.
+The reverse index for [Chapter 03](03-the-baseline-and-the-crosswalk.md): for every NIST SP 800-53 Rev. 5 control the program addresses, its title, the NIST SP 800-53B baselines that select it, the FedRAMP 2026 classes whose Rev5 baselines include it, the workbook chapter that builds or operates it, and its status in the workbook's recommended design. Then what the crosswalk shows when the columns are read together, where it corrects its source, and the sources it was checked against.
 :::
 
 ::: {.callout-important}
 ## A coverage index, not a compliance claim
-A row here points to the chapter that treats a control as its subject. It doesn't claim the control is satisfied, inherited or shared on any system; that depends on the system's boundary and on the assessor's determination, and the authorizing official alone accepts residual risk. The status column is the program's design, not an assessment result. Control identifiers, titles, baselines and class memberships were checked on October 21, 2026.
+A row here points to the chapter that treats a control as its subject. It doesn't claim the control is satisfied, inherited or shared on any system; that depends on the system's boundary and on the assessor's determination, and the authorizing official alone accepts residual risk. The status column is the workbook's recommended design, not an assessment result. Control identifiers, titles, baselines and class memberships were checked on October 21, 2026.
 :::
 
 ## How to read the crosswalk
@@ -33,12 +33,12 @@ A row here points to the chapter that treats a control as its subject. It doesn'
 - **NIST SP 800-53B.** The NIST baselines that select the control: L, M and H for the Low, Moderate and High security baselines, and "Privacy" for the privacy baseline, which applies to systems whatever their impact level.[^aA-53b] Release 5.2.0 of SP 800-53B made no changes to the baselines.[^aA-53b] Membership was read from NIST's OSCAL baseline profiles and cross-checked against the CSRC export; the two agree for every row.[^aA-cprt][^aA-profiles]
 - **FedRAMP 2026 class.** The FedRAMP Rev5 certification classes whose baselines include the control (B, C or D), read from the "FedRAMP Rev5 Baselines" line on each control in FedRAMP's Full Rev5 Control Reference.[^aA-fedramp-controls] FedRAMP's February 2026 notice set Class B to include the former Li-SaaS and Low baselines, Class C the Moderate baseline and Class D the High baseline.[^aA-ntc0004] "None" means the reference shows no class for that control. Keep this column apart from the NIST one: they often disagree, and the difference matters ([What the crosswalk shows](#what-the-crosswalk-shows)).
 - **Workbook chapter.** The chapter in Books 00 to 13 where the program builds, configures or operates the control, written as book and chapter (B12 Ch07 is Book 12, Chapter 07). A dash means no book from 00 to 13 carries it; the family's Book 14 chapter, named above each table, describes what the agency has to establish.
-- **Status (design).** The program's own design position, in three values:
-  - **Closed**: a workbook chapter builds the mechanism, and the program's design records a machine-checked proof for it in the authoritative record. A control closes only when the mechanism exists and its proof is recorded ([Chapter 04](04-closure-with-proof.md)).
+- **Status (design).** The workbook's recommended position, in three values:
+  - **Closed**: a workbook chapter builds the mechanism, and the workbook's recommended design records a machine-checked proof for it in the authoritative record. A control closes only when the mechanism exists and its proof is recorded ([Chapter 04](04-closure-with-proof.md)).
   - **Partly closed**: one half is in place. Usually a workbook chapter builds the mechanism, but the program doesn't yet record a proof for the control; the claim rests on the chapter's prose and the evidence it describes.
   - **Open**: the program describes the control, in Book 14 or in the Federal Compliance volumes, but no workbook book from 00 to 13 builds its mechanism and no proof is recorded. Most open rows are policies, plans and program-level functions the agency has to establish itself.
 
-The program's design moves a row from partly closed to closed by recording its proof, not by writing more about it. Treat every status as dated: a closed row reopens when its evidence stops arriving ([Book 13, Chapter 07](../b13-governance/07-evidence-over-attestation.md)).
+The workbook's recommended design moves a row from partly closed to closed by recording its proof, not by writing more about it. Treat every status as dated: a closed row reopens when its evidence stops arriving ([Book 13, Chapter 07](../b13-governance/07-evidence-over-attestation.md)).
 
 ## What the crosswalk shows
 
@@ -156,7 +156,7 @@ One authoritative baseline, every change to it controlled, and the estate compar
 
 ### Contingency Planning (CP)
 
-Apart from the telecommunications controls, which the network book designs, the contingency family is open in the program's design. [Chapter 06](06-contingency-and-continuity.md) describes the plan, the testing and the alternate sites the agency has to establish.
+Apart from the telecommunications controls, which the network book designs, the contingency family is open in the workbook's recommended design. [Chapter 06](06-contingency-and-continuity.md) describes the plan, the testing and the alternate sites the agency has to establish.
 
 | Control | Title | NIST SP 800-53B | FedRAMP 2026 class | Workbook chapter | Status (design) |
 |---|---|---|---|---|---|
@@ -251,7 +251,7 @@ Termination and transfer are leaver and mover events driven by the HR record ([B
 
 ### Personally Identifiable Information Processing and Transparency (PT)
 
-The PT family is open in the program's design: no infrastructure book establishes the authority to process, the purposes, consent or notice. [Chapter 08](08-privacy-pii-processing.md) describes what the agency's privacy program has to put in place; [Book 03, Appendix B](../b03-hr-identity/appendix-b-security-and-privacy.md) applies the same questions to the HR-to-identity data flow.
+The PT family is open in the workbook's recommended design: no infrastructure book establishes the authority to process, the purposes, consent or notice. [Chapter 08](08-privacy-pii-processing.md) describes what the agency's privacy program has to put in place; [Book 03, Appendix B](../b03-hr-identity/appendix-b-security-and-privacy.md) applies the same questions to the HR-to-identity data flow.
 
 | Control | Title | NIST SP 800-53B | FedRAMP 2026 class | Workbook chapter | Status (design) |
 |---|---|---|---|---|---|
@@ -330,7 +330,7 @@ Flaw remediation, malicious code protection and monitoring are security operatio
 
 ### Supply Chain Risk Management (SR)
 
-The supply chain family is open in the program's design: no infrastructure book builds supplier assessment, the plan, the acquisition terms, notification agreements or component authenticity, and they are the agency's to establish. [Chapter 07](07-supply-chain-risk-management.md) covers them.
+The supply chain family is open in the workbook's recommended design: no infrastructure book builds supplier assessment, the plan, the acquisition terms, notification agreements or component authenticity, and they are the agency's to establish. [Chapter 07](07-supply-chain-risk-management.md) covers them.
 
 | Control | Title | NIST SP 800-53B | FedRAMP 2026 class | Workbook chapter | Status (design) |
 |---|---|---|---|---|---|
@@ -350,7 +350,7 @@ The control-by-control mapping behind this appendix was drafted in July 2026, ag
 | Source said | What the record shows |
 |---|---|
 | Each control maps to a "FedRAMP 20x KSI" such as KSI-IAM, KSI-MLA or KSI-022 | FedRAMP's 2026 Key Security Indicators are 46 outcome statements in ten themes, each with its own identifier (for example KSI-CED-RAT for reviewing training) and its own list of related controls; no indicator is numbered KSI-022, and a theme prefix such as KSI-IAM names a group, not an indicator.[^aA-ksi] The indicators bind cloud service providers seeking certification, not agencies. This appendix drops the column; [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) maps the governance controls to the current indicators. |
-| A control is "addressed" when a volume or book of the compliance series treats it | The index now names the workbook chapter that builds the control, and says separately whether the program's design records its proof. Many rows the source listed as addressed have no build chapter; they are open here. |
+| A control is "addressed" when a volume or book of the compliance series treats it | The index now names the workbook chapter that builds the control, and says separately whether the workbook's recommended design records its proof. Many rows the source listed as addressed have no build chapter; they are open here. |
 | Control titles as written in each volume | Every title was rechecked against release 5.2.0. The source's titles were right in substance; capitalization now follows NIST's, for example "Multi-factor," "Re-authentication" and "Denial-of-service Protection."[^aA-cprt] |
 | Baseline position not stated | Both NIST baselines and FedRAMP classes are given for every row, as separate columns. |
 

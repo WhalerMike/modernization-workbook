@@ -30,7 +30,7 @@ The track is a sequence of builds, but its purpose is not to repeat the books. A
 
 ## Who the track is for
 
-The track serves every technical role that changes the estate. The roles below are illustrative; the program's design is that every engineer takes Module 0, the modules for the areas they build or run, and Module 10.
+The track serves every technical role that changes the estate. The roles below are illustrative; the workbook's recommended design is that every engineer takes Module 0, the modules for the areas they build or run, and Module 10.
 
 | Role | Core modules | NICE Framework work role (example mapping) |
 |---|---|---|
@@ -48,7 +48,7 @@ The work role names are from NICE Framework Components version 2.2.0, which list
 
 ## The rule of the track
 
-Every module ends the same way, and the rule is the program's design:
+Every module ends the same way, and the rule is the workbook's recommended design:
 
 ::: {.callout-important}
 ## Done means it works and the evidence has landed
@@ -130,7 +130,7 @@ Each module below lists what it builds, the book that teaches it, its prerequisi
 
 **Build:** the Conditional Access policy set and its persona model ([Book 04, Chapters 03 and 07](../b04-access/07-the-conditional-access-policy-library.md)), the privileged role tiers and emergency access accounts ([Chapter 04](../b04-access/04-privileged-roles-and-tiers.md)), and approval-gated activation of administrative roles ([Chapter 08](../b04-access/08-pim-self-request-with-approval.md)).
 
-**Lab:** create the emergency access accounts first. Then deploy one Conditional Access policy in report-only mode and review its results; the program's design is at least seven days in report-only before enforcement, with two to four weeks preferred. Configure one eligible administrative role with approval and an access review, and activate it.
+**Lab:** create the emergency access accounts first. Then deploy one Conditional Access policy in report-only mode and review its results; the workbook's recommended design is at least seven days in report-only before enforcement, with two to four weeks preferred. Configure one eligible administrative role with approval and an access review, and activate it.
 
 **Evidence:** the report-only results, and the role's activation and audit trail. The trail of activations is the evidence for least privilege, not the policy definition.
 
@@ -204,7 +204,7 @@ Each module below lists what it builds, the book that teaches it, its prerequisi
 
 Modules 1, 2, 6 and 7 are a real dependency chain: address before you identify, identify before you shape transport, and shape transport before you place data. Certificates (Module 3) come before network access control enforces. Access (Module 4) follows identity; devices, the cloud platform and security operations then run in parallel. Day-two operations comes last.
 
-The program's design is to pair each build module with the compliance module that reads its evidence, and to run the pair together where staffing allows, so an engineer and an ISSO work from the same records:
+The workbook's recommended design is to pair each build module with the compliance module that reads its evidence, and to run the pair together where staffing allows, so an engineer and an ISSO work from the same records:
 
 | Build module | Compliance module |
 |---|---|

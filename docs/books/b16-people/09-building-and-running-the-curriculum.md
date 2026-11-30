@@ -34,11 +34,11 @@ Federal guidance already points the curriculum at change. OPM's rule requires tr
 
 NIST's learning-program guide gives the scheduling rule. SP 800-50 Rev. 1 describes a learning program's life cycle in four phases, plan and strategy, analysis and design, development and implementation, and assessment and improvement, which "can occur in sequence or simultaneously."[^c09-sp80050] It asks the program to keep one primary calendar, possibly automated in the learning management system, and to align it "with organizational availability, such as observed holidays, planned events, major IT releases," and anything else that would collide with training.[^c09-sp80050] In this program the major IT releases are the waves, so the calendar is built backwards from the roadmap's dates.
 
-The program's design is a short planning rule: **no gate is scheduled without its training dates, and no wave is scheduled without its training window.** The program office puts both on the same plan, so a wave that slips moves its training with it.
+The workbook's recommended design is a short planning rule: **no gate is scheduled without its training dates, and no wave is scheduled without its training window.** The program office puts both on the same plan, so a wave that slips moves its training with it.
 
 ## What each phase and gate needs people to know
 
-Book 01 sets seven phases and six gates.[^c09-roadmap] [Chapter 01](01-people-close-the-gap.md) introduced the training check at each gate; this table is its schedule. It lists who must be trained before each gate and what they need. The populations come from the role models of [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md) and [Book 01, Chapter 09](../b01-transformation-arc/09-who-leads-the-transformation.md); the module content is in Chapters [03](03-the-compliance-track.md) to [07](07-end-user-training.md). The assignments and timing are the program's design.
+Book 01 sets seven phases and six gates.[^c09-roadmap] [Chapter 01](01-people-close-the-gap.md) introduced the training check at each gate; this table is its schedule. It lists who must be trained before each gate and what they need. The populations come from the role models of [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md) and [Book 01, Chapter 09](../b01-transformation-arc/09-who-leads-the-transformation.md); the module content is in Chapters [03](03-the-compliance-track.md) to [07](07-end-user-training.md). The assignments and timing are the workbook's recommended design.
 
 | Phase and gate | Who must be ready | What they need before the gate (design) |
 |---|---|---|
@@ -70,7 +70,7 @@ Orientation comes before either track, and it is the whole requirement for some 
 
 ## Just-in-time training before each wave
 
-Each wave runs the same training cycle, timed against the wave's enforcement date. [Chapter 07](07-end-user-training.md) sets the user-facing messages for a wave on the 60, 45, 30, 15, 7 and 1 day cadence Microsoft recommends; the training cycle runs on the same clock, so a user hears about a module in the same message that tells them the date. The training-side milestones below are the program's design, set from the pilot and adjusted afterwards; the agency should replace them with its own once it has measured how long its people retain what they learn.
+Each wave runs the same training cycle, timed against the wave's enforcement date. [Chapter 07](07-end-user-training.md) sets the user-facing messages for a wave on the 60, 45, 30, 15, 7 and 1 day cadence Microsoft recommends; the training cycle runs on the same clock, so a user hears about a module in the same message that tells them the date. The training-side milestones below are the workbook's recommended design, set from the pilot and adjusted afterwards; the agency should replace them with its own once it has measured how long its people retain what they learn.
 
 | When, before enforcement (design) | Who | What |
 |---|---|---|
@@ -106,9 +106,9 @@ Four further rules shape the cycle.
 | **Accessible documents** | The same success criteria, applied to the document (E205.4 substitutes "document" for "web page")[^c09-1194] | Job aids and guides are published as web pages where possible, since M-24-08 makes HTML the default for online content; a Word or PDF file is tagged, has real headings, and passes the authoring tool's accessibility checker and a screen-reader read-through[^c09-m2408] |
 | **Accessible assessments** | Time limits can be turned off, adjusted to at least ten times the default, or extended (2.2.1, A); pages that "submit user test responses" are reversible, checked or confirmed (3.3.4, AA); labels and text error messages (3.3.2 and 3.3.1, A) | No timed quiz unless timing is essential to what is assessed; a review-and-confirm step before submission; drag-and-drop and hotspot questions have a keyboard alternative; images in questions have text alternatives that don't give the answer away |
 
-: Accessible training content. Success criteria and levels from WCAG 2.0;[^c09-wcag20] the checks are the program's design. {.striped .hover}
+: Accessible training content. Success criteria and levels from WCAG 2.0;[^c09-wcag20] the checks are the workbook's recommended design. {.striped .hover}
 
-Assessments need one more thing beyond conformance. A learner may need an accommodation that the content can't build in, such as extra time on a proctored certification exam. M-24-08 reminds agencies that Section 501 of the Rehabilitation Act may require modifying technology or providing assistive technology as a reasonable accommodation for an employee with a disability.[^c09-m2408] The program's design routes those requests through the agency's reasonable accommodation process, not through the instructor, and the learning management system records the result the same way as any other ([Chapter 05](05-assessment-and-certification.md)). Vendor courses and labs ([Chapter 06](06-vendor-training-and-labs.md)) are bought technology: ask for the vendor's Accessibility Conformance Report and validate it, as [Book 18, Chapter 06](../b18-application-modernization/06-compliance-by-design.md#section-508-gate) describes. M-24-08 also asks agencies to train all staff on steps such as creating accessible documents, so the module owners who write the curriculum are the first audience for that training.[^c09-m2408]
+Assessments need one more thing beyond conformance. A learner may need an accommodation that the content can't build in, such as extra time on a proctored certification exam. M-24-08 reminds agencies that Section 501 of the Rehabilitation Act may require modifying technology or providing assistive technology as a reasonable accommodation for an employee with a disability.[^c09-m2408] The workbook's recommended design routes those requests through the agency's reasonable accommodation process, not through the instructor, and the learning management system records the result the same way as any other ([Chapter 05](05-assessment-and-certification.md)). Vendor courses and labs ([Chapter 06](06-vendor-training-and-labs.md)) are bought technology: ask for the vendor's Accessibility Conformance Report and validate it, as [Book 18, Chapter 06](../b18-application-modernization/06-compliance-by-design.md#section-508-gate) describes. M-24-08 also asks agencies to train all staff on steps such as creating accessible documents, so the module owners who write the curriculum are the first audience for that training.[^c09-m2408]
 
 ### How the workbook's own videos measure up
 
@@ -131,7 +131,7 @@ A program that reuses these videos in its curriculum should treat them like any 
 
 ## Train-the-trainer
 
-A program that moves division by division can't send every user to the same few experts. It needs instructors and champions of its own, and it needs them to teach the same content the same way. The program's design is a three-level cascade.
+A program that moves division by division can't send every user to the same few experts. It needs instructors and champions of its own, and it needs them to teach the same content the same way. The workbook's recommended design is a three-level cascade.
 
 1. **Module owners** write and maintain each module. They are the subject-matter experts for the book chapters the module teaches, normally from the workstream that owns the platform. SP 800-50 Rev. 1 gives this group the job of determining "the task, knowledge, and skill requirements of the roles," identifying gaps, and guiding the development and review of materials.[^c09-sp80050]
 2. **Instructors** deliver role-based and help desk training. Each instructor qualifies by passing the module's own assessment, then by teaching back a session that a module owner observes. The program's suggestion is that every module has at least two qualified instructors, which is the same cross-training rule [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md#the-people-the-program-needs) applies to every workstream.
@@ -147,7 +147,7 @@ The curriculum teaches the books, and the books change. Microsoft renames a feat
 
 SP 800-53 already requires the update. Literacy training content is updated at the agency's frequency "and following" events the agency defines, and role-based training content the same way.[^c09-sp80053] SP 800-50 Rev. 1 quotes the control's discussion: events that may prompt an update "include, but are not limited to, assessment or audit findings, security incidents or breaches, or changes in applicable laws, Executive Orders, directives, regulations, policies, standards, and guidelines."[^c09-sp80050] What's missing in most programs is a way to see those events.
 
-The program's design makes the link between a module and its sources explicit and checks it on a schedule.
+The workbook's recommended design makes the link between a module and its sources explicit and checks it on a schedule.
 
 - **Every module records what it teaches from.** Its record lists the book chapters it is derived from, with the date or version of each, the rule [Book 00, Principle 1](../b00-orientation/04-the-principles.md#principle-1) applies to every derived artifact: it cites the document and version it came from.
 - **A scheduled check watches the sources.** The workbook's own maintenance pattern is a scheduled job that re-checks the sources the books cite and the federal and vendor publication feeds, and reports which chapters a change affects. Any equivalent works: a weekly review of the books' change history, a subscription to the publishers' feeds, or a tool. The point is that a change in a source produces a list of affected chapters without anyone having to remember to look.
@@ -163,7 +163,7 @@ The learning management system is the system of record for individual training. 
 
 OPM requires the records. Each agency "shall maintain records of training plans, expenditures, and activities" in a form that lets it submit them to OPM "through the OPM Governmentwide Electronic Data Collection System," and must establish a schedule of records for them under NARA's regulations.[^c09-cfr410] SP 800-53's AT-4 asks the agency to "document and monitor" security and privacy training and to retain individual training records for a period it defines.[^c09-sp80053] SP 800-50 Rev. 1 adds the practical requirement: an LMS "should provide the capabilities to track all necessary measures, such as training registration, attendance, and completion," and anything delivered outside it, face to face, virtual or hybrid, still needs a way to record each learner's participation and performance.[^c09-sp80050]
 
-The program's design for a completion record:
+The workbook's recommended design for a completion record:
 
 | Field | Why it is there |
 |---|---|

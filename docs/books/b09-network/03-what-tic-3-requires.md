@@ -202,7 +202,7 @@ The TIC Program Guidebook is clear that TIC doesn't replace or negate telemetry 
 Two consequences belong in a program plan, not in a cutover runbook:
 
 - **CLAW onboarding is a three-party effort** (agency, CISA and the SASE or SD-WAN provider) with its own lead time. It belongs on the critical path next to the authorization package for local breakout.
-- **MTIPS shouldn't be decommissioned before CLAW telemetry is confirmed flowing.** Cutting the circuits first trades a gap in transport for a gap in CISA visibility, which is worse than the position being fixed. The exit criterion for leaving MTIPS is confirmed CLAW parity, not branch cutover completion. This is the program's design position, derived from the Branch Office use case's requirement to preserve CISA visibility.[^c03-branch]
+- **MTIPS shouldn't be decommissioned before CLAW telemetry is confirmed flowing.** Cutting the circuits first trades a gap in transport for a gap in CISA visibility, which is worse than the position being fixed. The exit criterion for leaving MTIPS is confirmed CLAW parity, not branch cutover completion. This is the workbook's recommended position, derived from the Branch Office use case's requirement to preserve CISA visibility.[^c03-branch]
 
 CLAW was earlier called the "Cloud Log Aggregation Warehouse," and older documents, including this book's sources, still use that name. CISA's current name is **Comprehensive** Log Aggregation Warehouse; the Program Guidebook's July 2025 revision changed the word from "Cloud" to "Comprehensive."[^c03-guidebook]
 

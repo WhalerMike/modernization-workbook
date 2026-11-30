@@ -55,7 +55,7 @@ Every application and service principal in the tenant has a row in the authorita
 |---|---|---|---|
 | **Business owner** | The accountable person for the application as a business capability, who approves its access and answers for its retirement | The record, mastered from the system inventory; mirrored in the app's `serviceManagementReference`, not in the Entra Owners list | Risk-based recommended: the program keeps the approver out of Owners because an owner can add a credential and act as the app ([Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md#ownership)) |
 | **Technical owner** | Two named people who configure the app in Entra ID | The Entra Owners list, checked against the record | Microsoft-recommended: keep owners minimal, review them every few months, and keep at least two where possible[^c14g-best] |
-| **Data classification** | The highest classification of data the app can read or write, and the system's FIPS 199 impact level | The record (system security plan and data inventory) | Mandated in substance: FIPS 199 categorization of the system the app belongs to ([Book 18, Chapter 02](../b18-application-modernization/02-triaging-the-portfolio.md#the-six-triage-criteria)); the per-app field is the program's design |
+| **Data classification** | The highest classification of data the app can read or write, and the system's FIPS 199 impact level | The record (system security plan and data inventory) | Mandated in substance: FIPS 199 categorization of the system the app belongs to ([Book 18, Chapter 02](../b18-application-modernization/02-triaging-the-portfolio.md#the-six-triage-criteria)); the per-app field is the workbook's recommended design |
 | **Permissions justification** | For each application permission and tenant-wide delegated grant, why it is needed and who approved it | The record; the grants themselves from the tenant | Risk-based recommended, supporting AC-6 least privilege for processes acting on behalf of users[^c14g-sp80053] |
 | **Credential type** | Managed identity, federated credential, certificate, client secret or none, with each credential's expiry | The tenant | Microsoft-recommended order: managed identity, then federation, then certificate, never a secret ([Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md#credentials)) |
 | **Last activity** | The most recent sign-in as client or resource, delegated or app-only | The tenant's service principal sign-in activity report | Risk-based recommended; the report is in preview (see Prerequisites) |
@@ -64,7 +64,7 @@ Every application and service principal in the tenant has a row in the authorita
 
 : The eight fields every application and service principal carries {.striped .hover}
 
-**The program's rule:** no high-impact workload is ownerless. An application is *high-impact* when its system is FIPS 199 high in any objective, or when it holds an application permission or directory role on the program's high-privilege list ([Book 04, Chapter 06](../b04-access/06-who-decides-access.md#risk-tiers-set-the-approval-chain) holds the tiers). It is *ownerless* when the record names no business owner, or the Owners list holds fewer than one person still employed in that role. An ownerless high-impact application is the closure map's "ownerless privileged app," and it is handled first.
+**The workbook's recommended rule:** no high-impact workload is ownerless. An application is *high-impact* when its system is FIPS 199 high in any objective, or when it holds an application permission or directory role on the program's high-privilege list ([Book 04, Chapter 06](../b04-access/06-who-decides-access.md#risk-tiers-set-the-approval-chain) holds the tiers). It is *ownerless* when the record names no business owner, or the Owners list holds fewer than one person still employed in that role. An ownerless high-impact application is the closure map's "ownerless privileged app," and it is handled first.
 
 **Unknown workloads.** A service principal in the tenant with no row in the record is an *unknown workload*. The program's response follows the orphan rule in the [Non-Person Identity guide](../guides/non-person-identity-implementation.md#orphans): the identity governance office takes interim ownership, the app is treated as Tier 1, and once the finding is confirmed a person deactivates it (nothing is deleted) and the 30-day claim window starts. Deactivation stops new tokens; existing tokens stay valid until they expire. Where an unknown workload can't be deactivated yet because something depends on it, restrict it instead: require assignment on its service principal, so only assigned users and clients get tokens,[^c14g-assign] and, for single-tenant service principals with Workload ID Premium, add a Conditional Access policy for workload identities ([Non-Person Identity guide, Step 4](../guides/non-person-identity-implementation.md#step-4-cut-privilege)).
 
@@ -81,7 +81,7 @@ Run the export and the gap report on one system's applications first, chosen bec
 
 ### Report-only or audit phase {#app-report-only}
 
-The export and the gap report change nothing. Run them weekly for four weeks across the tenant before any app is deactivated or restricted, and read three numbers from them: unknown workloads, ownerless high-impact apps and stale apps (no activity in 90 days, the program's threshold, *design guidance*, settled as [WD-148](../../about/decision-register.md#wd-148)). Each week's report goes to the identity governance office, which confirms or dismisses each row.
+The export and the gap report change nothing. Run them weekly for four weeks across the tenant before any app is deactivated or restricted, and read three numbers from them: unknown workloads, ownerless high-impact apps and stale apps (no activity in 90 days, the workbook's recommended threshold, *design guidance*, [WD-148](../../about/decision-register.md#wd-148)). Each week's report goes to the identity governance office, which confirms or dismisses each row.
 
 **Step 1. Export what the tenant knows.** Connect, then run the export. Replace `<out-dir>` with a folder the evidence store collects from.
 
@@ -211,7 +211,7 @@ The identity governance office owns the record's application rows and the weekly
 
 A client secret is a password an application keeps. Microsoft's guidance is not to use them, and to prefer managed identities, then federated credentials, then certificates ([Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md#credentials)). The tenant enforces the order with an application management policy, set up in the [Non-Person Identity guide, Step 3](../guides/non-person-identity-implementation.md#step-3-set-the-credential-rules); this section is the governance around it: what an exception needs, where a secret lives, how long it lasts, how quickly it is rotated, how it is replaced, and how secrets are kept out of code.
 
-| Rule | The program's position | Authority |
+| Rule | The workbook's recommended position | Authority |
 |---|---|---|
 | **Default prohibition** | No new client secrets or symmetric keys on any application created after the policy's effective date; certificates capped at 180 days | Microsoft-recommended settings for the application management policy ([Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md#enforcing-the-order-with-app-management-policies)); ScubaGear checks related SHOULD policies MS.AAD.5.5v1 to 5.7v1, none a BOD 25-01 required configuration |
 | **Managed-identity preference** | A workload on Azure or an Arc-enabled server uses a managed identity; one with its own OIDC issuer uses a federated credential; a certificate only where neither applies | Microsoft-recommended ([Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md#credentials)); conversion follows the [service account migration guide, Migration C](../guides/service-account-migration.md#migration-c) and the [Non-Person Identity guide, Step 5](../guides/non-person-identity-implementation.md#step-5-convert-with-a-parallel-run) |
@@ -226,9 +226,9 @@ A client secret is a password an application keeps. Microsoft's guidance is not 
 
 **Exception criteria.** An application may hold a client secret only when all four hold, and the exception names them: (1) the software can't use a certificate, a federated credential or a managed identity, shown by the vendor's documentation or a test, not by assertion; (2) the app is not Tier 1, or the CISO approves a Tier 1 exception personally; (3) a replacement date is set, at most one year out, tied to a vendor release, a [Book 18](../b18-application-modernization/index.md) disposition or a conversion wave; and (4) the secret is vaulted and rotated within the windows below. The identity governance office and the CISO approve, as [Book 04, Chapter 06](../b04-access/06-who-decides-access.md#exceptions) sets out, and the exception is per-application, recorded in the application management policy as an app-specific exemption and in the exception register.
 
-The rotation windows below are the program's settled position ([WD-148](../../about/decision-register.md#wd-148), risk-based recommended).
+The rotation windows below are the workbook's position ([WD-148](../../about/decision-register.md#wd-148), risk-based recommended).
 
-| Event | Rotation window (program decision) | Who acts |
+| Event | Rotation window (recommended) | Who acts |
 |---|---|---|
 | Scheduled rotation of an excepted secret | Before 80% of its lifetime has elapsed, and no later than 30 days before expiry | The app's technical owner; raised automatically |
 | Certificate renewal | 30 days before expiry, with the new credential uploaded to the app registration before the old one is removed | Technical owner; [Non-Person Identity guide, Step 3](../guides/non-person-identity-implementation.md#step-3-set-the-credential-rules) item 5 |
@@ -238,7 +238,7 @@ The rotation windows below are the program's settled position ([WD-148](../../ab
 
 : Rotation windows {.striped .hover}
 
-These windows are the program's choice. SP 800-53 IA-5 leaves the time period for changing authenticators to the organization;[^c14g-sp80053] Key Vault's own rotation pattern publishes its near-expiry event 30 days before a secret expires,[^c14g-kv-rotate] which is why the scheduled window ends there.
+These windows are the workbook's recommendation. SP 800-53 IA-5 leaves the time period for changing authenticators to the organization;[^c14g-sp80053] Key Vault's own rotation pattern publishes its near-expiry event 30 days before a secret expires,[^c14g-kv-rotate] which is why the scheduled window ends there.
 
 ### Prerequisites {#sec-prerequisites}
 
@@ -357,7 +357,7 @@ The identity governance office owns the exception register and the replacement p
 
 [Chapter 06](06-the-drift-engine.md) compares the estate with the record, and [Chapter 02](02-drift-is-the-primary-threat.md) argues drift is the primary threat. For the tenant's security configuration, comparison needs two things the platforms don't give by default: a dated export of each control's settings, and a rule that says which differences matter. This section gives both for eight domains.
 
-| Domain | What is exported | Export source | Drift rule (program design) | Class and default severity ([Chapter 06](06-the-drift-engine.md)) |
+| Domain | What is exported | Export source | Drift rule (recommended design) | Class and default severity ([Chapter 06](06-the-drift-engine.md)) |
 |---|---|---|---|---|
 | Conditional Access | Policies and named locations | Graph v1.0 `identity/conditionalAccess/policies`, `namedLocations` | Any change to state, conditions, grant or session controls, or exclusions not in an approved change; any policy moved to Off or Report-only | Authorization; P1 when an enforced policy weakens, otherwise P2 |
 | PIM | Role settings (rules) for directory roles | Graph v1.0 `policies/roleManagementPolicies` with `rules`[^c14g-pim] | Activation duration, approval, justification, authentication context or notification rule differs from the baseline | Authorization; P2 |
@@ -372,7 +372,7 @@ The identity governance office owns the exception register and the replacement p
 
 Safe Links and Safe Attachments need Defender for Office 365 (**license-dependent**); Global Secure Access needs its own licensing, and its engineering is in the Global Secure Access implementation guide (listed on the [Books page](../index.md)) and [Book 09](../b09-network/index.md). An export that returns nothing because a product isn't licensed is recorded as *not applicable*, not as a pass.
 
-**Two ways to collect.** Microsoft now offers configuration monitoring as a service, and the scripted export below works everywhere. The program uses the service where it is available and the script where it isn't, and keeps both outputs in the same evidence store.
+**Two ways to collect.** Microsoft now offers configuration monitoring as a service, and the scripted export below works everywhere. The workbook recommends the service where it is available and the script where it isn't, and keeps both outputs in the same evidence store.
 
 - **Tenant Configuration Management (TCM).** Microsoft Graph's Tenant Configuration Management APIs, surfaced in the Entra admin center as configuration management under Microsoft Entra Tenant Governance, take snapshots of current settings across Entra, Exchange Online, Intune, Defender, Purview and Teams, hold a JSON baseline, run monitors every six hours and report each drift with the properties that differ.[^c14g-tcm] A tenant can have up to 30 monitors and 800 monitored resources a day, snapshots are kept for seven days, a fixed drift is deleted 30 days after it is resolved, and changing a monitor's baseline deletes its earlier results and drifts,[^c14g-tcm-limits] so the program copies results to its own store on every run. The Basic capacity comes with Entra ID P1 or P2; ID Governance licenses add capacity (**license-dependent**).[^c14g-tcm-lic] It detects and reports; it doesn't deploy or remediate.[^c14g-m365dsc] **Environment-dependent:** the TCM API pages list the global service (Nov 11, 2026),[^c14g-tcm-cloud] so it is available to GCC tenants, which use the worldwide endpoint. Learn's pages disagree on its stage: the configuration management overview says the APIs are generally available, while the authentication setup page still refers to public preview;[^c14g-tcm][^c14g-tcm-auth] treat it as preview until Learn is consistent.
 - **Scripted export.** The script below reads each domain with the platform's own read cmdlets or Graph calls, normalizes the output, and commits it to a Git repository whose history is the baseline record. It runs wherever the cmdlets do, including GCC.
@@ -500,7 +500,7 @@ The governance platform team owns the export, the repository and the schedule; e
 
 [Book 04, Chapter 08](../b04-access/08-pim-self-request-with-approval.md#role-setting-export-and-exception-register) converts standing privileged assignments to eligible ones and produces two artifacts: a read-only export of every directory role's PIM settings with its list of permanent active assignments (`role-settings.csv`, `permanent-active.csv`), and a register of the permanent assignments that remain. This section is the governance side of that register: who approves an entry, when it expires, how often it is reviewed, how drift against the export is found, and what evidence the cycle leaves. It doesn't repeat the build or the scripts; it reads their output.
 
-**Authority:** Microsoft-recommended for eligible rather than permanent assignment of privileged roles and for emergency access accounts that stay permanently assigned (Learn, read Nov 11, 2026).[^c14g-pim-exc] Risk-based recommended for the approvers, expiry limits and drift severities below, which are the program's settled position on the risk of standing privilege ([WD-149](../../about/decision-register.md#wd-149)).
+**Authority:** Microsoft-recommended for eligible rather than permanent assignment of privileged roles and for emergency access accounts that stay permanently assigned (Learn, read Nov 11, 2026).[^c14g-pim-exc] Risk-based recommended for the approvers, expiry limits and drift severities below, which are the workbook's position on the risk of standing privilege ([WD-149](../../about/decision-register.md#wd-149)).
 **Applies:** License-dependent: Microsoft Entra ID P2 or Entra ID Governance for PIM. Environment-dependent: PIM and the Graph reads the export uses are available in the global service, which GCC uses, as [Book 04](../b04-access/08-pim-self-request-with-approval.md#role-setting-export-and-exception-register) records.
 
 **Who approves, for how long, and how often it is reviewed.** The register's `Category` decides the route. The routes reuse [Chapter 09](09-who-governs.md#who-accepts-exceptions)'s split between a bounded exception, which the CISO approves, and a risk acceptance, which the authorizing official decides.
@@ -597,7 +597,7 @@ Deactivating apps, denying vault secrets and enforcing push protection are the s
 
 : Requirements this chapter supports {.striped .hover}
 
-The control statements are from NIST's release 5.2.0 catalog.[^c14g-sp80053] These records support the controls; the organization still sets their parameters, policy and procedures, and the assessor decides whether each is satisfied. The indicators bind cloud service providers, not agencies; the program uses their names to describe its own measures. [Appendix A](appendix-a-requirements-mapping.md) maps the book's controls as a whole.
+The control statements are from NIST's release 5.2.0 catalog.[^c14g-sp80053] These records support the controls; the organization still sets their parameters, policy and procedures, and the assessor decides whether each is satisfied. The indicators bind cloud service providers, not agencies; the workbook uses their names to describe the measures it recommends. [Appendix A](appendix-a-requirements-mapping.md) maps the book's controls as a whole.
 
 ## Key takeaways {#c14-key-takeaways}
 

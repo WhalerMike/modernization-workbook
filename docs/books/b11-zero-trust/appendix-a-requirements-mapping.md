@@ -91,7 +91,7 @@ SP 800-207 sets out seven tenets of Zero Trust in its Section 2.1, and calls the
 
 ## NIST SP 800-53 controls a Zero Trust program asserts
 
-The program's design contract ([Chapter 03](03-what-the-mandates-require.md#the-design-contract-the-program-takes-from-the-mandates)) is meant to support, and produce evidence for, access control, continuous monitoring and incident response controls. These are the controls an agency's Zero Trust evidence most often supports. Titles and wording are from SP 800-53 Rev. 5, release 5.2.0.[^aA-53]
+The workbook's recommended design contract ([Chapter 03](03-what-the-mandates-require.md#the-design-contract-the-program-takes-from-the-mandates)) is meant to support, and produce evidence for, access control, continuous monitoring and incident response controls. These are the controls an agency's Zero Trust evidence most often supports. Titles and wording are from SP 800-53 Rev. 5, release 5.2.0.[^aA-53]
 
 | Control | What it asks | Addressed in | Closed by | Evidence |
 |---|---|---|---|---|

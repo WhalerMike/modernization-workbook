@@ -30,7 +30,7 @@ Why the old reasons for fragmenting data into many small authoritative stores ha
 
 The case for splitting data into many small databases rested on two claims: that one server couldn't carry the workload, and that independent services needed independent stores so they could deploy and fail independently. Both claims have weakened.
 
-The scaling claim weakened because single machines grew. A memory-optimized cloud virtual machine today can offer up to 832 vCPUs and about 15 TiB of memory, with remote storage rated in the hundreds of thousands of IOPS.[^c04-msv3] A workload that needed a sharded cluster a decade ago may now fit on one well-provisioned node with room to spare. The Federal Modernization Program's position follows from that: scale up before scaling out, and shard only when a measured limit forces it, not against a hypothetical one.
+The scaling claim weakened because single machines grew. A memory-optimized cloud virtual machine today can offer up to 832 vCPUs and about 15 TiB of memory, with remote storage rated in the hundreds of thousands of IOPS.[^c04-msv3] A workload that needed a sharded cluster a decade ago may now fit on one well-provisioned node with room to spare. The workbook's recommended position follows from that: scale up before scaling out, and shard only when a measured limit forces it, not against a hypothetical one.
 
 The independence claim carried a cost nobody priced. Every independent store that holds a customer record, a price or an entitlement is a copy of some shared truth, and every copy is a place to go stale, diverge or silently disagree. The cost arrives later, as reconciliation jobs, eventual-consistency archaeology and incidents that begin with "which system has the right number?"
 
@@ -136,7 +136,7 @@ Consistency models form a spectrum. Microsoft's Azure Cosmos DB, used here as a 
 
 The techniques for needing less global synchronization each move a workload off a synchronous cross-region path it can't afford:
 
-- **Strong within a region, asynchronous across regions.** At metro and regional distances the propagation floor is small enough that synchronous consistency costs little. Keep the single authoritative writer and its quorum inside one region, and replicate to other regions asynchronously. This is the default for most systems and the program's choice.
+- **Strong within a region, asynchronous across regions.** At metro and regional distances the propagation floor is small enough that synchronous consistency costs little. Keep the single authoritative writer and its quorum inside one region, and replicate to other regions asynchronously. This is the default for most systems and the workbook's recommendation.
 - **Bounded staleness instead of global serializability.** Where the business tolerates reads that are a known, small interval behind, a local read from a slightly stale replica replaces a cross-region round trip. The staleness bound is a contract, not an accident.
 - **Causal consistency.** Preserving cause-and-effect order without imposing a total global order costs far less across distance and is enough for many applications.
 - **Conflict-free replicated data types (CRDTs).** For genuinely multi-writer data, replicas accept writes locally and merge deterministically. Shapiro and colleagues formalized the conditions under which such replicas are guaranteed to converge.[^c04-crdt] Cross-region traffic becomes a mergeable bulk update rather than a coordination round trip.

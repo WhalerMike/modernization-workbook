@@ -32,7 +32,7 @@ This book is about breaking that cycle. This chapter explains why it happens; [C
 
 ## Four structural failure modes
 
-The teams running federal modernization programs are usually capable and well resourced. The failures below aren't failures of people. They are properties of an environment that has plenty of tools but no single place where the program's intent is recorded and checked. The program uses them as a diagnostic list: a program that recognizes all four in itself has a structural problem, not a staffing one.
+The teams running federal modernization programs are usually capable and well resourced. The failures below aren't failures of people. They are properties of an environment that has plenty of tools but no single place where the program's intent is recorded and checked. The workbook uses them as a diagnostic list: a program that recognizes all four in itself has a structural problem, not a staffing one.
 
 ### Fragmented identity context
 
@@ -65,7 +65,7 @@ Policy intent gets recorded inside the tool that enforces it. Move the tool and 
 
 Each failure mode looks like a gap in tooling, and none is. A better directory doesn't settle which copy of a fact wins when systems disagree; resolution rules that apply across all of them do. A better SIEM doesn't correlate telemetry that arrives in incompatible shapes; a common record shape, emitted by each source's adapter, does. A better governance, risk and compliance tool still stores a document someone assembled; evidence that can be regenerated from the record and the systems' own output doesn't depend on that assembly. A better policy engine is still a place where intent gets trapped; separating what the program intends from how each platform implements it is what lets the intent outlive the platform.
 
-The common factor is that every fix sits underneath the tools, in how the program records what should be true and checks it. Without that layer, a program rebuilds the same fixes for each tool, each migration and each audit cycle. This chapter doesn't claim the program's design is the only way to build that layer. It claims some such layer is needed, and the four failure modes are how a program can tell whether the one it has is enough.
+The common factor is that every fix sits underneath the tools, in how the program records what should be true and checks it. Without that layer, a program rebuilds the same fixes for each tool, each migration and each audit cycle. This chapter doesn't claim the workbook's recommended design is the only way to build that layer. It claims some such layer is needed, and the four failure modes are how a program can tell whether the one it has is enough.
 
 ## The compliance paradox
 
@@ -107,7 +107,7 @@ So the destination is settled. NIST also says why so few systems reach it: "if a
 
 ## The deterministic response
 
-The fix isn't tighter reporting. It is evidence that's deterministic: the same authoritative record and the same inputs always produce the same evidence, and the package can be regenerated on demand without anyone coordinating the assembly. These are the program's design properties, not an external standard:
+The fix isn't tighter reporting. It is evidence that's deterministic: the same authoritative record and the same inputs always produce the same evidence, and the package can be regenerated on demand without anyone coordinating the assembly. These are the workbook's recommended design properties, not an external standard:
 
 1. **No silent drops.** Every input is accepted or rejected with a reason. Nothing disappears.
 2. **Append-only storage.** Evidence is never edited in place. A correction is a new record that supersedes the old one.
@@ -138,7 +138,7 @@ The official's question changes from "is this document accurate today?" to "does
 
 ## Governance has to lead the change, not follow it
 
-A common federal pattern is to run a technical migration first and layer governance on top once the new platform is live. The program's position is that this fails for three reasons, and the identity migration shows each one.
+A common federal pattern is to run a technical migration first and layer governance on top once the new platform is live. The workbook's recommended position is that this fails for three reasons, and the identity migration shows each one.
 
 - **Once the facts are wrong, every downstream decision is wrong.** In an attribute-driven directory, access is computed from attribute values. A tenant migrated without agreed definitions for those attributes works, but it doesn't govern, and tightening governance later means reclassifying every identity.
 - **The systems that consume the facts drift first.** Network policy, address management and telemetry start using the new directory the day it goes live. If its facts aren't settled at cutover, every consumer inherits the inconsistency.

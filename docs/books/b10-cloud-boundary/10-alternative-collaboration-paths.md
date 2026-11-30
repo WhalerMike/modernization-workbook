@@ -67,11 +67,11 @@ This is drawn from the public record about a real department, not from an engage
 | Speed | Google says the foundational system was deployed and initial users migrated in 22 days[^c10-google-dot] |
 | Security posture claimed | Workspace Enterprise Plus with Assured Controls Plus "for 100% U.S.-based support," per Google[^c10-google-dot] |
 
-Three things the record doesn't say matter as much. None of the sources describes how identity was integrated: which directory is authoritative, how users are provisioned, or where Conditional Access applies.[^c10-google-dot][^c10-award] The identity patterns below are therefore the program's design, not a description of what the department did. The discount was temporary and tied to an agreement window, so a five-year cost model has to price the renewal years on terms the agency can see, not on the launch price. And speed of first deployment says nothing about the cost of coexistence, which runs until the last component moves.
+Three things the record doesn't say matter as much. None of the sources describes how identity was integrated: which directory is authoritative, how users are provisioned, or where Conditional Access applies.[^c10-google-dot][^c10-award] The identity patterns below are therefore the workbook's recommended design, not a description of what the department did. The discount was temporary and tied to an agreement window, so a five-year cost model has to price the renewal years on terms the agency can see, not on the launch price. And speed of first deployment says nothing about the cost of coexistence, which runs until the last component moves.
 
 ## Keep the identity plane where it is
 
-Two patterns keep the identity plane authoritative. Both are the program's design; the product behavior they rely on is documented by Microsoft and Google.
+Two patterns keep the identity plane authoritative. Both are the workbook's recommended design; the product behavior they rely on is documented by Microsoft and Google.
 
 ### Pattern 1: Entra ID as the source, with provisioning and federated sign-in
 

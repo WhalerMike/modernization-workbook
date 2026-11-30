@@ -14,7 +14,7 @@ last-reviewed: 2026-11-18
 ---
 # Certificate Lifecycle on CyberArk Certificate Manager {.unnumbered}
 
-[Book 07 — PKI & Certificates](../b07-pki/index.md) sets the certificate architecture: Microsoft Cloud PKI through Intune for managed devices, a hardened AD CS retained for servers and domain controllers, the Federal PKI for PIV, public CAs for internet-facing names, and one certificate lifecycle management (CLM) platform as the system of record for everything Intune and the PIV system don't manage. This implementation guide builds that CLM layer on CyberArk Certificate Manager, the program's choice because CyberArk is the agency's existing machine-identity vendor and the program doesn't add a second CLM vendor.
+[Book 07 — PKI & Certificates](../b07-pki/index.md) sets the certificate architecture: Microsoft Cloud PKI through Intune for managed devices, a hardened AD CS retained for servers and domain controllers, the Federal PKI for PIV, public CAs for internet-facing names, and one certificate lifecycle management (CLM) platform as the system of record for everything Intune and the PIV system don't manage. This implementation guide builds that CLM layer on CyberArk Certificate Manager, the workbook's recommendation for an agency whose existing machine-identity vendor is CyberArk, so it doesn't add a second CLM vendor.
 
 ## Watch or download
 

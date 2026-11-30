@@ -51,7 +51,7 @@ The distinction is about behavior, not about which product an agency bought. Mic
 | Record of review | Query history, if retained | Incident record: rule, evidence, owner, actions, closure |
 | What an assessor can be shown | That logs exist | That analysis happened, when, and what it led to |
 
-The program's design rule follows from the table: no source counts as monitored until at least one enabled rule reads it, and no rule counts as enabled until its output reaches an incident queue someone owns. [Chapter 10](10-who-runs-security-operations.md) names who owns that queue.
+The workbook's recommended design rule follows from the table: no source counts as monitored until at least one enabled rule reads it, and no rule counts as enabled until its output reaches an incident queue someone owns. [Chapter 10](10-who-runs-security-operations.md) names who owns that queue.
 
 ## Mean time to detect
 
@@ -59,7 +59,7 @@ Mean time to detect (MTTD) is the interval between the first malicious activity 
 
 What can be stated precisely is the floor a detection engine imposes. A Sentinel scheduled rule runs at an interval and looks back over a period, both between 5 minutes and 14 days, and Sentinel runs scheduled rules on a five-minute delay from their scheduled time to allow for ingestion latency.[^c05-scheduled] A near-real-time (NRT) rule runs every minute over the preceding minute's ingested events, on a two-minute delay; a workspace may enable at most 50 NRT rules, and they work properly only on sources whose ingestion delay is under 12 hours.[^c05-nrt] So the fastest a scheduled rule can raise an alert is roughly its interval plus five minutes plus the source's own delivery latency, and an NRT rule roughly three minutes plus latency. Behavioral detections that compare activity to a baseline are slower by design, because the baseline has to exist first.
 
-| Pattern | Primary table | Rule type the program uses | What bounds detection time |
+| Pattern | Primary table | Recommended rule type | What bounds detection time |
 |---|---|---|---|
 | DNS beaconing from one host | `Syslog` or `CommonSecurityLog`, read through `_Im_Dns` | Scheduled, hourly | Rule interval and the hour of data the pattern needs |
 | Password spray or credential stuffing | `SigninLogs`, `AADNonInteractiveUserSignInLogs` | Scheduled, 15 to 60 minutes | Rule interval plus Entra ID log delivery |
@@ -181,7 +181,7 @@ SentinelHealth
 | where Status == 'Failure'
 ```
 
-For everything else, the program checks the data itself. The query below compares the last event in each listed table with the longest silence that table is allowed. It shows the core tables as an example: every other table the library reads, among them `AzureDiagnostics`, `ThreatIntelIndicators` and the Purview tables, gets its own row and threshold. The thresholds are program design and belong in the rule library next to the rules that depend on each table.
+For everything else, the program checks the data itself. The query below compares the last event in each listed table with the longest silence that table is allowed. It shows the core tables as an example: every other table the library reads, among them `AzureDiagnostics`, `ThreatIntelIndicators` and the Purview tables, gets its own row and threshold. The thresholds are recommended design and belong in the rule library next to the rules that depend on each table.
 
 ```kql
 // Freshness of the core tables the rule library depends on (extend the list to every table it reads)
@@ -277,7 +277,7 @@ Detection needs recent data at hand; investigation needs older data retrievable.
 
 The procedure in this chapter is connecting each source and proving it still delivers. [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md)'s conventions apply as below; the rules that read these tables have their own lifecycle in [Chapter 11](11-detection-engineering-and-response.md#b12-11-control-states).
 
-**Authority:** Mandated in substance for AU-6 review and the M-26-14 baseline the sources serve ([What AU-6 requires](#what-au-6-requires)). Microsoft-recommended for writing rules over Defender-only data as Defender custom detections (Learn, read Oct 21, 2026). Risk-based recommended for the division of labor between Defender XDR and Sentinel and for selective raw streaming, which are the program's design.
+**Authority:** Mandated in substance for AU-6 review and the M-26-14 baseline the sources serve ([What AU-6 requires](#what-au-6-requires)). Microsoft-recommended for writing rules over Defender-only data as Defender custom detections (Learn, read Oct 21, 2026). Risk-based recommended for the division of labor between Defender XDR and Sentinel and for selective raw streaming, which are the workbook's design.
 **Applies:** License-dependent per connector (Entra ID P1 or P2 for sign-in logs; Defender XDR licensing for incident integration). Environment-dependent: [Where Sentinel runs, and which cloud's table to read](#where-sentinel-runs-and-which-clouds-table-to-read) lists the Azure commercial column a GCC workspace reads.
 
 **Control states.** <!-- Book 00, Appendix D: Designed, Configured, Enforced, Evidenced, Operated -->

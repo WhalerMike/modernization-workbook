@@ -81,7 +81,7 @@ A portfolio-wide modernization program still has to decide what happens to each 
 
 Federal policy is already organized around systems and their disposition. A-130 requires agencies to maintain an inventory of their major information systems, and to develop an enterprise architecture with a baseline, a target and a transition plan that "should incorporate agency plans for significant upgrades, replacements, and disposition of information systems."[^c01-a130] It requires that unsupported systems and components be "phased out as rapidly as possible," with migration planning built into planning and budgeting for every system.[^c01-a130] GAO's third key element is a disposition for each legacy system. Each of these is a decision about one system at a time.
 
-The program's design is to make that decision explicitly for every application in the inventory, using one of six dispositions:
+The workbook's recommended design is to make that decision explicitly for every application in the inventory, using one of six dispositions:
 
 | Disposition | What happens to the application | Where this book covers it |
 |---|---|---|

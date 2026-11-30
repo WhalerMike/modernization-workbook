@@ -88,7 +88,7 @@ There is a definitional reason this model has to be the agency's and not FedRAMP
 
 ## Making the boundary visible
 
-The program addresses each dimension with mechanisms inside the boundary rather than waiting for the provider to change the platform. They are program design, and [Chapter 09](09-equivalents-and-exceptions.md) and [Chapter 11](11-the-authorization-package.md) develop them:
+The program addresses each dimension with mechanisms inside the boundary rather than waiting for the provider to change the platform. They are recommended design, and [Chapter 09](09-equivalents-and-exceptions.md) and [Chapter 11](11-the-authorization-package.md) develop them:
 
 1. **A boundary probe.** A programmatic test of which features actually function in the agency's environment, producing a structured disposition for each capability (works, absent, works with limits or fails silently) instead of a portal screenshot.
 2. **In-boundary telemetry.** Adapters that run inside the agency's boundary and emit claims explicitly classified as derived when they stand in for an unavailable provider signal, so consumers can always tell authoritative from substitute.
@@ -112,7 +112,7 @@ First, a boundary changes the topology of the system. Crossing it changes which 
 
 Second, it is the same problem on every boundary. GCC is the worked example, but an identity-federation boundary, a classified-network boundary and an agency-to-agency boundary all fit the same four dimensions. Solving it once in the architecture is cheaper than solving it again for each compliance regime, and it keeps the answer the same when the regime changes, as FedRAMP's did in 2026 ([Chapter 03](03-what-changed-at-fedramp.md)).
 
-The payoff shows up in the authorization package. In the program's approach, every boundary the system crosses is named, modeled and monitored for drift. The boundary appears in the system security plan with a disposition along each of the four dimensions. Compensating mechanisms are documented per dimension rather than as generic mitigations. A drift finding cites the boundary it crossed (for example, `DRIFT-PROVENANCE @ gcc-moderate-edge`), which makes remediation scope explicit. [Chapter 11](11-the-authorization-package.md) shows the package structure, and [Chapter 08](08-who-owns-the-boundary.md) assigns who keeps the boundary record current.
+The payoff shows up in the authorization package. In the approach the workbook recommends, every boundary the system crosses is named, modeled and monitored for drift. The boundary appears in the system security plan with a disposition along each of the four dimensions. Compensating mechanisms are documented per dimension rather than as generic mitigations. A drift finding cites the boundary it crossed (for example, `DRIFT-PROVENANCE @ gcc-moderate-edge`), which makes remediation scope explicit. [Chapter 11](11-the-authorization-package.md) shows the package structure, and [Chapter 08](08-who-owns-the-boundary.md) assigns who keeps the boundary record current.
 
 ::: {.callout-note}
 ## What this chapter establishes

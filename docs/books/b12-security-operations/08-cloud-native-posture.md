@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-Why misconfiguration, excessive entitlement and exposure in the cloud control plane need a sensor of their own, and how cloud security posture management (CSPM) applies CM-6 to cloud resources. The program's owned-tool-first rule for choosing a posture mechanism on each platform, with each platform's FedRAMP listing checked as of today. The overlapping views of a cloud-native application protection platform (CNAPP), Kubernetes admission control and runtime detection, and how every posture finding enters the same evidence contract and lines up with FedRAMP's current Key Security Indicators.
+Why misconfiguration, excessive entitlement and exposure in the cloud control plane need a sensor of their own, and how cloud security posture management (CSPM) applies CM-6 to cloud resources. The workbook's recommended owned-tool-first rule for choosing a posture mechanism on each platform, with each platform's FedRAMP listing checked as of today. The overlapping views of a cloud-native application protection platform (CNAPP), Kubernetes admission control and runtime detection, and how every posture finding enters the same evidence contract and lines up with FedRAMP's current Key Security Indicators.
 :::
 
 [Chapter 06](06-vulnerability-management.md) finds the known vulnerabilities on hosts, and [Chapter 07](07-patch-configuration-and-baselines.md) patches them and holds operating systems to a hardening baseline. Neither one looks at the layer where many cloud failures start. A host scanner answers "which CVEs are on this virtual machine." It doesn't answer "is this storage bucket public," "can this workload reach the internet," "does this role grant far more than it uses" or "was this container image scanned before it ran." Those are questions about the cloud control plane and the container layer. On an estate that spans Azure, AWS, Google Cloud, Oracle Cloud Infrastructure, a VMware private cloud and Kubernetes clusters on several of them, the answers come from each provider's API, not from an agent on a guest.
@@ -40,7 +40,7 @@ Same control, different layer. The program treats the two as separate contributi
 
 ## The owned-tool-first decision across a multi-cloud estate
 
-No single posture tool sees every provider equally well, and every provider ships its own. The program's rule for choosing is a design position, not a vendor requirement:
+No single posture tool sees every provider equally well, and every provider ships its own. The workbook's rule for choosing is a recommendation, not a vendor requirement:
 
 1. **A Microsoft product is the default only where it coordinates the multi-vendor surface.** The preference has to be earned by actually reaching the other platforms, not assumed.
 2. **Where the agency already owns a platform-native posture mechanism, that tool is primary for its own platform's evidence.** The coordinating tool's role there narrows to cross-account correlation, not sole source.
@@ -125,7 +125,7 @@ That has three practical consequences:
 
 ## Alignment with FedRAMP's Key Security Indicators
 
-FedRAMP's Consolidated Rules for 2026 launched on June 25, 2026 (the date of FedRAMP's launch announcement; its changelog counts changes from June 23). Their Key Security Indicators are grouped in themes (Change Management `KSI-CMT`, Cloud Native Architecture `KSI-CNA`, Service Configuration `KSI-SVC`, Monitoring, Logging, and Auditing `KSI-MLA` and others), and each theme holds individually named indicators such as `KSI-SVC-ACM`; FedRAMP last updated their control mappings on October 13, 2026.[^c08-ksi] Evidence should be mapped to an individual indicator, not only to a theme. The indicators are written for cloud service providers: they describe what a provider demonstrates about its cloud service offering. An agency system isn't certified against them. The program uses them as a shared vocabulary for its own continuous evidence, so a provider's evidence and the agency's evidence can be compared indicator by indicator. That mapping is the program's design; the indicator text is FedRAMP's.
+FedRAMP's Consolidated Rules for 2026 launched on June 25, 2026 (the date of FedRAMP's launch announcement; its changelog counts changes from June 23). Their Key Security Indicators are grouped in themes (Change Management `KSI-CMT`, Cloud Native Architecture `KSI-CNA`, Service Configuration `KSI-SVC`, Monitoring, Logging, and Auditing `KSI-MLA` and others), and each theme holds individually named indicators such as `KSI-SVC-ACM`; FedRAMP last updated their control mappings on October 13, 2026.[^c08-ksi] Evidence should be mapped to an individual indicator, not only to a theme. The indicators are written for cloud service providers: they describe what a provider demonstrates about its cloud service offering. An agency system isn't certified against them. The workbook uses them as a shared vocabulary for its own continuous evidence, so a provider's evidence and the agency's evidence can be compared indicator by indicator. That mapping is the workbook's recommended design; the indicator text is FedRAMP's.
 
 | Posture evidence | Current indicator and FedRAMP's wording | Related controls FedRAMP lists |
 |---|---|---|

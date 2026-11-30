@@ -94,7 +94,7 @@ Writing rules as code means each layer is a file in version control, changed thr
 
 ::: {.callout-warning}
 ## Illustrative, not production code
-The fragments below show the shape of a rule, a mapping and a finding in the program's design. Field names are illustrative, not a published schema. They have not been run against a production estate; review and adapt them before use.
+The fragments below show the shape of a rule, a mapping and a finding in the workbook's recommended design. Field names are illustrative, not a published schema. They have not been run against a production estate; review and adapt them before use.
 :::
 
 A rule in layer 1 states meaning and shape, and nothing about where it applies:
@@ -204,7 +204,7 @@ FedRAMP's 2026 Key Security Indicators are a separate mapping target. They bind 
 
 ## How the pipeline keeps determinism
 
-Determinism is a property of the whole evidence pipeline, not of one step. The program's design holds every evidence emission to four properties:
+Determinism is a property of the whole evidence pipeline, not of one step. The workbook's recommended design holds every evidence emission to four properties:
 
 1. **No silent drops.** Every collected record either enters the bundle or is recorded as rejected, with the reason.
 2. **Append-only writes.** Records are never updated in place; a correction is a new record that references the one it corrects.
@@ -238,7 +238,7 @@ For the authorizing official the property is simple: independent verification be
 - Determinism, not automation, is what lets an assessor verify governance without trusting the operator: same record version and inputs, same evidence.
 - It rests on three properties together: reproducibility, provenance and hash-verifiable lineage.
 - Rules live in three layers (meaning, mapping, enforcement), each with its own change boundary, reviewer and drift classes; only the runtime may act, and the actuation ladder caps how far.
-- The layers map onto SP 800-53's configuration and monitoring controls and onto OSCAL's models; the mapping is the program's design, the controls and models are published.
+- The layers map onto SP 800-53's configuration and monitoring controls and onto OSCAL's models; the mapping is the workbook's recommended design, the controls and models are published.
 - Determinism is faithful to the record. Getting the rules right remains the primary job.
 
 ::: {.callout-tip}

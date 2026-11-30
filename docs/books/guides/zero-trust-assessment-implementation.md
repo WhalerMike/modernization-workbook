@@ -259,7 +259,7 @@ The first connection asks an administrator to consent to the Microsoft Graph rea
 
 The program follows the tool's guide, because it describes the version being run, and [Book 11, Chapter 07](../b11-zero-trust/07-who-owns-zero-trust.md) holds the role set: the consent administrator grants consent and doesn't run the assessment; the run account is a dedicated reader, activated through PIM before each run, under the same privileged-access controls as any administrator ([Privileged Access implementation guide](privileged-access-implementation.md)). SharePoint Administrator is the one write-capable role the run needs; Learn and the tool's guide both name it, and Global Reader alone can't run the SharePoint tenant commands.[^zta-start][^zta-guide] *(Design guidance)*
 
-**What consent leaves behind.** Consent is recorded as a delegated permission grant on the enterprise application the tool signs in through, by default the Microsoft Graph PowerShell application, shared with every other script in the tenant that uses it. Learn recommends a custom application for Microsoft Graph PowerShell when you need to isolate and limit the consent it holds.[^zta-mg-custom] The program uses a dedicated application for the assessment *(design guidance)*, which the tool supports with `-ClientId`.[^zta-connect]
+**What consent leaves behind.** Consent is recorded as a delegated permission grant on the enterprise application the tool signs in through, by default the Microsoft Graph PowerShell application, shared with every other script in the tenant that uses it. Learn recommends a custom application for Microsoft Graph PowerShell when you need to isolate and limit the consent it holds.[^zta-mg-custom] The workbook recommends a dedicated application for the assessment *(design guidance)*, which the tool supports with `-ClientId`.[^zta-connect]
 
 **Steps.**
 
@@ -680,7 +680,7 @@ AWS also notes that a control with no corresponding resources produces a `PASSED
 
 ## Step 10: Re-run on a schedule and keep the evidence {#zta-step-10}
 
-**Authority:** Risk-based recommended for the cadence (the program's choice, inside the frequency CA-7 leaves to the organization); Microsoft-recommended for scheduling the assessment in operations (Learn's Global Secure Access operations guidance). **Applies:** every tenant in scope.
+**Authority:** Risk-based recommended for the cadence (the workbook's recommendation, inside the frequency CA-7 leaves to the organization); Microsoft-recommended for scheduling the assessment in operations (Learn's Global Secure Access operations guidance). **Applies:** every tenant in scope.
 
 **Cadence** *(design guidance, from [Book 15, Chapter 12](../b15-day2-operations/12-the-day-two-runbook.md#the-cadence-by-control-family))*:
 
@@ -725,7 +725,7 @@ Learn's operations guidance for Microsoft Entra Private Access and Internet Acce
     Remove-Item -Recurse -Force <report-folder>
     ```
 
-**The evidence package for a run:** the export's SHA-256 and the export itself in the evidence repository; the normalized results and summary; the dispositions; the reviews and exceptions files with their hashes; the register; the comparison with the previous run; and the chained records with `SHA256SUMS`. Retention follows the records officer's schedule; [Book 11, Chapter 09](../b11-zero-trust/09-running-the-assessment.md#scubagear-as-a-registered-adapter) uses three years as the program's default for assessment evidence.
+**The evidence package for a run:** the export's SHA-256 and the export itself in the evidence repository; the normalized results and summary; the dispositions; the reviews and exceptions files with their hashes; the register; the comparison with the previous run; and the chained records with `SHA256SUMS`. Retention follows the records officer's schedule; [Book 11, Chapter 09](../b11-zero-trust/09-running-the-assessment.md#scubagear-as-a-registered-adapter) recommends three years as the default for assessment evidence.
 
 **Federal requirements and evidence.**
 

@@ -85,7 +85,7 @@ PT-2 asks the agency to determine and document the authority for each kind of pr
 | [Contact information collected for optional notifications] | Voluntary | [Citation for the program; consent recorded] | [Schedule item] | [Method] |
 | [Additional category] | [Basis] | [Citation] | [Schedule item] | [Method] |
 
-: Authority-to-process matrix. Template; program design. {.striped .hover}
+: Authority-to-process matrix. Template; recommended design. {.striped .hover}
 
 The source's sample rows carried fixed retention periods ("7 years post-case closure," "5 years post-determination"). They aren't carried. Retention comes from the records schedule that covers the record, which A-130 requires agencies to follow,[^c08-a130] and the matrix cites the schedule item rather than a number.
 
@@ -97,13 +97,13 @@ If the system retrieves records by a name or other personal identifier, it is a 
 2. **Publish.** The SORN is published in the *Federal Register* (subsection (e)(4)).[^c08-privacy-act]
 3. **Comment on routine uses.** New or significantly modified routine uses need a 30-day public comment period after publication before they take effect.[^c08-privacy-act][^c08-a108]
 
-Plan on at least 60 days from the report to OMB and Congress before a new system can collect under a new routine use, and longer if OMB extends its review. A-108 lists the kinds of change that count as significant, including a change that substantially increases who can access the information and a new or significantly changed routine use, and it requires every SORN to stay "accurate, up-to-date, and appropriately scoped."[^c08-a108] The source's "review every three years" cadence isn't an OMB rule and isn't carried; PT-6(1) and PT-6(2) leave the review frequency to the agency, and the program sets it in the privacy continuous monitoring strategy described below.[^c08-sp80053]
+Plan on at least 60 days from the report to OMB and Congress before a new system can collect under a new routine use, and longer if OMB extends its review. A-108 lists the kinds of change that count as significant, including a change that substantially increases who can access the information and a new or significantly changed routine use, and it requires every SORN to stay "accurate, up-to-date, and appropriately scoped."[^c08-a108] The source's "review every three years" cadence isn't an OMB rule and isn't carried; PT-6(1) and PT-6(2) leave the review frequency to the agency, and the workbook recommends setting it in the privacy continuous monitoring strategy described below.[^c08-sp80053]
 
 | System of records | SORN | *Federal Register* citation | Published | Routine uses last reviewed | Exemptions last reviewed |
 |---|---|---|---|---|---|
 | [System name] | [Agency or government-wide SORN identifier] | [Volume FR page, date] | [Date] | [Date] | [Date] |
 
-: SORN register for systems in the authorization boundary. Template; program design. {.striped .hover}
+: SORN register for systems in the authorization boundary. Template; recommended design. {.striped .hover}
 
 If a SORN doesn't exist yet, the gap goes on the plan of action and milestones with a milestone that leaves room for the full sequence above before the first collection.
 
@@ -118,9 +118,9 @@ PT-3 asks the agency to document the purposes for processing, describe them publ
 | [Date of birth] | [Eligibility check] | [Only in de-identified form] | [Authority] | [Not returned by APIs unless required] |
 | [Email address] | [Optional notifications] | [No] | Consent at enrollment | [Withdrawable at any time] |
 
-: Purpose specification matrix. Template; program design. {.striped .hover}
+: Purpose specification matrix. Template; recommended design. {.striped .hover}
 
-A use not in the matrix needs a PIA update and, for a system of records, may need a SORN change before it starts.[^c08-a108] Once a year, and whenever the data-flow map changes, the owner checks that every PII element in the data dictionary appears in the matrix, that no element is used for an unlisted purpose, that secondary uses still match the SORN and any agreements, and that new elements were assessed for purpose and minimization. The SAOP signs the result. That cadence is program design.
+A use not in the matrix needs a PIA update and, for a system of records, may need a SORN change before it starts.[^c08-a108] Once a year, and whenever the data-flow map changes, the owner checks that every PII element in the data dictionary appears in the matrix, that no element is used for an unlisted purpose, that secondary uses still match the SORN and any agreements, and that new elements were assessed for purpose and minimization. The SAOP signs the result. That cadence is recommended design.
 
 ### Tagging purpose in the data catalog
 
@@ -148,9 +148,9 @@ A-108 lets agencies summarize the routine uses in plain language and link to the
 
 ### Website privacy policies and web measurement
 
-Section 208 and M-03-22 require a privacy policy on agency websites. M-03-22 tells agencies to call the general notice the "Privacy Policy"; to say when providing information is voluntary and how to consent to its use; to explain visitors' rights under the Privacy Act and other privacy laws; to explain which information is kept in a system of records and provide a Privacy Act statement at the point of collection or through a link; and to say what the site collects automatically and why.[^c08-m0322] The source cited "E-Gov Act §208(b)(1)" for the website privacy policy; subsection (b) is the PIA requirement, and website privacy policies are in subsection (c).[^c08-m0322] The source also said FedRAMP's 2026 rules require a machine-accessible privacy notice URL in the agency's package. No such FedRAMP rule was found and the claim isn't carried. The machine-readable requirement that does exist is section 208's, for website privacy policies.[^c08-m0322] Publishing the policy at a stable URL and checking it in each annual review is program design.
+Section 208 and M-03-22 require a privacy policy on agency websites. M-03-22 tells agencies to call the general notice the "Privacy Policy"; to say when providing information is voluntary and how to consent to its use; to explain visitors' rights under the Privacy Act and other privacy laws; to explain which information is kept in a system of records and provide a Privacy Act statement at the point of collection or through a link; and to say what the site collects automatically and why.[^c08-m0322] The source cited "E-Gov Act §208(b)(1)" for the website privacy policy; subsection (b) is the PIA requirement, and website privacy policies are in subsection (c).[^c08-m0322] The source also said FedRAMP's 2026 rules require a machine-accessible privacy notice URL in the agency's package. No such FedRAMP rule was found and the claim isn't carried. The machine-readable requirement that does exist is section 208's, for website privacy policies.[^c08-m0322] Publishing the policy at a stable URL and checking it in each annual review is recommended design.
 
-Web analytics are governed by OMB Memorandum M-10-22, which replaced M-03-22's tracking rules. It defines three tiers: single-session technologies (Tier 1), multi-session without PII (Tier 2) and multi-session with PII (Tier 3). Agencies must not use measurement technologies "from which it is not easy for the public to opt-out," must use opt-in for Tier 3, need SAOP review, a 30-day public comment period and written CIO approval before a new Tier 3 use, and should keep the data one year or less unless a law, policy or specific need requires longer.[^c08-m1022] The source's "cookie consent banner" for analytics is stricter than M-10-22 requires for Tiers 1 and 2, where an easy opt-out is the rule; the program uses opt-in only where the tier requires it or the agency chooses to.
+Web analytics are governed by OMB Memorandum M-10-22, which replaced M-03-22's tracking rules. It defines three tiers: single-session technologies (Tier 1), multi-session without PII (Tier 2) and multi-session with PII (Tier 3). Agencies must not use measurement technologies "from which it is not easy for the public to opt-out," must use opt-in for Tier 3, need SAOP review, a 30-day public comment period and written CIO approval before a new Tier 3 use, and should keep the data one year or less unless a law, policy or specific need requires longer.[^c08-m1022] The source's "cookie consent banner" for analytics is stricter than M-10-22 requires for Tiers 1 and 2, where an easy opt-out is the rule; the workbook recommends opt-in only where the tier requires it or the agency chooses to.
 
 ### The consent matrix
 
@@ -164,9 +164,9 @@ Web analytics are governed by OMB Memorandum M-10-22, which replaced M-03-22's t
 | Data received from another agency | Interagency exchange | Through the sending agency's SORN and routine use | No; the agreement governs | Agreement on file; routine use confirmed | Governed by the source SORN |
 | Employee records | Employment | Yes | No | Privacy Act statements on the personnel forms | Not applicable |
 
-: Consent mechanism matrix. Program design, with the web rows from M-10-22 and the telephone row from A-108. {.striped .hover}
+: Consent mechanism matrix. Recommended design, with the web rows from M-10-22 and the telephone row from A-108. {.striped .hover}
 
-Sources for the web and telephone rows: M-10-22 and A-108.[^c08-m1022][^c08-a108] A pre-checked box is not a choice; the opt-in control starts unchecked. That is program design, consistent with PT-4's requirement that consent mechanisms support informed decisions.[^c08-sp80053]
+Sources for the web and telephone rows: M-10-22 and A-108.[^c08-m1022][^c08-a108] A pre-checked box is not a choice; the opt-in control starts unchecked. That is recommended design, consistent with PT-4's requirement that consent mechanisms support informed decisions.[^c08-sp80053]
 
 ## Specific categories of PII (PT-7)
 
@@ -177,7 +177,7 @@ PT-7 lets the agency define stronger conditions for specific categories of PII a
 
 ::: {.callout-important}
 ## Correction: the SSN authority is not M-17-12
-The source attributed its SSN rules (eliminate SSNs as identifiers, display only the last four digits, minimize collection) to OMB M-17-12. M-17-12 governs breach preparation and response.[^c08-m1712] The SSN reduction duty is in A-130 and PT-7(1), the disclosure notice is section 7 of the Privacy Act, and the mailing restriction is the 2017 Act.[^c08-a130][^c08-privacy-act][^c08-ssn-mail] Truncating SSNs to the last four digits on screens is a sound program design rule, not a quoted federal requirement.
+The source attributed its SSN rules (eliminate SSNs as identifiers, display only the last four digits, minimize collection) to OMB M-17-12. M-17-12 governs breach preparation and response.[^c08-m1712] The SSN reduction duty is in A-130 and PT-7(1), the disclosure notice is section 7 of the Privacy Act, and the mailing restriction is the 2017 Act.[^c08-a130][^c08-privacy-act][^c08-ssn-mail] Truncating SSNs to the last four digits on screens is a sound recommended design rule, not a quoted federal requirement.
 :::
 
 The source's table of "special categories" cited authorities that don't say what it claimed (it attributed biometric and geolocation protections to memoranda on other subjects). The program replaces it with one rule: the categories that get heightened protection are those PT-7's enhancements name, plus those counsel identifies from statutes that apply to the program. Health information is the common case; the HIPAA Privacy Rule applies to covered entities and, for a covered entity's protected health information, to business associates,[^c08-hipaa] so whether it applies to a given flow is a determination counsel records in the data-flow map.
@@ -191,7 +191,7 @@ The source's table of "special categories" cited authorities that don't say what
 | Biometric data | Restricted | Encrypted separately from application data | System identity only; no routine human reads of raw data | Alert on any human read |
 | First Amendment information | Not collected unless authorized | — | — | — |
 
-: Specific-category control matrix. Program design; label names follow the agency's taxonomy from Book 12 Chapter 09. {.striped .hover}
+: Specific-category control matrix. Recommended design; label names follow the agency's taxonomy from Book 12 Chapter 09. {.striped .hover}
 
 Automatic labeling finds these categories in content. Microsoft Purview ships built-in sensitive information types for U.S. Social Security numbers, credit card numbers and U.S./U.K. passport numbers, among others.[^c08-purview-sit] [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md) maps them to labels and DLP policies; this chapter only requires that every category in the matrix has a matching classifier and policy, and that the PIA says which.
 
@@ -202,7 +202,7 @@ Automatic labeling finds these categories in content. Microsoft Purview ships bu
 | Identity verification screen | Full | Yes, with a role | Identity match required by [authority] |
 | External API responses | Never included | Not applicable | Excluded from every schema |
 
-: SSN display register for a system. Template; program design. {.striped .hover}
+: SSN display register for a system. Template; recommended design. {.striped .hover}
 
 ## The data-flow map
 
@@ -216,9 +216,9 @@ Every PT control assumes the agency knows where its PII goes. A-130 Appendix II 
 | F-004 | Case management | [Elements] | [Purpose under a routine use or matching agreement] | Another federal agency | Yes | TLS with mutual authentication | Per the agreement | Per the agreement | Per the agreement |
 | F-005 | HR system | Employee PII | Workforce administration | Directory and payroll services | Depends on the provider | TLS | Encrypted | [Schedule item] | [Method] |
 
-: PII data-flow register. Template; program design. The source's rows named specific programs and partner agencies and aren't carried. {.striped .hover}
+: PII data-flow register. Template; recommended design. The source's rows named specific programs and partner agencies and aren't carried. {.striped .hover}
 
-The program requires four scenarios in every map before the authorizing official decides, wherever they apply: public intake, from the first form through case creation, with the notice shown before any PII is entered; contact center, including recordings, screen pops and the customer relationship system; HR and workforce flows, checked against the governing personnel SORN ([Book 03, Appendix B](../b03-hr-identity/appendix-b-security-and-privacy.md)); and every interagency exchange. That requirement is program design.
+The workbook recommends four scenarios in every map before the authorizing official decides, wherever they apply: public intake, from the first form through case creation, with the notice shown before any PII is entered; contact center, including recordings, screen pops and the customer relationship system; HR and workforce flows, checked against the governing personnel SORN ([Book 03, Appendix B](../b03-hr-identity/appendix-b-security-and-privacy.md)); and every interagency exchange. That requirement is recommended design.
 
 For an interagency exchange the first question is whether it's a *matching program* under the Privacy Act. If it is, PT-8 applies: Data Integrity Board approval, a computer matching agreement, a published matching notice, independent verification before any adverse action, and notice and a chance to contest.[^c08-sp80053][^c08-privacy-act] A-108 sets the matching notice process, which mirrors the SORN process with its own 30-day advance reporting to OMB and Congress.[^c08-a108] If it isn't, the exchange rests on a routine use in the sending agency's SORN and an agreement between the agencies, and the receiving agency confirms the routine use covers its use before data flows.
 
@@ -230,7 +230,7 @@ For the map, that means three rows rather than one. The directory store goes in 
 
 ### What automated discovery adds
 
-The source said Purview's lineage scan "provides automated discovery of data flows." It provides less than that, and the difference matters. Data Map scans capture metadata from registered sources (names, schemas, classifications), and lineage arrives from connected transformation services such as Azure Data Factory and Azure Synapse, which report the sources and outputs of the pipelines they run.[^c08-purview-scan] A file exported by hand, an API call between applications or a flow through a service Purview doesn't connect to won't appear. The program uses the scans to find gaps in the manual map, not to replace it: each quarter it compares scan results with the register, and every flow found by the scan but missing from the register is investigated, documented or stopped before the next annual review. The record of each comparison (date, reviewer role, flows found, resolved and accepted) is evidence for PT-3 and PM-5(1).
+The source said Purview's lineage scan "provides automated discovery of data flows." It provides less than that, and the difference matters. Data Map scans capture metadata from registered sources (names, schemas, classifications), and lineage arrives from connected transformation services such as Azure Data Factory and Azure Synapse, which report the sources and outputs of the pipelines they run.[^c08-purview-scan] A file exported by hand, an API call between applications or a flow through a service Purview doesn't connect to won't appear. The workbook recommends using the scans to find gaps in the manual map, not to replace it: each quarter the privacy office compares scan results with the register, and every flow found by the scan but missing from the register is investigated, documented or stopped before the next annual review. The record of each comparison (date, reviewer role, flows found, resolved and accepted) is evidence for PT-3 and PM-5(1).
 
 ## Privacy impact assessments
 
@@ -242,7 +242,7 @@ A-130 treats the PIA as a living analysis, conducted with program managers, syst
 
 A-108 replaced OMB's old requirement for annual Privacy Act reviews with privacy continuous monitoring: agencies select privacy controls during system development, then "monitor and assess privacy controls ... on an ongoing basis," at a rigor and frequency that keeps up with changing risk.[^c08-a108] At a minimum the controls must keep information minimized to what a purpose requires, keep SORNs accurate and published with significant changes reported, and keep routine uses compatible with the original purpose.[^c08-a108] The SAOP approves each system's privacy plan before authorization and reviews the package before the authorizing official decides.[^c08-a130]
 
-The program's privacy continuous monitoring strategy sets these cadences. They are program design within the A-108 and A-130 requirements:
+The program's privacy continuous monitoring strategy sets these cadences. They are recommended design within the A-108 and A-130 requirements:
 
 | Activity | Owner | Cadence | Evidence |
 |---|---|---|---|
@@ -254,7 +254,7 @@ The program's privacy continuous monitoring strategy sets these cadences. They a
 | Breach response tabletop | SAOP | At least annually (M-17-12) | After-action report |
 | Privacy control assessment | Senior agency official for privacy, with the assessor supporting ([Chapter 10](10-who-owns-compliance.md)) | With the security assessment cycle | Privacy section of the assessment report |
 
-: Privacy continuous monitoring cadences. Program design, except the tabletop frequency, which M-17-12 sets. {.striped .hover}
+: Privacy continuous monitoring cadences. Recommended design, except the tabletop frequency, which M-17-12 sets. {.striped .hover}
 
 The breach tabletop frequency is M-17-12's.[^c08-m1712] Reporting a breach is an incident-response subject: the one-hour clock for notifying CISA is in [Chapter 09](09-training-and-awareness-controls.md) and [Book 12, Chapter 10](../b12-security-operations/10-who-runs-security-operations.md).
 
@@ -271,7 +271,7 @@ The breach tabletop frequency is M-17-12's.[^c08-m1712] Reporting a breach is an
 | Data-flow map | Every applicable scenario documented and compared with scan results | Before the authorization decision | Data owner and system privacy officer |
 | Privacy plan | Approved by the SAOP | Before authorization | SAOP |
 
-: Privacy milestones before go-live. Program design built on the cited requirements. {.striped .hover}
+: Privacy milestones before go-live. Recommended design built on the cited requirements. {.striped .hover}
 
 The SORN timing and SAOP approval come from A-108 and A-130.[^c08-a108][^c08-a130] [Chapter 11](11-the-authorization-package.md) shows where the privacy plan sits in the authorization package.
 
@@ -289,7 +289,7 @@ A system that gives external partner persons access holds personal data about pe
 | Web and communications owner | Privacy policy and notice publication |
 | Authorizing official | Accepting residual privacy risk, after the SAOP's review |
 
-: Privacy ownership. Program design, with SAOP duties from A-130. {.striped .hover}
+: Privacy ownership. Recommended design, with SAOP duties from A-130. {.striped .hover}
 
 The SAOP duties are A-130's.[^c08-a130] [Chapter 10](10-who-owns-compliance.md) puts these roles in the wider compliance picture.
 

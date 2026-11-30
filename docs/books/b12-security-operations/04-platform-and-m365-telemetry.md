@@ -137,7 +137,7 @@ az monitor diagnostic-settings categories list \
   --query "value[].{name:name, type:categoryType, groups:categoryGroups}" -o table
 ```
 
-Then create the setting with a category group. `allLogs` means every category the resource has, and `audit` means the logs that record customer interactions with data or the service's settings; if Microsoft adds a category to a group later, collection picks it up automatically.[^c04-azmon-diag] The program uses `allLogs` as the baseline because it survives new categories:
+Then create the setting with a category group. `allLogs` means every category the resource has, and `audit` means the logs that record customer interactions with data or the service's settings; if Microsoft adds a category to a group later, collection picks it up automatically.[^c04-azmon-diag] The workbook recommends `allLogs` as the baseline because it survives new categories:
 
 ```bash
 az monitor diagnostic-settings create \
@@ -281,7 +281,7 @@ The Management Activity API relies on Entra ID and OAuth2; the collector is an a
 | Enterprise (commercial) | `https://manage.office.com` | `login.microsoftonline.com` |
 | GCC | `https://manage-gcc.office.com` | `login.microsoftonline.com` |
 
-GCC tenants sit in commercial Entra ID,[^c04-feature-avail] which is where the authority column comes from.[^c04-graph-deployments] The source page listed `login.windows.net` for GCC; the program uses `login.microsoftonline.com`, the commercial authority Microsoft documents.
+GCC tenants sit in commercial Entra ID,[^c04-feature-avail] which is where the authority column comes from.[^c04-graph-deployments] The source page listed `login.windows.net` for GCC; the workbook uses `login.microsoftonline.com`, the commercial authority Microsoft documents.
 
 ::: {.callout-note}
 ## GCC differs here even though it matches worldwide elsewhere
@@ -374,7 +374,7 @@ The one-year default applies only to activity by users with an E5-level license 
 
 Three more rules from the same page. Custom policies take priority over the default, so a custom policy with a *shorter* duration for a workload shortens retention for licensed users too. Retaining a record longer than 180 days requires the acting user to hold the license; without it, the highest-priority policy that does apply wins. And changes aren't retroactive: a policy created today doesn't extend records already committed.[^c04-retention-policies]
 
-The program's position is that the Purview retention tier is not the evidence store. The Management Activity API collector writes every record to the agency's own workspace, where table retention is set to the M-26-14 baseline as in [Chapter 03](03-identity-telemetry.md), and the licensing map is recorded in the system security plan as a known split rather than discovered during an incident. The workspace's table retention is also where the program answers AU-4, Audit Log Storage Capacity, which asks for audit log storage capacity allocated to accommodate the retention requirements;[^c04-nist] [Chapter 12](12-evidence-metrics-and-continuous-monitoring.md#retention-tiers-and-tamper-protected-copies) sets out the tiers.
+The workbook's recommended position is that the Purview retention tier is not the evidence store. The Management Activity API collector writes every record to the agency's own workspace, where table retention is set to the M-26-14 baseline as in [Chapter 03](03-identity-telemetry.md), and the licensing map is recorded in the system security plan as a known split rather than discovered during an incident. The workspace's table retention is also where the program answers AU-4, Audit Log Storage Capacity, which asks for audit log storage capacity allocated to accommodate the retention requirements;[^c04-nist] [Chapter 12](12-evidence-metrics-and-continuous-monitoring.md#retention-tiers-and-tamper-protected-copies) sets out the tiers.
 :::
 
 ### Microsoft Sentinel ingestion
@@ -413,7 +413,7 @@ The record types are values of `AuditLogRecordType`.[^c04-mgmt-schema] The sourc
 
 The chapter has two procedures: Azure emission (Parts 1 to 3) and Microsoft 365 audit collection (Part 4). This section applies [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md)'s conventions to both, reusing what the parts already say.
 
-**Authority:** Mandated for the retention floor (OMB M-26-14, [Retention: the tier that decides the evidence](#retention-the-tier-that-decides-the-evidence)). Microsoft-recommended for verifying that unified auditing is on and for using the Management Activity API rather than `Search-UnifiedAuditLog` for programmatic collection (Learn pages cited above, read Oct 21, 2026), and for staging policy assignments with `DoNotEnforce` before enforcing them.[^c04-sdp] Risk-based recommended for enabling all eight activity log categories, the `allLogs` initiative at the top management group, and running both the Sentinel connector and the API collector, which are the program's design.
+**Authority:** Mandated for the retention floor (OMB M-26-14, [Retention: the tier that decides the evidence](#retention-the-tier-that-decides-the-evidence)). Microsoft-recommended for verifying that unified auditing is on and for using the Management Activity API rather than `Search-UnifiedAuditLog` for programmatic collection (Learn pages cited above, read Oct 21, 2026), and for staging policy assignments with `DoNotEnforce` before enforcing them.[^c04-sdp] Risk-based recommended for enabling all eight activity log categories, the `allLogs` initiative at the top management group, and running both the Sentinel connector and the API collector, which are the workbook's design.
 **Applies:** All Azure subscriptions and Microsoft 365 tenants. License-dependent: audit retention beyond 180 days follows each user's license ([the warning above](#retention-the-tier-that-decides-the-evidence)). Environment-dependent: the Management Activity API host by plan ([Step 3](#step-3-register-the-collector)); the Microsoft 365 connector is GA in GCC.
 
 **Control states.** <!-- Book 00, Appendix D: Designed, Configured, Enforced, Evidenced, Operated -->

@@ -86,7 +86,7 @@ Keep the register small. Microsoft's guidance is to keep the number of labels to
 
 Each class needs a handling outcome that a control can enforce. "Sensitive" isn't an outcome; "encrypted so that only the named authorized-holder group can open it, never sent outside the tenant, printed only from a managed device" is. Write the outcome as the sentence an assessor would test.
 
-**Authority:** Risk-based recommended (the program's position, for the risk that labels and DLP rules are built on classes nobody defined). The small-taxonomy guidance is Microsoft-recommended (Microsoft Learn, "Learn about sensitivity labels," accessed Nov 11, 2026).
+**Authority:** Risk-based recommended (the workbook's position, for the risk that labels and DLP rules are built on classes nobody defined). The small-taxonomy guidance is Microsoft-recommended (Microsoft Learn, "Learn about sensitivity labels," accessed Nov 11, 2026).
 **Applies:** All tenants.
 
 ### Who owns a class
@@ -110,7 +110,7 @@ A commercial tenant can choose any taxonomy. A federal agency inherits several d
 
 Two rules follow from 32 CFR Part 2002 and are worth stating where the classes are designed. Agencies may not create their own controls for unclassified information outside the CUI program, so an "Internal" class carries no dissemination legend of its own; and authorized holders who designate CUI may not use alternative markings.[^c01-cfr2002] The label names in Chapter 02 therefore use the CUI Registry's markings, not house terms such as "For Official Use Only", for anything that is CUI.
 
-**Authority:** Mandated for CUI marking and handling (32 CFR Part 2002, §2002.20(b)); Mandated for categorization (FIPS 199, applied through RA-2). The way the register records them is the program's design.
+**Authority:** Mandated for CUI marking and handling (32 CFR Part 2002, §2002.20(b)); Mandated for categorization (FIPS 199, applied through RA-2). The way the register records them is the workbook's recommended design.
 **Applies:** All federal tenants. Environment-dependent: a class whose authority requires an environment the tenant doesn't provide can't be held in that tenant, whatever the label says.
 
 ## Inventory: find where the data already is {#b20-01-inventory-find-where-the-data-already-is}

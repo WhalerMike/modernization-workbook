@@ -868,7 +868,7 @@ A finding this page addresses is ready for closure when every applicable state h
 
 - **Emergency access:** not applicable: no sign-in is restricted.
 - **Change window:** a change record per drain and per removal (CM-3, [Step 6](#step-6)), approved by the change board, with the Configuration Manager administrator on hand.
-- **Backout triggers:** a deployment failure traced to content location; an office's clients pulling content across the WAN from the data center; a hub DP over 80% of the 4,000-client limit *(program decision, settled as [WD-150](../../about/decision-register.md#wd-150))*.
+- **Backout triggers:** a deployment failure traced to content location; an office's clients pulling content across the WAN from the data center; a hub DP over 80% of the 4,000-client limit *(the workbook's recommendation, [WD-150](../../about/decision-register.md#wd-150), so each change has a way back when something fails)*.
 - **Post-change validation:** [Step 6.1](#step-6-1)'s check and the inventory rerun after each drain and removal; the Client Data Sources export for the wave.
 
 **Evidence checklist**
@@ -891,7 +891,7 @@ Configuration Manager, its PowerShell module and the kit run on premises; nothin
 - **No Get cmdlet for co-management workloads.** Learn has `New-CMCoManagementPolicy` but no Get or Set cmdlet, so the workload states come from the console into `workloads.csv`.
 - **Some property names.** `NumberOfDevicesWithApp` on an application and the `SoftwareName` and `CollectionName` properties of a deployment summary are used as the console shows them; confirm them in your release.
 - **PSAppDeployToolkit** isn't documented on Learn. `New-ADTTemplate`, `Invoke-AppDeployToolkit.exe -DeploymentType -DeployMode` and the module name come from the project's documentation and repository.
-- **The 30-day watch and the 120-minute fallback** are the program's choices, not Microsoft's.
+- **The 30-day watch and the 120-minute fallback** are the workbook's recommendations, not Microsoft's.
 
 ::: {.callout-tip}
 ## Back to the books

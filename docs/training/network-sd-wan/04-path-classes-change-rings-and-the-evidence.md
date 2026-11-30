@@ -79,7 +79,7 @@ Read the guide's [Control states, change safety and assessment mapping](../../bo
 
 : Change rings, from the guide's change safety table {.striped .hover}
 
-The backout triggers, settled as [WD-150](../../about/decision-register.md#wd-150): a site misses its SLA class on every path, its tunnel to the security service edge stops logging, CLAW delivery for the office stops, or a gate re-run shows a `fail` row. After every change, re-run the gate, audit the policy group for local-internet actions, and run the site's failover test.
+The backout triggers the workbook recommends, so each change has a way back ([WD-150](../../about/decision-register.md#wd-150)): a site misses its SLA class on every path, its tunnel to the security service edge stops logging, CLAW delivery for the office stops, or a gate re-run shows a `fail` row. After every change, re-run the gate, audit the policy group for local-internet actions, and run the site's failover test.
 
 The kit builds the first layer of Chapter 05's evidence: `fleet_inventory` records, `management_audit` records and the gate findings. It doesn't build `sdwan_decision` records, the path-selection, steering and failover evidence; those need application-route statistics and policy state the kit doesn't read. Until a collector reads them, that layer of the package comes from Manager's own exports and the SIEM, and the evidence package says so.
 

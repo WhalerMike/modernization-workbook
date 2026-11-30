@@ -149,7 +149,7 @@ Each settings catalog policy is a JSON file in `policies/`:
 
 ### Lint
 
-`Test-GpcLibrary` applies ten rules (GPC-01 to GPC-10; the [README](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/group-policy-as-code#linter-rules) lists them). Four carry the program's rules:
+`Test-GpcLibrary` applies ten rules (GPC-01 to GPC-10; the [README](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/group-policy-as-code#linter-rules) lists them). Four carry the workbook's recommended rules:
 
 - **GPC-02**: `configOwner` must be `Intune`. A setting another tool owns stays with that tool (*design guidance*, from the Ansible guide's one owning tool per setting).
 - **GPC-06**: one setting definition ID in one policy. Two policies on one setting is the conflict Book 05's peer review looks for.

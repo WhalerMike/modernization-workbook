@@ -76,7 +76,7 @@ A configuration file written for 1.8.0 has to be migrated before it runs under 2
 
 Each run writes a new time-stamped directory. The 2.0.0 documentation lists the same outputs as 1.8.0; the 2.0.0 release notes also add a CSV of risky applications.[^c09-scuba-reports][^c09-scuba-release]
 
-| Output | What it is | How the program uses it |
+| Output | What it is | Recommended use |
 |---|---|---|
 | `BaselineReports.html` | Summary report, opened in a browser after the run | Human review only |
 | `IndividualReports` | Detailed report per product | Human review only |
@@ -92,7 +92,7 @@ The JSON file is the one that matters. It carries each control's ID, requirement
 
 ## Running the Zero Trust Assessment
 
-Microsoft's Zero Trust Assessment checks hundreds of configuration items, drawn from Microsoft's published guidance for Entra, Intune, Azure networking and Purview, against the Secure Future Initiative and the Zero Trust pillars.[^c09-zta-overview] Two facts about it shape how the program uses it. It is a community project maintained by Microsoft employees, not an official Microsoft product, and it isn't supported through any Microsoft support program.[^c09-zta-repo] And it changes quickly: release 2.6.0 introduced a redesigned report and seven default pillars (Identity, Devices, Network, Data, Infrastructure, Security Operations and AI), and release 3.1.0 shipped on October 20, 2026.[^c09-zta-guide][^c09-zta-release] Its source tracks the newest dependencies: the current guide asks for PowerShell 7.6 or later, while published packages can differ.[^c09-zta-guide] The version is pinned per run, and a version change is reviewed before the score is compared with an earlier one.
+Microsoft's Zero Trust Assessment checks hundreds of configuration items, drawn from Microsoft's published guidance for Entra, Intune, Azure networking and Purview, against the Secure Future Initiative and the Zero Trust pillars.[^c09-zta-overview] Two facts about it shape how the workbook recommends using it. It is a community project maintained by Microsoft employees, not an official Microsoft product, and it isn't supported through any Microsoft support program.[^c09-zta-repo] And it changes quickly: release 2.6.0 introduced a redesigned report and seven default pillars (Identity, Devices, Network, Data, Infrastructure, Security Operations and AI), and release 3.1.0 shipped on October 20, 2026.[^c09-zta-guide][^c09-zta-release] Its source tracks the newest dependencies: the current guide asks for PowerShell 7.6 or later, while published packages can differ.[^c09-zta-guide] The version is pinned per run, and a version change is reviewed before the score is compared with an earlier one.
 
 ```powershell
 # PowerShell 7, on a separate clean session or host from ScubaGear
@@ -105,7 +105,7 @@ Microsoft Learn shows `Install-Module` for the same package and the default outp
 
 Microsoft warns that the assessment can take more than 24 hours on a large tenant and shouldn't be stopped even if it logs warnings or errors.[^c09-zta-start] Its outputs are:[^c09-zta-guide]
 
-| Output | What it is | How the program uses it |
+| Output | What it is | Recommended use |
 |---|---|---|
 | `ZeroTrustAssessmentReport.html` | Redesigned report with an overview and one tab per pillar | Human review; the program's dashboard reads the report data inside it |
 | `ZeroTrustAssessmentReport-classic.html` | Classic report | Human review |
@@ -144,7 +144,7 @@ Five properties of the declaration matter to an authorizing official.
 2. **`mission-class: policy`.** It evaluates state against policies, the SCuBA Rego baselines, which distinguishes it from adapters that only collect telemetry.
 3. **`gcc-boundary: gcc-moderate`** (a registry invariant). The adapter is designed to run against a tenant in the GCC Moderate boundary, and treats the boundary's effect on what it can see explicitly.
 4. **`evidence-class: interval`.** Findings carry a time interval, not a single instant, and the claim preserves it.
-5. **`retention-years: 3`.** Retention is set in the registry, not by an operator. It is the program's default; the records officer's schedule governs where it differs.
+5. **`retention-years: 3`.** Retention is set in the registry, not by an operator. It is the workbook's recommended default; the records officer's schedule governs where it differs.
 
 Registration means the substrate's drift engine governs the adapter itself: a ScubaGear configuration that emits outside its declared envelope is designed to raise `DRIFT-AUTHZ` (design only at runtime today), and a registry edit that breaks the schema raises `DRIFT-SCHEMA` in continuous integration.
 

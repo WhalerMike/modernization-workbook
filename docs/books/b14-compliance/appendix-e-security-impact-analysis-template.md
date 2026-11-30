@@ -24,7 +24,7 @@ What NIST requires, in SP 800-53 control CM-4 and in the Risk Management Framewo
 
 ::: {.callout-important}
 ## Design guidance where NIST leaves the choice to the agency
-NIST defines a significant change only as "a change that is likely to substantively affect the security or privacy posture of a system," and tells each organization to set its own criteria. The criteria table and the decision path below are the Federal Modernization Program's design, marked *(design)*. They are defaults to adapt, not federal requirements. The authorizing official, not the analyst and not this book, decides whether a change triggers an authorization action.
+NIST defines a significant change only as "a change that is likely to substantively affect the security or privacy posture of a system," and tells each organization to set its own criteria. The criteria table and the decision path below are the workbook's recommended design, marked *(design)*. They are defaults to adapt, not federal requirements. The authorizing official, not the analyst and not this book, decides whether a change triggers an authorization action.
 :::
 
 ## What NIST asks

@@ -66,7 +66,7 @@ The usual response to split-brain is process: write a runbook, require engineers
 - **The change surface is too large.** Every private endpoint, every address reassignment and every new workload has DNS consequences across every system. In a large estate with dozens of teams provisioning cloud resources, the change rate outruns any manual synchronization process.
 - **The systems behave differently.** Each has its own API, rate limits, propagation delay and consistency model. Even a fully scripted synchronization has to solve ordering and conflict resolution when the systems update at different speeds.
 
-The only structural fix is a control plane that holds the authoritative policy objects and propagates them to every surface, so that "does Route 53 have the current forwarding rules?" is answered by the control plane, not by an audit. That is the program's design position, and Chapter 08 sets out the reference architecture.
+The only structural fix is a control plane that holds the authoritative policy objects and propagates them to every surface, so that "does Route 53 have the current forwarding rules?" is answered by the control plane, not by an audit. That is the workbook's recommended position, and Chapter 08 sets out the reference architecture.
 
 ## What fragmented DDI costs
 

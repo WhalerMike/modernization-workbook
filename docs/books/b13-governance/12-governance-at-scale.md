@@ -44,7 +44,7 @@ The program's tooling went through a consolidation that matters for scale. Its r
 
 ### Many programs, one record
 
-A governance platform hosting several concurrent programs scales in three ways, all of them the program's design:
+A governance platform hosting several concurrent programs scales in three ways, all of them the workbook's recommended design:
 
 - **Per-program artifacts under shared schemas.** Each program's records live in its own area of the repository; the same schemas validate all of them.
 - **Per-program adapter registration.** New adapters declare what they connect and for which mission, and inherit the record's invariants. Consistency is enforced by validation, not negotiated program by program.
@@ -66,7 +66,7 @@ Adding a boundary is therefore a governed change with its own decision record, n
 
 ## The continuous-monitoring program as a project
 
-An organization-wide strategy doesn't build itself. The program runs continuous monitoring as a chartered project whose purpose is to turn monitoring "from a periodic reporting exercise into an operational fabric": evidence aggregated from many sources, drift detected as it happens, and authorization artifacts assembled from the closure stream instead of from assertions made after the fact. The charter, phases and success measures below are the program's design.
+An organization-wide strategy doesn't build itself. The program runs continuous monitoring as a chartered project whose purpose is to turn monitoring "from a periodic reporting exercise into an operational fabric": evidence aggregated from many sources, drift detected as it happens, and authorization artifacts assembled from the closure stream instead of from assertions made after the fact. The charter, phases and success measures below are the workbook's recommended design.
 
 ### Why it needs a charter
 
@@ -104,7 +104,7 @@ The charter leaves the sponsor and lead "to be named," and that gap is the first
 
 ### Risks and assumptions
 
-The charter names four risks, and each has a mitigation in the program's design:
+The charter names four risks, and each has a mitigation in the workbook's recommended design:
 
 | Risk | Mitigation |
 |---|---|
@@ -117,7 +117,7 @@ It assumes three things: that at least two sources can emit or be adapted to emi
 
 ### The cadence after cutover
 
-Modernization doesn't end at cutover, and neither does monitoring. The program's continuous-monitoring strategy sets collection and review frequencies by signal type. The frequencies are the program's design; CA-7 and PM-31 require the organization to define them, not these particular values.[^c12-sp80053]
+Modernization doesn't end at cutover, and neither does monitoring. The program's continuous-monitoring strategy sets collection and review frequencies by signal type. The frequencies are the workbook's recommended design; CA-7 and PM-31 require the organization to define them, not these particular values.[^c12-sp80053]
 
 | Signal | Collected | Reviewed |
 |---|---|---|
@@ -246,7 +246,7 @@ The program's own limits today are these:
 
 - **Runtime detection is partial.** Schema and provenance drift are detected in continuous integration; semantic drift detection is partly built, and authorization and identity drift detection are still design. Coverage grows adapter by adapter as each is built ([Chapter 06](06-the-drift-engine.md)).
 - **Adapters are still engineering.** The platform makes adapter work consistent; it doesn't make it unnecessary.
-- **Cross-agency federation is designed, not built.** Federation patterns appear in the program's decision records, but the runtime that would govern drift across agency boundaries isn't there yet. [Chapter 11](11-reciprocity-and-one-authorization.md)'s reciprocity model works within one shared service; it doesn't yet span agencies' own estates.
+- **Cross-agency federation is designed, not built.** Federation patterns appear in the workbook's recommendations, but the runtime that would govern drift across agency boundaries isn't there yet. [Chapter 11](11-reciprocity-and-one-authorization.md)'s reciprocity model works within one shared service; it doesn't yet span agencies' own estates.
 - **The package reflects the evidence present.** A mechanism that emits nothing is invisible, and the package can't attest a control whose evidence doesn't exist. Those controls are assessed manually, at the frequency the strategy sets, and labeled as such.
 
 The coverage report is how these limits reach the people who decide. It distinguishes proven claims, backed by a named test and current evidence, from asserted ones, and it reports the counts of each rather than a single percentage. The authorizing official then accepts a risk they can see. That is the whole point of the book: governance that doesn't decay is governance whose gaps are written down, owned and evidenced, at whatever scale the agency runs.

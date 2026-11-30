@@ -79,7 +79,7 @@ Two features of the assessment plan need care.
 
 **Independence.** CA-2(1) asks for independent assessors, and it is in the NIST Moderate baseline, as is CA-7(1), which asks for independent assessors to monitor controls on an ongoing basis.[^c11-sp80053][^c11-baselines] A self-assessment run by the system's own team, however automated, is not the independent assessment. The source volume was candid about this: every verdict its evaluation engine produced was a self-assessment, advisory until an independent security control assessment confirmed it. The program keeps that line. Automated results are evidence the assessor uses; the assessor decides what they show. An agency may engage a FedRAMP-recognized assessment organization as its independent assessor, but nothing requires it to for its own system.
 
-**The test plans.** An assessment plan names procedures. Something has to say which tests actually run, against what, and what counts as passing. The program keeps a single catalog of every test plan that governs behavior, and three rules keep the catalog honest. They are the program's design.
+**The test plans.** An assessment plan names procedures. Something has to say which tests actually run, against what, and what counts as passing. The program keeps a single catalog of every test plan that governs behavior, and three rules keep the catalog honest. They are the workbook's recommended design.
 
 1. **Every plan has an entry.** No plan lives only on a wiki, in a ticket or in someone's head. If a plan governs behavior, the catalog names it and points to it.
 2. **Every plan declares its pass signal.** An executable plan emits an exit code, a structured report or a test-result stream. A review plan names the reviewer and the date. A plan whose pass signal is "seems fine" is an essay, not a plan.
@@ -91,13 +91,13 @@ Four kinds of check run as blocking gates on every relevant change: discovery an
 
 The assessment report is the authorizing official's view of what the assessor found. SP 800-37 says it records findings "necessary to determine the effectiveness of the controls implemented within or inherited by the information system," and, under ongoing authorization, presents information about deficiencies "(i.e., other than satisfied findings determined by assessors)."[^c11-sp80037] In OSCAL, the Assessment Results model carries one or more results, each with a start time and the controls reviewed, and each finding names its target and an objective status whose state is `satisfied` or `not-satisfied`, with an optional reason of `pass`, `fail` or `other`.[^c11-oscal-release] (The source volume listed `other` as a third state; in the schema it is a reason, not a state.)
 
-The program's design adds three properties to each finding, all carried as OSCAL properties and links:
+The workbook's recommended design adds three properties to each finding, all carried as OSCAL properties and links:
 
 - **The evidence behind it.** Each finding links to the observations that support it, and each observation records how it was made (examine, interview or test), when it was collected and the asset it concerns. A finding with no observation is an assertion.
 - **The source of the verdict.** A configuration result from a conformance scanner, a record from an evidence category the program built, or a manual review. The assessor weighs them differently, and the report says which is which ([Chapter 04](04-closure-with-proof.md)).
 - **The freshness.** When the evidence was collected and when it stops being current. Stale evidence produces a finding about the monitoring, not a pass.
 
-A report that shows every control satisfied deserves a second look before anyone celebrates. The source volume reported a clean result against the program's own rule set while acknowledging that the rule set mapped to fewer than half of FedRAMP's published indicators. A clean result against a partial yardstick says the yardstick is partial. The program's rule is that the assessment report states what it measured against and what it didn't, so the authorizing official sees the coverage, not just the score ([Book 13, Chapter 12](../b13-governance/12-governance-at-scale.md#the-honest-limits-of-coverage)). The matching report template is [Appendix D](appendix-d-security-assessment-report-template.md). <!-- claims-ok: the assessment report's determination -->
+A report that shows every control satisfied deserves a second look before anyone celebrates. The source volume reported a clean result against the program's own rule set while acknowledging that the rule set mapped to fewer than half of FedRAMP's published indicators. A clean result against a partial yardstick says the yardstick is partial. The workbook's recommended rule is that the assessment report states what it measured against and what it didn't, so the authorizing official sees the coverage, not just the score ([Book 13, Chapter 12](../b13-governance/12-governance-at-scale.md#the-honest-limits-of-coverage)). The matching report template is [Appendix D](appendix-d-security-assessment-report-template.md). <!-- claims-ok: the assessment report's determination -->
 
 ## The plan of action and milestones
 
@@ -107,7 +107,7 @@ One sentence in Task A-6 is easy to misread. "Plan of action and milestones entr
 
 ![The plan of action and milestones as a lifecycle: every failing item resolves to one of three dispositions, and none of them is permanent.](../../images/diagrams/b14-compliance/svg/ch11-poam-lifecycle.svg){#fig-ch11-poam-lifecycle fig-alt="At the top, a slate card: a failing result from an assessment, an audit or continuous monitoring. It leads to an amber decision card: is there an in-date acceptance by the authorizing official? The no branch leads to a red card, actionable drift, POA&M item open with owner, milestones and deadline, OSCAL risk status open. The yes branch leads to a violet card, governed exception, accepted risk with a reference and an expiry date, OSCAL risk status deviation-approved. A dashed red arrow labeled expiry passes leads from the governed exception to a red card, lapsed acceptance, which reverts to open. The actionable drift card leads to a blue card, remediate through change control, then to a green card, closed only on re-test evidence. A dashed arrow from the green card back to the top is labeled next cycle. The lapsed acceptance card also leads to the remediate card."}
 
-The disposition vocabulary comes from the series' evidence layer, and it is the program's design. It refines the `disposition` field of the eight-field record in [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md), which carries applied, accepted risk or open: actionable drift and lapsed acceptance are open, and a governed exception is an accepted risk. Every item that can fail resolves to one of three dispositions, and no item may be "always satisfied":
+The disposition vocabulary comes from the series' evidence layer, and it is the workbook's recommended design. It refines the `disposition` field of the eight-field record in [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md), which carries applied, accepted risk or open: actionable drift and lapsed acceptance are open, and a governed exception is an accepted risk. Every item that can fail resolves to one of three dispositions, and no item may be "always satisfied":
 
 | Disposition | Meaning | POA&M treatment | OSCAL risk status |
 |---|---|---|---|
@@ -275,7 +275,7 @@ The metric set, the pipeline from emission to response and what an assessor exam
 
 ### The cadence
 
-CA-7 leaves the frequencies to the organization. The program's design is a four-tier rhythm.
+CA-7 leaves the frequencies to the organization. The workbook's recommended design is a four-tier rhythm.
 
 | Cadence | Activity | Controls it evidences | Owner |
 |---|---|---|---|
@@ -297,7 +297,7 @@ Trend analysis is worth a separate word. The source volume claimed CA-7(3), Tren
 
 ### Evidence freshness
 
-Each evidence category has a freshness limit, after which its evidence no longer supports a verdict. The limits below are the program's design; they echo the monitoring frequencies an organization sets under CA-7.
+Each evidence category has a freshness limit, after which its evidence no longer supports a verdict. The limits below are the workbook's recommended design; they echo the monitoring frequencies an organization sets under CA-7.
 
 | Evidence category | What goes stale | Review |
 |---|---|---|
@@ -312,7 +312,7 @@ Each evidence category has a freshness limit, after which its evidence no longer
 
 ### The evidence contract's five rules
 
-The series specified the evidence layer as an open contract rather than a tool (the rules below are that layer's; the record each source emits is Book 12's, Chapter 02), so that any conformant engine, whether a purpose-built governance platform, a commercial governance, risk and compliance product or native OSCAL tooling, can satisfy it. It takes three inputs: a control map in the authoritative record, in which each row ties a requirement to the mechanism that supports it and the evidence category that proves it; evidence records per category; and the cadence and disposition rules above. It produces two outputs: the OSCAL assessment plan, results and POA&M, and the continuous monitoring stream that re-emits them on the cadence. Five rules hold it together. They are the program's design.
+The series specified the evidence layer as an open contract rather than a tool (the rules below are that layer's; the record each source emits is Book 12's, Chapter 02), so that any conformant engine, whether a purpose-built governance platform, a commercial governance, risk and compliance product or native OSCAL tooling, can satisfy it. It takes three inputs: a control map in the authoritative record, in which each row ties a requirement to the mechanism that supports it and the evidence category that proves it; evidence records per category; and the cadence and disposition rules above. It produces two outputs: the OSCAL assessment plan, results and POA&M, and the continuous monitoring stream that re-emits them on the cadence. Five rules hold it together. They are the workbook's recommended design.
 
 1. **The control map is the authoritative record.** No document asserts a closure the map doesn't carry, and a gate in continuous integration enforces it.
 2. **Mechanism, not product.** A closure claim names protocol behavior, never a vendor. The product that realizes the mechanism is recorded in the agency's selection record.
@@ -350,7 +350,7 @@ The source volume built a whole section around a "BOD 26-04 VDR/VER submission":
 
 An authorizing official will reasonably ask why the program builds its own results when the platform vendor already ships posture tooling. The answer is that the vendor tools measure something else. Microsoft describes Secure Score as "a measurement of an organization's security posture, with a higher number indicating more recommended actions taken," and a recommended action marked "risk accepted" simply earns no points: the status is a record in the portal, not an item in the agency's POA&M.[^c11-securescore] Microsoft's own guidance on Compliance Manager says a high compliance score doesn't mean full compliance: it "doesn't express an absolute measure of organizational compliance with regard to a particular standard or regulation."[^c11-compliancemanager]
 
-Both are useful to operators. Neither is the assessment. A score measures progress against the vendor's recommendations; an assessment result states whether a control objective is satisfied, on what evidence, judged by an assessor against the agency's baseline. The program's design uses vendor scores as operational signals and keeps them out of the package, except where an assessor chooses to examine them. Configuration evidence against CISA's secure configuration baselines, with dispositions and expiries, is a different thing, and [Book 11](../b11-zero-trust/index.md) shows how it is produced.
+Both are useful to operators. Neither is the assessment. A score measures progress against the vendor's recommendations; an assessment result states whether a control objective is satisfied, on what evidence, judged by an assessor against the agency's baseline. The workbook's recommended design uses vendor scores as operational signals and keeps them out of the package, except where an assessor chooses to examine them. Configuration evidence against CISA's secure configuration baselines, with dispositions and expiries, is a different thing, and [Book 11](../b11-zero-trust/index.md) shows how it is produced.
 
 ## What the authorizing official should find
 

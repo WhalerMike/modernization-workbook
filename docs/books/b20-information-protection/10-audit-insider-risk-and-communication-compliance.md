@@ -71,7 +71,7 @@ Three facts shape the design:
 - **Search isn't real time.** Microsoft doesn't guarantee when a record appears; for Exchange, SharePoint, OneDrive and Teams it is typically 60 to 90 minutes after the event, and longer for other services.[^c10-search] Detection that needs minutes uses the services' own alerts; the audit log is the record.
 - **Turning auditing off is a blind spot everywhere.** With auditing off, the Management Activity API and Microsoft Sentinel can't read audit data, Purview audit search returns nothing, and `Search-UnifiedAuditLog` returns nothing.[^c10-enable] An event that changes the auditing state is itself audited, and the program detects it.
 
-**Authority:** Mandated for the agency's logging obligations, which [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md) sets out with their sources. Microsoft-recommended for verifying the auditing status of a new organization.[^c10-enable] Risk-based recommended (the program's position): retain Purview audit records in the tenant for one year through Audit (Premium) where licensed, and in the agency's log platform for the period the evidence contract sets, because the tenant copy is limited by license and the log platform's isn't.
+**Authority:** Mandated for the agency's logging obligations, which [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md) sets out with their sources. Microsoft-recommended for verifying the auditing status of a new organization.[^c10-enable] Risk-based recommended (the workbook's position): retain Purview audit records in the tenant for one year through Audit (Premium) where licensed, and in the agency's log platform for the period the evidence contract sets, because the tenant copy is limited by license and the log platform's isn't.
 **Applies:** License-dependent (Audit Premium, 10-year add-on). Environment-dependent: Audit (Standard) and Audit (Premium), including one-year and 10-year retention and increased Management Activity API bandwidth, are listed as Available in GCC.[^c10-gcc]
 
 ### Routing audit data out of the tenant
@@ -93,11 +93,11 @@ Those safeguards are necessary and not sufficient. Both tools monitor named peop
 | Who holds which role, and who reviews the reviewers? | CISO, with the privacy officer | Role register; the investigators' audit trail |
 | How long are alerts, cases and evidence kept? | Records officer | Records schedule entry |
 
-: The insider risk charter: questions settled before configuration (program design) {.striped .hover}
+: The insider risk charter: questions settled before configuration (recommended design) {.striped .hover}
 
 ![Unified audit, on and retained, is the floor and is routed to the log platform; the charter's six questions, each with its decider, are settled before Insider Risk Management or Communication Compliance is configured.](../../images/diagrams/b20-information-protection/svg/ch10-audit-floor-and-charter.svg){#fig-ch10-audit-floor-and-charter fig-alt="A top-to-bottom diagram. At the top, a green card tagged the floor: Purview Audit on and retained, with Audit Standard keeping 180 days, Audit Premium where licensed keeping one year and 10 years with the add-on, and retention following the license of the user who acted. A violet arrow labeled routed out leads right to a violet card, the agency's log platform, Book 12, which keeps records for the evidence contract's full period, and notes that the Management Activity API serves only the last 7 days and GCC uses its own endpoint. Below the audit card, an amber table lists the charter questions settled in writing first and who decides each: purpose and which policy templates are in scope, the CISO with the insider threat program lead; employee notice and a privacy impact assessment or system of records notice, the senior agency official for privacy; bargaining or notice obligations, the labor relations office; what an investigator may view, export or escalate, general counsel; who holds which role and who reviews the reviewers, the CISO with the privacy officer; how long alerts, cases and evidence are kept, the records officer. The table leads to an amber pill, charter signed, and then to a blue card: then, and only then, Insider Risk Management and Communication Compliance, where no one both administers and investigates, and analysts triage on pseudonyms before investigators open content."}
 
-**Authority:** Risk-based recommended (the program's position: a monitoring tool turned on without these answers creates legal and labor risk that outweighs its detection value). NIST SP 800-53 Rev. 5 PM-12 describes an insider threat program with a cross-discipline incident handling team; this charter is how the program connects the tools to that team.[^c10-53]
+**Authority:** Risk-based recommended (the workbook's position: a monitoring tool turned on without these answers creates legal and labor risk that outweighs its detection value). NIST SP 800-53 Rev. 5 PM-12 describes an insider threat program with a cross-discipline incident handling team; this charter is how the program connects the tools to that team.[^c10-53]
 **Applies:** All agencies that turn on either tool.
 
 The workbook doesn't decide any of those questions and doesn't describe what any agency decided. It requires that the decisions exist before the tool does.
@@ -130,7 +130,7 @@ The program keeps anonymization on. De-anonymizing a case is an escalation step 
 | Escalation | Investigator, with general counsel's approval | Referral to HR, the inspector general or law enforcement, as the charter allows; or escalation to eDiscovery (Premium) |
 | Closure | Investigator | Resolution (confirmed violation, benign, insufficient evidence), filed with the case record under the records schedule |
 
-: Insider risk triage (program design) {.striped .hover}
+: Insider risk triage (recommended design) {.striped .hover}
 
 Communication Compliance's ability to set a retention period on a policy is listed as on engineering backlog in GCC,[^c10-gcc] so retention of its review data follows the product default there, and the records officer records that as a known limit.
 
