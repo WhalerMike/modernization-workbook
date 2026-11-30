@@ -55,6 +55,9 @@ from typing import Callable, Iterable
 
 REPO = Path(__file__).resolve().parent.parent
 SCRIPTS = REPO / "scripts"
+# Pages render in the site's design (scripts/newlook/render.py), into its output folder.
+RENDER = ["scripts/newlook/render.py"]
+SITE = "_site-newlook"
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
@@ -83,12 +86,17 @@ FULL_FILES = {
     ".github/workflows/quarto-pages.yml": "deploy workflow",
     "scripts/build_ai_exports.py": "exports for AI tools (llms.txt, page Markdown, knowledge pack)",
     "pagefind.yml": "site search index settings",
+    "scripts/newlook/render.py": "the site's build (its configuration)",
+    "scripts/newlook/build_context.py": "the site's design (a pre-render script)",
+    "scripts/newlook/postrender.py": "the site's design (a post-render script)",
+    "scripts/build_catalog.py": "the Browse catalog (a pre-render script)",
 }
 # Folders whose files feed every page.
 FULL_PREFIXES = {
     "assets/": "site theme, filters, partials or reference document",
     "docs/filters/": "Lua filters",
     "_extensions/": "Quarto extensions",
+    "newlook/": "the site's design (navbar, filters, CSS)",
 }
 GENERATOR = re.compile(r"scripts/generate_[^/]*\.py")
 DOCS_UNDERSCORE = re.compile(r"docs/_[^/]*(/.*)?")   # docs/_* includes and partials
@@ -901,7 +909,10 @@ class Checker:
             for i, target in enumerate(targets, 1):
                 say(f"[{i}/{len(targets)}] {target}")
                 t0 = time.monotonic()
-                code, lines = run([quarto, "render", target, "--to", "html"], REDIRECT_NOISE)
+                # The design's catalog and page context are built by the first render; later
+                # calls skip those pre-render scripts (render.py --no-design-prerender).
+                again = ["--no-design-prerender"] if i > 1 and not failed else []
+                code, lines = run([PY, *RENDER, *again, target], REDIRECT_NOISE)
                 warns += [f"{target}: {l.strip()}" for l in lines if re.match(r"\s*(WARN|WARNING)\b", l)]
                 say(f"  rendered in {time.monotonic() - t0:.1f}s" + ("" if code == 0 else f" (exit {code})"))
                 if code != 0:
@@ -920,9 +931,9 @@ class Checker:
             code, _ = run([quarto, "render", "--to", "docx", "--output-dir", "_docx"], REDIRECT_NOISE)
             if code != 0:
                 detail.append(f"quarto render --to docx exited {code}")
-        code, lines = run([quarto, "render", "--to", "html"], REDIRECT_NOISE)
+        code, lines = run([PY, *RENDER], REDIRECT_NOISE)
         if code != 0:
-            detail.append(f"quarto render --to html exited {code}")
+            detail.append(f"{' '.join(RENDER)} exited {code}")
         warns = [l.strip() for l in lines if re.match(r"\s*(WARN|WARNING)\b", l)]
         if detail:
             return Result("", "fail", detail=detail + warns)
@@ -1043,7 +1054,7 @@ class Checker:
         return bundle_failure(code)
 
     def bundles_full(self) -> Result:
-        code, _ = run([PY, "scripts/build_bundles.py", "--out", "_site/downloads"])
+        code, _ = run([PY, "scripts/build_bundles.py", "--out", f"{SITE}/downloads"])
         return Result("", "pass") if code == 0 else bundle_failure(code)
 
     def kits(self, kits: list[str], out: str | None) -> Result:
@@ -1068,14 +1079,14 @@ class Checker:
             stem = new[:-5] if new.endswith(".html") else new
             if not any(self.repo.published(stem + s) and (REPO / (stem + s)).is_file() for s in PAGE_SUFFIXES):
                 detail.append(f"{old} -> {new}: no published page renders to the target")
-        site = REPO / "_site"
+        site = REPO / SITE
         if self.plan.tier == "FULL" and site.is_dir():
             for old, new in sorted(self.repo.redirects.items()):
                 if not (site / new).is_file():
-                    detail.append(f"{old} -> {new}: target missing from the rendered _site")
-            note = "targets checked against the rendered _site"
+                    detail.append(f"{old} -> {new}: target missing from the rendered {SITE}")
+            note = f"targets checked against the rendered {SITE}"
         else:
-            note = "no full render in this run, so targets were checked against the published sources, not _site"
+            note = f"no full render in this run, so targets were checked against the published sources, not {SITE}"
         if detail:
             return Result("", "fail", detail=detail)
         return Result("", "pass", detail=[f"{len(self.repo.redirects)} redirects valid; {note}"])
@@ -1105,8 +1116,8 @@ class Checker:
                 ("Links and anchors (every published page)", self.link_check),
                 ("Footnotes (every page and bundle)", self.footnote_check),
                 ("Word bundles (all)", self.bundles_full),
-                ("Kit zips (all)", lambda: self.kits(list(self.repo.kits), "_site/downloads")),
-                ("Exports for AI tools", self.simple([PY, "scripts/build_ai_exports.py", "--site", "_site"])),
+                ("Kit zips (all)", lambda: self.kits(list(self.repo.kits), f"{SITE}/downloads")),
+                ("Exports for AI tools", self.simple([PY, "scripts/build_ai_exports.py", "--site", SITE])),
                 ("Redirects", self.redirects),
                 ("Video manifest is current", self.simple([PY, "scripts/generate_video_manifest.py", "--check"])),
                 ("Revision histories and the Archive are current",

@@ -50,7 +50,10 @@ presentations/**/narration_*/*.mp3
 /_watch/
 
 # The New Look build (scripts/newlook/render.py): its output, and the copy of
-# _quarto.yml it keeps while it renders.
+# _quarto.yml it keeps while it renders (named _quarto.yml.classic before WD-190).
 /_site-newlook/
+/_quarto.yml.base
 /_quarto.yml.classic
+# The deploy's downloads build (Word files, Word editions, kit zips).
+/_downloads/
 /_newlook/

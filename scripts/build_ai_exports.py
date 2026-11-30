@@ -147,19 +147,34 @@ def clean_body(text: str, source: str, base_url: str) -> str:
     return text.strip() + "\n"
 
 
+# A page published at an address other than its source's: the home page
+# (scripts/newlook/postrender.py publishes docs/new-look/index.md as index.html).
+SOURCE_OF = {"index.html": "docs/new-look/index.md"}
+
+
+def forwards(html: Path) -> bool:
+    """A page that only forwards to another (scripts/write_redirects.py, postrender.py)."""
+    with open(html, encoding="utf-8", errors="replace") as f:
+        return 'http-equiv="refresh"' in f.read(2048)
+
+
 def published_pages(site: Path) -> list[Page]:
     pages = []
     for html in sorted(site.rglob("*.html")):
         rel = html.relative_to(site).as_posix()
         if rel.startswith(("site_libs/", "pagefind/")) or "/_" in "/" + rel or rel == "404.html":
             continue
+        if forwards(html):
+            continue
         stem = rel[:-5]
-        for suffix in (".md", ".qmd"):
-            src = REPO / (stem + suffix)
+        sources = [SOURCE_OF[rel]] if rel in SOURCE_OF and (REPO / SOURCE_OF[rel]).is_file() else []
+        sources += [stem + suffix for suffix in (".md", ".qmd")]
+        for source in sources:
+            src = REPO / source
             if src.is_file():
                 front, _ = split_front(src.read_text(encoding="utf-8"))
                 title = front_value(front, "title") or Path(stem).name.replace("-", " ")
-                pages.append(Page(stem + suffix, rel, title, front_value(front, "description")))
+                pages.append(Page(source, rel, title, front_value(front, "description")))
                 break
     return pages
 
@@ -170,7 +185,7 @@ WORKBOOK = re.compile(r"docs/project-plans/developer-workbooks/([^/]+)/")
 
 def area_of(source: str) -> tuple[str, str, tuple]:
     """Key, fallback title and sort rank of the full-text file a page belongs to."""
-    if source in ("index.qmd", "workbook-map.qmd", "docs/start-here.md", "docs/downloads.md"):
+    if source in ("index.qmd", "docs/new-look/index.md", "workbook-map.qmd", "docs/start-here.md", "docs/downloads.md"):
         return "start", "Start here", (0,)
     m = BOOK.match(source)
     if m:

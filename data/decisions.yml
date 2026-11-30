@@ -2069,7 +2069,7 @@
   pages: [data/catalog-overrides.yml, docs/project-plans/developer-workbooks/azure-security/_verification/research-gaps.md, docs/project-plans/developer-workbooks/azure-security/index.md]
   prs: [647, 648, 650]
   status: recommended
-  note: "Basis: workbook owner decision, November 18, 2026."
+  note: "Basis: workbook owner decision, November 18, 2026. WD-190 (November 30, 2026) amends the part that keeps New Look a preview: New Look is now the site's only design, and the previous design is archived. The rest of this entry stands."
 
 - id: WD-159
   date: 2026-11-20
@@ -2547,3 +2547,16 @@
   prs: []
   status: recommended
   note: "Basis: workbook owner decision, November 29, 2026. He was asked: \"The help desk gMSA's name, gmsa-fmphelpdesk, is 16 characters, and the naming standard allows 15. Rename it?\" He chose \"Rename to gmsa-fmphelpdsk (Recommended)\". WD-182, WD-184 and WD-188 keep the old name in their text, as decided; this entry amends them, as WD-184 amends WD-182 and WD-188 amends WD-187, instead of rewriting them, and their notes point here. Not yet run in a domain."
+
+- id: WD-190
+  date: 2026-11-30
+  question: "Amending WD-158: does New Look stay a preview beside the current site, or become the main site, and what happens to the previous design?"
+  options: ["Keep New Look as a preview at /new-look/ beside the current design", "Make New Look the main site at the root and keep building the previous design at /classic/ for comparison", "Make New Look the main site and archive the previous design: its source stays in the repository, but it is no longer built or published"]
+  choice: "Option 3. New Look, cleaned up, is the site's only design, at the root. Its home page is index.html: the headline \"Every modernization is a governance modernization.\", the pitch, then the topics, roles and learning paths, with search in the top menu. Every page keeps its address, and every download, Word file, kit zip and export the site published before is still published at the same address. The previous design is archived: its home page (index.qmd) and configuration stay in the repository, because New Look's build reads them, but it is no longer rendered or published, and its brief /classic/ addresses forward to the same pages at the root. The old /new-look/ preview addresses forward the same way. WD-158 stands in every other respect: the catalog's roles, levels and labels, and its Azure Security items."
+  rationale: "A review of the whole workbook on November 30, 2026 found too many ways in and nothing to say where to start; New Look already had the topic hubs and the role routes that fix that. Building one design instead of two drops the previous design's HTML render (about 25 of the deploy's runner minutes) and its second copy of every page, which kept the site near GitHub Pages' size limit. Nothing is left without an address: the Word files, Word editions, kit zips and exports for AI tools are still built and published at the same addresses, and the deploy fails if any address in the committed list of the site's addresses (data/site-addresses.txt) stops resolving."
+  basis: workbook-design
+  sources: []
+  pages: [index.qmd, docs/new-look/index.md, docs/new-look/about.md, newlook/_quarto-newlook.yml, scripts/newlook/render.py, scripts/newlook/assemble.py, scripts/newlook/postrender.py, data/site-addresses.txt, .github/workflows/quarto-pages.yml, .github/workflows/pr-checks.yml]
+  prs: [925, 929]
+  status: recommended
+  note: "Basis: workbook owner decision, November 30, 2026. An editorial choice about the site itself, not a recommendation for agencies. He asked \"can we clean up New-Look, and make it the primary?\" and first chose \"Keep it at /classic/ (Recommended)\" and \"Both in one PR\" (PR 925). The same day he said \"Yes, add the WD amending WD-158\", asked for the headline to keep \"governance\" but say modernization, chose \"Straight to Topics\" for the home page, and then: \"Just archive the Classic view, so that it no longer needs to generate\" and \"Ensure nothing is left orphaned\". This entry amends WD-158, as WD-188 amends WD-187, instead of rewriting its choice."

@@ -2,16 +2,16 @@
 """Post-render step for the site's build (scripts/newlook/render.py).
 
 - Publishes the home page at the site root. The home page's source is
-  docs/new-look/index.md (index.qmd is the previous design's home and isn't
-  rendered here), so its rendered page is copied to index.html with every
+  docs/new-look/index.md (index.qmd is the archived design's home and isn't
+  rendered), so its rendered page is copied to index.html with every
   relative link and source rebased from docs/new-look/ to the root.
 - Turns docs/new-look/index.html into a page that forwards to the root, so the
   old address keeps working, and points links to it at the root instead.
 - Puts the root, not docs/new-look/index.html, in sitemap.xml.
 
 Links to files this build doesn't produce (the Word editions, kit zips and other
-downloads, which the deploy workflow builds into the site's downloads/ folder
-after the render) stay relative: scripts/newlook/assemble.py puts those files
+downloads, which the deploy workflow's downloads job builds beside this
+render) stay relative: scripts/newlook/assemble.py puts those files
 at the same paths at the site root, so the links resolve there.
 
 Runs as a Quarto post-render script; by hand: python scripts/newlook/postrender.py [--out _site-newlook]

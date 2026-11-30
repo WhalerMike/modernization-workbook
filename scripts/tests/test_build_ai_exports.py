@@ -107,6 +107,19 @@ class Build(unittest.TestCase):
             self.assertIn("fmw-knowledge-pack/llms.txt", names)
             self.assertIn("fmw-knowledge-pack/full/b07-pki.txt", names)
 
+    def test_home_page_and_forwarding_pages(self):
+        # The home page at the root comes from docs/new-look/index.md (scripts/newlook/postrender.py);
+        # pages that only forward (redirects, the old home address) get no Markdown copy.
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            (site / "docs/new-look").mkdir(parents=True)
+            (site / "index.html").write_text("<html></html>", encoding="utf-8")
+            (site / "docs/new-look/index.html").write_text(
+                '<html><head><meta http-equiv="refresh" content="0; url=../../index.html"></head></html>',
+                encoding="utf-8")
+            pages = {p.html: p.source for p in ex.published_pages(site)}
+            self.assertEqual(pages, {"index.html": "docs/new-look/index.md"})
+
 
 if __name__ == "__main__":
     unittest.main()

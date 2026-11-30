@@ -1,9 +1,8 @@
-# The site's design ("New Look"): the build published at the site root. It renders
-# the same source pages as _quarto.yml with its own navbar, CSS and filters. The
-# previous design (_quarto.yml on its own, with the _quarto-classic.yml profile) is
-# published under /classic/ for comparison; the deploy workflow
-# (.github/workflows/quarto-pages.yml) builds both and scripts/newlook/assemble.py
-# puts them together.
+# The site's design ("New Look"), the only design the site is built in. It renders
+# the source pages of _quarto.yml with its own navbar, CSS and filters; the deploy
+# workflow (.github/workflows/quarto-pages.yml) publishes it at the site root, and
+# scripts/newlook/assemble.py adds the downloads. The previous design (_quarto.yml
+# on its own) is archived and no longer built (WD-190).
 #
 # Not a Quarto profile file on its own: Quarto merges a profile into _quarto.yml
 # and concatenates lists, so a profile can add a navbar item or a filter but
@@ -25,7 +24,7 @@ project:
   output-dir: _site-newlook
   render:
     - "docs/new-look/**/*.md"
-  # index.qmd (the previous design's home page) isn't rendered: the home page is
+  # index.qmd (the archived design's home page) isn't rendered: the home page is
   # docs/new-look/index.md, which scripts/newlook/postrender.py publishes as index.html.
   render-exclude:
     - "index.qmd"

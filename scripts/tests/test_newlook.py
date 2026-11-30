@@ -92,19 +92,38 @@ class Primary(unittest.TestCase):
     def test_no_copy_link_buttons(self) -> None:
         self.assertNotIn("assets/copy-link.html", yaml.safe_dump(self.cfg["format"]["html"]))
 
-    def test_footer_links_about_and_previous_design(self) -> None:
+    def test_footer_links_about_not_the_archived_design(self) -> None:
         right = self.cfg["website"]["page-footer"]["right"]
         hrefs = [i.get("href") for i in right]
         self.assertIn("docs/new-look/about.md", hrefs)
-        self.assertIn("https://whalermike.github.io/modernization-workbook/classic/", hrefs)
+        self.assertFalse(any("/classic" in str(h) for h in hrefs), hrefs)
 
-    def test_classic_profile(self) -> None:
-        prof = yaml.safe_load((REPO / "_quarto-classic.yml").read_text(encoding="utf-8"))
-        self.assertEqual(prof["website"]["site-url"], "https://whalermike.github.io/modernization-workbook/classic/")
-        banner = prof["format"]["html"]["include-before-body"][0]["file"]
-        text = (REPO / banner).read_text(encoding="utf-8")
-        self.assertIn("You're viewing the previous design.", text)
-        self.assertIn("Go to the current site", text)
+    def test_later_renders_can_skip_the_design_prerender(self) -> None:
+        pre = self.cfg["project"]["pre-render"]
+        self.assertIn("scripts/newlook/build_context.py", pre)
+        again = render.compose(REPO, design_prerender=False)["project"]["pre-render"]
+        self.assertNotIn("scripts/newlook/build_context.py", again)
+        self.assertNotIn("scripts/build_catalog.py", again)
+        self.assertIn("scripts/command_reference.py", again)
+
+    def test_archived_design_is_not_built(self) -> None:
+        # WD-190: the previous design's profile and banner are gone; the deploy renders one design.
+        self.assertFalse((REPO / "_quarto-classic.yml").exists())
+        self.assertFalse((REPO / "assets/classic-banner.html").exists())
+        flow = (REPO / ".github/workflows/quarto-pages.yml").read_text(encoding="utf-8")
+        self.assertNotIn("--profile", flow)
+        self.assertIn("scripts/newlook/render.py", flow)
+        self.assertIn("--chapters _downloads", flow)
+        self.assertIn("build_ai_exports.py --site _site-newlook", flow)
+        self.assertIn("--baseline data/site-addresses.txt", flow)
+
+    def test_baseline_is_committed(self) -> None:
+        lines = assemble.read_baseline(REPO / "data/site-addresses.txt")
+        self.assertEqual(lines, sorted(set(lines)))
+        for must in ("index.html", "404.html", "sitemap.xml", "llms.txt", "downloads/start-kit.zip",
+                     "pagefind/pagefind.js"):
+            self.assertIn(must, lines)
+        self.assertFalse([l for l in lines if assemble.index_piece(l)])
 
     def test_home_page_is_clean(self) -> None:
         text = (REPO / "docs/new-look/index.md").read_text(encoding="utf-8")
@@ -176,61 +195,78 @@ class Assemble(unittest.TestCase):
             (root / rel).parent.mkdir(parents=True, exist_ok=True)
             (root / rel).write_text(text, encoding="utf-8")
 
+    BASELINE = ["index.html", "docs/books/a.html", "docs/books/a.md", "docs/books/a.docx", "downloads/kit.zip",
+                "downloads/Book_01.docx", "llms.txt", "old.html", "pagefind/pagefind.js", "pagefind/fragment/old.pf",
+                "classic/index.html", "classic/docs/books/a.html", "classic/site_libs/s.css",
+                "classic/pagefind/fragment/x.pf", "new-look/index.html", "new-look/docs/new-look/browse.html"]
+
+    def sites(self, tmp: Path) -> tuple[Path, Path, Path]:
+        site, downloads, out = tmp / "site", tmp / "downloads", tmp / "out"
+        self.build(site, {
+            "index.html": "home", "docs/books/a.html": "a", "docs/books/a.md": "a as Markdown",
+            "docs/new-look/index.html": '<meta http-equiv="refresh" content="0; url=../../index.html">',
+            "docs/new-look/browse.html": "browse", "llms.txt": "llms", "downloads/fmw-knowledge-pack.zip": "zip",
+            "old.html": '<meta http-equiv="refresh" content="0; url=docs/books/a.html">',
+            "pagefind/pagefind.js": "js", "pagefind/fragment/new.pf": "new",
+        })
+        self.build(downloads, {"docs/books/a.docx": "docx", "downloads/kit.zip": "zip",
+                               "downloads/Book_01.docx": "docx", "llms.txt": "not this one"})
+        return site, downloads, out
+
     def test_assemble_keeps_every_address(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            tmp = Path(tmp)
-            classic, newlook, out = tmp / "classic", tmp / "newlook", tmp / "out"
-            self.build(classic, {
-                "index.html": "classic home",
-                "docs/books/a.html": '<img src="../images/x.png"> <a href="../../downloads/kit.zip">zip</a> '
-                                     '<a href="b.html">b</a> <link href="../../site_libs/s.css">',
-                "docs/books/b.html": "b", "docs/images/x.png": "png", "downloads/kit.zip": "zip",
-                "docs/books/a.docx": "docx", "site_libs/s.css": "css", "pagefind/pagefind-entry.json": "{}",
-                "old.html": "redirect stub", "llms.txt": "llms",
-            })
-            self.build(newlook, {
-                "index.html": "new home", "docs/books/a.html": "new a", "docs/books/b.html": "new b",
-                "docs/new-look/index.html": "stub", "docs/new-look/browse.html": "browse",
-                "docs/new-look/catalog.json": "{}", "docs/images/x.png": "png", "site_libs/s.css": "css",
-                "pagefind/pagefind-entry.json": "{\"new\": 1}", "old.html": "redirect stub",
-            })
-            result = assemble.assemble(classic, newlook, out)
-            d = assemble.diff(classic, newlook, out)
+            site, downloads, out = self.sites(Path(tmp))
+            result = assemble.assemble(site, downloads, out, self.BASELINE)
+            d = assemble.check(self.BASELINE, out)
             self.assertTrue(d["ok"], d)
-            self.assertEqual((out / "index.html").read_text(encoding="utf-8"), "new home")
-            for rel in ("downloads/kit.zip", "docs/books/a.docx", "llms.txt"):
+            for rel in ("docs/books/a.docx", "downloads/kit.zip", "downloads/Book_01.docx", "llms.txt"):
                 self.assertTrue((out / rel).exists(), rel)
-            self.assertIn("new", (out / "pagefind/pagefind-entry.json").read_text(encoding="utf-8"))
-            # classic/: pages and styles kept; images and downloads point at the root's copy.
-            a = (out / "classic/docs/books/a.html").read_text(encoding="utf-8")
-            self.assertIn('src="../../../docs/images/x.png"', a)
-            self.assertIn('href="../../../downloads/kit.zip"', a)
-            self.assertIn('href="b.html"', a)
-            self.assertIn('href="../../site_libs/s.css"', a)
-            self.assertFalse((out / "classic/downloads/kit.zip").exists())
-            self.assertTrue((out / "classic/pagefind/pagefind-entry.json").exists())
-            # new-look/: every page forwards to the root.
-            fwd = (out / "new-look/docs/new-look/browse.html").read_text(encoding="utf-8")
-            self.assertIn("../../../docs/new-look/browse.html", fwd)
+            # Where both builds have a file, the site's copy is kept.
+            self.assertEqual((out / "llms.txt").read_text(encoding="utf-8"), "llms")
+            self.assertEqual(result["in_both"], ["llms.txt"])
+            # classic/ and new-look/: every page forwards to the same page at the root.
+            fwd = (out / "classic/docs/books/a.html").read_text(encoding="utf-8")
+            self.assertIn("../../../docs/books/a.html", fwd)
+            self.assertIn("index.html", (out / "classic/index.html").read_text(encoding="utf-8"))
             self.assertIn("../../../index.html", (out / "new-look/docs/new-look/index.html").read_text(encoding="utf-8"))
-            self.assertIn("new-look/docs/new-look/catalog.json", d["preview_files_dropped"])
-            self.assertIn("new-look/index.html", result["forwarded"])
+            self.assertTrue((out / "new-look/docs/new-look/browse.html").exists())
+            # The old layouts' styles and search index go; so do the old index's hashed pieces.
+            self.assertEqual(d["support_dropped"], ["classic/site_libs/s.css"])
+            self.assertEqual(sorted(d["index_replaced"]), ["classic/pagefind/fragment/x.pf", "pagefind/fragment/old.pf"])
+            self.assertIn("downloads/fmw-knowledge-pack.zip", d["new"])
 
     def test_a_lost_address_fails(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            tmp = Path(tmp)
-            classic, newlook, out = tmp / "classic", tmp / "newlook", tmp / "out"
-            self.build(classic, {"index.html": "c", "pagefind/fragment/old.pf": "x", "feed.xml": "x"})
-            self.build(newlook, {"index.html": "n", "docs/new-look/b.html": "b"})
-            assemble.assemble(classic, newlook, out)
-            (out / "feed.xml").unlink()
-            (out / "new-look/docs/new-look/b.html").unlink()
-            d = assemble.diff(classic, newlook, out)
+            site, downloads, out = self.sites(Path(tmp))
+            (downloads / "downloads/kit.zip").unlink()
+            assemble.assemble(site, downloads, out, self.BASELINE)
+            d = assemble.check(self.BASELINE, out)
             self.assertFalse(d["ok"])
-            self.assertEqual(d["root_missing"], ["feed.xml"])
-            self.assertEqual(d["preview_pages_missing"], ["new-look/docs/new-look/b.html"])
-            # The old search index's pieces are replaced, not lost.
-            self.assertEqual(d["index_replaced"], ["pagefind/fragment/old.pf"])
+            self.assertEqual(d["lost"], ["downloads/kit.zip"])
+
+    def test_a_forward_with_no_target_fails(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            site, downloads, out = self.sites(Path(tmp))
+            (site / "gone.html").write_text('<meta http-equiv="refresh" content="0; url=docs/nothing.html">',
+                                            encoding="utf-8")
+            assemble.assemble(site, downloads, out, self.BASELINE)
+            d = assemble.check(self.BASELINE, out)
+            self.assertFalse(d["ok"])
+            self.assertIn("gone.html -> docs/nothing.html", d["dangling"])
+
+    def test_baseline_round_trip(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            site, downloads, out = self.sites(tmp)
+            base = tmp / "addresses.txt"
+            code = assemble.main(["--site", str(site), "--downloads", str(downloads), "--out", str(out),
+                                  "--baseline", str(base), "--write-baseline"])
+            self.assertEqual(code, 0)
+            lines = assemble.read_baseline(base)
+            self.assertIn("classic/docs/books/a.html", lines)
+            self.assertNotIn("pagefind/fragment/new.pf", lines)
+            self.assertEqual(assemble.main(["--site", str(site), "--downloads", str(downloads), "--out", str(out),
+                                            "--baseline", str(base)]), 0)
 
 
 class Context(unittest.TestCase):

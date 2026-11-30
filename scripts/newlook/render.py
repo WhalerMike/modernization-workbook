@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Render the site's design (the "New Look"): the same source pages as
-_quarto.yml, with a new navigation, into _site-newlook/. The deploy workflow
-publishes it at the site root, and the previous design (_quarto.yml on its own)
-under /classic/ (scripts/newlook/assemble.py).
+"""Render the site in its design (the "New Look"): the source pages of
+_quarto.yml, with the design's navigation, into _site-newlook/. The deploy
+workflow publishes it at the site root (scripts/newlook/assemble.py adds the
+downloads). The previous design (_quarto.yml on its own) is archived: it is no
+longer built or published (WD-190).
 
-The previous design's configuration, _quarto.yml, is not changed. Quarto profiles
-can't express the New Look on their own: Quarto merges a profile into
-_quarto.yml and concatenates every list, so a profile can't replace the navbar
-or the sidebars. This script builds the New Look's configuration instead:
+_quarto.yml stays the base configuration, and `quarto render --to docx` still
+reads it for each page's Word file. Quarto profiles can't express the design on
+their own: Quarto merges a profile into _quarto.yml and concatenates every list,
+so a profile can't replace the navbar or the sidebars. This script builds the
+configuration instead:
 
 1. Read _quarto.yml and newlook/_quarto-newlook.yml.
 2. Replace the navbar with one generated from the folders (Browse, Learning
@@ -16,8 +18,7 @@ or the sidebars. This script builds the New Look's configuration instead:
 3. Keep the current sidebars, and add each book's Word edition to its section.
 4. Append the overlay's render list, pre- and post-render scripts, resources,
    CSS and includes; drop the Word (docx) format and the "Copy link" buttons
-   (assets/copy-link.html); add "About this design" and "Previous design" to the
-   footer.
+   (assets/copy-link.html); add "About this design" to the footer.
 5. Write that configuration over _quarto.yml, run `quarto render`, and put
    _quarto.yml back, even when the render fails or is interrupted.
 
@@ -26,7 +27,7 @@ or the sidebars. This script builds the New Look's configuration instead:
     python scripts/newlook/render.py --print-config      # the configuration only
 
 If the script is killed before it restores _quarto.yml, `git checkout
-_quarto.yml` (or the copy in _quarto.yml.classic) puts it back.
+_quarto.yml` (or the copy in _quarto.yml.base) puts it back.
 """
 
 from __future__ import annotations
@@ -46,9 +47,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 BASE = "_quarto.yml"
 OVERLAY = "newlook/_quarto-newlook.yml"
-BACKUP = "_quarto.yml.classic"
+BACKUP = "_quarto.yml.base"
 SITE_URL = "https://whalermike.github.io/modernization-workbook/"
-CLASSIC_URL = SITE_URL + "classic/"
 # Includes of _quarto.yml this design leaves out.
 DROP_INCLUDES = {"assets/copy-link.html"}
 FRONT = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n", re.S)
@@ -121,7 +121,7 @@ def navbar(root: Path, base_nav: dict) -> dict:
 
     right = [copy.deepcopy(i) for i in base_nav.get("right", [])]
     return {
-        # Short: this navbar has more items than the previous design's.
+        # Short: this navbar has many items.
         "title": "Workbook",
         "background": base_nav.get("background", "dark"),
         # Thirteen items: below xl (1,200px) they go in the menu button instead of
@@ -179,7 +179,7 @@ def sidebars(root: Path, base: list) -> list:
     return bars
 
 
-def compose(root: Path = ROOT) -> dict:
+def compose(root: Path = ROOT, design_prerender: bool = True) -> dict:
     base = yaml.safe_load((root / BASE).read_text(encoding="utf-8"))
     over = yaml.safe_load((root / OVERLAY).read_text(encoding="utf-8")) or {}
     cfg = copy.deepcopy(base)
@@ -191,7 +191,10 @@ def compose(root: Path = ROOT) -> dict:
     for key in ("pre-render", "post-render", "resources"):
         have = proj.get(key) or []
         have = [have] if isinstance(have, str) else list(have)
-        proj[key] = have + [x for x in (oproj.get(key) or []) if x not in have]
+        add = oproj.get(key) or []
+        if key == "pre-render" and not design_prerender:
+            add = []
+        proj[key] = have + [x for x in add if x not in have]
 
     web, oweb = cfg["website"], over.get("website", {})
     for k, v in oweb.items():
@@ -203,8 +206,7 @@ def compose(root: Path = ROOT) -> dict:
     if isinstance(footer, dict):
         right = footer.get("right") or []
         right = [right] if isinstance(right, (str, dict)) else list(right)
-        footer["right"] = [{"href": "docs/new-look/about.md", "text": "About this design"},
-                           {"href": CLASSIC_URL, "text": "Previous design"}] + right
+        footer["right"] = [{"href": "docs/new-look/about.md", "text": "About this design"}] + right
 
     html = cfg["format"]["html"]
     html["include-after-body"] = [i for i in html.get("include-after-body") or []
@@ -220,13 +222,13 @@ def compose(root: Path = ROOT) -> dict:
     return cfg
 
 
-def render(targets: list[str], root: Path = ROOT) -> int:
+def render(targets: list[str], root: Path = ROOT, design_prerender: bool = True) -> int:
     base, backup = root / BASE, root / BACKUP
     if backup.exists():
         print(f"{BACKUP} exists: a New Look render was interrupted. Restore _quarto.yml from it "
               f"(or git checkout _quarto.yml), delete it, and run again.", file=sys.stderr)
         return 2
-    cfg = compose(root)
+    cfg = compose(root, design_prerender)
     shutil.copy2(base, backup)
 
     def restore(*_: object) -> None:
@@ -238,7 +240,7 @@ def render(targets: list[str], root: Path = ROOT) -> int:
     for s in old:
         signal.signal(s, lambda *a: (restore(), sys.exit(130)))
     try:
-        header = "# GENERATED by scripts/newlook/render.py for the New Look render; the original is in _quarto.yml.classic.\n"
+        header = "# GENERATED by scripts/newlook/render.py for the New Look render; the original is in _quarto.yml.base.\n"
         base.write_text(header + yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True, width=200), encoding="utf-8")
         # `quarto render` takes one input, so each page or folder is its own call.
         status = 0
@@ -257,11 +259,15 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
     ap.add_argument("targets", nargs="*", help="pages or folders to render (default: every page)")
     ap.add_argument("--print-config", action="store_true", help="print the New Look configuration and exit")
+    ap.add_argument("--no-design-prerender", action="store_true",
+                    help="skip the design's own pre-render scripts (the Browse catalog and each page's context), "
+                         "when an earlier render in the same checkout already built them; "
+                         "scripts/check_changed.py uses it after its first render to keep the pull-request check fast")
     args = ap.parse_args(argv)
     if args.print_config:
-        sys.stdout.write(yaml.safe_dump(compose(), sort_keys=False, allow_unicode=True, width=200))
+        sys.stdout.write(yaml.safe_dump(compose(design_prerender=not args.no_design_prerender), sort_keys=False, allow_unicode=True, width=200))
         return 0
-    return render(args.targets)
+    return render(args.targets, design_prerender=not args.no_design_prerender)
 
 
 if __name__ == "__main__":
