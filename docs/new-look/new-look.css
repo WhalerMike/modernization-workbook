@@ -178,6 +178,15 @@ a.nl-chip:hover { border-color: var(--nl-teal); color: var(--nl-teal-text); }
 .nl-plan-step-title { font-size: 1.15rem; margin: 0 0 .2rem; }
 .nl-plan-step-reason { font-size: .85rem; color: var(--nl-muted); margin: 0; }
 .nl-plan-topic { font-weight: 600; color: var(--nl-navy); margin: .5rem 0 -.4rem; }
+/* Tiers, Includes and the note on types (Browse). */
+.nl-tier { display: inline-block; font-size: .72rem; font-weight: 600; border-radius: 999px; padding: .05rem .55rem; margin-right: .35rem; }
+.nl-tier-foundational { background: var(--nl-navy); color: #fff; }
+.nl-tier-recommended { background: #e6f2f1; color: var(--nl-teal); border: 1px solid var(--nl-teal); }
+.nl-card-includes { font-size: .78rem; color: var(--nl-muted); margin: .35rem 0 0; }
+.nl-types-note { font-size: .88rem; margin: 0 0 .8rem; }
+.nl-types-note summary { cursor: pointer; color: var(--nl-teal); }
+.nl-types-note dt { font-weight: 600; margin-top: .4rem; }
+.nl-types-note dd { margin: 0 0 0 1rem; color: var(--nl-muted); }
 .nl-more-btn { margin-top: .25rem; }
 
 .nl-toolbar { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: end; }

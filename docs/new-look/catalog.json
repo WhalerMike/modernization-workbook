@@ -2,13 +2,22 @@
  "generated_by": "scripts/build_catalog.py",
  "facets": {
   "type": [
-   "Learning path",
+   "Book",
    "Implementation guide",
    "Developer workbook",
-   "Book",
-   "Companion guide",
-   "Lab set",
-   "Video series"
+   "Companion guide"
+  ],
+  "includes": [
+   "Learning path",
+   "Labs",
+   "Video",
+   "Code kit"
+  ],
+  "tier": [
+   "Foundational",
+   "Recommended",
+   "Reference",
+   "Specialized"
   ],
   "role": [
    "Identity engineer",
@@ -84,7 +93,7 @@
  "topic_groups": [
   {
    "title": "0. Start here: the whole program",
-   "reason": "Orientation, the transformation arc and its roadmap, the people book, briefings for leaders and the video series: material for the whole program rather than one topic.",
+   "reason": "Orientation, the transformation arc and its roadmap, the people book, briefings for leaders and working aids for meetings and sign-off: material for the whole program rather than one topic.",
    "topics": [
     "The whole program"
    ]
@@ -212,7 +221,13 @@
    "featured": false,
    "subjects": [
     "DNS, DHCP and IPAM"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/application-modernization/index.md",
@@ -242,7 +257,15 @@
    "featured": false,
    "subjects": [
     "Application modernization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/azure-security/index.md",
@@ -274,7 +297,16 @@
     "Defender XDR",
     "Azure",
     "DNS, DHCP and IPAM"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/attribute-driven-migration/index.md",
@@ -308,7 +340,16 @@
     "Intune and endpoints",
     "Azure",
     "HR-driven identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/data-platform/index.md",
@@ -340,7 +381,16 @@
     "Active Directory",
     "Azure",
     "Data platform and SQL Server"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/defender-xdr/index.md",
@@ -370,7 +420,16 @@
     "Intune and endpoints",
     "Defender XDR",
     "Security operations"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/dns-dhcp-ipam/index.md",
@@ -401,7 +460,15 @@
     "Active Directory",
     "Azure",
     "DNS, DHCP and IPAM"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/global-secure-access/index.md",
@@ -435,7 +502,16 @@
     "Global Secure Access",
     "Azure",
     "Compliance and authorization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/help-desk-automation/index.md",
@@ -469,7 +545,15 @@
     "Intune and endpoints",
     "Azure",
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/hr-driven-identity/index.md",
@@ -500,7 +584,16 @@
    "subjects": [
     "Entra ID",
     "HR-driven identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/information-protection/index.md",
@@ -531,7 +624,15 @@
     "Azure",
     "Information protection",
     "Compliance and authorization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "path:ms-automation",
@@ -565,7 +666,15 @@
     "Intune and endpoints",
     "Azure",
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/non-person-identity/index.md",
@@ -598,7 +707,16 @@
     "Active Directory",
     "Azure",
     "Non-person identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/pki/index.md",
@@ -627,7 +745,15 @@
    "subjects": [
     "Active Directory",
     "PKI and certificates"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/privileged-access/index.md",
@@ -659,7 +785,16 @@
     "Entra ID",
     "Azure",
     "Privileged access"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/provider-notices/index.md",
@@ -690,7 +825,16 @@
    "subjects": [
     "Azure",
     "Provider notices"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/daily-checks-dashboard/index.md",
@@ -725,7 +869,16 @@
     "Defender XDR",
     "Azure",
     "Security operations"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/network-sd-wan/index.md",
@@ -754,7 +907,15 @@
    "featured": false,
    "subjects": [
     "Network and SD-WAN"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/zero-trust-assessment/index.md",
@@ -784,7 +945,16 @@
     "Azure",
     "Zero Trust",
     "Compliance and authorization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/ticket-to-machine/index.md",
@@ -814,7 +984,16 @@
    "featured": false,
    "subjects": [
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/attribute-driven-migration-implementation.md",
@@ -848,7 +1027,16 @@
     "Active Directory",
     "Non-person identity",
     "PKI and certificates"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/arc-track-implementation.md",
@@ -876,7 +1064,11 @@
    "featured": false,
    "subjects": [
     "Azure"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/azure-security-implementation.md",
@@ -906,7 +1098,16 @@
    "featured": false,
    "subjects": [
     "Azure"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/ttm-task-catalog.md",
@@ -936,7 +1137,15 @@
    "featured": false,
    "subjects": [
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/hcm-entra-implementation.md",
@@ -967,7 +1176,11 @@
     "Entra ID",
     "Azure",
     "HR-driven identity"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/cisco-sdwan-implementation.md",
@@ -994,7 +1207,13 @@
    "featured": false,
    "subjects": [
     "Network and SD-WAN"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/cyberark-certificate-lifecycle.md",
@@ -1021,7 +1240,13 @@
    "featured": false,
    "subjects": [
     "PKI and certificates"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/defender-xdr-implementation.md",
@@ -1049,7 +1274,16 @@
    "featured": false,
    "subjects": [
     "Defender XDR"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/dp-consolidation-implementation.md",
@@ -1080,7 +1314,13 @@
    "subjects": [
     "Intune and endpoints",
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/github-enterprise-server-on-hyper-v.md",
@@ -1108,7 +1348,11 @@
    "subjects": [
     "Entra ID",
     "Active Directory"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/global-secure-access-implementation.md",
@@ -1140,7 +1384,16 @@
    "subjects": [
     "Global Secure Access",
     "Zero Trust"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/hr-driven-identity-implementation.md",
@@ -1170,7 +1423,16 @@
    "featured": false,
    "subjects": [
     "HR-driven identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Foundational",
+   "foundational_rank": 5
   },
   {
    "id": "docs/books/guides/infoblox-nios-implementation.md",
@@ -1197,7 +1459,13 @@
    "featured": false,
    "subjects": [
     "DNS, DHCP and IPAM"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/information-protection-implementation.md",
@@ -1226,7 +1494,15 @@
    "featured": false,
    "subjects": [
     "Information protection"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/snow-sailpoint-integration-kit.md",
@@ -1256,7 +1532,15 @@
    "featured": false,
    "subjects": [
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/intune-track-implementation.md",
@@ -1284,7 +1568,11 @@
    "featured": false,
    "subjects": [
     "Intune and endpoints"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/non-person-identity-implementation.md",
@@ -1314,7 +1602,16 @@
    "featured": false,
    "subjects": [
     "Non-person identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/non-person-identity-zero-trust-sase.md",
@@ -1345,7 +1642,13 @@
    "subjects": [
     "Non-person identity",
     "Zero Trust"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/privileged-access-implementation.md",
@@ -1375,7 +1678,15 @@
    "featured": false,
    "subjects": [
     "Privileged access"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/provider-notices-implementation.md",
@@ -1405,7 +1716,16 @@
    "featured": false,
    "subjects": [
     "Provider notices"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/service-account-migration.md",
@@ -1437,7 +1757,16 @@
     "Entra ID",
     "Active Directory",
     "Non-person identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/snow-sailpoint-vendor-setup.md",
@@ -1467,7 +1796,11 @@
    "subjects": [
     "Non-person identity",
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/daily-checks-dashboard-implementation.md",
@@ -1498,7 +1831,16 @@
    "subjects": [
     "Azure",
     "Security operations"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/msa-request-pack.md",
@@ -1528,7 +1870,13 @@
     "Entra ID",
     "Active Directory",
     "Non-person identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Code kit"
+   ],
+   "tier": "Foundational",
+   "foundational_rank": 7
   },
   {
    "id": "docs/books/guides/platform-host-implementation.md",
@@ -1557,7 +1905,11 @@
    "featured": false,
    "subjects": [
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/ttm-servicenow-sailpoint.md",
@@ -1587,7 +1939,16 @@
    "featured": false,
    "subjects": [
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/zero-trust-assessment-implementation.md",
@@ -1615,7 +1976,16 @@
    "featured": false,
    "subjects": [
     "Zero Trust"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b19-developer-workbook/index.md",
@@ -1650,7 +2020,16 @@
     "Azure",
     "HR-driven identity",
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/application-modernization/index.md",
@@ -1680,7 +2059,15 @@
    "featured": false,
    "subjects": [
     "Application modernization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/azure-security/index.md",
@@ -1711,7 +2098,16 @@
    "featured": false,
    "subjects": [
     "Azure"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/defender-xdr/index.md",
@@ -1740,7 +2136,16 @@
    "featured": false,
    "subjects": [
     "Defender XDR"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/global-secure-access/index.md",
@@ -1771,7 +2176,16 @@
    "featured": false,
    "subjects": [
     "Global Secure Access"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/help-desk-automation/index.md",
@@ -1802,7 +2216,15 @@
    "featured": false,
    "subjects": [
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/hr-driven-identity/index.md",
@@ -1832,7 +2254,16 @@
    "featured": false,
    "subjects": [
     "HR-driven identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/information-protection/index.md",
@@ -1862,7 +2293,15 @@
    "featured": false,
    "subjects": [
     "Information protection"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/non-person-identity/index.md",
@@ -1892,7 +2331,16 @@
    "featured": false,
    "subjects": [
     "Non-person identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/privileged-access/index.md",
@@ -1922,7 +2370,16 @@
    "featured": false,
    "subjects": [
     "Privileged access"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/provider-notices/index.md",
@@ -1952,7 +2409,16 @@
    "featured": false,
    "subjects": [
     "Provider notices"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/sql-server-identity/index.md",
@@ -1969,18 +2435,29 @@
    "level": "Advanced",
    "level_source": "audience",
    "roles": [
+    "Identity engineer",
     "Cloud and platform engineer",
-    "Developer"
+    "Developer",
+    "ISSO and assessor",
+    "Program lead and service owner"
    ],
    "topics": [
     "Data Platform and SQL Server"
    ],
    "status": "Approved",
-   "family": "sql-server-identity",
+   "family": "data-platform",
    "featured": false,
    "subjects": [
     "Data platform and SQL Server"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/daily-checks/index.md",
@@ -1997,6 +2474,9 @@
    "level": "Advanced",
    "level_source": "audience",
    "roles": [
+    "Identity engineer",
+    "Endpoint engineer",
+    "Security operations",
     "Cloud and platform engineer",
     "Developer"
    ],
@@ -2004,11 +2484,20 @@
     "Daily Checks Dashboard"
    ],
    "status": "Approved",
-   "family": "daily-checks",
+   "family": "daily-checks-dashboard",
    "featured": false,
    "subjects": [
     "Azure"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/project-plans/developer-workbooks/ticket-to-machine/index.md",
@@ -2039,7 +2528,16 @@
    "featured": false,
    "subjects": [
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b00-orientation/index.md",
@@ -2067,7 +2565,13 @@
    "featured": false,
    "subjects": [
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Foundational",
+   "foundational_rank": 0
   },
   {
    "id": "docs/books/b01-transformation-arc/index.md",
@@ -2097,7 +2601,13 @@
    "subjects": [
     "Azure",
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Foundational",
+   "foundational_rank": 1
   },
   {
    "id": "docs/books/b02-identity/index.md",
@@ -2126,7 +2636,13 @@
    "subjects": [
     "Entra ID",
     "Active Directory"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b03-hr-identity/index.md",
@@ -2157,7 +2673,13 @@
     "Entra ID",
     "Active Directory",
     "HR-driven identity"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b04-access/index.md",
@@ -2186,7 +2708,13 @@
    "subjects": [
     "Entra ID",
     "Privileged access"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b05-devices/index.md",
@@ -2218,7 +2746,13 @@
     "Active Directory",
     "Intune and endpoints",
     "Azure"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b06-data-platform/index.md",
@@ -2246,7 +2780,13 @@
    "featured": false,
    "subjects": [
     "Data platform and SQL Server"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b07-pki/index.md",
@@ -2275,7 +2815,13 @@
    "subjects": [
     "Active Directory",
     "PKI and certificates"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b08-ddi/index.md",
@@ -2303,7 +2849,13 @@
    "featured": false,
    "subjects": [
     "DNS, DHCP and IPAM"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Foundational",
+   "foundational_rank": 6
   },
   {
    "id": "docs/books/b09-network/index.md",
@@ -2333,7 +2885,13 @@
    "subjects": [
     "Network and SD-WAN",
     "Compliance and authorization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b10-cloud-boundary/index.md",
@@ -2363,7 +2921,13 @@
    "subjects": [
     "Azure",
     "Compliance and authorization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b11-zero-trust/index.md",
@@ -2393,7 +2957,13 @@
    "subjects": [
     "Zero Trust",
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Foundational",
+   "foundational_rank": 3
   },
   {
    "id": "docs/books/b12-security-operations/index.md",
@@ -2421,7 +2991,13 @@
    "featured": false,
    "subjects": [
     "Security operations"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b13-governance/index.md",
@@ -2449,7 +3025,13 @@
    "featured": false,
    "subjects": [
     "Compliance and authorization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Foundational",
+   "foundational_rank": 4
   },
   {
    "id": "docs/books/b14-compliance/index.md",
@@ -2479,7 +3061,13 @@
    "subjects": [
     "Compliance and authorization",
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Foundational",
+   "foundational_rank": 2
   },
   {
    "id": "docs/books/b15-day2-operations/index.md",
@@ -2512,7 +3100,13 @@
     "Entra ID",
     "Provider notices",
     "Compliance and authorization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b16-people/index.md",
@@ -2542,7 +3136,13 @@
    "subjects": [
     "Compliance and authorization",
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b17-ai-identity/index.md",
@@ -2573,7 +3173,13 @@
    "subjects": [
     "Non-person identity",
     "Compliance and authorization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b18-application-modernization/index.md",
@@ -2604,7 +3210,13 @@
    "subjects": [
     "Application modernization",
     "Compliance and authorization"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/b20-information-protection/index.md",
@@ -2633,7 +3245,13 @@
    "featured": false,
    "subjects": [
     "Information protection"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Reference",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/ansible-configuration-automation.md",
@@ -2663,7 +3281,14 @@
    "featured": false,
    "subjects": [
     "ServiceNow and automation"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/attribute-driven-migration.md",
@@ -2696,7 +3321,16 @@
    "subjects": [
     "Entra ID",
     "Active Directory"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Video",
+    "Code kit"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/charter-sign-off-sheet.md",
@@ -2724,7 +3358,11 @@
    "featured": false,
    "subjects": [
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/dp-consolidation.md",
@@ -2755,7 +3393,13 @@
    "subjects": [
     "Intune and endpoints",
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Code kit"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/effective-meetings.md",
@@ -2783,7 +3427,13 @@
    "featured": false,
    "subjects": [
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [
+    "Video"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/brief-authorizing-official.md",
@@ -2812,7 +3462,11 @@
    "subjects": [
     "Compliance and authorization",
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/brief-chco.md",
@@ -2841,7 +3495,11 @@
    "subjects": [
     "HR-driven identity",
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/brief-cio.md",
@@ -2868,7 +3526,11 @@
    "featured": false,
    "subjects": [
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/brief-ciso.md",
@@ -2898,7 +3560,11 @@
    "subjects": [
     "Compliance and authorization",
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/books/guides/one-page-ask.md",
@@ -2926,7 +3592,11 @@
    "featured": false,
    "subjects": [
     "Program and people"
-   ]
+   ],
+   "card": true,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#am",
@@ -2956,7 +3626,11 @@
    "featured": false,
    "subjects": [
     "Application modernization"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#azs",
@@ -2988,7 +3662,11 @@
     "Defender XDR",
     "Azure",
     "DNS, DHCP and IPAM"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#xdr",
@@ -3018,7 +3696,11 @@
     "Intune and endpoints",
     "Defender XDR",
     "Security operations"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#gsa",
@@ -3052,7 +3734,11 @@
     "Global Secure Access",
     "Azure",
     "Compliance and authorization"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#ht",
@@ -3086,7 +3772,11 @@
     "Intune and endpoints",
     "Azure",
     "ServiceNow and automation"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#hr",
@@ -3117,7 +3807,11 @@
    "subjects": [
     "Entra ID",
     "HR-driven identity"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#ip",
@@ -3148,7 +3842,11 @@
     "Azure",
     "Information protection",
     "Compliance and authorization"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#npi",
@@ -3181,7 +3879,11 @@
     "Active Directory",
     "Azure",
     "Non-person identity"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#pa",
@@ -3213,7 +3915,11 @@
     "Entra ID",
     "Azure",
     "Privileged access"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#pn",
@@ -3244,7 +3950,11 @@
    "subjects": [
     "Azure",
     "Provider notices"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#sql",
@@ -3258,20 +3968,29 @@
    "reading_source": null,
    "videos": 0,
    "video_minutes": 0,
-   "level": "Unrated",
+   "level": "Intermediate",
    "level_source": "path",
    "roles": [
-    "Cloud and platform engineer"
+    "Identity engineer",
+    "ISSO and assessor",
+    "Program lead and service owner"
    ],
    "topics": [
     "Data Platform and SQL Server"
    ],
    "status": "Approved",
-   "family": "sql-server-identity",
+   "family": "data-platform",
    "featured": false,
    "subjects": [
+    "Entra ID",
+    "Active Directory",
+    "Azure",
     "Data platform and SQL Server"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#adm",
@@ -3305,7 +4024,11 @@
     "Intune and endpoints",
     "Azure",
     "HR-driven identity"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#dc",
@@ -3319,16 +4042,32 @@
    "reading_source": null,
    "videos": 0,
    "video_minutes": 0,
-   "level": "Unrated",
+   "level": "Intermediate",
    "level_source": "path",
-   "roles": [],
+   "roles": [
+    "Identity engineer",
+    "Endpoint engineer",
+    "Security operations",
+    "Cloud and platform engineer"
+   ],
    "topics": [
     "Daily Checks Dashboard"
    ],
    "status": "Approved",
-   "family": "daily-checks",
+   "family": "daily-checks-dashboard",
    "featured": false,
-   "subjects": []
+   "subjects": [
+    "Entra ID",
+    "Active Directory",
+    "Intune and endpoints",
+    "Defender XDR",
+    "Azure",
+    "Security operations"
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#ttm",
@@ -3359,7 +4098,11 @@
    "featured": false,
    "subjects": [
     "ServiceNow and automation"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#ddi",
@@ -3390,7 +4133,11 @@
     "Active Directory",
     "Azure",
     "DNS, DHCP and IPAM"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#ms-automation",
@@ -3424,7 +4171,11 @@
     "Intune and endpoints",
     "Azure",
     "ServiceNow and automation"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#pki",
@@ -3453,7 +4204,11 @@
    "subjects": [
     "Active Directory",
     "PKI and certificates"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#network-sd-wan",
@@ -3482,7 +4237,11 @@
    "featured": false,
    "subjects": [
     "Network and SD-WAN"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "docs/training/labs.md#zta",
@@ -3512,7 +4271,11 @@
     "Azure",
     "Zero Trust",
     "Compliance and authorization"
-   ]
+   ],
+   "card": false,
+   "includes": [],
+   "tier": "Recommended",
+   "foundational_rank": null
   },
   {
    "id": "videos:book",
@@ -3535,7 +4298,11 @@
    "status": "Not tracked",
    "family": null,
    "featured": false,
-   "subjects": []
+   "subjects": [],
+   "card": false,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "videos:developer",
@@ -3558,7 +4325,11 @@
    "status": "Not tracked",
    "family": null,
    "featured": false,
-   "subjects": []
+   "subjects": [],
+   "card": false,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "videos:interview",
@@ -3581,7 +4352,11 @@
    "status": "Not tracked",
    "family": null,
    "featured": false,
-   "subjects": []
+   "subjects": [],
+   "card": false,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "videos:training",
@@ -3604,7 +4379,11 @@
    "status": "Not tracked",
    "family": null,
    "featured": false,
-   "subjects": []
+   "subjects": [],
+   "card": false,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "videos:research",
@@ -3627,7 +4406,11 @@
    "status": "Not tracked",
    "family": null,
    "featured": false,
-   "subjects": []
+   "subjects": [],
+   "card": false,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   },
   {
    "id": "videos:start",
@@ -3650,7 +4433,11 @@
    "status": "Not tracked",
    "family": null,
    "featured": false,
-   "subjects": []
+   "subjects": [],
+   "card": false,
+   "includes": [],
+   "tier": "Specialized",
+   "foundational_rank": null
   }
  ]
 }

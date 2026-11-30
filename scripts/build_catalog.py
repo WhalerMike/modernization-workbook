@@ -72,6 +72,19 @@ TOPIC_MEMBERS = Path("assets/topic-members.json")
 NO_TOPIC = "The whole program"
 
 TYPES = ["Learning path", "Implementation guide", "Developer workbook", "Book", "Companion guide", "Lab set", "Video series"]
+# The resource types Browse filters by. A learning path is a sequence through resources, and a
+# lab set or video series is a feature of one, so neither is a type: a learning path shows in
+# Browse with its topic, and labs, video and kits are "Includes" (INCLUDES). Lab sets and video
+# series stay in the catalog, for the Related blocks, with `card: false`.
+RESOURCE_TYPES = ["Book", "Implementation guide", "Developer workbook", "Companion guide"]
+INCLUDES = ["Learning path", "Labs", "Video", "Code kit"]
+# Tiers, so foundational material isn't one card among a hundred. Foundational: the list in
+# data/catalog-overrides.yml `foundational`. Recommended: a topic's main line, the guides and
+# the learning path in a family that has one. Reference: the books. Specialized: everything
+# else (developer workbooks, written for the people who build the code; product-specific
+# guides; briefings and working aids).
+TIERS = ["Foundational", "Recommended", "Reference", "Specialized"]
+KIT = re.compile(r"downloads/[\w.-]+\.zip")
 LEVELS = ["Beginner", "Intermediate", "Advanced", "Unrated"]
 STATUSES = ["Approved", "Draft", "Not tracked"]
 WORDS_PER_MINUTE = 230
@@ -237,7 +250,8 @@ class Builder:
             groups.append({"title": "More topics", "reason": "", "topics": rest})
         # The material that belongs to no one topic comes first: it's where the plan starts.
         groups.insert(0, {"title": "0. Start here: the whole program", "reason": "Orientation, the transformation arc "
-                          "and its roadmap, the people book, briefings for leaders and the video series: material "
+                          "and its roadmap, the people book, briefings for leaders and working aids for meetings and "
+                          "sign-off: material "
                           "for the whole program rather than one topic.", "topics": [NO_TOPIC]})
         return groups
 
@@ -392,7 +406,7 @@ class Builder:
             items.append(self.item(kind="Developer workbook", source=self.rel(index), url=self.rel(index),
                                    meta=meta, body=body, count=len(chapters), unit="chapters",
                                    files=[index, *chapters], scope=self.rel(folder) + "/",
-                                   status=status_of(meta), family=folder.name))
+                                   status=status_of(meta), family=self.families.get(self.rel(index)) or folder.name))
         return items
 
     def books(self) -> list[dict]:
@@ -481,6 +495,41 @@ class Builder:
 
     # --- assembly
 
+    def classify(self, items: list[dict]) -> None:
+        """Each item's Browse card flag, its features (Includes) and its tier."""
+        fams: dict[str, list[dict]] = {}
+        for it in items:
+            if it.get("family"):
+                fams.setdefault(it["family"], []).append(it)
+        def kit(it: dict) -> bool:
+            path = self.root / it["id"].split("#")[0]
+            return it["type"] not in ("Lab set", "Video series") and path.is_file() and bool(KIT.search(path.read_text(encoding="utf-8")))
+        kits = {it.get("family") for it in items if it.get("family") and kit(it)}
+        foundational = list(self.cfg.get("foundational") or [])
+        for it in items:
+            kin = fams.get(it.get("family") or "", [])
+            has = {
+                "Learning path": it["type"] == "Learning path" or any(x["type"] == "Learning path" for x in kin),
+                "Labs": any(x["type"] == "Lab set" for x in kin),
+                "Video": bool(it.get("videos")),
+                "Code kit": kit(it) or (it.get("family") in kits),
+            }
+            it["card"] = it["type"] not in ("Lab set", "Video series")
+            it["includes"] = [k for k in INCLUDES if has[k]] if it["card"] else []
+            fix = self.item_fix.get(it["id"], {}) or {}
+            if it["id"] in foundational:
+                tier = "Foundational"
+            elif fix.get("tier"):
+                tier = fix["tier"]
+            elif it["type"] == "Book":
+                tier = "Reference"
+            elif it["type"] != "Developer workbook" and any(x["type"] == "Learning path" for x in kin):
+                tier = "Recommended"
+            else:
+                tier = "Specialized"
+            it["tier"] = tier
+            it["foundational_rank"] = foundational.index(it["id"]) if it["id"] in foundational else None
+
     def build(self) -> dict:
         items = self.learning_paths()
         items += self.guides()
@@ -531,11 +580,14 @@ class Builder:
             for it in items:
                 if it["type"] == "Learning path" and it["status"] == "Approved" and it["count"]:
                     it["featured"] = True
+        self.classify(items)
         items.sort(key=lambda it: (TYPES.index(it["type"]), it["title"].lower()))
         return {
             "generated_by": "scripts/build_catalog.py",
             "facets": {
-                "type": TYPES,
+                "type": RESOURCE_TYPES,
+                "includes": INCLUDES,
+                "tier": TIERS,
                 "role": self.role_names,
                 "topic": [t for g in self.topic_groups for t in g["topics"]],
                 "subject": [name for name, _ in self.topic_rules],

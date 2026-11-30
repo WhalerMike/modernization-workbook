@@ -164,7 +164,16 @@ class CatalogFromFixtures(unittest.TestCase):
     def test_every_value_is_a_facet_value(self) -> None:
         facets = self.cat["facets"]
         for i in self.cat["items"]:
-            self.assertIn(i["type"], facets["type"])
+            # Browse's Type filter has the resource types only; a learning path is a path through
+            # them, and lab sets and video series are features (Includes) with no card of their own.
+            if i["type"] in ("Learning path", "Lab set", "Video series"):
+                self.assertNotIn(i["type"], facets["type"])
+            else:
+                self.assertIn(i["type"], facets["type"])
+            self.assertEqual(i["card"], i["type"] not in ("Lab set", "Video series"))
+            self.assertIn(i["tier"], facets["tier"])
+            for x in i["includes"]:
+                self.assertIn(x, facets["includes"])
             self.assertIn(i["level"], facets["level"])
             self.assertIn(i["status"], facets["status"])
             for r in i["roles"]:
@@ -208,6 +217,12 @@ class CommittedCatalog(unittest.TestCase):
                 self.assertIn(r, b.role_names)
             for t in fix.get("topics", []) + fix.get("add-topics", []):
                 self.assertIn(t, topics)
+            if "tier" in fix:
+                self.assertIn(fix["tier"], bc.TIERS)
+        foundational = b.cfg.get("foundational") or []
+        self.assertTrue(6 <= len(foundational) <= 10, "the home page's Start with these lists six to ten resources")
+        for path in foundational:
+            self.assertTrue((REPO / path).exists(), f"data/catalog-overrides.yml foundational names a missing page: {path}")
 
     def test_catalog_is_current(self) -> None:
         current = (REPO / bc.OUTPUT).read_text(encoding="utf-8")

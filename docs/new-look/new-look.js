@@ -9,11 +9,14 @@
   var SELF = document.currentScript ? document.currentScript.src : window.location.href;
   var HERE = new URL(".", SELF).href;
   var ROOT = new URL("../../", HERE).href;
-  // Topic leads, grouped as on the home page (catalog.json topic_groups).
+  // Topic leads, grouped as on the home page (catalog.json topic_groups); then who the reader
+  // is (Role), then how primary a resource is (Tier), then its form (Type, Includes).
   var GROUPS = [
     { key: "topic", label: "Topic", field: "topics", grouped: true },
-    { key: "type", label: "Type" },
     { key: "role", label: "Role", field: "roles" },
+    { key: "tier", label: "Tier" },
+    { key: "type", label: "Type" },
+    { key: "includes", label: "Includes", field: "includes" },
     { key: "level", label: "Level" },
     { key: "status", label: "Status" }
   ];
@@ -77,7 +80,12 @@
     if (show.status && (item.status === "Approved" || item.status === "Draft")) {
       tags.appendChild(el("span", { "class": "nl-badge nl-badge-" + item.status.toLowerCase() }, item.status));
     }
+    if (item.tier === "Foundational" || item.tier === "Recommended") {
+      tags.insertBefore(el("span", { "class": "nl-tier nl-tier-" + item.tier.toLowerCase() }, item.tier), tags.firstChild);
+    }
     if (tags.children.length) li.appendChild(tags);
+    var extra = (item.includes || []).filter(function (x) { return !(x === "Learning path" && item.type === "Learning path"); });
+    if (extra.length) li.appendChild(el("p", { "class": "nl-card-includes" }, "Includes: " + extra.map(function (x) { return x.toLowerCase(); }).join(" · ")));
     return li;
   }
 
@@ -91,7 +99,8 @@
   // ---------------------------------------------------------------- browse page
 
   function browse(cat) {
-    var items = cat.items;
+    // Lab sets and video series are features of a resource, not cards of their own.
+    var items = cat.items.filter(function (i) { return i.card !== false; });
     var DEFAULT_SORT = "plan";
     var state = { q: "", sort: DEFAULT_SORT };
     var topicOrder = cat.facets.topic;
@@ -106,6 +115,11 @@
     GROUPS.forEach(function (g) { state[g.key] = []; });
 
     var params = new URLSearchParams(window.location.search);
+    // Links from before learning paths, lab sets and video series stopped being types.
+    var OLD_TYPES = { "Learning path": "Learning path", "Lab set": "Labs", "Video series": "Video" };
+    params.getAll("type").forEach(function (v) {
+      v.split(",").forEach(function (x) { if (OLD_TYPES[x.trim()]) params.append("includes", OLD_TYPES[x.trim()]); });
+    });
     GROUPS.forEach(function (g) {
       params.getAll(g.key).forEach(function (v) {
         v.split(",").forEach(function (x) { x = x.trim(); if (x && cat.facets[g.key].indexOf(x) >= 0) state[g.key].push(x); });
