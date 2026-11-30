@@ -1,48 +1,48 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.487
+00:00:00.100 --> 00:00:04.990
 Emergency access accounts are how you
 get back in when everything else fails:
 
 2
-00:00:05.487 --> 00:00:08.261
+00:00:04.990 --> 00:00:07.512
 sign-in, multifactor, or a policy mistake.
 
 3
-00:00:08.261 --> 00:00:11.115
+00:00:07.512 --> 00:00:10.181
 They're the only standing
 administrator rights the
 
 4
-00:00:11.115 --> 00:00:14.141
+00:00:10.181 --> 00:00:13.025
 program accepts by design,
 so they're governed tightly.
 
 5
-00:00:14.141 --> 00:00:17.910
+00:00:13.025 --> 00:00:16.358
 Two cloud-only accounts, with
 phishing-resistant sign-in,
 
 6
-00:00:17.910 --> 00:00:22.963
+00:00:16.358 --> 00:00:20.825
 excluded from blocking policies through
 one group, and an alert on every use.
 
 7
-00:00:22.963 --> 00:00:25.456
+00:00:20.825 --> 00:00:23.250
 They're tested at least every ninety days.
 
 8
-00:00:25.456 --> 00:00:29.774
+00:00:23.250 --> 00:00:27.285
 And they must work before any
 administrator role becomes just-in-time,
 
 9
-00:00:29.774 --> 00:00:32.829
+00:00:27.285 --> 00:00:30.138
 or the agency can lock itself
 out of its own tenant.
 
 10
-00:00:32.829 --> 00:00:34.990
+00:00:30.138 --> 00:00:32.380
 Next, the first HR feed.

@@ -1,8 +1,3 @@
-provider-notices-implementation-part-2 — notes only: backout triggers as the workbook's recommendation, WD-150 (no spoken change; rebuild only)
-research-cisco-sdwan — the clean-control-plane sequence for a new build as the workbook's recommendation (narration and notes)
-start-03-foundation-to-g1 — the emergency access panel heading reads "The recommended standard"; notes reworded (no spoken change)
-training-azs-module-1 — labels slide: risk-based recommended is the workbook's recommendation, not the program's position (slide and narration)
-training-gsa-module-4 — connectors: Windows Server 2019 or later is the recommended server standard, not the program's (slide and narration)
 training-gsa-module-5 — knowledge check: "in the program's position" becomes "in the workbook's recommendation" (slide and narration)
 training-npi-module-14 — WD-171 and WD-172 read as the workbook's recommendation: callout, rule line and two narration sentences
 training-npi-module-2 — D-NP2 is the orphan rule the workbook recommends ("Settled" callout becomes "Recommended"; objectives and narration)
