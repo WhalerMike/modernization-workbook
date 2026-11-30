@@ -58,7 +58,7 @@ DNS identity, the authoritative mapping of names to addresses and owners, is the
 
 ## Slide 15 — DNSSEC: sign external zones, validate on resolvers
 
-DNSSEC lets a resolver verify that an answer is authentic. It doesn't encrypt anything; NIST is explicit that DNSSEC and encrypted DNS are complements. Federal policy has required DNSSEC for agency domains since 2009. On internal zones, NIST's new guidance is more cautious than the whitepaper was: signing them is likely of limited value, and recommended against unless required. So the program signs external zones always, validates on every agency resolver, and signs internal zones only where the system's authorization requires it. The platforms aren't equal. Windows Server's default zone-signing key is below NIST's floor, so the program uses stronger keys. And Azure DNS and Route 53 sign public zones only, so neither gives the agency validation it controls.
+DNSSEC lets a resolver verify that an answer is authentic. It doesn't encrypt anything; NIST is explicit that DNSSEC and encrypted DNS are complements. Federal policy has required DNSSEC for agency domains since 2009. On internal zones, NIST's new guidance is more cautious than the whitepaper was: signing them is likely of limited value, and recommended against unless required. So the program signs external zones always, validates on every agency resolver, and signs internal zones only where the system's authorization requires it. The platforms aren't equal. Windows Server's default zone-signing key is below NIST's floor, so the workbook recommends stronger keys. And Azure DNS and Route 53 sign public zones only, so neither gives the agency validation it controls.
 
 ## Slide 16 — Operating DNSSEC and moving signed zones
 

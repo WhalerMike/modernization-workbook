@@ -118,7 +118,7 @@ The short version: every book before this one changes what someone does. Tools e
   narrate(s,
 `A Conditional Access policy can require phishing-resistant sign-in for every user. It can't decide what happens when a caller tells the help desk their security key is lost and they need to sign in now. An entitlement review can list everyone with access, but it can't make the owner read the list. A drift check can find a server that left its baseline, but it can't say whether the exception behind it was ever approved.
 
-The program's position is that this technology moves risk from configuration to judgment. What's left is a smaller number of human decisions that carry more weight. And almost every book splits a job into deciding and doing, and moves some decisions to people outside I T, such as HR staff and application owners. A person who doesn't know the new rule falls back on the old habit, which is exactly what the modernization was meant to remove.`,
+The workbook's view is that this technology moves risk from configuration to judgment. What's left is a smaller number of human decisions that carry more weight. And almost every book splits a job into deciding and doing, and moves some decisions to people outside I T, such as HR staff and application owners. A person who doesn't know the new rule falls back on the old habit, which is exactly what the modernization was meant to remove.`,
   "Book 16, Chapter 01 — People, Not Tools, Close the Gap (opening; What each book changes in people's work; Tools enforce, people decide).");
 }
 

@@ -336,7 +336,7 @@ DNS first. An enterprise DDI platform satisfies half the Protective DNS obligati
 
 Logging. OMB M-26-14, May 22, 2026, rescinded M-21-31. Agencies work to a five-level maturity model where a system's maturity is its lowest-scoring element. CISA published the Logging Reference Architecture on August 20, 2026, and the dates on the slide are worked from that. Minimum content includes source and destination addresses, protocols, ports and session attributes: the transport record a branch with nothing at its edge doesn't produce.
 
-Telemetry. Legacy network telemetry came from sensors at MTIPS and access points through EINSTEIN 1 Enhanced. CISA's SASE guide says that at a SASE-based architecture, that telemetry is no longer provided; agencies can send it to CLAW, the Comprehensive Log Aggregation Warehouse, which requires coordination among agency, CISA and provider. The program's position: CLAW onboarding sits on the critical path, and MTIPS stays until parity is confirmed.`,
+Telemetry. Legacy network telemetry came from sensors at MTIPS and access points through EINSTEIN 1 Enhanced. CISA's SASE guide says that at a SASE-based architecture, that telemetry is no longer provided; agencies can send it to CLAW, the Comprehensive Log Aggregation Warehouse, which requires coordination among agency, CISA and provider. The workbook's recommendation: put CLAW onboarding on the critical path, and keep MTIPS until parity is confirmed.`,
   "Book 09, Chapter 03, \"DNS: what satisfies the Protective DNS obligation\" and \"Logging and CISA telemetry after MTIPS\"; Book 08, Chapter 05.");
 }
 
@@ -544,7 +544,7 @@ The table is the minimum control set. This is step zero of the order of operatio
   ], { x: 6.55, y: 5.2, w: 6.2, h: 1.25, fontSize: 13, valign: "middle" });
   sources(s, "Sources: NIST SP 800-207; AWS RDS IAM authentication; Microsoft Learn — PostgreSQL Entra auth FAQ; SPIFFE overview; NIST SP 800-53 Rev. 5 (SC-23, AC-12, SC-10). Book 09, Ch 05.");
   notes(s,
-`This slide is forward-looking, and the book labels it that way: it rests on the program's decision on application-aware networking and a token-bound transport plane, whose status is Proposed, with its implementing specifications still open.
+`This slide is forward-looking, and the book labels it that way: it rests on the workbook's recommendation on application-aware networking and a token-bound transport plane, whose status is Proposed, with its implementing specifications still open.
 
 The gap it names: NIST SP 800-207 grants access per session, after evaluating trust in the requester. Data-plane tokens meet that at connection and then stop. AWS says its database sign-in token is used only for authentication and doesn't affect the established session; Microsoft documents managed-identity tokens for PostgreSQL as valid for up to 24 hours. The proposal calls identity the new boundary "but only halfway."
 
@@ -677,7 +677,7 @@ User identity doesn't close the gap. An attacker with a stolen credential on an 
   notes(s,
 `IEEE 802.1X-2020 is the current standard; it superseded the 2010 edition. Three roles in every admission. The supplicant is software on the device: Windows' built-in supplicant configured through Intune, macOS's native supplicant through MDM, wpa_supplicant on Linux. The authenticator is the switch or access point; it doesn't validate credentials, it relays and enforces. The authentication server is RADIUS: it validates the credential and returns accept or reject with attributes such as a VLAN, a session timeout or a filter. EAP runs between supplicant and server, carried inside RADIUS, and any RADIUS packet carrying an EAP message must also carry a Message-Authenticator. RADIUS protects responses with an MD5 hash over the packet and a shared secret; hold that thought.
 
-The program's position is EAP-TLS for every managed device. It authenticates both ends: the server presents its certificate, the supplicant a machine certificate, and neither can be impersonated without the private key. With strict server validation it also defeats a look-alike rogue access point.
+The workbook recommends EAP-TLS for every managed device. It authenticates both ends: the server presents its certificate, the supplicant a machine certificate, and neither can be impersonated without the private key. With strict server validation it also defeats a look-alike rogue access point.
 
 Two source corrections: NIST SP 800-120 was withdrawn in 2018 and can't be cited, and the claim that FedRAMP Moderate mandates mutual-certificate EAP couldn't be traced. EAP-TLS everywhere is design guidance grounded in the controls.
 
@@ -711,7 +711,7 @@ Password methods are failing on their own schedule. Credential Guard is on by de
 
 More limits. Entra ID has no RADIUS service; the NPS extension for Entra MFA adds a second factor while NPS still authenticates against AD, and NPS has no posture engine: Network Access Protection was deprecated in 2012 R2 and is absent from Server 2016 on, and NPS isn't on Intune's NAC partner list. And NPS isn't available on Server Core, and its exported XML configuration holds RADIUS shared secrets in clear text, so handle it as a secret.
 
-The program's decision, D3 in the Federal Compliance book: run NPS well through the hybrid phase. But the decision record names the migration trigger.
+The workbook's recommendation, carried in the Federal Compliance book as governance decision D3: run NPS well through the hybrid phase. But the decision record names the migration trigger.
 
 The options. Cloud-delivered RADIUS is the most constrained by authorization, so the book is precise: as of October 21, 2026, the Marketplace lists no Portnox, SecureW2 or HPE Aruba cloud offering; IronWiFi is at Initial Implementation with no class; Juniper Mist is Class C, but its description doesn't name a NAC or RADIUS service; Forescout for Government is Class D. A listing covers only what's in its boundary, so confirm the specific RADIUS function is in the certified service before designing around it.`,
   "Book 09, Chapter 07, \"The RADIUS server is the Active Directory dependency\" and \"What can replace it.\"");
@@ -739,7 +739,7 @@ The options. Cloud-delivered RADIUS is the most constrained by authorization, so
   ], 12.5);
   sources(s, "Sources: Microsoft Learn — Intune NAC integration, policy refresh intervals, Windows compliance settings; RFC 5176; Cisco Catalyst 1300 CoA guide. Book 09, Ch 07.");
   notes(s,
-`The program uses Intune device compliance as the posture signal instead of an inline NAC probe, because a second agent or agentless probe is a second management plane that has to be reconciled with MDM. The NAC minimum the program asks for: OS patches current within 30 days, BitLocker with the recovery key escrowed to Entra ID, Defender Antivirus on with definitions within seven days, Secure Boot, a TPM, and the firewall on for every profile.
+`The workbook recommends Intune device compliance as the posture signal instead of an inline NAC probe, because a second agent or agentless probe is a second management plane that has to be reconciled with MDM. The NAC minimum the program asks for: OS patches current within 30 days, BitLocker with the recovery key escrowed to Entra ID, Defender Antivirus on with definitions within seven days, Secure Boot, a TPM, and the firewall on for every profile.
 
 The integration point is Intune's compliance retrieval service. Register the NAC product with Entra ID and grant delegated permissions to the Intune NAC API; configure it with the discovery URL and certificate authentication; and on connect it asks Intune for enrollment and compliance and redirects devices to enrollment or remediation. The certificate must carry the Intune device ID in the SAN as a URI the NAC vendor defines; Microsoft's example is IntuneDeviceId colon slash slash, then the device ID variable. The SAN goes in the SCEP or PKCS profile, Book 07 Chapter 06.
 

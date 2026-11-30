@@ -339,7 +339,7 @@ The decision belongs to the CISO, who sets the Conditional Access baseline: adop
   narrate(s,
 `The library's end state is phishing-resistant MFA for everyone, which BOD 25-01 makes mandatory for federal civilian tenants. Other MFA is allowed only until phishing-resistant MFA is enforced, so every policy that accepts ordinary MFA is transitional.
 
-Conditional Access expresses this as authentication strengths. Microsoft's three built-in strengths are MFA, which still accepts a password with a second factor; passwordless MFA, which adds Authenticator phone sign-in; and phishing-resistant MFA: Windows Hello for Business, a FIDO2 passkey, or certificate-based authentication. For administrators the program uses a custom strength, FIDO2 or certificates on a separate device, and leaves Windows Hello out on purpose. It also procures FIPS 140 validated keys for privileged accounts.
+Conditional Access expresses this as authentication strengths. Microsoft's three built-in strengths are MFA, which still accepts a password with a second factor; passwordless MFA, which adds Authenticator phone sign-in; and phishing-resistant MFA: Windows Hello for Business, a FIDO2 passkey, or certificate-based authentication. For administrators the workbook recommends a custom strength, FIDO2 or certificates on a separate device, leaving Windows Hello out on purpose. It also recommends FIPS 140 validated keys for privileged accounts.
 
 Two limits matter. A strength doesn't stop a user typing a password first; it demands a qualifying method before access. And guests who sign in with an emailed one-time passcode can't satisfy any strength, so their policies use plain MFA.
 
@@ -626,7 +626,7 @@ The decision: any exception that leaves a control unmet with no compensating con
   const s = content(S_HOW, "Govern access with packages, reviews and expiry");
   tag(s, "How");
   figure(s, "ch09-access-package-anatomy", 0.6, 6.9);
-  sideBox(s, "Gov", "FaListCheck", HEX.teal, HEX.tealTint, "The program's defaults", [
+  sideBox(s, "Gov", "FaListCheck", HEX.teal, HEX.tealTint, "Recommended defaults", [
     "No grant without an end: 90, 180, 365 days",
     "Tier 0 roles reviewed monthly, others quarterly",
     "Guests reviewed quarterly by sponsors",

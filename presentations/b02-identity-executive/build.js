@@ -496,7 +496,7 @@ Every native tool already has an owner in the matrix. What no tool has, unless t
     "Security review board; AD admins implement", "Week one; elevate after the gap list");
   sources(s, "Sources: NIST SP 800-53 Rev. 5 (AC-6); Microsoft Learn — AD default permissions; Defender for Identity discovery alerts. Book 02, Chapters 07, 08.");
   narrate(s,
-`Now, how. An assessment team rarely gets privileged access on day one: authorization paperwork, security review and trust all take time. The program uses that window. A standard domain account, with no rights beyond what every employee has, can read most of what the plan needs: the topology, the OU tree, groups, Group Policy links, sites and certificate templates. It changes nothing in the directory, and it applies least privilege, control AC-6, to the assessment team itself.
+`Now, how. An assessment team rarely gets privileged access on day one: authorization paperwork, security review and trust all take time. The workbook recommends using that window. A standard domain account, with no rights beyond what every employee has, can read most of what the plan needs: the topology, the OU tree, groups, Group Policy links, sites and certificate templates. It changes nothing in the directory, and it applies least privilege, control AC-6, to the assessment team itself.
 
 Exactly how much it can read depends on the forest's history, so the first step is a pre-flight that tests it, and every export records which access it relied on. Each gap is then recorded with the narrowest right or export that would close it.
 
@@ -531,7 +531,7 @@ The security review board approves the request, and the directory team implement
   narrate(s,
 `Building the target starts from one principle: Entra ID inverts Active Directory's model. Placement used to decide policy; now attributes decide group memberships, and memberships decide policy. That's why attribute quality gates everything after it.
 
-Three decisions shape the build. First, the sync engine. Microsoft describes Cloud Sync as its strategic direction, and the program uses it unless a forest needs something only Connect Sync does: more than 150,000 objects in a domain, groups over 50,000 members, advanced sync rules or cross-forest references. Whatever the migration schedule says, any Connect Sync server must be upgraded and switched to application-based authentication by April 7, 2027. Identity engineering decides this, with the CISO and application owners consulted.
+Three decisions shape the build. First, the sync engine. Microsoft describes Cloud Sync as its strategic direction, and the workbook recommends it unless a forest needs something only Connect Sync does: more than 150,000 objects in a domain, groups over 50,000 members, advanced sync rules or cross-forest references. Whatever the migration schedule says, any Connect Sync server must be upgraded and switched to application-based authentication by April 7, 2027. Identity engineering decides this, with the CISO and application owners consulted.
 
 Second, sign-in. Password hash sync stays on in every case: it's the fallback if other methods fail, it's required for leaked-credential detection, and Microsoft says organizations that had it recovered from ransomware outages in hours rather than weeks. Pass-through authentication is transitional, and AD FS is a decommission target.
 

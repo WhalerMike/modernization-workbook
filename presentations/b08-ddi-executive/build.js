@@ -369,7 +369,7 @@ The matrix splits deciding from doing on purpose. The DNS/DDI team decides what 
     "Sign-ins sent to the wrong cloud's endpoint break",
     "A wildcard missing in one cloud breaks every API",
   ], { x: 0.6, y: 3.2, w: 5.95 });
-  panel(s, "DNSSEC", HEX.teal, HEX.tealTint, "DNSSEC: the program's position", [
+  panel(s, "DNSSEC", HEX.teal, HEX.tealTint, "DNSSEC: the recommendation", [
     "Sign external zones and .gov delegations always",
     "Validate on resolvers the agency controls",
     "Sign internal zones only where required",
@@ -382,7 +382,7 @@ The matrix splits deciding from doing on purpose. The DNS/DDI team decides what 
 
 The failures come in disguise. If the revocation names exist only in AD DNS, a cloud workload can't resolve them, and the incident ticket is opened as a certificate problem. Token-based sign-in changes the DNS surface rather than shrinking it: clients must reach the Entra ID token endpoint GCC uses, login dot microsoftonline dot com, through every resolver, or sign-in breaks. And a wildcard name that's right on premises but missing in one cloud breaks every API behind it, for every caller there at once.
 
-DNSSEC protects the integrity of the answers. M-08-23 required it on applicable federal systems, and SP 800-53 carries signing and validation into every baseline. NIST's 2026 guide is cautious about internal zones, calling signing them likely to be of limited value for most organizations unless it's required. So the program's position: sign external zones and the dot-gov delegations always, validate on resolvers the agency controls, and sign internal zones only where the authorization requires it. Azure and Route 53 sign public zones only.
+DNSSEC protects the integrity of the answers. M-08-23 required it on applicable federal systems, and SP 800-53 carries signing and validation into every baseline. NIST's 2026 guide is cautious about internal zones, calling signing them likely to be of limited value for most organizations unless it's required. So the workbook's recommendation: sign external zones and the dot-gov delegations always, validate on resolvers the agency controls, and sign internal zones only where the authorization requires it. Azure and Route 53 sign public zones only.
 
 The CISO sets the signing and validation requirements. Moving an internal zone to a service that won't sign it is a risk acceptance, so the authorizing official decides it.`,
   "Book 08, Chapter 06 — DNS Identity, Certificates and DNSSEC (DNS identity as the foundation; From Kerberos to tokens; DNS as the application surface; DNSSEC; DNSSEC on Windows Server, Azure and AWS); Chapter 09 (responsibility matrix: DNSSEC rows and their comment).");
