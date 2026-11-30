@@ -125,6 +125,13 @@ class Primary(unittest.TestCase):
             self.assertIn(must, lines)
         self.assertFalse([l for l in lines if assemble.index_piece(l)])
 
+    def test_hashed_search_files_are_index_pieces(self) -> None:
+        # The deploy for #929 failed on pagefind.en_<hash>.pf_meta: its name changes every build.
+        self.assertTrue(assemble.index_piece("pagefind/pagefind.en_98f66a3546.pf_meta"))
+        self.assertTrue(assemble.index_piece("pagefind/fragment/en_1a2b.pf_fragment"))
+        for kept in ("pagefind/pagefind.js", "pagefind/pagefind-entry.json", "pagefind/wasm.en.pagefind"):
+            self.assertFalse(assemble.index_piece(kept))
+
     def test_home_page_is_clean(self) -> None:
         text = (REPO / "docs/new-look/index.md").read_text(encoding="utf-8")
         for gone in ("research-status", "review-status", "what-differs", "What differs", "nl-types", "nl-chips", "Copy link"):

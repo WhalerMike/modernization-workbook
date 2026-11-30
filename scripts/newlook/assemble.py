@@ -60,6 +60,7 @@ SITE_URL = "https://whalermike.github.io/modernization-workbook/"
 # Earlier layouts whose pages forward to the same page at the root.
 FORWARDED = ("new-look", "classic")
 PAGEFIND = "pagefind/"
+HASHED_META = re.compile(r"pagefind\.[^/]+_[0-9a-f]+\.pf_meta")
 FORWARD = re.compile(r'http-equiv="refresh" content="0; url=([^"]+)"')
 STUB_MARK = "<!-- assemble.py: forwards to the site root -->"
 STUB = """<!DOCTYPE html>
@@ -92,7 +93,11 @@ def forwarded(rel: str) -> str | None:
 def index_piece(rel: str) -> bool:
     """A piece of a search index: hashed names below pagefind/, replaced by every build."""
     i = rel.find(PAGEFIND)
-    return i >= 0 and (i == 0 or rel[i - 1] == "/") and "/" in rel[i + len(PAGEFIND):]
+    if i < 0 or (i > 0 and rel[i - 1] != "/"):
+        return False
+    rest = rel[i + len(PAGEFIND):]
+    # Below the top folder, or a hashed file at its top (pagefind.en_<hash>.pf_meta).
+    return "/" in rest or HASHED_META.fullmatch(rest) is not None
 
 
 def listed(rel: str) -> bool:

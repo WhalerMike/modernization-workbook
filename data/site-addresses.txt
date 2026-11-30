@@ -1423,7 +1423,6 @@ classic/pagefind/pagefind-modular-ui.js
 classic/pagefind/pagefind-ui.css
 classic/pagefind/pagefind-ui.js
 classic/pagefind/pagefind-worker.js
-classic/pagefind/pagefind.en_1a6ddfa0b8.pf_meta
 classic/pagefind/pagefind.js
 classic/pagefind/wasm.en.pagefind
 classic/pagefind/wasm.unknown.pagefind
@@ -3086,7 +3085,6 @@ docs/client-server-to-hybrid-cloud/10-leadership-takeaway.html
 docs/client-server-to-hybrid-cloud/README.html
 docs/client-server-to-hybrid-cloud/appendix-a-requirements-mapping.html
 docs/compliance/Compliance_ServiceNow_Kit_Expansion_Roadmap.html
-docs/compliance/Compliance_ServiceNow_Kit_Expansion_Roadmap.md
 docs/compliance/Evidence_Contract_Spec.html
 docs/compliance/HRIT_HR_Driven_IAM_Execution_Plan.html
 docs/compliance/Operator_Runbook_Day2_Compliant.html
@@ -7329,7 +7327,6 @@ pagefind/pagefind-modular-ui.js
 pagefind/pagefind-ui.css
 pagefind/pagefind-ui.js
 pagefind/pagefind-worker.js
-pagefind/pagefind.en_98f66a3546.pf_meta
 pagefind/pagefind.js
 pagefind/wasm.en.pagefind
 pagefind/wasm.unknown.pagefind
