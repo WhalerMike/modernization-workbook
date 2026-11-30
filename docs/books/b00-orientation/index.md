@@ -66,7 +66,7 @@ Appendices: [A — Risk register and control traceability](appendix-a-risk-regis
 
 This is Book 00 of the [Federal Modernization Workbook](../index.md), the front door to the series. [Book 01 — The Transformation Arc](../b01-transformation-arc/index.md) carries the technical arc and sets the roadmap's phases and gates, which this book's plan follows; [Book 01, Chapter 09](../b01-transformation-arc/09-who-leads-the-transformation.md) holds the program-wide decision matrix. Each principle in [Chapter 04](04-the-principles.md) names the book and chapter that carry it in depth, and each project in [Chapter 06](06-the-project-portfolio.md) names its book.
 
-New and revised procedures in this book follow the workbook's implementation conventions (control states, the How-section template, authority labels, the evidence checklist, change safety and the Zero Trust mapping block), defined once in [Appendix D](appendix-d-control-states-and-evidence.md).
+{{< include ../b00-orientation/_implementation-conventions.md >}}
 
 ## Chapters
 

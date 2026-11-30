@@ -48,7 +48,7 @@ This module doesn't repeat them. Its checks read other records: extension health
 
 [Unit 7](#the-five-checks) maps each check to its controls. What an assessor reads for the server estate is in [Book 05, Chapter 09](../books/b05-devices/09-servers-under-azure-arc.md#the-day-one-baseline) and the Arc track guide's [evidence step](../books/guides/arc-track-implementation.md#evidence).
 
-**The workbook's server standard.** The workbook plans on Windows Server 2016 being gone from production by its January 12, 2027 end of support, with Windows Server 2019 as the minimum ([Book 00, Chapter 01](../books/b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard)). That is the program's planning assumption, not a federal requirement and not a count of where agencies stand. Any 2016 server that remains is an exception, with Extended Security Updates through Azure Arc, a signed risk acceptance and a retirement date. The `lifecycle` check is how you find those exceptions, and the ones on older versions, before the date.
+**The workbook's server standard.** The workbook's recommended [server standard](../books/b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard) has Windows Server 2016 gone from production by its January 12, 2027 end of support, with Windows Server 2019 as the minimum; any 2016 server that remains is an exception, with Extended Security Updates through Azure Arc, a signed risk acceptance and a retirement date. The `lifecycle` check is how you find those exceptions, and the ones on older versions, before the date.
 
 ### Learning objectives
 
@@ -319,7 +319,7 @@ A product that isn't in the table, such as a Linux distribution or an instance w
 
 *8 minutes*
 
-**The starting state.** Book 05's agency is onboarding Windows and Linux servers to Arc in waves ([Arc track guide, Step 3](../books/guides/arc-track-implementation.md#step-3-onboarding-at-scale)). During the move, some servers are onboarded but missing an agent, some connect over the public endpoints before the private link scope is ready, and Arc makes end-of-support Windows Server and SQL Server versions visible. The workbook's planning assumption is that Windows Server 2016 is gone from production by January 12, 2027, with Windows Server 2019 the minimum, so any 2016 server Arc still shows after that date is an exception to handle, not the normal state ([Book 00, Chapter 01](../books/b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard)).
+**The starting state.** Book 05's agency is onboarding Windows and Linux servers to Arc in waves ([Arc track guide, Step 3](../books/guides/arc-track-implementation.md#step-3-onboarding-at-scale)). During the move, some servers are onboarded but missing an agent, some connect over the public endpoints before the private link scope is ready, and Arc makes end-of-support Windows Server and SQL Server versions visible. Under the workbook's recommended [server standard](../books/b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard), any Windows Server 2016 server Arc still shows after January 12, 2027 is an exception to handle, not the normal state.
 
 **GCC.** A GCC-Moderate estate's subscriptions are in commercial Azure ([guide, 1.1](../books/guides/arc-track-implementation.md#choose-the-azure-cloud)), so its scripts call `management.azure.com` and the commercial sign-in endpoint. Use `--cloud gcc`, as in every module.
 

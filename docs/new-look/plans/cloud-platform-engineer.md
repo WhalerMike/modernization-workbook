@@ -9,17 +9,17 @@ hide-description: true
 
 ## Week 1: boundary and landing zone
 
-- [Book 10 — Cloud Boundary & Landing Zone](../../books/b10-cloud-boundary/index.md) (Book, 13 chapters, about 5 hr 9 min). Why the authorization boundary, not the product catalog, decides what an agency can use: what changed at FedRAMP, what GCC leaves out, how the landing zone makes the boundary concrete, who owns it, and how to compensate and evidence it.
+- [Book 10 — Cloud Boundary & Landing Zone](../../books/b10-cloud-boundary/index.md) (Book, 13 chapters, about 5 hr 8 min). Why the authorization boundary, not the product catalog, decides what an agency can use: what changed at FedRAMP, what GCC leaves out, how the landing zone makes the boundary concrete, who owns it, and how to compensate and evidence it.
 - [Azure Security Engineering](../../training/azure-security/index.md) (Learning path, 5 modules, 5 hr 16 min). Five modules: the baseline and the exposure register, DDoS protection and the WAF, the edge and the egress, Private Link, DNS and Key Vault, and policy, drift and evidence, each with a lab of the guide's checks in your own test subscription.
 
-*Milestone 1: about 10 hr 25 min.*
+*Milestone 1: about 10 hr 24 min.*
 
 ## Week 2: network and DNS
 
-- [Book 09 — Network & Transport](../../books/b09-network/index.md) (Book, 16 chapters, about 8 hr 38 min). Transport is a physics decision; control is a compliance decision: why physics decides the architecture, what TIC 3.0 and the network control plane require, who owns the network, and how to move branches without a compliance regression.
+- [Book 09 — Network & Transport](../../books/b09-network/index.md) (Book, 16 chapters, about 8 hr 37 min). Transport is a physics decision; control is a compliance decision: why physics decides the architecture, what TIC 3.0 and the network control plane require, who owns the network, and how to move branches without a compliance regression.
 - [Book 08 — DNS, DHCP & IPAM](../../books/b08-ddi/index.md) (Book, 15 chapters, about 5 hr 43 min). Governing DNS, DHCP and IPAM as the hybrid multi-cloud control plane: why DNS is now the control plane, what has to change, who owns it, and how to migrate and run it.
 
-*Milestone 2: about 14 hr 21 min.*
+*Milestone 2: about 14 hr 20 min.*
 
 ## Week 3: provider notices
 
@@ -35,5 +35,5 @@ hide-description: true
 
 *Milestone 4: about 1 hr 32 min.*
 
-**Whole plan:** about 35 hr 16 min of reading and video, plus the labs.
+**Whole plan:** about 35 hr 14 min of reading and video, plus the labs.
 

@@ -372,7 +372,7 @@ After all adapters have moved, the program's validation checklist (DM_090) is th
 
 ### Removing domain controllers
 
-Domain controllers leave one at a time, long before the last one goes: sites close, the count shrinks with the user population, and 2016-era servers leave under the program's baseline (Windows Server 2019 minimum; 2016 gone by January 12, 2027) *(program assumption)*. Every removal is a planned demotion with a cleanup check, not a server shut down and forgotten. A domain controller that disappears without demotion leaves its metadata behind, and other domain controllers keep trying to replicate with it.
+Domain controllers leave one at a time, long before the last one goes: sites close, the count shrinks with the user population, and 2016-era servers leave under the workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard) (Windows Server 2019 at minimum). Every removal is a planned demotion with a cleanup check, not a server shut down and forgotten. A domain controller that disappears without demotion leaves its metadata behind, and other domain controllers keep trying to replicate with it.
 
 Before each demotion, move any operations master roles the server holds to a domain controller that stays, and confirm replication is healthy:[^c04-fsmo-move]
 
@@ -440,7 +440,7 @@ The output is a decision-ready inventory that feeds identity transformation sequ
 
 ## Certificates in this book and the CLM platform {#certificates-and-the-clm-platform}
 
-[Book 07](../b07-pki/index.md) gives each class of certificate one issuer and one renewal engine, and makes CyberArk Certificate Manager, Self-Hosted the system of record for every certificate that Intune and the PIV system don't manage ([Chapter 04](../b07-pki/04-the-target-pki.md), [Chapter 05](../b07-pki/05-who-owns-the-certificate-estate.md)). The certificates this book's systems depend on map to it as follows; [Book 07, Appendix C](../b07-pki/appendix-c-anatomy-of-the-clm-platform.md) describes the platform itself.
+{{< include ../b07-pki/_certificate-classes.md >}}
 
 | Certificate | Book 07 class | Issued by | Renewed by | What the CLM platform does |
 |---|---|---|---|---|

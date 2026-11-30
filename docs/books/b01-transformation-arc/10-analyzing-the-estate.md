@@ -102,7 +102,7 @@ Every computer object: distinguished name, DNS host name, operating system and v
 
 - **Unconstrained delegation.** A host trusted for delegation to any service can be made to impersonate any user who authenticates to it, including a domain admin; Microsoft's guidance is to remove it or move to constrained delegation.[^c10-mdi-deleg]
 - **Weak encryption types.** Windows Server 2025 domain controllers no longer issue ticket-granting tickets with RC4,[^c10-ws2025] so a host or account that supports only RC4 is a finding before migration starts. Microsoft's 2026 timeline for RC4 on every domain controller version, and the events that find it, are in [Book 02, Chapter 03](../b02-identity/03-ad-and-entra-side-by-side.md#where-the-old-protocols-stand-in-2026).
-- **Unsupported operating systems.** Windows Server 2012 and 2012 R2 Extended Security Updates through Azure Arc ended on October 13, 2026, and Windows Server 2016's end of support is January 12, 2027.[^c10-esu] Every server on those versions needs a disposition in the plan. Under the workbook's [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard), any 2016 server that remains is an exception, with Extended Security Updates, a signed risk acceptance and a retirement date.
+- **Unsupported operating systems.** Windows Server 2012 and 2012 R2 Extended Security Updates through Azure Arc ended on October 13, 2026, and Windows Server 2016's end of support is January 12, 2027.[^c10-esu] Every server on those versions needs a disposition in the plan. Under the workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard), any 2016 server that remains is an exception, with Extended Security Updates, a signed risk acceptance and a retirement date.
 
 ### Stream 5 — Service accounts and service principal names
 
@@ -200,7 +200,7 @@ Assessment and planning are deliberately separate steps. An assessment without a
 
 ## Certificates in this book and the CLM platform {#certificates-and-the-clm-platform}
 
-[Book 07](../b07-pki/index.md) gives each class of certificate one issuer and one renewal engine, and makes CyberArk Certificate Manager, Self-Hosted the system of record for every certificate that Intune and the PIV system don't manage ([Chapter 04](../b07-pki/04-the-target-pki.md), [Chapter 05](../b07-pki/05-who-owns-the-certificate-estate.md)). The certificates this book's systems depend on map to it as follows; [Book 07, Appendix C](../b07-pki/appendix-c-anatomy-of-the-clm-platform.md) describes the platform itself.
+{{< include ../b07-pki/_certificate-classes.md >}}
 
 | Certificate | Book 07 class | Issued by | Renewed by | What the CLM platform does |
 |---|---|---|---|---|

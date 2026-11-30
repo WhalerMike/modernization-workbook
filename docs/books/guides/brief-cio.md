@@ -36,7 +36,7 @@ The pitch and the framing are this workbook's design guidance. The facts come fr
 | Clock | Date | What it asks |
 |:----------|:---------|:-------------|
 | OMB M-26-14 Agency Logging Plan | November 18, 2026 (calculated) | Then maturity Levels 1, 2 and 3 by December 18, 2026, February 16, 2027 and July 6, 2027 (calculated; confirm with the CISO's office) |
-| Windows Server 2016 end of support | January 12, 2027 | The workbook plans on these being gone; any that remains is an exception |
+| Windows Server 2016 end of support | January 12, 2027 | The workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard) plans on these being gone; any that remains is an exception |
 | CISA BOD 26-02 | February 5, 2027 | Decommission listed end-of-support edge devices |
 | Windows Server 2019 end of support | January 9, 2029 | The next upgrade, on a date already set |
 

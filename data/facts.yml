@@ -1,0 +1,170 @@
+# Shared facts: one home page each, and the wording that has drifted from it.
+#
+# scripts/check_facts.py reads this file. For each fact it checks that the home
+# page exists and still states the fact (`home_states`), then scans the published
+# pages (docs/**/*.md, not _verification or other folders that start with "_")
+# for the known wrong variants (`wrong`). A hit is an error unless:
+#   - the line carries an HTML comment holding `facts: ok` (prose that quotes a
+#     wrong figure to correct it);
+#   - the line matches one of the fact's `allow` patterns;
+#   - the file is an old compliance volume (docs/compliance/Vol_*.md) and a
+#     "**Superseded by ...**" callout sits within `superseded_window` lines of the
+#     hit, which is how those volumes are marked where a book corrects them;
+#   - data/facts-baseline.txt holds it (a known hit waiting for its own change).
+#
+# Patterns are Python regular expressions, matched against one line at a time.
+# Add a fact when the same number, name or minimum is written on more than a
+# few pages; point every page at `home` instead of restating the whole fact.
+
+superseded_window: 25
+
+facts:
+  - id: server-standard
+    statement: >-
+      The workbook's recommended server standard: Windows Server 2019 at minimum,
+      and Windows Server 2016 gone from production by its end of support on
+      January 12, 2027; any 2016 server that remains is an exception (ESUs through
+      Azure Arc, billing from January 13, 2027, a signed risk acceptance and a
+      retirement date). Windows Server 2019 reaches end of support on January 9, 2029.
+    source: "Microsoft Lifecycle, Windows Server 2016 and 2019; ESU enabled by Azure Arc (Learn). The standard is the workbook's recommendation, approved November 5, 2026."
+    home: docs/books/b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard
+    home_states:
+      - "January 12, 2027 end of support, with Windows Server 2019 as the minimum"
+      - "workbook's recommended standard"
+    wrong:
+      - pattern: "(?i)\\bprogram's (?:Windows Server |server )(?:baseline|floor|standard|minimum)"
+        why: "The standard is the workbook's recommendation, not the program's rule."
+      - pattern: "(?i)\\bprogram's (?:baseline|floor|assumed minimum|baseline assumption)\\b[^.|]{0,80}\\b(?:2019|Windows Server)"
+        why: "The standard is the workbook's recommendation, not the program's rule."
+      - pattern: "(?i)\\b(?:2019|Windows Server)[^.|]{0,80}(?:\\bprogram's (?:floor|baseline|assumed minimum)|\\((?:a )?program assumption\\))"
+        why: "The standard is the workbook's recommendation, not the program's rule."
+      - pattern: "Windows Server 2016(?:'s)? (?:extended )?(?:end of support|support end date|extended support end date|support ends)(?: date)?(?: is| on|:)? (?!January 12, 2027)(?:January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}, \\d{4}"
+        why: "Windows Server 2016 reaches end of support on January 12, 2027."
+      - pattern: "Windows Server 2019(?:'s)? (?:extended )?(?:end of support|support end date|support ends)(?: date)?(?: is| on|:)? (?!January 9, 2029)(?:January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}, \\d{4}"
+        why: "Windows Server 2019 reaches end of support on January 9, 2029."
+      - pattern: "(?i)Windows Server (?:2016|2012(?: R2)?) (?:is|as) the (?:workbook's |program's )?minimum"
+        why: "The minimum is Windows Server 2019."
+      - pattern: "(?i)agency has finished its Windows Server 2016 upgrades"
+        why: "State the standard as the workbook's planning assumption, never as a fact about an agency."
+
+  - id: gmsa-name
+    statement: >-
+      A gMSA is named gmsa-<app> (a dMSA dmsa-<app>), in lowercase letters, digits
+      and hyphens, with a role suffix only from the standard's list, and the whole
+      name 15 characters or fewer before the trailing $.
+    source: "WD-159 and WD-173 in data/decisions.yml; Learn's New-ADServiceAccount reference (SamAccountName of 15 characters or fewer)."
+    home: docs/books/guides/msa-request-pack.md#msa-standard-settings
+    home_states:
+      - "`gmsa-<app>` or `dmsa-<app>`"
+      - "15 characters or fewer before the"
+    wrong:
+      - pattern: "<g[Mm][Ss][Aa]Name>"
+        why: "Use the standard's form, gmsa-<app> (the placeholder <gmsa-name> stands for such a name)."
+      - pattern: "(?i)\\bsvc-<app>\\b[^.|]{0,60}\\bg?msa\\b|\\bg?msa\\b[^.|]{0,60}\\bsvc-<app>\\b"
+        why: "WD-159 replaced the svc- prefix with gmsa- and dmsa-."
+      - pattern: "(?i)\\b[gd]msa\\b[^.|]{0,100}\\b(?!15\\b)(?:1[0-9]|2[0-9]|64) characters or (?:fewer|less)"
+        why: "The limit is 15 characters before the $."
+
+  - id: gmsa-password-interval
+    statement: >-
+      A gMSA's password changes every 30 days, Learn's default, stated at creation
+      with -ManagedPasswordIntervalInDays 30; the interval can't be changed later.
+    source: "Learn, Manage group Managed Service Accounts; New-ADServiceAccount (-ManagedPasswordIntervalInDays is read-only after creation). The standard's settings table."
+    home: docs/books/guides/msa-request-pack.md#msa-standard-settings
+    home_states:
+      - "| Password interval | 30 days, stated at creation |"
+    wrong:
+      - pattern: "-ManagedPasswordIntervalInDays (?!30\\b)\\d+"
+        why: "The standard states 30 days at creation."
+      - pattern: "(?i)\\bgmsa\\b[^.|]{0,120}\\b(?:every|interval of|interval is|rotates every|changes every) (?!30\\b)\\d+ days"
+        why: "A gMSA's password interval is 30 days."
+    # The reviewed "10 copies" figure wasn't found on any page; see the PR notes.
+
+  - id: m-26-14-retention
+    statement: >-
+      OMB M-26-14 (May 22, 2026), which rescinded M-21-31, sets a minimum of logs
+      searchable for 6 months and retrievable for 1 year, with a five-level maturity
+      model. "12 months active plus 18 months cold" and the EL0-EL3 tiers were M-21-31's.
+    source: "OMB M-26-14, as cited in Book 12, Chapter 01 and Appendix A."
+    home: docs/books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md#omb-m-26-14-logging-and-network-visibility
+    home_states:
+      - "Searchable for six months and retrievable for a year"
+    wrong:
+      # "M-26-14 rescinded M-21-31, whose ... 12 months of active" is correct prose, so a
+      # "whose" or "M-21-31's" between the two stops the match.
+      - pattern: "(?i)M-26-14(?:(?!\\bwhose\\b|M-21-31's)[^|]){0,400}\\b(?:12|twelve) months of active"
+        why: "12 months active plus 18 months cold were M-21-31's figures; M-26-14 sets 6 months searchable and 1 year retrievable."
+      - pattern: "(?i)M-26-14(?:(?!\\bwhose\\b|M-21-31's)[^|]){0,400}\\b(?:18|eighteen) months (?:of )?cold"
+        why: "12 months active plus 18 months cold were M-21-31's figures; M-26-14 sets 6 months searchable and 1 year retrievable."
+      - pattern: "(?i)M-26-14(?:'s)? (?:event-logging )?(?:tier |level )?EL[0-3]\\b"
+        why: "M-26-14 retired M-21-31's EL0-EL3 tiers for a five-level maturity model."
+    allow:
+      - "Those were M-21-31's figures"
+
+  - id: mma-dependency
+    statement: >-
+      Defender Vulnerability Management on Arc-enabled servers runs through the
+      Defender for Endpoint extension, not the Azure Monitor Agent; the unified
+      solution for Windows Server 2016 and 2012 R2 removed the Microsoft Monitoring
+      Agent dependency in April 2022.
+    source: "Learn, Defender for Endpoint onboarding and the MMA migration, as cited in Book 12, Chapter 06."
+    home: docs/books/b12-security-operations/06-vulnerability-management.md#defender-vulnerability-management-on-arc-enabled-servers
+    home_states:
+      - "removed the Microsoft Monitoring Agent dependency in April 2022"
+    wrong:
+      - pattern: "(?i)\\bMMA fallback\\b"
+        why: "The unified solution removed the MMA dependency in April 2022."
+      - pattern: "(?i)2012 R2[^.|]{0,160}(?:MMA|Microsoft Monitoring Agent)[^.|]{0,40}because AMA requires"
+        why: "The scanner doesn't ride the Azure Monitor Agent, and 2012 R2 doesn't need MMA for it."
+
+  - id: powershell-graph-kits
+    statement: >-
+      The Microsoft Graph and Azure kits declare #Requires -Version 7.1, so pages say
+      "PowerShell 7.1 or later" for them; a kit that declares another version
+      (7.2, 7.4, 7.5, 7.6, or Windows PowerShell 5.1 for on-premises kits) is stated
+      from its own #Requires line.
+    source: "The kits' #Requires lines under examples/; the lab set-up page."
+    home: docs/training/lab-setup.md#powershell-7
+    home_states:
+      - "PowerShell 7.1 or later for most kits, the Microsoft Graph and Azure kits among them"
+    wrong:
+      - pattern: "You (?:also )?need PowerShell 7(?![.\\d])"
+        why: "Say the version the kit declares: PowerShell 7.1 or later for the Graph and Azure kits."
+      - pattern: "\\bPowerShell 7 or (?:later|newer)\\b"
+        why: "Say \"PowerShell 7.1 or later\", the version the kits declare."
+      - pattern: "\\bPowerShell 7 \\(7\\.1 or later\\)"
+        why: "Say \"PowerShell 7.1 or later\"."
+
+  - id: pester-5-5
+    statement: >-
+      The kits' tests need Pester 5.5 or later, installed with
+      Install-Module Pester -MinimumVersion 5.5.0 -Scope CurrentUser.
+    source: "The lab set-up page's install command; the kits' test runners."
+    home: docs/training/lab-setup.md#powershell-7
+    home_states:
+      - "Install-Module Pester -MinimumVersion 5.5.0"
+    wrong:
+      - pattern: "Install-Module (?:-Name )?Pester(?![^`\\n]*-MinimumVersion 5\\.5)"
+        why: "Install Pester with -MinimumVersion 5.5.0."
+      - pattern: "Pester (?:5\\.[0-4]|[34](?:\\.\\d+)*) or (?:later|newer)"
+        why: "The minimum is Pester 5.5."
+
+  - id: temporary-access-pass
+    statement: >-
+      A Temporary Access Pass lives 10 to 43,200 minutes (30 days); the policy's
+      default lifetime is 1 hour and its default maximum 8 hours; a pass can be
+      one-time or multi-use, and a one-time pass used to register a passwordless
+      method must finish the registration within 10 minutes of sign-in.
+    source: "Learn, Configure Temporary Access Pass to register passwordless authentication methods (policy settings table and Limitations), checked November 30, 2026; Create temporaryAccessPassMethod (lifetimeInMinutes 10 to 43200)."
+    home: docs/project-plans/developer-workbooks/hr-driven-identity/03-joiner-workflows-as-code.md#what-it-leaves-to-you
+    home_states:
+      - "10 to 43,200 minutes"
+    wrong:
+      - pattern: "(?i)(?:temporary access pass|\\bTAP\\b|lifetimeInMinutes)[^.|]{0,120}\\b(?:from|between)\\s+(?!10\\b)\\d+\\s*(?:minutes?\\s*)?(?:and|to)\\s+[\\d,]+\\s*minutes"
+        why: "The shortest lifetime is 10 minutes."
+      - pattern: "(?i)(?:temporary access pass|\\bTAP\\b|lifetimeInMinutes)[^.|]{0,120}\\b10\\s*(?:minutes?\\s*)?(?:and|to)\\s+(?!43,?200\\b)[\\d,]{3,}\\b"
+        why: "The longest lifetime is 43,200 minutes (30 days)."
+      - pattern: "(?i)(?:temporary access pass|\\bTAP\\b)[^.|]{0,120}\\b(?:10 minutes to|up to) (?!30 days)\\d+ days"
+        why: "The longest lifetime is 30 days."
+      - pattern: "(?i)(?:temporary access pass|\\bTAP\\b)[^.|]{0,80}\\bdefault(?: lifetime)?(?: of| is)? (?!one hour|1 hour|60 minutes)\\d+ (?:hours?|minutes)\\b(?! or)"
+        why: "The policy's default lifetime is 1 hour."

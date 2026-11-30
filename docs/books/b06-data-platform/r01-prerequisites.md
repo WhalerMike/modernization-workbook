@@ -58,7 +58,7 @@ It runs on Windows PowerShell 5.1 or PowerShell 7, needs only the RSAT modules (
 
 ## Step 1 — Install the toolchain
 
-- **PowerShell 7 or later** is the runtime the modules target; the program's Pester tests run under PowerShell 7.
+- **PowerShell 7.1 or later** is the runtime the modules target (their `#Requires -Version 7.1`); the program's Pester tests run under PowerShell 7.
 - **A Python interpreter with only the standard library** (`python3` on `PATH`) is the one external dependency. The modules call it to compute the canonical integrity seal with `json` and `hashlib`, byte-for-byte identical to the program's canonical hash. The program's Python package isn't imported, so no editable install is needed to produce sealed evidence.
 - **The discovery Specs** are plain PowerShell scripts under `tools/discovery/`; run them directly.
 - **The modules** are imported from the repository root:

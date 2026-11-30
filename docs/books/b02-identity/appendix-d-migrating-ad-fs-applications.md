@@ -249,7 +249,7 @@ Update-MgDomainFederationConfiguration -DomainId "<federated domain>" -InternalD
 
 - **Log and watch.** Send the AD FS logs to the program's SIEM and watch for changes to the federation configuration.[^aD-securing] Chapter 10's [detection rules](10-migrating-and-governing.md#detection-rules) cover the Entra side.
 
-The farm's own servers follow the program's Windows Server baseline: Windows Server 2019 is the minimum, and Windows Server 2016 must be gone by January 12, 2027 *(program assumption)*. A farm still on 2016 then is a reason to finish the migration, not to rebuild the farm.
+The farm's own servers follow the workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard): Windows Server 2019 at minimum. A farm still on Windows Server 2016 at its end of support is a reason to finish the migration, not to rebuild the farm.
 
 ## Retirement criteria
 

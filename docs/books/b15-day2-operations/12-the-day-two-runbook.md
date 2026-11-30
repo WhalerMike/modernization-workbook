@@ -324,7 +324,7 @@ Most of the daily checks above read data the Sentinel workspace already holds, s
 
 The morning probe reads synchronization from the cloud side. The Entra Connect Sync servers that remain during the migration need their own checks on the server side, because the failures that matter most there (a suspended scheduler, an upgrade that stalled, a database near its ceiling, a changed account password) don't show up as a late synchronization until they have already stopped it. Microsoft's operations reference guide for identity and access management makes the same point about baselines: the default delta cycle is 30 minutes, a delta cycle that consistently takes longer should be investigated, and synchronization errors left unresolved for more than 100 days should be cleaned up.[^c12-ops-guide] The two entries below run alongside the daily probe in task 6 and the weekly cycle, and their results go to the evidence pipeline like every other step.
 
-The synchronization servers are Tier 0 assets ([Book 04](../b04-access/index.md)), and under the program's baseline assumption they run Windows Server 2019 or later. Where a server's operating system has to change, Microsoft's recommended method is a new server and a swing migration rather than an in-place upgrade.[^c12-connect-upgrade]
+The synchronization servers are Tier 0 assets ([Book 04](../b04-access/index.md)), and under the workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard) they run Windows Server 2019 or later. Where a server's operating system has to change, Microsoft's recommended method is a new server and a swing migration rather than an in-place upgrade.[^c12-connect-upgrade]
 
 ### Entra Connect Sync server checks
 
