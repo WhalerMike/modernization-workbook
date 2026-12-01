@@ -378,6 +378,13 @@ section.footnotes h2.fmw-notes-title {
 .fmw-books-table th:nth-child(n+4) {
   white-space: nowrap;
 }
+// Its header row is dark (the decks' table header: white on navy); the rows still alternate
+// white and light grey, as on every table.
+#quarto-document-content .fmw-books-table table thead th {
+  color: #ffffff;
+  background: $fmw-navy;
+  border-bottom: 2px solid $fmw-navy;
+}
 
 .navbar .nav-link,
 .navbar .menu-text {
