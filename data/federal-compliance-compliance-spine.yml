@@ -8,6 +8,27 @@
 # Edit here, then run:  python scripts/render_authorities_table.py
 # The PR check runs it with --check, so a hand edit to a table fails.
 #
+# Each row is also one line of Book 14's trace (Chapter 03; Appendix A, "The record
+# behind a closed row"). Besides the columns the tables show, a row carries:
+#   authority  Source Register IDs (data/source-register.json); `drivers` is the label.
+#              "CISA CDM" has no register row yet, so it stays in the label only.
+#   ksis       the FedRAMP 2026 indicators Book 13, Appendix A gives the control (the
+#              workbook's one control-to-indicator table, WD-169); [] when that table
+#              doesn't list the control. The check holds the two equal.
+#   objective  the SP 800-53A assessment objective the evidence speaks to, as NIST's
+#   method     OSCAL SP 800-53 Rev 5 catalog names it, and EXAMINE, INTERVIEW or TEST.
+#              Read from the catalog on December 1, 2026 (usnistgov/oscal-content); the
+#              catalog isn't pinned in this repository, so the check confirms only that
+#              the objective belongs to the row's control. AU-6 has no TEST method in
+#              SP 800-53A, so its row uses EXAMINE.
+#   frequency  the evidence category in Book 14, Chapter 11's freshness table, which
+#              sets how often the evidence is reviewed (the row's slot, as a rule).
+#   evidence   the kit steps whose records support the control (optional), as
+#              examples/<kit>/<folder>/<requirements map>#<step>; each step names the
+#              `script` that produces its evidence.
+# These record the workbook's recommended design. Evidence supports a control; the
+# assessor decides it.
+#
 # Configuration-baseline wording follows the series' Moderate civilian framing:
 # the agency's CM-6 baseline (CIS Benchmarks, vendor hardening guides, the NIST
 # National Checklist Program); STIGs only as "(High only)" references.
@@ -24,24 +45,36 @@ tables:
       gate: NIAP CC + FIPS 140-3 + CM-6 baseline (CIS / vendor guide)
       drivers: NIST SP 800-53 Rev 5; EO 14028
       slot: Network
-      ksi: KSI-CNA
+      ksis: [KSI-CNA-MAT, KSI-CNA-ULN, KSI-SVC-SIN]
       attestable: 'No'
+      authority: [sp-800-53, eo-14028]
+      objective: sc-8_obj
+      method: TEST
+      frequency: Network
     - control: SC-8(1)
       title: Cryptographic Protection
       mechanism: FIPS 140-3 validated cipher suite on the overlay
       gate: NIAP CC + FIPS 140-3 + CM-6 baseline (CIS / vendor guide)
       drivers: NIST SP 800-53 Rev 5
       slot: Network
-      ksi: KSI-CNA
+      ksis: []
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: sc-8.1_obj
+      method: TEST
+      frequency: Network
     - control: AC-19
       title: Access Control for Mobile Devices
       mechanism: NAC posture gating at the access layer
       gate: NIAP CC + FIPS 140-3 + CM-6 baseline (CIS / vendor guide)
       drivers: NIST SP 800-53 Rev 5; OMB M-22-09
       slot: Endpoint
-      ksi: KSI-IAM
+      ksis: []
       attestable: 'No'
+      authority: [sp-800-53, m-22-09]
+      objective: ac-19_obj.b
+      method: TEST
+      frequency: Endpoint
     - control: IA-3
       anchor: true
       title: Device Identification and Authentication
@@ -49,48 +82,72 @@ tables:
       gate: NIAP CC + FIPS 140-3 + CM-6 baseline (CIS / vendor guide)
       drivers: NIST SP 800-53 Rev 5; NIST SP 800-207; CISA ZTMM v2.0
       slot: Network
-      ksi: KSI-IAM
+      ksis: []
       attestable: 'No'
+      authority: [sp-800-53, sp-800-207, cisa-ztmm]
+      objective: ia-3_obj
+      method: TEST
+      frequency: Network
     - control: AC-17
       title: Remote Access
       mechanism: 'Vendor ZTNA/remote-access gateway (function: per-session remote access)'
       gate: NIAP CC + FIPS 140-3 + CM-6 baseline (CIS / vendor guide)
       drivers: NIST SP 800-53 Rev 5; OMB M-22-09; CISA ZTMM v2.0
       slot: Network
-      ksi: KSI-CNA
+      ksis: [KSI-IAM-ELP, KSI-IAM-JIT]
       attestable: 'No'
+      authority: [sp-800-53, m-22-09, cisa-ztmm]
+      objective: ac-17_obj.a
+      method: TEST
+      frequency: Network
     - control: AC-4
       title: Information Flow Enforcement
       mechanism: Application-aware flow policy at the NGFW/SASE PEP
       gate: NIAP CC + FIPS 140-3 + CM-6 baseline (CIS / vendor guide)
       drivers: NIST SP 800-53 Rev 5; NIST SP 800-207; CISA TIC 3.0
       slot: Network
-      ksi: KSI-CNA
+      ksis: [KSI-IAM-ELP, KSI-IAM-JIT, KSI-IAM-SNU]
       attestable: 'No'
+      authority: [sp-800-53, sp-800-207, tic-3-program-guidebook]
+      objective: ac-4_obj
+      method: TEST
+      frequency: Network
     - control: SC-7
       title: Boundary Protection
       mechanism: 'NGFW boundary enforcement at the customer-owned edge (function: distributed policy enforcement point)'
       gate: NIAP CC + FIPS 140-3 + CM-6 baseline (CIS / vendor guide)
       drivers: NIST SP 800-53 Rev 5; CISA TIC 3.0; NIST SP 800-207
       slot: Network
-      ksi: KSI-CNA
+      ksis: [KSI-CNA-ULN, KSI-SVC-EIS]
       attestable: 'No'
+      authority: [sp-800-53, tic-3-program-guidebook, sp-800-207]
+      objective: sc-7_obj.a
+      method: TEST
+      frequency: Network
     - control: SC-7(8)
       title: Route Traffic to Authenticated Proxy Servers
       mechanism: Forced-proxy egress through the SASE/SWG enforcement point
       gate: NIAP CC + FIPS 140-3 + CM-6 baseline (CIS / vendor guide)
       drivers: NIST SP 800-53 Rev 5; CISA TIC 3.0
       slot: Network
-      ksi: KSI-CNA
+      ksis: []
       attestable: 'No'
+      authority: [sp-800-53, tic-3-program-guidebook]
+      objective: sc-7.8_obj
+      method: TEST
+      frequency: Network
     - control: SI-4
       title: System Monitoring
       mechanism: Network detection/telemetry export from the enforcement substrate to the evidence contract
       gate: NIAP CC + FIPS 140-3 + CM-6 baseline (CIS / vendor guide)
       drivers: NIST SP 800-53 Rev 5; OMB M-26-14
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-IAM-SUS, KSI-MLA-RVL, KSI-SVC-EIS]
       attestable: 'No'
+      authority: [sp-800-53, m-26-14]
+      objective: si-4_obj.a
+      method: TEST
+      frequency: Telemetry
   book-patch-sysmgmt:
     page: docs/compliance/Vol_III_Book_03_Patch_Systems_Management.md
     caption: 'Authorities Closed Here — Patch & Systems Management (multi-CSP SI-2/CM) († = Closure-Necessity anchor: no alternate closure path)'
@@ -102,32 +159,55 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA BOD 23-01
       slot: Network
-      ksi: KSI-PIY
+      ksis: [KSI-PIY-GIV]
       attestable: 'No'
+      authority: [sp-800-53, bod-23-01]
+      objective: cm-8_obj.a
+      method: EXAMINE
+      frequency: Network
     - control: RA-5
       title: Vulnerability Monitoring and Scanning
       mechanism: Assessment handoff FROM the Vulnerability Management book, Vol III Book 02 (scan measures the gap; this book actuates remediation)
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA BOD 26-04
       slot: Endpoint
-      ksi: KSI-MLA
+      ksis: [KSI-SCR-MON]
       attestable: 'No'
+      authority: [sp-800-53, bod-26-04]
+      objective: ra-5_obj.d
+      method: EXAMINE
+      frequency: Endpoint
+      evidence:
+      - examples/defender-xdr/config/requirements.json#EXPOSURE
     - control: CM-2
       title: Baseline Configuration
       mechanism: Desired-state config baseline per platform (Azure Machine Config, SSM State Manager, Aria, Ansible)
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
       slot: Endpoint
-      ksi: KSI-CMT
+      ksis: [KSI-CMT-RMV, KSI-CNA-DFP, KSI-CNA-IBP, KSI-MLA-EVC, KSI-SVC-ACM]
       attestable: 'No'
+      authority: [sp-800-53, omb-a-130]
+      objective: cm-2_obj.a
+      method: EXAMINE
+      frequency: Endpoint
+      evidence:
+      - examples/drift-pipeline/deploy/requirements.json#R-MC-1
     - control: CM-6
       title: Configuration Settings
       mechanism: Drift detection + reconciliation against the baseline; drift record to the evidence contract
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA SCuBA
       slot: Endpoint
-      ksi: KSI-CMT
+      ksis: [KSI-CMT-LMC, KSI-CMT-RMV, KSI-MLA-EVC, KSI-SVC-ACM]
       attestable: 'No'
+      authority: [sp-800-53, scubagear]
+      objective: cm-6_obj.d
+      method: TEST
+      frequency: Endpoint
+      evidence:
+      - examples/drift-pipeline/deploy/requirements.json#R-MC-1
+      - examples/drift-pipeline/deploy/requirements.json#R-GPO-1
     - control: SI-2
       anchor: true
       title: Flaw Remediation
@@ -135,24 +215,36 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA BOD 26-04; EO 14028
       slot: Endpoint
-      ksi: KSI-SVC, KSI-MLA
+      ksis: [KSI-CMT-VTD]
       attestable: 'No'
+      authority: [sp-800-53, bod-26-04, eo-14028]
+      objective: si-2_obj.c
+      method: TEST
+      frequency: Endpoint
     - control: SI-2(2)
       title: Automated Flaw Remediation Status
       mechanism: Machine-readable remediation-status record emitted by each native stack into the unified evidence contract
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA CDM
       slot: Endpoint
-      ksi: KSI-SVC, KSI-MLA
+      ksis: [KSI-SVC-EIS]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: si-2.2_obj
+      method: EXAMINE
+      frequency: Endpoint
     - control: SI-2(3)
       title: Time to Remediate Flaws and Benchmarks for Corrective Actions
       mechanism: Remediation-SLA class per asset, keyed to KEV/exposure (BOD 26-04 four-variable model)
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA BOD 26-04
       slot: Endpoint
-      ksi: KSI-SVC
+      ksis: []
       attestable: 'No'
+      authority: [sp-800-53, bod-26-04]
+      objective: si-2.3_obj.a
+      method: EXAMINE
+      frequency: Endpoint
   book-cloudnative-posture:
     page: docs/compliance/Vol_III_Book_04_Cloud_Native_Posture.md
     caption: 'Authorities Closed Here — Cloud-Native Security Posture & Containers (CSPM/CNAPP, K8s) († = Closure-Necessity anchor: no alternate closure path)'
@@ -163,48 +255,75 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Security / supply chain
-      ksi: KSI-SVC
+      ksis: [KSI-CMT-RMV, KSI-IAM-JIT]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: cm-7_obj.b
+      method: TEST
+      frequency: Security
     - control: SC-7
       title: Boundary Protection
       mechanism: Cloud network-exposure and attack-path analysis (CNAPP) — internet-reachable workloads flagged
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; NIST SP 800-207
       slot: Network
-      ksi: KSI-CNA
+      ksis: [KSI-CNA-ULN, KSI-SVC-EIS]
       attestable: 'No'
+      authority: [sp-800-53, sp-800-207]
+      objective: sc-7_obj.a
+      method: TEST
+      frequency: Network
     - control: CM-6
       title: Configuration Settings
       mechanism: Cloud resource misconfiguration detection across CSPs (CSPM) — Defender for Cloud (Azure/AWS/GCP, Moderate default); AWS Config + Security Hub CSPM (AWS, owned, primary for AWS — High-covers-Moderate in AWS GovCloud (US), where the program's AWS workloads run; Moderate in the commercial Regions); Google Security Command Center (GCP, adoption default if procured, High-covers-Moderate); VCF Operations Security Posture Management with Broadcom's hardening guide and CIS ESXi (VMware, owned, boundary-inherited — not independently FedRAMP-authorized); OCI Cloud Guard (OCI, adoption default if procured, residual gap closer, High-covers-Moderate); Prisma Cloud (Moderate and High) / Wiz (High), alternatives
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA SCuBA
       slot: Security / supply chain
-      ksi: KSI-CMT, KSI-SVC
+      ksis: [KSI-CMT-LMC, KSI-CMT-RMV, KSI-MLA-EVC, KSI-SVC-ACM]
       attestable: 'No'
+      authority: [sp-800-53, scubagear]
+      objective: cm-6_obj.d
+      method: TEST
+      frequency: Security
+      evidence:
+      - examples/azure-security/config/requirements.json#BL
+      - examples/azure-security/config/requirements.json#POL
     - control: RA-5
       title: Vulnerability Monitoring and Scanning
       mechanism: Agentless cloud-workload + container-image vulnerability scanning (CNAPP/CWPP)
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA BOD 26-04
       slot: Security / supply chain
-      ksi: KSI-MLA
+      ksis: [KSI-SCR-MON]
       attestable: 'No'
+      authority: [sp-800-53, bod-26-04]
+      objective: ra-5_obj.a
+      method: TEST
+      frequency: Security
     - control: SA-11
       title: Developer Testing and Evaluation
       mechanism: Shift-left IaC and container-image scanning in CI (CNAPP code security)
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; NIST SP 800-218
       slot: Security / supply chain
-      ksi: KSI-SVC
+      ksis: [KSI-SCR-MIT]
       attestable: 'No'
+      authority: [sp-800-53, sp-800-218]
+      objective: sa-11_obj.b
+      method: TEST
+      frequency: Security
     - control: SI-3
       title: Malicious Code Protection
       mechanism: Container / workload runtime threat detection
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Security / supply chain
-      ksi: KSI-MLA
+      ksis: [KSI-CMT-RMV, KSI-IAM-ELP]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: si-3_obj.c
+      method: TEST
+      frequency: Security
   book-evidence-fabric:
     page: docs/compliance/Vol_III_Book_07_Multi_Cloud_Evidence_Fabric.md
     caption: 'Authorities Closed Here — Multi-Cloud Evidence Fabric (telemetry → CDM → KSI) († = Closure-Necessity anchor: no alternate closure path)'
@@ -215,8 +334,15 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-26-14
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-MLA-LET]
       attestable: 'No'
+      authority: [sp-800-53, m-26-14]
+      objective: au-12_obj.c
+      method: TEST
+      frequency: Telemetry
+      evidence:
+      - examples/information-protection/config/requirements.json#AUDIT
+      - examples/global-secure-access/config/requirements.json#TELEMETRY
     - control: AU-12(1)
       anchor: true
       title: System-wide and Time-correlated Audit Trail
@@ -224,8 +350,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA BOD 23-01
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-MLA-OSM]
       attestable: 'No'
+      authority: [sp-800-53, bod-23-01]
+      objective: au-12.1_obj
+      method: TEST
+      frequency: Telemetry
     - control: AU-3
       anchor: true
       title: Content of Audit Records
@@ -233,32 +363,51 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-26-14
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-MLA-OSM]
       attestable: 'No'
+      authority: [sp-800-53, m-26-14]
+      objective: au-3_obj
+      method: EXAMINE
+      frequency: Telemetry
     - control: AU-6(1)
       title: Automated Process Integration
       mechanism: Automated aggregation + analysis across CSP/NEM/OS sources into one lake (Sentinel default; Splunk alternative)
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; NIST SP 800-137
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-MLA-OSM, KSI-MLA-RVL]
       attestable: 'No'
+      authority: [sp-800-53, sp-800-137]
+      objective: au-6.1_obj
+      method: TEST
+      frequency: Telemetry
     - control: CA-7
       title: Continuous Monitoring
       mechanism: The telemetry→evidence→CDM→KSI pipeline; ServiceNow coordinates workflow, CMDB reconciled to IPAM/DDI
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; NIST SP 800-137; CISA CDM; FedRAMP 20x KSIs
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-MLA-EVC]
       attestable: 'No'
+      authority: [sp-800-53, sp-800-137, fedramp-ksi]
+      objective: ca-7_obj.d
+      method: EXAMINE
+      frequency: Telemetry
+      evidence:
+      - examples/drift-pipeline/deploy/requirements.json#R-DR-1
+      - examples/drift-pipeline/deploy/requirements.json#R-MO-1
     - control: SI-4(16)
       title: Correlate Monitoring Information
       mechanism: Correlation of monitoring data across vendor/surface boundaries in the unified fabric
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-MLA-OSM]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: si-4.16_obj
+      method: TEST
+      frequency: Telemetry
   book-day2-landingzone:
     page: docs/compliance/Vol_IX_Book_02_Landing_Zone_Front_Door.md
     caption: 'Authorities Closed Here — Landing Zone Front Door (catalog → IaC → CMDB) († = Closure-Necessity anchor: no alternate closure path)'
@@ -269,24 +418,36 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA BOD 23-01
       slot: Network
-      ksi: KSI-PIY
+      ksis: [KSI-PIY-GIV]
       attestable: 'No'
+      authority: [sp-800-53, bod-23-01]
+      objective: cm-8_obj.a
+      method: EXAMINE
+      frequency: Network
     - control: CM-3
       title: Configuration Change Control
       mechanism: Catalog approval → speculative Terraform plan → apply → validation gate → CMDB close as the CM-3 gate for landing-zone changes
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
       slot: Security / supply chain
-      ksi: KSI-CMT
+      ksis: [KSI-CMT-LMC, KSI-CMT-RMV, KSI-CMT-RVP, KSI-CMT-VTD]
       attestable: 'No'
+      authority: [sp-800-53, omb-a-130]
+      objective: cm-3_obj.b
+      method: EXAMINE
+      frequency: Security
     - control: CM-2
       title: Baseline Configuration
       mechanism: Landing-zone catalog request drives the change-controlled IaC pipeline (Terraform/Bicep) — deployed state equals reviewed source
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
       slot: Security / supply chain
-      ksi: KSI-CMT
+      ksis: [KSI-CMT-RMV, KSI-CNA-DFP, KSI-CNA-IBP, KSI-MLA-EVC, KSI-SVC-ACM]
       attestable: 'No'
+      authority: [sp-800-53, omb-a-130]
+      objective: cm-2_obj.a
+      method: EXAMINE
+      frequency: Security
   book-day2-appreg:
     page: docs/compliance/Vol_IX_Book_03_App_Registration_Governance.md
     caption: 'Authorities Closed Here — App Registration Governance (request · consent · secret/cert lifecycle) († = Closure-Necessity anchor: no alternate closure path)'
@@ -297,32 +458,52 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-APM, KSI-IAM-JIT, KSI-IAM-SNU, KSI-IAM-SUS]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: ac-2_obj.e
+      method: EXAMINE
+      frequency: Identity
+      evidence:
+      - examples/non-person-identity/config/requirements-ch11.json#S1.1
     - control: AC-6
       title: Least Privilege
       mechanism: Scoped admin consent; over-broad/privileged scopes gated by a security approver; orphaned/expired app registrations flagged for attestation
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-ELP, KSI-IAM-JIT]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: ac-6_obj
+      method: EXAMINE
+      frequency: Identity
+      evidence:
+      - examples/help-desk-automation/config/requirements.json#consent-requests
     - control: IA-5(2)
       title: Public Key-Based Authentication
       mechanism: App-registration credentials issued as short-lived certs (ACME) with mandatory expiry and scheduled, owner-approved rotation — no long-lived secrets in config
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; EO 14028
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-APM, KSI-IAM-ELP, KSI-IAM-SNU, KSI-SVC-ASM]
       attestable: 'No'
+      authority: [sp-800-53, eo-14028]
+      objective: ia-5.2_obj
+      method: TEST
+      frequency: Identity
     - control: SC-17
       title: Public Key Infrastructure Certificates
       mechanism: Certificate issuance and rotation for service principals via the governed catalog
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-SVC-ASM]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: sc-17_obj.a
+      method: EXAMINE
+      frequency: Identity
   book-day2-iam:
     page: docs/compliance/Vol_IX_Book_06_Identity_Access_Governance.md
     caption: 'Authorities Closed Here — Identity & Access Governance (JML automation · certification campaigns · IAM evidence) († = Closure-Necessity anchor: no alternate closure path)'
@@ -333,48 +514,77 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-22-09
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-APM, KSI-IAM-JIT, KSI-IAM-SNU, KSI-IAM-SUS]
       attestable: 'No'
+      authority: [sp-800-53, m-22-09]
+      objective: ac-2_obj.f
+      method: TEST
+      frequency: Identity
+      evidence:
+      - examples/hr-lifecycle/deploy/evidence.py#smoke-joiner
+      - examples/drift-pipeline/deploy/requirements.json#R-LCW-1
     - control: AC-5
       title: Separation of Duties
       mechanism: Requester, approver, and certifier are distinct roles enforced by the campaign and JML workflows; high-risk lifecycle events require a second-party approval gate
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-JIT, KSI-PIY-RIS, KSI-PIY-RSD]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: ac-5_obj.b
+      method: EXAMINE
+      frequency: Identity
     - control: AC-6
       title: Least Privilege
       mechanism: Scheduled user / manager / application-owner / privileged access-certification campaigns with SSOT context; every revocation decision triggers a tracked remediation workflow
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-22-09
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-ELP, KSI-IAM-JIT]
       attestable: 'No'
+      authority: [sp-800-53, m-22-09]
+      objective: ac-6_obj
+      method: EXAMINE
+      frequency: Identity
+      evidence:
+      - examples/help-desk-automation/config/requirements.json#role-review
     - control: IA-4
       title: Identifier Management
       mechanism: Identifiers issued, re-derived, and retired as consequences of the authoritative worker-record lifecycle — no orphaned identifiers because retirement is an HR event, not a hygiene sweep
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-ELP, KSI-IAM-JIT]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: ia-4_obj.c
+      method: EXAMINE
+      frequency: Identity
     - control: IA-5
       title: Authenticator Management
       mechanism: Authenticators disabled on the leaver event within the de-provisioning SLA and re-scoped on mover events, closing the ghost-credential window the request lane alone leaves open
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; EO 14028
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-APM]
       attestable: 'No'
+      authority: [sp-800-53, eo-14028]
+      objective: ia-5_obj.i
+      method: TEST
+      frequency: Identity
     - control: AU-2
       title: Event Logging
       mechanism: Every JML action and certification decision an immutable, audited change record reconciled to the join key and exported OSCAL-compatibly into the attestation loop
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-26-14
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-CMT-LMC, KSI-MLA-LET, KSI-MLA-OSM, KSI-MLA-RVL]
       attestable: 'No'
+      authority: [sp-800-53, m-26-14]
+      objective: au-2_obj.c
+      method: EXAMINE
+      frequency: Telemetry
   book-sn-iam-rbac:
     page: docs/compliance/Vol_VII_Book_08_Native_IAM_RBAC_Access_Governance.md
     caption: 'Authorities Closed Here — Native Cloud IAM/RBAC Access-Governance Automation († = Closure-Necessity anchor: no alternate closure path)'
@@ -385,24 +595,36 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-22-09
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-APM, KSI-IAM-JIT, KSI-IAM-SNU, KSI-IAM-SUS]
       attestable: 'No'
+      authority: [sp-800-53, m-22-09]
+      objective: ac-2_obj.j
+      method: EXAMINE
+      frequency: Identity
     - control: AC-3
       title: Access Enforcement
       mechanism: Over-broad Azure RBAC/AWS IAM policy bindings surfaced by SailPoint ISC Governance become ServiceNow Change tasks with owner and approval before rescoping; the native role/policy binding remains the enforcement point the agency controls
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-APM, KSI-IAM-ELP, KSI-IAM-JIT]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: ac-3_obj
+      method: EXAMINE
+      frequency: Identity
     - control: AC-6
       title: Least Privilege
       mechanism: SailPoint CIEM identifies entitlements idle 90+ days on Azure RBAC and AWS IAM; ServiceNow raises a scoped-SLA remediation task tracked to closure with re-test evidence
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-22-09
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-ELP, KSI-IAM-JIT]
       attestable: 'No'
+      authority: [sp-800-53, m-22-09]
+      objective: ac-6_obj
+      method: EXAMINE
+      frequency: Identity
   book-ddi-xplat:
     page: docs/compliance/Vol_VIII_Book_00_DDI_Automation_Overview.md
     caption: 'Authorities Closed Here — Cross-Platform Operations & Multi-Cloud Governance († = Closure-Necessity anchor: no alternate closure path)'
@@ -413,24 +635,36 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA BOD 23-01
       slot: Network
-      ksi: KSI-PIY
+      ksis: [KSI-PIY-GIV]
       attestable: 'No'
+      authority: [sp-800-53, bod-23-01]
+      objective: cm-8_obj.a
+      method: EXAMINE
+      frequency: Network
     - control: SC-20
       title: Secure Name/Address Resolution Service (Authoritative Source)
       mechanism: One authoritative Infoblox DDI naming plane spanning Azure/AWS/GCP/OCI/VMware, per-cloud discovery adapters reconciling to it
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA TIC 3.0
       slot: Network
-      ksi: KSI-CNA
+      ksis: []
       attestable: 'No'
+      authority: [sp-800-53, tic-3-program-guidebook]
+      objective: sc-20_obj.a
+      method: TEST
+      frequency: Network
     - control: SC-22
       title: Architecture and Provisioning for Name/Address Resolution Service
       mechanism: HA/anycast DDI service architecture with fault-tolerant resolution across cloud boundaries
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Network
-      ksi: KSI-CNA
+      ksis: []
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: sc-22_obj-1
+      method: TEST
+      frequency: Network
   book-ddi-servicenow:
     page: docs/compliance/Vol_VIII_Book_00_DDI_Automation_Overview.md
     caption: 'Authorities Closed Here — ServiceNow Orchestration — Governed Front Door for DDI († = Closure-Necessity anchor: no alternate closure path)'
@@ -441,24 +675,36 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-CMT-RMV, KSI-CMT-RVP, KSI-IAM-JIT]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: cm-5_obj-6
+      method: EXAMINE
+      frequency: Identity
     - control: AU-2
       title: Event Logging
       mechanism: Immutable request/approval/apply/validation audit trail emitted from the ServiceNow closed loop into the evidence contract
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-26-14
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-CMT-LMC, KSI-MLA-LET, KSI-MLA-OSM, KSI-MLA-RVL]
       attestable: 'No'
+      authority: [sp-800-53, m-26-14]
+      objective: au-2_obj.c
+      method: EXAMINE
+      frequency: Telemetry
     - control: CM-3
       title: Configuration Change Control
       mechanism: 'Service Catalog → Flow Designer approval/SoD → Terraform apply → validation gate → CMDB close: DDI provisioning gated by an approved, audited change record'
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
       slot: Security / supply chain
-      ksi: KSI-CMT
+      ksis: [KSI-CMT-LMC, KSI-CMT-RMV, KSI-CMT-RVP, KSI-CMT-VTD]
       attestable: 'No'
+      authority: [sp-800-53, omb-a-130]
+      objective: cm-3_obj.b
+      method: EXAMINE
+      frequency: Security
   # Book 14, Appendix A rows marked Closed whose proof is a workbook kit step. Back-filled on
   # December 1, 2026 (Mike: "Back-fill the spine (Recommended)"). A row is here only where a kit
   # step lists the control and its records support it; `evidence` names those steps, and
@@ -474,8 +720,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-22-09
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-JIT, KSI-IAM-SUS]
       attestable: 'No'
+      authority: [sp-800-53, m-22-09]
+      objective: ac-2.1_obj
+      method: TEST
+      frequency: Identity
       evidence:
       - examples/hr-lifecycle/deploy/evidence.py#workflows-recorded
       - examples/hr-lifecycle/deploy/evidence.py#smoke-joiner
@@ -485,8 +735,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-AAM, KSI-IAM-JIT, KSI-IAM-SUS]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: ac-2.3_obj.b
+      method: TEST
+      frequency: Identity
       evidence:
       - examples/hr-lifecycle/deploy/evidence.py#smoke-leaver
       - examples/drift-pipeline/deploy/requirements.json#R-LCW-1
@@ -496,8 +750,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; CISA TIC 3.0
       slot: Identity
-      ksi: KSI-IAM, KSI-SCR
+      ksis: [KSI-IAM-ELP, KSI-SCR-MIT, KSI-SCR-MON]
       attestable: 'No'
+      authority: [sp-800-53, tic-3-program-guidebook]
+      objective: ac-20_obj.b
+      method: TEST
+      frequency: Identity
       evidence:
       - examples/global-secure-access/config/requirements.json#TENANT
     - control: AU-6
@@ -506,8 +764,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-26-14
       slot: Telemetry
-      ksi: KSI-MLA
+      ksis: [KSI-MLA-RVL]
       attestable: 'No'
+      authority: [sp-800-53, m-26-14]
+      objective: au-6_obj.a
+      method: EXAMINE
+      frequency: Telemetry
       evidence:
       - examples/defender-xdr/config/requirements.json#INCIDENTS
       - examples/defender-xdr/config/requirements.json#SIGNALS
@@ -517,8 +779,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; NIST SP 800-53A Rev 5
       slot: Telemetry
-      ksi: KSI-PIY
+      ksis: [KSI-PIY-RIS]
       attestable: 'No'
+      authority: [sp-800-53, sp-800-53a]
+      objective: ca-2_obj.d
+      method: EXAMINE
+      frequency: Telemetry
       evidence:
       - examples/zta-results/config/requirements.json#NORMALIZE
     - control: CA-5
@@ -527,8 +793,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
       slot: Telemetry
-      ksi: none
+      ksis: []
       attestable: 'No'
+      authority: [sp-800-53, omb-a-130]
+      objective: ca-5_obj.b
+      method: EXAMINE
+      frequency: Telemetry
       evidence:
       - examples/zta-results/config/requirements.json#REGISTER
     - control: IA-2
@@ -537,8 +807,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB M-22-09
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-APM, KSI-IAM-ELP]
       attestable: 'No'
+      authority: [sp-800-53, m-22-09]
+      objective: ia-2_obj-1
+      method: TEST
+      frequency: Identity
       evidence:
       - examples/privileged-access/deploy/requirements.json#conditional-access
       - examples/sql-server-identity/config/requirements.json#LOGINS
@@ -549,8 +823,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-ELP, KSI-IAM-JIT, KSI-IAM-SUS]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: ps-4_obj.a
+      method: TEST
+      frequency: Identity
       evidence:
       - examples/hr-lifecycle/deploy/evidence.py#smoke-leaver
     - control: PS-5
@@ -559,8 +837,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5
       slot: Identity
-      ksi: KSI-IAM
+      ksis: [KSI-IAM-ELP, KSI-IAM-JIT]
       attestable: 'No'
+      authority: [sp-800-53]
+      objective: ps-5_obj.c
+      method: TEST
+      frequency: Identity
       evidence:
       - examples/hr-lifecycle/deploy/evidence.py#smoke-mover
     - control: SA-9
@@ -569,8 +851,12 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
       slot: Security / supply chain
-      ksi: KSI-SCR
+      ksis: [KSI-SCR-MIT, KSI-SCR-MON]
       attestable: 'No'
+      authority: [sp-800-53, omb-a-130]
+      objective: sa-9_obj.c
+      method: EXAMINE
+      frequency: Security
       evidence:
       - examples/provider-notices/config/requirements.json#RUN
       - examples/help-desk-automation/config/requirements.json#consent-requests
@@ -580,7 +866,11 @@ tables:
       gate: FedRAMP Moderate
       drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
       slot: Security / supply chain
-      ksi: none
+      ksis: []
       attestable: 'No'
+      authority: [sp-800-53, omb-a-130]
+      objective: si-12_obj-2
+      method: EXAMINE
+      frequency: Security
       evidence:
       - examples/app-retirement/config/requirements.json#retirement-plan

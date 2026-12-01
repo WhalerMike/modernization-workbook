@@ -15,7 +15,7 @@ add allowed pairs without making the control's list complete.
 
 A pairing is a group of controls and KSIs that a file sets side by side:
   - a markdown table row, or one sentence of prose, a list item or a deck line;
-  - a JSON or YAML object with a `controls` list and a `ksi`/`ksis` list or string.
+  - a JSON or YAML object with a `controls` list (or one `control`) and a `ksi`/`ksis` list or string.
 In a group, each KSI must be one Book 13 gives at least one of the group's controls. When it
 isn't, and every control in the group is in the table, that's a mismatch (an error). When some
 control in the group isn't in the table, the pairing is unverified (reported with
@@ -235,7 +235,7 @@ def scan_data(table: Table, path: str, data, raw: str) -> list[Finding]:
 
     def walk(o, key: str = "") -> None:
         if isinstance(o, dict):
-            ctl = as_list(o.get("controls"))
+            ctl = as_list(o.get("controls", o.get("control")))   # a spine row names one `control`
             ks = as_list(o.get("ksis", o.get("ksi")))
             if ctl and ks:
                 c = [x for s in ctl for x in controls_in(s)]
@@ -245,7 +245,7 @@ def scan_data(table: Table, path: str, data, raw: str) -> list[Finding]:
                 if f:
                     found.append(f)
             for k2, v in o.items():
-                if k2 not in ("controls", "ksis", "ksi", "_comment"):
+                if k2 not in ("controls", "control", "ksis", "ksi", "_comment"):
                     walk(v, str(k2))
         elif isinstance(o, list):
             for v in o:

@@ -3,8 +3,20 @@
 The spine, data/federal-compliance-compliance-spine.yml, records every control
 closure the compliance series claims in those tables: for each table, the page
 it appears on, its caption, and one row per control (closing mechanism,
-accreditation gate, authority drivers, evidence slot, FedRAMP 20x KSI theme and
-whether conformance tooling alone can attest it). On each page the table sits
+accreditation gate, authority drivers, evidence slot, FedRAMP KSIs and whether
+conformance tooling alone can attest it). Each row also carries the rest of its
+trace (Book 14, Chapters 03 and 04):
+
+  authority   Source Register IDs (data/source-register.json) for the authorities
+              behind the row; `drivers` stays as the label the table shows
+  ksis        the FedRAMP 2026 indicators Book 13, Appendix A gives the control
+              (decision WD-169), or [] when that table doesn't list the control
+  objective   the SP 800-53A assessment objective the evidence speaks to, as the
+              OSCAL catalog names it (cm-6_obj.d, ia-2_obj-1, ac-2.1_obj)
+  method      EXAMINE, INTERVIEW or TEST (SP 800-53A)
+  frequency   the evidence category in Book 14, Chapter 11's freshness table,
+              which sets how often the evidence is reviewed
+  evidence    the kit steps whose records support the control (optional) On each page the table sits
 under a marker comment,
 
     <!-- authorities:TABLE-ID — generated from federal-compliance-compliance-spine.yml; do not hand-edit -->
@@ -13,6 +25,7 @@ and runs through its caption line (": ..."). This script rewrites that block.
 
     python scripts/render_authorities_table.py           # rewrite every table
     python scripts/render_authorities_table.py --check   # exit 1 if a page differs
+    python scripts/render_authorities_table.py --coverage  # how many rows reach each link of the trace
 
 --check also fails if a page carries a marker the spine doesn't define, or the
 spine defines a table no page carries. To change a closure, edit the spine and
@@ -23,10 +36,18 @@ A table may name its own `columns` (keys from COLUMNS); the default is every col
 `examples/<kit>/<folder>/<requirements map>#<step ID>`, and renders as links to them.
 
 --check also checks the trace from Book 14, Appendix A to the spine and the kits:
+  - every row's authority IDs are active Source Register rows and include SP 800-53; its ksis
+    match Book 13, Appendix A; its objective belongs to its control; its method is one of the
+    three; its frequency is a category in Chapter 11's freshness table;
   - every Appendix A row whose status is "Closed" has at least one spine row for its control
     (Appendix A defines Closed as a recorded proof; the spine is that record);
   - every `evidence` reference names a kit requirements map that exists and a step in it that
-    lists the row's control or one of its enhancements.
+    lists the row's control or one of its enhancements;
+  - every kit requirements map (examples/*/*/requirements*.json) follows
+    data/schemas/kit-requirements.schema.json, and every step's `script` (the script that runs
+    it and produces its evidence, relative to the kit folder) exists; the HR lifecycle kit's
+    STEPS in deploy/evidence.py is held to the same rule. The schema check needs jsonschema;
+    without it the script check still runs.
 """
 from __future__ import annotations
 
@@ -47,6 +68,14 @@ APPENDIX_A = REPO / "docs" / "books" / "b14-compliance" / "appendix-a-control-cr
 APPENDIX_ROW = re.compile(r"^\| (?P<control>[A-Z]{2}-\d+(?:\(\d+\))?) \|.*\| (?P<status>Closed|Partly closed|Open) \|\s*$")
 EVIDENCE_REF = re.compile(r"^(?P<file>examples/[\w.-]+/[\w.-]+/(?:requirements(?:-[\w-]+)?\.json|evidence\.py))#(?P<step>[\w.-]+)$")
 GITHUB = "https://github.com/WhalerMike/modernization-workbook/blob/main/"
+REGISTER = REPO / "data" / "source-register.json"
+CHAPTER_11 = REPO / "docs" / "books" / "b14-compliance" / "11-the-authorization-package.md"
+KSI_TABLE = REPO / "docs" / "books" / "b13-governance" / "appendix-a-requirements-mapping.md"
+METHODS = ("EXAMINE", "INTERVIEW", "TEST")
+REQUIRED = ("authority", "ksis", "objective", "method", "frequency")
+KIT_SCHEMA = REPO / "data" / "schemas" / "kit-requirements.schema.json"
+CHECK_CONTROLS = REPO / "examples" / "drift-pipeline" / "data" / "check-controls.json"
+HR_STEPS = "examples/hr-lifecycle/deploy/evidence.py"
 COLUMNS = [
     ("control", "Control"),
     ("title", "Title"),
@@ -54,7 +83,7 @@ COLUMNS = [
     ("gate", "Accreditation gate"),
     ("drivers", "Authority drivers"),
     ("slot", "Evidence slot"),
-    ("ksi", "FedRAMP 20x KSI"),
+    ("ksis", "FedRAMP KSIs (Book 13, Appendix A)"),
     ("attestable", "Tool-attestable?"),
     ("evidence", "Evidence (kit step)"),
 ]
@@ -80,7 +109,12 @@ def render(table_id: str, table: dict) -> list[str]:
     for row in table["rows"]:
         cells = []
         for key in keys:
-            value = evidence_cell(row.get("evidence") or []) if key == "evidence" else str(row[key])
+            if key == "evidence":
+                value = evidence_cell(row.get("evidence") or [])
+            elif key == "ksis":
+                value = ", ".join(row["ksis"]) or "—"
+            else:
+                value = str(row[key])
             if key == "control" and row.get("anchor"):
                 value += ANCHOR
             if "|" in value or "\n" in value:
@@ -160,22 +194,61 @@ def kit_steps(path: Path) -> dict[str, list[str]]:
     """Step ID -> controls, from a kit's requirements map. The maps come in several shapes: steps or
     checks as an object keyed by ID, steps or rows as a list with an `id` or `step`, and the HR
     lifecycle kit's STEPS dictionary in deploy/evidence.py (controls under `nist`)."""
+    return {k: list(v.get("controls", [])) for k, v in step_records(path).items()}
+
+
+def step_records(path: Path) -> dict[str, dict]:
+    """Step ID -> the step's record, whatever the map's shape. For the HR lifecycle kit's
+    deploy/evidence.py, `nist` is read as `controls`."""
     if path.suffix == ".py":
         tree = ast.parse(path.read_text(encoding="utf-8"))
         for node in tree.body:
             target = node.target if isinstance(node, ast.AnnAssign) else (node.targets[0] if isinstance(node, ast.Assign) else None)
             if isinstance(target, ast.Name) and target.id == "STEPS":
-                return {k: list(v.get("nist", [])) for k, v in ast.literal_eval(node.value).items()}
+                return {k: dict(v, controls=list(v.get("nist", []))) for k, v in ast.literal_eval(node.value).items()}
         return {}
     data = json.loads(path.read_text(encoding="utf-8"))
-    out: dict[str, list[str]] = {}
+    out: dict[str, dict] = {}
     for key in ("steps", "checks", "rows"):
         block = data.get(key)
         if isinstance(block, dict):
-            out.update({k: list(v.get("controls", [])) for k, v in block.items() if isinstance(v, dict)})
+            out.update({k: v for k, v in block.items() if isinstance(v, dict)})
         elif isinstance(block, list):
-            out.update({str(v.get("id") or v.get("step")): list(v.get("controls", [])) for v in block})
+            out.update({str(v.get("id") or v.get("step")): v for v in block if isinstance(v, dict)})
     return out
+
+
+def kit_maps(root: Path = REPO) -> list[Path]:
+    return sorted(p for p in (root / "examples").glob("*/*/requirements*.json")
+                  if re.fullmatch(r"requirements(-[\w-]+)?\.json", p.name))
+
+
+def kit_problems(root: Path = REPO) -> list[str]:
+    """Every kit requirements map follows the shared schema, and every step names a script that exists."""
+    problems: list[str] = []
+    try:
+        import jsonschema
+        validator = jsonschema.Draft202012Validator(json.loads((root / KIT_SCHEMA.relative_to(REPO)).read_text(encoding="utf-8")))
+    except ImportError:
+        validator = None
+    for path in kit_maps(root) + [root / HR_STEPS]:
+        if not path.is_file():
+            continue
+        rel = path.relative_to(root).as_posix()
+        kit = root / "examples" / path.relative_to(root / "examples").parts[0]
+        if validator is not None and path.suffix == ".json":
+            for e in sorted(validator.iter_errors(json.loads(path.read_text(encoding="utf-8"))), key=lambda e: list(map(str, e.path))):
+                # A oneOf over the container shapes: drop the shape that doesn't apply, name the error inside.
+                inner = [c for c in e.context if not (c.validator == "type" and not c.relative_path)] or [e]
+                for err in inner:
+                    problems.append(f"{rel}: {'/'.join(map(str, err.absolute_path)) or '(top)'}: {err.message}")
+        for sid, step in step_records(path).items():
+            script = step.get("script")
+            if not script:
+                problems.append(f"{rel}: step {sid} has no script (the script that runs it and produces its evidence)")
+            elif not (kit / script).is_file():
+                problems.append(f"{rel}: step {sid}: script {script} isn't a file in {kit.relative_to(root).as_posix()}")
+    return problems
 
 
 def covers(listed: list[str], control: str) -> bool:
@@ -183,8 +256,72 @@ def covers(listed: list[str], control: str) -> bool:
     return any(c == control or c.startswith(control + "(") for c in listed)
 
 
-def trace_problems(spine: dict, root: Path = REPO) -> list[str]:
+def oscal_id(control: str) -> str:
+    """AC-2(1) -> ac-2.1, as the OSCAL catalog writes it."""
+    return control.lower().replace("(", ".").replace(")", "")
+
+
+def freshness_categories(path: Path = CHAPTER_11) -> list[str]:
+    """The first column of Chapter 11's evidence freshness table."""
+    out, inside = [], False
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("| Evidence category |"):
+            inside = True
+            continue
+        if inside:
+            if not line.startswith("|"):
+                break
+            cell = line.strip("|").split("|")[0].strip()
+            if cell and not set(cell) <= set("-: "):
+                out.append(cell)
+    return out
+
+
+def ksi_table(path: Path = KSI_TABLE) -> dict[str, set[str]]:
+    sys.path.insert(0, str(REPO / "scripts"))
+    import check_ksi_pairs
+    return check_ksi_pairs.load_table(path.read_text(encoding="utf-8")).complete
+
+
+def field_problems(spine: dict, root: Path = REPO) -> list[str]:
+    """The trace fields every row carries (see the module docstring)."""
     problems: list[str] = []
+    register = {s["id"]: s for s in json.loads((root / REGISTER.relative_to(REPO)).read_text(encoding="utf-8"))["sources"]}
+    categories = freshness_categories(root / CHAPTER_11.relative_to(REPO))
+    ksis = ksi_table(root / KSI_TABLE.relative_to(REPO))
+    for tid, table in spine["tables"].items():
+        for row in table["rows"]:
+            c = row["control"]
+            where = f"{SPINE_NAME}: {tid} {c}"
+            missing = [f for f in REQUIRED if f not in row]
+            if missing:
+                problems.append(f"{where}: no {', '.join(missing)}")
+                continue
+            auth = row["authority"]
+            if not isinstance(auth, list) or "sp-800-53" not in auth:
+                problems.append(f"{where}: authority must be a list of Source Register IDs that includes sp-800-53")
+            for a in auth if isinstance(auth, list) else []:
+                if a not in register:
+                    problems.append(f"{where}: authority {a} isn't a Source Register ID")
+                elif register[a].get("status") != "active":
+                    problems.append(f"{where}: authority {a} is {register[a].get('status')} in the Source Register")
+            want = sorted(ksis.get(c, set()))
+            if sorted(row["ksis"] or []) != want:
+                problems.append(f"{where}: ksis {row['ksis']} don't match Book 13, Appendix A "
+                                f"({', '.join(want) if c in ksis else 'not listed there, so []'})")
+            if not re.fullmatch(re.escape(oscal_id(c)) + r"_obj(?:[.-][a-z0-9]+)?", str(row["objective"])):
+                problems.append(f"{where}: objective {row['objective']} isn't one of {oscal_id(c)}'s "
+                                f"(expected {oscal_id(c)}_obj, {oscal_id(c)}_obj.a or {oscal_id(c)}_obj-1)")
+            if row["method"] not in METHODS:
+                problems.append(f"{where}: method {row['method']} isn't EXAMINE, INTERVIEW or TEST")
+            if row["frequency"] not in categories:
+                problems.append(f"{where}: frequency {row['frequency']} isn't a category in Book 14, "
+                                f"Chapter 11's freshness table ({', '.join(categories)})")
+    return problems
+
+
+def trace_problems(spine: dict, root: Path = REPO) -> list[str]:
+    problems: list[str] = field_problems(spine, root) + kit_problems(root)
     in_spine = {r["control"] for t in spine["tables"].values() for r in t["rows"]}
     appendix = root / APPENDIX_A.relative_to(REPO)
     rel = appendix.relative_to(root).as_posix()
@@ -213,11 +350,46 @@ def trace_problems(spine: dict, root: Path = REPO) -> list[str]:
     return problems
 
 
+def coverage(spine: dict, root: Path = REPO) -> list[tuple[str, int]]:
+    """Rows of the spine that reach each link of Book 14's trace. A row reaches the finding link
+    when the OSCAL export's check-to-control map sends a validation-kit check to its control."""
+    rows = [r for t in spine["tables"].values() for r in t["rows"]]
+    cmap = json.loads((root / CHECK_CONTROLS.relative_to(REPO)).read_text(encoding="utf-8"))
+    mapped = {c for v in list(cmap.get("tracks", {}).values()) + list(cmap.get("checks", {}).values()) for c in v}
+    cache: dict[str, dict[str, dict]] = {}
+
+    def produced(ref: str) -> bool:
+        m = EVIDENCE_REF.match(ref)
+        if not m or not (root / m["file"]).is_file():
+            return False
+        if m["file"] not in cache:
+            cache[m["file"]] = step_records(root / m["file"])
+        return bool(cache[m["file"]].get(m["step"], {}).get("script"))
+
+    return [
+        ("Authority (Source Register IDs)", sum(bool(r.get("authority")) for r in rows)),
+        ("Control (spine rows)", len(rows)),
+        ("KSIs from Book 13, Appendix A", sum(bool(r.get("ksis")) for r in rows)),
+        ("Mechanism", sum(bool(r.get("mechanism")) for r in rows)),
+        ("Evidence object (a kit step that would disprove the claim)", sum(bool(r.get("evidence")) for r in rows)),
+        ("Evidence producer (every named step has a script)",
+         sum(bool(r.get("evidence")) and all(produced(e) for e in r["evidence"]) for r in rows)),
+        ("Assessment procedure (SP 800-53A objective and method)", sum(bool(r.get("objective") and r.get("method")) for r in rows)),
+        ("Finding and POA&M (a validation-kit check maps to the control)", sum(r["control"] in mapped for r in rows)),
+        ("Monitoring frequency (Chapter 11 category)", sum(bool(r.get("frequency")) for r in rows)),
+    ]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--check", action="store_true", help="report differences and exit 1; change nothing")
+    ap.add_argument("--coverage", action="store_true", help="print how many spine rows reach each link of the trace")
     args = ap.parse_args()
     spine = yaml.safe_load(SPINE.read_text(encoding="utf-8"))
+    if args.coverage:
+        for name, n in coverage(spine):
+            print(f"{n:4d}  {name}")
+        return 0
     problems = process(spine, write=not args.check)
     trace = trace_problems(spine)
     problems += trace
@@ -229,7 +401,10 @@ def main() -> int:
             print(f"{len(problems)} problem(s); edit {SPINE.relative_to(REPO).as_posix()} and run "
                   "scripts/render_authorities_table.py", file=sys.stderr)
             return 1
-        print(f"authorities: {n} tables match the spine; every Closed row in Book 14, Appendix A has a spine row")
+        cov = dict(coverage(spine))
+        print(f"authorities: {n} tables match the spine; every Closed row in Book 14, Appendix A has a spine row; "
+              f"{cov['Evidence object (a kit step that would disprove the claim)']} of {cov['Control (spine rows)']} "
+              "rows name a kit step that would disprove the claim")
         return 0
     structural = [p for p in problems if "differs from the spine" not in p]
     for p in structural:

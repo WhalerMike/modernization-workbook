@@ -13,10 +13,10 @@
     "SC-17": { "ksis": ["KSI-SVC-ASM"] }
   },
   "steps": {
-    "inventory": { "title": "Every AWS and OCI workload identity listed and joined to its record", "controls": ["AC-2", "CM-8", "IA-4"], "evidence": ["identities.json"] },
-    "credentials": { "title": "Long-lived credentials found, aged and matched to their exceptions", "controls": ["IA-5"], "evidence": ["credentials.csv"] },
-    "certificates": { "title": "IAM Roles Anywhere trust anchors and their imported CRLs", "controls": ["IA-5(2)", "SC-17"], "evidence": ["trust.json"] },
-    "trust-and-privilege": { "title": "Who each role, dynamic group and workload statement trusts, and broad grants", "controls": ["AC-6"], "evidence": ["trust.json"] },
-    "lifecycle": { "title": "Unused keys, unowned identities and unused issuers as orphan leads", "controls": ["AC-2(3)"], "evidence": ["findings.json"] }
+    "inventory": { "script": "Invoke-NpiCloudWorkload.ps1", "title": "Every AWS and OCI workload identity listed and joined to its record", "controls": ["AC-2", "CM-8", "IA-4"], "evidence": ["identities.json"] },
+    "credentials": { "script": "Invoke-NpiCloudWorkload.ps1", "title": "Long-lived credentials found, aged and matched to their exceptions", "controls": ["IA-5"], "evidence": ["credentials.csv"] },
+    "certificates": { "script": "Invoke-NpiCloudWorkload.ps1", "title": "IAM Roles Anywhere trust anchors and their imported CRLs", "controls": ["IA-5(2)", "SC-17"], "evidence": ["trust.json"] },
+    "trust-and-privilege": { "script": "Invoke-NpiCloudWorkload.ps1", "title": "Who each role, dynamic group and workload statement trusts, and broad grants", "controls": ["AC-6"], "evidence": ["trust.json"] },
+    "lifecycle": { "script": "Invoke-NpiCloudWorkload.ps1", "title": "Unused keys, unowned identities and unused issuers as orphan leads", "controls": ["AC-2(3)"], "evidence": ["findings.json"] }
   }
 }

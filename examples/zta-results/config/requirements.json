@@ -18,10 +18,10 @@
     "KSI-SVC-VRI": "Book 13, Appendix A's KSI for AU-9(3), cryptographic protection of audit information"
   },
   "steps": {
-    "NORMALIZE": { "title": "Normalize every Zero Trust Assessment result to Book 11's taxonomy", "controls": ["CA-2", "CA-7", "CM-6"], "ksis": ["KSI-PIY-RIS", "KSI-MLA-EVC", "KSI-SVC-ACM"] },
-    "REGISTER": { "title": "Write the closure register: one entry per finding, routed and weighed", "controls": ["CA-5", "RA-7", "CA-7"], "ksis": ["KSI-MLA-EVC"] },
-    "COMPARE": { "title": "Compare two runs: new, fixed, regressed, still open, no longer evaluated", "controls": ["CA-7", "CM-6"], "ksis": ["KSI-MLA-EVC", "KSI-SVC-ACM", "KSI-CMT-RMV"] },
-    "EVIDENCE": { "title": "Record the run as timestamped, hashed, chained evidence", "controls": ["AU-9", "CA-7"], "ksis": ["KSI-MLA-OSM", "KSI-MLA-EVC"] }
+    "NORMALIZE": { "script": "Invoke-ZtaNormalize.ps1", "title": "Normalize every Zero Trust Assessment result to Book 11's taxonomy", "controls": ["CA-2", "CA-7", "CM-6"], "ksis": ["KSI-PIY-RIS", "KSI-MLA-EVC", "KSI-SVC-ACM"] },
+    "REGISTER": { "script": "Invoke-ZtaRegister.ps1", "title": "Write the closure register: one entry per finding, routed and weighed", "controls": ["CA-5", "RA-7", "CA-7"], "ksis": ["KSI-MLA-EVC"] },
+    "COMPARE": { "script": "Invoke-ZtaCompare.ps1", "title": "Compare two runs: new, fixed, regressed, still open, no longer evaluated", "controls": ["CA-7", "CM-6"], "ksis": ["KSI-MLA-EVC", "KSI-SVC-ACM", "KSI-CMT-RMV"] },
+    "EVIDENCE": { "script": "Invoke-ZtaEvidence.ps1", "title": "Record the run as timestamped, hashed, chained evidence", "controls": ["AU-9", "CA-7"], "ksis": ["KSI-MLA-OSM", "KSI-MLA-EVC"] }
   },
   "packages": {
     "first-run": ["NORMALIZE", "REGISTER"],

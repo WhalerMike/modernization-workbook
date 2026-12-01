@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whalermike.github.io/modernization-workbook/data/schemas/kit-requirements.schema.json",
+  "title": "Kit requirements map",
+  "description": "One schema for every kit's requirements map (examples/<kit>/<folder>/requirements*.json). Each scripted step names the NIST SP 800-53 Rev. 5 controls whose statements its evidence supports, the FedRAMP KSIs Book 13, Appendix A pairs with them, and the script that runs the step and produces its evidence record. The maps come in four container shapes, all allowed here: 'steps' or 'checks' as an object keyed by step ID, 'steps' as a list whose items carry 'step', and the drift pipeline's 'rows' list whose items carry 'id'. render_authorities_table.py --check validates every map against this schema and checks that each 'script' exists in the kit. The HR lifecycle kit keeps the same fields in deploy/evidence.py (STEPS, controls under 'nist'), and the check reads it with the same rules.",
+  "type": "object",
+  "required": ["_comment"],
+  "anyOf": [
+    {"required": ["steps"]},
+    {"required": ["checks"]},
+    {"required": ["rows"]}
+  ],
+  "properties": {
+    "_comment": {"type": "string"},
+    "version": {"type": "integer"},
+    "schema": {"type": "string"},
+    "source": {},
+    "controls": {"type": "object", "description": "Control ID to its title, the part of the statement the kit supports, or its KSIs."},
+    "ksis": {"type": ["object", "array"], "description": "The KSIs the kit uses, with notes, or as a list."},
+    "steps": {
+      "oneOf": [
+        {"type": "object", "additionalProperties": {"$ref": "#/$defs/step"}},
+        {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/step"}, {"required": ["step"]}]}}
+      ]
+    },
+    "checks": {"type": "object", "additionalProperties": {"$ref": "#/$defs/step"}},
+    "rows": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/step"}, {"required": ["id"]}]}},
+    "stages": {"type": "object"},
+    "tasks": {"type": "object"},
+    "areas": {"type": "object"},
+    "packages": {"type": "object"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "controlId": {"type": "string", "pattern": "^(AC|AT|AU|CA|CM|CP|IA|IR|MA|MP|PE|PL|PM|PS|PT|RA|SA|SC|SI|SR)-\\d{1,2}(\\(\\d{1,2}\\))?$"},
+    "ksiId": {"type": "string", "pattern": "^KSI-[A-Z]{3}-[A-Z]{3}$"},
+    "step": {
+      "type": "object",
+      "required": ["controls", "script"],
+      "properties": {
+        "id": {"type": "string"},
+        "step": {"type": "string"},
+        "title": {"type": "string"},
+        "script": {"type": "string", "minLength": 1, "description": "The script that runs the step and produces its evidence, relative to the kit folder."},
+        "controls": {"type": "array", "items": {"$ref": "#/$defs/controlId"}},
+        "ksis": {"type": "array", "items": {"$ref": "#/$defs/ksiId"}},
+        "ksi": {"type": "array", "items": {"$ref": "#/$defs/ksiId"}},
+        "other": {"type": "array", "items": {"type": "string"}},
+        "mandates": {"type": "array", "items": {"type": "string"}},
+        "evidence": {"oneOf": [{"type": "string"}, {"type": "array", "items": {"type": "string"}}],
+                     "description": "The evidence object: the files or record the step leaves."}
+      }
+    }
+  }
+}

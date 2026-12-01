@@ -20,4 +20,4 @@ Not read: aws/iam-tags.json, aws/roles-anywhere-crls.json
   NPI-AWS-14  ta-program-pki, ta-lab-ca
   NPI-AWS-15  prof-retired-batch
   NPI-AWS-16  old-batch-host
-Manifest SHA-256: a9720a04ac5c5e13671fa52bd42881bdbaae05547b25d2a8aebe7394f285f056
+Manifest SHA-256: 4fa771454a130c36224efaa56edf0c7420297184d70f73522510952c25e85488

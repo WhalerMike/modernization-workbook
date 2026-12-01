@@ -14,11 +14,11 @@
     "SI-4": { "ksis": ["KSI-IAM-SUS", "KSI-MLA-RVL", "KSI-SVC-EIS"] }
   },
   "steps": {
-    "request-check": { "title": "Approved request checked against the standard", "controls": ["AC-2", "IA-4"], "evidence": ["request-check.json"] },
-    "create-inputs": { "title": "Chapter 06's reviewed inputs written from passing requests", "controls": ["CM-3"], "evidence": ["kerberos-replatform.csv", "password-retrievers.json"] },
-    "reconciliation": { "title": "SailPoint's aggregation reconciled with Active Directory", "controls": ["CM-8", "AC-6"], "evidence": ["reconciliation.json"] },
-    "certification": { "title": "Certification cadence and decisions", "controls": ["AC-2", "AC-6(7)"], "evidence": ["certification.json", "servicenow-findings.json"] },
-    "mdi": { "title": "Defender for Identity's service account list compared with the register", "controls": ["CA-7", "SI-4"], "evidence": ["mdi.json"] },
-    "retirement": { "title": "Retirement window for disabled accounts", "controls": ["AC-2(3)"], "evidence": ["retirement-list.csv"] }
+    "request-check": { "script": "Invoke-NpiGmsaStandard.ps1", "title": "Approved request checked against the standard", "controls": ["AC-2", "IA-4"], "evidence": ["request-check.json"] },
+    "create-inputs": { "script": "Invoke-NpiGmsaStandard.ps1", "title": "Chapter 06's reviewed inputs written from passing requests", "controls": ["CM-3"], "evidence": ["kerberos-replatform.csv", "password-retrievers.json"] },
+    "reconciliation": { "script": "Invoke-NpiGmsaStandard.ps1", "title": "SailPoint's aggregation reconciled with Active Directory", "controls": ["CM-8", "AC-6"], "evidence": ["reconciliation.json"] },
+    "certification": { "script": "Invoke-NpiGmsaStandard.ps1", "title": "Certification cadence and decisions", "controls": ["AC-2", "AC-6(7)"], "evidence": ["certification.json", "servicenow-findings.json"] },
+    "mdi": { "script": "Invoke-NpiGmsaStandard.ps1", "title": "Defender for Identity's service account list compared with the register", "controls": ["CA-7", "SI-4"], "evidence": ["mdi.json"] },
+    "retirement": { "script": "Invoke-NpiGmsaStandard.ps1", "title": "Retirement window for disabled accounts", "controls": ["AC-2(3)"], "evidence": ["retirement-list.csv"] }
   }
 }

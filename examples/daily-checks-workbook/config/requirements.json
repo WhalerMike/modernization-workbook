@@ -13,14 +13,14 @@
     "SI-4": { "title": "System Monitoring" }
   },
   "steps": {
-    "VALIDATE": { "title": "Validate the workbook template against the manifest", "controls": ["CM-2", "CM-3"], "ksis": ["KSI-SVC-ACM", "KSI-CMT-LMC"] },
-    "PRE": { "title": "Preflight: settings, cloud, sign-in and the deployer's scope", "controls": ["AC-6", "CM-6"], "ksis": ["KSI-IAM-ELP", "KSI-SVC-ACM"] },
-    "PLAN": { "title": "Plan the deployment and preview it with what-if", "controls": ["CM-3", "CM-4"], "ksis": ["KSI-CMT-LMC", "KSI-CMT-RVP"] },
-    "DEPLOY": { "title": "Deploy the approved plan", "controls": ["CM-3", "CM-2"], "ksis": ["KSI-CMT-LMC", "KSI-SVC-ACM"] },
-    "REACH": { "title": "Reachability: each tab's tables answer, and how fresh they are", "controls": ["CA-7", "SI-4"], "ksis": ["KSI-MLA-EVC"] },
-    "PROBE": { "title": "Replication probe: every replication link's last result, sent to the workspace", "controls": ["CA-7", "SI-4"], "ksis": ["KSI-MLA-EVC"] },
-    "RB": { "title": "Rollback plan", "controls": ["CM-3", "CP-2"], "ksis": ["KSI-CMT-LMC", "KSI-RPL-ARP"] },
-    "EVIDENCE": { "title": "Record the run as hashed, chained evidence", "controls": ["CA-7", "AU-9"], "ksis": ["KSI-MLA-EVC", "KSI-MLA-OSM"] }
+    "VALIDATE": { "script": "Test-DcWorkbook.ps1", "title": "Validate the workbook template against the manifest", "controls": ["CM-2", "CM-3"], "ksis": ["KSI-SVC-ACM", "KSI-CMT-LMC"] },
+    "PRE": { "script": "deploy/Test-DcPreflight.ps1", "title": "Preflight: settings, cloud, sign-in and the deployer's scope", "controls": ["AC-6", "CM-6"], "ksis": ["KSI-IAM-ELP", "KSI-SVC-ACM"] },
+    "PLAN": { "script": "deploy/New-DcDeploymentPlan.ps1", "title": "Plan the deployment and preview it with what-if", "controls": ["CM-3", "CM-4"], "ksis": ["KSI-CMT-LMC", "KSI-CMT-RVP"] },
+    "DEPLOY": { "script": "deploy/Invoke-DcDeploy.ps1", "title": "Deploy the approved plan", "controls": ["CM-3", "CM-2"], "ksis": ["KSI-CMT-LMC", "KSI-SVC-ACM"] },
+    "REACH": { "script": "deploy/Test-DcReachability.ps1", "title": "Reachability: each tab's tables answer, and how fresh they are", "controls": ["CA-7", "SI-4"], "ksis": ["KSI-MLA-EVC"] },
+    "PROBE": { "script": "Invoke-DcReplicationProbe.ps1", "title": "Replication probe: every replication link's last result, sent to the workspace", "controls": ["CA-7", "SI-4"], "ksis": ["KSI-MLA-EVC"] },
+    "RB": { "script": "deploy/Invoke-DcRollback.ps1", "title": "Rollback plan", "controls": ["CM-3", "CP-2"], "ksis": ["KSI-CMT-LMC", "KSI-RPL-ARP"] },
+    "EVIDENCE": { "script": "Invoke-DcEvidence.ps1", "title": "Record the run as hashed, chained evidence", "controls": ["CA-7", "AU-9"], "ksis": ["KSI-MLA-EVC", "KSI-MLA-OSM"] }
   },
   "tasks": { "validate": ["VALIDATE"], "preflight": ["PRE"], "plan": ["PLAN"], "deploy": ["DEPLOY"], "reachability": ["REACH"], "rollback": ["RB"], "probe": ["PROBE"] },
   "stages": {

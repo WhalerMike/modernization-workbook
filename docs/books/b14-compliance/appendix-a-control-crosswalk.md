@@ -345,7 +345,25 @@ The supply chain family is open in the workbook's recommended design: no infrast
 
 ## The record behind a closed row
 
-A row marked Closed needs a row in the compliance spine, `data/federal-compliance-compliance-spine.yml`, the record [Chapter 03](03-the-baseline-and-the-crosswalk.md#a-hand-maintained-superset-and-a-generated-slice) generates the series' closure tables from. The check `scripts/render_authorities_table.py --check` fails a pull request that marks a row Closed without one, or that names a kit step that doesn't exist or doesn't list the control. Most closed rows are recorded in the series volumes' tables. The rows below are the ones whose proof is a step in one of the workbook's own kits: the link opens the kit's requirements map, which names the step, and the step's run record is the evidence. The evidence supports the control; the assessor decides it.
+A row marked Closed needs a row in the compliance spine, `data/federal-compliance-compliance-spine.yml`, the record [Chapter 03](03-the-baseline-and-the-crosswalk.md#a-hand-maintained-superset-and-a-generated-slice) generates the series' closure tables from. The check `scripts/render_authorities_table.py --check` fails a pull request that marks a row Closed without one, or that names a kit step that doesn't exist or doesn't list the control. Most closed rows are recorded in the series volumes' tables. Each spine row is one control's trace, link by link. The table says where each link lives and what checks it; the check runs on every pull request that touches the spine, this appendix, Chapter 11 or a kit's requirements map, and in the weekly gates.
+
+| Link | Where it lives | What the check holds it to |
+|---|---|---|
+| Authority | The row's `authority`: [Source Register](../../reference/source-register.md) IDs (`drivers` is the label the tables show) | Every ID is an active register row, and SP 800-53 is one of them |
+| Requirement | The control's statement in SP 800-53; mandate lines in a kit step's `other` or `mandates` | — |
+| Control | This appendix, and the spine row | A row marked Closed here has a spine row |
+| Mechanism | The row's `mechanism` | — |
+| Indicators | The row's `ksis` | Equal to [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md)'s list for the control |
+| Evidence object | The row's `evidence`: a kit step, whose `evidence` field (where the map has one) names the files it leaves | The step exists and lists the control |
+| Evidence producer | The step's `script` | Every kit requirements map follows `data/schemas/kit-requirements.schema.json`, and every script exists |
+| Assessment procedure | The row's `objective` and `method`: the SP 800-53A objective ID from NIST's OSCAL catalog, and EXAMINE, INTERVIEW or TEST | The objective belongs to the control; the method is one of the three |
+| Finding and POA&M | The OSCAL assessment results and POA&M the drift pipeline's export writes ([Chapter 11](11-the-authorization-package.md#the-plan-of-action-and-milestones)) | NIST's OSCAL 1.2.3 schemas |
+| Authorization decision | [Chapter 11](11-the-authorization-package.md) and [Appendix I](appendix-i-closing-a-systems-authorization.md) | — |
+| Monitoring frequency | The row's `frequency`: a category in [Chapter 11's freshness table](11-the-authorization-package.md#evidence-freshness) | The category exists |
+
+: The trace from authority to monitoring, and where each link lives {.striped .hover}
+
+`python scripts/render_authorities_table.py --coverage` counts the rows that reach each link. The rows below are the ones whose proof is a step in one of the workbook's own kits: the link opens the kit's requirements map, which names the step, and the step's run record is the evidence. The evidence supports the control; the assessor decides it.
 
 <!-- authorities:b14-workbook-kits — generated from federal-compliance-compliance-spine.yml; do not hand-edit -->
 | Control | Title | Closing mechanism (function, not product) | Evidence (kit step) | Evidence slot |

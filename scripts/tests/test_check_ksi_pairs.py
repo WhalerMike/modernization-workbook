@@ -92,6 +92,13 @@ class ScanTest(unittest.TestCase):
         found = k.scan_data(self.t, "r.json", data, json.dumps(data, indent=1))
         self.assertEqual([f.text.split(":")[0] for f in found], ["a"])
 
+    def test_a_spine_row_names_one_control(self):
+        data = {"tables": {"t": {"rows": [{"control": "AC-2", "ksis": ["KSI-IAM-AAM"]},
+                                          {"control": "AC-2(3)", "ksis": ["KSI-IAM-AAM"]}]}}}
+        found = k.scan_data(self.t, "s.yml", data, json.dumps(data, indent=1))
+        self.assertEqual(len(found), 1)
+        self.assertEqual(found[0].controls, ["AC-2"])
+
 
 class MainTest(unittest.TestCase):
     def test_baseline_holds_a_mismatch_and_a_stale_entry_fails(self):

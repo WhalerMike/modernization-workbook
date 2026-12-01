@@ -259,7 +259,9 @@ class NonSiteTasks(unittest.TestCase):
                      "docs/books/b14-compliance/appendix-a-control-crosswalk.md",
                      "examples/zta-results/config/requirements.json",
                      "examples/non-person-identity/config/requirements-ch11.json",
-                     "examples/hr-lifecycle/deploy/evidence.py"):
+                     "examples/hr-lifecycle/deploy/evidence.py", "data/source-register.json",
+                     "data/schemas/kit-requirements.schema.json",
+                     "docs/books/b13-governance/appendix-a-requirements-mapping.md"):
             self.assertIn("authorities", cc.non_site_tasks(mods(path)), path)
         self.assertNotIn("authorities", cc.non_site_tasks(mods("docs/books/b02-identity/index.md")))
         self.assertNotIn("authorities", cc.non_site_tasks(mods("examples/zta-results/config/finding-families.json")))

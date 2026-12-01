@@ -23,18 +23,18 @@
     "SI-7": { "title": "Software, Firmware, and Information Integrity" }
   },
   "checks": {
-    "PH-01": { "title": "Listeners: Gitea on loopback HTTP and its SSH port only, IIS on 443, nothing on 80", "controls": ["CM-7", "SC-7"], "ksis": [] },
-    "PH-02": { "title": "Firewall: every profile on, inbound blocked by default, allow rules for the published ports", "controls": ["SC-7", "SC-7(5)", "CM-7"], "ksis": ["KSI-CNA-MAT", "KSI-CNA-RNT"] },
-    "PH-03": { "title": "TLS: the 443 certificate's key, expiry and name; TLS 1.0 and 1.1 off", "controls": ["SC-8", "SC-12"], "ksis": ["KSI-SVC-SIN", "KSI-SVC-ASM"] },
-    "PH-04": { "title": "Reverse proxy: one catch-all rule to loopback, ARR without host rewrite, request size, HSTS, WebSockets", "controls": ["CM-6", "SC-8"], "ksis": ["KSI-SVC-ACM", "KSI-SVC-SIN"] },
-    "PH-05": { "title": "IIS log: W3C on a local drive, hourly, with the fields the evidence needs", "controls": ["AU-2", "AU-12"], "ksis": ["KSI-MLA-LET"] },
-    "PH-06": { "title": "Gitea app.ini: the expected settings, secrets present but never read", "controls": ["CM-6", "AC-3"], "ksis": ["KSI-SVC-ACM", "KSI-IAM-ELP"] },
-    "PH-07": { "title": "Service identity: the gitea service's account, start mode and RUN_USER", "controls": ["AC-6", "IA-5"], "ksis": ["KSI-IAM-ELP", "KSI-IAM-SNU"] },
-    "PH-08": { "title": "Storage: no broad principal can write to the data, repository or backup folders", "controls": ["AC-3", "AC-6"], "ksis": ["KSI-IAM-ELP"] },
-    "PH-09": { "title": "Release manifest: gitea.exe and the running version are the pinned release", "controls": ["CM-2", "SI-7"], "ksis": ["KSI-SVC-ACM", "KSI-SVC-VRI"] },
-    "PH-10": { "title": "Gitea API: sign-in required, webhooks only to listed receivers, mirrors fresh, few administrators", "controls": ["AC-3", "CA-7", "SI-4"], "ksis": ["KSI-IAM-ELP", "KSI-MLA-EVC"] },
-    "PH-11": { "title": "Backup: the newest dump is inside the recovery point", "controls": ["CP-9", "CP-10"], "ksis": ["KSI-RPL-ABO"] },
-    "PH-12": { "title": "Azure Arc: the Connected Machine agent is connected", "controls": ["CM-8", "CA-7"], "ksis": ["KSI-PIY-GIV", "KSI-MLA-EVC"] },
-    "EVIDENCE": { "title": "Record the run: snapshots and results hashed and chained", "controls": ["AU-9"], "ksis": ["KSI-MLA-OSM"] }
+    "PH-01": { "script": "Test-PhInterfaces.ps1", "title": "Listeners: Gitea on loopback HTTP and its SSH port only, IIS on 443, nothing on 80", "controls": ["CM-7", "SC-7"], "ksis": [] },
+    "PH-02": { "script": "Test-PhInterfaces.ps1", "title": "Firewall: every profile on, inbound blocked by default, allow rules for the published ports", "controls": ["SC-7", "SC-7(5)", "CM-7"], "ksis": ["KSI-CNA-MAT", "KSI-CNA-RNT"] },
+    "PH-03": { "script": "Test-PhInterfaces.ps1", "title": "TLS: the 443 certificate's key, expiry and name; TLS 1.0 and 1.1 off", "controls": ["SC-8", "SC-12"], "ksis": ["KSI-SVC-SIN", "KSI-SVC-ASM"] },
+    "PH-04": { "script": "Test-PhInterfaces.ps1", "title": "Reverse proxy: one catch-all rule to loopback, ARR without host rewrite, request size, HSTS, WebSockets", "controls": ["CM-6", "SC-8"], "ksis": ["KSI-SVC-ACM", "KSI-SVC-SIN"] },
+    "PH-05": { "script": "Test-PhInterfaces.ps1", "title": "IIS log: W3C on a local drive, hourly, with the fields the evidence needs", "controls": ["AU-2", "AU-12"], "ksis": ["KSI-MLA-LET"] },
+    "PH-06": { "script": "Test-PhInterfaces.ps1", "title": "Gitea app.ini: the expected settings, secrets present but never read", "controls": ["CM-6", "AC-3"], "ksis": ["KSI-SVC-ACM", "KSI-IAM-ELP"] },
+    "PH-07": { "script": "Test-PhInterfaces.ps1", "title": "Service identity: the gitea service's account, start mode and RUN_USER", "controls": ["AC-6", "IA-5"], "ksis": ["KSI-IAM-ELP", "KSI-IAM-SNU"] },
+    "PH-08": { "script": "Test-PhInterfaces.ps1", "title": "Storage: no broad principal can write to the data, repository or backup folders", "controls": ["AC-3", "AC-6"], "ksis": ["KSI-IAM-ELP"] },
+    "PH-09": { "script": "Test-PhInterfaces.ps1", "title": "Release manifest: gitea.exe and the running version are the pinned release", "controls": ["CM-2", "SI-7"], "ksis": ["KSI-SVC-ACM", "KSI-SVC-VRI"] },
+    "PH-10": { "script": "Test-PhInterfaces.ps1", "title": "Gitea API: sign-in required, webhooks only to listed receivers, mirrors fresh, few administrators", "controls": ["AC-3", "CA-7", "SI-4"], "ksis": ["KSI-IAM-ELP", "KSI-MLA-EVC"] },
+    "PH-11": { "script": "Test-PhInterfaces.ps1", "title": "Backup: the newest dump is inside the recovery point", "controls": ["CP-9", "CP-10"], "ksis": ["KSI-RPL-ABO"] },
+    "PH-12": { "script": "Test-PhInterfaces.ps1", "title": "Azure Arc: the Connected Machine agent is connected", "controls": ["CM-8", "CA-7"], "ksis": ["KSI-PIY-GIV", "KSI-MLA-EVC"] },
+    "EVIDENCE": { "script": "Test-PhInterfaces.ps1", "title": "Record the run: snapshots and results hashed and chained", "controls": ["AU-9"], "ksis": ["KSI-MLA-OSM"] }
   }
 }
