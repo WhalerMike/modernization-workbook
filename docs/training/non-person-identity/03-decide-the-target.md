@@ -82,8 +82,8 @@ New-Item -ItemType Directory -Path $Run -Force | Out-Null
 $Run
 
 # Step 1: Evaluate Learn's tables as published
-Invoke-Pester -Path tests/NpiMatrix.Tests.ps1 -FullNameFilter '*Chapter 03*' -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/NpiMatrix.Tests.ps1 -FullNameFilter '*Chapter 03*'
 
 # Step 2: List what the task needs
 Import-Module ./powershell/NpiMatrix/NpiMatrix.psm1
@@ -149,8 +149,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/non-person-identity-code/n
 1. **Evaluate Learn's tables as published:**
 
     ```powershell
-    Invoke-Pester -Path tests/NpiMatrix.Tests.ps1 -FullNameFilter '*Chapter 03*' -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/NpiMatrix.Tests.ps1 -FullNameFilter '*Chapter 03*'
     ```
 
     Expected output:
@@ -340,13 +340,10 @@ The chapter's steps say what each command does and what to look for.
 ```powershell
 # Step 1: Grant the two application permissions
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes Application.Read.All, AppRoleAssignment.ReadWrite.All -NoWelcome
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
 $sp = Get-MgServicePrincipal -Filter "appId eq '<app-id>'"
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-foreach ($p in 'LicenseAssignment.Read.All', 'User.Read.All') {
-    $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-    New-MgServicePrincipalAppRoleAssignedTo -ServicePrincipalId $graph.Id -BodyParameter @{ principalId = $sp.Id; resourceId = $graph.Id; appRoleId = $role.Id } | Out-Null
-}
-Get-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id | ForEach-Object { $id = $_.AppRoleId; ($graph.AppRoles | Where-Object Id -eq $id).Value }
+Grant-FmwGraphPermission -ServicePrincipalId $sp.Id -Permission 'LicenseAssignment.Read.All', 'User.Read.All'
+Get-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id | Select-Object ResourceDisplayName, AppRoleId
 
 # Step 2: Write the inputs
 New-Item -ItemType Directory -Force <inputs> | Out-Null

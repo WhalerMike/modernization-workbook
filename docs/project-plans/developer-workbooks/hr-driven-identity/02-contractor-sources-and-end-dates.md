@@ -326,9 +326,8 @@ $jobTpl | Format-Table Id, FactoryTag
 $job = New-MgServicePrincipalSynchronizationJob -ServicePrincipalId $provId -BodyParameter @{ templateId = ($jobTpl | Where-Object Id -eq 'API2AAD').Id }
 $mw = Get-MgServicePrincipal -Filter "appId eq '<middleware-app-id>'"
 New-MgServicePrincipalOwnerByRef -ServicePrincipalId $provId -BodyParameter @{ '@odata.id' = "https://graph.microsoft.com/v1.0/directoryObjects/$($mw.Id)" }
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-$role = $graph.AppRoles | Where-Object { $_.Value -eq 'SynchronizationData-User.Upload.OwnedBy' -and $_.AllowedMemberTypes -contains 'Application' }
-New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $mw.Id -PrincipalId $mw.Id -ResourceId $graph.Id -AppRoleId $role.Id
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Grant-FmwGraphPermission -ServicePrincipalId $mw.Id -Permission 'SynchronizationData-User.Upload.OwnedBy'
 "https://graph.microsoft.com/v1.0/servicePrincipals/$provId/synchronization/jobs/$($job.Id)/bulkUpload"
 
 # Step 1: Set up the contractor provisioning app
@@ -391,7 +390,7 @@ rm -rf exports/ch02 out/ch02-test out/ch02-test-extract out/ch02-test-scim out/c
 
 <!-- labs:end -->
 
-1. **Set up the contractor provisioning app** as Learn's API-driven inbound provisioning procedure describes, with the attribute mappings `examples/hcm-entra` documents, and grant the middleware's identity `SynchronizationData-User.Upload.OwnedBy` on that app only.[^hw02-bulk] In PowerShell 7, as an Application Administrator and Privileged Role Administrator, the commands add the gallery app *API-driven provisioning to Microsoft Entra ID*, create its provisioning job from the app's own synchronization template (the `API2AAD` template whose job ID Learn's `bulkUpload` examples show), make the middleware's service principal an owner of the provisioning app (the `OwnedBy` permission reaches only apps it owns), grant it the permission, and print the **Provisioning API Endpoint** that step 2 uses:[^hw02-setup]
+1. **Set up the contractor provisioning app** as Learn's API-driven inbound provisioning procedure describes, with the attribute mappings `examples/hcm-entra` documents, and grant the middleware's identity `SynchronizationData-User.Upload.OwnedBy` on that app only.[^hw02-bulk] In PowerShell 7, as an Application Administrator and Privileged Role Administrator, the commands add the gallery app *API-driven provisioning to Microsoft Entra ID*, create its provisioning job from the app's own synchronization template (the `API2AAD` template whose job ID Learn's `bulkUpload` examples show), make the middleware's service principal an owner of the provisioning app (the `OwnedBy` permission reaches only apps it owns), grant it the permission with [`Grant-FmwGraphPermission`](../../../reference/commands.md#kit-lab-tools) from the lab tools beside the kit, and print the **Provisioning API Endpoint** that step 2 uses:[^hw02-setup]
 
    ```powershell
    Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'Synchronization.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All', 'Directory.Read.All' -NoWelcome
@@ -404,9 +403,8 @@ rm -rf exports/ch02 out/ch02-test out/ch02-test-extract out/ch02-test-scim out/c
    $job = New-MgServicePrincipalSynchronizationJob -ServicePrincipalId $provId -BodyParameter @{ templateId = ($jobTpl | Where-Object Id -eq 'API2AAD').Id }
    $mw = Get-MgServicePrincipal -Filter "appId eq '<middleware-app-id>'"
    New-MgServicePrincipalOwnerByRef -ServicePrincipalId $provId -BodyParameter @{ '@odata.id' = "https://graph.microsoft.com/v1.0/directoryObjects/$($mw.Id)" }
-   $graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-   $role = $graph.AppRoles | Where-Object { $_.Value -eq 'SynchronizationData-User.Upload.OwnedBy' -and $_.AllowedMemberTypes -contains 'Application' }
-   New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $mw.Id -PrincipalId $mw.Id -ResourceId $graph.Id -AppRoleId $role.Id
+   Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+   Grant-FmwGraphPermission -ServicePrincipalId $mw.Id -Permission 'SynchronizationData-User.Upload.OwnedBy'
    "https://graph.microsoft.com/v1.0/servicePrincipals/$provId/synchronization/jobs/$($job.Id)/bulkUpload"
    ```
 

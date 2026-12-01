@@ -236,14 +236,8 @@ In PowerShell 7:
 ```powershell
 # Step 1: Register the reader app
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=hrlc-ch05-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-$app = New-MgApplication -DisplayName 'hrlc-ch05-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-$sp = New-MgServicePrincipal -AppId $app.AppId
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-foreach ($p in 'Policy.Read.All', 'Policy.Read.AuthenticationMethod', 'PublicKeyInfrastructure.Read.All') {
-    $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-    New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-}
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+New-FmwLabApp -Name 'hrlc-ch05-reader' -Permission 'Policy.Read.All', 'Policy.Read.AuthenticationMethod', 'PublicKeyInfrastructure.Read.All' | Format-List
 ```
 
 In a POSIX shell (Git Bash on Windows):

@@ -318,16 +318,8 @@ $ws = (Get-AzResource -ResourceId '<workspace-resource-id>').Properties.customer
 
 # Step 2: Register the reader app
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=pa-lab-emergency-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-$app = New-MgApplication -DisplayName 'pa-lab-emergency-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-$sp = New-MgServicePrincipal -AppId $app.AppId
-Start-Sleep -Seconds 15
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-foreach ($p in 'GroupMember.ReadBasic.All', 'Policy.Read.All', 'RoleAssignmentSchedule.Read.Directory', 'User.Read.All', 'User.ReadBasic.All', 'UserAuthenticationMethod.Read.All') {
-    $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-    New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id | Format-Table AppRoleId, ResourceDisplayName
-}
-[pscustomobject]@{ AppId = $app.AppId; Thumbprint = $cert.Thumbprint; ServicePrincipalId = $sp.Id } | Format-List
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+New-FmwLabApp -Name 'pa-lab-emergency-reader' -Permission 'GroupMember.ReadBasic.All', 'Policy.Read.All', 'RoleAssignmentSchedule.Read.Directory', 'User.Read.All', 'User.ReadBasic.All', 'UserAuthenticationMethod.Read.All' | Format-List
 
 # Step 3: Run the check
 $ea = Get-Content tests/fixtures/inputs/emergency-access.json -Raw | ConvertFrom-Json

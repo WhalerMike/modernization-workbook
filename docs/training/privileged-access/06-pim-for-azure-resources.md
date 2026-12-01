@@ -96,8 +96,8 @@ New-Item -ItemType Directory -Path $Run -Force | Out-Null
 $Run
 
 # Step 1: Replay Microsoft's examples
-Invoke-Pester -Path tests/AzurePim.Tests.ps1 -FullNameFilter "*Microsoft's examples*" -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/AzurePim.Tests.ps1 -FullNameFilter "*Microsoft's examples*"
 
 # Step 2: List the roles each task needs
 Import-Module ./powershell/PaAzurePim/PaAzurePim.psm1
@@ -164,8 +164,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/privileged-access-code/pri
 1. **Replay Microsoft's examples:**
 
     ```powershell
-    Invoke-Pester -Path tests/AzurePim.Tests.ps1 -FullNameFilter "*Microsoft's examples*" -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/AzurePim.Tests.ps1 -FullNameFilter "*Microsoft's examples*"
     ```
 
     Expected output:
@@ -323,14 +323,13 @@ The chapter's steps say what each command does and what to look for.
 ```powershell
 # Step 1: Prepare the identity
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All' -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=pa-lab-azure-pim' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-$app = New-MgApplication -DisplayName 'pa-lab-azure-pim' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-$sp = New-MgServicePrincipal -AppId $app.AppId
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+$lab = New-FmwLabApp -Name 'pa-lab-azure-pim'
 Connect-AzAccount -Environment AzureCloud -Tenant <tenant-id>
 foreach ($scope in '/providers/Microsoft.Management/managementGroups/<test-mg-id>', '/subscriptions/<test-subscription-id>', '/subscriptions/<test-subscription-id>/resourceGroups/<test-rg>') {
-    New-AzRoleAssignment -ObjectId $sp.Id -ObjectType ServicePrincipal -RoleDefinitionName Reader -Scope $scope | Format-Table Scope, RoleDefinitionName
+    New-AzRoleAssignment -ObjectId $lab.ServicePrincipalId -ObjectType ServicePrincipal -RoleDefinitionName Reader -Scope $scope | Format-Table Scope, RoleDefinitionName
 }
-[pscustomobject]@{ AppId = $app.AppId; AppObjectId = $sp.Id; Thumbprint = $cert.Thumbprint } | Format-List
+$lab | Format-List
 
 # Step 2: Write the desired state
 $d = Get-Content tests/fixtures/ch06/desired.json -Raw | ConvertFrom-Json

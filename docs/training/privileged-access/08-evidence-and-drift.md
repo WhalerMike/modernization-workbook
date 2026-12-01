@@ -91,8 +91,8 @@ New-Item -ItemType Directory -Path $Run -Force | Out-Null
 $Run
 
 # Step 1: Run Learn's queries over the fixture
-Invoke-Pester -Path tests/EvidenceDrift.Tests.ps1 -FullNameFilter '*as published*' -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/EvidenceDrift.Tests.ps1 -FullNameFilter '*as published*'
 
 # Step 2: List the permissions the run needs
 Import-Module ./powershell/PaEvidence/PaEvidence.psm1
@@ -198,8 +198,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/privileged-access-code/pri
 1. **Run Learn's queries over the fixture:**
 
     ```powershell
-    Invoke-Pester -Path tests/EvidenceDrift.Tests.ps1 -FullNameFilter '*as published*' -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/EvidenceDrift.Tests.ps1 -FullNameFilter '*as published*'
     ```
 
     Expected output:
@@ -499,18 +499,11 @@ In PowerShell 7:
 ```powershell
 # Step 1: Register the reader app
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=pa-lab-evidence-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-$app = New-MgApplication -DisplayName 'pa-lab-evidence-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-$sp = New-MgServicePrincipal -AppId $app.AppId
-Start-Sleep -Seconds 15
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-foreach ($p in 'AuditLog.Read.All', 'GroupMember.ReadBasic.All', 'Policy.Read.All', 'RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagement.Read.Directory', 'User.Read.All', 'User.ReadBasic.All', 'UserAuthenticationMethod.Read.All') {
-    $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-    New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id | Format-Table AppRoleId, ResourceDisplayName
-}
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+$lab = New-FmwLabApp -Name 'pa-lab-evidence-reader' -Permission 'AuditLog.Read.All', 'GroupMember.ReadBasic.All', 'Policy.Read.All', 'RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagement.Read.Directory', 'User.Read.All', 'User.ReadBasic.All', 'UserAuthenticationMethod.Read.All'
 Connect-AzAccount -Environment AzureCloud -Tenant <tenant-id>
-New-AzRoleAssignment -ObjectId $sp.Id -ObjectType ServicePrincipal -RoleDefinitionName Reader -Scope /subscriptions/<test-subscription-id> | Format-Table Scope, RoleDefinitionName
-[pscustomobject]@{ AppId = $app.AppId; Thumbprint = $cert.Thumbprint; ServicePrincipalId = $sp.Id } | Format-List
+New-AzRoleAssignment -ObjectId $lab.ServicePrincipalId -ObjectType ServicePrincipal -RoleDefinitionName Reader -Scope /subscriptions/<test-subscription-id> | Format-Table Scope, RoleDefinitionName
+$lab | Format-List
 
 # Step 2: Make one activation to see
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'RoleEligibilitySchedule.ReadWrite.Directory', 'RoleAssignmentSchedule.ReadWrite.Directory' -NoWelcome

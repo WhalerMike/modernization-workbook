@@ -98,8 +98,8 @@ $Run
 Get-ChildItem $Run -Name
 
 # Step 2: Run Learn's procedures against the stand-ins
-Invoke-Pester -Path tests/KerberosIslandSamples.Tests.ps1 -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/KerberosIslandSamples.Tests.ps1
 
 # Step 3: List what each task runs
 Import-Module ./powershell/NpiKerberosIsland/NpiKerberosIsland.psm1
@@ -188,8 +188,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/non-person-identity-code/n
 2. **Run Learn's procedures against the stand-ins:**
 
     ```powershell
-    Invoke-Pester -Path tests/KerberosIslandSamples.Tests.ps1 -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/KerberosIslandSamples.Tests.ps1
     ```
 
     Expected output:

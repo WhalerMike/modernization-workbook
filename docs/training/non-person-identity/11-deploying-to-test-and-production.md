@@ -127,7 +127,8 @@ $sha = (Get-FileHash "$Run\test-rollback\rollback-plan.json" -Algorithm SHA256).
 Get-ChildItem "$Run\evidence" -Filter *.json | ForEach-Object { $r = Get-Content $_.FullName -Raw | ConvertFrom-Json; '{0}: {1}; KSIs {2}' -f $_.Name, $r.result, ($r.ksis -join ', ') }
 
 # Step 11: Run the deploy scripts' tests
-Invoke-Pester -Path deploy/tests -Output None -PassThru | Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path deploy/tests
 
 # After the steps
 Get-ChildItem C:\FMWLabs\results\non-person-identity-11-deploying-to-test-and-production\lab1 -Name
@@ -441,7 +442,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/non-person-identity-code/n
 11. **Run the deploy scripts' tests:**
 
     ```powershell
-    Invoke-Pester -Path deploy/tests -Output None -PassThru | Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path deploy/tests
     ```
 
     Expected output:

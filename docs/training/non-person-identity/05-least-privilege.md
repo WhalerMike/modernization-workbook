@@ -92,8 +92,8 @@ $Run
 ./Invoke-NpiInventory.ps1 -Cloud gcc -FixturePath tests/fixtures/estate.json -OutputPath "$Run\inventory"
 
 # Step 1: Run Learn's script against the stand-ins
-Invoke-Pester -Path tests/NpiLeastPrivilegeSamples.Tests.ps1 -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/NpiLeastPrivilegeSamples.Tests.ps1
 
 # Step 2: List what each task needs
 Import-Module ./powershell/NpiLeastPrivilege/NpiLeastPrivilege.psm1
@@ -176,8 +176,8 @@ Written to C:\FMWLabs\results\non-person-identity-05-least-privilege\lab1\<run>\
 1. **Run Learn's script against the stand-ins:**
 
     ```powershell
-    Invoke-Pester -Path tests/NpiLeastPrivilegeSamples.Tests.ps1 -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/NpiLeastPrivilegeSamples.Tests.ps1
     ```
 
     Expected output:

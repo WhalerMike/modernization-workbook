@@ -92,8 +92,8 @@ New-Item -ItemType Directory -Path $Run -Force | Out-Null
 $Run
 
 # Step 1: Run Microsoft's rule over the fixture
-Invoke-Pester -Path tests/NpiDrift.Tests.ps1 -FullNameFilter '*as published*' -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/NpiDrift.Tests.ps1 -FullNameFilter '*as published*'
 
 # Step 2: List what the run needs
 Import-Module ./powershell/NpiDrift/NpiDrift.psm1
@@ -192,8 +192,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/non-person-identity-code/n
 1. **Run Microsoft's rule over the fixture:**
 
     ```powershell
-    Invoke-Pester -Path tests/NpiDrift.Tests.ps1 -FullNameFilter '*as published*' -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/NpiDrift.Tests.ps1 -FullNameFilter '*as published*'
     ```
 
     Expected output:

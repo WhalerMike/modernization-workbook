@@ -86,8 +86,8 @@ New-Item -ItemType Directory -Path $Run -Force | Out-Null
 $Run
 
 # Step 1: Run Learn's samples against the stand-ins
-Invoke-Pester -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 01*' -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 01*'
 
 # Step 2: List the permissions the inventory needs
 Import-Module ./powershell/PrivilegedAccess/PrivilegedAccess.psm1
@@ -148,8 +148,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/privileged-access-code/pri
 1. **Run Learn's samples against the stand-ins:**
 
     ```powershell
-    Invoke-Pester -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 01*' -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 01*'
     ```
 
     Expected output:
@@ -277,21 +277,16 @@ The chapter's steps say what each command does and what to look for.
 ```powershell
 # Step 1: Register the app in the tenant's own cloud
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=pa-lab-inventory-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-$app = New-MgApplication -DisplayName 'pa-lab-inventory-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-$sp = New-MgServicePrincipal -AppId $app.AppId
-[pscustomobject]@{ AppId = $app.AppId; Thumbprint = $cert.Thumbprint; ServicePrincipalId = $sp.Id } | Format-List
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+$lab = New-FmwLabApp -Name 'pa-lab-inventory-reader'
+$lab | Format-List
 
 # Step 2: Grant the five application permissions
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-foreach ($p in 'GroupMember.ReadBasic.All', 'RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagement.Read.Directory', 'User.ReadBasic.All') {
-    $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-    New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id | Format-Table AppRoleId, ResourceDisplayName
-}
+Grant-FmwGraphPermission -ServicePrincipalId $lab.ServicePrincipalId -Permission 'GroupMember.ReadBasic.All', 'RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagement.Read.Directory', 'User.ReadBasic.All'
 
 # Step 3: Grant Reader
 Connect-AzAccount -Environment AzureCloud -Tenant <tenant-id>
-New-AzRoleAssignment -ObjectId $sp.Id -ObjectType ServicePrincipal -RoleDefinitionName Reader -Scope /subscriptions/<test-subscription-id>
+New-AzRoleAssignment -ObjectId $lab.ServicePrincipalId -ObjectType ServicePrincipal -RoleDefinitionName Reader -Scope /subscriptions/<test-subscription-id>
 
 # Step 4: Sign in and run
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -ClientId <app-id> -CertificateThumbprint <thumbprint>

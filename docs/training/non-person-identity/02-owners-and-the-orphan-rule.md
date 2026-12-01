@@ -87,8 +87,8 @@ $Run
 ./Invoke-NpiInventory.ps1 -Cloud gcc -FixturePath tests/fixtures/estate.json -OutputPath "$Run\inventory"
 
 # Step 2: Send Learn's samples to the fake
-Invoke-Pester -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 02*' -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 02*'
 
 # Step 3: List what each task needs
 Import-Module ./powershell/NpiOwnership/NpiOwnership.psm1
@@ -170,8 +170,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/non-person-identity-code/n
 2. **Send Learn's samples to the fake:**
 
     ```powershell
-    Invoke-Pester -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 02*' -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 02*'
     ```
 
     Expected output:

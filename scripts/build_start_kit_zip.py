@@ -68,6 +68,7 @@ BUNDLES = {
     "attribute-driven-migration-code": (
         "hcm-entra", "ms-automation", "validation-kit", "dynamic-rules", "lifecycle-extensions",
         "group-policy-as-code", "machine-configuration", "ansible", "drift-pipeline", "ad-retirement-evidence",
+        "lab-tools",
         "third_party/csv2scim", "third_party/msgraph-snippets-python",
         "third_party/lifecycle-workflows-logic-app",
         "third_party/mggraph-intune-samples", "third_party/guest-configuration-samples",
@@ -75,17 +76,17 @@ BUNDLES = {
         "third_party/azure-login-oidc-sample",
     ),
     # The other developer workbooks and the Microsoft Automation learning path: each workbook's
-    # kits, the shared drift pipeline and validation kit its chapters use, and the Microsoft
-    # pages and samples those kits read from third_party/.
+    # kits, the shared drift pipeline and validation kit its chapters use, the lab tools its labs
+    # import (examples/lab-tools), and the Microsoft pages and samples those kits read from third_party/.
     "ticket-to-machine-code": ("servicenow-sailpoint",),
     "hr-driven-identity-code": (
         "hr-lifecycle", "hcm-entra", "lifecycle-extensions", "dynamic-rules", "drift-pipeline",
-        "validation-kit", "third_party/csv2scim",
+        "validation-kit", "lab-tools", "third_party/csv2scim",
         "third_party/lifecycle-workflows-logic-app", "third_party/azure-login-action",
         "third_party/azure-login-oidc-sample",
     ),
     "privileged-access-code": (
-        "privileged-access", "drift-pipeline", "validation-kit", "third_party/azure-pim-rest-examples",
+        "privileged-access", "drift-pipeline", "validation-kit", "lab-tools", "third_party/azure-pim-rest-examples",
         "third_party/conditional-access-template-page", "third_party/entra-emergency-access-page",
         "third_party/entra-pim-audit-page", "third_party/entra-role-assignments-page",
         "third_party/graph-access-reviews-roles-tutorial", "third_party/graph-pim-for-groups-pages",
@@ -93,7 +94,7 @@ BUNDLES = {
         "third_party/azure-login-oidc-sample",
     ),
     "non-person-identity-code": (
-        "non-person-identity", "drift-pipeline", "validation-kit", "third_party/az-keyvault-certificate-help",
+        "non-person-identity", "drift-pipeline", "validation-kit", "lab-tools", "third_party/az-keyvault-certificate-help",
         "third_party/entra-agent-id-pages", "third_party/entra-app-credentials-export-page",
         "third_party/entra-app-management-policies-page", "third_party/entra-review-app-permissions-page",
         "third_party/entra-service-account-choice-pages", "third_party/entra-service-account-pages",
@@ -111,7 +112,7 @@ BUNDLES = {
     # folder, because check_catalog.py reads its vocabulary from finding_contract.py there.
     "ticket-to-machine-task-catalog": ("ttm-task-catalog", "servicenow-sailpoint/clients/python"),
     # The provider notices kit, with the finding contract its router mirrors (a test reads it).
-    "provider-notices-code": ("provider-notices", "servicenow-sailpoint/clients/python"),
+    "provider-notices-code": ("provider-notices", "servicenow-sailpoint/clients/python", "lab-tools"),
     # The Global Secure Access kit (Building Global Secure Access).
     "global-secure-access-code": ("global-secure-access",),
     # The Azure security kit behind Building Azure Security.

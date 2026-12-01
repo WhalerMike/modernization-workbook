@@ -92,8 +92,8 @@ New-Item -ItemType Directory -Path $Run -Force | Out-Null
 $Run
 
 # Step 1: Check Learn's sample and page as published
-Invoke-Pester -Path tests/NpiWorkloadCa.Tests.ps1 -FullNameFilter '*(Learn), run as published*' -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/NpiWorkloadCa.Tests.ps1 -FullNameFilter '*(Learn), run as published*'
 
 # Step 2: List what each task needs
 Import-Module ./powershell/NpiWorkloadCa/NpiWorkloadCa.psm1
@@ -187,8 +187,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/non-person-identity-code/n
 1. **Check Learn's sample and page as published:**
 
     ```powershell
-    Invoke-Pester -Path tests/NpiWorkloadCa.Tests.ps1 -FullNameFilter '*(Learn), run as published*' -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/NpiWorkloadCa.Tests.ps1 -FullNameFilter '*(Learn), run as published*'
     ```
 
     Expected output:
@@ -442,17 +442,10 @@ $s | ConvertTo-Json -Depth 10 | Set-Content my-scope.json
 
 # Step 2: Register the reading app
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes Application.ReadWrite.All, AppRoleAssignment.ReadWrite.All -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=<reading-app-name>' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -KeyLength 2048 -KeyAlgorithm RSA -HashAlgorithm SHA256 -NotAfter (Get-Date).AddDays(90)
-$app = New-MgApplication -BodyParameter @{ displayName = '<reading-app-name>'; signInAudience = 'AzureADMyOrg' }
-Update-MgApplication -ApplicationId $app.Id -BodyParameter @{ keyCredentials = @(@{ type = 'AsymmetricX509Cert'; usage = 'Verify'; key = [Convert]::ToBase64String($cert.RawData); displayName = 'CN=<reading-app-name>' }) }
-$sp = New-MgServicePrincipal -BodyParameter @{ appId = $app.AppId }
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-foreach ($p in 'Application.Read.All', 'Policy.Read.All') {
-    $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-    New-MgServicePrincipalAppRoleAssignedTo -ServicePrincipalId $graph.Id -BodyParameter @{ principalId = $sp.Id; resourceId = $graph.Id; appRoleId = $role.Id } | Out-Null
-}
-[pscustomobject]@{ AppId = $app.AppId; Thumbprint = $cert.Thumbprint }
-Get-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id | ForEach-Object { $id = $_.AppRoleId; ($graph.AppRoles | Where-Object Id -eq $id).Value }
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+$lab = New-FmwLabApp -Name '<reading-app-name>' -ValidDays 90
+Grant-FmwGraphPermission -ServicePrincipalId $lab.ServicePrincipalId -Permission 'Application.Read.All', 'Policy.Read.All'
+$lab | Format-List
 
 # Step 3: Plan, sending nothing
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -ClientId <app-id> -CertificateThumbprint <thumbprint>

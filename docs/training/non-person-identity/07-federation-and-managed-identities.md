@@ -89,8 +89,8 @@ New-Item -ItemType Directory -Path $Run -Force | Out-Null
 $Run
 
 # Step 1: Send Microsoft's samples to the fakes
-Invoke-Pester -Path tests/NpiFederationSamples.Tests.ps1 -Output None -PassThru |
-    Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path tests/NpiFederationSamples.Tests.ps1
 
 # Step 2: List what each task needs
 Import-Module ./powershell/NpiFederation/NpiFederation.psm1
@@ -158,8 +158,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/non-person-identity-code/n
 1. **Send Microsoft's samples to the fakes:**
 
     ```powershell
-    Invoke-Pester -Path tests/NpiFederationSamples.Tests.ps1 -Output None -PassThru |
-        Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path tests/NpiFederationSamples.Tests.ps1
     ```
 
     Expected output:

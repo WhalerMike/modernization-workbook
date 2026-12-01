@@ -364,14 +364,11 @@ $job = Invoke-MgGraphRequest -Method POST -Uri "/v1.0/servicePrincipals/$spId/sy
 
 # Step 3: Grant the least privilege to the sender
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All', 'Directory.Read.All' -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=lab-hcm-entra-sender' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-$app = New-MgApplication -DisplayName 'lab-hcm-entra-sender' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-$sp = New-MgServicePrincipal -AppId $app.AppId
-New-MgServicePrincipalOwnerByRef -ServicePrincipalId <provisioning-app-object-id> -OdataId "https://graph.microsoft.com/v1.0/directoryObjects/$($sp.Id)"
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-$role = $graph.AppRoles | Where-Object { $_.Value -eq 'SynchronizationData-User.Upload.OwnedBy' -and $_.AllowedMemberTypes -contains 'Application' }
-New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-"sender client ID: $($app.AppId)  certificate thumbprint: $($cert.Thumbprint)"
+Import-Module ./lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+$lab = New-FmwLabApp -Name 'lab-hcm-entra-sender'
+New-MgServicePrincipalOwnerByRef -ServicePrincipalId <provisioning-app-object-id> -OdataId "https://graph.microsoft.com/v1.0/directoryObjects/$($lab.ServicePrincipalId)"
+Grant-FmwGraphPermission -ServicePrincipalId $lab.ServicePrincipalId -Permission 'SynchronizationData-User.Upload.OwnedBy'
+"sender client ID: $($lab.AppId)  certificate thumbprint: $($lab.Thumbprint)"
 
 # Step 4: Start the job and set its safety nets
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Synchronization.ReadWrite.All' -NoWelcome

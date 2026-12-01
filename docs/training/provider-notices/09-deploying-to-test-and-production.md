@@ -125,7 +125,8 @@ Import-Csv "$Run\deploy-test\evidence\records.csv" | Format-Table sequence, task
 try { ./deploy/Invoke-PnRollback.ps1 -SettingsPath deploy/tests/fixtures/settings.production.json -OutputPath "$Run\deploy-prod\rollback" -AsOf 2026-11-16T12:00:00Z -Apply -ApprovedSha256 ('0' * 64) } catch { $_.Exception.Message }
 
 # Step 11: Run the deploy scripts' tests
-Invoke-Pester -Path deploy/tests -Output None -PassThru | Select-Object PassedCount, FailedCount, NotRunCount
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Invoke-FmwLabTest -Path deploy/tests
 
 # After the steps
 Get-ChildItem C:\FMWLabs\results\provider-notices-09-deploying-to-test-and-production\lab1 -Name
@@ -371,7 +372,8 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/provider-notices-code/prov
 11. **Run the deploy scripts' tests:**
 
     ```powershell
-    Invoke-Pester -Path deploy/tests -Output None -PassThru | Select-Object PassedCount, FailedCount, NotRunCount
+    Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+    Invoke-FmwLabTest -Path deploy/tests
     ```
 
     Expected output:

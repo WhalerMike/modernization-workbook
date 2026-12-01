@@ -380,22 +380,9 @@ The chapter's steps say what each command does and what to look for.
 ```powershell
 # Step 1: Register two apps
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-$apps = [ordered]@{
-    'pa-lab-access-reviews-reader' = @('AccessReview.Read.All')
-    'pa-lab-access-reviews-applier' = @('AccessReview.ReadWrite.All')
-}
-foreach ($name in $apps.Keys) {
-    $cert = New-SelfSignedCertificate -Subject "CN=$name" -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-    $app = New-MgApplication -DisplayName $name -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-    $sp = New-MgServicePrincipal -AppId $app.AppId
-    Start-Sleep -Seconds 15
-    foreach ($p in $apps[$name]) {
-        $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-        $null = New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-    }
-    [pscustomobject]@{ App = $name; AppId = $app.AppId; Thumbprint = $cert.Thumbprint; Permissions = $apps[$name] -join ', ' } | Format-List
-}
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+New-FmwLabApp -Name 'pa-lab-access-reviews-reader' -Permission 'AccessReview.Read.All' | Format-List
+New-FmwLabApp -Name 'pa-lab-access-reviews-applier' -Permission 'AccessReview.ReadWrite.All' | Format-List
 
 # Step 1: Register two apps
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Group.ReadWrite.All', 'GroupMember.ReadWrite.All' -NoWelcome

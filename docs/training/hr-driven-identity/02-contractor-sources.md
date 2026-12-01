@@ -355,9 +355,8 @@ $jobTpl | Format-Table Id, FactoryTag
 $job = New-MgServicePrincipalSynchronizationJob -ServicePrincipalId $provId -BodyParameter @{ templateId = ($jobTpl | Where-Object Id -eq 'API2AAD').Id }
 $mw = Get-MgServicePrincipal -Filter "appId eq '<middleware-app-id>'"
 New-MgServicePrincipalOwnerByRef -ServicePrincipalId $provId -BodyParameter @{ '@odata.id' = "https://graph.microsoft.com/v1.0/directoryObjects/$($mw.Id)" }
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-$role = $graph.AppRoles | Where-Object { $_.Value -eq 'SynchronizationData-User.Upload.OwnedBy' -and $_.AllowedMemberTypes -contains 'Application' }
-New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $mw.Id -PrincipalId $mw.Id -ResourceId $graph.Id -AppRoleId $role.Id
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Grant-FmwGraphPermission -ServicePrincipalId $mw.Id -Permission 'SynchronizationData-User.Upload.OwnedBy'
 "https://graph.microsoft.com/v1.0/servicePrincipals/$provId/synchronization/jobs/$($job.Id)/bulkUpload"
 
 # Step 1: Set up the contractor provisioning app
