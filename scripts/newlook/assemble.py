@@ -23,12 +23,15 @@ This script writes the site to publish (--out):
 
 Then it checks every address in the baseline (--baseline, data/site-addresses.txt:
 every file the site served when the list was last refreshed) against the site
-to publish, and exits 1 if one no longer resolves. Two kinds of baseline address
+to publish, and exits 1 if one no longer resolves. Three kinds of baseline address
 may go, and the report lists them:
 
 - pieces of the search index (pagefind/ below its top folder): their names are
   hashes of the content, so each build replaces them, and the index answers at
   the same pagefind/pagefind.js;
+- Quarto's hashed style files (site_libs/.../bootstrap-<hash>.min.css and the
+  like): a style change renames them, and every page links the new name. One
+  goes only if the site has the same file under a new hash;
 - files under classic/ and new-look/ that aren't pages (styles, scripts, data
   files and search index the old layouts' pages loaded): those pages now forward,
   so nothing loads them.
@@ -61,6 +64,8 @@ SITE_URL = "https://whalermike.github.io/modernization-workbook/"
 FORWARDED = ("new-look", "classic")
 PAGEFIND = "pagefind/"
 HASHED_META = re.compile(r"pagefind\.[^/]+_[0-9a-f]+\.pf_meta")
+# Quarto names some site_libs files after a hash of their content (bootstrap-<32 hex>.min.css).
+HASHED_LIB = re.compile(r"(?:^|.*/)site_libs/(.+)-[0-9a-f]{32}(\.[a-z.]+)")
 FORWARD = re.compile(r'http-equiv="refresh" content="0; url=([^"]+)"')
 STUB_MARK = "<!-- assemble.py: forwards to the site root -->"
 STUB = """<!DOCTYPE html>
@@ -76,7 +81,8 @@ STUB = """<!DOCTYPE html>
 BASELINE_HEAD = """# Every address the site serves, one site path a line (scripts/newlook/assemble.py).
 # The deploy fails if one of them no longer resolves. Refresh it on purpose only:
 # python scripts/newlook/assemble.py ... --write-baseline, or copy site-addresses.txt
-# from a deploy's url-diff artifact. Search index pieces (pagefind/*/) aren't listed.
+# from a deploy's url-diff artifact. Search index pieces (pagefind/*/) and Quarto's
+# hashed site_libs files aren't listed.
 """
 
 
@@ -100,9 +106,15 @@ def index_piece(rel: str) -> bool:
     return "/" in rest or HASHED_META.fullmatch(rest) is not None
 
 
+def hashed_lib(rel: str) -> str | None:
+    """For a Quarto site_libs file named after its content hash, the name without the hash; else None."""
+    m = HASHED_LIB.fullmatch(rel)
+    return rel[:m.start(1)] + m.group(1) + m.group(2) if m else None
+
+
 def listed(rel: str) -> bool:
     """Whether an address goes in the baseline."""
-    return not index_piece(rel)
+    return not index_piece(rel) and hashed_lib(rel) is None
 
 
 def stub(page: str, target: str, title: str = "") -> str:
@@ -164,7 +176,10 @@ def check(baseline: list[str], out: Path) -> dict:
     missing = [u for u in baseline if u not in after]
     index_replaced = [u for u in missing if index_piece(u)]
     support_dropped = [u for u in missing if forwarded(u) and not u.endswith(".html") and not index_piece(u)]
-    lost = [u for u in missing if u not in set(index_replaced) | set(support_dropped)]
+    # A hashed style file may go when the site has the same file under a new hash.
+    renamed = {hashed_lib(u) for u in after} - {None}
+    lib_replaced = [u for u in missing if u not in support_dropped and hashed_lib(u) in renamed]
+    lost = [u for u in missing if u not in set(index_replaced) | set(support_dropped) | set(lib_replaced)]
     # Forwarding pages (ours, and scripts/write_redirects.py's) must land on a file the site has.
     dangling = []
     for rel in sorted(after):
@@ -191,7 +206,8 @@ def check(baseline: list[str], out: Path) -> dict:
         lost += [PAGEFIND + "pagefind.js (the search index)"]
     new = sorted(u for u in after - set(baseline) if listed(u) and not forwarded(u))
     return {"baseline": len(baseline), "after": len(after), "lost": lost, "dangling": dangling,
-            "index_replaced": index_replaced, "support_dropped": support_dropped, "new": new,
+            "index_replaced": index_replaced, "lib_replaced": lib_replaced, "support_dropped": support_dropped,
+            "new": new,
             "ok": not lost and not dangling}
 
 
@@ -220,6 +236,7 @@ def report(result: dict, d: dict, total: int, baseline_name: str) -> str:
     lines += block("Forwarding pages whose target is missing (must be none)", d["dangling"])
     lines += block("Files in both builds (the site's copy kept)", result["in_both"], 50)
     lines += block("Search index pieces replaced by the new index (pagefind/, hashed names)", d["index_replaced"], 10)
+    lines += block("Hashed style files replaced under a new hash (site_libs/)", d["lib_replaced"], 10)
     lines += block("Files under classic/ and new-look/ that aren't pages, no longer served (their pages forward)",
                    d["support_dropped"], 20)
     lines += block("New addresses (not in the baseline)", d["new"], 50)

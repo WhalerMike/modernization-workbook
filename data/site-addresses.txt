@@ -1,7 +1,8 @@
 # Every address the site serves, one site path a line (scripts/newlook/assemble.py).
 # The deploy fails if one of them no longer resolves. Refresh it on purpose only:
 # python scripts/newlook/assemble.py ... --write-baseline, or copy site-addresses.txt
-# from a deploy's url-diff artifact. Search index pieces (pagefind/*/) aren't listed.
+# from a deploy's url-diff artifact. Search index pieces (pagefind/*/) and Quarto's
+# hashed site_libs files aren't listed.
 404.docx
 404.html
 classic/404.html
@@ -1711,7 +1712,6 @@ classic/presentations/ttm-servicenow-sailpoint-implementation-part-2/TTM_Service
 classic/presentations/ttm-story-one-drift-case/TTM_Story_One_Drift_Case_Narrated_sources.json
 classic/presentations/xdr-story-one-office-macro/XDR_Story_One_Office_Macro_Narrated_sources.json
 classic/search.json
-classic/site_libs/bootstrap/bootstrap-4fd98c00bff9c14c928ceeb310369137.min.css
 classic/site_libs/bootstrap/bootstrap-icons.css
 classic/site_libs/bootstrap/bootstrap-icons.woff
 classic/site_libs/bootstrap/bootstrap.min.js
@@ -1721,7 +1721,6 @@ classic/site_libs/quarto-contrib/glightbox/glightbox.min.js
 classic/site_libs/quarto-contrib/glightbox/lightbox.css
 classic/site_libs/quarto-html/anchor.min.js
 classic/site_libs/quarto-html/popper.min.js
-classic/site_libs/quarto-html/quarto-syntax-highlighting-2d1c10ae43df009d8f07fbbd50031dc5.css
 classic/site_libs/quarto-html/quarto.js
 classic/site_libs/quarto-html/scrollable-regions/scrollable-regions.js
 classic/site_libs/quarto-html/tabsets/tabsets.js
@@ -7902,7 +7901,6 @@ presentations/xdr-story-one-office-macro/XDR_Story_One_Office_Macro_Narrated.vtt
 presentations/xdr-story-one-office-macro/XDR_Story_One_Office_Macro_Narrated_sources.json
 robots.txt
 search.json
-site_libs/bootstrap/bootstrap-4fd98c00bff9c14c928ceeb310369137.min.css
 site_libs/bootstrap/bootstrap-icons.css
 site_libs/bootstrap/bootstrap-icons.woff
 site_libs/bootstrap/bootstrap.min.js
@@ -7912,7 +7910,6 @@ site_libs/quarto-contrib/glightbox/glightbox.min.js
 site_libs/quarto-contrib/glightbox/lightbox.css
 site_libs/quarto-html/anchor.min.js
 site_libs/quarto-html/popper.min.js
-site_libs/quarto-html/quarto-syntax-highlighting-2d1c10ae43df009d8f07fbbd50031dc5.css
 site_libs/quarto-html/quarto.js
 site_libs/quarto-html/scrollable-regions/scrollable-regions.js
 site_libs/quarto-html/tabsets/tabsets.js

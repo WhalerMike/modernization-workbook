@@ -124,6 +124,7 @@ class Primary(unittest.TestCase):
                      "pagefind/pagefind.js"):
             self.assertIn(must, lines)
         self.assertFalse([l for l in lines if assemble.index_piece(l)])
+        self.assertFalse([a for a in lines if assemble.hashed_lib(a)])
 
     def test_hashed_search_files_are_index_pieces(self) -> None:
         # The deploy for #929 failed on pagefind.en_<hash>.pf_meta: its name changes every build.
@@ -131,6 +132,17 @@ class Primary(unittest.TestCase):
         self.assertTrue(assemble.index_piece("pagefind/fragment/en_1a2b.pf_fragment"))
         for kept in ("pagefind/pagefind.js", "pagefind/pagefind-entry.json", "pagefind/wasm.en.pagefind"):
             self.assertFalse(assemble.index_piece(kept))
+
+    def test_hashed_style_files(self) -> None:
+        # The deploys after #940 failed on bootstrap-<hash>.min.css: a style change renames it.
+        h = "4fd98c00bff9c14c928ceeb310369137"
+        self.assertEqual(assemble.hashed_lib(f"site_libs/bootstrap/bootstrap-{h}.min.css"),
+                         "site_libs/bootstrap/bootstrap.min.css")
+        self.assertEqual(assemble.hashed_lib(f"classic/site_libs/quarto-html/quarto-syntax-highlighting-{h}.css"),
+                         "classic/site_libs/quarto-html/quarto-syntax-highlighting.css")
+        for kept in ("site_libs/bootstrap/bootstrap.min.js", "site_libs/bootstrap/bootstrap-icons.css",
+                     f"docs/books/bootstrap-{h}.min.css"):
+            self.assertIsNone(assemble.hashed_lib(kept))
 
     def test_home_page_is_clean(self) -> None:
         text = (REPO / "docs/new-look/index.md").read_text(encoding="utf-8")
@@ -241,6 +253,21 @@ class Assemble(unittest.TestCase):
             self.assertEqual(d["support_dropped"], ["classic/site_libs/s.css"])
             self.assertEqual(sorted(d["index_replaced"]), ["classic/pagefind/fragment/x.pf", "pagefind/fragment/old.pf"])
             self.assertIn("downloads/fmw-knowledge-pack.zip", d["new"])
+
+    def test_a_renamed_style_file_passes_only_with_its_replacement(self) -> None:
+        old, new = "site_libs/bootstrap/bootstrap-" + "a" * 32 + ".min.css", "site_libs/bootstrap/bootstrap-" + "b" * 32 + ".min.css"
+        with tempfile.TemporaryDirectory() as tmp:
+            site, downloads, out = self.sites(Path(tmp))
+            self.build(site, {new: "css"})
+            assemble.assemble(site, downloads, out, self.BASELINE + [old])
+            d = assemble.check(self.BASELINE + [old], out)
+            self.assertTrue(d["ok"], d)
+            self.assertEqual(d["lib_replaced"], [old])
+            self.assertNotIn(new, d["new"])
+            (out / new).unlink()
+            d = assemble.check(self.BASELINE + [old], out)
+            self.assertFalse(d["ok"])
+            self.assertEqual(d["lost"], [old])
 
     def test_a_lost_address_fails(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
