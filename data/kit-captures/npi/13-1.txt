@@ -28,4 +28,4 @@ Not read: nothing
   NPI-OCI-08  dg-everything
   NPI-OCI-09  hr-batch-policy
   NPI-OCI-10  hr-oke-workload
-Manifest SHA-256: 03f4376a836b0862512bd084731865ac6617ced980c457928f5c1b352b7f6400
+Manifest SHA-256: 3b78471ecc3bcb5905d0496e22c69655b278322f0d5acbe96054cb4393afc227

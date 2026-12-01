@@ -349,7 +349,7 @@ A row marked Closed needs a row in the compliance spine, `data/federal-complianc
 
 | Link | Where it lives | What the check holds it to |
 |---|---|---|
-| Authority | The row's `authority`: [Source Register](../reference/source-register.md) IDs (`drivers` is the label the tables show) | Every ID is an active register row, and SP 800-53 is one of them |
+| Authority | The row's `authority`: [Source Register](../../reference/source-register.md) IDs (`drivers` is the label the tables show) | Every ID is an active register row, and SP 800-53 is one of them |
 | Requirement | The control's statement in SP 800-53; mandate lines in a kit step's `other` or `mandates` | — |
 | Control | This appendix, and the spine row | A row marked Closed here has a spine row |
 | Mechanism | The row's `mechanism` | — |
