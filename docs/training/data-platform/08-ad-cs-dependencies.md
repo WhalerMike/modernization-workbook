@@ -36,7 +36,7 @@ In this module, you'll:
 
 ### Prerequisites
 
-- [Module 7](07-the-application-chain.md): an endpoint that authenticates with `NTLM` or `NEGOTIATE` is also an NTLM source for [Module 6](06-ntlm-and-the-spns.md).
+- [Module 7](07-the-application-chain.md): an endpoint that authenticates with `NTLM` or `NEGOTIATE` is also an NTLM source for [Module 5](05-ntlm-and-the-spns.md).
 
 ## Unit 2: Three places SQL Server touches AD CS
 

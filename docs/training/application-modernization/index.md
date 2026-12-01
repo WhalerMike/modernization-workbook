@@ -107,7 +107,7 @@ When you finish the path, you'll be able to:
 
 ## Modules
 
-Work through them in order. Modules 1 to 5 follow the application. Modules 6 and 7 are the application's identity: an identity engineer can start at Module 6. Module 8 is the end of an application's life and stands on its own.
+Work through them in order. Modules 1 to 5 follow the application. Modules 6 and 7 are the application's identity: an identity engineer can start at Module 6. Module 8 is the end of an application's life and stands on its own: it is an appendix module, from Book 18's Appendix B, not a step after Module 7. Take it when an application retires.
 
 | # | Module | Book 18 | Workbook chapter | Time |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ Work through them in order. Modules 1 to 5 follow the application. Modules 6 and
 | 5 | [The front end and Section 508](05-the-front-end-and-section-508.md) | Chapters 03 and 06 | [05](../../project-plans/developer-workbooks/application-modernization/05-the-front-end-its-accessibility-check-and-the-containers.md) | 50 min |
 | 6 | [The application's identity](06-the-applications-identity.md) | Appendix A, WP1 to WP5; Chapter 10 | [06](../../project-plans/developer-workbooks/application-modernization/06-the-applications-identity-redirect-uris-and-assignment.md) | 70 min |
 | 7 | [The evidence pack](07-the-evidence-pack.md) | Appendix A, WP6 | [07](../../project-plans/developer-workbooks/application-modernization/07-the-post-change-test-and-the-evidence-pack.md) | 55 min |
-| 8 | [Shutting down a retired application](08-shutting-down-a-retired-application.md) | Appendix B, R1 to R6 | [08](../../project-plans/developer-workbooks/application-modernization/08-shutting-down-a-retired-application.md) | 45 min |
+| 8 | [Shutting down a retired application](08-shutting-down-a-retired-application.md) *(appendix module)* | Appendix B, R1 to R6 | [08](../../project-plans/developer-workbooks/application-modernization/08-shutting-down-a-retired-application.md) | 45 min |
 
 : The modules of the Application Modernization learning path {.striped .hover}
 

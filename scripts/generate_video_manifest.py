@@ -89,6 +89,10 @@ PAGES = {
     "research-hybrid-credentials": "docs/books/explainers/hybrid-credentials.md",
     "research-infoblox-ddi": "docs/evaluations/infoblox-ddi-federal.md",
     "research-trinzic-multicloud": "docs/evaluations/trinzic-multicloud-ddi.md",
+    # Renumbered modules: the deck folders and their READMEs keep the old module number (no deck
+    # changes during the recording hold), so the page each one now teaches is named here.
+    "training-dp-module-5": "docs/training/data-platform/06-groups-roles-and-the-perimeter.md",
+    "training-dp-module-6": "docs/training/data-platform/05-ntlm-and-the-spns.md",
 }
 EXAMPLES = ROOT / "examples"
 # The zip the site rebuilds on every deploy for a kit (.github/workflows/quarto-pages.yml): its own,

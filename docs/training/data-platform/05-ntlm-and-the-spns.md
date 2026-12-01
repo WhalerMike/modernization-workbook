@@ -1,21 +1,21 @@
 ---
-title: "Data Platform, Module 6: NTLM and the SPNs"
+title: "Data Platform, Module 5: NTLM and the SPNs"
 subtitle: "Find every reason an instance's connections use NTLM or fail Kerberos, and write each SPN fix for review instead of running it"
-description: "Module 6 of the Data Platform and SQL Server Identity learning path. You learn the connection patterns that generate NTLM at the SQL layer, why a misplaced or duplicate SPN fails instead of falling back, and why only remote connections count. Lab 1 runs the kit's NTLM audit on the fictional estate's day-1 and day-30 snapshots and reads the setspn fix file it writes for review. Runbook R06; workbook Chapter 06."
+description: "Module 5 of the Data Platform and SQL Server Identity learning path. You learn the connection patterns that generate NTLM at the SQL layer, why a misplaced or duplicate SPN fails instead of falling back, and why only remote connections count. Lab 1 runs the kit's NTLM audit on the fictional estate's day-1 and day-30 snapshots and reads the setspn fix file it writes for review. Runbook R06; workbook Chapter 06."
 research-status: draft
 research-type: training module
 research-book: "Book 06"
-series-order: 6
+series-order: 5
 date-modified: 2026-11-25
 review-status: approved
 reviewed-sha256: e795809b865a4e82ab7cca797e965b09b08280a2e3fa3e08f3adb69c75913214
 last-reviewed: 2026-11-27
 ---
-# Data Platform, Module 6: NTLM and the SPNs {.unnumbered}
+# Data Platform, Module 5: NTLM and the SPNs {.unnumbered}
 
-**Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 6 of 10 · 50 minutes · Runbook [R06](../../books/b06-data-platform/r06-ntlm-detection-and-remediation.md) · Workbook [Chapter 06](../../project-plans/developer-workbooks/sql-server-identity/06-ntlm-and-the-spns.md)
+**Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 5 of 10 · 50 minutes · Runbook [R06](../../books/b06-data-platform/r06-ntlm-detection-and-remediation.md) · Workbook [Chapter 06](../../project-plans/developer-workbooks/sql-server-identity/06-ntlm-and-the-spns.md)
 
-**Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-6) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_6_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_6_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-6/Training_DP_Module_6_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-6/Training_DP_Module_6_Narrated.vtt).
+**Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-6) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_6_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_6_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-6/Training_DP_Module_6_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-6/Training_DP_Module_6_Narrated.vtt). It was recorded when this module was Module 6, so it calls itself Module 6.
 
 ## Unit 1: Introduction
 
@@ -36,7 +36,7 @@ In this module, you'll:
 
 ### Prerequisites
 
-- [Module 5](05-groups-roles-and-the-perimeter.md).
+- [Module 4](04-entra-logins-and-the-parallel-run.md).
 - [Module 2](02-the-authentication-audit.md): the audit snapshots this module reads.
 
 ## Unit 2: The patterns that generate NTLM
@@ -380,5 +380,5 @@ You found the missing, misplaced and duplicate SPNs, the remote NTLM, the linked
 
 ::: {.callout-tip}
 ## Continue the path
-[Previous: Module 5](05-groups-roles-and-the-perimeter.md) · [Learning path](index.md) · [Next: Module 7, The application chain →](07-the-application-chain.md)
+[Previous: Module 4](04-entra-logins-and-the-parallel-run.md) · [Learning path](index.md) · [Next: Module 6, Groups, roles and the perimeter →](06-groups-roles-and-the-perimeter.md)
 :::

@@ -19317,8 +19317,8 @@
   "vtt": "presentations/training-dp-module-5/Training_DP_Module_5_Narrated.vtt",
   "deck": null,
   "script": "https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-5/Training_DP_Module_5_Narration_Script.md",
-  "page": "docs/training/data-platform/05-groups-roles-and-the-perimeter.html",
-  "source": "docs/training/data-platform/05-groups-roles-and-the-perimeter.md",
+  "page": "docs/training/data-platform/06-groups-roles-and-the-perimeter.html",
+  "source": "docs/training/data-platform/06-groups-roles-and-the-perimeter.md",
   "kits": [
    {
     "name": "sql-server-identity",
@@ -19396,8 +19396,8 @@
   "vtt": "presentations/training-dp-module-6/Training_DP_Module_6_Narrated.vtt",
   "deck": null,
   "script": "https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-6/Training_DP_Module_6_Narration_Script.md",
-  "page": "docs/training/data-platform/06-ntlm-and-the-spns.html",
-  "source": "docs/training/data-platform/06-ntlm-and-the-spns.md",
+  "page": "docs/training/data-platform/05-ntlm-and-the-spns.html",
+  "source": "docs/training/data-platform/05-ntlm-and-the-spns.md",
   "kits": [
    {
     "name": "sql-server-identity",

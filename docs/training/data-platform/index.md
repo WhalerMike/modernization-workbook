@@ -1,7 +1,7 @@
 ---
 title: "Learning path: Data Platform and SQL Server Identity"
-subtitle: "Ten modules, one per chapter of Building SQL Server Identity: the estate and its consolidation gate, the authentication audit, Azure Arc, Microsoft Entra logins and the parallel run, groups, NTLM, the application chain, AD CS, closure and drift, and a rehearsed deployment"
-description: "A learning path in ten modules for database administrators, identity engineers, application owners and ISSO reviewers, built on Book 06 and its runbooks R01 to R10: classifying the SQL Server estate retain, consolidate, retire or review; auditing how each instance authenticates; settling each instance's Arc-eligibility category; planning Microsoft Entra logins as reviewable T-SQL and judging the parallel run; mapping Windows groups to Entra groups; finding NTLM and the SPN fixes; moving the application chain's connection strings; listing AD CS dependencies; projecting the closure record and comparing runs; and rehearsing a deployment to a test instance, sealed into a hash chain. Each module runs a chapter's Lab 1 on the kit's fictional estate, points to its Lab 2 in a test instance, and ends with a knowledge check."
+subtitle: "Ten modules, one per chapter of Building SQL Server Identity: the estate and its consolidation gate, the authentication audit, Azure Arc, Microsoft Entra logins and the parallel run, NTLM, groups, the application chain, AD CS, closure and drift, and a rehearsed deployment"
+description: "A learning path in ten modules for database administrators, identity engineers, application owners and ISSO reviewers, built on Book 06 and its runbooks R01 to R10: classifying the SQL Server estate retain, consolidate, retire or review; auditing how each instance authenticates; settling each instance's Arc-eligibility category; planning Microsoft Entra logins as reviewable T-SQL and judging the parallel run; finding NTLM and the SPN fixes; mapping Windows groups to Entra groups; moving the application chain's connection strings; listing AD CS dependencies; projecting the closure record and comparing runs; and rehearsing a deployment to a test instance, sealed into a hash chain. Each module runs a chapter's Lab 1 on the kit's fictional estate, points to its Lab 2 in a test instance, and ends with a knowledge check."
 doc-type: training-path
 research-status: draft
 research-type: training module
@@ -44,7 +44,7 @@ Each of the ten modules also has its own narrated deck, linked from the module's
 | Role | What you get from the path |
 |---|---|
 | Database administrator | Every module: the estate, the audit, the login plan, the parallel run, the SPN fixes and the rehearsed deployment |
-| Identity engineer | Modules 3, 4, 5 and 10: Arc and the engine's identity, Entra logins, groups and roles, and the cutover |
+| Identity engineer | Modules 3, 4, 6 and 10: Arc and the engine's identity, Entra logins, groups and roles, and the cutover |
 | Application owner | Modules 4 and 7: what the parallel run needs from the application, and its connection strings |
 | PKI engineer | Module 8: the certificates SQL Server depends on |
 | ISSO reviewer | Every module's federal requirement and summary, and Modules 9 and 10 in full |
@@ -109,14 +109,16 @@ Work through the modules in order. Each one builds on the one before, and the ti
 | 2 | [The authentication audit](02-the-authentication-audit.md) | [R03](../../books/b06-data-platform/r03-the-authentication-audit.md) | [02](../../project-plans/developer-workbooks/sql-server-identity/02-the-authentication-audit.md) | 50 min |
 | 3 | [Arc and the engine's identity](03-arc-and-the-engines-identity.md) | [R04](../../books/b06-data-platform/r04-arc-deployment-and-managed-identity.md) | [03](../../project-plans/developer-workbooks/sql-server-identity/03-arc-and-the-engines-identity.md) | 55 min |
 | 4 | [Entra logins and the parallel run](04-entra-logins-and-the-parallel-run.md) | [R05](../../books/b06-data-platform/r05-login-migration-and-parallel-run.md) | [04](../../project-plans/developer-workbooks/sql-server-identity/04-entra-logins-and-the-parallel-run.md) | 60 min |
-| 5 | [Groups, roles and the perimeter](05-groups-roles-and-the-perimeter.md) | [R07](../../books/b06-data-platform/r07-groups-aus-and-the-conditional-access-perimeter.md) | [05](../../project-plans/developer-workbooks/sql-server-identity/05-groups-roles-and-the-perimeter.md) | 45 min |
-| 6 | [NTLM and the SPNs](06-ntlm-and-the-spns.md) | [R06](../../books/b06-data-platform/r06-ntlm-detection-and-remediation.md) | [06](../../project-plans/developer-workbooks/sql-server-identity/06-ntlm-and-the-spns.md) | 50 min |
+| 5 | [NTLM and the SPNs](05-ntlm-and-the-spns.md) | [R06](../../books/b06-data-platform/r06-ntlm-detection-and-remediation.md) | [06](../../project-plans/developer-workbooks/sql-server-identity/06-ntlm-and-the-spns.md) | 50 min |
+| 6 | [Groups, roles and the perimeter](06-groups-roles-and-the-perimeter.md) | [R07](../../books/b06-data-platform/r07-groups-aus-and-the-conditional-access-perimeter.md) | [05](../../project-plans/developer-workbooks/sql-server-identity/05-groups-roles-and-the-perimeter.md) | 45 min |
 | 7 | [The application chain](07-the-application-chain.md) | [R08](../../books/b06-data-platform/r08-application-chain-and-connection-strings.md) | [07](../../project-plans/developer-workbooks/sql-server-identity/07-the-application-chain.md) | 50 min |
 | 8 | [AD CS dependencies](08-ad-cs-dependencies.md) | [R10](../../books/b06-data-platform/r10-certificate-discovery-for-adcs.md) | [08](../../project-plans/developer-workbooks/sql-server-identity/08-ad-cs-dependencies.md) | 40 min |
 | 9 | [Closure, drift and evidence](09-closure-drift-and-evidence.md) | [R09](../../books/b06-data-platform/r09-continuous-monitoring-and-closure.md) | [09](../../project-plans/developer-workbooks/sql-server-identity/09-closure-drift-and-evidence.md) | 55 min |
 | 10 | [Deploying to test and production](10-deploying-to-test-and-production.md) | [R05](../../books/b06-data-platform/r05-login-migration-and-parallel-run.md), [Appendix B](../../books/b06-data-platform/appendix-b-ato-kit.md) | [10](../../project-plans/developer-workbooks/sql-server-identity/10-deploying-to-test-and-production.md) | 70 min |
 
 : The modules of the Data Platform and SQL Server Identity learning path {.striped .hover}
+
+Modules 5 and 6 follow Book 06's runbook order, R06 before R07, so they teach the workbook's Chapters 06 and 05 in that order. Neither needs the other: NTLM and the SPNs reads Module 2's audit, and groups and roles build on Module 4's login plan.
 
 **Total time:** about 8 hours 45 minutes with each module's Lab 1. Lab 2, on your own test instance, isn't counted: how long it takes depends on your environment and your approvals.
 

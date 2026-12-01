@@ -1,21 +1,21 @@
 ---
-title: "Data Platform, Module 5: Groups, Roles and the Perimeter"
+title: "Data Platform, Module 6: Groups, Roles and the Perimeter"
 subtitle: "Sort every Active Directory group that reaches SQL Server into its Entra replacement, and keep privileged roles off rule-based groups"
-description: "Module 5 of the Data Platform and SQL Server Identity learning path. You learn the four AD group patterns, why the dynamic rule reads an HR code with the disabled-account and guest exclusions, and why a privileged role belongs on an assigned group under PIM. Lab 1 maps the fictional estate's five groups and shows the guard on a privileged dynamic group. Runbook R07; workbook Chapter 05."
+description: "Module 6 of the Data Platform and SQL Server Identity learning path. You learn the four AD group patterns, why the dynamic rule reads an HR code with the disabled-account and guest exclusions, and why a privileged role belongs on an assigned group under PIM. Lab 1 maps the fictional estate's five groups and shows the guard on a privileged dynamic group. Runbook R07; workbook Chapter 05."
 research-status: draft
 research-type: training module
 research-book: "Book 06"
-series-order: 5
+series-order: 6
 date-modified: 2026-11-25
 review-status: approved
 reviewed-sha256: 07719e766f03e502405106f5c5ae8112db2f294ddb59cbdbf0fff807e5ff5414
 last-reviewed: 2026-11-27
 ---
-# Data Platform, Module 5: Groups, Roles and the Perimeter {.unnumbered}
+# Data Platform, Module 6: Groups, Roles and the Perimeter {.unnumbered}
 
-**Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 5 of 10 · 45 minutes · Runbook [R07](../../books/b06-data-platform/r07-groups-aus-and-the-conditional-access-perimeter.md) · Workbook [Chapter 05](../../project-plans/developer-workbooks/sql-server-identity/05-groups-roles-and-the-perimeter.md)
+**Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 6 of 10 · 45 minutes · Runbook [R07](../../books/b06-data-platform/r07-groups-aus-and-the-conditional-access-perimeter.md) · Workbook [Chapter 05](../../project-plans/developer-workbooks/sql-server-identity/05-groups-roles-and-the-perimeter.md)
 
-**Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-5) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_5_Narrated) (about 10 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_5_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-5/Training_DP_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-5/Training_DP_Module_5_Narrated.vtt).
+**Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-5) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_5_Narrated) (about 10 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_5_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-5/Training_DP_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-5/Training_DP_Module_5_Narrated.vtt). It was recorded when this module was Module 5, so it calls itself Module 5.
 
 ## Unit 1: Introduction
 
@@ -341,5 +341,5 @@ You sorted the fictional estate's groups into dynamic, assigned, mail-only and s
 
 ::: {.callout-tip}
 ## Continue the path
-[Previous: Module 4](04-entra-logins-and-the-parallel-run.md) · [Learning path](index.md) · [Next: Module 6, NTLM and the SPNs →](06-ntlm-and-the-spns.md)
+[Previous: Module 5](05-ntlm-and-the-spns.md) · [Learning path](index.md) · [Next: Module 7, The application chain →](07-the-application-chain.md)
 :::
