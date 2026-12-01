@@ -101,22 +101,22 @@ The per-CSP chapters *realize* the naming plane; the two cross-cutting areas car
 ## Cross-Platform Operations & Multi-Cloud Governance (Book 08 Chapters 09 and 11)
 
 <!-- authorities:book-ddi-xplat — generated from federal-compliance-compliance-spine.yml; do not hand-edit -->
-| Control | Title | Closing mechanism (function, not product) | Accreditation gate | Authority drivers | Evidence slot | FedRAMP 20x KSI | Tool-attestable? |
+| Control | Title | Closing mechanism (function, not product) | Accreditation gate | Authority drivers | Evidence slot | FedRAMP KSIs (Book 13, Appendix A) | Tool-attestable? |
 |---|---|---|---|---|---|---|---|
-| CM-8 | System Component Inventory | IPAM as the authoritative multi-cloud address/subnet inventory (CM-8 join key) reconciled across per-CSP discovery adapters | FedRAMP Moderate | NIST SP 800-53 Rev 5; CISA BOD 23-01 | Network | KSI-PIY | No |
-| SC-20 | Secure Name/Address Resolution Service (Authoritative Source) | One authoritative Infoblox DDI naming plane spanning Azure/AWS/GCP/OCI/VMware, per-cloud discovery adapters reconciling to it | FedRAMP Moderate | NIST SP 800-53 Rev 5; CISA TIC 3.0 | Network | KSI-CNA | No |
-| SC-22 | Architecture and Provisioning for Name/Address Resolution Service | HA/anycast DDI service architecture with fault-tolerant resolution across cloud boundaries | FedRAMP Moderate | NIST SP 800-53 Rev 5 | Network | KSI-CNA | No |
+| CM-8 | System Component Inventory | IPAM as the authoritative multi-cloud address/subnet inventory (CM-8 join key) reconciled across per-CSP discovery adapters | FedRAMP Moderate | NIST SP 800-53 Rev 5; CISA BOD 23-01 | Network | KSI-PIY-GIV | No |
+| SC-20 | Secure Name/Address Resolution Service (Authoritative Source) | One authoritative Infoblox DDI naming plane spanning Azure/AWS/GCP/OCI/VMware, per-cloud discovery adapters reconciling to it | FedRAMP Moderate | NIST SP 800-53 Rev 5; CISA TIC 3.0 | Network | — | No |
+| SC-22 | Architecture and Provisioning for Name/Address Resolution Service | HA/anycast DDI service architecture with fault-tolerant resolution across cloud boundaries | FedRAMP Moderate | NIST SP 800-53 Rev 5 | Network | — | No |
 
 : Authorities Closed Here — Cross-Platform Operations & Multi-Cloud Governance († = Closure-Necessity anchor: no alternate closure path) {.striped .hover}
 
 ## ServiceNow Orchestration — Governed Front Door (Book 08 Chapter 11, ITSM integration)
 
 <!-- authorities:book-ddi-servicenow — generated from federal-compliance-compliance-spine.yml; do not hand-edit -->
-| Control | Title | Closing mechanism (function, not product) | Accreditation gate | Authority drivers | Evidence slot | FedRAMP 20x KSI | Tool-attestable? |
+| Control | Title | Closing mechanism (function, not product) | Accreditation gate | Authority drivers | Evidence slot | FedRAMP KSIs (Book 13, Appendix A) | Tool-attestable? |
 |---|---|---|---|---|---|---|---|
-| CM-5 | Access Restrictions for Change | Separation-of-duties gate in the catalog approval flow (requester ≠ approver) over DDI changes | FedRAMP Moderate | NIST SP 800-53 Rev 5 | Identity | KSI-IAM | No |
-| AU-2 | Event Logging | Immutable request/approval/apply/validation audit trail emitted from the ServiceNow closed loop into the evidence contract | FedRAMP Moderate | NIST SP 800-53 Rev 5; OMB M-26-14 | Telemetry | KSI-MLA | No |
-| CM-3 | Configuration Change Control | Service Catalog → Flow Designer approval/SoD → Terraform apply → validation gate → CMDB close: DDI provisioning gated by an approved, audited change record | FedRAMP Moderate | NIST SP 800-53 Rev 5; OMB Circular A-130 | Security / supply chain | KSI-CMT | No |
+| CM-5 | Access Restrictions for Change | Separation-of-duties gate in the catalog approval flow (requester ≠ approver) over DDI changes | FedRAMP Moderate | NIST SP 800-53 Rev 5 | Identity | KSI-CMT-RMV, KSI-CMT-RVP, KSI-IAM-JIT | No |
+| AU-2 | Event Logging | Immutable request/approval/apply/validation audit trail emitted from the ServiceNow closed loop into the evidence contract | FedRAMP Moderate | NIST SP 800-53 Rev 5; OMB M-26-14 | Telemetry | KSI-CMT-LMC, KSI-MLA-LET, KSI-MLA-OSM, KSI-MLA-RVL | No |
+| CM-3 | Configuration Change Control | Service Catalog → Flow Designer approval/SoD → Terraform apply → validation gate → CMDB close: DDI provisioning gated by an approved, audited change record | FedRAMP Moderate | NIST SP 800-53 Rev 5; OMB Circular A-130 | Security / supply chain | KSI-CMT-LMC, KSI-CMT-RMV, KSI-CMT-RVP, KSI-CMT-VTD | No |
 
 : Authorities Closed Here — ServiceNow Orchestration — Governed Front Door for DDI († = Closure-Necessity anchor: no alternate closure path) {.striped .hover}
 

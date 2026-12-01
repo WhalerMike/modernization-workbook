@@ -3,6 +3,7 @@
   "steps": [
     {
       "step": "settings",
+      "script": "deploy/New-PaDeployInputs.ps1",
       "title": "One environment settings file and the input files",
       "controls": ["CM-3", "CM-5", "IA-5(2)"],
       "other": [],
@@ -13,6 +14,7 @@
     },
     {
       "step": "preflight",
+      "script": "deploy/Test-PaPreflight.ps1",
       "title": "Pre-flight: licenses, emergency access accounts and their exclusion from every policy",
       "controls": ["AC-2", "AC-6", "CA-7", "CM-4(2)"],
       "other": ["OMB M-22-09 (phishing-resistant MFA)", "BOD 25-01 MS.AAD.3.6v1"],
@@ -23,6 +25,7 @@
     },
     {
       "step": "emergency-access",
+      "script": "Invoke-PaEmergencyCheck.ps1",
       "title": "Emergency access accounts and their monitoring",
       "controls": ["AC-2", "AC-2(4)", "AU-2", "CA-7"],
       "other": ["BOD 25-01 MS.AAD.3.6v1"],
@@ -33,6 +36,7 @@
     },
     {
       "step": "conditional-access",
+      "script": "Invoke-PaCaAdmin.ps1",
       "title": "Conditional Access for administrators, report-only first, then the activation gate",
       "controls": ["AC-3", "IA-2(1)", "IA-2(2)", "CM-3(2)"],
       "other": ["OMB M-22-09 (phishing-resistant MFA)", "BOD 25-01 MS.AAD.3.6v1"],
@@ -43,6 +47,7 @@
     },
     {
       "step": "pim-roles",
+      "script": "Invoke-PaPimRoleSettings.ps1",
       "title": "PIM role settings and eligible assignments",
       "controls": ["AC-5", "AC-6", "CM-5"],
       "other": ["BOD 25-01 MS.AAD.7.4v1 to MS.AAD.7.8v1"],
@@ -53,6 +58,7 @@
     },
     {
       "step": "pim-groups",
+      "script": "Invoke-PaPimGroups.ps1",
       "title": "PIM for Groups",
       "controls": ["AC-2", "AC-6"],
       "other": ["BOD 25-01 MS.AAD.7.5v1"],
@@ -63,6 +69,7 @@
     },
     {
       "step": "azure-roles",
+      "script": "Invoke-PaAzurePim.ps1",
       "title": "Azure resource roles",
       "controls": ["AC-6", "CM-5"],
       "other": ["FedRAMP: agency use of the authorized cloud service"],
@@ -73,6 +80,7 @@
     },
     {
       "step": "access-reviews",
+      "script": "Invoke-PaAccessReviews.ps1",
       "title": "Access reviews",
       "controls": ["AC-2", "AC-6(7)"],
       "other": [],
@@ -83,6 +91,7 @@
     },
     {
       "step": "smoke-activate",
+      "script": "deploy/Invoke-PaSmokeTest.ps1",
       "title": "Smoke test: activate",
       "controls": ["AC-6", "CM-4(2)"],
       "other": [],
@@ -93,6 +102,7 @@
     },
     {
       "step": "smoke-approve",
+      "script": "deploy/Invoke-PaSmokeTest.ps1",
       "title": "Smoke test: approve",
       "controls": ["AC-5", "AC-6", "CM-4(2)"],
       "other": [],
@@ -103,6 +113,7 @@
     },
     {
       "step": "smoke-expire",
+      "script": "deploy/Invoke-PaSmokeTest.ps1",
       "title": "Smoke test: expire",
       "controls": ["AC-6", "CM-4(2)"],
       "other": ["BOD 25-01 MS.AAD.7.4v1"],
@@ -113,6 +124,7 @@
     },
     {
       "step": "smoke-review",
+      "script": "deploy/Invoke-PaSmokeTest.ps1",
       "title": "Smoke test: review",
       "controls": ["AC-2", "AC-6(7)", "CM-4(2)"],
       "other": [],
@@ -123,6 +135,7 @@
     },
     {
       "step": "evidence",
+      "script": "Invoke-PaEvidenceRun.ps1",
       "title": "Capture the evidence",
       "controls": ["AU-9", "CA-7", "CM-3"],
       "other": ["FedRAMP: agency use of the authorized cloud service"],
@@ -133,6 +146,7 @@
     },
     {
       "step": "rollback",
+      "script": "deploy/Invoke-PaRollback.ps1",
       "title": "Rollback",
       "controls": ["CM-3", "CM-4(2)"],
       "other": [],
@@ -143,6 +157,7 @@
     },
     {
       "step": "pim-convert",
+      "script": "Invoke-PaPimRoleSettings.ps1",
       "title": "Convert standing assignments to eligible, in waves",
       "controls": ["AC-2", "AC-6"],
       "other": ["BOD 25-01 MS.AAD.7.4v1"],
@@ -153,6 +168,7 @@
     },
     {
       "step": "first-week",
+      "script": "Invoke-PaEvidenceRun.ps1",
       "title": "First-week monitoring with drift",
       "controls": ["CA-7", "CM-3", "IR-4"],
       "other": ["FedRAMP: agency use of the authorized cloud service"],

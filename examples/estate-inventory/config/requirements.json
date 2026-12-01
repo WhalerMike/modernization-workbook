@@ -4,6 +4,7 @@
   "steps": [
     {
       "step": "start-kit",
+      "script": "Invoke-EstateInventory.ps1",
       "title": "The forest: topology, accounts, service accounts, SPNs, servers and their services, AD CS, DNS, DHCP, NPS",
       "controls": [
         "CM-8",
@@ -16,6 +17,7 @@
     },
     {
       "step": "non-person-identity",
+      "script": "Invoke-EstateInventory.ps1",
       "title": "Non-person identities in AD, Entra ID and Azure, in one register with owners and risk",
       "controls": [
         "AC-2",
@@ -31,6 +33,7 @@
     },
     {
       "step": "privileged-access",
+      "script": "Invoke-EstateInventory.ps1",
       "title": "Privileged access: Entra role assignments, PIM eligibility, Azure role assignments, classified by tier",
       "controls": [
         "AC-2",
@@ -43,6 +46,7 @@
     },
     {
       "step": "validation-kit",
+      "script": "Invoke-EstateInventory.ps1",
       "title": "The track implementation guides' read-only checks",
       "controls": [
         "CA-7"
@@ -54,6 +58,7 @@
     },
     {
       "step": "environment-profile",
+      "script": "Invoke-EstateInventory.ps1",
       "title": "The environment profile: the forest, domains, domain controllers, sites, trusts, tenant, cloud and Azure scopes the kits read in this run, each with the file it came from, for the labs to fill their placeholders",
       "controls": [
         "CM-8"
@@ -65,6 +70,7 @@
     },
     {
       "step": "manifest",
+      "script": "Invoke-EstateInventory.ps1",
       "title": "One manifest and SHA256SUMS over the whole run",
       "controls": [
         "AU-9",

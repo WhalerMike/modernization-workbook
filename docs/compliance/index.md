@@ -135,7 +135,10 @@ as [Book 16](../books/b16-people/01-people-close-the-gap.md).
 Each book's "Authorities Closed Here" table draws on a single compliance
 spine (`federal-compliance-compliance-spine.yml`): the SSOT that maps every NIST SP 800-53 Rev 5
 control the series closes to the book that closes it, the mechanism, the
-accreditation gate, the FedRAMP 20x KSI theme, and the evidence slot. Where a
+accreditation gate, the FedRAMP indicators Book 13, Appendix A gives the control,
+and the evidence slot. Each row also records its authorities, the SP 800-53A
+objective and method, and the kit step that produces its evidence, where one does
+([Book 14, Appendix A](../books/b14-compliance/appendix-a-control-crosswalk.md#the-record-behind-a-closed-row)). Where a
 book's table carries the generated marker, it is generated from the spine and
 never hand-edited; the tables in the other books are written by hand and are
 reconciled to the spine.

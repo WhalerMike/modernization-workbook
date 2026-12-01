@@ -18,6 +18,7 @@
   },
   "steps": {
     "CONTRACT": {
+      "script": "powershell/AppModernization/AppModernization.psm1",
       "title": "The contract and the schema the service owns: contract-versus-code and API tests on PostgreSQL",
       "chapter": "01",
       "controls": [
@@ -31,6 +32,7 @@
       "other": []
     },
     "LOAD": {
+      "script": "powershell/AppModernization/AppModernization.psm1",
       "title": "The legacy data loaded by the migration tool's transform rules",
       "chapter": "02",
       "controls": [
@@ -44,6 +46,7 @@
       "other": []
     },
     "PROVE": {
+      "script": "powershell/AppModernization/AppModernization.psm1",
       "title": "The move proved three ways, damage caught, and the delta from the watermark",
       "chapter": "03",
       "controls": [
@@ -56,6 +59,7 @@
       "other": []
     },
     "AGENT": {
+      "script": "powershell/AppModernization/AppModernization.psm1",
       "title": "The agent: allow-listed tools, every call audited, a person decides",
       "chapter": "04",
       "controls": [
@@ -72,6 +76,7 @@
       ]
     },
     "A11Y": {
+      "script": "powershell/AppModernization/AppModernization.psm1",
       "title": "The front end's tests and its automated WCAG 2.0 A and AA rule check",
       "chapter": "05",
       "controls": [
@@ -85,6 +90,7 @@
       ]
     },
     "SNAPSHOT": {
+      "script": "powershell/AppModernization/AppModernization.psm1",
       "title": "The application's identity before the change, and the work packages it needs",
       "chapter": "06",
       "controls": [
@@ -98,6 +104,7 @@
       "other": []
     },
     "WP4": {
+      "script": "powershell/AppModernization/AppModernization.psm1",
       "title": "Redirect URIs on owned, resolving hosts, with the OAuth regression test",
       "chapter": "06",
       "controls": [
@@ -110,6 +117,7 @@
       "other": []
     },
     "WP5": {
+      "script": "powershell/AppModernization/AppModernization.psm1",
       "title": "Assignment required, with the groups and clients assigned first",
       "chapter": "06",
       "controls": [
@@ -122,6 +130,7 @@
       "other": []
     },
     "WP6": {
+      "script": "powershell/AppModernization/AppModernization.psm1",
       "title": "The post-change sign-in check and the sealed evidence pack",
       "chapter": "07",
       "controls": [

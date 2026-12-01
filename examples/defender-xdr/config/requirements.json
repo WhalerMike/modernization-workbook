@@ -100,6 +100,7 @@
   ],
   "steps": {
     "ACCESS": {
+      "script": "Invoke-XdrAccess.ps1",
       "title": "G1 Service architecture and access: roles and the Graph read path",
       "controls": [
         "AC-2",
@@ -111,6 +112,7 @@
       ]
     },
     "COVERAGE": {
+      "script": "Invoke-XdrCoverage.ps1",
       "title": "G2 Endpoint onboarding: coverage and sensor health against the inventory",
       "controls": [
         "CM-8",
@@ -121,6 +123,7 @@
       ]
     },
     "PREVENTION": {
+      "script": "Invoke-XdrPrevention.ps1",
       "title": "G3 Endpoint prevention: device state against the ring's stage",
       "controls": [
         "SI-3",
@@ -135,6 +138,7 @@
       ]
     },
     "ASR": {
+      "script": "Invoke-XdrAsr.ps1",
       "title": "G4 Attack Surface Reduction: rule-by-ring matrix, readiness, device check",
       "controls": [
         "CM-7",
@@ -147,6 +151,7 @@
       ]
     },
     "EXPOSURE": {
+      "script": "Invoke-XdrExposure.ps1",
       "title": "G5 Exposure management: owned remediation, Exposure Management disposition",
       "controls": [
         "RA-5",
@@ -158,6 +163,7 @@
       ]
     },
     "INCIDENTS": {
+      "script": "Invoke-XdrIncidents.ps1",
       "title": "G6 XDR incidents: severity table, owners, classification",
       "controls": [
         "IR-4",
@@ -172,6 +178,7 @@
       ]
     },
     "DETECTIONS": {
+      "script": "Invoke-XdrDetections.ps1",
       "title": "G7 Detections as code: validation, tests and the deployment plan",
       "controls": [
         "SI-4",
@@ -183,6 +190,7 @@
       ]
     },
     "SIGNALS": {
+      "script": "Invoke-XdrSignals.ps1",
       "title": "G8 Identity and cloud-app signals: the cross-source query",
       "controls": [
         "SI-4",
@@ -194,6 +202,7 @@
       ]
     },
     "AUTOMATION": {
+      "script": "Invoke-XdrAutomation.ps1",
       "title": "G9 Automation: device group levels against the ladder, exclusions",
       "controls": [
         "IR-4",
@@ -204,6 +213,7 @@
       ]
     },
     "METRICS": {
+      "script": "Invoke-XdrMetrics.ps1",
       "title": "G10 Operations and evidence: the metrics",
       "controls": [
         "CA-7",
@@ -216,6 +226,7 @@
       ]
     },
     "EVIDENCE": {
+      "script": "Invoke-XdrEvidence.ps1",
       "title": "The evidence record and chain",
       "controls": [
         "CA-7",
@@ -227,6 +238,7 @@
       ]
     },
     "PRE": {
+      "script": "deploy/Test-XdrPreflight.ps1",
       "title": "Runbook pre-flight",
       "controls": [
         "AC-6",
@@ -238,6 +250,7 @@
       ]
     },
     "RUN": {
+      "script": "deploy/Invoke-XdrScheduledRun.ps1",
       "title": "Runbook scheduled run",
       "controls": [
         "CA-7"
@@ -247,6 +260,7 @@
       ]
     },
     "PUBLISH": {
+      "script": "deploy/Publish-XdrDetections.ps1",
       "title": "Runbook: detection rules published from the repository",
       "controls": [
         "CM-3",
@@ -257,6 +271,7 @@
       ]
     },
     "RB": {
+      "script": "deploy/Invoke-XdrRollback.ps1",
       "title": "Runbook rollback",
       "controls": [
         "CM-3",

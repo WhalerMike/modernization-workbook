@@ -53,6 +53,7 @@
   },
   "steps": {
     "ESTATE": {
+      "script": "Invoke-SqlEstate.ps1",
       "title": "Classify every instance retain, consolidate, retire or review",
       "chapter": "01",
       "controls": [
@@ -63,6 +64,7 @@
       ]
     },
     "AUDIT": {
+      "script": "Invoke-SqlAuthAudit.ps1",
       "title": "Login census, authentication mode, sa and service-account findings",
       "chapter": "02",
       "controls": [
@@ -76,6 +78,7 @@
       ]
     },
     "ARC": {
+      "script": "Invoke-SqlArcCheck.ps1",
       "title": "Arc agent, SQL extension and Entra configuration: the Arc-eligibility category",
       "chapter": "03",
       "controls": [
@@ -90,6 +93,7 @@
       ]
     },
     "LOGINS": {
+      "script": "New-SqlLoginPlan.ps1",
       "title": "Plan the Entra logins and database users (dry run)",
       "chapter": "04",
       "controls": [
@@ -104,6 +108,7 @@
       ]
     },
     "PARALLEL": {
+      "script": "Test-SqlParallelRun.ps1",
       "title": "Judge the parallel run against its exit criteria",
       "chapter": "04",
       "controls": [
@@ -115,6 +120,7 @@
       ]
     },
     "GROUPS": {
+      "script": "Invoke-SqlGroupMap.ps1",
       "title": "Map each AD group pattern to its Entra group",
       "chapter": "05",
       "controls": [
@@ -126,6 +132,7 @@
       ]
     },
     "NTLM": {
+      "script": "Invoke-SqlNtlmAudit.ps1",
       "title": "Find the NTLM patterns and plan the SPN fixes",
       "chapter": "06",
       "controls": [
@@ -137,6 +144,7 @@
       ]
     },
     "CONN": {
+      "script": "Invoke-SqlConnectionScan.ps1",
       "title": "Find stored credentials and classify each connection string",
       "chapter": "07",
       "controls": [
@@ -149,6 +157,7 @@
       ]
     },
     "CERTS": {
+      "script": "Invoke-SqlCertDependency.ps1",
       "title": "Find the AD CS certificates SQL Server depends on",
       "chapter": "08",
       "controls": [
@@ -162,6 +171,7 @@
       ]
     },
     "CLOSURE": {
+      "script": "Invoke-SqlClosure.ps1",
       "title": "Project the audit onto the five closure conditions",
       "chapter": "09",
       "controls": [
@@ -175,6 +185,7 @@
       ]
     },
     "DRIFT": {
+      "script": "Compare-SqlAuditRun.ps1",
       "title": "Compare two audit runs for regressions",
       "chapter": "09",
       "controls": [
@@ -187,6 +198,7 @@
       ]
     },
     "PRE": {
+      "script": "deploy/Test-SqlPreflight.ps1",
       "title": "Preflight: settings, cloud, Arc eligibility, mapping, break-glass, sa and the earlier stage's evidence",
       "chapter": "10",
       "controls": [
@@ -199,6 +211,7 @@
       ]
     },
     "PLAN": {
+      "script": "deploy/New-SqlDeploymentPlan.ps1",
       "title": "Plan the change for one environment, with its hash",
       "chapter": "10",
       "controls": [
@@ -211,6 +224,7 @@
       ]
     },
     "DEPLOY": {
+      "script": "deploy/Invoke-SqlDeploy.ps1",
       "title": "Run the approved plan",
       "chapter": "10",
       "controls": [
@@ -222,6 +236,7 @@
       ]
     },
     "RB": {
+      "script": "deploy/Invoke-SqlRollback.ps1",
       "title": "Rollback plan",
       "chapter": "10",
       "controls": [
@@ -234,6 +249,7 @@
       ]
     },
     "EVIDENCE": {
+      "script": "deploy/Invoke-SqlEvidence.ps1",
       "title": "Seal a stage's runs as hashed, chained evidence",
       "chapter": "10",
       "controls": [
