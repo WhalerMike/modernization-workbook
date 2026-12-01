@@ -132,6 +132,7 @@ def navbar(root: Path, base_nav: dict) -> dict:
             *([{"text": "Topics", "menu": topics}] if topics else []),
             {"href": "docs/new-look/browse.md", "text": "Browse"},
             {"href": "docs/new-look/plans/index.md", "text": "Plans"},
+            {"href": "docs/new-look/tasks.md", "text": "Tasks"},
             {"text": "Learning paths", "menu": paths_menu},
             {"text": "Books", "menu": books},
             {"text": "Guides", "menu": guides},

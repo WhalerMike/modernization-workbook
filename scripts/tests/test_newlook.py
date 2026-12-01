@@ -38,7 +38,7 @@ class Compose(unittest.TestCase):
     def test_navbar_is_replaced_not_appended(self) -> None:
         left = self.cfg["website"]["navbar"]["left"]
         texts = [i.get("text") for i in left]
-        self.assertEqual(texts[:4], ["Home", "Topics", "Browse", "Plans"])
+        self.assertEqual(texts[:5], ["Home", "Topics", "Browse", "Plans", "Tasks"])
         self.assertEqual(len(texts), len(set(texts)))
         self.assertNotIn("Projects", texts)
 
@@ -153,6 +153,8 @@ class Primary(unittest.TestCase):
         for gone in ("nl-hero-search", "nl-start", "I have a problem"):
             self.assertNotIn(gone, text)
         self.assertLess(text.index("## Topics"), text.index("## Roles"))
+        # "Start with these" (Phase 1) sits below the topics, not above them.
+        self.assertLess(text.index("## Topics"), text.index("## Start with these"))
 
     def test_three_or_four_featured_paths(self) -> None:
         site = bctx.Site(REPO)
@@ -324,6 +326,33 @@ class Context(unittest.TestCase):
             for ms in plan["milestones"]:
                 for ident in ms["items"]:
                     self.assertIn(ident, self.site.items, f"reading plan {plan['slug']}: {ident} isn't in the catalog")
+
+    def test_common_tasks_page(self) -> None:
+        """Phase 2's ways in: its own page (not the home page), linked from the navbar and More ways in."""
+        page = bctx.tasks_page(self.site)
+        data = self.site.data["tasks"]
+        for t in data["tasks"]:
+            self.assertIn(f"{{#{t['id']}}}", page)
+            for step in t["steps"]:
+                self.assertTrue(step["links"], t["id"])
+        self.assertEqual(page.count('class="nl-door-ask"'), len(data["doors"]))
+        # A link with a query names the .html page: Quarto doesn't rewrite page.md?query.
+        self.assertNotRegex(page, r"\.md\?")
+        self.assertIn("(browse.html?type=Book)", page)
+        self.assertIn('<a href="tasks.html">Common tasks</a>', bctx.home_more(self.site))
+        self.assertNotIn("tasks", (REPO / "docs/new-look/index.md").read_text(encoding="utf-8"))
+
+    def test_common_tasks_links_must_resolve(self) -> None:
+        good = self.site.data["tasks"]
+        for bad in ({"link": "docs/books/no-such-page.md"}, {"link": "docs/start-here.md#no-such-anchor"},
+                    {"link": "#no-such-task"}, {"link": "downloads/no-such.zip", "label": "x"}):
+            self.site.data["tasks"] = {"tasks": [{"id": "t", "title": "T", "for": "x",
+                                                  "steps": [{"text": "s", "links": [bad]}]}]}
+            try:
+                with self.assertRaises(SystemExit, msg=bad):
+                    bctx.tasks_page(self.site)
+            finally:
+                self.site.data["tasks"] = good
 
     def test_labels_are_from_the_short_list(self) -> None:
         cfg = self.site.data["doc-types"]

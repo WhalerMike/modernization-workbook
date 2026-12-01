@@ -73,6 +73,14 @@ body.quarto-dark.fmw-new-look {
 .nl-more-ways p { margin: 0 0 .6rem; }
 .nl-quick-label { font-weight: 600; color: var(--nl-navy); }
 
+/* Common tasks (tasks.md): the ways in by intent, as one row of links. */
+.nl-doors ul { list-style: none; padding: 0; margin: 1rem 0 1.5rem; display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .6rem; }
+.nl-doors li { border: 1px solid var(--nl-line); border-radius: 8px; padding: .55rem .75rem; margin: 0; }
+.nl-doors li a { color: var(--nl-navy); text-decoration: none; }
+.nl-doors li a:hover, .nl-doors li a:focus-visible { text-decoration: underline; }
+.nl-door-ask { display: block; font-size: .88rem; color: #5a6878; }
+
 .nl-checked { background: var(--nl-paper2); border: 1px solid var(--nl-line); border-radius: 8px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
 .nl-checked-title { font-family: "DM Serif Display", Georgia, serif; font-size: 1.45rem; color: var(--nl-navy); margin: 0 0 .4rem; }
 .nl-checked-stats { list-style: none; padding: 0; margin: .75rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: .75rem 1.25rem; }

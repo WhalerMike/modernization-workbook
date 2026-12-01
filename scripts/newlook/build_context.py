@@ -30,6 +30,8 @@ links, docs/presentations/videos.json, docs/training/labs.md, the catalog
   "Built to be checked" band. The home's title and subtitle are the classic home's
   headline and pitch (index.qmd), so the two homes say the same thing.
 - docs/new-look/plans/*.md: reading plans by role (data/newlook/reading-plans.yml).
+- docs/new-look/tasks.md: ways in by intent and six common tasks, each a sequence of
+  existing pages (data/newlook/tasks.yml).
   Those pages are committed; `--check` fails if they're out of date.
 
     python scripts/newlook/build_context.py           # write both
@@ -58,6 +60,8 @@ ROOT = Path(os.environ.get("QUARTO_PROJECT_DIR") or Path(__file__).resolve().par
 CONTEXT = Path("_newlook/context")
 GCC_PAGE = Path("docs/new-look/gcc-availability.md")
 PLANS_DIR = Path("docs/new-look/plans")
+TASKS_PAGE = Path("docs/new-look/tasks.md")
+ADDRESSES = Path("data/site-addresses.txt")
 # The home page's generated parts (docs/new-look/index.md includes them): the topic
 # hubs by group, "Start with these" (_start.md), the roles, the featured learning paths, the catalog counts with the
 # classic home's buttons, and the classic home's "Built to be checked" band. The home's
@@ -122,7 +126,8 @@ class Site:
     def __init__(self, root: Path = ROOT) -> None:
         self.root = root
         self.data = {name: yaml.safe_load((root / "data/newlook" / f"{name}.yml").read_text(encoding="utf-8")) or {}
-                     for name in ("doc-types", "applies-to", "learn-training", "reading-plans", "tabs", "related")
+                     for name in ("doc-types", "applies-to", "learn-training", "reading-plans", "tabs", "related",
+                                  "tasks")
                      if (root / "data/newlook" / f"{name}.yml").exists()}
         self.catalog = build_catalog.Builder(root).build()
         self.items = {it["id"]: it for it in self.catalog["items"]}
@@ -551,6 +556,78 @@ class Site:
         return pages
 
 
+def anchors(text: str) -> set[str]:
+    """The heading identifiers a page source has: explicit {#id} ones and Pandoc's automatic ones."""
+    ids = set(re.findall(r"\{#([\w.-]+)", text))
+    for _level, title, attrs in HEADING.findall(text):
+        if not attrs or "#" not in attrs:
+            ids.add(auto_id(title))
+    return ids
+
+
+def tasks_page(site: "Site") -> str:
+    """docs/new-look/tasks.md: the ways in by intent, then the common tasks (data/newlook/tasks.yml)."""
+    data = site.data.get("tasks") or {}
+    page = TASKS_PAGE.as_posix()
+    tasks = data.get("tasks") or []
+    own = {t["id"] for t in tasks}
+    addr = site.root / ADDRESSES
+    served = set(addr.read_text(encoding="utf-8").split()) if addr.exists() else set()
+
+    def resolve(entry: dict) -> tuple[str, str]:
+        link, label = entry["link"], entry.get("label")
+        if link.startswith("#"):
+            if link[1:] not in own:
+                raise SystemExit(f"{page}: no task {link} in data/newlook/tasks.yml")
+            return link, label or next(t["title"] for t in tasks if t["id"] == link[1:])
+        if link.startswith("downloads/"):
+            if served and link not in served:
+                raise SystemExit(f"data/newlook/tasks.yml: the site serves no {link}")
+            if not label:
+                raise SystemExit(f"data/newlook/tasks.yml: {link} needs a label")
+            return posixpath.relpath(link, posixpath.dirname(page)), label
+        m = re.match(r"([^#?]*)(\?[^#]*)?(?:#(.*))?$", link)
+        target, anchor = m.group(1), m.group(3)
+        path = site.root / target
+        if not path.is_file():
+            raise SystemExit(f"data/newlook/tasks.yml: no page {target}")
+        text = path.read_text(encoding="utf-8")
+        if anchor and anchor not in anchors(text):
+            raise SystemExit(f"data/newlook/tasks.yml: {target} has no #{anchor}")
+        if not label:
+            meta = site.meta.get(target) or build_catalog.read(path)[0]
+            label = str(meta.get("title") or target)
+            book = re.match(r"docs/books/b(\d\d)-[^/]+/\d\d-", target)
+            if book:
+                label = f"Book {book.group(1)}, {label}"
+        # Quarto rewrites page.md to page.html only without a query, so a ?query link names the .html.
+        return href(page, link, ext=".html" if "?" in link else ".md"), label
+
+    lines = ["---", 'title: "Common tasks"',
+             'subtitle: "Where to start, by what you need to do: six common jobs, each a short sequence of pages '
+             'the workbook already has"',
+             'description: "Ways into the Federal Modernization Workbook by intent (understand, plan, design, assess, '
+             'implement, practice, operate) and six common modernization tasks, each a sequence of existing books, '
+             'guides and learning paths."',
+             "doc-type: section-landing", "css: new-look.css", "body-classes: fmw-new-look", "hide-description: true",
+             "---", GENERATED, "",
+             "Pick the question you're asking. Each answer is a page the workbook already has; nothing here is "
+             "new content, only an order through it. The [plan on the home page](index.md#topics) gives the order "
+             "for the whole program; these are the jobs people most often start with.", "",
+             "::: {.nl-doors}"]
+    for d in data.get("doors") or []:
+        link, _ = resolve({"link": d["link"], "label": d["label"]})
+        lines.append(f"- [**{d['label']}**]({link}) <span class=\"nl-door-ask\">{d['ask']}</span>")
+    lines += [":::", ""]
+    for t in tasks:
+        lines += [f"## {t['title']} {{#{t['id']}}}", "", f"*For: {t['for']}.*", ""]
+        for i, step in enumerate(t["steps"], 1):
+            links = [resolve(e) for e in step["links"]]
+            lines.append(f"{i}. **{step['text']}.** " + "; ".join(f"[{lab}]({url})" for url, lab in links) + ".")
+        lines.append("")
+    return "\n".join(lines).rstrip("\n")
+
+
 HOME = "docs/new-look/index.md"
 
 
@@ -777,7 +854,8 @@ def home_more(site: "Site") -> str:
     if missing:
         raise SystemExit(f"index.qmd has no button {missing}: update INTRO_BUTTONS")
     links = [f'<a href="{_from(p)}">{t}</a>' for t, p in (
-        ("Reading plans", "docs/new-look/plans/index.md"), ("Full-text search", "docs/new-look/search.md"),
+        ("Common tasks", "docs/new-look/tasks.md"), ("Reading plans", "docs/new-look/plans/index.md"),
+        ("Full-text search", "docs/new-look/search.md"),
         ("GCC availability", "docs/new-look/gcc-availability.md"), ("Workbook Map", "workbook-map.qmd"),
         ("Downloads", "docs/downloads.md"))]
     lines = ["<!-- Generated by scripts/newlook/build_context.py from the catalog and index.qmd (the classic home",
@@ -834,6 +912,8 @@ def generated(site: Site) -> dict[Path, str]:
            Path(HOME): home_page(site.root)}
     for name, text in site.plan_pages().items():
         out[PLANS_DIR / name] = text + "\n"
+    if site.data.get("tasks"):
+        out[TASKS_PAGE] = tasks_page(site) + "\n"
     return out
 
 
