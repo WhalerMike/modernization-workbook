@@ -2215,6 +2215,12 @@
    "title": "Global Secure Access"
   }
  ],
+ "docs/books/guides/gmsa-quick-create.md": [
+  {
+   "id": "non-person-identity",
+   "title": "Non-Person Identity"
+  }
+ ],
  "docs/books/guides/hcm-entra-implementation.md": [
   {
    "id": "hr-driven-identity",

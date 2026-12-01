@@ -216,6 +216,13 @@ resources:
     evidence:
       "Vendor-neutral": "docs/books/guides/ttm-task-catalog.md:49 — Download the pack at work and open catalog_template.xlsx"
     note: "Generic spreadsheet catalog."
+  docs/books/guides/gmsa-quick-create.md:
+    title: "Create a gMSA and Its Host Group: The Short Version"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/gmsa-quick-create.md:73 — New-ADServiceAccount -Name gmsa-timesheet"
   docs/books/guides/hcm-entra-implementation.md:
     title: "Building Book 03's HR Pipeline: Oracle Fusion Cloud HCM to Microsoft Entra ID"
     platforms: ["Microsoft", "Oracle"]

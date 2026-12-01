@@ -133,6 +133,8 @@ topics:
           note: One service account at a time, from a user account to a gMSA, a dMSA or a Microsoft Entra workload identity; the detail under the implementation guide's Steps 2 and 5.
         - page: docs/books/guides/non-person-identity-zero-trust-sase.md
           note: What keeping a service account costs in Zero Trust and SASE terms, against moving the workload to a Microsoft Entra workload identity, including AWS GovCloud (US) and Oracle Cloud.
+        - page: docs/books/guides/gmsa-quick-create.md
+          note: The short version, in a few pages, of creating a gMSA and its hosts' group for a new application, under the standard.
         - page: docs/books/guides/msa-request-pack.md
           note: The workbook's recommended standard for every gMSA and dMSA, from request to retirement, with the workbook's recommended rules in one table, and the forms, CSV template and checker for requesting one.
       evidence:
@@ -147,6 +149,7 @@ topics:
       - non-person-identity-implementation-guide.docx
       - non-person-identity-zero-trust-sase-guide.docx
       - msa-request-pack-guide.docx
+      - gmsa-quick-create-guide.docx
       - building-non-person-identity-bundle.docx
       - b17-ai-identity-bundle.docx
       - non-person-identity-code.zip
