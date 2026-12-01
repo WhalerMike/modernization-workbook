@@ -16,17 +16,17 @@ nodes:
   q3: {tone: slate, width: 270, tag: "Question 3", title: "Runs in CI/CD or on a platform with its own OIDC issuer?", size: 12}
   q4: {tone: slate, width: 270, tag: "Question 4", title: "Stays on premises but calls Microsoft Graph or Azure APIs?", size: 12}
   q5: {tone: slate, width: 270, tag: "Question 5", title: "Already a gMSA or dMSA, staying on premises?", size: 12}
-  q6: {tone: slate, width: 270, tag: "Question 6", title: "Must stay a traditional account?", body: ["=The service supports no managed account, or it relies on unconstrained delegation"], size: 12}
+  q6: {tone: slate, width: 270, tag: "Question 6", title: "Must stay a traditional account?", body: ["=The service supports no managed account (unconstrained delegation is moved to constrained first, never kept)"], size: 12}
   q7: {tone: slate, width: 270, tag: "Question 7", title: "Needs Kerberos, with a Windows Server 2025 domain controller and every host on 2025?", size: 12}
   q8: {tone: slate, width: 270, tag: "Question 8", title: "Needs Kerberos, in any other case (an sMSA too)?", size: 12}
   o1: {tone: slate, width: 240, tag: "Retire", title: "Retire it", body: ["=Through the decommission process"], size: 12}
-  o2: {tone: blue, width: 240, tag: "Replatform", title: "Managed identity", body: ["=User-assigned preferred"], size: 12}
-  o3: {tone: blue, width: 240, tag: "Replatform", title: "Federated credential", body: ["=On an app registration or a user-assigned managed identity"], size: 12}
-  o4: {tone: blue, width: 240, tag: "Replatform", title: "Arc identity, or a certificate", body: ["=The Arc-enabled server's system-assigned managed identity; otherwise an app registration with a certificate"], size: 12}
+  o2: {tone: blue, width: 240, tag: "Re-Platform", title: "Managed identity", body: ["=User-assigned preferred"], size: 12}
+  o3: {tone: blue, width: 240, tag: "Re-Platform", title: "Federated credential", body: ["=On an app registration or a user-assigned managed identity"], size: 12}
+  o4: {tone: blue, width: 240, tag: "Re-Platform", title: "Arc identity, or a certificate", body: ["=The Arc-enabled server's system-assigned managed identity; otherwise an app registration with a certificate"], size: 12}
   o5: {tone: amber, width: 240, tag: "Keep · time-limited exception", title: "Keep the gMSA or dMSA", body: ["=SPN owner; end date no later than program G5"], size: 12}
   o6: {tone: amber, width: 240, tag: "KeepKerberos · time-limited exception", title: "Keep it on Kerberos", body: ["=The authorizing official accepts it; SPN owner; end date by the standard's rule"], size: 12}
-  o7: {tone: green, width: 240, tag: "Replatform", title: "dMSA (Migration B)", body: ["=Migrated from the old account"], size: 12}
-  o8: {tone: green, width: 240, tag: "Replatform", title: "gMSA (Migration A)", body: ["=An sMSA is replaced by a gMSA"], size: 12}
+  o7: {tone: green, width: 240, tag: "Re-Platform", title: "dMSA (Migration B)", body: ["=Migrated from the old account"], size: 12}
+  o8: {tone: green, width: 240, tag: "Re-Platform", title: "gMSA (Migration A)", body: ["=An sMSA is replaced by a gMSA"], size: 12}
   q9: {tone: violet, width: 530, tag: "Question 9, for every target from questions 5 to 8", title: "Needs Kerberos to a resource with no Entra equivalent?", body: ["=Yes: it also goes on the Kerberos island list, with its end date, until that resource is retired or replatformed"], size: 12}
 ranks:
   - [q1, o1]
