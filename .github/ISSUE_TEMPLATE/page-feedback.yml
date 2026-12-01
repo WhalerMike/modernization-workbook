@@ -1,0 +1,58 @@
+name: Page feedback
+description: Tell us whether a page helped, what was missing, or what a search didn't find.
+title: "Page feedback: "
+labels: ["page-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us. This issue is **public**: don't include anything internal to your agency, names, or other sensitive information. The site collects nothing else about you; this form is the only feedback it gets. Feedback is read each quarter and used to refine the site's recommendations (`scripts/feedback_summary.py`).
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The page's address. The link you followed fills this in.
+      placeholder: https://whalermike.github.io/modernization-workbook/...
+    validations:
+      required: false
+  - type: input
+    id: search
+    attributes:
+      label: Search
+      description: If you searched and didn't find what you needed, the words you searched for. The search page's link fills this in.
+    validations:
+      required: false
+  - type: dropdown
+    id: useful
+    attributes:
+      label: Was it useful?
+      options:
+        - "Yes"
+        - "Partly"
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What were you trying to do, and what was missing or wrong?
+      description: A sentence or two is enough. Say what you looked for, or what you expected to find on the page.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role (optional)
+      options:
+        - Identity engineer
+        - Endpoint engineer
+        - Security operations
+        - Cloud and platform engineer
+        - Developer
+        - ISSO and assessor
+        - Program lead and service owner
+        - HR and governance analyst
+        - Executive
+        - Other
+    validations:
+      required: false

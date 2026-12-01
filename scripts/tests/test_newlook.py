@@ -354,6 +354,20 @@ class Context(unittest.TestCase):
             finally:
                 self.site.data["tasks"] = good
 
+    def test_every_page_asks_for_feedback_and_nothing_else(self) -> None:
+        """Phase 4: one link to the page-feedback form at the foot of every page; no tracking."""
+        for p in ("docs/books/guides/one-page-ask.md", "docs/new-look/index.md", "docs/training/pki/index.md"):
+            bottom = self.site.context(p)["bottom"]
+            self.assertIn("template=page-feedback.yml", bottom)
+            self.assertIn("page=" + bctx.urllib.parse.quote(bctx.page_url(p), safe=""), bottom)
+        self.assertIn("Page+feedback%3A+home+page", bctx.feedback_link("docs/new-look/index.md"))
+        search = (REPO / "docs/new-look/search.md").read_text(encoding="utf-8")
+        self.assertIn('id="nl-s-feedback"', search)
+        for f in (REPO / "_quarto.yml", REPO / "newlook/_quarto-newlook.yml"):
+            text = f.read_text(encoding="utf-8").lower()
+            for tracker in ("google-analytics", "googletagmanager", "plausible", "goatcounter", "cookie-consent"):
+                self.assertNotIn(tracker, text)
+
     def test_labels_are_from_the_short_list(self) -> None:
         cfg = self.site.data["doc-types"]
         allowed = {label for _, label in cfg["rules"]} | set(cfg["doc-types"].values()) | {cfg["fallback"]}

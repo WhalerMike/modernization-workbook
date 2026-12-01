@@ -73,6 +73,10 @@ body.quarto-dark.fmw-new-look {
 .nl-more-ways p { margin: 0 0 .6rem; }
 .nl-quick-label { font-weight: 600; color: var(--nl-navy); }
 
+/* Phase 4: the feedback line at the foot of every page and under search results. */
+.nl-feedback { margin: 1.5rem 0 0; font-size: .92rem; }
+.nl-feedback-note { color: #5a6878; }
+
 /* Common tasks (tasks.md): the ways in by intent, as one row of links. */
 .nl-doors ul { list-style: none; padding: 0; margin: 1rem 0 1.5rem; display: grid;
   grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .6rem; }
