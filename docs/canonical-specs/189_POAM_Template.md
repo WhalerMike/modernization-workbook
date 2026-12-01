@@ -7,7 +7,7 @@ date: 2026-12-01
 ::: {.callout-note}
 ## Canonical the Federal Modernization Program Specification
 
-**FMP_189** — status: **Current** — version: **1.1**
+**FMP_189** — status: **Current** — version: **1.2**
 
 The workbook's recommended POA&M isn't a form someone fills in. It is an OSCAL document generated from the evidence, so this page points to the parts that define and produce it instead of repeating them.
 :::
@@ -19,7 +19,7 @@ The workbook's recommended POA&M isn't a form someone fills in. It is an OSCAL d
 | What an entry needs | [Book 14, Chapter 11: The plan of action and milestones](../books/b14-compliance/11-the-authorization-package.md#the-plan-of-action-and-milestones) | CA-5 and SP 800-37 Task A-6: the tasks, resources, milestones and scheduled completion dates, and the authorizing official's review |
 | Dispositions | The same section's disposition table | Actionable drift and lapsed acceptance are `open`; a governed exception is `deviation-approved`; an item closes only on re-test evidence |
 | The generator | [`examples/drift-pipeline/python/oscal_export.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/python/oscal_export.py) and its [README section](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/README.md#oscal-output-first-slice) | Writes `assessment-results.json` and `poam.json` (OSCAL 1.2.3) from an evidence package, and validates both against NIST's pinned schemas |
-| Accepted risk | The acceptance register the generator reads (`fmp-acceptances/1`; a fixture is in `examples/drift-pipeline/oscal/tests/fixtures/acceptances.json`) | One entry per accepted finding: its reference, the finding's fingerprint and the date the acceptance expires |
+| Accepted risk and the authorization decision | The acceptance register the generator reads (schema `data/schemas/acceptance-register.schema.json`; a sample is `examples/drift-pipeline/oscal/tests/fixtures/acceptances.json`) | One entry per accepted finding: its reference, the finding's fingerprint, the date the acceptance expires and the decision it was granted under; and (`fmp-acceptances/2`) the system-level decision: type, date, the authorizing official's role, terms, residual risk, review frequency and next review |
 | Which controls a check evidences | [`examples/drift-pipeline/data/check-controls.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/data/check-controls.json) | The validation kit's check IDs and tracks, mapped to SP 800-53 controls; a draft for the agency to review |
 | Where a gap closes | [Book 13, Chapter 12: Three ways a gap closes](../books/b13-governance/12-governance-at-scale.md#three-ways-a-gap-closes) | Configuration, a compensating control or acceptance, and the gap closure register |
 
@@ -30,8 +30,10 @@ Each failing finding becomes three linked OSCAL objects. The field names are OSC
 | OSCAL object | Fields the generator sets | Comes from |
 |---|---|---|
 | Observation | `title`, `methods` (`TEST`), `collected`, `props`: `fingerprint`, `check-id`, `severity`, `read-this-run` | The finding and the run time in the evidence package |
-| Risk | `status`, `deadline`, `props`: `disposition`, `fingerprint`, and for a governed exception `acceptance-ref` and `acceptance-expires` | The disposition rule; the deadline is the acceptance expiry, or the run date plus the due days (30 by default) |
+| Risk | `status`, `deadline`, `props`: `disposition`, `fingerprint`, and for a governed exception `acceptance-ref`, `acceptance-expires` and `authorization-decision` | The disposition rule; the deadline is the acceptance expiry, or the run date plus the due days (30 by default) |
 | POA&M item | `uuid` (stable across runs, so an item keeps its history), `title`, `related-observations`, `related-risks`, `props`: `disposition`, `fingerprint`, `control-id` | The finding's fingerprint and the check-to-control map |
+| Document metadata | `props`: `authorization-decision`, `authorization-type`, `authorization-decided`, `authorizing-official-role`, `authorization-review-frequency`, `authorization-next-review`, `authorization-review-overdue`, `residual-risk-level` | The decision in force on the run's date; `none-recorded` when the register holds none |
+| Assessment results finding | `target`: `objective-id` | The SP 800-53A objective the check-to-control map declares for the control |
 
 To produce and check one:
 

@@ -75,6 +75,7 @@ METHODS = ("EXAMINE", "INTERVIEW", "TEST")
 REQUIRED = ("authority", "ksis", "objective", "method", "frequency")
 KIT_SCHEMA = REPO / "data" / "schemas" / "kit-requirements.schema.json"
 CHECK_CONTROLS = REPO / "examples" / "drift-pipeline" / "data" / "check-controls.json"
+SAMPLE_REGISTER = REPO / "examples" / "drift-pipeline" / "oscal" / "tests" / "fixtures" / "acceptances.json"
 HR_STEPS = "examples/hr-lifecycle/deploy/evidence.py"
 COLUMNS = [
     ("control", "Control"),
@@ -352,10 +353,14 @@ def trace_problems(spine: dict, root: Path = REPO) -> list[str]:
 
 def coverage(spine: dict, root: Path = REPO) -> list[tuple[str, int]]:
     """Rows of the spine that reach each link of Book 14's trace. A row reaches the finding link
-    when the OSCAL export's check-to-control map sends a validation-kit check to its control."""
+    when the OSCAL export's check-to-control map sends a validation-kit check to its control, and
+    the decision link when it also reaches findings and the sample acceptance register records a
+    system-level decision (fmp-acceptances/2), which the export writes into the POA&M."""
     rows = [r for t in spine["tables"].values() for r in t["rows"]]
     cmap = json.loads((root / CHECK_CONTROLS.relative_to(REPO)).read_text(encoding="utf-8"))
     mapped = {c for v in list(cmap.get("tracks", {}).values()) + list(cmap.get("checks", {}).values()) for c in v}
+    register = root / SAMPLE_REGISTER.relative_to(REPO)
+    decisions = json.loads(register.read_text(encoding="utf-8")).get("decisions") if register.is_file() else None
     cache: dict[str, dict[str, dict]] = {}
 
     def produced(ref: str) -> bool:
@@ -376,6 +381,8 @@ def coverage(spine: dict, root: Path = REPO) -> list[tuple[str, int]]:
          sum(bool(r.get("evidence")) and all(produced(e) for e in r["evidence"]) for r in rows)),
         ("Assessment procedure (SP 800-53A objective and method)", sum(bool(r.get("objective") and r.get("method")) for r in rows)),
         ("Finding and POA&M (a validation-kit check maps to the control)", sum(r["control"] in mapped for r in rows)),
+        ("Authorization decision (the POA&M carries a decision record)",
+         sum(r["control"] in mapped for r in rows) if decisions else 0),
         ("Monitoring frequency (Chapter 11 category)", sum(bool(r.get("frequency")) for r in rows)),
     ]
 

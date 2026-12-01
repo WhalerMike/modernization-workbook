@@ -1,5 +1,5 @@
 {
-  "_comment": "Illustrative map from validation kit check IDs to NIST SP 800-53 Rev. 5 controls, for oscal_export.py. A first draft to review, not a determination: the agency decides which controls a check evidences. A check not listed under 'checks' takes its track's controls. Control IDs are written as in the SP 800-53 text; the converter lowercases them for OSCAL.",
+  "_comment": "Illustrative map from validation kit check IDs to NIST SP 800-53 Rev. 5 controls, for oscal_export.py. A first draft to review, not a determination: the agency decides which controls a check evidences. A check not listed under 'checks' takes its track's controls. A control is listed only where a check reads the setting it is about: no check reads multifactor authentication or audit retention settings, so IA-2 and AU-11 aren't here. Control IDs are written as in the SP 800-53 text; the converter lowercases them for OSCAL. 'objectives' declares, for every control used here (and CA-7, the fallback), the SP 800-53A assessment objective a finding targets, as NIST's OSCAL SP 800-53 Rev. 5 catalog names it (read December 1, 2026); the converter refuses a map that leaves one out.",
   "schema": "fmp-check-controls/1",
   "tracks": {
     "HR": ["AC-2", "IA-4"],
@@ -7,7 +7,9 @@
     "INT": ["CM-8", "CM-6"],
     "ARC": ["CM-8", "CM-6"],
     "NPI": ["IA-5", "AC-6"],
-    "CA": ["AC-3", "AC-6"]
+    "CA": ["AC-3", "AC-6"],
+    "SYNC": ["AC-2"],
+    "PIV": ["IA-5(2)"]
   },
   "checks": {
     "VK-HR-05": ["AC-2", "PS-4"],
@@ -16,8 +18,25 @@
     "VK-ARC-03": ["CM-6", "CM-2"],
     "VK-ARC-05": ["SI-2", "RA-5"],
     "VK-ARC-06": ["AC-6", "AC-2"],
+    "VK-NPI-01": ["AC-2"],
     "VK-NPI-02": ["IA-5"],
     "VK-NPI-05": ["AC-6"],
-    "VK-NPI-08": ["AC-2", "IA-4"]
+    "VK-NPI-08": ["AC-2", "IA-4"],
+    "VK-SYNC-02": ["CM-6"]
+  },
+  "objectives": {
+    "AC-2": "ac-2_obj.f",
+    "AC-3": "ac-3_obj",
+    "AC-6": "ac-6_obj",
+    "CA-7": "ca-7_obj.d",
+    "CM-2": "cm-2_obj.a",
+    "CM-6": "cm-6_obj.b",
+    "CM-8": "cm-8_obj.a",
+    "IA-4": "ia-4_obj.c",
+    "IA-5": "ia-5_obj.f",
+    "IA-5(2)": "ia-5.2_obj.a",
+    "PS-4": "ps-4_obj.a",
+    "RA-5": "ra-5_obj.a",
+    "SI-2": "si-2_obj.a"
   }
 }

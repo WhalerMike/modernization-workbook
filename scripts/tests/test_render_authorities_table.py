@@ -167,6 +167,12 @@ class TraceTest(unittest.TestCase):
         self.assertEqual(cov["Evidence producer (every named step has a script)"], 1)
         self.assertEqual(cov["Finding and POA&M (a validation-kit check maps to the control)"], 1)
         self.assertEqual(cov["KSIs from Book 13, Appendix A"], 2)
+        self.assertEqual(cov["Authorization decision (the POA&M carries a decision record)"], 0)
+        reg = self.root / r.SAMPLE_REGISTER.relative_to(r.REPO)
+        reg.parent.mkdir(parents=True, exist_ok=True)
+        reg.write_text(json.dumps({"schema": "fmp-acceptances/2", "decisions": [{"ref": "AD-1"}], "acceptances": []}), encoding="utf-8")
+        cov = dict(r.coverage(spine(row("AC-2"), row("AC-2(3)")), self.root))
+        self.assertEqual(cov["Authorization decision (the POA&M carries a decision record)"], 1)
 
     def test_a_table_can_choose_its_columns(self):
         t = {"caption": "c", "columns": ["control", "evidence"],

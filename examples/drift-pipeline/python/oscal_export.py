@@ -17,6 +17,15 @@ open); one with an in-date acceptance is a governed exception (deviation-approve
 expired before the run's date is a lapsed acceptance (open). The acceptance register is an input; this
 script doesn't decide acceptances.
 
+The register (data/schemas/acceptance-register.schema.json at the repository root) may also hold the
+system-level authorization decisions (schema fmp-acceptances/2): type, date, the authorizing official's
+role, terms, the residual risk accepted, how often it is reviewed and when next. The decision in force on
+the run's date goes into both documents' metadata, and a governed exception's risk names the decision its
+acceptance was granted under. A decision past its next review is flagged, not dropped.
+
+Each assessment-results finding targets the SP 800-53A objective the check-to-control map declares for its
+control (`objectives`), never a made-up one; the map is refused if a control it uses has none.
+
 Exit codes: 0 done (or valid), 1 error, refusal or invalid output.
 """
 from __future__ import annotations
@@ -40,6 +49,11 @@ DEFAULT_CONTROL_MAP = DATA / "check-controls.json"
 SCHEMAS = {"assessment-results": DATA / "oscal-1.2.3" / "oscal_assessment-results_schema.json",
            "plan-of-action-and-milestones": DATA / "oscal-1.2.3" / "oscal_poam_schema.json"}
 ACCEPTANCE_SCHEMA = "fmp-acceptances/1"
+ACCEPTANCE_SCHEMAS = ("fmp-acceptances/1", "fmp-acceptances/2")    # 2 adds system-level decisions
+DECISION_FIELDS = ("ref", "system", "type", "decided", "authorizing_official_role", "terms", "residual_risk",
+                   "review_frequency", "next_review")
+DECISION_TYPES = ("authorization-to-operate", "common-control-authorization", "authorization-to-use",
+                  "denial-of-authorization")                    # SP 800-37 Rev. 2, Appendix F
 CONTROL_MAP_SCHEMA = "fmp-check-controls/1"
 FALLBACK_CONTROLS = ["CA-7"]                         # a check or track the map doesn't list
 
@@ -68,10 +82,25 @@ def prop(name: str, value: str) -> dict[str, str]:
 # ---------------------------------------------------------------- inputs
 
 def load_control_map(path: Path | None = None) -> dict[str, Any]:
-    data = dp.read_json(Path(path or DEFAULT_CONTROL_MAP))
+    where = path or DEFAULT_CONTROL_MAP
+    data = dp.read_json(Path(where))
     if data.get("schema") != CONTROL_MAP_SCHEMA:
-        raise dp.DriftError(f"{path or DEFAULT_CONTROL_MAP}: not a check-to-control map ({CONTROL_MAP_SCHEMA})")
+        raise dp.DriftError(f"{where}: not a check-to-control map ({CONTROL_MAP_SCHEMA})")
+    used = {c for v in list((data.get("tracks") or {}).values()) + list((data.get("checks") or {}).values()) for c in v}
+    objectives = data.get("objectives") or {}
+    for c in sorted(used | set(FALLBACK_CONTROLS)):
+        obj = objectives.get(c)
+        if not obj:
+            raise dp.DriftError(f"{where}: no SP 800-53A objective declared for {c} under 'objectives'")
+        if not (obj == f"{oscal_control_id(c)}_obj" or obj.startswith((f"{oscal_control_id(c)}_obj.", f"{oscal_control_id(c)}_obj-"))):
+            raise dp.DriftError(f"{where}: objective {obj} isn't one of {c}'s")
     return data
+
+
+def objective_for(control: str, cmap: dict[str, Any]) -> str:
+    """The declared SP 800-53A objective for a control (AC-2 or ac-2), as the OSCAL catalog names it (ac-2_obj.f)."""
+    by_id = {oscal_control_id(k): v for k, v in cmap["objectives"].items()}
+    return by_id[oscal_control_id(control)]
 
 
 def controls_for(check_id: str, track: str, cmap: dict[str, Any]) -> list[str]:
@@ -79,13 +108,57 @@ def controls_for(check_id: str, track: str, cmap: dict[str, Any]) -> list[str]:
     return list(found or FALLBACK_CONTROLS)
 
 
+def _date(path: Path, what: str, value: Any) -> None:
+    try:
+        dt.date.fromisoformat(str(value))
+    except ValueError:
+        raise dp.DriftError(f"{path}: {what} has a bad date {value!r}") from None
+
+
+def load_decisions(path: Path | None) -> list[dict[str, Any]]:
+    """The register's system-level authorization decisions (fmp-acceptances/2), oldest first. Schema 1 has none."""
+    if path is None:
+        return []
+    data = dp.read_json(Path(path))
+    if data.get("schema") not in ACCEPTANCE_SCHEMAS:
+        raise dp.DriftError(f"{path}: not an acceptance register ({', '.join(ACCEPTANCE_SCHEMAS)})")
+    out = []
+    for d in data.get("decisions", []):
+        for k in DECISION_FIELDS:
+            if d.get(k) in (None, "", []):
+                raise dp.DriftError(f"{path}: a decision has no '{k}'")
+        if d["type"] not in DECISION_TYPES:
+            raise dp.DriftError(f"{path}: decision {d['ref']} has an unknown type {d['type']!r}")
+        for k in ("decided", "next_review"):
+            _date(path, f"decision {d['ref']} {k}", d[k])
+        if d.get("termination"):
+            _date(path, f"decision {d['ref']} termination", d["termination"])
+        if not {"level", "statement"} <= set(d["residual_risk"]):
+            raise dp.DriftError(f"{path}: decision {d['ref']} residual_risk needs a level and a statement")
+        out.append(d)
+    refs = [d["ref"] for d in out]
+    if len(refs) != len(set(refs)):
+        raise dp.DriftError(f"{path}: two decisions share a ref")
+    for a in data.get("acceptances", []):
+        if a.get("decision") and a["decision"] not in refs:
+            raise dp.DriftError(f"{path}: acceptance {a.get('ref')} names decision {a['decision']}, which the register doesn't hold")
+    return sorted(out, key=lambda d: (d["decided"], d["ref"]))
+
+
+def decision_in_force(decisions: list[dict[str, Any]], as_of: str) -> dict[str, Any] | None:
+    """The latest decision made on or before the run's date."""
+    day = dt.date.fromisoformat(as_of[:10])
+    made = [d for d in decisions if dt.date.fromisoformat(d["decided"]) <= day]
+    return made[-1] if made else None
+
+
 def load_acceptances(path: Path | None) -> dict[str, dict[str, str]]:
     """The acceptance register, by finding fingerprint. None gives an empty register."""
     if path is None:
         return {}
     data = dp.read_json(Path(path))
-    if data.get("schema") != ACCEPTANCE_SCHEMA:
-        raise dp.DriftError(f"{path}: not an acceptance register ({ACCEPTANCE_SCHEMA})")
+    if data.get("schema") not in ACCEPTANCE_SCHEMAS:
+        raise dp.DriftError(f"{path}: not an acceptance register ({', '.join(ACCEPTANCE_SCHEMAS)})")
     out: dict[str, dict[str, str]] = {}
     for a in data.get("acceptances", []):
         for k in ("ref", "fingerprint", "expires"):
@@ -173,7 +246,23 @@ def _back_matter(ctx: dict[str, Any]) -> dict[str, Any]:
     return {"resources": res}
 
 
-def _metadata(ctx: dict[str, Any], title: str) -> dict[str, Any]:
+def _decision_props(decision: dict[str, Any] | None, as_of: str) -> list[dict[str, str]]:
+    """The authorization decision in force, as properties: the authorizing official's, recorded, not made here."""
+    if decision is None:
+        return [prop("authorization-decision", "none-recorded")]
+    overdue = dt.date.fromisoformat(decision["next_review"]) < dt.date.fromisoformat(as_of[:10])
+    out = [prop("authorization-decision", decision["ref"]), prop("authorization-type", decision["type"]),
+           prop("authorization-decided", decision["decided"]), prop("authorizing-official-role", decision["authorizing_official_role"]),
+           prop("authorization-review-frequency", decision["review_frequency"]),
+           prop("authorization-next-review", decision["next_review"]),
+           prop("authorization-review-overdue", "true" if overdue else "false"),
+           prop("residual-risk-level", decision["residual_risk"]["level"])]
+    if decision.get("termination"):
+        out.append(prop("authorization-termination", decision["termination"]))
+    return out
+
+
+def _metadata(ctx: dict[str, Any], title: str, decision: dict[str, Any] | None = None) -> dict[str, Any]:
     m = ctx["manifest"]
     return {
         "title": title,
@@ -181,15 +270,18 @@ def _metadata(ctx: dict[str, Any], title: str) -> dict[str, Any]:
         "version": m["run_id"],
         "oscal-version": OSCAL_VERSION,
         "props": [prop("run-id", m["run_id"]), prop("cloud", str(m["cloud"])), prop("mode", m["mode"]),
-                  prop("tenant-id", m["tenant_id"]), prop("evidence-manifest-sha256", ctx["manifest_sha256"])],
+                  prop("tenant-id", m["tenant_id"]), prop("evidence-manifest-sha256", ctx["manifest_sha256"])]
+                 + _decision_props(decision, m["as_of"]),
     }
 
 
 def build(package_dir: Path, register: dict[str, dict[str, str]], cmap: dict[str, Any], *, include_names: bool = False,
-          due_days: int = 30, ssp_href: str = "ssp.json", ap_href: str = "assessment-plan.json") -> dict[str, dict[str, Any]]:
+          due_days: int = 30, ssp_href: str = "ssp.json", ap_href: str = "assessment-plan.json",
+          decisions: list[dict[str, Any]] | None = None) -> dict[str, dict[str, Any]]:
     """Both documents, from one verified evidence package: {'assessment-results': doc, 'poam': doc}."""
     ctx = _context(package_dir)
     m, report = ctx["manifest"], ctx["report"]
+    decision = decision_in_force(decisions or [], m["as_of"])
     run, tenant, as_of = m["run_id"], m["tenant_id"], _stamp(m["as_of"])
     mode_note = " Fixture run: not evidence about a tenant." if m["mode"] == "Fixture" else ""
     back = _back_matter(ctx)
@@ -232,6 +324,8 @@ def build(package_dir: Path, register: dict[str, dict[str, str]], cmap: dict[str
         }
         if acc:
             risk_props += [prop("acceptance-ref", acc["ref"]), prop("acceptance-expires", acc["expires"])]
+            if acc.get("decision"):
+                risk_props.append(prop("authorization-decision", acc["decision"]))
             risk["deadline"] = f"{acc['expires']}T00:00:00Z"
         else:
             risk["deadline"] = _due(m["as_of"], due_days)
@@ -287,7 +381,7 @@ def build(package_dir: Path, register: dict[str, dict[str, str]], cmap: dict[str
             "uuid": uid("finding", run, cid),
             "title": f"{cid.upper()}: not satisfied",
             "description": f"{len(pairs)} failing finding(s) from the validation kit map to {cid.upper()} this run.",
-            "target": {"type": "objective-id", "target-id": f"{cid}_obj",
+            "target": {"type": "objective-id", "target-id": objective_for(cid, cmap),
                        "status": {"state": "not-satisfied", "reason": "fail"}},
             "related-observations": [{"observation-uuid": o} for o in sorted({p[0] for p in pairs})],
             "related-risks": [{"risk-uuid": r} for r in sorted({p[1] for p in pairs})],
@@ -309,14 +403,14 @@ def build(package_dir: Path, register: dict[str, dict[str, str]], cmap: dict[str
     }
     ar = {"assessment-results": {
         "uuid": uid("assessment-results", run),
-        "metadata": _metadata(ctx, f"Assessment results: {title_run}"),
+        "metadata": _metadata(ctx, f"Assessment results: {title_run}", decision),
         "import-ap": {"href": ap_href},
         "results": [result],
         "back-matter": back,
     }}
     poam = {"plan-of-action-and-milestones": {
         "uuid": uid("poam", run),
-        "metadata": _metadata(ctx, f"Plan of action and milestones: {title_run}"),
+        "metadata": _metadata(ctx, f"Plan of action and milestones: {title_run}", decision),
         "import-ssp": {"href": ssp_href},
         "observations": observations + closed_obs,
         "risks": risks + closed_risks,
@@ -355,7 +449,7 @@ def main(argv: list[str] | None = None) -> int:
     e = sub.add_parser("export", help="write assessment-results.json and poam.json")
     e.add_argument("--package", type=Path, required=True, help="an evidence package folder (<evidence-dir>/<run-id>)")
     e.add_argument("--out", type=Path, required=True)
-    e.add_argument("--acceptances", type=Path, help="the acceptance register (fmp-acceptances/1)")
+    e.add_argument("--acceptances", type=Path, help="the acceptance register (fmp-acceptances/1 or /2)")
     e.add_argument("--control-map", type=Path, help="check-to-control map (default: data/check-controls.json)")
     e.add_argument("--include-names", action="store_true", help="put object names in titles and descriptions")
     e.add_argument("--due-days", type=int, default=30, help="days from the run to the deadline on an open item (an assumption; default 30)")
@@ -367,7 +461,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if args.cmd == "export":
             docs = build(args.package, load_acceptances(args.acceptances), load_control_map(args.control_map),
-                         include_names=args.include_names, due_days=args.due_days, ssp_href=args.ssp_href, ap_href=args.ap_href)
+                         include_names=args.include_names, due_days=args.due_days, ssp_href=args.ssp_href, ap_href=args.ap_href,
+                         decisions=load_decisions(args.acceptances))
             dp.write_text(args.out / "assessment-results.json", dp.dump_json(docs["assessment-results"]))
             dp.write_text(args.out / "poam.json", dp.dump_json(docs["poam"]))
             counts: dict[str, int] = {}

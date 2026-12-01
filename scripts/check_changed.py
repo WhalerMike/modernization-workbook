@@ -351,6 +351,8 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
         parts = p.split("/")
         if len(parts) > 2 and parts[0] == "examples" and parts[1] in tested:
             add("example-tests", parts[1])
+        if p == "data/schemas/acceptance-register.schema.json":    # the OSCAL tests validate the sample against it
+            add("example-tests", "drift-pipeline")
     if any(p in ("scripts/run_example_tests.py", ".github/workflows/pr-checks.yml") for p in every):
         tasks["example-tests"] = ["*"]              # the runner or the workflow changed: every kit's tests
     for p in live:

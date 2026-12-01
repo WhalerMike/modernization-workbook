@@ -30,7 +30,7 @@ def pkg(tmp_path):
 
 @pytest.fixture()
 def docs(pkg):
-    return o.build(pkg, o.load_acceptances(ACCEPT), o.load_control_map())
+    return o.build(pkg, o.load_acceptances(ACCEPT), o.load_control_map(), decisions=o.load_decisions(ACCEPT))
 
 
 def poam(docs):
@@ -187,3 +187,95 @@ def test_cli_writes_both_files_and_validates(pkg, tmp_path, capsys):
 
 def test_cli_refuses_a_missing_package(tmp_path):
     assert o.main(["export", "--package", str(tmp_path / "nope"), "--out", str(tmp_path / "o")]) == 1
+
+
+# ---------------------------------------------------------------- the decision record and declared objectives
+
+REGISTER_SCHEMA = KIT.parents[1] / "data" / "schemas" / "acceptance-register.schema.json"
+
+
+def meta(doc):
+    return {p["name"]: p["value"] for p in next(iter(doc.values()))["metadata"]["props"]}
+
+
+def test_the_decision_in_force_is_in_both_documents(docs):
+    for doc in docs.values():
+        m = meta(doc)
+        assert m["authorization-decision"] == "AD-2026-001"
+        assert m["authorization-type"] == "authorization-to-operate"
+        assert m["authorization-review-frequency"] == "quarterly"
+        assert m["authorization-next-review"] == "2026-12-31"
+        assert m["authorization-review-overdue"] == "false"
+        assert m["residual-risk-level"] == "moderate"
+        assert "authorization-termination" not in m          # ongoing authorization: no termination date
+
+
+def test_a_governed_exception_names_its_decision(docs):
+    gov = risk_by_prop(docs, "disposition", "governed_exception")
+    assert {"name": "authorization-decision", "ns": o.NS, "value": "AD-2026-001"} in gov[0]["props"]
+    lapsed = risk_by_prop(docs, "disposition", "lapsed_acceptance")
+    assert not [p for p in lapsed[0]["props"] if p["name"] == "authorization-decision"]
+
+
+def test_no_decision_is_recorded_as_none(pkg):
+    docs = o.build(pkg, o.load_acceptances(ACCEPT), o.load_control_map())
+    assert meta(docs["poam"])["authorization-decision"] == "none-recorded"
+
+
+def test_decision_in_force_and_overdue_review():
+    a = {"ref": "A", "decided": "2026-01-10", "next_review": "2026-04-10"}
+    b = {"ref": "B", "decided": "2026-11-01", "next_review": "2027-02-01"}
+    assert o.decision_in_force([a, b], "2026-10-29T06:17:00Z") is a
+    assert o.decision_in_force([a, b], "2026-11-02T00:00:00Z") is b
+    assert o.decision_in_force([b], "2026-10-29T00:00:00Z") is None
+    full = dict(a, type="authorization-to-operate", authorizing_official_role="AO", review_frequency="quarterly",
+                residual_risk={"level": "low", "statement": "s"})
+    assert {"name": "authorization-review-overdue", "ns": o.NS, "value": "true"} in o._decision_props(full, "2026-10-29")
+
+
+def test_bad_decisions_are_refused(tmp_path):
+    reg = json.loads(ACCEPT.read_text(encoding="utf-8"))
+    bad = tmp_path / "r.json"
+    for change, message in ((lambda r: r["decisions"][0].pop("terms"), "no 'terms'"),
+                            (lambda r: r["decisions"][0].update(type="approved"), "unknown type"),
+                            (lambda r: r["decisions"][0].update(next_review="soon"), "bad date"),
+                            (lambda r: r["acceptances"][0].update(decision="AD-9"), "doesn't hold"),
+                            (lambda r: r["decisions"].append(dict(r["decisions"][0])), "share a ref")):
+        r = json.loads(json.dumps(reg))
+        change(r)
+        bad.write_text(json.dumps(r), encoding="utf-8")
+        with pytest.raises(d.DriftError, match=message):
+            o.load_decisions(bad)
+
+
+def test_a_schema_1_register_still_reads(tmp_path):
+    old = tmp_path / "r.json"
+    old.write_text(json.dumps({"schema": "fmp-acceptances/1", "acceptances": [
+        {"ref": "R", "fingerprint": "f", "expires": "2026-12-31"}]}), encoding="utf-8")
+    assert o.load_decisions(old) == [] and "f" in o.load_acceptances(old)
+
+
+def test_the_sample_register_follows_its_schema():
+    jsonschema = pytest.importorskip("jsonschema")
+    schema = json.loads(REGISTER_SCHEMA.read_text(encoding="utf-8"))
+    jsonschema.Draft202012Validator(schema).validate(json.loads(ACCEPT.read_text(encoding="utf-8")))
+
+
+def test_findings_target_the_declared_objectives(docs):
+    cmap = o.load_control_map()
+    res = docs["assessment-results"]["assessment-results"]["results"][0]
+    targets = {f["title"].split(":")[0].lower(): f["target"]["target-id"] for f in res["findings"]}
+    assert targets and all(t == o.objective_for(c, cmap) for c, t in targets.items())
+    assert targets["cm-6"] == "cm-6_obj.b" and not [t for t in targets.values() if t.endswith("_obj") and t == "cm-6_obj"]
+
+
+def test_a_map_without_an_objective_is_refused(tmp_path):
+    cmap = json.loads((KIT / "data" / "check-controls.json").read_text(encoding="utf-8"))
+    for change, message in ((lambda m: m["objectives"].pop("CM-6"), "no SP 800-53A objective declared for CM-6"),
+                            (lambda m: m["objectives"].update({"CM-6": "cm-7_obj.a"}), "isn't one of CM-6's")):
+        m = json.loads(json.dumps(cmap))
+        change(m)
+        f = tmp_path / "m.json"
+        f.write_text(json.dumps(m), encoding="utf-8")
+        with pytest.raises(d.DriftError, match=message):
+            o.load_control_map(f)
