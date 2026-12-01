@@ -1,0 +1,286 @@
+{
+  "_comment": "Where each result-assessment rule's findings get fixed (FMPResultAssessment). Each route names the workbook page that remediates the rule (a repository path, page#section; the kit's README where no site page covers it), more pages, the owner, the evidence that shows a finding is ready for closure, and one to three quotes (path:line) from the cited pages. 'low' confidence means no page gives exact steps for this rule and the route is the nearest one; the note says why. Same fields as the Zero Trust Assessment kit's finding families. The routing says where the work lives, not that a page closes anything: the owner and the assessor decide closure. scripts/tests/test_finding_routes.py checks every page, section and quote.",
+  "version": 1,
+  "routes": {
+    "RUN-INCOMPLETE": {
+      "page": "examples/start-kit/README.md#large-directories",
+      "alsoSee": [
+        "docs/books/b00-orientation/08-pre-flight-and-assessment.md#five-steps-from-default-read-to-approved-plans",
+        "examples/start-kit/README.md#prerequisites"
+      ],
+      "owner": "Steward (decides Gate G0), with the person running the assessment",
+      "ready": "A re-run (with -Resume) has every step complete in AssessmentManifest.json, so the result assessment raises no RUN-INCOMPLETE, and the delta is committed under the same run, as Gate G0's M-009 item requires.",
+      "confidence": "high",
+      "evidence": [
+        "examples/start-kit/README.md:303 — # A large forest, unattended, logging every step; if it stops, run the same line with -Resume.",
+        "examples/start-kit/README.md:191 — a missing module fails that collector alone and the run continues",
+        "docs/books/b00-orientation/08-pre-flight-and-assessment.md:236 — with provenance on every file (M-009)."
+      ],
+      "note": "The re-run procedure is in the kit's README, not on a site page. Book 00 Chapter 08 supplies the gate criterion, not the fix."
+    },
+    "RUN-INPUT-CHANGED": {
+      "page": "examples/start-kit/README.md#what-a-run-writes",
+      "alsoSee": [
+        "docs/books/b01-transformation-arc/10-analyzing-the-estate.md#provenance-bound-output",
+        "docs/books/b00-orientation/08-pre-flight-and-assessment.md#five-steps-from-default-read-to-approved-plans"
+      ],
+      "owner": "Steward, with the person running the assessment",
+      "ready": "A re-run whose input files stay unchanged while it reads them, so AssessmentManifest.json's InputsChanged list is empty and the result assessment raises no RUN-INPUT-CHANGED.",
+      "confidence": "low",
+      "evidence": [
+        "examples/start-kit/README.md:322 — InputManifest.json        written before any read: every input file",
+        "examples/start-kit/README.md:329 — InputsChanged: any input file whose hash changed during the run",
+        "docs/books/b01-transformation-arc/10-analyzing-the-estate.md:81 — The engine rejects a run without provenance."
+      ],
+      "note": "No page says what to do when an input changes mid-run; the README says how the change is recorded. 'Freeze the inputs and re-run' follows from the provenance principle, but no page states it."
+    },
+    "SPN-DUPLICATE": {
+      "page": "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md#repair-a-collision",
+      "alsoSee": [
+        "docs/books/guides/service-account-migration.md#spns",
+        "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md#verification-and-rollback"
+      ],
+      "owner": "SPN owner (a named person, per the service account guide), with the AD administrators running setspn under change control",
+      "ready": "Each SPN is left on exactly one enabled account, the one the service runs as. Re-running detection reports zero critical collisions, and klist or auth_scheme shows Kerberos from a remote client.",
+      "confidence": "high",
+      "evidence": [
+        "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md:134 — remove the SPN from the **disabled or wrong** account, leaving exactly one enabled owner",
+        "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md:169 — Spec3-D1.7 should report zero CRITICAL collisions",
+        "docs/books/guides/service-account-migration.md:83 — A given SPN can be registered on only one account"
+      ],
+      "note": "R06 is written for MSSQLSvc, but the collision repair (setspn -L, -Q, -D) applies to any service class."
+    },
+    "SPN-ORPHAN-HOST": {
+      "page": "docs/books/b01-transformation-arc/07-compute-transformation.md#kerberos-and-spn-retirement",
+      "alsoSee": [
+        "docs/books/guides/msa-request-pack.md#changes",
+        "docs/books/guides/service-account-migration.md#spns"
+      ],
+      "owner": "SPN owner (a named person, per the service account guide)",
+      "ready": "The SPN owner records a Retire decision for the SPN whose host no longer exists. The SPN is removed with setspn -D (a RemoveSpn change for a managed account), and the next result assessment's delta shows the finding resolved.",
+      "confidence": "low",
+      "evidence": [
+        "docs/books/b01-transformation-arc/07-compute-transformation.md:85 — **Retire** it, often the cheapest option for end-of-life applications.",
+        "docs/books/guides/msa-request-pack.md:350 — `RemoveSpn` | The SPNs removed",
+        "docs/books/guides/service-account-migration.md:91 — makes sure it's removed when the account retires"
+      ],
+      "note": "No page addresses an SPN whose host is gone. Book 01 gives the per-SPN decision (migrate, retire, island). The RemoveSpn change covers only gMSAs and dMSAs; for a user account, use R06's setspn -D pattern (#repair-a-collision)."
+    },
+    "SPN-ORPHAN-ACCOUNT": {
+      "page": "docs/books/guides/non-person-identity-implementation.md#decommissioning-disable-first-then-delete",
+      "alsoSee": [
+        "docs/books/guides/service-account-migration.md#decision-path",
+        "docs/books/guides/non-person-identity-implementation.md#step-1-inventory-every-non-person-identity"
+      ],
+      "owner": "Application owners (decide Retire under D-NP3), with the identity governance office",
+      "ready": "Staleness is confirmed against domain controller and Entra sign-in logs. The account is then either kept with an owner, or disabled and deleted 90 days later with no sign-in seen, after its SPN dependencies are checked, through the decommission ticket.",
+      "confidence": "high",
+      "evidence": [
+        "docs/books/guides/non-person-identity-implementation.md:607 — Delete 90 days after it's disabled, with no sign-in seen in that time, through the decommission ticket",
+        "docs/books/guides/non-person-identity-implementation.md:153 — Confirm it against domain controller and Entra sign-in logs",
+        "docs/books/guides/service-account-migration.md:115 — Is the account disabled, unused, or without an owner after inventory? | Retire it"
+      ]
+    },
+    "DELEG-UNCONSTRAINED-HOST": {
+      "page": "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md#linked-server-passthrough",
+      "alsoSee": [
+        "docs/books/b02-identity/08-assessing-the-forest.md#kerberos-delegation",
+        "docs/books/b01-transformation-arc/10-analyzing-the-estate.md#the-eleven-ingestion-streams"
+      ],
+      "owner": "Active Directory administrators, with the application owner who signs off the change",
+      "ready": "The host is moved to Entra authentication, constrained delegation or resource-based constrained delegation, and the application still works. The next run's DelegationReport.csv no longer lists the host as Unconstrained.",
+      "confidence": "low",
+      "evidence": [
+        "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md:151 — configure constrained delegation, or resource-based constrained delegation on the destination",
+        "docs/books/b01-transformation-arc/10-analyzing-the-estate.md:103 — Microsoft's guidance is to remove it or move to constrained delegation.",
+        "docs/books/b02-identity/08-assessing-the-forest.md:350 — every other unconstrained entry becomes a critical issue"
+      ],
+      "note": "No page gives a general procedure for removing unconstrained delegation from a computer that isn't a domain controller. R06 covers the SQL Server double hop only; Book 02 Chapter 08 (the assessment) and Book 01 Chapter 10 (the analysis) say what to do but give no steps."
+    },
+    "DELEG-UNCONSTRAINED-ACCOUNT": {
+      "page": "docs/books/b02-identity/08-assessing-the-forest.md#kerberos-delegation",
+      "alsoSee": [
+        "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md#linked-server-passthrough",
+        "docs/books/guides/service-account-migration.md#decision-path"
+      ],
+      "owner": "Active Directory administrators, with the application owner who signs off the change",
+      "ready": "The account is moved to constrained or resource-based constrained delegation, scoped to the SPNs it actually needs, and the application still works; TrustedForDelegation reads False and the next run's UserDelegationReport.csv no longer lists it as Unconstrained.",
+      "confidence": "low",
+      "evidence": [
+        "docs/books/b02-identity/08-assessing-the-forest.md:352 — Move each one to constrained or resource-based constrained delegation, scoped to the SPNs it actually needs.",
+        "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md:151 — configure constrained delegation, or resource-based constrained delegation on the destination"
+      ],
+      "note": "Follows Book 02 Chapter 08 (owner's decision, 2026-12-01): move the account to constrained delegation. The service account guide's decision path instead keeps an unconstrained account on Kerberos under the authorizing official's acceptance; that guide differs. No page gives steps to convert an account that isn't SQL Server's; R06 covers SQL Server's."
+    },
+    "PRIV-DELEGABLE": {
+      "page": "docs/books/b04-access/04-privileged-roles-and-tiers.md#the-programs-privilege-tiers",
+      "alsoSee": [
+        "docs/books/b02-identity/08-assessing-the-forest.md#kerberos-delegation"
+      ],
+      "owner": "Active Directory administrators, under the CISO's privileged-access model",
+      "ready": "Every Tier 0 account has 'Account is sensitive and cannot be delegated' set, with administrators added to Protected Users after testing and never service or computer accounts. The next run's PrivilegedDelegable.csv lists none.",
+      "confidence": "high",
+      "evidence": [
+        "docs/books/b04-access/04-privileged-roles-and-tiers.md:86 — Mark every Tier 0 account **Account is sensitive and cannot be delegated**",
+        "docs/books/b02-identity/08-assessing-the-forest.md:354 — Prefer the flag for administrator accounts; add Protected Users after testing",
+        "docs/books/b02-identity/08-assessing-the-forest.md:356 — `PrivilegedDelegable.csv` for privileged users that can still be delegated"
+      ],
+      "note": "Book 04 sets the standard; the testing caution and the report's name come from Book 02 Chapter 08."
+    },
+    "PRIV-ADMINCOUNT-ORPHAN": {
+      "page": "docs/books/b02-identity/09-building-the-entra-target.md#adminsdholder-and-protected-groups",
+      "alsoSee": [
+        "docs/books/b02-identity/07-read-only-discovery.md#protected-accounts-and-groups",
+        "docs/books/b02-identity/08-assessing-the-forest.md#privileged-users"
+      ],
+      "owner": "Active Directory administrators (directory hygiene; identity engineering decides)",
+      "ready": "Investigated as a lead, as Book 02 Chapter 09 says: recursive membership confirms the account is no longer privileged, its leftover protection is cleaned up, and the next run's AdminCountReport.csv no longer marks it OrphanedAdminCount.",
+      "confidence": "low",
+      "evidence": [
+        "docs/books/b02-identity/09-building-the-entra-target.md:175 — Treat it as a lead to investigate, not a finding.",
+        "docs/books/b02-identity/07-read-only-discovery.md:58 — That makes it a useful clean-up list, but it is not the current privileged population.",
+        "docs/books/b02-identity/08-assessing-the-forest.md:364 — The assessment reports those *orphaned* `adminCount=1` accounts."
+      ],
+      "note": "Follows Book 02 Chapter 09 (owner's decision, 2026-12-01): an orphaned adminCount is a lead to investigate, not a finding of a privileged account; the kit's recursive-membership check narrows it. No page gives the clean-up steps (clear adminCount, restore inheritance)."
+    },
+    "SVC-NO-HOST": {
+      "page": "docs/books/guides/service-account-migration.md#decision-path",
+      "alsoSee": [
+        "docs/books/guides/non-person-identity-implementation.md#step-1-inventory-every-non-person-identity",
+        "docs/books/guides/non-person-identity-implementation.md#decommissioning-disable-first-then-delete"
+      ],
+      "owner": "Application owners (decide Retire, re-platform or keep under D-NP3)",
+      "ready": "After checking domain controller and Entra sign-in logs, either the host and service that use the account are recorded, or it is retired through the disable-first decommission path.",
+      "confidence": "high",
+      "evidence": [
+        "docs/books/guides/service-account-migration.md:115 — Is the account disabled, unused, or without an owner after inventory? | Retire it",
+        "docs/books/guides/non-person-identity-implementation.md:153 — as a lead, not a verdict.",
+        "docs/books/guides/service-account-migration.md:218 — Record every host, every service, application pool and task that uses the account"
+      ],
+      "note": "Rule out SVC-SERVER-UNREACHABLE first: an account can show no host only because its server couldn't be read. The Non-Person Identity kit's matching rule is NPI-INV-10."
+    },
+    "SVC-NO-OWNER": {
+      "page": "docs/books/guides/non-person-identity-implementation.md#step-1f-owner",
+      "alsoSee": [
+        "docs/books/guides/non-person-identity-implementation.md#orphans"
+      ],
+      "owner": "Identity governance office (G1 gate owner; interim owner under the orphan rule)",
+      "ready": "VK-NPI-06 shows the account joined to a record with two named human owners and an HR-mastered federal sponsor. If nobody claims it, it is disabled under the orphan rule and retired.",
+      "confidence": "high",
+      "evidence": [
+        "docs/books/guides/non-person-identity-implementation.md:183 — Name two human technical owners for every non-person identity, AD service accounts, gMSAs and dMSAs included",
+        "docs/books/guides/non-person-identity-implementation.md:251 — Every row is joined to a record or listed as unowned.",
+        "docs/books/guides/non-person-identity-implementation.md:556 — For AD service accounts, an account with no owner after Step 1 is a retirement candidate"
+      ]
+    },
+    "SVC-SERVER-UNREACHABLE": {
+      "page": "examples/start-kit/README.md#rights-each-part-needs",
+      "alsoSee": [
+        "docs/books/b06-data-platform/r02-estate-discovery-and-consolidation-gate.md#the-rights-each-depth-of-discovery-needs",
+        "examples/start-kit/README.md#how-it-maps-servers-to-services"
+      ],
+      "owner": "Steward (the assessment run), with the server owners granting the Tier B read for the window",
+      "ready": "The assessment account gets remote WMI read and a WS-Management or DCOM path to the server. A re-run reads its services and it no longer appears in ServerServiceErrors.csv.",
+      "confidence": "high",
+      "evidence": [
+        "examples/start-kit/README.md:232 — a server the account can't read is listed in `ServerServiceErrors.csv`, not fatal",
+        "examples/start-kit/README.md:105 — A server that answers neither protocol goes to `ServerServiceErrors.csv` with both errors",
+        "docs/books/b06-data-platform/r02-estate-discovery-and-consolidation-gate.md:138 — a service list read with a lesser account can come back silently empty"
+      ],
+      "note": "The fix (rights and a network path) is in the kit's README; R02 is the site page with the same reasoning, for SQL Server hosts."
+    },
+    "PKI-ESCALATION": {
+      "page": "docs/books/b07-pki/03-hardening-what-stays.md#the-risk-scoring-matrix",
+      "alsoSee": [
+        "docs/books/b07-pki/03-hardening-what-stays.md#the-esc-taxonomy",
+        "docs/books/b07-pki/03-hardening-what-stays.md#the-migration-gate"
+      ],
+      "owner": "PKI and CA administrators (the CISO and ISSO approve the scored findings)",
+      "ready": "The class's fix is made under a change record with a CA backup first. The Defender for Identity assessment shows no exposed entities after its 24-hour refresh, or ESC5 passes a manual re-check, and a legitimate request still succeeds.",
+      "confidence": "high",
+      "evidence": [
+        "docs/books/b07-pki/03-hardening-what-stays.md:254 — Every row is a migration blocker until it's verified closed.",
+        "docs/books/b07-pki/03-hardening-what-stays.md:33 — remediated and verified before any certificate workload migrates",
+        "docs/books/b07-pki/03-hardening-what-stays.md:273 — ready for closure when every applicable state has evidence"
+      ],
+      "note": "Book 02 Chapter 08 hands PKI remediation to the PKI owner; the per-class fixes are under the ESC taxonomy's subsections."
+    },
+    "COMPUTER-STALE": {
+      "page": "docs/books/guides/intune-track-implementation.md#step-6.1-stale-device-cleanup",
+      "alsoSee": [
+        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md#stale-records",
+        "docs/books/b02-identity/08-assessing-the-forest.md#staleness"
+      ],
+      "owner": "Active Directory administrators (directory hygiene), with endpoint engineering for synced devices",
+      "ready": "Stale objects (both LastLogonDate and PasswordLastSet old) are disabled first, with keys exported. After the disable period with no report of a working device, they are deleted in AD, and the next reconciliation run shows the batch closed.",
+      "confidence": "low",
+      "evidence": [
+        "docs/books/guides/intune-track-implementation.md:464 — **Clean hybrid-joined devices in Active Directory** and let sync carry it",
+        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:498 — the first cleanup run disables, and doesn't delete, a small batch of the oldest stale objects",
+        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:513 — the next reconciliation run shows the batch's findings closed"
+      ],
+      "note": "The procedure is written for Entra and Intune device objects and reaches AD only for hybrid-joined devices. No page covers stale server or non-synced computer objects in AD."
+    },
+    "GROUP-CIRCULAR": {
+      "page": "docs/books/b02-identity/09-building-the-entra-target.md#nested-groups",
+      "alsoSee": [
+        "docs/books/b02-identity/08-assessing-the-forest.md#groups"
+      ],
+      "owner": "Identity engineering (decides directory hygiene), with the AD administrators doing the work",
+      "ready": "The nesting chain is flattened to direct membership or a dynamic rule with the same effective membership, the mapping is recorded for the audit trail, and the next run's CircularGroups.json is empty.",
+      "confidence": "low",
+      "evidence": [
+        "docs/books/b02-identity/09-building-the-entra-target.md:568 — So flatten deep AGDLP chains before they become cloud authorization",
+        "docs/books/b02-identity/09-building-the-entra-target.md:571 — Flatten to direct membership or a dynamic rule that produces the same effective membership.",
+        "docs/books/b02-identity/09-building-the-entra-target.md:572 — Record the mapping from the original nesting to the flattened result, for the audit trail."
+      ],
+      "note": "No page addresses a group nested in itself; Chapter 09's flattening of deep nesting is the nearest remediation."
+    },
+    "NPI-FINDING": {
+      "page": "docs/books/guides/non-person-identity-implementation.md#step-2-decide-each-identitys-target",
+      "alsoSee": [
+        "docs/books/guides/non-person-identity-implementation.md#step-5-convert-with-a-parallel-run",
+        "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#the-findings"
+      ],
+      "owner": "Application owner, with the identity governance office (G2 gate owners)",
+      "ready": "G2: the identity has a target and a decide-by date, and VK-NPI-06 shows the high-risk account scheduled in the first conversion wave or retired.",
+      "confidence": "high",
+      "evidence": [
+        "docs/books/guides/non-person-identity-implementation.md:307 — High-risk accounts go first: password never expires, or over-privileged",
+        "docs/books/guides/non-person-identity-implementation.md:314 — is scheduled in the first conversion wave or retired",
+        "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md:157 — A HIGH-risk identity, with its reasons and candidate target"
+      ],
+      "note": "The inventory's only Finding-severity rule is NPI-INV-01. Findings from the kit's other chapters keep their own rule ID in the title."
+    },
+    "NPI-WARN": {
+      "page": "docs/books/guides/non-person-identity-implementation.md#step-1-inventory-every-non-person-identity",
+      "alsoSee": [
+        "docs/books/guides/non-person-identity-implementation.md#step-3-set-the-credential-rules",
+        "docs/books/guides/non-person-identity-implementation.md#step-6-run-the-lifecycle"
+      ],
+      "owner": "Identity governance office (G1 gate owner)",
+      "ready": "Depends on the kit's own rule, shown in the finding's title: a stale lead is confirmed against sign-in logs; a single-owner app gets a second owner (VK-NPI-01); a secret or expired credential gets a credential target or a dated exception (VK-NPI-03); an unclassified object is joined to a record.",
+      "confidence": "low",
+      "evidence": [
+        "docs/books/guides/non-person-identity-implementation.md:153 — Confirm it against domain controller and Entra sign-in logs before anything is retired",
+        "docs/books/guides/non-person-identity-implementation.md:183 — Name two human technical owners for every non-person identity",
+        "docs/books/guides/non-person-identity-implementation.md:336 — managed identities first, then federated credentials, then certificates, with client secrets only by documented exception"
+      ],
+      "note": "NPI-WARN carries several of the kit's rules (NPI-INV-02 to 06 and 08 to 10), each fixed at a different step; routing on the kit's own rule ID would be finer."
+    },
+    "NPI-INFO": {
+      "page": "docs/books/guides/non-person-identity-implementation.md#sql-server",
+      "alsoSee": [
+        "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#the-findings"
+      ],
+      "owner": "Application owners, with the Data Platform plan's owners",
+      "ready": "The SQL Server or LDAP-bind account is handed to the Data Platform plan, joined to its record in Step 1, and run through VK-NPI-02 and VK-NPI-05 like any other principal.",
+      "confidence": "low",
+      "evidence": [
+        "docs/books/guides/non-person-identity-implementation.md:655 — Join every SQL application principal to its record in Step 1, and run VK-NPI-02 and VK-NPI-05",
+        "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md:163 — A SQL Server or LDAP-bind account handed to the Data Platform plan"
+      ],
+      "note": "NPI-INV-07 is a hand-off note, not a defect. LDAP-bind accounts have no matching section in the guide."
+    }
+  }
+}
