@@ -191,7 +191,7 @@ def test_cli_refuses_a_missing_package(tmp_path):
 
 # ---------------------------------------------------------------- the decision record and declared objectives
 
-REGISTER_SCHEMA = KIT.parents[1] / "data" / "schemas" / "acceptance-register.schema.json"
+REGISTER_SCHEMA = KIT / "data" / "acceptance-register.schema.json"
 
 
 def meta(doc):

@@ -17,7 +17,7 @@ open); one with an in-date acceptance is a governed exception (deviation-approve
 expired before the run's date is a lapsed acceptance (open). The acceptance register is an input; this
 script doesn't decide acceptances.
 
-The register (data/schemas/acceptance-register.schema.json at the repository root) may also hold the
+The register (data/acceptance-register.schema.json) may also hold the
 system-level authorization decisions (schema fmp-acceptances/2): type, date, the authorizing official's
 role, terms, the residual risk accepted, how often it is reviewed and when next. The decision in force on
 the run's date goes into both documents' metadata, and a governed exception's risk names the decision its

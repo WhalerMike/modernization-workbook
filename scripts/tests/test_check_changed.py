@@ -267,9 +267,6 @@ class NonSiteTasks(unittest.TestCase):
         self.assertNotIn("authorities", cc.non_site_tasks(mods("examples/zta-results/config/finding-families.json")))
         self.assertIn("unit-tests", cc.non_site_tasks(mods("scripts/render_authorities_table.py")))
 
-    def test_the_acceptance_register_schema_runs_the_oscal_tests(self):
-        self.assertIn("drift-pipeline", cc.non_site_tasks(mods("data/schemas/acceptance-register.schema.json"))["example-tests"])
-
     def test_unit_tests_run_when_the_checker_changes(self):
         self.assertIn("unit-tests", cc.non_site_tasks(mods("scripts/check_changed.py")))
         self.assertIn("unit-tests", cc.non_site_tasks(mods("scripts/tests/test_check_changed.py")))

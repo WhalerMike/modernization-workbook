@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://whalermike.github.io/modernization-workbook/data/schemas/acceptance-register.schema.json",
+  "$id": "https://whalermike.github.io/modernization-workbook/examples/drift-pipeline/data/acceptance-register.schema.json",
   "title": "Acceptance register",
   "description": "The authorizing official's decisions, as the drift pipeline's OSCAL export reads them (examples/drift-pipeline/python/oscal_export.py). 'acceptances' are finding-level: one per accepted finding, keyed by its fingerprint, with an expiry. 'decisions' (fmp-acceptances/2) are system-level: the authorization decision itself, with its terms, the residual risk accepted, the authorizing official's role and how often it is reviewed. An acceptance names the decision it was granted under in 'decision'. The export writes the current decision into the assessment results and the POA&M, and the decision reference onto each governed exception's risk. The workbook's recommended design; the authorizing official decides, and the register only records it. Schema 1 (acceptances only) is still read.",
   "type": "object",
