@@ -113,6 +113,10 @@ class MainTest(unittest.TestCase):
         self.assertFalse(k.in_scope(k.SOURCE.as_posix()))
         self.assertFalse(k.in_scope("docs/books/b19-developer-workbook/_verification/10.md"))
         self.assertTrue(k.in_scope("examples/drift-pipeline/deploy/requirements.json"))
+        # Book 02's non-person-identity kit splits its map by chapter: requirements-ch11.json and so on.
+        self.assertTrue(k.in_scope("examples/non-person-identity/config/requirements-ch11.json"))
+        self.assertIn("examples/non-person-identity/config/requirements-ch12.json", k.every_file())
+        self.assertFalse(k.in_scope("examples/non-person-identity/config/requirementsX.json"))
         self.assertTrue(k.in_scope("presentations/b02-identity-technical/build.js"))
         self.assertFalse(k.in_scope("examples/drift-pipeline/README.md"))
 

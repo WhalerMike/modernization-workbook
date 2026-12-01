@@ -21,7 +21,7 @@ isn't, and every control in the group is in the table, that's a mismatch (an err
 control in the group isn't in the table, the pairing is unverified (reported with
 --unverified, never an error).
 
-Scanned: docs/**/*.md (not Book 13, Appendix A itself), examples/*/*/requirements.json,
+Scanned: docs/**/*.md (not Book 13, Appendix A itself), examples/*/*/requirements*.json,
 data/*.yml, presentations/*/build.js, slides.js and narration.json. Fenced code, HTML comments
 and front matter are skipped. A sentence that says a pairing does not hold ("not", "n't",
 "no indicator", "none") is skipped, so prose that corrects a pairing isn't itself flagged. A
@@ -269,7 +269,7 @@ def in_scope(path: str) -> bool:
         return False
     if p.startswith("docs/") and p.endswith(".md"):
         return True
-    if len(parts) == 4 and parts[0] == "examples" and parts[3] == "requirements.json":
+    if len(parts) == 4 and parts[0] == "examples" and re.fullmatch(r"requirements(-[\w-]+)?\.json", parts[3]):
         return True
     if len(parts) == 2 and parts[0] == "data" and p.endswith((".yml", ".yaml")):
         return True
@@ -277,7 +277,7 @@ def in_scope(path: str) -> bool:
 
 
 def every_file(root: Path = ROOT) -> list[str]:
-    pats = ["docs/**/*.md", "examples/*/*/requirements.json", "data/*.yml", "data/*.yaml",
+    pats = ["docs/**/*.md", "examples/*/*/requirements*.json", "data/*.yml", "data/*.yaml",
             "presentations/*/build.js", "presentations/*/slides.js", "presentations/*/narration.json"]
     out = {p.relative_to(root).as_posix() for pat in pats for p in root.glob(pat)}
     return sorted(p for p in out if in_scope(p))

@@ -459,3 +459,128 @@ tables:
       slot: Security / supply chain
       ksi: KSI-CMT
       attestable: 'No'
+  # Book 14, Appendix A rows marked Closed whose proof is a workbook kit step. Back-filled on
+  # December 1, 2026 (Mike: "Back-fill the spine (Recommended)"). A row is here only where a kit
+  # step lists the control and its records support it; `evidence` names those steps, and
+  # render_authorities_table.py --check fails if a step is missing or doesn't list the control.
+  b14-workbook-kits:
+    page: docs/books/b14-compliance/appendix-a-control-crosswalk.md
+    caption: 'Closures the spine records for Appendix A rows whose proof is a workbook kit step (each link opens the requirements map that names the step)'
+    columns: [control, title, mechanism, evidence, slot]
+    rows:
+    - control: AC-2(1)
+      title: Automated System Account Management
+      mechanism: Lifecycle workflows create, update and disable accounts from effective-dated HR events, so joiner, mover and leaver changes run without a hand-made ticket
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5; OMB M-22-09
+      slot: Identity
+      ksi: KSI-IAM
+      attestable: 'No'
+      evidence:
+      - examples/hr-lifecycle/deploy/evidence.py#workflows-recorded
+      - examples/hr-lifecycle/deploy/evidence.py#smoke-joiner
+    - control: AC-2(3)
+      title: Disable Accounts
+      mechanism: The leaver workflow disables the account on the HR separation event; it is created disabled, checked, then run for one user before it runs for all
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5
+      slot: Identity
+      ksi: KSI-IAM
+      attestable: 'No'
+      evidence:
+      - examples/hr-lifecycle/deploy/evidence.py#smoke-leaver
+      - examples/drift-pipeline/deploy/requirements.json#R-LCW-1
+    - control: AC-20
+      title: Use of External Systems
+      mechanism: Tenant restrictions on managed devices refuse sign-in to tenants outside the agency's allow list
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5; CISA TIC 3.0
+      slot: Identity
+      ksi: KSI-IAM, KSI-SCR
+      attestable: 'No'
+      evidence:
+      - examples/global-secure-access/config/requirements.json#TENANT
+    - control: AU-6
+      title: Audit Record Review, Analysis, and Reporting
+      mechanism: Incidents triaged with owners and a classification, and a cross-source query over identity and cloud-app signals, both run in the XDR portal
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5; OMB M-26-14
+      slot: Telemetry
+      ksi: KSI-MLA
+      attestable: 'No'
+      evidence:
+      - examples/defender-xdr/config/requirements.json#INCIDENTS
+      - examples/defender-xdr/config/requirements.json#SIGNALS
+    - control: CA-2
+      title: Control Assessments
+      mechanism: Automated assessment runs, every result kept with its test ID and run time and normalized to one finding taxonomy; the assessment plan and the assessor stay the agency's
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5; NIST SP 800-53A Rev 5
+      slot: Telemetry
+      ksi: KSI-PIY
+      attestable: 'No'
+      evidence:
+      - examples/zta-results/config/requirements.json#NORMALIZE
+    - control: CA-5
+      title: Plan of Action and Milestones
+      mechanism: A closure register written from each assessment run, one entry per finding, routed to an owner and weighed, so the plan of action is regenerated rather than kept by hand
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
+      slot: Telemetry
+      ksi: none
+      attestable: 'No'
+      evidence:
+      - examples/zta-results/config/requirements.json#REGISTER
+    - control: IA-2
+      title: Identification and Authentication (Organizational Users)
+      mechanism: One identity provider for organizational users, with Conditional Access requiring multifactor authentication (phishing-resistant for administrators); database sign-ins move to the same identities
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5; OMB M-22-09
+      slot: Identity
+      ksi: KSI-IAM
+      attestable: 'No'
+      evidence:
+      - examples/privileged-access/deploy/requirements.json#conditional-access
+      - examples/sql-server-identity/config/requirements.json#LOGINS
+      - examples/help-desk-automation/config/requirements.json#authenticator-reset
+    - control: PS-4
+      title: Personnel Termination
+      mechanism: The HR separation event drives the leaver workflow, which blocks sign-in and revokes access within the agency's defined time
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5
+      slot: Identity
+      ksi: KSI-IAM
+      attestable: 'No'
+      evidence:
+      - examples/hr-lifecycle/deploy/evidence.py#smoke-leaver
+    - control: PS-5
+      title: Personnel Transfer
+      mechanism: The HR transfer event re-derives access from the new position and sends what remains to a residual review
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5
+      slot: Identity
+      ksi: KSI-IAM
+      attestable: 'No'
+      evidence:
+      - examples/hr-lifecycle/deploy/evidence.py#smoke-mover
+    - control: SA-9
+      title: External System Services
+      mechanism: Scheduled collection of each cloud provider's service notices, routed to owners and summarized in a weekly digest, as ongoing monitoring of the external services
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
+      slot: Security / supply chain
+      ksi: KSI-SCR
+      attestable: 'No'
+      evidence:
+      - examples/provider-notices/config/requirements.json#RUN
+      - examples/help-desk-automation/config/requirements.json#consent-requests
+    - control: SI-12
+      title: Information Management and Retention
+      mechanism: A records gate in the application retirement plan; nothing is removed until the records officer has signed off the disposition
+      gate: FedRAMP Moderate
+      drivers: NIST SP 800-53 Rev 5; OMB Circular A-130
+      slot: Security / supply chain
+      ksi: none
+      attestable: 'No'
+      evidence:
+      - examples/app-retirement/config/requirements.json#retirement-plan
