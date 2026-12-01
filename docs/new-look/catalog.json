@@ -3708,6 +3708,42 @@
    "foundational_rank": null
   },
   {
+   "id": "docs/books/guides/gmsa-quick-create.md",
+   "type": "Companion guide",
+   "title": "Create a gMSA and Its Host Group: The Short Version",
+   "description": "A new group managed service account for a new application, in a few pages",
+   "url": "docs/books/guides/gmsa-quick-create.html",
+   "count": 5,
+   "unit": "steps",
+   "reading_minutes": 5,
+   "reading_source": "estimate",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Intermediate",
+   "level_source": "audience",
+   "roles": [
+    "Identity engineer",
+    "Developer"
+   ],
+   "topics": [
+    "Non-Person Identity"
+   ],
+   "status": "Not tracked",
+   "family": "gmsa-quick-create",
+   "featured": false,
+   "subjects": [
+    "Active Directory",
+    "Non-person identity"
+   ],
+   "card": true,
+   "includes": [],
+   "platforms": [
+    "Microsoft"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
+  },
+  {
    "id": "docs/books/guides/dp-consolidation.md",
    "type": "Companion guide",
    "title": "Distribution Point Consolidation: A Decision Guide Before You Fund a Refresh",

@@ -13,7 +13,7 @@ Each row shows what a topic has. A cell that says **gap** is something readers n
 
 | Topic | Book chapters | Project plan | Guide | Developer workbook | Learning path | Labs | Videos | Code |
 |---|---|---|---|---|---|---|---|---|
-| [Non-Person Identity](non-person-identity.md) | 7 | 1 | 4 | 13 chapters | 15 modules | yes | 37 | 3 zips |
+| [Non-Person Identity](non-person-identity.md) | 7 | 1 | 5 | 13 chapters | 15 modules | yes | 37 | 3 zips |
 | [Attribute-Driven Migration](attribute-driven-migration.md) | 6 | 1 | 4 | 11 chapters | 10 modules | yes | 28 | 4 zips |
 | [Provider Notices](provider-notices.md) | 5 | [not needed](#gaps) | 1 | 8 chapters | 9 modules | yes | 20 | 1 zip |
 | [Help Desk Automation](help-desk-automation.md) | 3 | [not needed](#gaps) | 1 | 6 chapters | 6 modules | yes | 1 | 1 zip |
