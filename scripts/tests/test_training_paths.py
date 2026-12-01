@@ -36,6 +36,16 @@ class TrainingPaths(unittest.TestCase):
         stale = [p for p, t in files.items() if p.read_bytes().decode("utf-8") != t]
         self.assertEqual(stale, [], "run python scripts/training_paths.py")
 
+    def test_no_box_sits_inside_another_block(self):
+        # Quarto's Word render fails on a callout inside a callout.
+        for page in {p["page"].split("#")[0] for p in tp.load()[0]}:
+            depth = 0
+            for line in (tp.ROOT / page).read_text(encoding="utf-8").split("\n"):
+                if line.startswith("<!-- watch-first :begin"):
+                    self.assertEqual(depth, 0, f"{page}: the Watch first box is inside a ::: block")
+                if line.startswith(":::"):
+                    depth = depth + 1 if line.strip() != ":::" else max(depth - 1, 0)
+
     def test_a_wrong_count_is_caught(self):
         self.assertEqual(tp.stated_counts("Ten modules on it", "X", 10, "page"), [])
         self.assertTrue(tp.stated_counts("Nine modules on it", "X", 10, "page"))

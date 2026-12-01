@@ -129,10 +129,10 @@ def order_table(paths: list[dict], videos: dict, root: Path) -> str:
 
 
 def place(md: str, name: str, block: str, anchor: str | None) -> str:
-    """Replace the marked block, or put it before the first heading after the title (or the anchor's heading)."""
-    pat = marked(name)
-    if pat.search(md):
-        return pat.sub(lambda _: block, md, count=1)
+    """Put the block before the first heading, outside any ::: block, after the title (or the anchor's
+    heading), dropping any earlier copy, so it always lands in the same place and never inside a callout
+    (Quarto's Word render refuses a nested callout)."""
+    md = marked(name).sub("", md)
     if anchor:
         start = next((m for m in HEADING.finditer(md) if slug(m.group(0)) == anchor), None)
         if start is None:
