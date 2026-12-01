@@ -47,7 +47,7 @@ Like a [Microsoft Learn learning path](https://learn.microsoft.com/training/), i
 
 ## Get the code {#get-the-code}
 
-Download [provider-notices-code.zip](../../../downloads/provider-notices-code.zip) to your Downloads folder. It holds `provider-notices`, the kit the labs use, and `servicenow-sailpoint/clients/python`, the Ticket-to-Machine finding contract that Module 7's router test reads. Unzip it into `C:\FMWLabs\provider-notices-code` (in Windows' **Extract All**, type that folder in place of the one it suggests), so you work in `C:\FMWLabs\provider-notices-code\provider-notices`. Every lab command runs from there, as it does from `examples/provider-notices` in a clone of the repository. The kit is PowerShell 7.1 or later, with Pester 5; it has no Python steps. [Get a path's code](../index.md#get-the-code) says why each step is there.
+Download [provider-notices-code.zip](../../../downloads/provider-notices-code.zip) to your Downloads folder. It holds `provider-notices`, the kit the labs use; `servicenow-sailpoint/clients/python`, the Ticket-to-Machine finding contract that Module 7's router test reads; and `lab-tools`, the commands the labs share. Unzip it into `C:\FMWLabs\provider-notices-code` (in Windows' **Extract All**, type that folder in place of the one it suggests), so you work in `C:\FMWLabs\provider-notices-code\provider-notices`. Every lab command runs from there, as it does from `examples/provider-notices` in a clone of the repository. The kit is PowerShell 7.1 or later, with Pester 5; it has no Python steps. [Get a path's code](../index.md#get-the-code) says why each step is there.
 
 In PowerShell (Windows PowerShell 5.1 or PowerShell 7):
 

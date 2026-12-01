@@ -428,22 +428,9 @@ $b | ConvertTo-Json -Depth 5 | Set-Content lab-bindings.json
 
 # Step 3: Register two apps
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-$apps = [ordered]@{
-    'pa-lab-pim-reader' = @('RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagementPolicy.Read.Directory')
-    'pa-lab-pim-writer' = @('RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagementPolicy.Read.Directory', 'RoleEligibilitySchedule.ReadWrite.Directory', 'RoleManagementPolicy.ReadWrite.Directory')
-}
-foreach ($name in $apps.Keys) {
-    $cert = New-SelfSignedCertificate -Subject "CN=$name" -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-    $app = New-MgApplication -DisplayName $name -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-    $sp = New-MgServicePrincipal -AppId $app.AppId
-    Start-Sleep -Seconds 15
-    foreach ($p in $apps[$name]) {
-        $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-        $null = New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-    }
-    [pscustomobject]@{ App = $name; AppId = $app.AppId; Thumbprint = $cert.Thumbprint; Permissions = $apps[$name] -join ', ' } | Format-List
-}
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+New-FmwLabApp -Name 'pa-lab-pim-reader' -Permission 'RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagementPolicy.Read.Directory' | Format-List
+New-FmwLabApp -Name 'pa-lab-pim-writer' -Permission 'RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagementPolicy.Read.Directory', 'RoleEligibilitySchedule.ReadWrite.Directory', 'RoleManagementPolicy.ReadWrite.Directory' | Format-List
 
 # Step 4: Dry-run as the reader
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -ClientId <reader-app-id> -CertificateThumbprint <thumbprint>
@@ -536,26 +523,13 @@ Remove-Item -Recurse -Force out/lab-plan, out/lab-plan2, out/lab-apply, out/lab-
    2. In the app, open **Certificates & secrets** > **Certificates** > **Upload certificate** and upload the certificate's public key.
    3. Open **API permissions** > **Add a permission** > **Microsoft Graph** > **Application permissions** and select `RoleAssignmentSchedule.Read.Directory`, `RoleEligibilitySchedule.Read.Directory` and `RoleManagementPolicy.Read.Directory`; for the writer, also `RoleEligibilitySchedule.ReadWrite.Directory` and `RoleManagementPolicy.ReadWrite.Directory`. Select **Add permissions**, then **Grant admin consent for** your tenant.
 
-   In PowerShell 7, as a test administrator: Privileged Role Administrator is the least-privileged role Learn names for granting Graph application permissions, and Learn says an application permission can be granted directly as an app role assignment, which takes the place of the consent prompt.[^pa04-grant] The block registers both apps, each with its own certificate, creates their service principals, grants each its permissions and prints the values for `<reader-app-id>`, `<writer-app-id>` and each app's thumbprint. The certificate is self-signed, valid 30 days, and its private key stays in your own certificate store:[^pa04-newapp]
+   In PowerShell 7, as a test administrator: Privileged Role Administrator is the least-privileged role Learn names for granting Graph application permissions, and Learn says an application permission can be granted directly as an app role assignment, which takes the place of the consent prompt.[^pa04-grant] [`New-FmwLabApp`](../../../reference/commands.md#kit-lab-tools), from the lab tools beside the kit, registers both apps, each with its own certificate, creates their service principals, grants each its permissions and prints the values for `<reader-app-id>`, `<writer-app-id>` and each app's thumbprint. The certificate is self-signed, valid 30 days, and its private key stays in your own certificate store:[^pa04-newapp]
 
    ```powershell
    Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-   $graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-   $apps = [ordered]@{
-       'pa-lab-pim-reader' = @('RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagementPolicy.Read.Directory')
-       'pa-lab-pim-writer' = @('RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagementPolicy.Read.Directory', 'RoleEligibilitySchedule.ReadWrite.Directory', 'RoleManagementPolicy.ReadWrite.Directory')
-   }
-   foreach ($name in $apps.Keys) {
-       $cert = New-SelfSignedCertificate -Subject "CN=$name" -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-       $app = New-MgApplication -DisplayName $name -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-       $sp = New-MgServicePrincipal -AppId $app.AppId
-       Start-Sleep -Seconds 15
-       foreach ($p in $apps[$name]) {
-           $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-           $null = New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-       }
-       [pscustomobject]@{ App = $name; AppId = $app.AppId; Thumbprint = $cert.Thumbprint; Permissions = $apps[$name] -join ', ' } | Format-List
-   }
+   Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+   New-FmwLabApp -Name 'pa-lab-pim-reader' -Permission 'RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagementPolicy.Read.Directory' | Format-List
+   New-FmwLabApp -Name 'pa-lab-pim-writer' -Permission 'RoleAssignmentSchedule.Read.Directory', 'RoleEligibilitySchedule.Read.Directory', 'RoleManagementPolicy.Read.Directory', 'RoleEligibilitySchedule.ReadWrite.Directory', 'RoleManagementPolicy.ReadWrite.Directory' | Format-List
    ```
 
 4. **Dry-run as the reader:**

@@ -325,16 +325,8 @@ $ws = (Get-AzResource -ResourceId '<workspace-resource-id>').Properties.customer
 
 # Step 2: Register the reader app
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=pa-lab-emergency-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-$app = New-MgApplication -DisplayName 'pa-lab-emergency-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-$sp = New-MgServicePrincipal -AppId $app.AppId
-Start-Sleep -Seconds 15
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-foreach ($p in 'GroupMember.ReadBasic.All', 'Policy.Read.All', 'RoleAssignmentSchedule.Read.Directory', 'User.Read.All', 'User.ReadBasic.All', 'UserAuthenticationMethod.Read.All') {
-    $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-    New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id | Format-Table AppRoleId, ResourceDisplayName
-}
-[pscustomobject]@{ AppId = $app.AppId; Thumbprint = $cert.Thumbprint; ServicePrincipalId = $sp.Id } | Format-List
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+New-FmwLabApp -Name 'pa-lab-emergency-reader' -Permission 'GroupMember.ReadBasic.All', 'Policy.Read.All', 'RoleAssignmentSchedule.Read.Directory', 'User.Read.All', 'User.ReadBasic.All', 'UserAuthenticationMethod.Read.All' | Format-List
 
 # Step 3: Run the check
 $ea = Get-Content tests/fixtures/inputs/emergency-access.json -Raw | ConvertFrom-Json
@@ -394,20 +386,12 @@ Remove-Item -Recurse -Force out/emergency-test
    2. In the app, open **Certificates & secrets** > **Certificates** > **Upload certificate** and upload the certificate's public key.
    3. Open **API permissions** > **Add a permission** > **Microsoft Graph** > **Application permissions**, select `GroupMember.ReadBasic.All`, `Policy.Read.All`, `RoleAssignmentSchedule.Read.Directory`, `User.Read.All`, `User.ReadBasic.All` and `UserAuthenticationMethod.Read.All`, then **Add permissions** and **Grant admin consent for** your tenant.
 
-   In PowerShell 7, as a test administrator: Privileged Role Administrator is the least-privileged role Learn names for granting Graph application permissions, and Learn says an application permission can be granted directly as an app role assignment, which takes the place of the consent prompt.[^pa02-grant] The block registers the app with the certificate's public key, creates its service principal, grants the six permissions and prints the values for `<app-id>` and `<thumbprint>`. The certificate is self-signed, valid 30 days, and its private key stays in your own certificate store:[^pa02-newapp]
+   In PowerShell 7, as a test administrator: Privileged Role Administrator is the least-privileged role Learn names for granting Graph application permissions, and Learn says an application permission can be granted directly as an app role assignment, which takes the place of the consent prompt.[^pa02-grant] [`New-FmwLabApp`](../../../reference/commands.md#kit-lab-tools), from the lab tools beside the kit, registers the app with the certificate's public key, creates its service principal, grants the six permissions and prints the values for `<app-id>` and `<thumbprint>`. The certificate is self-signed, valid 30 days, and its private key stays in your own certificate store:[^pa02-newapp]
 
    ```powershell
    Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-   $cert = New-SelfSignedCertificate -Subject 'CN=pa-lab-emergency-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-   $app = New-MgApplication -DisplayName 'pa-lab-emergency-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-   $sp = New-MgServicePrincipal -AppId $app.AppId
-   Start-Sleep -Seconds 15
-   $graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-   foreach ($p in 'GroupMember.ReadBasic.All', 'Policy.Read.All', 'RoleAssignmentSchedule.Read.Directory', 'User.Read.All', 'User.ReadBasic.All', 'UserAuthenticationMethod.Read.All') {
-       $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-       New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id | Format-Table AppRoleId, ResourceDisplayName
-   }
-   [pscustomobject]@{ AppId = $app.AppId; Thumbprint = $cert.Thumbprint; ServicePrincipalId = $sp.Id } | Format-List
+   Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+   New-FmwLabApp -Name 'pa-lab-emergency-reader' -Permission 'GroupMember.ReadBasic.All', 'Policy.Read.All', 'RoleAssignmentSchedule.Read.Directory', 'User.Read.All', 'User.ReadBasic.All', 'UserAuthenticationMethod.Read.All' | Format-List
    ```
 
 3. **Run the check** with the test accounts' IDs in your own `emergency-access.json`. Create the action group first, in the portal as Learn describes, with a test mailbox.[^pa02-emergency] The first block writes the two input files from the fixture's: your accounts and exclusion group, and one row per account for its last validation drill. The second runs the check:

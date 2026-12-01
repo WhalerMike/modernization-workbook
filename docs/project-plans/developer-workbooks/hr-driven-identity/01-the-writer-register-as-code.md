@@ -288,14 +288,8 @@ In PowerShell 7:
 ```powershell
 # Step 1: Register the reader app
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=hrlc-ch01-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-$app = New-MgApplication -DisplayName 'hrlc-ch01-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-$sp = New-MgServicePrincipal -AppId $app.AppId
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-foreach ($p in 'AuditLog.Read.All', 'Directory.Read.All') {
-    $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-    New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-}
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+New-FmwLabApp -Name 'hrlc-ch01-reader' -Permission 'AuditLog.Read.All', 'Directory.Read.All' | Format-List
 
 # Step 2: Make a known write
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'User.ReadWrite.All', 'User-LifeCycleInfo.ReadWrite.All', 'User.EnableDisableAccount.All', 'AuditLog.Read.All' -NoWelcome
@@ -340,18 +334,12 @@ rm -rf exports/ch01 out/ch01-test
 
 <!-- labs:end -->
 
-1. **Register the reader app** with a certificate, and grant `AuditLog.Read.All` and `Directory.Read.All` as application permissions with admin consent, and nothing else. In PowerShell 7, as an Application Administrator and Privileged Role Administrator in the test tenant, the commands make a 30-day certificate whose key can't be exported, register the app with it, and grant the two permissions as app role assignments, which is admin consent for an application permission:[^hw01-register]
+1. **Register the reader app** with a certificate, and grant `AuditLog.Read.All` and `Directory.Read.All` as application permissions with admin consent, and nothing else. In PowerShell 7, as an Application Administrator and Privileged Role Administrator in the test tenant, [`New-FmwLabApp`](../../../reference/commands.md#kit-lab-tools), from the lab tools beside the kit, makes a 30-day certificate whose key can't be exported, registers the app with it, prints its client ID and thumbprint, and grants the two permissions as app role assignments, which is admin consent for an application permission:[^hw01-register]
 
    ```powershell
    Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-   $cert = New-SelfSignedCertificate -Subject 'CN=hrlc-ch01-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-   $app = New-MgApplication -DisplayName 'hrlc-ch01-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-   $sp = New-MgServicePrincipal -AppId $app.AppId
-   $graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-   foreach ($p in 'AuditLog.Read.All', 'Directory.Read.All') {
-       $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-       New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-   }
+   Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+   New-FmwLabApp -Name 'hrlc-ch01-reader' -Permission 'AuditLog.Read.All', 'Directory.Read.All' | Format-List
    ```
 
 2. **Make a known write.** In the admin center, as a test administrator, change a test user's employee hire date and disable another test user. Wait for both records to appear in the audit log. In PowerShell 7, signed in as the test administrator (a delegated write, as the admin center makes), the commands make both changes and wait until the audit log holds an *Update user* record for the first user and a *Disable account* record for the second, then print them.[^hw01-write] Replace `<test-user-1>` and `<test-user-2>` with the two test users' UPNs and `<new-hire-date>` with a date such as `2026-12-01T00:00:00Z`:

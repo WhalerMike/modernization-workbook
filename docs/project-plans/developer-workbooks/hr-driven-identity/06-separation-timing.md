@@ -284,14 +284,8 @@ In PowerShell 7:
 ```powershell
 # Step 1: Register the reader app
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$cert = New-SelfSignedCertificate -Subject 'CN=hrlc-ch06-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-$app = New-MgApplication -DisplayName 'hrlc-ch06-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-$sp = New-MgServicePrincipal -AppId $app.AppId
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-foreach ($p in 'AuditLog.Read.All', 'LifecycleWorkflows-Reports.Read.All') {
-    $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-    New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-}
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+New-FmwLabApp -Name 'hrlc-ch06-reader' -Permission 'AuditLog.Read.All', 'LifecycleWorkflows-Reports.Read.All' | Format-List
 
 # Step 2: Make a test leaver
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'User.Read.All', 'User-LifeCycleInfo.ReadWrite.All', 'LifecycleWorkflows-Workflow.ReadWrite.All', 'LifecycleWorkflows-Reports.Read.All' -NoWelcome
@@ -338,18 +332,12 @@ rm -rf exports out my-separation.json my-separations.csv my-card-revocations.csv
 
 <!-- labs:end -->
 
-1. **Register the reader app** with a certificate, and grant the two application permissions from Lab 1, step 1, with admin consent, and nothing else. In PowerShell 7, as an Application Administrator and Privileged Role Administrator, the commands make a 30-day certificate whose key can't be exported, register the app with it, and grant `AuditLog.Read.All` and `LifecycleWorkflows-Reports.Read.All` as app role assignments, which is admin consent for an application permission:[^hw06-register]
+1. **Register the reader app** with a certificate, and grant the two application permissions from Lab 1, step 1, with admin consent, and nothing else. In PowerShell 7, as an Application Administrator and Privileged Role Administrator, [`New-FmwLabApp`](../../../reference/commands.md#kit-lab-tools), from the lab tools beside the kit, makes a 30-day certificate whose key can't be exported, registers the app with it, prints its client ID and thumbprint, and grants `AuditLog.Read.All` and `LifecycleWorkflows-Reports.Read.All` as app role assignments, which is admin consent for an application permission:[^hw06-register]
 
    ```powershell
    Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-   $cert = New-SelfSignedCertificate -Subject 'CN=hrlc-ch06-reader' -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-   $app = New-MgApplication -DisplayName 'hrlc-ch06-reader' -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-   $sp = New-MgServicePrincipal -AppId $app.AppId
-   $graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-   foreach ($p in 'AuditLog.Read.All', 'LifecycleWorkflows-Reports.Read.All') {
-       $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-       New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-   }
+   Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+   New-FmwLabApp -Name 'hrlc-ch06-reader' -Permission 'AuditLog.Read.All', 'LifecycleWorkflows-Reports.Read.All' | Format-List
    ```
 
 2. **Make a test leaver.** Give a test user a leave date a few hours ahead, wait for the scheduled run, then run the leaver on demand for a second test user. In PowerShell 7, signed in as a test Global Administrator (Learn requires that role to write `employeeLeaveDateTime` in a delegated call) who is also a Lifecycle Workflows Administrator, the commands set the first user's leave date two hours ahead, check every 15 minutes until the scheduled run has processed that user, run the leaver on demand for the second user, and print both users' results:[^hw06-leaver]

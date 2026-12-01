@@ -64,7 +64,8 @@ LABS_BLOCK = re.compile(r"^( *)<!-- labs:begin[^\n]*-->\n(?:(?!<!-- labs:begin).
 # The setup at the top of a lab, and its closing check, that scripts/generate_labs.py writes from
 # data/lab-setup.yml (the shell, the kit's folder, this run's results folder, Git Bash): the same
 # text on every lab, generated from per-kit data, not reviewed prose. Its kit captures go with it.
-SETUP_BLOCK = re.compile(r"^<!-- lab-setup:begin[^\n]*-->\n(?:(?!<!-- lab-setup:begin).)*?^<!-- lab-setup:end -->\n\n", re.S | re.M)
+# A closing check inside a numbered step is indented like the step's text.
+SETUP_BLOCK = re.compile(r"^( *)<!-- lab-setup:begin[^\n]*-->\n(?:(?!<!-- lab-setup:begin).)*?^\1<!-- lab-setup:end -->\n\n", re.S | re.M)
 # The version and revision history section scripts/generate_revisions.py writes from
 # data/editions.yml, with the blank lines around it: the page as it was without it is the
 # text before plus one blank line plus the text after (see generate_revisions.place).

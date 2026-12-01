@@ -1,5 +1,5 @@
-PS> Invoke-Pester -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 01*' -Output None -PassThru |
->>     Select-Object PassedCount, FailedCount, NotRunCount
+PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+PS> Invoke-FmwLabTest -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 01*'
 PassedCount FailedCount NotRunCount
 ----------- ----------- -----------
           9           0           7
