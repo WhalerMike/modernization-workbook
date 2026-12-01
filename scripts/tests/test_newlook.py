@@ -368,6 +368,27 @@ class Context(unittest.TestCase):
             for tracker in ("google-analytics", "googletagmanager", "plausible", "goatcounter", "cookie-consent"):
                 self.assertNotIn(tracker, text)
 
+    def test_findings_page_routes_every_rule_and_family(self) -> None:
+        """Phase 3: every Start Kit rule and Zero Trust finding family is on the page, with a fix."""
+        import json
+        page = bctx.findings_page(self.site)
+        routes = json.loads((REPO / bctx.START_KIT_ROUTES).read_text(encoding="utf-8"))["routes"]
+        families = json.loads((REPO / bctx.ZTA_FAMILIES).read_text(encoding="utf-8"))["families"]
+        for rule in routes:
+            self.assertIn(f"| `{rule}` |", page)
+        for f in families.values():
+            self.assertIn(f"| {f['title']} |", page)
+        self.assertEqual(page.count("*(nearest page)*"), sum(1 for r in routes.values() if r["confidence"] == "low"))
+        self.assertIn("(findings.md#start-kit)", bctx.tasks_page(self.site))
+        self.assertIn('<a href="findings.html">From findings to action</a>', bctx.home_more(self.site))
+
+    def test_next_in_this_task(self) -> None:
+        """A page in a Common tasks sequence links the next page of that task; the last links nothing."""
+        rows = self.site.task_next("docs/books/guides/one-page-ask.md")
+        self.assertEqual([(k, t) for k, _, t in rows], [("Next in this task", "docs/books/guides/charter-sign-off-sheet.md")])
+        self.assertIn("Next in this task", self.site.related("docs/books/guides/one-page-ask.md"))
+        self.assertEqual(self.site.task_next("docs/books/b00-orientation/10-retirement-steady-state-and-success.md"), [])
+
     def test_labels_are_from_the_short_list(self) -> None:
         cfg = self.site.data["doc-types"]
         allowed = {label for _, label in cfg["rules"]} | set(cfg["doc-types"].values()) | {cfg["fallback"]}

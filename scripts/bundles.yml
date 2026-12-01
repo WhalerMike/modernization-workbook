@@ -712,6 +712,11 @@ bundles:
     subtitle: "Federal Modernization Workbook companion guide"
     root: docs/books/guides
     pages: [msa-request-pack.md]
+  - output: gmsa-quick-create-guide.docx
+    title: "Create a gMSA and Its Host Group: The Short Version"
+    subtitle: "Federal Modernization Workbook companion guide"
+    root: docs/books/guides
+    pages: [gmsa-quick-create.md]
   - output: service-account-migration-guide.docx
     title: "Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities"
     subtitle: "Federal Modernization Workbook companion guide"
