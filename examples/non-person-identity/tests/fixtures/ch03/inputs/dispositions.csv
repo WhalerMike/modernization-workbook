@@ -3,7 +3,7 @@ ad:ad000000-0000-4000-8000-000000000001,Replatform,dMSA,2,alice@contoso.example,
 ad:ad000000-0000-4000-8000-000000000003,Retire,,,frank@contoso.example,2026-10-26,,,,
 ad:ad000000-0000-4000-8000-000000000005,Retire,,,igo@contoso.example,2026-10-26,,,,
 ad:ad000000-0000-4000-8000-000000000006,Retire,,,igo@contoso.example,2026-10-26,,,,
-ad:ad000000-0000-4000-8000-000000000009,KeepKerberos,,,erin@contoso.example,2026-10-27,2027-05-31,ao@contoso.example,,Vendor web tier needs unconstrained delegation until its 2027 replacement
+ad:ad000000-0000-4000-8000-000000000009,KeepKerberos,,,erin@contoso.example,2026-10-27,2027-05-31,ao@contoso.example,,Vendor web tier supports no managed account until its 2027 replacement; its unconstrained delegation moves to constrained first (Book 02 Chapter 08)
 ad:ad000000-0000-4000-8000-000000000012,Replatform,gMSA,2,erin@contoso.example,2026-10-27,,,,
 ad:ad000000-0000-4000-8000-000000000021,Replatform,gMSA,2,gina@contoso.example,2026-10-27,,,,
 ad:ad000000-0000-4000-8000-000000000022,Keep,,,erin@contoso.example,2026-10-27,2027-08-31,,erin@contoso.example,

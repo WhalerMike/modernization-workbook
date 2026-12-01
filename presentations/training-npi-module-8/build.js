@@ -236,7 +236,7 @@ endModule(SC);
   ], { label: "LAB 1 OUTPUT, RE-RUN NOVEMBER 20, 2026 (TRIMMED; WRAPPED)", pt: 10.5 });
   panel(s, "Read", 8.85, 1.45, 3.9, null, HEX.teal, HEX.tealTint, "READ IT", null, [
     "gmsa-ops$, gmsa-web$: AD names computer accounts as retrievers, not the reviewed group",
-    "svc-webfront: kept on Kerberos (unconstrained delegation), AO accepted, no SPN owner",
+    "svc-webfront: kept on Kerberos (no managed account supported), AO accepted, no SPN owner",
     "svc-intranet: re-platformed, no SPN owner, an end date after G5",
     "Kept gMSAs end Aug 31, 2027: inside their bound, the island's end of life",
     "gmsa-ops$ is in Domain Admins",
@@ -244,7 +244,7 @@ endModule(SC);
   ], 12.5);
   sources(s, "Sources: Module 8, \"Exercise: Lab 1,\" steps 4 and 5; examples/non-person-identity/tests/fixtures/ch06 (fictional domain).");
   notes(s,
-`Step four checks the Kerberos accounts and builds the plan. Nine accounts are in scope, and the root key is ready. There are six findings, one warning and two information items. The plan has ten actions, five of them writes: one completed migration, two new G M S A's, and two retriever changes. Nothing is sent. Run by counts the writes by who sends them: four the pipeline's, one a person's. The island list holds six accounts, four of them ready for P four point six, so the hand-off isn't ready. The reconciliation leaves one account unreconciled. The dispositions come from Chapter 3's run, and the program dates file must have the hash that run recorded. The plan's hash is the same on every run with these inputs. Step five reads the findings. svc webfront is trusted for unconstrained delegation, which stops working once a D M S A migration completes, so in Chapter 3 its owner kept it on Kerberos, with the authorizing official's acceptance; N P I K R B oh five flags it because it has no S P N owner. Oh five and oh six flag svc intranet: Chapter 3 re-platforms it to a G M S A, but it has no S P N owner and its end date is after G 5. The kept G M S A's end in August twenty twenty-seven, after D oh eight, which bounds no end date, and before the island's end of life, which is their bound. And oh eight warns that gmsa ops is in Domain Admins. N P I K R B oh three flags gmsa ops and gmsa web, because Active Directory still names computer accounts as their retrievers, where the reviewed list names each one's hosts group.`,
+`Step four checks the Kerberos accounts and builds the plan. Nine accounts are in scope, and the root key is ready. There are six findings, one warning and two information items. The plan has ten actions, five of them writes: one completed migration, two new G M S A's, and two retriever changes. Nothing is sent. Run by counts the writes by who sends them: four the pipeline's, one a person's. The island list holds six accounts, four of them ready for P four point six, so the hand-off isn't ready. The reconciliation leaves one account unreconciled. The dispositions come from Chapter 3's run, and the program dates file must have the hash that run recorded. The plan's hash is the same on every run with these inputs. Step five reads the findings. svc webfront is still trusted for unconstrained delegation, which Book 2 moves to constrained delegation first. In Chapter 3 its owner kept it on Kerberos, with the authorizing official's acceptance, because the vendor's web tier supports no managed account; N P I K R B oh five flags it because it has no S P N owner. Oh five and oh six flag svc intranet: Chapter 3 re-platforms it to a G M S A, but it has no S P N owner and its end date is after G 5. The kept G M S A's end in August twenty twenty-seven, after D oh eight, which bounds no end date, and before the island's end of life, which is their bound. And oh eight warns that gmsa ops is in Domain Admins. N P I K R B oh three flags gmsa ops and gmsa web, because Active Directory still names computer accounts as their retrievers, where the reviewed list names each one's hosts group.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 4 and 5.`);
 }
 
@@ -291,7 +291,7 @@ endModule(SC);
     "Apply as Pipeline: 1 Refused, 4 Sent",
     "Apply as Person: 4 Refused, 1 Sent",
     "  Sent       person   CompleteDmsaMigration svc-hrsync      Complete-ADServiceAccountMigration   (...)",
-    "The plan's SHA-256 is 4021225078c239e5c842fc3f0563222cff13b2099a33ca088cdc026601b8268f, not the approved",
+    "The plan's SHA-256 is a15bb0f11eb277056bb076fdbe5ee8c27e11dde42c872a954d9b63293d81f071, not the approved",
     "  0000000000000000000000000000000000000000000000000000000000000000; refusing to run a plan nobody reviewed.",
   ], { label: "LAB 1 OUTPUT, RE-RUN NOVEMBER 20, 2026 (TRIMMED: \"...\" MARKS CUTS; WRAPPED)", pt: 10.5 });
   line(s, "Tests", "Step 10: Invoke-Pester -Path tests prints 567 passed, 0 failed. Then Remove-Item -Recurse -Force out.", c + 0.25, 0.45, 13.5);
@@ -345,11 +345,11 @@ endModule(SL);
 {
   const s = check(SS, "Check yourself: two questions on the Kerberos island", [
     { q: "An account is kept on Kerberos (KeepKerberos). What must it have?", options: ["a. A client secret in Key Vault", "b. The authorizing official's acceptance, an SPN owner and an end date no later than G5 or the island's end of life", "c. Nothing, until G5"] },
-    { q: "Why would this chapter block a dMSA for svc-webfront, the reason its owner kept it on Kerberos?", options: ["a. It's a SQL Server account", "b. It's trusted for unconstrained delegation, which stops working once a dMSA migration completes", "c. Its domain has no KDS root key"] },
+    { q: "Why would this chapter block a dMSA for svc-webfront?", options: ["a. It's a SQL Server account", "b. It's trusted for unconstrained delegation, which stops working once a dMSA migration completes", "c. Its domain has no KDS root key"] },
   ], "1 b: Chapter 03's rule for KeepKerberos; a kept gMSA or dMSA ends by G5 instead. 2 b: NPI-KRB-04.");
   sources(s, "Sources: Module 8, \"Knowledge check,\" questions 1 and 2, \"Check your answers\"; Microsoft Learn, Delegated Managed Service Accounts overview and FAQ.");
   notes(s,
-`Check yourself with two questions. First: an account is kept on Kerberos, Keep Kerberos. What must it have? The answer is b: the authorizing official's acceptance, an S P N owner and an end date no later than G 5, or the island's end of life. That's Chapter 3's rule for an account kept on Kerberos, recorded by D oh eight; a kept G M S A or D M S A has the same bound, and needs an S P N owner only if it has S P N's. The check enforces it with N P I K R B oh five and oh six. Second: why would this chapter block a D M S A for svc webfront, the reason its owner kept it on Kerberos? The answer is b. The account is trusted for unconstrained delegation, and Microsoft Learn's delegated managed service account documentation says that stops working once a D M S A migration completes. That's N P I K R B oh four, and it's why the owner kept the account on Kerberos instead of planning a D M S A. The module page has three more questions, each linked to the section that answers it.`,
+`Check yourself with two questions. First: an account is kept on Kerberos, Keep Kerberos. What must it have? The answer is b: the authorizing official's acceptance, an S P N owner and an end date no later than G 5, or the island's end of life. That's Chapter 3's rule for an account kept on Kerberos, recorded by D oh eight; a kept G M S A or D M S A has the same bound, and needs an S P N owner only if it has S P N's. The check enforces it with N P I K R B oh five and oh six. Second: why would this chapter block a D M S A for svc webfront? The answer is b. The account is trusted for unconstrained delegation, and Microsoft Learn's delegated managed service account documentation says that stops working once a D M S A migration completes. That's N P I K R B oh four, and it's why the owner kept the account on Kerberos instead of planning a D M S A. The module page has three more questions, each linked to the section that answers it.`,
   `${M} — Unit "Knowledge check," questions 1 and 2; "Check your answers."`);
 }
 
