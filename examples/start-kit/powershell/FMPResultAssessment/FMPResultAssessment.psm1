@@ -10,6 +10,11 @@
     and with no owner, and, against an earlier run, what changed. Markdown for people, CSV for
     the tracker, JSON for the next tool.
 
+    Every finding also says where it gets fixed: the workbook page that remediates its rule, the
+    owner, and the evidence that shows it is ready for closure (config\finding-routes.json, the
+    same fields as the Zero Trust Assessment kit's finding families). Closure is never set here:
+    the owner and the assessor decide.
+
     Reads files only: no directory, no server, no network. Writes only under -OutputPath,
     through the guarded writers, never into the run it reads (whose manifest hashes it).
 
@@ -42,17 +47,43 @@ $script:FMPAssessmentRules = [ordered]@{
     'NPI-INFO'            = @{ Severity = 'Info';   Category = 'Non-person identity'; Title = 'Non-person identity kit note';                               Controls = 'CM-8'; Ksi = 'KSI-PIY-GIV' }
 }
 
+# Where each rule's findings get fixed: config\finding-routes.json at the kit's root.
+$script:FMPRoutesPath = Join-Path (Join-Path (Split-Path -Parent (Split-Path -Parent $PSScriptRoot)) 'config') 'finding-routes.json'
+$script:FMPRoutes = $null
+
+function Get-FMPFindingRoute {
+    <#
+    .SYNOPSIS
+        Where a rule's findings get fixed: the workbook page that remediates it (a repository path,
+        page#section), more pages, the owner, and the evidence that shows a finding is ready for
+        closure. Reads config\finding-routes.json; throws if a rule has no route.
+    .EXAMPLE
+        Get-FMPFindingRoute -Rule SPN-DUPLICATE
+    #>
+    param([string]$Rule)
+    if (-not $script:FMPRoutes) {
+        if (-not (Test-Path -LiteralPath $script:FMPRoutesPath)) { throw "The finding routes are missing: $script:FMPRoutesPath" }
+        $script:FMPRoutes = (Get-Content -LiteralPath $script:FMPRoutesPath -Raw | ConvertFrom-Json).routes
+    }
+    if (-not $Rule) { return $script:FMPRoutes }
+    $r = $script:FMPRoutes.$Rule
+    if (-not $r) { throw "config\finding-routes.json has no route for $Rule" }
+    $r
+}
+
 function Get-FMPAssessmentRule {
     <#
     .SYNOPSIS
-        The assessment's rules: ID, severity, category, title, and the NIST SP 800-53 controls
-        and FedRAMP 20x KSI each one's evidence supports.
+        The assessment's rules: ID, severity, category, title, the NIST SP 800-53 controls and
+        FedRAMP 20x KSI each one's evidence supports, and where its findings get fixed.
     .EXAMPLE
-        Get-FMPAssessmentRule | Format-Table Rule, Severity, Title, Controls, Ksi
+        Get-FMPAssessmentRule | Format-Table Rule, Severity, Title, RemediationPage, Owner
     #>
     foreach ($k in $script:FMPAssessmentRules.Keys) {
         $r = $script:FMPAssessmentRules[$k]
-        [pscustomobject][ordered]@{ Rule = $k; Severity = $r.Severity; Category = $r.Category; Title = $r.Title; Controls = $r.Controls; Ksi = $r.Ksi }
+        $route = Get-FMPFindingRoute -Rule $k
+        [pscustomobject][ordered]@{ Rule = $k; Severity = $r.Severity; Category = $r.Category; Title = $r.Title; Controls = $r.Controls; Ksi = $r.Ksi
+            RemediationPage = $route.page; Owner = $route.owner; ReadyForClosureEvidence = $route.ready }
     }
 }
 
@@ -60,9 +91,11 @@ function Format-FMPAssessmentFinding {
     # One finding, with a stable ID (rule:object) so a later run's comparison can match it.
     param([string]$Rule, [string]$Object, [string]$Detail, [string]$Source, [string]$Severity)
     $r = $script:FMPAssessmentRules[$Rule]
+    $route = Get-FMPFindingRoute -Rule $Rule
     [pscustomobject][ordered]@{
         Id = "${Rule}:$Object"; Rule = $Rule; Severity = $(if ($Severity) { $Severity } else { $r.Severity }); Category = $r.Category
         Object = $Object; Title = $r.Title; Detail = $Detail; Source = $Source; Controls = $r.Controls; Ksi = $r.Ksi
+        RemediationPage = $route.page; Owner = $route.owner; ReadyForClosureEvidence = $route.ready
     }
 }
 
@@ -242,7 +275,9 @@ function Invoke-FMPResultAssessment {
     if ($BaselineRunPath) { $compare = Compare-FMPRunAssessment -Baseline (Get-FMPRunAssessment -RunPath $BaselineRunPath) -Current $current }
 
     $byRule = @($current.Findings | Group-Object Rule | ForEach-Object {
-            [pscustomobject][ordered]@{ Rule = $_.Name; Severity = $_.Group[0].Severity; Title = $_.Group[0].Title; Count = $_.Count; Controls = $_.Group[0].Controls; Ksi = $_.Group[0].Ksi }
+            $g = $_.Group[0]
+            [pscustomobject][ordered]@{ Rule = $_.Name; Severity = $g.Severity; Title = $g.Title; Count = $_.Count; Controls = $g.Controls; Ksi = $g.Ksi
+                RemediationPage = $g.RemediationPage; Owner = $g.Owner; ReadyForClosureEvidence = $g.ReadyForClosureEvidence }
         } | Sort-Object @{ E = { $script:FMPSeverityOrder[$_.Severity] } }, @{ E = 'Count'; Descending = $true }, Rule)
     $topRisks = @($byRule | Where-Object { $_.Severity -ne 'Info' } | Select-Object -First $Top)
 
@@ -265,6 +300,14 @@ function Invoke-FMPResultAssessment {
         $md += '| # | Severity | Rule | Findings | What it means | Requirements | KSI |'
         $md += '|---|---|---|---|---|---|---|'
         $i = 0; foreach ($r in $topRisks) { $i++; $md += "| $i | $($r.Severity) | $($r.Rule) | $($r.Count) | $($r.Title) | $($r.Controls) | $($r.Ksi) |" }
+    }
+    # Where each rule that has findings gets fixed, and what closes it.
+    $md += @('', '## Where each finding gets fixed', '',
+        'The workbook page that remediates each rule (a path in the workbook''s repository; on the site, the same path ending in .html), its owner, and the evidence that shows a finding is ready for closure. The owner and the assessor decide closure; this report never does.', '')
+    if ($byRule.Count -eq 0) { $md += 'No findings.' } else {
+        $md += '| Rule | Findings | Fixed in | Owner | Ready for closure when |'
+        $md += '|---|---|---|---|---|'
+        foreach ($r in $byRule) { $md += "| $($r.Rule) | $($r.Count) | $($r.RemediationPage) | $($r.Owner) | $("$($r.ReadyForClosureEvidence)" -replace '\|', '/') |" }
     }
     if ($compare) {
         $md += @('', "## Changes since $($compare.BaselineRunId)", '', "$($compare.New) new, $($compare.Resolved) resolved, $($compare.StillOpen) still open.", '', '| Measure | Before | Now | Change |', '|---|---|---|---|')
@@ -291,4 +334,4 @@ function Invoke-FMPResultAssessment {
     [pscustomobject]$doc
 }
 
-Export-ModuleMember -Function Get-FMPAssessmentRule, Get-FMPRunAssessment, Compare-FMPRunAssessment, Invoke-FMPResultAssessment
+Export-ModuleMember -Function Get-FMPAssessmentRule, Get-FMPFindingRoute, Get-FMPRunAssessment, Compare-FMPRunAssessment, Invoke-FMPResultAssessment

@@ -108,12 +108,14 @@ Each service's logon account is classified (`LocalSystem`, `LocalService`, `Netw
 
 `Invoke-FMPResultAssessment`, in the `FMPResultAssessment` module, reads a finished run's files, and nothing else, and writes one assessment to a separate folder (never inside the run, whose manifest hashes every file):
 
-- `ResultAssessment.md`: the counts, the top risks (`-Top`, 10: highest severity first, then the rules with the most findings), the changes since an earlier run, and every finding by severity.
-- `ResultFindings.csv`: one row per finding, with a stable `Id` (rule and object), the severity, the source file, and the NIST SP 800-53 controls and FedRAMP 20x KSI its evidence supports, for a tracker.
+- `ResultAssessment.md`: the counts, the top risks (`-Top`, 10: highest severity first, then the rules with the most findings), the changes since an earlier run, where each rule's findings get fixed, and every finding by severity.
+- `ResultFindings.csv`: one row per finding, with a stable `Id` (rule and object), the severity, the source file, the NIST SP 800-53 controls and FedRAMP 20x KSI its evidence supports, and its route (`RemediationPage`, `Owner`, `ReadyForClosureEvidence`), for a tracker.
 - `ResultAssessment.json`: all of it, for the next tool.
 - `ResultDelta.csv`, with `-BaselineRunPath`: each count before and after, and each finding that is new or resolved, matched by `Id`.
 
-The counts are the ones a review asks for first: findings by severity; duplicate SPNs; orphan SPNs in total and by reason (disabled, no recent logon, host not found); service accounts with no host (from the server-service inventory) and with no owner (from the Non-Person Identity kit's `ownership.json`, `-NpiOwnershipPath`); computers with unconstrained delegation; stale computers. A count whose source the run didn't collect reads *not collected*, never zero. `-NpiPath` adds a Non-Person Identity kit inventory's findings. `Get-FMPAssessmentRule` lists every rule with its severity and requirements.
+The counts are the ones a review asks for first: findings by severity; duplicate SPNs; orphan SPNs in total and by reason (disabled, no recent logon, host not found); service accounts with no host (from the server-service inventory) and with no owner (from the Non-Person Identity kit's `ownership.json`, `-NpiOwnershipPath`); computers with unconstrained delegation; stale computers. A count whose source the run didn't collect reads *not collected*, never zero. `-NpiPath` adds a Non-Person Identity kit inventory's findings. `Get-FMPAssessmentRule` lists every rule with its severity, requirements and route.
+
+Every rule has a route in `config/finding-routes.json`: the workbook page that remediates it (a path in the workbook's repository, `page#section`; on the site, the same path ending in `.html`), more pages to read, the owner, the evidence that shows a finding is ready for closure, and quotes from the cited pages. The fields are the Zero Trust Assessment kit's (`examples/zta-results/config/finding-families.json`). A route marked `low` confidence is the nearest page where none gives exact steps; its note says why. The route says where the work lives; the owner and the assessor decide closure, never the report. `Get-FMPFindingRoute -Rule SPN-DUPLICATE` shows one.
 
 | Rule | Severity | Finds |
 |---|---|---|

@@ -114,7 +114,7 @@ Describe 'Invoke-FMPStartKit.ps1' {
     It 'writes nothing outside -OutputPath' {
         @(Get-ChildItem -Path $TestDrive -Force | Where-Object Name -ne 'assess') | Should -BeNullOrEmpty
         # Nothing lands in the kit folder or the current directory either.
-        @(Get-ChildItem -Path $KitRoot -Force | Where-Object { $_.Name -notin 'Invoke-FMPStartKit.ps1', 'README.md', 'powershell', 'tests' }).Name | Should -BeNullOrEmpty
+        @(Get-ChildItem -Path $KitRoot -Force | Where-Object { $_.Name -notin 'Invoke-FMPStartKit.ps1', 'README.md', 'config', 'powershell', 'tests' }).Name | Should -BeNullOrEmpty
         @(Get-ChildItem -Path $KitRoot -Recurse -File -Force | Where-Object { $_.LastWriteTime -gt $script:Started }).FullName | Should -BeNullOrEmpty
     }
 }

@@ -81,3 +81,27 @@ Describe 'Invoke-FMPResultAssessment output' {
         foreach ($r in @(Get-FMPAssessmentRule)) { $r.Controls | Should -Not -BeNullOrEmpty; $r.Ksi | Should -Match '^KSI-' }
     }
 }
+
+Describe 'Where each finding gets fixed' {
+    It 'routes every rule to a workbook page, an owner and the evidence that closes it' {
+        foreach ($r in @(Get-FMPAssessmentRule)) {
+            $r.RemediationPage | Should -Match '^(docs|examples)/.+\.md(#[\w.-]+)?$'
+            $r.Owner | Should -Not -BeNullOrEmpty
+            $r.ReadyForClosureEvidence | Should -Not -BeNullOrEmpty
+        }
+        @((Get-FMPFindingRoute).PSObject.Properties.Name).Count | Should -Be @(Get-FMPAssessmentRule).Count
+    }
+    It 'carries the route on every finding, in the CSV and in the report' {
+        foreach ($f in $Doc.Findings) { $f.RemediationPage | Should -Be (Get-FMPFindingRoute -Rule $f.Rule).page }
+        $csv = @(Import-Csv (Join-Path $Out 'ResultFindings.csv'))
+        $csv[0].PSObject.Properties.Name | Should -Contain 'RemediationPage'
+        $csv[0].PSObject.Properties.Name | Should -Contain 'ReadyForClosureEvidence'
+        $md = Get-Content (Join-Path $Out 'ResultAssessment.md') -Raw
+        $md | Should -Match '## Where each finding gets fixed'
+        $md | Should -Match ([regex]::Escape((Get-FMPFindingRoute -Rule 'SPN-ORPHAN-HOST').page))
+        foreach ($r in @($Doc.ByRule)) { $r.RemediationPage | Should -Not -BeNullOrEmpty }
+    }
+    It 'refuses a rule with no route' {
+        { Get-FMPFindingRoute -Rule 'NO-SUCH-RULE' } | Should -Throw '*no route*'
+    }
+}
