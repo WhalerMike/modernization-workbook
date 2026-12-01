@@ -12,7 +12,7 @@ agency:
   full: "Agency"
   # Formal name, including any acronym gloss on first use.
   formal: "Agency"
-  domain: "agency.gov"
+  domain: "agency.example"
   tenant: "tenant.onmicrosoft.com"
   statute: "the agency's enabling statute"
 

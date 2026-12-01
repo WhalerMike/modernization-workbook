@@ -45,7 +45,7 @@ After this module, you'll be able to:
 
 ## Unit 1: Automation with approval boundaries (10 minutes) {#xdr-m5-unit-1}
 
-Read the guide's [Step 9](../../books/guides/defender-xdr-implementation.md#step-9-automation-with-approval-boundaries). Device group levels are **Full**; **Semi - require approval for core folders**; **Semi - require approval for non-temp folders**; **Semi - require approval for all folders**; and **No automated response**. The pilot puts ring 1's workstation group at **Semi - require approval for all folders**, so every remediation is proposed and an analyst approves it; two weeks of pending actions and the approval rate are the audit phase. Then workstation groups go to **Full**, Microsoft's recommended setting, and server groups stay at a semi level, because isolating a server is never autonomous in the program's ladder *(risk-based recommended)*.
+Read the guide's [Step 9](../../books/guides/defender-xdr-implementation.md#step-9-automation-with-approval-boundaries). Device group levels are **Full**; **Semi - require approval for core folders**; **Semi - require approval for non-temp folders**; **Semi - require approval for all folders**; and **No automated response**. The pilot puts ring 1's workstation group at **Semi - require approval for all folders**, so every remediation is proposed and an analyst approves it; two weeks of pending actions and the approval rate are the audit phase. Then workstation groups go to **Full**, Microsoft's recommended setting, and server groups stay at a semi level, because isolating a server is never autonomous in the workbook's recommended ladder *(risk-based recommended)*.
 
 Attack disruption's exclusions are set under **Settings** > **Microsoft Defender XDR** > **Automated response**: **Identities** for users, **Devices** for device groups and IP ranges. Exclude the emergency access accounts and the service accounts whose disablement would stop the SOC; Microsoft names those uses and cautions that exclusions reduce protection, and excluding a device group also affects automated investigation and response for it. **Contain User** needs sensor version v10.8470 or later. Attack disruption's availability in GCC isn't specified on Learn; confirm it in the tenant. Every attack disruption action can be undone by the security team.
 
@@ -226,9 +226,9 @@ You check the sensor version for Contain User, review the device group levels an
 
 ## Knowledge check (5 minutes) {#xdr-m5-knowledge-check}
 
-1. What level does the program set for a server device group?
+1. What level does the workbook recommend for a server device group?
     a. Full, as Microsoft recommends.
-    b. A semi level: isolating a server is never autonomous in the program's ladder.
+    b. A semi level: isolating a server is never autonomous in the workbook's recommended ladder.
     c. No automated response, always.
 
 2. Which accounts go in attack disruption's identity exclusions?

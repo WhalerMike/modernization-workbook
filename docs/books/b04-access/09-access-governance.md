@@ -343,7 +343,7 @@ Lifecycle Workflows run on a schedule when a user meets a workflow's execution c
 The program's access rules for each event, as design positions:
 
 - **Joiner.** Request the onboarding package and the department package. Never add a new hire directly to an application group.
-- **Mover.** A move is a re-derivation, not an additional grant. Remove the previous department's package assignments, request the new department's package, and send everything the person still holds outside packages to a review. Microsoft's built-in *Employee job profile change* template does the first two steps, and its *remove all access package assignments* task defaults to a scheduled removal 15 days after the trigger, a grace period for handover.[^c09-lcw-templates] The program keeps the grace period for standard access and sets it to zero for R1 and privileged access.
+- **Mover.** A move is a re-derivation, not an additional grant. Remove the previous department's package assignments, request the new department's package, and send everything the person still holds outside packages to a review. Microsoft's built-in *Employee job profile change* template does the first two steps, and its *remove all access package assignments* task defaults to a scheduled removal 15 days after the trigger, a grace period for handover.[^c09-lcw-templates] The workbook recommends keeping the grace period for standard access and setting it to zero for R1 and privileged access.
 - **Leaver.** Cancel pending requests, remove all package assignments, remove the user from all groups and teams, and revoke refresh tokens. The account disable and deletion steps are Book 03's.
 - **Inactivity.** The *Offboard inactive users* template keys on `lastSuccessfulSignInDateTime`; Microsoft's inactive-user templates default to 90 days of inactivity for the pre-offboarding workflow and 120 days for offboarding.[^c09-lcw-templates][^c09-inactive] The workbook recommends it as a backstop for accounts whose HR record didn't produce a leaver event.
 
@@ -475,7 +475,7 @@ Connect-MgGraph -Scopes "Directory.Read.All"
 Get-MgGroupLifecyclePolicy
 ```
 
-The output shows the policy ID, the alternate notification address used for groups with no owner, `GroupLifetimeInDays`, and `ManagedGroupTypes` (`All`, `Selected` or `None`).[^c09-groups-lifecycle] Expiration covers Microsoft 365 groups only, so it doesn't touch the security groups the program uses for application access; those stay governed by owners and reviews.
+The output shows the policy ID, the alternate notification address used for groups with no owner, `GroupLifetimeInDays`, and `ManagedGroupTypes` (`All`, `Selected` or `None`).[^c09-groups-lifecycle] Expiration covers Microsoft 365 groups only, so it doesn't touch the security groups the workbook recommends for application access; those stay governed by owners and reviews.
 
 ### Microsoft 365 group naming policy
 
@@ -504,7 +504,7 @@ Learn's restore page connects with `Group.ReadWrite.All`, which the restore itse
 
 ## How the program evidences reviews
 
-An assessor reads governance as records, not as settings. For each mechanism, the program keeps four kinds of evidence: the definition (what was configured), the instance records (what happened), the applied results (what changed), and the exceptions (what was allowed and why). The control mapping that ties these to SP 800-53 is in [Chapter 10](10-access-as-code-and-evidence.md#what-the-assessor-reads).
+An assessor reads governance as records, not as settings. For each mechanism, the workbook recommends keeping four kinds of evidence: the definition (what was configured), the instance records (what happened), the applied results (what changed), and the exceptions (what was allowed and why). The control mapping that ties these to SP 800-53 is in [Chapter 10](10-access-as-code-and-evidence.md#what-the-assessor-reads).
 
 ### The records Entra ID produces
 

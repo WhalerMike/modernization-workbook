@@ -58,7 +58,7 @@ Each row is pinned by a test in the `Pending admin consent requests` block of `t
 | HT-CR-01 | Finding | The oldest request is older than `maxAgeDays`: decide it or decline it |
 | HT-CR-02 | Warning | A requested permission matches a `broadScopes` pattern: the identity governance approver decides, after the service's authorization is recorded |
 
-On the platform host it runs as the `consent` job of `deploy/Invoke-HtScheduledRun.ps1`, daily at 07:00 under `gmsa-fmpassess$`, signed in as the help desk audit reader app ([WD-181](../../../about/decision-register.md#wd-181)); [Chapter 03](03-scheduled-checks-sync-roles-and-logs.md) covers the job runner and [Chapter 06](06-deploying-to-test-and-production.md) the registration. The job exits 2 when there are findings, so Task Scheduler's history shows them.
+On the platform host it runs as the `consent` job of `deploy/Invoke-HtScheduledRun.ps1`, daily at 07:00 under `gmsa-fmpassess$`, signed in as the help desk audit reader app ([recommendation WD-181](../../../about/decision-register.md#wd-181)); [Chapter 03](03-scheduled-checks-sync-roles-and-logs.md) covers the job runner and [Chapter 06](06-deploying-to-test-and-production.md) the registration. The job exits 2 when there are findings, so Task Scheduler's history shows them.
 
 ::: {.callout-important}
 ## Illustrative code

@@ -48,7 +48,7 @@ The two sets mostly overlap, and the places they don't are the places a plan goe
 
 : Where NIST baselines and FedRAMP classes diverge, for controls the series treats {.striped .hover}
 
-Sources for the table: NIST's OSCAL baseline profiles and FedRAMP's 2026 Rev5 control reference, both read on October 21, 2026.[^c03-53b-profiles][^c03-fr-controls] [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) reached the same results for its own controls. The CA-5 gap looks like an omission on the page rather than a policy: a plan of action and milestones is in every NIST baseline, and the program keeps one whatever the class line says.
+Sources for the table: NIST's OSCAL baseline profiles and FedRAMP's 2026 Rev5 control reference, both read on October 21, 2026.[^c03-53b-profiles][^c03-fr-controls] [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) reached the same results for its own controls. The CA-5 gap looks like an omission on the page rather than a policy: a plan of action and milestones is in every NIST baseline, and the workbook recommends keeping one whatever the class line says.
 
 The rule this chapter follows, and every chapter of this book follows, is to cite the two facts separately. "Required at Moderate" means nothing until it says which. An agency system categorized Moderate uses the NIST baseline its categorization selects. A FedRAMP Class C service uses FedRAMP's.
 

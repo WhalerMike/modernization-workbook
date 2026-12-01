@@ -63,7 +63,7 @@ In this module, you'll:
 
 *8 minutes*
 
-One parameterized Logic App per integration, not one per component. Block first: *Disable user account* and *Revoke all refresh tokens for user* before the custom task. Custom tasks are idempotent and retry with a bound. Learn's definition resumes the task with a managed identity and no secret, which the program keeps; it also hard-codes the worldwide Graph host, calls back on beta, uses the callback path unchecked, and always reports completed. Read:
+One parameterized Logic App per integration, not one per component. Block first: *Disable user account* and *Revoke all refresh tokens for user* before the custom task. Custom tasks are idempotent and retry with a bound. Learn's definition resumes the task with a managed identity and no secret, which the workbook keeps; it also hard-codes the worldwide Graph host, calls back on beta, uses the callback path unchecked, and always reports completed. Read:
 
 - The guide's [Gate 7](../../books/guides/attribute-driven-migration-implementation.md#gate-7-prove-a-mover-across-the-tracks) and [Gate 8, steps 2 and 5](../../books/guides/attribute-driven-migration-implementation.md#gate-8-cut-over-and-retire-the-ou-tree).
 - [Chapter 05: where the extensions sit](../../books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md#where-the-extensions-sit).

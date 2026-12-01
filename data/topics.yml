@@ -58,7 +58,10 @@ topics:
         accounts (gMSAs), pick the route that matches the job and read its pages in order. In this
         workbook a *managed service account* means a gMSA or a Windows Server 2025 delegated managed
         service account (dMSA); Microsoft's older standalone managed service account is called an
-        *sMSA* here, and the decision path replaces one with a gMSA.
+        *sMSA* here, and the decision path replaces one with a gMSA. The [Glossary](../reference/glossary.md#managed-service-accounts)
+        sets these terms side by side, with the other short forms this page uses: KSI (FedRAMP's Key Security
+        Indicators), ATO (authorization to operate), ISSO (information system security officer) and WD (an entry in
+        the workbook's decision register, each one a recommendation).
       routes:
         - title: Create a new gMSA for a new workload
           intro: The forest needs a one-time setup first (the KDS root key and its 10-hour wait, the OUs and the creator group); after that, a new gMSA is a request.
@@ -124,7 +127,7 @@ topics:
       plan:
         - page: docs/project-plans/non-person-identity.md
         - page: docs/about/decision-register.md#wd-159
-          note: The managed service account standard, decided as WD-159 to WD-170.
+          note: The managed service account standard, the workbook's recommendations WD-159 to WD-189.
       build:
         - page: docs/books/guides/service-account-migration.md
           note: One service account at a time, from a user account to a gMSA, a dMSA or a Microsoft Entra workload identity; the detail under the implementation guide's Steps 2 and 5.

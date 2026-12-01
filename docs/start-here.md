@@ -7,7 +7,9 @@ doc-type: section-landing
 
 # Start Here {.unnumbered}
 
-New to the workbook? Start with this briefing of about 7 minutes. It makes one case: modernization should begin with identity, and the first step is small, bounded and can start now. It is written for the people who decide: the executive sponsor, the CIO, the CISO, the chief human capital officer and the authorizing official.
+New to the workbook? Start with this briefing of about 7 minutes. It makes one case: modernization should begin with identity, and the first step is small, bounded and can start now. It is written for the people who decide: the executive sponsor, the chief information officer (CIO), the chief information security officer (CISO), the chief human capital officer (CHCO) and the authorizing official.
+
+**What "the program" means.** Throughout the workbook, "the program" is the modernization program an agency runs when it adopts the workbook. The books describe it through a model, the Federal Modernization Program, whose charter is in [Book 00, Chapter 03](books/b00-orientation/03-the-charter.md). It is an illustration, not a real agency's program, and its choices are the workbook's recommendations, which your agency can follow or change. The kits name their commands and files after it with the prefix FMP (Federal Modernization Program); the site itself is the Federal Modernization Workbook, FMW. The [Glossary](reference/glossary.md) defines these and the workbook's other terms.
 
 ## Watch
 
@@ -45,7 +47,7 @@ Four short executive briefings, about six minutes each (Episode 1 is about 7), w
 
 1. **The clocks nobody can move.** Federal directives and vendor end-of-support dates are set outside the agency. The workbook's recommended server standard plans on Windows Server 2016 being gone from production by its January 12, 2027 end of support, with Windows Server 2019 as the minimum, and the other dates keep coming after it ([Book 00, Chapter 01](books/b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard)).
 2. **Everything decides on identity.** Access, devices, data and certificates all decide on who or what is asking, so identity has to be authoritative first ([Book 00, Chapter 01](books/b00-orientation/01-why-modernize-now.md); [Book 01, Chapter 02](books/b01-transformation-arc/02-the-problem.md)).
-3. **HR is being rebuilt anyway.** Federal HR 2.0 moves agencies onto one Core HCM platform through FY 2027; OPM rebuilds the HR side, and the identity connection is the agency's ([Book 03, Chapter 03](books/b03-hr-identity/03-federal-hr-2-0.md)).
+3. **HR is being rebuilt anyway.** Federal HR 2.0 moves agencies onto one Core human capital management (HCM) platform through FY 2027; the Office of Personnel Management (OPM) rebuilds the HR side, and the identity connection is the agency's ([Book 03, Chapter 03](books/b03-hr-identity/03-federal-hr-2-0.md)).
 4. **The access risk is already on the books.** Account decisions live in tickets and spreadsheets, and quarterly reviews can't see a transition when it happens ([Book 03, Chapter 02](books/b03-hr-identity/02-why-hr-is-the-source-of-authority.md)).
 
 **The ask:** approve Phase 0, a four-week pre-flight that needs no vendor decision and produces an inventory, an owner and a date. **The finish line:** Gate G1, Foundation Complete, about four weeks later, measured from data ([Book 01, Chapter 12](books/b01-transformation-arc/12-migration-roadmap.md)).

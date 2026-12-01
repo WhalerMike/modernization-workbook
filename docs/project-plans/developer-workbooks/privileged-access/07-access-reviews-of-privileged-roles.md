@@ -676,7 +676,7 @@ KSIs are FedRAMP 20x indicators for cloud service providers.[^pa07-ksi] The agen
 
 | Danger | What happens | The guard |
 |---|---|---|
-| "Remove access" on silence over the emergency accounts' Global Administrator | One missed month removes the accounts the program keeps for the day everything else fails | PA-AR-06 refuses `-Apply`; PA-AR-E08 flags a denial; Chapter 02's PA-EA-05 sees the loss on the next run |
+| "Remove access" on silence over the emergency accounts' Global Administrator | One missed month removes the accounts the workbook recommends keeping for the day everything else fails | PA-AR-06 refuses `-Apply`; PA-AR-E08 flags a denial; Chapter 02's PA-EA-05 sees the loss on the next run |
 | A self-review | Assignees approve themselves; role-assignable groups drop out of a self-review of an Entra role[^pa07-pim-review] | PA-AR-01; PA-AR-E06 |
 | One reviewer, no fallback | The review stalls when that person leaves | Reviewer groups; PA-AR-02 |
 | Auto-apply off | Denials change nothing | PA-AR-05; PA-AR-E03 for denials that didn't apply |

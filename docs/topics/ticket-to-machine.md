@@ -34,9 +34,9 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | Page | What it is |
 |---|---|
 | [Continuous Monitoring & Evidence Fabric: Evidence From the Systems](../project-plans/continuous-monitoring.md) | Its decision D-M4 sets the actuation ceiling for each pilot operation class, the limit Ticket-to-Machine acts within. |
-| [Decision WD-058](../about/decision-register.md#wd-058) | When a drift task may be closed. |
-| [Decision WD-059](../about/decision-register.md#wd-059) | The role email plays in ticket intake. |
-| [Decision WD-113](../about/decision-register.md#wd-113) | How a practitioner builds a task catalog without sending agency data to a public repository. |
+| [Recommendation WD-058](../about/decision-register.md#wd-058) | When a drift task may be closed. |
+| [Recommendation WD-059](../about/decision-register.md#wd-059) | The role email plays in ticket intake. |
+| [Recommendation WD-113](../about/decision-register.md#wd-113) | How a practitioner builds a task catalog without sending agency data to a public repository. |
 
 : Plan {.striped .hover}
 

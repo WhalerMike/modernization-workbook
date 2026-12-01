@@ -37,10 +37,10 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | Page | What it is |
 |---|---|
 | [Privileged Access & Administrative Identity: Just-in-Time by Tier](../project-plans/privileged-access.md) | A sample PMP-style project plan for the Privileged Access & Administrative Identity project, built from Book 04, Chapters 04 to 10 and Appendix B: a work breakdown from the privilege inventory to every tier under just-in-time elevation, a… |
-| [Decision WD-045](../about/decision-register.md#wd-045) | Whether emergency access accounts are excluded from Conditional Access. |
-| [Decision WD-114](../about/decision-register.md#wd-114) | The order of the privileged access guide's gates. |
-| [Decision WD-121](../about/decision-register.md#wd-121) | How the kit checks CISA's global administrator count and PIM alert baselines. |
-| [Decision WD-146](../about/decision-register.md#wd-146) | Where the Tenant Creator role sits in the PIM tiers. |
+| [Recommendation WD-045](../about/decision-register.md#wd-045) | Whether emergency access accounts are excluded from Conditional Access. |
+| [Recommendation WD-114](../about/decision-register.md#wd-114) | The order of the privileged access guide's gates. |
+| [Recommendation WD-121](../about/decision-register.md#wd-121) | How the kit checks CISA's global administrator count and PIM alert baselines. |
+| [Recommendation WD-146](../about/decision-register.md#wd-146) | Where the Tenant Creator role sits in the PIM tiers. |
 
 : Plan {.striped .hover}
 

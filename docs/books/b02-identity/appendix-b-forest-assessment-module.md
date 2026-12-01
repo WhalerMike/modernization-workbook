@@ -1550,7 +1550,7 @@ Every file is UTF-8 JSON (or CSV, XML, HTML or text where noted). Timestamps are
     "Domains": ["contoso.com", "child.contoso.com"],
     "Sites": ["Default-First-Site-Name", "BranchOffice"],
     "GlobalCatalogs": ["DC01.contoso.com", "DC02.contoso.com"],
-    "UPNSuffixes": ["contoso.gov"],
+    "UPNSuffixes": ["contoso.example"],
     "SPNSuffixes": []
   },
   "FSMORoles": [

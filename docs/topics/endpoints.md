@@ -39,9 +39,9 @@ The project plan and the workbook's recommendations, with their reasons and opti
 |---|---|
 | [Endpoint & Device Modernization: Group Policy to Intune and Azure Arc](../project-plans/endpoint-device.md) | A sample PMP-style project plan for the Endpoint & Device Modernization project, built from Book 05, Chapters 04 to 10: a work breakdown from observation to formal GPO retirement, with servers under Azure Arc as a phase of their own… |
 | [Content Delivery Modernization: Distribution Point Consolidation](../project-plans/content-delivery.md) | A sample PMP-style project plan for the Content Delivery Modernization project, built from the Distribution Point Consolidation decision and implementation guides and Book 09, Chapter 11: Phase 0 analysis of the existing estate and… |
-| [Decision WD-078](../about/decision-register.md#wd-078) | How overlaps between Intune, Arc, Ansible and Configuration Manager are prevented. |
-| [Decision WD-083](../about/decision-register.md#wd-083) | How Group Policy moves to Intune and Azure Policy. |
-| [Decision WD-153](../about/decision-register.md#wd-153) | Windows LAPS automatic account management. |
+| [Recommendation WD-078](../about/decision-register.md#wd-078) | How overlaps between Intune, Arc, Ansible and Configuration Manager are prevented. |
+| [Recommendation WD-083](../about/decision-register.md#wd-083) | How Group Policy moves to Intune and Azure Policy. |
+| [Recommendation WD-153](../about/decision-register.md#wd-153) | Windows LAPS automatic account management. |
 
 : Plan {.striped .hover}
 

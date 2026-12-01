@@ -77,9 +77,9 @@ CA-2 asks for a control assessment plan that describes the controls under assess
 
 Two features of the assessment plan need care.
 
-**Independence.** CA-2(1) asks for independent assessors, and it is in the NIST Moderate baseline, as is CA-7(1), which asks for independent assessors to monitor controls on an ongoing basis.[^c11-sp80053][^c11-baselines] A self-assessment run by the system's own team, however automated, is not the independent assessment. The source volume was candid about this: every verdict its evaluation engine produced was a self-assessment, advisory until an independent security control assessment confirmed it. The program keeps that line. Automated results are evidence the assessor uses; the assessor decides what they show. An agency may engage a FedRAMP-recognized assessment organization as its independent assessor, but nothing requires it to for its own system.
+**Independence.** CA-2(1) asks for independent assessors, and it is in the NIST Moderate baseline, as is CA-7(1), which asks for independent assessors to monitor controls on an ongoing basis.[^c11-sp80053][^c11-baselines] A self-assessment run by the system's own team, however automated, is not the independent assessment. The source volume was candid about this: every verdict its evaluation engine produced was a self-assessment, advisory until an independent security control assessment confirmed it. The workbook recommends keeping that line. Automated results are evidence the assessor uses; the assessor decides what they show. An agency may engage a FedRAMP-recognized assessment organization as its independent assessor, but nothing requires it to for its own system.
 
-**The test plans.** An assessment plan names procedures. Something has to say which tests actually run, against what, and what counts as passing. The program keeps a single catalog of every test plan that governs behavior, and three rules keep the catalog honest. They are the workbook's recommended design.
+**The test plans.** An assessment plan names procedures. Something has to say which tests actually run, against what, and what counts as passing. The workbook recommends a single catalog of every test plan that governs behavior, and three rules to keep the catalog honest. They are the workbook's recommended design.
 
 1. **Every plan has an entry.** No plan lives only on a wiki, in a ticket or in someone's head. If a plan governs behavior, the catalog names it and points to it.
 2. **Every plan declares its pass signal.** An executable plan emits an exit code, a structured report or a test-result stream. A review plan names the reviewer and the date. A plan whose pass signal is "seems fine" is an essay, not a plan.
@@ -320,7 +320,7 @@ The series specified the evidence layer as an open contract rather than a tool (
 4. **Nothing is always satisfied.** Every item that can fail carries a live disposition.
 5. **OSCAL is the boundary.** Outputs are in an open format, so the engine can be replaced without losing the package.
 
-The fifth rule is the one an authorizing official should care about most. A package locked inside one vendor's tool is a package the agency can't move, reuse or hand to another agency's assessor. [Book 13, Chapter 08](../b13-governance/08-the-adapter-model.md) shows how the program keeps engines and sources replaceable.
+The fifth rule is the one an authorizing official should care about most. A package locked inside one vendor's tool is a package the agency can't move, reuse or hand to another agency's assessor. [Book 13, Chapter 08](../b13-governance/08-the-adapter-model.md) shows how the workbook's design keeps engines and sources replaceable.
 
 ## Ongoing authorization
 

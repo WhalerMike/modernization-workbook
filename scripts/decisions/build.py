@@ -16,8 +16,12 @@ The register (docs/about/decision-register.md) lists two kinds of entry:
 Add a decision by appending an entry to data/decisions.yml with the next WD
 number, then run this script. To change a decision, don't edit the old entry's
 choice: add a new entry and mark the old one `status: superseded` with
-`superseded_by`. A reviewer's challenge sets `status: challenged` and lists the
-issue in `challenges` until the editor rules on it. An entry drafted for the
+`superseded_by` (and `superseded_in_part` when only part of it is replaced). A
+reviewer's challenge sets `status: challenged` and lists the issue in
+`challenges` until the editor rules on it. `editorial: true` marks a choice about
+the site itself, not advice to an agency; `not_yet_run: true` marks a
+recommendation whose design hasn't yet run on a live system (its note says
+"Not yet run"). An entry drafted for the
 editor and not yet accepted is `status: proposed`; the pages don't follow it until
 it is `status: recommended`.
 
@@ -54,6 +58,7 @@ BASIS = {
 STATUS = ("recommended", "challenged", "superseded", "proposed")
 FIELDS = ("id", "date", "question", "options", "choice", "rationale", "basis", "sources", "pages", "prs", "status")
 ID = re.compile(r"WD-\d{3}")
+NOT_YET_RUN = re.compile(r"\bNot yet run\b")
 BOOK_REF = re.compile(r"\bBooks? (\d\d)(?:(?:, | and )(\d\d))*")
 
 
@@ -140,6 +145,13 @@ def load_decisions() -> list[dict]:
             raise DecisionError(f"{e['id']}: a challenged decision lists its challenges (issue numbers)")
         if not isinstance(e["date"], dt.date):
             raise DecisionError(f"{e['id']}: date is YYYY-MM-DD")
+        for flag in ("editorial", "not_yet_run"):
+            if flag in e and not isinstance(e[flag], bool):
+                raise DecisionError(f"{e['id']}: {flag} is true or false")
+        if bool(e.get("not_yet_run")) != bool(NOT_YET_RUN.search(str(e.get("note", "")))):
+            raise DecisionError(f"{e['id']}: not_yet_run: true goes with a note that says \"Not yet run\", and only then")
+        if e.get("superseded_in_part") and e["status"] != "superseded":
+            raise DecisionError(f"{e['id']}: superseded_in_part needs status: superseded")
     for e in entries:
         if e.get("superseded_by") and e["superseded_by"] not in seen:
             raise DecisionError(f"{e['id']}: superseded_by {e['superseded_by']} is not in the register")
@@ -159,9 +171,21 @@ def load_plan_decisions(titles: dict[str, str]) -> list[dict]:
 # ------------------------------------------------------------------ writing
 
 
+def status_text(e: dict) -> str:
+    """The status as the register shows it, with the flags that qualify it."""
+    if e["status"] == "superseded":
+        if e.get("superseded_in_part"):
+            return f"superseded in part by {e['superseded_by']}"
+        return f"superseded by {e['superseded_by']}"
+    return e["status"] + ("; not yet run" if e.get("not_yet_run") else "")
+
+
 def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> str:
     by_id = {e["id"]: e for e in entries}
     counts = {s: sum(e["status"] == s for e in entries) for s in STATUS}
+    editorial = sum(bool(e.get("editorial")) for e in entries)
+    not_run = sum(bool(e.get("not_yet_run")) and e["status"] != "superseded" for e in entries)
+    in_part = sum(bool(e.get("superseded_in_part")) for e in entries)
     plan_count = sum(len(p["rows"]) for p in plans)
     out = [
         "---",
@@ -188,14 +212,16 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
         "decide with.",
         "",
         "Entries about the workbook itself, such as how the site and its Word downloads are made, are the editor's "
-        "choices about the site, not advice to an agency.",
+        "choices about the site, not advice to an agency. They are marked *Editorial*. An entry marked *not yet run* "
+        "is a recommended design that hasn't yet run on a live system; its note says what is still to be proved.",
         "",
         "The [Reviewers' Guide](reviewers-guide.md) explains how to check an entry and how to tell us you agree or "
         "disagree with it. Use the entry's ID when you do.",
         "",
-        f"There are **{len(entries)}** workbook entries: {counts['recommended']} recommended, {counts['challenged']} "
-        f"challenged, {counts['superseded']} superseded and {counts['proposed']} proposed. Below them are the **{plan_count}** decision points "
-        f"the sample project plans leave to the agency that adopts them.",
+        f"There are **{len(entries)}** workbook entries: {counts['recommended']} recommended ({not_run} of them not yet "
+        f"run), {counts['challenged']} challenged, {counts['superseded']} superseded ({in_part} of them in part) and "
+        f"{counts['proposed']} proposed. {editorial} of the entries are editorial. Below them are the **{plan_count}** "
+        f"decision points the sample project plans leave to the agency that adopts them.",
         "",
         "::: {.callout-note}",
         "## How to read the basis",
@@ -216,7 +242,8 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
         "decides for itself. |",
         "| **challenged** | A reviewer has disagreed or asked for evidence in an open issue, and the workbook's editor "
         "hasn't ruled yet. The pages still follow the recommendation until then. |",
-        "| **superseded** | Replaced by a later entry, named in the entry. Kept so the history stays readable. |",
+        "| **superseded** | Replaced by a later entry, named in the entry. Kept so the history stays readable. "
+        "*Superseded in part* means the later entry replaces only what it names, and the rest of this one stands. |",
         "| **proposed** | Drafted for the workbook's editor and not yet accepted. The pages don't follow it: until it's "
         "recommended, they follow the option the entry's note names. |",
         "",
@@ -228,9 +255,9 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
         "|---|---|---|---|---|",
     ]
     for e in entries:
-        status = e["status"] + (f" by {e['superseded_by']}" if e["status"] == "superseded" else "")
-        out.append(f"| [{e['id']}](#{e['id'].lower()}) | {e['date']} | {cell(e['question'])} | "
-                   f"{BASIS[e['basis']]} | {status} |")
+        question = ("*Editorial:* " if e.get("editorial") else "") + cell(e["question"])
+        out.append(f"| [{e['id']}](#{e['id'].lower()}) | {e['date']} | {question} | "
+                   f"{BASIS[e['basis']]} | {status_text(e)} |")
     out += ["", ": Workbook recommendations, oldest first {.striped .hover}", "", "## Each recommendation {#entries}", ""]
     for e in entries:
         out += [f"### {e['id']}: {cell(e['question'])} {{#{e['id'].lower()}}}", ""]
@@ -243,9 +270,11 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
              "None external: the choice rests on the pages it shaped."),
             ("Pages affected", ", ".join(page_link(p) for p in e["pages"])),
             ("Date", str(e["date"])),
-            ("Status", e["status"]),
+            ("Status", status_text(e)),
             ("Defined in", ", ".join(f"[#{n}]({REPO}/pull/{n})" for n in e["prs"]) or "—"),
         ]
+        if e.get("editorial"):
+            rows.insert(0, ("Kind", "Editorial: a choice about the site, not advice to an agency"))
         if e.get("plan"):
             slug, did = e["plan"].split("/")
             rows.insert(0, ("Plan decision", f"[{did}](../project-plans/{slug}.md#decision-points) in the "
@@ -253,6 +282,8 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
         if e.get("superseded_by"):
             sup = e["superseded_by"]
             rows.append(("Superseded by", f"[{sup}](#{sup.lower()}): {cell(by_id[sup]['question'])}"))
+            if e.get("superseded_in_part"):
+                rows.append(("Still in force", cell(name_books(e["superseded_in_part"], titles))))
         if e.get("challenges"):
             rows.append(("Challenges", ", ".join(f"[#{n}]({REPO}/issues/{n})" for n in e["challenges"])))
         if e.get("note"):

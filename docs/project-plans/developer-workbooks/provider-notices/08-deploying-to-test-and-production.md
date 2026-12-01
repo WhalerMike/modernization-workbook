@@ -53,7 +53,7 @@ Nobody has run this runbook against a live tenant, account, tenancy or project. 
 
 **What isn't in the kit.** The kit doesn't register a schedule, doesn't sign in to any provider, and doesn't build the ServiceNow endpoint. This runbook gives the commands for the first two; the endpoint is the agency's (not yet specified here).
 
-**Where it runs.** The weekly run is a Windows scheduled task on a member server the agency manages inside its boundary, not a domain controller or a person's workstation. It runs as a gMSA that holds no role in any cloud and can read only the run's credential folder. Each reader signs in from that folder: the reader app's certificate for Microsoft 365 and Azure, an API signing key for OCI, and IAM Roles Anywhere for AWS GovCloud (US) ([WD-179](../../../about/decision-register.md#wd-179)). The operator's workstation runs Lab 1 and the dry run only.
+**Where it runs.** The weekly run is a Windows scheduled task on a member server the agency manages inside its boundary, not a domain controller or a person's workstation. It runs as a gMSA that holds no role in any cloud and can read only the run's credential folder. Each reader signs in from that folder: the reader app's certificate for Microsoft 365 and Azure, an API signing key for OCI, and IAM Roles Anywhere for AWS GovCloud (US) ([recommendation WD-179](../../../about/decision-register.md#wd-179)). The operator's workstation runs Lab 1 and the dry run only.
 
 ### Which cloud, for these steps
 
@@ -367,7 +367,7 @@ az monitor activity-log alert list --resource-group rg-serviceHealthAlert --outp
 
 ### Step 1.7: The weekly run, on a schedule (G7)
 
-The weekly run is a Windows scheduled task on the run's server, under the run-as gMSA ([WD-179](../../../about/decision-register.md#wd-179)). The kit doesn't register a schedule; this step uses Windows Task Scheduler's own cmdlets and the task name the rollback removes.[^pn08-tasks] Run every block on the run's server, in PowerShell 7, as a server administrator. *Design guidance.*
+The weekly run is a Windows scheduled task on the run's server, under the run-as gMSA ([recommendation WD-179](../../../about/decision-register.md#wd-179)). The kit doesn't register a schedule; this step uses Windows Task Scheduler's own cmdlets and the task name the rollback removes.[^pn08-tasks] Run every block on the run's server, in PowerShell 7, as a server administrator. *Design guidance.*
 
 **1. The gMSA.** Request `<run-as-gmsa>` through the managed service account standard, as the [managed service account request pack](../../../books/guides/msa-request-pack.md) describes, with the run's server in its retriever group (WD-160). It holds no role in any cloud. On the server, install it and check that the server can retrieve its password:[^pn08-gmsa]
 

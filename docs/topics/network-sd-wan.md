@@ -38,7 +38,7 @@ The project plan and the workbook's recommendations, with their reasons and opti
 |---|---|
 | [Network & Access Modernization: Naming Plane, Governed Transport and Edge Enforcement](../project-plans/network-access.md) | A sample PMP-style project plan for the Network & Access Modernization project, built from Books 08 and 09: a work breakdown by project phase, a computed critical path tied to the program's own DNS tasks, every gate with its approver and… |
 | [SD-WAN and SASE Platforms Against Book 09's Requirements](../evaluations/sdwan-platform-deep-dive.md) | Research under review: Cisco Catalyst SD-WAN, Palo Alto Prisma SD-WAN and Prisma Access, Fortinet, HPE Aruba EdgeConnect, Arista VeloCloud, Juniper Session Smart, Zscaler and Microsoft Global Secure Access, checked against Book 09's… |
-| [Decision WD-060](../about/decision-register.md#wd-060) | What must be true before an SD-WAN fabric carries traffic. |
+| [Recommendation WD-060](../about/decision-register.md#wd-060) | What must be true before an SD-WAN fabric carries traffic. |
 
 : Plan {.striped .hover}
 

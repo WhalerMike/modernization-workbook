@@ -38,7 +38,7 @@ Trinzic is Infoblox's line of physical appliances that run NIOS, its DNS, DHCP a
 
 **Design guidance (not an endorsement):** an agency that is mostly on premises can start with Trinzic and forwarding (option C). Hybrid with one cloud: add vNIOS in that cloud (A + C). Multi-cloud at Moderate and below: consider Universal DDI on top (B), whether the Moderate workloads run in commercial regions or in AWS GovCloud (US), which is a valid Moderate location too; in the government regions, confirm first which hybrid features Infoblox supports against those accounts. Infoblox Government Cloud is itself certified at Moderate and hosted in AWS GovCloud (US).[^tz-fedramp] FedRAMP High systems, in any region: vNIOS and native cloud DNS only (A + C), without depending on the Moderate SaaS.
 
-**Three rules hold in every option:** each DNS zone has exactly one writable owner, reached everywhere else by forwarding (for example, `corp.agency.gov` on the Grid and `aws.corp.agency.gov` in Route 53); DNSSEC keys stay on the Grid Master or a hardware security module; and the agency's address space stays authoritative on the Grid, handed out to each cloud in blocks.
+**Three rules hold in every option:** each DNS zone has exactly one writable owner, reached everywhere else by forwarding (for example, `corp.agency.example` on the Grid and `aws.corp.agency.example` in Route 53); DNSSEC keys stay on the Grid Master or a hardware security module; and the agency's address space stays authoritative on the Grid, handed out to each cloud in blocks.
 
 ## Status and review
 

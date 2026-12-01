@@ -116,15 +116,15 @@ The stored credential disappears. Windows integrated security or SQL Authenticat
 
 ```text
 # Before: the credential is invisible to the identity plane
-Data Source=sqlhost.contoso.gov;Initial Catalog=AppDb;Integrated Security=True
-Data Source=sqlhost.contoso.gov;Initial Catalog=AppDb;User ID=svc-app;Password=<stored>
+Data Source=sqlhost.contoso.example;Initial Catalog=AppDb;Integrated Security=True
+Data Source=sqlhost.contoso.example;Initial Catalog=AppDb;User ID=svc-app;Password=<stored>
 
 # After: no stored secret on the host
-Data Source=sqlhost.contoso.gov;Initial Catalog=AppDb;Encrypt=True;Authentication=Active Directory Managed Identity
+Data Source=sqlhost.contoso.example;Initial Catalog=AppDb;Encrypt=True;Authentication=Active Directory Managed Identity
 # Service principal, documented exception only (prefer a certificate through AccessTokenCallback):
 # User ID = client ID; the client secret comes from a Key Vault reference, never inline
-Data Source=sqlhost.contoso.gov;Initial Catalog=AppDb;Encrypt=True;Authentication=Active Directory Service Principal;User ID=<client-id>;Password=<from Key Vault>
-Data Source=sqlhost.contoso.gov;Initial Catalog=AppDb;Encrypt=True;Authentication=Active Directory Default
+Data Source=sqlhost.contoso.example;Initial Catalog=AppDb;Encrypt=True;Authentication=Active Directory Service Principal;User ID=<client-id>;Password=<from Key Vault>
+Data Source=sqlhost.contoso.example;Initial Catalog=AppDb;Encrypt=True;Authentication=Active Directory Default
 ```
 
 Four facts about these modes, from Microsoft's `Microsoft.Data.SqlClient` documentation, correct or qualify the source:[^r08-sqlclient]
@@ -158,7 +158,7 @@ var credential = new DefaultAzureCredential();   // production: prefer new Manag
 AccessToken token = credential.GetToken(
     new TokenRequestContext(new[] { "https://database.windows.net/.default" }));
 
-using var conn = new SqlConnection("Data Source=sqlhost.contoso.gov;Initial Catalog=AppDb;Encrypt=True");
+using var conn = new SqlConnection("Data Source=sqlhost.contoso.example;Initial Catalog=AppDb;Encrypt=True");
 conn.AccessToken = token.Token;
 conn.Open();
 ```

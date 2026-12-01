@@ -32,9 +32,9 @@ The project plan and the workbook's recommendations, with their reasons and opti
 
 | Page | What it is |
 |---|---|
-| [Decision WD-177](../about/decision-register.md#wd-177) | The reference design for the authoritative repository host. |
-| [Decision WD-178](../about/decision-register.md#wd-178) | The standby model, cold by default with an opt-in hot standby. |
-| [Decision WD-186](../about/decision-register.md#wd-186) | Which Git server a requirement gets, and where build runners run. |
+| [Recommendation WD-177](../about/decision-register.md#wd-177) | The reference design for the authoritative repository host. |
+| [Recommendation WD-178](../about/decision-register.md#wd-178) | The standby model, cold by default with an opt-in hot standby. |
+| [Recommendation WD-186](../about/decision-register.md#wd-186) | Which Git server a requirement gets, and where build runners run. |
 
 : Plan {.striped .hover}
 

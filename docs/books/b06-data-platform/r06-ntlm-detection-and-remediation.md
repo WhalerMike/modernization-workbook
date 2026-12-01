@@ -85,7 +85,7 @@ This script finds the delegation configurations (unconstrained, Kerberos constra
 
 # Microsoft's equivalent spot checks with setspn (also read-only)
 setspn -L CONTOSO\svc-sql                        # SPNs registered on the service account
-setspn -Q MSSQLSvc/sqlhost.contoso.gov:1433      # which account holds this SPN
+setspn -Q MSSQLSvc/sqlhost.contoso.example:1433      # which account holds this SPN
 setspn -X -F                                     # duplicate SPNs across the forest
 ```
 
@@ -121,7 +121,7 @@ Use `-S`, not `-A`. Microsoft's guidance is that `-S` verifies no duplicate exis
 
 ```powershell
 # FQDN form for a default instance on TCP 1433, registered to the account that runs the SQL Server service
-setspn -S MSSQLSvc/sqlhost.contoso.gov:1433 CONTOSO\svc-sql
+setspn -S MSSQLSvc/sqlhost.contoso.example:1433 CONTOSO\svc-sql
 
 # Optional: the short-name form, only if clients connect by NetBIOS name
 setspn -S MSSQLSvc/sqlhost:1433 CONTOSO\svc-sql
@@ -134,7 +134,7 @@ The FQDN form is the one Microsoft documents and the one the client drivers gene
 From the `*_remediation.csv`, remove the SPN from the **disabled or wrong** account, leaving exactly one enabled owner:
 
 ```powershell
-setspn -D MSSQLSvc/sqlhost.contoso.gov:1433 CONTOSO\old-or-disabled-account
+setspn -D MSSQLSvc/sqlhost.contoso.example:1433 CONTOSO\old-or-disabled-account
 ```
 
 A cross-object-type or two-or-more-enabled-account collision (severity CRITICAL) must be reduced to a single enabled owner before Kerberos will succeed. Microsoft's troubleshooting sequence is the same: `-L` on the service account, `-Q` to find the current holder, `-D` to remove the misplaced registration.[^r06-misplaced]
@@ -165,7 +165,7 @@ NTLM elimination is sequenced, not a single cutover. Two different policy famili
 
 ## Verification and rollback
 
-- **Verify Kerberos** after SPN work. On a client, run `klist purge`, reconnect, and run `klist` to confirm that a `MSSQLSvc` ticket was issued; `klist get MSSQLSvc/sqlhost.contoso.gov:1433` requests one directly.[^r06-klist] On the instance, `SELECT auth_scheme FROM sys.dm_exec_connections WHERE session_id = @@SPID;` returns `KERBEROS` for a Kerberos connection.[^r06-spn] Test from a remote client; a local connection reports NTLM by design.[^r06-spn]
+- **Verify Kerberos** after SPN work. On a client, run `klist purge`, reconnect, and run `klist` to confirm that a `MSSQLSvc` ticket was issued; `klist get MSSQLSvc/sqlhost.contoso.example:1433` requests one directly.[^r06-klist] On the instance, `SELECT auth_scheme FROM sys.dm_exec_connections WHERE session_id = @@SPID;` returns `KERBEROS` for a Kerberos connection.[^r06-spn] Test from a remote client; a local connection reports NTLM by design.[^r06-spn]
 - **Re-run detection.** Spec3-D1.7 should report zero CRITICAL collisions, and the connection checks of [Runbook R05](r05-login-migration-and-parallel-run.md) (the `sys.dm_exec_connections` query and SQL Server Audit) should show no remote NTLM connections for the instance. The Spec3-D1.8 audit doesn't carry connection data, so it can't show this.
 - **Rollback.** SPN changes are reversible (`setspn -D`, or re-add with `-S`). Group Policy changes revert by restoring the prior LAN Manager level and *Restrict NTLM* values. Because the Group Policy block is the *last* step, the earlier Kerberos fixes can be validated long before anything is refused.
 

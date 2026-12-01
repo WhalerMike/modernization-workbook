@@ -43,7 +43,7 @@ The kit is the check between those pages and the gate. The island register it re
 
 Gate numbers differ between documents. G5 here is the program's gate in Book 01. It isn't Gate 5 of the [implementation guide](../guides/attribute-driven-migration-implementation.md), which is the targeting conventions gate. The guide's ten gates all finish before the program's G5.
 
-Microsoft supports AD DS in current Windows Server releases; retiring it is the agency's decision ([WD-014](../../about/decision-register.md#wd-014)). This chapter assumes the agency's domain controllers and member servers run Windows Server 2019 or later, the workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard). That is an assumption about the estate, not a requirement of the kit.
+Microsoft supports AD DS in current Windows Server releases; retiring it is the agency's decision ([recommendation WD-014](../../about/decision-register.md#wd-014)). This chapter assumes the agency's domain controllers and member servers run Windows Server 2019 or later, the workbook's recommended [server standard](../b00-orientation/01-why-modernize-now.md#the-workbooks-server-standard). That is an assumption about the estate, not a requirement of the kit.
 
 ## Start with Microsoft's documentation
 

@@ -165,7 +165,7 @@ Each answer has a numerator and a denominator. The numerator comes from the lear
 
 ### Where the record lives
 
-The learning management system is the system of record for individual completions; the evidence record is derived from it. The program keeps the two apart for three reasons.
+The learning management system is the system of record for individual completions; the evidence record is derived from it. The workbook recommends keeping the two apart, for three reasons.
 
 - **It is how the platforms are built.** Microsoft describes Viva Learning as a learning hub that ingests content and learner records from a learning management system, and says the LMS "is the ultimate source of content and learner records."[^c09-viva-lms] The hub is a view. The evidence should come from the source.
 - **It survives a product change.** The derived record has a fixed shape. Replacing the learning platform means writing a new export mapping, not redefining the control. A vendor's roadmap is not a commitment, and an evidence pipeline that depends on one product staying in service will break when it doesn't.
@@ -287,7 +287,7 @@ Agencies on Microsoft 365 sometimes plan to pull completions from Viva Learning 
 
 ### How long to keep it
 
-AT-4 leaves the retention period to the organization, and FedRAMP sets no value for it.[^c09-sp80053][^c09-fedramp-controls] NARA's General Records Schedule 2.6, item 010, covers non-mission employee training program records, including "mandatory training tracking and reporting files" and employee attendance records, for all federal workers, "civilian, military, and contractors," and authorizes destruction when three years old or three years after superseded, with longer retention allowed for business use.[^c09-grs26] Information security training is one of the schedule's own examples. The records officer decides which item applies to the learning management system's records and to the derived evidence records, as [Book 13, Chapter 09](../b13-governance/09-who-governs.md) assigns for every record the program keeps. The program's suggestion is to keep the derived records and their source hashes for at least as long as the system's authorization package relies on them.
+AT-4 leaves the retention period to the organization, and FedRAMP sets no value for it.[^c09-sp80053][^c09-fedramp-controls] NARA's General Records Schedule 2.6, item 010, covers non-mission employee training program records, including "mandatory training tracking and reporting files" and employee attendance records, for all federal workers, "civilian, military, and contractors," and authorizes destruction when three years old or three years after superseded, with longer retention allowed for business use.[^c09-grs26] Information security training is one of the schedule's own examples. The records officer decides which item applies to the learning management system's records and to the derived evidence records, as [Book 13, Chapter 09](../b13-governance/09-who-governs.md) assigns for every record the agency keeps. The workbook's suggestion is to keep the derived records and their source hashes for at least as long as the system's authorization package relies on them.
 
 ## Cloud providers and the training indicator
 

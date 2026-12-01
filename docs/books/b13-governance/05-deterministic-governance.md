@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-What "deterministic" means for governance, and why it is a stronger property than "automated." The three layers the program keeps its rules in, what each layer declares, how each is written as code and reviewed, and why there are three rather than two. How the layers line up with the drift classes of [Chapter 06](06-the-drift-engine.md) and with the security controls and machine-readable formats an authorization package uses. The properties the evidence pipeline must hold for a re-run to count as verification, and the limits of the whole idea.
+What "deterministic" means for governance, and why it is a stronger property than "automated." The three layers the workbook recommends keeping rules in, what each layer declares, how each is written as code and reviewed, and why there are three rather than two. How the layers line up with the drift classes of [Chapter 06](06-the-drift-engine.md) and with the security controls and machine-readable formats an authorization package uses. The properties the evidence pipeline must hold for a re-run to count as verification, and the limits of the whole idea.
 :::
 
 ## The same inputs, the same evidence
@@ -51,7 +51,7 @@ Byte-for-byte reproducibility is harder than it sounds. Two runs that reach the 
 
 ## Three layers of rules
 
-The program keeps its governance rules in three distinct layers, so that what a rule means, where it applies and how it is evaluated can each be versioned, reviewed and checked for drift on its own. The common failure, sometimes called policy-as-config, puts all three in one configuration file. It collapses three change boundaries into one, and it loses the ability to judge each layer for its own risk.
+The workbook recommends keeping governance rules in three distinct layers, so that what a rule means, where it applies and how it is evaluated can each be versioned, reviewed and checked for drift on its own. The common failure, sometimes called policy-as-config, puts all three in one configuration file. It collapses three change boundaries into one, and it loses the ability to judge each layer for its own risk.
 
 ![The three rule layers: each has its own change boundary and its own drift classes, and the two lower layers are read-only to the runtime.](../../images/diagrams/b13-governance/svg/ch05-three-rule-layers.svg){#fig-ch05-three-rule-layers fig-alt="Three stacked cards. At the bottom, green, Layer 1, authoritative rules, changed by governance review and a recorded decision: what rules exist and what they mean, as an identifier, statement, schema and provenance; it is the home of schema drift, and of semantic drift where meaning splits from the runtime. In the middle, amber, Layer 2, policy mappings, changed by a schema-validated change: which rules apply to which controls, indicators and scopes; it is the home of provenance drift, a mapping that no longer resolves. At the top, blue, Layer 3, runtime enforcement, changed by a code change and tests: how rules are evaluated against live state, the only layer that may change observable state; it is the home of authorization and identity drift. Arrows labeled read-only connect each lower layer to the one above, and a dashed violet arrow labeled evidence and drift findings flow back runs from the runtime down to the rules."}
 

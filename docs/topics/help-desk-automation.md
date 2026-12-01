@@ -31,9 +31,9 @@ The project plan and the workbook's recommendations, with their reasons and opti
 
 | Page | What it is |
 |---|---|
-| [Decision WD-181](../about/decision-register.md#wd-181) | Where the read-only jobs run, and as which identities. |
-| [Decision WD-182](../about/decision-register.md#wd-182) | Where an approved help desk request runs, and as which identity. |
-| [Decision WD-183](../about/decision-register.md#wd-183) | The platform host's Active Directory exception, which covers both gMSAs. |
+| [Recommendation WD-181](../about/decision-register.md#wd-181) | Where the read-only jobs run, and as which identities. |
+| [Recommendation WD-182](../about/decision-register.md#wd-182) | Where an approved help desk request runs, and as which identity. |
+| [Recommendation WD-183](../about/decision-register.md#wd-183) | The platform host's Active Directory exception, which covers both gMSAs. |
 
 : Plan {.striped .hover}
 

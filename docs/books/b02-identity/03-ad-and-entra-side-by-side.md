@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-The two identity worlds at a glance, the security identifiers AD authorizes by and what replaces them, and the protocols each one speaks. Where the old protocols stand in Windows as of late 2026, and how the cryptography changes. Which languages and tools carry over and which modules are gone. The eight core concepts the program uses to frame directory migration, and why treating the move as a tooling swap keeps the old failure modes alive.
+The two identity worlds at a glance, the security identifiers AD authorizes by and what replaces them, and the protocols each one speaks. Where the old protocols stand in Windows as of late 2026, and how the cryptography changes. Which languages and tools carry over and which modules are gone. The eight core concepts the workbook uses to frame directory migration, and why treating the move as a tooling swap keeps the old failure modes alive.
 :::
 
 ## The shift in one paragraph

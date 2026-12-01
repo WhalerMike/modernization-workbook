@@ -128,7 +128,7 @@ Microsoft's guidance on redirect URIs is to maintain ownership of every one, mon
 
 : Attack-path rank (recommended design) {.striped .hover}
 
-An application scoring 8 or more goes into the next factory wave whatever its disposition; 4 to 7 joins a wave within the planning horizon; below 4 is fixed with its own modernization or retirement. Ties go to the higher data sensitivity. The score and its thresholds are the workbook's recommended starting point ([WD-148](../../about/decision-register.md#wd-148)), not a standard, and change after calibration.
+An application scoring 8 or more goes into the next factory wave whatever its disposition; 4 to 7 joins a wave within the planning horizon; below 4 is fixed with its own modernization or retirement. Ties go to the higher data sensitivity. The score and its thresholds are the workbook's recommended starting point ([recommendation WD-148](../../about/decision-register.md#wd-148)), not a standard, and change after calibration.
 
 **Rank the portfolio.** Run [Book 13, Chapter 14, Step 1](../b13-governance/14-application-secret-and-configuration-governance.md#application-governance-record) first; it writes `app-governance-tenant-<date>.csv`. The ranking below also reads `<record.csv>`, the governance record, which carries `Confidentiality`, `BusinessOwner`, `Disposition`, `SecretException` (the secret's exception ID) and `CaCompatible` (`No` where Conditional Access can't govern the app) for each `AppId`; `<owned-domains.txt>`, the agency's list of domains it controls, one per line; and `<out-dir>`, the evidence folder.
 

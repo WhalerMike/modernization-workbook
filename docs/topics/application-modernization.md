@@ -37,10 +37,10 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | Page | What it is |
 |---|---|
 | [Chapter 10 — Running the Portfolio in Waves](../books/b18-application-modernization/10-running-the-portfolio-in-waves.md) | How to run an application modernization portfolio over years: waves laid on the program's phases and gates G0 to G5, a pilot wave, factory waves and a long tail; the modernization factory of platform team, patterns and reusable pipelines;… |
-| [Decision WD-070](../about/decision-register.md#wd-070) | How application modernization is framed. |
-| [Decision WD-072](../about/decision-register.md#wd-072) | How a team shows an application's transactions are reduced before its data is separated. |
-| [Decision WD-082](../about/decision-register.md#wd-082) | How application dependencies are recorded for triage. |
-| [Decision WD-115](../about/decision-register.md#wd-115) | How the workbook treats Section 508 in application modernization. |
+| [Recommendation WD-070](../about/decision-register.md#wd-070) | How application modernization is framed. |
+| [Recommendation WD-072](../about/decision-register.md#wd-072) | How a team shows an application's transactions are reduced before its data is separated. |
+| [Recommendation WD-082](../about/decision-register.md#wd-082) | How application dependencies are recorded for triage. |
+| [Recommendation WD-115](../about/decision-register.md#wd-115) | How the workbook treats Section 508 in application modernization. |
 
 : Plan {.striped .hover}
 

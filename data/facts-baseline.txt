@@ -1,9 +1,4 @@
 # Known findings of scripts/check_facts.py, held for their own change: "<file> <fact> <hash>".
-# The three Zero Trust Assessment training pages: their "Every step runs in PowerShell 7 (7.1 or later)"
-# paragraph is generated lab boilerplate, being rewritten in its own change.
-docs/training/zero-trust-assessment/01-evidence-not-a-verdict.md powershell-graph-kits 28047aee7dd453ef7a555d69cb43cdb0cacacb2a8be5f227a221e510afaa0d3d
-docs/training/zero-trust-assessment/03-from-results-to-a-closure-register.md powershell-graph-kits 28047aee7dd453ef7a555d69cb43cdb0cacacb2a8be5f227a221e510afaa0d3d
-docs/training/zero-trust-assessment/04-reconcile-re-run-and-keep-the-evidence.md powershell-graph-kits 28047aee7dd453ef7a555d69cb43cdb0cacacb2a8be5f227a221e510afaa0d3d
 # Book 19, Chapter 03: the validation kit declares #Requires -Version 5.1, but the lab says PowerShell 7;
 # which edition the lab needs is open.
 docs/books/b19-developer-workbook/03-writing-a-validation-kit-check.md powershell-graph-kits c6ebc5bf9afa37cbf5e49714916e76891d1797b80644757fd6f0516f1c94d887

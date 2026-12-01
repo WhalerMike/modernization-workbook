@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-How the program chooses vendor training, and the training offered by the vendors whose products the books configure, checked on each vendor's own site. The federal training sources. Where lab environments come from, who is eligible for them, and what changes in the government clouds. The safety and data-handling rules every lab follows. Then the labs themselves, each mapped to the book procedure it rehearses and to the [implementation track](04-the-implementation-track.md) module that uses it.
+How the workbook recommends choosing vendor training, and the training offered by the vendors whose products the books configure, checked on each vendor's own site. The federal training sources. Where lab environments come from, who is eligible for them, and what changes in the government clouds. The safety and data-handling rules every lab follows. Then the labs themselves, each mapped to the book procedure it rehearses and to the [implementation track](04-the-implementation-track.md) module that uses it.
 :::
 
 The rest of this book is written by function, not by product. This chapter can't be. A learner who has read [Book 08](../b08-ddi/index.md) knows why DNS has to leave the domain controllers; to move a zone, they need to know the IPAM product in front of them. A curriculum that names no products leaves that gap to chance. So this chapter names vendors, as examples. Every product it mentions was checked on the vendor's own site in October 2026. Naming a vendor doesn't endorse it, recommend a purchase, or say the product is in an agency's authorization boundary; an agency should confirm any product's FedRAMP status on the FedRAMP Marketplace at the time it buys.

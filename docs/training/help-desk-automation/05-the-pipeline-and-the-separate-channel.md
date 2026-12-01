@@ -38,7 +38,7 @@ After this module, you'll be able to:
 - say why the pipeline ran, left waiting or refused each item, by rule;
 - name the one place a one-time secret goes, and three it never goes;
 - show that the pipeline won't run as the assessment gMSA;
-- say how the pipeline proves its SailPoint token when it signs in, and why its secrets are files only its gMSA can decrypt ([WD-184](../../about/decision-register.md#wd-184)).
+- say how the pipeline proves its SailPoint token when it signs in, and why its secrets are files only its gMSA can decrypt ([recommendation WD-184](../../about/decision-register.md#wd-184)).
 
 ## Prerequisites (1 minute)
 

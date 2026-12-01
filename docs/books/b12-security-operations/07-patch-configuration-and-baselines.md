@@ -114,7 +114,7 @@ Every native stack can produce these fields; the program writes the mapping once
 - **Systems Manager** emits a `Configuration Compliance State Change` event to EventBridge when a managed node's patch or association compliance changes between `compliant` and `non_compliant`, and State Manager emits association state changes;[^c07-ssm-events] Patch Manager also writes scheduled compliance reports to S3.[^c07-ssm-patch]
 - **Amazon Inspector** publishes findings to EventBridge and to Security Hub, and automatically closes a finding when it detects the remediation.[^c07-inspector]
 
-The record lands in the program's evidence store and the same queue as everything else ([Chapter 02](02-the-evidence-contract.md), [Chapter 12](12-evidence-metrics-and-continuous-monitoring.md)). It's the SI-2(2) evidence, because SI-2(2) requires determining with automated mechanisms whether components have the applicable updates installed, and the SI-2(3) evidence, because SI-2(3) requires measuring the time between identification and remediation.[^c07-sp80053] The program mandates the record, never a single vendor's tool.
+The record lands in the program's evidence store and the same queue as everything else ([Chapter 02](02-the-evidence-contract.md), [Chapter 12](12-evidence-metrics-and-continuous-monitoring.md)). It's the SI-2(2) evidence, because SI-2(2) requires determining with automated mechanisms whether components have the applicable updates installed, and the SI-2(3) evidence, because SI-2(3) requires measuring the time between identification and remediation.[^c07-sp80053] The workbook recommends specifying the record, never a single vendor's tool.
 
 ## Configuration state, not just patch level
 

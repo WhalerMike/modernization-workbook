@@ -152,7 +152,7 @@ Microsoft 365 GCC pairs with commercial Azure, so a GCC agency's subscriptions a
 
 ## The same controls on AWS, Google Cloud and Oracle Cloud {#other-clouds}
 
-The workbook's estate spans clouds ([Book 12, Chapter 08](../b12-security-operations/08-cloud-native-posture.md#per-platform-mechanisms)), and an agency's HR platform may run on Oracle Cloud Infrastructure. The program's AWS estate runs in AWS GovCloud (US) ([WD-157](../../about/decision-register.md#wd-157)), so the AWS column's government-cloud row is the one that applies to it. The equivalents, briefly; each provider's own documentation carries the build:
+The workbook's estate spans clouds ([Book 12, Chapter 08](../b12-security-operations/08-cloud-native-posture.md#per-platform-mechanisms)), and an agency's HR platform may run on Oracle Cloud Infrastructure. The program's AWS estate runs in AWS GovCloud (US) ([recommendation WD-157](../../about/decision-register.md#wd-157)), so the AWS column's government-cloud row is the one that applies to it. The equivalents, briefly; each provider's own documentation carries the build:
 
 | Control | Azure | AWS | Google Cloud | Oracle Cloud Infrastructure |
 |---|---|---|---|---|

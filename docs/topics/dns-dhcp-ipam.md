@@ -43,7 +43,7 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | [Infoblox DDI for Federal Agencies](../evaluations/infoblox-ddi-federal.md) | Research under review: a narrated technical deep dive on Infoblox NIOS and Universal DDI for federal agencies, with the requirements that drive the need, a fair comparison, the platform's risks, and delegated administration for divisions. |
 | [Trinzic Alone, or Trinzic Plus Cloud DDI?](../evaluations/trinzic-multicloud-ddi.md) | Research under review: a narrated evaluation for architects learning DDI, on whether Infoblox Trinzic appliances can run an agency's DNS, DHCP and IPAM alone or should be combined with vNIOS, Universal DDI or native cloud DNS for… |
 | [Cloud DNS on AWS, Azure and Oracle Cloud: Native Resolvers, Infoblox and BIND](../evaluations/cloud-dns-resolvers-infoblox-bind.md) | Research under review: the Route 53 VPC Resolver (endpoints, forwarding and system rules, rule sharing through AWS RAM, DNS Firewall, query logging, private hosted zones, Profiles) the Azure DNS Private Resolver (endpoints, rulesets, DNS… |
-| [Decision WD-099](../about/decision-register.md#wd-099) | Whether the cloud DNS comparison covers Oracle Cloud as well as AWS and Azure. |
+| [Recommendation WD-099](../about/decision-register.md#wd-099) | Whether the cloud DNS comparison covers Oracle Cloud as well as AWS and Azure. |
 
 : Plan {.striped .hover}
 

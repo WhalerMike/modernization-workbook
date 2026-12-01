@@ -78,7 +78,7 @@ The business impact analysis comes before the plan, and its critical inputs aren
 
 Two more points from the guide matter for federal systems. When it isn't feasible to meet the RTO and the MTD can't move, SP 800-34 says a plan of action and milestones "should be initiated to document the situation and plan for its mitigation." And a system that supports continuity of operations mission essential functions "must be able to meet the function's MTD of 12 hours or less" under Federal Continuity Directive 1, as the guide states it.[^c06-sp80034]
 
-The earlier material added a fourth value, work recovery time: the time after technical restoration to check data integrity, reconcile transactions and clear backlogs, with RTO plus work recovery time kept below the MTD. SP 800-34 doesn't use the term. It makes the same point in its own words, that reprocessing time "must be added to the RTO to stay within the time limit established by the MTD."[^c06-sp80034] The program keeps work recovery time as a column in its template, as its own design.
+The earlier material added a fourth value, work recovery time: the time after technical restoration to check data integrity, reconcile transactions and clear backlogs, with RTO plus work recovery time kept below the MTD. SP 800-34 doesn't use the term. It makes the same point in its own words, that reprocessing time "must be added to the RTO to stay within the time limit established by the MTD."[^c06-sp80034] The workbook's template keeps work recovery time as a column, as the workbook's own design.
 
 The program runs the analysis in five steps. The steps are its design, built on SP 800-34's three.
 

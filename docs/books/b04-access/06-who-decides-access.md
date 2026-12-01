@@ -204,7 +204,7 @@ Access groups follow one naming convention so that reviews, alerts and the regis
 | Dynamic membership | R3 by default; R2 only with IGO approval; never R1 | Application owner, who validates the rule each review | Annual rule validation | An approved ticket for any rule change |
 | Role-assignable privileged group (`PRV-<tier>-<role>[-<scope>]`, for example a help desk `PRV-T2-` group) | Eligible role access through PIM | IGO and Privileged Role Administrator | Quarterly; monthly for `PRV-T0-*` ([Chapter 09](09-access-governance.md#cadence)) | Approved request for membership; the role is activated through PIM |
 
-Dynamic groups only work when the attributes behind them are reliable, which is the subject of [Book 03](../b03-hr-identity/index.md). The program keeps them away from high-risk apps because a wrong attribute grants access nobody approved.
+Dynamic groups only work when the attributes behind them are reliable, which is the subject of [Book 03](../b03-hr-identity/index.md). The workbook recommends keeping them away from high-risk apps because a wrong attribute grants access nobody approved.
 
 Groups also get a three-party separation of duties: the person who creates an access group in Entra ID can't own it, and the help desk operator executing a change can't be the owner of the application it affects.
 
@@ -343,7 +343,7 @@ Four rows need comment. A Critical-rated permission still has one decider, the I
 
 ## Evidence and monitoring
 
-Each decision in this chapter has to leave evidence an assessor can read without asking anyone. The closed ticket is the record of the decision; the Entra audit log is the record of the change; the application registry and consent inventory are the record of current state. Microsoft Entra keeps audit and sign-in logs for seven days on the Free tier and 30 days on P1 or P2.[^c06-retention] Those windows are shorter than many plans assume, which makes forwarding to the SIEM mandatory, not optional. The program keeps audit, sign-in and PIM logs for at least a year, consent and break-glass events for at least three, and tickets for at least three years active and seven archived. A gap in log forwarding is an incident reported to the CISO within 24 hours.
+Each decision in this chapter has to leave evidence an assessor can read without asking anyone. The closed ticket is the record of the decision; the Entra audit log is the record of the change; the application registry and consent inventory are the record of current state. Microsoft Entra keeps audit and sign-in logs for seven days on the Free tier and 30 days on P1 or P2.[^c06-retention] Those windows are shorter than many plans assume, which makes forwarding to the SIEM mandatory, not optional. The workbook recommends keeping audit, sign-in and PIM logs for at least a year, consent and break-glass events for at least three, and tickets for at least three years active and seven archived. A gap in log forwarding is an incident reported to the CISO within 24 hours.
 
 The alerts that make the authority split enforceable:
 

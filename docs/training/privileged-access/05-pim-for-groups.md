@@ -476,7 +476,7 @@ Remove-Item -Recurse -Force out/pim-groups-test
     d. Eligible owners can't approve.
 4. Why does the pipeline's app not create the PRV groups?
     a. Graph can't create role-assignable groups.
-    b. Creating one needs `RoleManagement.ReadWrite.Directory`; the program keeps that permission off the pipeline, and a Privileged Role Administrator creates the groups by hand.
+    b. Creating one needs `RoleManagement.ReadWrite.Directory`; the workbook recommends keeping that permission off the pipeline, with a Privileged Role Administrator creating the groups by hand.
     c. Groups must be created in the portal.
     d. The plan has no create action.
 

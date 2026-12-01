@@ -76,7 +76,7 @@ The PT controls restate obligations that already exist in law and OMB policy. Th
 
 ## Authority to process (PT-2)
 
-PT-2 asks the agency to determine and document the authority for each kind of processing and to process nothing more.[^c08-sp80053] The program keeps that as a matrix, one row per category of PII. The rule that makes it useful is that each row names a specific statute, executive order or regulation; "general mission authority" isn't enough, and agency counsel signs each citation.
+PT-2 asks the agency to determine and document the authority for each kind of processing and to process nothing more.[^c08-sp80053] The workbook recommends keeping that as a matrix, one row per category of PII. The rule that makes it useful is that each row names a specific statute, executive order or regulation; "general mission authority" isn't enough, and agency counsel signs each citation.
 
 | PII category | Legal basis | Citation | Retention | Disposal |
 |---|---|---|---|---|
@@ -236,7 +236,7 @@ The source said Purview's lineage scan "provides automated discovery of data flo
 
 A PIA is required before the agency develops or procures IT that collects, maintains or disseminates identifiable information about members of the public, or starts a new electronic collection from ten or more people, and it must be updated when a change creates new privacy risk.[^c08-m0322] M-03-22 lists the usual triggers: converting paper records to electronic systems, making anonymous information identifiable, significant changes in how a system manages identifiable information, merging databases, newly applying authentication technology to a system the public uses, systematically incorporating commercial data, new interagency uses, significant new internal uses, and adding data that raises the risk, such as health or financial information.[^c08-m0322] Systems that hold information only about government personnel and contractors fall outside the statutory requirement,[^c08-m0322] and many agencies assess them anyway; the program does.
 
-A-130 treats the PIA as a living analysis, conducted with program managers, system owners, security officials and counsel, that continues through the system's life.[^c08-a130] The source's milestone table began with a "privacy threshold analysis" to decide whether a PIA is needed. That is common agency practice, not an OMB-defined step, and the program keeps it as its own intake form. RA-8, in the privacy baseline, asks for PIAs before developing or procuring IT that processes PII and before new collections.[^c08-sp80053]
+A-130 treats the PIA as a living analysis, conducted with program managers, system owners, security officials and counsel, that continues through the system's life.[^c08-a130] The source's milestone table began with a "privacy threshold analysis" to decide whether a PIA is needed. That is common agency practice, not an OMB-defined step, and the workbook recommends keeping it as the agency's own intake form. RA-8, in the privacy baseline, asks for PIAs before developing or procuring IT that processes PII and before new collections.[^c08-sp80053]
 
 ## Assessment and monitoring
 

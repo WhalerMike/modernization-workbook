@@ -34,8 +34,8 @@ The project plan and the workbook's recommendations, with their reasons and opti
 
 | Page | What it is |
 |---|---|
-| [Decision WD-085](../about/decision-register.md#wd-085) | The Azure cloud an agency with a Microsoft 365 GCC (Moderate) tenant uses. |
-| [Decision WD-157](../about/decision-register.md#wd-157) | Where the program's AWS estate runs and where other providers' government clouds may appear. |
+| [Recommendation WD-085](../about/decision-register.md#wd-085) | The Azure cloud an agency with a Microsoft 365 GCC (Moderate) tenant uses. |
+| [Recommendation WD-157](../about/decision-register.md#wd-157) | Where the program's AWS estate runs and where other providers' government clouds may appear. |
 
 : Plan {.striped .hover}
 

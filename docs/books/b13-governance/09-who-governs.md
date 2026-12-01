@@ -50,7 +50,7 @@ Two federal structures already exist that the program should use rather than dup
 
 ### Who keeps the authoritative record, and who decides what it says
 
-These are two jobs, and the program keeps them apart.
+These are two jobs, and the workbook recommends keeping them apart.
 
 The **steward** keeps the record. In [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md#who-decides-what), the steward leads the program office and owns the plan and the repository. For this book that means custody: the repository's branch protections, who may approve and merge, the checks that run on every change, backups, and the platform that runs the rules and the drift engine. The steward decides governance artifacts' status, naming and schema, with the steward's review required on the pull request. The steward is accountable for the record being intact, current and available.
 

@@ -111,7 +111,7 @@ The program's assignment:
 - **No one administers and investigates.** Admins configure policies and can't see the cases those policies produce; Investigators see cases and can't change the policies. The combined *Insider Risk Management* role group isn't used for named staff.
 - **Analysts before Investigators.** Triage happens with metadata and pseudonyms; content is opened by an Investigator only after an analyst escalates.
 - **The reviewers are reviewed.** The Auditors role group belongs to someone outside the investigation team (the privacy office or the inspector general's liaison), who reviews the insider risk audit trail on a set cadence.
-- **Never zero administrators.** Microsoft warns to keep at least one user in *Insider Risk Management* or *Insider Risk Management Admins* so the configuration isn't orphaned when people leave.[^c10-irm-perms] The program keeps two named Admins, assigned through PIM-for-Groups or recorded in the role register where groups aren't supported.
+- **Never zero administrators.** Microsoft warns to keep at least one user in *Insider Risk Management* or *Insider Risk Management Admins* so the configuration isn't orphaned when people leave.[^c10-irm-perms] The workbook recommends two named Admins, assigned through PIM-for-Groups or recorded in the role register where groups aren't supported.
 
 Microsoft notes that adding **security groups** to Purview role groups is supported only in Microsoft 365 commercial cloud organizations.[^c10-purview-perms] Learn's wording doesn't settle GCC, so in GCC the program assigns individual users and keeps the role register as the record of who holds each role and why.
 
@@ -119,7 +119,7 @@ Microsoft notes that adding **security groups** to Purview role groups is suppor
 
 Pseudonyms are on by default for analyst and investigator roles.[^c10-privacy] With **Show anonymized versions of usernames** on, names in alerts and cases appear as pseudonyms, and user profile details aren't shown; names inside activity metadata, file metadata and file content in content explorer aren't anonymized, and anonymization isn't preserved in exports through the API or to eDiscovery, though CSV exports from alerts or cases keep it.[^c10-irm-privacy] The data risk graph doesn't work with anonymization on, and Microsoft is retiring it on November 24, 2026.[^c10-irm-privacy][^c10-risk-graph]
 
-The program keeps anonymization on. De-anonymizing a case is an escalation step in the charter, approved by general counsel, and the approval is filed with the case.
+The workbook recommends keeping anonymization on. De-anonymizing a case is an escalation step in the charter, approved by general counsel, and the approval is filed with the case.
 
 ### Triage, retention and evidence
 
