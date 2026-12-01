@@ -1,5 +1,7 @@
-PS> Invoke-Pester -Path tests/AzurePim.Tests.ps1 -FullNameFilter "*Microsoft's examples*" -Output None -PassThru |
->>     Select-Object PassedCount, FailedCount, NotRunCount
+PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+PS> Invoke-FmwLabTest -Path tests/AzurePim.Tests.ps1 -FullNameFilter "*Microsoft's examples*"
 PassedCount FailedCount NotRunCount
 ----------- ----------- -----------
-          6           0          32
+          0           6          32
+
+(exit code 7)

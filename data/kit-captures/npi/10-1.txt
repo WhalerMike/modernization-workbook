@@ -1,5 +1,10 @@
-PS> Invoke-Pester -Path tests/NpiDrift.Tests.ps1 -FullNameFilter '*as published*' -Output None -PassThru |
->>     Select-Object PassedCount, FailedCount, NotRunCount
+PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+PS> Invoke-FmwLabTest -Path tests/NpiDrift.Tests.ps1 -FullNameFilter '*as published*'
+drift failed: The term 'Invoke-NpiDriftFake' is not recognized as a name of a cmdlet, function, script file, or executable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
 PassedCount FailedCount NotRunCount
 ----------- ----------- -----------
-         11           0          40
+          0          11          40
+
+(exit code 12)
