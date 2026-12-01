@@ -6,5 +6,5 @@ $ python python/oscal_export.py validate out/oscal/assessment-results.json out/o
 out/oscal/assessment-results.json: valid
 out/oscal/poam.json: valid
 $ python -m pytest oscal/tests -q
-.................                                                        [100%]
-17 passed
+..........................                                               [100%]
+26 passed

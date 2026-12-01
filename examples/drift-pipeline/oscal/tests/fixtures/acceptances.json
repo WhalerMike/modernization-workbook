@@ -1,8 +1,26 @@
 {
-  "_comment": "Fictional acceptance register for the fixture runs. RA-2026-017 is in date on the run of 2026-10-29; RA-2026-004 expired on 2026-10-15.",
-  "schema": "fmp-acceptances/1",
+  "_comment": "Fictional acceptance register for the fixture runs (schema 2: data/acceptance-register.schema.json). AD-2026-001 is the system-level authorization decision in force on the run of 2026-10-29. RA-2026-017 is in date on that run and was granted under AD-2026-001; RA-2026-004 expired on 2026-10-15. The authorizing official decides; the register records the decision.",
+  "schema": "fmp-acceptances/2",
+  "decisions": [
+    {
+      "ref": "AD-2026-001",
+      "system": "Fictional identity and device management system (contoso.example)",
+      "type": "authorization-to-operate",
+      "decided": "2026-09-30",
+      "authorizing_official_role": "Authorizing official for the system",
+      "terms": [
+        "Ongoing authorization: the monthly POA&M review and posture report continue on Book 14, Chapter 11's cadence",
+        "Every accepted finding carries an expiry date and is reviewed before it"
+      ],
+      "residual_risk": {"level": "moderate", "statement": "Fictional: overlapping device policies in the pilot, accepted until the pilot ends"},
+      "review_frequency": "quarterly",
+      "next_review": "2026-12-31",
+      "termination": null,
+      "poam": "poam.json"
+    }
+  ],
   "acceptances": [
-    {"ref": "RA-2026-017", "fingerprint": "1062215af65fccf9", "expires": "2026-12-31", "note": "Fictional: overlapping device policies, accepted for the pilot"},
+    {"ref": "RA-2026-017", "fingerprint": "1062215af65fccf9", "expires": "2026-12-31", "decision": "AD-2026-001", "note": "Fictional: overlapping device policies, accepted for the pilot"},
     {"ref": "RA-2026-004", "fingerprint": "a6cfb5bfc34c9acf", "expires": "2026-10-15", "note": "Fictional: lapsed"}
   ]
 }

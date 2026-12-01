@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://whalermike.github.io/modernization-workbook/examples/drift-pipeline/data/acceptance-register.schema.json",
+  "title": "Acceptance register",
+  "description": "The authorizing official's decisions, as the drift pipeline's OSCAL export reads them (examples/drift-pipeline/python/oscal_export.py). 'acceptances' are finding-level: one per accepted finding, keyed by its fingerprint, with an expiry. 'decisions' (fmp-acceptances/2) are system-level: the authorization decision itself, with its terms, the residual risk accepted, the authorizing official's role and how often it is reviewed. An acceptance names the decision it was granted under in 'decision'. The export writes the current decision into the assessment results and the POA&M, and the decision reference onto each governed exception's risk. The workbook's recommended design; the authorizing official decides, and the register only records it. Schema 1 (acceptances only) is still read.",
+  "type": "object",
+  "required": ["schema", "acceptances"],
+  "properties": {
+    "_comment": {"type": "string"},
+    "schema": {"enum": ["fmp-acceptances/1", "fmp-acceptances/2"]},
+    "decisions": {"type": "array", "items": {"$ref": "#/$defs/decision"}},
+    "acceptances": {"type": "array", "items": {"$ref": "#/$defs/acceptance"}}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "acceptance": {
+      "type": "object",
+      "required": ["ref", "fingerprint", "expires"],
+      "properties": {
+        "ref": {"type": "string", "minLength": 1},
+        "fingerprint": {"type": "string", "minLength": 1, "description": "The finding's fingerprint in the drift report."},
+        "expires": {"$ref": "#/$defs/date"},
+        "decision": {"type": "string", "description": "The ref of the system-level decision this acceptance was granted under."},
+        "note": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "decision": {
+      "type": "object",
+      "required": ["ref", "system", "type", "decided", "authorizing_official_role", "terms", "residual_risk",
+                   "review_frequency", "next_review"],
+      "properties": {
+        "ref": {"type": "string", "minLength": 1},
+        "system": {"type": "string", "minLength": 1, "description": "The system the decision covers, as the system security plan names it."},
+        "type": {"enum": ["authorization-to-operate", "common-control-authorization", "authorization-to-use",
+                          "denial-of-authorization"],
+                 "description": "The SP 800-37 Rev. 2 authorization decision types (Appendix F)."},
+        "decided": {"$ref": "#/$defs/date"},
+        "authorizing_official_role": {"type": "string", "minLength": 1, "description": "A role, never a person's name."},
+        "terms": {"type": "array", "items": {"type": "string"}, "description": "The terms and conditions of the authorization."},
+        "residual_risk": {
+          "type": "object",
+          "required": ["level", "statement"],
+          "properties": {
+            "level": {"enum": ["low", "moderate", "high"]},
+            "statement": {"type": "string", "minLength": 1}
+          },
+          "additionalProperties": false
+        },
+        "review_frequency": {"enum": ["monthly", "quarterly", "semi-annual", "annual"],
+                             "description": "How often the authorizing official reviews the decision under ongoing authorization (Book 14, Chapter 11's cadence)."},
+        "next_review": {"$ref": "#/$defs/date"},
+        "termination": {"oneOf": [{"$ref": "#/$defs/date"}, {"type": "null"}],
+                        "description": "The authorization termination date; null under ongoing authorization."},
+        "poam": {"type": "string", "description": "Where the POA&M the decision rests on is kept (an href)."},
+        "note": {"type": "string"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

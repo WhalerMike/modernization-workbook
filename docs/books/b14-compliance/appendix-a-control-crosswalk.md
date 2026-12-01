@@ -357,8 +357,8 @@ A row marked Closed needs a row in the compliance spine, `data/federal-complianc
 | Evidence object | The row's `evidence`: a kit step, whose `evidence` field (where the map has one) names the files it leaves | The step exists and lists the control |
 | Evidence producer | The step's `script` | Every kit requirements map follows `data/schemas/kit-requirements.schema.json`, and every script exists |
 | Assessment procedure | The row's `objective` and `method`: the SP 800-53A objective ID from NIST's OSCAL catalog, and EXAMINE, INTERVIEW or TEST | The objective belongs to the control; the method is one of the three |
-| Finding and POA&M | The OSCAL assessment results and POA&M the drift pipeline's export writes ([Chapter 11](11-the-authorization-package.md#the-plan-of-action-and-milestones)) | NIST's OSCAL 1.2.3 schemas |
-| Authorization decision | [Chapter 11](11-the-authorization-package.md) and [Appendix I](appendix-i-closing-a-systems-authorization.md) | — |
+| Finding and POA&M | The OSCAL assessment results and POA&M the drift pipeline's export writes ([Chapter 11](11-the-authorization-package.md#the-plan-of-action-and-milestones)); each finding targets the SP 800-53A objective the export's check-to-control map declares | NIST's OSCAL 1.2.3 schemas; the map is refused if a control has no objective |
+| Authorization decision | The acceptance register's system-level decision (`fmp-acceptances/2`: type, date, the authorizing official's role, terms, residual risk, review frequency), which the export writes into both documents; each accepted finding names the decision it was granted under | `examples/drift-pipeline/data/acceptance-register.schema.json`; the export refuses a decision with a field missing or an acceptance naming a decision the register doesn't hold |
 | Monitoring frequency | The row's `frequency`: a category in [Chapter 11's freshness table](11-the-authorization-package.md#evidence-freshness) | The category exists |
 
 : The trace from authority to monitoring, and where each link lives {.striped .hover}
