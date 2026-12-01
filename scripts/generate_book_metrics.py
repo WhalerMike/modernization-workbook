@@ -15,6 +15,8 @@ that links a published book (`bNN-folder/index.md`), this script counts:
   appendix added after the cut). Otherwise it stays as written.
 - Last updated: the date of the latest commit that touched the book's
   chapters or its diagrams (`git log`).
+- Word: a link to the book's Word edition, `downloads/<folder>-bundle.docx`,
+  which the deploy builds (scripts/build_bundles.py) for every published book.
 
 Runs as a Quarto pre-render script (see `project: pre-render` in
 _quarto.yml) and can be run by hand: `python scripts/generate_book_metrics.py`.
@@ -33,8 +35,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BOOKS = ROOT / "docs" / "books"
 INDEX = BOOKS / "index.md"
-HEADER = "| Book | Topic | Opening question | Status | Chapters | Pages | Last updated |"
-RULE = "|---|---|---|---|---:|---:|---|"
+HEADER = "| Book | Topic | Opening question | Status | Chapters | Pages | Last updated | Word |"
+RULE = "|---|---|---|---|---:|---:|---|---|"
 WORDS_PER_PAGE = 725
 ROWS_PER_PAGE = 6
 PAGES_PER_DIAGRAM = 2
@@ -83,6 +85,12 @@ def book_status(folder: Path) -> str:
     return "draft" if "draft" in found else ""
 
 
+def word_link(folder: Path) -> str:
+    """The book's Word edition, from docs/books/index.md: the deploy's downloads/<folder>-bundle.docx."""
+    book = f"Book {folder.name[1:3]}"
+    return f"[Download](../../downloads/{folder.name}-bundle.docx){{aria-label=\"Download {book} in Word\"}}"
+
+
 def metrics(folder: Path, dated: bool, old_date: str) -> tuple[str, str, str]:
     chapters = len(chapter_files(folder))
     appendices = len(list(folder.glob("appendix-*.md")))
@@ -129,14 +137,15 @@ def main() -> int:
         base, old_date = cells[:4], cells[6] if len(cells) > 6 else ""
         link = re.search(r"\]\((b\d\d-[^/)]+)/index\.md\)", base[1])
         if link and (BOOKS / link.group(1)).is_dir():
-            extra = metrics(BOOKS / link.group(1), dated, old_date if old_date != DASH else "")
+            extra = (*metrics(BOOKS / link.group(1), dated, old_date if old_date != DASH else ""),
+                     word_link(BOOKS / link.group(1)))
             status = book_status(BOOKS / link.group(1))
             if status == "baseline":
                 base[3] = base[3].replace("Draft", "Baseline")
             elif status == "draft":
                 base[3] = base[3].replace("Baseline", "Draft")
         else:
-            extra = (DASH, DASH, DASH)
+            extra = (DASH, DASH, DASH, DASH)
         out.append("| " + " | ".join(base + list(extra)) + " |")
     text = "\n".join(out)
     if text != "\n".join(lines):

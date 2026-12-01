@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import contextlib
 import io
+import re
 import sys
 import tempfile
 import unittest
@@ -89,6 +90,21 @@ class BooksTableOnly(unittest.TestCase):
         gbm.INDEX.write_text(index.replace(row, row + chr(10) + row), encoding="utf-8")
         rows = [r for r in self.run_main().split(chr(10)) if r.startswith("| **B01** | **[")]
         self.assertEqual(len(rows), 1)
+
+    def test_each_published_book_links_its_word_edition(self) -> None:
+        text = self.run_main()
+        self.assertIn("| Last updated | Word |", text)
+        row = next(r for r in text.split(chr(10)) if r.startswith("| **B01** | **["))
+        self.assertTrue(row.endswith('[Download](../../downloads/b01-arc-bundle.docx){aria-label="Download Book 01 in Word"} |'), row)
+
+    def test_the_committed_table_links_word_editions_the_site_serves(self) -> None:
+        repo = Path(__file__).resolve().parents[2]
+        served = set((repo / "data/site-addresses.txt").read_text(encoding="utf-8").split())
+        index = (repo / "docs/books/index.md").read_text(encoding="utf-8")
+        links = re.findall(r"\[Download\]\(\.\./\.\./(downloads/[^)]+-bundle\.docx)\)", index)
+        self.assertEqual(len(links), len(re.findall(r"^\| \*\*B\d\d\*\* \| \*\*\[", index, re.M)))
+        for link in links:
+            self.assertIn(link, served, f"{link} isn't a file the site serves")
 
     def test_second_run_changes_nothing(self) -> None:
         first = self.run_main()
