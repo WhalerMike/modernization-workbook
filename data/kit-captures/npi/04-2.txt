@@ -1,5 +1,7 @@
-PS> Invoke-Pester -Path tests/NpiCredentialPolicy.Tests.ps1 -FullNameFilter '*Microsoft*samples*' -Output None -PassThru |
->>     Select-Object PassedCount, FailedCount, NotRunCount
+PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+PS> Invoke-FmwLabTest -Path tests/NpiCredentialPolicy.Tests.ps1 -FullNameFilter '*Microsoft*samples*'
 PassedCount FailedCount NotRunCount
 ----------- ----------- -----------
-         19           0          32
+          0          19          32
+
+(exit code 20)

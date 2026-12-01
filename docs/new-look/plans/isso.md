@@ -10,16 +10,16 @@ hide-description: true
 ## Week 1: the authorization picture
 
 - [For the Authorizing Official: Evidence over Attestation](../../books/guides/brief-authorizing-official.md) (Companion guide, about 2 min). A one-page brief for the meeting that approves the pre-flight.
-- [Book 14 — Federal Compliance & Authorization](../../books/b14-compliance/index.md) (Book, 21 chapters, about 7 hr 59 min). Why every control needs proof, not a promise: the federal clock, the Moderate baseline and the crosswalk, closure with proof, the program-management, contingency, supply-chain, privacy and training controls, who owns compliance, and the….
+- [Book 14 — Federal Compliance & Authorization](../../books/b14-compliance/index.md) (Book, 21 chapters, about 8 hr 4 min). Why every control needs proof, not a promise: the federal clock, the Moderate baseline and the crosswalk, closure with proof, the program-management, contingency, supply-chain, privacy and training controls, who owns compliance, and the….
 
-*Milestone 1: about 8 hr 1 min.*
+*Milestone 1: about 8 hr 6 min.*
 
 ## Week 2: evidence over attestation
 
-- [Book 13 — Governance, Drift & Evidence](../../books/b13-governance/index.md) (Book, 16 chapters, about 7 hr 1 min). Why compliance decays the day after the audit: one authoritative record, controlled and provenanced change, deterministic rules, continuous drift detection, system-produced evidence, adapters, and a tempo where routine remediation goes….
+- [Book 13 — Governance, Drift & Evidence](../../books/b13-governance/index.md) (Book, 16 chapters, about 7 hr 2 min). Why compliance decays the day after the audit: one authoritative record, controlled and provenanced change, deterministic rules, continuous drift detection, system-produced evidence, adapters, and a tempo where routine remediation goes….
 - [The Zero Trust Assessment as Evidence](../../training/zero-trust-assessment/index.md) (Learning path, 4 modules, 3 hr 46 min). Four modules: what the assessment is and isn't, running it safely, turning its results into a closure register, and reconciling and re-running it, with labs on fixtures and in your own test tenant.
 
-*Milestone 2: about 10 hr 47 min.*
+*Milestone 2: about 10 hr 48 min.*
 
 ## Week 3: identity evidence
 
@@ -34,5 +34,5 @@ hide-description: true
 
 *Milestone 4: about a short read.*
 
-**Whole plan:** about 29 hr 24 min of reading and video, plus the labs.
+**Whole plan:** about 29 hr 30 min of reading and video, plus the labs.
 

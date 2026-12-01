@@ -32,8 +32,9 @@ project:
     # crosswalks.
     - "docs/reference/**/*.md"
     # Training (learning paths) and Evaluations (product and technology
-    # choices). Explainers and the newer guides live under docs/books/. Pages
-    # not yet proved carry a status label (assets/research-banner.lua).
+    # choices). Explainers and the newer guides live under docs/books/. Every
+    # page with a review, edition or research status shows one status label
+    # (scripts/page_status.py, assets/research-banner.lua).
     - "docs/training/**/*.md"
     - "docs/evaluations/**/*.md"
     # The old Research landing page, kept so its URL still works: it says

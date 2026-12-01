@@ -34,7 +34,7 @@ A row here points to the chapter that treats a control as its subject. It doesn'
 - **FedRAMP 2026 class.** The FedRAMP Rev5 certification classes whose baselines include the control (B, C or D), read from the "FedRAMP Rev5 Baselines" line on each control in FedRAMP's Full Rev5 Control Reference.[^aA-fedramp-controls] FedRAMP's February 2026 notice set Class B to include the former Li-SaaS and Low baselines, Class C the Moderate baseline and Class D the High baseline.[^aA-ntc0004] "None" means the reference shows no class for that control. Keep this column apart from the NIST one: they often disagree, and the difference matters ([What the crosswalk shows](#what-the-crosswalk-shows)).
 - **Workbook chapter.** The chapter in Books 00 to 13 where the program builds, configures or operates the control, written as book and chapter (B12 Ch07 is Book 12, Chapter 07). A dash means no book from 00 to 13 carries it; the family's Book 14 chapter, named above each table, describes what the agency has to establish.
 - **Status (design).** The workbook's recommended position, in three values:
-  - **Closed**: a workbook chapter builds the mechanism, and the workbook's recommended design records a machine-checked proof for it in the authoritative record. A control closes only when the mechanism exists and its proof is recorded ([Chapter 04](04-closure-with-proof.md)).
+  - **Closed**: a workbook chapter builds the mechanism, and the workbook's recommended design records a machine-checked proof for it in the authoritative record, the compliance spine ([The record behind a closed row](#the-record-behind-a-closed-row)). A control closes only when the mechanism exists and its proof is recorded ([Chapter 04](04-closure-with-proof.md)).
   - **Partly closed**: one half is in place. Usually a workbook chapter builds the mechanism, but the program doesn't yet record a proof for the control; the claim rests on the chapter's prose and the evidence it describes.
   - **Open**: the program describes the control, in Book 14 or in the Federal Compliance volumes, but no workbook book from 00 to 13 builds its mechanism and no proof is recorded. Most open rows are policies, plans and program-level functions the agency has to establish itself.
 
@@ -74,7 +74,7 @@ Built in the identity and access books. Joiner, mover and leaver events drive ac
 | AC-2 | Account Management | L M H | B C D | [B03 Ch08](../b03-hr-identity/08-joiner-mover-leaver.md), [B04 Ch09](../b04-access/09-access-governance.md), [B04 Ch10](../b04-access/10-access-as-code-and-evidence.md) | Closed |
 | AC-2(1) | Automated System Account Management | M H | C D | [B03 Ch05](../b03-hr-identity/05-the-provisioning-pipeline.md), [B03 Ch11](../b03-hr-identity/11-drift-metrics-and-evidence.md) | Closed |
 | AC-2(3) | Disable Accounts | M H | C D | [B03 Ch08](../b03-hr-identity/08-joiner-mover-leaver.md) | Closed |
-| AC-2(4) | Automated Audit Actions | M H | C D | [B04 Ch10](../b04-access/10-access-as-code-and-evidence.md) | Closed |
+| AC-2(4) | Automated Audit Actions | M H | C D | [B04 Ch10](../b04-access/10-access-as-code-and-evidence.md) | Partly closed |
 | AC-2(13) | Disable Accounts for High-risk Individuals | M H | C D | [B12 Ch11](../b12-security-operations/11-detection-engineering-and-response.md) | Partly closed |
 | AC-3 | Access Enforcement | L M H | B C D | [B04 Ch03](../b04-access/03-the-conditional-access-model.md), [B04 Ch10](../b04-access/10-access-as-code-and-evidence.md) | Closed |
 | AC-4 | Information Flow Enforcement | M H | C D | [B09 Ch03](../b09-network/03-what-tic-3-requires.md), [B12 Ch09](../b12-security-operations/09-data-protection-and-classification.md) | Closed |
@@ -133,7 +133,7 @@ Continuous monitoring is built in Book 12 and governed in Book 13; the authoriza
 | Control | Title | NIST SP 800-53B | FedRAMP 2026 class | Workbook chapter | Status (design) |
 |---|---|---|---|---|---|
 | CA-2 | Control Assessments | L M H, Privacy | B C D | [B13 Ch07](../b13-governance/07-evidence-over-attestation.md), [B11 Ch10](../b11-zero-trust/10-evidence-not-verdicts.md) | Closed |
-| CA-3 | Information Exchange | L M H | B C D | [B10 Ch11](../b10-cloud-boundary/11-the-authorization-package.md) | Closed |
+| CA-3 | Information Exchange | L M H | B C D | [B10 Ch11](../b10-cloud-boundary/11-the-authorization-package.md) | Partly closed |
 | CA-5 | Plan of Action and Milestones | L M H, Privacy | none | [B12 Ch12](../b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md), [B13 Ch09](../b13-governance/09-who-governs.md) | Closed |
 | CA-6 | Authorization | L M H, Privacy | B C D | [B13 Ch11](../b13-governance/11-reciprocity-and-one-authorization.md) | Partly closed |
 | CA-7 | Continuous Monitoring | L M H, Privacy | B C D | [B12 Ch12](../b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md), [B13 Ch02](../b13-governance/02-drift-is-the-primary-threat.md) | Closed |
@@ -283,7 +283,7 @@ External services are governed through the boundary and the adapter model ([Book
 |---|---|---|---|---|---|
 | SA-8 | Security and Privacy Engineering Principles | L M H | B C D | [B01 Ch10](../b01-transformation-arc/10-analyzing-the-estate.md), [B01 Ch12](../b01-transformation-arc/12-migration-roadmap.md) | Partly closed |
 | SA-9 | External System Services | L M H, Privacy | B C D | [B10 Ch11](../b10-cloud-boundary/11-the-authorization-package.md), [B13 Ch08](../b13-governance/08-the-adapter-model.md) | Closed |
-| SA-9(2) | Identification of Functions, Ports, Protocols, and Services | M H | C D | [B09 Ch12](../b09-network/12-microsoft-365-traffic.md) | Closed |
+| SA-9(2) | Identification of Functions, Ports, Protocols, and Services | M H | C D | [B09 Ch12](../b09-network/12-microsoft-365-traffic.md) | Partly closed |
 | SA-11 | Developer Testing and Evaluation | M H, Privacy | C D | [B12 Ch08](../b12-security-operations/08-cloud-native-posture.md) | Closed |
 | SA-15 | Development Process, Standards, and Tools | M H | C D | — | Open |
 
@@ -306,7 +306,7 @@ The network, naming, certificate and data protection books carry the family ([Bo
 | SC-13 | Cryptographic Protection | L M H | B C D | [B12 Ch09](../b12-security-operations/09-data-protection-and-classification.md) | Partly closed |
 | SC-17 | Public Key Infrastructure Certificates | M H | C D | [B07 Ch05](../b07-pki/05-who-owns-the-certificate-estate.md), [B07 Ch08](../b07-pki/08-lifecycle-monitoring-and-decommissioning.md) | Closed |
 | SC-20 | Secure Name/Address Resolution Service (Authoritative Source) | L M H | B C D | [B08 Ch03](../b08-ddi/03-federal-requirements.md), [B08 Ch06](../b08-ddi/06-dns-identity-and-dnssec.md) | Closed |
-| SC-21 | Secure Name/Address Resolution Service (Recursive or Caching Resolver) | L M H | B C D | [B08 Ch03](../b08-ddi/03-federal-requirements.md), [B08 Ch06](../b08-ddi/06-dns-identity-and-dnssec.md) | Closed |
+| SC-21 | Secure Name/Address Resolution Service (Recursive or Caching Resolver) | L M H | B C D | [B08 Ch03](../b08-ddi/03-federal-requirements.md), [B08 Ch06](../b08-ddi/06-dns-identity-and-dnssec.md) | Partly closed |
 | SC-22 | Architecture and Provisioning for Name/Address Resolution Service | L M H | B C D | [B08 Ch03](../b08-ddi/03-federal-requirements.md), [B08 Ch08](../b08-ddi/08-reference-architecture.md) | Closed |
 | SC-28 | Protection of Information at Rest | M H | B C D | [B12 Ch09](../b12-security-operations/09-data-protection-and-classification.md) | Partly closed |
 
@@ -342,6 +342,38 @@ The supply chain family is open in the workbook's recommended design: no infrast
 | SR-8 | Notification Agreements | L M H | B C D | — | Open |
 | SR-10 | Inspection of Systems or Components | L M H | B C D | — | Open |
 | SR-11 | Component Authenticity | L M H | B C D | — | Open |
+
+## The record behind a closed row
+
+A row marked Closed needs a row in the compliance spine, `data/federal-compliance-compliance-spine.yml`, the record [Chapter 03](03-the-baseline-and-the-crosswalk.md#a-hand-maintained-superset-and-a-generated-slice) generates the series' closure tables from. The check `scripts/render_authorities_table.py --check` fails a pull request that marks a row Closed without one, or that names a kit step that doesn't exist or doesn't list the control. Most closed rows are recorded in the series volumes' tables. The rows below are the ones whose proof is a step in one of the workbook's own kits: the link opens the kit's requirements map, which names the step, and the step's run record is the evidence. The evidence supports the control; the assessor decides it.
+
+<!-- authorities:b14-workbook-kits — generated from federal-compliance-compliance-spine.yml; do not hand-edit -->
+| Control | Title | Closing mechanism (function, not product) | Evidence (kit step) | Evidence slot |
+|---|---|---|---|---|
+| AC-2(1) | Automated System Account Management | Lifecycle workflows create, update and disable accounts from effective-dated HR events, so joiner, mover and leaver changes run without a hand-made ticket | [hr-lifecycle workflows-recorded](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/hr-lifecycle/deploy/evidence.py); [hr-lifecycle smoke-joiner](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/hr-lifecycle/deploy/evidence.py) | Identity |
+| AC-2(3) | Disable Accounts | The leaver workflow disables the account on the HR separation event; it is created disabled, checked, then run for one user before it runs for all | [hr-lifecycle smoke-leaver](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/hr-lifecycle/deploy/evidence.py); [drift-pipeline R-LCW-1](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/drift-pipeline/deploy/requirements.json) | Identity |
+| AC-20 | Use of External Systems | Tenant restrictions on managed devices refuse sign-in to tenants outside the agency's allow list | [global-secure-access TENANT](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/global-secure-access/config/requirements.json) | Identity |
+| AU-6 | Audit Record Review, Analysis, and Reporting | Incidents triaged with owners and a classification, and a cross-source query over identity and cloud-app signals, both run in the XDR portal | [defender-xdr INCIDENTS](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/defender-xdr/config/requirements.json); [defender-xdr SIGNALS](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/defender-xdr/config/requirements.json) | Telemetry |
+| CA-2 | Control Assessments | Automated assessment runs, every result kept with its test ID and run time and normalized to one finding taxonomy; the assessment plan and the assessor stay the agency's | [zta-results NORMALIZE](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/zta-results/config/requirements.json) | Telemetry |
+| CA-5 | Plan of Action and Milestones | A closure register written from each assessment run, one entry per finding, routed to an owner and weighed, so the plan of action is regenerated rather than kept by hand | [zta-results REGISTER](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/zta-results/config/requirements.json) | Telemetry |
+| IA-2 | Identification and Authentication (Organizational Users) | One identity provider for organizational users, with Conditional Access requiring multifactor authentication (phishing-resistant for administrators); database sign-ins move to the same identities | [privileged-access conditional-access](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/privileged-access/deploy/requirements.json); [sql-server-identity LOGINS](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/sql-server-identity/config/requirements.json); [help-desk-automation authenticator-reset](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/help-desk-automation/config/requirements.json) | Identity |
+| PS-4 | Personnel Termination | The HR separation event drives the leaver workflow, which blocks sign-in and revokes access within the agency's defined time | [hr-lifecycle smoke-leaver](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/hr-lifecycle/deploy/evidence.py) | Identity |
+| PS-5 | Personnel Transfer | The HR transfer event re-derives access from the new position and sends what remains to a residual review | [hr-lifecycle smoke-mover](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/hr-lifecycle/deploy/evidence.py) | Identity |
+| SA-9 | External System Services | Scheduled collection of each cloud provider's service notices, routed to owners and summarized in a weekly digest, as ongoing monitoring of the external services | [provider-notices RUN](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/provider-notices/config/requirements.json); [help-desk-automation consent-requests](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/help-desk-automation/config/requirements.json) | Security / supply chain |
+| SI-12 | Information Management and Retention | A records gate in the application retirement plan; nothing is removed until the records officer has signed off the disposition | [app-retirement retirement-plan](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/app-retirement/config/requirements.json) | Security / supply chain |
+
+: Closures the spine records for Appendix A rows whose proof is a workbook kit step (each link opens the requirements map that names the step) {.striped .hover}
+
+Four rows had been marked Closed with no record behind them. They are Partly closed until a kit step records their proof:
+
+| Control | What exists | What's missing |
+|---|---|---|
+| AC-2(4) | The privileged access kit's emergency-access step alerts on emergency-account sign-ins | A recorded check that the directory's audit events for account creation, modification, enabling, disabling and removal reach the log workspace for every account, not only the emergency accounts |
+| CA-3 | The application retirement plan checks that no system still calls a retired application; the Global Secure Access decision step records the service decision | A kit step that lists the system's information exchanges and checks each one has an approved agreement ([Book 10, Chapter 11](../b10-cloud-boundary/11-the-authorization-package.md)) |
+| SA-9(2) | [Book 09, Chapter 12](../b09-network/12-microsoft-365-traffic.md) describes the provider's published endpoints, ports and protocols | A kit step that records the endpoint list the network design uses and when it was last read |
+| SC-21 | [Book 08, Chapter 06](../b08-ddi/06-dns-identity-and-dnssec.md) and [Book 10, Chapter 06](../b10-cloud-boundary/06-ipam-and-network-as-code.md) describe a validating recursive resolver | A kit step that tests the agency's recursive resolvers validate DNSSEC and records the result; the DDI readiness kit reads zone signing, which is SC-20 |
+
+: Rows changed from Closed to Partly closed on December 1, 2026, and what each needs {.striped .hover}
 
 ## Where this appendix corrects its source
 

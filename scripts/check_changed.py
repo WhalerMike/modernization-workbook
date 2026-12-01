@@ -105,6 +105,8 @@ DOCS_UNDERSCORE = re.compile(r"docs/_[^/]*(/.*)?")   # docs/_* includes and part
 REVISIONS = re.compile(r"data/editions\.yml|data/edition-assets/[^/]+\.json|scripts/(generate_revisions|cut_edition)\.py"
                        r"|docs/about/archive\.md|docs/books/(b\d\d-[^/]+/index|guides/[^/_][^/]*)\.md"
                        r"|docs/project-plans/developer-workbooks/[^/]+/index\.md")
+# A kit's requirements map (examples/<kit>/<folder>/requirements.json, or requirements-ch11.json and the like).
+KIT_REQUIREMENTS = re.compile(r"examples/[^/]+/[^/]+/requirements(-[\w-]+)?\.json")
 # Workbooks whose Lab 1 output is captured (scripts/kit_captures.py): the chapters and the kit.
 KIT_CAPTURES = {"ttm": ("docs/project-plans/developer-workbooks/ticket-to-machine", "examples/servicenow-sailpoint"),
                 "hr": ("docs/project-plans/developer-workbooks/hr-driven-identity", "examples/hr-lifecycle"),
@@ -317,9 +319,11 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
                 and not any(part.startswith("_") for part in p.split("/")[:-1])) or p.startswith(
                 "data/edition-assets/") or p in ("data/deck-assets.json", "scripts/deck_assets.py"):
             add("deck-links", p)
-        if p in ("data/federal-compliance-compliance-spine.yml", "scripts/render_authorities_table.py") or (
-                p.startswith("docs/compliance/") and p.endswith(".md")):
-            add("authorities", p)
+        if p in ("data/federal-compliance-compliance-spine.yml", "scripts/render_authorities_table.py",
+                 "docs/books/b14-compliance/appendix-a-control-crosswalk.md",   # a Closed row needs a spine row
+                 "examples/hr-lifecycle/deploy/evidence.py") or (
+                p.startswith("docs/compliance/") and p.endswith(".md")) or KIT_REQUIREMENTS.fullmatch(p):
+            add("authorities", p)                # a spine row's evidence names a kit step
         code = len(parts) > 2 and parts[0] == "examples" and p.endswith((".ps1", ".psm1", ".psd1", ".py"))
         if code or p == "scripts/command_reference.py":
             add("command-help", p)
@@ -330,7 +334,7 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
             add("zta-coverage", p)
         if p in ("scripts/check_changed.py", "scripts/check_evidence_maps.py", "scripts/check_neutrality.py",
                  "scripts/check_claims.py", "scripts/check_identifiers.py", "scripts/zta_coverage.py",
-                 "scripts/check_ksi_pairs.py", "scripts/check_facts.py",
+                 "scripts/check_ksi_pairs.py", "scripts/check_facts.py", "scripts/render_authorities_table.py",
                  "scripts/generate_revisions.py", "scripts/deck_assets.py", "scripts/command_reference.py",
                  "scripts/run_example_tests.py", ".github/workflows/pr-checks.yml",
                  "scripts/build_catalog.py", "data/catalog-overrides.yml") or p.startswith(("scripts/tests/", "docs/new-look/")):

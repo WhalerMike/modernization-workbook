@@ -109,6 +109,10 @@ a:focus-visible {
 .fmw-hero .fmw-eyebrow a:hover {
   color: $fmw-teal-text;
 }
+// The page's status after the eyebrow (assets/research-banner.lua, scripts/page_status.py).
+.fmw-hero .fmw-eyebrow .fmw-status {
+  font-weight: 600;
+}
 .fmw-hero h1.title {
   font-size: clamp(1.9rem, 3.6vw, 2.75rem);
   line-height: 1.12;

@@ -12126,6 +12126,7 @@ pages:
   cited_by:
   - docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md
   - docs/project-plans/developer-workbooks/non-person-identity/08-conditional-access-for-workload-identities.md
+  - examples/lab-tools/README.md
 - path: docs/identity-platform/howto-create-service-principal-portal.md
   url: https://learn.microsoft.com/entra/identity-platform/howto-create-service-principal-portal
   title: Register a Microsoft Entra app and create a service principal
