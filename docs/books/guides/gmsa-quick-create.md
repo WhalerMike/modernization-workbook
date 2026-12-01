@@ -80,11 +80,28 @@ New-ADServiceAccount -Name gmsa-timesheet `
     -Description "<tags>"
 ```
 
-**If the workload needs an SPN** (for example, an IIS site that browsers reach with Kerberos): leave out `-RestrictToOutboundAuthenticationOnly`, record why, and after approval have a person register the SPN with `setspn -S`, which checks for a duplicate first:
+**If the workload needs an SPN**, because clients reach it with Kerberos (SQL Server, or an IIS site): leave out `-RestrictToOutboundAuthenticationOnly`, record why, and after approval have a person register only the SPNs the request names, with `setspn -S`, which checks for a duplicate first.
+
+### Example: SQL Server, with its SPN
+
+The standard's own SQL Server example: application `hrdb`, role `sql`, one host, `HRSQL01`, listening on TCP 1433 ([suggest the names](msa-request-pack.md#names-suggester)). Its group is `DL-gMSA-hrdb-Hosts`, created as in Step 1 with `HRSQL01$` as its member.
 
 ```powershell
-setspn -S HTTP/visitor.corp.contoso.example <DOMAIN>\gmsa-visitor$
+New-ADServiceAccount -Name gmsa-hrdb-sql `
+    -DNSHostName gmsa-hrdb-sql.<domain-fqdn> `
+    -Path "OU=Service Accounts,<domain-dn>" `
+    -ManagedPasswordIntervalInDays 30 `
+    -PrincipalsAllowedToRetrieveManagedPassword "DL-gMSA-hrdb-Hosts" `
+    -KerberosEncryptionType AES256 `
+    -Description "<tags>"
+
+# After approval, a person registers the SPN: MSSQLSvc/<host FQDN>:<port>
+$acct = '<DOMAIN>\gmsa-hrdb-sql$'
+setspn -S MSSQLSvc/hrsql01.corp.contoso.example:1433 $acct
+setspn -L $acct
 ```
+
+No `-RestrictToOutboundAuthenticationOnly`: clients sign in to SQL Server with Kerberos, so the account needs its SPN. The form is `MSSQLSvc/<FQDN>:<port>`; a named instance uses its own port. Register the short-name form (`MSSQLSvc/hrsql01:1433`) only if clients connect by short name ([Book 06, Runbook R06](../b06-data-platform/r06-ntlm-detection-and-remediation.md#register-a-missing-mssqlsvc-spn)). Steps 3 and 4 are the same, with `gmsa-hrdb-sql`; Step 5 is different for SQL Server.
 
 ## Step 3: Check it
 
@@ -119,7 +136,11 @@ sc.exe config TimesheetSvc obj= "<DOMAIN>\gmsa-timesheet$" password= ""
 sc.exe qmanagedaccount TimesheetSvc
 ```
 
-**Expected:** `qmanagedaccount` reports `TRUE`. The logon rights come from Group Policy on the hosts' OU, never by hand on one host: *Log on as a service* for a service or an IIS application pool, *Log on as a batch job* for a scheduled task, and *Deny log on locally* and *Deny log on through Remote Desktop Services* for every managed service account.
+**Expected:** `qmanagedaccount` reports `TRUE`.
+
+**For SQL Server, use SQL Server Configuration Manager, not `sc.exe` or the Services console.** In *SQL Server Services*, open the instance's *SQL Server* service, set *Account Name* to `<DOMAIN>\gmsa-hrdb-sql$` with a blank password, and restart the service. Microsoft says to "always use SQL Server tools such as SQL Server Configuration Manager to change the account", because other tools don't change all the required settings.[^gqc-sql-account] Then, from a client, confirm the connection uses Kerberos: `SELECT auth_scheme FROM sys.dm_exec_connections WHERE session_id = @@SPID;` returns `KERBEROS` ([Runbook R06](../b06-data-platform/r06-ntlm-detection-and-remediation.md#verification-and-rollback)).
+
+The logon rights come from Group Policy on the hosts' OU, never by hand on one host: *Log on as a service* for a service or an IIS application pool, *Log on as a batch job* for a scheduled task, and *Deny log on locally* and *Deny log on through Remote Desktop Services* for every managed service account.
 
 ## Later: add or remove a host
 
@@ -155,7 +176,10 @@ Keep the KDS root key, the OUs and `DL-gMSA-Creators`: they're the forest's one-
 | SailPoint approved the request; ServiceNow has the change record | The request |
 | `DL-gMSA-<app>-Hosts` holds exactly the workload's hosts | Step 1 |
 | The gMSA is AES256, 30 days, retrieved only by that group, with its tags; outbound-only unless an SPN is recorded | Steps 2 and 3 |
+| An SPN gMSA (SQL Server): only the requested SPNs, registered with `setspn -S`; connections report `KERBEROS` | Step 2, Step 5 |
 | `Test-ADServiceAccount` returns `True` on every host | Step 4 |
 | The service runs as `<DOMAIN>\gmsa-<app>$` with a blank password, and its logon rights come from Group Policy | Step 5 |
 
 : What done looks like {.striped .hover}
+
+[^gqc-sql-account]: Microsoft Learn, "Configure Windows service accounts and permissions," sections "Change account properties" and "Group-managed service accounts," <https://learn.microsoft.com/sql/database-engine/configure-windows/configure-windows-service-accounts-and-permissions>. The same page says SQL Server supports gMSAs for standalone instances, and from SQL Server 2016 for failover cluster instances and availability groups.
