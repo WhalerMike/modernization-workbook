@@ -33,6 +33,7 @@ tasks:
           - {link: "docs/books/b01-transformation-arc/02-the-problem.md"}
       - text: "Score blockers and assign workstreams"
         links:
+          - {link: "docs/new-look/findings.md#start-kit", label: "From findings to action: where each Start Kit finding gets fixed"}
           - {link: "docs/books/b01-transformation-arc/11-analysis-plan-delivery.md"}
       - text: "Validate closure"
         links:

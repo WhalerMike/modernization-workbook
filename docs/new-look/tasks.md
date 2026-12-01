@@ -28,7 +28,7 @@ Pick the question you're asking. Each answer is a page the workbook already has;
 
 1. **Run discovery, read-only.** [Start Kit scripts (.zip): forest, SQL Server estate, RADIUS and NPS](../../downloads/start-kit.zip); [Book 00, Chapter 08 — Pre-Flight: Platform and Assessment](../books/b00-orientation/08-pre-flight-and-assessment.md).
 2. **Identify dependencies and owners.** [Book 01, Chapter 10 — Analyzing the Estate](../books/b01-transformation-arc/10-analyzing-the-estate.md); [Book 01, Chapter 02 — The Problem: Governance Hidden in the Directory](../books/b01-transformation-arc/02-the-problem.md).
-3. **Score blockers and assign workstreams.** [Book 01, Chapter 11 — Analysis, Plan, Delivery](../books/b01-transformation-arc/11-analysis-plan-delivery.md).
+3. **Score blockers and assign workstreams.** [From findings to action: where each Start Kit finding gets fixed](findings.md#start-kit); [Book 01, Chapter 11 — Analysis, Plan, Delivery](../books/b01-transformation-arc/11-analysis-plan-delivery.md).
 4. **Validate closure.** [Book 00, Chapter 10 — Retirement, Steady State and Measuring Success](../books/b00-orientation/10-retirement-steady-state-and-success.md).
 
 ## Build a modernization roadmap {#roadmap}
