@@ -128,7 +128,7 @@ Work through them in order. They follow the guide's gates, G1 to G6, with the gu
 3. [Module 12: Migrate a service account by hand](12-service-account-migration.md). The same moves by hand.
 4. [Module 13: Run the managed service account standard](13-the-managed-service-account-standard.md). Every account after that, from request to retirement.
 
-Module 3 comes first if you haven't yet decided which accounts become gMSAs. The [Non-Person Identity topic](../../topics/non-person-identity.md#start-here) lists the guide pages to go with each route.
+Module 15 needs Module 1 first, and Module 3 comes first if you haven't yet decided which accounts become gMSAs. The [Non-Person Identity topic](../../topics/non-person-identity.md#start-here) lists the guide pages to go with each route.
 
 **Total time:** about 14 hours 25 minutes, with each module's Lab 1. Lab 2, in your own test tenant, isn't counted: how long it takes depends on your tenant and your approvals.
 
