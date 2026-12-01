@@ -1,5 +1,7 @@
-PS> Invoke-Pester -Path tests/NpiFederationSamples.Tests.ps1 -Output None -PassThru |
->>     Select-Object PassedCount, FailedCount, NotRunCount
+PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+PS> Invoke-FmwLabTest -Path tests/NpiFederationSamples.Tests.ps1
 PassedCount FailedCount NotRunCount
 ----------- ----------- -----------
-         17           0           0
+          9           8           0
+
+(exit code 8)

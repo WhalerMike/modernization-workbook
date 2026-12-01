@@ -407,22 +407,9 @@ Every command in this lab, in order, from `examples/privileged-access`. Each ste
 ```powershell
 # Step 1: Register two apps
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-$apps = [ordered]@{
-    'pa-lab-access-reviews-reader' = @('AccessReview.Read.All')
-    'pa-lab-access-reviews-applier' = @('AccessReview.ReadWrite.All')
-}
-foreach ($name in $apps.Keys) {
-    $cert = New-SelfSignedCertificate -Subject "CN=$name" -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-    $app = New-MgApplication -DisplayName $name -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-    $sp = New-MgServicePrincipal -AppId $app.AppId
-    Start-Sleep -Seconds 15
-    foreach ($p in $apps[$name]) {
-        $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-        $null = New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-    }
-    [pscustomobject]@{ App = $name; AppId = $app.AppId; Thumbprint = $cert.Thumbprint; Permissions = $apps[$name] -join ', ' } | Format-List
-}
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+New-FmwLabApp -Name 'pa-lab-access-reviews-reader' -Permission 'AccessReview.Read.All' | Format-List
+New-FmwLabApp -Name 'pa-lab-access-reviews-applier' -Permission 'AccessReview.ReadWrite.All' | Format-List
 
 # Step 1: Register two apps
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Group.ReadWrite.All', 'GroupMember.ReadWrite.All' -NoWelcome
@@ -499,26 +486,13 @@ Remove-Item -Recurse -Force out/t-*
    2. In the app, open **Certificates & secrets** > **Certificates** > **Upload certificate** and upload the certificate's public key.
    3. Open **API permissions** > **Add a permission** > **Microsoft Graph** > **Application permissions**, select the app's one permission, then **Add permissions** and **Grant admin consent for** your tenant.
 
-   In PowerShell 7, as a test administrator: Privileged Role Administrator is the least-privileged role Learn names for granting Graph application permissions, and Learn says an application permission can be granted directly as an app role assignment, which takes the place of the consent prompt.[^pa07-grant] The block registers both apps, each with its own certificate, creates their service principals, grants each its one permission and prints the values for `<reader-app-id>`, `<applier-app-id>` and each app's thumbprint. The certificate is self-signed, valid 30 days, and its private key stays in your own certificate store:[^pa07-newapp]
+   In PowerShell 7, as a test administrator: Privileged Role Administrator is the least-privileged role Learn names for granting Graph application permissions, and Learn says an application permission can be granted directly as an app role assignment, which takes the place of the consent prompt.[^pa07-grant] [`New-FmwLabApp`](../../../reference/commands.md#kit-lab-tools), from the lab tools beside the kit, registers both apps, each with its own certificate, creates their service principals, grants each its one permission and prints the values for `<reader-app-id>`, `<applier-app-id>` and each app's thumbprint. The certificate is self-signed, valid 30 days, and its private key stays in your own certificate store:[^pa07-newapp]
 
    ```powershell
    Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.ReadWrite.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
-   $graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-   $apps = [ordered]@{
-       'pa-lab-access-reviews-reader' = @('AccessReview.Read.All')
-       'pa-lab-access-reviews-applier' = @('AccessReview.ReadWrite.All')
-   }
-   foreach ($name in $apps.Keys) {
-       $cert = New-SelfSignedCertificate -Subject "CN=$name" -CertStoreLocation Cert:\CurrentUser\My -KeyExportPolicy NonExportable -KeySpec Signature -NotAfter (Get-Date).AddDays(30)
-       $app = New-MgApplication -DisplayName $name -SignInAudience AzureADMyOrg -KeyCredentials @(@{ Type = 'AsymmetricX509Cert'; Usage = 'Verify'; Key = $cert.RawData })
-       $sp = New-MgServicePrincipal -AppId $app.AppId
-       Start-Sleep -Seconds 15
-       foreach ($p in $apps[$name]) {
-           $role = $graph.AppRoles | Where-Object { $_.Value -eq $p -and $_.AllowedMemberTypes -contains 'Application' }
-           $null = New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
-       }
-       [pscustomobject]@{ App = $name; AppId = $app.AppId; Thumbprint = $cert.Thumbprint; Permissions = $apps[$name] -join ', ' } | Format-List
-   }
+   Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+   New-FmwLabApp -Name 'pa-lab-access-reviews-reader' -Permission 'AccessReview.Read.All' | Format-List
+   New-FmwLabApp -Name 'pa-lab-access-reviews-applier' -Permission 'AccessReview.ReadWrite.All' | Format-List
    ```
 
    Make a reviewer group and a fallback group with test users in them.

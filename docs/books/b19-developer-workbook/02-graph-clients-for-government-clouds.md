@@ -364,9 +364,8 @@ $cert.Thumbprint
 # Step 2: Grant one permission
 Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.Read.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
 $sp = Get-MgServicePrincipal -Filter "appId eq '<app-id>'"
-$graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-$role = $graph.AppRoles | Where-Object { $_.Value -eq 'Policy.Read.All' -and $_.AllowedMemberTypes -contains 'Application' }
-New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
+Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+Grant-FmwGraphPermission -ServicePrincipalId $sp.Id -Permission 'Policy.Read.All'
 Get-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id | Select-Object ResourceDisplayName, AppRoleId
 ```
 
@@ -423,14 +422,13 @@ rm -rf ca ca-ps
    ```
 
    `app.pem` holds a private key: keep it out of the repository and delete it in step 6.
-2. **Grant one permission.** Add the application permission `Policy.Read.All`, the one `ca-export` declares, and grant admin consent. Nothing else. In PowerShell 7, assign that one app role to the app's service principal. The assignment grants the permission without the consent prompt and takes effect at once, so it's the admin consent; the last command should list exactly one assignment:[^c02-grant]
+2. **Grant one permission.** Add the application permission `Policy.Read.All`, the one `ca-export` declares, and grant admin consent. Nothing else. In PowerShell 7, assign that one app role to the app's service principal with [`Grant-FmwGraphPermission`](../../reference/commands.md#kit-lab-tools), from the lab tools beside the kit. The assignment grants the permission without the consent prompt and takes effect at once, so it's the admin consent; the last command should list exactly one assignment:[^c02-grant]
 
    ```powershell
    Connect-MgGraph -Environment Global -TenantId <tenant-id> -Scopes 'Application.Read.All', 'AppRoleAssignment.ReadWrite.All' -NoWelcome
    $sp = Get-MgServicePrincipal -Filter "appId eq '<app-id>'"
-   $graph = Get-MgServicePrincipal -Filter "appId eq '00000003-0000-0000-c000-000000000000'"
-   $role = $graph.AppRoles | Where-Object { $_.Value -eq 'Policy.Read.All' -and $_.AllowedMemberTypes -contains 'Application' }
-   New-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id -PrincipalId $sp.Id -ResourceId $graph.Id -AppRoleId $role.Id
+   Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+   Grant-FmwGraphPermission -ServicePrincipalId $sp.Id -Permission 'Policy.Read.All'
    Get-MgServicePrincipalAppRoleAssignment -ServicePrincipalId $sp.Id | Select-Object ResourceDisplayName, AppRoleId
    ```
 

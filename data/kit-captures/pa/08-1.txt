@@ -1,5 +1,7 @@
-PS> Invoke-Pester -Path tests/EvidenceDrift.Tests.ps1 -FullNameFilter '*as published*' -Output None -PassThru |
->>     Select-Object PassedCount, FailedCount, NotRunCount
+PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
+PS> Invoke-FmwLabTest -Path tests/EvidenceDrift.Tests.ps1 -FullNameFilter '*as published*'
 PassedCount FailedCount NotRunCount
 ----------- ----------- -----------
-          8           0          24
+          0           8          24
+
+(exit code 9)
