@@ -356,175 +356,78 @@ website:
             - docs/training/ms-automation-entra.md
             - docs/training/ms-automation-intune.md
             - docs/training/ms-automation-arc.md
-        - section: "Ticket-to-Machine learning path"
-          href: docs/training/ticket-to-machine/index.md
-          contents:
-            - docs/training/ticket-to-machine/01-the-loop-and-the-typed-task.md
-            - docs/training/ticket-to-machine/02-boundary-and-least-privilege.md
-            - docs/training/ticket-to-machine/03-one-writer-per-attribute.md
-            - docs/training/ticket-to-machine/04-sources-and-starting-drift.md
-            - docs/training/ticket-to-machine/05-drift-to-a-typed-task.md
-            - docs/training/ticket-to-machine/06-actuation-and-the-re-read.md
-            - docs/training/ticket-to-machine/07-evidence-for-the-isso.md
         - section: "HR-Driven Identity learning path"
           href: docs/training/hr-driven-identity/index.md
           contents:
-            - docs/training/hr-driven-identity/01-one-writer-per-state.md
-            - docs/training/hr-driven-identity/02-contractor-sources.md
-            - docs/training/hr-driven-identity/03-joiners-and-the-temporary-access-pass.md
-            - docs/training/hr-driven-identity/04-access-and-movers.md
-            - docs/training/hr-driven-identity/05-certificate-based-authentication.md
-            - docs/training/hr-driven-identity/06-separation-timing.md
-            - docs/training/hr-driven-identity/07-drift-and-evidence.md
+            - auto: "docs/training/hr-driven-identity/*.md"
+        - section: "Ticket-to-Machine learning path"
+          href: docs/training/ticket-to-machine/index.md
+          contents:
+            - auto: "docs/training/ticket-to-machine/*.md"
         - section: "Privileged Access learning path"
           href: docs/training/privileged-access/index.md
           contents:
-            - docs/training/privileged-access/01-privileged-inventory.md
-            - docs/training/privileged-access/02-emergency-access-first.md
-            - docs/training/privileged-access/03-conditional-access-and-the-activation-gate.md
-            - docs/training/privileged-access/04-pim-for-entra-roles.md
-            - docs/training/privileged-access/05-pim-for-groups.md
-            - docs/training/privileged-access/06-pim-for-azure-resources.md
-            - docs/training/privileged-access/07-access-reviews.md
-            - docs/training/privileged-access/08-evidence-and-drift.md
-        - section: "Attribute-Driven Migration learning path"
-          href: docs/training/attribute-driven-migration/index.md
-          contents:
-            - docs/training/attribute-driven-migration/01-the-hr-middleware.md
-            - docs/training/attribute-driven-migration/02-a-validation-kit-check.md
-            - docs/training/attribute-driven-migration/03-dynamic-rules-as-code.md
-            - docs/training/attribute-driven-migration/04-group-policy-as-code.md
-            - docs/training/attribute-driven-migration/05-machine-configuration.md
-            - docs/training/attribute-driven-migration/06-ansible-beside-arc.md
-            - docs/training/attribute-driven-migration/07-lifecycle-workflows-extensions.md
-            - docs/training/attribute-driven-migration/08-drift-and-evidence.md
-            - docs/training/attribute-driven-migration/09-deploying-to-test-and-production.md
-            - docs/training/attribute-driven-migration/10-proving-ad-is-retired.md
+            - auto: "docs/training/privileged-access/*.md"
         - section: "Non-Person Identity learning path"
           href: docs/training/non-person-identity/index.md
           contents:
-            - docs/training/non-person-identity/01-inventory.md
-            - docs/training/non-person-identity/02-owners-and-the-orphan-rule.md
-            - docs/training/non-person-identity/03-decide-the-target.md
-            - docs/training/non-person-identity/04-credential-rules.md
-            - docs/training/non-person-identity/05-least-privilege.md
-            - docs/training/non-person-identity/06-conditional-access.md
-            - docs/training/non-person-identity/07-federation-and-managed-identities.md
-            - docs/training/non-person-identity/08-gmsa-dmsa-and-the-kerberos-island.md
-            - docs/training/non-person-identity/09-ai-agent-identities.md
-            - docs/training/non-person-identity/10-drift-and-evidence.md
-            - docs/training/non-person-identity/11-deploying-to-test-and-production.md
-        - section: "Provider Notices learning path"
-          href: docs/training/provider-notices/index.md
+            - auto: "docs/training/non-person-identity/*.md"
+        - section: "Attribute-Driven Migration learning path"
+          href: docs/training/attribute-driven-migration/index.md
           contents:
-            - docs/training/provider-notices/01-why-provider-notices-go-unread.md
-            - docs/training/provider-notices/02-azure-service-health-and-alerts.md
-            - docs/training/provider-notices/03-microsoft-365-message-center.md
-            - docs/training/provider-notices/04-oci-announcements.md
-            - docs/training/provider-notices/05-aws-health-and-the-support-plan.md
-            - docs/training/provider-notices/06-google-incidents-and-the-maintenance-gap.md
-            - docs/training/provider-notices/07-routing-to-owners.md
-            - docs/training/provider-notices/08-digest-evidence-and-go-no-go.md
-            - docs/training/provider-notices/09-deploying-to-test-and-production.md
-        - section: "Help Desk Automation learning path"
-          href: docs/training/help-desk-automation/index.md
-          contents:
-            - docs/training/help-desk-automation/01-parameters-travel-commands-dont.md
-            - docs/training/help-desk-automation/02-consent-requests-and-the-approver.md
-            - docs/training/help-desk-automation/03-the-morning-checks-on-a-schedule.md
-            - docs/training/help-desk-automation/04-from-catalog-item-to-approval.md
-            - docs/training/help-desk-automation/05-the-pipeline-and-the-separate-channel.md
-            - docs/training/help-desk-automation/06-deploying-to-test-and-production.md
-        - section: "Zero Trust Assessment learning path"
-          href: docs/training/zero-trust-assessment/index.md
-          contents:
-            - docs/training/zero-trust-assessment/01-evidence-not-a-verdict.md
-            - docs/training/zero-trust-assessment/02-running-the-assessment-safely.md
-            - docs/training/zero-trust-assessment/03-from-results-to-a-closure-register.md
-            - docs/training/zero-trust-assessment/04-reconcile-re-run-and-keep-the-evidence.md
+            - auto: "docs/training/attribute-driven-migration/*.md"
         - section: "PKI and Certificates learning path"
           href: docs/training/pki/index.md
           contents:
-            - docs/training/pki/01-what-ad-cs-holds-up.md
-            - docs/training/pki/02-hardening-what-stays.md
-        - section: "Defender XDR learning path"
-          href: docs/training/defender-xdr/index.md
-          contents:
-            - docs/training/defender-xdr/01-architecture-access-and-onboarding.md
-            - docs/training/defender-xdr/02-prevention-and-attack-surface-reduction.md
-            - docs/training/defender-xdr/03-exposure-and-incidents.md
-            - docs/training/defender-xdr/04-hunting-detections-and-identity-signals.md
-            - docs/training/defender-xdr/05-automation-operations-and-evidence.md
-        - section: "Information Protection learning path"
-          href: docs/training/information-protection/index.md
-          contents:
-            - docs/training/information-protection/01-classes-access-and-the-baseline.md
-            - docs/training/information-protection/02-labels-publication-and-containers.md
-            - docs/training/information-protection/03-encryption-and-recovery.md
-            - docs/training/information-protection/04-dlp-auto-labeling-and-ai.md
-            - docs/training/information-protection/05-audit-drift-and-evidence.md
-        - section: "Global Secure Access learning path"
-          href: docs/training/global-secure-access/index.md
-          contents:
-            - docs/training/global-secure-access/01-decide-design-and-log-first.md
-            - docs/training/global-secure-access/02-the-client-and-microsoft-traffic.md
-            - docs/training/global-secure-access/03-compliant-network-and-tenant-restrictions.md
-            - docs/training/global-secure-access/04-private-apps-and-admin-paths.md
-            - docs/training/global-secure-access/05-internet-access-and-tls-inspection.md
-            - docs/training/global-secure-access/06-rings-rollback-and-the-evidence-package.md
-        - section: "SD-WAN Governor learning path"
-          href: docs/training/network-sd-wan/index.md
-          contents:
-            - docs/training/network-sd-wan/01-the-governor-before-the-traffic.md
-            - docs/training/network-sd-wan/02-gate-0-the-ed-26-03-and-kev-floor.md
-            - docs/training/network-sd-wan/03-the-hunt-hardening-and-logs-off-the-box.md
-            - docs/training/network-sd-wan/04-path-classes-change-rings-and-the-evidence.md
-        - section: "Azure Security Engineering learning path"
-          href: docs/training/azure-security/index.md
-          contents:
-            - docs/training/azure-security/01-the-baseline-and-the-exposure-register.md
-            - docs/training/azure-security/02-ddos-protection-and-the-waf.md
-            - docs/training/azure-security/03-the-edge-and-the-egress.md
-            - docs/training/azure-security/04-private-link-dns-and-key-vault.md
-            - docs/training/azure-security/05-policy-drift-and-evidence.md
-        - section: "Daily Checks Dashboard learning path"
-          href: docs/training/daily-checks-dashboard/index.md
-          contents:
-            - docs/training/daily-checks-dashboard/01-one-workbook-one-tab-per-check.md
-            - docs/training/daily-checks-dashboard/02-reading-deploying-and-the-evidence.md
-        - section: "DNS, DHCP and IPAM learning path"
-          href: docs/training/dns-dhcp-ipam/index.md
-          contents:
-            - docs/training/dns-dhcp-ipam/01-read-the-naming-plane.md
-            - docs/training/dns-dhcp-ipam/02-the-active-directory-dns-departure.md
-            - docs/training/dns-dhcp-ipam/03-dhcp-encrypted-dns-and-the-edge.md
-            - docs/training/dns-dhcp-ipam/04-cloud-private-dns-and-one-address-plan.md
-            - docs/training/dns-dhcp-ipam/05-move-authority-zone-by-zone.md
-            - docs/training/dns-dhcp-ipam/06-operate-the-control-plane-with-evidence.md
-        - section: "Application Modernization learning path"
-          href: docs/training/application-modernization/index.md
-          contents:
-            - docs/training/application-modernization/01-the-contract-and-the-schema.md
-            - docs/training/application-modernization/02-moving-the-data.md
-            - docs/training/application-modernization/03-proving-the-move.md
-            - docs/training/application-modernization/04-an-agent-that-only-proposes.md
-            - docs/training/application-modernization/05-the-front-end-and-section-508.md
-            - docs/training/application-modernization/06-the-applications-identity.md
-            - docs/training/application-modernization/07-the-evidence-pack.md
-            - docs/training/application-modernization/08-shutting-down-a-retired-application.md
+            - auto: "docs/training/pki/*.md"
         - section: "Data Platform and SQL Server Identity learning path"
           href: docs/training/data-platform/index.md
           contents:
-            - docs/training/data-platform/01-the-estate-and-the-consolidation-gate.md
-            - docs/training/data-platform/02-the-authentication-audit.md
-            - docs/training/data-platform/03-arc-and-the-engines-identity.md
-            - docs/training/data-platform/04-entra-logins-and-the-parallel-run.md
-            - docs/training/data-platform/05-groups-roles-and-the-perimeter.md
-            - docs/training/data-platform/06-ntlm-and-the-spns.md
-            - docs/training/data-platform/07-the-application-chain.md
-            - docs/training/data-platform/08-ad-cs-dependencies.md
-            - docs/training/data-platform/09-closure-drift-and-evidence.md
-            - docs/training/data-platform/10-deploying-to-test-and-production.md
+            - auto: "docs/training/data-platform/*.md"
+        - section: "DNS, DHCP and IPAM learning path"
+          href: docs/training/dns-dhcp-ipam/index.md
+          contents:
+            - auto: "docs/training/dns-dhcp-ipam/*.md"
+        - section: "Global Secure Access learning path"
+          href: docs/training/global-secure-access/index.md
+          contents:
+            - auto: "docs/training/global-secure-access/*.md"
+        - section: "SD-WAN Governor learning path"
+          href: docs/training/network-sd-wan/index.md
+          contents:
+            - auto: "docs/training/network-sd-wan/*.md"
+        - section: "Azure Security Engineering learning path"
+          href: docs/training/azure-security/index.md
+          contents:
+            - auto: "docs/training/azure-security/*.md"
+        - section: "Defender XDR learning path"
+          href: docs/training/defender-xdr/index.md
+          contents:
+            - auto: "docs/training/defender-xdr/*.md"
+        - section: "Information Protection learning path"
+          href: docs/training/information-protection/index.md
+          contents:
+            - auto: "docs/training/information-protection/*.md"
+        - section: "Zero Trust Assessment learning path"
+          href: docs/training/zero-trust-assessment/index.md
+          contents:
+            - auto: "docs/training/zero-trust-assessment/*.md"
+        - section: "Provider Notices learning path"
+          href: docs/training/provider-notices/index.md
+          contents:
+            - auto: "docs/training/provider-notices/*.md"
+        - section: "Daily Checks Dashboard learning path"
+          href: docs/training/daily-checks-dashboard/index.md
+          contents:
+            - auto: "docs/training/daily-checks-dashboard/*.md"
+        - section: "Help Desk Automation learning path"
+          href: docs/training/help-desk-automation/index.md
+          contents:
+            - auto: "docs/training/help-desk-automation/*.md"
+        - section: "Application Modernization learning path"
+          href: docs/training/application-modernization/index.md
+          contents:
+            - auto: "docs/training/application-modernization/*.md"
         - section: "External learning paths"
           contents:
             - docs/training/infoblox-training.md

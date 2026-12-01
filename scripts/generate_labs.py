@@ -35,6 +35,9 @@ Git Bash; and, at the end of a lab that makes a results folder, the closing chec
 page writes that text, or the KSI explainer (docs/training/_ksi-explainer.md, an include), out by hand,
 so a copy can't start drifting again.
 
+It also runs scripts/training_paths.py: the Training page's suggested order and each learning path's
+"Watch first" box, from data/training-paths.yml.
+
     python scripts/generate_labs.py            # write the page and the guide blocks
     python scripts/generate_labs.py --check    # exit 1 if any is stale, or written by hand
 """
@@ -782,6 +785,15 @@ def main() -> int:
             if "docs/training/" in p.as_posix():
                 files[p] = module_labs(files[p], p)
     problems = hand_copies()
+    # The training paths' suggested order and Watch first boxes (scripts/training_paths.py), so this
+    # check, run whenever a training page changes, covers them too.
+    import training_paths
+    paths_files, paths_problems = training_paths.build(ROOT)
+    problems += paths_problems
+    for p, t in paths_files.items():
+        if p in files:
+            raise SystemExit(f"labs: {p.relative_to(ROOT).as_posix()} is written by both this script and training_paths.py")
+        files[p] = t
     for page, nums in setup["labs"].items():
         keys = {m.group(2) for m in SETUP.finditer(files[ROOT / page])}
         problems += [f"{page}: data/lab-setup.yml has Lab {n}, but the page has no lab-setup block for it"

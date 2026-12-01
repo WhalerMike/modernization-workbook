@@ -307,7 +307,9 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
                 "scripts/learn_coverage.py", "scripts/source_watch/learn_pages.py", "scripts/check_claims.py"):
             add("learn-coverage", p)             # any of them can add or drop a Learn citation the map tracks
         if p.startswith(("docs/project-plans/developer-workbooks/", "docs/books/b19-developer-workbook/",
-                         "docs/training/", "docs/books/guides/")) or p in ("scripts/generate_labs.py", "data/lab-setup.yml") \
+                         "docs/training/", "docs/books/guides/")) or p in (
+                "scripts/generate_labs.py", "data/lab-setup.yml", "scripts/training_paths.py",
+                "data/training-paths.yml", "docs/presentations/videos.json") \
                 or (p.startswith("examples/") and p.endswith((".ps1", ".psm1"))):   # a kit's #Requires line sets its labs' edition
             add("labs", p)
         for wb, (docs, kit) in KIT_CAPTURES.items():

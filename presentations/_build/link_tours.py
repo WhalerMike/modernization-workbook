@@ -188,28 +188,19 @@ for wb, rows in tours.items():
     print(f"{wb}: {len(rows)} tours linked")
 
 NUM = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
-# The Presentations page: one section with a table per workbook, before the HR-driven identity interview set.
+# The Presentations page: one short section that points to the generated video library
+# (docs/presentations/_video-library.md, on the Videos page), which lists every tour, before the
+# HR-driven identity interview set. The page no longer keeps its own table of tours: a second,
+# hand-kept list fell behind the library.
 pi = ROOT / "docs/presentations/index.md"
 md = pi.read_text(encoding="utf-8")
-md = re.sub(r"\n## Developer workbook chapter tours\n.*?(?=\n## )", "", md, flags=re.S)
-out = ["", "## Developer workbook chapter tours", "",
+md = re.sub(r"\n## Developer workbook chapter tours\b[^\n]*\n.*?(?=\n## )", "", md, flags=re.S)
+out = ["", "## Developer workbook chapter tours {#chapter-tours}", "",
        f"Each code chapter of [Book 19](../books/b19-developer-workbook/index.md) and of {NUM[sum(1 for k, r in tours.items() if r and k != 'adm')]} [developer workbooks](../project-plans/developer-workbooks/index.md) under Projects has a narrated tour of about ten minutes: "
        "why the chapter's code comes first, what Microsoft's own sample gives and leaves out, the code and its tests, who runs it, the two labs, the dangers and the checklist. "
-       "The slides follow the Why, What, Who and How order of the book decks; each slide's notes carry the narration, the chapter's full detail and the footnotes it rests on.", ""]
-for wb, rows in tours.items():
-    if not rows:
-        continue
-    out += [f"### {WB[wb][1]}", "", "| Chapter | Deck | Narrated | Script and captions |", "|---|---|---|---|"]
-    for nn, title, fname, rel, base, vid, mins in rows:
-        page = f"../{WB[wb][0].removeprefix('docs/')}/{fname}"
-        if mins:
-            out.append(f"| [{nn} — {title}]({page}) | [Deck]({deck(f'{rel}/{base}.pptx', '../../')}) | [Narrated]({deck(f'{rel}/{vid}.pptx', '../../')}) "
-                       f"(about {mins} min, captions) · [▶ Watch](watch.html?v={vid}) · [MP4]({REL}/{vid}.mp4) | "
-                       f"[Script]({GH}/{rel}/{base}_Narration_Script.md) · [Captions]({GH}/{rel}/{vid}.vtt) |")
-        else:
-            out.append(f"| [{nn} — {title}]({page}) | [Deck]({deck(f'{rel}/{base}.pptx', '../../')}) | Video not uploaded yet | "
-                       f"[Script]({GH}/{rel}/{base}_Narration_Script.md) |")
-    out += ["", f": {WB[wb][1]}, chapter tours {{.striped .hover}}", ""]
+       "The slides follow the Why, What, Who and How order of the book decks; each slide's notes carry the narration, the chapter's full detail and the footnotes it rests on.", "",
+       "The [video library](watch.md#developer-workbook-chapter-tours) lists every tour, workbook by workbook, with its MP4, narrated deck and script, "
+       "and each chapter's page links its own tour.", ""]
 k = md.index("\n## HR-driven identity interview set")
 md = md[:k] + "\n".join(out) + md[k:]
 write(pi, md)
