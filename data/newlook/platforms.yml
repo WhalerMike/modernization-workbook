@@ -4,8 +4,9 @@
 #
 # Each entry: platforms (in the order below), other_clouds (a section of its own for AWS, Google Cloud
 # or OCI), confidence (low = a judgment call; see InBox/platform-review.md), and one piece of
-# evidence per platform as path:line and a short quote. Not yet read by any script: Browse's
-# "Hands-on steps for" filter (InBox/platform-review.md, option 1) will read `platforms` as is.
+# evidence per platform as path:line and a short quote. scripts/build_catalog.py reads `platforms`
+# as is into each Browse card, for the "Hands-on steps for" filter (InBox/platform-review.md, option 1).
+# Every Browse card needs an entry here (scripts/tests/test_build_catalog.py).
 #
 # Platforms: Microsoft, AWS, Google Cloud, Oracle, Cisco, Infoblox, ServiceNow, SailPoint, CyberArk, GitHub, Red Hat Ansible, VMware, Vendor-neutral.
 # Microsoft covers Entra ID, Intune, Azure (with Arc), Defender, Purview, Sentinel, Microsoft 365,

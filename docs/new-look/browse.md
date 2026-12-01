@@ -50,6 +50,7 @@ hide-description: true
         <dt>Learning path</dt><dd>Not a type of its own but a sequence through the others: a short series of modules, in order, with a lab you run on a laptop and one you can repeat in a test tenant.</dd>
         <dt>Tier</dt><dd><em>Foundational</em>: where everyone starts. <em>Recommended</em>: a topic's main line, its implementation guide and learning path. <em>Reference</em>: the books. <em>Specialized</em>: developer workbooks, product-specific guides, briefings and working aids.</dd>
         <dt>Includes</dt><dd>What comes with a resource: a learning path, hands-on labs, narrated video, or a code kit to download.</dd>
+        <dt>Hands-on steps for</dt><dd>The clouds and products a resource gives steps, configuration, code or a product-specific design for. A product it only mentions or compares doesn't count, so a cross-cloud book can still appear under one product because of one script. <em>Vendor-neutral</em>: no product-specific steps at all.</dd>
       </dl>
     </details>
     <div class="nl-summary">

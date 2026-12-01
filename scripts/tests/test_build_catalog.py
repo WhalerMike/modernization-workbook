@@ -174,6 +174,8 @@ class CatalogFromFixtures(unittest.TestCase):
             self.assertIn(i["tier"], facets["tier"])
             for x in i["includes"]:
                 self.assertIn(x, facets["includes"])
+            for x in i["platforms"]:
+                self.assertIn(x, facets["platform"])
             self.assertIn(i["level"], facets["level"])
             self.assertIn(i["status"], facets["status"])
             for r in i["roles"]:
@@ -189,6 +191,22 @@ class CatalogFromFixtures(unittest.TestCase):
 
 
 class CommittedCatalog(unittest.TestCase):
+    def test_every_card_has_its_reviewed_platforms(self) -> None:
+        """Browse's "Hands-on steps for": every card has an entry in data/newlook/platforms.yml,
+        every entry is a card, and the values are the filter's, with Vendor-neutral on its own."""
+        cat = json.loads((REPO / bc.OUTPUT).read_text(encoding="utf-8"))
+        reviewed = yaml.safe_load((REPO / bc.PLATFORMS_FILE).read_text(encoding="utf-8"))["resources"]
+        cards = {i["id"]: i for i in cat["items"] if i["card"]}
+        self.assertEqual(sorted(cards), sorted(reviewed), "a Browse card has no platform review, or a review has no card")
+        self.assertEqual(cat["facets"]["platform"], bc.PLATFORMS)
+        for cid, r in reviewed.items():
+            ps = r["platforms"]
+            self.assertTrue(ps, cid)
+            self.assertEqual(ps, [p for p in bc.PLATFORMS if p in ps], cid)
+            self.assertTrue(ps == ["Vendor-neutral"] or "Vendor-neutral" not in ps, cid)
+            self.assertEqual(sorted(r["evidence"]), sorted(ps), cid)
+            self.assertEqual(cards[cid]["platforms"], ps, cid)
+
     def test_topics_are_the_home_pages_hubs_in_its_order(self) -> None:
         """Browse's topics are the home page's topic hubs, in the home page's order, with
         "The whole program" first; every hub is there, and nothing else."""
