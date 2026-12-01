@@ -14,6 +14,7 @@
   var GROUPS = [
     { key: "topic", label: "Topic", field: "topics", grouped: true },
     { key: "role", label: "Role", field: "roles" },
+    { key: "platform", label: "Hands-on steps for", field: "platforms" },
     { key: "tier", label: "Tier" },
     { key: "type", label: "Type" },
     { key: "includes", label: "Includes", field: "includes" },
@@ -86,6 +87,11 @@
     if (tags.children.length) li.appendChild(tags);
     var extra = (item.includes || []).filter(function (x) { return !(x === "Learning path" && item.type === "Learning path"); });
     if (extra.length) li.appendChild(el("p", { "class": "nl-card-includes" }, "Includes: " + extra.map(function (x) { return x.toLowerCase(); }).join(" · ")));
+    var plats = item.platforms || [];
+    if (plats.length) {
+      li.appendChild(el("p", { "class": "nl-card-includes nl-card-platforms" },
+        plats[0] === "Vendor-neutral" ? "No product-specific steps" : "Hands-on steps for: " + plats.join(" · ")));
+    }
     return li;
   }
 

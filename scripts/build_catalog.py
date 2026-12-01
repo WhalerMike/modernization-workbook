@@ -69,6 +69,11 @@ OVERRIDES = Path("data/catalog-overrides.yml")
 TOPIC_HUBS = Path("data/topics.yml")
 TOPIC_ORDER = Path("data/newlook/topic-order.yml")
 TOPIC_MEMBERS = Path("assets/topic-members.json")
+# The platforms each Browse card gives hands-on steps for, reviewed page by page
+# (InBox/platform-review.md). Browse's "Hands-on steps for" filter.
+PLATFORMS_FILE = Path("data/newlook/platforms.yml")
+PLATFORMS = ["Microsoft", "AWS", "Google Cloud", "Oracle", "Cisco", "Infoblox", "ServiceNow", "SailPoint",
+             "CyberArk", "GitHub", "Red Hat Ansible", "VMware", "Vendor-neutral"]
 NO_TOPIC = "The whole program"
 
 TYPES = ["Learning path", "Implementation guide", "Developer workbook", "Book", "Companion guide", "Lab set", "Video series"]
@@ -228,6 +233,9 @@ class Builder:
         self.topic_groups = self._topic_groups()
         members = root / TOPIC_MEMBERS
         self.members = json.loads(members.read_text(encoding="utf-8")) if members.exists() else {}
+        pf = root / PLATFORMS_FILE
+        reviewed = (yaml.safe_load(pf.read_text(encoding="utf-8")) or {}).get("resources", {}) if pf.exists() else {}
+        self.platforms = {k: (v or {}).get("platforms", []) for k, v in (reviewed or {}).items()}
 
     # --- helpers
 
@@ -516,6 +524,7 @@ class Builder:
             }
             it["card"] = it["type"] not in ("Lab set", "Video series")
             it["includes"] = [k for k in INCLUDES if has[k]] if it["card"] else []
+            it["platforms"] = list(self.platforms.get(it["id"], [])) if it["card"] else []
             fix = self.item_fix.get(it["id"], {}) or {}
             if it["id"] in foundational:
                 tier = "Foundational"
@@ -587,6 +596,7 @@ class Builder:
             "facets": {
                 "type": RESOURCE_TYPES,
                 "includes": INCLUDES,
+                "platform": PLATFORMS,
                 "tier": TIERS,
                 "role": self.role_names,
                 "topic": [t for g in self.topic_groups for t in g["topics"]],
