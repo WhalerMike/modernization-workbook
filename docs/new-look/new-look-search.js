@@ -13,6 +13,18 @@
   var bookSel = document.getElementById("nl-s-book");
   var audSel = document.getElementById("nl-s-aud");
   var count = document.getElementById("nl-s-count");
+  // Phase 4: after a search, one link to the page-feedback form with the words searched for.
+  // Nothing is sent unless the reader opens the form and submits it.
+  var feedback = document.getElementById("nl-s-feedback");
+  var feedbackLink = document.getElementById("nl-s-feedback-link");
+  function showFeedback(q) {
+    if (!feedback || !feedbackLink) return;
+    feedback.hidden = !q;
+    if (!q) return;
+    var p = new URLSearchParams({ template: "page-feedback.yml", title: "Page feedback: search for " + q,
+      page: location.href, search: q });
+    feedbackLink.href = "https://github.com/WhalerMike/modernization-workbook/issues/new?" + p.toString();
+  }
   var list = document.getElementById("nl-s-results");
   var moreWrap = document.getElementById("nl-s-more-wrap");
   var more = document.getElementById("nl-s-more");
@@ -88,6 +100,7 @@
     if (!pagefind) return;
     list.textContent = "";
     shown = 0;
+    showFeedback(state.q);
     if (!state.q) {
       drawTabs({});
       count.textContent = "Type a word or phrase to search every page.";

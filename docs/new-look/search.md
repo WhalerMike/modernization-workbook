@@ -31,6 +31,7 @@ hide-description: true
     </div>
   </div>
   <p class="nl-count" id="nl-s-count" role="status" aria-live="polite"></p>
+  <p class="nl-feedback" id="nl-s-feedback" hidden><a id="nl-s-feedback-link" href="https://github.com/WhalerMike/modernization-workbook/issues/new?template=page-feedback.yml">Didn't find what you needed? Tell us what you searched for</a> <span class="nl-feedback-note">(a public issue form on GitHub, sent only if you submit it)</span></p>
   <ol class="nl-s-results" id="nl-s-results"></ol>
   <p class="nl-more" id="nl-s-more-wrap" hidden><button type="button" class="btn btn-outline-secondary" id="nl-s-more">Show more results</button></p>
   <p class="nl-stats">Looking for a learning path or a guide rather than a page? <a href="browse.html">Browse the catalog</a>.</p>

@@ -51,6 +51,7 @@ import posixpath
 import re
 import shutil
 import sys
+import urllib.parse
 from pathlib import Path
 
 import yaml
@@ -69,6 +70,10 @@ START_KIT_ROUTES = Path("examples/start-kit/config/finding-routes.json")
 START_KIT_RULES = Path("examples/start-kit/powershell/FMPResultAssessment/FMPResultAssessment.psm1")
 ZTA_FAMILIES = Path("examples/zta-results/config/finding-families.json")
 REPO_BLOB = "https://github.com/WhalerMike/modernization-workbook/blob/main/"
+# Phase 4 of the site feedback: every page asks for feedback through a GitHub issue form
+# (.github/ISSUE_TEMPLATE/page-feedback.yml). The site collects nothing else.
+SITE = "https://whalermike.github.io/modernization-workbook/"
+FEEDBACK_FORM = "https://github.com/WhalerMike/modernization-workbook/issues/new"
 ADDRESSES = Path("data/site-addresses.txt")
 # The home page's generated parts (docs/new-look/index.md includes them): the topic
 # hubs by group, "Start with these" (_start.md), the roles, the featured learning paths, the catalog counts with the
@@ -493,7 +498,7 @@ class Site:
         return {
             "label": label,
             "top": "".join(x for x in top if x),
-            "bottom": self.related(p),
+            "bottom": self.related(p) + feedback_link(p),
             "gcc_anchor": gcc[0][2] if gcc and not has_alias else None,
             "tabs": tabs,
             # The one status label readers see (scripts/page_status.py), shown by
@@ -583,6 +588,29 @@ class Site:
         index += ["", ": Reading plans by role {.striped .hover}", ""]
         pages["index.md"] = "\n".join(index)
         return pages
+
+
+def page_url(p: str) -> str:
+    """The published address of a page source (the home page is the site root)."""
+    return SITE if p == "docs/new-look/index.md" else SITE + html_of(p)
+
+
+def feedback_url(page: str = "", search: str = "") -> str:
+    """The page-feedback issue form, pre-filled with the page's address or a search's words."""
+    title = f"Page feedback: search for {search}" if search else "Page feedback: " + (page.removeprefix(SITE) or "home page")
+    q = {"template": "page-feedback.yml", "title": title}
+    if page:
+        q["page"] = page
+    if search:
+        q["search"] = search
+    return FEEDBACK_FORM + "?" + urllib.parse.urlencode(q)
+
+
+def feedback_link(p: str) -> str:
+    """The line at the foot of every page: one link to the page-feedback form, nothing tracked."""
+    return ('<p class="nl-feedback"><a href="' + esc(feedback_url(page_url(p))) + '">Was this page useful? '
+            'Tell us on GitHub</a> <span class="nl-feedback-note">(a public issue form; the site collects '
+            'nothing else)</span></p>')
 
 
 def anchors(text: str) -> set[str]:
