@@ -1,7 +1,7 @@
 ---
 title: "Create a gMSA and Its Host Group: The Short Version"
 subtitle: "A new group managed service account for a new application, in a few pages"
-description: "The short version of creating a group managed service account (gMSA) for a new application under the workbook's managed service account standard: the one-time forest checks, the request, the hosts' retriever group, the gMSA, installing and testing it on each host, running the service as it, adding a host later and backing it out. Every value comes from the standard; Word download included."
+description: "The short version of creating a group managed service account (gMSA) for a new application under the workbook's managed service account standard: the one-time forest checks, the request, the hosts' retriever group, the gMSA, installing and testing it on each host, running the service as it (with a SQL Server example and its SPN), why no CyberArk certificate is needed, adding a host later and backing it out. Every value comes from the standard; Word download included."
 doc-type: workbook-guide
 audience: [Technical, Customer]
 family: guides
@@ -13,7 +13,7 @@ lifecycle_review: 2027-06-01
 
 # Create a gMSA and Its Host Group: The Short Version {.unnumbered}
 
-A group managed service account (gMSA) is a service account whose password Active Directory sets and rotates by itself. Only the computers you name can retrieve that password, and you name them through one group. This page is the short path for a **new** application: one group of hosts, one gMSA, the service running as it. Every value on it comes from [the managed service account standard](msa-request-pack.md#msa-standard) and its [table of settings](msa-request-pack.md#msa-standard-settings), which govern; where this page and the standard differ, the standard is right.
+A group managed service account (gMSA) is a service account whose password Active Directory sets and rotates by itself. Only the computers you name can retrieve that password, and you name them through one group. This page is the short path for a **new** application: one group of hosts, one gMSA, the service running as it, with no certificate or vault entry from CyberArk. Every value on it comes from [the managed service account standard](msa-request-pack.md#msa-standard) and its [table of settings](msa-request-pack.md#msa-standard-settings), which govern; where this page and the standard differ, the standard is right.
 
 Moving an **existing** user account to a gMSA has more steps (its SPNs, its delegation, a 30-day parallel run and disabling the old account): use [the service account guide, Migration A](service-account-migration.md#migration-a). For the same path with labs, see [Module 15: Your first gMSA](../../training/non-person-identity/15-your-first-gmsa.md).
 
@@ -142,6 +142,16 @@ sc.exe qmanagedaccount TimesheetSvc
 
 The logon rights come from Group Policy on the hosts' OU, never by hand on one host: *Log on as a service* for a service or an IIS application pool, *Log on as a batch job* for a scheduled task, and *Deny log on locally* and *Deny log on through Remote Desktop Services* for every managed service account.
 
+## No CyberArk certificate is needed
+
+Creating and running a gMSA needs no certificate from CyberArk, and nothing else from CyberArk either ([the service accounts guide](service-account-migration.md#credentials)):
+
+- **There's no secret to vault.** A gMSA's password is generated and rotated by Active Directory, and only the hosts in its group can retrieve it; no person ever knows it. CyberArk's vault exists for passwords a person could otherwise know, so a gMSA is never onboarded in CyberArk. If CyberArk's discovery scan lists the gMSA as the account a service runs as, leave it out ([CyberArk across the migration](service-account-migration.md#cyberark)).
+- **Kerberos needs no certificate.** An SPN is a name, not a credential: a SQL Server that runs as a gMSA needs its SPN on the gMSA and nothing else for Kerberos.
+- **A TLS certificate is a separate request.** If SQL Server or an IIS site also encrypts its connections, its server certificate comes from CyberArk Certificate Manager through its own request, as for any server, whatever account the service runs as. The gMSA then only gets read access to that certificate's private key ([Book 06, Chapter 22](../b06-data-platform/22-where-sql-server-touches-adcs.md#certificates-and-the-clm-platform)).
+
+CyberArk has a part only when a gMSA **replaces** a vaulted account (Migration A): that account comes off its vault usages at the switch, and its vault entry goes when it's deleted ([CyberArk hand-offs](msa-request-pack.md#msa-standard-cyberark)). A new application has no such account.
+
 ## Later: add or remove a host
 
 A new host is a change request, approved in SailPoint like the first one. The pipeline adds the host's computer account to the group; then the host restarts, installs and tests the gMSA as in Step 4.
@@ -179,6 +189,7 @@ Keep the KDS root key, the OUs and `DL-gMSA-Creators`: they're the forest's one-
 | An SPN gMSA (SQL Server): only the requested SPNs, registered with `setspn -S`; connections report `KERBEROS` | Step 2, Step 5 |
 | `Test-ADServiceAccount` returns `True` on every host | Step 4 |
 | The service runs as `<DOMAIN>\gmsa-<app>$` with a blank password, and its logon rights come from Group Policy | Step 5 |
+| Nothing was requested from CyberArk for the gMSA: no vault entry, no certificate | No CyberArk certificate is needed |
 
 : What done looks like {.striped .hover}
 
