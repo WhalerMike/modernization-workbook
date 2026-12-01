@@ -255,9 +255,15 @@ class NonSiteTasks(unittest.TestCase):
 
     def test_authorities_spine(self):
         for path in ("data/federal-compliance-compliance-spine.yml", "scripts/render_authorities_table.py",
-                     "docs/compliance/Vol_I_Book_07_Network_Enforcement_Substrate.md"):
+                     "docs/compliance/Vol_I_Book_07_Network_Enforcement_Substrate.md",
+                     "docs/books/b14-compliance/appendix-a-control-crosswalk.md",
+                     "examples/zta-results/config/requirements.json",
+                     "examples/non-person-identity/config/requirements-ch11.json",
+                     "examples/hr-lifecycle/deploy/evidence.py"):
             self.assertIn("authorities", cc.non_site_tasks(mods(path)), path)
         self.assertNotIn("authorities", cc.non_site_tasks(mods("docs/books/b02-identity/index.md")))
+        self.assertNotIn("authorities", cc.non_site_tasks(mods("examples/zta-results/config/finding-families.json")))
+        self.assertIn("unit-tests", cc.non_site_tasks(mods("scripts/render_authorities_table.py")))
 
     def test_unit_tests_run_when_the_checker_changes(self):
         self.assertIn("unit-tests", cc.non_site_tasks(mods("scripts/check_changed.py")))
