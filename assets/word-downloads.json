@@ -1798,6 +1798,9 @@
  "docs/books/guides/global-secure-access-implementation.md": {
   "page": "global-secure-access-implementation.docx"
  },
+ "docs/books/guides/gmsa-quick-create.md": {
+  "page": "gmsa-quick-create.docx"
+ },
  "docs/books/guides/hcm-entra-implementation.md": {
   "page": "hcm-entra-implementation.docx"
  },
