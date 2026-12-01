@@ -12,8 +12,8 @@ it against its sources in its front matter:
 A page is due when that date is more than MAX_AGE_DAYS (90) days old, or when
 it has no `last-reviewed` at all. The weekly source watch lists due pages in
 its issue, every week, until each is reviewed and its date updated. The
-status banner (assets/research-banner.lua) says the same thing on the page
-itself when the site renders.
+status label (scripts/page_status.py, shown by assets/research-banner.lua)
+says the same thing on a reviewed page when the site renders.
 
 Other published pages (`docs/**/*.md`, not under a folder or file starting
 with `_`, and not the status-labeled pages) may carry a lifecycle review date:

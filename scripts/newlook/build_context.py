@@ -19,6 +19,9 @@ links, docs/presentations/videos.json, docs/training/labs.md, the catalog
     8. Overview / Build / Train / Labs / Watch / Reference cards on book landing
        pages and guides;
     9. portal-or-code tabs where data/newlook/tabs.yml supplies the portal side.
+  It also carries the page's status label (scripts/page_status.py), which
+  assets/research-banner.lua shows above the title and, when the reader should
+  take care, in a callout at the top of the page.
 - docs/new-look/gcc-availability.md: every page's GCC availability section.
 - The home page's parts (docs/new-look/index.md includes them): _topics.md, the topic
   hubs by group (data/topics.yml and the Topics menu in _quarto.yml); _roles.md, the
@@ -49,6 +52,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import build_catalog  # noqa: E402
+import page_status  # noqa: E402
 
 ROOT = Path(os.environ.get("QUARTO_PROJECT_DIR") or Path(__file__).resolve().parents[2])
 CONTEXT = Path("_newlook/context")
@@ -132,6 +136,7 @@ class Site:
         self.books = {int(m.group(1)): p for p in self.pages
                       if (m := re.fullmatch(r"docs/books/b(\d\d)-[^/]+/index\.md", p))}
         self.editions = self._editions()
+        self.statuses = page_status.Statuses(root)
 
     # ------------------------------------------------------------ inputs
 
@@ -455,6 +460,9 @@ class Site:
             "bottom": self.related(p),
             "gcc_anchor": gcc[0][2] if gcc and not has_alias else None,
             "tabs": tabs,
+            # The one status label readers see (scripts/page_status.py), shown by
+            # assets/research-banner.lua.
+            "status": self.statuses.of(p),
         }
 
     # ------------------------------------------------------------ generated pages
