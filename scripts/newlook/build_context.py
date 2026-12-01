@@ -31,7 +31,10 @@ links, docs/presentations/videos.json, docs/training/labs.md, the catalog
   headline and pitch (index.qmd), so the two homes say the same thing.
 - docs/new-look/plans/*.md: reading plans by role (data/newlook/reading-plans.yml).
 - docs/new-look/tasks.md: ways in by intent and six common tasks, each a sequence of
-  existing pages (data/newlook/tasks.yml).
+  existing pages (data/newlook/tasks.yml). A page in a task's sequence gets a "Next in
+  this task" row in its Related block.
+- docs/new-look/findings.md: where each assessment finding gets fixed, from the Start Kit's
+  routes and the Zero Trust Assessment kit's finding families.
   Those pages are committed; `--check` fails if they're out of date.
 
     python scripts/newlook/build_context.py           # write both
@@ -61,6 +64,11 @@ CONTEXT = Path("_newlook/context")
 GCC_PAGE = Path("docs/new-look/gcc-availability.md")
 PLANS_DIR = Path("docs/new-look/plans")
 TASKS_PAGE = Path("docs/new-look/tasks.md")
+FINDINGS_PAGE = Path("docs/new-look/findings.md")
+START_KIT_ROUTES = Path("examples/start-kit/config/finding-routes.json")
+START_KIT_RULES = Path("examples/start-kit/powershell/FMPResultAssessment/FMPResultAssessment.psm1")
+ZTA_FAMILIES = Path("examples/zta-results/config/finding-families.json")
+REPO_BLOB = "https://github.com/WhalerMike/modernization-workbook/blob/main/"
 ADDRESSES = Path("data/site-addresses.txt")
 # The home page's generated parts (docs/new-look/index.md includes them): the topic
 # hubs by group, "Start with these" (_start.md), the roles, the featured learning paths, the catalog counts with the
@@ -405,38 +413,59 @@ class Site:
             return ""
         return '<section class="nl-hub" aria-label="Find your way in">' + "".join(parts) + "</section>"
 
+    def task_next(self, p: str) -> list[tuple[str, str, str]]:
+        """("Next in this task", "<task>: <next page>", target) for each Common tasks sequence p is in."""
+        if not hasattr(self, "_task_seqs"):
+            self._task_seqs = task_sequences(self)
+        rows = []
+        for title, seq in self._task_seqs:
+            pages = [t.split("#")[0] for t, _ in seq]
+            for i, page in enumerate(pages):
+                if page != p:
+                    continue
+                later = [k for k in range(i + 1, len(seq)) if pages[k] != p]
+                if later:
+                    target, text = seq[later[0]]
+                    rows.append(("Next in this task", f"{title}: {text}", target))
+                break
+        return rows
+
     def related(self, p: str) -> str:
         label = self.label(p)
-        if label not in ("Chapter", "Workbook chapter", "Module", "Appendix", "Implementation guide", "Guide"):
+        task_rows = self.task_next(p)
+        # Pages of these kinds get the full block; any other page in a Common task gets only its task row.
+        full = label in ("Chapter", "Workbook chapter", "Module", "Appendix", "Implementation guide", "Guide")
+        if not full and not task_rows:
             return ""
-        rows: list[tuple[str, str, str]] = []
-        sib = self.siblings(p)
-        if p in sib and sib.index(p) + 1 < len(sib):
-            nxt = sib[sib.index(p) + 1]
-            rows.append(("Next" if label != "Module" else "Next module", self.title(nxt), nxt))
-        lab = self.labs.get(p, {})
-        for q in lab.get("pages", []):
-            kind = "Training module" if q.startswith("docs/training/") else "Workbook chapter"
-            rows.append((kind, self.title(q) if q in self.meta else Path(q).stem, q))
-        for text, target in lab.get("labs", [])[:2]:
-            page = target.split("#")[0]
-            rows.append(("Lab", f"{text}: {self.title(page)}" if page in self.meta else text, target))
-        for v in self.videos.get(p, [])[:2]:
-            rows.append(("Video", v["title"], f"docs/presentations/watch.md?v={v['id']}"))
-        m = re.search(r"\]\(([^)]*guides/[\w-]+\.md#(?:step|gate)-[^)\s]+)\)", self.body.get(p, ""))
-        if m and not p.startswith("docs/books/guides/"):
-            target = posixpath.normpath(posixpath.join(posixpath.dirname(p), m.group(1)))
-            g = target.split("#")[0]
-            step = re.search(r"#(step|gate)-(\d+)", target)
-            rows.append(("Guide step", f"{self.title(g)}, {step.group(1).title()} {step.group(2)}" if step else self.title(g), target))
-        if label in ("Implementation guide", "Guide"):
-            for x in self.family_items(p):
-                if x["type"] in ("Developer workbook", "Learning path", "Lab set"):
-                    rows.append((x["type"], re.sub(r"^Learning path:\s*", "", x["title"]), x["id"]))
-        for c in self.learn_cards(p, limit=2):
-            rows.append((f"Microsoft Learn {c['kind'].lower()}", c["title"], c["url"]))
-        for extra in (self.data.get("related", {}).get("pages") or {}).get(p, []):
-            rows.append((extra.get("kind", "See also"), extra["title"], extra["href"]))
+        rows: list[tuple[str, str, str]] = list(task_rows)
+        if full:
+            sib = self.siblings(p)
+            if p in sib and sib.index(p) + 1 < len(sib):
+                nxt = sib[sib.index(p) + 1]
+                rows.append(("Next" if label != "Module" else "Next module", self.title(nxt), nxt))
+            lab = self.labs.get(p, {})
+            for q in lab.get("pages", []):
+                kind = "Training module" if q.startswith("docs/training/") else "Workbook chapter"
+                rows.append((kind, self.title(q) if q in self.meta else Path(q).stem, q))
+            for text, target in lab.get("labs", [])[:2]:
+                page = target.split("#")[0]
+                rows.append(("Lab", f"{text}: {self.title(page)}" if page in self.meta else text, target))
+            for v in self.videos.get(p, [])[:2]:
+                rows.append(("Video", v["title"], f"docs/presentations/watch.md?v={v['id']}"))
+            m = re.search(r"\]\(([^)]*guides/[\w-]+\.md#(?:step|gate)-[^)\s]+)\)", self.body.get(p, ""))
+            if m and not p.startswith("docs/books/guides/"):
+                target = posixpath.normpath(posixpath.join(posixpath.dirname(p), m.group(1)))
+                g = target.split("#")[0]
+                step = re.search(r"#(step|gate)-(\d+)", target)
+                rows.append(("Guide step", f"{self.title(g)}, {step.group(1).title()} {step.group(2)}" if step else self.title(g), target))
+            if label in ("Implementation guide", "Guide"):
+                for x in self.family_items(p):
+                    if x["type"] in ("Developer workbook", "Learning path", "Lab set"):
+                        rows.append((x["type"], re.sub(r"^Learning path:\s*", "", x["title"]), x["id"]))
+            for c in self.learn_cards(p, limit=2):
+                rows.append((f"Microsoft Learn {c['kind'].lower()}", c["title"], c["url"]))
+            for extra in (self.data.get("related", {}).get("pages") or {}).get(p, []):
+                rows.append((extra.get("kind", "See also"), extra["title"], extra["href"]))
         if not rows:
             return ""
         seen, lis = set(), []
@@ -565,6 +594,112 @@ def anchors(text: str) -> set[str]:
     return ids
 
 
+def page_label(site: "Site", target: str) -> str:
+    """A page's title, with "Book NN, " in front of a book chapter's."""
+    path = site.root / target
+    meta = site.meta.get(target) or build_catalog.read(path)[0]
+    label = str(meta.get("title") or target)
+    book = re.match(r"docs/books/b(\d\d)-[^/]+/(?:\d\d|r\d\d)-", target)
+    return f"Book {book.group(1)}, {label}" if book else label
+
+
+def section_title(text: str, anchor: str) -> str:
+    """The heading a #anchor names in a page source, without its attributes and code marks."""
+    for _level, title, attrs in HEADING.findall(text):
+        ids = re.findall(r"#([\w.-]+)", attrs or "")
+        if anchor in ids or (not ids and auto_id(title) == anchor):
+            return re.sub(r"[`*]", "", title).strip()
+    return ""
+
+
+def task_sequences(site: "Site") -> list[tuple[str, list[tuple[str, str]]]]:
+    """Each Common task's pages in order: (task title, [(source path#anchor, link text)]). In-page,
+    download and query links are left out: they aren't pages a reader moves on to."""
+    out = []
+    for t in (site.data.get("tasks") or {}).get("tasks") or []:
+        seq = []
+        for step in t["steps"]:
+            for e in step["links"]:
+                link = e["link"]
+                if link.startswith(("#", "downloads/")) or "?" in link or link.startswith("docs/new-look/index.md"):
+                    continue
+                page = link.split("#")[0]
+                if not (site.root / page).is_file():
+                    continue
+                seq.append((link, e.get("label") or page_label(site, page)))
+        out.append((t["title"], seq))
+    return out
+
+
+def findings_page(site: "Site") -> str:
+    """docs/new-look/findings.md: each assessment kit's findings, routed to the page that fixes them."""
+    page = FINDINGS_PAGE.as_posix()
+    routes = json.loads((site.root / START_KIT_ROUTES).read_text(encoding="utf-8"))["routes"]
+    families = json.loads((site.root / ZTA_FAMILIES).read_text(encoding="utf-8"))["families"]
+    psm1 = (site.root / START_KIT_RULES).read_text(encoding="utf-8")
+    table = psm1.split("$script:FMPAssessmentRules = [ordered]@{", 1)[1].split("\n}", 1)[0]
+    rules = {m.group(1): (m.group(2), m.group(3)) for m in re.finditer(
+        r"^\s*'([A-Z-]+)'\s*=\s*@\{\s*Severity\s*=\s*'(\w+)';.*?Title\s*=\s*'((?:[^']|'')*)'", table, re.M)}
+    missing = sorted(set(routes) ^ set(rules))
+    if missing:
+        raise SystemExit(f"{page}: Start Kit rules and routes differ: {', '.join(missing)}")
+
+    def cell(text: str) -> str:
+        return str(text).replace("|", "/").replace("''", "'")
+
+    def fixed_in(link: str) -> str:
+        target, _, anchor = link.partition("#")
+        path = site.root / target
+        if not path.is_file():
+            raise SystemExit(f"{page}: no page {target}")
+        text = path.read_text(encoding="utf-8")
+        if anchor and anchor not in anchors(text):
+            raise SystemExit(f"{page}: {target} has no #{anchor}")
+        where = section_title(text, anchor) if anchor else ""
+        if target.startswith("examples/"):
+            name = "The kit's README" if target.endswith("README.md") else target
+            return f"[{name}{', ' + where if where else ''}]({REPO_BLOB}{link})"
+        name = page_label(site, target)
+        return f"[{name}{', ' + where if where else ''}]({href(page, link, ext='.md')})"
+
+    lines = ["---", 'title: "From findings to action"',
+             'subtitle: "Where each assessment finding gets fixed, who owns it, and what shows it is ready to close"',
+             'description: "The routes the workbook\'s assessment kits give their findings: for each Start Kit rule and each '
+             'Zero Trust Assessment finding family, the page that remediates it, the owner, and the evidence that shows a '
+             'finding is ready for closure."',
+             "doc-type: section-landing", "css: new-look.css", "body-classes: fmw-new-look", "hide-description: true",
+             "---", GENERATED, "",
+             "An assessment says what is wrong; this page says where each finding gets fixed. Two of the workbook's kits "
+             "route every finding they raise to the page that remediates it, the owner, and the evidence that shows the "
+             "finding is ready for closure. The kits print the same routes in their own reports. A route says where the "
+             "work lives, not that a page closes anything: the owner and the assessor decide closure. "
+             "This is a step in the [Common task](tasks.md#ad-readiness) for assessing Active Directory retirement "
+             "readiness.", "",
+             "## The Start Kit: Active Directory retirement readiness {#start-kit}", "",
+             f"The [Start Kit]({REPO_BLOB}examples/start-kit/README.md)'s result assessment raises {len(routes)} rules. "
+             "Its `ResultFindings.csv` and `ResultAssessment.md` carry each route (`config/finding-routes.json`). "
+             "*Nearest page* marks a rule no page gives exact steps for; the route's note says why.", "",
+             "| Rule | Severity | What it finds | Fixed in | Owner | Ready for closure when |",
+             "|---|---|---|---|---|---|"]
+    for rule, r in routes.items():
+        sev, title = rules[rule]
+        near = " *(nearest page)*" if r.get("confidence") == "low" else ""
+        lines.append(f"| `{rule}` | {sev} | {cell(title)} | {fixed_in(r['page'])}{near} | {cell(r['owner'])} | "
+                     f"{cell(r['ready'])} |")
+    lines += ["", ": The Start Kit's rules and where each is fixed {.striped .hover .fmw-dense}", "",
+              "## The Zero Trust Assessment: finding families {#zero-trust}", "",
+              f"The [Zero Trust Assessment results kit]({REPO_BLOB}examples/zta-results/README.md) routes each of "
+              f"Microsoft's Zero Trust Assessment tests to one of {len(families)} finding families "
+              "(`config/finding-families.json`), and its closure register carries the route. A test that matches "
+              "no family goes to the program lead to assign.", "",
+              "| Family | Fixed in | Owner | Ready for closure when |", "|---|---|---|---|"]
+    for f in families.values():
+        lines.append(f"| {cell(f['title'])} | {fixed_in(f['page'])} | {cell(f.get('owner', ''))} | "
+                     f"{cell(f.get('ready', ''))} |")
+    lines += ["", ": Zero Trust Assessment finding families and where each is fixed {.striped .hover .fmw-dense}"]
+    return "\n".join(lines)
+
+
 def tasks_page(site: "Site") -> str:
     """docs/new-look/tasks.md: the ways in by intent, then the common tasks (data/newlook/tasks.yml)."""
     data = site.data.get("tasks") or {}
@@ -589,9 +724,12 @@ def tasks_page(site: "Site") -> str:
         m = re.match(r"([^#?]*)(\?[^#]*)?(?:#(.*))?$", link)
         target, anchor = m.group(1), m.group(3)
         path = site.root / target
-        if not path.is_file():
+        if target == FINDINGS_PAGE.as_posix():
+            text = findings_page(site)   # generated here, so it may not be on disk yet
+        elif not path.is_file():
             raise SystemExit(f"data/newlook/tasks.yml: no page {target}")
-        text = path.read_text(encoding="utf-8")
+        else:
+            text = path.read_text(encoding="utf-8")
         if anchor and anchor not in anchors(text):
             raise SystemExit(f"data/newlook/tasks.yml: {target} has no #{anchor}")
         if not label:
@@ -854,7 +992,8 @@ def home_more(site: "Site") -> str:
     if missing:
         raise SystemExit(f"index.qmd has no button {missing}: update INTRO_BUTTONS")
     links = [f'<a href="{_from(p)}">{t}</a>' for t, p in (
-        ("Common tasks", "docs/new-look/tasks.md"), ("Reading plans", "docs/new-look/plans/index.md"),
+        ("Common tasks", "docs/new-look/tasks.md"), ("From findings to action", "docs/new-look/findings.md"),
+        ("Reading plans", "docs/new-look/plans/index.md"),
         ("Full-text search", "docs/new-look/search.md"),
         ("GCC availability", "docs/new-look/gcc-availability.md"), ("Workbook Map", "workbook-map.qmd"),
         ("Downloads", "docs/downloads.md"))]
@@ -914,6 +1053,8 @@ def generated(site: Site) -> dict[Path, str]:
         out[PLANS_DIR / name] = text + "\n"
     if site.data.get("tasks"):
         out[TASKS_PAGE] = tasks_page(site) + "\n"
+    if (site.root / START_KIT_ROUTES).exists() and (site.root / ZTA_FAMILIES).exists():
+        out[FINDINGS_PAGE] = findings_page(site) + "\n"
     return out
 
 
