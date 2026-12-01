@@ -34,4 +34,4 @@ Retirement: 1 DeleteCandidate, 1 EnabledInAd, 1 SignInSinceDisable, 1 Wait; noth
   NPI-STD-27  gmsa-legacy$
   NPI-STD-28  gmsa-batch$
   NPI-STD-29  gmsa-report$
-Manifest SHA-256: 39aae5247108f57fd6aba9bdc56491b63a29370fc94dcf45aa5ada6da1dd53f2
+Manifest SHA-256: 90e32aff3c36d351c3fa0c2afcdad08b53825743e088db588059d6cb6ffbb5da
