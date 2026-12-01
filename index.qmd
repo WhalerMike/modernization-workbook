@@ -247,7 +247,7 @@ format:
 <section class="mw-hero">
   <p class="hero-eyebrow">Identity · Devices · Data · Certificates · DNS · Network</p>
   <h1>Every modernization is a <em>governance</em> modernization.</h1>
-  <p class="hero-sub">The Federal Modernization Workbook is a set of topic books for moving a federal IT estate from Active Directory, Group Policy and on-premises infrastructure to cloud identity and governed hybrid operations. Each book opens with one question, answers it in four parts, and footnotes every external claim to a primary source.</p>
+  <p class="hero-sub">The Federal Modernization Workbook is a set of topic books for modernizing a federal IT estate as one governed system: its identities, devices, networks, applications and data, across every cloud provider and what stays on premises. It works toward Zero Trust and a secure access edge (SASE), ties every step to federal requirements, and keeps the evidence an authorizing official needs. Where the estate starts from Active Directory and Microsoft 365, it shows the move step by step. Each book opens with one question, answers it in four parts, and footnotes every external claim to a primary source.</p>
   <div class="hero-actions">
     <a class="btn-primary" href="docs/start-here.html">Start here: 7-minute briefing</a>
     <a class="btn-ghost" href="#books">Browse the books</a>

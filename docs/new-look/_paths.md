@@ -24,6 +24,6 @@
       <ul class="nl-card-meta" aria-label="Details"><li>4 modules</li><li>3 hr reading</li><li>46 min of video</li></ul>
     </li>
   </ul>
-  <p class="nl-more"><a href="browse.html?type=Learning+path">All 20 learning paths</a> · each a short series of modules, in order, with a lab you run on a laptop and one you can repeat in a test tenant</p>
+  <p class="nl-more"><a href="browse.html?includes=Learning+path">All 20 learning paths</a> · each a short series of modules, in order, with a lab you run on a laptop and one you can repeat in a test tenant</p>
 </div>
 ```
