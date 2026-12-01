@@ -64,8 +64,8 @@ Get-TransportRule | Where-Object { $_.SentTo -match 'cloud-services' } |
 # Illustrative: redirect intake to the ServiceNow inbound address, audit mode first.
 # CONFIGURE both addresses before use.
 New-TransportRule -Name 'Route cloud services intake to ITSM' `
-    -SentTo 'cloud-services@agency.gov' `
-    -RedirectMessageTo 'itsm-inbound@agency.gov' `
+    -SentTo 'cloud-services@agency.example' `
+    -RedirectMessageTo 'itsm-inbound@agency.example' `
     -Mode Audit
 ```
 
@@ -152,7 +152,7 @@ The source crosswalk mapped more tasks to the spoke than its documentation suppo
 | Device actions | A2 or out of scope | Group membership for devices only; no enable, disable or delete | Device team |
 | ImmutableID hard-match repair | A3 | Not covered | Identity engineering, not the help desk: usually fixed in AD (`mS-DS-ConsistencyGuid`), after two approvals ([Chapter 04](04-help-desk-authority-in-entra.md#why-immutableid-repair-left-the-help-desk)) |
 | Admin consent | A3 | Not covered | An IGO office role holder who isn't the approver, never automated |
-| Conditional Access, directory roles, service principals | Out of scope | Service principal actions exist; the program keeps them manual | Security or identity engineering |
+| Conditional Access, directory roles, service principals | Out of scope | Service principal actions exist; the workbook recommends keeping them manual | Security or identity engineering |
 
 Two corrections to the source matter for configuration. First, the source said reset, change-password and session-revocation actions can't run with application permissions. Today's documentation says Reset Password accepts the application permission `User-PasswordProfile.ReadWrite.All`, while Change Password and the user-management Revoke User SignIn Sessions action support only delegated work or school permissions.[^c03-sn-spoke] The connection type therefore decides which of those actions work. Second, an MFA reset has no spoke action, so it stays a person's task, and that makes the verification step later in this chapter the control that matters. Coverage changes between releases, so validate the crosswalk against the installed spoke.
 

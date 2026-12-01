@@ -21,6 +21,9 @@
 #   prs           the pull requests that made or applied it
 #   status        recommended | challenged | superseded | proposed
 #   superseded_by, challenges, note: as above
+#   superseded_in_part  optional, with status: superseded: what of the old entry still stands
+#   editorial     optional: true for a choice about the site itself, not advice to an agency
+#   not_yet_run   optional: true when the note says "Not yet run" (the design hasn't run on a live system)
 
 - id: WD-001
   date: 2026-10-18
@@ -33,6 +36,7 @@
   pages: [CONTRIBUTING.md, docs/about/sources-and-verification.md]
   prs: [7, 8]
   status: recommended
+  editorial: true
 
 - id: WD-002
   date: 2026-10-18
@@ -45,6 +49,7 @@
   pages: [scripts/build_bundles.py, scripts/bundle-filter.lua, docs/downloads.md]
   prs: [9, 10, 12, 16, 44]
   status: recommended
+  editorial: true
 
 - id: WD-003
   date: 2026-10-18
@@ -57,6 +62,7 @@
   pages: [docs/books/index.md, docs/books/b03-hr-identity/index.md]
   prs: [11, 13, 15, 25]
   status: recommended
+  editorial: true
 
 - id: WD-004
   date: 2026-10-18
@@ -71,6 +77,7 @@
   pages: [docs/books/b01-transformation-arc/appendix-b-applicability.md, docs/books/b06-data-platform/index.md, docs/books/b08-ddi/index.md]
   prs: [17, 21, 23, 35, 40, 61]
   status: superseded
+  editorial: true
   superseded_by: WD-155
 
 - id: WD-005
@@ -99,6 +106,7 @@
   pages: [docs/images/diagrams/README.md, scripts/diagrams/render.py]
   prs: [18, 29, 32, 35, 37]
   status: recommended
+  editorial: true
 
 - id: WD-007
   date: 2026-10-18
@@ -125,6 +133,7 @@
   pages: [docs/about/sources-and-verification.md, docs/books/_book-writer-brief.md]
   prs: [22, 26, 38, 40]
   status: recommended
+  editorial: true
 
 - id: WD-009
   date: 2026-10-18
@@ -149,6 +158,7 @@
   pages: [docs/books/b01-transformation-arc/index.md, docs/books/b08-ddi/index.md]
   prs: [24, 28, 41]
   status: recommended
+  editorial: true
 
 - id: WD-011
   date: 2026-10-18
@@ -161,6 +171,7 @@
   pages: [docs/books/b01-transformation-arc/index.md, docs/books/b08-ddi/index.md]
   prs: [24, 28, 41]
   status: recommended
+  editorial: true
 
 - id: WD-012
   date: 2026-10-18
@@ -173,6 +184,7 @@
   pages: [scripts/redirects.yml, docs/books/b02-identity/index.md, docs/books/b07-pki/index.md]
   prs: [25, 54, 56, 58]
   status: recommended
+  editorial: true
 
 - id: WD-013
   date: 2026-10-18
@@ -185,6 +197,7 @@
   pages: [docs/books/b01-transformation-arc/index.md, docs/books/b06-data-platform/index.md]
   prs: [31, 36]
   status: recommended
+  editorial: true
 
 - id: WD-014
   date: 2026-10-19
@@ -198,6 +211,7 @@
   pages: [docs/books/b01-transformation-arc/index.md, docs/books/b02-identity/index.md, docs/books/b08-ddi/index.md]
   prs: [23, 26, 39, 75]
   status: recommended
+  editorial: true
 
 - id: WD-015
   date: 2026-10-19
@@ -248,6 +262,7 @@
   pages: [docs/books/b03-hr-identity/index.md, docs/books/b03-hr-identity/appendix-c-acceptance-and-cutover.md]
   prs: [43, 62, 64, 66]
   status: recommended
+  editorial: true
 
 - id: WD-019
   date: 2026-10-20
@@ -272,6 +287,7 @@
   pages: [CONTRIBUTING.md, docs/presentations/index.md, docs/books/b03-hr-identity/index.md]
   prs: [49, 52, 58]
   status: recommended
+  editorial: true
 
 - id: WD-021
   date: 2026-10-20
@@ -284,6 +300,7 @@
   pages: [docs/presentations/index.md]
   prs: [51]
   status: superseded
+  editorial: true
   superseded_by: WD-020
 
 - id: WD-022
@@ -297,6 +314,7 @@
   pages: [docs/about/sources-and-verification.md, docs/books/b04-access/index.md, docs/books/b05-devices/index.md]
   prs: [56, 58, 59, 60, 61, 63, 65, 71, 75]
   status: recommended
+  editorial: true
 
 - id: WD-023
   date: 2026-10-20
@@ -309,6 +327,7 @@
   pages: [docs/books/index.md, docs/books/b02-identity/index.md, docs/books/b09-network/index.md, docs/books/b00-orientation/index.md]
   prs: [56, 58, 59, 60, 61, 63, 65, 71, 75, 79, 80, 85]
   status: recommended
+  editorial: true
 
 - id: WD-024
   date: 2026-10-20
@@ -335,6 +354,7 @@
   pages: [docs/books/b02-identity/07-read-only-discovery.md, docs/books/b07-pki/03-hardening-what-stays.md]
   prs: [56, 63]
   status: recommended
+  editorial: true
 
 - id: WD-026
   date: 2026-10-20
@@ -399,6 +419,7 @@
   pages: [docs/books/index.md, docs/presentations/index.md]
   prs: [5, 68, 69, 85]
   status: recommended
+  editorial: true
 
 - id: WD-031
   date: 2026-10-21
@@ -411,6 +432,7 @@
   pages: [docs/books/index.md, docs/presentations/index.md]
   prs: [67]
   status: recommended
+  editorial: true
 
 - id: WD-032
   date: 2026-10-21
@@ -439,6 +461,7 @@
   pages: [docs/presentations/index.md]
   prs: [74, 81]
   status: recommended
+  editorial: true
 
 - id: WD-034
   date: 2026-10-21
@@ -464,6 +487,7 @@
   pages: [docs/books/index.md, docs/presentations/index.md]
   prs: [82]
   status: recommended
+  editorial: true
 
 - id: WD-036
   date: 2026-10-21
@@ -476,6 +500,7 @@
   pages: [scripts/bundle-filter.lua, docs/books/index.md]
   prs: [83]
   status: recommended
+  editorial: true
 
 - id: WD-037
   date: 2026-10-21
@@ -488,6 +513,7 @@
   pages: [docs/books/guides/effective-meetings.md, docs/books/index.md]
   prs: [86]
   status: recommended
+  editorial: true
 
 - id: WD-038
   date: 2026-10-21
@@ -500,6 +526,7 @@
   pages: [docs/about/sources-and-verification.md, docs/books/b00-orientation/index.md]
   prs: [87, 89, 106]
   status: recommended
+  editorial: true
 
 - id: WD-039
   date: 2026-10-21
@@ -512,6 +539,7 @@
   pages: [docs/books/b00-orientation/02-how-to-use-this-workbook.md, docs/books/b01-transformation-arc/index.md]
   prs: [87]
   status: recommended
+  editorial: true
 
 - id: WD-040
   date: 2026-10-21
@@ -536,6 +564,7 @@
   pages: [docs/presentations/index.md]
   prs: [90]
   status: superseded
+  editorial: true
   superseded_by: WD-053
 
 - id: WD-042
@@ -549,6 +578,7 @@
   pages: [docs/about/archive.md, docs/books/b12-security-operations/index.md]
   prs: [91, 102, 104]
   status: recommended
+  editorial: true
 
 - id: WD-043
   date: 2026-10-21
@@ -576,6 +606,7 @@
   pages: [scripts/source_watch/README.md, .github/workflows/source-watch.yml, docs/about/sources-and-verification.md]
   prs: [92, 95, 161]
   status: recommended
+  editorial: true
 
 - id: WD-045
   date: 2026-10-21
@@ -628,6 +659,7 @@
   pages: [docs/research/index.md]
   prs: [107, 109]
   status: superseded
+  editorial: true
   superseded_by: WD-103
 
 - id: WD-049
@@ -641,6 +673,7 @@
   pages: [docs/presentations/index.md]
   prs: [110]
   status: superseded
+  editorial: true
   superseded_by: WD-054
 
 - id: WD-050
@@ -669,6 +702,7 @@
   pages: [assets/landscape.lua, assets/fmw-theme.scss, docs/downloads.md]
   prs: [113, 116, 118, 119]
   status: recommended
+  editorial: true
 
 - id: WD-052
   date: 2026-10-23
@@ -693,6 +727,7 @@
   pages: [docs/presentations/index.md]
   prs: [115, 121, 123, 124, 125]
   status: recommended
+  editorial: true
 
 - id: WD-054
   date: 2026-10-23
@@ -705,6 +740,7 @@
   pages: [docs/presentations/index.md]
   prs: [121]
   status: recommended
+  editorial: true
 
 - id: WD-055
   date: 2026-10-23
@@ -717,6 +753,7 @@
   pages: [docs/presentations/index.md, docs/books/b09-network/index.md]
   prs: [126]
   status: recommended
+  editorial: true
 
 - id: WD-056
   date: 2026-10-23
@@ -729,6 +766,7 @@
   pages: [docs/start-here.md, docs/presentations/index.md]
   prs: [131, 134]
   status: recommended
+  editorial: true
 
 - id: WD-057
   date: 2026-10-24
@@ -741,6 +779,7 @@
   pages: [docs/books/guides/ttm-servicenow-sailpoint.md, docs/books/b13-governance/appendix-b-ticket-to-machine-reference.md, docs/research/index.md]
   prs: [107, 137, 138, 143]
   status: recommended
+  editorial: true
   note: 'Research was retired by WD-103, so the vendor-named companions no longer live there: each now sits in Guides, Training, Reference, Evaluations or Explainers by type, still labeled as an example and not an endorsement.'
 
 - id: WD-058
@@ -792,6 +831,7 @@
   pages: [assets/fmw-theme.scss, assets/fmw-hero.lua]
   prs: [111, 147]
   status: recommended
+  editorial: true
 
 - id: WD-062
   date: 2026-10-25
@@ -804,6 +844,7 @@
   pages: [docs/presentations/watch.md, docs/presentations/index.md, docs/start-here.md]
   prs: [133, 134, 153]
   status: recommended
+  editorial: true
 
 - id: WD-063
   date: 2026-10-25
@@ -816,6 +857,7 @@
   pages: [docs/project-plans/index.md, docs/project-plans/program-master-schedule.md]
   prs: [150, 151, 154, 155, 158]
   status: recommended
+  editorial: true
 
 - id: WD-064
   date: 2026-10-25
@@ -830,6 +872,7 @@
   pages: [docs/books/b13-governance/12-governance-at-scale.md, docs/books/b05-devices/08-gpo-to-intune-policy-migration.md, docs/books/b00-orientation/09-design-pilot-and-rollout.md]
   prs: [156]
   status: recommended
+  editorial: true
 
 - id: WD-065
   date: 2026-10-25
@@ -883,6 +926,7 @@
   pages: [docs/downloads.md, docs/books/b15-day2-operations/index.md]
   prs: [164, 166, 167, 168, 170]
   status: recommended
+  editorial: true
 
 - id: WD-069
   date: 2026-10-27
@@ -919,6 +963,7 @@
   pages: [scripts/build_start_kit_zip.py, docs/downloads.md, examples/copilot-agent-pack/README.md]
   prs: [175, 176]
   status: recommended
+  editorial: true
 
 - id: WD-072
   date: 2026-10-29
@@ -970,6 +1015,7 @@
   pages: [scripts/check_changed.py, CONTRIBUTING.md]
   prs: [189, 245, 247]
   status: recommended
+  editorial: true
 
 - id: WD-076
   date: 2026-10-29
@@ -1025,6 +1071,7 @@
   pages: [scripts/check_neutrality.py, CONTRIBUTING.md]
   prs: [201, 190]
   status: recommended
+  editorial: true
 
 - id: WD-080
   date: 2026-10-30
@@ -1037,6 +1084,7 @@
   pages: [data/federal-compliance-compliance-spine.yml, docs/compliance/Vol_I_Book_01_Cloud_Landing_Zone_IPAM_FedRAMP.md]
   prs: [193]
   status: recommended
+  editorial: true
 
 - id: WD-081
   date: 2026-10-30
@@ -1049,6 +1097,7 @@
   pages: [docs/about/sources-and-verification.md, docs/about/_verification/verification-pass-2026-10.md]
   prs: [197]
   status: recommended
+  editorial: true
 
 - id: WD-082
   date: 2026-10-30
@@ -1088,6 +1137,7 @@
   pages: [docs/about/sources-and-verification.md, docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md]
   prs: [204, 207, 208, 212, 215]
   status: recommended
+  editorial: true
 
 - id: WD-085
   date: 2026-10-30
@@ -1132,6 +1182,7 @@
   pages: [docs/books/b19-developer-workbook/index.md, docs/project-plans/developer-workbooks/privileged-access/index.md, docs/project-plans/developer-workbooks/non-person-identity/index.md]
   prs: [208, 213, 215, 216, 217, 218, 219, 222, 223, 228, 230]
   status: recommended
+  editorial: true
 
 - id: WD-088
   date: 2026-10-30
@@ -1144,6 +1195,7 @@
   pages: [scripts/source_watch/review_gate.py, docs/project-plans/developer-workbooks/index.md]
   prs: [208, 214, 248, 252]
   status: recommended
+  editorial: true
 
 - id: WD-089
   date: 2026-10-30
@@ -1156,6 +1208,7 @@
   pages: [docs/presentations/index.md]
   prs: [209]
   status: recommended
+  editorial: true
 
 - id: WD-090
   date: 2026-10-30
@@ -1168,6 +1221,7 @@
   pages: [docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md]
   prs: [212]
   status: recommended
+  editorial: true
 
 - id: WD-091
   date: 2026-10-30
@@ -1180,6 +1234,7 @@
   pages: [docs/books/b19-developer-workbook/_verification/research-gaps.md, docs/books/b19-developer-workbook/02-graph-clients-for-government-clouds.md]
   prs: [216, 221]
   status: superseded
+  editorial: true
   superseded_by: WD-155
 
 - id: WD-092
@@ -1205,6 +1260,7 @@
   pages: [scripts/source_watch/README.md, scripts/source_watch/review_dates.py]
   prs: [188, 214, 244, 246]
   status: recommended
+  editorial: true
 
 - id: WD-094
   date: 2026-10-31
@@ -1229,6 +1285,7 @@
   pages: [docs/about/archive.md, CONTRIBUTING.md]
   prs: [250]
   status: recommended
+  editorial: true
 
 - id: WD-096
   date: 2026-10-31
@@ -1256,6 +1313,7 @@
   pages: [presentations/_build/README.md, CONTRIBUTING.md, docs/about/archive.md]
   prs: [260]
   status: recommended
+  editorial: true
 
 - id: WD-098
   date: 2026-10-31
@@ -1280,6 +1338,7 @@
   pages: [docs/evaluations/cloud-dns-resolvers-infoblox-bind.md]
   prs: [262]
   status: recommended
+  editorial: true
 
 - id: WD-100
   date: 2026-10-31
@@ -1292,6 +1351,7 @@
   pages: [scripts/source_watch/README.md, data/source-watch/config.json]
   prs: [263]
   status: recommended
+  editorial: true
 
 - id: WD-101
   date: 2026-10-31
@@ -1318,6 +1378,7 @@
   pages: [docs/project-plans/developer-workbooks/ticket-to-machine/index.md, docs/training/ticket-to-machine/index.md]
   prs: [256, 283]
   status: recommended
+  editorial: true
 
 - id: WD-103
   date: 2026-11-01
@@ -1330,6 +1391,7 @@
   pages: [CONTRIBUTING.md, docs/research/index.md, docs/about/sources-and-verification.md]
   prs: [269, 271]
   status: recommended
+  editorial: true
 
 - id: WD-104
   date: 2026-11-01
@@ -1342,6 +1404,7 @@
   pages: [docs/books/b19-developer-workbook/index.md, docs/books/guides/attribute-driven-migration-implementation.md]
   prs: [270]
   status: recommended
+  editorial: true
 
 - id: WD-105
   date: 2026-11-01
@@ -1357,6 +1420,7 @@
   pages: [CONTRIBUTING.md, docs/books/guides/hr-driven-identity-implementation.md, docs/books/guides/ttm-servicenow-sailpoint.md]
   prs: [271, 272, 273]
   status: recommended
+  editorial: true
 
 - id: WD-106
   date: 2026-11-01
@@ -1369,6 +1433,7 @@
   pages: [CONTRIBUTING.md, docs/training/index.md, docs/books/guides/hr-driven-identity-implementation.md]
   prs: [274, 275, 276, 277, 278, 280]
   status: recommended
+  editorial: true
 
 - id: WD-107
   date: 2026-11-01
@@ -1381,6 +1446,7 @@
   pages: [LICENSE.md, README.md]
   prs: [279]
   status: recommended
+  editorial: true
 
 - id: WD-108
   date: 2026-11-01
@@ -1393,6 +1459,7 @@
   pages: [docs/project-plans/developer-workbooks/ticket-to-machine/index.md, docs/training/labs.md, CONTRIBUTING.md]
   prs: [288, 291, 293, 294, 295, 296, 297]
   status: recommended
+  editorial: true
 
 - id: WD-109
   date: 2026-11-02
@@ -1405,6 +1472,7 @@
   pages: [docs/training/labs.md, docs/project-plans/developer-workbooks/hr-driven-identity/index.md, docs/project-plans/developer-workbooks/privileged-access/index.md]
   prs: [290, 293, 294, 295, 296, 300]
   status: recommended
+  editorial: true
 
 - id: WD-110
   date: 2026-11-02
@@ -1419,6 +1487,7 @@
   pages: [docs/project-plans/developer-workbooks/ticket-to-machine/index.md, docs/books/b19-developer-workbook/index.md, docs/books/guides/non-person-identity-implementation.md, docs/books/guides/privileged-access-implementation.md]
   prs: [301, 304, 306, 312, 313, 325]
   status: recommended
+  editorial: true
 
 - id: WD-111
   date: 2026-11-02
@@ -1443,6 +1512,7 @@
   pages: [CONTRIBUTING.md]
   prs: [309]
   status: recommended
+  editorial: true
 
 - id: WD-113
   date: 2026-11-02
@@ -1551,6 +1621,7 @@
   pages: [docs/training/non-person-identity/index.md, docs/training/attribute-driven-migration/index.md, docs/training/non-person-identity/11-deploying-to-test-and-production.md]
   prs: [323, 324, 329]
   status: recommended
+  editorial: true
 
 - id: WD-121
   date: 2026-11-02
@@ -1635,6 +1706,7 @@
   pages: [docs/project-plans/developer-workbooks/non-person-identity/index.md, docs/project-plans/non-person-identity.md, docs/books/guides/non-person-identity-implementation.md]
   prs: [321]
   status: recommended
+  editorial: true
   note: 'Raised as a discrepancy in #321 and decided by the workbook''s editor on 2026-11-03.'
 
 - id: WD-127
@@ -1648,6 +1720,7 @@
   pages: [docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md, docs/project-plans/developer-workbooks/non-person-identity/08-conditional-access-for-workload-identities.md, docs/project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md]
   prs: [321]
   status: recommended
+  editorial: true
   note: 'Raised as a discrepancy in #321 and decided by the workbook''s editor on 2026-11-03.'
 
 - id: WD-128
@@ -1674,6 +1747,7 @@
   pages: [scripts/source_watch/review_gate.py, docs/training/index.md]
   prs: [336]
   status: recommended
+  editorial: true
   note: Extends the review gate of WD-088. Applied to review_gate.py in #336.
 
 - id: WD-130
@@ -1699,6 +1773,7 @@
   pages: [presentations/_build/README.md]
   prs: []
   status: recommended
+  editorial: true
 
 - id: WD-132
   date: 2026-11-06
@@ -1711,6 +1786,7 @@
   pages: [InBox/Public_GitHub_Proposal_External_Partner_Identity_Class_for_the_Federal_Modernization_Workbook.docx, docs/books/b03-hr-identity/index.md, docs/books/b04-access/index.md]
   prs: []
   status: recommended
+  editorial: true
 
 - id: WD-133
   date: 2026-11-06
@@ -1759,6 +1835,7 @@
   pages: [docs/books/b03-hr-identity/index.md]
   prs: []
   status: recommended
+  editorial: true
 
 - id: WD-137
   date: 2026-11-06
@@ -1771,6 +1848,7 @@
   pages: [docs/books/b03-hr-identity/index.md]
   prs: []
   status: recommended
+  editorial: true
 
 - id: WD-138
   date: 2026-11-06
@@ -1783,6 +1861,7 @@
   pages: [docs/books/b02-identity/10-migrating-and-governing.md, docs/books/b03-hr-identity/index.md, docs/books/b13-governance/index.md]
   prs: []
   status: recommended
+  editorial: true
 
 - id: WD-139
   date: 2026-11-06
@@ -1795,6 +1874,7 @@
   pages: [docs/books/b03-hr-identity/index.md]
   prs: []
   status: recommended
+  editorial: true
 
 - id: WD-140
   date: 2026-11-06
@@ -1837,6 +1917,7 @@
   pages: [docs/books/b03-hr-identity/_verification/15-external-partner-identity.md]
   prs: []
   status: recommended
+  editorial: true
 
 - id: WD-143
   date: 2026-11-06
@@ -1849,6 +1930,7 @@
   pages: [docs/reference/source-register.md]
   prs: []
   status: recommended
+  editorial: true
 
 - id: WD-144
   date: 2026-11-06
@@ -2023,6 +2105,7 @@
   pages: [CONTRIBUTING.md, docs/reference/federal-framework-crosswalk.md, docs/reference/source-register.md]
   prs: [613, 615, 616, 617]
   status: recommended
+  editorial: true
   note: "Basis: workbook owner decision, November 13, 2026. Supersedes WD-004, WD-076, WD-085, WD-091 and WD-145. The kits sweep PR applies it to the example code. On November 13, 2026 the owner also had the superseded entries' recorded wording rewritten to remove GCC High and DoD."
 
 - id: WD-156
@@ -2069,6 +2152,7 @@
   pages: [data/catalog-overrides.yml, docs/project-plans/developer-workbooks/azure-security/_verification/research-gaps.md, docs/project-plans/developer-workbooks/azure-security/index.md]
   prs: [647, 648, 650]
   status: recommended
+  editorial: true
   note: "Basis: workbook owner decision, November 18, 2026. WD-190 (November 30, 2026) amends the part that keeps New Look a preview: New Look is now the site's only design, and the previous design is archived. The rest of this entry stands."
 
 - id: WD-159
@@ -2076,7 +2160,7 @@
   question: How are managed service accounts, their retriever groups and the creator group named?
   options: ["Keep the svc- prefix for every service account", "A gmsa- or dmsa- prefix and an application short name, with matching group names"]
   choice: "A gMSA is named gmsa-<app> and a dMSA dmsa-<app>, where <app> is the system's short name, with a role suffix only where one system needs more than one account, and the whole name 15 characters or fewer before the trailing $ (the Non-Person Identity kit already refuses longer names). Each account's retriever group is DL-gMSA-<app>-Hosts. The group delegated the right to create gMSAs is DL-gMSA-Creators, and the pipeline's own gMSA is gmsa-msapipe. A user account kept as a service account keeps its svc- name until it's converted."
-  rationale: "Learn requires a forest-unique name and states no maximum length, so the program keeps the kit's 15-character limit and tests a name in the test domain. A prefix by type lets the inventory, Defender for Identity's service-account list and SailPoint's correlation rules sort accounts without a lookup; the kit's fixtures already use gmsa- and dmsa-."
+  rationale: "Learn requires a forest-unique name and states no maximum length, so the workbook recommends keeping the kit's 15-character limit and tests a name in the test domain. A prefix by type lets the inventory, Defender for Identity's service-account list and SailPoint's correlation rules sort accounts without a lookup; the kit's fixtures already use gmsa- and dmsa-."
   basis: workbook-design
   sources:
   - {title: 'Microsoft Learn, Manage group Managed Service Accounts', url: 'https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/manage-group-managed-service-accounts'}
@@ -2105,7 +2189,7 @@
   question: Where in Active Directory do gMSAs live?
   options: ["The default Managed Service Accounts container", "A dedicated service-account OU with the create right delegated there"]
   choice: "A dedicated service-account OU (<service-account-ou>), created with New-ADServiceAccount -Path, with the create right delegated there to DL-gMSA-Creators, as WD-154 set out."
-  rationale: "Learn's two pages differ: the Entra page on securing gMSAs says gMSAs must be in the Managed Service Accounts container, while the New-ADServiceAccount reference takes any OU in -Path and uses that container only as the default. A dedicated OU lets the create right, Group Policy and SailPoint's aggregation scope cover service accounts and nothing else. Pages cite both Learn pages and say why the program uses the OU."
+  rationale: "Learn's two pages differ: the Entra page on securing gMSAs says gMSAs must be in the Managed Service Accounts container, while the New-ADServiceAccount reference takes any OU in -Path and uses that container only as the default. A dedicated OU lets the create right, Group Policy and SailPoint's aggregation scope cover service accounts and nothing else. Pages cite both Learn pages and say why the workbook recommends the OU."
   basis: workbook-design
   sources:
   - {title: 'Microsoft Learn, Secure group managed service accounts', url: 'https://learn.microsoft.com/entra/architecture/service-accounts-group-managed'}
@@ -2314,6 +2398,7 @@
   pages: [docs/books/guides/msa-request-pack.md, docs/books/guides/service-account-migration.md, docs/books/guides/non-person-identity-implementation.md, docs/project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md]
   prs: []
   status: superseded
+  superseded_in_part: "Everything except the Entra carrier: the seven tags, the AD description that carries them on a gMSA or dMSA, the AWS and OCI tags, the request-pack checks and the short names stand. WD-176 replaces only where the tags live in Entra while custom security attributes are unconfirmed."
   superseded_by: WD-176
   note: "Basis: workbook owner decision, November 25, 2026. Asked for a request document set, said \"For future integration, when they move to EntraID, we tag everything\" and asked whether Entra's standards should inform MSA naming; shown one tag set, owners in AD (a change to WD-173) and a request pack, he answered \"Yes to all three\". Not yet in the kits: Chapter 06 writing the tags, and VK-NPI-10 reading the three new keys."
 
@@ -2383,6 +2468,7 @@
   pages: [docs/books/guides/provider-notices-implementation.md, docs/project-plans/developer-workbooks/provider-notices/08-deploying-to-test-and-production.md, docs/books/b15-day2-operations/14-provider-notices.md, examples/provider-notices/README.md]
   prs: []
   status: recommended
+  not_yet_run: true
   note: "Basis: workbook owner decision, November 25, 2026. Shown an outside review of the Provider Notices guide, which found it didn't say what the collector is or where it runs in production, and a recommended host, run-as identity and sign-in per provider, he answered \"Go with all your recommendations, keep Google G5 optional\". Shown that no Learn page confirms az login --identity on an Arc-enabled server, he chose the reader app's certificate for Azure. Not yet run on a live server: the gMSA task principal and each unattended sign-in are proved in the runbook's test stage."
 - id: WD-180
   date: 2026-11-27
@@ -2399,6 +2485,7 @@
   pages: [docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, examples/estate-inventory/README.md]
   prs: []
   status: recommended
+  not_yet_run: true
   note: "Basis: drafted November 27, 2026 at the workbook owner's request. Shown that Appendix B's closed list didn't cover the estate inventory, and that Book 01, Chapter 03, Book 00, Chapter 08, Book 02, Chapter 07 and Appendix B disagreed about where the assessment runs, which identity calls Graph and whether Tier B runs on a schedule, he answered \"Yes, draft the decision\". Shown the draft, with the four conflicts it settles, he answered \"Approve WD-180\" (November 27, 2026). Not yet run on a live host: the gMSA task principal, the certificate file's sign-in without a password and the paths a Tier A run opens are proved in a test stage."
 - id: WD-181
   date: 2026-11-27
@@ -2415,6 +2502,7 @@
   pages: [docs/reference/permissions-by-run.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md]
   prs: []
   status: recommended
+  not_yet_run: true
   note: "Basis: drafted November 27, 2026 at the workbook owner's request. Asked whether PowerShell is still the right way to run assessments as scheduled tasks on the platform host, which identities several assessments need (gMSA, dMSA, Entra ID, Azure) and whether each assessment set uses its own permissions, and shown the choice between one union reader app and one per set, he answered \"Yes, draft WD-181 and add the platform column\". Shown the draft, with one reader app per set and the runs it leaves unscheduled, he answered \"Approve WD-181\" (November 27, 2026). Not yet run on a live host: each reader app's certificate sign-in and the gMSA's Windows login on a SQL Server instance are proved in a test stage."
 - id: WD-182
   date: 2026-11-27
@@ -2432,7 +2520,8 @@
   pages: [examples/help-desk-automation/README.md, docs/books/b15-day2-operations/12-the-day-two-runbook.md]
   prs: []
   status: recommended
-  note: "Basis: drafted November 27, 2026 at the workbook owner's request. Shown three places an approved help desk request could run (SailPoint's own workflow, a ServiceNow flow, or a pipeline on the platform host), he answered \"Option 3, draft WD-182 and build phase 3\". Shown the draft, with the pipeline, its checks and its identities, he answered \"Approve WD-182 and the Learn coverage map\" (November 27, 2026). Not yet run against a live tenant, instance or SailPoint tenant: the worker app's permissions (Learn's table for the Temporary Access Pass names a read permission as least privileged for the page, so the create is declared with the write permission until a test tenant shows otherwise), the hand-off and the clearing job are proved in a test stage. WD-184, drafted November 28, 2026 and awaiting his approval, would replace this decision's sentence on the ServiceNow and SailPoint sign-ins and their secrets. WD-189 (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters."
+  not_yet_run: true
+  note: "Basis: drafted November 27, 2026 at the workbook owner's request. Shown three places an approved help desk request could run (SailPoint's own workflow, a ServiceNow flow, or a pipeline on the platform host), he answered \"Option 3, draft WD-182 and build phase 3\". Shown the draft, with the pipeline, its checks and its identities, he answered \"Approve WD-182 and the Learn coverage map\" (November 27, 2026). Not yet run against a live tenant, instance or SailPoint tenant: the worker app's permissions (Learn's table for the Temporary Access Pass names a read permission as least privileged for the page, so the create is declared with the write permission until a test tenant shows otherwise), the hand-off and the clearing job are proved in a test stage. WD-184 (November 28, 2026, approved the same day) replaces this decision's sentence on the ServiceNow and SailPoint sign-ins and their secrets. WD-189 (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters."
 - id: WD-183
   date: 2026-11-27
   question: How does the platform host's own dependence on Active Directory (its domain join, a read-only LDAP bind account and the gMSAs of WD-163 and WD-179 to WD-182) square with WD-065, which makes every new AD dependency after G0 a dated exception?
@@ -2463,6 +2552,7 @@
   pages: [examples/help-desk-automation/README.md, docs/project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md, docs/project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md]
   prs: []
   status: recommended
+  not_yet_run: true
   note: "Basis: drafted November 28, 2026 at the workbook owner's request. Writing Building Help Desk Automation, Chapters 04 to 06, showed that SailPoint's specification gives the status read no client-credentials option and that an environment variable can't be limited to one gMSA. Shown a recommendation to prove the token and fall back to a dedicated identity's personal access token, and to keep the secrets where only the gMSA can read them, he answered \"proceed with all\". Approved November 28, 2026: shown the drafted text in the status report, he answered \"Approve\" and chose all three waiting decisions. WD-182 stands as amended. Not yet run against a live host or SailPoint tenant: whether the API client's token gets a 403, whether the one-time task can protect a secret as the gMSA (DPAPI keeps its key in the user's profile, which the task must load), and whether the gMSA's DPAPI key survives its automatic password change are proved in the test stage. WD-189 (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters."
 - id: WD-185
   date: 2026-11-28
@@ -2502,6 +2592,7 @@
   pages: [docs/books/guides/github-enterprise-server-on-hyper-v.md, docs/books/guides/platform-host-implementation.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, docs/books/b10-cloud-boundary/07-the-front-door.md]
   prs: []
   status: recommended
+  not_yet_run: true
   note: "Basis: workbook owner decision, November 28, 2026. In his request (\"Portal - Git Server\") he set the rule: \"The requirement is GitHub and on-premises: use GitHub Enterprise Server (GHES) on Hyper-V, with Windows self-hosted runners\", and a small internal Git service uses Gitea on Windows Server 2025 and IIS. Shown a comparison of his Gitea deployment draft with the platform host guide and five open choices (Windows Server 2022 while GitHub's lists stop there, the Actions object store, a separate runner server for Gitea, generic examples in place of the draft's retired organizational-attribute model (WD-003), and WD-177 left as it is), he answered \"Go with your recommendations, draft WD-184\"; WD-184 and WD-185 were taken by then, so this is WD-186. Approved November 28, 2026: shown the drafted text in the status report, he answered \"Approve\" and chose all three waiting decisions. Not yet run: no GitHub Enterprise Server instance, Hyper-V host or runner was built for the guide, and a runner service under a gMSA is proved in a test stage."
 
 - id: WD-187
@@ -2517,6 +2608,7 @@
   pages: [docs/books/guides/service-account-migration.md, docs/books/guides/msa-request-pack.md, docs/books/b02-identity/08-assessing-the-forest.md, docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md, docs/training/non-person-identity/15-your-first-gmsa.md, examples/non-person-identity/config/calls-ch06.json]
   prs: []
   status: recommended
+  not_yet_run: true
   note: "Basis: workbook owner decision, November 29, 2026. He was asked: \"Self-access gap: the paper recommends a separate Tier 0 OU for the pipeline's own account and host group, but the repo puts DL-gMSA-msapipe-Hosts in the OU the pipeline can write. What should happen?\" He chose \"Paper + fix repo (Recommended)\", described as: \"Keep the paper's recommendation, and in a second PR move gmsa-msapipe, gmsa-fmpassess and their groups to a Tier 0 OU across the guide, kit and proposal.\" The pages, the kit and the proposal follow this decision. Not yet run in a domain: the read-back is design guidance until it runs in the test domain. WD-188 (November 29, 2026) extends this decision to the help desk request pipeline's gMSA, gmsa-fmphelpdesk, and its DL-gMSA-fmphelpdesk-Hosts group."
 
 - id: WD-188
@@ -2532,6 +2624,7 @@
   pages: [docs/books/guides/service-account-migration.md, docs/project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md, docs/training/help-desk-automation/06-deploying-to-test-and-production.md, docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, examples/help-desk-automation/README.md, examples/non-person-identity/config/calls-ch06.json]
   prs: []
   status: recommended
+  not_yet_run: true
   note: "Basis: workbook owner decision, November 29, 2026. Shown the recommendation that the help desk request pipeline's own gMSA and its host group go into the Tier 0 OU too, because the worker app it signs in as holds User Administrator and password-reset permissions, he answered \"Do all recommended\". WD-187 was still in an open pull request; this entry amends it, as WD-184 amends WD-182, instead of rewriting its choice. Not yet run in a domain: the read-back is design guidance until it runs in the test domain. WD-189 (November 29, 2026) renames the example gMSA gmsa-fmphelpdesk to gmsa-fmphelpdsk, and its group to DL-gMSA-fmphelpdsk-Hosts, to fit the naming standard's 15 characters."
 
 - id: WD-189
@@ -2546,6 +2639,7 @@
   pages: [docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md, docs/books/guides/service-account-migration.md, docs/project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md, docs/project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md, docs/training/help-desk-automation/06-deploying-to-test-and-production.md, docs/reference/permissions-by-run.md, examples/help-desk-automation/README.md, examples/non-person-identity/powershell/NpiCore/NpiCore.psm1]
   prs: []
   status: recommended
+  not_yet_run: true
   note: "Basis: workbook owner decision, November 29, 2026. He was asked: \"The help desk gMSA's name, gmsa-fmphelpdesk, is 16 characters, and the naming standard allows 15. Rename it?\" He chose \"Rename to gmsa-fmphelpdsk (Recommended)\". WD-182, WD-184 and WD-188 keep the old name in their text, as decided; this entry amends them, as WD-184 amends WD-182 and WD-188 amends WD-187, instead of rewriting them, and their notes point here. Not yet run in a domain."
 
 - id: WD-190
@@ -2559,4 +2653,5 @@
   pages: [index.qmd, docs/new-look/index.md, docs/new-look/about.md, newlook/_quarto-newlook.yml, scripts/newlook/render.py, scripts/newlook/assemble.py, scripts/newlook/postrender.py, data/site-addresses.txt, .github/workflows/quarto-pages.yml, .github/workflows/pr-checks.yml]
   prs: [925, 929]
   status: recommended
+  editorial: true
   note: "Basis: workbook owner decision, November 30, 2026. An editorial choice about the site itself, not a recommendation for agencies. He asked \"can we clean up New-Look, and make it the primary?\" and first chose \"Keep it at /classic/ (Recommended)\" and \"Both in one PR\" (PR 925). The same day he said \"Yes, add the WD amending WD-158\", asked for the headline to keep \"governance\" but say modernization, chose \"Straight to Topics\" for the home page, and then: \"Just archive the Classic view, so that it no longer needs to generate\" and \"Ensure nothing is left orphaned\". This entry amends WD-158, as WD-188 amends WD-187, instead of rewriting its choice."

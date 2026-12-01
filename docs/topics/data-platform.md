@@ -40,9 +40,9 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | Page | What it is |
 |---|---|
 | [Data Platform Identity Transformation: SQL Server from Windows Authentication to Entra ID](../project-plans/data-platform.md) | A sample PMP-style project plan for the Data Platform Identity Transformation project, built from Book 06 and its runbooks: a work breakdown by runbook phase, a computed critical path from the pilot instance to estate closure, every gate… |
-| [Decision WD-007](../about/decision-register.md#wd-007) | How the database series defines "closed" to legacy authentication. |
-| [Decision WD-027](../about/decision-register.md#wd-027) | Whether an external deadline drives NTLM retirement in 2027. |
-| [Decision WD-028](../about/decision-register.md#wd-028) | Which cloud subscription hosts Arc for SQL Server in a GCC tenant. |
+| [Recommendation WD-007](../about/decision-register.md#wd-007) | How the database series defines "closed" to legacy authentication. |
+| [Recommendation WD-027](../about/decision-register.md#wd-027) | Whether an external deadline drives NTLM retirement in 2027. |
+| [Recommendation WD-028](../about/decision-register.md#wd-028) | Which cloud subscription hosts Arc for SQL Server in a GCC tenant. |
 
 : Plan {.striped .hover}
 

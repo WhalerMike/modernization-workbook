@@ -577,7 +577,7 @@ All Entra ID logs go to a Log Analytics workspace for retention, correlation, an
 3. Set workspace retention to 365 days, or longer if the authorization requires it.
 4. Create scheduled query rules for the detections below.
 
-Integrating the logs with Azure Monitor also enables the Microsoft Entra data connector for Microsoft Sentinel, if the program uses it.[^c10-azure-monitor]
+Integrating the logs with Azure Monitor also enables the Microsoft Entra data connector for Microsoft Sentinel, if the agency uses it.[^c10-azure-monitor]
 
 ### Detection rules
 

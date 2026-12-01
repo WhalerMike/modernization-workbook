@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-What an adapter is and what it isn't. The two kinds, read-only and change-making, and why the program keeps them in separate lists. The five missions an adapter can serve. The contract every adapter declares and the invariants it can't opt out of. Why read-only comes first, how adapters are versioned against platform APIs that change underneath them, how an adapter earns active status and how it retires. Which of the workbook's kits fits which class and mission, and why none is active yet. How the model keeps the program platform-neutral, what an authorizing official gains from it, and its limits.
+What an adapter is and what it isn't. The two kinds, read-only and change-making, and why the workbook recommends keeping them in separate lists. The five missions an adapter can serve. The contract every adapter declares and the invariants it can't opt out of. Why read-only comes first, how adapters are versioned against platform APIs that change underneath them, how an adapter earns active status and how it retires. Which of the workbook's kits fits which class and mission, and why none is active yet. How the model keeps the program platform-neutral, what an authorizing official gains from it, and its limits.
 :::
 
 ## An overlay, not a replacement
@@ -41,7 +41,7 @@ Every adapter declares one of two classes.
 - **Conformance adapters are read-only.** They observe state and emit claims. They never change the platform. A policy assessor that compares a tenant's configuration with a baseline is the typical example.
 - **Modernization adapters are change-making.** They move a platform toward a target state on authorized plans: moving identities from Active Directory to Microsoft Entra ID, reshaping the addressing plan, retiring a dependency. They also read, because every change starts and ends with a read.
 
-The program keeps the two classes in two separate lists, one file each, and a single schema constrains both. The separation is by file rather than by a field inside one file so that a reviewer can check the most important invariant before reading any code: a read-only adapter appearing in the change-making list, or a change to the change-making list that the reviewer didn't expect, is visible in the change itself. The change-making list is, in effect, the grant of authority to write.
+The workbook recommends keeping the two classes in two separate lists, one file each, with a single schema constraining both. The separation is by file rather than by a field inside one file so that a reviewer can check the most important invariant before reading any code: a read-only adapter appearing in the change-making list, or a change to the change-making list that the reviewer didn't expect, is visible in the change itself. The change-making list is, in effect, the grant of authority to write.
 
 | | Conformance adapter | Modernization adapter |
 |---|---|---|

@@ -15,7 +15,7 @@ Work down the page: understand the design, plan it, build it, learn it, watch it
 
 ## gMSAs: start here {#start-here}
 
-Most of the pages below cover every kind of non-person identity. For group managed service accounts (gMSAs), pick the route that matches the job and read its pages in order. In this workbook a *managed service account* means a gMSA or a Windows Server 2025 delegated managed service account (dMSA); Microsoft's older standalone managed service account is called an *sMSA* here, and the decision path replaces one with a gMSA.
+Most of the pages below cover every kind of non-person identity. For group managed service accounts (gMSAs), pick the route that matches the job and read its pages in order. In this workbook a *managed service account* means a gMSA or a Windows Server 2025 delegated managed service account (dMSA); Microsoft's older standalone managed service account is called an *sMSA* here, and the decision path replaces one with a gMSA. The [Glossary](../reference/glossary.md#managed-service-accounts) sets these terms side by side, with the other short forms this page uses: KSI (FedRAMP's Key Security Indicators), ATO (authorization to operate), ISSO (information system security officer) and WD (an entry in the workbook's decision register, each one a recommendation).
 
 ### Create a new gMSA for a new workload
 
@@ -75,7 +75,7 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | Page | What it is |
 |---|---|
 | [Non-Person Identity Modernization: Service Accounts, Workload Identities and AI Agents](../project-plans/non-person-identity.md) | A sample PMP-style project plan for the Non-Person Identity Modernization project, built from Book 02, Chapters 09 and 10, Book 04, Chapter 05, Book 06, Book 17 and the companion guide's non-person identity track: a work breakdown from… |
-| [Decision WD-159](../about/decision-register.md#wd-159) | The managed service account standard, decided as WD-159 to WD-170. |
+| [Recommendation WD-159](../about/decision-register.md#wd-159) | The managed service account standard, the workbook's recommendations WD-159 to WD-189. |
 
 : Plan {.striped .hover}
 

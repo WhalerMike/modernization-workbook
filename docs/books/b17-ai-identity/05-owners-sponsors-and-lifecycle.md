@@ -134,7 +134,7 @@ One caution from Microsoft's planning guidance applies to agents given user acco
 
 ### Retirement
 
-Retirement is the leaver event, and Microsoft gives it two steps that the program keeps separate. **Disable** stops the blueprint principal or agent identities from authenticating but leaves every object in place; it is the right action to stop activity, investigate, or decommission gradually. **Delete** removes the object and, for a blueprint or blueprint principal, triggers a cascade that soft-deletes every child agent identity and agent's user account.[^c05-deletion]
+Retirement is the leaver event, and Microsoft gives it two steps that the workbook recommends keeping separate. **Disable** stops the blueprint principal or agent identities from authenticating but leaves every object in place; it is the right action to stop activity, investigate, or decommission gradually. **Delete** removes the object and, for a blueprint or blueprint principal, triggers a cascade that soft-deletes every child agent identity and agent's user account.[^c05-deletion]
 
 The details matter for a records-conscious agency:[^c05-deletion][^c05-delete-howto]
 

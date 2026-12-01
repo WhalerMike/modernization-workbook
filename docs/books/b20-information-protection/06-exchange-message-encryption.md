@@ -81,7 +81,7 @@ Learn describes the **Encrypt-Only** and **Do Not Forward** options in the usage
 
 Three recipient-experience decisions go in the same record:
 
-- **One-time passcodes.** A recipient who doesn't use Outlook gets a limited-time link with a one-time passcode; administrators can turn passcodes off.[^c06-manage] The program keeps them on, because many external recipients (a member of the public, a small contractor) have no work account.
+- **One-time passcodes.** A recipient who doesn't use Outlook gets a limited-time link with a one-time passcode; administrators can turn passcodes off.[^c06-manage] The workbook recommends keeping them on, because many external recipients (a member of the public, a small contractor) have no work account.
 - **Social IDs.** Recipients with a Google, Yahoo or Microsoft account can sign in to the encrypted message portal with it unless the agency turns that off.[^c06-manage] The program turns it off where the authorizing official wants every portal sign-in to be either a work account or a one-time passcode.
 - **Service-side decryption for unenlightened clients.** Both settings are off by default: decrypting messages for the iOS mail app, and decrypting Encrypt-Only attachments when downloaded from a browser. Microsoft notes that a user who receives a decrypted copy can copy or print it even without that right, and can work around Do Not Forward from another account in the iOS mail app.[^c06-manage] The program leaves both off.
 

@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-Which access objects the program keeps in a repository, and the tools that apply them (Microsoft Graph, the Terraform `azuread` provider, Microsoft365DSC, and Microsoft Entra Tenant Governance configuration management), with each tool's status as of October 2026. Then the change-control rules that make the repository the only normal path to production, how drift is detected and closed, and the evidence an assessor reads, mapped to NIST SP 800-53 AC-2, AC-3, AC-6, IA-2 and CA-7.
+Which access objects the workbook recommends keeping in a repository, and the tools that apply them (Microsoft Graph, the Terraform `azuread` provider, Microsoft365DSC, and Microsoft Entra Tenant Governance configuration management), with each tool's status as of October 2026. Then the change-control rules that make the repository the only normal path to production, how drift is detected and closed, and the evidence an assessor reads, mapped to NIST SP 800-53 AC-2, AC-3, AC-6, IA-2 and CA-7.
 :::
 
 The earlier chapters decided what the access policies are: the Conditional Access library ([Chapter 07](07-the-conditional-access-policy-library.md)), PIM role settings ([Chapter 08](08-pim-self-request-with-approval.md) and [Appendix B](appendix-b-pim-role-settings.md)), and the governance machinery ([Chapter 09](09-access-governance.md)). This chapter is about how those decisions are held. A Conditional Access estate that nobody can diff is a control that no assessor can trace: IA-2 and AC-6 become assertions, and drift stays invisible until it becomes a finding.

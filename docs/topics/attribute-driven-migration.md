@@ -36,10 +36,10 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | Page | What it is |
 |---|---|
 | [Attribute-Driven Migration: The Cross-Track Attribute Foundation](../project-plans/attribute-driven-migration.md) | A sample PMP-style project plan for the cross-track foundation of the Attribute-Driven Migration companion guide and its two technical deep-dive decks: reading the OU tree, the attribute schema and AD-to-Entra mapping, the coded… |
-| [Decision WD-016](../about/decision-register.md#wd-016) | The attribute that anchors a person across systems. |
-| [Decision WD-034](../about/decision-register.md#wd-034) | Which book defines what each extensionAttribute slot holds. |
-| [Decision WD-078](../about/decision-register.md#wd-078) | How overlaps between Intune, Arc, Ansible and Configuration Manager are prevented. |
-| [Decision WD-104](../about/decision-register.md#wd-104) | Where the developer workbook and implementation guide live. |
+| [Recommendation WD-016](../about/decision-register.md#wd-016) | The attribute that anchors a person across systems. |
+| [Recommendation WD-034](../about/decision-register.md#wd-034) | Which book defines what each extensionAttribute slot holds. |
+| [Recommendation WD-078](../about/decision-register.md#wd-078) | How overlaps between Intune, Arc, Ansible and Configuration Manager are prevented. |
+| [Recommendation WD-104](../about/decision-register.md#wd-104) | Where the developer workbook and implementation guide live. |
 
 : Plan {.striped .hover}
 

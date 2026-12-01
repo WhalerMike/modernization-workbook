@@ -219,18 +219,18 @@ options {
     allow-transfer { none; };
     dnssec-validation auto;
     // Private namespaces have no DNSSEC chain, and the VPC Resolver strips DNSSEC data
-    validate-except { "aws.corp.agency.gov"; "corp.agency.gov"; "internal"; };
+    validate-except { "aws.corp.agency.example"; "corp.agency.example"; "internal"; };
     // Internet-bound: the governed upstream (agency resolvers, then Protective DNS)
     forward only;
     forwarders { 10.1.0.10; 10.1.0.11; };
 };
 
 // Cloud names to the VPC Resolver of this VPC (VPC+2); private hosted zones are associated here
-zone "aws.corp.agency.gov" { type forward; forward only; forwarders { 10.20.0.2; }; };
+zone "aws.corp.agency.example" { type forward; forward only; forwarders { 10.20.0.2; }; };
 zone "compute.internal"    { type forward; forward only; forwarders { 10.20.0.2; }; };
 
 // On-premises names to the agency resolvers
-zone "corp.agency.gov"     { type forward; forward only; forwarders { 10.1.0.10; 10.1.0.11; }; };
+zone "corp.agency.example"     { type forward; forward only; forwarders { 10.1.0.10; 10.1.0.11; }; };
 ```
 
 On OCI, the same file forwards `oraclevcn.com`, the agency's OCI private zones and Oracle private endpoint names, such as `<prefix>.adb.<region>.oraclecloud.com` for an Autonomous Database, to `169.254.169.254`, or to a listening endpoint from another VCN.[^cdns-oci-vcndns][^cdns-b08-c07] On Azure, the same file forwards the agency's Azure namespaces and each private endpoint service's public zone (for example `blob.core.windows.net`) to `168.63.129.16`, or to the Private Resolver's inbound endpoint when the BIND server is in a different virtual network.[^cdns-az-vnetdns][^cdns-b08-c07]

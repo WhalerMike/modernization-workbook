@@ -292,7 +292,7 @@ The setting changes where Office saves labeling metadata for Word, Excel and Pow
 | Apps and services built on the MIP SDK | 1.7 |
 | Exchange mail flow rules | None that read label custom properties on attachments (the rules in [Chapter 06](06-exchange-message-encryption.md) don't) |
 
-Roles: at least DLP Compliance Management or Information Protection Admin; Security Administrator or Compliance Administrator also work.[^c07-coauth] Availability: co-authoring on encrypted documents is Available in GCC.[^c07-gcc] Co-authoring isn't supported for labels with expiry or Double Key Encryption, which the program keeps out of SharePoint anyway.[^c07-coauth]
+Roles: at least DLP Compliance Management or Information Protection Admin; Security Administrator or Compliance Administrator also work.[^c07-coauth] Availability: co-authoring on encrypted documents is Available in GCC.[^c07-gcc] Co-authoring isn't supported for labels with expiry or Double Key Encryption, which the workbook recommends keeping out of SharePoint anyway.[^c07-coauth]
 
 ### Pilot {#b20-07-pilot-coauth}
 

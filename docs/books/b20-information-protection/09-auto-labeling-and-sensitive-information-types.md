@@ -66,7 +66,7 @@ Purview offers four kinds of classifier. Each climbs a rung in precision and in 
 **Authority:** Risk-based recommended (the workbook's position: climb only as far as the false-positive rate requires). EDM is the rung to reach for when a pattern-based type produces more false positives than the policy owner accepts and the agency holds the source table: an EDM match has to be a real value from the agency's data, so a nine-digit number that isn't in the table doesn't match.[^c09-edm]
 **Applies:** EDM and trainable classifiers are License-dependent; check the plan in the Purview service description.[^c09-licensing] Environment-dependent as shown in [Prerequisites](#prerequisites).
 
-The program keeps a **classifier register**, one row per classifier: what it detects, which label or DLP rule uses it, the policy owner, the confidence and count used, the last tuning date and the false-positive rate at that date. A classifier that nobody owns is a source of false positives nobody will fix.
+The workbook recommends a **classifier register**, one row per classifier: what it detects, which label or DLP rule uses it, the policy owner, the confidence and count used, the last tuning date and the false-positive rate at that date. A classifier that nobody owns is a source of false positives nobody will fix.
 
 ## Confidence, count and proximity
 

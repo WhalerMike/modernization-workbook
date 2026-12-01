@@ -116,7 +116,7 @@ Because the fabric is a contract, more than one product can fill each role. The 
 | Federal rollup | Agency and federal visibility | CDM's Agency and Federal Dashboards; agency dashboards receive information from CDM tools and push summarized information onward[^c02-cdm] |
 | Attestation | Machine-readable assessment evidence | OSCAL assessment results and POA&M, assembled for the authorization package[^c02-oscal] |
 
-The guardrail is the same in every row: the program mandates the contract, never the vendor. Any lake that ingests the record set, any hub that correlates on the authoritative `asset_id`, and any pipeline that emits the assessment evidence is admissible. The one product position the program holds firmly is negative: no stack's own inventory is the join key.
+The guardrail is the same in every row: the workbook recommends specifying the contract, never the vendor. Any lake that ingests the record set, any hub that correlates on the authoritative `asset_id`, and any pipeline that emits the assessment evidence is admissible. The one product position the workbook holds firmly is negative: no stack's own inventory is the join key.
 
 ## The continuous-monitoring pipeline
 

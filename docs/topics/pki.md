@@ -38,9 +38,9 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | Page | What it is |
 |---|---|
 | [PKI and Certificates: Hardening, Cloud PKI and the Lifecycle Platform](../project-plans/pki-certificates.md) | Book 07's six waves, from AD CS hardening to decommissioning, tied to the program's certificate tasks. |
-| [Decision WD-029](../about/decision-register.md#wd-029) | How many certificate-lifecycle platforms the PKI book recommends. |
-| [Decision WD-052](../about/decision-register.md#wd-052) | How certificates are handled outside the PKI book. |
-| [Decision WD-119](../about/decision-register.md#wd-119) | How the PKI book frames PIV and cloud authentication. |
+| [Recommendation WD-029](../about/decision-register.md#wd-029) | How many certificate-lifecycle platforms the PKI book recommends. |
+| [Recommendation WD-052](../about/decision-register.md#wd-052) | How certificates are handled outside the PKI book. |
+| [Recommendation WD-119](../about/decision-register.md#wd-119) | How the PKI book frames PIV and cloud authentication. |
 
 : Plan {.striped .hover}
 

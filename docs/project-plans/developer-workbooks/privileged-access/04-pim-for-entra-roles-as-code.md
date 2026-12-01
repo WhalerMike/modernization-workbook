@@ -647,7 +647,7 @@ OMB M-22-09 asks agencies to move from static roles toward more granular, dynami
 | Danger | What happens | The guard |
 |---|---|---|
 | Approval switched on before the emergency accounts hold Global Administrator | The documented lockout | PA-PIM-02 reads the tenant and blocks every write |
-| Approval with no approver | The default approvers are the people the program keeps eligible | PA-PIM-01 blocks the file |
+| Approval with no approver | The default approvers are the people the agency keeps eligible | PA-PIM-01 blocks the file |
 | The context set before its Conditional Access policy is On | Activation falls back to MFA only if no policy targets the context; an off or report-only policy enforces nothing | PA-PIM-05; `-Apply` needs `-ActivationGateChecked` |
 | A write nobody saw | The tenant changes from a copied script | Dry run by default; `-Apply` only from a reviewed plan; a read-only client throws on any write |
 | A write identity with read-write on everything | One stolen secret changes every role | Separate tasks and apps; the dry run's app holds no write permission; a test pins each task's permissions |

@@ -20,7 +20,7 @@ last-reviewed: 2026-11-28
 
 ## Introduction (3 minutes)
 
-The program's AWS estate is in AWS GovCloud (US) and its Oracle Cloud tenancy is in Oracle's US Government Cloud (realm OC2), and on November 24, 2026 the program added both clouds' workload identities to this track ([WD-171](../../about/decision-register.md#wd-171)). A workload in AWS or OCI that holds an access key is a service account with a password that never expires, in a console nobody in identity governance opens. This module brings those identities under the same rules as the rest of the track: listed, joined to a record with two owners and a sponsor, with every long-lived credential an exception with a replace-by date, and every trust no wider than its workload needs.
+The program's AWS estate is in AWS GovCloud (US) and its Oracle Cloud tenancy is in Oracle's US Government Cloud (realm OC2), and on November 24, 2026 the program added both clouds' workload identities to this track ([recommendation WD-171](../../about/decision-register.md#wd-171)). A workload in AWS or OCI that holds an access key is a service account with a password that never expires, in a console nobody in identity governance opens. This module brings those identities under the same rules as the rest of the track: listed, joined to a record with two owners and a sponsor, with every long-lived credential an exception with a replace-by date, and every trust no wider than its workload needs.
 
 Take it after Modules 1 and 4. Module 1 builds the register for Entra ID and Active Directory; this module adds the other two clouds' identities to the same record.
 
@@ -56,7 +56,7 @@ Modules 1 and 4, and PowerShell 7.1 or later with Pester 5. No AWS account, OCI 
 
 Read Chapter 13's [What AWS, Oracle and Microsoft say](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#what-aws-oracle-and-microsoft-say). Notice three things.
 
-- **The target is temporary credentials.** AWS says to require workloads to use temporary credentials with IAM roles and, where possible, not to create access keys. Oracle recommends instance principals, and rotating API keys every 90 days or less. The workbook recommends making every long-lived credential an exception with a replacement date ([WD-171](../../about/decision-register.md#wd-171)).
+- **The target is temporary credentials.** AWS says to require workloads to use temporary credentials with IAM roles and, where possible, not to create access keys. Oracle recommends instance principals, and rotating API keys every 90 days or less. The workbook recommends making every long-lived credential an exception with a replacement date ([recommendation WD-171](../../about/decision-register.md#wd-171)).
 - **GovCloud is not commercial AWS.** It has one IAM control plane and no global STS endpoint, no role between a GovCloud account and a standard one, and a root user with no console sign-in. IAM Roles Anywhere works, but it can't fetch revocation lists from a certificate's CRL distribution points, so CRLs have to be imported.
 - **OCI's workloads are principals.** An instance principal or a resource principal is authorized through a dynamic group, whose matching rule decides its members, and a dynamic group has no permissions until a policy names it. Anyone who can sign in to an instance acts with its rights.
 
@@ -68,7 +68,7 @@ Read the guide's [Step 1g](../../books/guides/non-person-identity-implementation
 
 Then read Chapter 13's [inputs](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#the-inputs) and [Start with the vendors' own reads](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#start-with-the-vendors-own-reads). The credential report covers only the first two access keys of each user and leaves out service-specific credentials, which is why the kit reads `access-keys.json` and `service-specific-credentials.json` too. `ListRoles` and `ListUsers` don't return tags, which is why Step 1g runs `list-role-tags` and `list-user-tags`.
 
-**The join.** Every role, workload IAM user, OCI user holding a credential and dynamic group carries four tags: `SystemId` (the record), `Owner1` and `Owner2` (the two technical owners) and `Sponsor` ([WD-172](../../about/decision-register.md#wd-172)). Each owner has its own key, because AWS tag values allow only letters, numbers, spaces and `_ . : / = + - @`, so no comma or semicolon. An identity with no tags or record is an orphan, under the guide's [orphan rule](../../books/guides/non-person-identity-implementation.md#orphans): disable first, then a person acts.
+**The join.** Every role, workload IAM user, OCI user holding a credential and dynamic group carries four tags: `SystemId` (the record), `Owner1` and `Owner2` (the two technical owners) and `Sponsor` ([recommendation WD-172](../../about/decision-register.md#wd-172)). Each owner has its own key, because AWS tag values allow only letters, numbers, spaces and `_ . : / = + - @`, so no comma or semicolon. An identity with no tags or record is an orphan, under the guide's [orphan rule](../../books/guides/non-person-identity-implementation.md#orphans): disable first, then a person acts.
 
 ## Unit 3: The checks, and VK-NPI-10 (6 minutes)
 
@@ -492,7 +492,7 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 ::: {.callout-tip collapse="true"}
 ## Check your answers
 1. **b.** Taught in Chapter 13's [What AWS, Oracle and Microsoft say](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#what-aws-oracle-and-microsoft-say).
-2. **b.** Taught in the guide's [Step 1h](../../books/guides/non-person-identity-implementation.md#step-1h-oci) join and Chapter 13's [inputs](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#the-inputs) ([WD-172](../../about/decision-register.md#wd-172)); AWS tag values allow no comma or semicolon.
+2. **b.** Taught in the guide's [Step 1h](../../books/guides/non-person-identity-implementation.md#step-1h-oci) join and Chapter 13's [inputs](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#the-inputs) ([recommendation WD-172](../../about/decision-register.md#wd-172)); AWS tag values allow no comma or semicolon.
 3. **b.** Taught in Chapter 13's [checks](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#the-code-what-examplesnon-person-identity-adds); Lab 1, step 4.
 4. **b.** Taught in Chapter 13's [What AWS, Oracle and Microsoft say](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#what-aws-oracle-and-microsoft-say): auth tokens and customer secret keys don't expire (NPI-OCI-04).
 5. **c.** Taught in Lab 1, step 5: a missing file is a Warn, never a Pass, and the kit never calls AWS.

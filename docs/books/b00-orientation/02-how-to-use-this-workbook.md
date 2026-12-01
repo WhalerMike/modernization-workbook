@@ -36,6 +36,12 @@ The numbering follows the dependency chain [Chapter 01](01-why-modernize-now.md)
 
 The books are written to be read in any order. Each one states what it assumes and links to the book that carries a topic in depth rather than repeating it. When two books touch the same subject, one is the authoritative home and the other links to it. Book 01, for example, is the canonical source for the program's phases and gates, and every other book, including this one, uses its phase names.
 
+## What "the program" means {#the-program}
+
+When a page says "the program", it means the modernization program an agency runs when it adopts the workbook. The books illustrate that program with a model one, the Federal Modernization Program, whose charter is [Chapter 03](03-the-charter.md). The model isn't a real agency's program, and no agency's facts are in it. Its prerequisites, phases, gates and standards are the workbook's recommendations, written as if an agency had adopted them so that each book can show the work end to end. An agency that adopts the workbook makes them its own program's decisions, or changes them.
+
+Two short names come from that pairing. **FMP**, for Federal Modernization Program, names the model program's artifacts and the example kits' commands (`FMP_NNN_Short_Title_vMajor.Minor.md`, `Get-FMPForestTopology`, `fmp zta`). **FMW**, for Federal Modernization Workbook, is the site and its own tooling (the `\FMW\` scheduled-task folder, the `Fmw` PowerShell modules). The [Glossary](../../reference/glossary.md) defines these and the workbook's other terms, from MSA and ZTA to the kinds of page.
+
 ## Every book asks four questions
 
 Each book opens with one question, its **Why**, and then answers three more. The four questions are the same in every book so that a reader who has learned one can find their way through any other.
@@ -137,7 +143,7 @@ Nobody needs to read the whole workbook. These paths start with the chapters tha
 | **Program and project managers** | This book, Chapters 03 and 05 to 10 and Appendix A | [Book 01, Chapter 12](../b01-transformation-arc/12-migration-roadmap.md) for the roadmap; the Who chapter of each book in the portfolio |
 | **Architects** | This book, Chapters 01, 04 and 05; [Book 01](../b01-transformation-arc/index.md), all of it | [Book 02](../b02-identity/index.md) and [Book 05](../b05-devices/index.md), then [Books 08](../b08-ddi/index.md) to [10](../b10-cloud-boundary/index.md) |
 | **Engineers doing the work** | This book, Chapter 08; [Book 02, Chapter 07](../b02-identity/07-read-only-discovery.md) for read-only discovery | The How chapters and assessment appendices of the book for your domain |
-| **Authorizing officials, ISSOs and assessors** | [Book 10, Chapters 03, 08 and 11](../b10-cloud-boundary/index.md); [Book 11, Chapters 03, 08 and 10](../b11-zero-trust/index.md) | This book, Appendix A, for control traceability |
+| **Authorizing officials, information system security officers (ISSOs) and assessors** | [Book 10, Chapters 03, 08 and 11](../b10-cloud-boundary/index.md); [Book 11, Chapters 03, 08 and 10](../b11-zero-trust/index.md) | This book, Appendix A, for control traceability |
 | **HR and identity data owners** | [Book 03](../b03-hr-identity/index.md), Chapters 01 to 03 | [Book 02, Chapter 06](../b02-identity/06-who-owns-the-migration.md) for who owns the migration |
 
 Training and education have their own book, [Book 16, People: Training & Education](../b16-people/index.md). For a quick team briefing, the narrated presentations are the fastest route.
@@ -210,4 +216,4 @@ The workbook is maintained in public. If a claim is wrong, a source has changed,
 [^c02-m2322]: Office of Management and Budget, M-23-22, *Delivering a Digital-First Public Experience*, September 22, 2023, §II (scope) and §III.A.5 ("Agencies shall encrypt all web traffic across their websites and digital services as HTTPS, including both public-facing (internet-facing) and internal-facing traffic"), <https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf> (accessed Oct 23, 2026).
 [^c02-idea]: 21st Century Integrated Digital Experience Act, Pub. L. 115-336, §3(a) and §3(c), December 20, 2018, <https://www.govinfo.gov/content/pkg/PLAW-115publ336/html/PLAW-115publ336.htm> (accessed Oct 23, 2026).
 [^c02-794d]: 29 U.S.C. §794d(a)(1)(A)(i) (2023 edition), <https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap16-subchapV-sec794d.htm> (accessed Oct 23, 2026).
-[^c02-csf]: NIST, *The NIST Cybersecurity Framework (CSF) 2.0*, CSWP 29, February 26, 2024, §2, <https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf> (accessed Oct 23, 2026).
+[^c02-csf]: NIST, *The NIST Cybersecurity Framework (CSF) 2.0*, NIST Cybersecurity White Paper (CSWP) 29, February 26, 2024, §2, <https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf> (accessed Oct 23, 2026).

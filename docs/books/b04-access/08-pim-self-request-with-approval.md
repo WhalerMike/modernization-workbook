@@ -420,7 +420,7 @@ The program routes approval requests to the tier's approver group and every acti
 | Administrators aren't using their privileged roles | Low | 0 to 100 days | Feeds access reviews: eligibility never activated is eligibility to remove |
 | The organization doesn't have Microsoft Entra ID P2 or Microsoft Entra ID Governance | Low | None | The license dependency in the prerequisites |
 
-The "assigned outside" alert, and its email to Privileged Role Administrators, Security Administrators and Global Administrators, can be toggled; the program keeps both on and also forwards the underlying audit event to the SIEM. The Graph API for PIM alerts is beta only, so alert state is read in the admin center or through the audit log rather than through a v1.0 contract.[^c08-apis]
+The "assigned outside" alert, and its email to Privileged Role Administrators, Security Administrators and Global Administrators, can be toggled; the workbook recommends keeping both on and also forwarding the underlying audit event to the SIEM. The Graph API for PIM alerts is beta only, so alert state is read in the admin center or through the audit log rather than through a v1.0 contract.[^c08-apis]
 
 ### Step 8 — Access reviews of eligibility {#step-8-access-reviews-of-eligibility}
 
@@ -453,7 +453,7 @@ This is the step most often missed, and missing it is a control failure.
 | Microsoft Entra audit logs | 7 days (Free); 30 days (P1, P2)[^c08-retention] |
 | Microsoft Entra sign-in logs | 7 days (Free); 30 days (P1, P2)[^c08-retention] |
 
-Thirty days doesn't meet an AU-11 retention parameter under any federal baseline the program uses. Route the audit and sign-in logs through Azure Monitor diagnostic settings to the program's Log Analytics workspace (and a storage account where the agency requires one), inside the authorization boundary, at the program's 365-day retention in [Book 02, Chapter 10](../b02-identity/10-migrating-and-governing.md#monitoring-audit-and-compliance) or the agency's authorized AU-11 value if longer.[^c08-retention]
+Thirty days doesn't meet an AU-11 retention parameter under any federal baseline an agency uses. Route the audit and sign-in logs through Azure Monitor diagnostic settings to the program's Log Analytics workspace (and a storage account where the agency requires one), inside the authorization boundary, at the program's 365-day retention in [Book 02, Chapter 10](../b02-identity/10-migrating-and-governing.md#monitoring-audit-and-compliance) or the agency's authorized AU-11 value if longer.[^c08-retention]
 
 - **Retention changes aren't retroactive.** Data that has aged out can't be recovered unless it was already exported.[^c08-retention] Configure the export before go-live.
 - **Correlate an activation by request, not by session.** Use the role assignment request ID to join request, approval, activation and deactivation events.[^c08-audit]

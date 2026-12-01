@@ -434,7 +434,7 @@ Joining doesn't bypass cross-tenant access settings. Each pair of tenants needs 
 
 Microsoft's limitations page adds what matters for planning. Teams collaboration assumes reciprocally provisioned B2B **members**. Cross-tenant synchronization makes new users members by default but leaves existing guests as guests unless the mapping is set to apply always. Contact objects that collide with provisioned users aren't converted. Purview and Intune don't yet support multitenant organization capabilities, and resetting redemption for a B2B user is disabled inside one.[^aC4-mto-limits]
 
-The program's rules, as design guidance:
+What the workbook recommends, as design guidance:
 
 1. **Agency-owned tenants only.** A partner tenant never joins the agency's multitenant organization, so in-organization external members are always the agency's own people.
 2. **Templates are reviewed before the first join.** Because a configured template overwrites every pair's settings when a tenant joins, the template values sit in the repository with the cross-tenant settings ([Chapter 10](10-access-as-code-and-evidence.md)), and `templateApplicationLevel` is `newPartners` unless the tenant record says otherwise.

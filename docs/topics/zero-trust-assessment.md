@@ -34,7 +34,7 @@ The project plan and the workbook's recommendations, with their reasons and opti
 
 | Page | What it is |
 |---|---|
-| [Decision WD-066](../about/decision-register.md#wd-066) | Which governs when the assessment tool and a directive's published list conflict. |
+| [Recommendation WD-066](../about/decision-register.md#wd-066) | Which governs when the assessment tool and a directive's published list conflict. |
 
 : Plan {.striped .hover}
 

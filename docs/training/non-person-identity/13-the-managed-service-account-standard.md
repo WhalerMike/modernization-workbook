@@ -254,7 +254,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/non-person-identity-code/n
     }
     ```
 
-    Both rows carry a `RequestId`, a `ChangeRecord` and their `Tags` (the request's tags, which Chapter 06 writes as the new account's AD description, [WD-175](../../about/decision-register.md#wd-175)), and only the gMSA has a retriever group.
+    Both rows carry a `RequestId`, a `ChangeRecord` and their `Tags` (the request's tags, which Chapter 06 writes as the new account's AD description, [WD-175](../../about/decision-register.md#wd-175), in force on the AD side under [WD-176](../../about/decision-register.md#wd-176)), and only the gMSA has a retriever group.
 
 4. **Read the certifications and the ServiceNow findings:**
 
@@ -379,11 +379,11 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 ::: {.callout-tip collapse="true"}
 ## Check your answers
-1. **b.** Taught in [Who does what](../../books/guides/msa-request-pack.md#msa-standard-roles) ([WD-162](../../about/decision-register.md#wd-162)).
-2. **b.** Taught in [Who does what](../../books/guides/msa-request-pack.md#msa-standard-roles) ([WD-163](../../about/decision-register.md#wd-163)); SailPoint never writes a gMSA, and ServiceNow's Active Directory spoke isn't used.
-3. **b.** Taught in [the settings](../../books/guides/msa-request-pack.md#msa-standard-settings) ([WD-160](../../about/decision-register.md#wd-160)).
+1. **b.** Taught in [Who does what](../../books/guides/msa-request-pack.md#msa-standard-roles) ([recommendation WD-162](../../about/decision-register.md#wd-162)).
+2. **b.** Taught in [Who does what](../../books/guides/msa-request-pack.md#msa-standard-roles) ([recommendation WD-163](../../about/decision-register.md#wd-163)); SailPoint never writes a gMSA, and ServiceNow's Active Directory spoke isn't used.
+3. **b.** Taught in [the settings](../../books/guides/msa-request-pack.md#msa-standard-settings) ([recommendation WD-160](../../about/decision-register.md#wd-160)).
 4. **b.** Automation supports the requirements and provides evidence for them; the assessor decides. Taught in [Machines run the steps; people decide](../../books/guides/msa-request-pack.md#msa-standard).
-5. **b.** Taught in [the settings](../../books/guides/msa-request-pack.md#msa-standard-settings) ([WD-166](../../about/decision-register.md#wd-166)) and Chapter 12's [checks](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md#the-code-what-examplesnon-person-identity-adds).
+5. **b.** Taught in [the settings](../../books/guides/msa-request-pack.md#msa-standard-settings) ([recommendation WD-166](../../about/decision-register.md#wd-166)) and Chapter 12's [checks](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md#the-code-what-examplesnon-person-identity-adds).
 :::
 
 ## Summary (2 minutes)

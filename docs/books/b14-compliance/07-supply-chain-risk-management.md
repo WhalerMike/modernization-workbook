@@ -360,7 +360,7 @@ M-26-05's cloud footnote completes the picture. Where the agency adopts an SBOM 
 
 ## Supplier disclosure
 
-SR-6 asks the agency to assess suppliers; SR-8 asks for agreements under which suppliers notify it of compromises and assessment results.[^c07-sp80053] The program keeps a supplier record for every producer whose components appear in a production SBOM or who provides a cloud service in the boundary. The source's matrix named specific vendors with FedRAMP package identifiers; those identifiers aren't carried, because certification status changes and must be read from the Marketplace at the time of review.
+SR-6 asks the agency to assess suppliers; SR-8 asks for agreements under which suppliers notify it of compromises and assessment results.[^c07-sp80053] The workbook recommends keeping a supplier record for every producer whose components appear in a production SBOM or who provides a cloud service in the boundary. The source's matrix named specific vendors with FedRAMP package identifiers; those identifiers aren't carried, because certification status changes and must be read from the Marketplace at the time of review.
 
 | Field | What the program records |
 |---|---|

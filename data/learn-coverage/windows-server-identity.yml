@@ -1300,6 +1300,7 @@ pages:
   - docs/project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md
   - docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md
   - docs/project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md
+  - docs/reference/glossary.md
   - docs/reference/source-register.md
   - examples/msa-request-pack/decision-paper/msa-decision-paper.html
   - examples/msa-request-pack/proposal/proposal_content.py
@@ -1738,6 +1739,7 @@ pages:
   - docs/books/guides/service-account-migration.md
   - docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md
   - docs/project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md
+  - docs/reference/glossary.md
   - examples/msa-request-pack/decision-paper/forest-readiness-paper.html
   - examples/msa-request-pack/decision-paper/msa-decision-paper.html
   - examples/msa-request-pack/proposal/proposal_content.py
@@ -1855,6 +1857,7 @@ pages:
   - docs/books/b02-identity/02-the-structural-problem.md
   - docs/books/b02-identity/08-assessing-the-forest.md
   - docs/books/b05-devices/01-why-group-policy-cant-come-to-the-cloud.md
+  - docs/reference/glossary.md
   - docs/reference/source-register.md
 - path: WindowsServerDocs/identity/ad-ds/manage/group-policy/group-policy-scope.md
   url: https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-policy/group-policy-scope

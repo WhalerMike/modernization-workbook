@@ -40,10 +40,10 @@ The project plan and the workbook's recommendations, with their reasons and opti
 |---|---|
 | [Identity Lifecycle & Provisioning: HR-Driven Identity](../project-plans/identity-lifecycle.md) | A sample PMP-style project plan for the Identity Lifecycle & Provisioning project, built from Book 03, Chapter 12: a work breakdown by Book 03 phase, a computed critical path that shows why the HR feed is among the program's most… |
 | [Contractors as Oracle Contingent Workers: Choosing the Contractor Source of Truth](../evaluations/oracle-contingent-worker-contractor-source.md) | Research under review: whether contractors could be recorded as Oracle Fusion Cloud HCM contingent workers so one HR feed drives employees and contractors into Entra ID. |
-| [Decision WD-015](../about/decision-register.md#wd-015) | The order in which a leaver's access ends. |
-| [Decision WD-073](../about/decision-register.md#wd-073) | Where contractor identities are sourced from. |
-| [Decision WD-101](../about/decision-register.md#wd-101) | CISA's Hybrid Identity Solutions Guidance and what "source of identity" means. |
-| [Decision WD-134](../about/decision-register.md#wd-134) | The Entra user type external partner persons receive. |
+| [Recommendation WD-015](../about/decision-register.md#wd-015) | The order in which a leaver's access ends. |
+| [Recommendation WD-073](../about/decision-register.md#wd-073) | Where contractor identities are sourced from. |
+| [Recommendation WD-101](../about/decision-register.md#wd-101) | CISA's Hybrid Identity Solutions Guidance and what "source of identity" means. |
+| [Recommendation WD-134](../about/decision-register.md#wd-134) | The Entra user type external partner persons receive. |
 
 : Plan {.striped .hover}
 

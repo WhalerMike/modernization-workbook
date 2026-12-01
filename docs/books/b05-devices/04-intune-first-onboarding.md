@@ -272,7 +272,7 @@ A finding this section addresses is ready for closure when every applicable stat
 | Device limit restriction | Caps how many devices one user can enroll; the default policy's limit can be raised to at most 15[^c04-z-limit][^c04-z-limit-max] | Optional; set to the program's per-user allowance |
 | Stale-device cleanup and decommissioning | Hides, retires, wipes and deletes records in a fixed order | Program design over Microsoft's mechanics, in [Chapter 10](10-operating-and-evidencing-the-fleet.md#stale-records) |
 
-The ownership classification the program uses, from Microsoft's rules for how each enrollment path sets ownership:[^c04-corp-ids]
+The ownership classification the workbook recommends, from Microsoft's rules for how each enrollment path sets ownership:[^c04-corp-ids]
 
 | Enrollment path | Ownership Intune records | Program use |
 |---|---|---|

@@ -32,7 +32,7 @@ But a gMSA works only while Active Directory is authoritative. So converting isn
 | AC-2 Account Management; IA-5 | KSI-IAM-SNU (AC-2); KSI-IAM-APM (IA-5) | `findings.json`, NPI-KRB-01 to -07, -09 and -10 |
 | AC-6 Least Privilege; CM-5 Access Restrictions for Change | KSI-IAM-ELP, KSI-IAM-JIT (AC-6); KSI-CMT-RVP (CM-5) | `Get-NpiKrbRequiredRight` for the read and write tasks; `runBy` in `calls-ch06.json`; `password-retrievers.json` |
 | AC-2(1) Automated System Account Management; AC-5 Separation of Duties | KSI-IAM-JIT | The `Refused` rows and `runAs` in each apply folder: the pipeline sends only its steps, a person only the dMSA steps |
-| AC-2; CM-3 | KSI-IAM-SNU; KSI-CMT-LMC | `RequestId` and `ChangeRecord` on every write in `kerberos-plan.json` and `results.json`, and the tags on every create ([WD-175](../../about/decision-register.md#wd-175)) |
+| AC-2; CM-3 | KSI-IAM-SNU; KSI-CMT-LMC | `RequestId` and `ChangeRecord` on every write in `kerberos-plan.json` and `results.json`, and the tags on every create ([WD-175](../../about/decision-register.md#wd-175), in force on the AD side under [WD-176](../../about/decision-register.md#wd-176)) |
 | CM-8 System Component Inventory; AC-2 | KSI-PIY-GIV; KSI-IAM-SNU | `island-list.csv`; `reconciliation.json` |
 | CM-3; AC-2(3) Disable Accounts | KSI-CMT-LMC; KSI-IAM-AAM | `results.json` and `manifest.json` in each apply folder, each write re-read |
 
@@ -533,7 +533,7 @@ Remove-Item -Recurse -Force out/kerberos-test*
 
 ::: {.callout-tip collapse="true"}
 ## Check your answers
-1. **b.** Chapter 03's rule for an account kept on Kerberos, recorded by D08 ([WD-165](../../about/decision-register.md#wd-165)); a kept gMSA or dMSA has the same bound, and needs an SPN owner only if it has SPNs. Taught in [The context the code depends on](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-context-the-code-depends-on).
+1. **b.** Chapter 03's rule for an account kept on Kerberos, recorded by D08 ([recommendation WD-165](../../about/decision-register.md#wd-165)); a kept gMSA or dMSA has the same bound, and needs an SPN owner only if it has SPNs. Taught in [The context the code depends on](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-context-the-code-depends-on).
 2. **b.** NPI-KRB-04. Taught in [The check and the plan](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-check-and-the-plan) and the chapter's [Lab 1](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#lab-1-fixtures-no-tenant).
 3. **c.** Never delete. Taught in [The check and the plan](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-check-and-the-plan) and the chapter's [Dangers](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#dangers).
 4. **b.** Taught in [The separate write path](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md#the-separate-write-path).

@@ -118,7 +118,7 @@ The path shows where schedule risk sits. Every week lost in assessment or attrib
 
 The program needs no license of its own, but the services it orchestrates do. The master plan listed the licenses below; the table states each as of October 2026, with the corrections noted. Plan by license tier, not price, and check availability in the agency's own cloud: feature sets in the Microsoft government clouds lag the commercial cloud ([Book 10, Chapter 04](../b10-cloud-boundary/04-gcc-and-the-feature-gap.md)).
 
-| Service | What the program uses it for | License it needs | Needed by |
+| Service | What the workbook recommends it for | License it needs | Needed by |
 |---|---|---|---|
 | Microsoft Entra ID | Conditional Access, dynamic groups, HR-driven provisioning | Entra ID P1[^c05-entra] | Phase 1 |
 | Microsoft Entra ID | PIM and risk-based Conditional Access (ID Protection) | Entra ID P2 or Entra ID Governance for PIM; P2 for ID Protection[^c05-entra] | Phase 1 (PIM for Tier 0), Phase 2 at scale |

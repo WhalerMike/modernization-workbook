@@ -35,7 +35,7 @@ Once identity ([Chapter 04](04-identity-transformation.md)), policy ([Chapter 05
 | State | Primary auth | Managed by | When to use |
 |-------|--------------|------------|-------------|
 | **Domain-joined** (legacy) | AD Kerberos | Group Policy | Migration origin |
-| **Entra registered**[^c07-registered] | Personal device with a work account added | Intune (optional) | Bring-your-own-device and mobile scenarios; the program keeps it to a minimum for government-furnished equipment |
+| **Entra registered**[^c07-registered] | Personal device with a work account added | Intune (optional) | Bring-your-own-device and mobile scenarios; the workbook recommends keeping it to a minimum for government-furnished equipment |
 | **Hybrid joined**[^c07-hybrid] | AD and Entra ID together | Group Policy and Intune | Transition state, not a target |
 | **Entra joined** | Entra ID | Intune | Target for user PCs |
 | **Arc-connected server**[^c07-arc] | OS logon unchanged; system-assigned managed identity for Azure-plane operations | Azure Arc, Azure Policy and machine configuration | Target for servers |
@@ -75,7 +75,7 @@ Duration depends mostly on the Kerberos-application inventory, so budget per app
 
 ### Where compute runs
 
-Arc changes how a server is governed, not where it runs, and the program keeps it that way until the application is ready to move. Every synchronous call between an application and its authoritative data pays the network's propagation delay once, and no amount of bandwidth removes it. Separating an application from its data therefore multiplies that delay by the number of round trips a business transaction makes. The workbook recommends that an application's compute stays co-located with its authoritative data until transaction profiling shows the round-trip count has been reduced: by consolidating fine-grained calls into one, moving work off the user's critical path with asynchronous processing, caching repeat reads, batching operations, and reusing connections. That check is a gate in the migration plan, not a network purchase. [Book 09](../b09-network/index.md) covers the network physics behind it.
+Arc changes how a server is governed, not where it runs, and the workbook recommends keeping it that way until the application is ready to move. Every synchronous call between an application and its authoritative data pays the network's propagation delay once, and no amount of bandwidth removes it. Separating an application from its data therefore multiplies that delay by the number of round trips a business transaction makes. The workbook recommends that an application's compute stays co-located with its authoritative data until transaction profiling shows the round-trip count has been reduced: by consolidating fine-grained calls into one, moving work off the user's critical path with asynchronous processing, caching repeat reads, batching operations, and reusing connections. That check is a gate in the migration plan, not a network purchase. [Book 09](../b09-network/index.md) covers the network physics behind it.
 
 ## Kerberos and SPN retirement
 

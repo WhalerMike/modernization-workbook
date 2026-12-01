@@ -120,7 +120,7 @@ A DNS program that runs alongside AD retirement has to account for every categor
 
 - **Locator records** stay resolvable, served by AD DNS or a DDI platform that accepts secure registration from domain controllers, until every workload that queries them has moved to token-based authentication. If Kerberos is retired in parallel, the records can be allowed to lapse, but on a coordinated timeline, not by accident.
 - **Conditional forwarders** are inventoried, tested for reachability over DNS (not just ICMP) and reprovisioned as forwarding rules in the policy plane. Forwarders that point at retired servers are retired, not carried forward.
-- **The internal namespace itself**, such as `agency.gov`'s internal view or a legacy `agency.local`, is created explicitly as a zone in the replacement platform and populated from the record export. Nothing creates it by default.
+- **The internal namespace itself**, such as the internal view of `agency.example` or a legacy `agency.local`, is created explicitly as a zone in the replacement platform and populated from the record export. Nothing creates it by default.
 - **Dynamic registration** is re-established for each client population: DHCP-driven registration on the DDI platform for on-premises devices, cloud registration for cloud VMs, with the ownership and credential choices above decided deliberately.
 - **GlobalNames, reverse zones and signed zones** each move by their own method ([Chapter 10](10-migration-sequence.md) for the first two, [Chapter 06](06-dns-identity-and-dnssec.md) for signing).
 

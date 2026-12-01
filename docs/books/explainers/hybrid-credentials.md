@@ -139,7 +139,7 @@ The table brings the four paths together. Each cell is *issuer / renewer*. The P
 
 - [Book 06, Chapter 10](../b06-data-platform/10-arc-deployment-sequencing.md): the SQL Server 2022 Key Vault certificate is rotated automatically when service-managed; only the customer-managed pattern needs the owner.
 - [Book 06, Chapter 22](../b06-data-platform/22-where-sql-server-touches-adcs.md) and [Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md): Entra ID doesn't renew certificate credentials; Key Vault and the Arc extension, or the owner, do. Book 06 Chapter 22 also adds the KeySpec test, and Book 04 Chapter 05 notes that managed identities work on Arc-enabled servers too.
-- [Book 07, Chapter 06](../b07-pki/06-device-and-user-certificates.md): the federal name-based strong-mapping option, and why the program uses high affinity where the federal CBA guide suggests low.
+- [Book 07, Chapter 06](../b07-pki/06-device-and-user-certificates.md): the federal name-based strong-mapping option, and why the workbook recommends high affinity where the federal CBA guide suggests low.
 - [Book 09, Chapter 07](../b09-network/07-network-access-control.md): the NPS extension's own two-year certificate, and the NAC server certificate path narrowed to an Adaptable driver or manual signing request.
 
 ## Status and review

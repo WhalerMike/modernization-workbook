@@ -55,9 +55,9 @@ By the end of this module you can:
 Read the standard's [Set it up once](../../books/guides/msa-request-pack.md#msa-standard-setup), then the guide's [A2](../../books/guides/service-account-migration.md#migration-a) for the key. At an agency that hasn't taken these settings as decisions yet, the request pack's [forest readiness decision paper](../../books/guides/msa-request-pack.md#decision-paper) puts them to its working group first. The order matters:
 
 1. **The KDS root key.** One per forest. A Domain Admin or Enterprise Admin creates it on a domain controller with `Add-KdsRootKey -EffectiveImmediately`, confirms it with the KDS service's Event ID 4004, and then waits: domain controllers wait up to 10 hours from its creation before they allow a gMSA to be created, so that the key replicates first. Learn's KDS page offers a key backdated 10 hours (`-EffectiveTime ((get-date).addhours(-10))`) only for a test environment with one domain controller; never use it in production. Create only one: Learn says more than one makes gMSAs fail after a password rotation.
-2. **The OUs.** `<service-account-ou>` for managed service accounts, `<holding-ou>` for the disabled ones a migration retires, `<retriever-group-ou>` for the applications' `DL-gMSA-<app>-Hosts` retriever groups and nothing else, so the pipeline's change right on group membership reaches only them ([WD-185](../../about/decision-register.md#wd-185)), and `<tier0-service-account-ou>` for the pipeline's own gMSA and group, where the pipeline has no permission ([WD-187](../../about/decision-register.md#wd-187)).
-3. **`DL-gMSA-Creators` and its right.** A Domain Admin creates the group and delegates the right to create `msDS-GroupManagedServiceAccount` objects on `<service-account-ou>` with `dsacls`, because Learn names the right but gives no delegation command *(design guidance: run it in the test domain first, then check it)*. Its only member is the pipeline's gMSA ([WD-163](../../about/decision-register.md#wd-163)).
-4. **The pipeline's gMSA, `gmsa-msapipe`.** Created by hand once, by the standard, with its own `DL-gMSA-msapipe-Hosts` group of the pipeline's runner hosts, both in `<tier0-service-account-ou>`, then added to `DL-gMSA-Creators`. If its group sat in `<retriever-group-ou>`, the pipeline could add a computer to it, and that computer could then read the pipeline's own password ([WD-187](../../about/decision-register.md#wd-187)). Every gMSA after it is created by the pipeline through Chapter 06's approved plan.
+2. **The OUs.** `<service-account-ou>` for managed service accounts, `<holding-ou>` for the disabled ones a migration retires, `<retriever-group-ou>` for the applications' `DL-gMSA-<app>-Hosts` retriever groups and nothing else, so the pipeline's change right on group membership reaches only them ([recommendation WD-185](../../about/decision-register.md#wd-185)), and `<tier0-service-account-ou>` for the pipeline's own gMSA and group, where the pipeline has no permission ([recommendation WD-187](../../about/decision-register.md#wd-187)).
+3. **`DL-gMSA-Creators` and its right.** A Domain Admin creates the group and delegates the right to create `msDS-GroupManagedServiceAccount` objects on `<service-account-ou>` with `dsacls`, because Learn names the right but gives no delegation command *(design guidance: run it in the test domain first, then check it)*. Its only member is the pipeline's gMSA ([recommendation WD-163](../../about/decision-register.md#wd-163)).
+4. **The pipeline's gMSA, `gmsa-msapipe`.** Created by hand once, by the standard, with its own `DL-gMSA-msapipe-Hosts` group of the pipeline's runner hosts, both in `<tier0-service-account-ou>`, then added to `DL-gMSA-Creators`. If its group sat in `<retriever-group-ou>`, the pipeline could add a computer to it, and that computer could then read the pipeline's own password ([recommendation WD-187](../../about/decision-register.md#wd-187)). Every gMSA after it is created by the pipeline through Chapter 06's approved plan.
 
 Notice who does what: a person with Domain Admins does the setup once; after that, nobody needs Domain Admins to create a gMSA.
 
@@ -274,7 +274,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/non-person-identity-code/n
     RestrictToOutboundAuthenticationOnly       True
     ```
 
-    Every setting is the standard's, and the precheck names the KDS root key. The description is the request's tags, which Chapter 12 wrote into the row's `Tags` column: the plan won't build without them, or with tags that name another request or change ([WD-175](../../about/decision-register.md#wd-175)). A name that breaks the standard, like step 3's, makes `New-NpiKrbGmsaPlan` throw instead of planning.
+    Every setting is the standard's, and the precheck names the KDS root key. The description is the request's tags, which Chapter 12 wrote into the row's `Tags` column: the plan won't build without them, or with tags that name another request or change ([WD-175](../../about/decision-register.md#wd-175), in force on the AD side under [WD-176](../../about/decision-register.md#wd-176)). A name that breaks the standard, like step 3's, makes `New-NpiKrbGmsaPlan` throw instead of planning.
 
 6. **Dry-run the plan in a forest that isn't set up yet:**
 
@@ -441,7 +441,7 @@ New-ADServiceAccount -Name gmsa-timesheet -DNSHostName gmsa-timesheet.<domain-fq
 Get-ADServiceAccount -Identity "gmsa-timesheet" -Properties PrincipalsAllowedToRetrieveManagedPassword, KerberosEncryptionType, msDS-ManagedPasswordInterval | Select-Object Name, ObjectClass, PrincipalsAllowedToRetrieveManagedPassword, KerberosEncryptionType, msDS-ManagedPasswordInterval
 ```
 
-**Expected:** `ObjectClass` `msDS-GroupManagedServiceAccount`, the hosts' group as the retriever, `AES256`, and `30`. `Get-ADServiceAccount -Identity gmsa-timesheet -Properties Description` shows the tags ([WD-175](../../about/decision-register.md#wd-175)).
+**Expected:** `ObjectClass` `msDS-GroupManagedServiceAccount`, the hosts' group as the retriever, `AES256`, and `30`. `Get-ADServiceAccount -Identity gmsa-timesheet -Properties Description` shows the tags ([recommendation WD-175](../../about/decision-register.md#wd-175)).
 
 **Step 6: Install, test and run a service as it, on `<host>`.** Restart `<host>` first, so it picks up its group membership. Then, in an elevated session on `<host>`, with the RSAT Active Directory module, run a test service as the gMSA:
 
@@ -502,7 +502,7 @@ Keep the KDS root key, the OUs, `DL-gMSA-Creators` and `gmsa-msapipe`: they're t
 1. **b.** Taught in [Set it up once](../../books/guides/msa-request-pack.md#msa-standard-setup).
 2. **b.** Taught in the guide's [A2](../../books/guides/service-account-migration.md#migration-a), from Learn's KDS and containers pages.
 3. **b.** Taught in [A new gMSA for a new workload](../../books/guides/msa-request-pack.md#msa-standard-new-gmsa).
-4. **b.** Taught in [A new gMSA for a new workload](../../books/guides/msa-request-pack.md#msa-standard-new-gmsa), step 5, and the standard's [settings](../../books/guides/msa-request-pack.md#msa-standard-settings) ([WD-154](../../about/decision-register.md#wd-154)).
+4. **b.** Taught in [A new gMSA for a new workload](../../books/guides/msa-request-pack.md#msa-standard-new-gmsa), step 5, and the standard's [settings](../../books/guides/msa-request-pack.md#msa-standard-settings) ([recommendation WD-154](../../about/decision-register.md#wd-154)).
 5. **b.** Taught in Lab 1, step 6: the plan's precheck reads the key.
 :::
 

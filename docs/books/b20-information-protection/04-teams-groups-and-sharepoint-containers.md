@@ -55,7 +55,7 @@ A sensitivity label applied to a team, Microsoft 365 group, SharePoint site, Viv
 Two behaviors make container labels a governance tool rather than a suggestion:
 
 - **The privacy setting locks.** A label set to Public or Private sets and locks the container's privacy; it can be changed only by removing the label.[^c04-containers]
-- **Owners act through the label.** Some label options extend to site owners settings otherwise reserved for administrators: when a label carries external-sharing or authentication-context settings, an owner changes them by changing the label. Microsoft says not to configure those settings if site owners shouldn't be able to make such changes.[^c04-containers] The program keeps owners on a short, ordered list of container labels, so "changing the label" means moving to another approved set of settings, and a move to a less restrictive label is a monitored event.
+- **Owners act through the label.** Some label options extend to site owners settings otherwise reserved for administrators: when a label carries external-sharing or authentication-context settings, an owner changes them by changing the label. Microsoft says not to configure those settings if site owners shouldn't be able to make such changes.[^c04-containers] The workbook recommends keeping owners on a short, ordered list of container labels, so "changing the label" means moving to another approved set of settings, and a move to a less restrictive label is a monitored event.
 
 ## Container classes and their settings {#b20-04-container-classes-and-their-settings}
 
@@ -88,7 +88,7 @@ What each setting does, from Learn:
 
 ## Who may create containers {#b20-04-who-may-create-containers}
 
-Every team, Microsoft 365 group and group-connected site starts as a group. By default every user can create one, and Microsoft calls that the recommended approach, because people can start collaborating without waiting for IT.[^c04-creation] The program keeps self-service creation and governs it with labels instead: mandatory labeling for groups and sites ([Chapter 03](03-label-publication-and-defaults.md#mandatory-labeling-and-the-downgrade-justification)) means nothing is created without a label, and the default `Internal site` label means a new container starts private, guest-limited and shared by default only inside the agency.
+Every team, Microsoft 365 group and group-connected site starts as a group. By default every user can create one, and Microsoft calls that the recommended approach, because people can start collaborating without waiting for IT.[^c04-creation] The workbook recommends keeping self-service creation and governing it with labels instead: mandatory labeling for groups and sites ([Chapter 03](03-label-publication-and-defaults.md#mandatory-labeling-and-the-downgrade-justification)) means nothing is created without a label, and the default `Internal site` label means a new container starts private, guest-limited and shared by default only inside the agency.
 
 Where an agency's risk assessment calls for it, creation can be limited to members of one group (nested groups are allowed), for example people who completed a short owner's course. Some administrator roles can still create groups through their own admin centers.[^c04-creation] The program treats the restriction as **optional**, and if used, ties membership of the creators group to the owner training in [Book 16](../b16-people/index.md).
 

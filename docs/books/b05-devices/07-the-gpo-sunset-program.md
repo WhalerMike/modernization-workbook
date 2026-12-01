@@ -22,7 +22,7 @@ lifecycle_review: 2027-04-01
 How the Federal Modernization Program runs the Group Policy sunset on the existing fleet: the seven steps from inventory to retirement, what Group Policy analytics can and can't tell you, how each setting is classified and given a disposition, and how the work is sequenced by population. The coexistence rules that decide which policy wins while GPOs and Intune both touch a device, how GPOs are frozen, unlinked and retired, what the end state looks like, and the principles behind every step. The setting-by-setting mechanics belong to [Chapter 08](08-gpo-to-intune-policy-migration.md); the crosswalk is [Appendix A](appendix-a-gpo-to-intune-crosswalk.md).
 :::
 
-Three related but distinct efforts touch Intune during modernization, and the program keeps them apart:
+Three related but distinct efforts touch Intune during modernization, and the workbook recommends keeping them apart:
 
 1. **Intune-first onboarding** gives net-new devices their governance at procurement time, so they never depend on Group Policy at all. [Chapter 04](04-intune-first-onboarding.md) covers it.
 2. **The GPO sunset**, this chapter, is the existing-fleet program. It replaces Group Policy Objects on endpoints that are already deployed and ends when those GPOs are formally retired.

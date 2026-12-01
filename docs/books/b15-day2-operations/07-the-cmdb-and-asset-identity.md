@@ -42,7 +42,7 @@ The workbook's recommended position is short. Discovery and connectors **populat
 
 : Who owns what about an asset {.striped .hover}
 
-Why not make the CMDB the authority? Because it is built from what connectors and scanners report, and a scanner reports what it found, not what the agency decided should exist. NIST's security-focused configuration management guide says the component inventory "is populated through a process of discovery," and that even with automated tools some elements, among them organizational unique identifiers, system association and the component's owner, still have to be entered by people.[^c07-sp800128] Those human-decided facts are the identity. The program keeps them in the record that decides addressing, and lets the CMDB inherit them.
+Why not make the CMDB the authority? Because it is built from what connectors and scanners report, and a scanner reports what it found, not what the agency decided should exist. NIST's security-focused configuration management guide says the component inventory "is populated through a process of discovery," and that even with automated tools some elements, among them organizational unique identifiers, system association and the component's owner, still have to be entered by people.[^c07-sp800128] Those human-decided facts are the identity. The workbook recommends keeping them in the record that decides addressing and letting the CMDB inherit them.
 
 ## What CM-8 asks of an inventory
 

@@ -43,9 +43,9 @@ The project plan and the workbook's recommendations, with their reasons and opti
 |---|---|
 | [Continuous Monitoring & Evidence Fabric: Evidence From the Systems](../project-plans/continuous-monitoring.md) | A sample PMP-style project plan for the Continuous Monitoring & Evidence Fabric project, built from Book 13, Chapter 12: a work breakdown by project phase, a computed critical path timed against the program gates measured from data, every… |
 | [Supply Chain & Software Bill of Materials: From Inventory to Proof](../project-plans/supply-chain-sbom.md) | A sample PMP-style project plan for the Supply Chain & Software Bill of Materials project, built from Book 14, Chapter 07: a work breakdown by the chapter's five steps, a computed critical path from the product inventory to one finding… |
-| [Decision WD-110](../about/decision-register.md#wd-110) | How lab steps and kit outputs are tied to federal requirements. |
-| [Decision WD-116](../about/decision-register.md#wd-116) | When audit evidence is a federal record. |
-| [Decision WD-118](../about/decision-register.md#wd-118) | How the workbook shows federal traceability to an ISSO, assessor or authorizing official. |
+| [Recommendation WD-110](../about/decision-register.md#wd-110) | How lab steps and kit outputs are tied to federal requirements. |
+| [Recommendation WD-116](../about/decision-register.md#wd-116) | When audit evidence is a federal record. |
+| [Recommendation WD-118](../about/decision-register.md#wd-118) | How the workbook shows federal traceability to an ISSO, assessor or authorizing official. |
 
 : Plan {.striped .hover}
 

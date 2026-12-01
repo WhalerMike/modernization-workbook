@@ -32,8 +32,8 @@ The project plan and the workbook's recommendations, with their reasons and opti
 
 | Page | What it is |
 |---|---|
-| [Decision WD-091](../about/decision-register.md#wd-091) | Which government clouds the developer workbooks must fully resolve. |
-| [Decision WD-092](../about/decision-register.md#wd-092) | How the example code kits change a tenant. |
+| [Recommendation WD-091](../about/decision-register.md#wd-091) | Which government clouds the developer workbooks must fully resolve. |
+| [Recommendation WD-092](../about/decision-register.md#wd-092) | How the example code kits change a tenant. |
 
 : Plan {.striped .hover}
 

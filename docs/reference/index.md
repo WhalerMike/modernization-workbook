@@ -7,10 +7,11 @@ doc-type: section-landing
 
 # Reference {.unnumbered}
 
-These pages are looked up rather than read in order. Each one except the Learn Coverage Map, a table of more than 3,000 rows, the Zero Trust Closure Coverage tracker and Permissions by Run, both generated, also downloads as a Word document, built from the same source as the page on every site deploy. The [Reference Set](../../downloads/reference-set.docx) has those six in one document, with a title page and a table of contents.
+These pages are looked up rather than read in order. Each one except the Glossary, the Learn Coverage Map, a table of more than 3,000 rows, the Zero Trust Closure Coverage tracker and Permissions by Run, both generated, also downloads as a Word document, built from the same source as the page on every site deploy. The [Reference Set](../../downloads/reference-set.docx) has those six in one document, with a title page and a table of contents.
 
 | Page | What it covers | Word edition |
 |---|---|---|
+| [Glossary](glossary.md) | The terms that mean more than one thing (the program, MSA, ZTA, baseline), the kinds of page, and the short forms the first pages use, with Microsoft Learn's definitions linked (draft) | Site only |
 | [Command Reference](commands.md) | Every command in the example kits: what it does, the pages that teach it, and how to get its help | [reference-commands.docx](../../downloads/reference-commands.docx) |
 | [Permissions by Run](permissions-by-run.md) | Every run of the example kits that calls a live service: whether it only reads or also changes something, and the Microsoft Graph permissions, roles and other rights it needs, built from the kits' own permission files | Site only |
 | [Federal Framework Crosswalk](federal-framework-crosswalk.md) | The books against federal modernization frameworks, with a coverage matrix and the gaps (under review) | [reference-federal-framework-crosswalk.docx](../../downloads/reference-federal-framework-crosswalk.docx) |

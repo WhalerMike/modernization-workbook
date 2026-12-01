@@ -16,7 +16,7 @@ last-reviewed: 2026-11-28
 ---
 # Chapter 02 — Emergency Access Accounts as Code
 
-*The emergency accounts are the one standing privilege the program keeps on purpose, so they get checked every run and watched every minute, by code someone reviewed.*
+*The emergency accounts are the one standing privilege the workbook recommends keeping on purpose, so they get checked every run and watched every minute, by code someone reviewed.*
 
 ::: {.callout-note}
 ## In this chapter

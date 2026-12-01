@@ -98,7 +98,7 @@ def page_entry(spec: dict, hub: str) -> tuple[str, str, str]:
     fm = front_matter(ROOT / path)
     title = fm.get("title") or Path(path).stem
     if path == "docs/about/decision-register.md" and re.fullmatch(r"wd-\d+", anchor):
-        title = f"Decision {anchor.upper()}"  # one row per decision, named by its number
+        title = f"Recommendation {anchor.upper()}"  # one row per decision register entry, named by its number
     note = spec.get("note") or first_sentence(fm.get("description") or fm.get("subtitle") or "")
     link = rel(path, hub) + (f"#{anchor}" if anchor else "")
     return link, str(title), note

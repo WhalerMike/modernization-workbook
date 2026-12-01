@@ -130,7 +130,7 @@ The program's lookup card for the most commonly deployed GPO settings in enterpr
 | 49 | Computer > Admin Templates > Windows Components > Microsoft Defender Antivirus | Configure detection for potentially unwanted applications | Endpoint security: antivirus | PUA protection | ES-001 | Source mapped to SC-002 |
 | 50 | Computer > Admin Templates > System > LAPS | Windows LAPS password settings | Endpoint security: account protection | Windows LAPS | ES-006 | Back up to Entra ID; not the retired SC-008 profile |
 
-For rows 7, 8, 48 and 49, the program keeps antivirus settings in one Endpoint security antivirus policy, because Microsoft's best practice is to manage a given setting through one method, and duplicate settings across policy types conflict.[^aA-es] The settings catalog profile that once duplicated them, SC-002, is retired and its ID isn't reused ([Chapter 08](08-gpo-to-intune-policy-migration.md)); an agency that still has an equivalent profile retires its overlapping settings when ES-001 is assigned.
+For rows 7, 8, 48 and 49, the workbook recommends keeping antivirus settings in one Endpoint security antivirus policy, because Microsoft's best practice is to manage a given setting through one method, and duplicate settings across policy types conflict.[^aA-es] The settings catalog profile that once duplicated them, SC-002, is retired and its ID isn't reused ([Chapter 08](08-gpo-to-intune-policy-migration.md)); an agency that still has an equivalent profile retires its overlapping settings when ES-001 is assigned.
 
 ## CSP paths behind key settings
 

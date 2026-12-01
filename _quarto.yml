@@ -304,6 +304,8 @@ website:
         menu:
           - href: docs/reference/index.md
             text: "Overview"
+          - href: docs/reference/glossary.md
+            text: "Glossary"
           - href: docs/reference/commands.md
             text: "Commands"
           - href: docs/reference/permissions-by-run.md
@@ -536,6 +538,7 @@ website:
       style: docked
       contents:
         - docs/reference/index.md
+        - docs/reference/glossary.md
         - docs/reference/commands.md
         - docs/reference/permissions-by-run.md
         - docs/reference/federal-framework-crosswalk.md

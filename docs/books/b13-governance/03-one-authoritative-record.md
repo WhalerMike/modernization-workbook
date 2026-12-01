@@ -46,7 +46,7 @@ The idea matches how federal controls already describe configuration. SP 800-53'
 
 ## Where the record lives
 
-The program keeps its governance artifacts in a version-controlled repository. In the worked example the repository runs on the platform host that [Book 01, Chapter 03](../b01-transformation-arc/03-platform-foundation.md#canonical-source-of-truth) describes, with signed commits, a standby replica and off-site backup. The repository holds three kinds of artifact:
+The workbook recommends keeping governance artifacts in a version-controlled repository. In the worked example the repository runs on the platform host that [Book 01, Chapter 03](../b01-transformation-arc/03-platform-foundation.md#canonical-source-of-truth) describes, with signed commits, a standby replica and off-site backup. The repository holds three kinds of artifact:
 
 | Surface | What it holds | Example |
 |---|---|---|
@@ -111,7 +111,7 @@ The record covers the whole control surface of the estate, and the program divid
 
 : The six control planes {.striped .hover}
 
-The security and compliance plane follows the federal reference model. NIST SP 800-207 describes access as granted through a policy decision point and a corresponding policy enforcement point, and requires the control plane those components use to be logically separate from the data plane that carries application traffic.[^c03-sp800207] The program keeps the record on the decision side of that line. [Book 00, Chapter 04](../b00-orientation/04-the-principles.md#principle-15) calls the same idea separating the record from the enforcer.
+The security and compliance plane follows the federal reference model. NIST SP 800-207 describes access as granted through a policy decision point and a corresponding policy enforcement point, and requires the control plane those components use to be logically separate from the data plane that carries application traffic.[^c03-sp800207] The workbook recommends keeping the record on the decision side of that line. [Book 00, Chapter 04](../b00-orientation/04-the-principles.md#principle-15) calls the same idea separating the record from the enforcer.
 
 ::: {.callout-note}
 ## Two different sixes

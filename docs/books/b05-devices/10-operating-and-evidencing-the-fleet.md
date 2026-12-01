@@ -63,7 +63,7 @@ Chapter 08's compliance policies cover the Windows fleet. An assessment that rea
 
 ### Compliance is not configuration
 
-Two policy families do two different jobs, and the program keeps them apart:
+Two policy families do two different jobs, and the workbook recommends keeping them apart:
 
 - **Configuration** sets the device: a configuration profile, settings catalog policy, endpoint security policy or security baseline pushes a setting. Each setting has exactly one owning policy ([Chapter 08](08-gpo-to-intune-policy-migration.md#choosing-the-authority-per-workload)).
 - **Compliance** measures the device and reports a state that Conditional Access reads. A compliance policy defines the rules a device must meet, and the actions for noncompliance, such as marking the device noncompliant after a grace period, emailing the user or adding the device to the retire list.[^c10-z-noncompliance]

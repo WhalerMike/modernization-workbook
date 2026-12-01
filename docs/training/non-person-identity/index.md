@@ -36,7 +36,7 @@ Like a [Microsoft Learn learning path](https://learn.microsoft.com/training/), i
 | AI governance staff | Agent identities, blueprints and sponsors, and the checks that hold them to the workbook's recommended rules |
 | ISSO reviewer | The federal requirements each gate supports, the KSI it lines up with, and the evidence you keep |
 
-**Level:** intermediate. **Products:** Microsoft Entra ID, Microsoft Entra Workload ID, Microsoft Entra Agent ID, Azure Key Vault and Active Directory Domain Services; in Module 14, AWS IAM and IAM Roles Anywhere in AWS GovCloud (US), and OCI IAM. **Scope:** a civilian agency at FedRAMP Moderate, in Microsoft 365 GCC with commercial Azure, with an on-premises Active Directory, as the [workbook](../../project-plans/developer-workbooks/non-person-identity/index.md) assumes; Module 14 adds the program's AWS GovCloud (US) accounts and its OCI tenancy in realm OC2 ([WD-171](../../about/decision-register.md#wd-171)).
+**Level:** intermediate. **Products:** Microsoft Entra ID, Microsoft Entra Workload ID, Microsoft Entra Agent ID, Azure Key Vault and Active Directory Domain Services; in Module 14, AWS IAM and IAM Roles Anywhere in AWS GovCloud (US), and OCI IAM. **Scope:** a civilian agency at FedRAMP Moderate, in Microsoft 365 GCC with commercial Azure, with an on-premises Active Directory, as the [workbook](../../project-plans/developer-workbooks/non-person-identity/index.md) assumes; Module 14 adds the program's AWS GovCloud (US) accounts and its OCI tenancy in realm OC2 ([recommendation WD-171](../../about/decision-register.md#wd-171)).
 
 ## Prerequisites
 
