@@ -15794,6 +15794,11 @@
     "name": "hcm-entra",
     "url": "https://github.com/WhalerMike/modernization-workbook/tree/main/examples/hcm-entra",
     "zip": null
+   },
+   {
+    "name": "lab-tools",
+    "url": "https://github.com/WhalerMike/modernization-workbook/tree/main/examples/lab-tools",
+    "zip": null
    }
   ],
   "chapters": [
