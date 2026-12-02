@@ -194,6 +194,8 @@ Each relationship records six things:
 | Confidence | The same *measured*, *attested* or *assumed* flag the rubric uses |
 | Status | Current, retired, or planned with a target date |
 
+The same map can carry more than applications and data. [Book 13, Appendix C](../b13-governance/appendix-c-enterprise-entity-model.md) adds the program's other entity classes (services, people by role, devices, network objects, cloud resources, non-person identities, trust objects, access controls, automation, suppliers, telemetry sources and evidence records) and six relationship kinds: runs on, resolves to, authenticates with, depends on, monitored by and evidenced by. A service can then contain its parts as well as a data store its fields. The schema and its check accept them, and [a second sample map](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/evidence-maps/sample-service.yml) composes one service from them. The dependency score below still counts only reads, writes, feeds and calls.
+
 ### Rules for keeping it honest
 
 - **A link is a claim, not a deployment fact.** A documented link says two things are connected by policy or design. It doesn't prove data flows between them today, and the absence of a link doesn't prove nothing does. Label the basis on every link, and let observed evidence override documented evidence when they disagree.
