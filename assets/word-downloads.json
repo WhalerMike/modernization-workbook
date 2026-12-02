@@ -2773,14 +2773,14 @@
   "page": "04-entra-logins-and-the-parallel-run.docx",
   "title": "Learning path: Data Platform and SQL Server Identity"
  },
- "docs/training/data-platform/05-groups-roles-and-the-perimeter.md": {
+ "docs/training/data-platform/05-ntlm-and-the-spns.md": {
   "bundle": "training-data-platform-bundle.docx",
-  "page": "05-groups-roles-and-the-perimeter.docx",
+  "page": "05-ntlm-and-the-spns.docx",
   "title": "Learning path: Data Platform and SQL Server Identity"
  },
- "docs/training/data-platform/06-ntlm-and-the-spns.md": {
+ "docs/training/data-platform/06-groups-roles-and-the-perimeter.md": {
   "bundle": "training-data-platform-bundle.docx",
-  "page": "06-ntlm-and-the-spns.docx",
+  "page": "06-groups-roles-and-the-perimeter.docx",
   "title": "Learning path: Data Platform and SQL Server Identity"
  },
  "docs/training/data-platform/07-the-application-chain.md": {

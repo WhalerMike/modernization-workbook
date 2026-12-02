@@ -513,11 +513,11 @@ labs:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: data-platform-04-entra-logins-and-the-parallel-run
-  docs/training/data-platform/05-groups-roles-and-the-perimeter.md:
+  docs/training/data-platform/06-groups-roles-and-the-perimeter.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: data-platform-05-groups-roles-and-the-perimeter
-  docs/training/data-platform/06-ntlm-and-the-spns.md:
+  docs/training/data-platform/05-ntlm-and-the-spns.md:
     1:
       kit: sql-server-identity-code/sql-server-identity
       run: data-platform-06-ntlm-and-the-spns

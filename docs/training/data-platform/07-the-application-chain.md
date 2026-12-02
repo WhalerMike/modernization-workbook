@@ -36,7 +36,7 @@ In this module, you'll:
 
 ### Prerequisites
 
-- [Module 6](06-ntlm-and-the-spns.md).
+- [Module 5](05-ntlm-and-the-spns.md).
 - [Module 4](04-entra-logins-and-the-parallel-run.md): the Entra login that gate 1 checks for.
 
 ## Unit 2: The database axis
@@ -380,5 +380,5 @@ You scanned four fictional applications, found two stored passwords without writ
 
 ::: {.callout-tip}
 ## Continue the path
-[Previous: Module 6](06-ntlm-and-the-spns.md) · [Learning path](index.md) · [Next: Module 8, AD CS dependencies →](08-ad-cs-dependencies.md)
+[Previous: Module 6](06-groups-roles-and-the-perimeter.md) · [Learning path](index.md) · [Next: Module 8, AD CS dependencies →](08-ad-cs-dependencies.md)
 :::

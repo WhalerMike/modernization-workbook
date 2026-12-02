@@ -12,7 +12,7 @@ last-reviewed: 2026-11-28
 ---
 # Module 8: Shutting down a retired application {.unnumbered}
 
-*Part of the [Application Modernization learning path](index.md). Book 18, [Appendix B](../../books/b18-application-modernization/appendix-b-shutting-down-a-retired-application.md). Workbook [Chapter 08](../../project-plans/developer-workbooks/application-modernization/08-shutting-down-a-retired-application.md). About 45 minutes.*
+*Part of the [Application Modernization learning path](index.md), as an appendix module: take it when an application retires, not as the next step after Module 7. Book 18, [Appendix B](../../books/b18-application-modernization/appendix-b-shutting-down-a-retired-application.md). Workbook [Chapter 08](../../project-plans/developer-workbooks/application-modernization/08-shutting-down-a-retired-application.md). About 45 minutes.*
 
 ## Introduction (3 minutes)
 

@@ -5544,12 +5544,8 @@ docs/training/data-platform/03-arc-and-the-engines-identity.md
 docs/training/data-platform/04-entra-logins-and-the-parallel-run.docx
 docs/training/data-platform/04-entra-logins-and-the-parallel-run.html
 docs/training/data-platform/04-entra-logins-and-the-parallel-run.md
-docs/training/data-platform/05-groups-roles-and-the-perimeter.docx
 docs/training/data-platform/05-groups-roles-and-the-perimeter.html
-docs/training/data-platform/05-groups-roles-and-the-perimeter.md
-docs/training/data-platform/06-ntlm-and-the-spns.docx
 docs/training/data-platform/06-ntlm-and-the-spns.html
-docs/training/data-platform/06-ntlm-and-the-spns.md
 docs/training/data-platform/07-the-application-chain.docx
 docs/training/data-platform/07-the-application-chain.html
 docs/training/data-platform/07-the-application-chain.md

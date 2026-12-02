@@ -384,7 +384,7 @@
    "id": "docs/training/data-platform/index.md",
    "type": "Learning path",
    "title": "Learning path: Data Platform and SQL Server Identity",
-   "description": "Ten modules, one per chapter of Building SQL Server Identity: the estate and its consolidation gate, the authentication audit, Azure Arc, Microsoft Entra logins and the parallel run, groups, NTLM, the application chain, AD CS, closure…",
+   "description": "Ten modules, one per chapter of Building SQL Server Identity: the estate and its consolidation gate, the authentication audit, Azure Arc, Microsoft Entra logins and the parallel run, NTLM, groups, the application chain, AD CS, closure…",
    "url": "docs/training/data-platform/index.html",
    "count": 10,
    "unit": "modules",

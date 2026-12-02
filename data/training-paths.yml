@@ -1,0 +1,205 @@
+# The learning paths in their suggested order, and the one video each path's page shows under
+# "Watch first". scripts/training_paths.py writes, from this file and docs/presentations/videos.json:
+#
+#   - the "Suggested order" table on docs/training/index.md (module counts come from the files);
+#   - the "Watch first" box on each path's page, between watch-first markers.
+#
+# Edit this file, not the pages: `python scripts/training_paths.py` rewrites them, and
+# `python scripts/generate_labs.py --check` (which runs it) fails when a page differs.
+#
+# Which video is "Watch first": one narrated video that covers the path in one sitting, chosen by
+# the same rule for every path:
+#   1. the implementation guide's narrated deck, when it is a single video;
+#   2. otherwise the path's story deck, which follows one case through every module;
+#   3. otherwise Part 1 of the guide's deck series;
+#   4. otherwise the presentation of the book the path is built on;
+#   5. otherwise the path's Module 1 deck.
+# A story deck that isn't the first video is listed under "then". Only videos that exist in
+# docs/presentations/videos.json can be named; the script fails on any other id.
+#
+# Fields:
+#   key       short name
+#   name      the path's name in the table
+#   page      the path's page (docs/...), with an #anchor for a path that is a section of a page
+#   modules   glob of the module pages, relative to the repository
+#   video     the Watch first video's id; about: what it covers, after "about N minutes with captions:"
+#   then      optional: [{video, about}] shown after it
+#   more      optional: Markdown lines (links relative to the path's page) kept from the page's own list
+#   note      optional: a sentence after the videos
+#   why       why the path sits at this point in the order (the table's last column)
+
+paths:
+  - key: ms-automation
+    name: Microsoft Automation
+    page: docs/training/index.md#microsoft-automation-learning-path
+    modules: docs/training/ms-automation-*.md
+    video: Training_MS_Automation_Module_1_Narrated
+    about: clouds and endpoints, signing in without a secret, permissions and consent, and the paging and throttling every later script relies on
+    why: Module 1 is the Graph and Azure foundation the identity paths build on
+
+  - key: hr
+    name: HR-Driven Identity
+    page: docs/training/hr-driven-identity/index.md
+    modules: docs/training/hr-driven-identity/[0-9][0-9]-*.md
+    video: HR_Driven_Identity_Implementation_Part_1_Narrated
+    about: writers, sources and joiners, Gates G1 to G3 of the implementation guide (Part 2 covers access, credentials, separation and drift)
+    why: The HR record decides who exists; every later identity path assumes it
+
+  - key: ttm
+    name: Ticket-to-Machine
+    page: docs/training/ticket-to-machine/index.md
+    modules: docs/training/ticket-to-machine/[0-9][0-9]-*.md
+    video: TTM_Story_One_Drift_Case_Narrated
+    about: one fictional person's drifted department followed through every module's gate, with the Lab 1 command and a knowledge check for each scene
+    more:
+      - "The two-part narrated deck series for the implementation guide (Parts 1 and 2) is listed in the [example guide](../../books/guides/ttm-servicenow-sailpoint.md)."
+      - "The narrated deck for the example guide: [▶ Watch](../../presentations/watch.html?v=Research_TTM_ServiceNow_SailPoint_Narrated), about 10 minutes."
+      - "The narrated deck for Book 13's Appendix B: [Presentations](../../presentations/index.md#reference-b13)."
+    why: Turns drift between HR and the directory into typed, approved tasks; Help Desk Automation and Provider Notices reuse it
+
+  - key: pa
+    name: Privileged Access
+    page: docs/training/privileged-access/index.md
+    modules: docs/training/privileged-access/[0-9][0-9]-*.md
+    video: B04_Access_Narrated
+    about: access decided per request by policy, why standing privilege is an open door, and PIM's eligible, requested, approved and logged
+    why: Emergency access and just-in-time administration, before any path changes the tenant at scale
+
+  - key: npi
+    name: Non-Person Identity
+    page: docs/training/non-person-identity/index.md
+    modules: docs/training/non-person-identity/[0-9][0-9]-*.md
+    video: Non_Person_Identity_Implementation_Part_1_Narrated
+    about: inventory, decisions and credential rules, Gates G1 to G3 of the implementation guide (Part 2 covers privilege, conversion and lifecycle)
+    why: The record HR gives you for people, built for service accounts, workload identities and AI agents
+
+  - key: adm
+    name: Attribute-Driven Migration
+    page: docs/training/attribute-driven-migration/index.md
+    modules: docs/training/attribute-driven-migration/[0-9][0-9]-*.md
+    video: Attribute_Driven_Migration_Deeper_Dive_Part_1_Narrated
+    about: from reading the OU tree to flowing attributes, Gates 0 to 3 of the implementation guide (Parts 2 and 3 cover the rest of the gates)
+    why: Moves what the OU tree encoded into attributes; it uses the HR and Microsoft Automation paths
+
+  - key: pki
+    name: PKI and Certificates
+    page: docs/training/pki/index.md
+    modules: docs/training/pki/[0-9][0-9]-*.md
+    video: B07_PKI_Narrated
+    about: why certificates outlive every migration, what AD CS holds up, the target issuers, and retiring AD CS last
+    then:
+      - video: B07_PKI_Technical_Narrated
+        about: further into hardening and the target PKI
+    why: Certificates outlive every migration; certificate-based sign-in and the data platform depend on them
+
+  - key: dp
+    name: Data Platform and SQL Server Identity
+    page: docs/training/data-platform/index.md
+    modules: docs/training/data-platform/[0-9][0-9]-*.md
+    video: B06_Data_Platform_Narrated
+    about: why the database is where legacy authentication hides, Arc, Entra logins in parallel, and NTLM in three phases
+    why: Ends SQL Server's dependence on Active Directory, after the identity paths and PKI
+
+  - key: ddi
+    name: DNS, DHCP and IPAM
+    page: docs/training/dns-dhcp-ipam/index.md
+    modules: docs/training/dns-dhcp-ipam/[0-9][0-9]-*.md
+    video: B08_DDI_Narrated
+    about: why DNS is now the control plane, what Entra ID doesn't inherit from AD DNS, and six phases with rollback at every step
+    why: The naming plane has to leave Active Directory before the domain controllers can
+
+  - key: gsa
+    name: Global Secure Access
+    page: docs/training/global-secure-access/index.md
+    modules: docs/training/global-secure-access/[0-9][0-9]-*.md
+    video: Guide_Global_Secure_Access_Narrated
+    about: the twelve steps of the implementation guide in one sitting
+    then:
+      - video: GSA_Story_One_Pilot_Ring_Narrated
+        about: one pilot ring followed through nine chapters, from the decision to go
+    note: Each module names the guide's slides it builds on.
+    why: The identity-aware network layer, once identities and devices are in Entra
+
+  - key: sdwan
+    name: SD-WAN Governor
+    page: docs/training/network-sd-wan/index.md
+    modules: docs/training/network-sd-wan/[0-9][0-9]-*.md
+    video: Research_Cisco_SDWAN_Narrated
+    about: Emergency Directive 26-03, the fixed-release floor, hunting and hardening, and path classes, from the Cisco Catalyst SD-WAN implementation guide
+    why: Secures the WAN fabric the field offices move onto, beside Global Secure Access
+
+  - key: azs
+    name: Azure Security Engineering
+    page: docs/training/azure-security/index.md
+    modules: docs/training/azure-security/[0-9][0-9]-*.md
+    video: Guide_Azure_Security_Narrated
+    about: the ten steps of the implementation guide in one sitting
+    then:
+      - video: AZS_Story_One_Portal_Narrated
+        about: one portal followed through every chapter
+    note: Each module names the guide's slides that cover it.
+    why: Proves the security of the Azure estate the other paths deploy into
+
+  - key: xdr
+    name: Defender XDR
+    page: docs/training/defender-xdr/index.md
+    modules: docs/training/defender-xdr/[0-9][0-9]-*.md
+    video: Guide_Defender_XDR_Narrated
+    about: the ten gates of the implementation guide in one sitting
+    then:
+      - video: XDR_Story_One_Office_Macro_Narrated
+        about: one Office macro followed through the nine chapters
+    why: Detection and response on the clients and servers the earlier paths moved
+
+  - key: ip
+    name: Information Protection
+    page: docs/training/information-protection/index.md
+    modules: docs/training/information-protection/[0-9][0-9]-*.md
+    video: B20_Information_Protection_Narrated
+    about: protection that travels with the data, from the classes to labels, encryption, DLP and AI
+    why: Protects the data itself, once access and devices are governed
+
+  - key: zta
+    name: Zero Trust Assessment
+    page: docs/training/zero-trust-assessment/index.md
+    modules: docs/training/zero-trust-assessment/[0-9][0-9]-*.md
+    video: Guide_Zero_Trust_Assessment_Narrated
+    about: the ten steps of the implementation guide in one sitting
+    why: Measures the tenant as evidence and routes each finding to the path that closes it
+
+  - key: pn
+    name: Provider Notices
+    page: docs/training/provider-notices/index.md
+    modules: docs/training/provider-notices/[0-9][0-9]-*.md
+    video: PN_Story_One_Retirement_Notice_Narrated
+    about: one fictional Azure retirement notice, `azure:RT5J-6KL`, followed through every gate with the kit's own fixtures
+    more:
+      - "The guide's two-part narrated deck series (Part 1, Gates G1 to G4; Part 2, Gates G5 to G7), listed in the [implementation guide](../../books/guides/provider-notices-implementation.md#watch-or-download)."
+    why: Day-two operations begin; routes each notice to its owner as a Ticket-to-Machine task
+
+  - key: dc
+    name: Daily Checks Dashboard
+    page: docs/training/daily-checks-dashboard/index.md
+    modules: docs/training/daily-checks-dashboard/[0-9][0-9]-*.md
+    video: Guide_Daily_Checks_Dashboard_Narrated
+    about: the implementation guide in one sitting, from the twelve daily checks to the evidence
+    then:
+      - video: DC_Story_Two_Mornings_Narrated
+        about: two mornings in one workspace
+    why: Puts the operator runbook's daily checks on one workbook
+
+  - key: hda
+    name: Help Desk Automation
+    page: docs/training/help-desk-automation/index.md
+    modules: docs/training/help-desk-automation/[0-9][0-9]-*.md
+    video: B15_Day2_Operations_Narrated
+    about: why the help desk holds the keys, typed requests, least-privileged roles and the runbook
+    why: Turns the help desk's riskiest tasks into typed, approved requests; it builds on Ticket-to-Machine
+
+  - key: appmod
+    name: Application Modernization
+    page: docs/training/application-modernization/index.md
+    modules: docs/training/application-modernization/[0-9][0-9]-*.md
+    video: B18_Application_Modernization_Narrated
+    about: why application modernization is a portfolio decision, not a rewrite, from triage to the reference implementation
+    why: Modernizes one application end to end on the platform the earlier paths built

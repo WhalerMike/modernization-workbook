@@ -417,3 +417,7 @@ redirects:
   docs/operational-guides/ai-identity-governance/central-deployment.html: docs/books/b17-ai-identity/09-running-the-inventory-scan.html
   docs/operational-guides/ai-identity-governance/governed-path.html: docs/books/b17-ai-identity/10-evidence-and-authorization.html
   docs/whitepapers/federal-ai-governance-submission-readiness.html: docs/books/b17-ai-identity/02-what-federal-ai-rules-require.html
+
+  # Data Platform learning path: Modules 5 and 6 swapped to follow Book 06's runbook order (R06 before R07).
+  docs/training/data-platform/05-groups-roles-and-the-perimeter.html: docs/training/data-platform/06-groups-roles-and-the-perimeter.html
+  docs/training/data-platform/06-ntlm-and-the-spns.html: docs/training/data-platform/05-ntlm-and-the-spns.html

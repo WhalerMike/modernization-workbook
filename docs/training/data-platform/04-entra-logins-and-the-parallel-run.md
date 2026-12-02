@@ -480,5 +480,5 @@ You learned how a reviewed mapping becomes Entra logins beside the Windows ones,
 
 ::: {.callout-tip}
 ## Continue the path
-[Previous: Module 3](03-arc-and-the-engines-identity.md) · [Learning path](index.md) · [Next: Module 5, Groups, roles and the perimeter →](05-groups-roles-and-the-perimeter.md)
+[Previous: Module 3](03-arc-and-the-engines-identity.md) · [Learning path](index.md) · [Next: Module 5, NTLM and the SPNs →](05-ntlm-and-the-spns.md)
 :::
