@@ -1867,6 +1867,11 @@
   "page": "cloud-dns-resolvers-infoblox-bind.docx",
   "title": "Evaluations"
  },
+ "docs/evaluations/cyberark-pam-federal.md": {
+  "bundle": "evaluations-bundle.docx",
+  "page": "cyberark-pam-federal.docx",
+  "title": "Evaluations"
+ },
  "docs/evaluations/infoblox-ddi-federal.md": {
   "bundle": "evaluations-bundle.docx",
   "page": "infoblox-ddi-federal.docx",

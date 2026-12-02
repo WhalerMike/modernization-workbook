@@ -314,6 +314,8 @@ topics:
           note: How the kit checks CISA's global administrator count and PIM alert baselines.
         - page: docs/about/decision-register.md#wd-146
           note: Where the Tenant Creator role sits in the PIM tiers.
+        - page: docs/evaluations/cyberark-pam-federal.md
+          note: The vault for the standing accounts PIM can't make eligible, its FedRAMP listings and its CDM fit.
       evidence:
         - page: docs/books/b04-access/10-access-as-code-and-evidence.md
     downloads:
