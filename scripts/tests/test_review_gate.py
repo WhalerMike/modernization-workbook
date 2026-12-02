@@ -207,5 +207,27 @@ class Report(unittest.TestCase):
         self.assertNotIn("## Gated pages awaiting review", report.render({"week_of": "2026-11-02", "review_gate": []}))
 
 
+class RootInclude(unittest.TestCase):
+    """A page that includes a file from the repository root hashes as that file's text,
+    so a change to the file reopens the page's review (using-fmw-with-ai.qmd and AI-GUIDE.md)."""
+
+    HEAD = '---\ntitle: "X"\nreview-status: approved\n---\n\n'
+
+    def test_root_include_hashes_the_included_text(self):
+        guide = (rg.ROOT / "AI-GUIDE.md").read_text(encoding="utf-8")
+        wrapper = self.HEAD + "{{< include /AI-GUIDE.md >}}\n"
+        self.assertEqual(rg.body_sha256(wrapper), rg.body_sha256(self.HEAD + guide))
+        self.assertNotEqual(rg.body_sha256(wrapper), rg.body_sha256(self.HEAD + "{{< include /missing.md >}}\n"))
+
+    def test_relative_include_unchanged(self):
+        # A relative include is not read: the line itself is hashed, as before.
+        text = self.HEAD + "{{< include _part.md >}}\n"
+        self.assertNotEqual(rg.body_sha256(text), rg.body_sha256(self.HEAD + "Other text\n"))
+        self.assertIn("include _part.md", rg.ROOT_INCLUDE.sub("", text))
+
+    def test_ai_guide_page_is_gated(self):
+        self.assertIn("using-fmw-with-ai.qmd", rg.GATED)
+
+
 if __name__ == "__main__":
     unittest.main()

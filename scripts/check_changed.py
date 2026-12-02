@@ -337,6 +337,9 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
             add("evidence-maps", p)
         if p.startswith("data/zta-closure/") or p in ("docs/reference/zta-closure-coverage.md", "scripts/zta_coverage.py"):
             add("zta-coverage", p)
+        if p.startswith("data/ai/") or p in ("AI-GUIDE.md", "scripts/check_ai_corpus.py") or (
+                p.startswith("docs/") and p not in live):
+            add("ai-corpus", p)                  # a moved or deleted page can leave the AI routes pointing nowhere
         if p in ("scripts/check_changed.py", "scripts/check_evidence_maps.py", "scripts/check_neutrality.py",
                  "scripts/check_claims.py", "scripts/check_identifiers.py", "scripts/zta_coverage.py",
                  "scripts/check_ksi_pairs.py", "scripts/check_facts.py", "scripts/render_authorities_table.py",
@@ -1187,6 +1190,9 @@ class Checker:
         if "zta-coverage" in t:
             steps.append(("Zero Trust closure coverage: data valid, page current",
                           self.simple([PY, "scripts/zta_coverage.py", "--check"])))
+        if "ai-corpus" in t:
+            steps.append(("AI guide data: every path in data/ai/ exists",
+                          self.simple([PY, "scripts/check_ai_corpus.py"])))
         if "evidence-maps" in t:
             steps.append(("Evidence maps follow the rules; summaries current",
                           self.simple([PY, "scripts/check_evidence_maps.py", "--check"])))

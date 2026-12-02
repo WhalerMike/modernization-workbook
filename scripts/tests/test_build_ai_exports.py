@@ -107,6 +107,28 @@ class Build(unittest.TestCase):
             self.assertIn("fmw-knowledge-pack/llms.txt", names)
             self.assertIn("fmw-knowledge-pack/full/b07-pki.txt", names)
 
+    def test_ai_guide_first_and_in_the_pack(self):
+        # The AI guide page (its text is AI-GUIDE.md, included from the root) is named before
+        # the full-text list in llms.txt, its Markdown copy has the guide's text, and the pack
+        # carries AI-GUIDE.md.
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            for src in ["index.qmd", ex.GUIDE]:
+                (site / (src.rsplit(".", 1)[0] + ".html")).write_text("<html></html>", encoding="utf-8")
+            ex.build(site, site)
+            index = (site / "llms.txt").read_text(encoding="utf-8")
+            guide_md = ex.GUIDE.rsplit(".", 1)[0] + ".md"
+            self.assertIn("Read first: [", index)
+            self.assertLess(index.index("Read first:"), index.index("## Full text"))
+            self.assertIn(guide_md, index.split("## Full text")[0])
+            page = (site / guide_md).read_text(encoding="utf-8")
+            self.assertIn("## 1. The FMW reasoning model", page)
+            self.assertNotIn("{{<", page)
+            with zipfile.ZipFile(site / "downloads" / ex.PACK_NAME) as z:
+                self.assertIn(f"fmw-knowledge-pack/{ex.GUIDE_FILE}", z.namelist())
+                readme = z.read("fmw-knowledge-pack/README.txt").decode("utf-8")
+            self.assertIn(ex.GUIDE_FILE, readme)
+
     def test_home_page_and_forwarding_pages(self):
         # The home page at the root comes from docs/new-look/index.md (scripts/newlook/postrender.py);
         # pages that only forward (redirects, the old home address) get no Markdown copy.

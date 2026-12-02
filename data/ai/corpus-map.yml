@@ -1,0 +1,274 @@
+# Where an AI tool (or a person) should start reading the workbook for each kind of question.
+#
+# AI-GUIDE.md ("Where to start in FMW") shows the first nine routes as a table; keep the two in
+# step. The routes follow the domains in AI-GUIDE.md section 7, plus the subjects the books
+# carry on their own. Each route lists real repository paths, in reading order:
+#
+#   id          a short name
+#   question    the kind of question, in plain words
+#   start       the topic hub or overview page to read first
+#   books       book chapters that carry the reasoning
+#   implement   implementation guides, developer workbooks and kits: how it is built
+#   evidence    pages on evidence, requirements mapping and closure
+#
+# Not every question needs every layer: read progressively until the answer is supported, then
+# follow each page's citations to the primary source.
+#
+# Check that every path exists:  python scripts/check_ai_corpus.py
+
+routes:
+  - id: employee-separation
+    question: "An employee joins, moves or separates: what changes, in what order, and what proves it"
+    start:
+      - docs/topics/hr-driven-identity.md
+    books:
+      - docs/books/b03-hr-identity/02-why-hr-is-the-source-of-authority.md
+      - docs/books/b03-hr-identity/08-joiner-mover-leaver.md
+      - docs/books/b03-hr-identity/appendix-a-lifecycle-rules.md
+      - docs/books/b03-hr-identity/09-credentials-and-certificates.md
+      - docs/books/b07-pki/09-federal-workforce-credentials.md
+      - docs/books/b04-access/09-access-governance.md
+      - docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md
+    implement:
+      - docs/books/guides/hr-driven-identity-implementation.md
+      - docs/project-plans/developer-workbooks/hr-driven-identity/index.md
+    evidence:
+      - docs/books/b03-hr-identity/11-drift-metrics-and-evidence.md
+      - docs/books/b03-hr-identity/appendix-b-security-and-privacy.md
+
+  - id: zero-trust
+    question: "Has the agency achieved Zero Trust, and what does an assessment score show"
+    start:
+      - docs/books/b11-zero-trust/01-a-whole-agency-property.md
+      - docs/topics/zero-trust-assessment.md
+    books:
+      - docs/books/b11-zero-trust/03-what-the-mandates-require.md
+      - docs/books/b11-zero-trust/05-two-assessment-tools.md
+      - docs/books/b11-zero-trust/08-close-before-you-assess.md
+      - docs/books/b02-identity/index.md
+      - docs/books/b04-access/index.md
+      - docs/books/b05-devices/index.md
+      - docs/books/b09-network/index.md
+      - docs/books/b20-information-protection/index.md
+      - docs/books/b12-security-operations/index.md
+    implement:
+      - docs/books/guides/zero-trust-assessment-implementation.md
+    evidence:
+      - docs/books/b11-zero-trust/10-evidence-not-verdicts.md
+      - docs/books/b11-zero-trust/appendix-a-requirements-mapping.md
+      - docs/reference/zta-closure-coverage.md
+      - docs/books/b00-orientation/appendix-d-control-states-and-evidence.md
+
+  - id: sase
+    question: "SASE, SSE and SD-WAN: how traffic is acquired, resolved, governed and evidenced"
+    start:
+      - docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md
+      - docs/topics/global-secure-access.md
+    books:
+      - docs/books/b09-network/03-what-tic-3-requires.md
+      - docs/books/b09-network/12-microsoft-365-traffic.md
+      - docs/books/b08-ddi/01-dns-is-the-control-plane.md
+      - docs/books/b08-ddi/05-edge-interception-and-bypass.md
+      - docs/books/b10-cloud-boundary/07-the-front-door.md
+      - docs/books/b11-zero-trust/08-close-before-you-assess.md
+    implement:
+      - docs/books/guides/global-secure-access-implementation.md
+      - docs/project-plans/developer-workbooks/global-secure-access/index.md
+      - docs/books/guides/cisco-sdwan-implementation.md
+    evidence:
+      - docs/books/b09-network/13-sequencing-cost-and-evidence.md
+      - docs/books/b09-network/appendix-b-requirements-mapping.md
+
+  - id: authorization
+    question: "A provider is FedRAMP authorized: what the agency inherits, what it still owns, and who decides"
+    start:
+      - docs/books/b10-cloud-boundary/01-why-the-boundary-decides.md
+    books:
+      - docs/books/b10-cloud-boundary/03-what-changed-at-fedramp.md
+      - docs/books/b10-cloud-boundary/11-the-authorization-package.md
+      - docs/books/b13-governance/11-reciprocity-and-one-authorization.md
+      - docs/books/b14-compliance/01-proof-not-a-promise.md
+      - docs/books/b14-compliance/04-closure-with-proof.md
+      - docs/books/b14-compliance/11-the-authorization-package.md
+    implement:
+      - docs/topics/compliance-evidence.md
+    evidence:
+      - docs/books/b13-governance/07-evidence-over-attestation.md
+      - docs/books/b14-compliance/appendix-a-control-crosswalk.md
+      - docs/reference/rmf-map.md
+
+  - id: operations
+    question: "Is it still working today: daily checks, provider status, drift, remediation and re-read"
+    start:
+      - docs/topics/daily-checks-dashboard.md
+      - docs/topics/provider-notices.md
+    books:
+      - docs/books/b13-governance/02-drift-is-the-primary-threat.md
+      - docs/books/b13-governance/06-the-drift-engine.md
+      - docs/books/b12-security-operations/02-the-evidence-contract.md
+      - docs/books/b15-day2-operations/12-the-day-two-runbook.md
+      - docs/books/b15-day2-operations/14-provider-notices.md
+    implement:
+      - docs/books/guides/daily-checks-dashboard-implementation.md
+      - docs/books/guides/provider-notices-implementation.md
+      - docs/project-plans/developer-workbooks/daily-checks/index.md
+      - docs/project-plans/developer-workbooks/provider-notices/index.md
+    evidence:
+      - docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md
+      - docs/books/b13-governance/07-evidence-over-attestation.md
+
+  - id: non-person-identity
+    question: "Service accounts, service principals, managed identities, workloads and AI agents"
+    start:
+      - docs/topics/non-person-identity.md
+    books:
+      - docs/books/b04-access/05-applications-and-workload-identities.md
+      - docs/books/b06-data-platform/11-three-principal-types.md
+      - docs/books/b13-governance/14-application-secret-and-configuration-governance.md
+      - docs/books/b17-ai-identity/04-kinds-of-ai-identity.md
+      - docs/books/b17-ai-identity/06-credentials-and-least-privilege.md
+    implement:
+      - docs/books/guides/non-person-identity-implementation.md
+      - docs/books/guides/service-account-migration.md
+      - docs/books/guides/msa-request-pack.md
+      - docs/project-plans/developer-workbooks/non-person-identity/index.md
+    evidence:
+      - docs/books/guides/non-person-identity-zero-trust-sase.md
+      - docs/books/b17-ai-identity/10-evidence-and-authorization.md
+
+  - id: ddi
+    question: "DNS, DHCP and IPAM: naming, addressing, resolution paths and network truth"
+    start:
+      - docs/topics/dns-dhcp-ipam.md
+      - docs/books/b08-ddi/01-dns-is-the-control-plane.md
+    books:
+      - docs/books/b08-ddi/03-federal-requirements.md
+      - docs/books/b08-ddi/05-edge-interception-and-bypass.md
+      - docs/books/b08-ddi/06-dns-identity-and-dnssec.md
+      - docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md
+      - docs/books/b10-cloud-boundary/06-ipam-and-network-as-code.md
+    implement:
+      - docs/books/b08-ddi/10-migration-sequence.md
+      - docs/books/guides/infoblox-nios-implementation.md
+    evidence:
+      - docs/books/b08-ddi/11-operating-the-control-plane.md
+      - docs/books/b08-ddi/appendix-b-requirements-mapping.md
+
+  - id: help-desk
+    question: "A help desk or cloud-administration request: who may do it, how it runs, and what proves the result"
+    start:
+      - docs/topics/ticket-to-machine.md
+      - docs/topics/help-desk-automation.md
+    books:
+      - docs/books/b13-governance/10-ticket-to-machine.md
+      - docs/books/b15-day2-operations/01-the-help-desk-decides.md
+      - docs/books/b15-day2-operations/04-help-desk-authority-in-entra.md
+      - docs/books/b03-hr-identity/08-joiner-mover-leaver.md
+      - docs/books/b04-access/06-who-decides-access.md
+    implement:
+      - docs/books/guides/ttm-servicenow-sailpoint.md
+      - docs/project-plans/developer-workbooks/ticket-to-machine/index.md
+      - docs/project-plans/developer-workbooks/help-desk-automation/index.md
+    evidence:
+      - docs/books/b13-governance/appendix-b-ticket-to-machine-reference.md
+      - docs/books/b15-day2-operations/appendix-a-help-desk-task-reference.md
+
+  - id: noc
+    question: "Users report Microsoft 365 is down: endpoint, identity, DNS, network, SASE, provider or application"
+    start:
+      - docs/books/b09-network/12-microsoft-365-traffic.md
+      - docs/topics/provider-notices.md
+    books:
+      - docs/books/b08-ddi/11-operating-the-control-plane.md
+      - docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md
+      - docs/books/b04-access/03-the-conditional-access-model.md
+      - docs/books/b10-cloud-boundary/04-gcc-and-the-feature-gap.md
+      - docs/books/b12-security-operations/04-platform-and-m365-telemetry.md
+      - docs/books/b15-day2-operations/14-provider-notices.md
+    implement:
+      - docs/books/guides/daily-checks-dashboard-implementation.md
+      - docs/books/guides/provider-notices-implementation.md
+    evidence:
+      - docs/books/b13-governance/06-the-drift-engine.md
+      - docs/books/b15-day2-operations/appendix-b-recovery-and-escalation-runbooks.md
+
+  # Routes the guide's table leaves out: the subjects of single books.
+  - id: cloud-feature-gap
+    question: "A capability exists commercially but not in the agency's government-cloud tenant"
+    start:
+      - docs/books/b10-cloud-boundary/04-gcc-and-the-feature-gap.md
+      - docs/new-look/gcc-availability.md
+    books:
+      - docs/books/b10-cloud-boundary/09-equivalents-and-exceptions.md
+      - docs/books/b10-cloud-boundary/10-alternative-collaboration-paths.md
+    implement:
+      - docs/books/b10-cloud-boundary/appendix-a-what-to-ask-for.md
+    evidence:
+      - docs/about/decision-register.md
+
+  - id: pki
+    question: "Certificates and AD CS: what depends on them, what moves, and how the estate is monitored"
+    start:
+      - docs/topics/pki.md
+    books:
+      - docs/books/b07-pki/01-why-certificates-outlive-every-migration.md
+      - docs/books/b07-pki/02-what-ad-cs-holds-up.md
+      - docs/books/b07-pki/07-coexistence-and-migration.md
+    implement:
+      - docs/books/guides/cyberark-certificate-lifecycle.md
+    evidence:
+      - docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md
+
+  - id: devices
+    question: "Devices and servers: Group Policy to Intune, Azure Arc, and evidencing the fleet"
+    start:
+      - docs/topics/endpoints.md
+    books:
+      - docs/books/b05-devices/01-why-group-policy-cant-come-to-the-cloud.md
+      - docs/books/b05-devices/04-intune-first-onboarding.md
+      - docs/books/b05-devices/09-servers-under-azure-arc.md
+    implement:
+      - docs/books/guides/intune-track-implementation.md
+      - docs/books/guides/arc-track-implementation.md
+    evidence:
+      - docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md
+
+  - id: data-platform
+    question: "SQL Server identity: Windows authentication, NTLM, Azure Arc and the closure condition"
+    start:
+      - docs/topics/data-platform.md
+    books:
+      - docs/books/b06-data-platform/01-what-windows-authentication-actually-is.md
+      - docs/books/b06-data-platform/07-the-authentication-audit.md
+      - docs/books/b06-data-platform/15-the-three-phases-of-ntlm-elimination.md
+    implement:
+      - docs/project-plans/developer-workbooks/sql-server-identity/index.md
+    evidence:
+      - docs/books/b06-data-platform/20-the-closure-condition.md
+
+  - id: ai-identity
+    question: "AI agents: inventory, owners, credentials, monitoring and authorization"
+    start:
+      - docs/books/b17-ai-identity/01-ai-agents-need-identities.md
+    books:
+      - docs/books/b17-ai-identity/02-what-federal-ai-rules-require.md
+      - docs/books/b17-ai-identity/05-owners-sponsors-and-lifecycle.md
+      - docs/books/b17-ai-identity/07-monitoring-drift-and-shadow-ai.md
+    implement:
+      - docs/books/b17-ai-identity/09-running-the-inventory-scan.md
+    evidence:
+      - docs/books/b17-ai-identity/10-evidence-and-authorization.md
+
+  - id: information-protection
+    question: "Data protection: classification, sensitivity labels, DLP and evidence"
+    start:
+      - docs/topics/information-protection.md
+    books:
+      - docs/books/b20-information-protection/01-data-inventory-and-classification.md
+      - docs/books/b20-information-protection/02-sensitivity-label-architecture.md
+      - docs/books/b20-information-protection/08-dlp-and-endpoint-controls.md
+    implement:
+      - docs/books/guides/information-protection-implementation.md
+      - docs/project-plans/developer-workbooks/information-protection/index.md
+    evidence:
+      - docs/books/b20-information-protection/12-operations-and-evidence.md

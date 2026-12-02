@@ -807,6 +807,8 @@ site_only:
   - workbook-map.qmd
   - docs/start-here.md
   - docs/downloads.md
+  # The AI guide: its text is AI-GUIDE.md, which the knowledge pack carries as it is.
+  - using-fmw-with-ai.qmd
   - docs/books/index.md
   - docs/books/explainers/index.md
   - docs/training/index.md

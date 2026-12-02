@@ -40,3 +40,5 @@
 .nl-related li { margin: .35rem 0; font-size: .95rem; }
 .nl-rel-kind { display: inline-block; min-width: 9.5rem; font-family: "IBM Plex Mono", monospace; font-size: .72rem; letter-spacing: .05em; text-transform: uppercase; color: #5a6878; }
 @media (max-width: 575.98px) { .nl-rel-kind { display: block; } }
+/* Text shown on GitHub but not on the site, where the page's front matter already says it (AI-GUIDE.md's subtitle). */
+.nl-github-only { display: none; }

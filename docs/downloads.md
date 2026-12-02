@@ -296,7 +296,7 @@ Every other page of the workbook also has its own Word file, built the same way:
 
 ## For AI tools
 
-The workbook as plain text, for an AI tool your organization already approves: Microsoft 365 Copilot, or any other. Nothing is sent anywhere; your tool reads the files. Each page's text starts with its address, so answers can point back to the page. All of it is rebuilt from the site's sources on every deploy.
+The workbook as plain text, for an AI tool your organization already approves: Microsoft 365 Copilot, or any other. Nothing is sent anywhere; your tool reads the files. Each page's text starts with its address, so answers can point back to the page. All of it is rebuilt from the site's sources on every deploy. Start with [Using FMW with AI](../using-fmw-with-ai.qmd): how an AI tool should reason with the workbook, where each kind of question starts, prompts to start with and a reasoning test. llms.txt names it first, and the knowledge pack carries it as `AI-GUIDE.md`.
 
 | What | Use it for | Download |
 |---|---|---|

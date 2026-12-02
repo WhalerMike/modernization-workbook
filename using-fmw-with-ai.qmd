@@ -1,0 +1,15 @@
+---
+title: "Using the Federal Modernization Workbook with AI"
+subtitle: "FMW Reasoning Protocol"
+description: "Guidance for AI tools and the people who use them: the Federal Modernization Workbook is a reasoning and retrieval corpus, not federal authority. How to keep requirements, vendor facts, the workbook's recommendations, agency decisions, evidence, assessment and authorization apart; where each kind of question starts; the machine-readable files; and a ten-question reasoning test with a scoring rubric."
+doc-type: section-landing
+review-status: pending
+---
+
+<!-- The page is AI-GUIDE.md at the repository root, included here so the site and GitHub
+     show one source. Edit AI-GUIDE.md, not this file. This file sits at the root, beside
+     AI-GUIDE.md, so the guide's relative links work both on GitHub and on the site. The
+     include starts with / (the project root) so the review gate's fingerprint covers
+     AI-GUIDE.md too (scripts/source_watch/review_gate.py, ROOT_INCLUDE). -->
+
+{{< include /AI-GUIDE.md >}}
