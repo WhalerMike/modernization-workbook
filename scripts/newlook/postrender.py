@@ -7,6 +7,11 @@
   relative link and source rebased from docs/new-look/ to the root.
 - Turns docs/new-look/index.html into a page that forwards to the root, so the
   old address keeps working, and points links to it at the root instead.
+- Writes docs/new-look/browse.html, the catalog's old page, as a page that forwards
+  to the catalog on the home page (index.html#browse), keeping the address's
+  filters (?type=Book&role=…), so shared filtered addresses keep working. It's
+  written here, not in scripts/redirects.yml, because those forwarding pages drop
+  the query and are written before the home page exists at the root.
 - Puts the root, not docs/new-look/index.html, in sitemap.xml.
 
 Links to files this build doesn't produce (the Word editions, kit zips and other
@@ -42,6 +47,18 @@ STUB = """<!DOCTYPE html>
 <meta http-equiv="refresh" content="0; url={home}">
 <script>window.location.replace({home!r} + window.location.search + window.location.hash);</script>
 </head><body><p>The home page is at <a href="{home}">{url}</a>.</p></body></html>
+"""
+# Old pages that now live on the home page: page -> the home page's anchor for them.
+HOME_FORWARDS = {"docs/new-look/browse.html": "browse"}
+FORWARD_STUB = """<!DOCTYPE html>
+{mark}
+<html lang="en"><head><meta charset="utf-8">
+<title>Federal Modernization Workbook</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{url}">
+<meta http-equiv="refresh" content="0; url={home}#{anchor}">
+<script>window.location.replace({home!r} + window.location.search + (window.location.hash || {hash!r}));</script>
+</head><body><p>This page is now part of the home page: <a href="{home}#{anchor}">{url}</a>.</p></body></html>
 """
 
 
@@ -95,12 +112,32 @@ def publish_home(out: Path) -> bool:
     return True
 
 
+def forward_to_home(out: Path) -> list[str]:
+    """Write each old page in HOME_FORWARDS as a page that forwards to its place on the home page."""
+    if not (out / "index.html").exists():
+        return []
+    done = []
+    for page, anchor in HOME_FORWARDS.items():
+        home = posixpath.relpath("index.html", posixpath.dirname(page) or ".")
+        text = FORWARD_STUB.format(mark=STUB_MARK, url=SITE_URL + "#" + anchor, home=home, anchor=anchor,
+                                   hash="#" + anchor)
+        f = out / page
+        if not f.exists() or f.read_text(encoding="utf-8") != text:
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(text, encoding="utf-8")
+            done.append(page)
+    return done
+
+
 def fix_sitemap(out: Path) -> bool:
     f = out / "sitemap.xml"
     if not f.exists():
         return False
     text = f.read_text(encoding="utf-8")
     new = text.replace(f"<loc>{SITE_URL}{HOME_SRC}</loc>", f"<loc>{SITE_URL}</loc>")
+    # Forwarding pages aren't pages to index.
+    for page in HOME_FORWARDS:
+        new = re.sub(rf"\s*<url>\s*<loc>{re.escape(SITE_URL + page)}</loc>.*?</url>", "", new, flags=re.S)
     if new != text:
         f.write_text(new, encoding="utf-8")
     return new != text
@@ -122,7 +159,7 @@ def main(argv: list[str] | None = None) -> int:
         if not f.exists():
             continue
         page = f.resolve().relative_to(out.resolve()).as_posix()
-        if page in (HOME_SRC, "index.html"):
+        if page in (HOME_SRC, "index.html") or page in HOME_FORWARDS:
             continue
         text = f.read_text(encoding="utf-8")
         new = retarget_home(text, page)
@@ -130,8 +167,10 @@ def main(argv: list[str] | None = None) -> int:
             f.write_text(new, encoding="utf-8")
             changed += 1
     home = publish_home(out)
+    forwards = forward_to_home(out)
     sitemap = fix_sitemap(out)
     print(f"newlook postrender: home page {'published at index.html' if home else 'unchanged'}; "
+          f"{len(forwards)} old page(s) forwarding to it written; "
           f"links to it pointed at the root in {changed} page(s); sitemap {'updated' if sitemap else 'unchanged'}")
     return 0
 

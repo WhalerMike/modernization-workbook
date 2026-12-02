@@ -23,9 +23,9 @@ links, docs/presentations/videos.json, docs/training/labs.md, the catalog
   assets/research-banner.lua shows above the title and, when the reader should
   take care, in a callout at the top of the page.
 - docs/new-look/gcc-availability.md: every page's GCC availability section.
-- The home page's parts (docs/new-look/index.md includes them): _topics.md, the topic
-  hubs by group (data/topics.yml and the Topics menu in _quarto.yml); _roles.md, the
-  roles and their reading plans; _paths.md, the featured learning paths; _more.md, the
+- The home page's parts (docs/new-look/index.md includes them; the catalog above them is
+  new-look.js reading catalog.json, scripts/build_catalog.py): _start.md, the foundational
+  resources; _roles.md, the roles and their reading plans; _paths.md, the featured learning paths; _more.md, the
   catalog counts and the classic home's buttons; _checked.md, the classic home's
   "Built to be checked" band. The home's title and subtitle are the classic home's
   headline and pitch (index.qmd), so the two homes say the same thing.
@@ -75,13 +75,12 @@ REPO_BLOB = "https://github.com/WhalerMike/modernization-workbook/blob/main/"
 SITE = "https://whalermike.github.io/modernization-workbook/"
 FEEDBACK_FORM = "https://github.com/WhalerMike/modernization-workbook/issues/new"
 ADDRESSES = Path("data/site-addresses.txt")
-# The home page's generated parts (docs/new-look/index.md includes them): the topic
-# hubs by group, "Start with these" (_start.md), the roles, the featured learning paths, the catalog counts with the
+# The home page's generated parts (docs/new-look/index.md includes them, below the catalog):
+# "Start with these" (_start.md), the roles, the featured learning paths, the catalog counts with the
 # classic home's buttons, and the classic home's "Built to be checked" band. The home's
 # title and subtitle are the classic home's headline and pitch (index.qmd), so the two
 # homes never disagree.
 START_INCLUDE = Path("docs/new-look/_start.md")
-TOPICS_INCLUDE = Path("docs/new-look/_topics.md")
 ROLES_INCLUDE = Path("docs/new-look/_roles.md")
 PATHS_INCLUDE = Path("docs/new-look/_paths.md")
 MORE_INCLUDE = Path("docs/new-look/_more.md")
@@ -778,7 +777,7 @@ def tasks_page(site: "Site") -> str:
              "doc-type: section-landing", "css: new-look.css", "body-classes: fmw-new-look", "hide-description: true",
              "---", GENERATED, "",
              "Pick the question you're asking. Each answer is a page the workbook already has; nothing here is "
-             "new content, only an order through it. The [plan on the home page](index.md#topics) gives the order "
+             "new content, only an order through it. The [plan on the home page](index.md#browse) gives the order "
              "for the whole program; these are the jobs people most often start with.", "",
              "::: {.nl-doors}"]
     for d in data.get("doors") or []:
@@ -802,72 +801,10 @@ def _from(to: str) -> str:
     return href(HOME, to)
 
 
-TOPIC_ORDER = Path("data/newlook/topic-order.yml")
-
-
-def topic_order(root: Path = ROOT) -> dict:
-    """The home page's topic order (data/topic-order.yml): the intro and the groups, in order."""
-    return yaml.safe_load((root / TOPIC_ORDER).read_text(encoding="utf-8"))
-
-
-def topic_groups(root: Path = ROOT) -> list[tuple[str, str, list[dict]]]:
-    """The topic hubs (data/topics.yml) in the recommended implementation order
-    (data/newlook/topic-order.yml), as (group, reason, topics). A hub the order doesn't
-    list yet goes in a last group, "More topics". A topic the group names in `gates` carries
-    that gate as `gate` ({text, page})."""
-    topics = {t["id"]: t for t in yaml.safe_load((root / "data/topics.yml").read_text(encoding="utf-8"))["topics"]}
-    order = topic_order(root)
-    groups: list[tuple[str, str, list[dict]]] = []
-    seen: set[str] = set()
-    for g in order["groups"]:
-        missing = [i for i in g["topics"] if i not in topics]
-        if missing:
-            raise SystemExit(f"{TOPIC_ORDER} names topics data/topics.yml doesn't have: {missing}")
-        gates = g.get("gates") or {}
-        stray = [i for i in gates if i not in g["topics"]]
-        if stray:
-            raise SystemExit(f"{TOPIC_ORDER}: gates for topics not in the group {g['title']!r}: {stray}")
-        for i, gate in gates.items():
-            if not (root / gate["page"].split("#")[0]).exists():
-                raise SystemExit(f"{TOPIC_ORDER}: the gate for {i} cites a page that doesn't exist: {gate['page']}")
-        groups.append((g["title"], g.get("reason", ""),
-                       [dict(topics[i], gate=gates[i]) if i in gates else topics[i] for i in g["topics"]]))
-        seen.update(g["topics"])
-    rest = [t for i, t in topics.items() if i not in seen]
-    if rest:
-        groups.append(("More topics", "", sorted(rest, key=lambda t: t["title"].lower())))
-    return [g for g in groups if g[2]]
-
-
-def topic_cards(root: Path = ROOT) -> str:
-    """The home page's topics: every topic hub, by group, with how many pages belong to it."""
-    members = json.loads((root / "assets/topic-members.json").read_text(encoding="utf-8"))
-    count: dict[str, int] = {}
-    for page_topics in members.values():
-        for m in page_topics:
-            count[m["id"]] = count.get(m["id"], 0) + 1
-    lines = ["<!-- Generated by scripts/newlook/build_context.py from data/topics.yml, data/newlook/topic-order.yml",
-             "     and assets/topic-members.json. Edit those, then run: python scripts/newlook/build_context.py -->",
-             "```{=html}", f'<p class="nl-page nl-topic-intro">{" ".join(topic_order(root)["intro"].split())}</p>',
-             '<div class="nl-page nl-topic-groups">']
-    for group, reason, topics in topic_groups(root):
-        lines += ['  <section class="nl-topic-group">',
-                  f'    <p class="nl-group-title" role="heading" aria-level="3">{esc(group)}</p>']
-        if reason:
-            lines.append(f'    <p class="nl-group-reason">{esc(reason)}</p>')
-        lines += [
-                  f'    <ul class="nl-topic-list" aria-label="{esc(group)}">']
-        for t in topics:
-            n = count.get(t["id"], 0)
-            gate = t.get("gate")
-            note = (f'<span class="nl-topic-gate">{esc(gate["text"])} <a href="{_from(gate["page"])}">Why</a></span>'
-                    if gate else "")
-            lines.append(f'      <li><a href="{_from("docs/topics/" + t["id"] + ".md")}">{esc(t["title"])}</a>'
-                         f' <span class="nl-topic-count">{n} {"page" if n == 1 else "pages"}</span>{note}</li>')
-        lines += ["    </ul>", "  </section>"]
-    lines += ["</div>", '<p class="nl-more nl-page"><a href="' + _from("docs/topics/index.md") + '">All topics, compared</a>'
-              " · The count is the pages that belong to each topic.</p>", "```"]
-    return "\n".join(lines)
+def catalog(query: str = "") -> str:
+    """A link from the home page (docs/new-look/) to its catalog, filtered by `query` (?type=…&role=…).
+    scripts/newlook/postrender.py points it at the published home page, index.html at the root."""
+    return "index.html" + ("?" + query if query else "") + "#browse"
 
 
 def _plural(n: int, one: str, many: str | None = None) -> str:
@@ -875,7 +812,7 @@ def _plural(n: int, one: str, many: str | None = None) -> str:
 
 
 def role_tiles(site: "Site") -> str:
-    """The home page's roles: each role's reading plan, and its learning paths on Browse.
+    """The home page's roles: each role's reading plan, and its learning paths in the catalog.
     A role with no learning path shows its `start` links (data/catalog-overrides.yml) instead."""
     plans = {p["role"]: p["slug"] for p in site.data.get("reading-plans", {}).get("plans") or []}
     items = site.catalog["items"]
@@ -889,7 +826,7 @@ def role_tiles(site: "Site") -> str:
         title = f'<a href="{plan}">{esc(name)}</a>' if plan else esc(name)
         links = []
         if paths:
-            q = "browse.html?type=Learning+path&role=" + name.replace(" ", "+")
+            q = catalog("type=Learning+path&role=" + name.replace(" ", "+"))
             links.append(f'<a href="{esc(q)}">{_plural(paths, "learning path")}</a>')
         else:
             links += [f'<a href="{_from(s["href"])}">{esc(s["text"])}</a>' for s in r.get("start") or []]
@@ -920,7 +857,7 @@ def start_cards(site: "Site") -> str:
                   f'      <p class="nl-card-desc">{esc(i.get("description") or "")}</p>',
                   "    </li>"]
     lines += ["  </ul>",
-              '  <p class="nl-more"><a href="browse.html?tier=Foundational&amp;tier=Recommended">Everything foundational or recommended</a>'
+              f'  <p class="nl-more"><a href="{esc(catalog("tier=Foundational&tier=Recommended"))}">Everything foundational or recommended</a>'
               " · the program's case and roadmap, the federal requirements, Zero Trust and governance whatever the cloud, and the three gates</p>",
               "</div>", "```"]
     return "\n".join(lines)
@@ -950,7 +887,7 @@ def path_cards(site: "Site") -> str:
             lines.append('      <ul class="nl-card-meta" aria-label="Details">' + "".join(f"<li>{esc(f)}</li>" for f in facts) + "</ul>")
         lines.append("    </li>")
     lines += ["  </ul>",
-              f'  <p class="nl-more"><a href="browse.html?includes=Learning+path">All {_plural(len(paths), "learning path")}</a>'
+              f'  <p class="nl-more"><a href="{catalog("includes=Learning+path")}">All {_plural(len(paths), "learning path")}</a>'
               " · each a short series of modules, in order, with a lab you run on a laptop and one you can repeat in a test tenant</p>",
               "</div>", "```"]
     return "\n".join(lines)
@@ -965,23 +902,23 @@ def build_catalog_unit(unit: str) -> str:
 
 def catalog_counts(site: "Site") -> str:
     """One sentence of catalog counts: the resources by type, the learning paths through them,
-    and the labs and videos that come with them, each a link to Browse filtered to it."""
+    and the labs and videos that come with them, each a link to the catalog filtered to it."""
     items = site.catalog["items"]
     cards = [i for i in items if i.get("card", True)]
     parts = []
     for t in site.catalog["facets"]["type"]:
         mine = [i for i in cards if i["type"] == t]
         if mine:
-            parts.append(f'<a href="{esc("browse.html?type=" + t.replace(" ", "+"))}">{esc(_plural(len(mine), t.lower()))}</a>')
+            parts.append(f'<a href="{esc(catalog("type=" + t.replace(" ", "+")))}">{esc(_plural(len(mine), t.lower()))}</a>')
     listed = ", ".join(parts[:-1]) + " and " + parts[-1] if len(parts) > 1 else "".join(parts)
     paths = [i for i in cards if i["type"] == "Learning path"]
     labs = sum(i.get("count") or 0 for i in items if i["type"] == "Lab set")
     videos = sum(i.get("count") or 0 for i in items if i["type"] == "Video series")
-    return (f'<a href="browse.html">Browse</a> lists {len(cards) - len(paths)} resources, each a whole book, guide or '
+    return (f'<a href="{catalog()}">The catalog</a> lists {len(cards) - len(paths)} resources, each a whole book, guide or '
             f"workbook rather than a page: {listed}; "
-            f'<a href="browse.html?includes=Learning+path">{_plural(len(paths), "learning path")}</a> run through them, '
-            f'with <a href="browse.html?includes=Labs">{labs} labs</a> and '
-            f'<a href="browse.html?includes=Video">{videos} narrated videos</a>.')
+            f'<a href="{catalog("includes=Learning+path")}">{_plural(len(paths), "learning path")}</a> run through them, '
+            f'with <a href="{catalog("includes=Labs")}">{labs} labs</a> and '
+            f'<a href="{catalog("includes=Video")}">{videos} narrated videos</a>.')
 
 
 def _section(home: str, pattern: str) -> str:
@@ -1073,7 +1010,6 @@ def build_catalog_url(path: str) -> str:
 
 def generated(site: Site) -> dict[Path, str]:
     out = {GCC_PAGE: site.gcc_page() + "\n", START_INCLUDE: start_cards(site) + "\n",
-           TOPICS_INCLUDE: topic_cards(site.root) + "\n",
            ROLES_INCLUDE: role_tiles(site) + "\n", PATHS_INCLUDE: path_cards(site) + "\n",
            MORE_INCLUDE: home_more(site) + "\n", CHECKED_INCLUDE: home_checked(site.root) + "\n",
            Path(HOME): home_page(site.root)}

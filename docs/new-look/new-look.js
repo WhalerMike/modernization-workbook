@@ -1,15 +1,17 @@
-// The Browse catalog (docs/new-look/browse.md). Reads catalog.json, built by
-// scripts/build_catalog.py. Vanilla JavaScript, no libraries. The page keeps its
-// filters in the address (?type=…&role=…&q=…) so a filtered view can be shared.
-// (The home page's parts are static HTML: scripts/newlook/build_context.py.)
+// The catalog on the home page ("Browse the workbook", docs/new-look/index.md, published at the
+// site root). Reads catalog.json, built by scripts/build_catalog.py. Vanilla JavaScript, no
+// libraries. The page keeps its filters in the address (?type=…&role=…&q=…) so a filtered view
+// can be shared; docs/new-look/browse.html, the catalog's old page, forwards there with them.
+// (The home page's other parts are static HTML: scripts/newlook/build_context.py.)
 (function () {
   "use strict";
 
-  // The site root, from where this script is loaded (docs/new-look/new-look.js).
+  // The site root, from where this script is loaded (docs/new-look/new-look.js), so it works
+  // from the home page at the root as well as from a page under docs/new-look/.
   var SELF = document.currentScript ? document.currentScript.src : window.location.href;
   var HERE = new URL(".", SELF).href;
   var ROOT = new URL("../../", HERE).href;
-  // Topic leads, grouped as on the home page (catalog.json topic_groups); then who the reader
+  // Topic leads, grouped in the plan's order (catalog.json topic_groups); then who the reader
   // is (Role), then how primary a resource is (Tier), then its form (Type, Includes).
   var GROUPS = [
     { key: "topic", label: "Topic", field: "topics", grouped: true },
@@ -102,7 +104,7 @@
     });
   }
 
-  // ---------------------------------------------------------------- browse page
+  // ---------------------------------------------------------------- the catalog
 
   function browse(cat) {
     // Lab sets and video series are features of a resource, not cards of their own.
@@ -288,13 +290,20 @@
           lastG = groupOf[i._topic];
           var g = cat.topic_groups[lastG];
           var gh = el("li", { "class": "nl-plan-step" });
-          gh.appendChild(el("h2", { "class": "nl-plan-step-title" }, g.title));
+          gh.appendChild(el("h3", { "class": "nl-plan-step-title" }, g.title));
           if (g.reason) gh.appendChild(el("p", { "class": "nl-plan-step-reason" }, g.reason));
           cards.appendChild(gh);
         }
         if (heads && i._topic !== lastT) {
           lastT = i._topic;
           if (cat.topic_groups[lastG].topics.length > 1) cards.appendChild(el("li", { "class": "nl-plan-topic" }, i._topic));
+          // What this topic gates, and the page that says so (topic-order.yml gates).
+          var gate = (cat.topic_groups[lastG].gates || {})[i._topic];
+          if (gate) {
+            var gl = el("li", { "class": "nl-plan-gate" }, gate.text + " ");
+            gl.appendChild(el("a", { href: ROOT + gate.url }, "Why"));
+            cards.appendChild(gl);
+          }
         }
         cards.appendChild(card(i, show));
       });
@@ -326,7 +335,7 @@
       swWrap.hidden = !state.q;
       if (state.q) {
         swLink.textContent = "Search the full text of every page for “" + state.q + "”";
-        swLink.href = "search.html?q=" + encodeURIComponent(state.q);
+        swLink.href = new URL("search.html", HERE).href + "?q=" + encodeURIComponent(state.q);
       }
     }
 

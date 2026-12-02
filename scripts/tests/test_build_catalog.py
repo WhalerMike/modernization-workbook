@@ -208,7 +208,7 @@ class CommittedCatalog(unittest.TestCase):
             self.assertEqual(cards[cid]["platforms"], ps, cid)
 
     def test_topics_are_the_home_pages_hubs_in_its_order(self) -> None:
-        """Browse's topics are the home page's topic hubs, in the home page's order, with
+        """The catalog's topics are the topic hubs, in the plan's order (topic-order.yml), with
         "The whole program" first; every hub is there, and nothing else."""
         catalog = json.loads((REPO / "docs/new-look/catalog.json").read_text(encoding="utf-8"))
         hubs = {t["id"]: t["title"] for t in yaml.safe_load((REPO / "data/topics.yml").read_text(encoding="utf-8"))["topics"]}

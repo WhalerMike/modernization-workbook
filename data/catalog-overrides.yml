@@ -2,7 +2,7 @@
 # scripts/build_catalog.py. The generator reads titles, descriptions, status,
 # module and chapter counts, stated levels, roles and reading times from the pages
 # themselves, and video lengths from docs/presentations/videos.json. This file
-# holds only what the pages don't say: how role names map to the Browse page's
+# holds only what the pages don't say: how role names map to the catalog's
 # role list, which words mark a topic, and per-item corrections.
 #
 # Don't add these tags to the pages' front matter: many pages are approved and
@@ -11,7 +11,7 @@
 # After an edit, run:  python scripts/build_catalog.py
 # The check:           python scripts/build_catalog.py --check
 
-# The Browse page's role list, in display order, with the line each home-page tile
+# The catalog's role list, in display order, with the line each home-page tile
 # shows. Derived from the "Who this path is for" and "Roles" sections of the
 # learning paths under docs/training/.
 roles:
@@ -146,7 +146,7 @@ items:
   docs/books/guides/non-person-identity-zero-trust-sase.md: {tier: Recommended}
 
 # The foundational resources: the home page's "Start with these", in this order, and the
-# first tier on Browse. Six to ten: the program's case and roadmap, the federal requirements,
+# first tier in the catalog. Six to ten: the program's case and roadmap, the federal requirements,
 # Zero Trust and governance that apply whatever the cloud, and the three gates (HR-driven
 # identity, DNS, DHCP and IPAM, and managed service accounts). Every other resource's tier
 # comes from a rule (scripts/build_catalog.py, TIERS); `tier:` under items: corrects one.
@@ -161,7 +161,7 @@ foundational:
   - docs/books/guides/msa-request-pack.md
 
 # The learning paths the home page features (three or four, by their catalog id).
-# Every other path is one click away, on Browse. Left empty, every approved
+# Every other path is one click away, in the catalog above them. Left empty, every approved
 # learning path is featured.
 featured:
   - docs/training/attribute-driven-migration/index.md

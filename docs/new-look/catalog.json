@@ -124,7 +124,21 @@
     "Microsoft Automation",
     "Privileged Access",
     "Compliance and Evidence"
-   ]
+   ],
+   "gates": {
+    "HR-Driven Identity": {
+     "text": "Gates the rollout: Gate G1 requires HR provisioning before any division moves.",
+     "url": "docs/books/b01-transformation-arc/12-migration-roadmap.html#common-failure-modes"
+    },
+    "DNS, DHCP and IPAM": {
+     "text": "Gates retiring Active Directory: while DNS stays AD-integrated, AD can't retire, so DNS, DHCP and IPAM move together.",
+     "url": "docs/books/b01-transformation-arc/12-migration-roadmap.html#common-failure-modes"
+    },
+    "Non-Person Identity": {
+     "text": "Gates the program's own tools: the forest assessment, help desk automation and the request pipeline run under gMSAs, which need the managed service account standard's one-time forest setup first.",
+     "url": "docs/books/guides/msa-request-pack.html#msa-standard"
+    }
+   }
   },
   {
    "title": "2. Deadlines already running",

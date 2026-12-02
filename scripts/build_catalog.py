@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build docs/new-look/catalog.json, the catalog behind the New Look Browse page.
+"""Build docs/new-look/catalog.json, the catalog on the home page (Browse the workbook).
 
 The New Look preview (docs/new-look/) lists the workbook the way a training
 catalog does: one card per learning path, implementation guide, developer
@@ -28,12 +28,13 @@ Status: `review-status: approved` reads Approved and `pending` reads Draft. A
 book without one reads Approved once every chapter says `status: baseline`
 (the books table's Baseline), and Draft otherwise.
 
-Topics are the topic hubs (data/topics.yml), the same ones the home page lists, in
-the home page's order (data/newlook/topic-order.yml). An item takes the hubs its
+Topics are the topic hubs (data/topics.yml), the same ones the Topics menu lists, in
+the plan's order (data/newlook/topic-order.yml). An item takes the hubs its
 page belongs to (assets/topic-members.json, written by scripts/build_topics.py); a
 lab set takes its workbook's or learning path's, and an item that belongs to no hub
-reads "The whole program" and comes first. The facet keeps the groups, so Browse can
-show the cards in the home page's order.
+reads "The whole program" and comes first. The facet keeps the groups, so the catalog
+(the home page) can show the cards in the plan's order, with each group's reason and
+each topic's gate (`gates` in topic-order.yml) under it.
 
 Roles, subjects and levels the pages don't state come from
 data/catalog-overrides.yml: role-name rules, subject keyword rules (an item's
@@ -240,7 +241,8 @@ class Builder:
     # --- helpers
 
     def _topic_groups(self) -> list[dict]:
-        """The topic hubs, grouped and ordered as on the home page, with "The whole program" first."""
+        """The topic hubs, grouped and ordered by the plan (topic-order.yml), with "The whole program"
+        first. A group's `gates` name, for a topic, what it gates and the page that says so."""
         hubs_file = self.root / TOPIC_HUBS
         hubs = (yaml.safe_load(hubs_file.read_text(encoding="utf-8")) or {}).get("topics", []) if hubs_file.exists() else []
         titles = {t["id"]: t["title"] for t in hubs}
@@ -251,8 +253,20 @@ class Builder:
         for g in order.get("groups") or []:
             ids = [i for i in g.get("topics", []) if i in titles]
             seen.update(ids)
+            gates = {}
+            for i, gate in (g.get("gates") or {}).items():
+                if i not in ids:
+                    raise SystemExit(f"{TOPIC_ORDER}: gates for a topic not in the group {g['title']!r}: {i}")
+                page, _, anchor = gate["page"].partition("#")
+                if not (self.root / page).is_file():
+                    raise SystemExit(f"{TOPIC_ORDER}: the gate for {i} cites a page that doesn't exist: {gate['page']}")
+                url = re.sub(r"\.q?md$", ".html", page) + ("#" + anchor if anchor else "")
+                gates[titles[i]] = {"text": gate["text"], "url": url}
             if ids:
-                groups.append({"title": g["title"], "reason": g.get("reason", ""), "topics": [titles[i] for i in ids]})
+                group = {"title": g["title"], "reason": g.get("reason", ""), "topics": [titles[i] for i in ids]}
+                if gates:
+                    group["gates"] = gates
+                groups.append(group)
         rest = sorted((titles[i] for i in titles if i not in seen), key=str.lower)
         if rest:
             groups.append({"title": "More topics", "reason": "", "topics": rest})

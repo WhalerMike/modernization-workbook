@@ -38,7 +38,10 @@ class Compose(unittest.TestCase):
     def test_navbar_is_replaced_not_appended(self) -> None:
         left = self.cfg["website"]["navbar"]["left"]
         texts = [i.get("text") for i in left]
-        self.assertEqual(texts[:5], ["Home", "Topics", "Browse", "Plans", "Tasks"])
+        # Dec 1, 2026: the catalog moved onto the home page ("Catalog replaces Topics"), so the
+        # navbar has no Browse item: Home is the catalog.
+        self.assertEqual(texts[:4], ["Home", "Topics", "Plans", "Tasks"])
+        self.assertNotIn("Browse", texts)
         self.assertEqual(len(texts), len(set(texts)))
         self.assertNotIn("Projects", texts)
 
@@ -146,15 +149,27 @@ class Primary(unittest.TestCase):
 
     def test_home_page_is_clean(self) -> None:
         text = (REPO / "docs/new-look/index.md").read_text(encoding="utf-8")
-        for gone in ("research-status", "review-status", "what-differs", "What differs", "nl-types", "nl-chips", "Copy link"):
+        for gone in ("research-status", "review-status", "what-differs", "What differs", 'nl-types"', "nl-chips", "Copy link"):
             self.assertNotIn(gone, text)
         # Nov 30, 2026: the owner chose "Straight to Topics": no search box or start cards above
         # the topics (search stays in the top menu).
         for gone in ("nl-hero-search", "nl-start", "I have a problem"):
             self.assertNotIn(gone, text)
-        self.assertLess(text.index("## Topics"), text.index("## Roles"))
-        # "Start with these" (Phase 1) sits below the topics, not above them.
-        self.assertLess(text.index("## Topics"), text.index("## Start with these"))
+        # Dec 1, 2026: "Catalog replaces Topics": the intro, then the catalog (sorted by the plan),
+        # then Start with these, Roles, Learning paths and More. The Topics tiles left the home
+        # page (they stay in the Topics menu and on the Topics page); #topics lands on the catalog.
+        self.assertNotIn("## Topics", text)
+        self.assertNotIn("_topics.md", text)
+        self.assertFalse((REPO / "docs/new-look/_topics.md").exists())
+        self.assertFalse((REPO / "docs/new-look/browse.md").exists())
+        order = [text.index(s) for s in ("**Why governance.**", 'id="topics"', "## Browse the workbook {#browse}",
+                                         'id="nl-browse"', "## Start with these", "## Roles", "## Learning paths",
+                                         "## More ways in")]
+        self.assertEqual(order, sorted(order))
+        self.assertIn('<option value="plan">', text[text.index('id="nl-sort"'):])
+        self.assertLess(text.index('<option value="plan">'), text.index('<option value="relevance">'))
+        self.assertIn('<script src="new-look.js" defer></script>', text)
+        self.assertNotIn('href="browse.html', text)
 
     def test_three_or_four_featured_paths(self) -> None:
         site = bctx.Site(REPO)
@@ -163,11 +178,26 @@ class Primary(unittest.TestCase):
         paths = sum(1 for i in site.catalog["items"] if i["type"] == "Learning path")
         self.assertIn(f"All {paths} learning paths", bctx.path_cards(site))
 
-    def test_every_topic_hub_is_on_the_home_page(self) -> None:
-        hubs = yaml.safe_load((REPO / "data/topics.yml").read_text(encoding="utf-8"))["topics"]
-        cards = bctx.topic_cards(REPO)
-        for t in hubs:
-            self.assertIn(f'../topics/{t["id"]}.html', cards)
+    def test_the_catalog_shows_each_gate(self) -> None:
+        """The gates the Topics tiles showed (topic-order.yml) are in the catalog's plan, with their pages."""
+        order = yaml.safe_load((REPO / "data/newlook/topic-order.yml").read_text(encoding="utf-8"))
+        hubs = {t["id"]: t["title"] for t in yaml.safe_load((REPO / "data/topics.yml").read_text(encoding="utf-8"))["topics"]}
+        catalog = bctx.Site(REPO).catalog
+        shown = {k: v for g in catalog["topic_groups"] for k, v in (g.get("gates") or {}).items()}
+        wanted = {hubs[i]: gate for g in order["groups"] for i, gate in (g.get("gates") or {}).items()}
+        self.assertTrue(wanted)
+        self.assertEqual(sorted(shown), sorted(wanted))
+        for title, gate in wanted.items():
+            self.assertEqual(shown[title]["text"], gate["text"])
+            self.assertTrue((REPO / gate["page"].split("#")[0]).is_file(), gate["page"])
+
+    def test_home_links_to_its_catalog_not_browse(self) -> None:
+        site = bctx.Site(REPO)
+        parts = bctx.role_tiles(site) + bctx.start_cards(site) + bctx.path_cards(site) + bctx.home_more(site)
+        self.assertNotIn("browse.html", parts)
+        self.assertIn('href="index.html?includes=Learning+path#browse"', parts)
+        self.assertIn('href="index.html?tier=Foundational&amp;tier=Recommended#browse"', parts)
+        self.assertEqual(bctx.catalog(), "index.html#browse")
 
     def test_a_role_without_paths_gets_its_start_links(self) -> None:
         tiles = bctx.role_tiles(bctx.Site(REPO))
@@ -199,6 +229,11 @@ class PostRender(unittest.TestCase):
                                                     '<a href="../../downloads/kit.zip">zip</a>', encoding="utf-8")
             self.assertEqual(postrender.main(["--out", str(out)]), 0)
             self.assertIn('href="docs/new-look/browse.html"', (out / "index.html").read_text(encoding="utf-8"))
+            # The catalog's old page forwards to the home page's catalog, keeping the filters.
+            fwd = (out / "docs/new-look/browse.html").read_text(encoding="utf-8")
+            self.assertIn('content="0; url=../../index.html#browse"', fwd)
+            self.assertIn("'../../index.html' + window.location.search + (window.location.hash || '#browse')", fwd)
+            self.assertIn(postrender.STUB_MARK, fwd)
             stub = (out / "docs/new-look/index.html").read_text(encoding="utf-8")
             self.assertIn("../../index.html", stub)
             page = (out / "docs/books/a.html").read_text(encoding="utf-8")
@@ -338,7 +373,9 @@ class Context(unittest.TestCase):
         self.assertEqual(page.count('class="nl-door-ask"'), len(data["doors"]))
         # A link with a query names the .html page: Quarto doesn't rewrite page.md?query.
         self.assertNotRegex(page, r"\.md\?")
-        self.assertIn("(browse.html?type=Book)", page)
+        self.assertIn("(index.html?type=Book#browse)", page)
+        self.assertNotIn("browse.html", page)
+        self.assertNotIn("browse.md", page)
         self.assertIn('<a href="tasks.html">Common tasks</a>', bctx.home_more(self.site))
         self.assertNotIn("tasks", (REPO / "docs/new-look/index.md").read_text(encoding="utf-8"))
 
