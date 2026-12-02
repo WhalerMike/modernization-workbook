@@ -20,7 +20,7 @@ last-reviewed: 2026-11-29
 
 Every other lab in this path starts from an account that already exists: a user account used as a service, an sMSA, a secret. This module starts from nothing. First the forest gets what every gMSA needs, once: a KDS root key, the OUs, a group that may create gMSAs, and the pipeline's own gMSA. Then a new application gets its gMSA from the start, by the [managed service account standard](../../books/guides/msa-request-pack.md#msa-standard), with no SPN to move, no parallel run and no old account to disable.
 
-Take it after Module 1 and before Module 8. Module 8 converts the Kerberos accounts that already exist; this module sets up the forest they convert into.
+Module 1 is its only prerequisite. Working through the whole path, take it after Module 7 and before Module 8, as the [path page](index.md) lists; if you're here for gMSAs, take it first after Module 1, in the path page's [gMSA order](index.md). Module 8 converts the Kerberos accounts that already exist; this module sets up the forest they convert into.
 
 **The federal requirement.** The standard's [steps](../../books/guides/msa-request-pack.md#msa-standard-steps) each name what they support; these are the rows this module's labs produce evidence for:
 
