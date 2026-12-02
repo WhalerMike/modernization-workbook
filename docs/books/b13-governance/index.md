@@ -52,12 +52,12 @@ A point-in-time assessment measures a moment. The estate starts drifting the nex
 | **Who** | Who keeps the record, approves rule changes, reviews drift and accepts exceptions | [09](09-who-governs.md) |
 | **How** | Run at machine tempo, support reciprocity and ongoing authorization, govern at scale, keep the evidence as federal records, and govern applications, secrets and configuration drift | [10](10-ticket-to-machine.md), [11](11-reciprocity-and-one-authorization.md), [12](12-governance-at-scale.md), [13](13-records-evidence-and-retention.md), [14](14-application-secret-and-configuration-governance.md) |
 
-Appendices: [A — Requirements mapping](appendix-a-requirements-mapping.md) · [B — Ticket-to-machine reference](appendix-b-ticket-to-machine-reference.md)
+Appendices: [A — Requirements mapping](appendix-a-requirements-mapping.md) · [B — Ticket-to-machine reference](appendix-b-ticket-to-machine-reference.md) · [C — The enterprise entity model](appendix-c-enterprise-entity-model.md)
 
 ## Reading paths
 
 - **Executives (20 minutes):** Chapters 01, 09 and 11, or the 15-minute presentation.
-- **Governance leads and stewards:** Chapters 03, 04, 06 and 09, then 12.
+- **Governance leads and stewards:** Chapters 03, 04, 06 and 09, then 12, with Appendix C for the entity model.
 - **Engineers building the platform:** Chapters 05, 06, 07 and 08, with Appendix B.
 - **Identity and platform engineers closing assessment findings:** Chapter 14, for the application governance record, secrets governance and configuration drift exports, then Chapter 12's [disposition register](12-governance-at-scale.md#disposition-register) for skipped and unevaluated results.
 - **ISSOs and authorizing officials:** Chapters 01, 07, 09 and 11, with Appendix A.

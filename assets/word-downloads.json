@@ -1179,6 +1179,11 @@
   "page": "appendix-b-ticket-to-machine-reference.docx",
   "title": "Book 13 — Governance, Drift & Evidence"
  },
+ "docs/books/b13-governance/appendix-c-enterprise-entity-model.md": {
+  "bundle": "b13-governance-bundle.docx",
+  "page": "appendix-c-enterprise-entity-model.docx",
+  "title": "Book 13 — Governance, Drift & Evidence"
+ },
  "docs/books/b13-governance/index.md": {
   "bundle": "b13-governance-bundle.docx",
   "page": "index.docx",

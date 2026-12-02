@@ -15,7 +15,7 @@ Entries about the workbook itself, such as how the site and its Word downloads a
 
 The [Reviewers' Guide](reviewers-guide.md) explains how to check an entry and how to tell us you agree or disagree with it. Use the entry's ID when you do.
 
-There are **190** workbook entries: 179 recommended (9 of them not yet run), 0 challenged, 11 superseded (1 of them in part) and 0 proposed. 82 of the entries are editorial. Below them are the **109** decision points the sample project plans leave to the agency that adopts them.
+There are **192** workbook entries: 181 recommended (9 of them not yet run), 0 challenged, 11 superseded (1 of them in part) and 0 proposed. 83 of the entries are editorial. Below them are the **109** decision points the sample project plans leave to the agency that adopts them.
 
 ::: {.callout-note}
 ## How to read the basis
@@ -229,6 +229,8 @@ There are **190** workbook entries: 179 recommended (9 of them not yet run), 0 c
 | [WD-188](#wd-188) | 2026-11-29 | Amending WD-187: does the help desk request pipeline's own gMSA, gmsa-fmphelpdesk, with its host group DL-gMSA-fmphelpdesk-Hosts, also go in the Tier 0 OU, and who creates the help desk automation's two gMSAs? | Workbook design | recommended; not yet run |
 | [WD-189](#wd-189) | 2026-11-29 | Amending WD-182, WD-184 and WD-188: the help desk request pipeline's gMSA, gmsa-fmphelpdesk, is 16 characters before the $, one over the naming standard's 15 (WD-159, WD-173), and the Non-Person Identity kit's name check refuses it. Is it renamed? | Workbook design | recommended; not yet run |
 | [WD-190](#wd-190) | 2026-11-30 | *Editorial:* Amending WD-158: does New Look stay a preview beside the current site, or become the main site, and what happens to the previous design? | Workbook design | recommended |
+| [WD-191](#wd-191) | 2026-12-02 | Which system is authoritative for applications and services: the CMDB, or the record the service's owner declares? | Workbook design | recommended |
+| [WD-192](#wd-192) | 2026-12-02 | *Editorial:* What does the workbook call anything the program governs, and does "endpoint" take on that broad meaning? | Workbook design | recommended |
 
 : Workbook recommendations, oldest first {.striped .hover}
 
@@ -3425,6 +3427,41 @@ There are **190** workbook entries: 179 recommended (9 of them not yet run), 0 c
 | **Note** | Basis: workbook owner decision, November 30, 2026. An editorial choice about the site itself, not a recommendation for agencies. He asked "can we clean up New-Look, and make it the primary?" and first chose "Keep it at /classic/ (Recommended)" and "Both in one PR" (PR 925). The same day he said "Yes, add the WD amending [WD-158](#wd-158)", asked for the headline to keep "governance" but say modernization, chose "Straight to Topics" for the home page, and then: "Just archive the Classic view, so that it no longer needs to generate" and "Ensure nothing is left orphaned". This entry amends [WD-158](#wd-158), as [WD-188](#wd-188) amends [WD-187](#wd-187), instead of rewriting its choice. December 2, 2026: the home page's layout is amended. He said "Swap Browse page for Topics, keep intro" and chose "Catalog replaces Topics": the home page is now the headline and pitch, then the Browse catalog in the recommended topic order, with each topic's gate note, then the roles and learning paths. The topic tiles left the home page; the Topics menu and the Topics page stay. Browse left the top menu, and browse.html forwards to the home page's catalog with its filters (PR 956). The rest of this entry stands. |
 
 [Agree, disagree or send evidence on WD-190](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-190%3A+)
+
+### WD-191: Which system is authoritative for applications and services: the CMDB, or the record the service's owner declares? {#wd-191}
+
+| | |
+|---|---|
+| **Options considered** | The CMDB and service catalog, as discovered and maintained by the service management platform; The application or service record its accountable owner declares (the portfolio entry or the service record), with the CMDB as a projection reconciled against it |
+| **Recommendation** | Option 2. An application's or service's defining facts (that it exists, its owner, its purpose, its lifecycle state and its declared dependencies) come from the record its accountable owner declares. The CMDB projects that record for workflow and is reconciled against it; where they disagree, the CMDB is wrong by definition and the disagreement is a finding. Dependencies observed by discovery are evidence for the evidence map, not its authority. |
+| **Rationale** | *Compliance Automation and Day-2 Operations*, Chapter 07 already makes the CMDB a projection of the naming plane for asset identity, because discovery reports what it found, not what the agency decided should exist, and SP 800-128 notes that the owner and system association still have to be entered by people. *Application Modernization*, Chapter 02 makes the evidence map the authoritative record of dependencies. Making the CMDB the authority for applications alone would give the workbook two rules for the same question. |
+| **Basis** | Workbook design |
+| **Sources** | [NIST SP 800-128, Guide for Security-Focused Configuration Management of Information Systems](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf) |
+| **Pages affected** | [Appendix C — The Enterprise Entity Model](../books/b13-governance/appendix-c-enterprise-entity-model.md), [Chapter 03 — One Authoritative Record: Single Source of Truth and the Six Planes](../books/b13-governance/03-one-authoritative-record.md), [Chapter 07 — The CMDB and Asset Identity](../books/b15-day2-operations/07-the-cmdb-and-asset-identity.md), [Chapter 02 — Triaging the Portfolio](../books/b18-application-modernization/02-triaging-the-portfolio.md) |
+| **Date** | 2026-12-02 |
+| **Status** | recommended |
+| **Defined in** | — |
+| **Note** | Basis: workbook owner decision, December 2, 2026. A proposed Enterprise Entity and Identity Model made the CMDB and service catalog the authority for applications and services, which conflicted with *Compliance Automation and Day-2 Operations*, Chapter 07. He was shown the conflict with the recommendation to keep *Compliance Automation and Day-2 Operations*'s position and record it as a decision, and answered "Approve all five". |
+
+[Agree, disagree or send evidence on WD-191](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-191%3A+)
+
+### WD-192: What does the workbook call anything the program governs, and does "endpoint" take on that broad meaning? {#wd-192}
+
+| | |
+|---|---|
+| **Kind** | Editorial: a choice about the site, not advice to an agency |
+| **Options considered** | Use "endpoint" for anything at which identity, policy, trust, data or a service interaction terminates; Use "governed entity" for the broad idea, and keep "endpoint" for a device or a private endpoint |
+| **Recommendation** | Option 2. A governed entity is anything the program names, owns and controls through its lifecycle. Endpoint keeps its narrow meanings: a device (*Devices and Endpoints*) or a private endpoint (*DNS, DHCP and IPAM*). The glossary and *Governance, Drift and Evidence*, Appendix C define both. |
+| **Rationale** | *Devices and Endpoints* and *DNS, DHCP and IPAM* already use endpoint in two narrow senses; giving it a third, much broader meaning would make every existing use ambiguous. |
+| **Basis** | Workbook design |
+| **Sources** | None external: the choice rests on the pages it shaped. |
+| **Pages affected** | [Appendix C — The Enterprise Entity Model](../books/b13-governance/appendix-c-enterprise-entity-model.md), [Glossary](../reference/glossary.md) |
+| **Date** | 2026-12-02 |
+| **Status** | recommended |
+| **Defined in** | — |
+| **Note** | Basis: workbook owner decision, December 2, 2026. He was shown the recommendation to use "governed entity" and keep "endpoint" narrow, and answered "Approve all five". |
+
+[Agree, disagree or send evidence on WD-192](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-192%3A+)
 
 ## Decision points in the sample project plans {#plan-decisions}
 

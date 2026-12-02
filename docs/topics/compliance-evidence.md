@@ -32,6 +32,7 @@ The design, in the books: why this topic matters and what the target is.
 | [Book 13 — Governance, Drift & Evidence](../books/b13-governance/index.md) | Book 13 of the Federal Modernization Workbook: why point-in-time compliance decays, drift as the primary threat, one authoritative record and its six planes, change control and provenance, deterministic governance and the three-layer rule… |
 | [Chapter 07 — Evidence Over Attestation](../books/b13-governance/07-evidence-over-attestation.md) | Why evidence the systems produce is a stronger basis for an authorization than a person's signed statement; what NIST and FedRAMP already say about automated assessment; the evidence chain from source to package; the provenance envelope;… |
 | [Chapter 13 — Records, Evidence and Retention](../books/b13-governance/13-records-evidence-and-retention.md) | Four things the workbook calls a record (the authoritative technical record, audit evidence, a federal record and operational data) and how they differ; when audit evidence and logs are federal records and which General Records Schedule… |
+| [Appendix C — The Enterprise Entity Model](../books/b13-governance/appendix-c-enterprise-entity-model.md) | Every class of entity the program governs, the authority for each, and how evidence joins them. |
 
 : Understand {.striped .hover}
 

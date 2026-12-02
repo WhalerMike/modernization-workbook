@@ -40,6 +40,7 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | [Recommendation WD-070](../about/decision-register.md#wd-070) | How application modernization is framed. |
 | [Recommendation WD-072](../about/decision-register.md#wd-072) | How a team shows an application's transactions are reduced before its data is separated. |
 | [Recommendation WD-082](../about/decision-register.md#wd-082) | How application dependencies are recorded for triage. |
+| [Recommendation WD-191](../about/decision-register.md#wd-191) | Which system is authoritative for applications and services. |
 | [Recommendation WD-115](../about/decision-register.md#wd-115) | How the workbook treats Section 508 in application modernization. |
 
 : Plan {.striped .hover}
