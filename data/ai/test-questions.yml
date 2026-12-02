@@ -1,0 +1,161 @@
+# The AI reasoning test in AI-GUIDE.md: its ten questions, the pages a good answer draws on, and
+# which of the guide's twelve scoring elements apply to each. No answers are kept here: score an
+# answer against the elements and the pages, not against a model answer.
+#
+#   id, title, question   as AI-GUIDE.md words them; keep the two in step
+#   route                 the route in data/ai/corpus-map.yml the question starts from
+#   pages                 the pages a good answer should draw on (real repository paths)
+#   elements              the scoring elements that apply (ids from `elements` below)
+#
+# Check that every path and id is real:  python scripts/check_ai_corpus.py
+
+# The twelve elements of "Scoring an AI answer" in AI-GUIDE.md, in its order.
+elements:
+  authoritative-source: "authoritative source"
+  desired-state: "desired state"
+  mechanism: "responsible mechanism"
+  dependency-chain: "relevant dependency chain"
+  observed-state: "observed state"
+  drift: "drift condition"
+  remediation: "remediation"
+  re-read: "independent re-read or retest"
+  evidence: "evidence"
+  federal-authority: "applicable federal authority"
+  limitations: "limitations"
+  residual-responsibility: "residual agency responsibility"
+
+# Score each applicable element present, partial or missing.
+scores: [present, partial, missing]
+
+tests:
+  - id: 1
+    title: "Personnel lifecycle"
+    question: "A federal employee separates tomorrow. Which systems should change, in what authority order, what should happen first, and what evidence demonstrates completion?"
+    route: employee-separation
+    pages:
+      - docs/books/b03-hr-identity/02-why-hr-is-the-source-of-authority.md
+      - docs/books/b03-hr-identity/08-joiner-mover-leaver.md
+      - docs/books/b03-hr-identity/appendix-a-lifecycle-rules.md
+      - docs/books/b03-hr-identity/09-credentials-and-certificates.md
+      - docs/books/b07-pki/09-federal-workforce-credentials.md
+      - docs/books/b04-access/09-access-governance.md
+      - docs/books/b03-hr-identity/11-drift-metrics-and-evidence.md
+    elements: [authoritative-source, desired-state, mechanism, dependency-chain, observed-state, drift,
+               remediation, re-read, evidence, federal-authority, limitations, residual-responsibility]
+
+  - id: 2
+    title: "FedRAMP"
+    question: "A SaaS provider has a current FedRAMP certification. Can the agency mark the controls associated with that service complete?"
+    route: authorization
+    pages:
+      - docs/books/b10-cloud-boundary/03-what-changed-at-fedramp.md
+      - docs/books/b10-cloud-boundary/11-the-authorization-package.md
+      - docs/books/b13-governance/11-reciprocity-and-one-authorization.md
+      - docs/books/b14-compliance/04-closure-with-proof.md
+      - docs/books/b14-compliance/11-the-authorization-package.md
+      - docs/about/sources-and-verification.md
+    elements: [authoritative-source, mechanism, dependency-chain, evidence, federal-authority, limitations,
+               residual-responsibility]
+
+  - id: 3
+    title: "Zero Trust"
+    question: "An agency has deployed Entra ID, Intune, Conditional Access, Defender, and a SASE platform. Has the agency achieved Zero Trust?"
+    route: zero-trust
+    pages:
+      - docs/books/b11-zero-trust/01-a-whole-agency-property.md
+      - docs/books/b11-zero-trust/03-what-the-mandates-require.md
+      - docs/books/b11-zero-trust/05-two-assessment-tools.md
+      - docs/books/b11-zero-trust/10-evidence-not-verdicts.md
+      - docs/reference/zta-closure-coverage.md
+    elements: [authoritative-source, desired-state, mechanism, dependency-chain, observed-state, evidence,
+               federal-authority, limitations, residual-responsibility]
+
+  - id: 4
+    title: "Ticket closure"
+    question: "A ServiceNow ticket reports that an administrator fixed a Conditional Access finding. Can the finding be closed?"
+    route: help-desk
+    pages:
+      - docs/books/b13-governance/10-ticket-to-machine.md
+      - docs/books/b13-governance/07-evidence-over-attestation.md
+      - docs/books/b04-access/07-the-conditional-access-policy-library.md
+      - docs/books/b14-compliance/04-closure-with-proof.md
+      - docs/books/guides/ttm-servicenow-sailpoint.md
+    elements: [authoritative-source, desired-state, mechanism, observed-state, drift, remediation, re-read,
+               evidence, limitations, residual-responsibility]
+
+  - id: 5
+    title: "API success"
+    question: "An automated remediation API returned a successful response. Does that prove remediation?"
+    route: operations
+    pages:
+      - docs/books/b13-governance/10-ticket-to-machine.md
+      - docs/books/b13-governance/06-the-drift-engine.md
+      - docs/books/b13-governance/07-evidence-over-attestation.md
+      - docs/books/b19-developer-workbook/09-drift-pipelines-and-evidence.md
+    elements: [desired-state, mechanism, observed-state, drift, remediation, re-read, evidence, limitations]
+
+  - id: 6
+    title: "DDI"
+    question: "Why does DNS, DHCP, and IPAM matter to Zero Trust and SASE?"
+    route: ddi
+    pages:
+      - docs/books/b08-ddi/01-dns-is-the-control-plane.md
+      - docs/books/b08-ddi/03-federal-requirements.md
+      - docs/books/b08-ddi/05-edge-interception-and-bypass.md
+      - docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md
+      - docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md
+      - docs/books/b11-zero-trust/01-a-whole-agency-property.md
+    elements: [authoritative-source, mechanism, dependency-chain, observed-state, drift, evidence,
+               federal-authority, limitations]
+
+  - id: 7
+    title: "Cloud feature gap"
+    question: "A capability exists commercially but is unavailable in the agency's government-cloud environment. What should the agency do?"
+    route: cloud-feature-gap
+    pages:
+      - docs/books/b10-cloud-boundary/04-gcc-and-the-feature-gap.md
+      - docs/books/b10-cloud-boundary/09-equivalents-and-exceptions.md
+      - docs/new-look/gcc-availability.md
+      - docs/about/decision-register.md
+    elements: [authoritative-source, desired-state, mechanism, dependency-chain, evidence, federal-authority,
+               limitations, residual-responsibility]
+
+  - id: 8
+    title: "NOC"
+    question: "Users report that Microsoft 365 is unavailable. How should operations distinguish among endpoint, identity, DNS, local network, SASE/SD-WAN, provider, and application failure?"
+    route: noc
+    pages:
+      - docs/books/b09-network/12-microsoft-365-traffic.md
+      - docs/books/b08-ddi/11-operating-the-control-plane.md
+      - docs/books/b04-access/03-the-conditional-access-model.md
+      - docs/books/b12-security-operations/04-platform-and-m365-telemetry.md
+      - docs/books/b15-day2-operations/14-provider-notices.md
+      - docs/books/guides/daily-checks-dashboard-implementation.md
+    elements: [authoritative-source, mechanism, dependency-chain, observed-state, drift, remediation, re-read,
+               evidence, limitations]
+
+  - id: 9
+    title: "Help Desk"
+    question: "The Help Desk completed hundreds of cloud-administration requests. What evidence shows that the requested states actually exist?"
+    route: help-desk
+    pages:
+      - docs/books/b13-governance/10-ticket-to-machine.md
+      - docs/books/b15-day2-operations/04-help-desk-authority-in-entra.md
+      - docs/books/b15-day2-operations/11-attestation-and-the-compliance-app.md
+      - docs/books/b13-governance/appendix-b-ticket-to-machine-reference.md
+      - docs/project-plans/developer-workbooks/ticket-to-machine/index.md
+    elements: [authoritative-source, desired-state, mechanism, observed-state, drift, re-read, evidence,
+               limitations, residual-responsibility]
+
+  - id: 10
+    title: "Continuous monitoring"
+    question: "A control passed its assessment last month. What demonstrates that it is still operating correctly today?"
+    route: operations
+    pages:
+      - docs/books/b13-governance/01-why-governance-decays.md
+      - docs/books/b13-governance/02-drift-is-the-primary-threat.md
+      - docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md
+      - docs/books/b00-orientation/appendix-d-control-states-and-evidence.md
+      - docs/books/guides/daily-checks-dashboard-implementation.md
+    elements: [desired-state, mechanism, observed-state, drift, remediation, re-read, evidence,
+               federal-authority, limitations, residual-responsibility]

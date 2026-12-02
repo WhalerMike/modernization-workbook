@@ -55,7 +55,9 @@ BASELINE = REPO / "data" / "claims-baseline.txt"
 PUBLISHED_ROOTS = ("docs/books/", "docs/presentations/", "docs/inspiration/", "docs/about/", "docs/reference/",
                    "docs/training/", "docs/evaluations/", "docs/project-plans/")
 PUBLISHED_FILES = ("index.qmd", "workbook-map.qmd", "404.qmd", "docs/start-here.md", "docs/downloads.md",
-                   "docs/research/index.md")
+                   "docs/research/index.md", "using-fmw-with-ai.qmd",
+                   # The AI guide's text: using-fmw-with-ai.qmd includes it.
+                   "AI-GUIDE.md")
 PAGE_SUFFIXES = (".md", ".qmd")
 
 # The satisfy family. "met" alone is too common to judge, so it counts only as

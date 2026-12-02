@@ -113,6 +113,7 @@ def navbar(root: Path, base_nav: dict) -> dict:
                   {"href": "docs/new-look/gcc-availability.md", "text": "GCC availability"},
                   {"href": "docs/evaluations/index.md", "text": "Evaluations"},
                   {"href": "docs/downloads.md", "text": "Downloads"},
+                  {"href": "using-fmw-with-ai.qmd", "text": "Using FMW with AI"},
                   {"href": "workbook-map.qmd", "text": "Workbook Map"}]
 
     # The current site's Topics menu (the topic hubs, grouped), as it is.

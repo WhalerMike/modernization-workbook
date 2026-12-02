@@ -24,6 +24,9 @@ project:
     - "docs/start-here.md"
     # One page listing every download: kits, Word editions, videos.
     - "docs/downloads.md"
+    # How AI tools should read the workbook. Its text is AI-GUIDE.md, which the page
+    # includes; AI-GUIDE.md, AGENTS.md and the other root .md files aren't rendered.
+    - "using-fmw-with-ai.qmd"
     - "docs/books/**/*.md"
     - "docs/presentations/**/*.md"
     - "docs/inspiration/**/*.md"

@@ -1,5 +1,7 @@
 # Modernization Workbook
 
+**Using this repository with AI: read [AI-GUIDE.md](AI-GUIDE.md) first.** It says how an AI tool should reason with the workbook; it is also on the site as [Using FMW with AI](https://whalermike.github.io/modernization-workbook/using-fmw-with-ai.html). AI-GUIDE.md is for reading; [AGENTS.md](AGENTS.md) is for agents editing the repository ([CLAUDE.md](CLAUDE.md), [GEMINI.md](GEMINI.md) and [Copilot's instructions](.github/copilot-instructions.md) point to it).
+
 > **Provenance:** This workbook is a cleaned derivative of prior internal work. The migration from the source material is complete; the remaining status file (STATUS.md) is excluded from the public site build.
 
 **A clean, standalone modernization project focused on identity, addressing, policy, and governance patterns.**

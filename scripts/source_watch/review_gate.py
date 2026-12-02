@@ -5,7 +5,8 @@ Some pages are published as drafts but held behind a review gate: Book 19
 (`docs/books/b19-developer-workbook/`), the developer workbooks under Projects
 (`docs/project-plans/developer-workbooks/`), the implementation guides
 (`docs/books/guides/`), the training paths (`docs/training/`) and the Source
-Register (`docs/reference/source-register.md`). Pages and folders whose names start with `_` (briefs, verification logs) aren't gated.
+Register (`docs/reference/source-register.md`), among others (`GATED`), and the AI guide
+(`using-fmw-with-ai.qmd`, whose text is `AI-GUIDE.md`). Pages and folders whose names start with `_` (briefs, verification logs) aren't gated.
 Each gated page records the review in its front matter:
 
     review-status: approved          # or pending
@@ -46,7 +47,9 @@ ROOT = Path(__file__).resolve().parents[2]
 GATED = ["docs/project-plans/developer-workbooks", "docs/books/b19-developer-workbook",
          "docs/books/guides", "docs/training", "docs/reference/source-register.md",
          "docs/reference/learn-coverage.md",
-         "docs/reference/rmf-map.md", "docs/books/b20-information-protection"]
+         "docs/reference/rmf-map.md", "docs/books/b20-information-protection",
+         # Its text is AI-GUIDE.md, which it includes from the root (ROOT_INCLUDE below).
+         "using-fmw-with-ai.qmd"]
 
 FRONT_MATTER = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
 # The narrated-tour callout or table the tour build writes (presentations/_build/link_tours.py):
@@ -75,6 +78,11 @@ REVISIONS_BLOCK = re.compile(r"\n*^<!-- revisions:start[^\n]*-->\n(?:(?!<!-- rev
 # The edition in a deck link. scripts/deck_assets.py points every link at each new edition, so
 # the tag changes on every cut; the file the link names, and the rest of the line, still count.
 EDITION_LINK = re.compile(r"/releases/download/edition-\d{4}\.\d{2}(?:\.\d+)?/")
+# A page that includes a file by its path from the repository root ({{< include /AI-GUIDE.md >}})
+# is that file on the site, so the file's text counts as the page's body: a change to it reopens
+# the page's review. Only root-relative includes are read, so pages with relative includes hash
+# as they always have.
+ROOT_INCLUDE = re.compile(r"^\{\{<\s*include\s+/(\S+?)\s*>\}\}[ \t]*$", re.M)
 FIELD = re.compile(r"^([A-Za-z][\w-]*):\s*(.*?)\s*$", re.M)
 REVIEW_FIELDS = ("review-status", "reviewed-sha256", "last-reviewed")
 
@@ -88,6 +96,13 @@ def split(text: str) -> tuple[str, str]:
     return m.group(1), text[m.end():]
 
 
+def _included(m: re.Match) -> str:
+    path = ROOT / m.group(1)
+    if not path.is_file():
+        return m.group(0)
+    return split(path.read_text(encoding="utf-8"))[1]
+
+
 def body_sha256(text: str) -> str:
     """sha256 of the body with trailing whitespace on each line and at the end removed,
     so an editor that trims spaces doesn't reopen a review. A generated tour block, between
@@ -96,6 +111,7 @@ def body_sha256(text: str) -> str:
     version and revision history section, which each edition rewrites. The edition tag in a
     deck link is read as a fixed token, so a new edition doesn't reopen a review."""
     _, body = split(text)
+    body = ROOT_INCLUDE.sub(_included, body)
     body = TOUR_BLOCK.sub("", body)
     body = CAPTURE_BLOCK.sub("", body)
     body = LABS_BLOCK.sub("", body)

@@ -12,8 +12,10 @@ in the site folder whose .md or .qmd source is in the repository) it writes:
                                   (https://llmstxt.org/), grouped by book and type
   llms-full/<area>.md             each book, the guides, the training paths and so
                                   on as one file, every page headed by its address
-  downloads/fmw-knowledge-pack.zip  llms.txt, the full-text files as .txt and a
-                                  README, to load into a reader's own approved AI tool
+  downloads/fmw-knowledge-pack.zip  AI-GUIDE.md, llms.txt, the full-text files as .txt
+                                  and a README, to load into a reader's own approved AI tool
+
+llms.txt names the AI guide (using-fmw-with-ai.qmd, whose text is AI-GUIDE.md) first.
 
 Nothing is sent anywhere: the files are static and the reader's tool reads them.
 `--check` builds everything in a temporary folder from a site folder and reports
@@ -45,6 +47,10 @@ CREDIT = (f"*{SITE_TITLE}*, by Michael F. Stratton, https://whalermike.github.io
 # Generated listings, too long and too repetitive to help in a full-text file. Each
 # still gets its own .md page and its line in llms.txt, under Optional.
 OPTIONAL = {"docs/reference/learn-coverage.md", "docs/about/archive.md"}
+# How an AI tool should reason with the workbook. The page includes AI-GUIDE.md from the
+# repository root; llms.txt names it first and the knowledge pack carries it.
+GUIDE = "using-fmw-with-ai.qmd"
+GUIDE_FILE = "AI-GUIDE.md"
 
 FRONT = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
 INCLUDE = re.compile(r"\{\{<\s*include\s+(\S+?)\s*>\}\}")
@@ -185,7 +191,8 @@ WORKBOOK = re.compile(r"docs/project-plans/developer-workbooks/([^/]+)/")
 
 def area_of(source: str) -> tuple[str, str, tuple]:
     """Key, fallback title and sort rank of the full-text file a page belongs to."""
-    if source in ("index.qmd", "docs/new-look/index.md", "workbook-map.qmd", "docs/start-here.md", "docs/downloads.md"):
+    if source in ("index.qmd", "docs/new-look/index.md", "workbook-map.qmd", "docs/start-here.md", "docs/downloads.md",
+                  GUIDE):
         return "start", "Start here", (0,)
     m = BOOK.match(source)
     if m:
@@ -248,8 +255,19 @@ def tokens(text: str) -> int:
     return len(text) // 4
 
 
+def guide_lines(areas: list[Area], base_url: str) -> list[str]:
+    """The AI guide, named before anything else, when the site published it."""
+    guide = next((p for a in areas for p in a.pages if p.source == GUIDE), None)
+    if not guide:
+        return []
+    return [f"Read first: [{guide.title}]({base_url}{guide.html}) (Markdown copy: {base_url}{guide.md}). "
+            "It says how an AI tool should reason with these pages: keep requirements, vendor facts, the "
+            "workbook's recommendations, agency decisions, evidence, assessment and authorization apart, "
+            "and verify consequential claims against the primary sources the pages cite.", ""]
+
+
 def llms_txt(areas: list[Area], base_url: str, built: str, full_sizes: dict[str, int]) -> str:
-    out = [f"# {SITE_TITLE}", "", f"> {SUMMARY}", "",
+    out = [f"# {SITE_TITLE}", "", f"> {SUMMARY}", ""] + guide_lines(areas, base_url) + [
            "An independent technical workbook by one author. It is not an official U.S. government website "
            "and is not reviewed or endorsed by any federal agency. Recommendations say what a step supports; "
            "only an assessor or authorizing official decides that a control is satisfied.", "",
@@ -291,10 +309,15 @@ What this is
   text, or check the page address an answer cites.
 
 Files
-  llms.txt  the index of every page, with its address
+  {GUIDE_FILE}  read this first: how an AI tool should reason with the
+               workbook (the site page {base_url}{GUIDE[:-4]}.html)
+  llms.txt     the index of every page, with its address
 {rows}
 
 How to use it
+  - Load {GUIDE_FILE} first, with the files you need. Give a chat assistant the
+    guide's page address, or upload {GUIDE_FILE}; for a project or agent, upload
+    this pack.
   - Load only the files you need. Files run from about {low:,}k to {high:,}k
     tokens; a tool with a small context window needs the smaller ones.
   - Ask the tool to answer only from the files, and to give the Source address of
@@ -375,6 +398,9 @@ def build(site: Path, out: Path) -> dict[str, int]:
             z.writestr(info, text.encode("utf-8"))
         add("README.txt", pack_readme(areas, base_url, built, git_commit(), sizes))
         add("llms.txt", index)
+        guide = REPO / GUIDE_FILE
+        if guide.is_file():
+            add(GUIDE_FILE, guide.read_text(encoding="utf-8"))
         for a in areas:
             add(f"full/{a.key}.txt", full_text[a.key])
     (downloads / PACK_NAME).write_bytes(buf.getvalue())
