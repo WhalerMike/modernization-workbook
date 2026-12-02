@@ -89,7 +89,7 @@ The confusion between authentication quality and authorization scope is common i
 **After this document** — the same administrator holds no standing admin role. The Entra ID Global Admin assignment is *eligible*, not *active*. When the administrator needs to perform an administrative task, they request activation through PIM, present MFA, provide a justification, wait for approver consent (if configured), and receive a time-limited role token valid for 1–8 hours. When the window expires, the role deactivates automatically. A compromised session gives an attacker nothing beyond the standard user scope.
 
 ::: {.aan-warning}
-**Compliance Dependency** — OMB M-22-09 (Moving the U.S. Government Toward Zero Trust Cybersecurity Principles) requires agencies to implement least-privilege access controls and time-bound privilege. NIST SP 800-207 (Zero Trust Architecture) — an architecture publication, not an agency mandate — sets out in Tenet 2 that resource access is granted on a per-session basis rather than as standing entitlement. PIM is the Microsoft implementation of these principles. FedRAMP Moderate requires AC-6 Least Privilege and AC-6(5) Privileged Accounts controls; PIM provides the enforcement mechanism agencies use to implement AC-6 and AC-6(5).
+**Compliance Dependency** — OMB M-22-09 (Moving the U.S. Government Toward Zero Trust Cybersecurity Principles) asks agencies to evaluate every access request and to move beyond static, predefined roles toward more granular, dynamically defined permissions; it doesn't mandate time-bound privilege ([Book 04, Chapter 02](../books/b04-access/02-why-standing-privilege-fails.md)). NIST SP 800-207 (Zero Trust Architecture) — an architecture publication, not an agency mandate — sets out in Tenet 3 that access to each resource is granted on a per-session basis rather than as standing entitlement. PIM is the Microsoft implementation of these principles. FedRAMP Moderate requires AC-6 Least Privilege and AC-6(5) Privileged Accounts controls; PIM provides the enforcement mechanism agencies use to implement AC-6 and AC-6(5).
 :::
 
 # Entra PIM Architecture
@@ -989,7 +989,8 @@ is therefore where the cross-vendor coordinators earn the role:
 |---|---|---|
 | JIT elevation (AC-6) | Entra PIM (Azure/Entra) | AWS IAM Identity Center permission sets; OCI IAM policies |
 | Entitlement governance & access review (AC-2, AC-6) | Entra ID Governance | **SailPoint Identity Security Cloud** *(owned, FedRAMP Moderate)* — certifies privileged entitlements across Azure, AWS and on-prem, on the HRIT identity SSOT; OCI isn't covered by a documented connector (below) |
-| Credential vaulting, session isolation, rotation (AC-6, IA-5) | Key Vault (secrets) | **CyberArk** — vaults and brokers the standing accounts JIT cannot eliminate |
+| Credential vaulting and rotation (AC-6, IA-5) | Key Vault (secrets) | **CyberArk** Digital Vault and Central Policy Manager (CPM) — vault and rotate the standing accounts JIT cannot eliminate |
+| Session isolation and recording (AC-6(9), AC-17, AU-12) | — | **CyberArk** Privileged Session Manager (PSM) and PSM for SSH; browser access through the HTML5 Gateway |
 | Cloud entitlement right-sizing (CIEM, AC-6) | Defender for Cloud CIEM *(Moderate)* | Prisma Cloud CIEM *(Moderate and High offerings)* / Wiz CIEM *(High)* |
 
 **SailPoint ISC** (owned, Moderate) is the cross-cloud entitlement-governance
@@ -1007,11 +1008,19 @@ custom source the program builds (design guidance);
 **SailPoint NERM** governs non-employee privileged access (series carve-out).
 **CyberArk** vaults and session-isolates the standing privileged accounts JIT
 cannot remove — break-glass, service, and appliance-admin credentials. Verify
-each on the FedRAMP Marketplace at procurement.
+each on the FedRAMP Marketplace at procurement. CyberArk is now part of Palo Alto
+Networks, and from release 15.2 its documentation calls the self-hosted product
+Idira Privileged Access Manager; the SaaS privileged access manager sits in the
+FedRAMP High package FR2001619337, and self-hosted software is outside FedRAMP's
+scope. The [CyberArk evaluation](../evaluations/cyberark-pam-federal.md) sets out
+each component, the deployment choice and the CDM fit.
 
 Privileged-access events — PIM activations, SailPoint certifications, CyberArk
 vault check-outs — emit the unified evidence-record contract into the Multi-Cloud
-Evidence Fabric, keyed to authoritative identity, feeding CISA CDM and KSI-IAM.
+Evidence Fabric, keyed to authoritative identity, feeding the agency SIEM and
+KSI-IAM. CDM receives privileged-user counts per system as inventory metadata
+through the agency's CDM integration; its data model no longer carries per-user
+privilege records (CDM Data Model 6.0).
 
 # NIST SP 800-53 Rev 5 Control Closure
 

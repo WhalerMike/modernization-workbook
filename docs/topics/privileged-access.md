@@ -41,6 +41,7 @@ The project plan and the workbook's recommendations, with their reasons and opti
 | [Recommendation WD-114](../about/decision-register.md#wd-114) | The order of the privileged access guide's gates. |
 | [Recommendation WD-121](../about/decision-register.md#wd-121) | How the kit checks CISA's global administrator count and PIM alert baselines. |
 | [Recommendation WD-146](../about/decision-register.md#wd-146) | Where the Tenant Creator role sits in the PIM tiers. |
+| [CyberArk Privileged Access Manager for Federal Agencies](../evaluations/cyberark-pam-federal.md) | The vault for the standing accounts PIM can't make eligible, its FedRAMP listings and its CDM fit. |
 
 : Plan {.striped .hover}
 
