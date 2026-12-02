@@ -3,9 +3,10 @@ title: "Using the Federal Modernization Workbook with AI"
 subtitle: "FMW Reasoning Protocol"
 description: "Guidance for AI tools and the people who use them: the Federal Modernization Workbook is a reasoning and retrieval corpus, not federal authority. How to keep requirements, vendor facts, the workbook's recommendations, agency decisions, evidence, assessment and authorization apart; where each kind of question starts; the machine-readable files; and a ten-question reasoning test with a scoring rubric."
 doc-type: section-landing
-review-status: pending
+review-status: approved
+reviewed-sha256: 481d501667c4c5fb4e18ce108d201c148ee3231bbe1559cbc68b1730ff5aa479
+last-reviewed: 2026-12-02
 ---
-
 <!-- The page is AI-GUIDE.md at the repository root, included here so the site and GitHub
      show one source. Edit AI-GUIDE.md, not this file. This file sits at the root, beside
      AI-GUIDE.md, so the guide's relative links work both on GitHub and on the site. The
