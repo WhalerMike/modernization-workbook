@@ -1,6 +1,6 @@
 ---
 title: "Using the Federal Modernization Workbook with AI"
-subtitle: "How an AI tool should read the workbook: authority, desired state, observed state, drift, evidence and who decides, with a reasoning test"
+subtitle: "FMW Reasoning Protocol"
 description: "Guidance for AI tools and the people who use them: the Federal Modernization Workbook is a reasoning and retrieval corpus, not federal authority. How to keep requirements, vendor facts, the workbook's recommendations, agency decisions, evidence, assessment and authorization apart; where each kind of question starts; the machine-readable files; and a ten-question reasoning test with a scoring rubric."
 doc-type: section-landing
 review-status: pending

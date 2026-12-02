@@ -1,5 +1,7 @@
 # Using the Federal Modernization Workbook with AI
 
+<p class="nl-github-only"><strong>FMW Reasoning Protocol</strong></p>
+
 ## Purpose
 
 The Federal Modernization Workbook (FMW) is a public, independent technical resource for reasoning about federal IT modernization across identity, access, devices, servers, data, PKI, DNS/DHCP/IPAM, networks, cloud services, security operations, governance, compliance, and operations.
