@@ -85,6 +85,8 @@ Every gate's hands-on work is a lab in the developer workbook [*Building Privile
 - every privileged role and PRV group is reviewed on the approved cadence;
 - every elevation in the period has evidence, and a Tier 0 drift is handled as an incident.
 
+**Outside these gates.** Privileged accounts that PIM can't make eligible, such as Active Directory Tier 0 accounts, server local administrators, network device and appliance administrators and service accounts on passwords, stay standing and are vaulted in CyberArk, not in this guide's gates ([Book 04, Chapter 04](../b04-access/04-privileged-roles-and-tiers.md#accounts-that-stay-standing); [the CyberArk evaluation](../../evaluations/cyberark-pam-federal.md)).
+
 ## Prerequisites {#prerequisites}
 
 - **Decisions the plan puts first.** The tier model (D-A1), emergency credentials and custody (D-A2), approvers by tier (D-A3), the write path for access as code (D-A4), the pilot class (D-A5), the review cadence (D-A6) and PAW enforcement (D-A7), each with its owner and decide-by week in the [plan](../../project-plans/privileged-access.md#decision-points).

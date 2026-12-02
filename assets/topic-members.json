@@ -2337,6 +2337,12 @@
    "title": "DNS, DHCP and IPAM"
   }
  ],
+ "docs/evaluations/cyberark-pam-federal.md": [
+  {
+   "id": "privileged-access",
+   "title": "Privileged Access"
+  }
+ ],
  "docs/evaluations/infoblox-ddi-federal.md": [
   {
    "id": "dns-dhcp-ipam",
