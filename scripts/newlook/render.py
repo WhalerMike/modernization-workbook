@@ -12,7 +12,7 @@ so a profile can't replace the navbar or the sidebars. This script builds the
 configuration instead:
 
 1. Read _quarto.yml and newlook/_quarto-newlook.yml.
-2. Replace the navbar with one generated from the folders (Browse, Learning
+2. Replace the navbar with one generated from the folders (Learning
    paths, Books, Guides, Workbooks, Watch, Reference), so new books, guides,
    learning paths and workbooks appear in it by themselves.
 3. Keep the current sidebars, and add each book's Word edition to its section.
@@ -124,13 +124,12 @@ def navbar(root: Path, base_nav: dict) -> dict:
         # Short: this navbar has many items.
         "title": "Workbook",
         "background": base_nav.get("background", "dark"),
-        # Thirteen items: below xl (1,200px) they go in the menu button instead of
+        # Twelve items: below xl (1,200px) they go in the menu button instead of
         # running off the right edge (newlook/newlook.css tightens them above it).
         "collapse-below": "xl",
         "left": [
             {"href": "docs/new-look/index.md", "text": "Home"},
             *([{"text": "Topics", "menu": topics}] if topics else []),
-            {"href": "docs/new-look/browse.md", "text": "Browse"},
             {"href": "docs/new-look/plans/index.md", "text": "Plans"},
             {"href": "docs/new-look/tasks.md", "text": "Tasks"},
             {"text": "Learning paths", "menu": paths_menu},

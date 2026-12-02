@@ -2,7 +2,9 @@
 # scripts/write_redirects.py (a Quarto post-render step) writes a small
 # HTML page at each old URL that forwards the reader to the new one, so
 # bookmarks and external links keep working. Paths are relative to the
-# site root, as .html output paths.
+# site root, as .html output paths. (docs/new-look/browse.html, the catalog's old page,
+# forwards to the home page's catalog from scripts/newlook/postrender.py instead, which keeps
+# the address's filters: these pages keep only the #fragment.)
 redirects:
   # The Site Map became the Workbook Map.
   sitemap.html: workbook-map.html

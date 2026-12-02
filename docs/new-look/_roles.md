@@ -5,42 +5,42 @@
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/identity-engineer.html">Identity engineer</a></p>
     <p class="nl-tile-desc">Entra ID, Active Directory, HR-driven provisioning, privileged and non-person identities.</p>
-    <p class="nl-tile-links"><a href="browse.html?type=Learning+path&amp;role=Identity+engineer">12 learning paths</a> · <a href="plans/identity-engineer.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Identity+engineer#browse">12 learning paths</a> · <a href="plans/identity-engineer.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/endpoint-engineer.html">Endpoint engineer</a></p>
     <p class="nl-tile-desc">Intune, Defender for Endpoint, Group Policy to cloud policy, device onboarding.</p>
-    <p class="nl-tile-links"><a href="browse.html?type=Learning+path&amp;role=Endpoint+engineer">6 learning paths</a> · <a href="plans/endpoint-engineer.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Endpoint+engineer#browse">6 learning paths</a> · <a href="plans/endpoint-engineer.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/security-operations.html">Security operations</a></p>
     <p class="nl-tile-desc">Monitoring, detections, hunting and incident response.</p>
-    <p class="nl-tile-links"><a href="browse.html?type=Learning+path&amp;role=Security+operations">5 learning paths</a> · <a href="plans/security-operations.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Security+operations#browse">5 learning paths</a> · <a href="plans/security-operations.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/cloud-platform-engineer.html">Cloud and platform engineer</a></p>
     <p class="nl-tile-desc">Azure, network and DNS platforms, landing zones, ServiceNow and other platforms.</p>
-    <p class="nl-tile-links"><a href="browse.html?type=Learning+path&amp;role=Cloud+and+platform+engineer">13 learning paths</a> · <a href="plans/cloud-platform-engineer.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Cloud+and+platform+engineer#browse">13 learning paths</a> · <a href="plans/cloud-platform-engineer.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/developer.html">Developer</a></p>
     <p class="nl-tile-desc">The tested code behind each kit, with labs on fixtures and in a test tenant.</p>
-    <p class="nl-tile-links"><a href="browse.html?type=Learning+path&amp;role=Developer">9 learning paths</a> · <a href="plans/developer.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Developer#browse">9 learning paths</a> · <a href="plans/developer.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/isso.html">ISSO and assessor</a></p>
     <p class="nl-tile-desc">Federal requirements, evidence and what an assessor reads.</p>
-    <p class="nl-tile-links"><a href="browse.html?type=Learning+path&amp;role=ISSO+and+assessor">16 learning paths</a> · <a href="plans/isso.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=ISSO+and+assessor#browse">16 learning paths</a> · <a href="plans/isso.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/program-lead.html">Program lead and service owner</a></p>
     <p class="nl-tile-desc">Plans, owners, decisions, service health and change.</p>
-    <p class="nl-tile-links"><a href="browse.html?type=Learning+path&amp;role=Program+lead+and+service+owner">7 learning paths</a> · <a href="plans/program-lead.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Program+lead+and+service+owner#browse">7 learning paths</a> · <a href="plans/program-lead.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/hr-governance.html">HR and governance analyst</a></p>
     <p class="nl-tile-desc">HR and contractor data, AI governance and the records behind access.</p>
-    <p class="nl-tile-links"><a href="browse.html?type=Learning+path&amp;role=HR+and+governance+analyst">2 learning paths</a> · <a href="plans/hr-governance.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=HR+and+governance+analyst#browse">2 learning paths</a> · <a href="plans/hr-governance.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/executive.html">Executive</a></p>

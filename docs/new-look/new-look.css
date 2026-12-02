@@ -55,13 +55,6 @@ body.quarto-dark.fmw-new-look {
 .nl-start-title a::after { content: ""; position: absolute; inset: 0; }
 .nl-start-title a:hover, .nl-start-title a:focus-visible { text-decoration: underline; }
 
-/* The topic hubs, by group (_topics.md). */
-.nl-topic-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem 1.5rem; }
-.nl-group-title { font-family: "IBM Plex Mono", monospace; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--nl-teal-text); font-weight: 500; margin: 0 0 .35rem; border-bottom: 1px solid var(--nl-line); padding-bottom: .3rem; }
-.nl-topic-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; padding: .2rem 0; font-size: .95rem; }
-.nl-topic-gate { flex-basis: 100%; font-size: .78rem; line-height: 1.35; color: var(--nl-muted); margin: .1rem 0 .3rem; }
-.nl-topic-count { font-family: "IBM Plex Mono", monospace; font-size: .75rem; color: var(--nl-muted); white-space: nowrap; padding-top: .2rem; }
-
 /* Roles (_roles.md): nine, in rows of three; the tile opens the reading plan, and its
    links sit above the tile's link. */
 .nl-tiles.nl-role-tiles { grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
@@ -120,8 +113,6 @@ body.quarto-dark.fmw-new-look {
 .nl-tile-title a { color: var(--nl-navy); text-decoration: none; }
 .nl-tile-title a::after { content: ""; position: absolute; inset: 0; }
 .nl-tile-title a:hover, .nl-tile-title a:focus-visible { text-decoration: underline; }
-/* The topic cards' titles read as links: teal, as every other link on the page. */
-.nl-topic-tiles .nl-tile-title a { color: var(--nl-teal-text); }
 .nl-tile-desc { font-size: .92rem; margin: 0 0 .5rem; }
 .nl-tile-count { font-family: "IBM Plex Mono", monospace; font-size: .78rem; color: var(--nl-teal-text); margin: 0; }
 .nl-more { margin-top: .75rem; font-weight: 600; }
@@ -170,7 +161,7 @@ a.nl-chip:hover { border-color: var(--nl-teal); color: var(--nl-teal-text); }
 .nl-filter-toggle { display: none; }
 .nl-rail { position: sticky; top: 5rem; max-height: calc(100vh - 6rem); overflow-y: auto; padding-right: .25rem; }
 .nl-rail-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--nl-line); padding-bottom: .4rem; }
-.nl-rail-head h2 { font-size: 1.25rem; margin: 0; border: 0; padding: 0; }
+.nl-rail-head h3 { font-size: 1.25rem; margin: 0; border: 0; padding: 0; }
 .nl-linkbtn { background: none; border: 0; padding: 0; color: var(--nl-teal-text); text-decoration: underline; font: inherit; font-size: .9rem; cursor: pointer; }
 .nl-facet { border-bottom: 1px solid var(--nl-line); padding: .5rem 0; }
 .nl-facet summary { font-weight: 600; color: var(--nl-navy); cursor: pointer; padding: .25rem 0; }
@@ -190,6 +181,10 @@ a.nl-chip:hover { border-color: var(--nl-teal); color: var(--nl-teal-text); }
 .nl-plan-step-title { font-size: 1.15rem; margin: 0 0 .2rem; }
 .nl-plan-step-reason { font-size: .85rem; color: var(--nl-muted); margin: 0; }
 .nl-plan-topic { font-weight: 600; color: var(--nl-navy); margin: .5rem 0 -.4rem; }
+.nl-grid > .nl-plan-gate { grid-column: 1 / -1; list-style: none; font-size: .8rem; line-height: 1.35; color: var(--nl-muted); margin: .4rem 0 -.4rem; }
+/* The home page's #browse and #topics (its old Topics section) land on the catalog's heading, below the navbar. */
+.nl-home-body #browse { scroll-margin-top: 5rem; }
+.nl-anchor { display: block; height: 0; scroll-margin-top: 5rem; }
 /* Tiers, Includes and the note on types (Browse). */
 .nl-tier { display: inline-block; font-size: .72rem; font-weight: 600; border-radius: 999px; padding: .05rem .55rem; margin-right: .35rem; }
 .nl-tier-foundational { background: var(--nl-navy); color: #fff; }
@@ -251,5 +246,3 @@ a.nl-chip:hover { border-color: var(--nl-teal); color: var(--nl-teal-text); }
   .fmw-new-look .nl-page.nl-browse.page-columns { grid-template-columns: minmax(0, 1fr); }
 }
 .fmw-new-look .nl-page.page-columns:not(.nl-browse) { display: block; }
-.nl-topic-intro { max-width: 52rem; margin: 0 0 1rem; color: var(--nl-muted); }
-.nl-group-reason { font-size: .8rem; line-height: 1.35; color: var(--nl-muted); margin: 0 0 .5rem; }

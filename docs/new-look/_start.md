@@ -44,6 +44,6 @@
       <p class="nl-card-desc">How the workbook recommends every gMSA and dMSA be requested, approved, created, watched, attested and retired, with the forms, the CSV template and the checker an owner uses to ask for one, and the tags every account carries for its…</p>
     </li>
   </ul>
-  <p class="nl-more"><a href="browse.html?tier=Foundational&amp;tier=Recommended">Everything foundational or recommended</a> · the program's case and roadmap, the federal requirements, Zero Trust and governance whatever the cloud, and the three gates</p>
+  <p class="nl-more"><a href="index.html?tier=Foundational&amp;tier=Recommended#browse">Everything foundational or recommended</a> · the program's case and roadmap, the federal requirements, Zero Trust and governance whatever the cloud, and the three gates</p>
 </div>
 ```
