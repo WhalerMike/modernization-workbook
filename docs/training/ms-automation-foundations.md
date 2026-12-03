@@ -10,8 +10,8 @@ date-modified: 2026-11-01
 aliases:
   - /docs/research/ms-automation-foundations.html
 review-status: approved
-reviewed-sha256: 57c8dabe687124710f085221a46a1c80d3c711ad4592852f0c9d7c6644294b2c
-last-reviewed: 2026-11-25
+reviewed-sha256: 2eff5b8b83c8b0554e29942a82b488434bb143a5743ea547bcea53a6d3fca2fe
+last-reviewed: 2026-12-02
 ---
 # Microsoft Automation, Module 1: Graph and Azure Foundations {.unnumbered}
 

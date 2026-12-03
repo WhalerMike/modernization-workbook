@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: a9cecb384b74f20c935fa967133073b0dc766bcddbf495e4628516ae5f202818
-last-reviewed: 2026-11-20
+reviewed-sha256: faf0994b7668429eeeb5a555dd5f1cb69753865e8bbab816bc0614286889c9f5
+last-reviewed: 2026-12-02
 ---
 # Building Defender XDR {.unnumbered}
 

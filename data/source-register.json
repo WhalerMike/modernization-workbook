@@ -14011,6 +14011,297 @@
      "change": "Added: cited on the narrated deck slides"
     }
    ]
+  },
+  {
+   "id": "sp-800-48r1",
+   "title": "NIST SP 800-48 Rev. 1 (withdrawn), Guide to Securing Legacy IEEE 802.11 Wireless Networks",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/sp/800/48/r1/final",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "NIST SP 800-48 Rev. 1"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "sp-800-153",
+   "title": "NIST SP 800-153, Guidelines for Securing Wireless Local Area Networks (WLANs)",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/sp/800/153/final",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "NIST SP 800-153"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "sp-800-78-5",
+   "title": "NIST SP 800-78-5, Cryptographic Algorithms and Key Sizes for Personal Identity Verification",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/sp/800/78/5/final",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "NIST SP 800-78-5"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "sp-800-46",
+   "title": "NIST SP 800-46 Rev. 2, Guide to Enterprise Telework, Remote Access, and Bring Your Own Device (BYOD) Security",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/sp/800/46/r2/final",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "NIST SP 800-46 Rev. 2"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "sp-800-121",
+   "title": "NIST SP 800-121 Rev. 2, Guide to Bluetooth Security",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/sp/800/121/r2/upd1/final",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "NIST SP 800-121 Rev. 2"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "sp-800-145",
+   "title": "NIST SP 800-145, The NIST Definition of Cloud Computing",
+   "publisher": "NIST",
+   "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "NIST SP 800-145"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "m-21-30",
+   "title": "OMB M-21-30, Protecting Critical Software Through Enhanced Security Measures",
+   "publisher": "Office of Management and Budget",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2021/08/M-21-30.pdf",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "M-21-30",
+    "OMB M-21-30"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "omb-a-123",
+   "title": "OMB Circular No. A-123, Management's Responsibility for Internal Control (2026)",
+   "publisher": "Office of Management and Budget",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/OMB-Circular-No.-A-123-2026.pdf",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "OMB Circular A-123"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "usc-31-3512",
+   "title": "31 U.S.C. § 3512, Federal Managers' Financial Integrity Act and Federal Financial Management Improvement Act",
+   "publisher": "U.S. law and regulation",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIII-chap35-subchapII-sec3512.htm",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "FMFIA",
+    "FFMIA"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "usc-5-552",
+   "title": "5 U.S.C. § 552, Freedom of Information Act",
+   "publisher": "U.S. law and regulation",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "Freedom of Information Act"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "eo-12968",
+   "title": "Executive Order 12968, Access to Classified Information",
+   "publisher": "U.S. law and regulation",
+   "url": "https://www.govinfo.gov/content/pkg/FR-1995-08-07/html/95-19654.htm",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "EO 12968"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "nsm-22",
+   "title": "National Security Memorandum on Critical Infrastructure Security and Resilience (NSM-22)",
+   "publisher": "CISA",
+   "url": "https://www.cisa.gov/national-security-memorandum-critical-infrastructure-security-and-resilience",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "NSM-22"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "fcd-1-2017",
+   "title": "Federal Continuity Directive 1, Federal Executive Branch National Continuity Program and Requirements (January 2017; rescinded August 12, 2024)",
+   "publisher": "Federal Emergency Management Agency",
+   "url": "https://www.fema.gov/sites/default/files/2020-07/January2017FCD1.pdf",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "FCD 1"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "irs-pub-1075",
+   "title": "IRS Publication 1075, Tax Information Security Guidelines for Federal, State and Local Agencies",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/pub/irs-pdf/p1075.pdf",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "IRS Publication 1075"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "usc-26-6103",
+   "title": "26 U.S.C. § 6103, Confidentiality and disclosure of returns and return information",
+   "publisher": "U.S. law and regulation",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleF-chap61-subchapB-sec6103.htm",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "26 U.S.C. 6103"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "usc-26-7213",
+   "title": "26 U.S.C. § 7213, Unauthorized disclosure of information",
+   "publisher": "U.S. law and regulation",
+   "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleF-chap75-subchapA-partI-sec7213.htm",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "26 U.S.C. 7213"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
+  },
+  {
+   "id": "plaw-116-25",
+   "title": "Taxpayer First Act, Pub. L. 116-25",
+   "publisher": "U.S. law and regulation",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-116publ25/html/PLAW-116publ25.htm",
+   "status": "active",
+   "added": "2026-12-03",
+   "labels": [
+    "Taxpayer First Act"
+   ],
+   "history": [
+    {
+     "date": "2026-12-03",
+     "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
+    }
+   ]
   }
  ],
  "phrases": {

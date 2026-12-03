@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: bd95fe7d3daf857c236bdab22cdfdc784b1c453b6e5d140ef3fb07473bbccbd8
-last-reviewed: 2026-11-26
+reviewed-sha256: e22065a11ee8057a7ff1d14199ea448e034ce78748c9e2954f516932711485f7
+last-reviewed: 2026-12-02
 ---
 # Intune Track Implementation: Attribute-Driven Management of End-User Devices
 

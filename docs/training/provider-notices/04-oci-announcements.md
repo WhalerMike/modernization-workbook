@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 4
 review-status: approved
-reviewed-sha256: a3918e2e4d8566d23029ad981f14367c4433e3e410c00c215f2fdca2db979795
-last-reviewed: 2026-11-25
+reviewed-sha256: 76238ff2fc3e928e89725187121d96e5d465af1d44ab6bfc5309e0bfd6a90c89
+last-reviewed: 2026-12-02
 ---
 # Module 4: Oracle Cloud Infrastructure announcements {.unnumbered}
 

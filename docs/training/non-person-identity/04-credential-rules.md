@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 04, 17"
 series-order: 4
 review-status: approved
-reviewed-sha256: 6ffaafadf6998751722ee00aec250dbab0fff54d9096ef5e56dbd9557c612ee7
-last-reviewed: 2026-11-26
+reviewed-sha256: 05db063033d5eae3c4a62ab0f2736f819dcfe6bca8821411fbc157db770ffc9c
+last-reviewed: 2026-12-02
 ---
 # Module 4: Set the credential rules {.unnumbered}
 

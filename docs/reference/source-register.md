@@ -4,7 +4,7 @@ subtitle: "Every source the slides and videos link to: one permanent row each, u
 description: "The Federal Modernization Workbook's register of the sources its slides and videos link to, each with a permanent address, a link to the original, its revision history and its latest weekly check."
 doc-type: reference
 fmw-eyebrow: "Reference"
-date-modified: 2026-11-20
+date-modified: 2026-12-03
 review-status: approved
 reviewed-sha256: 06b659d0aec4164aafb256711ebd461ac1616973e8be6c1f2533b4e56f72d92c
 last-reviewed: 2026-11-21
@@ -14,7 +14,7 @@ last-reviewed: 2026-11-21
 
 <!-- Generated from data/source-register.json by scripts/source_watch/register.py. Don't edit this page. -->
 
-This register lists 783 sources. A slide or a video description links to a source's row here, and the row links to the original. A deck can't change once it's released, but a row can, so a link in a released deck stays right when a publisher moves a page.
+This register lists 800 sources. A slide or a video description links to a source's row here, and the row links to the original. A deck can't change once it's released, but a row can, so a link in a released deck stays right when a publisher moves a page.
 
 ## How the register is controlled
 
@@ -87,6 +87,7 @@ This register lists 783 sources. A slide or a video description links to a sourc
 | [CISA Zero Trust Maturity Model v2.0, Zero Trust Maturity Model](https://www.cisa.gov/sites/default/files/2023-04/zero_trust_maturity_model_v2_508.pdf){#cisa-ztmm} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="cisa-ztmm"} |
 | [CISA Zero Trust Maturity Model, version 2.0](https://www.cisa.gov/zero-trust-maturity-model){#cisa-zero-trust-maturity-model} | Active | November 6, 2026 | [Not read yet]{.fmw-scan data-source="cisa-zero-trust-maturity-model"} |
 | [CISA, The Journey to Zero Trust: Using Secure Access Service Edge in a Modern TIC 3.0 Solution](https://www.cisa.gov/resources-tools/resources/using-sase-modern-tic-30-solution){#cisa-sase-tic} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="cisa-sase-tic"} |
+| [National Security Memorandum on Critical Infrastructure Security and Resilience (NSM-22)](https://www.cisa.gov/national-security-memorandum-critical-infrastructure-security-and-resilience){#nsm-22} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="nsm-22"} |
 | [NSA and CISA AA23-278A, Top Ten Cybersecurity Misconfigurations](https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-278a){#aa23-278a} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="aa23-278a"} |
 
 ## CyberArk
@@ -130,6 +131,12 @@ This register lists 783 sources. A slide or a video description links to a sourc
 | [Key Security Indicators](https://www.fedramp.gov/2026/providers/20x/key-security-indicators/){#fedramp-ksi} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-ksi"} |
 | [Using a FedRAMP Certified Cloud Service](https://www.fedramp.gov/2026/agencies/use/){#using-a-fedramp-certified-cloud-service} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="using-a-fedramp-certified-cloud-service"} |
 
+## Federal Emergency Management Agency
+
+| Source | Status | In the register since | Last scan |
+|---|---|---|---|
+| [Federal Continuity Directive 1, Federal Executive Branch National Continuity Program and Requirements (January 2017; rescinded August 12, 2024)](https://www.fema.gov/sites/default/files/2020-07/January2017FCD1.pdf){#fcd-1-2017} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="fcd-1-2017"} |
+
 ## General Services Administration
 
 | Source | Status | In the register since | Last scan |
@@ -158,6 +165,12 @@ This register lists 783 sources. A slide or a video description links to a sourc
 | [Personalized Service Health REST reference: the Event resource](https://docs.cloud.google.com/service-health/docs/reference/rest/v1/projects.locations.events){#personalized-service-health-event} | Active | November 12, 2026 | [Not read yet]{.fmw-scan data-source="personalized-service-health-event"} |
 | [Private Service Connect](https://docs.cloud.google.com/vpc/docs/private-service-connect){#google-private-service-connect} | Active | November 12, 2026 | [Not read yet]{.fmw-scan data-source="google-private-service-connect"} |
 | [Service Health roles and permissions (Google Cloud IAM)](https://docs.cloud.google.com/iam/docs/roles-permissions/servicehealth){#service-health-iam-roles} | Active | November 12, 2026 | [Not read yet]{.fmw-scan data-source="service-health-iam-roles"} |
+
+## Internal Revenue Service
+
+| Source | Status | In the register since | Last scan |
+|---|---|---|---|
+| [IRS Publication 1075, Tax Information Security Guidelines for Federal, State and Local Agencies](https://www.irs.gov/pub/irs-pdf/p1075.pdf){#irs-pub-1075} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="irs-pub-1075"} |
 
 ## Microsoft
 
@@ -730,8 +743,11 @@ This register lists 783 sources. A slide or a video description links to a sourc
 | [NIST FIPS 201-3, Personal Identity Verification (PIV) of Federal Employees and Contractors](https://csrc.nist.gov/pubs/fips/201-3/final){#fips-201-3} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fips-201-3"} |
 | [NIST IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final){#ir-8547} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="ir-8547"} |
 | [NIST National Checklist Program](https://csrc.nist.gov/projects/national-checklist-program){#nist-ncp} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="nist-ncp"} |
+| [NIST SP 800-121 Rev. 2, Guide to Bluetooth Security](https://csrc.nist.gov/pubs/sp/800/121/r2/upd1/final){#sp-800-121} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-121"} |
 | [NIST SP 800-128, Guide for Security-Focused Configuration Management of Information Systems](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf){#sp-800-128} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-128"} |
 | [NIST SP 800-137, Information Security Continuous Monitoring (ISCM) for Federal Information Systems and Organizations](https://csrc.nist.gov/pubs/sp/800/137/final){#sp-800-137} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-137"} |
+| [NIST SP 800-145, The NIST Definition of Cloud Computing](https://csrc.nist.gov/pubs/sp/800/145/final){#sp-800-145} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-145"} |
+| [NIST SP 800-153, Guidelines for Securing Wireless Local Area Networks (WLANs)](https://csrc.nist.gov/pubs/sp/800/153/final){#sp-800-153} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-153"} |
 | [NIST SP 800-161 Rev. 1, Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations](https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final){#sp-800-161} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-161"} |
 | [NIST SP 800-181 Rev. 1, Workforce Framework for Cybersecurity (NICE Framework)](https://csrc.nist.gov/pubs/sp/800/181/r1/final){#sp-800-181} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-181"} |
 | [NIST SP 800-207, Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final){#sp-800-207} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-207"} |
@@ -739,6 +755,8 @@ This register lists 783 sources. A slide or a video description links to a sourc
 | [NIST SP 800-30 Rev. 1, Guide for Conducting Risk Assessments](https://csrc.nist.gov/pubs/sp/800/30/r1/final){#sp-800-30} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-30"} |
 | [NIST SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems](https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final){#sp-800-34} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-34"} |
 | [NIST SP 800-37 Rev. 2, Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-37r2.pdf){#sp-800-37} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-37"} |
+| [NIST SP 800-46 Rev. 2, Guide to Enterprise Telework, Remote Access, and Bring Your Own Device (BYOD) Security](https://csrc.nist.gov/pubs/sp/800/46/r2/final){#sp-800-46} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-46"} |
+| [NIST SP 800-48 Rev. 1 (withdrawn), Guide to Securing Legacy IEEE 802.11 Wireless Networks](https://csrc.nist.gov/pubs/sp/800/48/r1/final){#sp-800-48r1} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-48r1"} |
 | [NIST SP 800-50 Rev. 1, Building a Cybersecurity and Privacy Learning Program](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-50r1.pdf){#sp-800-50} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-50"} |
 | [NIST SP 800-53 Control Overlays for Securing AI Systems (COSAIS) project](https://csrc.nist.gov/projects/cosis){#nist-cosis} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="nist-cosis"} |
 | [NIST SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final){#sp-800-53} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-53"} |
@@ -749,6 +767,7 @@ This register lists 783 sources. A slide or a video description links to a sourc
 | [NIST SP 800-63-4, publication record](https://csrc.nist.gov/pubs/sp/800/63/4/final){#nist-sp-800-63-4-final} | Active | November 6, 2026 | [Not read yet]{.fmw-scan data-source="nist-sp-800-63-4-final"} |
 | [NIST SP 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management](https://csrc.nist.gov/pubs/sp/800/63/b/4/final){#sp-800-63b-4} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-63b-4"} |
 | [NIST SP 800-63C-4, Federation and Assertions (online edition)](https://pages.nist.gov/800-63-4/sp800-63c.html){#nist-sp-800-63c-4} | Active | November 6, 2026 | [Not read yet]{.fmw-scan data-source="nist-sp-800-63c-4"} |
+| [NIST SP 800-78-5, Cryptographic Algorithms and Key Sizes for Personal Identity Verification](https://csrc.nist.gov/pubs/sp/800/78/5/final){#sp-800-78-5} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-78-5"} |
 | [NIST SP 800-79-2, Guidelines for the Authorization of Personal Identity Verification Card Issuers and Derived PIV Credential Issuers](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-79-2.pdf){#sp-800-79-2} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-79-2"} |
 | [NIST SP 800-81 Rev. 3, Secure Domain Name System (DNS) Deployment Guide](https://csrc.nist.gov/pubs/sp/800/81/r3/final){#sp-800-81} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-81"} |
 | [NIST SP 800-88 Rev. 2, Guidelines for Media Sanitization](https://csrc.nist.gov/pubs/sp/800/88/r2/final){#sp-800-88} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="sp-800-88"} |
@@ -776,11 +795,13 @@ This register lists 783 sources. A slide or a video description links to a sourc
 | [OMB Circular A-108, Federal Agency Responsibilities for Review, Reporting, and Publication under the Privacy Act](https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/circulars/A108/omb_circular_a-108.pdf){#omb-a-108} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="omb-a-108"} |
 | [OMB Circular A-11, Preparation, Submission, and Execution of the Budget](https://www.whitehouse.gov/wp-content/uploads/2025/08/a11.pdf){#omb-a-11} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="omb-a-11"} |
 | [OMB Circular A-130, Managing Information as a Strategic Resource](https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/circulars/A130/a130revised.pdf){#omb-a-130} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="omb-a-130"} |
+| [OMB Circular No. A-123, Management's Responsibility for Internal Control (2026)](https://www.whitehouse.gov/wp-content/uploads/2026/03/OMB-Circular-No.-A-123-2026.pdf){#omb-a-123} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="omb-a-123"} |
 | [OMB Guidance on 2025 Agency Artificial Intelligence Reporting](https://github.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory/tree/main/Reporting%20Instructions){#omb-2025-ai-reporting} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="omb-2025-ai-reporting"} |
 | [OMB M-17-12, Preparing for and Responding to a Breach of Personally Identifiable Information](https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf){#m-17-12} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="m-17-12"} |
 | [OMB M-19-17, Enabling Mission Delivery through Improved Identity, Credential, and Access Management](https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf){#m-19-17} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="m-19-17"} |
 | [OMB M-19-26, Update to the Trusted Internet Connections (TIC) Initiative](https://www.whitehouse.gov/wp-content/uploads/2019/09/M-19-26.pdf){#m-19-26} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="m-19-26"} |
 | [OMB M-21-07, Completing the Transition to Internet Protocol Version 6 (IPv6)](https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-07.pdf){#m-21-07} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="m-21-07"} |
+| [OMB M-21-30, Protecting Critical Software Through Enhanced Security Measures](https://www.whitehouse.gov/wp-content/uploads/2021/08/M-21-30.pdf){#m-21-30} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="m-21-30"} |
 | [OMB M-22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity Principles](https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf){#m-22-09} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="m-22-09"} |
 | [OMB M-24-08, Strengthening Digital Accessibility and the Management of Section 508 of the Rehabilitation Act](https://www.whitehouse.gov/wp-content/uploads/2023/12/M-24-08-Strengthening-Digital-Accessibility-and-the-Management-of-Section-508-of-the-Rehabilitation-Act.pdf){#m-24-08} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="m-24-08"} |
 | [OMB M-24-15, Modernizing the Federal Risk and Authorization Management Program](https://www.whitehouse.gov/wp-content/uploads/2024/07/M-24-15-Modernizing-the-Federal-Risk-and-Authorization-Management-Program.pdf){#m-24-15} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="m-24-15"} |
@@ -920,12 +941,17 @@ This register lists 783 sources. A slide or a video description links to a sourc
 
 | Source | Status | In the register since | Last scan |
 |---|---|---|---|
+| [26 U.S.C. § 6103, Confidentiality and disclosure of returns and return information](https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleF-chap61-subchapB-sec6103.htm){#usc-26-6103} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="usc-26-6103"} |
+| [26 U.S.C. § 7213, Unauthorized disclosure of information](https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleF-chap75-subchapA-partI-sec7213.htm){#usc-26-7213} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="usc-26-7213"} |
+| [31 U.S.C. § 3512, Federal Managers' Financial Integrity Act and Federal Financial Management Improvement Act](https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIII-chap35-subchapII-sec3512.htm){#usc-31-3512} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="usc-31-3512"} |
 | [32 CFR Part 2002, Controlled Unclassified Information](https://www.ecfr.gov/current/title-32/subtitle-B/chapter-XX/part-2002){#cfr-32-2002} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="cfr-32-2002"} |
 | [36 CFR 1220.34, What must an agency do to carry out its records management responsibilities?](https://www.law.cornell.edu/cfr/text/36/1220.34){#cfr-36-1220-34} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="cfr-36-1220-34"} |
 | [44 U.S.C. § 3554, Federal agency responsibilities (FISMA)](https://www.law.cornell.edu/uscode/text/44/3554){#usc-44-3554} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="usc-44-3554"} |
 | [5 CFR 410.201, Responsibilities of the head of an agency](https://www.law.cornell.edu/cfr/text/5/410.201){#cfr-5-410-201} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="cfr-5-410-201"} |
 | [5 CFR 930.301, Information systems security awareness training program](https://www.law.cornell.edu/cfr/text/5/930.301){#cfr-5-930-301} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="cfr-5-930-301"} |
+| [5 U.S.C. § 552, Freedom of Information Act](https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm){#usc-5-552} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="usc-5-552"} |
 | [5 U.S.C. § 552a, Privacy Act of 1974](https://www.law.cornell.edu/uscode/text/5/552a){#usc-5-552a} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="usc-5-552a"} |
+| [Executive Order 12968, Access to Classified Information](https://www.govinfo.gov/content/pkg/FR-1995-08-07/html/95-19654.htm){#eo-12968} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="eo-12968"} |
 | [Executive Order 14028, Improving the Nation's Cybersecurity](https://www.govinfo.gov/content/pkg/FR-2021-05-17/pdf/2021-10460.pdf){#eo-14028} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="eo-14028"} |
 | [FAR 1.602-1, Authority](https://www.acquisition.gov/far/1.602-1){#far-1-602-1} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="far-1-602-1"} |
 | [FAR 39.103, Modular contracting](https://www.acquisition.gov/far/39.103){#far-39-103} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="far-39-103"} |
@@ -933,6 +959,7 @@ This register lists 783 sources. A slide or a video description links to a sourc
 | [National Defense Authorization Act for Fiscal Year 2018 (MGT Act, § 1077)](https://www.govinfo.gov/content/pkg/PLAW-115publ91/html/PLAW-115publ91.htm){#plaw-115-91} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="plaw-115-91"} |
 | [Privacy Act of 1974, 5 U.S.C. 552a (2023 edition, GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552a.htm){#usc-5-552a-govinfo} | Active | November 6, 2026 | [Not read yet]{.fmw-scan data-source="usc-5-552a-govinfo"} |
 | [Section 508 of the Rehabilitation Act, 29 U.S.C. 794d (2023 edition, GovInfo)](https://www.govinfo.gov/content/pkg/USCODE-2023-title29/html/USCODE-2023-title29-chap16-subchapV-sec794d.htm){#usc-29-794d-govinfo} | Active | November 6, 2026 | [Not read yet]{.fmw-scan data-source="usc-29-794d-govinfo"} |
+| [Taxpayer First Act, Pub. L. 116-25](https://www.govinfo.gov/content/pkg/PLAW-116publ25/html/PLAW-116publ25.htm){#plaw-116-25} | Active | December 3, 2026 | [Not read yet]{.fmw-scan data-source="plaw-116-25"} |
 
 ## USAspending.gov (Department of the Treasury)
 
@@ -944,6 +971,7 @@ This register lists 783 sources. A slide or a video description links to a sourc
 
 | Date | Source | Change |
 |---|---|---|
+| December 3, 2026 | 17 sources | Added: tracked for status and lineage in the Federal Framework Crosswalk |
 | November 20, 2026 | 3 sources | Added: cited on the narrated deck slides |
 | November 18, 2026 | [AWS Security Hub CSPM in AWS GovCloud (US)](#security-hub-cspm-in-govcloud) | Label moved to the new row aws-security-hub-cspm-govcloud, which replaces this retired row now that the workbook cites the source again |
 | November 18, 2026 | [AWS Security Hub CSPM in AWS GovCloud (US)](#aws-security-hub-cspm-govcloud) | Added: replaces retired row security-hub-cspm-in-govcloud, which the workbook cites again (the Zero Trust Assessment guide and its decks; the program's AWS estate is in AWS GovCloud (US)) |

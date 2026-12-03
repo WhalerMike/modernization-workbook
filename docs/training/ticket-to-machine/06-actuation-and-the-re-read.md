@@ -8,8 +8,8 @@ research-book: "Books 13, 15"
 series-order: 6
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 275a766ba77971227b70865478a762d441aa3d0e92ad25df38ec09684dd37bfd
-last-reviewed: 2026-11-25
+reviewed-sha256: 2567d7a63f653d88398688963dfc41a95c9837595eb43b34116c24c6a5ec6d75
+last-reviewed: 2026-12-02
 ---
 # Ticket-to-Machine, Module 6: Actuation and the Re-read Rule {.unnumbered}
 

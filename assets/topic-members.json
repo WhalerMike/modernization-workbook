@@ -3985,6 +3985,36 @@
    "title": "PKI and Certificates"
   }
  ],
+ "docs/training/platform-host/01-one-host-built-from-a-list.md": [
+  {
+   "id": "platform-host",
+   "title": "Platform Host"
+  }
+ ],
+ "docs/training/platform-host/02-building-the-lab-host.md": [
+  {
+   "id": "platform-host",
+   "title": "Platform Host"
+  }
+ ],
+ "docs/training/platform-host/03-the-interface-check.md": [
+  {
+   "id": "platform-host",
+   "title": "Platform Host"
+  }
+ ],
+ "docs/training/platform-host/04-evidence-backup-and-the-daily-run.md": [
+  {
+   "id": "platform-host",
+   "title": "Platform Host"
+  }
+ ],
+ "docs/training/platform-host/index.md": [
+  {
+   "id": "platform-host",
+   "title": "Platform Host"
+  }
+ ],
  "docs/training/privileged-access/01-privileged-inventory.md": [
   {
    "id": "privileged-access",

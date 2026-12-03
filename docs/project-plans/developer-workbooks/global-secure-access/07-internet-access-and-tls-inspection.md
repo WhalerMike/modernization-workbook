@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: d984b9df6a7b168773d51d7f76ccb05e6acda2ae980f49374f03d5dc2d0e9fdd
-last-reviewed: 2026-11-25
+reviewed-sha256: f32275f0a53e811661641c3e1fab740d33aaf5a704e6235b6c08d4a0fd156675
+last-reviewed: 2026-12-02
 ---
 # Chapter 07 — Internet Access, QUIC and TLS Inspection
 

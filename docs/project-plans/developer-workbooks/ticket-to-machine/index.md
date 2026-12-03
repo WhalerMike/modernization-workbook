@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3ac99938375c69f1c702a85df53a2e679c46aac527345faa6e69c42ce78ba33b
-last-reviewed: 2026-11-07
+reviewed-sha256: dc4e8776fe24a5cccea71502d0aecfe1ce9f9a1c59b13f4d53c8830e652d0307
+last-reviewed: 2026-12-02
 ---
 # Building Ticket-to-Machine {.unnumbered}
 

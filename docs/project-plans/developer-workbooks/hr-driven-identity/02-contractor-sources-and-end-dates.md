@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: f529a1f8447855e1aff1c744d2ca8c6cd10fe66e8b54a4394ed372b272f9678b
-last-reviewed: 2026-11-27
+reviewed-sha256: 5564b17ad9a7b4aade87a87de2f3e2ffd72e5e48da18721102a06c481e34d859
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — Contractor Sources and Enforced End Dates
 

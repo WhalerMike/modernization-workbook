@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: b5622291e78308bf48971ed923ab9cfc56381985dcbf585a9b8ae85032bfe57d
-last-reviewed: 2026-11-28
+reviewed-sha256: 7420a2bdc9f35a6ac394892bc8f06ca008da3ad566581fd738651500464fd270
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — Emergency Access Accounts as Code
 

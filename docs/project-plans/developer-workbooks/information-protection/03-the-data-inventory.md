@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: be267d1162e881650f66cd71de33b4a56ea7e73789c85fe9055bf5231a4185c8
-last-reviewed: 2026-11-28
+reviewed-sha256: 2a42f224c63569212d7b2796251d48b761c5e5e6c96786ad9457ae578a733b44
+last-reviewed: 2026-12-02
 ---
 # Chapter 03 — The Data Inventory
 

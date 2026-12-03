@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 13c70627183542717892802ddb01c4635abf8282c7a6f1c771b0dda135befcbf
-last-reviewed: 2026-11-28
+reviewed-sha256: 462bdde9b25cb4dcf877f1adc59f607458515f4f32381f33100fa939688e1c50
+last-reviewed: 2026-12-02
 ---
 # Building Application Modernization {.unnumbered}
 

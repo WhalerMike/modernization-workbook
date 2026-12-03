@@ -14,8 +14,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/08-ansible-beside-arc.html
 review-status: approved
-reviewed-sha256: 8d7c7bb761c1ca448a4c37568163df2977ea59d76c4f759b7019b73300aee6b4
-last-reviewed: 2026-11-18
+reviewed-sha256: 09f5dbc46d9f3bf30cb0a505a4541ae46823f9f08b24e19797e08c2e7888bade
+last-reviewed: 2026-12-02
 ---
 # Chapter 08 — Ansible Beside Arc
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 9abc1030e57631d4a4a65a5d5bd8d2d65ad7d9e490fb869a6ffa8adfe2dcbec6
-last-reviewed: 2026-11-27
+reviewed-sha256: b2bb032fca87fec4fb49fba0e58968724d8be7c32afa55e2e779c1e955af8177
+last-reviewed: 2026-12-02
 ---
 # Chapter 07 — Access Reviews of Privileged Roles
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 20"
 series-order: 4
 review-status: approved
-reviewed-sha256: 13bf464bef71a6355b994fc6b8d70754788d67e2cfd407374dd3d9d965f86524
-last-reviewed: 2026-11-28
+reviewed-sha256: b8ba0862956cd559c468f591b1b8ec62dcdf419a641806b88fe55bf2f0ef3a60
+last-reviewed: 2026-12-02
 ---
 # Module 4: DLP, auto-labeling and AI {.unnumbered}
 

@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Books 02, 04, 06, 09, 11"
 review-status: approved
-reviewed-sha256: 1beb51f962d50e0d80e6bcb91ae435360b738a7953815bcc878fd93207624f0d
-last-reviewed: 2026-11-25
+reviewed-sha256: 19b94bbe358265bf5544f87b058ef48944b4f864c68b6893ae558ec670f5cdde
+last-reviewed: 2026-12-02
 ---
 # Non-Person Identity: Zero Trust, SASE and Other Clouds
 

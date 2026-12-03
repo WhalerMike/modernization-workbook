@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 4
 review-status: approved
-reviewed-sha256: 6ad54a2bc049169e10002130ad42d485b3fdf52a60e5f7dc5595a65eafef8a50
-last-reviewed: 2026-11-25
+reviewed-sha256: d1e9c64cee2e1f31bdf023cd402ff04decc3b8f438134c4253d97ba6b74df3dd
+last-reviewed: 2026-12-02
 ---
 # Module 4: Path classes, change rings and the evidence {.unnumbered}
 

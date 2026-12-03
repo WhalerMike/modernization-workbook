@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3fe48de752e1aa2a4f9859a16cab9dd4cac683cb3341d06bbe61ae734cfd0081
-last-reviewed: 2026-11-28
+reviewed-sha256: 2d700be592f26e4576167caf981a0af15d472869663de6ffd5943e55b73c11eb
+last-reviewed: 2026-12-02
 ---
 # Chapter 01 — The Landing-Zone Baseline
 

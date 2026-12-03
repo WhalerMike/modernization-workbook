@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 18"
 series-order: 3
 review-status: approved
-reviewed-sha256: a83ad229f71d7f0c49413cff6f0564e3f65583d7f0ffe4ce44bc6b54671e0ed2
-last-reviewed: 2026-11-25
+reviewed-sha256: c83202153d6222f053909866068ce6f09f72f0794a1f5a6bbb485036247ec94e
+last-reviewed: 2026-12-02
 ---
 # Module 3: Proving the move {.unnumbered}
 

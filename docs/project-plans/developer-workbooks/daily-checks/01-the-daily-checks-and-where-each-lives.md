@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3cb22a6aa1577a540adbc43cd206b15de4323af0bcbc3160749da08fc92ba5b8
-last-reviewed: 2026-11-25
+reviewed-sha256: 5910dd9fbf2baca70663ed34557fbf7dce07a6eb29ff1cccbefebc70f0c78916
+last-reviewed: 2026-12-02
 ---
 # Chapter 01 — The Daily Checks and Where Each One Lives
 

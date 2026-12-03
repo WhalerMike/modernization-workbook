@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: f6581dafe3100d2aa3fd64f811aade959068934d85a1c5e75ffa865ace6b0e07
-last-reviewed: 2026-11-25
+reviewed-sha256: cf3e0bf29679d5c490d45fbfe7a14e142e2064cbfae864002f40af119d786d1a
+last-reviewed: 2026-12-02
 ---
 # Building Non-Person Identity {.unnumbered}
 

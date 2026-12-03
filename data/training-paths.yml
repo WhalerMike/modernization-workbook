@@ -29,6 +29,14 @@
 #   why       why the path sits at this point in the order (the table's last column)
 
 paths:
+  - key: ph
+    name: Platform Host
+    page: docs/training/platform-host/index.md
+    modules: docs/training/platform-host/[0-9][0-9]-*.md
+    video: B01_Transformation_Arc_Narrated
+    about: the transformation arc, including why the program keeps its source of truth on one governed platform host
+    why: Phase 0 builds the governed host that holds the authoritative record every later path's plans and evidence are kept in
+
   - key: ms-automation
     name: Microsoft Automation
     page: docs/training/index.md#microsoft-automation-learning-path

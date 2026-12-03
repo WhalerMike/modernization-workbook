@@ -44,9 +44,14 @@ const WORKBOOKS = {
   azs: { dir: "docs/project-plans/developer-workbooks/azure-security", name: "Building Azure Security", kit: "examples/azure-security", approved: true },
   xdr: { dir: "docs/project-plans/developer-workbooks/defender-xdr", name: "Building Defender XDR", kit: "examples/defender-xdr", approved: true },
   dc: { dir: "docs/project-plans/developer-workbooks/daily-checks", name: "Building the Daily Checks Workbook", kit: "examples/daily-checks-workbook", approved: true },
+  ip: { dir: "docs/project-plans/developer-workbooks/information-protection", name: "Building Information Protection", kit: "examples/information-protection", approved: true },
+  // The platform host has no developer workbook (its topic records it as not needed): its guide's deck uses page mode.
+  ph: { dir: "docs/training/platform-host", name: "The Platform Host", kit: "examples/platform-host", approved: true },
 };
 const ICONS = new Set(fs.readdirSync(path.join(__dirname, "icons")).map((f) => f.replace(/\.png$/, "")));
-const BANNED = /\bUIAO\b|\bSSA\b|Social Security|Mainframe PIN|\bDISA\b|\bSTIGs?\b/i;
+// "SSN" and "Social Security number" are fine (data/neutrality-terms.txt): the workbook uses Microsoft's built-in
+// sensitive information type, U.S. Social Security Number (SSN), as an example. Only the agency's name is banned.
+const BANNED = /\bUIAO\b|\bSSA\b|Social Security Administration|Mainframe PIN|\bDISA\b|\bSTIGs?\b/i;
 // The workbook is Microsoft 365 GCC Moderate with commercial Azure only: no other Microsoft cloud, and no
 // defense cloud or defense policy source, on a slide or in the notes.
 const OUT_OF_SCOPE = /GCC[ -]?High|\bGCCH\b|\bDoD\b|USGovDoD|Azure Government|AzureUSGovernment|\busgov|\bCAC\b|Common Access Card|Department of Defense|\bCMMC\b|\bIL[456]\b|Impact Level [456]|\bOC3\b|Defense Cloud/i;

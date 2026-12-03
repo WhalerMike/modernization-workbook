@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: a9aed25a9b591f4dc56e00c0fcda8539476a12b2f58d0df1224b4132c0eb65c1
-last-reviewed: 2026-11-28
+reviewed-sha256: 717cdafc0b395b126e45d80fe9ec669ec4f4e7f429acc5eabef971005de083c8
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — Onboarding Coverage and Sensor Health
 

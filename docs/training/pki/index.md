@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: cf559b31771901d49ca28fe041ee9ad0242b1765d3c6866310056537178802ba
-last-reviewed: 2026-11-25
+reviewed-sha256: 74b0d86457bf86870d2d69a6368974a8f64dcba41bf4bc223506a594afaf4854
+last-reviewed: 2026-12-02
 ---
 # Learning path: PKI and Certificates {.unnumbered}
 

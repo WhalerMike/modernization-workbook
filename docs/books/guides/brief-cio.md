@@ -10,8 +10,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 73eb5ae267e77ed5181ee26e52e8f21d6b33471de4f998d178f07645ed64d838
-last-reviewed: 2026-11-07
+reviewed-sha256: 88fbc37301844ceb3e34745a2bb084f7492be06d49ac8d70203ce3d10245b295
+last-reviewed: 2026-12-02
 ---
 # For the CIO: The Clocks and the Cost {.unnumbered}
 

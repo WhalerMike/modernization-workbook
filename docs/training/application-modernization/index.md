@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: d055fccd3cc4f9013d8a42c9e250e7852afd98d9fffe8e782222346a86b78ffd
-last-reviewed: 2026-11-28
+reviewed-sha256: ec16569fad3e2ef3c4e1582996ddb02b0944380e31ffab2cf4d46de7580135bf
+last-reviewed: 2026-12-02
 ---
 # Learning path: Application Modernization {.unnumbered}
 

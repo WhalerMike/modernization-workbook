@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 5
 review-status: approved
-reviewed-sha256: 31006d2398d58c8d686cbb06f6bcffe2dbb3eb55ac91b71deadee451cd94e186
-last-reviewed: 2026-11-28
+reviewed-sha256: f00e88edeafe91474ceb87ad78bb45a5961a38c1379401f6ffd19d4c03b08af6
+last-reviewed: 2026-12-02
 ---
 # Module 5: The pipeline and the separate channel {.unnumbered}
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: b7d83a39497a5afca35b5b958cdbacc2a95d08a03f85d02e213e8bad8bb64c03
-last-reviewed: 2026-11-25
+reviewed-sha256: 1933e98aba8c4af133b8c71a6f8d3a5e1ebe3abc8bd267f7870f4ebe84925e4f
+last-reviewed: 2026-12-02
 ---
 # Chapter 01 — The Estate and the Consolidation Gate
 

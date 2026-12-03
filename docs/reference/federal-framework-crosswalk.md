@@ -5,8 +5,8 @@ description: "Research under review: a crosswalk of the Federal Modernization Wo
 research-status: in review
 research-type: reference
 research-book: "Books 00–20"
-date-modified: 2026-11-11
-last-reviewed: 2026-11-11
+date-modified: 2026-12-03
+last-reviewed: 2026-12-03
 aliases:
   - /docs/research/federal-framework-crosswalk.html
 ---
@@ -167,6 +167,15 @@ Sources now have a permanent home in the [Source Register](source-register.md), 
 
 - **Book 20, [Information Protection & Microsoft Purview](../books/b20-information-protection/index.md)**, joins the matrix as its own column (scored on the note under the matrix), and the book count on this page is now 21 (Books 00 to 20; `research-book` now says so). The source lists below are not recounted for Book 20; their "All 20 books" rows were counted before it existed.
 
+## Additions made, December 3, 2026
+
+A review of public federal authorities, checked against each official source on December 3, 2026:
+
+- **Authorities the books don't cite.** Twenty-two instruments are now listed under [Authorities the books don't cite](#authorities-the-books-dont-cite) with their status and lineage. Each has a footnote, so the weekly source watch checks it, and a [Source Register](source-register.md) row, so other records can refer to it by a permanent id. A row records status, not applicability: whether an instrument applies to a given agency or system is that agency's determination.
+- **Already right.** The review named SP 800-61 Rev. 3, SP 800-63-4, M-24-15, SP 800-53 Rev. 5, M-26-14 (which rescinded M-21-31) and M-26-05 (which rescinded M-22-18 and M-23-16). The rows below already gave each one's current status, and nothing changed.
+- **Corrected.** The IRS Publication 1075 row said Book 15 cites the publication; no page does. Federal Continuity Directive 1 was listed as current; FEMA rescinded it on August 12, 2024.[^tr-fcd2024] [Book 14, Chapter 06](../books/b14-compliance/06-contingency-and-continuity.md) quoted SP 800-34 on a 12-hour maximum tolerable downtime "per FCD-1"; it now adds the 2024 successor directive, which keeps the 12-hour ceiling for performing essential functions and sets the MTD per function.
+- **Federal tax information** gets one conditional row in [the authority register](#the-authority-register): it applies only to an agency that receives federal tax information, and the workbook treats only its CUI marking.
+
 ## Every federal source the books cite
 
 The status table above covers the frameworks a modernization program is usually measured against. The books cite far more. A sweep of the books on October 23, 2026 (Books 00 to 17, before Books 18 and 19 existed) found **229 distinct federal instruments** (231 with the NIST Privacy Framework and SP 800-217, added November 2, 2026): laws, regulations, executive orders, OMB memoranda and circulars, CISA directives and programs, NIST publications, FedRAMP rules, NARA schedules and other federal sources. They are listed below by category, with the books that cite each and its status as the books state it; each book checked its own citations against the primary source on the date it was built. Vendor documents, IETF RFCs and GAO reports are not listed.
@@ -244,7 +253,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 | EO 14409 | Promoting advanced AI innovation and security (June 2, 2026) | Book 17 (AI Identity Governance) | Cited as current |
 | EO 14412 | Securing the Nation against advanced cryptographic attacks (June 22, 2026) | Book 09 (Network & Transport) | Cited as current |
 | EO 14434 | AI terminology order (Sept 29, 2026) | Book 17 (AI Identity Governance) | Cited as current |
-| Federal Continuity Directive 1 | Continuity of mission essential functions | Book 14 (Federal Compliance & Authorization) | Cited as current |
+| [Federal Continuity Directive 1](source-register.md#fcd-1-2017){#fcd-1-2017} | Continuity of mission essential functions | Book 14 (Federal Compliance & Authorization), as SP 800-34 quotes it, beside its 2024 successor | Rescinded: the FCD *Federal Executive Branch Continuity Program Management Requirements* (August 12, 2024) "rescinds and supersedes" the January 2017 FCD 1; corrected December 3, 2026[^tr-fcd2024] |
 | HSPD-12 | Common identification standard for federal employees and contractors | Book 03 (HR-Driven Identity); Book 07 (PKI & Certificates) | Cited as current |
 | NITTF Insider Threat Minimum Standards | National insider threat policy minimum standards | Book 14 (Federal Compliance & Authorization) | Cited as current |
 | White House AI Action Plan (July 2025) | America's AI Action Plan; NIST AI RMF revision is tied to it | Book 17 (AI Identity Governance) | Cited as current |
@@ -464,7 +473,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 | Federal PKI Common Policy (Federal Common Policy CA G2) | X.509 Certificate Policy for the Federal PKI Common Policy Framework | Book 01 (The Transformation Arc); Book 03 (HR-Driven Identity); Book 06 (Data Platform: SQL Server Identity); Book 07 (PKI & Certificates) | Cited as current |
 | GSA EIS, Networx and Multiple Award Schedule | GSA acquisition vehicles | Book 09 (Network & Transport); Book 10 (Cloud Boundary & Landing Zone); Book 17 (AI Identity Governance) | Cited as current |
 | [GSA FICAM Identity Lifecycle Management Playbook and FICAM Architecture](source-register.md#ficam-ilm-playbook){#ficam-ilm-playbook} | FICAM guidance (stated as not official policy) | Book 03 (HR-Driven Identity); Book 07 (PKI & Certificates) | Cited as current |
-| IRS Publication 1075 | Tax information security | Book 15 (Compliance Automation & Day-2 Operations) | Cited as current |
+| [IRS Publication 1075](source-register.md#irs-pub-1075) | Tax information security | None: it was listed under Book 15, but on December 3, 2026 no page cited it | Rev. 11-2021 in force; its status is under [Authorities the books don't cite](#authorities-the-books-dont-cite) |
 | Login.gov | GSA shared sign-in | Book 00 (Orientation & Program); Book 01 (The Transformation Arc); Book 16 (People: Training & Education) | Cited as current |
 | MTIPS | Managed Trusted Internet Protocol Services | Book 09 (Network & Transport); Book 12 (Security Operations & Telemetry) | Cited as current |
 | NSA CNSA 2.0 | Commercial National Security Algorithm Suite | Book 09 (Network & Transport); Book 14 (Federal Compliance & Authorization) | Cited as current |
@@ -478,6 +487,62 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 | [Technology Modernization Fund guidance (2026 Call for Proposals; fit and repayment)](source-register.md#tmf-fit){#tmf-fit} | TMF | Book 00 (Orientation & Program); Book 09 (Network & Transport); Book 18 (Application Modernization) | Cited as current |
 
 :::
+
+## Authorities the books don't cite
+
+These instruments are tracked for status and lineage only: no book cites them. A withdrawn, superseded, rescinded or revoked one is listed so a reader who meets it in an older document finds what replaced it. Each status was read from the official source on December 3, 2026.
+
+| Instrument | What it is | Status, checked December 3, 2026 | What the workbook cites instead |
+|---|---|---|---|
+| [SP 800-48 Rev. 1](source-register.md#sp-800-48r1){#sp-800-48r1} | Securing legacy IEEE 802.11 wireless networks (July 2008) | Withdrawn October 19, 2018, as out of date; NIST named no successor[^tr-80048] | SP 800-153 for wireless LANs |
+| [SP 800-153](source-register.md#sp-800-153){#sp-800-153} | Guidelines for securing wireless local area networks (February 2012) | Final[^tr-800153] | — |
+| [SP 800-78-5](source-register.md#sp-800-78-5){#sp-800-78-5} | Cryptographic algorithms and key sizes for PIV (July 2024) | Final; supersedes SP 800-78-4 (May 2015)[^tr-80078] | FIPS 201-3, which Books 03 and 07 cite |
+| [SP 800-46 Rev. 2](source-register.md#sp-800-46){#sp-800-46} | Enterprise telework, remote access and BYOD security (July 2016) | Final; Rev. 3 exists only as a pre-draft call for comments (September 2020)[^tr-80046] | — |
+| [SP 800-121 Rev. 2](source-register.md#sp-800-121){#sp-800-121} | Bluetooth security (May 2017, updated January 19, 2022) | Final[^tr-800121] | — |
+| [SP 800-145](source-register.md#sp-800-145){#sp-800-145} | The NIST definition of cloud computing (September 2011) | Final[^tr-800145] | — |
+| M-07-16 | Safeguarding against and responding to the breach of PII (2007) | Rescinded and replaced by M-17-12 (January 3, 2017)[^tr-m1712] | [M-17-12](source-register.md#m-17-12), which Book 14 cites |
+| M-11-11 | Continued implementation of HSPD-12 (2011) | Rescinded by M-19-17 (May 21, 2019)[^tr-m1917] | [M-19-17](m-19-17-ficam-crosswalk.md) |
+| [M-21-30](source-register.md#m-21-30){#m-21-30} | Protecting critical software through enhanced security measures (August 10, 2021) | No rescission found; M-26-05 rescinded M-22-18 and M-23-16 only[^tr-m2130] | — |
+| [OMB Circular A-123 (2026)](source-register.md#omb-a-123){#omb-a-123} | Management's responsibility for internal control | Reissued March 10, 2026; supersedes all earlier versions, including M-16-17 (2016)[^tr-a123] | — |
+| [FMFIA (31 U.S.C. §3512(c), (d))](source-register.md#usc-31-3512){#usc-31-3512} | Federal Managers' Financial Integrity Act of 1982 | In force; the Federal Financial Management Improvement Act of 1996 (FFMIA) is in a note to §3512[^tr-3512] | — |
+| [FOIA (5 U.S.C. §552)](source-register.md#usc-5-552){#usc-5-552} | Freedom of Information Act | In force[^tr-foia] | — |
+| EO 10450 | Security requirements for government employment (1953) | Revoked by EO 13764 (January 17, 2017); actions taken under it "remain valid until superseded"[^tr-eo13764] | — |
+| [EO 12968](source-register.md#eo-12968){#eo-12968} | Access to classified information (1995) | In force as amended, including by EO 13467 and EO 13764[^tr-eo12968][^tr-eo13764] | — |
+| PDD-63 | Critical infrastructure protection (1998) | Superseded by HSPD-7 (2003), which PPD-21 (2013) revoked; NSM-22 (April 30, 2024) replaces PPD-21[^tr-hspd7][^tr-ppd21][^tr-nsm22] | — |
+| [NSM-22](source-register.md#nsm-22){#nsm-22} | Critical infrastructure security and resilience (April 30, 2024) | In force; EO 14239 (March 18, 2025) ordered a review that may recommend its revision, rescission or replacement, and no outcome was found[^tr-nsm22][^tr-eo14239] | — |
+| PDD-67 | Enduring constitutional government and continuity of operations (1998) | Revoked by NSPD-51/HSPD-20 (May 9, 2007), which PPD-40 (July 15, 2016) replaced. EO 14239 names a National Security Memorandum 32 of January 19, 2025 on national continuity policy; whether it replaces PPD-40 wasn't confirmed on an official source[^tr-nspd51][^tr-fcd1][^tr-eo14239] | — |
+| Federal Preparedness Circular 65 | Federal continuity of operations (2004) | Historical: FEMA's continuity documents page lists the 2023 and 2024 Federal Continuity Directives, not FPC 65[^tr-fema-docs] | — |
+| [IRS Publication 1075](source-register.md#irs-pub-1075){#irs-pub-1075} | Tax information security guidelines for federal, state and local agencies | Rev. 11-2021 is in force. A Rev. 12-2026 draft is posted; it takes effect six months after it's published[^tr-p1075] | — |
+| [26 U.S.C. §6103(p)(4) and (p)(9)](source-register.md#usc-26-6103){#usc-26-6103} | Safeguards for agencies, and for their contractors, that receive federal tax returns and return information | In force[^tr-6103] | Book 12 cites §6103 for the CUI//SP-TAX marking |
+| [26 U.S.C. §7213(a)](source-register.md#usc-26-7213){#usc-26-7213} | Unauthorized disclosure of returns and return information | In force[^tr-7213] | — |
+| [Taxpayer First Act §2004 (Pub. L. 116-25)](source-register.md#plaw-116-25){#plaw-116-25} | Compliance by contractors with confidentiality safeguards; added §6103(p)(9) | In force[^tr-tfa] | — |
+
+[^tr-80048]: National Institute of Standards and Technology, SP 800-48 Rev. 1, *Guide to Securing Legacy IEEE 802.11 Wireless Networks*, July 2008 (withdrawn October 19, 2018), <https://csrc.nist.gov/pubs/sp/800/48/r1/final> (accessed Dec 3, 2026).
+[^tr-800153]: National Institute of Standards and Technology, SP 800-153, *Guidelines for Securing Wireless Local Area Networks (WLANs)*, February 2012, <https://csrc.nist.gov/pubs/sp/800/153/final> (accessed Dec 3, 2026).
+[^tr-80078]: National Institute of Standards and Technology, SP 800-78-5, *Cryptographic Algorithms and Key Sizes for Personal Identity Verification*, July 2024, <https://csrc.nist.gov/pubs/sp/800/78/5/final> (accessed Dec 3, 2026).
+[^tr-80046]: National Institute of Standards and Technology, SP 800-46 Rev. 2, *Guide to Enterprise Telework, Remote Access, and Bring Your Own Device (BYOD) Security*, July 2016, <https://csrc.nist.gov/pubs/sp/800/46/r2/final>, and the SP 800-46 Rev. 3 pre-draft call for comments, September 10, 2020, <https://csrc.nist.gov/pubs/sp/800/46/r3/iprd> (both accessed Dec 3, 2026).
+[^tr-800121]: National Institute of Standards and Technology, SP 800-121 Rev. 2, *Guide to Bluetooth Security*, May 2017 (includes updates as of January 19, 2022), <https://csrc.nist.gov/pubs/sp/800/121/r2/upd1/final> (accessed Dec 3, 2026).
+[^tr-800145]: National Institute of Standards and Technology, SP 800-145, *The NIST Definition of Cloud Computing*, September 2011, <https://csrc.nist.gov/pubs/sp/800/145/final> (accessed Dec 3, 2026).
+[^tr-m1712]: Office of Management and Budget, M-17-12, *Preparing for and Responding to a Breach of Personally Identifiable Information*, January 3, 2017 (rescissions), <https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf> (accessed Dec 3, 2026).
+[^tr-m1917]: Office of Management and Budget, M-19-17, *Enabling Mission Delivery through Improved Identity, Credential, and Access Management*, May 21, 2019 (rescissions), <https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf> (accessed Dec 3, 2026).
+[^tr-m2130]: Office of Management and Budget, M-21-30, *Protecting Critical Software Through Enhanced Security Measures*, August 10, 2021, <https://www.whitehouse.gov/wp-content/uploads/2021/08/M-21-30.pdf>, and M-26-05, *Adopting a Risk-based Approach to Software and Hardware Security*, January 23, 2026, <https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf> (both accessed Dec 3, 2026).
+[^tr-a123]: Office of Management and Budget, Circular No. A-123, *Management's Responsibility for Internal Control*, March 10, 2026, <https://www.whitehouse.gov/wp-content/uploads/2026/03/OMB-Circular-No.-A-123-2026.pdf> (accessed Dec 3, 2026).
+[^tr-3512]: 31 U.S.C. §3512 (2023 edition), (c) and (d), and the note on the Federal Financial Management Improvement Act of 1996, <https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIII-chap35-subchapII-sec3512.htm> (accessed Dec 3, 2026).
+[^tr-foia]: 5 U.S.C. §552 (2023 edition), <https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partI-chap5-subchapII-sec552.htm> (accessed Dec 3, 2026).
+[^tr-eo13764]: Executive Order 13764, *Amending the Civil Service Rules, Executive Order 13488, and Executive Order 13467 To Modernize the Executive Branch-Wide Governance Structure and Processes for Security Clearances, Suitability and Fitness for Employment, and Credentialing, and Related Matters*, January 17, 2017, 82 FR 8115, <https://www.govinfo.gov/content/pkg/FR-2017-01-23/html/2017-01623.htm> (accessed Dec 3, 2026).
+[^tr-eo12968]: Executive Order 12968, *Access to Classified Information*, August 2, 1995, 60 FR 40245, <https://www.govinfo.gov/content/pkg/FR-1995-08-07/html/95-19654.htm> (accessed Dec 3, 2026).
+[^tr-hspd7]: Homeland Security Presidential Directive 7, *Critical Infrastructure Identification, Prioritization, and Protection*, December 17, 2003, paragraph 37, <https://www.cisa.gov/news-events/directives/homeland-security-presidential-directive-7> (accessed Dec 3, 2026).
+[^tr-ppd21]: Presidential Policy Directive 21, *Critical Infrastructure Security and Resilience*, February 12, 2013, <https://obamawhitehouse.archives.gov/the-press-office/2013/02/12/presidential-policy-directive-critical-infrastructure-security-and-resil> (accessed Dec 3, 2026).
+[^tr-nsm22]: Cybersecurity and Infrastructure Security Agency, "National Security Memorandum on Critical Infrastructure Security and Resilience" (NSM-22, April 30, 2024), <https://www.cisa.gov/national-security-memorandum-critical-infrastructure-security-and-resilience> (accessed Dec 3, 2026).
+[^tr-eo14239]: Executive Order 14239, *Achieving Efficiency Through State and Local Preparedness*, March 18, 2025, §3(b), <https://www.govinfo.gov/link/cpd/executiveorder/14239> (accessed Dec 3, 2026).
+[^tr-nspd51]: National Security Presidential Directive 51 / Homeland Security Presidential Directive 20, *National Continuity Policy*, May 9, 2007, paragraph 22, <https://georgewbush-whitehouse.archives.gov/news/releases/2007/05/20070509-12.html> (accessed Dec 3, 2026).
+[^tr-fcd1]: Federal Emergency Management Agency, Federal Continuity Directive 1, *Federal Executive Branch National Continuity Program and Requirements*, January 17, 2017 (PPD-40 replaced NSPD-51/HSPD-20), <https://www.fema.gov/sites/default/files/2020-07/January2017FCD1.pdf> (accessed Dec 3, 2026).
+[^tr-fcd2024]: Federal Emergency Management Agency, Federal Continuity Directive, *Federal Executive Branch Continuity Program Management Requirements*, August 12, 2024, <https://www.fema.gov/sites/default/files/documents/fema_oncp_fcd-federal-executive-branch-continuity-program-management-requirements.pdf> (accessed Dec 3, 2026).
+[^tr-fema-docs]: Federal Emergency Management Agency, "Continuity Resources," <https://www.fema.gov/emergency-managers/national-preparedness/continuity/documents> (accessed Dec 3, 2026).
+[^tr-p1075]: Internal Revenue Service, Publication 1075, *Tax Information Security Guidelines for Federal, State and Local Agencies*, Rev. 11-2021, <https://www.irs.gov/pub/irs-pdf/p1075.pdf>, and the Rev. 12-2026 draft, <https://www.irs.gov/pub/irs-dft/p1075--dft.pdf> (both accessed Dec 3, 2026).
+[^tr-6103]: 26 U.S.C. §6103 (2023 edition), (p)(4) and (p)(9), <https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleF-chap61-subchapB-sec6103.htm> (accessed Dec 3, 2026).
+[^tr-7213]: 26 U.S.C. §7213 (2023 edition), (a), <https://www.govinfo.gov/content/pkg/USCODE-2023-title26/html/USCODE-2023-title26-subtitleF-chap75-subchapA-partI-sec7213.htm> (accessed Dec 3, 2026).
+[^tr-tfa]: Taxpayer First Act, Pub. L. 116-25, §2004, July 1, 2019, <https://www.govinfo.gov/content/pkg/PLAW-116publ25/html/PLAW-116publ25.htm> (accessed Dec 3, 2026).
 
 ## The authority register
 
@@ -521,6 +586,7 @@ FISMA has no levels. Impact levels come from FIPS 199 categorization and FIPS 20
 | TIC 3.0 (M-19-26; CISA core guidance) | Agency network traffic and its security capabilities | Required (M-19-26); the core guidance is guidance | CIO; CISO | [Book 09](../books/b09-network/index.md), especially [Ch 03](../books/b09-network/03-what-tic-3-requires.md) | Policy enforcement point configuration; continuous validation | Agency TIC use-case decisions and reporting | Nov 2, 2026[^reg-tic] | New core guidance versions; a successor to M-19-26 |
 | CISA Zero Trust Maturity Model 2.0 | Agencies' zero trust planning | Guidance | CISO | [Book 11](../books/b11-zero-trust/index.md), especially [Ch 10](../books/b11-zero-trust/10-evidence-not-verdicts.md) | Pillar maturity evidence | None binding. CISA's page now carries an archived-content banner | Nov 2, 2026[^reg-ztmm] | A new version, or retirement of the page |
 | CISA KEV catalog (BOD 26-04) | Agency assets in FCEB systems | Conditional | CISO; system owner | [Book 12, Ch 06](../books/b12-security-operations/06-vulnerability-management.md); [Book 14](../books/b14-compliance/index.md) | Remediation within the directive's timelines; CDM reporting | Asset tagging, quarterly attestation of exposed addresses, forensic triage where required | Nov 2, 2026[^reg-kev] | A catalog addition (it starts a clock); a new or revised BOD |
+| Federal tax information safeguards (26 U.S.C. §6103(p)(4) and (p)(9); IRS Publication 1075) | An agency, and its contractors, that receive federal tax information | Conditional | CISO; system owner; acquisition official (contractor safeguards) | [Book 12, Ch 09](../books/b12-security-operations/09-data-protection-and-classification.md) (the CUI//SP-TAX marking only) | None | **Not covered**: the agency's safeguards program, its reporting to the IRS and its reviews of contractors stay with the agency | Dec 3, 2026[^tr-p1075][^tr-6103][^tr-tfa] | Publication 1075 Rev. 12-2026 issued final |
 
 :::
 

@@ -8,8 +8,8 @@ research-book: "Book 06"
 series-order: 1
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 2edc7edd5d120b542efb0500718e973d7625dc27eac1a8a71d287dc7e07c4aed
-last-reviewed: 2026-11-27
+reviewed-sha256: 1c78a8e123ce33a47d7e1b10b490c9615fa5b3b4433db0032f8f9ad0d4eeb7e7
+last-reviewed: 2026-12-02
 ---
 # Data Platform, Module 1: The Estate and the Consolidation Gate {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 18"
 series-order: 5
 review-status: approved
-reviewed-sha256: 39971c769be1bf5f9b3175f0cb0a1dbe95eeefa4d0d90dfb1333528381dd95a5
-last-reviewed: 2026-11-25
+reviewed-sha256: 117f9ff1f088bc03a0623b632cffdb0ed394468c192d68b171f90984efbde6dd
+last-reviewed: 2026-12-02
 ---
 # Module 5: The front end and Section 508 {.unnumbered}
 

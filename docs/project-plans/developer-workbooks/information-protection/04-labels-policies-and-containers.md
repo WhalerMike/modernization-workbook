@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 6c1b333c34ee91cdca58e082981278db8db17a5b0d3e61c80961c85016795764
-last-reviewed: 2026-11-28
+reviewed-sha256: b838b620d95f5486ec5e0548818e1917edf5bd83aeeec078ecd50962fd0e6610
+last-reviewed: 2026-12-02
 ---
 # Chapter 04 — Labels, Policies and Containers
 

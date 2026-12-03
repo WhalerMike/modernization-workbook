@@ -13,8 +13,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 13"
 review-status: approved
-reviewed-sha256: 33ad415092fe6373204fcc40d58c5901157317aafa6606ae225591912c30fb44
-last-reviewed: 2026-11-22
+reviewed-sha256: 788ec22fa5770a9d47e3f2d72fceef393186530714d803b6dd61d07a056ccdb5
+last-reviewed: 2026-12-02
 ---
 # Building an internal Ticket-to-Machine task catalog {.unnumbered}
 

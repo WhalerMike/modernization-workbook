@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 3bccf19112f44a9720b855ea3367eee6203ebafae572e6af94c0687fc2b1ba43
-last-reviewed: 2026-11-25
+reviewed-sha256: a1a71aae0a99c490870227edb3c12ee159df2fe0504d570677ae22309d841a99
+last-reviewed: 2026-12-02
 ---
 # Learning path: Non-Person Identity in Microsoft Entra ID {.unnumbered}
 

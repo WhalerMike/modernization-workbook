@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 12"
 series-order: 1
 review-status: approved
-reviewed-sha256: f8ed9cf7c5fd9344dd199d57e3b0ffa49fa04ef351322778b5a17efca8a2c990
-last-reviewed: 2026-11-28
+reviewed-sha256: d976ac264f1435e386b224880e60ea43756362e2c30f88f68d221f54b6d0fb6d
+last-reviewed: 2026-12-02
 ---
 # Module 1: Architecture, access and onboarding {.unnumbered}
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3490be304ad2414fa05fb753d82d49efb10c6cea6310b614363438dfb2092958
-last-reviewed: 2026-11-28
+reviewed-sha256: e520e0b30f98caee96fcb12260598527b8706e1b0f4425778a45cdcde9dd7631
+last-reviewed: 2026-12-02
 ---
 # Chapter 06 — Separation Timing from the Logs
 

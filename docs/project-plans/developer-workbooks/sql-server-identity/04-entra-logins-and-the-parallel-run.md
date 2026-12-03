@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e50c9952b8e861cd7317c8bf4eea4daed42c31d05775124098272f1144c3f7fd
-last-reviewed: 2026-11-25
+reviewed-sha256: 8593685ec3d2efcd54b94389824288e8be1da634708ecf5715f6718b415a8322
+last-reviewed: 2026-12-02
 ---
 # Chapter 04 — Entra Logins and the Parallel Run
 

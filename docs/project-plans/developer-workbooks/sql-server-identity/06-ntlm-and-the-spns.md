@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e994bd6fabd054c6815b932dfbb02c07960d215f31eb651d6589e15069afd201
-last-reviewed: 2026-11-25
+reviewed-sha256: 398f872cc8cca61f9233caaad72419c7ef3ce9b4a0fa915190fd34d9ac2856e3
+last-reviewed: 2026-12-02
 ---
 # Chapter 06 — NTLM and the SPNs
 

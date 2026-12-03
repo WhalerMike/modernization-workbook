@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 13"
 series-order: 15
 review-status: approved
-reviewed-sha256: c7966a1540fe06dd79a0f68dbd4fb723e8181d8fa1c62a1219708b072b937e6c
-last-reviewed: 2026-11-29
+reviewed-sha256: 2acbd8d4bc26c2421b536df8297103e3f7bf983c7b2839948ce788f1dc7893de
+last-reviewed: 2026-12-02
 ---
 # Module 15: Your first gMSA: set up the forest, then create a new gMSA {.unnumbered}
 

@@ -14,8 +14,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/07-machine-configuration-packages.html
 review-status: approved
-reviewed-sha256: 60f5755548a706f5f5d1f00fc18914a951686e27aa4626286b6f4687235e8d4d
-last-reviewed: 2026-11-27
+reviewed-sha256: e0c9e2765f4a3cf4c9b3119c610763b56123416fe842ce06fcff0801b8209916
+last-reviewed: 2026-12-02
 ---
 # Chapter 07 — Machine Configuration Packages
 

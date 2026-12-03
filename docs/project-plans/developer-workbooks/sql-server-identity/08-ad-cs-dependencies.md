@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 6cdfed58393ef0e309bf30f8f52e1fe992097b09d711d12759fc28c8802bf92a
-last-reviewed: 2026-11-25
+reviewed-sha256: 834d6951b12e3e073c0046a630cb8e8160a692edd019bcde893bcb03e1d34dcf
+last-reviewed: 2026-12-02
 ---
 # Chapter 08 — AD CS Dependencies
 

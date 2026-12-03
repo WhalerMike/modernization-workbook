@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 27f6d11affc57c41381c3007587e5fcfd51d5abfb81e2359041f49c2de859bf9
-last-reviewed: 2026-11-25
+reviewed-sha256: 85493060359bd83df5f0856bd9524b0c4cfa9f34b5139f82c6d8e54c5fcb4b1c
+last-reviewed: 2026-12-02
 ---
 # Learning path: The Daily Checks on One Dashboard {.unnumbered}
 

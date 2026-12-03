@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 03"
 series-order: 5
 review-status: approved
-reviewed-sha256: b71d2493626417c37fd74720b0a99e56e5dd112b4baaad1aef0516b240b2cd90
-last-reviewed: 2026-11-28
+reviewed-sha256: 6ae3fc595ddc37527631a11d7a0bda1af2882f5a6698de5776b7697c4901e649
+last-reviewed: 2026-12-02
 ---
 # Module 5: Check certificate-based authentication {.unnumbered}
 

@@ -11,8 +11,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/implementation-guide.html
 review-status: approved
-reviewed-sha256: 33d141b761351656e2b69eaf16ac1b7ffe804398edc9fdb9e2caf1a8184d1307
-last-reviewed: 2026-11-28
+reviewed-sha256: 4e113d2ee2a459d5daa29239fa976642bbd141190d7da15aa1da617e72bad016
+last-reviewed: 2026-12-02
 ---
 # Attribute-Driven Migration: An Implementation Guide
 

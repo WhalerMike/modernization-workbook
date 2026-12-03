@@ -8,8 +8,8 @@ research-book: "Books 13, 15"
 series-order: 5
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 9867f2b103c8a6ed132cd68da62a48b89dbd1542f411a97482cec7377f391ed2
-last-reviewed: 2026-11-25
+reviewed-sha256: ad98175cbc1638d92204261c53570477f6fc59a1aa8edda3564b17503b6574e2
+last-reviewed: 2026-12-02
 ---
 # Ticket-to-Machine, Module 5: Drift to a Typed Task {.unnumbered}
 

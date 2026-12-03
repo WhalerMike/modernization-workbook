@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 448c18f8e7cd23b4c71abd348d0a7087f26b94c06a86287f454a48cecc28ca16
-last-reviewed: 2026-11-20
+reviewed-sha256: df6c5b4bce9a7b3549f69425dd7701bb3363d99f1dd5c4002e16974736f75840
+last-reviewed: 2026-12-02
 ---
 # Building Azure Security {.unnumbered}
 

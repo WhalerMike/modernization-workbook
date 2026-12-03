@@ -8,8 +8,8 @@ research-book: "Book 06"
 series-order: 3
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 484b7831332e9d9e21103f554f726189dca08e9126268cd5e8e87e2b085ab659
-last-reviewed: 2026-11-28
+reviewed-sha256: c915de9a6ad3a82b57cbca040e9aa9b68cdb42235caef4c1c30185c1a531093d
+last-reviewed: 2026-12-02
 ---
 # Data Platform, Module 3: Arc and the Engine's Identity {.unnumbered}
 
