@@ -63,7 +63,7 @@ A gap is filled only where readers need it. Where nothing is needed, the note sa
 | [Endpoints](endpoints.md#gaps) | Labs | Not needed, because those modules carry the labs. |
 | [Platform Host](platform-host.md#gaps) | Project plan | Not needed, because the build is task P0.2 in the Program master schedule plan, and Book 00, Chapter 08 breaks it into milestones M-001 to M-007 with owners and gate criteria. |
 | [Platform Host](platform-host.md#gaps) | Developer workbook | Not needed, because the build guide and the learning path's labs cover building and checking the host; it has no code base of its own to teach. |
-| [Platform Host](platform-host.md#gaps) | Videos | Needed: a narrated deck for the build guide. |
+| [Platform Host](platform-host.md#gaps) | Videos | Needed: the build guide's narrated video. The deck's sources are in presentations/guide-platform-host, waiting for recording. |
 | [Compliance and Evidence](compliance-evidence.md#gaps) | Guide | Not needed, because every implementation guide carries its own Evidence section, and Book 15's day-two runbook, under Build, is the operating guide. |
 | [Compliance and Evidence](compliance-evidence.md#gaps) | Developer workbook | Not needed, because Book 19's Chapters 03 and 09, under Build, are the validation kit and drift pipeline build. |
 | [Compliance and Evidence](compliance-evidence.md#gaps) | Learning path | Not needed, because the two modules under Learn teach the validation kit and the drift pipeline, and each topic's own path teaches that topic's evidence. |
