@@ -266,7 +266,7 @@ The classes become a small set of sensitivity labels with content markings and e
 
 <!-- labs:end -->
 
-**Supports** AC-16 and MP-3; 32 CFR Part 2002's marking rules. **KSI:** KSI-SVC-ACM. **Evidence:** the design table, `labels.json` from test and production, the manual test record.
+**Supports** AC-16 and MP-3; 32 CFR Part 2002's marking rules. **KSIs:** none pair with these controls ([Requirements and KSIs](#requirements-and-ksis)). **Evidence:** the design table, `labels.json` from test and production, the manual test record.
 
 ## Step 3: Publication and defaults {#step-3-publication-and-defaults}
 
@@ -310,7 +310,7 @@ Labels reach users through label policies, a pilot first, with defaults for docu
 
 <!-- labs:end -->
 
-**Supports** AC-16, MP-3, and AT-2 through the label menu's help link. **KSIs:** KSI-SVC-ACM, KSI-MLA-RVL (the monthly downgrade review). **Evidence:** `label-policies.json`, the labeled sample and its audit export, the exclusion group's membership.
+**Supports** AC-16, MP-3, and AT-2 through the label menu's help link. **KSIs:** none pair with these controls ([Requirements and KSIs](#requirements-and-ksis)). **Evidence:** `label-policies.json`, the labeled sample and its audit export, the exclusion group's membership.
 
 ## Step 4: Container labels {#step-4-container-labels}
 
@@ -353,7 +353,7 @@ Labels applied to teams, Microsoft 365 groups and SharePoint sites set their pri
 
 <!-- labs:end -->
 
-**Supports** AC-3 and AC-21. **KSI:** KSI-MLA-RVL (mismatch events and the monthly unlabeled-site review). **Evidence:** the container label export, the site list with labels, the test record.
+**Supports** AC-3 and AC-21. **KSIs:** none pair with these controls ([Requirements and KSIs](#requirements-and-ksis)). **Evidence:** the container label export, the site list with labels, the test record.
 
 ## Step 5: Rights Management and recovery {#step-5-rights-management-and-recovery}
 
@@ -510,7 +510,7 @@ Each DLP policy starts from a data outcome ("CUI isn't sent outside the agency e
 
 <!-- labs:end -->
 
-**Supports** AC-4, MP-7 (endpoint DLP's removable-media rule), SI-4 and IR-4; CISA BOD 25-01 for the DLP settings the SCuBA baselines assess. **KSIs:** KSI-SVC-SIN, KSI-SVC-RUD (spill handling), KSI-MLA-RVL (the override review). **Evidence:** `dlp-policies.json`, `dlp-rules.json`, the synthetic test record per surface, the exception register.
+**Supports** AC-4, MP-7 (endpoint DLP's removable-media rule), SI-4 and IR-4; CISA BOD 25-01 for the DLP settings the SCuBA baselines assess. **KSI:** KSI-MLA-RVL (the override review). **Evidence:** `dlp-policies.json`, `dlp-rules.json`, the synthetic test record per surface, the exception register.
 
 ## Step 9: Auto-labeling and sensitive information types {#step-9-auto-labeling-and-sensitive-information-types}
 
@@ -551,7 +551,7 @@ What users didn't label is found by sensitive information types, custom types ke
 
 <!-- labs:end -->
 
-**Supports** AC-16 and CM-12; OMB M-22-09's action to automate data categorization. **KSI:** KSI-SVC-ACM (rule packages and policies as code). **Evidence:** `autolabel-policies.json`, `autolabel-rules.json`, the custom type rule packages, the simulation precision record.
+**Supports** AC-16 and CM-12; OMB M-22-09's action to automate data categorization. **KSIs:** none pair with these controls ([Requirements and KSIs](#requirements-and-ksis)). **Evidence:** `autolabel-policies.json`, `autolabel-rules.json`, the custom type rule packages, the simulation precision record.
 
 ## Step 10: Audit, insider risk and communication compliance {#step-10-audit-insider-risk-and-communication-compliance}
 
@@ -609,7 +609,7 @@ Audit is the floor: on, retained and routed to the log platform. Insider Risk Ma
 
 <!-- labs:end -->
 
-**Supports** AU-2, AU-12, AU-6, AU-11, SI-4, AC-5 and PM-12; OMB M-26-14's logging requirements and M-22-09's audit of access to data; CISA BOD 25-01 for the audit settings the SCuBA baselines assess. **KSIs:** KSI-MLA-LET, KSI-MLA-OSM, KSI-IAM-ELP. **Evidence:** `audit-status.json`, the retention policy export, the synthetic-event search record, the role register and charter.
+**Supports** AU-2, AU-12, AU-6, AU-11, SI-4, AC-5 and PM-12; OMB M-26-14's logging requirements and M-22-09's audit of access to data; CISA BOD 25-01 for the audit settings the SCuBA baselines assess. **KSIs:** KSI-MLA-LET, KSI-MLA-OSM. **Evidence:** `audit-status.json`, the retention policy export, the synthetic-event search record, the role register and charter.
 
 ## Step 11: AI data security {#step-11-ai-data-security}
 
@@ -650,7 +650,7 @@ Microsoft 365 Copilot works in the user's security context and honors labels and
 
 <!-- labs:end -->
 
-**Supports** AC-6, AC-4 and SI-4. **KSIs:** KSI-SVC-SIN, KSI-MLA-LET (AI record types). **Evidence:** the Copilot DLP export, the AI test record, the audit export, the DSPM data risk assessments where available.
+**Supports** AC-6, AC-4 and SI-4. **KSIs:** none pair with these controls ([Requirements and KSIs](#requirements-and-ksis)). **Evidence:** the Copilot DLP export, the AI test record, the audit export, the DSPM data risk assessments where available.
 
 ## Step 12: Operations and evidence {#step-12-operations-and-evidence}
 
@@ -695,7 +695,7 @@ The configuration is exported monthly as a dated baseline, compared with the las
 
 <!-- labs:end -->
 
-**Supports** CM-3, CA-7, IR-4 and AU-6. **KSIs:** KSI-SVC-ACM, KSI-CMT-LMC, KSI-INR-RIR. **Evidence:** the monthly baseline exports, the drift-run results, the metrics history, the exclusion register, the closure-chain entries.
+**Supports** CM-3, CA-7, IR-4 and AU-6. **KSIs:** KSI-CMT-LMC, KSI-INR-RIR. **Evidence:** the monthly baseline exports, the drift-run results, the metrics history, the exclusion register, the closure-chain entries.
 
 ## Synthetic events {#synthetic-events}
 
