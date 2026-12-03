@@ -136,7 +136,7 @@ Evidence outlives the entity. Disposal ends the entity, not its records: retenti
 
 ## The relationship vocabulary {#relationships}
 
-Relationships use the evidence map's model from [Book 18, Chapter 02](../b18-application-modernization/02-triaging-the-portfolio.md#recording-dependencies-as-an-evidence-map): each one is typed, directed, sourced and dated, and records whether it was observed, documented, planned or historical. The schema behind it, [`data/schemas/evidence-map.schema.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/schemas/evidence-map.schema.json), defines seven kinds today. The entity model adds six, which the schema will gain in a later change *(design guidance)*:
+Relationships use the evidence map's model from [Book 18, Chapter 02](../b18-application-modernization/02-triaging-the-portfolio.md#recording-dependencies-as-an-evidence-map): each one is typed, directed, sourced and dated, and records whether it was observed, documented, planned or historical. The schema behind it, [`data/schemas/evidence-map.schema.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/schemas/evidence-map.schema.json), defines the seven kinds Book 18 started with and the six the entity model adds, and its check limits which entity types each kind may join *(design guidance)*:
 
 | Kind | From → to | Status |
 |---|---|---|
@@ -146,13 +146,13 @@ Relationships use the evidence map's model from [Book 18, Chapter 02](../b18-app
 | governs | Governance document or rule → any entity | In the schema |
 | replaces | New entity → the entity it supersedes | In the schema |
 | contains | Data store → data element | In the schema |
-| contains | Service → its parts | Proposed |
-| runs_on | Workload or application → device or cloud resource | Proposed |
-| resolves_to | DNS name → address or resource | Proposed |
-| authenticates_with | Any entity → identity or trust object | Proposed |
-| depends_on | Service → any entity it can't run without | Proposed |
-| monitored_by | Any entity → telemetry source or detection rule | Proposed |
-| evidenced_by | Any entity or relationship → evidence record | Proposed |
+| contains | Service → its parts | In the schema |
+| runs_on | Workload or application → device or cloud resource | In the schema |
+| resolves_to | DNS name → address or resource | In the schema |
+| authenticates_with | Any entity → identity or trust object | In the schema |
+| depends_on | Service → any entity it can't run without | In the schema |
+| monitored_by | Any entity → telemetry source or detection rule | In the schema |
+| evidenced_by | Any entity or relationship → evidence record | In the schema |
 
 : Relationship kinds {.striped .hover}
 
@@ -160,7 +160,7 @@ Ownership isn't a relationship here: owner is an attribute of every entity, as i
 
 ## A business service as composed entities {#service-composition}
 
-A business service is a governed bundle: people, applications, data, devices, network paths, trust objects and suppliers, joined by relationships, each with its own authority. The example is illustrative *(design guidance)*.
+A business service is a governed bundle: people, applications, data, devices, network paths, trust objects and suppliers, joined by relationships, each with its own authority. The example is illustrative, and the same service is a sample evidence map, [`examples/evidence-maps/sample-service.yml`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/evidence-maps/sample-service.yml) *(design guidance)*.
 
 **A public-facing case service.** The service record names its owner and purpose. It **contains** a web application and a case-management application. The web application **runs_on** a cloud workload, **resolves_to** through a public DNS name, and **authenticates_with** a TLS certificate from the certificate lifecycle platform. The case-management application **reads** and **writes** a database on an Arc-enabled SQL Server, **authenticates_with** a managed identity, and **calls** a supplier's address-validation API. Caseworkers, from the HR system of record, reach it through Conditional Access; its administrators reach the database server through the privileged access manager. Every component is **monitored_by** a telemetry source, and the service's authorization package is **evidenced_by** the evidence records for each.
 
@@ -179,7 +179,6 @@ The model supports these requirements; it doesn't by itself satisfy any of them.
 
 - **One master inventory.** The model doesn't replace the HR system, the naming plane, the CMDB, the PKI, the identity platform, the privileged access manager, the cloud inventories or the data catalog. It records how each contributes authoritative identity.
 - **Communications services.** Telephony, SIP trunks, contact-center platforms, interactive voice response and call recording are entities like any other, but no book yet gives their patterns. They would need their own chapter or guide.
-- **The schema change.** The six proposed relationship kinds and the new entity types reach `data/schemas/evidence-map.schema.json`, its check and its sample maps in a later change.
 
 ## Status and review
 

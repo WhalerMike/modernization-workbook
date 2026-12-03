@@ -16,9 +16,9 @@ derived from it.
 
 Errors (exit 1): the schema; duplicate or dangling ids; a link with no
 evidence that isn't marked assumed and tied to an open question; a date later
-than the map's as_of; a basis that contradicts the status; a governs or
-contains link between the wrong kinds of entity; and, with --check, a summary
-that doesn't match its map. Warnings (reported, exit 0): a current link not
+than the map's as_of; a basis that contradicts the status; a link whose kind
+can't join those two types of entity (KIND_ENDS, from Book 18 Chapter 02 and
+Book 13 Appendix C); and, with --check, a summary that doesn't match its map. Warnings (reported, exit 0): a current link not
 observed within stale_after_days or never observed; an agreement term that has
 lapsed; an answered question still propping up an assumed link. With
 --as-of DATE (the weekly run uses today), staleness and terms are judged at
@@ -46,6 +46,44 @@ SUMMARY_SUFFIX = ".summary.md"
 DEPENDENCY_KINDS = ("reads", "writes", "feeds", "calls")
 CONFIDENCE_ORDER = ("measured", "attested", "assumed")    # strongest first
 TERM_SOON_DAYS = 180
+
+# Which entity types each relationship kind may join, as (from types, to types);
+# None means any type. contains has two forms: a data store holds data elements
+# (Book 18 Chapter 02), and a service is composed of its parts (Book 13 Appendix C).
+# reads, writes, feeds, calls and replaces are left open, as they always were.
+_RECORDS = ("governance_document", "finding", "evidence_record")
+_PARTS = ("application", "data_store", "data_exchange", "process", "device", "network_object",
+          "cloud_resource", "non_person_identity", "trust_object", "access_control", "automation",
+          "service", "supplier")
+KIND_ENDS: dict[str, list[tuple[tuple[str, ...] | None, tuple[str, ...] | None, str]]] = {
+    "governs": [(("governance_document", "finding"), None,
+                 "only a governance document or a finding governs")],
+    "contains": [(("data_store",), ("data_element",), "a data store contains data elements"),
+                 (("service",), _PARTS, "a service contains its parts")],
+    "runs_on": [(("application", "service", "process", "automation", "data_store"), ("device", "cloud_resource"),
+                 "runs_on runs from a workload (application, service, process, automation or data store) to a device or cloud resource")],
+    "resolves_to": [(("network_object",), ("device", "cloud_resource", "network_object", "service", "application"),
+                     "resolves_to runs from a network object to what it addresses")],
+    "authenticates_with": [(None, ("non_person_identity", "trust_object"),
+                            "authenticates_with ends at a non-person identity or a trust object")],
+    "depends_on": [(("service", "application", "process"), tuple(t for t in _PARTS + ("person", "data_element", "telemetry_source", "rule")),
+                    "depends_on runs from a service, application or process to something it can't run without")],
+    "monitored_by": [(None, ("telemetry_source", "access_control"),
+                      "monitored_by ends at a telemetry source or a detection control")],
+    "evidenced_by": [(None, ("evidence_record", "governance_document"),
+                      "evidenced_by ends at an evidence record or a governance document")],
+}
+
+
+def ends_error(kind: str, src_type: str, dst_type: str) -> str | None:
+    """None if the kind may join these types, else the rule it breaks."""
+    forms = KIND_ENDS.get(kind)
+    if not forms:
+        return None
+    for froms, tos, _ in forms:
+        if (froms is None or src_type in froms) and (tos is None or dst_type in tos):
+            return None
+    return "; or ".join(rule for _, _, rule in forms)
 
 
 class _StringDates(yaml.SafeLoader):
@@ -140,10 +178,9 @@ def check(doc: dict, today: dt.date | None = None) -> tuple[list[str], list[str]
             errors.append(f"relationship {rid}: a historical link is retired, not {r['status']}")
         src, dst = entities.get(r["from"]), entities.get(r["to"])
         if src and dst:
-            if r["kind"] == "governs" and src["type"] not in ("governance_document", "finding"):
-                errors.append(f"relationship {rid}: only a governance document or a finding governs; {r['from']} is a {src['type']}")
-            if r["kind"] == "contains" and (src["type"] != "data_store" or dst["type"] != "data_element"):
-                errors.append(f"relationship {rid}: contains runs from a data store to a data element")
+            rule = ends_error(r["kind"], src["type"], dst["type"])
+            if rule:
+                errors.append(f"relationship {rid}: {r['kind']} can't join a {src['type']} to a {dst['type']}: {rule}")
         if r["status"] == "current" and r["basis"] != "planned":
             open_q = r.get("question") in questions and "answered" not in questions[r["question"]]
             if "observed" not in r:

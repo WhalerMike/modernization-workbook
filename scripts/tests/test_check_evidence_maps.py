@@ -45,6 +45,11 @@ class Sample(unittest.TestCase):
         rep, = em.run([SAMPLE], write=False)
         self.assertEqual(rep.errors, [])
 
+    def test_service_sample_is_clean_and_its_summary_current(self):
+        rep, = em.run([em.MAPS / "sample-service.yml"], write=False)
+        self.assertEqual(rep.errors, [])
+        self.assertEqual(rep.warnings, [])
+
     def test_dates_stay_strings(self):
         self.assertIsInstance(em.load(SAMPLE)["map"]["as_of"], str)
 
@@ -109,6 +114,51 @@ class Rules(unittest.TestCase):
         doc = minimal()
         doc["relationships"][0]["kind"] = "governs"
         self.assertTrue(any("governs" in e for e in errors(doc)))
+
+    def test_contains_keeps_the_data_store_form(self):
+        doc = minimal()
+        doc["entities"].append({"id": "E-FIELD", "type": "data_element", "name": "Field"})
+        doc["relationships"][0].update(kind="contains", to="E-FIELD", **{"from": "E-DB"})
+        self.assertEqual(errors(doc), [])
+        doc["relationships"][0]["from"] = "E-APP"
+        self.assertTrue(any("contains" in e for e in errors(doc)))
+
+    def test_a_service_contains_its_parts(self):
+        doc = minimal()
+        doc["entities"].append({"id": "E-SVC", "type": "service", "name": "Service"})
+        doc["relationships"][0].update(kind="contains", to="E-APP", **{"from": "E-SVC"})
+        self.assertEqual(errors(doc), [])
+        doc["relationships"][0]["to"] = "E-DOC"
+        self.assertTrue(any("a service contains its parts" in e for e in errors(doc)))
+
+    def test_entity_model_kinds_check_their_ends(self):
+        doc = minimal()
+        doc["entities"] += [
+            {"id": "E-HOST", "type": "device", "name": "Host"},
+            {"id": "E-NAME", "type": "network_object", "name": "DNS name"},
+            {"id": "E-CERT", "type": "trust_object", "name": "Certificate"},
+            {"id": "E-SIEM", "type": "telemetry_source", "name": "SIEM"},
+            {"id": "E-EVID", "type": "evidence_record", "name": "Evidence"},
+        ]
+        good = [("runs_on", "E-APP", "E-HOST"), ("resolves_to", "E-NAME", "E-HOST"),
+                ("authenticates_with", "E-APP", "E-CERT"), ("depends_on", "E-APP", "E-HOST"),
+                ("monitored_by", "E-HOST", "E-SIEM"), ("evidenced_by", "E-APP", "E-EVID")]
+        bad = [("runs_on", "E-HOST", "E-APP"), ("resolves_to", "E-APP", "E-HOST"),
+               ("authenticates_with", "E-APP", "E-HOST"), ("depends_on", "E-HOST", "E-APP"),
+               ("monitored_by", "E-HOST", "E-APP"), ("evidenced_by", "E-APP", "E-HOST")]
+        for kind, src, dst in good:
+            d = copy.deepcopy(doc)
+            d["relationships"][0].update(kind=kind, to=dst, **{"from": src})
+            self.assertEqual(errors(d), [], kind)
+        for kind, src, dst in bad:
+            d = copy.deepcopy(doc)
+            d["relationships"][0].update(kind=kind, to=dst, **{"from": src})
+            self.assertTrue(any(f"{kind} can't join" in e for e in errors(d)), kind)
+
+    def test_unknown_entity_type_fails_the_schema(self):
+        doc = minimal()
+        doc["entities"][0]["type"] = "endpoint"
+        self.assertTrue(em.schema_errors(doc))
 
     def test_stale_and_never_observed_are_warnings(self):
         doc = minimal()

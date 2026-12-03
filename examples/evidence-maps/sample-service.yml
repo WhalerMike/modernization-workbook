@@ -1,0 +1,225 @@
+# A fictional evidence map of one business service, composed of entities as
+# Book 13 Appendix C ("The Enterprise Entity Model", "A business service as
+# composed entities") describes. It uses the entity classes and relationship
+# kinds that appendix adds to Book 18 Chapter 02's evidence map. Every
+# system, document and supplier here is invented and agency-neutral, and
+# people appear only as roles.
+#
+# Check it, and regenerate its summary, with:
+#
+#     python scripts/check_evidence_maps.py           # rewrite the summaries
+#     python scripts/check_evidence_maps.py --check   # exit 1 on a rule breach or a stale summary
+#
+# Schema: data/schemas/evidence-map.schema.json
+
+map:
+  id: FMP-EM-SAMPLE-SERVICE
+  title: Sample public-facing case service
+  as_of: "2026-12-02"
+  example: true
+  stale_after_days: 365
+  notes: Illustrative only; not drawn from any agency.
+
+entities:
+  - id: E-CASE-SERVICE
+    type: service
+    name: Public-facing case service
+    description: The business service a member of the public uses to open and follow a case.
+    owner: Service owner, case operations
+  - id: E-WEB-APP
+    type: application
+    name: Case web front end
+    owner: Digital services
+  - id: E-CASE-APP
+    type: application
+    name: Case management application
+    owner: Case operations
+  - id: E-CASE-DB
+    type: data_store
+    name: Case database
+    owner: Case operations
+    master_record: true
+  - id: E-WEB-WORKLOAD
+    type: cloud_resource
+    name: Front-end container app
+    owner: Cloud platform team
+  - id: E-SQL-HOST
+    type: device
+    name: Arc-enabled SQL Server host
+    owner: Data platform team
+  - id: E-PUBLIC-NAME
+    type: network_object
+    name: Public DNS name of the service
+    owner: Naming and addressing team
+  - id: E-TLS-CERT
+    type: trust_object
+    name: Front-end TLS certificate
+    owner: Certificate lifecycle platform team
+  - id: E-CASE-MI
+    type: non_person_identity
+    name: Case application's managed identity
+    owner: Case operations
+  - id: E-CASEWORKERS
+    type: person
+    name: Caseworkers (role)
+    description: The workers who handle cases; their facts come from the HR system of record.
+  - id: E-ADMIN-PATH
+    type: access_control
+    name: Privileged access to the database host through the privileged access manager
+    owner: Privileged access team
+  - id: E-ADDRESS-API
+    type: supplier
+    name: Address-validation API provider
+    description: An outside provider, by role.
+  - id: E-SIEM
+    type: telemetry_source
+    name: Agency SIEM workspace
+    owner: Security operations
+  - id: E-ATO-EVIDENCE
+    type: evidence_record
+    name: Service evidence bundle for the authorization package
+    owner: Information system security officer
+
+relationships:
+  - id: R-SVC-WEB
+    from: E-CASE-SERVICE
+    to: E-WEB-APP
+    kind: contains
+    basis: documented
+    evidence: [{ref: "Service record, components section", revised: "2026-11-15"}]
+    confidence: attested
+    status: current
+    observed: "2026-11-15"
+  - id: R-SVC-CASE
+    from: E-CASE-SERVICE
+    to: E-CASE-APP
+    kind: contains
+    basis: documented
+    evidence: [{ref: "Service record, components section", revised: "2026-11-15"}]
+    confidence: attested
+    status: current
+    observed: "2026-11-15"
+  - id: R-WEB-RUNS
+    from: E-WEB-APP
+    to: E-WEB-WORKLOAD
+    kind: runs_on
+    basis: observed
+    evidence: [{ref: "Cloud inventory export", revised: "2026-11-30"}]
+    observed: "2026-11-30"
+    confidence: measured
+    status: current
+  - id: R-NAME-RESOLVES
+    from: E-PUBLIC-NAME
+    to: E-WEB-WORKLOAD
+    kind: resolves_to
+    basis: observed
+    evidence: [{ref: "DNS zone export", revised: "2026-11-30"}]
+    observed: "2026-11-30"
+    confidence: measured
+    status: current
+  - id: R-WEB-TLS
+    from: E-WEB-APP
+    to: E-TLS-CERT
+    kind: authenticates_with
+    basis: observed
+    evidence: [{ref: "Certificate lifecycle platform inventory", revised: "2026-11-28"}]
+    observed: "2026-11-28"
+    confidence: measured
+    status: current
+  - id: R-WEB-CALLS-CASE
+    from: E-WEB-APP
+    to: E-CASE-APP
+    kind: calls
+    basis: observed
+    evidence: [{ref: "API gateway log extract", revised: "2026-11-29"}]
+    observed: "2026-11-29"
+    confidence: measured
+    status: current
+  - id: R-CASE-READS
+    from: E-CASE-APP
+    to: E-CASE-DB
+    kind: reads
+    basis: observed
+    evidence: [{ref: "Database audit extract", revised: "2026-11-29"}]
+    observed: "2026-11-29"
+    confidence: measured
+    status: current
+  - id: R-CASE-WRITES
+    from: E-CASE-APP
+    to: E-CASE-DB
+    kind: writes
+    basis: observed
+    evidence: [{ref: "Database audit extract", revised: "2026-11-29"}]
+    observed: "2026-11-29"
+    confidence: measured
+    status: current
+  - id: R-DB-RUNS
+    from: E-CASE-DB
+    to: E-SQL-HOST
+    kind: runs_on
+    basis: observed
+    evidence: [{ref: "Arc inventory export", revised: "2026-11-30"}]
+    observed: "2026-11-30"
+    confidence: measured
+    status: current
+  - id: R-CASE-MI
+    from: E-CASE-APP
+    to: E-CASE-MI
+    kind: authenticates_with
+    basis: documented
+    evidence: [{ref: "Application configuration as code", revised: "2026-11-20"}]
+    observed: "2026-11-20"
+    confidence: attested
+    status: current
+  - id: R-CASE-ADDRESS
+    from: E-CASE-SERVICE
+    to: E-ADDRESS-API
+    kind: depends_on
+    basis: documented
+    evidence: []
+    confidence: assumed
+    status: current
+    question: Q-ADDRESS-FALLBACK
+  - id: R-SVC-PEOPLE
+    from: E-CASE-SERVICE
+    to: E-CASEWORKERS
+    kind: depends_on
+    basis: documented
+    evidence: [{ref: "Service record, operating model", revised: "2026-11-15"}]
+    observed: "2026-11-15"
+    confidence: attested
+    status: current
+  - id: R-HOST-ADMIN
+    from: E-CASE-SERVICE
+    to: E-ADMIN-PATH
+    kind: contains
+    basis: documented
+    evidence: [{ref: "Privileged access manager platform export", revised: "2026-11-25"}]
+    observed: "2026-11-25"
+    confidence: attested
+    status: current
+  - id: R-SVC-MONITORED
+    from: E-CASE-SERVICE
+    to: E-SIEM
+    kind: monitored_by
+    basis: observed
+    evidence: [{ref: "Connector health report", revised: "2026-12-01"}]
+    observed: "2026-12-01"
+    confidence: measured
+    status: current
+  - id: R-SVC-EVIDENCED
+    from: E-CASE-SERVICE
+    to: E-ATO-EVIDENCE
+    kind: evidenced_by
+    basis: documented
+    evidence: [{ref: "Authorization package index", revised: "2026-11-30"}]
+    observed: "2026-11-30"
+    confidence: attested
+    status: current
+
+open_questions:
+  - id: Q-ADDRESS-FALLBACK
+    about: [R-CASE-ADDRESS]
+    question: Can cases still be opened if the address-validation API is down, or does the service stop?
+    owner: Service owner, case operations
+    asked: "2026-11-20"
