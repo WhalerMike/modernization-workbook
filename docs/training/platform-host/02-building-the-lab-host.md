@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 00"
 series-order: 2
-review-status: pending
+review-status: approved
+reviewed-sha256: 806282bc33b4ed05c931dbcb3365f925138b77aabec611d2ba5fc79cfe32ec6c
+last-reviewed: 2026-12-03
 ---
 # Module 2: Building the lab host {.unnumbered}
 

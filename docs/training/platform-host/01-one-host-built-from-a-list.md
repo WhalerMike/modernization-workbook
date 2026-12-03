@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 00"
 series-order: 1
-review-status: pending
+review-status: approved
+reviewed-sha256: 783312e35708d98aaa5f5aa7e3e2a19598c285d015d61c1e7fb3672eb9dee6b4
+last-reviewed: 2026-12-03
 ---
 # Module 1: One host, built from a list {.unnumbered}
 

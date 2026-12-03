@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 00"
 series-order: 4
-review-status: pending
+review-status: approved
+reviewed-sha256: d928901534732b175f3511eb8595d725f632452e481c661bcff906da80b192b8
+last-reviewed: 2026-12-03
 ---
 # Module 4: Evidence, backup and the daily run {.unnumbered}
 

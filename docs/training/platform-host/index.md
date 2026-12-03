@@ -16,7 +16,9 @@ listing:
     sort: "series-order asc"
     sort-ui: false
     filter-ui: false
-review-status: pending
+review-status: approved
+reviewed-sha256: 115111917bb028992be5e02d95a472c99efa67a64369414141d8f3d927aaec6f
+last-reviewed: 2026-12-03
 ---
 # Learning path: The Platform Host, Built and Proved {.unnumbered}
 

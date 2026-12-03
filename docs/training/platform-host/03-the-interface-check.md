@@ -6,7 +6,9 @@ research-status: draft
 research-type: training module
 research-book: "Book 00"
 series-order: 3
-review-status: pending
+review-status: approved
+reviewed-sha256: 2fb924ce44eea264b34e96b1eb3efacc355356ba0995cfc85abf00bd3e5f5cd8
+last-reviewed: 2026-12-03
 ---
 # Module 3: The interface check {.unnumbered}
 
