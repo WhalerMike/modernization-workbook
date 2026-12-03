@@ -27,16 +27,35 @@ then optionally the one phase to do. With no phase, run **status** and propose t
    never proposed; a "Needed: …" gap is built as its text says, even where that differs from the
    default shape below (for example, labs that live in the learning path because there is no
    workbook). Close a gap when its phase lands, then run `python scripts/build_topics.py`.
-3. Search `origin/main` for what already covers the topic, by topic and key terms: book
+   **A missing gap doesn't mean a piece is present.** The gaps only record what someone noted,
+   and the topics table counts any video (a book's presentation counts as one). Check each piece
+   on disk, whatever the gaps say. For decks, list `presentations/` on `origin/main` and look for:
+   - the guide's deck series: `guide-<slug>/` or `<guide-slug>-part-<n>/` (a 12-gate guide
+     usually needs two or three parts);
+   - for a workbook (key `<wb>`): the story deck `<wb>-story-*/` and one tour per chapter,
+     `dw-<wb>-<NN>-*/`;
+   - for a learning path: one deck per module, `training-<wb>-module-<n>/`.
+
+   A deck is *sources only* when its folder has `build.js` but no `*_Narrated.vtt` (not
+   recorded yet), and *recorded* when it has both. The path's "Watch first" in
+   `data/training-paths.yml` shows which video stands in for a missing one.
+3. Check that the pages agree with each other. Compare each page's `review-status` with what
+   the guide's pieces table (`## The pieces` or "Code, labs and training") and the path's index
+   say about it. A table that still says *Draft* or *Planned* for a page that is approved or
+   built is stale: report it, and fix it in the next phase's pull request. That edit sends the
+   guide back to the review gate, so say so.
+4. Search `origin/main` for what already covers the topic, by topic and key terms: book
    chapters, `docs/books/guides/`, `docs/project-plans/developer-workbooks/`,
    `docs/training/`, `examples/`, deck sources (`presentations/*/build.js`, `slides.js`,
    `narration.json`). Report what the search found, even when it found nothing.
    - Existing copy → extend or link it, and name it in the plan.
    - Conflicting fact, number, name or recommendation → stop and ask the editor, with links
      to each copy, before writing either version.
-4. Report a table of the pieces (guide, workbook + kit, training path, labs, decks), each
-   present / partial / missing / not needed, with its path or the gap's reason, and propose the
-   next phase. Wait for a yes before writing.
+5. Report a table of the pieces (guide, workbook + kit, training path, labs, decks), each
+   present / partial / missing / not needed, with its path or the gap's reason. Give decks one
+   row per kind (guide series, story, tours, module decks) with its count, and say which are
+   sources only. List any stale page from step 3, and propose the next phase. Wait for a yes
+   before writing.
 
 ## 1. Guide (`guide`)
 
