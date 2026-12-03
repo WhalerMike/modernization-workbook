@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 00"
 review-status: approved
-reviewed-sha256: 46db395d29ee9c90c72e3dc0d8663cc7b1eea162b697011185b227747e36dcf6
-last-reviewed: 2026-11-29
+reviewed-sha256: 6f411ac145ab222bbbc82962ec244df2cac52eda737a94ffb3fc5b36f377a5bb
+last-reviewed: 2026-12-03
 ---
 # The Platform Host: An Implementation Guide
 
@@ -27,7 +27,7 @@ How an agency on Microsoft 365 GCC (Moderate) builds the program's platform host
 ::: {.callout-tip}
 ## Code, labs and training
 **Code:** the kit [`examples/platform-host`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/platform-host) holds the read-only interface check (two collectors and the check, PH-01 to PH-12), the settings files, the release manifest, the evidence records and a script that builds a disposable lab host. The `Platform host lab` workflow builds that lab host on a fresh Windows Server 2025 machine and runs the check against it; every output block in this guide marked *lab output* comes from that run.
-**Labs, a learning path and a narrated deck** for this guide aren't written yet. The [Platform Host topic](../../topics/platform-host.md) lists them as needed.
+**Labs and training:** the learning path [The Platform Host, Built and Proved](../../training/platform-host/index.md) has four modules whose labs run the kit on the lab workflow's snapshots, build a disposable lab host, and validate a test host in your own forest. **A narrated deck** for this guide isn't written yet; the [Platform Host topic](../../topics/platform-host.md) lists it as needed.
 :::
 
 ## How to read this guide {#how-to-read}

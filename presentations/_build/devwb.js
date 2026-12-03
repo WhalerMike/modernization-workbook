@@ -45,6 +45,8 @@ const WORKBOOKS = {
   xdr: { dir: "docs/project-plans/developer-workbooks/defender-xdr", name: "Building Defender XDR", kit: "examples/defender-xdr", approved: true },
   dc: { dir: "docs/project-plans/developer-workbooks/daily-checks", name: "Building the Daily Checks Workbook", kit: "examples/daily-checks-workbook", approved: true },
   ip: { dir: "docs/project-plans/developer-workbooks/information-protection", name: "Building Information Protection", kit: "examples/information-protection", approved: true },
+  // The platform host has no developer workbook (its topic records it as not needed): its guide's deck uses page mode.
+  ph: { dir: "docs/training/platform-host", name: "The Platform Host", kit: "examples/platform-host", approved: true },
 };
 const ICONS = new Set(fs.readdirSync(path.join(__dirname, "icons")).map((f) => f.replace(/\.png$/, "")));
 // "SSN" and "Social Security number" are fine (data/neutrality-terms.txt): the workbook uses Microsoft's built-in
