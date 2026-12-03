@@ -982,6 +982,8 @@ topics:
         - page: docs/books/b13-governance/index.md
         - page: docs/books/b13-governance/07-evidence-over-attestation.md
         - page: docs/books/b13-governance/13-records-evidence-and-retention.md
+        - page: docs/books/b13-governance/appendix-c-enterprise-entity-model.md
+          note: Every class of entity the program governs, the authority for each, and how evidence joins them.
       plan:
         - page: docs/project-plans/continuous-monitoring.md
         - page: docs/project-plans/supply-chain-sbom.md
@@ -1058,6 +1060,8 @@ topics:
           note: How a team shows an application's transactions are reduced before its data is separated.
         - page: docs/about/decision-register.md#wd-082
           note: How application dependencies are recorded for triage.
+        - page: docs/about/decision-register.md#wd-191
+          note: Which system is authoritative for applications and services.
         - page: docs/about/decision-register.md#wd-115
           note: How the workbook treats Section 508 in application modernization.
       build:

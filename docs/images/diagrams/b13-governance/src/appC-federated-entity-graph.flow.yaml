@@ -1,0 +1,35 @@
+# Book 13 Appendix C — the enterprise entity model as a federated graph. Each
+# class of entity has its own authoritative system; the governed record holds
+# the authority map, the identifier crosswalk and the relationship vocabulary;
+# derived copies are reconciled against it, and evidence points back to the
+# source and version. Program design, not an external standard.
+rankdir: LR
+graph: {nodesep: 0.15, ranksep: 0.45}
+nodes:
+  hr: {tone: amber, width: 165, tag: "People", title: "HR system of record", size: 12}
+  ddi: {tone: amber, width: 165, tag: "Devices, network", title: "Naming and addressing plane", size: 12}
+  app: {tone: amber, width: 165, tag: "Applications, services", title: "Owner-declared service record", size: 12}
+  pki: {tone: amber, width: 165, tag: "Trust objects", title: "PKI and secrets platforms", size: 12}
+  idp: {tone: amber, width: 165, tag: "Access, non-person IDs", title: "Identity platform and PAM", size: 12}
+  cloud: {tone: amber, width: 165, tag: "Cloud resources", title: "Infrastructure as code and cloud inventories", size: 12}
+  sup: {tone: amber, width: 165, tag: "External parties", title: "Supplier and contract record", size: 12}
+  rec: {tone: violet, width: 200, tag: "Governed record", title: "Authority map and crosswalk", body: ["Which system owns each fact", "Federated identifiers", "Relationship vocabulary"], size: 12}
+  copies: {tone: blue, width: 175, tag: "Projections", title: "Derived copies", body: ["CMDB, directory, dashboards", "=Reconciled, never corrective"], size: 12}
+  drift: {tone: green, width: 175, tag: "Drift engine", title: "Copy compared with authority", body: ["=A mismatch is a finding with an owner"], size: 12}
+  ev: {tone: green, width: 175, tag: "Evidence", title: "Records keyed to identity plus time", size: 12}
+edges:
+  - [hr, rec, {tone: amber}]
+  - [ddi, rec, {tone: amber}]
+  - [app, rec, {tone: amber}]
+  - [pki, rec, {tone: amber}]
+  - [idp, rec, {tone: amber}]
+  - [cloud, rec, {tone: amber}]
+  - [sup, rec, {tone: amber}]
+  - [rec, copies, {tone: violet}]
+  - [rec, drift, {tone: violet}]
+  - [copies, drift, {label: "compared", style: dashed}]
+  - [drift, ev, {tone: green}]
+  - [ev, rec, {label: "cites source and version", style: dashed}]
+ranks:
+  - [hr, ddi, app, pki, idp, cloud, sup]
+  - [copies, drift, ev]
