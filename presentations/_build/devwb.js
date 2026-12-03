@@ -47,7 +47,9 @@ const WORKBOOKS = {
   ip: { dir: "docs/project-plans/developer-workbooks/information-protection", name: "Building Information Protection", kit: "examples/information-protection", approved: true },
 };
 const ICONS = new Set(fs.readdirSync(path.join(__dirname, "icons")).map((f) => f.replace(/\.png$/, "")));
-const BANNED = /\bUIAO\b|\bSSA\b|Social Security|Mainframe PIN|\bDISA\b|\bSTIGs?\b/i;
+// "SSN" and "Social Security number" are fine (data/neutrality-terms.txt): the workbook uses Microsoft's built-in
+// sensitive information type, U.S. Social Security Number (SSN), as an example. Only the agency's name is banned.
+const BANNED = /\bUIAO\b|\bSSA\b|Social Security Administration|Mainframe PIN|\bDISA\b|\bSTIGs?\b/i;
 // The workbook is Microsoft 365 GCC Moderate with commercial Azure only: no other Microsoft cloud, and no
 // defense cloud or defense policy source, on a slide or in the notes.
 const OUT_OF_SCOPE = /GCC[ -]?High|\bGCCH\b|\bDoD\b|USGovDoD|Azure Government|AzureUSGovernment|\busgov|\bCAC\b|Common Access Card|Department of Defense|\bCMMC\b|\bIL[456]\b|Impact Level [456]|\bOC3\b|Defense Cloud/i;
