@@ -32,7 +32,7 @@ Verdicts: **verified** (the source says it); **carried** (from another workbook 
 | 14 | Evidence outlives the entity; retention per Chapter 13 | Lifecycle | carried | Chapter 13 |
 | 15 | Evidence map: typed, directed, sourced, dated; basis observed/documented/planned/historical | Relationships | verified against `data/schemas/evidence-map.schema.json` | schema |
 | 16 | The schema's seven kinds: reads, writes, feeds, calls, governs, replaces, contains; owner is an entity field | Relationships | verified against the schema | schema |
-| 17 | Six proposed kinds | Relationships | design (schema change planned) | — |
+| 17 | Six added kinds | Relationships | design (in the schema and its check since PR 963) | `data/schemas/evidence-map.schema.json`; `scripts/check_evidence_maps.py` |
 | 18 | Worked example: a public-facing case service | Service composition | design (illustrative) | — |
 | 19 | CM-8, AC-2, SC-17, SA-9 mapped in Appendix A | Requirements | carried | Appendix A |
 | 20 | SP 800-207: all data sources and computing services are resources; per-session access | Requirements | verified (carried from Book 04, Chapter 02, c02-sp800207, read Oct 20, 2026) | apc-sp800207 |
