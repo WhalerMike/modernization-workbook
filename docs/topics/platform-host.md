@@ -83,6 +83,6 @@ What the workbook doesn't have on the platform host, and whether it should. [All
 |---|---|
 | Project plan | Not needed, because the build is task P0.2 in the Program master schedule plan, and Book 00, Chapter 08 breaks it into milestones M-001 to M-007 with owners and gate criteria. |
 | Developer workbook | Not needed, because the build guide and the learning path's labs cover building and checking the host; it has no code base of its own to teach. |
-| Videos | Needed: a narrated deck for the build guide. |
+| Videos | Needed: the build guide's narrated video. The deck's sources are in presentations/guide-platform-host, waiting for recording. |
 
 : Not here {.striped .hover}
