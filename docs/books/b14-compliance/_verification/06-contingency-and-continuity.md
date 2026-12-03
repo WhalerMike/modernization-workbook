@@ -24,6 +24,7 @@ Writer W3. Source: `docs/compliance/Vol_IV_Book_01_Business_Continuity.md` (arch
 | 16 | MTD, RTO, RPO definitions; RTO normally shorter than MTD; RPO not part of MTD | BIA | verified (quoted) | SP 800-34 §3.2 |
 | 17 | POA&M when RTO can't meet an inflexible MTD | BIA | verified | SP 800-34 §3.2 |
 | 18 | MEF-supporting systems must meet MTD of 12 hours or less per FCD-1 | BIA | verified (as SP 800-34 fn. 19 states it; FCD-1 itself not opened) | SP 800-34 §3.2 fn. 19 |
+| 18a | FCD 1 rescinded; its 2024 successor sets MTD per essential function and requires performance within 12 hours of continuity plan activation, sustained 30 days | BIA | verified Dec 3, 2026 (both 2024 FCD PDFs opened, text extracted; added after the authority-status review found FCD 1 rescinded) | Program Management Requirements FCD §1.1; Essential Functions FCD §5.2 p. 12, §6.2 p. 22 |
 | 19 | Work Recovery Time; RTO + WRT < MTD | BIA | restated-as-design (term not in SP 800-34; the guide's equivalent wording quoted) | SP 800-34 §3.2 |
 | 20 | Five-step BIA method, interview questions, transaction-rate analysis, dependency mapping | BIA | restated-as-design | — |
 | 21 | BIA example table | BIA | restated-as-design (illustrative values; "emergency services coordination" example generalized to a contact center) | — |
