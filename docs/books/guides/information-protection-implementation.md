@@ -26,7 +26,7 @@ How an agency builds the information protection that [Book 20](../b20-informatio
 
 ::: {.callout-tip}
 ## Watch, present or train
-**Narrated deck:** planned, not yet built. **Developer workbook:** [*Building Information Protection*](../../project-plans/developer-workbooks/information-protection/index.md) builds the read-only checks behind the gates, in nine chapters, each with a lab on fixtures and a lab in a test tenant. **Training:** the learning path [*Information Protection with Microsoft Purview*](../../training/information-protection/index.md) teaches this guide in five modules, each with a lab on fixtures, a lab in a test tenant and a knowledge check.
+**Narrated deck:** a two-part series, Gates 1 to 6 and Gates 7 to 12, whose sources were built on December 3, 2026; it isn't recorded yet. **Developer workbook:** [*Building Information Protection*](../../project-plans/developer-workbooks/information-protection/index.md) builds the read-only checks behind the gates, in nine chapters, each with a lab on fixtures and a lab in a test tenant. **Training:** the learning path [*Information Protection with Microsoft Purview*](../../training/information-protection/index.md) teaches this guide in five modules, each with a lab on fixtures, a lab in a test tenant and a knowledge check.
 :::
 
 ## How to read this guide
@@ -66,10 +66,10 @@ An implementation guide is finished when it has its deck series, developer workb
 
 | Piece | State |
 |---|---|
-| This guide | Draft, November 24, 2026; awaiting review |
-| Narrated deck and video | Planned |
-| Developer workbook with Lab 1 on fixtures and Lab 2 in a test tenant | Draft, November 24, 2026; awaiting review: [*Building Information Protection*](../../project-plans/developer-workbooks/information-protection/index.md), nine chapters on the kit in `examples/information-protection` (read-only checks of the Purview configuration baseline against the agency's plan), each with Lab 1 on fixtures and Lab 2 in a test tenant, and a runbook for test and production |
-| Training path | Draft, November 24, 2026; awaiting review: [Information Protection with Microsoft Purview](../../training/information-protection/index.md), five modules |
+| This guide | Approved, December 2, 2026 |
+| Narrated deck and video | Sources built, December 3, 2026, as a two-part series (Gates 1 to 6; Gates 7 to 12); not recorded yet |
+| Developer workbook with Lab 1 on fixtures and Lab 2 in a test tenant | Approved, November 25, 2026: [*Building Information Protection*](../../project-plans/developer-workbooks/information-protection/index.md), nine chapters on the kit in `examples/information-protection` (read-only checks of the Purview configuration baseline against the agency's plan), each with Lab 1 on fixtures and Lab 2 in a test tenant, and a runbook for test and production |
+| Training path | Approved, December 2, 2026: [Information Protection with Microsoft Purview](../../training/information-protection/index.md), five modules |
 
 : The guide's pieces {.striped .hover}
 
