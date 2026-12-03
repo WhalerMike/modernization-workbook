@@ -140,20 +140,21 @@ Describe 'New-FmwLabApp' {
 }
 
 Describe 'Invoke-FmwLabTest' {
+    # Invoke-FmwLabTest runs Pester in its caller's session state, so Invoke-Pester is mocked here, not in the module.
     It 'runs Pester quietly and returns the three counts' {
-        Mock -ModuleName FmwLabTools Invoke-Pester { [pscustomobject]@{ PassedCount = 12; FailedCount = 0; NotRunCount = 31; TotalCount = 43 } }
+        Mock Invoke-Pester { [pscustomobject]@{ PassedCount = 12; FailedCount = 0; NotRunCount = 31; TotalCount = 43 } }
         $r = Invoke-FmwLabTest -Path tests/NpiMatrix.Tests.ps1 -FullNameFilter '*Chapter 03*'
         @($r.PSObject.Properties.Name) | Should -Be @('PassedCount', 'FailedCount', 'NotRunCount')
         $r.PassedCount | Should -Be 12
         $r.NotRunCount | Should -Be 31
-        Should -Invoke -ModuleName FmwLabTools Invoke-Pester -Times 1 -Exactly -ParameterFilter {
+        Should -Invoke Invoke-Pester -Times 1 -Exactly -ParameterFilter {
             $Output -eq 'None' -and $PassThru -and ($Path -join ',') -eq 'tests/NpiMatrix.Tests.ps1' -and ($FullNameFilter -join ',') -eq '*Chapter 03*'
         }
     }
     It 'passes no filter when none is given' {
-        Mock -ModuleName FmwLabTools Invoke-Pester { [pscustomobject]@{ PassedCount = 25; FailedCount = 0; NotRunCount = 0 } }
+        Mock Invoke-Pester { [pscustomobject]@{ PassedCount = 25; FailedCount = 0; NotRunCount = 0 } }
         $null = Invoke-FmwLabTest -Path deploy/tests
-        Should -Invoke -ModuleName FmwLabTools Invoke-Pester -Times 1 -Exactly -ParameterFilter { -not $FullNameFilter }
+        Should -Invoke Invoke-Pester -Times 1 -Exactly -ParameterFilter { -not $FullNameFilter }
     }
 }
 

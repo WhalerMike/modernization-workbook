@@ -2,6 +2,4 @@ PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
 PS> Invoke-FmwLabTest -Path tests/AzurePim.Tests.ps1 -FullNameFilter "*Microsoft's examples*"
 PassedCount FailedCount NotRunCount
 ----------- ----------- -----------
-          0           6          32
-
-(exit code 7)
+          6           0          32
