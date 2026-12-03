@@ -3440,7 +3440,7 @@ There are **192** workbook entries: 181 recommended (9 of them not yet run), 0 c
 | **Pages affected** | [Appendix C — The Enterprise Entity Model](../books/b13-governance/appendix-c-enterprise-entity-model.md), [Chapter 03 — One Authoritative Record: Single Source of Truth and the Six Planes](../books/b13-governance/03-one-authoritative-record.md), [Chapter 07 — The CMDB and Asset Identity](../books/b15-day2-operations/07-the-cmdb-and-asset-identity.md), [Chapter 02 — Triaging the Portfolio](../books/b18-application-modernization/02-triaging-the-portfolio.md) |
 | **Date** | 2026-12-02 |
 | **Status** | recommended |
-| **Defined in** | — |
+| **Defined in** | [#964](https://github.com/WhalerMike/modernization-workbook/pull/964) |
 | **Note** | Basis: workbook owner decision, December 2, 2026. A proposed Enterprise Entity and Identity Model made the CMDB and service catalog the authority for applications and services, which conflicted with *Compliance Automation and Day-2 Operations*, Chapter 07. He was shown the conflict with the recommendation to keep *Compliance Automation and Day-2 Operations*'s position and record it as a decision, and answered "Approve all five". |
 
 [Agree, disagree or send evidence on WD-191](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-191%3A+)
@@ -3458,7 +3458,7 @@ There are **192** workbook entries: 181 recommended (9 of them not yet run), 0 c
 | **Pages affected** | [Appendix C — The Enterprise Entity Model](../books/b13-governance/appendix-c-enterprise-entity-model.md), [Glossary](../reference/glossary.md) |
 | **Date** | 2026-12-02 |
 | **Status** | recommended |
-| **Defined in** | — |
+| **Defined in** | [#964](https://github.com/WhalerMike/modernization-workbook/pull/964) |
 | **Note** | Basis: workbook owner decision, December 2, 2026. He was shown the recommendation to use "governed entity" and keep "endpoint" narrow, and answered "Approve all five". |
 
 [Agree, disagree or send evidence on WD-192](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-192%3A+)

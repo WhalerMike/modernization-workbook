@@ -2666,7 +2666,7 @@
   sources:
   - {title: 'NIST SP 800-128, Guide for Security-Focused Configuration Management of Information Systems', url: 'https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf'}
   pages: [docs/books/b13-governance/appendix-c-enterprise-entity-model.md, docs/books/b13-governance/03-one-authoritative-record.md, docs/books/b15-day2-operations/07-the-cmdb-and-asset-identity.md, docs/books/b18-application-modernization/02-triaging-the-portfolio.md]
-  prs: []
+  prs: [964]
   status: recommended
   note: "Basis: workbook owner decision, December 2, 2026. A proposed Enterprise Entity and Identity Model made the CMDB and service catalog the authority for applications and services, which conflicted with Book 15, Chapter 07. He was shown the conflict with the recommendation to keep Book 15's position and record it as a decision, and answered \"Approve all five\"."
 
@@ -2679,7 +2679,7 @@
   basis: workbook-design
   sources: []
   pages: [docs/books/b13-governance/appendix-c-enterprise-entity-model.md, docs/reference/glossary.md]
-  prs: []
+  prs: [964]
   status: recommended
   editorial: true
   note: "Basis: workbook owner decision, December 2, 2026. He was shown the recommendation to use \"governed entity\" and keep \"endpoint\" narrow, and answered \"Approve all five\"."
