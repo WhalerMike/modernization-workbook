@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04, 13"
 series-order: 14
 review-status: approved
-reviewed-sha256: 2a143d4c27653aecba2a37cc43d57ddbd15053801403fc34cc7b65d843a2ba69
-last-reviewed: 2026-11-28
+reviewed-sha256: d5acf4bd501977c05a305da16d569adf44f929440c78494493e578de3485859e
+last-reviewed: 2026-12-02
 ---
 # Module 14: Workload identity across AWS GovCloud (US) and OCI {.unnumbered}
 

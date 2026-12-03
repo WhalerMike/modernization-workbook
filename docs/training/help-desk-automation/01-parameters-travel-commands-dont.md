@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 1
 review-status: approved
-reviewed-sha256: 54a3418144184eee4f959459bc8ecfb334c9a9c853158235e93145ba4af384a0
-last-reviewed: 2026-11-28
+reviewed-sha256: 5dbf315813c3e5acee28317448e347fb815211a57a07e569d84964a6e9623b1a
+last-reviewed: 2026-12-02
 ---
 # Module 1: Parameters travel, commands don't {.unnumbered}
 

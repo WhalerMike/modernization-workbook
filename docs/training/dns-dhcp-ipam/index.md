@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 80d38ba506d1ae80d03693df6ccc6ac0a670ddc6d2709ebd26e720a884ab2860
-last-reviewed: 2026-11-25
+reviewed-sha256: 9dd16a22eafa7f96b2970adb3a1ce2e78bde09cebe91147fcbe01739d8385828
+last-reviewed: 2026-12-02
 ---
 # Learning path: DNS, DHCP and IPAM {.unnumbered}
 

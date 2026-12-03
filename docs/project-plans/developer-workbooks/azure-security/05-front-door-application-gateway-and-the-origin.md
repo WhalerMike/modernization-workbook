@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 542310842f69db4878aac5d836346b1a4e340678078daa91a16617a9148630f9
-last-reviewed: 2026-11-28
+reviewed-sha256: a2ace7a543b5dc49ab1b2789150e9d88aa732b092455816cf61dd306e090e0ad
+last-reviewed: 2026-12-02
 ---
 # Chapter 05 — Front Door, Application Gateway and the Origin
 

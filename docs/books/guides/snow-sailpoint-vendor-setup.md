@@ -14,8 +14,8 @@ research-type: implementation guide
 research-book: "Books 13, 15"
 date-modified: 2026-11-28
 review-status: approved
-reviewed-sha256: 5469799398038b309cc0582ec6b470a181e07b40c2c4694fe008cea2ade50d3d
-last-reviewed: 2026-11-28
+reviewed-sha256: 29bb7d044161957518dc42cbd4db1e2e78ebd8392c0893d119b918ae8135043d
+last-reviewed: 2026-12-02
 ---
 # ServiceNow and SailPoint, Click by Click: The Vendor Setup {.unnumbered}
 

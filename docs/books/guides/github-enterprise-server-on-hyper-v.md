@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 10"
 review-status: approved
-reviewed-sha256: 272340e1404452b275c8416070b12c22a5e72b2c6236e56382038ec834320b37
-last-reviewed: 2026-11-28
+reviewed-sha256: 432a800f4afffaffdb8b7589f6d6339e48069aef343dee43af84310fe7de8be8
+last-reviewed: 2026-12-02
 ---
 # GitHub Enterprise Server on Hyper-V: An Implementation Guide
 

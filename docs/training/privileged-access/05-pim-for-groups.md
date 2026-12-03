@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 04"
 series-order: 5
 review-status: approved
-reviewed-sha256: 756f6712d62fab69de7e5f6bddcf79c3006b0c3d2734b267e2081361e3efc410
-last-reviewed: 2026-11-25
+reviewed-sha256: cddfeabc088f77c8965ce064310ed141c4f87dcd6790739ffa1c8dc6f06c5ccf
+last-reviewed: 2026-12-02
 ---
 # Module 5: PIM for Groups and the PRV groups {.unnumbered}
 

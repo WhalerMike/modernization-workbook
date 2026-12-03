@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: a00f18d831bd2e6aaaea427fbfc87540ecc22f6dd9b045c662cfc9a9c39e9d2a
-last-reviewed: 2026-11-26
+reviewed-sha256: 0d6c7f411e05b8c60df48cc019807387c47ebe31420f71bbc33edc46569643ad
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — Ownership and the Orphan Rule
 

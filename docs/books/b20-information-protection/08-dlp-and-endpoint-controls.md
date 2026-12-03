@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 54045faa1f8bb3037a82b12d7757930d223b2248fa962e075529c13c85c85f23
-last-reviewed: 2026-11-22
+reviewed-sha256: 66d76c77ab4ed6c6a2ff0f3d0830d5be1a0393a96307368c98e085200c01f40c
+last-reviewed: 2026-12-02
 ---
 # Chapter 08 — DLP and Endpoint Controls
 

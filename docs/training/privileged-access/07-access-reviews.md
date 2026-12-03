@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 04"
 series-order: 7
 review-status: approved
-reviewed-sha256: ff00ae4d31c11674839689c634c59f568bbcb21a3e6102f620d3e29d1a84a8fb
-last-reviewed: 2026-11-25
+reviewed-sha256: fec74142732661e275e72b7a047248c3fed4633bfc27e05858946d5a28688e7b
+last-reviewed: 2026-12-02
 ---
 # Module 7: Access reviews of privileged roles {.unnumbered}
 

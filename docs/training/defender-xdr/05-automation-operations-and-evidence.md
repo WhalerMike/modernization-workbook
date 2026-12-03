@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 12"
 series-order: 5
 review-status: approved
-reviewed-sha256: 632635e6fc11f97b78f04299afd9abc1cf8a5a9c928a465390c46e4ea1d839d0
-last-reviewed: 2026-11-27
+reviewed-sha256: 39baafb00c00b01f17809d959d5d93fbfc70b3048d6b3a5e2dbe241350818782
+last-reviewed: 2026-12-02
 ---
 # Module 5: Automation, operations and evidence {.unnumbered}
 

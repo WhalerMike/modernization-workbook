@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: d9cedf9e6e8ef4bba9817b167e7b8cbcacf12f352227244f4c1522dc52cb7c6e
-last-reviewed: 2026-11-18
+reviewed-sha256: 89ac0f6b811d6f31ebf86c586dba33c4f07c1e0ac4e80c9613e99caa53c9f031
+last-reviewed: 2026-12-02
 ---
 # Appendix A — Requirements Mapping: Controls, KSIs and Chapters
 

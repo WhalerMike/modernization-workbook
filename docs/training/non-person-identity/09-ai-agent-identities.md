@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 04, 17"
 series-order: 9
 review-status: approved
-reviewed-sha256: e0d33f2028356aedbf074b37c734bdc0b0c034423f76f90085db06cf34146e7d
-last-reviewed: 2026-11-26
+reviewed-sha256: 3dac145e5a7669fa27ce99079ac09e1ddfd859227ef65a6ae73317781b7b1705
+last-reviewed: 2026-12-02
 ---
 # Module 9: Govern AI agent identities {.unnumbered}
 

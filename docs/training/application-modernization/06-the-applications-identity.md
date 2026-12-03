@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 18"
 series-order: 6
 review-status: approved
-reviewed-sha256: 5904449d153abc803d1521c5da17dfba90715f2b838e9a6c95555bc62893856e
-last-reviewed: 2026-11-28
+reviewed-sha256: a2bfad4b4a207aa2b1f7efe1b39e4a4bc32825faacdc968244ab80d38a61a46c
+last-reviewed: 2026-12-02
 ---
 # Module 6: The application's identity {.unnumbered}
 

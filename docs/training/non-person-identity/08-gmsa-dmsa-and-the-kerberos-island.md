@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 8
 review-status: approved
-reviewed-sha256: d69bb017648038421c1ccaedb9d8ad77ff224202c1dbe6d2d322418d750c0d02
-last-reviewed: 2026-11-28
+reviewed-sha256: ee74ca2df36e05554787cc5f2c6da8de7b30a7755cf43f11d5f09886b092102a
+last-reviewed: 2026-12-02
 ---
 # Module 8: Convert Kerberos accounts to gMSAs and dMSAs {.unnumbered}
 

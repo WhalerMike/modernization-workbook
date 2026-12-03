@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 2
 review-status: approved
-reviewed-sha256: 94f388e87133a87015d2d5343d1d37dbc11c71ad955118d95a5e14e4716f1d15
-last-reviewed: 2026-11-27
+reviewed-sha256: 8d7352ef1baeab2ff44e862d93876136d12abf573b4a7857795ebd2bbaf8c67c
+last-reviewed: 2026-12-02
 ---
 # Module 2: The client and Microsoft traffic {.unnumbered}
 

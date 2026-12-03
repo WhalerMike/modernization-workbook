@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 04"
 series-order: 3
 review-status: approved
-reviewed-sha256: 6d45658a2f9f443736aa5315b374d30b9805ce4d94abfaeb4de563029f6c5dd7
-last-reviewed: 2026-11-25
+reviewed-sha256: 954c6e49cfad3f2d69a5417ed8efdbe175c6092f7a9a563de7ef5673adb13abe
+last-reviewed: 2026-12-02
 ---
 # Module 3: Conditional Access for administrators and the activation gate {.unnumbered}
 

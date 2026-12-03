@@ -18,8 +18,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: d0ccf95f4980335d35f544ced3b588347f0b4c9dc730c0bbc186c5e8c92921fb
-last-reviewed: 2026-11-28
+reviewed-sha256: 707b66151b289524f1a84082ae256123268db8d8a0ff30d334bc93b1c1bab216
+last-reviewed: 2026-12-02
 ---
 # Learning path: Building the Attribute-Driven Migration {.unnumbered}
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: b056fb8585660fbdc96405ba8f8f0eecb68c3fb45a9203d6f454506e9055d7bf
-last-reviewed: 2026-11-28
+reviewed-sha256: ca457b635107a9f7f75a1ed444203987bf270a39467a8c1de45f6604929cf679
+last-reviewed: 2026-12-02
 ---
 # Chapter 03 — Arc and the Engine's Identity
 

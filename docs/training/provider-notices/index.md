@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: d7e5a781215fcd50a8a745d9898dcccc24731af62b9bcce34fc57e2ba661f106
-last-reviewed: 2026-11-25
+reviewed-sha256: 4e0ce94000529afd9d3505642e5d9f0f7b94b574cea1e22909e27648ba6f2dec
+last-reviewed: 2026-12-02
 ---
 # Learning path: Provider Notices {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 11"
 series-order: 3
 review-status: approved
-reviewed-sha256: 6e1b47884326e66ead3dbd7892f3a4c110a26f4fc0a71fcc490aa82d8a3e420d
-last-reviewed: 2026-11-25
+reviewed-sha256: 878eba613f556af358779fe3ee619c762ac1662b44003787764c30fccf124867
+last-reviewed: 2026-12-02
 ---
 # Module 3: From results to a closure register {.unnumbered}
 

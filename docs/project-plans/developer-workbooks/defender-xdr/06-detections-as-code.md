@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 9c678b99fb1de4bcf6224b45fae1024fd8f8a055da6c9aac661fb983c024fcdd
-last-reviewed: 2026-11-25
+reviewed-sha256: 36fc6762df7030448c2e4d7af505986504e3214ea113082137b6d7e1a24d6d57
+last-reviewed: 2026-12-02
 ---
 # Chapter 06 — Detections as Code
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 07"
 series-order: 1
 review-status: approved
-reviewed-sha256: ddfdd47f69247f82d9a8169cc3f7e6283cc683fefd7f8de8b1822bc804915237
-last-reviewed: 2026-11-25
+reviewed-sha256: 4e383dde5862dded59f69815009454b1ddfd24d98d151b110f1a5243331d074e
+last-reviewed: 2026-12-02
 ---
 # Module 1: What AD CS holds up: the inventory {.unnumbered}
 

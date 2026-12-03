@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 08"
 series-order: 1
 review-status: approved
-reviewed-sha256: c7dfb9788fdfc4acb284ebc82394489c102419dae4cb925544400225656af578
-last-reviewed: 2026-11-25
+reviewed-sha256: 04248e8db38164b9114f74a8c18fceec9ffcd333a6749a8ec47f13ca7b8fc32a
+last-reviewed: 2026-12-02
 ---
 # Module 1: Read the naming plane {.unnumbered}
 

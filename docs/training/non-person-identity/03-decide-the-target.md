@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 3
 review-status: approved
-reviewed-sha256: 08247f97a8853cfa8c9e40699ca5956a8e0634a68ba104ab0c3fb63d758aed37
-last-reviewed: 2026-11-28
+reviewed-sha256: 2f3d7d92693e9291fb7e1281f57425b99f88c9b5773b9a872d71c0092a8d7ef5
+last-reviewed: 2026-12-02
 ---
 # Module 3: Decide each identity's target {.unnumbered}
 

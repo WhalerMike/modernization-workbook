@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 23ec1d40827241017f95541a6f5ec17ce89c9fc99c5300e556b4872cc57b5647
-last-reviewed: 2026-11-28
+reviewed-sha256: d1753f0e0c8701d5fe6251078d9682c561b05299fe59ce20b810f201362cd46c
+last-reviewed: 2026-12-02
 ---
 # Chapter 03 — The Migration Path Matrix as Code
 

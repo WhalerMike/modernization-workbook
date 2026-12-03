@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 9c0aa0d3ab2bda88ec3caee25d132e5d0f181ec732a489d6abd01284355b2664
-last-reviewed: 2026-11-22
+reviewed-sha256: 6e06c0aa752455cd9f28e27d50186603cb6b9aef51b7d6d30a8ae7ca77869acd
+last-reviewed: 2026-12-02
 ---
 # Chapter 12 — Operations and Evidence
 

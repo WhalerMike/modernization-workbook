@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 07"
 series-order: 5
 review-status: approved
-reviewed-sha256: 1eda9c94a71e0ba6dbe5d0e4e889d1a9832f5f630f7bdbc03bc6c11d38c92e93
-last-reviewed: 2026-11-25
+reviewed-sha256: 519fba90b7b6b3548104c0c164dfb560784fb7ed82a9fae03ebbe7bfb5d885af
+last-reviewed: 2026-12-02
 ---
 # Module 5: Coexistence and migration {.unnumbered}
 

@@ -8,8 +8,8 @@ research-book: "Book 06"
 series-order: 5
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: e795809b865a4e82ab7cca797e965b09b08280a2e3fa3e08f3adb69c75913214
-last-reviewed: 2026-11-27
+reviewed-sha256: 4ed19e0e1d8b655ee439b7f26e6898ad34c08b232144b1d0ce154aa7f68a4b36
+last-reviewed: 2026-12-02
 ---
 # Data Platform, Module 5: NTLM and the SPNs {.unnumbered}
 

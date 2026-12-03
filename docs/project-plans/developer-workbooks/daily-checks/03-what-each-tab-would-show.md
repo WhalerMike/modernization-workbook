@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c56ad968ce9278fdb9c328ef1254634459ea245d94ef7a67dc6c3a62a934bb4f
-last-reviewed: 2026-11-25
+reviewed-sha256: c1c111419d14952917d736785ed93028ee45af39718507d1c115035f850668ea
+last-reviewed: 2026-12-02
 ---
 # Chapter 03 — What Each Tab Would Show
 

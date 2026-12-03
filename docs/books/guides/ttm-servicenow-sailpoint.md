@@ -9,8 +9,8 @@ date-modified: 2026-11-01
 aliases:
   - /docs/research/ttm-servicenow-sailpoint.html
 review-status: approved
-reviewed-sha256: 31ac03e88caa77d54d0a2a12182a93f7087cc6ef0490235ef2eb86cbef7e782b
-last-reviewed: 2026-11-28
+reviewed-sha256: 087c228bd53a458c3317ffdb933a2196c8d8b4d1f1f7d3592f6d1b62aa438040
+last-reviewed: 2026-12-02
 ---
 # Ticket-to-Machine on ServiceNow and SailPoint: An Example Implementation Guide {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 18"
 series-order: 1
 review-status: approved
-reviewed-sha256: 1da781e79e6b08dcfe6052d08f779869e159fa219ef5cc79ca5b618603304a5e
-last-reviewed: 2026-11-25
+reviewed-sha256: 56a57d1eadfdf4614dff426438d28d61419258f1379c5d74fe98034cd73da176
+last-reviewed: 2026-12-02
 ---
 # Module 1: The contract and the schema {.unnumbered}
 

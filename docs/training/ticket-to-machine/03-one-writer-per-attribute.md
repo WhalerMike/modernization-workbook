@@ -8,8 +8,8 @@ research-book: "Books 13, 15"
 series-order: 3
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 23811dc1d7adf9b2c6197b06a53994fe4f95d78609c4598147bdb9a6951dee7e
-last-reviewed: 2026-11-28
+reviewed-sha256: 837cf284f51b5c3d79bafb6ba327cfc27b1d8c27d5ed0d131e130d02b609e8b5
+last-reviewed: 2026-12-02
 ---
 # Ticket-to-Machine, Module 3: One Writer per Attribute {.unnumbered}
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e420345228872d30e5ba117f96a65c07455940142d70342cc2ae85bc9ddc77a7
-last-reviewed: 2026-11-28
+reviewed-sha256: cffaaca347553ea38174e4a52870a73f93c80af6b1912086ec08059375a9f6ee
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — The Authentication Audit
 

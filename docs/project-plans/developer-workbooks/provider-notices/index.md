@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 2a33390b3cb095b7282bd19dff65418ed9f59deec9b5fa6823e752ba898467c6
-last-reviewed: 2026-11-18
+reviewed-sha256: f6d04965f2a163e072939a0bff69887a73f9644a9fbacae41505befc02722575
+last-reviewed: 2026-12-02
 ---
 # Building Provider Notices {.unnumbered}
 

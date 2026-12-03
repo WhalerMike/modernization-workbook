@@ -18,8 +18,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: c682ead25fd5dd0df0cb6089713bb0dfa813a052cb8da4a7518c6b6af711481a
-last-reviewed: 2026-11-27
+reviewed-sha256: 77d486c514bf5d1127f344441015b710f1639f703e8cf10e028b9e69d16f3e93
+last-reviewed: 2026-12-02
 ---
 # Learning path: Data Platform and SQL Server Identity {.unnumbered}
 

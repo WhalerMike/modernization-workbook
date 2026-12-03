@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 6
 review-status: approved
-reviewed-sha256: ba1b6bf0538d580bdcd4aa0c4d8a1c68e2c87d1b4944bc734604866805684125
-last-reviewed: 2026-11-26
+reviewed-sha256: a0fe97a9cfb0086128ea7deca4c6c03d9e603a7e61aa7391feea6970f1a7ec1b
+last-reviewed: 2026-12-02
 ---
 # Module 6: Conditional Access for workload identities {.unnumbered}
 

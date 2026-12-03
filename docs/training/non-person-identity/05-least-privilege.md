@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 5
 review-status: approved
-reviewed-sha256: f11975dbd659eb1d77adbd0427b6943ed7875e7f7366cac01102c7949d6021b1
-last-reviewed: 2026-11-26
+reviewed-sha256: c1bc278803cc67d718aa205be878d157db6cadc1a98365f38eea14e5d94b830c
+last-reviewed: 2026-12-02
 ---
 # Module 5: Cut the privilege of service principals {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 07"
 series-order: 2
 review-status: approved
-reviewed-sha256: 32eaefe4f452d10a2b5220ef9e7fe435b5cc13fdbab018351ebd8ebde52a7bb4
-last-reviewed: 2026-11-25
+reviewed-sha256: e80b27d4388b8191bea47446e2a30e48e9395eda8f69baad33456b3a8710b9eb
+last-reviewed: 2026-12-02
 ---
 # Module 2: Hardening what stays {.unnumbered}
 

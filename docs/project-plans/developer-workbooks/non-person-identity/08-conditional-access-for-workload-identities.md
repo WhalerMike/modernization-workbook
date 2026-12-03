@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 4dccf4583d60b6f7e9ee288f8414949df0dd4a717efc9b6ae1e1971a44eebb15
-last-reviewed: 2026-11-27
+reviewed-sha256: 13568850332a5afece81d4edd30886c74b9440e4a1316921335002cbe48af786
+last-reviewed: 2026-12-02
 ---
 # Chapter 08 — Conditional Access for Workload Identities
 

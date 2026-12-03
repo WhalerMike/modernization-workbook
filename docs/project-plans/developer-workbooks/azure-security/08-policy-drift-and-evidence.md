@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 6b863587c73c7b608d4efacd30f1f1f4796fea957c0db0ffb8cbce1d98ee2cc4
-last-reviewed: 2026-11-28
+reviewed-sha256: 65011a43fecbfb6c4304b95d5da76180f09d4431fa991ad9bf6d3adc0fad43fc
+last-reviewed: 2026-12-02
 ---
 # Chapter 08 — Policy, Drift and Evidence
 

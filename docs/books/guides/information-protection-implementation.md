@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 20"
 review-status: approved
-reviewed-sha256: b971eaa78b59737ebabc899e0bb3bad7d4d681f5ffbe55d099a36d1e547a396f
-last-reviewed: 2026-11-25
+reviewed-sha256: 67d065360d43ead0f8c69a934c0222540e2897f16f05fd443b6f89ea4b1dbe57
+last-reviewed: 2026-12-02
 ---
 # Information Protection with Microsoft Purview: An Implementation Guide
 

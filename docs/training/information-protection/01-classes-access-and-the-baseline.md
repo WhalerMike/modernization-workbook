@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 20"
 series-order: 1
 review-status: approved
-reviewed-sha256: 4a8030a0476bb97dcdcd9719709b361991fc69b81bbd7dea1f7ffe4e5970f6ec
-last-reviewed: 2026-11-27
+reviewed-sha256: 3241fe1c3f217e08e3d02b3bab5ce24723f8d25d49ea27e79bf0c3487c98c450
+last-reviewed: 2026-12-02
 ---
 # Module 1: Classes, access and the baseline {.unnumbered}
 

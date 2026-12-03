@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 9ba9726265d63acda5b783835e75a8cd7e91e450a2107102d1256c4b78cdcace
-last-reviewed: 2026-11-28
+reviewed-sha256: 77413475467af7bdf0795e3094e38a527ed6088c7bc0f5e0142479bb02c9fa3b
+last-reviewed: 2026-12-02
 ---
 # Chapter 04 — Attack Surface Reduction: Audit, Warn, Block
 

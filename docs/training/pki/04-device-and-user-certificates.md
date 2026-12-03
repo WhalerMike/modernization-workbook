@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 07"
 series-order: 4
 review-status: approved
-reviewed-sha256: 638cc13a2848eb0c1109ec45fdc5dd5bfb7d3ea94c9a01804fd998e999564a2f
-last-reviewed: 2026-11-26
+reviewed-sha256: 3107e569fbb5610042a97d495c65a420ef031e98cf31cb8235b756833fd2d6f8
+last-reviewed: 2026-12-02
 ---
 # Module 4: Device and user certificates {.unnumbered}
 

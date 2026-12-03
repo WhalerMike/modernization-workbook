@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 3
 review-status: approved
-reviewed-sha256: 0d03627c5c026a5fe25d11b9a3af69c3c9d8b283d079d97b392adae6781d0ad5
-last-reviewed: 2026-11-25
+reviewed-sha256: e0ad28c9fc1d80d49f5c4065191db00f0fef4175d487827d5c25e2e289650793
+last-reviewed: 2026-12-02
 ---
 # Module 3: The hunt, hardening and logs off the box {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 07"
 series-order: 3
 review-status: approved
-reviewed-sha256: c31cf58be7539d7d3e0e1c632cb888f8bc3c76030fe16cade62748afc6c732a1
-last-reviewed: 2026-11-25
+reviewed-sha256: f40a722cdb69e6ce33aa198a81e0062529b2bbe911f72329d684c3b2243a7461
+last-reviewed: 2026-12-02
 ---
 # Module 3: The target PKI and who owns it {.unnumbered}
 

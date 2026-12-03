@@ -10,8 +10,8 @@ date-modified: 2026-11-01
 aliases:
   - /docs/research/ms-automation-intune.html
 review-status: approved
-reviewed-sha256: 7f6db57c38629cecd219bd57a83c5cbd442a78f92d882e9bf59fc6550e36ea0d
-last-reviewed: 2026-11-25
+reviewed-sha256: dd9fe5385a4ede3077f3e8a0c56daa00b3375b29ff0d6c31ab0e147c531f8480
+last-reviewed: 2026-12-02
 ---
 # Microsoft Automation, Module 3: Intune through Microsoft Graph {.unnumbered}
 

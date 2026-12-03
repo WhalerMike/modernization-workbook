@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: e195d818bc844950122174a78b2b61b0016042771ec7ba7e2c11c6a05c08b143
-last-reviewed: 2026-11-23
+reviewed-sha256: 37d34914627dff96724d9ac39cd2593bcdb8ba9989c2067702d25e0aee563f52
+last-reviewed: 2026-12-02
 ---
 # Azure Arc Track: Implementation Guide
 

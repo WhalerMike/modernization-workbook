@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04, 17"
 series-order: 2
 review-status: approved
-reviewed-sha256: 907f72215e33b5465e04184fe02003ec25a18bd1cfbb5853f68f3de9f98a4a14
-last-reviewed: 2026-11-26
+reviewed-sha256: 23920c9b4a4bb4c2fb2eccb324fb9ef081f57f058cd43b3c05f0c43e9513d521
+last-reviewed: 2026-12-02
 ---
 # Module 2: Owners, sponsors and the orphan rule {.unnumbered}
 

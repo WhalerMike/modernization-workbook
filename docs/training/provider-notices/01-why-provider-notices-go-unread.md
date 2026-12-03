@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 1
 review-status: approved
-reviewed-sha256: 802c2aa3befbac78c9338e083bfe2ac78a38ffe9d226d053638aa857d08bd4e2
-last-reviewed: 2026-11-25
+reviewed-sha256: ab8af646504a694ad0978a59a51dc4ca6858fedf1b2ed7ec67e228db594a2af9
+last-reviewed: 2026-12-02
 ---
 # Module 1: Why provider notices go unread {.unnumbered}
 

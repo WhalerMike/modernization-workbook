@@ -6,8 +6,8 @@ doc-type: reference
 fmw-eyebrow: "Reference"
 date-modified: 2026-11-09
 review-status: approved
-reviewed-sha256: 6216d6493d729dc96f51feaaed9049f07148b71e75addb0cef628c5717ed5fba
-last-reviewed: 2026-11-28
+reviewed-sha256: 5dd779af4eb4ec194cdf178dd2ac10ba2fd1be8ec8a42c6ee04a32c94dc7f0d0
+last-reviewed: 2026-12-02
 ---
 # Learn Coverage Map {.unnumbered}
 

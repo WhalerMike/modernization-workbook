@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 04e01f3dcb235d8d8924e69a952a178c0b7f194437ac7f2af26a5ee665bb9fcd
-last-reviewed: 2026-11-28
+reviewed-sha256: 02434cda0935045d73f1b074a32554cc3e3c5584789508b5b8896d7d9374f48c
+last-reviewed: 2026-12-02
 ---
 # Chapter 07 — Private Link, DNS and Key Vault
 
