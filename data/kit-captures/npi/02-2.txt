@@ -2,6 +2,4 @@ PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1
 PS> Invoke-FmwLabTest -Path tests/MicrosoftSamples.Tests.ps1 -FullNameFilter '*Chapter 02*'
 PassedCount FailedCount NotRunCount
 ----------- ----------- -----------
-          4           6          20
-
-(exit code 6)
+         10           0          20
