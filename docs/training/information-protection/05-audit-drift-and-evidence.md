@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 20"
 series-order: 5
 review-status: approved
-reviewed-sha256: 9c169d51930f07c9577e8f7c270cb62e7e38192d93e23f22bea737b9134c7ede
-last-reviewed: 2026-11-27
+reviewed-sha256: d31df2175ba62c10ffe97abf7f9d1b361c2d964bdad889baaf35be8f08983a48
+last-reviewed: 2026-12-02
 ---
 # Module 5: Audit, drift and evidence {.unnumbered}
 

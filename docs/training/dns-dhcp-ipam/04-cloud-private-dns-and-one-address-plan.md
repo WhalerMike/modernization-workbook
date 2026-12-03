@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 08, 10"
 series-order: 4
 review-status: approved
-reviewed-sha256: 1970022df06c7260c3dc67f78b2c8a7012a01ea19e366f18389e576fea73b961
-last-reviewed: 2026-11-25
+reviewed-sha256: ce1d399c1e01545c6a4d383ba3c1a935674939f67b34266cc0f27b5b43b139aa
+last-reviewed: 2026-12-02
 ---
 # Module 4: Cloud private DNS and one address plan {.unnumbered}
 

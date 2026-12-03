@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 42fccdb318edf4ce9cc4fff249ce1fdd3f8e0347e6e2d7cf64c3efd63073fbf2
-last-reviewed: 2026-11-25
+reviewed-sha256: bfa05c6eaa4ae1fea9b127114cc1011053098ca7548e75311dbeae8a0e06a035
+last-reviewed: 2026-12-02
 ---
 # Learning path: Global Secure Access as the Identity-Aware Network {.unnumbered}
 

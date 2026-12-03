@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 08"
 series-order: 6
 review-status: approved
-reviewed-sha256: 53fa52f31a05664d2d6c9a145ee247a1c202c4446b678032891c6459499a0692
-last-reviewed: 2026-11-25
+reviewed-sha256: 74f7949db919e4d0f78fba8429d30fb369c1e22f78f4de60711310bc98eb60bc
+last-reviewed: 2026-12-02
 ---
 # Module 6: Operate the control plane with evidence {.unnumbered}
 

@@ -8,8 +8,8 @@ research-book: "Books 13, 15"
 series-order: 0
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 063030789ac2d2a98b8472851aecbd8defb4717f79fde20ca5cac332dbb9c9d9
-last-reviewed: 2026-11-25
+reviewed-sha256: 80b811fae9a634e1d33cb5386dfb8e64fe45cb2d42c2abf5bf74645e87a34988
+last-reviewed: 2026-12-02
 ---
 # Learning path: Ticket-to-Machine on ServiceNow and SailPoint {.unnumbered}
 

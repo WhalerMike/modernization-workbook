@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: af412d8abbef0126e1ba15d8b5f1f6ff8923f83701d9980d9194e27848ecc147
-last-reviewed: 2026-11-27
+reviewed-sha256: e8a773ce2c2f960b4cd8d0c6aebb30f640c4875fceb8d99620e4f63f31403fb3
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — The Workbook Template and Its Validator
 

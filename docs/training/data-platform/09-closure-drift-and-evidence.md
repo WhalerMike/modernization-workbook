@@ -8,8 +8,8 @@ research-book: "Book 06"
 series-order: 9
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: e63adb5530d2ed0b018f5b64333f15c9b4b2929d1faf032c967cf801e6fb922e
-last-reviewed: 2026-11-27
+reviewed-sha256: 38cf66df01525f63e4319db4d33abceb5d810fad4621176a85e3f4c1d8782d9a
+last-reviewed: 2026-12-02
 ---
 # Data Platform, Module 9: Closure, Drift and Evidence {.unnumbered}
 

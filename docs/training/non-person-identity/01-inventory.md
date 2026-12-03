@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 1
 review-status: approved
-reviewed-sha256: 1ac3c3b26b15954475b23609cbaacb4795bc5599fc515cf1035b7037ba65223d
-last-reviewed: 2026-11-28
+reviewed-sha256: fcda200ce70387ea50206f6400f506e492b6e6ce53aea472f2dd25effdce8ef3
+last-reviewed: 2026-12-02
 ---
 # Module 1: Inventory every non-person identity {.unnumbered}
 

@@ -12,8 +12,8 @@ research-status: draft
 research-type: decision guide
 research-book: "Book 09"
 review-status: approved
-reviewed-sha256: c3dcf3bb3f010b0b708f8442fc33aa16c713daec47ff5a99f14a3bda2d735471
-last-reviewed: 2026-11-22
+reviewed-sha256: 87e4b8dfb1a37251120e52e8223ce0b46d9bdaf673cdc355bd674af0484c555e
+last-reviewed: 2026-12-02
 ---
 # Distribution Point Consolidation: A Decision Guide Before You Fund a Refresh
 

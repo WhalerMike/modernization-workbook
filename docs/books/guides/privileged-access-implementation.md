@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 04"
 review-status: approved
-reviewed-sha256: 5593aa25a5b03bf90e7a902ebe8e504ccafa695f67a8d08c2b5a94a8743a5f93
-last-reviewed: 2026-11-23
+reviewed-sha256: 11829dead643bf8c25d1d0c5f4aa58af7945fd928fa2496b3aae77c18ed4ed15
+last-reviewed: 2026-12-02
 ---
 # Privileged Access: An Implementation Guide
 

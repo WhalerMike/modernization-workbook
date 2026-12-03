@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 96b8662f73cd4fa9ae715792bb30220e3b6f5ace22cdf3a419c4fb949fce32bf
-last-reviewed: 2026-11-18
+reviewed-sha256: 7c00c296c346cf9bcfc1adc4ff37335c5ab13abf3ece60ddbd74d047a93b4e26
+last-reviewed: 2026-12-02
 ---
 # Building HR-Driven Identity {.unnumbered}
 

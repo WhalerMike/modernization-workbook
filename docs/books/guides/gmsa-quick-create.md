@@ -9,8 +9,10 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-01
+review-status: approved
+reviewed-sha256: b9fbca0c78bac327a5dbbbb42221ab7e972c8572c5b8e7d3395310084b6fc8f7
+last-reviewed: 2026-12-02
 ---
-
 # Create a gMSA and Its Host Group: The Short Version {.unnumbered}
 
 A group managed service account (gMSA) is a service account whose password Active Directory sets and rotates by itself. Only the computers you name can retrieve that password, and you name them through one group. This page is the short path for a **new** application: one group of hosts, one gMSA, the service running as it, with no certificate or vault entry from CyberArk. Every value on it comes from [the managed service account standard](msa-request-pack.md#msa-standard) and its [table of settings](msa-request-pack.md#msa-standard-settings), which govern; where this page and the standard differ, the standard is right.

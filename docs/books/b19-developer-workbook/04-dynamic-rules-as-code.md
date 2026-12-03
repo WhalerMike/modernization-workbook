@@ -14,8 +14,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/04-dynamic-rules-as-code.html
 review-status: approved
-reviewed-sha256: 74cd790203ee281e49743de7294f403bd895842a698f741b60859df73fd980dc
-last-reviewed: 2026-11-18
+reviewed-sha256: af856f40c4e7b869ff0a22e53f28ee6715cc30d2655cf5dbf4058e1cf00e96a7
+last-reviewed: 2026-12-02
 ---
 # Chapter 04 — Dynamic Rules as Code
 

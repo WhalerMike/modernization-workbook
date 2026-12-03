@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 9f052c9b469b4d8ff7c185f4914053368e046ede1ca5ae18f509f62ede17a9fb
-last-reviewed: 2026-11-28
+reviewed-sha256: ad2bc19133bfd97d8cc2139e8f424a4d7c081155bc28203dddaed5789912c4d8
+last-reviewed: 2026-12-02
 ---
 # Chapter 01 — The Writer Register as Code
 

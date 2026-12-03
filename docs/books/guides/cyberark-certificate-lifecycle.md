@@ -9,8 +9,8 @@ date-modified: 2026-10-23
 aliases:
   - /docs/research/cyberark-certificate-lifecycle.html
 review-status: approved
-reviewed-sha256: e4c2d15d6784c1c4f17230f346554b314498db5a1ca2f1c48595666a19878476
-last-reviewed: 2026-11-18
+reviewed-sha256: 5949a8d8cb7e6657bacdc7d68234dcd69057141d1416a4139f8da2e9bba5526f
+last-reviewed: 2026-12-02
 ---
 # Certificate Lifecycle on CyberArk Certificate Manager {.unnumbered}
 

@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 10
 date-modified: 2026-11-27
 review-status: approved
-reviewed-sha256: d1de297ee3ca357f68146504132aa4318d735ebd7cfe304c2fb8be935f73f6c5
-last-reviewed: 2026-11-28
+reviewed-sha256: a3b73b88a71745098c1854b77a7cc9d362b7cbc370576a8e77418b40d0b24d8d
+last-reviewed: 2026-12-02
 ---
 # Attribute-Driven Migration, Module 10: Prove AD Is Retired {.unnumbered}
 

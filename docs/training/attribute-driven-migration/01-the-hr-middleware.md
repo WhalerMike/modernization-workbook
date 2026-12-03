@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 1
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: 890260eacd5f9e8a0206370a03778fab19393250f1118edef828cdd65d496883
-last-reviewed: 2026-11-28
+reviewed-sha256: 8398674c09562e01cee3e55c0eb274331e4d91cf57239b1e98ebe7709527a32b
+last-reviewed: 2026-12-02
 ---
 # Attribute-Driven Migration, Module 1: Send HR Records through a Middleware that Fails Closed {.unnumbered}
 

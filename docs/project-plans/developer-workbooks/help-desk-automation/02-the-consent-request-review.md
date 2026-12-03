@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 6d97ddb7c7a8b8b5ca1cba0be41e8fde9f323fd2005e33ecc03a95678eff8299
-last-reviewed: 2026-11-28
+reviewed-sha256: f2c1c3557f6387d551af421d0c964e3f207e4526448831207465b8d55d0b20fd
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — The Consent Request Review
 

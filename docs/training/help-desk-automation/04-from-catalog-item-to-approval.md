@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 4
 review-status: approved
-reviewed-sha256: e864e5f2a9bd5481e62b1e4c9176d38c2ea74a7ed55ceedf2da8dba4b4f99aa3
-last-reviewed: 2026-11-28
+reviewed-sha256: cda9350657f7240fef0cc10d0300877f045910c54de95491154ec8427036e747
+last-reviewed: 2026-12-02
 ---
 # Module 4: From catalog item to approval {.unnumbered}
 

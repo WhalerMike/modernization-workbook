@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 68ff85c609099adabb18001bfdf9f5c7db0a487587c815823333a2b547ea3953
-last-reviewed: 2026-11-28
+reviewed-sha256: 74f73f36ea2d1e33e4566b4473e91a42584fd65bcf7f46f37c9b9abf79495f70
+last-reviewed: 2026-12-02
 ---
 # Chapter 01 — Decision, Licensing and GCC Availability
 

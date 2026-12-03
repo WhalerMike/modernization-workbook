@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 12e0fe6aad51961d1cc21cf7b350de8fe4d65397f77dc2749e423f939fa137c2
-last-reviewed: 2026-11-25
+reviewed-sha256: dbe0063211c07113826a18a95907a8a0ef2c83b7bb52b9a75da42fc46c789e19
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — The Baseline Export
 

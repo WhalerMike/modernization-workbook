@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 5
 review-status: approved
-reviewed-sha256: 44c4f63ca51a84dc3d33b91637c518424bf3e7b0fc0c927ed3fef7e407aea1be
-last-reviewed: 2026-11-25
+reviewed-sha256: 648e4a4733ddef042fd8e19fa69a384554fae73ee474d0e77262922837a29073
+last-reviewed: 2026-12-02
 ---
 # Module 5: AWS Health and the support plan {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 13"
 series-order: 13
 review-status: approved
-reviewed-sha256: ef581be6d8c5f60287b1d967cd7b74b7782bb6548a3e7990b581df20b1929df0
-last-reviewed: 2026-11-28
+reviewed-sha256: 1bcf3019b3d570aeabf3dbf301b5e0e26ea3b2170d1089e81bb36a0fd0cdfbba
+last-reviewed: 2026-12-02
 ---
 # Module 13: Run the managed service account standard {.unnumbered}
 

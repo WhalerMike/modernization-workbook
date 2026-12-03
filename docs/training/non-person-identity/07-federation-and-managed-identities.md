@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 7
 review-status: approved
-reviewed-sha256: 1ae6649aeec96b32a6a32c356617bbcfa5dcf9b871d4c465a229a9cc39f7d6fb
-last-reviewed: 2026-11-26
+reviewed-sha256: 88fc20af06c3693f7a4746c6b576a2dbe6cb98498c45082b0ae9ae54da601b30
+last-reviewed: 2026-12-02
 ---
 # Module 7: Convert to managed identities and federation {.unnumbered}
 

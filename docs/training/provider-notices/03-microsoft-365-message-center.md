@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 3
 review-status: approved
-reviewed-sha256: 1e175cd03e704074230d0d2c6e0862dee84840f5efaa7d5ae723eb799401b0d1
-last-reviewed: 2026-11-25
+reviewed-sha256: 2d4dd92e512cc82aaa0da97b81f053a5d68b69e599e47f11a74866a544863363
+last-reviewed: 2026-12-02
 ---
 # Module 3: Microsoft 365 Message center {.unnumbered}
 

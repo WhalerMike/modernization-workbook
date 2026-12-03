@@ -8,8 +8,8 @@ research-book: "Book 06"
 series-order: 6
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 07719e766f03e502405106f5c5ae8112db2f294ddb59cbdbf0fff807e5ff5414
-last-reviewed: 2026-11-27
+reviewed-sha256: 0a5f38ddc1c68fc53b8e328cc872386ce407f14058a98bc5e3b30daef4ba9c24
+last-reviewed: 2026-12-02
 ---
 # Data Platform, Module 6: Groups, Roles and the Perimeter {.unnumbered}
 

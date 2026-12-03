@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 11"
 series-order: 1
 review-status: approved
-reviewed-sha256: d4b04ca587821a49d8c112059853a043977133426c2073b29f80c5637354a85a
-last-reviewed: 2026-11-25
+reviewed-sha256: 0bb2a5df30341b193ffd94ca0f69833090ad9009d956de4511a02b70147b63d4
+last-reviewed: 2026-12-02
 ---
 # Module 1: Evidence, not a verdict {.unnumbered}
 

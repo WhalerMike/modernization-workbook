@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c41b12138098933b751c2c869194ae2b30fd1082b9c7e9426c05b71bdfc59e5c
-last-reviewed: 2026-11-28
+reviewed-sha256: c590e5e2bf9d7a56fedb7e4030141567d3c6992f06250048738e0d9fd47e6e1f
+last-reviewed: 2026-12-02
 ---
 # Chapter 08 — Rings, Metrics and the Evidence Package
 

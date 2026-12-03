@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 665f3e06524739a692f10abf09adc516b7233eaf3a01a3af5b0b8ca4a5d8d3b0
-last-reviewed: 2026-11-25
+reviewed-sha256: f39bb21ba9cba4a953d301dccef451c90263a032696872fe6557c5b57938161d
+last-reviewed: 2026-12-02
 ---
 # Learning path: Azure Security Engineering {.unnumbered}
 

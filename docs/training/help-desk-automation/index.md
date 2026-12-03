@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 9b76171d912eff35128d4e54f28ea5f54591e14eb6e9eba165da0ad6ff752f64
-last-reviewed: 2026-11-28
+reviewed-sha256: 8c6e4c76be2a3fceeed203b4497b71ebd0c3ace82e4e400df8109f7cd525c7b6
+last-reviewed: 2026-12-02
 ---
 # Learning path: Help Desk Automation {.unnumbered}
 

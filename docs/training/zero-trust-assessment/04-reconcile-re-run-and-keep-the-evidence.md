@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 11"
 series-order: 4
 review-status: approved
-reviewed-sha256: c7992200f2f9f371402f60517838bd9ccc25a0b77bfb7ddf416c1b28a2445dcb
-last-reviewed: 2026-11-25
+reviewed-sha256: 67b4d34f468ee0aa34099be819b3a04eb6d10b70863da26013797cea56081b3c
+last-reviewed: 2026-12-02
 ---
 # Module 4: Reconcile, re-run and keep the evidence {.unnumbered}
 

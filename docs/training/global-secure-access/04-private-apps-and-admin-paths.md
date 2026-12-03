@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 4
 review-status: approved
-reviewed-sha256: b81968598d9c5215138314985168ef5c00e8a547ef73cc055249a56f2008a97f
-last-reviewed: 2026-11-27
+reviewed-sha256: 8c268fcff9a75fddd055ce111cdade6d126b330c91d250c1080e21d44f062178
+last-reviewed: 2026-12-02
 ---
 # Module 4: Private applications and administrative paths {.unnumbered}
 

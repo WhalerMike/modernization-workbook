@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: bd88b574b82b1bc0a874efe653ef009d04aa6679cd25102e92ef16ea380197d9
-last-reviewed: 2026-11-27
+reviewed-sha256: 464ab4efb21ab4dc063fc4d55c0e81f0c484f3027b6ea5cbe72dcc4b87b276aa
+last-reviewed: 2026-12-02
 ---
 # Chapter 04 — Microsoft Traffic and Change Plans
 

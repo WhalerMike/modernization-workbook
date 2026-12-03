@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 1
 review-status: approved
-reviewed-sha256: ba114c6f560e0cfe593dfcebc623582d209cebbe6de0a1fc1b6877b867826c39
-last-reviewed: 2026-11-25
+reviewed-sha256: b036d4038cb07f9bdb4fe52012fa16be86f5c28cb8bfa1c6f6b361c8dff6f2ce
+last-reviewed: 2026-12-02
 ---
 # Module 1: The governor before the traffic {.unnumbered}
 

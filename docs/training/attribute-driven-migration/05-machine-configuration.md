@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 5
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: 14ce777985ac7d522316432707bc90c874104c011454e858d95c3ca2e41dfb85
-last-reviewed: 2026-11-28
+reviewed-sha256: a1859da58d5d93edad3399c190c2b2b29a0ab3988d21cd132d4d7e78d90a8c51
+last-reviewed: 2026-12-02
 ---
 # Attribute-Driven Migration, Module 5: Build Machine Configuration Packages {.unnumbered}
 

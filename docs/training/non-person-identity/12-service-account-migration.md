@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 12
 review-status: approved
-reviewed-sha256: 302973e30ae4cb0a6d341301c57631d68a5e5e4ba15c3438fee0ac145faa49eb
-last-reviewed: 2026-11-25
+reviewed-sha256: e0c9fec33966cd20f697c1cc3c159d511d8288a6e85b5525b277d01c1a8f8262
+last-reviewed: 2026-12-02
 ---
 # Module 12: Migrate a service account, from a user account to a gMSA, a dMSA or Microsoft Entra {.unnumbered}
 

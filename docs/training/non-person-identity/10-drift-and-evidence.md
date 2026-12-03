@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04, 17"
 series-order: 10
 review-status: approved
-reviewed-sha256: 27fe40569c7ff8b5f1f6b9a29422ba8d1e5f38324c72a0d260aa6dd76c27ef84
-last-reviewed: 2026-11-28
+reviewed-sha256: bde8a62e3d5f347d183cd07eb82eea477092c3ecd1c62b1c4677c0ebb004f8dc
+last-reviewed: 2026-12-02
 ---
 # Module 10: Find drift and file the evidence {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 04"
 series-order: 6
 review-status: approved
-reviewed-sha256: af26e465f1f8d90906c889b23a120a9e5680e8cccb1126679f0281f4a5776414
-last-reviewed: 2026-11-25
+reviewed-sha256: f4518a3558fecb33b19ccf413d720f7523573ed86100a35b5e1b7fce782b788c
+last-reviewed: 2026-12-02
 ---
 # Module 6: PIM for Azure resources {.unnumbered}
 

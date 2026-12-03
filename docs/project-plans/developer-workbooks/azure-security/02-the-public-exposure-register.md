@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: dd5cf0f9fa9863403ac7db1a3aea6fede81b744d7debaef218b781923b1dbadd
-last-reviewed: 2026-11-28
+reviewed-sha256: 11731726283dece5eaa995c090e8c0a6f41a2a67b6179be1789633d4e9d63fe4
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — The Public Exposure Register
 

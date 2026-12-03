@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3a187491108f215e8f246ad61c824eb978bc0e60a04e8d30b21eacec45f7458b
-last-reviewed: 2026-11-20
+reviewed-sha256: 3869e0111dddaa5d6ab157a428fa19dffc3e2430503021b527abf5c3304f96b5
+last-reviewed: 2026-12-02
 ---
 # Building Global Secure Access {.unnumbered}
 

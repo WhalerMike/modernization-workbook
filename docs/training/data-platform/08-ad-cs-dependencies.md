@@ -8,8 +8,8 @@ research-book: "Book 06"
 series-order: 8
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 4f1f7004b55fadb6b32ba562c3cc4f66e9d15b4d97df995039b02b4f1c9125e8
-last-reviewed: 2026-11-27
+reviewed-sha256: 62d80c2898cf6b795e0ed6894bae065ba63c7835db0870552aafe8b5ca152406
+last-reviewed: 2026-12-02
 ---
 # Data Platform, Module 8: AD CS Dependencies {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 2
 review-status: approved
-reviewed-sha256: d0c287f9e5d6df9673946ed98102d73c478071d89635bb6e7427ad05148e9c08
-last-reviewed: 2026-11-25
+reviewed-sha256: 62c8a984f34a682e4620c8a09028099a60f2ae4422442b8314ad56d8c7886dc8
+last-reviewed: 2026-12-02
 ---
 # Module 2: Azure Service Health and alerts {.unnumbered}
 

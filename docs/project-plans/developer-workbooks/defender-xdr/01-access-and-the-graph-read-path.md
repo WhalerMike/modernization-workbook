@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 46b21aa2c9dd50bba34286d8b4c9095ebfba867b9e50be9600518c7c35367d1a
-last-reviewed: 2026-11-28
+reviewed-sha256: da4864fc39b3d592958e97ef7f989141b0963dcae6e0083658d770afd0076b99
+last-reviewed: 2026-12-02
 ---
 # Chapter 01 — Access and the Graph Read Path
 

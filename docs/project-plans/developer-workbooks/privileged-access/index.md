@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: b6e9b02ffa65eac1ba7e31b259ec026caa4ed07a088356dce0885687fdbb6176
-last-reviewed: 2026-11-18
+reviewed-sha256: ef8641ffed5816dc568b051fe7201ff655a695b2747de19943e97f25cb8235ee
+last-reviewed: 2026-12-02
 ---
 # Building Privileged Access {.unnumbered}
 

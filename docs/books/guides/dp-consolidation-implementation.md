@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 09"
 review-status: approved
-reviewed-sha256: 260343d72e5892ddf85b7f491070f295591da5248412e813f660cf0e1cf92f58
-last-reviewed: 2026-11-22
+reviewed-sha256: 94128e53a6a14056442e01b92f97bf20a49cbb261f138df1ee61385d4f6aac78
+last-reviewed: 2026-12-02
 ---
 # Distribution Point Consolidation: An Implementation Guide
 

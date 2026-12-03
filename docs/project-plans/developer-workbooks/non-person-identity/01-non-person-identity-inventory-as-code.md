@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: f83b9f9dc3083ccb63340d34176f64d32de8131260e7d7d43a5bd05a4cf7f0f1
-last-reviewed: 2026-11-28
+reviewed-sha256: 4be75e8d89db72b2916830493a7a7e293722a6353dde8438da95c5a1804c2d1f
+last-reviewed: 2026-12-02
 ---
 # Chapter 01 — Non-Person Identity Inventory as Code
 

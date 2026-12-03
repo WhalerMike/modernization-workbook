@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 31d0d00857071216c09fae93b1e01e1818cff5272705cfed30736c3c02def4c1
-last-reviewed: 2026-11-25
+reviewed-sha256: 30960b386ff23234514bc8260d20ef8ad0ad2828d78753f1fb1d742501abf20e
+last-reviewed: 2026-12-02
 ---
 # Learning path: Information Protection with Microsoft Purview {.unnumbered}
 

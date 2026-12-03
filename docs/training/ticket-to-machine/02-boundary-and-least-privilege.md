@@ -8,8 +8,8 @@ research-book: "Books 13, 15"
 series-order: 2
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: b8c925551c1c2ad669948bc9c828142941fe3d4b6c3cdb1ebf8e50afe8093bf0
-last-reviewed: 2026-11-25
+reviewed-sha256: a68c7aacabdfff95bddd53f2391de3ebef17d23352c3b49f29a0ed1da60aaff7
+last-reviewed: 2026-12-02
 ---
 # Ticket-to-Machine, Module 2: The Boundary and Least Privilege {.unnumbered}
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 07"
 series-order: 6
 review-status: approved
-reviewed-sha256: f80cec694dc0e15b6c34490ffc75bf8d3b68541ce6e1e537c7a021e434c00de4
-last-reviewed: 2026-11-25
+reviewed-sha256: b6c3c021fb0006ee73799ed45fc13d960fe63fdda87b440283daf8803dc28a39
+last-reviewed: 2026-12-02
 ---
 # Module 6: Lifecycle, monitoring and decommissioning {.unnumbered}
 

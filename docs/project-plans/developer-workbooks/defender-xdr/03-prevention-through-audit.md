@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: cf37d3cba2ad4221a7b946f57236f9cabe9e514004bd2493297d993642221a28
-last-reviewed: 2026-11-28
+reviewed-sha256: b616e013ab68f64d10f109a621f9a0e0c9092a1903c1c0c2ee08064ccccf3abc
+last-reviewed: 2026-12-02
 ---
 # Chapter 03 — Prevention Through Audit
 

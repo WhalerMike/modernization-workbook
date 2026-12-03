@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e06c7bb6db9ef168ab0ca1605012bb690f95a0b5f70703c4416042d3217ac7ef
-last-reviewed: 2026-11-20
+reviewed-sha256: 55809d32694e6b25d882f201131c6ccb4fc1de020572cd6ad274bfe8b9e3a718
+last-reviewed: 2026-12-02
 ---
 # Building the Daily Checks Workbook {.unnumbered}
 

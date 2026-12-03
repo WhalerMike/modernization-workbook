@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 08"
 series-order: 5
 review-status: approved
-reviewed-sha256: 50921849d31d017dbcb55bb23c8749da2ef6d240ba236f892e621c59c64d5bba
-last-reviewed: 2026-11-25
+reviewed-sha256: fdb5d2acb5003d4d473f41ae58fd2f280be0b459e6ffe5cc4d39ae0a067df78f
+last-reviewed: 2026-12-02
 ---
 # Module 5: Move authority zone by zone {.unnumbered}
 

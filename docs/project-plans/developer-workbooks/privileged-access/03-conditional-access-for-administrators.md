@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: cc86805529ae224e52ff15c543997291743cfce324f9dac0084c7e19a16a1adb
-last-reviewed: 2026-11-27
+reviewed-sha256: b94cc046448a6db8a4cc74982fa0a1a230fae32e10a4f9e3e63628dffd3cae99
+last-reviewed: 2026-12-02
 ---
 # Chapter 03 — Conditional Access for Administrators and the Activation Gate
 
