@@ -1,0 +1,113 @@
+---
+name: new-chapter
+description: Build or finish the full implementation loop for one workbook topic in FMW — implementation guide, developer workbook with kit and labs, training path, and deck sources — as phased pull requests. Use when asked to add a guide, workbook, kit, training path or "the next chapter" for a topic, or to fill a topic's gaps.
+argument-hint: <topic-id or book> [guide|workbook|training|decks|status]
+---
+
+# New chapter: the implementation loop
+
+Builds one topic's missing pieces, one phase per pull request. The rules live in
+[CONTRIBUTING.md](../../../CONTRIBUTING.md) and [AGENTS.md](../../../AGENTS.md); this
+skill is the order of work and the files to touch. Don't restate those rules in pages;
+link them.
+
+Arguments: `$ARGUMENTS` — a topic id from `data/topics.yml` (or a book such as `b20`),
+then optionally the one phase to do. With no phase, run **status** and propose the next one.
+
+## 0. Status and search (always first)
+
+1. `git fetch origin` and work in a new worktree from `origin/main`, never the shared checkout:
+   `git worktree add ../mw-<topic>-<phase> -b claude/<topic>-<phase> origin/main`
+2. Read the topic's entry in `data/topics.yml`: its `workbook`, `kit`, sections and
+   `gaps` (each gap reads "Needed: …" or "Not needed, because …"). Close a gap there when
+   its phase lands, then run `python scripts/build_topics.py`.
+3. Search `origin/main` for what already covers the topic, by topic and key terms: book
+   chapters, `docs/books/guides/`, `docs/project-plans/developer-workbooks/`,
+   `docs/training/`, `examples/`, deck sources (`presentations/*/build.js`, `slides.js`,
+   `narration.json`). Report what the search found, even when it found nothing.
+   - Existing copy → extend or link it, and name it in the plan.
+   - Conflicting fact, number, name or recommendation → stop and ask the editor, with links
+     to each copy, before writing either version.
+4. Report a table of the four pieces (guide, workbook + kit, training path, decks), each
+   present / partial / missing with its path, and propose the next phase. Wait for a yes
+   before writing.
+
+## 1. Guide (`guide`)
+
+Model: `docs/books/guides/information-protection-implementation.md`.
+
+- `docs/books/guides/<topic>-implementation.md`: one gate per book chapter it builds on. Each
+  gate: what "done" means; the book procedure (linked, not repeated); a **Validate** step with
+  read-only commands from Microsoft Learn and the passing result; requirements and KSIs it
+  supports; evidence the ISSO keeps. A "pieces" table names any piece still missing as planned.
+- Carry both layers in CONTRIBUTING "What every implementation guide and training module must
+  carry": federal requirements and evidence, and where agencies are (government-cloud
+  availability from Learn's GCC page with the date read, interim path for each gap).
+- How sections follow Book 00 Appendix D. Claim language: *supports*, never *satisfies*.
+- Verification log: `docs/books/guides/_verification/<same name>.md`.
+- `review-status: pending` on the page. Never approve it yourself.
+- Register: `_quarto.yml` sidebar (both places), a Word bundle in `scripts/bundles.yml`,
+  the Books page guide table, `docs/downloads.md`, the topic in `data/topics.yml`; then
+  regenerate with `python scripts/build_topics.py` and `python scripts/newlook/build_context.py`.
+
+## 2. Developer workbook and kit (`workbook`)
+
+Models: `docs/project-plans/developer-workbooks/information-protection/` and
+`examples/information-protection/`.
+
+- **Kit** in `examples/<kit>/`: read-only first; config declaring each call with its cmdlet,
+  shell, role and Learn page; checks against the agency's plan; drift between two exports;
+  hashed, chained evidence records carrying control and KSI ids with a `-Stage` go/no-go;
+  `deploy/` preflight and scheduled run with dry-run modes; templates and Copilot prompts for
+  agency inputs; fictional fixtures (`contoso.example`) from a script; Pester/pytest tests
+  tagged by chapter. PowerShell 7 for Graph/Azure/cloud kits, Windows PowerShell 5.1 for
+  on-premises modules; declare it with `#Requires`.
+- **Workbook**: index plus one chapter per kit area, each with Lab 1 on fixtures (no tenant),
+  Lab 2 in a test tenant with a back-out, verified facts, requirements and KSIs, dangers,
+  a checklist; the last chapter is "Deploying to test and production". Verification log.
+- **Labs are exact commands**: every step a fenced `powershell` or `bash` block run from the
+  folder the lab names; `<placeholders>` listed once at the top; expected output after each;
+  no commands in prose.
+- Run every Lab 1 command as printed: `python scripts/kit_captures.py <key> --images --pages`,
+  then `--check`.
+- Register: `scripts/generate_labs.py` `WORKBOOKS`, `scripts/kit_captures.py`,
+  `scripts/check_changed.py`, `scripts/build_start_kit_zip.py` `KITS` and `BUNDLES`, the kit
+  loops in `.github/workflows/quarto-pages.yml` and `edition.yml`, sidebar, Word bundle,
+  Downloads, `workbook:` and `kit:` on the topic. Regenerate labs and topics.
+
+## 3. Training path (`training`)
+
+Models: `docs/training/information-protection/`, `docs/training/defender-xdr/`.
+
+- Index (with **Get the code**: zip, unzip and unblock commands, a first command and its
+  output) and modules in order. Each module: objectives; units that point to guide gates,
+  book chapters and workbook sections instead of repeating them; Lab 1 linking the workbook's
+  fixture labs; Lab 2 read-only in a test tenant using the guide's Validate commands; a
+  four-question knowledge check, each answer linked to where it is taught; requirements and
+  KSIs. The only new writing is the path, the framing and the questions.
+- Register: Training page, sidebar, `generate_labs.py` (regenerate), Word bundle, Downloads,
+  the guide's pieces table.
+
+## 4. Decks (`decks`)
+
+- One narrated deck series at the guide's gate level; for the workbook, one story deck that
+  follows one case through its chapters plus one tour per chapter. Copy the structure of an
+  existing set (`presentations/*-story-*`, the topic's book decks).
+- Narration names the original source (Microsoft Learn, NIST, OMB, CISA, FedRAMP), never
+  "Book NN"; a book is named by its title. Slide sources link through the Source Register.
+- Run `python presentations/_build/a11y_check.py <deck.pptx> ...` on each changed deck.
+- **Build sources only.** Don't record, export or upload video unless the editor has said
+  recordings are open; list decks waiting for recording instead.
+
+## 5. Every pull request
+
+1. Neutral and public: no agency names, internal identifiers or real tenant values; GCC
+   Moderate with commercial Azure only; AWS as GovCloud; any cloud comparison covers AWS,
+   Azure and Oracle Cloud Infrastructure.
+2. Checks: `python scripts/check_changed.py --dry-run`, then `python scripts/check_changed.py`;
+   plus `python -m unittest discover -s scripts/tests` and the kit's tests
+   (`python scripts/run_example_tests.py <kit>`).
+3. One phase per pull request; stack later phases on earlier ones and say so in the body.
+   The body lists what's new, where it is registered, checks run, GCC gaps found, and the
+   gated pages awaiting the editor's review.
+4. Open the pull request, then `gh pr merge <N> --auto --squash`.
