@@ -883,6 +883,8 @@ topics:
   - id: platform-host
     title: Platform Host
     subject: the platform host
+    learning_path: docs/training/platform-host/index.md
+    labs: platform-host
     kit: platform-host
     summary: >-
       The program's one governed server: Windows Server 2025 running Gitea behind IIS, with a
@@ -922,10 +924,6 @@ topics:
       workbook: >-
         Not needed, because the build guide and the learning path's labs cover building and
         checking the host; it has no code base of its own to teach.
-      path: "Needed: a short learning path whose modules are the labs."
-      labs: >-
-        Needed: labs that build a lab host (Gitea behind IIS, single-host profile) and run the
-        interface check.
       videos: "Needed: a narrated deck for the build guide."
 
   - id: information-protection

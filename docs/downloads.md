@@ -277,6 +277,7 @@ Each learning path downloads as one Word document: its overview and every module
 | [Provider Notices](training/provider-notices/index.md) | [training-provider-notices-bundle.docx](../downloads/training-provider-notices-bundle.docx) |
 | [Help Desk Automation](training/help-desk-automation/index.md) | [training-help-desk-automation-bundle.docx](../downloads/training-help-desk-automation-bundle.docx) |
 | [The SD-WAN Governor and Its Evidence](training/network-sd-wan/index.md) | [training-network-sd-wan-bundle.docx](../downloads/training-network-sd-wan-bundle.docx) |
+| [The Platform Host, Built and Proved](training/platform-host/index.md) | [training-platform-host-bundle.docx](../downloads/training-platform-host-bundle.docx) |
 | [Ticket-to-Machine on ServiceNow and SailPoint](training/ticket-to-machine/index.md) | [training-ticket-to-machine-bundle.docx](../downloads/training-ticket-to-machine-bundle.docx) |
 | [The Zero Trust Assessment as Evidence](training/zero-trust-assessment/index.md) | [training-zero-trust-assessment-bundle.docx](../downloads/training-zero-trust-assessment-bundle.docx) |
 | [Microsoft Automation: Graph, Entra ID, Intune and Azure Arc](training/ms-automation-foundations.md) | [training-microsoft-automation-bundle.docx](../downloads/training-microsoft-automation-bundle.docx) |

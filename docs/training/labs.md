@@ -325,6 +325,19 @@ Every lab opens with the list of every command it runs, in order: follow it top 
 
 : DNS, DHCP and IPAM: labs by module {.striped .hover}
 
+## The Platform Host learning path {#platform-host}
+
+[The learning path](platform-host/index.md) · [its implementation guide](../books/guides/platform-host-implementation.md) · [the code: platform-host-code.zip](../../downloads/platform-host-code.zip)
+
+| Module | Lab 1, no tenant | Lab 2 |
+|---|---|---|
+| [Module 1: One host, built from a list](platform-host/01-one-host-built-from-a-list.md) | [Lab 1](platform-host/01-one-host-built-from-a-list.md#ph-lab-1-m1) | [Lab 2](platform-host/01-one-host-built-from-a-list.md#ph-lab-2-m1) |
+| [Module 2: Building the lab host](platform-host/02-building-the-lab-host.md) | [Lab 1](platform-host/02-building-the-lab-host.md#ph-lab-1-m2) | [Lab 2](platform-host/02-building-the-lab-host.md#ph-lab-2-m2) |
+| [Module 3: The interface check](platform-host/03-the-interface-check.md) | [Lab 1](platform-host/03-the-interface-check.md#ph-lab-1-m3) | [Lab 2](platform-host/03-the-interface-check.md#ph-lab-2-m3) |
+| [Module 4: Evidence, backup and the daily run](platform-host/04-evidence-backup-and-the-daily-run.md) | [Lab 1](platform-host/04-evidence-backup-and-the-daily-run.md#ph-lab-1-m4) | [Lab 2](platform-host/04-evidence-backup-and-the-daily-run.md#ph-lab-2-m4) |
+
+: The platform host: labs by module {.striped .hover}
+
 ## What Lab 2 needs {#lab-2-environments}
 
 Each Lab 2 names its environment and its prerequisites in its first paragraph. Use synthetic data like the kit's fixtures, and never production:
