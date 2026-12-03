@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 2
 review-status: approved
-reviewed-sha256: ec605eeec30f9c3b079a579538fad9424a8d5131a7b111fc3a6790801ab6c8aa
-last-reviewed: 2026-11-25
+reviewed-sha256: 7c8e0180514bdc754379abca248d8bf1d1bd6fc8bf3edc0ec2e290ee80ab8ffc
+last-reviewed: 2026-12-02
 ---
 # Module 2: Gate 0: the ED 26-03 and KEV floor {.unnumbered}
 

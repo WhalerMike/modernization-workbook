@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 8
 review-status: approved
-reviewed-sha256: cd65476b30013107069466974a371069c663938d9931c09fd7f3e789b051959e
-last-reviewed: 2026-11-25
+reviewed-sha256: e2c0100144d39fefd962cb8d1fdf6b4fd397f1d64b704e6ee409f4d7add3ccdb
+last-reviewed: 2026-12-02
 ---
 # Module 8: Digest, evidence and go/no-go {.unnumbered}
 

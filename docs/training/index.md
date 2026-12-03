@@ -43,6 +43,7 @@ listing:
       - "!defender-xdr/**"
       - "!global-secure-access/**"
       - "!network-sd-wan/**"
+      - "!platform-host/**"
       - "!azure-security/**"
       - "!daily-checks-dashboard/**"
       - "!information-protection/**"
@@ -57,8 +58,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: fc6f225633f12900b0305eac21f5f4b2c82fdd6db913e7f3a84c08158b43182a
-last-reviewed: 2026-11-28
+reviewed-sha256: 15380cdc39a557d4e37c1f617b360d28767ebe1778e568deceb26ce7bd89ce1e
+last-reviewed: 2026-12-02
 ---
 # Training {.unnumbered}
 
@@ -76,25 +77,26 @@ Take the paths in this order if you're working through more than one. It is a su
 
 | # | Learning path | Modules | Module videos | Watch first | Why at this point |
 |---|---|---|---|---|---|
-| 1 | [Microsoft Automation](index.md#microsoft-automation-learning-path) | 4 | 4 | [▶ Module 1's deck](../presentations/watch.html?v=Training_MS_Automation_Module_1_Narrated), 14 min | Module 1 is the Graph and Azure foundation the identity paths build on |
-| 2 | [HR-Driven Identity](hr-driven-identity/index.md) | 7 | 7 | [▶ The guide's deck, Part 1](../presentations/watch.html?v=HR_Driven_Identity_Implementation_Part_1_Narrated), 16 min | The HR record decides who exists; every later identity path assumes it |
-| 3 | [Ticket-to-Machine](ticket-to-machine/index.md) | 7 | 7 | [▶ The story deck](../presentations/watch.html?v=TTM_Story_One_Drift_Case_Narrated), 21 min | Turns drift between HR and the directory into typed, approved tasks; Help Desk Automation and Provider Notices reuse it |
-| 4 | [Privileged Access](privileged-access/index.md) | 8 | 8 | [▶ Book 04's presentation](../presentations/watch.html?v=B04_Access_Narrated), 9 min | Emergency access and just-in-time administration, before any path changes the tenant at scale |
-| 5 | [Non-Person Identity](non-person-identity/index.md) | 15 | 15 | [▶ The guide's deck, Part 1](../presentations/watch.html?v=Non_Person_Identity_Implementation_Part_1_Narrated), 17 min | The record HR gives you for people, built for service accounts, workload identities and AI agents |
-| 6 | [Attribute-Driven Migration](attribute-driven-migration/index.md) | 10 | 9 | [▶ The guide's deck, Part 1](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_1_Narrated), 15 min | Moves what the OU tree encoded into attributes; it uses the HR and Microsoft Automation paths |
-| 7 | [PKI and Certificates](pki/index.md) | 7 | 0 | [▶ Book 07's presentation](../presentations/watch.html?v=B07_PKI_Narrated), 13 min | Certificates outlive every migration; certificate-based sign-in and the data platform depend on them |
-| 8 | [Data Platform and SQL Server Identity](data-platform/index.md) | 10 | 10 | [▶ Book 06's presentation](../presentations/watch.html?v=B06_Data_Platform_Narrated), 11 min | Ends SQL Server's dependence on Active Directory, after the identity paths and PKI |
-| 9 | [DNS, DHCP and IPAM](dns-dhcp-ipam/index.md) | 6 | 0 | [▶ Book 08's presentation](../presentations/watch.html?v=B08_DDI_Narrated), 14 min | The naming plane has to leave Active Directory before the domain controllers can |
-| 10 | [Global Secure Access](global-secure-access/index.md) | 6 | 6 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Global_Secure_Access_Narrated), 16 min | The identity-aware network layer, once identities and devices are in Entra |
-| 11 | [SD-WAN Governor](network-sd-wan/index.md) | 4 | 0 | [▶ The guide's deck](../presentations/watch.html?v=Research_Cisco_SDWAN_Narrated), 17 min | Secures the WAN fabric the field offices move onto, beside Global Secure Access |
-| 12 | [Azure Security Engineering](azure-security/index.md) | 5 | 5 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Azure_Security_Narrated), 17 min | Proves the security of the Azure estate the other paths deploy into |
-| 13 | [Defender XDR](defender-xdr/index.md) | 5 | 5 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Defender_XDR_Narrated), 16 min | Detection and response on the clients and servers the earlier paths moved |
-| 14 | [Information Protection](information-protection/index.md) | 5 | 0 | [▶ Book 20's presentation](../presentations/watch.html?v=B20_Information_Protection_Narrated), 16 min | Protects the data itself, once access and devices are governed |
-| 15 | [Zero Trust Assessment](zero-trust-assessment/index.md) | 4 | 4 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Zero_Trust_Assessment_Narrated), 14 min | Measures the tenant as evidence and routes each finding to the path that closes it |
-| 16 | [Provider Notices](provider-notices/index.md) | 9 | 9 | [▶ The story deck](../presentations/watch.html?v=PN_Story_One_Retirement_Notice_Narrated), 16 min | Day-two operations begin; routes each notice to its owner as a Ticket-to-Machine task |
-| 17 | [Daily Checks Dashboard](daily-checks-dashboard/index.md) | 2 | 2 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Daily_Checks_Dashboard_Narrated), 9 min | Puts the operator runbook's daily checks on one workbook |
-| 18 | [Help Desk Automation](help-desk-automation/index.md) | 6 | 0 | [▶ Book 15's presentation](../presentations/watch.html?v=B15_Day2_Operations_Narrated), 12 min | Turns the help desk's riskiest tasks into typed, approved requests; it builds on Ticket-to-Machine |
-| 19 | [Application Modernization](application-modernization/index.md) | 8 | 0 | [▶ Book 18's presentation](../presentations/watch.html?v=B18_Application_Modernization_Narrated), 10 min | Modernizes one application end to end on the platform the earlier paths built |
+| 1 | [Platform Host](platform-host/index.md) | 4 | 0 | [▶ Book 01's presentation](../presentations/watch.html?v=B01_Transformation_Arc_Narrated), 15 min | Phase 0 builds the governed host that holds the authoritative record every later path's plans and evidence are kept in |
+| 2 | [Microsoft Automation](index.md#microsoft-automation-learning-path) | 4 | 4 | [▶ Module 1's deck](../presentations/watch.html?v=Training_MS_Automation_Module_1_Narrated), 14 min | Module 1 is the Graph and Azure foundation the identity paths build on |
+| 3 | [HR-Driven Identity](hr-driven-identity/index.md) | 7 | 7 | [▶ The guide's deck, Part 1](../presentations/watch.html?v=HR_Driven_Identity_Implementation_Part_1_Narrated), 16 min | The HR record decides who exists; every later identity path assumes it |
+| 4 | [Ticket-to-Machine](ticket-to-machine/index.md) | 7 | 7 | [▶ The story deck](../presentations/watch.html?v=TTM_Story_One_Drift_Case_Narrated), 21 min | Turns drift between HR and the directory into typed, approved tasks; Help Desk Automation and Provider Notices reuse it |
+| 5 | [Privileged Access](privileged-access/index.md) | 8 | 8 | [▶ Book 04's presentation](../presentations/watch.html?v=B04_Access_Narrated), 9 min | Emergency access and just-in-time administration, before any path changes the tenant at scale |
+| 6 | [Non-Person Identity](non-person-identity/index.md) | 15 | 15 | [▶ The guide's deck, Part 1](../presentations/watch.html?v=Non_Person_Identity_Implementation_Part_1_Narrated), 17 min | The record HR gives you for people, built for service accounts, workload identities and AI agents |
+| 7 | [Attribute-Driven Migration](attribute-driven-migration/index.md) | 10 | 9 | [▶ The guide's deck, Part 1](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_1_Narrated), 15 min | Moves what the OU tree encoded into attributes; it uses the HR and Microsoft Automation paths |
+| 8 | [PKI and Certificates](pki/index.md) | 7 | 0 | [▶ Book 07's presentation](../presentations/watch.html?v=B07_PKI_Narrated), 13 min | Certificates outlive every migration; certificate-based sign-in and the data platform depend on them |
+| 9 | [Data Platform and SQL Server Identity](data-platform/index.md) | 10 | 10 | [▶ Book 06's presentation](../presentations/watch.html?v=B06_Data_Platform_Narrated), 11 min | Ends SQL Server's dependence on Active Directory, after the identity paths and PKI |
+| 10 | [DNS, DHCP and IPAM](dns-dhcp-ipam/index.md) | 6 | 0 | [▶ Book 08's presentation](../presentations/watch.html?v=B08_DDI_Narrated), 14 min | The naming plane has to leave Active Directory before the domain controllers can |
+| 11 | [Global Secure Access](global-secure-access/index.md) | 6 | 6 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Global_Secure_Access_Narrated), 16 min | The identity-aware network layer, once identities and devices are in Entra |
+| 12 | [SD-WAN Governor](network-sd-wan/index.md) | 4 | 0 | [▶ The guide's deck](../presentations/watch.html?v=Research_Cisco_SDWAN_Narrated), 17 min | Secures the WAN fabric the field offices move onto, beside Global Secure Access |
+| 13 | [Azure Security Engineering](azure-security/index.md) | 5 | 5 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Azure_Security_Narrated), 17 min | Proves the security of the Azure estate the other paths deploy into |
+| 14 | [Defender XDR](defender-xdr/index.md) | 5 | 5 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Defender_XDR_Narrated), 16 min | Detection and response on the clients and servers the earlier paths moved |
+| 15 | [Information Protection](information-protection/index.md) | 5 | 0 | [▶ Book 20's presentation](../presentations/watch.html?v=B20_Information_Protection_Narrated), 16 min | Protects the data itself, once access and devices are governed |
+| 16 | [Zero Trust Assessment](zero-trust-assessment/index.md) | 4 | 4 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Zero_Trust_Assessment_Narrated), 14 min | Measures the tenant as evidence and routes each finding to the path that closes it |
+| 17 | [Provider Notices](provider-notices/index.md) | 9 | 9 | [▶ The story deck](../presentations/watch.html?v=PN_Story_One_Retirement_Notice_Narrated), 16 min | Day-two operations begin; routes each notice to its owner as a Ticket-to-Machine task |
+| 18 | [Daily Checks Dashboard](daily-checks-dashboard/index.md) | 2 | 2 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Daily_Checks_Dashboard_Narrated), 9 min | Puts the operator runbook's daily checks on one workbook |
+| 19 | [Help Desk Automation](help-desk-automation/index.md) | 6 | 0 | [▶ Book 15's presentation](../presentations/watch.html?v=B15_Day2_Operations_Narrated), 12 min | Turns the help desk's riskiest tasks into typed, approved requests; it builds on Ticket-to-Machine |
+| 20 | [Application Modernization](application-modernization/index.md) | 8 | 0 | [▶ Book 18's presentation](../presentations/watch.html?v=B18_Application_Modernization_Narrated), 10 min | Modernizes one application end to end on the platform the earlier paths built |
 
 : The learning paths in the suggested order {.striped .hover}
 
@@ -315,6 +317,12 @@ Six modules on deploying Microsoft Entra Internet Access and Private Access as t
 Four modules on securing an SD-WAN fabric before it carries traffic and keeping the evidence, built from [Book 09](../books/b09-network/index.md) and the [Cisco Catalyst SD-WAN implementation guide](../books/guides/cisco-sdwan-implementation.md): why transport is physics and control is compliance, the four branch egress patterns, and the hosted-or-on-premises decision; Gate 0, the fixed-release floor for Emergency Directive 26-03 and the Known Exploited Vulnerabilities catalog, as a gate a pipeline can stop on; validating every control component, reviewing Manager's audit log and getting logs off the box; and path classes, Microsoft 365's Optimize exception, change rings and the evidence package. Lab 1 replays the Cisco kit's fictional Manager responses with no fabric; Lab 2 runs the kit read-only against a test fabric; each module ends with a knowledge check. The guide names one product as an example, not an endorsement. Microsoft's own security service edge has its own path, above. Start at the [learning path](network-sd-wan/index.md).
 
 **Code:** [cisco-sdwan.zip](../../downloads/cisco-sdwan.zip), or [`examples/cisco-sdwan`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/cisco-sdwan) in the repository. The path's page says [how to unzip it and where](network-sd-wan/index.md#get-the-code).
+
+## Platform Host learning path
+
+Four modules on the program's one governed server, built from [Book 01, Chapter 03](../books/b01-transformation-arc/03-platform-foundation.md), [Book 10, Appendix B](../books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md) and [The Platform Host: An Implementation Guide](../books/guides/platform-host-implementation.md): why one host, one writer and a closed list of interfaces, the access request and the release manifest; building the host's single-host profile, Gitea behind IIS on Windows Server 2025, on a disposable machine; the read-only interface check, PH-01 to PH-12, and what a finding looks like; and hashed, chained evidence, the nightly backup and the daily run. The host has no developer workbook, so the modules are the labs: Lab 1 runs the kit on the lab workflow's own snapshots with no server, or builds a disposable lab host; Lab 2 runs on the lab host or a test host in your own forest; each module ends with a knowledge check. Start at the [learning path](platform-host/index.md).
+
+**Code:** [platform-host-code.zip](../../downloads/platform-host-code.zip), or [`examples/platform-host`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/platform-host) in the repository. The path's page says [how to unzip it and where](platform-host/index.md#get-the-code).
 
 ## Azure Security Engineering learning path
 

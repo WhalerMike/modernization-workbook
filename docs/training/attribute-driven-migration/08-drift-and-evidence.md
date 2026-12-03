@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 8
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: e5c4cf7e8c220dfaf61250b63a5be66587d0bbbfe142407ab83d7f7055c717c2
-last-reviewed: 2026-11-28
+reviewed-sha256: a47e61d7e4e798857ee9fbd37ffa4db257166adc2616e36d7f8d263c8783cd4b
+last-reviewed: 2026-12-02
 ---
 # Attribute-Driven Migration, Module 8: Run the Drift Pipeline and Hand Over the Evidence {.unnumbered}
 

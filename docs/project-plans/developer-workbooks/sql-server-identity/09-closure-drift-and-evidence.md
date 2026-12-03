@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: f80ef3ebe9bbb78a73848048e28d27c02f891dd0ba48d3c1b56776e2026f31ba
-last-reviewed: 2026-11-25
+reviewed-sha256: b67d7f9b5d0831b30d282a3f018ac817c1a946cf678fa8b8f950b7e5b6b31c4b
+last-reviewed: 2026-12-02
 ---
 # Chapter 09 — Closure, Drift and Evidence
 

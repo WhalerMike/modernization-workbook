@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: f9670110795dff592b122b73e8c0c818a25e99dfc438dde734953ae3dcbc2530
-last-reviewed: 2026-11-28
+reviewed-sha256: 00918317893336df90e5957c803ceade2c6f8b305724b733d4aa8ade90bd02af
+last-reviewed: 2026-12-02
 ---
 # Chapter 03 — DDoS Protection
 

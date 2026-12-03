@@ -14,8 +14,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/09-drift-pipelines-and-evidence.html
 review-status: approved
-reviewed-sha256: fbd0a158ded98da965ba5c755f7c1900bec8a37635b67735e0dbd60a5ff3b9bb
-last-reviewed: 2026-11-27
+reviewed-sha256: aca7837bb52a1ad956e1a2268465ec06878b793fb82dd486334400bdcdeaa61f
+last-reviewed: 2026-12-02
 ---
 # Chapter 09 — Drift Pipelines and Evidence to the ISSO
 

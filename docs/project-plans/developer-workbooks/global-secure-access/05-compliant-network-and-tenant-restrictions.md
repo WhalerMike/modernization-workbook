@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 1c8f6f8ad428288724e76f1b6b3398dc16c28df270cbcddf20f691541f0675b2
-last-reviewed: 2026-11-27
+reviewed-sha256: 8d322ad2d158fc372cfc0af1307eee5771a23419278bff53a8a8f09fec99d2ac
+last-reviewed: 2026-12-02
 ---
 # Chapter 05 — The Compliant Network and Tenant Restrictions
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 5
 review-status: approved
-reviewed-sha256: b86e3f7bcf1d81e398ebd673d52bad2f6048b451e9d588fbe4c8c183d2255ce6
-last-reviewed: 2026-11-27
+reviewed-sha256: 803c29f6e74f15545b34ef8770918c5abe8bb5afdb13475297db76675cf39183
+last-reviewed: 2026-12-02
 ---
 # Module 5: Internet Access and TLS inspection {.unnumbered}
 

@@ -1179,6 +1179,11 @@
   "page": "appendix-b-ticket-to-machine-reference.docx",
   "title": "Book 13 — Governance, Drift & Evidence"
  },
+ "docs/books/b13-governance/appendix-c-enterprise-entity-model.md": {
+  "bundle": "b13-governance-bundle.docx",
+  "page": "appendix-c-enterprise-entity-model.docx",
+  "title": "Book 13 — Governance, Drift & Evidence"
+ },
  "docs/books/b13-governance/index.md": {
   "bundle": "b13-governance-bundle.docx",
   "page": "index.docx",
@@ -3185,6 +3190,31 @@
   "bundle": "training-pki-bundle.docx",
   "page": "index.docx",
   "title": "Learning path: PKI and Certificates"
+ },
+ "docs/training/platform-host/01-one-host-built-from-a-list.md": {
+  "bundle": "training-platform-host-bundle.docx",
+  "page": "01-one-host-built-from-a-list.docx",
+  "title": "Learning path: The Platform Host, Built and Proved"
+ },
+ "docs/training/platform-host/02-building-the-lab-host.md": {
+  "bundle": "training-platform-host-bundle.docx",
+  "page": "02-building-the-lab-host.docx",
+  "title": "Learning path: The Platform Host, Built and Proved"
+ },
+ "docs/training/platform-host/03-the-interface-check.md": {
+  "bundle": "training-platform-host-bundle.docx",
+  "page": "03-the-interface-check.docx",
+  "title": "Learning path: The Platform Host, Built and Proved"
+ },
+ "docs/training/platform-host/04-evidence-backup-and-the-daily-run.md": {
+  "bundle": "training-platform-host-bundle.docx",
+  "page": "04-evidence-backup-and-the-daily-run.docx",
+  "title": "Learning path: The Platform Host, Built and Proved"
+ },
+ "docs/training/platform-host/index.md": {
+  "bundle": "training-platform-host-bundle.docx",
+  "page": "index.docx",
+  "title": "Learning path: The Platform Host, Built and Proved"
  },
  "docs/training/privileged-access/01-privileged-inventory.md": {
   "bundle": "training-privileged-access-bundle.docx",

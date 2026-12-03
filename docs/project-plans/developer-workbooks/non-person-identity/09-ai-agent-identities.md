@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 52c175471d07cfeb3d07df170c2f003334f100e2d4e6cd6c48ed8806499e4daf
-last-reviewed: 2026-11-28
+reviewed-sha256: 044b87804164caa4e5c14eac63b644f66783ab67d83fc2d89710c24e05cc07e7
+last-reviewed: 2026-12-02
 ---
 # Chapter 09 — AI Agent Identities
 

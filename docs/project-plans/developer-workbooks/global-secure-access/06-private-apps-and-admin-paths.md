@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: a646cc1f6b49a49ba6c6385bf1bdd054af48e34863628ea88b05f9db9460a5dd
-last-reviewed: 2026-11-27
+reviewed-sha256: 9f9e81f4ced66098ef12f746b1105b8c16f39762061b85117dc6d36cc19c075a
+last-reviewed: 2026-12-02
 ---
 # Chapter 06 — Private Applications and Administrative Paths
 

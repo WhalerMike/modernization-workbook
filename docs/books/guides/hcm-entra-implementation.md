@@ -9,8 +9,8 @@ date-modified: 2026-10-25
 aliases:
   - /docs/research/hcm-entra-implementation.html
 review-status: approved
-reviewed-sha256: e3b687b00b97160d1b64496ded93136b2e4043115aad03328abedd8bcbb024d0
-last-reviewed: 2026-11-28
+reviewed-sha256: f70b79050bed98bb1a666667258175f0be19ada09d6543d83539178f89031fcd
+last-reviewed: 2026-12-02
 ---
 # Building Book 03's HR Pipeline: Oracle Fusion Cloud HCM to Microsoft Entra ID {.unnumbered}
 

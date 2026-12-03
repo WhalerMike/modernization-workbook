@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 2
 review-status: approved
-reviewed-sha256: 2061837cd474036e5e372dc7b487a64bcd5c9d29e43389d89ebac1511abad5b7
-last-reviewed: 2026-11-22
+reviewed-sha256: 219b43b582fb27b6d8f75794095c8ff5a5ea8799cec02f7db98ba95b01cb1aab
+last-reviewed: 2026-12-02
 ---
 # Module 2: Reading it, deploying it and keeping the evidence {.unnumbered}
 

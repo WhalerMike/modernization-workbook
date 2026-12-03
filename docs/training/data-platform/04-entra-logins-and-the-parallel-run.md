@@ -8,8 +8,8 @@ research-book: "Book 06"
 series-order: 4
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: d2afb0d653370245e3f7ae6609fe685525c1e2568bc004457061dcb842e590c5
-last-reviewed: 2026-11-27
+reviewed-sha256: ed515da9fe58cecd8f06a03872cf988bc265d1ba991eb9849976cb6080532599
+last-reviewed: 2026-12-02
 ---
 # Data Platform, Module 4: Entra Logins and the Parallel Run {.unnumbered}
 

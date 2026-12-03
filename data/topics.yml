@@ -883,6 +883,8 @@ topics:
   - id: platform-host
     title: Platform Host
     subject: the platform host
+    learning_path: docs/training/platform-host/index.md
+    labs: platform-host
     kit: platform-host
     summary: >-
       The program's one governed server: Windows Server 2025 running Gitea behind IIS, with a
@@ -922,11 +924,9 @@ topics:
       workbook: >-
         Not needed, because the build guide and the learning path's labs cover building and
         checking the host; it has no code base of its own to teach.
-      path: "Needed: a short learning path whose modules are the labs."
-      labs: >-
-        Needed: labs that build a lab host (Gitea behind IIS, single-host profile) and run the
-        interface check.
-      videos: "Needed: a narrated deck for the build guide."
+      videos: >-
+        Needed: the build guide's narrated video. The deck's sources are in
+        presentations/guide-platform-host, waiting for recording.
 
   - id: information-protection
     title: Information Protection
@@ -982,6 +982,8 @@ topics:
         - page: docs/books/b13-governance/index.md
         - page: docs/books/b13-governance/07-evidence-over-attestation.md
         - page: docs/books/b13-governance/13-records-evidence-and-retention.md
+        - page: docs/books/b13-governance/appendix-c-enterprise-entity-model.md
+          note: Every class of entity the program governs, the authority for each, and how evidence joins them.
       plan:
         - page: docs/project-plans/continuous-monitoring.md
         - page: docs/project-plans/supply-chain-sbom.md
@@ -1058,6 +1060,8 @@ topics:
           note: How a team shows an application's transactions are reduced before its data is separated.
         - page: docs/about/decision-register.md#wd-082
           note: How application dependencies are recorded for triage.
+        - page: docs/about/decision-register.md#wd-191
+          note: Which system is authoritative for applications and services.
         - page: docs/about/decision-register.md#wd-115
           note: How the workbook treats Section 508 in application modernization.
       build:

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 13, 15"
 series-order: 7
 review-status: approved
-reviewed-sha256: 04e8ce9e217cc12e1672225e7e765a94f38596b4e67b7530950a937d58bdb918
-last-reviewed: 2026-11-25
+reviewed-sha256: c709000893958aba403d2e49c76d671ddf9d83290fd2132377dfeac2816141aa
+last-reviewed: 2026-12-02
 ---
 # Module 7: Routing to owners {.unnumbered}
 

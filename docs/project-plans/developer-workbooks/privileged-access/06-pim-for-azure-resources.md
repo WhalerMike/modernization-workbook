@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: ef7e25100e74d76270ed037a53a7a900b4a49399ba323c7fdb47dd5c207fa99d
-last-reviewed: 2026-11-27
+reviewed-sha256: 6c8f60f418de639d813be55e0b313faa9198e655bc1935850d01e5444760c02f
+last-reviewed: 2026-12-02
 ---
 # Chapter 06 — PIM for Azure Resources
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 18"
 series-order: 8
 review-status: approved
-reviewed-sha256: 06c03f10b3b2ed6e5e891b93bf667f67bf232725f9b7cb49cbc992ae58108f08
-last-reviewed: 2026-11-28
+reviewed-sha256: a6d2299666816f2bfc82f55310edc5e988c767cea3eda280b57fca14e80ff115
+last-reviewed: 2026-12-02
 ---
 # Module 8: Shutting down a retired application {.unnumbered}
 

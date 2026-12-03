@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: abe8d003ae3d47257ae79528ff4b222b42abeb7e5268be19ada133f21b3604de
-last-reviewed: 2026-11-29
+reviewed-sha256: e8a9767bd919272922c986ca62bd30a8b9e3f64807dff0cdef0b956059a87193
+last-reviewed: 2026-12-02
 ---
 # Chapter 06 — gMSAs, dMSAs and the Kerberos Island
 

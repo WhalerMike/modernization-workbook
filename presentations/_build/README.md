@@ -77,5 +77,6 @@ Every deck, plain and narrated, is built to pass PowerPoint's Accessibility Chec
 ## Rules for every deck
 
 - Four parts, always in this order and color: **Why** (red), **What** (navy), **Who** (teal), **How** (amber). About nine to thirteen narrated slides, for 15 minutes.
-- Every fact on a slide must come from a footnoted chapter of the book. The notes end with `Workbook: Book NN, Chapter …` and a slide carries a short `Sources:` line; the backup section lists the sources in full.
+- Every fact on a slide must come from a footnoted chapter of the book. The notes end with `Workbook: <book title>, Chapter NN — <chapter title>` (for example, `Workbook: Identity & Directory, Chapter 01 — Why Identity Matters`), naming the book by its title rather than its number, and a slide carries a short `Sources:` line; the backup section lists the sources in full.
+- Spoken narration names the original source of a fact (a Microsoft Learn page, a NIST SP 800-53 control, an OMB memorandum, CISA, FedRAMP), never "Book NN"; a fact with no outside source is "this workbook's guidance" or "the kit's design". When a book must be mentioned, say its title. Slide `Sources:` lines list the original sources too.
 - White backgrounds only. No agency names: decks are agency-agnostic like the rest of the workbook.

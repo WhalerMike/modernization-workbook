@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 6
 review-status: approved
-reviewed-sha256: 57a8577e2b42e65127bc98488881bd8c13563c1336c61478f3cf4c0341503372
-last-reviewed: 2026-11-25
+reviewed-sha256: 4d1ca3794b7cf84a71884aab9dd4c01530699e74db1a43948324c788729b735a
+last-reviewed: 2026-12-02
 ---
 # Module 6: Google incidents and the maintenance gap {.unnumbered}
 

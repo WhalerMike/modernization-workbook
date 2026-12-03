@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 309eca7882366c03c50761f5d2e33f22181049489ba8748d9246d45ae7763ee1
-last-reviewed: 2026-11-25
+reviewed-sha256: 974005096e748156f5ebd41d5e54f31039603a0da1fb13415292f64518c95149
+last-reviewed: 2026-12-02
 ---
 # Chapter 07 — The Application Chain
 

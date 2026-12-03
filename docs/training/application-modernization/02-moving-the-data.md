@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 18"
 series-order: 2
 review-status: approved
-reviewed-sha256: 63c0abccae7924403ffb32ad514bdc7c96cd2ce81e6974268cc1bd1bb933618c
-last-reviewed: 2026-11-25
+reviewed-sha256: bdaf001019b441ed837b35ec632331b09fc25d54453f3a54e4bed9dd6d08329c
+last-reviewed: 2026-12-02
 ---
 # Module 2: Moving the data {.unnumbered}
 

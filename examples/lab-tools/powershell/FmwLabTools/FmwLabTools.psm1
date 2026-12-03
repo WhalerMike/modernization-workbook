@@ -178,7 +178,10 @@ function Invoke-FmwLabTest {
     )
     $p = @{ Path = $Path; Output = 'None'; PassThru = $true }
     if ($FullNameFilter) { $p.FullNameFilter = $FullNameFilter }
-    $run = Invoke-Pester @p
+    # Run Pester in the caller's session state, not this module's: test files that import a kit module would
+    # otherwise import it here, out of reach of closures (GetNewClosure) that resolve commands globally.
+    $run = $PSCmdlet.SessionState.InvokeCommand.InvokeScript($PSCmdlet.SessionState, [scriptblock]::Create('param($q) Invoke-Pester @q'), @($p)) |
+        Select-Object -Last 1
     [pscustomobject]@{ PassedCount = $run.PassedCount; FailedCount = $run.FailedCount; NotRunCount = $run.NotRunCount }
 }
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 2e1cfdd639d0196ef215373ea185a4ffaa30e8b7e2a7c967b97856b0c7ddeca9
-last-reviewed: 2026-11-28
+reviewed-sha256: 3154c3f3e550b219cb193baf465fc1851397f08625996b99d7eaff69c1b24c90
+last-reviewed: 2026-12-02
 ---
 # Chapter 07 — Identity Signals and Automation Boundaries
 

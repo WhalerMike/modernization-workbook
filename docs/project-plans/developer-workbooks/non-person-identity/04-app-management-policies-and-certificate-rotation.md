@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: dc10d15968e3fcf0e0f902c5f162c5022359d59c1271ab750dd896b4c4429435
-last-reviewed: 2026-11-26
+reviewed-sha256: 47c245a3f8889e26c1da4818a044243bff8e8f5af67fffa0b0f123fb98a8b5d4
+last-reviewed: 2026-12-02
 ---
 # Chapter 04 — App Management Policies and Certificate Rotation
 

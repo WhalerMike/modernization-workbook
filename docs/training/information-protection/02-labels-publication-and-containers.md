@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 20"
 series-order: 2
 review-status: approved
-reviewed-sha256: 61ea8b5bbb6c3a1e7426fdb6f1b45a459c314485920fa2c4669dce2fc2b9e80b
-last-reviewed: 2026-11-28
+reviewed-sha256: 550047aa9c0f379615cbdf0e092c2cc6bf52a713ef8fcf0ee287dca32124452e
+last-reviewed: 2026-12-02
 ---
 # Module 2: Labels, publication and containers {.unnumbered}
 

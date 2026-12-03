@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 29743c4635f66be606f16e7339a02243ecc4b0924d60ea5eddac340ebf4620e6
-last-reviewed: 2026-11-27
+reviewed-sha256: 82e0c697607488235ec791f431171c5ce8701bad09e18ddea1faa55572126fee
+last-reviewed: 2026-12-02
 ---
 # Chapter 04 — PIM for Microsoft Entra Roles as Code
 

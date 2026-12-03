@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 6aba4434571916b032cfcbe96c7366bd64dfead8a78be4a110a6540de7df9858
-last-reviewed: 2026-11-22
+reviewed-sha256: 620a7bda6fdb6f6fcf4da41b4e5221280846d5b11215b2c445b9c85eed0be5c5
+last-reviewed: 2026-12-02
 ---
 # Chapter 01 — Data Inventory and Classification
 

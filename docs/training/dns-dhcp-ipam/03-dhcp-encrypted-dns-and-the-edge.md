@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 08"
 series-order: 3
 review-status: approved
-reviewed-sha256: 756619e2d52bdf9daf0387045ba76e61a4acf1cf4ec7e7652a606a17889ab04e
-last-reviewed: 2026-11-25
+reviewed-sha256: e03aafb335b5e3f31f8a33e5ac53ffbbd20718288ef7534ff91fa6417e229daf
+last-reviewed: 2026-12-02
 ---
 # Module 3: DHCP, encrypted DNS and the edge {.unnumbered}
 

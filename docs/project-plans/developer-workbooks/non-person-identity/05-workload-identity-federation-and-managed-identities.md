@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 883088c342f13b28348cdda3ab391ca63ff025c343f522f220f3c18f6cc6f297
-last-reviewed: 2026-11-27
+reviewed-sha256: 4f4b4390686fa45d031f6e926e8123be56d3965835ca48542f288ecfcd9f9bfd
+last-reviewed: 2026-12-02
 ---
 # Chapter 05 — Workload Identity Federation and Managed Identities
 

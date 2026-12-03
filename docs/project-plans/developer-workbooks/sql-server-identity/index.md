@@ -19,8 +19,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: ab92acd8970c2c170094bd17428d1c1a9392e842792107033abf69465c3e919e
-last-reviewed: 2026-11-25
+reviewed-sha256: f1db9ac354e793085b291c695d79431e560d53d1cfc57c36d234bb56c059f546
+last-reviewed: 2026-12-02
 ---
 # Building SQL Server Identity {.unnumbered}
 

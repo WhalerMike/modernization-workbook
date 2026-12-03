@@ -48,6 +48,15 @@ Four rules keep this from sprawling:
 
 Until all four exist, the guide's "pieces" table names the missing ones as planned.
 
+### Labs and kits
+
+- **Exact commands.** Every lab step (workbook Lab 1 and Lab 2, training exercises) is the exact command in a fenced `powershell` or `bash` block, ready to paste and run from the folder the lab names. File edits are commands too. Values the reader supplies are `<placeholders>`, listed once at the top of the lab. Expected output follows, as a `text` block or the captured terminal image. Prose says why and what to look for, never what to type. A portal-only action is a numbered click path with the exact names.
+- **Real output.** Lab 1 runs on fixtures, and every Lab 1 command is run as printed: `python scripts/kit_captures.py <key> --images --pages` records the output the pages show, and `--check` confirms it still matches the kit.
+- **Deploying to test and production.** A developer workbook's last chapter is a runbook: one settings file per environment, a pre-flight, Stage 1 in a live test environment (staged enable, smoke test, rollback), a go/no-go, Stage 2 in production, and the evidence. The kit's `deploy/` scripts give dry-run modes, and the chapter says plainly that they haven't been run against a live tenant.
+- **Requirements and evidence per step.** Each scripted step names the requirements it supports (NIST SP 800-53 at Moderate, OMB, CISA, FedRAMP) and the KSIs it aligns to, and the script writes the evidence an ISSO keeps: timestamped, hashed records carrying the control and KSI ids. A stage's go/no-go requires that evidence. KSIs are provider-side FedRAMP 20x indicators; the agency aligns its own evidence to them.
+- **Agency inputs.** Kits take agency data through neutral templates and Copilot prompts that the agency fills inside its own environment. Fixtures are fictional (`contoso.example`), written by a script.
+- **PowerShell edition.** Cloud kits (Microsoft Graph, Azure) require PowerShell 7; on-premises kits require Windows PowerShell 5.1. Each script declares its edition with `#Requires -Version`, and [Set Up for the Labs](docs/training/lab-setup.md#powershell-7) lists them.
+
 ### What every implementation guide and training module must carry
 
 Microsoft Learn says how to do something on the current commercial service. It doesn't say what a federal agency must do and prove, or how to get there from where most agencies are. Every implementation guide, and every training module, carries both:

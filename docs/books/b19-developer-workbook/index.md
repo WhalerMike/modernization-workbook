@@ -21,8 +21,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/index.html
 review-status: approved
-reviewed-sha256: 6111881d308dac45a10c56309b9097e93c00b3a74aa25fae29d890ca4ef98590
-last-reviewed: 2026-11-28
+reviewed-sha256: ef4a4d43b4908b3af5e57c927a48fd32c9b714a9bd84ea60cf47fc10edde2979
+last-reviewed: 2026-12-02
 ---
 # Book 19 — Building the Attribute-Driven Migration {.unnumbered}
 

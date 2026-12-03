@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 17cb2de8d2da0737418aaf77ab2b7db6d013a01473e3162877979578727ff498
-last-reviewed: 2026-11-22
+reviewed-sha256: 26766381f03193d074d742e1dd098003bd8325e4c355b832bdef6df4a72d2ad3
+last-reviewed: 2026-12-02
 ---
 # Chapter 04 — Teams, Groups and SharePoint Containers
 

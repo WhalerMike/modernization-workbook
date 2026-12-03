@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e5b24fff0b5e3ee045e07e51b0b2ef5a398e20bf3d2f4eda0ed1a5931a8ef64f
-last-reviewed: 2026-11-26
+reviewed-sha256: 6a8788c414d32f3e55557f823e985f7941e63f95434d305a3589afac0d59914e
+last-reviewed: 2026-12-02
 ---
 # Chapter 08 — Deploying to Test and Production
 

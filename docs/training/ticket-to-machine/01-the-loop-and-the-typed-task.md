@@ -8,8 +8,8 @@ research-book: "Books 13, 15"
 series-order: 1
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 9b9bea93d728aa04a505523f2bdfb1557065307894c2e624c2bd9729e96e2add
-last-reviewed: 2026-11-25
+reviewed-sha256: d9373bfb5c1252321190a7e3eaed8a34129bd53ba6a935aff7ffd30e5dd1f92d
+last-reviewed: 2026-12-02
 ---
 # Ticket-to-Machine, Module 1: The Loop and the Typed Task {.unnumbered}
 

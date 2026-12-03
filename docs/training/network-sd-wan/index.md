@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 6db00d65108cf651626cc403cb9485674b67f6f0fa9f9c775b0529e979eb0ec3
-last-reviewed: 2026-11-25
+reviewed-sha256: 939f90b6cb99126b11dece20117cdb0f09fa5a5ff46975f4d69e3315081b3935
+last-reviewed: 2026-12-02
 ---
 # Learning path: The SD-WAN Governor and Its Evidence {.unnumbered}
 

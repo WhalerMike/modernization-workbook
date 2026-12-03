@@ -353,6 +353,10 @@ website:
         - docs/training/index.md
         - docs/training/labs.md
         - docs/training/lab-setup.md
+        - section: "Platform Host learning path"
+          href: docs/training/platform-host/index.md
+          contents:
+            - auto: "docs/training/platform-host/*.md"
         - section: "Microsoft Automation learning path"
           contents:
             - docs/training/ms-automation-foundations.md

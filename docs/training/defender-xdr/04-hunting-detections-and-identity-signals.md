@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 12"
 series-order: 4
 review-status: approved
-reviewed-sha256: 9ee997c478899b7033dd669b28185e92ff7b5729717fc907978492eb6b85d9de
-last-reviewed: 2026-11-27
+reviewed-sha256: e2d5c1622c7bfbb3a09888650c378087691e9508f839c013e088aa3a806ff2f4
+last-reviewed: 2026-12-02
 ---
 # Module 4: Hunting, detections as code and identity signals {.unnumbered}
 

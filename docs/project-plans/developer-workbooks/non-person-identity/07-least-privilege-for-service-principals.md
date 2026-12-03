@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 4f147ba5cfa1968d5c1589f1e7601c14d21821c53634bcecd5148c70855a267f
-last-reviewed: 2026-11-26
+reviewed-sha256: d5689c04be40be58f9b7dd72ff7f0e2475d6eaa40edd69022d30dca977d9928d
+last-reviewed: 2026-12-02
 ---
 # Chapter 07 — Least Privilege for Service Principals
 

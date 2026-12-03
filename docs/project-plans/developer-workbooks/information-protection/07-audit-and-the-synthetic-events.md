@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c2a72a80efdcf319783e561f488fab314ed34cf78eb06f3d1f7b18d107a8b651
-last-reviewed: 2026-11-28
+reviewed-sha256: cf5ed64112a912033c5741c17e47a4c929c45efc4a59bba983a7ef728192bd29
+last-reviewed: 2026-12-02
 ---
 # Chapter 07 — Audit and the Synthetic Events
 

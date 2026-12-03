@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 2
 review-status: approved
-reviewed-sha256: 5519da7495b4847b320ba2bda203111d27353c7459870f32af8da3a43ffa0c94
-last-reviewed: 2026-11-28
+reviewed-sha256: 9f58e8e26f1f8cbaca99ede129c7e16bc415948093552615824a548687f6537a
+last-reviewed: 2026-12-02
 ---
 # Module 2: Consent requests and the approver {.unnumbered}
 

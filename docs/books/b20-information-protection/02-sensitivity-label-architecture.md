@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: b5dba47b7311b4f7f307f5c62286285297626f9ce6434bb8008503161b1008e2
-last-reviewed: 2026-11-22
+reviewed-sha256: 8f52a3d2d574a095b9e579ad3073a85f972ad5c17423bb8072ad09e4f6f43b8e
+last-reviewed: 2026-12-02
 ---
 # Chapter 02 — Sensitivity Label Architecture
 

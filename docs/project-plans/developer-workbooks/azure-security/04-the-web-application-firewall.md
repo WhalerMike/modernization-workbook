@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 689538028852d729cd6d5fbb159815550081c8dec4eb387157ac6100e8c31033
-last-reviewed: 2026-11-28
+reviewed-sha256: aae2675fb3c50956b5b9e6566b48f86936cd4d9397f2399a60e6af221bfb1c60
+last-reviewed: 2026-12-02
 ---
 # Chapter 04 — The Web Application Firewall
 

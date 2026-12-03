@@ -10,8 +10,8 @@ date-modified: 2026-11-01
 aliases:
   - /docs/research/ms-automation-entra.html
 review-status: approved
-reviewed-sha256: c00e2ccb62bd8eaac0f3b0f5a4ed6a9f47c2cdf12e2882e8772234a9465f940d
-last-reviewed: 2026-11-25
+reviewed-sha256: 979718478ad83b260d7a2612fa6ebdb2a73580792fefd9996b6fa7c560147010
+last-reviewed: 2026-12-02
 ---
 # Microsoft Automation, Module 2: Microsoft Entra ID through Microsoft Graph {.unnumbered}
 

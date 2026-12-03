@@ -8,8 +8,8 @@ research-book: "Books 13, 15"
 series-order: 4
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: d01e19f3921f298f90044a68e68b6ba7c4e7583d0dd4650ae66cb8d2a1881aaf
-last-reviewed: 2026-11-25
+reviewed-sha256: 76db1c7cf05946fe5f28e39ccac5841e3507c91cc167cbd9f4861c8bd40d7aee
+last-reviewed: 2026-12-02
 ---
 # Ticket-to-Machine, Module 4: Sources and the Starting Drift {.unnumbered}
 

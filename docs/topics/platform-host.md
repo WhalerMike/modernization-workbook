@@ -51,6 +51,17 @@ The implementation guides, the developer workbook and its code.
 
 The code is in [`examples/platform-host`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/platform-host) on GitHub, and in the code zip under [Download](#download).
 
+## Learn {#learn}
+
+The learning path and its hands-on labs.
+
+| Page | What it is |
+|---|---|
+| [Learning path: The Platform Host, Built and Proved](../training/platform-host/index.md) | A learning path in four modules for infrastructure engineers, the program steward, identity engineers and ISSO reviewers, built from the platform host implementation guide: why the program has one governed server and a closed list of its… |
+| [Labs](../training/labs.md#platform-host) | Every lab in the Platform Host learning path: what each needs, where it runs, and its commands. |
+
+: Learn {.striped .hover}
+
 ## Download {#download}
 
 Word editions and code, rebuilt on every site deploy.
@@ -72,8 +83,6 @@ What the workbook doesn't have on the platform host, and whether it should. [All
 |---|---|
 | Project plan | Not needed, because the build is task P0.2 in the Program master schedule plan, and Book 00, Chapter 08 breaks it into milestones M-001 to M-007 with owners and gate criteria. |
 | Developer workbook | Not needed, because the build guide and the learning path's labs cover building and checking the host; it has no code base of its own to teach. |
-| Learning path | Needed: a short learning path whose modules are the labs. |
-| Labs | Needed: labs that build a lab host (Gitea behind IIS, single-host profile) and run the interface check. |
-| Videos | Needed: a narrated deck for the build guide. |
+| Videos | Needed: the build guide's narrated video. The deck's sources are in presentations/guide-platform-host, waiting for recording. |
 
 : Not here {.striped .hover}

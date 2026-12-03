@@ -103,6 +103,20 @@ Pack
 Topic hub
 : One page per topic that gathers the books, guides, plans, training and videos on it in reading order ([Topics](../topics/index.md)).
 
+## Entities, authority and endpoints {#entities}
+
+Governed entity
+: Anything the program names, owns and controls through its lifecycle: a person, a device, a DNS name, an application, a certificate, a service principal, a dataset, a supplier connection ([Book 13, Appendix C](../books/b13-governance/appendix-c-enterprise-entity-model.md); [WD-192](../about/decision-register.md#wd-192)).
+
+Authority
+: The one system allowed to establish a fact, also called its system of record. A copy elsewhere is derived ([Book 13, Chapter 03](../books/b13-governance/03-one-authoritative-record.md#who-is-authoritative-for-what)).
+
+Federated identifier
+: The identifier each system of record gives an entity, kept beside the others so one entity can be followed across systems without a master inventory ([Book 13, Appendix C](../books/b13-governance/appendix-c-enterprise-entity-model.md#federated-identifiers)).
+
+Endpoint
+: A device ([Book 05](../books/b05-devices/index.md)), or a private endpoint that gives a cloud service a private address ([Book 08, Chapter 07](../books/b08-ddi/07-cloud-private-endpoints-and-ipam.md)). The workbook doesn't use it for the broad idea; that is a governed entity ([WD-192](../about/decision-register.md#wd-192)).
+
 ## Recommendations and the federal terms {#federal-terms}
 
 Recommendation and WD

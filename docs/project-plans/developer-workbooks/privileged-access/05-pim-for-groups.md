@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: accf03ef0ece62be0ad6f447deb29adcae17be75bc553041701436f6001b2a95
-last-reviewed: 2026-11-27
+reviewed-sha256: f694be83a53b3553728830e6e9e2109da98ba06e410b1365bd006b7b51ecd2d8
+last-reviewed: 2026-12-02
 ---
 # Chapter 05 — PIM for Groups and the PRV Groups
 

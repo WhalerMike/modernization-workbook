@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 505d22e186913e13e2b6d44001322eb1732ddc772db1c84ae234dc08771dec39
-last-reviewed: 2026-11-25
+reviewed-sha256: ac63673b4618cb074b08c879ebcb24d12e3f4dba6c08ddf62d985a0d1a51ebfe
+last-reviewed: 2026-12-02
 ---
 # Learning path: Defender XDR Engineering and Operations {.unnumbered}
 

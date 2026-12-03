@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 08"
 series-order: 2
 review-status: approved
-reviewed-sha256: dca760b73b655a92956b698ac3b9b83ac74424e6c00d317af71364c7e9d98e78
-last-reviewed: 2026-11-25
+reviewed-sha256: 6fa8ec404823818d0648087df82cebca3a7e3a629a585f27d16889ec777e8083
+last-reviewed: 2026-12-02
 ---
 # Module 2: The Active Directory DNS departure {.unnumbered}
 

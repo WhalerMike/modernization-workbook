@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 12"
 review-status: approved
-reviewed-sha256: c16b4a7c47cc178162e123ccac440be259a3c474c7c93404f02b2213fc3bf880
-last-reviewed: 2026-11-20
+reviewed-sha256: cf55ff9a9e56a18e0334b4477c43499cd8a52e8a03a5275c2d75ea3565fdd858
+last-reviewed: 2026-12-02
 ---
 # Defender XDR Engineering & Operations: An Implementation Guide
 

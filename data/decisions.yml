@@ -2655,3 +2655,31 @@
   status: recommended
   editorial: true
   note: "Basis: workbook owner decision, November 30, 2026. An editorial choice about the site itself, not a recommendation for agencies. He asked \"can we clean up New-Look, and make it the primary?\" and first chose \"Keep it at /classic/ (Recommended)\" and \"Both in one PR\" (PR 925). The same day he said \"Yes, add the WD amending WD-158\", asked for the headline to keep \"governance\" but say modernization, chose \"Straight to Topics\" for the home page, and then: \"Just archive the Classic view, so that it no longer needs to generate\" and \"Ensure nothing is left orphaned\". This entry amends WD-158, as WD-188 amends WD-187, instead of rewriting its choice. December 2, 2026: the home page's layout is amended. He said \"Swap Browse page for Topics, keep intro\" and chose \"Catalog replaces Topics\": the home page is now the headline and pitch, then the Browse catalog in the recommended topic order, with each topic's gate note, then the roles and learning paths. The topic tiles left the home page; the Topics menu and the Topics page stay. Browse left the top menu, and browse.html forwards to the home page's catalog with its filters (PR 956). The rest of this entry stands."
+
+- id: WD-191
+  date: 2026-12-02
+  question: "Which system is authoritative for applications and services: the CMDB, or the record the service's owner declares?"
+  options: ["The CMDB and service catalog, as discovered and maintained by the service management platform", "The application or service record its accountable owner declares (the portfolio entry or the service record), with the CMDB as a projection reconciled against it"]
+  choice: "Option 2. An application's or service's defining facts (that it exists, its owner, its purpose, its lifecycle state and its declared dependencies) come from the record its accountable owner declares. The CMDB projects that record for workflow and is reconciled against it; where they disagree, the CMDB is wrong by definition and the disagreement is a finding. Dependencies observed by discovery are evidence for the evidence map, not its authority."
+  rationale: "Book 15, Chapter 07 already makes the CMDB a projection of the naming plane for asset identity, because discovery reports what it found, not what the agency decided should exist, and SP 800-128 notes that the owner and system association still have to be entered by people. Book 18, Chapter 02 makes the evidence map the authoritative record of dependencies. Making the CMDB the authority for applications alone would give the workbook two rules for the same question."
+  basis: workbook-design
+  sources:
+  - {title: 'NIST SP 800-128, Guide for Security-Focused Configuration Management of Information Systems', url: 'https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-128.pdf'}
+  pages: [docs/books/b13-governance/appendix-c-enterprise-entity-model.md, docs/books/b13-governance/03-one-authoritative-record.md, docs/books/b15-day2-operations/07-the-cmdb-and-asset-identity.md, docs/books/b18-application-modernization/02-triaging-the-portfolio.md]
+  prs: [964]
+  status: recommended
+  note: "Basis: workbook owner decision, December 2, 2026. A proposed Enterprise Entity and Identity Model made the CMDB and service catalog the authority for applications and services, which conflicted with Book 15, Chapter 07. He was shown the conflict with the recommendation to keep Book 15's position and record it as a decision, and answered \"Approve all five\"."
+
+- id: WD-192
+  date: 2026-12-02
+  question: "What does the workbook call anything the program governs, and does \"endpoint\" take on that broad meaning?"
+  options: ["Use \"endpoint\" for anything at which identity, policy, trust, data or a service interaction terminates", "Use \"governed entity\" for the broad idea, and keep \"endpoint\" for a device or a private endpoint"]
+  choice: "Option 2. A governed entity is anything the program names, owns and controls through its lifecycle. Endpoint keeps its narrow meanings: a device (Book 05) or a private endpoint (Book 08). The glossary and Book 13, Appendix C define both."
+  rationale: "Book 05 and Book 08 already use endpoint in two narrow senses; giving it a third, much broader meaning would make every existing use ambiguous."
+  basis: workbook-design
+  sources: []
+  pages: [docs/books/b13-governance/appendix-c-enterprise-entity-model.md, docs/reference/glossary.md]
+  prs: [964]
+  status: recommended
+  editorial: true
+  note: "Basis: workbook owner decision, December 2, 2026. He was shown the recommendation to use \"governed entity\" and keep \"endpoint\" narrow, and answered \"Approve all five\"."

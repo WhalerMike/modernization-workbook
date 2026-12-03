@@ -755,6 +755,14 @@ resources:
     confidence: high
     evidence:
       "Cisco": "docs/training/network-sd-wan/01-the-governor-before-the-traffic.md:64 — Unit 3: The Catalyst fabric"
+  docs/training/platform-host/index.md:
+    title: "Learning path: The Platform Host, Built and Proved"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/platform-host/02-building-the-lab-host.md:69 — Windows Server 2025, IIS and the Gitea service"
+    note: "Gitea not in the vocabulary."
   docs/training/zero-trust-assessment/index.md:
     title: "Learning path: The Zero Trust Assessment as Evidence"
     platforms: ["Microsoft", "AWS"]

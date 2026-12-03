@@ -8,8 +8,8 @@ research-book: "Book 06"
 series-order: 7
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: d5486f5e40699e86f7b62757c42582342961a628460204e74ace367aa696b4f5
-last-reviewed: 2026-11-27
+reviewed-sha256: 0437f119aac39596d4dd7470f187fb2129b4a4fd8445703975691f1c97f20dd8
+last-reviewed: 2026-12-02
 ---
 # Data Platform, Module 7: The Application Chain {.unnumbered}
 
