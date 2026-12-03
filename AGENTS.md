@@ -19,8 +19,16 @@ The Federal Modernization Workbook: Markdown pages in `docs/` (books, guides, tr
 - **Microsoft Learn first.** Cite Microsoft Learn for how a Microsoft feature works, and federal primary sources for what is required ([CONTRIBUTING.md](CONTRIBUTING.md#what-every-implementation-guide-and-training-module-must-carry)).
 - **Link, don't repeat.** Before adding a page, table or fact, search for content that already covers or contradicts it, and extend or link that copy ([Where new work goes](CONTRIBUTING.md#where-new-work-goes-one-home-per-type)).
 - **New pages are drafts.** A new or changed gated page waits for the editor's approval; don't mark one approved ([Status labels](CONTRIBUTING.md#status-labels); `scripts/source_watch/review_gate.py`).
+- **Fill gaps by need.** Completeness is the goal, not symmetry. A gap a topic doesn't need is recorded as "Not needed, because …" in `data/topics.yml` rather than filled; prefer a generated addition (a Word bundle, a regenerated index) to a new page.
+- **Labs are exact commands.** Every lab step is a copy-paste command in a fenced `powershell` or `bash` block, run from the folder the lab names; values the reader supplies are `<placeholders>` listed once at the top; expected output follows each step. No command in prose ([Lab conventions](CONTRIBUTING.md#labs-and-kits)).
+- **Kits evidence what they do.** Each scripted kit step names the requirements and KSIs it supports, and the script writes the evidence; agency inputs are neutral templates with Copilot prompts, and fixtures are fictional ([Labs and kits](CONTRIBUTING.md#labs-and-kits)).
+- **PowerShell edition.** Microsoft Graph, Azure and other cloud kits require PowerShell 7; on-premises kits (ActiveDirectory, GroupPolicy, DnsServer modules) require Windows PowerShell 5.1. Each script declares it with `#Requires -Version`, and captures run in that edition ([Set Up for the Labs](docs/training/lab-setup.md#powershell-7)).
+- **Narration names the original source.** Spoken narration attributes a fact to its original source (a Microsoft Learn page, a NIST control, an OMB memorandum, CISA, FedRAMP), not to "Book NN"; when a book must be mentioned, say its title ([Rules for every deck](presentations/_build/README.md#rules-for-every-deck)).
+- **Research stays separate.** The workbook never links to, imports or builds from the separate FMW Research repository.
 
 ## Before a pull request
+
+Work in a new branch, or a git worktree, cut from the current `origin/main`, not in a shared checkout. After opening the pull request, turn on squash auto-merge (`gh pr merge <N> --auto --squash`); it merges once the required check passes.
 
 Run `python scripts/check_changed.py --dry-run`, then `python scripts/check_changed.py`: it picks the checks the pull request workflow runs ([Checking a pull request](CONTRIBUTING.md#checking-a-pull-request)). The main ones:
 

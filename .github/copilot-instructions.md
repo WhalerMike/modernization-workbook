@@ -7,3 +7,4 @@ Read [AGENTS.md](../AGENTS.md) (rules for editing this repository) and [AI-GUIDE
 - A mechanism supports a control or requirement; it never satisfies, meets or closes one.
 - The workbook's decisions are recommendations for agencies, not requirements.
 - Search for existing or conflicting content before adding a page, table or fact; link it instead of repeating it.
+- Every lab step is an exact copy-paste command block, with expected output; no commands in prose.
