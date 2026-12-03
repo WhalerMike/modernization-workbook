@@ -16,11 +16,17 @@ then optionally the one phase to do. With no phase, run **status** and propose t
 
 ## 0. Status and search (always first)
 
-1. `git fetch origin` and work in a new worktree from `origin/main`, never the shared checkout:
-   `git worktree add ../mw-<topic>-<phase> -b claude/<topic>-<phase> origin/main`
+1. `git fetch origin`. Status only reads: read files from `origin/main` with
+   `git show origin/main:<path>` and `git ls-tree -r --name-only origin/main <dir>`, and make
+   no worktree. A writing phase starts in a new worktree from `origin/main`, never the shared
+   checkout: `git worktree add ../mw-<topic>-<phase> -b claude/<topic>-<phase> origin/main`
+   (in Git Bash, set `MSYS_NO_PATHCONV=1` so `origin/main:<path>` isn't rewritten).
 2. Read the topic's entry in `data/topics.yml`: its `workbook`, `kit`, sections and
-   `gaps` (each gap reads "Needed: …" or "Not needed, because …"). Close a gap there when
-   its phase lands, then run `python scripts/build_topics.py`.
+   `gaps` (each gap reads "Needed: …" or "Not needed, because …"). **The gaps decide the
+   pieces:** a piece marked "Not needed, because …" is reported as not needed with that reason,
+   never proposed; a "Needed: …" gap is built as its text says, even where that differs from the
+   default shape below (for example, labs that live in the learning path because there is no
+   workbook). Close a gap when its phase lands, then run `python scripts/build_topics.py`.
 3. Search `origin/main` for what already covers the topic, by topic and key terms: book
    chapters, `docs/books/guides/`, `docs/project-plans/developer-workbooks/`,
    `docs/training/`, `examples/`, deck sources (`presentations/*/build.js`, `slides.js`,
@@ -28,9 +34,9 @@ then optionally the one phase to do. With no phase, run **status** and propose t
    - Existing copy → extend or link it, and name it in the plan.
    - Conflicting fact, number, name or recommendation → stop and ask the editor, with links
      to each copy, before writing either version.
-4. Report a table of the four pieces (guide, workbook + kit, training path, decks), each
-   present / partial / missing with its path, and propose the next phase. Wait for a yes
-   before writing.
+4. Report a table of the pieces (guide, workbook + kit, training path, labs, decks), each
+   present / partial / missing / not needed, with its path or the gap's reason, and propose the
+   next phase. Wait for a yes before writing.
 
 ## 1. Guide (`guide`)
 
@@ -68,8 +74,16 @@ Models: `docs/project-plans/developer-workbooks/information-protection/` and
 - **Labs are exact commands**: every step a fenced `powershell` or `bash` block run from the
   folder the lab names; `<placeholders>` listed once at the top; expected output after each;
   no commands in prose.
-- Run every Lab 1 command as printed: `python scripts/kit_captures.py <key> --images --pages`,
-  then `--check`.
+- **Lab 1 has two forms.** Use the first that fits the kit:
+  - *Fixtures* (the default): the kit runs on fictional fixture files with no tenant or server.
+    Run every Lab 1 command as printed: `python scripts/kit_captures.py <key> --images --pages`,
+    then `--check`.
+  - *Lab host*: when the kit checks a server or service that fixtures can't stand in for, Lab 1
+    builds a temporary lab host with the kit's own builder script and runs the check against
+    it. The same steps run in a GitHub Actions workflow on a fresh hosted runner, and the
+    output the lab shows comes from that run's artifact, as `.github/workflows/platform-host-lab.yml`
+    and `examples/platform-host/lab/` do. The lab says what the runner can't cover (no domain,
+    no tenant) and leaves those steps to Lab 2.
 - Register: `scripts/generate_labs.py` `WORKBOOKS`, `scripts/kit_captures.py`,
   `scripts/check_changed.py`, `scripts/build_start_kit_zip.py` `KITS` and `BUNDLES`, the kit
   loops in `.github/workflows/quarto-pages.yml` and `edition.yml`, sidebar, Word bundle,
@@ -82,9 +96,13 @@ Models: `docs/training/information-protection/`, `docs/training/defender-xdr/`.
 - Index (with **Get the code**: zip, unzip and unblock commands, a first command and its
   output) and modules in order. Each module: objectives; units that point to guide gates,
   book chapters and workbook sections instead of repeating them; Lab 1 linking the workbook's
-  fixture labs; Lab 2 read-only in a test tenant using the guide's Validate commands; a
+  Lab 1; Lab 2 read-only in a test tenant using the guide's Validate commands; a
   four-question knowledge check, each answer linked to where it is taught; requirements and
   KSIs. The only new writing is the path, the framing and the questions.
+- **No workbook** (the topic's `workbook` gap says "Not needed"): the path's modules are the
+  labs. Each module holds its own Lab 1 and Lab 2, written in full to the workbook lab rules
+  above (exact commands, expected output, a fixture or lab-host Lab 1), and built on the guide's
+  steps and the kit. Model: the Platform Host gaps in `data/topics.yml`.
 - Register: Training page, sidebar, `generate_labs.py` (regenerate), Word bundle, Downloads,
   the guide's pieces table.
 
