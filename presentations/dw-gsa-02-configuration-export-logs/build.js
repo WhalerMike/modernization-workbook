@@ -114,12 +114,12 @@ require("../_build/devwb.js")({
     {
       part: "How", title: "Lab 1: collect the whole pilot tenant",
       body: [
-        { terminal: "02-4", lines: "1-2,4-9,15-21,23" },
+        { terminal: "02-4", lines: "1-2,4-8,15-21,23" },
         { terminal: "02-5" },
       ],
       sources: "Sources: examples/global-secure-access (fictional fixtures). Chapter 02, “Lab 1: fixtures, no tenant,” steps 2–3.",
       say: `Lab 1, again in the kit's folder with no tenant. Step 1 lists what the baseline reads. Step 2 collects the whole pilot tenant: seventeen calls, each with its least-privileged permission and its beta and verified flags. The Private Access apps and the tenant restrictions partners are the two not yet verified against a Learn page. Twenty-four reads in all, eighteen files hashed. Step 3 checks the folder against its manifest: all eighteen files match.`,
-      detail: `Step 1: Import-Module ./powershell/GlobalSecureAccess/GlobalSecureAccess.psm1; Get-GsaRequiredPermission -Area baseline | Format-Table. Step 2: ./Invoke-GsaCollect.ps1 -SettingsPath tests/fixtures/settings.lab.json -FixturePath tests/fixtures/pilot -OutputPath out/pilot -AsOf 2026-11-16T12:00:00Z. 17 calls, 24 reads, 18 files hashed. private-apps and trv2-partners are the two with Verified False. (The rows from diagnostic-settings to licenses are left out of the slide.) Step 3: (Test-GsaRunFolder -Path out/pilot).Detail: 18 files match the manifest.`,
+      detail: `Step 1: Import-Module ./powershell/GlobalSecureAccess/GlobalSecureAccess.psm1; Get-GsaRequiredPermission -Area baseline | Format-Table. Step 2: ./Invoke-GsaCollect.ps1 -SettingsPath tests/fixtures/settings.lab.json -FixturePath tests/fixtures/pilot -OutputPath out/pilot -AsOf 2026-11-16T12:00:00Z. 17 calls, 24 reads, 18 files hashed. private-apps and trv2-partners are the two with Verified False. (The rows from device-usage to licenses are left out of the slide.) Step 3: (Test-GsaRunFolder -Path out/pilot).Detail: 18 files match the manifest.`,
       cite: [],
       ref: "“Lab 1: fixtures, no tenant,” steps 1–3",
     },
