@@ -326,6 +326,7 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
                  "docs/books/b14-compliance/11-the-authorization-package.md",   # its freshness categories
                  "docs/books/b13-governance/appendix-a-requirements-mapping.md",   # the rows' KSIs
                  "data/source-register.json", "data/schemas/kit-requirements.schema.json",
+                 "data/oscal/sp800-53-rev5/NIST_SP-800-53_rev5_catalog.json",   # the rows' objectives and methods
                  "examples/hr-lifecycle/deploy/evidence.py") or (
                 p.startswith("docs/compliance/") and p.endswith(".md")) or KIT_REQUIREMENTS.fullmatch(p):
             add("authorities", p)                # a spine row's evidence names a kit step

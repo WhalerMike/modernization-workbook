@@ -40,6 +40,20 @@ KIT_JSON = {"_comment": "c", "steps": {
     "OTHER": {"title": "Other", "controls": ["CM-6"], "ksis": [], "script": "Invoke-Kit.ps1"}}}
 KIT_LIST = {"_comment": "c", "rows": [{"id": "R-1", "controls": ["AC-2"], "ksis": [], "script": "deploy/evidence.py"}]}
 HR_PY = 'STEPS: dict = {\n    "smoke-leaver": {"script": "deploy/smoke_test.py", "gate": "G6", "nist": ["PS-4", "AC-2(3)"], "ksi": []},\n}\n'
+CATALOG = {"catalog": {"groups": [{"id": "ac", "controls": [{"id": "ac-2", "parts": [
+    {"name": "assessment-objective", "id": "ac-2_obj", "parts": [
+        {"name": "assessment-objective", "id": "ac-2_obj.a", "parts": [
+            {"name": "assessment-objective", "id": "ac-2_obj.a-1"}]},
+        {"name": "assessment-objective", "id": "ac-2_obj.f"}]},
+    {"name": "assessment-method", "id": "ac-2_asm-examine", "props": [{"name": "method", "value": "EXAMINE"}]},
+    {"name": "assessment-method", "id": "ac-2_asm-test", "props": [{"name": "method", "value": "TEST"}]}],
+    "controls": [{"id": "ac-2.3", "parts": [
+        {"name": "assessment-objective", "id": "ac-2.3_obj", "parts": [
+            {"name": "assessment-objective", "id": "ac-2.3_obj.b"}]},
+        {"name": "assessment-method", "id": "ac-2.3_asm-test", "props": [{"name": "method", "value": "TEST"}]}]}]}]},
+    {"id": "sc", "controls": [{"id": "sc-21", "parts": [
+        {"name": "assessment-objective", "id": "sc-21_obj"},
+        {"name": "assessment-method", "id": "sc-21_asm-test", "props": [{"name": "method", "value": "TEST"}]}]}]}]}}
 CHECKS = {"schema": "fmp-check-controls/1", "tracks": {"HR": ["AC-2"]}, "checks": {}}
 
 
@@ -64,7 +78,7 @@ class TraceTest(unittest.TestCase):
         self.root = Path(self.tmp.name)
         files = {
             r.APPENDIX_A: APPENDIX, r.KSI_TABLE: KSI_TABLE, r.CHAPTER_11: CHAPTER_11,
-            r.REGISTER: json.dumps(REGISTER), r.CHECK_CONTROLS: json.dumps(CHECKS),
+            r.REGISTER: json.dumps(REGISTER), r.CATALOG: json.dumps(CATALOG), r.CHECK_CONTROLS: json.dumps(CHECKS),
             r.KIT_SCHEMA: r.KIT_SCHEMA.read_text(encoding="utf-8"),
             r.REPO / "examples/kit/config/requirements.json": json.dumps(KIT_JSON),
             r.REPO / "examples/kit/Invoke-Kit.ps1": "# kit",
@@ -125,16 +139,32 @@ class TraceTest(unittest.TestCase):
             row("AC-2(3)", authority=["m-22-09"]))
         text = "\n".join(problems)
         for want in ("authority nope isn't a Source Register ID", "authority old-memo is retired",
-                     "don't match Book 13, Appendix A (KSI-IAM-APM, KSI-IAM-JIT)", "objective ac-3_obj.a isn't one of ac-2's",
+                     "don't match Book 13, Appendix A (KSI-IAM-APM, KSI-IAM-JIT)", "objective ac-3_obj.a isn't one of ac-2's assessment objectives",
                      "method LOOK", "frequency Monthly isn't a category", "(Identity, Telemetry)",
                      "AC-2(3): authority must be a list of Source Register IDs that includes sp-800-53"):
             self.assertIn(want, text)
         self.assertEqual(len(problems), 7, problems)
 
-    def test_objective_forms(self):
-        for good in ("ac-2_obj", "ac-2_obj.f", "ac-2_obj-1"):
+    def test_objectives_come_from_the_catalog(self):
+        for good in ("ac-2_obj", "ac-2_obj.f", "ac-2_obj.a-1"):
             self.assertEqual(self.problems(row("AC-2", objective=good), row("AC-2(3)")), [], good)
         self.assertEqual(self.problems(row("AC-2"), row("AC-2(3)", objective="ac-2.3_obj.b")), [])
+        # Well formed, but not in the catalog: the pinned catalog is the check, not the ID's shape.
+        p = self.problems(row("AC-2", objective="ac-2_obj.z"), row("AC-2(3)"))
+        self.assertEqual(len(p), 1, p)
+        self.assertIn("objective ac-2_obj.z isn't one of ac-2's assessment objectives", p[0])
+
+    def test_the_method_must_be_one_the_catalog_gives_the_control(self):
+        self.assertEqual(self.problems(row("AC-2", method="EXAMINE"), row("AC-2(3)")), [])
+        p = self.problems(row("AC-2", method="INTERVIEW"), row("AC-2(3)"))
+        self.assertEqual(len(p), 1, p)
+        self.assertIn("method INTERVIEW isn't one the catalog gives ac-2 (EXAMINE, TEST)", p[0])
+
+    def test_the_pinned_catalog_reads(self):
+        procedures = r.catalog_procedures()
+        objectives, methods = procedures["au-6"]
+        self.assertIn("au-6_obj.a", objectives)
+        self.assertNotIn("TEST", methods)
 
     def test_a_control_outside_book_13s_table_carries_no_ksis(self):
         p = self.problems(row("AC-2"), row("AC-2(3)"), row("SC-21", ksis=["KSI-CNA-RNT"]))

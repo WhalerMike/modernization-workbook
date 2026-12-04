@@ -17,10 +17,10 @@
 #              doesn't list the control. The check holds the two equal.
 #   objective  the SP 800-53A assessment objective the evidence speaks to, as NIST's
 #   method     OSCAL SP 800-53 Rev 5 catalog names it, and EXAMINE, INTERVIEW or TEST.
-#              Read from the catalog on December 1, 2026 (usnistgov/oscal-content); the
-#              catalog isn't pinned in this repository, so the check confirms only that
-#              the objective belongs to the row's control. AU-6 has no TEST method in
-#              SP 800-53A, so its row uses EXAMINE.
+#              The catalog is pinned in data/oscal/sp800-53-rev5/ (December 4, 2026), and
+#              the check confirms the objective is one of the control's and the method is
+#              one the catalog gives it. AU-6 has no TEST method in SP 800-53A, so its row
+#              uses EXAMINE.
 #   frequency  the evidence category in Book 14, Chapter 11's freshness table, which
 #              sets how often the evidence is reviewed (the row's slot, as a rule).
 #   evidence   the kit steps whose records support the control (optional), as

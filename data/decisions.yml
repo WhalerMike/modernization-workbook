@@ -2683,3 +2683,16 @@
   status: recommended
   editorial: true
   note: "Basis: workbook owner decision, December 2, 2026. He was shown the recommendation to use \"governed entity\" and keep \"endpoint\" narrow, and answered \"Approve all five\"."
+- id: WD-193
+  date: 2026-12-04
+  question: "How does the compliance spine's trace hold up, and where does it follow Book 13: the SP 800-53A objective IDs, the indicator labels, and the two judgement rows?"
+  options: ["Keep the objective check to the ID's shape, and revisit the indicator labels and the SI-12 and CA-2 rows", "Pin NIST's SP 800-53 Rev 5 OSCAL catalog so the check confirms each objective and method exists; keep the indicator labels as Book 13, Appendix A gives them; keep SI-12 and CA-2 Closed"]
+  choice: "Option 2. The catalog is pinned in data/oscal/sp800-53-rev5/, and the check confirms each spine row's objective is one of its control's and its method is one the catalog gives it. The spine's indicator IDs follow Book 13, Appendix A (WD-169), including the 10 rows whose old group labels changed. SI-12 (the app-retirement records gate) and CA-2 (automated Zero Trust Assessment results, with the assessment plan and the assessor staying with the agency) stay Closed."
+  rationale: "Checking only an objective's shape let a well-formed ID that NIST doesn't publish pass. Book 13, Appendix A is the workbook's one control-to-indicator table. Each of the two rows has a recorded kit step behind it."
+  basis: workbook-design
+  sources: []
+  pages: [docs/books/b14-compliance/03-the-baseline-and-the-crosswalk.md, docs/books/b14-compliance/appendix-a-control-crosswalk.md]
+  prs: [980]
+  status: recommended
+  editorial: true
+  note: "Basis: workbook owner decision, December 4, 2026. He was asked whether NIST's SP 800-53A catalog may be stored in the repository, whether the indicator labels on 10 rows look right, and whether SI-12 and CA-2 should stay Closed, and answered \"Book 14, yes to all\"."

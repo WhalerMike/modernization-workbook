@@ -261,6 +261,7 @@ class NonSiteTasks(unittest.TestCase):
                      "examples/non-person-identity/config/requirements-ch11.json",
                      "examples/hr-lifecycle/deploy/evidence.py", "data/source-register.json",
                      "data/schemas/kit-requirements.schema.json",
+                     "data/oscal/sp800-53-rev5/NIST_SP-800-53_rev5_catalog.json",
                      "docs/books/b13-governance/appendix-a-requirements-mapping.md"):
             self.assertIn("authorities", cc.non_site_tasks(mods(path)), path)
         self.assertNotIn("authorities", cc.non_site_tasks(mods("docs/books/b02-identity/index.md")))
