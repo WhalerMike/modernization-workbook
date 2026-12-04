@@ -37,8 +37,9 @@ A table may name its own `columns` (keys from COLUMNS); the default is every col
 
 --check also checks the trace from Book 14, Appendix A to the spine and the kits:
   - every row's authority IDs are active Source Register rows and include SP 800-53; its ksis
-    match Book 13, Appendix A; its objective belongs to its control; its method is one of the
-    three; its frequency is a category in Chapter 11's freshness table;
+    match Book 13, Appendix A; its objective is one of its control's assessment objectives in
+    the pinned SP 800-53 Rev 5 catalog (data/oscal/sp800-53-rev5/), and its method is one of the
+    three that the catalog gives that control; its frequency is a category in Chapter 11's freshness table;
   - every Appendix A row whose status is "Closed" has at least one spine row for its control
     (Appendix A defines Closed as a recorded proof; the spine is that record);
   - every `evidence` reference names a kit requirements map that exists and a step in it that
@@ -72,6 +73,7 @@ REGISTER = REPO / "data" / "source-register.json"
 CHAPTER_11 = REPO / "docs" / "books" / "b14-compliance" / "11-the-authorization-package.md"
 KSI_TABLE = REPO / "docs" / "books" / "b13-governance" / "appendix-a-requirements-mapping.md"
 METHODS = ("EXAMINE", "INTERVIEW", "TEST")
+CATALOG = REPO / "data" / "oscal" / "sp800-53-rev5" / "NIST_SP-800-53_rev5_catalog.json"
 REQUIRED = ("authority", "ksis", "objective", "method", "frequency")
 KIT_SCHEMA = REPO / "data" / "schemas" / "kit-requirements.schema.json"
 CHECK_CONTROLS = REPO / "examples" / "drift-pipeline" / "data" / "check-controls.json"
@@ -262,6 +264,29 @@ def oscal_id(control: str) -> str:
     return control.lower().replace("(", ".").replace(")", "")
 
 
+def catalog_procedures(path: Path = CATALOG) -> dict[str, tuple[set[str], set[str]]]:
+    """Each control's SP 800-53A assessment objective IDs and methods, from the pinned OSCAL catalog."""
+    out: dict[str, tuple[set[str], set[str]]] = {}
+
+    def parts(cid: str, items: list) -> None:
+        for part in items or []:
+            objectives, methods = out.setdefault(cid, (set(), set()))
+            if part.get("name") == "assessment-objective":
+                objectives.add(part["id"])
+            elif part.get("name") == "assessment-method":
+                methods.update(p["value"] for p in part.get("props", []) if p.get("name") == "method")
+            parts(cid, part.get("parts"))
+
+    def controls(items: list) -> None:
+        for c in items or []:
+            parts(c["id"], c.get("parts"))
+            controls(c.get("controls"))
+
+    for group in json.loads(path.read_text(encoding="utf-8"))["catalog"]["groups"]:
+        controls(group.get("controls"))
+    return out
+
+
 def freshness_categories(path: Path = CHAPTER_11) -> list[str]:
     """The first column of Chapter 11's evidence freshness table."""
     out, inside = [], False
@@ -290,6 +315,7 @@ def field_problems(spine: dict, root: Path = REPO) -> list[str]:
     register = {s["id"]: s for s in json.loads((root / REGISTER.relative_to(REPO)).read_text(encoding="utf-8"))["sources"]}
     categories = freshness_categories(root / CHAPTER_11.relative_to(REPO))
     ksis = ksi_table(root / KSI_TABLE.relative_to(REPO))
+    procedures = catalog_procedures(root / CATALOG.relative_to(REPO))
     for tid, table in spine["tables"].items():
         for row in table["rows"]:
             c = row["control"]
@@ -310,11 +336,15 @@ def field_problems(spine: dict, root: Path = REPO) -> list[str]:
             if sorted(row["ksis"] or []) != want:
                 problems.append(f"{where}: ksis {row['ksis']} don't match Book 13, Appendix A "
                                 f"({', '.join(want) if c in ksis else 'not listed there, so []'})")
-            if not re.fullmatch(re.escape(oscal_id(c)) + r"_obj(?:[.-][a-z0-9]+)?", str(row["objective"])):
-                problems.append(f"{where}: objective {row['objective']} isn't one of {oscal_id(c)}'s "
-                                f"(expected {oscal_id(c)}_obj, {oscal_id(c)}_obj.a or {oscal_id(c)}_obj-1)")
+            objectives, methods = procedures.get(oscal_id(c), (set(), set()))
+            if row["objective"] not in objectives:
+                problems.append(f"{where}: objective {row['objective']} isn't one of {oscal_id(c)}'s assessment "
+                                f"objectives in the pinned SP 800-53 Rev 5 catalog")
             if row["method"] not in METHODS:
                 problems.append(f"{where}: method {row['method']} isn't EXAMINE, INTERVIEW or TEST")
+            elif row["method"] not in methods:
+                problems.append(f"{where}: method {row['method']} isn't one the catalog gives {oscal_id(c)} "
+                                f"({', '.join(sorted(methods)) or 'none'})")
             if row["frequency"] not in categories:
                 problems.append(f"{where}: frequency {row['frequency']} isn't a category in Book 14, "
                                 f"Chapter 11's freshness table ({', '.join(categories)})")

@@ -15,7 +15,7 @@ Entries about the workbook itself, such as how the site and its Word downloads a
 
 The [Reviewers' Guide](reviewers-guide.md) explains how to check an entry and how to tell us you agree or disagree with it. Use the entry's ID when you do.
 
-There are **192** workbook entries: 181 recommended (9 of them not yet run), 0 challenged, 11 superseded (1 of them in part) and 0 proposed. 83 of the entries are editorial. Below them are the **109** decision points the sample project plans leave to the agency that adopts them.
+There are **193** workbook entries: 182 recommended (9 of them not yet run), 0 challenged, 11 superseded (1 of them in part) and 0 proposed. 84 of the entries are editorial. Below them are the **109** decision points the sample project plans leave to the agency that adopts them.
 
 ::: {.callout-note}
 ## How to read the basis
@@ -231,6 +231,7 @@ There are **192** workbook entries: 181 recommended (9 of them not yet run), 0 c
 | [WD-190](#wd-190) | 2026-11-30 | *Editorial:* Amending WD-158: does New Look stay a preview beside the current site, or become the main site, and what happens to the previous design? | Workbook design | recommended |
 | [WD-191](#wd-191) | 2026-12-02 | Which system is authoritative for applications and services: the CMDB, or the record the service's owner declares? | Workbook design | recommended |
 | [WD-192](#wd-192) | 2026-12-02 | *Editorial:* What does the workbook call anything the program governs, and does "endpoint" take on that broad meaning? | Workbook design | recommended |
+| [WD-193](#wd-193) | 2026-12-04 | *Editorial:* How does the compliance spine's trace hold up, and where does it follow Book 13: the SP 800-53A objective IDs, the indicator labels, and the two judgement rows? | Workbook design | recommended |
 
 : Workbook recommendations, oldest first {.striped .hover}
 
@@ -3462,6 +3463,24 @@ There are **192** workbook entries: 181 recommended (9 of them not yet run), 0 c
 | **Note** | Basis: workbook owner decision, December 2, 2026. He was shown the recommendation to use "governed entity" and keep "endpoint" narrow, and answered "Approve all five". |
 
 [Agree, disagree or send evidence on WD-192](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-192%3A+)
+
+### WD-193: How does the compliance spine's trace hold up, and where does it follow Book 13: the SP 800-53A objective IDs, the indicator labels, and the two judgement rows? {#wd-193}
+
+| | |
+|---|---|
+| **Kind** | Editorial: a choice about the site, not advice to an agency |
+| **Options considered** | Keep the objective check to the ID's shape, and revisit the indicator labels and the SI-12 and CA-2 rows; Pin NIST's SP 800-53 Rev 5 OSCAL catalog so the check confirms each objective and method exists; keep the indicator labels as *Governance, Drift and Evidence*, Appendix A gives them; keep SI-12 and CA-2 Closed |
+| **Recommendation** | Option 2. The catalog is pinned in data/oscal/sp800-53-rev5/, and the check confirms each spine row's objective is one of its control's and its method is one the catalog gives it. The spine's indicator IDs follow *Governance, Drift and Evidence*, Appendix A (WD-169), including the 10 rows whose old group labels changed. SI-12 (the app-retirement records gate) and CA-2 (automated Zero Trust Assessment results, with the assessment plan and the assessor staying with the agency) stay Closed. |
+| **Rationale** | Checking only an objective's shape let a well-formed ID that NIST doesn't publish pass. *Governance, Drift and Evidence*, Appendix A is the workbook's one control-to-indicator table. Each of the two rows has a recorded kit step behind it. |
+| **Basis** | Workbook design |
+| **Sources** | None external: the choice rests on the pages it shaped. |
+| **Pages affected** | [Chapter 03 — The Control Baseline and the Crosswalk](../books/b14-compliance/03-the-baseline-and-the-crosswalk.md), [Appendix A — Control Crosswalk](../books/b14-compliance/appendix-a-control-crosswalk.md) |
+| **Date** | 2026-12-04 |
+| **Status** | recommended |
+| **Defined in** | — |
+| **Note** | Basis: workbook owner decision, December 4, 2026. He was asked whether NIST's SP 800-53A catalog may be stored in the repository, whether the indicator labels on 10 rows look right, and whether SI-12 and CA-2 should stay Closed, and answered "*Federal Compliance and Authorization*, yes to all". |
+
+[Agree, disagree or send evidence on WD-193](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-193%3A+)
 
 ## Decision points in the sample project plans {#plan-decisions}
 
