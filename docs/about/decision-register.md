@@ -3477,7 +3477,7 @@ There are **193** workbook entries: 182 recommended (9 of them not yet run), 0 c
 | **Pages affected** | [Chapter 03 — The Control Baseline and the Crosswalk](../books/b14-compliance/03-the-baseline-and-the-crosswalk.md), [Appendix A — Control Crosswalk](../books/b14-compliance/appendix-a-control-crosswalk.md) |
 | **Date** | 2026-12-04 |
 | **Status** | recommended |
-| **Defined in** | — |
+| **Defined in** | [#980](https://github.com/WhalerMike/modernization-workbook/pull/980) |
 | **Note** | Basis: workbook owner decision, December 4, 2026. He was asked whether NIST's SP 800-53A catalog may be stored in the repository, whether the indicator labels on 10 rows look right, and whether SI-12 and CA-2 should stay Closed, and answered "*Federal Compliance and Authorization*, yes to all". |
 
 [Agree, disagree or send evidence on WD-193](https://github.com/WhalerMike/modernization-workbook/issues/new?template=decision-feedback.yml&title=WD-193%3A+)
