@@ -23,9 +23,9 @@ hide-description: true
 ## Week 3: identity workbooks
 
 - [Building HR-Driven Identity](../../project-plans/developer-workbooks/hr-driven-identity/index.md) (Developer workbook, 8 chapters, about 5 hr 27 min). A developer workbook for the Identity Lifecycle & Provisioning project.
-- [Building Privileged Access](../../project-plans/developer-workbooks/privileged-access/index.md) (Developer workbook, 9 chapters, about 7 hr 29 min). A developer workbook for the Privileged Access & Administrative Identity project.
+- [Building Privileged Access](../../project-plans/developer-workbooks/privileged-access/index.md) (Developer workbook, 9 chapters, about 7 hr 30 min). A developer workbook for the Privileged Access & Administrative Identity project.
 
-*Milestone 3: about 12 hr 56 min.*
+*Milestone 3: about 12 hr 57 min.*
 
 ## Week 4: Ticket-to-Machine
 
@@ -34,5 +34,5 @@ hide-description: true
 
 *Milestone 4: about 5 hr 24 min.*
 
-**Whole plan:** about 29 hr 35 min of reading and video, plus the labs.
+**Whole plan:** about 29 hr 36 min of reading and video, plus the labs.
 

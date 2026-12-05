@@ -543,44 +543,44 @@
  ],
  "17": [
   [
-   0.05,
-   3.275,
+   0.1,
+   3.05,
    "Runbook R01 changes nothing in production."
   ],
   [
-   3.325,
-   2.013,
+   3.1,
+   2.05,
    "It sets up what the other nine assume."
   ],
   [
-   5.338,
-   12.162,
-   "First, the toolchain: PowerShell 7, a plain Python interpreter for computing integrity seals, and the program's modules, with live Azure and Graph calls behind an explicit opt-in switch."
+   5.15,
+   13.3,
+   "First, the toolchain: PowerShell 7.1 or later, a plain Python interpreter for computing integrity seals, and the program's modules, with lyve Azure and Graph calls behind an explicit opt-in switch."
   ],
   [
-   17.5,
-   1.962,
+   18.45,
+   2.075,
    "Second, the evidence model."
   ],
   [
-   19.462,
-   9.887,
+   20.525,
+   9.213,
    "Every function emits a sealed envelope with its records, counts and provenance, and the seal leaves out the timestamp, so identical inputs give an identical hash."
   ],
   [
-   29.35,
-   4.838,
+   29.738,
+   4.175,
    "That makes every artifact reproducible, and runs comparable over time."
   ],
   [
-   34.188,
-   8.625,
+   33.913,
+   8.525,
    "Third, the safety model: read-only functions run directly, and anything that changes state plans by default or only writes a script."
   ],
   [
-   42.812,
-   6.725,
-   "Fourth, every function accepts captured snapshots, so you can test the whole chain without touching a live estate."
+   42.438,
+   6.65,
+   "Fourth, every function accepts captured snapshots, so you can test the whole chain without touching a lyve estate."
   ]
  ],
  "18": [

@@ -387,28 +387,28 @@
  ],
  "16": [
   [
-   0.05,
-   5.562,
+   0.1,
+   5.4,
    "Lab 2 moves to a test tenant with fictional people, never production, and it only reads."
   ],
   [
-   5.612,
-   9.238,
-   "You register the app in the tenant's own cloud with a certificate, grant exactly the five permissions plus Reader on a test subscription, sign in, and run."
+   5.45,
+   10.575,
+   "The kit's lab tools register the app in the tenant's own cloud with a test certificate and grant exactly the five permissions; add Reader on a test subscription, sign in, and run."
   ],
   [
-   14.85,
-   6.513,
+   16.025,
+   6.463,
    "Then comes the useful part: download the admin center's list of assignments, as Learn describes, and compare."
   ],
   [
-   21.363,
-   7.312,
+   22.488,
+   6.537,
    "Every active row should be in the inventory, and the inventory should also hold the eligible rows the download can't see."
   ],
   [
-   28.675,
-   4.013,
+   29.025,
+   3.675,
    "Check the two assumptions the fixture made, then back everything out."
   ]
  ],

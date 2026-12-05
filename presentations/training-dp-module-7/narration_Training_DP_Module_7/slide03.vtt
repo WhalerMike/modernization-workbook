@@ -46,16 +46,16 @@ And you'll list the three gates that
 must hold before a string changes.
 
 10
-00:00:29.388 --> 00:00:32.504
+00:00:29.388 --> 00:00:32.548
 Before you start, finish
-Module 6, and Module 4,
+Module 5, and Module 4,
 
 11
-00:00:32.504 --> 00:00:35.537
+00:00:32.548 --> 00:00:35.624
 for the Entra login that
 gate one checks for.
 
 12
-00:00:35.537 --> 00:00:40.990
+00:00:35.624 --> 00:00:41.090
 The lab runs in PowerShell 7, in the kit
 you unzipped into the F M W Labs folder.

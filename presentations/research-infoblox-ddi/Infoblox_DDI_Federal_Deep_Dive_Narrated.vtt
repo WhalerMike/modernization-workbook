@@ -247,1586 +247,1586 @@ and 9.0.6 started a
 long-term-support train.
 
 52
-00:03:41.610 --> 00:03:44.040
+00:03:41.610 --> 00:03:44.472
 Next, the cloud-managed side.
 
 53
-00:03:47.790 --> 00:03:53.720
+00:03:50.260 --> 00:03:56.190
 Universal DDI is the cloud-managed side,
 renamed from BloxOne DDI in September 2024,
 
 54
-00:03:53.720 --> 00:03:57.243
+00:03:56.190 --> 00:03:59.713
 and run from what's now
 called the Infoblox Portal.
 
 55
-00:03:57.243 --> 00:04:02.757
+00:03:59.713 --> 00:04:05.227
 Its servers run either on your infrastructure
 or as a service from Infoblox's points
 
 56
-00:04:02.757 --> 00:04:06.374
+00:04:05.227 --> 00:04:08.844
 of presence, and its management
 plane reaches out to the
 
 57
-00:04:06.374 --> 00:04:09.912
+00:04:08.844 --> 00:04:12.382
 major cloud DNS services and
 to Microsoft DNS and DHCP.
 
 58
-00:04:09.912 --> 00:04:14.075
+00:04:12.382 --> 00:04:16.545
 Infoblox markets it as a single
 control plane; that's a vendor claim,
 
 59
-00:04:14.075 --> 00:04:17.245
+00:04:16.545 --> 00:04:19.715
 and Infoblox's own pages
 show why you should test it.
 
 60
-00:04:17.245 --> 00:04:22.420
+00:04:19.715 --> 00:04:24.890
 The Portal can't promote a Grid Master
 Candidate or manage DHCP failover, the
 
 61
-00:04:22.420 --> 00:04:28.630
+00:04:24.890 --> 00:04:31.100
 as-a-service option has no IPv6, and the
 cloud DNS sync handles only simple records.
 
 62
-00:04:28.630 --> 00:04:34.500
+00:04:31.100 --> 00:04:36.970
 So "one console" is overstated: in practice
 you'll run both consoles side by side.
 
 63
-00:04:38.250 --> 00:04:42.638
+00:04:40.720 --> 00:04:45.108
 DNS on NIOS is strong, with
 a catch for each feature.
 
 64
-00:04:42.638 --> 00:04:46.100
+00:04:45.108 --> 00:04:48.570
 DNS views give different
 answers to different clients,
 
 65
-00:04:46.100 --> 00:04:50.315
+00:04:48.570 --> 00:04:52.785
 and that's how you'd point internal
 traffic at CISA's Protective DNS.
 
 66
-00:04:50.315 --> 00:04:55.207
+00:04:52.785 --> 00:04:57.677
 DNSSEC signing is central, done only by
 the Grid Master as a hidden primary, with
 
 67
-00:04:55.207 --> 00:05:00.400
+00:04:57.677 --> 00:05:02.870
 keys there or on an external hardware
 security module, and automatic key rollovers.
 
 68
-00:05:00.400 --> 00:05:04.930
+00:05:02.870 --> 00:05:07.400
 DNS Firewall blocks bad names
 with response policy zones,
 
 69
-00:05:04.930 --> 00:05:10.875
+00:05:07.400 --> 00:05:13.345
 the Grid can manage Windows DNS and DHCP
 servers without an agent, and from 9.1,
 
 70
-00:05:10.875 --> 00:05:14.744
+00:05:13.345 --> 00:05:17.214
 encrypted DNS is served,
 but only on X6 appliances,
 
 71
-00:05:14.744 --> 00:05:17.575
+00:05:17.214 --> 00:05:20.045
 free there and an extra license on X5.
 
 72
-00:05:17.575 --> 00:05:23.005
+00:05:20.045 --> 00:05:25.475
 And one setting you must change: the
 default signing algorithm is RSA with SHA-1,
 
 73
-00:05:23.005 --> 00:05:26.013
+00:05:25.475 --> 00:05:28.483
 so pick something
 stronger before you sign.
 
 74
-00:05:26.013 --> 00:05:29.090
+00:05:28.483 --> 00:05:31.560
 Next, DHCP and IPAM.
 
 75
-00:05:32.840 --> 00:05:34.365
+00:05:35.310 --> 00:05:36.835
 DHCP first.
 
 76
-00:05:34.365 --> 00:05:37.123
+00:05:36.835 --> 00:05:39.593
 Failover peers talk to
 each other directly;
 
 77
-00:05:37.123 --> 00:05:40.953
+00:05:39.593 --> 00:05:43.423
 the Grid Master isn't involved,
 whatever older material says.
 
 78
-00:05:40.953 --> 00:05:46.175
+00:05:43.423 --> 00:05:48.645
 But failover is IPv4 only, which
 matters under the IPv6 mandate,
 
 79
-00:05:46.175 --> 00:05:48.439
+00:05:48.645 --> 00:05:50.909
 though Windows has the same gap.
 
 80
-00:05:48.439 --> 00:05:53.403
+00:05:50.909 --> 00:05:55.873
 Lease history is archived, which is the
 address-to-asset record NIST asks for.
 
 81
-00:05:53.403 --> 00:05:57.217
+00:05:55.873 --> 00:05:59.687
 On the IPAM side, a network view
 is a single routing domain,
 
 82
-00:05:57.217 --> 00:06:02.510
+00:05:59.687 --> 00:06:04.980
 and discovery tools read both the network
 and the clouds, though the deeper device
 
 83
-00:06:02.510 --> 00:06:07.491
+00:06:04.980 --> 00:06:09.961
 discovery needs its own license and
 dedicated appliances, so budget for that.
 
 84
-00:06:07.491 --> 00:06:09.536
+00:06:09.961 --> 00:06:12.006
 Two corrections to common claims:
 
 85
-00:06:09.536 --> 00:06:13.190
+00:06:12.006 --> 00:06:15.660
 separate network views permit
 overlap, they don't prevent it.
 
 86
-00:06:13.190 --> 00:06:17.528
+00:06:15.660 --> 00:06:19.998
 And the AWS address-management
 integration excludes GovCloud.
 
 87
-00:06:17.528 --> 00:06:19.790
+00:06:19.998 --> 00:06:22.197
 Now, the security layer.
 
 88
-00:06:23.540 --> 00:06:27.865
+00:06:25.750 --> 00:06:30.075
 Infoblox Threat Defense is the
 DNS-layer security product.
 
 89
-00:06:27.865 --> 00:06:31.078
+00:06:30.075 --> 00:06:33.288
 It blocks bad names, shares
 threat intelligence,
 
 90
-00:06:31.078 --> 00:06:36.540
+00:06:33.288 --> 00:06:38.750
 and detects things like DNS tunneling,
 data exfiltration and command-and-control.
 
 91
-00:06:36.540 --> 00:06:42.297
+00:06:38.750 --> 00:06:44.507
 It runs from the cloud or on premises, and
 one detection mode streams DNS metadata,
 
 92
-00:06:42.297 --> 00:06:45.218
+00:06:44.507 --> 00:06:47.428
 including client addresses, to the cloud,
 
 93
-00:06:45.218 --> 00:06:48.827
+00:06:47.428 --> 00:06:51.037
 so treat that as a boundary
 decision, not a checkbox.
 
 94
-00:06:48.827 --> 00:06:53.277
+00:06:51.037 --> 00:06:55.487
 Licensing comes in four tiers, with
 the cloud pieces in the upper two.
 
 95
-00:06:53.277 --> 00:06:58.284
+00:06:55.487 --> 00:07:00.494
 There's one strong independent signal:
 Google Cloud's own documentation
 
 96
-00:06:58.284 --> 00:07:02.790
+00:07:00.494 --> 00:07:05.000
 describes its DNS Armor threat
 detection as powered by Infoblox.
 
 97
-00:07:02.790 --> 00:07:07.128
+00:07:05.000 --> 00:07:09.338
 Then there are the marketing figures about
 how many threats it stops and how early.
 
 98
-00:07:07.128 --> 00:07:09.442
+00:07:09.338 --> 00:07:11.652
 Nobody independent has verified them,
 
 99
-00:07:09.442 --> 00:07:12.560
+00:07:11.652 --> 00:07:14.770
 so keep them out of
 anything an assessor reads.
 
 100
-00:07:16.310 --> 00:07:20.748
+00:07:18.520 --> 00:07:22.958
 Automation and logging decide whether
 the platform can be governed at scale.
 
 101
-00:07:20.748 --> 00:07:25.185
+00:07:22.958 --> 00:07:27.395
 On automation, Infoblox is
 ahead of the other DDI vendors.
 
 102
-00:07:25.185 --> 00:07:28.624
+00:07:27.395 --> 00:07:30.834
 NIOS has a REST API with
 modern sign-in from 9.1,
 
 103
-00:07:28.624 --> 00:07:34.758
+00:07:30.834 --> 00:07:36.968
 and the Terraform provider moved to a 3.0
 beta on October thirteenth that covers
 
 104
-00:07:34.758 --> 00:07:40.985
+00:07:36.968 --> 00:07:43.195
 both NIOS and Universal DDI but isn't
 backward compatible, so plan that migration.
 
 105
-00:07:40.985 --> 00:07:44.010
+00:07:43.195 --> 00:07:46.220
 Ansible and ServiceNow
 integrations exist too.
 
 106
-00:07:44.010 --> 00:07:45.698
+00:07:46.220 --> 00:07:47.908
 Logging has sharper edges.
 
 107
-00:07:45.698 --> 00:07:50.861
+00:07:47.908 --> 00:07:53.071
 Full query logging adds load, the dnstap
 stream drops logs if its receiver is down,
 
 108
-00:07:50.861 --> 00:07:54.020
+00:07:53.071 --> 00:07:56.230
 and the built-in reporting
 appliances lock after
 
 109
-00:07:54.020 --> 00:07:56.948
+00:07:56.230 --> 00:07:59.158
 repeated overruns of
 their daily ingest caps.
 
 110
-00:07:56.948 --> 00:08:01.886
+00:07:59.158 --> 00:08:04.096
 So for federal retention, send logs to
 the SIEM and size reporting deliberately.
 
 111
-00:08:01.886 --> 00:08:03.860
+00:08:04.096 --> 00:08:06.070
 That completes the platform.
 
 112
-00:08:07.610 --> 00:08:10.273
+00:08:09.820 --> 00:08:12.483
 Module 2 is the case for Infoblox.
 
 113
-00:08:10.273 --> 00:08:13.827
+00:08:12.483 --> 00:08:16.037
 We'll map each federal requirement
 to an Infoblox feature,
 
 114
-00:08:13.827 --> 00:08:18.196
+00:08:16.037 --> 00:08:20.406
 read exactly what the FedRAMP listing
 covers, compare the competition,
 
 115
-00:08:18.196 --> 00:08:23.440
+00:08:20.406 --> 00:08:25.650
 and lay out the risks, because a recommendation
 that hides its risks isn't usable.
 
 116
-00:08:27.190 --> 00:08:30.177
+00:08:29.400 --> 00:08:32.387
 This is the core of the
 argument: each requirement,
 
 117
-00:08:30.177 --> 00:08:33.529
+00:08:32.387 --> 00:08:35.739
 the Infoblox feature that
 delivers it, and what to watch.
 
 118
-00:08:33.529 --> 00:08:38.538
+00:08:35.739 --> 00:08:40.748
 Signing and resilient DNS map to the
 Grid Master and Grid replication,
 
 119
-00:08:38.538 --> 00:08:43.391
+00:08:40.748 --> 00:08:45.601
 but candidate promotion is manual,
 so it belongs in a tested runbook.
 
 120
-00:08:43.391 --> 00:08:47.113
+00:08:45.601 --> 00:08:49.323
 Encrypted DNS works on X6 hardware only.
 
 121
-00:08:47.113 --> 00:08:51.613
+00:08:49.323 --> 00:08:53.823
 Protective DNS forwarding works
 per view, but no Infoblox document
 
 122
-00:08:51.613 --> 00:08:55.763
+00:08:53.823 --> 00:08:57.973
 was found on encrypted forwarding
 to CISA, so confirm it in a lab.
 
 123
-00:08:55.763 --> 00:09:00.440
+00:08:57.973 --> 00:09:02.650
 Logging and inventory are well covered,
 with the caps and hardware we just saw.
 
 124
-00:09:00.440 --> 00:09:04.816
+00:09:02.650 --> 00:09:07.026
 IPv6 is there, but without DHCP failover.
 
 125
-00:09:04.816 --> 00:09:09.963
+00:09:07.026 --> 00:09:12.173
 And validated cryptography is the real
 gap, with no active certificate today.
 
 126
-00:09:09.963 --> 00:09:15.005
+00:09:12.173 --> 00:09:17.215
 Still, seven of eight requirements
 land on one platform and one database.
 
 127
-00:09:15.005 --> 00:09:17.460
+00:09:17.215 --> 00:09:19.670
 That consolidation is the case.
 
 128
-00:09:21.210 --> 00:09:25.268
+00:09:23.420 --> 00:09:27.478
 FedRAMP is the most misquoted
 part of any Infoblox proposal,
 
 129
-00:09:25.268 --> 00:09:26.810
+00:09:27.478 --> 00:09:29.020
 so let's read the record.
 
 130
-00:09:26.810 --> 00:09:32.682
+00:09:29.020 --> 00:09:34.892
 The Marketplace lists Infoblox Government
 Cloud as FedRAMP Certified at Moderate,
 
 131
-00:09:32.682 --> 00:09:38.135
+00:09:34.892 --> 00:09:40.345
 as SaaS in AWS GovCloud, with one agency
 authorization and a reuse count of zero.
 
 132
-00:09:38.135 --> 00:09:41.603
+00:09:40.345 --> 00:09:43.813
 It covers Universal DDI
 and some security services,
 
 133
-00:09:41.603 --> 00:09:46.522
+00:09:43.813 --> 00:09:48.732
 but not everything; ask Infoblox for
 the authorization boundary diagram.
 
 134
-00:09:46.522 --> 00:09:50.851
+00:09:48.732 --> 00:09:53.061
 And the biggest point: NIOS appliances
 and virtual appliances on agency
 
 135
-00:09:50.851 --> 00:09:55.611
+00:09:53.061 --> 00:09:57.821
 infrastructure aren't a cloud service,
 so no FedRAMP authorization covers them.
 
 136
-00:09:55.611 --> 00:10:00.548
+00:09:57.821 --> 00:10:02.758
 They sit inside the agency's own boundary,
 and that's the path for High systems.
 
 137
-00:10:00.548 --> 00:10:04.348
+00:10:02.758 --> 00:10:06.558
 With reuse at zero, expect
 to do your own ATO work.
 
 138
-00:10:04.348 --> 00:10:09.560
+00:10:06.558 --> 00:10:12.196
 Ask, too, for a list of features the
 FedRAMP instance has versus commercial.
 
 139
-00:10:13.310 --> 00:10:18.213
+00:10:16.330 --> 00:10:21.233
 A narrower question: if an agency buys
 Trinzic, the physical appliances,
 
 140
-00:10:18.213 --> 00:10:22.035
+00:10:21.233 --> 00:10:25.055
 how well does the hardware
 fit the workbook's DNS design?
 
 141
-00:10:22.035 --> 00:10:26.759
+00:10:25.055 --> 00:10:29.779
 The Grid gives one shared database with
 an HA Grid Master and a candidate,
 
 142
-00:10:26.759 --> 00:10:31.169
+00:10:29.779 --> 00:10:34.189
 though promotion is manual and
 Infoblox publishes no scale limits,
 
 143
-00:10:31.169 --> 00:10:32.822
+00:10:34.189 --> 00:10:35.842
 so size it with the vendor.
 
 144
-00:10:32.822 --> 00:10:36.696
+00:10:35.842 --> 00:10:39.716
 Domain controllers can send
 Kerberos-signed updates to it,
 
 145
-00:10:36.696 --> 00:10:39.384
+00:10:39.716 --> 00:10:42.404
 signing is central, and IPAM is built in.
 
 146
-00:10:39.384 --> 00:10:44.405
+00:10:42.404 --> 00:10:47.425
 The watch points are the ones we've
 seen: change the signing default, X6 for
 
 147
-00:10:44.405 --> 00:10:50.010
+00:10:47.425 --> 00:10:53.030
 free encrypted DNS, dedicated appliances
 for deep discovery, and reporting caps.
 
 148
-00:10:50.010 --> 00:10:54.773
+00:10:53.030 --> 00:10:57.793
 Trinzic sits inside the agency's
 boundary, outside the FedRAMP listing.
 
 149
-00:10:54.773 --> 00:10:59.268
+00:10:57.793 --> 00:11:02.288
 And its FIPS 140-2 certificate
 went historical in September,
 
 150
-00:10:59.268 --> 00:11:01.335
+00:11:02.288 --> 00:11:04.355
 with newer modules pending.
 
 151
-00:11:01.335 --> 00:11:03.190
+00:11:04.355 --> 00:11:06.210
 Next, the clouds.
 
 152
-00:11:06.940 --> 00:11:12.002
+00:11:09.960 --> 00:11:15.022
 Can Trinzic run an agency's DDI alone
 once workloads move to the clouds?
 
 153
-00:11:12.002 --> 00:11:14.203
+00:11:15.022 --> 00:11:17.223
 On its own, it can see into them,
 
 154
-00:11:14.203 --> 00:11:19.890
+00:11:17.223 --> 00:11:22.910
 discovering networks and importing zones
 one way, but it can't own cloud DNS.
 
 155
-00:11:19.890 --> 00:11:23.258
+00:11:22.910 --> 00:11:26.278
 There are three ways to
 extend it, and they combine:
 
 156
-00:11:23.258 --> 00:11:26.544
+00:11:26.278 --> 00:11:29.564
 virtual appliances in each
 cloud, Universal DDI,
 
 157
-00:11:26.544 --> 00:11:30.651
+00:11:29.564 --> 00:11:33.671
 which is the only Infoblox path
 that writes back to cloud DNS,
 
 158
-00:11:30.651 --> 00:11:35.415
+00:11:33.671 --> 00:11:38.435
 or native cloud resolvers wired to
 the Grid with forwarding both ways.
 
 159
-00:11:35.415 --> 00:11:38.552
+00:11:38.435 --> 00:11:41.572
 The design guidance is
 this: mostly on premises,
 
 160
-00:11:38.552 --> 00:11:43.218
+00:11:41.572 --> 00:11:46.238
 use native resolvers with forwarding;
 hybrid, add virtual appliances;
 
 161
-00:11:43.218 --> 00:11:47.643
+00:11:46.238 --> 00:11:50.663
 multi-cloud at Moderate, add Universal
 DDI; in GovCloud at Moderate,
 
 162
-00:11:47.643 --> 00:11:52.952
+00:11:50.663 --> 00:11:55.972
 where the program's AWS workloads run,
 confirm the government edition supports
 
 163
-00:11:52.952 --> 00:11:57.940
+00:11:55.972 --> 00:12:00.960
 those accounts first; and for FedRAMP
 High, don't depend on the Moderate SaaS.
 
 164
-00:11:57.940 --> 00:12:00.900
+00:12:00.960 --> 00:12:03.860
 The Trinzic explainer
 has the full reasoning.
 
 165
-00:12:04.650 --> 00:12:08.038
+00:12:07.480 --> 00:12:10.868
 Now the assurance evidence,
 checked on October twenty-second.
 
 166
-00:12:08.038 --> 00:12:13.530
+00:12:10.868 --> 00:12:16.360
 There's no C I S Benchmark for NIOS, so
 the hardening baseline is the agency's
 
 167
-00:12:13.530 --> 00:12:18.751
+00:12:16.360 --> 00:12:21.581
 own settings, drawn from NIST's DNS
 guide and Infoblox's documentation.
 
 168
-00:12:18.751 --> 00:12:24.140
+00:12:21.581 --> 00:12:26.970
 Infoblox does have two current STIGs,
 which neither BlueCat nor EfficientIP has;
 
 169
-00:12:24.140 --> 00:12:26.875
+00:12:26.970 --> 00:12:29.705
 they're High only, but
 useful cross-checks.
 
 170
-00:12:26.875 --> 00:12:31.037
+00:12:29.705 --> 00:12:33.867
 FIPS 140 is the weak spot,
 so let's say it plainly.
 
 171
-00:12:31.037 --> 00:12:33.726
+00:12:33.867 --> 00:12:36.556
 Infoblox has no active certificate today.
 
 172
-00:12:33.726 --> 00:12:40.453
+00:12:36.556 --> 00:12:43.283
 Its FIPS 140-2 certificates moved to the
 historical list with the September 21,
 
 173
-00:12:40.453 --> 00:12:46.250
+00:12:43.283 --> 00:12:49.080
 2026 sunset, and four FIPS 140-3
 submissions are still in NIST's queue.
 
 174
-00:12:46.250 --> 00:12:52.112
+00:12:49.080 --> 00:12:54.942
 There's no current NIAP certificate
 either, with NIOS 9.0 in evaluation.
 
 175
-00:12:52.112 --> 00:12:56.795
+00:12:54.942 --> 00:12:59.625
 And a note on NIST's DNS deployment guide:
 it's the best practical guide we have,
 
 176
-00:12:56.795 --> 00:12:59.991
+00:12:59.625 --> 00:13:02.821
 but two of its three authors
 are Infoblox employees,
 
 177
-00:12:59.991 --> 00:13:04.660
+00:13:02.821 --> 00:13:07.931
 so disclose that whenever you cite
 it in support of choosing Infoblox.
 
 178
-00:13:08.410 --> 00:13:09.872
+00:13:12.660 --> 00:13:14.122
 Here's a fair comparison.
 
 179
-00:13:09.872 --> 00:13:14.392
+00:13:14.122 --> 00:13:18.642
 On FedRAMP, Infoblox is the only
 dedicated DDI vendor with a listing,
 
 180
-00:13:14.392 --> 00:13:19.235
+00:13:18.642 --> 00:13:23.485
 though the hyperscalers' government
 clouds sit at High, a higher ceiling.
 
 181
-00:13:19.235 --> 00:13:27.485
+00:13:23.485 --> 00:13:31.735
 On FIPS 140, BlueCat leads with an active
 FIPS 140-3 certificate valid to 2029.
 
 182
-00:13:27.485 --> 00:13:30.761
+00:13:31.735 --> 00:13:35.011
 Infoblox is the only
 one with its own STIGs,
 
 183
-00:13:30.761 --> 00:13:35.347
+00:13:35.011 --> 00:13:39.597
 a High only reference, and has
 the broadest DNS security set.
 
 184
-00:13:35.347 --> 00:13:37.835
+00:13:39.597 --> 00:13:42.085
 On automation, it has the deepest.
 
 185
-00:13:37.835 --> 00:13:43.523
+00:13:42.085 --> 00:13:47.773
 DHCPv6 failover is missing everywhere
 we checked, so it's no differentiator.
 
 186
-00:13:43.523 --> 00:13:45.765
+00:13:47.773 --> 00:13:50.015
 And alternatives do win in places:
 
 187
-00:13:45.765 --> 00:13:50.409
+00:13:50.015 --> 00:13:54.659
 BlueCat's Micetro manages existing
 Windows and BIND servers in place,
 
 188
-00:13:50.409 --> 00:13:54.573
+00:13:54.659 --> 00:13:58.823
 and a single-cloud workload may
 need no third-party plane at all.
 
 189
-00:13:54.573 --> 00:13:58.724
+00:13:58.823 --> 00:14:02.974
 So the fair claim is a strong
 default for a hybrid federal estate,
 
 190
-00:13:58.724 --> 00:14:00.447
+00:14:02.974 --> 00:14:04.697
 not the only viable choice.
 
 191
-00:14:00.447 --> 00:14:01.960
+00:14:04.697 --> 00:14:06.210
 Now the risks.
 
 192
-00:14:05.710 --> 00:14:09.460
+00:14:09.960 --> 00:14:13.710
 Now the risks, stated plainly,
 with how to manage each.
 
 193
-00:14:09.460 --> 00:14:14.535
+00:14:13.710 --> 00:14:18.785
 First, cryptographic validation:
 no active FIPS certificate today.
 
 194
-00:14:14.535 --> 00:14:17.962
+00:14:18.785 --> 00:14:22.212
 If your system needs validated
 cryptography at award,
 
 195
-00:14:17.962 --> 00:14:22.532
+00:14:22.212 --> 00:14:26.782
 tie go-live to the issued certificate,
 or carry the gap as a dated POA&M item,
 
 196
-00:14:22.532 --> 00:14:25.960
+00:14:26.782 --> 00:14:30.210
 and ask which NIOS versions
 the pending modules cover.
 
 197
-00:14:25.960 --> 00:14:28.464
+00:14:30.210 --> 00:14:32.714
 Second, no current NIAP certificate,
 
 198
-00:14:28.464 --> 00:14:33.223
+00:14:32.714 --> 00:14:37.473
 and the CDM product list is closed,
 so don't promise anyone that status.
 
 199
-00:14:33.223 --> 00:14:38.941
+00:14:37.473 --> 00:14:43.191
 Third, vulnerabilities: NIOS has had CVEs
 rated as high as 9.8, though none is
 
 200
-00:14:38.941 --> 00:14:45.034
+00:14:43.191 --> 00:14:49.284
 in CISA's known exploited catalog, so
 write the patch cadence into the ATO plan.
 
 201
-00:14:45.034 --> 00:14:49.748
+00:14:49.284 --> 00:14:53.998
 Fourth, NIOS runs on BIND, so ask
 for a BIND advisory commitment.
 
 202
-00:14:49.748 --> 00:14:53.910
+00:14:53.998 --> 00:14:58.160
 And fifth, the SaaS tops out
 at Moderate with zero reuse.
 
 203
-00:14:57.660 --> 00:15:01.822
+00:15:01.910 --> 00:15:06.072
 The second set of risks is about
 cost, capacity and features.
 
 204
-00:15:01.822 --> 00:15:07.574
+00:15:06.072 --> 00:15:11.824
 Universal DDI licensing uses subscription
 tokens that expire at the end of the term,
 
 205
-00:15:07.574 --> 00:15:12.585
+00:15:11.824 --> 00:15:16.835
 so model total cost over three to five
 years, including a hardware refresh.
 
 206
-00:15:12.585 --> 00:15:15.498
+00:15:16.835 --> 00:15:19.748
 Size the reporting tier
 for the retention you need,
 
 207
-00:15:15.498 --> 00:15:17.510
+00:15:19.748 --> 00:15:21.760
 or make the SIEM the system of record.
 
 208
-00:15:17.510 --> 00:15:22.527
+00:15:21.760 --> 00:15:26.777
 Plan the hardware refresh around encrypted
 DNS, put a stronger signing algorithm
 
 209
-00:15:22.527 --> 00:15:27.397
+00:15:26.777 --> 00:15:31.647
 in the build standard, and keep Grid Manager
 runbooks for what the Portal can't do.
 
 210
-00:15:27.397 --> 00:15:31.373
+00:15:31.647 --> 00:15:35.623
 Ignore stale collateral and cite
 only the Marketplace record.
 
 211
-00:15:31.373 --> 00:15:34.519
+00:15:35.623 --> 00:15:38.769
 Then turn the risks into
 contract obligations:
 
 212
-00:15:34.519 --> 00:15:39.601
+00:15:38.769 --> 00:15:43.851
 a certificate timeline with a remedy if
 it slips, a BIND advisory commitment,
 
 213
-00:15:39.601 --> 00:15:43.820
+00:15:43.851 --> 00:15:48.070
 the FedRAMP boundary diagram,
 and a data export guarantee.
 
 214
-00:15:47.570 --> 00:15:52.333
+00:15:51.820 --> 00:15:56.583
 Part 2 is about divisions under
 central governance, starting with NIOS.
 
 215
-00:15:52.333 --> 00:15:56.917
+00:15:56.583 --> 00:16:01.167
 Most agencies aren't one network, and a
 central plane only works if divisions can
 
 216
-00:15:56.917 --> 00:16:01.790
+00:16:01.167 --> 00:16:06.040
 still do their jobs through it, because a
 division that can't will work around it.
 
 217
-00:16:05.540 --> 00:16:09.616
+00:16:09.790 --> 00:16:13.866
 The NIOS permission model starts
 from the right place: everything is
 
 218
-00:16:09.616 --> 00:16:13.978
+00:16:13.866 --> 00:16:18.228
 denied by default, so a new group sees
 nothing until you grant it something.
 
 219
-00:16:13.978 --> 00:16:18.746
+00:16:18.228 --> 00:16:22.996
 Permissions can cover every object of a
 type, or one specific object and what's
 
 220
-00:16:18.746 --> 00:16:23.515
+00:16:22.996 --> 00:16:27.765
 inside it, and they inherit downward,
 with more specific settings overriding.
 
 221
-00:16:23.515 --> 00:16:26.778
+00:16:27.765 --> 00:16:31.028
 When permissions overlap,
 the first match wins.
 
 222
-00:16:26.778 --> 00:16:30.765
+00:16:31.028 --> 00:16:35.015
 So if one role grants read-only
 and a later role grants read-write
 
 223
-00:16:30.765 --> 00:16:34.903
+00:16:35.015 --> 00:16:39.153
 on the same records, the admin gets
 read-only, which can surprise you.
 
 224
-00:16:34.903 --> 00:16:38.680
+00:16:39.153 --> 00:16:42.930
 Be careful with the built-in
 DNS and DHCP admin roles,
 
 225
-00:16:38.680 --> 00:16:41.403
+00:16:42.930 --> 00:16:45.653
 which are far too broad for a division.
 
 226
-00:16:41.403 --> 00:16:45.899
+00:16:45.653 --> 00:16:50.149
 And the governance lever: only
 superusers create groups and roles,
 
 227
-00:16:45.899 --> 00:16:48.515
+00:16:50.149 --> 00:16:52.765
 so a division can't widen its own rights.
 
 228
-00:16:48.515 --> 00:16:50.410
+00:16:52.765 --> 00:16:54.660
 Next, the recipe.
 
 229
-00:16:54.160 --> 00:16:57.760
+00:16:58.410 --> 00:17:02.010
 Here's the recipe for scoping
 one admin group to one division.
 
 230
-00:16:57.760 --> 00:17:01.947
+00:17:02.010 --> 00:17:06.197
 Create a limited-access group with
 only the interfaces it needs;
 
 231
-00:17:01.947 --> 00:17:05.897
+00:17:06.197 --> 00:17:10.147
 help-desk staff can be restricted
 to running approved tasks.
 
 232
-00:17:05.897 --> 00:17:10.178
+00:17:10.147 --> 00:17:14.428
 Grant read-write on the division's
 own address space and its own zones,
 
 233
-00:17:10.178 --> 00:17:15.135
+00:17:14.428 --> 00:17:19.385
 with read-only on the parent view, and
 confine its service work to its own servers.
 
 234
-00:17:15.135 --> 00:17:17.385
+00:17:19.385 --> 00:17:21.635
 Leave everything else at the default deny.
 
 235
-00:17:17.385 --> 00:17:20.909
+00:17:21.635 --> 00:17:25.159
 Then the step people miss: turn
 on the Grid setting that makes
 
 236
-00:17:20.909 --> 00:17:24.785
+00:17:25.159 --> 00:17:29.035
 address records need rights on both
 the zone and the address block.
 
 237
-00:17:24.785 --> 00:17:27.715
+00:17:29.035 --> 00:17:31.964
 Without it, a division with
 write access to a shared
 
 238
-00:17:27.715 --> 00:17:30.923
+00:17:31.964 --> 00:17:35.173
 zone could point a name at
 another division's addresses.
 
 239
-00:17:30.923 --> 00:17:33.797
+00:17:35.173 --> 00:17:38.047
 That one setting is what
 keeps divisions honest.
 
 240
-00:17:33.797 --> 00:17:36.750
+00:17:38.047 --> 00:17:41.000
 Next, the constructs that separate them.
 
 241
-00:17:40.500 --> 00:17:43.317
+00:17:44.750 --> 00:17:47.567
 Three constructs separate
 divisions on NIOS,
 
 242
-00:17:43.317 --> 00:17:45.838
+00:17:47.567 --> 00:17:50.088
 and each has a rule
 that shapes the design.
 
 243
-00:17:45.838 --> 00:17:49.717
+00:17:50.088 --> 00:17:53.967
 Network views let two divisions
 hold the same addresses,
 
 244
-00:17:49.717 --> 00:17:54.834
+00:17:53.967 --> 00:17:59.084
 but a DHCP server serves only one view,
 so a division with overlapping space
 
 245
-00:17:54.834 --> 00:18:00.363
+00:17:59.084 --> 00:18:04.613
 needs its own DHCP servers, and nothing
 on NIOS enforces uniqueness across views.
 
 246
-00:18:00.363 --> 00:18:05.285
+00:18:04.613 --> 00:18:09.535
 DNS views give different answers to
 different clients, and the first match wins,
 
 247
-00:18:05.285 --> 00:18:09.238
+00:18:09.535 --> 00:18:13.488
 so a catch-all external view placed
 first hides the internal one.
 
 248
-00:18:09.238 --> 00:18:14.038
+00:18:13.488 --> 00:18:18.288
 And extensible attributes tag objects
 with things like Division or cost center.
 
 249
-00:18:14.038 --> 00:18:18.016
+00:18:18.288 --> 00:18:22.266
 Two cautions: a required tag
 can be skipped through the API,
 
 250
-00:18:18.016 --> 00:18:22.824
+00:18:22.266 --> 00:18:27.074
 so automation must enforce it, and
 tags drive reports, not permissions.
 
 251
-00:18:22.824 --> 00:18:25.425
+00:18:27.074 --> 00:18:29.675
 Access is always scoped by objects.
 
 252
-00:18:25.425 --> 00:18:27.170
+00:18:29.675 --> 00:18:31.420
 Next, approvals.
 
 253
-00:18:30.920 --> 00:18:33.413
+00:18:35.170 --> 00:18:37.663
 The approval workflow
 is how central keeps a
 
 254
-00:18:33.413 --> 00:18:36.108
+00:18:37.663 --> 00:18:40.358
 hand on division changes
 without doing the work.
 
 255
-00:18:36.108 --> 00:18:40.855
+00:18:40.358 --> 00:18:45.105
 A division submits, a central group
 approves, reschedules or rejects, and
 
 256
-00:18:40.855 --> 00:18:46.157
+00:18:45.105 --> 00:18:50.407
 approved tasks run with the submitter's
 own permissions and land in the audit log.
 
 257
-00:18:46.157 --> 00:18:51.373
+00:18:50.407 --> 00:18:55.623
 The riskiest operations, like signing
 zones, rolling keys, or resizing networks,
 
 258
-00:18:51.373 --> 00:18:55.957
+00:18:55.623 --> 00:19:00.207
 are blocked for submitters entirely,
 which suits a federal model well.
 
 259
-00:18:55.957 --> 00:18:56.945
+00:19:00.207 --> 00:19:01.195
 Now the gap.
 
 260
-00:18:56.945 --> 00:19:01.482
+00:19:01.195 --> 00:19:05.732
 Infoblox's own page says CSV
 imports do not require approvals.
 
 261
-00:19:01.482 --> 00:19:04.016
+00:19:05.732 --> 00:19:08.266
 Leave that permission
 in place and a division
 
 262
-00:19:04.016 --> 00:19:06.683
+00:19:08.266 --> 00:19:10.933
 can load a thousand records
 with no review at all.
 
 263
-00:19:06.683 --> 00:19:09.629
+00:19:10.933 --> 00:19:13.879
 So remove CSV import from
 every division group,
 
 264
-00:19:09.629 --> 00:19:13.332
+00:19:13.879 --> 00:19:17.582
 and give bulk loads to a central
 group under a change ticket.
 
 265
-00:19:13.332 --> 00:19:15.070
+00:19:17.582 --> 00:19:19.320
 Next, sign-in.
 
 266
-00:19:18.820 --> 00:19:21.452
+00:19:23.070 --> 00:19:25.702
 Who can sign in, and
 which group they land in,
 
 267
-00:19:21.452 --> 00:19:23.783
+00:19:25.702 --> 00:19:28.033
 is the other half of division scoping.
 
 268
-00:19:23.783 --> 00:19:28.900
+00:19:28.033 --> 00:19:33.150
 NIOS maps directory groups to its own
 admin groups, with the first match winning,
 
 269
-00:19:28.900 --> 00:19:33.396
+00:19:33.150 --> 00:19:37.646
 so an AD group per division can decide
 where an administrator belongs.
 
 270
-00:19:33.396 --> 00:19:36.282
+00:19:37.646 --> 00:19:40.532
 For federal staff, the important path is
 
 271
-00:19:36.282 --> 00:19:39.957
+00:19:40.532 --> 00:19:44.207
 certificate sign-in with
 PIV, checked against OCSP.
 
 272
-00:19:39.957 --> 00:19:42.536
+00:19:44.207 --> 00:19:46.786
 SAML works too, including with Entra,
 
 273
-00:19:42.536 --> 00:19:46.695
+00:19:46.786 --> 00:19:50.945
 where the user lands in the
 group whose name exactly matches.
 
 274
-00:19:46.695 --> 00:19:51.884
+00:19:50.945 --> 00:19:56.134
 A few things to test: certificate sign-in
 to the API can conflict with certain cloud
 
 275
-00:19:51.884 --> 00:19:54.784
+00:19:56.134 --> 00:19:59.034
 licenses, SAML-only users
 get no command line,
 
 276
-00:19:54.784 --> 00:19:58.905
+00:19:59.034 --> 00:20:03.155
 and it's not confirmed whether Entra
 sends the group name or its ID.
 
 277
-00:19:58.905 --> 00:20:03.090
+00:20:03.155 --> 00:20:07.770
 Order mappings carefully, and
 keep a local break-glass admin.
 
 278
-00:20:06.840 --> 00:20:09.503
+00:20:11.660 --> 00:20:14.323
 Three topics close the NIOS module.
 
 279
-00:20:09.503 --> 00:20:14.918
+00:20:14.323 --> 00:20:19.738
 First, a division still running Windows
 DNS and DHCP can be managed from the Grid,
 
 280
-00:20:14.918 --> 00:20:19.102
+00:20:19.738 --> 00:20:23.922
 with the division's group given
 rights on its own servers only,
 
 281
-00:20:19.102 --> 00:20:21.564
+00:20:23.922 --> 00:20:26.384
 not the system-wide Microsoft roles.
 
 282
-00:20:21.564 --> 00:20:25.574
+00:20:26.384 --> 00:20:30.394
 Second, what stays central in
 every design: the Grid Master,
 
 283
-00:20:25.574 --> 00:20:30.920
+00:20:30.394 --> 00:20:35.740
 DNSSEC keys and signing, security policy,
 the definitions of groups and roles,
 
 284
-00:20:30.920 --> 00:20:34.178
+00:20:35.740 --> 00:20:38.998
 sign-in policy, and the
 top-level address blocks.
 
 285
-00:20:34.178 --> 00:20:37.690
+00:20:38.998 --> 00:20:42.510
 Third, a limitation that
 surprises almost everyone.
 
 286
-00:20:37.690 --> 00:20:41.040
+00:20:42.510 --> 00:20:45.860
 NIOS reporting doesn't
 filter by permissions,
 
 287
-00:20:41.040 --> 00:20:46.153
+00:20:45.860 --> 00:20:50.973
 so a division with the reporting app
 sees agency-wide DNS and DHCP data.
 
 288
-00:20:46.153 --> 00:20:49.177
+00:20:50.973 --> 00:20:53.997
 That matters a great deal
 for a law-enforcement bureau.
 
 289
-00:20:49.177 --> 00:20:52.853
+00:20:53.997 --> 00:20:57.673
 So scope reporting by sharing
 dashboards per division instead.
 
 290
-00:20:52.853 --> 00:20:55.280
+00:20:57.673 --> 00:21:00.100
 Next, splitting by service.
 
 291
-00:20:59.030 --> 00:21:01.892
+00:21:03.850 --> 00:21:06.712
 Divisions aren't the only way to cut DDI.
 
 292
-00:21:01.892 --> 00:21:07.012
+00:21:06.712 --> 00:21:11.832
 Many agencies split it by service,
 with DNS, DHCP and IPAM teams working
 
 293
-00:21:07.012 --> 00:21:11.705
+00:21:11.832 --> 00:21:16.525
 across the whole agency, and NIOS
 supports that with the same model.
 
 294
-00:21:11.705 --> 00:21:15.843
+00:21:16.525 --> 00:21:20.663
 This is an illustrative design,
 not a validated configuration.
 
 295
-00:21:15.843 --> 00:21:21.981
+00:21:20.663 --> 00:21:26.801
 The DNS team gets its views, zones and
 DNS servers, with no network rights.
 
 296
-00:21:21.981 --> 00:21:26.977
+00:21:26.801 --> 00:21:31.797
 The DHCP team is where the catch is:
 a permission on a network also covers
 
 297
-00:21:26.977 --> 00:21:31.805
+00:21:31.797 --> 00:21:36.625
 its ranges, so grant the ranges and
 fixed addresses directly instead.
 
 298
-00:21:31.805 --> 00:21:34.917
+00:21:36.625 --> 00:21:39.737
 The IPAM team gets the address containers,
 
 299
-00:21:34.917 --> 00:21:38.955
+00:21:39.737 --> 00:21:43.775
 with an explicit deny on DHCP
 ranges if that team owns them.
 
 300
-00:21:38.955 --> 00:21:42.204
+00:21:43.775 --> 00:21:47.024
 And the same Grid-wide
 setting from before becomes
 
 301
-00:21:42.204 --> 00:21:45.530
+00:21:47.024 --> 00:21:50.350
 a deliberate check between
 the DNS and IPAM teams.
 
 302
-00:21:45.530 --> 00:21:47.620
+00:21:50.350 --> 00:21:52.440
 Next, combining both.
 
 303
-00:21:51.370 --> 00:21:56.070
+00:21:56.190 --> 00:22:00.890
 Service teams and divisions aren't
 alternatives; most agencies combine them,
 
 304
-00:21:56.070 --> 00:22:00.182
+00:22:00.890 --> 00:22:05.002
 because a grant can be scoped by
 service and by address space at once.
 
 305
-00:22:00.182 --> 00:22:02.145
+00:22:05.002 --> 00:22:06.965
 Again, it's illustrative.
 
 306
-00:22:02.145 --> 00:22:06.730
+00:22:06.965 --> 00:22:11.550
 The central DNS team keeps the
 agency's top zone and DNSSEC signing,
 
 307
-00:22:06.730 --> 00:22:12.398
+00:22:11.550 --> 00:22:17.218
 the central IPAM team keeps the top-level
 blocks and hands each division its own,
 
 308
-00:22:12.398 --> 00:22:15.983
+00:22:17.218 --> 00:22:20.803
 and divisions take over DHCP
 inside their own space.
 
 309
-00:22:15.983 --> 00:22:18.420
+00:22:20.803 --> 00:22:23.240
 On Universal DDI the picture changes,
 
 310
-00:22:18.420 --> 00:22:22.822
+00:22:23.240 --> 00:22:27.642
 and there's a documentation conflict
 over whether separate DNS and
 
 311
-00:22:22.822 --> 00:22:27.145
+00:22:27.642 --> 00:22:31.965
 DHCP roles are supported in this
 release, so confirm with Infoblox.
 
 312
-00:22:27.145 --> 00:22:32.441
+00:22:31.965 --> 00:22:37.261
 And one caution applies however you split:
 on NIOS, reports ignore permissions,
 
 313
-00:22:32.441 --> 00:22:36.108
+00:22:37.261 --> 00:22:40.928
 so anyone with the reporting
 app sees agency-wide data.
 
 314
-00:22:36.108 --> 00:22:38.420
+00:22:40.928 --> 00:22:43.240
 Now Universal DDI.
 
 315
-00:22:42.170 --> 00:22:47.220
+00:22:46.990 --> 00:22:52.040
 Module 4 covers divisions on Universal
 DDI, and the operating model.
 
 316
-00:22:47.220 --> 00:22:52.693
+00:22:52.040 --> 00:22:57.513
 We'll look at its access views and IPAM
 Federation, then four delegation patterns,
 
 317
-00:22:52.693 --> 00:22:56.530
+00:22:57.513 --> 00:23:01.350
 a worked example, who does
 what, and a rollout sequence.
 
 318
-00:23:00.280 --> 00:23:04.750
+00:23:05.100 --> 00:23:09.569
 On Universal DDI, the division
 construct is the access view,
 
 319
-00:23:04.750 --> 00:23:07.942
+00:23:09.569 --> 00:23:12.762
 a container for a
 division's DDI resources.
 
 320
-00:23:07.942 --> 00:23:10.874
+00:23:12.762 --> 00:23:15.694
 Corporate admins create
 one level of sub-views,
 
 321
-00:23:10.874 --> 00:23:14.406
+00:23:15.694 --> 00:23:19.226
 and divisional admins can't
 see anything outside theirs.
 
 322
-00:23:14.406 --> 00:23:17.855
+00:23:19.226 --> 00:23:22.675
 Assign an IP space and
 everything in it follows.
 
 323
-00:23:17.855 --> 00:23:23.327
+00:23:22.675 --> 00:23:28.147
 The constraints are significant: users
 and roles are defined only centrally,
 
 324
-00:23:23.327 --> 00:23:27.773
+00:23:28.147 --> 00:23:32.593
 access views can't be renamed or
 deleted, so name them carefully,
 
 325
-00:23:27.773 --> 00:23:31.193
+00:23:32.593 --> 00:23:36.013
 and service users with API
 keys can't log in to one.
 
 326
-00:23:31.193 --> 00:23:36.907
+00:23:36.013 --> 00:23:41.727
 The big gain over NIOS is IPAM Federation,
 which enforces address uniqueness
 
 327
-00:23:36.907 --> 00:23:43.055
+00:23:41.727 --> 00:23:47.875
 across Universal DDI, NIOS and cloud IPAM,
 including deliberate overlap behind NAT.
 
 328
-00:23:43.055 --> 00:23:46.517
+00:23:47.875 --> 00:23:51.337
 And remember the documentation
 conflict on supported roles.
 
 329
-00:23:46.517 --> 00:23:48.243
+00:23:51.337 --> 00:23:53.063
 Confirm it with Infoblox.
 
 330
-00:23:48.243 --> 00:23:50.260
+00:23:53.063 --> 00:23:55.080
 Next, the patterns.
 
 331
-00:23:54.010 --> 00:23:59.010
+00:23:58.830 --> 00:24:03.830
 Put together, these give four delegation
 patterns, and most agencies mix them.
 
 332
-00:23:59.010 --> 00:24:03.279
+00:24:03.830 --> 00:24:08.098
 Pattern A is one central Grid with
 scoped admin groups and approvals,
 
 333
-00:24:03.279 --> 00:24:07.547
+00:24:08.098 --> 00:24:12.367
 the default, with risks like permission
 sprawl and the import bypass.
 
 334
-00:24:07.547 --> 00:24:11.227
+00:24:12.367 --> 00:24:16.047
 Pattern B gives a division its
 own servers inside the Grid,
 
 335
-00:24:11.227 --> 00:24:15.673
+00:24:16.047 --> 00:24:20.493
 for local resilience, while signed
 zones still keep a central primary.
 
 336
-00:24:15.673 --> 00:24:19.851
+00:24:20.493 --> 00:24:24.671
 Pattern C gives a division its
 own network view or IP space,
 
 337
-00:24:19.851 --> 00:24:23.247
+00:24:24.671 --> 00:24:28.067
 the only way to hold
 overlapping address space.
 
 338
-00:24:23.247 --> 00:24:28.583
+00:24:28.067 --> 00:24:33.403
 And pattern D delegates a zone to servers
 the division runs itself: full autonomy,
 
 339
-00:24:28.583 --> 00:24:30.812
+00:24:33.403 --> 00:24:35.632
 but central loses the audit trail,
 
 340
-00:24:30.812 --> 00:24:34.236
+00:24:35.632 --> 00:24:39.056
 security policy coverage
 and signing for that zone.
 
 341
-00:24:34.236 --> 00:24:38.216
+00:24:39.056 --> 00:24:43.036
 Use A by default, B for
 resilience, C only for overlap,
 
 342
-00:24:38.216 --> 00:24:41.420
+00:24:43.036 --> 00:24:46.240
 and D only where autonomy is worth it.
 
 343
-00:24:45.170 --> 00:24:49.196
+00:24:49.990 --> 00:24:54.016
 Here's an illustrative design,
 not a validated configuration,
 
 344
-00:24:49.196 --> 00:24:51.407
+00:24:54.016 --> 00:24:56.227
 for an agency with four divisions.
 
 345
-00:24:51.407 --> 00:24:54.119
+00:24:56.227 --> 00:24:58.939
 Headquarters is the
 central operations team.
 
 346
-00:24:54.119 --> 00:24:57.356
+00:24:58.939 --> 00:25:02.176
 A law-enforcement bureau
 needs confidentiality,
 
 347
-00:24:57.356 --> 00:24:59.645
+00:25:02.176 --> 00:25:04.465
 so it gets its own servers, pattern B.
 
 348
-00:24:59.645 --> 00:25:03.132
+00:25:04.465 --> 00:25:07.952
 A regional office still
 runs Windows DNS and DHCP,
 
 349
-00:25:03.132 --> 00:25:07.045
+00:25:07.952 --> 00:25:11.865
 managed from the Grid with
 rights on those servers only.
 
 350
-00:25:07.045 --> 00:25:12.467
+00:25:11.865 --> 00:25:17.287
 And a research lab whose range overlaps
 headquarters gets its own network view
 
 351
-00:25:12.467 --> 00:25:17.807
+00:25:17.287 --> 00:25:22.627
 and DHCP servers, pattern C, with its zone
 delegated to its own servers, pattern D.
 
 352
-00:25:17.807 --> 00:25:20.813
+00:25:22.627 --> 00:25:25.633
 Across the Grid: object
 permissions turned on,
 
 353
-00:25:20.813 --> 00:25:24.529
+00:25:25.633 --> 00:25:29.349
 so headquarters can't point a
 name into the bureau's space,
 
 354
-00:25:24.529 --> 00:25:28.325
+00:25:29.349 --> 00:25:33.145
 no CSV import for any division,
 one approval workflow each,
 
 355
-00:25:28.325 --> 00:25:32.000
+00:25:33.145 --> 00:25:36.820
 and the bureau's data kept
 out of shared dashboards.
 
 356
-00:25:35.750 --> 00:25:36.675
+00:25:40.570 --> 00:25:41.495
 Who does what?
 
 357
-00:25:36.675 --> 00:25:41.217
+00:25:41.495 --> 00:25:46.037
 This matrix is adapted from the
 workbook's DNS responsibility matrix,
 
 358
-00:25:41.217 --> 00:25:45.837
+00:25:46.037 --> 00:25:50.657
 which separates deciding from doing,
 with a column added for divisions.
 
 359
-00:25:45.837 --> 00:25:49.508
+00:25:50.657 --> 00:25:54.328
 The CIO decides the platform
 and how divisions are scoped,
 
 360
-00:25:49.508 --> 00:25:53.333
+00:25:54.328 --> 00:25:58.153
 and the central DDI team builds
 it, with divisions consulted,
 
 361
-00:25:53.333 --> 00:25:56.775
+00:25:58.153 --> 00:26:01.595
 because a scope they can't
 work in becomes a workaround.
 
 362
-00:25:56.775 --> 00:26:01.463
+00:26:01.595 --> 00:26:06.283
 The authorizing official decides whether
 a cloud management plane is authorized.
 
 363
-00:26:01.463 --> 00:26:04.414
+00:26:06.283 --> 00:26:09.234
 The CISO decides the control requirements,
 
 364
-00:26:04.414 --> 00:26:08.324
+00:26:09.234 --> 00:26:13.144
 like signing and security policy,
 and central DDI runs them.
 
 365
-00:26:08.324 --> 00:26:11.910
+00:26:13.144 --> 00:26:16.730
 Standard record changes are
 where delegation pays off:
 
 366
-00:26:11.910 --> 00:26:15.650
+00:26:16.730 --> 00:26:20.470
 central defines them in advance,
 and divisions do the work.
 
 367
-00:26:15.650 --> 00:26:17.825
+00:26:20.470 --> 00:26:22.645
 High-impact changes stay central.
 
 368
-00:26:17.825 --> 00:26:23.950
+00:26:22.645 --> 00:26:28.770
 And an encrypted DNS exception with no
 end date goes to the authorizing official.
 
 369
-00:26:27.700 --> 00:26:32.124
+00:26:32.520 --> 00:26:36.944
 To close, the rollout follows the
 workbook's DNS migration order,
 
 370
-00:26:32.124 --> 00:26:37.467
+00:26:36.944 --> 00:26:42.287
 adapted for divisions: inventory everything
 first, build the central pieces,
 
 371
-00:26:37.467 --> 00:26:42.558
+00:26:42.287 --> 00:26:47.378
 coexist with the Windows servers in
 place, onboard divisions one at a time
 
 372
-00:26:42.558 --> 00:26:47.400
+00:26:47.378 --> 00:26:52.220
 starting with pattern A, federate
 the clouds, then harden and evidence.
 
 373
-00:26:47.400 --> 00:26:51.582
+00:26:52.220 --> 00:26:56.402
 The decisions to take now are the
 platform model for each impact level,
 
 374
-00:26:51.582 --> 00:26:55.476
+00:26:56.402 --> 00:27:00.296
 the delegation pattern per division,
 whether to wait for the FIPS
 
 375
-00:26:55.476 --> 00:26:58.937
+00:27:00.296 --> 00:27:03.757
 certificate or proceed with a
 POA&M, and where logs will live.
 
 376
-00:26:58.937 --> 00:27:03.576
+00:27:03.757 --> 00:27:08.396
 Then send Infoblox the procurement
 asks and lab-test the open questions.
 
 377
-00:27:03.576 --> 00:27:07.901
+00:27:08.396 --> 00:27:12.721
 In the program's analysis, Infoblox
 is one of the strongest ways to
 
 378
-00:27:07.901 --> 00:27:12.387
+00:27:12.721 --> 00:27:17.207
 build a governed DDI plane, as long
 as you manage its risks in the open.
 
 379
-00:27:12.387 --> 00:27:17.312
+00:27:17.207 --> 00:27:22.132
 This is research under review, not an
 endorsement by any federal agency.
 
 380
-00:27:17.312 --> 00:27:18.150
+00:27:22.132 --> 00:27:22.970
 Thank you.

@@ -1,40 +1,45 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.988
+00:00:00.100 --> 00:00:04.563
 Lab 2 uses a test tenant, never
 production, and the run only reads.
 
 2
-00:00:04.988 --> 00:00:10.104
-You register the reader app with the nine
-permissions, make one test activation
+00:00:04.563 --> 00:00:08.803
+A kit lab tool registers the reader
+app and grants its nine permissions;
 
 3
-00:00:10.104 --> 00:00:14.600
-of a low-tier role, and run the evidence
-twice, once before and once after.
+00:00:08.803 --> 00:00:13.239
+you make one test activation of a low-tier
+role, from PowerShell or My roles,
 
 4
-00:00:14.600 --> 00:00:18.756
+00:00:13.239 --> 00:00:16.438
+and run the evidence twice,
+once before and once after.
+
+5
+00:00:16.438 --> 00:00:20.447
 Then comes the real point of the lab:
 checking what the fixtures assumed,
 
-5
-00:00:18.756 --> 00:00:23.475
+6
+00:00:20.447 --> 00:00:25.000
 like which service name PIM's events carry
 and whether the request ID is filled in.
 
-6
-00:00:23.475 --> 00:00:26.296
+7
+00:00:25.000 --> 00:00:27.449
 Cross-check against PIM's own audit view,
 
-7
-00:00:26.296 --> 00:00:30.313
+8
+00:00:27.449 --> 00:00:30.938
 as Learn describes, then compare
 and package the two runs.
 
-8
-00:00:30.313 --> 00:00:34.060
+9
+00:00:30.938 --> 00:00:34.610
 Back it out, and in production,
 lock the retention policy.

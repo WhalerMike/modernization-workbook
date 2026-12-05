@@ -62,7 +62,7 @@ Now apply the plan to the fake, twice. The first run sends four requests, and th
 
 ## Slide 16 — Lab 2: a test tenant, report-only, then one ring
 
-Lab 2 uses a test tenant with a Premium trial, never production. You write a scope with one test app, by its enterprise application ID, and an egress range of exactly one address. A reading app plans with read permissions only. Then you add the write permission, apply twice, and confirm everything landed report-only. Generate sign-ins from inside and outside the range, and read them with a separate reader. After two clear weeks, enforce Ring 1 in its own change, and watch the outside sign-in get blocked. Then back it all out.
+Lab 2 uses a test tenant with a Premium trial, never production. You write a scope with one test app, by its enterprise application ID, and an egress range of exactly one address. A reading app, made with the kit's lab tools, plans with read permissions only. No app ever holds the write permission: a reviewer approves the plan's hash, and a person applies it, twice, then confirms everything landed report-only. Generate sign-ins from inside and outside the range, and read them with a separate reader. After two clear weeks, enforce Ring 1 in its own change, and watch the outside sign-in get blocked. Then back it all out.
 
 ## Slide 17 — Dangers, and the guard for each
 

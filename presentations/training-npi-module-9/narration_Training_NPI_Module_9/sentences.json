@@ -591,31 +591,31 @@
   ],
   [
    15.438,
-   8.475,
-   "Step two sends Microsoft Learn's Agent I D samples to the fake: twelve pass, none fail, and forty-nine of the file's other tests aren't run."
+   8.4,
+   "Step two sends Microsoft Learn's Agent I D samples to the fake: twelve pass, none fail, and fifty-two of the file's other tests aren't run."
   ],
   [
-   23.913,
+   23.837,
    2.388,
    "Step three lists what each task needs."
   ],
   [
-   26.3,
+   26.225,
    3.775,
    "The read task holds ten read permissions, and none ends in ReadWrite."
   ],
   [
-   30.075,
+   30.0,
    3.312,
    "The write task holds only the two policy permissions."
   ],
   [
-   33.388,
+   33.312,
    3.6,
    "Step four reads decision D N P six for each cloud."
   ],
   [
-   36.987,
+   36.913,
    8.65,
    "The worldwide and G C C clouds run in Agent I D mode, with agent identities generally available and agent Conditional Access in preview."
   ]
@@ -644,44 +644,44 @@
  ],
  "12": [
   [
-   0.05,
-   4.812,
+   0.1,
+   4.312,
    "Step eight dry-runs the agent Conditional Access plan with its approved hash."
   ],
   [
-   4.862,
-   11.3,
+   4.362,
+   10.25,
    "It would send exactly one request: a POST to the beta Conditional Access endpoint on the cloud's own Graph host, for the high-risk policy, because the other is already in place."
   ],
   [
-   16.163,
-   4.312,
+   14.613,
+   3.888,
    "Step nine runs the same command with the apply switch, against the fake."
   ],
   [
-   20.475,
-   8.825,
+   18.5,
+   8.262,
    "One write is sent, and the policy is created report-only, with a reminder to review its report-only results before any change of state."
   ],
   [
-   29.3,
-   9.688,
+   26.762,
+   9.2,
    "Then you pass a hash of zeros, one nobody approved, and the script refuses: the plan's hash isn't the approved one, and it won't run a plan nobody reviewed."
   ],
   [
-   38.987,
-   3.0,
+   35.962,
+   2.962,
    "Pasted line by line, your shell carries on."
   ],
   [
-   41.987,
-   4.838,
-   "Step ten runs every test: five hundred eleven pass, none fail."
+   38.925,
+   4.5,
+   "Step ten runs every test: five hundred sixty-seven pass, none fail."
   ],
   [
-   46.825,
-   1.837,
-   "Then delete the output folder."
+   43.425,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ],
  "16": [

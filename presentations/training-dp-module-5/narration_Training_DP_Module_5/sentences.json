@@ -2,21 +2,21 @@
  "1": [
   [
    0.1,
-   7.338,
-   "Welcome to Module 5 of the Data Platform and sequel Server Identity learning path: groups, roles and the perimeter."
+   7.438,
+   "Welcome to Module 6 of the Data Platform and sequel Server Identity learning path: groups, roles and the perimeter."
   ],
   [
-   7.388,
+   7.487,
    7.75,
    "You sort every Active Directory group that reaches Sequel Server into its Entra replacement, and keep privileged roles off rule-based groups."
   ],
   [
-   15.137,
+   15.238,
    6.6,
    "The module follows runbook R seven, and Chapter 5 of the developer workbook, Building sequel Server Identity."
   ],
   [
-   21.738,
+   21.837,
    1.762,
    "Take it after Module 4."
   ]
@@ -578,8 +578,8 @@
   ],
   [
    20.55,
-   4.275,
-   "Next, Module 6: N T L M and the S P Ns."
+   3.1,
+   "Next, Module 7: the application chain."
   ]
  ]
 }

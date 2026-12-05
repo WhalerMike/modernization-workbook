@@ -17,7 +17,7 @@
 | `narration_Training_PA_Module_8/` | `durations.json`, `sentences.json` and the per-slide caption tracks (the MP3s are on the edition's Release, not in git) |
 | `build.js` | The slides and their notes |
 
-The MP4 is on the videos Release, and the [module page](../../docs/training/privileged-access/08-evidence-and-drift.md) links the video. The narrated deck and the plain deck are on the edition 2026.11.5 Release. The narration runs about 15 minutes.
+The MP4 is on the videos Release, and the [module page](../../docs/training/privileged-access/08-evidence-and-drift.md) links the video. The narrated deck and the plain deck are on the edition 2026.11.5 Release. The narration runs about 15 minutes. Re-recorded on December 5, 2026, after the cleanup brought the slides and narration in line with the pages (#981).
 
 Build (Git Bash): `source /c/tmp/deckenv.sh`, then `FIT=1 node presentations/training-pa-module-8/build.js presentations/training-pa-module-8/Training_PA_Module_8.pptx`. Then `narrate.py` and `captions.py`, and on a workstation where PowerPoint is free, `qa_export.ps1`, `build_narrated.ps1` and `export_mp4.ps1`, as in the kit's README. The build runs the shared checks: title length and uniqueness, Sources length, and overflow warnings, including the code panel's width and height.
 

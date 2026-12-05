@@ -23,10 +23,10 @@ hide-description: true
 
 ## Week 3: provider notices
 
-- [Provider Notices](../../training/provider-notices/index.md) (Learning path, 9 modules, 8 hr 58 min). Nine modules: why notices go unread, one module per provider, routing, the digest and evidence, and an optional module on the deployment runbook, each with a lab on fixtures and a pointer to a lab in your own test environment.
+- [Provider Notices](../../training/provider-notices/index.md) (Learning path, 9 modules, 8 hr 57 min). Nine modules: why notices go unread, one module per provider, routing, the digest and evidence, and an optional module on the deployment runbook, each with a lab on fixtures and a pointer to a lab in your own test environment.
 - [Labs: Building Provider Notices](../../training/labs.md#pn) (Lab set, 14 labs). 14 hands-on labs across 7 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Provider Notices.
 
-*Milestone 3: about 8 hr 58 min.*
+*Milestone 3: about 8 hr 57 min.*
 
 ## Week 4: Global Secure Access
 
@@ -35,5 +35,5 @@ hide-description: true
 
 *Milestone 4: about 1 hr 32 min.*
 
-**Whole plan:** about 35 hr 14 min of reading and video, plus the labs.
+**Whole plan:** about 35 hr 13 min of reading and video, plus the labs.
 

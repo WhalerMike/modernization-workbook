@@ -35,6 +35,6 @@ Every policy page the chapter calls
 lists the global service that GCC uses.
 
 8
-00:00:27.462 --> 00:00:32.140
+00:00:27.462 --> 00:00:32.574
 The code never guesses: you pass the
 cloud, and it builds both hosts from it.

@@ -1,77 +1,78 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.713
+00:00:00.100 --> 00:00:03.650
 Step eight is the write path's
 dry run, as the pipeline.
 
 2
-00:00:03.713 --> 00:00:07.145
+00:00:03.650 --> 00:00:06.941
 You take the plan's hash, which
 in a real run a second person
 
 3
-00:00:07.145 --> 00:00:10.725
+00:00:06.941 --> 00:00:10.425
 would review and pass to you,
 and give it to the action script.
 
 4
-00:00:10.725 --> 00:00:14.763
+00:00:10.425 --> 00:00:14.061
 It reports four would-send
 lines, the pipeline's writes,
 
 5
-00:00:14.763 --> 00:00:19.250
+00:00:14.061 --> 00:00:18.100
 and refuses the fifth: the D M S
 A's completion is a person's step.
 
 6
-00:00:19.250 --> 00:00:20.363
+00:00:18.100 --> 00:00:19.325
 It sends nothing.
 
 7
-00:00:20.363 --> 00:00:23.982
+00:00:19.325 --> 00:00:22.712
 Step nine applies it to the
 fake, first as the pipeline,
 
 8
-00:00:23.982 --> 00:00:26.942
+00:00:22.712 --> 00:00:25.483
 which sends its four
 writes, then as a person,
 
 9
-00:00:26.942 --> 00:00:32.288
+00:00:25.483 --> 00:00:30.487
 which sends the completed migration for
 svc h r sync and refuses the other four.
 
 10
-00:00:32.288 --> 00:00:34.713
+00:00:30.487 --> 00:00:32.488
 Each run re-reads every write.
 
 11
-00:00:34.713 --> 00:00:38.449
+00:00:32.488 --> 00:00:36.012
 Then you pass a hash of zeros,
 a hash nobody approved.
 
 12
-00:00:38.449 --> 00:00:42.199
+00:00:36.012 --> 00:00:39.612
 The script refuses: the plan's
 hash isn't the approved one,
 
 13
-00:00:42.199 --> 00:00:44.725
+00:00:39.612 --> 00:00:42.038
 and it won't run a plan nobody reviewed.
 
 14
-00:00:44.725 --> 00:00:48.725
+00:00:42.038 --> 00:00:45.888
 Pasted line by line, your shell
 carries on after the refusal.
 
 15
-00:00:48.725 --> 00:00:53.863
+00:00:45.888 --> 00:00:50.388
 Step ten runs every test: five
-hundred forty-nine pass, none fail.
+hundred sixty-seven pass, none fail.
 
 16
-00:00:53.863 --> 00:00:55.750
-Then delete the output folder.
+00:00:50.388 --> 00:00:54.500
+There's nothing to clean up: the run's
+results stay in their own dated folder.

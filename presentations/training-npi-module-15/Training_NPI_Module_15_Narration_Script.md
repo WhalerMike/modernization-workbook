@@ -2,7 +2,7 @@
 
 ## Slide 1 — Module 15: Your first gMSA
 
-Welcome to Module 15 of the Non-Person Identity learning path: your first G M S A. First you set up the forest, once. Then you create a new G M S A for a new application. It teaches two parts of the companion guide Service Accounts: set it up once, and a new G M S A for a new workload, with Chapters 6 and 12 of the developer workbook. Take it after Module 1 and before Module 8.
+Welcome to Module 15 of the Non-Person Identity learning path: your first G M S A. First you set up the forest, once. Then you create a new G M S A for a new application. It teaches two parts of the companion guide Service Accounts: set it up once, and a new G M S A for a new workload, with Chapters 6 and 12 of the developer workbook. Module 1 is its only prerequisite. Working through the whole path, take it after Module 7 and before Module 8; if you're here for G M S As, take it first, after Module 1.
 
 ## Slide 2 — Why start from nothing
 

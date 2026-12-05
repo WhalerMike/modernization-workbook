@@ -1,64 +1,60 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.250
+00:00:00.100 --> 00:00:03.212
 Step seven dry-runs the plan
 with its approved hash.
 
 2
-00:00:03.250 --> 00:00:05.113
+00:00:03.212 --> 00:00:04.925
 It would send three requests.
 
 3
-00:00:05.113 --> 00:00:09.207
+00:00:04.925 --> 00:00:08.725
 Two are deletes, and look where they
 go: through the service principal
 
 4
-00:00:09.207 --> 00:00:13.087
+00:00:08.725 --> 00:00:12.325
 ending in one oh, which is Microsoft
 Graph's own service principal.
 
 5
-00:00:13.087 --> 00:00:16.048
+00:00:12.325 --> 00:00:15.039
 The removal goes through
 the resource, not the app,
 
 6
-00:00:16.048 --> 00:00:20.163
+00:00:15.039 --> 00:00:18.812
 the way Microsoft Learn's Delete
 app role assigned to reference says.
 
 7
-00:00:20.163 --> 00:00:23.551
+00:00:18.812 --> 00:00:22.162
 The third is a patch that
 narrows one delegated grant.
 
 8
-00:00:23.551 --> 00:00:27.313
+00:00:22.162 --> 00:00:25.525
 Step eight applies the plan to
 the fake, and three are sent.
 
 9
-00:00:27.313 --> 00:00:32.237
+00:00:25.525 --> 00:00:30.325
 Then it tries a hash nobody approved,
 all zeros, and the write path refuses:
 
 10
-00:00:32.237 --> 00:00:37.162
+00:00:30.325 --> 00:00:35.125
 the plan's hash isn't the approved one,
 so it won't run a plan nobody reviewed.
 
 11
-00:00:37.162 --> 00:00:42.063
+00:00:35.125 --> 00:00:39.650
 Step nine runs every test: five
-hundred eleven pass, none fail.
+hundred sixty-seven pass, none fail.
 
 12
-00:00:42.063 --> 00:00:43.899
-Then delete the output folder.
-
-13
-00:00:43.899 --> 00:00:47.690
-The owner review names owners,
-so don't leave it lying around.
+00:00:39.650 --> 00:00:43.780
+There's nothing to clean up: the run's
+results stay in their own dated folder.

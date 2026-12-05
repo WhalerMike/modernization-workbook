@@ -129,667 +129,672 @@ The code never guesses: you
 name the cloud explicitly,
 
 28
-00:01:46.522 --> 00:01:49.820
+00:01:46.522 --> 00:01:50.264
 and it refuses any name
 it doesn't recognize.
 
 29
-00:01:53.570 --> 00:01:55.682
+00:01:57.530 --> 00:01:59.642
 So what does the inventory actually read?
 
 30
-00:01:55.682 --> 00:02:00.293
+00:01:59.642 --> 00:02:04.253
 On the Microsoft Entra side: the role
 definitions, so every row gets a name;
 
 31
-00:02:00.293 --> 00:02:04.826
+00:02:04.253 --> 00:02:08.786
 the active assignments, with whether
 each one is assigned or activated,
 
 32
-00:02:04.826 --> 00:02:09.129
+00:02:08.786 --> 00:02:13.089
 direct or through a group, and when
 it ends; the eligible assignments,
 
 33
-00:02:09.129 --> 00:02:13.508
+00:02:13.089 --> 00:02:17.468
 with their expiration; and the
 members of each role-assignable group.
 
 34
-00:02:13.508 --> 00:02:16.965
+00:02:17.468 --> 00:02:20.925
 On the Azure side, two Resource
 Manager collections give
 
 35
-00:02:16.965 --> 00:02:20.570
+00:02:20.925 --> 00:02:24.530
 active and eligible role
 schedules for each scope you name.
 
 36
-00:02:20.570 --> 00:02:24.233
+00:02:24.530 --> 00:02:28.193
 Everything is on the stable,
 generally available versions.
 
 37
-00:02:24.233 --> 00:02:26.650
+00:02:28.193 --> 00:02:30.610
 Next, where the tier comes from.
 
 38
-00:02:30.400 --> 00:02:31.838
+00:02:34.360 --> 00:02:35.798
 Where does the tier come from?
 
 39
-00:02:31.838 --> 00:02:33.251
+00:02:35.798 --> 00:02:37.211
 Not from Microsoft.
 
 40
-00:02:33.251 --> 00:02:38.336
+00:02:37.211 --> 00:02:42.296
 Microsoft does label some roles as
 privileged, but that label is still a preview,
 
 41
-00:02:38.336 --> 00:02:40.340
+00:02:42.296 --> 00:02:44.300
 read through the beta endpoint,
 
 42
-00:02:40.340 --> 00:02:43.500
+00:02:44.300 --> 00:02:47.460
 so the program treats it as
 an input, not the answer.
 
 43
-00:02:43.500 --> 00:02:46.464
+00:02:47.460 --> 00:02:50.424
 The tiers live in a small
 file the program owns,
 
 44
-00:02:46.464 --> 00:02:51.350
+00:02:50.424 --> 00:02:55.310
 keyed by each role's template identifier,
 which is the same in every tenant.
 
 45
-00:02:51.350 --> 00:02:56.725
+00:02:55.310 --> 00:03:00.685
 Any role that isn't in the file is reported
 as unclassified, never assumed safe.
 
 46
-00:02:56.725 --> 00:03:01.184
+00:03:00.685 --> 00:03:05.144
 Azure roles get their tier from the
 workbook's privileged-access design,
 
 47
-00:03:01.184 --> 00:03:03.488
+00:03:05.144 --> 00:03:07.448
 a placement table by role and by scope.
 
 48
-00:03:03.488 --> 00:03:05.930
+00:03:07.448 --> 00:03:09.890
 Both are labeled design guidance.
 
 49
-00:03:09.680 --> 00:03:14.018
+00:03:13.640 --> 00:03:17.978
 Microsoft's starting point is Learn's
 page on listing role assignments.
 
 50
-00:03:14.018 --> 00:03:18.731
+00:03:17.978 --> 00:03:22.691
 It covers the admin center, PowerShell
 and Graph itself, and its all-roles
 
 51
-00:03:18.731 --> 00:03:23.993
+00:03:22.691 --> 00:03:27.953
 sample reads every role definition, then
 lists each role's assignments one by one.
 
 52
-00:03:23.993 --> 00:03:27.690
+00:03:27.953 --> 00:03:31.650
 For Azure, Learn says there's no
 single command for both kinds,
 
 53
-00:03:27.690 --> 00:03:31.018
+00:03:31.650 --> 00:03:34.978
 so you list eligible and
 active schedules separately.
 
 54
-00:03:31.018 --> 00:03:36.005
+00:03:34.978 --> 00:03:39.965
 Those samples only live inside the web
 page, so the repository pins the page's
 
 55
-00:03:36.005 --> 00:03:41.154
+00:03:39.965 --> 00:03:45.114
 source unmodified, checks its hash in a
 test, and watches for upstream changes.
 
 56
-00:03:41.154 --> 00:03:46.192
+00:03:45.114 --> 00:03:50.152
 A harness then runs the samples,
 exactly as published, against stand-ins.
 
 57
-00:03:46.192 --> 00:03:47.750
+00:03:50.152 --> 00:03:51.710
 Nothing signs in.
 
 58
-00:03:51.500 --> 00:03:53.262
+00:03:55.460 --> 00:03:57.222
 This is the heart of the chapter.
 
 59
-00:03:53.262 --> 00:03:56.545
+00:03:57.222 --> 00:04:00.505
 Run against the fixture tenant,
 Learn's sample lists the
 
 60
-00:03:56.545 --> 00:03:59.900
+00:04:00.505 --> 00:04:03.860
 active assignments well, so
 that part is kept as the model.
 
 61
-00:03:59.900 --> 00:04:02.080
+00:04:03.860 --> 00:04:06.040
 But it can't see eligibility at all,
 
 62
-00:04:02.080 --> 00:04:06.517
+00:04:06.040 --> 00:04:10.477
 and under PIM eligibility is where
 almost every human holder ends up,
 
 63
-00:04:06.517 --> 00:04:11.888
+00:04:10.477 --> 00:04:15.848
 so an active-only list shrinks as the project
 succeeds and stops being an inventory.
 
 64
-00:04:11.888 --> 00:04:15.564
+00:04:15.848 --> 00:04:19.524
 It also makes one call per
 role, never asks for every page,
 
 65
-00:04:15.564 --> 00:04:20.438
+00:04:19.524 --> 00:04:24.398
 and treats a group as a single holder,
 so the people behind it are invisible.
 
 66
-00:04:20.438 --> 00:04:23.290
+00:04:24.398 --> 00:04:27.250
 Each of those misses is pinned by a test.
 
 67
-00:04:27.040 --> 00:04:29.978
+00:04:31.000 --> 00:04:33.938
 The rest of the gaps are
 about trust and reach.
 
 68
-00:04:29.978 --> 00:04:33.973
+00:04:33.938 --> 00:04:37.933
 The sample prints raw identifiers
 with no names and no tier,
 
 69
-00:04:33.973 --> 00:04:36.665
+00:04:37.933 --> 00:04:40.625
 and a reviewer can't act on an identifier.
 
 70
-00:04:36.665 --> 00:04:40.640
+00:04:40.625 --> 00:04:44.600
 It signs in without naming a
 cloud or limiting its permissions.
 
 71
-00:04:40.640 --> 00:04:42.702
+00:04:44.600 --> 00:04:46.662
 Its transitive read uses beta,
 
 72
-00:04:42.702 --> 00:04:46.415
+00:04:46.662 --> 00:04:50.375
 on a worldwide host fixed in
 the code and never checked.
 
 73
-00:04:46.415 --> 00:04:48.297
+00:04:50.375 --> 00:04:52.257
 And it says nothing about Azure,
 
 74
-00:04:48.297 --> 00:04:52.277
+00:04:52.257 --> 00:04:56.237
 where Owner and User Access
 Administrator are just as privileged.
 
 75
-00:04:52.277 --> 00:04:56.471
+00:04:56.237 --> 00:05:00.431
 So the verdict is: keep Learn's page
 as the model and the cross-check,
 
 76
-00:04:56.471 --> 00:04:59.230
+00:05:00.431 --> 00:05:03.638
 but don't use its loop as the inventory.
 
 77
-00:05:02.980 --> 00:05:03.918
+00:05:07.570 --> 00:05:08.508
 Now the code.
 
 78
-00:05:03.918 --> 00:05:09.181
+00:05:08.508 --> 00:05:13.771
 It's one PowerShell module, two entry
 scripts, the call list and the tier map.
 
 79
-00:05:09.181 --> 00:05:13.510
+00:05:13.771 --> 00:05:18.100
 Every call goes through one reader,
 built for one task in one cloud,
 
 80
-00:05:13.510 --> 00:05:18.642
+00:05:18.100 --> 00:05:23.232
 and the only thing that touches the network
 is a small script block you hand it:
 
 81
-00:05:18.642 --> 00:05:21.930
+00:05:23.232 --> 00:05:26.520
 a live one for real runs, or
 a fake for labs and tests.
 
 82
-00:05:21.930 --> 00:05:25.255
+00:05:26.520 --> 00:05:29.845
 The reader enforces four
 rules, shown on the slide.
 
 83
-00:05:25.255 --> 00:05:28.701
+00:05:29.845 --> 00:05:33.291
 It only makes calls the
 task declares, only reads,
 
 84
-00:05:28.701 --> 00:05:34.410
+00:05:33.291 --> 00:05:39.000
 only sends its token to the cloud's own
 host, and always reads to the last page.
 
 85
-00:05:38.160 --> 00:05:43.098
+00:05:42.750 --> 00:05:47.688
 What comes out is one row per assignment,
 with everything a reviewer needs on it:
 
 86
-00:05:43.098 --> 00:05:46.897
+00:05:47.688 --> 00:05:51.487
 which plane, which role and tier,
 which scope, what state it's in,
 
 87
-00:05:46.897 --> 00:05:50.848
+00:05:51.487 --> 00:05:55.438
 when it ends, and whether it
 arrived directly or through a group.
 
 88
-00:05:50.848 --> 00:05:54.460
+00:05:55.438 --> 00:05:59.050
 The subtle part is counting
 each assignment exactly once.
 
 89
-00:05:54.460 --> 00:05:59.099
+00:05:59.050 --> 00:06:03.689
 Microsoft returns group-delivered
 assignments as their own active rows,
 
 90
-00:05:59.099 --> 00:06:02.522
+00:06:03.689 --> 00:06:07.112
 but the code expands the group
 itself, so it skips those.
 
 91
-00:06:02.522 --> 00:06:06.253
+00:06:07.112 --> 00:06:10.843
 And Azure returns the same
 schedule from more than one scope,
 
 92
-00:06:06.253 --> 00:06:09.760
+00:06:10.843 --> 00:06:14.350
 so the code removes duplicates
 and skips inherited rows.
 
 93
-00:06:09.760 --> 00:06:11.670
+00:06:14.350 --> 00:06:16.260
 Next, the findings.
 
 94
-00:06:15.420 --> 00:06:19.957
+00:06:20.010 --> 00:06:24.547
 Test-PaInventory turns those rows
 into the nine findings on the slide.
 
 95
-00:06:19.957 --> 00:06:24.730
+00:06:24.547 --> 00:06:29.320
 Two thresholds come straight from Learn:
 fewer than five Global Administrators,
 
 96
-00:06:24.730 --> 00:06:27.508
+00:06:29.320 --> 00:06:32.098
 and no more than three
 owners on a subscription.
 
 97
-00:06:27.508 --> 00:06:29.487
+00:06:32.098 --> 00:06:34.077
 Learn also backs the biggest one,
 
 98
-00:06:29.487 --> 00:06:34.035
+00:06:34.077 --> 00:06:38.625
 standing privilege in the top tiers
 outside a short, owned exceptions list,
 
 99
-00:06:34.035 --> 00:06:37.629
+00:06:38.625 --> 00:06:42.219
 and the root-scope finding,
 because elevating access hands
 
 100
-00:06:37.629 --> 00:06:41.370
+00:06:42.219 --> 00:06:45.960
 someone User Access Administrator
 over every subscription.
 
 101
-00:06:41.370 --> 00:06:46.415
+00:06:45.960 --> 00:06:51.005
 The rest are the program's own design,
 labeled that way: roles assigned straight
 
 102
-00:06:46.415 --> 00:06:51.740
+00:06:51.005 --> 00:06:56.330
 to people, badly named groups, unmapped
 roles, and eligibility that never ends.
 
 103
-00:06:55.490 --> 00:07:00.908
+00:07:00.080 --> 00:07:05.498
 Each run writes the inventory, the findings
 and a manifest the reviewer can check:
 
 104
-00:07:00.908 --> 00:07:05.840
+00:07:05.498 --> 00:07:10.430
 which task, which cloud, every request
 with its time, and a hash of every file.
 
 105
-00:07:05.840 --> 00:07:11.603
+00:07:10.430 --> 00:07:16.193
 The manifest names no one, but the inventory
 does, so treat the folder as sensitive.
 
 106
-00:07:11.603 --> 00:07:14.403
+00:07:16.193 --> 00:07:18.993
 The chapter's tests run
 with no tenant at all.
 
 107
-00:07:14.403 --> 00:07:17.730
+00:07:18.993 --> 00:07:22.320
 And here's an honest gap:
 Learn documents that the stable
 
 108
-00:07:17.730 --> 00:07:21.202
+00:07:22.320 --> 00:07:25.792
 members call doesn't return
 service principals in a group.
 
 109
-00:07:21.202 --> 00:07:23.940
+00:07:25.792 --> 00:07:28.530
 Neither workaround fits
 the reader's rules,
 
 110
-00:07:23.940 --> 00:07:27.880
+00:07:28.530 --> 00:07:32.470
 so that gap is recorded rather
 than quietly papered over.
 
 111
-00:07:31.630 --> 00:07:32.692
+00:07:36.220 --> 00:07:37.282
 Who is this for?
 
 112
-00:07:32.692 --> 00:07:34.856
+00:07:37.282 --> 00:07:39.446
 Developers build the read path.
 
 113
-00:07:34.856 --> 00:07:39.318
+00:07:39.446 --> 00:07:43.908
 Identity engineers and the I S
 S O's review what it produces.
 
 114
-00:07:39.318 --> 00:07:42.086
+00:07:43.908 --> 00:07:46.676
 The app's permissions are
 the union of its calls,
 
 115
-00:07:42.086 --> 00:07:46.205
+00:07:46.676 --> 00:07:50.795
 each the least privileged for the job,
 and nothing in the list can write.
 
 116
-00:07:46.205 --> 00:07:48.107
+00:07:50.795 --> 00:07:52.697
 One choice is worth noticing:
 
 117
-00:07:48.107 --> 00:07:53.655
+00:07:52.697 --> 00:07:58.245
 the basic user read permission is added
 alongside group members, because without it,
 
 118
-00:07:53.655 --> 00:07:57.855
+00:07:58.245 --> 00:08:02.445
 Learn says, a member comes back
 with only an identifier and a type.
 
 119
-00:07:57.855 --> 00:08:01.470
+00:08:02.445 --> 00:08:06.060
 If a member still comes back
 unnamed, the code keeps the row and
 
 120
-00:08:01.470 --> 00:08:05.500
+00:08:06.060 --> 00:08:10.090
 raises a warning rather than
 dropping someone who holds a role.
 
 121
-00:08:09.250 --> 00:08:15.188
+00:08:13.840 --> 00:08:19.778
 Lab 1 needs only a laptop: PowerShell
 7 and Pester, no tenant, no network.
 
 122
-00:08:15.188 --> 00:08:19.911
+00:08:19.778 --> 00:08:24.501
 First you run Learn's own samples against
 the stand-ins, and one test shows what
 
 123
-00:08:19.911 --> 00:08:24.562
+00:08:24.501 --> 00:08:29.152
 you'd otherwise take on trust: the
 eligible-only holders simply never appear.
 
 124
-00:08:24.562 --> 00:08:28.338
+00:08:29.152 --> 00:08:32.928
 Then you list the permissions,
 five of them, and none can write.
 
 125
-00:08:28.338 --> 00:08:33.374
+00:08:32.928 --> 00:08:37.964
 Finally you run the inventory against a
 fictional tenant with three Azure scopes.
 
 126
-00:08:33.374 --> 00:08:37.019
+00:08:37.964 --> 00:08:41.609
 It returns thirty rows across
 the tiers, ten findings,
 
 127
-00:08:37.019 --> 00:08:40.000
+00:08:41.609 --> 00:08:44.590
 seven warnings and one informational item.
 
 128
-00:08:40.000 --> 00:08:42.020
+00:08:44.590 --> 00:08:46.610
 Let's read those findings.
 
 129
-00:08:45.770 --> 00:08:48.795
+00:08:50.360 --> 00:08:53.385
 Reading the findings is
 where the rules become real.
 
 130
-00:08:48.795 --> 00:08:53.201
+00:08:53.385 --> 00:08:57.791
 Seven rows are standing privilege in
 the top tiers, including a service
 
 131
-00:08:53.201 --> 00:08:57.533
+00:08:57.791 --> 00:09:02.123
 principal whose exception nobody
 owns, so the exception doesn't count.
 
 132
-00:08:57.533 --> 00:09:00.695
+00:09:02.123 --> 00:09:05.285
 One Global Administrator
 also elevated to root.
 
 133
-00:09:00.695 --> 00:09:04.924
+00:09:05.285 --> 00:09:09.514
 There are five Global Administrators
 once the group's members are counted,
 
 134
-00:09:04.924 --> 00:09:06.970
+00:09:09.514 --> 00:09:11.560
 and five owners on one subscription.
 
 135
-00:09:06.970 --> 00:09:09.813
+00:09:11.560 --> 00:09:14.403
 The emergency account
 is only informational,
 
 136
-00:09:09.813 --> 00:09:12.582
+00:09:14.403 --> 00:09:17.172
 because it's a listed
 exception with an owner.
 
 137
-00:09:12.582 --> 00:09:17.021
+00:09:17.172 --> 00:09:21.611
 Then you watch the reader refuse an
 undeclared call and an unknown cloud.
 
 138
-00:09:17.021 --> 00:09:20.480
+00:09:21.611 --> 00:09:25.070
 The whole suite passes,
 three hundred thirty tests.
 
 139
-00:09:24.230 --> 00:09:27.488
+00:09:28.870 --> 00:09:32.033
 Lab 2 moves to a test tenant
 with fictional people,
 
 140
-00:09:27.488 --> 00:09:29.792
+00:09:32.033 --> 00:09:34.270
 never production, and it only reads.
 
 141
-00:09:29.792 --> 00:09:34.635
-You register the app in the tenant's own
-cloud with a certificate, grant exactly
+00:09:34.270 --> 00:09:38.539
+The kit's lab tools register the app
+in the tenant's own cloud with a test
 
 142
-00:09:34.635 --> 00:09:39.030
-the five permissions plus Reader on a
-test subscription, sign in, and run.
+00:09:38.539 --> 00:09:41.816
+certificate and grant
+exactly the five permissions;
 
 143
-00:09:39.030 --> 00:09:42.361
+00:09:41.816 --> 00:09:44.795
+add Reader on a test
+subscription, sign in, and run.
+
+144
+00:09:44.795 --> 00:09:48.100
 Then comes the useful part:
 download the admin center's
 
-144
-00:09:42.361 --> 00:09:45.543
+145
+00:09:48.100 --> 00:09:51.258
 list of assignments, as
 Learn describes, and compare.
 
-145
-00:09:45.543 --> 00:09:48.229
+146
+00:09:51.258 --> 00:09:53.659
 Every active row should
 be in the inventory,
 
-146
-00:09:48.229 --> 00:09:52.855
+147
+00:09:53.659 --> 00:09:57.795
 and the inventory should also hold the
 eligible rows the download can't see.
 
-147
-00:09:52.855 --> 00:09:57.220
+148
+00:09:57.795 --> 00:10:01.780
 Check the two assumptions the fixture
 made, then back everything out.
 
-148
-00:10:00.970 --> 00:10:03.208
+149
+00:10:05.560 --> 00:10:07.798
 Every danger here has a guard in the code,
 
-149
-00:10:03.208 --> 00:10:06.532
+150
+00:10:07.798 --> 00:10:11.122
 and most of them are about
 something quietly going missing.
 
-150
-00:10:06.532 --> 00:10:10.820
+151
+00:10:11.122 --> 00:10:15.410
 The worst is an active-only
 inventory: as the project succeeds,
 
-151
-00:10:10.820 --> 00:10:14.519
+152
+00:10:15.410 --> 00:10:19.109
 the list shrinks, and the gate
 passes on an empty table.
 
-152
-00:10:14.519 --> 00:10:18.558
+153
+00:10:19.109 --> 00:10:23.148
 Close behind are a group counted
 as one person, a member dropped
 
-153
-00:10:18.558 --> 00:10:22.907
+154
+00:10:23.148 --> 00:10:27.497
 because its name couldn't be read,
 and an exceptions list nobody owns.
 
-154
-00:10:22.907 --> 00:10:27.770
+155
+00:10:27.497 --> 00:10:32.360
 Notice the one honest gap: service principals
 in a group aren't returned at all.
 
-155
-00:10:27.770 --> 00:10:30.623
+156
+00:10:32.360 --> 00:10:35.213
 And remember the inventory
 itself is sensitive,
 
-156
-00:10:30.623 --> 00:10:33.480
+157
+00:10:35.213 --> 00:10:38.070
 because it names every privileged holder.
 
-157
-00:10:37.230 --> 00:10:38.580
+158
+00:10:41.820 --> 00:10:43.170
 Here's what done looks like.
 
-158
-00:10:38.580 --> 00:10:42.376
+159
+00:10:43.170 --> 00:10:46.966
 The inventory reads eligible
 as well as active assignments,
 
-159
-00:10:42.376 --> 00:10:45.793
+160
+00:10:46.966 --> 00:10:50.383
 and its counts match what the
 admin center and PIM show.
 
-160
-00:10:45.793 --> 00:10:50.053
+161
+00:10:50.383 --> 00:10:54.643
 Every group is expanded with nobody
 dropped, every role has a tier
 
-161
-00:10:50.053 --> 00:10:54.156
+162
+00:10:54.643 --> 00:10:58.746
 or an owned decision, and the
 exceptions list is short and owned.
 
-162
-00:10:54.156 --> 00:10:58.512
+163
+00:10:58.746 --> 00:11:03.101
 On the other side, the app holds
 exactly its five permissions and Reader
 
-163
-00:10:58.512 --> 00:11:02.868
+164
+00:11:03.101 --> 00:11:07.458
 with a certificate, the cloud is
 explicit, and the evidence hashes match.
 
-164
-00:11:02.868 --> 00:11:06.267
+165
+00:11:07.458 --> 00:11:10.857
 Next, Chapter 2 builds the
 emergency access accounts,
 
-165
-00:11:06.267 --> 00:11:09.280
+166
+00:11:10.857 --> 00:11:13.870
 the one exception this
 inventory lets through.
 
-166
-00:11:09.280 --> 00:11:10.440
+167
+00:11:13.870 --> 00:11:15.030
 Thanks for watching.

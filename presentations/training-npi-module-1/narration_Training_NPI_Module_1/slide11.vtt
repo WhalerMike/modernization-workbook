@@ -1,59 +1,60 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.550
+00:00:00.100 --> 00:00:02.888
 Step five shows the
 reader's rules at work.
 
 2
-00:00:02.550 --> 00:00:06.386
+00:00:02.888 --> 00:00:06.492
 You build a reader for the inventory
 task, with the fixture invoker
 
 3
-00:00:06.386 --> 00:00:10.500
+00:00:06.492 --> 00:00:10.412
 standing in for the network, and ask it
 for a call the task doesn't declare.
 
 4
-00:00:10.500 --> 00:00:12.582
+00:00:10.412 --> 00:00:12.198
 It refuses before anything is sent,
 
 5
-00:00:12.582 --> 00:00:16.388
+00:00:12.198 --> 00:00:15.462
 and tells you to add the call to
 the call list with its permission.
 
 6
-00:00:16.388 --> 00:00:21.200
+00:00:15.462 --> 00:00:20.108
 Then you ask for the cloud G C C in
 capitals, and it refuses that too:
 
 7
-00:00:21.200 --> 00:00:25.287
+00:00:20.108 --> 00:00:24.051
 the cloud names are global
 and gcc, and it never guesses.
 
 8
-00:00:25.287 --> 00:00:28.775
+00:00:24.051 --> 00:00:27.213
 Step six reads the hand-off
 to the Data Platform plan.
 
 9
-00:00:28.775 --> 00:00:34.655
+00:00:27.213 --> 00:00:32.644
 Two accounts go by their SQL Server
 service principal names, svc sqlprod and
 
 10
-00:00:34.655 --> 00:00:39.912
+00:00:32.644 --> 00:00:37.499
 the group managed account gmsa sql, and
 one, svc ldapbind, goes by its name.
 
 11
-00:00:39.912 --> 00:00:44.813
+00:00:37.499 --> 00:00:42.037
 Step seven runs every test: five
-hundred eleven pass, none fail.
+hundred sixty-seven pass, none fail.
 
 12
-00:00:44.813 --> 00:00:46.700
-Then delete the output folder.
+00:00:42.037 --> 00:00:46.150
+There's nothing to clean up: the run's
+results stay in their own dated folder.

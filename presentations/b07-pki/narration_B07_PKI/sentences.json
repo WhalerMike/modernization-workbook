@@ -680,53 +680,53 @@
  ],
  "13": [
   [
-   0.05,
-   1.6,
+   0.1,
+   1.625,
    "Here are the four decisions."
   ],
   [
-   1.65,
-   7.537,
+   1.675,
+   7.713,
    "First, confirm the root: bring-your-own-CA, signed by the offline root, once the hierarchy passes the hardening gate."
   ],
   [
-   9.188,
-   7.237,
+   9.387,
+   7.162,
    "Second, settle the Cloud P K I licensing for the government tenant, rather than assuming the commercial change applies."
   ],
   [
-   16.425,
-   8.1,
-   "Third, stand up the self-hosted CyberArk Certificate Manager inside the authorization boundary as the single lifecycle tool."
+   16.55,
+   10.975,
+   "Third, stand up the self-hosted CyberArk Certificate Manager inside the authorization boundary as the system of record for every certificate Intune and the piv system don't manage."
   ],
   [
-   24.525,
-   8.637,
+   27.525,
+   8.15,
    "And fourth, name the owners: issuance policy and trust anchors with the see-so, and one renewal owner for every class of certificate."
   ],
   [
-   33.163,
-   2.7,
+   35.675,
+   2.675,
    "The next step is wave one, Assess."
   ],
   [
-   35.862,
-   9.925,
+   38.35,
+   9.162,
    "That's four weeks to inventory every CA and template, close the Critical and High findings, classify every use case, and list every relying party."
   ],
   [
-   45.788,
-   5.425,
+   47.513,
+   5.125,
    "Run certificates on their own clock, and the old CAs can retire without stranding anything."
   ],
   [
-   51.212,
-   8.062,
+   52.638,
+   7.15,
    "P K I and Certificates has the detail, every claim footnoted, with deployment checklists and a template-by-template matrix."
   ],
   [
-   59.275,
-   0.762,
+   59.788,
+   0.887,
    "Thank you."
   ]
  ]

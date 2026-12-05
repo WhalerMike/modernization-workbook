@@ -17,7 +17,7 @@
 | `narration_Training_PN_Module_9/` | `durations.json`, `sentences.json` and the per-slide caption tracks (the MP3s are on the edition's Release, not in git) |
 | `build.js` | The slides and their notes; the path's setup is [`../training-pn-module-1/pn.js`](../training-pn-module-1/pn.js) |
 
-The MP4 is on the videos Release, and the [module page](../../docs/training/provider-notices/09-deploying-to-test-and-production.md) links the video. The narrated deck and the plain deck come with the next edition.
+The MP4 is on the videos Release, and the [module page](../../docs/training/provider-notices/09-deploying-to-test-and-production.md) links the video. The narrated deck and the plain deck come with the next edition. Re-recorded on December 5, 2026, after the cleanup brought the slides and narration in line with the pages (#981).
 
 Build (Git Bash): `source /c/tmp/deckenv.sh`, then `FIT=1 node presentations/training-pn-module-9/build.js presentations/training-pn-module-9/Training_PN_Module_9.pptx`. Then `narrate.py`, `captions.py` and `link_sources.py`, and on a workstation where PowerPoint is free, `qa_export.ps1`, `build_narrated.ps1` and `export_mp4.ps1`, as in the kit's README. The build runs the shared checks: title length and uniqueness, Sources length, neutrality, and overflow warnings, including the code panel's width and height.
 

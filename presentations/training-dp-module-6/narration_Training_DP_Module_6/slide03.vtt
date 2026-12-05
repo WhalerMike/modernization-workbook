@@ -40,15 +40,15 @@ And you'll read the fix file and
 say why nothing in it has run.
 
 9
-00:00:25.399 --> 00:00:28.540
+00:00:25.399 --> 00:00:28.534
 Before you start, finish
-Module 5, and Module 2,
+Module 4, and Module 2,
 
 10
-00:00:28.540 --> 00:00:31.425
+00:00:28.534 --> 00:00:31.413
 whose audit snapshots this module reads.
 
 11
-00:00:31.425 --> 00:00:36.890
+00:00:31.413 --> 00:00:36.863
 The lab runs in PowerShell 7, in the kit
 you unzipped into the F M W Labs folder.

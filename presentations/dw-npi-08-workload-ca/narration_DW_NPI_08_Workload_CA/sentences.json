@@ -501,38 +501,38 @@
  ],
  "16": [
   [
-   0.05,
-   4.325,
+   0.1,
+   4.013,
    "Lab 2 uses a test tenant with a Premium trial, never production."
   ],
   [
-   4.375,
-   7.425,
+   4.062,
+   7.25,
    "You write a scope with one test app, by its enterprise application I D, and an egress range of exactly one address."
   ],
   [
-   11.8,
-   2.6,
-   "A reading app plans with read permissions only."
+   11.312,
+   4.55,
+   "A reading app, made with the kit's lab tools, plans with read permissions only."
   ],
   [
-   14.4,
-   5.662,
-   "Then you add the write permission, apply twice, and confirm everything landed report-only."
+   15.863,
+   9.238,
+   "No app ever holds the write permission: a reviewer approves the plan's hash, and a person applies it, twice, then confirms everything landed report-only."
   ],
   [
-   20.062,
-   5.225,
+   25.1,
+   5.088,
    "Generate sign-ins from inside and outside the range, and read them with a separate reader."
   ],
   [
-   25.288,
-   6.463,
+   30.188,
+   5.9,
    "After two clear weeks, enforce Ring 1 in its own change, and watch the outside sign-in get blocked."
   ],
   [
-   31.75,
-   1.212,
+   36.087,
+   1.375,
    "Then back it all out."
   ]
  ],

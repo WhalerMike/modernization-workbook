@@ -405,28 +405,28 @@
  ],
  "14": [
   [
-   0.05,
-   5.287,
-   "Lab 1 runs on a laptop with PowerShell 7 and Pester; nothing signs in."
+   0.1,
+   7.463,
+   "Lab 1 runs on a laptop with Windows PowerShell 5.1 or PowerShell 7, and Pester; nothing signs in."
   ],
   [
-   5.338,
-   9.975,
+   7.513,
+   9.262,
    "First you run the new check against the failing fixture and see a failure with a count of two: two findings, one informational row, and one read logged from the fixture."
   ],
   [
-   15.312,
-   4.612,
+   16.775,
+   4.425,
    "Then you open a matching window that ends tomorrow, and the result becomes a warning."
   ],
   [
-   19.925,
-   3.65,
+   21.2,
+   3.413,
    "Move the date a day past the window, and it's a failure again."
   ],
   [
-   23.575,
-   6.975,
+   24.613,
+   6.338,
    "Finally you hand it a small export file, and the evidence shows the result came from the input, not from Graph."
   ]
  ],

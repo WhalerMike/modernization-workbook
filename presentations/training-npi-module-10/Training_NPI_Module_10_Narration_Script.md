@@ -10,7 +10,7 @@ Why does this module come at the end? Because every gate before it ends in a sta
 
 ## Slide 3 — What you'll be able to do in Module 10
 
-Here's what you'll be able to do by the end of this module, which takes about seventy-five minutes with the lab. You'll explain why the drift run compares with a baseline only when a reviewer approved its hash. You'll read the drift findings, and say when a credential counts as added inside the pipeline. You'll compare two vintages of the A I use-case inventory against the register. You'll package two runs, chained, verify one with the checksum tool, and assemble a period for the ISSO. And you'll show that an edited file and a package chained out of order are both refused. Before you start: Modules 1 and 2, because the drift run runs their code unchanged; Module 4, for the credential log; and Module 9. Lab 1 also needs Python with pytest and PyYAML, and a shell with sha two fifty-six sum.
+Here's what you'll be able to do by the end of this module, which takes about seventy-five minutes with the lab. You'll explain why the drift run compares with a baseline only when a reviewer approved its hash. You'll read the drift findings, and say when a credential counts as added inside the pipeline. You'll compare two vintages of the A I use-case inventory against the register. You'll package two runs, chained, verify one against its checksum file, and assemble a period for the ISSO. And you'll show that an edited file and a package chained out of order are both refused. Before you start: Modules 1 and 2, because the drift run runs their code unchanged; Module 4, for the credential log; and Module 9. Lab 1 also needs Python with pytest and PyYAML.
 
 ## Slide 4 — The gate: run the lifecycle, and file the output
 
@@ -42,7 +42,7 @@ Step five reads day two's drift, grouped by rule and severity: twelve rows. N P 
 
 ## Slide 11 — Try it: package both days, chained, and verify
 
-Step seven switches to a second shell, a POSIX shell at the root of your copy of the repository, and moves into the drift pipeline folder. The runs it packages are the repository's copies of the two days you just made. Package day one, then day two, chained to day one's manifest. Each prints one line of JSON. The second says nineteen findings are new, eighty are open, and one is resolved. Step eight verifies the second package three ways. The packager's own verify reports twenty-one files. The standard checksum tool, run against the checksum file, prints nothing and exits zero. And a search of the summary for the fictional tenant's domain counts zero: no user principal name is in the summary. That's the check an ISSO can run with nothing but standard tools.
+Step seven stays in the same PowerShell window and moves to the drift pipeline folder beside the kit. The runs it packages are the kit's copies of the two days you just made. Package day one, then day two, chained to day one's manifest. Each prints one line of JSON. The second says nineteen findings are new, eighty are open, and one is resolved. Step eight verifies the second package three ways. The packager's own verify reports twenty-one files. Then PowerShell checks every line of the checksum file against the file it names: no failures, twenty-one files. And a search of the summary for the fictional tenant's domain counts zero: no user principal name is in the summary. That's the check an ISSO can run with nothing but standard tools.
 
 ## Slide 12 — Try it: assemble the period for the ISSO
 
@@ -50,7 +50,7 @@ Step nine assembles the period for the ISSO, from the twenty-eighth to the thirt
 
 ## Slide 13 — Try it: break it on purpose, then run the tests
 
-Step ten breaks it on purpose. Append one line to the packaged summary, and verify again. It exits one: the summary doesn't match its hash. Then try to package day one as if it came after day two, chained to day two's manifest. It exits one too: this run isn't later than the previous package. So an edited file and a swapped package are both refused, and that's what lets the ISSO trust the chain without trusting you. The step ends by linting the scheduled workflow, with no findings and no warnings. Step eleven runs the tests in both folders: five hundred eleven Pester tests pass in PowerShell, and one hundred thirty-nine pytest tests pass in the drift pipeline. Then delete the output folder in both places.
+Step ten breaks it on purpose. Append one line to the packaged summary, and verify again. It exits one: the summary doesn't match its hash. Then try to package day one as if it came after day two, chained to day two's manifest. It exits one too: this run isn't later than the previous package. So an edited file and a swapped package are both refused, and that's what lets the ISSO trust the chain without trusting you. The step ends by linting the scheduled workflow, with no findings and no warnings. Step eleven runs the tests in both folders: five hundred sixty-seven Pester tests pass in the kit's folder, and one hundred thirty-three pytest tests pass in the drift pipeline. There's nothing to clean up: the run's results stay in their own dated folder.
 
 ## Slide 14 — Lab 2: three changes in your own test tenant
 

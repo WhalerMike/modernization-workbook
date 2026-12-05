@@ -1,769 +1,769 @@
 {
  "1": [
   [
-   0.05,
-   6.125,
+   0.1,
+   5.388,
    "Welcome to Module 9 of the Provider Notices learning path: deploying to test and production."
   ],
   [
-   6.175,
-   1.863,
+   5.438,
+   1.725,
    "This module is optional."
   ],
   [
-   8.037,
-   8.037,
+   7.162,
+   7.55,
    "It's for whoever deploys the kit, and it follows Chapter 8 of the developer workbook, the deployment runbook, across every gate."
   ],
   [
-   16.075,
-   2.212,
+   14.713,
+   2.237,
    "One thing first, and it matters."
   ],
   [
-   18.288,
-   5.425,
+   16.95,
+   5.325,
    "Nobody has run this runbook against a lyve tenant, account, tenancy or project."
   ],
   [
-   23.712,
-   8.6,
+   22.275,
+   8.05,
    "Its deploy scripts have been run only in fixture mode, against a fictional test and production environment, and that dry-run output is real."
   ],
   [
-   32.312,
-   3.312,
+   30.325,
+   3.125,
    "Every live result in the chapter is labeled expected."
   ],
   [
-   35.625,
-   3.3,
+   33.45,
+   2.987,
    "This module's Lab 1 runs only the dry run."
   ],
   [
-   38.925,
-   2.15,
+   36.438,
+   2.2,
    "It takes about fifty-five minutes."
   ],
   [
-   41.075,
-   6.162,
+   38.638,
+   5.825,
    "You'll dry-run the pre-flight, the weekly run, the stage check and the rollback plans on fixtures."
   ]
  ],
  "2": [
   [
-   0.05,
-   1.05,
+   0.1,
+   1.175,
    "Why a runbook?"
   ],
   [
-   1.1,
-   3.913,
+   1.225,
+   3.675,
    "Each provider's Lab 2 proves one provider in isolation."
   ],
   [
+   4.9,
    5.013,
-   5.375,
    "A deployment proves them together, on a schedule, with a rollback someone has already run."
   ],
   [
-   10.387,
-   9.988,
+   9.912,
+   8.8,
    "The runbook is one set of commands, run twice: once against test tenants, accounts, tenancies and projects, then unchanged against production."
   ],
   [
-   20.375,
-   1.95,
+   18.712,
+   2.025,
    "Only the settings file changes."
   ],
   [
-   22.325,
-   4.55,
+   20.738,
+   3.925,
    "The order puts each step where it can be undone before the next depends on it."
   ],
   [
-   26.875,
-   2.675,
+   24.663,
+   2.8,
    "Reads come first, one provider at a time."
   ],
   [
-   29.55,
-   3.35,
+   27.462,
+   3.025,
    "Routing runs as a dry run before anything is sent."
   ],
   [
-   32.9,
-   5.537,
+   30.488,
+   5.463,
    "The one write to a cloud, the Service Health alert policy, comes only after the reads work."
   ],
   [
-   38.438,
-   1.8,
+   35.95,
+   1.738,
    "And the schedule comes last."
   ],
   [
-   40.237,
-   5.475,
+   37.688,
+   5.05,
    "In production, routing stays a dry run for the first week before sending is turned on."
   ],
   [
-   45.712,
-   1.812,
+   42.737,
+   2.062,
    "The order is design guidance."
   ],
   [
-   47.525,
-   10.338,
+   44.8,
+   9.812,
    "And remember the status: the scripts ran only in fixture mode, and every live result is what the code and the providers' pages say should happen, not something anyone has seen."
   ]
  ],
  "3": [
   [
-   0.05,
-   2.913,
+   0.1,
+   2.763,
    "Here's what you'll be able to do by the end of this module."
   ],
   [
-   2.962,
-   9.2,
+   2.812,
+   9.037,
    "You'll describe the settings file's rules: no secrets, no placeholder in an enabled provider, the stage it says it is, and named notice contacts."
   ],
   [
-   12.162,
-   4.575,
+   11.85,
+   4.438,
    "You'll run the pre-flight and the weekly run on fixtures, and read their checks."
   ],
   [
-   16.738,
-   10.213,
+   16.288,
+   9.4,
    "You'll show that the test stage's evidence passes once a pre-flight and a weekly run are recorded, and that production's pre-flight checks it, in the check called P F oh seven."
   ],
   [
-   26.95,
-   5.5,
+   25.688,
+   5.062,
    "You'll read the rollback plan in reverse order, and show that an unapproved hash applies nothing."
   ],
   [
-   32.45,
-   6.3,
+   30.75,
+   6.025,
    "And you'll explain the promotion go/no-go, and why production routes as a dry run for its first week."
   ],
   [
-   38.75,
-   7.15,
+   36.775,
+   6.237,
    "You need Modules 1 to 8, or at least their Lab 1s, because this module doesn't teach the kit's chapters again."
   ],
   [
-   45.9,
-   5.662,
+   43.013,
+   5.188,
    "Module 8 matters most, for the evidence chain and the stage check this module passes."
   ]
  ],
  "5": [
   [
-   0.05,
-   4.487,
+   0.1,
+   4.1,
    "Unit 2 is the stages, and every stage starts with the pre-flight."
   ],
   [
-   4.537,
-   3.7,
+   4.15,
+   3.312,
    "It reads only, and it runs after the readers sign in."
   ],
   [
-   8.238,
-   11.463,
+   7.463,
+   11.125,
    "P F oh one reads the settings and routing files, and fails on the wrong stage, no provider enabled, routing that doesn't validate, or sending turned on without an endpoint and token variable."
   ],
   [
-   19.7,
-   2.425,
+   18.587,
+   2.438,
    "Then four checks per enabled provider."
   ],
   [
-   22.125,
-   3.0,
+   21.025,
+   2.75,
    "Oh two: the provider's tool is installed."
   ],
   [
-   25.125,
-   6.925,
+   23.775,
+   6.65,
    "Oh three: the signed-in cloud is the one the settings name, not another cloud, tenant, partition or realm."
   ],
   [
-   32.05,
-   10.0,
+   30.425,
+   10.037,
    "Oh four: the reader's first call works, and for AWS that includes the support plan; without a qualifying plan the call fails with a subscription required exception."
   ],
   [
-   42.05,
-   3.962,
+   40.462,
+   3.925,
    "Oh five: somebody is named to receive the provider's notices."
   ],
   [
-   46.013,
-   2.688,
+   44.388,
+   2.225,
    "That's the pre-flight's link to S R eight."
   ],
   [
-   48.7,
-   3.4,
+   46.612,
+   3.15,
    "P F oh six checks that the output root can be written."
   ],
   [
-   52.1,
-   7.037,
+   49.763,
+   6.537,
    "And P F oh seven runs in production only: it fails if the test stage's evidence wouldn't pass its stage check."
   ],
   [
-   59.138,
-   2.7,
+   56.3,
+   2.675,
    "Production can't start until test has passed."
   ]
  ],
  "6": [
   [
-   0.05,
-   3.312,
+   0.1,
+   3.237,
    "Stage 1, the test stage, has nine steps."
   ],
   [
-   3.362,
-   3.062,
+   3.288,
+   2.638,
    "Sign in each reader, then run the pre-flight."
   ],
   [
-   6.425,
-   12.938,
+   5.925,
+   11.9,
    "Then the staged enable: read each enabled provider on its own, cross-check it against the provider's own command, and record it, before the providers run together, because a failure in one would hide the others."
   ],
   [
-   19.363,
-   11.575,
+   17.825,
+   10.963,
    "Route the full collection as a dry run, and have the service desk read the payloads: every security advisory and retirement should have one, with an assignment group the change manager recognizes."
   ],
   [
-   30.938,
-   4.588,
+   28.788,
+   4.287,
    "Run the smoke test, four checks with their expected results written down first."
   ],
   [
-   35.525,
-   13.925,
+   33.075,
+   13.4,
    "Then the one write to a cloud: the Service Health alert policy from Microsoft Learn's guidance on deploying alerts at scale with Azure Policy, at the test subscription, applied only with the hash a reviewer who isn't the operator approved."
   ],
   [
-   49.45,
-   6.05,
+   46.475,
+   5.412,
    "Schedule the weekly run with Windows Task Scheduler's own cmdlets, and check the stage's evidence."
   ],
   [
-   55.5,
-   2.175,
+   51.888,
+   2.138,
    "Finally, rehearse the rollback."
   ],
   [
-   57.675,
-   7.438,
+   54.025,
+   7.037,
    "Deleting the policy assignment doesn't remove the resources the remediation created; the change record decides on those."
   ]
  ],
  "7": [
   [
-   0.05,
-   10.1,
+   0.1,
+   9.287,
    "Promotion to production happens only when all seven go/no-go criteria pass, and the I S S O and the change advisory board record the decision."
   ],
   [
-   10.15,
-   2.125,
+   9.338,
+   2.212,
    "The test stage's evidence passes."
   ],
   [
-   12.275,
-   3.663,
+   11.55,
+   3.438,
    "Every provider's collection matched the provider's own command."
   ],
   [
-   15.938,
-   1.538,
+   14.988,
+   1.575,
    "The smoke test passed."
   ],
   [
-   17.475,
-   1.5,
+   16.562,
+   1.55,
    "The routing was reviewed."
   ],
   [
-   18.975,
-   3.788,
+   18.113,
+   3.688,
    "The alert policy applied, and its rollback was rehearsed."
   ],
   [
-   22.762,
-   2.337,
+   21.8,
+   2.575,
    "Each provider's notice contacts are named."
   ],
   [
-   25.1,
-   7.213,
+   24.375,
+   6.475,
    "And the known gaps are recorded with the I S S O. Stage 2 runs the same commands with the production settings file."
   ],
   [
-   32.312,
-   3.263,
+   30.85,
+   2.812,
    "The pre-flight now includes P F oh seven."
   ],
   [
-   35.575,
-   5.75,
+   33.663,
+   5.575,
    "Providers are enabled one at a time again, and the alert policy is applied at the management group."
   ],
   [
-   41.325,
-   8.988,
+   39.237,
+   8.637,
    "For the first week, routing stays a dry run: the service desk works from the payloads by hand, so duplicate or misrouted tasks don't reach the queue."
   ],
   [
-   50.312,
-   3.612,
+   47.875,
+   3.587,
    "Sending is turned on only after the change manager approves."
   ],
   [
-   53.925,
-   3.85,
+   51.462,
+   3.625,
    "From then on, check the production stage's evidence every week."
   ],
   [
-   57.775,
-   7.338,
+   55.087,
+   7.213,
    "It needs pre-flight, alerts, run, route and digest, and a week with no new run record means the run stopped."
   ]
  ],
  "8": [
   [
-   0.05,
-   0.725,
+   0.1,
+   0.887,
    "Try it."
   ],
   [
-   0.775,
-   7.05,
+   0.938,
+   6.35,
    "Lab 1 is the runbook's dry run on the kit's fixtures, in the provider notices folder, in PowerShell 7."
   ],
   [
-   7.825,
-   5.625,
+   7.287,
+   5.2,
    "The test and production environments are fictional: nothing signs in, and nothing is sent."
   ],
   [
-   13.45,
-   3.95,
+   12.488,
+   3.487,
    "Step one loads the deploy module and checks the settings template."
   ],
   [
-   17.4,
-   4.125,
+   15.975,
+   4.088,
    "It's refused, because it still has a placeholder in the Azure provider."
   ],
   [
-   21.525,
-   2.6,
+   20.062,
+   2.725,
    "A filled-in file prints its stage instead."
   ],
   [
-   24.125,
-   2.875,
+   22.788,
+   2.6,
    "Step two runs the test stage's pre-flight."
   ],
   [
-   27.0,
-   12.975,
+   25.387,
+   12.675,
    "The test fixture enables Azure, Microsoft 365 and Oracle Cloud Infrastructure, so there are fourteen checks: P F oh one, the four per-provider checks for each of the three, and P F oh six."
   ],
   [
-   39.975,
-   1.425,
+   38.062,
+   1.587,
    "All fourteen pass."
   ],
   [
-   41.4,
-   5.075,
+   39.65,
+   4.412,
    "Step three records the pre-flight as evidence, with the example change record."
   ],
   [
-   46.475,
-   3.925,
+   44.062,
+   3.612,
    "Its controls include S R eight, for the named contacts."
   ],
   [
-   50.4,
-   11.9,
-   "Step four runs the weekly run on the day-one fixtures: fifteen notices from three providers, eight creates routed as a dry run, and a digest with thirteen open and five that need action."
+   47.675,
+   11.088,
+   "Step four runs the weekly run on the day-one fixtures: fifteen notices from three providers, nine creates routed as a dry run, and a digest with thirteen open and five that need action."
   ]
  ],
  "9": [
   [
-   0.05,
-   2.712,
+   0.1,
+   2.775,
    "Step five checks the test stage's evidence."
   ],
   [
-   2.763,
-   5.375,
-   "Thirty-one files match the checksum file, and five records form an unbroken chain."
+   2.825,
+   4.925,
+   "Thirty-two files match the checksum file, and five records form an unbroken chain."
   ],
   [
-   8.137,
-   5.838,
+   7.75,
+   5.537,
    "And every step the test stage needs passes: pre-flight, run, route and digest."
   ],
   [
-   13.975,
-   6.325,
+   13.287,
+   5.987,
    "The two rows Module 8's lab failed now pass, because the pre-flight and the weekly run are recorded."
   ],
   [
-   20.3,
-   10.088,
+   19.275,
+   9.037,
    "Step six reads the records' index: the pre-flight, then the weekly run's collection, routing and digest, then the scheduled run itself, each pass."
   ],
   [
-   30.387,
-   7.487,
+   28.312,
+   7.2,
    "Step seven plans the test stage's rollback, one step that unregisters the weekly task if it exists, and changes nothing."
   ],
   [
-   37.875,
-   4.888,
+   35.513,
+   4.362,
    "Step eight runs production's pre-flight, and hands it the test stage's evidence."
   ],
   [
-   42.763,
-   8.613,
+   39.875,
+   8.025,
    "Production enables all five providers, so there are twenty-three checks, ending with P F oh seven: the test stage's evidence passes."
   ],
   [
-   51.375,
-   2.275,
+   47.9,
+   2.075,
    "Twenty-three checks, none failed."
   ],
   [
-   53.65,
-   5.763,
+   49.975,
+   5.237,
    "If the test stage hadn't passed, P F oh seven would fail, and production couldn't start."
   ]
  ],
  "10": [
   [
-   0.05,
-   10.375,
+   0.1,
+   10.05,
    "Step nine plans the Service Health alerts at the production management group: two steps, assign and remediate, each would apply, and a plan SHA-256."
   ],
   [
-   10.425,
-   2.575,
+   10.1,
+   2.263,
    "It's the same plan as Module 2's."
   ],
   [
-   13.0,
-   4.737,
+   12.363,
+   4.162,
    "Step ten plans production's rollback, in reverse order of the deployment."
   ],
   [
-   17.738,
-   3.275,
+   16.525,
+   3.163,
    "First, unregister the weekly scheduled task."
   ],
   [
-   21.012,
+   19.688,
    2.525,
    "Second, delete the policy assignment."
   ],
   [
-   23.538,
-   9.812,
+   22.212,
+   9.713,
    "Third, a manual step: list the resource group the remediation created, because the change record decides on what the remediation created, not the script."
   ],
   [
-   33.35,
-   2.087,
+   31.925,
+   2.125,
    "Dry run: nothing changed."
   ],
   [
-   35.438,
-   5.65,
+   34.05,
+   5.438,
    "Then the second command tries to apply that plan with a hash nobody approved, all zeros."
   ],
   [
-   41.087,
-   6.975,
+   39.487,
+   6.6,
    "It's refused: the approved hash must match the plan's SHA-256 before apply runs anything."
   ],
   [
-   48.062,
-   3.038,
+   46.087,
+   2.975,
    "That's the guard against a plan changed after approval."
   ],
   [
-   51.1,
-   9.088,
+   49.062,
+   7.862,
    "Step eleven runs the deploy scripts' tests: twenty-five pass, none fail and none are skipped, on Windows, where one of them runs only there."
   ],
   [
-   60.188,
-   2.225,
-   "Then delete the dry run's folders."
+   56.925,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ],
  "11": [
   [
-   0.05,
-   3.837,
+   0.1,
+   3.55,
    "Lab 2 is the runbook itself, and nobody has run it yet."
   ],
   [
-   3.888,
-   10.088,
+   3.6,
+   9.488,
    "You need a test environment for each provider the agency enables, never production, with each reader already granted in its module's Lab 2, and an approved change record."
   ],
   [
-   13.975,
-   11.45,
+   13.088,
+   11.213,
    "You also need people: someone who can create policy and role assignments for the alert policy, a reviewer who isn't the operator to approve each plan's hash, and a Windows account for the scheduled run."
   ],
   [
-   25.425,
-   20.1,
+   24.3,
+   18.663,
    "Then follow Stage 1: fill and check the settings file, sign in each reader, run the pre-flight, enable the providers one at a time with a cross-check each, route as a dry run, run the smoke test, apply the alert policy with its approved hash, schedule the weekly run, check the stage's evidence and rehearse the rollback."
   ],
   [
-   45.525,
-   5.838,
+   42.962,
+   5.213,
    "Stage 2, production, comes only when every go/no-go criterion passes."
   ],
   [
-   51.362,
-   4.188,
+   48.175,
+   3.875,
    "To back it out, Step 1.9 applies the approved rollback."
   ],
   [
-   55.55,
-   2.638,
+   52.05,
+   2.562,
    "The state, runs and evidence are kept."
   ]
  ],
  "12": [
   [
-   0.05,
-   1.387,
+   0.1,
+   1.6,
    "The federal requirement."
   ],
   [
-   1.438,
-   6.025,
+   1.65,
+   5.425,
    "Every runbook step ends with a requirements table, and the kit writes an evidence record for each run."
   ],
   [
-   7.463,
-   6.737,
+   7.075,
+   6.625,
    "The change record and the settings file's hash support C M three, part b, reviewing proposed changes."
   ],
   [
-   14.2,
-   11.875,
+   13.7,
+   11.188,
    "The pre-flight's results support S A nine, part c, and S R eight, notification agreements: every reader works in its own cloud, and each provider's notice contacts are named."
   ],
   [
-   26.075,
-   9.812,
+   24.887,
+   8.95,
    "The weekly run's folder, its records and the weekly digest support S A nine, S I five, C A seven and R A three, part f."
   ],
   [
-   35.888,
-   7.175,
+   33.837,
+   6.825,
    "The evidence folder, checked with the stage check, supports continuous monitoring and the protection of audit information."
   ],
   [
-   43.062,
-   7.0,
+   40.663,
+   6.713,
    "And the rollback plan, its results and its record support C M three and C P two, the contingency plan."
   ],
   [
-   50.062,
-   4.638,
+   47.375,
+   4.525,
    "K S I's are fed-ramp twenty X indicators for cloud service providers."
   ],
   [
-   54.7,
-   3.812,
+   51.9,
+   3.775,
    "The agency lines its evidence up with them, and doesn't report them."
   ],
   [
-   58.513,
-   6.525,
+   55.675,
+   6.05,
    "Every alignment is the program's reading, and the assessor and the authorizing official decide each control."
   ]
  ],
  "13": [
   [
-   0.05,
-   1.975,
+   0.1,
+   2.05,
    "Check yourself with two questions."
   ],
   [
-   2.025,
-   4.338,
+   2.1,
+   3.65,
    "First: production's pre-flight fails P F oh seven."
   ],
   [
-   6.362,
-   1.1,
+   5.75,
+   1.087,
    "What does that mean?"
   ],
   [
-   7.463,
-   1.225,
+   6.838,
+   1.375,
    "The answer is b."
   ],
   [
-   8.688,
-   4.95,
+   8.213,
+   4.875,
    "The test stage's evidence doesn't pass its stage check, so production can't start."
   ],
   [
-   13.637,
-   6.862,
+   13.088,
+   6.25,
    "P F oh seven runs in production only, and it's the guard against deploying to production before test has passed."
   ],
   [
-   20.5,
-   4.125,
+   19.337,
+   3.938,
    "Second: why does production route as a dry run for its first week?"
   ],
   [
-   24.625,
-   1.225,
+   23.275,
+   1.375,
    "The answer is b."
   ],
   [
-   25.85,
-   3.487,
+   24.65,
+   3.138,
    "So duplicate or misrouted tasks don't reach the queue."
   ],
   [
-   29.337,
-   9.137,
+   27.788,
+   8.812,
    "The service desk works from the payloads by hand, and sending is turned on only after the change manager approves, with the settings flag and the send switch."
   ],
   [
-   38.475,
-   4.925,
+   36.6,
+   4.3,
    "The module page has three more questions, each linked to the section that answers it."
   ]
  ],
  "14": [
   [
-   0.05,
-   0.825,
+   0.1,
+   1.025,
    "To sum up."
   ],
   [
-   0.875,
-   9.0,
+   1.075,
+   8.9,
    "You saw the settings template refused, passed the test stage's pre-flight, recorded it, ran the weekly run, and passed the test stage's evidence check."
   ],
   [
-   9.875,
-   9.787,
+   9.975,
+   9.137,
    "You passed production's pre-flight with P F oh seven, planned the alerts at the management group, planned both rollbacks, and watched an unapproved hash apply nothing."
   ],
   [
-   19.663,
-   15.55,
+   19.113,
+   14.512,
    "The evidence an I S S O keeps for the deployment is each stage's evidence folder, with the change record, the settings file and its SHA-256, the approved plan hashes and the weekly digests filed beside it, on agency storage."
   ],
   [
-   35.212,
-   3.075,
+   33.625,
+   2.9,
    "Before shipping, work through the chapter's checklist."
   ],
   [
-   38.288,
-   7.688,
+   36.525,
+   7.15,
    "And remember that this runbook hasn't been run against a lyve tenant yet: run Stage 1 in test before anything touches production."
   ],
   [
-   45.975,
-   10.15,
+   43.675,
+   9.625,
    "That finishes the Provider Notices learning path: nine modules, from why notices go unread, through five providers, routing and evidence, to the deployment."
   ],
   [
-   56.125,
-   2.5,
+   53.3,
+   2.35,
    "Go back to the learning path for the whole map."
   ]
  ],
  "4": [
   [
-   0.05,
-   2.188,
+   0.1,
+   2.038,
    "Unit 1 is what the runbook adds."
   ],
   [
-   2.237,
-   7.938,
+   2.087,
+   7.737,
    "One settings file per stage holds every value the commands need, and the settings reader enforces its rules before any command runs."
   ],
   [
-   10.175,
-   11.75,
+   9.825,
+   11.55,
    "No secrets: a secret-like name, such as password, client secret or token, with a value, stops the run, and the ServiceNow token is read at run time from an environment variable."
   ],
   [
-   21.925,
-   2.638,
+   21.375,
+   2.562,
    "No placeholders in an enabled provider."
   ],
   [
-   24.562,
-   3.062,
+   23.938,
+   3.138,
    "The stage it says it is, checked by the pre-flight."
   ],
   [
-   27.625,
-   3.337,
+   27.075,
+   3.062,
    "And named notice contacts for each enabled provider."
   ],
   [
-   30.962,
-   2.013,
+   30.137,
+   1.95,
    "Every collector call is a read."
   ],
   [
-   32.975,
-   16.988,
+   32.087,
+   15.588,
    "The kit's writes are few, and each is gated: the Azure Policy assignment and its remediation, and the rollback, run only with apply and the plan's approved SHA-256; payloads go to the agency's endpoint only with send and the settings flag."
   ],
   [
-   49.962,
-   3.337,
+   47.675,
+   3.212,
    "The settings file also names each provider's cloud."
   ],
   [
-   53.3,
-   9.363,
+   50.888,
+   9.037,
    "The estate the runbook writes for is Microsoft 365 G C C with commercial Azure, on the worldwide Graph and Resource Manager hosts."
   ],
   [
-   62.663,
-   1.625,
+   59.925,
+   1.525,
    "Any other name throws."
   ],
   [
-   64.287,
-   4.125,
+   61.45,
+   3.675,
    "The kit doesn't build the ServiceNow endpoint; that's the agency's."
   ]
  ]

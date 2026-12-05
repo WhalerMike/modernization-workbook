@@ -34,6 +34,6 @@ On the directory side, the disables go only
 to the domain you name, and one detail
 
 8
-00:00:27.328 --> 00:00:32.640
+00:00:27.328 --> 00:00:32.588
 to remember: the disable command won't work
 against a read-only domain controller.

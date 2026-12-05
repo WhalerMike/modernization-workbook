@@ -132,694 +132,708 @@ The directory reads work the same way,
 going only to the domain you name,
 
 28
-00:01:44.446 --> 00:01:48.160
+00:01:44.446 --> 00:01:48.600
 never to whatever domain the
 machine happens to be in.
 
 29
-00:01:51.910 --> 00:01:53.760
+00:01:55.230 --> 00:01:57.080
 So what does the register have to hold?
 
 30
-00:01:53.760 --> 00:01:58.357
+00:01:57.080 --> 00:02:01.677
 On the directory side, Microsoft Learn's
 service account documentation gives the
 
 31
-00:01:58.357 --> 00:02:01.331
+00:02:01.677 --> 00:02:04.651
 types: the traditional user
 account used as a service,
 
 32
-00:02:01.331 --> 00:02:03.967
+00:02:04.651 --> 00:02:07.287
 the managed service
 account tied to one server,
 
 33
-00:02:03.967 --> 00:02:08.293
+00:02:07.287 --> 00:02:11.613
 the group managed service account shared
 by several, and on newer domains the
 
 34
-00:02:08.293 --> 00:02:12.822
+00:02:11.613 --> 00:02:16.142
 delegated managed service account, which
 takes over from a traditional account.
 
 35
-00:02:12.822 --> 00:02:16.204
+00:02:16.142 --> 00:02:19.524
 Learn warns that nothing marks
 a service account as one,
 
 36
-00:02:16.204 --> 00:02:18.410
+00:02:19.524 --> 00:02:21.730
 so its search criteria can miss some.
 
 37
-00:02:18.410 --> 00:02:22.805
+00:02:21.730 --> 00:02:26.125
 On the Entra side, the list is always
 longer than the apps anyone asked for,
 
 38
-00:02:22.805 --> 00:02:27.630
+00:02:26.125 --> 00:02:30.950
 and each service principal carries a
 type that tells you what it really is.
 
 39
-00:02:31.380 --> 00:02:35.788
+00:02:34.700 --> 00:02:39.108
 Put together, the register reads two
 collections from Active Directory,
 
 40
-00:02:35.788 --> 00:02:38.580
+00:02:39.108 --> 00:02:41.900
 nine from Graph, and one
 from Resource Manager.
 
 41
-00:02:38.580 --> 00:02:41.743
+00:02:41.900 --> 00:02:45.063
 The slide shows each read
 and why it was chosen.
 
 42
-00:02:41.743 --> 00:02:43.524
+00:02:45.063 --> 00:02:46.844
 The pattern is worth noticing:
 
 43
-00:02:43.524 --> 00:02:48.229
+00:02:46.844 --> 00:02:51.549
 one server-side query for the user accounts
 instead of reading every user three
 
 44
-00:02:48.229 --> 00:02:51.722
+00:02:51.549 --> 00:02:55.042
 times, owners and credentials
 read where they actually live,
 
 45
-00:02:51.722 --> 00:02:54.859
+00:02:55.042 --> 00:02:58.179
 on the app registration, and
 Graph's own app roles read
 
 46
-00:02:54.859 --> 00:02:58.067
+00:02:58.179 --> 00:03:01.387
 so a permission shows up by
 name rather than as a number.
 
 47
-00:02:58.067 --> 00:03:01.852
+00:03:01.387 --> 00:03:05.172
 And one read that people forget:
 a user-assigned identity's
 
 48
-00:03:01.852 --> 00:03:06.140
+00:03:05.172 --> 00:03:09.460
 federated credentials live in
 Resource Manager, not in Graph.
 
 49
-00:03:09.890 --> 00:03:13.127
+00:03:13.210 --> 00:03:16.447
 Here's an important line between
 Microsoft and the program.
 
 50
-00:03:13.127 --> 00:03:17.428
+00:03:16.447 --> 00:03:20.748
 Microsoft tells you how to find accounts;
 it doesn't tell you which ones are risky.
 
 51
-00:03:17.428 --> 00:03:22.150
+00:03:20.748 --> 00:03:25.470
 The risk rules, the candidate target and
 the stale threshold are the workbook's
 
 52
-00:03:22.150 --> 00:03:24.911
+00:03:25.470 --> 00:03:28.231
 design guidance, and the
 code keeps them in one
 
 53
-00:03:24.911 --> 00:03:28.253
+00:03:28.231 --> 00:03:31.573
 configuration file and labels
 them as design guidance.
 
 54
-00:03:28.253 --> 00:03:32.848
+00:03:31.573 --> 00:03:36.168
 And notice why stale is only ever
 a lead: the last logon attribute
 
 55
-00:03:32.848 --> 00:03:37.703
+00:03:36.168 --> 00:03:41.023
 isn't updated on every sign-in, so an
 account that looks idle may not be.
 
 56
-00:03:37.703 --> 00:03:42.610
+00:03:41.023 --> 00:03:45.930
 The plan says to confirm against the
 sign-in logs before retiring anything.
 
 57
-00:03:46.360 --> 00:03:48.247
+00:03:49.680 --> 00:03:51.567
 Now Microsoft's starting point.
 
 58
-00:03:48.247 --> 00:03:52.205
+00:03:51.567 --> 00:03:55.525
 Learn's service account series is
 Microsoft's procedure for this read:
 
 59
-00:03:52.205 --> 00:03:54.730
+00:03:55.525 --> 00:03:58.050
 a few PowerShell commands
 for user accounts,
 
 60
-00:03:54.730 --> 00:03:57.596
+00:03:58.050 --> 00:04:00.916
 managed service accounts
 and service principals,
 
 61
-00:03:57.596 --> 00:04:00.393
+00:04:00.916 --> 00:04:03.713
 a page that says what to
 record about each account,
 
 62
-00:04:00.393 --> 00:04:04.760
+00:04:03.713 --> 00:04:08.080
 and a script that exports every app
 registration's secrets and certificates.
 
 63
-00:04:04.760 --> 00:04:10.307
+00:04:08.080 --> 00:04:13.627
 Those commands live only inside web pages,
 so the repository pins the pages' source,
 
 64
-00:04:10.307 --> 00:04:14.860
+00:04:13.627 --> 00:04:18.180
 unchanged, with hashes a test checks
 and a weekly watch for changes.
 
 65
-00:04:14.860 --> 00:04:17.637
+00:04:18.180 --> 00:04:20.957
 A harness then runs them
 exactly as published,
 
 66
-00:04:17.637 --> 00:04:20.560
+00:04:20.957 --> 00:04:23.880
 against stand-ins built
 from a fictional estate.
 
 67
-00:04:20.560 --> 00:04:23.550
+00:04:23.880 --> 00:04:26.870
 Nothing is installed,
 and nothing signs in.
 
 68
-00:04:27.300 --> 00:04:29.675
+00:04:30.620 --> 00:04:32.995
 This is where running
 the samples pays off.
 
 69
-00:04:29.675 --> 00:04:34.087
+00:04:32.995 --> 00:04:37.407
 On the directory side, the criteria
 are right, so the code keeps them.
 
 70
-00:04:34.087 --> 00:04:37.180
+00:04:37.407 --> 00:04:40.500
 But the samples read
 every user three times and
 
 71
-00:04:37.180 --> 00:04:40.351
+00:04:40.500 --> 00:04:43.671
 give you three overlapping
 lists, not a register.
 
 72
-00:04:40.351 --> 00:04:43.513
+00:04:43.671 --> 00:04:46.833
 The never-expires query
 happily returns a person.
 
 73
-00:04:43.513 --> 00:04:46.175
+00:04:46.833 --> 00:04:49.495
 The delegation query returns servers.
 
 74
-00:04:46.175 --> 00:04:49.184
+00:04:49.495 --> 00:04:52.504
 Nothing reads last logon
 or group membership,
 
 75
-00:04:49.184 --> 00:04:52.113
+00:04:52.504 --> 00:04:55.433
 so you can't compute
 stale or over-privileged.
 
 76
-00:04:52.113 --> 00:04:55.691
+00:04:55.433 --> 00:04:59.011
 And a delegated managed service
 account comes back unlabeled,
 
 77
-00:04:55.691 --> 00:04:58.513
+00:04:59.011 --> 00:05:01.833
 while the group managed
 filter drops it entirely.
 
 78
-00:04:58.513 --> 00:05:01.560
+00:05:01.833 --> 00:05:04.880
 Each row on the slide is pinned by a test.
 
 79
-00:05:05.310 --> 00:05:08.427
+00:05:08.630 --> 00:05:11.747
 On the Entra side, the export
 script is a good model
 
 80
-00:05:08.427 --> 00:05:11.773
+00:05:11.747 --> 00:05:15.093
 for the credential columns,
 so the code keeps it as one.
 
 81
-00:05:11.773 --> 00:05:16.448
+00:05:15.093 --> 00:05:19.768
 But the multitenant filter it suggests
 actually returns single-tenant apps too.
 
 82
-00:05:16.448 --> 00:05:20.898
+00:05:19.768 --> 00:05:24.218
 The script stops to ask for an output
 path, so it can't run on a schedule.
 
 83
-00:05:20.898 --> 00:05:23.736
+00:05:24.218 --> 00:05:27.056
 It makes extra calls per
 app and per credential,
 
 84
-00:05:23.736 --> 00:05:27.522
+00:05:27.056 --> 00:05:30.842
 never counts owners, and misses
 an app with no credential at all.
 
 85
-00:05:27.522 --> 00:05:31.327
+00:05:30.842 --> 00:05:34.647
 And it ignores federated
 credentials, managed identities,
 
 86
-00:05:31.327 --> 00:05:35.210
+00:05:34.647 --> 00:05:38.530
 permissions and consent, which
 is most of what the gate needs.
 
 87
-00:05:35.210 --> 00:05:40.260
+00:05:38.530 --> 00:05:43.580
 So the verdict: use Learn's commands as
 the definition, not as the register.
 
 88
-00:05:44.010 --> 00:05:45.435
+00:05:47.330 --> 00:05:48.755
 So what does the code build?
 
 89
-00:05:45.435 --> 00:05:49.448
+00:05:48.755 --> 00:05:52.768
 It starts with one reader that every
 chapter in this workbook shares.
 
 90
-00:05:49.448 --> 00:05:53.233
+00:05:52.768 --> 00:05:56.553
 Its script blocks are the only
 things that touch the network,
 
 91
-00:05:53.233 --> 00:05:56.035
+00:05:56.553 --> 00:05:59.355
 a live one for real runs
 and a fake one for labs.
 
 92
-00:05:56.035 --> 00:05:58.252
+00:05:59.355 --> 00:06:01.572
 And it enforces five simple rules:
 
 93
-00:05:58.252 --> 00:06:02.529
+00:06:01.572 --> 00:06:05.849
 it makes only the calls the
 configuration declares, it only reads,
 
 94
-00:06:02.529 --> 00:06:05.459
+00:06:05.849 --> 00:06:08.779
 it sends the token only
 to the cloud's own host,
 
 95
-00:06:05.459 --> 00:06:09.735
+00:06:08.779 --> 00:06:13.055
 it checks it's signed in to the right
 tenant, and it reads every page.
 
 96
-00:06:09.735 --> 00:06:14.880
+00:06:13.055 --> 00:06:18.200
 The fake hands back tiny pages on purpose,
 so paging gets tested everywhere.
 
 97
-00:06:18.630 --> 00:06:22.813
+00:06:21.950 --> 00:06:26.133
 The register gives every identity
 one row with the same columns,
 
 98
-00:06:22.813 --> 00:06:25.655
+00:06:26.133 --> 00:06:28.975
 whatever its type, so it
 all lands in one file.
 
 99
-00:06:25.655 --> 00:06:30.838
+00:06:28.975 --> 00:06:34.158
 Directory accounts carry password age,
 last logon and privileged groups;
 
 100
-00:06:30.838 --> 00:06:34.917
+00:06:34.158 --> 00:06:38.237
 Entra objects carry owners,
 credentials and permissions.
 
 101
-00:06:34.917 --> 00:06:39.517
+00:06:38.237 --> 00:06:42.837
 An app's permissions are counted once,
 so nothing high risk is counted twice.
 
 102
-00:06:39.517 --> 00:06:43.161
+00:06:42.837 --> 00:06:46.481
 Then the program's rules apply:
 high, medium or low risk,
 
 103
-00:06:43.161 --> 00:06:47.631
+00:06:46.481 --> 00:06:50.951
 and a candidate target from the
 workbook's migration path matrix.
 
 104
-00:06:47.631 --> 00:06:52.030
+00:06:50.951 --> 00:06:55.350
 That target is only a candidate,
 Chapter 3 makes the decision.
 
 105
-00:06:52.030 --> 00:06:56.100
+00:06:55.350 --> 00:06:59.420
 And SQL Server accounts are
 handed to the Data Platform plan.
 
 106
-00:06:59.850 --> 00:07:03.284
+00:07:03.170 --> 00:07:06.604
 The register then becomes
 findings, nine rules,
 
 107
-00:07:03.284 --> 00:07:07.950
+00:07:06.604 --> 00:07:11.270
 each with a stable ID so the same
 gap keeps its name from run to run.
 
 108
-00:07:07.950 --> 00:07:11.275
+00:07:11.270 --> 00:07:14.595
 Only one is a hard finding:
 a high-risk identity.
 
 109
-00:07:11.275 --> 00:07:15.037
+00:07:14.595 --> 00:07:18.357
 The rest are warnings to act on,
 like a stale lead to confirm,
 
 110
-00:07:15.037 --> 00:07:18.172
+00:07:18.357 --> 00:07:21.492
 an app with fewer than two
 owners, a client secret,
 
 111
-00:07:18.172 --> 00:07:22.875
+00:07:21.492 --> 00:07:26.195
 consent granted for everyone, or an
 account that might really be a person.
 
 112
-00:07:22.875 --> 00:07:28.243
+00:07:26.195 --> 00:07:31.563
 The run writes a manifest with the tenant,
 every request and a hash of every file,
 
 113
-00:07:28.243 --> 00:07:32.125
+00:07:31.563 --> 00:07:35.445
 and Chapter 2 refuses a register
 whose hash doesn't match.
 
 114
-00:07:32.125 --> 00:07:35.430
+00:07:35.445 --> 00:07:38.750
 All of it is covered by
 tests that need no network.
 
 115
-00:07:39.180 --> 00:07:40.242
+00:07:42.500 --> 00:07:43.562
 Who is this for?
 
 116
-00:07:40.242 --> 00:07:44.968
+00:07:43.562 --> 00:07:48.288
 Developers build the read path, the
 identity and directory engineers run it,
 
 117
-00:07:44.968 --> 00:07:47.218
+00:07:48.288 --> 00:07:50.538
 and the security officers review it.
 
 118
-00:07:47.218 --> 00:07:50.743
+00:07:50.538 --> 00:07:54.063
 Nobody needs a tenant or a
 domain until the second lab.
 
 119
-00:07:50.743 --> 00:07:55.313
+00:07:54.063 --> 00:07:58.633
 What it may read is short: an ordinary
 domain user's read on the directory,
 
 120
-00:07:55.313 --> 00:07:58.643
+00:07:58.633 --> 00:08:01.963
 two Graph permissions and
 Reader on the identities.
 
 121
-00:07:58.643 --> 00:08:03.490
+00:08:01.963 --> 00:08:06.810
 One choice deserves attention: listing
 delegated consent grants needs the
 
 122
-00:08:03.490 --> 00:08:07.954
+00:08:06.810 --> 00:08:11.274
 broad directory read, and that's the
 only reason the inventory holds it.
 
 123
-00:08:07.954 --> 00:08:10.323
+00:08:11.274 --> 00:08:13.643
 Without permission to read users,
 
 124
-00:08:10.323 --> 00:08:14.400
+00:08:13.643 --> 00:08:17.720
 owners come back as bare IDs,
 which is all a count needs.
 
 125
-00:08:18.150 --> 00:08:24.350
+00:08:21.470 --> 00:08:27.670
 Lab 1 needs only a laptop with PowerShell
 7 and Pester: no tenant, no domain.
 
 126
-00:08:24.350 --> 00:08:27.395
+00:08:27.670 --> 00:08:30.715
 First, run Learn's own
 samples against the stand-ins,
 
 127
-00:08:27.395 --> 00:08:31.020
+00:08:30.715 --> 00:08:34.340
 and read the test for the
 delegated managed service account:
 
 128
-00:08:31.020 --> 00:08:34.500
+00:08:34.340 --> 00:08:37.820
 Microsoft's command returns it,
 and nothing says what it is.
 
 129
-00:08:34.500 --> 00:08:39.013
+00:08:37.820 --> 00:08:42.333
 Second, list what the inventory needs,
 and notice that nothing can write.
 
 130
-00:08:39.013 --> 00:08:42.625
+00:08:42.333 --> 00:08:45.945
 Third, run the inventory
 over the fictional estate.
 
 131
-00:08:42.625 --> 00:08:45.896
+00:08:45.945 --> 00:08:49.216
 You get thirty-five identities,
 eight of them high risk,
 
 132
-00:08:45.896 --> 00:08:50.838
+00:08:49.216 --> 00:08:54.158
 a set of findings and warnings, and three
 accounts handed to the Data Platform plan.
 
 133
-00:08:50.838 --> 00:08:52.650
+00:08:54.158 --> 00:08:55.970
 Next, we read them.
 
 134
-00:08:56.400 --> 00:08:59.762
+00:08:59.720 --> 00:09:03.082
 Reading the high-risk rows is
 where the rules become real.
 
 135
-00:08:59.762 --> 00:09:03.148
+00:09:03.082 --> 00:09:06.468
 Two accounts have passwords
 that haven't changed in years;
 
 136
-00:09:03.148 --> 00:09:07.592
+00:09:06.468 --> 00:09:10.912
 others sit in powerful groups or are
 trusted for unconstrained delegation;
 
 137
-00:09:07.592 --> 00:09:10.413
+00:09:10.912 --> 00:09:13.733
 one app holds a directory-wide
 write permission.
 
 138
-00:09:10.413 --> 00:09:15.300
+00:09:13.733 --> 00:09:18.620
 One account is also a stale lead, so
 the note says to verify use first.
 
 139
-00:09:15.300 --> 00:09:16.893
+00:09:18.620 --> 00:09:20.213
 And one looks like a person,
 
 140
-00:09:16.893 --> 00:09:20.875
+00:09:20.213 --> 00:09:24.195
 so it's flagged to confirm rather
 than treated as a service account.
 
 141
-00:09:20.875 --> 00:09:24.750
+00:09:24.195 --> 00:09:28.070
 Then you watch the reader refuse an
 undeclared call and a cloud name
 
 142
-00:09:24.750 --> 00:09:28.860
+00:09:28.070 --> 00:09:32.180
 in the wrong case, and you see who's
 handed to the Data Platform plan.
 
 143
-00:09:32.610 --> 00:09:38.272
+00:09:35.980 --> 00:09:41.355
 Lab 2 moves to a test tenant and a test
 domain, never production, and it only reads.
 
 144
-00:09:38.272 --> 00:09:42.063
-You register the app in the tenant's
-own cloud with a certificate,
+00:09:41.355 --> 00:09:45.606
+The kit's lab tools do the setup: one
+registers the app with a test certificate,
 
 145
-00:09:42.063 --> 00:09:46.998
-grant exactly the two permissions, and give
-it Reader where one test identity lives.
+00:09:45.606 --> 00:09:48.132
+another grants exactly
+the two permissions,
 
 146
-00:09:46.998 --> 00:09:50.623
+00:09:48.132 --> 00:09:51.067
+and you give it Reader where
+one test identity lives.
+
+147
+00:09:51.067 --> 00:09:54.393
 Then you run it from a domain-joined
 host as an ordinary user.
 
-147
-00:09:50.623 --> 00:09:53.956
+148
+00:09:54.393 --> 00:09:57.706
 The point of this lab is to check
 what the permissions assumed:
 
-148
-00:09:53.956 --> 00:09:58.599
+149
+00:09:57.706 --> 00:10:02.320
 that federated credentials are actually
 readable, that a delegated managed service
 
-149
-00:09:58.599 --> 00:10:03.110
+150
+00:10:02.320 --> 00:10:06.804
 account is recognized, and that an ordinary
 user can read the directory attributes.
 
-150
-00:10:03.110 --> 00:10:06.510
-Then cross-check the admin
-center, and back it all out.
-
 151
-00:10:10.260 --> 00:10:12.735
+00:10:06.804 --> 00:10:09.142
+Cross-check the admin center's lists.
+
+152
+00:10:09.142 --> 00:10:11.999
+Later chapters' labs reuse
+the app and this run,
+
+153
+00:10:11.999 --> 00:10:15.010
+so back it all out only
+after the last of them.
+
+154
+00:10:18.760 --> 00:10:21.235
 Each of these dangers
 has a guard in the code.
 
-152
-00:10:12.735 --> 00:10:16.871
+155
+00:10:21.235 --> 00:10:25.371
 The two that hurt people most: a
 person mistaken for a service account,
 
-153
-00:10:16.871 --> 00:10:21.297
+156
+00:10:25.371 --> 00:10:29.797
 which the orphan rule could disable,
 and a stale account retired on a guess,
 
-154
-00:10:21.297 --> 00:10:24.272
+157
+00:10:29.797 --> 00:10:32.772
 which breaks the job that
 only runs once a quarter.
 
-155
-00:10:24.272 --> 00:10:29.309
+158
+00:10:32.772 --> 00:10:37.809
 The code flags the first, and never disables
 or deletes anything for the second.
 
-156
-00:10:29.309 --> 00:10:34.211
+159
+00:10:37.809 --> 00:10:42.711
 Others are quieter: a broad permission
 granted just to make it work, the wrong
 
-157
-00:10:34.211 --> 00:10:36.701
+160
+00:10:42.711 --> 00:10:45.201
 cloud, throttling on credential reads,
 
-158
-00:10:36.701 --> 00:10:39.735
+161
+00:10:45.201 --> 00:10:48.235
 and the register itself
 as a map for an attacker.
 
-159
-00:10:39.735 --> 00:10:43.270
+162
+00:10:48.235 --> 00:10:51.770
 Notice the guards are rules
 and tests, not memory.
 
-160
-00:10:47.020 --> 00:10:48.370
+163
+00:10:55.520 --> 00:10:56.870
 Here's what done looks like.
 
-161
-00:10:48.370 --> 00:10:53.276
+164
+00:10:56.870 --> 00:11:01.776
 On the register side: every account and
 every app in the test estate appears exactly
 
-162
-00:10:53.276 --> 00:10:56.547
+165
+00:11:01.776 --> 00:11:05.047
 once, anything that might be
 a person has been confirmed,
 
-163
-00:10:56.547 --> 00:11:00.885
+166
+00:11:05.047 --> 00:11:09.385
 every high-risk row is lined up for the
 first wave, every stale lead has been
 
-164
-00:11:00.885 --> 00:11:05.507
+167
+00:11:09.385 --> 00:11:14.007
 checked against the logs, and the database
 accounts have gone to their own plan.
 
-165
-00:11:05.507 --> 00:11:09.541
+168
+00:11:14.007 --> 00:11:18.041
 On the code side: exactly two Graph
 permissions with a certificate,
 
-166
-00:11:09.541 --> 00:11:13.940
+169
+00:11:18.041 --> 00:11:22.440
 an explicit cloud, hashes that match
 what the security officer received,
 
-167
-00:11:13.940 --> 00:11:15.920
+170
+00:11:22.440 --> 00:11:24.420
 and pinned pages still reviewed.
 
-168
-00:11:15.920 --> 00:11:21.258
+171
+00:11:24.420 --> 00:11:29.758
 Next, Chapter 2 finds an owner for every
 account, and applies the orphan rule.
 
-169
-00:11:21.258 --> 00:11:22.420
+172
+00:11:29.758 --> 00:11:30.920
 Thanks for watching.

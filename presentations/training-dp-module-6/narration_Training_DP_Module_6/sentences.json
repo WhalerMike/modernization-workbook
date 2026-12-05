@@ -2,23 +2,23 @@
  "1": [
   [
    0.1,
-   7.275,
-   "Welcome to Module 6 of the Data Platform and sequel Server Identity learning path: N T L M and the SPNs."
+   7.237,
+   "Welcome to Module 5 of the Data Platform and sequel Server Identity learning path: N T L M and the SPNs."
   ],
   [
-   7.325,
+   7.287,
    6.75,
    "It goes with Runbook R oh six and Chapter 06 of the developer workbook, Building sequel Server Identity."
   ],
   [
-   14.075,
+   14.037,
    8.637,
    "You'll find every reason an instance's connections use N T L M or fail Kerberos, and write each S P N fix for review instead of running it."
   ],
   [
-   22.712,
-   2.862,
-   "Take this module after Modules 5 and 2."
+   22.675,
+   2.812,
+   "Take this module after Modules 4 and 2."
   ]
  ],
  "2": [
@@ -81,11 +81,11 @@
   ],
   [
    25.4,
-   6.025,
-   "Before you start, finish Module 5, and Module 2, whose audit snapshots this module reads."
+   6.013,
+   "Before you start, finish Module 4, and Module 2, whose audit snapshots this module reads."
   ],
   [
-   31.425,
+   31.413,
    5.45,
    "The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder."
   ]
@@ -582,8 +582,8 @@
   ],
   [
    35.975,
-   2.975,
-   "Next is Module 7, the application chain."
+   4.112,
+   "Next is Module 6, groups, roles and the perimeter."
   ]
  ]
 }

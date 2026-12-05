@@ -34,7 +34,7 @@ The only thing this chapter ever writes is the two agent policies, report-only, 
 
 ## Slide 9 — Try it: Learn's samples, permissions, D-NP6 by cloud
 
-Try it. Lab 1 runs in the non-person identity folder of the examples, in PowerShell 7. Its step one makes Chapter 1's register and Chapter 2's ownership run, so the chapter's steps are one ahead here. The ownership run's last line is its plan's hash. Step two sends Microsoft Learn's Agent I D samples to the fake: twelve pass, none fail, and forty-nine of the file's other tests aren't run. Step three lists what each task needs. The read task holds ten read permissions, and none ends in ReadWrite. The write task holds only the two policy permissions. Step four reads decision D N P six for each cloud. The worldwide and G C C clouds run in Agent I D mode, with agent identities generally available and agent Conditional Access in preview.
+Try it. Lab 1 runs in the non-person identity folder of the examples, in PowerShell 7. Its step one makes Chapter 1's register and Chapter 2's ownership run, so the chapter's steps are one ahead here. The ownership run's last line is its plan's hash. Step two sends Microsoft Learn's Agent I D samples to the fake: twelve pass, none fail, and fifty-two of the file's other tests aren't run. Step three lists what each task needs. The read task holds ten read permissions, and none ends in ReadWrite. The write task holds only the two policy permissions. Step four reads decision D N P six for each cloud. The worldwide and G C C clouds run in Agent I D mode, with agent identities generally available and agent Conditional Access in preview.
 
 ## Slide 10 — Try it: check eight AI identities, read the findings
 
@@ -46,7 +46,7 @@ Step seven reads the sponsor fields Chapter 2 recorded, now filled for all eight
 
 ## Slide 12 — Try it: dry-run, apply to the fake, and a refusal
 
-Step eight dry-runs the agent Conditional Access plan with its approved hash. It would send exactly one request: a POST to the beta Conditional Access endpoint on the cloud's own Graph host, for the high-risk policy, because the other is already in place. Step nine runs the same command with the apply switch, against the fake. One write is sent, and the policy is created report-only, with a reminder to review its report-only results before any change of state. Then you pass a hash of zeros, one nobody approved, and the script refuses: the plan's hash isn't the approved one, and it won't run a plan nobody reviewed. Pasted line by line, your shell carries on. Step ten runs every test: five hundred eleven pass, none fail. Then delete the output folder.
+Step eight dry-runs the agent Conditional Access plan with its approved hash. It would send exactly one request: a POST to the beta Conditional Access endpoint on the cloud's own Graph host, for the high-risk policy, because the other is already in place. Step nine runs the same command with the apply switch, against the fake. One write is sent, and the policy is created report-only, with a reminder to review its report-only results before any change of state. Then you pass a hash of zeros, one nobody approved, and the script refuses: the plan's hash isn't the approved one, and it won't run a plan nobody reviewed. Pasted line by line, your shell carries on. Step ten runs every test: five hundred sixty-seven pass, none fail. There's nothing to clean up: the run's results stay in their own dated folder.
 
 ## Slide 13 — Lab 2: one governed agent in your test tenant
 

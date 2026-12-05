@@ -32,7 +32,7 @@ The anatomy of a validation kit check, built end to end on a new one, VK-SYNC-02
 ## Narrated tour
 {{< fmw-video DW_ADM_03_Validation_Kit_Check_Narrated >}}
 
-[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.11.5/DW_ADM_03_Validation_Kit_Check.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.11.5/DW_ADM_03_Validation_Kit_Check_Narrated.pptx) (about 11 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-adm-03-validation-kit-check/DW_ADM_03_Validation_Kit_Check_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-adm-03-validation-kit-check/DW_ADM_03_Validation_Kit_Check_Narrated.vtt). Recorded on November 16, 2026 from the approved chapter.
+[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.11.5/DW_ADM_03_Validation_Kit_Check.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.11.5/DW_ADM_03_Validation_Kit_Check_Narrated.pptx) (about 11 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-adm-03-validation-kit-check/DW_ADM_03_Validation_Kit_Check_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-adm-03-validation-kit-check/DW_ADM_03_Validation_Kit_Check_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
 :::
 
 <!-- tour:end -->
@@ -151,7 +151,7 @@ That line buys four tests: the pass fixture gives `Pass` with a count of 0; the 
 - an export in `-InputPath` is read instead of Graph, and the evidence shows `Input`;
 - a tenant with no synchronization object is `NotApplicable`.
 
-The catalog test that lists every check ID in order also gains `VK-SYNC-02`, and the README gains its row. With those, the kit's suite was 274 tests on PowerShell 7, all passing. Six more came with the tenant ID in the run manifest (below), for 280 when the check was added. The kit has more tests since: the captured run in this edition's Lab 1 reports 297 passed, and step 6 prints the count for your copy.
+The catalog test that lists every check ID in order also gains `VK-SYNC-02`, and the README gains its row. With those, the kit's suite was 274 tests on PowerShell 7, all passing. Six more came with the tenant ID in the run manifest (below), for 280 when the check was added. The kit has more tests since: the captured run in this edition's Lab 1 reports 319 passed, and step 6 prints the count for your copy.
 
 ### The safety tests
 

@@ -52,6 +52,6 @@ run a plan nobody reviewed.
 Finally, run the whole suite:
 
 12
-00:00:32.610 --> 00:00:37.220
+00:00:32.610 --> 00:00:37.212
 five hundred sixty-seven tests
 pass, with no tenant and no network.

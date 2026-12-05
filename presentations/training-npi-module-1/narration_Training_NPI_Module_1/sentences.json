@@ -684,44 +684,44 @@
  ],
  "11": [
   [
-   0.05,
-   2.5,
+   0.1,
+   2.788,
    "Step five shows the reader's rules at work."
   ],
   [
-   2.55,
-   7.95,
+   2.837,
+   7.575,
    "You build a reader for the inventory task, with the fixture invoker standing in for the network, and ask it for a call the task doesn't declare."
   ],
   [
-   10.5,
-   5.888,
+   10.412,
+   5.05,
    "It refuses before anything is sent, and tells you to add the call to the call list with its permission."
   ],
   [
-   16.387,
-   8.9,
+   15.463,
+   8.588,
    "Then you ask for the cloud G C C in capitals, and it refuses that too: the cloud names are global and gcc, and it never guesses."
   ],
   [
-   25.288,
-   3.487,
+   24.05,
+   3.163,
    "Step six reads the hand-off to the Data Platform plan."
   ],
   [
-   28.775,
-   11.137,
+   27.212,
+   10.287,
    "Two accounts go by their sequel Server service principal names, svc sqlprod and the group managed account gmsa sql, and one, svc ldapbind, goes by its name."
   ],
   [
-   39.913,
-   4.9,
-   "Step seven runs every test: five hundred eleven pass, none fail."
+   37.5,
+   4.537,
+   "Step seven runs every test: five hundred sixty-seven pass, none fail."
   ],
   [
-   44.812,
-   1.837,
-   "Then delete the output folder."
+   42.038,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ]
 }

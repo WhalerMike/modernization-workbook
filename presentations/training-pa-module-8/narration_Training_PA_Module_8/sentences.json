@@ -1,33 +1,33 @@
 {
  "1": [
   [
-   0.05,
-   6.875,
+   0.1,
+   5.8,
    "Welcome to Module 8 of the Privileged Access learning path: evidence and drift for the I S S O."
   ],
   [
-   6.925,
-   2.05,
+   5.85,
+   2.112,
    "It's the last module of the path."
   ],
   [
-   8.975,
-   10.338,
+   7.963,
+   10.062,
    "It serves the project plan's task A3.6 in Phase 3, A4.3 in Phase 4, and Gate 4, with Chapter 08 of the developer workbook."
   ],
   [
-   19.312,
-   17.262,
+   18.025,
+   16.062,
    "In it you run the privileged reads on a schedule, say what changed since the last run without putting anyone's name in the issue tracker, show every pim activation in a window with its approval, and hand the I S S O a package and a period summary they can check with sha256sum alone."
   ],
   [
-   36.575,
-   8.0,
-   "This lab uses two kits: the privileged-access folder in PowerShell, and the drift pipeline in a POSIX shell with Python."
+   34.087,
+   7.975,
+   "This lab uses two kits, in one PowerShell window: the privileged-access folder, and the drift pipeline beside it, with Python."
   ],
   [
-   44.575,
-   2.9,
+   42.062,
+   2.825,
    "It's illustrative: tested against fixtures."
   ]
  ],
@@ -75,49 +75,49 @@
  ],
  "3": [
   [
-   0.05,
-   5.562,
+   0.1,
+   5.438,
    "Here's what you'll be able to do by the end of this module, which takes about sixty-five minutes with the lab."
   ],
   [
-   5.612,
-   7.325,
+   5.487,
+   6.888,
    "You'll explain why the run reads both the tenant's state and the pim audit events, and why the audit windows must leave no gap."
   ],
   [
-   12.938,
-   4.15,
+   12.375,
+   3.5,
    "You'll read the audit findings, audit rules oh one to oh four."
   ],
   [
-   17.087,
-   4.95,
+   15.875,
+   5.2,
    "You'll explain how the comparison works, by fingerprint, and what counts as an incident."
   ],
   [
-   22.038,
-   3.0,
+   21.075,
+   2.938,
    "You'll explain why issue drafts carry no names."
   ],
   [
-   25.038,
-   5.3,
+   24.012,
+   5.312,
    "And you'll package, chain and verify runs, and assemble a period for the Gate 4 review."
   ],
   [
-   30.337,
-   6.375,
+   29.325,
+   5.787,
    "Before you start, finish Modules 1 and 2: the run repeats their two reads unchanged."
   ],
   [
-   36.712,
+   35.112,
    6.225,
    "And skim Chapter 09 of the first developer workbook, which the comparison and the package build on."
   ],
   [
-   42.938,
-   11.575,
-   "Lab 1 needs PowerShell 7.1 or later with Pester 5, and for the POSIX steps, Python 3.10 or later with pytest and PyYAML, and sha256sum."
+   41.337,
+   10.25,
+   "Lab 1 needs PowerShell 7.1 or later with Pester 5, and for the Python steps, Python 3.10 or later with pytest and PyYAML."
   ]
  ],
  "4": [
@@ -347,101 +347,101 @@
  ],
  "9": [
   [
-   0.05,
-   3.475,
+   0.1,
+   3.15,
    "Step three runs two days against the fictional tenant."
   ],
   [
-   3.525,
-   13.887,
+   3.2,
+   12.938,
    "First, one variable holds the run's settings: the cloud, the tenant I D, the output folder, the audit fixture, the emergency access files, the exceptions, the Azure scopes, and the control-plane subscription."
   ],
   [
-   17.413,
-   4.662,
+   16.137,
+   4.225,
    "Then run day one, as of six in the morning on the twenty-ninth of October."
   ],
   [
-   22.075,
-   8.225,
+   20.363,
+   7.487,
    "The inventory, the emergency check and the pim audit read all report OK, and the audit window is the twenty-four hours before."
   ],
   [
-   30.3,
-   4.225,
+   27.85,
+   3.938,
    "Then day two, against the second day's tenant, as of the thirtieth."
   ],
   [
-   34.525,
-   4.412,
+   31.788,
+   4.438,
    "Notice the second window starts exactly where the first ended: no gap."
   ],
   [
-   38.938,
-   4.562,
+   36.225,
+   4.325,
    "Each run's folder has a run file that lists each task's manifest hash."
   ],
   [
-   43.5,
-   7.175,
-   "On your machine, the Written to line may print the folder's full path; the path's verification log records that."
+   40.55,
+   5.263,
+   "The Written to lines print each run folder's full path, under the lab's dated results folder."
   ]
  ],
  "10": [
   [
-   0.05,
-   3.112,
+   0.1,
+   2.913,
    "Step four reads the second day's audit findings."
   ],
   [
-   3.163,
-   1.788,
+   2.962,
+   1.95,
    "Three, all Tier 0."
   ],
   [
-   4.95,
-   4.513,
+   4.912,
+   4.213,
    "Audit oh one: a Privileged Role Administrator assigned outside pim."
   ],
   [
-   9.463,
-   4.65,
+   9.125,
+   4.0,
    "Audit oh two: a Global Administrator activation with no approval."
   ],
   [
-   14.113,
-   4.15,
+   13.125,
+   4.0,
    "And audit oh four: a Global Administrator role setting change."
   ],
   [
-   18.262,
-   4.188,
+   17.125,
+   3.837,
    "Open the events file and you'll see object I D's, no names."
   ],
   [
-   22.45,
-   4.188,
-   "Step five moves to a POSIX shell, in the drift pipeline folder."
+   20.962,
+   6.575,
+   "Step five stays in the same PowerShell window and moves to the drift pipeline folder beside privileged access."
   ],
   [
-   26.637,
-   8.938,
+   27.538,
+   8.312,
    "Two variables name the two days' runs: the repository's copies of the ones you made in step three, and a Pester test checks them against a fresh run."
   ],
   [
-   35.575,
-   7.45,
+   35.85,
+   6.537,
    "Compare day one with nothing before it: it's a baseline, with twenty-six new findings, and the compare exits with two."
   ],
   [
-   43.025,
-   1.45,
+   42.388,
+   1.438,
    "Then package day one."
   ],
   [
-   44.475,
-   6.487,
-   "The package prints its evidence manifest hash, starting e one oh d eight five four three."
+   43.825,
+   5.713,
+   "The package prints its evidence manifest hash, starting two oh eight f four d six f."
   ]
  ],
  "11": [
@@ -693,101 +693,96 @@
  ],
  "12": [
   [
-   0.05,
-   7.225,
+   0.1,
+   6.213,
    "Step seven drafts the findings for the issue tracker: seven to open, nine to close, none to comment on."
   ],
   [
-   7.275,
-   3.612,
-   "Then search the drafts for the fictional domain, contoso."
+   6.263,
+   5.2,
+   "Then count the matches for the fictional domain, contoso, in the drafts: zero."
   ],
   [
-   10.887,
-   5.775,
-   "Zero matches, and grep exits with one: no user principal name reaches the drafts."
+   11.463,
+   2.75,
+   "No user principal name reaches the drafts."
   ],
   [
-   16.663,
-   7.987,
+   14.213,
+   7.05,
    "Step eight packages the second day, chained to the first: you pass day one's evidence manifest as the previous manifest."
   ],
   [
-   24.65,
-   4.575,
+   21.262,
+   4.037,
    "The new package's hash starts c c two four two eight c eight."
   ],
   [
-   29.225,
-   3.413,
+   25.3,
+   3.513,
    "Verify it: fifteen files, and the same hash."
   ],
   [
-   32.638,
-   5.8,
-   "Then check it the way a reviewer would, with sha256sum alone, checking the sums file."
+   28.812,
+   6.088,
+   "Then check every file against the sums file, as sha256sum does, with PowerShell's file hash."
   ],
   [
-   38.438,
-   2.525,
-   "It prints nothing and exits with zero."
+   34.9,
+   2.8,
+   "It prints nothing: every file matches."
   ],
   [
-   40.962,
-   5.575,
+   37.7,
+   4.987,
    "In the evidence manifest, the previous package's hash is day one's: that's the chain."
   ]
  ],
  "14": [
   [
-   0.05,
-   1.988,
+   0.1,
+   2.15,
    "Step ten breaks it on purpose."
   ],
   [
-   2.038,
-   7.237,
+   2.2,
+   7.35,
    "Append a word to the drift summary inside day two's package, and verify it: the file doesn't match its hash, an error."
   ],
   [
-   9.275,
-   6.463,
+   9.55,
+   5.812,
    "Compare the days the wrong way round: refused, because the current run isn't later than the previous one."
   ],
   [
-   15.738,
-   2.062,
+   15.363,
+   1.863,
    "Each refusal exits with one."
   ],
   [
-   17.8,
-   4.0,
+   17.225,
+   3.6,
    "And the sample workflow that would run all this on a schedule lints clean."
   ],
   [
-   21.8,
-   2.788,
-   "Step eleven runs the tests in both shells."
+   20.825,
+   1.863,
+   "Step eleven runs the tests."
   ],
   [
-   24.587,
-   6.312,
-   "In PowerShell, the evidence tests, thirty-two pass, then the whole suite, three hundred thirty."
+   22.688,
+   6.975,
+   "Back in the privileged access folder, the evidence tests, thirty-two pass, then the whole suite, three hundred thirty."
   ],
   [
-   30.9,
-   5.112,
-   "In the POSIX shell, pytest in the drift pipeline: a hundred thirty-nine pass."
+   29.663,
+   8.537,
+   "Then pytest in the drift pipeline folder, leaving out the H R evidence test, which needs a kit that isn't in this zip: a hundred thirty-three pass."
   ],
   [
-   36.013,
-   6.575,
-   "The path's verification log notes that this suite needs the whole repository, not just the drift pipeline folder."
-  ],
-  [
-   42.587,
-   5.513,
-   "Then delete the output folder in both places, because they hold the fixture's privileged holders."
+   38.2,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ]
 }

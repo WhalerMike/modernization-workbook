@@ -62,7 +62,7 @@ Now read the plan the way a reviewer would. Three standing assignments become el
 
 ## Slide 16 — Lab 2: a test subscription, a live plan, a back-out
 
-Lab 2 moves to a test tenant and a test subscription, never production. You give a reader app nothing but Reader, write a small desired state with one hand-made standing Owner to convert, and plan live, comparing what the code read with what the admin center shows. Then you grant the write role for a single day, apply, and activate as the test user to see the approval flow. There's also a small experiment to settle an open question about the narrower role. And to back it out, wait five minutes first: Learn says a new assignment can't be removed sooner.
+Lab 2 moves to a test tenant and a test subscription, never production. A kit lab tool makes the app, with no Graph permission, and you give it nothing but Reader. You write a small desired state, from the fixture's own file, with one hand-made standing Owner to convert, and plan live, comparing what the code read with what the admin center shows. Then you grant the write role for a single day, apply, and activate as the test user to see the approval flow. There's also a small scripted experiment to settle an open question about the narrower role. And to back it out, wait five minutes first: Learn says a new assignment can't be removed sooner.
 
 ## Slide 17 — Dangers, and the guard for each
 

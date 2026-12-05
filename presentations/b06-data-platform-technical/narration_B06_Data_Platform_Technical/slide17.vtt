@@ -1,62 +1,63 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.325
+00:00:00.100 --> 00:00:03.150
 Runbook R01 changes nothing in production.
 
 2
-00:00:03.325 --> 00:00:05.338
+00:00:03.150 --> 00:00:05.150
 It sets up what the other nine assume.
 
 3
-00:00:05.338 --> 00:00:07.593
-First, the toolchain: PowerShell 7,
+00:00:05.150 --> 00:00:08.161
+First, the toolchain:
+PowerShell 7.1 or later,
 
 4
-00:00:07.593 --> 00:00:13.231
+00:00:08.161 --> 00:00:14.017
 a plain Python interpreter for computing
 integrity seals, and the program's modules,
 
 5
-00:00:13.231 --> 00:00:17.500
+00:00:14.017 --> 00:00:18.450
 with live Azure and Graph calls
 behind an explicit opt-in switch.
 
 6
-00:00:17.500 --> 00:00:19.462
+00:00:18.450 --> 00:00:20.525
 Second, the evidence model.
 
 7
-00:00:19.462 --> 00:00:24.368
+00:00:20.525 --> 00:00:25.097
 Every function emits a sealed envelope
 with its records, counts and provenance,
 
 8
-00:00:24.368 --> 00:00:29.349
+00:00:25.097 --> 00:00:29.738
 and the seal leaves out the timestamp, so
 identical inputs give an identical hash.
 
 9
-00:00:29.349 --> 00:00:34.188
+00:00:29.738 --> 00:00:33.913
 That makes every artifact reproducible,
 and runs comparable over time.
 
 10
-00:00:34.188 --> 00:00:37.977
+00:00:33.913 --> 00:00:37.658
 Third, the safety model:
 read-only functions run directly,
 
 11
-00:00:37.977 --> 00:00:42.813
+00:00:37.658 --> 00:00:42.438
 and anything that changes state plans
 by default or only writes a script.
 
 12
-00:00:42.813 --> 00:00:45.888
+00:00:42.438 --> 00:00:45.480
 Fourth, every function
 accepts captured snapshots,
 
 13
-00:00:45.888 --> 00:00:49.610
+00:00:45.480 --> 00:00:49.100
 so you can test the whole chain
 without touching a live estate.

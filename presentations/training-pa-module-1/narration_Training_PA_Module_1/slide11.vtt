@@ -1,53 +1,58 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.362
+00:00:00.100 --> 00:00:02.500
 Step five shows the reader refusing.
 
 2
-00:00:02.362 --> 00:00:05.578
+00:00:02.500 --> 00:00:05.594
 You build a reader for the
 inventory task in G C C,
 
 3
-00:00:05.578 --> 00:00:09.537
+00:00:05.594 --> 00:00:09.463
 on the fake, and ask it for the
 Conditional Access policies.
 
 4
-00:00:09.537 --> 00:00:12.915
+00:00:09.463 --> 00:00:12.665
 That call isn't declared for the
 inventory task, so it throws,
 
 5
-00:00:12.915 --> 00:00:16.225
+00:00:12.665 --> 00:00:15.801
 and tells you to add it to the
 call list with its permission.
 
 6
-00:00:16.225 --> 00:00:20.691
+00:00:15.801 --> 00:00:20.179
 Then you ask for a cloud the
 reader doesn't know, u s gov.
 
 7
-00:00:20.691 --> 00:00:23.287
+00:00:20.179 --> 00:00:22.725
 It throws too: use global or G C C.
 
 8
-00:00:23.287 --> 00:00:24.800
+00:00:22.725 --> 00:00:24.350
 There's no default cloud.
 
 9
-00:00:24.800 --> 00:00:30.000
+00:00:24.350 --> 00:00:29.087
 Step six runs the whole test suite,
 three hundred thirty tests, and all pass.
 
 10
-00:00:30.000 --> 00:00:34.562
-Then delete the output folder, because it
-names the fixture's privileged holders.
+00:00:29.087 --> 00:00:33.297
+There's nothing to clean up: the run's
+results stay in their own dated folder,
 
 11
-00:00:34.562 --> 00:00:39.220
+00:00:33.297 --> 00:00:35.850
+and listing your runs
+shows one line for each.
+
+12
+00:00:35.850 --> 00:00:40.030
 Pester prints its summary on several
 lines; the slide shows it on one.

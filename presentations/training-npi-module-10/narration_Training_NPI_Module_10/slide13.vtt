@@ -1,59 +1,64 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.038
+00:00:00.100 --> 00:00:02.250
 Step ten breaks it on purpose.
 
 2
-00:00:02.038 --> 00:00:05.701
+00:00:02.250 --> 00:00:05.650
 Append one line to the packaged
 summary, and verify again.
 
 3
-00:00:05.701 --> 00:00:09.238
+00:00:05.650 --> 00:00:08.875
 It exits one: the summary
 doesn't match its hash.
 
 4
-00:00:09.238 --> 00:00:12.776
+00:00:08.875 --> 00:00:11.963
 Then try to package day one
 as if it came after day two,
 
 5
-00:00:12.776 --> 00:00:14.751
+00:00:11.963 --> 00:00:13.687
 chained to day two's manifest.
 
 6
-00:00:14.751 --> 00:00:19.162
+00:00:13.687 --> 00:00:17.800
 It exits one too: this run isn't
 later than the previous package.
 
 7
-00:00:19.162 --> 00:00:22.849
+00:00:17.800 --> 00:00:21.078
 So an edited file and a swapped
 package are both refused,
 
 8
-00:00:22.849 --> 00:00:27.175
+00:00:21.078 --> 00:00:24.925
 and that's what lets the ISSO trust
 the chain without trusting you.
 
 9
-00:00:27.175 --> 00:00:32.438
+00:00:24.925 --> 00:00:29.500
 The step ends by linting the scheduled
 workflow, with no findings and no warnings.
 
 10
-00:00:32.438 --> 00:00:37.451
-Step eleven runs the tests in both folders:
-five hundred eleven Pester tests pass
+00:00:29.500 --> 00:00:31.969
+Step eleven runs the
+tests in both folders:
 
 11
-00:00:37.451 --> 00:00:42.538
-in PowerShell, and one hundred thirty-nine
-pytest tests pass in the drift pipeline.
+00:00:31.969 --> 00:00:35.567
+five hundred sixty-seven Pester
+tests pass in the kit's folder,
 
 12
-00:00:42.538 --> 00:00:45.290
-Then delete the output
-folder in both places.
+00:00:35.567 --> 00:00:39.588
+and one hundred thirty-three pytest
+tests pass in the drift pipeline.
+
+13
+00:00:39.588 --> 00:00:43.700
+There's nothing to clean up: the run's
+results stay in their own dated folder.

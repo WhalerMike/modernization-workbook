@@ -1,59 +1,59 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.050
+00:00:00.100 --> 00:00:01.312
 Here's the code.
 
 2
-00:00:01.050 --> 00:00:04.753
+00:00:01.312 --> 00:00:04.754
 The collector reads every declared
 call for the areas you name,
 
 3
-00:00:04.753 --> 00:00:09.381
+00:00:04.754 --> 00:00:09.118
 all of them by default: seventeen calls,
 twenty-four reads in the fixture tenant,
 
 4
-00:00:09.381 --> 00:00:12.015
+00:00:09.118 --> 00:00:11.603
 because connector
 members are read once per
 
 5
-00:00:12.015 --> 00:00:14.650
+00:00:11.603 --> 00:00:14.087
 group and the guide's
 seven queries one by one.
 
 6
-00:00:14.650 --> 00:00:17.426
+00:00:14.087 --> 00:00:16.514
 It writes each read, one collection file,
 
 7
-00:00:17.426 --> 00:00:21.800
+00:00:16.514 --> 00:00:20.338
 and a manifest with each call's
 permission and every file's hash.
 
 8
-00:00:21.800 --> 00:00:25.017
+00:00:20.338 --> 00:00:23.338
 Two reads aren't verified
 against a Learn page yet,
 
 9
-00:00:25.017 --> 00:00:27.763
+00:00:23.338 --> 00:00:25.899
 and live runs refuse
 them unless you say so.
 
 10
-00:00:27.763 --> 00:00:33.170
+00:00:25.899 --> 00:00:31.015
 Then five baseline checks: each connector
 group in the architecture record with two
 
 11
-00:00:33.170 --> 00:00:38.115
+00:00:31.015 --> 00:00:35.692
 hosts, the forest in the DNS suffixes,
 the workspace named, the export complete,
 
 12
-00:00:38.115 --> 00:00:42.340
+00:00:35.692 --> 00:00:39.650
 and the diagnostic setting sending
 all four network categories.

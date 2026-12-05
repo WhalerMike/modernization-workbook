@@ -17,7 +17,7 @@ Method:
 
 | # | Claim (short) | Where | Verdict | Source |
 |---|---|---|---|---|
-| 1 | Lab 1 needs PowerShell 7.1 or later with Pester 5; Module 10 also needs Python 3.10 or later with pytest and PyYAML, and `sha256sum` | Path: What you need for the labs | carried | The Labs page's rows for Chapters 01 to 10, generated from each chapter's Lab 1 |
+| 1 | Lab 1 needs PowerShell 7.1 or later with Pester 5; Module 10 also needs Python 3.10 or later with pytest and PyYAML (its Lab 1 checks SHA256SUMS with Get-FileHash; only Lab 2 uses `sha256sum`) | Path: What you need for the labs | carried | The Labs page's rows for Chapters 01 to 10, generated from each chapter's Lab 1 |
 | 2 | Lab 2 needs a worldwide or GCC test tenant, never production; some add a subscription, a vault, a test domain or Workload ID Premium | Path; every module's Lab 2 | carried | Workbook Chapters 01 to 10, Lab 2 |
 | 3 | The Lab 2 steps weren't run by the authors | Path; every module | carried | Workbook Chapters 01 to 10, Lab 2 |
 | 4 | The workbook has no hosted sandbox | Path | design (statement about the workbook itself) | — |

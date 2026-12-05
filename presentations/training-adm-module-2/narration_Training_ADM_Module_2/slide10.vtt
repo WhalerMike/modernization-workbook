@@ -1,76 +1,77 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.710
+00:00:00.100 --> 00:00:03.587
 Step four shows what a live run
 would ask for: one permission,
 
 2
-00:00:03.710 --> 00:00:08.341
+00:00:03.587 --> 00:00:07.999
 OnPremDirectorySynchronization dot
 Read dot All, and the delegated role,
 
 3
-00:00:08.341 --> 00:00:11.702
+00:00:07.999 --> 00:00:11.201
 Global Administrator, the
 only role Microsoft Learn's
 
 4
-00:00:11.702 --> 00:00:15.138
+00:00:11.201 --> 00:00:14.475
 Graph reference lists, with
 no application permission.
 
 5
-00:00:15.138 --> 00:00:20.124
+00:00:14.475 --> 00:00:18.987
 Step five confirms the check isn't in
 a default run: the answer is False.
 
 6
-00:00:20.124 --> 00:00:25.525
+00:00:18.987 --> 00:00:23.850
 Step six runs the whole kit's tests:
-two hundred ninety-six pass, none fail.
+three hundred nineteen pass, none fail.
 
 7
-00:00:25.525 --> 00:00:28.538
+00:00:23.850 --> 00:00:26.538
 Step seven makes the check
 fail for the right reason.
 
 8
-00:00:28.538 --> 00:00:32.080
+00:00:26.538 --> 00:00:29.831
 You change your copy of the
 check to read block soft match,
 
 9
-00:00:32.080 --> 00:00:33.888
+00:00:29.831 --> 00:00:31.513
 a property that doesn't exist.
 
 10
-00:00:33.888 --> 00:00:35.788
+00:00:31.513 --> 00:00:33.562
 The fail fixture still fails.
 
 11
-00:00:35.788 --> 00:00:38.591
+00:00:33.562 --> 00:00:36.082
 And the pass fixture, with both blocks on,
 
 12
-00:00:38.591 --> 00:00:41.988
+00:00:36.082 --> 00:00:39.137
 fails too, because the
 missing value reads as off.
 
 13
-00:00:41.988 --> 00:00:44.543
+00:00:39.137 --> 00:00:41.555
 That's the unsafe default doing its job:
 
 14
-00:00:44.543 --> 00:00:47.737
+00:00:41.555 --> 00:00:44.576
 a wrong property name can't
 produce a silent Pass.
 
 15
-00:00:47.737 --> 00:00:50.925
+00:00:44.576 --> 00:00:47.675
 Put the name back, and the
 pass fixture passes again.
 
 16
-00:00:50.925 --> 00:00:53.590
-Step eight removes the inputs folder.
+00:00:47.675 --> 00:00:50.540
+Step eight lists your runs;
+there's nothing to clean up.

@@ -1,52 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.375
+00:00:00.100 --> 00:00:04.113
 Lab 2 uses a test tenant with a
 Premium trial, never production.
 
 2
-00:00:04.375 --> 00:00:08.944
+00:00:04.113 --> 00:00:08.524
 You write a scope with one test app,
 by its enterprise application ID,
 
 3
-00:00:08.944 --> 00:00:11.800
+00:00:08.524 --> 00:00:11.312
 and an egress range of
 exactly one address.
 
 4
-00:00:11.800 --> 00:00:14.400
-A reading app plans with
-read permissions only.
+00:00:11.312 --> 00:00:15.862
+A reading app, made with the kit's lab
+tools, plans with read permissions only.
 
 5
-00:00:14.400 --> 00:00:17.308
-Then you add the write
-permission, apply twice,
+00:00:15.862 --> 00:00:20.444
+No app ever holds the write permission:
+a reviewer approves the plan's hash,
 
 6
-00:00:17.308 --> 00:00:20.062
-and confirm everything landed report-only.
+00:00:20.444 --> 00:00:25.101
+and a person applies it, twice, then
+confirms everything landed report-only.
 
 7
-00:00:20.062 --> 00:00:23.140
+00:00:25.101 --> 00:00:28.097
 Generate sign-ins from inside
 and outside the range,
 
 8
-00:00:23.140 --> 00:00:25.287
+00:00:28.097 --> 00:00:30.188
 and read them with a separate reader.
 
 9
-00:00:25.287 --> 00:00:28.934
+00:00:30.188 --> 00:00:33.516
 After two clear weeks, enforce
 Ring 1 in its own change,
 
 10
-00:00:28.934 --> 00:00:31.751
+00:00:33.516 --> 00:00:36.088
 and watch the outside sign-in get blocked.
 
 11
-00:00:31.751 --> 00:00:33.020
+00:00:36.088 --> 00:00:37.462
 Then back it all out.

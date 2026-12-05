@@ -1,167 +1,167 @@
 WEBVTT
 
 1
-00:00:00.100 --> 00:00:01.812
+00:00:00.100 --> 00:00:01.764
 Now, who decides.
 
 2
-00:00:01.812 --> 00:00:06.124
+00:00:01.764 --> 00:00:06.139
 Answer the guide's questions one to eight
 in order, and the first yes is the target.
 
 3
-00:00:06.124 --> 00:00:09.226
+00:00:06.139 --> 00:00:09.249
 Each target lines up with a
 disposition the application
 
 4
-00:00:09.226 --> 00:00:11.800
+00:00:09.249 --> 00:00:11.839
 owner records in the
 Non-Person Identity track.
 
 5
-00:00:11.800 --> 00:00:15.700
+00:00:11.839 --> 00:00:15.772
 One: is the account disabled,
 unused or without an owner?
 
 6
-00:00:15.700 --> 00:00:16.700
+00:00:15.772 --> 00:00:16.747
 Retire it.
 
 7
-00:00:16.700 --> 00:00:21.025
+00:00:16.747 --> 00:00:21.083
 Two: does the workload run on an Azure
 resource, or is it moving to one?
 
 8
-00:00:21.025 --> 00:00:23.900
+00:00:21.083 --> 00:00:23.989
 A managed identity,
 user-assigned preferred.
 
 9
-00:00:23.900 --> 00:00:29.437
+00:00:23.989 --> 00:00:29.519
 Three: does it run in C I C D or on a
 platform with its own O I D C issuer?
 
 10
-00:00:29.437 --> 00:00:31.075
+00:00:29.519 --> 00:00:31.173
 A federated credential.
 
 11
-00:00:31.075 --> 00:00:35.475
+00:00:31.173 --> 00:00:35.558
 Four: does it stay on premises
 but call Graph or Azure A P I's?
 
 12
-00:00:35.475 --> 00:00:39.938
+00:00:35.558 --> 00:00:40.044
 The Arc-enabled server's identity, or
 an app registration with a certificate.
 
 13
-00:00:39.938 --> 00:00:43.639
+00:00:40.044 --> 00:00:43.756
 If it also needs Kerberos, it
 keeps going at question five,
 
 14
-00:00:43.639 --> 00:00:46.238
+00:00:43.756 --> 00:00:46.447
 and takes two dispositions, one for each.
 
 15
-00:00:46.238 --> 00:00:51.987
+00:00:46.447 --> 00:00:52.137
 Five: is it already a G M S A or
 D M S A, staying on premises?
 
 16
-00:00:51.987 --> 00:00:55.005
+00:00:52.137 --> 00:00:55.162
 Keep it, with an S P N
 owner where it has S P Ns,
 
 17
-00:00:55.005 --> 00:00:59.087
+00:00:55.162 --> 00:00:59.220
 and an end date no later than
 the program's AD retirement.
 
 18
-00:00:59.087 --> 00:01:02.496
-Six: must it stay a traditional
-account, because the service
+00:00:59.220 --> 00:01:03.824
+Before any of this, an account trusted
+for unconstrained delegation is moved to
 
 19
-00:01:02.496 --> 00:01:06.462
-supports no managed account or
-relies on unconstrained delegation?
+00:01:03.824 --> 00:01:08.399
+constrained delegation, as Book 2 says;
+it's never a reason to keep an account.
 
 20
-00:01:06.462 --> 00:01:10.694
+00:01:08.399 --> 00:01:10.961
+Six: must it stay a traditional account,
+
+21
+00:01:10.961 --> 00:01:14.270
+because the service supports
+no managed account?
+
+22
+00:01:14.270 --> 00:01:18.578
 Keep it on Kerberos, with the
 authorizing official's acceptance,
 
-21
-00:01:10.694 --> 00:01:12.450
+23
+00:01:18.578 --> 00:01:20.366
 an S P N owner and an end date.
 
-22
-00:01:12.450 --> 00:01:14.882
-That comes before the D M S A question,
-
-23
-00:01:14.882 --> 00:01:20.475
-because unconstrained delegation stops
-working once a D M S A migration completes.
-
 24
-00:01:20.475 --> 00:01:24.052
+00:01:20.366 --> 00:01:23.945
 Seven: a traditional
 account that needs Kerberos,
 
 25
-00:01:24.052 --> 00:01:28.938
+00:01:23.945 --> 00:01:28.844
 with a Windows Server 2025 domain
 controller and every host on 2025?
 
 26
-00:01:28.938 --> 00:01:30.964
+00:01:28.844 --> 00:01:30.870
 A D M S A, through Migration B.
 
 27
-00:01:30.964 --> 00:01:36.488
+00:01:30.870 --> 00:01:36.410
 Eight: any other case that needs
 Kerberos, a standalone account included?
 
 28
-00:01:36.488 --> 00:01:39.212
+00:01:36.410 --> 00:01:39.114
 A G M S A, through Migration A.
 
 29
-00:01:39.212 --> 00:01:42.345
+00:01:39.114 --> 00:01:42.299
 Then question nine, for every
 target from five to eight:
 
 30
-00:01:42.345 --> 00:01:45.825
+00:01:42.299 --> 00:01:45.788
 does it need Kerberos to a
 resource with no Entra equivalent?
 
 31
-00:01:45.825 --> 00:01:48.562
+00:01:45.788 --> 00:01:48.530
 Then it also goes on the
 Kerberos island list.
 
 32
-00:01:48.562 --> 00:01:51.055
+00:01:48.530 --> 00:01:51.025
 This lines up with Microsoft Learn:
 
 33
-00:01:51.055 --> 00:01:56.386
+00:01:51.025 --> 00:01:56.370
 use a G M S A unless the service doesn't
 support one, then a standalone account,
 
 34
-00:01:56.386 --> 00:01:59.309
+00:01:56.370 --> 00:01:59.301
 then a user account;
 and you can't migrate a
 
 35
-00:01:59.309 --> 00:02:01.990
+00:01:59.301 --> 00:02:01.974
 standalone account or
 a G M S A to a D M S A.

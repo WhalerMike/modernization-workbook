@@ -62,7 +62,7 @@ Next, the waves. The first wave has a named rollback owner and a clear way back.
 
 ## Slide 16 — Lab 2: a test tenant, read only
 
-Lab 2 moves to a test tenant with fictional people, never production, and it still only reads. You grant the same two read permissions, write a small set of inputs for the test accounts, and run it. Then come two checks the chapter couldn't settle from the documentation: what the license read actually shows in a GCC tenant, including whether a trial appears, and which identities the Conditional Access screen really lets you pick. Record both, discard the draft policy, and back everything out.
+Lab 2 moves to a test tenant with fictional people, never production, and it still only reads. A lab tool grants Chapter 1's test app the two read permissions; you write a small set of inputs for the test accounts, starting from the fixture's files, and run it. Then come two checks the chapter couldn't settle from the documentation: what the license read actually shows in a GCC tenant, including whether a trial appears, and which identities the Conditional Access screen really lets you pick. Record both, discard the draft policy, and back everything out.
 
 ## Slide 17 — Dangers, and the guard for each
 

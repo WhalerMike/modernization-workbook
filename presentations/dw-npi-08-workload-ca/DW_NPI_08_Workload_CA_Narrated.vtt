@@ -702,148 +702,149 @@ Change one byte of the
 summary, and it's held again.
 
 148
-00:09:30.470 --> 00:09:34.795
+00:09:30.520 --> 00:09:34.533
 Lab 2 uses a test tenant with a
 Premium trial, never production.
 
 149
-00:09:34.795 --> 00:09:39.364
+00:09:34.533 --> 00:09:38.944
 You write a scope with one test app,
 by its enterprise application ID,
 
 150
-00:09:39.364 --> 00:09:42.220
+00:09:38.944 --> 00:09:41.732
 and an egress range of
 exactly one address.
 
 151
-00:09:42.220 --> 00:09:44.820
-A reading app plans with
-read permissions only.
+00:09:41.732 --> 00:09:46.282
+A reading app, made with the kit's lab
+tools, plans with read permissions only.
 
 152
-00:09:44.820 --> 00:09:47.728
-Then you add the write
-permission, apply twice,
+00:09:46.282 --> 00:09:50.864
+No app ever holds the write permission:
+a reviewer approves the plan's hash,
 
 153
-00:09:47.728 --> 00:09:50.482
-and confirm everything landed report-only.
+00:09:50.864 --> 00:09:55.521
+and a person applies it, twice, then
+confirms everything landed report-only.
 
 154
-00:09:50.482 --> 00:09:53.560
+00:09:55.521 --> 00:09:58.517
 Generate sign-ins from inside
 and outside the range,
 
 155
-00:09:53.560 --> 00:09:55.707
+00:09:58.517 --> 00:10:00.608
 and read them with a separate reader.
 
 156
-00:09:55.707 --> 00:09:59.354
+00:10:00.608 --> 00:10:03.936
 After two clear weeks, enforce
 Ring 1 in its own change,
 
 157
-00:09:59.354 --> 00:10:02.171
+00:10:03.936 --> 00:10:06.508
 and watch the outside sign-in get blocked.
 
 158
-00:10:02.171 --> 00:10:03.740
+00:10:06.508 --> 00:10:08.182
 Then back it all out.
 
 159
-00:10:07.490 --> 00:10:09.924
+00:10:11.930 --> 00:10:14.364
 Several of these dangers are quiet ones:
 
 160
-00:10:09.924 --> 00:10:14.940
+00:10:14.364 --> 00:10:19.380
 a policy that looks configured and enforces
 nothing, because the app was assigned
 
 161
-00:10:14.940 --> 00:10:19.440
+00:10:19.380 --> 00:10:23.880
 through a group, or by the registration's
 ID instead of the enterprise app's.
 
 162
-00:10:19.440 --> 00:10:22.623
+00:10:23.880 --> 00:10:27.063
 Others are loud: switching
 a policy straight on,
 
 163
-00:10:22.623 --> 00:10:25.153
+00:10:27.063 --> 00:10:29.593
 so a workload that moved stops at once.
 
 164
-00:10:25.153 --> 00:10:29.725
+00:10:29.593 --> 00:10:34.165
 And some hide in the evidence:
 report-only results that never came back,
 
 165
-00:10:29.725 --> 00:10:33.352
+00:10:34.165 --> 00:10:37.792
 so the summary looks clean, or
 a block nobody hears about.
 
 166
-00:10:33.352 --> 00:10:36.829
+00:10:37.792 --> 00:10:41.269
 Then the slow ones: a lapsed
 license, so a fix can't ship,
 
 167
-00:10:36.829 --> 00:10:39.578
+00:10:41.269 --> 00:10:44.018
 and a write permission left lying around.
 
 168
-00:10:39.578 --> 00:10:41.000
+00:10:44.018 --> 00:10:45.440
 Each has a guard.
 
 169
-00:10:44.750 --> 00:10:46.100
+00:10:49.190 --> 00:10:50.540
 Here's what done looks like.
 
 170
-00:10:46.100 --> 00:10:48.363
+00:10:50.540 --> 00:10:52.803
 The licensing decision is recorded.
 
 171
-00:10:48.363 --> 00:10:51.157
+00:10:52.803 --> 00:10:55.597
 Every in-scope app is
 top-tier, single-tenant,
 
 172
-00:10:51.157 --> 00:10:55.039
+00:10:55.597 --> 00:10:59.479
 listed by its enterprise
 application ID, in exactly one ring,
 
 173
-00:10:55.039 --> 00:10:59.463
+00:10:59.479 --> 00:11:03.903
 and everything out of scope names
 the control that covers it instead.
 
 174
-00:10:59.463 --> 00:11:04.087
+00:11:03.903 --> 00:11:08.527
 The egress location holds only the
 workload ranges and isn't trusted.
 
 175
-00:11:04.087 --> 00:11:06.312
+00:11:08.527 --> 00:11:10.752
 Every policy started report-only.
 
 176
-00:11:06.312 --> 00:11:08.981
+00:11:10.752 --> 00:11:13.421
 Each ring was enforced in its own change,
 
 177
-00:11:08.981 --> 00:11:13.751
+00:11:13.421 --> 00:11:18.191
 on two clean weeks of reviewed evidence,
 with the alert already in place.
 
 178
-00:11:13.751 --> 00:11:17.362
+00:11:18.191 --> 00:11:21.802
 Next, Chapter 9 takes
 on AI agent identities.
 
 179
-00:11:17.362 --> 00:11:18.520
+00:11:21.802 --> 00:11:22.960
 Thanks for watching.

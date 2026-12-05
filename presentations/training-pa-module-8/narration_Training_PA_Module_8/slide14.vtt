@@ -1,72 +1,63 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.038
+00:00:00.100 --> 00:00:02.250
 Step ten breaks it on purpose.
 
 2
-00:00:02.038 --> 00:00:05.855
+00:00:02.250 --> 00:00:06.077
 Append a word to the drift
 summary inside day two's package,
 
 3
-00:00:05.855 --> 00:00:09.275
+00:00:06.077 --> 00:00:09.550
 and verify it: the file doesn't
 match its hash, an error.
 
 4
-00:00:09.275 --> 00:00:12.122
+00:00:09.550 --> 00:00:12.110
 Compare the days the
 wrong way round: refused,
 
 5
-00:00:12.122 --> 00:00:15.738
+00:00:12.110 --> 00:00:15.362
 because the current run isn't
 later than the previous one.
 
 6
-00:00:15.738 --> 00:00:17.800
+00:00:15.362 --> 00:00:17.226
 Each refusal exits with one.
 
 7
-00:00:17.800 --> 00:00:21.800
+00:00:17.226 --> 00:00:20.825
 And the sample workflow that would run
 all this on a schedule lints clean.
 
 8
-00:00:21.800 --> 00:00:24.588
-Step eleven runs the tests in both shells.
+00:00:20.825 --> 00:00:22.688
+Step eleven runs the tests.
 
 9
-00:00:24.588 --> 00:00:27.992
-In PowerShell, the evidence
-tests, thirty-two pass,
+00:00:22.688 --> 00:00:26.139
+Back in the privileged access
+folder, the evidence tests,
 
 10
-00:00:27.992 --> 00:00:30.899
-then the whole suite,
-three hundred thirty.
+00:00:26.139 --> 00:00:29.663
+thirty-two pass, then the whole
+suite, three hundred thirty.
 
 11
-00:00:30.899 --> 00:00:36.012
-In the POSIX shell, pytest in the drift
-pipeline: a hundred thirty-nine pass.
+00:00:29.663 --> 00:00:34.191
+Then pytest in the drift pipeline folder,
+leaving out the H R evidence test,
 
 12
-00:00:36.012 --> 00:00:40.538
-The path's verification log notes that
-this suite needs the whole repository,
+00:00:34.191 --> 00:00:38.200
+which needs a kit that isn't in this
+zip: a hundred thirty-three pass.
 
 13
-00:00:40.538 --> 00:00:42.588
-not just the drift pipeline folder.
-
-14
-00:00:42.588 --> 00:00:45.137
-Then delete the output
-folder in both places,
-
-15
-00:00:45.137 --> 00:00:48.170
-because they hold the
-fixture's privileged holders.
+00:00:38.200 --> 00:00:42.312
+There's nothing to clean up: the run's
+results stay in their own dated folder.

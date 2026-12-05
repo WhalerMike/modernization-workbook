@@ -42,7 +42,7 @@ Then the findings, leaving out the two warnings. Three A Z oh one findings: stan
 
 ## Slide 11 — Try it: apply to the fake, and see the code refuse
 
-Step five applies against the fake, with the same run I D, so it sends exactly the nineteen requests the dry run wrote. It prints the same read, plan and findings, then: nineteen requests sent, and after a fresh read, zero left to change. Step six shows the code refusing. Build a client for the read task, and try to write a policy update with it. It throws: that call isn't declared for the read task; add it to the call list with its role. A read client can't write. Then ask the code to treat a web app as a scope. It refuses: a scope must be a management group, a subscription or a resource group. Step seven runs the tests, three hundred thirty pass, and you delete the output folder.
+Step five applies against the fake, with the same run I D, so it sends exactly the nineteen requests the dry run wrote. It prints the same read, plan and findings, then: nineteen requests sent, and after a fresh read, zero left to change. Step six shows the code refusing. Build a client for the read task, and try to write a policy update with it. It throws: that call isn't declared for the read task; add it to the call list with its role. A read client can't write. Then ask the code to treat a web app as a scope. It refuses: a scope must be a management group, a subscription or a resource group. Step seven runs the tests, three hundred thirty pass, and there's nothing to clean up: the run's results stay in their own dated folder.
 
 ## Slide 12 — Lab 2: test scopes, and a one-day apply role
 

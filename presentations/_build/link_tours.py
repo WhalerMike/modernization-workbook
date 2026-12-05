@@ -65,6 +65,8 @@ def write(p: Path, text: str):
 tours = {k: [] for k in WB}
 for folder in sorted((ROOT / "presentations").glob("dw-*")):
     m = re.match(r"dw-(adm|pa|npi|ttm|hr|pn|gsa|xdr|azs|dc)-(\d\d)-", folder.name)
+    if not m:  # a workbook this script does not link (for example dw-ip, linked by its own pages)
+        continue
     wb, nn = m.group(1), m.group(2)
     src = (folder / "build.js").read_text(encoding="utf-8")
     base = re.search(r'base:\s*"([^"]+)"', src).group(1)

@@ -441,49 +441,49 @@
  ],
  "11": [
   [
-   0.05,
-   7.513,
+   0.1,
+   7.2,
    "Step five applies against the fake, with the same run I D, so it sends exactly the nineteen requests the dry run wrote."
   ],
   [
-   7.562,
-   8.325,
+   7.25,
+   8.375,
    "It prints the same read, plan and findings, then: nineteen requests sent, and after a fresh read, zero left to change."
   ],
   [
-   15.887,
-   2.513,
+   15.625,
+   2.275,
    "Step six shows the code refusing."
   ],
   [
-   18.4,
-   4.112,
+   17.9,
+   4.0,
    "Build a client for the read task, and try to write a policy update with it."
   ],
   [
-   22.512,
-   5.638,
+   21.9,
+   5.312,
    "It throws: that call isn't declared for the read task; add it to the call list with its role."
   ],
   [
-   28.15,
-   1.688,
+   27.212,
+   1.837,
    "A read client can't write."
   ],
   [
-   29.837,
-   3.038,
+   29.05,
+   2.812,
    "Then ask the code to treat a web app as a scope."
   ],
   [
-   32.875,
-   5.463,
+   31.863,
+   5.338,
    "It refuses: a scope must be a management group, a subscription or a resource group."
   ],
   [
-   38.337,
-   5.588,
-   "Step seven runs the tests, three hundred thirty pass, and you delete the output folder."
+   37.2,
+   7.375,
+   "Step seven runs the tests, three hundred thirty pass, and there's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ],
  "12": [

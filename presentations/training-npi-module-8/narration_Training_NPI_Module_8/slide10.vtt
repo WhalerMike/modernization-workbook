@@ -1,128 +1,133 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.675
+00:00:00.050 --> 00:00:03.529
 Step four checks the Kerberos
 accounts and builds the plan.
 
 2
-00:00:03.675 --> 00:00:07.075
+00:00:03.529 --> 00:00:06.779
 Nine accounts are in scope,
 and the root key is ready.
 
 3
-00:00:07.075 --> 00:00:11.037
+00:00:06.779 --> 00:00:10.593
 There are six findings, one
 warning and two information items.
 
 4
-00:00:11.037 --> 00:00:14.452
+00:00:10.593 --> 00:00:13.773
 The plan has ten actions,
 five of them writes:
 
 5
-00:00:14.452 --> 00:00:19.574
+00:00:13.773 --> 00:00:18.689
 one completed migration, two new G
 M S A's, and two retriever changes.
 
 6
-00:00:19.574 --> 00:00:20.750
+00:00:18.689 --> 00:00:19.859
 Nothing is sent.
 
 7
-00:00:20.750 --> 00:00:25.600
+00:00:19.859 --> 00:00:24.621
 Run by counts the writes by who sends
 them: four the pipeline's, one a person's.
 
 8
-00:00:25.600 --> 00:00:27.900
+00:00:24.621 --> 00:00:26.831
 The island list holds six accounts,
 
 9
-00:00:27.900 --> 00:00:32.025
+00:00:26.831 --> 00:00:30.790
 four of them ready for P four point
 six, so the hand-off isn't ready.
 
 10
-00:00:32.025 --> 00:00:35.663
+00:00:30.790 --> 00:00:34.258
 The reconciliation leaves
 one account unreconciled.
 
 11
-00:00:35.663 --> 00:00:38.253
+00:00:34.258 --> 00:00:36.863
 The dispositions come
 from Chapter 3's run,
 
 12
-00:00:38.253 --> 00:00:42.101
+00:00:36.863 --> 00:00:40.556
 and the program dates file must
 have the hash that run recorded.
 
 13
-00:00:42.101 --> 00:00:45.975
+00:00:40.556 --> 00:00:44.060
 The plan's hash is the same on
 every run with these inputs.
 
 14
-00:00:45.975 --> 00:00:48.300
+00:00:44.060 --> 00:00:46.005
 Step five reads the findings.
 
 15
-00:00:48.300 --> 00:00:52.435
-svc webfront is trusted for
-unconstrained delegation,
+00:00:46.005 --> 00:00:50.570
+svc webfront is still trusted
+for unconstrained delegation,
 
 16
-00:00:52.435 --> 00:00:56.390
-which stops working once a
-D M S A migration completes,
+00:00:50.570 --> 00:00:54.280
+which Book 2 moves to
+constrained delegation first.
 
 17
-00:00:56.390 --> 00:01:02.053
-so in Chapter 3 its owner kept it on
-Kerberos, with the authorizing official's
+00:00:54.280 --> 00:00:57.213
+In Chapter 3 its owner
+kept it on Kerberos,
 
 18
-00:01:02.053 --> 00:01:06.637
-acceptance; N P I K R B oh five flags
-it because it has no S P N owner.
+00:00:57.213 --> 00:01:03.166
+with the authorizing official's acceptance,
+because the vendor's web tier supports
 
 19
-00:01:06.637 --> 00:01:13.138
+00:01:03.166 --> 00:01:08.473
+no managed account; N P I K R B oh five
+flags it because it has no S P N owner.
+
+20
+00:01:08.473 --> 00:01:14.712
 Oh five and oh six flag svc intranet:
 Chapter 3 re-platforms it to a G M S A,
 
-20
-00:01:13.138 --> 00:01:17.700
+21
+00:01:14.712 --> 00:01:18.773
 but it has no S P N owner and
 its end date is after G 5.
 
-21
-00:01:17.700 --> 00:01:22.365
+22
+00:01:18.773 --> 00:01:23.251
 The kept G M S A's end in August
 twenty twenty-seven, after D oh eight,
 
-22
-00:01:22.365 --> 00:01:28.087
+23
+00:01:23.251 --> 00:01:28.721
 which bounds no end date, and before the
 island's end of life, which is their bound.
 
-23
-00:01:28.087 --> 00:01:31.663
+24
+00:01:28.721 --> 00:01:32.165
 And oh eight warns that gmsa
 ops is in Domain Admins.
 
-24
-00:01:31.663 --> 00:01:34.721
+25
+00:01:32.165 --> 00:01:35.101
 N P I K R B oh three flags
 gmsa ops and gmsa web,
 
-25
-00:01:34.721 --> 00:01:40.403
+26
+00:01:35.101 --> 00:01:40.554
 because Active Directory still names
 computer accounts as their retrievers,
 
-26
-00:01:40.403 --> 00:01:44.230
+27
+00:01:40.554 --> 00:01:44.162
 where the reviewed list
 names each one's hosts group.

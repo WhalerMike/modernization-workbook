@@ -16,7 +16,7 @@
     <li class="nl-card nl-type-learning-path">
       <p class="nl-card-title" role="heading" aria-level="3"><a href="../training/non-person-identity/index.html">Non-Person Identity in Microsoft Entra ID</a></p>
       <p class="nl-card-desc">Fifteen modules: one per chapter of the developer workbook, in the order of the implementation guide&#x27;s six gates, then the deployment runbook, then one service account migrated by hand, then the managed service account standard, then…</p>
-      <ul class="nl-card-meta" aria-label="Details"><li>15 modules</li><li>14 hr 25 min reading</li><li>3 hr 41 min of video</li></ul>
+      <ul class="nl-card-meta" aria-label="Details"><li>15 modules</li><li>14 hr 25 min reading</li><li>3 hr 36 min of video</li></ul>
     </li>
     <li class="nl-card nl-type-learning-path">
       <p class="nl-card-title" role="heading" aria-level="3"><a href="../training/zero-trust-assessment/index.html">The Zero Trust Assessment as Evidence</a></p>

@@ -80,44 +80,44 @@
  ],
  "3": [
   [
-   0.05,
-   5.55,
+   0.1,
+   5.45,
    "Here's what you'll be able to do by the end of this module, which takes about seventy-five minutes with the lab."
   ],
   [
-   5.6,
-   5.45,
+   5.5,
+   5.237,
    "You'll explain why the drift run compares with a baseline only when a reviewer approved its hash."
   ],
   [
-   11.05,
-   5.275,
+   10.738,
+   4.975,
    "You'll read the drift findings, and say when a credential counts as added inside the pipeline."
   ],
   [
-   16.325,
-   4.888,
+   15.713,
+   4.4,
    "You'll compare two vintages of the A I use-case inventory against the register."
   ],
   [
-   21.212,
-   7.4,
-   "You'll package two runs, chained, verify one with the checksum tool, and assemble a period for the I S S O."
+   20.113,
+   6.825,
+   "You'll package two runs, chained, verify one against its checksum file, and assemble a period for the I S S O."
   ],
   [
-   28.613,
-   5.062,
+   26.938,
+   4.638,
    "And you'll show that an edited file and a package chained out of order are both refused."
   ],
   [
-   33.675,
-   9.537,
+   31.575,
+   8.963,
    "Before you start: Modules 1 and 2, because the drift run runs their code unchanged; Module 4, for the credential log; and Module 9."
   ],
   [
-   43.212,
-   6.0,
-   "Lab 1 also needs Python with pytest and PyYAML, and a shell with sha two fifty-six sum."
+   40.538,
+   3.538,
+   "Lab 1 also needs Python with pytest and PyYAML."
   ]
  ],
  "4": [
@@ -411,53 +411,53 @@
  ],
  "11": [
   [
-   0.05,
-   8.312,
-   "Step seven switches to a second shell, a POSIX shell at the root of your copy of the repository, and moves into the drift pipeline folder."
+   0.1,
+   5.862,
+   "Step seven stays in the same PowerShell window and moves to the drift pipeline folder beside the kit."
   ],
   [
-   8.363,
-   4.525,
-   "The runs it packages are the repository's copies of the two days you just made."
+   5.912,
+   4.013,
+   "The runs it packages are the kit's copies of the two days you just made."
   ],
   [
-   12.887,
-   4.475,
+   9.925,
+   3.913,
    "Package day one, then day two, chained to day one's manifest."
   ],
   [
-   17.363,
-   2.237,
+   13.838,
+   2.025,
    "Each prints one line of jay-son."
   ],
   [
-   19.6,
-   5.25,
+   15.863,
+   5.1,
    "The second says nineteen findings are new, eighty are open, and one is resolved."
   ],
   [
-   24.85,
-   3.388,
+   20.962,
+   3.163,
    "Step eight verifies the second package three ways."
   ],
   [
-   28.238,
-   3.487,
+   24.125,
+   3.525,
    "The packager's own verify reports twenty-one files."
   ],
   [
-   31.725,
-   5.8,
-   "The standard checksum tool, run against the checksum file, prints nothing and exits zero."
+   27.65,
+   6.6,
+   "Then PowerShell checks every line of the checksum file against the file it names: no failures, twenty-one files."
   ],
   [
-   37.525,
-   6.725,
+   34.25,
+   6.463,
    "And a search of the summary for the fictional tenant's domain counts zero: no user principal name is in the summary."
   ],
   [
-   44.25,
-   4.15,
+   40.712,
+   3.975,
    "That's the check an I S S O can run with nothing but standard tools."
   ]
  ],
@@ -708,49 +708,49 @@
  ],
  "13": [
   [
-   0.05,
-   1.988,
+   0.1,
+   2.15,
    "Step ten breaks it on purpose."
   ],
   [
-   2.038,
-   3.663,
+   2.2,
+   3.45,
    "Append one line to the packaged summary, and verify again."
   ],
   [
-   5.7,
-   3.538,
+   5.65,
+   3.225,
    "It exits one: the summary doesn't match its hash."
   ],
   [
-   9.238,
-   5.513,
+   8.875,
+   4.812,
    "Then try to package day one as if it came after day two, chained to day two's manifest."
   ],
   [
-   14.75,
-   4.412,
+   13.688,
+   4.112,
    "It exits one too: this run isn't later than the previous package."
   ],
   [
-   19.163,
-   8.012,
+   17.8,
+   7.125,
    "So an edited file and a swapped package are both refused, and that's what lets the I S S O trust the chain without trusting you."
   ],
   [
-   27.175,
-   5.263,
+   24.925,
+   4.575,
    "The step ends by linting the scheduled workflow, with no findings and no warnings."
   ],
   [
-   32.438,
-   10.1,
-   "Step eleven runs the tests in both folders: five hundred eleven Pester tests pass in PowerShell, and one hundred thirty-nine pytest tests pass in the drift pipeline."
+   29.5,
+   10.088,
+   "Step eleven runs the tests in both folders: five hundred sixty-seven Pester tests pass in the kit's folder, and one hundred thirty-three pytest tests pass in the drift pipeline."
   ],
   [
-   42.538,
-   2.7,
-   "Then delete the output folder in both places."
+   39.587,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ]
 }

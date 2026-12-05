@@ -25,876 +25,885 @@ a new G M S A for a new workload, with
 Chapters 6 and 12 of the developer workbook.
 
 6
-00:00:21.925 --> 00:00:25.120
-Take it after Module
-1 and before Module 8.
+00:00:21.925 --> 00:00:24.438
+Module 1 is its only prerequisite.
 
 7
-00:00:28.920 --> 00:00:30.232
-Why this module?
+00:00:24.438 --> 00:00:29.556
+Working through the whole path, take
+it after Module 7 and before Module 8;
 
 8
-00:00:30.232 --> 00:00:34.392
+00:00:29.556 --> 00:00:33.440
+if you're here for G M S As,
+take it first, after Module 1.
+
+9
+00:00:37.240 --> 00:00:38.552
+Why this module?
+
+10
+00:00:38.552 --> 00:00:42.712
 Every other lab in this path starts
 from an account that already exists:
 
-9
-00:00:34.392 --> 00:00:39.171
+11
+00:00:42.712 --> 00:00:47.491
 a user account used as a service, a standalone
 managed service account, or a secret.
 
-10
-00:00:39.171 --> 00:00:43.108
+12
+00:00:47.491 --> 00:00:51.428
 You move its S P Ns, run in
 parallel, then disable it.
 
-11
-00:00:43.108 --> 00:00:45.045
+13
+00:00:51.428 --> 00:00:53.365
 This module starts from nothing.
 
-12
-00:00:45.045 --> 00:00:50.424
+14
+00:00:53.365 --> 00:00:58.744
 First the forest gets what every G
 M S A needs, once: a K D S root key,
 
-13
-00:00:50.424 --> 00:00:55.908
+15
+00:00:58.744 --> 00:01:04.228
 the O Us, a group that may create G M
 S As, and the pipeline's own G M S A.
 
-14
-00:00:55.908 --> 00:00:59.445
+16
+00:01:04.228 --> 00:01:07.765
 Then a new application gets
 its G M S A from the first day,
 
-15
-00:00:59.445 --> 00:01:03.298
+17
+00:01:07.765 --> 00:01:11.618
 by the managed service account
 standard, with no S P N to move,
 
-16
-00:01:03.298 --> 00:01:06.207
+18
+00:01:11.618 --> 00:01:14.527
 no parallel run and no
 old account to disable.
 
-17
-00:01:06.207 --> 00:01:09.693
+19
+00:01:14.527 --> 00:01:18.013
 That's why it comes before
 Module 8: Module 8 converts the
 
-18
-00:01:09.693 --> 00:01:14.020
+20
+00:01:18.013 --> 00:01:22.340
 accounts that already exist, into
 the forest this module sets up.
 
-19
-00:01:17.820 --> 00:01:20.647
+21
+00:01:26.140 --> 00:01:28.967
 Here's what you'll be able to
 do by the end of this module,
 
-20
-00:01:20.647 --> 00:01:22.895
+22
+00:01:28.967 --> 00:01:31.215
 which takes about sixty
 minutes with Lab 1.
 
-21
-00:01:22.895 --> 00:01:26.182
+23
+00:01:31.215 --> 00:01:34.502
 You'll set up a forest for
 G M S As in the right order.
 
-22
-00:01:26.182 --> 00:01:29.453
+24
+00:01:34.502 --> 00:01:37.773
 You'll say when the backdated
 K D S key is allowed,
 
-23
-00:01:29.453 --> 00:01:31.633
+25
+00:01:37.773 --> 00:01:39.953
 and why a forest has only one key.
 
-24
-00:01:31.633 --> 00:01:36.395
+26
+00:01:39.953 --> 00:01:44.715
 You'll follow a new workload's G M S A
 from the request to a working service.
 
-25
-00:01:36.395 --> 00:01:39.737
+27
+00:01:44.715 --> 00:01:48.057
 You'll decide whether a new
 G M S A is outbound-only,
 
-26
-00:01:39.737 --> 00:01:42.995
+28
+00:01:48.057 --> 00:01:51.315
 and register an S P N when
 the workload needs one.
 
-27
-00:01:42.995 --> 00:01:45.488
+29
+00:01:51.315 --> 00:01:53.808
 And you'll run Chapter 12's request check
 
-28
-00:01:45.488 --> 00:01:48.208
+30
+00:01:53.808 --> 00:01:56.528
 and Chapter 6's one-account
 plan on fixtures.
 
-29
-00:01:48.208 --> 00:01:52.445
+31
+00:01:56.528 --> 00:02:00.765
 Before you start, finish Module 1
 and read the standard's settings.
 
-30
-00:01:52.445 --> 00:01:58.600
+32
+00:02:00.765 --> 00:02:06.920
 You need PowerShell 7.1 or later with Pester
 5, and no domain or tenant for Lab 1.
 
-31
-00:02:02.400 --> 00:02:05.313
+33
+00:02:10.720 --> 00:02:13.633
 Unit 1 is the setup,
 and the order matters.
 
-32
-00:02:05.313 --> 00:02:08.962
+34
+00:02:13.633 --> 00:02:17.282
 First, the K D S root key, one per forest.
 
-33
-00:02:08.962 --> 00:02:13.579
+35
+00:02:17.282 --> 00:02:21.899
 A Domain Admin or Enterprise Admin
 creates it on a domain controller,
 
-34
-00:02:13.579 --> 00:02:18.278
+36
+00:02:21.899 --> 00:02:26.598
 confirms it with the K D S service's
 event forty oh oh four, and then waits:
 
-35
-00:02:18.278 --> 00:02:22.166
+37
+00:02:26.598 --> 00:02:30.486
 domain controllers wait up to
 ten hours before they allow
 
-36
-00:02:22.166 --> 00:02:25.325
+38
+00:02:30.486 --> 00:02:33.645
 a G M S A to be created, so
 the key replicates first.
 
-37
-00:02:25.325 --> 00:02:28.319
+39
+00:02:33.645 --> 00:02:36.639
 Second, the O Us: one for
 managed service accounts,
 
-38
-00:02:28.319 --> 00:02:31.688
+40
+00:02:36.639 --> 00:02:40.008
 a holding O U for the disabled
 ones a migration retires,
 
-39
-00:02:31.688 --> 00:02:35.132
+41
+00:02:40.008 --> 00:02:43.452
 one that holds only the
 applications' retriever groups,
 
-40
-00:02:35.132 --> 00:02:39.399
+42
+00:02:43.452 --> 00:02:47.719
 so the pipeline's right to change
 group membership reaches only them,
 
-41
-00:02:39.399 --> 00:02:42.692
+43
+00:02:47.719 --> 00:02:51.012
 and a Tier 0 O U for the pipeline's
 own G M S A and its group,
 
-42
-00:02:42.692 --> 00:02:45.013
+44
+00:02:51.012 --> 00:02:53.333
 where the pipeline has no permission.
 
-43
-00:02:45.013 --> 00:02:50.262
+45
+00:02:53.333 --> 00:02:58.582
 Third, the creators group, and the right
 to create G M S A objects on that O U.
 
-44
-00:02:50.262 --> 00:02:55.956
+46
+00:02:58.582 --> 00:03:04.276
 Microsoft Learn names the right but gives
 no command, so the guide uses D S A C L S,
 
-45
-00:02:55.956 --> 00:03:00.850
+47
+00:03:04.276 --> 00:03:09.170
 which is design guidance: run it in
 a test domain first, then check it.
 
-46
-00:03:00.850 --> 00:03:05.240
+48
+00:03:09.170 --> 00:03:13.560
 Fourth, the pipeline's own G M S A,
 made once by hand, by the standard,
 
-47
-00:03:05.240 --> 00:03:08.617
+49
+00:03:13.560 --> 00:03:16.937
 with its own group of the
 pipeline's runner hosts,
 
-48
-00:03:08.617 --> 00:03:12.838
+50
+00:03:16.937 --> 00:03:21.158
 both in the Tier 0 O U, and then
 the creators group's only member.
 
-49
-00:03:12.838 --> 00:03:16.558
+51
+00:03:21.158 --> 00:03:24.878
 If its group sat in the retriever-group
 O U, the pipeline could add a
 
-50
-00:03:16.558 --> 00:03:20.899
+52
+00:03:24.878 --> 00:03:29.219
 computer to it, and that computer could
 then read the pipeline's own password.
 
-51
-00:03:20.899 --> 00:03:25.262
+53
+00:03:29.219 --> 00:03:33.582
 After that, nobody needs Domain
 Admins to create a G M S A.
 
-52
-00:03:25.262 --> 00:03:29.268
+54
+00:03:33.582 --> 00:03:37.588
 And if your agency hasn't taken these
 settings as decisions yet, the request
 
-53
-00:03:29.268 --> 00:03:33.660
+55
+00:03:37.588 --> 00:03:41.980
 pack's forest readiness decision paper
 puts them to its working group first.
 
-54
-00:03:37.460 --> 00:03:40.510
+56
+00:03:45.780 --> 00:03:48.830
 The K D S root key deserves its own slide.
 
-55
-00:03:40.510 --> 00:03:46.232
+57
+00:03:48.830 --> 00:03:54.552
 In any forest, you create it with Add K
 D S Root Key, dash Effective Immediately,
 
-56
-00:03:46.232 --> 00:03:50.722
+58
+00:03:54.552 --> 00:03:59.042
 and then you wait, up to ten hours,
 before a G M S A can be created.
 
-57
-00:03:50.722 --> 00:03:53.658
+59
+00:03:59.042 --> 00:04:01.978
 Learn's K D S page offers
 a key backdated ten hours,
 
-58
-00:03:53.658 --> 00:03:57.253
+60
+00:04:01.978 --> 00:04:05.573
 but only for a test environment
 with one domain controller,
 
-59
-00:03:57.253 --> 00:04:00.848
+61
+00:04:05.573 --> 00:04:09.168
 and Learn's containers page says
 not to use it in production.
 
-60
-00:04:00.848 --> 00:04:02.660
+62
+00:04:09.168 --> 00:04:10.980
 So: never in production.
 
-61
-00:04:02.660 --> 00:04:04.135
+63
+00:04:10.980 --> 00:04:12.455
 And create only one.
 
-62
-00:04:04.135 --> 00:04:09.450
+64
+00:04:12.455 --> 00:04:17.770
 Learn says more than one key makes G M S As
 start failing after a password rotation,
 
-63
-00:04:09.450 --> 00:04:12.544
+65
+00:04:17.770 --> 00:04:20.864
 and a deleted and re-created
 key can stay cached,
 
-64
-00:04:12.544 --> 00:04:16.590
+66
+00:04:20.864 --> 00:04:24.910
 so the K D C has to be restarted
 on every domain controller.
 
-65
-00:04:20.390 --> 00:04:25.290
+67
+00:04:28.710 --> 00:04:33.610
 Unit 2 follows one new application,
 timesheet, a service on two hosts.
 
-66
-00:04:25.290 --> 00:04:29.165
+68
+00:04:33.610 --> 00:04:37.485
 Its owner asks for a G M S A
 with no account to supersede.
 
-67
-00:04:29.165 --> 00:04:33.660
+69
+00:04:37.485 --> 00:04:41.980
 SailPoint approves, and Chapter 12
 checks every field; the row it writes
 
-68
-00:04:33.660 --> 00:04:38.003
+70
+00:04:41.980 --> 00:04:46.323
 for Chapter 6 names the new G M S A
 itself, because there's no old account.
 
-69
-00:04:38.003 --> 00:04:43.193
+71
+00:04:46.323 --> 00:04:51.513
 The pipeline runs Chapter 6's one-account
 plan: the service-account O U,
 
-70
-00:04:43.193 --> 00:04:48.202
+72
+00:04:51.513 --> 00:04:56.522
 A E S two fifty-six, thirty days, its
 own hosts' group, and outbound-only.
 
-71
-00:04:48.202 --> 00:04:53.291
+73
+00:04:56.522 --> 00:05:01.611
 Each host restarts to pick up its group,
 then installs the G M S A and tests it.
 
-72
-00:04:53.291 --> 00:04:55.220
+74
+00:05:01.611 --> 00:05:03.540
 Then the service is switched to it,
 
-73
-00:04:55.220 --> 00:04:58.390
+75
+00:05:03.540 --> 00:05:06.710
 with a blank password, and
 given only the rights it needs.
 
-74
-00:04:58.390 --> 00:05:01.676
+76
+00:05:06.710 --> 00:05:09.996
 And look at what's skipped:
 no delegation to carry,
 
-75
-00:05:01.676 --> 00:05:05.865
+77
+00:05:09.996 --> 00:05:14.185
 no S P N to move, no thirty-day
 parallel run, no account to disable.
 
-76
-00:05:05.865 --> 00:05:10.630
+78
+00:05:14.185 --> 00:05:18.950
 Those steps exist to retire an old
 account, and a new application has none.
 
-77
-00:05:14.430 --> 00:05:17.030
+79
+00:05:22.750 --> 00:05:25.350
 Does the new G M S A need an S P N?
 
-78
-00:05:17.030 --> 00:05:19.419
+80
+00:05:25.350 --> 00:05:27.739
 Timesheet is a service
 that only calls out,
 
-79
-00:05:19.419 --> 00:05:22.068
+81
+00:05:27.739 --> 00:05:30.388
 so nothing authenticates
 to it with Kerberos.
 
-80
-00:05:22.068 --> 00:05:26.255
+82
+00:05:30.388 --> 00:05:34.575
 Its G M S A is outbound-only,
 which is the standard's default.
 
-81
-00:05:26.255 --> 00:05:31.061
+83
+00:05:34.575 --> 00:05:39.381
 Visitor is an I I S site that
 browsers reach with Kerberos,
 
-82
-00:05:31.061 --> 00:05:34.743
+84
+00:05:39.381 --> 00:05:43.063
 so its G M S A needs the S
 P N H T T P slash visitor.
 
-83
-00:05:34.743 --> 00:05:38.518
+85
+00:05:43.063 --> 00:05:46.838
 It isn't outbound-only, and the
 reason is recorded in the request.
 
-84
-00:05:38.518 --> 00:05:43.116
+86
+00:05:46.838 --> 00:05:51.436
 A person registers the S P N once nothing
 else holds it, with set S P N dash S,
 
-85
-00:05:43.116 --> 00:05:46.856
+87
+00:05:51.436 --> 00:05:55.176
 which Learn says checks for a
 duplicate before it adds one.
 
-86
-00:05:46.856 --> 00:05:50.920
+88
+00:05:55.176 --> 00:05:59.240
 Then set S P N dash L
 confirms it's on the G M S A.
 
-87
-00:05:54.720 --> 00:05:55.607
+89
+00:06:03.040 --> 00:06:03.927
 Try it.
 
-88
-00:05:55.607 --> 00:05:59.496
+90
+00:06:03.927 --> 00:06:07.816
 Lab 1 runs in the non-person
 identity folder, with no domain.
 
-89
-00:05:59.496 --> 00:06:04.673
+91
+00:06:07.816 --> 00:06:12.993
 Step one runs the kit's tests of Microsoft
 Learn's own K D S and G M S A procedures,
 
-90
-00:06:04.673 --> 00:06:08.208
+92
+00:06:12.993 --> 00:06:16.528
 against stand-ins for the
 Active Directory cmdlets.
 
-91
-00:06:08.208 --> 00:06:11.195
+93
+00:06:16.528 --> 00:06:19.515
 Six pass, each a fact about Learn's pages.
 
-92
-00:06:11.195 --> 00:06:14.187
+94
+00:06:19.515 --> 00:06:22.507
 Get K D S Root Key returns
 the key's value itself,
 
-93
-00:06:14.187 --> 00:06:17.257
+95
+00:06:22.507 --> 00:06:25.577
 so only an admin who would
 create the key runs it.
 
-94
-00:06:17.257 --> 00:06:21.332
+96
+00:06:25.577 --> 00:06:29.652
 The backdated key is for a test
 environment with one domain controller.
 
-95
-00:06:21.332 --> 00:06:25.767
+97
+00:06:29.652 --> 00:06:34.087
 Learn's G M S A sample sets its
 retrievers at creation, and sets no
 
-96
-00:06:25.767 --> 00:06:30.969
+98
+00:06:34.087 --> 00:06:39.289
 Kerberos encryption type, which is why
 the standard adds A E S two fifty-six.
 
-97
-00:06:30.969 --> 00:06:35.260
+99
+00:06:39.289 --> 00:06:43.580
 And installing the G M S A on
 each host is a person's step.
 
-98
-00:06:39.060 --> 00:06:41.531
+100
+00:06:47.380 --> 00:06:49.851
 Step two runs Chapter
 12's request check on
 
-99
-00:06:41.531 --> 00:06:44.073
+101
+00:06:49.851 --> 00:06:52.393
 three approved requests for new workloads.
 
-100
-00:06:44.073 --> 00:06:49.147
+102
+00:06:52.393 --> 00:06:57.467
 The domain has no G M S A yet, so
 there's nothing to certify or retire.
 
-101
-00:06:49.147 --> 00:06:52.173
+103
+00:06:57.467 --> 00:07:00.493
 Two requests pass: timesheet and visitor.
 
-102
-00:06:52.173 --> 00:06:53.185
+104
+00:07:00.493 --> 00:07:01.505
 One is held.
 
-103
-00:06:53.185 --> 00:06:54.723
+105
+00:07:01.505 --> 00:07:03.043
 Step three reads why.
 
-104
-00:06:54.723 --> 00:06:57.928
+106
+00:07:03.043 --> 00:07:06.248
 Its name is nineteen characters
 before the dollar sign,
 
-105
-00:06:57.928 --> 00:06:59.810
+107
+00:07:06.248 --> 00:07:08.130
 and the standard allows fifteen.
 
-106
-00:06:59.810 --> 00:07:03.573
+108
+00:07:08.130 --> 00:07:11.893
 And it names only one owner, where
 the standard needs exactly two.
 
-107
-00:07:03.573 --> 00:07:06.560
+109
+00:07:11.893 --> 00:07:14.880
 SailPoint approved it, and
 the code still holds it.
 
-108
-00:07:06.560 --> 00:07:09.535
+110
+00:07:14.880 --> 00:07:17.855
 The approvers decide on
 the purpose and the risk;
 
-109
-00:07:09.535 --> 00:07:14.230
+111
+00:07:17.855 --> 00:07:22.550
 the code checks the standard, field
 by field, before anything is created.
 
-110
-00:07:18.030 --> 00:07:21.580
+112
+00:07:26.350 --> 00:07:29.900
 Step four reads what Chapter
 12 hands to Chapter 6.
 
-111
-00:07:21.580 --> 00:07:24.195
+113
+00:07:29.900 --> 00:07:32.515
 Two rows, one for each
 request that passed,
 
-112
-00:07:24.195 --> 00:07:27.017
+114
+00:07:32.515 --> 00:07:35.337
 each with its request
 and its change record.
 
-113
-00:07:27.017 --> 00:07:28.881
+115
+00:07:35.337 --> 00:07:37.201
 Look at the first two columns.
 
-114
-00:07:28.881 --> 00:07:31.855
+116
+00:07:37.201 --> 00:07:40.175
 In a migration, the first
 one is the old account.
 
-115
-00:07:31.855 --> 00:07:35.692
+117
+00:07:40.175 --> 00:07:44.012
 Here it's the new G M S A itself,
 because there's no old account.
 
-116
-00:07:35.692 --> 00:07:38.501
+118
+00:07:44.012 --> 00:07:46.821
 And the retrievers file
 gives each G M S A its
 
-117
-00:07:38.501 --> 00:07:41.770
+119
+00:07:46.821 --> 00:07:50.090
 own domain local group of
 the hosts that run it.
 
-118
-00:07:45.570 --> 00:07:49.055
+120
+00:07:53.890 --> 00:07:57.375
 Step five builds Chapter
 6's one-account plan,
 
-119
-00:07:49.055 --> 00:07:52.445
+121
+00:07:57.375 --> 00:08:00.765
 the plan for a G M S A
 that replaces no account.
 
-120
-00:07:52.445 --> 00:07:58.595
+122
+00:08:00.765 --> 00:08:06.915
 One action: create G M S A, run by the
 pipeline, with its request and change record.
 
-121
-00:07:58.595 --> 00:08:03.355
+123
+00:08:06.915 --> 00:08:11.675
 Its precheck names two things:
 the K D S root key must be ready,
 
-122
-00:08:03.355 --> 00:08:05.783
+124
+00:08:11.675 --> 00:08:14.103
 and the G M S A must not exist yet.
 
-123
-00:08:05.783 --> 00:08:10.712
+125
+00:08:14.103 --> 00:08:19.032
 The parameters are the standard's: the
 service-account O U, the hosts' group
 
-124
-00:08:10.712 --> 00:08:15.395
+126
+00:08:19.032 --> 00:08:23.715
 as the only retriever, A E S two
 fifty-six, thirty days, and outbound-only.
 
-125
-00:08:15.395 --> 00:08:18.179
+127
+00:08:23.715 --> 00:08:26.499
 A name that breaks the
 standard, like step three's,
 
-126
-00:08:18.179 --> 00:08:20.860
+128
+00:08:26.499 --> 00:08:29.180
 makes the plan throw instead of planning.
 
-127
-00:08:24.660 --> 00:08:29.135
+129
+00:08:32.980 --> 00:08:37.455
 Step six dry-runs the plan, as the
 pipeline, with its approved hash,
 
-128
-00:08:29.135 --> 00:08:33.947
+130
+00:08:37.455 --> 00:08:42.267
 in a copy of the fictional forest before
 its setup, with no K D S root key.
 
-129
-00:08:33.947 --> 00:08:38.635
+131
+00:08:42.267 --> 00:08:46.955
 The create is skipped, and the detail
 says why: K D S root key missing.
 
-130
-00:08:38.635 --> 00:08:40.660
+132
+00:08:46.955 --> 00:08:48.980
 That's why Unit 1 comes first.
 
-131
-00:08:40.660 --> 00:08:45.835
+133
+00:08:48.980 --> 00:08:54.155
 Step seven runs the same plan, with the
 same hash, in the forest after its setup.
 
-132
-00:08:45.835 --> 00:08:48.910
+134
+00:08:54.155 --> 00:08:57.230
 Now the pipeline would send
 New A D Service Account.
 
-133
-00:08:48.910 --> 00:08:51.772
+135
+00:08:57.230 --> 00:09:00.092
 Nothing is sent in either
 run: they're dry runs.
 
-134
-00:08:51.772 --> 00:08:55.440
+136
+00:09:00.092 --> 00:09:03.760
 Step eight runs the module's
 nine tests, and cleans up.
 
-135
-00:08:59.240 --> 00:09:03.173
+137
+00:09:07.560 --> 00:09:11.493
 Lab 2 does it for real, in a test
 domain with one domain controller,
 
-136
-00:09:03.173 --> 00:09:07.328
+138
+00:09:11.493 --> 00:09:15.648
 never production, as a Domain Admin,
 with a member server for the host.
 
-137
-00:09:07.328 --> 00:09:10.764
+139
+00:09:15.648 --> 00:09:19.084
 Nobody has run it yet, so no
 step's output has been seen.
 
-138
-00:09:10.764 --> 00:09:13.924
+140
+00:09:19.084 --> 00:09:22.244
 Steps one to four are the
 setup: the K D S root key,
 
-139
-00:09:13.924 --> 00:09:19.742
+141
+00:09:22.244 --> 00:09:28.062
 backdated only in this single domain controller
 test domain and only if none exists,
 
-140
-00:09:19.742 --> 00:09:22.901
+142
+00:09:28.062 --> 00:09:31.221
 the four O Us, the creators
 group with its right,
 
-141
-00:09:22.901 --> 00:09:25.478
+143
+00:09:31.221 --> 00:09:33.798
 and the pipeline's G M
 S A, in the Tier 0 O U.
 
-142
-00:09:25.478 --> 00:09:28.392
+144
+00:09:33.798 --> 00:09:36.712
 Step five creates the
 timesheet G M S A by hand,
 
-143
-00:09:28.392 --> 00:09:33.119
+145
+00:09:36.712 --> 00:09:41.439
 the way the pipeline would, with its
 hosts' group in the retriever-group O U.
 
-144
-00:09:33.119 --> 00:09:35.403
+146
+00:09:41.439 --> 00:09:43.723
 Step six, on the host after a restart,
 
-145
-00:09:35.403 --> 00:09:39.027
+147
+00:09:43.723 --> 00:09:47.347
 installs and tests it, and sets
 a test service to run as it.
 
-146
-00:09:39.027 --> 00:09:42.197
+148
+00:09:47.347 --> 00:09:50.517
 Step seven backs out the
 G M S A and its group,
 
-147
-00:09:42.197 --> 00:09:45.003
+149
+00:09:50.517 --> 00:09:53.323
 and keeps the setup, which is made once.
 
-148
-00:09:45.003 --> 00:09:48.008
+150
+00:09:53.323 --> 00:09:56.328
 In any domain with more
 than one domain controller,
 
-149
-00:09:48.008 --> 00:09:51.040
+151
+00:09:56.328 --> 00:09:59.360
 use Effective Immediately
 and wait ten hours.
 
-150
-00:09:54.840 --> 00:09:56.440
+152
+00:10:03.160 --> 00:10:04.760
 The federal requirement.
 
-151
-00:09:56.440 --> 00:09:58.994
+153
+00:10:04.760 --> 00:10:07.314
 The standard's steps each
 name what they support,
 
-152
-00:09:58.994 --> 00:10:02.315
+154
+00:10:07.314 --> 00:10:10.635
 and these are the rows this
 module's labs produce evidence for.
 
-153
-00:10:02.315 --> 00:10:06.870
+155
+00:10:10.635 --> 00:10:15.190
 The request check in S1 supports A
 C two, Account Management, I A four,
 
-154
-00:10:06.870 --> 00:10:15.153
+156
+00:10:15.190 --> 00:10:23.473
 Identifier Management, and C M eight, System
 Component Inventory, in NIST SP 800-53.
 
-155
-00:10:15.153 --> 00:10:20.424
+157
+00:10:23.473 --> 00:10:28.744
 The approval in S3 supports A C two, C
 M three, Configuration Change Control,
 
-156
-00:10:20.424 --> 00:10:22.758
+158
+00:10:28.744 --> 00:10:31.078
 and A C five, Separation of Duties,
 
-157
-00:10:22.758 --> 00:10:27.165
+159
+00:10:31.078 --> 00:10:35.485
 with the request and change
 carried on every write in the plan.
 
-158
-00:10:27.165 --> 00:10:31.299
+160
+00:10:35.485 --> 00:10:39.619
 The create in S4 supports A C
 six, Least Privilege, I A five,
 
-159
-00:10:31.299 --> 00:10:35.972
+161
+00:10:39.619 --> 00:10:44.292
 Authenticator Management, C M
 three and A C two enhancement one,
 
-160
-00:10:35.972 --> 00:10:40.915
+162
+00:10:44.292 --> 00:10:49.235
 automated account management, with
 the plan's hash and its results.
 
-161
-00:10:40.915 --> 00:10:43.977
+163
+00:10:49.235 --> 00:10:52.297
 And the install in S5 supports A C six,
 
-162
-00:10:43.977 --> 00:10:48.977
+164
+00:10:52.297 --> 00:10:57.297
 A C six enhancement five, and C
 M six, Configuration Settings.
 
-163
-00:10:48.977 --> 00:10:53.602
+165
+00:10:57.297 --> 00:11:01.922
 K S Is are FedRAMP twenty X indicators
 for cloud service providers.
 
-164
-00:10:53.602 --> 00:10:57.702
+166
+00:11:01.922 --> 00:11:06.022
 A row provides evidence for a
 control; the assessor decides.
 
-165
-00:11:01.500 --> 00:11:03.550
+167
+00:11:09.820 --> 00:11:11.870
 Check yourself with two questions.
 
-166
-00:11:03.550 --> 00:11:07.750
+168
+00:11:11.870 --> 00:11:16.070
 First: when may you use the K D
 S root key backdated ten hours?
 
-167
-00:11:07.750 --> 00:11:10.249
+169
+00:11:16.070 --> 00:11:18.569
 The answer is b: only
 in a test environment
 
-168
-00:11:10.249 --> 00:11:13.188
+170
+00:11:18.569 --> 00:11:21.508
 with one domain controller,
 never in production.
 
-169
-00:11:13.188 --> 00:11:18.525
+171
+00:11:21.508 --> 00:11:26.845
 Second: a new I I S site needs
 the S P N H T T P slash visitor.
 
-170
-00:11:18.525 --> 00:11:20.025
+172
+00:11:26.845 --> 00:11:28.345
 What does the standard say?
 
-171
-00:11:20.025 --> 00:11:25.863
+173
+00:11:28.345 --> 00:11:34.183
 The answer is b: create the G M S A without
 the outbound-only restriction, record
 
-172
-00:11:25.863 --> 00:11:29.055
+174
+00:11:34.183 --> 00:11:37.375
 why, and register the S P
 N with set S P N dash S,
 
-173
-00:11:29.055 --> 00:11:31.700
+175
+00:11:37.375 --> 00:11:40.020
 which checks for duplicates first.
 
-174
-00:11:31.700 --> 00:11:35.363
+176
+00:11:40.020 --> 00:11:43.683
 Outbound-only is for a
 G M S A with no S P N.
 
-175
-00:11:35.363 --> 00:11:37.481
+177
+00:11:43.683 --> 00:11:45.801
 The module page has three more questions,
 
-176
-00:11:37.481 --> 00:11:39.980
+178
+00:11:45.801 --> 00:11:48.300
 each linked to the
 section that answers it.
 
-177
-00:11:43.780 --> 00:11:44.805
+179
+00:11:52.100 --> 00:11:53.125
 To sum up.
 
-178
-00:11:44.805 --> 00:11:50.332
+180
+00:11:53.125 --> 00:11:58.652
 A forest is set up for G M S As once: one
 K D S root key, aged ten hours, the O Us,
 
-179
-00:11:50.332 --> 00:11:56.105
+181
+00:11:58.652 --> 00:12:04.425
 the creators group with its delegated
 right, and the pipeline's own G M S A.
 
-180
-00:11:56.105 --> 00:12:01.355
+182
+00:12:04.425 --> 00:12:09.675
 After that, a new application's G M S A
 follows the standard from the first day.
 
-181
-00:12:01.355 --> 00:12:02.861
+183
+00:12:09.675 --> 00:12:11.181
 It's requested and checked,
 
-182
-00:12:02.861 --> 00:12:06.556
+184
+00:12:11.181 --> 00:12:14.876
 planned and created by the pipeline
 with the standard's settings,
 
-183
-00:12:06.556 --> 00:12:11.142
+185
+00:12:14.876 --> 00:12:19.462
 installed and tested on its hosts, and
 given to the workload with a blank password.
 
-184
-00:12:11.142 --> 00:12:14.307
+186
+00:12:19.462 --> 00:12:22.627
 It's outbound-only unless
 the workload needs an S P N,
 
-185
-00:12:14.307 --> 00:12:16.417
+187
+00:12:22.627 --> 00:12:24.737
 and it has nothing to migrate from.
 
-186
-00:12:16.417 --> 00:12:20.613
+188
+00:12:24.737 --> 00:12:28.933
 Next, Module 8 converts the Kerberos
 accounts that already exist,
 
-187
-00:12:20.613 --> 00:12:22.560
+189
+00:12:28.933 --> 00:12:30.880
 into the forest you just set up.
