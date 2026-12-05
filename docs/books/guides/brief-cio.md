@@ -77,10 +77,11 @@ Windows Server 2019 servers, with no 2016 server left: \[count\]
 
 ## Version and revision history {#version-history}
 
-**Version 2.0**, in [edition 2026.11.5](../../about/archive.md#edition-2026-11-5) (November 8, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/brief-cio.md).
+**Version 2.1**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/brief-cio.md).
 
 | Version | Edition | Date | Changes |
 |---|---|---|---|
+| 2.1 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | Record Release 2.0 (edition 2026.11.5, the baseline) ([#494](https://github.com/WhalerMike/modernization-workbook/pull/494)); Cleanup PR 2: one home per shared fact, and a facts check ([#932](https://github.com/WhalerMike/modernization-workbook/pull/932)); Approve all 293 waiting pages (Mike: "Approve all") ([#965](https://github.com/WhalerMike/modernization-workbook/pull/965)) |
 | 2.0 | [2026.11.5](../../about/archive.md#edition-2026-11-5) | 2026-11-08 | Release 2.0, the baseline: checked against every other book; Draft becomes Baseline; Meeting pack: The One-Page Ask, Charter Sign-Off Sheet and four reader briefs ([#390](https://github.com/WhalerMike/modernization-workbook/pull/390)); Approve 116 gated pages (Nov 7); fix RMF map stale-review test ([#457](https://github.com/WhalerMike/modernization-workbook/pull/457)); Release 2.0: Draft becomes Baseline ([#491](https://github.com/WhalerMike/modernization-workbook/pull/491)) |
 
 : Versions of this guide, newest first {.striped .hover}

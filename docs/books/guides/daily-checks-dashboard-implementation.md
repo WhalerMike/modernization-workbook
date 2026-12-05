@@ -383,7 +383,13 @@ R = does it; A = accountable; C = consulted; I = informed. The roles are Book 15
 
 ## Version and revision history {#version-history}
 
-This guide has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/daily-checks-dashboard-implementation.md).
+**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/daily-checks-dashboard-implementation.md).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | Daily checks workbook: kit, guide, developer workbook and training ([#658](https://github.com/WhalerMike/modernization-workbook/pull/658)); Daily checks dashboard: videos and manifest ([#660](https://github.com/WhalerMike/modernization-workbook/pull/660)); Tour blocks for approved workbooks; approve the 13 waiting pages ([#661](https://github.com/WhalerMike/modernization-workbook/pull/661)); Daily checks guide: prerequisites as one access request ([#662](https://github.com/WhalerMike/modernization-workbook/pull/662)); Approve the Daily checks guide and Chapter 04 after the access request ([#663](https://github.com/WhalerMike/modernization-workbook/pull/663)); Daily checks decks: approved status on eight title slides ([#664](https://github.com/WhalerMike/modernization-workbook/pull/664)); Daily checks workbook: sync server, Active Directory and admin changes tabs ([#665](https://github.com/WhalerMike/modernization-workbook/pull/665)); Approve the ten pages waiting after the three new Daily checks tabs ([#667](https://github.com/WhalerMike/modernization-workbook/pull/667)); and 13 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this guide, newest first {.striped .hover}
 
 <!-- revisions:end -->
 

@@ -133,7 +133,13 @@ This is the developer workbook for the [Provider Notices implementation guide](.
 
 ## Version and revision history {#version-history}
 
-This workbook has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/provider-notices).
+**Version 1.0**, in [edition 2026.12](../../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/provider-notices).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../../about/archive.md#edition-2026-12) | 2026-12-05 | Building Provider Notices: a developer workbook with labs (phase 2a) ([#531](https://github.com/WhalerMike/modernization-workbook/pull/531)); Provider notices, phase 2c: the training path (nine modules) ([#535](https://github.com/WhalerMike/modernization-workbook/pull/535)); Approve 25 gated pages (Nov 9 evening) ([#544](https://github.com/WhalerMike/modernization-workbook/pull/544)); Revisions: Release 2.0's baseline row only for items that were in it ([#549](https://github.com/WhalerMike/modernization-workbook/pull/549)); New decks: videos, manifest and Watch links ([#605](https://github.com/WhalerMike/modernization-workbook/pull/605)); Provider notices: route open Microsoft 365 incidents to a task (R04b) ([#612](https://github.com/WhalerMike/modernization-workbook/pull/612)); GCC Moderate only: remove GCC High and DoD (plans-ref) ([#615](https://github.com/WhalerMike/modernization-workbook/pull/615)); GCC Moderate only: remove GCC High and DoD (kits) ([#621](https://github.com/WhalerMike/modernization-workbook/pull/621)); and 11 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this workbook, newest first {.striped .hover}
 
 <!-- revisions:end -->
 

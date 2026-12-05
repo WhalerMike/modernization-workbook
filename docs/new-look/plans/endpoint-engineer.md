@@ -9,16 +9,16 @@ hide-description: true
 
 ## Week 1: devices and endpoints
 
-- [Book 05 — Devices & Endpoints](../../books/b05-devices/index.md) (Book, 11 chapters, about 6 hr 48 min). Group Policy to Intune and Azure Arc: why the policy model can't move as it is, what replaces it, who owns the endpoint, and how to migrate.
+- [Book 05 — Devices & Endpoints](../../books/b05-devices/index.md) (Book, 11 chapters, about 6 hr 49 min). Group Policy to Intune and Azure Arc: why the policy model can't move as it is, what replaces it, who owns the endpoint, and how to migrate.
 
-*Milestone 1: about 6 hr 48 min.*
+*Milestone 1: about 6 hr 49 min.*
 
 ## Week 2: the Intune and Arc tracks
 
 - [Intune Track Implementation: Attribute-Driven Management of End-User Devices](../../books/guides/intune-track-implementation.md) (Implementation guide, 7 gates, about 45 min). A step-by-step guide to the Intune track of the attribute-driven migration: the prerequisites (licensing, the GCC tenant, roles and the coverage matrix), the device sources and their single writer (Autopilot registration and group tags….
-- [Azure Arc Track: Implementation Guide](../../books/guides/arc-track-implementation.md) (Implementation guide, 8 steps, about 45 min). The step-by-step implementation of the companion guide's Azure Arc track: bringing servers on premises and in other clouds under Azure Resource Manager with attribute- and tag-driven governance.
+- [Azure Arc Track: Implementation Guide](../../books/guides/arc-track-implementation.md) (Implementation guide, 8 steps, about 46 min). The step-by-step implementation of the companion guide's Azure Arc track: bringing servers on premises and in other clouds under Azure Resource Manager with attribute- and tag-driven governance.
 
-*Milestone 2: about 1 hr 30 min.*
+*Milestone 2: about 1 hr 31 min.*
 
 ## Week 3: Defender XDR
 
@@ -34,5 +34,5 @@ hide-description: true
 
 *Milestone 4: about 3 hr 7 min.*
 
-**Whole plan:** about 13 hr 27 min of reading and video, plus the labs.
+**Whole plan:** about 13 hr 29 min of reading and video, plus the labs.
 

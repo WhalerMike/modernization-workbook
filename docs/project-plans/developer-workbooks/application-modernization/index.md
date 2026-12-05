@@ -112,7 +112,13 @@ This is the developer workbook for [Book 18](../../../books/b18-application-mode
 
 ## Version and revision history {#version-history}
 
-This workbook has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/application-modernization).
+**Version 1.0**, in [edition 2026.12](../../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/application-modernization).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../../about/archive.md#edition-2026-12) | 2026-12-05 | Building Application Modernization: developer workbook for Book 18 (phase 1 of 3) ([#753](https://github.com/WhalerMike/modernization-workbook/pull/753)); Register Building Application Modernization: labs page, lab command lists, topic hub ([#760](https://github.com/WhalerMike/modernization-workbook/pull/760)); Learning path: Application Modernization, seven modules with labs and Get the code ([#761](https://github.com/WhalerMike/modernization-workbook/pull/761)); Approve all waiting gated pages (Nov 25) ([#768](https://github.com/WhalerMike/modernization-workbook/pull/768)); Lab 2 commands for HR-Driven Identity and Application Modernization 04 (awaiting review) ([#866](https://github.com/WhalerMike/modernization-workbook/pull/866)); Approve the 62 pages changed by today's lab-command PRs ([#871](https://github.com/WhalerMike/modernization-workbook/pull/871)); Building Application Modernization, Chapter 08 and Module 8: shutting down a retired or replaced application ([#872](https://github.com/WhalerMike/modernization-workbook/pull/872)); Retirement kits: CM-3 with KSI-CMT-LMC, AC-2(3) with KSI-IAM-AAM, Log Analytics Data Reader, and a finding for an empty sign-in export ([#880](https://github.com/WhalerMike/modernization-workbook/pull/880)); and 5 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this workbook, newest first {.striped .hover}
 
 <!-- revisions:end -->
 

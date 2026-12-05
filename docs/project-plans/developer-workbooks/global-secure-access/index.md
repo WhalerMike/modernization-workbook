@@ -110,7 +110,13 @@ This is one of the [developer workbooks](../index.md) under Projects in the Fede
 
 ## Version and revision history {#version-history}
 
-This workbook has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/global-secure-access).
+**Version 1.0**, in [edition 2026.12](../../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/global-secure-access).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../../about/archive.md#edition-2026-12) | 2026-12-05 | Global Secure Access: kit and developer workbook ([#645](https://github.com/WhalerMike/modernization-workbook/pull/645)); Developer workbooks (Defender XDR, GSA, Azure Security): videos and manifest ([#652](https://github.com/WhalerMike/modernization-workbook/pull/652)); Approve all waiting pages (Nov 18) and the accepted decisions ([#653](https://github.com/WhalerMike/modernization-workbook/pull/653)); Tour blocks for approved workbooks; approve the 13 waiting pages ([#661](https://github.com/WhalerMike/modernization-workbook/pull/661)); Approved status on the workbook indexes, the Azure Security guide and the Book 18 deck ([#672](https://github.com/WhalerMike/modernization-workbook/pull/672)); Approve nine pages after the status wording fixes ([#672](https://github.com/WhalerMike/modernization-workbook/pull/672)) ([#673](https://github.com/WhalerMike/modernization-workbook/pull/673)); Workbook labs: Global Secure Access ([#818](https://github.com/WhalerMike/modernization-workbook/pull/818)); Approve the lab pages from the procedure rollout (105 pages) ([#828](https://github.com/WhalerMike/modernization-workbook/pull/828)); and 10 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this workbook, newest first {.striped .hover}
 
 <!-- revisions:end -->
 

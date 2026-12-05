@@ -603,7 +603,13 @@ A second paper in the same folder comes first: **[Forest_Readiness_Decision_Pape
 
 ## Version and revision history {#version-history}
 
-This guide has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/msa-request-pack.md).
+**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/msa-request-pack.md).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | Managed service account request pack, and one tag set from AD to Entra (WD-175) ([#772](https://github.com/WhalerMike/modernization-workbook/pull/772)); Approve the 27 pages #772 and #782 changed (Mike, Nov 25) ([#790](https://github.com/WhalerMike/modernization-workbook/pull/790)); WD-176: custom security attributes are treated as unavailable in GCC until a tenant check confirms them ([#809](https://github.com/WhalerMike/modernization-workbook/pull/809)); Chapter 06 writes the WD-175 tags on each new gMSA and dMSA ([#808](https://github.com/WhalerMike/modernization-workbook/pull/808)); Managed service account production proposal: Word proposal, deck, Day 2 test script and Copilot prompts ([#879](https://github.com/WhalerMike/modernization-workbook/pull/879)); Managed service account standard: change requests and a name suggester (WD-185 drafted, not decided) ([#881](https://github.com/WhalerMike/modernization-workbook/pull/881)); ServiceNow and SailPoint, click by click: the vendor setup guide ([#884](https://github.com/WhalerMike/modernization-workbook/pull/884)); Approve: 131 waiting pages, WD-184, WD-185 (option 2) and WD-186 ([#887](https://github.com/WhalerMike/modernization-workbook/pull/887)); and 10 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this guide, newest first {.striped .hover}
 
 <!-- revisions:end -->
 

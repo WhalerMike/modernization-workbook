@@ -814,6 +814,12 @@ Each KSI appears only beside a control it cites in [Book 13, Appendix A](../b13-
 
 ## Version and revision history {#version-history}
 
-This guide has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/information-protection-implementation.md).
+**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/information-protection-implementation.md).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | Information Protection, phase 1: the implementation guide (twelve gates on Book 20) ([#751](https://github.com/WhalerMike/modernization-workbook/pull/751)); Information Protection, phase 3: the learning path (five modules) ([#756](https://github.com/WhalerMike/modernization-workbook/pull/756)); Approve all waiting gated pages (Nov 25) ([#768](https://github.com/WhalerMike/modernization-workbook/pull/768)); KSI baseline emptied: each held pairing names the control its indicator cites, or drops the KSI ([#888](https://github.com/WhalerMike/modernization-workbook/pull/888)); Guides and training: the workbook's decisions read as recommendations ([#902](https://github.com/WhalerMike/modernization-workbook/pull/902)); Program positions read as recommendations; HR kit wording; validation-kit test isolation ([#907](https://github.com/WhalerMike/modernization-workbook/pull/907)); Approve all 293 waiting pages (Mike: "Approve all") ([#965](https://github.com/WhalerMike/modernization-workbook/pull/965)); Information Protection guide deck series (sources only); the guide's pieces table brought up to date ([#973](https://github.com/WhalerMike/modernization-workbook/pull/973)) |
+
+: Versions of this guide, newest first {.striped .hover}
 
 <!-- revisions:end -->

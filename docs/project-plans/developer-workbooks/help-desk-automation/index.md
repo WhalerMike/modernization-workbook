@@ -111,7 +111,13 @@ This is one of the [developer workbooks](../index.md) under Projects in the Fede
 
 ## Version and revision history {#version-history}
 
-This workbook has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/help-desk-automation).
+**Version 1.0**, in [edition 2026.12](../../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/help-desk-automation).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../../about/archive.md#edition-2026-12) | 2026-12-05 | Building Help Desk Automation: developer workbook and learning path (pending review) ([#874](https://github.com/WhalerMike/modernization-workbook/pull/874)); WD-184, a draft amendment to WD-182 for Mike's approval: SailPoint token proof and gMSA-only secrets; Appendix B lists the help desk jobs and pipeline ([#878](https://github.com/WhalerMike/modernization-workbook/pull/878)); KSI fixes after #881 and #882: help desk account creation and the HR joiner row drop KSI-IAM-AAM; WD-184 and WD-186 back to proposed ([#886](https://github.com/WhalerMike/modernization-workbook/pull/886)); Approve: 131 waiting pages, WD-184, WD-185 (option 2) and WD-186 ([#887](https://github.com/WhalerMike/modernization-workbook/pull/887)); KSI baseline emptied: each held pairing names the control its indicator cites, or drops the KSI ([#888](https://github.com/WhalerMike/modernization-workbook/pull/888)); WD-188: the help desk request pipeline's gMSA and its group join the Tier 0 OU ([#894](https://github.com/WhalerMike/modernization-workbook/pull/894)); Approve the nine waiting MSA pages ([#896](https://github.com/WhalerMike/modernization-workbook/pull/896)); WD-189: rename the help desk pipeline's gMSA to gmsa-fmphelpdsk (15 characters) ([#897](https://github.com/WhalerMike/modernization-workbook/pull/897)); and 3 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this workbook, newest first {.striped .hover}
 
 <!-- revisions:end -->
 

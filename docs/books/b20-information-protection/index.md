@@ -83,6 +83,12 @@ This is Book 20 of the [Federal Modernization Workbook](../index.md). It owns th
 
 ## Version and revision history {#version-history}
 
-This book has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/b20-information-protection).
+**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/b20-information-protection).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | ZTA closure: Book 20, Information Protection & Microsoft Purview (B20-01 to B20-12, CM-12, CM-13, CM-14 part) ([#568](https://github.com/WhalerMike/modernization-workbook/pull/568)); ZTA closure: Book 20 navigation, Books table and Word bundle (B20 registration) ([#569](https://github.com/WhalerMike/modernization-workbook/pull/569)); Deck pass 2: books ([#588](https://github.com/WhalerMike/modernization-workbook/pull/588)); Deck pass 2: videos and manifest ([#591](https://github.com/WhalerMike/modernization-workbook/pull/591)); GCC Moderate only: remove GCC High and DoD (plans-ref) ([#615](https://github.com/WhalerMike/modernization-workbook/pull/615)); GCC Moderate only: remove GCC High and DoD (books-b) ([#613](https://github.com/WhalerMike/modernization-workbook/pull/613)); Deck pass 3: books (GCC Moderate and commercial Azure only) ([#630](https://github.com/WhalerMike/modernization-workbook/pull/630)); Deck pass 3: videos and manifest (books) ([#637](https://github.com/WhalerMike/modernization-workbook/pull/637)); and 12 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this book, newest first {.striped .hover}
 
 <!-- revisions:end -->
