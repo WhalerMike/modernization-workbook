@@ -10,7 +10,7 @@ Why does this matter? The engine is only half the chain. The other half is a con
 
 ## Slide 3 — What you'll be able to do in Module 7
 
-Here's what you'll be able to do by the end of this module, which takes about fifty minutes with the lab. You'll place a connection string in column A, B, C or D of the database axis, and say who decides column D. You'll name the managed identity and service-principal modes in each driver family, and say why the Entra password mode is never a target. You'll run the kit's connection scan over fixtures and read its masked strings, columns and targets. And you'll list the three gates that must hold before a string changes. Before you start, finish Module 6, and Module 4, for the Entra login that gate one checks for. The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder.
+Here's what you'll be able to do by the end of this module, which takes about fifty minutes with the lab. You'll place a connection string in column A, B, C or D of the database axis, and say who decides column D. You'll name the managed identity and service-principal modes in each driver family, and say why the Entra password mode is never a target. You'll run the kit's connection scan over fixtures and read its masked strings, columns and targets. And you'll list the three gates that must hold before a string changes. Before you start, finish Module 5, and Module 4, for the Entra login that gate one checks for. The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder.
 
 ## Slide 4 — The database axis, and the column the scan sets
 

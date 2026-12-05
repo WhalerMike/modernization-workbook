@@ -121,10 +121,10 @@ endModule(SI);
     ["9", "For a target from 5 to 8: Kerberos to a resource with no Entra equivalent?", "Also on the island list", "The same"],
   ], { fontSize: 11.5, limit: 5.55 });
   line(s, "Rules", "The rules: two owners and a sponsor; a reviewed disposition first; 30 days in parallel, then disable, never delete; no client secrets; no privileged groups; reviewed changes.", b + 0.15, 0.75, 13);
-  sources(s, "Sources: Module 12, Unit 1; Service Accounts guide, \"The decision path,\" \"The program's rules for every migration.\"");
+  sources(s, "Sources: Module 12, Unit 1; Service Accounts guide, \"The decision path,\" \"What the workbook recommends for every migration.\"");
   notes(s,
 `Next in Unit 1 is the decision path. Answer questions one to eight in order; the first yes is the target, and each target lines up with a Chapter 3 disposition. An account that's disabled, unused or without an owner is retired. A workload on Azure gets a managed identity; one in CI/CD gets a federated credential; one on premises that calls Graph gets the Arc identity or a certificate, and if it also needs Kerberos, it goes on to question five as well and takes two dispositions. Next come the exceptions. An account that's already a G M S A or D M S A is kept, and one that must stay a traditional account, because the service supports no managed account, is kept on Kerberos; unconstrained delegation is moved to constrained first, never kept; each with an end date. Then a traditional account that needs Kerberos, with a Windows Server 2025 domain controller and every host on 2025, gets a D M S A. Any other case that needs Kerberos, a standalone account included, gets a G M S A. Question nine applies to every target from five to eight: Kerberos to a resource with no Entra equivalent also puts it on the island list. Then the track's rules, which a hand migration follows too: two named owners and a sponsor; a reviewed disposition first; a thirty-day parallel run, then disable, and never delete during the migration; no client secrets; no privileged groups; and changes that are reviewed.`,
-  `${M} — Unit 1: Service Accounts guide, "The decision path," "The program's rules for every migration."`);
+  `${M} — Unit 1: Service Accounts guide, "The decision path," "What the workbook recommends for every migration."`);
 }
 
 // ================================================================== 6 Migrations A and B
@@ -378,7 +378,7 @@ endModule(SS);
 backup();
 sourceSlide("Sources: Module 12 deck", [
   "Module page: docs/training/non-person-identity/12-service-account-migration.md (Non-Person Identity learning path, Module 12): Introduction and its requirement table, objectives, prerequisites, Units 1 to 3, Lab 1, Lab 2, knowledge check and summary.",
-  "What the module links: the companion guide Service Accounts (\"The kinds of service identity compared,\" \"The decision path,\" \"The program's rules,\" Migrations A, B and C, \"Special cases,\" \"Dangers,\" \"Federal requirements and evidence,\" \"Checklist\"), decisions WD-123 and WD-163, and its Microsoft Learn footnotes. NIST SP 800-53; FedRAMP 20x KSIs.",
+  "What the module links: the companion guide Service Accounts (\"The kinds of service identity compared,\" \"The decision path,\" \"What the workbook recommends for every migration,\" Migrations A, B and C, \"Special cases,\" \"Dangers,\" \"Federal requirements and evidence,\" \"Checklist\"), decisions WD-123 and WD-163, and its Microsoft Learn footnotes. NIST SP 800-53; FedRAMP 20x KSIs.",
   "Workbook Chapter 06, gMSAs, dMSAs and the Kerberos Island, and Chapter 05, Workload Identity Federation and Managed Identities: Lab 1 and Lab 2 (not run by the authors). Kit: examples/non-person-identity (Invoke-NpiKerberosIsland.ps1, Invoke-NpiKerberosIslandAction.ps1, Invoke-NpiFederation.ps1, tests/KerberosIslandSamples.Tests.ps1).",
   "Lab output: the module page's Lab 1 and the kit's captures, data/kit-captures/npi/06-1.txt, 06-2.txt, 06-4.txt, 06-8.txt and 05-3.txt (scripts/kit_captures.py), on fictional fixtures; trimmed, wrapped and reflowed where the slides say so.",
 ]);

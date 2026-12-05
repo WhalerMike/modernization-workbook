@@ -72,13 +72,13 @@ const SS = "Check and summary";
     "Run the kit's connection scan over fixtures and read its masked strings, columns and targets",
     "List the three gates that must hold before a string changes",
   ], [
-    "Module 6",
+    "Module 5",
     "Module 4: the Entra login that gate 1 checks for",
     "PowerShell 7 and the kit, unzipped into C:\\FMWLabs",
   ], 50);
   sources(s, "Sources: Module 7, \"Learning objectives,\" \"Prerequisites\"; learning path index, \"Get the code.\"");
   notes(s,
-`Here's what you'll be able to do by the end of this module, which takes about fifty minutes with the lab. You'll place a connection string in column A, B, C or D of the database axis, and say who decides column D. You'll name the managed identity and service-principal modes in each driver family, and say why the Entra password mode is never a target. You'll run the kit's connection scan over fixtures and read its masked strings, columns and targets. And you'll list the three gates that must hold before a string changes. Before you start, finish Module 6, and Module 4, for the Entra login that gate one checks for. The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder.`,
+`Here's what you'll be able to do by the end of this module, which takes about fifty minutes with the lab. You'll place a connection string in column A, B, C or D of the database axis, and say who decides column D. You'll name the managed identity and service-principal modes in each driver family, and say why the Entra password mode is never a target. You'll run the kit's connection scan over fixtures and read its masked strings, columns and targets. And you'll list the three gates that must hold before a string changes. Before you start, finish Module 5, and Module 4, for the Entra login that gate one checks for. The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder.`,
   `${M} — Unit 1 "Learning objectives," "Prerequisites"; learning path index, "Get the code."`);
 }
 endModule(SI);

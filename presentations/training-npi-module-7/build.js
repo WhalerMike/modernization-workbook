@@ -186,13 +186,14 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Lab", 0.6, 1.45, 12.15, [
     "# Lab 1, steps 1 to 3, in examples/non-person-identity",
-    "$ Invoke-Pester -Path tests/NpiFederationSamples.Tests.ps1 -Output None -PassThru | Select-Object PassedCount, FailedCount, NotRunCount",
+    "$ Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1",
+    "$ Invoke-FmwLabTest -Path tests/NpiFederationSamples.Tests.ps1",
     "         17           0           0",
     "$ foreach ($t in 'federation', 'federation-apply') { ... Get-NpiWifRequiredPermission -Task $t ... }",
     "federation : Application.Read.All, AuditLog.Read.All | Reader",
     "federation-apply : Application.Read.All, Application.ReadWrite.All | Managed Identity Contributor, Reader",
     "$ ./Invoke-NpiFederation.ps1 -Cloud gcc -ConversionsPath tests/fixtures/ch05/conversions.json \\",
-    "    -CutoverLogPath tests/fixtures/ch05/cutover-log.csv -FixturePath tests/fixtures/ch05/tenant.json -OutputPath out/federation",
+    "    -CutoverLogPath tests/fixtures/ch05/cutover-log.csv -FixturePath tests/fixtures/ch05/tenant.json -OutputPath \"$Run\\federation\"",
     "Conversions: 8 in 2 wave(s); token exchange tests: 4 passed, 2 failed",
     "Findings: 7 Finding, 1 Warn",
     "Plan: 20 actions, 4 of them writes (2 CreateCredential, 1 CreateIdentity, 1 DisableLegacy); nothing sent",
@@ -273,8 +274,8 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Dry", 0.6, 1.45, 12.15, [
     "# Step 7: dry-run with the approved hash",
-    "$ $sha = (Get-FileHash out/federation/plan.json -Algorithm SHA256).Hash.ToLower()",
-    "$ ./Invoke-NpiFederation.ps1 -Cloud gcc -PlanPath out/federation/plan.json -ApprovedSha256 $sha ...",
+    "$ $sha = (Get-FileHash \"$Run\\federation\\plan.json\" -Algorithm SHA256).Hash.ToLower()",
+    "$ ./Invoke-NpiFederation.ps1 -Cloud gcc -PlanPath \"$Run\\federation\\plan.json\" -ApprovedSha256 $sha ...",
     "DryRun: 4 WouldSend",
     "  WouldSend DisableLegacy    WRITE Disable-ADAccount -Identity ad000000-0000-4000-8000-000000000001",
     "  WouldSend CreateCredential POST  https://graph.microsoft.com/v1.0/applications/0a000000-.../federatedIdentityCredentials",
@@ -286,10 +287,10 @@ endModule(SC);
     "  0000000000000000000000000000000000000000000000000000000000000000; refusing to run a plan nobody reviewed.",
   ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (TRIMMED: \"...\" MARKS CUTS)", pt: 10.5 });
   line(s, "Order", "The identity id-webfront is created before its credential. Apply sends the four in the same order.", c + 0.25, 0.45, 13.5);
-  line(s, "Tests", "Step 9: Invoke-Pester -Path tests prints 511 passed, 0 failed. Then Remove-Item -Recurse -Force out.", c + 0.75, 0.45, 13.5);
+  line(s, "Tests", "Step 9: Invoke-Pester -Path tests prints 567 passed, 0 failed. Nothing to clean up: results stay in $Run.", c + 0.75, 0.45, 13.5);
   sources(s, "Sources: Module 7, \"Exercise: Lab 1,\" steps 7 to 9; examples/non-person-identity/Invoke-NpiFederation.ps1.");
   notes(s,
-`Step seven dry-runs the plan with its approved hash. It would send four writes, in order. First, Disable A D Account for conversion one's legacy account. Disabled, not deleted. Then a post of an application's federated credential to Graph. Then a put of the user-assigned identity, id webfront, to Resource Manager, before a put of its credential. The identity always comes before its credential, one write at a time. Step eight applies the plan to the fake, and all four are sent, in the same order. Then it tries a hash nobody approved, all zeros, and the write path refuses: the plan's hash isn't the approved one, so it won't run a plan nobody reviewed. Step nine runs every test: five hundred eleven pass, none fail. Then delete the output folder.`,
+`Step seven dry-runs the plan with its approved hash. It would send four writes, in order. First, Disable A D Account for conversion one's legacy account. Disabled, not deleted. Then a post of an application's federated credential to Graph. Then a put of the user-assigned identity, id webfront, to Resource Manager, before a put of its credential. The identity always comes before its credential, one write at a time. Step eight applies the plan to the fake, and all four are sent, in the same order. Then it tries a hash nobody approved, all zeros, and the write path refuses: the plan's hash isn't the approved one, so it won't run a plan nobody reviewed. Step nine runs every test: five hundred sixty-seven pass, none fail. There's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 7 to 9.`);
 }
 
@@ -373,7 +374,7 @@ sourceSlide("Sources: Module 7 deck", [
   "Module page: docs/training/non-person-identity/07-federation-and-managed-identities.md (Non-Person Identity learning path, Module 7): Introduction and its requirement table, objectives, prerequisites, Units 1 to 3, Lab 1, Lab 2, knowledge check and summary. The learning path index: what you need for the labs.",
   "What the module links for the design and rules: Non-Person Identity: An Implementation Guide, Step 5, Step 2, \"Dangers\" and \"Evidence\"; workbook Chapter 05, \"What the code depends on,\" \"The checks,\" \"The plan,\" \"The separate write path.\"",
   "Kit: examples/non-person-identity (Invoke-NpiFederation.ps1; powershell/NpiFederation; tests/fixtures/ch05). Fictional tenant. Illustrative: tested against fixtures, not run against a live tenant; the exchange test goes only to a fake.",
-  "Lab output: run November 3, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it; long commands are wrapped and output trimmed where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: run November 3, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it (step 1 re-captured December 3, 2026 with the lab tools' Invoke-FmwLabTest, same counts; commands and paths as the module page writes them now); long commands are wrapped and output trimmed where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

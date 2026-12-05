@@ -67,12 +67,12 @@ const SS = "Check and summary";
     "Explain what the safety tests refuse, and why a new check inherits them",
   ], [
     "Module 1, and Microsoft Automation, Module 1, for permissions and roles",
-    "PowerShell 7 and Pester 5.5 or later",
+    "Windows PowerShell 5.1 or PowerShell 7, and Pester 5.5 or later",
     "You read PowerShell, and know Pester's Describe and It",
   ], 45);
   sources(s, "Sources: Module 2, \"Learning objectives,\" \"Prerequisites\"; learning path index, \"What you need for the labs.\"");
   notes(s,
-`Here's what you'll be able to do by the end of this module, which takes about forty-five minutes with the lab. You'll describe the parts of a check: its catalog entry, its function, its rows and outcome, and its fixtures and tests. You'll explain the three severities, Finding, Warn and Info, and why a missing value reads as off. You'll explain why this check is optional and prefers an export to a live read. You'll run it on fixtures and on an export, and see Pass, Fail and Warn. And you'll explain what the safety tests refuse, and why a new check inherits them. Before you start, finish Module 1, and Microsoft Automation Module 1 for permissions and roles. You need PowerShell 7 and Pester 5.5 or later, and you should be able to read PowerShell and know Pester's Describe and It.`,
+`Here's what you'll be able to do by the end of this module, which takes about forty-five minutes with the lab. You'll describe the parts of a check: its catalog entry, its function, its rows and outcome, and its fixtures and tests. You'll explain the three severities, Finding, Warn and Info, and why a missing value reads as off. You'll explain why this check is optional and prefers an export to a live read. You'll run it on fixtures and on an export, and see Pass, Fail and Warn. And you'll explain what the safety tests refuse, and why a new check inherits them. Before you start, finish Module 1, and Microsoft Automation Module 1 for permissions and roles. You need Windows PowerShell 5.1 or PowerShell 7, which print the same output, and Pester 5.5 or later, and you should be able to read PowerShell and know Pester's Describe and It.`,
   `${M} — Unit 1 "Learning objectives," "Prerequisites"; learning path index — "What you need for the labs."`);
 }
 endModule(SI);
@@ -165,7 +165,7 @@ endModule(SC);
   const s = content(SL, "Try it: run the check on the fail fixture");
   tag(s, "How");
   const c = code(s, "Run", 0.6, 1.45, 12.15, [
-    "# Lab 1, step 1, in examples/validation-kit, in PowerShell 7",
+    "# Lab 1, step 1, in the kit's validation-kit folder, in Windows PowerShell 5.1 or PowerShell 7",
     "$ Import-Module ./powershell/ValidationKit -Force",
     "$ $r = Invoke-VkCheck -CheckId VK-SYNC-02 -Context (Get-VkRunContext -FixturePath ./tests/fixtures/fail -AsOf 2026-10-30)",
     "$ $r | Select-Object CheckId, Status, Count",
@@ -180,7 +180,7 @@ endModule(SC);
   line(s, "Read", "Two Findings and one Info row: the count is 2, because Info isn't counted. The evidence names the fixture and the URI.", c + 0.25, 0.7, 13.5);
   sources(s, "Sources: Module 2, \"Exercise: Lab 1,\" step 1; examples/validation-kit/tests/fixtures/fail (fictional tenant).");
   notes(s,
-`Try it. Lab 1 runs in the validation-kit folder of the examples, in PowerShell 7, and nothing signs in. Step one imports the module and runs the check against the fail fixture, a fictional tenant with both blocks off and soft match on U P N on, as of October thirtieth. The status is Fail, with a count of two. The details show why: soft match isn't blocked, and cloud object takeover through hard match isn't blocked. Those are the two Findings. The third row is Info: soft match on U P N is on, and it can't be turned off once enabled. It's context, so it isn't counted. Then the evidence: the source is Graph, in fixture mode, and the query names the fixture file and the URI a live run would call. A reviewer can tell from the evidence alone which path a result came from.`,
+`Try it. Lab 1 runs in the kit's validation-kit folder, in Windows PowerShell 5.1 or PowerShell 7, and nothing signs in. Step one imports the module and runs the check against the fail fixture, a fictional tenant with both blocks off and soft match on U P N on, as of October thirtieth. The status is Fail, with a count of two. The details show why: soft match isn't blocked, and cloud object takeover through hard match isn't blocked. Those are the two Findings. The third row is Info: soft match on U P N is on, and it can't be turned off once enabled. It's context, so it isn't counted. Then the evidence: the source is Graph, in fixture mode, and the query names the fixture file and the URI a live run would call. A reviewer can tell from the evidence alone which path a result came from.`,
   `${M} — Unit 4 "Exercise: Lab 1 (fixtures, no tenant)," step 1.`);
 }
 
@@ -194,8 +194,8 @@ endModule(SC);
     "Warn",
     "$ (Invoke-VkCheck ... -AsOf 2026-11-01 -Option @{ MatchWindowOpenUntil = '2026-10-31' })).Status",
     "Fail",
-    "# Step 3: an export that blocks soft match but not hard-match takeover, in ./inputs",
-    "$ $r = Invoke-VkCheck -CheckId VK-SYNC-02 -Context (Get-VkRunContext -InputPath ./inputs -AsOf 2026-10-30)",
+    "# Step 3: an export that blocks soft match but not hard-match takeover, in $Run\\inputs",
+    "$ $r = Invoke-VkCheck -CheckId VK-SYNC-02 -Context (Get-VkRunContext -InputPath \"$Run\\inputs\" -AsOf 2026-10-30)",
     "$ $r | Select-Object CheckId, Status, Count",
     "VK-SYNC-02 Fail       1",
     "$ $r.Evidence.Queries | Format-Table Source, Query",
@@ -223,16 +223,16 @@ endModule(SC);
     "False",
     "# Step 6: the whole kit's tests",
     "$ pwsh -NoProfile -Command \"Invoke-Pester -Path tests/powershell\"",
-    "Tests Passed: 296, Failed: 0, Skipped: 0, Inconclusive: 0, NotRun: 0",
+    "Tests Passed: 319, Failed: 0, Skipped: 0, Inconclusive: 0, NotRun: 0",
     "# Step 7: read 'blockSoftMatch', a property that doesn't exist; run fail, then pass; put it back, run pass",
     "Fail",
     "Fail",
     "Pass",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (STEP 7'S COMMANDS SUMMARIZED)", pt: 10 });
-  line(s, "Read", "The pass fixture fails too, because the missing value reads as off. Step 8 removes ./inputs.", c + 0.2, 0.45, 13.5);
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, AS ON THE MODULE PAGE (STEP 7'S COMMANDS SUMMARIZED)", pt: 10 });
+  line(s, "Read", "The pass fixture fails too, because the missing value reads as off. Step 8 lists your runs.", c + 0.2, 0.45, 13.5);
   sources(s, "Sources: Module 2, \"Exercise: Lab 1,\" steps 4 to 8; examples/validation-kit: Private/Catalog.ps1, Checks/SYNC.ps1.");
   notes(s,
-`Step four shows what a live run would ask for: one permission, OnPremDirectorySynchronization dot Read dot All, and the delegated role, Global Administrator, the only role Microsoft Learn's Graph reference lists, with no application permission. Step five confirms the check isn't in a default run: the answer is False. Step six runs the whole kit's tests: two hundred ninety-six pass, none fail. Step seven makes the check fail for the right reason. You change your copy of the check to read block soft match, a property that doesn't exist. The fail fixture still fails. And the pass fixture, with both blocks on, fails too, because the missing value reads as off. That's the unsafe default doing its job: a wrong property name can't produce a silent Pass. Put the name back, and the pass fixture passes again. Step eight removes the inputs folder.`,
+`Step four shows what a live run would ask for: one permission, OnPremDirectorySynchronization dot Read dot All, and the delegated role, Global Administrator, the only role Microsoft Learn's Graph reference lists, with no application permission. Step five confirms the check isn't in a default run: the answer is False. Step six runs the whole kit's tests: three hundred nineteen pass, none fail. Step seven makes the check fail for the right reason. You change your copy of the check to read block soft match, a property that doesn't exist. The fail fixture still fails. And the pass fixture, with both blocks on, fails too, because the missing value reads as off. That's the unsafe default doing its job: a wrong property name can't produce a silent Pass. Put the name back, and the pass fixture passes again. Step eight lists your runs; there's nothing to clean up.`,
   `${M} — Unit 4 "Exercise: Lab 1 (fixtures, no tenant)," steps 4 to 8.`);
 }
 
@@ -316,7 +316,7 @@ sourceSlide("Sources: Module 2 deck", [
   "Module page: docs/training/attribute-driven-migration/02-a-validation-kit-check.md (Attribute-Driven Migration learning path, Module 2): Units 1 to 7, Lab 1, Lab 2, knowledge check and summary. The learning path index: prerequisites and what you need for the labs.",
   "What the module links for the design: Book 19, Chapter 03 \"Why this check,\" \"The anatomy of a check,\" \"The catalog entry, and the lesson in it,\" \"The function,\" \"Rows and outcome,\" \"The safety tests,\" Lab 2, Checklist; the implementation guide's Gate 3 and \"Where the kits stop.\"",
   "Kit: examples/validation-kit (powershell/ValidationKit: Private/Catalog.ps1, Checks/SYNC.ps1; tests/fixtures/pass and fail; tests/powershell). Fictional tenant. Illustrative: tested against fixtures, not against a production tenant.",
-  "Lab output: run November 3, 2026 with PowerShell 7.6.9 in a scratch copy of examples/validation-kit; it matches the module page and data/kit-captures/adm (03-1 to 03-8). Verification: docs/training/attribute-driven-migration/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: run November 3, 2026 with PowerShell 7.6.9 in a scratch copy of examples/validation-kit; it matches the module page and data/kit-captures/adm (03-1 to 03-8); step 6's count is from 03-6, recaptured November 24, 2026. Verification: docs/training/attribute-driven-migration/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

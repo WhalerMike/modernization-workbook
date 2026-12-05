@@ -187,9 +187,9 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Lab", 0.6, 1.45, 8.0, [
     "# Lab 1, steps 1 and 2, in examples/non-person-identity",
-    "$ Invoke-Pester -Path tests/MicrosoftSamples.Tests.ps1 \\",
-    "    -FullNameFilter '*Chapter 01*' -Output None -PassThru |",
-    "    Select-Object PassedCount, FailedCount, NotRunCount",
+    "$ Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1",
+    "$ Invoke-FmwLabTest -Path tests/MicrosoftSamples.Tests.ps1 \\",
+    "    -FullNameFilter '*Chapter 01*'",
     "PassedCount FailedCount NotRunCount",
     "         20           0          10",
     "",
@@ -220,11 +220,11 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Run", 0.6, 1.45, 12.15, [
     "# Step 3: run the inventory against the fictional estate",
-    "$ ./Invoke-NpiInventory.ps1 -Cloud gcc -FixturePath tests/fixtures/estate.json -OutputPath out/inventory",
+    "$ ./Invoke-NpiInventory.ps1 -Cloud gcc -FixturePath tests/fixtures/estate.json -OutputPath \"$Run\\inventory\"",
     "Register: 35 identities (AD 15, Entra 20); risk HIGH 8, LOW 19, MEDIUM 8",
     "Findings: 8 Finding, 11 Warn, 3 Info; 3 handed to the Data Platform plan",
-    "Written to out/inventory (manifest.json: tenant c0ffee00-0000-4000-8000-000000000001, every request,",
-    "  a SHA-256 per file)",
+    "Written to C:\\FMWLabs\\results\\...\\lab1\\<run>\\inventory (manifest.json: tenant c0ffee00-0000-4000-8000-000000000001,",
+    "  every request, a SHA-256 per file)",
     "# Step 4: the NPI-INV-01 rows (Format-Table Object, Issue -Wrap)",
     "svc-hrsync (Traditional)          HIGH risk: password never expires; password not changed in 2800 days. ...",
     "svc-sqlprod (Traditional)         HIGH risk: password never expires; password not changed in 1968 days. ...",
@@ -254,17 +254,17 @@ endModule(SC);
     "$ Get-NpiCloud GCC",
     "Unknown cloud 'GCC'. Use global or gcc.",
     "# Step 6: read the hand-off to the Data Platform plan",
-    "$ Import-Csv out/inventory/data-platform-handoff.csv | Format-Table Name, Type, Spns, Risk",
+    "$ Import-Csv \"$Run\\inventory\\data-platform-handoff.csv\" | Format-Table Name, Type, Spns, Risk",
     "Name         Type        Spns                                     Risk",
     "----         ----        ----                                     ----",
     "svc-sqlprod  Traditional MSSQLSvc/sql01.corp.contoso.example:1433 HIGH",
     "svc-ldapbind Traditional                                          MEDIUM",
     "gmsa-sql$    gMSA        MSSQLSvc/sql02.corp.contoso.example:1433 MEDIUM",
   ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (ERRORS SHOWN AS THEIR MESSAGES)", pt: 10.5 });
-  line(s, "Tests", "Step 7: Invoke-Pester -Path tests prints 511 passed, 0 failed. Then Remove-Item -Recurse -Force out.", c + 0.25, 0.45, 13.5);
+  line(s, "Tests", "Step 7: Invoke-Pester -Path tests prints 567 passed, 0 failed. Nothing to clean up: results stay in $Run.", c + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 1, \"Exercise: Lab 1,\" steps 5 to 7; examples/non-person-identity (NpiCore; tests).");
   notes(s,
-`Step five shows the reader's rules at work. You build a reader for the inventory task, with the fixture invoker standing in for the network, and ask it for a call the task doesn't declare. It refuses before anything is sent, and tells you to add the call to the call list with its permission. Then you ask for the cloud G C C in capitals, and it refuses that too: the cloud names are global and gcc, and it never guesses. Step six reads the hand-off to the Data Platform plan. Two accounts go by their SQL Server service principal names, svc sqlprod and the group managed account gmsa sql, and one, svc ldapbind, goes by its name. Step seven runs every test: five hundred eleven pass, none fail. Then delete the output folder.`,
+`Step five shows the reader's rules at work. You build a reader for the inventory task, with the fixture invoker standing in for the network, and ask it for a call the task doesn't declare. It refuses before anything is sent, and tells you to add the call to the call list with its permission. Then you ask for the cloud G C C in capitals, and it refuses that too: the cloud names are global and gcc, and it never guesses. Step six reads the hand-off to the Data Platform plan. Two accounts go by their SQL Server service principal names, svc sqlprod and the group managed account gmsa sql, and one, svc ldapbind, goes by its name. Step seven runs every test: five hundred sixty-seven pass, none fail. There's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 5 to 7.`);
 }
 
@@ -347,7 +347,7 @@ sourceSlide("Sources: Module 1 deck", [
   "Module page: docs/training/non-person-identity/01-inventory.md (Non-Person Identity learning path, Module 1): Introduction and its requirement table, objectives, prerequisites, Units 1 and 2, Lab 1, Lab 2, knowledge check and summary. The learning path index: prerequisites and what you need for the labs.",
   "What the module links for the design and rules: Non-Person Identity: An Implementation Guide, Step 1 (1a to 1f), \"The record each identity joins to,\" the validation kit table and \"Evidence\"; workbook Chapter 01, \"What the register has to hold,\" \"The reader,\" \"Risk, targets, stale leads and the hand-off,\" \"The findings.\"",
   "Kit: examples/non-person-identity (Invoke-NpiInventory.ps1; powershell/NpiCore and NpiInventory; config/calls.json and register.json; tests/fixtures/estate.json). Fictional estate. Illustrative: tested against fixtures, not run against a live tenant.",
-  "Lab output: run November 3, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it; long commands are wrapped and output trimmed where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: run November 3, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it (step 1 re-captured December 3, 2026 with the lab tools' Invoke-FmwLabTest, same counts; commands and paths as the module page writes them now); long commands are wrapped and output trimmed where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

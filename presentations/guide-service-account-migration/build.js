@@ -2,7 +2,7 @@
 // A narrated Why / What / Who / How deck (18 narrated slides, then a backup section).
 //   Why:   the user account used as a service, and Kerberoasting.
 //   What:  the twelve kinds of service identity compared; what can move to Microsoft Entra ID and what can't; the special cases.
-//   Who:   the decision path and its dispositions; the program's rules; the managed service account standard (machines run
+//   Who:   the decision path and its dispositions; what the workbook recommends; the managed service account standard (machines run
 //          the steps, people decide; who does what; its settings and one-time setup); the requirements, KSIs and evidence.
 //   How:   the standard's steps S1 to S12 with their controls and KSIs; Migration A (user account to gMSA, disabled and moved
 //          to the holding OU), B (to a dMSA, Domain Admins only), C (to an Entra workload identity; C5's uninstall is a
@@ -64,7 +64,7 @@ const FULL = 12.15;
   const s = titleSlide(SWHY, "Service accounts: from user accounts to gMSAs and Entra ID", "A comparison and migration guide, with Microsoft Learn's own commands");
   txt(s, "Session map", [
     { text: "Why: the password nobody changes   ·   What: twelve kinds of service identity compared", options: { color: HEX.navy, bold: true, breakLine: true } },
-    { text: "Who: the decision path, the program's rules, the managed service account standard, the evidence", options: { color: HEX.teal, bold: true, breakLine: true } },
+    { text: "Who: the decision path, what the workbook recommends, the managed service account standard, the evidence", options: { color: HEX.teal, bold: true, breakLine: true } },
     { text: "How: the standard's steps; a user account to a gMSA, a dMSA, an Entra workload identity; mail; dangers, the kit", options: { color: HEX.ink } },
   ], { x: 0.8, y: 4.75, w: 11.0, h: 1.3, fontSize: 15, paraSpaceAfter: 2 });
   notes(s,
@@ -178,7 +178,7 @@ endModule(SWHAT);
 
 // ================================================================== 6 Rules
 {
-  const s = content(SWHO, "The program's rules for every migration");
+  const s = content(SWHO, "What the workbook recommends for every migration");
   tag(s, "Who");
   const w = 3.9, g = 0.225;
   const row1 = Math.max(
@@ -202,10 +202,10 @@ endModule(SWHAT);
   ], 12);
   callout(s, "Strict", row2 + 0.25, 0.95, "FaScaleBalanced", HEX.navy, "Where Learn's pages differ: ",
     "one ends a move to a gMSA by deleting the old account; another says never delete the original. The program deletes later only an account a gMSA replaced.");
-  sources(s, "Sources: Guide, \"The program's rules for every migration\" (design guidance; WD-027); Microsoft Learn, \"Securing on-premises service accounts\"; \"Setting up delegated MSAs.\"");
+  sources(s, "Sources: Guide, \"What the workbook recommends for every migration\" (design guidance; WD-027); Microsoft Learn, \"Securing on-premises service accounts\"; \"Setting up delegated MSAs.\"");
   notes(s,
 `These are the track's rules, the workbook's recommendations, and they apply to a hand migration too. Every identity has two named technical owners and a sponsor who is a federal employee mastered in H R; a contractor can build or run a workload but can't be its only sponsor. No account moves without its reviewed disposition. The old account runs in parallel, and it's disabled no sooner than thirty days after the switch. An account a G M S A replaced is deleted only later, ninety days after the disable with no sign-in, through the decommission process. An account a D M S A superseded is never deleted: it stays disabled for as long as its D M S A exists. No client secrets: a cloud identity is a managed identity, a federated credential or a certificate, in that order, and Microsoft Learn says not to use password credentials. No privileged groups: Learn says service accounts shouldn't be members of them, and each service should have its own account. No N T L M after April first, twenty twenty-seven: an account kept in Active Directory then authenticates with Kerberos only, so a missing S P N matters. And changes are reviewed: in production, each write is a plan approved by its hash, and a hand run happens only in a test domain, or for a request SailPoint approved, under its ServiceNow change record. SailPoint approves; ServiceNow records the change and never approves it. One place where Learn's own pages differ. Learn's Entra page on group managed service accounts ends its move by deleting the old account, while its page on setting up delegated accounts says never to delete the original. The program never deletes during the migration, deletes later only an account a G M S A replaced, and keeps the delegated page's rule for an account a D M S A superseded.`,
-  `${G} — "The program's rules for every migration"; Microsoft Learn — "Securing on-premises service accounts," "Secure group managed service accounts," "Setting up delegated Managed Service Accounts," "Security best practices for application properties."`);
+  `${G} — "What the workbook recommends for every migration"; Microsoft Learn — "Securing on-premises service accounts," "Secure group managed service accounts," "Setting up delegated Managed Service Accounts," "Security best practices for application properties."`);
 }
 
 // ================================================================== 7 The standard: machines run the steps
@@ -557,7 +557,7 @@ endModule(SHOW);
 // ================================================================== Backup
 backup();
 sourceSlide("Sources: the guide and the comparison", [
-  "Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities (companion guide): \"How to read this guide,\" \"The kinds of service identity compared,\" \"The decision path,\" \"The program's rules for every migration,\" Migrations A to C, \"Special cases,\" \"Federal requirements and evidence,\" \"Dangers,\" \"Checklist.\" Its verification log lists every page with its ms.date.",
+  "Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities (companion guide): \"How to read this guide,\" \"The kinds of service identity compared,\" \"The decision path,\" \"What the workbook recommends for every migration,\" Migrations A to C, \"Special cases,\" \"Federal requirements and evidence,\" \"Dangers,\" \"Checklist.\" Its verification log lists every page with its ms.date.",
   "Microsoft Learn, read November 9, 2026: Govern on-premises service accounts; Service accounts (AD DS); Securing on-premises service accounts; Secure user-based service accounts in Active Directory; Secure standalone managed service accounts; Secure group managed service accounts.",
   "Microsoft Learn: What are managed identities for Azure resources?; Managed identity and access control (Azure Arc-enabled servers); Access Azure resources by using managed identity on Arc-enabled servers; Workload identity federation; Agent identities in Microsoft Entra Agent ID; Agent ID key concepts.",
   "Microsoft Learn, special cases: Create a gMSA in Microsoft Entra Domain Services; Create gMSAs for Windows containers; Prerequisites for Microsoft Entra Cloud Sync; Group Managed Service Accounts (Cloud Sync); Microsoft Entra Connect: Accounts and permissions; Configure Windows service accounts and permissions (SQL Server); AD FS requirements.",

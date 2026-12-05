@@ -251,24 +251,25 @@ endModule(SC);
   const s = content(SL, "Try it: package both days, chained, and verify");
   tag(s, "How");
   const c = code(s, "Pkg", 0.6, 1.45, 12.15, [
-    "# Step 7, in a POSIX shell at the root of your copy of the repository",
-    "$ cd examples/drift-pipeline",
-    "$ python python/npi_evidence.py package --run $DAY1 --out out/evidence",
+    "# Step 7, in the same PowerShell window, in the drift-pipeline folder beside the kit",
+    "$ Set-Location C:\\FMWLabs\\non-person-identity-code\\drift-pipeline",
+    "$ python python/npi_evidence.py package --run $day1 --out \"$Run\\evidence\"",
     "{\"evidence_manifest_sha256\": \"12532bfb...\", \"new\": 62, \"open\": 62, \"package\": \"2026-10-29T0600Z-fixture\", \"resolved\": 0}",
-    "$ python python/npi_evidence.py package --run $DAY2 \\",
-    "    --previous-manifest out/evidence/2026-10-29T0600Z-fixture/EVIDENCE-MANIFEST.json --out out/evidence",
-    "{\"evidence_manifest_sha256\": \"35993595...\", \"new\": 19, \"open\": 80, \"package\": \"2026-10-30T0600Z-fixture\", \"resolved\": 1}",
-    "# Step 8: verify the second package three ways",
-    "$ python python/npi_evidence.py verify out/evidence/2026-10-30T0600Z-fixture",
-    "{\"evidence_manifest_sha256\": \"35993595...\", \"files\": 21, \"run_id\": \"2026-10-30T0600Z-fixture\"}",
-    "$ (cd out/evidence/2026-10-30T0600Z-fixture && sha256sum -c --quiet SHA256SUMS)",
-    "$ grep -c contoso out/evidence/2026-10-30T0600Z-fixture/summary.md",
+    "$ python python/npi_evidence.py package --run $day2 \\",
+    "    --previous-manifest \"$Run\\evidence\\2026-10-29T0600Z-fixture\\EVIDENCE-MANIFEST.json\" --out \"$Run\\evidence\"",
+    "{\"evidence_manifest_sha256\": \"7676170f...\", \"new\": 19, \"open\": 80, \"package\": \"2026-10-30T0600Z-fixture\", \"resolved\": 1}",
+    "# Step 8: verify the second package three ways ($pkg is \"$Run\\evidence\\2026-10-30T0600Z-fixture\")",
+    "$ python python/npi_evidence.py verify $pkg",
+    "{\"evidence_manifest_sha256\": \"7676170f...\", \"files\": 21, \"run_id\": \"2026-10-30T0600Z-fixture\"}",
+    "$ Get-Content \"$pkg\\SHA256SUMS\" | ... Get-FileHash ... { \"FAILED: $file\" } ...; \"SHA256SUMS checked: ...\"",
+    "SHA256SUMS checked: 21 file(s)",
+    "$ (Select-String -Path \"$pkg\\summary.md\" -Pattern contoso).Count",
     "0",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (TRIMMED: \"...\" MARKS CUTS; WRAPPED)", pt: 10.5 });
-  line(s, "Read", "sha256sum prints nothing and exits 0; grep finds no user principal name in the summary.", c + 0.25, 0.45, 13.5);
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, AS THE MODULE PAGE SHOWS IT (TRIMMED: \"...\" MARKS CUTS; WRAPPED)", pt: 10.5 });
+  line(s, "Read", "No FAILED line: every file matches SHA256SUMS. And 0: no user principal name in the summary.", c + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 10, \"Exercise: Lab 1,\" steps 7 and 8; examples/drift-pipeline (python/npi_evidence.py; tests/fixtures/npi-runs).");
   notes(s,
-`Step seven switches to a second shell, a POSIX shell at the root of your copy of the repository, and moves into the drift pipeline folder. The runs it packages are the repository's copies of the two days you just made. Package day one, then day two, chained to day one's manifest. Each prints one line of JSON. The second says nineteen findings are new, eighty are open, and one is resolved. Step eight verifies the second package three ways. The packager's own verify reports twenty-one files. The standard checksum tool, run against the checksum file, prints nothing and exits zero. And a search of the summary for the fictional tenant's domain counts zero: no user principal name is in the summary. That's the check an ISSO can run with nothing but standard tools.`,
+`Step seven stays in the same PowerShell window and moves to the drift pipeline folder beside the kit. The runs it packages are the kit's copies of the two days you just made. Package day one, then day two, chained to day one's manifest. Each prints one line of JSON. The second says nineteen findings are new, eighty are open, and one is resolved. Step eight verifies the second package three ways. The packager's own verify reports twenty-one files. Then PowerShell checks every line of the checksum file against the file it names: no failures, twenty-one files. And a search of the summary for the fictional tenant's domain counts zero: no user principal name is in the summary. That's the check an ISSO can run with nothing but standard tools.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 7 and 8; learning path verification log — claim 12.`);
 }
 
@@ -278,17 +279,17 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Period", 0.6, 1.45, 12.15, [
     "# Step 9: the period, with the vintage",
-    "$ python python/npi_evidence.py period --evidence out/evidence --since 2026-10-28T06:00:00Z \\",
-    "    --until 2026-10-30T06:00:00Z --vintage tests/fixtures/npi-vintage/vintage-2026 --out out/periods",
+    "$ python python/npi_evidence.py period --evidence \"$Run\\evidence\" --since 2026-10-28T06:00:00Z \\",
+    "    --until 2026-10-30T06:00:00Z --vintage tests/fixtures/npi-vintage/vintage-2026 --out \"$Run\\periods\"",
     "{\"chain_breaks\": 0, \"closed\": 1, \"complete\": false, \"coverage_gaps\": 0, \"opened\": 19, \"packages\": 2, ...}",
-    "$ cat out/periods/period-2026-10-28_2026-10-30/period-summary.md      (the controls table)",
+    "$ Get-Content \"$Run\\periods\\period-2026-10-28_2026-10-30\\period-summary.md\"      (the controls table)",
     "| AC-2 Account Management                      | 20 | 15 | evidence incomplete: Chapter 03 |",
     "| AC-6(5) Least Privilege, Privileged Accounts | 12 |  2 | evidence present; the assessor decides |",
     "| IA-4 Identifier Management                   | 11 |  3 | evidence present; the assessor decides |",
     "| IA-5 Authenticator Management                |  6 |  8 | evidence incomplete: Chapter 04, Chapter 06 |",
     "| IA-9 Service Identification and Authentication | 3 | 0 | evidence incomplete: Chapter 05, Chapter 08 |",
     "| M-25-21 AI use-case inventory and governance (OMB) | 5 | 3 | evidence present; the assessor decides |",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (TRIMMED: \"...\" MARKS CUTS; WRAPPED)", pt: 10.5 });
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, AS THE MODULE PAGE SHOWS IT (TRIMMED: \"...\" MARKS CUTS; WRAPPED)", pt: 10.5 });
   line(s, "Read", "It exits 2: complete is false, because some chapters haven't sent their findings. No chain break, no gap.", c + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 10, \"Exercise: Lab 1,\" step 9; Knowledge check, answer 5; examples/drift-pipeline (python/npi_evidence.py).");
   notes(s,
@@ -302,21 +303,22 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Break", 0.6, 1.45, 12.15, [
     "# Step 10: edit a packaged file, then chain a package out of order",
-    "$ echo edited >> out/evidence/2026-10-30T0600Z-fixture/summary.md",
-    "$ python python/npi_evidence.py verify out/evidence/2026-10-30T0600Z-fixture",
-    "error: out\\evidence\\2026-10-30T0600Z-fixture: summary.md doesn't match its SHA-256          (exit 1)",
-    "$ python python/npi_evidence.py package --run $DAY1 --previous-manifest \\",
-    "    out/evidence/2026-10-30T0600Z-fixture/EVIDENCE-MANIFEST.json --out out/swap",
-    "error: this run (2026-10-29T06:00:00Z) isn't later than the previous package (2026-10-30T06:00:00Z)  (exit 1)",
+    "$ Add-Content \"$pkg\\summary.md\" 'edited'",
+    "$ python python/npi_evidence.py verify $pkg 2>&1; \"Exit code: $LASTEXITCODE\"",
+    "error: C:\\FMWLabs\\results\\...\\<run>\\evidence\\2026-10-30T0600Z-fixture: summary.md doesn't match its SHA-256",
+    "Exit code: 1",
+    "$ python python/npi_evidence.py package --run $day1 --previous-manifest \"$pkg\\EVIDENCE-MANIFEST.json\" --out \"$Run\\swap\" 2>&1",
+    "error: this run (2026-10-29T06:00:00Z) isn't later than the previous package (2026-10-30T06:00:00Z)",
+    "Exit code: 1",
     "$ python python/workflow_lint.py workflow/npi-evidence.yml",
     "workflow\\npi-evidence.yml: 0 finding(s), 0 warning(s)",
     "# Step 11: the tests",
-    "Invoke-Pester -Path tests (PowerShell): 511 passed     python -m pytest tests -q: 139 passed",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (WRAPPED; EXIT CODES ADDED)", pt: 10.5 });
-  line(s, "Clean", "Delete out in both folders when you're done: Remove-Item -Recurse -Force out, and rm -rf out.", c + 0.25, 0.45, 13.5);
+    "Invoke-Pester -Path tests (in the kit's folder): 567 passed     python -m pytest tests -q ... (in drift-pipeline): 133 passed",
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, AS THE MODULE PAGE SHOWS IT (TRIMMED: \"...\" MARKS CUTS)", pt: 10.5 });
+  line(s, "Clean", "Nothing to clean up: the kit's folders are as you unzipped them, and this run's results stay in $Run.", c + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 10, \"Exercise: Lab 1,\" steps 10 and 11; examples/drift-pipeline (python/npi_evidence.py, workflow_lint.py; tests).");
   notes(s,
-`Step ten breaks it on purpose. Append one line to the packaged summary, and verify again. It exits one: the summary doesn't match its hash. Then try to package day one as if it came after day two, chained to day two's manifest. It exits one too: this run isn't later than the previous package. So an edited file and a swapped package are both refused, and that's what lets the ISSO trust the chain without trusting you. The step ends by linting the scheduled workflow, with no findings and no warnings. Step eleven runs the tests in both folders: five hundred eleven Pester tests pass in PowerShell, and one hundred thirty-nine pytest tests pass in the drift pipeline. Then delete the output folder in both places.`,
+`Step ten breaks it on purpose. Append one line to the packaged summary, and verify again. It exits one: the summary doesn't match its hash. Then try to package day one as if it came after day two, chained to day two's manifest. It exits one too: this run isn't later than the previous package. So an edited file and a swapped package are both refused, and that's what lets the ISSO trust the chain without trusting you. The step ends by linting the scheduled workflow, with no findings and no warnings. Step eleven runs the tests in both folders: five hundred sixty-seven Pester tests pass in the kit's folder, and one hundred thirty-three pytest tests pass in the drift pipeline. There's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 10 and 11.`);
 }
 
@@ -400,7 +402,7 @@ sourceSlide("Sources: Module 10 deck", [
   "Module page: docs/training/non-person-identity/10-drift-and-evidence.md (Non-Person Identity learning path, Module 10): Introduction and its requirement table, objectives, prerequisites, Units 1 to 3, Lab 1, Lab 2, knowledge check and summary. The learning path index: what you need for the labs.",
   "What the module links for the design and rules: Non-Person Identity: An Implementation Guide, Step 6, Validate (G6 Lifecycle) and \"Evidence\"; workbook Chapter 10, \"What the evidence has to show,\" \"The approved baseline,\" \"The register drift findings,\" \"The review cycle,\" \"The annual vintage comparison,\" \"The package and the chain,\" \"What the ISSO receives.\"",
   "Kit: examples/non-person-identity (Invoke-NpiDriftRun.ps1, Invoke-NpiVintage.ps1; powershell/NpiDrift; tests/fixtures/ch10) and examples/drift-pipeline (python/npi_evidence.py, workflow_lint.py; tests/fixtures/npi-runs, npi-vintage). Fictional tenant. Illustrative: tested against fixtures, not run against a live tenant.",
-  "Lab output: run November 3, 2026: steps 1 to 6 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity; steps 7 to 10 in Git Bash in a scratch copy of examples/drift-pipeline; pytest in the repository. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: run November 3, 2026: steps 1 to 6 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity; steps 7 to 11 shown as the module page now writes them, in PowerShell in the kit's drift-pipeline folder with results under $Run, and with the page's output (step 1 re-captured December 3, 2026 with the lab tools' Invoke-FmwLabTest, same counts). Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

@@ -178,9 +178,9 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Lab", 0.6, 1.45, 8.0, [
     "# Lab 1, steps 1 and 2, in examples/privileged-access",
-    "PS> Invoke-Pester -Path tests/MicrosoftSamples.Tests.ps1 `",
-    "      -FullNameFilter '*Chapter 01*' -Output None -PassThru |",
-    "      Select-Object PassedCount, FailedCount, NotRunCount",
+    "PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1",
+    "PS> Invoke-FmwLabTest -Path tests/MicrosoftSamples.Tests.ps1 `",
+    "      -FullNameFilter '*Chapter 01*'",
     "PassedCount FailedCount NotRunCount",
     "----------- ----------- -----------",
     "          9           0           7",
@@ -210,15 +210,15 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Run", 0.6, 1.45, 12.15, [
     "# Lab 1, step 3",
-    "PS> ./Invoke-PaInventory.ps1 -FixturePath tests/fixtures/tenant.json -OutputPath out/inventory `",
+    "PS> ./Invoke-PaInventory.ps1 -FixturePath tests/fixtures/tenant.json -OutputPath \"$Run\\inventory\" `",
     "      -AzureScope /subscriptions/11111111-1111-4111-8111-111111111111,",
     "        /providers/Microsoft.Management/managementGroups/contoso-root,",
     "        /subscriptions/22222222-2222-4222-8222-222222222222 `",
     "      -ExceptionsPath tests/fixtures/inputs/exceptions.csv -ControlPlaneSubscriptionId 22222222-2222-4222-8222-222222222222",
     "Assignments: 30 rows (Azure T0=4, Azure T1=5, Azure T2=1, Entra T0=8, Entra T1=2, Entra T2=2, Entra Unclassified=1)",
     "Findings: 10 Finding, 7 Warn, 1 Info",
-    "Written to out/inventory (manifest.json lists every request and file hash)",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (THE -AzureScope LIST WRAPPED)", pt: 11 });
+    "Written to C:\\FMWLabs\\results\\...\\lab1\\<run>\\inventory (manifest.json lists every request and file hash)",
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (THE -AzureScope LIST WRAPPED; \"...\" MARKS A CUT)", pt: 11 });
   const b = table(s, "Read", c + 0.25, [3.0, 9.15], ["Read it", "What the run printed"], [
     ["30 rows", "Entra and Azure, each with a tier; one Entra role is Unclassified"],
     ["18 findings", "10 Finding, 7 Warn and 1 Info"],
@@ -236,7 +236,7 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Find", 0.6, 1.45, 7.6, [
     "# Lab 1, step 4",
-    "PS> Get-Content out/inventory/findings.json -Raw |",
+    "PS> Get-Content \"$Run\\inventory\\findings.json\" -Raw |",
     "      ConvertFrom-Json | Where-Object Severity -eq 'Finding' |",
     "      Format-Table Rule, Object",
     "Rule      Object",
@@ -273,26 +273,27 @@ endModule(SC);
   const c = code(s, "Refuse", 0.6, 1.45, 12.15, [
     "# Lab 1, step 5",
     "PS> $r = New-PaReader -Cloud gcc -Task inventory -Invoke (New-PaFixtureInvoker -Path tests/fixtures/tenant.json).Invoke",
-    "PS> Invoke-PaList -Reader $r -CallId ca-policies",
-    "Exception: Undeclared call 'ca-policies' for task 'inventory'; add it to config/calls.json with its permission.",
-    "PS> Get-PaCloud usgov",
-    "Exception: Unknown cloud 'usgov'. Use global or gcc.",
+    "PS> try { Invoke-PaList -Reader $r -CallId ca-policies } catch { $_.Exception.Message }",
+    "Undeclared call 'ca-policies' for task 'inventory'; add it to config/calls.json with its permission.",
+    "PS> try { Get-PaCloud usgov } catch { $_.Exception.Message }",
+    "Unknown cloud 'usgov'. Use global or gcc.",
     "",
-    "# Step 6: run the tests, then delete out",
+    "# Step 6: run the tests, then list your runs",
     "PS> Invoke-Pester -Path tests",
     "Tests Passed: 330, Failed: 0, Skipped: 0, Inconclusive: 0, NotRun: 0",
-    "PS> Remove-Item -Recurse -Force out",
+    "PS> Get-ChildItem C:\\FMWLabs\\results\\privileged-access-01-privileged-inventory\\lab1 -Name",
+    "<run>",
   ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (PESTER'S SUMMARY ON ONE LINE)", pt: 11 });
   const l = panel(s, "Refuse", 0.6, c + 0.25, 6.0, null, HEX.navy, HEX.navyTint, "TWO REFUSALS", null, [
     "A call the inventory task doesn't declare",
     "A cloud name it doesn't know: there is no default cloud",
   ], 13);
-  panel(s, "Out", 6.85, c + 0.25, 5.9, null, HEX.red, HEX.redTint, "DELETE out", null, [
-    "It names the fixture's privileged holders",
+  panel(s, "Out", 6.85, c + 0.25, 5.9, null, HEX.teal, HEX.tealTint, "NOTHING TO CLEAN UP", null, [
+    "Results stay in $Run: one dated folder per run",
   ], 13);
   sources(s, "Sources: Module 1, \"Exercise: Lab 1,\" steps 5 and 6; examples/privileged-access/powershell/PrivilegedAccess/PrivilegedAccess.psm1.");
   notes(s,
-`Step five shows the reader refusing. You build a reader for the inventory task in G C C, on the fake, and ask it for the Conditional Access policies. That call isn't declared for the inventory task, so it throws, and tells you to add it to the call list with its permission. Then you ask for a cloud the reader doesn't know, u s gov. It throws too: use global or G C C. There's no default cloud. Step six runs the whole test suite, three hundred thirty tests, and all pass. Then delete the output folder, because it names the fixture's privileged holders. Pester prints its summary on several lines; the slide shows it on one.`,
+`Step five shows the reader refusing. You build a reader for the inventory task in G C C, on the fake, and ask it for the Conditional Access policies. That call isn't declared for the inventory task, so it throws, and tells you to add it to the call list with its permission. Then you ask for a cloud the reader doesn't know, u s gov. It throws too: use global or G C C. There's no default cloud. Step six runs the whole test suite, three hundred thirty tests, and all pass. There's nothing to clean up: the run's results stay in their own dated folder, and listing your runs shows one line for each. Pester prints its summary on several lines; the slide shows it on one.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 5 and 6.`);
 }
 
@@ -379,7 +380,7 @@ sourceSlide("Sources: Module 1 deck", [
   "Module page: docs/training/privileged-access/01-privileged-inventory.md (Privileged Access learning path, Module 1): Introduction and its requirement table, objectives, Units 1 and 2, Lab 1, Lab 2, knowledge check and summary. The learning path index: prerequisites and what you need for the labs.",
   "What the module links for the design and rules: workbook Chapter 01, \"What the inventory has to hold,\" \"What it leaves to you,\" \"The reader,\" \"The rows,\" \"The findings,\" Lab 1 and Lab 2; Book 04, Chapter 04, \"How a role reaches a person\"; the project plan's Gate 0.",
   "Kit: examples/privileged-access (Invoke-PaInventory.ps1; powershell/PrivilegedAccess/PrivilegedAccess.psm1; config/calls.json; config/tiers.json; tests/MicrosoftSamples.Tests.ps1; tests/fixtures). Fictional identities. Illustrative: tested against fixtures and a fake, not run against a production tenant.",
-  "Lab output: run November 3, 2026 with PowerShell 7.6.9 and Pester 5.9.0 in a scratch copy of examples/, outside the repository; it matched data/kit-captures/pa/01-1.txt to 01-7.txt. Long lines are wrapped where the slides say so. Verification: docs/training/privileged-access/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: run November 3, 2026 with PowerShell 7.6.9 and Pester 5.9.0 in a scratch copy of examples/, outside the repository; it matched data/kit-captures/pa/01-1.txt to 01-7.txt (step 1 re-captured December 1, 2026 with the lab tools' Invoke-FmwLabTest, same counts). Commands and paths are shown as the module page writes them now. Long lines are wrapped where the slides say so. Verification: docs/training/privileged-access/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

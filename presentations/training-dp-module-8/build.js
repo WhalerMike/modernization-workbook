@@ -74,12 +74,12 @@ const SS = "Check and summary";
     "Say why certificate-mapped (type C) logins aren't migrated to Entra logins",
   ], [
     "Module 7",
-    "An endpoint that authenticates with NTLM or NEGOTIATE is also an NTLM source for Module 6",
+    "An endpoint that authenticates with NTLM or NEGOTIATE is also an NTLM source for Module 5",
     "PowerShell 7 and the kit, unzipped into C:\\FMWLabs",
   ], 40);
   sources(s, "Sources: Module 8, \"Learning objectives,\" \"Prerequisites\"; learning path index, \"Get the code.\"");
   notes(s,
-`Here's what you'll be able to do by the end of this module, which takes about forty minutes with the lab. You'll name the three places sequel server can depend on certificates that A D C S issued, and the issuer that P K I and Certificates assigns to each. You'll explain why an expiring T L S certificate breaks clients, while an expiring signing certificate doesn't lock anyone out. You'll run the kit's certificate dependency list over fixtures and read its class, issuer, expiry and action for each row. And you'll say why certificate-mapped, type C, logins aren't migrated to Entra logins. Before you start, finish Module 7. And remember from Module 6: an endpoint that authenticates with NTLM or negotiate is also an NTLM source. The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder.`,
+`Here's what you'll be able to do by the end of this module, which takes about forty minutes with the lab. You'll name the three places sequel server can depend on certificates that A D C S issued, and the issuer that P K I and Certificates assigns to each. You'll explain why an expiring T L S certificate breaks clients, while an expiring signing certificate doesn't lock anyone out. You'll run the kit's certificate dependency list over fixtures and read its class, issuer, expiry and action for each row. And you'll say why certificate-mapped, type C, logins aren't migrated to Entra logins. Before you start, finish Module 7. And remember from Module 5: an endpoint that authenticates with NTLM or negotiate is also an NTLM source. The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder.`,
   `${M} — Unit 1 "Learning objectives," "Prerequisites"; learning path index, "Get the code."`);
 }
 endModule(SI);

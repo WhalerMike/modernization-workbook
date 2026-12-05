@@ -164,22 +164,22 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Lab", 0.6, 1.45, 12.15, [
     "# Lab 1, step 1: the template is refused",
-    "Exception: Settings deploy/settings.template.json still has a <placeholder> in provider 'azure'.",
+    "Settings deploy/settings.template.json still has a <placeholder> in provider 'azure'.",
     "# Step 2: the test stage's pre-flight (fixture mode, fictional environment; trimmed)",
     "$ ./deploy/Test-PnPreflight.ps1 -SettingsPath deploy/tests/fixtures/settings.test.json -Stage test ...",
     "PF-01           Pass  settings and routing read; providers: azure, m365, oci",
     "PF-05-azure     Pass  1 notice contact(s) named",
-    "Preflight (test): 14 checks, 0 failed. Written to out/deploy-test/preflight",
+    "Preflight (test): 14 checks, 0 failed. Written to C:\\FMWLabs\\results\\...\\<run>\\deploy-test\\preflight",
     "# Step 3: record it          Record 1: Pass (PRE, EVIDENCE)   Controls: AU-9, CA-7, SA-9, SR-8",
     "# Step 4: the weekly run on the day-one fixtures",
     "RUN-COLLECT  Pass  15 notices from azure, m365, oci",
-    "RUN-ROUTE    Pass  8 create, 0 update, 0 close; dry run",
+    "RUN-ROUTE    Pass  9 create, 0 update, 0 close; dry run",
     "RUN-DIGEST   Pass  13 open, 5 need action",
   ], { label: "TRY IT  ·  LAB 1 DRY RUN, RUN NOVEMBER 12, 2026 (TRIMMED)", pt: 10.5 });
   line(s, "Dry", "Nothing signs in and nothing is sent: the test and production environments are fictional.", c + 0.2, 0.45, 13.5);
   sources(s, "Sources: Module 9, \"Exercise: Lab 1,\" steps 1 to 4; examples/provider-notices/deploy: PnDeploy.psm1, Test-PnPreflight.ps1, Invoke-PnScheduledRun.ps1.");
   notes(s,
-`Try it. Lab 1 is the runbook's dry run on the kit's fixtures, in the provider notices folder, in PowerShell 7. The test and production environments are fictional: nothing signs in, and nothing is sent. Step one loads the deploy module and checks the settings template. It's refused, because it still has a placeholder in the Azure provider. A filled-in file prints its stage instead. Step two runs the test stage's pre-flight. The test fixture enables Azure, Microsoft 365 and Oracle Cloud Infrastructure, so there are fourteen checks: P F oh one, the four per-provider checks for each of the three, and P F oh six. All fourteen pass. Step three records the pre-flight as evidence, with the example change record. Its controls include S R eight, for the named contacts. Step four runs the weekly run on the day-one fixtures: fifteen notices from three providers, eight creates routed as a dry run, and a digest with thirteen open and five that need action.`,
+`Try it. Lab 1 is the runbook's dry run on the kit's fixtures, in the provider notices folder, in PowerShell 7. The test and production environments are fictional: nothing signs in, and nothing is sent. Step one loads the deploy module and checks the settings template. It's refused, because it still has a placeholder in the Azure provider. A filled-in file prints its stage instead. Step two runs the test stage's pre-flight. The test fixture enables Azure, Microsoft 365 and Oracle Cloud Infrastructure, so there are fourteen checks: P F oh one, the four per-provider checks for each of the three, and P F oh six. All fourteen pass. Step three records the pre-flight as evidence, with the example change record. Its controls include S R eight, for the named contacts. Step four runs the weekly run on the day-one fixtures: fifteen notices from three providers, nine creates routed as a dry run, and a digest with thirteen open and five that need action.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 1 to 4.`);
 }
 
@@ -189,22 +189,22 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Stage", 0.6, 1.45, 12.15, [
     "# Step 5: check the test stage's evidence",
-    "$ ./Invoke-PnEvidence.ps1 -EvidencePath out/deploy-test/evidence -Check -Stage test",
-    "SUMS           Pass  31 files match SHA256SUMS",
+    "$ ./Invoke-PnEvidence.ps1 -EvidencePath \"$Run\\deploy-test\\evidence\" -Check -Stage test",
+    "SUMS           Pass  32 files match SHA256SUMS",
     "CHAIN          Pass  5 records, chain unbroken",
     "STEP-PRE       Pass  a passing record covers it",
     "STEP-RUN       Pass  a passing record covers it",
     "STEP-ROUTE     Pass  a passing record covers it",
     "STEP-DIGEST    Pass  a passing record covers it",
     "# Step 6: records.csv    1 preflight, 2 collect, 3 route, 4 digest, 5 scheduled-run: each Pass",
-    "# Step 8: production's pre-flight, with -TestEvidencePath out/deploy-test/evidence (trimmed)",
+    "# Step 8: production's pre-flight, with -TestEvidencePath \"$Run\\deploy-test\\evidence\" (trimmed)",
     "PF-07           Pass  the test stage's evidence passes",
     "Preflight (production): 23 checks, 0 failed.",
   ], { label: "TRY IT  ·  LAB 1 DRY RUN, RUN NOVEMBER 12, 2026 (TRIMMED)", pt: 10.5 });
   line(s, "Two", "The two rows Module 8's lab failed now pass: the pre-flight and the weekly run are recorded.", c + 0.2, 0.45, 13.5);
   sources(s, "Sources: Module 9, \"Exercise: Lab 1,\" steps 5, 6 and 8; workbook Chapter 08 (Pre-flight checks); examples/provider-notices/Invoke-PnEvidence.ps1.");
   notes(s,
-`Step five checks the test stage's evidence. Thirty-one files match the checksum file, and five records form an unbroken chain. And every step the test stage needs passes: pre-flight, run, route and digest. The two rows Module 8's lab failed now pass, because the pre-flight and the weekly run are recorded. Step six reads the records' index: the pre-flight, then the weekly run's collection, routing and digest, then the scheduled run itself, each pass. Step seven plans the test stage's rollback, one step that unregisters the weekly task if it exists, and changes nothing. Step eight runs production's pre-flight, and hands it the test stage's evidence. Production enables all five providers, so there are twenty-three checks, ending with P F oh seven: the test stage's evidence passes. Twenty-three checks, none failed. If the test stage hadn't passed, P F oh seven would fail, and production couldn't start.`,
+`Step five checks the test stage's evidence. Thirty-two files match the checksum file, and five records form an unbroken chain. And every step the test stage needs passes: pre-flight, run, route and digest. The two rows Module 8's lab failed now pass, because the pre-flight and the weekly run are recorded. Step six reads the records' index: the pre-flight, then the weekly run's collection, routing and digest, then the scheduled run itself, each pass. Step seven plans the test stage's rollback, one step that unregisters the weekly task if it exists, and changes nothing. Step eight runs production's pre-flight, and hands it the test stage's evidence. Production enables all five providers, so there are twenty-three checks, ending with P F oh seven: the test stage's evidence passes. Twenty-three checks, none failed. If the test stage hadn't passed, P F oh seven would fail, and production couldn't start.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 5 to 8.`);
 }
 
@@ -221,14 +221,15 @@ endModule(SC);
     "RB-03  Manual      az group list --query [?name=='rg-serviceHealthAlert']",
     "Plan SHA-256: 1278f8275edaf48f33b8b23d02bb3736f574cebfa1f4191248ffda5628fb93e6",
     "Dry run: nothing changed.",
-    "$ ./deploy/Invoke-PnRollback.ps1 ... -Apply -ApprovedSha256 ('0' * 64)",
-    "Exception: The plan's SHA-256 is 1278f827...; -ApprovedSha256 must match it before -Apply runs anything.",
-    "# Step 11: deploy tests    PassedCount 25   FailedCount 0   NotRunCount 0",
+    "$ try { ./deploy/Invoke-PnRollback.ps1 ... -Apply -ApprovedSha256 ('0' * 64) } catch { $_.Exception.Message }",
+    "The plan's SHA-256 is 1278f827...; -ApprovedSha256 must match it before -Apply runs anything.",
+    "# Step 11: Import-Module ../lab-tools/.../FmwLabTools.psd1; Invoke-FmwLabTest -Path deploy/tests",
+    "PassedCount 25   FailedCount 0   NotRunCount 0",
   ], { label: "TRY IT  ·  LAB 1 DRY RUN, RUN NOVEMBER 12, 2026 (TRIMMED)", pt: 10.5 });
   line(s, "Manual", "RB-03 is manual: the change record decides on what the remediation created.", c + 0.2, 0.45, 13.5);
   sources(s, "Sources: Module 9, \"Exercise: Lab 1,\" steps 9 to 11; examples/provider-notices/deploy: New-PnAlertPolicy.ps1, Invoke-PnRollback.ps1, tests/Deploy.Tests.ps1.");
   notes(s,
-`Step nine plans the Service Health alerts at the production management group: two steps, assign and remediate, each would apply, and a plan SHA-256. It's the same plan as Module 2's. Step ten plans production's rollback, in reverse order of the deployment. First, unregister the weekly scheduled task. Second, delete the policy assignment. Third, a manual step: list the resource group the remediation created, because the change record decides on what the remediation created, not the script. Dry run: nothing changed. Then the second command tries to apply that plan with a hash nobody approved, all zeros. It's refused: the approved hash must match the plan's SHA-256 before apply runs anything. That's the guard against a plan changed after approval. Step eleven runs the deploy scripts' tests: twenty-five pass, none fail and none are skipped, on Windows, where one of them runs only there. Then delete the dry run's folders.`,
+`Step nine plans the Service Health alerts at the production management group: two steps, assign and remediate, each would apply, and a plan SHA-256. It's the same plan as Module 2's. Step ten plans production's rollback, in reverse order of the deployment. First, unregister the weekly scheduled task. Second, delete the policy assignment. Third, a manual step: list the resource group the remediation created, because the change record decides on what the remediation created, not the script. Dry run: nothing changed. Then the second command tries to apply that plan with a hash nobody approved, all zeros. It's refused: the approved hash must match the plan's SHA-256 before apply runs anything. That's the guard against a plan changed after approval. Step eleven runs the deploy scripts' tests: twenty-five pass, none fail and none are skipped, on Windows, where one of them runs only there. There's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 9 to 11; workbook Chapter 08 — "Dangers."`);
 }
 
@@ -311,7 +312,7 @@ sourceSlide("Sources: Module 9 deck", [
   "Module page: docs/training/provider-notices/09-deploying-to-test-and-production.md (Provider Notices learning path, Module 9, optional): the status callout, Introduction and its requirement table, objectives, prerequisites, Units 1 and 2, Lab 1, Lab 2, knowledge check and summary. The learning path index.",
   "What the module sends the learner to: workbook Chapter 08, \"Status,\" \"What the runbook depends on,\" \"Requirements, KSIs and evidence,\" \"Before you start,\" \"The settings file,\" \"The code this chapter uses,\" \"Pre-flight checks,\" \"Stage 1: test,\" \"Promotion go/no-go criteria,\" \"Stage 2: production,\" \"Evidence the ISSO keeps,\" \"Dangers,\" \"Checklist.\" Its footnotes: Microsoft Learn (National cloud deployments; Deploy Service Health alerts at scale using Azure Policy; Azure Policy remediation and CLI; app-only Graph PowerShell; ScheduledTasks cmdlets), NIST SP 800-53 Rev. 5 (OSCAL 5.2.0) and FedRAMP's Key Security Indicators.",
   "Kit: examples/provider-notices (deploy/PnDeploy.psm1, Test-PnPreflight.ps1, Invoke-PnScheduledRun.ps1, New-PnAlertPolicy.ps1, Invoke-PnRollback.ps1, settings.template.json, tests/fixtures; Invoke-PnEvidence.ps1). Fictional test and production environments. The runbook hasn't been run against a live tenant; its live results are labeled Expected.",
-  "Lab output: the dry run, run November 12, 2026 with PowerShell 7.6 and Pester 5.9 on Windows in a scratch copy of examples/provider-notices; the same output the module page shows. Output trimmed where the slides say so. Verification: docs/training/provider-notices/_verification/learning-path.md. Lab 2 not run by anyone.",
+  "Lab output: the dry run, run November 12, 2026 with PowerShell 7.6 and Pester 5.9 on Windows in a scratch copy of examples/provider-notices; the same output the module page shows (re-checked against the page December 2026: step 4 routes 9 creates, step 5 matches 32 files, step 11 runs Invoke-FmwLabTest, and results stay under $Run). Output trimmed where the slides say so. Verification: docs/training/provider-notices/_verification/learning-path.md. Lab 2 not run by anyone.",
 ]);
 
 finish(OUT);

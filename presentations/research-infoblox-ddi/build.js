@@ -1009,10 +1009,10 @@ Two points stay Grid-wide. Turn on DNS Object Permissions in Networks and Ranges
     { text: "The worked example's four divisions, scoped by service and by space." },
   ], { x: 0.6, y: 1.45, w: 12.15, h: 0.35, fontSize: 12.5 });
   table(s, "Grid", 1.85, [1.6, 3.65, 3.35, 3.55], ["Division", "DNS", "DHCP", "IPAM"], [
-    ["HQ", "Central DNS team: agency.gov internal and external; DNSSEC signing", "HQ admins: Member DHCP and its ranges in 10.0.0.0/12", "Central IPAM team keeps the top-level blocks as containers"],
-    ["LEB", "leb.agency.gov on leb-ns-1/2, with Member DNS", "Member DHCP and its ranges in 10.16.0.0/12", "Container 10.16.0.0/12, allocated by central"],
-    ["REG", "reg.agency.gov from its Windows servers", "Rights on its own Microsoft server objects", "Container 10.32.0.0/12, allocated by central"],
-    ["LAB", "lab.agency.gov delegated to lab BIND; DS records to central", "Member DHCP on lab-dhcp-1/2, in view nv-lab", "10.0.0.0/16 in its own view nv-lab (overlaps HQ)"],
+    ["HQ", "Central DNS team: agency.example internal and external; DNSSEC signing", "HQ admins: Member DHCP and its ranges in 10.0.0.0/12", "Central IPAM team keeps the top-level blocks as containers"],
+    ["LEB", "leb.agency.example on leb-ns-1/2, with Member DNS", "Member DHCP and its ranges in 10.16.0.0/12", "Container 10.16.0.0/12, allocated by central"],
+    ["REG", "reg.agency.example from its Windows servers", "Rights on its own Microsoft server objects", "Container 10.32.0.0/12, allocated by central"],
+    ["LAB", "lab.agency.example delegated to lab BIND; DS records to central", "Member DHCP on lab-dhcp-1/2, in view nv-lab", "10.0.0.0/16 in its own view nv-lab (overlaps HQ)"],
   ], { fontSize: 11 });
   panel(s, "UDDI", 0.6, 4.8, 7.9, 1.7, HEX.teal, HEX.tealTint, "ON UNIVERSAL DDI", null, [
     "Access policy = role + user group + access view; divisions can't manage users or roles",
@@ -1027,7 +1027,7 @@ Two points stay Grid-wide. Turn on DNS Object Permissions in Networks and Ranges
   notes(s,
 `Service teams and divisions aren't alternatives. Most agencies combine them, because a grant can be scoped by service and by address space at once. Again, it's illustrative, using the worked example's four divisions.
 
-The central DNS team keeps agency dot gov, internal and external, and DNSSEC signing, which only the Grid Master or its HSM can do. The central IPAM team keeps the top-level blocks as network containers and allocates each division its slash twelve. Divisions take over DHCP: each division's admins get Member DHCP and restart on their own DHCP members, and read-write on their ranges, inside their own space.
+The central DNS team keeps agency dot example, internal and external, and DNSSEC signing, which only the Grid Master or its HSM can do. The central IPAM team keeps the top-level blocks as network containers and allocates each division its slash twelve. Divisions take over DHCP: each division's admins get Member DHCP and restart on their own DHCP members, and read-write on their ranges, inside their own space.
 
 Read the grid by row. HQ's DHCP admins work in ten slash twelve. LEB serves its own zone from its own members, with Member DNS and DHCP on them. REG's Windows servers are managed from the Grid, so its admins get rights on those server objects. And LAB, with overlapping space, has its own network view, its own DHCP members, and a delegated zone whose DS records go to central.
 
@@ -1122,13 +1122,13 @@ Most agencies mix them: (a) as the default, (b) where local resilience matters, 
   tag(s, "How");
   T(s, "Label", [
     { text: "ILLUSTRATIVE DESIGN — NOT A VALIDATED CONFIGURATION.  ", options: { bold: true, color: HEX.red } },
-    { text: "The agency owns 10.0.0.0/8 and agency.gov." },
+    { text: "The agency owns 10.0.0.0/8 and agency.example." },
   ], { x: 0.6, y: 1.45, w: 12.15, h: 0.35, fontSize: 12.5 });
   table(s, "Example", 1.85, [1.5, 2.55, 2.8, 2.05, 3.25], ["Division", "Address space", "DNS", "Pattern", "Admin group grants"], [
-    ["HQ (central NetOps)", "10.0.0.0/12 in view agency", "hq.agency.gov; owns agency.gov", "(a)", "ib-hq-netops: RW container and zones; RO view"],
-    ["LEB (law-enforcement bureau)", "10.16.0.0/12 in agency", "leb.agency.gov on LEB's members", "(a) + (b)", "ib-leb-ddi: RW container, zone; member DNS/DHCP, restart on leb-ns-1/2"],
-    ["REG (regional office)", "10.32.0.0/12 in agency", "reg.agency.gov from Windows servers", "(a), managed Microsoft", "ib-reg-ddi: RW on its Microsoft server objects and zone"],
-    ["LAB (research lab)", "10.0.0.0/16 in view nv-lab (overlaps HQ)", "lab.agency.gov delegated to lab BIND", "(c) + (d)", "ib-lab-ddi: RW view nv-lab; member DHCP on lab-dhcp-1/2"],
+    ["HQ (central NetOps)", "10.0.0.0/12 in view agency", "hq.agency.example; owns agency.example", "(a)", "ib-hq-netops: RW container and zones; RO view"],
+    ["LEB (law-enforcement bureau)", "10.16.0.0/12 in agency", "leb.agency.example on LEB's members", "(a) + (b)", "ib-leb-ddi: RW container, zone; member DNS/DHCP, restart on leb-ns-1/2"],
+    ["REG (regional office)", "10.32.0.0/12 in agency", "reg.agency.example from Windows servers", "(a), managed Microsoft", "ib-reg-ddi: RW on its Microsoft server objects and zone"],
+    ["LAB (research lab)", "10.0.0.0/16 in view nv-lab (overlaps HQ)", "lab.agency.example delegated to lab BIND", "(c) + (d)", "ib-lab-ddi: RW view nv-lab; member DHCP on lab-dhcp-1/2"],
   ], { fontSize: 11 });
   T(s, "Controls", [
     { text: "Grid-wide: ", options: { bold: true, color: HEX.navy } },
@@ -1140,11 +1140,11 @@ Most agencies mix them: (a) as the default, (b) where local resilience matters, 
   notes(s,
 `Here's a worked example. It's an illustrative design, not a validated configuration.
 
-The agency owns ten slash eight and agency dot gov, with four divisions. HQ is the central network operations team. LEB is a law-enforcement bureau that needs confidentiality from the other divisions. REG is a regional office still running Windows DNS and DHCP. And LAB is a research lab whose ten dot zero slash sixteen overlaps HQ.
+The agency owns ten slash eight and agency dot example, with four divisions. HQ is the central network operations team. LEB is a law-enforcement bureau that needs confidentiality from the other divisions. REG is a regional office still running Windows DNS and DHCP. And LAB is a research lab whose ten dot zero slash sixteen overlaps HQ.
 
-HQ, LEB and REG share the network view called agency, each with its own slash twelve container tagged with a Division attribute that inherits down. HQ's group gets read-write on its container and zones and read-only on the internal view; central keeps agency dot gov itself. LEB adds pattern (b): its zone is served by its own members, with member DNS, DHCP and restart rights on them. REG's Windows servers are managed from the Grid, and its group gets rights on those server objects and its zone, not the system Microsoft roles.
+HQ, LEB and REG share the network view called agency, each with its own slash twelve container tagged with a Division attribute that inherits down. HQ's group gets read-write on its container and zones and read-only on the internal view; central keeps agency dot example itself. LEB adds pattern (b): its zone is served by its own members, with member DNS, DHCP and restart rights on them. REG's Windows servers are managed from the Grid, and its group gets rights on those server objects and its zone, not the system Microsoft roles.
 
-LAB is the overlap case. It gets its own network view, nv-lab, with its own DHCP members, because a DHCP member serves one view. And its zone is delegated to two lab-run BIND servers, pattern (d), inside the Grid-primary agency dot gov. If agency dot gov is signed, the lab hands its DS records to central.
+LAB is the overlap case. It gets its own network view, nv-lab, with its own DHCP members, because a DHCP member serves one view. And its zone is delegated to two lab-run BIND servers, pattern (d), inside the Grid-primary agency dot example. If agency dot example is signed, the lab hands its DS records to central.
 
 Grid-wide controls: turn on DNS object permissions, so HQ can't point a name into LEB's space. No CSV import for any division group. One approval workflow per division, approved by a central group, with a ticket number required. SAML group names that match exactly, and the local admin as break-glass. For LEB, keep its data out of other divisions' dashboards, and consider a bureau-lead approver group if central shouldn't see change detail.`,
   "Illustrative design synthesized from Infoblox NIOS: Network Views, DNS Views, Extensible Attributes, Object Permissions, DNS Resources in Networks and Ranges, Delegated Zones, Approval Workflows, SAML, Managing Microsoft Servers, Reporting permissions.");

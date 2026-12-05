@@ -441,7 +441,7 @@ Confirm the root decision: bring-your-own-CA, signed by the offline root, once t
 
 Settle the Cloud PKI entitlement for the government tenant, rather than assuming the commercial E5 change applies.
 
-Stand up CyberArk Certificate Manager, Self-Hosted, inside the authorization boundary, as the single lifecycle tool.
+Stand up CyberArk Certificate Manager, Self-Hosted, inside the authorization boundary, as the system of record for every certificate that Intune and the PIV system don't manage.
 
 And name the owners: issuance policy and trust anchors with the CISO, and one renewal owner for every certificate class.
 

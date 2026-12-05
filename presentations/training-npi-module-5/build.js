@@ -184,13 +184,14 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Lab", 0.6, 1.45, 12.15, [
     "# First make Chapter 01's register (Module 1, step 3); then steps 1 to 3",
-    "$ Invoke-Pester -Path tests/NpiLeastPrivilegeSamples.Tests.ps1 -Output None -PassThru | Select-Object PassedCount, FailedCount, NotRunCount",
+    "$ Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1",
+    "$ Invoke-FmwLabTest -Path tests/NpiLeastPrivilegeSamples.Tests.ps1",
     "         10           0           0",
     "$ foreach ($t in 'least-privilege', 'least-privilege-apply') { ... Get-NpiLpRequiredPermission -Task $t ... }",
     "least-privilege : Application.Read.All, Directory.Read.All, RoleManagement.Read.Directory, Reader",
     "least-privilege-apply : Application.Read.All, AppRoleAssignment.ReadWrite.All, DelegatedPermissionGrant.ReadWrite.All, Directory.Read.All",
-    "$ ./Invoke-NpiLeastPrivilege.ps1 -Cloud gcc -RegisterRun out/inventory -FixturePath tests/fixtures/ch07/estate-ch07.json \\",
-    "    -InputPath tests/fixtures/ch07/inputs -OutputPath out/least-privilege",
+    "$ ./Invoke-NpiLeastPrivilege.ps1 -Cloud gcc -RegisterRun \"$Run\\inventory\" -FixturePath tests/fixtures/ch07/estate-ch07.json \\",
+    "    -InputPath tests/fixtures/ch07/inputs -OutputPath \"$Run\\least-privilege\"",
     "Sweep: 11 service principals, 20 grants (12 Application, 5 AzureRole, 3 Delegated); 2 skipped; 3 handed to the Privileged Access plan",
     "Findings: 7 Finding, 3 Warn, 3 Info",
     "Owner review 2026-Q4: 15 rows, 9 decided, 6 open, 4 changes pending; closed: False",
@@ -272,8 +273,8 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Dry", 0.6, 1.45, 12.15, [
     "# Step 7: dry-run with the approved hash",
-    "$ $sha = (Get-FileHash out/least-privilege/lp-plan.json -Algorithm SHA256).Hash.ToLower()",
-    "$ ./Invoke-NpiLeastPrivilegeAction.ps1 -Cloud gcc -PlanPath out/least-privilege/lp-plan.json -ApprovedSha256 $sha ...",
+    "$ $sha = (Get-FileHash \"$Run\\least-privilege\\lp-plan.json\" -Algorithm SHA256).Hash.ToLower()",
+    "$ ./Invoke-NpiLeastPrivilegeAction.ps1 -Cloud gcc -PlanPath \"$Run\\least-privilege\\lp-plan.json\" -ApprovedSha256 $sha ...",
     "DryRun: 3 WouldSend",
     "  WouldSend RemoveAppRole DELETE .../servicePrincipals/5b000000-0000-4000-8000-000000000010/appRoleAssignedTo/ar-10",
     "  WouldSend RemoveAppRole DELETE .../servicePrincipals/5b000000-0000-4000-8000-000000000010/appRoleAssignedTo/ar-01",
@@ -284,10 +285,10 @@ endModule(SC);
     "  0000000000000000000000000000000000000000000000000000000000000000; refusing to run a plan nobody reviewed.",
   ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (TRIMMED: \"...\" MARKS CUTS)", pt: 10.5 });
   line(s, "Tests", "Both removals go through 5b000000-...-000000000010, Microsoft Graph's service principal: the resource, not the app.", c + 0.25, 0.45, 13.5);
-  line(s, "Tests2", "Step 9: Invoke-Pester -Path tests prints 511 passed, 0 failed. Then Remove-Item -Recurse -Force out: the review names owners.", c + 0.75, 0.45, 13.5);
+  line(s, "Tests2", "Step 9: Invoke-Pester -Path tests prints 567 passed, 0 failed. Nothing to clean up: results stay in $Run.", c + 0.75, 0.45, 13.5);
   sources(s, "Sources: Module 5, \"Exercise: Lab 1,\" steps 7 to 9; Invoke-NpiLeastPrivilegeAction.ps1; Microsoft Learn, Delete appRoleAssignedTo.");
   notes(s,
-`Step seven dry-runs the plan with its approved hash. It would send three requests. Two are deletes, and look where they go: through the service principal ending in one oh, which is Microsoft Graph's own service principal. The removal goes through the resource, not the app, the way Microsoft Learn's Delete app role assigned to reference says. The third is a patch that narrows one delegated grant. Step eight applies the plan to the fake, and three are sent. Then it tries a hash nobody approved, all zeros, and the write path refuses: the plan's hash isn't the approved one, so it won't run a plan nobody reviewed. Step nine runs every test: five hundred eleven pass, none fail. Then delete the output folder. The owner review names owners, so don't leave it lying around.`,
+`Step seven dry-runs the plan with its approved hash. It would send three requests. Two are deletes, and look where they go: through the service principal ending in one oh, which is Microsoft Graph's own service principal. The removal goes through the resource, not the app, the way Microsoft Learn's Delete app role assigned to reference says. The third is a patch that narrows one delegated grant. Step eight applies the plan to the fake, and three are sent. Then it tries a hash nobody approved, all zeros, and the write path refuses: the plan's hash isn't the approved one, so it won't run a plan nobody reviewed. Step nine runs every test: five hundred sixty-seven pass, none fail. There's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 7 to 9.`);
 }
 
@@ -371,7 +372,7 @@ sourceSlide("Sources: Module 5 deck", [
   "Module page: docs/training/non-person-identity/05-least-privilege.md (Non-Person Identity learning path, Module 5): Introduction and its requirement table, objectives, prerequisites, Units 1 to 3, Lab 1, Lab 2, knowledge check and summary. The learning path index: what you need for the labs.",
   "What the module links for the design and rules: Non-Person Identity: An Implementation Guide, Step 4 (4a to 4c), \"Dangers\" and \"Evidence\"; workbook Chapter 07, \"The rule the code holds,\" \"The sweep,\" \"The check,\" \"The quarterly owner review,\" \"The plan,\" \"The separate write path.\"",
   "Kit: examples/non-person-identity (Invoke-NpiLeastPrivilege.ps1; Invoke-NpiLeastPrivilegeAction.ps1; powershell/NpiLeastPrivilege; config/least-privilege.json; tests/fixtures/ch07). Fictional estate. Illustrative: tested against fixtures, not run against a live tenant.",
-  "Lab output: run November 3, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it; long commands are wrapped and output trimmed where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: run November 3, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it (step 1 re-captured December 1, 2026 with the lab tools' Invoke-FmwLabTest, same counts; commands and paths as the module page writes them now); long commands are wrapped and output trimmed where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

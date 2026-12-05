@@ -379,14 +379,14 @@ endModule(SL);
     "Judged the parallel run before and after the cutover",
     "Re-hashed the plan and ran the chapter's tests",
   ], 13);
-  const r = panel(s, "Next", 7.85, 1.45, 4.9, null, HEX.teal, HEX.tealTint, "NEXT", "Module 5: groups, roles and the perimeter", [
+  const r = panel(s, "Next", 7.85, 1.45, 4.9, null, HEX.teal, HEX.tealTint, "NEXT", "Module 5: NTLM and the SPNs", [
     "Or workbook Chapter 04, for Lab 2 and its checklist",
   ], 13);
   callout(s, "Keep", Math.max(l, r) + 0.3, 1.2, "FaFileShield", HEX.teal, "Evidence an ISSO keeps: ",
     "the reviewed scripts, plan.csv, the mapping and the manifest with each SHA-256; parallel.csv per snapshot with its manifest, kept with R05's SQL Server Audit files.");
   sources(s, "Sources: Module 4, \"Summary\"; workbook Chapter 04, \"Checklist.\"");
   notes(s,
-`To sum up. A reviewed mapping becomes Entra logins beside the Windows ones, as T-SQL that executes nothing until it's approved. The parallel run decides from evidence when a legacy login can be turned off, and nothing is dropped until thirty days' observation. You wrote a fictional instance's plan and judged its parallel run before and after the cutover. The I S S O keeps the reviewed scripts, the plan, the mapping and the manifest with each hash, and the parallel file for each snapshot, kept with the audit files. Before shipping, work through Chapter 4's checklist. Next, Module 5: groups, roles and the perimeter.`,
+`To sum up. A reviewed mapping becomes Entra logins beside the Windows ones, as T-SQL that executes nothing until it's approved. The parallel run decides from evidence when a legacy login can be turned off, and nothing is dropped until thirty days' observation. You wrote a fictional instance's plan and judged its parallel run before and after the cutover. The I S S O keeps the reviewed scripts, the plan, the mapping and the manifest with each hash, and the parallel file for each snapshot, kept with the audit files. Before shipping, work through Chapter 4's checklist. Next, Module 5: N T L M and the S P Ns.`,
   `${M} — Unit "Summary"; workbook Chapter 04, "Checklist."`);
 }
 endModule(SS);
