@@ -54,7 +54,7 @@ Who's involved? Developers and engineers extend the kit, and they need PowerShel
 
 ## Slide 14 — Lab 1: run the check on the fixtures
 
-Lab 1 runs on a laptop with PowerShell 7 and Pester; nothing signs in. First you run the new check against the failing fixture and see a failure with a count of two: two findings, one informational row, and one read logged from the fixture. Then you open a matching window that ends tomorrow, and the result becomes a warning. Move the date a day past the window, and it's a failure again. Finally you hand it a small export file, and the evidence shows the result came from the input, not from Graph.
+Lab 1 runs on a laptop with Windows PowerShell 5.1 or PowerShell 7, and Pester; nothing signs in. First you run the new check against the failing fixture and see a failure with a count of two: two findings, one informational row, and one read logged from the fixture. Then you open a matching window that ends tomorrow, and the result becomes a warning. Move the date a day past the window, and it's a failure again. Finally you hand it a small export file, and the evidence shows the result came from the input, not from Graph.
 
 ## Slide 15 — Lab 1: scope, default run, and a planted mistake
 

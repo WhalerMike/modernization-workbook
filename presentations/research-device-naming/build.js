@@ -133,7 +133,7 @@ This is research under review. Every fact comes from sources opened on October t
   label(s, "Illus", "ILLUSTRATIVE NAMES", 0.6, 1.45, 3.0, HEX.red, "left");
   subhead(s, "Job 1 head", "JOB 1 — THE NAME", 0.6, 1.78, 3.0, HEX.navy);
   node(s, "PC", 0.6, 2.1, 3.0, 1.55, HEX.navy, HEX.navyTint, "Domain-joined Windows PC",
-    "Computer name pc-0042 + primary DNS suffix corp.agency.gov (the AD domain's name)", 11.5);
+    "Computer name pc-0042 + primary DNS suffix corp.agency.example (the AD domain's name)", 11.5);
   subhead(s, "Job 2 head", "JOB 2 — THE DNS RECORD", 4.65, 1.78, 3.0, HEX.teal);
   node(s, "Zone", 4.65, 2.1, 3.0, 1.55, HEX.teal, HEX.tealTint, "AD-integrated DNS zone",
     "Stored in the directory on domain controllers; secure updates only, by default", 11.5);

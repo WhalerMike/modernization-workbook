@@ -515,17 +515,17 @@ Prevention is never complete, so watch for failure: hosts whose queries never re
     ["ACME dns-01", "TXT under _acme-challenge: the zone gates automated issuance"],
   ], { fontSize: 12 });
   panel(s, "Scenario", 6.85, 1.5, 5.9, 2.35, HEX.red, HEX.redTint, "CERTIFICATE SPLIT-BRAIN", null, [
-    "ocsp.pki.agency.gov lives only in AD DNS; no Route 53 rule for pki.agency.gov",
+    "ocsp.pki.agency.example lives only in AD DNS; no Route 53 rule for pki.agency.example",
     "Hard-fail clients break; soft-fail ones skip the check; the ticket goes to PKI",
   ], 12.5);
   table(s, "Scope", 3.95, [1.75, 2.45, 1.7], ["Layer", "Mechanism", "Split-brain exposure"], [
-    ["DNS namespace", "Per-region names, *.eastus.agency.gov", "High"],
+    ["DNS namespace", "Per-region names, *.eastus.agency.example", "High"],
     ["Certificate SANs", "One SAN per region", "Medium"],
     ["Name constraints", "Per-region issuing CA", "Low (test clients)"],
   ], { x: 6.85, fontSize: 12, firstColor: HEX.teal });
   T(s, "Wildcard", [
     { text: "RFC 9525: ", options: { bold: true, color: HEX.navy } },
-    { text: "a certificate wildcard is the whole leftmost label and matches one label; application.*.agency.gov is invalid. DNS wildcards can match many labels." },
+    { text: "a certificate wildcard is the whole leftmost label and matches one label; application.*.agency.example is invalid. DNS wildcards can match many labels." },
   ], { x: 0.6, y: 5.45, w: 6.05, h: 1.0, fontSize: 12.5 });
   sources(s, "Sources: Microsoft Learn — national-cloud endpoints, AADSTS900439, Office 365 GCC, access token claims; RFC 8555; RFC 8659; RFC 9525; RFC 5280 §4.2.1.10; NIST SP 800-207. Book 08, Ch 06 (Book 07, Ch 02 for CBA).");
   notes(s,
@@ -535,7 +535,7 @@ Moving from Kerberos to Entra ID tokens removes the KDC but adds names that must
 
 Certificate split-brain: a service's OCSP and CRL names exist only in AD DNS, and an EC2 caller has no Route 53 rule for them. A hard-fail client breaks the handshake; a soft-fail client skips the check. The agency resolver logs nothing, and the ticket goes to PKI. That's Decision 5.
 
-Geographic scoping: RFC 9525 allows a certificate wildcard only as the whole leftmost label, matching one label, so application dot star dot agency dot gov doesn't work. Use per-region names, per-region SANs, and name constraints, the only cryptographic layer; RFC 5280 says clients should, not must, process them, so test your relying parties.`,
+Geographic scoping: RFC 9525 allows a certificate wildcard only as the whole leftmost label, matching one label, so application dot star dot agency dot example doesn't work. Use per-region names, per-region SANs, and name constraints, the only cryptographic layer; RFC 5280 says clients should, not must, process them, so test your relying parties.`,
   "Book 08, Chapter 06 — DNS Identity, Certificates and DNSSEC, \"From Kerberos to tokens,\" \"The certificate split-brain problem,\" \"Geographic scoping.\"");
 }
 

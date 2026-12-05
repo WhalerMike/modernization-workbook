@@ -1004,7 +1004,7 @@ The sponsor and CIO charter the governance board in writing and name the steward
 
 Five things to start on Monday that need no new platform. Look for private copies of the delegation matrix or attribute map: scripts with hardcoded paths or a local checkout. Count human-only closures separately from probe-backed ones in every report. Compare each adapter identity's granted permissions with what its declaration says. Record findings that people find in the remediation-contract shape, so evidence looks the same however it was found. And open the gap closure register, naming the evidence each entry needs before anyone tries to close it.
 
-Governance that doesn't decay is governance whose gaps are written down, owned and evidenced. Chapters 01 through 12 and the two appendices carry the detail, every claim footnoted, and Appendix A maps every control. Thank you.`,
+Governance that doesn't decay is governance whose gaps are written down, owned and evidenced. Chapters 01 through 12 and the three appendices carry the detail, every claim footnoted, and Appendix A maps every control. Thank you.`,
   "Book 13, Chapters 03, 04, 06, 07, 09 and 12; Appendix A — Requirements Mapping.");
 }
 endModule("Module 4");

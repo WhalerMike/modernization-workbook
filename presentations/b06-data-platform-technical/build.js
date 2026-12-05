@@ -677,7 +677,7 @@ runbook(MODS[3], {
   badgeText: "Setup only", badgeColor: SETUP,
   lead: "Setup and orientation: it provisions nothing and changes no production state.",
   steps: [
-    ["Toolchain", "PowerShell 7+; a Python interpreter with only the standard library, for the integrity seal; the Spec scripts under tools/discovery/; modules FMPSqlServerMigration, FMPIdentityAssessment and FMPPlanGenerators. azcmagent and az run only behind an explicit opt-in."],
+    ["Toolchain", "PowerShell 7.1 or later; a Python interpreter with only the standard library, for the integrity seal; the Spec scripts under tools/discovery/; modules FMPSqlServerMigration, FMPIdentityAssessment and FMPPlanGenerators. azcmagent and az run only behind an explicit opt-in."],
     ["Evidence model", "Every function emits a provenance-sealed envelope: schema, artifact_type, data.records, provenance (module, version, UTC timestamp, content_hash). The seal omits the timestamp, so identical input gives an identical hash; a broken envelope is a DRIFT-PROVENANCE finding."],
     ["Safety model", "Read-only and derivation functions run directly. State changes plan by default (-Execute plus confirmation) or emit a reviewable script; the login and group generators have no -Server or -Execute. No embedded secrets; a GCC-Moderate tenant uses AzureCloud."],
     ["Offline snapshots", "Every function accepts captured JSON or CSV, so the whole chain can be run and tested without touching a live estate."],
@@ -691,7 +691,7 @@ runbook(MODS[3], {
   body:
 `Runbook R01 provisions nothing and changes no production state. It sets up what the other nine assume.
 
-Step one, the toolchain. PowerShell 7 or later is the runtime. The one external dependency is a Python interpreter with only the standard library, which the modules call to compute the canonical integrity seal. The discovery Spec scripts are plain PowerShell, and three modules are imported from the repository root: SQL Server migration, identity assessment and plan generators. Live Azure and Graph operations need the Arc agent's command-line tool and the Azure CLI, and run only behind an explicit opt-in switch.
+Step one, the toolchain. PowerShell 7.1 or later is the runtime the modules target. The one external dependency is a Python interpreter with only the standard library, which the modules call to compute the canonical integrity seal. The discovery Spec scripts are plain PowerShell, and three modules are imported from the repository root: SQL Server migration, identity assessment and plan generators. Live Azure and Graph operations need the Arc agent's command-line tool and the Azure CLI, and run only behind an explicit opt-in switch.
 
 Step two, the evidence model. Every derivation and validation function emits a provenance-sealed envelope: the schema and artifact type, the records and summary counts, and provenance with the module, version, a UTC timestamp and a content hash. The seal leaves out the timestamp, so identical inputs give an identical hash. Artifacts are reproducible, and a broken or unattributed envelope is a provenance-drift finding by definition. Write each step's envelope to a dated folder under version control; that's what makes Runbook R09's runs comparable.
 

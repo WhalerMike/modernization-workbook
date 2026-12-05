@@ -1,16 +1,16 @@
-# Data Platform and SQL Server Identity learning path — Module 6: NTLM and the SPNs — narration script (practice copy)
+# Data Platform and SQL Server Identity learning path — Module 5: NTLM and the SPNs — narration script (practice copy)
 
-## Slide 1 — Module 6: NTLM and the SPNs
+## Slide 1 — Module 5: NTLM and the SPNs
 
-Welcome to Module 6 of the Data Platform and SQL Server Identity learning path: NTLM and the SPNs. It goes with Runbook R oh six and Chapter 06 of the developer workbook, Building SQL Server Identity. You'll find every reason an instance's connections use NTLM or fail Kerberos, and write each S P N fix for review instead of running it. Take this module after Modules 5 and 2.
+Welcome to Module 5 of the Data Platform and SQL Server Identity learning path: NTLM and the SPNs. It goes with Runbook R oh six and Chapter 06 of the developer workbook, Building SQL Server Identity. You'll find every reason an instance's connections use NTLM or fail Kerberos, and write each S P N fix for review instead of running it. Take this module after Modules 4 and 2.
 
 ## Slide 2 — Why most NTLM is a missing or misplaced name
 
 Why does this matter? You can't remove NTLM you haven't found, and most of what you find is a missing or misplaced name. Windows Authentication tries Kerberos first. When the client can't get a ticket for the instance's S P N, it uses NTLM. And when the S P N sits on the wrong account, authentication fails outright. In this module you list, per instance, every reason its connections use NTLM or fail Kerberos, with the set S P N line that would fix each S P N problem, ready for a change window.
 
-## Slide 3 — What you'll be able to do in Module 6
+## Slide 3 — What you'll be able to do in Module 5
 
-Here's what you'll be able to do by the end of this module, which takes about fifty minutes with the lab. You'll name the patterns that make sequel server connections use NTLM, and the two S P N problems that fail instead of falling back. You'll explain why local connections are left out of the count. You'll run the kit's NTLM audit over fixtures on day 1 and day 30 and read its findings. And you'll read the fix file and say why nothing in it has run. Before you start, finish Module 5, and Module 2, whose audit snapshots this module reads. The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder.
+Here's what you'll be able to do by the end of this module, which takes about fifty minutes with the lab. You'll name the patterns that make sequel server connections use NTLM, and the two S P N problems that fail instead of falling back. You'll explain why local connections are left out of the count. You'll run the kit's NTLM audit over fixtures on day 1 and day 30 and read its findings. And you'll read the fix file and say why nothing in it has run. Before you start, finish Module 4, and Module 2, whose audit snapshots this module reads. The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder.
 
 ## Slide 4 — What Microsoft gives you: the SPN states
 
@@ -62,4 +62,4 @@ Check yourself with two questions. First: on SQL F C I oh four, the S P N is hel
 
 ## Slide 16 — Summary: find the NTLM, review the fixes
 
-To sum up. You found the missing, misplaced and duplicate S P Ns, the remote NTLM, the linked-server passthrough and the client off the domain in the fictional estate. And you saw that the S P N problems stay until someone runs the reviewed fixes. The fix file is hashed with the findings, so the lines a change board approves are the lines that run. The I S S O keeps the findings and the fix file with the manifest, the change record for each set S P N line that ran, and the auth scheme and K list record from a remote client after each fix. Before shipping, work through the Chapter 06 checklist. Next is Module 7, the application chain.
+To sum up. You found the missing, misplaced and duplicate S P Ns, the remote NTLM, the linked-server passthrough and the client off the domain in the fictional estate. And you saw that the S P N problems stay until someone runs the reviewed fixes. The fix file is hashed with the findings, so the lines a change board approves are the lines that run. The I S S O keeps the findings and the fix file with the manifest, the change record for each set S P N line that ran, and the auth scheme and K list record from a remote client after each fix. Before shipping, work through the Chapter 06 checklist. Next is Module 6, groups, roles and the perimeter.

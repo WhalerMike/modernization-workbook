@@ -185,7 +185,7 @@ endModule(SC);
   const c = code(s, "Lab", 0.6, 1.45, 12.15, [
     "# Step 1 makes Chapter 01's register and Chapter 02's ownership run; its last line:",
     "Plan SHA-256: 1e1799d7181bd1a3dc271c645fff8a60fc741ab1ebc219bb3011cc25953bad3e",
-    "# Step 2: Invoke-Pester -Path tests/NpiAgentId.Tests.ps1 -FullNameFilter '*Learn*' ...",
+    "# Step 2: Import-Module ../lab-tools/.../FmwLabTools.psd1; Invoke-FmwLabTest -Path tests/NpiAgentId.Tests.ps1 -FullNameFilter '*Learn*'",
     "PassedCount 12   FailedCount 0   NotRunCount 52",
     "# Step 3: Get-NpiAgentRequiredPermission for each task",
     "agent-id : AgentIdentity.Read.All, AgentIdentityBlueprint.Read.All, Application.Read.All, AuditLog.Read.All, ...",
@@ -198,7 +198,7 @@ endModule(SC);
   line(s, "Read", "agent-id holds ten read permissions, none ending in ReadWrite. Commands: the module page, steps 1 to 4.", c + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 9, \"Exercise: Lab 1,\" steps 1 to 4; Microsoft Learn's Agent ID samples, pinned; examples/non-person-identity (NpiAgentId).");
   notes(s,
-`Try it. Lab 1 runs in the non-person identity folder of the examples, in PowerShell 7. Its step one makes Chapter 1's register and Chapter 2's ownership run, so the chapter's steps are one ahead here. The ownership run's last line is its plan's hash. Step two sends Microsoft Learn's Agent I D samples to the fake: twelve pass, none fail, and forty-nine of the file's other tests aren't run. Step three lists what each task needs. The read task holds ten read permissions, and none ends in ReadWrite. The write task holds only the two policy permissions. Step four reads decision D N P six for each cloud. The worldwide and G C C clouds run in Agent I D mode, with agent identities generally available and agent Conditional Access in preview.`,
+`Try it. Lab 1 runs in the non-person identity folder of the examples, in PowerShell 7. Its step one makes Chapter 1's register and Chapter 2's ownership run, so the chapter's steps are one ahead here. The ownership run's last line is its plan's hash. Step two sends Microsoft Learn's Agent I D samples to the fake: twelve pass, none fail, and fifty-two of the file's other tests aren't run. Step three lists what each task needs. The read task holds ten read permissions, and none ends in ReadWrite. The write task holds only the two policy permissions. Step four reads decision D N P six for each cloud. The worldwide and G C C clouds run in Agent I D mode, with agent identities generally available and agent Conditional Access in preview.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 1 to 4.`);
 }
 
@@ -207,7 +207,7 @@ endModule(SC);
   const s = content(SL, "Try it: check eight AI identities, read the findings");
   tag(s, "How");
   const c = code(s, "Check", 0.6, 1.45, 12.15, [
-    "# Step 5: ./Invoke-NpiAgentId.ps1 -Cloud gcc -RegisterRun out/inventory -OwnershipRun out/ownership ...",
+    "# Step 5: ./Invoke-NpiAgentId.ps1 -Cloud gcc -RegisterRun \"$Run\\inventory\" -OwnershipRun \"$Run\\ownership\" ...",
     "D-NP6 (Proposed): AgentId mode in cloud 'gcc'; agent Conditional Access Preview (policy builder label); agent risk Preview",
     "AI identities: 8 checked (4 AgentIdentity, 3 AgentIdentityBlueprint, 1 ServicePrincipal); Chapter 02 sponsor fields",
     "  filled: 2 of 2",
@@ -253,8 +253,8 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Apply", 0.6, 1.45, 12.15, [
     "# Step 8: dry-run the agent CA plan with its approved hash",
-    "$ $sha = (Get-FileHash out/agent-id/agent-ca-plan.json -Algorithm SHA256).Hash.ToLower()",
-    "$ ./Invoke-NpiAgentCaAction.ps1 -Cloud gcc -PlanPath out/agent-id/agent-ca-plan.json -ApprovedSha256 $sha ...",
+    "$ $sha = (Get-FileHash \"$Run\\agent-id\\agent-ca-plan.json\" -Algorithm SHA256).Hash.ToLower()",
+    "$ ./Invoke-NpiAgentCaAction.ps1 -Cloud gcc -PlanPath \"$Run\\agent-id\\agent-ca-plan.json\" -ApprovedSha256 $sha ...",
     "DryRun: 1 WouldSend",
     "  WouldSend HighRisk POST https://graph.microsoft.com/beta/identity/conditionalAccess/policies",
     "# Step 9: the same with -Apply, then with -ApprovedSha256 ('0' * 64)",
@@ -264,10 +264,10 @@ endModule(SC);
     "The plan's SHA-256 is 383d5c83c3df7c1100e5b8afb4a346b7b6ac31173d48ffd91562147aa1546b80, not the approved",
     "  0000000000000000000000000000000000000000000000000000000000000000; refusing to run a plan nobody reviewed.",
   ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (TRIMMED: \"...\" MARKS CUTS; WRAPPED)", pt: 10.5 });
-  line(s, "Tests", "Step 10: Invoke-Pester -Path tests prints 511 passed, 0 failed. Then Remove-Item -Recurse -Force out.", c + 0.25, 0.45, 13.5);
+  line(s, "Tests", "Step 10: Invoke-Pester -Path tests prints 567 passed, 0 failed. Nothing to clean up: results stay in $Run.", c + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 9, \"Exercise: Lab 1,\" steps 8 to 10; examples/non-person-identity (Invoke-NpiAgentCaAction.ps1; tests).");
   notes(s,
-`Step eight dry-runs the agent Conditional Access plan with its approved hash. It would send exactly one request: a POST to the beta Conditional Access endpoint on the cloud's own Graph host, for the high-risk policy, because the other is already in place. Step nine runs the same command with the apply switch, against the fake. One write is sent, and the policy is created report-only, with a reminder to review its report-only results before any change of state. Then you pass a hash of zeros, one nobody approved, and the script refuses: the plan's hash isn't the approved one, and it won't run a plan nobody reviewed. Pasted line by line, your shell carries on. Step ten runs every test: five hundred eleven pass, none fail. Then delete the output folder.`,
+`Step eight dry-runs the agent Conditional Access plan with its approved hash. It would send exactly one request: a POST to the beta Conditional Access endpoint on the cloud's own Graph host, for the high-risk policy, because the other is already in place. Step nine runs the same command with the apply switch, against the fake. One write is sent, and the policy is created report-only, with a reminder to review its report-only results before any change of state. Then you pass a hash of zeros, one nobody approved, and the script refuses: the plan's hash isn't the approved one, and it won't run a plan nobody reviewed. Pasted line by line, your shell carries on. Step ten runs every test: five hundred sixty-seven pass, none fail. There's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 8 to 10; learning path verification log — "Found during the re-run."`);
 }
 
@@ -351,7 +351,7 @@ sourceSlide("Sources: Module 9 deck", [
   "Module page: docs/training/non-person-identity/09-ai-agent-identities.md (Non-Person Identity learning path, Module 9): Introduction and its requirement table, objectives, prerequisites, Units 1 and 2, Lab 1, Lab 2, knowledge check and summary. The learning path index: what you need for the labs.",
   "What the module links for the design and rules: Non-Person Identity: An Implementation Guide, \"AI agents,\" \"Orphans,\" \"Dangers\" and \"Evidence\"; workbook Chapter 09, \"What Microsoft Entra Agent ID is, and its stage,\" \"Decision D-NP6 as data,\" \"The program's rules the code holds,\" \"The checks,\" \"The agent Conditional Access plan and the separate write path.\"",
   "Kit: examples/non-person-identity (Invoke-NpiAgentId.ps1, Invoke-NpiAgentCaAction.ps1; powershell/NpiAgentId; config/agent-id-capabilities-ch09.json; tests/fixtures/ch09). Fictional tenant and agents; -Apply changes only a fake. Illustrative: tested against fixtures, not run against a live tenant.",
-  "Lab output: run November 3, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it; output trimmed and wrapped where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: run November 3, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it (step 2 re-captured December 3, 2026 with the lab tools' Invoke-FmwLabTest, same counts; commands and paths as the module page writes them now); output trimmed and wrapped where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

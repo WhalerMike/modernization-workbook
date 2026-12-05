@@ -30,7 +30,7 @@ Option C keeps the Grid authoritative for agency zones and lets each cloud's nat
 
 ## Slide 8 — The rules that prevent split-brain
 
-Whatever option you pick, four rules keep split-brain away. First, every zone has exactly one writable owner, never two, and everything else forwards to it or holds a read-only copy. Decide ownership before you turn sync on, because sync overwrites. Second, divide the namespace by owner. For example, corp dot agency dot gov lives on the Grid, and aws dot corp dot agency dot gov lives in Route 53. Third, DNSSEC keys stay on the Grid Master or its hardware security module, and validation belongs on agency resolvers. Fourth, address authority stays on the Grid, with clouds getting delegated blocks so overlaps get caught. With those rules in place, here's how to choose.
+Whatever option you pick, four rules keep split-brain away. First, every zone has exactly one writable owner, never two, and everything else forwards to it or holds a read-only copy. Decide ownership before you turn sync on, because sync overwrites. Second, divide the namespace by owner. For example, corp dot agency dot example lives on the Grid, and aws dot corp dot agency dot example lives in Route 53. Third, DNSSEC keys stay on the Grid Master or its hardware security module, and validation belongs on agency resolvers. Fourth, address authority stays on the Grid, with clouds getting delegated blocks so overlaps get caught. With those rules in place, here's how to choose.
 
 ## Slide 9 — Which option fits your agency? Design guidance
 

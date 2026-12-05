@@ -149,8 +149,8 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Lab", 0.6, 1.45, 12.15, [
     "# Lab 1, step 1, in examples/privileged-access",
-    "PS> Invoke-Pester -Path tests/AzurePim.Tests.ps1 -FullNameFilter \"*Microsoft's examples*\" -Output None -PassThru |",
-    "      Select-Object PassedCount, FailedCount, NotRunCount",
+    "PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1",
+    "PS> Invoke-FmwLabTest -Path tests/AzurePim.Tests.ps1 -FullNameFilter \"*Microsoft's examples*\"",
     "PassedCount FailedCount NotRunCount",
     "----------- ----------- -----------",
     "          6           0          32",
@@ -176,13 +176,13 @@ endModule(SC);
   const c = code(s, "Plan", 0.6, 1.45, 12.15, [
     "# Lab 1, step 3",
     "PS> ./Invoke-PaAzurePim.ps1 -Cloud gcc -FixturePath tests/fixtures/ch06/estate.json -DesiredPath tests/fixtures/ch06/desired.json `",
-    "      -CallerPrincipalId c3000000-0000-4000-8000-000000000003 -OutputPath out/ch06 -RunId lab",
+    "      -CallerPrincipalId c3000000-0000-4000-8000-000000000003 -OutputPath \"$Run\\ch06\" -RunId lab",
     "Read: 9 assignment and 2 eligibility schedules, 12 policies at 4 scopes",
     "Plan: 11 policy updates, 5 eligible assignments to add, 3 standing assignments to remove",
     "Findings: 7 Finding, 2 Warn, 1 Info",
     "Dry run: 19 requests written to plan.json, none sent. Review diff.txt, then rerun with -Apply.",
-    "Written to out/ch06 (manifest.json lists every request and file hash)",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026", pt: 10.5 });
+    "Written to C:\\FMWLabs\\results\\...\\lab1\\<run>\\ch06 (manifest.json lists every request and file hash)",
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (\"...\" MARKS A CUT)", pt: 10.5 });
   table(s, "Read", c + 0.25, [3.0, 9.15], ["Read it", "What the run printed"], [
     ["The read", "9 assignment and 2 eligibility schedules; 12 policies at 4 scopes"],
     ["The plan", "11 policy updates, 5 eligible assignments to add, 3 standing assignments to remove: 19 requests"],
@@ -208,7 +208,7 @@ endModule(SC);
     "- active User Access Administrator at mg/contoso-root (T0) for b2000000-...-000000000001 (standing; eligible replacement first)",
     "- active Owner at sub1 (T1) for a1000000-...-000000000001 (standing; eligible replacement first)",
     "- active Contributor at sub1/resourceGroups/rg-payroll (T1) for a1000000-...-000000000002 (standing; eligible replacement first)",
-    "PS> (Get-Content out/ch06/diff.txt | Where-Object { $_ -match '^~ ' }).Count",
+    "PS> (Get-Content \"$Run\\ch06\\diff.txt\" | Where-Object { $_ -match '^~ ' }).Count",
     "70",
   ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (SHORTENED: \"...\" AND THE SCOPE NAMES ABOVE)", pt: 10 });
   line(s, "Read", "Each (converted) line has its - active line: eligible replacement first. The 70 ~ lines are policy rule changes.", c + 0.25, 0.45, 13.5);
@@ -224,7 +224,8 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Find", 0.6, 1.45, 12.15, [
     "# Lab 1, step 4, continued",
-    "PS> Get-Content out/ch06/findings.json -Raw | ConvertFrom-Json | Where-Object Severity -ne 'Warn' | Format-Table Rule, Severity, Role, Scope",
+    "PS> Get-Content \"$Run\\ch06\\findings.json\" -Raw | ConvertFrom-Json | Where-Object Severity -ne 'Warn' |",
+    "      Format-Table Rule, Severity, Role, Scope | Out-String -Width 250",
     "Rule     Severity Role                      Scope",
     "----     -------- ----                      -----",
     "PA-AZ-01 Finding  User Access Administrator /providers/Microsoft.Management/managementGroups/contoso-root",
@@ -235,7 +236,7 @@ endModule(SC);
     "PA-AZ-01 Info     Contributor               /subscriptions/22222222-2222-4222-8222-222222222222",
     "PA-AZ-01 Finding  Contributor               /subscriptions/11111111-1111-4111-8111-111111111111/resourceGroups/rg-payroll",
     "PA-AZ-06 Finding  Owner                     /subscriptions/11111111-1111-4111-8111-111111111111",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026", pt: 10.5 });
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (COMMAND WRAPPED)", pt: 10.5 });
   const l = panel(s, "AZ5", 0.6, c + 0.25, 6.0, null, HEX.navy, HEX.navyTint, "PA-AZ-05", null, [
     "sp-pim-automation's own User Access Administrator: decide it last",
   ], 13);
@@ -255,21 +256,22 @@ endModule(SC);
   const c = code(s, "Apply", 0.6, 1.45, 12.15, [
     "# Lab 1, step 5: apply against the fake",
     "PS> ./Invoke-PaAzurePim.ps1 -Cloud gcc -FixturePath tests/fixtures/ch06/estate.json -DesiredPath tests/fixtures/ch06/desired.json `",
-    "      -CallerPrincipalId c3000000-0000-4000-8000-000000000003 -OutputPath out/ch06-apply -RunId lab -Apply",
+    "      -CallerPrincipalId c3000000-0000-4000-8000-000000000003 -OutputPath \"$Run\\ch06-apply\" -RunId lab -Apply",
     "Applied: 19 requests sent; left to change after a fresh read: 0",
     "# Step 6: see the code refuse",
     "PS> $read = New-PaAzClient -Cloud gcc -Task azure-pim-read -Invoke (New-PaAzFixtureInvoker -Path tests/fixtures/ch06/estate.json).Invoke",
-    "PS> Invoke-PaAzWrite -Client $read -CallId azpim-policy-update -Bind @{ scope = '/subscriptions/1111...1111'; name = 'f600...0004' } `",
-    "      -Body @{} -Apply",
-    "Exception: Undeclared call 'azpim-policy-update' for task 'azure-pim-read'; add it to config/calls-ch06.json with its role.",
-    "PS> ConvertTo-PaAzScope '/subscriptions/1111...1111/resourceGroups/rg-payroll/providers/Microsoft.Web/sites/payroll'",
-    "Exception: '/subscriptions/1111...1111/resourceGroups/rg-payroll/providers/Microsoft.Web/sites/payroll' isn't a management group,",
+    "PS> try { Invoke-PaAzWrite -Client $read -CallId azpim-policy-update -Bind @{ scope = '/subscriptions/1111...1111'; name = 'f600...0004' } `",
+    "      -Body @{} -Apply } catch { $_.Exception.Message }",
+    "Undeclared call 'azpim-policy-update' for task 'azure-pim-read'; add it to config/calls-ch06.json with its role.",
+    "PS> try { ConvertTo-PaAzScope '/subscriptions/1111...1111/resourceGroups/rg-payroll/providers/Microsoft.Web/sites/payroll' }",
+    "      catch { $_.Exception.Message }",
+    "'/subscriptions/1111...1111/resourceGroups/rg-payroll/providers/Microsoft.Web/sites/payroll' isn't a management group,",
     "  subscription or resource group scope",
   ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (READ, PLAN AND FINDINGS LINES LEFT OUT; IDS SHORTENED WITH \"...\")", pt: 10.5 });
-  line(s, "Tests", "Step 7: Invoke-Pester -Path tests prints Tests Passed: 330, Failed: 0. Then Remove-Item -Recurse -Force out.", c + 0.25, 0.45, 13);
+  line(s, "Tests", "Step 7: Invoke-Pester -Path tests prints Tests Passed: 330, Failed: 0. Nothing to clean up: results stay in $Run.", c + 0.25, 0.45, 13);
   sources(s, "Sources: Module 6, \"Exercise: Lab 1,\" steps 5 to 7; examples/privileged-access/powershell/PaAzurePim/PaAzurePim.psm1.");
   notes(s,
-`Step five applies against the fake, with the same run I D, so it sends exactly the nineteen requests the dry run wrote. It prints the same read, plan and findings, then: nineteen requests sent, and after a fresh read, zero left to change. Step six shows the code refusing. Build a client for the read task, and try to write a policy update with it. It throws: that call isn't declared for the read task; add it to the call list with its role. A read client can't write. Then ask the code to treat a web app as a scope. It refuses: a scope must be a management group, a subscription or a resource group. Step seven runs the tests, three hundred thirty pass, and you delete the output folder.`,
+`Step five applies against the fake, with the same run I D, so it sends exactly the nineteen requests the dry run wrote. It prints the same read, plan and findings, then: nineteen requests sent, and after a fresh read, zero left to change. Step six shows the code refusing. Build a client for the read task, and try to write a policy update with it. It throws: that call isn't declared for the read task; add it to the call list with its role. A read client can't write. Then ask the code to treat a web app as a scope. It refuses: a scope must be a management group, a subscription or a resource group. Step seven runs the tests, three hundred thirty pass, and there's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 5 to 7.`);
 }
 
@@ -355,7 +357,7 @@ sourceSlide("Sources: Module 6 deck", [
   "Module page: docs/training/privileged-access/06-pim-for-azure-resources.md (Privileged Access learning path, Module 6): Introduction, its lockout callout and requirement table, objectives, Units 1 and 2, Lab 1, Lab 2, knowledge check and summary.",
   "Original sources, as workbook Chapter 06 footnotes them: Microsoft Learn, \"API versions of Azure RBAC REST APIs\"; \"Configure Azure resource role settings in PIM\"; \"Assign Azure resource roles in PIM\"; \"Eligible and time-bound role assignments in Azure RBAC\"; \"Plan a PIM deployment\"; \"Best practices for Azure RBAC\"; Azure/azure-rest-api-specs (the examples); NIST SP 800-53 Rev. 5; FedRAMP, \"Key Security Indicators.\"",
   "Kit: examples/privileged-access (Invoke-PaAzurePim.ps1; powershell/PaAzurePim; config/calls-ch06.json; tests/AzurePim.Tests.ps1; tests/fixtures/ch06). Fictional identities. Illustrative: tested against fixtures and a fake, not run against a production tenant.",
-  "Lab output: run November 3, 2026 with PowerShell 7.6.9 and Pester 5.9.0 in a scratch copy of examples/, outside the repository; it matched data/kit-captures/pa/06-1.txt to 06-8.txt. Output is shortened where the slides say so. Verification: docs/training/privileged-access/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: run November 3, 2026 with PowerShell 7.6.9 and Pester 5.9.0 in a scratch copy of examples/, outside the repository; it matched data/kit-captures/pa/06-1.txt to 06-8.txt (step 1 re-captured December 3, 2026 with the lab tools' Invoke-FmwLabTest, same counts). Commands and paths are shown as the module page writes them now. Output is shortened where the slides say so. Verification: docs/training/privileged-access/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

@@ -35,7 +35,7 @@ const SS = "Check and summary";
   const s = title(SI, "Module 8: Evidence and drift for the ISSO", "Privileged Access learning path · Plan Phases 3 and 4 (A3.6, A4.3, Gate 4) · Chapter 08",
     ["State and events  ·  The audit findings  ·  Compare by fingerprint  ·  No names", "The package, the chain and the period  ·  Try it: Lab 1  ·  Lab 2  ·  Evidence"]);
   notes(s,
-`Welcome to Module 8 of the Privileged Access learning path: evidence and drift for the ISSO. It's the last module of the path. It serves the project plan's task A3.6 in Phase 3, A4.3 in Phase 4, and Gate 4, with Chapter 08 of the developer workbook. In it you run the privileged reads on a schedule, say what changed since the last run without putting anyone's name in the issue tracker, show every PIM activation in a window with its approval, and hand the ISSO a package and a period summary they can check with sha256sum alone. This lab uses two kits: the privileged-access folder in PowerShell, and the drift pipeline in a POSIX shell with Python. It's illustrative: tested against fixtures.`,
+`Welcome to Module 8 of the Privileged Access learning path: evidence and drift for the ISSO. It's the last module of the path. It serves the project plan's task A3.6 in Phase 3, A4.3 in Phase 4, and Gate 4, with Chapter 08 of the developer workbook. In it you run the privileged reads on a schedule, say what changed since the last run without putting anyone's name in the issue tracker, show every PIM activation in a window with its approval, and hand the ISSO a package and a period summary they can check with sha256sum alone. This lab uses two kits, in one PowerShell window: the privileged-access folder, and the drift pipeline beside it, with Python. It's illustrative: tested against fixtures.`,
   `${M} — Unit "Introduction"; learning path index.`);
 }
 
@@ -71,11 +71,11 @@ const SS = "Check and summary";
   ], [
     "Modules 1 and 2: the run repeats their two reads",
     "The first workbook's Chapter 09: skim it",
-    "Lab 1: PowerShell 7.1+ and Pester 5; Python 3.10+ with pytest and PyYAML; sha256sum",
+    "Lab 1: PowerShell 7.1+ and Pester 5; Python 3.10+ with pytest and PyYAML",
   ], 65);
   sources(s, "Sources: Module 8, \"Learning objectives,\" \"Prerequisites,\" \"Exercise: Lab 1\"; learning path index, \"What you need for the labs.\"");
   notes(s,
-`Here's what you'll be able to do by the end of this module, which takes about sixty-five minutes with the lab. You'll explain why the run reads both the tenant's state and the PIM audit events, and why the audit windows must leave no gap. You'll read the audit findings, audit rules oh one to oh four. You'll explain how the comparison works, by fingerprint, and what counts as an incident. You'll explain why issue drafts carry no names. And you'll package, chain and verify runs, and assemble a period for the Gate 4 review. Before you start, finish Modules 1 and 2: the run repeats their two reads unchanged. And skim Chapter 09 of the first developer workbook, which the comparison and the package build on. Lab 1 needs PowerShell 7.1 or later with Pester 5, and for the POSIX steps, Python 3.10 or later with pytest and PyYAML, and sha256sum.`,
+`Here's what you'll be able to do by the end of this module, which takes about sixty-five minutes with the lab. You'll explain why the run reads both the tenant's state and the PIM audit events, and why the audit windows must leave no gap. You'll read the audit findings, audit rules oh one to oh four. You'll explain how the comparison works, by fingerprint, and what counts as an incident. You'll explain why issue drafts carry no names. And you'll package, chain and verify runs, and assemble a period for the Gate 4 review. Before you start, finish Modules 1 and 2: the run repeats their two reads unchanged. And skim Chapter 09 of the first developer workbook, which the comparison and the package build on. Lab 1 needs PowerShell 7.1 or later with Pester 5, and for the Python steps, Python 3.10 or later with pytest and PyYAML.`,
   `${M} — Unit "Learning objectives," "Prerequisites"; "Exercise: Lab 1."`);
 }
 endModule(SI);
@@ -171,8 +171,8 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Lab", 0.6, 1.45, 12.15, [
     "# Lab 1, step 1, in examples/privileged-access",
-    "PS> Invoke-Pester -Path tests/EvidenceDrift.Tests.ps1 -FullNameFilter '*as published*' -Output None -PassThru |",
-    "      Select-Object PassedCount, FailedCount, NotRunCount",
+    "PS> Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1",
+    "PS> Invoke-FmwLabTest -Path tests/EvidenceDrift.Tests.ps1 -FullNameFilter '*as published*'",
     "PassedCount FailedCount NotRunCount",
     "----------- ----------- -----------",
     "          8           0          24",
@@ -196,7 +196,7 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Run", 0.6, 1.45, 12.15, [
     "# Lab 1, step 3",
-    "PS> $lab = @{ Cloud = 'gcc'; TenantId = '11111111-1111-4111-8111-111111111111'; OutputPath = 'out/runs'",
+    "PS> $lab = @{ Cloud = 'gcc'; TenantId = '11111111-1111-4111-8111-111111111111'; OutputPath = \"$Run\\runs\"",
     "        AuditFixturePath = 'tests/fixtures/ch08/audit.json'; EmergencyConfigPath = 'tests/fixtures/inputs/emergency-access.json'",
     "        ValidationsPath = 'tests/fixtures/inputs/emergency-validations.csv'; ExceptionsPath = 'tests/fixtures/inputs/exceptions.csv'",
     "        AzureScope = '/subscriptions/1111...1111', '/providers/Microsoft.Management/managementGroups/contoso-root', '/subscriptions/2222...2222'",
@@ -204,16 +204,16 @@ endModule(SC);
     "PS> ./Invoke-PaEvidenceRun.ps1 @lab -FixturePath tests/fixtures/tenant.json -AsOf 2026-10-29T06:00:00Z",
     "Run 2026-10-29T0600Z-fixture (Fixture, gcc): inventory OK, emergency-access OK, pim-audit OK",
     "Audit window 2026-10-28T06:00:00Z to 2026-10-29T06:00:00Z",
-    "Written to out/runs/2026-10-29T0600Z-fixture (run.json lists each task's manifest hash)",
+    "Written to C:\\FMWLabs\\results\\...\\<run>\\runs\\2026-10-29T0600Z-fixture (run.json lists each task's manifest hash)",
     "PS> ./Invoke-PaEvidenceRun.ps1 @lab -FixturePath tests/fixtures/ch08/tenant-day2.json -AsOf 2026-10-30T06:00:00Z",
     "Run 2026-10-30T0600Z-fixture (Fixture, gcc): inventory OK, emergency-access OK, pim-audit OK",
     "Audit window 2026-10-29T06:00:00Z to 2026-10-30T06:00:00Z",
-    "Written to out/runs/2026-10-30T0600Z-fixture (run.json lists each task's manifest hash)",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (TWO SUBSCRIPTION IDS SHORTENED WITH \"...\")", pt: 10.5 });
-  line(s, "Read", "The second window starts where the first ended. The Written to line may print the folder's full path on your machine.", c + 0.25, 0.45, 13);
-  sources(s, "Sources: Module 8, \"Exercise: Lab 1,\" step 3; the path's verification log (the full path); examples/privileged-access: Invoke-PaEvidenceRun.ps1.");
+    "Written to C:\\FMWLabs\\results\\...\\<run>\\runs\\2026-10-30T0600Z-fixture (run.json lists each task's manifest hash)",
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (SUBSCRIPTION IDS AND PATHS SHORTENED WITH \"...\")", pt: 10.5 });
+  line(s, "Read", "The second window starts where the first ended. Each run's folder is under $Run; the slide shortens the path.", c + 0.25, 0.45, 13);
+  sources(s, "Sources: Module 8, \"Exercise: Lab 1,\" step 3; examples/privileged-access: Invoke-PaEvidenceRun.ps1.");
   notes(s,
-`Step three runs two days against the fictional tenant. First, one variable holds the run's settings: the cloud, the tenant I D, the output folder, the audit fixture, the emergency access files, the exceptions, the Azure scopes, and the control-plane subscription. Then run day one, as of six in the morning on the twenty-ninth of October. The inventory, the emergency check and the PIM audit read all report OK, and the audit window is the twenty-four hours before. Then day two, against the second day's tenant, as of the thirtieth. Notice the second window starts exactly where the first ended: no gap. Each run's folder has a run file that lists each task's manifest hash. On your machine, the Written to line may print the folder's full path; the path's verification log records that.`,
+`Step three runs two days against the fictional tenant. First, one variable holds the run's settings: the cloud, the tenant I D, the output folder, the audit fixture, the emergency access files, the exceptions, the Azure scopes, and the control-plane subscription. Then run day one, as of six in the morning on the twenty-ninth of October. The inventory, the emergency check and the PIM audit read all report OK, and the audit window is the twenty-four hours before. Then day two, against the second day's tenant, as of the thirtieth. Notice the second window starts exactly where the first ended: no gap. Each run's folder has a run file that lists each task's manifest hash. The Written to lines print each run folder's full path, under the lab's dated results folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," step 3; the learning path's verification log, "Found during the re-run."`);
 }
 
@@ -223,23 +223,22 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Aud", 0.6, 1.45, 12.15, [
     "# Lab 1, step 4 (PowerShell)",
-    "PS> Get-Content out/runs/2026-10-30T0600Z-fixture/pim-audit/findings.json -Raw | ConvertFrom-Json | Format-Table Rule, Severity, Tier, ObjectId",
+    "PS> Get-Content \"$Run\\runs\\2026-10-30T0600Z-fixture\\pim-audit\\findings.json\" -Raw | ConvertFrom-Json | Format-Table Rule, Severity, Tier, ObjectId",
     "PA-AUD-01 Finding  T0   a0000000-0000-4000-8000-000000000020",
     "PA-AUD-02 Finding  T0   a0000000-0000-4000-8000-000000000013",
     "PA-AUD-04 Finding  T0   62e90394-69f5-4237-9190-012177145e10",
-    "# Step 5 (a POSIX shell): record a baseline and package it",
-    "$ cd ../drift-pipeline",
-    "$ DAY1=tests/fixtures/pa-runs/2026-10-29T0600Z-fixture",
-    "$ DAY2=tests/fixtures/pa-runs/2026-10-30T0600Z-fixture",
-    "$ python python/pa_evidence.py compare --current $DAY1 --out out/day1",
+    "# Step 5, in the same window: record a baseline and package it",
+    "PS> Set-Location C:\\FMWLabs\\privileged-access-code\\drift-pipeline",
+    "PS> $DAY1 = 'tests/fixtures/pa-runs/2026-10-29T0600Z-fixture'; $DAY2 = 'tests/fixtures/pa-runs/2026-10-30T0600Z-fixture'",
+    "PS> python python/pa_evidence.py compare --current $DAY1 --out \"$Run\\day1\"",
     "{\"baseline\": true, \"counts\": {... \"incidents\": 0, \"new\": 26, \"resolved\": 0, \"unchanged\": 0, \"unverified\": 0}, \"drift\": true}",
-    "$ python python/pa_evidence.py package --run $DAY1 --diff out/day1/pa-drift-report.json --out out/evidence",
+    "PS> python python/pa_evidence.py package --run $DAY1 --diff \"$Run\\day1\\pa-drift-report.json\" --out \"$Run\\evidence\"",
     "{\"evidence_manifest_sha256\": \"208f4d6f3a6f7cbe0edb9e5a194034b492b1369509ab4ffd875abccbb4809251\", \"package\": \"2026-10-29T0600Z-fixture\"}",
   ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 9, 2026 (TABLE HEADER LEFT OUT; \"...\" MARKS CUT COUNTS)", pt: 10.5 });
   line(s, "Read", "The compare exits 2: a baseline with 26 new findings. The runs are the repository's copies of step 3's; a Pester test checks them.", c + 0.25, 0.75, 13);
   sources(s, "Sources: Module 8, \"Exercise: Lab 1,\" steps 4 and 5; examples/drift-pipeline: python/pa_evidence.py, tests/fixtures/pa-runs (fictional).");
   notes(s,
-`Step four reads the second day's audit findings. Three, all Tier 0. Audit oh one: a Privileged Role Administrator assigned outside PIM. Audit oh two: a Global Administrator activation with no approval. And audit oh four: a Global Administrator role setting change. Open the events file and you'll see object I D's, no names. Step five moves to a POSIX shell, in the drift pipeline folder. Two variables name the two days' runs: the repository's copies of the ones you made in step three, and a Pester test checks them against a fresh run. Compare day one with nothing before it: it's a baseline, with twenty-six new findings, and the compare exits with two. Then package day one. The package prints its evidence manifest hash, starting e one oh d eight five four three.`,
+`Step four reads the second day's audit findings. Three, all Tier 0. Audit oh one: a Privileged Role Administrator assigned outside PIM. Audit oh two: a Global Administrator activation with no approval. And audit oh four: a Global Administrator role setting change. Open the events file and you'll see object I D's, no names. Step five stays in the same PowerShell window and moves to the drift pipeline folder beside privileged access. Two variables name the two days' runs: the repository's copies of the ones you made in step three, and a Pester test checks them against a fresh run. Compare day one with nothing before it: it's a baseline, with twenty-six new findings, and the compare exits with two. Then package day one. The package prints its evidence manifest hash, starting two oh eight f four d six f.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 4 and 5.`);
 }
 
@@ -249,9 +248,9 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Cmp", 0.6, 1.45, 12.15, [
     "# Lab 1, step 6",
-    "$ python python/pa_evidence.py compare --previous $DAY1 --current $DAY2 --out out/day2",
+    "PS> python python/pa_evidence.py compare --previous $DAY1 --current $DAY2 --out \"$Run\\day2\"",
     "{\"baseline\": false, \"counts\": {\"assignments_added\": 1, ... \"audit\": 3, ... \"incidents\": 6, \"new\": 2, \"resolved\": 6, \"unchanged\": 20, ...}}",
-    "$ cat out/day2/pa-drift-summary.md        (the incident table, from the summary)",
+    "PS> Get-Content \"$Run\\day2\\pa-drift-summary.md\"        (the incident table, from the summary)",
     "| Incident           | Rule or role                  | Tier | Object ID                            | Fingerprint      |",
     "| assignment added   | Privileged Role Administrator | T0   | a0000000-0000-4000-8000-000000000020 | 4323bc029b188d13 |",
     "| assignment removed | Global Administrator          | T0   | a0000000-0000-4000-8000-000000000005 | 5928390622b60afd |",
@@ -274,22 +273,22 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Pkg", 0.6, 1.45, 12.15, [
     "# Lab 1, step 7: draft the findings",
-    "$ python python/pa_evidence.py issues --diff out/day2/pa-drift-report.json --out out/day2/issues.json",
+    "PS> python python/pa_evidence.py issues --diff \"$Run\\day2\\pa-drift-report.json\" --out \"$Run\\day2\\issues.json\"",
     "{\"close\": 9, \"comment\": 0, \"open\": 7}",
-    "$ grep -c contoso out/day2/issues.json",
+    "PS> (Select-String -Path \"$Run\\day2\\issues.json\" -Pattern contoso).Count",
     "0",
     "# Step 8: package and verify the second day, chained to the first",
-    "$ python python/pa_evidence.py package --run $DAY2 --diff out/day2/pa-drift-report.json \\",
-    "    --previous-manifest out/evidence/2026-10-29T0600Z-fixture/EVIDENCE-MANIFEST.json --out out/evidence",
+    "PS> python python/pa_evidence.py package --run $DAY2 --diff \"$Run\\day2\\pa-drift-report.json\" `",
+    "      --previous-manifest \"$Run\\evidence\\2026-10-29T0600Z-fixture\\EVIDENCE-MANIFEST.json\" --out \"$Run\\evidence\"",
     "{\"evidence_manifest_sha256\": \"cc2428c804bd7096c0b6befbbbc128a6af5fbdc64929a185b9bce8d876342794\", \"package\": \"2026-10-30T0600Z-fixture\"}",
-    "$ python python/pa_evidence.py verify out/evidence/2026-10-30T0600Z-fixture",
+    "PS> python python/pa_evidence.py verify \"$Run\\evidence\\2026-10-30T0600Z-fixture\"",
     "{\"evidence_manifest_sha256\": \"cc2428c8...6342794\", \"files\": 15, \"run_id\": \"2026-10-30T0600Z-fixture\"}",
-    "$ (cd out/evidence/2026-10-30T0600Z-fixture && sha256sum -c --quiet SHA256SUMS)",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 9, 2026 (ONE HASH SHORTENED WITH \"...\")", pt: 10.5 });
-  line(s, "Read", "grep prints 0 (and exits 1): no user principal name reaches the drafts. sha256sum prints nothing and exits 0.", c + 0.25, 0.45, 13.5);
+    "PS> Get-Content \"$Run\\evidence\\2026-10-30T0600Z-fixture\\SHA256SUMS\" | Where-Object { ... (Get-FileHash ...).Hash -ne $hash }",
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 9, 2026 (ONE HASH AND THE LAST COMMAND SHORTENED WITH \"...\")", pt: 10.5 });
+  line(s, "Read", "The count is 0: no user principal name reaches the drafts. The SHA256SUMS check prints nothing: every file matches.", c + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 8, \"Exercise: Lab 1,\" steps 7 and 8; examples/drift-pipeline/python/pa_evidence.py.");
   notes(s,
-`Step seven drafts the findings for the issue tracker: seven to open, nine to close, none to comment on. Then search the drafts for the fictional domain, contoso. Zero matches, and grep exits with one: no user principal name reaches the drafts. Step eight packages the second day, chained to the first: you pass day one's evidence manifest as the previous manifest. The new package's hash starts c c two four two eight c eight. Verify it: fifteen files, and the same hash. Then check it the way a reviewer would, with sha256sum alone, checking the sums file. It prints nothing and exits with zero. In the evidence manifest, the previous package's hash is day one's: that's the chain.`,
+`Step seven drafts the findings for the issue tracker: seven to open, nine to close, none to comment on. Then count the matches for the fictional domain, contoso, in the drafts: zero. No user principal name reaches the drafts. Step eight packages the second day, chained to the first: you pass day one's evidence manifest as the previous manifest. The new package's hash starts c c two four two eight c eight. Verify it: fifteen files, and the same hash. Then check every file against the sums file, as sha256sum does, with PowerShell's file hash. It prints nothing: every file matches. In the evidence manifest, the previous package's hash is day one's: that's the chain.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 7 and 8.`);
 }
 
@@ -299,9 +298,9 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Per", 0.6, 1.45, 12.15, [
     "# Lab 1, step 9",
-    "$ python python/pa_evidence.py period --evidence out/evidence --since 2026-10-28T06:00:00Z --until 2026-10-30T06:00:00Z --out out/periods",
+    "PS> python python/pa_evidence.py period --evidence \"$Run\\evidence\" --since 2026-10-28T06:00:00Z --until 2026-10-30T06:00:00Z --out \"$Run\\periods\"",
     "{\"chain_breaks\": 0, \"complete\": false, \"coverage_gaps\": 0, \"incidents\": 6, \"packages\": 2, \"period\": \"period-2026-10-28_2026-10-30\"}",
-    "$ cat out/periods/period-2026-10-28_2026-10-30/period-summary.md        (the Gate 4 table, from the summary)",
+    "PS> Get-Content \"$Run\\periods\\period-2026-10-28_2026-10-30\\period-summary.md\"        (the Gate 4 table, from the summary)",
     "Activations 3 (T0 2, T1 1, T2 0); requests 4, approved 2, denied 1; T0 or T1 activations without approval 1; ...",
     "| Gate 4 criterion                                 | Status                                                      |",
     "| Residual standing privilege named, rationale, AO | not met: standing privilege outside the exceptions list     |",
@@ -326,23 +325,22 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Brk", 0.6, 1.45, 12.15, [
     "# Lab 1, step 10",
-    "$ echo edited >> out/evidence/2026-10-30T0600Z-fixture/drift/pa-drift-summary.md",
-    "$ python python/pa_evidence.py verify out/evidence/2026-10-30T0600Z-fixture",
-    "error: out/evidence/2026-10-30T0600Z-fixture: drift/pa-drift-summary.md doesn't match its SHA-256",
-    "$ python python/pa_evidence.py compare --previous $DAY2 --current $DAY1 --out out/swap",
+    "PS> Add-Content -Path \"$Run\\evidence\\2026-10-30T0600Z-fixture\\drift\\pa-drift-summary.md\" -Value edited",
+    "PS> python python/pa_evidence.py verify \"$Run\\evidence\\2026-10-30T0600Z-fixture\"",
+    "error: C:\\FMWLabs\\results\\...\\<run>\\evidence\\2026-10-30T0600Z-fixture: drift/pa-drift-summary.md doesn't match its SHA-256",
+    "PS> python python/pa_evidence.py compare --previous $DAY2 --current $DAY1 --out \"$Run\\swap\"",
     "error: the current run (2026-10-29T06:00:00Z) isn't later than the previous one (2026-10-30T06:00:00Z)",
-    "$ python python/workflow_lint.py workflow/pa-evidence.yml",
-    "workflow/pa-evidence.yml: 0 finding(s), 0 warning(s)",
-    "# Step 11: PowerShell, in examples/privileged-access",
+    "PS> python python/workflow_lint.py workflow/pa-evidence.yml",
+    "workflow\\pa-evidence.yml: 0 finding(s), 0 warning(s)",
+    "# Step 11: back in privileged-access, then in drift-pipeline",
     "PS> Invoke-Pester -Path tests/EvidenceDrift.Tests.ps1      Tests Passed: 32",
     "PS> Invoke-Pester -Path tests                              Tests Passed: 330",
-    "# Then the POSIX shell, in examples/drift-pipeline",
-    "$ python -m pytest tests -q                                139 passed",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (EACH TEST RUN'S COUNT SHOWN BESIDE IT)", pt: 10.5 });
-  line(s, "Read", "Each refusal exits 1. Then delete out in both folders: the out folders hold the fixture's privileged holders.", c + 0.25, 0.45, 13.5);
-  sources(s, "Sources: Module 8, \"Exercise: Lab 1,\" steps 10 and 11; the path's verification log (pytest needs the whole repository); examples/drift-pipeline.");
+    "PS> python -m pytest tests -q -p no:cacheprovider --ignore tests/test_hr_evidence.py      133 passed",
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, AS THE MODULE PAGE SHOWS IT (EACH TEST RUN'S COUNT SHOWN BESIDE IT)", pt: 10.5 });
+  line(s, "Read", "Each refusal exits 1. Nothing to clean up: the kit's folders are as you unzipped them; results stay in $Run.", c + 0.25, 0.45, 13.5);
+  sources(s, "Sources: Module 8, \"Exercise: Lab 1,\" steps 10 and 11; examples/drift-pipeline.");
   notes(s,
-`Step ten breaks it on purpose. Append a word to the drift summary inside day two's package, and verify it: the file doesn't match its hash, an error. Compare the days the wrong way round: refused, because the current run isn't later than the previous one. Each refusal exits with one. And the sample workflow that would run all this on a schedule lints clean. Step eleven runs the tests in both shells. In PowerShell, the evidence tests, thirty-two pass, then the whole suite, three hundred thirty. In the POSIX shell, pytest in the drift pipeline: a hundred thirty-nine pass. The path's verification log notes that this suite needs the whole repository, not just the drift pipeline folder. Then delete the output folder in both places, because they hold the fixture's privileged holders.`,
+`Step ten breaks it on purpose. Append a word to the drift summary inside day two's package, and verify it: the file doesn't match its hash, an error. Compare the days the wrong way round: refused, because the current run isn't later than the previous one. Each refusal exits with one. And the sample workflow that would run all this on a schedule lints clean. Step eleven runs the tests. Back in the privileged access folder, the evidence tests, thirty-two pass, then the whole suite, three hundred thirty. Then pytest in the drift pipeline folder, leaving out the H R evidence test, which needs a kit that isn't in this zip: a hundred thirty-three pass. There's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 10 and 11; the learning path's verification log.`);
 }
 
@@ -430,7 +428,7 @@ sourceSlide("Sources: Module 8 deck", [
   "Module page: docs/training/privileged-access/08-evidence-and-drift.md (Privileged Access learning path, Module 8): Introduction, its callout and requirement table, objectives, Units 1 and 2, Lab 1, Lab 2, knowledge check and summary. The learning path index.",
   "Original sources, as workbook Chapter 08 footnotes them: Microsoft Learn, \"Microsoft Entra data retention\"; \"View audit history for Microsoft Entra roles in PIM\"; \"Microsoft Entra security operations for PIM\"; \"List directoryAudits\"; NIST SP 800-53 Rev. 5; CISA BOD 25-01 and the ScubaGear Entra ID baseline; FedRAMP, \"Key Security Indicators.\"",
   "Kit: examples/privileged-access (Invoke-PaEvidenceRun.ps1; powershell/PaEvidence; config/calls-ch08.json; tests/EvidenceDrift.Tests.ps1; tests/fixtures/ch08) and examples/drift-pipeline (python/pa_evidence.py; python/workflow_lint.py; workflow/pa-evidence.yml; tests/fixtures/pa-runs). Fictional identities. Illustrative: tested against fixtures.",
-  "Lab output: run November 3, 2026 with PowerShell 7.6.9, Pester 5.9.0, Python 3.14.3 and Git Bash in a scratch copy of examples/, outside the repository; it matched data/kit-captures/pa/08-1.txt to 08-14.txt. Output is trimmed or shortened where the slides say so. Verification: docs/training/privileged-access/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: run November 3, 2026 with PowerShell 7.6.9, Pester 5.9.0, Python 3.14.3 and Git Bash in a scratch copy of examples/, outside the repository; it matched data/kit-captures/pa/08-1.txt to 08-14.txt (step 1 re-captured December 3, 2026 with the lab tools' Invoke-FmwLabTest, same counts). Commands, paths and the step 8, 10 and 11 output are shown as the module page writes them now: every step in one PowerShell window, results under $Run, pytest 133 passed without test_hr_evidence.py. Output is trimmed or shortened where the slides say so. Verification: docs/training/privileged-access/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

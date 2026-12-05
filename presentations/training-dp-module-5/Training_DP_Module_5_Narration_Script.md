@@ -1,14 +1,14 @@
-# Data Platform and SQL Server Identity learning path — Module 5: Groups, roles and the perimeter — narration script (practice copy)
+# Data Platform and SQL Server Identity learning path — Module 6: Groups, roles and the perimeter — narration script (practice copy)
 
-## Slide 1 — Module 5: Groups, roles and the perimeter
+## Slide 1 — Module 6: Groups, roles and the perimeter
 
-Welcome to Module 5 of the Data Platform and SQL Server Identity learning path: groups, roles and the perimeter. You sort every Active Directory group that reaches Sequel Server into its Entra replacement, and keep privileged roles off rule-based groups. The module follows runbook R seven, and Chapter 5 of the developer workbook, Building SQL Server Identity. Take it after Module 4.
+Welcome to Module 6 of the Data Platform and SQL Server Identity learning path: groups, roles and the perimeter. You sort every Active Directory group that reaches Sequel Server into its Entra replacement, and keep privileged roles off rule-based groups. The module follows runbook R seven, and Chapter 5 of the developer workbook, Building SQL Server Identity. Take it after Module 4.
 
 ## Slide 2 — Why the groups change keepers, not purpose
 
 Why does this matter? Group-based access survives the move to Entra I D. What changes is who keeps each group current, and what stands in front of it. A group kept by hand from the org chart becomes a rule. A group of named administrators becomes an assigned group under pim. And a distribution list never becomes a login. In this module you take every Active Directory group that reaches Sequel Server, and say which Entra group replaces it.
 
-## Slide 3 — What you'll be able to do in Module 5
+## Slide 3 — What you'll be able to do in Module 6
 
 Here's what you'll be able to do by the end of this module, which takes about forty-five minutes with the lab. You'll name the four Active Directory group patterns in the data platform book, Data Platform: SQL Server Identity, and the Entra replacement for each. You'll explain why a dynamic rule reads an H R maintained code, and excludes disabled accounts and guests. You'll run the kit's group map over fixtures, and read its flags for nesting and for a privileged role on a dynamic group. And you'll say which check enforces one group, one role, and why the map doesn't. Before you start, finish Module 4: its login plan is where the one-group-one-role warning comes from. Lab 1 needs no tenant.
 
@@ -54,4 +54,4 @@ Check yourself with two questions. First: Contoso H R analysts contains Contoso 
 
 ## Slide 14 — Summary: rules for the org chart, PIM for privilege
 
-To sum up. You sorted the fictional estate's groups into dynamic, assigned, mail-only and split targets, and saw the map refuse to put a privileged role on a rule. Group logins, pim and Conditional Access now decide who reaches Sequel Server, in place of hand-kept Active Directory groups. Before shipping, work through Chapter 5's checklist. Next, Module 6: N T L M and the S P Ns.
+To sum up. You sorted the fictional estate's groups into dynamic, assigned, mail-only and split targets, and saw the map refuse to put a privileged role on a rule. Group logins, pim and Conditional Access now decide who reaches Sequel Server, in place of hand-kept Active Directory groups. Before shipping, work through Chapter 5's checklist. Next, Module 7: the application chain.

@@ -190,10 +190,11 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Lab", 0.6, 1.45, 12.15, [
     "# Lab 1, steps 1 to 3, in examples/non-person-identity",
-    "$ ./Invoke-NpiInventory.ps1 -Cloud gcc -FixturePath tests/fixtures/estate.json -OutputPath out/inventory | Out-Null",
-    "$ ./Invoke-NpiOwnership.ps1 -Cloud gcc -RegisterRun out/inventory ... -OutputPath out/ownership | Out-Null",
-    "$ ./Invoke-NpiMatrix.ps1 -Cloud gcc -RegisterRun out/inventory -OwnershipRun out/ownership ... -OutputPath out/matrix | Out-Null",
-    "$ Invoke-Pester -Path tests/KerberosIslandSamples.Tests.ps1 -Output None -PassThru | Select-Object PassedCount, ...",
+    "$ ./Invoke-NpiInventory.ps1 -Cloud gcc -FixturePath tests/fixtures/estate.json -OutputPath \"$Run\\inventory\" | Out-Null",
+    "$ ./Invoke-NpiOwnership.ps1 -Cloud gcc -RegisterRun \"$Run\\inventory\" ... -OutputPath \"$Run\\ownership\" | Out-Null",
+    "$ ./Invoke-NpiMatrix.ps1 -Cloud gcc -RegisterRun \"$Run\\inventory\" -OwnershipRun \"$Run\\ownership\" ... -OutputPath \"$Run\\matrix\" | Out-Null",
+    "$ Import-Module ../lab-tools/powershell/FmwLabTools/FmwLabTools.psd1",
+    "$ Invoke-FmwLabTest -Path tests/KerberosIslandSamples.Tests.ps1",
     "PassedCount FailedCount NotRunCount",
     "         17           0           0",
     "$ Import-Module ./powershell/NpiKerberosIsland/NpiKerberosIsland.psm1",
@@ -282,8 +283,8 @@ endModule(SC);
   tag(s, "How");
   const c = code(s, "Apply", 0.6, 1.45, 12.15, [
     "# Step 8: dry-run with the approved hash, as the pipeline",
-    "$ $sha = (Get-FileHash out/kerberos/kerberos-plan.json -Algorithm SHA256).Hash.ToLower()",
-    "$ ./Invoke-NpiKerberosIslandAction.ps1 -PlanPath out/kerberos/kerberos-plan.json -ApprovedSha256 $sha -RunAs Pipeline ...",
+    "$ $sha = (Get-FileHash \"$Run\\kerberos\\kerberos-plan.json\" -Algorithm SHA256).Hash.ToLower()",
+    "$ ./Invoke-NpiKerberosIslandAction.ps1 -PlanPath \"$Run\\kerberos\\kerberos-plan.json\" -ApprovedSha256 $sha -RunAs Pipeline ...",
     "DryRun as Pipeline: 1 Refused, 4 WouldSend",
     "  WouldSend  pipeline SetRetrievers         gmsa-ops$       Set-ADServiceAccount   (and three more: ...)",
     "  Refused    person   CompleteDmsaMigration svc-hrsync      Complete-ADServiceAccountMigration",
@@ -294,10 +295,10 @@ endModule(SC);
     "The plan's SHA-256 is a15bb0f11eb277056bb076fdbe5ee8c27e11dde42c872a954d9b63293d81f071, not the approved",
     "  0000000000000000000000000000000000000000000000000000000000000000; refusing to run a plan nobody reviewed.",
   ], { label: "LAB 1 OUTPUT, RE-RUN NOVEMBER 20, 2026 (TRIMMED: \"...\" MARKS CUTS; WRAPPED)", pt: 10.5 });
-  line(s, "Tests", "Step 10: Invoke-Pester -Path tests prints 567 passed, 0 failed. Then Remove-Item -Recurse -Force out.", c + 0.25, 0.45, 13.5);
+  line(s, "Tests", "Step 10: Invoke-Pester -Path tests prints 567 passed, 0 failed. Nothing to clean up: results stay in $Run.", c + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 8, \"Exercise: Lab 1,\" steps 8 to 10; examples/non-person-identity (Invoke-NpiKerberosIslandAction.ps1; tests).");
   notes(s,
-`Step eight is the write path's dry run, as the pipeline. You take the plan's hash, which in a real run a second person would review and pass to you, and give it to the action script. It reports four would-send lines, the pipeline's writes, and refuses the fifth: the D M S A's completion is a person's step. It sends nothing. Step nine applies it to the fake, first as the pipeline, which sends its four writes, then as a person, which sends the completed migration for svc h r sync and refuses the other four. Each run re-reads every write. Then you pass a hash of zeros, a hash nobody approved. The script refuses: the plan's hash isn't the approved one, and it won't run a plan nobody reviewed. Pasted line by line, your shell carries on after the refusal. Step ten runs every test: five hundred forty-nine pass, none fail. Then delete the output folder.`,
+`Step eight is the write path's dry run, as the pipeline. You take the plan's hash, which in a real run a second person would review and pass to you, and give it to the action script. It reports four would-send lines, the pipeline's writes, and refuses the fifth: the D M S A's completion is a person's step. It sends nothing. Step nine applies it to the fake, first as the pipeline, which sends its four writes, then as a person, which sends the completed migration for svc h r sync and refuses the other four. Each run re-reads every write. Then you pass a hash of zeros, a hash nobody approved. The script refuses: the plan's hash isn't the approved one, and it won't run a plan nobody reviewed. Pasted line by line, your shell carries on after the refusal. Step ten runs every test: five hundred sixty-seven pass, none fail. There's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 8 to 10; learning path verification log — "Found during the re-run."`);
 }
 
@@ -383,7 +384,7 @@ sourceSlide("Sources: Module 8 deck", [
   "Module page: docs/training/non-person-identity/08-gmsa-dmsa-and-the-kerberos-island.md (Non-Person Identity learning path, Module 8): Introduction and its requirement table, objectives, prerequisites, Units 1 and 2, Lab 1, Lab 2, knowledge check and summary. The learning path index: what you need for the labs.",
   "What the module links for the design and rules: Non-Person Identity: An Implementation Guide, Steps 2, 3 (step 7) and 5, Validate (G5 Conversion), \"Rollback\" and \"Evidence\"; workbook Chapter 06, \"The context the code depends on,\" \"The check and the plan,\" \"The island list and the reconciliation,\" \"The separate write path.\"",
   "Kit: examples/non-person-identity (Invoke-NpiKerberosIsland.ps1, Invoke-NpiKerberosIslandAction.ps1; powershell/NpiKerberosIsland; tests/fixtures/ch06). Fictional domain; -Apply changes only a fake. Illustrative: tested against fixtures, not run against a live domain.",
-  "Lab output: re-run November 20, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it; output trimmed and wrapped where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
+  "Lab output: re-run November 20, 2026 with PowerShell 7 and Pester 5 in a scratch copy of examples/non-person-identity, with examples/third_party and examples/drift-pipeline beside it (step 2 re-captured December 1, 2026 with the lab tools' Invoke-FmwLabTest, same counts; commands and paths as the module page writes them now); output trimmed and wrapped where the slides say so. Verification: docs/training/non-person-identity/_verification/learning-path.md. Lab 2 not run by the authors.",
 ]);
 
 finish(OUT);

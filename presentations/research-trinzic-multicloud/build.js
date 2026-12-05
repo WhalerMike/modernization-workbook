@@ -160,7 +160,7 @@ This is research under review. Every fact comes from vendor or government docume
   notes(s,
 `First, the words you need.
 
-DDI stands for DNS, DHCP and IPAM. DNS turns names into addresses. DHCP hands addresses to devices when they join a network. And IPAM, IP address management, is the record of which address ranges exist and who owns them. An authoritative server holds the official answer for a zone, a block of names such as corp dot agency dot gov. A resolver is the server your computer asks; it finds the answer.
+DDI stands for DNS, DHCP and IPAM. DNS turns names into addresses. DHCP hands addresses to devices when they join a network. And IPAM, IP address management, is the record of which address ranges exist and who owns them. An authoritative server holds the official answer for a zone, a block of names such as corp dot agency dot example. A resolver is the server your computer asks; it finds the answer.
 
 A Grid is two or more Infoblox appliances that share one database and are managed from one place. That place is the Grid Master, which holds the master copy, serves the console, and is the only appliance that can sign zones with DNSSEC. Every other appliance is a member. Trinzic is Infoblox's physical appliance line; the current one is X6. vNIOS is the same software as a virtual machine, including in AWS, Azure and Google Cloud, and it can join the Grid. NIOS-X is a newer kind of server, managed from Infoblox's cloud service, Universal DDI, whose web console is the Infoblox Portal.
 
@@ -376,8 +376,8 @@ Addresses follow the same idea. The Grid owns the agency's address blocks and ha
   const s = content(SEC, "The rules that prevent split-brain");
   tag(s, "How");
   label(s, "S illus", "ILLUSTRATIVE NAMES", 0.6, 1.45, 4.6, HEX.red, "left");
-  node(s, "S parent", 0.6, 1.8, 4.6, 1.0, HEX.navy, HEX.navyTint, "corp.agency.gov", "Owner: NIOS Grid · signed on the Grid Master or HSM", 11.5);
-  node(s, "S child", 0.6, 3.75, 4.6, 1.0, HEX.amber, HEX.amberTint, "aws.corp.agency.gov", "Owner: a Route 53 private hosted zone", 11.5);
+  node(s, "S parent", 0.6, 1.8, 4.6, 1.0, HEX.navy, HEX.navyTint, "corp.agency.example", "Owner: NIOS Grid · signed on the Grid Master or HSM", 11.5);
+  node(s, "S child", 0.6, 3.75, 4.6, 1.0, HEX.amber, HEX.amberTint, "aws.corp.agency.example", "Owner: a Route 53 private hosted zone", 11.5);
   arrow(s, "S down", 1.2, 2.8, 1.2, 3.75, HEX.navy);
   arrow(s, "S up", 4.6, 3.75, 4.6, 2.8, HEX.teal);
   txt(s, "S down label", "On-prem resolvers forward the child to AWS", { x: 1.35, y: 3.0, w: 1.55, h: 0.55, fontSize: 10.5, italic: true, color: HEX.navy, valign: "middle" });
@@ -402,7 +402,7 @@ Addresses follow the same idea. The Grid owns the agency's address blocks and ha
 
 One: every zone has exactly one writable owner. That's the Grid, Route 53, Azure Private DNS or Cloud DNS, never two. Everything else reaches the owner by forwarding, or holds a copy that is explicitly read-only. NIOS overwrites edits to imported cloud zones, and portal-owned resolver rules overwrite cloud-side changes. So decide ownership before you turn sync on.
 
-Two: divide the namespace by owner. For example, corp dot agency dot gov lives on the Grid, and aws dot corp dot agency dot gov lives in a Route 53 private hosted zone. On-premises resolvers forward the child to AWS, and AWS forwards the parent to the Grid. AWS also allows inbound delegation, but Resolver delegation isn't available in GovCloud. And don't create a cloud private zone with the same name as a Grid zone unless it's a deliberate split-horizon view.
+Two: divide the namespace by owner. For example, corp dot agency dot example lives on the Grid, and aws dot corp dot agency dot example lives in a Route 53 private hosted zone. On-premises resolvers forward the child to AWS, and AWS forwards the parent to the Grid. AWS also allows inbound delegation, but Resolver delegation isn't available in GovCloud. And don't create a cloud private zone with the same name as a Grid zone unless it's a deliberate split-horizon view.
 
 Three: DNSSEC keys stay on the Grid Master or its hardware security module. Route 53 can't sign private hosted zones, and Universal DDI doesn't sync DNSSEC records, so don't sign in one system and manage through sync from another. Validation belongs on agency resolvers; the Azure-provided resolver doesn't validate.
 
