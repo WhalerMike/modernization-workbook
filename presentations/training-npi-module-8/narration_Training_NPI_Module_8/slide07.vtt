@@ -75,6 +75,6 @@ Anything else is recorded with
 its reason, and writes nothing.
 
 16
-00:01:00.338 --> 00:01:05.330
+00:01:00.338 --> 00:01:05.262
 The same inputs always give the same
 bytes, so a reviewer approves one hash.

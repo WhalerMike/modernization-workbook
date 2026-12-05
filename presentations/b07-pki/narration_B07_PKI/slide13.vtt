@@ -1,82 +1,87 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.650
+00:00:00.100 --> 00:00:01.725
 Here are the four decisions.
 
 2
-00:00:01.650 --> 00:00:06.107
+00:00:01.725 --> 00:00:06.236
 First, confirm the root: bring-your-own-CA,
 signed by the offline root,
 
 3
-00:00:06.107 --> 00:00:09.187
+00:00:06.236 --> 00:00:09.388
 once the hierarchy passes
 the hardening gate.
 
 4
-00:00:09.187 --> 00:00:13.176
+00:00:09.388 --> 00:00:13.333
 Second, settle the Cloud PKI
 licensing for the government tenant,
 
 5
-00:00:13.176 --> 00:00:16.425
+00:00:13.333 --> 00:00:16.549
 rather than assuming the
 commercial change applies.
 
 6
-00:00:16.425 --> 00:00:20.359
+00:00:16.549 --> 00:00:20.940
 Third, stand up the self-hosted
-CyberArk Certificate Manager
+CyberArk Certificate Manager inside the
 
 7
-00:00:20.359 --> 00:00:24.525
-inside the authorization boundary
-as the single lifecycle tool.
+00:00:20.940 --> 00:00:24.086
+authorization boundary as
+the system of record for
 
 8
-00:00:24.525 --> 00:00:29.610
+00:00:24.086 --> 00:00:27.525
+every certificate Intune and
+the PIV system don't manage.
+
+9
+00:00:27.525 --> 00:00:32.324
 And fourth, name the owners: issuance
 policy and trust anchors with the CISO,
 
-9
-00:00:29.610 --> 00:00:33.162
+10
+00:00:32.324 --> 00:00:35.675
 and one renewal owner for
 every class of certificate.
 
-10
-00:00:33.162 --> 00:00:35.863
+11
+00:00:35.675 --> 00:00:38.350
 The next step is wave one, Assess.
 
-11
-00:00:35.863 --> 00:00:40.825
+12
+00:00:38.350 --> 00:00:42.931
 That's four weeks to inventory every
 CA and template, close the Critical
 
-12
-00:00:40.825 --> 00:00:45.787
+13
+00:00:42.931 --> 00:00:47.512
 and High findings, classify every use
 case, and list every relying party.
 
-13
-00:00:45.787 --> 00:00:47.958
+14
+00:00:47.512 --> 00:00:49.563
 Run certificates on their own clock,
 
-14
-00:00:47.958 --> 00:00:51.213
+15
+00:00:49.563 --> 00:00:52.638
 and the old CAs can retire
 without stranding anything.
 
-15
-00:00:51.213 --> 00:00:55.123
+16
+00:00:52.638 --> 00:00:56.107
 PKI and Certificates has the
 detail, every claim footnoted,
 
-16
-00:00:55.123 --> 00:00:59.274
+17
+00:00:56.107 --> 00:00:59.788
 with deployment checklists and
 a template-by-template matrix.
 
-17
-00:00:59.274 --> 00:01:00.100
+18
+00:00:59.788 --> 00:01:00.700
 Thank you.

@@ -1,91 +1,87 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.025
+00:00:00.050 --> 00:00:02.151
 Check yourself with two questions.
 
 2
-00:00:02.025 --> 00:00:06.000
+00:00:02.151 --> 00:00:06.263
 First: an account is kept
 on Kerberos, Keep Kerberos.
 
 3
-00:00:06.000 --> 00:00:07.125
+00:00:06.263 --> 00:00:07.481
 What must it have?
 
 4
-00:00:07.125 --> 00:00:11.219
+00:00:07.481 --> 00:00:11.764
 The answer is b: the authorizing
 official's acceptance,
 
 5
-00:00:11.219 --> 00:00:16.313
+00:00:11.764 --> 00:00:17.205
 an S P N owner and an end date no later
 than G 5, or the island's end of life.
 
 6
-00:00:16.313 --> 00:00:22.772
+00:00:17.205 --> 00:00:23.963
 That's Chapter 3's rule for an account
 kept on Kerberos, recorded by D oh eight;
 
 7
-00:00:22.772 --> 00:00:25.898
+00:00:23.963 --> 00:00:27.233
 a kept G M S A or D M
 S A has the same bound,
 
 8
-00:00:25.898 --> 00:00:29.337
+00:00:27.233 --> 00:00:30.988
 and needs an S P N owner
 only if it has S P N's.
 
 9
-00:00:29.337 --> 00:00:34.175
+00:00:30.988 --> 00:00:35.663
 The check enforces it with N
 P I K R B oh five and oh six.
 
 10
-00:00:34.175 --> 00:00:38.657
+00:00:35.663 --> 00:00:40.351
 Second: why would this chapter
-block a D M S A for svc webfront,
+block a D M S A for svc webfront?
 
 11
-00:00:38.657 --> 00:00:41.675
-the reason its owner kept it on Kerberos?
-
-12
-00:00:41.675 --> 00:00:42.900
+00:00:40.351 --> 00:00:41.499
 The answer is b.
 
-13
-00:00:42.900 --> 00:00:46.363
+12
+00:00:41.499 --> 00:00:45.452
 The account is trusted for
 unconstrained delegation,
 
-14
-00:00:46.363 --> 00:00:51.058
+13
+00:00:45.452 --> 00:00:50.363
 and Microsoft Learn's delegated
 managed service account documentation
 
-15
-00:00:51.058 --> 00:00:54.675
+14
+00:00:50.363 --> 00:00:54.146
 says that stops working once
 a D M S A migration completes.
 
-16
-00:00:54.675 --> 00:00:58.427
+15
+00:00:54.146 --> 00:00:57.922
 That's N P I K R B oh four,
 and it's why the owner kept
 
-17
-00:00:58.427 --> 00:01:02.575
+16
+00:00:57.922 --> 00:01:02.261
 the account on Kerberos
 instead of planning a D M S A.
 
-18
-00:01:02.575 --> 00:01:05.002
+17
+00:01:02.261 --> 00:01:04.887
 The module page has three more questions,
 
-19
-00:01:05.002 --> 00:01:07.560
+18
+00:01:04.887 --> 00:01:07.500
 each linked to the
 section that answers it.

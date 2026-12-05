@@ -459,28 +459,28 @@
  ],
  "16": [
   [
-   0.05,
-   4.938,
+   0.1,
+   4.463,
    "Lab 2 uses a test tenant, never production, and the run only reads."
   ],
   [
-   4.987,
-   9.613,
-   "You register the reader app with the nine permissions, make one test activation of a low-tier role, and run the evidence twice, once before and once after."
+   4.513,
+   11.925,
+   "A kit lab tool registers the reader app and grants its nine permissions; you make one test activation of a low-tier role, from PowerShell or My roles, and run the evidence twice, once before and once after."
   ],
   [
-   14.6,
-   8.875,
+   16.438,
+   8.562,
    "Then comes the real point of the lab: checking what the fixtures assumed, like which service name pim's events carry and whether the request I D is filled in."
   ],
   [
-   23.475,
-   6.838,
+   25.0,
+   5.938,
    "Cross-check against pim's own audit view, as Learn describes, then compare and package the two runs."
   ],
   [
-   30.312,
-   3.688,
+   30.938,
+   3.65,
    "Back it out, and in production, lock the retention policy."
   ]
  ],

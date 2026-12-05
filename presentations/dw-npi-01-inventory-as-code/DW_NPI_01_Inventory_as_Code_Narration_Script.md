@@ -62,7 +62,7 @@ Reading the high-risk rows is where the rules become real. Two accounts have pas
 
 ## Slide 16 — Lab 2: a test tenant and a test domain
 
-Lab 2 moves to a test tenant and a test domain, never production, and it only reads. You register the app in the tenant's own cloud with a certificate, grant exactly the two permissions, and give it Reader where one test identity lives. Then you run it from a domain-joined host as an ordinary user. The point of this lab is to check what the permissions assumed: that federated credentials are actually readable, that a delegated managed service account is recognized, and that an ordinary user can read the directory attributes. Then cross-check the admin center, and back it all out.
+Lab 2 moves to a test tenant and a test domain, never production, and it only reads. The kit's lab tools do the setup: one registers the app with a test certificate, another grants exactly the two permissions, and you give it Reader where one test identity lives. Then you run it from a domain-joined host as an ordinary user. The point of this lab is to check what the permissions assumed: that federated credentials are actually readable, that a delegated managed service account is recognized, and that an ordinary user can read the directory attributes. Cross-check the admin center's lists. Later chapters' labs reuse the app and this run, so back it all out only after the last of them.
 
 ## Slide 17 — Dangers, and the guard for each
 

@@ -1,45 +1,60 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.612
+00:00:00.100 --> 00:00:04.462
 Lab 2 moves to a test tenant and a
 test subscription, never production.
 
 2
-00:00:04.612 --> 00:00:06.929
-You give a reader app nothing but Reader,
+00:00:04.462 --> 00:00:07.501
+A kit lab tool makes the app,
+with no Graph permission,
 
 3
-00:00:06.929 --> 00:00:11.141
-write a small desired state with one
-hand-made standing Owner to convert,
+00:00:07.501 --> 00:00:09.512
+and you give it nothing but Reader.
 
 4
-00:00:11.141 --> 00:00:15.424
-and plan live, comparing what the code
-read with what the admin center shows.
+00:00:09.512 --> 00:00:12.894
+You write a small desired state,
+from the fixture's own file,
 
 5
-00:00:15.424 --> 00:00:18.691
+00:00:12.894 --> 00:00:16.206
+with one hand-made standing
+Owner to convert, and plan live,
+
+6
+00:00:16.206 --> 00:00:19.799
+comparing what the code read with
+what the admin center shows.
+
+7
+00:00:19.799 --> 00:00:22.883
 Then you grant the write role
 for a single day, apply,
 
-6
-00:00:18.691 --> 00:00:22.113
+8
+00:00:22.883 --> 00:00:26.112
 and activate as the test user
 to see the approval flow.
 
-7
-00:00:22.113 --> 00:00:26.801
-There's also a small experiment to settle
-an open question about the narrower role.
+9
+00:00:26.112 --> 00:00:28.434
+There's also a small
+scripted experiment to
 
-8
-00:00:26.801 --> 00:00:29.468
+10
+00:00:28.434 --> 00:00:31.013
+settle an open question
+about the narrower role.
+
+11
+00:00:31.013 --> 00:00:33.607
 And to back it out, wait
 five minutes first:
 
-9
-00:00:29.468 --> 00:00:32.830
+12
+00:00:33.607 --> 00:00:36.820
 Learn says a new assignment
 can't be removed sooner.

@@ -86,7 +86,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Provider Notices learning path, Module 6: Google incidents and the maintenance gap](../presentations/watch.html?v=Training_PN_Module_6_Narrated) | 12 |
 | [Provider Notices learning path, Module 7: Routing to owners](../presentations/watch.html?v=Training_PN_Module_7_Narrated) | 14 |
 | [Provider Notices learning path, Module 8: Digest, evidence and go/no-go](../presentations/watch.html?v=Training_PN_Module_8_Narrated) | 14 |
-| [Provider Notices learning path, Module 9: Deploying to test and production (optional)](../presentations/watch.html?v=Training_PN_Module_9_Narrated) | 15 |
+| [Provider Notices learning path, Module 9: Deploying to test and production (optional)](../presentations/watch.html?v=Training_PN_Module_9_Narrated) | 14 |
 
 : Learning path modules {.striped .hover}
 

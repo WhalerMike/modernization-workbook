@@ -821,59 +821,59 @@
  ],
  "12": [
   [
-   0.05,
-   3.663,
+   0.1,
+   3.55,
    "Step eight is the write path's dry run, as the pipeline."
   ],
   [
-   3.712,
-   7.013,
+   3.6,
+   6.825,
    "You take the plan's hash, which in a real run a second person would review and pass to you, and give it to the action script."
   ],
   [
-   10.725,
-   8.525,
+   10.425,
+   7.675,
    "It reports four would-send lines, the pipeline's writes, and refuses the fifth: the D M S A's completion is a person's step."
   ],
   [
-   19.25,
-   1.113,
+   18.1,
+   1.225,
    "It sends nothing."
   ],
   [
-   20.363,
-   11.925,
+   19.325,
+   11.162,
    "Step nine applies it to the fake, first as the pipeline, which sends its four writes, then as a person, which sends the completed migration for svc h r sync and refuses the other four."
   ],
   [
-   32.288,
-   2.425,
+   30.488,
+   2.0,
    "Each run re-reads every write."
   ],
   [
-   34.712,
-   3.737,
+   32.487,
+   3.525,
    "Then you pass a hash of zeros, a hash nobody approved."
   ],
   [
-   38.45,
-   6.275,
+   36.013,
+   6.025,
    "The script refuses: the plan's hash isn't the approved one, and it won't run a plan nobody reviewed."
   ],
   [
-   44.725,
-   4.0,
+   42.038,
+   3.85,
    "Pasted line by line, your shell carries on after the refusal."
   ],
   [
-   48.725,
-   5.138,
-   "Step ten runs every test: five hundred forty-nine pass, none fail."
+   45.888,
+   4.5,
+   "Step ten runs every test: five hundred sixty-seven pass, none fail."
   ],
   [
-   53.862,
-   1.837,
-   "Then delete the output folder."
+   50.388,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ]
 }

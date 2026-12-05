@@ -1,62 +1,63 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.647
+00:00:00.100 --> 00:00:03.547
 Step five applies against the
 fake, with the same run I D,
 
 2
-00:00:03.647 --> 00:00:07.563
+00:00:03.547 --> 00:00:07.300
 so it sends exactly the nineteen
 requests the dry run wrote.
 
 3
-00:00:07.563 --> 00:00:11.001
+00:00:07.300 --> 00:00:10.709
 It prints the same read,
 plan and findings, then:
 
 4
-00:00:11.001 --> 00:00:15.887
+00:00:10.709 --> 00:00:15.625
 nineteen requests sent, and after
 a fresh read, zero left to change.
 
 5
-00:00:15.887 --> 00:00:18.400
+00:00:15.625 --> 00:00:17.900
 Step six shows the code refusing.
 
 6
-00:00:18.400 --> 00:00:22.512
+00:00:17.900 --> 00:00:21.900
 Build a client for the read task, and
 try to write a policy update with it.
 
 7
-00:00:22.512 --> 00:00:25.847
+00:00:21.900 --> 00:00:25.042
 It throws: that call isn't
 declared for the read task;
 
 8
-00:00:25.847 --> 00:00:28.150
+00:00:25.042 --> 00:00:27.212
 add it to the call list with its role.
 
 9
-00:00:28.150 --> 00:00:29.838
+00:00:27.212 --> 00:00:29.049
 A read client can't write.
 
 10
-00:00:29.838 --> 00:00:32.875
+00:00:29.049 --> 00:00:31.862
 Then ask the code to treat
 a web app as a scope.
 
 11
-00:00:32.875 --> 00:00:38.338
+00:00:31.862 --> 00:00:37.201
 It refuses: a scope must be a management
 group, a subscription or a resource group.
 
 12
-00:00:38.338 --> 00:00:41.770
+00:00:37.201 --> 00:00:40.164
 Step seven runs the tests,
 three hundred thirty pass,
 
 13
-00:00:41.770 --> 00:00:43.990
-and you delete the output folder.
+00:00:40.164 --> 00:00:44.590
+and there's nothing to clean up: the run's
+results stay in their own dated folder.

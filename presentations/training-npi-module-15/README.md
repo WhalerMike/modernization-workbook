@@ -17,7 +17,7 @@
 | `narration_Training_NPI_Module_15/` | `durations.json`, `sentences.json` and the per-slide caption tracks (the MP3s are on the edition's Release, not in git) |
 | `build.js` | The slides and their notes |
 
-The narration was recorded on November 24, 2026, and re-recorded on November 29, 2026, after WD-185 and WD-187: four OUs (with `<retriever-group-ou>` and `<tier0-service-account-ou>`), `gmsa-msapipe` and its group in the Tier 0 OU, and the request pack's forest readiness decision paper. The MP4 is on the videos Release; the narrated deck and the plain deck join the next edition's Release. The video runs about 12 minutes.
+The narration was recorded on November 24, 2026, and re-recorded on November 29, 2026, after WD-185 and WD-187: four OUs (with `<retriever-group-ou>` and `<tier0-service-account-ou>`), `gmsa-msapipe` and its group in the Tier 0 OU, and the request pack's forest readiness decision paper. The MP4 is on the videos Release; the narrated deck and the plain deck join the next edition's Release. The video runs about 12 minutes. Re-recorded on December 5, 2026, after the cleanup brought the slides and narration in line with the pages (#981).
 
 Build (Git Bash): `source /c/tmp/deckenv.sh`, then `FIT=1 node presentations/training-npi-module-15/build.js presentations/training-npi-module-15/Training_NPI_Module_15.pptx`. Then `narrate.py` and `captions.py`, and on a workstation where PowerPoint is free, `qa_export.ps1`, `build_narrated.ps1` and `export_mp4.ps1`, as in the kit's README.
 

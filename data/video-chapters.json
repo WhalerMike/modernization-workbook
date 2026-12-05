@@ -2173,7 +2173,7 @@
    "R01 — Prerequisites and the evidence model"
   ],
   [
-   773,
+   772,
    "R02 — Estate discovery and the consolidation gate"
   ],
   [
@@ -2181,39 +2181,39 @@
    "R03 — The authentication audit"
   ],
   [
-   883,
+   882,
    "R04 — Arc deployment and the managed identity"
   ],
   [
-   936,
+   935,
    "R05 — Login migration and the parallel run"
   ],
   [
-   993,
+   990,
    "Module 5 — Runbooks R06–R10: NTLM to certificates"
   ],
   [
-   1017,
+   1014,
    "R06 — NTLM detection and remediation"
   ],
   [
-   1076,
+   1073,
    "R07 — Groups, admin units and the CA perimeter"
   ],
   [
-   1131,
+   1128,
    "R08 — Application chain and connection strings"
   ],
   [
-   1185,
+   1181,
    "R09 — Continuous monitoring and closure"
   ],
   [
-   1240,
+   1236,
    "R10 — Certificate discovery for AD CS"
   ],
   [
-   1305,
+   1302,
    "What to take back to the estate"
   ]
  ],
@@ -2731,59 +2731,59 @@
    "DNSSEC: sign external zones, validate on resolvers"
   ],
   [
-   763,
+   766,
    "Operating DNSSEC and moving signed zones"
   ],
   [
-   815,
+   818,
    "Module 3: Private endpoints, IPAM and the reference architecture"
   ],
   [
-   835,
+   837,
    "Five private DNS models, and Azure private endpoints"
   ],
   [
-   886,
+   889,
    "Forward the public zone; Private Resolver in the hub"
   ],
   [
-   939,
+   941,
    "IPAM is the authority for address blocks"
   ],
   [
-   990,
+   992,
    "The governed path, and five decisions that fail silently"
   ],
   [
-   1045,
+   1047,
    "The policy plane, and what federal clouds change"
   ],
   [
-   1111,
+   1108,
    "Module 4: Migration sequence and operating the control plane"
   ],
   [
-   1134,
+   1131,
    "Six phases, each closed by its validation, not by a date"
   ],
   [
-   1187,
+   1184,
    "Phases 1 and 2: sort every component, then coexist"
   ],
   [
-   1238,
+   1235,
    "Phase 3: move zones, scopes and clients, with a way back"
   ],
   [
-   1290,
+   1287,
    "Phases 4 and 5: prove it, then decommission by gate"
   ],
   [
-   1341,
+   1338,
    "Operating the plane: delegation, one API, telemetry"
   ],
   [
-   1394,
+   1390,
    "Keeping it honest: troubleshooting and the evidence checklist"
   ]
  ],
@@ -5709,63 +5709,63 @@
    "Which cloud: the Graph host and the read's reach"
   ],
   [
-   110,
+   114,
    "The anatomy of a check: five parts"
   ],
   [
-   147,
+   151,
    "The catalog entry, and the lesson in it"
   ],
   [
-   181,
+   184,
    "When the only supported role is Global Administrator"
   ],
   [
-   217,
+   220,
    "The function, and the wrapper every check shares"
   ],
   [
-   253,
+   257,
    "One data path, and evidence of which path was used"
   ],
   [
-   290,
+   294,
    "Rows and outcome: three severities, unsafe defaults"
   ],
   [
-   328,
+   331,
    "Fixtures and tests: both directions, exact counts"
   ],
   [
-   367,
+   371,
    "The safety tests, and why the fix stays out"
   ],
   [
-   403,
+   407,
    "Verified facts: the calls behind the check"
   ],
   [
-   442,
+   445,
    "Who extends the kit, who runs what, with which role"
   ],
   [
-   477,
+   481,
    "Lab 1: run the check on the fixtures"
   ],
   [
-   512,
+   516,
    "Lab 1: scope, default run, and a planted mistake"
   ],
   [
-   549,
+   553,
    "Lab 2: an export from a test tenant"
   ],
   [
-   586,
+   591,
    "Dangers, and the guard for each"
   ],
   [
-   623,
+   627,
    "Done when: the reviewer's checklist"
   ]
  ],
@@ -6951,43 +6951,43 @@
    "Chapter 02: The Configuration Export and Logs First"
   ],
   [
-   36,
+   34,
    "Why one export, and why logs first"
   ],
   [
-   76,
+   73,
    "What Microsoft Learn gives you"
   ],
   [
-   122,
+   117,
    "What it leaves to you"
   ],
   [
-   162,
+   156,
    "The collector, the manifest and the checks"
   ],
   [
-   208,
+   200,
    "Who keeps the record, and the logs"
   ],
   [
-   247,
+   238,
    "Lab 1: collect the whole pilot tenant"
   ],
   [
-   281,
+   270,
    "Lab 1: the category the setting leaves out"
   ],
   [
-   314,
+   301,
    "Lab 1: a changed file stops every later step"
   ],
   [
-   343,
+   328,
    "Lab 2: logs on, then the export"
   ],
   [
-   384,
+   367,
    "Requirements, dangers, done"
   ]
  ],
@@ -7845,63 +7845,63 @@
    "Which cloud and which directory, for this read"
   ],
   [
-   111,
+   115,
    "What the register has to hold"
   ],
   [
-   151,
+   154,
    "Two directory reads, nine Graph, one Resource Manager"
   ],
   [
-   189,
+   193,
    "Risk, candidate target and stale lead: the program's"
   ],
   [
-   226,
+   229,
    "What Learn gives you, and the pinned copies"
   ],
   [
-   267,
+   270,
    "What the samples miss in Active Directory"
   ],
   [
-   305,
+   308,
    "What the samples miss in Entra, and the verdict"
   ],
   [
-   343,
+   347,
    "The reader: five rules every call obeys"
   ],
   [
-   378,
+   381,
    "The register: one row, the same columns, every type"
   ],
   [
-   419,
+   423,
    "The findings, the manifest and the tests"
   ],
   [
-   459,
+   462,
    "Who builds it, who runs it, what it may read"
   ],
   [
-   498,
+   501,
    "Lab 1: Learn's samples, the permissions, the run"
   ],
   [
-   536,
+   539,
    "Lab 1: the eight HIGH rows, the guards, the hand-off"
   ],
   [
-   572,
+   575,
    "Lab 2: a test tenant and a test domain"
   ],
   [
-   610,
+   618,
    "Dangers, and the guard for each"
   ],
   [
-   646,
+   655,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -7919,15 +7919,15 @@
    "Which cloud, for this check and these writes"
   ],
   [
-   113,
+   112,
    "The rule the code holds: stricter than Learn's"
   ],
   [
-   149,
+   148,
    "The orphan rule: disable first, never delete"
   ],
   [
-   195,
+   194,
    "Learn's Graph samples, pinned and sent to a fake"
   ],
   [
@@ -7935,11 +7935,11 @@
    "What the query counts wrong"
   ],
   [
-   267,
+   266,
    "What the samples leave out entirely, and the verdict"
   ],
   [
-   304,
+   303,
    "The check: nine rules, NPI-OWN-01 to NPI-OWN-09"
   ],
   [
@@ -7951,11 +7951,11 @@
    "The separate write path, and why it's a person"
   ],
   [
-   416,
+   415,
    "Who keeps each input, and who decides"
   ],
   [
-   455,
+   454,
    "Lab 1: samples, permissions, the check and the plan"
   ],
   [
@@ -7967,7 +7967,7 @@
    "Lab 2: two test orphans, confirmed and disabled"
   ],
   [
-   569,
+   568,
    "Dangers, and the guard for each"
   ],
   [
@@ -7989,63 +7989,63 @@
    "Which cloud: the Graph host, licenses and the trial"
   ],
   [
-   112,
+   115,
    "What Learn gives: a preference order and two tables"
   ],
   [
-   156,
+   160,
    "What Learn's tables miss: dMSA, retire, the facts"
   ],
   [
-   192,
+   196,
    "What they miss: federation, coverage, a record"
   ],
   [
-   230,
+   234,
    "The code and the inputs it reads"
   ],
   [
-   271,
+   275,
    "The proposal: scope first, then the matrix rows"
   ],
   [
-   309,
+   313,
    "The decision check: nine rules, NPI-MAT-01 to -09"
   ],
   [
-   350,
+   353,
    "Waves and their rollback (NP2.2)"
   ],
   [
-   386,
+   389,
    "The Workload ID Premium scope (D-NP4) and Gate 2"
   ],
   [
-   425,
+   429,
    "Who proposes, decides, approves, and what it reads"
   ],
   [
-   460,
+   464,
    "Lab 1: Learn's tables, then the matrix run"
   ],
   [
-   497,
+   501,
    "Lab 1: reading the proposals and the findings"
   ],
   [
-   534,
+   537,
    "Lab 1: the waves, the D-NP4 scope, the tests"
   ],
   [
-   569,
+   573,
    "Lab 2: a test tenant, read only"
   ],
   [
-   604,
+   609,
    "Dangers, and the guard for each"
   ],
   [
-   642,
+   647,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8063,63 +8063,63 @@
    "Which cloud: Graph and Key Vault hosts"
   ],
   [
-   113,
+   116,
    "What an app management policy is"
   ],
   [
-   151,
+   154,
    "The program's rules: policy, lock, license, rotation"
   ],
   [
-   187,
+   190,
    "Microsoft's samples, pinned and sent to fakes"
   ],
   [
-   226,
+   229,
    "What the policy samples leave to you"
   ],
   [
-   264,
+   267,
    "What the certificate and Key Vault samples leave"
   ],
   [
-   298,
+   301,
    "The code and the inputs it reads"
   ],
   [
-   336,
+   339,
    "The policy: compare, merge, plan"
   ],
   [
-   373,
+   376,
    "Rotation: one step per certificate"
   ],
   [
-   410,
+   413,
    "The separate write path, and what it refuses"
   ],
   [
-   447,
+   449,
    "Who builds, runs, approves and reviews"
   ],
   [
-   486,
+   489,
    "Lab 1: the samples, then the policy plan"
   ],
   [
-   521,
+   524,
    "Lab 1: the rotation plan, applied to the fake"
   ],
   [
-   555,
+   558,
    "Lab 2: a test tenant and a test key vault"
   ],
   [
-   591,
+   594,
    "Dangers, and the guard for each"
   ],
   [
-   628,
+   631,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8137,63 +8137,63 @@
    "Which cloud: Graph, Resource Manager, sign-in"
   ],
   [
-   118,
+   122,
    "What a federated credential is, and its rules"
   ],
   [
-   158,
+   162,
    "Learn's samples, pinned and sent to fakes"
   ],
   [
-   199,
+   203,
    "What the samples accept in silence"
   ],
   [
-   236,
+   241,
    "What the samples leave to you"
   ],
   [
-   274,
+   278,
    "The code: one module, a reviewed file, a cutover log"
   ],
   [
-   313,
+   317,
    "The checks: nine rules, NPI-WIF-01 to NPI-WIF-09"
   ],
   [
-   351,
+   356,
    "What the workload presents, and the exchange test"
   ],
   [
-   391,
+   395,
    "The plan: actions, and the evidence for a clean run"
   ],
   [
-   433,
+   438,
    "The separate write path: an approved hash, one at a time"
   ],
   [
-   473,
+   477,
    "Who builds it, who runs it, what it may touch"
   ],
   [
-   513,
+   517,
    "Lab 1: Microsoft's samples, then the plan"
   ],
   [
-   552,
+   556,
    "Lab 1: findings, conversions, dry run and apply"
   ],
   [
-   590,
+   595,
    "Lab 2: a test tenant, a real token, a real disable"
   ],
   [
-   630,
+   634,
    "Dangers, and the guard for each"
   ],
   [
-   667,
+   671,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8203,71 +8203,71 @@
    "Chapter 06: gMSAs, dMSAs and the Kerberos Island"
   ],
   [
-   39,
+   42,
    "Why every gMSA and dMSA needs an end date"
   ],
   [
-   90,
+   82,
    "What gMSAs and dMSAs are, and where the code runs"
   ],
   [
-   141,
+   122,
    "Learn's four procedures, pinned and run"
   ],
   [
-   176,
+   159,
    "What the procedures leave to you: the key and the steps"
   ],
   [
-   216,
+   194,
    "What they leave to you: limits, waits and deletes"
   ],
   [
-   252,
+   231,
    "The code, Chapter 03's decisions and four inputs"
   ],
   [
-   305,
+   266,
    "The check: ten rules, NPI-KRB-01 to NPI-KRB-10"
   ],
   [
-   359,
+   307,
    "The plan: one action per account"
   ],
   [
-   409,
+   344,
    "The island list and the reconciliation"
   ],
   [
-   455,
+   382,
    "The separate write path, and its refusals"
   ],
   [
-   504,
+   418,
    "Who builds, runs and reviews it, and with what rights"
   ],
   [
-   558,
+   457,
    "Lab 1: Learn's procedures, then the check"
   ],
   [
-   597,
+   492,
    "Lab 1: reading the findings and the plan"
   ],
   [
-   647,
+   529,
    "Lab 1: the island list, a dry run and a refusal"
   ],
   [
-   694,
+   566,
    "Lab 2: a test domain, a real migration"
   ],
   [
-   743,
+   604,
    "Dangers, and the guard for each"
   ],
   [
-   794,
+   641,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8281,7 +8281,7 @@
    "What an app can reach, and which cloud reads it"
   ],
   [
-   81,
+   80,
    "The program's rules: review, justify, narrow, hand off"
   ],
   [
@@ -8289,31 +8289,31 @@
    "Learn's review-and-revoke script, pinned and run"
   ],
   [
-   158,
+   157,
    "What the script gets wrong: removals and targets"
   ],
   [
-   198,
+   197,
    "What the script misses: reads, roles and hosts"
   ],
   [
-   238,
+   237,
    "The code, its inputs and the sweep"
   ],
   [
-   277,
+   276,
    "The check: nine rules, NPI-LP-01 to NPI-LP-09"
   ],
   [
-   315,
+   314,
    "The hand-off and the quarterly owner review"
   ],
   [
-   354,
+   353,
    "The plan: one action per broad grant or decision"
   ],
   [
-   395,
+   394,
    "The separate write path, and why it's a person"
   ],
   [
@@ -8321,27 +8321,27 @@
    "Who answers the review, and what each task may hold"
   ],
   [
-   465,
+   464,
    "Lab 1: Learn's script, then the sweep"
   ],
   [
-   503,
+   502,
    "Lab 1: the findings, the hand-off and the review"
   ],
   [
-   540,
+   539,
    "Lab 1: the plan, a dry run and a refusal"
   ],
   [
-   579,
+   578,
    "Lab 2: a test tenant, one real removal"
   ],
   [
-   616,
+   615,
    "Dangers, and the guard for each"
   ],
   [
-   652,
+   651,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8411,11 +8411,11 @@
    "Lab 2: a test tenant, report-only, then one ring"
   ],
   [
-   607,
+   611,
    "Dangers, and the guard for each"
   ],
   [
-   644,
+   649,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8437,59 +8437,59 @@
    "The program's rules, NP6.1 to NP6.7"
   ],
   [
-   164,
+   167,
    "Learn's Agent ID samples, pinned and sent to a fake"
   ],
   [
-   204,
+   207,
    "What the samples leave out: reads and sponsors"
   ],
   [
-   239,
+   242,
    "What they leave out: secrets, inheritance, CA"
   ],
   [
-   278,
+   281,
    "The code, its inputs and what it reads"
   ],
   [
-   317,
+   320,
    "The checks, part 1: creation, handshake, sponsors"
   ],
   [
-   354,
+   358,
    "The checks, part 2: privilege, sponsors, CA, drift"
   ],
   [
-   396,
+   395,
    "The agent CA plan and the separate write path"
   ],
   [
-   443,
+   432,
    "Who keeps the records, and what each task may hold"
   ],
   [
-   481,
+   470,
    "Lab 1: Learn's samples, D-NP6, then the check"
   ],
   [
-   519,
+   508,
    "Lab 1: reading the findings and the sponsor fields"
   ],
   [
-   558,
+   547,
    "Lab 1: a dry run, a refusal, and the tests"
   ],
   [
-   599,
+   586,
    "Lab 2: a test tenant, one governed agent"
   ],
   [
-   641,
+   625,
    "Dangers, and the guard for each"
   ],
   [
-   679,
+   663,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8507,59 +8507,59 @@
    "Learn's facts, the cloud and the other chapters"
   ],
   [
-   127,
+   126,
    "Microsoft's Sentinel rule, pinned and run offline"
   ],
   [
-   169,
+   168,
    "What the rule misses: initiators, keys, targets"
   ],
   [
-   206,
+   204,
    "What it misses: the pipeline, names and scope"
   ],
   [
-   241,
+   240,
    "The run, the approved baseline and the reads"
   ],
   [
-   281,
+   280,
    "The drift rules: NPI-DRF-01 to NPI-DRF-09"
   ],
   [
-   321,
+   319,
    "The review cycle and the annual vintage comparison"
   ],
   [
-   360,
+   358,
    "The package, the chain and what the ISSO receives"
   ],
   [
-   399,
+   397,
    "Who runs it, who signs it, and what it may read"
   ],
   [
-   434,
+   433,
    "Lab 1: the rule, then two days of runs"
   ],
   [
-   471,
+   470,
    "Lab 1: reading the drift and the vintage"
   ],
   [
-   510,
+   509,
    "Lab 1: package, verify, the period, then break it"
   ],
   [
-   551,
+   550,
    "Lab 2: a test tenant, three changes to see"
   ],
   [
-   588,
+   586,
    "Dangers, and the guard for each"
   ],
   [
-   626,
+   625,
    "Done when: the checklist, and the workbook's end"
   ]
  ],
@@ -8795,63 +8795,63 @@
    "Which cloud: Graph and Resource Manager hosts"
   ],
   [
-   113,
+   117,
    "What the inventory reads: five collections"
   ],
   [
-   150,
+   154,
    "The tier comes from the program, not Microsoft"
   ],
   [
-   189,
+   193,
    "Learn's samples, pinned and run against stand-ins"
   ],
   [
-   231,
+   235,
    "What the samples miss: eligibility, paging, groups"
   ],
   [
-   266,
+   270,
    "What the samples miss: names, clouds, Azure"
   ],
   [
-   302,
+   307,
    "The reader and its four rules"
   ],
   [
-   338,
+   342,
    "The rows: one per assignment, counted once"
   ],
   [
-   375,
+   379,
    "The findings: nine rules, PA-INV-01 to PA-INV-09"
   ],
   [
-   415,
+   420,
    "The manifest, the tests, and one known gap"
   ],
   [
-   451,
+   456,
    "Who builds it, who reviews it, what it may read"
   ],
   [
-   489,
+   493,
    "Lab 1: run Learn's samples and the inventory offline"
   ],
   [
-   525,
+   530,
    "Lab 1: reading the findings and the refusals"
   ],
   [
-   564,
+   568,
    "Lab 2: a test tenant, read-only, cross-checked"
   ],
   [
-   600,
+   605,
    "Dangers, and the guard for each"
   ],
   [
-   637,
+   641,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -9157,63 +9157,63 @@
    "Which cloud: the Resource Manager host"
   ],
   [
-   106,
+   115,
    "Resource Manager, not Graph: three resource types"
   ],
   [
-   145,
+   154,
    "The version, the scopes and who can be eligible"
   ],
   [
-   183,
+   192,
    "Microsoft's sample: walkthroughs and pinned examples"
   ],
   [
-   223,
+   232,
    "What the examples get wrong if read naively"
   ],
   [
-   264,
+   272,
    "What the examples leave out entirely"
   ],
   [
-   295,
+   307,
    "The code: a call list with least-privileged roles"
   ],
   [
-   335,
+   347,
    "The desired state: settings by tier, and its refusals"
   ],
   [
-   377,
+   388,
    "The read and the plan, in the order it must run"
   ],
   [
-   416,
+   428,
    "Findings, and an apply that is off by default"
   ],
   [
-   458,
+   470,
    "Who owns it, who reviews it, what it runs as"
   ],
   [
-   497,
+   509,
    "Lab 1: replay the examples and plan a dry run"
   ],
   [
-   536,
+   547,
    "Lab 1: reading the plan, applying, the refusals"
   ],
   [
-   577,
+   588,
    "Lab 2: a test subscription, a live plan, a back-out"
   ],
   [
-   614,
+   629,
    "Dangers, and the guard for each"
   ],
   [
-   653,
+   669,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -9305,63 +9305,63 @@
    "Which cloud: the audit read's Graph host"
   ],
   [
-   115,
+   117,
    "Learn's PIM audit page and its three queries"
   ],
   [
-   154,
+   156,
    "What the queries find, and what they mix up"
   ],
   [
-   196,
+   198,
    "What the queries leave out entirely"
   ],
   [
-   236,
+   238,
    "The run: state, events, and one folder per run"
   ],
   [
-   275,
+   277,
    "The audit read, and what it flags"
   ],
   [
-   312,
+   314,
    "Where Learn's pages differ, and why it fails closed"
   ],
   [
-   349,
+   351,
    "Compare, by fingerprint; Tier 0 drift is an incident"
   ],
   [
-   389,
+   390,
    "No names in the tracker; packages in a hash chain"
   ],
   [
-   428,
+   430,
    "The period the ISSO receives, and the schedule"
   ],
   [
-   469,
+   471,
    "Who runs it, who receives it, what it may read"
   ],
   [
-   504,
+   506,
    "Lab 1: Learn's queries and two days of runs"
   ],
   [
-   542,
+   544,
    "Lab 1: compare, package, the period, a break"
   ],
   [
-   581,
+   582,
    "Lab 2: a test tenant, one activation, read twice"
   ],
   [
-   619,
+   621,
    "Dangers, and the guard for each"
   ],
   [
-   656,
+   658,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -11679,71 +11679,71 @@
    "Service accounts: from user accounts to gMSAs and Entra ID"
   ],
   [
-   65,
+   67,
    "Why this matters: the password nobody changes"
   ],
   [
-   120,
+   126,
    "Twelve kinds of service identity, compared"
   ],
   [
-   190,
+   200,
    "What can move to Microsoft Entra ID, and what can't"
   ],
   [
-   260,
+   274,
    "The decision path: 1 to 8 in order, the first yes wins"
   ],
   [
-   386,
-   "The program's rules for every migration"
+   352,
+   "What the workbook recommends for every migration"
   ],
   [
-   496,
+   423,
    "The standard: machines run the steps; people decide"
   ],
   [
-   582,
+   512,
    "Who does what in the managed service account standard"
   ],
   [
-   736,
+   599,
    "The standard's settings, and the one-time setup"
   ],
   [
-   881,
+   688,
    "Requirements, KSIs and the evidence the ISSO keeps"
   ],
   [
-   959,
+   765,
    "The standard step by step, from request to retirement"
   ],
   [
-   1076,
+   851,
    "Migration A: a user account to a gMSA, steps A1 to A4"
   ],
   [
-   1186,
+   956,
    "Migration A: switch, move the SPNs, run 30 days, disable"
   ],
   [
-   1294,
+   1040,
    "Migration B: a user account to a Windows Server 2025 dMSA"
   ],
   [
-   1423,
+   1141,
    "Migration C: to a Microsoft Entra workload identity"
   ],
   [
-   1532,
+   1234,
    "Sending mail once the workload runs as a gMSA"
   ],
   [
-   1614,
+   1322,
    "Dangers, and how to avoid them"
   ],
   [
-   1714,
+   1410,
    "Where the kit and the labs take over"
   ]
  ],
@@ -12097,119 +12097,119 @@
    "Grid architecture: one database, many members"
   ],
   [
-   227,
+   230,
    "Universal DDI and the Infoblox Portal, with its limits"
   ],
   [
-   278,
+   280,
    "DNS: views, DNSSEC, DNS Firewall and encrypted DNS"
   ],
   [
-   332,
+   335,
    "DHCP and IPAM: failover, network views, discovery"
   ],
   [
-   383,
+   385,
    "Threat Defense: DNS-layer security and intelligence"
   ],
   [
-   436,
+   438,
    "Automation and logging: APIs, IaC, SIEM, reporting"
   ],
   [
-   487,
+   489,
    "Module 2: Why Infoblox, and why federal needs it"
   ],
   [
-   507,
+   509,
    "From requirement to capability to Infoblox feature"
   ],
   [
-   561,
+   563,
    "FedRAMP scope: what the Moderate listing covers"
   ],
   [
-   613,
+   616,
    "Trinzic hardware against the workbook's design"
   ],
   [
-   666,
+   669,
    "Trinzic alone, or with cloud DDI?"
   ],
   [
-   724,
+   727,
    "Assurance: baselines, FIPS 140, NIAP and SP 800-81r3"
   ],
   [
-   788,
+   792,
    "A fair comparison: dedicated DDI and native clouds"
   ],
   [
-   845,
+   849,
    "Risks: certifications, vulnerabilities, authorization"
   ],
   [
-   897,
+   901,
    "Risks: cost, capacity, features, and procurement asks"
   ],
   [
-   947,
+   951,
    "Module 3: Divisions on NIOS"
   ],
   [
-   965,
+   969,
    "The NIOS permission model: deny first, most specific"
   ],
   [
-   1014,
+   1018,
    "Scoping an admin group to one division"
   ],
   [
-   1060,
+   1064,
    "Network views, DNS views and extensible attributes"
   ],
   [
-   1110,
+   1115,
    "Approval workflow, and the CSV import gap"
   ],
   [
-   1158,
+   1163,
    "Admin sign-in: PIV, SAML with Entra, directories"
   ],
   [
-   1206,
+   1211,
    "Microsoft servers, what stays central, and reporting"
   ],
   [
-   1258,
+   1263,
    "Separating DNS, DHCP and IPAM by team"
   ],
   [
-   1311,
+   1316,
    "Service teams and divisions together"
   ],
   [
-   1362,
+   1366,
    "Module 4: Universal DDI divisions and operating model"
   ],
   [
-   1380,
+   1385,
    "Universal DDI: access views, IP spaces, federation"
   ],
   [
-   1433,
+   1438,
    "Four delegation patterns and their trade-offs"
   ],
   [
-   1485,
+   1489,
    "Worked example: four divisions on one Grid"
   ],
   [
-   1535,
+   1540,
    "Who does what: the DDI responsibility matrix"
   ],
   [
-   1587,
+   1592,
    "Rollout sequence, decisions and next steps"
   ]
  ],
@@ -12811,11 +12811,11 @@
    "vNIOS or BIND, and which BIND to run"
   ],
   [
-   214,
+   213,
    "Three roles, kept apart"
   ],
   [
-   260,
+   259,
    "Placement and high availability in each cloud"
   ],
   [
@@ -12823,7 +12823,7 @@
    "Forwarding to and from the native resolver"
   ],
   [
-   378,
+   377,
    "An illustrative forwarder configuration"
   ],
   [
@@ -12843,7 +12843,7 @@
    "Patching, settings and hardening baselines"
   ],
   [
-   697,
+   696,
    "Who owns the configuration: Git and Ansible"
   ],
   [
@@ -12851,11 +12851,11 @@
    "The alignment checklist: seven questions"
   ],
   [
-   823,
+   822,
    "Federal mapping: configuration and inventory"
   ],
   [
-   895,
+   894,
    "Federal mapping: resolution, logging and Protective DNS"
   ],
   [
@@ -13365,27 +13365,27 @@
    "What Trinzic alone sees in the clouds, and can't control"
   ],
   [
-   205,
+   206,
    "Option A: vNIOS members inside each cloud"
   ],
   [
-   261,
+   262,
    "Option B: the Grid joined to Universal DDI"
   ],
   [
-   311,
+   312,
    "Option C: Trinzic alongside native cloud DNS"
   ],
   [
-   362,
+   363,
    "The rules that prevent split-brain"
   ],
   [
-   410,
+   411,
    "Which option fits your agency? Design guidance"
   ],
   [
-   464,
+   469,
    "Where this fits the workbook, and next steps"
   ]
  ],
@@ -13871,31 +13871,31 @@
    "What you'll be able to do in Module 2"
   ],
   [
-   167,
+   170,
    "The anatomy of a check: five parts"
   ],
   [
-   228,
+   230,
    "The lesson in the catalog entry: least privilege"
   ],
   [
-   289,
+   292,
    "Rows and outcome: Finding, Warn and Info"
   ],
   [
-   350,
+   352,
    "The safety tests, and where the remediation goes"
   ],
   [
-   410,
+   413,
    "Try it: run the check on the fail fixture"
   ],
   [
-   464,
+   466,
    "Try it: a matching window, then an export"
   ],
   [
-   516,
+   518,
    "Try it: the scope, the tests, and a broken check"
   ],
   [
@@ -13911,7 +13911,7 @@
    "Check yourself: two questions on the check"
   ],
   [
-   748,
+   747,
    "Summary, and next: Module 3, dynamic rules as code"
   ]
  ],
@@ -15020,7 +15020,7 @@
  "Training_DP_Module_5_Narrated": [
   [
    0,
-   "Module 5: Groups, roles and the perimeter"
+   "Module 6: Groups, roles and the perimeter"
   ],
   [
    27,
@@ -15028,7 +15028,7 @@
   ],
   [
    56,
-   "What you'll be able to do in Module 5"
+   "What you'll be able to do in Module 6"
   ],
   [
    99,
@@ -15078,15 +15078,15 @@
  "Training_DP_Module_6_Narrated": [
   [
    0,
-   "Module 6: NTLM and the SPNs"
+   "Module 5: NTLM and the SPNs"
   ],
   [
    29,
    "Why most NTLM is a missing or misplaced name"
   ],
   [
-   65,
-   "What you'll be able to do in Module 6"
+   64,
+   "What you'll be able to do in Module 5"
   ],
   [
    105,
@@ -15133,11 +15133,11 @@
    "The federal requirement and the evidence the ISSO keeps"
   ],
   [
-   622,
+   621,
    "Check yourself: two questions on NTLM and SPNs"
   ],
   [
-   660,
+   659,
    "Summary: find the NTLM, review the fixes"
   ]
  ],
@@ -15191,7 +15191,7 @@
    "Try it: the manifest, the tests and your runs"
   ],
   [
-   519,
+   520,
    "Lab 2: one column-A test application"
   ],
   [
@@ -15221,7 +15221,7 @@
    "What you'll be able to do in Module 8"
   ],
   [
-   123,
+   124,
    "Three places SQL Server touches AD CS"
   ],
   [
@@ -16351,59 +16351,59 @@
    "What you'll be able to do in Module 10"
   ],
   [
-   150,
+   145,
    "The gate: run the lifecycle, and file the output"
   ],
   [
-   211,
+   206,
    "One run, and a baseline that counts only when approved"
   ],
   [
-   268,
+   263,
    "The drift findings: NPI-DRF-01 to NPI-DRF-09"
   ],
   [
-   342,
+   337,
    "The review cycle, and the annual vintage comparison"
   ],
   [
-   404,
+   399,
    "What the ISSO receives: the package, chain, period"
   ],
   [
-   468,
+   463,
    "Try it: the rule, the permissions, two days of runs"
   ],
   [
-   531,
+   526,
    "Try it: read the drift, and compare the vintages"
   ],
   [
-   591,
+   586,
    "Try it: package both days, chained, and verify"
   ],
   [
-   643,
+   634,
    "Try it: assemble the period for the ISSO"
   ],
   [
-   702,
+   693,
    "Try it: break it on purpose, then run the tests"
   ],
   [
-   751,
+   740,
    "Lab 2: three changes in your own test tenant"
   ],
   [
-   805,
+   794,
    "The federal requirement and evidence for Gate G6"
   ],
   [
-   867,
+   856,
    "Check yourself: two questions on drift and evidence"
   ],
   [
-   916,
+   906,
    "Summary, and next: Module 11, test then production"
   ]
  ],
@@ -16479,63 +16479,63 @@
    "Module 12: Migrate a service account"
   ],
   [
-   27,
+   26,
    "Why move one account by hand before you approve a plan"
   ],
   [
-   78,
+   75,
    "What you'll be able to do in Module 12"
   ],
   [
-   126,
+   120,
    "Unit 1: who holds the credential, and who speaks Kerberos"
   ],
   [
-   189,
+   179,
    "Unit 1: the decision path, and the track's rules"
   ],
   [
-   285,
+   271,
    "Unit 2: Migrations A and B, in the order Learn gives"
   ],
   [
-   352,
+   333,
    "Unit 3: Migration C, and what can't move"
   ],
   [
-   416,
+   394,
    "Try it: make the runs, then Learn's steps as tests"
   ],
   [
-   484,
+   458,
    "Try it: check the Kerberos accounts and build the plan"
   ],
   [
-   529,
+   500,
    "Try it: read the two migrations the plan sends"
   ],
   [
-   578,
+   545,
    "Try it: dry-run the plan with its approved hash"
   ],
   [
-   619,
+   583,
    "Try it: Migration C's conversions, then clean up"
   ],
   [
-   677,
+   638,
    "Lab 2: the moves for real, in a test domain"
   ],
   [
-   732,
+   690,
    "The federal requirement, and the evidence for each step"
   ],
   [
-   795,
+   751,
    "Check yourself: two questions on the migrations"
   ],
   [
-   847,
+   800,
    "Summary: one account, by hand, then by plan"
   ]
  ],
@@ -16677,63 +16677,63 @@
    "Module 15: Your first gMSA"
   ],
   [
-   28,
+   37,
    "Why start from nothing"
   ],
   [
-   77,
+   86,
    "What you'll be able to do in Module 15"
   ],
   [
-   122,
+   130,
    "Set up the forest once, in this order"
   ],
   [
-   217,
+   225,
    "The KDS root key: one per forest, and the wait"
   ],
   [
-   260,
+   268,
    "A new gMSA for a new application"
   ],
   [
-   314,
+   322,
    "An SPN only when the new workload needs one"
   ],
   [
-   354,
+   362,
    "Try it: Learn's KDS and gMSA steps on the stand-ins"
   ],
   [
-   398,
+   407,
    "Try it: check the three requests (S1)"
   ],
   [
-   437,
+   446,
    "Try it: what goes to Chapter 06, with no old account"
   ],
   [
-   465,
+   473,
    "Try it: plan the timesheet gMSA (S4)"
   ],
   [
-   504,
+   512,
    "Try it: the same plan, before and after the setup"
   ],
   [
-   539,
+   547,
    "Lab 2: the setup and the gMSA in a test domain"
   ],
   [
-   594,
+   603,
    "The federal requirement and the evidence the ISSO keeps"
   ],
   [
-   661,
+   669,
    "Check yourself: two questions on your first gMSA"
   ],
   [
-   703,
+   712,
    "Summary: set up once, then the standard from day one"
   ]
  ],
@@ -16755,47 +16755,47 @@
    "What Gate 1 asks for: six sub-steps, one record"
   ],
   [
-   220,
+   219,
    "The register: two AD reads, nine Graph, one ARM"
   ],
   [
-   277,
+   276,
    "The reader: five rules every call obeys"
   ],
   [
-   337,
+   336,
    "Risk, the candidate target, stale leads, the hand-off"
   ],
   [
-   401,
+   400,
    "The findings: NPI-INV-01 to NPI-INV-09"
   ],
   [
-   457,
+   456,
    "Try it: Learn's samples, and what the inventory needs"
   ],
   [
-   507,
+   506,
    "Try it: run the inventory, read the HIGH-risk rows"
   ],
   [
-   564,
+   563,
    "Try it: the reader refuses, and the hand-off"
   ],
   [
-   615,
+   613,
    "Lab 2: inventory your own test tenant"
   ],
   [
-   668,
+   666,
    "The federal requirement and evidence for Gate G1"
   ],
   [
-   737,
+   735,
    "Check yourself: two questions on the inventory"
   ],
   [
-   791,
+   790,
    "Summary, and next: Module 2, owners and orphans"
   ]
  ],
@@ -17031,19 +17031,19 @@
    "Try it: a dry run, the apply, and a refusal"
   ],
   [
-   683,
+   679,
    "Lab 2: one real removal in your test tenant"
   ],
   [
-   737,
+   733,
    "The federal requirement and evidence for Gate G4"
   ],
   [
-   801,
+   797,
    "Check yourself: two questions on least privilege"
   ],
   [
-   850,
+   846,
    "Summary, and next: Module 6, Conditional Access"
   ]
  ],
@@ -17197,55 +17197,55 @@
    "What you'll be able to do in Module 8"
   ],
   [
-   164,
+   160,
    "The gate: a parallel run, then disable, never delete"
   ],
   [
-   248,
+   229,
    "Four dispositions from Module 3, and the program's rules"
   ],
   [
-   354,
+   287,
    "The check: NPI-KRB-01 to NPI-KRB-10"
   ],
   [
-   453,
+   364,
    "The plan: one action per account, approved by hash"
   ],
   [
-   522,
+   423,
    "The island list, the reconciliation, the write path"
   ],
   [
-   620,
+   488,
    "Try it: the runs it reads, Learn's steps, the tasks' calls"
   ],
   [
-   694,
+   548,
    "Try it: check nine Kerberos accounts, read the findings"
   ],
   [
-   802,
+   609,
    "Try it: the plan, the island list, the reconciliation"
   ],
   [
-   881,
+   666,
    "Try it: dry-run, apply to the fake, and a refusal"
   ],
   [
-   941,
+   724,
    "Lab 2: a test domain, and a real migration"
   ],
   [
-   1027,
+   784,
    "The federal requirement and evidence for Gate G5"
   ],
   [
-   1111,
+   844,
    "Check yourself: two questions on the Kerberos island"
   ],
   [
-   1183,
+   898,
    "Summary, and next: Module 9, AI agent identities"
   ]
  ],
@@ -17255,63 +17255,63 @@
    "Module 9: Govern AI agent identities"
   ],
   [
-   42,
+   48,
    "Why agents add three things to every gate"
   ],
   [
-   99,
+   107,
    "What you'll be able to do in Module 9"
   ],
   [
-   143,
+   155,
    "Agent ID: blueprints, agent identities, and the stage"
   ],
   [
-   198,
+   217,
    "Decision D-NP6 as data: AgentId or Fallback mode"
   ],
   [
-   241,
+   267,
    "The program's rules the code holds, NP6.1 to NP6.7"
   ],
   [
-   299,
+   325,
    "The checks: NPI-AI-01 to NPI-AI-23"
   ],
   [
-   352,
+   378,
    "The agent CA plan and the separate write path"
   ],
   [
-   410,
+   436,
    "Try it: Learn's samples, permissions, D-NP6 by cloud"
   ],
   [
-   460,
+   486,
    "Try it: check eight AI identities, read the findings"
   ],
   [
-   520,
+   546,
    "Try it: the sponsor fields Chapter 02 recorded"
   ],
   [
-   546,
+   597,
    "Try it: dry-run, apply to the fake, and a refusal"
   ],
   [
-   599,
+   649,
    "Lab 2: one governed agent in your test tenant"
   ],
   [
-   657,
+   707,
    "The federal requirement and evidence for AI agents"
   ],
   [
-   721,
+   771,
    "Check yourself: two questions on agents"
   ],
   [
-   773,
+   822,
    "Summary, and next: Module 10, drift and evidence"
   ]
  ],
@@ -17365,7 +17365,7 @@
    "Lab 2: inventory your own test tenant"
   ],
   [
-   658,
+   659,
    "The federal requirement and evidence for Gate 0"
   ],
   [
@@ -17373,7 +17373,7 @@
    "Check yourself: two questions on the inventory"
   ],
   [
-   773,
+   774,
    "Summary, and next: Module 2, emergency access first"
   ]
  ],
@@ -17679,11 +17679,11 @@
    "Try it: apply to the fake, and see the code refuse"
   ],
   [
-   592,
+   593,
    "Lab 2: test scopes, and a one-day apply role"
   ],
   [
-   646,
+   647,
    "The federal requirement and the evidence for A3.2"
   ],
   [
@@ -17691,7 +17691,7 @@
    "Check yourself: two questions on Azure PIM"
   ],
   [
-   735,
+   736,
    "Summary, and next: Module 7, access reviews"
   ]
  ],
@@ -17763,71 +17763,71 @@
    "Module 8: Evidence and drift for the ISSO"
   ],
   [
-   51,
+   48,
    "Why: evidence for every elevation in the period"
   ],
   [
-   110,
+   108,
    "What you'll be able to do in Module 8"
   ],
   [
-   169,
+   163,
    "State, events, and a chain of windows with no gap"
   ],
   [
-   225,
+   219,
    "The audit findings: PA-AUD-01 to PA-AUD-04"
   ],
   [
-   280,
+   274,
    "Compare by fingerprint, and findings without names"
   ],
   [
-   331,
+   325,
    "The package, the chain, and what the ISSO receives"
   ],
   [
-   375,
+   369,
    "Try it: Learn's queries, and nine read permissions"
   ],
   [
-   420,
+   414,
    "Try it: run two days against the fictional tenant"
   ],
   [
-   474,
+   464,
    "Try it: day two's audit findings, and a baseline"
   ],
   [
-   530,
+   517,
    "Try it: compare the next day: six Tier 0 incidents"
   ],
   [
-   584,
+   572,
    "Try it: draft the issues, then package and verify day two"
   ],
   [
-   635,
+   619,
    "Try it: assemble the period for the ISSO"
   ],
   [
-   695,
+   679,
    "Try it: break it on purpose, then run the tests"
   ],
   [
-   747,
+   726,
    "Lab 2: two live runs, compared, packaged and verified"
   ],
   [
-   809,
+   787,
    "The federal requirement and the evidence for Gate 4"
   ],
   [
-   876,
+   855,
    "Check yourself: two questions on evidence and drift"
   ],
   [
-   921,
+   899,
    "Summary: you've finished the path"
   ]
  ],
@@ -18297,55 +18297,55 @@
    "Module 9: Deploying to test and production"
   ],
   [
-   51,
+   48,
    "One set of commands, run twice; only the settings change"
   ],
   [
-   113,
+   107,
    "What you'll be able to do in Module 9"
   ],
   [
-   168,
+   159,
    "The settings file, and the kit's only writes"
   ],
   [
-   241,
+   228,
    "The pre-flight: seven checks, reads only"
   ],
   [
-   307,
+   291,
    "Stage 1: test, in nine steps"
   ],
   [
-   376,
+   356,
    "The go/no-go, and production's dry-run week"
   ],
   [
-   445,
+   422,
    "Try it: the test stage's pre-flight and weekly run"
   ],
   [
-   511,
+   485,
    "Try it: the stage check passes, then PF-07"
   ],
   [
-   575,
+   544,
    "Try it: plans in reverse, and a hash nobody approved"
   ],
   [
-   641,
+   609,
    "Lab 2: the test stage, then production"
   ],
   [
-   704,
+   668,
    "The federal requirement and evidence for deploying"
   ],
   [
-   773,
+   734,
    "Check yourself: two questions on deploying"
   ],
   [
-   820,
+   779,
    "Summary: you've finished the Provider Notices path"
   ]
  ],

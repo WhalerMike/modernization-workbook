@@ -67,17 +67,17 @@ const SS = "Check and summary";
     "Explain why the drift run compares with a baseline only when a reviewer approved its SHA-256",
     "Read the drift findings, and say when a credential counts as added inside the pipeline",
     "Compare two AI use-case inventory vintages against the register",
-    "Package two runs, chained, verify one with sha256sum, and assemble a period for the ISSO",
+    "Package two runs, chained, verify one against its SHA256SUMS file, and assemble a period for the ISSO",
     "Show that an edited file and a package chained out of order are both refused",
   ], [
     "Modules 1 and 2: the drift run runs Chapters 01 and 02 unchanged",
     "Module 4: the credential log decides what's inside the pipeline",
     "Module 9: sponsor attestations and the vintage",
-    "Lab 1: PowerShell 7 with Pester 5; Python 3.10+ with pytest and PyYAML; sha256sum",
+    "Lab 1: PowerShell 7 with Pester 5; Python 3.10+ with pytest and PyYAML",
   ], 75);
   sources(s, "Sources: Module 10, \"Learning objectives,\" \"Prerequisites\"; learning path index, \"What you need for the labs.\"");
   notes(s,
-`Here's what you'll be able to do by the end of this module, which takes about seventy-five minutes with the lab. You'll explain why the drift run compares with a baseline only when a reviewer approved its hash. You'll read the drift findings, and say when a credential counts as added inside the pipeline. You'll compare two vintages of the A I use-case inventory against the register. You'll package two runs, chained, verify one with the checksum tool, and assemble a period for the ISSO. And you'll show that an edited file and a package chained out of order are both refused. Before you start: Modules 1 and 2, because the drift run runs their code unchanged; Module 4, for the credential log; and Module 9. Lab 1 also needs Python with pytest and PyYAML, and a shell with sha two fifty-six sum.`,
+`Here's what you'll be able to do by the end of this module, which takes about seventy-five minutes with the lab. You'll explain why the drift run compares with a baseline only when a reviewer approved its hash. You'll read the drift findings, and say when a credential counts as added inside the pipeline. You'll compare two vintages of the A I use-case inventory against the register. You'll package two runs, chained, verify one against its checksum file, and assemble a period for the ISSO. And you'll show that an edited file and a package chained out of order are both refused. Before you start: Modules 1 and 2, because the drift run runs their code unchanged; Module 4, for the credential log; and Module 9. Lab 1 also needs Python with pytest and PyYAML.`,
   `${M} — Unit "Learning objectives," "Prerequisites"; learning path index — "What you need for the labs."`);
 }
 endModule(SI);

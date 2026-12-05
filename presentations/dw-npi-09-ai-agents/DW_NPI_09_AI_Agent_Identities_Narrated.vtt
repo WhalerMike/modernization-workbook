@@ -189,678 +189,678 @@ Sponsors are real employees, and a transfer
 has ten business days to be confirmed.
 
 40
-00:02:37.994 --> 00:02:40.780
+00:02:37.994 --> 00:02:41.270
 And drift is watched, with priorities.
 
 41
-00:02:44.530 --> 00:02:47.918
+00:02:48.010 --> 00:02:51.398
 Microsoft gives you more samples
 here than in most chapters.
 
 42
-00:02:47.918 --> 00:02:51.571
+00:02:51.398 --> 00:02:55.051
 There's a walk-through that
 creates a blueprint with a sponsor,
 
 43
-00:02:51.571 --> 00:02:55.368
+00:02:55.051 --> 00:02:58.848
 an owner and credentials; samples
 for inheritable permissions;
 
 44
-00:02:55.368 --> 00:02:57.875
+00:02:58.848 --> 00:03:01.355
 three agent Conditional Access policies;
 
 45
-00:02:57.875 --> 00:03:01.743
+00:03:01.355 --> 00:03:05.223
 and Graph requests to list
 blueprints, agents and their sponsors.
 
 46
-00:03:01.743 --> 00:03:05.647
+00:03:05.223 --> 00:03:09.127
 There's also a PowerShell module,
 but the chapter calls Graph
 
 47
-00:03:05.647 --> 00:03:09.317
+00:03:09.127 --> 00:03:12.797
 directly so every request sits
 in its reviewed call list.
 
 48
-00:03:09.317 --> 00:03:15.027
+00:03:12.797 --> 00:03:18.507
 Two sets of pages are pinned, eleven files
 in all, and a harness sends every sample,
 
 49
-00:03:15.027 --> 00:03:20.660
+00:03:18.507 --> 00:03:24.140
 unmodified, to a fake Graph so the
 chapter's own checks can run on the result.
 
 50
-00:03:24.410 --> 00:03:27.698
+00:03:27.890 --> 00:03:31.178
 The list requests are a good
 model, but they stop short.
 
 51
-00:03:27.698 --> 00:03:31.618
+00:03:31.178 --> 00:03:35.098
 They read one page, and a page
 holds at most a hundred agents,
 
 52
-00:03:31.618 --> 00:03:33.660
+00:03:35.098 --> 00:03:37.140
 so a bigger tenant is half-read.
 
 53
-00:03:33.660 --> 00:03:35.910
+00:03:37.140 --> 00:03:39.390
 They hard-code the worldwide host.
 
 54
-00:03:35.910 --> 00:03:38.571
+00:03:39.390 --> 00:03:42.051
 The agent sponsor
 request returns IDs only,
 
 55
-00:03:38.571 --> 00:03:41.675
+00:03:42.051 --> 00:03:45.155
 and names only a write
 permission for what is a read,
 
 56
-00:03:41.675 --> 00:03:46.110
+00:03:45.155 --> 00:03:49.590
 so the code expands sponsors on the
 list under a read permission instead.
 
 57
-00:03:46.110 --> 00:03:50.079
+00:03:49.590 --> 00:03:53.559
 And the blueprint sample makes
 the same person sponsor and owner,
 
 58
-00:03:50.079 --> 00:03:54.122
+00:03:53.559 --> 00:03:57.602
 meaning whoever decides an agent
 should exist also holds its keys.
 
 59
-00:03:54.122 --> 00:03:55.810
+00:03:57.602 --> 00:03:59.290
 The code flags that.
 
 60
-00:03:59.560 --> 00:04:01.672
+00:04:03.040 --> 00:04:05.152
 The rest of the gaps are about safety.
 
 61
-00:04:01.672 --> 00:04:05.513
+00:04:05.152 --> 00:04:08.993
 The blueprint sample adds a password
 next to the managed identity,
 
 62
-00:04:05.513 --> 00:04:08.585
+00:04:08.993 --> 00:04:12.065
 which Learn itself doesn't
 recommend for production.
 
 63
-00:04:08.585 --> 00:04:11.390
+00:04:12.065 --> 00:04:14.870
 The inheritance sample
 starts with allow-all,
 
 64
-00:04:11.390 --> 00:04:15.523
+00:04:14.870 --> 00:04:19.003
 so every future grant to the
 blueprint quietly reaches every agent.
 
 65
-00:04:15.523 --> 00:04:21.172
+00:04:19.003 --> 00:04:24.652
 The pages disagree on a path and a limit,
 so the code follows the API reference.
 
 66
-00:04:21.172 --> 00:04:24.225
+00:04:24.652 --> 00:04:27.705
 And the block-all-agents
 policy has no exclusion,
 
 67
-00:04:24.225 --> 00:04:27.735
+00:04:27.705 --> 00:04:31.215
 so if you enforced it, you'd
 block the approved agents too.
 
 68
-00:04:27.735 --> 00:04:31.104
+00:04:31.215 --> 00:04:34.584
 So the verdict: use the reads
 and the credential model,
 
 69
-00:04:31.104 --> 00:04:34.750
+00:04:34.584 --> 00:04:38.230
 and never enforce that
 block without its exclusion.
 
 70
-00:04:38.500 --> 00:04:39.725
+00:04:41.980 --> 00:04:43.205
 What does the code add?
 
 71
-00:04:39.725 --> 00:04:44.034
+00:04:43.205 --> 00:04:47.514
 Its own module, a read-only entry
 script and a separate write path,
 
 72
-00:04:44.034 --> 00:04:48.750
+00:04:47.514 --> 00:04:52.230
 plus the decision table, the program's
 rules and two reviewed policies.
 
 73
-00:04:48.750 --> 00:04:52.112
+00:04:52.230 --> 00:04:55.592
 It builds on Chapters 1
 and 2 and changes neither.
 
 74
-00:04:52.112 --> 00:04:54.834
+00:04:55.592 --> 00:04:58.314
 The inputs are where accountability lives:
 
 75
-00:04:54.834 --> 00:04:58.841
+00:04:58.314 --> 00:05:02.321
 the Chief AI Officer's use-case
 inventory, the handshake records,
 
 76
-00:04:58.841 --> 00:05:02.923
+00:05:02.321 --> 00:05:06.403
 HR's mover and leaver events with
 each new sponsor's confirmation,
 
 77
-00:05:02.923 --> 00:05:06.174
+00:05:06.403 --> 00:05:09.654
 and the change board's
 approved credential changes.
 
 78
-00:05:06.174 --> 00:05:08.628
+00:05:09.654 --> 00:05:12.108
 One setting has no Graph property at all,
 
 79
-00:05:08.628 --> 00:05:13.530
+00:05:12.108 --> 00:05:17.010
 so a person reads it in the admin center
 and records the reading with a date.
 
 80
-00:05:17.280 --> 00:05:20.718
+00:05:20.760 --> 00:05:24.198
 There are twenty-three rules, so
 let's take them in two halves.
 
 81
-00:05:20.718 --> 00:05:24.980
+00:05:24.198 --> 00:05:28.460
 The first half covers how an agent
 comes to exist and who answers for it.
 
 82
-00:05:24.980 --> 00:05:28.830
+00:05:28.460 --> 00:05:32.310
 Creation must be closed, with
 a recent reading to prove it.
 
 83
-00:05:28.830 --> 00:05:32.532
+00:05:32.310 --> 00:05:36.012
 Every identity with a record
 needs a complete handshake,
 
 84
-00:05:32.532 --> 00:05:35.367
+00:05:36.012 --> 00:05:38.847
 made before the agent
 was created, not after.
 
 85
-00:05:35.367 --> 00:05:39.970
+00:05:38.847 --> 00:05:43.450
 Every agent needs a real sponsor, an
 enabled employee, plus a group, and a
 
 86
-00:05:39.970 --> 00:05:45.367
+00:05:43.450 --> 00:05:48.847
 technical owner who isn't the sponsor, and
 the directory must agree with the record.
 
 87
-00:05:45.367 --> 00:05:48.420
+00:05:48.847 --> 00:05:51.900
 Then the credential rules:
 no production secrets,
 
 88
-00:05:48.420 --> 00:05:51.010
+00:05:51.900 --> 00:05:54.490
 and a certificate only with a reason.
 
 89
-00:05:54.810 --> 00:05:58.585
+00:05:58.290 --> 00:06:02.065
 The second half is about what an
 agent holds and how it's watched.
 
 90
-00:05:58.585 --> 00:06:01.159
+00:06:02.065 --> 00:06:04.639
 Inheritance and directory
 roles come first:
 
 91
-00:06:01.159 --> 00:06:05.131
+00:06:04.639 --> 00:06:08.611
 any directory role is a finding unless
 it's recorded with an end date,
 
 92
-00:06:05.131 --> 00:06:07.826
+00:06:08.611 --> 00:06:11.306
 because Microsoft's list
 of roles an agent may
 
 93
-00:06:07.826 --> 00:06:10.947
+00:06:11.306 --> 00:06:14.427
 hold includes some the
 program counts as privileged.
 
 94
-00:06:10.947 --> 00:06:15.438
+00:06:14.427 --> 00:06:18.918
 Then the sponsor clock: ten business
 days, counted around federal holidays,
 
 95
-00:06:15.438 --> 00:06:18.842
+00:06:18.918 --> 00:06:22.322
 and an unconfirmed transfer
 means the agent is orphaned
 
 96
-00:06:18.842 --> 00:06:21.811
+00:06:22.322 --> 00:06:25.291
 and goes to Chapter 2's
 rule, where a person decides.
 
 97
-00:06:21.811 --> 00:06:26.155
+00:06:25.291 --> 00:06:29.635
 Then the two policies, how approved
 agents are excluded from the block,
 
 98
-00:06:26.155 --> 00:06:30.426
+00:06:29.635 --> 00:06:33.906
 by name in G C C until custom security
 attributes are confirmed there,
 
 99
-00:06:30.426 --> 00:06:33.220
+00:06:33.906 --> 00:06:35.600
 and the three top-priority drift checks.
 
 100
-00:06:37.020 --> 00:06:41.708
+00:06:35.600 --> 00:06:40.288
 The only thing this chapter ever writes
 is the two agent policies, report-only.
 
 101
-00:06:41.708 --> 00:06:44.597
+00:06:40.288 --> 00:06:43.177
 The plan compares the reviewed
 files with the tenant,
 
 102
-00:06:44.597 --> 00:06:47.737
+00:06:43.177 --> 00:06:46.317
 and where the program's
 decision says agent Conditional
 
 103
-00:06:47.737 --> 00:06:50.944
+00:06:46.317 --> 00:06:49.524
 Access isn't published, it
 simply marks them not available.
 
 104
-00:06:50.944 --> 00:06:55.421
+00:06:49.524 --> 00:06:54.001
 The write path refuses unless the plan
 is the approved one, recent, and for
 
 105
-00:06:55.421 --> 00:07:00.345
+00:06:54.001 --> 00:06:58.925
 this tenant, and every write creates a
 report-only block policy and nothing else.
 
 106
-00:07:00.345 --> 00:07:05.748
+00:06:58.925 --> 00:07:04.328
 In G C C, until a tenant check confirms
 custom security attributes, the block policy
 
 107
-00:07:05.748 --> 00:07:10.833
+00:07:04.328 --> 00:07:09.413
 names the approved agents one by one:
 exactly those with a complete handshake.
 
 108
-00:07:10.833 --> 00:07:14.683
+00:07:09.413 --> 00:07:13.263
 It runs as a person with the
 Conditional Access administrator role.
 
 109
-00:07:14.683 --> 00:07:19.360
+00:07:13.263 --> 00:07:12.140
 And it never turns a policy on; that
 waits until the feature leaves preview.
 
 110
-00:07:23.160 --> 00:07:24.273
+00:07:12.140 --> 00:07:13.253
 Who's involved?
 
 111
-00:07:24.273 --> 00:07:25.648
+00:07:13.253 --> 00:07:14.628
 Developers build it.
 
 112
-00:07:25.648 --> 00:07:29.872
+00:07:14.628 --> 00:07:18.852
 The identity governance officer keeps
 the handshakes and confirms orphans.
 
 113
-00:07:29.872 --> 00:07:34.436
+00:07:18.852 --> 00:07:23.416
 The Chief AI Officer's staff keep the
 use-case inventory, security operations
 
 114
-00:07:34.436 --> 00:07:38.572
+00:07:23.416 --> 00:07:27.552
 own the drift findings, and the
 security officers review the evidence.
 
 115
-00:07:38.572 --> 00:07:41.577
+00:07:27.552 --> 00:07:30.557
 The read task holds ten read
 permissions and nothing
 
 116
-00:07:41.577 --> 00:07:44.035
+00:07:30.557 --> 00:07:33.015
 that ends in read-write;
 a test enforces that.
 
 117
-00:07:44.035 --> 00:07:48.694
+00:07:33.015 --> 00:07:37.674
 A person running it also needs the agent
 administrator role unless they own the
 
 118
-00:07:48.694 --> 00:07:52.223
+00:07:37.674 --> 00:07:41.203
 agents, and, where custom security
 attributes are confirmed,
 
 119
-00:07:52.223 --> 00:07:53.635
+00:07:41.203 --> 00:07:42.615
 a reader role to see them.
 
 120
-00:07:53.635 --> 00:07:58.660
+00:07:42.615 --> 00:07:47.640
 The write task holds only the policy
 permissions, in a person's signed-in session.
 
 121
-00:08:01.620 --> 00:08:06.383
+00:07:50.600 --> 00:07:55.363
 Lab 1 runs on a laptop, with
 Chapters 1 and 2's output in place.
 
 122
-00:08:06.383 --> 00:08:11.369
+00:07:55.363 --> 00:08:00.349
 First, send Learn's samples to the fake,
 and read the one test that matters most:
 
 123
-00:08:11.369 --> 00:08:15.644
+00:08:00.349 --> 00:08:04.624
 the block-all-agents policy has
 no exclusion for approved agents.
 
 124
-00:08:15.644 --> 00:08:21.001
+00:08:04.624 --> 00:08:09.982
 Then list each task's permissions, and
 read the decision table for each cloud:
 
 125
-00:08:21.001 --> 00:08:26.358
+00:08:09.982 --> 00:08:15.338
 agent mode in both the worldwide and G C
 C clouds, with each capability's stage.
 
 126
-00:08:26.358 --> 00:08:28.187
+00:08:15.338 --> 00:08:17.167
 Then run the check in G C C.
 
 127
-00:08:28.187 --> 00:08:31.296
+00:08:17.167 --> 00:08:20.276
 Eight AI identities, twenty-two findings,
 
 128
-00:08:31.296 --> 00:08:36.533
+00:08:20.276 --> 00:08:25.513
 four of them top priority, and two
 orphan candidates for Chapter 2.
 
 129
-00:08:39.990 --> 00:08:44.977
+00:08:28.970 --> 00:08:33.957
 Reading the findings, the fictional tenant
 shows almost every way this can go wrong.
 
 130
-00:08:44.977 --> 00:08:49.521
+00:08:33.957 --> 00:08:38.501
 One agent's handshake is incomplete and
 was reviewed a month after the agent
 
 131
-00:08:49.521 --> 00:08:53.777
+00:08:38.501 --> 00:08:42.757
 already existed, and it holds a mail
 administrator role with no end date.
 
 132
-00:08:53.777 --> 00:08:57.464
+00:08:42.757 --> 00:08:46.444
 Its blueprint has a secret,
 inherits every Graph role,
 
 133
-00:08:57.464 --> 00:09:00.815
+00:08:46.444 --> 00:08:49.795
 and had a secret added
 outside any change window.
 
 134
-00:09:00.815 --> 00:09:03.393
+00:08:49.795 --> 00:08:52.373
 Another agent's sponsor left and nobody
 
 135
-00:09:03.393 --> 00:09:06.127
+00:08:52.373 --> 00:08:55.107
 confirmed a new one in
 time, so it's orphaned.
 
 136
-00:09:06.127 --> 00:09:08.675
+00:08:55.107 --> 00:08:57.655
 There's a shadow agent nobody declared,
 
 137
-00:09:08.675 --> 00:09:11.540
+00:08:57.655 --> 00:09:00.520
 and a piloted system
 with no identity at all.
 
 138
-00:09:11.540 --> 00:09:14.940
+00:09:00.520 --> 00:09:03.920
 One agent passes everything,
 which is the target.
 
 139
-00:09:18.740 --> 00:09:20.165
+00:09:07.720 --> 00:09:09.145
 Now the write path.
 
 140
-00:09:20.165 --> 00:09:24.598
+00:09:09.145 --> 00:09:13.578
 The dry run, with the plan's approved
 hash, would send exactly one request: a
 
 141
-00:09:24.598 --> 00:09:27.064
+00:09:13.578 --> 00:09:16.044
 report-only policy for high-risk agents,
 
 142
-00:09:27.064 --> 00:09:30.053
+00:09:16.044 --> 00:09:19.033
 since the other one already
 exists in the tenant.
 
 143
-00:09:30.053 --> 00:09:34.221
+00:09:19.033 --> 00:09:23.201
 It differs, because it excludes an
 agent with no complete handshake,
 
 144
-00:09:34.221 --> 00:09:36.827
+00:09:23.201 --> 00:09:25.807
 and that's a finding for
 a person, not a write.
 
 145
-00:09:36.827 --> 00:09:40.173
+00:09:25.807 --> 00:09:29.153
 Applying it to the fake creates
 that policy, report-only,
 
 146
-00:09:40.173 --> 00:09:44.028
+00:09:29.153 --> 00:09:33.008
 and reminds you to review its
 results before any change of state.
 
 147
-00:09:44.028 --> 00:09:45.928
+00:09:33.008 --> 00:09:34.908
 Then try a hash nobody approved,
 
 148
-00:09:45.928 --> 00:09:49.290
+00:09:34.908 --> 00:09:38.270
 and the write path refuses to
 run a plan nobody reviewed.
 
 149
-00:09:49.290 --> 00:09:51.250
+00:09:38.270 --> 00:09:40.230
 Finally, run the whole suite:
 
 150
-00:09:51.250 --> 00:09:56.160
+00:09:40.230 --> 00:09:45.132
 five hundred sixty-seven tests
 pass, with no tenant and no network.
 
 151
-00:09:59.960 --> 00:10:04.447
+00:09:46.690 --> 00:09:51.177
 Lab 2 uses a licensed test tenant with
 fictional people, never production.
 
 152
-00:10:04.447 --> 00:10:07.143
+00:09:51.177 --> 00:09:53.873
 Read the blueprint-creation
 setting yourself,
 
 153
-00:10:07.143 --> 00:10:11.297
+00:09:53.873 --> 00:09:58.027
 since there's no Graph property for it,
 set it to No, and record the reading.
 
 154
-00:10:11.297 --> 00:10:15.127
+00:09:58.027 --> 00:10:01.857
 Then build one properly governed
 agent from Learn's sample:
 
 155
-00:10:15.127 --> 00:10:19.738
+00:10:01.857 --> 00:10:06.468
 a sponsor who isn't the owner, a managed
 identity credential, a handshake,
 
 156
-00:10:19.738 --> 00:10:22.316
+00:10:06.468 --> 00:10:09.046
 an inventory row, and
 its approval: in G C C,
 
 157
-00:10:22.316 --> 00:10:25.911
+00:10:09.046 --> 00:10:12.641
 the plan adds it by name to
 the block policy's exclusions.
 
 158
-00:10:25.911 --> 00:10:28.315
+00:10:12.641 --> 00:10:15.045
 Run the check with read permissions only,
 
 159
-00:10:28.315 --> 00:10:31.711
+00:10:15.045 --> 00:10:18.441
 compare the policy shape with
 one made in the admin center,
 
 160
-00:10:31.711 --> 00:10:35.672
+00:10:18.441 --> 00:10:22.402
 apply the plan as a person, and
 confirm both policies are report-only.
 
 161
-00:10:35.672 --> 00:10:37.910
+00:10:22.402 --> 00:10:24.627
 Then remove it all by hand.
 
 162
-00:10:41.660 --> 00:10:44.497
+00:10:25.990 --> 00:10:28.827
 Agents make every familiar danger faster.
 
 163
-00:10:44.497 --> 00:10:49.198
+00:10:28.827 --> 00:10:33.528
 Open creation means whoever builds an
 agent becomes its sponsor and owner.
 
 164
-00:10:49.198 --> 00:10:54.098
+00:10:33.528 --> 00:10:38.428
 A secret on a blueprint isn't one
 credential, it's every agent made from it.
 
 165
-00:10:54.098 --> 00:10:59.273
+00:10:38.428 --> 00:10:43.603
 Allow-all inheritance turns one future
 grant into a grant to every agent.
 
 166
-00:10:59.273 --> 00:11:03.298
+00:10:43.603 --> 00:10:47.628
 A sponsor who leaves unnoticed
 leaves an agent nobody answers for.
 
 167
-00:11:03.298 --> 00:11:07.260
+00:10:47.628 --> 00:10:51.590
 And preview features bring their
 own risks: enforcing a policy on a
 
 168
-00:11:07.260 --> 00:11:11.511
+00:10:51.590 --> 00:10:55.841
 feature that can still change, or
 assuming a cloud has objects it doesn't.
 
 169
-00:11:11.511 --> 00:11:15.185
+00:10:55.841 --> 00:10:59.515
 Each danger has a guard
 that runs every week.
 
 170
-00:11:19.520 --> 00:11:20.870
+00:11:03.850 --> 00:11:05.200
 Here's what done looks like.
 
 171
-00:11:20.870 --> 00:11:23.945
+00:11:05.200 --> 00:11:08.275
 Creation is closed and
 the reading is recent.
 
 172
-00:11:23.945 --> 00:11:28.219
+00:11:08.275 --> 00:11:12.549
 Every production agent had its
 handshake reviewed before it existed,
 
 173
-00:11:28.219 --> 00:11:31.682
+00:11:12.549 --> 00:11:16.012
 with a real employee sponsor,
 a group, and a separate owner.
 
 174
-00:11:31.682 --> 00:11:36.178
+00:11:16.012 --> 00:11:20.508
 No production blueprint holds a
 secret, nothing inherits every role,
 
 175
-00:11:36.178 --> 00:11:39.095
+00:11:20.508 --> 00:11:23.425
 and no agent holds a
 standing directory role.
 
 176
-00:11:39.095 --> 00:11:43.720
+00:11:23.425 --> 00:11:28.050
 Every sponsor transfer was confirmed
 on time, or handed to the orphan rule.
 
 177
-00:11:43.720 --> 00:11:49.145
+00:11:28.050 --> 00:11:33.475
 Both policies are report-only and reviewed,
 and no top-priority drift is open.
 
 178
-00:11:49.145 --> 00:11:51.765
+00:11:33.475 --> 00:11:36.095
 Next, Chapter 10 brings it all together:
 
 179
-00:11:51.765 --> 00:11:54.795
+00:11:36.095 --> 00:11:39.125
 drift and evidence for
 the security officer.
 
 180
-00:11:54.795 --> 00:11:55.950
+00:11:39.125 --> 00:11:40.280
 Thanks for watching.

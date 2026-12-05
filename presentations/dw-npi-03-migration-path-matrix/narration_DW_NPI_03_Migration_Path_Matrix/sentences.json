@@ -387,23 +387,23 @@
  ],
  "16": [
   [
-   0.05,
-   6.025,
+   0.1,
+   5.675,
    "Lab 2 moves to a test tenant with fictional people, never production, and it still only reads."
   ],
   [
-   6.075,
-   6.0,
-   "You grant the same two read permissions, write a small set of inputs for the test accounts, and run it."
+   5.725,
+   8.925,
+   "A lab tool grants Chapter 1's test app the two read permissions; you write a small set of inputs for the test accounts, starting from the fixture's files, and run it."
   ],
   [
-   12.075,
-   14.025,
+   14.65,
+   12.95,
    "Then come two checks the chapter couldn't settle from the documentation: what the license read actually shows in a G C C tenant, including whether a trial appears, and which identities the Conditional Access screen really lets you pick."
   ],
   [
-   26.1,
-   4.338,
+   27.6,
+   4.3,
    "Record both, discard the draft policy, and back everything out."
   ]
  ],

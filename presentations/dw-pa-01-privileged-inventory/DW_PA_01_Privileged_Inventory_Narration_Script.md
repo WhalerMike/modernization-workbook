@@ -62,7 +62,7 @@ Reading the findings is where the rules become real. Seven rows are standing pri
 
 ## Slide 16 — Lab 2: a test tenant, read-only, cross-checked
 
-Lab 2 moves to a test tenant with fictional people, never production, and it only reads. You register the app in the tenant's own cloud with a certificate, grant exactly the five permissions plus Reader on a test subscription, sign in, and run. Then comes the useful part: download the admin center's list of assignments, as Learn describes, and compare. Every active row should be in the inventory, and the inventory should also hold the eligible rows the download can't see. Check the two assumptions the fixture made, then back everything out.
+Lab 2 moves to a test tenant with fictional people, never production, and it only reads. The kit's lab tools register the app in the tenant's own cloud with a test certificate and grant exactly the five permissions; add Reader on a test subscription, sign in, and run. Then comes the useful part: download the admin center's list of assignments, as Learn describes, and compare. Every active row should be in the inventory, and the inventory should also hold the eligible rows the download can't see. Check the two assumptions the fixture made, then back everything out.
 
 ## Slide 17 — Dangers, and the guard for each
 

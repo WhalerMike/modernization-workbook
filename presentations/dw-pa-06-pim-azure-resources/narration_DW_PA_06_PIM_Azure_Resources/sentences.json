@@ -432,28 +432,33 @@
  ],
  "16": [
   [
-   0.05,
-   4.562,
+   0.1,
+   4.362,
    "Lab 2 moves to a test tenant and a test subscription, never production."
   ],
   [
-   4.612,
-   10.812,
-   "You give a reader app nothing but Reader, write a small desired state with one hand-made standing Owner to convert, and plan liv, comparing what the code read with what the admin center shows."
+   4.412,
+   5.1,
+   "A kit lab tool makes the app, with no Graph permission, and you give it nothing but Reader."
   ],
   [
-   15.425,
-   6.688,
+   9.512,
+   10.287,
+   "You write a small desired state, from the fixture's own file, with one hand-made standing Owner to convert, and plan liv, comparing what the code read with what the admin center shows."
+  ],
+  [
+   19.8,
+   6.312,
    "Then you grant the write role for a single day, apply, and activate as the test user to see the approval flow."
   ],
   [
-   22.113,
-   4.688,
-   "There's also a small experiment to settle an open question about the narrower role."
+   26.113,
+   4.9,
+   "There's also a small scripted experiment to settle an open question about the narrower role."
   ],
   [
-   26.8,
-   5.963,
+   31.012,
+   5.8,
    "And to back it out, wait five minutes first: Learn says a new assignment can't be removed sooner."
   ]
  ],

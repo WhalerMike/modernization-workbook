@@ -761,66 +761,67 @@ Only the plan's three write actions ever
 change anything, and only after review.
 
 159
-00:10:20.380 --> 00:10:23.580
+00:10:20.430 --> 00:10:23.542
 Step seven dry-runs the plan
 with its approved hash.
 
 160
-00:10:23.580 --> 00:10:25.892
+00:10:23.542 --> 00:10:25.531
 It would send four writes, in order.
 
 161
-00:10:25.892 --> 00:10:30.142
+00:10:25.531 --> 00:10:29.567
 First, Disable A D Account for
 conversion one's legacy account.
 
 162
-00:10:30.142 --> 00:10:31.917
+00:10:29.567 --> 00:10:31.506
 Disabled, not deleted.
 
 163
-00:10:31.917 --> 00:10:35.593
+00:10:31.506 --> 00:10:35.005
 Then a post of an application's
 federated credential to Graph.
 
 164
-00:10:35.593 --> 00:10:39.045
+00:10:35.005 --> 00:10:38.344
 Then a put of the user-assigned
 identity, id webfront,
 
 165
-00:10:39.045 --> 00:10:42.417
+00:10:38.344 --> 00:10:41.605
 to Resource Manager, before
 a put of its credential.
 
 166
-00:10:42.417 --> 00:10:46.954
+00:10:41.605 --> 00:10:45.780
 The identity always comes before
 its credential, one write at a time.
 
 167
-00:10:46.954 --> 00:10:52.130
+00:10:45.780 --> 00:10:50.468
 Step eight applies the plan to the fake,
 and all four are sent, in the same order.
 
 168
-00:10:52.130 --> 00:10:57.055
+00:10:50.468 --> 00:10:55.267
 Then it tries a hash nobody approved,
 all zeros, and the write path refuses:
 
 169
-00:10:57.055 --> 00:11:01.980
+00:10:55.267 --> 00:11:00.067
 the plan's hash isn't the approved one,
 so it won't run a plan nobody reviewed.
 
 170
-00:11:01.980 --> 00:11:06.880
+00:11:00.067 --> 00:11:04.592
 Step nine runs every test: five
-hundred eleven pass, none fail.
+hundred sixty-seven pass, none fail.
 
 171
-00:11:06.880 --> 00:11:09.090
-Then delete the output folder.
+00:11:04.592 --> 00:11:09.010
+There's nothing to clean up: the run's
+results stay in their own dated folder.
 
 172
 00:11:12.930 --> 00:11:17.573

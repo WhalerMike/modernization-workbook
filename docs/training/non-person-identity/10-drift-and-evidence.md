@@ -46,7 +46,7 @@ After this module, you'll be able to:
 - explain why the drift run compares with a baseline only when a reviewer approved its SHA-256;
 - read the drift findings, and say when a credential counts as added inside the pipeline;
 - compare two AI use-case inventory vintages against the register;
-- package two runs, chained, verify a package with `sha256sum`, and assemble a period for the ISSO;
+- package two runs, chained, verify a package against its SHA256SUMS file, and assemble a period for the ISSO;
 - show that an edited file and a package chained out of order are both refused.
 
 ## Prerequisites (1 minute)

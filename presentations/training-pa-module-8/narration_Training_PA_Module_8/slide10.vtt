@@ -1,68 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.162
+00:00:00.100 --> 00:00:03.013
 Step four reads the second
 day's audit findings.
 
 2
-00:00:03.162 --> 00:00:04.951
+00:00:03.013 --> 00:00:04.912
 Three, all Tier 0.
 
 3
-00:00:04.951 --> 00:00:09.463
+00:00:04.912 --> 00:00:09.125
 Audit oh one: a Privileged Role
 Administrator assigned outside PIM.
 
 4
-00:00:09.463 --> 00:00:14.113
+00:00:09.125 --> 00:00:13.125
 Audit oh two: a Global Administrator
 activation with no approval.
 
 5
-00:00:14.113 --> 00:00:18.263
+00:00:13.125 --> 00:00:17.125
 And audit oh four: a Global
 Administrator role setting change.
 
 6
-00:00:18.263 --> 00:00:22.450
+00:00:17.125 --> 00:00:20.962
 Open the events file and you'll
 see object I D's, no names.
 
 7
-00:00:22.450 --> 00:00:26.638
-Step five moves to a POSIX shell,
-in the drift pipeline folder.
+00:00:20.962 --> 00:00:24.250
+Step five stays in the same
+PowerShell window and moves
 
 8
-00:00:26.638 --> 00:00:31.144
+00:00:24.250 --> 00:00:27.537
+to the drift pipeline folder
+beside privileged access.
+
+9
+00:00:27.537 --> 00:00:31.730
 Two variables name the two days' runs:
 the repository's copies of the ones
 
-9
-00:00:31.144 --> 00:00:35.575
+10
+00:00:31.730 --> 00:00:35.850
 you made in step three, and a Pester
 test checks them against a fresh run.
 
-10
-00:00:35.575 --> 00:00:39.100
+11
+00:00:35.850 --> 00:00:38.943
 Compare day one with nothing
 before it: it's a baseline,
 
-11
-00:00:39.100 --> 00:00:43.025
+12
+00:00:38.943 --> 00:00:42.387
 with twenty-six new findings,
 and the compare exits with two.
 
-12
-00:00:43.025 --> 00:00:44.475
+13
+00:00:42.387 --> 00:00:43.826
 Then package day one.
 
-13
-00:00:44.475 --> 00:00:47.989
-The package prints its
-evidence manifest hash,
-
 14
-00:00:47.989 --> 00:00:51.020
-starting e one oh d eight five four three.
+00:00:43.826 --> 00:00:49.540
+The package prints its evidence manifest
+hash, starting two oh eight f four d six f.

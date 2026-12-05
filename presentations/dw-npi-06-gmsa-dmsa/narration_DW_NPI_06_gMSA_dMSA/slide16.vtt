@@ -56,6 +56,6 @@ Then run the next plan to start the
 migration and watch the Kerberos events.
 
 12
-00:00:41.475 --> 00:00:45.310
+00:00:41.475 --> 00:00:45.300
 After thirty days, complete
 it, or back it out by hand.

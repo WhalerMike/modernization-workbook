@@ -123,7 +123,7 @@ On the directory side, the disables go only
 to the domain you name, and one detail
 
 26
-00:01:43.878 --> 00:01:49.490
+00:01:43.878 --> 00:01:49.438
 to remember: the disable command won't work
 against a read-only domain controller.
 

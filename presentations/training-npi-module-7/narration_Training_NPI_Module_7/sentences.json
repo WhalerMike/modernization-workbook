@@ -696,59 +696,59 @@
  ],
  "12": [
   [
-   0.05,
-   3.2,
+   0.1,
+   3.112,
    "Step seven dry-runs the plan with its approved hash."
   ],
   [
-   3.25,
-   2.312,
+   3.163,
+   2.038,
    "It would send four writes, in order."
   ],
   [
-   5.562,
-   4.25,
+   5.2,
+   4.037,
    "First, Disable A D Account for conversion one's legacy account."
   ],
   [
-   9.812,
-   1.775,
+   9.238,
+   1.938,
    "Disabled, not deleted."
   ],
   [
-   11.588,
-   3.675,
+   11.175,
+   3.5,
    "Then a post of an application's federated credential to Graph."
   ],
   [
-   15.262,
-   6.825,
+   14.675,
+   6.6,
    "Then a put of the user-assigned identity, id webfront, to Resource Manager, before a put of its credential."
   ],
   [
-   22.087,
-   4.537,
+   21.275,
+   4.175,
    "The identity always comes before its credential, one write at a time."
   ],
   [
-   26.625,
-   5.175,
+   25.45,
+   4.688,
    "Step eight applies the plan to the fake, and all four are sent, in the same order."
   ],
   [
-   31.8,
-   9.85,
+   30.137,
+   9.6,
    "Then it tries a hash nobody approved, all zeros, and the write path refuses: the plan's hash isn't the approved one, so it won't run a plan nobody reviewed."
   ],
   [
-   41.65,
-   4.9,
-   "Step nine runs every test: five hundred eleven pass, none fail."
+   39.737,
+   4.525,
+   "Step nine runs every test: five hundred sixty-seven pass, none fail."
   ],
   [
-   46.55,
-   1.837,
-   "Then delete the output folder."
+   44.263,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ]
 }

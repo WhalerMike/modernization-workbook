@@ -1,108 +1,108 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.600
+00:00:00.100 --> 00:00:02.613
 Next in Unit 1 is the decision path.
 
 2
-00:00:02.600 --> 00:00:07.001
+00:00:02.613 --> 00:00:06.495
 Answer questions one to eight in
 order; the first yes is the target,
 
 3
-00:00:07.001 --> 00:00:10.587
+00:00:06.495 --> 00:00:09.700
 and each target lines up with
 a Chapter 3 disposition.
 
 4
-00:00:10.587 --> 00:00:15.013
+00:00:09.700 --> 00:00:13.800
 An account that's disabled, unused
 or without an owner is retired.
 
 5
-00:00:15.013 --> 00:00:17.929
+00:00:13.800 --> 00:00:16.668
 A workload on Azure gets
 a managed identity;
 
 6
-00:00:17.929 --> 00:00:20.603
+00:00:16.668 --> 00:00:19.298
 one in CI/CD gets a federated credential;
 
 7
-00:00:20.603 --> 00:00:25.952
+00:00:19.298 --> 00:00:24.557
 one on premises that calls Graph gets the
 Arc identity or a certificate, and if it
 
 8
-00:00:25.952 --> 00:00:31.462
+00:00:24.557 --> 00:00:29.975
 also needs Kerberos, it goes on to question
 five as well and takes two dispositions.
 
 9
-00:00:31.462 --> 00:00:33.024
+00:00:29.975 --> 00:00:31.638
 Next come the exceptions.
 
 10
-00:00:33.024 --> 00:00:36.264
+00:00:31.638 --> 00:00:34.743
 An account that's already a
 G M S A or D M S A is kept,
 
 11
-00:00:36.264 --> 00:00:39.417
+00:00:34.743 --> 00:00:37.767
 and one that must stay
 a traditional account,
 
 12
-00:00:39.417 --> 00:00:43.764
-because the service supports no
-managed account or relies on
+00:00:37.767 --> 00:00:43.488
+because the service supports no managed
+account, is kept on Kerberos; unconstrained
 
 13
-00:00:43.764 --> 00:00:48.537
-unconstrained delegation, is kept
-on Kerberos; each with an end date.
+00:00:43.488 --> 00:00:48.474
+delegation is moved to constrained first,
+never kept; each with an end date.
 
 14
-00:00:48.537 --> 00:00:52.481
+00:00:48.474 --> 00:00:52.075
 Then a traditional account
 that needs Kerberos,
 
 15
-00:00:52.481 --> 00:00:58.888
+00:00:52.075 --> 00:00:57.925
 with a Windows Server 2025 domain controller
 and every host on 2025, gets a D M S A.
 
 16
-00:00:58.888 --> 00:01:04.411
+00:00:57.925 --> 00:01:02.902
 Any other case that needs Kerberos, a
 standalone account included, gets a G M S A.
 
 17
-00:01:04.411 --> 00:01:08.467
+00:01:02.902 --> 00:01:06.558
 Question nine applies to every
 target from five to eight:
 
 18
-00:01:08.467 --> 00:01:14.076
+00:01:06.558 --> 00:01:11.613
 Kerberos to a resource with no Entra
 equivalent also puts it on the island list.
 
 19
-00:01:14.076 --> 00:01:17.943
+00:01:11.613 --> 00:01:15.223
 Then the track's rules, which
 a hand migration follows too:
 
 20
-00:01:17.943 --> 00:01:22.059
+00:01:15.223 --> 00:01:19.064
 two named owners and a sponsor;
 a reviewed disposition first;
 
 21
-00:01:22.059 --> 00:01:27.326
+00:01:19.064 --> 00:01:23.981
 a thirty-day parallel run, then disable,
 and never delete during the migration;
 
 22
-00:01:27.326 --> 00:01:32.160
+00:01:23.981 --> 00:01:28.440
 no client secrets; no privileged
 groups; and changes that are reviewed.

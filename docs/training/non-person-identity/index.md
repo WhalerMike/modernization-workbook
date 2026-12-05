@@ -152,13 +152,13 @@ Each module follows the same units: an introduction with the federal requirement
 
 ## What you need for the labs
 
-**Lab 1: a laptop, no tenant.** Every module's Lab 1 (except Module 10's, which also uses `examples/drift-pipeline` in a POSIX shell) runs the code in [`examples/non-person-identity`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/non-person-identity) against the kit's fictional fixtures, for the fictional tenant and the domain `corp.contoso.example`. You need:
+**Lab 1: a laptop, no tenant.** Every module's Lab 1 (except Module 10's, which also uses `examples/drift-pipeline`) runs the code in [`examples/non-person-identity`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/non-person-identity) against the kit's fictional fixtures, for the fictional tenant and the domain `corp.contoso.example`. You need:
 
 - a copy of the repository, so you can work in `examples/non-person-identity`;
 - PowerShell 7.1 or later with Pester 5;
-- for Module 10, also Python 3.10 or later with pytest and PyYAML, and a shell with `sha256sum` (Linux, macOS or Git Bash).
+- for Module 10, also Python 3.10 or later with pytest and PyYAML.
 
-Run every command from `examples/non-person-identity`, in PowerShell 7, except Module 10's steps 7 to 11, which run in `examples/drift-pipeline` in a POSIX shell and give that folder an `out` too. Each lab writes an `out` folder there and deletes it at the end. Nothing in Lab 1 signs in to anything or sends a request.
+Run every command from `examples/non-person-identity`, in PowerShell 7, except Module 10's steps 7 to 11, which run in `examples/drift-pipeline` and give that folder an `out` too. Each lab writes an `out` folder there and deletes it at the end. Nothing in Lab 1 signs in to anything or sends a request.
 
 **Lab 2: your own test tenant.** Lab 2 needs a Microsoft Entra test tenant in the worldwide or GCC cloud for learning, never production, with fictional data (before a gate passes, rehearse once in your agency's own cloud, as [Book 16](../../books/b16-people/06-vendor-training-and-labs.md#what-changes-in-the-government-clouds) describes). Some modules add a test Azure subscription, a Key Vault, a test Active Directory domain or Workload ID Premium; Module 14's Lab 2 needs an AWS GovCloud (US) account and an OCI tenancy that aren't production instead of a tenant. Each module says which. The workbook has no hosted sandbox: you bring the tenant. **The authors didn't run the Lab 2 steps.** Each one ends with a way to back it out. Read the [guide's prerequisites](../../books/guides/non-person-identity-implementation.md#prerequisites) for the roles and licenses before you start.
 

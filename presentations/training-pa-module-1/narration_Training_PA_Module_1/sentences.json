@@ -619,43 +619,43 @@
  ],
  "11": [
   [
-   0.05,
-   2.312,
+   0.1,
+   2.4,
    "Step five shows the reader refusing."
   ],
   [
-   2.362,
-   7.175,
+   2.45,
+   7.013,
    "You build a reader for the inventory task in G C C, on the fake, and ask it for the Conditional Access policies."
   ],
   [
-   9.537,
-   6.688,
+   9.463,
+   6.338,
    "That call isn't declared for the inventory task, so it throws, and tells you to add it to the call list with its permission."
   ],
   [
-   16.225,
-   7.062,
+   15.8,
+   6.925,
    "Then you ask for a cloud the reader doesn't know, u s gov. It throws too: use global or G C C."
   ],
   [
-   23.288,
-   1.512,
+   22.725,
+   1.625,
    "There's no default cloud."
   ],
   [
-   24.8,
-   5.2,
+   24.35,
+   4.737,
    "Step six runs the whole test suite, three hundred thirty tests, and all pass."
   ],
   [
-   30.0,
-   4.562,
-   "Then delete the output folder, because it names the fixture's privileged holders."
+   29.087,
+   6.763,
+   "There's nothing to clean up: the run's results stay in their own dated folder, and listing your runs shows one line for each."
   ],
   [
-   34.562,
-   4.588,
+   35.85,
+   4.175,
    "Pester prints its summary on several lines; the slide shows it on one."
   ]
  ]

@@ -259,7 +259,7 @@ The validation kit's read-only checks
 one, six, seven and eight prove the gate,
 
 55
-00:03:31.172 --> 00:03:36.920
+00:03:31.172 --> 00:03:36.903
 and for the program's workload identities
 in AWS GovCloud and O C I, check ten.
 
@@ -669,352 +669,353 @@ And the Mail Automation app holds
 a directory-wide write permission.
 
 140
-00:09:23.390 --> 00:09:25.890
+00:09:23.440 --> 00:09:26.228
 Step five shows the
 reader's rules at work.
 
 141
-00:09:25.890 --> 00:09:29.726
+00:09:26.228 --> 00:09:29.832
 You build a reader for the inventory
 task, with the fixture invoker
 
 142
-00:09:29.726 --> 00:09:33.840
+00:09:29.832 --> 00:09:33.752
 standing in for the network, and ask it
 for a call the task doesn't declare.
 
 143
-00:09:33.840 --> 00:09:35.922
+00:09:33.752 --> 00:09:35.538
 It refuses before anything is sent,
 
 144
-00:09:35.922 --> 00:09:39.728
+00:09:35.538 --> 00:09:38.802
 and tells you to add the call to
 the call list with its permission.
 
 145
-00:09:39.728 --> 00:09:44.540
+00:09:38.802 --> 00:09:43.448
 Then you ask for the cloud G C C in
 capitals, and it refuses that too:
 
 146
-00:09:44.540 --> 00:09:48.627
+00:09:43.448 --> 00:09:47.391
 the cloud names are global
 and gcc, and it never guesses.
 
 147
-00:09:48.627 --> 00:09:52.115
+00:09:47.391 --> 00:09:50.553
 Step six reads the hand-off
 to the Data Platform plan.
 
 148
-00:09:52.115 --> 00:09:57.995
+00:09:50.553 --> 00:09:55.984
 Two accounts go by their SQL Server
 service principal names, svc sqlprod and
 
 149
-00:09:57.995 --> 00:10:03.252
+00:09:55.984 --> 00:10:00.839
 the group managed account gmsa sql, and
 one, svc ldapbind, goes by its name.
 
 150
-00:10:03.252 --> 00:10:08.153
+00:10:00.839 --> 00:10:05.377
 Step seven runs every test: five
-hundred eleven pass, none fail.
+hundred sixty-seven pass, none fail.
 
 151
-00:10:08.153 --> 00:10:10.340
-Then delete the output folder.
+00:10:05.377 --> 00:10:09.790
+There's nothing to clean up: the run's
+results stay in their own dated folder.
 
 152
-00:10:15.440 --> 00:10:19.365
+00:10:13.540 --> 00:10:17.465
 Lab 2 runs the same inventory
 against your own test tenant.
 
 153
-00:10:19.365 --> 00:10:22.807
+00:10:17.465 --> 00:10:20.907
 You need a test tenant in
 the worldwide or G C C cloud,
 
 154
-00:10:22.807 --> 00:10:27.315
+00:10:20.907 --> 00:10:25.415
 with a test Azure subscription,
 and a test Active Directory domain.
 
 155
-00:10:27.315 --> 00:10:30.040
+00:10:25.415 --> 00:10:28.140
 Never production, and
 only fictional people.
 
 156
-00:10:30.040 --> 00:10:33.515
+00:10:28.140 --> 00:10:31.615
 Register a reading app with
 a certificate, not a secret.
 
 157
-00:10:33.515 --> 00:10:37.766
+00:10:31.615 --> 00:10:35.866
 Grant it Application dot Read dot
 All and Directory dot Read dot All,
 
 158
-00:10:37.766 --> 00:10:39.815
+00:10:35.866 --> 00:10:37.915
 and Reader on one resource group.
 
 159
-00:10:39.815 --> 00:10:41.384
+00:10:37.915 --> 00:10:39.484
 Then run the inventory live,
 
 160
-00:10:41.384 --> 00:10:44.877
+00:10:39.484 --> 00:10:42.977
 and compare the register with
 the lists in the admin center.
 
 161
-00:10:44.877 --> 00:10:47.584
+00:10:42.977 --> 00:10:45.684
 That comparison is what
 tells you whether a real
 
 162
-00:10:47.584 --> 00:10:50.290
+00:10:45.684 --> 00:10:48.390
 tenant returns the shapes
 the fixtures assumed.
 
 163
-00:10:50.290 --> 00:10:54.980
+00:10:48.390 --> 00:10:53.080
 To back it out, step eight removes the
 Reader assignment and the two permissions,
 
 164
-00:10:54.980 --> 00:10:59.315
+00:10:53.080 --> 00:10:57.415
 deletes the app registration and its
 certificate, and deletes the output.
 
 165
-00:10:59.315 --> 00:11:01.465
+00:10:57.415 --> 00:10:59.565
 The authors haven't run Lab 2.
 
 166
-00:11:01.465 --> 00:11:04.790
+00:10:59.565 --> 00:11:02.890
 The workbook's Chapter 1
 has the exact commands.
 
 167
-00:11:08.540 --> 00:11:09.927
+00:11:06.640 --> 00:11:08.027
 The federal requirement.
 
 168
-00:11:09.927 --> 00:11:13.710
+00:11:08.027 --> 00:11:11.810
 Gate 1 supports NIST
 special publication eight
 
 169
-00:11:13.710 --> 00:11:17.303
+00:11:11.810 --> 00:11:15.403
 hundred fifty-three A C two,
 I A four and C M eight.
 
 170
-00:11:17.303 --> 00:11:21.477
+00:11:15.403 --> 00:11:19.577
 Your organization still sets the
 organization-defined parameters,
 
 171
-00:11:21.477 --> 00:11:24.627
+00:11:19.577 --> 00:11:22.727
 and the assessor decides
 whether each is satisfied.
 
 172
-00:11:24.627 --> 00:11:27.864
+00:11:22.727 --> 00:11:25.964
 The module's table maps
 each one to its evidence.
 
 173
-00:11:27.864 --> 00:11:31.771
+00:11:25.964 --> 00:11:29.871
 For C M eight, system component
 inventory, it's the register,
 
 174
-00:11:31.771 --> 00:11:36.165
+00:11:29.871 --> 00:11:34.265
 as JSON and as a spreadsheet file,
 and the Data Platform hand-off.
 
 175
-00:11:36.165 --> 00:11:38.832
+00:11:34.265 --> 00:11:36.932
 For account and identifier management,
 
 176
-00:11:38.832 --> 00:11:42.227
+00:11:36.932 --> 00:11:40.327
 it's the register's identity,
 type and owner columns.
 
 177
-00:11:42.227 --> 00:11:46.777
+00:11:40.327 --> 00:11:44.877
 For privileged accounts and authenticator
 management, the high-risk findings.
 
 178
-00:11:46.777 --> 00:11:49.777
+00:11:44.877 --> 00:11:47.877
 For least privilege of the
 reading process itself,
 
 179
-00:11:49.777 --> 00:11:51.991
+00:11:47.877 --> 00:11:50.091
 the permission list and the call list.
 
 180
-00:11:51.991 --> 00:11:54.803
+00:11:50.091 --> 00:11:52.903
 And for the run's integrity, the manifest,
 
 181
-00:11:54.803 --> 00:11:59.065
+00:11:52.903 --> 00:11:57.165
 which holds the tenant, every
 request, and a hash of every file.
 
 182
-00:11:59.065 --> 00:12:03.703
+00:11:57.165 --> 00:12:01.803
 K S I's are FedRAMP twenty X indicators
 for cloud service providers.
 
 183
-00:12:03.703 --> 00:12:08.142
+00:12:01.803 --> 00:12:06.242
 The agency lines its evidence up
 with what its providers report;
 
 184
-00:12:08.142 --> 00:12:10.152
+00:12:06.242 --> 00:12:08.252
 it doesn't report K S I's itself.
 
 185
-00:12:10.152 --> 00:12:13.760
+00:12:08.252 --> 00:12:11.860
 Which file supports which
 indicator is the program's mapping.
 
 186
-00:12:17.510 --> 00:12:19.485
+00:12:15.610 --> 00:12:17.585
 Check yourself with two questions.
 
 187
-00:12:19.485 --> 00:12:24.585
+00:12:17.585 --> 00:12:22.685
 First: an enabled Active Directory
 account has had no logon for ninety days.
 
 188
-00:12:24.585 --> 00:12:25.847
+00:12:22.685 --> 00:12:23.947
 What does the code do?
 
 189
-00:12:25.847 --> 00:12:27.072
+00:12:23.947 --> 00:12:25.172
 The answer is b.
 
 190
-00:12:27.072 --> 00:12:31.558
+00:12:25.172 --> 00:12:29.658
 It raises a stale lead, N P I I N
 V oh two, to confirm against the
 
 191
-00:12:31.558 --> 00:12:36.511
+00:12:29.658 --> 00:12:34.611
 domain controller and Entra sign-in
 logs, and it changes nothing.
 
 192
-00:12:36.511 --> 00:12:38.619
+00:12:34.611 --> 00:12:36.719
 A stale account is only a lead,
 
 193
-00:12:38.619 --> 00:12:42.572
+00:12:36.719 --> 00:12:40.672
 and the code never disables,
 moves or deletes anything.
 
 194
-00:12:42.572 --> 00:12:48.610
+00:12:40.672 --> 00:12:46.710
 Second: j doe is high risk, and
 also carries N P I I N V oh eight.
 
 195
-00:12:48.610 --> 00:12:49.798
+00:12:46.710 --> 00:12:47.898
 Why does that matter?
 
 196
-00:12:49.798 --> 00:12:50.934
+00:12:47.898 --> 00:12:49.034
 The answer is a.
 
 197
-00:12:50.934 --> 00:12:54.242
+00:12:49.034 --> 00:12:52.342
 It was found only by a
 password that never expires,
 
 198
-00:12:54.242 --> 00:12:56.985
+00:12:52.342 --> 00:12:55.085
 so it may be a person,
 not a service account.
 
 199
-00:12:56.985 --> 00:12:59.025
+00:12:55.085 --> 00:12:57.125
 Learn's criteria can find people too,
 
 200
-00:12:59.025 --> 00:13:03.173
+00:12:57.125 --> 00:13:01.273
 so someone confirms it before the next
 module applies the ownership rule.
 
 201
-00:13:03.173 --> 00:13:05.599
+00:13:01.273 --> 00:13:03.699
 The module page has three more questions,
 
 202
-00:13:05.599 --> 00:13:08.450
+00:13:03.699 --> 00:13:06.550
 each linked to the
 section that answers it.
 
 203
-00:13:12.200 --> 00:13:13.025
+00:13:10.300 --> 00:13:11.125
 To sum up.
 
 204
-00:13:13.025 --> 00:13:17.634
+00:13:11.125 --> 00:13:15.734
 You read a fictional estate of
 thirty-five identities into one register,
 
 205
-00:13:17.634 --> 00:13:22.166
+00:13:15.734 --> 00:13:20.266
 found the eight high-risk ones, saw
 the reader refuse an undeclared call,
 
 206
-00:13:22.166 --> 00:13:27.312
+00:13:20.266 --> 00:13:25.412
 and handed three SQL Server and LDAP-bind
 accounts to the Data Platform plan.
 
 207
-00:13:27.312 --> 00:13:31.966
+00:13:25.412 --> 00:13:30.066
 The evidence an ISSO keeps for Gate
 1 from this module is the register,
 
 208
-00:13:31.966 --> 00:13:35.966
+00:13:30.066 --> 00:13:34.066
 the findings, the hand-off and
 the manifest that hashes them,
 
 209
-00:13:35.966 --> 00:13:40.212
+00:13:34.066 --> 00:13:38.312
 all dated; the permission list from
 step two; and the test result.
 
 210
-00:13:40.212 --> 00:13:43.287
+00:13:38.312 --> 00:13:41.387
 Before you ship, work through
 the chapter's checklist.
 
 211
-00:13:43.287 --> 00:13:47.800
+00:13:41.387 --> 00:13:45.900
 Next is Module 2: owners,
 sponsors and the orphan rule.
 
 212
-00:13:47.800 --> 00:13:52.063
+00:13:45.900 --> 00:13:50.163
 Every identity in this register
 needs two human owners and a sponsor,
 
 213
-00:13:52.063 --> 00:13:56.600
+00:13:50.163 --> 00:13:54.700
 and Module 2 checks who they are and
 what happens when there's nobody left.

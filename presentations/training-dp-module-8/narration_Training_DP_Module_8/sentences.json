@@ -96,11 +96,11 @@
   ],
   [
    36.288,
-   7.888,
-   "And remember from Module 6: an endpoint that authenticates with N T L M or negotiate is also an N T L M source."
+   8.0,
+   "And remember from Module 5: an endpoint that authenticates with N T L M or negotiate is also an N T L M source."
   ],
   [
-   44.175,
+   44.288,
    5.45,
    "The lab runs in PowerShell 7, in the kit you unzipped into the F M W Labs folder."
   ]

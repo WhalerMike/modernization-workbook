@@ -95,44 +95,44 @@
  ],
  "3": [
   [
-   0.05,
-   5.438,
+   0.1,
+   5.287,
    "Here's what you'll be able to do by the end of this module, which takes about forty-five minutes with the lab."
   ],
   [
-   5.487,
-   7.312,
+   5.338,
+   7.537,
    "You'll describe the parts of a check: its catalog entry, its function, its rows and outcome, and its fixtures and tests."
   ],
   [
-   12.8,
-   6.438,
+   12.875,
+   5.975,
    "You'll explain the three severities, Finding, Warn and Info, and why a missing value reads as off."
   ],
   [
-   19.238,
-   4.975,
+   18.85,
+   4.513,
    "You'll explain why this check is optional and prefers an export to a live read."
   ],
   [
-   24.212,
-   5.013,
+   23.363,
+   4.888,
    "You'll run it on fixtures and on an export, and see Pass, Fail and Warn."
   ],
   [
-   29.225,
-   4.787,
+   28.25,
+   4.412,
    "And you'll explain what the safety tests refuse, and why a new check inherits them."
   ],
   [
-   34.013,
-   5.987,
+   32.663,
+   5.85,
    "Before you start, finish Module 1, and Microsoft Automation Module 1 for permissions and roles."
   ],
   [
-   40.0,
-   7.875,
-   "You need PowerShell 7 and Pester 5.5 or later, and you should be able to read PowerShell and know Pester's Describe and It."
+   38.513,
+   11.887,
+   "You need Windows PowerShell 5.1 or PowerShell 7, which print the same output, and Pester 5.5 or later, and you should be able to read PowerShell and know Pester's Describe and It."
   ]
  ],
  "4": [
@@ -335,53 +335,53 @@
  ],
  "8": [
   [
-   0.05,
-   0.725,
+   0.1,
+   0.887,
    "Try it."
   ],
   [
-   0.775,
-   6.475,
-   "Lab 1 runs in the validation-kit folder of the examples, in PowerShell 7, and nothing signs in."
+   0.938,
+   8.0,
+   "Lab 1 runs in the kit's validation-kit folder, in Windows PowerShell 5.1 or PowerShell 7, and nothing signs in."
   ],
   [
-   7.25,
-   10.425,
+   8.938,
+   9.9,
    "Step one imports the module and runs the check against the fail fixture, a fictional tenant with both blocks off and soft match on U P N on, as of October thirtieth."
   ],
   [
-   17.675,
-   2.675,
+   18.837,
+   2.5,
    "The status is Fail, with a count of two."
   ],
   [
-   20.35,
-   6.85,
+   21.337,
+   6.35,
    "The details show why: soft match isn't blocked, and cloud object takeover through hard match isn't blocked."
   ],
   [
-   27.2,
-   1.637,
+   27.688,
+   1.75,
    "Those are the two Findings."
   ],
   [
-   28.837,
-   5.888,
+   29.438,
+   6.112,
    "The third row is Info: soft match on U P N is on, and it can't be turned off once enabled."
   ],
   [
-   34.725,
-   2.312,
+   35.55,
+   2.375,
    "It's context, so it isn't counted."
   ],
   [
-   37.038,
-   8.088,
+   37.925,
+   7.7,
    "Then the evidence: the source is Graph, in fixture mode, and the query names the fixture file and the URI a lyve run would call."
   ],
   [
-   45.125,
-   4.45,
+   45.625,
+   3.925,
    "A reviewer can tell from the evidence alone which path a result came from."
   ]
  ],
@@ -632,54 +632,54 @@
  ],
  "10": [
   [
-   0.05,
-   15.088,
+   0.1,
+   14.375,
    "Step four shows what a lyve run would ask for: one permission, OnPremDirectorySynchronization dot Read dot All, and the delegated role, Global Administrator, the only role Microsoft Learn's Graph reference lists, with no application permission."
   ],
   [
-   15.137,
-   4.987,
+   14.425,
+   4.562,
    "Step five confirms the check isn't in a default run: the answer is False."
   ],
   [
-   20.125,
-   5.4,
-   "Step six runs the whole kit's tests: two hundred ninety-six pass, none fail."
+   18.988,
+   4.862,
+   "Step six runs the whole kit's tests: three hundred nineteen pass, none fail."
   ],
   [
-   25.525,
-   3.013,
+   23.85,
+   2.688,
    "Step seven makes the check fail for the right reason."
   ],
   [
-   28.538,
-   5.35,
+   26.538,
+   4.975,
    "You change your copy of the check to read block soft match, a property that doesn't exist."
   ],
   [
-   33.888,
-   1.9,
+   31.512,
+   2.05,
    "The fail fixture still fails."
   ],
   [
-   35.788,
-   6.2,
+   33.562,
+   5.575,
    "And the pass fixture, with both blocks on, fails too, because the missing value reads as off."
   ],
   [
-   41.987,
-   5.75,
+   39.138,
+   5.438,
    "That's the unsafe default doing its job: a wrong property name can't produce a silent Pass."
   ],
   [
-   47.737,
-   3.188,
+   44.575,
+   3.1,
    "Put the name back, and the pass fixture passes again."
   ],
   [
-   50.925,
-   2.6,
-   "Step eight removes the inputs folder."
+   47.675,
+   2.85,
+   "Step eight lists your runs; there's nothing to clean up."
   ]
  ]
 }

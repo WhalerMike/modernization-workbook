@@ -795,345 +795,341 @@ the rows awaiting a decision, and an
 Azure role for its owner to re-scope.
 
 166
-00:10:32.270 --> 00:10:35.470
+00:10:32.320 --> 00:10:35.432
 Step seven dry-runs the plan
 with its approved hash.
 
 167
-00:10:35.470 --> 00:10:37.333
+00:10:35.432 --> 00:10:37.145
 It would send three requests.
 
 168
-00:10:37.333 --> 00:10:41.427
+00:10:37.145 --> 00:10:40.945
 Two are deletes, and look where they
 go: through the service principal
 
 169
-00:10:41.427 --> 00:10:45.307
+00:10:40.945 --> 00:10:44.545
 ending in one oh, which is Microsoft
 Graph's own service principal.
 
 170
-00:10:45.307 --> 00:10:48.268
+00:10:44.545 --> 00:10:47.259
 The removal goes through
 the resource, not the app,
 
 171
-00:10:48.268 --> 00:10:52.383
+00:10:47.259 --> 00:10:51.032
 the way Microsoft Learn's Delete
 app role assigned to reference says.
 
 172
-00:10:52.383 --> 00:10:55.771
+00:10:51.032 --> 00:10:54.382
 The third is a patch that
 narrows one delegated grant.
 
 173
-00:10:55.771 --> 00:10:59.533
+00:10:54.382 --> 00:10:57.745
 Step eight applies the plan to
 the fake, and three are sent.
 
 174
-00:10:59.533 --> 00:11:04.457
+00:10:57.745 --> 00:11:02.545
 Then it tries a hash nobody approved,
 all zeros, and the write path refuses:
 
 175
-00:11:04.457 --> 00:11:09.382
+00:11:02.545 --> 00:11:07.345
 the plan's hash isn't the approved one,
 so it won't run a plan nobody reviewed.
 
 176
-00:11:09.382 --> 00:11:14.283
+00:11:07.345 --> 00:11:11.870
 Step nine runs every test: five
-hundred eleven pass, none fail.
+hundred sixty-seven pass, none fail.
 
 177
-00:11:14.283 --> 00:11:16.119
-Then delete the output folder.
+00:11:11.870 --> 00:11:16.300
+There's nothing to clean up: the run's
+results stay in their own dated folder.
 
 178
-00:11:16.119 --> 00:11:20.210
-The owner review names owners,
-so don't leave it lying around.
-
-179
-00:11:24.080 --> 00:11:27.605
+00:11:20.050 --> 00:11:23.575
 Lab 2 makes one real removal
 in your own test tenant.
 
-180
-00:11:27.605 --> 00:11:32.392
+179
+00:11:23.575 --> 00:11:28.362
 You need a test tenant in the worldwide
 or G C C cloud and a test subscription,
 
-181
-00:11:32.392 --> 00:11:35.403
+180
+00:11:28.362 --> 00:11:31.373
 never production, with
 a test app registration
 
-182
-00:11:35.403 --> 00:11:38.105
+181
+00:11:31.373 --> 00:11:34.075
 and a test user-assigned managed identity.
 
-183
-00:11:38.105 --> 00:11:41.408
+182
+00:11:34.075 --> 00:11:37.378
 A reading app holds the three
 read permissions and Reader,
 
-184
-00:11:41.408 --> 00:11:45.055
+183
+00:11:37.378 --> 00:11:41.025
 and a person with Privileged Role
 Administrator does the write.
 
-185
-00:11:45.055 --> 00:11:49.181
+184
+00:11:41.025 --> 00:11:45.151
 Grant the test app the broad
 directory write permission on purpose,
 
-186
-00:11:49.181 --> 00:11:52.055
+185
+00:11:45.151 --> 00:11:48.025
 sweep it, and record the
 owner's remove decision.
 
-187
-00:11:52.055 --> 00:11:54.593
+186
+00:11:48.025 --> 00:11:50.563
 A second person approves the plan's hash.
 
-188
-00:11:54.593 --> 00:11:57.648
+187
+00:11:50.563 --> 00:11:53.618
 Then dry-run it and apply
 it, and confirm on the next
 
-189
-00:11:57.648 --> 00:12:00.555
+188
+00:11:53.618 --> 00:11:56.525
 sweep and in the audit log
 that the grant is gone.
 
-190
-00:12:00.555 --> 00:12:05.535
+189
+00:11:56.525 --> 00:12:01.505
 To back it out, step six grants the removed
 permissions again with Learn's grant
 
-191
-00:12:05.535 --> 00:12:08.217
+190
+00:12:01.505 --> 00:12:04.187
 request, removes the
 test identity's roles,
 
-192
-00:12:08.217 --> 00:12:11.205
+191
+00:12:04.187 --> 00:12:07.175
 and deletes the identity,
 the app and the output.
 
-193
-00:12:11.205 --> 00:12:13.720
+192
+00:12:07.175 --> 00:12:09.690
 The authors haven't run Lab 2.
 
-194
-00:12:17.470 --> 00:12:18.857
+193
+00:12:13.440 --> 00:12:14.827
 The federal requirement.
 
-195
-00:12:18.857 --> 00:12:24.487
+194
+00:12:14.827 --> 00:12:20.457
 Gate 4 supports NIST special publication
 eight hundred fifty-three A C six,
 
-196
-00:12:24.487 --> 00:12:27.120
+195
+00:12:20.457 --> 00:12:23.090
 A C six enhancement five, and I A nine.
 
-197
-00:12:27.120 --> 00:12:31.295
+196
+00:12:23.090 --> 00:12:27.265
 Your organization still sets the
 organization-defined parameters,
 
-198
-00:12:31.295 --> 00:12:34.445
+197
+00:12:27.265 --> 00:12:30.415
 and the assessor decides
 whether each is satisfied.
 
-199
-00:12:34.445 --> 00:12:37.845
+198
+00:12:30.415 --> 00:12:33.815
 The module's table maps each
 control to its evidence.
 
-200
-00:12:37.845 --> 00:12:41.133
+199
+00:12:33.815 --> 00:12:37.103
 For least privilege, it's
 the sweep and the findings.
 
-201
-00:12:41.133 --> 00:12:43.857
+200
+00:12:37.103 --> 00:12:39.827
 For privileged accounts,
 the hand-off file.
 
-202
-00:12:43.857 --> 00:12:47.708
+201
+00:12:39.827 --> 00:12:43.678
 For review of privileges, the
 owner review and its status.
 
-203
-00:12:47.708 --> 00:12:50.463
+202
+00:12:43.678 --> 00:12:46.433
 For change control, the plan and its hash,
 
-204
-00:12:50.463 --> 00:12:54.471
+203
+00:12:46.433 --> 00:12:50.441
 and the results and manifest
 from the dry run and the apply.
 
-205
-00:12:54.471 --> 00:12:58.858
+204
+00:12:50.441 --> 00:12:54.828
 For separation of duties, the plan's
 hash approved by a second person.
 
-206
-00:12:58.858 --> 00:13:02.895
+205
+00:12:54.828 --> 00:12:58.865
 And for the run's integrity, the
 manifest in each output folder.
 
-207
-00:13:02.895 --> 00:13:07.533
+206
+00:12:58.865 --> 00:13:03.503
 K S I's are FedRAMP twenty X indicators
 for cloud service providers.
 
-208
-00:13:07.533 --> 00:13:11.217
+207
+00:13:03.503 --> 00:13:07.187
 The agency lines its evidence
 up with what its providers
 
-209
-00:13:11.217 --> 00:13:14.432
+208
+00:13:07.187 --> 00:13:10.402
 report against them; it
 doesn't report K S I's itself.
 
-210
-00:13:14.432 --> 00:13:18.030
+209
+00:13:10.402 --> 00:13:14.000
 Which file supports which
 indicator is the program's mapping.
 
-211
-00:13:21.780 --> 00:13:23.755
+210
+00:13:17.750 --> 00:13:19.725
 Check yourself with two questions.
 
-212
-00:13:23.755 --> 00:13:28.167
+211
+00:13:19.725 --> 00:13:24.137
 First: Deploy Bot holds application
 read-write and a directory role.
 
-213
-00:13:28.167 --> 00:13:29.730
+212
+00:13:24.137 --> 00:13:25.700
 What does the sweep do with it?
 
-214
-00:13:29.730 --> 00:13:30.955
+213
+00:13:25.700 --> 00:13:26.925
 The answer is b.
 
-215
-00:13:30.955 --> 00:13:34.213
+214
+00:13:26.925 --> 00:13:30.183
 It hands it whole to the
 Privileged Access plan,
 
-216
-00:13:34.213 --> 00:13:37.805
+215
+00:13:30.183 --> 00:13:33.775
 as N P L P oh eight, and leaves
 it out of the owner review.
 
-217
-00:13:37.805 --> 00:13:42.792
+216
+00:13:33.775 --> 00:13:38.762
 A directory role or an escalation permission
 is enough to hand an identity off.
 
-218
-00:13:42.792 --> 00:13:46.254
+217
+00:13:38.762 --> 00:13:42.224
 Second: who sends the plan's
 writes in a live run?
 
-219
-00:13:46.254 --> 00:13:47.831
+218
+00:13:42.224 --> 00:13:43.801
 The answer is b: a person,
 
-220
-00:13:47.831 --> 00:13:52.643
+219
+00:13:43.801 --> 00:13:48.613
 signed in with Privileged Role
 Administrator, in a delegated session.
 
-221
-00:13:52.643 --> 00:13:57.044
+220
+00:13:48.613 --> 00:13:53.014
 The Microsoft Graph permissions reference
 cautions that the write permissions can
 
-222
-00:13:57.044 --> 00:13:58.780
+221
+00:13:53.014 --> 00:13:54.750
 grant authorization themselves,
 
-223
-00:13:58.780 --> 00:14:01.693
+222
+00:13:54.750 --> 00:13:57.663
 so they're never an unattended
 app's standing permission.
 
-224
-00:14:01.693 --> 00:14:04.119
+223
+00:13:57.663 --> 00:14:00.089
 The module page has three more questions,
 
-225
-00:14:04.119 --> 00:14:06.980
+224
+00:14:00.089 --> 00:14:02.950
 each linked to the
 section that answers it.
 
-226
-00:14:10.730 --> 00:14:11.555
+225
+00:14:06.700 --> 00:14:07.525
 To sum up.
 
-227
-00:14:11.555 --> 00:14:14.734
+226
+00:14:07.525 --> 00:14:10.704
 You swept eleven service
 principals and twenty grants,
 
-228
-00:14:14.734 --> 00:14:17.568
+227
+00:14:10.704 --> 00:14:13.538
 found the broad grants
 with no current exception,
 
-229
-00:14:17.568 --> 00:14:22.130
+228
+00:14:13.538 --> 00:14:18.100
 and handed three privileged service
 principals to the Privileged Access plan.
 
-230
-00:14:22.130 --> 00:14:26.729
+229
+00:14:18.100 --> 00:14:22.699
 You read the open rows of the quarter's
 owner review, applied three approved
 
-231
-00:14:26.729 --> 00:14:31.105
+230
+00:14:22.699 --> 00:14:27.075
 changes to the fake, and saw the write
 path refuse a plan nobody reviewed.
 
-232
-00:14:31.105 --> 00:14:36.522
+231
+00:14:27.075 --> 00:14:32.492
 The evidence an ISSO keeps for Gate 4 from
 this module is the sweep, the findings,
 
-233
-00:14:36.522 --> 00:14:41.688
+232
+00:14:32.492 --> 00:14:37.658
 the hand-off, the owner review and its
 status, the plan with its approved hash,
 
-234
-00:14:41.688 --> 00:14:45.355
+233
+00:14:37.658 --> 00:14:41.325
 and the apply folder's results
 and manifest, all dated.
 
-235
-00:14:45.355 --> 00:14:48.430
+234
+00:14:41.325 --> 00:14:44.400
 Before you ship, work through
 the chapter's checklist.
 
-236
-00:14:48.430 --> 00:14:53.102
+235
+00:14:44.400 --> 00:14:49.072
 Next is Module 6: Conditional
 Access for workload identities,
 
-237
-00:14:53.102 --> 00:14:54.910
+236
+00:14:49.072 --> 00:14:50.880
 the other half of Gate 4.

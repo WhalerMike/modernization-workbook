@@ -651,65 +651,66 @@ And A Z oh six: more than three
 Owners on the workload subscription.
 
 137
-00:09:04.760 --> 00:09:08.357
+00:09:04.810 --> 00:09:08.257
 Step five applies against the
 fake, with the same run I D,
 
 138
-00:09:08.357 --> 00:09:12.273
+00:09:08.257 --> 00:09:12.010
 so it sends exactly the nineteen
 requests the dry run wrote.
 
 139
-00:09:12.273 --> 00:09:15.711
+00:09:12.010 --> 00:09:15.419
 It prints the same read,
 plan and findings, then:
 
 140
-00:09:15.711 --> 00:09:20.597
+00:09:15.419 --> 00:09:20.335
 nineteen requests sent, and after
 a fresh read, zero left to change.
 
 141
-00:09:20.597 --> 00:09:23.110
+00:09:20.335 --> 00:09:22.610
 Step six shows the code refusing.
 
 142
-00:09:23.110 --> 00:09:27.222
+00:09:22.610 --> 00:09:26.610
 Build a client for the read task, and
 try to write a policy update with it.
 
 143
-00:09:27.222 --> 00:09:30.557
+00:09:26.610 --> 00:09:29.752
 It throws: that call isn't
 declared for the read task;
 
 144
-00:09:30.557 --> 00:09:32.860
+00:09:29.752 --> 00:09:31.922
 add it to the call list with its role.
 
 145
-00:09:32.860 --> 00:09:34.548
+00:09:31.922 --> 00:09:33.759
 A read client can't write.
 
 146
-00:09:34.548 --> 00:09:37.585
+00:09:33.759 --> 00:09:36.572
 Then ask the code to treat
 a web app as a scope.
 
 147
-00:09:37.585 --> 00:09:43.048
+00:09:36.572 --> 00:09:41.911
 It refuses: a scope must be a management
 group, a subscription or a resource group.
 
 148
-00:09:43.048 --> 00:09:46.480
+00:09:41.911 --> 00:09:44.874
 Step seven runs the tests,
 three hundred thirty pass,
 
 149
-00:09:46.480 --> 00:09:49.000
-and you delete the output folder.
+00:09:44.874 --> 00:09:49.600
+and there's nothing to clean up: the run's
+results stay in their own dated folder.
 
 150
 00:09:52.750 --> 00:09:57.694

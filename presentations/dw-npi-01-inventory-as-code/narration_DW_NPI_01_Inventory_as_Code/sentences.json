@@ -404,29 +404,34 @@
  ],
  "16": [
   [
-   0.05,
-   5.662,
+   0.1,
+   5.375,
    "Lab 2 moves to a test tenant and a test domain, never production, and it only reads."
   ],
   [
-   5.713,
-   8.725,
-   "You register the app in the tenant's own cloud with a certificate, grant exactly the two permissions, and give it Reader where one test identity lives."
+   5.425,
+   9.762,
+   "The kit's lab tools do the setup: one registers the app with a test certificate, another grants exactly the two permissions, and you give it Reader where one test identity lives."
   ],
   [
-   14.438,
-   3.625,
+   15.188,
+   3.325,
    "Then you run it from a domain-joined host as an ordinary user."
   ],
   [
-   18.062,
-   12.488,
+   18.512,
+   12.412,
    "The point of this lab is to check what the permissions assumed: that federated credentials are actually readable, that a delegated managed service account is recognized, and that an ordinary user can read the directory attributes."
   ],
   [
-   30.55,
-   3.05,
-   "Then cross-check the admin center, and back it all out."
+   30.925,
+   2.337,
+   "Cross-check the admin center's lists."
+  ],
+  [
+   33.263,
+   5.562,
+   "Later chapters' labs reuse the app and this run, so back it all out only after the last of them."
   ]
  ],
  "17": [

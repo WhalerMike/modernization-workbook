@@ -115,1054 +115,1056 @@ And a period summary shows whether
 the checks ran every day, with no gap.
 
 25
-00:01:37.570 --> 00:01:40.377
+00:01:37.620 --> 00:01:40.376
 Here's what you'll be able to
 do by the end of this module,
 
 26
-00:01:40.377 --> 00:01:43.120
+00:01:40.376 --> 00:01:43.070
 which takes about seventy-five
 minutes with the lab.
 
 27
-00:01:43.120 --> 00:01:45.811
+00:01:43.070 --> 00:01:45.605
 You'll explain why the
 drift run compares with a
 
 28
-00:01:45.811 --> 00:01:48.570
+00:01:45.605 --> 00:01:48.257
 baseline only when a
 reviewer approved its hash.
 
 29
-00:01:48.570 --> 00:01:50.305
+00:01:48.257 --> 00:01:49.895
 You'll read the drift findings,
 
 30
-00:01:50.305 --> 00:01:53.845
+00:01:49.895 --> 00:01:53.233
 and say when a credential counts
 as added inside the pipeline.
 
 31
-00:01:53.845 --> 00:01:58.733
+00:01:53.233 --> 00:01:57.633
 You'll compare two vintages of the A I
 use-case inventory against the register.
 
 32
-00:01:58.733 --> 00:02:03.605
+00:01:57.633 --> 00:02:02.210
 You'll package two runs, chained,
-verify one with the checksum tool,
+verify one against its checksum file,
 
 33
-00:02:03.605 --> 00:02:06.132
+00:02:02.210 --> 00:02:04.458
 and assemble a period for the ISSO.
 
 34
-00:02:06.132 --> 00:02:08.447
+00:02:04.458 --> 00:02:06.578
 And you'll show that an edited file and a
 
 35
-00:02:08.447 --> 00:02:11.195
+00:02:06.578 --> 00:02:09.096
 package chained out of
 order are both refused.
 
 36
-00:02:11.195 --> 00:02:17.366
+00:02:09.096 --> 00:02:14.895
 Before you start: Modules 1 and 2, because
 the drift run runs their code unchanged;
 
 37
-00:02:17.366 --> 00:02:20.732
+00:02:14.895 --> 00:02:18.058
 Module 4, for the credential
 log; and Module 9.
 
 38
-00:02:20.732 --> 00:02:24.085
+00:02:18.058 --> 00:02:21.910
 Lab 1 also needs Python
-with pytest and PyYAML,
+with pytest and PyYAML.
 
 39
-00:02:24.085 --> 00:02:27.090
-and a shell with sha two fifty-six sum.
-
-40
-00:02:30.840 --> 00:02:36.270
+00:02:25.660 --> 00:02:31.090
 Unit 1 is the guide's Step 6, run the
 lifecycle, which has four parts: owner change,
 
-41
-00:02:36.270 --> 00:02:40.173
+40
+00:02:31.090 --> 00:02:34.993
 orphans, access reviews of
 owners, and decommissioning,
 
-42
-00:02:40.173 --> 00:02:43.652
+41
+00:02:34.993 --> 00:02:38.472
 which disables first and
 deletes only afterward.
 
-43
-00:02:43.652 --> 00:02:47.496
+42
+00:02:38.472 --> 00:02:42.316
 In the program's guidance, a
 non-person identity's events come
 
-44
-00:02:47.496 --> 00:02:51.416
+43
+00:02:42.316 --> 00:02:46.236
 from its owning system and from
 credential expiry, not from HR.
 
-45
-00:02:51.416 --> 00:02:55.943
+44
+00:02:46.236 --> 00:02:50.763
 Then the guide's Evidence section adds
 the program's rule this module turns into
 
-46
-00:02:55.943 --> 00:02:59.235
+45
+00:02:50.763 --> 00:02:54.055
 code: run the checks on the
 continuous monitoring cadence,
 
-47
-00:02:59.235 --> 00:03:03.077
+46
+00:02:54.055 --> 00:02:57.897
 and file their output with the date,
 the tenant and the check version.
 
-48
-00:03:03.077 --> 00:03:09.177
+47
+00:02:57.897 --> 00:03:03.997
 The guide's validate step for Gate 6 names
 NIST special publication eight hundred
 
-49
-00:03:09.177 --> 00:03:12.674
+48
+00:03:03.997 --> 00:03:07.494
 fifty-three controls A C
 two, enhancement three;
 
-50
-00:03:12.674 --> 00:03:15.903
+49
+00:03:07.494 --> 00:03:10.723
 A C six, enhancement seven;
 A U six; and C A seven.
 
-51
-00:03:15.903 --> 00:03:23.247
+50
+00:03:10.723 --> 00:03:18.067
 The FedRAMP K S I's it lines
 up with are K S I I A M A A M,
 
-52
-00:03:23.247 --> 00:03:27.560
+51
+00:03:18.067 --> 00:03:22.380
 K S I M L A R V L and K S I M L A E V C.
 
-53
-00:03:31.310 --> 00:03:36.198
+52
+00:03:26.130 --> 00:03:31.018
 Unit 2 starts with what the evidence
 has to show: state, events and drift.
 
-54
-00:03:36.198 --> 00:03:38.948
+53
+00:03:31.018 --> 00:03:33.768
 The run and the baseline
 are the kit's design.
 
-55
-00:03:38.948 --> 00:03:40.811
+54
+00:03:33.768 --> 00:03:35.631
 One run writes one folder.
 
-56
-00:03:40.811 --> 00:03:45.583
+55
+00:03:35.631 --> 00:03:40.403
 It holds Chapter 1's inventory and
 Chapter 2's ownership check, unchanged,
 
-57
-00:03:45.583 --> 00:03:47.730
+56
+00:03:40.403 --> 00:03:42.550
 plus this chapter's drift folder,
 
-58
-00:03:47.730 --> 00:03:52.185
+57
+00:03:42.550 --> 00:03:47.005
 and a run record that ties them
 together by each task's manifest hash.
 
-59
-00:03:52.185 --> 00:03:55.027
+58
+00:03:47.005 --> 00:03:49.847
 A task that fails is recorded as an error,
 
-60
-00:03:55.027 --> 00:03:59.247
+59
+00:03:49.847 --> 00:03:54.067
 never as an empty result, so a
 failed read can't look like a fix.
 
-61
-00:03:59.247 --> 00:04:04.429
+60
+00:03:54.067 --> 00:03:59.249
 The baseline, the program's design guidance,
 is a fingerprint per identity: a hash
 
-62
-00:04:04.429 --> 00:04:09.923
+61
+00:03:59.249 --> 00:04:04.743
 over twenty governance columns, such as
 owners, credentials, permissions and grants.
 
-63
-00:04:09.923 --> 00:04:12.661
+62
+00:04:04.743 --> 00:04:07.481
 Last logon and password age are left out,
 
-64
-00:04:12.661 --> 00:04:15.648
+63
+00:04:07.481 --> 00:04:10.468
 because they move every
 day and aren't drift.
 
-65
-00:04:15.648 --> 00:04:18.769
+64
+00:04:10.468 --> 00:04:13.589
 And the baseline counts only
 when it's passed with the
 
-66
-00:04:18.769 --> 00:04:21.748
+65
+00:04:13.589 --> 00:04:16.568
 hash a reviewer approved,
 for this tenant and cloud.
 
-67
-00:04:21.748 --> 00:04:25.100
+66
+00:04:16.568 --> 00:04:19.920
 In a real run, a second person reviews it.
 
-68
-00:04:28.850 --> 00:04:31.950
+67
+00:04:23.670 --> 00:04:26.770
 Nine drift rules run against
 the approved baseline.
 
-69
-00:04:31.950 --> 00:04:36.800
+68
+00:04:26.770 --> 00:04:31.620
 New and changed identities are warnings,
 with the exact columns that changed.
 
-70
-00:04:36.800 --> 00:04:39.120
+69
+00:04:31.620 --> 00:04:33.940
 Ownerless identities are findings:
 
-71
-00:04:39.120 --> 00:04:43.450
+70
+00:04:33.940 --> 00:04:38.270
 orphan candidates in Chapter 2's
 run, and this code disables nothing.
 
-72
-00:04:43.450 --> 00:04:46.102
+71
+00:04:38.270 --> 00:04:40.922
 An app with no sign-in
 for over ninety days,
 
-73
-00:04:46.102 --> 00:04:49.689
+72
+00:04:40.922 --> 00:04:44.509
 or a credential that expires
 within thirty, is a warning;
 
-74
-00:04:49.689 --> 00:04:53.667
+73
+00:04:44.509 --> 00:04:48.487
 both numbers are Microsoft
 Learn's, from its recommendations
 
-75
-00:04:53.667 --> 00:04:57.800
+74
+00:04:48.487 --> 00:04:52.620
 to remove unused applications
 and renew expiring credentials.
 
-76
-00:04:57.800 --> 00:05:02.325
+75
+00:04:52.620 --> 00:04:57.145
 An enabled directory account whose
 password never expires is a finding.
 
-77
-00:05:02.325 --> 00:05:05.850
+76
+00:04:57.145 --> 00:05:00.670
 So is a credential added outside
 the pipeline, one per key:
 
-78
-00:05:05.850 --> 00:05:09.825
+77
+00:05:00.670 --> 00:05:04.645
 Microsoft Learn's security
 operations guide for applications
 
-79
-00:05:09.825 --> 00:05:13.275
+78
+00:05:04.645 --> 00:05:08.095
 rates a credential added to
 an existing app as high risk.
 
-80
-00:05:13.275 --> 00:05:16.566
+79
+00:05:08.095 --> 00:05:11.386
 A new consent grant or app
 permission is a warning,
 
-81
-00:05:16.566 --> 00:05:19.937
+80
+00:05:11.386 --> 00:05:14.757
 or a finding when it's
 tenant-wide or high privilege.
 
-82
-00:05:19.937 --> 00:05:22.121
+81
+00:05:14.757 --> 00:05:16.941
 And the ninth is the honest one:
 
-83
-00:05:22.121 --> 00:05:25.788
+82
+00:05:16.941 --> 00:05:20.608
 an evidence gap is reported,
 never treated as a pass.
 
-84
-00:05:25.788 --> 00:05:28.417
+83
+00:05:20.608 --> 00:05:23.237
 The key rule, the
 program's design guidance:
 
-85
-00:05:28.417 --> 00:05:33.678
+84
+00:05:23.237 --> 00:05:28.498
 a credential counts as inside the pipeline
 only when two independent records agree,
 
-86
-00:05:33.678 --> 00:05:38.630
+85
+00:05:28.498 --> 00:05:33.450
 the listed pipeline identity and the
 rotation pipeline's credential log.
 
-87
-00:05:42.380 --> 00:05:45.480
+86
+00:05:37.200 --> 00:05:40.300
 Two more kinds of evidence
 sit beside the drift.
 
-88
-00:05:45.480 --> 00:05:50.091
+87
+00:05:40.300 --> 00:05:44.911
 The review cycle reads the review
 records that Chapters 7 and 9 build;
 
-89
-00:05:50.091 --> 00:05:54.055
+88
+00:05:44.911 --> 00:05:48.875
 this chapter doesn't run the
 reviews, it reads their records.
 
-90
-00:05:54.055 --> 00:05:56.488
+89
+00:05:48.875 --> 00:05:51.308
 Following the program's design guidance,
 
-91
-00:05:56.488 --> 00:06:00.209
+90
+00:05:51.308 --> 00:05:55.029
 it flags an app holding Graph
 permissions whose owners haven't
 
-92
-00:06:00.209 --> 00:06:03.930
+91
+00:05:55.029 --> 00:05:58.750
 reviewed it in ninety-two days,
 and agent access with no end date.
 
-93
-00:06:03.930 --> 00:06:07.898
+92
+00:05:58.750 --> 00:06:02.718
 And it flags an agent with no
 sponsor attestation in a year;
 
-94
-00:06:07.898 --> 00:06:13.105
+93
+00:06:02.718 --> 00:06:07.925
 Microsoft Learn's best practices for
 Agent I D say every six to twelve months.
 
-95
-00:06:13.105 --> 00:06:16.586
+94
+00:06:07.925 --> 00:06:11.406
 And a kind of review record that
 never arrived is a warning,
 
-96
-00:06:16.586 --> 00:06:19.342
+95
+00:06:11.406 --> 00:06:14.162
 because a missing record
 isn't a passed review.
 
-97
-00:06:19.342 --> 00:06:23.483
+96
+00:06:14.162 --> 00:06:18.303
 Then once a year, the program's
 vintage comparison checks this
 
-98
-00:06:23.483 --> 00:06:27.380
+97
+00:06:18.303 --> 00:06:22.200
 year's A I use-case inventory
 against last year's, by use case.
 
-99
-00:06:27.380 --> 00:06:31.059
+98
+00:06:22.200 --> 00:06:25.879
 It catches a new piloted or
 deployed system with no identity,
 
-100
-00:06:31.059 --> 00:06:36.061
+99
+00:06:25.879 --> 00:06:30.881
 a retired one whose identities are still
 enabled, a changed authorization answer,
 
-101
-00:06:36.061 --> 00:06:40.610
+100
+00:06:30.881 --> 00:06:35.430
 and an entry that left the inventory
 without being reported retired.
 
-102
-00:06:44.360 --> 00:06:47.523
+101
+00:06:39.180 --> 00:06:42.343
 Unit 3 is what the ISSO receives.
 
-103
-00:06:47.523 --> 00:06:49.833
+102
+00:06:42.343 --> 00:06:44.653
 Each run is packaged: the run itself,
 
-104
-00:06:49.833 --> 00:06:54.775
+103
+00:06:44.653 --> 00:06:49.595
 a summary with rule I D's and fingerprints
 but no names, an evidence manifest,
 
-105
-00:06:54.775 --> 00:06:58.760
+104
+00:06:49.595 --> 00:06:53.580
 and a checksum file anyone can
 verify with the standard tool.
 
-106
-00:06:58.760 --> 00:07:03.354
+105
+00:06:53.580 --> 00:06:58.174
 Before it writes anything, the
 packager checks the run end to end:
 
-107
-00:07:03.354 --> 00:07:08.035
+106
+00:06:58.174 --> 00:07:02.855
 every manifest by its hash, nothing
 extra, one tenant and one cloud.
 
-108
-00:07:08.035 --> 00:07:12.795
+107
+00:07:02.855 --> 00:07:07.615
 Each package records the previous
 package's manifest hash, so the packages
 
-109
-00:07:12.795 --> 00:07:17.172
+108
+00:07:07.615 --> 00:07:11.992
 form a chain, and a replaced package
 or a missing day shows up as a break.
 
-110
-00:07:17.172 --> 00:07:19.733
+109
+00:07:11.992 --> 00:07:14.553
 Then the period verifies every package,
 
-111
-00:07:19.733 --> 00:07:23.847
+110
+00:07:14.553 --> 00:07:18.667
 checks the chain and coverage,
 and maps findings to each control.
 
-112
-00:07:23.847 --> 00:07:26.719
+111
+00:07:18.667 --> 00:07:21.539
 There's no signing, by
 the kit's design: hashes,
 
-113
-00:07:26.719 --> 00:07:30.946
+112
+00:07:21.539 --> 00:07:25.766
 plus a locked time-based retention
 policy on the evidence store,
 
-114
-00:07:30.946 --> 00:07:35.811
+113
+00:07:25.766 --> 00:07:30.631
 the write once, read many storage
 Microsoft Learn documents for blob data.
 
-115
-00:07:35.811 --> 00:07:38.659
+114
+00:07:30.631 --> 00:07:33.479
 Each control reads
 either evidence present,
 
-116
-00:07:38.659 --> 00:07:41.585
+115
+00:07:33.479 --> 00:07:36.405
 the assessor decides,
 or evidence incomplete.
 
-117
-00:07:41.585 --> 00:07:45.190
+116
+00:07:36.405 --> 00:07:40.010
 The control mapping is the
 program's design guidance.
 
-118
-00:07:48.940 --> 00:07:49.665
+117
+00:07:43.760 --> 00:07:44.485
 Try it.
 
-119
-00:07:49.665 --> 00:07:53.044
+118
+00:07:44.485 --> 00:07:47.864
 Steps one to six run in
 the non-person identity
 
-120
-00:07:53.044 --> 00:07:55.890
+119
+00:07:47.864 --> 00:07:50.710
 folder of the examples, in PowerShell 7.
 
-121
-00:07:55.890 --> 00:08:00.074
+120
+00:07:50.710 --> 00:07:54.894
 Step one runs Microsoft's Sentinel
 rule for new app credentials,
 
-122
-00:08:00.074 --> 00:08:05.127
+121
+00:07:54.894 --> 00:07:59.947
 the one Microsoft Learn's security
 operations guide for applications links,
 
-123
-00:08:05.127 --> 00:08:08.048
+122
+00:07:59.947 --> 00:08:02.868
 over the fixture: eleven
 tests pass, none fail,
 
-124
-00:08:08.048 --> 00:08:10.890
+123
+00:08:02.868 --> 00:08:05.710
 and forty of the file's
 other tests aren't run.
 
-125
-00:08:10.890 --> 00:08:14.992
+124
+00:08:05.710 --> 00:08:09.812
 Step two lists what the run needs:
 four Graph read permissions,
 
-126
-00:08:14.992 --> 00:08:18.853
+125
+00:08:09.812 --> 00:08:13.673
 Application, AuditLog, Directory
 and User dot Read dot All.
 
-127
-00:08:18.853 --> 00:08:20.527
+126
+00:08:13.673 --> 00:08:15.347
 Nothing ends in ReadWrite.
 
-128
-00:08:20.527 --> 00:08:25.689
+127
+00:08:15.347 --> 00:08:20.509
 Step three runs the first day, the
 twenty-ninth of October, with no baseline.
 
-129
-00:08:25.689 --> 00:08:30.716
+128
+00:08:20.509 --> 00:08:25.536
 Inventory, ownership and drift all report
 OK, and the run becomes a baseline
 
-130
-00:08:30.716 --> 00:08:33.067
+129
+00:08:25.536 --> 00:08:27.887
 candidate, with fourteen findings,
 
-131
-00:08:33.067 --> 00:08:36.715
+130
+00:08:27.887 --> 00:08:31.535
 four warnings and five
 information items, and its hash.
 
-132
-00:08:36.715 --> 00:08:40.990
+131
+00:08:31.535 --> 00:08:35.810
 Step four approves that baseline by
 its hash and runs the second day.
 
-133
-00:08:40.990 --> 00:08:43.630
+132
+00:08:35.810 --> 00:08:38.450
 It compares with the first day's baseline,
 
-134
-00:08:43.630 --> 00:08:47.940
+133
+00:08:38.450 --> 00:08:42.760
 and the drift appears: eighteen
 findings and eleven warnings.
 
-135
-00:08:51.690 --> 00:08:57.403
+134
+00:08:46.510 --> 00:08:52.223
 Step five reads day two's drift, grouped
 by rule and severity: twelve rows.
 
-136
-00:08:57.403 --> 00:09:00.017
+135
+00:08:52.223 --> 00:08:54.837
 N P I D R F oh seven, three findings,
 
-137
-00:09:00.017 --> 00:09:04.741
+136
+00:08:54.837 --> 00:08:59.561
 holds the three credentials
 added outside the pipeline.
 
-138
-00:09:04.741 --> 00:09:08.902
+137
+00:08:59.561 --> 00:09:03.722
 Notice what isn't there: the pipeline's
 own two certificate rotations.
 
-139
-00:09:08.902 --> 00:09:11.958
+138
+00:09:03.722 --> 00:09:06.778
 Both were made by a listed
 pipeline identity and
 
-140
-00:09:11.958 --> 00:09:15.090
+139
+00:09:06.778 --> 00:09:09.910
 are in the credential log,
 so the two records agree.
 
-141
-00:09:15.090 --> 00:09:21.877
+140
+00:09:09.910 --> 00:09:16.697
 N P I D R F oh eight, one finding, is Mail
 Automation's new grant for all users.
 
-142
-00:09:21.877 --> 00:09:26.163
+141
+00:09:16.697 --> 00:09:20.983
 You'll also see seven ownerless
 identities, three enabled accounts
 
-143
-00:09:26.163 --> 00:09:30.066
+142
+00:09:20.983 --> 00:09:24.886
 whose passwords never expire,
 and the review cycle's findings.
 
-144
-00:09:30.066 --> 00:09:33.790
+143
+00:09:24.886 --> 00:09:28.610
 Step six compares the A
 I use-case inventory's
 
-145
-00:09:33.790 --> 00:09:37.615
+144
+00:09:28.610 --> 00:09:32.435
 2026 vintage with 2025's,
 against the register.
 
-146
-00:09:37.615 --> 00:09:43.202
+145
+00:09:32.435 --> 00:09:38.022
 Five changes: one authorization changed,
 one entry left, two new and one retired,
 
-147
-00:09:43.202 --> 00:09:47.690
+146
+00:09:38.022 --> 00:09:42.510
 for three findings, two warnings
 and one information item.
 
+147
+00:09:46.310 --> 00:09:49.276
+Step seven stays in the
+same PowerShell window and
+
 148
-00:09:51.440 --> 00:09:55.445
-Step seven switches to a second
-shell, a POSIX shell at the root of
+00:09:49.276 --> 00:09:52.172
+moves to the drift pipeline
+folder beside the kit.
 
 149
-00:09:55.445 --> 00:09:59.752
-your copy of the repository, and
-moves into the drift pipeline folder.
-
-150
-00:09:59.752 --> 00:10:04.278
-The runs it packages are the repository's
+00:09:52.172 --> 00:09:56.135
+The runs it packages are the kit's
 copies of the two days you just made.
 
-151
-00:10:04.278 --> 00:10:08.752
+150
+00:09:56.135 --> 00:10:00.048
 Package day one, then day two,
 chained to day one's manifest.
 
-152
-00:10:08.752 --> 00:10:10.990
+151
+00:10:00.048 --> 00:10:02.073
 Each prints one line of JSON.
 
-153
-00:10:10.990 --> 00:10:16.240
+152
+00:10:02.073 --> 00:10:07.173
 The second says nineteen findings are new,
 eighty are open, and one is resolved.
 
-154
-00:10:16.240 --> 00:10:19.628
+153
+00:10:07.173 --> 00:10:10.335
 Step eight verifies the
 second package three ways.
 
-155
-00:10:19.628 --> 00:10:23.115
+154
+00:10:10.335 --> 00:10:13.860
 The packager's own verify
 reports twenty-one files.
 
+155
+00:10:13.860 --> 00:10:17.196
+Then PowerShell checks every
+line of the checksum file
+
 156
-00:10:23.115 --> 00:10:26.929
-The standard checksum tool,
-run against the checksum file,
+00:10:17.196 --> 00:10:20.460
+against the file it names: no
+failures, twenty-one files.
 
 157
-00:10:26.929 --> 00:10:28.915
-prints nothing and exits zero.
-
-158
-00:10:28.915 --> 00:10:33.254
+00:10:20.460 --> 00:10:24.630
 And a search of the summary for the
 fictional tenant's domain counts zero:
 
-159
-00:10:33.254 --> 00:10:35.640
+158
+00:10:24.630 --> 00:10:26.923
 no user principal name is in the summary.
 
-160
-00:10:35.640 --> 00:10:40.150
+159
+00:10:26.923 --> 00:10:31.200
 That's the check an ISSO can run
 with nothing but standard tools.
 
-161
-00:10:43.900 --> 00:10:48.408
+160
+00:10:34.950 --> 00:10:39.458
 Step nine assembles the period for
 the ISSO, from the twenty-eighth
 
-162
-00:10:48.408 --> 00:10:52.425
+161
+00:10:39.458 --> 00:10:43.475
 to the thirtieth of October, with
 the A I inventory's vintage.
 
-163
-00:10:52.425 --> 00:10:53.575
+162
+00:10:43.475 --> 00:10:44.625
 It exits two.
 
-164
-00:10:53.575 --> 00:10:56.567
+163
+00:10:44.625 --> 00:10:47.617
 The chain has no breaks
 and no coverage gaps,
 
-165
-00:10:56.567 --> 00:11:01.137
+164
+00:10:47.617 --> 00:10:52.187
 across two packages, with nineteen
 findings opened and one closed.
 
-166
-00:11:01.137 --> 00:11:02.738
+165
+00:10:52.187 --> 00:10:53.788
 But complete is false.
 
-167
-00:11:02.738 --> 00:11:07.599
+166
+00:10:53.788 --> 00:10:58.649
 The summary's controls table shows why:
 some chapters haven't sent their findings.
 
-168
-00:11:07.599 --> 00:11:12.087
+167
+00:10:58.649 --> 00:11:03.137
 A C two is evidence incomplete
 without Chapter 3's findings.
 
-169
-00:11:12.087 --> 00:11:17.288
+168
+00:11:03.137 --> 00:11:08.338
 I A five waits on Chapters 4 and 6,
 and I A nine on Chapters 5 and 8.
 
-170
-00:11:17.288 --> 00:11:21.513
+169
+00:11:08.338 --> 00:11:12.563
 The other controls read evidence
 present, the assessor decides.
 
-171
-00:11:21.513 --> 00:11:25.788
+170
+00:11:12.563 --> 00:11:16.838
 That's honest: an incomplete period
 says so, instead of passing.
 
-172
-00:11:25.788 --> 00:11:30.584
+171
+00:11:16.838 --> 00:11:21.634
 The summary also has a table for the
 project plan's Gate 7, steady state,
 
-173
-00:11:30.584 --> 00:11:35.800
+172
+00:11:21.634 --> 00:11:26.850
 which the guide's G 6 covers, and a row
 for each package with its manifest hash.
 
-174
-00:11:35.800 --> 00:11:38.530
+173
+00:11:26.850 --> 00:11:29.580
 The identity governance officer signs it.
 
-175
-00:11:42.280 --> 00:11:44.268
+174
+00:11:33.380 --> 00:11:35.530
 Step ten breaks it on purpose.
 
-176
-00:11:44.268 --> 00:11:47.931
+175
+00:11:35.530 --> 00:11:38.930
 Append one line to the packaged
 summary, and verify again.
 
-177
-00:11:47.931 --> 00:11:51.468
+176
+00:11:38.930 --> 00:11:42.155
 It exits one: the summary
 doesn't match its hash.
 
-178
-00:11:51.468 --> 00:11:55.006
+177
+00:11:42.155 --> 00:11:45.243
 Then try to package day one
 as if it came after day two,
 
-179
-00:11:55.006 --> 00:11:56.981
+178
+00:11:45.243 --> 00:11:46.967
 chained to day two's manifest.
 
-180
-00:11:56.981 --> 00:12:01.392
+179
+00:11:46.967 --> 00:11:51.080
 It exits one too: this run isn't
 later than the previous package.
 
-181
-00:12:01.392 --> 00:12:05.079
+180
+00:11:51.080 --> 00:11:54.358
 So an edited file and a swapped
 package are both refused,
 
-182
-00:12:05.079 --> 00:12:09.405
+181
+00:11:54.358 --> 00:11:58.205
 and that's what lets the ISSO trust
 the chain without trusting you.
 
-183
-00:12:09.405 --> 00:12:14.668
+182
+00:11:58.205 --> 00:12:02.780
 The step ends by linting the scheduled
 workflow, with no findings and no warnings.
 
+183
+00:12:02.780 --> 00:12:05.249
+Step eleven runs the
+tests in both folders:
+
 184
-00:12:14.668 --> 00:12:19.681
-Step eleven runs the tests in both folders:
-five hundred eleven Pester tests pass
+00:12:05.249 --> 00:12:08.847
+five hundred sixty-seven Pester
+tests pass in the kit's folder,
 
 185
-00:12:19.681 --> 00:12:24.768
-in PowerShell, and one hundred thirty-nine
-pytest tests pass in the drift pipeline.
+00:12:08.847 --> 00:12:12.868
+and one hundred thirty-three pytest
+tests pass in the drift pipeline.
 
 186
-00:12:24.768 --> 00:12:27.820
-Then delete the output
-folder in both places.
+00:12:12.868 --> 00:12:17.280
+There's nothing to clean up: the run's
+results stay in their own dated folder.
 
 187
-00:12:31.620 --> 00:12:35.993
+00:12:21.030 --> 00:12:25.403
 Lab 2 moves to your own test
 tenant, worldwide or G C C,
 
 188
-00:12:35.993 --> 00:12:41.720
+00:12:25.403 --> 00:12:31.130
 with Entra I D P one or P two, never
 production, with fictional people.
 
 189
-00:12:41.720 --> 00:12:46.332
+00:12:31.130 --> 00:12:35.742
 You also need Chapter 1's test
 host and Chapter 2's Lab 2 inputs.
 
 190
-00:12:46.332 --> 00:12:50.531
+00:12:35.742 --> 00:12:39.941
 Register a reader app with a certificate
 and the four read permissions,
 
 191
-00:12:50.531 --> 00:12:52.595
+00:12:39.941 --> 00:12:42.005
 run a baseline, and have it approved.
 
 192
-00:12:52.595 --> 00:12:57.257
+00:12:42.005 --> 00:12:46.667
 Then make three changes by hand:
 two secrets and one consent grant.
 
 193
-00:12:57.257 --> 00:13:01.096
+00:12:46.667 --> 00:12:50.506
 Run the drift run, and check the
 activity names it found against the
 
 194
-00:13:01.096 --> 00:13:04.795
+00:12:50.506 --> 00:12:54.205
 admin center's audit log, because
 that's what the fixture assumed.
 
 195
-00:13:04.795 --> 00:13:07.570
+00:12:54.205 --> 00:12:56.980
 Then package and verify the test runs.
 
 196
-00:13:07.570 --> 00:13:11.670
+00:12:56.980 --> 00:13:01.080
 To back it out, step seven removes
 both secrets and the consent grant,
 
 197
-00:13:11.670 --> 00:13:14.598
+00:13:01.080 --> 00:13:04.008
 the four permissions and
 the Reader assignment,
 
 198
-00:13:14.598 --> 00:13:19.283
+00:13:04.008 --> 00:13:08.693
 deletes the reader app and its certificate,
 and deletes the runs and packages.
 
 199
-00:13:19.283 --> 00:13:21.790
+00:13:08.693 --> 00:13:11.200
 The authors haven't run Lab 2.
 
 200
-00:13:25.540 --> 00:13:26.927
+00:13:14.950 --> 00:13:16.337
 The federal requirement.
 
 201
-00:13:26.927 --> 00:13:31.449
+00:13:16.337 --> 00:13:20.859
 These are NIST special publication
 eight hundred fifty-three controls,
 
 202
-00:13:31.449 --> 00:13:34.915
+00:13:20.859 --> 00:13:24.325
 and the module's table maps
 each lab step to its evidence.
 
 203
-00:13:34.915 --> 00:13:37.877
+00:13:24.325 --> 00:13:27.287
 For baseline configuration
 and change control,
 
 204
-00:13:37.877 --> 00:13:40.690
+00:13:27.287 --> 00:13:30.100
 the baseline candidate
 and its approved hash.
 
 205
-00:13:40.690 --> 00:13:44.802
+00:13:30.100 --> 00:13:34.212
 For continuous monitoring and account
 management, the drift findings.
 
 206
-00:13:44.802 --> 00:13:48.980
+00:13:34.212 --> 00:13:38.390
 For automated audit actions, audit
 review and system monitoring,
 
 207
-00:13:48.980 --> 00:13:52.152
+00:13:38.390 --> 00:13:41.562
 the events and the two
 credential and grant rules.
 
 208
-00:13:52.152 --> 00:13:56.503
+00:13:41.562 --> 00:13:45.913
 For disabling accounts, the sign-in
 activity and the unused-app rule.
 
 209
-00:13:56.503 --> 00:13:59.477
+00:13:45.913 --> 00:13:48.887
 For review of privileges,
 the review cycle.
 
 210
-00:13:59.477 --> 00:14:03.259
+00:13:48.887 --> 00:13:52.669
 And for the integrity of the
 record, A U nine and S I seven,
 
 211
-00:14:03.259 --> 00:14:08.889
+00:13:52.669 --> 00:13:58.299
 the evidence manifest, the checksum file
 and the summary, and the period manifest.
 
 212
-00:14:08.889 --> 00:14:13.528
+00:13:58.299 --> 00:14:02.938
 K S I's are FedRAMP twenty X indicators
 for cloud service providers.
 
 213
-00:14:13.528 --> 00:14:17.968
+00:14:02.938 --> 00:14:07.378
 The agency lines its evidence up
 with what its providers report;
 
 214
-00:14:17.968 --> 00:14:19.978
+00:14:07.378 --> 00:14:09.388
 it doesn't report K S I's itself.
 
 215
-00:14:19.978 --> 00:14:23.580
+00:14:09.388 --> 00:14:12.990
 Which file supports which
 indicator is the program's mapping.
 
 216
-00:14:27.330 --> 00:14:29.305
+00:14:16.740 --> 00:14:18.715
 Check yourself with two questions.
 
 217
-00:14:29.305 --> 00:14:33.093
+00:14:18.715 --> 00:14:22.503
 First: a certificate rotation
 appears in the audit log.
 
 218
-00:14:33.093 --> 00:14:35.367
+00:14:22.503 --> 00:14:24.777
 When does it count as inside the pipeline?
 
 219
-00:14:35.367 --> 00:14:39.665
+00:14:24.777 --> 00:14:29.075
 The answer is b: when the initiator
 is a listed pipeline identity,
 
 220
-00:14:39.665 --> 00:14:44.368
+00:14:29.075 --> 00:14:33.778
 and the target and key I D are in the
 rotation pipeline's credential log.
 
 221
-00:14:44.368 --> 00:14:49.777
+00:14:33.778 --> 00:14:39.187
 That's the program's design guidance:
 two independent records must agree, so a
 
 222
-00:14:49.777 --> 00:14:53.041
+00:14:39.187 --> 00:14:42.451
 stolen pipeline credential
 used outside the
 
 223
-00:14:53.041 --> 00:14:55.617
+00:14:42.451 --> 00:14:45.027
 log still shows up as
 N P I D R F oh seven.
 
 224
-00:14:55.617 --> 00:15:00.104
+00:14:45.027 --> 00:14:49.514
 Second: you append a line to a
 packaged summary and run verify.
 
 225
-00:15:00.104 --> 00:15:01.117
+00:14:49.514 --> 00:14:50.527
 What happens?
 
 226
-00:15:01.117 --> 00:15:02.342
+00:14:50.527 --> 00:14:51.752
 The answer is b.
 
 227
-00:15:02.342 --> 00:15:06.154
+00:14:51.752 --> 00:14:55.564
 It exits one, because the
 summary doesn't match its hash.
 
 228
-00:15:06.154 --> 00:15:07.893
+00:14:55.564 --> 00:14:57.303
 That's what you did in step ten.
 
 229
-00:15:07.893 --> 00:15:10.319
+00:14:57.303 --> 00:14:59.729
 The module page has three more questions,
 
 230
-00:15:10.319 --> 00:15:13.180
+00:14:59.729 --> 00:15:02.590
 each linked to the
 section that answers it.
 
 231
-00:15:16.930 --> 00:15:17.755
+00:15:06.340 --> 00:15:07.165
 To sum up.
 
 232
-00:15:17.755 --> 00:15:21.398
+00:15:07.165 --> 00:15:10.808
 You ran two days of drift
 against an approved baseline,
 
 233
-00:15:21.398 --> 00:15:24.960
+00:15:10.808 --> 00:15:14.370
 found three credentials
 added outside the pipeline,
 
 234
-00:15:24.960 --> 00:15:30.223
+00:15:14.370 --> 00:15:19.633
 compared two A I inventory vintages,
 packaged and chained both days, assembled
 
 235
-00:15:30.223 --> 00:15:35.080
+00:15:19.633 --> 00:15:24.490
 a period for the ISSO, and saw an edited
 file and a swapped package refused.
 
 236
-00:15:35.080 --> 00:15:39.052
+00:15:24.490 --> 00:15:28.462
 The evidence an ISSO keeps for
 Gate 6 is each day's package,
 
 237
-00:15:39.052 --> 00:15:43.362
+00:15:28.462 --> 00:15:32.772
 with its evidence manifest,
 checksum file, summary and the run;
 
 238
-00:15:43.362 --> 00:15:47.081
+00:15:32.772 --> 00:15:36.491
 the approved baseline's
 hash; the vintage comparison;
 
 239
-00:15:47.081 --> 00:15:52.743
+00:15:36.491 --> 00:15:42.153
 and the period's manifest and summary,
 signed by the identity governance officer.
 
 240
-00:15:52.743 --> 00:15:55.817
+00:15:42.153 --> 00:15:45.227
 Before you ship, work through
 the chapter's checklist.
 
 241
-00:15:55.817 --> 00:16:00.768
+00:15:45.227 --> 00:15:50.178
 Next is Module 11, the last:
 deploy to test, then production.
 
 242
-00:16:00.768 --> 00:16:04.638
+00:15:50.178 --> 00:15:54.048
 It runs every gate's code in one
 safe order, with a preflight,
 
 243
-00:16:04.638 --> 00:16:09.610
+00:15:54.048 --> 00:15:59.020
 a smoke test, an evidence record per
 requirement and a rehearsed rollback.

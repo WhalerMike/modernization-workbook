@@ -62,7 +62,7 @@ The second half of the lab follows the evidence all the way to the ISSO. Compare
 
 ## Slide 16 — Lab 2: a test tenant, one activation, read twice
 
-Lab 2 uses a test tenant, never production, and the run only reads. You register the reader app with the nine permissions, make one test activation of a low-tier role, and run the evidence twice, once before and once after. Then comes the real point of the lab: checking what the fixtures assumed, like which service name PIM's events carry and whether the request ID is filled in. Cross-check against PIM's own audit view, as Learn describes, then compare and package the two runs. Back it out, and in production, lock the retention policy.
+Lab 2 uses a test tenant, never production, and the run only reads. A kit lab tool registers the reader app and grants its nine permissions; you make one test activation of a low-tier role, from PowerShell or My roles, and run the evidence twice, once before and once after. Then comes the real point of the lab: checking what the fixtures assumed, like which service name PIM's events carry and whether the request ID is filled in. Cross-check against PIM's own audit view, as Learn describes, then compare and package the two runs. Back it out, and in production, lock the retention policy.
 
 ## Slide 17 — Dangers, and the guard for each
 

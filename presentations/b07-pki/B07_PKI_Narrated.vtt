@@ -907,82 +907,87 @@ that signed the cloud issuer stays.
 So, what do we need decided?
 
 192
-00:12:09.580 --> 00:12:11.180
+00:12:09.630 --> 00:12:11.255
 Here are the four decisions.
 
 193
-00:12:11.180 --> 00:12:15.637
+00:12:11.255 --> 00:12:15.766
 First, confirm the root: bring-your-own-CA,
 signed by the offline root,
 
 194
-00:12:15.637 --> 00:12:18.717
+00:12:15.766 --> 00:12:18.918
 once the hierarchy passes
 the hardening gate.
 
 195
-00:12:18.717 --> 00:12:22.706
+00:12:18.918 --> 00:12:22.863
 Second, settle the Cloud PKI
 licensing for the government tenant,
 
 196
-00:12:22.706 --> 00:12:25.955
+00:12:22.863 --> 00:12:26.079
 rather than assuming the
 commercial change applies.
 
 197
-00:12:25.955 --> 00:12:29.889
+00:12:26.079 --> 00:12:30.470
 Third, stand up the self-hosted
-CyberArk Certificate Manager
+CyberArk Certificate Manager inside the
 
 198
-00:12:29.889 --> 00:12:34.055
-inside the authorization boundary
-as the single lifecycle tool.
+00:12:30.470 --> 00:12:33.616
+authorization boundary as
+the system of record for
 
 199
-00:12:34.055 --> 00:12:39.140
+00:12:33.616 --> 00:12:37.055
+every certificate Intune and
+the PIV system don't manage.
+
+200
+00:12:37.055 --> 00:12:41.854
 And fourth, name the owners: issuance
 policy and trust anchors with the CISO,
 
-200
-00:12:39.140 --> 00:12:42.692
+201
+00:12:41.854 --> 00:12:45.205
 and one renewal owner for
 every class of certificate.
 
-201
-00:12:42.692 --> 00:12:45.393
+202
+00:12:45.205 --> 00:12:47.880
 The next step is wave one, Assess.
 
-202
-00:12:45.393 --> 00:12:50.354
+203
+00:12:47.880 --> 00:12:52.461
 That's four weeks to inventory every
 CA and template, close the Critical
 
-203
-00:12:50.354 --> 00:12:55.317
+204
+00:12:52.461 --> 00:12:57.042
 and High findings, classify every use
 case, and list every relying party.
 
-204
-00:12:55.317 --> 00:12:57.488
+205
+00:12:57.042 --> 00:12:59.093
 Run certificates on their own clock,
 
-205
-00:12:57.488 --> 00:13:00.743
+206
+00:12:59.093 --> 00:13:02.168
 and the old CAs can retire
 without stranding anything.
 
-206
-00:13:00.743 --> 00:13:04.653
+207
+00:13:02.168 --> 00:13:05.637
 PKI and Certificates has the
 detail, every claim footnoted,
 
-207
-00:13:04.653 --> 00:13:08.804
+208
+00:13:05.637 --> 00:13:09.318
 with deployment checklists and
 a template-by-template matrix.
 
-208
-00:13:08.804 --> 00:13:09.630
+209
+00:13:09.318 --> 00:13:10.230
 Thank you.

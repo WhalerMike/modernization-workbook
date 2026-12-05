@@ -1,65 +1,70 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.865
+00:00:00.100 --> 00:00:02.837
 Here's what you'll be able to
 do by the end of this module,
 
 2
-00:00:02.865 --> 00:00:05.488
+00:00:02.837 --> 00:00:05.387
 which takes about forty-five
 minutes with the lab.
 
 3
-00:00:05.488 --> 00:00:08.910
+00:00:05.387 --> 00:00:08.866
 You'll describe the parts of
 a check: its catalog entry,
 
 4
-00:00:08.910 --> 00:00:12.799
+00:00:08.866 --> 00:00:12.875
 its function, its rows and outcome,
 and its fixtures and tests.
 
 5
-00:00:12.799 --> 00:00:15.894
+00:00:12.875 --> 00:00:15.746
 You'll explain the three
 severities, Finding,
 
 6
-00:00:15.894 --> 00:00:19.238
+00:00:15.746 --> 00:00:18.850
 Warn and Info, and why a
 missing value reads as off.
 
 7
-00:00:19.238 --> 00:00:24.213
+00:00:18.850 --> 00:00:23.363
 You'll explain why this check is optional
 and prefers an export to a live read.
 
 8
-00:00:24.213 --> 00:00:29.225
+00:00:23.363 --> 00:00:28.251
 You'll run it on fixtures and on an
 export, and see Pass, Fail and Warn.
 
 9
-00:00:29.225 --> 00:00:34.012
+00:00:28.251 --> 00:00:32.662
 And you'll explain what the safety tests
 refuse, and why a new check inherits them.
 
 10
-00:00:34.012 --> 00:00:36.085
+00:00:32.662 --> 00:00:34.688
 Before you start, finish Module 1,
 
 11
-00:00:36.085 --> 00:00:40.000
+00:00:34.688 --> 00:00:38.513
 and Microsoft Automation Module
 1 for permissions and roles.
 
 12
-00:00:40.000 --> 00:00:42.923
-You need PowerShell 7
-and Pester 5.5 or later,
+00:00:38.513 --> 00:00:43.740
+You need Windows PowerShell 5.1 or
+PowerShell 7, which print the same output,
 
 13
-00:00:42.923 --> 00:00:47.930
-and you should be able to read PowerShell
-and know Pester's Describe and It.
+00:00:43.740 --> 00:00:46.943
+and Pester 5.5 or later,
+and you should be able to
+
+14
+00:00:46.943 --> 00:00:50.400
+read PowerShell and know
+Pester's Describe and It.

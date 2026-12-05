@@ -54,16 +54,16 @@ migrated to Entra logins.
 Before you start, finish Module 7.
 
 12
-00:00:36.287 --> 00:00:40.782
-And remember from Module 6: an
+00:00:36.287 --> 00:00:40.846
+And remember from Module 5: an
 endpoint that authenticates
 
 13
-00:00:40.782 --> 00:00:44.176
+00:00:40.846 --> 00:00:44.288
 with NTLM or negotiate
 is also an NTLM source.
 
 14
-00:00:44.176 --> 00:00:49.630
+00:00:44.288 --> 00:00:49.750
 The lab runs in PowerShell 7, in the kit
 you unzipped into the F M W Labs folder.
