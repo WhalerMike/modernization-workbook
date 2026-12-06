@@ -1,0 +1,66 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.850
+Gate 6 encrypts mail.
+
+2
+00:00:01.850 --> 00:00:06.355
+Mail that leaves the agency is encrypted
+either by a label the sender chooses,
+
+3
+00:00:06.355 --> 00:00:09.842
+or by a mail flow rule for each
+scenario the agency approved,
+
+4
+00:00:09.842 --> 00:00:13.187
+with its branding, one-time
+passcodes and sign-in options.
+
+5
+00:00:13.187 --> 00:00:14.871
+In G C C, Message Encryption,
+
+6
+00:00:14.871 --> 00:00:18.925
+Advanced Message Encryption and
+revocation are all available.
+
+7
+00:00:18.925 --> 00:00:23.481
+The validate step reads the configuration,
+runs Microsoft's own end-to-end
+
+8
+00:00:23.481 --> 00:00:27.663
+test from one test mailbox to another,
+and lists the transport rules.
+
+9
+00:00:27.663 --> 00:00:32.689
+It passes when Rights Management licensing
+is on, the test's overall result is pass,
+
+10
+00:00:32.689 --> 00:00:37.050
+and each approved scenario's rule is
+enabled and enforcing for its ring.
+
+11
+00:00:37.050 --> 00:00:40.048
+Then the encrypted test
+with an external recipient,
+
+12
+00:00:40.048 --> 00:00:42.000
+after each ring and every quarter.
+
+13
+00:00:42.000 --> 00:00:43.438
+That's the end of Part 1.
+
+14
+00:00:43.438 --> 00:00:45.650
+Part 2 takes Gates 7 to 12.

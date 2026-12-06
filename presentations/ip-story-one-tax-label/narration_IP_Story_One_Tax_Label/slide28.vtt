@@ -1,0 +1,28 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.112
+Check eight.
+
+2
+00:00:01.112 --> 00:00:06.662
+The test stage's go or no-go fails: open
+findings, and two steps with no record.
+
+3
+00:00:06.662 --> 00:00:08.325
+Can the production run start?
+
+4
+00:00:08.325 --> 00:00:12.062
+A: yes, the findings are
+recorded as evidence.
+
+5
+00:00:12.062 --> 00:00:15.500
+B: yes, once a second person signs off.
+
+6
+00:00:15.500 --> 00:00:20.930
+Or C: no, production's preflight holds it
+until the test stage's evidence passes.

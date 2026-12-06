@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.275
+Why does drift need a ticket to pass?
+
+2
+00:00:02.275 --> 00:00:06.738
+Because a change in itself isn't the
+problem; a change nobody approved is.
+
+3
+00:00:06.738 --> 00:00:08.949
+The audit log says who changed something.
+
+4
+00:00:08.949 --> 00:00:11.575
+The drift run says that
+nobody approved it.
+
+5
+00:00:11.575 --> 00:00:15.316
+By the end of this chapter you can say
+what changed in Purview this month,
+
+6
+00:00:15.316 --> 00:00:17.915
+which changes were approved,
+what the metrics are,
+
+7
+00:00:17.915 --> 00:00:21.212
+and that the evidence hasn't been
+altered since it was recorded.
+
+8
+00:00:21.212 --> 00:00:23.763
+It's for the developer
+who owns the monthly run,
+
+9
+00:00:23.763 --> 00:00:26.450
+and the security officer
+who files its evidence.

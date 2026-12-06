@@ -1,0 +1,587 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:08.850
+This is Chapter 3: the data inventory.
+
+4
+00:00:08.850 --> 00:00:12.185
+A class nobody owns, or one
+the tenant has no way to find,
+
+5
+00:00:12.185 --> 00:00:14.837
+is a label waiting to
+be applied to nothing.
+
+6
+00:00:14.837 --> 00:00:19.251
+So this chapter checks the class register
+against the tenant's own type catalog,
+
+7
+00:00:19.251 --> 00:00:23.263
+and counts where the content is, so the
+rollout can start where the data is.
+
+8
+00:00:23.263 --> 00:00:28.224
+We'll start from the guide's Validate step,
+read how the kit checks the register and
+
+9
+00:00:28.224 --> 00:00:33.112
+summarizes the counts, then walk two labs,
+the facts, the evidence and the dangers.
+
+10
+00:00:33.112 --> 00:00:35.645
+The chapter has been
+reviewed and approved,
+
+11
+00:00:35.645 --> 00:00:39.130
+and the code is illustrative,
+tested against fixtures.
+
+12
+00:00:42.930 --> 00:00:44.680
+Why check the register at all?
+
+13
+00:00:44.680 --> 00:00:48.336
+Because a class nobody owns, or
+one the tenant has no way to find,
+
+14
+00:00:48.336 --> 00:00:50.880
+is a label waiting to
+be applied to nothing.
+
+15
+00:00:50.880 --> 00:00:53.241
+The register can look
+complete on paper and
+
+16
+00:00:53.241 --> 00:00:55.405
+still name a type the tenant doesn't have.
+
+17
+00:00:55.405 --> 00:00:58.538
+So by the end of this chapter
+you can say, for each class,
+
+18
+00:00:58.538 --> 00:01:03.238
+whether it has an owner and a label, whether
+every type that finds it exists in the
+
+19
+00:01:03.238 --> 00:01:08.080
+tenant, and how much content those types
+find in Exchange, OneDrive and SharePoint.
+
+20
+00:01:08.080 --> 00:01:12.190
+It's for the developer who supports
+the policy owners' class register.
+
+21
+00:01:15.990 --> 00:01:18.440
+Start from what the
+guide already gives you.
+
+22
+00:01:18.440 --> 00:01:23.069
+Its first gate's Validate step exports
+the sensitive information type catalog
+
+23
+00:01:23.069 --> 00:01:27.677
+to a file, and counts one type in one
+workload with Export Content Explorer Data.
+
+24
+00:01:27.677 --> 00:01:31.308
+The pass is that every type the
+register names is in the catalog,
+
+25
+00:01:31.308 --> 00:01:32.914
+and a count returns for each.
+
+26
+00:01:32.914 --> 00:01:36.091
+And the book Information
+Protection has a paging loop,
+
+27
+00:01:36.091 --> 00:01:40.210
+in its data inventory chapter,
+that exports the items themselves.
+
+28
+00:01:44.010 --> 00:01:45.397
+What does that leave to you?
+
+29
+00:01:45.397 --> 00:01:47.548
+First, the register as data.
+
+30
+00:01:47.548 --> 00:01:51.498
+The class register is a document,
+and the check needs it as rows.
+
+31
+00:01:51.498 --> 00:01:53.761
+Second, counts, not items.
+
+32
+00:01:53.761 --> 00:01:57.016
+The rollout needs to know where
+to start, not every file name,
+
+33
+00:01:57.016 --> 00:01:59.940
+so the kit keeps the total
+count per type and workload,
+
+34
+00:01:59.940 --> 00:02:04.060
+and leaves the item export to the book's
+paging loop when an owner asks for it.
+
+35
+00:02:04.060 --> 00:02:04.756
+Third, G C C.
+
+36
+00:02:04.756 --> 00:02:10.146
+Microsoft Learn's G C C deployment plan
+says content explorer is available,
+
+37
+00:02:10.146 --> 00:02:13.972
+and Teams data in content
+explorer is in development.
+
+38
+00:02:13.972 --> 00:02:17.690
+So the counts cover Exchange,
+OneDrive and SharePoint.
+
+39
+00:02:21.490 --> 00:02:23.240
+Here's the register as data.
+
+40
+00:02:23.240 --> 00:02:28.291
+The template class register has four columns:
+the class, its owner, which is a role,
+
+41
+00:02:28.291 --> 00:02:32.079
+its label, and the sensitive
+information types that find it,
+
+42
+00:02:32.079 --> 00:02:33.702
+separated by semicolons.
+
+43
+00:02:33.702 --> 00:02:36.573
+With the inventory read
+turned on in the settings,
+
+44
+00:02:36.573 --> 00:02:40.915
+the export from Chapter 2 counts each
+type the catalog has, in each workload.
+
+45
+00:02:40.915 --> 00:02:45.740
+So by the time the inventory check runs,
+the counts are already in the snapshot.
+
+46
+00:02:49.540 --> 00:02:52.415
+The inventory check
+writes one row per class.
+
+47
+00:02:52.415 --> 00:02:55.135
+It fails when the class
+has no owner or no label,
+
+48
+00:02:55.135 --> 00:02:57.977
+or names a type that isn't
+in the tenant's catalog.
+
+49
+00:02:57.977 --> 00:03:02.440
+That could be a misspelling, a type never
+imported, or a type for another cloud.
+
+50
+00:03:02.440 --> 00:03:07.229
+It warns when the class names no type at
+all: the class is labeled by default or
+
+51
+00:03:07.229 --> 00:03:11.865
+by hand, not found by detection, and
+that's a decision for the owner to record.
+
+52
+00:03:11.865 --> 00:03:15.540
+Otherwise it passes, with the
+total and the count per workload.
+
+53
+00:03:15.540 --> 00:03:19.132
+A second file, the inventory
+file, keeps one row per class,
+
+54
+00:03:19.132 --> 00:03:24.370
+type and workload, and the chapter's test
+checks the two faults and the counts.
+
+55
+00:03:28.170 --> 00:03:29.283
+Who's involved?
+
+56
+00:03:29.283 --> 00:03:31.783
+The policy owners own the class register.
+
+57
+00:03:31.783 --> 00:03:36.131
+A failing row is a register fix for
+them, an owner, a label or a type name,
+
+58
+00:03:36.131 --> 00:03:40.557
+and a class found by default labeling
+is a decision for them to record.
+
+59
+00:03:40.557 --> 00:03:45.708
+The developer supports the register: the
+template, the inventory check and its test.
+
+60
+00:03:45.708 --> 00:03:49.388
+And the security officer keeps
+the inventory file with its date,
+
+61
+00:03:49.388 --> 00:03:50.707
+and the class register.
+
+62
+00:03:50.707 --> 00:03:55.194
+One caution: Lab 1 reads fictional
+fixtures, and content explorer counts
+
+63
+00:03:55.194 --> 00:03:59.457
+are a snapshot of what the service
+had classified when the export ran.
+
+64
+00:03:59.457 --> 00:04:02.832
+Read them as where to start,
+not as an exact census.
+
+65
+00:04:06.630 --> 00:04:09.044
+Lab 1 needs PowerShell 7 with Pester,
+
+66
+00:04:09.044 --> 00:04:12.505
+in the kit's folder, with a
+results folder for this run.
+
+67
+00:04:12.505 --> 00:04:15.792
+Step 1 runs the inventory
+check on the November snapshot.
+
+68
+00:04:15.792 --> 00:04:22.042
+The privacy class passes, with 5,576
+items, most of them in SharePoint.
+
+69
+00:04:22.042 --> 00:04:25.745
+The special tax class fails: it
+names Federal Tax Account Number,
+
+70
+00:04:25.745 --> 00:04:29.029
+a type the tenant doesn't have,
+so the export didn't count it,
+
+71
+00:04:29.029 --> 00:04:32.942
+though its taxpayer identification
+number counts are still there.
+
+72
+00:04:32.942 --> 00:04:36.005
+The case records class fails
+because it has no owner.
+
+73
+00:04:36.005 --> 00:04:40.742
+And the internal class warns: it's found
+by the default label, not by detection.
+
+74
+00:04:40.742 --> 00:04:43.480
+One pass, two fail, one other.
+
+75
+00:04:47.280 --> 00:04:52.080
+Step 2 reads where the content is:
+one row per class, type and workload.
+
+76
+00:04:52.080 --> 00:04:56.298
+Most of the privacy class's
+Social Security numbers,
+
+77
+00:04:56.298 --> 00:04:58.780
+3,874 of them, are in SharePoint.
+
+78
+00:04:58.780 --> 00:05:03.392
+That's why the first auto-labeling batch,
+in Chapter 6, is SharePoint sites.
+
+79
+00:05:03.392 --> 00:05:05.964
+The case records class is the same shape:
+
+80
+00:05:05.964 --> 00:05:09.004
+almost all of it in
+SharePoint, none in Exchange.
+
+81
+00:05:09.004 --> 00:05:13.018
+Step 3 runs the chapter's
+test: one passes, none fail.
+
+82
+00:05:13.018 --> 00:05:17.140
+The run's results stay in its own
+folder; there's nothing to clean up.
+
+83
+00:05:20.940 --> 00:05:23.513
+Lab 2 uses a test
+tenant, never production,
+
+84
+00:05:23.513 --> 00:05:26.539
+with some test content that
+holds a built-in type,
+
+85
+00:05:26.539 --> 00:05:29.036
+such as the Social Security number type,
+
+86
+00:05:29.036 --> 00:05:33.803
+using test values your security team
+keeps for D L P tests, never real numbers.
+
+87
+00:05:33.803 --> 00:05:38.077
+The account needs the Content Explorer List
+viewer role as well as the read roles.
+
+88
+00:05:38.077 --> 00:05:42.365
+Your settings file turns the inventory
+read on and names your test register.
+
+89
+00:05:42.365 --> 00:05:44.403
+Step 1 exports with the counts.
+
+90
+00:05:44.403 --> 00:05:46.590
+Step 2 runs the inventory check.
+
+91
+00:05:46.590 --> 00:05:50.803
+Each class's row shows where its
+content is, and a failing row is a
+
+92
+00:05:50.803 --> 00:05:55.015
+register fix for the policy owner:
+an owner, a label or a type name.
+
+93
+00:05:55.015 --> 00:05:56.621
+Nothing changed in the tenant,
+
+94
+00:05:56.621 --> 00:05:59.880
+so backing out is deleting the
+folder if you don't keep it.
+
+95
+00:06:03.680 --> 00:06:07.555
+These are the facts the code depends
+on, all from Microsoft Learn.
+
+96
+00:06:07.555 --> 00:06:11.685
+Content explorer and activity
+explorer are available in G C C,
+
+97
+00:06:11.685 --> 00:06:15.292
+and Teams data in content
+explorer is in development.
+
+98
+00:06:15.292 --> 00:06:17.880
+Content explorer has two roles of its own,
+
+99
+00:06:17.880 --> 00:06:22.293
+List viewer and Content viewer,
+separate from the other Purview roles.
+
+100
+00:06:22.293 --> 00:06:27.180
+And Export Content Explorer Data returns
+the total count in its first record, one
+
+101
+00:06:27.180 --> 00:06:28.493
+type or label per call,
+
+102
+00:06:28.493 --> 00:06:32.370
+which is why the export makes
+one call per type and workload.
+
+103
+00:06:36.170 --> 00:06:39.958
+Here's what the inventory proves,
+against NIST's control catalog.
+
+104
+00:06:39.958 --> 00:06:44.751
+The dated inventory file and the class
+register support security categorization,
+
+105
+00:06:44.751 --> 00:06:49.595
+information location, and the inventory
+of personally identifiable information.
+
+106
+00:06:49.595 --> 00:06:53.584
+The chapter pairs them with one of
+FedRAMP's Key Security Indicators,
+
+107
+00:06:53.584 --> 00:06:56.033
+and the security officer keeps both files.
+
+108
+00:06:56.033 --> 00:06:58.084
+The check supports these controls;
+
+109
+00:06:58.084 --> 00:07:02.000
+the agency's assessor decides
+whether a control is satisfied.
+
+110
+00:07:05.800 --> 00:07:07.050
+What can go wrong?
+
+111
+00:07:07.050 --> 00:07:10.138
+A misspelled type in the
+register silently finds nothing.
+
+112
+00:07:10.138 --> 00:07:14.513
+The guard is the inventory row, which
+fails on a type the catalog doesn't have.
+
+113
+00:07:14.513 --> 00:07:16.262
+Counts read as a census.
+
+114
+00:07:16.262 --> 00:07:20.662
+They're a dated snapshot of what had been
+classified, so say so in the record.
+
+115
+00:07:20.662 --> 00:07:23.351
+And Content viewer granted
+just to read counts.
+
+116
+00:07:23.351 --> 00:07:28.300
+Counts need only the List viewer role;
+Content viewer shows the items themselves.
+
+117
+00:07:32.100 --> 00:07:33.675
+Here's what done looks like.
+
+118
+00:07:33.675 --> 00:07:36.601
+The class register filled
+from the register in the book
+
+119
+00:07:36.601 --> 00:07:39.513
+Information Protection, with
+an owner for every class.
+
+120
+00:07:39.513 --> 00:07:42.563
+Every type the register names
+is in the tenant's catalog.
+
+121
+00:07:42.563 --> 00:07:46.612
+And a dated count per class and
+workload, filed with the register.
+
+122
+00:07:46.612 --> 00:07:50.751
+Next, Chapter 4 covers labels,
+policies and containers.
+
+123
+00:07:50.751 --> 00:07:52.020
+Thanks for watching.

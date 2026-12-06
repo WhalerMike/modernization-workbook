@@ -1,0 +1,626 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.412
+This is Chapter 7: audit
+and the synthetic events.
+
+4
+00:00:09.412 --> 00:00:11.675
+An audit setting says the log is on.
+
+5
+00:00:11.675 --> 00:00:16.500
+A synthetic event, found where it should
+be and in time, says the log works.
+
+6
+00:00:16.500 --> 00:00:21.161
+We'll start from the guide's Validate step
+and what Microsoft Learn says about the
+
+7
+00:00:21.161 --> 00:00:25.475
+audit log, read the search that records
+each test and the check that times it,
+
+8
+00:00:25.475 --> 00:00:28.675
+and walk two labs, including
+one event that arrives late.
+
+9
+00:00:28.675 --> 00:00:31.294
+The chapter has been
+reviewed and approved;
+
+10
+00:00:31.294 --> 00:00:34.670
+the code is illustrative,
+tested against fixtures.
+
+11
+00:00:38.470 --> 00:00:41.545
+Why a synthetic event, and
+not just the audit setting?
+
+12
+00:00:41.545 --> 00:00:44.045
+Because a setting only says the log is on.
+
+13
+00:00:44.045 --> 00:00:48.003
+A test event, found where it should
+be and within the planned time,
+
+14
+00:00:48.003 --> 00:00:49.720
+says the log actually works.
+
+15
+00:00:49.720 --> 00:00:53.481
+By the end of this chapter you can
+show, for one test, what was done,
+
+16
+00:00:53.481 --> 00:00:57.820
+when the search ran, which events it
+found, and how long each took to appear.
+
+17
+00:00:57.820 --> 00:01:00.371
+It's for the developer
+who owns the audit checks,
+
+18
+00:01:00.371 --> 00:01:03.750
+and the operator who runs the
+quarterly synthetic tests.
+
+19
+00:01:07.550 --> 00:01:09.200
+Here's what the guide gives you.
+
+20
+00:01:09.200 --> 00:01:12.500
+Read the audit status in
+Exchange Online PowerShell.
+
+21
+00:01:12.500 --> 00:01:15.914
+Learn says that in Security
+and Compliance PowerShell the
+
+22
+00:01:15.914 --> 00:01:19.050
+same property always reads
+false, so the shell matters.
+
+23
+00:01:19.050 --> 00:01:21.425
+List the audit retention policies.
+
+24
+00:01:21.425 --> 00:01:25.218
+And search the test user's label
+events from the last four hours;
+
+25
+00:01:25.218 --> 00:01:28.063
+the A I step searches
+Copilot interactions too.
+
+26
+00:01:28.063 --> 00:01:32.616
+The Information Protection book supplies
+the test itself: as the test user,
+
+27
+00:01:32.616 --> 00:01:37.175
+in Office for the web, apply a label to
+a test document, and then remove it.
+
+28
+00:01:40.970 --> 00:01:44.570
+These are the facts from Microsoft
+Learn that the code depends on.
+
+29
+00:01:44.570 --> 00:01:47.870
+Read the audit status in
+Exchange Online PowerShell.
+
+30
+00:01:47.870 --> 00:01:51.624
+Office for the web records label
+applied and label removed under
+
+31
+00:01:51.624 --> 00:01:55.657
+file sensitivity label operations;
+desktop apps use different names.
+
+32
+00:01:55.657 --> 00:01:58.357
+Copilot records a Copilot interaction.
+
+33
+00:01:58.357 --> 00:02:01.445
+Learn gives no guaranteed
+latency for audit search.
+
+34
+00:02:01.445 --> 00:02:05.020
+Searching needs the View-Only
+Audit Logs or Audit Logs role.
+
+35
+00:02:05.020 --> 00:02:09.174
+And in G C C, Learn's planning page
+lists Audit Standard and Audit Premium,
+
+36
+00:02:09.174 --> 00:02:12.061
+with one-year and ten-year
+retention, as available,
+
+37
+00:02:12.061 --> 00:02:15.900
+with audit search enhancements
+on the engineering backlog.
+
+38
+00:02:19.700 --> 00:02:21.688
+What does the guide's step leave to you?
+
+39
+00:02:21.688 --> 00:02:22.688
+Two things.
+
+40
+00:02:22.688 --> 00:02:24.700
+First, when the test started.
+
+41
+00:02:24.700 --> 00:02:27.838
+Without a start time, found
+says nothing about delay.
+
+42
+00:02:27.838 --> 00:02:30.975
+Learn gives no guaranteed
+latency for audit search,
+
+43
+00:02:30.975 --> 00:02:34.988
+so the plan sets the program's own
+target, four hours in the fixtures.
+
+44
+00:02:34.988 --> 00:02:39.643
+Second, one record: the search, the
+operations expected, the start time
+
+45
+00:02:39.643 --> 00:02:44.620
+and the events found, all in one file
+that the evidence record can hash.
+
+46
+00:02:48.420 --> 00:02:51.320
+The first script records
+the search with its test.
+
+47
+00:02:51.320 --> 00:02:55.728
+It connects to Exchange Online PowerShell
+through the runner from Chapter 2,
+
+48
+00:02:55.728 --> 00:03:00.116
+runs the unified audit log search for
+the test user and the plan's operations,
+
+49
+00:03:00.116 --> 00:03:02.832
+from the test's start
+until now, and disconnects.
+
+50
+00:03:02.832 --> 00:03:07.621
+Then it writes one file: when the test
+started, when the search ran, the user,
+
+51
+00:03:07.621 --> 00:03:10.654
+the operations expected,
+and each event found,
+
+52
+00:03:10.654 --> 00:03:13.607
+with its time, user,
+operation and record type.
+
+53
+00:03:13.607 --> 00:03:16.542
+Because it names one test
+user and one start time,
+
+54
+00:03:16.542 --> 00:03:20.080
+those events can't be mistaken
+for anything but a test.
+
+55
+00:03:23.880 --> 00:03:28.055
+The second script, the audit
+check, writes three kinds of rows.
+
+56
+00:03:28.055 --> 00:03:32.630
+A U D 01 says ingestion is on,
+read from the audit status export.
+
+57
+00:03:32.630 --> 00:03:37.630
+If it reads false, it fails, and says to
+read it in Exchange Online PowerShell.
+
+58
+00:03:37.630 --> 00:03:42.255
+One R E T row for each retention policy
+the plan names, with its duration.
+
+59
+00:03:42.255 --> 00:03:45.340
+And one S Y N row for
+each expected operation:
+
+60
+00:03:45.340 --> 00:03:48.167
+found, and how many hours after the start.
+
+61
+00:03:48.167 --> 00:03:49.979
+Later than the target fails.
+
+62
+00:03:49.979 --> 00:03:53.018
+With no search given, there's
+a single information row.
+
+63
+00:03:53.018 --> 00:03:55.434
+The timing goes into a synthetic C S V,
+
+64
+00:03:55.434 --> 00:03:58.656
+and the search file is
+copied into the run folder.
+
+65
+00:03:58.656 --> 00:04:03.320
+The chapter's tests cover ingestion off,
+the late event and the search record.
+
+66
+00:04:07.120 --> 00:04:08.233
+Who's involved?
+
+67
+00:04:08.233 --> 00:04:10.495
+The developer owns the audit checks.
+
+68
+00:04:10.495 --> 00:04:13.723
+The operator runs the
+synthetic test after ring 1,
+
+69
+00:04:13.723 --> 00:04:17.345
+after ring 3, and every quarter,
+each with its search file.
+
+70
+00:04:17.345 --> 00:04:21.620
+And the security officer keeps the
+search file, the timing and the results.
+
+71
+00:04:21.620 --> 00:04:24.530
+One caution: Lab 1 reads
+fictional fixtures,
+
+72
+00:04:24.530 --> 00:04:27.682
+and the kit searches only
+the test user's events.
+
+73
+00:04:27.682 --> 00:04:30.346
+It doesn't route audit
+data to the log platform.
+
+74
+00:04:30.346 --> 00:04:33.513
+The Security Operations and
+Telemetry book does that,
+
+75
+00:04:33.513 --> 00:04:37.560
+and the guide's pass also asks that
+the same events be found there.
+
+76
+00:04:41.360 --> 00:04:46.535
+Lab 1 needs PowerShell 7 point 1 or
+later with Pester 5, and no tenant.
+
+77
+00:04:46.535 --> 00:04:49.760
+Go to the kit's folder, then
+make this run's results folder.
+
+78
+00:04:49.760 --> 00:04:54.091
+Its name is the time you start, in U T
+C, so each run keeps its own results,
+
+79
+00:04:54.091 --> 00:04:57.185
+and running the lab again
+never overwrites them.
+
+80
+00:04:57.185 --> 00:05:01.428
+The data's date is set separately, with
+an as-of time that stays the same,
+
+81
+00:05:01.428 --> 00:05:04.190
+so every run's results match the chapter.
+
+82
+00:05:07.990 --> 00:05:11.469
+Step 1 searches the fixture tenant's
+audit log for the test user,
+
+83
+00:05:11.469 --> 00:05:13.878
+as if the test started
+at nine in the morning.
+
+84
+00:05:13.878 --> 00:05:16.103
+Three events, written to one file.
+
+85
+00:05:16.103 --> 00:05:19.278
+Step 2 checks audit against
+the plan, with that search.
+
+86
+00:05:19.278 --> 00:05:23.439
+Ingestion is on, and the one-year
+retention policy is in place.
+
+87
+00:05:23.439 --> 00:05:27.013
+The applied label appeared an
+hour and a bit after the start,
+
+88
+00:05:27.013 --> 00:05:30.440
+and the Copilot interaction in
+under an hour: both in time.
+
+89
+00:05:30.440 --> 00:05:32.765
+But S Y N 02 fails.
+
+90
+00:05:32.765 --> 00:05:35.721
+The label removal appeared
+five and a half hours
+
+91
+00:05:35.721 --> 00:05:38.980
+after the test started,
+past the four-hour target.
+
+92
+00:05:42.780 --> 00:05:45.068
+Step 3 reads the timing file.
+
+93
+00:05:45.068 --> 00:05:48.923
+Each operation, whether it was
+found, when it was created,
+
+94
+00:05:48.923 --> 00:05:54.442
+and how many hours after the start: one
+point two, five point five, and point eight.
+
+95
+00:05:54.442 --> 00:05:56.817
+That one late event is
+the point of the lab.
+
+96
+00:05:56.817 --> 00:06:00.992
+It was found, but not in time,
+and the record says so either way.
+
+97
+00:06:00.992 --> 00:06:04.954
+Step 4 runs the chapter's
+tests: three pass, none fail.
+
+98
+00:06:04.954 --> 00:06:09.090
+There's nothing to clean up; this
+run's results stay in its own folder.
+
+99
+00:06:12.890 --> 00:06:15.410
+Lab 2 uses a test
+tenant, never production,
+
+100
+00:06:15.410 --> 00:06:20.302
+with a test user licensed for Office for
+the web and a test document in a test site.
+
+101
+00:06:20.302 --> 00:06:24.103
+The operator needs the View-Only
+Audit Logs or Audit Logs role.
+
+102
+00:06:24.103 --> 00:06:29.472
+First, run the test itself in the browser:
+as the test user, open the document,
+
+103
+00:06:29.472 --> 00:06:34.489
+apply a label, save, remove the label,
+save, and note the time you started.
+
+104
+00:06:34.489 --> 00:06:37.003
+After an hour or more, search for it.
+
+105
+00:06:37.003 --> 00:06:38.514
+Then export and check.
+
+106
+00:06:38.514 --> 00:06:41.960
+A synthetic row that fails as
+not found may only be late,
+
+107
+00:06:41.960 --> 00:06:44.640
+so search again before
+you treat it as a gap.
+
+108
+00:06:44.640 --> 00:06:48.320
+The label was already removed,
+so nothing else to back out.
+
+109
+00:06:52.120 --> 00:06:57.794
+Here's what the check supports: five
+controls from NIST's catalog, A U 2, A U 12,
+
+110
+00:06:57.794 --> 00:07:03.657
+A U 6, A U 11 and S I 4, and the two FedRAMP
+indicators the chapter pairs with them.
+
+111
+00:07:03.657 --> 00:07:08.083
+The security officer keeps the search
+file, the timing file and the results.
+
+112
+00:07:08.083 --> 00:07:11.045
+Because the search is
+written with its test record,
+
+113
+00:07:11.045 --> 00:07:14.432
+an assessor sees what was done,
+when, and what the log showed.
+
+114
+00:07:14.432 --> 00:07:16.427
+The check supports these controls;
+
+115
+00:07:16.427 --> 00:07:19.970
+the agency's assessor decides
+whether each is satisfied.
+
+116
+00:07:23.770 --> 00:07:25.008
+What goes wrong?
+
+117
+00:07:25.008 --> 00:07:28.592
+Someone "fixes" audit because it
+read false in the wrong shell;
+
+118
+00:07:28.592 --> 00:07:32.808
+the export reads it in Exchange Online
+PowerShell, where Learn says to.
+
+119
+00:07:32.808 --> 00:07:34.932
+A late event gets treated as missing;
+
+120
+00:07:34.932 --> 00:07:38.969
+search again before you record a gap,
+and record the timing either way.
+
+121
+00:07:38.969 --> 00:07:42.575
+And the test user's events get read
+as something other than a test;
+
+122
+00:07:42.575 --> 00:07:45.595
+the search names one test
+user and one start time.
+
+123
+00:07:49.390 --> 00:07:50.965
+Here's what done looks like.
+
+124
+00:07:50.965 --> 00:07:53.439
+The plan's retention
+policies and synthetic
+
+125
+00:07:53.439 --> 00:07:56.440
+operations are filled in
+from the evidence contract.
+
+126
+00:07:56.440 --> 00:07:59.502
+A synthetic test runs
+after ring 1, after ring 3,
+
+127
+00:07:59.502 --> 00:08:02.403
+and every quarter, each
+with its search file.
+
+128
+00:08:02.403 --> 00:08:05.128
+And the same events are
+found in the log platform.
+
+129
+00:08:05.128 --> 00:08:09.440
+Next, Chapter 8: drift, metrics
+and the monthly evidence run.
+
+130
+00:08:09.440 --> 00:08:10.720
+Thanks for watching.

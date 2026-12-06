@@ -1,0 +1,487 @@
+{
+ "1": [
+  [
+   0.1,
+   5.9,
+   "Welcome to Building Information Protection, a developer workbook in the Federal Modernization Workbook."
+  ],
+  [
+   5.95,
+   3.362,
+   "This is Chapter 9: deploying to test and production."
+  ],
+  [
+   9.312,
+   10.938,
+   "The kit never writes to Purview, so deploying it is about trust in what it reads: the right tenant, the right versions, the right account, and evidence that test passed before production starts."
+  ],
+  [
+   20.25,
+   5.55,
+   "We'll read the settings template, the preflight's six checks and the scheduled run, then walk two labs."
+  ],
+  [
+   25.8,
+   2.625,
+   "The chapter has been reviewed and approved."
+  ],
+  [
+   28.425,
+   7.7,
+   "The code is illustrative: the runbook's tests use stand-in modules and a fixture tenant, and it hasn't been run against a lyve tenant."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   2.975,
+   "Why is deploying a read-only kit worth a chapter?"
+  ],
+  [
+   3.025,
+   4.938,
+   "Because the kit never writes to Purview, so what you're deploying is trust in what it reads."
+  ],
+  [
+   7.963,
+   7.2,
+   "The right tenant, the right module versions, the right account, and evidence that the test stage passed before production starts."
+  ],
+  [
+   15.162,
+   9.988,
+   "By the end of this chapter, the monthly run happens in test under a change record, its evidence passes the test stage's go or no-go, and production can start from that evidence."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   1.788,
+   "Here's where the design starts."
+  ],
+  [
+   1.837,
+   4.0,
+   "The guide runs the baseline export monthly, under a read-only role."
+  ],
+  [
+   5.838,
+   10.25,
+   "The Information Protection book adds that an unattended schedule uses app-only authentication with a certificate, as Microsoft documents, registered as a workload identity with an owner."
+  ],
+  [
+   16.087,
+   10.062,
+   "Microsoft Learn's app-only page gives the two connection commands, the primary on-microsoft dot com domain as the organization, and the certificate thumbprint, on Windows only."
+  ],
+  [
+   26.15,
+   6.75,
+   "But Learn's page for the Rights Management connection doesn't give certificate sign-in clearly, so that one read stays delegated."
+  ],
+  [
+   32.9,
+   6.575,
+   "A scheduled app-only run turns it off, and the operator runs it by hand, under Privileged Identity Management."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   3.6,
+   "These are the facts from Microsoft Learn that the code depends on."
+  ],
+  [
+   3.65,
+   14.075,
+   "App-only connections to Exchange Online and to Security and Compliance PowerShell take a certificate thumbprint, an app I D and the organization, which is the primary on-microsoft dot com domain, and the thumbprint works only in Windows."
+  ],
+  [
+   17.725,
+   5.575,
+   "The Exchange Online module from version three point ten needs PowerShell seven point six."
+  ],
+  [
+   23.3,
+   5.9,
+   "The Rights Management module needs version three point one for PowerShell seven point four and later."
+  ],
+  [
+   29.2,
+   4.263,
+   "And the connection information command needs module version three or later."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   3.712,
+   "Each environment gets one settings file, copied from the template."
+  ],
+  [
+   3.763,
+   6.638,
+   "It holds the environment, the cloud, the tenant, and either the operator's sign-in name or the app's I D."
+  ],
+  [
+   10.4,
+   7.9,
+   "Then the certificate thumbprint and the organization, which reads to run, the output root, the last approved export, and the inputs."
+  ],
+  [
+   18.3,
+   1.712,
+   "No secret is stored in it."
+  ],
+  [
+   20.012,
+   5.35,
+   "The certificate stays in the Windows certificate store, and the file names it only by thumbprint."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   2.138,
+   "The preflight runs six checks."
+  ],
+  [
+   2.188,
+   5.513,
+   "First, the settings and inputs: every input exists, and nothing is still a placeholder."
+  ],
+  [
+   7.7,
+   8.762,
+   "Second, the Exchange Online module: version three or later, and not three point ten or later on PowerShell before seven point six."
+  ],
+  [
+   16.462,
+   5.737,
+   "Third, the Rights Management module, version three point one or later, when that read is on."
+  ],
+  [
+   22.2,
+   6.438,
+   "Fourth, the app-only certificate is in the store, and the organization is an on-microsoft dot com domain."
+  ],
+  [
+   28.637,
+   2.45,
+   "Fifth, the output root is writable."
+  ],
+  [
+   31.087,
+   6.188,
+   "And sixth, for production only: the test stage's evidence passes the test stage's go or no-go."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   3.763,
+   "The scheduled run does four things, all under one change record."
+  ],
+  [
+   3.812,
+   5.588,
+   "It runs the preflight and records it as evidence, and if the preflight fails, the run stops."
+  ],
+  [
+   9.4,
+   2.575,
+   "It runs the live export, and records it."
+  ],
+  [
+   11.975,
+   5.05,
+   "It runs every check, and drift against the last approved export, recording each one."
+  ],
+  [
+   17.025,
+   2.288,
+   "And it records a summary run folder."
+  ],
+  [
+   19.312,
+   2.825,
+   "The stages' steps are in the kit's requirements file."
+  ],
+  [
+   22.137,
+   8.05,
+   "The test stage needs the preflight, the export, access, labels, protection, D L P, auto-labeling and audit."
+  ],
+  [
+   30.188,
+   2.587,
+   "Production adds drift and the scheduled run."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   1.113,
+   "Who's involved?"
+  ],
+  [
+   1.163,
+   2.025,
+   "The developer deploys the kit."
+  ],
+  [
+   3.188,
+   4.3,
+   "The operator owns the schedule, and runs the Rights Management read by hand."
+  ],
+  [
+   7.487,
+   8.312,
+   "And the security officer keeps the preflight, export, check and summary records, with the change record, and the go or no-go output."
+  ],
+  [
+   15.8,
+   7.037,
+   "One caution: the runbook's tests use stand-in module lists and a fixture tenant, and it hasn't been run against a lyve tenant."
+  ],
+  [
+   22.837,
+   5.213,
+   "A scheduled task's own setup, the account it runs as and its trigger, is the agency's."
+  ],
+  [
+   28.05,
+   1.863,
+   "This chapter doesn't create one."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   5.175,
+   "Lab 1 needs PowerShell 7 point 1 or later with Pester 5, and no tenant."
+  ],
+  [
+   5.225,
+   3.725,
+   "After the usual run folder, step 1 reads the settings template."
+  ],
+  [
+   8.95,
+   1.887,
+   "The cloud is G C C."
+  ],
+  [
+   10.838,
+   3.413,
+   "The reads turn Rights Management on and the inventory off."
+  ],
+  [
+   14.25,
+   8.863,
+   "The app section holds an app I D, a thumbprint and the organization, and the operator's account holds the read roles through Privileged Identity Management."
+  ],
+  [
+   23.113,
+   5.1,
+   "Every other value is a placeholder, and the preflight fails on any placeholder it needs."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   3.663,
+   "Step 2 runs the runbook's tests: eight pass, none fail."
+  ],
+  [
+   3.712,
+   8.213,
+   "They run the preflight with module three point ten on PowerShell seven point six, which passes, and on seven point four, which fails."
+  ],
+  [
+   11.925,
+   3.75,
+   "An A I P Service module too old for PowerShell 7."
+  ],
+  [
+   15.675,
+   2.475,
+   "A certificate with the wrong organization."
+  ],
+  [
+   18.15,
+   3.462,
+   "And production without a test go or no-go, which is held."
+  ],
+  [
+   21.613,
+   7.125,
+   "Then one scheduled run against the fixture tenant, with twelve evidence records, and a run that stops after a failed preflight."
+  ],
+  [
+   28.738,
+   1.3,
+   "Nothing to clean up."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   8.85,
+   "Lab 2 uses a test tenant, never production, with your filled copy of the template, environment set to test, and the change record that approves the test run."
+  ],
+  [
+   8.9,
+   7.812,
+   "Run the preflight, and fix each failing row before going on; the module row tells you which module or PowerShell version to install."
+  ],
+  [
+   16.712,
+   4.575,
+   "Run one scheduled run by hand, with the evidence folder and the change record."
+  ],
+  [
+   21.288,
+   2.8,
+   "Then ask for the test stage's go or no-go."
+  ],
+  [
+   24.087,
+   7.888,
+   "Each step row that fails names a check whose findings are still open: close them in the tenant or the plan, run again, and ask again."
+  ],
+  [
+   31.975,
+   1.7,
+   "Nothing changed in the tenant."
+  ],
+  [
+   33.675,
+   3.112,
+   "Delete the run folder, but keep the evidence folder."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   8.188,
+   "Production uses a second settings file, with the environment set to production, and the baseline path naming the last approved production export."
+  ],
+  [
+   8.238,
+   7.425,
+   "The scheduled run is given the test stage's evidence folder, so the sixth preflight check can read the test stage's go or no-go."
+  ],
+  [
+   15.662,
+   4.45,
+   "That's why you keep the test evidence folder: it's what production's preflight reads."
+  ],
+  [
+   20.113,
+   2.038,
+   "Production doesn't start on hope."
+  ],
+  [
+   22.15,
+   2.888,
+   "It waits until the test stage's evidence passes."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   2.925,
+   "Here's what the runbook supports, from nist's catalog."
+  ],
+  [
+   2.975,
+   4.812,
+   "The preflight and the runs under a change record support configuration change control."
+  ],
+  [
+   7.787,
+   2.913,
+   "The scheduled run supports continuous monitoring."
+  ],
+  [
+   10.7,
+   2.825,
+   "The chapter pairs one fed-ramp indicator with them."
+  ],
+  [
+   13.525,
+   8.162,
+   "The security officer keeps the preflight, export, check and summary records, with the change record, and the go or no-go output."
+  ],
+  [
+   21.688,
+   5.425,
+   "The runbook supports these controls; the agency's assessor decides whether each is satisfied."
+  ]
+ ],
+ "14": [
+  [
+   0.1,
+   1.863,
+   "What goes wrong in deployment?"
+  ],
+  [
+   1.913,
+   5.812,
+   "Production started on hope: the sixth preflight check holds it until the test stage's evidence passes."
+  ],
+  [
+   7.725,
+   6.513,
+   "A certificate secret in a settings file: the file holds the thumbprint only, and the certificate stays in the store."
+  ],
+  [
+   14.238,
+   7.4,
+   "An app-only run expected to read Rights Management: turn that read off, and run it delegated under Privileged Identity Management."
+  ],
+  [
+   21.637,
+   9.363,
+   "And a module upgrade that breaks the schedule: the module check catches version three point ten on PowerShell before seven point six, before anything connects."
+  ]
+ ],
+ "15": [
+  [
+   0.1,
+   1.575,
+   "Here's what done looks like."
+  ],
+  [
+   1.625,
+   3.575,
+   "Settings for test and production, with no secrets in either."
+  ],
+  [
+   5.2,
+   5.612,
+   "The app registration for app-only sign-in, with an owner, registered as a workload identity."
+  ],
+  [
+   10.812,
+   4.125,
+   "A passing test-stage go or no-go before production's first run."
+  ],
+  [
+   14.938,
+   4.675,
+   "And the monthly schedule under a standing change record, with the evidence folder backed up."
+  ],
+  [
+   19.613,
+   3.112,
+   "That's the last chapter of Building Information Protection."
+  ],
+  [
+   22.725,
+   1.262,
+   "Thanks for watching."
+  ]
+ ]
+}

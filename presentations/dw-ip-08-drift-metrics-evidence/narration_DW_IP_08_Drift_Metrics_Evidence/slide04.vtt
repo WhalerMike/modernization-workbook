@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.598
+The same chapter lists twelve
+metrics, and sets one rule:
+
+2
+00:00:03.598 --> 00:00:07.552
+a metric that depends on a feature
+the tenant isn't licensed for,
+
+3
+00:00:07.552 --> 00:00:11.963
+or that its cloud doesn't have, is
+reported as not measured, never as zero.
+
+4
+00:00:11.963 --> 00:00:16.274
+Microsoft Learn adds one fact the code
+depends on: changes to auditing are
+
+5
+00:00:16.274 --> 00:00:21.137
+themselves audited, so a search for the
+audit configuration operation finds them.
+
+6
+00:00:21.137 --> 00:00:25.787
+And keep this in mind: the drift run
+is a backstop, not the first alarm.
+
+7
+00:00:25.787 --> 00:00:29.991
+The audit log records Purview changes
+as they happen, and a detection for a
+
+8
+00:00:29.991 --> 00:00:34.420
+policy-mode change belongs with the
+Security Operations and Telemetry book.

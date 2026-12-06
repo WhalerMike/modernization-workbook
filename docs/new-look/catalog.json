@@ -1662,8 +1662,8 @@
    "unit": "steps",
    "reading_minutes": 42,
    "reading_source": "estimate",
-   "videos": 0,
-   "video_minutes": 0,
+   "videos": 2,
+   "video_minutes": 18,
    "level": "Intermediate",
    "level_source": "audience",
    "roles": [
@@ -1684,6 +1684,7 @@
    "includes": [
     "Learning path",
     "Labs",
+    "Video",
     "Code kit"
    ],
    "platforms": [
@@ -2121,8 +2122,8 @@
    "unit": "steps",
    "reading_minutes": 44,
    "reading_source": "estimate",
-   "videos": 0,
-   "video_minutes": 0,
+   "videos": 1,
+   "video_minutes": 10,
    "level": "Intermediate",
    "level_source": "audience",
    "roles": [
@@ -2145,6 +2146,7 @@
    "includes": [
     "Learning path",
     "Labs",
+    "Video",
     "Code kit"
    ],
    "platforms": [
@@ -2552,8 +2554,8 @@
    "unit": "chapters",
    "reading_minutes": 95,
    "reading_source": "estimate",
-   "videos": 0,
-   "video_minutes": 0,
+   "videos": 10,
+   "video_minutes": 100,
    "level": "Advanced",
    "level_source": "audience",
    "roles": [
@@ -2575,6 +2577,7 @@
    "includes": [
     "Learning path",
     "Labs",
+    "Video",
     "Code kit"
    ],
    "platforms": [
@@ -4792,14 +4795,14 @@
    "id": "videos:book",
    "type": "Video series",
    "title": "Book presentations and briefings",
-   "description": "90 narrated videos with captions, playable in the browser or downloadable.",
+   "description": "94 narrated videos with captions, playable in the browser or downloadable.",
    "url": "docs/presentations/watch.html#book-presentations-and-briefings",
-   "count": 90,
+   "count": 94,
    "unit": "videos",
    "reading_minutes": null,
    "reading_source": null,
-   "videos": 90,
-   "video_minutes": 1468,
+   "videos": 94,
+   "video_minutes": 1515,
    "level": "Unrated",
    "level_source": "none",
    "roles": [],
@@ -4820,14 +4823,14 @@
    "id": "videos:developer",
    "type": "Video series",
    "title": "Developer workbook chapter tours",
-   "description": "84 narrated videos with captions, playable in the browser or downloadable.",
+   "description": "93 narrated videos with captions, playable in the browser or downloadable.",
    "url": "docs/presentations/watch.html#developer-workbook-chapter-tours",
-   "count": 84,
+   "count": 93,
    "unit": "videos",
    "reading_minutes": null,
    "reading_source": null,
-   "videos": 84,
-   "video_minutes": 846,
+   "videos": 93,
+   "video_minutes": 927,
    "level": "Unrated",
    "level_source": "none",
    "roles": [],

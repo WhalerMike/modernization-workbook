@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.656
+The export calls cmdlets through a runner,
+
+2
+00:00:02.656 --> 00:00:05.212
+so the same code reads
+a tenant or a fixture.
+
+3
+00:00:05.212 --> 00:00:09.803
+The live runner connects to each shell,
+delegated with the settings' admin account,
+
+4
+00:00:09.803 --> 00:00:13.489
+or app-only with a certificate for
+the two Exchange module shells,
+
+5
+00:00:13.489 --> 00:00:15.400
+as Learn's app-only page describes.
+
+6
+00:00:15.400 --> 00:00:19.911
+After each Exchange module connection
+it reads the connection information,
+
+7
+00:00:19.911 --> 00:00:24.000
+and if the tenant I D isn't the settings'
+tenant, it stops: nothing was read.
+
+8
+00:00:24.000 --> 00:00:27.764
+The Rights Management read runs
+delegated only, because Learn's
+
+9
+00:00:27.764 --> 00:00:31.812
+Connect A I P Service page doesn't
+settle certificate sign-in clearly.
+
+10
+00:00:31.812 --> 00:00:36.279
+The fixture runner reads a file per
+cmdlet instead, and logs each connect,
+
+11
+00:00:36.279 --> 00:00:40.224
+read and disconnect, so a test can
+show the shells run one at a time.

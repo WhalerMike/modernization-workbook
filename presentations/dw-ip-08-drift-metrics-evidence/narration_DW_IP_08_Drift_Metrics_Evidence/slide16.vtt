@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.493
+Here's what the run supports, from NIST's
+catalog: configuration change control, and
+
+2
+00:00:04.493 --> 00:00:08.950
+continuous monitoring, with the one FedRAMP
+indicator the chapter pairs with them.
+
+3
+00:00:08.950 --> 00:00:12.308
+The security officer keeps
+the drift file, the metrics,
+
+4
+00:00:12.308 --> 00:00:15.262
+the records, the records
+index and the hash file.
+
+5
+00:00:15.262 --> 00:00:20.186
+The chapter is careful here: it leaves
+out a second indicator, S V C A C M,
+
+6
+00:00:20.186 --> 00:00:25.462
+because its related controls are C M
+2 and its enhancements, not these two.
+
+7
+00:00:25.462 --> 00:00:27.387
+The run supports these controls;
+
+8
+00:00:27.387 --> 00:00:30.737
+the agency's assessor decides
+whether each is satisfied.
+
+9
+00:00:30.737 --> 00:00:34.370
+The indicators are FedRAMP's,
+for cloud service providers;
+
+10
+00:00:34.370 --> 00:00:37.940
+the agency uses them as a
+vocabulary for its own evidence.

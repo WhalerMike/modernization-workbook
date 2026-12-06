@@ -1,0 +1,56 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.775
+The answer is B: a mode that matches
+its stage, not proof that it works.
+
+2
+00:00:04.775 --> 00:00:07.087
+Scene seven is where something is tested.
+
+3
+00:00:07.087 --> 00:00:09.599
+An audit setting says the log is on;
+
+4
+00:00:09.599 --> 00:00:13.276
+a synthetic event, found in
+time, says the log works.
+
+5
+00:00:13.276 --> 00:00:15.582
+As a test user, in Office for the web,
+
+6
+00:00:15.582 --> 00:00:18.713
+apply a label to a test
+document, then remove it.
+
+7
+00:00:18.713 --> 00:00:21.687
+Ingestion is on, and retention is a year.
+
+8
+00:00:21.687 --> 00:00:24.826
+The label applied appeared in
+an hour and twelve minutes.
+
+9
+00:00:24.826 --> 00:00:27.437
+The Copilot interaction, in under an hour.
+
+10
+00:00:27.437 --> 00:00:32.413
+But the label removal took five and a half
+hours, past the plan's four-hour target.
+
+11
+00:00:32.413 --> 00:00:37.063
+Microsoft Learn gives no guaranteed
+latency; the target is the program's.
+
+12
+00:00:37.063 --> 00:00:41.090
+For a tax file, a removal is
+exactly the event you'd want soon.

@@ -1,0 +1,46 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.975
+The inventory check
+writes one row per class.
+
+2
+00:00:02.975 --> 00:00:05.695
+It fails when the class
+has no owner or no label,
+
+3
+00:00:05.695 --> 00:00:08.537
+or names a type that isn't
+in the tenant's catalog.
+
+4
+00:00:08.537 --> 00:00:13.000
+That could be a misspelling, a type never
+imported, or a type for another cloud.
+
+5
+00:00:13.000 --> 00:00:17.789
+It warns when the class names no type at
+all: the class is labeled by default or
+
+6
+00:00:17.789 --> 00:00:22.425
+by hand, not found by detection, and
+that's a decision for the owner to record.
+
+7
+00:00:22.425 --> 00:00:26.100
+Otherwise it passes, with the
+total and the count per workload.
+
+8
+00:00:26.100 --> 00:00:29.692
+A second file, the inventory
+file, keeps one row per class,
+
+9
+00:00:29.692 --> 00:00:34.630
+type and workload, and the chapter's test
+checks the two faults and the counts.

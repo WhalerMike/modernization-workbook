@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.350
+Step 3 reads what each
+file in a snapshot needs.
+
+2
+00:00:03.350 --> 00:00:07.373
+Sixteen reads: eleven in Security
+and Compliance PowerShell,
+
+3
+00:00:07.373 --> 00:00:11.925
+four in Exchange Online PowerShell,
+and one in the A I P Service module.
+
+4
+00:00:11.925 --> 00:00:14.832
+Each line names its cmdlet
+and a role that can run it:
+
+5
+00:00:14.832 --> 00:00:19.055
+Compliance Administrator for most of
+the Security and Compliance reads,
+
+6
+00:00:19.055 --> 00:00:23.693
+Organization Management or view-only
+roles for Exchange, Content Explorer List
+
+7
+00:00:23.693 --> 00:00:28.400
+viewer for the counts, and Global Reader
+for the Rights Management configuration.
+
+8
+00:00:28.400 --> 00:00:31.850
+The Out String width keeps the role
+column whole in a narrow window.

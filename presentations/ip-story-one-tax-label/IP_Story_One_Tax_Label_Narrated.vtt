@@ -1,0 +1,1480 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.337
+Welcome to the story deck for
+Building Information Protection.
+
+2
+00:00:03.337 --> 00:00:05.444
+Instead of nine chapters one at a time,
+
+3
+00:00:05.444 --> 00:00:10.033
+we'll follow one fictional label through
+all of them: the C U I specified tax label,
+
+4
+00:00:10.033 --> 00:00:11.980
+in the contoso dot example tenant,
+
+5
+00:00:11.980 --> 00:00:15.526
+from the class register to the
+November monthly evidence run.
+
+6
+00:00:15.526 --> 00:00:18.420
+Every value comes from the
+kit's own test fixtures,
+
+7
+00:00:18.420 --> 00:00:21.738
+and every output on a slide is
+what the kit really printed.
+
+8
+00:00:21.738 --> 00:00:25.736
+Tying those fixture items into one
+case is this deck's own framing,
+
+9
+00:00:25.736 --> 00:00:28.550
+a design aid, not something
+the chapters claim.
+
+10
+00:00:28.550 --> 00:00:31.175
+The workbook has been
+reviewed and approved.
+
+11
+00:00:31.175 --> 00:00:34.720
+The code is illustrative: tested
+against fictional fixtures,
+
+12
+00:00:34.720 --> 00:00:37.330
+and not run against a production tenant.
+
+13
+00:00:41.130 --> 00:00:42.605
+Why follow one label?
+
+14
+00:00:42.605 --> 00:00:46.992
+Chapter four puts it this way: a label is
+a promise about who can open the content,
+
+15
+00:00:46.992 --> 00:00:49.586
+and when the rights
+quietly grow by one person,
+
+16
+00:00:49.586 --> 00:00:52.317
+the label still says the
+same thing on the screen.
+
+17
+00:00:52.317 --> 00:00:54.279
+The kit never writes to Purview.
+
+18
+00:00:54.279 --> 00:00:58.392
+It reads, compares with the
+agency's plan, and keeps evidence.
+
+19
+00:00:58.392 --> 00:00:59.493
+Here's the route.
+
+20
+00:00:59.493 --> 00:01:03.067
+Scenes one and two prove who
+reads and which tenant answered.
+
+21
+00:01:03.067 --> 00:01:05.481
+Scene three checks the tax class itself.
+
+22
+00:01:05.481 --> 00:01:09.130
+Scenes four and five find who
+can really open the files.
+
+23
+00:01:09.130 --> 00:01:13.893
+Scenes six and seven hold policies to
+their stage and test the audit log.
+
+24
+00:01:13.893 --> 00:01:15.870
+Scene eight compares two months,
+
+25
+00:01:15.870 --> 00:01:19.470
+and scene nine deploys the
+kit, test before production.
+
+26
+00:01:23.270 --> 00:01:24.532
+Here's the case.
+
+27
+00:01:24.532 --> 00:01:26.588
+In the kit's class register,
+
+28
+00:01:26.588 --> 00:01:31.852
+the class C U I S P TAX is owned by the
+C U I program manager, labeled C U I
+
+29
+00:01:31.852 --> 00:01:37.307
+S P TAX, and found by two types: the I
+T I N, and a Federal Tax Account Number.
+
+30
+00:01:37.307 --> 00:01:41.086
+The protection plan encrypts the
+label, marks it with a header,
+
+31
+00:01:41.086 --> 00:01:45.607
+and gives rights to one group, the F T
+I holders, through its own label policy.
+
+32
+00:01:45.607 --> 00:01:48.733
+The plan also names an
+endpoint D L P policy and
+
+33
+00:01:48.733 --> 00:01:52.270
+a Copilot exclusion policy
+for the specified class.
+
+34
+00:01:52.270 --> 00:01:55.357
+Two exports frame the month:
+October twenty-fourth,
+
+35
+00:01:55.357 --> 00:01:58.370
+the last approved one, and
+November twenty-fourth.
+
+36
+00:01:58.370 --> 00:02:01.545
+One caution: the fixtures
+are separate test data.
+
+37
+00:02:01.545 --> 00:02:04.770
+Following one label through
+them is this deck's framing.
+
+38
+00:02:08.570 --> 00:02:09.582
+Scene one.
+
+39
+00:02:09.582 --> 00:02:13.445
+Before anyone says anything about
+the tax label, prove who's reading.
+
+40
+00:02:13.445 --> 00:02:19.033
+The settings name the cloud, G C C or
+commercial, with no default, and the tenant.
+
+41
+00:02:19.033 --> 00:02:23.795
+The access check passes both: the November
+snapshot came from the settings' tenant.
+
+42
+00:02:23.795 --> 00:02:26.757
+Then it holds the Purview
+role groups to the register.
+
+43
+00:02:26.757 --> 00:02:31.747
+Microsoft Learn says security groups in
+Purview role groups are supported only in
+
+44
+00:02:31.747 --> 00:02:34.638
+commercial organizations,
+so in G C C the program
+
+45
+00:02:34.638 --> 00:02:37.458
+assigns individual users
+and keeps a register.
+
+46
+00:02:37.458 --> 00:02:41.089
+Here, someone holds Insider Risk
+Management Investigators who
+
+47
+00:02:41.089 --> 00:02:44.583
+isn't in the register, and one
+investigator's review is overdue.
+
+48
+00:02:44.583 --> 00:02:48.850
+Each is a change to the group or
+the register, under a change record.
+
+49
+00:02:52.650 --> 00:02:53.537
+Try it.
+
+50
+00:02:53.537 --> 00:02:57.017
+From the kit's folder, read the
+role findings member by member:
+
+51
+00:02:57.017 --> 00:03:00.475
+the overdue review, and the
+person the register doesn't name.
+
+52
+00:03:00.475 --> 00:03:02.062
+Then read the read path.
+
+53
+00:03:02.062 --> 00:03:06.656
+Every file a snapshot holds comes from
+one declared cmdlet, in one shell,
+
+54
+00:03:06.656 --> 00:03:11.483
+with a role that can run it: sixteen
+reads, eleven in Security and Compliance
+
+55
+00:03:11.483 --> 00:03:15.687
+PowerShell, four in Exchange Online,
+one in the A I P Service module.
+
+56
+00:03:15.687 --> 00:03:17.749
+Two of them matter most for our label.
+
+57
+00:03:17.749 --> 00:03:19.500
+Get Label reads its rights.
+
+58
+00:03:19.500 --> 00:03:22.842
+And the last line, Get A
+I P Service Configuration,
+
+59
+00:03:22.842 --> 00:03:25.850
+is the only place the
+super user state shows.
+
+60
+00:03:25.850 --> 00:03:28.381
+Microsoft Learn says
+you must use PowerShell
+
+61
+00:03:28.381 --> 00:03:30.712
+to see the full protection configuration.
+
+62
+00:03:30.712 --> 00:03:33.220
+Remember that line for scene five.
+
+63
+00:03:37.020 --> 00:03:37.995
+Check one.
+
+64
+00:03:37.995 --> 00:03:41.970
+An export connects, reads, and
+returns clean-looking files.
+
+65
+00:03:41.970 --> 00:03:44.820
+What must the kit confirm
+before it reads anything?
+
+66
+00:03:44.820 --> 00:03:47.770
+A: that the role groups
+match the register.
+
+67
+00:03:47.770 --> 00:03:51.845
+B: that the connected session's tenant
+I D is the one the settings name.
+
+68
+00:03:51.845 --> 00:03:55.033
+Or C: that the label count
+matches last month's.
+
+69
+00:03:55.033 --> 00:03:57.810
+Hold your answer; scene two answers it.
+
+70
+00:04:01.610 --> 00:04:03.035
+The answer is B.
+
+71
+00:04:03.035 --> 00:04:05.302
+After each Exchange module connection,
+
+72
+00:04:05.302 --> 00:04:09.445
+the export asks Get Connection
+Information for the session's tenant I D,
+
+73
+00:04:09.445 --> 00:04:12.885
+and if it isn't the settings'
+tenant, it stops: nothing was read.
+
+74
+00:04:12.885 --> 00:04:13.935
+Scene two.
+
+75
+00:04:13.935 --> 00:04:16.885
+The export is the one place
+the kit touches Purview.
+
+76
+00:04:16.885 --> 00:04:20.557
+It runs every Security and
+Compliance read, disconnects,
+
+77
+00:04:20.557 --> 00:04:24.697
+then Exchange Online, then Rights
+Management, one shell at a time.
+
+78
+00:04:24.697 --> 00:04:27.348
+Nine labels, our tax label among them.
+
+79
+00:04:27.348 --> 00:04:31.328
+Audit status is read in Exchange
+Online, because Microsoft Learn
+
+80
+00:04:31.328 --> 00:04:35.235
+says Security and Compliance
+PowerShell always reports it off.
+
+81
+00:04:35.235 --> 00:04:38.847
+Content counts are taken only for
+types the tenant's catalog has.
+
+82
+00:04:38.847 --> 00:04:45.150
+The manifest records each read, its count,
+and every file's S H A two fifty-six.
+
+83
+00:04:48.950 --> 00:04:49.837
+Try it.
+
+84
+00:04:49.837 --> 00:04:53.576
+List every read, its shell and
+its role, without connecting.
+
+85
+00:04:53.576 --> 00:04:58.062
+That list is where least privilege
+starts, and the agency confirms the roles.
+
+86
+00:04:58.062 --> 00:05:01.388
+Then read the manifest's
+record: every read says read.
+
+87
+00:05:01.388 --> 00:05:04.261
+If the settings turned the
+Rights Management read off,
+
+88
+00:05:04.261 --> 00:05:07.199
+its line would say skipped,
+and the file wouldn't be there.
+
+89
+00:05:07.199 --> 00:05:11.413
+One thing to keep in mind: that Rights
+Management read runs delegated only.
+
+90
+00:05:11.413 --> 00:05:15.753
+Microsoft Learn gives app-only sign-in
+for the two Exchange module shells,
+
+91
+00:05:15.753 --> 00:05:20.237
+but its Connect A I P Service page doesn't
+settle certificate sign-in clearly.
+
+92
+00:05:20.237 --> 00:05:25.600
+Versions matter too: Exchange Online
+Management three ten needs PowerShell seven
+
+93
+00:05:25.600 --> 00:05:28.242
+point six, and A I P
+Service three point one
+
+94
+00:05:28.242 --> 00:05:31.270
+for PowerShell seven point four and later.
+
+95
+00:05:35.070 --> 00:05:36.082
+Check two.
+
+96
+00:05:36.082 --> 00:05:39.064
+The tax class names a Federal
+Tax Account Number type,
+
+97
+00:05:39.064 --> 00:05:41.269
+and the tenant's catalog doesn't have it.
+
+98
+00:05:41.269 --> 00:05:42.732
+What does the export do?
+
+99
+00:05:42.732 --> 00:05:44.983
+A: stop the whole export.
+
+100
+00:05:44.983 --> 00:05:47.145
+B: count it as zero items.
+
+101
+00:05:47.145 --> 00:05:51.120
+Or C: not send it, and let
+the inventory check report it.
+
+102
+00:05:51.120 --> 00:05:53.250
+Scene three shows the answer.
+
+103
+00:05:57.050 --> 00:06:01.912
+The answer is C: the export doesn't
+send it, and the inventory reports it.
+
+104
+00:06:01.912 --> 00:06:02.924
+Scene three.
+
+105
+00:06:02.924 --> 00:06:07.350
+For each class, the check asks: does it
+have an owner and a label, does every
+
+106
+00:06:07.350 --> 00:06:12.150
+type that finds it exist in the tenant,
+and how much content do those types find?
+
+107
+00:06:12.150 --> 00:06:15.775
+Our tax class has an owner
+and a label, but it fails.
+
+108
+00:06:15.775 --> 00:06:19.152
+The Federal Tax Account Number
+isn't in the tenant's catalog,
+
+109
+00:06:19.152 --> 00:06:20.875
+so the export never counted it.
+
+110
+00:06:20.875 --> 00:06:22.929
+Its I T I N counts are still there:
+
+111
+00:06:22.929 --> 00:06:26.088
+two hundred fifty-four
+items, most in SharePoint.
+
+112
+00:06:26.088 --> 00:06:28.068
+That's the danger the chapter names:
+
+113
+00:06:28.068 --> 00:06:31.074
+a misspelled or missing type
+silently finds nothing.
+
+114
+00:06:31.074 --> 00:06:34.550
+The case records class
+fails too: it has no owner.
+
+115
+00:06:38.350 --> 00:06:39.237
+Try it.
+
+116
+00:06:39.237 --> 00:06:42.488
+Read where the content is,
+class by type by workload.
+
+117
+00:06:42.488 --> 00:06:45.603
+For the tax class: thirty-seven
+items in Exchange,
+
+118
+00:06:45.603 --> 00:06:48.875
+twelve in OneDrive, two
+hundred five in SharePoint.
+
+119
+00:06:48.875 --> 00:06:52.684
+Microsoft Learn lists content
+explorer as available in G C C,
+
+120
+00:06:52.684 --> 00:06:57.713
+with Teams data still in development, so
+the counts cover those three workloads.
+
+121
+00:06:57.713 --> 00:07:01.480
+And reading counts needs only the
+Content Explorer List viewer role;
+
+122
+00:07:01.480 --> 00:07:04.124
+Content viewer would show
+the items themselves.
+
+123
+00:07:04.124 --> 00:07:06.656
+So the reader sees where
+the tax content is,
+
+124
+00:07:06.656 --> 00:07:09.490
+without seeing a single taxpayer's record.
+
+125
+00:07:13.290 --> 00:07:14.340
+Check three.
+
+126
+00:07:14.340 --> 00:07:18.628
+Content explorer counts two hundred
+fifty-four items of the tax class.
+
+127
+00:07:18.628 --> 00:07:19.853
+What is that number?
+
+128
+00:07:19.853 --> 00:07:22.902
+A: an exact census of the tax content.
+
+129
+00:07:22.902 --> 00:07:27.728
+B: a dated snapshot of what the service
+had classified, read as where to start.
+
+130
+00:07:27.728 --> 00:07:31.870
+Or C: the number of files
+already carrying the tax label.
+
+131
+00:07:35.670 --> 00:07:39.407
+The answer is B: a dated
+snapshot, where to start.
+
+132
+00:07:39.407 --> 00:07:42.683
+Before the checks go deeper,
+who answers for the tax label?
+
+133
+00:07:42.683 --> 00:07:46.607
+In the fixtures, the C U I
+program manager owns the class.
+
+134
+00:07:46.607 --> 00:07:49.641
+The platform owner keeps
+the plan, runs recovery,
+
+135
+00:07:49.641 --> 00:07:54.495
+moves policies between stages, and gets
+ordinary drift within a business day.
+
+136
+00:07:54.495 --> 00:07:58.695
+The policy owner approves before an
+auto-labeling policy may enforce.
+
+137
+00:07:58.695 --> 00:08:01.409
+The operator holds the
+read roles through P I M,
+
+138
+00:08:01.409 --> 00:08:04.195
+runs the synthetic tests
+and owns the schedule.
+
+139
+00:08:04.195 --> 00:08:06.395
+The I S S O keeps the evidence.
+
+140
+00:08:06.395 --> 00:08:09.266
+And drift that weakens C
+U I protection goes to the
+
+141
+00:08:09.266 --> 00:08:12.557
+authorizing official as a
+possible significant change.
+
+142
+00:08:12.557 --> 00:08:16.500
+And the assessor, not the
+kit, decides on the controls.
+
+143
+00:08:20.300 --> 00:08:21.500
+Scene four.
+
+144
+00:08:21.500 --> 00:08:25.250
+The label check compares the tenant
+with the plan, label by label.
+
+145
+00:08:25.250 --> 00:08:27.774
+Our tax label fails, row L B L five:
+
+146
+00:08:27.774 --> 00:08:33.112
+its rights now go to the F T I holders
+group and to one person, j dot doe.
+
+147
+00:08:33.112 --> 00:08:37.458
+Microsoft Learn's rights format is
+identity colon rights, for users,
+
+148
+00:08:37.458 --> 00:08:42.037
+mail-enabled groups or domains, so a
+person can be added beside the group.
+
+149
+00:08:42.037 --> 00:08:45.427
+The program's rule, from the
+book Information Protection,
+
+150
+00:08:45.427 --> 00:08:48.962
+is that rights go to groups or
+the domain, never individuals.
+
+151
+00:08:48.962 --> 00:08:51.212
+Our label's own policy passes.
+
+152
+00:08:51.212 --> 00:08:54.289
+Nearby, the specified site
+label lets guests in,
+
+153
+00:08:54.289 --> 00:08:57.524
+and the production policy
+no longer publishes it.
+
+154
+00:08:57.524 --> 00:09:03.080
+And one legacy label isn't in the plan:
+unpublish it or add it, never delete it.
+
+155
+00:09:06.880 --> 00:09:07.767
+Try it.
+
+156
+00:09:07.767 --> 00:09:12.668
+Read the label table: priority,
+encryption, header and who gets rights.
+
+157
+00:09:12.668 --> 00:09:16.413
+Only two labels encrypt, C U I
+Basic for the tenant's domain,
+
+158
+00:09:16.413 --> 00:09:20.318
+and our tax label, with two
+identities where the plan has one.
+
+159
+00:09:20.318 --> 00:09:23.404
+Then look at a policy's settings
+as the export holds them.
+
+160
+00:09:23.404 --> 00:09:28.080
+The defaults carry label G U I Ds,
+not names, set with Set Label Policy's
+
+161
+00:09:28.080 --> 00:09:33.005
+advanced settings, so the check resolves
+each G U I D from the same export.
+
+162
+00:09:33.005 --> 00:09:36.880
+One limit, in the chapter's own
+words: the check reads the design.
+
+163
+00:09:36.880 --> 00:09:40.780
+It doesn't open a file as a holder
+and get refused as a non-holder.
+
+164
+00:09:40.780 --> 00:09:42.650
+Those are manual tests.
+
+165
+00:09:46.450 --> 00:09:47.500
+Check four.
+
+166
+00:09:47.500 --> 00:09:50.075
+The tax label still reads
+the same on the screen.
+
+167
+00:09:50.075 --> 00:09:54.163
+In the November export, who holds
+rights to open a file it protects?
+
+168
+00:09:54.163 --> 00:09:58.274
+A: only the F T I holders
+group, as the plan says.
+
+169
+00:09:58.274 --> 00:10:01.788
+B: the group, and j dot
+doe as an individual.
+
+170
+00:10:01.788 --> 00:10:05.830
+Or C: no one, until the
+label is republished.
+
+171
+00:10:09.630 --> 00:10:11.055
+The answer is B.
+
+172
+00:10:11.055 --> 00:10:14.117
+And scene five finds one
+more person who can open it.
+
+173
+00:10:14.117 --> 00:10:17.530
+The protection check reads the
+Rights Management configuration,
+
+174
+00:10:17.530 --> 00:10:19.143
+the read we flagged in scene one.
+
+175
+00:10:19.143 --> 00:10:24.207
+The super user feature is on, with a
+standing super user, recovery dot operator:
+
+176
+00:10:24.207 --> 00:10:28.243
+a standing ability to decrypt
+everything, tax files included.
+
+177
+00:10:28.243 --> 00:10:31.197
+The recovery procedure ends
+by turning the feature off;
+
+178
+00:10:31.197 --> 00:10:34.217
+this check is there for the
+day someone forgets that step.
+
+179
+00:10:34.217 --> 00:10:37.825
+Microsoft Learn adds a catch:
+disabling the feature doesn't
+
+180
+00:10:37.825 --> 00:10:41.505
+remove users from the list, so
+the procedure removes them too.
+
+181
+00:10:41.505 --> 00:10:45.092
+Two more faults: social I D
+sign-in is on for encrypted mail,
+
+182
+00:10:45.092 --> 00:10:49.070
+and the partner Do Not Forward
+rule is still only auditing.
+
+183
+00:10:52.870 --> 00:10:53.757
+Try it.
+
+184
+00:10:53.757 --> 00:10:55.583
+Read the mail flow rule table.
+
+185
+00:10:55.583 --> 00:10:57.819
+Each rule has a stage in the plan.
+
+186
+00:10:57.819 --> 00:11:01.626
+Microsoft Learn says Audit and
+Audit And Notify test a rule,
+
+187
+00:11:01.626 --> 00:11:06.132
+and Enforce acts, so a rule staged to
+enforce that's still in Audit fails.
+
+188
+00:11:06.132 --> 00:11:08.608
+The partner Do Not
+Forward rule is the one.
+
+189
+00:11:08.608 --> 00:11:13.167
+Message encryption and mail flow rules
+are listed as available in G C C,
+
+190
+00:11:13.167 --> 00:11:15.996
+and co-authoring on
+encrypted files passes.
+
+191
+00:11:15.996 --> 00:11:19.188
+But one thing isn't settled:
+Learn's G C C page doesn't
+
+192
+00:11:19.188 --> 00:11:22.458
+yet specify the super user
+feature's availability.
+
+193
+00:11:22.458 --> 00:11:26.508
+Confirm it in the test tenant before
+the recovery procedure depends on it.
+
+194
+00:11:26.508 --> 00:11:31.760
+And Test I R M Configuration stays
+manual: it sends a test, it isn't a read.
+
+195
+00:11:35.560 --> 00:11:36.673
+Check five.
+
+196
+00:11:36.673 --> 00:11:40.623
+After a recovery, the operator
+disables the super user feature.
+
+197
+00:11:40.623 --> 00:11:42.197
+Is the procedure finished?
+
+198
+00:11:42.197 --> 00:11:45.947
+A: yes, disabled means no one can use it.
+
+199
+00:11:45.947 --> 00:11:50.041
+B: not yet, because disabling
+doesn't remove users from the list,
+
+200
+00:11:50.041 --> 00:11:51.485
+so they're removed too.
+
+201
+00:11:51.485 --> 00:11:54.685
+Or C: only once the label is re-encrypted.
+
+202
+00:11:54.685 --> 00:11:57.890
+Hold that; scene six
+opens with the answer.
+
+203
+00:12:01.690 --> 00:12:06.002
+The answer was B: disable the
+feature, and remove the users.
+
+204
+00:12:06.002 --> 00:12:07.227
+Scene six.
+
+205
+00:12:07.227 --> 00:12:11.666
+Simulation is the pilot, and enforcement
+is a decision someone recorded.
+
+206
+00:12:11.666 --> 00:12:15.181
+The check maps each stage to
+the modes Microsoft Learn gives,
+
+207
+00:12:15.181 --> 00:12:18.065
+and holds each policy to
+the stage the plan gave it.
+
+208
+00:12:18.065 --> 00:12:22.459
+The two policies whose names carry
+the specified class are as planned:
+
+209
+00:12:22.459 --> 00:12:26.852
+the endpoint policy enforces, and
+the Copilot policy is in simulation.
+
+210
+00:12:26.852 --> 00:12:30.115
+But the retired ring policy
+is back in a test mode.
+
+211
+00:12:30.115 --> 00:12:32.949
+And the partner domain
+exception that expired on
+
+212
+00:12:32.949 --> 00:12:35.990
+October thirty-first is
+still in the production rule.
+
+213
+00:12:35.990 --> 00:12:40.820
+Every exception is looked up in one
+register, with an approver and an expiry.
+
+214
+00:12:44.620 --> 00:12:45.507
+Try it.
+
+215
+00:12:45.507 --> 00:12:47.133
+Run the auto-labeling check.
+
+216
+00:12:47.133 --> 00:12:51.812
+Batch two is labeling, set to Enable,
+but the plan still has it in simulation:
+
+217
+00:12:51.812 --> 00:12:54.957
+enforcing without the
+approval the plan records.
+
+218
+00:12:54.957 --> 00:12:58.989
+Microsoft Learn explains how that
+can happen: the portal can turn a
+
+219
+00:12:58.989 --> 00:13:03.020
+policy on by itself seven days after
+simulation, if nobody edits it.
+
+220
+00:13:03.020 --> 00:13:07.195
+So leave that option unselected, and let
+the check and the drift run catch it.
+
+221
+00:13:07.195 --> 00:13:11.445
+The plan's custom type, the Contoso
+case number, is in the catalog.
+
+222
+00:13:11.445 --> 00:13:15.888
+One G C C note: D L P and service-side
+auto-labeling are available,
+
+223
+00:13:15.888 --> 00:13:19.373
+but D L P simulation mode's
+dashboard isn't listed,
+
+224
+00:13:19.373 --> 00:13:23.510
+so the stage simulation relies
+only on the mode value.
+
+225
+00:13:27.310 --> 00:13:28.560
+Check six.
+
+226
+00:13:28.560 --> 00:13:33.585
+The Copilot exclusion policy passes:
+it's in simulation, as the plan says.
+
+227
+00:13:33.585 --> 00:13:34.948
+What has that row proved?
+
+228
+00:13:34.948 --> 00:13:38.272
+A: that Copilot can't
+reach the tax content.
+
+229
+00:13:38.272 --> 00:13:42.872
+B: that the policy's mode matches
+its stage, and not that it works.
+
+230
+00:13:42.872 --> 00:13:46.450
+Or C: that the policy is ready to enforce.
+
+231
+00:13:50.250 --> 00:13:54.925
+The answer is B: a mode that matches
+its stage, not proof that it works.
+
+232
+00:13:54.925 --> 00:13:57.237
+Scene seven is where something is tested.
+
+233
+00:13:57.237 --> 00:13:59.749
+An audit setting says the log is on;
+
+234
+00:13:59.749 --> 00:14:03.426
+a synthetic event, found in
+time, says the log works.
+
+235
+00:14:03.426 --> 00:14:05.732
+As a test user, in Office for the web,
+
+236
+00:14:05.732 --> 00:14:08.863
+apply a label to a test
+document, then remove it.
+
+237
+00:14:08.863 --> 00:14:11.837
+Ingestion is on, and retention is a year.
+
+238
+00:14:11.837 --> 00:14:14.976
+The label applied appeared in
+an hour and twelve minutes.
+
+239
+00:14:14.976 --> 00:14:17.587
+The Copilot interaction, in under an hour.
+
+240
+00:14:17.587 --> 00:14:22.563
+But the label removal took five and a half
+hours, past the plan's four-hour target.
+
+241
+00:14:22.563 --> 00:14:27.213
+Microsoft Learn gives no guaranteed
+latency; the target is the program's.
+
+242
+00:14:27.213 --> 00:14:31.540
+For a tax file, a removal is
+exactly the event you'd want soon.
+
+243
+00:14:35.340 --> 00:14:36.227
+Try it.
+
+244
+00:14:36.227 --> 00:14:38.840
+Search the fixture tenant's
+audit log for the test,
+
+245
+00:14:38.840 --> 00:14:40.853
+as if it started at nine in the morning.
+
+246
+00:14:40.853 --> 00:14:44.974
+The search names one test user and
+a start time, and writes one file:
+
+247
+00:14:44.974 --> 00:14:49.171
+the operations expected, when the
+test started, when the search ran,
+
+248
+00:14:49.171 --> 00:14:52.377
+and what it found, so the
+evidence record can hash it.
+
+249
+00:14:52.377 --> 00:14:54.802
+Then read the timing, event by event.
+
+250
+00:14:54.802 --> 00:14:58.690
+Searching needs only the View-Only
+Audit Logs or Audit Logs role.
+
+251
+00:14:58.690 --> 00:15:03.039
+Audit Standard and Premium, with
+one-year and ten-year retention,
+
+252
+00:15:03.039 --> 00:15:05.090
+are listed as available in G C C.
+
+253
+00:15:05.090 --> 00:15:10.052
+The kit searches only the test user's
+events; it reads no one else's activity.
+
+254
+00:15:13.850 --> 00:15:14.925
+Check seven.
+
+255
+00:15:14.925 --> 00:15:17.831
+The label removal showed
+up five and a half hours
+
+256
+00:15:17.831 --> 00:15:20.787
+after the test started,
+past the four-hour target.
+
+257
+00:15:20.787 --> 00:15:21.762
+What do you do?
+
+258
+00:15:21.762 --> 00:15:25.262
+A: record a gap, the audit log is broken.
+
+259
+00:15:25.262 --> 00:15:30.100
+B: search again before you record a
+gap, and record the timing either way.
+
+260
+00:15:30.100 --> 00:15:33.390
+Or C: drop the test until next quarter.
+
+261
+00:15:37.190 --> 00:15:41.328
+The answer is B: search again,
+and record the timing either way.
+
+262
+00:15:41.328 --> 00:15:44.803
+Scene eight compares October's
+approved export with November's.
+
+263
+00:15:44.803 --> 00:15:47.778
+Drift is a difference no
+change ticket explains.
+
+264
+00:15:47.778 --> 00:15:49.503
+Look at the two rights rows.
+
+265
+00:15:49.503 --> 00:15:51.318
+C U I Basic's rights widened,
+
+266
+00:15:51.318 --> 00:15:55.114
+and a ticket approved in
+November explains it: it passes.
+
+267
+00:15:55.114 --> 00:15:58.490
+Our tax label's rights gained
+j dot doe, with no ticket.
+
+268
+00:15:58.490 --> 00:16:03.390
+Content is re-protected as users next
+open it: restore it, or approve it.
+
+269
+00:16:03.390 --> 00:16:06.518
+And the super user rows are P
+one, which halts and alerts,
+
+270
+00:16:06.518 --> 00:16:10.132
+because a standing ability to
+decrypt everything is one of the
+
+271
+00:16:10.132 --> 00:16:13.677
+signals the book Information
+Protection says to watch first.
+
+272
+00:16:13.677 --> 00:16:18.330
+Drift that weakens C U I protection
+also goes to the authorizing official.
+
+273
+00:16:22.130 --> 00:16:23.017
+Try it.
+
+274
+00:16:23.017 --> 00:16:26.471
+Run the month: every check
+from the first seven chapters,
+
+275
+00:16:26.471 --> 00:16:29.593
+drift, then the metrics,
+each recorded as evidence.
+
+276
+00:16:29.593 --> 00:16:34.142
+Every check reports failures, because the
+fixtures carry the faults we've followed.
+
+277
+00:16:34.142 --> 00:16:36.782
+The metrics count six unexplained drifts,
+
+278
+00:16:36.782 --> 00:16:40.930
+and say plainly which nine metrics
+the kit can't compute, never zero.
+
+279
+00:16:40.930 --> 00:16:44.576
+Each record holds the step's
+controls and indicators,
+
+280
+00:16:44.576 --> 00:16:48.967
+every file's S H A two fifty-six,
+and the hash of the record before it.
+
+281
+00:16:48.967 --> 00:16:50.981
+The files and the chain pass.
+
+282
+00:16:50.981 --> 00:16:53.567
+Then ask the test stage's go or no-go.
+
+283
+00:16:53.567 --> 00:16:57.906
+It fails: steps have no record, and
+every check that ran found something.
+
+284
+00:16:57.906 --> 00:17:01.690
+A run that found problems is
+evidence, but it isn't a go.
+
+285
+00:17:05.490 --> 00:17:06.502
+Check eight.
+
+286
+00:17:06.502 --> 00:17:12.052
+The test stage's go or no-go fails: open
+findings, and two steps with no record.
+
+287
+00:17:12.052 --> 00:17:13.715
+Can the production run start?
+
+288
+00:17:13.715 --> 00:17:17.452
+A: yes, the findings are
+recorded as evidence.
+
+289
+00:17:17.452 --> 00:17:20.890
+B: yes, once a second person signs off.
+
+290
+00:17:20.890 --> 00:17:26.620
+Or C: no, production's preflight holds it
+until the test stage's evidence passes.
+
+291
+00:17:30.420 --> 00:17:31.633
+The answer is C.
+
+292
+00:17:31.633 --> 00:17:33.858
+Scene nine deploys the kit.
+
+293
+00:17:33.858 --> 00:17:38.072
+It never writes to Purview, so deploying
+it is about trust in what it reads:
+
+294
+00:17:38.072 --> 00:17:41.270
+the right tenant, the right
+versions, the right account.
+
+295
+00:17:41.270 --> 00:17:43.104
+The preflight checks six things,
+
+296
+00:17:43.104 --> 00:17:47.045
+and the sixth holds production until
+the test stage's evidence passes.
+
+297
+00:17:47.045 --> 00:17:51.620
+An unattended run signs in app-only,
+with a certificate in the Windows store,
+
+298
+00:17:51.620 --> 00:17:54.720
+named by thumbprint, as
+Microsoft Learn documents.
+
+299
+00:17:54.720 --> 00:17:57.799
+But remember scene five:
+the Rights Management read,
+
+300
+00:17:57.799 --> 00:18:01.308
+the one that found the standing
+super user, stays delegated.
+
+301
+00:18:01.308 --> 00:18:05.920
+A scheduled run turns it off, and the
+operator runs it by hand under P I M.
+
+302
+00:18:05.920 --> 00:18:08.289
+So the check that guards everything in our
+
+303
+00:18:08.289 --> 00:18:10.960
+tax label still needs
+a person, every month.
+
+304
+00:18:14.760 --> 00:18:15.647
+Try it.
+
+305
+00:18:15.647 --> 00:18:19.198
+Chapter nine's lab runs stand-ins,
+so here is what it shows.
+
+306
+00:18:19.198 --> 00:18:24.178
+The settings template: one per environment,
+no secrets, every value a placeholder
+
+307
+00:18:24.178 --> 00:18:29.234
+except the cloud and the reads, and the
+preflight fails on any placeholder it needs.
+
+308
+00:18:29.234 --> 00:18:33.334
+Then the runbook's tests, eight passing:
+a module too new for the PowerShell,
+
+309
+00:18:33.334 --> 00:18:37.636
+a certificate with the wrong organization,
+production held without a test go,
+
+310
+00:18:37.636 --> 00:18:41.735
+and one scheduled run on the fixture
+tenant with twelve evidence records.
+
+311
+00:18:41.735 --> 00:18:43.263
+That's the story: one label,
+
+312
+00:18:43.263 --> 00:18:46.610
+checked from its register to
+its rights to its evidence.
+
+313
+00:18:46.610 --> 00:18:49.898
+The checks support the
+controls; the assessor decides.
+
+314
+00:18:49.898 --> 00:18:53.540
+And the label on the screen is only
+as good as the record behind it.

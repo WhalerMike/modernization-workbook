@@ -1,0 +1,39 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.975
+These are the facts the code depends
+on, all from Microsoft Learn.
+
+2
+00:00:03.975 --> 00:00:08.105
+Content explorer and activity
+explorer are available in G C C,
+
+3
+00:00:08.105 --> 00:00:11.712
+and Teams data in content
+explorer is in development.
+
+4
+00:00:11.712 --> 00:00:14.300
+Content explorer has two roles of its own,
+
+5
+00:00:14.300 --> 00:00:18.713
+List viewer and Content viewer,
+separate from the other Purview roles.
+
+6
+00:00:18.713 --> 00:00:23.599
+And Export Content Explorer Data returns
+the total count in its first record, one
+
+7
+00:00:23.599 --> 00:00:24.913
+type or label per call,
+
+8
+00:00:24.913 --> 00:00:28.490
+which is why the export makes
+one call per type and workload.

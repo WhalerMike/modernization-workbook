@@ -62,6 +62,16 @@ The learning path and its hands-on labs.
 
 : Learn {.striped .hover}
 
+## Watch {#watch}
+
+Narrated videos. Each opens in the site's player, with chapters and captions.
+
+| Video | Minutes |
+|---|---|
+| [Companion guide — The Platform Host: An Implementation Guide](../presentations/watch.html?v=Guide_Platform_Host_Narrated) | 10 |
+
+: Book and guide presentations {.striped .hover}
+
 ## Download {#download}
 
 Word editions and code, rebuilt on every site deploy.
@@ -83,6 +93,5 @@ What the workbook doesn't have on the platform host, and whether it should. [All
 |---|---|
 | Project plan | Not needed, because the build is task P0.2 in the Program master schedule plan, and Book 00, Chapter 08 breaks it into milestones M-001 to M-007 with owners and gate criteria. |
 | Developer workbook | Not needed, because the build guide and the learning path's labs cover building and checking the host; it has no code base of its own to teach. |
-| Videos | Needed: the build guide's narrated video. The deck's sources are in presentations/guide-platform-host, waiting for recording. |
 
 : Not here {.striped .hover}

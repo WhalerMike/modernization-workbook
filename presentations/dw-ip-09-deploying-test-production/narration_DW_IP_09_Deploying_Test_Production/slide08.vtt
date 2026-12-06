@@ -1,0 +1,47 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.213
+Who's involved?
+
+2
+00:00:01.213 --> 00:00:03.188
+The developer deploys the kit.
+
+3
+00:00:03.188 --> 00:00:07.488
+The operator owns the schedule, and runs
+the Rights Management read by hand.
+
+4
+00:00:07.488 --> 00:00:10.970
+And the security officer
+keeps the preflight, export,
+
+5
+00:00:10.970 --> 00:00:15.799
+check and summary records, with the change
+record, and the go or no-go output.
+
+6
+00:00:15.799 --> 00:00:20.349
+One caution: the runbook's tests use
+stand-in module lists and a fixture tenant,
+
+7
+00:00:20.349 --> 00:00:22.837
+and it hasn't been run
+against a live tenant.
+
+8
+00:00:22.837 --> 00:00:24.654
+A scheduled task's own setup,
+
+9
+00:00:24.654 --> 00:00:28.050
+the account it runs as and
+its trigger, is the agency's.
+
+10
+00:00:28.050 --> 00:00:29.930
+This chapter doesn't create one.

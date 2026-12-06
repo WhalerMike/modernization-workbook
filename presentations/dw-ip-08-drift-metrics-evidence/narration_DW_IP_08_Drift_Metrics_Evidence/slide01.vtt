@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:10.150
+This is Chapter 8: drift, metrics
+and the monthly evidence run.
+
+4
+00:00:10.150 --> 00:00:12.625
+Drift is a difference no one can explain.
+
+5
+00:00:12.625 --> 00:00:17.088
+The audit log says who changed it; the
+drift run says that nobody approved it.
+
+6
+00:00:17.088 --> 00:00:20.831
+We'll start from the drift signals
+and metrics the program sets,
+
+7
+00:00:20.831 --> 00:00:25.511
+read the code that compares two exports,
+the monthly run and the evidence chain,
+
+8
+00:00:25.511 --> 00:00:29.399
+and walk two labs, including a
+month with six unexplained changes.
+
+9
+00:00:29.399 --> 00:00:32.019
+The chapter has been
+reviewed and approved;
+
+10
+00:00:32.019 --> 00:00:35.090
+the code is illustrative,
+tested against fixtures.

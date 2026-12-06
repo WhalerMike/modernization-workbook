@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.275
+The second script, the audit
+check, writes three kinds of rows.
+
+2
+00:00:04.275 --> 00:00:08.850
+A U D 01 says ingestion is on,
+read from the audit status export.
+
+3
+00:00:08.850 --> 00:00:13.850
+If it reads false, it fails, and says to
+read it in Exchange Online PowerShell.
+
+4
+00:00:13.850 --> 00:00:18.475
+One R E T row for each retention policy
+the plan names, with its duration.
+
+5
+00:00:18.475 --> 00:00:21.560
+And one S Y N row for
+each expected operation:
+
+6
+00:00:21.560 --> 00:00:24.387
+found, and how many hours after the start.
+
+7
+00:00:24.387 --> 00:00:26.199
+Later than the target fails.
+
+8
+00:00:26.199 --> 00:00:29.238
+With no search given, there's
+a single information row.
+
+9
+00:00:29.238 --> 00:00:31.654
+The timing goes into a synthetic C S V,
+
+10
+00:00:31.654 --> 00:00:34.876
+and the search file is
+copied into the run folder.
+
+11
+00:00:34.876 --> 00:00:39.240
+The chapter's tests cover ingestion off,
+the late event and the search record.

@@ -1,0 +1,674 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.562
+This is Chapter 6: D
+L P and auto-labeling.
+
+4
+00:00:09.562 --> 00:00:14.000
+Simulation is the pilot, and enforcement
+is a decision someone recorded.
+
+5
+00:00:14.000 --> 00:00:17.710
+The check holds each policy to
+the stage that decision gave it,
+
+6
+00:00:17.710 --> 00:00:20.475
+and holds every D L P
+exception to the register.
+
+7
+00:00:20.475 --> 00:00:22.971
+We'll start from the
+guide's validate steps,
+
+8
+00:00:22.971 --> 00:00:26.750
+read how the code maps a stage to
+the modes Microsoft Learn gives,
+
+9
+00:00:26.750 --> 00:00:30.101
+and walk two labs: one on
+fixtures that finds three faults,
+
+10
+00:00:30.101 --> 00:00:32.525
+and one against a test tenant mid-rollout.
+
+11
+00:00:32.525 --> 00:00:35.144
+The chapter has been
+reviewed and approved;
+
+12
+00:00:35.144 --> 00:00:38.510
+the code is illustrative,
+tested against fixtures.
+
+13
+00:00:42.310 --> 00:00:44.410
+Why does a policy need a stage?
+
+14
+00:00:44.410 --> 00:00:49.133
+Because simulation is the pilot, and
+enforcement is a decision someone recorded,
+
+15
+00:00:49.133 --> 00:00:51.698
+but a policy can move
+without that decision.
+
+16
+00:00:51.698 --> 00:00:56.250
+Microsoft Learn says the portal can turn
+an auto-labeling policy on by itself,
+
+17
+00:00:56.250 --> 00:00:59.024
+seven days after simulation,
+if nobody edits it,
+
+18
+00:00:59.024 --> 00:01:02.723
+and the book Information Protection
+warns about exactly that.
+
+19
+00:01:02.723 --> 00:01:05.847
+By the end of this chapter you
+can say which policies enforce,
+
+20
+00:01:05.847 --> 00:01:08.972
+which are still in simulation,
+which moved without approval,
+
+21
+00:01:08.972 --> 00:01:11.660
+and which exceptions have
+outlived their approval.
+
+22
+00:01:11.660 --> 00:01:14.178
+It's for the developer
+who owns these checks,
+
+23
+00:01:14.178 --> 00:01:17.840
+and the platform owner who
+moves policies between stages.
+
+24
+00:01:21.640 --> 00:01:23.165
+Here's the starting point.
+
+25
+00:01:23.165 --> 00:01:27.840
+The guide's gate 8 lists the D L P
+policies with their mode, and their rules.
+
+26
+00:01:27.840 --> 00:01:32.698
+It passes when each outcome's production
+policy is enabled, retired ring policies
+
+27
+00:01:32.698 --> 00:01:37.127
+are disabled, and nothing is in a test
+mode the rollout plan doesn't put there.
+
+28
+00:01:37.127 --> 00:01:39.412
+Gate 9 lists the auto-labeling policies,
+
+29
+00:01:39.412 --> 00:01:42.803
+and none may be enabled without
+the policy owner's approval.
+
+30
+00:01:42.803 --> 00:01:46.949
+Microsoft Learn gives the four
+modes both kinds of policy use:
+
+31
+00:01:46.949 --> 00:01:50.852
+enable, disable, test with
+notifications, and test without.
+
+32
+00:01:50.852 --> 00:01:54.756
+And Learn's G C C planning page
+lists D L P for files, email,
+
+33
+00:01:54.756 --> 00:01:59.440
+Teams and endpoints, and service-side
+auto-labeling, as available.
+
+34
+00:01:59.440 --> 00:02:01.680
+Simulation mode isn't listed.
+
+35
+00:02:05.480 --> 00:02:07.180
+What does the guide leave to you?
+
+36
+00:02:07.180 --> 00:02:08.180
+Two things.
+
+37
+00:02:08.180 --> 00:02:10.545
+First, the rollout plan as data:
+
+38
+00:02:10.545 --> 00:02:15.180
+each D L P and auto-labeling
+policy, with its stage, in the plan.
+
+39
+00:02:15.180 --> 00:02:19.655
+Without it, nothing says whether a policy
+in test mode is supposed to be there.
+
+40
+00:02:19.655 --> 00:02:21.967
+Second, exceptions with expiry.
+
+41
+00:02:21.967 --> 00:02:26.049
+The book Information Protection puts
+every exception in one register,
+
+42
+00:02:26.049 --> 00:02:28.055
+with an approver and an expiry date.
+
+43
+00:02:28.055 --> 00:02:31.384
+Microsoft Learn shows where
+exceptions live in the tenant:
+
+44
+00:02:31.384 --> 00:02:35.893
+a recipient-domain exception on a rule,
+and a sender-group exception on a policy.
+
+45
+00:02:35.893 --> 00:02:37.863
+The check reads every one of them in the
+
+46
+00:02:37.863 --> 00:02:40.380
+export and looks each
+one up in the register.
+
+47
+00:02:44.180 --> 00:02:45.705
+Here's the heart of the check.
+
+48
+00:02:45.705 --> 00:02:50.280
+A function maps each stage to the modes
+Microsoft Learn gives for both cmdlets.
+
+49
+00:02:50.280 --> 00:02:54.193
+A policy in simulation may test
+with or without notifications.
+
+50
+00:02:54.193 --> 00:02:57.368
+At the notify stage, it
+tests with notifications.
+
+51
+00:02:57.368 --> 00:02:59.317
+At enforce, it's enabled.
+
+52
+00:02:59.317 --> 00:03:01.280
+Retired, it's disabled.
+
+53
+00:03:01.280 --> 00:03:04.133
+A planned policy missing
+from the export fails,
+
+54
+00:03:04.133 --> 00:03:07.205
+and so does an exported
+policy the plan doesn't name.
+
+55
+00:03:07.205 --> 00:03:09.205
+And the message says which way it moved.
+
+56
+00:03:09.205 --> 00:03:13.668
+Enabled early reads: enforcing
+without the approval the plan records.
+
+57
+00:03:13.668 --> 00:03:18.220
+Out of enable while the stage is
+enforce reads: enforcement is off.
+
+58
+00:03:22.020 --> 00:03:23.482
+Then the exceptions.
+
+59
+00:03:23.482 --> 00:03:27.298
+The D L P check reads every
+recipient-domain exception in a rule,
+
+60
+00:03:27.298 --> 00:03:30.049
+and every sender-group
+exception on a policy,
+
+61
+00:03:30.049 --> 00:03:34.807
+and looks each one up in the kit's exception
+register by kind, policy and target.
+
+62
+00:03:34.807 --> 00:03:39.207
+An exception with no entry fails, and
+so does one whose entry has expired.
+
+63
+00:03:39.207 --> 00:03:44.158
+A separate row lists every register entry
+past its expiry, whatever it covers.
+
+64
+00:03:44.158 --> 00:03:47.264
+And the auto-labeling check
+also confirms that each custom
+
+65
+00:03:47.264 --> 00:03:50.433
+sensitive information type the
+plan names is in the catalog.
+
+66
+00:03:50.433 --> 00:03:55.460
+The chapter's tests cover the three faults,
+and an exception with no register entry.
+
+67
+00:03:59.260 --> 00:04:00.373
+Who's involved?
+
+68
+00:04:00.373 --> 00:04:02.261
+The developer owns the checks.
+
+69
+00:04:02.261 --> 00:04:06.179
+The platform owner moves policies
+between stages, and each move is
+
+70
+00:04:06.179 --> 00:04:10.098
+made under a change record that
+updates the plan in the same change.
+
+71
+00:04:10.098 --> 00:04:14.011
+And each auto-labeling policy's owner
+approves it before it's enabled.
+
+72
+00:04:14.011 --> 00:04:15.198
+Two cautions.
+
+73
+00:04:15.198 --> 00:04:19.786
+The check reads modes and exceptions; it
+doesn't measure whether a policy works.
+
+74
+00:04:19.786 --> 00:04:23.947
+The book's synthetic tests and the
+D L P alert dispositions do that.
+
+75
+00:04:23.947 --> 00:04:28.138
+And Microsoft Learn's G C C page
+doesn't list the dashboard for D L P
+
+76
+00:04:28.138 --> 00:04:33.040
+simulation mode, so the simulation
+stage relies only on the mode value.
+
+77
+00:04:36.840 --> 00:04:40.365
+Lab 1 runs on the kit's fictional
+fixtures, with no tenant.
+
+78
+00:04:40.365 --> 00:04:42.745
+In PowerShell 7, in the kit's folder,
+
+79
+00:04:42.745 --> 00:04:46.390
+make the run's results folder,
+then run the D L P check.
+
+80
+00:04:46.390 --> 00:04:47.702
+Three rows fail.
+
+81
+00:04:47.702 --> 00:04:51.603
+The retired ring policy, version
+1 of the external email policy,
+
+82
+00:04:51.603 --> 00:04:55.653
+is back in test with notifications,
+though the plan has it retired.
+
+83
+00:04:55.653 --> 00:05:00.357
+And old partner dot example is still
+an exception in the production rule,
+
+84
+00:05:00.357 --> 00:05:03.257
+but its register entry
+expired on October 31,
+
+85
+00:05:03.257 --> 00:05:06.628
+so both its own row and the
+expired-register row fail.
+
+86
+00:05:06.628 --> 00:05:10.890
+The Copilot policy passes: it's
+in simulation, as planned.
+
+87
+00:05:10.890 --> 00:05:15.703
+The other two exceptions are in the register,
+each with an approver and an expiry.
+
+88
+00:05:19.500 --> 00:05:23.700
+Step 2 reads the exceptions the export
+holds, as the check wrote them.
+
+89
+00:05:23.700 --> 00:05:27.575
+Three exceptions, all on the
+production policy, version 2.
+
+90
+00:05:27.575 --> 00:05:30.513
+Two recipient domains,
+partner dot example and
+
+91
+00:05:30.513 --> 00:05:33.300
+old partner dot example,
+and one sender group.
+
+92
+00:05:33.300 --> 00:05:37.400
+Each row names the register entry it
+was matched to, and that entry's expiry.
+
+93
+00:05:37.400 --> 00:05:40.930
+Partner dot example's
+entry runs to June 2027,
+
+94
+00:05:40.930 --> 00:05:44.650
+and the sender group's to
+March 2027, so both pass.
+
+95
+00:05:44.650 --> 00:05:50.500
+Old partner dot example's entry expired
+at the end of October 2026, so it fails.
+
+96
+00:05:50.500 --> 00:05:53.920
+The exception is still in
+the rule; its approval isn't.
+
+97
+00:05:57.720 --> 00:06:00.158
+Step 3 runs the auto-labeling check.
+
+98
+00:06:00.158 --> 00:06:03.132
+Batch 1 is enabled, as
+its enforce stage says.
+
+99
+00:06:03.132 --> 00:06:06.808
+Batch 2 is enabled too, but the
+plan still has it in simulation:
+
+100
+00:06:06.808 --> 00:06:10.483
+it's labeling content without
+the approval the plan records.
+
+101
+00:06:10.483 --> 00:06:14.845
+The drift run in Chapter 8 shows it
+moved this month, with no change ticket.
+
+102
+00:06:14.845 --> 00:06:17.602
+No exported policy is
+missing from the plan,
+
+103
+00:06:17.602 --> 00:06:22.733
+and the custom sensitive information type,
+Contoso Case Number, is in the catalog.
+
+104
+00:06:22.733 --> 00:06:26.833
+Step 4 runs the chapter's tests:
+three passed, none failed.
+
+105
+00:06:26.833 --> 00:06:30.320
+Nothing to clean up; the
+results stay in the run folder.
+
+106
+00:06:34.120 --> 00:06:36.686
+Lab 2 uses a test
+tenant, never production,
+
+107
+00:06:36.686 --> 00:06:41.892
+with one D L P policy created in test without
+notifications, as the book Information
+
+108
+00:06:41.892 --> 00:06:46.420
+Protection shows, and the same policy
+in the plan at the simulation stage.
+
+109
+00:06:46.420 --> 00:06:49.582
+Export and check, and
+the policy's row passes.
+
+110
+00:06:49.582 --> 00:06:52.016
+Now change its stage in
+the plan to enforce,
+
+111
+00:06:52.016 --> 00:06:55.007
+without touching the tenant,
+and run the check again.
+
+112
+00:06:55.007 --> 00:06:57.308
+It fails, with enforcement is off.
+
+113
+00:06:57.308 --> 00:07:00.458
+That's how a ring move shows
+up before the change is made.
+
+114
+00:07:00.458 --> 00:07:05.221
+Back it out: put the plan's stage back to
+simulation and remove the output folder.
+
+115
+00:07:05.221 --> 00:07:07.220
+Nothing changed in the tenant.
+
+116
+00:07:11.020 --> 00:07:14.408
+Here's what these checks support,
+from NIST's control catalog.
+
+117
+00:07:14.408 --> 00:07:17.158
+For D L P: information flow enforcement,
+
+118
+00:07:17.158 --> 00:07:20.920
+media use, system monitoring,
+and incident handling.
+
+119
+00:07:20.920 --> 00:07:25.920
+For auto-labeling: security and privacy
+attributes, and information location.
+
+120
+00:07:25.920 --> 00:07:28.326
+The chapter's row names one of FedRAMP's
+
+121
+00:07:28.326 --> 00:07:31.032
+key security indicators,
+shown on the slide.
+
+122
+00:07:31.032 --> 00:07:34.564
+The information system security
+officer keeps the results,
+
+123
+00:07:34.564 --> 00:07:37.883
+the exceptions table, and the
+exception register itself.
+
+124
+00:07:37.883 --> 00:07:39.926
+The checks support these controls;
+
+125
+00:07:39.926 --> 00:07:43.840
+the agency's assessor decides
+whether a control is satisfied.
+
+126
+00:07:47.640 --> 00:07:48.890
+What can go wrong?
+
+127
+00:07:48.890 --> 00:07:51.390
+An auto-labeling policy turns itself on.
+
+128
+00:07:51.390 --> 00:07:54.071
+Leave the portal's
+seven-day option unselected;
+
+129
+00:07:54.071 --> 00:07:57.990
+the auto-labeling rows and the drift
+run catch it if it happens anyway.
+
+130
+00:07:57.990 --> 00:08:02.353
+An exception outlives its agreement:
+the exception rows check each expiry,
+
+131
+00:08:02.353 --> 00:08:05.590
+and the expired-register row
+covers the whole register.
+
+132
+00:08:05.590 --> 00:08:09.228
+And a Copilot policy rolled
+back for a test and left there.
+
+133
+00:08:09.228 --> 00:08:12.398
+It's a planned stage like any
+other, so the check sees it,
+
+134
+00:08:12.398 --> 00:08:15.300
+and the drift run raises
+it to its own signal.
+
+135
+00:08:19.100 --> 00:08:20.675
+Here's what done looks like.
+
+136
+00:08:20.675 --> 00:08:25.037
+Every D L P and auto-labeling policy
+is in the plan, with its stage.
+
+137
+00:08:25.037 --> 00:08:29.062
+Every exception is in the register,
+with an approver and an expiry.
+
+138
+00:08:29.062 --> 00:08:31.303
+And each stage move is made under a change
+
+139
+00:08:31.303 --> 00:08:33.874
+record that updates the
+plan in the same change.
+
+140
+00:08:33.874 --> 00:08:37.663
+Next, Chapter 7: audit
+and the synthetic events.
+
+141
+00:08:37.663 --> 00:08:38.940
+Thanks for watching.

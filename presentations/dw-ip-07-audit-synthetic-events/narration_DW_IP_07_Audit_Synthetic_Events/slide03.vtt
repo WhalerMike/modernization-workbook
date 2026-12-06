@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.750
+Here's what the guide gives you.
+
+2
+00:00:01.750 --> 00:00:05.050
+Read the audit status in
+Exchange Online PowerShell.
+
+3
+00:00:05.050 --> 00:00:08.464
+Learn says that in Security
+and Compliance PowerShell the
+
+4
+00:00:08.464 --> 00:00:11.600
+same property always reads
+false, so the shell matters.
+
+5
+00:00:11.600 --> 00:00:13.975
+List the audit retention policies.
+
+6
+00:00:13.975 --> 00:00:17.768
+And search the test user's label
+events from the last four hours;
+
+7
+00:00:17.768 --> 00:00:20.613
+the A I step searches
+Copilot interactions too.
+
+8
+00:00:20.613 --> 00:00:25.166
+The Information Protection book supplies
+the test itself: as the test user,
+
+9
+00:00:25.166 --> 00:00:29.425
+in Office for the web, apply a label to
+a test document, and then remove it.

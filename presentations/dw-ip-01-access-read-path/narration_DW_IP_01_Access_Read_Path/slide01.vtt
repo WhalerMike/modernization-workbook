@@ -1,0 +1,56 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.287
+This is Chapter 1:
+access, and the read path.
+
+4
+00:00:09.287 --> 00:00:12.524
+Every check in this workbook reads
+through the same three shells.
+
+5
+00:00:12.524 --> 00:00:16.061
+So first we prove they read the
+right tenant, and that the people
+
+6
+00:00:16.061 --> 00:00:19.800
+who can see what Purview holds are
+the ones the role register names.
+
+7
+00:00:19.800 --> 00:00:23.067
+We'll start from the guide's
+commands and Microsoft Learn,
+
+8
+00:00:23.067 --> 00:00:26.960
+read how the kit declares every
+read, checks the settings and checks
+
+9
+00:00:26.960 --> 00:00:30.575
+the role groups, then walk two
+labs, the evidence and the dangers.
+
+10
+00:00:30.575 --> 00:00:33.108
+The chapter has been
+reviewed and approved,
+
+11
+00:00:33.108 --> 00:00:36.290
+and the code is illustrative,
+tested against fixtures.

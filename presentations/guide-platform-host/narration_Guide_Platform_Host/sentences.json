@@ -1,0 +1,498 @@
+{
+ "1": [
+  [
+   0.1,
+   0.912,
+   "Welcome."
+  ],
+  [
+   0.963,
+   6.112,
+   "This is the narrated briefing for a companion guide in the Federal Modernization Workbook: The Platform Host."
+  ],
+  [
+   7.075,
+   3.575,
+   "One thing first: the guide has been reviewed and approved."
+  ],
+  [
+   10.65,
+   8.838,
+   "The platform host is the program's one governed server: Gitea behind I I S on Windows Server 2025, holding the authoritative repository."
+  ],
+  [
+   19.488,
+   11.575,
+   "The guide is the PowerShell-first runbook that The Transformation Arc calls for: one step per build milestone, the backup and restore, and a read-only check that keeps proving the host talks only to what it should."
+  ],
+  [
+   31.062,
+   10.912,
+   "Its facts come from Microsoft Learn and Gitea's own documentation, read in late November 2026, and the steps a disposable lab could prove were run on Windows Server 2025."
+  ],
+  [
+   41.975,
+   4.062,
+   "We'll go in four parts: why, what, who, and how."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   1.613,
+   "Why a guide for one server?"
+  ],
+  [
+   1.663,
+   11.363,
+   "Because of how repository servers usually go: built once by hand, then left, the configuration known only to whoever built it, and the interfaces found by an assessor rather than listed by the owner."
+  ],
+  [
+   13.025,
+   8.162,
+   "The Transformation Arc says the program keeps its source of truth on one governed server, and that its build belongs in a PowerShell-first runbook."
+  ],
+  [
+   21.188,
+   9.588,
+   "Cloud Boundary and Landing Zone, in its Appendix B, lists every conversation the host may have, and says the list is closed: anything off it is a finding."
+  ],
+  [
+   30.775,
+   1.85,
+   "This guide puts those together."
+  ],
+  [
+   32.625,
+   5.7,
+   "Manifest first, then the milestones, then a daily check against the list, recorded as evidence."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   1.837,
+   "Here is the host at a glance."
+  ],
+  [
+   1.887,
+   4.35,
+   "One Windows Server 2025 machine, domain-joined in its own O U."
+  ],
+  [
+   6.237,
+   9.575,
+   "I I S answers on four four three, with one rewrite rule to Gitea on loopback, port three thousand; Gitea runs its own S S H server on two two two two."
+  ],
+  [
+   15.812,
+   3.062,
+   "The service runs as a group managed service account."
+  ],
+  [
+   18.875,
+   5.463,
+   "The database is PostgreSQL in full production, or SQLite on a single host."
+  ],
+  [
+   24.337,
+   6.338,
+   "People sign in through Active Directory over L D A P S, or Entra I D over OpenID Connect."
+  ],
+  [
+   30.675,
+   4.875,
+   "Azure Arc and its monitoring run in commercial Azure, as a documented exception."
+  ],
+  [
+   35.55,
+   6.062,
+   "And recovery is a cold standby: a twenty-four-hour recovery point and a four-hour recovery time."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   2.3,
+   "Where does it sit in G C C Moderate?"
+  ],
+  [
+   2.35,
+   7.125,
+   "The host is on premises, inside the agency's own boundary, so it isn't a cloud service with a G C C listing."
+  ],
+  [
+   9.475,
+   2.4,
+   "Two planes reach Microsoft's clouds."
+  ],
+  [
+   11.875,
+   7.287,
+   "Entra sign-in uses the tenant the G C C Moderate subscription pairs with, which Microsoft Learn says runs in Azure public."
+  ],
+  [
+   19.163,
+   7.688,
+   "Azure Arc, Azure Monitor and Blob storage run in commercial Azure, recorded as a documented exception with a risk acceptance."
+  ],
+  [
+   26.85,
+   1.375,
+   "What did the lab prove?"
+  ],
+  [
+   28.225,
+   13.188,
+   "It builds the single-host profile from the pinned manifest on a fresh Windows Server 2025 runner, runs the check in both PowerShell editions, pushes through I I S, and opens a second listener on purpose to show the check finding it."
+  ],
+  [
+   41.413,
+   5.45,
+   "With no domain and no tenant, the sign-in, Arc and managed service account steps aren't run."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   1.887,
+   "Two lists come before any build."
+  ],
+  [
+   1.938,
+   8.175,
+   "The access request collects everything the build needs from other teams, eleven items from five teams, so it goes in once, with the change record."
+  ],
+  [
+   10.113,
+   5.725,
+   "And the release manifest pins every binary to a U R L and a SHA two fifty-six."
+  ],
+  [
+   15.838,
+   5.975,
+   "Gitea publishes a hash file with each release, and Git for Windows publishes its hashes in the release notes."
+  ],
+  [
+   21.812,
+   10.162,
+   "Microsoft publishes none for U R L Rewrite and A R R, so the manifest records the hash of a download whose Authenticode signature was valid, and the build checks the signer too."
+  ],
+  [
+   31.975,
+   6.8,
+   "The manifest is the upgrade's change record: a new version means a new manifest, reviewed like any other change."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   1.062,
+   "Who does what?"
+  ],
+  [
+   1.113,
+   4.088,
+   "The owners are the ones Orientation and Program sets for the milestones."
+  ],
+  [
+   5.2,
+   9.562,
+   "The infrastructure lead is accountable for the access request, the manifest, the server, I I S and Gitea, Azure Arc, and the backup and restore test."
+  ],
+  [
+   14.762,
+   5.312,
+   "The identity lead supplies the managed service account and owns directory and Entra sign-in."
+  ],
+  [
+   20.075,
+   5.013,
+   "The program steward owns the organization, the mirror, the hooks and the webhooks."
+  ],
+  [
+   25.087,
+   4.037,
+   "The proxy and firewall team is consulted on every egress path."
+  ],
+  [
+   29.125,
+   6.987,
+   "And for the daily interface check, the infrastructure lead runs it, but the security officer is accountable for its evidence."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   2.1,
+   "Now the steps, one per milestone."
+  ],
+  [
+   2.15,
+   2.525,
+   "Step 1 provisions and hardens the server."
+  ],
+  [
+   4.675,
+   4.075,
+   "It joins the domain in its own O U and takes the agency's baseline."
+  ],
+  [
+   8.75,
+   6.737,
+   "The pipeline creates the group managed service account; the host only installs and tests it, and the test prints true."
+  ],
+  [
+   15.488,
+   8.05,
+   "The folders turn inheritance off, give administrators and system full control and the service account modify, and give no broad group write."
+  ],
+  [
+   23.538,
+   10.113,
+   "T L S one point zero and one point one are already off in Windows Server 2025; the guide sets them off explicitly, so the check and an assessor can see it."
+  ],
+  [
+   33.65,
+   6.812,
+   "The firewall publishes four four three and two two two two, and remote management only to the admin subnet."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   2.025,
+   "Step 2 builds the service."
+  ],
+  [
+   2.075,
+   7.075,
+   "I I S goes on with the WebSocket protocol, which Gitea's documentation says A R R needs to proxy its live updates."
+  ],
+  [
+   9.15,
+   3.4,
+   "Then U R L Rewrite and A R R, from the manifest."
+  ],
+  [
+   12.55,
+   8.2,
+   "Gitea's settings bind it to loopback, require sign-in, turn off browser-edited hooks, and turn off Actions, which Gitea turns on by default."
+  ],
+  [
+   20.75,
+   4.638,
+   "The service is registered with s c dot exe under the managed service account."
+  ],
+  [
+   25.387,
+   4.638,
+   "On the front door, the default site is stopped, so nothing answers on port eighty."
+  ],
+  [
+   30.025,
+   7.112,
+   "One rewrite rule sends everything to loopback, and A R R's host rewrite is off, or redirects send browsers to loopback."
+  ],
+  [
+   37.138,
+   5.8,
+   "One surprise from the lab: a refused unsigned push reaches the client as an internal server error."
+  ],
+  [
+   42.938,
+   1.725,
+   "Gitea's own log says why."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   4.487,
+   "Steps 3 and 4 are the two sign-in sources, and the lab can run neither."
+  ],
+  [
+   4.537,
+   5.188,
+   "Step 3 registers Active Directory over L D A P S with Gitea's command line."
+  ],
+  [
+   9.725,
+   4.325,
+   "Its bind account is read-only and stays under the managed service account standard."
+  ],
+  [
+   14.05,
+   5.763,
+   "Because the bind password appears in process arguments, the command runs once, from the signed runbook."
+  ],
+  [
+   19.812,
+   9.4,
+   "Step 4 registers an Entra application, single-tenant, sending only the groups assigned to the application, which Microsoft recommends for large organizations."
+  ],
+  [
+   29.212,
+   6.375,
+   "Assignment is required, so only those groups can sign in, and the secret goes straight to the secret store."
+  ],
+  [
+   35.587,
+   7.987,
+   "A Conditional Access policy, Microsoft Learn's require M F A policy narrowed to this application, adds the second factor."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   1.525,
+   "Steps 5 to 7."
+  ],
+  [
+   1.575,
+   5.875,
+   "Step 5 creates the organization, three teams, and a pull mirror of the upstream repository."
+  ],
+  [
+   7.45,
+   8.012,
+   "The mirror is a quarantine copy: its syncs skip the receive hooks, so canon moves only by a reviewed push or pull request."
+  ],
+  [
+   15.463,
+   6.3,
+   "Step 6 protects main: no direct push, signed commits, one approval, and the code owners' approval."
+  ],
+  [
+   21.762,
+   5.812,
+   "One caution from Gitea's documentation: code owner lines are regular expressions, not globs."
+  ],
+  [
+   27.575,
+   7.612,
+   "Webhooks go only to listed receivers, each with a secret, and a receiver checks the signature before it acts; the kit has that check."
+  ],
+  [
+   35.188,
+   6.062,
+   "Step 7 onboards the host to Azure Arc in commercial Azure, with the tags from Devices and Endpoints."
+  ],
+  [
+   41.25,
+   2.25,
+   "That milestone may finish in Phase 1."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   1.325,
+   "Recovery next."
+  ],
+  [
+   1.375,
+   7.6,
+   "Every night a task under the managed service account stops Gitea, runs Gitea's dump command, starts it again, and ships the archive."
+  ],
+  [
+   8.975,
+   8.1,
+   "Gitea's documentation says to stop the service for the backup, and it has no restore command, so the guide gives the restore steps by hand."
+  ],
+  [
+   17.075,
+   8.6,
+   "A restore that hasn't been tried isn't a recovery time: restore to the standby at least once a year and after each upgrade, and time it against four hours."
+  ],
+  [
+   25.675,
+   6.175,
+   "A hot standby needs a recorded decision first, because two writers would split the authoritative record."
+  ],
+  [
+   31.85,
+   1.962,
+   "And builds never run on the host."
+  ],
+  [
+   33.812,
+   8.85,
+   "Where a repository needs pipelines, Gitea's runner gets its own server and its own service account, and its registration token is reset once it's registered."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   1.55,
+   "Step 8 is the check."
+  ],
+  [
+   1.6,
+   8.912,
+   "It's the conformance adapter Appendix B describes, built in part: it reads the host, never changes it, and reports anything off the list as a finding."
+  ],
+  [
+   10.512,
+   14.988,
+   "Twelve checks: the listeners, the firewall, T L S, the reverse proxy, the log, Gitea's settings, the service's account, the folder permissions, the pinned binary, Gitea's A P I, the newest backup, and the Arc agent."
+  ],
+  [
+   25.5,
+   1.525,
+   "Two snapshots feed it."
+  ],
+  [
+   27.025,
+   8.6,
+   "The Windows one runs in PowerShell five point one, as an administrator, because I I S keeps its configuration where only administrators can read it."
+  ],
+  [
+   35.625,
+   4.338,
+   "The Gitea one runs in PowerShell seven point six with a read-only token."
+  ],
+  [
+   39.962,
+   4.463,
+   "The check itself reads only the snapshots, and exits with one on any finding."
+  ],
+  [
+   44.425,
+   4.8,
+   "In the lab, starting the default web site on port eighty made the first check fail."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   1.775,
+   "Last, the evidence."
+  ],
+  [
+   1.825,
+   12.262,
+   "The check runs daily under the managed service account, and each run is recorded with its controls and K S I's, every file's hash, and the hash of the record before it, so a changed or missing run breaks the chain."
+  ],
+  [
+   14.088,
+   8.512,
+   "Those records support configuration, access, contingency and monitoring controls; the assessor decides whether a control is satisfied."
+  ],
+  [
+   22.6,
+   9.188,
+   "The biggest dangers: Gitea bound to every address, the mirror taken as canon, a backup taken while Gitea runs, an unpinned binary, and a second writer."
+  ],
+  [
+   31.788,
+   12.213,
+   "And some things the lab couldn't verify: the managed service account as the service and task account, the sign-in and Arc steps, PostgreSQL, the check's read access without administrator rights, and the restore time."
+  ],
+  [
+   44.0,
+   1.962,
+   "The learning path takes it from here."
+  ]
+ ]
+}

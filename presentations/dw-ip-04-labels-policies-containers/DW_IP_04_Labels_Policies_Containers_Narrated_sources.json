@@ -1,0 +1,22 @@
+[
+ {
+  "slide": 4,
+  "title": "What the guide leaves to you",
+  "links": [
+   {
+    "text": "Learn about sensitivity labels",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-sensitivity-labels"
+   }
+  ]
+ },
+ {
+  "slide": 12,
+  "title": "Federal requirements and the evidence",
+  "links": [
+   {
+    "text": "NIST SP 800-53 Rev. 5",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#sp-800-53"
+   }
+  ]
+ }
+]

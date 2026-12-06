@@ -1,0 +1,39 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.675
+Here's what done looks like.
+
+2
+00:00:01.675 --> 00:00:05.325
+Settings for each environment, with
+the cloud and the tenant filled in.
+
+3
+00:00:05.325 --> 00:00:07.778
+The read roles in the
+calls file assigned through
+
+4
+00:00:07.778 --> 00:00:10.650
+Privileged Identity Management
+to the operator account.
+
+5
+00:00:10.650 --> 00:00:13.688
+The role register filled from
+the insider risk charter.
+
+6
+00:00:13.688 --> 00:00:16.976
+And the access check passing
+on the test tenant's export.
+
+7
+00:00:16.976 --> 00:00:22.100
+Next, Chapter 2 is the baseline export:
+the one place the kit touches Purview.
+
+8
+00:00:22.100 --> 00:00:23.380
+Thanks for watching.

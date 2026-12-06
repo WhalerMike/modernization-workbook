@@ -1,0 +1,42 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.350
+What can go wrong?
+
+2
+00:00:01.350 --> 00:00:04.262
+The super user feature
+left on after a recovery.
+
+3
+00:00:04.262 --> 00:00:06.240
+The two super user rows catch it,
+
+4
+00:00:06.240 --> 00:00:09.663
+and the drift run in Chapter
+8 raises it to priority one.
+
+5
+00:00:09.663 --> 00:00:11.972
+A rule left in audit after its ring:
+
+6
+00:00:11.972 --> 00:00:15.437
+the mail flow rule rows,
+checked by stage, catch that.
+
+7
+00:00:15.437 --> 00:00:18.888
+And treating the service row's
+information result as a pass.
+
+8
+00:00:18.888 --> 00:00:19.899
+It isn't one.
+
+9
+00:00:19.899 --> 00:00:24.190
+It means the Rights Management read was
+off, so run the guide's gate by hand.

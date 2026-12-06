@@ -1,0 +1,60 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.013
+Here are the twelve gates,
+one per chapter of the book.
+
+2
+00:00:03.013 --> 00:00:06.653
+The first six build the classes,
+the labels, their publication,
+
+3
+00:00:06.653 --> 00:00:10.562
+the container labels, Rights
+Management and message encryption.
+
+4
+00:00:10.562 --> 00:00:15.643
+The last six make the protection
+work in SharePoint and OneDrive,
+
+5
+00:00:15.643 --> 00:00:19.312
+then D L P, auto-labeling,
+audit, A I, and operations.
+
+6
+00:00:19.312 --> 00:00:22.674
+The numbering follows the book,
+but three steps come early.
+
+7
+00:00:22.674 --> 00:00:24.878
+Confirm that auditing is on in week one,
+
+8
+00:00:24.878 --> 00:00:27.700
+because every later check
+searches the audit log.
+
+9
+00:00:27.700 --> 00:00:32.041
+Rehearse Rights Management recovery
+before an encrypting label goes past
+
+10
+00:00:32.041 --> 00:00:35.900
+the pilot ring, so nothing is encrypted
+that the agency can't recover.
+
+11
+00:00:35.900 --> 00:00:40.020
+And turn on SharePoint's label
+integration before auto-labeling scans,
+
+12
+00:00:40.020 --> 00:00:43.512
+because the services can't read
+encrypted files until it's on.

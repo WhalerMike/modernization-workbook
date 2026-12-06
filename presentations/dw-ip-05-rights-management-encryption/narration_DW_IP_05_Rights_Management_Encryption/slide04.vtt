@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.800
+What does the guide leave to you?
+
+2
+00:00:01.800 --> 00:00:04.487
+First, the super user state in one read.
+
+3
+00:00:04.487 --> 00:00:09.134
+Microsoft Learn's configuration cmdlet
+for the Rights Management service returns
+
+4
+00:00:09.134 --> 00:00:11.789
+whether super users are
+enabled, and who they are,
+
+5
+00:00:11.789 --> 00:00:15.374
+with the rest of the configuration,
+so the export already holds it.
+
+6
+00:00:15.374 --> 00:00:17.925
+Second, what each mail
+flow rule should be.
+
+7
+00:00:17.925 --> 00:00:21.426
+The plan gives each rule a stage,
+audit, enforce or retired,
+
+8
+00:00:21.426 --> 00:00:26.120
+and the template it applies, as the book
+Information Protection stages them:
+
+9
+00:00:26.120 --> 00:00:29.025
+a rule starts in audit
+mode and moves to enforce.
+
+10
+00:00:29.025 --> 00:00:31.938
+Third, the I R M test stays manual.
+
+11
+00:00:31.938 --> 00:00:34.655
+It sends a test message
+between two mailboxes,
+
+12
+00:00:34.655 --> 00:00:38.590
+so it isn't a read of configuration,
+and the kit leaves it to the guide.

@@ -1,0 +1,786 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:08.875
+This is Chapter 2: the baseline export.
+
+4
+00:00:08.875 --> 00:00:11.700
+Every later check reads
+a file, not the tenant.
+
+5
+00:00:11.700 --> 00:00:14.954
+The export is the one place
+the kit touches Purview,
+
+6
+00:00:14.954 --> 00:00:18.750
+so it reads only, reads the right
+tenant, and says what it read.
+
+7
+00:00:18.750 --> 00:00:23.160
+We'll start from the configuration
+baseline commands in the book Information
+
+8
+00:00:23.160 --> 00:00:25.399
+Protection and Microsoft Learn's pages,
+
+9
+00:00:25.399 --> 00:00:29.674
+read how the kit turns them into one
+export with a tenant check and a manifest,
+
+10
+00:00:29.674 --> 00:00:32.863
+then walk two labs, the facts,
+the evidence and the dangers.
+
+11
+00:00:32.863 --> 00:00:35.395
+The chapter has been
+reviewed and approved,
+
+12
+00:00:35.395 --> 00:00:38.870
+and the code is illustrative,
+tested against fixtures.
+
+13
+00:00:42.670 --> 00:00:43.908
+Why one export?
+
+14
+00:00:43.908 --> 00:00:47.033
+Because every later check
+reads a file, not the tenant.
+
+15
+00:00:47.033 --> 00:00:51.978
+That makes the export the one place the
+kit touches Purview, so it has three jobs:
+
+16
+00:00:51.978 --> 00:00:55.858
+it reads only, it reads the right
+tenant, and it says what it read.
+
+17
+00:00:55.858 --> 00:00:59.370
+By the end of this chapter you can
+say which files a snapshot holds,
+
+18
+00:00:59.370 --> 00:01:03.079
+which shell each came from, which
+optional reads were skipped and why,
+
+19
+00:01:03.079 --> 00:01:06.332
+and that the snapshot came from
+the tenant the settings name.
+
+20
+00:01:06.332 --> 00:01:10.570
+It's for the developer who owns the
+export and the operator who schedules it.
+
+21
+00:01:14.370 --> 00:01:17.883
+Start from what the book Information
+Protection already gives you.
+
+22
+00:01:17.883 --> 00:01:23.020
+Its configuration baseline is three blocks
+of commands that write nine JSON files.
+
+23
+00:01:23.020 --> 00:01:28.276
+The first connects to Security and
+Compliance PowerShell and exports labels,
+
+24
+00:01:28.276 --> 00:01:33.370
+label policies, auto-labeling policies
+and rules, and D L P policies and rules.
+
+25
+00:01:33.370 --> 00:01:36.616
+The second connects to
+Exchange Online PowerShell
+
+26
+00:01:36.616 --> 00:01:39.333
+for the I R M configuration
+and audit status.
+
+27
+00:01:39.333 --> 00:01:41.399
+The third connects to the A I P Service
+
+28
+00:01:41.399 --> 00:01:44.132
+module for the Rights
+Management configuration.
+
+29
+00:01:44.132 --> 00:01:46.720
+Microsoft Learn explains two choices.
+
+30
+00:01:46.720 --> 00:01:50.493
+Audit status is read in Exchange
+Online, because in Security and
+
+31
+00:01:50.493 --> 00:01:54.408
+Compliance PowerShell the ingestion
+setting always reads false.
+
+32
+00:01:54.408 --> 00:01:58.817
+And Learn says you must use PowerShell to
+see the full protection configuration,
+
+33
+00:01:58.817 --> 00:02:01.683
+which is the only way to
+see the super user state.
+
+34
+00:02:05.480 --> 00:02:07.455
+What do the three blocks leave to you?
+
+35
+00:02:07.455 --> 00:02:09.113
+First, which tenant answered:
+
+36
+00:02:09.113 --> 00:02:12.530
+the blocks connect and read,
+and nothing checks the tenant.
+
+37
+00:02:12.530 --> 00:02:15.943
+Second, the reads the checks
+need beyond the nine files.
+
+38
+00:02:15.943 --> 00:02:19.789
+There are seven more: the
+sensitive information type catalog,
+
+39
+00:02:19.789 --> 00:02:24.164
+the policy configuration for
+co-authoring, audit retention policies,
+
+40
+00:02:24.164 --> 00:02:26.351
+role group members, mail flow rules,
+
+41
+00:02:26.351 --> 00:02:31.405
+the message encryption configuration and,
+optionally, content explorer counts.
+
+42
+00:02:31.405 --> 00:02:33.530
+Third, one shell at a time.
+
+43
+00:02:33.530 --> 00:02:36.186
+The book's blocks
+disconnect between shells,
+
+44
+00:02:36.186 --> 00:02:38.842
+and the export does the
+same, in the same order.
+
+45
+00:02:38.842 --> 00:02:41.989
+And fourth, a record of the
+export: which reads ran,
+
+46
+00:02:41.989 --> 00:02:46.380
+how many items each returned, and
+which optional reads were off.
+
+47
+00:02:50.180 --> 00:02:52.736
+The export calls cmdlets through a runner,
+
+48
+00:02:52.736 --> 00:02:55.292
+so the same code reads
+a tenant or a fixture.
+
+49
+00:02:55.292 --> 00:02:59.883
+The live runner connects to each shell,
+delegated with the settings' admin account,
+
+50
+00:02:59.883 --> 00:03:03.569
+or app-only with a certificate for
+the two Exchange module shells,
+
+51
+00:03:03.569 --> 00:03:05.480
+as Learn's app-only page describes.
+
+52
+00:03:05.480 --> 00:03:09.991
+After each Exchange module connection
+it reads the connection information,
+
+53
+00:03:09.991 --> 00:03:14.080
+and if the tenant I D isn't the settings'
+tenant, it stops: nothing was read.
+
+54
+00:03:14.080 --> 00:03:17.844
+The Rights Management read runs
+delegated only, because Learn's
+
+55
+00:03:17.844 --> 00:03:21.892
+Connect A I P Service page doesn't
+settle certificate sign-in clearly.
+
+56
+00:03:21.892 --> 00:03:26.359
+The fixture runner reads a file per
+cmdlet instead, and logs each connect,
+
+57
+00:03:26.359 --> 00:03:30.604
+read and disconnect, so a test can
+show the shells run one at a time.
+
+58
+00:03:34.400 --> 00:03:39.541
+The export itself runs every read in the
+calls file for one shell, disconnects,
+
+59
+00:03:39.541 --> 00:03:42.594
+and moves to the next:
+Security and Compliance,
+
+60
+00:03:42.594 --> 00:03:45.888
+then Exchange Online, then
+the A I P Service module.
+
+61
+00:03:45.888 --> 00:03:47.262
+Two reads expand.
+
+62
+00:03:47.262 --> 00:03:51.188
+Role group members run once for each
+role group the role register names.
+
+63
+00:03:51.188 --> 00:03:56.002
+And content explorer counts run once for
+each sensitive information type the class
+
+64
+00:03:56.002 --> 00:03:59.442
+register names that's in the
+catalog the export has just read,
+
+65
+00:03:59.442 --> 00:04:02.400
+in each workload: Exchange,
+OneDrive and SharePoint.
+
+66
+00:04:02.400 --> 00:04:05.438
+The kit keeps the total
+count Learn's page describes.
+
+67
+00:04:05.438 --> 00:04:09.162
+A type the tenant doesn't have
+isn't sent; Chapter 3 reports it.
+
+68
+00:04:09.162 --> 00:04:14.823
+The snapshot folder gets one JSON file
+per read, and a manifest with the tenant,
+
+69
+00:04:14.823 --> 00:04:19.340
+cloud, mode, each read's status
+and count, and every file's hash.
+
+70
+00:04:23.140 --> 00:04:25.990
+The chapter's tests pin
+the export's behavior.
+
+71
+00:04:25.990 --> 00:04:28.865
+It connects one shell at a
+time and disconnects each.
+
+72
+00:04:28.865 --> 00:04:32.265
+It writes every declared file,
+and the tenant in the manifest.
+
+73
+00:04:32.265 --> 00:04:35.727
+It reads the same items as the
+committed November snapshot.
+
+74
+00:04:35.727 --> 00:04:38.065
+It counts only types the tenant has.
+
+75
+00:04:38.065 --> 00:04:42.003
+And it skips an optional read the
+settings turn off, and says so.
+
+76
+00:04:42.003 --> 00:04:43.077
+One caution.
+
+77
+00:04:43.077 --> 00:04:45.214
+Lab 1 reads a fictional fixture tenant,
+
+78
+00:04:45.214 --> 00:04:49.487
+and the fixtures' property names follow
+the cmdlets' parameter names on Learn,
+
+79
+00:04:49.487 --> 00:04:52.691
+because Learn doesn't list the
+cmdlets' output properties.
+
+80
+00:04:52.691 --> 00:04:55.953
+Lab 2 is where a real export
+shows the real names.
+
+81
+00:04:55.953 --> 00:04:59.000
+The kit hasn't been run
+against a production tenant.
+
+82
+00:05:02.800 --> 00:05:03.913
+Who's involved?
+
+83
+00:05:03.913 --> 00:05:08.463
+The developer owns the export, the runners
+and their tests; when a real property
+
+84
+00:05:08.463 --> 00:05:12.638
+name differs from the fixtures', that's
+a change to the kit, made with a test.
+
+85
+00:05:12.638 --> 00:05:17.069
+The operator schedules the export, signs
+in with the read roles through Privileged
+
+86
+00:05:17.069 --> 00:05:21.050
+Identity Management, and keeps the
+modules at the versions Learn requires.
+
+87
+00:05:21.050 --> 00:05:24.701
+The security officer reviews the
+list of reads with the operator,
+
+88
+00:05:24.701 --> 00:05:29.163
+and keeps the dated snapshot and its
+manifest, committed with the change ticket.
+
+89
+00:05:29.163 --> 00:05:32.805
+And everyone treats the snapshot
+with care: it names groups,
+
+90
+00:05:32.805 --> 00:05:37.940
+label rights and super users, so it's kept
+with the system security plan's access.
+
+91
+00:05:41.740 --> 00:05:44.154
+Lab 1 needs PowerShell 7 with Pester,
+
+92
+00:05:44.154 --> 00:05:47.615
+in the kit's folder, with a
+results folder for this run.
+
+93
+00:05:47.615 --> 00:05:52.565
+Step 1 lists every read, its shell, its
+file and its role, without connecting.
+
+94
+00:05:52.565 --> 00:05:58.094
+Sixteen reads, in the order the export runs
+them: eleven in Security and Compliance,
+
+95
+00:05:58.094 --> 00:06:01.915
+four in Exchange Online, and
+one in the A I P Service module.
+
+96
+00:06:01.915 --> 00:06:05.590
+The file column is the book's
+nine file names plus seven more.
+
+97
+00:06:05.590 --> 00:06:09.950
+The roles are where least privilege
+starts; the agency confirms them.
+
+98
+00:06:13.750 --> 00:06:18.513
+Step 2 exports the fixture tenant through
+the same code path a live run uses.
+
+99
+00:06:18.513 --> 00:06:21.635
+One line per read: Security
+and Compliance first,
+
+100
+00:06:21.635 --> 00:06:24.650
+then Exchange Online,
+then Rights Management.
+
+101
+00:06:24.650 --> 00:06:28.489
+Nine labels, four D L P policies,
+and nine content counts,
+
+102
+00:06:28.489 --> 00:06:32.413
+which are three types the
+tenant has, in three workloads.
+
+103
+00:06:32.413 --> 00:06:36.428
+The last line says sixteen files
+were exported, in fixture mode,
+
+104
+00:06:36.428 --> 00:06:40.520
+from the Contoso tenant, and
+names the run's snapshot folder.
+
+105
+00:06:44.320 --> 00:06:47.569
+Step 3 reads the manifest's
+record of the reads:
+
+106
+00:06:47.569 --> 00:06:50.732
+the shell, the cmdlet,
+the status and the count.
+
+107
+00:06:50.732 --> 00:06:52.221
+Every read says read.
+
+108
+00:06:52.221 --> 00:06:55.582
+If the Rights Management read
+were turned off in the settings,
+
+109
+00:06:55.582 --> 00:06:58.614
+its line would say skipped,
+and the file wouldn't be there,
+
+110
+00:06:58.614 --> 00:07:01.382
+so the record says what didn't
+run as well as what did.
+
+111
+00:07:01.382 --> 00:07:05.058
+Step 4 runs the chapter's
+tests: eight pass, none fail.
+
+112
+00:07:05.058 --> 00:07:09.170
+The run's results stay in its own
+folder; there's nothing to clean up.
+
+113
+00:07:12.970 --> 00:07:18.738
+Lab 2 uses a test tenant, never
+production, with PowerShell 7.6 or later,
+
+114
+00:07:18.738 --> 00:07:22.178
+Exchange Online Management 3.10 or later,
+
+115
+00:07:22.178 --> 00:07:26.833
+and A I P Service 3.1 or later,
+the versions Learn requires.
+
+116
+00:07:26.833 --> 00:07:28.818
+Sign in with an account
+that holds the read
+
+117
+00:07:28.818 --> 00:07:31.144
+roles through Privileged
+Identity Management.
+
+118
+00:07:31.144 --> 00:07:33.795
+Step 1 installs the modules
+if they aren't there.
+
+119
+00:07:33.795 --> 00:07:38.420
+Step 2 exports the test tenant; you
+sign in three times, once per shell.
+
+120
+00:07:38.420 --> 00:07:41.060
+If it stops saying it
+connected to another tenant,
+
+121
+00:07:41.060 --> 00:07:44.345
+the account signed in to the wrong
+tenant, and nothing was read.
+
+122
+00:07:44.345 --> 00:07:48.233
+Step 3 compares the real property
+names on a label with the fixtures'.
+
+123
+00:07:48.233 --> 00:07:51.670
+A name that differs is a change
+to the kit, made with a test.
+
+124
+00:07:51.670 --> 00:07:54.320
+Step 4 backs it out:
+keep the snapshot with
+
+125
+00:07:54.320 --> 00:07:57.590
+the system security plan's
+access, or delete it.
+
+126
+00:08:01.390 --> 00:08:05.265
+These are the facts the code depends
+on, all from Microsoft Learn.
+
+127
+00:08:05.265 --> 00:08:08.617
+Get Label runs only in Security
+and Compliance PowerShell,
+
+128
+00:08:08.617 --> 00:08:11.603
+and a switch expands label
+actions into properties.
+
+129
+00:08:11.603 --> 00:08:16.246
+Export Content Explorer Data returns
+a total count and paging fields,
+
+130
+00:08:16.246 --> 00:08:17.927
+one type or label per call.
+
+131
+00:08:17.927 --> 00:08:23.780
+Exchange Online Management 3.10
+and later need PowerShell 7.6,
+
+132
+00:08:23.780 --> 00:08:28.714
+and A I P Service needs 3.1
+for PowerShell 7.4 and later.
+
+133
+00:08:28.714 --> 00:08:32.803
+App-only sign-in takes a certificate
+thumbprint, an app I D and the
+
+134
+00:08:32.803 --> 00:08:37.277
+primary on-microsoft domain, and the
+thumbprint works only on Windows.
+
+135
+00:08:37.277 --> 00:08:41.598
+And Connect A I P Service's syntax
+lists no certificate parameter set,
+
+136
+00:08:41.598 --> 00:08:47.000
+while one of its examples uses a certificate,
+so the kit keeps that read delegated.
+
+137
+00:08:50.800 --> 00:08:54.450
+Here's what the export proves,
+against NIST's control catalog.
+
+138
+00:08:54.450 --> 00:08:58.627
+The dated snapshot folder and its
+manifest, committed with the change ticket,
+
+139
+00:08:58.627 --> 00:09:02.325
+support configuration change
+control and continuous monitoring.
+
+140
+00:09:02.325 --> 00:09:06.113
+The chapter pairs them with one of
+FedRAMP's Key Security Indicators.
+
+141
+00:09:06.113 --> 00:09:11.081
+It also explains an indicator it leaves out:
+the requirements mapping in Governance,
+
+142
+00:09:11.081 --> 00:09:15.411
+Drift and Evidence ties that one to
+the baseline configuration controls,
+
+143
+00:09:15.411 --> 00:09:17.825
+not to these two, so this
+row doesn't name it.
+
+144
+00:09:17.825 --> 00:09:19.992
+The export supports these controls;
+
+145
+00:09:19.992 --> 00:09:23.980
+the agency's assessor decides
+whether a control is satisfied.
+
+146
+00:09:27.780 --> 00:09:29.030
+What can go wrong?
+
+147
+00:09:29.030 --> 00:09:32.993
+Two Exchange module shells open at
+once, with cmdlets of the same name.
+
+148
+00:09:32.993 --> 00:09:36.917
+The guard is one shell at a time,
+disconnected before the next.
+
+149
+00:09:36.917 --> 00:09:38.592
+An export from the wrong tenant:
+
+150
+00:09:38.592 --> 00:09:42.455
+the connection's tenant is checked
+against the settings before any read.
+
+151
+00:09:42.455 --> 00:09:45.635
+A snapshot left in a public
+place: it names groups,
+
+152
+00:09:45.635 --> 00:09:50.405
+rights and super users, so it's kept
+with the system security plan's access.
+
+153
+00:09:50.405 --> 00:09:55.269
+And a property name that differs from the
+fixtures: Lab 2's comparison finds it,
+
+154
+00:09:55.269 --> 00:09:59.300
+and the fix is a kit change with
+a test, never a silent default.
+
+155
+00:10:03.100 --> 00:10:04.675
+Here's what done looks like.
+
+156
+00:10:04.675 --> 00:10:08.850
+The modules at the versions Learn
+requires, on the operator's workstation.
+
+157
+00:10:08.850 --> 00:10:11.800
+The list of reads reviewed
+with the security officer.
+
+158
+00:10:11.800 --> 00:10:14.600
+A test-tenant export with
+the tenant check passing.
+
+159
+00:10:14.600 --> 00:10:17.513
+And the real property names
+compared with the fixtures'.
+
+160
+00:10:17.513 --> 00:10:22.048
+Next, Chapter 3 is the data inventory:
+it checks the class register against
+
+161
+00:10:22.048 --> 00:10:26.287
+the tenant's type catalog, and
+summarizes the counts this export took.
+
+162
+00:10:26.287 --> 00:10:27.550
+Thanks for watching.

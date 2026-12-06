@@ -1,0 +1,48 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.350
+What can go wrong?
+
+2
+00:00:01.350 --> 00:00:04.225
+Deleting a label to clear
+the extra-label failure.
+
+3
+00:00:04.225 --> 00:00:06.767
+Don't: unpublish it,
+or add it to the plan,
+
+4
+00:00:06.767 --> 00:00:09.637
+because content keeps the label's meaning.
+
+5
+00:00:09.637 --> 00:00:13.050
+Changing a container label's group
+settings after it's published.
+
+6
+00:00:13.050 --> 00:00:16.767
+The change isn't applied to groups
+that already carry the label,
+
+7
+00:00:16.767 --> 00:00:21.700
+as the book Security Operations and Telemetry
+explains, so plan a new label instead.
+
+8
+00:00:21.700 --> 00:00:23.787
+And copying the plan from the tenant.
+
+9
+00:00:23.787 --> 00:00:27.125
+Then the check passes by
+definition, and proves nothing.
+
+10
+00:00:27.125 --> 00:00:30.580
+Fill the plan from the design
+table and the decision records.

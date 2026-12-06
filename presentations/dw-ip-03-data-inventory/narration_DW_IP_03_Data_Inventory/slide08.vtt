@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.514
+Lab 1 needs PowerShell 7 with Pester,
+
+2
+00:00:02.514 --> 00:00:05.975
+in the kit's folder, with a
+results folder for this run.
+
+3
+00:00:05.975 --> 00:00:09.262
+Step 1 runs the inventory
+check on the November snapshot.
+
+4
+00:00:09.262 --> 00:00:15.512
+The privacy class passes, with 5,576
+items, most of them in SharePoint.
+
+5
+00:00:15.512 --> 00:00:19.215
+The special tax class fails: it
+names Federal Tax Account Number,
+
+6
+00:00:19.215 --> 00:00:22.499
+a type the tenant doesn't have,
+so the export didn't count it,
+
+7
+00:00:22.499 --> 00:00:26.412
+though its taxpayer identification
+number counts are still there.
+
+8
+00:00:26.412 --> 00:00:29.475
+The case records class fails
+because it has no owner.
+
+9
+00:00:29.475 --> 00:00:34.212
+And the internal class warns: it's found
+by the default label, not by detection.
+
+10
+00:00:34.212 --> 00:00:36.650
+One pass, two fail, one other.

@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.673
+Lab 2 uses a test
+tenant, never production,
+
+2
+00:00:02.673 --> 00:00:05.699
+with some test content that
+holds a built-in type,
+
+3
+00:00:05.699 --> 00:00:08.196
+such as the Social Security number type,
+
+4
+00:00:08.196 --> 00:00:12.963
+using test values your security team
+keeps for D L P tests, never real numbers.
+
+5
+00:00:12.963 --> 00:00:17.237
+The account needs the Content Explorer List
+viewer role as well as the read roles.
+
+6
+00:00:17.237 --> 00:00:21.525
+Your settings file turns the inventory
+read on and names your test register.
+
+7
+00:00:21.525 --> 00:00:23.563
+Step 1 exports with the counts.
+
+8
+00:00:23.563 --> 00:00:25.750
+Step 2 runs the inventory check.
+
+9
+00:00:25.750 --> 00:00:29.962
+Each class's row shows where its
+content is, and a failing row is a
+
+10
+00:00:29.962 --> 00:00:34.175
+register fix for the policy owner:
+an owner, a label or a type name.
+
+11
+00:00:34.175 --> 00:00:35.781
+Nothing changed in the tenant,
+
+12
+00:00:35.781 --> 00:00:38.740
+so backing out is deleting the
+folder if you don't keep it.

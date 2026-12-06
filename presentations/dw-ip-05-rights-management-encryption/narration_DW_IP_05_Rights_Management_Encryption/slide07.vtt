@@ -1,0 +1,52 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.213
+Who's involved?
+
+2
+00:00:01.213 --> 00:00:03.663
+The developer owns the protection checks.
+
+3
+00:00:03.663 --> 00:00:05.819
+The platform owner runs recovery,
+
+4
+00:00:05.819 --> 00:00:09.668
+and recovery's last step turns
+the super user feature off and,
+
+5
+00:00:09.668 --> 00:00:14.288
+because turning it off doesn't empty
+the list, removes the super users too.
+
+6
+00:00:14.288 --> 00:00:18.507
+The information system security officer
+keeps the results, the rule table,
+
+7
+00:00:18.507 --> 00:00:23.000
+and the privileged identity management
+activation history for each recovery.
+
+8
+00:00:23.000 --> 00:00:24.775
+One caution from the chapter.
+
+9
+00:00:24.775 --> 00:00:29.563
+Microsoft Learn's G C C page doesn't yet
+specify whether the super user feature is
+
+10
+00:00:29.563 --> 00:00:32.103
+available, so confirm
+it in the test tenant
+
+11
+00:00:32.103 --> 00:00:34.800
+before the recovery
+procedure depends on it.

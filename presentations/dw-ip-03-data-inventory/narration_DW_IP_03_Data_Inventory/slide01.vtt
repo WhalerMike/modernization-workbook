@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:08.850
+This is Chapter 3: the data inventory.
+
+4
+00:00:08.850 --> 00:00:12.185
+A class nobody owns, or one
+the tenant has no way to find,
+
+5
+00:00:12.185 --> 00:00:14.837
+is a label waiting to
+be applied to nothing.
+
+6
+00:00:14.837 --> 00:00:19.251
+So this chapter checks the class register
+against the tenant's own type catalog,
+
+7
+00:00:19.251 --> 00:00:23.263
+and counts where the content is, so the
+rollout can start where the data is.
+
+8
+00:00:23.263 --> 00:00:28.224
+We'll start from the guide's Validate step,
+read how the kit checks the register and
+
+9
+00:00:28.224 --> 00:00:33.112
+summarizes the counts, then walk two labs,
+the facts, the evidence and the dangers.
+
+10
+00:00:33.112 --> 00:00:35.645
+The chapter has been
+reviewed and approved,
+
+11
+00:00:35.645 --> 00:00:38.830
+and the code is illustrative,
+tested against fixtures.

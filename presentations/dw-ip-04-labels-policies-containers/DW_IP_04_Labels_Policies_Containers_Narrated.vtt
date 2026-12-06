@@ -1,0 +1,694 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.963
+This is Chapter 4: labels,
+policies and containers.
+
+4
+00:00:09.963 --> 00:00:12.963
+A label is a promise about
+who can open the content.
+
+5
+00:00:12.963 --> 00:00:15.261
+When the rights quietly
+grow by one person,
+
+6
+00:00:15.261 --> 00:00:17.888
+the label still says the
+same thing on the screen.
+
+7
+00:00:17.888 --> 00:00:21.385
+The guide's pass is that the
+export matches the design table,
+
+8
+00:00:21.385 --> 00:00:24.812
+and this chapter's code makes
+that comparison line by line.
+
+9
+00:00:24.812 --> 00:00:29.447
+We'll start from the guide's validate
+step, read what the label check writes, and
+
+10
+00:00:29.447 --> 00:00:32.562
+walk two labs: one on fixtures
+that finds four faults,
+
+11
+00:00:32.562 --> 00:00:34.300
+and one against a test tenant.
+
+12
+00:00:34.300 --> 00:00:36.919
+The chapter has been
+reviewed and approved;
+
+13
+00:00:36.919 --> 00:00:40.280
+the code is illustrative,
+tested against fixtures.
+
+14
+00:00:44.080 --> 00:00:46.392
+Why does a label need code behind it?
+
+15
+00:00:46.392 --> 00:00:49.469
+Because a label is a promise
+about who can open the content,
+
+16
+00:00:49.469 --> 00:00:53.117
+and nothing on the screen changes
+when that promise quietly widens.
+
+17
+00:00:53.117 --> 00:00:57.185
+By the end of this chapter you can say,
+label by label and policy by policy,
+
+18
+00:00:57.185 --> 00:00:59.530
+where the tenant differs from the design:
+
+19
+00:00:59.530 --> 00:01:03.805
+the taxonomy and the publishing table
+in the book Information Protection.
+
+20
+00:01:03.805 --> 00:01:06.654
+It's written for the developer
+who owns the label checks,
+
+21
+00:01:06.654 --> 00:01:10.800
+and for the platform owner who keeps
+the plan the export is checked against.
+
+22
+00:01:14.600 --> 00:01:16.125
+Here's the starting point.
+
+23
+00:01:16.125 --> 00:01:20.088
+The guide's gate 2 lists the
+labels by priority and saves them;
+
+24
+00:01:20.088 --> 00:01:25.225
+gate 3 lists each label policy with its
+labels, scope, exclusions and settings.
+
+25
+00:01:25.225 --> 00:01:29.931
+Both passes are a comparison with the
+design: one row per designed label,
+
+26
+00:01:29.931 --> 00:01:33.600
+in order, with no extra label,
+and each policy as designed.
+
+27
+00:01:33.600 --> 00:01:36.888
+Microsoft Learn adds the
+details the code depends on.
+
+28
+00:01:36.888 --> 00:01:39.986
+A label's rights are
+written as identity, colon,
+
+29
+00:01:39.986 --> 00:01:43.249
+rights, for users, mail-enabled
+groups or domains.
+
+30
+00:01:43.249 --> 00:01:46.386
+Default and mandatory
+settings are set per policy,
+
+31
+00:01:46.386 --> 00:01:48.925
+and the default label
+is named by its GUID.
+
+32
+00:01:48.925 --> 00:01:53.231
+And Learn's G C C planning page
+lists manual and mandatory labels,
+
+33
+00:01:53.231 --> 00:01:56.540
+and labels for groups
+and sites, as available.
+
+34
+00:02:00.340 --> 00:02:01.727
+What does that leave to you?
+
+35
+00:02:01.727 --> 00:02:05.742
+First, the design as data: the
+plan holds the design table,
+
+36
+00:02:05.742 --> 00:02:08.215
+its labels and its label policies.
+
+37
+00:02:08.215 --> 00:02:10.165
+Second, rights holders.
+
+38
+00:02:10.165 --> 00:02:14.119
+A label's rights are a list of identity
+and rights pairs, so the check
+
+39
+00:02:14.119 --> 00:02:18.577
+compares the identities, and a person
+added beside the holders group fails.
+
+40
+00:02:18.577 --> 00:02:22.353
+The book Information Protection says
+rights go to groups or the domain,
+
+41
+00:02:22.353 --> 00:02:25.553
+never to individuals, and
+Microsoft Learn notes that Rights
+
+42
+00:02:25.553 --> 00:02:29.265
+Management doesn't support security
+groups that aren't email-enabled.
+
+43
+00:02:29.265 --> 00:02:33.366
+Third, the default label settings
+in a policy carry a label's GUID,
+
+44
+00:02:33.366 --> 00:02:38.080
+not its name, so the check resolves
+names to GUIDs from the same export.
+
+45
+00:02:41.880 --> 00:02:46.430
+The label check reads the plan and the
+snapshot and writes one row per check.
+
+46
+00:02:46.430 --> 00:02:51.001
+One row per planned label: does it
+exist, by name, display name or GUID;
+
+47
+00:02:51.001 --> 00:02:54.109
+is encryption on or off;
+what's the header text;
+
+48
+00:02:54.109 --> 00:02:58.142
+who holds the rights; and any
+other property the plan names.
+
+49
+00:02:58.142 --> 00:03:02.495
+A label the plan doesn't have fails,
+and the message carries the book's rule:
+
+50
+00:03:02.495 --> 00:03:06.993
+unpublish it, or add it to the plan with
+a decision record, but never delete it.
+
+51
+00:03:06.993 --> 00:03:09.292
+Another row checks the priority order.
+
+52
+00:03:09.292 --> 00:03:13.897
+Then one row per planned policy: its
+labels, missing and extra, its scope, its
+
+53
+00:03:13.897 --> 00:03:18.804
+exclusion group and each planned setting,
+and a last row for the policies' order.
+
+54
+00:03:18.804 --> 00:03:21.460
+The label table is written alongside.
+
+55
+00:03:25.260 --> 00:03:27.810
+Two parts of the check
+deserve a closer look.
+
+56
+00:03:27.810 --> 00:03:32.444
+Container labels, the labels for sites and
+groups, carry properties the plan names,
+
+57
+00:03:32.444 --> 00:03:34.580
+such as whether guests are allowed in,
+
+58
+00:03:34.580 --> 00:03:37.473
+and the check compares each
+one exactly as written.
+
+59
+00:03:37.473 --> 00:03:39.172
+And a policy's settings.
+
+60
+00:03:39.172 --> 00:03:43.428
+Microsoft Learn sets the default label
+and mandatory labeling per policy,
+
+61
+00:03:43.428 --> 00:03:47.410
+through its advanced settings, and
+names the default label by its GUID.
+
+62
+00:03:47.410 --> 00:03:51.084
+So the plan names the label for
+documents, for Outlook and for Teams,
+
+63
+00:03:51.084 --> 00:03:55.360
+and the check turns each name into the
+GUID the export holds before comparing.
+
+64
+00:03:55.360 --> 00:04:00.790
+Mandatory labeling, for documents and for
+Teams, is compared like any other setting.
+
+65
+00:04:04.590 --> 00:04:05.703
+Who's involved?
+
+66
+00:04:05.703 --> 00:04:07.903
+The developer owns the label checks.
+
+67
+00:04:07.903 --> 00:04:11.562
+The platform owner keeps the
+plan, and fills it from the design
+
+68
+00:04:11.562 --> 00:04:15.078
+table and the decision records,
+never by copying the tenant.
+
+69
+00:04:15.078 --> 00:04:17.678
+Every failing row is
+either a plan to correct,
+
+70
+00:04:17.678 --> 00:04:21.753
+or a label to change through the book's
+procedure, under a change record.
+
+71
+00:04:21.753 --> 00:04:23.514
+Two cautions from the chapter.
+
+72
+00:04:23.514 --> 00:04:27.537
+Microsoft Learn's pages for the two
+listing cmdlets don't list their output
+
+73
+00:04:27.537 --> 00:04:30.327
+properties, so the fixtures
+use the parameter names,
+
+74
+00:04:30.327 --> 00:04:33.052
+and Chapter 2's second lab
+is where you confirm them.
+
+75
+00:04:33.052 --> 00:04:34.752
+And the check reads the design.
+
+76
+00:04:34.752 --> 00:04:36.927
+It doesn't test that a label behaves,
+
+77
+00:04:36.927 --> 00:04:40.077
+that a holder can open it
+and a non-holder is refused.
+
+78
+00:04:40.077 --> 00:04:42.350
+Those are the book's manual tests.
+
+79
+00:04:46.150 --> 00:04:49.675
+Lab 1 runs on the kit's fictional
+fixtures, with no tenant.
+
+80
+00:04:49.675 --> 00:04:51.866
+In PowerShell 7, in the kit's folder,
+
+81
+00:04:51.866 --> 00:04:55.388
+make the run's results folder,
+then run the label check.
+
+82
+00:04:55.388 --> 00:04:57.801
+Thirteen rows, and four fail.
+
+83
+00:04:57.801 --> 00:05:01.451
+The C U I specified tax label's
+rights go to the holders
+
+84
+00:05:01.451 --> 00:05:05.350
+group and to one person, j dot
+doe, whom the plan doesn't have.
+
+85
+00:05:05.350 --> 00:05:09.988
+The C U I Specified site label lets guests
+in, where the plan says it shouldn't.
+
+86
+00:05:09.988 --> 00:05:13.882
+A legacy label, Confidential, is
+in the tenant but not in the plan,
+
+87
+00:05:13.882 --> 00:05:18.900
+and the message says unpublish it or add it
+with a decision record, never delete it.
+
+88
+00:05:18.900 --> 00:05:23.712
+And the production policy no longer
+publishes the C U I Specified site label.
+
+89
+00:05:23.712 --> 00:05:27.320
+The priority order passes,
+and so do the defaults.
+
+90
+00:05:31.120 --> 00:05:33.707
+Step 2 reads the label
+table the check wrote.
+
+91
+00:05:33.707 --> 00:05:36.840
+Eight labels, in priority
+order from zero to seven:
+
+92
+00:05:36.840 --> 00:05:41.808
+three for content without encryption,
+two that encrypt, and three site labels.
+
+93
+00:05:41.808 --> 00:05:46.332
+C U I Basic encrypts, with the header
+C U I and rights to the whole domain.
+
+94
+00:05:46.332 --> 00:05:50.786
+The C U I specified tax label encrypts
+too, and its rights column is
+
+95
+00:05:50.786 --> 00:05:55.157
+where the fault shows: the holders
+group, and beside it, one person.
+
+96
+00:05:55.157 --> 00:05:57.304
+That's exactly the kind
+of change that leaves
+
+97
+00:05:57.304 --> 00:05:59.219
+the label looking the same on the screen.
+
+98
+00:05:59.219 --> 00:06:03.500
+This table, with each label's
+findings, is what the evidence keeps.
+
+99
+00:06:07.300 --> 00:06:11.595
+Step 3 shows a policy's settings
+the way the export holds them:
+
+100
+00:06:11.595 --> 00:06:14.000
+five strings, each a key and a value.
+
+101
+00:06:14.000 --> 00:06:15.775
+Mandatory labeling is on.
+
+102
+00:06:15.775 --> 00:06:19.248
+The default label for documents
+and for Outlook is one GUID,
+
+103
+00:06:19.248 --> 00:06:21.375
+and the default for Teams is another.
+
+104
+00:06:21.375 --> 00:06:26.324
+The plan names three of these by label name,
+and the check resolves each name to its
+
+105
+00:06:26.324 --> 00:06:31.125
+GUID from the same export: here, Internal
+and Internal site, so the defaults pass.
+
+106
+00:06:31.125 --> 00:06:34.317
+Step 4 runs the chapter's
+tests, which cover the four
+
+107
+00:06:34.317 --> 00:06:37.737
+faults and the GUID resolution:
+two passed, none failed.
+
+108
+00:06:37.737 --> 00:06:41.240
+Nothing to clean up; the
+results stay in the run folder.
+
+109
+00:06:45.040 --> 00:06:47.371
+Lab 2 uses a test
+tenant, never production,
+
+110
+00:06:47.371 --> 00:06:51.827
+where the taxonomy has been built
+following the book Information Protection.
+
+111
+00:06:51.827 --> 00:06:55.503
+Your settings file names your
+plan, filled from the design table.
+
+112
+00:06:55.503 --> 00:06:58.989
+Export the test tenant, then
+compare the export with the plan.
+
+113
+00:06:58.989 --> 00:07:01.590
+Every failing row is
+either a plan to correct,
+
+114
+00:07:01.590 --> 00:07:05.665
+or a label to change through the book's
+procedure, under a change record.
+
+115
+00:07:05.665 --> 00:07:08.877
+And never delete a label to
+make the extra-label row pass.
+
+116
+00:07:08.877 --> 00:07:11.292
+Back it out by removing the output folder:
+
+117
+00:07:11.292 --> 00:07:14.740
+the check only reads, so
+nothing changed in the tenant.
+
+118
+00:07:18.540 --> 00:07:23.141
+Here's what this check supports, from
+NIST's control catalog: security and
+
+119
+00:07:23.141 --> 00:07:28.278
+privacy attributes, media marking, access
+enforcement, and information sharing.
+
+120
+00:07:28.278 --> 00:07:32.335
+The information system security officer
+keeps the label table and the results,
+
+121
+00:07:32.335 --> 00:07:34.389
+with the plan they were checked against.
+
+122
+00:07:34.389 --> 00:07:37.028
+The row names no key security indicator.
+
+123
+00:07:37.028 --> 00:07:41.115
+The chapter checked the pairings in
+the book Governance, Drift & Evidence,
+
+124
+00:07:41.115 --> 00:07:45.339
+and the indicators it considered don't
+list these controls, so none is named.
+
+125
+00:07:45.339 --> 00:07:48.230
+And as always, the check
+supports these controls;
+
+126
+00:07:48.230 --> 00:07:52.220
+the agency's assessor decides
+whether a control is satisfied.
+
+127
+00:07:56.020 --> 00:07:57.270
+What can go wrong?
+
+128
+00:07:57.270 --> 00:08:00.145
+Deleting a label to clear
+the extra-label failure.
+
+129
+00:08:00.145 --> 00:08:02.687
+Don't: unpublish it,
+or add it to the plan,
+
+130
+00:08:02.687 --> 00:08:05.557
+because content keeps the label's meaning.
+
+131
+00:08:05.557 --> 00:08:08.970
+Changing a container label's group
+settings after it's published.
+
+132
+00:08:08.970 --> 00:08:12.687
+The change isn't applied to groups
+that already carry the label,
+
+133
+00:08:12.687 --> 00:08:17.620
+as the book Security Operations and Telemetry
+explains, so plan a new label instead.
+
+134
+00:08:17.620 --> 00:08:19.707
+And copying the plan from the tenant.
+
+135
+00:08:19.707 --> 00:08:23.045
+Then the check passes by
+definition, and proves nothing.
+
+136
+00:08:23.045 --> 00:08:26.800
+Fill the plan from the design
+table and the decision records.
+
+137
+00:08:30.600 --> 00:08:32.175
+Here's what done looks like.
+
+138
+00:08:32.175 --> 00:08:35.837
+The plan's labels and policies
+are filled from the design table.
+
+139
+00:08:35.837 --> 00:08:38.975
+The label and policy rows
+pass on the test tenant,
+
+140
+00:08:38.975 --> 00:08:41.250
+or each failure has a change record.
+
+141
+00:08:41.250 --> 00:08:43.857
+And the label table is
+filed as the configured
+
+142
+00:08:43.857 --> 00:08:46.875
+evidence for security
+attributes and media marking.
+
+143
+00:08:46.875 --> 00:08:51.710
+Next, Chapter 5 turns to the protection
+side: the Rights Management service,
+
+144
+00:08:51.710 --> 00:08:56.000
+the super user feature, message
+encryption, and the mail flow rules.
+
+145
+00:08:56.000 --> 00:08:57.280
+Thanks for watching.

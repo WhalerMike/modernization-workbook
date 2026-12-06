@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.350
+What can go wrong?
+
+2
+00:00:01.350 --> 00:00:05.313
+Two Exchange module shells open at
+once, with cmdlets of the same name.
+
+3
+00:00:05.313 --> 00:00:09.237
+The guard is one shell at a time,
+disconnected before the next.
+
+4
+00:00:09.237 --> 00:00:10.912
+An export from the wrong tenant:
+
+5
+00:00:10.912 --> 00:00:14.775
+the connection's tenant is checked
+against the settings before any read.
+
+6
+00:00:14.775 --> 00:00:17.955
+A snapshot left in a public
+place: it names groups,
+
+7
+00:00:17.955 --> 00:00:22.725
+rights and super users, so it's kept
+with the system security plan's access.
+
+8
+00:00:22.725 --> 00:00:27.589
+And a property name that differs from the
+fixtures: Lab 2's comparison finds it,
+
+9
+00:00:27.589 --> 00:00:31.320
+and the fix is a kit change with
+a test, never a silent default.

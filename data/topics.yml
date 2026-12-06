@@ -914,6 +914,8 @@ topics:
           note: The build, milestone by milestone, the backup and restore, and the read-only interface check with real lab output.
         - page: docs/books/guides/github-enterprise-server-on-hyper-v.md
           note: GitHub Enterprise Server on Hyper-V with Windows self-hosted runners, where the requirement names GitHub on premises.
+    videos:
+      - Guide_Platform_Host_Narrated
     downloads: [platform-host-implementation-guide.docx, platform-host-code.zip]
     members:
       - docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md
@@ -924,9 +926,6 @@ topics:
       workbook: >-
         Not needed, because the build guide and the learning path's labs cover building and
         checking the host; it has no code base of its own to teach.
-      videos: >-
-        Needed: the build guide's narrated video. The deck's sources are in
-        presentations/guide-platform-host, waiting for recording.
 
   - id: information-protection
     title: Information Protection

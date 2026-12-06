@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.012
+Welcome.
+
+2
+00:00:01.012 --> 00:00:03.985
+This is the narrated briefing
+for a companion guide in
+
+3
+00:00:03.985 --> 00:00:07.075
+the Federal Modernization
+Workbook: The Platform Host.
+
+4
+00:00:07.075 --> 00:00:10.650
+One thing first: the guide has
+been reviewed and approved.
+
+5
+00:00:10.650 --> 00:00:14.233
+The platform host is the
+program's one governed server:
+
+6
+00:00:14.233 --> 00:00:19.488
+Gitea behind I I S on Windows Server 2025,
+holding the authoritative repository.
+
+7
+00:00:19.488 --> 00:00:23.971
+The guide is the PowerShell-first runbook
+that The Transformation Arc calls for:
+
+8
+00:00:23.971 --> 00:00:26.848
+one step per build milestone,
+the backup and restore,
+
+9
+00:00:26.848 --> 00:00:31.063
+and a read-only check that keeps proving
+the host talks only to what it should.
+
+10
+00:00:31.063 --> 00:00:35.411
+Its facts come from Microsoft Learn
+and Gitea's own documentation,
+
+11
+00:00:35.411 --> 00:00:38.890
+read in late November 2026,
+and the steps a disposable
+
+12
+00:00:38.890 --> 00:00:41.974
+lab could prove were run
+on Windows Server 2025.
+
+13
+00:00:41.974 --> 00:00:46.060
+We'll go in four parts:
+why, what, who, and how.

@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.538
+Start from what the guide and
+Microsoft Learn already give you.
+
+2
+00:00:03.538 --> 00:00:08.801
+The guide's shells table names three
+shells: Security and Compliance PowerShell,
+
+3
+00:00:08.801 --> 00:00:12.450
+Exchange Online PowerShell,
+and the A I P Service module.
+
+4
+00:00:12.450 --> 00:00:18.645
+Learn's connection page says the first two
+need no connection address in Microsoft
+
+5
+00:00:18.645 --> 00:00:20.441
+365 or Microsoft 365 G C C,
+
+6
+00:00:20.441 --> 00:00:25.200
+so a commercial test tenant and a
+G C C tenant connect the same way.
+
+7
+00:00:25.200 --> 00:00:29.941
+And the guide's audit gate adds the role
+check that the book Information Protection
+
+8
+00:00:29.941 --> 00:00:32.758
+asks for: Get Role Group
+Member, for each role group,
+
+9
+00:00:32.758 --> 00:00:35.040
+such as the insider risk investigators.

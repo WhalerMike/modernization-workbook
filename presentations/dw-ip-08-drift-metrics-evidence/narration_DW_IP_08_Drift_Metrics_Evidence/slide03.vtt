@@ -1,0 +1,52 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.308
+The Information Protection book
+defines drift as any difference between
+
+2
+00:00:04.308 --> 00:00:08.313
+today's export and the last approved
+one that no change ticket explains.
+
+3
+00:00:08.313 --> 00:00:12.937
+It names six signals to watch first,
+because each weakens protection quietly.
+
+4
+00:00:12.937 --> 00:00:15.851
+A policy back in a test mode, or disabled.
+
+5
+00:00:15.851 --> 00:00:19.250
+A label's rights widened, or
+its encryption turned off.
+
+6
+00:00:19.250 --> 00:00:22.663
+A label removed from a
+policy, or a scope narrowed.
+
+7
+00:00:22.663 --> 00:00:24.875
+The super user feature turned on.
+
+8
+00:00:24.875 --> 00:00:26.300
+Audit turned off.
+
+9
+00:00:26.300 --> 00:00:28.563
+And a Copilot policy changed.
+
+10
+00:00:28.563 --> 00:00:31.223
+The Governance, Drift
+and Evidence book owns
+
+11
+00:00:31.223 --> 00:00:34.100
+the drift engine itself,
+and its severity ladder.

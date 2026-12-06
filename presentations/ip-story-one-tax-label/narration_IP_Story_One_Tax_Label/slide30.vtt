@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:00.987
+Try it.
+
+2
+00:00:00.987 --> 00:00:04.538
+Chapter nine's lab runs stand-ins,
+so here is what it shows.
+
+3
+00:00:04.538 --> 00:00:09.518
+The settings template: one per environment,
+no secrets, every value a placeholder
+
+4
+00:00:09.518 --> 00:00:14.574
+except the cloud and the reads, and the
+preflight fails on any placeholder it needs.
+
+5
+00:00:14.574 --> 00:00:18.674
+Then the runbook's tests, eight passing:
+a module too new for the PowerShell,
+
+6
+00:00:18.674 --> 00:00:22.976
+a certificate with the wrong organization,
+production held without a test go,
+
+7
+00:00:22.976 --> 00:00:27.075
+and one scheduled run on the fixture
+tenant with twelve evidence records.
+
+8
+00:00:27.075 --> 00:00:28.603
+That's the story: one label,
+
+9
+00:00:28.603 --> 00:00:31.950
+checked from its register to
+its rights to its evidence.
+
+10
+00:00:31.950 --> 00:00:35.238
+The checks support the
+controls; the assessor decides.
+
+11
+00:00:35.238 --> 00:00:38.880
+And the label on the screen is only
+as good as the record behind it.

@@ -1,0 +1,40 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.349
+Step 3 reads the manifest's
+record of the reads:
+
+2
+00:00:03.349 --> 00:00:06.512
+the shell, the cmdlet,
+the status and the count.
+
+3
+00:00:06.512 --> 00:00:08.001
+Every read says read.
+
+4
+00:00:08.001 --> 00:00:11.362
+If the Rights Management read
+were turned off in the settings,
+
+5
+00:00:11.362 --> 00:00:14.394
+its line would say skipped,
+and the file wouldn't be there,
+
+6
+00:00:14.394 --> 00:00:17.162
+so the record says what didn't
+run as well as what did.
+
+7
+00:00:17.162 --> 00:00:20.838
+Step 4 runs the chapter's
+tests: eight pass, none fail.
+
+8
+00:00:20.838 --> 00:00:24.650
+The run's results stay in its own
+folder; there's nothing to clean up.

@@ -1,0 +1,71 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.525
+Who runs the gates?
+
+2
+00:00:01.525 --> 00:00:03.787
+The platform owner owns most of them.
+
+3
+00:00:03.787 --> 00:00:07.959
+Each data class's policy owner approves
+its labels, its recoveries and its
+
+4
+00:00:07.959 --> 00:00:10.625
+auto-labeling, and site
+owners and the security
+
+5
+00:00:10.625 --> 00:00:12.950
+monitor join where their gate needs them.
+
+6
+00:00:12.950 --> 00:00:16.775
+Every reader holds a read role through
+privileged identity management.
+
+7
+00:00:16.775 --> 00:00:19.087
+One G C C detail from Microsoft Learn:
+
+8
+00:00:19.087 --> 00:00:24.174
+adding security groups to Purview role
+groups is supported only in commercial
+
+9
+00:00:24.174 --> 00:00:27.025
+organizations, so in G
+C C the program assigns
+
+10
+00:00:27.025 --> 00:00:29.800
+individual users and
+keeps a role register.
+
+11
+00:00:29.800 --> 00:00:31.112
+And four shells.
+
+12
+00:00:31.112 --> 00:00:36.725
+Security and Compliance and Exchange
+Online need no extra parameters in G C C.
+
+13
+00:00:36.725 --> 00:00:40.025
+The Rights Management module
+uses its default environment.
+
+14
+00:00:40.025 --> 00:00:42.995
+And the SharePoint shell
+runs in PowerShell 7
+
+15
+00:00:42.995 --> 00:00:45.890
+only by handing off to
+Windows PowerShell 5.1.

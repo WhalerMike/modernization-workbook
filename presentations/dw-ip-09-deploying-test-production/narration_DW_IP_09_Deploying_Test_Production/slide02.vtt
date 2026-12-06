@@ -1,0 +1,40 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.075
+Why is deploying a read-only
+kit worth a chapter?
+
+2
+00:00:03.075 --> 00:00:05.257
+Because the kit never writes to Purview,
+
+3
+00:00:05.257 --> 00:00:07.963
+so what you're deploying
+is trust in what it reads.
+
+4
+00:00:07.963 --> 00:00:11.427
+The right tenant, the right module
+versions, the right account,
+
+5
+00:00:11.427 --> 00:00:15.163
+and evidence that the test stage
+passed before production starts.
+
+6
+00:00:15.163 --> 00:00:19.799
+By the end of this chapter, the monthly
+run happens in test under a change record,
+
+7
+00:00:19.799 --> 00:00:22.510
+its evidence passes the
+test stage's go or no-go,
+
+8
+00:00:22.510 --> 00:00:25.150
+and production can start
+from that evidence.

@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:00.987
+Try it.
+
+2
+00:00:00.987 --> 00:00:04.726
+List every read, its shell and
+its role, without connecting.
+
+3
+00:00:04.726 --> 00:00:09.212
+That list is where least privilege
+starts, and the agency confirms the roles.
+
+4
+00:00:09.212 --> 00:00:12.538
+Then read the manifest's
+record: every read says read.
+
+5
+00:00:12.538 --> 00:00:15.411
+If the settings turned the
+Rights Management read off,
+
+6
+00:00:15.411 --> 00:00:18.349
+its line would say skipped,
+and the file wouldn't be there.
+
+7
+00:00:18.349 --> 00:00:22.563
+One thing to keep in mind: that Rights
+Management read runs delegated only.
+
+8
+00:00:22.563 --> 00:00:26.903
+Microsoft Learn gives app-only sign-in
+for the two Exchange module shells,
+
+9
+00:00:26.903 --> 00:00:31.387
+but its Connect A I P Service page doesn't
+settle certificate sign-in clearly.
+
+10
+00:00:31.387 --> 00:00:36.749
+Versions matter too: Exchange Online
+Management three ten needs PowerShell seven
+
+11
+00:00:36.749 --> 00:00:39.392
+point six, and A I P
+Service three point one
+
+12
+00:00:39.392 --> 00:00:42.120
+for PowerShell seven point four and later.

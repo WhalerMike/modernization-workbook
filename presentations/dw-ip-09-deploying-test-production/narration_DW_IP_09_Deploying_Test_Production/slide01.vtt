@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.312
+This is Chapter 9: deploying
+to test and production.
+
+4
+00:00:09.312 --> 00:00:13.799
+The kit never writes to Purview, so
+deploying it is about trust in what it reads:
+
+5
+00:00:13.799 --> 00:00:16.955
+the right tenant, the right
+versions, the right account,
+
+6
+00:00:16.955 --> 00:00:20.250
+and evidence that test passed
+before production starts.
+
+7
+00:00:20.250 --> 00:00:22.077
+We'll read the settings template,
+
+8
+00:00:22.077 --> 00:00:25.800
+the preflight's six checks and the
+scheduled run, then walk two labs.
+
+9
+00:00:25.800 --> 00:00:28.425
+The chapter has been
+reviewed and approved.
+
+10
+00:00:28.425 --> 00:00:32.348
+The code is illustrative: the
+runbook's tests use stand-in modules
+
+11
+00:00:32.348 --> 00:00:36.140
+and a fixture tenant, and it hasn't
+been run against a live tenant.

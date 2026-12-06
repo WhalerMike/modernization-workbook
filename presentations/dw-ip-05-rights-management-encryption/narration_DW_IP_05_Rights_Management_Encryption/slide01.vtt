@@ -1,0 +1,56 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.863
+This is Chapter 5: Rights
+Management and message encryption.
+
+4
+00:00:09.863 --> 00:00:13.788
+The recovery procedure ends by
+turning the super user feature off.
+
+5
+00:00:13.788 --> 00:00:16.687
+The check is there for the day
+someone forgets the last step.
+
+6
+00:00:16.687 --> 00:00:21.208
+We'll start from the guide's validate steps,
+read what the protection check writes,
+
+7
+00:00:21.208 --> 00:00:25.525
+from the Rights Management service to
+each mail flow rule and co-authoring on
+
+8
+00:00:25.525 --> 00:00:29.573
+encrypted files, and walk two labs:
+one on fixtures that finds four faults,
+
+9
+00:00:29.573 --> 00:00:33.013
+and one against a test tenant
+just after a rehearsed recovery.
+
+10
+00:00:33.013 --> 00:00:35.632
+The chapter has been
+reviewed and approved;
+
+11
+00:00:35.632 --> 00:00:38.690
+the code is illustrative,
+tested against fixtures.

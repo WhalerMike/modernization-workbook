@@ -1,0 +1,63 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.513
+Gate 9 finds what users didn't label.
+
+2
+00:00:02.513 --> 00:00:07.322
+Sensitive information types, custom
+types kept as code, exact data match and
+
+3
+00:00:07.322 --> 00:00:09.251
+classifiers find the content,
+
+4
+00:00:09.251 --> 00:00:12.800
+and service-side policies
+label it, in simulation first.
+
+5
+00:00:12.800 --> 00:00:16.899
+Each custom type has to match its
+positive sample and not its negative one,
+
+6
+00:00:16.899 --> 00:00:20.057
+and each policy moves to
+labeling only with a simulation
+
+7
+00:00:20.057 --> 00:00:22.812
+precision record and the
+policy owner's approval.
+
+8
+00:00:22.812 --> 00:00:24.924
+Two dangers from Microsoft Learn.
+
+9
+00:00:24.924 --> 00:00:30.263
+A simulation result that says not available
+is a partial result, not zero matches.
+
+10
+00:00:30.263 --> 00:00:33.286
+And the portal offers to
+turn a policy on by itself
+
+11
+00:00:33.286 --> 00:00:36.162
+seven days after simulation
+if nobody edits it.
+
+12
+00:00:36.162 --> 00:00:40.938
+Leave that option unselected, and check
+each policy's mode after every simulation.
+
+13
+00:00:40.938 --> 00:00:44.400
+None may say enable without an
+approval in the change record.

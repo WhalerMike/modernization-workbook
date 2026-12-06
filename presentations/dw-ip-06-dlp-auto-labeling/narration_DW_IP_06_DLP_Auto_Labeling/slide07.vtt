@@ -1,0 +1,48 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.213
+Who's involved?
+
+2
+00:00:01.213 --> 00:00:03.101
+The developer owns the checks.
+
+3
+00:00:03.101 --> 00:00:07.019
+The platform owner moves policies
+between stages, and each move is
+
+4
+00:00:07.019 --> 00:00:10.938
+made under a change record that
+updates the plan in the same change.
+
+5
+00:00:10.938 --> 00:00:14.851
+And each auto-labeling policy's owner
+approves it before it's enabled.
+
+6
+00:00:14.851 --> 00:00:16.038
+Two cautions.
+
+7
+00:00:16.038 --> 00:00:20.626
+The check reads modes and exceptions; it
+doesn't measure whether a policy works.
+
+8
+00:00:20.626 --> 00:00:24.787
+The book's synthetic tests and the
+D L P alert dispositions do that.
+
+9
+00:00:24.787 --> 00:00:28.978
+And Microsoft Learn's G C C page
+doesn't list the dashboard for D L P
+
+10
+00:00:28.978 --> 00:00:33.580
+simulation mode, so the simulation
+stage relies only on the mode value.

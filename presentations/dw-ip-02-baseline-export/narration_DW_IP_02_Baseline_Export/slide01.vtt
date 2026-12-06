@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:08.875
+This is Chapter 2: the baseline export.
+
+4
+00:00:08.875 --> 00:00:11.700
+Every later check reads
+a file, not the tenant.
+
+5
+00:00:11.700 --> 00:00:14.954
+The export is the one place
+the kit touches Purview,
+
+6
+00:00:14.954 --> 00:00:18.750
+so it reads only, reads the right
+tenant, and says what it read.
+
+7
+00:00:18.750 --> 00:00:23.160
+We'll start from the configuration
+baseline commands in the book Information
+
+8
+00:00:23.160 --> 00:00:25.399
+Protection and Microsoft Learn's pages,
+
+9
+00:00:25.399 --> 00:00:29.674
+read how the kit turns them into one
+export with a tenant check and a manifest,
+
+10
+00:00:29.674 --> 00:00:32.863
+then walk two labs, the facts,
+the evidence and the dangers.
+
+11
+00:00:32.863 --> 00:00:35.395
+The chapter has been
+reviewed and approved,
+
+12
+00:00:35.395 --> 00:00:38.570
+and the code is illustrative,
+tested against fixtures.

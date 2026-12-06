@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.100
+Why do the last six gates matter?
+
+2
+00:00:02.100 --> 00:00:06.454
+Because labels and encryption only
+protect what the services can still read,
+
+3
+00:00:06.454 --> 00:00:09.825
+search and check, and only what
+the agency can see happening.
+
+4
+00:00:09.825 --> 00:00:12.375
+That's why three of these
+gates shape the whole order.
+
+5
+00:00:12.375 --> 00:00:17.624
+SharePoint and OneDrive can't read encrypted
+files until label integration is on,
+
+6
+00:00:17.624 --> 00:00:20.325
+so Gate 7 comes before
+auto-labeling scans.
+
+7
+00:00:20.325 --> 00:00:24.239
+Every later check searches the
+audit log, so Gate 10's first step,
+
+8
+00:00:24.239 --> 00:00:27.400
+confirming that auditing is
+on, happens in week one.
+
+9
+00:00:27.400 --> 00:00:31.621
+And Gate 12 makes it last: a dated
+baseline every month, compared with the
+
+10
+00:00:31.621 --> 00:00:36.220
+last approved one, where every difference
+no change ticket explains is drift.

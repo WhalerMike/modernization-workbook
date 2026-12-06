@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.213
+Who's involved?
+
+2
+00:00:01.213 --> 00:00:03.413
+The developer owns the label checks.
+
+3
+00:00:03.413 --> 00:00:07.072
+The platform owner keeps the
+plan, and fills it from the design
+
+4
+00:00:07.072 --> 00:00:10.588
+table and the decision records,
+never by copying the tenant.
+
+5
+00:00:10.588 --> 00:00:13.188
+Every failing row is
+either a plan to correct,
+
+6
+00:00:13.188 --> 00:00:17.263
+or a label to change through the book's
+procedure, under a change record.
+
+7
+00:00:17.263 --> 00:00:19.024
+Two cautions from the chapter.
+
+8
+00:00:19.024 --> 00:00:23.047
+Microsoft Learn's pages for the two
+listing cmdlets don't list their output
+
+9
+00:00:23.047 --> 00:00:25.837
+properties, so the fixtures
+use the parameter names,
+
+10
+00:00:25.837 --> 00:00:28.562
+and Chapter 2's second lab
+is where you confirm them.
+
+11
+00:00:28.562 --> 00:00:30.262
+And the check reads the design.
+
+12
+00:00:30.262 --> 00:00:32.437
+It doesn't test that a label behaves,
+
+13
+00:00:32.437 --> 00:00:35.587
+that a holder can open it
+and a non-holder is refused.
+
+14
+00:00:35.587 --> 00:00:37.560
+Those are the book's manual tests.

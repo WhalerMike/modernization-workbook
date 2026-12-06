@@ -1,0 +1,40 @@
+[
+ {
+  "slide": 11,
+  "title": "The facts the code depends on",
+  "links": [
+   {
+    "text": "Content Explorer",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-purview-content-explorer"
+   },
+   {
+    "text": "Export-ContentExplorerData",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-export-contentexplorerdata"
+   }
+  ]
+ },
+ {
+  "slide": 12,
+  "title": "Federal requirements and the evidence",
+  "links": [
+   {
+    "text": "NIST SP 800-53 Rev. 5",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#sp-800-53"
+   },
+   {
+    "text": "Key Security Indicators",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-ksi"
+   }
+  ]
+ },
+ {
+  "slide": 13,
+  "title": "Dangers, and the guard for each",
+  "links": [
+   {
+    "text": "Content Explorer",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-purview-content-explorer"
+   }
+  ]
+ }
+]

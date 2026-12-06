@@ -1,0 +1,519 @@
+{
+ "1": [
+  [
+   0.1,
+   5.9,
+   "Welcome to Building Information Protection, a developer workbook in the Federal Modernization Workbook."
+  ],
+  [
+   5.95,
+   3.337,
+   "This is Chapter 1: access, and the read path."
+  ],
+  [
+   9.287,
+   3.237,
+   "Every check in this workbook reads through the same three shells."
+  ],
+  [
+   12.525,
+   7.275,
+   "So first we prove they read the right tenant, and that the people who can see what Purview holds are the ones the role register names."
+  ],
+  [
+   19.8,
+   10.775,
+   "We'll start from the guide's commands and Microsoft Learn, read how the kit declares every read, checks the settings and checks the role groups, then walk two labs, the evidence and the dangers."
+  ],
+  [
+   30.575,
+   5.7,
+   "The chapter has been reviewed and approved, and the code is illustrative, tested against fixtures."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   1.137,
+   "Why start here?"
+  ],
+  [
+   1.188,
+   7.062,
+   "Because every later check reads through the same three shells, and a session connected to the wrong tenant returns a clean-looking answer."
+  ],
+  [
+   8.25,
+   2.975,
+   "Nothing in that answer tells you it came from somewhere else."
+  ],
+  [
+   11.225,
+   6.6,
+   "So by the end of this chapter you can say which cmdlet each file in a snapshot came from, in which shell, and with which role."
+  ],
+  [
+   17.825,
+   4.112,
+   "You can say that a snapshot came from the tenant and cloud the settings name."
+  ],
+  [
+   21.938,
+   4.95,
+   "And you can say whether the Purview role groups hold exactly the people the role register names."
+  ],
+  [
+   26.887,
+   6.112,
+   "It's for the developer who owns the kit's read path, and the security officer reads the result as a review aid."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   3.438,
+   "Start from what the guide and Microsoft Learn already give you."
+  ],
+  [
+   3.487,
+   8.963,
+   "The guide's shells table names three shells: Security and Compliance PowerShell, Exchange Online PowerShell, and the A I P Service module."
+  ],
+  [
+   12.45,
+   12.75,
+   "Learn's connection page says the first two need no connection address in Microsoft 365 or Microsoft 365 G C C, so a commercial test tenant and a G C C tenant connect the same way."
+  ],
+  [
+   25.2,
+   9.825,
+   "And the guide's audit gate adds the role check that the book Information Protection asks for: Get Role Group Member, for each role group, such as the insider risk investigators."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   1.387,
+   "What does that leave to you?"
+  ],
+  [
+   1.438,
+   1.988,
+   "First, which tenant answered."
+  ],
+  [
+   3.425,
+   11.637,
+   "Learn's Get Connection Information returns each connection's tenant I D, and whether it's a Security and Compliance session; the kit compares that with the settings before it reads anything, as Chapter 2 shows."
+  ],
+  [
+   15.062,
+   2.513,
+   "Second, what right means for a role group."
+  ],
+  [
+   17.575,
+   7.688,
+   "Learn's wording supports adding security groups to Purview role groups only in commercial organizations, and G C C is unclear."
+  ],
+  [
+   25.262,
+   4.85,
+   "So in G C C the program assigns individual users and keeps a role register."
+  ],
+  [
+   30.113,
+   3.325,
+   "The register is the design; the export is what's there."
+  ],
+  [
+   33.438,
+   2.45,
+   "Third, which role each read needs."
+  ],
+  [
+   35.888,
+   6.55,
+   "The guide names roles per gate; the kit keeps them per cmdlet, so a reviewer sees the whole read path at once."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   2.112,
+   "Here's how the kit declares its reads."
+  ],
+  [
+   2.163,
+   5.675,
+   "One file, config slash calls dot json, lists every read the export runs, in order."
+  ],
+  [
+   7.838,
+   6.987,
+   "Each has its cmdlet, the shell it runs in, the file it writes, a role that can run it, and its Microsoft Learn page."
+  ],
+  [
+   14.825,
+   4.4,
+   "Every one is a Get or an Export cmdlet, and a test fails if one isn't."
+  ],
+  [
+   19.225,
+   7.662,
+   "Two reads are optional and run only when the settings turn them on: the Rights Management configuration, and the content explorer counts."
+  ],
+  [
+   26.887,
+   5.812,
+   "And one function, Get I P Required Permission, prints the whole table, which is what Lab 1 reads."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   1.613,
+   "The settings come next."
+  ],
+  [
+   1.663,
+   5.25,
+   "Read I P Settings reads one settings file per environment: lab, test or production."
+  ],
+  [
+   6.912,
+   3.038,
+   "The cloud must be G C C or commercial."
+  ],
+  [
+   9.95,
+   5.15,
+   "Anything else throws, and there is no default, so a run can't quietly assume a cloud."
+  ],
+  [
+   15.1,
+   4.6,
+   "The tenant I D and tenant domain must be real values, not placeholders."
+  ],
+  [
+   19.7,
+   3.675,
+   "And input paths resolve against the settings file's own folder."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   4.1,
+   "The access check, Invoke I P Access, writes three files."
+  ],
+  [
+   4.15,
+   9.238,
+   "The results file has a settings row, a row that checks the snapshot's manifest names the settings' tenant and cloud, and one role row per role group in the register."
+  ],
+  [
+   13.387,
+   10.675,
+   "The role groups file holds each finding, member by member: someone who holds the role but isn't in the register fails; someone in the register who doesn't hold it fails; an overdue review warns."
+  ],
+  [
+   24.062,
+   4.513,
+   "The permissions file is the declared reads, for the security officer's record."
+  ],
+  [
+   28.575,
+   7.575,
+   "Learn's Get Role Group Member page lists no output properties, so the kit matches a member by sign-in name, address or name."
+  ],
+  [
+   36.15,
+   2.188,
+   "The chapter's tests pin all of this."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   1.113,
+   "Who's involved?"
+  ],
+  [
+   1.163,
+   6.55,
+   "The developer owns the kit's read path: the declared reads, the settings and the access check, with their tests."
+  ],
+  [
+   7.713,
+   5.763,
+   "The security officer keeps the role groups file, the permissions file and the role register as evidence."
+  ],
+  [
+   13.475,
+   9.137,
+   "And the register itself is filled from the insider risk charter, with approved-by and review-by columns that say who approved each entry and when it's due for review."
+  ],
+  [
+   22.613,
+   5.938,
+   "One caution: Lab 1 reads fictional fixtures, and the kit hasn't been run against a production tenant."
+  ],
+  [
+   28.55,
+   5.525,
+   "Treat the result as a review aid for the security officer, not as the authority on who holds what."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   5.875,
+   "Lab 1 needs PowerShell 7 with Pester, in the kit's folder, with a results folder for this run."
+  ],
+  [
+   5.925,
+   3.2,
+   "Step 1 runs the access check on the November snapshot."
+  ],
+  [
+   9.125,
+   5.362,
+   "The settings row passes: the lab environment, G C C, the Contoso tenant."
+  ],
+  [
+   14.488,
+   4.4,
+   "The snapshot row passes, because the snapshot came from the settings' tenant."
+  ],
+  [
+   18.887,
+   1.337,
+   "Then the role rows."
+  ],
+  [
+   20.225,
+   6.2,
+   "The insider risk investigators role group fails: extra dot person holds the role but isn't in the register."
+  ],
+  [
+   26.425,
+   5.875,
+   "And the communication compliance investigators group warns: that investigator's review date has passed."
+  ],
+  [
+   32.3,
+   2.6,
+   "Two pass, one fails, one other."
+  ],
+  [
+   34.9,
+   2.688,
+   "The last line names the run's access folder."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   2.675,
+   "Step 2 reads the findings member by member."
+  ],
+  [
+   2.725,
+   8.2,
+   "Two rows: the overdue review for the communication compliance investigator, and the person who holds the insider risk role but isn't in the register."
+  ],
+  [
+   10.925,
+   4.875,
+   "Each is a change, either to the role group or to the register, under a change record."
+  ],
+  [
+   15.8,
+   3.675,
+   "Step 4 runs the chapter's tests: eight pass, none fail."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   3.25,
+   "Step 3 reads what each file in a snapshot needs."
+  ],
+  [
+   3.3,
+   8.625,
+   "Sixteen reads: eleven in Security and Compliance PowerShell, four in Exchange Online PowerShell, and one in the A I P Service module."
+  ],
+  [
+   11.925,
+   16.475,
+   "Each line names its cmdlet and a role that can run it: Compliance Administrator for most of the Security and Compliance reads, Organization Management or view-only roles for Exchange, Content Explorer List viewer for the counts, and Global Reader for the Rights Management configuration."
+  ],
+  [
+   28.4,
+   3.438,
+   "The Out String width keeps the role column whole in a narrow window."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   7.775,
+   "Lab 2 uses a test tenant, never production, and an account that holds the read roles in the calls file through Privileged Identity Management."
+  ],
+  [
+   7.825,
+   7.75,
+   "Your settings file names the test environment, the tenant's I D and domain, and a role register that names the test tenant's role groups."
+  ],
+  [
+   15.575,
+   3.462,
+   "Step 1 exports the tenant, which Chapter 2 explains."
+  ],
+  [
+   19.038,
+   2.775,
+   "Step 2 runs the access check on that export."
+  ],
+  [
+   21.812,
+   7.75,
+   "The snapshot row passes, and each failing role row is a member to remove or a register entry to add, under a change record."
+  ],
+  [
+   29.562,
+   5.838,
+   "The check changed nothing in the tenant, so backing out is deleting the folder, unless you keep it as evidence."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   2.375,
+   "These are the facts the code depends on."
+  ],
+  [
+   2.425,
+   18.012,
+   "Security and Compliance and Exchange Online need no connection address in Microsoft 365 or Microsoft 365 G C C. Get Connection Information returns the tenant I D, the state, and whether the session is Security and Compliance, from module version 3 onward."
+  ],
+  [
+   20.438,
+   4.787,
+   "Get Role Group Member takes an identity, and its page lists no output properties."
+  ],
+  [
+   25.225,
+   13.9,
+   "And on security groups in Purview role groups, Learn's wording supports them only in commercial organizations, and G C C is unclear, so the program uses individual users and a register, as the book Information Protection describes."
+  ]
+ ],
+ "14": [
+  [
+   0.1,
+   3.462,
+   "Here's what this check proves, against nist's control catalog."
+  ],
+  [
+   3.513,
+   6.312,
+   "The role groups file, the permissions file and the role register support separation of duties and least privilege."
+  ],
+  [
+   9.825,
+   3.788,
+   "The chapter pairs them with one of fed-ramp's Key Security Indicators."
+  ],
+  [
+   13.613,
+   6.312,
+   "Those are written for cloud service providers, so the agency uses them as a vocabulary for its own evidence."
+  ],
+  [
+   19.925,
+   2.862,
+   "The security officer keeps all three files."
+  ],
+  [
+   22.788,
+   5.662,
+   "The check supports these controls; the agency's assessor decides whether a control is satisfied."
+  ]
+ ],
+ "15": [
+  [
+   0.1,
+   1.25,
+   "What can go wrong?"
+  ],
+  [
+   1.3,
+   2.138,
+   "A clean answer from the wrong tenant."
+  ],
+  [
+   3.438,
+   6.25,
+   "The export stops when the connected tenant isn't the settings' tenant, and the snapshot row checks the snapshot again."
+  ],
+  [
+   9.688,
+   1.812,
+   "A reader role held standing."
+  ],
+  [
+   11.5,
+   8.662,
+   "Hold the read roles through Privileged Identity Management, as the book Access and Privilege describes, so the export runs only while the role is active."
+  ],
+  [
+   20.163,
+   2.175,
+   "And the register drifting from the charter."
+  ],
+  [
+   22.337,
+   6.3,
+   "The register's approved-by and review-by columns guard that, and the role rows warn when a review is overdue."
+  ]
+ ],
+ "16": [
+  [
+   0.1,
+   1.575,
+   "Here's what done looks like."
+  ],
+  [
+   1.625,
+   3.7,
+   "Settings for each environment, with the cloud and the tenant filled in."
+  ],
+  [
+   5.325,
+   5.325,
+   "The read roles in the calls file assigned through Privileged Identity Management to the operator account."
+  ],
+  [
+   10.65,
+   3.038,
+   "The role register filled from the insider risk charter."
+  ],
+  [
+   13.688,
+   3.288,
+   "And the access check passing on the test tenant's export."
+  ],
+  [
+   16.975,
+   5.125,
+   "Next, Chapter 2 is the baseline export: the one place the kit touches Purview."
+  ],
+  [
+   22.1,
+   1.262,
+   "Thanks for watching."
+  ]
+ ]
+}

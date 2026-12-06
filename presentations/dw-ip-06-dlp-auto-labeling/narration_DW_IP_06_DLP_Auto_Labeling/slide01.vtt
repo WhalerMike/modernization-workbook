@@ -1,0 +1,60 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.562
+This is Chapter 6: D
+L P and auto-labeling.
+
+4
+00:00:09.562 --> 00:00:14.000
+Simulation is the pilot, and enforcement
+is a decision someone recorded.
+
+5
+00:00:14.000 --> 00:00:17.710
+The check holds each policy to
+the stage that decision gave it,
+
+6
+00:00:17.710 --> 00:00:20.475
+and holds every D L P
+exception to the register.
+
+7
+00:00:20.475 --> 00:00:22.971
+We'll start from the
+guide's validate steps,
+
+8
+00:00:22.971 --> 00:00:26.750
+read how the code maps a stage to
+the modes Microsoft Learn gives,
+
+9
+00:00:26.750 --> 00:00:30.101
+and walk two labs: one on
+fixtures that finds three faults,
+
+10
+00:00:30.101 --> 00:00:32.525
+and one against a test tenant mid-rollout.
+
+11
+00:00:32.525 --> 00:00:35.144
+The chapter has been
+reviewed and approved;
+
+12
+00:00:35.144 --> 00:00:38.210
+the code is illustrative,
+tested against fixtures.

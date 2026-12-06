@@ -1,0 +1,26 @@
+[
+ {
+  "slide": 10,
+  "title": "Steps 5 to 7: organization, governance, Arc",
+  "links": [
+   {
+    "text": "azcmagent connect",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#azcmagent-connect"
+   }
+  ]
+ },
+ {
+  "slide": 13,
+  "title": "Evidence, requirements, dangers, the unverified",
+  "links": [
+   {
+    "text": "KSIs",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-ksi"
+   },
+   {
+    "text": "KSIs",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-ksi"
+   }
+  ]
+ }
+]

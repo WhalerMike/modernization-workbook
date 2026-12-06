@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.650
+Step 8 is the check.
+
+2
+00:00:01.650 --> 00:00:05.569
+It's the conformance adapter
+Appendix B describes, built in part:
+
+3
+00:00:05.569 --> 00:00:10.512
+it reads the host, never changes it, and
+reports anything off the list as a finding.
+
+4
+00:00:10.512 --> 00:00:15.904
+Twelve checks: the listeners, the firewall,
+T L S, the reverse proxy, the log,
+
+5
+00:00:15.904 --> 00:00:20.656
+Gitea's settings, the service's
+account, the folder permissions,
+
+6
+00:00:20.656 --> 00:00:25.500
+the pinned binary, Gitea's A P I,
+the newest backup, and the Arc agent.
+
+7
+00:00:25.500 --> 00:00:27.025
+Two snapshots feed it.
+
+8
+00:00:27.025 --> 00:00:31.147
+The Windows one runs in PowerShell
+five point one, as an administrator,
+
+9
+00:00:31.147 --> 00:00:35.625
+because I I S keeps its configuration
+where only administrators can read it.
+
+10
+00:00:35.625 --> 00:00:39.963
+The Gitea one runs in PowerShell seven
+point six with a read-only token.
+
+11
+00:00:39.963 --> 00:00:44.425
+The check itself reads only the snapshots,
+and exits with one on any finding.
+
+12
+00:00:44.425 --> 00:00:49.225
+In the lab, starting the default web site
+on port eighty made the first check fail.

@@ -1,0 +1,39 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.812
+Each environment gets one settings
+file, copied from the template.
+
+2
+00:00:03.812 --> 00:00:06.916
+It holds the environment,
+the cloud, the tenant,
+
+3
+00:00:06.916 --> 00:00:10.401
+and either the operator's
+sign-in name or the app's I D.
+
+4
+00:00:10.401 --> 00:00:14.904
+Then the certificate thumbprint and
+the organization, which reads to run,
+
+5
+00:00:14.904 --> 00:00:18.300
+the output root, the last
+approved export, and the inputs.
+
+6
+00:00:18.300 --> 00:00:20.012
+No secret is stored in it.
+
+7
+00:00:20.012 --> 00:00:23.155
+The certificate stays in the
+Windows certificate store,
+
+8
+00:00:23.155 --> 00:00:25.370
+and the file names it only by thumbprint.

@@ -1,0 +1,47 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.048
+Lab 1 needs PowerShell 7 point
+1 or later with Pester 5,
+
+2
+00:00:04.048 --> 00:00:07.188
+and a run folder, as in
+the earlier chapters.
+
+3
+00:00:07.188 --> 00:00:10.763
+Step 1 compares October's
+approved export with November's.
+
+4
+00:00:10.763 --> 00:00:12.700
+Step 2 reads the differences.
+
+5
+00:00:12.700 --> 00:00:13.550
+Eight of them.
+
+6
+00:00:13.550 --> 00:00:18.407
+Two pass, because a ticket explains them:
+one widened the C U I Basic label's rights
+
+7
+00:00:18.407 --> 00:00:23.337
+to tenant users, and one set the information
+protection audit retention to a year.
+
+8
+00:00:23.337 --> 00:00:24.950
+Six fail with no ticket.
+
+9
+00:00:24.950 --> 00:00:28.505
+And two of those are P 1: the
+super user feature turned on,
+
+10
+00:00:28.505 --> 00:00:30.650
+with a standing super user added.

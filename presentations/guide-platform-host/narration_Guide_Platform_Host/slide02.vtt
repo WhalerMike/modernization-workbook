@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.713
+Why a guide for one server?
+
+2
+00:00:01.713 --> 00:00:05.968
+Because of how repository servers usually
+go: built once by hand, then left,
+
+3
+00:00:05.968 --> 00:00:08.862
+the configuration known
+only to whoever built it,
+
+4
+00:00:08.862 --> 00:00:13.026
+and the interfaces found by an assessor
+rather than listed by the owner.
+
+5
+00:00:13.026 --> 00:00:17.072
+The Transformation Arc says the program
+keeps its source of truth on one
+
+6
+00:00:17.072 --> 00:00:21.187
+governed server, and that its build
+belongs in a PowerShell-first runbook.
+
+7
+00:00:21.187 --> 00:00:26.139
+Cloud Boundary and Landing Zone, in its
+Appendix B, lists every conversation
+
+8
+00:00:26.139 --> 00:00:30.776
+the host may have, and says the list is
+closed: anything off it is a finding.
+
+9
+00:00:30.776 --> 00:00:32.625
+This guide puts those together.
+
+10
+00:00:32.625 --> 00:00:34.846
+Manifest first, then the milestones,
+
+11
+00:00:34.846 --> 00:00:38.330
+then a daily check against the
+list, recorded as evidence.

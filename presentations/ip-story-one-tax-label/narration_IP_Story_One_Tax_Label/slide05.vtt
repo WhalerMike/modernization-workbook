@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:00.987
+Try it.
+
+2
+00:00:00.987 --> 00:00:04.467
+From the kit's folder, read the
+role findings member by member:
+
+3
+00:00:04.467 --> 00:00:07.925
+the overdue review, and the
+person the register doesn't name.
+
+4
+00:00:07.925 --> 00:00:09.512
+Then read the read path.
+
+5
+00:00:09.512 --> 00:00:14.106
+Every file a snapshot holds comes from
+one declared cmdlet, in one shell,
+
+6
+00:00:14.106 --> 00:00:18.933
+with a role that can run it: sixteen
+reads, eleven in Security and Compliance
+
+7
+00:00:18.933 --> 00:00:23.137
+PowerShell, four in Exchange Online,
+one in the A I P Service module.
+
+8
+00:00:23.137 --> 00:00:25.199
+Two of them matter most for our label.
+
+9
+00:00:25.199 --> 00:00:26.950
+Get Label reads its rights.
+
+10
+00:00:26.950 --> 00:00:30.292
+And the last line, Get A
+I P Service Configuration,
+
+11
+00:00:30.292 --> 00:00:33.300
+is the only place the
+super user state shows.
+
+12
+00:00:33.300 --> 00:00:35.831
+Microsoft Learn says
+you must use PowerShell
+
+13
+00:00:35.831 --> 00:00:38.162
+to see the full protection configuration.
+
+14
+00:00:38.162 --> 00:00:40.370
+Remember that line for scene five.

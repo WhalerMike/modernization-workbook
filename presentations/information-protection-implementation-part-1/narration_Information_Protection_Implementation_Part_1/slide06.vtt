@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.725
+Gate 1 is decisions before configuration.
+
+2
+00:00:02.725 --> 00:00:05.881
+The agency decides its data
+classes, who owns each one,
+
+3
+00:00:05.881 --> 00:00:10.837
+and the federal decisions that bind them,
+then finds where that data already lives.
+
+4
+00:00:10.837 --> 00:00:14.970
+It's done when the class register
+lists every class with its authority,
+
+5
+00:00:14.970 --> 00:00:18.462
+owner and handling rule; each
+control has a decision record;
+
+6
+00:00:18.462 --> 00:00:22.238
+and a dated inventory shows, per
+class, where its content is today.
+
+7
+00:00:22.238 --> 00:00:26.547
+The validate step reads the tenant's
+sensitive information type catalog,
+
+8
+00:00:26.547 --> 00:00:30.150
+and counts each class's content
+one type and workload at a time.
+
+9
+00:00:30.150 --> 00:00:33.556
+It passes when every type the
+register names is in the catalog,
+
+10
+00:00:33.556 --> 00:00:35.225
+and a count comes back for each.
+
+11
+00:00:35.225 --> 00:00:37.839
+In G C C, content explorer is available,
+
+12
+00:00:37.839 --> 00:00:40.900
+but Teams data in it is
+still in development.

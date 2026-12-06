@@ -1,0 +1,472 @@
+{
+ "1": [
+  [
+   0.1,
+   5.9,
+   "Welcome to Building Information Protection, a developer workbook in the Federal Modernization Workbook."
+  ],
+  [
+   5.95,
+   3.462,
+   "This is Chapter 7: audit and the synthetic events."
+  ],
+  [
+   9.412,
+   2.263,
+   "An audit setting says the log is on."
+  ],
+  [
+   11.675,
+   4.825,
+   "A synthetic event, found where it should be and in time, says the log works."
+  ],
+  [
+   16.5,
+   12.175,
+   "We'll start from the guide's Validate step and what Microsoft Learn says about the audit log, read the search that records each test and the check that times it, and walk two labs, including one event that arrives late."
+  ],
+  [
+   28.675,
+   5.675,
+   "The chapter has been reviewed and approved; the code is illustrative, tested against fixtures."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   3.075,
+   "Why a synthetic event, and not just the audit setting?"
+  ],
+  [
+   3.125,
+   2.55,
+   "Because a setting only says the log is on."
+  ],
+  [
+   5.675,
+   5.675,
+   "A test event, found where it should be and within the planned time, says the log actually works."
+  ],
+  [
+   11.35,
+   8.1,
+   "By the end of this chapter you can show, for one test, what was done, when the search ran, which events it found, and how long each took to appear."
+  ],
+  [
+   19.45,
+   5.625,
+   "It's for the developer who owns the audit checks, and the operator who runs the quarterly synthetic tests."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   1.65,
+   "Here's what the guide gives you."
+  ],
+  [
+   1.7,
+   3.35,
+   "Read the audit status in Exchange Online PowerShell."
+  ],
+  [
+   5.05,
+   6.55,
+   "Learn says that in Security and Compliance PowerShell the same property always reads false, so the shell matters."
+  ],
+  [
+   11.6,
+   2.375,
+   "List the audit retention policies."
+  ],
+  [
+   13.975,
+   6.638,
+   "And search the test user's label events from the last four hours; the A I step searches Copilot interactions too."
+  ],
+  [
+   20.613,
+   8.812,
+   "The Information Protection book supplies the test itself: as the test user, in Office for the web, apply a label to a test document, and then remove it."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   3.6,
+   "These are the facts from Microsoft Learn that the code depends on."
+  ],
+  [
+   3.65,
+   3.35,
+   "Read the audit status in Exchange Online PowerShell."
+  ],
+  [
+   7.0,
+   7.787,
+   "Office for the web records label applied and label removed under file sensitivity label operations; desktop apps use different names."
+  ],
+  [
+   14.787,
+   2.7,
+   "Copilot records a Copilot interaction."
+  ],
+  [
+   17.488,
+   3.087,
+   "Learn gives no guaranteed latency for audit search."
+  ],
+  [
+   20.575,
+   3.575,
+   "Searching needs the View-Only Audit Logs or Audit Logs role."
+  ],
+  [
+   24.15,
+   10.562,
+   "And in G C C, Learn's planning page lists Audit Standard and Audit Premium, with one-year and ten-year retention, as available, with audit search enhancements on the engineering backlog."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   1.988,
+   "What does the guide's step leave to you?"
+  ],
+  [
+   2.038,
+   1.05,
+   "Two things."
+  ],
+  [
+   3.087,
+   2.013,
+   "First, when the test started."
+  ],
+  [
+   5.1,
+   3.138,
+   "Without a start time, found says nothing about delay."
+  ],
+  [
+   8.238,
+   7.15,
+   "Learn gives no guaranteed latency for audit search, so the plan sets the program's own target, four hours in the fixtures."
+  ],
+  [
+   15.387,
+   9.312,
+   "Second, one record: the search, the operations expected, the start time and the events found, all in one file that the evidence record can hash."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   2.9,
+   "The first script records the search with its test."
+  ],
+  [
+   2.95,
+   11.562,
+   "It connects to Exchange Online PowerShell through the runner from Chapter 2, runs the unified audit log search for the test user and the plan's operations, from the test's start until now, and disconnects."
+  ],
+  [
+   14.512,
+   10.775,
+   "Then it writes one file: when the test started, when the search ran, the user, the operations expected, and each event found, with its time, user, operation and record type."
+  ],
+  [
+   25.288,
+   6.162,
+   "Because it names one test user and one start time, those events can't be mistaken for anything but a test."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   4.175,
+   "The second script, the audit check, writes three kinds of rows."
+  ],
+  [
+   4.225,
+   4.625,
+   "A U D 01 says ingestion is on, read from the audit status export."
+  ],
+  [
+   8.85,
+   5.0,
+   "If it reads false, it fails, and says to read it in Exchange Online PowerShell."
+  ],
+  [
+   13.85,
+   4.625,
+   "One R E T row for each retention policy the plan names, with its duration."
+  ],
+  [
+   18.475,
+   5.912,
+   "And one S Y N row for each expected operation: found, and how many hours after the start."
+  ],
+  [
+   24.387,
+   1.812,
+   "Later than the target fails."
+  ],
+  [
+   26.2,
+   3.038,
+   "With no search given, there's a single information row."
+  ],
+  [
+   29.238,
+   5.638,
+   "The timing goes into a synthetic C S V, and the search file is copied into the run folder."
+  ],
+  [
+   34.875,
+   4.362,
+   "The chapter's tests cover ingestion off, the late event and the search record."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   1.113,
+   "Who's involved?"
+  ],
+  [
+   1.163,
+   2.312,
+   "The developer owns the audit checks."
+  ],
+  [
+   3.475,
+   6.85,
+   "The operator runs the synthetic test after ring 1, after ring 3, and every quarter, each with its search file."
+  ],
+  [
+   10.325,
+   4.275,
+   "And the security officer keeps the search file, the timing and the results."
+  ],
+  [
+   14.6,
+   6.062,
+   "One caution: Lab 1 reads fictional fixtures, and the kit searches only the test user's events."
+  ],
+  [
+   20.663,
+   2.663,
+   "It doesn't route audit data to the log platform."
+  ],
+  [
+   23.325,
+   6.9,
+   "The Security Operations and Telemetry book does that, and the guide's pass also asks that the same events be found there."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   5.175,
+   "Lab 1 needs PowerShell 7 point 1 or later with Pester 5, and no tenant."
+  ],
+  [
+   5.225,
+   3.275,
+   "Go to the kit's folder, then make this run's results folder."
+  ],
+  [
+   8.5,
+   7.425,
+   "Its name is the time you start, in U T C, so each run keeps its own results, and running the lab again never overwrites them."
+  ],
+  [
+   15.925,
+   6.7,
+   "The data's date is set separately, with an as-of time that stays the same, so every run's results match the chapter."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   5.888,
+   "Step 1 searches the fixture tenant's audit log for the test user, as if the test started at nine in the morning."
+  ],
+  [
+   5.938,
+   2.275,
+   "Three events, written to one file."
+  ],
+  [
+   8.213,
+   3.175,
+   "Step 2 checks audit against the plan, with that search."
+  ],
+  [
+   11.387,
+   4.162,
+   "Ingestion is on, and the one-year retention policy is in place."
+  ],
+  [
+   15.55,
+   7.0,
+   "The applied label appeared an hour and a bit after the start, and the Copilot interaction in under an hour: both in time."
+  ],
+  [
+   22.55,
+   2.325,
+   "But S Y N 02 fails."
+  ],
+  [
+   24.875,
+   5.912,
+   "The label removal appeared five and a half hours after the test started, past the four-hour target."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   2.288,
+   "Step 3 reads the timing file."
+  ],
+  [
+   2.337,
+   9.425,
+   "Each operation, whether it was found, when it was created, and how many hours after the start: one point two, five point five, and point eight."
+  ],
+  [
+   11.762,
+   2.375,
+   "That one late event is the point of the lab."
+  ],
+  [
+   14.137,
+   4.175,
+   "It was found, but not in time, and the record says so either way."
+  ],
+  [
+   18.312,
+   3.962,
+   "Step 4 runs the chapter's tests: three pass, none fail."
+  ],
+  [
+   22.275,
+   3.825,
+   "There's nothing to clean up; this run's results stay in its own folder."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   7.412,
+   "Lab 2 uses a test tenant, never production, with a test user licensed for Office for the web and a test document in a test site."
+  ],
+  [
+   7.463,
+   3.85,
+   "The operator needs the View-Only Audit Logs or Audit Logs role."
+  ],
+  [
+   11.312,
+   10.387,
+   "First, run the test itself in the browser: as the test user, open the document, apply a label, save, remove the label, save, and note the time you started."
+  ],
+  [
+   21.7,
+   2.513,
+   "After an hour or more, search for it."
+  ],
+  [
+   24.212,
+   1.512,
+   "Then export and check."
+  ],
+  [
+   25.725,
+   6.125,
+   "A synthetic row that fails as not found may only be late, so search again before you treat it as a gap."
+  ],
+  [
+   31.85,
+   3.362,
+   "The label was already removed, so nothing else to back out."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   11.537,
+   "Here's what the check supports: five controls from nist's catalog, A U 2, A U 12, A U 6, A U 11 and S I 4, and the two fed-ramp indicators the chapter pairs with them."
+  ],
+  [
+   11.588,
+   4.475,
+   "The security officer keeps the search file, the timing file and the results."
+  ],
+  [
+   16.062,
+   6.35,
+   "Because the search is written with its test record, an assessor sees what was done, when, and what the log showed."
+  ],
+  [
+   22.413,
+   5.225,
+   "The check supports these controls; the agency's assessor decides whether each is satisfied."
+  ]
+ ],
+ "14": [
+  [
+   0.1,
+   1.238,
+   "What goes wrong?"
+  ],
+  [
+   1.288,
+   7.85,
+   "Someone \"fixes\" audit because it read false in the wrong shell; the export reads it in Exchange Online PowerShell, where Learn says to."
+  ],
+  [
+   9.137,
+   6.162,
+   "A late event gets treated as missing; search again before you record a gap, and record the timing either way."
+  ],
+  [
+   15.3,
+   6.325,
+   "And the test user's events get read as something other than a test; the search names one test user and one start time."
+  ]
+ ],
+ "15": [
+  [
+   0.1,
+   1.575,
+   "Here's what done looks like."
+  ],
+  [
+   1.625,
+   5.525,
+   "The plan's retention policies and synthetic operations are filled in from the evidence contract."
+  ],
+  [
+   7.15,
+   5.963,
+   "A synthetic test runs after ring 1, after ring 3, and every quarter, each with its search file."
+  ],
+  [
+   13.113,
+   2.725,
+   "And the same events are found in the log platform."
+  ],
+  [
+   15.838,
+   4.312,
+   "Next, Chapter 8: drift, metrics and the monthly evidence run."
+  ],
+  [
+   20.15,
+   1.262,
+   "Thanks for watching."
+  ]
+ ]
+}

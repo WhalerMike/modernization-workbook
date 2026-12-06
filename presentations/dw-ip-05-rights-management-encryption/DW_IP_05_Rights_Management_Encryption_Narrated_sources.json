@@ -1,0 +1,46 @@
+[
+ {
+  "slide": 3,
+  "title": "What the guide and Microsoft Learn give you",
+  "links": [
+   {
+    "text": "Exchange Online for US government",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#exchange-online-for-us-government"
+   }
+  ]
+ },
+ {
+  "slide": 4,
+  "title": "What the guide leaves to you",
+  "links": [
+   {
+    "text": "mail flow rules",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-mail-flow-rules-encrypt-email"
+   }
+  ]
+ },
+ {
+  "slide": 6,
+  "title": "A mail flow rule's stage and its mode",
+  "links": [
+   {
+    "text": "mail flow rules",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-mail-flow-rules-encrypt-email"
+   }
+  ]
+ },
+ {
+  "slide": 11,
+  "title": "Federal requirements and the evidence",
+  "links": [
+   {
+    "text": "NIST SP 800-53 Rev. 5",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#sp-800-53"
+   },
+   {
+    "text": "Key Security Indicators",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-ksi"
+   }
+  ]
+ }
+]

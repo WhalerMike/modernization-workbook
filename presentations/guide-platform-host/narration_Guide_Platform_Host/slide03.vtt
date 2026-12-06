@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.937
+Here is the host at a glance.
+
+2
+00:00:01.937 --> 00:00:06.237
+One Windows Server 2025 machine,
+domain-joined in its own O U.
+
+3
+00:00:06.237 --> 00:00:11.233
+I I S answers on four four three, with
+one rewrite rule to Gitea on loopback,
+
+4
+00:00:11.233 --> 00:00:15.812
+port three thousand; Gitea runs its
+own S S H server on two two two two.
+
+5
+00:00:15.812 --> 00:00:18.874
+The service runs as a group
+managed service account.
+
+6
+00:00:18.874 --> 00:00:24.338
+The database is PostgreSQL in full
+production, or SQLite on a single host.
+
+7
+00:00:24.338 --> 00:00:28.287
+People sign in through Active
+Directory over L D A P S,
+
+8
+00:00:28.287 --> 00:00:30.675
+or Entra I D over OpenID Connect.
+
+9
+00:00:30.675 --> 00:00:35.550
+Azure Arc and its monitoring run in
+commercial Azure, as a documented exception.
+
+10
+00:00:35.550 --> 00:00:37.518
+And recovery is a cold standby:
+
+11
+00:00:37.518 --> 00:00:41.620
+a twenty-four-hour recovery point
+and a four-hour recovery time.

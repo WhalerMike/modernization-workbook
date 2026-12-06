@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.025
+Here's what the runbook
+supports, from NIST's catalog.
+
+2
+00:00:03.025 --> 00:00:05.216
+The preflight and the runs under a change
+
+3
+00:00:05.216 --> 00:00:07.787
+record support configuration
+change control.
+
+4
+00:00:07.787 --> 00:00:10.700
+The scheduled run supports
+continuous monitoring.
+
+5
+00:00:10.700 --> 00:00:13.525
+The chapter pairs one
+FedRAMP indicator with them.
+
+6
+00:00:13.525 --> 00:00:18.566
+The security officer keeps the preflight,
+export, check and summary records,
+
+7
+00:00:18.566 --> 00:00:21.687
+with the change record,
+and the go or no-go output.
+
+8
+00:00:21.687 --> 00:00:23.844
+The runbook supports these controls;
+
+9
+00:00:23.844 --> 00:00:27.120
+the agency's assessor decides
+whether each is satisfied.

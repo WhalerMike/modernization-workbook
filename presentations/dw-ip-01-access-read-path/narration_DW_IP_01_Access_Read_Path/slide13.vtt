@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.475
+These are the facts the code depends on.
+
+2
+00:00:02.475 --> 00:00:06.217
+Security and Compliance
+and Exchange Online need no
+
+3
+00:00:06.217 --> 00:00:10.354
+connection address in Microsoft
+365 or Microsoft 365 G C C.
+
+4
+00:00:10.354 --> 00:00:14.663
+Get Connection Information
+returns the tenant I D, the state,
+
+5
+00:00:14.663 --> 00:00:20.437
+and whether the session is Security and
+Compliance, from module version 3 onward.
+
+6
+00:00:20.437 --> 00:00:25.225
+Get Role Group Member takes an identity,
+and its page lists no output properties.
+
+7
+00:00:25.225 --> 00:00:28.020
+And on security groups
+in Purview role groups,
+
+8
+00:00:28.020 --> 00:00:31.991
+Learn's wording supports them
+only in commercial organizations,
+
+9
+00:00:31.991 --> 00:00:36.257
+and G C C is unclear, so the program
+uses individual users and a register,
+
+10
+00:00:36.257 --> 00:00:39.140
+as the book Information
+Protection describes.

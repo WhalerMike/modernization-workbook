@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.062
+Gate 7 makes protection
+work where the files live.
+
+2
+00:00:03.062 --> 00:00:08.183
+Until label integration is on,
+SharePoint and OneDrive can't search,
+
+3
+00:00:08.183 --> 00:00:12.338
+scan, co-author or apply D L
+P to the files labels encrypt.
+
+4
+00:00:12.338 --> 00:00:17.645
+So this gate turns it on, with P D F
+support; moves every legacy I R M library to
+
+5
+00:00:17.645 --> 00:00:23.213
+labels, or records it with a date; and
+turns on co-authoring for encrypted files.
+
+6
+00:00:23.213 --> 00:00:26.968
+The validate step reads two tenant
+settings in the SharePoint shell
+
+7
+00:00:26.968 --> 00:00:30.725
+and one in Security and Compliance,
+and passes when all three are true.
+
+8
+00:00:30.725 --> 00:00:33.037
+Then the book's eight labeled-file tests.
+
+9
+00:00:33.037 --> 00:00:37.942
+One danger: encrypt SharePoint files with
+user-defined permissions and the services
+
+10
+00:00:37.942 --> 00:00:42.380
+can't process them, so use administrator-defined
+permissions for file labels.

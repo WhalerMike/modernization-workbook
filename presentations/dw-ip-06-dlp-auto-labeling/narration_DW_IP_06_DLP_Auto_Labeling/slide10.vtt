@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.538
+Step 3 runs the auto-labeling check.
+
+2
+00:00:02.538 --> 00:00:05.512
+Batch 1 is enabled, as
+its enforce stage says.
+
+3
+00:00:05.512 --> 00:00:09.188
+Batch 2 is enabled too, but the
+plan still has it in simulation:
+
+4
+00:00:09.188 --> 00:00:12.863
+it's labeling content without
+the approval the plan records.
+
+5
+00:00:12.863 --> 00:00:17.225
+The drift run in Chapter 8 shows it
+moved this month, with no change ticket.
+
+6
+00:00:17.225 --> 00:00:19.982
+No exported policy is
+missing from the plan,
+
+7
+00:00:19.982 --> 00:00:25.113
+and the custom sensitive information type,
+Contoso Case Number, is in the catalog.
+
+8
+00:00:25.113 --> 00:00:29.213
+Step 4 runs the chapter's tests:
+three passed, none failed.
+
+9
+00:00:29.213 --> 00:00:32.400
+Nothing to clean up; the
+results stay in the run folder.

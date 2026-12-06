@@ -1,0 +1,63 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.125
+Step 2 builds the service.
+
+2
+00:00:02.125 --> 00:00:04.669
+I I S goes on with the WebSocket protocol,
+
+3
+00:00:04.669 --> 00:00:09.150
+which Gitea's documentation says A
+R R needs to proxy its live updates.
+
+4
+00:00:09.150 --> 00:00:12.550
+Then U R L Rewrite and A
+R R, from the manifest.
+
+5
+00:00:12.550 --> 00:00:16.244
+Gitea's settings bind it to
+loopback, require sign-in, turn off
+
+6
+00:00:16.244 --> 00:00:20.750
+browser-edited hooks, and turn off
+Actions, which Gitea turns on by default.
+
+7
+00:00:20.750 --> 00:00:25.388
+The service is registered with s c dot
+exe under the managed service account.
+
+8
+00:00:25.388 --> 00:00:30.025
+On the front door, the default site is
+stopped, so nothing answers on port eighty.
+
+9
+00:00:30.025 --> 00:00:32.945
+One rewrite rule sends
+everything to loopback,
+
+10
+00:00:32.945 --> 00:00:37.137
+and A R R's host rewrite is off, or
+redirects send browsers to loopback.
+
+11
+00:00:37.137 --> 00:00:40.110
+One surprise from the lab:
+a refused unsigned push
+
+12
+00:00:40.110 --> 00:00:42.938
+reaches the client as an
+internal server error.
+
+13
+00:00:42.938 --> 00:00:44.663
+Gitea's own log says why.

@@ -1,0 +1,46 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.656
+Here's what this check supports,
+from NIST's control catalog:
+
+2
+00:00:03.656 --> 00:00:07.430
+key establishment and management,
+cryptographic protection,
+
+3
+00:00:07.430 --> 00:00:12.582
+protection of information at rest, and
+transmission confidentiality and integrity;
+
+4
+00:00:12.582 --> 00:00:16.138
+and, for recovery, separation
+of duties and least privilege.
+
+5
+00:00:16.138 --> 00:00:19.019
+The chapter lines these up
+with three of FedRAMP's
+
+6
+00:00:19.019 --> 00:00:21.549
+key security indicators,
+shown on the slide.
+
+7
+00:00:21.549 --> 00:00:26.285
+The information system security officer
+keeps the results, the mail flow rule table,
+
+8
+00:00:26.285 --> 00:00:30.750
+and the privileged identity management
+activation history for each recovery.
+
+9
+00:00:30.750 --> 00:00:34.200
+The check supports these
+controls; the assessor decides.

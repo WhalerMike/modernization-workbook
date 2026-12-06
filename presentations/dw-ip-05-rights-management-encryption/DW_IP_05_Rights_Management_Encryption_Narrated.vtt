@@ -1,0 +1,639 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.863
+This is Chapter 5: Rights
+Management and message encryption.
+
+4
+00:00:09.863 --> 00:00:13.788
+The recovery procedure ends by
+turning the super user feature off.
+
+5
+00:00:13.788 --> 00:00:16.687
+The check is there for the day
+someone forgets the last step.
+
+6
+00:00:16.687 --> 00:00:21.208
+We'll start from the guide's validate steps,
+read what the protection check writes,
+
+7
+00:00:21.208 --> 00:00:25.525
+from the Rights Management service to
+each mail flow rule and co-authoring on
+
+8
+00:00:25.525 --> 00:00:29.573
+encrypted files, and walk two labs:
+one on fixtures that finds four faults,
+
+9
+00:00:29.573 --> 00:00:33.013
+and one against a test tenant
+just after a rehearsed recovery.
+
+10
+00:00:33.013 --> 00:00:35.632
+The chapter has been
+reviewed and approved;
+
+11
+00:00:35.632 --> 00:00:38.990
+the code is illustrative,
+tested against fixtures.
+
+12
+00:00:42.790 --> 00:00:44.728
+Why does this chapter need code?
+
+13
+00:00:44.728 --> 00:00:46.078
+Because of one setting.
+
+14
+00:00:46.078 --> 00:00:49.966
+The super user feature is a standing
+ability to decrypt everything.
+
+15
+00:00:49.966 --> 00:00:54.096
+The recovery procedure turns it on for
+a recovery and ends by turning it off,
+
+16
+00:00:54.096 --> 00:00:57.627
+and the check is there for the day
+someone forgets that last step.
+
+17
+00:00:57.627 --> 00:01:01.115
+It's the one check in this chapter
+that can't wait for the monthly run.
+
+18
+00:01:01.115 --> 00:01:04.836
+By the end, you can say whether anyone
+can decrypt everything right now,
+
+19
+00:01:04.836 --> 00:01:08.365
+and whether each approved message
+scenario encrypts as designed.
+
+20
+00:01:08.365 --> 00:01:11.319
+It's for the developer who
+owns the protection checks,
+
+21
+00:01:11.319 --> 00:01:13.902
+and the platform owner who runs recovery.
+
+22
+00:01:17.700 --> 00:01:19.225
+Here's the starting point.
+
+23
+00:01:19.225 --> 00:01:23.857
+For Rights Management, the guide reads
+the service, the super user feature
+
+24
+00:01:23.857 --> 00:01:28.462
+and the super user list, and passes on
+enabled, disabled, and nobody listed.
+
+25
+00:01:28.462 --> 00:01:33.161
+For message encryption, it reads the I
+R M configuration, runs the I R M test,
+
+26
+00:01:33.161 --> 00:01:37.546
+and lists the mail flow rules:
+licensing on, an overall result of pass,
+
+27
+00:01:37.546 --> 00:01:40.600
+and each scenario's rule
+enabled and enforcing.
+
+28
+00:01:40.600 --> 00:01:44.562
+For co-authoring, it reads one
+policy setting, which must be true.
+
+29
+00:01:44.562 --> 00:01:48.416
+Microsoft Learn adds a detail that
+shapes the recovery procedure:
+
+30
+00:01:48.416 --> 00:01:51.710
+turning the super user feature
+off doesn't remove anyone
+
+31
+00:01:51.710 --> 00:01:55.074
+from the super user list, so
+the procedure removes them too.
+
+32
+00:01:55.074 --> 00:01:57.909
+And Learn's G C C pages
+list message encryption,
+
+33
+00:01:57.909 --> 00:02:02.110
+advanced message encryption and
+mail flow rules as available.
+
+34
+00:02:05.910 --> 00:02:07.610
+What does the guide leave to you?
+
+35
+00:02:07.610 --> 00:02:10.297
+First, the super user state in one read.
+
+36
+00:02:10.297 --> 00:02:14.944
+Microsoft Learn's configuration cmdlet
+for the Rights Management service returns
+
+37
+00:02:14.944 --> 00:02:17.599
+whether super users are
+enabled, and who they are,
+
+38
+00:02:17.599 --> 00:02:21.184
+with the rest of the configuration,
+so the export already holds it.
+
+39
+00:02:21.184 --> 00:02:23.735
+Second, what each mail
+flow rule should be.
+
+40
+00:02:23.735 --> 00:02:27.236
+The plan gives each rule a stage,
+audit, enforce or retired,
+
+41
+00:02:27.236 --> 00:02:31.930
+and the template it applies, as the book
+Information Protection stages them:
+
+42
+00:02:31.930 --> 00:02:34.835
+a rule starts in audit
+mode and moves to enforce.
+
+43
+00:02:34.835 --> 00:02:37.748
+Third, the I R M test stays manual.
+
+44
+00:02:37.748 --> 00:02:40.465
+It sends a test message
+between two mailboxes,
+
+45
+00:02:40.465 --> 00:02:44.700
+so it isn't a read of configuration,
+and the kit leaves it to the guide.
+
+46
+00:02:48.500 --> 00:02:51.163
+The protection check
+writes one row per check.
+
+47
+00:02:51.163 --> 00:02:55.449
+Three for Rights Management: the
+service's state, the super user feature,
+
+48
+00:02:55.449 --> 00:03:00.300
+which the plan has disabled at rest, and
+the super user list, which should be empty.
+
+49
+00:03:00.300 --> 00:03:02.911
+If the Rights Management
+read was turned off,
+
+50
+00:03:02.911 --> 00:03:07.075
+the first row is information only, and
+says to run the guide's gate by hand.
+
+51
+00:03:07.075 --> 00:03:10.025
+One row for the I R M
+settings the plan names.
+
+52
+00:03:10.025 --> 00:03:14.364
+One per message encryption configuration,
+for its planned properties,
+
+53
+00:03:14.364 --> 00:03:17.600
+such as one-time passcodes on
+and social I D sign-in off.
+
+54
+00:03:17.600 --> 00:03:22.125
+One per planned mail flow rule, for
+its state, its mode and its template.
+
+55
+00:03:22.125 --> 00:03:24.813
+And one for co-authoring
+on encrypted files.
+
+56
+00:03:24.813 --> 00:03:27.480
+The rule table is written alongside.
+
+57
+00:03:31.280 --> 00:03:34.430
+Here's how a rule's stage becomes
+something the check can read.
+
+58
+00:03:34.430 --> 00:03:38.115
+Microsoft Learn gives mail
+flow rules test modes:
+
+59
+00:03:38.115 --> 00:03:41.942
+audit, and audit and notify,
+test a rule; enforce acts.
+
+60
+00:03:41.942 --> 00:03:46.367
+So a rule the plan has at the audit stage
+must be enabled, in either test mode.
+
+61
+00:03:46.367 --> 00:03:50.006
+A rule at the enforce stage
+must be enabled, in enforce.
+
+62
+00:03:50.006 --> 00:03:52.317
+And a retired rule must be disabled.
+
+63
+00:03:52.317 --> 00:03:54.389
+The check compares the template too,
+
+64
+00:03:54.389 --> 00:03:57.705
+so a rule that enforces the
+wrong protection fails as well.
+
+65
+00:03:57.705 --> 00:04:02.130
+A rule left in audit after its ring
+is exactly what these rows catch.
+
+66
+00:04:05.930 --> 00:04:07.043
+Who's involved?
+
+67
+00:04:07.043 --> 00:04:09.493
+The developer owns the protection checks.
+
+68
+00:04:09.493 --> 00:04:11.649
+The platform owner runs recovery,
+
+69
+00:04:11.649 --> 00:04:15.498
+and recovery's last step turns
+the super user feature off and,
+
+70
+00:04:15.498 --> 00:04:20.118
+because turning it off doesn't empty
+the list, removes the super users too.
+
+71
+00:04:20.118 --> 00:04:24.337
+The information system security officer
+keeps the results, the rule table,
+
+72
+00:04:24.337 --> 00:04:28.830
+and the privileged identity management
+activation history for each recovery.
+
+73
+00:04:28.830 --> 00:04:30.605
+One caution from the chapter.
+
+74
+00:04:30.605 --> 00:04:35.393
+Microsoft Learn's G C C page doesn't yet
+specify whether the super user feature is
+
+75
+00:04:35.393 --> 00:04:37.933
+available, so confirm
+it in the test tenant
+
+76
+00:04:37.933 --> 00:04:40.930
+before the recovery
+procedure depends on it.
+
+77
+00:04:44.730 --> 00:04:48.255
+Lab 1 runs on the kit's fictional
+fixtures, with no tenant.
+
+78
+00:04:48.255 --> 00:04:50.369
+In PowerShell 7, in the kit's folder,
+
+79
+00:04:50.369 --> 00:04:54.155
+make the run's results folder,
+then run the protection check.
+
+80
+00:04:54.155 --> 00:04:56.130
+Eight rows, and four fail.
+
+81
+00:04:56.130 --> 00:05:00.598
+The super user feature is enabled: a
+standing ability to decrypt everything,
+
+82
+00:05:00.598 --> 00:05:04.215
+and the message says to run the
+recovery procedure's last step,
+
+83
+00:05:04.215 --> 00:05:06.343
+or explain the open recovery ticket.
+
+84
+00:05:06.343 --> 00:05:09.890
+And recovery dot operator is
+still a standing super user:
+
+85
+00:05:09.890 --> 00:05:12.154
+the last step of a recovery wasn't run.
+
+86
+00:05:12.154 --> 00:05:16.068
+Social I D sign-in is on,
+which the program turned off.
+
+87
+00:05:16.068 --> 00:05:20.818
+And the partner Do Not Forward rule is
+still in audit, though its stage is enforce.
+
+88
+00:05:20.818 --> 00:05:26.400
+The service, the I R M settings, the external
+encryption rule and co-authoring pass.
+
+89
+00:05:30.200 --> 00:05:32.700
+Step 2 reads the mail flow rule table.
+
+90
+00:05:32.700 --> 00:05:36.313
+Two rules, both at the enforce
+stage and both enabled.
+
+91
+00:05:36.313 --> 00:05:40.888
+The external encryption rule is in enforce
+mode, applying the Encrypt template.
+
+92
+00:05:40.888 --> 00:05:44.396
+The partner Do Not Forward rule
+applies the right template,
+
+93
+00:05:44.396 --> 00:05:47.475
+but it's still in audit mode,
+so it tests and doesn't act.
+
+94
+00:05:47.475 --> 00:05:48.588
+That's the fault.
+
+95
+00:05:48.588 --> 00:05:52.241
+Step 3 runs the chapter's tests,
+which cover the faults and the
+
+96
+00:05:52.241 --> 00:05:56.113
+case where Rights Management wasn't
+read: two passed, none failed.
+
+97
+00:05:56.113 --> 00:05:59.610
+Nothing to clean up; the
+results stay in the run folder.
+
+98
+00:06:03.410 --> 00:06:05.880
+Lab 2 uses a test
+tenant, never production,
+
+99
+00:06:05.880 --> 00:06:09.222
+where the book's recovery
+procedure has been rehearsed.
+
+100
+00:06:09.222 --> 00:06:12.272
+Your settings file turns the
+Rights Management read on.
+
+101
+00:06:12.272 --> 00:06:13.673
+Export and check.
+
+102
+00:06:13.673 --> 00:06:17.211
+After a completed recovery,
+the super user rows pass.
+
+103
+00:06:17.211 --> 00:06:20.768
+Run it again during a rehearsal,
+after the feature is enabled
+
+104
+00:06:20.768 --> 00:06:24.398
+and before the last step, and they
+fail: that's the check working.
+
+105
+00:06:24.398 --> 00:06:28.838
+Then run the test the kit leaves to
+you: in Exchange Online PowerShell,
+
+106
+00:06:28.838 --> 00:06:32.422
+the I R M test between two test
+mailboxes, and disconnect.
+
+107
+00:06:32.422 --> 00:06:36.680
+Back it out by removing the output
+folder; nothing changed in the tenant.
+
+108
+00:06:40.480 --> 00:06:44.036
+Here's what this check supports,
+from NIST's control catalog:
+
+109
+00:06:44.036 --> 00:06:47.810
+key establishment and management,
+cryptographic protection,
+
+110
+00:06:47.810 --> 00:06:52.962
+protection of information at rest, and
+transmission confidentiality and integrity;
+
+111
+00:06:52.962 --> 00:06:56.518
+and, for recovery, separation
+of duties and least privilege.
+
+112
+00:06:56.518 --> 00:06:59.399
+The chapter lines these up
+with three of FedRAMP's
+
+113
+00:06:59.399 --> 00:07:01.929
+key security indicators,
+shown on the slide.
+
+114
+00:07:01.929 --> 00:07:06.665
+The information system security officer
+keeps the results, the mail flow rule table,
+
+115
+00:07:06.665 --> 00:07:11.130
+and the privileged identity management
+activation history for each recovery.
+
+116
+00:07:11.130 --> 00:07:14.880
+The check supports these
+controls; the assessor decides.
+
+117
+00:07:18.680 --> 00:07:19.930
+What can go wrong?
+
+118
+00:07:19.930 --> 00:07:22.842
+The super user feature
+left on after a recovery.
+
+119
+00:07:22.842 --> 00:07:24.820
+The two super user rows catch it,
+
+120
+00:07:24.820 --> 00:07:28.243
+and the drift run in Chapter
+8 raises it to priority one.
+
+121
+00:07:28.243 --> 00:07:30.552
+A rule left in audit after its ring:
+
+122
+00:07:30.552 --> 00:07:34.017
+the mail flow rule rows,
+checked by stage, catch that.
+
+123
+00:07:34.017 --> 00:07:37.468
+And treating the service row's
+information result as a pass.
+
+124
+00:07:37.468 --> 00:07:38.479
+It isn't one.
+
+125
+00:07:38.479 --> 00:07:43.070
+It means the Rights Management read was
+off, so run the guide's gate by hand.
+
+126
+00:07:46.870 --> 00:07:48.445
+Here's what done looks like.
+
+127
+00:07:48.445 --> 00:07:51.653
+The plan's Rights Management,
+I R M, message encryption,
+
+128
+00:07:51.653 --> 00:07:56.095
+mail flow rule and policy settings
+are filled from the decision records.
+
+129
+00:07:56.095 --> 00:07:59.608
+The Rights Management rows pass
+after a rehearsed recovery.
+
+130
+00:07:59.608 --> 00:08:03.183
+And the I R M test passes,
+and is filed with the export.
+
+131
+00:08:03.183 --> 00:08:07.566
+Next, Chapter 6 turns to D L P and
+auto-labeling: each policy held to
+
+132
+00:08:07.566 --> 00:08:12.445
+the stage its approval gave it, and
+every exception held to the register.
+
+133
+00:08:12.445 --> 00:08:13.720
+Thanks for watching.

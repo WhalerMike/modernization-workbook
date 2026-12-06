@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.975
+These are the facts the code depends
+on, all from Microsoft Learn.
+
+2
+00:00:03.975 --> 00:00:07.327
+Get Label runs only in Security
+and Compliance PowerShell,
+
+3
+00:00:07.327 --> 00:00:10.313
+and a switch expands label
+actions into properties.
+
+4
+00:00:10.313 --> 00:00:14.956
+Export Content Explorer Data returns
+a total count and paging fields,
+
+5
+00:00:14.956 --> 00:00:16.637
+one type or label per call.
+
+6
+00:00:16.637 --> 00:00:22.490
+Exchange Online Management 3.10
+and later need PowerShell 7.6,
+
+7
+00:00:22.490 --> 00:00:27.424
+and A I P Service needs 3.1
+for PowerShell 7.4 and later.
+
+8
+00:00:27.424 --> 00:00:31.513
+App-only sign-in takes a certificate
+thumbprint, an app I D and the
+
+9
+00:00:31.513 --> 00:00:35.987
+primary on-microsoft domain, and the
+thumbprint works only on Windows.
+
+10
+00:00:35.987 --> 00:00:40.308
+And Connect A I P Service's syntax
+lists no certificate parameter set,
+
+11
+00:00:40.308 --> 00:00:45.410
+while one of its examples uses a certificate,
+so the kit keeps that read delegated.

@@ -1,0 +1,46 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.700
+These are the facts from Microsoft
+Learn that the code depends on.
+
+2
+00:00:03.700 --> 00:00:08.703
+App-only connections to Exchange Online
+and to Security and Compliance PowerShell
+
+3
+00:00:08.703 --> 00:00:13.106
+take a certificate thumbprint, an app
+I D and the organization, which is the
+
+4
+00:00:13.106 --> 00:00:17.725
+primary on-microsoft dot com domain, and
+the thumbprint works only in Windows.
+
+5
+00:00:17.725 --> 00:00:20.624
+The Exchange Online
+module from version three
+
+6
+00:00:20.624 --> 00:00:23.300
+point ten needs PowerShell
+seven point six.
+
+7
+00:00:23.300 --> 00:00:26.215
+The Rights Management
+module needs version three
+
+8
+00:00:26.215 --> 00:00:29.200
+point one for PowerShell
+seven point four and later.
+
+9
+00:00:29.200 --> 00:00:33.480
+And the connection information command
+needs module version three or later.

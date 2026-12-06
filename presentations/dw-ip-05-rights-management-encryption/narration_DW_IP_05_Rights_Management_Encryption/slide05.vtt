@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.763
+The protection check
+writes one row per check.
+
+2
+00:00:02.763 --> 00:00:07.049
+Three for Rights Management: the
+service's state, the super user feature,
+
+3
+00:00:07.049 --> 00:00:11.900
+which the plan has disabled at rest, and
+the super user list, which should be empty.
+
+4
+00:00:11.900 --> 00:00:14.511
+If the Rights Management
+read was turned off,
+
+5
+00:00:14.511 --> 00:00:18.675
+the first row is information only, and
+says to run the guide's gate by hand.
+
+6
+00:00:18.675 --> 00:00:21.625
+One row for the I R M
+settings the plan names.
+
+7
+00:00:21.625 --> 00:00:25.964
+One per message encryption configuration,
+for its planned properties,
+
+8
+00:00:25.964 --> 00:00:29.200
+such as one-time passcodes on
+and social I D sign-in off.
+
+9
+00:00:29.200 --> 00:00:33.725
+One per planned mail flow rule, for
+its state, its mode and its template.
+
+10
+00:00:33.725 --> 00:00:36.413
+And one for co-authoring
+on encrypted files.
+
+11
+00:00:36.413 --> 00:00:38.780
+The rule table is written alongside.

@@ -1,0 +1,72 @@
+[
+ {
+  "slide": 7,
+  "title": "Scene 2: one export, one shell at a time",
+  "links": [
+   {
+    "text": "Export-ContentExplorerData",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-export-contentexplorerdata"
+   }
+  ]
+ },
+ {
+  "slide": 11,
+  "title": "Try it: where the tax content is",
+  "links": [
+   {
+    "text": "Content Explorer",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-purview-content-explorer"
+   }
+  ]
+ },
+ {
+  "slide": 14,
+  "title": "Scene 4: the label's rights grow by one person",
+  "links": [
+   {
+    "text": "Learn about sensitivity labels",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-sensitivity-labels"
+   }
+  ]
+ },
+ {
+  "slide": 18,
+  "title": "Try it: the mail flow rules by stage",
+  "links": [
+   {
+    "text": "mail flow rules",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-mail-flow-rules-encrypt-email"
+   }
+  ]
+ },
+ {
+  "slide": 21,
+  "title": "Try it: auto-labeling and its approval",
+  "links": [
+   {
+    "text": "auto-labeling",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-auto-labeling"
+   }
+  ]
+ },
+ {
+  "slide": 26,
+  "title": "Scene 8: October against November",
+  "links": [
+   {
+    "text": "Book 20, Chapter 12",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/books/b20-information-protection/12-operations-and-evidence.html"
+   }
+  ]
+ },
+ {
+  "slide": 29,
+  "title": "Scene 9: test, then production",
+  "links": [
+   {
+    "text": "Book 20",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/books/b20-information-protection/index.html"
+   }
+  ]
+ }
+]

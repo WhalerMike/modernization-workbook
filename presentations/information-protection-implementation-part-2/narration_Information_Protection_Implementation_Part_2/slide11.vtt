@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.788
+How does the agency show that the telemetry,
+the route and the response all work?
+
+2
+00:00:04.788 --> 00:00:08.275
+With synthetic events, which
+the guide gathers into one list.
+
+3
+00:00:08.275 --> 00:00:12.687
+A label applied and removed, found in
+audit search and in the log platform.
+
+4
+00:00:12.687 --> 00:00:15.175
+A downgrade, with its justification.
+
+5
+00:00:15.175 --> 00:00:18.722
+A C U I file uploaded to a
+lower-labeled site, which raises a
+
+6
+00:00:18.722 --> 00:00:23.175
+sensitivity mismatch event and an
+email to the uploader and the owners.
+
+7
+00:00:23.175 --> 00:00:28.275
+A super user recovery, visible in the
+Rights Management admin log, then removed.
+
+8
+00:00:28.275 --> 00:00:30.887
+An encrypted message
+to an external tester.
+
+9
+00:00:30.887 --> 00:00:35.049
+Synthetic C U I sent out,
+blocked, with a D L P alert.
+
+10
+00:00:35.049 --> 00:00:38.662
+And a sensitive value in
+a Copilot prompt, refused.
+
+11
+00:00:38.662 --> 00:00:41.880
+They run on the operating
+cadence, under a change record.

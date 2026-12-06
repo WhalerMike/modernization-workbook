@@ -1,0 +1,40 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.338
+Why one export?
+
+2
+00:00:01.338 --> 00:00:04.463
+Because every later check
+reads a file, not the tenant.
+
+3
+00:00:04.463 --> 00:00:09.408
+That makes the export the one place the
+kit touches Purview, so it has three jobs:
+
+4
+00:00:09.408 --> 00:00:13.288
+it reads only, it reads the right
+tenant, and it says what it read.
+
+5
+00:00:13.288 --> 00:00:16.800
+By the end of this chapter you can
+say which files a snapshot holds,
+
+6
+00:00:16.800 --> 00:00:20.509
+which shell each came from, which
+optional reads were skipped and why,
+
+7
+00:00:20.509 --> 00:00:23.762
+and that the snapshot came from
+the tenant the settings name.
+
+8
+00:00:23.762 --> 00:00:27.700
+It's for the developer who owns the
+export and the operator who schedules it.

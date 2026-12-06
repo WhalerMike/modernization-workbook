@@ -1,0 +1,60 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.259
+Gate 10 is the floor
+everything else stands on:
+
+2
+00:00:03.259 --> 00:00:06.750
+audit is on, retained, and
+routed to the log platform.
+
+3
+00:00:06.750 --> 00:00:08.520
+One trap from Microsoft Learn:
+
+4
+00:00:08.520 --> 00:00:12.088
+read the ingestion setting in
+Exchange Online PowerShell.
+
+5
+00:00:12.088 --> 00:00:15.182
+In Security and Compliance
+it always reads false,
+
+6
+00:00:15.182 --> 00:00:18.125
+so a check there fails,
+or gets fixed needlessly.
+
+7
+00:00:18.125 --> 00:00:23.013
+Then the retention policies the evidence
+needs, each with its duration and priority.
+
+8
+00:00:23.013 --> 00:00:26.583
+Then the synthetic test: a label
+applied and removed has to be
+
+9
+00:00:26.583 --> 00:00:30.225
+found by search within the target
+time, and in the log platform.
+
+10
+00:00:30.225 --> 00:00:33.839
+And where a charter is signed,
+the insider risk and communication
+
+11
+00:00:33.839 --> 00:00:37.387
+compliance role groups hold only
+the people the register names.
+
+12
+00:00:37.387 --> 00:00:40.100
+Auditing is never turned
+off to undo anything.

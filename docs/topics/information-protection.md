@@ -70,8 +70,25 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | Video | Minutes |
 |---|---|
 | [Book 20 — Information Protection & Microsoft Purview: presentation](../presentations/watch.html?v=B20_Information_Protection_Narrated) | 16 |
+| [Building Information Protection — the story deck: One Tax Label, Every Check](../presentations/watch.html?v=IP_Story_One_Tax_Label_Narrated) | 19 |
+| [Implementation guide — Information Protection with Microsoft Purview, Part 1](../presentations/watch.html?v=Information_Protection_Implementation_Part_1_Narrated) | 9 |
+| [Implementation guide — Information Protection with Microsoft Purview, Part 2](../presentations/watch.html?v=Information_Protection_Implementation_Part_2_Narrated) | 9 |
 
 : Book and guide presentations {.striped .hover}
+
+| Video | Minutes |
+|---|---|
+| [Building Information Protection, Chapter 01 — Access and the Read Path: narrated tour](../presentations/watch.html?v=DW_IP_01_Access_Read_Path_Narrated) | 10 |
+| [Building Information Protection, Chapter 02 — The Baseline Export: narrated tour](../presentations/watch.html?v=DW_IP_02_Baseline_Export_Narrated) | 11 |
+| [Building Information Protection, Chapter 03 — The Data Inventory: narrated tour](../presentations/watch.html?v=DW_IP_03_Data_Inventory_Narrated) | 8 |
+| [Building Information Protection, Chapter 04 — Labels, Policies and Containers: narrated tour](../presentations/watch.html?v=DW_IP_04_Labels_Policies_Containers_Narrated) | 9 |
+| [Building Information Protection, Chapter 05 — Rights Management and Message Encryption: narrated tour](../presentations/watch.html?v=DW_IP_05_Rights_Management_Encryption_Narrated) | 8 |
+| [Building Information Protection, Chapter 06 — DLP and Auto-Labeling: narrated tour](../presentations/watch.html?v=DW_IP_06_DLP_Auto_Labeling_Narrated) | 9 |
+| [Building Information Protection, Chapter 07 — Audit and the Synthetic Events: narrated tour](../presentations/watch.html?v=DW_IP_07_Audit_Synthetic_Events_Narrated) | 8 |
+| [Building Information Protection, Chapter 08 — Drift, Metrics and the Monthly Evidence Run: narrated tour](../presentations/watch.html?v=DW_IP_08_Drift_Metrics_Evidence_Narrated) | 10 |
+| [Building Information Protection, Chapter 09 — Deploying to Test and Production: narrated tour](../presentations/watch.html?v=DW_IP_09_Deploying_Test_Production_Narrated) | 9 |
+
+: Developer workbook chapter tours {.striped .hover}
 
 ## Download {#download}
 
