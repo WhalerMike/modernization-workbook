@@ -85,10 +85,11 @@ The agency's plan and registers, and a monthly export of the tenant, feed seven 
 
 ## Version and revision history {#version-history}
 
-**Version 1.0**, in [edition 2026.12](../../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/information-protection).
+**Version 1.1**, in [edition 2026.12.1](../../../about/archive.md#edition-2026-12-1) (December 6, 2026). Every edition is kept on the [Archive](../../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/information-protection).
 
 | Version | Edition | Date | Changes |
 |---|---|---|---|
+| 1.1 | [2026.12.1](../../../about/archive.md#edition-2026-12-1) | 2026-12-06 | Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions ([#983](https://github.com/WhalerMike/modernization-workbook/pull/983)) |
 | 1.0 | [2026.12](../../../about/archive.md#edition-2026-12) | 2026-12-05 | Information Protection, phase 3: the learning path (five modules) ([#756](https://github.com/WhalerMike/modernization-workbook/pull/756)); Approve all waiting gated pages (Nov 25) ([#768](https://github.com/WhalerMike/modernization-workbook/pull/768)); Workbook labs: Information Protection ([#817](https://github.com/WhalerMike/modernization-workbook/pull/817)); Approve the lab pages from the procedure rollout (105 pages) ([#828](https://github.com/WhalerMike/modernization-workbook/pull/828)); Labs: show the summaries the kits print as formatted tables ([#853](https://github.com/WhalerMike/modernization-workbook/pull/853)); Read-only Lab 2s point to the production assessments; labs still never touch production ([#877](https://github.com/WhalerMike/modernization-workbook/pull/877)); Approve: 131 waiting pages, WD-184, WD-185 (option 2) and WD-186 ([#887](https://github.com/WhalerMike/modernization-workbook/pull/887)); KSI baseline emptied: each held pairing names the control its indicator cites, or drops the KSI ([#888](https://github.com/WhalerMike/modernization-workbook/pull/888)); and 4 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
 
 : Versions of this workbook, newest first {.striped .hover}

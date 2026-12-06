@@ -970,10 +970,11 @@ The assessment changes nothing in the tenant. What the procedure leaves behind, 
 
 ## Version and revision history {#version-history}
 
-**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/zero-trust-assessment-implementation.md).
+**Version 1.1**, in [edition 2026.12.1](../../about/archive.md#edition-2026-12-1) (December 6, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/zero-trust-assessment-implementation.md).
 
 | Version | Edition | Date | Changes |
 |---|---|---|---|
+| 1.1 | [2026.12.1](../../about/archive.md#edition-2026-12-1) | 2026-12-06 | Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions ([#983](https://github.com/WhalerMike/modernization-workbook/pull/983)) |
 | 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | ZTA closure: Zero Trust Assessment implementation guide (Phase 5, part 2) ([#581](https://github.com/WhalerMike/modernization-workbook/pull/581)); ZTA closure: Zero Trust Assessment learning path and labs (Phase 5, part 3) ([#585](https://github.com/WhalerMike/modernization-workbook/pull/585)); Zero Trust Assessment guide: narrated deck and video ([#586](https://github.com/WhalerMike/modernization-workbook/pull/586)); GCC Moderate only: remove GCC High and DoD (guides-training) ([#617](https://github.com/WhalerMike/modernization-workbook/pull/617)); GCC Moderate only: final mop-up ([#622](https://github.com/WhalerMike/modernization-workbook/pull/622)); Commercial Azure and PIV only: remove Azure Government and CAC (rest) ([#625](https://github.com/WhalerMike/modernization-workbook/pull/625)); Government clouds: keep Oracle OC2, AWS GovCloud and Assured Workloads only in comparisons ([#627](https://github.com/WhalerMike/modernization-workbook/pull/627)); AWS GovCloud is the program's AWS environment (pages and kits) ([#642](https://github.com/WhalerMike/modernization-workbook/pull/642)); and 13 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
 
 : Versions of this guide, newest first {.striped .hover}

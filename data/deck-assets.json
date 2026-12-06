@@ -1,5 +1,5 @@
 {
- "edition": "edition-2026.12",
+ "edition": "edition-2026.12.1",
  "files": [
   {
    "path": "presentations/attribute-driven-migration-deeper-dive-part-1/Attribute_Driven_Migration_Deeper_Dive_Part_1.pptx",
@@ -95,6 +95,25 @@
    "size": 5983806,
    "sha256": "e966485fb6cf8513f40185f79fe85142df3672a553c55c131acd2bec8d61d78d",
    "members": 28
+  },
+  {
+   "path": "presentations/azs-story-one-portal/AZS_Story_One_Portal.pptx",
+   "asset": "AZS_Story_One_Portal.pptx",
+   "size": 342943,
+   "sha256": "c61fd14dddd207196959c73ec970b90c0bba450b092c237fba48306fa6d8279d"
+  },
+  {
+   "path": "presentations/azs-story-one-portal/AZS_Story_One_Portal_Narrated.pptx",
+   "asset": "AZS_Story_One_Portal_Narrated.pptx",
+   "size": 5881992,
+   "sha256": "d45201fa7db4251232c3f3954aea7bf51201ba2248dc7bff55985639853d95ba"
+  },
+  {
+   "path": "presentations/azs-story-one-portal/narration_AZS_Story_One_Portal",
+   "asset": "AZS_Story_One_Portal_narration_audio.zip",
+   "size": 5546662,
+   "sha256": "12e1c357bbdba4fd7870ffa42f44e069ec3bb07a539d41a57ac830fca39d51e3",
+   "members": 30
   },
   {
    "path": "presentations/b00-orientation-executive/B00_Orientation_Executive.pptx",
@@ -1218,6 +1237,44 @@
    "members": 13
   },
   {
+   "path": "presentations/b20-information-protection/B20_Information_Protection.pptx",
+   "asset": "B20_Information_Protection.pptx",
+   "size": 279422,
+   "sha256": "9c5069d25a29d6212192d598f89bfe673f5a0eb3cf549a52fd82bb5d885463b2"
+  },
+  {
+   "path": "presentations/b20-information-protection/B20_Information_Protection_Narrated.pptx",
+   "asset": "B20_Information_Protection_Narrated.pptx",
+   "size": 5265516,
+   "sha256": "f0647c21a12589c867eeba8b4fa5a00399a340110078034755da85f53190f305"
+  },
+  {
+   "path": "presentations/b20-information-protection/narration_B20_Information_Protection",
+   "asset": "B20_Information_Protection_narration_audio.zip",
+   "size": 4980798,
+   "sha256": "8427b2a79e644791dadac0e4c307657f620fd50046d4d0c36229475d14735edf",
+   "members": 14
+  },
+  {
+   "path": "presentations/dc-story-two-mornings/DC_Story_Two_Mornings.pptx",
+   "asset": "DC_Story_Two_Mornings.pptx",
+   "size": 188659,
+   "sha256": "88362a9b0651aa3ea5d4f77754d37ec6085e3c800092ef61ca18eb9a909cb43a"
+  },
+  {
+   "path": "presentations/dc-story-two-mornings/DC_Story_Two_Mornings_Narrated.pptx",
+   "asset": "DC_Story_Two_Mornings_Narrated.pptx",
+   "size": 2314618,
+   "sha256": "22c15dd704a0168afc1f22e1c41ebef15ccc3f5718c438efa79a9f9e54fa7334"
+  },
+  {
+   "path": "presentations/dc-story-two-mornings/narration_DC_Story_Two_Mornings",
+   "asset": "DC_Story_Two_Mornings_narration_audio.zip",
+   "size": 2108254,
+   "sha256": "0df17ba47129c92cdc2890bbf303ad9a576eb524b7d4b080ce169c50fe0f130c",
+   "members": 12
+  },
+  {
    "path": "presentations/dw-adm-01-hr-entra-middleware/DW_ADM_01_HR_Entra_Middleware.pptx",
    "asset": "DW_ADM_01_HR_Entra_Middleware.pptx",
    "size": 268345,
@@ -1389,6 +1446,272 @@
    "members": 18
   },
   {
+   "path": "presentations/dw-azs-01-landing-zone-baseline/DW_AZS_01_Landing_Zone_Baseline.pptx",
+   "asset": "DW_AZS_01_Landing_Zone_Baseline.pptx",
+   "size": 195988,
+   "sha256": "e34ed8418c6312c81ee13ec2ce4327e05116a1e0b76383405762ec7d41299015"
+  },
+  {
+   "path": "presentations/dw-azs-01-landing-zone-baseline/DW_AZS_01_Landing_Zone_Baseline_Narrated.pptx",
+   "asset": "DW_AZS_01_Landing_Zone_Baseline_Narrated.pptx",
+   "size": 3003155,
+   "sha256": "c7febf98724fce4e198fe5719e4ac7fca0fcf1643ca55e422070a9d1d254161f"
+  },
+  {
+   "path": "presentations/dw-azs-01-landing-zone-baseline/narration_DW_AZS_01_Landing_Zone_Baseline",
+   "asset": "DW_AZS_01_Landing_Zone_Baseline_narration_audio.zip",
+   "size": 2775252,
+   "sha256": "e369d2145ad619ac3b76b40bf87526c5190665f7453456a1dfa0e1b676fa7ded",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-azs-02-public-exposure-register/DW_AZS_02_Public_Exposure_Register.pptx",
+   "asset": "DW_AZS_02_Public_Exposure_Register.pptx",
+   "size": 185905,
+   "sha256": "f8e37da57d4cdb703a834d0976561d995c793d7460325ed37df789912ffb9f0e"
+  },
+  {
+   "path": "presentations/dw-azs-02-public-exposure-register/DW_AZS_02_Public_Exposure_Register_Narrated.pptx",
+   "asset": "DW_AZS_02_Public_Exposure_Register_Narrated.pptx",
+   "size": 2718680,
+   "sha256": "e6d99751fb48079337fa145b08821325a46923ac955cc35500ed107b5aeeaccc"
+  },
+  {
+   "path": "presentations/dw-azs-02-public-exposure-register/narration_DW_AZS_02_Public_Exposure_Register",
+   "asset": "DW_AZS_02_Public_Exposure_Register_narration_audio.zip",
+   "size": 2502550,
+   "sha256": "f92da42a950f2e143936abb1c07baf6395b1c6985566c1c210b5bd8ce4998c98",
+   "members": 12
+  },
+  {
+   "path": "presentations/dw-azs-03-ddos-protection/DW_AZS_03_DDoS_Protection.pptx",
+   "asset": "DW_AZS_03_DDoS_Protection.pptx",
+   "size": 190142,
+   "sha256": "b3328fc47a88a6689968f6aa76e67ea80e0955127caa5427f6050e9ac1756233"
+  },
+  {
+   "path": "presentations/dw-azs-03-ddos-protection/DW_AZS_03_DDoS_Protection_Narrated.pptx",
+   "asset": "DW_AZS_03_DDoS_Protection_Narrated.pptx",
+   "size": 2881566,
+   "sha256": "e2fe28c8359859621639e0b9b75a0bf49aae596ba1dac709777f14aad29c9c75"
+  },
+  {
+   "path": "presentations/dw-azs-03-ddos-protection/narration_DW_AZS_03_DDoS_Protection",
+   "asset": "DW_AZS_03_DDoS_Protection_narration_audio.zip",
+   "size": 2659464,
+   "sha256": "336fd5ee189f71c70e1d599037a430c68fdab4ba2d081207846cb0b0d4d66507",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-azs-04-web-application-firewall/DW_AZS_04_Web_Application_Firewall.pptx",
+   "asset": "DW_AZS_04_Web_Application_Firewall.pptx",
+   "size": 194075,
+   "sha256": "d8b1c5e9a5bcfed82d164bb4cb8f8dd00ca2acfd6ee2e0ce55d5d67cdb6fd5a0"
+  },
+  {
+   "path": "presentations/dw-azs-04-web-application-firewall/DW_AZS_04_Web_Application_Firewall_Narrated.pptx",
+   "asset": "DW_AZS_04_Web_Application_Firewall_Narrated.pptx",
+   "size": 2769766,
+   "sha256": "c3ad7204981f93fe3e24644d0a749d50ded782f6ff587e6e0d2c8818e8cc5c1c"
+  },
+  {
+   "path": "presentations/dw-azs-04-web-application-firewall/narration_DW_AZS_04_Web_Application_Firewall",
+   "asset": "DW_AZS_04_Web_Application_Firewall_narration_audio.zip",
+   "size": 2544498,
+   "sha256": "c5ed7efd95f82cb2b57b0382feb35ccd5a7743d8d784b6ac4ffe4152c73adcd8",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-azs-05-front-door-and-the-origin/DW_AZS_05_Front_Door_and_the_Origin.pptx",
+   "asset": "DW_AZS_05_Front_Door_and_the_Origin.pptx",
+   "size": 190903,
+   "sha256": "67bba3a267fe9b7cdf0ca20c901ebe87f8f3519a8d11fe4a0b4c85d8e66a488c"
+  },
+  {
+   "path": "presentations/dw-azs-05-front-door-and-the-origin/DW_AZS_05_Front_Door_and_the_Origin_Narrated.pptx",
+   "asset": "DW_AZS_05_Front_Door_and_the_Origin_Narrated.pptx",
+   "size": 2982680,
+   "sha256": "eec34c3071cebc64a537e31fc2a30e529a4fe925a10f9204384983dc701120ec"
+  },
+  {
+   "path": "presentations/dw-azs-05-front-door-and-the-origin/narration_DW_AZS_05_Front_Door_and_the_Origin",
+   "asset": "DW_AZS_05_Front_Door_and_the_Origin_narration_audio.zip",
+   "size": 2764124,
+   "sha256": "a68beb2faaaa7789a58c0e6d1390e1afa6544ffacfd5127f481ac62065a29af8",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-azs-06-azure-firewall-and-egress/DW_AZS_06_Azure_Firewall_and_Egress.pptx",
+   "asset": "DW_AZS_06_Azure_Firewall_and_Egress.pptx",
+   "size": 190177,
+   "sha256": "a3e836f7398b4040be97909f91947de69fd423aa7ad211d2144144b89c42a358"
+  },
+  {
+   "path": "presentations/dw-azs-06-azure-firewall-and-egress/DW_AZS_06_Azure_Firewall_and_Egress_Narrated.pptx",
+   "asset": "DW_AZS_06_Azure_Firewall_and_Egress_Narrated.pptx",
+   "size": 2906334,
+   "sha256": "13e8d6a36eb721be8df76959c998108e7e1a21c266815489fa2dfc66f0423206"
+  },
+  {
+   "path": "presentations/dw-azs-06-azure-firewall-and-egress/narration_DW_AZS_06_Azure_Firewall_and_Egress",
+   "asset": "DW_AZS_06_Azure_Firewall_and_Egress_narration_audio.zip",
+   "size": 2689820,
+   "sha256": "b67538df1e2d3822cb4f6c2542d44f7aeb7b2f588b261fd819907e024b73b304",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-azs-07-private-link-dns-key-vault/DW_AZS_07_Private_Link_DNS_Key_Vault.pptx",
+   "asset": "DW_AZS_07_Private_Link_DNS_Key_Vault.pptx",
+   "size": 189341,
+   "sha256": "039788ad873567f25e26350dffd225ef55e284ba30e9a988affc8310878818f9"
+  },
+  {
+   "path": "presentations/dw-azs-07-private-link-dns-key-vault/DW_AZS_07_Private_Link_DNS_Key_Vault_Narrated.pptx",
+   "asset": "DW_AZS_07_Private_Link_DNS_Key_Vault_Narrated.pptx",
+   "size": 3018143,
+   "sha256": "6abe930fc6ead04139369eaeb2e88ab8c50d8b83b6e2e3a954fe738d1d1bb771"
+  },
+  {
+   "path": "presentations/dw-azs-07-private-link-dns-key-vault/narration_DW_AZS_07_Private_Link_DNS_Key_Vault",
+   "asset": "DW_AZS_07_Private_Link_DNS_Key_Vault_narration_audio.zip",
+   "size": 2796838,
+   "sha256": "7a0c3fa3aa316ecde3c7c7e16ea88e67e0dfbfc1a5b5e621fe78d1502cc73a20",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-azs-08-policy-drift-evidence/DW_AZS_08_Policy_Drift_Evidence.pptx",
+   "asset": "DW_AZS_08_Policy_Drift_Evidence.pptx",
+   "size": 204047,
+   "sha256": "3b0c4b4af1c7cc6fec3c7c63acafcadb09541b5fa14e767d79124912d06d9897"
+  },
+  {
+   "path": "presentations/dw-azs-08-policy-drift-evidence/DW_AZS_08_Policy_Drift_Evidence_Narrated.pptx",
+   "asset": "DW_AZS_08_Policy_Drift_Evidence_Narrated.pptx",
+   "size": 3430691,
+   "sha256": "2b97d9481f5ce804fc5e4ced87533c9c1bf5f47ff3bc792f618393a1546982a3"
+  },
+  {
+   "path": "presentations/dw-azs-08-policy-drift-evidence/narration_DW_AZS_08_Policy_Drift_Evidence",
+   "asset": "DW_AZS_08_Policy_Drift_Evidence_narration_audio.zip",
+   "size": 3191344,
+   "sha256": "22f833b251be70c51ef2ef6572b96019444d3e017c4f01a61e21b08674dff158",
+   "members": 15
+  },
+  {
+   "path": "presentations/dw-azs-09-deploying-test-production/DW_AZS_09_Deploying_Test_Production.pptx",
+   "asset": "DW_AZS_09_Deploying_Test_Production.pptx",
+   "size": 189489,
+   "sha256": "f59672faf5639bd8b707dceb74570ca4ad98113c3f8bb243bd766b81c26162ce"
+  },
+  {
+   "path": "presentations/dw-azs-09-deploying-test-production/DW_AZS_09_Deploying_Test_Production_Narrated.pptx",
+   "asset": "DW_AZS_09_Deploying_Test_Production_Narrated.pptx",
+   "size": 3339105,
+   "sha256": "14940504815fc71d9ef205eaa4ad96c3d3471c40f5996861a47b77f3532793a9"
+  },
+  {
+   "path": "presentations/dw-azs-09-deploying-test-production/narration_DW_AZS_09_Deploying_Test_Production",
+   "asset": "DW_AZS_09_Deploying_Test_Production_narration_audio.zip",
+   "size": 3115674,
+   "sha256": "ae597ec85df8d64e687e8365bf219bad9dbfe12173acee953618612d5da5f65f",
+   "members": 14
+  },
+  {
+   "path": "presentations/dw-dc-01-daily-checks-where-each-lives/DW_DC_01_Daily_Checks_Where_Each_Lives.pptx",
+   "asset": "DW_DC_01_Daily_Checks_Where_Each_Lives.pptx",
+   "size": 194160,
+   "sha256": "383ea10caaf9c1ec55e57d9f6a99d1da3f233d8c9ce7b5954f4b70d4b6cc343f"
+  },
+  {
+   "path": "presentations/dw-dc-01-daily-checks-where-each-lives/DW_DC_01_Daily_Checks_Where_Each_Lives_Narrated.pptx",
+   "asset": "DW_DC_01_Daily_Checks_Where_Each_Lives_Narrated.pptx",
+   "size": 2590335,
+   "sha256": "50bab865a02963ce07cc2c842de8e099d5b28958198b02c9e12042b313b99b27"
+  },
+  {
+   "path": "presentations/dw-dc-01-daily-checks-where-each-lives/narration_DW_DC_01_Daily_Checks_Where_Each_Lives",
+   "asset": "DW_DC_01_Daily_Checks_Where_Each_Lives_narration_audio.zip",
+   "size": 2373818,
+   "sha256": "e71648d35df2f06308affa8c71d14ca44083dcb9561ab9925e9b200ec8a1149b",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-dc-02-template-and-validator/DW_DC_02_Template_And_Validator.pptx",
+   "asset": "DW_DC_02_Template_And_Validator.pptx",
+   "size": 173352,
+   "sha256": "001722fd797f150821da26679b21eecd6f574a7d4323c6ca163d20f0753ce223"
+  },
+  {
+   "path": "presentations/dw-dc-02-template-and-validator/DW_DC_02_Template_And_Validator_Narrated.pptx",
+   "asset": "DW_DC_02_Template_And_Validator_Narrated.pptx",
+   "size": 2100679,
+   "sha256": "a6fe259ed5fa0266738d7af355cadcb661e3fb7d92cebb437537e95d8eb218da"
+  },
+  {
+   "path": "presentations/dw-dc-02-template-and-validator/narration_DW_DC_02_Template_And_Validator",
+   "asset": "DW_DC_02_Template_And_Validator_narration_audio.zip",
+   "size": 1899368,
+   "sha256": "77af081df14b930466887e28befc4a049e8c904c7d6b1c784fc53ab54a7ecec4",
+   "members": 11
+  },
+  {
+   "path": "presentations/dw-dc-03-what-each-tab-would-show/DW_DC_03_What_Each_Tab_Would_Show.pptx",
+   "asset": "DW_DC_03_What_Each_Tab_Would_Show.pptx",
+   "size": 181929,
+   "sha256": "7272f810f4835fb6e7f9eb5f164cd1797b3f3ea1dee1f5fc2e028dc907ce75ca"
+  },
+  {
+   "path": "presentations/dw-dc-03-what-each-tab-would-show/DW_DC_03_What_Each_Tab_Would_Show_Narrated.pptx",
+   "asset": "DW_DC_03_What_Each_Tab_Would_Show_Narrated.pptx",
+   "size": 2760446,
+   "sha256": "e3bd57ddba89c86a7e47b70c641a0293885b17c4eeb93c60cf5b81812d01ca38"
+  },
+  {
+   "path": "presentations/dw-dc-03-what-each-tab-would-show/narration_DW_DC_03_What_Each_Tab_Would_Show",
+   "asset": "DW_DC_03_What_Each_Tab_Would_Show_narration_audio.zip",
+   "size": 2548318,
+   "sha256": "3b1db554a82630aece010b51344b11e5a9c53ec3ffca12f5a0383512ef387de1",
+   "members": 12
+  },
+  {
+   "path": "presentations/dw-dc-04-deploying-test-production/DW_DC_04_Deploying_Test_Production.pptx",
+   "asset": "DW_DC_04_Deploying_Test_Production.pptx",
+   "size": 185222,
+   "sha256": "2d97b8789a59b6dc6e347f3a6d7588baf359762f5be14498342cafe3ffab47df"
+  },
+  {
+   "path": "presentations/dw-dc-04-deploying-test-production/DW_DC_04_Deploying_Test_Production_Narrated.pptx",
+   "asset": "DW_DC_04_Deploying_Test_Production_Narrated.pptx",
+   "size": 2183274,
+   "sha256": "2894b0dc9398577b2dff2a2c235fa9252f7f4e8d7910f783b2b79cc254e3c7e3"
+  },
+  {
+   "path": "presentations/dw-dc-04-deploying-test-production/narration_DW_DC_04_Deploying_Test_Production",
+   "asset": "DW_DC_04_Deploying_Test_Production_narration_audio.zip",
+   "size": 1979598,
+   "sha256": "066f7f13d4da78c2f3831e33079373fb14223fc2afb498dfb30959cee25ea34c",
+   "members": 10
+  },
+  {
+   "path": "presentations/dw-gsa-01-decision-licensing-gcc/DW_GSA_01_Decision_Licensing_GCC.pptx",
+   "asset": "DW_GSA_01_Decision_Licensing_GCC.pptx",
+   "size": 180905,
+   "sha256": "6b29bee906a350bee20bd53bab04344fe504ac30f0d296042e9376444f93d035"
+  },
+  {
+   "path": "presentations/dw-gsa-01-decision-licensing-gcc/DW_GSA_01_Decision_Licensing_GCC_Narrated.pptx",
+   "asset": "DW_GSA_01_Decision_Licensing_GCC_Narrated.pptx",
+   "size": 2803815,
+   "sha256": "1c63ee312bdaa60f4ad8e9e010d18ddc511c9ce7dc376aa6bf87a8c7daaeda27"
+  },
+  {
+   "path": "presentations/dw-gsa-01-decision-licensing-gcc/narration_DW_GSA_01_Decision_Licensing_GCC",
+   "asset": "DW_GSA_01_Decision_Licensing_GCC_narration_audio.zip",
+   "size": 2592358,
+   "sha256": "7d12c855e935eaeff3a50c2d416beb38b0a69f273083d2ac7991494ba6b3cea2",
+   "members": 12
+  },
+  {
    "path": "presentations/dw-gsa-02-configuration-export-logs/DW_GSA_02_Configuration_Export_Logs.pptx",
    "asset": "DW_GSA_02_Configuration_Export_Logs.pptx",
    "size": 172573,
@@ -1406,6 +1729,139 @@
    "size": 2219424,
    "sha256": "9880188e81fd141a8f776b29a0fe280bf992c3928b0c37be369468e921641c7e",
    "members": 11
+  },
+  {
+   "path": "presentations/dw-gsa-03-client-coverage/DW_GSA_03_Client_Coverage.pptx",
+   "asset": "DW_GSA_03_Client_Coverage.pptx",
+   "size": 171965,
+   "sha256": "98b4e238d7aac41674e0061449e0bb779c9b0d43e6c2f4d52e31d583154b03c0"
+  },
+  {
+   "path": "presentations/dw-gsa-03-client-coverage/DW_GSA_03_Client_Coverage_Narrated.pptx",
+   "asset": "DW_GSA_03_Client_Coverage_Narrated.pptx",
+   "size": 2477882,
+   "sha256": "fab18ba482f6177a323ef065b151f3ef4fa1e5db1e6e228200df0850afcc84b2"
+  },
+  {
+   "path": "presentations/dw-gsa-03-client-coverage/narration_DW_GSA_03_Client_Coverage",
+   "asset": "DW_GSA_03_Client_Coverage_narration_audio.zip",
+   "size": 2276804,
+   "sha256": "24e3b98fd84358238e393ee17a5e4d942039c5bb585c0b7e32a0ecc45231fdf2",
+   "members": 11
+  },
+  {
+   "path": "presentations/dw-gsa-04-microsoft-traffic-plans/DW_GSA_04_Microsoft_Traffic_Plans.pptx",
+   "asset": "DW_GSA_04_Microsoft_Traffic_Plans.pptx",
+   "size": 170946,
+   "sha256": "b0402603939e0e8d478fed80dc5c1bbe7dcb4996ab86cae52273dab1ffcb1edf"
+  },
+  {
+   "path": "presentations/dw-gsa-04-microsoft-traffic-plans/DW_GSA_04_Microsoft_Traffic_Plans_Narrated.pptx",
+   "asset": "DW_GSA_04_Microsoft_Traffic_Plans_Narrated.pptx",
+   "size": 2453993,
+   "sha256": "0beb0e7609488a57f8e4d4a63903193001c93d07d258d181755097e33289decb"
+  },
+  {
+   "path": "presentations/dw-gsa-04-microsoft-traffic-plans/narration_DW_GSA_04_Microsoft_Traffic_Plans",
+   "asset": "DW_GSA_04_Microsoft_Traffic_Plans_narration_audio.zip",
+   "size": 2254372,
+   "sha256": "38fbcad23eefdf8ac2ed73bb95e704466dea65014fd84f23b0205402cfc72f63",
+   "members": 11
+  },
+  {
+   "path": "presentations/dw-gsa-05-compliant-network-tenant-restrictions/DW_GSA_05_Compliant_Network_Tenant_Restrictions.pptx",
+   "asset": "DW_GSA_05_Compliant_Network_Tenant_Restrictions.pptx",
+   "size": 168677,
+   "sha256": "57a7547462e5a0041f1778a96701413fd2c50fe3f654571031c4d068cef11e3c"
+  },
+  {
+   "path": "presentations/dw-gsa-05-compliant-network-tenant-restrictions/DW_GSA_05_Compliant_Network_Tenant_Restrictions_Narrated.pptx",
+   "asset": "DW_GSA_05_Compliant_Network_Tenant_Restrictions_Narrated.pptx",
+   "size": 2500755,
+   "sha256": "4e8e97c84ab5c4e655252088c70d570769df3f17af7db729a89be988a4eb7040"
+  },
+  {
+   "path": "presentations/dw-gsa-05-compliant-network-tenant-restrictions/narration_DW_GSA_05_Compliant_Network_Tenant_Restrictions",
+   "asset": "DW_GSA_05_Compliant_Network_Tenant_Restrictions_narration_audio.zip",
+   "size": 2303208,
+   "sha256": "c2181b0287bee36e7bd38aba2646780cb3a826248e91add2edf448be8f786484",
+   "members": 11
+  },
+  {
+   "path": "presentations/dw-gsa-06-private-apps-admin-paths/DW_GSA_06_Private_Apps_Admin_Paths.pptx",
+   "asset": "DW_GSA_06_Private_Apps_Admin_Paths.pptx",
+   "size": 173506,
+   "sha256": "f04189d52c09b40f4f26fb935b170e962a3efb56582a67886538f0613b0db2bc"
+  },
+  {
+   "path": "presentations/dw-gsa-06-private-apps-admin-paths/DW_GSA_06_Private_Apps_Admin_Paths_Narrated.pptx",
+   "asset": "DW_GSA_06_Private_Apps_Admin_Paths_Narrated.pptx",
+   "size": 2528238,
+   "sha256": "8df26845284ce176e0e16199eb3d1f8cb7617af7a0e3ec3b1016463e42033cd5"
+  },
+  {
+   "path": "presentations/dw-gsa-06-private-apps-admin-paths/narration_DW_GSA_06_Private_Apps_Admin_Paths",
+   "asset": "DW_GSA_06_Private_Apps_Admin_Paths_narration_audio.zip",
+   "size": 2325818,
+   "sha256": "da4bda4e29735167027bfd51a4d58d7eb8d719c2c826ce64795f906724798c26",
+   "members": 11
+  },
+  {
+   "path": "presentations/dw-gsa-07-internet-access-tls/DW_GSA_07_Internet_Access_TLS.pptx",
+   "asset": "DW_GSA_07_Internet_Access_TLS.pptx",
+   "size": 181569,
+   "sha256": "0e79066ae986cd8fba2a6fdf3f9d3462c44f7ba1424d8d3cd573c4134751eb87"
+  },
+  {
+   "path": "presentations/dw-gsa-07-internet-access-tls/DW_GSA_07_Internet_Access_TLS_Narrated.pptx",
+   "asset": "DW_GSA_07_Internet_Access_TLS_Narrated.pptx",
+   "size": 2636268,
+   "sha256": "744ccff7fbb31f036d3c7f22fc834586cce38f749594b4647f84918097a8d09d"
+  },
+  {
+   "path": "presentations/dw-gsa-07-internet-access-tls/narration_DW_GSA_07_Internet_Access_TLS",
+   "asset": "DW_GSA_07_Internet_Access_TLS_narration_audio.zip",
+   "size": 2426076,
+   "sha256": "1f0669c89c5d4c049ba49435098208e77a78bf65607846d68bc0ecdddeee855f",
+   "members": 11
+  },
+  {
+   "path": "presentations/dw-gsa-08-rings-metrics-evidence/DW_GSA_08_Rings_Metrics_Evidence.pptx",
+   "asset": "DW_GSA_08_Rings_Metrics_Evidence.pptx",
+   "size": 176276,
+   "sha256": "57024e9c41e07f16abe036fa668dcf0821ce8f0b90deba7940fb5292c8eefdcc"
+  },
+  {
+   "path": "presentations/dw-gsa-08-rings-metrics-evidence/DW_GSA_08_Rings_Metrics_Evidence_Narrated.pptx",
+   "asset": "DW_GSA_08_Rings_Metrics_Evidence_Narrated.pptx",
+   "size": 2566904,
+   "sha256": "e7d6ec290385238d55b28843451de017be46dfac93ee4b6233522c95583a42b3"
+  },
+  {
+   "path": "presentations/dw-gsa-08-rings-metrics-evidence/narration_DW_GSA_08_Rings_Metrics_Evidence",
+   "asset": "DW_GSA_08_Rings_Metrics_Evidence_narration_audio.zip",
+   "size": 2361774,
+   "sha256": "0e5f733adda5eee2548e846a109607aaafb51a61bdf53b8657b381c3831d339b",
+   "members": 11
+  },
+  {
+   "path": "presentations/dw-gsa-09-deploying-test-production/DW_GSA_09_Deploying_Test_Production.pptx",
+   "asset": "DW_GSA_09_Deploying_Test_Production.pptx",
+   "size": 166245,
+   "sha256": "8623c4de19a890e6814a35773753ab8e18265b128ab3b52c816c1aff42ba2b56"
+  },
+  {
+   "path": "presentations/dw-gsa-09-deploying-test-production/DW_GSA_09_Deploying_Test_Production_Narrated.pptx",
+   "asset": "DW_GSA_09_Deploying_Test_Production_Narrated.pptx",
+   "size": 2473418,
+   "sha256": "63d9e346c0681b403c8b79da9aee58b65a160fe8a3eab7bbdf7e814a36ac9353"
+  },
+  {
+   "path": "presentations/dw-gsa-09-deploying-test-production/narration_DW_GSA_09_Deploying_Test_Production",
+   "asset": "DW_GSA_09_Deploying_Test_Production_narration_audio.zip",
+   "size": 2278994,
+   "sha256": "2b53057c66ce8538d8b747b5aefb6cc8dcc0f32ab6ff0218d7644e8b90a8d6aa",
+   "members": 10
   },
   {
    "path": "presentations/dw-hr-01-writer-register/DW_HR_01_Writer_Register.pptx",
@@ -1539,6 +1995,177 @@
    "size": 3693874,
    "sha256": "769b4442aba30933e6a21c6eb054b8cfd5c4ea56a18bec2eb15ab3bf66b3909c",
    "members": 18
+  },
+  {
+   "path": "presentations/dw-ip-01-access-read-path/DW_IP_01_Access_Read_Path.pptx",
+   "asset": "DW_IP_01_Access_Read_Path.pptx",
+   "size": 220963,
+   "sha256": "f4afdb51f3583d94db658d98ef30947a7afea34760d70ed11ab22415f60e2293"
+  },
+  {
+   "path": "presentations/dw-ip-01-access-read-path/DW_IP_01_Access_Read_Path_Narrated.pptx",
+   "asset": "DW_IP_01_Access_Read_Path_Narrated.pptx",
+   "size": 3375008,
+   "sha256": "88f5674d7c42de0c2eac42162a18b61b2846c6aafcc55b6bfe47149d1e39518f"
+  },
+  {
+   "path": "presentations/dw-ip-01-access-read-path/narration_DW_IP_01_Access_Read_Path",
+   "asset": "DW_IP_01_Access_Read_Path_narration_audio.zip",
+   "size": 3118470,
+   "sha256": "a4ccb6d79e77a7d381df46a6f51b2d873c1861d209e9fc230958ea251b73ff2d",
+   "members": 16
+  },
+  {
+   "path": "presentations/dw-ip-02-baseline-export/DW_IP_02_Baseline_Export.pptx",
+   "asset": "DW_IP_02_Baseline_Export.pptx",
+   "size": 222866,
+   "sha256": "736d58d4badeca019515c64db9576334f4c7c2979e8f36bb7986642700469074"
+  },
+  {
+   "path": "presentations/dw-ip-02-baseline-export/DW_IP_02_Baseline_Export_Narrated.pptx",
+   "asset": "DW_IP_02_Baseline_Export_Narrated.pptx",
+   "size": 3658241,
+   "sha256": "aefae4f56b890cdf18a99542cb267d92eeeb277beed4434a3fbf4769c7bde57e"
+  },
+  {
+   "path": "presentations/dw-ip-02-baseline-export/narration_DW_IP_02_Baseline_Export",
+   "asset": "DW_IP_02_Baseline_Export_narration_audio.zip",
+   "size": 3408022,
+   "sha256": "b7c16f1cfdf5115fb285f4e35852c84ac481d6a7004706fc8e99ae07a4ddc6f4",
+   "members": 16
+  },
+  {
+   "path": "presentations/dw-ip-03-data-inventory/DW_IP_03_Data_Inventory.pptx",
+   "asset": "DW_IP_03_Data_Inventory.pptx",
+   "size": 202119,
+   "sha256": "80d1d23e61a325da83f3bcf8b659cfda11ad024cf2129269cadca64715fa039b"
+  },
+  {
+   "path": "presentations/dw-ip-03-data-inventory/DW_IP_03_Data_Inventory_Narrated.pptx",
+   "asset": "DW_IP_03_Data_Inventory_Narrated.pptx",
+   "size": 2751098,
+   "sha256": "23642992624a37b1c9a95d1fcbafa9f35b691fa0ee3f4f2e5c00aa05c4b2381e"
+  },
+  {
+   "path": "presentations/dw-ip-03-data-inventory/narration_DW_IP_03_Data_Inventory",
+   "asset": "DW_IP_03_Data_Inventory_narration_audio.zip",
+   "size": 2522490,
+   "sha256": "f53cdc5bf15628c2c18da0288159d6f02fb19156475e732872cd447e613ae88c",
+   "members": 14
+  },
+  {
+   "path": "presentations/dw-ip-04-labels-policies-containers/DW_IP_04_Labels_Policies_Containers.pptx",
+   "asset": "DW_IP_04_Labels_Policies_Containers.pptx",
+   "size": 198992,
+   "sha256": "a34660af6c67e2d6a1bd37215cdd22c526c75a9a2f6008a6ca498d25c6f8f5c1"
+  },
+  {
+   "path": "presentations/dw-ip-04-labels-policies-containers/DW_IP_04_Labels_Policies_Containers_Narrated.pptx",
+   "asset": "DW_IP_04_Labels_Policies_Containers_Narrated.pptx",
+   "size": 3145664,
+   "sha256": "3d16718ca852f584bde2e56f23a75ae3edb4ad57ae47f228d0b0c05329b7be4d"
+  },
+  {
+   "path": "presentations/dw-ip-04-labels-policies-containers/narration_DW_IP_04_Labels_Policies_Containers",
+   "asset": "DW_IP_04_Labels_Policies_Containers_narration_audio.zip",
+   "size": 2914362,
+   "sha256": "471b2e6bd90bf33c506ab7e1f1f7a0b5b3d83c4d54334a89a660deb03d10ee95",
+   "members": 14
+  },
+  {
+   "path": "presentations/dw-ip-05-rights-management-encryption/DW_IP_05_Rights_Management_Encryption.pptx",
+   "asset": "DW_IP_05_Rights_Management_Encryption.pptx",
+   "size": 193422,
+   "sha256": "6240aecdb3b1cf54fc18df4ba966f71e69abbf78339ea5c4818e7b7bfffe9e2a"
+  },
+  {
+   "path": "presentations/dw-ip-05-rights-management-encryption/DW_IP_05_Rights_Management_Encryption_Narrated.pptx",
+   "asset": "DW_IP_05_Rights_Management_Encryption_Narrated.pptx",
+   "size": 2901139,
+   "sha256": "6a762e8723082e020b5f6e8a205723d96bc0dce5049c051bf64e3f6cd62e7a1c"
+  },
+  {
+   "path": "presentations/dw-ip-05-rights-management-encryption/narration_DW_IP_05_Rights_Management_Encryption",
+   "asset": "DW_IP_05_Rights_Management_Encryption_narration_audio.zip",
+   "size": 2676912,
+   "sha256": "ca843f82fc3d908d92d5314c2d103e383433a717ff16c7373350d7d75e4bcbd0",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-ip-06-dlp-auto-labeling/DW_IP_06_DLP_Auto_Labeling.pptx",
+   "asset": "DW_IP_06_DLP_Auto_Labeling.pptx",
+   "size": 196694,
+   "sha256": "11f9c3dff1b821439cecd48c03226800ded17eaa1519391a3884931321ed0aab"
+  },
+  {
+   "path": "presentations/dw-ip-06-dlp-auto-labeling/DW_IP_06_DLP_Auto_Labeling_Narrated.pptx",
+   "asset": "DW_IP_06_DLP_Auto_Labeling_Narrated.pptx",
+   "size": 3029195,
+   "sha256": "51c59b90a92ef298c38da18f7b627208fb039f8ea656df9dea2e17d547cd7b72"
+  },
+  {
+   "path": "presentations/dw-ip-06-dlp-auto-labeling/narration_DW_IP_06_DLP_Auto_Labeling",
+   "asset": "DW_IP_06_DLP_Auto_Labeling_narration_audio.zip",
+   "size": 2804094,
+   "sha256": "a676505057fa73bba319a32b4ce34f14d4c6b162c3489e10dd2c117d2b433c6e",
+   "members": 14
+  },
+  {
+   "path": "presentations/dw-ip-07-audit-synthetic-events/DW_IP_07_Audit_Synthetic_Events.pptx",
+   "asset": "DW_IP_07_Audit_Synthetic_Events.pptx",
+   "size": 205142,
+   "sha256": "2c9ff0f65d37cc8594954f502b73379808dd68037b73c145125e94c77916de49"
+  },
+  {
+   "path": "presentations/dw-ip-07-audit-synthetic-events/DW_IP_07_Audit_Synthetic_Events_Narrated.pptx",
+   "asset": "DW_IP_07_Audit_Synthetic_Events_Narrated.pptx",
+   "size": 2844704,
+   "sha256": "fc51fcf898fb0ea03632f35a69ac91daa0cf77386276ffeb97b59f155f9b6ca2"
+  },
+  {
+   "path": "presentations/dw-ip-07-audit-synthetic-events/narration_DW_IP_07_Audit_Synthetic_Events",
+   "asset": "DW_IP_07_Audit_Synthetic_Events_narration_audio.zip",
+   "size": 2611168,
+   "sha256": "47fc3ffca570b1e8761f3aee5d49f759ad3269b486c7a9ade8371fc84903eaa9",
+   "members": 15
+  },
+  {
+   "path": "presentations/dw-ip-08-drift-metrics-evidence/DW_IP_08_Drift_Metrics_Evidence.pptx",
+   "asset": "DW_IP_08_Drift_Metrics_Evidence.pptx",
+   "size": 227073,
+   "sha256": "bb14f51631b938a19995ce300b365e98d881c49d4081d7988c90e5915802f03e"
+  },
+  {
+   "path": "presentations/dw-ip-08-drift-metrics-evidence/DW_IP_08_Drift_Metrics_Evidence_Narrated.pptx",
+   "asset": "DW_IP_08_Drift_Metrics_Evidence_Narrated.pptx",
+   "size": 3417046,
+   "sha256": "999230401704118079dd9f1793048ac5154b4c6701d03c956408e272e5c919b3"
+  },
+  {
+   "path": "presentations/dw-ip-08-drift-metrics-evidence/narration_DW_IP_08_Drift_Metrics_Evidence",
+   "asset": "DW_IP_08_Drift_Metrics_Evidence_narration_audio.zip",
+   "size": 3165212,
+   "sha256": "e9aa8f34252e0f69d27806c13c3bcbc4470b9d28558ff61cb028d73aa71a51e8",
+   "members": 17
+  },
+  {
+   "path": "presentations/dw-ip-09-deploying-test-production/DW_IP_09_Deploying_Test_Production.pptx",
+   "asset": "DW_IP_09_Deploying_Test_Production.pptx",
+   "size": 205433,
+   "sha256": "49d8986ab26a1169f59cb42be317983165ebb841a92c3335b31ca1e07b63e3bc"
+  },
+  {
+   "path": "presentations/dw-ip-09-deploying-test-production/DW_IP_09_Deploying_Test_Production_Narrated.pptx",
+   "asset": "DW_IP_09_Deploying_Test_Production_Narrated.pptx",
+   "size": 3013093,
+   "sha256": "d536b53ccb1ff6f644e9e0455550f115093ecd39a2f5875dfce7a776100c7d25"
+  },
+  {
+   "path": "presentations/dw-ip-09-deploying-test-production/narration_DW_IP_09_Deploying_Test_Production",
+   "asset": "DW_IP_09_Deploying_Test_Production_narration_audio.zip",
+   "size": 2774122,
+   "sha256": "75a1618605bae38a97f29c783bc2202c3dd1fd104048923fd1d7f6c2e21d8286",
+   "members": 15
   },
   {
    "path": "presentations/dw-npi-01-inventory-as-code/DW_NPI_01_Inventory_as_Code.pptx",
@@ -1731,6 +2358,63 @@
    "members": 17
   },
   {
+   "path": "presentations/dw-npi-11-deploy-test-production/DW_NPI_11_Deploy_Test_Production.pptx",
+   "asset": "DW_NPI_11_Deploy_Test_Production.pptx",
+   "size": 255001,
+   "sha256": "6e996723fd4b5b63520455eca888abd5948e7d446eb64b6574a9eaa0a2d89256"
+  },
+  {
+   "path": "presentations/dw-npi-11-deploy-test-production/DW_NPI_11_Deploy_Test_Production_Narrated.pptx",
+   "asset": "DW_NPI_11_Deploy_Test_Production_Narrated.pptx",
+   "size": 4043390,
+   "sha256": "119f82fe009bc63590ca2453e4536ee8d3476f996f1e51b758d9378878455681"
+  },
+  {
+   "path": "presentations/dw-npi-11-deploy-test-production/narration_DW_NPI_11_Deploy_Test_Production",
+   "asset": "DW_NPI_11_Deploy_Test_Production_narration_audio.zip",
+   "size": 3758134,
+   "sha256": "d56f4da27111f99750156e36c92b57ca31d0210b1af84d1fcb3a984066f73dbd",
+   "members": 18
+  },
+  {
+   "path": "presentations/dw-npi-12-msa-standard/DW_NPI_12_MSA_Standard.pptx",
+   "asset": "DW_NPI_12_MSA_Standard.pptx",
+   "size": 231248,
+   "sha256": "a124672dd1cce5a88590e14a6ace9b5c4dcc37e16b537c57edc3c7328c5a4cc5"
+  },
+  {
+   "path": "presentations/dw-npi-12-msa-standard/DW_NPI_12_MSA_Standard_Narrated.pptx",
+   "asset": "DW_NPI_12_MSA_Standard_Narrated.pptx",
+   "size": 4097703,
+   "sha256": "c13946baa30b32021129775a5975c7bfc02926ba4e41d6c880f1fcf691bbd23c"
+  },
+  {
+   "path": "presentations/dw-npi-12-msa-standard/narration_DW_NPI_12_MSA_Standard",
+   "asset": "DW_NPI_12_MSA_Standard_narration_audio.zip",
+   "size": 3826750,
+   "sha256": "d6a56e4ab2ca2843e90a52141b9bbbc96b0e46f42cccdcfd93b9153f316bff59",
+   "members": 18
+  },
+  {
+   "path": "presentations/dw-npi-13-aws-oci-workload/DW_NPI_13_AWS_OCI_Workload.pptx",
+   "asset": "DW_NPI_13_AWS_OCI_Workload.pptx",
+   "size": 240835,
+   "sha256": "7bc673eaa344eeab22ce9410906424acd56bcfbf8648397696da76f975f83de8"
+  },
+  {
+   "path": "presentations/dw-npi-13-aws-oci-workload/DW_NPI_13_AWS_OCI_Workload_Narrated.pptx",
+   "asset": "DW_NPI_13_AWS_OCI_Workload_Narrated.pptx",
+   "size": 4889071,
+   "sha256": "8ac32921069c4b9bf832c6594336dacbcb02b9f2c1dcaad51075e825b0e80e6a"
+  },
+  {
+   "path": "presentations/dw-npi-13-aws-oci-workload/narration_DW_NPI_13_AWS_OCI_Workload",
+   "asset": "DW_NPI_13_AWS_OCI_Workload_narration_audio.zip",
+   "size": 4624194,
+   "sha256": "196b005899a4937f8936308f546ab3a240d4ef70752fd5abaa1af67575d89511",
+   "members": 17
+  },
+  {
    "path": "presentations/dw-pa-01-privileged-inventory/DW_PA_01_Privileged_Inventory.pptx",
    "asset": "DW_PA_01_Privileged_Inventory.pptx",
    "size": 256939,
@@ -1881,6 +2565,158 @@
    "size": 3732610,
    "sha256": "f01b3cd3358bc2a49524010e44ed25b84384d37204e87d959370f8beecfef5a4",
    "members": 18
+  },
+  {
+   "path": "presentations/dw-pn-01-notice-record-azure-service-health/DW_PN_01_Notice_Record_Azure_Service_Health.pptx",
+   "asset": "DW_PN_01_Notice_Record_Azure_Service_Health.pptx",
+   "size": 234825,
+   "sha256": "416d6d4538bdee41f805947a4400ff2f6a0810953b211f7ddb3c87b958425fc1"
+  },
+  {
+   "path": "presentations/dw-pn-01-notice-record-azure-service-health/DW_PN_01_Notice_Record_Azure_Service_Health_Narrated.pptx",
+   "asset": "DW_PN_01_Notice_Record_Azure_Service_Health_Narrated.pptx",
+   "size": 3898016,
+   "sha256": "2f1217ad6731cea8071ff9d9c0bb27a73d139fbca50966fb814a6474e62977ae"
+  },
+  {
+   "path": "presentations/dw-pn-01-notice-record-azure-service-health/narration_DW_PN_01_Notice_Record_Azure_Service_Health",
+   "asset": "DW_PN_01_Notice_Record_Azure_Service_Health_narration_audio.zip",
+   "size": 3624322,
+   "sha256": "10f1cd045b727f75fe81e49215ce89170852d932994b06546bf6bb0ad72b48d6",
+   "members": 18
+  },
+  {
+   "path": "presentations/dw-pn-02-m365-message-center-service-health/DW_PN_02_M365_Message_Center_Service_Health.pptx",
+   "asset": "DW_PN_02_M365_Message_Center_Service_Health.pptx",
+   "size": 218084,
+   "sha256": "043dacfc873a849b3cdcad4c282f6adc3a661338bb484a3d10e6e3f06fcc34ba"
+  },
+  {
+   "path": "presentations/dw-pn-02-m365-message-center-service-health/DW_PN_02_M365_Message_Center_Service_Health_Narrated.pptx",
+   "asset": "DW_PN_02_M365_Message_Center_Service_Health_Narrated.pptx",
+   "size": 3644878,
+   "sha256": "cfbdc1cf8a2fa88954e8ca6f951f7f2a7ce263fd6d5a18a1a916762228026c53"
+  },
+  {
+   "path": "presentations/dw-pn-02-m365-message-center-service-health/narration_DW_PN_02_M365_Message_Center_Service_Health",
+   "asset": "DW_PN_02_M365_Message_Center_Service_Health_narration_audio.zip",
+   "size": 3389252,
+   "sha256": "62b34d45c9081a0dc0fef4cf3a844ca730d6d04347ec9e83682e37f2b4d58118",
+   "members": 17
+  },
+  {
+   "path": "presentations/dw-pn-03-oci-announcements/DW_PN_03_OCI_Announcements.pptx",
+   "asset": "DW_PN_03_OCI_Announcements.pptx",
+   "size": 232121,
+   "sha256": "948ee91496703b07228fb351bef28e079c5d5ef09ebfb412be54a4379e08a52f"
+  },
+  {
+   "path": "presentations/dw-pn-03-oci-announcements/DW_PN_03_OCI_Announcements_Narrated.pptx",
+   "asset": "DW_PN_03_OCI_Announcements_Narrated.pptx",
+   "size": 3594283,
+   "sha256": "18c94a7a236ac5730b79710938670cb4f012d66f51f380853e065f346183a054"
+  },
+  {
+   "path": "presentations/dw-pn-03-oci-announcements/narration_DW_PN_03_OCI_Announcements",
+   "asset": "DW_PN_03_OCI_Announcements_narration_audio.zip",
+   "size": 3328626,
+   "sha256": "28c2d0774affa7a4e1b5a346716d9b5c321fa28d8281a84533c3dcf70f5a7d34",
+   "members": 17
+  },
+  {
+   "path": "presentations/dw-pn-04-aws-health/DW_PN_04_AWS_Health.pptx",
+   "asset": "DW_PN_04_AWS_Health.pptx",
+   "size": 229314,
+   "sha256": "d91ed146e317302dd090bba8dee13c69f35c824f3aaf7c88e6229ae57cdca976"
+  },
+  {
+   "path": "presentations/dw-pn-04-aws-health/DW_PN_04_AWS_Health_Narrated.pptx",
+   "asset": "DW_PN_04_AWS_Health_Narrated.pptx",
+   "size": 3919503,
+   "sha256": "7a7217a921979996ab7b61dd1cda065cc72e504e75495efd9975997bdff70e45"
+  },
+  {
+   "path": "presentations/dw-pn-04-aws-health/narration_DW_PN_04_AWS_Health",
+   "asset": "DW_PN_04_AWS_Health_narration_audio.zip",
+   "size": 3656132,
+   "sha256": "b520e0c9294c0666c4d46978a85cd8155f070fde1220e17130573da7a1ba7dff",
+   "members": 17
+  },
+  {
+   "path": "presentations/dw-pn-05-google-personalized-service-health/DW_PN_05_Google_Personalized_Service_Health.pptx",
+   "asset": "DW_PN_05_Google_Personalized_Service_Health.pptx",
+   "size": 222315,
+   "sha256": "b9af743ccd439f2d068c8a390f6991f677395b91b612d4419e3cd10b700da411"
+  },
+  {
+   "path": "presentations/dw-pn-05-google-personalized-service-health/DW_PN_05_Google_Personalized_Service_Health_Narrated.pptx",
+   "asset": "DW_PN_05_Google_Personalized_Service_Health_Narrated.pptx",
+   "size": 3700498,
+   "sha256": "a9c7ec01ff89f23c4ba66bdedc266e68a1c4956b70ea6188cae94389205c8504"
+  },
+  {
+   "path": "presentations/dw-pn-05-google-personalized-service-health/narration_DW_PN_05_Google_Personalized_Service_Health",
+   "asset": "DW_PN_05_Google_Personalized_Service_Health_narration_audio.zip",
+   "size": 3444692,
+   "sha256": "f130ba11f8a0ec12e5ecd495ebd5d734755916de3556c9fa57ee8b189d55aa98",
+   "members": 17
+  },
+  {
+   "path": "presentations/dw-pn-06-routing-owners-ttm-tasks/DW_PN_06_Routing_Owners_TTM_Tasks.pptx",
+   "asset": "DW_PN_06_Routing_Owners_TTM_Tasks.pptx",
+   "size": 238627,
+   "sha256": "c2b5d6f7ea226046e837c183fa3bf18bf0ffbaa1e4ab3046dc8754f8ffef6a9c"
+  },
+  {
+   "path": "presentations/dw-pn-06-routing-owners-ttm-tasks/DW_PN_06_Routing_Owners_TTM_Tasks_Narrated.pptx",
+   "asset": "DW_PN_06_Routing_Owners_TTM_Tasks_Narrated.pptx",
+   "size": 4290545,
+   "sha256": "94221a936b79b3fb2fa75fa6a0a8a30a7d73d5607765806e4b99552062680c21"
+  },
+  {
+   "path": "presentations/dw-pn-06-routing-owners-ttm-tasks/narration_DW_PN_06_Routing_Owners_TTM_Tasks",
+   "asset": "DW_PN_06_Routing_Owners_TTM_Tasks_narration_audio.zip",
+   "size": 4019860,
+   "sha256": "570ff4454b252b6e52edc07eae5e72bb500455f396c8fe0cfb3b4ebba9509eab",
+   "members": 19
+  },
+  {
+   "path": "presentations/dw-pn-07-weekly-digest-evidence/DW_PN_07_Weekly_Digest_Evidence.pptx",
+   "asset": "DW_PN_07_Weekly_Digest_Evidence.pptx",
+   "size": 238872,
+   "sha256": "81974ac09170e7c1b820bc9d960c47cf894b6ad43549c720d74a4124d78b3e5d"
+  },
+  {
+   "path": "presentations/dw-pn-07-weekly-digest-evidence/DW_PN_07_Weekly_Digest_Evidence_Narrated.pptx",
+   "asset": "DW_PN_07_Weekly_Digest_Evidence_Narrated.pptx",
+   "size": 4049665,
+   "sha256": "cab64727367e54197781f36fae3810e5fa0a032cbc50b2c2eefc7da0d403a0fc"
+  },
+  {
+   "path": "presentations/dw-pn-07-weekly-digest-evidence/narration_DW_PN_07_Weekly_Digest_Evidence",
+   "asset": "DW_PN_07_Weekly_Digest_Evidence_narration_audio.zip",
+   "size": 3770232,
+   "sha256": "8aa3e0188b2d5ef4ccd3b11b6c952b2ecc0b08d4a139cda66231915260f21713",
+   "members": 19
+  },
+  {
+   "path": "presentations/dw-pn-08-deploying-test-production/DW_PN_08_Deploying_Test_Production.pptx",
+   "asset": "DW_PN_08_Deploying_Test_Production.pptx",
+   "size": 232050,
+   "sha256": "fc9b3c1d1dd55d8822fd53fd3fe321893937355a263a46f1e55e4dbb535b580a"
+  },
+  {
+   "path": "presentations/dw-pn-08-deploying-test-production/DW_PN_08_Deploying_Test_Production_Narrated.pptx",
+   "asset": "DW_PN_08_Deploying_Test_Production_Narrated.pptx",
+   "size": 4520780,
+   "sha256": "8c8ad974461909b38f49ac1485af0959bc927ffefc441cacd8f1cc269694c9d4"
+  },
+  {
+   "path": "presentations/dw-pn-08-deploying-test-production/narration_DW_PN_08_Deploying_Test_Production",
+   "asset": "DW_PN_08_Deploying_Test_Production_narration_audio.zip",
+   "size": 4249478,
+   "sha256": "7043efa85322522f2479222bf706b6964d9936b3eb3f1c01fe89f509e11a39b2",
+   "members": 20
   },
   {
    "path": "presentations/dw-ttm-01-loop-typed-task/DW_TTM_01_Loop_Typed_Task.pptx",
@@ -2035,6 +2871,196 @@
    "members": 16
   },
   {
+   "path": "presentations/dw-xdr-01-access-graph-read-path/DW_XDR_01_Access_Graph_Read_Path.pptx",
+   "asset": "DW_XDR_01_Access_Graph_Read_Path.pptx",
+   "size": 203124,
+   "sha256": "1d44d4ebd3656736bb87473a06a06bc2b1af6e3d6dcb9b7da6b6931251c4e698"
+  },
+  {
+   "path": "presentations/dw-xdr-01-access-graph-read-path/DW_XDR_01_Access_Graph_Read_Path_Narrated.pptx",
+   "asset": "DW_XDR_01_Access_Graph_Read_Path_Narrated.pptx",
+   "size": 2787166,
+   "sha256": "7c17e3007c43c3a82c54073fcc694053266b61f7d3e94662bbd6e593cff62288"
+  },
+  {
+   "path": "presentations/dw-xdr-01-access-graph-read-path/narration_DW_XDR_01_Access_Graph_Read_Path",
+   "asset": "DW_XDR_01_Access_Graph_Read_Path_narration_audio.zip",
+   "size": 2555678,
+   "sha256": "6b4fe2a4a0ff9ab2fdb54649231304a4df37f4d7177921225532ad3a6f396c7e",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-xdr-02-onboarding-coverage-sensor-health/DW_XDR_02_Onboarding_Coverage_Sensor_Health.pptx",
+   "asset": "DW_XDR_02_Onboarding_Coverage_Sensor_Health.pptx",
+   "size": 198918,
+   "sha256": "3553f7e8bb2951bd90de091019b3b304fec94450fc09038e27dfa8c38d6f1fe9"
+  },
+  {
+   "path": "presentations/dw-xdr-02-onboarding-coverage-sensor-health/DW_XDR_02_Onboarding_Coverage_Sensor_Health_Narrated.pptx",
+   "asset": "DW_XDR_02_Onboarding_Coverage_Sensor_Health_Narrated.pptx",
+   "size": 2747233,
+   "sha256": "0a9fb122dab9267134ed36ce8c3270c219d65955a62abf4e1cc97c13215173f9"
+  },
+  {
+   "path": "presentations/dw-xdr-02-onboarding-coverage-sensor-health/narration_DW_XDR_02_Onboarding_Coverage_Sensor_Health",
+   "asset": "DW_XDR_02_Onboarding_Coverage_Sensor_Health_narration_audio.zip",
+   "size": 2517228,
+   "sha256": "9ae256f53c029d8ed155e3a0b149092b4f2ca52e4e6c88d4a48449782b97b422",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-xdr-03-prevention-through-audit/DW_XDR_03_Prevention_Through_Audit.pptx",
+   "asset": "DW_XDR_03_Prevention_Through_Audit.pptx",
+   "size": 199151,
+   "sha256": "dabc4c0af27fa5153ff6495cb92693e7c35a4f702c12bea3cb34e819b4ec7912"
+  },
+  {
+   "path": "presentations/dw-xdr-03-prevention-through-audit/DW_XDR_03_Prevention_Through_Audit_Narrated.pptx",
+   "asset": "DW_XDR_03_Prevention_Through_Audit_Narrated.pptx",
+   "size": 2681899,
+   "sha256": "830316629bc25b2b3cd9167f584df98f3529f96d455db732716c229be9360946"
+  },
+  {
+   "path": "presentations/dw-xdr-03-prevention-through-audit/narration_DW_XDR_03_Prevention_Through_Audit",
+   "asset": "DW_XDR_03_Prevention_Through_Audit_narration_audio.zip",
+   "size": 2457046,
+   "sha256": "ff4e488879aebf5491077d97aa46c37a222c721a41bc3d6f210edc2113ef1edd",
+   "members": 12
+  },
+  {
+   "path": "presentations/dw-xdr-04-asr-audit-warn-block/DW_XDR_04_ASR_Audit_Warn_Block.pptx",
+   "asset": "DW_XDR_04_ASR_Audit_Warn_Block.pptx",
+   "size": 202480,
+   "sha256": "23b396499cd56693ce23a156e55cd2506428c805f59d6f592df94cd290e1e9e6"
+  },
+  {
+   "path": "presentations/dw-xdr-04-asr-audit-warn-block/DW_XDR_04_ASR_Audit_Warn_Block_Narrated.pptx",
+   "asset": "DW_XDR_04_ASR_Audit_Warn_Block_Narrated.pptx",
+   "size": 2924070,
+   "sha256": "dcb61f9fd4c0b9207fe5d3e8d0af2d9d023614b4ed3172a115475fab26b19ae1"
+  },
+  {
+   "path": "presentations/dw-xdr-04-asr-audit-warn-block/narration_DW_XDR_04_ASR_Audit_Warn_Block",
+   "asset": "DW_XDR_04_ASR_Audit_Warn_Block_narration_audio.zip",
+   "size": 2689834,
+   "sha256": "0ca2237fa89391c2fe6ecbc9fcffcdd487bf7b432297f8db891ddd701e1389e0",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-xdr-05-exposure-incidents/DW_XDR_05_Exposure_Incidents.pptx",
+   "asset": "DW_XDR_05_Exposure_Incidents.pptx",
+   "size": 204011,
+   "sha256": "5da316925ea95b693801c00a189ed4b224caf113df56a86c9eb070079c8ad1fa"
+  },
+  {
+   "path": "presentations/dw-xdr-05-exposure-incidents/DW_XDR_05_Exposure_Incidents_Narrated.pptx",
+   "asset": "DW_XDR_05_Exposure_Incidents_Narrated.pptx",
+   "size": 2869028,
+   "sha256": "2032458f900f985f0cbf36a2a81c09debc368a34763a2a2236b6bb39a39bb3ce"
+  },
+  {
+   "path": "presentations/dw-xdr-05-exposure-incidents/narration_DW_XDR_05_Exposure_Incidents",
+   "asset": "DW_XDR_05_Exposure_Incidents_narration_audio.zip",
+   "size": 2638518,
+   "sha256": "3547a2e57995fdb2e48a159d93cae7f644a54eb801cec24dbeee415cd3d3048c",
+   "members": 13
+  },
+  {
+   "path": "presentations/dw-xdr-06-detections-as-code/DW_XDR_06_Detections_As_Code.pptx",
+   "asset": "DW_XDR_06_Detections_As_Code.pptx",
+   "size": 200254,
+   "sha256": "cdcf5473284f88137693631294eb6e686af541b3efa97a2627d4a1b128135548"
+  },
+  {
+   "path": "presentations/dw-xdr-06-detections-as-code/DW_XDR_06_Detections_As_Code_Narrated.pptx",
+   "asset": "DW_XDR_06_Detections_As_Code_Narrated.pptx",
+   "size": 2690191,
+   "sha256": "dea711a3ca820cfa41d260e96ffda5bda6cc9021444aaf49d25c789827e9ea48"
+  },
+  {
+   "path": "presentations/dw-xdr-06-detections-as-code/narration_DW_XDR_06_Detections_As_Code",
+   "asset": "DW_XDR_06_Detections_As_Code_narration_audio.zip",
+   "size": 2459782,
+   "sha256": "2a83e1663fcd93bc9403780798b6177095ae94c05edf4a9bb4dd512bc51b2548",
+   "members": 12
+  },
+  {
+   "path": "presentations/dw-xdr-07-identity-signals-automation/DW_XDR_07_Identity_Signals_Automation.pptx",
+   "asset": "DW_XDR_07_Identity_Signals_Automation.pptx",
+   "size": 193947,
+   "sha256": "835cb62617d07b07d92e1f16718ab25b5a7d94e3ea334402c2f1782165032f11"
+  },
+  {
+   "path": "presentations/dw-xdr-07-identity-signals-automation/DW_XDR_07_Identity_Signals_Automation_Narrated.pptx",
+   "asset": "DW_XDR_07_Identity_Signals_Automation_Narrated.pptx",
+   "size": 2611346,
+   "sha256": "5f0d373299306bed3e7f763c181167773e9853858bf8888e79afab5b84b6ac02"
+  },
+  {
+   "path": "presentations/dw-xdr-07-identity-signals-automation/narration_DW_XDR_07_Identity_Signals_Automation",
+   "asset": "DW_XDR_07_Identity_Signals_Automation_narration_audio.zip",
+   "size": 2387854,
+   "sha256": "013ebc1050cee1639ee0c9a810c1976badde061648d1e8b88e399ba9236c93d1",
+   "members": 12
+  },
+  {
+   "path": "presentations/dw-xdr-08-monthly-evidence-run/DW_XDR_08_Monthly_Evidence_Run.pptx",
+   "asset": "DW_XDR_08_Monthly_Evidence_Run.pptx",
+   "size": 205872,
+   "sha256": "606d81ff8af51bfdd448b15ae008c2be1bac2d18d97e67a1b35be4f4665eba55"
+  },
+  {
+   "path": "presentations/dw-xdr-08-monthly-evidence-run/DW_XDR_08_Monthly_Evidence_Run_Narrated.pptx",
+   "asset": "DW_XDR_08_Monthly_Evidence_Run_Narrated.pptx",
+   "size": 2872677,
+   "sha256": "bbdb119da995f7cea4475633a26e1c399a3a472e0e558591e3e05e6ae132d67a"
+  },
+  {
+   "path": "presentations/dw-xdr-08-monthly-evidence-run/narration_DW_XDR_08_Monthly_Evidence_Run",
+   "asset": "DW_XDR_08_Monthly_Evidence_Run_narration_audio.zip",
+   "size": 2633998,
+   "sha256": "65a88fffc278e75c8aca2884d4ac7c9fc424a7d58435e04e517df482660f982e",
+   "members": 14
+  },
+  {
+   "path": "presentations/dw-xdr-09-deploying-test-production/DW_XDR_09_Deploying_Test_Production.pptx",
+   "asset": "DW_XDR_09_Deploying_Test_Production.pptx",
+   "size": 199452,
+   "sha256": "2085ac57d87bb0ab859c90c2a776563916bcb3ef6a12ed45b5dea0fac2584e0e"
+  },
+  {
+   "path": "presentations/dw-xdr-09-deploying-test-production/DW_XDR_09_Deploying_Test_Production_Narrated.pptx",
+   "asset": "DW_XDR_09_Deploying_Test_Production_Narrated.pptx",
+   "size": 3108191,
+   "sha256": "ca4da895062d998d88759b07ae61bd1a7eb468dbd124a955dda4b2ceaeb46191"
+  },
+  {
+   "path": "presentations/dw-xdr-09-deploying-test-production/narration_DW_XDR_09_Deploying_Test_Production",
+   "asset": "DW_XDR_09_Deploying_Test_Production_narration_audio.zip",
+   "size": 2876490,
+   "sha256": "af94d02c6383e2844a5eb09d6f62532d5351948f231cfea8973efdf9019003eb",
+   "members": 14
+  },
+  {
+   "path": "presentations/gsa-story-one-pilot-ring/GSA_Story_One_Pilot_Ring.pptx",
+   "asset": "GSA_Story_One_Pilot_Ring.pptx",
+   "size": 329879,
+   "sha256": "c4110421830859e1627bdaf8f8beac96a3353f3c58d8ff632e0ec9113e592bd5"
+  },
+  {
+   "path": "presentations/gsa-story-one-pilot-ring/GSA_Story_One_Pilot_Ring_Narrated.pptx",
+   "asset": "GSA_Story_One_Pilot_Ring_Narrated.pptx",
+   "size": 5424064,
+   "sha256": "25e5777aafb9ea44c064c758f489d68433751f7a8e903bd1a1267612f13d051d"
+  },
+  {
+   "path": "presentations/gsa-story-one-pilot-ring/narration_GSA_Story_One_Pilot_Ring",
+   "asset": "GSA_Story_One_Pilot_Ring_narration_audio.zip",
+   "size": 5078902,
+   "sha256": "46b199dddd5b2171d8528243838689f6d12a2beb020830435c982285e20625bf",
+   "members": 30
+  },
+  {
    "path": "presentations/guide-ansible-technical/Guide_Ansible_Technical.pptx",
    "asset": "Guide_Ansible_Technical.pptx",
    "size": 333203,
@@ -2052,6 +3078,63 @@
    "size": 6170052,
    "sha256": "09ecfbd1882c2f1e3a4ed621a3866236a1719abff9366c5cd5024c5d00025cdb",
    "members": 29
+  },
+  {
+   "path": "presentations/guide-azure-security/Guide_Azure_Security.pptx",
+   "asset": "Guide_Azure_Security.pptx",
+   "size": 209848,
+   "sha256": "c4dac8c35879ddf1ae303bd38a0276fb3f2078a2f4dcd63630ddd0da8b1995ed"
+  },
+  {
+   "path": "presentations/guide-azure-security/Guide_Azure_Security_Narrated.pptx",
+   "asset": "Guide_Azure_Security_Narrated.pptx",
+   "size": 5836757,
+   "sha256": "54e432fda38eb517cda693558acf54481110d67e084400bca839b73585875772"
+  },
+  {
+   "path": "presentations/guide-azure-security/narration_Guide_Azure_Security",
+   "asset": "Guide_Azure_Security_narration_audio.zip",
+   "size": 5587206,
+   "sha256": "eb22db0d1008d3c01e52d9ecbf17ba5db4819a9048f00312b3b75fb36323cd18",
+   "members": 17
+  },
+  {
+   "path": "presentations/guide-daily-checks-dashboard/Guide_Daily_Checks_Dashboard.pptx",
+   "asset": "Guide_Daily_Checks_Dashboard.pptx",
+   "size": 217942,
+   "sha256": "f0a151ad7a4ff5a27db97bd23e6555ab25803128654fafacc7f2e06d1b3c74e9"
+  },
+  {
+   "path": "presentations/guide-daily-checks-dashboard/Guide_Daily_Checks_Dashboard_Narrated.pptx",
+   "asset": "Guide_Daily_Checks_Dashboard_Narrated.pptx",
+   "size": 3058925,
+   "sha256": "3cc19b3db132f704f69758ee15991864d28142aed48b8538f242cc298f4c82c7"
+  },
+  {
+   "path": "presentations/guide-daily-checks-dashboard/narration_Guide_Daily_Checks_Dashboard",
+   "asset": "Guide_Daily_Checks_Dashboard_narration_audio.zip",
+   "size": 2837926,
+   "sha256": "30170b7bd14970951c9c76e8e71c42732a81878ef6aa702209d11243dbd51d34",
+   "members": 12
+  },
+  {
+   "path": "presentations/guide-defender-xdr/Guide_Defender_XDR.pptx",
+   "asset": "Guide_Defender_XDR.pptx",
+   "size": 206087,
+   "sha256": "57b3cf202aeac4c1c97f6857ab7225e31b3ccddd03d47d051eab8b384cafaea3"
+  },
+  {
+   "path": "presentations/guide-defender-xdr/Guide_Defender_XDR_Narrated.pptx",
+   "asset": "Guide_Defender_XDR_Narrated.pptx",
+   "size": 5497175,
+   "sha256": "7cf2ffbb50ff40eee725db50e72546bb2b6a0a2acc1c3a5f40beaf14bfc6b427"
+  },
+  {
+   "path": "presentations/guide-defender-xdr/narration_Guide_Defender_XDR",
+   "asset": "Guide_Defender_XDR_narration_audio.zip",
+   "size": 5252758,
+   "sha256": "07c26e97a5a49ff55951b1ed7c61cd595dc26f2b61c9ff4b887adf18ce331f79",
+   "members": 16
   },
   {
    "path": "presentations/guide-dp-consolidation-executive/Guide_DP_Consolidation_Executive.pptx",
@@ -2092,6 +3175,63 @@
    "members": 22
   },
   {
+   "path": "presentations/guide-global-secure-access/Guide_Global_Secure_Access.pptx",
+   "asset": "Guide_Global_Secure_Access.pptx",
+   "size": 205149,
+   "sha256": "73b417b2c62f731e1791ebba1532d34accc2089c946270d0b84c115635c8e7a4"
+  },
+  {
+   "path": "presentations/guide-global-secure-access/Guide_Global_Secure_Access_Narrated.pptx",
+   "asset": "Guide_Global_Secure_Access_Narrated.pptx",
+   "size": 5420514,
+   "sha256": "19462018e4cf3daa7ac9e49e9db86cc1e42a1a63278207b1667a1e966a67ca2b"
+  },
+  {
+   "path": "presentations/guide-global-secure-access/narration_Guide_Global_Secure_Access",
+   "asset": "Guide_Global_Secure_Access_narration_audio.zip",
+   "size": 5177414,
+   "sha256": "5fd3ee12d18ee2b455e60a3c7804457dd64100b3d993adbfd87ba2bbeeeb7428",
+   "members": 16
+  },
+  {
+   "path": "presentations/guide-npi-zero-trust-sase/Guide_NPI_Zero_Trust_SASE.pptx",
+   "asset": "Guide_NPI_Zero_Trust_SASE.pptx",
+   "size": 217147,
+   "sha256": "67063ca354deeda1b855823f24f11e9efb60e4b1f6874771c616d59030344795"
+  },
+  {
+   "path": "presentations/guide-npi-zero-trust-sase/Guide_NPI_Zero_Trust_SASE_Narrated.pptx",
+   "asset": "Guide_NPI_Zero_Trust_SASE_Narrated.pptx",
+   "size": 6983323,
+   "sha256": "c8d64955c442fb0113d5ce9c833c3b3b4716cd358e133c0d39bffdc69d36d301"
+  },
+  {
+   "path": "presentations/guide-npi-zero-trust-sase/narration_Guide_NPI_Zero_Trust_SASE",
+   "asset": "Guide_NPI_Zero_Trust_SASE_narration_audio.zip",
+   "size": 6732700,
+   "sha256": "a8d47fdfc0982020b48944c775744fea02855b08979759d1b7cc838b6ff74ee5",
+   "members": 15
+  },
+  {
+   "path": "presentations/guide-platform-host/Guide_Platform_Host.pptx",
+   "asset": "Guide_Platform_Host.pptx",
+   "size": 218180,
+   "sha256": "f6ec09c1e3b3288709aab94fb995ab9f6a95d2e97aa84cf8cd2cfc95e23b8a8e"
+  },
+  {
+   "path": "presentations/guide-platform-host/Guide_Platform_Host_Narrated.pptx",
+   "asset": "Guide_Platform_Host_Narrated.pptx",
+   "size": 3575424,
+   "sha256": "6a04e1a3dae1a86ec2314365d47fe440d1c1706634344abb9683dfb65a469985"
+  },
+  {
+   "path": "presentations/guide-platform-host/narration_Guide_Platform_Host",
+   "asset": "Guide_Platform_Host_narration_audio.zip",
+   "size": 3349356,
+   "sha256": "e9646eee65a3ac1c654057b3242c9ac2142cf9279a1d29e593cd6f0299a0d7bc",
+   "members": 13
+  },
+  {
    "path": "presentations/guide-service-account-migration/Guide_Service_Account_Migration.pptx",
    "asset": "Guide_Service_Account_Migration.pptx",
    "size": 246656,
@@ -2109,6 +3249,25 @@
    "size": 8573746,
    "sha256": "088d10bc10f56c75e106f6343b2b84b319b8a5656aeebe7233028f1c49d3ffb0",
    "members": 18
+  },
+  {
+   "path": "presentations/guide-zero-trust-assessment/Guide_Zero_Trust_Assessment.pptx",
+   "asset": "Guide_Zero_Trust_Assessment.pptx",
+   "size": 204090,
+   "sha256": "0dc8e04866006d1929355ec175b410264f893e1f89e459f1e3b815a874ecad6c"
+  },
+  {
+   "path": "presentations/guide-zero-trust-assessment/Guide_Zero_Trust_Assessment_Narrated.pptx",
+   "asset": "Guide_Zero_Trust_Assessment_Narrated.pptx",
+   "size": 4841176,
+   "sha256": "465933232121051e28b8028d922d513006f1dc395a6307669308fb7a6c35fbdc"
+  },
+  {
+   "path": "presentations/guide-zero-trust-assessment/narration_Guide_Zero_Trust_Assessment",
+   "asset": "Guide_Zero_Trust_Assessment_narration_audio.zip",
+   "size": 4601848,
+   "sha256": "98778971c0e1a66ba40a78e695eac541a552d235a3724c49e1d64319183183de",
+   "members": 15
   },
   {
    "path": "presentations/hr-driven-identity-implementation-part-1/HR_Driven_Identity_Implementation_Part_1.pptx",
@@ -2206,6 +3365,63 @@
    "members": 9
   },
   {
+   "path": "presentations/information-protection-implementation-part-1/Information_Protection_Implementation_Part_1.pptx",
+   "asset": "Information_Protection_Implementation_Part_1.pptx",
+   "size": 214500,
+   "sha256": "b4a82582739a2b01a536d809e9fc0eac6c0b225424d22f1dc08c1ddf1ca293e2"
+  },
+  {
+   "path": "presentations/information-protection-implementation-part-1/Information_Protection_Implementation_Part_1_Narrated.pptx",
+   "asset": "Information_Protection_Implementation_Part_1_Narrated.pptx",
+   "size": 3109746,
+   "sha256": "9a2a42d3172a08384dd9feb814980bf97e19ded84a02f859b29dad74048db0d2"
+  },
+  {
+   "path": "presentations/information-protection-implementation-part-1/narration_Information_Protection_Implementation_Part_1",
+   "asset": "Information_Protection_Implementation_Part_1_narration_audio.zip",
+   "size": 2900022,
+   "sha256": "cc68d63406b72999edfa2920cedea3ee388cf6ff8040ec14d30536da4c98903c",
+   "members": 11
+  },
+  {
+   "path": "presentations/information-protection-implementation-part-2/Information_Protection_Implementation_Part_2.pptx",
+   "asset": "Information_Protection_Implementation_Part_2.pptx",
+   "size": 205935,
+   "sha256": "503fb227665991f5fe0e23bfd53e8936e72871a359acf632cec0c3377d05886e"
+  },
+  {
+   "path": "presentations/information-protection-implementation-part-2/Information_Protection_Implementation_Part_2_Narrated.pptx",
+   "asset": "Information_Protection_Implementation_Part_2_Narrated.pptx",
+   "size": 3240834,
+   "sha256": "f4565113f7230dc16f22c66b7ec631fa650d4ea56efc16bc3381d35554ec7869"
+  },
+  {
+   "path": "presentations/information-protection-implementation-part-2/narration_Information_Protection_Implementation_Part_2",
+   "asset": "Information_Protection_Implementation_Part_2_narration_audio.zip",
+   "size": 3025078,
+   "sha256": "0afbb01586905e58fd0d136422230092a4914158a7d23d1540ab74b97e6616b9",
+   "members": 12
+  },
+  {
+   "path": "presentations/ip-story-one-tax-label/IP_Story_One_Tax_Label.pptx",
+   "asset": "IP_Story_One_Tax_Label.pptx",
+   "size": 324524,
+   "sha256": "54f8fda5c1903e71702c70739c18af2125a84a5b1d73a8a960c644561d2ee8a7"
+  },
+  {
+   "path": "presentations/ip-story-one-tax-label/IP_Story_One_Tax_Label_Narrated.pptx",
+   "asset": "IP_Story_One_Tax_Label_Narrated.pptx",
+   "size": 6437330,
+   "sha256": "89e9c1369aa49987ff8fc845cb97c5f4d2284ddc997973c5d19e69c362369871"
+  },
+  {
+   "path": "presentations/ip-story-one-tax-label/narration_IP_Story_One_Tax_Label",
+   "asset": "IP_Story_One_Tax_Label_narration_audio.zip",
+   "size": 6110110,
+   "sha256": "628bc7a16b04a5b9f7cb6694091b15594125489a697b4af1cda533c2b3d58782",
+   "members": 30
+  },
+  {
    "path": "presentations/non-person-identity-implementation-part-1/Non_Person_Identity_Implementation_Part_1.pptx",
    "asset": "Non_Person_Identity_Implementation_Part_1.pptx",
    "size": 222862,
@@ -2241,6 +3457,63 @@
    "asset": "Non_Person_Identity_Implementation_Part_2_narration_audio.zip",
    "size": 5341190,
    "sha256": "66e0c16e17c3f52af38865f49acdb390c410a9844fa5eb41d051c05018ceeffe",
+   "members": 16
+  },
+  {
+   "path": "presentations/pn-story-one-retirement-notice/PN_Story_One_Retirement_Notice.pptx",
+   "asset": "PN_Story_One_Retirement_Notice.pptx",
+   "size": 318827,
+   "sha256": "eb1ca465a4547c1b8f2debd023ceeb2d8284aa1a26c7691fc3c1514526275073"
+  },
+  {
+   "path": "presentations/pn-story-one-retirement-notice/PN_Story_One_Retirement_Notice_Narrated.pptx",
+   "asset": "PN_Story_One_Retirement_Notice_Narrated.pptx",
+   "size": 5246823,
+   "sha256": "6cdab4cb018a20631ec0ffbbbd5ca2c56dcfc6dfd627b44e76baa6b083a3e20a"
+  },
+  {
+   "path": "presentations/pn-story-one-retirement-notice/narration_PN_Story_One_Retirement_Notice",
+   "asset": "PN_Story_One_Retirement_Notice_narration_audio.zip",
+   "size": 4916002,
+   "sha256": "83fb4bbb80a5cdd8c558f0bdb88b62c4b6d6d275c4e8b66830600cfc6ddb0da2",
+   "members": 27
+  },
+  {
+   "path": "presentations/provider-notices-implementation-part-1/Provider_Notices_Implementation_Part_1.pptx",
+   "asset": "Provider_Notices_Implementation_Part_1.pptx",
+   "size": 213499,
+   "sha256": "579f21a629be2006fa8aeba6f41761896a010e9f7ec11d5f1ab53e558143a31b"
+  },
+  {
+   "path": "presentations/provider-notices-implementation-part-1/Provider_Notices_Implementation_Part_1_Narrated.pptx",
+   "asset": "Provider_Notices_Implementation_Part_1_Narrated.pptx",
+   "size": 5103858,
+   "sha256": "ad14fb27161066801857524c6eb3e4c657d999f74ea692b2da61785c07d93114"
+  },
+  {
+   "path": "presentations/provider-notices-implementation-part-1/narration_Provider_Notices_Implementation_Part_1",
+   "asset": "Provider_Notices_Implementation_Part_1_narration_audio.zip",
+   "size": 4854230,
+   "sha256": "ce5b76648ba8101318e475271d3915b648a84b62079462a7c01fb76e27fc8ebd",
+   "members": 16
+  },
+  {
+   "path": "presentations/provider-notices-implementation-part-2/Provider_Notices_Implementation_Part_2.pptx",
+   "asset": "Provider_Notices_Implementation_Part_2.pptx",
+   "size": 213386,
+   "sha256": "560c314a26ac828a943a8c6b64008bb480ce2c4af2e8a5b38112e2f5dc1cb850"
+  },
+  {
+   "path": "presentations/provider-notices-implementation-part-2/Provider_Notices_Implementation_Part_2_Narrated.pptx",
+   "asset": "Provider_Notices_Implementation_Part_2_Narrated.pptx",
+   "size": 5007003,
+   "sha256": "ceb3f1d0f3347968f4a00feaecbc3ab02d38147491242fc4fd0f335b4766c14e"
+  },
+  {
+   "path": "presentations/provider-notices-implementation-part-2/narration_Provider_Notices_Implementation_Part_2",
+   "asset": "Provider_Notices_Implementation_Part_2_narration_audio.zip",
+   "size": 4757318,
+   "sha256": "831a5b89bb8bcb63fb01fc8cbbe6689d20c69f7671ae7821cc3ce344bbe576cd",
    "members": 16
   },
   {
@@ -2738,6 +4011,215 @@
    "members": 14
   },
   {
+   "path": "presentations/training-azs-module-1/Training_AZS_Module_1.pptx",
+   "asset": "Training_AZS_Module_1.pptx",
+   "size": 212203,
+   "sha256": "98e2f0947134bbd9b49ca02dbd5f7f71cbd6b38f30a45693cc3e347e7c840b54"
+  },
+  {
+   "path": "presentations/training-azs-module-1/Training_AZS_Module_1_Narrated.pptx",
+   "asset": "Training_AZS_Module_1_Narrated.pptx",
+   "size": 4382292,
+   "sha256": "9b354fafedfae9bb2f422214386531e270e6b07c68bb403dee842ed9849faf53"
+  },
+  {
+   "path": "presentations/training-azs-module-1/narration_Training_AZS_Module_1",
+   "asset": "Training_AZS_Module_1_narration_audio.zip",
+   "size": 4141858,
+   "sha256": "728f581399b0482d271e44a0cf92bffa2e920f5b03e699e8da1786eea32f19ea",
+   "members": 14
+  },
+  {
+   "path": "presentations/training-azs-module-2/Training_AZS_Module_2.pptx",
+   "asset": "Training_AZS_Module_2.pptx",
+   "size": 225166,
+   "sha256": "a8214ef09f9040af00b4ff2f0ab32bd0ba7232946bdb5d466b17ec7b1aeba6ee"
+  },
+  {
+   "path": "presentations/training-azs-module-2/Training_AZS_Module_2_Narrated.pptx",
+   "asset": "Training_AZS_Module_2_Narrated.pptx",
+   "size": 4236659,
+   "sha256": "06f224d5b0381f382b7bd2d412f1c3ce4b15c141ffbec4010c6279a04b7a93f3"
+  },
+  {
+   "path": "presentations/training-azs-module-2/narration_Training_AZS_Module_2",
+   "asset": "Training_AZS_Module_2_narration_audio.zip",
+   "size": 3991810,
+   "sha256": "031a01fdba5520e80477713c70a0ac424ed1b50bafbb0fd48a8472275b966a7c",
+   "members": 14
+  },
+  {
+   "path": "presentations/training-azs-module-3/Training_AZS_Module_3.pptx",
+   "asset": "Training_AZS_Module_3.pptx",
+   "size": 209823,
+   "sha256": "219fdf388786cc30f0036227689251e7baf489d2e7efbc3fa12ca82fb9b3210c"
+  },
+  {
+   "path": "presentations/training-azs-module-3/Training_AZS_Module_3_Narrated.pptx",
+   "asset": "Training_AZS_Module_3_Narrated.pptx",
+   "size": 4381427,
+   "sha256": "61423881da2bc6f1441abb268372eadc09964f2f5d8edf59d8e39c033e63de84"
+  },
+  {
+   "path": "presentations/training-azs-module-3/narration_Training_AZS_Module_3",
+   "asset": "Training_AZS_Module_3_narration_audio.zip",
+   "size": 4143586,
+   "sha256": "fd8b8ef1ec4eda02509d6aeec7ced0fb5c876713d0b2276ae47452e6ea988cfd",
+   "members": 14
+  },
+  {
+   "path": "presentations/training-azs-module-4/Training_AZS_Module_4.pptx",
+   "asset": "Training_AZS_Module_4.pptx",
+   "size": 193099,
+   "sha256": "eff3d55c285f6c6ddf5a956c37c82bcd1b78bff01311d682e40b893562401570"
+  },
+  {
+   "path": "presentations/training-azs-module-4/Training_AZS_Module_4_Narrated.pptx",
+   "asset": "Training_AZS_Module_4_Narrated.pptx",
+   "size": 3674769,
+   "sha256": "e61cf3fcdb630a6c857e869dcf0a2da8ef17c11f762cd26ede4b8be2a1592b40"
+  },
+  {
+   "path": "presentations/training-azs-module-4/narration_Training_AZS_Module_4",
+   "asset": "Training_AZS_Module_4_narration_audio.zip",
+   "size": 3457390,
+   "sha256": "f7a566bfc6437a4d635871c62a3dcc966a49bbd92e70792550d34016ba927ba1",
+   "members": 12
+  },
+  {
+   "path": "presentations/training-azs-module-5/Training_AZS_Module_5.pptx",
+   "asset": "Training_AZS_Module_5.pptx",
+   "size": 203737,
+   "sha256": "853bb69e8ca60b1a64a2472a37627c0f282e7d481e2730c6165277330a134993"
+  },
+  {
+   "path": "presentations/training-azs-module-5/Training_AZS_Module_5_Narrated.pptx",
+   "asset": "Training_AZS_Module_5_Narrated.pptx",
+   "size": 3841678,
+   "sha256": "6d115e6a0482345a36687f2d33b621b94a4ef6c77e532827d1babdf000cd7192"
+  },
+  {
+   "path": "presentations/training-azs-module-5/narration_Training_AZS_Module_5",
+   "asset": "Training_AZS_Module_5_narration_audio.zip",
+   "size": 3616672,
+   "sha256": "85bc486d2fb7e4b31b6df3087619a9dcb7b81f3de826600397f3ae4680b697bb",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-dc-module-1/Training_DC_Module_1.pptx",
+   "asset": "Training_DC_Module_1.pptx",
+   "size": 182932,
+   "sha256": "f641a5ba95c732825c19098a34cb7dc96189694f13e4ce96e67262567ed11bc8"
+  },
+  {
+   "path": "presentations/training-dc-module-1/Training_DC_Module_1_Narrated.pptx",
+   "asset": "Training_DC_Module_1_Narrated.pptx",
+   "size": 1866579,
+   "sha256": "8d65b99b21577fc6329c9abb9d2bb4db51bc47567ec633e61deda911644eeb8e"
+  },
+  {
+   "path": "presentations/training-dc-module-1/narration_Training_DC_Module_1",
+   "asset": "Training_DC_Module_1_narration_audio.zip",
+   "size": 1678486,
+   "sha256": "160a0e95a5ebaf975a535523103538180702202bf2f5f206711f8af804996b82",
+   "members": 9
+  },
+  {
+   "path": "presentations/training-dc-module-2/Training_DC_Module_2.pptx",
+   "asset": "Training_DC_Module_2.pptx",
+   "size": 177366,
+   "sha256": "e57d1615c6013605fb775b2938d45bbfe6e92d14eeb5af91a8c257534d3e0117"
+  },
+  {
+   "path": "presentations/training-dc-module-2/Training_DC_Module_2_Narrated.pptx",
+   "asset": "Training_DC_Module_2_Narrated.pptx",
+   "size": 1676363,
+   "sha256": "5f347f08fb9961f285f10e17dd213980a0fa30eb41dc10c5c93937c6a48b1716"
+  },
+  {
+   "path": "presentations/training-dc-module-2/narration_Training_DC_Module_2",
+   "asset": "Training_DC_Module_2_narration_audio.zip",
+   "size": 1495590,
+   "sha256": "ffde0d147f815942fdfc1eaee352bf3af5ad901b8641c638d0266c0b741ec184",
+   "members": 8
+  },
+  {
+   "path": "presentations/training-dp-module-1/Training_DP_Module_1.pptx",
+   "asset": "Training_DP_Module_1.pptx",
+   "size": 222968,
+   "sha256": "8197bcad1c28784d6624c8bf1a841072c1c2f242a687d290fed9a53860cecf28"
+  },
+  {
+   "path": "presentations/training-dp-module-1/Training_DP_Module_1_Narrated.pptx",
+   "asset": "Training_DP_Module_1_Narrated.pptx",
+   "size": 4319829,
+   "sha256": "0a4143c3fc72785eeb57760472f249cb26003a594418d5729a830f3185da2095"
+  },
+  {
+   "path": "presentations/training-dp-module-1/narration_Training_DP_Module_1",
+   "asset": "Training_DP_Module_1_narration_audio.zip",
+   "size": 4063670,
+   "sha256": "bcba5bd855e4e0c6170e122304a7093e5c5db6f720e367057c314a38708cd4ed",
+   "members": 16
+  },
+  {
+   "path": "presentations/training-dp-module-10/Training_DP_Module_10.pptx",
+   "asset": "Training_DP_Module_10.pptx",
+   "size": 226836,
+   "sha256": "cf82263ea6b16677c198909b7aff55db03cc78d96adb87beabd74b92a9abf8f8"
+  },
+  {
+   "path": "presentations/training-dp-module-10/Training_DP_Module_10_Narrated.pptx",
+   "asset": "Training_DP_Module_10_Narrated.pptx",
+   "size": 4631786,
+   "sha256": "dc0ed2a76de7250f64a0fb87048b58f4cb0d643b95b4401d58aec3b8816e9dd5"
+  },
+  {
+   "path": "presentations/training-dp-module-10/narration_Training_DP_Module_10",
+   "asset": "Training_DP_Module_10_narration_audio.zip",
+   "size": 4377352,
+   "sha256": "f883ee8b1c86742344694dac5bbdcdf45c8d0a57658290d5a0ef02ecde329d9b",
+   "members": 17
+  },
+  {
+   "path": "presentations/training-dp-module-2/Training_DP_Module_2.pptx",
+   "asset": "Training_DP_Module_2.pptx",
+   "size": 211157,
+   "sha256": "83b198ea6ad172cffa186c292a237de4f20a2952c5c5f42acdd6100a6fc68d45"
+  },
+  {
+   "path": "presentations/training-dp-module-2/Training_DP_Module_2_Narrated.pptx",
+   "asset": "Training_DP_Module_2_Narrated.pptx",
+   "size": 4189366,
+   "sha256": "4d1a47bcc2a331d17d47d57a8eb40fad47beed12788d91b6b8f09d8b17e7614a"
+  },
+  {
+   "path": "presentations/training-dp-module-2/narration_Training_DP_Module_2",
+   "asset": "Training_DP_Module_2_narration_audio.zip",
+   "size": 3948470,
+   "sha256": "c7c987cd03912ceb47d0f4babc3bb78e3e6b6d1ea511ed36f30e6f7b6bc65496",
+   "members": 16
+  },
+  {
+   "path": "presentations/training-dp-module-3/Training_DP_Module_3.pptx",
+   "asset": "Training_DP_Module_3.pptx",
+   "size": 209455,
+   "sha256": "16415c46b037c4b658ebd7d140080e2745c82a96897bd1487df7a47ecb25cc58"
+  },
+  {
+   "path": "presentations/training-dp-module-3/Training_DP_Module_3_Narrated.pptx",
+   "asset": "Training_DP_Module_3_Narrated.pptx",
+   "size": 4083907,
+   "sha256": "a1b8770fc03c176f5fda8d3d5b2d23bc242c9bf546d40525c215ff11b42c1378"
+  },
+  {
+   "path": "presentations/training-dp-module-3/narration_Training_DP_Module_3",
+   "asset": "Training_DP_Module_3_narration_audio.zip",
+   "size": 3843782,
+   "sha256": "e86a3e7bd027e2c19b9d6191f829b8ec8bbecbd8d68f5c4580a387f75f6ed899",
+   "members": 16
+  },
+  {
    "path": "presentations/training-dp-module-4/Training_DP_Module_4.pptx",
    "asset": "Training_DP_Module_4.pptx",
    "size": 218252,
@@ -2831,6 +4313,139 @@
    "size": 3689254,
    "sha256": "2051fb3ead7ddb19235b6c54d5bf040081f3c28c745bb10f2a52808a742645c8",
    "members": 15
+  },
+  {
+   "path": "presentations/training-dp-module-9/Training_DP_Module_9.pptx",
+   "asset": "Training_DP_Module_9.pptx",
+   "size": 213845,
+   "sha256": "0d7054f83c80425c69e46a4c25765e1f716eb9e839b67c392a90bafd189b0360"
+  },
+  {
+   "path": "presentations/training-dp-module-9/Training_DP_Module_9_Narrated.pptx",
+   "asset": "Training_DP_Module_9_Narrated.pptx",
+   "size": 4029850,
+   "sha256": "9df4c91b84ee736a1b8d9327d7ccb5217aaf38ee296bae2750259d64e07f4674"
+  },
+  {
+   "path": "presentations/training-dp-module-9/narration_Training_DP_Module_9",
+   "asset": "Training_DP_Module_9_narration_audio.zip",
+   "size": 3793942,
+   "sha256": "6063226a6d148e5e7eb6dee9144dc5dbb9f51884a0017df0967f399f987aae6c",
+   "members": 15
+  },
+  {
+   "path": "presentations/training-gsa-module-1/Training_GSA_Module_1.pptx",
+   "asset": "Training_GSA_Module_1.pptx",
+   "size": 219376,
+   "sha256": "a84a273994d9602711411e61be04f9f0f9bb72709090b75998b5c75bf4f7886e"
+  },
+  {
+   "path": "presentations/training-gsa-module-1/Training_GSA_Module_1_Narrated.pptx",
+   "asset": "Training_GSA_Module_1_Narrated.pptx",
+   "size": 3908442,
+   "sha256": "08b2c815cde9d81ad08763f338762ff81199863257c9a4f95862aebff38dd01d"
+  },
+  {
+   "path": "presentations/training-gsa-module-1/narration_Training_GSA_Module_1",
+   "asset": "Training_GSA_Module_1_narration_audio.zip",
+   "size": 3680896,
+   "sha256": "fec1547e84f0a3ea0cd0d40efd49d328fb580355100c96ecd28cf0eb7ae18b6c",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-gsa-module-2/Training_GSA_Module_2.pptx",
+   "asset": "Training_GSA_Module_2.pptx",
+   "size": 218537,
+   "sha256": "ca3c73a1eb15a1b02c1f5c76a6b8485af961f1a9999b6d5383807bbc58a14b95"
+  },
+  {
+   "path": "presentations/training-gsa-module-2/Training_GSA_Module_2_Narrated.pptx",
+   "asset": "Training_GSA_Module_2_Narrated.pptx",
+   "size": 3737050,
+   "sha256": "2f3ac22d4b0b6627938b9cfa6eaf87ee8488ca1c58947f7672f676ca90950415"
+  },
+  {
+   "path": "presentations/training-gsa-module-2/narration_Training_GSA_Module_2",
+   "asset": "Training_GSA_Module_2_narration_audio.zip",
+   "size": 3509824,
+   "sha256": "53b71a42940d301fe9568c2ec6daf5aa2d6437f84d042734fbe9310d1441bc9c",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-gsa-module-3/Training_GSA_Module_3.pptx",
+   "asset": "Training_GSA_Module_3.pptx",
+   "size": 213416,
+   "sha256": "a48c14199a59bdfc57c549a2216c171ae70077c51d475ba44b1d74e6402d2f30"
+  },
+  {
+   "path": "presentations/training-gsa-module-3/Training_GSA_Module_3_Narrated.pptx",
+   "asset": "Training_GSA_Module_3_Narrated.pptx",
+   "size": 3953413,
+   "sha256": "79b569ad0dbf321149f2bd87354ef2cfc03a8bc0ab10b6f349eeaa33a3f45c76"
+  },
+  {
+   "path": "presentations/training-gsa-module-3/narration_Training_GSA_Module_3",
+   "asset": "Training_GSA_Module_3_narration_audio.zip",
+   "size": 3721360,
+   "sha256": "136fb9568d32b43c73f1804b0ed11b1c431deffcbab8b7e943072ce2a3451485",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-gsa-module-4/Training_GSA_Module_4.pptx",
+   "asset": "Training_GSA_Module_4.pptx",
+   "size": 215295,
+   "sha256": "a57b47e5ebf4de53691a5717bcea1e19b6405700a0c33d2ef7423a3020f363b5"
+  },
+  {
+   "path": "presentations/training-gsa-module-4/Training_GSA_Module_4_Narrated.pptx",
+   "asset": "Training_GSA_Module_4_Narrated.pptx",
+   "size": 4054649,
+   "sha256": "a068edad59640d3850af454f71b25c44684d7eb2ff818d181a511e7776c2ebf7"
+  },
+  {
+   "path": "presentations/training-gsa-module-4/narration_Training_GSA_Module_4",
+   "asset": "Training_GSA_Module_4_narration_audio.zip",
+   "size": 3813520,
+   "sha256": "5c1a7ed437da2f75cf3fcbef85f45340a0691f18ad5a43e5aa154a5281c22cfa",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-gsa-module-5/Training_GSA_Module_5.pptx",
+   "asset": "Training_GSA_Module_5.pptx",
+   "size": 209186,
+   "sha256": "00a2aa7cbcf5eec9d0ed37e960169cd92ea76fe3ddabae88cb7ad61ee902a346"
+  },
+  {
+   "path": "presentations/training-gsa-module-5/Training_GSA_Module_5_Narrated.pptx",
+   "asset": "Training_GSA_Module_5_Narrated.pptx",
+   "size": 4027512,
+   "sha256": "e5d288840cb945571e80984fde7ac1ed0b944bbe6b3518955d631abf647df76f"
+  },
+  {
+   "path": "presentations/training-gsa-module-5/narration_Training_GSA_Module_5",
+   "asset": "Training_GSA_Module_5_narration_audio.zip",
+   "size": 3797518,
+   "sha256": "8a30271afe436b1737bf08b9b8c9bb5c30958fc68e802b931b4b93c3b96298fe",
+   "members": 12
+  },
+  {
+   "path": "presentations/training-gsa-module-6/Training_GSA_Module_6.pptx",
+   "asset": "Training_GSA_Module_6.pptx",
+   "size": 217909,
+   "sha256": "1e07d18bb51878c60b4de650111fb861fa522ab12cac1e42c7ed29c19002102f"
+  },
+  {
+   "path": "presentations/training-gsa-module-6/Training_GSA_Module_6_Narrated.pptx",
+   "asset": "Training_GSA_Module_6_Narrated.pptx",
+   "size": 4184477,
+   "sha256": "8024dd86c0443d40999ee977e4abc6defeda1f530883225034afb21acfeb3ec0"
+  },
+  {
+   "path": "presentations/training-gsa-module-6/narration_Training_GSA_Module_6",
+   "asset": "Training_GSA_Module_6_narration_audio.zip",
+   "size": 3947584,
+   "sha256": "2d23642e8531399f7263f0e523568893600dd406485b4c783bf88d8097f214da",
+   "members": 13
   },
   {
    "path": "presentations/training-hr-module-1/Training_HR_Module_1.pptx",
@@ -3023,6 +4638,25 @@
    "members": 16
   },
   {
+   "path": "presentations/training-ms-automation-module-4/Training_MS_Automation_Module_4.pptx",
+   "asset": "Training_MS_Automation_Module_4.pptx",
+   "size": 216044,
+   "sha256": "57975d1af39bc8bae0e700a2a6da53eb983e32b2652e70c39e81a95656aedff4"
+  },
+  {
+   "path": "presentations/training-ms-automation-module-4/Training_MS_Automation_Module_4_Narrated.pptx",
+   "asset": "Training_MS_Automation_Module_4_Narrated.pptx",
+   "size": 5125410,
+   "sha256": "040c4669a88849dcf9f3fbafd278008bc6a66f8305feb1c3b099b88563d62901"
+  },
+  {
+   "path": "presentations/training-ms-automation-module-4/narration_Training_MS_Automation_Module_4",
+   "asset": "Training_MS_Automation_Module_4_narration_audio.zip",
+   "size": 4872794,
+   "sha256": "5372edc8c1551c4a037008807810eb3a9fe05ac2e4f3ba6e9877fe161453c4a3",
+   "members": 14
+  },
+  {
    "path": "presentations/training-npi-module-1/Training_NPI_Module_1.pptx",
    "asset": "Training_NPI_Module_1.pptx",
    "size": 204419,
@@ -3096,6 +4730,44 @@
    "asset": "Training_NPI_Module_12_narration_audio.zip",
    "size": 4773798,
    "sha256": "50d7ac05e4146e7979890f7b5c27cd13725a67103e41d93d6994e31024841053",
+   "members": 16
+  },
+  {
+   "path": "presentations/training-npi-module-13/Training_NPI_Module_13.pptx",
+   "asset": "Training_NPI_Module_13.pptx",
+   "size": 208983,
+   "sha256": "6c7d2b9f493f3578195871d78ccd3b44c33729229a0a711573411966df8c0171"
+  },
+  {
+   "path": "presentations/training-npi-module-13/Training_NPI_Module_13_Narrated.pptx",
+   "asset": "Training_NPI_Module_13_Narrated.pptx",
+   "size": 4821317,
+   "sha256": "6ace8012eb04fb3c7d4cad1cefef9230dc3fd2150da842936a98ac63e3a44c98"
+  },
+  {
+   "path": "presentations/training-npi-module-13/narration_Training_NPI_Module_13",
+   "asset": "Training_NPI_Module_13_narration_audio.zip",
+   "size": 4577238,
+   "sha256": "86b0ae2ec6f2b36df3fcf75e2476502942f3238c4e1acc1b1e2aa053a4890333",
+   "members": 16
+  },
+  {
+   "path": "presentations/training-npi-module-14/Training_NPI_Module_14.pptx",
+   "asset": "Training_NPI_Module_14.pptx",
+   "size": 212164,
+   "sha256": "13d2c403c951cb1d6eb4475195d287e8abc57e4af0aa85341a5b0c45403891dd"
+  },
+  {
+   "path": "presentations/training-npi-module-14/Training_NPI_Module_14_Narrated.pptx",
+   "asset": "Training_NPI_Module_14_Narrated.pptx",
+   "size": 4652779,
+   "sha256": "2530bcc6c7299990e78d0ece36c0f3d3cf30c02ab0f06138b18916aa712154bf"
+  },
+  {
+   "path": "presentations/training-npi-module-14/narration_Training_NPI_Module_14",
+   "asset": "Training_NPI_Module_14_narration_audio.zip",
+   "size": 4406742,
+   "sha256": "d65ab54b5877669b8a37b4aab44b588ab32bcbd8c901cbcdcc169d7fa699131b",
    "members": 16
   },
   {
@@ -3422,6 +5094,158 @@
    "members": 18
   },
   {
+   "path": "presentations/training-pn-module-1/Training_PN_Module_1.pptx",
+   "asset": "Training_PN_Module_1.pptx",
+   "size": 204670,
+   "sha256": "a81bbceede4f7eea54502e0ee96cdabafb47e86f7e80cd05d90629a6fd4ff46e"
+  },
+  {
+   "path": "presentations/training-pn-module-1/Training_PN_Module_1_Narrated.pptx",
+   "asset": "Training_PN_Module_1_Narrated.pptx",
+   "size": 4932000,
+   "sha256": "79ebfcc5a30640c7ac3df481bbd92eeb0675d0f482fda52b8bd26023f847edd4"
+  },
+  {
+   "path": "presentations/training-pn-module-1/narration_Training_PN_Module_1",
+   "asset": "Training_PN_Module_1_narration_audio.zip",
+   "size": 4689334,
+   "sha256": "f99fbae8a2c63f0888d8628dcd8fc71e2bfc6dff99cbfaa82e6aa2b4f51f79cb",
+   "members": 15
+  },
+  {
+   "path": "presentations/training-pn-module-2/Training_PN_Module_2.pptx",
+   "asset": "Training_PN_Module_2.pptx",
+   "size": 213684,
+   "sha256": "6728af9c1640aa65e9f3cb11773e4c84c04603087dd2041e51486dbc7a6f5c14"
+  },
+  {
+   "path": "presentations/training-pn-module-2/Training_PN_Module_2_Narrated.pptx",
+   "asset": "Training_PN_Module_2_Narrated.pptx",
+   "size": 4669611,
+   "sha256": "42fbd41a9830cf5d4d9d96bfec1892cae714c55c27dcded95f0fc667e132b347"
+  },
+  {
+   "path": "presentations/training-pn-module-2/narration_Training_PN_Module_2",
+   "asset": "Training_PN_Module_2_narration_audio.zip",
+   "size": 4430422,
+   "sha256": "64b967505db79a651123564a3a38d49dca33a764478b4a02262541cdc260dab6",
+   "members": 15
+  },
+  {
+   "path": "presentations/training-pn-module-3/Training_PN_Module_3.pptx",
+   "asset": "Training_PN_Module_3.pptx",
+   "size": 198743,
+   "sha256": "c31de521403c588f20c23095939ef93b23d5e45744e0b8276b8568d383cc2c84"
+  },
+  {
+   "path": "presentations/training-pn-module-3/Training_PN_Module_3_Narrated.pptx",
+   "asset": "Training_PN_Module_3_Narrated.pptx",
+   "size": 4195661,
+   "sha256": "fd32b7917cdee5d62893c899c6f3930987582081cccc6b52427881af7e7ffcde"
+  },
+  {
+   "path": "presentations/training-pn-module-3/narration_Training_PN_Module_3",
+   "asset": "Training_PN_Module_3_narration_audio.zip",
+   "size": 3965286,
+   "sha256": "e5b5ae32b24da0bab14f1aa9991517b7fba493209b4bb07e957a3987425d9895",
+   "members": 14
+  },
+  {
+   "path": "presentations/training-pn-module-4/Training_PN_Module_4.pptx",
+   "asset": "Training_PN_Module_4.pptx",
+   "size": 197842,
+   "sha256": "290c0c0b8216730f42e67b70b7a1fb8e4c09cf482eeca70a52034e0505127024"
+  },
+  {
+   "path": "presentations/training-pn-module-4/Training_PN_Module_4_Narrated.pptx",
+   "asset": "Training_PN_Module_4_Narrated.pptx",
+   "size": 4191545,
+   "sha256": "884d3ee93049034fb53593084340f2ce7cfbb2d1ac8f8089533f2d81e4ae3719"
+  },
+  {
+   "path": "presentations/training-pn-module-4/narration_Training_PN_Module_4",
+   "asset": "Training_PN_Module_4_narration_audio.zip",
+   "size": 3958518,
+   "sha256": "807bd037a255412851e9d8c74588afc8ee78a213f7e909e4d3a5f12225551e0e",
+   "members": 14
+  },
+  {
+   "path": "presentations/training-pn-module-5/Training_PN_Module_5.pptx",
+   "asset": "Training_PN_Module_5.pptx",
+   "size": 193096,
+   "sha256": "52a83e2af6474592713762482b306978a0ed66ff0e57a510512f227f27d6f659"
+  },
+  {
+   "path": "presentations/training-pn-module-5/Training_PN_Module_5_Narrated.pptx",
+   "asset": "Training_PN_Module_5_Narrated.pptx",
+   "size": 4448747,
+   "sha256": "9887b75927d69cbefbe53a1b3ea94d6bf5d951d5077963db75397c668e7bbaa3"
+  },
+  {
+   "path": "presentations/training-pn-module-5/narration_Training_PN_Module_5",
+   "asset": "Training_PN_Module_5_narration_audio.zip",
+   "size": 4225334,
+   "sha256": "8203860855e40f6acea7516f479e1605695a8d82ba48d638394ff58ee6570634",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-pn-module-6/Training_PN_Module_6.pptx",
+   "asset": "Training_PN_Module_6.pptx",
+   "size": 197106,
+   "sha256": "fa6f41e7dad9f234731c39ad08c9df2f2615d5eb91769fd5a454c2d4f7aaf58d"
+  },
+  {
+   "path": "presentations/training-pn-module-6/Training_PN_Module_6_Narrated.pptx",
+   "asset": "Training_PN_Module_6_Narrated.pptx",
+   "size": 4084769,
+   "sha256": "136e6651ed3f5108f809bad373f5344cc917b1e26b142fd6e8b60d39b36c0d74"
+  },
+  {
+   "path": "presentations/training-pn-module-6/narration_Training_PN_Module_6",
+   "asset": "Training_PN_Module_6_narration_audio.zip",
+   "size": 3861590,
+   "sha256": "d237fe393a0becc93ff3b838788ba177c449bcdab10fad462c8988eae367dd55",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-pn-module-7/Training_PN_Module_7.pptx",
+   "asset": "Training_PN_Module_7.pptx",
+   "size": 194070,
+   "sha256": "57f36f9362a000c81663ed4b1ad3236e4ea714c7c0c8c0f2469b71780e3558b2"
+  },
+  {
+   "path": "presentations/training-pn-module-7/Training_PN_Module_7_Narrated.pptx",
+   "asset": "Training_PN_Module_7_Narrated.pptx",
+   "size": 4720607,
+   "sha256": "768270f9d5c8841f7b836873de31c395f220bf8ef320cd604e704851239c5f6a"
+  },
+  {
+   "path": "presentations/training-pn-module-7/narration_Training_PN_Module_7",
+   "asset": "Training_PN_Module_7_narration_audio.zip",
+   "size": 4491590,
+   "sha256": "6598c40f218557f7ca5fc669d968a0e706aceca50b48ceadc336a0103d90dff9",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-pn-module-8/Training_PN_Module_8.pptx",
+   "asset": "Training_PN_Module_8.pptx",
+   "size": 197426,
+   "sha256": "5ec054791888d729519284c3fac5d1b575277ad487ffae9dcaacdecdb40c8d73"
+  },
+  {
+   "path": "presentations/training-pn-module-8/Training_PN_Module_8_Narrated.pptx",
+   "asset": "Training_PN_Module_8_Narrated.pptx",
+   "size": 4846675,
+   "sha256": "b698cc3b1693fddb099f0800e45ef3a4e74acf2e21e44156b28e7c99126e44d4"
+  },
+  {
+   "path": "presentations/training-pn-module-8/narration_Training_PN_Module_8",
+   "asset": "Training_PN_Module_8_narration_audio.zip",
+   "size": 4612566,
+   "sha256": "2d5109220619565fe3c94d5f7d27922236c529d3a4f0b761ca3ef8a4b9f00f9b",
+   "members": 14
+  },
+  {
    "path": "presentations/training-pn-module-9/Training_PN_Module_9.pptx",
    "asset": "Training_PN_Module_9.pptx",
    "size": 204608,
@@ -3574,6 +5398,177 @@
    "members": 16
   },
   {
+   "path": "presentations/training-xdr-module-1/Training_XDR_Module_1.pptx",
+   "asset": "Training_XDR_Module_1.pptx",
+   "size": 213256,
+   "sha256": "be70e619146035a99ca14a23ad65a768e60857ed5bb3fdf42f73548691305307"
+  },
+  {
+   "path": "presentations/training-xdr-module-1/Training_XDR_Module_1_Narrated.pptx",
+   "asset": "Training_XDR_Module_1_Narrated.pptx",
+   "size": 4611119,
+   "sha256": "d73ffc3b459551bd90204fffd982af04ea60924e63486f11cbe0eaa57704cb8a"
+  },
+  {
+   "path": "presentations/training-xdr-module-1/narration_Training_XDR_Module_1",
+   "asset": "Training_XDR_Module_1_narration_audio.zip",
+   "size": 4375264,
+   "sha256": "d32d4fa85f84e1db6de9f41b96ed4fcd72444cf320aec4f5cad37536a2f70571",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-xdr-module-2/Training_XDR_Module_2.pptx",
+   "asset": "Training_XDR_Module_2.pptx",
+   "size": 211911,
+   "sha256": "23a67936482ad406ba0eccbb04d111e860e076fb982ecdfc817d258c57dfa697"
+  },
+  {
+   "path": "presentations/training-xdr-module-2/Training_XDR_Module_2_Narrated.pptx",
+   "asset": "Training_XDR_Module_2_Narrated.pptx",
+   "size": 4465924,
+   "sha256": "bf6dd50c8641d13ed5fa64abe099e1efb01cc386fdff5c494a73df7cd185323f"
+  },
+  {
+   "path": "presentations/training-xdr-module-2/narration_Training_XDR_Module_2",
+   "asset": "Training_XDR_Module_2_narration_audio.zip",
+   "size": 4228096,
+   "sha256": "5cac5b906286fc2ab27b977d27069ab06143198468fdd95ec3a522514f25f290",
+   "members": 13
+  },
+  {
+   "path": "presentations/training-xdr-module-3/Training_XDR_Module_3.pptx",
+   "asset": "Training_XDR_Module_3.pptx",
+   "size": 207843,
+   "sha256": "7040e94aa0473aec61502f04b02ca742c740e62b9075da109245d0919105ad78"
+  },
+  {
+   "path": "presentations/training-xdr-module-3/Training_XDR_Module_3_Narrated.pptx",
+   "asset": "Training_XDR_Module_3_Narrated.pptx",
+   "size": 3748180,
+   "sha256": "e2005cd2bd56959ab5cb2633fe8e56eff3d610434e454a00535e4ef3bba20204"
+  },
+  {
+   "path": "presentations/training-xdr-module-3/narration_Training_XDR_Module_3",
+   "asset": "Training_XDR_Module_3_narration_audio.zip",
+   "size": 3529102,
+   "sha256": "bb01ec72d88b2c3dfd92e3c27f617cc1e9b865d45bf610325f21051a6ac2f1e2",
+   "members": 12
+  },
+  {
+   "path": "presentations/training-xdr-module-4/Training_XDR_Module_4.pptx",
+   "asset": "Training_XDR_Module_4.pptx",
+   "size": 202170,
+   "sha256": "b20520071f9860b09de0a10bd4ddcad0a5708b51052f6089fcb469769f51df81"
+  },
+  {
+   "path": "presentations/training-xdr-module-4/Training_XDR_Module_4_Narrated.pptx",
+   "asset": "Training_XDR_Module_4_Narrated.pptx",
+   "size": 3878173,
+   "sha256": "00d6b8f21733d75d0ffdf879f23d647df73d57d1f5c8d596fed304be6d9366eb"
+  },
+  {
+   "path": "presentations/training-xdr-module-4/narration_Training_XDR_Module_4",
+   "asset": "Training_XDR_Module_4_narration_audio.zip",
+   "size": 3651646,
+   "sha256": "138d9a28739c44aef5db2e6492ae0f0068857b0ef8f3653535d91715cd41b3c0",
+   "members": 12
+  },
+  {
+   "path": "presentations/training-xdr-module-5/Training_XDR_Module_5.pptx",
+   "asset": "Training_XDR_Module_5.pptx",
+   "size": 207268,
+   "sha256": "7a347015970f7ddda532edd431f148ccd28af0b4f0a333fe381220cde49413f1"
+  },
+  {
+   "path": "presentations/training-xdr-module-5/Training_XDR_Module_5_Narrated.pptx",
+   "asset": "Training_XDR_Module_5_Narrated.pptx",
+   "size": 3982471,
+   "sha256": "0c93aaec714bd49ad27e6e04f83d10b81ea1ba8596d72e81b8d74d846b37106a"
+  },
+  {
+   "path": "presentations/training-xdr-module-5/narration_Training_XDR_Module_5",
+   "asset": "Training_XDR_Module_5_narration_audio.zip",
+   "size": 3755902,
+   "sha256": "179c443fc2be0a7125f93b79be7024b70a4562ab8e048dfc5f6cc8e5fc8fd46d",
+   "members": 12
+  },
+  {
+   "path": "presentations/training-zta-module-1/Training_ZTA_Module_1.pptx",
+   "asset": "Training_ZTA_Module_1.pptx",
+   "size": 203936,
+   "sha256": "96d86d76c3a78641768c181de3126f17e20b20f320d80f8a09ae2095e66168f1"
+  },
+  {
+   "path": "presentations/training-zta-module-1/Training_ZTA_Module_1_Narrated.pptx",
+   "asset": "Training_ZTA_Module_1_Narrated.pptx",
+   "size": 4041743,
+   "sha256": "c322f5ece1cc251618fe85140eaeb727fc7a3a0c317596cf32470ea024404814"
+  },
+  {
+   "path": "presentations/training-zta-module-1/narration_Training_ZTA_Module_1",
+   "asset": "Training_ZTA_Module_1_narration_audio.zip",
+   "size": 3811090,
+   "sha256": "bf84975c19cfbc170dc58be9b032d6fd1908abbb8a4de6e92380b898a936f4f3",
+   "members": 14
+  },
+  {
+   "path": "presentations/training-zta-module-2/Training_ZTA_Module_2.pptx",
+   "asset": "Training_ZTA_Module_2.pptx",
+   "size": 213925,
+   "sha256": "284678e3692f51c3db40dc2c5b17697169e208213e9c061b801e7344c2a52e99"
+  },
+  {
+   "path": "presentations/training-zta-module-2/Training_ZTA_Module_2_Narrated.pptx",
+   "asset": "Training_ZTA_Module_2_Narrated.pptx",
+   "size": 3717776,
+   "sha256": "a98232f81d7da8638d9bcafdde6d7f8458fdc4f8bdd3e79e5268bf2c1f088db6"
+  },
+  {
+   "path": "presentations/training-zta-module-2/narration_Training_ZTA_Module_2",
+   "asset": "Training_ZTA_Module_2_narration_audio.zip",
+   "size": 3482050,
+   "sha256": "0eb78e0c88fc09b708a4c9e28f11b33e3fe40202a73e1d482ca383214b10b5a3",
+   "members": 14
+  },
+  {
+   "path": "presentations/training-zta-module-3/Training_ZTA_Module_3.pptx",
+   "asset": "Training_ZTA_Module_3.pptx",
+   "size": 209252,
+   "sha256": "556f3d00607d49fa3b3fa768e5c72d6d80b5a69e5485d48585a2047cf3fa8165"
+  },
+  {
+   "path": "presentations/training-zta-module-3/Training_ZTA_Module_3_Narrated.pptx",
+   "asset": "Training_ZTA_Module_3_Narrated.pptx",
+   "size": 3876351,
+   "sha256": "3a4b5611a7a7da03a818aa7393b200f2486eb4a05a03f82f4bf269ec385f2fcc"
+  },
+  {
+   "path": "presentations/training-zta-module-3/narration_Training_ZTA_Module_3",
+   "asset": "Training_ZTA_Module_3_narration_audio.zip",
+   "size": 3641026,
+   "sha256": "e63e8e1a249d4d916b7fb584a33f81bcd1151e3f05e53792d7de8d2ef2d91910",
+   "members": 14
+  },
+  {
+   "path": "presentations/training-zta-module-4/Training_ZTA_Module_4.pptx",
+   "asset": "Training_ZTA_Module_4.pptx",
+   "size": 210386,
+   "sha256": "78838836a31d1e985a6f2b54fd2053ff93ad23519a066a833641d0488a56008e"
+  },
+  {
+   "path": "presentations/training-zta-module-4/Training_ZTA_Module_4_Narrated.pptx",
+   "asset": "Training_ZTA_Module_4_Narrated.pptx",
+   "size": 4014125,
+   "sha256": "012ca7ca8e8b241e5752e7b775a9a1e27b8973e1f4bebc6cdc3c61364ee9c6c8"
+  },
+  {
+   "path": "presentations/training-zta-module-4/narration_Training_ZTA_Module_4",
+   "asset": "Training_ZTA_Module_4_narration_audio.zip",
+   "size": 3776242,
+   "sha256": "0eaf18903e173407ac0b9b705982e84b49c7bf2f29f95f867d6d4d9e1ad06303",
+   "members": 14
+  },
+  {
    "path": "presentations/ttm-servicenow-sailpoint-implementation-part-1/TTM_ServiceNow_SailPoint_Implementation_Part_1.pptx",
    "asset": "TTM_ServiceNow_SailPoint_Implementation_Part_1.pptx",
    "size": 228893,
@@ -3629,6 +5624,26 @@
    "size": 6859486,
    "sha256": "5d764948d19d60180138dca797e62254bc7470f77ac2f9dee37d412759505aae",
    "members": 25
+  },
+  {
+   "path": "presentations/xdr-story-one-office-macro/XDR_Story_One_Office_Macro.pptx",
+   "asset": "XDR_Story_One_Office_Macro.pptx",
+   "size": 338267,
+   "sha256": "dee6e702358254de22a085e2fd1844b351ac8ea5dbb2ada1f66b4b03c802f94a"
+  },
+  {
+   "path": "presentations/xdr-story-one-office-macro/XDR_Story_One_Office_Macro_Narrated.pptx",
+   "asset": "XDR_Story_One_Office_Macro_Narrated.pptx",
+   "size": 5166779,
+   "sha256": "179c348607976aea14d0527e78a82e0a3a9cee3aebd61c4e02d9087c0ecfd6a1"
+  },
+  {
+   "path": "presentations/xdr-story-one-office-macro/narration_XDR_Story_One_Office_Macro",
+   "asset": "XDR_Story_One_Office_Macro_narration_audio.zip",
+   "size": 4820082,
+   "sha256": "d2e3c99def237d1370411a6badbd237861c4972cff595e674f0ae030858bca58",
+   "members": 29
   }
- ]
+ ],
+ "audio_edition": "edition-2026.12.1-audio"
 }
