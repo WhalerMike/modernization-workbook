@@ -14,8 +14,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/03-writing-a-validation-kit-check.html
 review-status: approved
-reviewed-sha256: c48eb929ab06840aad7e437647dad3c8db2a1444a36aa0a370d7bdfedbb63343
-last-reviewed: 2026-12-02
+reviewed-sha256: 6d8ea36cd9b8aa742040862abb90bd12d1bef25e3b62610c78c856b17f955922
+last-reviewed: 2026-12-06
 ---
 # Chapter 03 — Writing a Validation Kit Check
 
