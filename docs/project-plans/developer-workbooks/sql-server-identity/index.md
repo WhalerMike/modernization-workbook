@@ -95,6 +95,12 @@ This is one of the [developer workbooks](../index.md) under Projects in the Fede
 
 ## Version and revision history {#version-history}
 
-This workbook has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/sql-server-identity).
+**Version 1.0**, in [edition 2026.12](../../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/project-plans/developer-workbooks/sql-server-identity).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../../about/archive.md#edition-2026-12) | 2026-12-05 | Building SQL Server Identity: developer workbook and kit (Data Platform, phase 1) ([#757](https://github.com/WhalerMike/modernization-workbook/pull/757)); Workbook labs: SQL Server Identity ([#816](https://github.com/WhalerMike/modernization-workbook/pull/816)); Approve the lab pages from the procedure rollout (105 pages) ([#828](https://github.com/WhalerMike/modernization-workbook/pull/828)); Read-only Lab 2s point to the production assessments; labs still never touch production ([#877](https://github.com/WhalerMike/modernization-workbook/pull/877)); Approve: 131 waiting pages, WD-184, WD-185 (option 2) and WD-186 ([#887](https://github.com/WhalerMike/modernization-workbook/pull/887)); KSI baseline emptied: each held pairing names the control its indicator cites, or drops the KSI ([#888](https://github.com/WhalerMike/modernization-workbook/pull/888)); Project plans and kits: the workbook's decisions read as recommendations ([#901](https://github.com/WhalerMike/modernization-workbook/pull/901)); Lab boilerplate from one source: generated lab setup and KSI include ([#934](https://github.com/WhalerMike/modernization-workbook/pull/934)); and 2 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this workbook, newest first {.striped .hover}
 
 <!-- revisions:end -->

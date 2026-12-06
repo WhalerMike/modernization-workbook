@@ -9,19 +9,19 @@ hide-description: true
 
 ## Week 1: the briefs
 
-- [For the CIO: The Clocks and the Cost](../../books/guides/brief-cio.md) (Companion guide, about 2 min). A one-page brief for the meeting that approves the pre-flight.
+- [For the CIO: The Clocks and the Cost](../../books/guides/brief-cio.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
 - [For the CISO: Leavers and Account Findings](../../books/guides/brief-ciso.md) (Companion guide, about 2 min). A one-page brief for the meeting that approves the pre-flight.
-- [For the CHCO: HR 2.0 and the Contractor Source](../../books/guides/brief-chco.md) (Companion guide, about 2 min). A one-page brief for the meeting that approves the pre-flight.
-- [For the Authorizing Official: Evidence over Attestation](../../books/guides/brief-authorizing-official.md) (Companion guide, about 2 min). A one-page brief for the meeting that approves the pre-flight.
+- [For the CHCO: HR 2.0 and the Contractor Source](../../books/guides/brief-chco.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
+- [For the Authorizing Official: Evidence over Attestation](../../books/guides/brief-authorizing-official.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
 
-*Milestone 1: about 8 min.*
+*Milestone 1: about 11 min.*
 
 ## Week 2: why, and why now
 
-- [Book 00 — Orientation & Program](../../books/b00-orientation/index.md) (Book, 14 chapters, about 4 hr 58 min). Why modernize, and why now: the case for one governed program, how the workbook is organized, and the program's charter, principles, plan, projects and decision rights.
+- [Book 00 — Orientation & Program](../../books/b00-orientation/index.md) (Book, 14 chapters, about 4 hr 59 min). Why modernize, and why now: the case for one governed program, how the workbook is organized, and the program's charter, principles, plan, projects and decision rights.
 - [The One-Page Ask](../../books/guides/one-page-ask.md) (Companion guide, about 3 min). A fill-in page for the meeting where leadership approves the pre-flight.
 
-*Milestone 2: about 5 hr 1 min.*
+*Milestone 2: about 5 hr 2 min.*
 
 ## Week 3: the hard parts
 
@@ -29,5 +29,5 @@ hide-description: true
 
 *Milestone 3: about 4 hr 22 min.*
 
-**Whole plan:** about 9 hr 31 min of reading and video, plus the labs.
+**Whole plan:** about 9 hr 35 min of reading and video, plus the labs.
 

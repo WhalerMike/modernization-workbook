@@ -1151,7 +1151,13 @@ The third artifact.
 
 ## Version and revision history {#version-history}
 
-This guide has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/global-secure-access-implementation.md).
+**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/global-secure-access-implementation.md).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | ZTA closure: Global Secure Access implementation guide (GSA-01..12, CM-10) ([#567](https://github.com/WhalerMike/modernization-workbook/pull/567)); Training path: Global Secure Access & Zero Trust Network Engineering ([#601](https://github.com/WhalerMike/modernization-workbook/pull/601)); New decks: videos, manifest and Watch links ([#605](https://github.com/WhalerMike/modernization-workbook/pull/605)); GCC Moderate only: remove GCC High and DoD (guides-training) ([#617](https://github.com/WhalerMike/modernization-workbook/pull/617)); Deck pass 3: videos and manifest (guides, research and other) ([#639](https://github.com/WhalerMike/modernization-workbook/pull/639)); Global Secure Access: kit and developer workbook ([#645](https://github.com/WhalerMike/modernization-workbook/pull/645)); Approve all waiting pages (Nov 18) and the accepted decisions ([#653](https://github.com/WhalerMike/modernization-workbook/pull/653)); GSA guide: the deck now says approved; re-approve the page ([#657](https://github.com/WhalerMike/modernization-workbook/pull/657)); and 17 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this guide, newest first {.striped .hover}
 
 <!-- revisions:end -->
 

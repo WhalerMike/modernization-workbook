@@ -758,7 +758,13 @@ R = does it; A = accountable; C = consulted; I = informed. The owners are Book 0
 
 ## Version and revision history {#version-history}
 
-This guide has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/platform-host-implementation.md).
+**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/platform-host-implementation.md).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | The Platform Host: implementation guide, read-only interface check and a Windows Server 2025 lab ([#832](https://github.com/WhalerMike/modernization-workbook/pull/832)); Approve the Platform Host guide and the Learn coverage map ([#834](https://github.com/WhalerMike/modernization-workbook/pull/834)); Reconcile two conflicts: AD retirement wording matches G5; the platform host's AD dependencies are one WD-065 exception (WD-183) ([#859](https://github.com/WhalerMike/modernization-workbook/pull/859)); Approve the platform host guide after #859 (the WD-183 citation) ([#864](https://github.com/WhalerMike/modernization-workbook/pull/864)); WD-186: which Git server for which requirement, and GitHub Enterprise Server on Hyper-V (draft for Mike's approval) ([#883](https://github.com/WhalerMike/modernization-workbook/pull/883)); Approve: 131 waiting pages, WD-184, WD-185 (option 2) and WD-186 ([#887](https://github.com/WhalerMike/modernization-workbook/pull/887)); KSI baseline emptied: each held pairing names the control its indicator cites, or drops the KSI ([#888](https://github.com/WhalerMike/modernization-workbook/pull/888)); Approve the nine waiting MSA pages ([#896](https://github.com/WhalerMike/modernization-workbook/pull/896)); and 1 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
+
+: Versions of this guide, newest first {.striped .hover}
 
 <!-- revisions:end -->
 

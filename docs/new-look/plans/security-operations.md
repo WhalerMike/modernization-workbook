@@ -9,9 +9,9 @@ hide-description: true
 
 ## Week 1: telemetry
 
-- [Book 12 — Security Operations & Telemetry](../../books/b12-security-operations/index.md) (Book, 14 chapters, about 7 hr 37 min). Why you can't defend what you can't see: emitting telemetry from every plane under one evidence contract, turning a log warehouse into detection and response, and feeding vulnerability, patch, posture and data findings into one queue an….
+- [Book 12 — Security Operations & Telemetry](../../books/b12-security-operations/index.md) (Book, 14 chapters, about 7 hr 38 min). Why you can't defend what you can't see: emitting telemetry from every plane under one evidence contract, turning a log warehouse into detection and response, and feeding vulnerability, patch, posture and data findings into one queue an….
 
-*Milestone 1: about 7 hr 37 min.*
+*Milestone 1: about 7 hr 38 min.*
 
 ## Week 2: Defender XDR
 
@@ -39,5 +39,5 @@ hide-description: true
 
 *Milestone 5: about 1 hr 30 min.*
 
-**Whole plan:** about 16 hr 54 min of reading and video, plus the labs.
+**Whole plan:** about 16 hr 55 min of reading and video, plus the labs.
 

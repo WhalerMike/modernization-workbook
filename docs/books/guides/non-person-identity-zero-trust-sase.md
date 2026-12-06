@@ -141,7 +141,13 @@ The workbook recommends April 1, 2027 as the NTLM backstop, a planning date of i
 
 ## Version and revision history {#version-history}
 
-This guide has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/non-person-identity-zero-trust-sase.md).
+**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/non-person-identity-zero-trust-sase.md).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | Non-Person Identity: Zero Trust, SASE and Other Clouds (new guide page) ([#740](https://github.com/WhalerMike/modernization-workbook/pull/740)); Non-Person Identity phase 3 (WD-171): Module 14, Chapter 13 tour, ZT/SASE deck, VK-NPI-10 re-records ([#744](https://github.com/WhalerMike/modernization-workbook/pull/744)); Approve the Non-Person Identity pages from #744 and #747 ([#764](https://github.com/WhalerMike/modernization-workbook/pull/764)); Managed service account request pack, and one tag set from AD to Entra (WD-175) ([#772](https://github.com/WhalerMike/modernization-workbook/pull/772)); Approve the 27 pages #772 and #782 changed (Mike, Nov 25) ([#790](https://github.com/WhalerMike/modernization-workbook/pull/790)); Program positions read as recommendations; HR kit wording; validation-kit test isolation ([#907](https://github.com/WhalerMike/modernization-workbook/pull/907)); Clarity review 5: terms with more than one meaning (glossary, the program, example domains, register flags, recommendation wording) ([#938](https://github.com/WhalerMike/modernization-workbook/pull/938)); Approve all 293 waiting pages (Mike: "Approve all") ([#965](https://github.com/WhalerMike/modernization-workbook/pull/965)) |
+
+: Versions of this guide, newest first {.striped .hover}
 
 <!-- revisions:end -->
 

@@ -382,7 +382,13 @@ A saved search sends the owners and the identity governance office a regular lis
 
 ## Version and revision history {#version-history}
 
-This guide has not been published in an edition yet. Each edition is kept, with its Word editions, decks and videos, on the [Archive](../../about/archive.md) page. Every change so far is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/snow-sailpoint-vendor-setup.md).
+**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/snow-sailpoint-vendor-setup.md).
+
+| Version | Edition | Date | Changes |
+|---|---|---|---|
+| 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | ServiceNow and SailPoint, click by click: the vendor setup guide ([#884](https://github.com/WhalerMike/modernization-workbook/pull/884)); Approve: 131 waiting pages, WD-184, WD-185 (option 2) and WD-186 ([#887](https://github.com/WhalerMike/modernization-workbook/pull/887)); Guides and training: the workbook's decisions read as recommendations ([#902](https://github.com/WhalerMike/modernization-workbook/pull/902)); gMSA docs, part 3: every create command follows the standard, with a test ([#922](https://github.com/WhalerMike/modernization-workbook/pull/922)); Cleanup PR 2: one home per shared fact, and a facts check ([#932](https://github.com/WhalerMike/modernization-workbook/pull/932)); Clarity review 5: terms with more than one meaning (glossary, the program, example domains, register flags, recommendation wording) ([#938](https://github.com/WhalerMike/modernization-workbook/pull/938)); Approve all 293 waiting pages (Mike: "Approve all") ([#965](https://github.com/WhalerMike/modernization-workbook/pull/965)) |
+
+: Versions of this guide, newest first {.striped .hover}
 
 <!-- revisions:end -->
 
