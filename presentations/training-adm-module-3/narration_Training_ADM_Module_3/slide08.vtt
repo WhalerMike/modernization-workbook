@@ -81,6 +81,6 @@ Step three runs the pull request
 check against HEAD: six rules,
 
 18
-00:01:00.636 --> 00:01:05.210
+00:01:00.636 --> 00:01:05.138
 no findings, no warnings, no
 changed files, and exit code zero.

@@ -41,6 +41,6 @@ And the direct reports rule
 can't carry guards at all,
 
 9
-00:00:26.249 --> 00:00:31.130
+00:00:26.249 --> 00:00:31.063
 because Learn says it can't be combined
 with anything, so the linter just notes it.

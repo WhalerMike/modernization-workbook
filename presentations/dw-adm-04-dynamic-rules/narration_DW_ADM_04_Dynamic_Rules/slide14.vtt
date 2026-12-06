@@ -35,6 +35,6 @@ no type fails, and the shadow diff shows
 exactly who the change would let in.
 
 8
-00:00:24.025 --> 00:00:28.700
+00:00:24.025 --> 00:00:29.150
 Put the clause back, run the whole
 suite, and fifty-seven tests pass.

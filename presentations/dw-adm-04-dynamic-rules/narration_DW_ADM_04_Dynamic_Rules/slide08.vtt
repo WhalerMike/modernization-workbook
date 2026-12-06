@@ -39,6 +39,6 @@ It's honest about its limits: anything it
 can't evaluate faithfully, it refuses.
 
 9
-00:00:30.888 --> 00:00:35.470
+00:00:30.888 --> 00:00:35.412
 It's a test tool, not the engine,
 and Lab 2 checks it against Graph's.

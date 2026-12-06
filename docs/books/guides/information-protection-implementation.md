@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 20"
 review-status: approved
-reviewed-sha256: cc93fb65e9338e74ae072629694f3a219b7d78bc45d09d25162329c1f27e5d5d
-last-reviewed: 2026-12-03
+reviewed-sha256: 9b84694bf29c897f936e096d37513a4e462edebc32ad65993b6c8e68a3d71ecc
+last-reviewed: 2026-12-06
 ---
 # Information Protection with Microsoft Purview: An Implementation Guide
 
@@ -26,7 +26,7 @@ How an agency builds the information protection that [Book 20](../b20-informatio
 
 ::: {.callout-tip}
 ## Watch, present or train
-**Narrated deck:** a two-part series, Gates 1 to 6 and Gates 7 to 12, whose sources were built on December 3, 2026; it isn't recorded yet. **Developer workbook:** [*Building Information Protection*](../../project-plans/developer-workbooks/information-protection/index.md) builds the read-only checks behind the gates, in nine chapters, each with a lab on fixtures and a lab in a test tenant. **Training:** the learning path [*Information Protection with Microsoft Purview*](../../training/information-protection/index.md) teaches this guide in five modules, each with a lab on fixtures, a lab in a test tenant and a knowledge check.
+**Narrated deck:** a two-part series with captions, recorded on December 5, 2026. Part 1, Gates 1 to 6 (about 9 minutes): [▶ Watch](../../presentations/watch.html?v=Information_Protection_Implementation_Part_1_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Information_Protection_Implementation_Part_1_Narrated.mp4) · [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/Information_Protection_Implementation_Part_1.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/Information_Protection_Implementation_Part_1_Narrated.pptx) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/information-protection-implementation-part-1/Information_Protection_Implementation_Part_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/information-protection-implementation-part-1/Information_Protection_Implementation_Part_1_Narrated.vtt). Part 2, Gates 7 to 12 (about 9 minutes): [▶ Watch](../../presentations/watch.html?v=Information_Protection_Implementation_Part_2_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Information_Protection_Implementation_Part_2_Narrated.mp4) · [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/Information_Protection_Implementation_Part_2.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/Information_Protection_Implementation_Part_2_Narrated.pptx) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/information-protection-implementation-part-2/Information_Protection_Implementation_Part_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/information-protection-implementation-part-2/Information_Protection_Implementation_Part_2_Narrated.vtt). **Developer workbook:** [*Building Information Protection*](../../project-plans/developer-workbooks/information-protection/index.md) builds the read-only checks behind the gates, in nine chapters, each with a lab on fixtures and a lab in a test tenant. **Training:** the learning path [*Information Protection with Microsoft Purview*](../../training/information-protection/index.md) teaches this guide in five modules, each with a lab on fixtures, a lab in a test tenant and a knowledge check.
 :::
 
 ## How to read this guide

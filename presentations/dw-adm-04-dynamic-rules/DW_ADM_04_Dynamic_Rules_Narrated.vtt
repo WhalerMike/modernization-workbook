@@ -185,565 +185,565 @@ And the memberOf preview
 is public cloud only,
 
 39
-00:02:30.672 --> 00:02:34.020
+00:02:30.672 --> 00:02:32.810
 which is one more reason
 the library doesn't use it.
 
 40
-00:02:37.770 --> 00:02:39.420
+00:02:32.810 --> 00:02:34.460
 So what does Microsoft give you?
 
 41
-00:02:39.420 --> 00:02:43.676
+00:02:34.460 --> 00:02:38.716
 For writing rules: a syntax page
 with every property and operator,
 
 42
-00:02:43.676 --> 00:02:46.120
+00:02:38.716 --> 00:02:41.160
 and a page on writing efficient rules.
 
 43
-00:02:46.120 --> 00:02:48.986
+00:02:41.160 --> 00:02:44.026
 There's no sample library
 of rules or tests;
 
 44
-00:02:48.986 --> 00:02:52.508
+00:02:44.026 --> 00:02:47.548
 the closest thing is Graph's
 evaluator, which is beta.
 
 45
-00:02:52.508 --> 00:02:56.989
+00:02:47.548 --> 00:02:52.029
 For running the engine, there's more:
 five PowerShell samples for an incident,
 
 46
-00:02:56.989 --> 00:03:00.332
+00:02:52.029 --> 00:02:55.372
 when a rule change starts moving
 people you didn't intend.
 
 47
-00:03:00.332 --> 00:03:04.808
+00:02:55.372 --> 00:02:59.848
 You pause processing, then resume
 it in order, critical groups first.
 
 48
-00:03:04.808 --> 00:03:08.250
+00:02:59.848 --> 00:03:03.290
 Each script works in two
 phases, asks before it acts,
 
 49
-00:03:08.250 --> 00:03:11.480
+00:03:03.290 --> 00:03:06.520
 and asks only for the
 permissions it needs.
 
 50
-00:03:15.230 --> 00:03:16.992
+00:03:10.270 --> 00:03:12.032
 This is the heart of the chapter.
 
 51
-00:03:16.992 --> 00:03:21.505
+00:03:12.032 --> 00:03:16.545
 Learn's pause script does its job well,
 and the code keeps it as the model.
 
 52
-00:03:21.505 --> 00:03:23.855
+00:03:16.545 --> 00:03:18.895
 But it records nothing
 about what it paused.
 
 53
-00:03:23.855 --> 00:03:27.464
+00:03:18.895 --> 00:03:22.504
 So when you resume, Learn's script
 turns on every paused group,
 
 54
-00:03:27.464 --> 00:03:31.867
+00:03:22.504 --> 00:03:26.907
 including one that was deliberately
 frozen before the incident started.
 
 55
-00:03:31.867 --> 00:03:35.239
+00:03:26.907 --> 00:03:30.279
 It also falls back to the
 worldwide cloud, silently,
 
 56
-00:03:35.239 --> 00:03:39.893
+00:03:30.279 --> 00:03:34.933
 on an answer it doesn't know, and
 nothing makes you wait before resuming.
 
 57
-00:03:39.893 --> 00:03:41.680
+00:03:34.933 --> 00:03:36.720
 The verdict: during recovery,
 
 58
-00:03:41.680 --> 00:03:45.330
+00:03:36.720 --> 00:03:40.370
 the questions are what did we
 pause, and what was already off.
 
 59
-00:03:45.330 --> 00:03:47.280
+00:03:40.370 --> 00:03:42.770
 Only a record answers them.
 
 60
-00:03:51.030 --> 00:03:52.930
+00:03:47.700 --> 00:03:49.600
 Here's what a rule looks like as code.
 
 61
-00:03:52.930 --> 00:03:57.507
+00:03:49.600 --> 00:03:54.177
 Each group is one small file: a name,
 whether it holds users or devices,
 
 62
-00:03:57.507 --> 00:04:02.900
+00:03:54.177 --> 00:03:59.570
 an owner who approves changes, a flag saying
 whether it's critical in an incident,
 
 63
-00:04:02.900 --> 00:04:06.905
+00:03:59.570 --> 00:04:03.575
 the rule itself with its two guards
 at the top, and a few tests.
 
 64
-00:04:06.905 --> 00:04:11.833
+00:04:03.575 --> 00:04:08.503
 The tests name people in a fictional
 population built to trip every guard:
 
 65
-00:04:11.833 --> 00:04:15.710
+00:04:08.503 --> 00:04:12.380
 someone disabled, a guest who
 copied an organization code,
 
 66
-00:04:15.710 --> 00:04:18.780
+00:04:12.380 --> 00:04:15.450
 a worker with an empty
 type, a code in lower case.
 
 67
-00:04:18.780 --> 00:04:23.080
+00:04:15.450 --> 00:04:19.700
 If the rule ever lets the wrong
 person in, a test says so.
 
 68
-00:04:26.830 --> 00:04:30.355
+00:04:22.010 --> 00:04:25.535
 To test rules without a tenant,
 the code needs to read them.
 
 69
-00:04:30.355 --> 00:04:35.143
+00:04:25.535 --> 00:04:30.323
 The parser follows the grammar on
 Learn's syntax page: the operators,
 
 70
-00:04:35.143 --> 00:04:40.017
+00:04:30.323 --> 00:04:35.197
 lists, collections, nulls, escaped
 quotes and the order of precedence.
 
 71
-00:04:40.017 --> 00:04:42.446
+00:04:35.197 --> 00:04:37.626
 It even accepts the en dash that some of
 
 72
-00:04:42.446 --> 00:04:45.330
+00:04:37.626 --> 00:04:40.510
 Learn's own examples
 print instead of a hyphen.
 
 73
-00:04:45.330 --> 00:04:50.014
+00:04:40.510 --> 00:04:45.194
 The evaluator then checks a parsed
 rule against one fictional person,
 
 74
-00:04:50.014 --> 00:04:52.518
+00:04:45.194 --> 00:04:47.698
 ignoring case, just as the engine does.
 
 75
-00:04:52.518 --> 00:04:57.668
+00:04:47.698 --> 00:04:52.848
 It's honest about its limits: anything it
 can't evaluate faithfully, it refuses.
 
 76
-00:04:57.668 --> 00:05:02.550
+00:04:52.848 --> 00:04:57.810
 It's a test tool, not the engine,
 and Lab 2 checks it against Graph's.
 
 77
-00:05:06.300 --> 00:05:09.037
+00:04:57.810 --> 00:05:00.547
 The linter is where the
 guards become enforceable.
 
 78
-00:05:09.037 --> 00:05:12.060
+00:05:00.547 --> 00:05:03.570
 Its most important check
 is that the two guards sit
 
 79
-00:05:12.060 --> 00:05:14.938
+00:05:03.570 --> 00:05:06.448
 at the top of the rule,
 ANDed with everything else.
 
 80
-00:05:14.938 --> 00:05:17.804
+00:05:06.448 --> 00:05:09.314
 A guard tucked inside an
 "or" protects nothing,
 
 81
-00:05:17.804 --> 00:05:21.988
+00:05:09.314 --> 00:05:13.498
 yet a simple text search would still
 find it and call the rule fine.
 
 82
-00:05:21.988 --> 00:05:25.376
+00:05:13.498 --> 00:05:16.886
 That's why the linter works on
 the parsed rule, not the text.
 
 83
-00:05:25.376 --> 00:05:28.700
+00:05:16.886 --> 00:05:20.210
 Another check is subtler:
 "not equal to contractor"
 
 84
-00:05:28.700 --> 00:05:31.862
+00:05:20.210 --> 00:05:23.372
 also lets in someone whose
 worker type is empty.
 
 85
-00:05:31.862 --> 00:05:34.990
+00:05:23.372 --> 00:05:26.936
 The linter flags it,
 and the owner decides.
 
 86
-00:05:38.740 --> 00:05:42.465
+00:05:37.280 --> 00:05:41.005
 The best proof a linter is useful
 is that it finds something real.
 
 87
-00:05:42.465 --> 00:05:45.621
+00:05:41.005 --> 00:05:44.161
 Run against the HR-Driven
 Identity book's own
 
 88
-00:05:45.621 --> 00:05:48.777
+00:05:44.161 --> 00:05:47.317
 table of rule patterns,
 it found three things.
 
 89
-00:05:48.777 --> 00:05:52.254
+00:05:47.317 --> 00:05:50.794
 One pattern had no guest guard,
 so a guest with a matching
 
 90
-00:05:52.254 --> 00:05:55.503
+00:05:50.794 --> 00:05:54.043
 employer name could have
 qualified; that's now fixed.
 
 91
-00:05:55.503 --> 00:05:57.993
+00:05:54.043 --> 00:05:56.533
 Another let in a worker
 with an empty type,
 
 92
-00:05:57.993 --> 00:06:01.802
+00:05:56.533 --> 00:06:00.342
 and the owner decided that shouldn't
 count, so it gained a clause.
 
 93
-00:06:01.802 --> 00:06:04.939
+00:06:00.342 --> 00:06:03.479
 And the direct reports rule
 can't carry guards at all,
 
 94
-00:06:04.939 --> 00:06:10.120
+00:06:03.479 --> 00:06:08.593
 because Learn says it can't be combined
 with anything, so the linter just notes it.
 
 95
-00:06:13.870 --> 00:06:15.845
+00:06:09.720 --> 00:06:11.695
 Two more pieces finish the code.
 
 96
-00:06:15.845 --> 00:06:20.851
+00:06:11.695 --> 00:06:16.701
 The shadow diff runs the old rule and
 the new one over the fictional population
 
 97
-00:06:20.851 --> 00:06:25.857
+00:06:16.701 --> 00:06:21.707
 and lists exactly who a change adds and
 who it removes, right in the pull request.
 
 98
-00:06:25.857 --> 00:06:29.020
+00:06:21.707 --> 00:06:24.870
 The same idea runs live
 in the validation kit.
 
 99
-00:06:29.020 --> 00:06:32.746
+00:06:24.870 --> 00:06:28.596
 The pause manifest is the record
 Learn's samples leave out:
 
 100
-00:06:32.746 --> 00:06:36.628
+00:06:28.596 --> 00:06:32.478
 before anything is paused, it
 writes down every group's state,
 
 101
-00:06:36.628 --> 00:06:40.820
+00:06:32.478 --> 00:06:36.670
 then pauses only what was on, and
 later resumes only what it paused.
 
 102
-00:06:40.820 --> 00:06:45.700
+00:06:36.670 --> 00:06:41.495
 Fifty-seven tests cover all of
 it, with no tenant and no network.
 
 103
-00:06:49.450 --> 00:06:50.512
+00:06:44.850 --> 00:06:45.912
 Who is this for?
 
 104
-00:06:50.512 --> 00:06:54.213
+00:06:45.912 --> 00:06:49.613
 Developers build and maintain
 the library and its checks.
 
 105
-00:06:54.213 --> 00:06:56.919
+00:06:49.613 --> 00:06:52.319
 Identity engineers own the group library,
 
 106
-00:06:56.919 --> 00:07:00.787
+00:06:52.319 --> 00:06:56.187
 and every rule file names the
 owner who approves its changes.
 
 107
-00:07:00.787 --> 00:07:05.024
+00:06:56.187 --> 00:07:00.424
 Reviewers approve each change, with
 the shadow diff in front of them.
 
 108
-00:07:05.024 --> 00:07:07.625
+00:07:00.424 --> 00:07:03.025
 And each step asks for the least it needs.
 
 109
-00:07:07.625 --> 00:07:11.912
+00:07:03.025 --> 00:07:07.312
 Creating groups needs group write rights
 with the Groups Administrator role.
 
 110
-00:07:11.912 --> 00:07:16.399
+00:07:07.312 --> 00:07:11.799
 Testing a rule with Graph needs only
 read rights when you supply the rule.
 
 111
-00:07:16.399 --> 00:07:19.324
+00:07:11.799 --> 00:07:14.724
 Pausing administrative
 units is the heavier one:
 
 112
-00:07:19.324 --> 00:07:22.320
+00:07:14.724 --> 00:07:17.662
 it needs the Privileged
 Role Administrator.
 
 113
-00:07:26.070 --> 00:07:30.208
+00:07:20.070 --> 00:07:24.208
 Lab 1 needs only a laptop
 with PowerShell 7 and Pester.
 
 114
-00:07:30.208 --> 00:07:34.308
+00:07:24.208 --> 00:07:28.308
 First you lint the rule table
 from the HR-Driven Identity book.
 
 115
-00:07:34.308 --> 00:07:38.839
+00:07:28.308 --> 00:07:32.839
 Two rows come back: a finding on the
 rule that reads a display-name attribute
 
 116
-00:07:38.839 --> 00:07:40.227
+00:07:32.839 --> 00:07:34.227
 instead of a coded slot,
 
 117
-00:07:40.227 --> 00:07:43.882
+00:07:34.227 --> 00:07:37.882
 and a note on the direct reports
 rule, which can't carry guards.
 
 118
-00:07:43.882 --> 00:07:47.033
+00:07:37.882 --> 00:07:41.033
 Then you evaluate a rule
 over the fictional people.
 
 119
-00:07:47.033 --> 00:07:50.920
+00:07:41.033 --> 00:07:44.920
 The disabled account and the guest
 stay out, because of the guards,
 
 120
-00:07:50.920 --> 00:07:54.590
+00:07:44.920 --> 00:07:49.032
 and the lower-case code gets
 in, just as Learn says it will.
 
 121
-00:07:58.340 --> 00:08:00.702
+00:07:56.690 --> 00:07:59.052
 Now the part that makes
 the case for all this.
 
 122
-00:08:00.702 --> 00:08:05.928
+00:07:59.052 --> 00:08:04.278
 Run the pull request check and it
 passes cleanly: six rules, no findings.
 
 123
-00:08:05.928 --> 00:08:08.844
+00:08:04.278 --> 00:08:07.194
 Then break a rule on purpose
 by deleting the clause
 
 124
-00:08:08.844 --> 00:08:11.691
+00:08:07.194 --> 00:08:10.041
 that keeps out empty worker
 types, and run it again.
 
 125
-00:08:11.691 --> 00:08:13.390
+00:08:10.041 --> 00:08:11.740
 Three things fire at once.
 
 126
-00:08:13.390 --> 00:08:17.924
+00:08:11.740 --> 00:08:16.274
 The linter flags the empty-slot risk,
 the membership test for the worker with
 
 127
-00:08:17.924 --> 00:08:22.315
+00:08:16.274 --> 00:08:20.665
 no type fails, and the shadow diff shows
 exactly who the change would let in.
 
 128
-00:08:22.315 --> 00:08:27.290
+00:08:20.665 --> 00:08:26.090
 Put the clause back, run the whole
 suite, and fifty-seven tests pass.
 
 129
-00:08:31.040 --> 00:08:34.025
+00:08:32.800 --> 00:08:35.785
 Lab 2 moves to a test
 tenant, never production,
 
 130
-00:08:34.025 --> 00:08:37.253
+00:08:35.785 --> 00:08:39.013
 with fictional users that
 match the population.
 
 131
-00:08:37.253 --> 00:08:42.290
+00:08:39.013 --> 00:08:44.050
 You create the groups from the library,
 paused, so they can't move anyone yet.
 
 132
-00:08:42.290 --> 00:08:46.273
+00:08:44.050 --> 00:08:48.033
 Then the key step: ask Graph's own
 evaluator about every test user,
 
 133
-00:08:46.273 --> 00:08:48.978
+00:08:48.033 --> 00:08:50.738
 and compare its answer
 with the offline one.
 
 134
-00:08:48.978 --> 00:08:52.878
+00:08:50.738 --> 00:08:54.638
 Any disagreement is a finding
 against the offline evaluator.
 
 135
-00:08:52.878 --> 00:08:56.202
+00:08:54.638 --> 00:08:57.962
 Next you turn processing on
 and diff two rules live.
 
 136
-00:08:56.202 --> 00:08:59.855
+00:08:57.962 --> 00:09:01.615
 Finally you drill an incident:
 take the record, pause,
 
 137
-00:08:59.855 --> 00:09:04.460
+00:09:01.615 --> 00:09:05.170
 resume the critical groups by
 name, then back everything out.
 
 138
-00:09:08.210 --> 00:09:11.172
+00:09:05.170 --> 00:09:08.132
 Each of these dangers has a
 guard, and most of them are
 
 139
-00:09:11.172 --> 00:09:14.548
+00:09:08.132 --> 00:09:11.508
 rules that run every time rather
 than someone remembering.
 
 140
-00:09:14.548 --> 00:09:17.883
+00:09:11.508 --> 00:09:14.843
 The quietest one is a guard
 hidden inside an "or":
 
 141
-00:09:17.883 --> 00:09:22.623
+00:09:14.843 --> 00:09:19.583
 the rule looks right, a text search
 agrees, and guests get in anyway.
 
 142
-00:09:22.623 --> 00:09:26.419
+00:09:19.583 --> 00:09:23.379
 The loudest is a change that moves
 hundreds of people within hours,
 
 143
-00:09:26.419 --> 00:09:29.248
+00:09:23.379 --> 00:09:26.208
 which is why every change
 carries tests and a diff.
 
 144
-00:09:29.248 --> 00:09:32.947
+00:09:26.208 --> 00:09:29.907
 After an incident, resuming
 everything is its own danger.
 
 145
-00:09:32.947 --> 00:09:38.870
+00:09:29.907 --> 00:09:36.258
 And one row stays honestly open: agents'
 accounts, until Learn names the property.
 
 146
-00:09:42.620 --> 00:09:43.970
+00:09:42.340 --> 00:09:43.690
 Here's what done looks like.
 
 147
-00:09:43.970 --> 00:09:48.445
+00:09:43.690 --> 00:09:48.165
 Every group has a file with an owner and
 tests for someone in and someone out.
 
 148
-00:09:48.445 --> 00:09:52.595
+00:09:48.165 --> 00:09:52.315
 The pull request check passes, with
 its diff in front of the reviewer.
 
 149
-00:09:52.595 --> 00:09:57.690
+00:09:52.315 --> 00:09:57.410
 Every rule starts with the two guards,
 avoids memberOf and display-name attributes,
 
 150
-00:09:57.690 --> 00:10:00.570
+00:09:57.410 --> 00:10:00.290
 and makes a written
 decision about empty slots.
 
 151
-00:10:00.570 --> 00:10:04.470
+00:10:00.290 --> 00:10:04.190
 The offline evaluator agrees
 with Graph's for every test.
 
 152
-00:10:04.470 --> 00:10:09.007
+00:10:04.190 --> 00:10:08.727
 And the incident runbook takes its record
 before pausing and resumes from it.
 
 153
-00:10:09.007 --> 00:10:13.433
+00:10:08.727 --> 00:10:13.153
 Next, Chapter 5 builds Lifecycle
 Workflows custom extensions.
 
 154
-00:10:13.433 --> 00:10:14.590
+00:10:13.153 --> 00:10:14.253
 Thanks for watching.

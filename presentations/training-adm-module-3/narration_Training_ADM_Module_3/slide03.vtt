@@ -69,6 +69,6 @@ You need PowerShell 7.1 or later, Pester
 5, and a Git clone of the repository,
 
 15
-00:00:44.739 --> 00:00:48.460
+00:00:44.739 --> 00:00:48.388
 because step three compares
 the library with HEAD.

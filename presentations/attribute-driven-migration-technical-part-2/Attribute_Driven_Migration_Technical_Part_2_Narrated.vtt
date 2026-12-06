@@ -373,1044 +373,1044 @@ And Unix, mainframes, network devices
 and sealed appliances are out.
 
 79
-00:05:11.975 --> 00:05:15.000
+00:05:11.975 --> 00:05:12.820
 So here's how Arc makes a
 server attribute-driven.
 
 80
-00:05:18.750 --> 00:05:22.728
+00:05:12.820 --> 00:05:16.798
 Arc servers matter because
 they're the on-premises servers
 
 81
-00:05:22.728 --> 00:05:25.975
+00:05:16.798 --> 00:05:20.045
 the organizational unit, or
 O U, tree used to scope.
 
 82
-00:05:25.975 --> 00:05:31.387
+00:05:20.045 --> 00:05:25.457
 Once connected, a server becomes an Azure
 resource, and tags become its attributes.
 
 83
-00:05:31.387 --> 00:05:35.287
+00:05:25.457 --> 00:05:29.357
 You set them at onboarding or
 later, Azure Policy can test them
 
 84
-00:05:35.287 --> 00:05:39.263
+00:05:29.357 --> 00:05:33.333
 and even inherit them, and Resource
 Graph queries them at scale.
 
 85
-00:05:39.263 --> 00:05:41.200
+00:05:33.333 --> 00:05:35.270
 One boundary to state plainly.
 
 86
-00:05:41.200 --> 00:05:45.882
+00:05:35.270 --> 00:05:39.952
 Azure's attribute-based access conditions
 apply only to storage data today,
 
 87
-00:05:45.882 --> 00:05:49.375
+00:05:39.952 --> 00:05:43.445
 so Microsoft doesn't document
 them for managing servers.
 
 88
-00:05:49.375 --> 00:05:51.962
+00:05:43.445 --> 00:05:46.032
 Role assignments at the
 right scope do that job.
 
 89
-00:05:51.962 --> 00:05:55.120
+00:05:46.032 --> 00:05:49.190
 Next, the devices neither tool covers.
 
 90
-00:05:58.870 --> 00:06:01.207
+00:05:52.940 --> 00:05:55.277
 So what about everything
 neither tool reaches?
 
 91
-00:06:01.207 --> 00:06:06.320
+00:05:55.277 --> 00:06:00.390
 It still needs one source of truth, and
 the program's design gives it four tiers.
 
 92
-00:06:06.320 --> 00:06:08.663
+00:06:00.390 --> 00:06:02.733
 Tier one is managed by Intune or Arc.
 
 93
-00:06:08.663 --> 00:06:13.188
+00:06:02.733 --> 00:06:07.258
 Tier two is managed by its own platform
 tool, like the Google console,
 
 94
-00:06:13.188 --> 00:06:16.985
+00:06:07.258 --> 00:06:11.055
 a network controller or the
 mainframe's security system,
 
 95
-00:06:16.985 --> 00:06:20.783
+00:06:11.055 --> 00:06:14.853
 feeding evidence to the C M D
 B, which holds its attributes.
 
 96
-00:06:20.783 --> 00:06:26.420
+00:06:14.853 --> 00:06:20.490
 Tier three is discovered and monitored
 only, like printers, cameras and OT.
 
 97
-00:06:26.420 --> 00:06:28.845
+00:06:20.490 --> 00:06:22.915
 Tier four is segmented or retired.
 
 98
-00:06:28.845 --> 00:06:31.347
+00:06:22.915 --> 00:06:25.417
 That's how the inventory meets C M 8:
 
 99
-00:06:31.347 --> 00:06:36.082
+00:06:25.417 --> 00:06:30.152
 every component counted once, and
 a device in no tier is a finding.
 
 100
-00:06:36.082 --> 00:06:39.990
+00:06:30.152 --> 00:06:34.060
 Now, the fourth track:
 the non-person identities.
 
 101
-00:06:43.740 --> 00:06:46.302
+00:06:37.810 --> 00:06:40.372
 Module 2 is the non-person track.
 
 102
-00:06:46.302 --> 00:06:48.987
+00:06:40.372 --> 00:06:43.057
 Service accounts, service principals,
 
 103
-00:06:48.987 --> 00:06:54.442
+00:06:43.057 --> 00:06:48.512
 workload identities and AI agents have no
 HR record, so each needs a named owner,
 
 104
-00:06:54.442 --> 00:06:58.890
+00:06:48.512 --> 00:06:52.960
 a credential that's managed or
 expires, and a lifecycle that ends.
 
 105
-00:06:58.890 --> 00:07:03.050
+00:06:52.960 --> 00:06:57.120
 Then the crosswalk across
 every track, and PIV binding.
 
 106
-00:07:06.800 --> 00:07:10.287
+00:07:00.870 --> 00:07:04.357
 The non-person track starts
 with what AD already holds.
 
 107
-00:07:10.287 --> 00:07:15.187
+00:07:04.357 --> 00:07:09.257
 Service accounts have no HR record, so
 nobody's leave date ever turns them off,
 
 108
-00:07:15.187 --> 00:07:19.075
+00:07:09.257 --> 00:07:13.145
 and that's why they're so often
 over-privileged and forgotten.
 
 109
-00:07:19.075 --> 00:07:22.887
+00:07:13.145 --> 00:07:16.957
 The table is the workbook's migration
 matrix for service accounts.
 
 110
-00:07:22.887 --> 00:07:25.731
+00:07:16.957 --> 00:07:19.801
 The rule is to get rid of stored secrets:
 
 111
-00:07:25.731 --> 00:07:31.952
+00:07:19.801 --> 00:07:26.022
 a traditional account becomes an app
 registration with a certificate or federated
 
 112
-00:07:31.952 --> 00:07:36.662
+00:07:26.022 --> 00:07:30.732
 credential, or a managed identity
 in Azure; on-premises Kerberos
 
 113
-00:07:36.662 --> 00:07:40.750
+00:07:30.732 --> 00:07:34.820
 workloads go to a g M S A; and an
 M S A upgrades to a g M S A first.
 
 114
-00:07:40.750 --> 00:07:43.164
+00:07:34.820 --> 00:07:37.234
 Each one gets an owner
 before it's touched,
 
 115
-00:07:43.164 --> 00:07:46.500
+00:07:37.234 --> 00:07:40.570
 and an account nobody will
 own is a retirement candidate.
 
 116
-00:07:46.500 --> 00:07:48.570
+00:07:40.570 --> 00:07:42.640
 Next, the cloud side.
 
 117
-00:07:52.320 --> 00:07:55.520
+00:07:46.390 --> 00:07:49.590
 The rest of the non-person
 track lives in Entra ID,
 
 118
-00:07:55.520 --> 00:07:59.760
+00:07:49.590 --> 00:07:53.830
 and the question for each identity
 is the same: who answers for it,
 
 119
-00:07:59.760 --> 00:08:03.120
+00:07:53.830 --> 00:07:57.190
 what credential does it
 hold, and what ends its life.
 
 120
-00:08:03.120 --> 00:08:07.895
+00:07:57.190 --> 00:08:01.965
 Service principals get two human owners
 and no client secrets in production.
 
 121
-00:08:07.895 --> 00:08:12.695
+00:08:01.965 --> 00:08:06.765
 Managed identities have credentials
 nobody sees, and end with their resource.
 
 122
-00:08:12.695 --> 00:08:17.870
+00:08:06.765 --> 00:08:11.940
 Workload identity federation trusts an
 external issuer, so there's no secret at all.
 
 123
-00:08:17.870 --> 00:08:22.640
+00:08:11.940 --> 00:08:16.710
 And AI agents get an agent identity
 with a required sponsor; the program
 
 124
-00:08:22.640 --> 00:08:27.733
+00:08:16.710 --> 00:08:21.803
 makes that sponsor an HR-mastered federal
 employee, and expiry is the review.
 
 125
-00:08:27.733 --> 00:08:32.570
+00:08:21.803 --> 00:08:26.640
 One caution: check what your cloud supports
 before you plan on agent identities.
 
 126
-00:08:32.570 --> 00:08:35.890
+00:08:26.640 --> 00:08:29.960
 Next, how attributes reach applications.
 
 127
-00:08:39.690 --> 00:08:43.128
+00:08:33.760 --> 00:08:37.198
 Before that, one map of
 every non-person identity.
 
 128
-00:08:43.128 --> 00:08:47.448
+00:08:37.198 --> 00:08:41.518
 The four AD kinds, service accounts,
 M S As, g M S As and d M S As,
 
 129
-00:08:47.448 --> 00:08:53.149
+00:08:41.518 --> 00:08:47.219
 live only in Active Directory, and
 they're described only by AD attributes;
 
 130
-00:08:53.149 --> 00:08:55.714
+00:08:47.219 --> 00:08:49.784
 none of them carries an Azure tag.
 
 131
-00:08:55.714 --> 00:09:00.309
+00:08:49.784 --> 00:08:54.379
 Everything else lives in Entra I D:
 app registrations, managed identities,
 
 132
-00:09:00.309 --> 00:09:05.431
+00:08:54.379 --> 00:08:59.501
 federated credentials and agent identities,
 each described by attributes on the
 
 133
-00:09:05.431 --> 00:09:10.477
+00:08:59.501 --> 00:09:04.547
 object, such as its owners, the record it
 points to, and custom security attributes.
 
 134
-00:09:10.477 --> 00:09:13.296
+00:09:04.547 --> 00:09:07.366
 Tags come in only where
 there's an Azure resource:
 
 135
-00:09:13.296 --> 00:09:17.877
+00:09:07.366 --> 00:09:11.947
 a user-assigned managed identity, or the
 Arc machine behind a server's identity.
 
 136
-00:09:17.877 --> 00:09:19.328
+00:09:11.947 --> 00:09:13.398
 The difference matters.
 
 137
-00:09:19.328 --> 00:09:21.740
+00:09:13.398 --> 00:09:15.810
 Attributes are fields on the object.
 
 138
-00:09:21.740 --> 00:09:24.585
+00:09:15.810 --> 00:09:18.655
 Tags are plain-text labels
 that Azure tools read,
 
 139
-00:09:24.585 --> 00:09:26.790
+00:09:18.655 --> 00:09:20.860
 and they're never a security boundary.
 
 140
-00:09:26.790 --> 00:09:29.740
+00:09:20.860 --> 00:09:16.950
 Now, how attributes reach applications.
 
 141
-00:09:33.540 --> 00:09:36.953
+00:09:16.950 --> 00:09:20.363
 Applications and service
 principals are the partial answer.
 
 142
-00:09:36.953 --> 00:09:40.402
+00:09:20.363 --> 00:09:23.812
 The table repeats the recap's
 store table for these consumers.
 
 143
-00:09:40.402 --> 00:09:43.341
+00:09:23.812 --> 00:09:26.751
 Extension attributes drive dynamic groups.
 
 144
-00:09:43.341 --> 00:09:48.247
+00:09:26.751 --> 00:09:31.657
 Custom security attributes can't, but
 Conditional Access can filter applications
 
 145
-00:09:48.247 --> 00:09:52.727
+00:09:31.657 --> 00:09:36.137
 by them, and they suit sensitive values
 that only specific roles should read.
 
 146
-00:09:52.727 --> 00:09:56.865
+00:09:36.137 --> 00:09:40.275
 For service principals, workload
 Conditional Access only blocks,
 
 147
-00:09:56.865 --> 00:10:01.678
+00:09:40.275 --> 00:09:45.088
 applies only to direct assignment, and
 needs the Workload I D Premium license.
 
 148
-00:10:01.678 --> 00:10:05.803
+00:09:45.088 --> 00:09:49.213
 And Microsoft documents no dynamic
 groups of service principals at all.
 
 149
-00:10:05.803 --> 00:10:09.039
+00:09:49.213 --> 00:09:52.449
 So access codes stay in
 the user extension slots.
 
 150
-00:10:09.039 --> 00:10:11.130
+00:09:52.449 --> 00:09:54.525
 Here's everything on one page.
 
 151
-00:10:14.880 --> 00:10:18.070
+00:09:56.400 --> 00:09:59.590
 This crosswalk is the
 reference you'll come back to,
 
 152
-00:10:18.070 --> 00:10:21.412
+00:09:59.590 --> 00:10:02.932
 the store table seen by object
 type: every object type,
 
 153
-00:10:21.412 --> 00:10:25.590
+00:10:02.932 --> 00:10:07.110
 the store its attributes live in,
 who writes them and what reads them.
 
 154
-00:10:25.590 --> 00:10:29.006
+00:10:07.110 --> 00:10:10.526
 Users, devices, Arc servers
 and service principals
 
 155
-00:10:29.006 --> 00:10:32.426
+00:10:10.526 --> 00:10:13.946
 each have their own stores
 and their own consumers.
 
 156
-00:10:32.426 --> 00:10:34.411
+00:10:13.946 --> 00:10:15.931
 The highpoint is the third column.
 
 157
-00:10:34.411 --> 00:10:38.122
+00:10:15.931 --> 00:10:19.642
 Every row names one writer,
 whether that's HR provisioning,
 
 158
-00:10:38.122 --> 00:10:42.376
+00:10:19.642 --> 00:10:23.896
 device registration, the Arc agent
 or an attribute administrator.
 
 159
-00:10:42.376 --> 00:10:45.753
+00:10:23.896 --> 00:10:27.273
 That's the same single-writer
 rule we set for the user schema,
 
 160
-00:10:45.753 --> 00:10:47.062
+00:10:27.273 --> 00:10:28.582
 applied to everything.
 
 161
-00:10:47.062 --> 00:10:50.567
+00:10:28.582 --> 00:10:32.087
 And one user row leads straight into PIV.
 
 162
-00:10:54.280 --> 00:10:58.242
+00:10:35.800 --> 00:10:39.762
 PIV sign-in is attribute-driven
 too, which is easy to miss.
 
 163
-00:10:58.242 --> 00:11:00.707
+00:10:39.762 --> 00:10:42.227
 Entra ID finds the user
 by matching a field
 
 164
-00:11:00.707 --> 00:11:03.293
+00:10:42.227 --> 00:10:44.813
 on the certificate to
 a field on the account.
 
 165
-00:11:03.293 --> 00:11:06.552
+00:10:44.813 --> 00:10:48.072
 Some matches are low affinity,
 like the name on the card,
 
 166
-00:11:06.552 --> 00:11:09.593
+00:10:48.072 --> 00:10:51.113
 and some are high, tied to
 one specific certificate.
 
 167
-00:11:09.593 --> 00:11:10.854
+00:10:51.113 --> 00:10:52.374
 Two highpoints.
 
 168
-00:11:10.854 --> 00:11:14.962
+00:10:52.374 --> 00:10:56.482
 Certificate-based sign-in is only as
 strong as the weakest binding you allow,
 
 169
-00:11:14.962 --> 00:11:18.092
+00:10:56.482 --> 00:10:59.612
 and the workbook recommends
 high affinity in production.
 
 170
-00:11:18.092 --> 00:11:20.827
+00:10:59.612 --> 00:11:02.347
 But switch the whole tenant
 to high before every
 
 171
-00:11:20.827 --> 00:11:23.493
+00:11:02.347 --> 00:11:05.013
 account's value is right,
 and you lock people out.
 
 172
-00:11:23.493 --> 00:11:24.842
+00:11:05.013 --> 00:11:06.362
 Pilot it first.
 
 173
-00:11:24.842 --> 00:11:27.143
+00:11:06.362 --> 00:11:09.163
 So where does that value come from?
 
 174
-00:11:30.940 --> 00:11:35.326
+00:11:21.850 --> 00:11:26.236
 The certificate user I Ds attribute,
 the last row of the store table,
 
 175
-00:11:35.326 --> 00:11:39.553
+00:11:26.236 --> 00:11:30.463
 holds the binding, so who writes it
 matters as much as any HR field.
 
 176
-00:11:39.553 --> 00:11:44.590
+00:11:30.463 --> 00:11:35.500
 For cloud-only users, a privileged
 authentication administrator or Graph writes it.
 
 177
-00:11:44.590 --> 00:11:48.669
+00:11:35.500 --> 00:11:39.579
 For synced users, only Entra
 Connect can, from Active Directory,
 
 178
-00:11:48.669 --> 00:11:51.728
+00:11:39.579 --> 00:11:42.638
 and Microsoft's page
 doesn't mention Cloud Sync.
 
 179
-00:11:51.728 --> 00:11:56.067
+00:11:42.638 --> 00:11:46.977
 HR supplies the person; the card
 management system supplies the binding,
 
 180
-00:11:56.067 --> 00:11:58.165
+00:11:46.977 --> 00:11:49.075
 because a reissued card changes it.
 
 181
-00:11:58.165 --> 00:11:59.952
+00:11:49.075 --> 00:11:50.862
 After Active Directory is gone,
 
 182
-00:11:59.952 --> 00:12:02.840
+00:11:50.862 --> 00:11:53.750
 the plan is for the card
 system to write it directly.
 
 183
-00:12:02.840 --> 00:12:06.152
+00:11:53.750 --> 00:11:57.062
 Be clear that this is design
 guidance, and unverified.
 
 184
-00:12:06.152 --> 00:12:09.014
+00:11:57.062 --> 00:11:59.924
 It's an open pilot,
 workbook issue one thirty.
 
 185
-00:12:09.014 --> 00:12:10.520
+00:11:59.924 --> 00:11:40.490
 Now let's run it.
 
 186
-00:12:14.320 --> 00:12:16.545
+00:11:40.490 --> 00:11:42.715
 Module 3 runs the migration.
 
 187
-00:12:16.545 --> 00:12:20.992
+00:11:42.715 --> 00:11:47.162
 We'll follow one analyst through a reassignment
 with no ticket, cut over in phases,
 
 188
-00:12:20.992 --> 00:12:25.085
+00:11:47.162 --> 00:11:51.255
 keep the attributes true with drift
 detection, and finish with the limits,
 
 189
-00:12:25.085 --> 00:12:28.080
+00:11:51.255 --> 00:11:54.740
 the checklist and the
 decisions for every track.
 
 190
-00:12:31.880 --> 00:12:35.568
+00:12:18.500 --> 00:12:22.188
 Here's the model working on one
 person, which is the best test of it.
 
 191
-00:12:35.568 --> 00:12:40.242
+00:12:22.188 --> 00:12:26.862
 She's a budget analyst in a finance
 division, still mastered in Active Directory.
 
 192
-00:12:40.242 --> 00:12:45.468
+00:12:26.862 --> 00:12:32.088
 Her HR record becomes a handful of coded
 attributes, and every mechanism reads them.
 
 193
-00:12:45.468 --> 00:12:50.168
+00:12:32.088 --> 00:12:36.788
 Her organization code puts her in the right
 groups, and in a database reader group.
 
 194
-00:12:50.168 --> 00:12:54.042
+00:12:36.788 --> 00:12:40.662
 Her division puts her in the unit
 whose help desk can reset her password.
 
 195
-00:12:54.042 --> 00:12:56.754
+00:12:40.662 --> 00:12:43.374
 Her worker type puts her
 in the employee persona.
 
 196
-00:12:56.754 --> 00:13:00.380
+00:12:43.374 --> 00:12:47.000
 And her laptop is governed by
 its own attributes, not hers.
 
 197
-00:13:00.380 --> 00:13:02.717
+00:12:47.000 --> 00:12:49.337
 Nobody assigned any of it by hand.
 
 198
-00:13:02.717 --> 00:13:04.480
+00:12:49.337 --> 00:12:51.100
 Now HR moves her.
 
 199
-00:13:08.280 --> 00:13:10.605
+00:12:54.590 --> 00:12:56.915
 This is why the whole design exists.
 
 200
-00:13:10.605 --> 00:13:14.575
+00:12:56.915 --> 00:13:00.885
 HR records her move to accounts
 payable as a personnel action,
 
 201
-00:13:14.575 --> 00:13:16.230
+00:13:00.885 --> 00:13:02.540
 and nobody opens a ticket.
 
 202
-00:13:16.230 --> 00:13:20.255
+00:13:02.540 --> 00:13:06.565
 The record flows through the middleware
 to Active Directory and up through sync.
 
 203
-00:13:20.255 --> 00:13:22.220
+00:13:06.565 --> 00:13:08.530
 Her groups and units recompute,
 
 204
-00:13:22.220 --> 00:13:25.393
+00:13:08.530 --> 00:13:11.703
 usually within hours, but it
 can take more than a day.
 
 205
-00:13:25.393 --> 00:13:29.717
+00:13:11.703 --> 00:13:16.027
 A workflow swaps her access packages
 and starts a review of what's left.
 
 206
-00:13:29.717 --> 00:13:33.555
+00:13:16.027 --> 00:13:19.865
 Her laptop stays put, because
 device rules can't see her.
 
 207
-00:13:33.555 --> 00:13:36.493
+00:13:19.865 --> 00:13:22.803
 And a drift scan checks
 the result field by field.
 
 208
-00:13:36.493 --> 00:13:38.820
+00:13:22.803 --> 00:13:25.615
 Next, cutting over at scale.
 
 209
-00:13:42.570 --> 00:13:47.982
+00:13:34.760 --> 00:13:40.172
 Stage seven is a runbook, not a flag day,
 and that's what keeps rollback possible.
 
 210
-00:13:47.982 --> 00:13:50.542
+00:13:40.172 --> 00:13:42.732
 Waves are defined by attribute values,
 
 211
-00:13:50.542 --> 00:13:53.821
+00:13:42.732 --> 00:13:46.011
 so each wave is a query
 whose groups already exist.
 
 212
-00:13:53.821 --> 00:13:58.370
+00:13:46.011 --> 00:13:50.560
 Start with a pilot division, and keep
 each one drift-clean before the next.
 
 213
-00:13:58.370 --> 00:14:02.833
+00:13:50.560 --> 00:13:55.023
 Do leaver automation first, because
 revocation is where the risk is.
 
 214
-00:14:02.833 --> 00:14:06.482
+00:13:55.023 --> 00:13:58.672
 The gate is the strip across
 the top: a signed report,
 
 215
-00:14:06.482 --> 00:14:11.782
+00:13:58.672 --> 00:14:03.972
 a dry run with writes off, then seven
 days in which every change traces to HR.
 
 216
-00:14:11.782 --> 00:14:13.945
+00:14:03.972 --> 00:14:06.135
 Only then does the ticket path close.
 
 217
-00:14:13.945 --> 00:14:17.583
+00:14:06.135 --> 00:14:09.773
 And disable, never delete,
 so you can always go back.
 
 218
-00:14:17.583 --> 00:14:18.982
+00:14:09.773 --> 00:14:11.172
 Then, drift.
 
 219
-00:14:21.730 --> 00:14:25.353
+00:14:13.920 --> 00:14:17.543
 Stage eight keeps the
 statements true after cutover;
 
 220
-00:14:25.353 --> 00:14:27.905
+00:14:17.543 --> 00:14:20.095
 without it, everything slowly decays.
 
 221
-00:14:27.905 --> 00:14:31.852
+00:14:20.095 --> 00:14:24.042
 Two comparisons run on a schedule:
 HR against the directory,
 
 222
-00:14:31.852 --> 00:14:35.155
+00:14:24.042 --> 00:14:27.345
 and the unit and role
 registry against the tenant.
 
 223
-00:14:35.155 --> 00:14:40.238
+00:14:27.345 --> 00:14:32.428
 Every finding goes to the CISO and is
 fixed at the source, in the HR record or
 
 224
-00:14:40.238 --> 00:14:45.567
+00:14:32.428 --> 00:14:37.757
 the rule, never in the copy, because the
 next cycle would just overwrite your fix.
 
 225
-00:14:45.567 --> 00:14:47.967
+00:14:37.757 --> 00:14:40.157
 The callout is the one to act on today.
 
 226
-00:14:47.967 --> 00:14:50.797
+00:14:40.157 --> 00:14:42.987
 Entra's logs don't last
 nearly as long as federal
 
 227
-00:14:50.797 --> 00:14:53.843
+00:14:42.987 --> 00:14:46.033
 records rules require, and
 they aren't retroactive.
 
 228
-00:14:53.843 --> 00:14:55.331
+00:14:46.033 --> 00:14:47.521
 Route them out from day one.
 
 229
-00:14:55.331 --> 00:14:57.430
+00:14:47.521 --> 00:14:49.620
 Now, the limits.
 
 230
-00:15:01.230 --> 00:15:04.277
+00:14:53.420 --> 00:14:56.467
 Administrative units are
 the delegation replacement,
 
 231
-00:15:04.277 --> 00:15:06.993
+00:14:56.467 --> 00:14:59.183
 so their limits shape the
 whole delegation model.
 
 232
-00:15:06.993 --> 00:15:09.570
+00:14:59.183 --> 00:15:01.760
 They don't nest, so the
 tree becomes a flat set,
 
 233
-00:15:09.570 --> 00:15:13.367
+00:15:01.760 --> 00:15:05.557
 and a role covering several units
 gets one assignment per unit.
 
 234
-00:15:13.367 --> 00:15:16.355
+00:15:05.557 --> 00:15:08.545
 They limit who can change
 members, not who can see them.
 
 235
-00:15:16.355 --> 00:15:18.880
+00:15:08.545 --> 00:15:11.070
 Only some roles can be scoped to a unit.
 
 236
-00:15:18.880 --> 00:15:22.010
+00:15:11.070 --> 00:15:14.200
 Dynamic units hold one
 object type each and
 
 237
-00:15:22.010 --> 00:15:24.705
+00:15:14.200 --> 00:15:16.895
 run in the global cloud, which G C C uses.
 
 238
-00:15:24.705 --> 00:15:28.820
+00:15:16.895 --> 00:15:21.010
 And restricting a unit takes its
 members out of governance automation,
 
 239
-00:15:28.820 --> 00:15:31.680
+00:15:21.010 --> 00:15:23.870
 so restriction is a deliberate
 choice, default no.
 
 240
-00:15:31.680 --> 00:15:34.310
+00:15:23.870 --> 00:15:26.995
 Next, Lifecycle Workflows.
 
 241
-00:15:38.110 --> 00:15:43.548
+00:15:35.120 --> 00:15:40.558
 Lifecycle Workflows carry joiner, mover
 and leaver, so it helps to know the pieces.
 
 242
-00:15:43.548 --> 00:15:47.322
+00:15:40.558 --> 00:15:44.332
 A workflow has a trigger, a
 scope rule and a list of tasks.
 
 243
-00:15:47.322 --> 00:15:50.985
+00:15:44.332 --> 00:15:47.995
 Custom task extensions call a
 Logic App to reach other systems.
 
 244
-00:15:50.985 --> 00:15:55.060
+00:15:47.995 --> 00:15:52.070
 Scheduled runs happen on one tenant
 interval, every three hours by default.
 
 245
-00:15:55.060 --> 00:15:59.885
+00:15:52.070 --> 00:15:56.895
 The limits are a hundred workflows, twenty-five
 tasks each and a hundred extensions.
 
 246
-00:15:59.885 --> 00:16:02.273
+00:15:56.895 --> 00:15:59.283
 Two behaviors deserve the red box.
 
 247
-00:16:02.273 --> 00:16:06.737
+00:15:59.283 --> 00:16:03.747
 Execution limits can quarantine a scheduled
 run that would touch too many people,
 
 248
-00:16:06.737 --> 00:16:08.970
+00:16:03.747 --> 00:16:05.980
 but an on-demand run skips that guardrail,
 
 249
-00:16:08.970 --> 00:16:11.597
+00:16:05.980 --> 00:16:08.607
 and it ignores the workflow's
 own conditions too.
 
 250
-00:16:11.597 --> 00:16:13.810
+00:16:08.607 --> 00:16:11.307
 So what could break at our size?
 
 251
-00:16:17.610 --> 00:16:21.095
+00:16:20.980 --> 00:16:24.465
 At an agency our size, the
 limits bite in predictable ways,
 
 252
-00:16:21.095 --> 00:16:24.135
+00:16:24.465 --> 00:16:27.505
 and this is the program's
 design guidance for each.
 
 253
-00:16:24.135 --> 00:16:27.536
+00:16:27.505 --> 00:16:30.906
 A workflow per organization
 runs out of a hundred fast,
 
 254
-00:16:27.536 --> 00:16:30.910
+00:16:30.906 --> 00:16:34.280
 so build a few general
 workflows that branch on codes.
 
 255
-00:16:30.910 --> 00:16:33.735
+00:16:34.280 --> 00:16:37.105
 Build one reusable Logic
 App per integration.
 
 256
-00:16:33.735 --> 00:16:36.963
+00:16:37.105 --> 00:16:40.333
 Treat every on-demand run as
 a change with a second person,
 
 257
-00:16:36.963 --> 00:16:39.435
+00:16:40.333 --> 00:16:42.805
 because it can disable
 the wrong ten people.
 
 258
-00:16:39.435 --> 00:16:42.049
+00:16:42.805 --> 00:16:45.419
 Size execution limits so a reorganization
 
 259
-00:16:42.049 --> 00:16:44.735
+00:16:45.419 --> 00:16:48.105
 gets quarantined until
 someone approves it.
 
 260
-00:16:44.735 --> 00:16:49.147
+00:16:48.105 --> 00:16:52.517
 For urgent terminations, don't wait
 for the schedule: disable and revoke.
 
 261
-00:16:49.147 --> 00:16:52.425
+00:16:52.517 --> 00:16:55.795
 And until PIV revoke and
 device retire are automated,
 
 262
-00:16:52.425 --> 00:16:54.660
+00:16:55.795 --> 00:16:58.030
 keep a leaver checklist with owners.
 
 263
-00:16:54.660 --> 00:16:57.150
+00:16:58.030 --> 00:17:00.505
 Next, what still needs AD.
 
 264
-00:17:00.950 --> 00:17:03.244
+00:17:02.970 --> 00:17:05.264
 Hybrid lasts longer than anyone plans,
 
 265
-00:17:03.244 --> 00:17:06.900
+00:17:05.264 --> 00:17:08.920
 so it helps to name exactly what
 still needs Active Directory.
 
 266
-00:17:06.900 --> 00:17:09.562
+00:17:08.920 --> 00:17:11.582
 Synced users' attributes
 are still written there.
 
 267
-00:17:09.562 --> 00:17:12.538
+00:17:11.582 --> 00:17:14.558
 Kerberos applications
 need groups written back.
 
 268
-00:17:12.538 --> 00:17:16.135
+00:17:14.558 --> 00:17:18.155
 D N S, D H C P and legacy
 apps keep the forest alive,
 
 269
-00:17:16.135 --> 00:17:20.963
+00:17:18.155 --> 00:17:22.983
 and Windows logins to SQL
 Server skip Conditional Access.
 
 270
-00:17:20.963 --> 00:17:24.175
+00:17:22.983 --> 00:17:26.195
 Hybrid-joined devices still
 need some domain policy.
 
 271
-00:17:24.175 --> 00:17:28.279
+00:17:26.195 --> 00:17:30.299
 Moving a population's source of
 authority has firm entry checks,
 
 272
-00:17:28.279 --> 00:17:31.763
+00:17:30.299 --> 00:17:33.783
 and whether that move works
 in G C C is still unverified.
 
 273
-00:17:31.763 --> 00:17:36.763
+00:17:33.783 --> 00:17:38.783
 So retiring AD means clearing a list of
 named dependencies, not reaching a date.
 
 274
-00:17:36.763 --> 00:17:38.370
+00:17:38.783 --> 00:17:40.383
 Here's the checklist.
 
 275
-00:17:42.170 --> 00:17:45.821
+00:17:43.400 --> 00:17:47.051
 The checklist turns the nine stages
 into something you can tick off,
 
 276
-00:17:45.821 --> 00:17:47.320
+00:17:47.051 --> 00:17:48.550
 and that's its whole purpose.
 
 277
-00:17:47.320 --> 00:17:49.627
+00:17:48.550 --> 00:17:50.857
 There's one row per stage, plus PIV,
 
 278
-00:17:49.627 --> 00:17:53.382
+00:17:50.857 --> 00:17:54.612
 and one each for the Intune,
 Arc and non-person tracks.
 
 279
-00:17:53.382 --> 00:17:55.120
+00:17:54.612 --> 00:17:56.350
 A few are easy to miss.
 
 280
-00:17:55.120 --> 00:17:57.783
+00:17:56.350 --> 00:17:59.013
 Export site links, not just O U links.
 
 281
-00:17:57.783 --> 00:18:00.283
+00:17:59.013 --> 00:18:01.513
 Match accounts before the first full sync.
 
 282
-00:18:00.283 --> 00:18:03.857
+00:18:01.513 --> 00:18:05.087
 Write every access rule on
 codes, and don't use member-of.
 
 283
-00:18:03.857 --> 00:18:06.970
+00:18:05.087 --> 00:18:08.200
 Decide unit restriction
 before the unit exists.
 
 284
-00:18:06.970 --> 00:18:08.708
+00:18:08.200 --> 00:18:09.938
 Pair every grant with a block.
 
 285
-00:18:08.708 --> 00:18:12.645
+00:18:09.938 --> 00:18:13.875
 Prove seven days of sole-source
 changes before closing the ticket path.
 
 286
-00:18:12.645 --> 00:18:14.895
+00:18:13.875 --> 00:18:16.125
 And route logs out from the first day.
 
 287
-00:18:14.895 --> 00:18:17.070
+00:18:16.125 --> 00:18:18.800
 Finally, who decides.
 
 288
-00:18:20.870 --> 00:18:22.666
+00:18:28.440 --> 00:18:30.236
 Every decision here has one owner,
 
 289
-00:18:22.666 --> 00:18:25.295
+00:18:30.236 --> 00:18:32.865
 and that's what keeps the
 migration from stalling.
 
 290
-00:18:25.295 --> 00:18:27.777
+00:18:32.865 --> 00:18:35.347
 Identity engineering owns the plumbing,
 
 291
-00:18:27.777 --> 00:18:30.607
+00:18:35.347 --> 00:18:38.177
 the delegation model and
 each wave's go or no-go.
 
 292
-00:18:30.607 --> 00:18:34.546
+00:18:38.177 --> 00:18:42.116
 The ICAM governance body owns the
 authority map and the person key.
 
 293
-00:18:34.546 --> 00:18:38.252
+00:18:42.116 --> 00:18:45.822
 HR owns the codes, the data
 architect the schema, and application
 
 294
-00:18:38.252 --> 00:18:42.308
+00:18:45.822 --> 00:18:49.878
 owners their own access rules and
 their service accounts' conversion.
 
 295
-00:18:42.308 --> 00:18:45.520
+00:18:49.878 --> 00:18:53.090
 The CISO owns the controls
 and the drift findings.
 
 296
-00:18:45.520 --> 00:18:50.859
+00:18:53.090 --> 00:18:58.429
 And you can start Monday without new tools:
 export the tree, name the HR feed early,
 
 297
-00:18:50.859 --> 00:18:55.470
+00:18:58.429 --> 00:19:03.040
 populate the person key, remove other
 writers, and route your logs out.
 
 298
-00:18:55.470 --> 00:18:58.233
+00:19:03.040 --> 00:19:05.803
 Make the attributes
 true, and keep them true.
 
 299
-00:18:58.233 --> 00:18:59.120
+00:19:05.803 --> 00:19:06.690
 Thank you.
