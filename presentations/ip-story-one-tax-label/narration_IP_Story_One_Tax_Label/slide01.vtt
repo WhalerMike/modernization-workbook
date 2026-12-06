@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.337
+Welcome to the story deck for
+Building Information Protection.
+
+2
+00:00:03.337 --> 00:00:05.444
+Instead of nine chapters one at a time,
+
+3
+00:00:05.444 --> 00:00:10.033
+we'll follow one fictional label through
+all of them: the C U I specified tax label,
+
+4
+00:00:10.033 --> 00:00:11.980
+in the contoso dot example tenant,
+
+5
+00:00:11.980 --> 00:00:15.526
+from the class register to the
+November monthly evidence run.
+
+6
+00:00:15.526 --> 00:00:18.420
+Every value comes from the
+kit's own test fixtures,
+
+7
+00:00:18.420 --> 00:00:21.738
+and every output on a slide is
+what the kit really printed.
+
+8
+00:00:21.738 --> 00:00:25.736
+Tying those fixture items into one
+case is this deck's own framing,
+
+9
+00:00:25.736 --> 00:00:28.550
+a design aid, not something
+the chapters claim.
+
+10
+00:00:28.550 --> 00:00:31.175
+The workbook has been
+reviewed and approved.
+
+11
+00:00:31.175 --> 00:00:34.720
+The code is illustrative: tested
+against fictional fixtures,
+
+12
+00:00:34.720 --> 00:00:37.030
+and not run against a production tenant.

@@ -1,0 +1,34 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.338
+What goes wrong?
+
+2
+00:00:01.338 --> 00:00:04.922
+Someone "fixes" audit because it
+read false in the wrong shell;
+
+3
+00:00:04.922 --> 00:00:09.138
+the export reads it in Exchange Online
+PowerShell, where Learn says to.
+
+4
+00:00:09.138 --> 00:00:11.262
+A late event gets treated as missing;
+
+5
+00:00:11.262 --> 00:00:15.299
+search again before you record a gap,
+and record the timing either way.
+
+6
+00:00:15.299 --> 00:00:18.905
+And the test user's events get read
+as something other than a test;
+
+7
+00:00:18.905 --> 00:00:21.625
+the search names one test
+user and one start time.

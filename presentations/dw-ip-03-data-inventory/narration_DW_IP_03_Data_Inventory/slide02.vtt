@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.850
+Why check the register at all?
+
+2
+00:00:01.850 --> 00:00:05.506
+Because a class nobody owns, or
+one the tenant has no way to find,
+
+3
+00:00:05.506 --> 00:00:08.050
+is a label waiting to
+be applied to nothing.
+
+4
+00:00:08.050 --> 00:00:10.411
+The register can look
+complete on paper and
+
+5
+00:00:10.411 --> 00:00:12.575
+still name a type the tenant doesn't have.
+
+6
+00:00:12.575 --> 00:00:15.708
+So by the end of this chapter
+you can say, for each class,
+
+7
+00:00:15.708 --> 00:00:20.408
+whether it has an owner and a label, whether
+every type that finds it exists in the
+
+8
+00:00:20.408 --> 00:00:25.250
+tenant, and how much content those types
+find in Exchange, OneDrive and SharePoint.
+
+9
+00:00:25.250 --> 00:00:29.060
+It's for the developer who supports
+the policy owners' class register.

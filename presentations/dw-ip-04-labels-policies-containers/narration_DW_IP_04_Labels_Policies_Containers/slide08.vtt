@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.625
+Lab 1 runs on the kit's fictional
+fixtures, with no tenant.
+
+2
+00:00:03.625 --> 00:00:05.816
+In PowerShell 7, in the kit's folder,
+
+3
+00:00:05.816 --> 00:00:09.338
+make the run's results folder,
+then run the label check.
+
+4
+00:00:09.338 --> 00:00:11.751
+Thirteen rows, and four fail.
+
+5
+00:00:11.751 --> 00:00:15.401
+The C U I specified tax label's
+rights go to the holders
+
+6
+00:00:15.401 --> 00:00:19.300
+group and to one person, j dot
+doe, whom the plan doesn't have.
+
+7
+00:00:19.300 --> 00:00:23.938
+The C U I Specified site label lets guests
+in, where the plan says it shouldn't.
+
+8
+00:00:23.938 --> 00:00:27.832
+A legacy label, Confidential, is
+in the tenant but not in the plan,
+
+9
+00:00:27.832 --> 00:00:32.850
+and the message says unpublish it or add it
+with a decision record, never delete it.
+
+10
+00:00:32.850 --> 00:00:37.662
+And the production policy no longer
+publishes the C U I Specified site label.
+
+11
+00:00:37.662 --> 00:00:40.970
+The priority order passes,
+and so do the defaults.

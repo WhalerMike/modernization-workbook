@@ -68,6 +68,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 
 | Video | Minutes |
 |---|---|
+| [Companion guide — The Platform Host: An Implementation Guide](../presentations/watch.html?v=Guide_Platform_Host_Narrated) | 10 |
 | [Building Ticket-to-Machine — One Drift Case, End to End: narrated story deck](../presentations/watch.html?v=TTM_Story_One_Drift_Case_Narrated) | 21 |
 
 : Book and guide presentations {.striped .hover}

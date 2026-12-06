@@ -1,0 +1,46 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.000
+The first script records
+the search with its test.
+
+2
+00:00:03.000 --> 00:00:07.408
+It connects to Exchange Online PowerShell
+through the runner from Chapter 2,
+
+3
+00:00:07.408 --> 00:00:11.796
+runs the unified audit log search for
+the test user and the plan's operations,
+
+4
+00:00:11.796 --> 00:00:14.512
+from the test's start
+until now, and disconnects.
+
+5
+00:00:14.512 --> 00:00:19.301
+Then it writes one file: when the test
+started, when the search ran, the user,
+
+6
+00:00:19.301 --> 00:00:22.334
+the operations expected,
+and each event found,
+
+7
+00:00:22.334 --> 00:00:25.287
+with its time, user,
+operation and record type.
+
+8
+00:00:25.287 --> 00:00:28.222
+Because it names one test
+user and one start time,
+
+9
+00:00:28.222 --> 00:00:31.460
+those events can't be mistaken
+for anything but a test.

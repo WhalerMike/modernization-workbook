@@ -1,0 +1,39 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.566
+Production uses a second settings file,
+with the environment set to production,
+
+2
+00:00:04.566 --> 00:00:08.288
+and the baseline path naming the
+last approved production export.
+
+3
+00:00:08.288 --> 00:00:11.840
+The scheduled run is given the
+test stage's evidence folder,
+
+4
+00:00:11.840 --> 00:00:15.663
+so the sixth preflight check can
+read the test stage's go or no-go.
+
+5
+00:00:15.663 --> 00:00:18.018
+That's why you keep the
+test evidence folder:
+
+6
+00:00:18.018 --> 00:00:20.112
+it's what production's preflight reads.
+
+7
+00:00:20.112 --> 00:00:22.151
+Production doesn't start on hope.
+
+8
+00:00:22.151 --> 00:00:25.060
+It waits until the test
+stage's evidence passes.

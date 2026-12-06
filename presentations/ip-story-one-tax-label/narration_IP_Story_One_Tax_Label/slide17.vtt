@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.525
+The answer is B.
+
+2
+00:00:01.525 --> 00:00:04.587
+And scene five finds one
+more person who can open it.
+
+3
+00:00:04.587 --> 00:00:08.000
+The protection check reads the
+Rights Management configuration,
+
+4
+00:00:08.000 --> 00:00:09.613
+the read we flagged in scene one.
+
+5
+00:00:09.613 --> 00:00:14.677
+The super user feature is on, with a
+standing super user, recovery dot operator:
+
+6
+00:00:14.677 --> 00:00:18.713
+a standing ability to decrypt
+everything, tax files included.
+
+7
+00:00:18.713 --> 00:00:21.667
+The recovery procedure ends
+by turning the feature off;
+
+8
+00:00:21.667 --> 00:00:24.687
+this check is there for the
+day someone forgets that step.
+
+9
+00:00:24.687 --> 00:00:28.295
+Microsoft Learn adds a catch:
+disabling the feature doesn't
+
+10
+00:00:28.295 --> 00:00:31.975
+remove users from the list, so
+the procedure removes them too.
+
+11
+00:00:31.975 --> 00:00:35.562
+Two more faults: social I D
+sign-in is on for encrypted mail,
+
+12
+00:00:35.562 --> 00:00:39.240
+and the partner Do Not Forward
+rule is still only auditing.

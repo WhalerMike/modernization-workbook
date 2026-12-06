@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:00.987
+Try it.
+
+2
+00:00:00.987 --> 00:00:02.813
+Read the mail flow rule table.
+
+3
+00:00:02.813 --> 00:00:05.049
+Each rule has a stage in the plan.
+
+4
+00:00:05.049 --> 00:00:08.856
+Microsoft Learn says Audit and
+Audit And Notify test a rule,
+
+5
+00:00:08.856 --> 00:00:13.362
+and Enforce acts, so a rule staged to
+enforce that's still in Audit fails.
+
+6
+00:00:13.362 --> 00:00:15.838
+The partner Do Not
+Forward rule is the one.
+
+7
+00:00:15.838 --> 00:00:20.397
+Message encryption and mail flow rules
+are listed as available in G C C,
+
+8
+00:00:20.397 --> 00:00:23.226
+and co-authoring on
+encrypted files passes.
+
+9
+00:00:23.226 --> 00:00:26.418
+But one thing isn't settled:
+Learn's G C C page doesn't
+
+10
+00:00:26.418 --> 00:00:29.688
+yet specify the super user
+feature's availability.
+
+11
+00:00:29.688 --> 00:00:33.738
+Confirm it in the test tenant before
+the recovery procedure depends on it.
+
+12
+00:00:33.738 --> 00:00:38.690
+And Test I R M Configuration stays
+manual: it sends a test, it isn't a read.

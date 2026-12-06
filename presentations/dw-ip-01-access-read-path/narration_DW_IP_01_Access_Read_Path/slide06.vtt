@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.713
+The settings come next.
+
+2
+00:00:01.713 --> 00:00:06.913
+Read I P Settings reads one settings file
+per environment: lab, test or production.
+
+3
+00:00:06.913 --> 00:00:09.950
+The cloud must be G C C or commercial.
+
+4
+00:00:09.950 --> 00:00:12.837
+Anything else throws,
+and there is no default,
+
+5
+00:00:12.837 --> 00:00:15.100
+so a run can't quietly assume a cloud.
+
+6
+00:00:15.100 --> 00:00:19.700
+The tenant I D and tenant domain must
+be real values, not placeholders.
+
+7
+00:00:19.700 --> 00:00:23.380
+And input paths resolve against
+the settings file's own folder.

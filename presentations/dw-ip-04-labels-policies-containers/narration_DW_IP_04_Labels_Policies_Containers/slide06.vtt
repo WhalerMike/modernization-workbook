@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.650
+Two parts of the check
+deserve a closer look.
+
+2
+00:00:02.650 --> 00:00:07.284
+Container labels, the labels for sites and
+groups, carry properties the plan names,
+
+3
+00:00:07.284 --> 00:00:09.420
+such as whether guests are allowed in,
+
+4
+00:00:09.420 --> 00:00:12.313
+and the check compares each
+one exactly as written.
+
+5
+00:00:12.313 --> 00:00:14.012
+And a policy's settings.
+
+6
+00:00:14.012 --> 00:00:18.268
+Microsoft Learn sets the default label
+and mandatory labeling per policy,
+
+7
+00:00:18.268 --> 00:00:22.250
+through its advanced settings, and
+names the default label by its GUID.
+
+8
+00:00:22.250 --> 00:00:25.924
+So the plan names the label for
+documents, for Outlook and for Teams,
+
+9
+00:00:25.924 --> 00:00:30.200
+and the check turns each name into the
+GUID the export holds before comparing.
+
+10
+00:00:30.200 --> 00:00:35.330
+Mandatory labeling, for documents and for
+Teams, is compared like any other setting.

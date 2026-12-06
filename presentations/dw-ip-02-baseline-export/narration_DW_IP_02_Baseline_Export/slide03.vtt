@@ -1,0 +1,64 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.613
+Start from what the book Information
+Protection already gives you.
+
+2
+00:00:03.613 --> 00:00:08.750
+Its configuration baseline is three blocks
+of commands that write nine JSON files.
+
+3
+00:00:08.750 --> 00:00:14.006
+The first connects to Security and
+Compliance PowerShell and exports labels,
+
+4
+00:00:14.006 --> 00:00:19.100
+label policies, auto-labeling policies
+and rules, and D L P policies and rules.
+
+5
+00:00:19.100 --> 00:00:22.346
+The second connects to
+Exchange Online PowerShell
+
+6
+00:00:22.346 --> 00:00:25.063
+for the I R M configuration
+and audit status.
+
+7
+00:00:25.063 --> 00:00:27.129
+The third connects to the A I P Service
+
+8
+00:00:27.129 --> 00:00:29.862
+module for the Rights
+Management configuration.
+
+9
+00:00:29.862 --> 00:00:32.450
+Microsoft Learn explains two choices.
+
+10
+00:00:32.450 --> 00:00:36.223
+Audit status is read in Exchange
+Online, because in Security and
+
+11
+00:00:36.223 --> 00:00:40.138
+Compliance PowerShell the ingestion
+setting always reads false.
+
+12
+00:00:40.138 --> 00:00:44.547
+And Learn says you must use PowerShell to
+see the full protection configuration,
+
+13
+00:00:44.547 --> 00:00:47.113
+which is the only way to
+see the super user state.

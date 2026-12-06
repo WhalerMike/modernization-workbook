@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.763
+Step 2 runs the runbook's
+tests: eight pass, none fail.
+
+2
+00:00:03.763 --> 00:00:08.855
+They run the preflight with module three
+point ten on PowerShell seven point six,
+
+3
+00:00:08.855 --> 00:00:11.925
+which passes, and on seven
+point four, which fails.
+
+4
+00:00:11.925 --> 00:00:15.675
+An A I P Service module
+too old for PowerShell 7.
+
+5
+00:00:15.675 --> 00:00:18.150
+A certificate with the wrong organization.
+
+6
+00:00:18.150 --> 00:00:21.612
+And production without a test
+go or no-go, which is held.
+
+7
+00:00:21.612 --> 00:00:24.490
+Then one scheduled run
+against the fixture tenant,
+
+8
+00:00:24.490 --> 00:00:28.738
+with twelve evidence records, and a run
+that stops after a failed preflight.
+
+9
+00:00:28.738 --> 00:00:30.050
+Nothing to clean up.

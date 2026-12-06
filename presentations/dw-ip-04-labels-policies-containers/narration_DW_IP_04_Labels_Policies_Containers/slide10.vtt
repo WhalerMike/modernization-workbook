@@ -1,0 +1,48 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.395
+Step 3 shows a policy's settings
+the way the export holds them:
+
+2
+00:00:04.395 --> 00:00:06.800
+five strings, each a key and a value.
+
+3
+00:00:06.800 --> 00:00:08.575
+Mandatory labeling is on.
+
+4
+00:00:08.575 --> 00:00:12.048
+The default label for documents
+and for Outlook is one GUID,
+
+5
+00:00:12.048 --> 00:00:14.175
+and the default for Teams is another.
+
+6
+00:00:14.175 --> 00:00:19.124
+The plan names three of these by label name,
+and the check resolves each name to its
+
+7
+00:00:19.124 --> 00:00:23.925
+GUID from the same export: here, Internal
+and Internal site, so the defaults pass.
+
+8
+00:00:23.925 --> 00:00:27.117
+Step 4 runs the chapter's
+tests, which cover the four
+
+9
+00:00:27.117 --> 00:00:30.537
+faults and the GUID resolution:
+two passed, none failed.
+
+10
+00:00:30.537 --> 00:00:33.740
+Nothing to clean up; the
+results stay in the run folder.

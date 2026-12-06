@@ -1,0 +1,46 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.300
+Step 2 reads the exceptions the export
+holds, as the check wrote them.
+
+2
+00:00:04.300 --> 00:00:08.175
+Three exceptions, all on the
+production policy, version 2.
+
+3
+00:00:08.175 --> 00:00:11.113
+Two recipient domains,
+partner dot example and
+
+4
+00:00:11.113 --> 00:00:13.900
+old partner dot example,
+and one sender group.
+
+5
+00:00:13.900 --> 00:00:18.000
+Each row names the register entry it
+was matched to, and that entry's expiry.
+
+6
+00:00:18.000 --> 00:00:21.530
+Partner dot example's
+entry runs to June 2027,
+
+7
+00:00:21.530 --> 00:00:25.250
+and the sender group's to
+March 2027, so both pass.
+
+8
+00:00:25.250 --> 00:00:31.100
+Old partner dot example's entry expired
+at the end of October 2026, so it fails.
+
+9
+00:00:31.100 --> 00:00:34.220
+The exception is still in
+the rule; its approval isn't.

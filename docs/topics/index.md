@@ -16,7 +16,7 @@ Each row shows what a topic has. A cell that says **gap** is something readers n
 | [Non-Person Identity](non-person-identity.md) | 7 | 1 | 5 | 13 chapters | 15 modules | yes | 37 | 3 zips |
 | [Attribute-Driven Migration](attribute-driven-migration.md) | 6 | 1 | 4 | 11 chapters | 10 modules | yes | 28 | 4 zips |
 | [Provider Notices](provider-notices.md) | 5 | [not needed](#gaps) | 1 | 8 chapters | 9 modules | yes | 20 | 1 zip |
-| [Help Desk Automation](help-desk-automation.md) | 3 | [not needed](#gaps) | 1 | 6 chapters | 6 modules | yes | 1 | 1 zip |
+| [Help Desk Automation](help-desk-automation.md) | 3 | [not needed](#gaps) | 1 | 6 chapters | 6 modules | yes | 2 | 1 zip |
 | [Privileged Access](privileged-access.md) | 8 | 1 | 1 | 9 chapters | 8 modules | yes | 19 | 1 zip |
 | [Ticket-to-Machine](ticket-to-machine.md) | 4 | 1 | 4 | 9 chapters | 7 modules | yes | 21 | 3 zips |
 | [HR-Driven Identity](hr-driven-identity.md) | 7 | 1 | 2 | 8 chapters | 7 modules | yes | 25 | 1 zip |
@@ -31,8 +31,8 @@ Each row shows what a topic has. A cell that says **gap** is something readers n
 | [DNS, DHCP and IPAM](dns-dhcp-ipam.md) | 8 | 1 | 1 | [not needed](#gaps) | 6 modules | yes | 11 | 1 zip |
 | [Network and SD-WAN](network-sd-wan.md) | 8 | 1 | 3 | [not needed](#gaps) | 4 modules | yes | 7 | 1 zip |
 | [Endpoints](endpoints.md) | 8 | 2 | 5 | [not needed](#gaps) | [not needed](#gaps) | [not needed](#gaps) | 14 | 3 zips |
-| [Platform Host](platform-host.md) | 4 | [not needed](#gaps) | 2 | [not needed](#gaps) | 4 modules | yes | [gap](#gaps) | 1 zip |
-| [Information Protection](information-protection.md) | 6 | 1 | 2 | 9 chapters | 5 modules | yes | 1 | 1 zip |
+| [Platform Host](platform-host.md) | 4 | [not needed](#gaps) | 2 | [not needed](#gaps) | 4 modules | yes | 1 | 1 zip |
+| [Information Protection](information-protection.md) | 6 | 1 | 2 | 9 chapters | 5 modules | yes | 13 | 1 zip |
 | [Compliance and Evidence](compliance-evidence.md) | 14 | 2 | [not needed](#gaps) | [not needed](#gaps) | [not needed](#gaps) | [not needed](#gaps) | 14 | 3 zips |
 | [Application Modernization](application-modernization.md) | 7 | [not needed](#gaps) | [not needed](#gaps) | 8 chapters | 8 modules | yes | 3 | 2 zips |
 
@@ -63,7 +63,6 @@ A gap is filled only where readers need it. Where nothing is needed, the note sa
 | [Endpoints](endpoints.md#gaps) | Labs | Not needed, because those modules carry the labs. |
 | [Platform Host](platform-host.md#gaps) | Project plan | Not needed, because the build is task P0.2 in the Program master schedule plan, and Book 00, Chapter 08 breaks it into milestones M-001 to M-007 with owners and gate criteria. |
 | [Platform Host](platform-host.md#gaps) | Developer workbook | Not needed, because the build guide and the learning path's labs cover building and checking the host; it has no code base of its own to teach. |
-| [Platform Host](platform-host.md#gaps) | Videos | Needed: the build guide's narrated video. The deck's sources are in presentations/guide-platform-host, waiting for recording. |
 | [Compliance and Evidence](compliance-evidence.md#gaps) | Guide | Not needed, because every implementation guide carries its own Evidence section, and Book 15's day-two runbook, under Build, is the operating guide. |
 | [Compliance and Evidence](compliance-evidence.md#gaps) | Developer workbook | Not needed, because Book 19's Chapters 03 and 09, under Build, are the validation kit and drift pipeline build. |
 | [Compliance and Evidence](compliance-evidence.md#gaps) | Learning path | Not needed, because the two modules under Learn teach the validation kit and the drift pipeline, and each topic's own path teaches that topic's evidence. |

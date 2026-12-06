@@ -1,0 +1,32 @@
+[
+ {
+  "slide": 6,
+  "title": "G1: classes, decisions and the inventory",
+  "links": [
+   {
+    "text": "Export-ContentExplorerData",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-export-contentexplorerdata"
+   }
+  ]
+ },
+ {
+  "slide": 10,
+  "title": "G5: Rights Management and recovery",
+  "links": [
+   {
+    "text": "super users",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-rights-management-super-users"
+   }
+  ]
+ },
+ {
+  "slide": 11,
+  "title": "G6: message encryption",
+  "links": [
+   {
+    "text": "Message Encryption",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-purview-message-encryption"
+   }
+  ]
+ }
+]

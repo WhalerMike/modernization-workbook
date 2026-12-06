@@ -1,0 +1,40 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:05.375
+The monthly run runs every check from Chapters
+1 to 7, then drift, then the metrics.
+
+2
+00:00:05.375 --> 00:00:08.166
+For each check, plan
+conformance is the passing
+
+3
+00:00:08.166 --> 00:00:10.788
+rows out of all the
+passing and failing rows.
+
+4
+00:00:10.788 --> 00:00:13.398
+Three of the twelve
+metrics come from the run:
+
+5
+00:00:13.398 --> 00:00:17.774
+synthetic events found in time,
+unexplained drift, and expired exceptions.
+
+6
+00:00:17.774 --> 00:00:20.736
+The other nine are reported
+as not computed by the kit,
+
+7
+00:00:20.736 --> 00:00:22.687
+each with where its data comes from.
+
+8
+00:00:22.687 --> 00:00:26.780
+That's the rule from the program: never
+a zero for something nothing measured.

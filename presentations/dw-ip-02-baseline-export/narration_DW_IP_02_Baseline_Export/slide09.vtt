@@ -1,0 +1,35 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.514
+Lab 1 needs PowerShell 7 with Pester,
+
+2
+00:00:02.514 --> 00:00:05.975
+in the kit's folder, with a
+results folder for this run.
+
+3
+00:00:05.975 --> 00:00:10.925
+Step 1 lists every read, its shell, its
+file and its role, without connecting.
+
+4
+00:00:10.925 --> 00:00:16.454
+Sixteen reads, in the order the export runs
+them: eleven in Security and Compliance,
+
+5
+00:00:16.454 --> 00:00:20.275
+four in Exchange Online, and
+one in the A I P Service module.
+
+6
+00:00:20.275 --> 00:00:23.950
+The file column is the book's
+nine file names plus seven more.
+
+7
+00:00:23.950 --> 00:00:28.010
+The roles are where least privilege
+starts; the agency confirms them.

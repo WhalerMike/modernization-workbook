@@ -1,0 +1,39 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.412
+Why does a label need code behind it?
+
+2
+00:00:02.412 --> 00:00:05.489
+Because a label is a promise
+about who can open the content,
+
+3
+00:00:05.489 --> 00:00:09.137
+and nothing on the screen changes
+when that promise quietly widens.
+
+4
+00:00:09.137 --> 00:00:13.205
+By the end of this chapter you can say,
+label by label and policy by policy,
+
+5
+00:00:13.205 --> 00:00:15.550
+where the tenant differs from the design:
+
+6
+00:00:15.550 --> 00:00:19.825
+the taxonomy and the publishing table
+in the book Information Protection.
+
+7
+00:00:19.825 --> 00:00:22.674
+It's written for the developer
+who owns the label checks,
+
+8
+00:00:22.674 --> 00:00:26.520
+and for the platform owner who keeps
+the plan the export is checked against.

@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.212
+Here's how the kit declares its reads.
+
+2
+00:00:02.212 --> 00:00:07.838
+One file, config slash calls dot json,
+lists every read the export runs, in order.
+
+3
+00:00:07.838 --> 00:00:11.570
+Each has its cmdlet, the shell
+it runs in, the file it writes,
+
+4
+00:00:11.570 --> 00:00:14.825
+a role that can run it, and
+its Microsoft Learn page.
+
+5
+00:00:14.825 --> 00:00:19.225
+Every one is a Get or an Export
+cmdlet, and a test fails if one isn't.
+
+6
+00:00:19.225 --> 00:00:22.886
+Two reads are optional and run only
+when the settings turn them on:
+
+7
+00:00:22.886 --> 00:00:26.887
+the Rights Management configuration,
+and the content explorer counts.
+
+8
+00:00:26.887 --> 00:00:29.717
+And one function, Get I
+P Required Permission,
+
+9
+00:00:29.717 --> 00:00:32.710
+prints the whole table,
+which is what Lab 1 reads.

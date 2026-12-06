@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.425
+Recovery next.
+
+2
+00:00:01.425 --> 00:00:05.247
+Every night a task under the
+managed service account stops Gitea,
+
+3
+00:00:05.247 --> 00:00:08.975
+runs Gitea's dump command, starts
+it again, and ships the archive.
+
+4
+00:00:08.975 --> 00:00:12.697
+Gitea's documentation says to
+stop the service for the backup,
+
+5
+00:00:12.697 --> 00:00:17.075
+and it has no restore command, so the
+guide gives the restore steps by hand.
+
+6
+00:00:17.075 --> 00:00:21.445
+A restore that hasn't been tried isn't
+a recovery time: restore to the standby
+
+7
+00:00:21.445 --> 00:00:25.675
+at least once a year and after each
+upgrade, and time it against four hours.
+
+8
+00:00:25.675 --> 00:00:28.372
+A hot standby needs a
+recorded decision first,
+
+9
+00:00:28.372 --> 00:00:31.850
+because two writers would
+split the authoritative record.
+
+10
+00:00:31.850 --> 00:00:33.812
+And builds never run on the host.
+
+11
+00:00:33.812 --> 00:00:38.237
+Where a repository needs pipelines,
+Gitea's runner gets its own server and its
+
+12
+00:00:38.237 --> 00:00:42.670
+own service account, and its registration
+token is reset once it's registered.

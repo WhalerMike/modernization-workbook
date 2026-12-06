@@ -1,0 +1,46 @@
+[
+ {
+  "slide": 3,
+  "title": "What the configuration baseline gives you",
+  "links": [
+   {
+    "text": "Book 20",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/books/b20-information-protection/index.html"
+   }
+  ]
+ },
+ {
+  "slide": 6,
+  "title": "The export: one shell at a time",
+  "links": [
+   {
+    "text": "Export-ContentExplorerData",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-export-contentexplorerdata"
+   }
+  ]
+ },
+ {
+  "slide": 13,
+  "title": "The facts the code depends on",
+  "links": [
+   {
+    "text": "Export-ContentExplorerData",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-export-contentexplorerdata"
+   }
+  ]
+ },
+ {
+  "slide": 14,
+  "title": "Federal requirements and the evidence",
+  "links": [
+   {
+    "text": "NIST SP 800-53 Rev. 5",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#sp-800-53"
+   },
+   {
+    "text": "Key Security Indicators",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-ksi"
+   }
+  ]
+ }
+]

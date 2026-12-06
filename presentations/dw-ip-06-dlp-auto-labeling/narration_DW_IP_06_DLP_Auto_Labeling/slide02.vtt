@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.200
+Why does a policy need a stage?
+
+2
+00:00:02.200 --> 00:00:06.923
+Because simulation is the pilot, and
+enforcement is a decision someone recorded,
+
+3
+00:00:06.923 --> 00:00:09.488
+but a policy can move
+without that decision.
+
+4
+00:00:09.488 --> 00:00:14.040
+Microsoft Learn says the portal can turn
+an auto-labeling policy on by itself,
+
+5
+00:00:14.040 --> 00:00:16.814
+seven days after simulation,
+if nobody edits it,
+
+6
+00:00:16.814 --> 00:00:20.513
+and the book Information Protection
+warns about exactly that.
+
+7
+00:00:20.513 --> 00:00:23.637
+By the end of this chapter you
+can say which policies enforce,
+
+8
+00:00:23.637 --> 00:00:26.762
+which are still in simulation,
+which moved without approval,
+
+9
+00:00:26.762 --> 00:00:29.450
+and which exceptions have
+outlived their approval.
+
+10
+00:00:29.450 --> 00:00:31.968
+It's for the developer
+who owns these checks,
+
+11
+00:00:31.968 --> 00:00:35.330
+and the platform owner who
+moves policies between stages.

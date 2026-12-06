@@ -1,0 +1,56 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.238
+The preflight runs six checks.
+
+2
+00:00:02.238 --> 00:00:05.417
+First, the settings and
+inputs: every input exists,
+
+3
+00:00:05.417 --> 00:00:07.701
+and nothing is still a placeholder.
+
+4
+00:00:07.701 --> 00:00:11.705
+Second, the Exchange Online
+module: version three or later,
+
+5
+00:00:11.705 --> 00:00:16.462
+and not three point ten or later on
+PowerShell before seven point six.
+
+6
+00:00:16.462 --> 00:00:18.820
+Third, the Rights Management module,
+
+7
+00:00:18.820 --> 00:00:22.199
+version three point one or
+later, when that read is on.
+
+8
+00:00:22.199 --> 00:00:25.189
+Fourth, the app-only
+certificate is in the store,
+
+9
+00:00:25.189 --> 00:00:28.638
+and the organization is an
+on-microsoft dot com domain.
+
+10
+00:00:28.638 --> 00:00:31.087
+Fifth, the output root is writable.
+
+11
+00:00:31.087 --> 00:00:33.206
+And sixth, for production only:
+
+12
+00:00:33.206 --> 00:00:37.300
+the test stage's evidence passes
+the test stage's go or no-go.

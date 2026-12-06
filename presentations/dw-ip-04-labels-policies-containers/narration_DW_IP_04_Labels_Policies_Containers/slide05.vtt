@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.650
+The label check reads the plan and the
+snapshot and writes one row per check.
+
+2
+00:00:04.650 --> 00:00:09.221
+One row per planned label: does it
+exist, by name, display name or GUID;
+
+3
+00:00:09.221 --> 00:00:12.329
+is encryption on or off;
+what's the header text;
+
+4
+00:00:12.329 --> 00:00:16.362
+who holds the rights; and any
+other property the plan names.
+
+5
+00:00:16.362 --> 00:00:20.715
+A label the plan doesn't have fails,
+and the message carries the book's rule:
+
+6
+00:00:20.715 --> 00:00:25.213
+unpublish it, or add it to the plan with
+a decision record, but never delete it.
+
+7
+00:00:25.213 --> 00:00:27.512
+Another row checks the priority order.
+
+8
+00:00:27.512 --> 00:00:32.117
+Then one row per planned policy: its
+labels, missing and extra, its scope, its
+
+9
+00:00:32.117 --> 00:00:37.024
+exclusion group and each planned setting,
+and a last row for the policies' order.
+
+10
+00:00:37.024 --> 00:00:39.380
+The label table is written alongside.

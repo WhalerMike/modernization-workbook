@@ -1,0 +1,60 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:06.363
+Gate 4 labels the containers: teams,
+Microsoft 365 groups and SharePoint sites.
+
+2
+00:00:06.363 --> 00:00:10.152
+A container label sets the
+container's privacy, guest access,
+
+3
+00:00:10.152 --> 00:00:14.837
+sharing and unmanaged-device access,
+but the files inside don't inherit it.
+
+4
+00:00:14.837 --> 00:00:18.195
+Every C U I team and site gets
+the label its class needs,
+
+5
+00:00:18.195 --> 00:00:19.950
+and new ones require a label.
+
+6
+00:00:19.950 --> 00:00:24.438
+One danger: change a published container
+label's group settings and the change
+
+7
+00:00:24.438 --> 00:00:28.512
+doesn't reach groups that already carry
+it, so create a new label instead.
+
+8
+00:00:28.512 --> 00:00:31.415
+The validate step exports
+the container labels,
+
+9
+00:00:31.415 --> 00:00:36.350
+and lists every site with its label, its
+sharing and its Conditional Access policy.
+
+10
+00:00:36.350 --> 00:00:38.913
+It passes when every C
+U I site has its label
+
+11
+00:00:38.913 --> 00:00:41.550
+and every unlabeled site
+is in the register.
+
+12
+00:00:41.550 --> 00:00:46.610
+In G C C, authentication context through
+site labels is still on the backlog.

@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.570
+Lab 2 uses a test
+tenant, never production,
+
+2
+00:00:02.570 --> 00:00:05.912
+where the book's recovery
+procedure has been rehearsed.
+
+3
+00:00:05.912 --> 00:00:08.962
+Your settings file turns the
+Rights Management read on.
+
+4
+00:00:08.962 --> 00:00:10.363
+Export and check.
+
+5
+00:00:10.363 --> 00:00:13.901
+After a completed recovery,
+the super user rows pass.
+
+6
+00:00:13.901 --> 00:00:17.458
+Run it again during a rehearsal,
+after the feature is enabled
+
+7
+00:00:17.458 --> 00:00:21.088
+and before the last step, and they
+fail: that's the check working.
+
+8
+00:00:21.088 --> 00:00:25.528
+Then run the test the kit leaves to
+you: in Exchange Online PowerShell,
+
+9
+00:00:25.528 --> 00:00:29.112
+the I R M test between two test
+mailboxes, and disconnect.
+
+10
+00:00:29.112 --> 00:00:33.070
+Back it out by removing the output
+folder; nothing changed in the tenant.

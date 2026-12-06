@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.950
+The chapter's tests pin
+the export's behavior.
+
+2
+00:00:02.950 --> 00:00:05.825
+It connects one shell at a
+time and disconnects each.
+
+3
+00:00:05.825 --> 00:00:09.225
+It writes every declared file,
+and the tenant in the manifest.
+
+4
+00:00:09.225 --> 00:00:12.687
+It reads the same items as the
+committed November snapshot.
+
+5
+00:00:12.687 --> 00:00:15.025
+It counts only types the tenant has.
+
+6
+00:00:15.025 --> 00:00:18.963
+And it skips an optional read the
+settings turn off, and says so.
+
+7
+00:00:18.963 --> 00:00:20.037
+One caution.
+
+8
+00:00:20.037 --> 00:00:22.174
+Lab 1 reads a fictional fixture tenant,
+
+9
+00:00:22.174 --> 00:00:26.447
+and the fixtures' property names follow
+the cmdlets' parameter names on Learn,
+
+10
+00:00:26.447 --> 00:00:29.651
+because Learn doesn't list the
+cmdlets' output properties.
+
+11
+00:00:29.651 --> 00:00:32.913
+Lab 2 is where a real export
+shows the real names.
+
+12
+00:00:32.913 --> 00:00:35.660
+The kit hasn't been run
+against a production tenant.

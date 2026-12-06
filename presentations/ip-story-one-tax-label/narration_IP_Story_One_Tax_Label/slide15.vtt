@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:00.987
+Try it.
+
+2
+00:00:00.987 --> 00:00:05.888
+Read the label table: priority,
+encryption, header and who gets rights.
+
+3
+00:00:05.888 --> 00:00:09.633
+Only two labels encrypt, C U I
+Basic for the tenant's domain,
+
+4
+00:00:09.633 --> 00:00:13.538
+and our tax label, with two
+identities where the plan has one.
+
+5
+00:00:13.538 --> 00:00:16.624
+Then look at a policy's settings
+as the export holds them.
+
+6
+00:00:16.624 --> 00:00:21.300
+The defaults carry label G U I Ds,
+not names, set with Set Label Policy's
+
+7
+00:00:21.300 --> 00:00:26.225
+advanced settings, so the check resolves
+each G U I D from the same export.
+
+8
+00:00:26.225 --> 00:00:30.100
+One limit, in the chapter's own
+words: the check reads the design.
+
+9
+00:00:30.100 --> 00:00:34.000
+It doesn't open a file as a holder
+and get refused as a non-holder.
+
+10
+00:00:34.000 --> 00:00:35.570
+Those are manual tests.

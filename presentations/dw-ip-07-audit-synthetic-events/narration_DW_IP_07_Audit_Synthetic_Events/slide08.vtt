@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.213
+Who's involved?
+
+2
+00:00:01.213 --> 00:00:03.475
+The developer owns the audit checks.
+
+3
+00:00:03.475 --> 00:00:06.703
+The operator runs the
+synthetic test after ring 1,
+
+4
+00:00:06.703 --> 00:00:10.325
+after ring 3, and every quarter,
+each with its search file.
+
+5
+00:00:10.325 --> 00:00:14.600
+And the security officer keeps the
+search file, the timing and the results.
+
+6
+00:00:14.600 --> 00:00:17.510
+One caution: Lab 1 reads
+fictional fixtures,
+
+7
+00:00:17.510 --> 00:00:20.662
+and the kit searches only
+the test user's events.
+
+8
+00:00:20.662 --> 00:00:23.326
+It doesn't route audit
+data to the log platform.
+
+9
+00:00:23.326 --> 00:00:26.493
+The Security Operations and
+Telemetry book does that,
+
+10
+00:00:26.493 --> 00:00:30.240
+and the guide's pass also asks that
+the same events be found there.

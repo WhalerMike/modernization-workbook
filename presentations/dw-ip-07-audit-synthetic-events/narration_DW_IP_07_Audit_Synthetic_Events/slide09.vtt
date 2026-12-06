@@ -1,0 +1,30 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:05.275
+Lab 1 needs PowerShell 7 point 1 or
+later with Pester 5, and no tenant.
+
+2
+00:00:05.275 --> 00:00:08.500
+Go to the kit's folder, then
+make this run's results folder.
+
+3
+00:00:08.500 --> 00:00:12.831
+Its name is the time you start, in U T
+C, so each run keeps its own results,
+
+4
+00:00:12.831 --> 00:00:15.925
+and running the lab again
+never overwrites them.
+
+5
+00:00:15.925 --> 00:00:20.168
+The data's date is set separately, with
+an as-of time that stays the same,
+
+6
+00:00:20.168 --> 00:00:22.630
+so every run's results match the chapter.

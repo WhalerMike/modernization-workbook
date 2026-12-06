@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.666
+Lab 2 uses a test
+tenant, never production,
+
+2
+00:00:02.666 --> 00:00:07.872
+with one D L P policy created in test without
+notifications, as the book Information
+
+3
+00:00:07.872 --> 00:00:12.400
+Protection shows, and the same policy
+in the plan at the simulation stage.
+
+4
+00:00:12.400 --> 00:00:15.562
+Export and check, and
+the policy's row passes.
+
+5
+00:00:15.562 --> 00:00:17.996
+Now change its stage in
+the plan to enforce,
+
+6
+00:00:17.996 --> 00:00:20.987
+without touching the tenant,
+and run the check again.
+
+7
+00:00:20.987 --> 00:00:23.288
+It fails, with enforcement is off.
+
+8
+00:00:23.288 --> 00:00:26.438
+That's how a ring move shows
+up before the change is made.
+
+9
+00:00:26.438 --> 00:00:31.201
+Back it out: put the plan's stage back to
+simulation and remove the output folder.
+
+10
+00:00:31.201 --> 00:00:32.900
+Nothing changed in the tenant.

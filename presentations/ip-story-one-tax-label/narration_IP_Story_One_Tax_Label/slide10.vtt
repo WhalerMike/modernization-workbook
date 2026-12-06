@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.962
+The answer is C: the export doesn't
+send it, and the inventory reports it.
+
+2
+00:00:04.962 --> 00:00:05.974
+Scene three.
+
+3
+00:00:05.974 --> 00:00:10.400
+For each class, the check asks: does it
+have an owner and a label, does every
+
+4
+00:00:10.400 --> 00:00:15.200
+type that finds it exist in the tenant,
+and how much content do those types find?
+
+5
+00:00:15.200 --> 00:00:18.825
+Our tax class has an owner
+and a label, but it fails.
+
+6
+00:00:18.825 --> 00:00:22.202
+The Federal Tax Account Number
+isn't in the tenant's catalog,
+
+7
+00:00:22.202 --> 00:00:23.925
+so the export never counted it.
+
+8
+00:00:23.925 --> 00:00:25.979
+Its I T I N counts are still there:
+
+9
+00:00:25.979 --> 00:00:29.138
+two hundred fifty-four
+items, most in SharePoint.
+
+10
+00:00:29.138 --> 00:00:31.118
+That's the danger the chapter names:
+
+11
+00:00:31.118 --> 00:00:34.124
+a misspelled or missing type
+silently finds nothing.
+
+12
+00:00:34.124 --> 00:00:37.300
+The case records class
+fails too: it has no owner.

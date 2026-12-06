@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.600
+Step 2 reads the mail flow rule table.
+
+2
+00:00:02.600 --> 00:00:06.213
+Two rules, both at the enforce
+stage and both enabled.
+
+3
+00:00:06.213 --> 00:00:10.788
+The external encryption rule is in enforce
+mode, applying the Encrypt template.
+
+4
+00:00:10.788 --> 00:00:14.296
+The partner Do Not Forward rule
+applies the right template,
+
+5
+00:00:14.296 --> 00:00:17.375
+but it's still in audit mode,
+so it tests and doesn't act.
+
+6
+00:00:17.375 --> 00:00:18.488
+That's the fault.
+
+7
+00:00:18.488 --> 00:00:22.141
+Step 3 runs the chapter's tests,
+which cover the faults and the
+
+8
+00:00:22.141 --> 00:00:26.013
+case where Rights Management wasn't
+read: two passed, none failed.
+
+9
+00:00:26.013 --> 00:00:29.210
+Nothing to clean up; the
+results stay in the run folder.

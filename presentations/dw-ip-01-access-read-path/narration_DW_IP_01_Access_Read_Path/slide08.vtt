@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.213
+Who's involved?
+
+2
+00:00:01.213 --> 00:00:04.622
+The developer owns the kit's
+read path: the declared reads,
+
+3
+00:00:04.622 --> 00:00:07.713
+the settings and the access
+check, with their tests.
+
+4
+00:00:07.713 --> 00:00:10.393
+The security officer keeps
+the role groups file,
+
+5
+00:00:10.393 --> 00:00:13.476
+the permissions file and the
+role register as evidence.
+
+6
+00:00:13.476 --> 00:00:18.044
+And the register itself is filled from
+the insider risk charter, with approved-by
+
+7
+00:00:18.044 --> 00:00:22.612
+and review-by columns that say who approved
+each entry and when it's due for review.
+
+8
+00:00:22.612 --> 00:00:25.252
+One caution: Lab 1 reads
+fictional fixtures,
+
+9
+00:00:25.252 --> 00:00:28.551
+and the kit hasn't been run
+against a production tenant.
+
+10
+00:00:28.551 --> 00:00:31.879
+Treat the result as a review
+aid for the security officer,
+
+11
+00:00:31.879 --> 00:00:34.080
+not as the authority on who holds what.

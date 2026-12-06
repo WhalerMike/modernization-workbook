@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.963
+What goes wrong in deployment?
+
+2
+00:00:01.963 --> 00:00:04.681
+Production started on
+hope: the sixth preflight
+
+3
+00:00:04.681 --> 00:00:07.725
+check holds it until the test
+stage's evidence passes.
+
+4
+00:00:07.725 --> 00:00:10.011
+A certificate secret in a settings file:
+
+5
+00:00:10.011 --> 00:00:14.238
+the file holds the thumbprint only,
+and the certificate stays in the store.
+
+6
+00:00:14.238 --> 00:00:18.180
+An app-only run expected to read
+Rights Management: turn that read off,
+
+7
+00:00:18.180 --> 00:00:21.638
+and run it delegated under
+Privileged Identity Management.
+
+8
+00:00:21.638 --> 00:00:26.319
+And a module upgrade that breaks the
+schedule: the module check catches version
+
+9
+00:00:26.319 --> 00:00:31.010
+three point ten on PowerShell before
+seven point six, before anything connects.

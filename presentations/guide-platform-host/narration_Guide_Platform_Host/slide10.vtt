@@ -1,0 +1,67 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.625
+Steps 5 to 7.
+
+2
+00:00:01.625 --> 00:00:04.513
+Step 5 creates the
+organization, three teams,
+
+3
+00:00:04.513 --> 00:00:07.450
+and a pull mirror of
+the upstream repository.
+
+4
+00:00:07.450 --> 00:00:11.828
+The mirror is a quarantine copy:
+its syncs skip the receive hooks,
+
+5
+00:00:11.828 --> 00:00:15.462
+so canon moves only by a
+reviewed push or pull request.
+
+6
+00:00:15.462 --> 00:00:18.899
+Step 6 protects main: no
+direct push, signed commits,
+
+7
+00:00:18.899 --> 00:00:21.763
+one approval, and the
+code owners' approval.
+
+8
+00:00:21.763 --> 00:00:24.286
+One caution from Gitea's documentation:
+
+9
+00:00:24.286 --> 00:00:27.574
+code owner lines are regular
+expressions, not globs.
+
+10
+00:00:27.574 --> 00:00:30.878
+Webhooks go only to listed
+receivers, each with a secret,
+
+11
+00:00:30.878 --> 00:00:35.187
+and a receiver checks the signature
+before it acts; the kit has that check.
+
+12
+00:00:35.187 --> 00:00:38.705
+Step 7 onboards the host to
+Azure Arc in commercial Azure,
+
+13
+00:00:38.705 --> 00:00:41.250
+with the tags from Devices and Endpoints.
+
+14
+00:00:41.250 --> 00:00:43.510
+That milestone may finish in Phase 1.

@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.487
+What does that leave to you?
+
+2
+00:00:01.487 --> 00:00:05.502
+First, the design as data: the
+plan holds the design table,
+
+3
+00:00:05.502 --> 00:00:07.975
+its labels and its label policies.
+
+4
+00:00:07.975 --> 00:00:09.925
+Second, rights holders.
+
+5
+00:00:09.925 --> 00:00:13.879
+A label's rights are a list of identity
+and rights pairs, so the check
+
+6
+00:00:13.879 --> 00:00:18.337
+compares the identities, and a person
+added beside the holders group fails.
+
+7
+00:00:18.337 --> 00:00:22.113
+The book Information Protection says
+rights go to groups or the domain,
+
+8
+00:00:22.113 --> 00:00:25.313
+never to individuals, and
+Microsoft Learn notes that Rights
+
+9
+00:00:25.313 --> 00:00:29.025
+Management doesn't support security
+groups that aren't email-enabled.
+
+10
+00:00:29.025 --> 00:00:33.126
+Third, the default label settings
+in a policy carry a label's GUID,
+
+11
+00:00:33.126 --> 00:00:37.540
+not its name, so the check resolves
+names to GUIDs from the same export.

@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.187
+Gate 3 publishes the labels.
+
+2
+00:00:02.187 --> 00:00:05.874
+Label policies reach a pilot ring
+first, then each ring in turn,
+
+3
+00:00:05.874 --> 00:00:08.438
+in the order of the
+book's publishing table.
+
+4
+00:00:08.438 --> 00:00:13.439
+Each default, for documents, email, meetings,
+and groups and sites, has its reason,
+
+5
+00:00:13.439 --> 00:00:18.901
+and labeling is mandatory for everyone in
+scope except one approved exclusion group.
+
+6
+00:00:18.901 --> 00:00:22.909
+The validate step exports the
+label policies and their settings,
+
+7
+00:00:22.909 --> 00:00:26.324
+and passes when each one's
+labels, scope, exclusion group,
+
+8
+00:00:26.324 --> 00:00:29.888
+default and mandatory settings
+match the design, in order.
+
+9
+00:00:29.888 --> 00:00:32.494
+Then the labeled sample:
+apply the default,
+
+10
+00:00:32.494 --> 00:00:35.249
+upgrade, and downgrade
+with a justification.
+
+11
+00:00:35.249 --> 00:00:37.975
+The audit log should show
+an event for each step.
+
+12
+00:00:37.975 --> 00:00:40.558
+In G C C, the SharePoint
+library default and
+
+13
+00:00:40.558 --> 00:00:43.370
+the editing default are
+still in development.

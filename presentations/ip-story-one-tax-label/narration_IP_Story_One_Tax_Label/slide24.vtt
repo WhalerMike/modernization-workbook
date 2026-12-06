@@ -1,0 +1,52 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:00.987
+Try it.
+
+2
+00:00:00.987 --> 00:00:03.600
+Search the fixture tenant's
+audit log for the test,
+
+3
+00:00:03.600 --> 00:00:05.613
+as if it started at nine in the morning.
+
+4
+00:00:05.613 --> 00:00:09.734
+The search names one test user and
+a start time, and writes one file:
+
+5
+00:00:09.734 --> 00:00:13.931
+the operations expected, when the
+test started, when the search ran,
+
+6
+00:00:13.931 --> 00:00:17.137
+and what it found, so the
+evidence record can hash it.
+
+7
+00:00:17.137 --> 00:00:19.562
+Then read the timing, event by event.
+
+8
+00:00:19.562 --> 00:00:23.450
+Searching needs only the View-Only
+Audit Logs or Audit Logs role.
+
+9
+00:00:23.450 --> 00:00:27.799
+Audit Standard and Premium, with
+one-year and ten-year retention,
+
+10
+00:00:27.799 --> 00:00:29.850
+are listed as available in G C C.
+
+11
+00:00:29.850 --> 00:00:34.512
+The kit searches only the test user's
+events; it reads no one else's activity.

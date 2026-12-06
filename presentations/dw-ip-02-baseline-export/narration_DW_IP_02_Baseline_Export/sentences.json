@@ -1,0 +1,529 @@
+{
+ "1": [
+  [
+   0.1,
+   5.9,
+   "Welcome to Building Information Protection, a developer workbook in the Federal Modernization Workbook."
+  ],
+  [
+   5.95,
+   2.925,
+   "This is Chapter 2: the baseline export."
+  ],
+  [
+   8.875,
+   2.825,
+   "Every later check reads a file, not the tenant."
+  ],
+  [
+   11.7,
+   7.05,
+   "The export is the one place the kit touches Purview, so it reads only, reads the right tenant, and says what it read."
+  ],
+  [
+   18.75,
+   14.113,
+   "We'll start from the configuration baseline commands in the book Information Protection and Microsoft Learn's pages, read how the kit turns them into one export with a tenant check and a manifest, then walk two labs, the facts, the evidence and the dangers."
+  ],
+  [
+   32.862,
+   5.7,
+   "The chapter has been reviewed and approved, and the code is illustrative, tested against fixtures."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   1.238,
+   "Why one export?"
+  ],
+  [
+   1.288,
+   3.175,
+   "Because every later check reads a file, not the tenant."
+  ],
+  [
+   4.463,
+   8.825,
+   "That makes the export the one place the kit touches Purview, so it has three jobs: it reads only, it reads the right tenant, and it says what it read."
+  ],
+  [
+   13.287,
+   10.475,
+   "By the end of this chapter you can say which files a snapshot holds, which shell each came from, which optional reads were skipped and why, and that the snapshot came from the tenant the settings name."
+  ],
+  [
+   23.762,
+   3.913,
+   "It's for the developer who owns the export and the operator who schedules it."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   3.513,
+   "Start from what the book Information Protection already gives you."
+  ],
+  [
+   3.562,
+   5.188,
+   "Its configuration baseline is three blocks of commands that write nine jay-son files."
+  ],
+  [
+   8.75,
+   10.35,
+   "The first connects to Security and Compliance PowerShell and exports labels, label policies, auto-labeling policies and rules, and D L P policies and rules."
+  ],
+  [
+   19.1,
+   5.963,
+   "The second connects to Exchange Online PowerShell for the I R M configuration and audit status."
+  ],
+  [
+   25.062,
+   4.8,
+   "The third connects to the A I P Service module for the Rights Management configuration."
+  ],
+  [
+   29.863,
+   2.587,
+   "Microsoft Learn explains two choices."
+  ],
+  [
+   32.45,
+   7.688,
+   "Audit status is read in Exchange Online, because in Security and Compliance PowerShell the ingestion setting always reads false."
+  ],
+  [
+   40.138,
+   6.975,
+   "And Learn says you must use PowerShell to see the full protection configuration, which is the only way to see the super user state."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   1.975,
+   "What do the three blocks leave to you?"
+  ],
+  [
+   2.025,
+   5.125,
+   "First, which tenant answered: the blocks connect and read, and nothing checks the tenant."
+  ],
+  [
+   7.15,
+   3.413,
+   "Second, the reads the checks need beyond the nine files."
+  ],
+  [
+   10.562,
+   15.463,
+   "There are seven more: the sensitive information type catalog, the policy configuration for co-authoring, audit retention policies, role group members, mail flow rules, the message encryption configuration and, optionally, content explorer counts."
+  ],
+  [
+   26.025,
+   2.125,
+   "Third, one shell at a time."
+  ],
+  [
+   28.15,
+   5.312,
+   "The book's blocks disconnect between shells, and the export does the same, in the same order."
+  ],
+  [
+   33.462,
+   7.237,
+   "And fourth, a record of the export: which reads ran, how many items each returned, and which optional reads were off."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   5.112,
+   "The export calls cmdlets through a runner, so the same code reads a tenant or a fixture."
+  ],
+  [
+   5.162,
+   10.238,
+   "The live runner connects to each shell, delegated with the settings' admin account, or app-only with a certificate for the two Exchange module shells, as Learn's app-only page describes."
+  ],
+  [
+   15.4,
+   8.6,
+   "After each Exchange module connection it reads the connection information, and if the tenant I D isn't the settings' tenant, it stops: nothing was read."
+  ],
+  [
+   24.0,
+   7.812,
+   "The Rights Management read runs delegated only, because Learn's Connect A I P Service page doesn't settle certificate sign-in clearly."
+  ],
+  [
+   31.812,
+   8.412,
+   "The fixture runner reads a file per cmdlet instead, and logs each connect, read and disconnect, so a test can show the shells run one at a time."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   11.488,
+   "The export itself runs every read in the calls file for one shell, disconnects, and moves to the next: Security and Compliance, then Exchange Online, then the A I P Service module."
+  ],
+  [
+   11.537,
+   1.425,
+   "Two reads expand."
+  ],
+  [
+   12.963,
+   3.925,
+   "Role group members run once for each role group the role register names."
+  ],
+  [
+   16.887,
+   11.213,
+   "And content explorer counts run once for each sensitive information type the class register names that's in the catalog the export has just read, in each workload: Exchange, OneDrive and SharePoint."
+  ],
+  [
+   28.1,
+   3.038,
+   "The kit keeps the total count Learn's page describes."
+  ],
+  [
+   31.137,
+   3.725,
+   "A type the tenant doesn't have isn't sent; Chapter 3 reports it."
+  ],
+  [
+   34.862,
+   9.863,
+   "The snapshot folder gets one jay-son file per read, and a manifest with the tenant, cloud, mode, each read's status and count, and every file's hash."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   2.85,
+   "The chapter's tests pin the export's behavior."
+  ],
+  [
+   2.9,
+   2.925,
+   "It connects one shell at a time and disconnects each."
+  ],
+  [
+   5.825,
+   3.4,
+   "It writes every declared file, and the tenant in the manifest."
+  ],
+  [
+   9.225,
+   3.462,
+   "It reads the same items as the committed November snapshot."
+  ],
+  [
+   12.688,
+   2.337,
+   "It counts only types the tenant has."
+  ],
+  [
+   15.025,
+   3.938,
+   "And it skips an optional read the settings turn off, and says so."
+  ],
+  [
+   18.962,
+   1.075,
+   "One caution."
+  ],
+  [
+   20.038,
+   9.613,
+   "Lab 1 reads a fictional fixture tenant, and the fixtures' property names follow the cmdlets' parameter names on Learn, because Learn doesn't list the cmdlets' output properties."
+  ],
+  [
+   29.65,
+   3.263,
+   "Lab 2 is where a real export shows the real names."
+  ],
+  [
+   32.913,
+   2.737,
+   "The kit hasn't been run against a production tenant."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   1.113,
+   "Who's involved?"
+  ],
+  [
+   1.163,
+   8.775,
+   "The developer owns the export, the runners and their tests; when a real property name differs from the fixtures', that's a change to the kit, made with a test."
+  ],
+  [
+   9.938,
+   8.412,
+   "The operator schedules the export, signs in with the read roles through Privileged Identity Management, and keeps the modules at the versions Learn requires."
+  ],
+  [
+   18.35,
+   8.113,
+   "The security officer reviews the list of reads with the operator, and keeps the dated snapshot and its manifest, committed with the change ticket."
+  ],
+  [
+   26.462,
+   8.475,
+   "And everyone treats the snapshot with care: it names groups, label rights and super users, so it's kept with the system security plan's access."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   5.875,
+   "Lab 1 needs PowerShell 7 with Pester, in the kit's folder, with a results folder for this run."
+  ],
+  [
+   5.925,
+   5.0,
+   "Step 1 lists every read, its shell, its file and its role, without connecting."
+  ],
+  [
+   10.925,
+   9.35,
+   "Sixteen reads, in the order the export runs them: eleven in Security and Compliance, four in Exchange Online, and one in the A I P Service module."
+  ],
+  [
+   20.275,
+   3.675,
+   "The file column is the book's nine file names plus seven more."
+  ],
+  [
+   23.95,
+   4.05,
+   "The roles are where least privilege starts; the agency confirms them."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   4.763,
+   "Step 2 exports the fixture tenant through the same code path a lyve run uses."
+  ],
+  [
+   4.812,
+   6.188,
+   "One line per read: Security and Compliance first, then Exchange Online, then Rights Management."
+  ],
+  [
+   11.0,
+   7.763,
+   "Nine labels, four D L P policies, and nine content counts, which are three types the tenant has, in three workloads."
+  ],
+  [
+   18.762,
+   7.8,
+   "The last line says sixteen files were exported, in fixture mode, from the Contoso tenant, and names the run's snapshot folder."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   6.412,
+   "Step 3 reads the manifest's record of the reads: the shell, the cmdlet, the status and the count."
+  ],
+  [
+   6.463,
+   1.538,
+   "Every read says read."
+  ],
+  [
+   8.0,
+   9.162,
+   "If the Rights Management read were turned off in the settings, its line would say skipped, and the file wouldn't be there, so the record says what didn't run as well as what did."
+  ],
+  [
+   17.163,
+   3.675,
+   "Step 4 runs the chapter's tests: eight pass, none fail."
+  ],
+  [
+   20.837,
+   3.812,
+   "The run's results stay in its own folder; there's nothing to clean up."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   13.863,
+   "Lab 2 uses a test tenant, never production, with PowerShell 7.6 or later, Exchange Online Management 3.10 or later, and A I P Service 3.1 or later, the versions Learn requires."
+  ],
+  [
+   13.912,
+   4.362,
+   "Sign in with an account that holds the read roles through Privileged Identity Management."
+  ],
+  [
+   18.275,
+   2.65,
+   "Step 1 installs the modules if they aren't there."
+  ],
+  [
+   20.925,
+   4.625,
+   "Step 2 exports the test tenant; you sign in three times, once per shell."
+  ],
+  [
+   25.55,
+   5.925,
+   "If it stops saying it connected to another tenant, the account signed in to the wrong tenant, and nothing was read."
+  ],
+  [
+   31.475,
+   3.888,
+   "Step 3 compares the real property names on a label with the fixtures'."
+  ],
+  [
+   35.362,
+   3.438,
+   "A name that differs is a change to the kit, made with a test."
+  ],
+  [
+   38.8,
+   5.612,
+   "Step 4 backs it out: keep the snapshot with the system security plan's access, or delete it."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   3.875,
+   "These are the facts the code depends on, all from Microsoft Learn."
+  ],
+  [
+   3.925,
+   6.388,
+   "Get Label runs only in Security and Compliance PowerShell, and a switch expands label actions into properties."
+  ],
+  [
+   10.312,
+   6.325,
+   "Export Content Explorer Data returns a total count and paging fields, one type or label per call."
+  ],
+  [
+   16.637,
+   10.787,
+   "Exchange Online Management 3.10 and later need PowerShell 7.6, and A I P Service needs 3.1 for PowerShell 7.4 and later."
+  ],
+  [
+   27.425,
+   8.562,
+   "App-only sign-in takes a certificate thumbprint, an app I D and the primary on-microsoft domain, and the thumbprint works only on Windows."
+  ],
+  [
+   35.987,
+   9.4,
+   "And Connect A I P Service's syntax lists no certificate parameter set, while one of its examples uses a certificate, so the kit keeps that read delegated."
+  ]
+ ],
+ "14": [
+  [
+   0.1,
+   3.65,
+   "Here's what the export proves, against nist's control catalog."
+  ],
+  [
+   3.7,
+   7.925,
+   "The dated snapshot folder and its manifest, committed with the change ticket, support configuration change control and continuous monitoring."
+  ],
+  [
+   11.625,
+   3.788,
+   "The chapter pairs them with one of fed-ramp's Key Security Indicators."
+  ],
+  [
+   15.412,
+   11.713,
+   "It also explains an indicator it leaves out: the requirements mapping in Governance, Drift and Evidence ties that one to the baseline configuration controls, not to these two, so this row doesn't name it."
+  ],
+  [
+   27.125,
+   5.85,
+   "The export supports these controls; the agency's assessor decides whether a control is satisfied."
+  ]
+ ],
+ "15": [
+  [
+   0.1,
+   1.25,
+   "What can go wrong?"
+  ],
+  [
+   1.3,
+   4.013,
+   "Two Exchange module shells open at once, with cmdlets of the same name."
+  ],
+  [
+   5.312,
+   3.925,
+   "The guard is one shell at a time, disconnected before the next."
+  ],
+  [
+   9.238,
+   5.537,
+   "An export from the wrong tenant: the connection's tenant is checked against the settings before any read."
+  ],
+  [
+   14.775,
+   7.95,
+   "A snapshot left in a public place: it names groups, rights and super users, so it's kept with the system security plan's access."
+  ],
+  [
+   22.725,
+   8.588,
+   "And a property name that differs from the fixtures: Lab 2's comparison finds it, and the fix is a kit change with a test, never a silent default."
+  ]
+ ],
+ "16": [
+  [
+   0.1,
+   1.575,
+   "Here's what done looks like."
+  ],
+  [
+   1.625,
+   4.225,
+   "The modules at the versions Learn requires, on the operator's workstation."
+  ],
+  [
+   5.85,
+   2.95,
+   "The list of reads reviewed with the security officer."
+  ],
+  [
+   8.8,
+   2.8,
+   "A test-tenant export with the tenant check passing."
+  ],
+  [
+   11.6,
+   2.913,
+   "And the real property names compared with the fixtures'."
+  ],
+  [
+   14.512,
+   8.775,
+   "Next, Chapter 3 is the data inventory: it checks the class register against the tenant's type catalog, and summarizes the counts this export took."
+  ],
+  [
+   23.288,
+   1.262,
+   "Thanks for watching."
+  ]
+ ]
+}

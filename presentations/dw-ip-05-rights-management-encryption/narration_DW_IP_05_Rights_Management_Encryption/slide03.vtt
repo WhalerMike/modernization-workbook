@@ -1,0 +1,60 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.625
+Here's the starting point.
+
+2
+00:00:01.625 --> 00:00:06.257
+For Rights Management, the guide reads
+the service, the super user feature
+
+3
+00:00:06.257 --> 00:00:10.862
+and the super user list, and passes on
+enabled, disabled, and nobody listed.
+
+4
+00:00:10.862 --> 00:00:15.561
+For message encryption, it reads the I
+R M configuration, runs the I R M test,
+
+5
+00:00:15.561 --> 00:00:19.946
+and lists the mail flow rules:
+licensing on, an overall result of pass,
+
+6
+00:00:19.946 --> 00:00:23.000
+and each scenario's rule
+enabled and enforcing.
+
+7
+00:00:23.000 --> 00:00:26.962
+For co-authoring, it reads one
+policy setting, which must be true.
+
+8
+00:00:26.962 --> 00:00:30.816
+Microsoft Learn adds a detail that
+shapes the recovery procedure:
+
+9
+00:00:30.816 --> 00:00:34.110
+turning the super user feature
+off doesn't remove anyone
+
+10
+00:00:34.110 --> 00:00:37.474
+from the super user list, so
+the procedure removes them too.
+
+11
+00:00:37.474 --> 00:00:40.309
+And Learn's G C C pages
+list message encryption,
+
+12
+00:00:40.309 --> 00:00:44.210
+advanced message encryption and
+mail flow rules as available.

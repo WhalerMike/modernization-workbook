@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.888
+Here's where the design starts.
+
+2
+00:00:01.888 --> 00:00:05.837
+The guide runs the baseline export
+monthly, under a read-only role.
+
+3
+00:00:05.837 --> 00:00:10.212
+The Information Protection book adds that
+an unattended schedule uses app-only
+
+4
+00:00:10.212 --> 00:00:13.477
+authentication with a certificate,
+as Microsoft documents,
+
+5
+00:00:13.477 --> 00:00:16.088
+registered as a workload
+identity with an owner.
+
+6
+00:00:16.088 --> 00:00:19.904
+Microsoft Learn's app-only page
+gives the two connection commands,
+
+7
+00:00:19.904 --> 00:00:23.373
+the primary on-microsoft dot
+com domain as the organization,
+
+8
+00:00:23.373 --> 00:00:26.149
+and the certificate
+thumbprint, on Windows only.
+
+9
+00:00:26.149 --> 00:00:29.398
+But Learn's page for the Rights
+Management connection doesn't
+
+10
+00:00:29.398 --> 00:00:32.900
+give certificate sign-in clearly,
+so that one read stays delegated.
+
+11
+00:00:32.900 --> 00:00:35.116
+A scheduled app-only run turns it off,
+
+12
+00:00:35.116 --> 00:00:39.480
+and the operator runs it by hand,
+under Privileged Identity Management.

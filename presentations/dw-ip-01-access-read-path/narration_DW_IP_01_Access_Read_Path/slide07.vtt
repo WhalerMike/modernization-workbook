@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.200
+The access check, Invoke I P
+Access, writes three files.
+
+2
+00:00:04.200 --> 00:00:08.945
+The results file has a settings row, a row
+that checks the snapshot's manifest names
+
+3
+00:00:08.945 --> 00:00:13.388
+the settings' tenant and cloud, and one
+role row per role group in the register.
+
+4
+00:00:13.388 --> 00:00:16.645
+The role groups file holds each
+finding, member by member:
+
+5
+00:00:16.645 --> 00:00:19.903
+someone who holds the role but
+isn't in the register fails;
+
+6
+00:00:19.903 --> 00:00:24.062
+someone in the register who doesn't
+hold it fails; an overdue review warns.
+
+7
+00:00:24.062 --> 00:00:28.575
+The permissions file is the declared
+reads, for the security officer's record.
+
+8
+00:00:28.575 --> 00:00:32.517
+Learn's Get Role Group Member
+page lists no output properties,
+
+9
+00:00:32.517 --> 00:00:36.150
+so the kit matches a member by
+sign-in name, address or name.
+
+10
+00:00:36.150 --> 00:00:38.350
+The chapter's tests pin all of this.

@@ -1,0 +1,1197 @@
+{
+ "1": [
+  [
+   0.1,
+   3.237,
+   "Welcome to the story deck for Building Information Protection."
+  ],
+  [
+   3.288,
+   12.238,
+   "Instead of nine chapters one at a time, we'll follow one fictional label through all of them: the C U I specified tax label, in the contoso dot example tenant, from the class register to the November monthly evidence run."
+  ],
+  [
+   15.525,
+   6.213,
+   "Every value comes from the kit's own test fixtures, and every output on a slide is what the kit really printed."
+  ],
+  [
+   21.738,
+   6.812,
+   "Tying those fixture items into one case is this deck's own framing, a design aid, not something the chapters claim."
+  ],
+  [
+   28.55,
+   2.625,
+   "The workbook has been reviewed and approved."
+  ],
+  [
+   31.175,
+   5.838,
+   "The code is illustrative: tested against fictional fixtures, and not run against a production tenant."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   1.475,
+   "Why follow one label?"
+  ],
+  [
+   1.525,
+   9.762,
+   "Chapter four puts it this way: a label is a promise about who can open the content, and when the rights quietly grow by one person, the label still says the same thing on the screen."
+  ],
+  [
+   11.287,
+   1.962,
+   "The kit never writes to Purview."
+  ],
+  [
+   13.25,
+   4.112,
+   "It reads, compares with the agency's plan, and keeps evidence."
+  ],
+  [
+   17.363,
+   1.1,
+   "Here's the route."
+  ],
+  [
+   18.462,
+   3.575,
+   "Scenes one and two prove who reads and which tenant answered."
+  ],
+  [
+   22.038,
+   2.413,
+   "Scene three checks the tax class itself."
+  ],
+  [
+   24.45,
+   3.65,
+   "Scenes four and five find who can really open the files."
+  ],
+  [
+   28.1,
+   4.763,
+   "Scenes six and seven hold policies to their stage and test the audit log."
+  ],
+  [
+   32.862,
+   5.275,
+   "Scene eight compares two months, and scene nine deploys the kit, test before production."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   1.262,
+   "Here's the case."
+  ],
+  [
+   1.312,
+   12.825,
+   "In the kit's class register, the class C U I S P TAX is owned by the C U I program manager, labeled C U I S P TAX, and found by two types: the I T I N, and a Federal Tax Account Number."
+  ],
+  [
+   14.137,
+   8.3,
+   "The protection plan encrypts the label, marks it with a header, and gives rights to one group, the F T I holders, through its own label policy."
+  ],
+  [
+   22.438,
+   6.662,
+   "The plan also names an endpoint D L P policy and a Copilot exclusion policy for the specified class."
+  ],
+  [
+   29.1,
+   6.1,
+   "Two exports frame the month: October twenty-fourth, the last approved one, and November twenty-fourth."
+  ],
+  [
+   35.2,
+   3.175,
+   "One caution: the fixtures are separate test data."
+  ],
+  [
+   38.375,
+   2.925,
+   "Following one label through them is this deck's framing."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   1.012,
+   "Scene one."
+  ],
+  [
+   1.062,
+   3.913,
+   "Before anyone says anything about the tax label, prove who's reading."
+  ],
+  [
+   4.975,
+   5.588,
+   "The settings name the cloud, G C C or commercial, with no default, and the tenant."
+  ],
+  [
+   10.562,
+   4.763,
+   "The access check passes both: the November snapshot came from the settings' tenant."
+  ],
+  [
+   15.325,
+   2.962,
+   "Then it holds the Purview role groups to the register."
+  ],
+  [
+   18.288,
+   10.7,
+   "Microsoft Learn says security groups in Purview role groups are supported only in commercial organizations, so in G C C the program assigns individual users and keeps a register."
+  ],
+  [
+   28.988,
+   7.125,
+   "Here, someone holds Insider Risk Management Investigators who isn't in the register, and one investigator's review is overdue."
+  ],
+  [
+   36.112,
+   3.962,
+   "Each is a change to the group or the register, under a change record."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   0.887,
+   "Try it."
+  ],
+  [
+   0.938,
+   6.987,
+   "From the kit's folder, read the role findings member by member: the overdue review, and the person the register doesn't name."
+  ],
+  [
+   7.925,
+   1.587,
+   "Then read the read path."
+  ],
+  [
+   9.512,
+   13.625,
+   "Every file a snapshot holds comes from one declared cmdlet, in one shell, with a role that can run it: sixteen reads, eleven in Security and Compliance PowerShell, four in Exchange Online, one in the A I P Service module."
+  ],
+  [
+   23.137,
+   2.062,
+   "Two of them matter most for our label."
+  ],
+  [
+   25.2,
+   1.75,
+   "Get Label reads its rights."
+  ],
+  [
+   26.95,
+   6.35,
+   "And the last line, Get A I P Service Configuration, is the only place the super user state shows."
+  ],
+  [
+   33.3,
+   4.862,
+   "Microsoft Learn says you must use PowerShell to see the full protection configuration."
+  ],
+  [
+   38.163,
+   2.188,
+   "Remember that line for scene five."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   0.975,
+   "Check one."
+  ],
+  [
+   1.025,
+   4.025,
+   "An export connects, reads, and returns clean-looking files."
+  ],
+  [
+   5.05,
+   2.85,
+   "What must the kit confirm before it reads anything?"
+  ],
+  [
+   7.9,
+   2.95,
+   "A: that the role groups match the register."
+  ],
+  [
+   10.85,
+   4.075,
+   "B: that the connected session's tenant I D is the one the settings name."
+  ],
+  [
+   14.925,
+   3.188,
+   "Or C: that the label count matches last month's."
+  ],
+  [
+   18.113,
+   2.462,
+   "Hold your answer; scene two answers it."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   1.425,
+   "The answer is B."
+  ],
+  [
+   1.475,
+   9.9,
+   "After each Exchange module connection, the export asks Get Connection Information for the session's tenant I D, and if it isn't the settings' tenant, it stops: nothing was read."
+  ],
+  [
+   11.375,
+   1.05,
+   "Scene two."
+  ],
+  [
+   12.425,
+   2.95,
+   "The export is the one place the kit touches Purview."
+  ],
+  [
+   15.375,
+   7.812,
+   "It runs every Security and Compliance read, disconnects, then Exchange Online, then Rights Management, one shell at a time."
+  ],
+  [
+   23.188,
+   2.65,
+   "Nine labels, our tax label among them."
+  ],
+  [
+   25.837,
+   7.888,
+   "Audit status is read in Exchange Online, because Microsoft Learn says Security and Compliance PowerShell always reports it off."
+  ],
+  [
+   33.725,
+   3.612,
+   "Content counts are taken only for types the tenant's catalog has."
+  ],
+  [
+   37.337,
+   5.987,
+   "The manifest records each read, its count, and every file's S H A two fifty-six."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   0.887,
+   "Try it."
+  ],
+  [
+   0.938,
+   3.788,
+   "List every read, its shell and its role, without connecting."
+  ],
+  [
+   4.725,
+   4.487,
+   "That list is where least privilege starts, and the agency confirms the roles."
+  ],
+  [
+   9.213,
+   3.325,
+   "Then read the manifest's record: every read says read."
+  ],
+  [
+   12.537,
+   5.812,
+   "If the settings turned the Rights Management read off, its line would say skipped, and the file wouldn't be there."
+  ],
+  [
+   18.35,
+   4.213,
+   "One thing to keep in mind: that Rights Management read runs delegated only."
+  ],
+  [
+   22.562,
+   8.825,
+   "Microsoft Learn gives app-only sign-in for the two Exchange module shells, but its Connect A I P Service page doesn't settle certificate sign-in clearly."
+  ],
+  [
+   31.387,
+   10.725,
+   "Versions matter too: Exchange Online Management three ten needs PowerShell seven point six, and A I P Service three point one for PowerShell seven point four and later."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   1.012,
+   "Check two."
+  ],
+  [
+   1.062,
+   5.237,
+   "The tax class names a Federal Tax Account Number type, and the tenant's catalog doesn't have it."
+  ],
+  [
+   6.3,
+   1.462,
+   "What does the export do?"
+  ],
+  [
+   7.763,
+   2.25,
+   "A: stop the whole export."
+  ],
+  [
+   10.012,
+   2.163,
+   "B: count it as zero items."
+  ],
+  [
+   12.175,
+   3.975,
+   "Or C: not send it, and let the inventory check report it."
+  ],
+  [
+   16.15,
+   1.825,
+   "Scene three shows the answer."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   4.862,
+   "The answer is C: the export doesn't send it, and the inventory reports it."
+  ],
+  [
+   4.912,
+   1.062,
+   "Scene three."
+  ],
+  [
+   5.975,
+   9.225,
+   "For each class, the check asks: does it have an owner and a label, does every type that finds it exist in the tenant, and how much content do those types find?"
+  ],
+  [
+   15.2,
+   3.625,
+   "Our tax class has an owner and a label, but it fails."
+  ],
+  [
+   18.825,
+   5.1,
+   "The Federal Tax Account Number isn't in the tenant's catalog, so the export never counted it."
+  ],
+  [
+   23.925,
+   5.213,
+   "Its I T I N counts are still there: two hundred fifty-four items, most in SharePoint."
+  ],
+  [
+   29.137,
+   4.987,
+   "That's the danger the chapter names: a misspelled or missing type silently finds nothing."
+  ],
+  [
+   34.125,
+   3.15,
+   "The case records class fails too: it has no owner."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   0.887,
+   "Try it."
+  ],
+  [
+   0.938,
+   3.3,
+   "Read where the content is, class by type by workload."
+  ],
+  [
+   4.237,
+   6.388,
+   "For the tax class: thirty-seven items in Exchange, twelve in OneDrive, two hundred five in SharePoint."
+  ],
+  [
+   10.625,
+   8.838,
+   "Microsoft Learn lists content explorer as available in G C C, with Teams data still in development, so the counts cover those three workloads."
+  ],
+  [
+   19.462,
+   6.412,
+   "And reading counts needs only the Content Explorer List viewer role; Content viewer would show the items themselves."
+  ],
+  [
+   25.875,
+   5.062,
+   "So the reader sees where the tax content is, without seeing a single taxpayer's record."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   1.05,
+   "Check three."
+  ],
+  [
+   1.1,
+   4.338,
+   "Content explorer counts two hundred fifty-four items of the tax class."
+  ],
+  [
+   5.438,
+   1.225,
+   "What is that number?"
+  ],
+  [
+   6.662,
+   3.05,
+   "A: an exact census of the tax content."
+  ],
+  [
+   9.713,
+   4.825,
+   "B: a dated snapshot of what the service had classified, read as where to start."
+  ],
+  [
+   14.537,
+   3.837,
+   "Or C: the number of files already carrying the tax label."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   3.737,
+   "The answer is B: a dated snapshot, where to start."
+  ],
+  [
+   3.788,
+   3.325,
+   "Before the checks go deeper, who answers for the tax label?"
+  ],
+  [
+   7.112,
+   3.925,
+   "In the fixtures, the C U I program manager owns the class."
+  ],
+  [
+   11.037,
+   7.888,
+   "The platform owner keeps the plan, runs recovery, moves policies between stages, and gets ordinary drift within a business day."
+  ],
+  [
+   18.925,
+   4.2,
+   "The policy owner approves before an auto-labeling policy may enforce."
+  ],
+  [
+   23.125,
+   5.5,
+   "The operator holds the read roles through P I M, runs the synthetic tests and owns the schedule."
+  ],
+  [
+   28.625,
+   2.2,
+   "The I S S O keeps the evidence."
+  ],
+  [
+   30.825,
+   6.162,
+   "And drift that weakens C U I protection goes to the authorizing official as a possible significant change."
+  ],
+  [
+   36.987,
+   3.638,
+   "And the assessor, not the kit, decides on the controls."
+  ]
+ ],
+ "14": [
+  [
+   0.1,
+   1.2,
+   "Scene four."
+  ],
+  [
+   1.25,
+   3.8,
+   "The label check compares the tenant with the plan, label by label."
+  ],
+  [
+   5.05,
+   7.862,
+   "Our tax label fails, row L B L five: its rights now go to the F T I holders group and to one person, j dot doe."
+  ],
+  [
+   12.912,
+   8.925,
+   "Microsoft Learn's rights format is identity colon rights, for users, mail-enabled groups or domains, so a person can be added beside the group."
+  ],
+  [
+   21.837,
+   6.925,
+   "The program's rule, from the book Information Protection, is that rights go to groups or the domain, never individuals."
+  ],
+  [
+   28.762,
+   2.25,
+   "Our label's own policy passes."
+  ],
+  [
+   31.012,
+   6.312,
+   "Nearby, the specified site label lets guests in, and the production policy no longer publishes it."
+  ],
+  [
+   37.325,
+   5.25,
+   "And one legacy label isn't in the plan: unpublish it or add it, never delete it."
+  ]
+ ],
+ "15": [
+  [
+   0.1,
+   0.887,
+   "Try it."
+  ],
+  [
+   0.938,
+   4.95,
+   "Read the label table: priority, encryption, header and who gets rights."
+  ],
+  [
+   5.888,
+   7.65,
+   "Only two labels encrypt, C U I Basic for the tenant's domain, and our tax label, with two identities where the plan has one."
+  ],
+  [
+   13.537,
+   3.087,
+   "Then look at a policy's settings as the export holds them."
+  ],
+  [
+   16.625,
+   9.6,
+   "The defaults carry label G U I Ds, not names, set with Set Label Policy's advanced settings, so the check resolves each G U I D from the same export."
+  ],
+  [
+   26.225,
+   3.875,
+   "One limit, in the chapter's own words: the check reads the design."
+  ],
+  [
+   30.1,
+   3.9,
+   "It doesn't open a file as a holder and get refused as a non-holder."
+  ],
+  [
+   34.0,
+   1.55,
+   "Those are manual tests."
+  ]
+ ],
+ "16": [
+  [
+   0.1,
+   1.05,
+   "Check four."
+  ],
+  [
+   1.1,
+   2.625,
+   "The tax label still reads the same on the screen."
+  ],
+  [
+   3.725,
+   4.088,
+   "In the November export, who holds rights to open a file it protects?"
+  ],
+  [
+   7.812,
+   4.112,
+   "A: only the F T I holders group, as the plan says."
+  ],
+  [
+   11.925,
+   3.513,
+   "B: the group, and j dot doe as an individual."
+  ],
+  [
+   15.438,
+   3.725,
+   "Or C: no one, until the label is republished."
+  ]
+ ],
+ "17": [
+  [
+   0.1,
+   1.425,
+   "The answer is B."
+  ],
+  [
+   1.475,
+   3.112,
+   "And scene five finds one more person who can open it."
+  ],
+  [
+   4.588,
+   5.025,
+   "The protection check reads the Rights Management configuration, the read we flagged in scene one."
+  ],
+  [
+   9.613,
+   9.1,
+   "The super user feature is on, with a standing super user, recovery dot operator: a standing ability to decrypt everything, tax files included."
+  ],
+  [
+   18.712,
+   5.975,
+   "The recovery procedure ends by turning the feature off; this check is there for the day someone forgets that step."
+  ],
+  [
+   24.688,
+   7.287,
+   "Microsoft Learn adds a catch: disabling the feature doesn't remove users from the list, so the procedure removes them too."
+  ],
+  [
+   31.975,
+   7.25,
+   "Two more faults: social I D sign-in is on for encrypted mail, and the partner Do Not Forward rule is still only auditing."
+  ]
+ ],
+ "18": [
+  [
+   0.1,
+   0.887,
+   "Try it."
+  ],
+  [
+   0.938,
+   1.875,
+   "Read the mail flow rule table."
+  ],
+  [
+   2.812,
+   2.237,
+   "Each rule has a stage in the plan."
+  ],
+  [
+   5.05,
+   8.312,
+   "Microsoft Learn says Audit and Audit And Notify test a rule, and Enforce acts, so a rule staged to enforce that's still in Audit fails."
+  ],
+  [
+   13.363,
+   2.475,
+   "The partner Do Not Forward rule is the one."
+  ],
+  [
+   15.838,
+   7.388,
+   "Message encryption and mail flow rules are listed as available in G C C, and co-authoring on encrypted files passes."
+  ],
+  [
+   23.225,
+   6.463,
+   "But one thing isn't settled: Learn's G C C page doesn't yet specify the super user feature's availability."
+  ],
+  [
+   29.688,
+   4.05,
+   "Confirm it in the test tenant before the recovery procedure depends on it."
+  ],
+  [
+   33.737,
+   4.95,
+   "And Test I R M Configuration stays manual: it sends a test, it isn't a read."
+  ]
+ ],
+ "19": [
+  [
+   0.1,
+   1.113,
+   "Check five."
+  ],
+  [
+   1.163,
+   4.0,
+   "After a recovery, the operator disables the super user feature."
+  ],
+  [
+   5.162,
+   1.575,
+   "Is the procedure finished?"
+  ],
+  [
+   6.737,
+   3.75,
+   "A: yes, disabled means no one can use it."
+  ],
+  [
+   10.488,
+   5.537,
+   "B: not yet, because disabling doesn't remove users from the list, so they're removed too."
+  ],
+  [
+   16.025,
+   3.2,
+   "Or C: only once the label is re-encrypted."
+  ],
+  [
+   19.225,
+   2.9,
+   "Hold that; scene six opens with the answer."
+  ]
+ ],
+ "20": [
+  [
+   0.1,
+   4.312,
+   "The answer was B: disable the feature, and remove the users."
+  ],
+  [
+   4.362,
+   1.275,
+   "Scene six."
+  ],
+  [
+   5.638,
+   4.438,
+   "Simulation is the pilot, and enforcement is a decision someone recorded."
+  ],
+  [
+   10.075,
+   6.4,
+   "The check maps each stage to the modes Microsoft Learn gives, and holds each policy to the stage the plan gave it."
+  ],
+  [
+   16.475,
+   8.787,
+   "The two policies whose names carry the specified class are as planned: the endpoint policy enforces, and the Copilot policy is in simulation."
+  ],
+  [
+   25.262,
+   3.263,
+   "But the retired ring policy is back in a test mode."
+  ],
+  [
+   28.525,
+   5.875,
+   "And the partner domain exception that expired on October thirty-first is still in the production rule."
+  ],
+  [
+   34.4,
+   4.513,
+   "Every exception is looked up in one register, with an approver and an expiry."
+  ]
+ ],
+ "21": [
+  [
+   0.1,
+   0.887,
+   "Try it."
+  ],
+  [
+   0.938,
+   1.675,
+   "Run the auto-labeling check."
+  ],
+  [
+   2.612,
+   7.825,
+   "Batch two is labeling, set to Enable, but the plan still has it in simulation: enforcing without the approval the plan records."
+  ],
+  [
+   10.438,
+   8.062,
+   "Microsoft Learn explains how that can happen: the portal can turn a policy on by itself seven days after simulation, if nobody edits it."
+  ],
+  [
+   18.5,
+   4.175,
+   "So leave that option unselected, and let the check and the drift run catch it."
+  ],
+  [
+   22.675,
+   4.25,
+   "The plan's custom type, the Contoso case number, is in the catalog."
+  ],
+  [
+   26.925,
+   11.762,
+   "One G C C note: D L P and service-side auto-labeling are available, but D L P simulation mode's dashboard isn't listed, so the stage simulation relies only on the mode value."
+  ]
+ ],
+ "22": [
+  [
+   0.1,
+   1.25,
+   "Check six."
+  ],
+  [
+   1.3,
+   5.075,
+   "The Copilot exclusion policy passes: it's in simulation, as the plan says."
+  ],
+  [
+   6.375,
+   1.363,
+   "What has that row proved?"
+  ],
+  [
+   7.737,
+   3.325,
+   "A: that Copilot can't reach the tax content."
+  ],
+  [
+   11.062,
+   4.6,
+   "B: that the policy's mode matches its stage, and not that it works."
+  ],
+  [
+   15.662,
+   3.275,
+   "Or C: that the policy is ready to enforce."
+  ]
+ ],
+ "23": [
+  [
+   0.1,
+   4.675,
+   "The answer is B: a mode that matches its stage, not proof that it works."
+  ],
+  [
+   4.725,
+   2.362,
+   "Scene seven is where something is tested."
+  ],
+  [
+   7.088,
+   6.188,
+   "An audit setting says the log is on; a synthetic event, found in time, says the log works."
+  ],
+  [
+   13.275,
+   5.438,
+   "As a test user, in Office for the web, apply a label to a test document, then remove it."
+  ],
+  [
+   18.712,
+   2.975,
+   "Ingestion is on, and retention is a year."
+  ],
+  [
+   21.688,
+   3.138,
+   "The label applied appeared in an hour and twelve minutes."
+  ],
+  [
+   24.825,
+   2.612,
+   "The Copilot interaction, in under an hour."
+  ],
+  [
+   27.438,
+   4.975,
+   "But the label removal took five and a half hours, past the plan's four-hour target."
+  ],
+  [
+   32.413,
+   4.65,
+   "Microsoft Learn gives no guaranteed latency; the target is the program's."
+  ],
+  [
+   37.062,
+   4.013,
+   "For a tax file, a removal is exactly the event you'd want soon."
+  ]
+ ],
+ "24": [
+  [
+   0.1,
+   0.887,
+   "Try it."
+  ],
+  [
+   0.938,
+   4.675,
+   "Search the fixture tenant's audit log for the test, as if it started at nine in the morning."
+  ],
+  [
+   5.612,
+   11.525,
+   "The search names one test user and a start time, and writes one file: the operations expected, when the test started, when the search ran, and what it found, so the evidence record can hash it."
+  ],
+  [
+   17.137,
+   2.425,
+   "Then read the timing, event by event."
+  ],
+  [
+   19.562,
+   3.888,
+   "Searching needs only the View-Only Audit Logs or Audit Logs role."
+  ],
+  [
+   23.45,
+   6.4,
+   "Audit Standard and Premium, with one-year and ten-year retention, are listed as available in G C C."
+  ],
+  [
+   29.85,
+   4.662,
+   "The kit searches only the test user's events; it reads no one else's activity."
+  ]
+ ],
+ "25": [
+  [
+   0.1,
+   1.075,
+   "Check seven."
+  ],
+  [
+   1.125,
+   5.912,
+   "The label removal showed up five and a half hours after the test started, past the four-hour target."
+  ],
+  [
+   7.037,
+   0.975,
+   "What do you do?"
+  ],
+  [
+   8.012,
+   3.5,
+   "A: record a gap, the audit log is broken."
+  ],
+  [
+   11.512,
+   4.838,
+   "B: search again before you record a gap, and record the timing either way."
+  ],
+  [
+   16.35,
+   2.975,
+   "Or C: drop the test until next quarter."
+  ]
+ ],
+ "26": [
+  [
+   0.1,
+   4.138,
+   "The answer is B: search again, and record the timing either way."
+  ],
+  [
+   4.188,
+   3.525,
+   "Scene eight compares October's approved export with November's."
+  ],
+  [
+   7.713,
+   2.975,
+   "Drift is a difference no change ticket explains."
+  ],
+  [
+   10.688,
+   1.725,
+   "Look at the two rights rows."
+  ],
+  [
+   12.412,
+   5.612,
+   "C U I Basic's rights widened, and a ticket approved in November explains it: it passes."
+  ],
+  [
+   18.025,
+   3.375,
+   "Our tax label's rights gained j dot doe, with no ticket."
+  ],
+  [
+   21.4,
+   4.9,
+   "Content is re-protected as users next open it: restore it, or approve it."
+  ],
+  [
+   26.3,
+   10.287,
+   "And the super user rows are P one, which halts and alerts, because a standing ability to decrypt everything is one of the signals the book Information Protection says to watch first."
+  ],
+  [
+   36.587,
+   4.35,
+   "Drift that weakens C U I protection also goes to the authorizing official."
+  ]
+ ],
+ "27": [
+  [
+   0.1,
+   0.887,
+   "Try it."
+  ],
+  [
+   0.938,
+   6.625,
+   "Run the month: every check from the first seven chapters, drift, then the metrics, each recorded as evidence."
+  ],
+  [
+   7.562,
+   4.55,
+   "Every check reports failures, because the fixtures carry the faults we've followed."
+  ],
+  [
+   12.113,
+   6.787,
+   "The metrics count six unexplained drifts, and say plainly which nine metrics the kit can't compute, never zero."
+  ],
+  [
+   18.9,
+   8.037,
+   "Each record holds the step's controls and indicators, every file's S H A two fifty-six, and the hash of the record before it."
+  ],
+  [
+   26.938,
+   2.013,
+   "The files and the chain pass."
+  ],
+  [
+   28.95,
+   2.587,
+   "Then ask the test stage's go or no-go."
+  ],
+  [
+   31.538,
+   4.338,
+   "It fails: steps have no record, and every check that ran found something."
+  ],
+  [
+   35.875,
+   3.475,
+   "A run that found problems is evidence, but it isn't a go."
+  ]
+ ],
+ "28": [
+  [
+   0.1,
+   1.012,
+   "Check eight."
+  ],
+  [
+   1.062,
+   5.6,
+   "The test stage's go or no-go fails: open findings, and two steps with no record."
+  ],
+  [
+   6.662,
+   1.663,
+   "Can the production run start?"
+  ],
+  [
+   8.325,
+   3.737,
+   "A: yes, the findings are recorded as evidence."
+  ],
+  [
+   12.062,
+   3.438,
+   "B: yes, once a second person signs off."
+  ],
+  [
+   15.5,
+   5.425,
+   "Or C: no, production's preflight holds it until the test stage's evidence passes."
+  ]
+ ],
+ "29": [
+  [
+   0.1,
+   3.438,
+   "The answer is C. Scene nine deploys the kit."
+  ],
+  [
+   3.487,
+   7.463,
+   "It never writes to Purview, so deploying it is about trust in what it reads: the right tenant, the right versions, the right account."
+  ],
+  [
+   10.95,
+   5.775,
+   "The preflight checks six things, and the sixth holds production until the test stage's evidence passes."
+  ],
+  [
+   16.725,
+   7.675,
+   "An unattended run signs in app-only, with a certificate in the Windows store, named by thumbprint, as Microsoft Learn documents."
+  ],
+  [
+   24.4,
+   6.588,
+   "But remember scene five: the Rights Management read, the one that found the standing super user, stays delegated."
+  ],
+  [
+   30.988,
+   4.612,
+   "A scheduled run turns it off, and the operator runs it by hand under P I M."
+  ],
+  [
+   35.6,
+   4.737,
+   "So the check that guards everything in our tax label still needs a person, every month."
+  ]
+ ],
+ "30": [
+  [
+   0.1,
+   0.887,
+   "Try it."
+  ],
+  [
+   0.938,
+   3.6,
+   "Chapter nine's lab runs stand-ins, so here is what it shows."
+  ],
+  [
+   4.537,
+   10.037,
+   "The settings template: one per environment, no secrets, every value a placeholder except the cloud and the reads, and the preflight fails on any placeholder it needs."
+  ],
+  [
+   14.575,
+   12.5,
+   "Then the runbook's tests, eight passing: a module too new for the PowerShell, a certificate with the wrong organization, production held without a test go, and one scheduled run on the fixture tenant with twelve evidence records."
+  ],
+  [
+   27.075,
+   4.875,
+   "That's the story: one label, checked from its register to its rights to its evidence."
+  ],
+  [
+   31.95,
+   3.288,
+   "The checks support the controls; the assessor decides."
+  ],
+  [
+   35.237,
+   3.625,
+   "And the label on the screen is only as good as the record behind it."
+  ]
+ ]
+}

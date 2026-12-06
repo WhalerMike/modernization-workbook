@@ -1,0 +1,48 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.350
+What can go wrong?
+
+2
+00:00:01.350 --> 00:00:03.438
+A clean answer from the wrong tenant.
+
+3
+00:00:03.438 --> 00:00:07.149
+The export stops when the connected
+tenant isn't the settings' tenant,
+
+4
+00:00:07.149 --> 00:00:09.688
+and the snapshot row
+checks the snapshot again.
+
+5
+00:00:09.688 --> 00:00:11.500
+A reader role held standing.
+
+6
+00:00:11.500 --> 00:00:16.037
+Hold the read roles through Privileged
+Identity Management, as the book Access
+
+7
+00:00:16.037 --> 00:00:20.162
+and Privilege describes, so the export
+runs only while the role is active.
+
+8
+00:00:20.162 --> 00:00:22.338
+And the register drifting
+from the charter.
+
+9
+00:00:22.338 --> 00:00:25.885
+The register's approved-by and
+review-by columns guard that,
+
+10
+00:00:25.885 --> 00:00:28.660
+and the role rows warn
+when a review is overdue.

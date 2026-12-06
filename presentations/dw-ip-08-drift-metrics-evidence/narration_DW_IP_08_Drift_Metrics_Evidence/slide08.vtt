@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.363
+With an evidence path, each
+run folder is recorded.
+
+2
+00:00:03.363 --> 00:00:06.143
+The record holds the step's
+controls and indicators,
+
+3
+00:00:06.143 --> 00:00:09.962
+taken from the kit's requirements
+file, which carries the guide's pairs.
+
+4
+00:00:09.962 --> 00:00:12.101
+It holds the run's own check result.
+
+5
+00:00:12.101 --> 00:00:13.924
+And it holds every file's hash,
+
+6
+00:00:13.924 --> 00:00:17.800
+and the hash of the record before
+it, so the records form a chain.
+
+7
+00:00:17.800 --> 00:00:20.862
+The evidence check verifies
+the folder and the chain.
+
+8
+00:00:20.862 --> 00:00:23.516
+Add the test stage, and it
+also asks whether every
+
+9
+00:00:23.516 --> 00:00:26.501
+step the test stage needs has
+a record whose run passed.
+
+10
+00:00:26.501 --> 00:00:29.740
+The evidence tests and the
+chapter's tagged tests cover it.

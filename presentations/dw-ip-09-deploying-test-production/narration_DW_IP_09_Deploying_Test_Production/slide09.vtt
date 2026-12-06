@@ -1,0 +1,39 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:05.275
+Lab 1 needs PowerShell 7 point 1 or
+later with Pester 5, and no tenant.
+
+2
+00:00:05.275 --> 00:00:08.950
+After the usual run folder, step
+1 reads the settings template.
+
+3
+00:00:08.950 --> 00:00:10.837
+The cloud is G C C.
+
+4
+00:00:10.837 --> 00:00:14.251
+The reads turn Rights Management
+on and the inventory off.
+
+5
+00:00:14.251 --> 00:00:18.405
+The app section holds an app I D, a
+thumbprint and the organization, and the
+
+6
+00:00:18.405 --> 00:00:23.113
+operator's account holds the read roles
+through Privileged Identity Management.
+
+7
+00:00:23.113 --> 00:00:25.167
+Every other value is a placeholder,
+
+8
+00:00:25.167 --> 00:00:28.220
+and the preflight fails on
+any placeholder it needs.

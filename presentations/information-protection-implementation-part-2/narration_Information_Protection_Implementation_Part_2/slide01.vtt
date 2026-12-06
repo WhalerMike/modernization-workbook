@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.335
+Welcome to Part 2 of the narrated
+briefing for Information Protection with
+
+2
+00:00:04.335 --> 00:00:08.637
+Microsoft Purview, a companion guide
+in the Federal Modernization Workbook.
+
+3
+00:00:08.637 --> 00:00:11.013
+The guide has been reviewed and approved.
+
+4
+00:00:11.013 --> 00:00:14.353
+Part 1 set up the classes,
+the labels, their publication,
+
+5
+00:00:14.353 --> 00:00:18.362
+the container labels, Rights
+Management and message encryption.
+
+6
+00:00:18.362 --> 00:00:23.209
+Part 2 takes Gates 7 to 12:
+SharePoint and OneDrive, D L P,
+
+7
+00:00:23.209 --> 00:00:28.275
+auto-labeling, audit and insider
+risk, A I, and operations.
+
+8
+00:00:28.275 --> 00:00:32.234
+Then the synthetic events that prove
+the monitoring works end to end,
+
+9
+00:00:32.234 --> 00:00:35.637
+the requirements, the dangers,
+and what couldn't be verified.
+
+10
+00:00:35.637 --> 00:00:37.939
+The facts come from Microsoft Learn,
+
+11
+00:00:37.939 --> 00:00:41.238
+read in November 2026, and
+nothing was run in a tenant.
+
+12
+00:00:41.238 --> 00:00:45.310
+We'll go in four parts:
+why, what, who, and how.

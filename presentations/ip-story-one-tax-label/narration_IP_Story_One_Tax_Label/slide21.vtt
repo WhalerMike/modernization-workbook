@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:00.987
+Try it.
+
+2
+00:00:00.987 --> 00:00:02.613
+Run the auto-labeling check.
+
+3
+00:00:02.613 --> 00:00:07.292
+Batch two is labeling, set to Enable,
+but the plan still has it in simulation:
+
+4
+00:00:07.292 --> 00:00:10.437
+enforcing without the
+approval the plan records.
+
+5
+00:00:10.437 --> 00:00:14.469
+Microsoft Learn explains how that
+can happen: the portal can turn a
+
+6
+00:00:14.469 --> 00:00:18.500
+policy on by itself seven days after
+simulation, if nobody edits it.
+
+7
+00:00:18.500 --> 00:00:22.675
+So leave that option unselected, and let
+the check and the drift run catch it.
+
+8
+00:00:22.675 --> 00:00:26.925
+The plan's custom type, the Contoso
+case number, is in the catalog.
+
+9
+00:00:26.925 --> 00:00:31.368
+One G C C note: D L P and service-side
+auto-labeling are available,
+
+10
+00:00:31.368 --> 00:00:34.853
+but D L P simulation mode's
+dashboard isn't listed,
+
+11
+00:00:34.853 --> 00:00:38.690
+so the stage simulation relies
+only on the mode value.

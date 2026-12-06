@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.987
+Why a guide on top of a book?
+
+2
+00:00:01.987 --> 00:00:04.550
+Because a published label
+isn't protected data.
+
+3
+00:00:04.550 --> 00:00:08.744
+The label has to be on the content, its
+encryption has to open for the right
+
+4
+00:00:08.744 --> 00:00:13.288
+people and stay shut for everyone else,
+and the agency has to be able to show both.
+
+5
+00:00:13.288 --> 00:00:18.081
+The book Information Protection owns the
+subject: each chapter has its own how-to,
+
+6
+00:00:18.081 --> 00:00:22.375
+and its last chapter holds the RACI,
+the evidence catalog and the metrics.
+
+7
+00:00:22.375 --> 00:00:24.100
+This guide doesn't repeat them.
+
+8
+00:00:24.100 --> 00:00:28.648
+It adds the order of the gates, one place
+that says what Purview offers in G C C,
+
+9
+00:00:28.648 --> 00:00:32.756
+a read-only validate step for every
+gate with the result that passes,
+
+10
+00:00:32.756 --> 00:00:35.250
+and the requirements each gate supports.
+
+11
+00:00:35.250 --> 00:00:38.569
+The developer workbook's kit
+runs the same reads every month,
+
+12
+00:00:38.569 --> 00:00:40.370
+and writes nothing to the tenant.

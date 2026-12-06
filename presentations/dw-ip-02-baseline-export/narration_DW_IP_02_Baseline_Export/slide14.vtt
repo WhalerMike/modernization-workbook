@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.750
+Here's what the export proves,
+against NIST's control catalog.
+
+2
+00:00:03.750 --> 00:00:07.927
+The dated snapshot folder and its
+manifest, committed with the change ticket,
+
+3
+00:00:07.927 --> 00:00:11.625
+support configuration change
+control and continuous monitoring.
+
+4
+00:00:11.625 --> 00:00:15.413
+The chapter pairs them with one of
+FedRAMP's Key Security Indicators.
+
+5
+00:00:15.413 --> 00:00:20.381
+It also explains an indicator it leaves out:
+the requirements mapping in Governance,
+
+6
+00:00:20.381 --> 00:00:24.711
+Drift and Evidence ties that one to
+the baseline configuration controls,
+
+7
+00:00:24.711 --> 00:00:27.125
+not to these two, so this
+row doesn't name it.
+
+8
+00:00:27.125 --> 00:00:29.292
+The export supports these controls;
+
+9
+00:00:29.292 --> 00:00:32.980
+the agency's assessor decides
+whether a control is satisfied.

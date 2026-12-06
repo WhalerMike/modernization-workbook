@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.987
+Two lists come before any build.
+
+2
+00:00:01.987 --> 00:00:06.164
+The access request collects everything
+the build needs from other teams,
+
+3
+00:00:06.164 --> 00:00:10.113
+eleven items from five teams, so it
+goes in once, with the change record.
+
+4
+00:00:10.113 --> 00:00:15.838
+And the release manifest pins every binary
+to a U R L and a SHA two fifty-six.
+
+5
+00:00:15.838 --> 00:00:18.389
+Gitea publishes a hash
+file with each release,
+
+6
+00:00:18.389 --> 00:00:21.813
+and Git for Windows publishes
+its hashes in the release notes.
+
+7
+00:00:21.813 --> 00:00:24.746
+Microsoft publishes none
+for U R L Rewrite and A R R,
+
+8
+00:00:24.746 --> 00:00:28.682
+so the manifest records the hash
+of a download whose Authenticode
+
+9
+00:00:28.682 --> 00:00:31.974
+signature was valid, and the
+build checks the signer too.
+
+10
+00:00:31.974 --> 00:00:34.695
+The manifest is the
+upgrade's change record:
+
+11
+00:00:34.695 --> 00:00:38.780
+a new version means a new manifest,
+reviewed like any other change.

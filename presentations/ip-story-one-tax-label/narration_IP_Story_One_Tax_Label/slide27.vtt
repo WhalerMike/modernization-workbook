@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:00.987
+Try it.
+
+2
+00:00:00.987 --> 00:00:04.441
+Run the month: every check
+from the first seven chapters,
+
+3
+00:00:04.441 --> 00:00:07.563
+drift, then the metrics,
+each recorded as evidence.
+
+4
+00:00:07.563 --> 00:00:12.112
+Every check reports failures, because the
+fixtures carry the faults we've followed.
+
+5
+00:00:12.112 --> 00:00:14.752
+The metrics count six unexplained drifts,
+
+6
+00:00:14.752 --> 00:00:18.900
+and say plainly which nine metrics
+the kit can't compute, never zero.
+
+7
+00:00:18.900 --> 00:00:22.546
+Each record holds the step's
+controls and indicators,
+
+8
+00:00:22.546 --> 00:00:26.937
+every file's S H A two fifty-six,
+and the hash of the record before it.
+
+9
+00:00:26.937 --> 00:00:28.951
+The files and the chain pass.
+
+10
+00:00:28.951 --> 00:00:31.537
+Then ask the test stage's go or no-go.
+
+11
+00:00:31.537 --> 00:00:35.876
+It fails: steps have no record, and
+every check that ran found something.
+
+12
+00:00:35.876 --> 00:00:39.360
+A run that found problems is
+evidence, but it isn't a go.

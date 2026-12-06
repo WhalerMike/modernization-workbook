@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.702
+Lab 2 uses a test tenant, never production,
+with your filled copy of the template,
+
+2
+00:00:04.702 --> 00:00:08.950
+environment set to test, and the change
+record that approves the test run.
+
+3
+00:00:08.950 --> 00:00:12.404
+Run the preflight, and fix each
+failing row before going on;
+
+4
+00:00:12.404 --> 00:00:16.712
+the module row tells you which module
+or PowerShell version to install.
+
+5
+00:00:16.712 --> 00:00:21.287
+Run one scheduled run by hand, with the
+evidence folder and the change record.
+
+6
+00:00:21.287 --> 00:00:24.088
+Then ask for the test stage's go or no-go.
+
+7
+00:00:24.088 --> 00:00:28.334
+Each step row that fails names a
+check whose findings are still open:
+
+8
+00:00:28.334 --> 00:00:31.975
+close them in the tenant or the
+plan, run again, and ask again.
+
+9
+00:00:31.975 --> 00:00:33.675
+Nothing changed in the tenant.
+
+10
+00:00:33.675 --> 00:00:36.790
+Delete the run folder, but
+keep the evidence folder.

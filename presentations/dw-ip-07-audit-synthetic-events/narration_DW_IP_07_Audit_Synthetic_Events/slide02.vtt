@@ -1,0 +1,39 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.175
+Why a synthetic event, and
+not just the audit setting?
+
+2
+00:00:03.175 --> 00:00:05.675
+Because a setting only says the log is on.
+
+3
+00:00:05.675 --> 00:00:09.633
+A test event, found where it should
+be and within the planned time,
+
+4
+00:00:09.633 --> 00:00:11.350
+says the log actually works.
+
+5
+00:00:11.350 --> 00:00:15.111
+By the end of this chapter you can
+show, for one test, what was done,
+
+6
+00:00:15.111 --> 00:00:19.450
+when the search ran, which events it
+found, and how long each took to appear.
+
+7
+00:00:19.450 --> 00:00:22.001
+It's for the developer
+who owns the audit checks,
+
+8
+00:00:22.001 --> 00:00:25.080
+and the operator who runs the
+quarterly synthetic tests.

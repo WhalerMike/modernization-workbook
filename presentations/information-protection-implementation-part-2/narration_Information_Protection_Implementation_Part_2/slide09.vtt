@@ -1,0 +1,51 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.488
+Gate 11 is A I data security, and
+it builds on everything before it.
+
+2
+00:00:04.488 --> 00:00:09.977
+Microsoft 365 Copilot works in the user's
+own security context and honors labels
+
+3
+00:00:09.977 --> 00:00:14.938
+and their usage rights, so the controls
+of Gates 2 to 10 are the A I controls.
+
+4
+00:00:14.938 --> 00:00:19.837
+Purview adds visibility into A I interactions,
+and D L P for the Copilot location,
+
+5
+00:00:19.837 --> 00:00:24.513
+which keeps the labels the decision
+record names out of Copilot processing.
+
+6
+00:00:24.513 --> 00:00:29.100
+The validate step finds the pilot user's
+Copilot interactions in the audit log,
+
+7
+00:00:29.100 --> 00:00:31.924
+and checks that the
+exclusion policy is enabled.
+
+8
+00:00:31.924 --> 00:00:35.590
+Then two tests: a labeled file
+is cited but not summarized,
+
+9
+00:00:35.590 --> 00:00:39.100
+and a synthetic sensitive
+value is refused in a prompt.
+
+10
+00:00:39.100 --> 00:00:43.970
+A policy change takes up to four hours
+to reach Copilot, so test after that.

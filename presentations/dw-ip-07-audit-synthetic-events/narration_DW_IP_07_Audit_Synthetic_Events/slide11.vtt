@@ -1,0 +1,35 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.388
+Step 3 reads the timing file.
+
+2
+00:00:02.388 --> 00:00:06.243
+Each operation, whether it was
+found, when it was created,
+
+3
+00:00:06.243 --> 00:00:11.762
+and how many hours after the start: one
+point two, five point five, and point eight.
+
+4
+00:00:11.762 --> 00:00:14.137
+That one late event is
+the point of the lab.
+
+5
+00:00:14.137 --> 00:00:18.312
+It was found, but not in time,
+and the record says so either way.
+
+6
+00:00:18.312 --> 00:00:22.274
+Step 4 runs the chapter's
+tests: three pass, none fail.
+
+7
+00:00:22.274 --> 00:00:26.110
+There's nothing to clean up; this
+run's results stay in its own folder.

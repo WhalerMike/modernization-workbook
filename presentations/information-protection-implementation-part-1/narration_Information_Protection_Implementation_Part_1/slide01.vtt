@@ -1,0 +1,63 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.012
+Welcome.
+
+2
+00:00:01.012 --> 00:00:04.950
+This is Part 1 of the narrated briefing
+for a companion guide in the Federal
+
+3
+00:00:04.950 --> 00:00:08.938
+Modernization Workbook: Information
+Protection with Microsoft Purview.
+
+4
+00:00:08.938 --> 00:00:12.513
+One thing first: the guide has
+been reviewed and approved.
+
+5
+00:00:12.513 --> 00:00:17.166
+It builds the information protection that
+the book Information Protection designs,
+
+6
+00:00:17.166 --> 00:00:20.837
+as twelve gates an operator runs in
+order, one per chapter of the book.
+
+7
+00:00:20.837 --> 00:00:25.139
+Part 1 covers what Purview offers
+in G C C, the order of the gates,
+
+8
+00:00:25.139 --> 00:00:29.019
+and Gates 1 to 6: the data
+classes, the labels, publication,
+
+9
+00:00:29.019 --> 00:00:32.899
+containers, Rights Management
+and message encryption.
+
+10
+00:00:32.899 --> 00:00:35.112
+Part 2 takes Gates 7 to 12.
+
+11
+00:00:35.112 --> 00:00:37.406
+The facts come from Microsoft Learn,
+
+12
+00:00:37.406 --> 00:00:41.000
+read in November 2026, and
+nothing here was run in a tenant.
+
+13
+00:00:41.000 --> 00:00:45.070
+We'll go in four parts:
+why, what, who, and how.

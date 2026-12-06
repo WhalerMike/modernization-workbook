@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.562
+Then the exceptions.
+
+2
+00:00:01.562 --> 00:00:05.378
+The D L P check reads every
+recipient-domain exception in a rule,
+
+3
+00:00:05.378 --> 00:00:08.129
+and every sender-group
+exception on a policy,
+
+4
+00:00:08.129 --> 00:00:12.887
+and looks each one up in the kit's exception
+register by kind, policy and target.
+
+5
+00:00:12.887 --> 00:00:17.287
+An exception with no entry fails, and
+so does one whose entry has expired.
+
+6
+00:00:17.287 --> 00:00:22.238
+A separate row lists every register entry
+past its expiry, whatever it covers.
+
+7
+00:00:22.238 --> 00:00:25.344
+And the auto-labeling check
+also confirms that each custom
+
+8
+00:00:25.344 --> 00:00:28.513
+sensitive information type the
+plan names is in the catalog.
+
+9
+00:00:28.513 --> 00:00:33.240
+The chapter's tests cover the three faults,
+and an exception with no register entry.

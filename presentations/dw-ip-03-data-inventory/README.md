@@ -6,8 +6,12 @@
 |---|---|
 | `build.js` | The slides, the spoken narration (`say`), the presenter detail (`detail`) and the chapter footnotes each slide cites (`cite`) |
 | `DW_IP_03_Data_Inventory.pptx` | The deck, built from `build.js`. Not committed; it joins an edition's Release |
+| `DW_IP_03_Data_Inventory_Narrated.pptx` | The self-running edition: narration audio and a caption track on every slide, backup section dropped. Not committed; it joins an edition's Release |
+| `DW_IP_03_Data_Inventory_Narrated.mp4` | The video, about 8 minutes, on the [videos release](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/DW_IP_03_Data_Inventory_Narrated.mp4) |
+| `DW_IP_03_Data_Inventory_Narrated.vtt` | The video's caption track |
+| `DW_IP_03_Data_Inventory_Narration_Script.md` | The spoken narration, slide by slide (about 1,240 words) |
 
-**Not recorded yet.** The sources were written on December 3, 2026, while deck recording is on hold for the workbook's cleanup. There is no narration audio, caption track, script, narrated deck or video yet, and the Videos page doesn't list it. When recording resumes: `narrate.py`, `captions.py` and `link_sources.py`, then, on a workstation where PowerPoint is free, `build_narrated.ps1` and `export_mp4.ps1`, as in the kit's README; upload the MP4 to the videos Release, run `scripts/generate_video_manifest.py`, then `link_tours.py` so the chapter links its tour.
+**Recorded December 5, 2026.** The narration audio, caption track, script, narrated deck and video are built from these sources, and the [Watch page](../../docs/presentations/watch.md) lists the video.
 
 Build (Git Bash): `source /c/tmp/deckenv.sh`, then `DATECODE="YYYY-MM-DD HH:MM ET" node presentations/dw-ip-03-data-inventory/build.js`, with the Eastern time taken from PowerShell. The build checks the layout, titles, narration length, sources lines, neutrality and scope, and runs the accessibility pass; `a11y_check.py`, `check_ksi_pairs.py` and `check_neutrality.py` passed on the December 3 build.
 
@@ -15,4 +19,4 @@ Build (Git Bash): `source /c/tmp/deckenv.sh`, then `DATECODE="YYYY-MM-DD HH:MM E
 
 Each slide's speaker notes have four parts: the narration (the only part spoken, about 1,246 words in all), a Detail part with the chapter's full content for a presenter, the chapter footnotes the slide relies on, in full, and the chapter sections it draws on. Every fact comes from the chapter, its footnotes and its Lab 1 captures; the deck adds none. The Lab 1 slides show real kit output from `data/kit-captures/ip/`: captures `03-3` (the inventory check), `03-4` (where the content is; the first class's three rows are left out, because that type's name matches the build's neutrality list, and the slide gives those counts from `03-3` instead) and `03-5` (the test). The deck cites 3 of the chapter's 3 footnotes. The narration names each source by its original (Microsoft Learn, NIST, FedRAMP) and each book by its title. The KSIs are the chapter's own control-to-KSI pairs, and the deck says the kit's output *supports* a control, which the assessor decides. The example code is illustrative and tested against fictional fixtures, not run against a production tenant, and the deck says so.
 
-If the chapter changes, the deck is rebuilt from it, and re-recorded once it has been recorded.
+If the chapter changes, the deck is rebuilt from it, and re-recorded.

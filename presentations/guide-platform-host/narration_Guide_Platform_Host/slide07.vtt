@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.200
+Now the steps, one per milestone.
+
+2
+00:00:02.200 --> 00:00:04.675
+Step 1 provisions and hardens the server.
+
+3
+00:00:04.675 --> 00:00:08.750
+It joins the domain in its own O
+U and takes the agency's baseline.
+
+4
+00:00:08.750 --> 00:00:12.048
+The pipeline creates the
+group managed service account;
+
+5
+00:00:12.048 --> 00:00:15.487
+the host only installs and tests
+it, and the test prints true.
+
+6
+00:00:15.487 --> 00:00:19.582
+The folders turn inheritance off,
+give administrators and system full
+
+7
+00:00:19.582 --> 00:00:23.538
+control and the service account
+modify, and give no broad group write.
+
+8
+00:00:23.538 --> 00:00:28.636
+T L S one point zero and one point one
+are already off in Windows Server 2025;
+
+9
+00:00:28.636 --> 00:00:33.651
+the guide sets them off explicitly, so
+the check and an assessor can see it.
+
+10
+00:00:33.651 --> 00:00:37.408
+The firewall publishes four
+four three and two two two two,
+
+11
+00:00:37.408 --> 00:00:40.462
+and remote management
+only to the admin subnet.

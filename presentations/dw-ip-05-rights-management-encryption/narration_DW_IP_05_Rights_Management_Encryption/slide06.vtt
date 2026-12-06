@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.250
+Here's how a rule's stage becomes
+something the check can read.
+
+2
+00:00:03.250 --> 00:00:06.935
+Microsoft Learn gives mail
+flow rules test modes:
+
+3
+00:00:06.935 --> 00:00:10.762
+audit, and audit and notify,
+test a rule; enforce acts.
+
+4
+00:00:10.762 --> 00:00:15.187
+So a rule the plan has at the audit stage
+must be enabled, in either test mode.
+
+5
+00:00:15.187 --> 00:00:18.826
+A rule at the enforce stage
+must be enabled, in enforce.
+
+6
+00:00:18.826 --> 00:00:21.137
+And a retired rule must be disabled.
+
+7
+00:00:21.137 --> 00:00:23.209
+The check compares the template too,
+
+8
+00:00:23.209 --> 00:00:26.525
+so a rule that enforces the
+wrong protection fails as well.
+
+9
+00:00:26.525 --> 00:00:30.650
+A rule left in audit after its ring
+is exactly what these rows catch.

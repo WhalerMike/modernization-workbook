@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.786
+Lab 2 uses a test tenant, never
+production, and an account that holds
+
+2
+00:00:03.786 --> 00:00:07.875
+the read roles in the calls file
+through Privileged Identity Management.
+
+3
+00:00:07.875 --> 00:00:12.091
+Your settings file names the test
+environment, the tenant's I D and domain,
+
+4
+00:00:12.091 --> 00:00:15.575
+and a role register that names
+the test tenant's role groups.
+
+5
+00:00:15.575 --> 00:00:19.037
+Step 1 exports the tenant,
+which Chapter 2 explains.
+
+6
+00:00:19.037 --> 00:00:21.813
+Step 2 runs the access
+check on that export.
+
+7
+00:00:21.813 --> 00:00:25.807
+The snapshot row passes, and each
+failing role row is a member
+
+8
+00:00:25.807 --> 00:00:29.562
+to remove or a register entry
+to add, under a change record.
+
+9
+00:00:29.562 --> 00:00:31.727
+The check changed nothing in the tenant,
+
+10
+00:00:31.727 --> 00:00:35.400
+so backing out is deleting the folder,
+unless you keep it as evidence.

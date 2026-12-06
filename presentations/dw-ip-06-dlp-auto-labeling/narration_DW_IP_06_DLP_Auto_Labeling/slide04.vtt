@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.800
+What does the guide leave to you?
+
+2
+00:00:01.800 --> 00:00:02.800
+Two things.
+
+3
+00:00:02.800 --> 00:00:05.165
+First, the rollout plan as data:
+
+4
+00:00:05.165 --> 00:00:09.800
+each D L P and auto-labeling
+policy, with its stage, in the plan.
+
+5
+00:00:09.800 --> 00:00:14.275
+Without it, nothing says whether a policy
+in test mode is supposed to be there.
+
+6
+00:00:14.275 --> 00:00:16.587
+Second, exceptions with expiry.
+
+7
+00:00:16.587 --> 00:00:20.669
+The book Information Protection puts
+every exception in one register,
+
+8
+00:00:20.669 --> 00:00:22.675
+with an approver and an expiry date.
+
+9
+00:00:22.675 --> 00:00:26.004
+Microsoft Learn shows where
+exceptions live in the tenant:
+
+10
+00:00:26.004 --> 00:00:30.513
+a recipient-domain exception on a rule,
+and a sender-group exception on a policy.
+
+11
+00:00:30.513 --> 00:00:32.483
+The check reads every one of them in the
+
+12
+00:00:32.483 --> 00:00:34.700
+export and looks each
+one up in the register.

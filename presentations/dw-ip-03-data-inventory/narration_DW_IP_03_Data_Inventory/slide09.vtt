@@ -1,0 +1,39 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.900
+Step 2 reads where the content is:
+one row per class, type and workload.
+
+2
+00:00:04.900 --> 00:00:09.118
+Most of the privacy class's
+Social Security numbers,
+
+3
+00:00:09.118 --> 00:00:11.600
+3,874 of them, are in SharePoint.
+
+4
+00:00:11.600 --> 00:00:16.212
+That's why the first auto-labeling batch,
+in Chapter 6, is SharePoint sites.
+
+5
+00:00:16.212 --> 00:00:18.784
+The case records class is the same shape:
+
+6
+00:00:18.784 --> 00:00:21.824
+almost all of it in
+SharePoint, none in Exchange.
+
+7
+00:00:21.824 --> 00:00:25.838
+Step 3 runs the chapter's
+test: one passes, none fail.
+
+8
+00:00:25.838 --> 00:00:29.660
+The run's results stay in its own
+folder; there's nothing to clean up.

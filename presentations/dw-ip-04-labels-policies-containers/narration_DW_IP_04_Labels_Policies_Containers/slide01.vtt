@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.963
+This is Chapter 4: labels,
+policies and containers.
+
+4
+00:00:09.963 --> 00:00:12.963
+A label is a promise about
+who can open the content.
+
+5
+00:00:12.963 --> 00:00:15.261
+When the rights quietly
+grow by one person,
+
+6
+00:00:15.261 --> 00:00:17.888
+the label still says the
+same thing on the screen.
+
+7
+00:00:17.888 --> 00:00:21.385
+The guide's pass is that the
+export matches the design table,
+
+8
+00:00:21.385 --> 00:00:24.812
+and this chapter's code makes
+that comparison line by line.
+
+9
+00:00:24.812 --> 00:00:29.447
+We'll start from the guide's validate
+step, read what the label check writes, and
+
+10
+00:00:29.447 --> 00:00:32.562
+walk two labs: one on fixtures
+that finds four faults,
+
+11
+00:00:32.562 --> 00:00:34.300
+and one against a test tenant.
+
+12
+00:00:34.300 --> 00:00:36.919
+The chapter has been
+reviewed and approved;
+
+13
+00:00:36.919 --> 00:00:39.980
+the code is illustrative,
+tested against fixtures.

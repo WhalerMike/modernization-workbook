@@ -7831,6 +7831,560 @@
    "Done when: the Gate 7 checklist"
   ]
  ],
+ "DW_IP_01_Access_Read_Path_Narrated": [
+  [
+   0,
+   "Chapter 01: Access and the Read Path"
+  ],
+  [
+   40,
+   "Why prove the read path first"
+  ],
+  [
+   77,
+   "What the guide and Microsoft Learn give you"
+  ],
+  [
+   116,
+   "What the guide leaves to you"
+  ],
+  [
+   162,
+   "Declared reads: config/calls.json"
+  ],
+  [
+   199,
+   "The settings: a named cloud and a real tenant"
+  ],
+  [
+   226,
+   "The access check: three files"
+  ],
+  [
+   269,
+   "Who keeps the register, who reads the result"
+  ],
+  [
+   307,
+   "Lab 1: run the access check on fixtures"
+  ],
+  [
+   348,
+   "Lab 1: the findings member by member, and the tests"
+  ],
+  [
+   372,
+   "Lab 1: what each file in a snapshot needs"
+  ],
+  [
+   408,
+   "Lab 2: the same check on a test tenant's export"
+  ],
+  [
+   447,
+   "The facts the code depends on"
+  ],
+  [
+   490,
+   "Federal requirements and the evidence"
+  ],
+  [
+   523,
+   "Dangers, and the guard for each"
+  ],
+  [
+   555,
+   "Done when: the chapter's checklist"
+  ]
+ ],
+ "DW_IP_02_Baseline_Export_Narrated": [
+  [
+   0,
+   "Chapter 02: The Baseline Export"
+  ],
+  [
+   42,
+   "Why one export, and why it only reads"
+  ],
+  [
+   74,
+   "What the configuration baseline gives you"
+  ],
+  [
+   125,
+   "What the three blocks leave to you"
+  ],
+  [
+   170,
+   "Runners: the same code reads a tenant or a fixture"
+  ],
+  [
+   214,
+   "The export: one shell at a time"
+  ],
+  [
+   263,
+   "The tests, and what the fixtures can't prove"
+  ],
+  [
+   302,
+   "Who owns the export, who schedules it"
+  ],
+  [
+   341,
+   "Lab 1: list every read without connecting"
+  ],
+  [
+   373,
+   "Lab 1: export the fixture tenant"
+  ],
+  [
+   404,
+   "Lab 1: the manifest's record, and the tests"
+  ],
+  [
+   432,
+   "Lab 2: export a test tenant"
+  ],
+  [
+   481,
+   "The facts the code depends on"
+  ],
+  [
+   530,
+   "Federal requirements and the evidence"
+  ],
+  [
+   567,
+   "Dangers, and the guard for each"
+  ],
+  [
+   603,
+   "Done when: the chapter's checklist"
+  ]
+ ],
+ "DW_IP_03_Data_Inventory_Narrated": [
+  [
+   0,
+   "Chapter 03: The Data Inventory"
+  ],
+  [
+   42,
+   "Why check the class register"
+  ],
+  [
+   75,
+   "What the guide's Validate step gives you"
+  ],
+  [
+   103,
+   "What the Validate step leaves to you"
+  ],
+  [
+   141,
+   "The class register as data"
+  ],
+  [
+   169,
+   "The inventory check: one row per class"
+  ],
+  [
+   208,
+   "Who owns the classes, who keeps the count"
+  ],
+  [
+   246,
+   "Lab 1: run the inventory check"
+  ],
+  [
+   287,
+   "Lab 1: where the content is, and the test"
+  ],
+  [
+   320,
+   "Lab 2: count a test tenant"
+  ],
+  [
+   363,
+   "The facts the code depends on"
+  ],
+  [
+   396,
+   "Federal requirements and the evidence"
+  ],
+  [
+   425,
+   "Dangers, and the guard for each"
+  ],
+  [
+   452,
+   "Done when: the chapter's checklist"
+  ]
+ ],
+ "DW_IP_04_Labels_Policies_Containers_Narrated": [
+  [
+   0,
+   "Chapter 04: Labels, Policies and Containers"
+  ],
+  [
+   43,
+   "Why the labels need a line-by-line check"
+  ],
+  [
+   74,
+   "What the guide and Microsoft Learn give you"
+  ],
+  [
+   120,
+   "What the guide leaves to you"
+  ],
+  [
+   161,
+   "What the label check writes"
+  ],
+  [
+   205,
+   "Container labels and the settings a policy holds"
+  ],
+  [
+   244,
+   "Who keeps the plan, and what the code doesn't do"
+  ],
+  [
+   286,
+   "Lab 1: run the label check"
+  ],
+  [
+   331,
+   "Lab 1: the label table"
+  ],
+  [
+   367,
+   "Lab 1: a policy's settings, and the tests"
+  ],
+  [
+   404,
+   "Lab 2: compare a test tenant with its plan"
+  ],
+  [
+   438,
+   "Federal requirements and the evidence"
+  ],
+  [
+   475,
+   "Dangers, and the guard for each"
+  ],
+  [
+   510,
+   "Done when: the chapter's checklist"
+  ]
+ ],
+ "DW_IP_05_Rights_Management_Encryption_Narrated": [
+  [
+   0,
+   "Chapter 05: Rights Management and Message Encryption"
+  ],
+  [
+   42,
+   "Why the super user check can't wait"
+  ],
+  [
+   77,
+   "What the guide and Microsoft Learn give you"
+  ],
+  [
+   125,
+   "What the guide leaves to you"
+  ],
+  [
+   168,
+   "What the protection check writes"
+  ],
+  [
+   211,
+   "A mail flow rule's stage and its mode"
+  ],
+  [
+   245,
+   "Who runs recovery, and what isn't yet specified"
+  ],
+  [
+   284,
+   "Lab 1: run the protection check"
+  ],
+  [
+   330,
+   "Lab 1: the mail flow rule table, and the tests"
+  ],
+  [
+   363,
+   "Lab 2: a test tenant after a rehearsed recovery"
+  ],
+  [
+   400,
+   "Federal requirements and the evidence"
+  ],
+  [
+   438,
+   "Dangers, and the guard for each"
+  ],
+  [
+   466,
+   "Done when: the chapter's checklist"
+  ]
+ ],
+ "DW_IP_06_DLP_Auto_Labeling_Narrated": [
+  [
+   0,
+   "Chapter 06: DLP and Auto-Labeling"
+  ],
+  [
+   42,
+   "Why each policy needs a stage"
+  ],
+  [
+   81,
+   "What the guide and Microsoft Learn give you"
+  ],
+  [
+   125,
+   "What the guide leaves to you"
+  ],
+  [
+   164,
+   "Stages and the modes each one allows"
+  ],
+  [
+   201,
+   "Every exception held to the register"
+  ],
+  [
+   239,
+   "Who approves a move, and what the check can't see"
+  ],
+  [
+   276,
+   "Lab 1: run the DLP check"
+  ],
+  [
+   319,
+   "Lab 1: the exceptions the export holds"
+  ],
+  [
+   357,
+   "Lab 1: the auto-labeling check, and the tests"
+  ],
+  [
+   394,
+   "Lab 2: a ring move before the change is made"
+  ],
+  [
+   430,
+   "Federal requirements and the evidence"
+  ],
+  [
+   467,
+   "Dangers, and the guard for each"
+  ],
+  [
+   498,
+   "Done when: the chapter's checklist"
+  ]
+ ],
+ "DW_IP_07_Audit_Synthetic_Events_Narrated": [
+  [
+   0,
+   "Chapter 07: Audit and the Synthetic Events"
+  ],
+  [
+   38,
+   "Why a synthetic event, not an audit setting"
+  ],
+  [
+   67,
+   "What the guide's Validate step gives you"
+  ],
+  [
+   100,
+   "What Microsoft Learn says about the audit log"
+  ],
+  [
+   139,
+   "What the guide's step leaves to you"
+  ],
+  [
+   168,
+   "The search, written with its test"
+  ],
+  [
+   203,
+   "The audit check: ingestion, retention, timing"
+  ],
+  [
+   247,
+   "Who runs the test, who keeps the record"
+  ],
+  [
+   281,
+   "Lab 1: the kit's folder and a run folder"
+  ],
+  [
+   307,
+   "Lab 1: search for the test, then check audit"
+  ],
+  [
+   342,
+   "Lab 1: read the timing, run the tests"
+  ],
+  [
+   372,
+   "Lab 2: the test in a test tenant"
+  ],
+  [
+   412,
+   "Federal requirements and the evidence"
+  ],
+  [
+   443,
+   "Dangers, and the guard for each"
+  ],
+  [
+   469,
+   "Done when: the chapter's checklist"
+  ]
+ ],
+ "DW_IP_08_Drift_Metrics_Evidence_Narrated": [
+  [
+   0,
+   "Chapter 08: Drift, Metrics and the Monthly Evidence Run"
+  ],
+  [
+   39,
+   "Why drift needs a ticket to pass"
+  ],
+  [
+   69,
+   "The six drift signals to watch first"
+  ],
+  [
+   107,
+   "Twelve metrics, and “not measured”"
+  ],
+  [
+   146,
+   "What Chapter 12 leaves to you"
+  ],
+  [
+   179,
+   "The drift code: signals, severity, tickets"
+  ],
+  [
+   221,
+   "The monthly run and the metrics it computes"
+  ],
+  [
+   252,
+   "The evidence record and the chain"
+  ],
+  [
+   285,
+   "Who runs the month, who answers the drift"
+  ],
+  [
+   314,
+   "Lab 1: compare October with November"
+  ],
+  [
+   348,
+   "Lab 1: the six differences no ticket explains"
+  ],
+  [
+   381,
+   "Lab 1: run the month, with evidence"
+  ],
+  [
+   407,
+   "Lab 1: read the metrics"
+  ],
+  [
+   443,
+   "Lab 1: the chain, the go/no-go, the tests"
+  ],
+  [
+   476,
+   "Lab 2: a month in a test tenant"
+  ],
+  [
+   509,
+   "Federal requirements and the evidence"
+  ],
+  [
+   551,
+   "Dangers, and the checklist"
+  ]
+ ],
+ "DW_IP_09_Deploying_Test_Production_Narrated": [
+  [
+   0,
+   "Chapter 09: Deploying to Test and Production"
+  ],
+  [
+   40,
+   "Why deploying a read-only kit is about trust"
+  ],
+  [
+   69,
+   "App-only for the schedule, delegated for one read"
+  ],
+  [
+   112,
+   "What Microsoft Learn says about the modules"
+  ],
+  [
+   150,
+   "One settings file per environment, no secrets"
+  ],
+  [
+   179,
+   "The preflight's six checks"
+  ],
+  [
+   220,
+   "The scheduled run, and what each stage needs"
+  ],
+  [
+   257,
+   "Who deploys, who owns the schedule"
+  ],
+  [
+   291,
+   "Lab 1: read the settings template"
+  ],
+  [
+   323,
+   "Lab 1: run the runbook's tests"
+  ],
+  [
+   357,
+   "Lab 2: the preflight and one scheduled run"
+  ],
+  [
+   398,
+   "Production: a second settings file and PF-06"
+  ],
+  [
+   427,
+   "Federal requirements and the evidence"
+  ],
+  [
+   458,
+   "Dangers, and the guard for each"
+  ],
+  [
+   493,
+   "Done when: the chapter's checklist"
+  ]
+ ],
  "DW_NPI_01_Inventory_as_Code_Narrated": [
   [
    0,
@@ -11673,6 +12227,60 @@
    "Checklist, and back to the track"
   ]
  ],
+ "Guide_Platform_Host_Narrated": [
+  [
+   0,
+   "The platform host, built and proved"
+  ],
+  [
+   50,
+   "A host built from a list, and checked against it"
+  ],
+  [
+   92,
+   "The host at a glance"
+  ],
+  [
+   138,
+   "GCC Moderate fit, and what the lab proved"
+  ],
+  [
+   188,
+   "One access request, one release manifest"
+  ],
+  [
+   231,
+   "Who does what: the RACI"
+  ],
+  [
+   271,
+   "Step 1 (M-001): the server, folders and firewall"
+  ],
+  [
+   316,
+   "Step 2 (M-002): IIS, Gitea and the reverse proxy"
+  ],
+  [
+   364,
+   "Steps 3 and 4: directory and Entra sign-in"
+  ],
+  [
+   412,
+   "Steps 5 to 7: organization, governance, Arc"
+  ],
+  [
+   459,
+   "Backup, cold restore, and a runner server"
+  ],
+  [
+   506,
+   "Step 8: the interface check"
+  ],
+  [
+   559,
+   "Evidence, requirements, dangers, the unverified"
+  ]
+ ],
  "Guide_Service_Account_Migration_Narrated": [
   [
    0,
@@ -12075,6 +12683,128 @@
    "One evidence file per population, and what's next"
   ]
  ],
+ "IP_Story_One_Tax_Label_Narrated": [
+  [
+   0,
+   "One Tax Label, Every Check"
+  ],
+  [
+   41,
+   "A label is a promise about who can open it"
+  ],
+  [
+   83,
+   "The case: CUI//SP-TAX in the kit's fixtures"
+  ],
+  [
+   128,
+   "Scene 1: who may read what Purview holds"
+  ],
+  [
+   172,
+   "Try it: the role faults and the read path"
+  ],
+  [
+   216,
+   "Check 1: what proves which tenant answered?"
+  ],
+  [
+   241,
+   "Scene 2: one export, one shell at a time"
+  ],
+  [
+   288,
+   "Try it: list the reads, then the manifest"
+  ],
+  [
+   334,
+   "Check 2: a type the tenant doesn't have"
+  ],
+  [
+   356,
+   "Scene 3: the tax class can't find all of itself"
+  ],
+  [
+   398,
+   "Try it: where the tax content is"
+  ],
+  [
+   433,
+   "Check 3: what does 254 items mean?"
+  ],
+  [
+   455,
+   "Who answers for the tax label"
+  ],
+  [
+   500,
+   "Scene 4: the label's rights grow by one person"
+  ],
+  [
+   546,
+   "Try it: the label table and its defaults"
+  ],
+  [
+   586,
+   "Check 4: who can open a tax file now?"
+  ],
+  [
+   609,
+   "Scene 5: someone can decrypt everything"
+  ],
+  [
+   652,
+   "Try it: the mail flow rules by stage"
+  ],
+  [
+   695,
+   "Check 5: is turning the feature off enough?"
+  ],
+  [
+   721,
+   "Scene 6: each policy held to its stage"
+  ],
+  [
+   764,
+   "Try it: auto-labeling and its approval"
+  ],
+  [
+   807,
+   "Check 6: a policy in simulation, as planned"
+  ],
+  [
+   830,
+   "Scene 7: a label removal, seen late"
+  ],
+  [
+   875,
+   "Try it: search the test, then read the timing"
+  ],
+  [
+   913,
+   "Check 7: the event came late. Now what?"
+  ],
+  [
+   937,
+   "Scene 8: October against November"
+  ],
+  [
+   982,
+   "Try it: run the month, then ask for a go"
+  ],
+  [
+   1025,
+   "Check 8: can production start now?"
+  ],
+  [
+   1050,
+   "Scene 9: test, then production"
+  ],
+  [
+   1094,
+   "Try it: the settings template and the runbook"
+  ]
+ ],
  "Infoblox_DDI_Federal_Deep_Dive_Narrated": [
   [
    0,
@@ -12211,6 +12941,102 @@
   [
    1592,
    "Rollout sequence, decisions and next steps"
+  ]
+ ],
+ "Information_Protection_Implementation_Part_1_Narrated": [
+  [
+   0,
+   "Information protection, Part 1: Gates 1 to 6"
+  ],
+  [
+   49,
+   "A published label isn't protected data"
+  ],
+  [
+   93,
+   "What Purview doesn't offer in GCC yet"
+  ],
+  [
+   142,
+   "Twelve gates, and three that come early"
+  ],
+  [
+   189,
+   "Gate owners, roles and the shells"
+  ],
+  [
+   239,
+   "G1: classes, decisions and the inventory"
+  ],
+  [
+   284,
+   "G2: the label taxonomy"
+  ],
+  [
+   331,
+   "G3: publication and defaults"
+  ],
+  [
+   379,
+   "G4: labels on teams, groups and sites"
+  ],
+  [
+   429,
+   "G5: Rights Management and recovery"
+  ],
+  [
+   477,
+   "G6: message encryption"
+  ]
+ ],
+ "Information_Protection_Implementation_Part_2_Narrated": [
+  [
+   0,
+   "Information protection, Part 2: Gates 7 to 12"
+  ],
+  [
+   49,
+   "Where protection meets the workloads"
+  ],
+  [
+   89,
+   "GCC availability for Gates 7 to 12"
+  ],
+  [
+   135,
+   "Who owns Gates 7 to 12"
+  ],
+  [
+   177,
+   "G7: SharePoint and OneDrive"
+  ],
+  [
+   224,
+   "G8: DLP and endpoint DLP"
+  ],
+  [
+   269,
+   "G9: auto-labeling and sensitive types"
+  ],
+  [
+   317,
+   "G10: audit, insider risk, communication"
+  ],
+  [
+   361,
+   "G11: AI data security"
+  ],
+  [
+   409,
+   "G12: operations and evidence"
+  ],
+  [
+   456,
+   "Synthetic events, end to end"
+  ],
+  [
+   502,
+   "Requirements, dangers and the unverified"
   ]
  ],
  "Non_Person_Identity_Implementation_Part_1_Narrated": [

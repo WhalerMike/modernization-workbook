@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.538
+Here's the drift code.
+
+2
+00:00:01.538 --> 00:00:05.944
+A configuration file lists, for each
+exported file, the properties compared,
+
+3
+00:00:05.944 --> 00:00:10.188
+and the signal each difference raises,
+with its severity from the ladder.
+
+4
+00:00:10.188 --> 00:00:15.000
+P 1 halts and alerts; P 2 goes to the
+platform owner within a business day.
+
+5
+00:00:15.000 --> 00:00:20.085
+Two refinements: a D L P policy leaving
+enforcement raises enforcement off,
+
+6
+00:00:20.085 --> 00:00:22.627
+and the super user feature turning on,
+
+7
+00:00:22.627 --> 00:00:26.400
+a super user appearing, or
+audit turning off all raise P 1.
+
+8
+00:00:26.400 --> 00:00:31.812
+A change to any policy the plan lists as a
+Copilot policy raises the Copilot signal.
+
+9
+00:00:31.812 --> 00:00:35.895
+Then one drift row per difference:
+pass with the ticket that explains it,
+
+10
+00:00:35.895 --> 00:00:38.400
+fail with the signal's
+action when none does.

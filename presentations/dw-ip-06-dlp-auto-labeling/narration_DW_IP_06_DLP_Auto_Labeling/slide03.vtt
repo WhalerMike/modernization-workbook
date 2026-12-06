@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.625
+Here's the starting point.
+
+2
+00:00:01.625 --> 00:00:06.300
+The guide's gate 8 lists the D L P
+policies with their mode, and their rules.
+
+3
+00:00:06.300 --> 00:00:11.158
+It passes when each outcome's production
+policy is enabled, retired ring policies
+
+4
+00:00:11.158 --> 00:00:15.587
+are disabled, and nothing is in a test
+mode the rollout plan doesn't put there.
+
+5
+00:00:15.587 --> 00:00:17.872
+Gate 9 lists the auto-labeling policies,
+
+6
+00:00:17.872 --> 00:00:21.263
+and none may be enabled without
+the policy owner's approval.
+
+7
+00:00:21.263 --> 00:00:25.409
+Microsoft Learn gives the four
+modes both kinds of policy use:
+
+8
+00:00:25.409 --> 00:00:29.312
+enable, disable, test with
+notifications, and test without.
+
+9
+00:00:29.312 --> 00:00:33.216
+And Learn's G C C planning page
+lists D L P for files, email,
+
+10
+00:00:33.216 --> 00:00:37.900
+Teams and endpoints, and service-side
+auto-labeling, as available.
+
+11
+00:00:37.900 --> 00:00:39.840
+Simulation mode isn't listed.

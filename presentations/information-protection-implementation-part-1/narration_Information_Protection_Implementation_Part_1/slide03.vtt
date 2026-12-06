@@ -1,0 +1,63 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.625
+What does Purview offer in G C C?
+
+2
+00:00:02.625 --> 00:00:06.857
+Microsoft Learn's G C C planning
+page, read in late November 2026,
+
+3
+00:00:06.857 --> 00:00:10.150
+lists most of what the
+design needs as available.
+
+4
+00:00:10.150 --> 00:00:14.015
+Six features aren't: the default
+label for a SharePoint library,
+
+5
+00:00:14.015 --> 00:00:18.772
+authentication context through site
+labels, Teams data in content explorer,
+
+6
+00:00:18.772 --> 00:00:23.158
+client-side auto-labeling on Office
+mobile apps, a retention period per
+
+7
+00:00:23.158 --> 00:00:28.212
+communication compliance policy, and AI
+data security beyond Microsoft Copilot.
+
+8
+00:00:28.212 --> 00:00:31.831
+Each gets a decision record that
+names its compensating control,
+
+9
+00:00:31.831 --> 00:00:33.774
+and none counts as a failed control.
+
+10
+00:00:33.774 --> 00:00:37.762
+A few more aren't listed at all, so
+the guide says not yet specified.
+
+11
+00:00:37.762 --> 00:00:39.275
+That doesn't mean available.
+
+12
+00:00:39.275 --> 00:00:42.123
+Microsoft says the status
+is subject to change,
+
+13
+00:00:42.123 --> 00:00:44.830
+so read the page again
+at every reassessment.

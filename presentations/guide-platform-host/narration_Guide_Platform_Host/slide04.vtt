@@ -1,0 +1,67 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.400
+Where does it sit in G C C Moderate?
+
+2
+00:00:02.400 --> 00:00:06.347
+The host is on premises, inside
+the agency's own boundary,
+
+3
+00:00:06.347 --> 00:00:09.475
+so it isn't a cloud service
+with a G C C listing.
+
+4
+00:00:09.475 --> 00:00:11.875
+Two planes reach Microsoft's clouds.
+
+5
+00:00:11.875 --> 00:00:16.218
+Entra sign-in uses the tenant the G
+C C Moderate subscription pairs with,
+
+6
+00:00:16.218 --> 00:00:19.162
+which Microsoft Learn says
+runs in Azure public.
+
+7
+00:00:19.162 --> 00:00:23.194
+Azure Arc, Azure Monitor and Blob
+storage run in commercial Azure,
+
+8
+00:00:23.194 --> 00:00:26.851
+recorded as a documented
+exception with a risk acceptance.
+
+9
+00:00:26.851 --> 00:00:28.225
+What did the lab prove?
+
+10
+00:00:28.225 --> 00:00:33.162
+It builds the single-host profile from the
+pinned manifest on a fresh Windows Server
+
+11
+00:00:33.162 --> 00:00:37.534
+2025 runner, runs the check in both
+PowerShell editions, pushes through I I S,
+
+12
+00:00:37.534 --> 00:00:41.413
+and opens a second listener on
+purpose to show the check finding it.
+
+13
+00:00:41.413 --> 00:00:43.835
+With no domain and no tenant, the sign-in,
+
+14
+00:00:43.835 --> 00:00:46.870
+Arc and managed service
+account steps aren't run.

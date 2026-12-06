@@ -1,0 +1,586 @@
+{
+ "1": [
+  [
+   0.1,
+   5.9,
+   "Welcome to Building Information Protection, a developer workbook in the Federal Modernization Workbook."
+  ],
+  [
+   5.95,
+   4.2,
+   "This is Chapter 8: drift, metrics and the monthly evidence run."
+  ],
+  [
+   10.15,
+   2.475,
+   "Drift is a difference no one can explain."
+  ],
+  [
+   12.625,
+   4.463,
+   "The audit log says who changed it; the drift run says that nobody approved it."
+  ],
+  [
+   17.087,
+   12.312,
+   "We'll start from the drift signals and metrics the program sets, read the code that compares two exports, the monthly run and the evidence chain, and walk two labs, including a month with six unexplained changes."
+  ],
+  [
+   29.4,
+   5.675,
+   "The chapter has been reviewed and approved; the code is illustrative, tested against fixtures."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   2.175,
+   "Why does drift need a ticket to pass?"
+  ],
+  [
+   2.225,
+   4.513,
+   "Because a change in itself isn't the problem; a change nobody approved is."
+  ],
+  [
+   6.737,
+   2.212,
+   "The audit log says who changed something."
+  ],
+  [
+   8.95,
+   2.625,
+   "The drift run says that nobody approved it."
+  ],
+  [
+   11.575,
+   9.637,
+   "By the end of this chapter you can say what changed in Purview this month, which changes were approved, what the metrics are, and that the evidence hasn't been altered since it was recorded."
+  ],
+  [
+   21.212,
+   5.237,
+   "It's for the developer who owns the monthly run, and the security officer who files its evidence."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   8.213,
+   "The Information Protection book defines drift as any difference between today's export and the last approved one that no change ticket explains."
+  ],
+  [
+   8.262,
+   4.675,
+   "It names six signals to watch first, because each weakens protection quietly."
+  ],
+  [
+   12.938,
+   2.913,
+   "A policy back in a test mode, or disabled."
+  ],
+  [
+   15.85,
+   3.4,
+   "A label's rights widened, or its encryption turned off."
+  ],
+  [
+   19.25,
+   3.413,
+   "A label removed from a policy, or a scope narrowed."
+  ],
+  [
+   22.663,
+   2.212,
+   "The super user feature turned on."
+  ],
+  [
+   24.875,
+   1.425,
+   "Audit turned off."
+  ],
+  [
+   26.3,
+   2.263,
+   "And a Copilot policy changed."
+  ],
+  [
+   28.562,
+   5.537,
+   "The Governance, Drift and Evidence book owns the drift engine itself, and its severity ladder."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   11.863,
+   "The same chapter lists twelve metrics, and sets one rule: a metric that depends on a feature the tenant isn't licensed for, or that its cloud doesn't have, is reported as not measured, never as zero."
+  ],
+  [
+   11.912,
+   9.225,
+   "Microsoft Learn adds one fact the code depends on: changes to auditing are themselves audited, so a search for the audit configuration operation finds them."
+  ],
+  [
+   21.137,
+   4.65,
+   "And keep this in mind: the drift run is a backstop, not the first alarm."
+  ],
+  [
+   25.788,
+   8.613,
+   "The audit log records Purview changes as they happen, and a detection for a policy-mode change belongs with the Security Operations and Telemetry book."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   1.387,
+   "What does that leave to you?"
+  ],
+  [
+   1.438,
+   1.137,
+   "Three things."
+  ],
+  [
+   2.575,
+   5.737,
+   "The comparison itself, item by item and property by property, for each exported file."
+  ],
+  [
+   8.312,
+   1.438,
+   "What explained means."
+  ],
+  [
+   9.75,
+   10.725,
+   "The kit's change list names a ticket, the file, the item and the approval date, and a difference is explained only when a ticket for that file and item was approved between the two exports."
+  ],
+  [
+   20.475,
+   2.812,
+   "And which metrics the configuration can give at all."
+  ],
+  [
+   23.288,
+   5.65,
+   "Most of the twelve need alert dispositions, test records or content data, not configuration."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   1.438,
+   "Here's the drift code."
+  ],
+  [
+   1.488,
+   8.7,
+   "A configuration file lists, for each exported file, the properties compared, and the signal each difference raises, with its severity from the ladder."
+  ],
+  [
+   10.188,
+   4.812,
+   "P 1 halts and alerts; P 2 goes to the platform owner within a business day."
+  ],
+  [
+   15.0,
+   11.4,
+   "Two refinements: a D L P policy leaving enforcement raises enforcement off, and the super user feature turning on, a super user appearing, or audit turning off all raise P 1."
+  ],
+  [
+   26.4,
+   5.412,
+   "A change to any policy the plan lists as a Copilot policy raises the Copilot signal."
+  ],
+  [
+   31.812,
+   6.575,
+   "Then one drift row per difference: pass with the ticket that explains it, fail with the signal's action when none does."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   5.275,
+   "The monthly run runs every check from Chapters 1 to 7, then drift, then the metrics."
+  ],
+  [
+   5.325,
+   5.463,
+   "For each check, plan conformance is the passing rows out of all the passing and failing rows."
+  ],
+  [
+   10.787,
+   6.987,
+   "Three of the twelve metrics come from the run: synthetic events found in time, unexplained drift, and expired exceptions."
+  ],
+  [
+   17.775,
+   4.912,
+   "The other nine are reported as not computed by the kit, each with where its data comes from."
+  ],
+  [
+   22.688,
+   4.075,
+   "That's the rule from the program: never a zero for something nothing measured."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   3.263,
+   "With an evidence path, each run folder is recorded."
+  ],
+  [
+   3.312,
+   6.65,
+   "The record holds the step's controls and indicators, taken from the kit's requirements file, which carries the guide's pairs."
+  ],
+  [
+   9.963,
+   2.138,
+   "It holds the run's own check result."
+  ],
+  [
+   12.1,
+   5.7,
+   "And it holds every file's hash, and the hash of the record before it, so the records form a chain."
+  ],
+  [
+   17.8,
+   3.062,
+   "The evidence check verifies the folder and the chain."
+  ],
+  [
+   20.863,
+   5.638,
+   "Add the test stage, and it also asks whether every step the test stage needs has a record whose run passed."
+  ],
+  [
+   26.5,
+   3.225,
+   "The evidence tests and the chapter's tagged tests cover it."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   1.113,
+   "Who's involved?"
+  ],
+  [
+   1.163,
+   2.138,
+   "The developer owns the monthly run."
+  ],
+  [
+   3.3,
+   8.287,
+   "The platform owner gets P 2 drift within a business day, and keeps the change list up to date with every Purview change, by file and item."
+  ],
+  [
+   11.588,
+   5.213,
+   "The security officer files the evidence, and checks the folder before it goes to the assessor."
+  ],
+  [
+   16.8,
+   7.45,
+   "And a drift that weakens C U I protection isn't routine: it goes to the authorizing official as a possible significant change."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   7.088,
+   "Lab 1 needs PowerShell 7 point 1 or later with Pester 5, and a run folder, as in the earlier chapters."
+  ],
+  [
+   7.138,
+   3.625,
+   "Step 1 compares October's approved export with November's."
+  ],
+  [
+   10.762,
+   1.938,
+   "Step 2 reads the differences."
+  ],
+  [
+   12.7,
+   0.85,
+   "Eight of them."
+  ],
+  [
+   13.55,
+   9.787,
+   "Two pass, because a ticket explains them: one widened the C U I Basic label's rights to tenant users, and one set the information protection audit retention to a year."
+  ],
+  [
+   23.337,
+   1.613,
+   "Six fail with no ticket."
+  ],
+  [
+   24.95,
+   5.688,
+   "And two of those are P 1: the super user feature turned on, with a standing super user added."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   1.575,
+   "Here are the six that fail."
+  ],
+  [
+   1.625,
+   3.638,
+   "The retired D L P policy is back in simulation."
+  ],
+  [
+   5.263,
+   2.288,
+   "Auto-labeling batch 2 was turned on."
+  ],
+  [
+   7.55,
+   3.975,
+   "A person was added to the rights of the C U I Specified label."
+  ],
+  [
+   11.525,
+   3.0,
+   "A label was dropped from the production label policy."
+  ],
+  [
+   14.525,
+   5.025,
+   "And, at P 1, the super user feature was turned on, with a standing super user."
+  ],
+  [
+   19.55,
+   2.6,
+   "Each failing row carries the signal's action."
+  ],
+  [
+   22.15,
+   6.5,
+   "For the super user, it's a standing ability to decrypt everything, so disable it unless a recovery ticket is open."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   6.075,
+   "Step 3 runs the month, with evidence: every check, drift and the metrics, each recorded."
+  ],
+  [
+   6.125,
+   2.013,
+   "Nine runs, nine records."
+  ],
+  [
+   8.137,
+   10.725,
+   "Every check reports failures, because the fixtures carry the faults the earlier chapters found: one in access, four in labels, four in protection, six in drift, and so on."
+  ],
+  [
+   18.863,
+   2.65,
+   "Only the metrics run passes its own check."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   1.988,
+   "Step 4 reads the metrics."
+  ],
+  [
+   2.038,
+   6.362,
+   "Plan conformance per check: two of three for access, nine of thirteen for labels, four of five for audit."
+  ],
+  [
+   8.4,
+   1.788,
+   "Then the three the kit computes."
+  ],
+  [
+   10.188,
+   4.525,
+   "Two synthetic events of three found in time; that's the late event from Chapter 7."
+  ],
+  [
+   14.713,
+   1.825,
+   "Six unexplained drifts."
+  ],
+  [
+   16.538,
+   2.1,
+   "One expired exception of three."
+  ],
+  [
+   18.637,
+   12.037,
+   "And then the nine metrics the kit says plainly it doesn't compute, each with where its number lives: the site list, content explorer, alert dispositions, the alert queue's timestamps, the quarterly test records."
+  ],
+  [
+   30.675,
+   1.312,
+   "Never as zero."
+  ]
+ ],
+ "14": [
+  [
+   0.1,
+   2.087,
+   "Step 5 checks the evidence."
+  ],
+  [
+   2.138,
+   4.725,
+   "Thirty-eight files match their hashes, and the nine records form an unbroken chain."
+  ],
+  [
+   6.862,
+   3.925,
+   "Then it asks for the test stage's go or no-go, and that fails."
+  ],
+  [
+   10.787,
+   5.688,
+   "The pre-flight and export steps have no record in this folder, and every check that ran found something."
+  ],
+  [
+   16.475,
+   1.95,
+   "The command exits with an error."
+  ],
+  [
+   18.425,
+   3.475,
+   "A run that found problems is evidence, but it isn't a go."
+  ],
+  [
+   21.9,
+   3.975,
+   "Step 6 runs the evidence tests: fifteen pass, none fail."
+  ],
+  [
+   25.875,
+   3.438,
+   "Nothing to clean up; the run's results stay in its own folder."
+  ]
+ ],
+ "15": [
+  [
+   0.1,
+   5.162,
+   "Lab 2 uses a test tenant, never production, and two exports at least a day apart."
+  ],
+  [
+   5.213,
+   6.088,
+   "Between them, change one policy's mode under a test change record, and add that record to your change list."
+  ],
+  [
+   11.3,
+   4.088,
+   "Compare the two exports: the policy change passes, with your ticket."
+  ],
+  [
+   15.387,
+   4.287,
+   "Now remove the ticket from the change list and run it again: it fails."
+  ],
+  [
+   19.675,
+   2.388,
+   "Then run the month with evidence, and check it."
+  ],
+  [
+   22.062,
+   5.0,
+   "To back it out, return the policy to its earlier mode under the same test change record."
+  ],
+  [
+   27.062,
+   1.938,
+   "The run itself changed nothing."
+  ]
+ ],
+ "16": [
+  [
+   0.1,
+   8.85,
+   "Here's what the run supports, from nist's catalog: configuration change control, and continuous monitoring, with the one fed-ramp indicator the chapter pairs with them."
+  ],
+  [
+   8.9,
+   6.362,
+   "The security officer keeps the drift file, the metrics, the records, the records index and the hash file."
+  ],
+  [
+   15.262,
+   10.2,
+   "The chapter is careful here: it leaves out a second indicator, S V C A C M, because its related controls are C M 2 and its enhancements, not these two."
+  ],
+  [
+   25.462,
+   5.275,
+   "The run supports these controls; the agency's assessor decides whether each is satisfied."
+  ],
+  [
+   30.738,
+   7.188,
+   "The indicators are fed-ramp's, for cloud service providers; the agency uses them as a vocabulary for its own evidence."
+  ]
+ ],
+ "17": [
+  [
+   0.1,
+   1.8,
+   "Last, the dangers."
+  ],
+  [
+   1.85,
+   5.5,
+   "A ticket written after the fact to clear drift: the ticket must be approved between the two exports."
+  ],
+  [
+   7.35,
+   5.588,
+   "A metric shown as zero when nothing measured it: the kit says not computed, and names the source."
+  ],
+  [
+   12.938,
+   6.3,
+   "Evidence edited after it was recorded: the hash file and the record chain, so the check fails on any change."
+  ],
+  [
+   19.238,
+   5.938,
+   "And a drift that weakens C U I protection handled as routine: it goes to the authorizing official."
+  ],
+  [
+   25.175,
+   9.675,
+   "The checklist: keep the change list, schedule the monthly run, explain or reverse unexplained drift within a business day, and check the evidence before the assessor sees it."
+  ],
+  [
+   34.85,
+   3.587,
+   "Next, Chapter 9: deploying to test and production."
+  ],
+  [
+   38.438,
+   1.262,
+   "Thanks for watching."
+  ]
+ ]
+}

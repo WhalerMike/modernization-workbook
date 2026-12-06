@@ -1,0 +1,60 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.625
+Here's the starting point.
+
+2
+00:00:01.625 --> 00:00:05.588
+The guide's gate 2 lists the
+labels by priority and saves them;
+
+3
+00:00:05.588 --> 00:00:10.725
+gate 3 lists each label policy with its
+labels, scope, exclusions and settings.
+
+4
+00:00:10.725 --> 00:00:15.431
+Both passes are a comparison with the
+design: one row per designed label,
+
+5
+00:00:15.431 --> 00:00:19.100
+in order, with no extra label,
+and each policy as designed.
+
+6
+00:00:19.100 --> 00:00:22.388
+Microsoft Learn adds the
+details the code depends on.
+
+7
+00:00:22.388 --> 00:00:25.486
+A label's rights are
+written as identity, colon,
+
+8
+00:00:25.486 --> 00:00:28.749
+rights, for users, mail-enabled
+groups or domains.
+
+9
+00:00:28.749 --> 00:00:31.886
+Default and mandatory
+settings are set per policy,
+
+10
+00:00:31.886 --> 00:00:34.425
+and the default label
+is named by its GUID.
+
+11
+00:00:34.425 --> 00:00:38.731
+And Learn's G C C planning page
+lists manual and mandatory labels,
+
+12
+00:00:38.731 --> 00:00:41.740
+and labels for groups
+and sites, as available.

@@ -1,0 +1,52 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.625
+Here's the heart of the check.
+
+2
+00:00:01.625 --> 00:00:06.200
+A function maps each stage to the modes
+Microsoft Learn gives for both cmdlets.
+
+3
+00:00:06.200 --> 00:00:10.113
+A policy in simulation may test
+with or without notifications.
+
+4
+00:00:10.113 --> 00:00:13.288
+At the notify stage, it
+tests with notifications.
+
+5
+00:00:13.288 --> 00:00:15.237
+At enforce, it's enabled.
+
+6
+00:00:15.237 --> 00:00:17.200
+Retired, it's disabled.
+
+7
+00:00:17.200 --> 00:00:20.053
+A planned policy missing
+from the export fails,
+
+8
+00:00:20.053 --> 00:00:23.125
+and so does an exported
+policy the plan doesn't name.
+
+9
+00:00:23.125 --> 00:00:25.125
+And the message says which way it moved.
+
+10
+00:00:25.125 --> 00:00:29.588
+Enabled early reads: enforcing
+without the approval the plan records.
+
+11
+00:00:29.588 --> 00:00:33.840
+Out of enable while the stage is
+enforce reads: enforcement is off.

@@ -1,0 +1,480 @@
+{
+ "1": [
+  [
+   0.1,
+   5.9,
+   "Welcome to Building Information Protection, a developer workbook in the Federal Modernization Workbook."
+  ],
+  [
+   5.95,
+   4.013,
+   "This is Chapter 4: labels, policies and containers."
+  ],
+  [
+   9.963,
+   3.0,
+   "A label is a promise about who can open the content."
+  ],
+  [
+   12.963,
+   4.925,
+   "When the rights quietly grow by one person, the label still says the same thing on the screen."
+  ],
+  [
+   17.887,
+   6.925,
+   "The guide's pass is that the export matches the design table, and this chapter's code makes that comparison line by line."
+  ],
+  [
+   24.812,
+   9.488,
+   "We'll start from the guide's validate step, read what the label check writes, and walk two labs: one on fixtures that finds four faults, and one against a test tenant."
+  ],
+  [
+   34.3,
+   5.675,
+   "The chapter has been reviewed and approved; the code is illustrative, tested against fixtures."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   2.312,
+   "Why does a label need code behind it?"
+  ],
+  [
+   2.362,
+   6.775,
+   "Because a label is a promise about who can open the content, and nothing on the screen changes when that promise quietly widens."
+  ],
+  [
+   9.137,
+   10.688,
+   "By the end of this chapter you can say, label by label and policy by policy, where the tenant differs from the design: the taxonomy and the publishing table in the book Information Protection."
+  ],
+  [
+   19.825,
+   6.688,
+   "It's written for the developer who owns the label checks, and for the platform owner who keeps the plan the export is checked against."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   1.525,
+   "Here's the starting point."
+  ],
+  [
+   1.575,
+   9.15,
+   "The guide's gate 2 lists the labels by priority and saves them; gate 3 lists each label policy with its labels, scope, exclusions and settings."
+  ],
+  [
+   10.725,
+   8.375,
+   "Both passes are a comparison with the design: one row per designed label, in order, with no extra label, and each policy as designed."
+  ],
+  [
+   19.1,
+   3.288,
+   "Microsoft Learn adds the details the code depends on."
+  ],
+  [
+   22.387,
+   6.362,
+   "A label's rights are written as identity, colon, rights, for users, mail-enabled groups or domains."
+  ],
+  [
+   28.75,
+   5.675,
+   "Default and mandatory settings are set per policy, and the default label is named by its GUID."
+  ],
+  [
+   34.425,
+   7.312,
+   "And Learn's G C C planning page lists manual and mandatory labels, and labels for groups and sites, as available."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   1.387,
+   "What does that leave to you?"
+  ],
+  [
+   1.438,
+   6.537,
+   "First, the design as data: the plan holds the design table, its labels and its label policies."
+  ],
+  [
+   7.975,
+   1.95,
+   "Second, rights holders."
+  ],
+  [
+   9.925,
+   8.412,
+   "A label's rights are a list of identity and rights pairs, so the check compares the identities, and a person added beside the holders group fails."
+  ],
+  [
+   18.337,
+   10.688,
+   "The book Information Protection says rights go to groups or the domain, never to individuals, and Microsoft Learn notes that Rights Management doesn't support security groups that aren't email-enabled."
+  ],
+  [
+   29.025,
+   8.512,
+   "Third, the default label settings in a policy carry a label's GUID, not its name, so the check resolves names to GUIDs from the same export."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   4.55,
+   "The label check reads the plan and the snapshot and writes one row per check."
+  ],
+  [
+   4.6,
+   11.762,
+   "One row per planned label: does it exist, by name, display name or GUID; is encryption on or off; what's the header text; who holds the rights; and any other property the plan names."
+  ],
+  [
+   16.363,
+   8.85,
+   "A label the plan doesn't have fails, and the message carries the book's rule: unpublish it, or add it to the plan with a decision record, but never delete it."
+  ],
+  [
+   25.212,
+   2.3,
+   "Another row checks the priority order."
+  ],
+  [
+   27.512,
+   9.512,
+   "Then one row per planned policy: its labels, missing and extra, its scope, its exclusion group and each planned setting, and a last row for the policies' order."
+  ],
+  [
+   37.025,
+   2.35,
+   "The label table is written alongside."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   2.55,
+   "Two parts of the check deserve a closer look."
+  ],
+  [
+   2.6,
+   9.713,
+   "Container labels, the labels for sites and groups, carry properties the plan names, such as whether guests are allowed in, and the check compares each one exactly as written."
+  ],
+  [
+   12.312,
+   1.7,
+   "And a policy's settings."
+  ],
+  [
+   14.012,
+   8.238,
+   "Microsoft Learn sets the default label and mandatory labeling per policy, through its advanced settings, and names the default label by its GUID."
+  ],
+  [
+   22.25,
+   7.95,
+   "So the plan names the label for documents, for Outlook and for Teams, and the check turns each name into the GUID the export holds before comparing."
+  ],
+  [
+   30.2,
+   5.112,
+   "Mandatory labeling, for documents and for Teams, is compared like any other setting."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   1.113,
+   "Who's involved?"
+  ],
+  [
+   1.163,
+   2.25,
+   "The developer owns the label checks."
+  ],
+  [
+   3.413,
+   7.175,
+   "The platform owner keeps the plan, and fills it from the design table and the decision records, never by copying the tenant."
+  ],
+  [
+   10.588,
+   6.675,
+   "Every failing row is either a plan to correct, or a label to change through the book's procedure, under a change record."
+  ],
+  [
+   17.262,
+   1.762,
+   "Two cautions from the chapter."
+  ],
+  [
+   19.025,
+   9.537,
+   "Microsoft Learn's pages for the two listing cmdlets don't list their output properties, so the fixtures use the parameter names, and Chapter 2's second lab is where you confirm them."
+  ],
+  [
+   28.562,
+   1.7,
+   "And the check reads the design."
+  ],
+  [
+   30.262,
+   5.325,
+   "It doesn't test that a label behaves, that a holder can open it and a non-holder is refused."
+  ],
+  [
+   35.587,
+   1.962,
+   "Those are the book's manual tests."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   3.525,
+   "Lab 1 runs on the kit's fictional fixtures, with no tenant."
+  ],
+  [
+   3.575,
+   5.763,
+   "In PowerShell 7, in the kit's folder, make the run's results folder, then run the label check."
+  ],
+  [
+   9.338,
+   2.413,
+   "Thirteen rows, and four fail."
+  ],
+  [
+   11.75,
+   7.55,
+   "The C U I specified tax label's rights go to the holders group and to one person, j dot doe, whom the plan doesn't have."
+  ],
+  [
+   19.3,
+   4.638,
+   "The C U I Specified site label lets guests in, where the plan says it shouldn't."
+  ],
+  [
+   23.938,
+   8.912,
+   "A legacy label, Confidential, is in the tenant but not in the plan, and the message says unpublish it or add it with a decision record, never delete it."
+  ],
+  [
+   32.85,
+   4.812,
+   "And the production policy no longer publishes the C U I Specified site label."
+  ],
+  [
+   37.663,
+   3.288,
+   "The priority order passes, and so do the defaults."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   2.587,
+   "Step 2 reads the label table the check wrote."
+  ],
+  [
+   2.638,
+   8.15,
+   "Eight labels, in priority order from zero to seven: three for content without encryption, two that encrypt, and three site labels."
+  ],
+  [
+   10.787,
+   4.525,
+   "C U I Basic encrypts, with the header C U I and rights to the whole domain."
+  ],
+  [
+   15.312,
+   8.825,
+   "The C U I specified tax label encrypts too, and its rights column is where the fault shows: the holders group, and beside it, one person."
+  ],
+  [
+   24.137,
+   4.062,
+   "That's exactly the kind of change that leaves the label looking the same on the screen."
+  ],
+  [
+   28.2,
+   3.962,
+   "This table, with each label's findings, is what the evidence keeps."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   6.7,
+   "Step 3 shows a policy's settings the way the export holds them: five strings, each a key and a value."
+  ],
+  [
+   6.75,
+   1.825,
+   "Mandatory labeling is on."
+  ],
+  [
+   8.575,
+   5.6,
+   "The default label for documents and for Outlook is one GUID, and the default for Teams is another."
+  ],
+  [
+   14.175,
+   9.75,
+   "The plan names three of these by label name, and the check resolves each name to its GUID from the same export: here, Internal and Internal site, so the defaults pass."
+  ],
+  [
+   23.925,
+   6.612,
+   "Step 4 runs the chapter's tests, which cover the four faults and the GUID resolution: two passed, none failed."
+  ],
+  [
+   30.538,
+   3.188,
+   "Nothing to clean up; the results stay in the run folder."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   6.787,
+   "Lab 2 uses a test tenant, never production, where the taxonomy has been built following the book Information Protection."
+  ],
+  [
+   6.838,
+   3.725,
+   "Your settings file names your plan, filled from the design table."
+  ],
+  [
+   10.562,
+   3.487,
+   "Export the test tenant, then compare the export with the plan."
+  ],
+  [
+   14.05,
+   6.675,
+   "Every failing row is either a plan to correct, or a label to change through the book's procedure, under a change record."
+  ],
+  [
+   20.725,
+   3.212,
+   "And never delete a label to make the extra-label row pass."
+  ],
+  [
+   23.938,
+   5.537,
+   "Back it out by removing the output folder: the check only reads, so nothing changed in the tenant."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   9.738,
+   "Here's what this check supports, from nist's control catalog: security and privacy attributes, media marking, access enforcement, and information sharing."
+  ],
+  [
+   9.787,
+   6.162,
+   "The information system security officer keeps the label table and the results, with the plan they were checked against."
+  ],
+  [
+   15.95,
+   2.638,
+   "The row names no key security indicator."
+  ],
+  [
+   18.587,
+   8.312,
+   "The chapter checked the pairings in the book Governance, Drift & Evidence, and the indicators it considered don't list these controls, so none is named."
+  ],
+  [
+   26.9,
+   6.575,
+   "And as always, the check supports these controls; the agency's assessor decides whether a control is satisfied."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   1.25,
+   "What can go wrong?"
+  ],
+  [
+   1.3,
+   2.925,
+   "Deleting a label to clear the extra-label failure."
+  ],
+  [
+   4.225,
+   5.412,
+   "Don't: unpublish it, or add it to the plan, because content keeps the label's meaning."
+  ],
+  [
+   9.637,
+   3.413,
+   "Changing a container label's group settings after it's published."
+  ],
+  [
+   13.05,
+   8.65,
+   "The change isn't applied to groups that already carry the label, as the book Security Operations and Telemetry explains, so plan a new label instead."
+  ],
+  [
+   21.7,
+   2.087,
+   "And copying the plan from the tenant."
+  ],
+  [
+   23.788,
+   3.337,
+   "Then the check passes by definition, and proves nothing."
+  ],
+  [
+   27.125,
+   3.45,
+   "Fill the plan from the design table and the decision records."
+  ]
+ ],
+ "14": [
+  [
+   0.1,
+   1.575,
+   "Here's what done looks like."
+  ],
+  [
+   1.625,
+   3.712,
+   "The plan's labels and policies are filled from the design table."
+  ],
+  [
+   5.338,
+   5.412,
+   "The label and policy rows pass on the test tenant, or each failure has a change record."
+  ],
+  [
+   10.75,
+   5.625,
+   "And the label table is filed as the configured evidence for security attributes and media marking."
+  ],
+  [
+   16.375,
+   9.125,
+   "Next, Chapter 5 turns to the protection side: the Rights Management service, the super user feature, message encryption, and the mail flow rules."
+  ],
+  [
+   25.5,
+   1.262,
+   "Thanks for watching."
+  ]
+ ]
+}

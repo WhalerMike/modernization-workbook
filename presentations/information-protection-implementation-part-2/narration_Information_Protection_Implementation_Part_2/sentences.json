@@ -1,0 +1,446 @@
+{
+ "1": [
+  [
+   0.1,
+   8.537,
+   "Welcome to Part 2 of the narrated briefing for Information Protection with Microsoft Purview, a companion guide in the Federal Modernization Workbook."
+  ],
+  [
+   8.588,
+   2.425,
+   "The guide has been reviewed and approved."
+  ],
+  [
+   11.012,
+   7.35,
+   "Part 1 set up the classes, the labels, their publication, the container labels, Rights Management and message encryption."
+  ],
+  [
+   18.363,
+   9.912,
+   "Part 2 takes Gates 7 to 12: SharePoint and OneDrive, D L P, auto-labeling, audit and insider risk, A I, and operations."
+  ],
+  [
+   28.275,
+   7.362,
+   "Then the synthetic events that prove the monitoring works end to end, the requirements, the dangers, and what couldn't be verified."
+  ],
+  [
+   35.638,
+   5.6,
+   "The facts come from Microsoft Learn, read in November 2026, and nothing was run in a tenant."
+  ],
+  [
+   41.237,
+   4.062,
+   "We'll go in four parts: why, what, who, and how."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   2.0,
+   "Why do the last six gates matter?"
+  ],
+  [
+   2.05,
+   7.775,
+   "Because labels and encryption only protect what the services can still read, search and check, and only what the agency can see happening."
+  ],
+  [
+   9.825,
+   2.55,
+   "That's why three of these gates shape the whole order."
+  ],
+  [
+   12.375,
+   7.95,
+   "SharePoint and OneDrive can't read encrypted files until label integration is on, so Gate 7 comes before auto-labeling scans."
+  ],
+  [
+   20.325,
+   7.075,
+   "Every later check searches the audit log, so Gate 10's first step, confirming that auditing is on, happens in week one."
+  ],
+  [
+   27.4,
+   8.8,
+   "And Gate 12 makes it last: a dated baseline every month, compared with the last approved one, where every difference no change ticket explains is drift."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   2.462,
+   "What does G C C offer for these gates?"
+  ],
+  [
+   2.513,
+   2.763,
+   "Co-authoring on encrypted files is available."
+  ],
+  [
+   5.275,
+   7.588,
+   "SharePoint's label integration isn't listed on its own, though the features that depend on it are, so the guide says confirm it in the test tenant."
+  ],
+  [
+   12.863,
+   11.325,
+   "D L P for SharePoint, OneDrive, email and Teams, and endpoint D L P, are available; simulation mode isn't listed, so the program treats test mode as the pilot either way."
+  ],
+  [
+   24.188,
+   7.588,
+   "Service-side auto-labeling and exact data match are available; named entity types and new Exchange conditions are still in development."
+  ],
+  [
+   31.775,
+   4.138,
+   "Both audit tiers, with one- and ten-year retention, are available."
+  ],
+  [
+   35.913,
+   5.85,
+   "And Purview's A I data security sees only Microsoft Copilot and supported A I sites."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   1.462,
+   "Who owns these gates?"
+  ],
+  [
+   1.512,
+   5.312,
+   "The platform owner runs every one of them, with someone else at the decisions that aren't theirs to make."
+  ],
+  [
+   6.825,
+   3.212,
+   "The security monitor joins for D L P alerts."
+  ],
+  [
+   10.037,
+   7.362,
+   "Each data class's policy owner approves every auto-labeling policy's move into labeling, and the labels kept out of Copilot."
+  ],
+  [
+   17.4,
+   9.65,
+   "Insider risk and communication compliance belong to the owner of a charter, and they don't start until that charter settles the privacy, legal and labor-relations questions."
+  ],
+  [
+   27.05,
+   3.438,
+   "Audit itself is the floor, and doesn't wait for the charter."
+  ],
+  [
+   30.488,
+   3.763,
+   "And for operations, the assessor samples the evidence package."
+  ],
+  [
+   34.25,
+   4.112,
+   "The full RACI is in the last chapter of the book Information Protection."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   2.962,
+   "Gate 7 makes protection work where the files liv."
+  ],
+  [
+   3.013,
+   9.325,
+   "Until label integration is on, SharePoint and OneDrive can't search, scan, co-author or apply D L P to the files labels encrypt."
+  ],
+  [
+   12.338,
+   10.875,
+   "So this gate turns it on, with P D F support; moves every legacy I R M library to labels, or records it with a date; and turns on co-authoring for encrypted files."
+  ],
+  [
+   23.212,
+   7.513,
+   "The validate step reads two tenant settings in the SharePoint shell and one in Security and Compliance, and passes when all three are true."
+  ],
+  [
+   30.725,
+   2.312,
+   "Then the book's eight labeled-file tests."
+  ],
+  [
+   33.038,
+   9.325,
+   "One danger: encrypt SharePoint files with user-defined permissions and the services can't process them, so use administrator-defined permissions for file labels."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   2.087,
+   "Gate 8 is data loss prevention."
+  ],
+  [
+   2.138,
+   7.15,
+   "Each policy starts from a data outcome, such as C U I isn't sent outside the agency except through the approved partner path."
+  ],
+  [
+   9.287,
+   9.312,
+   "It runs in test mode without notifications as its pilot, then enforces ring by ring, with exceptions that stay narrow, sit in a register, and expire."
+  ],
+  [
+   18.6,
+   9.312,
+   "It's done when every outcome's policy is enabled for everyone in scope, the ring versions are retired, and synthetic content is blocked on each surface with an alert."
+  ],
+  [
+   27.913,
+   6.65,
+   "The validate step lists each policy's mode, and passes when nothing is in a test mode the rollout plan doesn't put there."
+  ],
+  [
+   34.562,
+   6.5,
+   "Then the synthetic test: its match has to reach the audit log, for Exchange, for SharePoint and for endpoints."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   2.413,
+   "Gate 9 finds what users didn't label."
+  ],
+  [
+   2.462,
+   10.338,
+   "Sensitive information types, custom types kept as code, exact data match and classifiers find the content, and service-side policies label it, in simulation first."
+  ],
+  [
+   12.8,
+   10.012,
+   "Each custom type has to match its positive sample and not its negative one, and each policy moves to labeling only with a simulation precision record and the policy owner's approval."
+  ],
+  [
+   22.812,
+   2.112,
+   "Two dangers from Microsoft Learn."
+  ],
+  [
+   24.925,
+   5.338,
+   "A simulation result that says not available is a partial result, not zero matches."
+  ],
+  [
+   30.262,
+   5.9,
+   "And the portal offers to turn a policy on by itself seven days after simulation if nobody edits it."
+  ],
+  [
+   36.163,
+   4.775,
+   "Leave that option unselected, and check each policy's mode after every simulation."
+  ],
+  [
+   40.938,
+   3.45,
+   "None may say enable without an approval in the change record."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   6.65,
+   "Gate 10 is the floor everything else stands on: audit is on, retained, and routed to the log platform."
+  ],
+  [
+   6.7,
+   5.388,
+   "One trap from Microsoft Learn: read the ingestion setting in Exchange Online PowerShell."
+  ],
+  [
+   12.088,
+   6.037,
+   "In Security and Compliance it always reads false, so a check there fails, or gets fixed needlessly."
+  ],
+  [
+   18.125,
+   4.888,
+   "Then the retention policies the evidence needs, each with its duration and priority."
+  ],
+  [
+   23.012,
+   7.213,
+   "Then the synthetic test: a label applied and removed has to be found by search within the target time, and in the log platform."
+  ],
+  [
+   30.225,
+   7.162,
+   "And where a charter is signed, the insider risk and communication compliance role groups hold only the people the register names."
+  ],
+  [
+   37.388,
+   2.7,
+   "Auditing is never turned off to undo anything."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   4.388,
+   "Gate 11 is A I data security, and it builds on everything before it."
+  ],
+  [
+   4.438,
+   10.5,
+   "Microsoft 365 Copilot works in the user's own security context and honors labels and their usage rights, so the controls of Gates 2 to 10 are the A I controls."
+  ],
+  [
+   14.938,
+   9.575,
+   "Purview adds visibility into A I interactions, and D L P for the Copilot location, which keeps the labels the decision record names out of Copilot processing."
+  ],
+  [
+   24.512,
+   7.412,
+   "The validate step finds the pilot user's Copilot interactions in the audit log, and checks that the exclusion policy is enabled."
+  ],
+  [
+   31.925,
+   7.175,
+   "Then two tests: a labeled file is cited but not summarized, and a synthetic sensitive value is refused in a prompt."
+  ],
+  [
+   39.1,
+   4.862,
+   "A policy change takes up to four hours to reach Copilot, so test after that."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   1.887,
+   "Gate 12 keeps it all true."
+  ],
+  [
+   1.938,
+   13.062,
+   "Every month the configuration is exported as a dated baseline: nine files, from the labels to the audit status and the Rights Management configuration, each with its hash, run under a read-only role and committed with its change ticket."
+  ],
+  [
+   15.0,
+   3.212,
+   "The drift run compares it with the last approved baseline."
+  ],
+  [
+   18.212,
+   12.525,
+   "A policy back in test mode, rights widened, a label unpublished, the super user feature turned on, audit off, the Copilot policy changed: each difference needs a change ticket, or it's drift."
+  ],
+  [
+   30.738,
+   2.812,
+   "Changes to auditing are themselves in the audit log."
+  ],
+  [
+   33.55,
+   4.825,
+   "The synthetic tests are filed every quarter, and the metrics reported with their trend."
+  ],
+  [
+   38.375,
+   4.7,
+   "And two rules for every rollback: never delete a label, and never turn auditing off."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   4.688,
+   "How does the agency show that the telemetry, the route and the response all work?"
+  ],
+  [
+   4.737,
+   3.538,
+   "With synthetic events, which the guide gathers into one list."
+  ],
+  [
+   8.275,
+   4.412,
+   "A label applied and removed, found in audit search and in the log platform."
+  ],
+  [
+   12.688,
+   2.487,
+   "A downgrade, with its justification."
+  ],
+  [
+   15.175,
+   8.0,
+   "A C U I file uploaded to a lower-labeled site, which raises a sensitivity mismatch event and an email to the uploader and the owners."
+  ],
+  [
+   23.175,
+   5.1,
+   "A super user recovery, visible in the Rights Management admin log, then removed."
+  ],
+  [
+   28.275,
+   2.612,
+   "An encrypted message to an external tester."
+  ],
+  [
+   30.887,
+   4.162,
+   "Synthetic C U I sent out, blocked, with a D L P alert."
+  ],
+  [
+   35.05,
+   3.612,
+   "And a sensitive value in a Copilot prompt, refused."
+  ],
+  [
+   38.663,
+   3.2,
+   "They run on the operating cadence, under a change record."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   4.412,
+   "Last, the requirements, the dangers and what couldn't be verified."
+  ],
+  [
+   4.463,
+   9.85,
+   "Each gate supports controls, from risk assessment and marking to encryption, audit and change control, and the evidence the security officer keeps is listed gate by gate."
+  ],
+  [
+   14.312,
+   5.638,
+   "The gates support those controls; the agency's assessor decides whether a control is satisfied."
+  ],
+  [
+   19.95,
+   9.775,
+   "The biggest dangers: a label deleted to undo a change, encryption before recovery, audit status read in the wrong shell, and a feature assumed in G C C."
+  ],
+  [
+   29.725,
+   12.75,
+   "And what couldn't be verified: four G C C features the planning page doesn't list on their own, a G C C value for the Rights Management connection, and tenant behavior itself, because nothing here was run in a tenant."
+  ],
+  [
+   42.475,
+   2.712,
+   "The workbook and the learning path take it from here."
+  ]
+ ]
+}

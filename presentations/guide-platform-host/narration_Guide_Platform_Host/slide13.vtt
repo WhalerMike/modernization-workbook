@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.875
+Last, the evidence.
+
+2
+00:00:01.875 --> 00:00:05.203
+The check runs daily under
+the managed service account,
+
+3
+00:00:05.203 --> 00:00:09.314
+and each run is recorded with its
+controls and K S I's, every file's hash,
+
+4
+00:00:09.314 --> 00:00:14.087
+and the hash of the record before it, so
+a changed or missing run breaks the chain.
+
+5
+00:00:14.087 --> 00:00:19.315
+Those records support configuration,
+access, contingency and monitoring controls;
+
+6
+00:00:19.315 --> 00:00:22.600
+the assessor decides whether
+a control is satisfied.
+
+7
+00:00:22.600 --> 00:00:27.347
+The biggest dangers: Gitea bound to
+every address, the mirror taken as canon,
+
+8
+00:00:27.347 --> 00:00:31.788
+a backup taken while Gitea runs, an
+unpinned binary, and a second writer.
+
+9
+00:00:31.788 --> 00:00:34.034
+And some things the lab couldn't verify:
+
+10
+00:00:34.034 --> 00:00:37.544
+the managed service account as
+the service and task account,
+
+11
+00:00:37.544 --> 00:00:39.649
+the sign-in and Arc steps, PostgreSQL,
+
+12
+00:00:39.649 --> 00:00:44.001
+the check's read access without
+administrator rights, and the restore time.
+
+13
+00:00:44.001 --> 00:00:45.980
+The learning path takes it from here.

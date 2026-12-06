@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:05.868
+Lab 2 uses a test tenant, never
+production, with PowerShell 7.6 or later,
+
+2
+00:00:05.868 --> 00:00:09.308
+Exchange Online Management 3.10 or later,
+
+3
+00:00:09.308 --> 00:00:13.963
+and A I P Service 3.1 or later,
+the versions Learn requires.
+
+4
+00:00:13.963 --> 00:00:15.948
+Sign in with an account
+that holds the read
+
+5
+00:00:15.948 --> 00:00:18.274
+roles through Privileged
+Identity Management.
+
+6
+00:00:18.274 --> 00:00:20.925
+Step 1 installs the modules
+if they aren't there.
+
+7
+00:00:20.925 --> 00:00:25.550
+Step 2 exports the test tenant; you
+sign in three times, once per shell.
+
+8
+00:00:25.550 --> 00:00:28.190
+If it stops saying it
+connected to another tenant,
+
+9
+00:00:28.190 --> 00:00:31.475
+the account signed in to the wrong
+tenant, and nothing was read.
+
+10
+00:00:31.475 --> 00:00:35.363
+Step 3 compares the real property
+names on a label with the fixtures'.
+
+11
+00:00:35.363 --> 00:00:38.800
+A name that differs is a change
+to the kit, made with a test.
+
+12
+00:00:38.800 --> 00:00:41.450
+Step 4 backs it out:
+keep the snapshot with
+
+13
+00:00:41.450 --> 00:00:44.420
+the system security plan's
+access, or delete it.

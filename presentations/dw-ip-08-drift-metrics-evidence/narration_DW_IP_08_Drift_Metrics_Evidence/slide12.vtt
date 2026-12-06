@@ -1,0 +1,32 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.653
+Step 3 runs the month, with evidence:
+
+2
+00:00:02.653 --> 00:00:06.175
+every check, drift and the
+metrics, each recorded.
+
+3
+00:00:06.175 --> 00:00:08.138
+Nine runs, nine records.
+
+4
+00:00:08.138 --> 00:00:10.109
+Every check reports failures,
+
+5
+00:00:10.109 --> 00:00:14.446
+because the fixtures carry the
+faults the earlier chapters found:
+
+6
+00:00:14.446 --> 00:00:18.862
+one in access, four in labels, four in
+protection, six in drift, and so on.
+
+7
+00:00:18.862 --> 00:00:21.530
+Only the metrics run passes its own check.

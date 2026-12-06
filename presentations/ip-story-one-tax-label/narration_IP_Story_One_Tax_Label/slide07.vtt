@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.525
+The answer is B.
+
+2
+00:00:01.525 --> 00:00:03.792
+After each Exchange module connection,
+
+3
+00:00:03.792 --> 00:00:07.935
+the export asks Get Connection
+Information for the session's tenant I D,
+
+4
+00:00:07.935 --> 00:00:11.375
+and if it isn't the settings'
+tenant, it stops: nothing was read.
+
+5
+00:00:11.375 --> 00:00:12.425
+Scene two.
+
+6
+00:00:12.425 --> 00:00:15.375
+The export is the one place
+the kit touches Purview.
+
+7
+00:00:15.375 --> 00:00:19.047
+It runs every Security and
+Compliance read, disconnects,
+
+8
+00:00:19.047 --> 00:00:23.187
+then Exchange Online, then Rights
+Management, one shell at a time.
+
+9
+00:00:23.187 --> 00:00:25.838
+Nine labels, our tax label among them.
+
+10
+00:00:25.838 --> 00:00:29.818
+Audit status is read in Exchange
+Online, because Microsoft Learn
+
+11
+00:00:29.818 --> 00:00:33.725
+says Security and Compliance
+PowerShell always reports it off.
+
+12
+00:00:33.725 --> 00:00:37.337
+Content counts are taken only for
+types the tenant's catalog has.
+
+13
+00:00:37.337 --> 00:00:43.340
+The manifest records each read, its count,
+and every file's S H A two fifty-six.

@@ -1,0 +1,48 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.863
+The scheduled run does four things,
+all under one change record.
+
+2
+00:00:03.863 --> 00:00:06.874
+It runs the preflight and
+records it as evidence,
+
+3
+00:00:06.874 --> 00:00:09.400
+and if the preflight fails, the run stops.
+
+4
+00:00:09.400 --> 00:00:11.975
+It runs the live export, and records it.
+
+5
+00:00:11.975 --> 00:00:17.025
+It runs every check, and drift against the
+last approved export, recording each one.
+
+6
+00:00:17.025 --> 00:00:19.313
+And it records a summary run folder.
+
+7
+00:00:19.313 --> 00:00:22.137
+The stages' steps are in
+the kit's requirements file.
+
+8
+00:00:22.137 --> 00:00:26.404
+The test stage needs the
+preflight, the export, access,
+
+9
+00:00:26.404 --> 00:00:30.187
+labels, protection, D L P,
+auto-labeling and audit.
+
+10
+00:00:30.187 --> 00:00:32.780
+Production adds drift
+and the scheduled run.

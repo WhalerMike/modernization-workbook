@@ -1,0 +1,43 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.187
+Step 5 checks the evidence.
+
+2
+00:00:02.187 --> 00:00:06.863
+Thirty-eight files match their hashes, and
+the nine records form an unbroken chain.
+
+3
+00:00:06.863 --> 00:00:10.787
+Then it asks for the test stage's
+go or no-go, and that fails.
+
+4
+00:00:10.787 --> 00:00:14.173
+The pre-flight and export steps
+have no record in this folder,
+
+5
+00:00:14.173 --> 00:00:16.475
+and every check that ran found something.
+
+6
+00:00:16.475 --> 00:00:18.425
+The command exits with an error.
+
+7
+00:00:18.425 --> 00:00:21.900
+A run that found problems is
+evidence, but it isn't a go.
+
+8
+00:00:21.900 --> 00:00:25.875
+Step 6 runs the evidence tests:
+fifteen pass, none fail.
+
+9
+00:00:25.875 --> 00:00:29.330
+Nothing to clean up; the run's
+results stay in its own folder.

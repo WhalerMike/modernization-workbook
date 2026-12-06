@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.431
+Lab 2 uses a test
+tenant, never production,
+
+2
+00:00:02.431 --> 00:00:06.887
+where the taxonomy has been built
+following the book Information Protection.
+
+3
+00:00:06.887 --> 00:00:10.563
+Your settings file names your
+plan, filled from the design table.
+
+4
+00:00:10.563 --> 00:00:14.049
+Export the test tenant, then
+compare the export with the plan.
+
+5
+00:00:14.049 --> 00:00:16.650
+Every failing row is
+either a plan to correct,
+
+6
+00:00:16.650 --> 00:00:20.725
+or a label to change through the book's
+procedure, under a change record.
+
+7
+00:00:20.725 --> 00:00:23.937
+And never delete a label to
+make the extra-label row pass.
+
+8
+00:00:23.937 --> 00:00:26.352
+Back it out by removing the output folder:
+
+9
+00:00:26.352 --> 00:00:29.500
+the check only reads, so
+nothing changed in the tenant.

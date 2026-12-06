@@ -1,0 +1,510 @@
+{
+ "1": [
+  [
+   0.1,
+   5.9,
+   "Welcome to Building Information Protection, a developer workbook in the Federal Modernization Workbook."
+  ],
+  [
+   5.95,
+   3.612,
+   "This is Chapter 6: D L P and auto-labeling."
+  ],
+  [
+   9.562,
+   4.438,
+   "Simulation is the pilot, and enforcement is a decision someone recorded."
+  ],
+  [
+   14.0,
+   6.475,
+   "The check holds each policy to the stage that decision gave it, and holds every D L P exception to the register."
+  ],
+  [
+   20.475,
+   12.05,
+   "We'll start from the guide's validate steps, read how the code maps a stage to the modes Microsoft Learn gives, and walk two labs: one on fixtures that finds three faults, and one against a test tenant mid-rollout."
+  ],
+  [
+   32.525,
+   5.675,
+   "The chapter has been reviewed and approved; the code is illustrative, tested against fixtures."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   2.1,
+   "Why does a policy need a stage?"
+  ],
+  [
+   2.15,
+   7.338,
+   "Because simulation is the pilot, and enforcement is a decision someone recorded, but a policy can move without that decision."
+  ],
+  [
+   9.488,
+   11.025,
+   "Microsoft Learn says the portal can turn an auto-labeling policy on by itself, seven days after simulation, if nobody edits it, and the book Information Protection warns about exactly that."
+  ],
+  [
+   20.512,
+   8.938,
+   "By the end of this chapter you can say which policies enforce, which are still in simulation, which moved without approval, and which exceptions have outlived their approval."
+  ],
+  [
+   29.45,
+   5.875,
+   "It's for the developer who owns these checks, and the platform owner who moves policies between stages."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   1.525,
+   "Here's the starting point."
+  ],
+  [
+   1.575,
+   4.725,
+   "The guide's gate 8 lists the D L P policies with their mode, and their rules."
+  ],
+  [
+   6.3,
+   9.287,
+   "It passes when each outcome's production policy is enabled, retired ring policies are disabled, and nothing is in a test mode the rollout plan doesn't put there."
+  ],
+  [
+   15.588,
+   5.675,
+   "Gate 9 lists the auto-labeling policies, and none may be enabled without the policy owner's approval."
+  ],
+  [
+   21.262,
+   8.05,
+   "Microsoft Learn gives the four modes both kinds of policy use: enable, disable, test with notifications, and test without."
+  ],
+  [
+   29.312,
+   8.588,
+   "And Learn's G C C planning page lists D L P for files, email, Teams and endpoints, and service-side auto-labeling, as available."
+  ],
+  [
+   37.9,
+   1.925,
+   "Simulation mode isn't listed."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   1.7,
+   "What does the guide leave to you?"
+  ],
+  [
+   1.75,
+   1.05,
+   "Two things."
+  ],
+  [
+   2.8,
+   7.0,
+   "First, the rollout plan as data: each D L P and auto-labeling policy, with its stage, in the plan."
+  ],
+  [
+   9.8,
+   4.475,
+   "Without it, nothing says whether a policy in test mode is supposed to be there."
+  ],
+  [
+   14.275,
+   2.312,
+   "Second, exceptions with expiry."
+  ],
+  [
+   16.587,
+   6.088,
+   "The book Information Protection puts every exception in one register, with an approver and an expiry date."
+  ],
+  [
+   22.675,
+   7.838,
+   "Microsoft Learn shows where exceptions liv in the tenant: a recipient-domain exception on a rule, and a sender-group exception on a policy."
+  ],
+  [
+   30.512,
+   4.188,
+   "The check reads every one of them in the export and looks each one up in the register."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   1.525,
+   "Here's the heart of the check."
+  ],
+  [
+   1.575,
+   4.625,
+   "A function maps each stage to the modes Microsoft Learn gives for both cmdlets."
+  ],
+  [
+   6.2,
+   3.913,
+   "A policy in simulation may test with or without notifications."
+  ],
+  [
+   10.113,
+   3.175,
+   "At the notify stage, it tests with notifications."
+  ],
+  [
+   13.287,
+   1.95,
+   "At enforce, it's enabled."
+  ],
+  [
+   15.238,
+   1.962,
+   "Retired, it's disabled."
+  ],
+  [
+   17.2,
+   5.925,
+   "A planned policy missing from the export fails, and so does an exported policy the plan doesn't name."
+  ],
+  [
+   23.125,
+   2.0,
+   "And the message says which way it moved."
+  ],
+  [
+   25.125,
+   4.463,
+   "Enabled early reads: enforcing without the approval the plan records."
+  ],
+  [
+   29.587,
+   4.237,
+   "Out of enable while the stage is enforce reads: enforcement is off."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   1.462,
+   "Then the exceptions."
+  ],
+  [
+   1.512,
+   11.375,
+   "The D L P check reads every recipient-domain exception in a rule, and every sender-group exception on a policy, and looks each one up in the kit's exception register by kind, policy and target."
+  ],
+  [
+   12.887,
+   4.4,
+   "An exception with no entry fails, and so does one whose entry has expired."
+  ],
+  [
+   17.288,
+   4.95,
+   "A separate row lists every register entry past its expiry, whatever it covers."
+  ],
+  [
+   22.238,
+   6.275,
+   "And the auto-labeling check also confirms that each custom sensitive information type the plan names is in the catalog."
+  ],
+  [
+   28.512,
+   4.713,
+   "The chapter's tests cover the three faults, and an exception with no register entry."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   1.113,
+   "Who's involved?"
+  ],
+  [
+   1.163,
+   1.938,
+   "The developer owns the checks."
+  ],
+  [
+   3.1,
+   7.838,
+   "The platform owner moves policies between stages, and each move is made under a change record that updates the plan in the same change."
+  ],
+  [
+   10.938,
+   3.913,
+   "And each auto-labeling policy's owner approves it before it's enabled."
+  ],
+  [
+   14.85,
+   1.188,
+   "Two cautions."
+  ],
+  [
+   16.038,
+   4.588,
+   "The check reads modes and exceptions; it doesn't measure whether a policy works."
+  ],
+  [
+   20.625,
+   4.162,
+   "The book's synthetic tests and the D L P alert dispositions do that."
+  ],
+  [
+   24.788,
+   8.775,
+   "And Microsoft Learn's G C C page doesn't list the dashboard for D L P simulation mode, so the simulation stage relies only on the mode value."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   3.525,
+   "Lab 1 runs on the kit's fictional fixtures, with no tenant."
+  ],
+  [
+   3.575,
+   6.075,
+   "In PowerShell 7, in the kit's folder, make the run's results folder, then run the D L P check."
+  ],
+  [
+   9.65,
+   1.312,
+   "Three rows fail."
+  ],
+  [
+   10.963,
+   7.95,
+   "The retired ring policy, version 1 of the external email policy, is back in test with notifications, though the plan has it retired."
+  ],
+  [
+   18.913,
+   10.975,
+   "And old partner dot example is still an exception in the production rule, but its register entry expired on October 31, so both its own row and the expired-register row fail."
+  ],
+  [
+   29.887,
+   4.263,
+   "The Copilot policy passes: it's in simulation, as planned."
+  ],
+  [
+   34.15,
+   4.513,
+   "The other two exceptions are in the register, each with an approver and an expiry."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   4.2,
+   "Step 2 reads the exceptions the export holds, as the check wrote them."
+  ],
+  [
+   4.25,
+   3.925,
+   "Three exceptions, all on the production policy, version 2."
+  ],
+  [
+   8.175,
+   5.725,
+   "Two recipient domains, partner dot example and old partner dot example, and one sender group."
+  ],
+  [
+   13.9,
+   4.1,
+   "Each row names the register entry it was matched to, and that entry's expiry."
+  ],
+  [
+   18.0,
+   7.25,
+   "Partner dot example's entry runs to June 2027, and the sender group's to March 2027, so both pass."
+  ],
+  [
+   25.25,
+   5.85,
+   "Old partner dot example's entry expired at the end of October 2026, so it fails."
+  ],
+  [
+   31.1,
+   3.112,
+   "The exception is still in the rule; its approval isn't."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   2.438,
+   "Step 3 runs the auto-labeling check."
+  ],
+  [
+   2.487,
+   3.025,
+   "Batch 1 is enabled, as its enforce stage says."
+  ],
+  [
+   5.513,
+   7.35,
+   "Batch 2 is enabled too, but the plan still has it in simulation: it's labeling content without the approval the plan records."
+  ],
+  [
+   12.863,
+   4.362,
+   "The drift run in Chapter 8 shows it moved this month, with no change ticket."
+  ],
+  [
+   17.225,
+   7.888,
+   "No exported policy is missing from the plan, and the custom sensitive information type, Contoso Case Number, is in the catalog."
+  ],
+  [
+   25.113,
+   4.1,
+   "Step 4 runs the chapter's tests: three passed, none failed."
+  ],
+  [
+   29.212,
+   3.188,
+   "Nothing to clean up; the results stay in the run folder."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   12.3,
+   "Lab 2 uses a test tenant, never production, with one D L P policy created in test without notifications, as the book Information Protection shows, and the same policy in the plan at the simulation stage."
+  ],
+  [
+   12.35,
+   3.212,
+   "Export and check, and the policy's row passes."
+  ],
+  [
+   15.562,
+   5.425,
+   "Now change its stage in the plan to enforce, without touching the tenant, and run the check again."
+  ],
+  [
+   20.988,
+   2.3,
+   "It fails, with enforcement is off."
+  ],
+  [
+   23.288,
+   3.15,
+   "That's how a ring move shows up before the change is made."
+  ],
+  [
+   26.438,
+   4.763,
+   "Back it out: put the plan's stage back to simulation and remove the output folder."
+  ],
+  [
+   31.2,
+   1.7,
+   "Nothing changed in the tenant."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   3.388,
+   "Here's what these checks support, from nist's control catalog."
+  ],
+  [
+   3.438,
+   6.562,
+   "For D L P: information flow enforcement, media use, system monitoring, and incident handling."
+  ],
+  [
+   10.0,
+   5.0,
+   "For auto-labeling: security and privacy attributes, and information location."
+  ],
+  [
+   15.0,
+   5.112,
+   "The chapter's row names one of fed-ramp's key security indicators, shown on the slide."
+  ],
+  [
+   20.113,
+   6.85,
+   "The information system security officer keeps the results, the exceptions table, and the exception register itself."
+  ],
+  [
+   26.962,
+   5.638,
+   "The checks support these controls; the agency's assessor decides whether a control is satisfied."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   1.25,
+   "What can go wrong?"
+  ],
+  [
+   1.3,
+   2.55,
+   "An auto-labeling policy turns itself on."
+  ],
+  [
+   3.85,
+   6.6,
+   "Leave the portal's seven-day option unselected; the auto-labeling rows and the drift run catch it if it happens anyway."
+  ],
+  [
+   10.45,
+   7.6,
+   "An exception outlives its agreement: the exception rows check each expiry, and the expired-register row covers the whole register."
+  ],
+  [
+   18.05,
+   3.638,
+   "And a Copilot policy rolled back for a test and left there."
+  ],
+  [
+   21.688,
+   5.763,
+   "It's a planned stage like any other, so the check sees it, and the drift run raises it to its own signal."
+  ]
+ ],
+ "14": [
+  [
+   0.1,
+   1.575,
+   "Here's what done looks like."
+  ],
+  [
+   1.625,
+   4.412,
+   "Every D L P and auto-labeling policy is in the plan, with its stage."
+  ],
+  [
+   6.037,
+   4.025,
+   "Every exception is in the register, with an approver and an expiry."
+  ],
+  [
+   10.062,
+   4.812,
+   "And each stage move is made under a change record that updates the plan in the same change."
+  ],
+  [
+   14.875,
+   3.788,
+   "Next, Chapter 7: audit and the synthetic events."
+  ],
+  [
+   18.663,
+   1.262,
+   "Thanks for watching."
+  ]
+ ]
+}

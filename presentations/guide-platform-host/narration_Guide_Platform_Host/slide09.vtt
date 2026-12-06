@@ -1,0 +1,56 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.587
+Steps 3 and 4 are the two sign-in
+sources, and the lab can run neither.
+
+2
+00:00:04.587 --> 00:00:09.725
+Step 3 registers Active Directory over
+L D A P S with Gitea's command line.
+
+3
+00:00:09.725 --> 00:00:14.050
+Its bind account is read-only and stays
+under the managed service account standard.
+
+4
+00:00:14.050 --> 00:00:17.237
+Because the bind password
+appears in process arguments,
+
+5
+00:00:17.237 --> 00:00:19.813
+the command runs once,
+from the signed runbook.
+
+6
+00:00:19.813 --> 00:00:24.335
+Step 4 registers an Entra application,
+single-tenant, sending only the groups
+
+7
+00:00:24.335 --> 00:00:29.212
+assigned to the application, which Microsoft
+recommends for large organizations.
+
+8
+00:00:29.212 --> 00:00:32.622
+Assignment is required, so
+only those groups can sign in,
+
+9
+00:00:32.622 --> 00:00:35.587
+and the secret goes straight
+to the secret store.
+
+10
+00:00:35.587 --> 00:00:39.540
+A Conditional Access policy,
+Microsoft Learn's require M F A
+
+11
+00:00:39.540 --> 00:00:43.580
+policy narrowed to this application,
+adds the second factor.

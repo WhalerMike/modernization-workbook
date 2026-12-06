@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.412
+This is Chapter 7: audit
+and the synthetic events.
+
+4
+00:00:09.412 --> 00:00:11.675
+An audit setting says the log is on.
+
+5
+00:00:11.675 --> 00:00:16.500
+A synthetic event, found where it should
+be and in time, says the log works.
+
+6
+00:00:16.500 --> 00:00:21.161
+We'll start from the guide's Validate step
+and what Microsoft Learn says about the
+
+7
+00:00:21.161 --> 00:00:25.475
+audit log, read the search that records
+each test and the check that times it,
+
+8
+00:00:25.475 --> 00:00:28.675
+and walk two labs, including
+one event that arrives late.
+
+9
+00:00:28.675 --> 00:00:31.294
+The chapter has been
+reviewed and approved;
+
+10
+00:00:31.294 --> 00:00:34.370
+the code is illustrative,
+tested against fixtures.

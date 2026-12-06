@@ -1,0 +1,58 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.514
+Lab 1 needs PowerShell 7 with Pester,
+
+2
+00:00:02.514 --> 00:00:05.975
+in the kit's folder, with a
+results folder for this run.
+
+3
+00:00:05.975 --> 00:00:09.125
+Step 1 runs the access check
+on the November snapshot.
+
+4
+00:00:09.125 --> 00:00:14.487
+The settings row passes: the lab
+environment, G C C, the Contoso tenant.
+
+5
+00:00:14.487 --> 00:00:18.888
+The snapshot row passes, because the
+snapshot came from the settings' tenant.
+
+6
+00:00:18.888 --> 00:00:20.224
+Then the role rows.
+
+7
+00:00:20.224 --> 00:00:23.147
+The insider risk investigators
+role group fails:
+
+8
+00:00:23.147 --> 00:00:26.425
+extra dot person holds the role
+but isn't in the register.
+
+9
+00:00:26.425 --> 00:00:29.897
+And the communication compliance
+investigators group warns:
+
+10
+00:00:29.897 --> 00:00:32.300
+that investigator's
+review date has passed.
+
+11
+00:00:32.300 --> 00:00:34.900
+Two pass, one fails, one other.
+
+12
+00:00:34.900 --> 00:00:37.610
+The last line names the
+run's access folder.

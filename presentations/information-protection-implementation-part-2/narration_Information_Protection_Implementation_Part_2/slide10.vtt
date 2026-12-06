@@ -1,0 +1,59 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.987
+Gate 12 keeps it all true.
+
+2
+00:00:01.987 --> 00:00:06.088
+Every month the configuration is exported
+as a dated baseline: nine files,
+
+3
+00:00:06.088 --> 00:00:10.442
+from the labels to the audit status and
+the Rights Management configuration,
+
+4
+00:00:10.442 --> 00:00:15.000
+each with its hash, run under a read-only
+role and committed with its change ticket.
+
+5
+00:00:15.000 --> 00:00:18.212
+The drift run compares it with
+the last approved baseline.
+
+6
+00:00:18.212 --> 00:00:22.442
+A policy back in test mode, rights
+widened, a label unpublished,
+
+7
+00:00:22.442 --> 00:00:27.253
+the super user feature turned on,
+audit off, the Copilot policy changed:
+
+8
+00:00:27.253 --> 00:00:30.737
+each difference needs a
+change ticket, or it's drift.
+
+9
+00:00:30.737 --> 00:00:33.550
+Changes to auditing are
+themselves in the audit log.
+
+10
+00:00:33.550 --> 00:00:36.030
+The synthetic tests are
+filed every quarter,
+
+11
+00:00:36.030 --> 00:00:38.375
+and the metrics reported with their trend.
+
+12
+00:00:38.375 --> 00:00:43.080
+And two rules for every rollback: never
+delete a label, and never turn auditing off.

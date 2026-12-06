@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.487
+What does that leave to you?
+
+2
+00:00:01.487 --> 00:00:03.426
+First, which tenant answered.
+
+3
+00:00:03.426 --> 00:00:07.508
+Learn's Get Connection Information
+returns each connection's tenant I D,
+
+4
+00:00:07.508 --> 00:00:11.319
+and whether it's a Security and
+Compliance session; the kit compares
+
+5
+00:00:11.319 --> 00:00:15.062
+that with the settings before it
+reads anything, as Chapter 2 shows.
+
+6
+00:00:15.062 --> 00:00:17.575
+Second, what right means for a role group.
+
+7
+00:00:17.575 --> 00:00:21.567
+Learn's wording supports adding
+security groups to Purview role
+
+8
+00:00:21.567 --> 00:00:25.263
+groups only in commercial
+organizations, and G C C is unclear.
+
+9
+00:00:25.263 --> 00:00:30.112
+So in G C C the program assigns individual
+users and keeps a role register.
+
+10
+00:00:30.112 --> 00:00:33.438
+The register is the design;
+the export is what's there.
+
+11
+00:00:33.438 --> 00:00:35.888
+Third, which role each read needs.
+
+12
+00:00:35.888 --> 00:00:39.620
+The guide names roles per gate;
+the kit keeps them per cmdlet,
+
+13
+00:00:39.620 --> 00:00:42.460
+so a reviewer sees the
+whole read path at once.

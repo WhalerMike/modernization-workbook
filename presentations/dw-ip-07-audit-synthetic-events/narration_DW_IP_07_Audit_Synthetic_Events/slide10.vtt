@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.579
+Step 1 searches the fixture tenant's
+audit log for the test user,
+
+2
+00:00:03.579 --> 00:00:05.988
+as if the test started
+at nine in the morning.
+
+3
+00:00:05.988 --> 00:00:08.213
+Three events, written to one file.
+
+4
+00:00:08.213 --> 00:00:11.388
+Step 2 checks audit against
+the plan, with that search.
+
+5
+00:00:11.388 --> 00:00:15.549
+Ingestion is on, and the one-year
+retention policy is in place.
+
+6
+00:00:15.549 --> 00:00:19.123
+The applied label appeared an
+hour and a bit after the start,
+
+7
+00:00:19.123 --> 00:00:22.550
+and the Copilot interaction in
+under an hour: both in time.
+
+8
+00:00:22.550 --> 00:00:24.875
+But S Y N 02 fails.
+
+9
+00:00:24.875 --> 00:00:27.831
+The label removal appeared
+five and a half hours
+
+10
+00:00:27.831 --> 00:00:30.790
+after the test started,
+past the four-hour target.

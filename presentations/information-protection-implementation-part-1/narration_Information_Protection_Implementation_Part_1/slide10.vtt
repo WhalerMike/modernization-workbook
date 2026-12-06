@@ -1,0 +1,64 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.662
+Gate 5 is the one that keeps
+encryption from becoming a loss.
+
+2
+00:00:03.662 --> 00:00:07.337
+The Rights Management service
+encrypts labeled content and mail.
+
+3
+00:00:07.337 --> 00:00:11.513
+It's activated deliberately, with an
+onboarding control that matches the ring.
+
+4
+00:00:11.513 --> 00:00:13.764
+And the agency keeps a just-in-time way to
+
+5
+00:00:13.764 --> 00:00:16.562
+recover encrypted content
+when its owner is gone.
+
+6
+00:00:16.562 --> 00:00:19.963
+The super user feature,
+which can decrypt everything,
+
+7
+00:00:19.963 --> 00:00:22.900
+stays off at rest, with
+no standing super users.
+
+8
+00:00:22.900 --> 00:00:26.921
+It's turned on only through a privileged
+identity management procedure,
+
+9
+00:00:26.921 --> 00:00:30.338
+the policy owner approves each
+recovery, and it ends off again.
+
+10
+00:00:30.338 --> 00:00:33.624
+The validate step passes
+when the service is enabled,
+
+11
+00:00:33.624 --> 00:00:36.912
+the feature is disabled, and
+no super users are listed.
+
+12
+00:00:36.912 --> 00:00:40.520
+One G C C caution: the feature
+isn't on the G C C page,
+
+13
+00:00:40.520 --> 00:00:43.390
+so confirm it in the test tenant first.

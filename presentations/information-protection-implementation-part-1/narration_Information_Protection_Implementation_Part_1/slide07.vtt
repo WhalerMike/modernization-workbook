@@ -1,0 +1,64 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.764
+Gate 2 turns the classes into a
+small set of sensitivity labels,
+
+2
+00:00:03.764 --> 00:00:07.075
+each with its content marking
+and its encryption rights.
+
+3
+00:00:07.075 --> 00:00:09.627
+Rights go only to mail-enabled groups,
+
+4
+00:00:09.627 --> 00:00:12.900
+Microsoft 365 groups or
+the tenant's own domain.
+
+5
+00:00:12.900 --> 00:00:15.300
+The labels are built in
+a test tenant first,
+
+6
+00:00:15.300 --> 00:00:17.838
+then production, from
+the book's design table.
+
+7
+00:00:17.838 --> 00:00:22.959
+One caution: the move to label groups, the
+modern label scheme, is irreversible and
+
+8
+00:00:22.959 --> 00:00:27.775
+isn't listed for G C C, so the program
+doesn't start it without a decision record.
+
+9
+00:00:27.775 --> 00:00:31.237
+The validate step exports
+the labels in priority order.
+
+10
+00:00:31.237 --> 00:00:34.320
+It passes when there's one
+row per label in the design,
+
+11
+00:00:34.320 --> 00:00:36.613
+in the design's order, and nothing extra.
+
+12
+00:00:36.613 --> 00:00:40.023
+Then a manual test: apply
+the label, see the header,
+
+13
+00:00:40.023 --> 00:00:43.370
+open it as a member, and be
+refused as a non-member.

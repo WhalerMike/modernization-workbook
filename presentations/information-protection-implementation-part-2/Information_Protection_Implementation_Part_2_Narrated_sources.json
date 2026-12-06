@@ -1,0 +1,36 @@
+[
+ {
+  "slide": 5,
+  "title": "G7: SharePoint and OneDrive",
+  "links": [
+   {
+    "text": "labels in SharePoint and OneDrive",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-sensitivity-labels-sharepoint-onedrive"
+   }
+  ]
+ },
+ {
+  "slide": 7,
+  "title": "G9: auto-labeling and sensitive types",
+  "links": [
+   {
+    "text": "auto-labeling",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#learn-auto-labeling"
+   }
+  ]
+ },
+ {
+  "slide": 12,
+  "title": "Requirements, dangers and the unverified",
+  "links": [
+   {
+    "text": "KSIs",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-ksi"
+   },
+   {
+    "text": "KSIs",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-ksi"
+   }
+  ]
+ }
+]

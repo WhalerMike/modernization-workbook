@@ -1,0 +1,42 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.675
+Here's what done looks like.
+
+2
+00:00:01.675 --> 00:00:05.200
+Settings for test and production,
+with no secrets in either.
+
+3
+00:00:05.200 --> 00:00:07.778
+The app registration for app-only sign-in,
+
+4
+00:00:07.778 --> 00:00:10.812
+with an owner, registered
+as a workload identity.
+
+5
+00:00:10.812 --> 00:00:14.937
+A passing test-stage go or no-go
+before production's first run.
+
+6
+00:00:14.937 --> 00:00:17.829
+And the monthly schedule under
+a standing change record,
+
+7
+00:00:17.829 --> 00:00:19.613
+with the evidence folder backed up.
+
+8
+00:00:19.613 --> 00:00:22.725
+That's the last chapter of
+Building Information Protection.
+
+9
+00:00:22.725 --> 00:00:24.000
+Thanks for watching.

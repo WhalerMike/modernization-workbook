@@ -1,0 +1,430 @@
+{
+ "1": [
+  [
+   0.1,
+   5.9,
+   "Welcome to Building Information Protection, a developer workbook in the Federal Modernization Workbook."
+  ],
+  [
+   5.95,
+   2.9,
+   "This is Chapter 3: the data inventory."
+  ],
+  [
+   8.85,
+   5.987,
+   "A class nobody owns, or one the tenant has no way to find, is a label waiting to be applied to nothing."
+  ],
+  [
+   14.838,
+   8.425,
+   "So this chapter checks the class register against the tenant's own type catalog, and counts where the content is, so the rollout can start where the data is."
+  ],
+  [
+   23.262,
+   9.85,
+   "We'll start from the guide's Validate step, read how the kit checks the register and summarizes the counts, then walk two labs, the facts, the evidence and the dangers."
+  ],
+  [
+   33.112,
+   5.7,
+   "The chapter has been reviewed and approved, and the code is illustrative, tested against fixtures."
+  ]
+ ],
+ "2": [
+  [
+   0.1,
+   1.75,
+   "Why check the register at all?"
+  ],
+  [
+   1.8,
+   6.25,
+   "Because a class nobody owns, or one the tenant has no way to find, is a label waiting to be applied to nothing."
+  ],
+  [
+   8.05,
+   4.525,
+   "The register can look complete on paper and still name a type the tenant doesn't have."
+  ],
+  [
+   12.575,
+   12.675,
+   "So by the end of this chapter you can say, for each class, whether it has an owner and a label, whether every type that finds it exists in the tenant, and how much content those types find in Exchange, OneDrive and SharePoint."
+  ],
+  [
+   25.25,
+   3.8,
+   "It's for the developer who supports the policy owners' class register."
+  ]
+ ],
+ "3": [
+  [
+   0.1,
+   2.45,
+   "Start from what the guide already gives you."
+  ],
+  [
+   2.5,
+   9.287,
+   "Its first gate's Validate step exports the sensitive information type catalog to a file, and counts one type in one workload with Export Content Explorer Data."
+  ],
+  [
+   11.787,
+   5.237,
+   "The pass is that every type the register names is in the catalog, and a count returns for each."
+  ],
+  [
+   17.025,
+   6.987,
+   "And the book Information Protection has a paging loop, in its data inventory chapter, that exports the items themselves."
+  ]
+ ],
+ "4": [
+  [
+   0.1,
+   1.387,
+   "What does that leave to you?"
+  ],
+  [
+   1.438,
+   2.2,
+   "First, the register as data."
+  ],
+  [
+   3.638,
+   3.95,
+   "The class register is a document, and the check needs it as rows."
+  ],
+  [
+   7.588,
+   2.263,
+   "Second, counts, not items."
+  ],
+  [
+   9.85,
+   10.3,
+   "The rollout needs to know where to start, not every file name, so the kit keeps the total count per type and workload, and leaves the item export to the book's paging loop when an owner asks for it."
+  ],
+  [
+   20.15,
+   9.912,
+   "Third, G C C. Microsoft Learn's G C C deployment plan says content explorer is available, and Teams data in content explorer is in development."
+  ],
+  [
+   30.062,
+   3.413,
+   "So the counts cover Exchange, OneDrive and SharePoint."
+  ]
+ ],
+ "5": [
+  [
+   0.1,
+   1.75,
+   "Here's the register as data."
+  ],
+  [
+   1.8,
+   10.512,
+   "The template class register has four columns: the class, its owner, which is a role, its label, and the sensitive information types that find it, separated by semicolons."
+  ],
+  [
+   12.312,
+   7.213,
+   "With the inventory read turned on in the settings, the export from Chapter 2 counts each type the catalog has, in each workload."
+  ],
+  [
+   19.525,
+   4.525,
+   "So by the time the inventory check runs, the counts are already in the snapshot."
+  ]
+ ],
+ "6": [
+  [
+   0.1,
+   2.875,
+   "The inventory check writes one row per class."
+  ],
+  [
+   2.925,
+   5.612,
+   "It fails when the class has no owner or no label, or names a type that isn't in the tenant's catalog."
+  ],
+  [
+   8.537,
+   4.463,
+   "That could be a misspelling, a type never imported, or a type for another cloud."
+  ],
+  [
+   13.0,
+   9.425,
+   "It warns when the class names no type at all: the class is labeled by default or by hand, not found by detection, and that's a decision for the owner to record."
+  ],
+  [
+   22.425,
+   3.675,
+   "Otherwise it passes, with the total and the count per workload."
+  ],
+  [
+   26.1,
+   8.512,
+   "A second file, the inventory file, keeps one row per class, type and workload, and the chapter's test checks the two faults and the counts."
+  ]
+ ],
+ "7": [
+  [
+   0.1,
+   1.113,
+   "Who's involved?"
+  ],
+  [
+   1.163,
+   2.55,
+   "The policy owners own the class register."
+  ],
+  [
+   3.712,
+   8.775,
+   "A failing row is a register fix for them, an owner, a label or a type name, and a class found by default labeling is a decision for them to record."
+  ],
+  [
+   12.488,
+   5.15,
+   "The developer supports the register: the template, the inventory check and its test."
+  ],
+  [
+   17.637,
+   5.0,
+   "And the security officer keeps the inventory file with its date, and the class register."
+  ],
+  [
+   22.637,
+   8.75,
+   "One caution: Lab 1 reads fictional fixtures, and content explorer counts are a snapshot of what the service had classified when the export ran."
+  ],
+  [
+   31.387,
+   3.075,
+   "Read them as where to start, not as an exact census."
+  ]
+ ],
+ "8": [
+  [
+   0.1,
+   5.875,
+   "Lab 1 needs PowerShell 7 with Pester, in the kit's folder, with a results folder for this run."
+  ],
+  [
+   5.925,
+   3.337,
+   "Step 1 runs the inventory check on the November snapshot."
+  ],
+  [
+   9.262,
+   6.25,
+   "The privacy class passes, with 5,576 items, most of them in SharePoint."
+  ],
+  [
+   15.512,
+   10.9,
+   "The special tax class fails: it names Federal Tax Account Number, a type the tenant doesn't have, so the export didn't count it, though its taxpayer identification number counts are still there."
+  ],
+  [
+   26.413,
+   3.062,
+   "The case records class fails because it has no owner."
+  ],
+  [
+   29.475,
+   4.737,
+   "And the internal class warns: it's found by the default label, not by detection."
+  ],
+  [
+   34.212,
+   2.438,
+   "One pass, two fail, one other."
+  ]
+ ],
+ "9": [
+  [
+   0.1,
+   4.8,
+   "Step 2 reads where the content is: one row per class, type and workload."
+  ],
+  [
+   4.85,
+   6.75,
+   "Most of the privacy class's Social Security numbers, 3,874 of them, are in SharePoint."
+  ],
+  [
+   11.6,
+   4.612,
+   "That's why the first auto-labeling batch, in Chapter 6, is SharePoint sites."
+  ],
+  [
+   16.212,
+   5.612,
+   "The case records class is the same shape: almost all of it in SharePoint, none in Exchange."
+  ],
+  [
+   21.825,
+   4.013,
+   "Step 3 runs the chapter's test: one passes, none fail."
+  ],
+  [
+   25.837,
+   3.812,
+   "The run's results stay in its own folder; there's nothing to clean up."
+  ]
+ ],
+ "10": [
+  [
+   0.1,
+   12.863,
+   "Lab 2 uses a test tenant, never production, with some test content that holds a built-in type, such as the Social Security number type, using test values your security team keeps for D L P tests, never real numbers."
+  ],
+  [
+   12.912,
+   4.325,
+   "The account needs the Content Explorer List viewer role as well as the read roles."
+  ],
+  [
+   17.238,
+   4.287,
+   "Your settings file turns the inventory read on and names your test register."
+  ],
+  [
+   21.525,
+   2.038,
+   "Step 1 exports with the counts."
+  ],
+  [
+   23.562,
+   2.188,
+   "Step 2 runs the inventory check."
+  ],
+  [
+   25.75,
+   8.425,
+   "Each class's row shows where its content is, and a failing row is a register fix for the policy owner: an owner, a label or a type name."
+  ],
+  [
+   34.175,
+   4.562,
+   "Nothing changed in the tenant, so backing out is deleting the folder if you don't keep it."
+  ]
+ ],
+ "11": [
+  [
+   0.1,
+   3.875,
+   "These are the facts the code depends on, all from Microsoft Learn."
+  ],
+  [
+   3.925,
+   7.787,
+   "Content explorer and activity explorer are available in G C C, and Teams data in content explorer is in development."
+  ],
+  [
+   11.713,
+   7.0,
+   "Content explorer has two roles of its own, List viewer and Content viewer, separate from the other Purview roles."
+  ],
+  [
+   18.712,
+   9.775,
+   "And Export Content Explorer Data returns the total count in its first record, one type or label per call, which is why the export makes one call per type and workload."
+  ]
+ ],
+ "12": [
+  [
+   0.1,
+   3.788,
+   "Here's what the inventory proves, against nist's control catalog."
+  ],
+  [
+   3.837,
+   9.688,
+   "The dated inventory file and the class register support security categorization, information location, and the inventory of personally identifiable information."
+  ],
+  [
+   13.525,
+   6.438,
+   "The chapter pairs them with one of fed-ramp's Key Security Indicators, and the security officer keeps both files."
+  ],
+  [
+   19.962,
+   5.662,
+   "The check supports these controls; the agency's assessor decides whether a control is satisfied."
+  ]
+ ],
+ "13": [
+  [
+   0.1,
+   1.25,
+   "What can go wrong?"
+  ],
+  [
+   1.3,
+   3.138,
+   "A misspelled type in the register silently finds nothing."
+  ],
+  [
+   4.438,
+   4.375,
+   "The guard is the inventory row, which fails on a type the catalog doesn't have."
+  ],
+  [
+   8.812,
+   1.75,
+   "Counts read as a census."
+  ],
+  [
+   10.562,
+   4.4,
+   "They're a dated snapshot of what had been classified, so say so in the record."
+  ],
+  [
+   14.963,
+   2.688,
+   "And Content viewer granted just to read counts."
+  ],
+  [
+   17.65,
+   4.638,
+   "Counts need only the List viewer role; Content viewer shows the items themselves."
+  ]
+ ],
+ "14": [
+  [
+   0.1,
+   1.575,
+   "Here's what done looks like."
+  ],
+  [
+   1.625,
+   5.888,
+   "The class register filled from the register in the book Information Protection, with an owner for every class."
+  ],
+  [
+   7.513,
+   3.05,
+   "Every type the register names is in the tenant's catalog."
+  ],
+  [
+   10.562,
+   4.05,
+   "And a dated count per class and workload, filed with the register."
+  ],
+  [
+   14.613,
+   4.138,
+   "Next, Chapter 4 covers labels, policies and containers."
+  ],
+  [
+   18.75,
+   1.262,
+   "Thanks for watching."
+  ]
+ ]
+}

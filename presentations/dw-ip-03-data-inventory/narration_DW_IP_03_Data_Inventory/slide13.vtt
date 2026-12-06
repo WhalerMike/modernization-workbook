@@ -1,0 +1,34 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.350
+What can go wrong?
+
+2
+00:00:01.350 --> 00:00:04.438
+A misspelled type in the
+register silently finds nothing.
+
+3
+00:00:04.438 --> 00:00:08.813
+The guard is the inventory row, which
+fails on a type the catalog doesn't have.
+
+4
+00:00:08.813 --> 00:00:10.562
+Counts read as a census.
+
+5
+00:00:10.562 --> 00:00:14.962
+They're a dated snapshot of what had been
+classified, so say so in the record.
+
+6
+00:00:14.962 --> 00:00:17.651
+And Content viewer granted
+just to read counts.
+
+7
+00:00:17.651 --> 00:00:22.300
+Counts need only the List viewer role;
+Content viewer shows the items themselves.

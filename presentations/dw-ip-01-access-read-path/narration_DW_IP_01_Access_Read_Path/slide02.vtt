@@ -1,0 +1,55 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.237
+Why start here?
+
+2
+00:00:01.237 --> 00:00:04.409
+Because every later check reads
+through the same three shells,
+
+3
+00:00:04.409 --> 00:00:08.250
+and a session connected to the wrong
+tenant returns a clean-looking answer.
+
+4
+00:00:08.250 --> 00:00:11.225
+Nothing in that answer tells
+you it came from somewhere else.
+
+5
+00:00:11.225 --> 00:00:14.660
+So by the end of this chapter you
+can say which cmdlet each file
+
+6
+00:00:14.660 --> 00:00:17.825
+in a snapshot came from, in
+which shell, and with which role.
+
+7
+00:00:17.825 --> 00:00:21.937
+You can say that a snapshot came from
+the tenant and cloud the settings name.
+
+8
+00:00:21.937 --> 00:00:24.382
+And you can say whether
+the Purview role groups
+
+9
+00:00:24.382 --> 00:00:26.888
+hold exactly the people
+the role register names.
+
+10
+00:00:26.888 --> 00:00:29.697
+It's for the developer who
+owns the kit's read path,
+
+11
+00:00:29.697 --> 00:00:33.000
+and the security officer reads
+the result as a review aid.

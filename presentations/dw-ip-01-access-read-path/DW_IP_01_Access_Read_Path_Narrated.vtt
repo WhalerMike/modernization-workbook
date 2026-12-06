@@ -1,0 +1,745 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.287
+This is Chapter 1:
+access, and the read path.
+
+4
+00:00:09.287 --> 00:00:12.524
+Every check in this workbook reads
+through the same three shells.
+
+5
+00:00:12.524 --> 00:00:16.061
+So first we prove they read the
+right tenant, and that the people
+
+6
+00:00:16.061 --> 00:00:19.800
+who can see what Purview holds are
+the ones the role register names.
+
+7
+00:00:19.800 --> 00:00:23.067
+We'll start from the guide's
+commands and Microsoft Learn,
+
+8
+00:00:23.067 --> 00:00:26.960
+read how the kit declares every
+read, checks the settings and checks
+
+9
+00:00:26.960 --> 00:00:30.575
+the role groups, then walk two
+labs, the evidence and the dangers.
+
+10
+00:00:30.575 --> 00:00:33.108
+The chapter has been
+reviewed and approved,
+
+11
+00:00:33.108 --> 00:00:36.590
+and the code is illustrative,
+tested against fixtures.
+
+12
+00:00:40.390 --> 00:00:41.527
+Why start here?
+
+13
+00:00:41.527 --> 00:00:44.699
+Because every later check reads
+through the same three shells,
+
+14
+00:00:44.699 --> 00:00:48.540
+and a session connected to the wrong
+tenant returns a clean-looking answer.
+
+15
+00:00:48.540 --> 00:00:51.515
+Nothing in that answer tells
+you it came from somewhere else.
+
+16
+00:00:51.515 --> 00:00:54.950
+So by the end of this chapter you
+can say which cmdlet each file
+
+17
+00:00:54.950 --> 00:00:58.115
+in a snapshot came from, in
+which shell, and with which role.
+
+18
+00:00:58.115 --> 00:01:02.227
+You can say that a snapshot came from
+the tenant and cloud the settings name.
+
+19
+00:01:02.227 --> 00:01:04.672
+And you can say whether
+the Purview role groups
+
+20
+00:01:04.672 --> 00:01:07.178
+hold exactly the people
+the role register names.
+
+21
+00:01:07.178 --> 00:01:09.987
+It's for the developer who
+owns the kit's read path,
+
+22
+00:01:09.987 --> 00:01:13.590
+and the security officer reads
+the result as a review aid.
+
+23
+00:01:17.390 --> 00:01:20.828
+Start from what the guide and
+Microsoft Learn already give you.
+
+24
+00:01:20.828 --> 00:01:26.091
+The guide's shells table names three
+shells: Security and Compliance PowerShell,
+
+25
+00:01:26.091 --> 00:01:29.740
+Exchange Online PowerShell,
+and the A I P Service module.
+
+26
+00:01:29.740 --> 00:01:35.935
+Learn's connection page says the first two
+need no connection address in Microsoft
+
+27
+00:01:35.935 --> 00:01:37.731
+365 or Microsoft 365 G C C,
+
+28
+00:01:37.731 --> 00:01:42.490
+so a commercial test tenant and a
+G C C tenant connect the same way.
+
+29
+00:01:42.490 --> 00:01:47.231
+And the guide's audit gate adds the role
+check that the book Information Protection
+
+30
+00:01:47.231 --> 00:01:50.048
+asks for: Get Role Group
+Member, for each role group,
+
+31
+00:01:50.048 --> 00:01:52.630
+such as the insider risk investigators.
+
+32
+00:01:56.430 --> 00:01:57.817
+What does that leave to you?
+
+33
+00:01:57.817 --> 00:01:59.756
+First, which tenant answered.
+
+34
+00:01:59.756 --> 00:02:03.838
+Learn's Get Connection Information
+returns each connection's tenant I D,
+
+35
+00:02:03.838 --> 00:02:07.649
+and whether it's a Security and
+Compliance session; the kit compares
+
+36
+00:02:07.649 --> 00:02:11.392
+that with the settings before it
+reads anything, as Chapter 2 shows.
+
+37
+00:02:11.392 --> 00:02:13.905
+Second, what right means for a role group.
+
+38
+00:02:13.905 --> 00:02:17.897
+Learn's wording supports adding
+security groups to Purview role
+
+39
+00:02:17.897 --> 00:02:21.593
+groups only in commercial
+organizations, and G C C is unclear.
+
+40
+00:02:21.593 --> 00:02:26.442
+So in G C C the program assigns individual
+users and keeps a role register.
+
+41
+00:02:26.442 --> 00:02:29.768
+The register is the design;
+the export is what's there.
+
+42
+00:02:29.768 --> 00:02:32.218
+Third, which role each read needs.
+
+43
+00:02:32.218 --> 00:02:35.950
+The guide names roles per gate;
+the kit keeps them per cmdlet,
+
+44
+00:02:35.950 --> 00:02:39.090
+so a reviewer sees the
+whole read path at once.
+
+45
+00:02:42.890 --> 00:02:45.002
+Here's how the kit declares its reads.
+
+46
+00:02:45.002 --> 00:02:50.628
+One file, config slash calls dot json,
+lists every read the export runs, in order.
+
+47
+00:02:50.628 --> 00:02:54.360
+Each has its cmdlet, the shell
+it runs in, the file it writes,
+
+48
+00:02:54.360 --> 00:02:57.615
+a role that can run it, and
+its Microsoft Learn page.
+
+49
+00:02:57.615 --> 00:03:02.015
+Every one is a Get or an Export
+cmdlet, and a test fails if one isn't.
+
+50
+00:03:02.015 --> 00:03:05.676
+Two reads are optional and run only
+when the settings turn them on:
+
+51
+00:03:05.676 --> 00:03:09.677
+the Rights Management configuration,
+and the content explorer counts.
+
+52
+00:03:09.677 --> 00:03:12.507
+And one function, Get I
+P Required Permission,
+
+53
+00:03:12.507 --> 00:03:15.800
+prints the whole table,
+which is what Lab 1 reads.
+
+54
+00:03:19.600 --> 00:03:21.213
+The settings come next.
+
+55
+00:03:21.213 --> 00:03:26.413
+Read I P Settings reads one settings file
+per environment: lab, test or production.
+
+56
+00:03:26.413 --> 00:03:29.450
+The cloud must be G C C or commercial.
+
+57
+00:03:29.450 --> 00:03:32.337
+Anything else throws,
+and there is no default,
+
+58
+00:03:32.337 --> 00:03:34.600
+so a run can't quietly assume a cloud.
+
+59
+00:03:34.600 --> 00:03:39.200
+The tenant I D and tenant domain must
+be real values, not placeholders.
+
+60
+00:03:39.200 --> 00:03:43.180
+And input paths resolve against
+the settings file's own folder.
+
+61
+00:03:46.980 --> 00:03:51.080
+The access check, Invoke I P
+Access, writes three files.
+
+62
+00:03:51.080 --> 00:03:55.825
+The results file has a settings row, a row
+that checks the snapshot's manifest names
+
+63
+00:03:55.825 --> 00:04:00.268
+the settings' tenant and cloud, and one
+role row per role group in the register.
+
+64
+00:04:00.268 --> 00:04:03.525
+The role groups file holds each
+finding, member by member:
+
+65
+00:04:03.525 --> 00:04:06.783
+someone who holds the role but
+isn't in the register fails;
+
+66
+00:04:06.783 --> 00:04:10.942
+someone in the register who doesn't
+hold it fails; an overdue review warns.
+
+67
+00:04:10.942 --> 00:04:15.455
+The permissions file is the declared
+reads, for the security officer's record.
+
+68
+00:04:15.455 --> 00:04:19.397
+Learn's Get Role Group Member
+page lists no output properties,
+
+69
+00:04:19.397 --> 00:04:23.030
+so the kit matches a member by
+sign-in name, address or name.
+
+70
+00:04:23.030 --> 00:04:25.530
+The chapter's tests pin all of this.
+
+71
+00:04:29.330 --> 00:04:30.443
+Who's involved?
+
+72
+00:04:30.443 --> 00:04:33.852
+The developer owns the kit's
+read path: the declared reads,
+
+73
+00:04:33.852 --> 00:04:36.943
+the settings and the access
+check, with their tests.
+
+74
+00:04:36.943 --> 00:04:39.623
+The security officer keeps
+the role groups file,
+
+75
+00:04:39.623 --> 00:04:42.706
+the permissions file and the
+role register as evidence.
+
+76
+00:04:42.706 --> 00:04:47.274
+And the register itself is filled from
+the insider risk charter, with approved-by
+
+77
+00:04:47.274 --> 00:04:51.842
+and review-by columns that say who approved
+each entry and when it's due for review.
+
+78
+00:04:51.842 --> 00:04:54.482
+One caution: Lab 1 reads
+fictional fixtures,
+
+79
+00:04:54.482 --> 00:04:57.781
+and the kit hasn't been run
+against a production tenant.
+
+80
+00:04:57.781 --> 00:05:01.109
+Treat the result as a review
+aid for the security officer,
+
+81
+00:05:01.109 --> 00:05:03.610
+not as the authority on who holds what.
+
+82
+00:05:07.410 --> 00:05:09.824
+Lab 1 needs PowerShell 7 with Pester,
+
+83
+00:05:09.824 --> 00:05:13.285
+in the kit's folder, with a
+results folder for this run.
+
+84
+00:05:13.285 --> 00:05:16.435
+Step 1 runs the access check
+on the November snapshot.
+
+85
+00:05:16.435 --> 00:05:21.797
+The settings row passes: the lab
+environment, G C C, the Contoso tenant.
+
+86
+00:05:21.797 --> 00:05:26.198
+The snapshot row passes, because the
+snapshot came from the settings' tenant.
+
+87
+00:05:26.198 --> 00:05:27.534
+Then the role rows.
+
+88
+00:05:27.534 --> 00:05:30.457
+The insider risk investigators
+role group fails:
+
+89
+00:05:30.457 --> 00:05:33.735
+extra dot person holds the role
+but isn't in the register.
+
+90
+00:05:33.735 --> 00:05:37.207
+And the communication compliance
+investigators group warns:
+
+91
+00:05:37.207 --> 00:05:39.610
+that investigator's
+review date has passed.
+
+92
+00:05:39.610 --> 00:05:42.210
+Two pass, one fails, one other.
+
+93
+00:05:42.210 --> 00:05:45.220
+The last line names the
+run's access folder.
+
+94
+00:05:49.020 --> 00:05:51.695
+Step 2 reads the findings
+member by member.
+
+95
+00:05:51.695 --> 00:05:55.947
+Two rows: the overdue review for the
+communication compliance investigator,
+
+96
+00:05:55.947 --> 00:05:59.845
+and the person who holds the insider
+risk role but isn't in the register.
+
+97
+00:05:59.845 --> 00:06:03.390
+Each is a change, either to the
+role group or to the register,
+
+98
+00:06:03.390 --> 00:06:04.720
+under a change record.
+
+99
+00:06:04.720 --> 00:06:08.710
+Step 4 runs the chapter's
+tests: eight pass, none fail.
+
+100
+00:06:12.510 --> 00:06:15.760
+Step 3 reads what each
+file in a snapshot needs.
+
+101
+00:06:15.760 --> 00:06:19.783
+Sixteen reads: eleven in Security
+and Compliance PowerShell,
+
+102
+00:06:19.783 --> 00:06:24.335
+four in Exchange Online PowerShell,
+and one in the A I P Service module.
+
+103
+00:06:24.335 --> 00:06:27.242
+Each line names its cmdlet
+and a role that can run it:
+
+104
+00:06:27.242 --> 00:06:31.465
+Compliance Administrator for most of
+the Security and Compliance reads,
+
+105
+00:06:31.465 --> 00:06:36.103
+Organization Management or view-only
+roles for Exchange, Content Explorer List
+
+106
+00:06:36.103 --> 00:06:40.810
+viewer for the counts, and Global Reader
+for the Rights Management configuration.
+
+107
+00:06:40.810 --> 00:06:44.560
+The Out String width keeps the role
+column whole in a narrow window.
+
+108
+00:06:48.360 --> 00:06:52.046
+Lab 2 uses a test tenant, never
+production, and an account that holds
+
+109
+00:06:52.046 --> 00:06:56.135
+the read roles in the calls file
+through Privileged Identity Management.
+
+110
+00:06:56.135 --> 00:07:00.351
+Your settings file names the test
+environment, the tenant's I D and domain,
+
+111
+00:07:00.351 --> 00:07:03.835
+and a role register that names
+the test tenant's role groups.
+
+112
+00:07:03.835 --> 00:07:07.297
+Step 1 exports the tenant,
+which Chapter 2 explains.
+
+113
+00:07:07.297 --> 00:07:10.073
+Step 2 runs the access
+check on that export.
+
+114
+00:07:10.073 --> 00:07:14.067
+The snapshot row passes, and each
+failing role row is a member
+
+115
+00:07:14.067 --> 00:07:17.822
+to remove or a register entry
+to add, under a change record.
+
+116
+00:07:17.822 --> 00:07:19.987
+The check changed nothing in the tenant,
+
+117
+00:07:19.987 --> 00:07:23.960
+so backing out is deleting the folder,
+unless you keep it as evidence.
+
+118
+00:07:27.760 --> 00:07:30.135
+These are the facts the code depends on.
+
+119
+00:07:30.135 --> 00:07:33.877
+Security and Compliance
+and Exchange Online need no
+
+120
+00:07:33.877 --> 00:07:38.014
+connection address in Microsoft
+365 or Microsoft 365 G C C.
+
+121
+00:07:38.014 --> 00:07:42.323
+Get Connection Information
+returns the tenant I D, the state,
+
+122
+00:07:42.323 --> 00:07:48.097
+and whether the session is Security and
+Compliance, from module version 3 onward.
+
+123
+00:07:48.097 --> 00:07:52.885
+Get Role Group Member takes an identity,
+and its page lists no output properties.
+
+124
+00:07:52.885 --> 00:07:55.680
+And on security groups
+in Purview role groups,
+
+125
+00:07:55.680 --> 00:07:59.651
+Learn's wording supports them
+only in commercial organizations,
+
+126
+00:07:59.651 --> 00:08:03.917
+and G C C is unclear, so the program
+uses individual users and a register,
+
+127
+00:08:03.917 --> 00:08:07.100
+as the book Information
+Protection describes.
+
+128
+00:08:10.900 --> 00:08:14.362
+Here's what this check proves,
+against NIST's control catalog.
+
+129
+00:08:14.362 --> 00:08:17.303
+The role groups file, the
+permissions file and the role
+
+130
+00:08:17.303 --> 00:08:20.625
+register support separation of
+duties and least privilege.
+
+131
+00:08:20.625 --> 00:08:24.413
+The chapter pairs them with one of
+FedRAMP's Key Security Indicators.
+
+132
+00:08:24.413 --> 00:08:27.210
+Those are written for
+cloud service providers,
+
+133
+00:08:27.210 --> 00:08:30.725
+so the agency uses them as a
+vocabulary for its own evidence.
+
+134
+00:08:30.725 --> 00:08:33.587
+The security officer
+keeps all three files.
+
+135
+00:08:33.587 --> 00:08:35.640
+The check supports these controls;
+
+136
+00:08:35.640 --> 00:08:39.560
+the agency's assessor decides
+whether a control is satisfied.
+
+137
+00:08:43.360 --> 00:08:44.610
+What can go wrong?
+
+138
+00:08:44.610 --> 00:08:46.698
+A clean answer from the wrong tenant.
+
+139
+00:08:46.698 --> 00:08:50.409
+The export stops when the connected
+tenant isn't the settings' tenant,
+
+140
+00:08:50.409 --> 00:08:52.948
+and the snapshot row
+checks the snapshot again.
+
+141
+00:08:52.948 --> 00:08:54.760
+A reader role held standing.
+
+142
+00:08:54.760 --> 00:08:59.297
+Hold the read roles through Privileged
+Identity Management, as the book Access
+
+143
+00:08:59.297 --> 00:09:03.422
+and Privilege describes, so the export
+runs only while the role is active.
+
+144
+00:09:03.422 --> 00:09:05.598
+And the register drifting
+from the charter.
+
+145
+00:09:05.598 --> 00:09:09.145
+The register's approved-by and
+review-by columns guard that,
+
+146
+00:09:09.145 --> 00:09:12.220
+and the role rows warn
+when a review is overdue.
+
+147
+00:09:16.020 --> 00:09:17.595
+Here's what done looks like.
+
+148
+00:09:17.595 --> 00:09:21.245
+Settings for each environment, with
+the cloud and the tenant filled in.
+
+149
+00:09:21.245 --> 00:09:23.698
+The read roles in the
+calls file assigned through
+
+150
+00:09:23.698 --> 00:09:26.570
+Privileged Identity Management
+to the operator account.
+
+151
+00:09:26.570 --> 00:09:29.608
+The role register filled from
+the insider risk charter.
+
+152
+00:09:29.608 --> 00:09:32.896
+And the access check passing
+on the test tenant's export.
+
+153
+00:09:32.896 --> 00:09:38.020
+Next, Chapter 2 is the baseline export:
+the one place the kit touches Purview.
+
+154
+00:09:38.020 --> 00:09:39.300
+Thanks for watching.

@@ -1,0 +1,36 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.863
+Step 2 exports the fixture tenant through
+the same code path a live run uses.
+
+2
+00:00:04.863 --> 00:00:07.985
+One line per read: Security
+and Compliance first,
+
+3
+00:00:07.985 --> 00:00:11.000
+then Exchange Online,
+then Rights Management.
+
+4
+00:00:11.000 --> 00:00:14.839
+Nine labels, four D L P policies,
+and nine content counts,
+
+5
+00:00:14.839 --> 00:00:18.763
+which are three types the
+tenant has, in three workloads.
+
+6
+00:00:18.763 --> 00:00:22.778
+The last line says sixteen files
+were exported, in fixture mode,
+
+7
+00:00:22.778 --> 00:00:26.570
+from the Contoso tenant, and
+names the run's snapshot folder.

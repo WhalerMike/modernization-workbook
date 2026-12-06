@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.620
+Lab 2 uses a test
+tenant, never production,
+
+2
+00:00:02.620 --> 00:00:07.512
+with a test user licensed for Office for
+the web and a test document in a test site.
+
+3
+00:00:07.512 --> 00:00:11.313
+The operator needs the View-Only
+Audit Logs or Audit Logs role.
+
+4
+00:00:11.313 --> 00:00:16.682
+First, run the test itself in the browser:
+as the test user, open the document,
+
+5
+00:00:16.682 --> 00:00:21.699
+apply a label, save, remove the label,
+save, and note the time you started.
+
+6
+00:00:21.699 --> 00:00:24.213
+After an hour or more, search for it.
+
+7
+00:00:24.213 --> 00:00:25.724
+Then export and check.
+
+8
+00:00:25.724 --> 00:00:29.170
+A synthetic row that fails as
+not found may only be late,
+
+9
+00:00:29.170 --> 00:00:31.850
+so search again before
+you treat it as a gap.
+
+10
+00:00:31.850 --> 00:00:35.230
+The label was already removed,
+so nothing else to back out.

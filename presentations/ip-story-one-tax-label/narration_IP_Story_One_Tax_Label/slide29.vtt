@@ -1,0 +1,62 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.313
+The answer is C.
+
+2
+00:00:01.313 --> 00:00:03.538
+Scene nine deploys the kit.
+
+3
+00:00:03.538 --> 00:00:07.752
+It never writes to Purview, so deploying
+it is about trust in what it reads:
+
+4
+00:00:07.752 --> 00:00:10.950
+the right tenant, the right
+versions, the right account.
+
+5
+00:00:10.950 --> 00:00:12.784
+The preflight checks six things,
+
+6
+00:00:12.784 --> 00:00:16.725
+and the sixth holds production until
+the test stage's evidence passes.
+
+7
+00:00:16.725 --> 00:00:21.300
+An unattended run signs in app-only,
+with a certificate in the Windows store,
+
+8
+00:00:21.300 --> 00:00:24.400
+named by thumbprint, as
+Microsoft Learn documents.
+
+9
+00:00:24.400 --> 00:00:27.479
+But remember scene five:
+the Rights Management read,
+
+10
+00:00:27.479 --> 00:00:30.988
+the one that found the standing
+super user, stays delegated.
+
+11
+00:00:30.988 --> 00:00:35.600
+A scheduled run turns it off, and the
+operator runs it by hand under P I M.
+
+12
+00:00:35.600 --> 00:00:37.968
+So the check that guards everything in our
+
+13
+00:00:37.968 --> 00:00:40.340
+tax label still needs
+a person, every month.

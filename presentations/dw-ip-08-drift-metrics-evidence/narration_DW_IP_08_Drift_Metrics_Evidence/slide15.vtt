@@ -1,0 +1,43 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:05.262
+Lab 2 uses a test tenant, never production,
+and two exports at least a day apart.
+
+2
+00:00:05.262 --> 00:00:09.009
+Between them, change one policy's
+mode under a test change record,
+
+3
+00:00:09.009 --> 00:00:11.301
+and add that record to your change list.
+
+4
+00:00:11.301 --> 00:00:15.388
+Compare the two exports: the policy
+change passes, with your ticket.
+
+5
+00:00:15.388 --> 00:00:19.674
+Now remove the ticket from the change
+list and run it again: it fails.
+
+6
+00:00:19.674 --> 00:00:22.063
+Then run the month with
+evidence, and check it.
+
+7
+00:00:22.063 --> 00:00:24.276
+To back it out, return the policy to its
+
+8
+00:00:24.276 --> 00:00:27.062
+earlier mode under the
+same test change record.
+
+9
+00:00:27.062 --> 00:00:29.020
+The run itself changed nothing.

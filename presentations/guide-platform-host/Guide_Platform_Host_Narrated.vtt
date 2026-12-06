@@ -1,0 +1,751 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.012
+Welcome.
+
+2
+00:00:01.012 --> 00:00:03.985
+This is the narrated briefing
+for a companion guide in
+
+3
+00:00:03.985 --> 00:00:07.075
+the Federal Modernization
+Workbook: The Platform Host.
+
+4
+00:00:07.075 --> 00:00:10.650
+One thing first: the guide has
+been reviewed and approved.
+
+5
+00:00:10.650 --> 00:00:14.233
+The platform host is the
+program's one governed server:
+
+6
+00:00:14.233 --> 00:00:19.488
+Gitea behind I I S on Windows Server 2025,
+holding the authoritative repository.
+
+7
+00:00:19.488 --> 00:00:23.971
+The guide is the PowerShell-first runbook
+that The Transformation Arc calls for:
+
+8
+00:00:23.971 --> 00:00:26.848
+one step per build milestone,
+the backup and restore,
+
+9
+00:00:26.848 --> 00:00:31.063
+and a read-only check that keeps proving
+the host talks only to what it should.
+
+10
+00:00:31.063 --> 00:00:35.411
+Its facts come from Microsoft Learn
+and Gitea's own documentation,
+
+11
+00:00:35.411 --> 00:00:38.890
+read in late November 2026,
+and the steps a disposable
+
+12
+00:00:38.890 --> 00:00:41.974
+lab could prove were run
+on Windows Server 2025.
+
+13
+00:00:41.974 --> 00:00:46.360
+We'll go in four parts:
+why, what, who, and how.
+
+14
+00:00:50.160 --> 00:00:51.773
+Why a guide for one server?
+
+15
+00:00:51.773 --> 00:00:56.028
+Because of how repository servers usually
+go: built once by hand, then left,
+
+16
+00:00:56.028 --> 00:00:58.922
+the configuration known
+only to whoever built it,
+
+17
+00:00:58.922 --> 00:01:03.086
+and the interfaces found by an assessor
+rather than listed by the owner.
+
+18
+00:01:03.086 --> 00:01:07.132
+The Transformation Arc says the program
+keeps its source of truth on one
+
+19
+00:01:07.132 --> 00:01:11.247
+governed server, and that its build
+belongs in a PowerShell-first runbook.
+
+20
+00:01:11.247 --> 00:01:16.199
+Cloud Boundary and Landing Zone, in its
+Appendix B, lists every conversation
+
+21
+00:01:16.199 --> 00:01:20.836
+the host may have, and says the list is
+closed: anything off it is a finding.
+
+22
+00:01:20.836 --> 00:01:22.685
+This guide puts those together.
+
+23
+00:01:22.685 --> 00:01:24.906
+Manifest first, then the milestones,
+
+24
+00:01:24.906 --> 00:01:28.690
+then a daily check against the
+list, recorded as evidence.
+
+25
+00:01:32.490 --> 00:01:34.327
+Here is the host at a glance.
+
+26
+00:01:34.327 --> 00:01:38.627
+One Windows Server 2025 machine,
+domain-joined in its own O U.
+
+27
+00:01:38.627 --> 00:01:43.623
+I I S answers on four four three, with
+one rewrite rule to Gitea on loopback,
+
+28
+00:01:43.623 --> 00:01:48.202
+port three thousand; Gitea runs its
+own S S H server on two two two two.
+
+29
+00:01:48.202 --> 00:01:51.264
+The service runs as a group
+managed service account.
+
+30
+00:01:51.264 --> 00:01:56.728
+The database is PostgreSQL in full
+production, or SQLite on a single host.
+
+31
+00:01:56.728 --> 00:02:00.677
+People sign in through Active
+Directory over L D A P S,
+
+32
+00:02:00.677 --> 00:02:03.065
+or Entra I D over OpenID Connect.
+
+33
+00:02:03.065 --> 00:02:07.940
+Azure Arc and its monitoring run in
+commercial Azure, as a documented exception.
+
+34
+00:02:07.940 --> 00:02:09.908
+And recovery is a cold standby:
+
+35
+00:02:09.908 --> 00:02:14.310
+a twenty-four-hour recovery point
+and a four-hour recovery time.
+
+36
+00:02:18.110 --> 00:02:20.410
+Where does it sit in G C C Moderate?
+
+37
+00:02:20.410 --> 00:02:24.357
+The host is on premises, inside
+the agency's own boundary,
+
+38
+00:02:24.357 --> 00:02:27.485
+so it isn't a cloud service
+with a G C C listing.
+
+39
+00:02:27.485 --> 00:02:29.885
+Two planes reach Microsoft's clouds.
+
+40
+00:02:29.885 --> 00:02:34.228
+Entra sign-in uses the tenant the G
+C C Moderate subscription pairs with,
+
+41
+00:02:34.228 --> 00:02:37.172
+which Microsoft Learn says
+runs in Azure public.
+
+42
+00:02:37.172 --> 00:02:41.204
+Azure Arc, Azure Monitor and Blob
+storage run in commercial Azure,
+
+43
+00:02:41.204 --> 00:02:44.861
+recorded as a documented
+exception with a risk acceptance.
+
+44
+00:02:44.861 --> 00:02:46.235
+What did the lab prove?
+
+45
+00:02:46.235 --> 00:02:51.172
+It builds the single-host profile from the
+pinned manifest on a fresh Windows Server
+
+46
+00:02:51.172 --> 00:02:55.544
+2025 runner, runs the check in both
+PowerShell editions, pushes through I I S,
+
+47
+00:02:55.544 --> 00:02:59.423
+and opens a second listener on
+purpose to show the check finding it.
+
+48
+00:02:59.423 --> 00:03:01.845
+With no domain and no tenant, the sign-in,
+
+49
+00:03:01.845 --> 00:03:05.180
+Arc and managed service
+account steps aren't run.
+
+50
+00:03:08.980 --> 00:03:10.867
+Two lists come before any build.
+
+51
+00:03:10.867 --> 00:03:15.044
+The access request collects everything
+the build needs from other teams,
+
+52
+00:03:15.044 --> 00:03:18.993
+eleven items from five teams, so it
+goes in once, with the change record.
+
+53
+00:03:18.993 --> 00:03:24.718
+And the release manifest pins every binary
+to a U R L and a SHA two fifty-six.
+
+54
+00:03:24.718 --> 00:03:27.269
+Gitea publishes a hash
+file with each release,
+
+55
+00:03:27.269 --> 00:03:30.693
+and Git for Windows publishes
+its hashes in the release notes.
+
+56
+00:03:30.693 --> 00:03:33.626
+Microsoft publishes none
+for U R L Rewrite and A R R,
+
+57
+00:03:33.626 --> 00:03:37.562
+so the manifest records the hash
+of a download whose Authenticode
+
+58
+00:03:37.562 --> 00:03:40.854
+signature was valid, and the
+build checks the signer too.
+
+59
+00:03:40.854 --> 00:03:43.575
+The manifest is the
+upgrade's change record:
+
+60
+00:03:43.575 --> 00:03:47.960
+a new version means a new manifest,
+reviewed like any other change.
+
+61
+00:03:51.760 --> 00:03:52.822
+Who does what?
+
+62
+00:03:52.822 --> 00:03:56.861
+The owners are the ones Orientation
+and Program sets for the milestones.
+
+63
+00:03:56.861 --> 00:04:02.046
+The infrastructure lead is accountable
+for the access request, the manifest,
+
+64
+00:04:02.046 --> 00:04:06.422
+the server, I I S and Gitea, Azure
+Arc, and the backup and restore test.
+
+65
+00:04:06.422 --> 00:04:09.181
+The identity lead supplies
+the managed service
+
+66
+00:04:09.181 --> 00:04:11.734
+account and owns directory
+and Entra sign-in.
+
+67
+00:04:11.734 --> 00:04:16.748
+The program steward owns the organization,
+the mirror, the hooks and the webhooks.
+
+68
+00:04:16.748 --> 00:04:20.784
+The proxy and firewall team is
+consulted on every egress path.
+
+69
+00:04:20.784 --> 00:04:24.516
+And for the daily interface check,
+the infrastructure lead runs it,
+
+70
+00:04:24.516 --> 00:04:28.080
+but the security officer is
+accountable for its evidence.
+
+71
+00:04:31.880 --> 00:04:33.980
+Now the steps, one per milestone.
+
+72
+00:04:33.980 --> 00:04:36.455
+Step 1 provisions and hardens the server.
+
+73
+00:04:36.455 --> 00:04:40.530
+It joins the domain in its own O
+U and takes the agency's baseline.
+
+74
+00:04:40.530 --> 00:04:43.828
+The pipeline creates the
+group managed service account;
+
+75
+00:04:43.828 --> 00:04:47.267
+the host only installs and tests
+it, and the test prints true.
+
+76
+00:04:47.267 --> 00:04:51.362
+The folders turn inheritance off,
+give administrators and system full
+
+77
+00:04:51.362 --> 00:04:55.318
+control and the service account
+modify, and give no broad group write.
+
+78
+00:04:55.318 --> 00:05:00.416
+T L S one point zero and one point one
+are already off in Windows Server 2025;
+
+79
+00:05:00.416 --> 00:05:05.431
+the guide sets them off explicitly, so
+the check and an assessor can see it.
+
+80
+00:05:05.431 --> 00:05:09.188
+The firewall publishes four
+four three and two two two two,
+
+81
+00:05:09.188 --> 00:05:12.542
+and remote management
+only to the admin subnet.
+
+82
+00:05:16.340 --> 00:05:18.365
+Step 2 builds the service.
+
+83
+00:05:18.365 --> 00:05:20.909
+I I S goes on with the WebSocket protocol,
+
+84
+00:05:20.909 --> 00:05:25.390
+which Gitea's documentation says A
+R R needs to proxy its live updates.
+
+85
+00:05:25.390 --> 00:05:28.790
+Then U R L Rewrite and A
+R R, from the manifest.
+
+86
+00:05:28.790 --> 00:05:32.484
+Gitea's settings bind it to
+loopback, require sign-in, turn off
+
+87
+00:05:32.484 --> 00:05:36.990
+browser-edited hooks, and turn off
+Actions, which Gitea turns on by default.
+
+88
+00:05:36.990 --> 00:05:41.628
+The service is registered with s c dot
+exe under the managed service account.
+
+89
+00:05:41.628 --> 00:05:46.265
+On the front door, the default site is
+stopped, so nothing answers on port eighty.
+
+90
+00:05:46.265 --> 00:05:49.185
+One rewrite rule sends
+everything to loopback,
+
+91
+00:05:49.185 --> 00:05:53.377
+and A R R's host rewrite is off, or
+redirects send browsers to loopback.
+
+92
+00:05:53.377 --> 00:05:56.350
+One surprise from the lab:
+a refused unsigned push
+
+93
+00:05:56.350 --> 00:05:59.178
+reaches the client as an
+internal server error.
+
+94
+00:05:59.178 --> 00:06:01.203
+Gitea's own log says why.
+
+95
+00:06:05.000 --> 00:06:09.487
+Steps 3 and 4 are the two sign-in
+sources, and the lab can run neither.
+
+96
+00:06:09.487 --> 00:06:14.625
+Step 3 registers Active Directory over
+L D A P S with Gitea's command line.
+
+97
+00:06:14.625 --> 00:06:18.950
+Its bind account is read-only and stays
+under the managed service account standard.
+
+98
+00:06:18.950 --> 00:06:22.137
+Because the bind password
+appears in process arguments,
+
+99
+00:06:22.137 --> 00:06:24.713
+the command runs once,
+from the signed runbook.
+
+100
+00:06:24.713 --> 00:06:29.235
+Step 4 registers an Entra application,
+single-tenant, sending only the groups
+
+101
+00:06:29.235 --> 00:06:34.112
+assigned to the application, which Microsoft
+recommends for large organizations.
+
+102
+00:06:34.112 --> 00:06:37.522
+Assignment is required, so
+only those groups can sign in,
+
+103
+00:06:37.522 --> 00:06:40.487
+and the secret goes straight
+to the secret store.
+
+104
+00:06:40.487 --> 00:06:44.440
+A Conditional Access policy,
+Microsoft Learn's require M F A
+
+105
+00:06:44.440 --> 00:06:48.780
+policy narrowed to this application,
+adds the second factor.
+
+106
+00:06:52.580 --> 00:06:54.105
+Steps 5 to 7.
+
+107
+00:06:54.105 --> 00:06:56.992
+Step 5 creates the
+organization, three teams,
+
+108
+00:06:56.992 --> 00:06:59.930
+and a pull mirror of
+the upstream repository.
+
+109
+00:06:59.930 --> 00:07:04.308
+The mirror is a quarantine copy:
+its syncs skip the receive hooks,
+
+110
+00:07:04.308 --> 00:07:07.942
+so canon moves only by a
+reviewed push or pull request.
+
+111
+00:07:07.942 --> 00:07:11.379
+Step 6 protects main: no
+direct push, signed commits,
+
+112
+00:07:11.379 --> 00:07:14.243
+one approval, and the
+code owners' approval.
+
+113
+00:07:14.243 --> 00:07:16.766
+One caution from Gitea's documentation:
+
+114
+00:07:16.766 --> 00:07:20.054
+code owner lines are regular
+expressions, not globs.
+
+115
+00:07:20.054 --> 00:07:23.358
+Webhooks go only to listed
+receivers, each with a secret,
+
+116
+00:07:23.358 --> 00:07:27.667
+and a receiver checks the signature
+before it acts; the kit has that check.
+
+117
+00:07:27.667 --> 00:07:31.185
+Step 7 onboards the host to
+Azure Arc in commercial Azure,
+
+118
+00:07:31.185 --> 00:07:33.730
+with the tags from Devices and Endpoints.
+
+119
+00:07:33.730 --> 00:07:36.290
+That milestone may finish in Phase 1.
+
+120
+00:07:40.090 --> 00:07:41.415
+Recovery next.
+
+121
+00:07:41.415 --> 00:07:45.237
+Every night a task under the
+managed service account stops Gitea,
+
+122
+00:07:45.237 --> 00:07:48.965
+runs Gitea's dump command, starts
+it again, and ships the archive.
+
+123
+00:07:48.965 --> 00:07:52.687
+Gitea's documentation says to
+stop the service for the backup,
+
+124
+00:07:52.687 --> 00:07:57.065
+and it has no restore command, so the
+guide gives the restore steps by hand.
+
+125
+00:07:57.065 --> 00:08:01.435
+A restore that hasn't been tried isn't
+a recovery time: restore to the standby
+
+126
+00:08:01.435 --> 00:08:05.665
+at least once a year and after each
+upgrade, and time it against four hours.
+
+127
+00:08:05.665 --> 00:08:08.362
+A hot standby needs a
+recorded decision first,
+
+128
+00:08:08.362 --> 00:08:11.840
+because two writers would
+split the authoritative record.
+
+129
+00:08:11.840 --> 00:08:13.802
+And builds never run on the host.
+
+130
+00:08:13.802 --> 00:08:18.227
+Where a repository needs pipelines,
+Gitea's runner gets its own server and its
+
+131
+00:08:18.227 --> 00:08:22.960
+own service account, and its registration
+token is reset once it's registered.
+
+132
+00:08:26.760 --> 00:08:28.310
+Step 8 is the check.
+
+133
+00:08:28.310 --> 00:08:32.229
+It's the conformance adapter
+Appendix B describes, built in part:
+
+134
+00:08:32.229 --> 00:08:37.172
+it reads the host, never changes it, and
+reports anything off the list as a finding.
+
+135
+00:08:37.172 --> 00:08:42.564
+Twelve checks: the listeners, the firewall,
+T L S, the reverse proxy, the log,
+
+136
+00:08:42.564 --> 00:08:47.316
+Gitea's settings, the service's
+account, the folder permissions,
+
+137
+00:08:47.316 --> 00:08:52.160
+the pinned binary, Gitea's A P I,
+the newest backup, and the Arc agent.
+
+138
+00:08:52.160 --> 00:08:53.685
+Two snapshots feed it.
+
+139
+00:08:53.685 --> 00:08:57.807
+The Windows one runs in PowerShell
+five point one, as an administrator,
+
+140
+00:08:57.807 --> 00:09:02.285
+because I I S keeps its configuration
+where only administrators can read it.
+
+141
+00:09:02.285 --> 00:09:06.623
+The Gitea one runs in PowerShell seven
+point six with a read-only token.
+
+142
+00:09:06.623 --> 00:09:11.085
+The check itself reads only the snapshots,
+and exits with one on any finding.
+
+143
+00:09:11.085 --> 00:09:16.185
+In the lab, starting the default web site
+on port eighty made the first check fail.
+
+144
+00:09:19.980 --> 00:09:21.755
+Last, the evidence.
+
+145
+00:09:21.755 --> 00:09:25.083
+The check runs daily under
+the managed service account,
+
+146
+00:09:25.083 --> 00:09:29.194
+and each run is recorded with its
+controls and K S I's, every file's hash,
+
+147
+00:09:29.194 --> 00:09:33.967
+and the hash of the record before it, so
+a changed or missing run breaks the chain.
+
+148
+00:09:33.967 --> 00:09:39.195
+Those records support configuration,
+access, contingency and monitoring controls;
+
+149
+00:09:39.195 --> 00:09:42.480
+the assessor decides whether
+a control is satisfied.
+
+150
+00:09:42.480 --> 00:09:47.227
+The biggest dangers: Gitea bound to
+every address, the mirror taken as canon,
+
+151
+00:09:47.227 --> 00:09:51.668
+a backup taken while Gitea runs, an
+unpinned binary, and a second writer.
+
+152
+00:09:51.668 --> 00:09:53.914
+And some things the lab couldn't verify:
+
+153
+00:09:53.914 --> 00:09:57.424
+the managed service account as
+the service and task account,
+
+154
+00:09:57.424 --> 00:09:59.529
+the sign-in and Arc steps, PostgreSQL,
+
+155
+00:09:59.529 --> 00:10:03.881
+the check's read access without
+administrator rights, and the restore time.
+
+156
+00:10:03.881 --> 00:10:05.860
+The learning path takes it from here.

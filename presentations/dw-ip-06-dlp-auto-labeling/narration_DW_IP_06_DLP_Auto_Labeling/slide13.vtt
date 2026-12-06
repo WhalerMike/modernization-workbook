@@ -1,0 +1,44 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.350
+What can go wrong?
+
+2
+00:00:01.350 --> 00:00:03.850
+An auto-labeling policy turns itself on.
+
+3
+00:00:03.850 --> 00:00:06.531
+Leave the portal's
+seven-day option unselected;
+
+4
+00:00:06.531 --> 00:00:10.450
+the auto-labeling rows and the drift
+run catch it if it happens anyway.
+
+5
+00:00:10.450 --> 00:00:14.813
+An exception outlives its agreement:
+the exception rows check each expiry,
+
+6
+00:00:14.813 --> 00:00:18.050
+and the expired-register row
+covers the whole register.
+
+7
+00:00:18.050 --> 00:00:21.688
+And a Copilot policy rolled
+back for a test and left there.
+
+8
+00:00:21.688 --> 00:00:24.858
+It's a planned stage like any
+other, so the check sees it,
+
+9
+00:00:24.858 --> 00:00:27.460
+and the drift run raises
+it to its own signal.

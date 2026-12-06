@@ -1,0 +1,60 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:05.241
+The export itself runs every read in the
+calls file for one shell, disconnects,
+
+2
+00:00:05.241 --> 00:00:08.294
+and moves to the next:
+Security and Compliance,
+
+3
+00:00:08.294 --> 00:00:11.588
+then Exchange Online, then
+the A I P Service module.
+
+4
+00:00:11.588 --> 00:00:12.962
+Two reads expand.
+
+5
+00:00:12.962 --> 00:00:16.888
+Role group members run once for each
+role group the role register names.
+
+6
+00:00:16.888 --> 00:00:21.702
+And content explorer counts run once for
+each sensitive information type the class
+
+7
+00:00:21.702 --> 00:00:25.142
+register names that's in the
+catalog the export has just read,
+
+8
+00:00:25.142 --> 00:00:28.100
+in each workload: Exchange,
+OneDrive and SharePoint.
+
+9
+00:00:28.100 --> 00:00:31.138
+The kit keeps the total
+count Learn's page describes.
+
+10
+00:00:31.138 --> 00:00:34.862
+A type the tenant doesn't have
+isn't sent; Chapter 3 reports it.
+
+11
+00:00:34.862 --> 00:00:40.523
+The snapshot folder gets one JSON file
+per read, and a manifest with the tenant,
+
+12
+00:00:40.523 --> 00:00:44.740
+cloud, mode, each read's status
+and count, and every file's hash.

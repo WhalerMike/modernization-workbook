@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.162
+Who does what?
+
+2
+00:00:01.162 --> 00:00:05.201
+The owners are the ones Orientation
+and Program sets for the milestones.
+
+3
+00:00:05.201 --> 00:00:10.386
+The infrastructure lead is accountable
+for the access request, the manifest,
+
+4
+00:00:10.386 --> 00:00:14.762
+the server, I I S and Gitea, Azure
+Arc, and the backup and restore test.
+
+5
+00:00:14.762 --> 00:00:17.521
+The identity lead supplies
+the managed service
+
+6
+00:00:17.521 --> 00:00:20.074
+account and owns directory
+and Entra sign-in.
+
+7
+00:00:20.074 --> 00:00:25.088
+The program steward owns the organization,
+the mirror, the hooks and the webhooks.
+
+8
+00:00:25.088 --> 00:00:29.124
+The proxy and firewall team is
+consulted on every egress path.
+
+9
+00:00:29.124 --> 00:00:32.856
+And for the daily interface check,
+the infrastructure lead runs it,
+
+10
+00:00:32.856 --> 00:00:36.120
+but the security officer is
+accountable for its evidence.

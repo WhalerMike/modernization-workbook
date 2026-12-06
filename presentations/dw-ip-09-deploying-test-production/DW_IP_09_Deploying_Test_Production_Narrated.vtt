@@ -1,0 +1,677 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.619
+Welcome to Building
+Information Protection,
+
+2
+00:00:02.619 --> 00:00:06.000
+a developer workbook in the
+Federal Modernization Workbook.
+
+3
+00:00:06.000 --> 00:00:09.312
+This is Chapter 9: deploying
+to test and production.
+
+4
+00:00:09.312 --> 00:00:13.799
+The kit never writes to Purview, so
+deploying it is about trust in what it reads:
+
+5
+00:00:13.799 --> 00:00:16.955
+the right tenant, the right
+versions, the right account,
+
+6
+00:00:16.955 --> 00:00:20.250
+and evidence that test passed
+before production starts.
+
+7
+00:00:20.250 --> 00:00:22.077
+We'll read the settings template,
+
+8
+00:00:22.077 --> 00:00:25.800
+the preflight's six checks and the
+scheduled run, then walk two labs.
+
+9
+00:00:25.800 --> 00:00:28.425
+The chapter has been
+reviewed and approved.
+
+10
+00:00:28.425 --> 00:00:32.348
+The code is illustrative: the
+runbook's tests use stand-in modules
+
+11
+00:00:32.348 --> 00:00:36.440
+and a fixture tenant, and it hasn't
+been run against a live tenant.
+
+12
+00:00:40.240 --> 00:00:43.215
+Why is deploying a read-only
+kit worth a chapter?
+
+13
+00:00:43.215 --> 00:00:45.397
+Because the kit never writes to Purview,
+
+14
+00:00:45.397 --> 00:00:48.103
+so what you're deploying
+is trust in what it reads.
+
+15
+00:00:48.103 --> 00:00:51.567
+The right tenant, the right module
+versions, the right account,
+
+16
+00:00:51.567 --> 00:00:55.303
+and evidence that the test stage
+passed before production starts.
+
+17
+00:00:55.303 --> 00:00:59.939
+By the end of this chapter, the monthly
+run happens in test under a change record,
+
+18
+00:00:59.939 --> 00:01:02.650
+its evidence passes the
+test stage's go or no-go,
+
+19
+00:01:02.650 --> 00:01:05.590
+and production can start
+from that evidence.
+
+20
+00:01:09.390 --> 00:01:11.178
+Here's where the design starts.
+
+21
+00:01:11.178 --> 00:01:15.127
+The guide runs the baseline export
+monthly, under a read-only role.
+
+22
+00:01:15.127 --> 00:01:19.502
+The Information Protection book adds that
+an unattended schedule uses app-only
+
+23
+00:01:19.502 --> 00:01:22.767
+authentication with a certificate,
+as Microsoft documents,
+
+24
+00:01:22.767 --> 00:01:25.378
+registered as a workload
+identity with an owner.
+
+25
+00:01:25.378 --> 00:01:29.194
+Microsoft Learn's app-only page
+gives the two connection commands,
+
+26
+00:01:29.194 --> 00:01:32.663
+the primary on-microsoft dot
+com domain as the organization,
+
+27
+00:01:32.663 --> 00:01:35.439
+and the certificate
+thumbprint, on Windows only.
+
+28
+00:01:35.439 --> 00:01:38.688
+But Learn's page for the Rights
+Management connection doesn't
+
+29
+00:01:38.688 --> 00:01:42.190
+give certificate sign-in clearly,
+so that one read stays delegated.
+
+30
+00:01:42.190 --> 00:01:44.406
+A scheduled app-only run turns it off,
+
+31
+00:01:44.406 --> 00:01:49.070
+and the operator runs it by hand,
+under Privileged Identity Management.
+
+32
+00:01:52.870 --> 00:01:56.470
+These are the facts from Microsoft
+Learn that the code depends on.
+
+33
+00:01:56.470 --> 00:02:01.473
+App-only connections to Exchange Online
+and to Security and Compliance PowerShell
+
+34
+00:02:01.473 --> 00:02:05.876
+take a certificate thumbprint, an app
+I D and the organization, which is the
+
+35
+00:02:05.876 --> 00:02:10.495
+primary on-microsoft dot com domain, and
+the thumbprint works only in Windows.
+
+36
+00:02:10.495 --> 00:02:13.394
+The Exchange Online
+module from version three
+
+37
+00:02:13.394 --> 00:02:16.070
+point ten needs PowerShell
+seven point six.
+
+38
+00:02:16.070 --> 00:02:18.985
+The Rights Management
+module needs version three
+
+39
+00:02:18.985 --> 00:02:21.970
+point one for PowerShell
+seven point four and later.
+
+40
+00:02:21.970 --> 00:02:26.550
+And the connection information command
+needs module version three or later.
+
+41
+00:02:30.350 --> 00:02:34.062
+Each environment gets one settings
+file, copied from the template.
+
+42
+00:02:34.062 --> 00:02:37.166
+It holds the environment,
+the cloud, the tenant,
+
+43
+00:02:37.166 --> 00:02:40.651
+and either the operator's
+sign-in name or the app's I D.
+
+44
+00:02:40.651 --> 00:02:45.154
+Then the certificate thumbprint and
+the organization, which reads to run,
+
+45
+00:02:45.154 --> 00:02:48.550
+the output root, the last
+approved export, and the inputs.
+
+46
+00:02:48.550 --> 00:02:50.262
+No secret is stored in it.
+
+47
+00:02:50.262 --> 00:02:53.405
+The certificate stays in the
+Windows certificate store,
+
+48
+00:02:53.405 --> 00:02:55.920
+and the file names it only by thumbprint.
+
+49
+00:02:59.720 --> 00:03:01.858
+The preflight runs six checks.
+
+50
+00:03:01.858 --> 00:03:05.037
+First, the settings and
+inputs: every input exists,
+
+51
+00:03:05.037 --> 00:03:07.321
+and nothing is still a placeholder.
+
+52
+00:03:07.321 --> 00:03:11.325
+Second, the Exchange Online
+module: version three or later,
+
+53
+00:03:11.325 --> 00:03:16.082
+and not three point ten or later on
+PowerShell before seven point six.
+
+54
+00:03:16.082 --> 00:03:18.440
+Third, the Rights Management module,
+
+55
+00:03:18.440 --> 00:03:21.819
+version three point one or
+later, when that read is on.
+
+56
+00:03:21.819 --> 00:03:24.809
+Fourth, the app-only
+certificate is in the store,
+
+57
+00:03:24.809 --> 00:03:28.258
+and the organization is an
+on-microsoft dot com domain.
+
+58
+00:03:28.258 --> 00:03:30.707
+Fifth, the output root is writable.
+
+59
+00:03:30.707 --> 00:03:32.826
+And sixth, for production only:
+
+60
+00:03:32.826 --> 00:03:37.220
+the test stage's evidence passes
+the test stage's go or no-go.
+
+61
+00:03:41.020 --> 00:03:44.783
+The scheduled run does four things,
+all under one change record.
+
+62
+00:03:44.783 --> 00:03:47.794
+It runs the preflight and
+records it as evidence,
+
+63
+00:03:47.794 --> 00:03:50.320
+and if the preflight fails, the run stops.
+
+64
+00:03:50.320 --> 00:03:52.895
+It runs the live export, and records it.
+
+65
+00:03:52.895 --> 00:03:57.945
+It runs every check, and drift against the
+last approved export, recording each one.
+
+66
+00:03:57.945 --> 00:04:00.233
+And it records a summary run folder.
+
+67
+00:04:00.233 --> 00:04:03.057
+The stages' steps are in
+the kit's requirements file.
+
+68
+00:04:03.057 --> 00:04:07.324
+The test stage needs the
+preflight, the export, access,
+
+69
+00:04:07.324 --> 00:04:11.107
+labels, protection, D L P,
+auto-labeling and audit.
+
+70
+00:04:11.107 --> 00:04:14.000
+Production adds drift
+and the scheduled run.
+
+71
+00:04:17.800 --> 00:04:18.913
+Who's involved?
+
+72
+00:04:18.913 --> 00:04:20.888
+The developer deploys the kit.
+
+73
+00:04:20.888 --> 00:04:25.188
+The operator owns the schedule, and runs
+the Rights Management read by hand.
+
+74
+00:04:25.188 --> 00:04:28.670
+And the security officer
+keeps the preflight, export,
+
+75
+00:04:28.670 --> 00:04:33.499
+check and summary records, with the change
+record, and the go or no-go output.
+
+76
+00:04:33.499 --> 00:04:38.049
+One caution: the runbook's tests use
+stand-in module lists and a fixture tenant,
+
+77
+00:04:38.049 --> 00:04:40.537
+and it hasn't been run
+against a live tenant.
+
+78
+00:04:40.537 --> 00:04:42.354
+A scheduled task's own setup,
+
+79
+00:04:42.354 --> 00:04:45.750
+the account it runs as and
+its trigger, is the agency's.
+
+80
+00:04:45.750 --> 00:04:47.930
+This chapter doesn't create one.
+
+81
+00:04:51.730 --> 00:04:56.905
+Lab 1 needs PowerShell 7 point 1 or
+later with Pester 5, and no tenant.
+
+82
+00:04:56.905 --> 00:05:00.580
+After the usual run folder, step
+1 reads the settings template.
+
+83
+00:05:00.580 --> 00:05:02.467
+The cloud is G C C.
+
+84
+00:05:02.467 --> 00:05:05.881
+The reads turn Rights Management
+on and the inventory off.
+
+85
+00:05:05.881 --> 00:05:10.035
+The app section holds an app I D, a
+thumbprint and the organization, and the
+
+86
+00:05:10.035 --> 00:05:14.743
+operator's account holds the read roles
+through Privileged Identity Management.
+
+87
+00:05:14.743 --> 00:05:16.797
+Every other value is a placeholder,
+
+88
+00:05:16.797 --> 00:05:20.150
+and the preflight fails on
+any placeholder it needs.
+
+89
+00:05:23.950 --> 00:05:27.613
+Step 2 runs the runbook's
+tests: eight pass, none fail.
+
+90
+00:05:27.613 --> 00:05:32.705
+They run the preflight with module three
+point ten on PowerShell seven point six,
+
+91
+00:05:32.705 --> 00:05:35.775
+which passes, and on seven
+point four, which fails.
+
+92
+00:05:35.775 --> 00:05:39.525
+An A I P Service module
+too old for PowerShell 7.
+
+93
+00:05:39.525 --> 00:05:42.000
+A certificate with the wrong organization.
+
+94
+00:05:42.000 --> 00:05:45.462
+And production without a test
+go or no-go, which is held.
+
+95
+00:05:45.462 --> 00:05:48.340
+Then one scheduled run
+against the fixture tenant,
+
+96
+00:05:48.340 --> 00:05:52.588
+with twelve evidence records, and a run
+that stops after a failed preflight.
+
+97
+00:05:52.588 --> 00:05:54.200
+Nothing to clean up.
+
+98
+00:05:58.000 --> 00:06:02.602
+Lab 2 uses a test tenant, never production,
+with your filled copy of the template,
+
+99
+00:06:02.602 --> 00:06:06.850
+environment set to test, and the change
+record that approves the test run.
+
+100
+00:06:06.850 --> 00:06:10.304
+Run the preflight, and fix each
+failing row before going on;
+
+101
+00:06:10.304 --> 00:06:14.612
+the module row tells you which module
+or PowerShell version to install.
+
+102
+00:06:14.612 --> 00:06:19.187
+Run one scheduled run by hand, with the
+evidence folder and the change record.
+
+103
+00:06:19.187 --> 00:06:21.988
+Then ask for the test stage's go or no-go.
+
+104
+00:06:21.988 --> 00:06:26.234
+Each step row that fails names a
+check whose findings are still open:
+
+105
+00:06:26.234 --> 00:06:29.875
+close them in the tenant or the
+plan, run again, and ask again.
+
+106
+00:06:29.875 --> 00:06:31.575
+Nothing changed in the tenant.
+
+107
+00:06:31.575 --> 00:06:34.990
+Delete the run folder, but
+keep the evidence folder.
+
+108
+00:06:38.790 --> 00:06:43.256
+Production uses a second settings file,
+with the environment set to production,
+
+109
+00:06:43.256 --> 00:06:46.978
+and the baseline path naming the
+last approved production export.
+
+110
+00:06:46.978 --> 00:06:50.530
+The scheduled run is given the
+test stage's evidence folder,
+
+111
+00:06:50.530 --> 00:06:54.353
+so the sixth preflight check can
+read the test stage's go or no-go.
+
+112
+00:06:54.353 --> 00:06:56.708
+That's why you keep the
+test evidence folder:
+
+113
+00:06:56.708 --> 00:06:58.802
+it's what production's preflight reads.
+
+114
+00:06:58.802 --> 00:07:00.841
+Production doesn't start on hope.
+
+115
+00:07:00.841 --> 00:07:04.050
+It waits until the test
+stage's evidence passes.
+
+116
+00:07:07.850 --> 00:07:10.775
+Here's what the runbook
+supports, from NIST's catalog.
+
+117
+00:07:10.775 --> 00:07:12.966
+The preflight and the runs under a change
+
+118
+00:07:12.966 --> 00:07:15.537
+record support configuration
+change control.
+
+119
+00:07:15.537 --> 00:07:18.450
+The scheduled run supports
+continuous monitoring.
+
+120
+00:07:18.450 --> 00:07:21.275
+The chapter pairs one
+FedRAMP indicator with them.
+
+121
+00:07:21.275 --> 00:07:26.316
+The security officer keeps the preflight,
+export, check and summary records,
+
+122
+00:07:26.316 --> 00:07:29.437
+with the change record,
+and the go or no-go output.
+
+123
+00:07:29.437 --> 00:07:31.594
+The runbook supports these controls;
+
+124
+00:07:31.594 --> 00:07:35.170
+the agency's assessor decides
+whether each is satisfied.
+
+125
+00:07:38.970 --> 00:07:40.833
+What goes wrong in deployment?
+
+126
+00:07:40.833 --> 00:07:43.551
+Production started on
+hope: the sixth preflight
+
+127
+00:07:43.551 --> 00:07:46.595
+check holds it until the test
+stage's evidence passes.
+
+128
+00:07:46.595 --> 00:07:48.881
+A certificate secret in a settings file:
+
+129
+00:07:48.881 --> 00:07:53.108
+the file holds the thumbprint only,
+and the certificate stays in the store.
+
+130
+00:07:53.108 --> 00:07:57.050
+An app-only run expected to read
+Rights Management: turn that read off,
+
+131
+00:07:57.050 --> 00:08:00.508
+and run it delegated under
+Privileged Identity Management.
+
+132
+00:08:00.508 --> 00:08:05.188
+And a module upgrade that breaks the
+schedule: the module check catches version
+
+133
+00:08:05.188 --> 00:08:10.180
+three point ten on PowerShell before
+seven point six, before anything connects.
+
+134
+00:08:13.980 --> 00:08:15.555
+Here's what done looks like.
+
+135
+00:08:15.555 --> 00:08:19.080
+Settings for test and production,
+with no secrets in either.
+
+136
+00:08:19.080 --> 00:08:21.658
+The app registration for app-only sign-in,
+
+137
+00:08:21.658 --> 00:08:24.692
+with an owner, registered
+as a workload identity.
+
+138
+00:08:24.692 --> 00:08:28.817
+A passing test-stage go or no-go
+before production's first run.
+
+139
+00:08:28.817 --> 00:08:31.709
+And the monthly schedule under
+a standing change record,
+
+140
+00:08:31.709 --> 00:08:33.493
+with the evidence folder backed up.
+
+141
+00:08:33.493 --> 00:08:36.605
+That's the last chapter of
+Building Information Protection.
+
+142
+00:08:36.605 --> 00:08:37.880
+Thanks for watching.
