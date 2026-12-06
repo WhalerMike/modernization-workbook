@@ -2,7 +2,7 @@ name: Edition files
 
 # Builds an edition's Word editions and kit zips from its tagged commit and
 # attaches them to the edition's Release. Runs when scripts/cut_edition.py
-# publishes an `edition-*` Release, or by hand for an existing edition tag.
+# publishes an `edition-*` Release (not its `-audio` companion), or by hand for an existing edition tag.
 # Only adds files: an upload whose name is already on the Release fails, so a
 # rerun never replaces what an edition published. The decks, narration audio
 # and videos are built on a workstation (PowerPoint, neural voice) and
@@ -27,7 +27,8 @@ concurrency:
 
 jobs:
   attach:
-    if: startsWith(github.event.release.tag_name || inputs.tag, 'edition-')
+    # Not on an edition's companion audio Release (<edition>-audio), which holds only the narration zips.
+    if: startsWith(github.event.release.tag_name || inputs.tag, 'edition-') && !endsWith(github.event.release.tag_name || inputs.tag, '-audio')
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:

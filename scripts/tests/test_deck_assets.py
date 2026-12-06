@@ -15,6 +15,17 @@ import deck_assets as da  # noqa: E402
 PAGE = da.ROOT / "docs" / "presentations" / "index.md"
 
 
+class ReleaseOf(unittest.TestCase):
+    def test_audio_zips_live_on_the_companion_release(self):
+        m = {"edition": "edition-2026.12.1", "audio_edition": da.audio_release("edition-2026.12.1")}
+        self.assertEqual(da.release_of(m, {"asset": "B02_Identity_narration_audio.zip"}), "edition-2026.12.1-audio")
+        self.assertEqual(da.release_of(m, {"asset": "B02_Identity_Narrated.pptx"}), "edition-2026.12.1")
+
+    def test_older_editions_keep_audio_on_the_edition(self):
+        m = {"edition": "edition-2026.12"}
+        self.assertEqual(da.release_of(m, {"asset": "B02_Identity_narration_audio.zip"}), "edition-2026.12")
+
+
 class TargetPath(unittest.TestCase):
     def test_relative_links_resolve_into_presentations(self):
         self.assertEqual(da.target_path(PAGE, "../../presentations/b02-identity/B02_Identity.pptx"),

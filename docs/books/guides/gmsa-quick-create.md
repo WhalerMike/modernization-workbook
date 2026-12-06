@@ -199,10 +199,11 @@ Keep the KDS root key, the OUs and `DL-gMSA-Creators`: they're the forest's one-
 
 ## Version and revision history {#version-history}
 
-**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/gmsa-quick-create.md).
+**Version 1.1**, in [edition 2026.12.1](../../about/archive.md#edition-2026-12-1) (December 6, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/gmsa-quick-create.md).
 
 | Version | Edition | Date | Changes |
 |---|---|---|---|
+| 1.1 | [2026.12.1](../../about/archive.md#edition-2026-12-1) | 2026-12-06 | Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions ([#983](https://github.com/WhalerMike/modernization-workbook/pull/983)) |
 | 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | Guide: create a gMSA and its host group, the short version ([#949](https://github.com/WhalerMike/modernization-workbook/pull/949)); Approve all 293 waiting pages (Mike: "Approve all") ([#965](https://github.com/WhalerMike/modernization-workbook/pull/965)) |
 
 : Versions of this guide, newest first {.striped .hover}

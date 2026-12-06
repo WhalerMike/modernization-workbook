@@ -12,9 +12,10 @@ holding the edition's built files. This script:
   2. creates the Release (and with it the tag) on origin/main, not marked as
      the repository's latest release, so the kit releases keep that label;
   3. uploads the files named with --asset (globs are fine) and, with --decks,
-     every deck and narration-audio zip (scripts/deck_assets.py pack), then
-     checks the Release holds them byte for byte and points every deck link
-     at the new edition (deck_assets.py verify and links);
+     every deck (scripts/deck_assets.py pack); the narration-audio zips go to
+     a companion Release, `<edition>-audio`, because a Release holds at most
+     1,000 files. Then it checks the two Releases hold them byte for byte and
+     points every deck link at the new edition (deck_assets.py verify and links);
   4. writes the entry into data/editions.yml, the Release's file list into
      data/edition-assets/<id>.json, and regenerates the revision histories
      and the Archive page (scripts/generate_revisions.py).
@@ -40,8 +41,9 @@ developer workbook to Version 2.0.
     python scripts/cut_edition.py edition-2026.11 --summary "..." --baseline --decks --dry-run
 
 Needs git, the GitHub CLI (`gh`, signed in with rights to publish releases),
-Python 3.10+ and PyYAML. Never deletes or replaces a release asset: an upload
-whose name is already on the Release fails.
+Python 3.10+ and PyYAML. Never deletes or replaces a release asset. Uploads go in
+small batches, and a batch that fails is tried again (up to four passes), skipping
+the names already on the Release, so a dropped connection doesn't stop the cut.
 """
 
 from __future__ import annotations
@@ -65,7 +67,8 @@ import set_baseline_status as sbs  # noqa: E402
 
 ROOT = gr.ROOT
 REPO = gr.REPO
-UPLOAD_BATCH = 40       # files per `gh release upload` call
+UPLOAD_BATCH = 10       # files per `gh release upload` call
+UPLOAD_PASSES = 4       # tries for the files a pass couldn't upload
 MARKER = "# (scripts/cut_edition.py adds each new edition at the end of the list above.)"
 
 
@@ -132,6 +135,29 @@ def record(entry: str) -> None:
         raise SystemExit(f"cut_edition: can't find where to add the edition in {gr.RECORD.name}: "
                          f"keep the line {MARKER!r} after the last edition")
     gr.RECORD.write_bytes(text.encode("utf-8"))
+
+
+def upload(release: str, files: list[Path]) -> None:
+    """Upload files to a Release in small batches, retrying what fails and skipping what is already there."""
+    for _ in range(UPLOAD_PASSES):
+        held = {a["name"] for a in json.loads(run("gh", "release", "view", release, "--repo", REPO,
+                                                      "--json", "assets"))["assets"]}
+        todo = [f for f in files if f.name not in held]
+        if not todo:
+            return
+        for i in range(0, len(todo), UPLOAD_BATCH):
+            batch = todo[i : i + UPLOAD_BATCH]
+            try:
+                run("gh", "release", "upload", release, "--repo", REPO, *[str(f) for f in batch], capture=False)
+            except subprocess.CalledProcessError:
+                print(f"cut_edition: a batch for {release} failed; it is tried again")
+        print(f"cut_edition: {release}: a pass over {len(todo)} files done")
+    held = {a["name"] for a in json.loads(run("gh", "release", "view", release, "--repo", REPO,
+                                                  "--json", "assets"))["assets"]}
+    left = [f.name for f in files if f.name not in held]
+    if left:
+        raise SystemExit(f"cut_edition: {len(left)} files aren't on {release} after {UPLOAD_PASSES} passes: "
+                         + ", ".join(left[:5]))
 
 
 def refresh_assets(eid: str) -> list[dict]:
@@ -239,14 +265,17 @@ def main(argv: list[str] | None = None) -> int:
         raise SystemExit(f"cut_edition: {date} is before {previous}")
     drafted = draft_units(previous, commit, units)
     files = expand(args.asset)
+    audio: list[Path] = []
     staging = ROOT / "_edition-decks"
     if args.decks and args.dry_run:
         print(f"cut_edition: --decks would attach {len(da.local_decks())} decks and {len(da.local_audio())} audio zips")
     elif args.decks:
         if staging.exists():
             shutil.rmtree(staging)
-        files += da.pack(staging)
-        expand([str(f) for f in files])          # the same name and count guards over the lot
+        packed = da.pack(staging)
+        audio = [f for f in packed if f.name.endswith(da.AUDIO_ZIP)]
+        files += [f for f in packed if not f.name.endswith(da.AUDIO_ZIP)]
+        expand([str(f) for f in files])          # the same name and count guards over the edition's files
     entry = entry_text(eid, date, commit, args.summary, drafted, release_name)
 
     print(f"cut_edition: {eid} on origin/main {commit[:12]}, since {previous or 'the start'}: "
@@ -263,14 +292,19 @@ def main(argv: list[str] | None = None) -> int:
         "--title", release_title(eid, release_name), "--notes-file", fh.name,
         capture=False)
     Path(fh.name).unlink()
-    for i in range(0, len(files), UPLOAD_BATCH):
-        batch = files[i : i + UPLOAD_BATCH]
-        run("gh", "release", "upload", eid, "--repo", REPO, *[str(f) for f in batch], capture=False)
-        print(f"cut_edition: uploaded {i + len(batch)} of {len(files)}")
+    upload(eid, files)
+    if audio:
+        # The companion Release's tag doesn't start the "Edition files" workflow (edition.yml skips -audio).
+        run("gh", "release", "create", da.audio_release(eid), "--repo", REPO, "--target", commit, "--latest=false",
+            "--title", f"{release_title(eid, release_name)}: narration audio",
+            "--notes", f"The narration audio for {eid}'s decks, one zip per deck, kept apart from the edition's "
+                       "Release because a Release holds at most 1,000 files. `scripts/deck_assets.py fetch` puts it "
+                       "back beside each deck, so a rebuild reuses the recorded narration.", capture=False)
+        upload(da.audio_release(eid), audio)
     record(entry)
     refresh_assets(eid)
     if args.decks:
-        da.verify(eid)
+        da.verify(eid, da.audio_release(eid) if audio else None)
         da.links(check=False)
         shutil.rmtree(staging)
     code = gr.main([])

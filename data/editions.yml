@@ -2802,6 +2802,228 @@ editions:
           - "KSI baseline emptied: each held pairing names the control its indicator cites, or drops the KSI (#888)"
           - "Project plans and kits: the workbook's decisions read as recommendations (#901)"
           - "Approve all 293 waiting pages (Mike: \"Approve all\") (#965)"
+  - id: edition-2026.12.1
+    date: 2026-12-06
+    commit: 2e3114fbb6861c4d5a070888f9023426718edae1
+    summary: "Every deck with a video now has its PowerPoint on the edition: the 93 decks that had a video but no published deck are built from their sources, and 13 new decks are recorded, with narration, captions and video: the nine Building Information Protection chapter tours, the two Information Protection implementation guide decks, the Information Protection story deck and the Platform Host guide deck."
+    units:
+      b00-orientation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b01-transformation-arc:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b02-identity:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b03-hr-identity:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b04-access:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b05-devices:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b06-data-platform:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b07-pki:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b08-ddi:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b09-network:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b10-cloud-boundary:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b11-zero-trust:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b12-security-operations:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b13-governance:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b14-compliance:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b15-day2-operations:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b16-people:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b17-ai-identity:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b18-application-modernization:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      b19-developer-workbook:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+          - "Re-approve the six waiting pages: Book 19 Ch 03, NPI index and Module 10, training index, Labs, Source Register (#985)"
+      b20-information-protection:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/ansible-configuration-automation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/arc-track-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/attribute-driven-migration-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/attribute-driven-migration:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/azure-security-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/brief-authorizing-official:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/brief-chco:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/brief-cio:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/brief-ciso:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/charter-sign-off-sheet:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/cisco-sdwan-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/cyberark-certificate-lifecycle:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/daily-checks-dashboard-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/defender-xdr-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/dp-consolidation-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/dp-consolidation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/effective-meetings:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/github-enterprise-server-on-hyper-v:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/global-secure-access-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/gmsa-quick-create:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/hcm-entra-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/hr-driven-identity-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/infoblox-nios-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/information-protection-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/intune-track-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/msa-request-pack:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/non-person-identity-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/non-person-identity-zero-trust-sase:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/one-page-ask:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/platform-host-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/privileged-access-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/provider-notices-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/service-account-migration:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/snow-sailpoint-integration-kit:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/snow-sailpoint-vendor-setup:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/ttm-servicenow-sailpoint:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/ttm-task-catalog:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      guides/zero-trust-assessment-implementation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/application-modernization:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/azure-security:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/daily-checks:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/defender-xdr:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/global-secure-access:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/help-desk-automation:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/hr-driven-identity:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/information-protection:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/non-person-identity:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/privileged-access:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/provider-notices:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/sql-server-identity:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+      developer-workbooks/ticket-to-machine:
+        changes:
+          - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
 # (scripts/cut_edition.py adds each new edition at the end of the list above.)
 
 # Releases that aren't editions (kits, video sets), listed on the Archive page.

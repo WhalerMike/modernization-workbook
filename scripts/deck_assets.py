@@ -3,21 +3,25 @@
 
 Every deck (`presentations/<folder>/<Name>.pptx`, plain and narrated) and every
 folder of narration audio (`presentations/<folder>/narration_<Base>/*.mp3`) is
-built on a workstation and published as an asset of the current edition's
-GitHub Release: each deck as itself, each audio folder as one zip,
-`<Base>_narration_audio.zip` (a Release holds at most 1,000 assets). Git keeps
-the sources: build.js, narration.json, the sentence timings, the caption
-tracks and the scripts. data/deck-assets.json lists every such file, the asset
-that holds it, its size and sha256, and the edition it was published in.
+built on a workstation and published with the current edition: each deck as
+an asset of the edition's GitHub Release, and each audio folder as one zip,
+`<Base>_narration_audio.zip`, on the edition's companion Release
+`<edition>-audio`. A Release holds at most 1,000 assets, and the decks, the
+audio and the Word editions together are more than that. (Editions before
+2026.12.1 kept the audio on the edition's own Release.) Git keeps the sources:
+build.js, narration.json, the sentence timings, the caption tracks and the
+scripts. data/deck-assets.json lists every such file, the asset that holds it,
+its size and sha256, the edition it was published in (`edition`) and the
+Release that holds the audio (`audio_edition`).
 
     python scripts/deck_assets.py pack --out DIR          # copy the decks, zip the audio, list them
-    python scripts/deck_assets.py verify EDITION          # the Release holds every file, byte for byte
+    python scripts/deck_assets.py verify EDITION --audio EDITION-audio   # the Releases hold every file, byte for byte
     python scripts/deck_assets.py fetch presentations/b02-identity   # put a folder's decks and audio back
     python scripts/deck_assets.py fetch --all
     python scripts/deck_assets.py links                   # point every deck link at the current edition
     python scripts/deck_assets.py links --check           # exit 1 on a deck link that would 404
 
-`scripts/cut_edition.py --decks` runs pack, uploads, runs verify (which records
+`scripts/cut_edition.py --decks` runs pack, uploads (the audio to the companion Release), runs verify (which records
 the edition in data/deck-assets.json) and then links. Fetch the decks and
 audio before rebuilding a deck, so the narration isn't regenerated
 (presentations/_build/README.md), and before cutting the next edition, so it
@@ -51,6 +55,7 @@ DOWNLOAD = f"https://github.com/{REPO}/releases/download"
 BLOB = re.compile(rf"https://github\.com/{re.escape(REPO)}/(?:blob|raw)/[^/]+/(presentations/.+\.pptx)")
 RELEASE = re.compile(rf"{re.escape(DOWNLOAD)}/(edition-[^/)\s]+)/([^/)\s]+)")
 DECK_LINK = re.compile(r"\]\(([^)\s]+\.pptx)\)")
+AUDIO_ZIP = "_narration_audio.zip"
 # Fixed zip timestamps, so packing the same audio twice gives the same bytes.
 ZIP_TIME = (2026, 1, 1, 0, 0, 0)
 
@@ -71,6 +76,18 @@ def load() -> dict:
     if MANIFEST.exists():
         return json.loads(MANIFEST.read_text(encoding="utf-8"))
     return {"edition": None, "files": []}
+
+
+def audio_release(edition: str) -> str:
+    """The companion Release that holds an edition's narration-audio zips."""
+    return f"{edition}-audio"
+
+
+def release_of(manifest: dict, f: dict) -> str | None:
+    """The Release that holds one listed file: audio zips on the companion Release when there is one."""
+    if f["asset"].endswith(AUDIO_ZIP) and manifest.get("audio_edition"):
+        return manifest["audio_edition"]
+    return manifest.get("edition")
 
 
 def save(manifest: dict) -> None:
@@ -101,7 +118,7 @@ def local_audio() -> list[Path]:
 
 
 def zip_name(folder: Path) -> str:
-    return folder.name[len("narration_"):] + "_narration_audio.zip"
+    return folder.name[len("narration_"):] + AUDIO_ZIP
 
 
 def pack(out: Path) -> list[Path]:
@@ -136,24 +153,31 @@ def pack(out: Path) -> list[Path]:
     clash = {n: p for n, p in names.items() if len(p) > 1}
     if clash:
         raise SystemExit("deck_assets: two files would share one asset name: " + json.dumps(clash))
-    save({"edition": old.get("edition"), "files": files})
+    save({"edition": old.get("edition"), "audio_edition": old.get("audio_edition"), "files": files})
     print(f"deck_assets: {len(decks)} decks and {len(audio)} audio zips in {out}, listed in data/deck-assets.json")
     return written
 
 
 # ---------------------------------------------------------------- verify
 
-def verify(edition: str) -> None:
-    """Every listed file is on the Release with the same size and sha256; then record the edition."""
-    view = json.loads(subprocess.run(["gh", "release", "view", edition, "--repo", REPO, "--json", "assets"],
+def release_assets(release: str) -> dict[str, dict]:
+    view = json.loads(subprocess.run(["gh", "release", "view", release, "--repo", REPO, "--json", "assets"],
                                      check=True, capture_output=True, text=True, encoding="utf-8").stdout)
-    on_release = {a["name"]: a for a in view["assets"]}
+    return {a["name"]: a for a in view["assets"]}
+
+
+def verify(edition: str, audio: str | None = None) -> None:
+    """Every listed file is on its Release with the same size and sha256; then record the edition.
+    With `audio`, the narration-audio zips are checked on (and recorded as on) that companion Release."""
     manifest = load()
+    manifest["edition"], manifest["audio_edition"] = edition, audio
+    held = {r: release_assets(r) for r in (edition, audio) if r}
     bad = []
     for f in manifest["files"]:
-        a = on_release.get(f["asset"])
+        where = release_of(manifest, f)
+        a = held[where].get(f["asset"])
         if a is None:
-            bad.append(f"{f['asset']}: not on the Release")
+            bad.append(f"{f['asset']}: not on {where}")
         elif a["size"] != f["size"]:
             bad.append(f"{f['asset']}: {a['size']} bytes on the Release, {f['size']} packed")
         elif a.get("digest") and a["digest"] != f"sha256:{f['sha256']}":
@@ -161,10 +185,9 @@ def verify(edition: str) -> None:
         elif not a.get("digest"):
             bad.append(f"{f['asset']}: the Release reports no digest to compare")
     if bad:
-        raise SystemExit(f"deck_assets: {edition} doesn't hold the packed files:\n  " + "\n  ".join(bad))
-    manifest["edition"] = edition
+        raise SystemExit(f"deck_assets: {' and '.join(held)} don't hold the packed files:\n  " + "\n  ".join(bad))
     save(manifest)
-    print(f"deck_assets: all {len(manifest['files'])} files are on {edition} (size and sha256); recorded")
+    print(f"deck_assets: all {len(manifest['files'])} files are on {' and '.join(held)} (size and sha256); recorded")
 
 
 # ----------------------------------------------------------------- fetch
@@ -184,12 +207,13 @@ def fetch(folders: list[str], every: bool, force: bool) -> None:
             continue
         part = cache / f["asset"]
         if not (part.exists() and sha256(part) == f["sha256"]):
-            req = urllib.request.Request(f"{DOWNLOAD}/{edition}/{f['asset']}",
+            req = urllib.request.Request(f"{DOWNLOAD}/{release_of(manifest, f)}/{f['asset']}",
                                          headers={"User-Agent": "FederalModernizationWorkbook-DeckAssets/1.0"})
             with urllib.request.urlopen(req, timeout=120) as r, part.open("wb") as fh:
                 shutil.copyfileobj(r, fh)
             if sha256(part) != f["sha256"]:
-                raise SystemExit(f"deck_assets: {f['asset']} from {edition} doesn't match data/deck-assets.json")
+                raise SystemExit(f"deck_assets: {f['asset']} from {release_of(manifest, f)} doesn't match "
+                                 "data/deck-assets.json")
         if f["asset"].endswith(".zip"):
             with zipfile.ZipFile(part) as z:
                 for member in z.namelist():
@@ -276,6 +300,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--out", type=Path, required=True)
     v = sub.add_parser("verify")
     v.add_argument("edition")
+    v.add_argument("--audio", metavar="RELEASE", help="the companion Release that holds the audio zips")
     f = sub.add_parser("fetch")
     f.add_argument("folders", nargs="*")
     f.add_argument("--all", action="store_true")
@@ -286,7 +311,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "pack":
         pack(args.out)
     elif args.cmd == "verify":
-        verify(args.edition)
+        verify(args.edition, args.audio)
     elif args.cmd == "fetch":
         if not args.folders and not args.all:
             ap.error("name a folder, or --all")

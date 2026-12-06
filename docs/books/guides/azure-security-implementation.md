@@ -1115,10 +1115,11 @@ Each line has its pilot, enforcement, rollback, exception and validation step in
 
 ## Version and revision history {#version-history}
 
-**Version 1.0**, in [edition 2026.12](../../about/archive.md#edition-2026-12) (December 5, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/azure-security-implementation.md).
+**Version 1.1**, in [edition 2026.12.1](../../about/archive.md#edition-2026-12-1) (December 6, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/azure-security-implementation.md).
 
 | Version | Edition | Date | Changes |
 |---|---|---|---|
+| 1.1 | [2026.12.1](../../about/archive.md#edition-2026-12-1) | 2026-12-06 | Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions ([#983](https://github.com/WhalerMike/modernization-workbook/pull/983)) |
 | 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | ZTA closure: Azure Security Engineering guide (AZS-01 to AZS-10, CM-11) ([#565](https://github.com/WhalerMike/modernization-workbook/pull/565)); Training path: Azure Security Engineering ([#602](https://github.com/WhalerMike/modernization-workbook/pull/602)); New decks: videos, manifest and Watch links ([#605](https://github.com/WhalerMike/modernization-workbook/pull/605)); GCC Moderate only: remove GCC High and DoD (guides-training) ([#617](https://github.com/WhalerMike/modernization-workbook/pull/617)); Commercial Azure and PIV only: remove Azure Government and CAC (rest) ([#625](https://github.com/WhalerMike/modernization-workbook/pull/625)); Azure Security Engineering: kit and developer workbook ([#647](https://github.com/WhalerMike/modernization-workbook/pull/647)); Approve all waiting pages (Nov 18) and the accepted decisions ([#653](https://github.com/WhalerMike/modernization-workbook/pull/653)); Approved wording in the XDR, Azure Security, Book 20, pn-08 and ZTA decks ([#669](https://github.com/WhalerMike/modernization-workbook/pull/669)); and 15 more ([all changes](https://github.com/WhalerMike/modernization-workbook/compare/edition-2026.11.5...edition-2026.12)) |
 
 : Versions of this guide, newest first {.striped .hover}
