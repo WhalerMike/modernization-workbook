@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 12
 review-status: approved
-reviewed-sha256: e0c9fec33966cd20f697c1cc3c159d511d8288a6e85b5525b277d01c1a8f8262
-last-reviewed: 2026-12-02
+reviewed-sha256: e27c1723a1c924dd14fa98f5376a49c1cfe5e732d65bc7c1489c057baf6174cd
+last-reviewed: 2026-12-06
 ---
 # Module 12: Migrate a service account, from a user account to a gMSA, a dMSA or Microsoft Entra {.unnumbered}
 
@@ -16,7 +16,7 @@ last-reviewed: 2026-12-02
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-npi-module-12) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_12_Narrated) (about 15 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_12_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-12/Training_NPI_Module_12_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-12/Training_NPI_Module_12_Narrated.vtt).
 
-**Also:** the guide's narrated deck, about 27 minutes, with captions: [▶ Watch](../../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Guide_Service_Account_Migration_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-service-account-migration/Guide_Service_Account_Migration_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-service-account-migration/Guide_Service_Account_Migration_Narrated.vtt). The deck itself joins the next edition; until then it's built from its [folder](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/guide-service-account-migration).
+**Also:** the guide's narrated deck, about 27 minutes, with captions: [▶ Watch](../../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Guide_Service_Account_Migration_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-service-account-migration/Guide_Service_Account_Migration_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-service-account-migration/Guide_Service_Account_Migration_Narrated.vtt). The deck: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/Guide_Service_Account_Migration.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/Guide_Service_Account_Migration_Narrated.pptx).
 
 ## Introduction (3 minutes)
 

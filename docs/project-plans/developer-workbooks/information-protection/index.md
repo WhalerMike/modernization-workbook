@@ -19,7 +19,7 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 14916d6a629ec6d0ce93ebf772e31fee28b4cacb45e711b163944e4a40dea6a6
+reviewed-sha256: c3edbcfbc722f474b1e56b68a3240f9429567adf495d174a72228f228e2b784e
 last-reviewed: 2026-12-06
 ---
 # Building Information Protection {.unnumbered}
@@ -27,8 +27,8 @@ last-reviewed: 2026-12-06
 *A developer workbook for the information protection implementation guide*
 
 ::: {.callout-important appearance="default"}
-## Status: draft, awaiting review
-All nine chapters are written and wait for the owner's review. Chapter 09, the deployment runbook, hasn't been run against a live tenant. Every Microsoft fact was checked on Microsoft Learn, on November 11, 2026 for Book 20 and on November 24, 2026 for the pages this workbook adds, and the verification log is in the repository. The code is illustrative: its tests pass against fictional fixtures and stand-in runners, and it has not been run against a production tenant. Every chapter has a narrated tour, and the story deck *One Tax Label, Every Check* follows one label through all nine; both are listed under *Narrated chapter tours* below.
+## Status: approved
+All nine chapters are written and approved. An approved page that changes goes back on the weekly source watch issue's list for review. Chapter 09, the deployment runbook, hasn't been run against a live tenant. Every Microsoft fact was checked on Microsoft Learn, on November 11, 2026 for Book 20 and on November 24, 2026 for the pages this workbook adds, and the verification log is in the repository. The code is illustrative: its tests pass against fictional fixtures and stand-in runners, and it has not been run against a production tenant. Every chapter has a narrated tour, and the story deck *One Tax Label, Every Check* follows one label through all nine; both are listed under *Narrated chapter tours* below.
 :::
 
 The [information protection implementation guide](../../../books/guides/information-protection-implementation.md) builds [Book 20](../../../books/b20-information-protection/index.md) in twelve gates, from the data classes and the inventory through labels, Rights Management, message encryption, DLP, auto-labeling, audit and AI data security to operations. Each gate says what done looks like and gives a read-only Validate command from Learn. It doesn't build the software that runs those reads every month, compares them with the agency's plan, notices what changed and keeps the evidence.

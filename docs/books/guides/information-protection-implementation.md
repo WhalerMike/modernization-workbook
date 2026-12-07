@@ -12,7 +12,7 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 20"
 review-status: approved
-reviewed-sha256: 9b84694bf29c897f936e096d37513a4e462edebc32ad65993b6c8e68a3d71ecc
+reviewed-sha256: 539104f7bc2ac3f4b82d6631b502c527f2a90e0303290114973a10ec8be2d6b3
 last-reviewed: 2026-12-06
 ---
 # Information Protection with Microsoft Purview: An Implementation Guide
@@ -67,7 +67,7 @@ An implementation guide is finished when it has its deck series, developer workb
 | Piece | State |
 |---|---|
 | This guide | Approved, December 2, 2026 |
-| Narrated deck and video | Sources built, December 3, 2026, as a two-part series (Gates 1 to 6; Gates 7 to 12); not recorded yet |
+| Narrated deck and video | Recorded December 5, 2026, as a two-part series (Gates 1 to 6; Gates 7 to 12), about 9 minutes each with captions; see *Watch, present or train* at the top |
 | Developer workbook with Lab 1 on fixtures and Lab 2 in a test tenant | Approved, November 25, 2026: [*Building Information Protection*](../../project-plans/developer-workbooks/information-protection/index.md), nine chapters on the kit in `examples/information-protection` (read-only checks of the Purview configuration baseline against the agency's plan), each with Lab 1 on fixtures and Lab 2 in a test tenant, and a runbook for test and production |
 | Training path | Approved, December 2, 2026: [Information Protection with Microsoft Purview](../../training/information-protection/index.md), five modules |
 
