@@ -1,5 +1,6 @@
 {
- "edition": "edition-2026.12.1",
+ "edition": "edition-2026.12.2",
+ "audio_edition": "edition-2026.12.2-audio",
  "files": [
   {
    "path": "presentations/attribute-driven-migration-deeper-dive-part-1/Attribute_Driven_Migration_Deeper_Dive_Part_1.pptx",
@@ -80,21 +81,21 @@
   {
    "path": "presentations/attribute-driven-migration-technical-part-2/Attribute_Driven_Migration_Technical_Part_2.pptx",
    "asset": "Attribute_Driven_Migration_Technical_Part_2.pptx",
-   "size": 1128991,
-   "sha256": "2878b682f9978b03ec63962e7995d22046fba4bd9bd9bcd19ba921f3581dd165"
+   "size": 1162420,
+   "sha256": "7845c3ee5f85cb9f14d44c18b9ca112b5e20d882ad69ab3059be87916474f2f1"
   },
   {
    "path": "presentations/attribute-driven-migration-technical-part-2/Attribute_Driven_Migration_Technical_Part_2_Narrated.pptx",
    "asset": "Attribute_Driven_Migration_Technical_Part_2_Narrated.pptx",
-   "size": 7156878,
-   "sha256": "3f0574c703644e93dddc0dba7d55aceac0471faf58f452c68d7cbea7a1b455a4"
+   "size": 7415146,
+   "sha256": "a9d6969adeb3d182e92200e9d8d05bae4b5be05f80873b67b5ce401702a25b8b"
   },
   {
    "path": "presentations/attribute-driven-migration-technical-part-2/narration_Attribute_Driven_Migration_Technical_Part_2",
    "asset": "Attribute_Driven_Migration_Technical_Part_2_narration_audio.zip",
-   "size": 5983806,
-   "sha256": "e966485fb6cf8513f40185f79fe85142df3672a553c55c131acd2bec8d61d78d",
-   "members": 28
+   "size": 6214124,
+   "sha256": "8dacae1e86eb722df86071a41c885b5ea5e67594cec10b8c232552a06a6123d5",
+   "members": 29
   },
   {
    "path": "presentations/azs-story-one-portal/AZS_Story_One_Portal.pptx",
@@ -1334,14 +1335,14 @@
   {
    "path": "presentations/dw-adm-04-dynamic-rules/DW_ADM_04_Dynamic_Rules.pptx",
    "asset": "DW_ADM_04_Dynamic_Rules.pptx",
-   "size": 261535,
-   "sha256": "610f2e3a74f57327e4a40fcae2724e548bbaf63837fb089653edb250961bbe50"
+   "size": 253777,
+   "sha256": "7d7544af5e1325ce772da9e65dc467133519cbb9f930e7a69393e4ee76ab45ec"
   },
   {
    "path": "presentations/dw-adm-04-dynamic-rules/DW_ADM_04_Dynamic_Rules_Narrated.pptx",
    "asset": "DW_ADM_04_Dynamic_Rules_Narrated.pptx",
-   "size": 3773207,
-   "sha256": "5bd2a8174abdf131f3a9e49ed0a363ef8512aac77dfc125227be9b3223e0c8ad"
+   "size": 3573583,
+   "sha256": "536c0e008956256720a986ed3ea71db051a090526e550efae688feeadd71e7c4"
   },
   {
    "path": "presentations/dw-adm-04-dynamic-rules/narration_DW_ADM_04_Dynamic_Rules",
@@ -1942,14 +1943,14 @@
   {
    "path": "presentations/dw-hr-05-cba-checks/DW_HR_05_CBA_Checks.pptx",
    "asset": "DW_HR_05_CBA_Checks.pptx",
-   "size": 246648,
-   "sha256": "9ee846142f5b301a9efb160eb78e2c855ded27a11b69eaa89ca683715c7ab07a"
+   "size": 237181,
+   "sha256": "a74ea93a019f9de50fc546d1e56de1a37822de10672e23df3e563c051fcb55db"
   },
   {
    "path": "presentations/dw-hr-05-cba-checks/DW_HR_05_CBA_Checks_Narrated.pptx",
    "asset": "DW_HR_05_CBA_Checks_Narrated.pptx",
-   "size": 3917280,
-   "sha256": "87d14321f17601d5e2709721fd875ba72b5a8fc0b5b2502cc1a81d873de839bc"
+   "size": 3709196,
+   "sha256": "8c42726e7fe8f7039fd249852b824bbea1c2c37d8a813db0566c4c4961574a84"
   },
   {
    "path": "presentations/dw-hr-05-cba-checks/narration_DW_HR_05_CBA_Checks",
@@ -3443,21 +3444,21 @@
   {
    "path": "presentations/non-person-identity-implementation-part-2/Non_Person_Identity_Implementation_Part_2.pptx",
    "asset": "Non_Person_Identity_Implementation_Part_2.pptx",
-   "size": 226488,
-   "sha256": "5a1d19c106ed486a299f7ad1f532422798583810f7d54988cad5279a8a6f844c"
+   "size": 232692,
+   "sha256": "9c5750a1b4a57a349dc7293439854682f47d93bf5283838aa46d657c1abfc662"
   },
   {
    "path": "presentations/non-person-identity-implementation-part-2/Non_Person_Identity_Implementation_Part_2_Narrated.pptx",
    "asset": "Non_Person_Identity_Implementation_Part_2_Narrated.pptx",
-   "size": 5597115,
-   "sha256": "0c5b0c8801634185273d3af419423f63fd787fb014f849ce85e94690a59bc8cb"
+   "size": 5934207,
+   "sha256": "c90422b4c7010fc52538988bd6bd13e416a540d03e1c773c4f62188f03521ef4"
   },
   {
    "path": "presentations/non-person-identity-implementation-part-2/narration_Non_Person_Identity_Implementation_Part_2",
    "asset": "Non_Person_Identity_Implementation_Part_2_narration_audio.zip",
-   "size": 5341190,
-   "sha256": "66e0c16e17c3f52af38865f49acdb390c410a9844fa5eb41d051c05018ceeffe",
-   "members": 16
+   "size": 5667552,
+   "sha256": "3c7e8dac325280f3d5f2f1e6da3f1ffc3b13913b0368592296e00efe98d2f854",
+   "members": 17
   },
   {
    "path": "presentations/pn-story-one-retirement-notice/PN_Story_One_Retirement_Notice.pptx",
@@ -3880,14 +3881,14 @@
   {
    "path": "presentations/training-adm-module-3/Training_ADM_Module_3.pptx",
    "asset": "Training_ADM_Module_3.pptx",
-   "size": 206704,
-   "sha256": "f1bae64224fe10eff6bda0e4c4192622d06e7a6bc79ed427259268fa0d57317e"
+   "size": 199659,
+   "sha256": "fdb1881032640470e32acffe1b0af1727e111132d5bd3cb38bf5af1bd910d863"
   },
   {
    "path": "presentations/training-adm-module-3/Training_ADM_Module_3_Narrated.pptx",
    "asset": "Training_ADM_Module_3_Narrated.pptx",
-   "size": 4823799,
-   "sha256": "f7d9772c8cb40fa492dfd0fb53cdaabac14ad5f51affdd5e649fda5462a1294c"
+   "size": 4492593,
+   "sha256": "bc153b7f5a79094e9938656ee7a9ea4b316c2073e3630e70727d0715dbd7415c"
   },
   {
    "path": "presentations/training-adm-module-3/narration_Training_ADM_Module_3",
@@ -4526,14 +4527,14 @@
   {
    "path": "presentations/training-hr-module-5/Training_HR_Module_5.pptx",
    "asset": "Training_HR_Module_5.pptx",
-   "size": 209354,
-   "sha256": "d6ff9ff52d42ca5054459a82c6c74ef75a42d83b17568c25f1363183c423d506"
+   "size": 204586,
+   "sha256": "7f1fd4274113038b2ce88b98e19c9b8c9eb4ef0ad346535b5b3de12c028c9cec"
   },
   {
    "path": "presentations/training-hr-module-5/Training_HR_Module_5_Narrated.pptx",
    "asset": "Training_HR_Module_5_Narrated.pptx",
-   "size": 4575955,
-   "sha256": "5e9ab66d0ae552643dfc260f7deb405d97450b873028d512b7b2dcc9f82e2b06"
+   "size": 4292090,
+   "sha256": "625951d03c2330841c66f3162beac5676506540202fe9006f0b1f083d900ee36"
   },
   {
    "path": "presentations/training-hr-module-5/narration_Training_HR_Module_5",
@@ -4621,14 +4622,14 @@
   {
    "path": "presentations/training-ms-automation-module-3/Training_MS_Automation_Module_3.pptx",
    "asset": "Training_MS_Automation_Module_3.pptx",
-   "size": 227753,
-   "sha256": "a17d50a6fd1fa16f464a2265c87848ae4c647e09abba1a85dc2535e21554b80e"
+   "size": 220249,
+   "sha256": "c097d291a9f62718558041750466160d942f5eb5bdd89111fb10761059d04859"
   },
   {
    "path": "presentations/training-ms-automation-module-3/Training_MS_Automation_Module_3_Narrated.pptx",
    "asset": "Training_MS_Automation_Module_3_Narrated.pptx",
-   "size": 4975412,
-   "sha256": "89858a16696efc9640d990184180f5c737b7c5300c043b4a62ac5f82e446aa73"
+   "size": 4701137,
+   "sha256": "ea12faa9ba41e9be8827a78ce3d4fab0a7a5da5ad3a571dc29b19bfba9ebb171"
   },
   {
    "path": "presentations/training-ms-automation-module-3/narration_Training_MS_Automation_Module_3",
@@ -5001,21 +5002,21 @@
   {
    "path": "presentations/training-pa-module-4/Training_PA_Module_4.pptx",
    "asset": "Training_PA_Module_4.pptx",
-   "size": 209830,
-   "sha256": "404e7facaba01ef0322026671ab10e71727f0dd6ddd60294dcb205446522bcf1"
+   "size": 213633,
+   "sha256": "a3f46d62daa146f64e2b0bb6e01727051e0a3a988ff18f35fac566e26902af2d"
   },
   {
    "path": "presentations/training-pa-module-4/Training_PA_Module_4_Narrated.pptx",
    "asset": "Training_PA_Module_4_Narrated.pptx",
-   "size": 4838282,
-   "sha256": "05f64f2f9ebf9ab72fb77bbfa8334c734d41d28efc47ea66a924ccac08792913"
+   "size": 5080938,
+   "sha256": "80c2d74387087f3548a26a12e193211637a7122d76559ee42b7fb7508818881c"
   },
   {
    "path": "presentations/training-pa-module-4/narration_Training_PA_Module_4",
    "asset": "Training_PA_Module_4_narration_audio.zip",
-   "size": 4598758,
-   "sha256": "f7cc682e4ea2f92c4c447d39b721945cddf6c68e0560e0671031755dbb5d41e8",
-   "members": 15
+   "size": 4833062,
+   "sha256": "0c8195b9149c9ebf6e12b29fc48aeb038b49d4d260273a7f4e0521c2a5266511",
+   "members": 16
   },
   {
    "path": "presentations/training-pa-module-5/Training_PA_Module_5.pptx",
@@ -5644,6 +5645,5 @@
    "sha256": "d2e3c99def237d1370411a6badbd237861c4972cff595e674f0ae030858bca58",
    "members": 29
   }
- ],
- "audio_edition": "edition-2026.12.1-audio"
+ ]
 }

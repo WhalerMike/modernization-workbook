@@ -382,10 +382,11 @@ A saved search sends the owners and the identity governance office a regular lis
 
 ## Version and revision history {#version-history}
 
-**Version 1.1**, in [edition 2026.12.1](../../about/archive.md#edition-2026-12-1) (December 6, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/snow-sailpoint-vendor-setup.md).
+**Version 1.2**, in [edition 2026.12.2](../../about/archive.md#edition-2026-12-2) (December 6, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/snow-sailpoint-vendor-setup.md).
 
 | Version | Edition | Date | Changes |
 |---|---|---|---|
+| 1.2 | [2026.12.2](../../about/archive.md#edition-2026-12-2) | 2026-12-06 | Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release ([#986](https://github.com/WhalerMike/modernization-workbook/pull/986)) |
 | 1.1 | [2026.12.1](../../about/archive.md#edition-2026-12-1) | 2026-12-06 | Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions ([#983](https://github.com/WhalerMike/modernization-workbook/pull/983)) |
 | 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | ServiceNow and SailPoint, click by click: the vendor setup guide ([#884](https://github.com/WhalerMike/modernization-workbook/pull/884)); Approve: 131 waiting pages, WD-184, WD-185 (option 2) and WD-186 ([#887](https://github.com/WhalerMike/modernization-workbook/pull/887)); Guides and training: the workbook's decisions read as recommendations ([#902](https://github.com/WhalerMike/modernization-workbook/pull/902)); gMSA docs, part 3: every create command follows the standard, with a test ([#922](https://github.com/WhalerMike/modernization-workbook/pull/922)); Cleanup PR 2: one home per shared fact, and a facts check ([#932](https://github.com/WhalerMike/modernization-workbook/pull/932)); Clarity review 5: terms with more than one meaning (glossary, the program, example domains, register flags, recommendation wording) ([#938](https://github.com/WhalerMike/modernization-workbook/pull/938)); Approve all 293 waiting pages (Mike: "Approve all") ([#965](https://github.com/WhalerMike/modernization-workbook/pull/965)) |
 

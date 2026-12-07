@@ -29,7 +29,7 @@ The code behind the access half of the guide's [G1 Classes, decisions and invent
 ## Narrated tour
 {{< fmw-video DW_IP_01_Access_Read_Path_Narrated >}}
 
-[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/DW_IP_01_Access_Read_Path.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/DW_IP_01_Access_Read_Path_Narrated.pptx) (about 10 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-01-access-read-path/DW_IP_01_Access_Read_Path_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-01-access-read-path/DW_IP_01_Access_Read_Path_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
+[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_01_Access_Read_Path.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_01_Access_Read_Path_Narrated.pptx) (about 10 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-01-access-read-path/DW_IP_01_Access_Read_Path_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-01-access-read-path/DW_IP_01_Access_Read_Path_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
 :::
 
 <!-- tour:end -->
