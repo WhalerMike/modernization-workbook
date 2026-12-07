@@ -22,8 +22,8 @@ last-reviewed: 2026-12-02
 
 | Edition | File |
 |---|---|
-| Deck | [Research_CyberArk_CLM.pptx](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/Research_CyberArk_CLM.pptx) |
-| Narrated, self-running (about 20 minutes, captions) | [Research_CyberArk_CLM_Narrated.pptx](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/Research_CyberArk_CLM_Narrated.pptx) |
+| Deck | [Research_CyberArk_CLM.pptx](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/Research_CyberArk_CLM.pptx) |
+| Narrated, self-running (about 20 minutes, captions) | [Research_CyberArk_CLM_Narrated.pptx](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/Research_CyberArk_CLM_Narrated.pptx) |
 | Narration script and caption track | [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/research-cyberark-clm/Research_CyberArk_CLM_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/research-cyberark-clm/Research_CyberArk_CLM_Narrated.vtt) |
 
 ## What it covers
@@ -69,10 +69,11 @@ Related: [Book 07 — PKI & Certificates](../b07-pki/index.md), the [Book 07 tec
 
 ## Version and revision history {#version-history}
 
-**Version 2.2**, in [edition 2026.12.1](../../about/archive.md#edition-2026-12-1) (December 6, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/cyberark-certificate-lifecycle.md).
+**Version 2.3**, in [edition 2026.12.2](../../about/archive.md#edition-2026-12-2) (December 6, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/cyberark-certificate-lifecycle.md).
 
 | Version | Edition | Date | Changes |
 |---|---|---|---|
+| 2.3 | [2026.12.2](../../about/archive.md#edition-2026-12-2) | 2026-12-06 | Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release ([#986](https://github.com/WhalerMike/modernization-workbook/pull/986)) |
 | 2.2 | [2026.12.1](../../about/archive.md#edition-2026-12-1) | 2026-12-06 | Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions ([#983](https://github.com/WhalerMike/modernization-workbook/pull/983)) |
 | 2.1 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | Record Release 2.0 (edition 2026.11.5, the baseline) ([#494](https://github.com/WhalerMike/modernization-workbook/pull/494)); Commercial Azure and PIV only: remove Azure Government and CAC (rest) ([#625](https://github.com/WhalerMike/modernization-workbook/pull/625)); Approve all waiting pages (Nov 18) and the accepted decisions ([#653](https://github.com/WhalerMike/modernization-workbook/pull/653)); Guides and training: the workbook's decisions read as recommendations ([#902](https://github.com/WhalerMike/modernization-workbook/pull/902)); Approve all 293 waiting pages (Mike: "Approve all") ([#965](https://github.com/WhalerMike/modernization-workbook/pull/965)) |
 | 2.0 | [2026.11.5](../../about/archive.md#edition-2026-11-5) | 2026-11-08 | Release 2.0, the baseline: checked against every other book; Draft becomes Baseline; Edition 2026.11.4: record the edition and point deck links at it ([#362](https://github.com/WhalerMike/modernization-workbook/pull/362)); Review gate ignores the edition tag in deck links; four decks build again ([#363](https://github.com/WhalerMike/modernization-workbook/pull/363)) |

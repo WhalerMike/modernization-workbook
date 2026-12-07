@@ -3024,6 +3024,230 @@ editions:
       developer-workbooks/ticket-to-machine:
         changes:
           - "Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions (#983)"
+  - id: edition-2026.12.2
+    date: 2026-12-06
+    commit: 1033d64c4fd95f206b745ee0056ff78cf8df0b16
+    summary: "A correction to 2026.12.1: eight decks whose narration had changed since they were recorded are re-recorded, so each narrated deck and video matches its script slide for slide (the Attribute-Driven Migration technical deck Part 2, Building the Attribute-Driven Migration Chapter 04, Building HR-Driven Identity Chapter 05, the Non-Person Identity implementation guide Part 2, and the Attribute-Driven Migration Module 3, HR-Driven Identity Module 5, Microsoft Automation Module 3 and Privileged Access Module 4 training decks)."
+    units:
+      b00-orientation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b01-transformation-arc:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b02-identity:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b03-hr-identity:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b04-access:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b05-devices:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b06-data-platform:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b07-pki:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b08-ddi:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b09-network:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b10-cloud-boundary:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b11-zero-trust:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b12-security-operations:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b13-governance:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b14-compliance:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b15-day2-operations:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b16-people:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b17-ai-identity:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b18-application-modernization:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b19-developer-workbook:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      b20-information-protection:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/ansible-configuration-automation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/arc-track-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/attribute-driven-migration-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/attribute-driven-migration:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/azure-security-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/brief-authorizing-official:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/brief-chco:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/brief-cio:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/brief-ciso:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/charter-sign-off-sheet:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/cisco-sdwan-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/cyberark-certificate-lifecycle:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/daily-checks-dashboard-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/defender-xdr-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/dp-consolidation-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/dp-consolidation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/effective-meetings:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/github-enterprise-server-on-hyper-v:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/global-secure-access-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/gmsa-quick-create:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/hcm-entra-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/hr-driven-identity-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/infoblox-nios-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/information-protection-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+          - "Re-record 8 decks, chapter times from the edition decks, IP video links (#987)"
+      guides/intune-track-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/msa-request-pack:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/non-person-identity-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/non-person-identity-zero-trust-sase:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/one-page-ask:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/platform-host-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+          - "Re-record 8 decks, chapter times from the edition decks, IP video links (#987)"
+      guides/privileged-access-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/provider-notices-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/service-account-migration:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/snow-sailpoint-integration-kit:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/snow-sailpoint-vendor-setup:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/ttm-servicenow-sailpoint:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/ttm-task-catalog:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      guides/zero-trust-assessment-implementation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/application-modernization:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/azure-security:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/daily-checks:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/defender-xdr:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/global-secure-access:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/help-desk-automation:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/hr-driven-identity:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/information-protection:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+          - "Re-record 8 decks, chapter times from the edition decks, IP video links (#987)"
+      developer-workbooks/non-person-identity:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/privileged-access:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/provider-notices:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/sql-server-identity:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+      developer-workbooks/ticket-to-machine:
+        changes:
+          - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
 # (scripts/cut_edition.py adds each new edition at the end of the list above.)
 
 # Releases that aren't editions (kits, video sets), listed on the Archive page.
