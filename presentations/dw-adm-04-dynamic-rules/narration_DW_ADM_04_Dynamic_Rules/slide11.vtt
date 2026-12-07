@@ -35,6 +35,6 @@ then pauses only what was on, and
 later resumes only what it paused.
 
 8
-00:00:27.000 --> 00:00:31.580
+00:00:27.000 --> 00:00:31.525
 Fifty-seven tests cover all of
 it, with no tenant and no network.

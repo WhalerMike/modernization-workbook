@@ -117,624 +117,624 @@ name with no default.
 Learn doesn't say which megabyte it means,
 
 25
-00:01:39.071 --> 00:01:43.310
+00:01:39.071 --> 00:01:43.744
 so the configuration reads the
 decimal one, the stricter reading.
 
 26
-00:01:47.060 --> 00:01:51.172
+00:01:48.600 --> 00:01:52.712
 Learn's CRL page is Microsoft's
 procedure and its limits.
 
 27
-00:01:51.172 --> 00:01:55.935
+00:01:52.712 --> 00:01:57.475
 Without a configured CRL, Entra
 doesn't check revocation for that CA.
 
 28
-00:01:55.935 --> 00:02:01.448
+00:01:57.475 --> 00:02:02.988
 There's one endpoint per CA, and
 HTTP is recommended over HTTPS.
 
 29
-00:02:01.448 --> 00:02:06.503
+00:02:02.988 --> 00:02:08.043
 A configured CRL that can't be downloaded
 fails sign-in for that CA's certificates,
 
 30
-00:02:06.503 --> 00:02:11.406
+00:02:08.043 --> 00:02:12.946
 so Learn asks for highly available
 endpoints and for CRL validation enforced,
 
 31
-00:02:11.406 --> 00:02:14.273
+00:02:12.946 --> 00:02:15.813
 with exemptions only
 while troubleshooting.
 
 32
-00:02:14.273 --> 00:02:19.356
+00:02:15.813 --> 00:02:20.896
 Graph holds the configuration in three
 places: the PKI trust store, the X.509
 
 33
-00:02:19.356 --> 00:02:22.390
+00:02:20.896 --> 00:02:23.930
 certificate method, and the authentication
 
 34
-00:02:22.390 --> 00:02:25.610
+00:02:23.930 --> 00:02:27.150
 strengths with the policies that use them.
 
 35
-00:02:29.360 --> 00:02:30.723
+00:02:30.900 --> 00:02:32.263
 What does Learn leave to you?
 
 36
-00:02:30.723 --> 00:02:34.882
+00:02:32.263 --> 00:02:36.422
 The limits are prose, and nobody
 measures a CRL until sign-in fails,
 
 37
-00:02:34.882 --> 00:02:39.811
+00:02:36.422 --> 00:02:41.351
 so the kit measures bytes and seconds
 and compares them with the cloud's limit.
 
 38
-00:02:39.811 --> 00:02:43.372
+00:02:41.351 --> 00:02:44.912
 An unreachable endpoint
 becomes a finding, not a skip.
 
 39
-00:02:43.372 --> 00:02:47.435
+00:02:44.912 --> 00:02:48.974
 A renewed CA with a new thumbprint
 would be silently missing,
 
 40
-00:02:47.435 --> 00:02:50.197
+00:02:48.974 --> 00:02:51.737
 so each issuing CA is named by thumbprint.
 
 41
-00:02:50.197 --> 00:02:52.835
+00:02:51.737 --> 00:02:54.375
 PIV could sign in as single-factor.
 
 42
-00:02:52.835 --> 00:02:54.897
+00:02:54.375 --> 00:02:56.437
 An exemption could stay forever.
 
 43
-00:02:54.897 --> 00:02:59.910
+00:02:56.437 --> 00:03:01.450
 And a phishing-resistant strength could
 exist that no enforced policy requires.
 
 44
-00:02:59.910 --> 00:03:02.150
+00:03:01.450 --> 00:03:03.690
 Each row is pinned by a test.
 
 45
-00:03:05.900 --> 00:03:08.500
+00:03:07.440 --> 00:03:10.040
 The code is one script with two commands.
 
 46
-00:03:08.500 --> 00:03:12.720
+00:03:10.040 --> 00:03:14.260
 Measure takes a list of CRL
 URLs, downloads each once,
 
 47
-00:03:12.720 --> 00:03:16.450
+00:03:14.260 --> 00:03:17.990
 and writes the bytes, the
 seconds and any error.
 
 48
-00:03:16.450 --> 00:03:19.358
+00:03:17.990 --> 00:03:20.898
 A failed download is recorded, not raised,
 
 49
-00:03:19.358 --> 00:03:22.950
+00:03:20.898 --> 00:03:24.490
 because the unreachable
 CRL is itself the finding.
 
 50
-00:03:22.950 --> 00:03:26.271
+00:03:24.490 --> 00:03:27.811
 Run it from the internet-facing
 path Entra uses,
 
 51
-00:03:26.271 --> 00:03:28.825
+00:03:27.811 --> 00:03:30.365
 not from inside the PKI's own network.
 
 52
-00:03:28.825 --> 00:03:33.659
+00:03:30.365 --> 00:03:35.199
 Check reads the configuration export,
 the measurements and the expected file,
 
 53
-00:03:33.659 --> 00:03:36.187
+00:03:35.199 --> 00:03:37.727
 and applies thirteen rules for one cloud.
 
 54
-00:03:36.187 --> 00:03:41.810
+00:03:37.727 --> 00:03:43.350
 Five tests cover the chapter, and with the
 other chapters' tests, fifty-seven pass.
 
 55
-00:03:45.560 --> 00:03:49.085
+00:03:47.100 --> 00:03:50.625
 Here are the thirteen rules,
 each labeled with its source.
 
 56
-00:03:49.085 --> 00:03:54.562
+00:03:50.625 --> 00:03:56.102
 Most come straight from Learn: a CA with
 no CRL, an endpoint that isn't HTTP,
 
 57
-00:03:54.562 --> 00:03:58.461
+00:03:56.102 --> 00:04:00.001
 a CRL over the size limit
 or slower than ten seconds,
 
 58
-00:03:58.461 --> 00:04:04.310
+00:04:00.001 --> 00:04:05.850
 the certificate method switched off,
 and CRL validation off or a CA exempted.
 
 59
-00:04:04.310 --> 00:04:09.029
+00:04:05.850 --> 00:04:10.569
 Some are the program's own design:
 an early warning at eighty percent,
 
 60
-00:04:09.029 --> 00:04:12.821
+00:04:10.569 --> 00:04:14.361
 a CRL nobody measured, a CA
 expiring within ninety days,
 
 61
-00:04:12.821 --> 00:04:16.023
+00:04:14.361 --> 00:04:17.563
 and an issuing CA missing
 from the trust store.
 
 62
-00:04:16.023 --> 00:04:19.731
+00:04:17.563 --> 00:04:21.271
 And two protect the strength:
 PIV mapped to multifactor,
 
 63
-00:04:19.731 --> 00:04:22.990
+00:04:21.271 --> 00:04:24.530
 and an enforced phishing-resistant policy.
 
 64
-00:04:26.740 --> 00:04:31.249
+00:04:28.280 --> 00:04:32.789
 The read needs three permissions, each
 the least-privileged for its call:
 
 65
-00:04:31.249 --> 00:04:35.832
+00:04:32.789 --> 00:04:37.372
 one to read the public key infrastructure,
 one to read the authentication
 
 66
-00:04:35.832 --> 00:04:39.740
+00:04:37.372 --> 00:04:41.280
 method policy, and one to read
 policies, for Conditional Access.
 
 67
-00:04:39.740 --> 00:04:43.120
+00:04:41.280 --> 00:04:44.659
 The code reads the newer
 PKI trust store on purpose,
 
 68
-00:04:43.120 --> 00:04:48.752
+00:04:44.659 --> 00:04:50.292
 because the older configuration's delegated
 read names only Global Administrator.
 
 69
-00:04:48.752 --> 00:04:53.345
+00:04:50.292 --> 00:04:54.885
 One judgment call: a root CA with
 no CRL is a warning, not a finding,
 
 70
-00:04:53.345 --> 00:04:58.115
+00:04:54.885 --> 00:04:59.655
 because a root that issues only
 CA certificates may publish none.
 
 71
-00:04:58.115 --> 00:05:03.760
+00:04:59.655 --> 00:05:05.300
 Learn's prerequisite is wider, so Lab
 2 confirms the root's revocation path.
 
 72
-00:05:07.510 --> 00:05:10.835
+00:05:09.050 --> 00:05:12.375
 The verified facts, all
 read on November first.
 
 73
-00:05:10.835 --> 00:05:16.116
+00:05:12.375 --> 00:05:17.656
 The CRL limits are generally available:
 twenty megabytes for interactive sign-in,
 
 74
-00:05:16.116 --> 00:05:19.222
+00:05:17.656 --> 00:05:20.762
 a ten-second download, and
 a larger service limit.
 
 75
-00:05:19.222 --> 00:05:22.959
+00:05:20.762 --> 00:05:24.499
 Entra checks CRLs up to
 ten CAs toward the root.
 
 76
-00:05:22.959 --> 00:05:27.616
+00:05:24.499 --> 00:05:29.156
 The trust store, the certificate method,
 the strengths and the Conditional Access
 
 77
-00:05:27.616 --> 00:05:32.135
+00:05:29.156 --> 00:05:33.675
 policies are all in Graph version one point
 oh, with the permissions you just saw.
 
 78
-00:05:32.135 --> 00:05:34.927
+00:05:33.675 --> 00:05:36.467
 The certificate method's
 bindings include the
 
 79
-00:05:34.927 --> 00:05:37.648
+00:05:36.467 --> 00:05:39.188
 low-affinity principal
 name and email fields.
 
 80
-00:05:37.648 --> 00:05:42.010
+00:05:39.188 --> 00:05:43.980
 And both features are part of the
 commercial service G C C uses.
 
 81
-00:05:45.760 --> 00:05:49.646
+00:05:47.730 --> 00:05:51.616
 Four places where Learn says
 nothing or disagrees with itself,
 
 82
-00:05:49.646 --> 00:05:52.560
+00:05:51.616 --> 00:05:54.530
 recorded so a later edit
 doesn't loosen the code.
 
 83
-00:05:52.560 --> 00:05:57.187
+00:05:54.530 --> 00:05:59.157
 Learn never says which megabyte it means,
 so the code takes the stricter one;
 
 84
-00:05:57.187 --> 00:05:59.948
+00:05:59.157 --> 00:06:01.918
 Learn also says it plans
 to remove the limits.
 
 85
-00:05:59.948 --> 00:06:04.148
+00:06:01.918 --> 00:06:06.118
 The federation page still gives
 a single twenty-megabyte limit,
 
 86
-00:06:04.148 --> 00:06:08.585
+00:06:06.118 --> 00:06:10.555
 so the code follows the CRL page and
 applies twenty to GCC either way.
 
 87
-00:06:08.585 --> 00:06:13.385
+00:06:10.555 --> 00:06:15.355
 Learn wants a CRL on every CA, but
 the check only warns on a root.
 
 88
-00:06:13.385 --> 00:06:16.819
+00:06:15.355 --> 00:06:18.789
 And Learn never says which
 way binding priority runs,
 
 89
-00:06:16.819 --> 00:06:19.830
+00:06:18.789 --> 00:06:21.800
 so the check flags any low-affinity field.
 
 90
-00:06:23.580 --> 00:06:25.118
+00:06:25.550 --> 00:06:27.088
 What does this prove federally?
 
 91
-00:06:25.118 --> 00:06:30.414
+00:06:27.088 --> 00:06:32.384
 That every issuing CA is trusted with
 a CRL Entra can download in time,
 
 92
-00:06:30.414 --> 00:06:34.875
+00:06:32.384 --> 00:06:36.845
 which supports acceptance of
 PIV credentials and public
 
 93
-00:06:34.875 --> 00:06:38.592
+00:06:36.845 --> 00:06:40.562
 key-based authentication,
 IA-2 twelve and IA-5 two.
 
 94
-00:06:38.592 --> 00:06:43.736
+00:06:40.562 --> 00:06:45.706
 That an enabled policy requires a
 phishing-resistant strength and PIV counts as
 
 95
-00:06:43.736 --> 00:06:46.808
+00:06:45.706 --> 00:06:48.778
 multifactor, which the
 SCuBA baseline requires;
 
 96
-00:06:46.808 --> 00:06:49.879
+00:06:48.778 --> 00:06:51.849
 keep those two rows beside
 the ScubaGear report.
 
 97
-00:06:49.879 --> 00:06:55.680
+00:06:51.849 --> 00:06:57.650
 That a revoked card is refused, which
 is FIPS 201's termination of the card.
 
 98
-00:06:55.680 --> 00:06:58.920
+00:06:57.650 --> 00:07:00.890
 And that the certificate counts
 at the assurance claimed.
 
 99
-00:07:02.670 --> 00:07:03.595
+00:07:04.640 --> 00:07:05.565
 Who does what?
 
 100
-00:07:03.595 --> 00:07:07.283
+00:07:05.565 --> 00:07:09.253
 Developers build the credential
 checks, and need to read Python.
 
 101
-00:07:07.283 --> 00:07:12.662
+00:07:09.253 --> 00:07:14.632
 The PKI and credentialing engineers run
 the issuing CAs, so they own the list
 
 102
-00:07:12.662 --> 00:07:17.957
+00:07:14.632 --> 00:07:19.927
 of CAs by thumbprint, the PIV policy
 OIDs, and endpoints that stay available.
 
 103
-00:07:17.957 --> 00:07:21.510
+00:07:19.927 --> 00:07:23.480
 And the I S S O keeps
 the configuration export,
 
 104
-00:07:21.510 --> 00:07:25.158
+00:07:23.480 --> 00:07:27.128
 the findings and every
 CRL measurement, dated.
 
 105
-00:07:25.158 --> 00:07:28.538
+00:07:27.128 --> 00:07:30.508
 The reader app holds exactly
 the three read permissions,
 
 106
-00:07:28.538 --> 00:07:30.983
+00:07:30.508 --> 00:07:32.953
 with a certificate or a managed identity.
 
 107
-00:07:30.983 --> 00:07:35.660
+00:07:32.953 --> 00:07:37.630
 The code measures and compares; it
 never changes the configuration.
 
 108
-00:07:39.410 --> 00:07:42.210
+00:07:41.380 --> 00:07:44.180
 Lab 1 runs on a laptop with no tenant.
 
 109
-00:07:42.210 --> 00:07:48.197
+00:07:44.180 --> 00:07:50.167
 Step one lists the configuration read: five
 calls, under exactly three permissions.
 
 110
-00:07:48.197 --> 00:07:50.923
+00:07:50.167 --> 00:07:52.893
 Step two measures the fixture CRLs.
 
 111
-00:07:50.923 --> 00:07:54.322
+00:07:52.893 --> 00:07:56.292
 Two are read, with their sizes;
 the third file is missing,
 
 112
-00:07:54.322 --> 00:07:57.647
+00:07:56.292 --> 00:07:59.617
 and that's recorded with its
 error rather than raised.
 
 113
-00:07:57.647 --> 00:07:58.960
+00:07:59.617 --> 00:08:00.930
 Your times will differ.
 
 114
-00:07:58.960 --> 00:08:01.967
+00:08:00.930 --> 00:08:03.937
 The check in the next step
 reads a different file,
 
 115
-00:08:01.967 --> 00:08:06.101
+00:08:03.937 --> 00:08:08.071
 the fictional tenant's own
 measurements, where one CRL is eighteen
 
 116
-00:08:06.101 --> 00:08:10.140
+00:08:08.071 --> 00:08:12.110
 and a half million bytes and
 took eleven point four seconds.
 
 117
-00:08:13.890 --> 00:08:19.715
+00:08:15.860 --> 00:08:21.685
 Step three checks the fictional tenant for
 GCC, with its twenty-million-byte limit.
 
 118
-00:08:19.715 --> 00:08:23.690
+00:08:21.685 --> 00:08:25.660
 Five findings and seven warnings,
 and the exit code is two.
 
 119
-00:08:23.690 --> 00:08:25.665
+00:08:25.660 --> 00:08:27.635
 Read the story in the fixture.
 
 120
-00:08:25.665 --> 00:08:31.661
+00:08:27.635 --> 00:08:33.631
 Issuing CA 2 was renewed, so the thumbprint
 the card program expects is gone from
 
 121
-00:08:31.661 --> 00:08:37.202
+00:08:33.631 --> 00:08:39.172
 the trust store, and the renewed CA's
 CRL is large, slow and served over HTTPS.
 
 122
-00:08:37.202 --> 00:08:40.178
+00:08:39.172 --> 00:08:42.148
 A legacy intermediate has no CRL at all.
 
 123
-00:08:40.178 --> 00:08:44.802
+00:08:42.148 --> 00:08:46.772
 The mode rule maps the wrong
 OID, so PIV is single-factor.
 
 124
-00:08:44.802 --> 00:08:48.152
+00:08:46.772 --> 00:08:50.122
 And the phishing-resistant
 policy is still report-only.
 
 125
-00:08:48.152 --> 00:08:51.440
+00:08:50.122 --> 00:08:53.410
 Step four runs the
 tests: fifty-seven pass.
 
 126
-00:08:51.440 --> 00:08:53.640
+00:08:53.410 --> 00:08:54.230
 Then delete the output folder.
 
 127
-00:08:57.390 --> 00:09:01.611
+00:08:54.230 --> 00:08:58.451
 Lab 2 uses a test tenant with
 certificate-based authentication
 
 128
-00:09:01.611 --> 00:09:04.478
+00:08:58.451 --> 00:09:01.318
 set up for a test CA; the
 authors haven't run it.
 
 129
-00:09:04.478 --> 00:09:08.878
+00:09:01.318 --> 00:09:05.718
 Register a reader app with a certificate
 and only the three permissions.
 
 130
-00:09:08.878 --> 00:09:12.677
+00:09:05.718 --> 00:09:09.517
 Export the configuration and check
 its shape matches the fixture.
 
 131
-00:09:12.677 --> 00:09:16.328
+00:09:09.517 --> 00:09:13.168
 Measure the real CRLs from
 outside the agency network.
 
 132
-00:09:16.328 --> 00:09:21.516
+00:09:13.168 --> 00:09:18.356
 Run the check with your test PKI's
 thumbprints and policy OIDs, and your cloud.
 
 133
-00:09:21.516 --> 00:09:27.190
+00:09:18.356 --> 00:09:24.030
 Then the real proof: revoke a test certificate,
 wait for the next CRL, and sign in.
 
 134
-00:09:27.190 --> 00:09:28.577
+00:09:24.030 --> 00:09:25.417
 Entra should refuse it.
 
 135
-00:09:28.577 --> 00:09:30.880
+00:09:25.417 --> 00:09:25.950
 Finally, back everything out.
 
 136
-00:09:34.630 --> 00:09:36.942
+00:09:25.950 --> 00:09:28.262
 The dangers, and the guard for each.
 
 137
-00:09:36.942 --> 00:09:41.434
+00:09:28.262 --> 00:09:32.754
 A CRL that grows past the limit
 takes down every card from that CA,
 
 138
-00:09:41.434 --> 00:09:45.079
+00:09:32.754 --> 00:09:36.399
 so the size rule and its
 early warning run every time.
 
 139
-00:09:45.079 --> 00:09:49.955
+00:09:36.399 --> 00:09:41.275
 A slow or unreachable endpoint causes
 the same outage from the network side.
 
 140
-00:09:49.955 --> 00:09:53.480
+00:09:41.275 --> 00:09:44.800
 A CA without a CRL lets
 revoked cards sign in.
 
 141
-00:09:53.480 --> 00:09:56.668
+00:09:44.800 --> 00:09:47.988
 A renewed CA nobody added
 locks out new cards.
 
 142
-00:09:56.668 --> 00:10:00.617
+00:09:47.988 --> 00:09:51.937
 A troubleshooting exemption that
 stays turns revocation off.
 
 143
-00:10:00.617 --> 00:10:05.655
+00:09:51.937 --> 00:09:56.975
 PIV mapped as single-factor means
 the card isn't what meets MFA.
 
 144
-00:10:05.655 --> 00:10:09.680
+00:09:56.975 --> 00:10:00.950
 And a report-only policy is
 a requirement only on paper.
 
 145
-00:10:13.430 --> 00:10:14.780
+00:10:03.190 --> 00:10:04.540
 Here's what done looks like.
 
 146
-00:10:14.780 --> 00:10:18.761
+00:10:04.540 --> 00:10:08.521
 The expected file names every
 issuing CA by thumbprint
 
 147
-00:10:18.761 --> 00:10:22.655
+00:10:08.521 --> 00:10:12.415
 and every PIV policy OID, with
 the limits for your cloud.
 
 148
-00:10:22.655 --> 00:10:26.907
+00:10:12.415 --> 00:10:16.667
 Every CRL was measured from outside
 the network within the last day,
 
 149
-00:10:26.907 --> 00:10:29.793
+00:10:16.667 --> 00:10:19.553
 none near the limit or
 slower than ten seconds.
 
 150
-00:10:29.793 --> 00:10:34.493
+00:10:19.553 --> 00:10:24.253
 The check shows no finding, and every
 exemption has a ticket and an end date.
 
 151
-00:10:34.493 --> 00:10:38.093
+00:10:24.253 --> 00:10:27.853
 An enabled policy requires a
 phishing-resistant strength.
 
 152
-00:10:38.093 --> 00:10:41.767
+00:10:27.853 --> 00:10:31.527
 A revoked test card was refused,
 with the evidence filed.
 
 153
-00:10:41.767 --> 00:10:45.767
+00:10:31.527 --> 00:10:35.527
 Next, Chapter 6: separation
 timing from the logs.
 
 154
-00:10:45.767 --> 00:10:46.930
+00:10:35.527 --> 00:10:37.128
 Thanks for watching.

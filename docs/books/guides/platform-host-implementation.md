@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 00"
 review-status: approved
-reviewed-sha256: 6f411ac145ab222bbbc82962ec244df2cac52eda737a94ffb3fc5b36f377a5bb
-last-reviewed: 2026-12-03
+reviewed-sha256: 20c4c8665539ebedf4a739e9b2a24e6964d4846df981b3e83a39f0350595af6b
+last-reviewed: 2026-12-06
 ---
 # The Platform Host: An Implementation Guide
 
@@ -27,7 +27,7 @@ How an agency on Microsoft 365 GCC (Moderate) builds the program's platform host
 ::: {.callout-tip}
 ## Code, labs and training
 **Code:** the kit [`examples/platform-host`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/platform-host) holds the read-only interface check (two collectors and the check, PH-01 to PH-12), the settings files, the release manifest, the evidence records and a script that builds a disposable lab host. The `Platform host lab` workflow builds that lab host on a fresh Windows Server 2025 machine and runs the check against it; every output block in this guide marked *lab output* comes from that run.
-**Labs and training:** the learning path [The Platform Host, Built and Proved](../../training/platform-host/index.md) has four modules whose labs run the kit on the lab workflow's snapshots, build a disposable lab host, and validate a test host in your own forest. **A narrated deck** for this guide isn't written yet; the [Platform Host topic](../../topics/platform-host.md) lists it as needed.
+**Labs and training:** the learning path [The Platform Host, Built and Proved](../../training/platform-host/index.md) has four modules whose labs run the kit on the lab workflow's snapshots, build a disposable lab host, and validate a test host in your own forest. **Narrated deck** (about 10 minutes, captions), recorded on December 5, 2026: [▶ Watch](../../presentations/watch.html?v=Guide_Platform_Host_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Guide_Platform_Host_Narrated.mp4) · [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/Guide_Platform_Host.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.1/Guide_Platform_Host_Narrated.pptx) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-platform-host/Guide_Platform_Host_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-platform-host/Guide_Platform_Host_Narrated.vtt).
 :::
 
 ## How to read this guide {#how-to-read}
