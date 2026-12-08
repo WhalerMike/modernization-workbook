@@ -12,7 +12,8 @@ Read-only and illustrative: tested against fictional fixtures built from the 3.1
 ## Layout
 
 ```
-Invoke-ZtaNormalize.ps1             normalize an export: results.json/.csv, summary.json/.md, dispositions.csv, manifest.json
+Invoke-ZtaNormalize.ps1             normalize an export: results.json/.csv, summary.json/.md, dispositions.csv, manifest.json;
+                                    with -Detail, also <OutputPath>-detail.md beside the folder (the findings' own text)
 Invoke-ZtaRegister.ps1              the closure register: register.json/.csv, manifest.json
 Invoke-ZtaCompare.ps1               compare two normalized runs: comparison.json/.md, manifest.json
 Invoke-ZtaEvidence.ps1              record an output folder as evidence; -Check verifies the folder and a package
@@ -29,7 +30,7 @@ tests/fixtures/inputs/              a fictional review and two fictional excepti
 
 ## What the kit reads
 
-The file is the one `Invoke-ZtAssessment` writes in its fifth stage, *Writing Assessment Report Data*, as `zt-export/ZeroTrustAssessmentReport.json` under `-Path` (default `.\ZeroTrustReport`). At release 3.1.0 its top level is `ExecutedAt`, `TenantId`, `TenantName`, `Domain`, `Account`, `CurrentVersion`, `LatestVersion`, `TestResultSummary`, `Tests`, `TenantInfo` and the `EndOfJson` marker the tool writes last. Each item in `Tests` carries `TestId`, `TestTitle`, `TestStatus`, `TestSkipped`, `SkippedReason`, `TestRisk`, `TestImpact`, `TestImplementationCost`, `TestPillar` (a string, or an array for a test filed under several pillars), `TestCategory`, `TestMinimumLicense`, `TestDescription` and `TestResult`. The kit reads the run metadata and those test fields, never `TenantInfo`, and copies no `TestResult` or `TestDescription` text into its outputs, because that text can name tenant objects.
+The file is the one `Invoke-ZtAssessment` writes in its fifth stage, *Writing Assessment Report Data*, as `zt-export/ZeroTrustAssessmentReport.json` under `-Path` (default `.\ZeroTrustReport`). At release 3.1.0 its top level is `ExecutedAt`, `TenantId`, `TenantName`, `Domain`, `Account`, `CurrentVersion`, `LatestVersion`, `TestResultSummary`, `Tests`, `TenantInfo` and the `EndOfJson` marker the tool writes last. Each item in `Tests` carries `TestId`, `TestTitle`, `TestStatus`, `TestSkipped`, `SkippedReason`, `TestRisk`, `TestImpact`, `TestImplementationCost`, `TestPillar` (a string, or an array for a test filed under several pillars), `TestCategory`, `TestMinimumLicense`, `TestDescription` and `TestResult`. The kit reads the run metadata and those test fields, never `TenantInfo`, and copies no `TestResult` or `TestDescription` text into its outputs, because that text can name tenant objects. The one exception is the detail digest you ask for with `-Detail` ([Read the findings in detail](#read-the-findings-in-detail)), which is written outside the output folder.
 
 | Tool status | Skip reason | Normalized |
 |---|---|---|
@@ -78,6 +79,22 @@ Run the Zero Trust Assessment in a test tenant (the guide's [Steps 2 to 5](../..
 ```
 
 The kit's outputs carry test IDs, titles and counts, but they still describe where the tenant is weak: keep them, like the export, inside the boundary.
+
+## Read the findings in detail
+
+The tool's HTML report shows each test's detail one click at a time. The same text is in the export: each test's `TestResult` (what the tool found, usually a sentence and a table of the users, groups, applications or policies involved) and `TestDescription` (why it matters and how to fix it). Add `-Detail` to the normalize step to get every finding's text as one Markdown page, grouped by finding family (with the family's owner, remediation page and ready-for-closure evidence) and ordered by the tool's risk rating, highest first. From `examples/zta-results`, in PowerShell 7:
+
+```powershell
+./Invoke-ZtaNormalize.ps1 -ExportPath <report-folder> -OutputPath out/live -Detail
+```
+
+Expected output: the usual counts, then a warning naming the digest:
+
+```
+WARNING: Detail digest written to <full path>\out\live-detail.md. It copies the tool's result text, which names tenant objects: keep it inside the boundary with the export, and delete it with the export.
+```
+
+Open `out/live-detail.md` in Visual Studio Code's Markdown preview (Ctrl+Shift+V). The digest sits beside the output folder, not in it, so it is never hashed into `manifest.json` or recorded by `Invoke-ZtaEvidence.ps1`: it is a reading aid, not evidence. A few tests list thousands of objects; any one test's text is cut at 20,000 characters (`-DetailMaxChars`, 0 for no limit), and the full list stays in the HTML report. Passes, skips and planned tests aren't repeated: they are in `summary.md` and `dispositions.csv`. On the fixtures (`-ExportPath tests/fixtures/run-2026-10-27 -OutputPath out/run1 -Detail`) the digest is `out/run1-detail.md`, with 17 findings in 13 families and an Unrouted section for the Safe Links test.
 
 ## Federal requirements and evidence
 
