@@ -68,7 +68,7 @@ const SS = "Check and summary";
   ], [
     "Book 13, Chapter 10; skim Appendix B",
     "Read Python and JSON; run a terminal",
-    "Lab 1: Python 3.10+ with pytest and requests; Node.js 18+; a Bash-compatible shell",
+    "Lab 1: Python 3.10+ with pytest and requests; Node.js 24+ (LTS); a Bash-compatible shell",
     "No ServiceNow instance or SailPoint tenant until Lab 2",
   ], 50);
   sources(s, "Sources: Module 1, Unit 1 \"Learning objectives,\" \"Prerequisites\"; Learning path index, \"Prerequisites,\" \"What you need for the labs.\"");

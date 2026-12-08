@@ -67,7 +67,7 @@ const SS = "Check and summary";
     "Verify that a closure signal never closes a finding",
   ], [
     "Module 4, and Module 1's finding contract (Unit 3)",
-    "Lab 1: the kit, Python 3.10 or later, Node.js 18 or later; no tenant",
+    "Lab 1: the kit, Python 3.10 or later, Node.js 24 or later (an LTS release); no tenant",
     "Lab 2: a SailPoint sandbox and a ServiceNow developer instance",
   ], 45);
   sources(s, "Sources: Module 5, Unit 1 \"Learning objectives,\" \"Prerequisites\"; Unit 5 \"Exercise: Lab 2\"; the learning path's \"What you need for the labs.\"");
