@@ -5,8 +5,8 @@ description: "Research under review: a crosswalk of the Federal Modernization Wo
 research-status: in review
 research-type: reference
 research-book: "Books 00–20"
-date-modified: 2026-12-03
-last-reviewed: 2026-12-03
+date-modified: 2026-12-08
+last-reviewed: 2026-12-08
 aliases:
   - /docs/research/federal-framework-crosswalk.html
 ---
@@ -175,6 +175,18 @@ A review of public federal authorities, checked against each official source on 
 - **Already right.** The review named SP 800-61 Rev. 3, SP 800-63-4, M-24-15, SP 800-53 Rev. 5, M-26-14 (which rescinded M-21-31) and M-26-05 (which rescinded M-22-18 and M-23-16). The rows below already gave each one's current status, and nothing changed.
 - **Corrected.** The IRS Publication 1075 row said Book 15 cites the publication; no page does. Federal Continuity Directive 1 was listed as current; FEMA rescinded it on August 12, 2024.[^tr-fcd2024] [Book 14, Chapter 06](../books/b14-compliance/06-contingency-and-continuity.md) quoted SP 800-34 on a 12-hour maximum tolerable downtime "per FCD-1"; it now adds the 2024 successor directive, which keeps the 12-hour ceiling for performing essential functions and sets the MTD per function.
 - **Federal tax information** gets one conditional row in [the authority register](#the-authority-register): it applies only to an agency that receives federal tax information, and the workbook treats only its CUI marking.
+
+## Additions made, December 8, 2026
+
+- **AI and SCuBA results.** No CISA item uses AI to read, analyze or prioritize ScubaGear or ScubaGoggles results, whether announced, planned, in draft or marked "TBD". The search, on December 8, 2026, covered CISA's SCuBA page; the ScubaGear, ScubaGoggles and ScubaConnect repositories (issues, pull requests, milestones and READMEs); and news coverage of ScubaGear 2.0.0. CISA's AI work in SCuBA runs the other way: baselines that assess a tenant's own AI settings.
+  - ScubaGear's README lists a **Super Intelligence (SI)** baseline, "SI and SI Agents security and governance settings", as in development. Its baseline file still reads "TBD" where the description and the assumptions go. It takes the term "Super Intelligence" from EO 14434.[^scuba-si]
+  - CISA's SCuBA page lists a **Microsoft Copilot** baseline as "Coming Soon", with no date.[^scuba-page-dec8]
+  - ScubaGear 2.0.0 (October 22, 2026) added the Entra ID policy **MS.AAD.9.1v1**, "Risky AI agents SHALL be blocked", which the tool marks with its BOD 25-01 requirement indicator.[^scuba-si]
+  - A third-party project, ScubaLens-AI, does apply AI to ScubaGear findings, to propose reversible Microsoft 365 fixes that a person approves.[^scubalens] It isn't a CISA product, and the workbook hasn't reviewed it.
+
+  - **Limits on AI analysis of results.** No published CISA statement was found that limits or forbids putting ScubaGear results through AI tools either; a search of the ScubaGear documentation and issues on December 8, 2026 found none. The results still describe a tenant's weaknesses. [Book 11, Chapter 09](../books/b11-zero-trust/09-running-the-assessment.md) treats every output of the assessment tools as Controlled data, and that handling applies to any AI tool that reads them.
+
+  No book cites the SI or Copilot baselines yet. They are recorded here so that a book can pick them up when CISA publishes them.
 
 ## Every federal source the books cite
 
@@ -646,3 +658,6 @@ The 0-to-3 depth would be derived rather than typed by hand: 3 where a requireme
 [^pa-govt1]: Office of Personnel Management, OPM/GOVT-1, General Personnel Records, *Federal Register* 77 FR 73694 (December 11, 2012), <https://www.govinfo.gov/content/pkg/FR-2012-12-11/html/2012-29777.htm>, as modified by 88 FR 56058 (August 17, 2023), <https://www.govinfo.gov/content/pkg/FR-2023-08-17/html/2023-17651.htm>, and 91 FR 25937 (May 12, 2026), <https://www.govinfo.gov/content/pkg/FR-2026-05-12/html/2026-09339.htm>; General Services Administration, GSA/GOVT-7, HSPD-12 USAccess, 80 FR 64416 (October 23, 2015), <https://www.govinfo.gov/content/pkg/FR-2015-10-23/html/2015-26940.htm> (all accessed Nov 2, 2026).
 [^pa-53b]: National Institute of Standards and Technology, SP 800-53B, *Control Baselines for Information Systems and Organizations*, abstract and the Release 5.2.0 note of August 27, 2025, <https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final>; OSCAL Release 5.2.0 profiles `NIST_SP-800-53_rev5_MODERATE-baseline_profile.json` and `NIST_SP-800-53_rev5_PRIVACY-baseline_profile.json`, <https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5/json> (accessed Nov 2, 2026).
 [^s508-nov2]: U.S. Access Board, Revised 508 Standards, Appendix A to 36 CFR part 1194, E205.4, E207.2 and 702.10.1, <https://www.access-board.gov/ict/>; Section508.gov, "Applicability & Conformance Requirements," <https://www.section508.gov/develop/applicability-conformance/>, and "Laws and Policies," <https://www.section508.gov/manage/laws-and-policies/>; Office of Management and Budget, Memoranda, <https://www.whitehouse.gov/omb/information-resources/guidance/memoranda/> (all accessed Nov 2, 2026).
+[^scuba-si]: Cybersecurity and Infrastructure Security Agency, ScubaGear README (main branch; "Super Intelligence (SI) ... (in development)"), <https://github.com/cisagov/ScubaGear>; *CISA M365 Secure Configuration Baseline for Super Intelligence (SI) / SI Agents capabilities* (`si.md`, main branch), <https://github.com/cisagov/ScubaGear/blob/main/PowerShell/ScubaGear/baselines/si.md>; ScubaGear release v2.0.0, October 22, 2026, release notes (MS.AAD.9.1v1), <https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0> (all accessed Dec 8, 2026).
+[^scuba-page-dec8]: Cybersecurity and Infrastructure Security Agency, "Secure Cloud Business Applications (SCuBA)" ("Microsoft Copilot (Coming Soon)"), <https://www.cisa.gov/resources-tools/services/secure-cloud-business-applications-scuba> (accessed Dec 8, 2026).
+[^scubalens]: ScubaLens-AI (a third-party GitHub project, not affiliated with CISA), <https://github.com/Claireluisa/ScubaLens-AI> (accessed Dec 8, 2026; project description only).
