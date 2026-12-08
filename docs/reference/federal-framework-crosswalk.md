@@ -5,8 +5,8 @@ description: "Research under review: a crosswalk of the Federal Modernization Wo
 research-status: in review
 research-type: reference
 research-book: "Books 00–20"
-date-modified: 2026-12-03
-last-reviewed: 2026-12-03
+date-modified: 2026-12-08
+last-reviewed: 2026-12-08
 aliases:
   - /docs/research/federal-framework-crosswalk.html
 ---
@@ -176,6 +176,13 @@ A review of public federal authorities, checked against each official source on 
 - **Corrected.** The IRS Publication 1075 row said Book 15 cites the publication; no page does. Federal Continuity Directive 1 was listed as current; FEMA rescinded it on August 12, 2024.[^tr-fcd2024] [Book 14, Chapter 06](../books/b14-compliance/06-contingency-and-continuity.md) quoted SP 800-34 on a 12-hour maximum tolerable downtime "per FCD-1"; it now adds the 2024 successor directive, which keeps the 12-hour ceiling for performing essential functions and sets the MTD per function.
 - **Federal tax information** gets one conditional row in [the authority register](#the-authority-register): it applies only to an agency that receives federal tax information, and the workbook treats only its CUI marking.
 
+## Additions made, December 8, 2026
+
+Two instruments from the December 3 list are now cited, so their rows moved to [Every federal source the books cite](#every-federal-source-the-books-cite), leaving twenty under [Authorities the books don't cite](#authorities-the-books-dont-cite):
+
+- **SP 800-78-5**, in [Book 07, Chapter 09](../books/b07-pki/09-federal-workforce-credentials.md#piv-algorithms): the PIV authentication key's algorithms and key sizes, read beside NIST IR 8547's dates.
+- **OMB M-21-30**, in [Book 14, Chapter 07](../books/b14-compliance/07-supply-chain-risk-management.md#critical-software): critical software, whose initial phase covers on-premises identity, credential and access management software.
+
 ## Every federal source the books cite
 
 The status table above covers the frameworks a modernization program is usually measured against. The books cite far more. A sweep of the books on October 23, 2026 (Books 00 to 17, before Books 18 and 19 existed) found **229 distinct federal instruments** (231 with the NIST Privacy Framework and SP 800-217, added November 2, 2026): laws, regulations, executive orders, OMB memoranda and circulars, CISA directives and programs, NIST publications, FedRAMP rules, NARA schedules and other federal sources. They are listed below by category, with the books that cite each and its status as the books state it; each book checked its own citations against the primary source on the date it was built. Vendor documents, IETF RFCs and GAO reports are not listed.
@@ -261,7 +268,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 :::
 
 ::: {.callout-note collapse="true"}
-## OMB memoranda (35)
+## OMB memoranda (36)
 
 | Instrument | What it is | Books citing it | Status, as the books state it |
 |---|---|---|---|
@@ -280,6 +287,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 | M-19-23 | Phase 1 implementation of the Evidence Act | Book 03 (HR-Driven Identity) | Cited as current |
 | [M-19-26](source-register.md#m-19-26){#m-19-26} | Update to the TIC initiative (TIC 3.0) | Book 03 (HR-Driven Identity); Book 09 (Network & Transport); Book 12 (Security Operations & Telemetry) | Operative; no rescinding instrument found |
 | [M-21-07](source-register.md#m-21-07){#m-21-07} | Completing the transition to IPv6 | Book 08 (DNS, DHCP & IPAM); Book 14 (Federal Compliance & Authorization) | Cited as current |
+| [M-21-30](source-register.md#m-21-30){#m-21-30} | Protecting critical software through enhanced security measures (August 10, 2021) | Book 14 (Federal Compliance & Authorization) | No rescission found; M-26-05 rescinded M-22-18 and M-23-16 only[^tr-m2130] |
 | M-21-31 | Event logging (EL0-EL3) | Book 00 (Orientation & Program); Book 01 (The Transformation Arc); Book 02 (Identity & Directory); Book 08 (DNS, DHCP & IPAM); Book 09 (Network & Transport); Book 11 (Zero Trust & Assessment); Book 12 (Security Operations & Telemetry); Book 14 (Federal Compliance & Authorization) | Rescinded by M-26-14 (May 22, 2026) |
 | M-22-01 | Improving detection through endpoint detection and response | Book 11 (Zero Trust & Assessment) | Cited as current |
 | [M-22-09](source-register.md#m-22-09){#m-22-09} | Federal Zero Trust strategy | All except Book 05 (Devices & Endpoints); Book 10 (Cloud Boundary & Landing Zone); Book 12 (Security Operations & Telemetry); Book 13 (Governance, Drift & Evidence); Book 14 (Federal Compliance & Authorization); Book 17 (AI Identity Governance); Book 18 (Application Modernization) | Not rescinded; FY2024 deadlines passed; logging action read through M-26-14 |
@@ -357,7 +365,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 :::
 
 ::: {.callout-note collapse="true"}
-## NIST (54)
+## NIST (55)
 
 | Instrument | What it is | Books citing it | Status, as the books state it |
 |---|---|---|---|
@@ -410,6 +418,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 | SP 800-61 Rev. 3 | Incident response (CSF 2.0 community profile) | Book 12 (Security Operations & Telemetry); Book 14 (Federal Compliance & Authorization) | Supersedes Rev. 2 |
 | SP 800-63-3 | Digital Identity Guidelines (prior) | Book 01 (The Transformation Arc); Book 02 (Identity & Directory); Book 03 (HR-Driven Identity) | Superseded by SP 800-63-4 (July 2025) |
 | [SP 800-63-4 (incl. 63A-4, 63B-4)](source-register.md#nist-sp-800-63-4){#nist-sp-800-63-4} | Digital Identity Guidelines | Book 01 (The Transformation Arc); Book 02 (Identity & Directory); Book 03 (HR-Driven Identity); Book 07 (PKI & Certificates); Book 09 (Network & Transport); Book 15 (Compliance Automation & Day-2 Operations); Book 16 (People: Training & Education) | Cited as current |
+| [SP 800-78-5](source-register.md#sp-800-78-5){#sp-800-78-5} | Cryptographic algorithms and key sizes for PIV (July 2024) | Book 07 (PKI & Certificates) | Final; supersedes SP 800-78-4 (May 2015)[^tr-80078] |
 | SP 800-79 | PIV card and derived credential issuer authorization | Book 03 (HR-Driven Identity) | Cited as current |
 | [SP 800-81 Rev. 3](source-register.md#sp-800-81){#sp-800-81} | Secure DNS deployment guide (Mar 2026) | Book 08 (DNS, DHCP & IPAM) | Supersedes SP 800-81-2 |
 | SP 800-81-2 | Secure DNS deployment guide (2013) | Book 08 (DNS, DHCP & IPAM) | Superseded by SP 800-81r3 |
@@ -496,13 +505,11 @@ These instruments are tracked for status and lineage only: no book cites them. A
 |---|---|---|---|
 | [SP 800-48 Rev. 1](source-register.md#sp-800-48r1){#sp-800-48r1} | Securing legacy IEEE 802.11 wireless networks (July 2008) | Withdrawn October 19, 2018, as out of date; NIST named no successor[^tr-80048] | SP 800-153 for wireless LANs |
 | [SP 800-153](source-register.md#sp-800-153){#sp-800-153} | Guidelines for securing wireless local area networks (February 2012) | Final[^tr-800153] | — |
-| [SP 800-78-5](source-register.md#sp-800-78-5){#sp-800-78-5} | Cryptographic algorithms and key sizes for PIV (July 2024) | Final; supersedes SP 800-78-4 (May 2015)[^tr-80078] | FIPS 201-3, which Books 03 and 07 cite |
 | [SP 800-46 Rev. 2](source-register.md#sp-800-46){#sp-800-46} | Enterprise telework, remote access and BYOD security (July 2016) | Final; Rev. 3 exists only as a pre-draft call for comments (September 2020)[^tr-80046] | — |
 | [SP 800-121 Rev. 2](source-register.md#sp-800-121){#sp-800-121} | Bluetooth security (May 2017, updated January 19, 2022) | Final[^tr-800121] | — |
 | [SP 800-145](source-register.md#sp-800-145){#sp-800-145} | The NIST definition of cloud computing (September 2011) | Final[^tr-800145] | — |
 | M-07-16 | Safeguarding against and responding to the breach of PII (2007) | Rescinded and replaced by M-17-12 (January 3, 2017)[^tr-m1712] | [M-17-12](source-register.md#m-17-12), which Book 14 cites |
 | M-11-11 | Continued implementation of HSPD-12 (2011) | Rescinded by M-19-17 (May 21, 2019)[^tr-m1917] | [M-19-17](m-19-17-ficam-crosswalk.md) |
-| [M-21-30](source-register.md#m-21-30){#m-21-30} | Protecting critical software through enhanced security measures (August 10, 2021) | No rescission found; M-26-05 rescinded M-22-18 and M-23-16 only[^tr-m2130] | — |
 | [OMB Circular A-123 (2026)](source-register.md#omb-a-123){#omb-a-123} | Management's responsibility for internal control | Reissued March 10, 2026; supersedes all earlier versions, including M-16-17 (2016)[^tr-a123] | — |
 | [FMFIA (31 U.S.C. §3512(c), (d))](source-register.md#usc-31-3512){#usc-31-3512} | Federal Managers' Financial Integrity Act of 1982 | In force; the Federal Financial Management Improvement Act of 1996 (FFMIA) is in a note to §3512[^tr-3512] | — |
 | [FOIA (5 U.S.C. §552)](source-register.md#usc-5-552){#usc-5-552} | Freedom of Information Act | In force[^tr-foia] | — |

@@ -10,9 +10,9 @@ hide-description: true
 ## Week 1: the authorization picture
 
 - [For the Authorizing Official: Evidence over Attestation](../../books/guides/brief-authorizing-official.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
-- [Book 14 — Federal Compliance & Authorization](../../books/b14-compliance/index.md) (Book, 21 chapters, about 8 hr 7 min). Why every control needs proof, not a promise: the federal clock, the Moderate baseline and the crosswalk, closure with proof, the program-management, contingency, supply-chain, privacy and training controls, who owns compliance, and the….
+- [Book 14 — Federal Compliance & Authorization](../../books/b14-compliance/index.md) (Book, 21 chapters, about 8 hr 9 min). Why every control needs proof, not a promise: the federal clock, the Moderate baseline and the crosswalk, closure with proof, the program-management, contingency, supply-chain, privacy and training controls, who owns compliance, and the….
 
-*Milestone 1: about 8 hr 10 min.*
+*Milestone 1: about 8 hr 12 min.*
 
 ## Week 2: evidence over attestation
 
@@ -23,10 +23,10 @@ hide-description: true
 
 ## Week 3: identity evidence
 
-- [Privileged Access in Microsoft Entra ID and Azure](../../training/privileged-access/index.md) (Learning path, 8 modules, 9 hr 13 min). Eight modules, one per chapter of the Privileged Access developer workbook, each with a lab on fixtures and a lab in your own test tenant.
+- [Privileged Access in Microsoft Entra ID and Azure](../../training/privileged-access/index.md) (Learning path, 8 modules, 9 hr 12 min). Eight modules, one per chapter of the Privileged Access developer workbook, each with a lab on fixtures and a lab in your own test tenant.
 - [HR-Driven Identity: An Implementation Guide](../../books/guides/hr-driven-identity-implementation.md) (Implementation guide, 7 steps, about 1 hr 24 min). A gated guide for running the HR-driven identity lifecycle in Microsoft Entra ID once the HR pipeline exists: who writes each account state and attribute, employee and contractor sources, joiner workflows and day-one access, access….
 
-*Milestone 3: about 10 hr 37 min.*
+*Milestone 3: about 10 hr 36 min.*
 
 ## Week 4: run one kit's labs
 
@@ -34,5 +34,5 @@ hide-description: true
 
 *Milestone 4: about a short read.*
 
-**Whole plan:** about 29 hr 49 min of reading and video, plus the labs.
+**Whole plan:** about 29 hr 50 min of reading and video, plus the labs.
 

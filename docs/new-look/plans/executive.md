@@ -19,15 +19,15 @@ hide-description: true
 ## Week 2: why, and why now
 
 - [Book 00 — Orientation & Program](../../books/b00-orientation/index.md) (Book, 14 chapters, about 4 hr 59 min). Why modernize, and why now: the case for one governed program, how the workbook is organized, and the program's charter, principles, plan, projects and decision rights.
-- [The One-Page Ask](../../books/guides/one-page-ask.md) (Companion guide, about 3 min). A fill-in page for the meeting where leadership approves the pre-flight.
+- [The One-Page Ask](../../books/guides/one-page-ask.md) (Companion guide, about 4 min). A fill-in page for the meeting where leadership approves the pre-flight.
 
-*Milestone 2: about 5 hr 2 min.*
+*Milestone 2: about 5 hr 3 min.*
 
 ## Week 3: the hard parts
 
-- [Book 01 — The Transformation Arc](../../books/b01-transformation-arc/index.md) (Book, 14 chapters, about 4 hr 22 min). Client-server to hybrid cloud: why modernization is so hard, what changes across identity, policy, services, compute and access, who leads it, and how to analyze, plan and deliver it in gated phases.
+- [Book 01 — The Transformation Arc](../../books/b01-transformation-arc/index.md) (Book, 14 chapters, about 4 hr 23 min). Client-server to hybrid cloud: why modernization is so hard, what changes across identity, policy, services, compute and access, who leads it, and how to analyze, plan and deliver it in gated phases.
 
-*Milestone 3: about 4 hr 22 min.*
+*Milestone 3: about 4 hr 23 min.*
 
-**Whole plan:** about 9 hr 36 min of reading and video, plus the labs.
+**Whole plan:** about 9 hr 38 min of reading and video, plus the labs.
 
