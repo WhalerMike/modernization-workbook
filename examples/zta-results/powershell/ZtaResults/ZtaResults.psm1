@@ -241,6 +241,101 @@ function Read-ZtaReviews {
     $r
 }
 
+function Get-ZtaDetailPath {
+    <#
+    .SYNOPSIS
+        Where -Detail writes its digest: beside the output folder, never inside it, so the digest is not
+        hashed into the manifest or recorded as evidence (out/run1 -> out/run1-detail.md).
+    .EXAMPLE
+        Get-ZtaDetailPath -OutputPath out/run1
+    #>
+    param([Parameter(Mandatory)][string]$OutputPath)
+    $full = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputPath).TrimEnd('\', '/')
+    "$full-detail.md"
+}
+
+function ConvertTo-ZtaDetailText {
+    <#
+    .SYNOPSIS
+        Prepares the tool's Markdown (TestResult or TestDescription) for the digest: CRLF to LF, headings
+        moved down so they sit under the test's own heading, and text past -MaxChars cut with a note.
+    .EXAMPLE
+        ConvertTo-ZtaDetailText -Text "## Policies`n| a |" -MaxChars 20000
+    #>
+    param([AllowEmptyString()][string]$Text, [int]$MaxChars = 20000)
+    $t = "$Text" -replace "`r`n", "`n" -replace "`r", "`n"
+    $t = $t.Trim()
+    $cut = $false
+    if ($MaxChars -gt 0 -and $t.Length -gt $MaxChars) {
+        $t = $t.Substring(0, $MaxChars)
+        $nl = $t.LastIndexOf("`n")
+        if ($nl -gt 0) { $t = $t.Substring(0, $nl) }
+        $cut = $true
+    }
+    $t = [regex]::Replace($t, '(?m)^(#{1,6})(?=\s)', { param($m) '#' * [math]::Min(6, $m.Groups[1].Value.Length + 3) })
+    if ($cut) { $t += "`n`n*Cut at $MaxChars characters: the rest is in the HTML report.*" }
+    $t
+}
+
+function Write-ZtaDetail {
+    <#
+    .SYNOPSIS
+        Writes the detail digest: every finding (normalized Fail) with the tool's own result text and its
+        description and remediation, grouped by finding family and ordered by risk, as one Markdown file.
+        The tool's text can name users, groups, applications and policies: the file stays inside the
+        boundary with the export, and it is not evidence (it sits outside the hashed output folder).
+    .EXAMPLE
+        Write-ZtaDetail -Export (Read-ZtaExport tests/fixtures/run-2026-10-27) -Results $results -Path out/run1-detail.md -RunDate 2026-10-27
+    #>
+    param([Parameter(Mandatory)][System.Collections.IDictionary]$Export, [Parameter(Mandatory)][object[]]$Results,
+        [Parameter(Mandatory)][string]$Path, [Parameter(Mandatory)][string]$RunDate, [int]$MaxChars = 20000,
+        [System.Collections.IDictionary]$Families = (Get-ZtaConfig -Name finding-families))
+    $site = 'https://whalermike.github.io/modernization-workbook/'
+    $pageUrl = { param($p) if (-not $p) { return '' }; $site + ($p -replace '\.md(?=#|$)', '.html') }
+    $raw = @{}; foreach ($t in @($Export.Tests)) { $raw["$($t.TestId)"] = $t }
+    $riskOrder = @{ Critical = 0; High = 1; Medium = 2; Low = 3 }
+    $findings = foreach ($r in @($Results | Where-Object normalized -EQ 'Fail')) {
+        $route = Get-ZtaFamily -Result $r -Families $Families
+        [pscustomobject]@{ Result = $r; Family = $route.family; Rank = $(if ($riskOrder.Contains($r.risk)) { $riskOrder[$r.risk] } else { 4 }) }
+    }
+    $groups = @($findings | Group-Object Family | ForEach-Object {
+            $f = if ($Families.families.Contains($_.Name)) { $Families.families[$_.Name] } else { $null }
+            [pscustomobject]@{ Id = $_.Name; Title = $(if ($f) { $f.title } else { 'Unrouted' }); Family = $f
+                Items = @($_.Group | Sort-Object Rank, { [long]($_.Result.testId -replace '\D', '0') }); Best = ($_.Group | Measure-Object Rank -Minimum).Minimum }
+        } | Sort-Object { $_.Id -eq 'unrouted' }, Best, Title)
+    $md = [Collections.Generic.List[string]]::new()
+    $md.Add("# Zero Trust Assessment findings in detail, $RunDate"); $md.Add('')
+    $md.Add('> **Keep this file inside the boundary, with the export.** It copies the tool''s own result text, which names users, groups, applications and policies in the tenant. It is a reading aid, not evidence: the evidence is the export and the kit''s hashed outputs. Delete it with the export when it is no longer needed.')
+    $md.Add('')
+    $md.Add("Tool version $($Export.CurrentVersion). $(@($findings).Count) findings (normalized Fail, Investigate included), grouped by finding family and ordered by the tool's risk rating. Passes, skips and planned tests are counted in ``summary.md`` and ``dispositions.csv``, not repeated here.")
+    $md.Add('')
+    $slug = { param($h) (("$h".ToLowerInvariant() -replace '[^a-z0-9 _-]', '') -replace ' ', '-') }
+    foreach ($g in $groups) { $md.Add("- [$($g.Title)](#$(& $slug $g.Title)) ($(@($g.Items).Count))") }
+    foreach ($g in $groups) {
+        $md.Add(''); $md.Add("## $($g.Title)"); $md.Add('')
+        if ($g.Family) {
+            $md.Add("Owner: $($g.Family.owner). Remediation: [$($g.Family.page)]($(& $pageUrl $g.Family.page)).")
+            $md.Add(''); $md.Add("Ready for closure when: $($g.Family.ready)")
+        }
+        else { $md.Add('No finding family matches these tests: the Zero Trust program lead routes them (Book 11, Chapter 07).') }
+        foreach ($i in $g.Items) {
+            $r = $i.Result; $t = $raw[$r.testId]
+            $md.Add(''); $md.Add("### $($r.testId): $($r.title)"); $md.Add('')
+            $flags = @("Risk $($r.risk)", "pillar $($r.pillars -join ', ')", "tool status $($r.raw.status)")
+            if ($r.category) { $flags += "category $($r.category)" }
+            if ($r.implementationCost) { $flags += "implementation cost $($r.implementationCost)" }
+            $md.Add(($flags -join '; ') + '.' + $(if ($r.investigate) { ' **Investigate: a manual review confirms or dismisses it.**' } else { '' }) + $(if ($r.review) { " $($r.review)." } else { '' }))
+            $md.Add(''); $md.Add('#### What the tool found'); $md.Add('')
+            $res = ConvertTo-ZtaDetailText -Text "$($t['TestResult'])" -MaxChars $MaxChars
+            $md.Add($(if ($res) { $res } else { '*The tool wrote no result text for this test.*' }))
+            $desc = ConvertTo-ZtaDetailText -Text "$($t['TestDescription'])" -MaxChars $MaxChars
+            if ($desc) { $md.Add(''); $md.Add('#### Why it matters and how to fix it (the tool''s description)'); $md.Add(''); $md.Add($desc) }
+        }
+    }
+    Write-ZtaText -Path $Path -Text (($md -join "`n") + "`n")
+    $Path
+}
+
 function Invoke-ZtaNormalization {
     <#
     .SYNOPSIS
@@ -249,11 +344,16 @@ function Invoke-ZtaNormalization {
         by normalized result and by pillar), dispositions.csv (every result that is neither a pass nor a
         finding, with what to do about it) and manifest.json (the source file's SHA-256 and every output's).
         The outputs carry test IDs and titles, never the tool's result text, which can name tenant objects.
+        With -Detail it also writes that text, for every finding, to <OutputPath>-detail.md beside the
+        output folder (Write-ZtaDetail): a reading aid kept inside the boundary, not hashed or recorded.
     .EXAMPLE
         Invoke-ZtaNormalization -ExportPath tests/fixtures/run-2026-10-27 -OutputPath out/run1
+    .EXAMPLE
+        Invoke-ZtaNormalization -ExportPath tests/fixtures/run-2026-10-27 -OutputPath out/run1 -Detail
     #>
     [CmdletBinding()]
-    param([Parameter(Mandatory)][string]$ExportPath, [Parameter(Mandatory)][string]$OutputPath, [string]$ReviewsPath)
+    param([Parameter(Mandatory)][string]$ExportPath, [Parameter(Mandatory)][string]$OutputPath, [string]$ReviewsPath,
+        [switch]$Detail, [int]$DetailMaxChars = 20000)
     $tax = Get-ZtaConfig -Name taxonomy
     $e = Read-ZtaExport -Path $ExportPath
     $reviews = Read-ZtaReviews -Path $ReviewsPath
@@ -314,7 +414,8 @@ function Invoke-ZtaNormalization {
     if ($summary.toReview.Count) { $md.Add(''); $md.Add("Skips to review: $($summary.toReview -join ', ').") }
     Write-ZtaText -Path (Join-Path $OutputPath 'summary.md') -Text (($md -join "`n") + "`n")
     $null = Write-ZtaManifest -OutputPath $OutputPath -Info ([ordered]@{ task = 'normalize'; toolVersion = "$($e.CurrentVersion)"; runDate = $summary.run.runDate; executedAt = $executed; source = [ordered]@{ file = 'ZeroTrustAssessmentReport.json'; sha256 = $summary.run.sourceSha256 }; reviews = $(if ($ReviewsPath) { [ordered]@{ file = (Split-Path -Leaf $ReviewsPath); sha256 = (Get-ZtaFileHash -Path $ReviewsPath) } } else { $null }) })
-    [pscustomobject]@{ Tests = $results.Count; Counts = $counts; Findings = $findings.Count; Investigate = $summary.investigate; Version = "$($e.CurrentVersion)"; TaxonomyReviewed = $versionReviewed; Unmapped = $summary.unmapped; OutputPath = $OutputPath }
+    $detailPath = if ($Detail) { Write-ZtaDetail -Export $e -Results $results -Path (Get-ZtaDetailPath -OutputPath $OutputPath) -RunDate $summary.run.runDate -MaxChars $DetailMaxChars } else { $null }
+    [pscustomobject]@{ Tests = $results.Count; Counts = $counts; Findings = $findings.Count; Investigate = $summary.investigate; Version = "$($e.CurrentVersion)"; TaxonomyReviewed = $versionReviewed; Unmapped = $summary.unmapped; OutputPath = $OutputPath; DetailPath = $detailPath }
 }
 
 #endregion
