@@ -99,7 +99,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Privileged Access learning path, Module 1: Inventory every privileged assignment](../presentations/watch.html?v=Training_PA_Module_1_Narrated) | 14 |
 | [Privileged Access learning path, Module 2: Emergency access first](../presentations/watch.html?v=Training_PA_Module_2_Narrated) | 13 |
 | [Privileged Access learning path, Module 3: Conditional Access for administrators and the activation gate](../presentations/watch.html?v=Training_PA_Module_3_Narrated) | 14 |
-| [Privileged Access learning path, Module 4: PIM for Microsoft Entra roles as code](../presentations/watch.html?v=Training_PA_Module_4_Narrated) | 15 |
+| [Privileged Access learning path, Module 4: PIM for Microsoft Entra roles as code](../presentations/watch.html?v=Training_PA_Module_4_Narrated) | 14 |
 | [Privileged Access learning path, Module 5: PIM for Groups and the PRV groups](../presentations/watch.html?v=Training_PA_Module_5_Narrated) | 15 |
 | [Privileged Access learning path, Module 6: PIM for Azure resources](../presentations/watch.html?v=Training_PA_Module_6_Narrated) | 13 |
 | [Privileged Access learning path, Module 7: Access reviews of privileged roles](../presentations/watch.html?v=Training_PA_Module_7_Narrated) | 13 |

@@ -10,16 +10,16 @@ hide-description: true
 ## Week 1: orientation
 
 - [Book 00 — Orientation & Program](../../books/b00-orientation/index.md) (Book, 14 chapters, about 4 hr 59 min). Why modernize, and why now: the case for one governed program, how the workbook is organized, and the program's charter, principles, plan, projects and decision rights.
-- [The One-Page Ask](../../books/guides/one-page-ask.md) (Companion guide, about 3 min). A fill-in page for the meeting where leadership approves the pre-flight.
+- [The One-Page Ask](../../books/guides/one-page-ask.md) (Companion guide, about 4 min). A fill-in page for the meeting where leadership approves the pre-flight.
 
-*Milestone 1: about 5 hr 2 min.*
+*Milestone 1: about 5 hr 3 min.*
 
 ## Week 2: the transformation arc
 
-- [Book 01 — The Transformation Arc](../../books/b01-transformation-arc/index.md) (Book, 14 chapters, about 4 hr 22 min). Client-server to hybrid cloud: why modernization is so hard, what changes across identity, policy, services, compute and access, who leads it, and how to analyze, plan and deliver it in gated phases.
+- [Book 01 — The Transformation Arc](../../books/b01-transformation-arc/index.md) (Book, 14 chapters, about 4 hr 23 min). Client-server to hybrid cloud: why modernization is so hard, what changes across identity, policy, services, compute and access, who leads it, and how to analyze, plan and deliver it in gated phases.
 - [Effective Meetings — Purpose, Agenda, Roles, and Follow-Through](../../books/guides/effective-meetings.md) (Companion guide, about 24 min). A practical standard for running program meetings: a real agenda, named roles, a parking lot, and written action items with owners and dates.
 
-*Milestone 2: about 4 hr 46 min.*
+*Milestone 2: about 4 hr 47 min.*
 
 ## Week 3: Zero Trust as a program
 
@@ -35,5 +35,5 @@ hide-description: true
 
 *Milestone 4: about 12 hr 36 min.*
 
-**Whole plan:** about 30 hr 37 min of reading and video, plus the labs.
+**Whole plan:** about 30 hr 39 min of reading and video, plus the labs.
 
