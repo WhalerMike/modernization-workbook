@@ -5,65 +5,69 @@ WEBVTT
 Step five runs it.
 
 2
-00:00:01.562 --> 00:00:04.687
-The assessment is read-only
-and stores its data locally.
+00:00:01.562 --> 00:00:06.249
+The assessment doesn't remediate anything
+and writes its reports to a local folder.
 
 3
-00:00:04.687 --> 00:00:08.073
-On a large tenant it can take
-more than twenty-four hours,
+00:00:06.249 --> 00:00:10.562
+Microsoft Learn says the runtime varies
+with the tenant's size and throttling;
 
 4
-00:00:08.073 --> 00:00:11.826
-and Learn says not to stop it, even
-if it logs warnings or errors.
+00:00:10.562 --> 00:00:12.817
+the default timeout is twenty-four hours,
 
 5
-00:00:11.826 --> 00:00:15.798
+00:00:12.817 --> 00:00:17.262
+and the progress dashboard and diagnostic
+files show whether it's still working.
+
+6
+00:00:17.262 --> 00:00:21.235
 The disable-telemetry switch
 suppresses the one telemetry event,
 
-6
-00:00:15.798 --> 00:00:19.338
+7
+00:00:21.235 --> 00:00:24.775
 which carries the tenant I D;
 using it is the see-so's decision.
 
-7
-00:00:19.338 --> 00:00:22.424
+8
+00:00:24.775 --> 00:00:27.862
 The no-browser switch keeps
 the report off a shared screen.
 
-8
-00:00:22.424 --> 00:00:27.640
+9
+00:00:27.862 --> 00:00:33.078
 As soon as the run finishes, before
 anyone opens or copies anything,
 
-9
-00:00:27.640 --> 00:00:32.475
+10
+00:00:33.078 --> 00:00:37.913
 hash the export, S H A two fifty-six,
 and hash every file into a C S V.
 
-10
-00:00:32.475 --> 00:00:35.187
+11
+00:00:37.913 --> 00:00:40.625
 Those hashes show the
 output wasn't modified.
 
-11
-00:00:35.187 --> 00:00:38.914
+12
+00:00:40.625 --> 00:00:44.351
 If the run fails, capture a support
 package in the same session,
 
-12
-00:00:38.914 --> 00:00:40.813
+13
+00:00:44.351 --> 00:00:46.250
 to a separate protected folder.
 
-13
-00:00:40.813 --> 00:00:44.715
+14
+00:00:46.250 --> 00:00:50.153
 Everything under the zt-export
 folder, including the jay-son
 
-14
-00:00:44.715 --> 00:00:48.480
+15
+00:00:50.153 --> 00:00:53.900
 report data the kit reads, is
 assessment data, not just logs.
