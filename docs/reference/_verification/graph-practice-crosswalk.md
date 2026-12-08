@@ -64,3 +64,20 @@ Re-checked after the weekly source watch (issue #499) reported a new commit in t
 | Finding | Change |
 |---|---|
 | ScubaGear baselines folder now also holds `si.md`, "CISA M365 Secure Configuration Baseline for Super Intelligence (SI) / SI Agents capabilities", added November 4, 2026 (commit `8c954fc`) as a shell: description, assumptions and policies marked TBD. Still no Intune baseline | The baseline list and footnote `gpc-scubarepo` name the placeholder (row 16); "ScubaGear has no Intune baseline" unchanged |
+
+## Zero Trust Assessment rows, December 8, 2026
+
+Added on December 8, 2026, at the editor's request, so the Zero Trust Assessment's release and run requirements are reviewed with the other Microsoft practices. Read on GitHub (`gh release list`, the 3.1.0 release notes and tool guide), the PowerShell Gallery (`Find-PSResource`) and Microsoft Learn's Zero Trust Assessment pages, all updated November 15, 2026. No personal data sent to any site.
+
+| # | Claim (short) | Where | Verdict | Source |
+|---|---|---|---|---|
+| Z1 | 3.1.0 (Oct 20, 2026) is the latest stable release; previews 3.1.1–3.1.6, the latest Nov 6, 2026 | Zero Trust Assessment table | verified | zta-release |
+| Z2 | PowerShell 7.6 or later; Windows PowerShell 5.1 isn't the host; SharePoint Online and AIP skipped off Windows; Visual C++ Redistributable | Same | verified | zta-start |
+| Z3 | `Install-PSResource -Name ZeroTrustAssessment`; `Update-PSResource` | Same | verified | zta-start |
+| Z4 | Consent roles; Global Reader preferred; Security Reader; SharePoint Administrator | Same | verified | zta-perms |
+| Z5 | 34 delegated Graph permissions; `Get-ZtGraphScope` | Same | verified | zta-perms |
+| Z6 | GCC uses worldwide endpoints; default `-Environment Global`; Learn's ZTA pages don't mention GCC | Same | verified | deploy; zta-start, zta-perms, zta-run (silent) |
+| Z7 | Output can contain tenant configuration and personal information; limit access; remove when no longer needed | Same | verified | zta-start |
+| Z8 | Runtime varies; `-Timeout` defaults to 24 hours | Same | verified | zta-run |
+| Z9 | Learn's Nov 15, 2026 revision changed five statements the books carried; corrected Dec 8, 2026 | What this found | verified | zta-start, zta-perms, zta-run; the books' own verification logs |
+| Z10 | The source watch checks the cited Learn pages weekly and the tool's GitHub releases as a feed (`zero-trust-assessment-releases` in `data/source-watch/feeds.json`) | Zero Trust Assessment, opening paragraph | verified | `scripts/source_watch/README.md`; `data/source-watch/feeds.json` |

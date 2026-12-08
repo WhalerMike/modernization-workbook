@@ -375,7 +375,7 @@ Meanwhile, route every current finding to exactly one response: a configuration 
 
 ScubaGear runs in Windows PowerShell 5.1. Its configuration file is the exception record: annotations, omissions with a rationale and an expiration date, and exclusions for emergency accounts. It's versioned in the repository, and its hash is recorded with every run, like the tool version. The results file is never renamed or edited, only hashed and copied.
 
-The Zero Trust Assessment needs PowerShell 7 and can take more than 24 hours. And install the program's toolkit only from its own repository: a package named fmp on the public Python index is unrelated.`,
+The Zero Trust Assessment needs PowerShell 7.6 or later, and its runtime varies with the tenant's size; the default timeout is 24 hours. And install the program's toolkit only from its own repository: a package named fmp on the public Python index is unrelated.`,
   "Book 11, Chapter 09 — Running the Assessment and Ingesting the Evidence (Before the first run; Running ScubaGear; Running the Zero Trust Assessment; Ingesting the Zero Trust Assessment).");
 }
 

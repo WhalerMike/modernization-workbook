@@ -506,7 +506,7 @@ And the edge. The directive governs cloud tenant configuration for products with
     ["Current version", "1.8.0 (May 7, 2026); 2.0.0 in prerelease", "3.1.0 (October 20, 2026)"],
     ["How it runs", "Windows PowerShell 5; OPA evaluates Rego policies", "PowerShell 7 module; Graph, Azure, Exchange, SharePoint"],
     ["Finding ID; severity", "Policy ID; SHALL or SHOULD, mandatory or not", "Numeric test ID; risk High, Medium or Low"],
-    ["Run roles", "Global Reader; Power Platform and Power BI need admin roles and licenses", "Admin consent first; then reader roles; 21 Graph read permissions"],
+    ["Run roles", "Global Reader; Power Platform and Power BI need admin roles and licenses", "Admin consent first; then reader roles; 34 Graph read permissions"],
     ["Clouds", "-M365Environment commercial or gcc", "Docs silent; source: GCC uses the default Global environment"],
     ["Changes the tenant?", "No", "No; data stays on the local machine"],
   ], { fontSize: 12, limit: 5.35 });
@@ -518,7 +518,7 @@ And the edge. The directive governs cloud tenant configuration for products with
 
 ScubaGear is CISA's tool. It runs in Windows PowerShell 5, queries the Microsoft 365 APIs and evaluates the settings with Open Policy Agent against Rego policies. Findings carry a policy ID such as MS.AAD.1.1v1, and severity comes from SHALL or SHOULD and whether the policy is mandatory. The Zero Trust Assessment is Microsoft's PowerShell 7 module with numeric test IDs and High, Medium or Low risk.
 
-Read-only describes behavior, not privilege. ScubaGear needs Global Reader for most products, but Power Platform needs the Power Platform Administrator role with a Power Apps for Office 365 license, and Power BI a Fabric Administrator with a Power BI or Fabric license, plus a first-run consent to Graph read permissions. Microsoft's get-started page for the Zero Trust Assessment asks for a Global Administrator for the first connection and consent, and several reader and administrator roles afterward, while also saying later runs can use Global Reader. Test which applies before you write the run book. Microsoft's documentation doesn't discuss government clouds; the 3.1.0 source has an Environment parameter, and a GCC tenant uses the default Global value with the commercial endpoints. Confirm the run in your own cloud.`,
+Read-only describes behavior, not privilege. ScubaGear needs Global Reader for most products, but Power Platform needs the Power Platform Administrator role with a Power Apps for Office 365 license, and Power BI a Fabric Administrator with a Power BI or Fabric license, plus a first-run consent to Graph read permissions. Microsoft Learn's pages for the Zero Trust Assessment ask for a consent administrator, such as a Cloud Application Administrator, for the first connection, and reader roles afterward, preferably Global Reader, with SharePoint Administrator for the SharePoint commands. Test the role set before you write the run book. Microsoft's documentation doesn't discuss government clouds; the 3.1.0 source has an Environment parameter, and a GCC tenant uses the default Global value with the commercial endpoints. Confirm the run in your own cloud.`,
   "Book 11, Chapter 05 — ScubaGear and Microsoft's Zero Trust Assessment, \"The two tools at a glance,\" \"ScubaGear,\" \"The Zero Trust Assessment.\"");
 }
 
@@ -834,7 +834,7 @@ Logging. M-26-14 requires logs that identify the identity used for operations an
     ["Recorded each run", "Tool version, configuration file hash, organization", "Tool version; review before comparing across versions"],
     ["Evidence file", "ScubaResults_{UUID}.json: hashed and copied only", "zt-export\\ZeroTrustAssessmentReport.json"],
     ["Human views", "BaselineReports.html; ActionPlan.csv (failing SHALLs)", "ZeroTrustAssessmentReport.html; a classic report"],
-    ["Watch for", "Config file holds annotations, omissions with expiry, exclusions", "A community project; can exceed 24 hours; don't stop it"],
+    ["Watch for", "Config file holds annotations, omissions with expiry, exclusions", "A community project; runtime varies; 24-hour default timeout"],
   ], { fontSize: 12.5, limit: 5.2 });
   callout(s, "Goggles", 5.05, 1.3, "FaPlugCircleXmark", HEX.amber, "A stated gap: ",
     "ScubaGoggles reached 1.0.0, but the program's adapter registry has no ScubaGoggles entry, so Workspace evidence isn't in the chain yet.");

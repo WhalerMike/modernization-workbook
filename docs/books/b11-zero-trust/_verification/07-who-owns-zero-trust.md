@@ -18,6 +18,7 @@ Writer W4. New chapter (no direct source page); built on the pattern of Book 09 
 | 10 | CIO designates SAISO, maintains policy, reports to agency head; CIO and AOs allocate resources | CIO role | verified | SP 800-37r2 App. D |
 | 11 | CISO = SAISO, carries out CIO security responsibilities, liaison to AOs, system owners, CCPs, SSOs | CISO role | verified | SP 800-37r2 App. D |
 | 12 | ZTA report and export folder contain sensitive info threat actors could use; share only with authorized personnel | CISO role | verified | Learn ZTA get-started |
+| 12a | Rechecked Dec 8, 2026: Learn now says reports, exports and diagnostics can contain tenant configuration and personal information; limit access; remove when no longer needed. "Authorized personnel" is gone; text corrected, earlier wording kept. Learn now also says consent is arranged by an authorized administrator and runs use Global Reader | CISO role; notes | verified | Learn ZTA get-started (updated Nov 15, 2026) |
 | 13 | Source said "both tools' documentation" says this | CISO role | corrected | Only Microsoft's ZTA docs say it; ScubaGear handling stated as the program's rule |
 | 14 | System security officer role (plans, change impact) | ISSO | verified | SP 800-37r2 App. D |
 | 15 | M-22-09 organizes goals by CISA's five pillars and three cross-cutting themes | Pillar owners | verified | M-22-09 §III intro |
