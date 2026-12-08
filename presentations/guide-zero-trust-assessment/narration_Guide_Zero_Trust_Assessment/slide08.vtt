@@ -10,60 +10,60 @@ The report and export hold tenant
 information an attacker could use.
 
 3
-00:00:06.125 --> 00:00:10.823
-Learn says to share them only with authorized
-personnel, store the report securely,
+00:00:06.125 --> 00:00:09.032
+Microsoft Learn says to
+limit access to the output
 
 4
-00:00:10.823 --> 00:00:14.500
-and delete the generated folder
-when the assessment is complete.
+00:00:09.032 --> 00:00:11.800
+folder and to remove it
+when it's no longer needed.
 
 5
-00:00:14.500 --> 00:00:18.537
+00:00:11.800 --> 00:00:15.837
 The tool's guide adds that exports and
 logs can hold personal information,
 
 6
-00:00:18.537 --> 00:00:23.037
+00:00:15.837 --> 00:00:20.337
 and that deleting the report folder doesn't
 remove the PowerShell logging folder.
 
 7
-00:00:23.037 --> 00:00:27.738
+00:00:20.337 --> 00:00:25.037
 So open a clean PowerShell session on
 a dedicated host inside the boundary.
 
 8
-00:00:27.738 --> 00:00:31.935
-Learn says PowerShell seven; the
-tool's guide asks for seven point six,
+00:00:25.037 --> 00:00:28.869
+Learn and the tool's guide both
+ask for PowerShell seven point six,
 
 9
-00:00:31.935 --> 00:00:33.850
-for its pinned Exchange module.
+00:00:28.869 --> 00:00:30.713
+for the pinned Exchange module.
 
 10
-00:00:33.850 --> 00:00:36.875
+00:00:30.713 --> 00:00:33.737
 Install and pin the version
 the decision record names.
 
 11
-00:00:36.875 --> 00:00:39.602
+00:00:33.737 --> 00:00:36.464
 Create a new, empty report
 folder for each run,
 
 12
-00:00:39.602 --> 00:00:43.213
+00:00:36.464 --> 00:00:40.075
 restricted to the run account
 and the evidence custodians.
 
 13
-00:00:43.213 --> 00:00:47.807
+00:00:40.075 --> 00:00:44.670
 In step ten, the unaltered export
 moves into the evidence repository,
 
 14
-00:00:47.807 --> 00:00:51.120
+00:00:44.670 --> 00:00:47.980
 the copy is hashed, and the
 local folder is deleted.

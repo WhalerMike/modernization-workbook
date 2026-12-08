@@ -5,61 +5,66 @@ WEBVTT
 Unit 4 is the run itself.
 
 2
-00:00:02.175 --> 00:00:05.237
-On a large tenant it can take
-more than twenty-four hours,
+00:00:02.175 --> 00:00:06.136
+Microsoft says the runtime varies with
+the tenant's size and throttling;
 
 3
-00:00:05.237 --> 00:00:07.063
-and Microsoft says not to stop it.
+00:00:06.136 --> 00:00:08.408
+the default timeout is twenty-four hours,
 
 4
-00:00:07.063 --> 00:00:11.228
+00:00:08.408 --> 00:00:12.887
+and the progress dashboard and diagnostic
+files show whether it's still working.
+
+5
+00:00:12.887 --> 00:00:17.053
 The disable-telemetry switch suppresses
 the tool's one telemetry event,
 
-5
-00:00:11.228 --> 00:00:12.825
+6
+00:00:17.053 --> 00:00:18.650
 which carries the tenant I D.
 
-6
-00:00:12.825 --> 00:00:16.787
+7
+00:00:18.650 --> 00:00:22.612
 Whether to use it is the see-so's
 decision, written in the decision record.
 
-7
-00:00:16.787 --> 00:00:19.913
+8
+00:00:22.612 --> 00:00:25.738
 The no-browser switch keeps the
 report from opening on screen.
 
-8
-00:00:19.913 --> 00:00:24.665
+9
+00:00:25.738 --> 00:00:30.490
 As soon as the run ends, before
 anyone opens or copies a file,
 
-9
-00:00:24.665 --> 00:00:27.338
+10
+00:00:30.490 --> 00:00:33.163
 hash the export, S H A two fifty-six.
 
-10
-00:00:27.338 --> 00:00:30.649
+11
+00:00:33.163 --> 00:00:36.475
 That hash is what later shows
 the output wasn't changed.
 
-11
-00:00:30.649 --> 00:00:33.466
+12
+00:00:36.475 --> 00:00:39.291
 And if the run fails,
 capture a support package
 
-12
-00:00:33.466 --> 00:00:35.838
+13
+00:00:39.291 --> 00:00:41.663
 in the same session, before you close it.
 
-13
-00:00:35.838 --> 00:00:37.761
+14
+00:00:41.663 --> 00:00:43.587
 The guide's Step 5 has the command,
 
-14
-00:00:37.761 --> 00:00:41.330
+15
+00:00:43.587 --> 00:00:47.160
 and says to write the package
 to a separate protected folder.

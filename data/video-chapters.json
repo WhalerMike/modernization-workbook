@@ -12385,35 +12385,35 @@
    "Consent once, run as a reader: who does what"
   ],
   [
-   388,
+   384,
    "Step 2: a clean host and a protected output folder"
   ],
   [
-   443,
+   436,
    "Step 4: connect in the GCC tenant"
   ],
   [
-   489,
+   481,
    "Step 5: run it, then hash the export first"
   ],
   [
-   541,
+   539,
    "Steps 6 and 7: a skipped test is not a failed control"
   ],
   [
-   600,
+   598,
    "Step 8: the closure register routes every finding"
   ],
   [
-   660,
+   658,
    "Step 9: reconcile through the setting and the control"
   ],
   [
-   717,
+   715,
    "Step 10: re-run, compare and seal the evidence"
   ],
   [
-   773,
+   771,
    "Dangers, open questions and where training starts"
   ]
  ],
@@ -19963,7 +19963,7 @@
    "Why: read-only, but privileged, and its output is a map"
   ],
   [
-   83,
+   82,
    "What you'll be able to do in Module 2"
   ],
   [
@@ -19991,23 +19991,23 @@
    "Unit 4: the run, then hash the export first"
   ],
   [
-   403,
+   409,
    "Lab 2, steps 1 to 3: host, consent, review the grant"
   ],
   [
-   457,
+   463,
    "Lab 2, steps 4 to 6: connect, run, hash, back out"
   ],
   [
-   504,
+   510,
    "The federal requirement and evidence for Module 2"
   ],
   [
-   555,
+   561,
    "Check yourself: two questions on Module 2"
   ],
   [
-   594,
+   602,
    "Summary: a safe run, hashed before it's opened"
   ]
  ],

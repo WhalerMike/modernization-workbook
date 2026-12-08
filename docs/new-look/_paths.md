@@ -21,7 +21,7 @@
     <li class="nl-card nl-type-learning-path">
       <p class="nl-card-title" role="heading" aria-level="3"><a href="../training/zero-trust-assessment/index.html">The Zero Trust Assessment as Evidence</a></p>
       <p class="nl-card-desc">Four modules: what the assessment is and isn&#x27;t, running it safely, turning its results into a closure register, and reconciling and re-running it, with labs on fixtures and in your own test tenant</p>
-      <ul class="nl-card-meta" aria-label="Details"><li>4 modules</li><li>3 hr reading</li><li>46 min of video</li></ul>
+      <ul class="nl-card-meta" aria-label="Details"><li>4 modules</li><li>3 hr reading</li><li>47 min of video</li></ul>
     </li>
   </ul>
   <p class="nl-more"><a href="index.html?includes=Learning+path#browse">All 21 learning paths</a> · each a short series of modules, in order, with a lab you run on a laptop and one you can repeat in a test tenant</p>
