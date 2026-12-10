@@ -10,9 +10,9 @@ hide-description: true
 ## Week 1: the authorization picture
 
 - [For the Authorizing Official: Evidence over Attestation](../../books/guides/brief-authorizing-official.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
-- [Book 14 — Federal Compliance & Authorization](../../books/b14-compliance/index.md) (Book, 21 chapters, about 8 hr 8 min). Why every control needs proof, not a promise: the federal clock, the Moderate baseline and the crosswalk, closure with proof, the program-management, contingency, supply-chain, privacy and training controls, who owns compliance, and the….
+- [Book 14 — Federal Compliance & Authorization](../../books/b14-compliance/index.md) (Book, 21 chapters, about 8 hr 9 min). Why every control needs proof, not a promise: the federal clock, the Moderate baseline and the crosswalk, closure with proof, the program-management, contingency, supply-chain, privacy and training controls, who owns compliance, and the….
 
-*Milestone 1: about 8 hr 11 min.*
+*Milestone 1: about 8 hr 12 min.*
 
 ## Week 2: evidence over attestation
 
@@ -34,5 +34,5 @@ hide-description: true
 
 *Milestone 4: about a short read.*
 
-**Whole plan:** about 29 hr 50 min of reading and video, plus the labs.
+**Whole plan:** about 29 hr 51 min of reading and video, plus the labs.
 
