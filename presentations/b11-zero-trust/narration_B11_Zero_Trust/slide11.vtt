@@ -1,78 +1,82 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.050
+00:00:00.100 --> 00:00:03.200
 Then run the assessment,
 and keep the evidence clean.
 
 2
-00:00:03.050 --> 00:00:07.075
+00:00:03.200 --> 00:00:07.063
 A few things are decided before either
 tool touches a production tenant.
 
 3
-00:00:07.075 --> 00:00:11.525
+00:00:07.063 --> 00:00:10.987
 Scope comes from the BOD
 25-01 tenant inventory.
 
 4
-00:00:11.525 --> 00:00:15.002
+00:00:10.987 --> 00:00:14.324
 Each tool gets its own dedicated
 host inside the boundary,
 
 5
-00:00:15.002 --> 00:00:18.913
+00:00:14.324 --> 00:00:18.076
 because their dependencies conflict,
 and its own reader account.
 
 6
-00:00:18.913 --> 00:00:21.178
+00:00:18.076 --> 00:00:20.211
 Output is handled as controlled data,
 
 7
-00:00:21.178 --> 00:00:25.051
+00:00:20.211 --> 00:00:23.862
 and the assessment accounts belong
 in the agency's logging plan.
 
 8
-00:00:25.051 --> 00:00:29.081
+00:00:23.862 --> 00:00:27.563
 For ScubaGear, the configuration
 file is the exception record:
 
 9
-00:00:29.081 --> 00:00:32.337
+00:00:27.563 --> 00:00:30.551
 omissions with a rationale
 and an expiration date.
 
 10
-00:00:32.337 --> 00:00:35.670
+00:00:30.551 --> 00:00:33.604
 It's versioned, and its hash
 is recorded with every run,
 
 11
-00:00:35.670 --> 00:00:37.412
+00:00:33.604 --> 00:00:35.200
 along with the tool version.
 
 12
-00:00:37.412 --> 00:00:42.488
+00:00:35.200 --> 00:00:39.937
 The results file is never renamed
 or edited, only hashed and copied.
 
 13
-00:00:42.488 --> 00:00:45.875
-The Zero Trust Assessment can
-take more than a day to run.
+00:00:39.937 --> 00:00:41.707
+For the Zero Trust Assessment,
 
 14
-00:00:45.875 --> 00:00:50.586
+00:00:41.707 --> 00:00:45.388
+Microsoft Learn says the run time
+varies with the tenant's size.
+
+15
+00:00:45.388 --> 00:00:49.984
 And one caution: install the program's
 toolkit only from its own repository,
 
-15
-00:00:50.586 --> 00:00:54.613
+16
+00:00:49.984 --> 00:00:53.913
 because a public Python package
 with the same name is unrelated.
 
-16
-00:00:54.613 --> 00:00:56.900
+17
+00:00:53.913 --> 00:00:56.140
 Next, ingesting the evidence.

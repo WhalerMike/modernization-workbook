@@ -211,18 +211,18 @@ And no federal document defines a Zero Trust score, or requires a maturity stage
   icon(s, "FaListCheck", 8.0, 1.68, 0.6, HEX.teal);
   txt(s, "Policies head", "50 Microsoft 365 policies", { x: 8.75, y: 1.68, w: 3.9, h: 0.6, bold: true, color: HEX.teal, fontSize: 17, fontFace: "Cambria", valign: "middle" });
   txt(s, "Policies list", bullets([
-    "Entra ID: 20 of the baseline's 30; Exchange Online: 10 of 40",
-    "Defender 8; Power Platform, SharePoint, Teams 4 each",
+    "Entra ID: 20 of the 2.0.0 baseline's 34; Exchange Online: 10 of 12",
+    "Defender 8 (now Security Suite); Power Platform, SharePoint, Teams 4 each",
     "Google Workspace policies due December 1, 2026",
     "SaaS only: Azure subscriptions and on-premises AD are out",
   ], 13.5), { x: 8.0, y: 2.42, w: 4.6, h: 2.55, paraSpaceAfter: 6 });
   callout(s, "Substantive", 5.3, 1.2, "FaClipboardCheck", HEX.amber, "Half the actions are administrative: ",
     "inventory, deployment and explanations take days. Actions 3 to 5, implementing the policies, keeping up and baselining new tenants, are architecture, and they're what the directive exists for.");
-  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024), Required Configurations page, Implementation Guidance (updated July 27, 2026); ScubaGear v1.8.0 baselines; ScubaGoggles releases. Book 11, Chapter 04.");
+  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024), Required Configurations page, Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines; ScubaGoggles releases. Book 11, Chapter 04.");
   narrate(s,
 `BOD 25-01 is narrower and more concrete. CISA issued it on December 17, 2024, for every production cloud tenant with a finalized SCuBA baseline. It has six required actions: inventory the tenants by February 21, 2025; deploy the SCuBA tools and report by April 25; implement the mandatory policies by June 20; keep up with updates; baseline every new tenant before its ATO; and explain deviations with each report.
 
-The mandatory list is a subset of the baselines. For Microsoft 365, CISA's Required Configurations page lists 50 policies; in Entra ID, that's 20 of the 30 in ScubaGear's baseline. Google Workspace is now in scope too, with its policies due December 1, 2026. CISA's guidance limits scope to software as a service, so Azure subscriptions are out even when they share the tenant, and on-premises Active Directory is untouched.
+The mandatory list is a subset of the baselines. For Microsoft 365, CISA's Required Configurations page lists 50 policies; in Entra ID, that's 20 of the 34 in ScubaGear 2.0.0's baseline. Google Workspace is now in scope too, with its policies due December 1, 2026. CISA's guidance limits scope to software as a service, so Azure subscriptions are out even when they share the tenant, and on-premises Active Directory is untouched.
 
 Inventory, deployment and explanations take days. Implementing the policies is architecture, and that's what the directive exists for.`,
   "Book 11, Chapter 04 — SCuBA and BOD 25-01.");
@@ -235,8 +235,8 @@ Inventory, deployment and explanations take days. Implementing the policies is a
   const cmp = [
     ["Question", "Does the tenant meet the federal baseline?", "How mature against Zero Trust guidance?"],
     ["Owner", "CISA; the tool BOD 25-01 names", "Microsoft staff; a community project, unsupported"],
-    ["Version", "1.8.0, May 7, 2026; 2.0.0 in preview", "3.1.0, October 20, 2026; 364 tests"],
-    ["Runs in", "Windows PowerShell 5.1", "PowerShell 7"],
+    ["Version", "2.0.0, October 22, 2026 (was 1.8.0)", "3.1.0, October 20, 2026; 364 tests"],
+    ["Runs in", "Windows PowerShell 5.1", "PowerShell 7.6 or later"],
     ["Finding", "Policy ID; SHALL or SHOULD", "Numeric test ID; High, Medium, Low"],
   ];
   s.addTable([head(["", "ScubaGear", "Zero Trust Assessment"]), ...cmp.map((r) => [{ text: r[0], options: { bold: true, color: HEX.navy } }, { text: r[1] }, { text: r[2] }])],
@@ -252,9 +252,9 @@ Inventory, deployment and explanations take days. Implementing the policies is a
   ], 13.5), { x: 8.0, y: 2.42, w: 4.6, h: 2.55, paraSpaceAfter: 6 });
   callout(s, "Both", 5.3, 1.2, "FaCodeBranch", HEX.teal, "Run both; reconcile at the control: ",
     "match findings through the tenant setting and its NIST SP 800-53 control, never tool to tool. Both outputs map where the tenant is weak, so keep them inside the boundary.");
-  sources(s, "Sources: ScubaGear v1.8.0 README and baselines; PowerShell Gallery; Zero Trust Assessment 3.1.0 release, source and repository README; Microsoft Learn — Zero Trust Assessment. Book 11, Chapters 05 and 09.");
+  sources(s, "Sources: ScubaGear v2.0.0 README and baselines; PowerShell Gallery; Zero Trust Assessment 3.1.0 release, source and repository README; Microsoft Learn — Zero Trust Assessment. Book 11, Chapters 05 and 09.");
   narrate(s,
-`Agencies run two free, read-only assessments of their Microsoft cloud, and often drop one because it covers identity. They answer different questions. ScubaGear is CISA's tool, and asks whether the tenant meets the federal baseline. Version 1.8.0 shipped May 7, 2026, with 2.0.0 in preview. Microsoft's Zero Trust Assessment asks how mature the environment is against Microsoft's guidance. Release 3.1.0 shipped October 20, 2026, with 364 tests. It's a community project maintained by Microsoft employees, not an official product, and no Microsoft support program covers it.
+`Agencies run two free, read-only assessments of their Microsoft cloud, and often drop one because it covers identity. They answer different questions. ScubaGear is CISA's tool, and asks whether the tenant meets the federal baseline. Version 2.0.0 shipped October 22, 2026, replacing the Defender baseline with a Security Suite baseline. Microsoft's Zero Trust Assessment asks how mature the environment is against Microsoft's guidance. Release 3.1.0 shipped October 20, 2026, with 364 tests. It's a community project maintained by Microsoft employees, not an official product, and no Microsoft support program covers it.
 
 They overlap on Entra ID identity and, in 3.1.0, on Defender threat policies. Only ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, and 22 of the 50 mandatory policies sit in those four products. Dropping ScubaGear leaves mandatory policies unassessed and stops the reporting the directive requires.
 
@@ -314,7 +314,7 @@ And every provider's tool answers for its own platform. AWS says its NIST standa
     txt(s, `Gate ${i + 1} text`, [{ text: `${c[0]} — `, options: { bold: true, color: c[2] } }, { text: c[1] }],
       { x: x + 0.22, y: 4.88, w: 3.55, h: 1.44, fontSize: 14, valign: "middle" });
   });
-  sources(s, "Sources: OMB M-22-09; NIST SP 800-37 Rev. 2, Appendix D; CISA BOD 25-01; ScubaGear v1.8.0 configuration file documentation; OMB M-26-14. Book 11, Chapter 07.");
+  sources(s, "Sources: OMB M-22-09; NIST SP 800-37 Rev. 2, Appendix D; CISA BOD 25-01; ScubaGear v2.0.0 configuration file documentation; OMB M-26-14. Book 11, Chapter 07.");
   narrate(s,
 `Who owns it? Every pillar already has an owner. What most agencies lack is an owner for the posture itself. M-22-09 required each agency to designate a zero trust strategy implementation lead within 30 days, and many will give this role to that person.
 
@@ -338,7 +338,7 @@ Exceptions split on time. An omission with an expiration date is a CISO decision
   ]);
   callout(s, "Thermometer", 5.25, 1.25, "FaChartLine", HEX.amber, "A thermometer isn't a treatment plan: ",
     "ScubaGear measures deviation and closes none. Run it as the program before the architecture exists and it reports the same growing list to CISA, faithfully, indefinitely.");
-  sources(s, "Sources: CISA BOD 25-01 and Implementation Guidance; NIST SP 800-37 Rev. 2; ScubaGear v1.8.0 Exchange Online baseline; Microsoft Learn — Zero Trust Assessment. Book 11, Chapter 08.");
+  sources(s, "Sources: CISA BOD 25-01 and Implementation Guidance; NIST SP 800-37 Rev. 2; ScubaGear v2.0.0 Exchange Online baseline; Microsoft Learn — Zero Trust Assessment. Book 11, Chapter 08.");
   narrate(s,
 `How do you get there? First, close before you assess. Agencies met BOD 25-01's early dates: tenants inventoried, ScubaGear deployed and reporting. Many now treat that as the answer. But ScubaGear measures deviation from a baseline; it doesn't close any, and neither does the Zero Trust Assessment. A thermometer that reports a fever every day isn't a treatment plan.
 
@@ -369,7 +369,7 @@ Meanwhile, route every current finding to exactly one response: a configuration 
   ], 14);
   callout(s, "Toolkit", 5.4, 1.1, "FaTriangleExclamation", HEX.red, "Install the toolkit only from the program's repository: ",
     "never “pip install fmp.” The fmp package on the public index is an unrelated import formatter, and it would run someone else's code on a host holding tenant data.");
-  sources(s, "Sources: ScubaGear v1.8.0 documentation (dependencies, configuration file, reports); BOD 25-01 Implementation Guidance; Zero Trust Assessment guide; OMB M-26-14; CISA Logging Reference Architecture; PyPI. Book 11, Chapter 09.");
+  sources(s, "Sources: ScubaGear v2.0.0 documentation (dependencies, configuration file, reports); BOD 25-01 Implementation Guidance; Zero Trust Assessment guide; OMB M-26-14; CISA Logging Reference Architecture; PyPI. Book 11, Chapter 09.");
   narrate(s,
 `Then run the assessment and keep the evidence. Five things are decided before either tool touches a production tenant. Scope comes from the BOD 25-01 tenant inventory. The host is a dedicated Windows machine inside the authorization boundary, a separate one for each tool, because their dependencies conflict. Each tool gets a reader account, with consent granted once, separately. Output is handled as controlled data. And the assessment accounts belong in the M-26-14 Agency Logging Plan, due 90 days after CISA's August 20 reference architecture.
 
@@ -457,7 +457,7 @@ Anything not fixed and not excepted becomes a plan of action and milestones item
   });
   callout(s, "Next", 5.15, 1.4, "FaClipboardCheck", HEX.navy, "Next step, no procurement: ",
     "find out which pillar evidence can be re-run without the operator's help, since every no marks the adoption boundary, and put the assessment hosts and accounts in the Agency Logging Plan now.");
-  sources(s, "Sources: CISA BOD 25-01 and Required Configurations; ScubaGear v1.8.0 configuration file; NIST SP 800-37 Rev. 2; OMB M-26-14. Book 11, Chapters 02, 06, 07, 08, 09 and 10.");
+  sources(s, "Sources: CISA BOD 25-01 and Required Configurations; ScubaGear v2.0.0 configuration file; NIST SP 800-37 Rev. 2; OMB M-26-14. Book 11, Chapters 02, 06, 07, 08, 09 and 10.");
   narrate(s,
 `So, four decisions.
 
@@ -485,7 +485,7 @@ Unify first, assess second, and let named people make the decisions the evidence
   const src = [
     "Executive Order 14028 (May 12, 2021).  ·  OMB M-22-09 (January 26, 2022); M-26-14 (May 22, 2026; rescinds M-21-31); OMB memoranda index.",
     "CISA: Zero Trust Maturity Model v2.0 (April 2023) and its archived landing page; BOD 23-01; BOD 25-01 (December 17, 2024), Required Configurations, Implementation Guidance (July 27, 2026); Logging Reference Architecture.",
-    "CISA SCuBA: ScubaGear v1.8.0 (README, baselines, parameters, permissions, configuration file, reports, output schema, SP 800-53 mappings); ScubaGoggles v1.0.0; ScubaConnect.",
+    "CISA SCuBA: ScubaGear v2.0.0 (README, baselines, parameters, permissions, configuration file, reports, output schema, SP 800-53 mappings); ScubaGoggles v1.0.0; ScubaConnect.",
     "Microsoft: Zero Trust Assessment 3.1.0 (release, source, repository guide); Microsoft Learn — Zero Trust Assessment, continuous access evaluation, PIM, emergency access, government feature availability.",
     "NIST SP 800-207; SP 800-53 Rev. 5 (release 5.2.0) and SP 800-53B; SP 800-37 Rev. 2; SP 1800-35; OSCAL.  ·  FedRAMP Consolidated Rules for 2026 and Key Security Indicators.",
     "Cyber Safety Review Board, Summer 2023 Exchange Online intrusion (March 20, 2024).  ·  CISA and FBI AA23-039A (ESXiArgs).  ·  Microsoft Threat Intelligence and NVD, CVE-2024-37085.",
