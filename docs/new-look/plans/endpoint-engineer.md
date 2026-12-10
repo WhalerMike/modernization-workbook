@@ -9,9 +9,9 @@ hide-description: true
 
 ## Week 1: devices and endpoints
 
-- [Book 05 — Devices & Endpoints](../../books/b05-devices/index.md) (Book, 11 chapters, about 6 hr 49 min). Group Policy to Intune and Azure Arc: why the policy model can't move as it is, what replaces it, who owns the endpoint, and how to migrate.
+- [Book 05 — Devices & Endpoints](../../books/b05-devices/index.md) (Book, 11 chapters, about 6 hr 50 min). Group Policy to Intune and Azure Arc: why the policy model can't move as it is, what replaces it, who owns the endpoint, and how to migrate.
 
-*Milestone 1: about 6 hr 49 min.*
+*Milestone 1: about 6 hr 50 min.*
 
 ## Week 2: the Intune and Arc tracks
 
@@ -34,5 +34,5 @@ hide-description: true
 
 *Milestone 4: about 3 hr 7 min.*
 
-**Whole plan:** about 13 hr 30 min of reading and video, plus the labs.
+**Whole plan:** about 13 hr 31 min of reading and video, plus the labs.
 

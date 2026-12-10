@@ -23,10 +23,10 @@ hide-description: true
 
 ## Week 3: Zero Trust as a program
 
-- [Book 11 — Zero Trust & Assessment](../../books/b11-zero-trust/index.md) (Book, 11 chapters, about 4 hr 28 min). Why Zero Trust is a property of the whole agency, not a product: what the mandates actually require, how SCuBA and the assessment tools fit, who owns it, and how to assess honestly and turn the findings into a program.
+- [Book 11 — Zero Trust & Assessment](../../books/b11-zero-trust/index.md) (Book, 11 chapters, about 4 hr 29 min). Why Zero Trust is a property of the whole agency, not a product: what the mandates actually require, how SCuBA and the assessment tools fit, who owns it, and how to assess honestly and turn the findings into a program.
 - [The Zero Trust Assessment as Evidence](../../training/zero-trust-assessment/index.md) (Learning path, 4 modules, 3 hr 47 min). Four modules: what the assessment is and isn't, running it safely, turning its results into a closure register, and reconciling and re-running it, with labs on fixtures and in your own test tenant.
 
-*Milestone 3: about 8 hr 15 min.*
+*Milestone 3: about 8 hr 16 min.*
 
 ## Week 4: people and change
 
@@ -35,5 +35,5 @@ hide-description: true
 
 *Milestone 4: about 12 hr 37 min.*
 
-**Whole plan:** about 30 hr 42 min of reading and video, plus the labs.
+**Whole plan:** about 30 hr 43 min of reading and video, plus the labs.
 

@@ -29,7 +29,7 @@ The code behind the guide's [G10 Audit, insider risk and communication complianc
 ## Narrated tour
 {{< fmw-video DW_IP_07_Audit_Synthetic_Events_Narrated >}}
 
-[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_07_Audit_Synthetic_Events.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_07_Audit_Synthetic_Events_Narrated.pptx) (about 8 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-07-audit-synthetic-events/DW_IP_07_Audit_Synthetic_Events_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-07-audit-synthetic-events/DW_IP_07_Audit_Synthetic_Events_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
+[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/DW_IP_07_Audit_Synthetic_Events.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/DW_IP_07_Audit_Synthetic_Events_Narrated.pptx) (about 8 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-07-audit-synthetic-events/DW_IP_07_Audit_Synthetic_Events_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-07-audit-synthetic-events/DW_IP_07_Audit_Synthetic_Events_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
 :::
 
 <!-- tour:end -->
