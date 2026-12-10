@@ -3248,6 +3248,241 @@ editions:
       developer-workbooks/ticket-to-machine:
         changes:
           - "Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release (#986)"
+  - id: edition-2026.12.3
+    date: 2026-12-10
+    commit: 82fd629babd7d715b9cab5e5c30f9da9a820ca8e
+    summary: "Zero Trust Assessment decks re-recorded after Learn's Nov 15 revision; Book 11 decks on ScubaGear 2.0.0; zta-results kit -Detail digest; Security Update Guide intake in Book 12; Connect Sync diagnosis; SP 800-78-5 and M-21-30 citations."
+    units:
+      b00-orientation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b01-transformation-arc:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b02-identity:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Connect Sync: diagnose an object that isn't syncing (#999)"
+      b03-hr-identity:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b04-access:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b05-devices:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b06-data-platform:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b07-pki:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Cite SP 800-78-5 (PIV algorithms) and OMB M-21-30 (critical software) (#992)"
+      b08-ddi:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b09-network:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b10-cloud-boundary:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b11-zero-trust:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "ZTA: Learn's Nov 15 revision in Book 11, training and decks; add to the Microsoft Practice Crosswalk (#995)"
+          - "Book 11 decks: ScubaGear 2.0.0, re-recorded (#1001)"
+      b12-security-operations:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Book 12 Ch06: read Microsoft's Security Update Guide as SI-5 intake; watch the cited CVE record as data (#998)"
+      b13-governance:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b14-compliance:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Cite SP 800-78-5 (PIV algorithms) and OMB M-21-30 (critical software) (#992)"
+      b15-day2-operations:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Connect Sync: diagnose an object that isn't syncing (#999)"
+      b16-people:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b17-ai-identity:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b18-application-modernization:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b19-developer-workbook:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      b20-information-protection:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/ansible-configuration-automation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/arc-track-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/attribute-driven-migration-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/attribute-driven-migration:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/azure-security-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/brief-authorizing-official:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/brief-chco:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/brief-cio:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/brief-ciso:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/charter-sign-off-sheet:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/cisco-sdwan-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/cyberark-certificate-lifecycle:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/daily-checks-dashboard-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/defender-xdr-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/dp-consolidation-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/dp-consolidation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/effective-meetings:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/github-enterprise-server-on-hyper-v:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/global-secure-access-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/gmsa-quick-create:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/hcm-entra-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/hr-driven-identity-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/infoblox-nios-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/information-protection-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Fix stale deck and status text after edition 2026.12.2 (#989)"
+      guides/intune-track-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/msa-request-pack:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/non-person-identity-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/non-person-identity-zero-trust-sase:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/one-page-ask:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/platform-host-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/privileged-access-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/provider-notices-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/service-account-migration:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Book 12 Ch06: read Microsoft's Security Update Guide as SI-5 intake; watch the cited CVE record as data (#998)"
+      guides/snow-sailpoint-integration-kit:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/snow-sailpoint-vendor-setup:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/ttm-servicenow-sailpoint:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/ttm-task-catalog:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      guides/zero-trust-assessment-implementation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "ZTA guide: correct the Learn statements after Learn's Nov 15 revision (#994)"
+          - "zta-results: -Detail digest of every finding's own text, beside the output folder (#996)"
+      developer-workbooks/application-modernization:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/azure-security:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/daily-checks:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/defender-xdr:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/global-secure-access:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/help-desk-automation:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/hr-driven-identity:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/information-protection:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Fix stale deck and status text after edition 2026.12.2 (#989)"
+      developer-workbooks/non-person-identity:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Book 12 Ch06: read Microsoft's Security Update Guide as SI-5 intake; watch the cited CVE record as data (#998)"
+      developer-workbooks/privileged-access:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/provider-notices:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/sql-server-identity:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+      developer-workbooks/ticket-to-machine:
+        changes:
+          - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
+          - "Ticket to Machine: Node.js 24 or later (LTS), not 18 (#991)"
 # (scripts/cut_edition.py adds each new edition at the end of the list above.)
 
 # Releases that aren't editions (kits, video sets), listed on the Archive page.

@@ -308,10 +308,11 @@ R = does it; A = accountable; C = consulted; I = informed.
 
 ## Version and revision history {#version-history}
 
-**Version 1.2**, in [edition 2026.12.2](../../about/archive.md#edition-2026-12-2) (December 6, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/github-enterprise-server-on-hyper-v.md).
+**Version 1.3**, in [edition 2026.12.3](../../about/archive.md#edition-2026-12-3) (December 10, 2026). Every edition is kept on the [Archive](../../about/archive.md) page; every change between editions is in the [commit history](https://github.com/WhalerMike/modernization-workbook/commits/main/docs/books/guides/github-enterprise-server-on-hyper-v.md).
 
 | Version | Edition | Date | Changes |
 |---|---|---|---|
+| 1.3 | [2026.12.3](../../about/archive.md#edition-2026-12-3) | 2026-12-10 | Record edition 2026.12.2: the 8 re-recorded decks ([#988](https://github.com/WhalerMike/modernization-workbook/pull/988)) |
 | 1.2 | [2026.12.2](../../about/archive.md#edition-2026-12-2) | 2026-12-06 | Record edition 2026.12.1: every deck with a video, and the narration audio on a companion Release ([#986](https://github.com/WhalerMike/modernization-workbook/pull/986)) |
 | 1.1 | [2026.12.1](../../about/archive.md#edition-2026-12-1) | 2026-12-06 | Record edition 2026.12: 42 re-recorded decks, every published deck and the Word editions ([#983](https://github.com/WhalerMike/modernization-workbook/pull/983)) |
 | 1.0 | [2026.12](../../about/archive.md#edition-2026-12) | 2026-12-05 | WD-186: which Git server for which requirement, and GitHub Enterprise Server on Hyper-V (draft for Mike's approval) ([#883](https://github.com/WhalerMike/modernization-workbook/pull/883)); Approve: 131 waiting pages, WD-184, WD-185 (option 2) and WD-186 ([#887](https://github.com/WhalerMike/modernization-workbook/pull/887)); KSI baseline emptied: each held pairing names the control its indicator cites, or drops the KSI ([#888](https://github.com/WhalerMike/modernization-workbook/pull/888)); Approve all 293 waiting pages (Mike: "Approve all") ([#965](https://github.com/WhalerMike/modernization-workbook/pull/965)) |
