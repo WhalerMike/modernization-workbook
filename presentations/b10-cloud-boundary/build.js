@@ -190,23 +190,23 @@ Adoption is mandatory on January 1, 2027, and new Rev5 requests stop on June 11,
     tableOpts([3.9, 1.4, 1.4], { y: 1.55, fontSize: 13, rowH: [0.42, 0.5, 0.5, 0.5, 0.5] }));
   box(s, "Packages box", 7.6, 1.55, 5.15, 3.5, HEX.navyTint);
   icon(s, "FaLandmark", 7.85, 1.72, 0.6, HEX.navy);
-  txt(s, "Packages head", "Marketplace, October 21, 2026", { x: 8.6, y: 1.72, w: 4.05, h: 0.6, bold: true, color: HEX.navy, fontSize: 17, fontFace: "Cambria", valign: "middle" });
+  txt(s, "Packages head", "Marketplace, December 10, 2026", { x: 8.6, y: 1.72, w: 4.05, h: 0.6, bold: true, color: HEX.navy, fontSize: 17, fontFace: "Cambria", valign: "middle" });
   txt(s, "Packages list", bullets([
-    "MSO365MT (GCC): Certified, Class C (Moderate), 100 authorizations",
-    "MSO365MTA, the same name: In Process, Class D, 0 authorizations",
-    "How the two GCC packages relate: not stated",
-    "Plan for MSO365MTA as an open question, not a commitment",
+    "MSO365MTA (GCC): Certified October 19, 2026, Class D (High), 99 authorizations",
+    "MSO365MT, the Class C (Moderate) package: no longer listed",
+    "Microsoft: GCC and GCC High \u201chave FedRAMP Class D Certifications\u201d",
+    "Update any package or narrative that still says Class C",
   ], 13.5), { x: 7.85, y: 2.45, w: 4.75, h: 2.55, paraSpaceAfter: 6 });
   callout(s, "Axes", 5.3, 1.2, "FaTriangleExclamation", HEX.red, "A higher class doesn't restore a feature: ",
     "the exclusions are product decisions published per feature, not consequences of an impact level. Network connectivity is the largest documented loss: per-location assessments and network provider attribution.");
-  sources(s, "Sources: FedRAMP Marketplace, products.json (October 21, 2026); Microsoft Learn — network connectivity and assessment, Adoption Score, Office 365 CDN, informed network routing, Office 365 GCC service description. Book 10, Chapter 04.");
+  sources(s, "Sources: FedRAMP Marketplace, products.json (December 10, 2026); Microsoft Learn — FedRAMP offering, network connectivity and assessment, Adoption Score, Office 365 CDN, informed network routing, Office 365 GCC service description. Book 10, Chapter 04.");
   narrate(s,
 `Chapter 04 reads GCC from Microsoft's own documents. It's the worldwide service with a published list of exclusions, each one published in its own note, so each can be read, argued and asked about one line at a time. Network connectivity in the admin center, Adoption Score, the Office 365 CDN and informed network routing are all missing in GCC.
 
 The largest documented loss is the network connectivity layer: a daily assessment from 0 to 100 for each location, with 80 as the healthy baseline, and performance attributed to named network providers. A GCC agency funds its own measurement instead.
 
-On the Marketplace, read October 21, 2026, the GCC package, MSO365MT, is FedRAMP Certified at Class C, Moderate, with 100 authorizations. A second package with the identical name is In Process at Class D. But a higher class doesn't restore an excluded feature: the exclusions are product decisions published per feature, not consequences of an impact level.`,
-  "Book 10, Chapter 04 — GCC and the Commercial Feature Gap (The gaps form a list; What agencies verifiably lose; Microsoft is pursuing High for GCC; Impact level and feature availability are different axes).");
+On the Marketplace, read December 10, 2026, the GCC package is MSO365MTA, FedRAMP Certified at Class D, High, since October 19, 2026, with 99 authorizations; the Class C package, MSO365MT, is no longer listed, and Microsoft's FedRAMP page says GCC and GCC High have Class D certifications. But a higher class doesn't restore an excluded feature: the exclusions are product decisions published per feature, not consequences of an impact level.`,
+  "Book 10, Chapter 04 — GCC and the Commercial Feature Gap (The gaps form a list; What agencies verifiably lose; Microsoft 365 GCC is certified at High, and what that doesn't change; Impact level and feature availability are different axes).");
 }
 
 // ------------------------------------------------------------------ What 3
@@ -379,7 +379,7 @@ The 2026 rules add four scope arguments, each with a limit. And buy the capabili
   const s = D.content("How to do it", "Change the suite, keep the identity plane");
   tag(s, "How");
   const svc = [
-    ["Microsoft 365 GCC (MSO365MT)", "Class C (Moderate)"],
+    ["Microsoft 365 GCC (MSO365MTA)", "Class D (High)"],
     ["Google Workspace", "Class D (High)"],
     ["Gemini for Government", "Class B (Low)"],
     ["Zoom for Government", "Class C (Moderate)"],
@@ -454,7 +454,7 @@ A compensating narrative takes four sentences: what the control needs, what's un
     ["A1", "Exclusion list as data", "Extends CDS-CSO-SVC"],
     ["A2", "Exception path per feature", "The ExpressRoute model"],
     ["A3", "Network observability in GCC", "Or the named obstacle"],
-    ["A4", "The two GCC packages", "What Class D would change"],
+    ["A4", "The GCC package change", "What Class D does and doesn't lift"],
     ["A5", "Software outside the offering", "MAS-CSO-IIR guidance"],
     ["A6", "A trust center with an API", "CDS-CSO-UTC, CDS-TRC-PAC"],
     ["A7", "Change notices as a feed", "SCN-CSO-HRM, -HIS, -NOM"],
@@ -476,7 +476,7 @@ A compensating narrative takes four sentences: what the control needs, what's un
   narrate(s,
 `Appendix A turns all of this into requests. Three habits make a request hard to deflect: name one item, cite the basis with a link, and ask for data, not documents.
 
-Eight requests follow. Publish the per-feature exclusion list as data. Name the exception path for each feature. Restore the network observability layer in GCC, or publish the specific obstacle. Explain the two same-named GCC packages, and what Class D would and wouldn't change. List the agents and clients that sit outside the certified offering. Provide a FedRAMP-compatible trust center with programmatic access: on October 21, 2026, only 110 of 781 Marketplace listings had a trust-center entry, and none of the three Microsoft 365 government packages did. Deliver change notices as a JSON feed. And document the cryptographic modules for each service.
+Eight requests follow. Publish the per-feature exclusion list as data. Name the exception path for each feature. Restore the network observability layer in GCC, or publish the specific obstacle. Confirm that the Class D package replaces the Class C one, which package an agency's authorization should reference, and which exclusions Class D does and doesn't lift. List the agents and clients that sit outside the certified offering. Provide a FedRAMP-compatible trust center with programmatic access: on October 21, 2026, only 110 of 781 Marketplace listings had a trust-center entry, and none of the three Microsoft 365 government packages did. Deliver change notices as a JSON feed. And document the cryptographic modules for each service.
 
 Five of the eight rest on obligations the rules already place on providers. A documented no is evidence too.`,
   "Book 10, Appendix A — What to Ask a Cloud Provider For.");

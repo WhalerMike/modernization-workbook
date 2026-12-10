@@ -44,7 +44,7 @@ copy and adapt them into this book's `src/` as `ch02-…` (fix facts).
   each agency authorizes its own systems and "should never create a standalone authorization to operate for a cloud
   service offering"; FedRAMP stops accepting new Rev5 certification requests June 11, 2027; the end date for existing
   Rev5 certifications is not final ("likely no later than 2029"). Book 09 Ch03 and App C, Book 08 Ch03.
-- Microsoft 365 GCC (MSO365MT) is certified at Class C / Moderate on the Marketplace; a second listing pursues High.
+- Microsoft 365 GCC is certified at Class D / High on the Marketplace (MSO365MTA, October 19, 2026); the Class C / Moderate package MSO365MT is no longer listed (re-read Dec 10, 2026).
   Read `https://www.fedramp.gov/marketplace/products.json` for any status you state. INR isn't available to GCC
   Moderate (Book 08 App C, Book 09 Ch12).
 - OMB M-26-14 rescinded M-21-31 (logging). BOD 25-01 (SCuBA) covers cloud tenant configuration, not on-premises.

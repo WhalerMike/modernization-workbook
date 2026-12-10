@@ -77,3 +77,9 @@ Each Lab 2 step that was done only in a portal or by hand now has a command bloc
 | 2 | PEM to certificate store: the PowerShell lines are the ones verified locally for *Microsoft Automation, Module 4* (Unit 9 step 4) | Lab 2, step 1 | carried from verified source | `docs/training/_verification/ms-automation-arc.md`, claim 65 |
 | 3 | Graph PowerShell app-only sign-in by thumbprint, certificate in the user's store | Lab 2, step 1 | verified | Learn, Use app-only authentication with the Microsoft Graph PowerShell SDK |
 | 4 | An app role assignment grants an application permission; `Application.Read.All` and `AppRoleAssignment.ReadWrite.All`; not reviewed, effective immediately | Lab 2, step 2 | verified | Learn, Grant or revoke API permissions programmatically |
+
+## Re-check, December 10, 2026: the Microsoft 365 GCC package
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |

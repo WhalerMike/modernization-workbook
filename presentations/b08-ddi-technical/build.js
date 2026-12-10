@@ -764,7 +764,7 @@ Decision 1, the redirect-dns destination: a DDI resolver or forwarding proxy at 
     ["Azure Private DNS signing", "Not supported", "Not supported"],
     ["M365 informed network routing", "Not in GCC Moderate", "Not available"],
   ], { x: 5.2, fontSize: 11.5, firstColor: HEX.teal });
-  sources(s, "Sources: Infoblox release notes and press release (vendor); FedRAMP Marketplace FR2017257053, MSO365MT; FedRAMP Consolidated Rules 2026; Microsoft Learn — private endpoint zone values, INR; AWS VPC IPAM and FedRAMP scope. Book 08, Ch 08; App. C.");
+  sources(s, "Sources: Infoblox release notes and press release (vendor); FedRAMP Marketplace FR2017257053, MSO365MTA (formerly MSO365MT); FedRAMP Consolidated Rules 2026; Microsoft Learn — private endpoint zone values, INR; AWS VPC IPAM and FedRAMP scope. Book 08, Ch 08; App. C.");
   notes(s,
 `The policy plane isn't one box. It has three parts, which products package differently. An on-premises DNS and DHCP layer hosts the internal zones that replace AD DNS, serves recursion, and applies response policy zones and DNSSEC. Grid members answer from local copies, so the workbook's planning assumption is that changes converge in seconds, not milliseconds, and an emergency block must be verified on the members serving the affected clients. A management plane, increasingly a cloud service, holds the system of record and pushes it everywhere. And local resolvers and agents keep resolving from local state if management is unreachable. It's overlay, not replacement: Route 53 and Azure Private DNS still serve their zones.
 
@@ -1045,7 +1045,7 @@ srcSlide("Sources behind Part 2 — The control plane", [
   "Microsoft Learn (Ch 07): What is Azure Private DNS; Private Resolver overview, endpoints and rulesets; private endpoint DNS integration and zone values; autoregistration; Azure Architecture Center (Private Resolver; hybrid DNS); AKS DNS troubleshooting.",
   "Microsoft Learn: Configure DNS for Azure VNets; Azure Public DNS; Private Resolver PowerShell quickstart; Azure Virtual Network Manager IPAM  ·  Google Cloud: zones, server policies, response policies, internal ranges.",
   "AWS: \"Amazon VPC IPAM automates IP assignments from Infoblox IPAM,\" Nov. 17, 2025; VPC IPAM User Guide  ·  VMware VCF 9.1 DDI blog, May 15, 2026 (vendor)  ·  Infoblox Azure DNS integration limits (vendor).",
-  "Ch 08 and App. C: CISA Protective DNS Resolver; Infoblox release notes Nov. 2025–Jan. 2026 (vendor); FedRAMP Marketplace FR2017257053 and MSO365MT; AWS FedRAMP services in scope; Microsoft 365 informed network routing.",
+  "Ch 08 and App. C: CISA Protective DNS Resolver; Infoblox release notes Nov. 2025–Jan. 2026 (vendor); FedRAMP Marketplace FR2017257053 and MSO365MTA (formerly MSO365MT); AWS FedRAMP services in scope; Microsoft 365 informed network routing.",
   "Microsoft Learn (Ch 10): DnsServer module; Get/Set-DnsServerResourceRecord; Export-DnsServerZone; Export/Import-DhcpServer; Azure Private DNS FAQ; Azure DNS FAQ; Private Resolver troubleshooting; az dns-resolver forwarding-rule.",
   "Microsoft Learn (Ch 10): DHCP failover overview; Create, change or delete a virtual network; Azure VNet FAQ; Remove-DhcpServerInDC; Add-DnsServerConditionalForwarderZone; Resolve-DnsName.",
   "Microsoft Learn (Ch 11): AD security groups and privileged groups; protect DNS and private DNS zones; secure Azure DNS; DNS logging and diagnostics; Sentinel Windows DNS via AMA; DNS traffic; Azure DNS monitoring reference; dangling DNS.",

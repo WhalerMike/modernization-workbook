@@ -13,3 +13,9 @@ Sources: `index.md` itself. All sources accessed Oct 21, 2026.
 | 5 | Microsoft lists features as GA, Public Preview or Not Available | Opening paragraph | verified (added) | Microsoft Learn, "Cloud feature availability for US Government customers," <https://learn.microsoft.com/azure/security/fundamentals/feature-availability>. Note [^c00-azfeature]. |
 | 6 | "A feature can pass one check and fail another" | Opening paragraph | restated-as-design | Book's own framing, argued in Chapter 01. |
 | 7 | Review fix, Oct 21, 2026 (consistency): "three honest responses" became "three responses" and the paragraph now ends with "Going without the capability is also a legitimate outcome when someone decides it and records it." | Opening paragraph | restated-as-design (wording-only) | Matches Ch01 and Ch09. No new note. |
+
+## Re-check, December 10, 2026: the Microsoft 365 GCC package
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |

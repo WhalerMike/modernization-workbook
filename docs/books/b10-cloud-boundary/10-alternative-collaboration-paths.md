@@ -44,8 +44,7 @@ Some collaboration services, as the Marketplace lists them today. They're exampl
 
 | Service (Marketplace listing) | Status | Class (impact level) |
 |---|---|---|
-| Microsoft 365 Government Community Cloud & Supporting Services (MSO365MT) | FedRAMP Certified | Class C (Moderate) |
-| Microsoft 365 GCC, second listing (MSO365MTA) | FedRAMP In Process | Class D (High) |
+| Microsoft 365 Government Community Cloud & Supporting Services (MSO365MTA; the Class C package MSO365MT is no longer listed) | FedRAMP Certified (October 19, 2026) | Class D (High) |
 | Google Workspace (F1206081364) | FedRAMP Certified | Class D (High) |
 | Gemini for Government (FR2604952026) | FedRAMP Certified, January 21, 2026 | Class B (Low) |
 | Zoom for Government (FR1825941347A) | FedRAMP Certified | Class C (Moderate) |

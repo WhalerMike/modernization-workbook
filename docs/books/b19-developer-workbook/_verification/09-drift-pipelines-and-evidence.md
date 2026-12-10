@@ -71,3 +71,9 @@ Each Lab 2 step that was done only in a portal or by hand now has a command bloc
 | 1 | The workflow's checks need 16 Graph permissions; VK-DG-03 is the one check marked delegated only | Lab 2, step 2 | verified locally: `Get-VkCheckCatalog` and `Get-VkRequiredScope` run on the kit, November 27, 2026 | `examples/validation-kit` |
 | 2 | Container retention policy create and show with Azure CLI; `--period` in days; unlocked can be deleted | Lab 2, step 3 | verified | Learn, Configure immutability policies for containers |
 | 3 | `gh workflow run`, `gh run list`, `gh run watch --exit-status`, `gh issue list` | Lab 2, steps 5 and 7 | from the GitHub CLI manual; not a Learn topic | cli.github.com/manual |
+
+## Re-check, December 10, 2026: the Microsoft 365 GCC package
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |

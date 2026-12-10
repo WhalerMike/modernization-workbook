@@ -88,3 +88,9 @@ Each Lab 2 step that was done only in a portal or by hand now has a command bloc
 | 5 | Owning the provisioning service principal is what lets `SynchronizationData-User.Upload.OwnedBy` cover it | Lab 2, step 3 | inference: Learn says the `.OwnedBy` pair limits an ISV to the app it creates and the chapter already reads it as ownership; not tested | Learn, Grant access to inbound provisioning API; Perform bulkUpload |
 | 6 | App role assignment with `New-MgServicePrincipalAppRoleAssignment` grants the permission without the consent prompt | Lab 2, step 3 | verified | Learn, Grant access to inbound provisioning API (managed identity script); Grant or revoke API permissions programmatically |
 | 7 | `SyncNotificationSettings` secret with `Enabled`, `Recipients`, `DeleteThresholdEnabled`, `DeleteThresholdValue`; PUT replaces all secrets; GET reads them | Lab 2, step 4 | verified on the cloud sync page; its use on an API-driven app is an inference, stated in the step | Learn, How to programmatically configure cloud sync using MS Graph API |
+
+## Re-check, December 10, 2026: the Microsoft 365 GCC package
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |

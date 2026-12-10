@@ -855,19 +855,24 @@
   },
   {
    "id": "fedramp-marketplace-mso365mt",
-   "title": "FedRAMP Marketplace: Microsoft 365 Multi-Tenant",
+   "title": "FedRAMP Marketplace: Microsoft 365 GCC",
    "publisher": "FedRAMP",
-   "url": "https://www.fedramp.gov/marketplace/products/MSO365MT/",
+   "url": "https://www.fedramp.gov/marketplace/products/MSO365MTA/",
    "status": "active",
    "added": "2026-11-05",
    "labels": [
     "Marketplace MSO365MT",
-    "MSO365MT"
+    "MSO365MT",
+    "MSO365MTA"
    ],
    "history": [
     {
      "date": "2026-11-05",
      "change": "Added: cited on the narrated deck slides"
+    },
+    {
+     "date": "2026-12-10",
+     "change": "Moved: the GCC package is now MSO365MTA (FedRAMP Certified, Class D, October 19, 2026); the MSO365MT page returns 404"
     }
    ]
   },

@@ -118,7 +118,7 @@ This register lists 805 sources. A slide or a video description links to a sourc
 | [FedRAMP Definitions](https://www.fedramp.gov/2026/definitions/){#fedramp-definitions} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-definitions"} |
 | [FedRAMP Full Rev5 Control Reference](https://www.fedramp.gov/2026/reference/controls/){#fedramp-2026-rev5-controls} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-2026-rev5-controls"} |
 | [FedRAMP Marketplace data](https://www.fedramp.gov/marketplace/products.json){#fedramp-marketplace} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-marketplace"} |
-| [FedRAMP Marketplace: Microsoft 365 Multi-Tenant](https://www.fedramp.gov/marketplace/products/MSO365MT/){#fedramp-marketplace-mso365mt} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-marketplace-mso365mt"} |
+| [FedRAMP Marketplace: Microsoft 365 GCC](https://www.fedramp.gov/marketplace/products/MSO365MTA/){#fedramp-marketplace-mso365mt} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-marketplace-mso365mt"} |
 | [FedRAMP Minimum Assessment Scope](https://www.fedramp.gov/2026/reference/minimum-assessment-scope/){#fedramp-minimum-assessment-scope} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-minimum-assessment-scope"} |
 | [FedRAMP Notice NTC-0004, Initial Outcome from RFC-0020 FedRAMP Authorization Designations](https://www.fedramp.gov/notices/0004/){#ntc-0004} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="ntc-0004"} |
 | [FedRAMP Notice NTC-0013, Rev5 Baseline Changes](https://fedramp.gov/notices/0013){#ntc-0013} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="ntc-0013"} |
@@ -976,6 +976,7 @@ This register lists 805 sources. A slide or a video description links to a sourc
 
 | Date | Source | Change |
 |---|---|---|
+| December 10, 2026 | [FedRAMP Marketplace: Microsoft 365 GCC](#fedramp-marketplace-mso365mt) | Moved: the GCC package is now MSO365MTA (FedRAMP Certified, Class D, October 19, 2026); the MSO365MT page returns 404 |
 | December 10, 2026 | 4 sources | Added: cited in Book 02, Chapter 09, for diagnosing an object that isn't syncing |
 | December 10, 2026 | [Microsoft Entra Connect: Troubleshoot errors during synchronization](#entra-connect-tshoot-sync-errors) | Added: cited in Book 02, Chapter 10, for synchronization errors |
 | December 3, 2026 | 17 sources | Added: tracked for status and lineage in the Federal Framework Crosswalk |

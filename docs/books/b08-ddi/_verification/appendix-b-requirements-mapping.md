@@ -76,3 +76,9 @@ The workbook targets FedRAMP Moderate civilian agencies. Configuration authority
 | MS-1 | New mapping row: Configuration baseline and settings (CM-2, CM-6), with CIS/vendor/NCP sources, SP 800-81r3 for DNS settings; no CIS NIOS benchmark | Requirements mapping | verified 2026-10-29 (fact pack) | aB-cm6, aB-ncp, aB-cis |
 | MS-2 | Sources list: SP 800-70 Rev. 5 and NCP; AWS FedRAMP and Services in Scope; CIS Benchmarks list; sources-intro date note | Sources | added | as listed |
 | MS-3 | High only explanation line | Before Reading the SP 800-53 controls | label per brief | — |
+
+## Re-check, December 10, 2026: the Microsoft 365 GCC package
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |

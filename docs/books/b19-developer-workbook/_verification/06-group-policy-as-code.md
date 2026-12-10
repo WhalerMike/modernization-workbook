@@ -69,3 +69,9 @@ Each Lab 2 step that was done only in a portal or by hand now has a command bloc
 | 1 | `createMigrationReport` (beta) with a `groupPolicyObjectFile`; `DeviceManagementConfiguration.ReadWrite.All` | Lab 2, step 1 | verified | Learn, createMigrationReport action; groupPolicyObjectFile resource type |
 | 2 | `content` sent as the Base64 of the report's bytes | Lab 2, step 1 | not verified: Learn doesn't state the encoding; the step says so and keeps the admin center path | Learn, groupPolicyObjectFile resource type |
 | 3 | `Get-GPOReport -ReportType Xml -Path` | Lab 2, step 1 | verified (carried) | Learn, Get-GPOReport (Book 02, Chapter 08) |
+
+## Re-check, December 10, 2026: the Microsoft 365 GCC package
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |

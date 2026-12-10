@@ -82,3 +82,9 @@ The editor ruled on November 20, 2026 that news sites and press-release wires ar
 | N5 | Initial users within 30 days, AI tools within 60 | Speed row | **fact removed**: Nextgov only; Google's 22 days kept | Google Cloud blog |
 | N6 | Coexistence period with Microsoft tools | Coexistence row | **fact removed**: Nextgov only; row deleted (Google's post doesn't name Microsoft) | none |
 | N7 | Status October 2026: Gmail migration done, component pending, 50,000+ with Gemini/NotebookLM | Status row | **fact removed**: Nextgov Oct 16, 2026 interview only; DOT's Google Workspace privacy page refused automated access (HTTP 403) and isn't cited | none |
+
+## Re-check, December 10, 2026: the Microsoft 365 GCC package
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |

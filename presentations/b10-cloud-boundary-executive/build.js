@@ -288,34 +288,34 @@ So this decision is a budget line. Fund the independent measurement that replace
   const s = D.content(S_WHAT, "A higher certification class won't bring the features back");
   tag(s, "What");
   const pk = [
-    ["GCC (MSO365MT)", "FedRAMP Certified", "Class C (Moderate)", "100"],
-    ["GCC, same name (MSO365MTA)", "In Process", "Class D (High)", "0"],
+    ["GCC today (MSO365MTA)", "Certified Oct. 19, 2026", "Class D (High)", "99"],
+    ["GCC before (MSO365MT)", "No longer listed", "Class C (Moderate)", "\u2014"],
   ];
-  txt(s, "Packages head", "MICROSOFT 365 GCC PACKAGES, MARKETPLACE, OCTOBER 21, 2026", { x: 0.6, y: 1.55, w: 6.6, h: 0.3, fontSize: 11.5, bold: true, color: HEX.slate });
-  s.addTable([head(["Package", "Status", "Class", "ATOs"]), ...pk.map((r, i) => [{ text: r[0], options: { bold: true, color: HEX.navy } }, { text: r[1] }, { text: r[2], options: { bold: true, color: i === 1 ? HEX.amber : HEX.ink } }, { text: r[3], options: { align: "center" } }])],
+  txt(s, "Packages head", "MICROSOFT 365 GCC PACKAGES, MARKETPLACE, DECEMBER 10, 2026", { x: 0.6, y: 1.55, w: 6.6, h: 0.3, fontSize: 11.5, bold: true, color: HEX.slate });
+  s.addTable([head(["Package", "Status", "Class", "ATOs"]), ...pk.map((r, i) => [{ text: r[0], options: { bold: true, color: HEX.navy } }, { text: r[1] }, { text: r[2], options: { bold: true, color: i === 0 ? HEX.teal : HEX.slate } }, { text: r[3], options: { align: "center" } }])],
     tableOpts([2.3, 1.55, 1.55, 0.75], { y: 1.92, fontSize: 12.5, rowH: [0.42, 0.72, 0.72] }));
   txt(s, "Axes note", [{ text: "Different axes: ", options: { bold: true, color: HEX.red } }, { text: "a class decides what data you may place in the service; the provider decides what the service does in each environment." }],
     { x: 0.6, y: 4.6, w: 6.2, h: 0.55, fontSize: 13 });
-  sideBox(s, "Read", 7.1, 5.65, 3.5, "FaScaleBalanced", HEX.amber, HEX.amberTint, "READ IT AS A QUESTION", "Not a roadmap", [
-    "Same name, relationship not stated: ask",
-    "Service description says High; Marketplace says Class C",
+  sideBox(s, "Read", 7.1, 5.65, 3.5, "FaScaleBalanced", HEX.amber, HEX.amberTint, "READ IT RIGHT", "The class moved; read features per feature", [
+    "Same name, new package: confirm which one your package cites",
+    "Microsoft and the Marketplace now both say High",
     "Exclusions are per feature, not set by the class",
-    "Don't hard-code Moderate either: it may move",
+    "Update anything that still hard-codes Class C for GCC",
   ]);
-  decision(s, "Plan against the class of the package you actually use. Never defer an in-boundary equivalent because \"High is coming\"; record the second package as an open question.",
+  decision(s, "Plan against the class of the package you actually use, now Class D. Never defer an in-boundary equivalent in the hope that a class brings a feature back; the exclusions are per feature.",
     "Sponsor and CIO own the honest plan", "In the current architecture and acquisition plan", HEX.amber);
-  sources(s, "Sources: FedRAMP Marketplace, products.json (October 21, 2026); FedRAMP Significant Change Notification (SCN-CSO-EVA), Notice NTC-0004; Microsoft Learn — Office 365 GCC service description, network connectivity. Book 10, Chapters 01, 04, 08 and 09.");
+  sources(s, "Sources: FedRAMP Marketplace, products.json (December 10, 2026); FedRAMP Significant Change Notification (SCN-CSO-EVA), Notice NTC-0004; Microsoft Learn — FedRAMP offering, Office 365 GCC service description, network connectivity. Book 10, Chapters 01, 04, 08 and 09.");
   narrate(s,
 `Much federal reasoning runs two questions together: GCC is Moderate, Moderate is why the feature is missing, and a High certification would bring it back. The Marketplace doesn't support that chain.
 
-Read on October 21, 2026, it lists two Microsoft 365 GCC packages. The GCC package agencies run is FedRAMP Certified at Class C, Moderate, with 100 authorizations. A second package with the identical name is In Process at Class D, High, with none.
+Read on December 10, 2026, it lists one Microsoft 365 GCC package, MSO365MTA, FedRAMP Certified at Class D, High, since October 19, 2026, with 99 authorizations. The Class C, Moderate package agencies cited for years, MSO365MT, is no longer listed. Microsoft's own FedRAMP page says GCC and GCC High have Class D certifications, and its GCC service description says High too, so the record and the description now agree.
 
-The straightforward reading of that second package is a High effort for GCC, but the Marketplace doesn't state how the two relate, or whether one will replace the other. Treat it as a question for the provider, not a roadmap. Microsoft's own GCC service description adds a wrinkle: it says Office 365 Government supports FedRAMP at a High impact level, while the Marketplace record says Class C. Cite the Marketplace and the package, and record the discrepancy.
+The new package has the same name, description and assessor as the old one; reading it as the successor is an inference, so confirm with the provider which package your authorization references, and update anything that still says Class C.
 
 Now the key point. The exclusions are product decisions, published per feature by environment, with no reference to a certification class. A higher class changes what data you may place in the service. It doesn't, by itself, restore a feature the provider excluded. An agency that defers an equivalent because High is coming may wait for something the certification was never going to deliver.
 
-So plan against the class of the package you actually use. And don't hard-code Moderate into a multi-year architecture either, because that premise may move. The sponsor and CIO own that honest plan, in the current architecture and acquisition cycle.`,
-  "Book 10, Chapter 04 — GCC and the Commercial Feature Gap (Microsoft is pursuing High for GCC, and what that doesn't change; Impact level and feature availability are different axes); Chapter 01; Chapter 08 (The roles: sponsor and CIO); Chapter 09 (A higher class doesn't restore an excluded feature).");
+So plan against the class of the package you actually use, which is now Class D. And don't let the higher class become the new excuse to wait: the exclusions are per feature. The sponsor and CIO own that honest plan, in the current architecture and acquisition cycle.`,
+  "Book 10, Chapter 04 — GCC and the Commercial Feature Gap (Microsoft 365 GCC is certified at High, and what that doesn't change; Impact level and feature availability are different axes); Chapter 01; Chapter 08 (The roles: sponsor and CIO); Chapter 09 (A higher class doesn't restore an excluded feature).");
 }
 
 // ------------------------------------------------------------------ Who 1
@@ -476,7 +476,7 @@ The system owner decides whether to make a provider-side request, and acquisitio
   const s = D.content(S_HOW, "The alternative path: change the suite, keep the identity plane");
   tag(s, "How");
   const svc = [
-    ["Microsoft 365 GCC (MSO365MT)", "Class C (Moderate)"],
+    ["Microsoft 365 GCC (MSO365MTA)", "Class D (High)"],
     ["Google Workspace", "Class D (High)"],
     ["Gemini for Government", "Class B (Low)"],
     ["Zoom for Government", "Class C (Moderate)"],
@@ -516,7 +516,7 @@ The sponsor and CIO decide which services the agency uses. Make the suite decisi
     ["A1", "Exclusion list as data", "Extends CDS-CSO-SVC"],
     ["A2", "Exception path per feature", "The ExpressRoute model"],
     ["A3", "Network observability in GCC", "Or the named obstacle"],
-    ["A4", "The two GCC packages", "What Class D would change"],
+    ["A4", "The GCC package change", "What Class D does and doesn't lift"],
     ["A5", "Software outside the offering", "MAS-CSO-IIR guidance"],
     ["A6", "A trust center with an API", "CDS-CSO-UTC, CDS-TRC-PAC"],
     ["A7", "Change notices as a feed", "SCN-CSO-HRM, -HIS, -NOM"],
@@ -538,7 +538,7 @@ The sponsor and CIO decide which services the agency uses. Make the suite decisi
   narrate(s,
 `Appendix A turns the book into requests. "Give us commercial parity" can't be answered. A specific question tied to a published rule or a published exclusion can, with a yes, a no or a date. Three habits make a request hard to deflect: name one item, cite the basis with a link, and ask for data, not documents.
 
-Eight requests follow. Publish the per-feature exclusion list as data. Name the exception path for each excluded feature. Restore the network observability layer in GCC, or publish the specific obstacle. Explain the two same-named GCC packages, and which exclusions Class D would and wouldn't lift. List the agents and clients that sit outside the certified offering. Provide a FedRAMP-compatible trust center with programmatic access: on October 21, 2026, none of the three Microsoft 365 government packages had a trust-center entry. Deliver change notices as a JSON feed. And document the cryptographic modules for each service, with their validation status.
+Eight requests follow. Publish the per-feature exclusion list as data. Name the exception path for each excluded feature. Restore the network observability layer in GCC, or publish the specific obstacle. Confirm that the Class D package replaces the Class C one, and which exclusions Class D does and doesn't lift. List the agents and clients that sit outside the certified offering. Provide a FedRAMP-compatible trust center with programmatic access: on October 21, 2026, none of the three Microsoft 365 government packages had a trust-center entry; by December 10, the GCC package had one. Deliver change notices as a JSON feed. And document the cryptographic modules for each service, with their validation status.
 
 Five of the eight rest on obligations the 2026 rules already place on providers, so none of them needs a boundary argument. And asking isn't requiring. Requiring more than FedRAMP does takes a determination by the agency head or a delegate, and notice to FedRAMP.
 
@@ -575,7 +575,7 @@ The system owner makes these requests, with acquisition. Put them to your provid
 
 The program writes the boundary down once, as a boundary record the system owner keeps, and every artifact cites it. The system description names the boundary the authorizing official determined. The external services section names each certified service with its Marketplace package, class and SKU. Each crossing, such as a federated trust or a connector, is an information exchange with an agreement. Gaps you'll close go on the plan of action and milestones. Each equivalent is described as a component in OSCAL. When the probe finds a change, one record changes, and every narrative that cites it is current.
 
-Know whose package you're reading. The GCC listing says the service leverages Azure Government as its infrastructure, so inheritance runs through two provider packages before it reaches you. And on October 21, 2026, that listing's trust-center and secure-configuration fields were empty, so record where you got the guidance.
+Know whose package you're reading. The GCC listing says the service leverages Azure Government as its infrastructure, so inheritance runs through two provider packages before it reaches you. And on October 21, 2026, that listing's trust-center and secure-configuration fields were empty; by December 10, the Class D package's record filled both. Either way, record where you got the guidance.
 
 A compensating narrative takes four sentences: what the control needs; what the provider documents as unavailable, with the citation; what runs instead, marked derived; and where the remaining gap is recorded.
 
@@ -631,7 +631,7 @@ The license says what you bought; the boundary says what you may use. Book 10 ha
     "FedRAMP Consolidated Rules for 2026: Using a FedRAMP Certified Cloud Service; Definitions (Certification Class, Cloud Service Offering, Federal Customer Data, Trust Center); Scope of FedRAMP (quoting OMB M-24-15); Minimum Assessment Scope (MAS-CSO-IIR, -FLO, -TPR, -MDI, -SUP); Cryptographic Module Use (CMU-CSO-CMD, -UVM, -CAT).",
     "FedRAMP Consolidated Rules for 2026, continued: Significant Change Notification (SCN-CSO-EVA, -HIS, -HRM, -NOM, -EMG; SCN-RTR-NNR; SCN-ADP-NTF; SCN-TRF-NIP, -NFP, -NAF, -NAV, -UPD); Certification Data Sharing (CDS-CSO-PUB, -SVC, -UTC; CDS-TRC-USH, -PAC, -AAI, -ACL, -HMR, -SSM); Agency Use; Collaborative Continuous Monitoring; Federal Agencies responsibilities; Certification Packages and Rev5 Certification Packages; Rev5 Rulesets and Rev5 Class C; Important Dates.",
     "FedRAMP machine-readable ruleset fedramp-consolidated-rules.json, version 2026.11.02.01 (November 2, 2026; first read at 2026.10.13.01).  ·  FedRAMP Notices NTC-0004 (February 25, 2026) and NTC-0013 (June 16, 2026).  ·  FedRAMP, \"Propelling Change: FedRAMP Launches Consolidated Rules for 2026\" (June 25, 2026), cited in Book 01, Chapter 12.",
-    "FedRAMP Marketplace dataset, products.json (last changed October 21, 2026): MSO365MT, MSO365MTA, FR1824057433, F1603087869, F1209051525, F1206081364, FR2604952026, FR1825941347A, F1511207635, FR1823447014, FR2230252267, F1212191840A; trust-center field count; HCP Terraform, GitHub Enterprise Cloud, GitLab Dedicated for Government.",
+    "FedRAMP Marketplace dataset, products.json (last changed October 21, 2026; GCC re-read December 10, 2026: MSO365MTA Class D, MSO365MT no longer listed): MSO365MT, MSO365MTA, FR1824057433, F1603087869, F1209051525, F1206081364, FR2604952026, FR1825941347A, F1511207635, FR1823447014, FR2230252267, F1212191840A; trust-center field count; HCP Terraform, GitHub Enterprise Cloud, GitLab Dedicated for Government.",
     "NIST SP 800-37 Rev. 2 (Tasks P-11, R-1, R-4; Appendices D, F, G); SP 800-53 Rev. 5, release 5.2.0 (PL-2, SA-4, SA-9, CA-3, CA-5, CA-7); NIST glossary, \"authorization boundary\"; OSCAL component definition model.  ·  FAR 1.602-1.",
   ];
   txt(s, "Source list 1", bullets(src, 12), { x: 0.6, y: 1.5, w: 12.1, h: 5.1, paraSpaceAfter: 6 });

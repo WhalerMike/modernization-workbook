@@ -577,54 +577,55 @@ Next, the question
 everyone asks about High.
 
 123
-00:07:32.860 --> 00:07:39.438
-The Marketplace shows two Microsoft 365
-GCC packages, and the new one stands out:
+00:07:32.910 --> 00:07:38.630
+On the Marketplace, Microsoft 365 GCC
+is now certified at Class D, High,
 
 124
-00:07:39.438 --> 00:07:43.723
-a package with the same name
-as GCC, now pursuing High.
+00:07:38.630 --> 00:07:43.548
+since October 19, 2026, under a
+new package with the same name;
 
 125
-00:07:43.723 --> 00:07:45.247
-The fact is the listing.
+00:07:43.548 --> 00:07:47.060
+the old Class C package
+is no longer listed.
 
 126
-00:07:45.247 --> 00:07:48.972
-The reading, that it's a High
-effort for GCC, is inference,
+00:07:47.060 --> 00:07:49.607
+Reading the new one as the
+successor is inference,
 
 127
-00:07:48.972 --> 00:07:52.448
-so ask the provider rather
-than planning around it.
+00:07:49.607 --> 00:07:53.598
+so confirm with the provider which
+package your authorization references.
 
 128
-00:07:52.448 --> 00:07:53.747
+00:07:53.598 --> 00:07:54.910
 Here's the key point.
 
 129
-00:07:53.747 --> 00:07:56.936
+00:07:54.910 --> 00:07:58.085
 A higher class changes what data
 you can put in the service.
 
 130
-00:07:56.936 --> 00:08:00.663
+00:07:58.085 --> 00:08:01.636
 It doesn't bring excluded
 features back, because Microsoft
 
 131
-00:08:00.663 --> 00:08:04.847
+00:08:01.636 --> 00:08:05.622
 documents each exclusion per feature,
 with no reference to a class.
 
 132
-00:08:04.847 --> 00:08:07.036
+00:08:05.622 --> 00:08:07.984
 So never wait on a class for a feature.
 
 133
-00:08:07.036 --> 00:08:09.370
+00:08:07.984 --> 00:08:10.260
 Next, what to do instead.
 
 134

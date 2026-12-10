@@ -368,7 +368,7 @@ M-19-26 is operative. M-22-09 is operative and still cited as current in CISA's 
 
 FedRAMP certifies cloud service offerings. It governs the service's security posture, not the topology used to reach it, and it doesn't prohibit SD-WAN or require hairpin routing. Under the 2026 rules each agency still authorizes its own systems. So when a network change is refused on FedRAMP grounds, ask one question: name the control or enhancement it violates. A refusal with no control basis is a governance failure, and the book says to record it as one.
 
-Three precision points for packages written now. Notice 0013, June 16, 2026, removed the vast majority of FedRAMP-assigned parameter values and gives no new counts. The 2026 vocabulary is "FedRAMP Certified" with Certification Classes A through D; Microsoft 365 GCC, for example, is listed as Class C, Moderate; mandatory adoption is January 1, 2027. And FedRAMP stops accepting new Rev5 certification requests on June 11, 2027.`,
+Three precision points for packages written now. Notice 0013, June 16, 2026, removed the vast majority of FedRAMP-assigned parameter values and gives no new counts. The 2026 vocabulary is "FedRAMP Certified" with Certification Classes A through D; Microsoft 365 GCC, for example, is listed as Class D, High, since October 19, 2026, after years at Class C, Moderate; mandatory adoption is January 1, 2027. And FedRAMP stops accepting new Rev5 certification requests on June 11, 2027.`,
   "Book 09, Chapter 03, \"Policy currency, October 2026\" and \"FedRAMP does not constrain routing.\"");
 }
 
@@ -1038,7 +1038,7 @@ endModule("Module 4");
     "CISA, TIC 3.0 Branch Office Use Case 3.0; Remote User 2.2; Cloud 1.2; Traditional 1.0.  ·  CISA, The Journey to Zero Trust: Using SASE in a Modern TIC 3.0 Solution, v1.0 (June 2026).",
     "OMB M-19-26, M-22-09, M-26-14, M-26-15.  ·  EO 14028, EO 14306, EO 14412.  ·  CISA BOD 18-01, 23-02, 26-02, 26-04; ED 26-03 and V1.  ·  CISA Encrypted DNS Implementation Guidance (May 2024).",
     "CISA Logging Reference Architecture (Aug. 20, 2026).  ·  CISA Zero Trust Maturity Model v2.0.  ·  NIST SP 800-52 Rev. 2; CMVP FIPS 140-3 transition.",
-    "FedRAMP: Consolidated Rules for 2026 (use, definitions, timeline); Notice NTC-0013 (June 16, 2026); Marketplace listing MSO365MT.",
+    "FedRAMP: Consolidated Rules for 2026 (use, definitions, timeline); Notice NTC-0013 (June 16, 2026); Marketplace listing MSO365MTA (formerly MSO365MT, Class C).",
     "GSA: legacy IT contracts (Networx, WITS 3); Enterprise Infrastructure Solutions and EIS transition pages.",
     "NIST SP 800-207.  ·  Microsoft Learn: Msv3 sizes; access tokens; validating claims; PostgreSQL flexible server managed identity and Entra auth; Cosmos DB consistency.  ·  Shapiro et al., CRDTs (2011).",
     "Full footnotes with links and access dates: Book 09, Chapters 01–04 (whalermike.github.io/modernization-workbook/docs/books/b09-network/).",

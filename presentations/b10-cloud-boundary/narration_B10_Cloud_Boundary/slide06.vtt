@@ -1,64 +1,64 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.450
+00:00:00.100 --> 00:00:04.425
 Chapter 04 reads GCC from
 Microsoft's own documents.
 
 2
-00:00:04.450 --> 00:00:06.668
+00:00:04.425 --> 00:00:06.297
 GCC is the worldwide service,
 
 3
-00:00:06.668 --> 00:00:11.288
+00:00:06.297 --> 00:00:10.300
 minus a published list of
 exclusions, each one in its own note.
 
 4
-00:00:11.288 --> 00:00:16.393
+00:00:10.300 --> 00:00:15.322
 Network connectivity in the admin
 center, Adoption Score, the Office 365
 
 5
-00:00:16.393 --> 00:00:21.924
+00:00:15.322 --> 00:00:20.763
 content delivery network and informed
 network routing are all missing in GCC.
 
 6
-00:00:21.924 --> 00:00:26.668
+00:00:20.763 --> 00:00:25.177
 The biggest documented loss is the
 network connectivity layer: a daily score
 
 7
-00:00:26.668 --> 00:00:31.337
+00:00:25.177 --> 00:00:29.524
 for each location, with performance
 attributed to named network providers.
 
 8
-00:00:31.337 --> 00:00:35.174
+00:00:29.524 --> 00:00:33.288
 A GCC agency has to fund
 its own measurement instead.
 
 9
-00:00:35.174 --> 00:00:39.814
+00:00:33.288 --> 00:00:38.837
 On the Marketplace, the GCC package
-is certified at Class C, Moderate,
+has been certified at Class D, High,
 
 10
-00:00:39.814 --> 00:00:44.038
-and a second package with the same
-name is in process at Class D.
+00:00:38.837 --> 00:00:44.288
+since October 19, 2026, and the old
+Class C package is no longer listed.
 
 11
-00:00:44.038 --> 00:00:47.497
-But a higher class doesn't
+00:00:44.288 --> 00:00:47.631
+But the higher class doesn't
 bring back an excluded feature,
 
 12
-00:00:47.497 --> 00:00:52.575
+00:00:47.631 --> 00:00:52.338
 because the exclusions are product decisions,
 not consequences of an impact level.
 
 13
-00:00:52.575 --> 00:00:54.850
+00:00:52.338 --> 00:00:54.100
 Next, the landing zone.
