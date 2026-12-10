@@ -29,7 +29,7 @@ The code behind the guide's [G2 The label taxonomy](../../../books/guides/inform
 ## Narrated tour
 {{< fmw-video DW_IP_04_Labels_Policies_Containers_Narrated >}}
 
-[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_04_Labels_Policies_Containers.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_04_Labels_Policies_Containers_Narrated.pptx) (about 9 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-04-labels-policies-containers/DW_IP_04_Labels_Policies_Containers_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-04-labels-policies-containers/DW_IP_04_Labels_Policies_Containers_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
+[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/DW_IP_04_Labels_Policies_Containers.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/DW_IP_04_Labels_Policies_Containers_Narrated.pptx) (about 9 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-04-labels-policies-containers/DW_IP_04_Labels_Policies_Containers_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-04-labels-policies-containers/DW_IP_04_Labels_Policies_Containers_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
 :::
 
 <!-- tour:end -->

@@ -3483,6 +3483,233 @@ editions:
         changes:
           - "Record edition 2026.12.2: the 8 re-recorded decks (#988)"
           - "Ticket to Machine: Node.js 24 or later (LTS), not 18 (#991)"
+  - id: edition-2026.12.4
+    date: 2026-12-10
+    commit: ec792ee900f798ed2e39ba4194aa407f4b88922c
+    summary: "Book 10, Book 08 DDI and Book 09 network decks re-recorded: Microsoft 365 GCC is listed as MSO365MTA at Class D, and GCC relies on both Azure Government and Azure Commercial, so its inheritance chain runs through three provider packages."
+    units:
+      b00-orientation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b01-transformation-arc:
+        changes:
+          - "Re-record the five decks that still said MSO365MT (#1003)"
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b02-identity:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b03-hr-identity:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b04-access:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b05-devices:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b06-data-platform:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b07-pki:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b08-ddi:
+        changes:
+          - "Re-record the five decks that still said MSO365MT (#1003)"
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b09-network:
+        changes:
+          - "Re-record the five decks that still said MSO365MT (#1003)"
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b10-cloud-boundary:
+        changes:
+          - "Re-record the five decks that still said MSO365MT (#1003)"
+          - "Book 10: GCC relies on both Azure Government and Azure Commercial (#1005)"
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b11-zero-trust:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b12-security-operations:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b13-governance:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b14-compliance:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b15-day2-operations:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b16-people:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b17-ai-identity:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b18-application-modernization:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b19-developer-workbook:
+        changes:
+          - "Re-record the five decks that still said MSO365MT (#1003)"
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      b20-information-protection:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/ansible-configuration-automation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/arc-track-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/attribute-driven-migration-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/attribute-driven-migration:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/azure-security-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/brief-authorizing-official:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/brief-chco:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/brief-cio:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/brief-ciso:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/charter-sign-off-sheet:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/cisco-sdwan-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/cyberark-certificate-lifecycle:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/daily-checks-dashboard-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/defender-xdr-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/dp-consolidation-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/dp-consolidation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/effective-meetings:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/github-enterprise-server-on-hyper-v:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/global-secure-access-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/gmsa-quick-create:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/hcm-entra-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/hr-driven-identity-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/infoblox-nios-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/information-protection-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/intune-track-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/msa-request-pack:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/non-person-identity-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/non-person-identity-zero-trust-sase:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/one-page-ask:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/platform-host-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/privileged-access-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/provider-notices-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/service-account-migration:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/snow-sailpoint-integration-kit:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/snow-sailpoint-vendor-setup:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/ttm-servicenow-sailpoint:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/ttm-task-catalog:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      guides/zero-trust-assessment-implementation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/application-modernization:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/azure-security:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/daily-checks:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/defender-xdr:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/global-secure-access:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/help-desk-automation:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/hr-driven-identity:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/information-protection:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/non-person-identity:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/privileged-access:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/provider-notices:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/sql-server-identity:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
+      developer-workbooks/ticket-to-machine:
+        changes:
+          - "Record edition 2026.12.3: ZTA and Book 11 decks re-recorded, zta-results -Detail (#1004)"
 # (scripts/cut_edition.py adds each new edition at the end of the list above.)
 
 # Releases that aren't editions (kits, video sets), listed on the Archive page.

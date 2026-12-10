@@ -1,6 +1,6 @@
 {
- "edition": "edition-2026.12.3",
- "audio_edition": "edition-2026.12.3-audio",
+ "edition": "edition-2026.12.4",
+ "audio_edition": "edition-2026.12.4-audio",
  "files": [
   {
    "path": "presentations/attribute-driven-migration-deeper-dive-part-1/Attribute_Driven_Migration_Deeper_Dive_Part_1.pptx",
@@ -594,14 +594,14 @@
   {
    "path": "presentations/b08-ddi-technical/B08_DDI_Technical.pptx",
    "asset": "B08_DDI_Technical.pptx",
-   "size": 646961,
-   "sha256": "ba1bb3fe63d799442b0840da371b6d48c379eaa6bded670cac7b98de4759638f"
+   "size": 654518,
+   "sha256": "0224b516df20efd79f0379911da8aead7a7bbdbe4eace687895cf66bb1794bef"
   },
   {
    "path": "presentations/b08-ddi-technical/B08_DDI_Technical_Narrated.pptx",
    "asset": "B08_DDI_Technical_Narrated.pptx",
-   "size": 8386148,
-   "sha256": "db8a08c2388175f91bc17e45cdb3ea41e702125d549e7a0c9282ce753cd2cefc"
+   "size": 8390758,
+   "sha256": "e0acf9ee8d33fd00f0068055dafb0002298e1667e3282c01666cc091bd5fd7b2"
   },
   {
    "path": "presentations/b08-ddi-technical/narration_B08_DDI_Technical",
@@ -651,14 +651,14 @@
   {
    "path": "presentations/b09-network-technical/B09_Network_Technical.pptx",
    "asset": "B09_Network_Technical.pptx",
-   "size": 648401,
-   "sha256": "66ff0733833a91ff071e0ababd6cf00717c8070bcbb0cd4e5160cde2575d8721"
+   "size": 919982,
+   "sha256": "bc5fef134cf4bcd51e98212725e46baaf54b9797a17f08e7775f5f7b97665a1c"
   },
   {
    "path": "presentations/b09-network-technical/B09_Network_Technical_Narrated.pptx",
    "asset": "B09_Network_Technical_Narrated.pptx",
-   "size": 7510764,
-   "sha256": "9603e23809d2b848415ad2bea90945f061b0cd8489baf650acf7cbc0666f3c18"
+   "size": 7522837,
+   "sha256": "cdebf38b25a90c4d9dd3cc6bb2767bbd59081c1fcec5a537089cc31310693a73"
   },
   {
    "path": "presentations/b09-network-technical/narration_B09_Network_Technical",
@@ -727,58 +727,58 @@
   {
    "path": "presentations/b10-cloud-boundary-executive/B10_Cloud_Boundary_Executive.pptx",
    "asset": "B10_Cloud_Boundary_Executive.pptx",
-   "size": 352474,
-   "sha256": "8c8ce5ddd49691a40f8a547772e0c46b1544469c52e2ed6200d334dd18a9b89f"
+   "size": 330721,
+   "sha256": "fb7ef5d9f30195bf2ef2bc6e8f9a0d2ddf358b9d328a087aa3b73de11a11d43a"
   },
   {
    "path": "presentations/b10-cloud-boundary-executive/B10_Cloud_Boundary_Executive_Narrated.pptx",
    "asset": "B10_Cloud_Boundary_Executive_Narrated.pptx",
-   "size": 7959440,
-   "sha256": "860a1a794b168bdd8ad7a0d8c012cc6c258d2786fcff27c1568648d2e4d8fc99"
+   "size": 7848535,
+   "sha256": "424a4739a8549b10b2b90be1b2db8eedbd3dedd54720e92a16061a560f6861c8"
   },
   {
    "path": "presentations/b10-cloud-boundary-executive/narration_B10_Cloud_Boundary_Executive",
    "asset": "B10_Cloud_Boundary_Executive_narration_audio.zip",
-   "size": 7631094,
-   "sha256": "98d31048d3a9ccb169aa3382a9e07b35be60fd2c3b6da5e8dc9899d724869dc0",
+   "size": 7544838,
+   "sha256": "cec3011d9b5a3d9efd7becbe02a753474740c9a5cdb17f1a4824aca84de779a5",
    "members": 16
   },
   {
    "path": "presentations/b10-cloud-boundary-technical/B10_Cloud_Boundary_Technical.pptx",
    "asset": "B10_Cloud_Boundary_Technical.pptx",
-   "size": 2651916,
-   "sha256": "e684d91ba5246a79293ae54f8397271c738f8b628e210065637783056ad2ab13"
+   "size": 2697665,
+   "sha256": "04cbf19ca54de11739e3897b8872c50365c9c5fd6d575043ffe97b54459fec71"
   },
   {
    "path": "presentations/b10-cloud-boundary-technical/B10_Cloud_Boundary_Technical_Narrated.pptx",
    "asset": "B10_Cloud_Boundary_Technical_Narrated.pptx",
-   "size": 9222217,
-   "sha256": "7e7d12a5f041ad1d22218af1153a77c014aed8969469429567eb032ed2ed8ac7"
+   "size": 9167011,
+   "sha256": "8476721477e66cc1b29b4e87b291bf4ee7f0a547be6ec7625d596e3acd728546"
   },
   {
    "path": "presentations/b10-cloud-boundary-technical/narration_B10_Cloud_Boundary_Technical",
    "asset": "B10_Cloud_Boundary_Technical_narration_audio.zip",
-   "size": 6534758,
-   "sha256": "8cb6238079a584fb41a513d7f3a3de52163ea9a4e63e84d9167aff7ed27047b5",
+   "size": 6548438,
+   "sha256": "6430ead69789cf35d7acb657a78f6fd4c967a14c883e36b3eae9f274b4d24205",
    "members": 32
   },
   {
    "path": "presentations/b10-cloud-boundary/B10_Cloud_Boundary.pptx",
    "asset": "B10_Cloud_Boundary.pptx",
-   "size": 338060,
-   "sha256": "8dd975684cf9fc929a49c6ca8e4ba9cf35d86ba62f539ecefeefb80d3f1ac7f3"
+   "size": 307095,
+   "sha256": "400cb076f06d9028901aaa1e89c299c482f426b9f1c952951055fefe340fced3"
   },
   {
    "path": "presentations/b10-cloud-boundary/B10_Cloud_Boundary_Narrated.pptx",
    "asset": "B10_Cloud_Boundary_Narrated.pptx",
-   "size": 4955353,
-   "sha256": "8131ba430dac200aadc83ff346d1f089fec3b6d3c0ba64092655e1820d825bca"
+   "size": 4916195,
+   "sha256": "64cc3bd5f1ec678d5a965bad05b9d8aa99fd442214333d093a390678a8ae43d4"
   },
   {
    "path": "presentations/b10-cloud-boundary/narration_B10_Cloud_Boundary",
    "asset": "B10_Cloud_Boundary_narration_audio.zip",
-   "size": 4633834,
-   "sha256": "a1de80743ce3680fba05cecd5882a4c48a2da53df27d3d4c89804b5a1286ea91",
+   "size": 4623754,
+   "sha256": "ef82508a28cfc6bab7b311b511898904529850c7e45aa184e8b5cae933df501a",
    "members": 15
   },
   {
