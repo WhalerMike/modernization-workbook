@@ -435,12 +435,12 @@ endModule("Module 1");
   ], { fontSize: 12 });
   const im = img(s, "ch04-exclusions-both-ways", 7.95, 1.5, 4.8, 3.2);
   noteBox(s, "Both", 7.95, im.bottom + 0.2, 4.8, null, HEX.amber, HEX.amberTint, "CITE BOTH STATEMENTS",
-    "The Marketplace says GCC \"leverages Azure Government as the IaaS/PaaS\"; Microsoft pairs GCC with commercial Entra ID. \"GCC Moderate\" names an environment, not a product.", 12);
-  sources(s, "Sources: Microsoft Learn — M365 endpoints, Azure feature availability, GCC service description; Marketplace MSO365MT (Oct. 21, 2026). Book 10, Ch 04.");
+    "The Marketplace says GCC \"relies on both Azure Government and Azure Commercial\"; Microsoft pairs GCC with commercial Entra ID. \"GCC Moderate\" names an environment, not a product.", 12);
+  sources(s, "Sources: Microsoft Learn — M365 endpoints, Azure feature availability, GCC service description; Marketplace MSO365MTA (Dec. 10, 2026). Book 10, Ch 04.");
   notes(s,
 `The usual picture of GCC is a compliance boundary around the commercial service that filters telemetry and withholds features for accreditation reasons. If that were right, the only moves would be to accept it or leave the service. Microsoft's documentation describes something else, in three facts. There's no GCC endpoint list: Microsoft publishes one for Worldwide including GCC, so GCC users reach the same endpoints as commercial users. Office 365 GCC pairs with Entra ID in Azure, so GCC integrates with commercial Azure. And the GCC service description marks edges per item, such as customer support outside the accreditation boundary.
 
-One fact points the other way, and a reviewer may raise it. The Marketplace description says GCC leverages Azure Government as the IaaS and PaaS for the underlying infrastructure. That's about the infrastructure the package inherits controls from; it doesn't change the endpoint list or the Entra pairing you design against. Cite both statements in the system security plan, and paraphrase neither into "GCC runs on commercial Azure" or "GCC runs on Azure Government."
+One fact points the other way, and a reviewer may raise it. The Marketplace record says GCC leverages Azure Government as the IaaS and PaaS for the underlying infrastructure and hardware, hosts some management-plane functions and Microsoft 365-owned servers in Azure Commercial datacenters, and so relies on both. That's about the infrastructure the package inherits controls from; it doesn't change the endpoint list or the Entra pairing you design against. Cite both statements in the system security plan, and paraphrase neither into "GCC runs on commercial Azure" or "GCC runs on Azure Government."
 
 And GCC Moderate names the environment, not a distinct product or certification.`,
   "Book 10, Chapter 04 — GCC and the Commercial Feature Gap, \"What GCC is, in Microsoft's own words,\" \"A note on names.\"");
@@ -898,8 +898,8 @@ The boundary record, kept by the system owner, holds in-scope services, tenants,
   noteBox(s, "Four", 0.6, b + 0.2, 8.75, null, HEX.teal, HEX.tealTint, "A COMPENSATING NARRATIVE IN FOUR SENTENCES",
     "What the control needs. What the provider documents as unavailable here, cited. What the agency runs instead, what it does and doesn't cover, marked derived. Where the remaining gap is recorded.", 12.5);
   panel(s, "Chain", 9.6, 1.5, 3.15, null, HEX.navy, HEX.navyTint, "THE INHERITANCE CHAIN", null, [
-    "GCC \"leverages Azure Government as the IaaS/PaaS\" (Marketplace)",
-    "Name both packages and the GCC SKU",
+    "GCC relies on Azure Government and Azure Commercial (Marketplace)",
+    "Name all three packages and the GCC SKU",
     "Trust-center and guide fields: empty Oct. 21, filled Dec. 10, 2026; record the source",
   ], 12.5);
   sources(s, "Sources: FedRAMP 2026 agency responsibilities, MAS; Marketplace MSO365MT, F1603087869, F1209051525 (Oct. 21), MSO365MTA (Dec. 10, 2026); Learn — FedRAMP offering FAQ. Book 10, Ch 11.");
@@ -908,7 +908,7 @@ The boundary record, kept by the system owner, holds in-scope services, tenants,
 
 The compensating pattern is easy to write badly. Naming the commercial capability as if it were in use, because it shows in the portal, is the invisible-boundary failure. Hiding the substitution is nearly as bad. A good one has the four sentences on the slide.
 
-Know whose package you're reading. The Marketplace record for GCC says it leverages Azure Government as the IaaS and PaaS, relies on Azure Government-inherited services and refers readers to that package. On October 21, 2026 it also said customers must buy a GCC SKU to be covered, a message it no longer carried on November 9. So the chain runs through two provider packages before it reaches the agency; name both, and the SKU. The same record had empty trust-center and configuration-guide fields on October 21, 2026. That wasn't evidence the guidance didn't exist, and by December 10, 2026 the record for MSO365MTA, the Class D package that has replaced it, filled both: the Service Trust Portal and Microsoft Learn's FedRAMP page. Either way, record where the guidance came from. And Microsoft says customers need their own authorizations for components outside its services, which is exactly what the boundary record lists.`,
+Know whose package you're reading. The Marketplace record for GCC says it leverages Azure Government as the IaaS and PaaS, hosts some management-plane functions and Microsoft 365-owned servers in Azure Commercial datacenters, and so relies on both Azure Government and Azure Commercial inherited services. On October 21, 2026 it also said customers must buy a GCC SKU to be covered, a message it no longer carried on November 9. So the chain runs through three provider packages before it reaches the agency: Microsoft 365 GCC, Azure Government and Azure Commercial; name all three, and the SKU. The same record had empty trust-center and configuration-guide fields on October 21, 2026. That wasn't evidence the guidance didn't exist, and by December 10, 2026 the record for MSO365MTA, the Class D package that has replaced it, filled both: the Service Trust Portal and Microsoft Learn's FedRAMP page. Either way, record where the guidance came from. And Microsoft says customers need their own authorizations for components outside its services, which is exactly what the boundary record lists.`,
   "Book 10, Chapter 11, \"Know whose package you are reading,\" \"Writing control narratives at the boundary.\"");
 }
 

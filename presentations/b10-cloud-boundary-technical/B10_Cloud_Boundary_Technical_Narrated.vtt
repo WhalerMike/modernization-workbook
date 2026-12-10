@@ -469,56 +469,56 @@ and the option of changing the
 collaboration suite itself.
 
 100
-00:06:08.990 --> 00:06:13.140
+00:06:09.040 --> 00:06:13.327
 The common picture of GCC is a
 fence around the commercial service.
 
 101
-00:06:13.140 --> 00:06:18.165
+00:06:13.327 --> 00:06:18.148
 Microsoft's own documentation describes
 something else: the worldwide service,
 
 102
-00:06:18.165 --> 00:06:22.065
+00:06:18.148 --> 00:06:21.928
 on the same endpoints, with a list
 of specific features left out.
 
 103
-00:06:22.065 --> 00:06:24.983
+00:06:21.928 --> 00:06:24.605
 That's good news, because
 a list can be read,
 
 104
-00:06:24.983 --> 00:06:30.390
+00:06:24.605 --> 00:06:29.566
 argued and worked one line at a time,
 while a fence can only be accepted or left.
 
 105
-00:06:30.390 --> 00:06:33.430
+00:06:29.566 --> 00:06:32.246
 And each exclusion is
 published in its own note,
 
 106
-00:06:33.430 --> 00:06:36.002
+00:06:32.246 --> 00:06:34.515
 with a citation you can hand an assessor.
 
 107
-00:06:36.002 --> 00:06:39.476
-One honest wrinkle: the
-Marketplace description says
+00:06:34.515 --> 00:06:38.145
+One honest wrinkle: the Marketplace
+record says GCC relies on
 
 108
-00:06:39.476 --> 00:06:43.027
-GCC leverages Azure Government
-as its infrastructure.
+00:06:38.145 --> 00:06:42.203
+both Azure Government and Azure
+Commercial for its infrastructure.
 
 109
-00:06:43.027 --> 00:06:45.915
+00:06:42.203 --> 00:06:44.891
 Cite both statements
 and paraphrase neither.
 
 110
-00:06:45.915 --> 00:06:48.740
+00:06:44.891 --> 00:06:47.780
 So what does GCC actually lose?
 
 111
@@ -629,917 +629,917 @@ So never wait on a class for a feature.
 Next, what to do instead.
 
 134
-00:08:13.120 --> 00:08:15.508
+00:08:14.010 --> 00:08:16.398
 Start with a register, not an argument.
 
 135
-00:08:15.508 --> 00:08:19.833
+00:08:16.398 --> 00:08:20.723
 One row per feature, each with the
 provider's own sentence and a date,
 
 136
-00:08:19.833 --> 00:08:23.608
+00:08:20.723 --> 00:08:24.498
 because a citation can't be
 dismissed and an inference can.
 
 137
-00:08:23.608 --> 00:08:28.511
+00:08:24.498 --> 00:08:29.401
 Then probe your own tenant, and test for
 output, not for whether a switch turns on,
 
 138
-00:08:28.511 --> 00:08:31.982
+00:08:29.401 --> 00:08:32.872
 because the failure here is
 a report that never fills in.
 
 139
-00:08:31.982 --> 00:08:34.331
+00:08:32.872 --> 00:08:35.221
 Where there's a gap, build an in-boundary
 
 140
-00:08:34.331 --> 00:08:37.045
+00:08:35.221 --> 00:08:37.935
 equivalent and say
 plainly that it's derived.
 
 141
-00:08:37.045 --> 00:08:41.687
+00:08:37.935 --> 00:08:42.577
 Scheduled network tests from each
 location close part of the network gap,
 
 142
-00:08:41.687 --> 00:08:43.970
+00:08:42.577 --> 00:08:44.860
 not all of it, and the row should say so.
 
 143
-00:08:43.970 --> 00:08:46.008
+00:08:44.860 --> 00:08:46.898
 Some gaps have no equivalent.
 
 144
-00:08:46.008 --> 00:08:47.400
+00:08:46.898 --> 00:08:48.290
 That's next.
 
 145
-00:08:51.150 --> 00:08:55.425
+00:08:52.040 --> 00:08:56.315
 When there's no equivalent, you take
 an exception, and there are two kinds.
 
 146
-00:08:55.425 --> 00:09:00.337
+00:08:56.315 --> 00:09:01.227
 The provider's own path, like
 ExpressRoute for Microsoft 365, wants a
 
 147
-00:09:00.337 --> 00:09:05.687
+00:09:01.227 --> 00:09:06.577
 regulation that mandates it, quoted with
 a link, and FedRAMP alone isn't one.
 
 148
-00:09:05.687 --> 00:09:09.455
+00:09:06.577 --> 00:09:10.345
 Or your authorizing official
 accepts the risk in writing,
 
 149
-00:09:09.455 --> 00:09:13.300
+00:09:10.345 --> 00:09:14.190
 with an end date, so permanent
 is a decision someone repeats.
 
 150
-00:09:13.300 --> 00:09:15.919
+00:09:14.190 --> 00:09:16.809
 The new rules also give
 you real arguments,
 
 151
-00:09:15.919 --> 00:09:18.912
+00:09:16.809 --> 00:09:19.802
 each with a limit worth
 knowing before you use it.
 
 152
-00:09:18.912 --> 00:09:21.784
+00:09:19.802 --> 00:09:22.674
 And in acquisitions,
 specify the capability,
 
 153
-00:09:21.784 --> 00:09:25.199
+00:09:22.674 --> 00:09:26.089
 not a program badge, because
 some programs are closed.
 
 154
-00:09:25.199 --> 00:09:28.500
+00:09:26.089 --> 00:09:29.390
 Then there's the third
 answer: change the service.
 
 155
-00:09:32.250 --> 00:09:35.675
+00:09:33.140 --> 00:09:36.565
 Sometimes the honest answer is
 a different collaboration suite.
 
 156
-00:09:35.675 --> 00:09:38.674
+00:09:36.565 --> 00:09:39.564
 That's only safe if
 identity stays where it is:
 
 157
-00:09:38.674 --> 00:09:43.700
+00:09:39.564 --> 00:09:44.590
 the suite is a workload that consumes
 identity, not a second source of truth.
 
 158
-00:09:43.700 --> 00:09:46.448
+00:09:44.590 --> 00:09:47.338
 Read the certification,
 not the press release,
 
 159
-00:09:46.448 --> 00:09:49.775
+00:09:47.338 --> 00:09:50.665
 because announcements and
 listings don't always match.
 
 160
-00:09:49.775 --> 00:09:52.061
+00:09:50.665 --> 00:09:52.951
 The public record shows one such move:
 
 161
-00:09:52.061 --> 00:09:56.854
+00:09:52.951 --> 00:09:57.744
 a department signed a five-year suite
 agreement days before a steep temporary
 
 162
-00:09:56.854 --> 00:10:01.500
+00:09:57.744 --> 00:10:02.390
 discount expired, and coexistence costs
 run until the last component moves.
 
 163
-00:10:01.500 --> 00:10:06.285
+00:10:02.390 --> 00:10:07.175
 Keep Entra ID provisioning and federating
 sign-in, watch the admin accounts
 
 164
-00:10:06.285 --> 00:10:10.463
+00:10:07.175 --> 00:10:11.353
 that skip it, and treat stray edits
 in the second directory as drift.
 
 165
-00:10:10.463 --> 00:10:11.763
+00:10:11.353 --> 00:10:12.653
 That's Part 1.
 
 166
-00:10:13.430 --> 00:10:15.341
+00:10:14.320 --> 00:10:16.231
 Part 2 starts with the landing zone,
 
 167
-00:10:15.341 --> 00:10:19.230
+00:10:16.231 --> 00:10:20.120
 where the boundary becomes something
 the platform actually enforces.
 
 168
-00:10:19.230 --> 00:10:22.916
+00:10:20.120 --> 00:10:23.806
 We'll cover policy, AWS and
 GovCloud, the address plan,
 
 169
-00:10:22.916 --> 00:10:27.980
+00:10:23.806 --> 00:10:28.870
 network as code, and the front door
 every change has to pass through.
 
 170
-00:10:31.730 --> 00:10:35.498
+00:10:32.620 --> 00:10:36.388
 If the boundary says a service
 is out of scope but the landing
 
 171
-00:10:35.498 --> 00:10:39.493
+00:10:36.388 --> 00:10:40.383
 zone lets a team deploy it anyway,
 the boundary is just a document.
 
 172
-00:10:39.493 --> 00:10:43.042
+00:10:40.383 --> 00:10:43.932
 The management group hierarchy
 is where it becomes a control.
 
 173
-00:10:43.042 --> 00:10:45.880
+00:10:43.932 --> 00:10:46.770
 Boundary policy goes on
 an intermediate root,
 
 174
-00:10:45.880 --> 00:10:48.643
+00:10:46.770 --> 00:10:49.533
 and every subscription
 beneath inherits it.
 
 175
-00:10:48.643 --> 00:10:53.637
+00:10:49.533 --> 00:10:54.527
 Keep the tree flat, separate environments
 by subscription so test faces the same
 
 176
-00:10:53.637 --> 00:10:56.545
+00:10:54.527 --> 00:10:57.435
 rules as production, and
 protect the hierarchy
 
 177
-00:10:56.545 --> 00:10:59.154
+00:10:57.435 --> 00:11:00.044
 so new subscriptions
 can't land outside it.
 
 178
-00:10:59.154 --> 00:11:04.011
+00:11:00.044 --> 00:11:04.901
 And deploy it from code: Microsoft's
 accelerators are supported for public Azure,
 
 179
-00:11:04.011 --> 00:11:06.330
+00:11:04.901 --> 00:11:07.220
 where the workbook's landing zone runs.
 
 180
-00:11:06.330 --> 00:11:08.842
+00:11:07.220 --> 00:11:09.732
 Next, the policies themselves.
 
 181
-00:11:12.160 --> 00:11:17.277
+00:11:13.050 --> 00:11:18.167
 Every line in the package's boundary
 description should have a mechanism behind it:
 
 182
-00:11:17.277 --> 00:11:22.172
+00:11:18.167 --> 00:11:23.062
 which cloud, which regions, which services,
 which settings, and which exceptions.
 
 183
-00:11:22.172 --> 00:11:23.647
+00:11:23.062 --> 00:11:24.537
 The fine print matters.
 
 184
-00:11:23.647 --> 00:11:26.308
+00:11:24.537 --> 00:11:27.198
 The built-in allowed-types
 policy skips some
 
 185
-00:11:26.308 --> 00:11:29.472
+00:11:27.198 --> 00:11:30.362
 resource types unless you
 copy it and change its mode.
 
 186
-00:11:29.472 --> 00:11:32.252
+00:11:30.362 --> 00:11:33.142
 And the FedRAMP compliance initiative is,
 
 187
-00:11:32.252 --> 00:11:35.111
+00:11:33.142 --> 00:11:36.001
 in Microsoft's own words,
 only a partial view.
 
 188
-00:11:35.111 --> 00:11:38.510
+00:11:36.001 --> 00:11:39.400
 The rollout is the real
 lesson: audit first,
 
 189
-00:11:38.510 --> 00:11:44.048
+00:11:39.400 --> 00:11:44.938
 review with the system owner and ISSO,
 fix or exempt, and only then deny.
 
 190
-00:11:44.048 --> 00:11:48.210
+00:11:44.938 --> 00:11:49.100
 Block production on day one and
 teams learn to ask for exemptions.
 
 191
-00:11:48.210 --> 00:11:51.410
+00:11:49.100 --> 00:11:52.300
 Next, the same idea on AWS.
 
 192
-00:11:55.160 --> 00:11:57.550
+00:11:56.050 --> 00:11:58.440
 AWS gets to the same place with accounts,
 
 193
-00:11:57.550 --> 00:12:00.736
+00:11:58.440 --> 00:12:01.626
 organizational units and
 service control policies,
 
 194
-00:12:00.736 --> 00:12:05.660
+00:12:01.626 --> 00:12:06.550
 but GovCloud works differently enough that
 you have to plan for it, not discover it.
 
 195
-00:12:05.660 --> 00:12:08.768
+00:12:06.550 --> 00:12:09.658
 Accounts are created in pairs
 from the commercial side,
 
 196
-00:12:08.768 --> 00:12:11.335
+00:12:09.658 --> 00:12:12.225
 and some factory features
 simply aren't there.
 
 197
-00:12:11.335 --> 00:12:13.585
+00:12:12.225 --> 00:12:14.475
 And GovCloud isn't only for High.
 
 198
-00:12:13.585 --> 00:12:18.544
+00:12:14.475 --> 00:12:19.434
 A Moderate system can run there or in
 the commercial Regions, and the program's
 
 199
-00:12:18.544 --> 00:12:22.960
+00:12:19.434 --> 00:12:23.850
 AWS workloads run in GovCloud, so
 check each service, Region by Region.
 
 200
-00:12:22.960 --> 00:12:26.197
+00:12:23.850 --> 00:12:27.087
 The other half of this slide
 is about your own automation.
 
 201
-00:12:26.197 --> 00:12:29.188
+00:12:27.087 --> 00:12:30.078
 A collector calling a
 commercial-only API from
 
 202
-00:12:29.188 --> 00:12:32.410
+00:12:30.078 --> 00:12:33.300
 inside the boundary is a
 crossing nobody approved.
 
 203
-00:12:32.410 --> 00:12:36.574
+00:12:33.300 --> 00:12:37.464
 So every adapter declares its
 boundary, resolves endpoints from it,
 
 204
-00:12:36.574 --> 00:12:39.772
+00:12:37.464 --> 00:12:40.662
 and fails closed when it
 doesn't recognize the cloud.
 
 205
-00:12:39.772 --> 00:12:41.835
+00:12:40.662 --> 00:12:42.725
 Next, the address plan.
 
 206
-00:12:44.350 --> 00:12:46.679
+00:12:45.240 --> 00:12:47.569
 An inventory needs a denominator.
 
 207
-00:12:46.679 --> 00:12:49.216
+00:12:47.569 --> 00:12:50.106
 A scan tells you what
 answered during a window;
 
 208
-00:12:49.216 --> 00:12:51.760
+00:12:50.106 --> 00:12:52.650
 the address plan tells
 you what was handed out.
 
 209
-00:12:51.760 --> 00:12:55.261
+00:12:52.650 --> 00:12:56.151
 Reconcile the two, or your
 scan is just a sample.
 
 210
-00:12:55.261 --> 00:12:58.414
+00:12:56.151 --> 00:12:59.304
 That's why the program
 treats IP address management
 
 211
-00:12:58.414 --> 00:13:01.203
+00:12:59.304 --> 00:13:02.093
 as the join key everything
 else correlates on.
 
 212
-00:13:01.203 --> 00:13:05.968
+00:13:02.093 --> 00:13:06.858
 But it isn't the boundary, and it isn't
 the asset record: it can't see software,
 
 213
-00:13:05.968 --> 00:13:10.567
+00:13:06.858 --> 00:13:11.457
 owners or classification, so a
 configuration database carries those.
 
 214
-00:13:10.567 --> 00:13:14.350
+00:13:11.457 --> 00:13:15.240
 And because cloud fabrics hand
 out addresses with no broadcast,
 
 215
-00:13:14.350 --> 00:13:16.421
+00:13:15.240 --> 00:13:17.311
 the plan has to live above all of them.
 
 216
-00:13:16.421 --> 00:13:18.850
+00:13:17.311 --> 00:13:19.740
 Next, how Azure mirrors it.
 
 217
-00:13:22.600 --> 00:13:26.750
+00:13:23.490 --> 00:13:27.640
 The enterprise address authority
 stays in charge, and Azure mirrors it.
 
 218
-00:13:26.750 --> 00:13:29.921
+00:13:27.640 --> 00:13:30.811
 Reserve the range in the
 enterprise system first,
 
 219
-00:13:29.921 --> 00:13:33.789
+00:13:30.811 --> 00:13:34.679
 mirror it into Azure's pools
 with outside ranges blocked off,
 
 220
-00:13:33.789 --> 00:13:38.662
+00:13:34.679 --> 00:13:39.552
 and use a deny policy so no virtual
 network exists without a pool allocation.
 
 221
-00:13:38.662 --> 00:13:42.438
+00:13:39.552 --> 00:13:43.328
 Then reconcile, and treat
 any mismatch as a finding.
 
 222
-00:13:42.438 --> 00:13:44.959
+00:13:43.328 --> 00:13:45.849
 And here's the book's
 argument in miniature:
 
 223
-00:13:44.959 --> 00:13:49.137
+00:13:45.849 --> 00:13:50.027
 the Azure pool service isn't named
 in Microsoft's FedRAMP scope tables.
 
 224
-00:13:49.137 --> 00:13:51.363
+00:13:50.027 --> 00:13:52.253
 So until that's confirmed in writing,
 
 225
-00:13:51.363 --> 00:13:54.850
+00:13:52.253 --> 00:13:55.740
 record it as a dependency and
 choose a path deliberately.
 
 226
-00:13:54.850 --> 00:13:57.630
+00:13:55.740 --> 00:13:58.520
 Next, building the network from code.
 
 227
-00:14:01.380 --> 00:14:05.315
+00:14:02.270 --> 00:14:06.205
 The network gets built from
 reviewed source as five modules,
 
 228
-00:14:05.315 --> 00:14:09.408
+00:14:06.205 --> 00:14:10.298
 each owning one plane and depending
 only on the layers below it:
 
 229
-00:14:09.408 --> 00:14:13.580
+00:14:10.298 --> 00:14:14.470
 platform, address plan, naming,
 network, and the enforcement edge.
 
 230
-00:14:13.580 --> 00:14:16.720
+00:14:14.470 --> 00:14:17.610
 Naming mechanisms rather
 than products is the point,
 
 231
-00:14:16.720 --> 00:14:20.430
+00:14:17.610 --> 00:14:21.320
 because changing vendors should
 change syntax, not the design.
 
 232
-00:14:20.430 --> 00:14:22.855
+00:14:21.320 --> 00:14:23.745
 And some inputs change
 underneath your code.
 
 233
-00:14:22.855 --> 00:14:28.219
+00:14:23.745 --> 00:14:29.109
 Microsoft's endpoint list is the classic
 case, and GCC uses the worldwide list,
 
 234
-00:14:28.219 --> 00:14:32.242
+00:14:29.109 --> 00:14:33.132
 so blocking commercial endpoints
 would block GCC itself.
 
 235
-00:14:32.242 --> 00:14:35.568
+00:14:33.132 --> 00:14:36.458
 Pull that list on a schedule and
 apply it through the pipeline.
 
 236
-00:14:35.568 --> 00:14:39.020
+00:14:36.458 --> 00:14:39.910
 Which raises the question of
 who gets to run that pipeline.
 
 237
-00:14:42.770 --> 00:14:47.870
+00:14:43.660 --> 00:14:48.760
 Code that anyone with credentials can apply
 is just a click path with extra steps.
 
 238
-00:14:47.870 --> 00:14:52.216
+00:14:48.760 --> 00:14:53.106
 It becomes change control
 only behind a front door:
 
 239
-00:14:52.216 --> 00:14:56.045
+00:14:53.106 --> 00:14:56.935
 request, approve, plan,
 apply, reconcile, close.
 
 240
-00:14:56.045 --> 00:14:58.762
+00:14:56.935 --> 00:14:59.652
 Each step leaves evidence
 for a named control,
 
 241
-00:14:58.762 --> 00:15:01.907
+00:14:59.652 --> 00:15:02.797
 and the requester can never
 approve their own change.
 
 242
-00:15:01.907 --> 00:15:05.033
+00:15:02.797 --> 00:15:05.923
 The step that carries the
 most weight is reconcile.
 
 243
-00:15:05.033 --> 00:15:08.113
+00:15:05.923 --> 00:15:09.003
 An address block the code
 allocated but nobody
 
 244
-00:15:08.113 --> 00:15:11.432
+00:15:09.003 --> 00:15:12.322
 recorded is shadow inventory
 the moment it exists.
 
 245
-00:15:11.432 --> 00:15:14.285
+00:15:12.322 --> 00:15:15.175
 So the pipeline writes
 the allocation back,
 
 246
-00:15:14.285 --> 00:15:18.645
+00:15:15.175 --> 00:15:19.535
 with the request number and owner,
 and fails the run on any mismatch.
 
 247
-00:15:18.645 --> 00:15:20.650
+00:15:19.535 --> 00:15:21.540
 Next, how to build it.
 
 248
-00:15:24.400 --> 00:15:28.820
+00:15:25.290 --> 00:15:29.710
 There are documented ways to build
 this loop on ServiceNow and Terraform,
 
 249
-00:15:28.820 --> 00:15:33.458
+00:15:29.710 --> 00:15:34.348
 and whichever you choose, the approver
 has to see the actual plan that will run.
 
 250
-00:15:33.458 --> 00:15:37.381
+00:15:34.348 --> 00:15:38.271
 The bigger point is that the pipeline
 itself is inside the boundary.
 
 251
-00:15:37.381 --> 00:15:41.686
+00:15:38.271 --> 00:15:42.576
 Terraform state and plans hold
 secrets, even ones marked sensitive,
 
 252
-00:15:41.686 --> 00:15:44.761
+00:15:42.576 --> 00:15:45.651
 so where the runner, the
 state and the repository
 
 253
-00:15:44.761 --> 00:15:48.067
+00:15:45.651 --> 00:15:48.957
 live is a boundary decision,
 not a tooling preference.
 
 254
-00:15:48.067 --> 00:15:52.778
+00:15:48.957 --> 00:15:53.668
 The program's default is a self-hosted
 runner and state inside the boundary.
 
 255
-00:15:52.778 --> 00:15:56.361
+00:15:53.668 --> 00:15:57.251
 And after apply, drift goes back
 through the same front door.
 
 256
-00:15:56.361 --> 00:15:58.110
+00:15:57.251 --> 00:15:59.000
 That's Module 3.
 
 257
-00:16:01.860 --> 00:16:06.090
+00:16:02.750 --> 00:16:06.980
 Module 4 is about people and paper:
 who decides each boundary question,
 
 258
-00:16:06.090 --> 00:16:10.393
+00:16:06.980 --> 00:16:11.283
 and how the boundary gets written
 once into the authorization package,
 
 259
-00:16:10.393 --> 00:16:14.540
+00:16:11.283 --> 00:16:15.430
 kept current, and backed by the
 right questions to the provider.
 
 260
-00:16:18.290 --> 00:16:21.178
+00:16:19.180 --> 00:16:22.068
 Most boundary failures
 aren't engineering errors.
 
 261
-00:16:21.178 --> 00:16:26.010
+00:16:22.068 --> 00:16:26.900
 They're decisions nobody owned: a feature
 designed in before anyone checked it,
 
 262
-00:16:26.010 --> 00:16:30.916
+00:16:26.900 --> 00:16:31.806
 a workload placed in an unrecorded
 subscription, a provider notice nobody read.
 
 263
-00:16:30.916 --> 00:16:32.715
+00:16:31.806 --> 00:16:33.605
 So name one decider per row.
 
 264
-00:16:32.715 --> 00:16:37.178
+00:16:33.605 --> 00:16:38.068
 The authorizing official decides the
 boundary, and that can't be delegated.
 
 265
-00:16:37.178 --> 00:16:41.769
+00:16:38.068 --> 00:16:42.659
 The system owner decides placement, not
 the platform team, because vending an
 
 266
-00:16:41.769 --> 00:16:44.495
+00:16:42.659 --> 00:16:45.385
 unrecorded subscription
 is the cheapest way
 
 267
-00:16:44.495 --> 00:16:47.078
+00:16:45.385 --> 00:16:47.968
 to make an authorized system unauthorized.
 
 268
-00:16:47.078 --> 00:16:49.981
+00:16:47.968 --> 00:16:50.871
 And acquisition matters
 more than people expect:
 
 269
-00:16:49.981 --> 00:16:53.877
+00:16:50.871 --> 00:16:54.767
 the SKU you buy decides whether
 the certification even covers you.
 
 270
-00:16:53.877 --> 00:16:55.690
+00:16:54.767 --> 00:16:56.580
 Next, the record.
 
 271
-00:16:59.440 --> 00:17:02.448
+00:17:00.330 --> 00:17:03.338
 Your agency never
 authorizes a cloud service.
 
 272
-00:17:02.448 --> 00:17:05.577
+00:17:03.338 --> 00:17:06.467
 It authorizes its own
 system that uses one.
 
 273
-00:17:05.577 --> 00:17:09.124
+00:17:06.467 --> 00:17:10.014
 So your package covers only
 what you implement, configure,
 
 274
-00:17:09.124 --> 00:17:13.635
+00:17:10.014 --> 00:17:14.525
 operate or inherit, and you never paste
 the provider's control text into it.
 
 275
-00:17:13.635 --> 00:17:17.796
+00:17:14.525 --> 00:17:18.686
 The program's answer is a single
 boundary record: what's in scope,
 
 276
-00:17:17.796 --> 00:17:22.114
+00:17:18.686 --> 00:17:23.004
 what the probe found, the gaps,
 the equivalents and the exceptions.
 
 277
-00:17:22.114 --> 00:17:25.546
+00:17:23.004 --> 00:17:26.436
 Everything else cites it, so
 when a capability changes,
 
 278
-00:17:25.546 --> 00:17:28.973
+00:17:26.436 --> 00:17:29.863
 one record changes and every
 narrative stays current.
 
 279
-00:17:28.973 --> 00:17:32.036
+00:17:29.863 --> 00:17:32.926
 Information exchanges are
 where most crossings live.
 
 280
-00:17:32.036 --> 00:17:34.610
+00:17:32.926 --> 00:17:35.500
 Next, how to write the narratives.
 
 281
-00:17:38.360 --> 00:17:40.910
+00:17:39.300 --> 00:17:41.813
 Most controls aren't
 touched by the boundary.
 
 282
-00:17:40.910 --> 00:17:43.371
+00:17:41.813 --> 00:17:43.949
 The ones that are fall into four patterns,
 
 283
-00:17:43.371 --> 00:17:46.410
+00:17:43.949 --> 00:17:46.650
 and naming the pattern lets
 an assessor follow you.
 
 284
-00:17:46.410 --> 00:17:48.198
+00:17:46.650 --> 00:17:48.537
 The hard one is compensating.
 
 285
-00:17:48.198 --> 00:17:50.875
+00:17:48.537 --> 00:17:51.209
 Don't describe the missing
 feature as if you had it,
 
 286
-00:17:50.875 --> 00:17:52.835
+00:17:51.209 --> 00:17:53.163
 and don't hide the substitute either.
 
 287
-00:17:52.835 --> 00:17:56.731
+00:17:53.163 --> 00:17:56.723
 Say what the control needs, what's
 unavailable with the citation,
 
 288
-00:17:56.731 --> 00:18:01.510
+00:17:56.723 --> 00:18:01.088
 what you run instead and what it misses,
 and where the remaining gap is recorded.
 
 289
-00:18:01.510 --> 00:18:06.379
+00:18:01.088 --> 00:18:03.388
 Also know whose package you're reading:
-the GCC listing says it leverages Azure
 
 290
-00:18:06.379 --> 00:18:08.551
-Government as its infrastructure,
+00:18:03.388 --> 00:18:07.989
+the GCC listing says it relies on both
+Azure Government and Azure Commercial,
 
 291
-00:18:08.551 --> 00:18:11.772
+00:18:07.989 --> 00:18:11.224
 so your chain runs through
-two packages, plus the SKU.
+three packages, plus the SKU.
 
 292
-00:18:11.772 --> 00:18:13.872
+00:18:11.224 --> 00:18:13.240
 Next, keeping it current.
 
 293
-00:18:15.650 --> 00:18:18.929
+00:18:16.540 --> 00:18:19.819
 A package describes the system
 on the day it was signed,
 
 294
-00:18:18.929 --> 00:18:20.750
+00:18:19.819 --> 00:18:21.640
 and the boundary keeps moving.
 
 295
-00:18:20.750 --> 00:18:24.376
+00:18:21.640 --> 00:18:25.266
 Three inputs feed one review:
 provider change notices,
 
 296
-00:18:24.376 --> 00:18:29.050
+00:18:25.266 --> 00:18:29.940
 ongoing certification reports, and
 your own probe and drift findings.
 
 297
-00:18:29.050 --> 00:18:32.594
+00:18:29.940 --> 00:18:33.484
 Each gets one question: does
 this change a disposition,
 
 298
-00:18:32.594 --> 00:18:34.563
+00:18:33.484 --> 00:18:35.453
 an equivalent or an exception?
 
 299
-00:18:34.563 --> 00:18:38.224
+00:18:35.453 --> 00:18:39.114
 If it might change your risk, it
 goes to the authorizing official,
 
 300
-00:18:38.224 --> 00:18:40.849
+00:18:39.114 --> 00:18:41.739
 who decides whether it's
 a significant change.
 
 301
-00:18:40.849 --> 00:18:45.375
+00:18:41.739 --> 00:18:46.265
 A provider removing a capability your
 narrative depends on is exactly that.
 
 302
-00:18:45.375 --> 00:18:48.150
+00:18:46.265 --> 00:18:49.040
 The table is what an assessor
 should be able to find.
 
 303
-00:18:48.150 --> 00:18:50.600
+00:18:49.040 --> 00:18:51.490
 Next, what to ask providers.
 
 304
-00:18:54.350 --> 00:18:57.087
+00:18:55.240 --> 00:18:57.977
 Asking for commercial
 parity can't be answered.
 
 305
-00:18:57.087 --> 00:19:01.313
+00:18:57.977 --> 00:19:02.203
 A specific question tied to a
 published rule or exclusion can.
 
 306
-00:19:01.313 --> 00:19:06.225
+00:19:02.203 --> 00:19:07.115
 So name the item, cite the basis, and
 ask for data rather than documents.
 
 307
-00:19:06.225 --> 00:19:09.393
+00:19:07.115 --> 00:19:10.283
 The eight requests on the
 slide follow that pattern,
 
 308
-00:19:09.393 --> 00:19:14.181
+00:19:10.283 --> 00:19:15.071
 and most of them rest on obligations the
 2026 rules already place on providers,
 
 309
-00:19:14.181 --> 00:19:18.012
+00:19:15.071 --> 00:19:18.902
 like trust center access and
 machine-readable change notices.
 
 310
-00:19:18.012 --> 00:19:22.137
+00:19:18.902 --> 00:19:23.027
 Microsoft's own exception process
 sets the standard you can hold it to.
 
 311
-00:19:22.137 --> 00:19:26.407
+00:19:23.027 --> 00:19:27.297
 Record every request, its date
 and the answer in your package,
 
 312
-00:19:26.407 --> 00:19:29.225
+00:19:27.297 --> 00:19:30.115
 because a documented no is evidence too.
 
 313
-00:19:29.225 --> 00:19:31.300
+00:19:30.115 --> 00:19:32.190
 Let's close with decisions.
 
 314
-00:19:35.050 --> 00:19:38.813
+00:19:35.940 --> 00:19:39.703
 Six decisions, each with an
 owner, and two matter most.
 
 315
-00:19:38.813 --> 00:19:43.159
+00:19:39.703 --> 00:19:44.049
 The authorizing official settles the
 boundary before workloads arrive,
 
 316
-00:19:43.159 --> 00:19:45.724
+00:19:44.049 --> 00:19:46.614
 because discovering it later is expensive.
 
 317
-00:19:45.724 --> 00:19:49.200
+00:19:46.614 --> 00:19:50.090
 And every gap gets a
 deliberate response, recorded.
 
 318
-00:19:49.200 --> 00:19:53.350
+00:19:50.090 --> 00:19:54.240
 You can start this week without buying
 anything: re-cite your gap list,
 
 319
-00:19:53.350 --> 00:19:56.480
+00:19:54.240 --> 00:19:57.370
 read each service's Marketplace
 class with the date,
 
 320
-00:19:56.480 --> 00:20:00.775
+00:19:57.370 --> 00:20:01.665
 put allowed regions in audit, and name
 someone to read provider notices.
 
 321
-00:20:00.775 --> 00:20:04.775
+00:20:01.665 --> 00:20:05.665
 The license says what you bought;
 the boundary says what you may use.
 
 322
-00:20:04.775 --> 00:20:08.063
+00:20:05.665 --> 00:20:08.953
 Write it down once, cite it
 everywhere, keep it current.
 
 323
-00:20:08.063 --> 00:20:11.350
+00:20:08.953 --> 00:20:12.240
 The book has the detail,
 every claim footnoted.
 
 324
-00:20:11.350 --> 00:20:12.180
+00:20:12.240 --> 00:20:13.070
 Thank you.

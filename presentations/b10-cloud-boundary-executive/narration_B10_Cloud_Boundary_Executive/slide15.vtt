@@ -1,110 +1,110 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.037
+00:00:00.100 --> 00:00:02.982
 An agency never authorizes
 a cloud service;
 
 2
-00:00:03.037 --> 00:00:06.025
+00:00:02.982 --> 00:00:05.863
 it authorizes its own
 system, which uses one.
 
 3
-00:00:06.025 --> 00:00:09.150
+00:00:05.863 --> 00:00:08.762
 The provider's certification
 is evidence you read.
 
 4
-00:00:09.150 --> 00:00:11.289
+00:00:08.762 --> 00:00:10.788
 Your package is evidence you write,
 
 5
-00:00:11.289 --> 00:00:15.050
+00:00:10.788 --> 00:00:14.350
 and it should contain only what
 the agency is responsible for.
 
 6
-00:00:15.050 --> 00:00:19.742
+00:00:14.350 --> 00:00:18.613
 FedRAMP is blunt: don't copy and paste
 provider controls into your plan,
 
 7
-00:00:19.742 --> 00:00:25.163
+00:00:18.613 --> 00:00:23.538
 and don't blindly copy provider findings
 into your plan of action and milestones.
 
 8
-00:00:25.163 --> 00:00:27.874
+00:00:23.538 --> 00:00:25.995
 The program writes the boundary down once,
 
 9
-00:00:27.874 --> 00:00:31.825
+00:00:25.995 --> 00:00:29.575
 as a record the system owner keeps,
 and every artifact cites it.
 
 10
-00:00:31.825 --> 00:00:34.338
+00:00:29.575 --> 00:00:31.937
 The system description names the boundary.
 
 11
-00:00:34.338 --> 00:00:38.675
+00:00:31.937 --> 00:00:35.738
 Each external service is named
 with its package, class and SKU.
 
 12
-00:00:38.675 --> 00:00:40.500
+00:00:35.738 --> 00:00:37.612
 Each crossing gets an agreement.
 
 13
-00:00:40.500 --> 00:00:43.129
+00:00:37.612 --> 00:00:40.116
 When something changes,
 one record changes,
 
 14
-00:00:43.129 --> 00:00:46.050
+00:00:40.116 --> 00:00:42.899
 and every narrative that
 cites it stays current.
 
 15
-00:00:46.050 --> 00:00:47.700
+00:00:42.899 --> 00:00:44.650
 Know whose package you're reading.
 
 16
-00:00:47.700 --> 00:00:52.205
-The GCC listing says it leverages
-Azure Government as its infrastructure,
+00:00:44.650 --> 00:00:49.078
+The GCC listing says it relies on both
+Azure Government and Azure Commercial,
 
 17
-00:00:52.205 --> 00:00:56.638
-so inheritance runs through two provider
-packages before it reaches you.
+00:00:49.078 --> 00:00:53.437
+so inheritance runs through three
+provider packages before it reaches you.
 
 18
-00:00:56.638 --> 00:01:01.082
+00:00:53.437 --> 00:00:57.520
 A compensating narrative takes four
 sentences: what the control needs,
 
 19
-00:01:01.082 --> 00:01:04.998
+00:00:57.520 --> 00:01:01.118
 what the provider documents as
 unavailable, what runs instead,
 
 20
-00:01:04.998 --> 00:01:08.463
+00:01:01.118 --> 00:01:04.301
 marked derived, and where the
 remaining gap is recorded.
 
 21
-00:01:08.463 --> 00:01:11.566
+00:01:04.301 --> 00:01:07.286
 The system owner builds this
 before the package reaches
 
 22
-00:01:11.566 --> 00:01:14.801
+00:01:07.286 --> 00:01:10.400
 the authorizing official, and
 keeps it current from then on.
 
 23
-00:01:14.801 --> 00:01:17.110
+00:01:10.400 --> 00:01:12.770
 To close, the five decisions.

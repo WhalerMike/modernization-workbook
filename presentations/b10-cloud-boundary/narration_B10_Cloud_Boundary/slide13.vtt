@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.087
+00:00:00.100 --> 00:00:04.050
 Finally, the boundary has to show
 up in the agency's own package.
 
 2
-00:00:04.087 --> 00:00:07.236
+00:00:04.050 --> 00:00:06.826
 The agency never authorizes
 a cloud service;
 
 3
-00:00:07.236 --> 00:00:10.213
+00:00:06.826 --> 00:00:09.500
 it authorizes its own
 system that uses one.
 
 4
-00:00:10.213 --> 00:00:14.344
+00:00:09.500 --> 00:00:13.661
 So its plan should hold only what
 the agency is responsible for,
 
 5
-00:00:14.344 --> 00:00:18.713
+00:00:13.661 --> 00:00:18.062
 and FedRAMP is blunt: don't copy
 and paste provider controls into it.
 
 6
-00:00:18.713 --> 00:00:23.442
+00:00:18.062 --> 00:00:22.573
 Instead, write the boundary down once,
 as a record the system owner keeps,
 
 7
-00:00:23.442 --> 00:00:28.092
+00:00:22.573 --> 00:00:27.008
 and cite it everywhere: the system
 description, each external service,
 
 8
-00:00:28.092 --> 00:00:31.700
+00:00:27.008 --> 00:00:30.449
 each crossing, the POA&M and
 the component definitions.
 
 9
-00:00:31.700 --> 00:00:33.812
+00:00:30.449 --> 00:00:32.425
 Know whose package you're reading, too.
 
 10
-00:00:33.812 --> 00:00:38.881
-The GCC listing says the service leverages
-Azure Government as its infrastructure,
+00:00:32.425 --> 00:00:36.709
+The GCC listing says the service relies
+on both Azure Government and Azure
 
 11
-00:00:38.881 --> 00:00:42.574
-so the inheritance chain runs
-through two provider packages.
+00:00:36.709 --> 00:00:41.062
+Commercial, so the inheritance chain
+runs through three provider packages.
 
 12
-00:00:42.574 --> 00:00:47.721
+00:00:41.062 --> 00:00:45.580
 And a compensating narrative takes just
 four sentences: what the control needs,
 
 13
-00:00:47.721 --> 00:00:52.712
+00:00:45.580 --> 00:00:49.962
 what's unavailable, what runs instead,
 and where the remaining gap is recorded.
 
 14
-00:00:52.712 --> 00:00:55.137
+00:00:49.962 --> 00:00:52.440
 Next, what to ask your provider for.

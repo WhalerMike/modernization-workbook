@@ -841,71 +841,71 @@ derived, so report drift.
 Next, the evidence.
 
 178
-00:11:10.990 --> 00:11:15.027
+00:11:11.040 --> 00:11:14.990
 Finally, the boundary has to show
 up in the agency's own package.
 
 179
-00:11:15.027 --> 00:11:18.176
+00:11:14.990 --> 00:11:17.766
 The agency never authorizes
 a cloud service;
 
 180
-00:11:18.176 --> 00:11:21.153
+00:11:17.766 --> 00:11:20.440
 it authorizes its own
 system that uses one.
 
 181
-00:11:21.153 --> 00:11:25.284
+00:11:20.440 --> 00:11:24.601
 So its plan should hold only what
 the agency is responsible for,
 
 182
-00:11:25.284 --> 00:11:29.653
+00:11:24.601 --> 00:11:29.002
 and FedRAMP is blunt: don't copy
 and paste provider controls into it.
 
 183
-00:11:29.653 --> 00:11:34.382
+00:11:29.002 --> 00:11:33.513
 Instead, write the boundary down once,
 as a record the system owner keeps,
 
 184
-00:11:34.382 --> 00:11:39.032
+00:11:33.513 --> 00:11:37.948
 and cite it everywhere: the system
 description, each external service,
 
 185
-00:11:39.032 --> 00:11:42.640
+00:11:37.948 --> 00:11:41.389
 each crossing, the POA&M and
 the component definitions.
 
 186
-00:11:42.640 --> 00:11:44.752
+00:11:41.389 --> 00:11:43.365
 Know whose package you're reading, too.
 
 187
-00:11:44.752 --> 00:11:49.821
-The GCC listing says the service leverages
-Azure Government as its infrastructure,
+00:11:43.365 --> 00:11:47.649
+The GCC listing says the service relies
+on both Azure Government and Azure
 
 188
-00:11:49.821 --> 00:11:53.514
-so the inheritance chain runs
-through two provider packages.
+00:11:47.649 --> 00:11:52.002
+Commercial, so the inheritance chain
+runs through three provider packages.
 
 189
-00:11:53.514 --> 00:11:58.661
+00:11:52.002 --> 00:11:56.520
 And a compensating narrative takes just
 four sentences: what the control needs,
 
 190
-00:11:58.661 --> 00:12:03.652
+00:11:56.520 --> 00:12:00.902
 what's unavailable, what runs instead,
 and where the remaining gap is recorded.
 
 191
-00:12:03.652 --> 00:12:06.377
+00:12:00.902 --> 00:12:03.680
 Next, what to ask your provider for.
 
 192

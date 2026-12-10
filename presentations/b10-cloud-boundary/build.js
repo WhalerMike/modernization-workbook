@@ -427,20 +427,20 @@ Keep Entra ID as the source: provision users, federate sign-in, apply Conditiona
   icon(s, "FaBook", 8.0, 1.72, 0.6, HEX.navy);
   txt(s, "Package head", "Know whose package you read", { x: 8.75, y: 1.72, w: 3.9, h: 0.6, bold: true, color: HEX.navy, fontSize: 17, fontFace: "Cambria", valign: "middle" });
   txt(s, "Package list", bullets([
-    "GCC leverages Azure Government as its IaaS and PaaS",
+    "GCC relies on Azure Government and Azure Commercial",
     "A GCC SKU puts the tenant in scope",
     "Don't copy provider controls into your SSP",
-    "The listing's trust-center and guide fields: empty",
+    "Trust-center and guide fields: filled by Dec. 10, 2026",
   ], 13.5), { x: 8.0, y: 2.45, w: 4.6, h: 2.55, paraSpaceAfter: 6 });
   callout(s, "Narrative", 5.3, 1.2, "FaFileShield", HEX.amber, "A compensating narrative, in four sentences: ",
     "what the control needs; what's unavailable, with its citation; what runs instead, marked derived; and where the remaining gap is recorded.");
-  sources(s, "Sources: NIST SP 800-37 Rev. 2; SP 800-53 PL-2, SA-9, CA-3, CA-5, CA-7; FedRAMP Consolidated Rules for 2026 — Rev5 Certification Packages, Agency Use; NIST OSCAL; FedRAMP Marketplace. Book 10, Chapter 11.");
+  sources(s, "Sources: NIST SP 800-37 Rev. 2; SP 800-53 PL-2, SA-9, CA-3, CA-5, CA-7; FedRAMP Consolidated Rules for 2026 — Rev5 Certification Packages, Agency Use; NIST OSCAL; Marketplace MSO365MTA (Dec. 10, 2026). Book 10, Ch 11.");
   narrate(s,
 `Finally, evidence the boundary in the agency's own package. The agency never authorizes a cloud service; it authorizes its system that uses one, and its plan should only contain what the agency is responsible for. FedRAMP's Rev5 guidance is blunt: don't copy and paste provider controls into the agency plan.
 
 Write the boundary down once, as a boundary record the system owner keeps, and cite it everywhere: the system description under PL-2, each external service under SA-9 with its Marketplace package, class and SKU, each crossing under CA-3, the gaps the agency will close on the POA&M, and each equivalent in an OSCAL component definition.
 
-Know whose package you're reading. The GCC listing says the service leverages Azure Government as its infrastructure, so the inheritance chain runs through two provider packages; cite that statement beside Microsoft's pairing of GCC with commercial Entra ID, and don't paraphrase either.
+Know whose package you're reading. The GCC listing says the service relies on both Azure Government and Azure Commercial inherited services: Azure Government for the underlying infrastructure, Azure Commercial for some management-plane functions and Microsoft 365-owned servers. So the inheritance chain runs through three provider packages; cite that statement beside Microsoft's pairing of GCC with commercial Entra ID, and don't paraphrase either.
 
 A compensating narrative takes four sentences: what the control needs, what's unavailable with its citation, what runs instead marked derived, and where the remaining gap is recorded.`,
   "Book 10, Chapter 11 — Evidencing the Boundary in the Authorization Package.");

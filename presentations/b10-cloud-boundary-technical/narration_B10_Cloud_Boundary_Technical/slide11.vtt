@@ -1,54 +1,54 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.200
+00:00:00.100 --> 00:00:04.387
 The common picture of GCC is a
 fence around the commercial service.
 
 2
-00:00:04.200 --> 00:00:09.225
+00:00:04.387 --> 00:00:09.208
 Microsoft's own documentation describes
 something else: the worldwide service,
 
 3
-00:00:09.225 --> 00:00:13.125
+00:00:09.208 --> 00:00:12.988
 on the same endpoints, with a list
 of specific features left out.
 
 4
-00:00:13.125 --> 00:00:16.043
+00:00:12.988 --> 00:00:15.665
 That's good news, because
 a list can be read,
 
 5
-00:00:16.043 --> 00:00:21.450
+00:00:15.665 --> 00:00:20.626
 argued and worked one line at a time,
 while a fence can only be accepted or left.
 
 6
-00:00:21.450 --> 00:00:24.490
+00:00:20.626 --> 00:00:23.306
 And each exclusion is
 published in its own note,
 
 7
-00:00:24.490 --> 00:00:27.062
+00:00:23.306 --> 00:00:25.575
 with a citation you can hand an assessor.
 
 8
-00:00:27.062 --> 00:00:30.536
-One honest wrinkle: the
-Marketplace description says
+00:00:25.575 --> 00:00:29.205
+One honest wrinkle: the Marketplace
+record says GCC relies on
 
 9
-00:00:30.536 --> 00:00:34.087
-GCC leverages Azure Government
-as its infrastructure.
+00:00:29.205 --> 00:00:33.263
+both Azure Government and Azure
+Commercial for its infrastructure.
 
 10
-00:00:34.087 --> 00:00:36.975
+00:00:33.263 --> 00:00:35.951
 Cite both statements
 and paraphrase neither.
 
 11
-00:00:36.975 --> 00:00:39.500
+00:00:35.951 --> 00:00:38.540
 So what does GCC actually lose?
