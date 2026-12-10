@@ -110,6 +110,16 @@ Microsoft's Zero Trust Assessment, the `ZeroTrustAssessment` PowerShell module, 
 | Protect the output, and remove it when it's no longer needed | [Guide, Step 2](../books/guides/zero-trust-assessment-implementation.md#zta-step-2) | Get started with the Zero Trust Assessment[^gpc-zta-start] | Reports, exports and diagnostics can contain tenant configuration and personal information; limit access to the output directory | 2026-12-08 |
 | Plan the run's length | [Guide, Step 5](../books/guides/zero-trust-assessment-implementation.md#zta-step-5) | Run and resume assessments[^gpc-zta-run] | Runtime varies with tenant size, throttling and the tests selected; `-Timeout` defaults to 24 hours | 2026-12-08 |
 
+## Microsoft security advisories
+
+Microsoft's Security Update Guide is where Microsoft announces its CVEs, the updates that fix them and its security advisories. The books recommend reading it as SI-5 intake beside CISA's KEV catalog ([Book 12, Chapter 06](../books/b12-security-operations/06-vulnerability-management.md#b12-06-msrc)). It isn't a setting, so there's no ScubaGear policy or Azure Policy built-in to map, and it isn't a Learn page: the Microsoft page here is the Microsoft Security Response Center's.
+
+| Practice | Book | Microsoft page | What the page says | Reviewed |
+|---|---|---|---|---|
+| Take in Microsoft's CVEs, updates and advisories on an ongoing basis | [Book 12, Ch 06](../books/b12-security-operations/06-vulnerability-management.md#b12-06-msrc) | Security Update Guide[^gpc-msrc-sug] | Three views: vulnerabilities, deployments (KB and build per product) and advisories (`ADV` numbers); the monthly release is the second Tuesday | 2026-12-10 |
+| Pull the records through the API rather than reading the pages | [Book 12, Ch 06](../books/b12-security-operations/06-vulnerability-management.md#b12-06-msrc) | Security Update Guide API[^gpc-msrc-api] | Public endpoints answered without a key on December 10, 2026; records carry `exploited`, `customerActionRequired`, `latestRevisionDate` and revisions; CVRF and RSS also published | 2026-12-10 |
+| Record cloud service CVEs as inherited risk, not patch work | [Book 12, Ch 06](../books/b12-security-operations/06-vulnerability-management.md#b12-06-msrc) | Unveiling Cloud Service CVEs[^gpc-msrc-cloud] | Since June 27, 2024, CVEs for critical cloud service vulnerabilities even when no customer action is required; the guide shows whether action is required | 2026-12-10 |
+
 ## What this found
 
 - **One policy has two version numbers.** [Book 02, Appendix A](../books/b02-identity/appendix-a-federal-requirements-crosswalk.md) and [Book 04, Chapter 07](../books/b04-access/07-the-conditional-access-policy-library.md) cite **MS.AAD.3.2v1**, "if phishing-resistant MFA isn't enforced yet, enforce an alternative MFA method", as CISA's BOD 25-01 Required Configurations list still gives it.[^gpc-bodlist] The ScubaGear 2.0.0 baseline has **MS.AAD.3.2v2**, "MFA SHALL be enforced for all users", last modified February 2026,[^gpc-scuba] so a ScubaGear report shows 3.2v2. Both books now keep the directive's ID and note ScubaGear's. Every other MS.AAD ID cited in the books and decks matches both.
@@ -166,3 +176,6 @@ Related: the Microsoft automation reference, [Module 1: Foundations](../training
 [^gpc-zta-start]: Microsoft Learn, "Get started with the Zero Trust Assessment" (updated November 15, 2026), <https://learn.microsoft.com/security/zero-trust/assessment/get-started>, accessed December 8, 2026.
 [^gpc-zta-perms]: Microsoft Learn, "Zero Trust Assessment permissions" (updated November 15, 2026), <https://learn.microsoft.com/security/zero-trust/assessment/permissions>, accessed December 8, 2026.
 [^gpc-zta-run]: Microsoft Learn, "Run and resume assessments" (updated November 15, 2026), <https://learn.microsoft.com/security/zero-trust/assessment/run-assessment>, accessed December 8, 2026.
+[^gpc-msrc-sug]: Microsoft Security Response Center, Security Update Guide, <https://msrc.microsoft.com/update-guide/>, accessed December 10, 2026.
+[^gpc-msrc-api]: Microsoft, "MSRC Microsoft Security Updates API," <https://github.com/microsoft/MSRC-Microsoft-Security-Updates-API>, accessed December 10, 2026; endpoints checked by query the same day.
+[^gpc-msrc-cloud]: Microsoft Security Response Center, "Toward greater transparency: Unveiling Cloud Service CVEs," June 27, 2024, <https://www.microsoft.com/en-us/msrc/blog/2024/06/toward-greater-transparency-unveiling-cloud-service-cves>, accessed December 10, 2026.

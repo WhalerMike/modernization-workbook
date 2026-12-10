@@ -14307,6 +14307,85 @@
      "change": "Added: tracked for status and lineage in the Federal Framework Crosswalk"
     }
    ]
+  },
+  {
+   "id": "entra-connect-tshoot-objectsync",
+   "title": "Microsoft Entra Connect: Troubleshoot object synchronization",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-objectsync",
+   "status": "active",
+   "added": "2026-12-10",
+   "labels": [
+    "object sync troubleshooter"
+   ],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "change": "Added: cited in Book 02, Chapter 09, for diagnosing an object that isn't syncing"
+    }
+   ]
+  },
+  {
+   "id": "entra-connect-tshoot-object-not-syncing",
+   "title": "Troubleshoot an object that is not syncing with Microsoft Entra ID",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-object-not-syncing",
+   "status": "active",
+   "added": "2026-12-10",
+   "labels": [],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "change": "Added: cited in Book 02, Chapter 09, for diagnosing an object that isn't syncing"
+    }
+   ]
+  },
+  {
+   "id": "entra-connect-tshoot-attribute-not-syncing",
+   "title": "Troubleshoot an attribute not synchronizing in Microsoft Entra Connect",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-attribute-not-syncing",
+   "status": "active",
+   "added": "2026-12-10",
+   "labels": [],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "change": "Added: cited in Book 02, Chapter 09, for diagnosing an object that isn't syncing"
+    }
+   ]
+  },
+  {
+   "id": "entra-connect-adsynctools",
+   "title": "Microsoft Entra Connect: ADSyncTools PowerShell Reference",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-adsynctools",
+   "status": "active",
+   "added": "2026-12-10",
+   "labels": [
+    "ADSyncTools"
+   ],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "change": "Added: cited in Book 02, Chapter 09, for diagnosing an object that isn't syncing"
+    }
+   ]
+  },
+  {
+   "id": "entra-connect-tshoot-sync-errors",
+   "title": "Microsoft Entra Connect: Troubleshoot errors during synchronization",
+   "publisher": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-sync-errors",
+   "status": "active",
+   "added": "2026-12-10",
+   "labels": [],
+   "history": [
+    {
+     "date": "2026-12-10",
+     "change": "Added: cited in Book 02, Chapter 10, for synchronization errors"
+    }
+   ]
   }
  ],
  "phrases": {
