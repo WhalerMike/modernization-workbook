@@ -29,7 +29,7 @@ The runbook behind the guide's [G12 Operations and evidence](../../../books/guid
 ## Narrated tour
 {{< fmw-video DW_IP_09_Deploying_Test_Production_Narrated >}}
 
-[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_09_Deploying_Test_Production.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_09_Deploying_Test_Production_Narrated.pptx) (about 9 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-09-deploying-test-production/DW_IP_09_Deploying_Test_Production_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-09-deploying-test-production/DW_IP_09_Deploying_Test_Production_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
+[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_09_Deploying_Test_Production.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_09_Deploying_Test_Production_Narrated.pptx) (about 9 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-09-deploying-test-production/DW_IP_09_Deploying_Test_Production_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-09-deploying-test-production/DW_IP_09_Deploying_Test_Production_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
 :::
 
 <!-- tour:end -->

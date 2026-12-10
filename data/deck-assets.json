@@ -1,6 +1,6 @@
 {
- "edition": "edition-2026.12.2",
- "audio_edition": "edition-2026.12.2-audio",
+ "edition": "edition-2026.12.3",
+ "audio_edition": "edition-2026.12.3-audio",
  "files": [
   {
    "path": "presentations/attribute-driven-migration-deeper-dive-part-1/Attribute_Driven_Migration_Deeper_Dive_Part_1.pptx",
@@ -784,14 +784,14 @@
   {
    "path": "presentations/b11-zero-trust-executive/B11_Zero_Trust_Executive.pptx",
    "asset": "B11_Zero_Trust_Executive.pptx",
-   "size": 360199,
-   "sha256": "c8d0c6939368388c1187b09d59c20ebce3e278cab28557ea882fc1284a17fc4d"
+   "size": 344141,
+   "sha256": "687be2f5fdb7a01a9d72992f2bb8759516011a8381187777c91147b8bef9d905"
   },
   {
    "path": "presentations/b11-zero-trust-executive/B11_Zero_Trust_Executive_Narrated.pptx",
    "asset": "B11_Zero_Trust_Executive_Narrated.pptx",
-   "size": 8317705,
-   "sha256": "3723d430bf9b27e4a517837f86544993c76fdce49a4f650e900f9967dfd6b52f"
+   "size": 8304802,
+   "sha256": "3cebafbcbc23f229a7828a4abecd4b33c8ccec3cd936e7fff0aa14f173aa63f7"
   },
   {
    "path": "presentations/b11-zero-trust-executive/narration_B11_Zero_Trust_Executive",
@@ -803,39 +803,39 @@
   {
    "path": "presentations/b11-zero-trust-technical/B11_Zero_Trust_Technical.pptx",
    "asset": "B11_Zero_Trust_Technical.pptx",
-   "size": 2134991,
-   "sha256": "7413c77e9d10c20ae2488bbdc90c6c5b0f2eac553c40ffa5b1c5ef71e8244f6e"
+   "size": 2324352,
+   "sha256": "aefb802a199d884a0c731e7a4894f62bf48519b860b9adc7b9dd858951021f6e"
   },
   {
    "path": "presentations/b11-zero-trust-technical/B11_Zero_Trust_Technical_Narrated.pptx",
    "asset": "B11_Zero_Trust_Technical_Narrated.pptx",
-   "size": 8522956,
-   "sha256": "800c3c4ae5ac4cf852c85c55e9d8372115d8a14c33f1c61e063372972fb47452"
+   "size": 8511353,
+   "sha256": "bcb7703cc4d2e414a25fe7aa742f7411c699b7be89e29e4549cd576dfc9d27df"
   },
   {
    "path": "presentations/b11-zero-trust-technical/narration_B11_Zero_Trust_Technical",
    "asset": "B11_Zero_Trust_Technical_narration_audio.zip",
-   "size": 6340966,
-   "sha256": "549a96e1ac6494ad4c3c1b50f5d751aea86d16c459b89d89075b5e2f3c1a51a9",
+   "size": 6342406,
+   "sha256": "0adbe4d143befd6457343908389e19cce7a090fe6d78698e069ad1ea605e5189",
    "members": 32
   },
   {
    "path": "presentations/b11-zero-trust/B11_Zero_Trust.pptx",
    "asset": "B11_Zero_Trust.pptx",
-   "size": 338587,
-   "sha256": "3163c7d36ca8d57351d0e346343c234e33b572153b5d94b0ce605689067af617"
+   "size": 323848,
+   "sha256": "8588ac68955046607456488a19163a6eb055af7e3a1562430b78b7f889091218"
   },
   {
    "path": "presentations/b11-zero-trust/B11_Zero_Trust_Narrated.pptx",
    "asset": "B11_Zero_Trust_Narrated.pptx",
-   "size": 5059605,
-   "sha256": "08358d5c7b5230fa7b12bd361e8a36c91023a7725e7fb14f26cd75c9b98892b8"
+   "size": 5043156,
+   "sha256": "2d55acb79fc67259b5dc45e804ea127f0723fca8af398832d4870c3e8c3c2046"
   },
   {
    "path": "presentations/b11-zero-trust/narration_B11_Zero_Trust",
    "asset": "B11_Zero_Trust_narration_audio.zip",
-   "size": 4724718,
-   "sha256": "72e220a7f2db9c8bca99902fde3c821530698b1bf7c8ca1900dbfab7bbe4c3ff",
+   "size": 4720110,
+   "sha256": "2dfa6ee9940bd3bd5d260c6f49dcff85686c6c6c9f8bc09fc4956ab99d7475c5",
    "members": 14
   },
   {
@@ -3254,20 +3254,20 @@
   {
    "path": "presentations/guide-zero-trust-assessment/Guide_Zero_Trust_Assessment.pptx",
    "asset": "Guide_Zero_Trust_Assessment.pptx",
-   "size": 204090,
-   "sha256": "0dc8e04866006d1929355ec175b410264f893e1f89e459f1e3b815a874ecad6c"
+   "size": 204091,
+   "sha256": "157e135aafc75b9e6b74a7c187b6e146cf1ff7456dbe51b1fa89a44582b2c6a4"
   },
   {
    "path": "presentations/guide-zero-trust-assessment/Guide_Zero_Trust_Assessment_Narrated.pptx",
    "asset": "Guide_Zero_Trust_Assessment_Narrated.pptx",
-   "size": 4841176,
-   "sha256": "465933232121051e28b8028d922d513006f1dc395a6307669308fb7a6c35fbdc"
+   "size": 4829204,
+   "sha256": "fce819462bf1e02dbeb60908e678ef2db9a108737d8f480ca4525d705a5cc771"
   },
   {
    "path": "presentations/guide-zero-trust-assessment/narration_Guide_Zero_Trust_Assessment",
    "asset": "Guide_Zero_Trust_Assessment_narration_audio.zip",
-   "size": 4601848,
-   "sha256": "98778971c0e1a66ba40a78e695eac541a552d235a3724c49e1d64319183183de",
+   "size": 4589896,
+   "sha256": "9d8703c048e62f924c2ec778e31398b8d7d66cb9286a692ca0b4c6513a443e12",
    "members": 15
   },
   {
@@ -5515,20 +5515,20 @@
   {
    "path": "presentations/training-zta-module-2/Training_ZTA_Module_2.pptx",
    "asset": "Training_ZTA_Module_2.pptx",
-   "size": 213925,
-   "sha256": "284678e3692f51c3db40dc2c5b17697169e208213e9c061b801e7344c2a52e99"
+   "size": 213990,
+   "sha256": "c5eedb15031e65069ec02fa186b9d94d67116ed827f03a1b4b02ab5fba8f0ec1"
   },
   {
    "path": "presentations/training-zta-module-2/Training_ZTA_Module_2_Narrated.pptx",
    "asset": "Training_ZTA_Module_2_Narrated.pptx",
-   "size": 3717776,
-   "sha256": "a98232f81d7da8638d9bcafdde6d7f8458fdc4f8bdd3e79e5268bf2c1f088db6"
+   "size": 3765601,
+   "sha256": "37663dd56f08be0b888f3e9061f9834271a2502094d78ec00fc10d4addcb090a"
   },
   {
    "path": "presentations/training-zta-module-2/narration_Training_ZTA_Module_2",
    "asset": "Training_ZTA_Module_2_narration_audio.zip",
-   "size": 3482050,
-   "sha256": "0eb78e0c88fc09b708a4c9e28f11b33e3fe40202a73e1d482ca383214b10b5a3",
+   "size": 3529714,
+   "sha256": "2cad21c46eadc9938ad2f1e12a267f5ca60187a4d6ccaa169463ba303e08d5c2",
    "members": 14
   },
   {

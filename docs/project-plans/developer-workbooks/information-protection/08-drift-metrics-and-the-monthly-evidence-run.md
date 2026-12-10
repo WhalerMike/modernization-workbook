@@ -29,7 +29,7 @@ The code behind the guide's [G12 Operations and evidence](../../../books/guides/
 ## Narrated tour
 {{< fmw-video DW_IP_08_Drift_Metrics_Evidence_Narrated >}}
 
-[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_08_Drift_Metrics_Evidence.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_08_Drift_Metrics_Evidence_Narrated.pptx) (about 10 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-08-drift-metrics-evidence/DW_IP_08_Drift_Metrics_Evidence_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-08-drift-metrics-evidence/DW_IP_08_Drift_Metrics_Evidence_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
+[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_08_Drift_Metrics_Evidence.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_08_Drift_Metrics_Evidence_Narrated.pptx) (about 10 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-08-drift-metrics-evidence/DW_IP_08_Drift_Metrics_Evidence_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-08-drift-metrics-evidence/DW_IP_08_Drift_Metrics_Evidence_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
 :::
 
 <!-- tour:end -->

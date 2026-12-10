@@ -29,7 +29,7 @@ The code behind the guide's [G5 Rights Management and recovery](../../../books/g
 ## Narrated tour
 {{< fmw-video DW_IP_05_Rights_Management_Encryption_Narrated >}}
 
-[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_05_Rights_Management_Encryption.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_05_Rights_Management_Encryption_Narrated.pptx) (about 8 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-05-rights-management-encryption/DW_IP_05_Rights_Management_Encryption_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-05-rights-management-encryption/DW_IP_05_Rights_Management_Encryption_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
+[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_05_Rights_Management_Encryption.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_05_Rights_Management_Encryption_Narrated.pptx) (about 8 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-05-rights-management-encryption/DW_IP_05_Rights_Management_Encryption_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-05-rights-management-encryption/DW_IP_05_Rights_Management_Encryption_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
 :::
 
 <!-- tour:end -->

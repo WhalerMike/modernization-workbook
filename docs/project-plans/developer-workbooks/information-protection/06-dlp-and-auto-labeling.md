@@ -29,7 +29,7 @@ The code behind the guide's [G8 DLP and endpoint DLP](../../../books/guides/info
 ## Narrated tour
 {{< fmw-video DW_IP_06_DLP_Auto_Labeling_Narrated >}}
 
-[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_06_DLP_Auto_Labeling.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.2/DW_IP_06_DLP_Auto_Labeling_Narrated.pptx) (about 9 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-06-dlp-auto-labeling/DW_IP_06_DLP_Auto_Labeling_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-06-dlp-auto-labeling/DW_IP_06_DLP_Auto_Labeling_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
+[Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_06_DLP_Auto_Labeling.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.3/DW_IP_06_DLP_Auto_Labeling_Narrated.pptx) (about 9 minutes, captions) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-06-dlp-auto-labeling/DW_IP_06_DLP_Auto_Labeling_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/dw-ip-06-dlp-auto-labeling/DW_IP_06_DLP_Auto_Labeling_Narrated.vtt). Recorded on December 5, 2026 from the approved chapter.
 :::
 
 <!-- tour:end -->
