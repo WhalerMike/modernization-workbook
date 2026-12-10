@@ -77,3 +77,9 @@ Each Lab 2 step that was done only in a portal or by hand now has a command bloc
 | 4 | `activate` with `subjects`; runs regardless of scope and trigger; `204` | Lab 2, steps 5 and 6 | verified | Learn, workflow: activate |
 | 5 | Task processing results per user: path and properties | Lab 2, steps 5 and 6 | verified | Learn, List taskProcessingResults (for a user) |
 | 6 | `createNewVersion` takes the whole workflow; permanent delete from `deletedItems/workflows` | Lab 2, step 7 | verified | Learn, workflow: createNewVersion; Delete deletedItemContainer |
+
+## Re-check, December 10, 2026: the Microsoft 365 GCC package
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |

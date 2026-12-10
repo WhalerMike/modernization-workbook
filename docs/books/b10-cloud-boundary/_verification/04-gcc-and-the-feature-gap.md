@@ -70,3 +70,9 @@ New section "A worked case: Global Secure Access's network and privacy facts". M
 | GSA-7 | Traffic and remote network health logs 30 days | Worked case | verified | Microsoft Learn "Global Secure Access logs and monitoring", read Nov 9, 2026 |
 | GSA-8 | FedRAMP High; environment not stated | Worked case | verified | Microsoft Learn "Global Secure Access Certifications", read Nov 9, 2026 |
 | GSA-9 | Connector TLS 1.2 and 1.3, default Windows ciphers; CBC and RSA suites marked weak | Worked case | verified | Microsoft Learn "Ciphers for Microsoft Entra Private Access", read Nov 9, 2026 |
+
+## Re-check, December 10, 2026: the Microsoft 365 GCC package
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |

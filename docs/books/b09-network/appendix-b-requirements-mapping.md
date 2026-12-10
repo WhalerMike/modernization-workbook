@@ -133,7 +133,7 @@ Every URL below was opened on October 21, 2026. Primary sources (federal documen
 - FedRAMP, "Important Dates for the Consolidated Rules for 2026." <https://www.fedramp.gov/2026/timeline/>
 - FedRAMP, "Definitions," *FedRAMP Consolidated Rules for 2026*. <https://www.fedramp.gov/2026/definitions/>
 - FedRAMP, Notice NTC-0013, *Rev5 Baseline Changes*, June 16, 2026. <https://fedramp.gov/notices/0013>
-- FedRAMP Marketplace product data, and Microsoft 365 Government Community Cloud & Supporting Services (MSO365MT): FedRAMP Certified, Class C (Moderate). <https://www.fedramp.gov/marketplace/products.json>; <https://www.fedramp.gov/marketplace/products/MSO365MT/>
+- FedRAMP Marketplace product data, and Microsoft 365 Government Community Cloud & Supporting Services (MSO365MTA): FedRAMP Certified, Class D (High), certification date October 19, 2026; the Class C package MSO365MT cited before is no longer listed (read Dec 10, 2026). <https://www.fedramp.gov/marketplace/products.json>; <https://www.fedramp.gov/marketplace/products/MSO365MTA/>
 - GSA, "Enterprise Infrastructure Solutions." <https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/telecommunications-and-network-services/enterprise-infrastructure-solutions>
 - GSA, "Enterprise Infrastructure Solutions Transition." <https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/telecommunications-and-network-services/enterprise-infrastructure-solutions/eis-transition>
 - GSA, "Legacy IT contracts." <https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/legacy-it-contracts>

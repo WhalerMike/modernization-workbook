@@ -73,7 +73,7 @@ Every URL below was opened on October 20, 2026, except the M-26-14 memorandum, o
 - CISA, *Zero Trust Maturity Model*, Version 2.0, April 2023. <https://www.cisa.gov/zero-trust-maturity-model>
 - FedRAMP, "Using a FedRAMP Certified Cloud Service," *FedRAMP Consolidated Rules for 2026*. <https://www.fedramp.gov/2026/agencies/use/>
 - FedRAMP Marketplace, Infoblox Government Cloud (package FR2017257053): FedRAMP Certified, Class C (Moderate), Rev5, agency path, certified since December 15, 2022. <https://www.fedramp.gov/marketplace/products/FR2017257053/>
-- FedRAMP Marketplace, Microsoft 365 Government Community Cloud & Supporting Services (package MSO365MT): FedRAMP Certified, Class C (Moderate). <https://www.fedramp.gov/marketplace/products/MSO365MT/>
+- FedRAMP Marketplace, Microsoft 365 Government Community Cloud & Supporting Services (package MSO365MTA): FedRAMP Certified, Class D (High), certification date October 19, 2026; the Class C package MSO365MT cited before is no longer listed (read Dec 10, 2026). <https://www.fedramp.gov/marketplace/products/MSO365MTA/>
 
 ### Primary sources: IETF, IANA and CA/Browser Forum standards
 

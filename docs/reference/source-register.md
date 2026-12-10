@@ -4,7 +4,7 @@ subtitle: "Every source the slides and videos link to: one permanent row each, u
 description: "The Federal Modernization Workbook's register of the sources its slides and videos link to, each with a permanent address, a link to the original, its revision history and its latest weekly check."
 doc-type: reference
 fmw-eyebrow: "Reference"
-date-modified: 2026-12-03
+date-modified: 2026-12-10
 review-status: approved
 reviewed-sha256: eba018a8049c9a3d855370ab5ddf17b56108c8ba8899bbc398f7939bcec2fbd9
 last-reviewed: 2026-12-06
@@ -118,7 +118,7 @@ This register lists 800 sources. A slide or a video description links to a sourc
 | [FedRAMP Definitions](https://www.fedramp.gov/2026/definitions/){#fedramp-definitions} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-definitions"} |
 | [FedRAMP Full Rev5 Control Reference](https://www.fedramp.gov/2026/reference/controls/){#fedramp-2026-rev5-controls} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-2026-rev5-controls"} |
 | [FedRAMP Marketplace data](https://www.fedramp.gov/marketplace/products.json){#fedramp-marketplace} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-marketplace"} |
-| [FedRAMP Marketplace: Microsoft 365 Multi-Tenant](https://www.fedramp.gov/marketplace/products/MSO365MT/){#fedramp-marketplace-mso365mt} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-marketplace-mso365mt"} |
+| [FedRAMP Marketplace: Microsoft 365 GCC](https://www.fedramp.gov/marketplace/products/MSO365MTA/){#fedramp-marketplace-mso365mt} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-marketplace-mso365mt"} |
 | [FedRAMP Minimum Assessment Scope](https://www.fedramp.gov/2026/reference/minimum-assessment-scope/){#fedramp-minimum-assessment-scope} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-minimum-assessment-scope"} |
 | [FedRAMP Notice NTC-0004, Initial Outcome from RFC-0020 FedRAMP Authorization Designations](https://www.fedramp.gov/notices/0004/){#ntc-0004} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="ntc-0004"} |
 | [FedRAMP Notice NTC-0013, Rev5 Baseline Changes](https://fedramp.gov/notices/0013){#ntc-0013} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="ntc-0013"} |
@@ -971,6 +971,7 @@ This register lists 800 sources. A slide or a video description links to a sourc
 
 | Date | Source | Change |
 |---|---|---|
+| December 10, 2026 | [FedRAMP Marketplace: Microsoft 365 GCC](#fedramp-marketplace-mso365mt) | Moved: the GCC package is now MSO365MTA (FedRAMP Certified, Class D, October 19, 2026); the MSO365MT page returns 404 |
 | December 3, 2026 | 17 sources | Added: tracked for status and lineage in the Federal Framework Crosswalk |
 | November 20, 2026 | 3 sources | Added: cited on the narrated deck slides |
 | November 18, 2026 | [AWS Security Hub CSPM in AWS GovCloud (US)](#security-hub-cspm-in-govcloud) | Label moved to the new row aws-security-hub-cspm-govcloud, which replaces this retired row now that the workbook cites the source again |
