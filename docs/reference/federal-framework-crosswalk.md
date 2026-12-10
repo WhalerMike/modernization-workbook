@@ -188,6 +188,10 @@ A review of public federal authorities, checked against each official source on 
 
   No book cites the SI or Copilot baselines yet. They are recorded here so that a book can pick them up when CISA publishes them.
 
+## Additions made, December 10, 2026
+
+- **Vendor advisories under SI-5.** SP 800-53 SI-5 asks the organization to receive security alerts and advisories from external organizations on an ongoing basis. [Book 12, Chapter 06](../books/b12-security-operations/06-vulnerability-management.md#b12-06-msrc) now names Microsoft's Security Update Guide as that intake for the Microsoft estate, read beside CISA's KEV catalog. Microsoft's "exploited" flag is an early warning; the BOD 26-04 clock still starts at KEV listing or first detection. Microsoft's cloud service CVEs are recorded as inherited risk, which is the shared-responsibility line BOD 26-04's guidance draws. No federal source was added or changed: SI-5, BOD 26-04 and the KEV catalog were already cited, and the Security Update Guide is a vendor source, so it is mapped in the [Microsoft Practice Crosswalk](graph-practice-crosswalk.md#microsoft-security-advisories) rather than here.
+
 ## Every federal source the books cite
 
 The status table above covers the frameworks a modernization program is usually measured against. The books cite far more. A sweep of the books on October 23, 2026 (Books 00 to 17, before Books 18 and 19 existed) found **229 distinct federal instruments** (231 with the NIST Privacy Framework and SP 800-217, added November 2, 2026): laws, regulations, executive orders, OMB memoranda and circulars, CISA directives and programs, NIST publications, FedRAMP rules, NARA schedules and other federal sources. They are listed below by category, with the books that cite each and its status as the books state it; each book checked its own citations against the primary source on the date it was built. Vendor documents, IETF RFCs and GAO reports are not listed.
