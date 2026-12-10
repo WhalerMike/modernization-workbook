@@ -966,43 +966,43 @@
  ],
  "26": [
   [
-   0.05,
-   2.438,
+   0.1,
+   2.55,
    "For both tools, three habits matter."
   ],
   [
-   2.487,
-   6.287,
+   2.6,
+   6.062,
    "Pin the version, and record it with every run, along with the configuration file that holds your exceptions."
   ],
   [
-   8.775,
-   2.962,
+   8.662,
+   2.825,
    "Keep the results file exactly as the tool wrote it."
   ],
   [
-   11.738,
-   3.775,
+   11.488,
+   3.513,
    "Never edit or rename it; only hash it and copy it."
   ],
   [
-   15.512,
-   1.413,
+   15.0,
+   1.488,
    "And expect quirks."
   ],
   [
-   16.925,
-   7.6,
-   "Microsoft's tool is a fast-moving community project, it can run for more than a day on a big tenant, and you shouldn't stop it halfway."
+   16.488,
+   9.137,
+   "Microsoft's tool is a fast-moving community project, and Microsoft Learn says its run time varies with the tenant's size; the tool's default timeout is a full day."
   ],
   [
-   24.525,
-   6.65,
+   25.625,
+   6.088,
    "One honest gap, too: the Google Workspace assessor isn't wired into the program's evidence chain yet."
   ],
   [
-   31.175,
-   2.812,
+   31.712,
+   2.562,
    "Next, how a result becomes evidence."
   ]
  ],

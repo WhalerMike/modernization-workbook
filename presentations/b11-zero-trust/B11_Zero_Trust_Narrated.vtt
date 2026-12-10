@@ -729,313 +729,317 @@ is the only failure.
 Next, running the assessment.
 
 153
-00:09:55.960 --> 00:09:58.960
+00:09:56.010 --> 00:09:59.110
 Then run the assessment,
 and keep the evidence clean.
 
 154
-00:09:58.960 --> 00:10:02.985
+00:09:59.110 --> 00:10:02.973
 A few things are decided before either
 tool touches a production tenant.
 
 155
-00:10:02.985 --> 00:10:07.435
+00:10:02.973 --> 00:10:06.897
 Scope comes from the BOD
 25-01 tenant inventory.
 
 156
-00:10:07.435 --> 00:10:10.912
+00:10:06.897 --> 00:10:10.234
 Each tool gets its own dedicated
 host inside the boundary,
 
 157
-00:10:10.912 --> 00:10:14.823
+00:10:10.234 --> 00:10:13.986
 because their dependencies conflict,
 and its own reader account.
 
 158
-00:10:14.823 --> 00:10:17.088
+00:10:13.986 --> 00:10:16.121
 Output is handled as controlled data,
 
 159
-00:10:17.088 --> 00:10:20.961
+00:10:16.121 --> 00:10:19.772
 and the assessment accounts belong
 in the agency's logging plan.
 
 160
-00:10:20.961 --> 00:10:24.991
+00:10:19.772 --> 00:10:23.473
 For ScubaGear, the configuration
 file is the exception record:
 
 161
-00:10:24.991 --> 00:10:28.247
+00:10:23.473 --> 00:10:26.461
 omissions with a rationale
 and an expiration date.
 
 162
-00:10:28.247 --> 00:10:31.580
+00:10:26.461 --> 00:10:29.514
 It's versioned, and its hash
 is recorded with every run,
 
 163
-00:10:31.580 --> 00:10:33.322
+00:10:29.514 --> 00:10:31.110
 along with the tool version.
 
 164
-00:10:33.322 --> 00:10:38.398
+00:10:31.110 --> 00:10:35.847
 The results file is never renamed
 or edited, only hashed and copied.
 
 165
-00:10:38.398 --> 00:10:41.785
-The Zero Trust Assessment can
-take more than a day to run.
+00:10:35.847 --> 00:10:37.617
+For the Zero Trust Assessment,
 
 166
-00:10:41.785 --> 00:10:46.496
+00:10:37.617 --> 00:10:41.298
+Microsoft Learn says the run time
+varies with the tenant's size.
+
+167
+00:10:41.298 --> 00:10:45.894
 And one caution: install the program's
 toolkit only from its own repository,
 
-167
-00:10:46.496 --> 00:10:50.523
+168
+00:10:45.894 --> 00:10:49.823
 because a public Python package
 with the same name is unrelated.
 
-168
-00:10:50.523 --> 00:10:53.110
+169
+00:10:49.823 --> 00:10:52.350
 Next, ingesting the evidence.
 
-169
+170
 00:10:56.860 --> 00:11:00.609
 Most agencies run ScubaGear,
 save the HTML report,
 
-170
+171
 00:11:00.609 --> 00:11:03.260
 and reopen it when an assessor asks.
 
-171
+172
 00:11:03.260 --> 00:11:08.653
 The program treats each tool as an adapter
 instead: one input to one evidence chain,
 
-172
+173
 00:11:08.653 --> 00:11:12.460
 with the tools left exactly as
 their publishers ship them.
 
-173
+174
 00:11:12.460 --> 00:11:14.873
 Each run flows through four stages.
 
-174
+175
 00:11:14.873 --> 00:11:16.810
 The tool writes its raw output.
 
-175
+176
 00:11:16.810 --> 00:11:22.347
 Each result becomes a claim, stamped with
 who issued it, when, and a lineage hash.
 
-176
+177
 00:11:22.347 --> 00:11:25.473
 Claims from one interval
 are sealed into a bundle.
 
-177
+178
 00:11:25.473 --> 00:11:29.861
 And the bundle emits OSCAL
 assessment results and POA&M items.
 
-178
+179
 00:11:29.861 --> 00:11:34.548
 Take one example: the policy that
 blocks legacy authentication fails.
 
-179
+180
 00:11:34.548 --> 00:11:38.985
 The claim ties back to the raw result,
 and the bundle opens a POA&M item.
 
-180
+181
 00:11:38.985 --> 00:11:42.155
 Months later, an assessor
 can rebuild the bundle and
 
-181
+182
 00:11:42.155 --> 00:11:45.547
 walk back to the raw output
 without re-running anything.
 
-182
+183
 00:11:45.547 --> 00:11:48.709
 The limits are stated too:
 it runs on an interval,
 
-183
+184
 00:11:48.709 --> 00:11:51.060
 and Google Workspace is still a gap.
 
-184
+185
 00:11:51.060 --> 00:11:54.210
 Next, turning findings into a program.
 
-185
+186
 00:11:57.960 --> 00:12:00.598
 Last, turn findings into a program.
 
-186
+187
 00:12:00.598 --> 00:12:02.935
 Read each result before counting it.
 
-187
+188
 00:12:02.935 --> 00:12:05.460
 Only failures and warnings are findings.
 
-188
+189
 00:12:05.460 --> 00:12:08.460
 A skipped check isn't
 a gap and isn't a pass.
 
-189
+190
 00:12:08.460 --> 00:12:11.509
 It's absence of evidence,
 recorded with the reason,
 
-190
+191
 00:12:11.509 --> 00:12:15.598
 often a license or a government-cloud
 feature that isn't available.
 
-191
+192
 00:12:15.598 --> 00:12:18.605
 Findings are scored with
 a documented method,
 
-192
+193
 00:12:18.605 --> 00:12:23.748
 priority weighs severity against effort,
 and the buckets run from P1 down to P4.
 
-193
+194
 00:12:23.748 --> 00:12:26.489
 Quick wins go into the next change window;
 
-194
+195
 00:12:26.489 --> 00:12:29.472
 major projects go on a
 pillar owner's roadmap.
 
-195
+196
 00:12:29.472 --> 00:12:35.871
 Both tools' findings are reconciled
 against the same SP 800-53 control,
 
-196
+197
 00:12:35.871 --> 00:12:39.247
 so two pieces of evidence become
 one finding for one owner.
 
-197
+198
 00:12:39.247 --> 00:12:43.753
 Anything not fixed and not excepted
 becomes a POA&M item the authorizing
 
-198
+199
 00:12:43.753 --> 00:12:47.884
 official approves, and drift goes
 to the authorizing official too.
 
-199
+200
 00:12:47.884 --> 00:12:49.964
 Then re-run after every wave,
 
-200
+201
 00:12:49.964 --> 00:12:54.122
 so a finding is closed by
 evidence, not by a ticket status.
 
-201
+202
 00:12:54.122 --> 00:12:56.310
 Let's close with the decisions.
 
-202
+203
 00:13:00.060 --> 00:13:01.435
 So, four decisions.
 
-203
+204
 00:13:01.435 --> 00:13:04.597
 Name an agency-level owner
 of the Zero Trust posture,
 
-204
+205
 00:13:04.597 --> 00:13:07.685
 separate from every cloud
 provider relationship.
 
-205
+206
 00:13:07.685 --> 00:13:11.415
 Reconcile the network, every
 cloud and the virtualization
 
-206
+207
 00:13:11.415 --> 00:13:15.373
 estate to one authoritative record
 before scoring any of them.
 
-207
+208
 00:13:15.373 --> 00:13:21.777
 Close the BOD 25-01 mandatory
 findings before measuring maturity,
 
-208
+209
 00:13:21.777 --> 00:13:25.173
 with Google Workspace
 due December 1, 2026.
 
-209
+210
 00:13:25.173 --> 00:13:29.153
 And move every exception into
 the versioned configuration file,
 
-210
+211
 00:13:29.153 --> 00:13:33.723
 with an expiration, routing each standing
 one to the authorizing official.
 
-211
+212
 00:13:33.723 --> 00:13:35.922
 The next step needs no procurement.
 
-212
+213
 00:13:35.922 --> 00:13:40.015
 Find out, pillar by pillar, which
 evidence can be re-run without
 
-213
+214
 00:13:40.015 --> 00:13:44.348
 the operator's help, because every
 no marks the adoption boundary.
 
-214
+215
 00:13:44.348 --> 00:13:48.059
 And put the assessment hosts and
 accounts in the logging plan now.
 
-215
+216
 00:13:48.059 --> 00:13:49.736
 Unify first, assess second,
 
-216
+217
 00:13:49.736 --> 00:13:53.698
 and let named people make the
 decisions the evidence supports.
 
-217
+218
 00:13:53.698 --> 00:13:58.286
 Zero Trust and Assessment has the
 detail, every claim footnoted.
 
-218
+219
 00:13:58.286 --> 00:13:59.100
 Thank you.

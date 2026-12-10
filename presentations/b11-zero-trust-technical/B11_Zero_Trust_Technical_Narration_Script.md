@@ -102,7 +102,7 @@ Five decisions come before either tool touches production. Scope: which tenants 
 
 ## Slide 26 — Running both tools: pin, record, never edit the output
 
-For both tools, three habits matter. Pin the version, and record it with every run, along with the configuration file that holds your exceptions. Keep the results file exactly as the tool wrote it. Never edit or rename it; only hash it and copy it. And expect quirks. Microsoft's tool is a fast-moving community project, it can run for more than a day on a big tenant, and you shouldn't stop it halfway. One honest gap, too: the Google Workspace assessor isn't wired into the program's evidence chain yet. Next, how a result becomes evidence.
+For both tools, three habits matter. Pin the version, and record it with every run, along with the configuration file that holds your exceptions. Keep the results file exactly as the tool wrote it. Never edit or rename it; only hash it and copy it. And expect quirks. Microsoft's tool is a fast-moving community project, and Microsoft Learn says its run time varies with the tenant's size; the tool's default timeout is a full day. One honest gap, too: the Google Workspace assessor isn't wired into the program's evidence chain yet. Next, how a result becomes evidence.
 
 ## Slide 27 — From result to claim: four stages and one worked trace
 

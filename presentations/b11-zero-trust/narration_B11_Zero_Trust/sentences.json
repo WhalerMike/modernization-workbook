@@ -546,58 +546,58 @@
  ],
  "11": [
   [
-   0.05,
-   3.0,
+   0.1,
+   3.1,
    "Then run the assessment, and keep the evidence clean."
   ],
   [
-   3.05,
-   4.025,
+   3.15,
+   3.913,
    "A few things are decided before either tool touches a production tenant."
   ],
   [
-   7.075,
-   4.45,
+   7.062,
+   3.925,
    "Scope comes from the B O D twenty-five oh-one tenant inventory."
   ],
   [
-   11.525,
-   7.388,
+   10.988,
+   7.088,
    "Each tool gets its own dedicated host inside the boundary, because their dependencies conflict, and its own reader account."
   ],
   [
-   18.913,
-   6.138,
+   18.075,
+   5.787,
    "Output is handled as controlled data, and the assessment accounts belong in the agency's logging plan."
   ],
   [
-   25.05,
-   7.287,
+   23.863,
+   6.688,
    "For ScubaGear, the configuration file is the exception record: omissions with a rationale and an expiration date."
   ],
   [
-   32.337,
-   5.075,
+   30.55,
+   4.65,
    "It's versioned, and its hash is recorded with every run, along with the tool version."
   ],
   [
-   37.413,
-   5.075,
+   35.2,
+   4.737,
    "The results file is never renamed or edited, only hashed and copied."
   ],
   [
-   42.487,
-   3.388,
-   "The Zero Trust Assessment can take more than a day to run."
+   39.938,
+   5.45,
+   "For the Zero Trust Assessment, Microsoft Learn says the run time varies with the tenant's size."
   ],
   [
-   45.875,
-   8.738,
+   45.388,
+   8.525,
    "And one caution: install the program's toolkit only from its own repository, because a public Python package with the same name is unrelated."
   ],
   [
-   54.612,
-   2.237,
+   53.913,
+   2.212,
    "Next, ingesting the evidence."
   ]
  ],
