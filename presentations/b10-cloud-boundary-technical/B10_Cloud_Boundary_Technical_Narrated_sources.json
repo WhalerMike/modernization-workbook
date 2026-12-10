@@ -219,11 +219,15 @@
  },
  {
   "slide": 13,
-  "title": "Two GCC packages, and why High won't bring features back",
+  "title": "GCC is now Class D, and why that won't bring features back",
   "links": [
    {
     "text": "FedRAMP Marketplace products.json",
     "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-marketplace"
+   },
+   {
+    "text": "MSO365MTA",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-marketplace-mso365mt"
    },
    {
     "text": "MSO365MT",
@@ -519,6 +523,10 @@
    },
    {
     "text": "Marketplace MSO365MT",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-marketplace-mso365mt"
+   },
+   {
+    "text": "MSO365MTA",
     "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#fedramp-marketplace-mso365mt"
    },
    {
