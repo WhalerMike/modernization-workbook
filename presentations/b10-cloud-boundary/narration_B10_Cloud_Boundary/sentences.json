@@ -704,43 +704,43 @@
  ],
  "13": [
   [
-   0.05,
-   4.037,
+   0.1,
+   3.95,
    "Finally, the boundary has to show up in the agency's own package."
   ],
   [
-   4.088,
-   6.125,
+   4.0,
+   5.5,
    "The agency never authorizes a cloud service; it authorizes its own system that uses one."
   ],
   [
-   10.213,
-   8.5,
+   9.5,
+   8.562,
    "So its plan should hold only what the agency is responsible for, and fed-ramp is blunt: don't copy and paste provider controls into it."
   ],
   [
-   18.712,
-   12.988,
+   18.062,
+   12.387,
    "Instead, write the boundary down once, as a record the system owner keeps, and cite it everywhere: the system description, each external service, each crossing, the POA&M and the component definitions."
   ],
   [
-   31.7,
-   2.112,
+   30.45,
+   1.975,
    "Know whose package you're reading, too."
   ],
   [
-   33.812,
-   8.762,
-   "The G C C listing says the service leverages Azure Government as its infrastructure, so the inheritance chain runs through two provider packages."
+   32.425,
+   8.637,
+   "The G C C listing says the service relies on both Azure Government and Azure Commercial, so the inheritance chain runs through three provider packages."
   ],
   [
-   42.575,
-   10.137,
+   41.062,
+   8.9,
    "And a compensating narrative takes just four sentences: what the control needs, what's unavailable, what runs instead, and where the remaining gap is recorded."
   ],
   [
-   52.712,
-   2.425,
+   49.962,
+   2.475,
    "Next, what to ask your provider for."
   ]
  ]

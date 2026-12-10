@@ -562,10 +562,10 @@ The system owner makes these requests, with acquisition. Put them to your provid
   s.addTable([head(["Package artifact", "What the boundary record adds", "Basis"]), ...arts.map((r) => [{ text: r[0], options: { bold: true, color: HEX.navy } }, { text: r[1] }, { text: r[2], options: { bold: true } }])],
     tableOpts([2.15, 3.45, 1.0], { y: 1.5, fontSize: 12, rowH: [0.38, 0.44, 0.44, 0.44, 0.44, 0.44, 0.44, 0.44] }));
   sideBox(s, "Whose", 7.45, 5.3, 3.55, "FaBook", HEX.navy, HEX.navyTint, "KNOW WHOSE PACKAGE YOU READ", "Inherit; don't copy", [
-    "GCC leverages Azure Government as its IaaS and PaaS: two packages",
+    "GCC relies on Azure Government and Azure Commercial: three packages",
     "A GCC SKU puts the tenant in scope",
     "Don't copy provider controls into your SSP",
-    "Listing's trust-center and guide fields: empty",
+    "Trust-center and guide fields: filled by Dec. 10, 2026",
   ], 13);
   decision(s, "Write the boundary down once, as a boundary record that the SSP, POA&M and component definition all cite; keep it current from the probe and provider notices.",
     "System owner keeps it; the AO determines the boundary", "Before the package reaches the AO, then continuously");
@@ -575,7 +575,7 @@ The system owner makes these requests, with acquisition. Put them to your provid
 
 The program writes the boundary down once, as a boundary record the system owner keeps, and every artifact cites it. The system description names the boundary the authorizing official determined. The external services section names each certified service with its Marketplace package, class and SKU. Each crossing, such as a federated trust or a connector, is an information exchange with an agreement. Gaps you'll close go on the plan of action and milestones. Each equivalent is described as a component in OSCAL. When the probe finds a change, one record changes, and every narrative that cites it is current.
 
-Know whose package you're reading. The GCC listing says the service leverages Azure Government as its infrastructure, so inheritance runs through two provider packages before it reaches you. And on October 21, 2026, that listing's trust-center and secure-configuration fields were empty; by December 10, the Class D package's record filled both. Either way, record where you got the guidance.
+Know whose package you're reading. The GCC listing says the service relies on both Azure Government and Azure Commercial inherited services, so inheritance runs through three provider packages before it reaches you. And on October 21, 2026, that listing's trust-center and secure-configuration fields were empty; by December 10, the Class D package's record filled both. Either way, record where you got the guidance.
 
 A compensating narrative takes four sentences: what the control needs; what the provider documents as unavailable, with the citation; what runs instead, marked derived; and where the remaining gap is recorded.
 

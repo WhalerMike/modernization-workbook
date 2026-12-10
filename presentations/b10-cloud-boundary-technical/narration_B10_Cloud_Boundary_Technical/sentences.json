@@ -356,38 +356,38 @@
  ],
  "11": [
   [
-   0.05,
-   4.15,
+   0.1,
+   4.287,
    "The common picture of G C C is a fence around the commercial service."
   ],
   [
-   4.2,
-   8.925,
+   4.338,
+   8.65,
    "Microsoft's own documentation describes something else: the worldwide service, on the same endpoints, with a list of specific features left out."
   ],
   [
-   13.125,
-   8.325,
+   12.988,
+   7.638,
    "That's good news, because a list can be read, argued and worked one line at a time, while a fence can only be accepted or left."
   ],
   [
-   21.45,
-   5.612,
+   20.625,
+   4.95,
    "And each exclusion is published in its own note, with a citation you can hand an assessor."
   ],
   [
-   27.062,
-   7.025,
-   "One honest wrinkle: the Marketplace description says G C C leverages Azure Government as its infrastructure."
+   25.575,
+   7.688,
+   "One honest wrinkle: the Marketplace record says G C C relies on both Azure Government and Azure Commercial for its infrastructure."
   ],
   [
-   34.087,
-   2.888,
+   33.263,
+   2.688,
    "Cite both statements and paraphrase neither."
   ],
   [
-   36.975,
-   2.525,
+   35.95,
+   2.575,
    "So what does G C C actually lose?"
   ]
  ],
@@ -893,38 +893,38 @@
  ],
  "29": [
   [
-   0.05,
-   2.55,
+   0.1,
+   2.513,
    "Most controls aren't touched by the boundary."
   ],
   [
-   2.6,
-   5.5,
+   2.562,
+   4.888,
    "The ones that are fall into four patterns, and naming the pattern lets an assessor follow you."
   ],
   [
-   8.1,
-   1.788,
+   7.45,
+   1.887,
    "The hard one is compensating."
   ],
   [
-   9.887,
-   4.638,
+   9.338,
+   4.625,
    "Don't describe the missing feature as if you had it, and don't hide the substitute either."
   ],
   [
-   14.525,
-   8.675,
+   13.963,
+   7.925,
    "Say what the control needs, what's unavailable with the citation, what you run instead and what it misses, and where the remaining gap is recorded."
   ],
   [
-   23.2,
-   10.262,
-   "Also know whose package you're reading: the G C C listing says it leverages Azure Government as its infrastructure, so your chain runs through two packages, plus the SKU."
+   21.887,
+   10.137,
+   "Also know whose package you're reading: the G C C listing says it relies on both Azure Government and Azure Commercial, so your chain runs through three packages, plus the SKU."
   ],
   [
-   33.462,
-   1.8,
+   32.025,
+   1.7,
    "Next, keeping it current."
   ]
  ],

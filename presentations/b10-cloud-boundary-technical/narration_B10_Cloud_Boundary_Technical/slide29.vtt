@@ -1,56 +1,56 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.600
+00:00:00.100 --> 00:00:02.613
 Most controls aren't
 touched by the boundary.
 
 2
-00:00:02.600 --> 00:00:05.061
+00:00:02.613 --> 00:00:04.749
 The ones that are fall into four patterns,
 
 3
-00:00:05.061 --> 00:00:08.100
+00:00:04.749 --> 00:00:07.450
 and naming the pattern lets
 an assessor follow you.
 
 4
-00:00:08.100 --> 00:00:09.888
+00:00:07.450 --> 00:00:09.337
 The hard one is compensating.
 
 5
-00:00:09.888 --> 00:00:12.565
+00:00:09.337 --> 00:00:12.009
 Don't describe the missing
 feature as if you had it,
 
 6
-00:00:12.565 --> 00:00:14.525
+00:00:12.009 --> 00:00:13.963
 and don't hide the substitute either.
 
 7
-00:00:14.525 --> 00:00:18.421
+00:00:13.963 --> 00:00:17.523
 Say what the control needs, what's
 unavailable with the citation,
 
 8
-00:00:18.421 --> 00:00:23.200
+00:00:17.523 --> 00:00:21.888
 what you run instead and what it misses,
 and where the remaining gap is recorded.
 
 9
-00:00:23.200 --> 00:00:28.069
+00:00:21.888 --> 00:00:24.188
 Also know whose package you're reading:
-the GCC listing says it leverages Azure
 
 10
-00:00:28.069 --> 00:00:30.241
-Government as its infrastructure,
+00:00:24.188 --> 00:00:28.789
+the GCC listing says it relies on both
+Azure Government and Azure Commercial,
 
 11
-00:00:30.241 --> 00:00:33.462
+00:00:28.789 --> 00:00:32.024
 so your chain runs through
-two packages, plus the SKU.
+three packages, plus the SKU.
 
 12
-00:00:33.462 --> 00:00:35.262
+00:00:32.024 --> 00:00:33.740
 Next, keeping it current.

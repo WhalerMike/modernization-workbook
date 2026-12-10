@@ -796,73 +796,73 @@
  ],
  "15": [
   [
-   0.05,
-   5.975,
+   0.1,
+   5.763,
    "An agency never authorizes a cloud service; it authorizes its own system, which uses one."
   ],
   [
-   6.025,
-   3.125,
+   5.812,
+   2.95,
    "The provider's certification is evidence you read."
   ],
   [
-   9.15,
-   5.9,
+   8.762,
+   5.588,
    "Your package is evidence you write, and it should contain only what the agency is responsible for."
   ],
   [
-   15.05,
-   10.113,
+   14.35,
+   9.188,
    "fed-ramp is blunt: don't copy and paste provider controls into your plan, and don't blindly copy provider findings into your plan of action and milestones."
   ],
   [
-   25.163,
-   6.662,
+   23.538,
+   6.037,
    "The program writes the boundary down once, as a record the system owner keeps, and every artifact cites it."
   ],
   [
-   31.825,
-   2.513,
+   29.575,
+   2.362,
    "The system description names the boundary."
   ],
   [
-   34.337,
-   4.338,
+   31.938,
+   3.8,
    "Each external service is named with its package, class and SKU."
   ],
   [
-   38.675,
-   1.825,
+   35.737,
+   1.875,
    "Each crossing gets an agreement."
   ],
   [
-   40.5,
-   5.55,
+   37.612,
+   5.287,
    "When something changes, one record changes, and every narrative that cites it stays current."
   ],
   [
-   46.05,
-   1.65,
+   42.9,
+   1.75,
    "Know whose package you're reading."
   ],
   [
-   47.7,
-   8.938,
-   "The G C C listing says it leverages Azure Government as its infrastructure, so inheritance runs through two provider packages before it reaches you."
+   44.65,
+   8.787,
+   "The G C C listing says it relies on both Azure Government and Azure Commercial, so inheritance runs through three provider packages before it reaches you."
   ],
   [
-   56.638,
-   11.825,
+   53.438,
+   10.863,
    "A compensating narrative takes four sentences: what the control needs, what the provider documents as unavailable, what runs instead, marked derived, and where the remaining gap is recorded."
   ],
   [
-   68.463,
-   6.338,
+   64.3,
+   6.1,
    "The system owner builds this before the package reaches the authorizing official, and keeps it current from then on."
   ],
   [
-   74.8,
-   2.263,
+   70.4,
+   2.35,
    "To close, the five decisions."
   ]
  ],

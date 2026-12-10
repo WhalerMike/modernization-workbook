@@ -52,7 +52,7 @@
   {
     "slide": 11,
     "title": "GCC is the worldwide service minus a published list",
-    "say": "The common picture of GCC is a fence around the commercial service. Microsoft's own documentation describes something else: the worldwide service, on the same endpoints, with a list of specific features left out. That's good news, because a list can be read, argued and worked one line at a time, while a fence can only be accepted or left. And each exclusion is published in its own note, with a citation you can hand an assessor. One honest wrinkle: the Marketplace description says GCC leverages Azure Government as its infrastructure. Cite both statements and paraphrase neither. So what does GCC actually lose?"
+    "say": "The common picture of GCC is a fence around the commercial service. Microsoft's own documentation describes something else: the worldwide service, on the same endpoints, with a list of specific features left out. That's good news, because a list can be read, argued and worked one line at a time, while a fence can only be accepted or left. And each exclusion is published in its own note, with a citation you can hand an assessor. One honest wrinkle: the Marketplace record says GCC relies on both Azure Government and Azure Commercial for its infrastructure. Cite both statements and paraphrase neither. So what does GCC actually lose?"
   },
   {
     "slide": 12,
@@ -142,7 +142,7 @@
   {
     "slide": 29,
     "title": "Narratives at the boundary, and whose package you read",
-    "say": "Most controls aren't touched by the boundary. The ones that are fall into four patterns, and naming the pattern lets an assessor follow you. The hard one is compensating. Don't describe the missing feature as if you had it, and don't hide the substitute either. Say what the control needs, what's unavailable with the citation, what you run instead and what it misses, and where the remaining gap is recorded. Also know whose package you're reading: the GCC listing says it leverages Azure Government as its infrastructure, so your chain runs through two packages, plus the SKU. Next, keeping it current."
+    "say": "Most controls aren't touched by the boundary. The ones that are fall into four patterns, and naming the pattern lets an assessor follow you. The hard one is compensating. Don't describe the missing feature as if you had it, and don't hide the substitute either. Say what the control needs, what's unavailable with the citation, what you run instead and what it misses, and where the remaining gap is recorded. Also know whose package you're reading: the GCC listing says it relies on both Azure Government and Azure Commercial, so your chain runs through three packages, plus the SKU. Next, keeping it current."
   },
   {
     "slide": 30,
