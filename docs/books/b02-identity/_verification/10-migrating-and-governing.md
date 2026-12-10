@@ -291,3 +291,9 @@ Conventions from [Book 00, Appendix D](../../b00-orientation/appendix-d-control-
 | P4-14 | Basic authentication retirement for SMTP AUTH: Learn still points to the latest Exchange announcement for the timeline; text unchanged ("check the current announcement") | Blocking legacy authentication | verified (no change) | Learn, "Deprecation of Basic authentication in Exchange Online" | Nov 11, 2026 |
 | P4-15 | Playbook change window, emergency access test, backout triggers; phase-to-control-state table | Change safety and control states across the playbook | restated-as-design | — | Nov 11, 2026 |
 | P4-16 | "must be met" and "must not be used" relabeled: the phase-order rule as risk-based recommended; Convert-MsolDomainToStandard as a retired module's cmdlet | Playbook intro; Phase 9 | restated-as-design (authority label) | — | Nov 11, 2026 |
+
+## Revision 2026-12-10 — object missing from Entra ID
+
+| # | Claim (short) | Where | Verdict | Source | Checked |
+|---|---|---|---|---|---|
+| M1 | An object out of sync scope (filtered domain or OU, missing run step) or a linked mailbox without its account forest raises no sync error; Connect Sync's object troubleshooter diagnoses it; on Cloud Sync, on-demand provisioning and the provisioning log | Troubleshooting reference | verified (links Chapter 09 §Diagnosing one object, claims D1–D8) | tshoot-connect-objectsync | Dec 10, 2026 |

@@ -178,6 +178,11 @@ A review of public federal authorities, checked against each official source on 
 
 ## Additions made, December 8, 2026
 
+Two instruments from the December 3 list are now cited, so their rows moved to [Every federal source the books cite](#every-federal-source-the-books-cite), leaving twenty under [Authorities the books don't cite](#authorities-the-books-dont-cite):
+
+- **SP 800-78-5**, in [Book 07, Chapter 09](../books/b07-pki/09-federal-workforce-credentials.md#piv-algorithms): the PIV authentication key's algorithms and key sizes, read beside NIST IR 8547's dates.
+- **OMB M-21-30**, in [Book 14, Chapter 07](../books/b14-compliance/07-supply-chain-risk-management.md#critical-software): critical software, whose initial phase covers on-premises identity, credential and access management software.
+
 - **AI and SCuBA results.** No CISA item uses AI to read, analyze or prioritize ScubaGear or ScubaGoggles results, whether announced, planned, in draft or marked "TBD". The search, on December 8, 2026, covered CISA's SCuBA page; the ScubaGear, ScubaGoggles and ScubaConnect repositories (issues, pull requests, milestones and READMEs); and news coverage of ScubaGear 2.0.0. CISA's AI work in SCuBA runs the other way: baselines that assess a tenant's own AI settings.
   - ScubaGear's README lists a **Super Intelligence (SI)** baseline, "SI and SI Agents security and governance settings", as in development. Its baseline file still reads "TBD" where the description and the assumptions go. It takes the term "Super Intelligence" from EO 14434.[^scuba-si]
   - CISA's SCuBA page lists a **Microsoft Copilot** baseline as "Coming Soon", with no date.[^scuba-page-dec8]
@@ -187,6 +192,10 @@ A review of public federal authorities, checked against each official source on 
   - **Limits on AI analysis of results.** No published CISA statement was found that limits or forbids putting ScubaGear results through AI tools either; a search of the ScubaGear documentation and issues on December 8, 2026 found none. The results still describe a tenant's weaknesses. [Book 11, Chapter 09](../books/b11-zero-trust/09-running-the-assessment.md) treats every output of the assessment tools as Controlled data, and that handling applies to any AI tool that reads them.
 
   No book cites the SI or Copilot baselines yet. They are recorded here so that a book can pick them up when CISA publishes them.
+
+## Additions made, December 10, 2026
+
+- **Vendor advisories under SI-5.** SP 800-53 SI-5 asks the organization to receive security alerts and advisories from external organizations on an ongoing basis. [Book 12, Chapter 06](../books/b12-security-operations/06-vulnerability-management.md#b12-06-msrc) now names Microsoft's Security Update Guide as that intake for the Microsoft estate, read beside CISA's KEV catalog. Microsoft's "exploited" flag is an early warning; the BOD 26-04 clock still starts at KEV listing or first detection. Microsoft's cloud service CVEs are recorded as inherited risk, which is the shared-responsibility line BOD 26-04's guidance draws. No federal source was added or changed: SI-5, BOD 26-04 and the KEV catalog were already cited, and the Security Update Guide is a vendor source, so it is mapped in the [Microsoft Practice Crosswalk](graph-practice-crosswalk.md#microsoft-security-advisories) rather than here.
 
 ## Every federal source the books cite
 
@@ -273,7 +282,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 :::
 
 ::: {.callout-note collapse="true"}
-## OMB memoranda (35)
+## OMB memoranda (36)
 
 | Instrument | What it is | Books citing it | Status, as the books state it |
 |---|---|---|---|
@@ -292,6 +301,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 | M-19-23 | Phase 1 implementation of the Evidence Act | Book 03 (HR-Driven Identity) | Cited as current |
 | [M-19-26](source-register.md#m-19-26){#m-19-26} | Update to the TIC initiative (TIC 3.0) | Book 03 (HR-Driven Identity); Book 09 (Network & Transport); Book 12 (Security Operations & Telemetry) | Operative; no rescinding instrument found |
 | [M-21-07](source-register.md#m-21-07){#m-21-07} | Completing the transition to IPv6 | Book 08 (DNS, DHCP & IPAM); Book 14 (Federal Compliance & Authorization) | Cited as current |
+| [M-21-30](source-register.md#m-21-30){#m-21-30} | Protecting critical software through enhanced security measures (August 10, 2021) | Book 14 (Federal Compliance & Authorization) | No rescission found; M-26-05 rescinded M-22-18 and M-23-16 only[^tr-m2130] |
 | M-21-31 | Event logging (EL0-EL3) | Book 00 (Orientation & Program); Book 01 (The Transformation Arc); Book 02 (Identity & Directory); Book 08 (DNS, DHCP & IPAM); Book 09 (Network & Transport); Book 11 (Zero Trust & Assessment); Book 12 (Security Operations & Telemetry); Book 14 (Federal Compliance & Authorization) | Rescinded by M-26-14 (May 22, 2026) |
 | M-22-01 | Improving detection through endpoint detection and response | Book 11 (Zero Trust & Assessment) | Cited as current |
 | [M-22-09](source-register.md#m-22-09){#m-22-09} | Federal Zero Trust strategy | All except Book 05 (Devices & Endpoints); Book 10 (Cloud Boundary & Landing Zone); Book 12 (Security Operations & Telemetry); Book 13 (Governance, Drift & Evidence); Book 14 (Federal Compliance & Authorization); Book 17 (AI Identity Governance); Book 18 (Application Modernization) | Not rescinded; FY2024 deadlines passed; logging action read through M-26-14 |
@@ -369,7 +379,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 :::
 
 ::: {.callout-note collapse="true"}
-## NIST (54)
+## NIST (55)
 
 | Instrument | What it is | Books citing it | Status, as the books state it |
 |---|---|---|---|
@@ -422,6 +432,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 | SP 800-61 Rev. 3 | Incident response (CSF 2.0 community profile) | Book 12 (Security Operations & Telemetry); Book 14 (Federal Compliance & Authorization) | Supersedes Rev. 2 |
 | SP 800-63-3 | Digital Identity Guidelines (prior) | Book 01 (The Transformation Arc); Book 02 (Identity & Directory); Book 03 (HR-Driven Identity) | Superseded by SP 800-63-4 (July 2025) |
 | [SP 800-63-4 (incl. 63A-4, 63B-4)](source-register.md#nist-sp-800-63-4){#nist-sp-800-63-4} | Digital Identity Guidelines | Book 01 (The Transformation Arc); Book 02 (Identity & Directory); Book 03 (HR-Driven Identity); Book 07 (PKI & Certificates); Book 09 (Network & Transport); Book 15 (Compliance Automation & Day-2 Operations); Book 16 (People: Training & Education) | Cited as current |
+| [SP 800-78-5](source-register.md#sp-800-78-5){#sp-800-78-5} | Cryptographic algorithms and key sizes for PIV (July 2024) | Book 07 (PKI & Certificates) | Final; supersedes SP 800-78-4 (May 2015)[^tr-80078] |
 | SP 800-79 | PIV card and derived credential issuer authorization | Book 03 (HR-Driven Identity) | Cited as current |
 | [SP 800-81 Rev. 3](source-register.md#sp-800-81){#sp-800-81} | Secure DNS deployment guide (Mar 2026) | Book 08 (DNS, DHCP & IPAM) | Supersedes SP 800-81-2 |
 | SP 800-81-2 | Secure DNS deployment guide (2013) | Book 08 (DNS, DHCP & IPAM) | Superseded by SP 800-81r3 |
@@ -508,13 +519,11 @@ These instruments are tracked for status and lineage only: no book cites them. A
 |---|---|---|---|
 | [SP 800-48 Rev. 1](source-register.md#sp-800-48r1){#sp-800-48r1} | Securing legacy IEEE 802.11 wireless networks (July 2008) | Withdrawn October 19, 2018, as out of date; NIST named no successor[^tr-80048] | SP 800-153 for wireless LANs |
 | [SP 800-153](source-register.md#sp-800-153){#sp-800-153} | Guidelines for securing wireless local area networks (February 2012) | Final[^tr-800153] | — |
-| [SP 800-78-5](source-register.md#sp-800-78-5){#sp-800-78-5} | Cryptographic algorithms and key sizes for PIV (July 2024) | Final; supersedes SP 800-78-4 (May 2015)[^tr-80078] | FIPS 201-3, which Books 03 and 07 cite |
 | [SP 800-46 Rev. 2](source-register.md#sp-800-46){#sp-800-46} | Enterprise telework, remote access and BYOD security (July 2016) | Final; Rev. 3 exists only as a pre-draft call for comments (September 2020)[^tr-80046] | — |
 | [SP 800-121 Rev. 2](source-register.md#sp-800-121){#sp-800-121} | Bluetooth security (May 2017, updated January 19, 2022) | Final[^tr-800121] | — |
 | [SP 800-145](source-register.md#sp-800-145){#sp-800-145} | The NIST definition of cloud computing (September 2011) | Final[^tr-800145] | — |
 | M-07-16 | Safeguarding against and responding to the breach of PII (2007) | Rescinded and replaced by M-17-12 (January 3, 2017)[^tr-m1712] | [M-17-12](source-register.md#m-17-12), which Book 14 cites |
 | M-11-11 | Continued implementation of HSPD-12 (2011) | Rescinded by M-19-17 (May 21, 2019)[^tr-m1917] | [M-19-17](m-19-17-ficam-crosswalk.md) |
-| [M-21-30](source-register.md#m-21-30){#m-21-30} | Protecting critical software through enhanced security measures (August 10, 2021) | No rescission found; M-26-05 rescinded M-22-18 and M-23-16 only[^tr-m2130] | — |
 | [OMB Circular A-123 (2026)](source-register.md#omb-a-123){#omb-a-123} | Management's responsibility for internal control | Reissued March 10, 2026; supersedes all earlier versions, including M-16-17 (2016)[^tr-a123] | — |
 | [FMFIA (31 U.S.C. §3512(c), (d))](source-register.md#usc-31-3512){#usc-31-3512} | Federal Managers' Financial Integrity Act of 1982 | In force; the Federal Financial Management Improvement Act of 1996 (FFMIA) is in a note to §3512[^tr-3512] | — |
 | [FOIA (5 U.S.C. §552)](source-register.md#usc-5-552){#usc-5-552} | Freedom of Information Act | In force[^tr-foia] | — |

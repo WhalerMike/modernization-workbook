@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: e8a9767bd919272922c986ca62bd30a8b9e3f64807dff0cdef0b956059a87193
-last-reviewed: 2026-12-02
+reviewed-sha256: 5fceca6de1dd3d2e19064316850095c6f6e2cd6c6c70510111f87272c5951c6a
+last-reviewed: 2026-12-10
 ---
 # Chapter 06 — gMSAs, dMSAs and the Kerberos Island
 
@@ -881,7 +881,7 @@ The requests that feed this chapter's inputs, and the certifications, monitoring
 [^np06-dmsa-setup]: Microsoft Learn, "Setting up delegated Managed Service Accounts," prerequisites; create a standalone dMSA; migrate to a dMSA; complete account migration, <https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-set-up-dmsa> (accessed Oct 30, 2026).
 [^np06-dmsa-overview]: Microsoft Learn, "Delegated Managed Service Accounts overview," migration flow; account attributes for dMSA, <https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview> (accessed Oct 30, 2026).
 [^np06-dmsa-faq]: Microsoft Learn, "Delegated Managed Service Accounts FAQ," general; migration, <https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq> (accessed Oct 30, 2026).
-[^np06-cve-53779]: Microsoft Security Response Center, "CVE-2025-53779: Windows Kerberos Elevation of Privilege Vulnerability," released August 12, 2025, <https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53779> (accessed Nov 13, 2026).
+[^np06-cve-53779]: Microsoft Security Response Center, "CVE-2025-53779: Windows Kerberos Elevation of Privilege Vulnerability," released August 12, 2025, <https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53779> (accessed Nov 13, 2026); the same record as data, with its revision history, <https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability?%24filter=cveNumber%20eq%20%27CVE-2025-53779%27> (checked Dec 10, 2026; the weekly source watch reads this copy, because the page itself is drawn by script).
 [^np06-kb5073381]: Microsoft Support, "How to manage Kerberos KDC usage of RC4 for service account ticket issuance changes related to CVE-2026-20833" (KB5073381), <https://support.microsoft.com/kb/5073381> (accessed Nov 13, 2026).
 [^np06-kds]: Microsoft Learn, "Create a Key Distribution Service (KDS) root key," <https://learn.microsoft.com/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/create-the-key-distribution-services-kds-root-key> (accessed Oct 31, 2026).
 [^np06-kds-class]: Microsoft Learn, "ms-Kds-Prov-RootKey class," default security descriptor, <https://learn.microsoft.com/windows/win32/adschema/c-mskds-provrootkey> (accessed Oct 30, 2026).

@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 02"
 review-status: approved
-reviewed-sha256: 3635a6a053cbf0f53c8bf3484cc1852eee57edee062ee4b2dd18b49084c44b95
-last-reviewed: 2026-12-02
+reviewed-sha256: b6f08e4d1459acc3acb5871086d98887954f26d0f5a8d52535ff0635dc793a03
+last-reviewed: 2026-12-10
 ---
 # Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities
 
@@ -1046,7 +1046,7 @@ The commands are exact; replace these values once, everywhere. The [managed serv
 [^sam-dmsa-overview]: Microsoft Learn, "Delegated Managed Service Accounts overview," dMSA and gMSA comparison; migration flow (no MSA or gMSA to dMSA; two ticket lifetimes, equivalent to 14 days, four recommended, 28 days; the default ticket renewal time of 10 hours); account attributes, <https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-overview> (accessed Nov 9 and Nov 22, 2026).
 [^sam-dmsa-setup]: Microsoft Learn, "Setting up delegated Managed Service Accounts," prerequisites; create; migrate; complete; undo and reset; event logs, <https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-set-up-dmsa> (accessed Nov 9, 2026).
 [^sam-dmsa-faq]: Microsoft Learn, "Delegated Managed Service Accounts frequently asked questions" (at least one discoverable Windows Server 2025 domain controller; schema extension alone isn't enough; don't reset the password during migration), <https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq> (accessed Nov 13, 2026).
-[^sam-cve-53779]: Microsoft Security Response Center, "CVE-2025-53779: Windows Kerberos Elevation of Privilege Vulnerability," released August 12, 2025, affected products, KB5063878 and KB5064010, and FAQ, <https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53779> (accessed Nov 13, 2026).
+[^sam-cve-53779]: Microsoft Security Response Center, "CVE-2025-53779: Windows Kerberos Elevation of Privilege Vulnerability," released August 12, 2025, affected products, KB5063878 and KB5064010, and FAQ, <https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53779> (accessed Nov 13, 2026); the same record as data, with its revision history, <https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability?%24filter=cveNumber%20eq%20%27CVE-2025-53779%27> (checked Dec 10, 2026; the weekly source watch reads this copy, because the page itself is drawn by script).
 [^sam-badsuccessor]: Akamai, "BadSuccessor: Abusing dMSA to Escalate Privileges in Active Directory," May 21, 2025, and "BadSuccessor Is Dead? Analyzing the BadSuccessor Patch," August 27, 2025, <https://www.akamai.com/blog/security-research/abusing-dmsa-for-privilege-escalation-in-active-directory> and <https://www.akamai.com/blog/security-research/2025/aug/badsuccessor-is-dead-analyzing-badsuccessor-patch> (accessed Nov 13, 2026). Not a Microsoft source; used because Learn gives no guidance on the create right.
 [^sam-kb5073381]: Microsoft Support, "How to manage Kerberos KDC usage of RC4 for service account ticket issuance changes related to CVE-2026-20833" (KB5073381), timeline and events 201–209, <https://support.microsoft.com/kb/5073381> (accessed Nov 13, 2026).
 [^sam-rc4-detect]: Microsoft Learn, "Detect and remediate RC4 usage in Kerberos" (accounts without AES keys; a password change generates them; `List-AccountKeys.ps1`; ticket encryption types), <https://learn.microsoft.com/windows-server/security/kerberos/detect-remediate-rc4-kerberos> (accessed Nov 13, 2026).

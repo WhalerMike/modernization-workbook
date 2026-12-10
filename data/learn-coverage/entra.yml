@@ -25496,9 +25496,13 @@ pages:
   ms_date: '2025-04-09'
   ms_topic: reference
   description: This document provides reference information for the ADSyncTools.psm1 PowerShell module.
-  coverage: not-covered
-  note: Connect Sync operation (install, upgrade, database, accounts, PowerShell references, troubleshooting) not covered step by step.
-  cited_by: []
+  coverage: cited
+  note: Export-ADSyncToolsObjects is cited for capturing one object's state (Book 02, Chapter 09, Diagnosing one object); the module's other cmdlets aren't covered.
+  cited_by:
+  - data/source-register.json
+  - docs/books/b02-identity/09-building-the-entra-target.md
+  - docs/books/b02-identity/_verification/09-building-the-entra-target.md
+  - docs/reference/source-register.md
 - path: docs/identity/hybrid/connect/reference-connect-faq.yml
   url: https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-faq
   title: Microsoft Entra Connect FAQ
@@ -25690,11 +25694,15 @@ pages:
   ms_date: '2025-04-09'
   ms_topic: troubleshooting
   description: This topic provides steps for how to troubleshoot issues with attribute synchronization using the troubleshooting task.
-  coverage: covered-uncited
+  coverage: cited
   note: Connect Sync architecture, rules, filtering and objects.
   workbook:
   - docs/books/b02-identity/09-building-the-entra-target.md
-  cited_by: []
+  cited_by:
+  - data/source-register.json
+  - docs/books/b02-identity/09-building-the-entra-target.md
+  - docs/books/b02-identity/_verification/09-building-the-entra-target.md
+  - docs/reference/source-register.md
 - path: docs/identity/hybrid/connect/tshoot-connect-connectivity.md
   url: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-connectivity
   title: 'Microsoft Entra Connect: Troubleshoot Microsoft Entra connectivity issues'
@@ -25736,11 +25744,15 @@ pages:
   ms_date: '2025-04-09'
   ms_topic: troubleshooting
   description: Troubleshoot an object that is not syncing with Microsoft Entra ID.
-  coverage: covered-uncited
+  coverage: cited
   note: Connect Sync architecture, rules, filtering and objects.
   workbook:
   - docs/books/b02-identity/09-building-the-entra-target.md
-  cited_by: []
+  cited_by:
+  - data/source-register.json
+  - docs/books/b02-identity/09-building-the-entra-target.md
+  - docs/books/b02-identity/_verification/09-building-the-entra-target.md
+  - docs/reference/source-register.md
 - path: docs/identity/hybrid/connect/tshoot-connect-objectsync.md
   url: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-objectsync
   title: 'Microsoft Entra Connect: Troubleshoot object synchronization'
@@ -25748,11 +25760,15 @@ pages:
   ms_date: '2025-04-09'
   ms_topic: troubleshooting
   description: Learn how to troubleshoot issues with object synchronization by using the troubleshooting task.
-  coverage: covered-uncited
+  coverage: cited
   note: Connect Sync architecture, rules, filtering and objects.
   workbook:
   - docs/books/b02-identity/09-building-the-entra-target.md
-  cited_by: []
+  cited_by:
+  - data/source-register.json
+  - docs/books/b02-identity/09-building-the-entra-target.md
+  - docs/books/b02-identity/_verification/09-building-the-entra-target.md
+  - docs/reference/source-register.md
 - path: docs/identity/hybrid/connect/tshoot-connect-pass-through-authentication.md
   url: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-pass-through-authentication
   title: 'Microsoft Entra Connect: Troubleshoot Pass-through Authentication'
@@ -25772,11 +25788,12 @@ pages:
   ms_date: '2025-04-09'
   ms_topic: troubleshooting
   description: This article provides information about how to troubleshoot password hash synchronization problems.
-  coverage: covered-uncited
+  coverage: cited
   note: Password hash synchronization.
   workbook:
   - docs/books/b02-identity/09-building-the-entra-target.md
-  cited_by: []
+  cited_by:
+  - docs/books/b02-identity/_verification/09-building-the-entra-target.md
 - path: docs/identity/hybrid/connect/tshoot-connect-recover-from-localdb-10gb-limit.md
   url: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-recover-from-localdb-10gb-limit
   title: 'Microsoft Entra Connect: How to recover from LocalDB 10GB limit issue'
@@ -25825,7 +25842,9 @@ pages:
   coverage: cited
   note: ''
   cited_by:
+  - data/source-register.json
   - docs/books/b02-identity/10-migrating-and-governing.md
+  - docs/reference/source-register.md
 - path: docs/identity/hybrid/connect/tshoot-connect-tshoot-sql-connectivity.md
   url: https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-tshoot-sql-connectivity
   title: 'Microsoft Entra Connect: Troubleshoot SQL connectivity issues'
