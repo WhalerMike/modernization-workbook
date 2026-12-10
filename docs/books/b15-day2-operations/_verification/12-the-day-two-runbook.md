@@ -147,3 +147,9 @@ Section added: Moving the desk onto the governed tasks (control states, How-temp
 | # | Claim (short) | Where | Verdict | Source | Checked |
 |---|---|---|---|---|---|
 | 1 | Rings by task type, audit phase using the no-ticket rule, backout triggers and control-state evidence | Moving the desk onto the governed tasks | restated-as-design | Program design under Book 00, Appendix D | Nov 11, 2026 |
+
+## Revision 2026-12-10 — the object the probe can't see
+
+| # | Claim (short) | Where | Verdict | Source | Checked |
+|---|---|---|---|---|---|
+| 1 | The probe can't see an object that never reached Entra ID; identity engineering runs the Connect wizard's object troubleshooter and attaches its HTML report | Task 6, step 3 | verified (links Book 02, Chapter 09 §Diagnosing one object) | Microsoft Learn, "Troubleshoot object synchronization" | Dec 10, 2026 |

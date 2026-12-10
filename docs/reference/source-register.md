@@ -4,17 +4,17 @@ subtitle: "Every source the slides and videos link to: one permanent row each, u
 description: "The Federal Modernization Workbook's register of the sources its slides and videos link to, each with a permanent address, a link to the original, its revision history and its latest weekly check."
 doc-type: reference
 fmw-eyebrow: "Reference"
-date-modified: 2026-12-03
+date-modified: 2026-12-10
 review-status: approved
-reviewed-sha256: eba018a8049c9a3d855370ab5ddf17b56108c8ba8899bbc398f7939bcec2fbd9
-last-reviewed: 2026-12-06
+reviewed-sha256: ea40fe22b178667d4767e8873896568e8919cce024228e9dc5da4a4a02dfb710
+last-reviewed: 2026-12-10
 ---
 
 # Source Register {.unnumbered}
 
 <!-- Generated from data/source-register.json by scripts/source_watch/register.py. Don't edit this page. -->
 
-This register lists 800 sources. A slide or a video description links to a source's row here, and the row links to the original. A deck can't change once it's released, but a row can, so a link in a released deck stays right when a publisher moves a page.
+This register lists 805 sources. A slide or a video description links to a source's row here, and the row links to the original. A deck can't change once it's released, but a row can, so a link in a released deck stays right when a publisher moves a page.
 
 ## How the register is controlled
 
@@ -470,7 +470,10 @@ This register lists 800 sources. A slide or a video description links to a sourc
 | [Microsoft Entra certificate-based authentication Certificate Revocation List (CRL)](https://learn.microsoft.com/entra/identity/authentication/concept-certificate-based-authentication-certificate-revocation-list){#entra-cba-crl} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="entra-cba-crl"} |
 | [Microsoft Entra certificate-based authentication technical concepts](https://learn.microsoft.com/entra/identity/authentication/concept-certificate-based-authentication-technical-deep-dive){#entra-cba-technical-concepts} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="entra-cba-technical-concepts"} |
 | [Microsoft Entra cloud-first identity guidance for IT architects](https://learn.microsoft.com/entra/identity/hybrid/guidance-it-architects-source-of-authority){#microsoft-entra-cloud-first-identity} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="microsoft-entra-cloud-first-identity"} |
+| [Microsoft Entra Connect: ADSyncTools PowerShell Reference](https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-adsynctools){#entra-connect-adsynctools} | Active | December 10, 2026 | [Not read yet]{.fmw-scan data-source="entra-connect-adsynctools"} |
 | [Microsoft Entra Connect: Cloud authentication via Staged Rollout](https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-staged-rollout){#microsoft-entra-connect-cloud-authentication} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="microsoft-entra-connect-cloud-authentication"} |
+| [Microsoft Entra Connect: Troubleshoot errors during synchronization](https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-sync-errors){#entra-connect-tshoot-sync-errors} | Active | December 10, 2026 | [Not read yet]{.fmw-scan data-source="entra-connect-tshoot-sync-errors"} |
+| [Microsoft Entra Connect: Troubleshoot object synchronization](https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-objectsync){#entra-connect-tshoot-objectsync} | Active | December 10, 2026 | [Not read yet]{.fmw-scan data-source="entra-connect-tshoot-objectsync"} |
 | [Microsoft Entra data retention](https://learn.microsoft.com/entra/identity/monitoring-health/reference-reports-data-retention){#microsoft-entra-data-retention} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="microsoft-entra-data-retention"} |
 | [Microsoft Entra feature availability](https://learn.microsoft.com/entra/identity/authentication/feature-availability){#microsoft-entra-feature-availability} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="microsoft-entra-feature-availability"} |
 | [Microsoft Entra Global Secure Access operations guide](https://learn.microsoft.com/entra/global-secure-access/overview-operations){#gsa-operations-guide} | Active | November 12, 2026 | [Not read yet]{.fmw-scan data-source="gsa-operations-guide"} |
@@ -642,6 +645,8 @@ This register lists 800 sources. A slide or a video description links to a sourc
 | [tenantAppManagementPolicy resource type](https://learn.microsoft.com/graph/api/resources/tenantappmanagementpolicy?view=graph-rest-1.0){#tenantappmanagementpolicy-resource-type} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="tenantappmanagementpolicy-resource-type"} |
 | [Test your attack surface reduction (ASR) rules deployment](https://learn.microsoft.com/defender-endpoint/attack-surface-reduction-rules-deployment-test){#asr-rules-deployment-test} | Active | November 12, 2026 | [Not read yet]{.fmw-scan data-source="asr-rules-deployment-test"} |
 | [Trigger Logic Apps based on custom task extensions](https://learn.microsoft.com/entra/id-governance/trigger-custom-task){#trigger-logic-apps-based-on-custom-task} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="trigger-logic-apps-based-on-custom-task"} |
+| [Troubleshoot an attribute not synchronizing in Microsoft Entra Connect](https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-attribute-not-syncing){#entra-connect-tshoot-attribute-not-syncing} | Active | December 10, 2026 | [Not read yet]{.fmw-scan data-source="entra-connect-tshoot-attribute-not-syncing"} |
+| [Troubleshoot an object that is not syncing with Microsoft Entra ID](https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-object-not-syncing){#entra-connect-tshoot-object-not-syncing} | Active | December 10, 2026 | [Not read yet]{.fmw-scan data-source="entra-connect-tshoot-object-not-syncing"} |
 | [Troubleshoot Application Gateway WAF blocking legitimate requests](https://learn.microsoft.com/troubleshoot/azure/application-gateway/troubleshoot-waf-blocking-legitimate-requests-403){#troubleshoot-waf-blocking-legitimate} | Active | November 13, 2026 | [Not read yet]{.fmw-scan data-source="troubleshoot-waf-blocking-legitimate"} |
 | [Troubleshoot hybrid DNS resolution failures with Azure DNS Private Resolver](https://learn.microsoft.com/troubleshoot/azure/dns/troubleshoot-azure-dns-private-resolver-hybrid-resolution-failure){#troubleshoot-hybrid-dns-resolution-failures} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="troubleshoot-hybrid-dns-resolution-failures"} |
 | [Troubleshoot Microsoft Defender for Endpoint onboarding issues](https://learn.microsoft.com/defender-endpoint/troubleshoot-onboarding){#mde-troubleshoot-onboarding} | Active | November 12, 2026 | [Not read yet]{.fmw-scan data-source="mde-troubleshoot-onboarding"} |
@@ -971,6 +976,8 @@ This register lists 800 sources. A slide or a video description links to a sourc
 
 | Date | Source | Change |
 |---|---|---|
+| December 10, 2026 | 4 sources | Added: cited in Book 02, Chapter 09, for diagnosing an object that isn't syncing |
+| December 10, 2026 | [Microsoft Entra Connect: Troubleshoot errors during synchronization](#entra-connect-tshoot-sync-errors) | Added: cited in Book 02, Chapter 10, for synchronization errors |
 | December 3, 2026 | 17 sources | Added: tracked for status and lineage in the Federal Framework Crosswalk |
 | November 20, 2026 | 3 sources | Added: cited on the narrated deck slides |
 | November 18, 2026 | [AWS Security Hub CSPM in AWS GovCloud (US)](#security-hub-cspm-in-govcloud) | Label moved to the new row aws-security-hub-cspm-govcloud, which replaces this retired row now that the workbook cites the source again |

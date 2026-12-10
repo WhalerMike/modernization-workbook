@@ -342,3 +342,21 @@ The first service-account table sent a traditional account to "Application regis
 | # | Claim (short) | Where | Verdict | Source |
 |---|---|---|---|---|
 | R1 | Attribute-driven grouping does the organizing OUs did; no container to place an object in | OU table, Logical organization row | restated-as-design (was "replaces the container hierarchy") | Program design |
+
+## Revision 2026-12-10 — diagnosing one object that isn't syncing
+
+Section added to the operations reference: "Diagnosing one object that isn't syncing." Learn pages read Dec 9 and 10, 2026, and their source checked in the `MicrosoftDocs/entra-docs` repository the same day: each page's last content change is in 2025, with only metadata commits since, and no open pull request touches them. The stale "government clouds" item in the two summaries of the operations reference (removed under WD-155) is replaced with what the reference covers now and a GCC Moderate statement.
+
+| # | Claim (short) | Where | Verdict | Source |
+|---|---|---|---|---|
+| D1 | Wizard path Additional tasks > Troubleshoot > Launch > Troubleshoot Object Synchronization; inputs DN, AD connector, Hybrid Identity Administrator | §Diagnosing one object | verified | <https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-objectsync> |
+| D2 | Execution policy `RemoteSigned` or `Unrestricted`; use `RemoteSigned` on a Tier 0 server | §Diagnosing one object | verified (Learn's two values); restated-as-design (the choice) | tshoot-connect-objectsync |
+| D3 | Six checks: UPN suffix replaced with `onmicrosoft.com`; `SynchronizeUpnForManagedUsers` off blocks UPN updates for licensed managed users; domain not selected or run step missing; OU out of scope; linked mailbox without its account; dynamic distribution groups not synced | §Diagnosing one object, table | verified | tshoot-connect-objectsync |
+| D4 | HTML report of everything known about the object, for sharing with support; Learn gives no file location, so the text gives none | §Diagnosing one object | verified | tshoot-connect-objectsync |
+| D5 | Task needs 1.1.749.0 or later; every supported 2.x server meets it | §Diagnosing one object | verified | tshoot-connect-objectsync; O16 (1.x non-functional) |
+| D6 | Manual path: connector space and metaverse search, `cloudFiltered`, `sourceAnchor`, a connector per forest plus Entra ID on the metaverse object, Preview | §Diagnosing one object | verified | <https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-object-not-syncing>; <https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-attribute-not-syncing> |
+| D7 | ADSyncTools ships with Connect; `Export-ADSyncToolsObjects -DistinguishedName -ConnectorName` exports metaverse and connector-space objects to XML | §Diagnosing one object, code | verified | <https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-adsynctools> |
+| D8 | No such task in Cloud Sync; on-demand provisioning and the provisioning logs instead | §Diagnosing one object | verified | c09-on-demand (L5) |
+| D9 | `Invoke-ADSyncDiagnostics` not given as an object-sync command: Learn documents it only with `-PasswordSync` | Not in the text | not carried | <https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-password-hash-synchronization> |
+| D10 | CM-6 with KSI-MLA-EVC; SI-4 with KSI-MLA-RVL | §Diagnosing one object, Supports | restated-as-design (pairings from Book 13, Appendix A) | Book 13, Appendix A |
+| D11 | A GCC Moderate tenant uses the commercial service, so nothing in the operations reference differs for it | §Operations reference intro | restated-as-design (WD-155 scope); consistent with §Purpose and scope and the Applies lines | WD-155 |
