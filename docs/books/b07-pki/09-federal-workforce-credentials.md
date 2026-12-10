@@ -46,6 +46,21 @@ A PIV card holds several keys. At a minimum it stores the PIV authentication key
 
 Two consequences follow for the cloud. The policy OID is what Entra's authentication binding keys on to treat the certificate as multifactor ([Chapter 06](06-device-and-user-certificates.md#single-factor-and-multifactor-certificates)). And the card authentication certificate, which works contactless and without a PIN, is a physical-access credential: Microsoft says a certificate should count as multifactor only if a PIN or biometric protects it,[^c09-cba-deep] so the authentication binding should give multifactor to the PIV authentication policy only *(design guidance)*.
 
+### Which algorithms the keys use {#piv-algorithms}
+
+NIST SP 800-78-5 (July 2024, superseding SP 800-78-4) sets the algorithms and key sizes for the PIV keys. For the PIV authentication key it allows:[^c09-sp80078]
+
+| Period | RSA | ECDSA |
+|---|---|---|
+| Through 2030 | 2048 or 3072 bits | Curve P-256 or P-384 |
+| 2031 and beyond | 3072 bits | Curve P-256 or P-384 |
+
+: PIV authentication key algorithms and key sizes under SP 800-78-5 {.striped .hover}
+
+That table isn't the whole answer for 2031 on. SP 800-78-5 is older than NIST IR 8547, which deprecates RSA and ECDSA signatures at every security strength after 2030 and disallows them after 2035 ([Chapter 01](01-why-certificates-outlive-every-migration.md#the-algorithms-themselves-are-on-a-clock)). SP 800-78-5 names no post-quantum algorithm; it says they "will be specified in a future revision of this document." It also lets an agency defer a move to longer keys until the post-quantum migration where the move "would require significant resources or infrastructure upgrades," and says capital investments for PIV issuance and relying party systems should be selected "with an emphasis on ensuring a timely migration to post-quantum algorithms."[^c09-sp80078] So a card or relying party that handles RSA 3072 follows the 800-78-5 table, and still has the post-quantum migration ahead of it.
+
+For the migration, record the key algorithm and size of the PIV authentication certificates the agency accepts, and carry them into the cryptographic inventory *(design guidance)*.
+
 ### The card's lifecycle
 
 | Stage | What FIPS 201-3 requires | Where this workbook runs it |
@@ -276,6 +291,7 @@ Key Security Indicators are FedRAMP 20x indicators for cloud service providers: 
 
 [^c09-hspd12]: Department of Homeland Security, "Homeland Security Presidential Directive 12: Policy for a Common Identification Standard for Federal Employees and Contractors," August 27, 2004, <https://www.dhs.gov/homeland-security-presidential-directive-12> (accessed Nov 2, 2026).
 [^c09-fips201]: NIST, FIPS 201-3, *Personal Identity Verification (PIV) of Federal Employees and Contractors*, January 2022, abstract; §2.1 (control objectives); §2.2 (credentialing requirements: Tier 1 minimum; with no prior investigation, initiation and a completed FBI NCHC before issuance); §2.8 (no more than six years); §2.9.1 (reissuance); §2.9.4 (termination, 18 hours); §2.10–2.10.2 (derived PIV issuance and invalidation); §3.3 (federation as the recommended interoperability mechanism); §4.2.2 and §4.2.2.1 (PIV authentication key and certificate); §5.1–5.2.1 (Common Policy hierarchy, `id-fpki-common-authentication`, cross-certified agency PKIs); §7.1–7.3 (federation, FAL, benefits); Appendix A.1 (accreditation of issuers), <https://csrc.nist.gov/pubs/fips/201-3/final> (accessed Nov 2, 2026).
+[^c09-sp80078]: NIST, SP 800-78-5, *Cryptographic Algorithms and Key Sizes for Personal Identity Verification*, July 2024, §3.1 and Table 1, <https://csrc.nist.gov/pubs/sp/800/78/5/final> (accessed Dec 8, 2026).
 [^c09-m1917]: Office of Management and Budget, M-19-17, *Enabling Mission Delivery through Improved Identity, Credential, and Access Management*, May 21, 2019, §III items 1–3 (PIV as primary means, derived PIV, timely revocation at separation, accepting other agencies' PIV and cross-government federation) and §IV, "Architecture," item 5 (federated acceptance of partners' assertions), <https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf> (accessed Nov 2, 2026).
 [^c09-m2209]: Office of Management and Budget, M-22-09, *Moving the U.S. Government Toward Zero Trust Cybersecurity Principles*, January 26, 2022, §A "Identity," Actions 2 (phishing-resistant MFA for agency staff, contractors and partners; discontinue SMS, voice, one-time codes and push for routine self-service access; PIV including Derived PIV as the simplest path; non-PIV phishing-resistant authenticators permitted and centrally managed), <https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf> (accessed Nov 2, 2026).
 [^c09-sp800157]: NIST, SP 800-157, *Guidelines for Derived Personal Identity Verification (PIV) Credentials*, December 2014 (document history: final, December 19, 2014; no later version listed), <https://csrc.nist.gov/pubs/sp/800/157/final> (accessed Nov 2, 2026).

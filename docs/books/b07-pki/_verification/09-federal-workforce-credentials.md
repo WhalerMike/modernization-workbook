@@ -118,3 +118,11 @@ Added for the Zero Trust Assessment closure update (the Book 07 part of CM-03). 
 | Z2 | Emergency access accounts: passkey (FIDO2) recommended, CBA if the organization has a PKI; excluded from blocking policies | Administrators table | verified | Learn, Manage emergency access accounts in Microsoft Entra ID | Nov 11, 2026 |
 | Z4 | Admin binding on the cloud-only admin account; strength restricted to PIV issuer and OID; emergency accounts on a different method | Administrators table | restated-as-design | Program design on Book 04 Chapters 04 and 07 | Nov 11, 2026 |
 | Z5 | authenticationMethod reads X.509 Certificate for CBA sign-ins; KQL and Graph checks | Evidence queries | restated-as-design (query shape is the program's) | Program design | Nov 11, 2026 |
+
+## December 8, 2026: PIV algorithms (SP 800-78-5)
+
+| # | Claim (short) | Where | Verdict | Source |
+|---|---|---|---|---|
+| A1 | SP 800-78-5 dated July 2024, supersedes 78-4; PIV authentication key through 2030 RSA 2048/3072 or ECDSA P-256/P-384, 2031 on RSA 3072 or ECDSA P-256/P-384 | Which algorithms the keys use | verified | SP 800-78-5 PDF text, §3.1 Table 1; CSRC page |
+| A2 | Quotations on a future revision, deferral to the post-quantum migration and capital investments | Which algorithms the keys use | verified | SP 800-78-5 PDF text, §3.1 |
+| A3 | IR 8547 deprecation and disallowance dates | Which algorithms the keys use | restated | Chapter 01 and its footnote |

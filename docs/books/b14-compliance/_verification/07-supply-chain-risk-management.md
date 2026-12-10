@@ -134,3 +134,12 @@ Re-checked after the weekly source watch (issue #499) reported a change in a cit
 |---|---|
 | KSI-SCR-MIT reworded on Oct 31, 2026 ("Potential supply chain risks are persistently identified, reviewed, and mitigated."); the changelog says no material impact; KSI-SCR-MON unchanged | Quotation updated with the new wording; footnote [^c07-ksi-scr] updated |
 | CISA KEV JSON feed grew (the catalog changes weekly); field names `cveID`, `dateAdded`, `dueDate`, `forensicTriage` unchanged | No change |
+
+## December 8, 2026: critical software (M-21-30)
+
+| # | Claim (short) | Where | Verdict | Source |
+|---|---|---|---|---|
+| C1 | Definition attributes, initial-phase scope and categories, 60-day and one-year deadlines, later-phase categories | Critical software under M-21-30 | verified | M-21-30 PDF text, sections I–III |
+| C2 | M-26-05 rescinds M-22-18 and M-23-16 and doesn't mention M-21-30 | Critical software under M-21-30 | verified | M-26-05 PDF text |
+| C3 | No rescission of M-21-30 and no later phase announced, as of Dec 8, 2026 | Critical software under M-21-30 | not found (absence, from a web search) | Web search, Dec 8, 2026 |
+| C4 | On-premises ICAM software belongs on the agency's list | Critical software under M-21-30 | restated-as-design | Program design on the initial-phase scope |
