@@ -420,7 +420,7 @@ endModule("Module 1");
   const s = divider(P1, "Module 2: GCC, the gap and three responses", "Part 1 — The boundary and what it removes  ·  Chapters 04, 09–10",
     ["GCC as the worldwide service minus a published list", "The register, the probe and equivalents that say they're derived", "Exceptions, scope arguments and the alternative path"], 12);
   notes(s,
-`Module 2: Microsoft 365 GCC and the three responses. First, how Microsoft itself describes GCC: the worldwide service with a published list of exclusions, not a perimeter that dims the commercial product. Then the largest documented loss, the admin center's network observability layer, and the two GCC packages on the Marketplace, including a second one pursuing High. Then the playbook: a cited register, a boundary probe, in-boundary equivalents, documented exceptions, the scope arguments the 2026 rules allow, and the alternative path of changing the collaboration suite.`,
+`Module 2: Microsoft 365 GCC and the three responses. First, how Microsoft itself describes GCC: the worldwide service with a published list of exclusions, not a perimeter that dims the commercial product. Then the largest documented loss, the admin center's network observability layer, and the GCC package on the Marketplace, now certified at High. Then the playbook: a cited register, a boundary probe, in-boundary equivalents, documented exceptions, the scope arguments the 2026 rules allow, and the alternative path of changing the collaboration suite.`,
   "Book 10, Chapters 04, 09 and 10.");
 }
 
@@ -436,7 +436,7 @@ endModule("Module 1");
   const im = img(s, "ch04-exclusions-both-ways", 7.95, 1.5, 4.8, 3.2);
   noteBox(s, "Both", 7.95, im.bottom + 0.2, 4.8, null, HEX.amber, HEX.amberTint, "CITE BOTH STATEMENTS",
     "The Marketplace says GCC \"leverages Azure Government as the IaaS/PaaS\"; Microsoft pairs GCC with commercial Entra ID. \"GCC Moderate\" names an environment, not a product.", 12);
-  sources(s, "Sources: Microsoft Learn — M365 endpoints, Azure feature availability, GCC service description; Marketplace MSO365MT. Book 10, Ch 04.");
+  sources(s, "Sources: Microsoft Learn — M365 endpoints, Azure feature availability, GCC service description; Marketplace MSO365MT (Oct. 21, 2026). Book 10, Ch 04.");
   notes(s,
 `The usual picture of GCC is a compliance boundary around the commercial service that filters telemetry and withholds features for accreditation reasons. If that were right, the only moves would be to accept it or leave the service. Microsoft's documentation describes something else, in three facts. There's no GCC endpoint list: Microsoft publishes one for Worldwide including GCC, so GCC users reach the same endpoints as commercial users. Office 365 GCC pairs with Entra ID in Azure, so GCC integrates with commercial Azure. And the GCC service description marks edges per item, such as customer support outside the accreditation boundary.
 
@@ -476,29 +476,29 @@ Alongside it: Adoption Score is unavailable in GCC as a whole report; informed n
   "Book 10, Chapter 04, \"What agencies verifiably lose.\"");
 }
 
-// ================================================================== 13 Two GCC packages
+// ================================================================== 13 The GCC package, now Class D
 {
-  const s = content(P1, "Two GCC packages, and why High won't bring features back");
+  const s = content(P1, "GCC is now Class D, and why that won't bring features back");
   tag(s, "What");
   img(s, "ch04-three-packages", 0.6, 1.5, 12.15, 2.85);
-  panel(s, "Fact", 0.6, 4.55, 5.95, 1.95, HEX.navy, HEX.navyTint, "FACT (MARKETPLACE, AS OF OCT. 21, 2026)", null, [
-    "MSO365MTA: same name as MSO365MT, In Process, Class D, 0 authorizations",
-    "Status events July 1, July 20 and Oct. 19, 2026",
-    "Microsoft's GCC description says High; the record says Class C",
+  panel(s, "Fact", 0.6, 4.55, 5.95, 1.95, HEX.navy, HEX.navyTint, "FACT (MARKETPLACE, AS OF DEC. 10, 2026)", null, [
+    "MSO365MTA: Certified Oct. 19, 2026, Class D, 99 authorizations",
+    "MSO365MT, the Class C package: no longer listed",
+    "Microsoft: GCC and GCC High have Class D certifications",
   ], 12);
   panel(s, "Inference", 6.8, 4.55, 5.95, 1.95, HEX.amber, HEX.amberTint, "INFERENCE, AND WHAT IT DOESN'T CHANGE", null, [
-    "Likely a High effort for GCC alongside Class C: ask the provider",
+    "Same name, description, assessor: likely the successor; confirm it",
     "A class change needs a new assessment, not an SCN",
     "Class changes what data may go in, not which features exist",
   ], 12);
-  sources(s, "Sources: FedRAMP Marketplace products.json (Oct. 21, 2026) — MSO365MT, MSO365MTA; SCN-CSO-EVA; NTC-0004; Microsoft Learn — GCC service description. Book 10, Ch 04, 09.");
+  sources(s, "Sources: FedRAMP Marketplace products.json (Dec. 10, 2026) — MSO365MTA, MSO365MT; SCN-CSO-EVA; NTC-0004; Learn — FedRAMP offering, GCC service description. Book 10, Ch 04, 09.");
   notes(s,
-`The Marketplace carries two Microsoft 365 GCC packages that get run together. Read on October 21, 2026: MSO365MT, the GCC service most civilian agencies run, Certified at Class C, certification date November 20, 2014, with 100 authorizations. And MSO365MTA, which is new: the identical offering name and service description, the same independent assessor, In Process at Class D in Initial Implementation, with zero authorizations and status events on July 1, July 20 and October 19, 2026.
+`For most of 2026 the Marketplace carried two Microsoft 365 GCC packages with the same name. Read on October 21, 2026: MSO365MT, the GCC service most civilian agencies ran, Certified at Class C, certification date November 20, 2014, with 100 authorizations; and MSO365MTA, the identical offering name and service description, the same independent assessor, In Process at Class D. Read on December 10, 2026: MSO365MTA is FedRAMP Certified at Class D, certification date October 19, 2026, with 99 authorizations, and MSO365MT is no longer listed. Microsoft's FedRAMP page says Microsoft 365 GCC and GCC High have Class D certifications.
 
-Keep fact and inference apart. The fact is that table. The inference is that MSO365MTA is a High certification effort for GCC running alongside the Class C one, which is consistent with the rule that a class change needs a new assessment. The Marketplace doesn't say whether it will supersede, run alongside or be withdrawn; that's a question for the provider, not a roadmap. Microsoft's own pages add a wrinkle: the GCC service description says Office 365 Government supports FedRAMP at a High impact level, while the Marketplace record says Class C. Cite the Marketplace and the package, and record the discrepancy.
+Keep fact and inference apart. The fact is the record. The inference is that MSO365MTA succeeds MSO365MT as the certification of the same service, which is consistent with the rule that a class change needs a new assessment, not a significant change notification. Neither the Marketplace nor Microsoft says so in those words, so confirm with the provider which package your authorization references. The GCC service description, which has long said High, now matches the record.
 
-Why it matters: an architecture that hard-codes a Moderate ceiling may be building on something that moves. But a higher class doesn't restore features: Microsoft documents network connectivity as unavailable in GCC on the feature's own page, with no reference to a class. Never plan to recover a feature by waiting for a class; ask the provider, per feature, what would move it.`,
-  "Book 10, Chapter 04, \"Microsoft is pursuing High for GCC, and what that doesn't change,\" \"Impact level and feature availability are different axes\"; Chapter 09, \"A higher class doesn't restore an excluded feature.\"");
+Why it matters: an architecture that hard-codes Class C for GCC is now out of date. But a higher class doesn't restore features: Microsoft documents network connectivity as unavailable in GCC on the feature's own page, with no reference to a class. Never plan to recover a feature by waiting for a class; ask the provider, per feature, what would move it.`,
+  "Book 10, Chapter 04, \"Microsoft 365 GCC is certified at High, and what that doesn't change,\" \"Impact level and feature availability are different axes\"; Chapter 09, \"A higher class doesn't restore an excluded feature.\"");
 }
 
 // ================================================================== 14 Register, probe, equivalent
@@ -900,15 +900,15 @@ The boundary record, kept by the system owner, holds in-scope services, tenants,
   panel(s, "Chain", 9.6, 1.5, 3.15, null, HEX.navy, HEX.navyTint, "THE INHERITANCE CHAIN", null, [
     "GCC \"leverages Azure Government as the IaaS/PaaS\" (Marketplace)",
     "Name both packages and the GCC SKU",
-    "Listing's trust-center and guide fields empty (Oct. 21, 2026): get them via the package",
+    "Trust-center and guide fields: empty Oct. 21, filled Dec. 10, 2026; record the source",
   ], 12.5);
-  sources(s, "Sources: FedRAMP 2026 agency responsibilities, MAS; Marketplace MSO365MT, F1603087869, F1209051525 (Oct. 21, 2026); Microsoft Learn — FedRAMP offering FAQ. Book 10, Ch 11.");
+  sources(s, "Sources: FedRAMP 2026 agency responsibilities, MAS; Marketplace MSO365MT, F1603087869, F1209051525 (Oct. 21), MSO365MTA (Dec. 10, 2026); Learn — FedRAMP offering FAQ. Book 10, Ch 11.");
   notes(s,
 `Most controls aren't affected by the boundary. The ones that are fall into four patterns, and naming the pattern in each narrative lets an assessor follow it. Inherited: which package and control, and that the agency reviewed it. Shared: the provider's part by reference and the agency's part in full, including the settings from the secure configuration guide, evidenced by configuration exports and policy assignments. Agency-implemented: entirely the agency's, including agents and clients on agency systems, which the 2026 rules place outside FedRAMP and therefore inside the agency's scope. Compensating: a capability the control relied on is outside the boundary, and an equivalent does part of the work, with a POA&M entry or signed exception for the remainder.
 
 The compensating pattern is easy to write badly. Naming the commercial capability as if it were in use, because it shows in the portal, is the invisible-boundary failure. Hiding the substitution is nearly as bad. A good one has the four sentences on the slide.
 
-Know whose package you're reading. The Marketplace record for GCC says it leverages Azure Government as the IaaS and PaaS, relies on Azure Government-inherited services and refers readers to that package. On October 21, 2026 it also said customers must buy a GCC SKU to be covered, a message it no longer carried on November 9. So the chain runs through two provider packages before it reaches the agency; name both, and the SKU. The same record had empty trust-center and configuration-guide fields on October 21, 2026. That isn't evidence the guidance doesn't exist; get it through the package and record where it came from. And Microsoft says customers need their own authorizations for components outside its services, which is exactly what the boundary record lists.`,
+Know whose package you're reading. The Marketplace record for GCC says it leverages Azure Government as the IaaS and PaaS, relies on Azure Government-inherited services and refers readers to that package. On October 21, 2026 it also said customers must buy a GCC SKU to be covered, a message it no longer carried on November 9. So the chain runs through two provider packages before it reaches the agency; name both, and the SKU. The same record had empty trust-center and configuration-guide fields on October 21, 2026. That wasn't evidence the guidance didn't exist, and by December 10, 2026 the record for MSO365MTA, the Class D package that has replaced it, filled both: the Service Trust Portal and Microsoft Learn's FedRAMP page. Either way, record where the guidance came from. And Microsoft says customers need their own authorizations for components outside its services, which is exactly what the boundary record lists.`,
   "Book 10, Chapter 11, \"Know whose package you are reading,\" \"Writing control narratives at the boundary.\"");
 }
 
@@ -945,7 +945,7 @@ Two models run at once: mandatory adoption on January 1, 2027, no new Rev5 reque
     ["A1", "The per-feature exclusion list, as data", "The provider's per-feature notes; extends CDS-CSO-SVC and -PUB"],
     ["A2", "The exception path for each feature", "ExpressRoute for Microsoft 365 authorization process"],
     ["A3", "Network observability in GCC, or the named obstacle", "Admin-center network connectivity documented as not in GCC"],
-    ["A4", "What each certification would and wouldn't change", "Same-named packages; a class change needs a new assessment"],
+    ["A4", "What the Class D certification does and doesn't change", "The GCC package changed; a class change needs a new assessment"],
     ["A5", "Delivered software outside the offering", "MAS-CSO-IIR guidance on agents and clients"],
     ["A6", "A trust center with programmatic access", "CDS-CSO-UTC; CDS-TRC-USH, -PAC, -ACL"],
     ["A7", "Change notifications as a JSON feed", "SCN-CSO-HRM, -HIS, -NOM"],
@@ -957,7 +957,7 @@ Two models run at once: mandatory adoption on January 1, 2027, no new Rev5 reque
   notes(s,
 `"Give us commercial parity" can't be answered. A specific question tied to a published rule or exclusion can. Three habits make an ask hard to deflect: name one item, cite the basis with a link, and ask for data, not documents. Microsoft's ExpressRoute process sets the standard, and a provider that uses it for its own exceptions can't object to it being used in return.
 
-The eight requests. A1: publish the per-feature exclusion list as data, with a stable identifier and a date per entry; FedRAMP already requires a public services list, and this extends it to features. A2: name the exception path per feature, remembering that FedRAMP and FISMA don't supply the regulatory trigger by themselves. A3: restore the network observability layer in GCC, or publish the specific obstacle: which data, which processing location, which control. A4: explain the same-named packages, the target date, and which exclusions, if any, Class D would lift. A5: list delivered agents and clients, and whether each is operated under shared responsibility. A6: a FedRAMP-compatible trust center with programmatic access; on October 21, 2026, none of the three Microsoft 365 government packages showed one. A7: change notifications as a JSON feed, with the 12-month history and the notification mechanism documented. A8: cryptographic modules per service with CMVP status and tenant defaults; NIST moved all FIPS 140-2 certificates to the Historical List on September 22, 2026, so validation status is a live question.
+The eight requests. A1: publish the per-feature exclusion list as data, with a stable identifier and a date per entry; FedRAMP already requires a public services list, and this extends it to features. A2: name the exception path per feature, remembering that FedRAMP and FISMA don't supply the regulatory trigger by themselves. A3: restore the network observability layer in GCC, or publish the specific obstacle: which data, which processing location, which control. A4: confirm that the Class D package replaces the Class C one, which package an authorization should reference, and which exclusions, if any, Class D lifts. A5: list delivered agents and clients, and whether each is operated under shared responsibility. A6: a FedRAMP-compatible trust center with programmatic access; on October 21, 2026, none of the three Microsoft 365 government packages showed one. A7: change notifications as a JSON feed, with the 12-month history and the notification mechanism documented. A8: cryptographic modules per service with CMVP status and tenant defaults; NIST moved all FIPS 140-2 certificates to the Historical List on September 22, 2026, so validation status is a live question.
 
 A1, A5, A6, A7 and A8 rest on obligations the rules already place on providers. Record each request, its date and the answer in the package.`,
   "Book 10, Appendix A — What to Ask a Cloud Provider For.");
@@ -1017,7 +1017,7 @@ sourceSlide("Sources behind the orientation and Module 1", [
 sourceSlide("Sources behind Module 2 — GCC, the gap, three responses", [
   "Microsoft Learn: Microsoft 365 URLs and IP address ranges (Worldwide, including GCC); Azure feature availability (Microsoft 365 integration); Office 365 GCC service description.",
   "Microsoft Learn: network connectivity in the admin center; network assessment; Network Insights; network provider details and attribution; network connectivity test tool; Adoption Score; INR; Office 365 CDN.",
-  "FedRAMP Marketplace products.json (Oct. 21, 2026): MSO365MT, MSO365MTA, FR1824057433, F1206081364, FR2604952026, FR1825941347A, F1511207635, FR1823447014, FR2230252267, F1212191840A.",
+  "FedRAMP Marketplace products.json (Oct. 21, 2026; GCC re-read Dec. 10, 2026: MSO365MTA Class D, MSO365MT no longer listed): MSO365MT, MSO365MTA, FR1824057433, F1206081364, FR2604952026, FR1825941347A, F1511207635, FR1823447014, FR2230252267, F1212191840A.",
   "NIST SP 800-37 Rev. 2 (Task R-4, App. G); SP 800-53 Rev. 5 (CA-5).  ·  FedRAMP 2026: MAS, SCN, Agency Use (AGU-AGC-NAR, -TPP), Rev5 Class C, timeline.",
   "Microsoft Learn: Azure ExpressRoute for Microsoft 365; Assessing enterprise network last mile; Microsoft 365 Network Provider Program; Set up your network; Managing Microsoft 365 endpoints.",
   "Google Cloud: FedRAMP compliance scope (Workspace); public-sector blog, Dec. 5, 2025.  ·  Google Workspace Admin Help: Setting up SSO; Super administrator SSO.",
@@ -1041,7 +1041,7 @@ sourceSlide("Sources behind Module 4 — Who owns it, and the package", [
   "NIST SP 800-53 Rev. 5: PL-2, SA-4, SA-9, CA-3, CA-5, CA-7.  ·  NIST OSCAL component definition model and layers.  ·  FAR 48 CFR 1.602-1.",
   "FedRAMP 2026: Using a Certified Cloud Service; Agency Use rules (AGU-USE-ABU, RSG, RCF, NFC, DSO; AGU-AGC-NAA, GRC, NAR, TPP); Federal Agencies responsibilities; Rev5 Certification Packages; Certification Packages.",
   "FedRAMP 2026: Collaborative Continuous Monitoring (CCM-AGM-ROR, -CSC); Significant Change Notification (incl. SCN-CSO-NOM); Certification Data Sharing; Cryptographic Module Use; timeline; Rev5 Class C.",
-  "FedRAMP Marketplace products.json (Oct. 21, 2026): MSO365MT service description and listing message; Azure Government (F1603087869); Azure Commercial Cloud; trust-center field counts.",
+  "FedRAMP Marketplace products.json (Oct. 21, 2026): MSO365MT service description and listing message; (Dec. 10, 2026) MSO365MTA, its trust-center and configuration-guide fields; Azure Government (F1603087869); Azure Commercial Cloud; trust-center field counts.",
   "Microsoft Learn: Shared responsibility in the cloud; Azure landing zone and subscription vending; FedRAMP offering FAQ; network connectivity; ExpressRoute for Microsoft 365; GCC service description.",
   "NIST FIPS 140-2 certificates moved to the Historical List, Sept. 22, 2026 (as recorded in Book 09, Chapter 03).",
   "Full footnotes with links and access dates: Book 10, Chapters 08 and 11; Appendix A.",

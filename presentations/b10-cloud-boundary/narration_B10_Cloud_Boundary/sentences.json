@@ -573,43 +573,43 @@
  ],
  "6": [
   [
-   0.05,
-   4.4,
+   0.1,
+   4.325,
    "Chapter 04 reads G C C from Microsoft's own documents."
   ],
   [
-   4.45,
-   6.838,
+   4.375,
+   5.925,
    "G C C is the worldwide service, minus a published list of exclusions, each one in its own note."
   ],
   [
-   11.287,
-   10.637,
+   10.3,
+   10.463,
    "Network connectivity in the admin center, Adoption Score, the Office 365 content delivery network and informed network routing are all missing in G C C."
   ],
   [
-   21.925,
-   9.412,
+   20.762,
+   8.762,
    "The biggest documented loss is the network connectivity layer: a daily score for each location, with performance attributed to named network providers."
   ],
   [
-   31.337,
-   3.837,
+   29.525,
+   3.763,
    "A G C C agency has to fund its own measurement instead."
   ],
   [
-   35.175,
-   8.863,
-   "On the Marketplace, the G C C package is certified at Class C, Moderate, and a second package with the same name is in process at Class D."
+   33.288,
+   11.0,
+   "On the Marketplace, the G C C package has been certified at Class D, High, since October 19, 2026, and the old Class C package is no longer listed."
   ],
   [
-   44.038,
-   8.537,
-   "But a higher class doesn't bring back an excluded feature, because the exclusions are product decisions, not consequences of an impact level."
+   44.288,
+   8.05,
+   "But the higher class doesn't bring back an excluded feature, because the exclusions are product decisions, not consequences of an impact level."
   ],
   [
-   52.575,
-   1.775,
+   52.337,
+   1.75,
    "Next, the landing zone."
   ]
  ],

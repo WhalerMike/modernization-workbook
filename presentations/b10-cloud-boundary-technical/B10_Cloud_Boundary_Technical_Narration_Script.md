@@ -48,9 +48,9 @@ The common picture of GCC is a fence around the commercial service. Microsoft's 
 
 The biggest documented loss isn't a telemetry detail. It's the whole network connectivity layer in the admin center: scores per location, insights like spotting TLS interception, and attribution of performance to named network providers. A commercial agency compares its SASE and transport options from a dashboard. A GCC agency gets none of that. Some measurement survives: the connectivity test tool still works in GCC, run from each location. But the practical message is budget. If you need comparative network evidence, you'll be funding the measurement yourself. Next, the question everyone asks about High.
 
-## Slide 13 — Two GCC packages, and why High won't bring features back
+## Slide 13 — GCC is now Class D, and why that won't bring features back
 
-The Marketplace shows two Microsoft 365 GCC packages, and the new one stands out: a package with the same name as GCC, now pursuing High. The fact is the listing. The reading, that it's a High effort for GCC, is inference, so ask the provider rather than planning around it. Here's the key point. A higher class changes what data you can put in the service. It doesn't bring excluded features back, because Microsoft documents each exclusion per feature, with no reference to a class. So never wait on a class for a feature. Next, what to do instead.
+On the Marketplace, Microsoft 365 GCC is now certified at Class D, High, since October 19, 2026, under a new package with the same name; the old Class C package is no longer listed. Reading the new one as the successor is inference, so confirm with the provider which package your authorization references. Here's the key point. A higher class changes what data you can put in the service. It doesn't bring excluded features back, because Microsoft documents each exclusion per feature, with no reference to a class. So never wait on a class for a feature. Next, what to do instead.
 
 ## Slide 14 — Work the gap as a list: register, probe, equivalent
 
