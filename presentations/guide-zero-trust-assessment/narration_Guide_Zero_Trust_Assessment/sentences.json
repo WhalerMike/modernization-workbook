@@ -304,46 +304,36 @@
   ],
   [
    9.838,
-   1.725,
-   "The sources differ on who."
+   10.713,
+   "Microsoft Learn and the tool's guide for three point one point oh now agree on who: a Cloud Application Administrator or Application Administrator, and consent assigns no runtime role."
   ],
   [
-   11.562,
-   2.263,
-   "Learn says a Global Administrator."
+   20.55,
+   2.7,
+   "Both list thirty-four permissions, all read."
   ],
   [
-   13.825,
-   9.088,
-   "The tool's guide for three point one point oh says a Cloud Application Administrator or Application Administrator, and that consent assigns no runtime role."
-  ],
-  [
-   22.913,
-   4.612,
-   "Learn lists twenty-one permissions; the source requests thirty-four, all read."
-  ],
-  [
-   27.525,
+   23.25,
    2.462,
    "The program follows the tool's guide."
   ],
   [
-   29.988,
+   25.712,
    3.538,
    "The consent administrator consents and doesn't run the assessment."
   ],
   [
-   33.525,
+   29.25,
    8.938,
    "The run account is a dedicated reader whose roles are activated through pim before each run; SharePoint Administrator is the one write-capable role it needs."
   ],
   [
-   42.462,
+   38.188,
    6.425,
    "Consent lands on the shared Graph PowerShell application by default, so the workbook recommends a dedicated one."
   ],
   [
-   48.888,
+   44.612,
    4.4,
    "The guide's RACI names who is responsible and accountable for each activity."
   ]
@@ -361,36 +351,36 @@
   ],
   [
    6.125,
-   8.375,
-   "Learn says to share them only with authorized personnel, store the report securely, and delete the generated folder when the assessment is complete."
+   5.675,
+   "Microsoft Learn says to limit access to the output folder and to remove it when it's no longer needed."
   ],
   [
-   14.5,
+   11.8,
    8.537,
    "The tool's guide adds that exports and logs can hold personal information, and that deleting the report folder doesn't remove the PowerShell logging folder."
   ],
   [
-   23.038,
+   20.337,
    4.7,
    "So open a clean PowerShell session on a dedicated host inside the boundary."
   ],
   [
-   27.738,
-   6.112,
-   "Learn says PowerShell seven; the tool's guide asks for seven point six, for its pinned Exchange module."
+   25.038,
+   5.675,
+   "Learn and the tool's guide both ask for PowerShell seven point six, for the pinned Exchange module."
   ],
   [
-   33.85,
+   30.712,
    3.025,
    "Install and pin the version the decision record names."
   ],
   [
-   36.875,
+   33.737,
    6.338,
    "Create a new, empty report folder for each run, restricted to the run account and the evidence custodians."
   ],
   [
-   43.212,
+   40.075,
    7.9,
    "In step ten, the unaltered export moves into the evidence repository, the copy is hashed, and the local folder is deleted."
   ]
@@ -435,41 +425,41 @@
   ],
   [
    1.512,
-   3.175,
-   "The assessment is read-only and stores its data locally."
+   4.737,
+   "The assessment doesn't remediate anything and writes its reports to a local folder."
   ],
   [
-   4.688,
-   7.138,
-   "On a large tenant it can take more than twenty-four hours, and Learn says not to stop it, even if it logs warnings or errors."
+   6.25,
+   11.012,
+   "Microsoft Learn says the runtime varies with the tenant's size and throttling; the default timeout is twenty-four hours, and the progress dashboard and diagnostic files show whether it's still working."
   ],
   [
-   11.825,
+   17.262,
    7.513,
    "The disable-telemetry switch suppresses the one telemetry event, which carries the tenant I D; using it is the see-so's decision."
   ],
   [
-   19.337,
+   24.775,
    3.087,
    "The no-browser switch keeps the report off a shared screen."
   ],
   [
-   22.425,
+   27.863,
    10.05,
    "As soon as the run finishes, before anyone opens or copies anything, hash the export, S H A two fifty-six, and hash every file into a C S V."
   ],
   [
-   32.475,
+   37.913,
    2.712,
    "Those hashes show the output wasn't modified."
   ],
   [
-   35.188,
+   40.625,
    5.625,
    "If the run fails, capture a support package in the same session, to a separate protected folder."
   ],
   [
-   40.812,
+   46.25,
    7.65,
    "Everything under the zt-export folder, including the jay-son report data the kit reads, is assessment data, not just logs."
   ]

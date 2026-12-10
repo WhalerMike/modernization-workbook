@@ -18,7 +18,7 @@ last-reviewed: 2026-11-22
 
 ## Introduction (3 minutes)
 
-The assessment is read-only, but running it takes more privilege than that suggests, and its output is a map of where the tenant is weak. Microsoft says to share the report and export folder only with authorized personnel, store the report securely and delete the local folder once the assessment is complete. In this module you prepare a host, consent once, run as a reader, connect in the tenant's own cloud, and hash the output before anyone opens it.
+The assessment is read-only, but running it takes more privilege than that suggests, and its output is a map of where the tenant is weak. Microsoft says reports, exports and diagnostics can contain tenant configuration and personal information: limit access to the output folder and remove it when it's no longer needed. In this module you prepare a host, consent once, run as a reader, connect in the tenant's own cloud, and hash the output before anyone opens it.
 
 **The federal requirement.** The full tables are in the guide's Steps 2 to 5.
 
@@ -46,11 +46,11 @@ After this module, you'll be able to:
 
 ## Unit 1: The host and the output (6 minutes)
 
-Read the guide's [Step 2](../../books/guides/zero-trust-assessment-implementation.md#zta-step-2). Learn asks for PowerShell 7; release 3.1.0's guide asks for 7.6 or later, because its pinned Exchange module needs it, and recommends a dedicated, clean Windows virtual machine: SharePoint Online and Azure Information Protection checks are skipped on other platforms. Every run gets a new, empty folder that only the run account and the evidence custodians can read. Deleting the folder doesn't remove PowerShell's separate logging folder, which can also hold tenant data.
+Read the guide's [Step 2](../../books/guides/zero-trust-assessment-implementation.md#zta-step-2). Learn and release 3.1.0's guide both ask for PowerShell 7.6 or later, because the pinned Exchange module needs it, and the guide recommends a dedicated, clean Windows virtual machine: SharePoint Online and Azure Information Protection checks are skipped on other platforms. Every run gets a new, empty folder that only the run account and the evidence custodians can read. Deleting the folder doesn't remove PowerShell's separate logging folder, which can also hold tenant data.
 
 ## Unit 2: Consent and roles (8 minutes)
 
-Read the guide's [Step 3](../../books/guides/zero-trust-assessment-implementation.md#zta-step-3), and its table of the sources side by side. Learn's page says the first connection needs a Global Administrator and lists four roles for later runs, and the same page says a Global Reader is enough. The tool's 3.1.0 guide says a Cloud Application Administrator or Application Administrator can grant the delegated consent, that the module validates Global Reader for the Graph context, and that SharePoint tenant commands need SharePoint Administrator. Learn lists 21 Graph permissions; `Get-ZtGraphScope` in 3.1.0 prints 34. The program follows the tool's guide, because it describes the version being run.
+Read the guide's [Step 3](../../books/guides/zero-trust-assessment-implementation.md#zta-step-3), and its table of the sources side by side. Since Microsoft Learn's November 15, 2026 revision, Learn and the tool's 3.1.0 guide agree: a Cloud Application Administrator or Application Administrator can grant the delegated consent, the module validates Global Reader for the Graph context, and SharePoint tenant commands need SharePoint Administrator. (Before the revision, Learn's page said the first connection needs a Global Administrator, listed four roles for later runs, and listed 21 Graph permissions.) Learn now lists 34 Graph permissions, the same as `Get-ZtGraphScope` in 3.1.0. The program follows the tool's guide, because it describes the version being run.
 
 Consent leaves a delegated permission grant on the application the tool signs in through, by default the Microsoft Graph PowerShell application that other scripts in the tenant share. Learn recommends a custom application for Microsoft Graph PowerShell when you need to isolate the consent it holds, and the tool accepts one with `-ClientId`. Review the grant after every version change; revoke a dedicated application's grant when the tool is retired, never the shared one without asking who else relies on it.
 
@@ -60,7 +60,7 @@ Read the guide's [Step 4](../../books/guides/zero-trust-assessment-implementatio
 
 ## Unit 4: The run (4 minutes)
 
-Read the guide's [Step 5](../../books/guides/zero-trust-assessment-implementation.md#zta-step-5). A large tenant can take more than 24 hours; Microsoft says not to stop it. `-DisableTelemetry` suppresses the one telemetry event, which carries the tenant ID; using it is the CISO's decision. Hash the export as soon as the run ends. If the run fails, capture a support package in the same session before closing it.
+Read the guide's [Step 5](../../books/guides/zero-trust-assessment-implementation.md#zta-step-5). Runtime varies with the tenant's size and throttling, and the run's default timeout is 24 hours; follow the progress dashboard and the diagnostic files to tell active work from a failure. `-DisableTelemetry` suppresses the one telemetry event, which carries the tenant ID; using it is the CISO's decision. Hash the export as soon as the run ends. If the run fails, capture a support package in the same session before closing it.
 
 ![A Zero Trust Assessment run in order: an approved record, a clean host, consent once and a reader account, a connection in the tenant's own cloud, the run, and a hash of the export.](../../images/diagrams/guides/svg/zta-safe-run.svg){#fig-zta-safe-run fig-alt="Six cards stacked top to bottom, each joined to the next by an arrow. A violet card, Step 1, the approved decision record: scope, run account, cadence, pinned version, telemetry and output handling, with the CISO's approval. A slate card, Step 2, clean host and protected folder: PowerShell 7.6 or later in a fresh pwsh -NoProfile session on a dedicated Windows virtual machine; the module pinned to the record's version; and a new, empty folder for each run that only the run account and the custodians can read. A blue card, Step 3, consent once and then a reader: a consent administrator grants consent and doesn't run the tool; the run account holds Global Reader and the other read roles, activated through PIM; and SharePoint Administrator is the one write-capable role the run needs. A blue card, Step 4, connect in the tenant's own cloud: GCC uses the worldwide endpoints with -Environment Global; pass -SharePointAdminUrl; and confirm the tenant and cloud with Get-MgContext. A blue card, Step 5, run: read-only, in the connected session, and whether to use -DisableTelemetry is the CISO's decision. A green card, also Step 5, hash the export: a SHA-256 hash of every file as soon as the run ends, before anyone opens or copies it."}
 
@@ -171,7 +171,7 @@ You run the real Zero Trust Assessment in a test tenant, as a reader, after a co
 
 ## Knowledge check (5 minutes)
 
-1. Learn's page lists 21 Graph permissions; `Get-ZtGraphScope` in 3.1.0 prints 34. Which list does the consent review compare against?
+1. Learn's permissions page and `Get-ZtGraphScope` in 3.1.0 both list 34 Graph permissions today, but a new release can add one before Learn changes. Which list does the consent review compare against?
     a. Learn's, because Learn is the primary source.
     b. `Get-ZtGraphScope`'s, because it is what the version you're running requests.
     c. Neither; consent is all or nothing.

@@ -8,8 +8,8 @@ research-book: "Books 13, 15"
 series-order: 0
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 80b811fae9a634e1d33cb5386dfb8e64fe45cb2d42c2abf5bf74645e87a34988
-last-reviewed: 2026-12-02
+reviewed-sha256: 0ecb234011b634086b9bf6811ba62b98f27a376821fb94b1a4305f57c6782abb
+last-reviewed: 2026-12-08
 ---
 # Learning path: Ticket-to-Machine on ServiceNow and SailPoint {.unnumbered}
 
@@ -142,7 +142,7 @@ Every module has two exercises.
 
 - a copy of the repository, so you can work in [`examples/servicenow-sailpoint`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/servicenow-sailpoint);
 - Python 3.10 or later, with `pytest` and `requests`;
-- Node.js 18 or later, for the steps that run the ServiceNow scripts' tests;
+- Node.js 24 or later (an LTS release; see [Book 18, Chapter 03](../../books/b18-application-modernization/03-the-target-reference-architecture.md)), for the steps that run the ServiceNow scripts' tests;
 - a Bash-compatible shell for the commands as written. PowerShell 7 with Pester 5 is needed only for the kit's PowerShell tests, which these labs don't run.
 
 Run every command from `examples/servicenow-sailpoint`. The labs write to an `out` folder there; delete it after each module.

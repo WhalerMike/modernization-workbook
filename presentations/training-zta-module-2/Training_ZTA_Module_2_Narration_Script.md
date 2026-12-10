@@ -6,7 +6,7 @@ Welcome to Module 2 of The Zero Trust Assessment as Evidence: running the assess
 
 ## Slide 2 — Why: read-only, but privileged, and its output is a map
 
-Why does this matter? The assessment only reads, but running it takes real privilege. An administrator consents to the tool's Microsoft Graph read permissions, and the run account needs a set of roles: Global Reader, Security Reader, Reader on the Azure subscriptions in scope, and more. One of them, SharePoint Administrator, can write. And the output is sensitive. It's a map of where the tenant is weak. Microsoft's get-started page on Learn says to share the report and export folder only with authorized personnel, to store the report securely, and to delete the local folder once the assessment is complete. So this module treats the run like any other privileged operation: a clean host, consent once, a reader account, the right cloud, and a hash taken before anyone opens a file.
+Why does this matter? The assessment only reads, but running it takes real privilege. An administrator consents to the tool's Microsoft Graph read permissions, and the run account needs a set of roles: Global Reader, Security Reader, Reader on the Azure subscriptions in scope, and more. One of them, SharePoint Administrator, can write. And the output is sensitive. It's a map of where the tenant is weak. Microsoft's get-started page on Learn says reports and exports can hold tenant configuration and personal information, to limit access to the output folder, and to remove it when it's no longer needed. So this module treats the run like any other privileged operation: a clean host, consent once, a reader account, the right cloud, and a hash taken before anyone opens a file.
 
 ## Slide 3 — What you'll be able to do in Module 2
 
@@ -18,7 +18,7 @@ Unit 1 is the host and the output. Learn asks for PowerShell seven. Release thre
 
 ## Slide 5 — Unit 2: consent and roles, two sources side by side
 
-Unit 2 is consent and roles, and the two sources don't agree. Learn's get-started page says the first connection needs a Global Administrator, lists four roles for later runs, and on the same page says a Global Reader is enough. The tool's guide for three point one point oh says a Cloud Application Administrator or Application Administrator can grant the delegated consent, and that consent assigns no runtime role. It says the module validates Global Reader for the Graph context, and that the SharePoint tenant commands need SharePoint Administrator. Learn lists twenty-one Graph permissions; Get Z T Graph Scope in three point one point oh prints thirty-four, all read. The program follows the tool's guide, because it describes the version being run. The consent administrator consents and doesn't run the assessment. The run account is a dedicated reader whose roles are activated through pim before each run.
+Unit 2 is consent and roles, from two sources that now agree. Microsoft Learn's get-started and permissions pages say an authorized administrator arranges consent, and that runs use reader roles, preferably Global Reader. The tool's guide for three point one point oh says a Cloud Application Administrator or Application Administrator can grant the delegated consent, and that consent assigns no runtime role. It says the module validates Global Reader for the Graph context, and that the SharePoint tenant commands need SharePoint Administrator. Learn lists thirty-four Graph permissions, and Get Z T Graph Scope in three point one point oh prints the same thirty-four, all read. The program follows the tool's guide, because it describes the version being run. The consent administrator consents and doesn't run the assessment. The run account is a dedicated reader whose roles are activated through pim before each run.
 
 ## Slide 6 — What consent leaves behind: a delegated grant
 
@@ -34,7 +34,7 @@ Here's where each service stands in G C C, from the guide's availability table. 
 
 ## Slide 9 — Unit 4: the run, then hash the export first
 
-Unit 4 is the run itself. On a large tenant it can take more than twenty-four hours, and Microsoft says not to stop it. The disable-telemetry switch suppresses the tool's one telemetry event, which carries the tenant I D. Whether to use it is the see-so's decision, written in the decision record. The no-browser switch keeps the report from opening on screen. As soon as the run ends, before anyone opens or copies a file, hash the export, S H A two fifty-six. That hash is what later shows the output wasn't changed. And if the run fails, capture a support package in the same session, before you close it. The guide's Step 5 has the command, and says to write the package to a separate protected folder.
+Unit 4 is the run itself. Microsoft says the runtime varies with the tenant's size and throttling; the default timeout is twenty-four hours, and the progress dashboard and diagnostic files show whether it's still working. The disable-telemetry switch suppresses the tool's one telemetry event, which carries the tenant I D. Whether to use it is the see-so's decision, written in the decision record. The no-browser switch keeps the report from opening on screen. As soon as the run ends, before anyone opens or copies a file, hash the export, S H A two fifty-six. That hash is what later shows the output wasn't changed. And if the run fails, capture a support package in the same session, before you close it. The guide's Step 5 has the command, and says to write the package to a separate protected folder.
 
 ## Slide 10 — Lab 2, steps 1 to 3: host, consent, review the grant
 
@@ -50,7 +50,7 @@ The federal requirement, from NIST special publication eight hundred fifty-three
 
 ## Slide 13 — Check yourself: two questions on Module 2
 
-Check yourself with two questions. First: Learn lists twenty-one Graph permissions, and Get Z T Graph Scope in three point one point oh prints thirty-four. Which list does the consent review compare against? The answer is b: Get Z T Graph Scope's, because it's what the version you're running requests. Second: a G C C tenant connects with which environment value? The answer is a, Global, because G C C uses the worldwide Graph and Azure endpoints. There's no separate G C C value. The module page has three more questions, each linked to the unit that answers it.
+Check yourself with two questions. First: Learn and Get Z T Graph Scope in three point one point oh both list thirty-four Graph permissions, but a new release can add one before Learn changes. Which list does the consent review compare against? The answer is b: Get Z T Graph Scope's, because it's what the version you're running requests. Second: a G C C tenant connects with which environment value? The answer is a, Global, because G C C uses the worldwide Graph and Azure endpoints. There's no separate G C C value. The module page has three more questions, each linked to the unit that answers it.
 
 ## Slide 14 — Summary: a safe run, hashed before it's opened
 

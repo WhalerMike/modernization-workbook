@@ -323,7 +323,7 @@ Connect Sync's staging mode lets a second server import and synchronize without 
 - **Upgrade validation.** Test new sync rules or versions on the staging server before cutting over.
 - **Configuration verification.** Compare pending export counts between the active and staging servers to detect configuration drift.
 
-Cloud Sync has no staging mode. It gets availability from multiple active agents instead.[^c09-what-cloud-sync] The [operations reference](#operations-reference-connect-sync) at the end of this chapter covers running the Connect Sync servers that stay: database, accounts, ports, upgrades, switching the active server, and government clouds.
+Cloud Sync has no staging mode. It gets availability from multiple active agents instead.[^c09-what-cloud-sync] The [operations reference](#operations-reference-connect-sync) at the end of this chapter covers running the Connect Sync servers that stay: database, accounts, ports, upgrades, switching the active server, and diagnosing an object that isn't syncing.
 
 ::: {.callout-warning}
 ## One active Connect Sync server per tenant
@@ -993,7 +993,7 @@ Never switch a policy that targets all users from off straight to on. A misconfi
 
 ## Operations reference: the Connect Sync servers that stay {#operations-reference-connect-sync}
 
-Where Connect Sync stays through the migration, because a Connect-only requirement applies or until the move to Cloud Sync is finished, its servers are production Tier 0 systems that need running. This reference collects Microsoft's operating requirements for them: the server, the database, the accounts, the ports, upgrades, staging, configuration export, and government clouds. Cloud Sync agents have their own prerequisites; see [Book 03, Chapter 05](../b03-hr-identity/05-the-provisioning-pipeline.md#landing-in-active-directory).
+Where Connect Sync stays through the migration, because a Connect-only requirement applies or until the move to Cloud Sync is finished, its servers are production Tier 0 systems that need running. This reference collects Microsoft's operating requirements for them: the server, the database, the accounts, the ports, upgrades, staging, diagnosing one object, and configuration export. Nothing in it differs for a GCC Moderate tenant, which uses the commercial service. Cloud Sync agents have their own prerequisites; see [Book 03, Chapter 05](../b03-hr-identity/05-the-provisioning-pipeline.md#landing-in-active-directory).
 
 ### The server
 
@@ -1227,6 +1227,39 @@ Start-ADSyncSyncCycle -PolicyType Delta
 
 When staging mode is turned off, password hash sync catches up from its watermark, which can take hours; don't restart the sync service during the catch-up.[^c09-connect-staging]
 
+### Diagnosing one object that isn't syncing {#diagnosing-one-object}
+
+The [morning synchronization check](../b15-day2-operations/12-the-day-two-runbook.md#the-morning-synchronization-check) sees errors on objects that reached Entra ID, and the [troubleshooting reference in Chapter 10](10-migrating-and-governing.md#troubleshooting-reference) covers them. An object that never reaches Entra ID raises no error at all: a filtered domain or OU, a missing run step, or a linked mailbox whose account is missing leaves nothing for a probe or Connect Health to report. When a user or group isn't in Entra ID, or a synced user's UPN won't update, and there's no export error, run the Connect wizard's object troubleshooter on the active server:[^c09-connect-tshoot-objsync]
+
+1. Open Windows PowerShell as an administrator on the Connect server and set the execution policy to `RemoteSigned`. Learn offers `RemoteSigned` or `Unrestricted`; on a Tier 0 server, use the more restrictive one *(design guidance)*.
+2. Start the Connect wizard and choose **Additional tasks** > **Troubleshoot** > **Next** > **Launch**, then **Troubleshoot Object Synchronization**.
+3. Give the object's distinguished name, the AD connector (forest) it's in, and credentials for a Hybrid Identity Administrator.
+
+| The task checks | What it finds | Where the fix is |
+|---|---|---|
+| UPN suffix | The suffix isn't a verified domain, so Entra ID replaced it with the `onmicrosoft.com` domain | [UPN suffixes and alternate login ID](#upn-suffixes-and-alternate-login-id) |
+| `SynchronizeUpnForManagedUsers` | The tenant feature is off, so Entra ID ignores UPN changes for licensed managed users | Turn the feature on[^c09-connect-tshoot-objsync] |
+| Domain filtering | The domain isn't selected, or its run profile lacks a step such as Full Import | [Filtering](#filtering) |
+| OU filtering | The object's OU is out of scope | [Filtering](#filtering) |
+| Linked mailbox | The primary account in the trusted account forest is missing | Bring the account forest into sync |
+| Dynamic distribution group | These groups aren't synced, by design | None |
+
+: Source: Microsoft Learn, "Troubleshoot object synchronization."[^c09-connect-tshoot-objsync] {.striped .hover}
+
+The task also writes an HTML report of everything it knows about the object; attach it to the ticket, and to a Microsoft support case if one is opened. The task needs Connect 1.1.749.0 or later, which every supported 2.x server meets.
+
+For what the task doesn't check, use Synchronization Service Manager by hand: search the AD connector space for the object, then the metaverse, read `cloudFiltered` and `sourceAnchor`, confirm the metaverse object has a connector for its forest and one for Entra ID, and use **Preview** to test the sync rules against that one object.[^c09-connect-tshoot-notsync][^c09-connect-tshoot-attr] To keep the object's state as evidence before a fix changes it, export it with the ADSyncTools module that ships with Connect:[^c09-connect-adsynctools]
+
+```powershell
+# On the Connect server, as an administrator: export one object's metaverse and connector-space state to XML
+Import-Module ADSyncTools
+Export-ADSyncToolsObjects -DistinguishedName '<object distinguished name>' -ConnectorName '<AD connector name>'
+```
+
+Cloud Sync has no such task. Use [on-demand provisioning](#cloud-sync-or-connect-sync) for one user and the provisioning logs instead.
+
+**Supports:** CM-6, by showing whether sync scope is configured as intended, and SI-4, by finding a failure that raises no alert. The FedRAMP 20x indicators are KSI-MLA-EVC and KSI-MLA-RVL, as [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md) pairs them with those controls.
+
 ### Exporting and importing the configuration
 
 Every change made through the wizard is exported automatically to `%ProgramData%\AADConnect\Applied-SynchronizationPolicy-*.JSON`. Changes made with PowerShell, the Synchronization Service Manager or the Synchronization Rules Editor have to be exported on demand from the wizard's **View or export current configuration** task. On a new server, **Import synchronization settings** applies the JSON; the server starts in staging mode, and the SQL and service account choices aren't imported. Custom rule precedence must be between 0 and 99, and device writeback, object-type and attribute filters and custom run profiles don't carry over.[^c09-connect-import-export] Commit each export to the program's identity baseline repository with the drift scans in [Chapter 10](10-migrating-and-governing.md#git-based-drift-detection).
@@ -1337,6 +1370,10 @@ See the companion guide: [Attribute-Driven Migration from Active Directory to Mi
 [^c09-connect-staging]: Microsoft Learn, "Microsoft Entra Connect: Staging server and disaster recovery," <https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-sync-staging-server> (accessed Nov 9, 2026).
 [^c09-connect-import-export]: Microsoft Learn, "Import and export Microsoft Entra Connect configuration settings," <https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-import-export-config> (accessed Nov 9, 2026).
 [^c09-connect-uninstall]: Microsoft Learn, "Uninstall Microsoft Entra Connect," <https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-uninstall> (accessed Nov 9, 2026).
+[^c09-connect-tshoot-objsync]: Microsoft Learn, "Microsoft Entra Connect: Troubleshoot object synchronization" (version 1.1.749.0 or later; execution policy; Additional tasks > Troubleshoot; DN, AD connector and Hybrid Identity Administrator; UPN suffix, `SynchronizeUpnForManagedUsers`, domain and OU filtering, linked mailbox and dynamic distribution group checks; HTML report), <https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-objectsync> (`ms.date` Apr 9, 2025; accessed Dec 10, 2026).
+[^c09-connect-tshoot-notsync]: Microsoft Learn, "Troubleshoot an object that is not syncing with Microsoft Entra ID" (Operations tab, connector space and metaverse search, `cloudFiltered`, `sourceAnchor`, connectors on the metaverse object, Preview), <https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-object-not-syncing> (`ms.date` Apr 9, 2025; accessed Dec 10, 2026).
+[^c09-connect-tshoot-attr]: Microsoft Learn, "Troubleshoot an attribute not synchronizing in Microsoft Entra Connect" (Metaverse Search, connector-space Preview, import and export attribute flow), <https://learn.microsoft.com/entra/identity/hybrid/connect/tshoot-connect-attribute-not-syncing> (`ms.date` Apr 9, 2025; accessed Dec 10, 2026).
+[^c09-connect-adsynctools]: Microsoft Learn, "Microsoft Entra Connect: ADSyncTools PowerShell Reference" (`ADSyncTools.psm1` included with Connect; `Export-ADSyncToolsObjects` with `-DistinguishedName` and `-ConnectorName` exports metaverse and connector-space objects to XML), <https://learn.microsoft.com/entra/identity/hybrid/connect/reference-connect-adsynctools> (`ms.date` Apr 9, 2025; accessed Dec 10, 2026).
 [^c09-zt-cloud-authn]: Microsoft Learn, "Configure Microsoft Entra for Zero Trust: Protect identities and secrets," recommendation "Use cloud authentication" (an on-premises federation server is a central authentication point; attackers who compromise it can forge security tokens to impersonate any user; remediation: migrate from federation to cloud authentication such as PHS), <https://learn.microsoft.com/entra/fundamentals/zero-trust-protect-identities> (accessed Nov 11, 2026).
 [^c09-zt-fed-certs]: Microsoft Learn, "Renew federation certificates for Microsoft 365 and Microsoft Entra ID" (token-signing certificates self-signed and good for one year by default; AutoCertificateRollover; Entra ID polls federation metadata 35 days before expiry and emails if it can't get the new certificate; action table for 35 and 15 days; `Update-MgDomainFederationConfiguration` after manual renewal, for every federated domain), <https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-fed-o365-certs> (accessed Nov 11, 2026).
 [^c09-zt-health-adfs]: Microsoft Learn, "Microsoft Entra Connect Health agents for AD FS" (agents on every AD FS and Web Application Proxy server; Entra ID P1 or P2), <https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-adfs>, and "Microsoft Entra Connect Health Alert Catalog," section "Alerts for Active Directory Federation Services," <https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-health-alert-catalog> (both accessed Nov 11, 2026).

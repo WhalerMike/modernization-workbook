@@ -38,31 +38,31 @@ And the output is sensitive.
 It's a map of where the tenant is weak.
 
 9
-00:00:23.275 --> 00:00:27.888
-Microsoft's get-started page on Learn says
-to share the report and export folder
+00:00:23.275 --> 00:00:27.754
+Microsoft's get-started page on Learn
+says reports and exports can hold tenant
 
 10
-00:00:27.888 --> 00:00:31.453
-only with authorized personnel,
-to store the report securely,
+00:00:27.754 --> 00:00:32.232
+configuration and personal information,
+to limit access to the output folder,
 
 11
-00:00:31.453 --> 00:00:35.087
-and to delete the local folder
-once the assessment is complete.
+00:00:32.232 --> 00:00:34.575
+and to remove it when
+it's no longer needed.
 
 12
-00:00:35.087 --> 00:00:40.150
+00:00:34.575 --> 00:00:39.638
 So this module treats the run like any
 other privileged operation: a clean host,
 
 13
-00:00:40.150 --> 00:00:43.111
+00:00:39.638 --> 00:00:42.599
 consent once, a reader
 account, the right cloud,
 
 14
-00:00:43.111 --> 00:00:45.840
+00:00:42.599 --> 00:00:45.340
 and a hash taken before
 anyone opens a file.

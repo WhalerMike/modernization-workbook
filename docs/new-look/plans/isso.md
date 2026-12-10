@@ -17,9 +17,9 @@ hide-description: true
 ## Week 2: evidence over attestation
 
 - [Book 13 — Governance, Drift & Evidence](../../books/b13-governance/index.md) (Book, 17 chapters, about 7 hr 16 min). Why compliance decays the day after the audit: one authoritative record, controlled and provenanced change, deterministic rules, continuous drift detection, system-produced evidence, adapters, and a tempo where routine remediation goes….
-- [The Zero Trust Assessment as Evidence](../../training/zero-trust-assessment/index.md) (Learning path, 4 modules, 3 hr 46 min). Four modules: what the assessment is and isn't, running it safely, turning its results into a closure register, and reconciling and re-running it, with labs on fixtures and in your own test tenant.
+- [The Zero Trust Assessment as Evidence](../../training/zero-trust-assessment/index.md) (Learning path, 4 modules, 3 hr 47 min). Four modules: what the assessment is and isn't, running it safely, turning its results into a closure register, and reconciling and re-running it, with labs on fixtures and in your own test tenant.
 
-*Milestone 2: about 11 hr 2 min.*
+*Milestone 2: about 11 hr 3 min.*
 
 ## Week 3: identity evidence
 
@@ -34,5 +34,5 @@ hide-description: true
 
 *Milestone 4: about a short read.*
 
-**Whole plan:** about 29 hr 50 min of reading and video, plus the labs.
+**Whole plan:** about 29 hr 51 min of reading and video, plus the labs.
 

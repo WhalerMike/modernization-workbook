@@ -54,11 +54,11 @@
   ],
   [
    23.275,
-   11.812,
-   "Microsoft's get-started page on Learn says to share the report and export folder only with authorized personnel, to store the report securely, and to delete the local folder once the assessment is complete."
+   11.3,
+   "Microsoft's get-started page on Learn says reports and exports can hold tenant configuration and personal information, to limit access to the output folder, and to remove it when it's no longer needed."
   ],
   [
-   35.087,
+   34.575,
    10.75,
    "So this module treats the run like any other privileged operation: a clean host, consent once, a reader account, the right cloud, and a hash taken before anyone opens a file."
   ]
@@ -108,41 +108,41 @@
  "5": [
   [
    0.1,
-   4.188,
-   "Unit 2 is consent and roles, and the two sources don't agree."
+   4.2,
+   "Unit 2 is consent and roles, from two sources that now agree."
   ],
   [
-   4.237,
-   9.438,
-   "Learn's get-started page says the first connection needs a Global Administrator, lists four roles for later runs, and on the same page says a Global Reader is enough."
+   4.25,
+   9.412,
+   "Microsoft Learn's get-started and permissions pages say an authorized administrator arranges consent, and that runs use reader roles, preferably Global Reader."
   ],
   [
-   13.675,
+   13.662,
    11.0,
    "The tool's guide for three point one point oh says a Cloud Application Administrator or Application Administrator can grant the delegated consent, and that consent assigns no runtime role."
   ],
   [
-   24.675,
+   24.663,
    7.475,
    "It says the module validates Global Reader for the Graph context, and that the SharePoint tenant commands need SharePoint Administrator."
   ],
   [
-   32.15,
-   7.35,
-   "Learn lists twenty-one Graph permissions; Get Z T Graph Scope in three point one point oh prints thirty-four, all read."
+   32.138,
+   8.075,
+   "Learn lists thirty-four Graph permissions, and Get Z T Graph Scope in three point one point oh prints the same thirty-four, all read."
   ],
   [
-   39.5,
+   40.212,
    4.588,
    "The program follows the tool's guide, because it describes the version being run."
   ],
   [
-   44.087,
+   44.8,
    3.538,
    "The consent administrator consents and doesn't run the assessment."
   ],
   [
-   47.625,
+   48.337,
    5.237,
    "The run account is a dedicated reader whose roles are activated through pim before each run."
   ]
@@ -197,41 +197,41 @@
   ],
   [
    2.125,
-   4.938,
-   "On a large tenant it can take more than twenty-four hours, and Microsoft says not to stop it."
+   10.762,
+   "Microsoft says the runtime varies with the tenant's size and throttling; the default timeout is twenty-four hours, and the progress dashboard and diagnostic files show whether it's still working."
   ],
   [
-   7.062,
+   12.887,
    5.763,
    "The disable-telemetry switch suppresses the tool's one telemetry event, which carries the tenant I D."
   ],
   [
-   12.825,
+   18.65,
    3.962,
    "Whether to use it is the see-so's decision, written in the decision record."
   ],
   [
-   16.788,
+   22.613,
    3.125,
    "The no-browser switch keeps the report from opening on screen."
   ],
   [
-   19.913,
+   25.738,
    7.425,
    "As soon as the run ends, before anyone opens or copies a file, hash the export, S H A two fifty-six."
   ],
   [
-   27.337,
+   33.163,
    3.312,
    "That hash is what later shows the output wasn't changed."
   ],
   [
-   30.65,
+   36.475,
    5.188,
    "And if the run fails, capture a support package in the same session, before you close it."
   ],
   [
-   35.837,
+   41.663,
    5.487,
    "The guide's Step 5 has the command, and says to write the package to a separate protected folder."
   ]
@@ -523,36 +523,36 @@
   ],
   [
    2.1,
-   7.375,
-   "First: Learn lists twenty-one Graph permissions, and Get Z T Graph Scope in three point one point oh prints thirty-four."
+   9.275,
+   "First: Learn and Get Z T Graph Scope in three point one point oh both list thirty-four Graph permissions, but a new release can add one before Learn changes."
   ],
   [
-   9.475,
+   11.375,
    2.65,
    "Which list does the consent review compare against?"
   ],
   [
-   12.125,
+   14.025,
    5.513,
    "The answer is b: Get Z T Graph Scope's, because it's what the version you're running requests."
   ],
   [
-   17.637,
+   19.538,
    4.025,
    "Second: a G C C tenant connects with which environment value?"
   ],
   [
-   21.663,
+   23.562,
    6.275,
    "The answer is a, Global, because G C C uses the worldwide Graph and Azure endpoints."
   ],
   [
-   27.938,
+   29.837,
    2.5,
    "There's no separate G C C value."
   ],
   [
-   30.438,
+   32.337,
    4.225,
    "The module page has three more questions, each linked to the unit that answers it."
   ]

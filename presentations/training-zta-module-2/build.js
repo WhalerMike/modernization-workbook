@@ -42,7 +42,7 @@ const W3 = 3.9, G3 = 0.225;
     "SharePoint Administrator, a write-capable role, is one of them",
   ], 13);
   const r = panel(s, "Map", 0.6 + W2 + G2, 1.45, W2, null, HEX.navy, HEX.navyTint, "THE OUTPUT IS A MAP OF THE TENANT", null, [
-    "Microsoft: share the report and export only with authorized personnel",
+    "Microsoft: limit access to the output; remove it when no longer needed",
     "Store the report securely",
     "Delete the local folder once the assessment is complete",
   ], 13);
@@ -50,7 +50,7 @@ const W3 = 3.9, G3 = 0.225;
     "a clean host, consent once, run as a reader, connect in the tenant's own cloud, and hash the output before anyone opens it.");
   sources(s, "Sources: Module 2, \"Introduction\"; Guide, Steps 2 and 3; Microsoft Learn, Get started with the Zero Trust Assessment.");
   notes(s,
-`Why does this matter? The assessment only reads, but running it takes real privilege. An administrator consents to the tool's Microsoft Graph read permissions, and the run account needs a set of roles: Global Reader, Security Reader, Reader on the Azure subscriptions in scope, and more. One of them, SharePoint Administrator, can write. And the output is sensitive. It's a map of where the tenant is weak. Microsoft's get-started page on Learn says to share the report and export folder only with authorized personnel, to store the report securely, and to delete the local folder once the assessment is complete. So this module treats the run like any other privileged operation: a clean host, consent once, a reader account, the right cloud, and a hash taken before anyone opens a file.`,
+`Why does this matter? The assessment only reads, but running it takes real privilege. An administrator consents to the tool's Microsoft Graph read permissions, and the run account needs a set of roles: Global Reader, Security Reader, Reader on the Azure subscriptions in scope, and more. One of them, SharePoint Administrator, can write. And the output is sensitive. It's a map of where the tenant is weak. Microsoft's get-started page on Learn says reports and exports can hold tenant configuration and personal information, to limit access to the output folder, and to remove it when it's no longer needed. So this module treats the run like any other privileged operation: a clean host, consent once, a reader account, the right cloud, and a hash taken before anyone opens a file.`,
   `${M} — "Introduction"; guide, Step 2, Step 3; Microsoft Learn — "Get started with the Zero Trust Assessment."`);
 }
 
@@ -79,7 +79,7 @@ endModule(SI);
   const s = content(SC, "Unit 1: a clean host and a protected report folder");
   tag(s, "How");
   const l = panel(s, "Host", 0.6, 1.45, W2, null, HEX.navy, HEX.navyTint, "THE HOST", null, [
-    "Learn asks for PowerShell 7; the tool's 3.1.0 guide asks for 7.6, for its pinned Exchange module",
+    "Learn and the tool's 3.1.0 guide ask for PowerShell 7.6, for the pinned Exchange module",
     "A dedicated, clean Windows virtual machine",
     "On other platforms, SharePoint Online and Azure Information Protection checks are skipped",
   ], 13);
@@ -101,15 +101,15 @@ endModule(SI);
   const s = content(SC, "Unit 2: consent and roles, two sources side by side");
   tag(s, "Who");
   const tb = table(s, "Roles", 1.45, [2.6, 4.4, 5.15], ["Source", "First run (consent)", "Later runs"], [
-    ["Learn, Get started", "Global Administrator, to connect and consent", "Four roles; the same page says a Global Reader is enough"],
+    ["Learn, Get started and Permissions", "An authorized consent administrator; consent assigns no runtime role", "Global Reader preferred; Security Reader; SharePoint Administrator"],
     ["The tool's 3.1.0 guide", "Cloud Application Administrator or Application Administrator; consent assigns no runtime role", "Global Reader (validated); Security Reader; SharePoint Administrator for SharePoint tenant commands"],
-    ["Graph permissions", "Learn lists 21", "Get-ZtGraphScope in 3.1.0 prints 34, all read"],
+    ["Graph permissions", "Learn lists 34", "Get-ZtGraphScope in 3.1.0 prints 34, all read"],
   ], { fontSize: 12, limit: 4.6 });
   callout(s, "Follow", tb + 0.3, 1.0, "FaScaleBalanced", HEX.navy, "The program follows the tool's guide, ",
     "because it describes the version being run. The consent administrator consents and doesn't run; the run account is a reader, eligible through PIM.");
   sources(s, "Sources: Module 2, Unit 2; Guide, Step 3; Microsoft Learn, Get started with the Zero Trust Assessment; Run the Zero Trust Assessment (the tool's guide, 3.1.0).");
   notes(s,
-`Unit 2 is consent and roles, and the two sources don't agree. Learn's get-started page says the first connection needs a Global Administrator, lists four roles for later runs, and on the same page says a Global Reader is enough. The tool's guide for three point one point oh says a Cloud Application Administrator or Application Administrator can grant the delegated consent, and that consent assigns no runtime role. It says the module validates Global Reader for the Graph context, and that the SharePoint tenant commands need SharePoint Administrator. Learn lists twenty-one Graph permissions; Get Z T Graph Scope in three point one point oh prints thirty-four, all read. The program follows the tool's guide, because it describes the version being run. The consent administrator consents and doesn't run the assessment. The run account is a dedicated reader whose roles are activated through pim before each run.`,
+`Unit 2 is consent and roles, from two sources that now agree. Microsoft Learn's get-started and permissions pages say an authorized administrator arranges consent, and that runs use reader roles, preferably Global Reader. The tool's guide for three point one point oh says a Cloud Application Administrator or Application Administrator can grant the delegated consent, and that consent assigns no runtime role. It says the module validates Global Reader for the Graph context, and that the SharePoint tenant commands need SharePoint Administrator. Learn lists thirty-four Graph permissions, and Get Z T Graph Scope in three point one point oh prints the same thirty-four, all read. The program follows the tool's guide, because it describes the version being run. The consent administrator consents and doesn't run the assessment. The run account is a dedicated reader whose roles are activated through pim before each run.`,
   `${M} — Unit 2 "Consent and roles"; guide, Step 3 (the sources side by side; the program's role set); Microsoft Learn — "Get started with the Zero Trust Assessment"; the tool's guide and Get-ZtGraphScope, 3.1.0.`);
 }
 
@@ -187,7 +187,7 @@ endModule(SI);
   const s = content(SC, "Unit 4: the run, then hash the export first");
   tag(s, "How");
   const p1 = panel(s, "Long", 0.6, 1.45, W3, null, HEX.amber, HEX.amberTint, "IT CAN BE LONG", null, [
-    "More than 24 hours on a large tenant",
+    "Runtime varies; default timeout 24 hours",
     "Microsoft says not to stop it",
   ], 13);
   const p2 = panel(s, "Tele", 0.6 + W3 + G3, 1.45, W3, null, HEX.navy, HEX.navyTint, "TELEMETRY", null, [
@@ -204,7 +204,7 @@ endModule(SI);
   ], { label: "LAB 2, STEP 5 (THE GUIDE'S STEP 5)", pt: 11 });
   sources(s, "Sources: Module 2, Unit 4; Guide, Step 5; Microsoft Learn, Get started with the Zero Trust Assessment; Run the Zero Trust Assessment (the tool's guide, 3.1.0).");
   notes(s,
-`Unit 4 is the run itself. On a large tenant it can take more than twenty-four hours, and Microsoft says not to stop it. The disable-telemetry switch suppresses the tool's one telemetry event, which carries the tenant I D. Whether to use it is the see-so's decision, written in the decision record. The no-browser switch keeps the report from opening on screen. As soon as the run ends, before anyone opens or copies a file, hash the export, S H A two fifty-six. That hash is what later shows the output wasn't changed. And if the run fails, capture a support package in the same session, before you close it. The guide's Step 5 has the command, and says to write the package to a separate protected folder.`,
+`Unit 4 is the run itself. Microsoft says the runtime varies with the tenant's size and throttling; the default timeout is twenty-four hours, and the progress dashboard and diagnostic files show whether it's still working. The disable-telemetry switch suppresses the tool's one telemetry event, which carries the tenant I D. Whether to use it is the see-so's decision, written in the decision record. The no-browser switch keeps the report from opening on screen. As soon as the run ends, before anyone opens or copies a file, hash the export, S H A two fifty-six. That hash is what later shows the output wasn't changed. And if the run fails, capture a support package in the same session, before you close it. The guide's Step 5 has the command, and says to write the package to a separate protected folder.`,
   `${M} — Unit 4 "The run"; guide, Step 5; Microsoft Learn — "Get started with the Zero Trust Assessment"; the tool's guide, 3.1.0 (run, telemetry, support package).`);
 }
 endModule(SC);
@@ -284,12 +284,12 @@ endModule(SL);
 // ================================================================== 13 Check
 {
   const s = check(SS, "Check yourself: two questions on Module 2", [
-    { q: "Learn lists 21 Graph permissions; Get-ZtGraphScope in 3.1.0 prints 34. Which list does the consent review compare against?", options: ["a. Learn's, because Learn is the primary source", "b. Get-ZtGraphScope's, because it's what the version you're running requests", "c. Neither; consent is all or nothing"] },
+    { q: "Learn and Get-ZtGraphScope in 3.1.0 both list 34 Graph permissions, but a new release can add one first. Which list does the consent review compare against?", options: ["a. Learn's, because Learn is the primary source", "b. Get-ZtGraphScope's, because it's what the version you're running requests", "c. Neither; consent is all or nothing"] },
     { q: "A GCC tenant connects with which -Environment value?", options: ["a. Global, because GCC uses the worldwide Graph and Azure endpoints", "b. Commercial", "c. GCC"] },
   ], "1 b: compare with the version you run. 2 a: GCC uses Global, the same as commercial.");
   sources(s, "Sources: Module 2, \"Knowledge check,\" questions 1 and 3; Units 2 and 3; Guide, Step 3, \"GCC availability.\"");
   notes(s,
-`Check yourself with two questions. First: Learn lists twenty-one Graph permissions, and Get Z T Graph Scope in three point one point oh prints thirty-four. Which list does the consent review compare against? The answer is b: Get Z T Graph Scope's, because it's what the version you're running requests. Second: a G C C tenant connects with which environment value? The answer is a, Global, because G C C uses the worldwide Graph and Azure endpoints. There's no separate G C C value. The module page has three more questions, each linked to the unit that answers it.`,
+`Check yourself with two questions. First: Learn and Get Z T Graph Scope in three point one point oh both list thirty-four Graph permissions, but a new release can add one before Learn changes. Which list does the consent review compare against? The answer is b: Get Z T Graph Scope's, because it's what the version you're running requests. Second: a G C C tenant connects with which environment value? The answer is a, Global, because G C C uses the worldwide Graph and Azure endpoints. There's no separate G C C value. The module page has three more questions, each linked to the unit that answers it.`,
   `${M} — "Knowledge check," questions 1 and 3, and "Check your answers."`);
 }
 

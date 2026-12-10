@@ -38,6 +38,7 @@ Writer W4. Sources: `docs/whitepapers/scubagear-integration-whitepaper.md` (v1.3
 | 30 | GCC uses worldwide Graph and Azure portal endpoints; `-Environment` default Global | Running ZTA | verified | Learn Graph national clouds; `Connect-ZtAssessment.ps1` |
 | 31 | Telemetry carries tenant ID; `-DisableTelemetry` | Running ZTA | verified (new) | ZTA guide |
 | 32 | May take >24 hours; don't stop it | Running ZTA | verified | Learn get-started |
+| 32a | Rechecked Dec 8, 2026: Learn now shows `Install-PSResource` (row 27) and says runtime varies; the >24 h / don't-stop text is gone; `-Timeout` defaults to 24 hours. Text corrected, earlier wording kept | Code; Running ZTA | verified | Learn get-started and run-assessment (updated Nov 15, 2026) |
 | 33 | Outputs: report HTML, classic HTML, `zt-export\ZeroTrustAssessmentReport.json`, `ZeroTrustWorkshop.json`, export folder is assessment data | Outputs table | verified (corrected: source said JSON not needed and implied a single HTML) | ZTA README and guide |
 | 34 | Source: "HTML embeds the full dataset" | ZTA ingestion | restated-as-design | Stated as the program toolkit's behavior; not documented by Microsoft |
 | 35 | Statuses Passed, Failed, Investigate, Skipped, Planned, Error | Running ZTA | verified | ZTA source `Get-ZtTestResultStatus.ps1` |

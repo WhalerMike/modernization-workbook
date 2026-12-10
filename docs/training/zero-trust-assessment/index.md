@@ -117,7 +117,7 @@ Work through them in order.
 
 : The modules of the Zero Trust Assessment learning path {.striped .hover}
 
-**Total time:** about 3 hours with each module's Lab 1. Lab 2, in your own test tenant, isn't counted: a full run on a large tenant can take more than 24 hours.
+**Total time:** about 3 hours with each module's Lab 1. Lab 2, in your own test tenant, isn't counted: a full run on a large tenant can take many hours (the tool's default timeout is 24 hours).
 
 **Labs.** Lab 1 runs the kit against two fictional Contoso exports, two weeks apart, built from the 3.1.0 export's shape; nothing signs in and nothing leaves your laptop. The output shown in each Lab 1 is what the commands printed on November 11, 2026. Lab 2 runs the real tool in a test tenant; the authors haven't run it, and each Lab 2 says how to back out what it did. [The Labs page](../labs.md#zta) lists every lab in the path.
 

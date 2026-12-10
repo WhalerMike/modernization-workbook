@@ -438,623 +438,623 @@ Graph read permissions; later runs don't
 ask again unless a new version adds one.
 
 92
-00:05:40.838 --> 00:05:42.563
-The sources differ on who.
+00:05:40.838 --> 00:05:45.490
+Microsoft Learn and the tool's guide for
+three point one point oh now agree on who:
 
 93
-00:05:42.563 --> 00:05:44.825
-Learn says a Global Administrator.
+00:05:45.490 --> 00:05:49.437
+a Cloud Application Administrator
+or Application Administrator,
 
 94
-00:05:44.825 --> 00:05:49.719
-The tool's guide for three point one point
-oh says a Cloud Application Administrator
+00:05:49.437 --> 00:05:51.551
+and consent assigns no runtime role.
 
 95
-00:05:49.719 --> 00:05:53.913
-or Application Administrator, and
-that consent assigns no runtime role.
+00:05:51.551 --> 00:05:54.250
+Both list thirty-four
+permissions, all read.
 
 96
-00:05:53.913 --> 00:05:58.525
-Learn lists twenty-one permissions; the
-source requests thirty-four, all read.
-
-97
-00:05:58.525 --> 00:06:00.987
+00:05:54.250 --> 00:05:56.712
 The program follows the tool's guide.
 
-98
-00:06:00.987 --> 00:06:04.526
+97
+00:05:56.712 --> 00:06:00.250
 The consent administrator consents
 and doesn't run the assessment.
 
-99
-00:06:04.526 --> 00:06:08.856
+98
+00:06:00.250 --> 00:06:04.581
 The run account is a dedicated reader
 whose roles are activated through pim
 
-100
-00:06:08.856 --> 00:06:13.463
+99
+00:06:04.581 --> 00:06:09.188
 before each run; SharePoint Administrator
 is the one write-capable role it needs.
 
-101
-00:06:13.463 --> 00:06:17.426
+100
+00:06:09.188 --> 00:06:13.152
 Consent lands on the shared Graph
 PowerShell application by default,
 
-102
-00:06:17.426 --> 00:06:19.887
+101
+00:06:13.152 --> 00:06:15.613
 so the workbook recommends
 a dedicated one.
 
-103
-00:06:19.887 --> 00:06:24.600
+102
+00:06:15.613 --> 00:06:20.330
 The guide's RACI names who is responsible
 and accountable for each activity.
 
-104
-00:06:28.400 --> 00:06:30.362
+103
+00:06:24.130 --> 00:06:26.092
 Now how, starting with the host.
 
-105
-00:06:30.362 --> 00:06:34.425
+104
+00:06:26.092 --> 00:06:30.155
 The report and export hold tenant
 information an attacker could use.
 
+105
+00:06:30.155 --> 00:06:33.062
+Microsoft Learn says to
+limit access to the output
+
 106
-00:06:34.425 --> 00:06:39.123
-Learn says to share them only with authorized
-personnel, store the report securely,
+00:06:33.062 --> 00:06:35.830
+folder and to remove it
+when it's no longer needed.
 
 107
-00:06:39.123 --> 00:06:42.800
-and delete the generated folder
-when the assessment is complete.
-
-108
-00:06:42.800 --> 00:06:46.837
+00:06:35.830 --> 00:06:39.867
 The tool's guide adds that exports and
 logs can hold personal information,
 
-109
-00:06:46.837 --> 00:06:51.337
+108
+00:06:39.867 --> 00:06:44.367
 and that deleting the report folder doesn't
 remove the PowerShell logging folder.
 
-110
-00:06:51.337 --> 00:06:56.038
+109
+00:06:44.367 --> 00:06:49.067
 So open a clean PowerShell session on
 a dedicated host inside the boundary.
 
+110
+00:06:49.067 --> 00:06:52.899
+Learn and the tool's guide both
+ask for PowerShell seven point six,
+
 111
-00:06:56.038 --> 00:07:00.235
-Learn says PowerShell seven; the
-tool's guide asks for seven point six,
+00:06:52.899 --> 00:06:54.743
+for the pinned Exchange module.
 
 112
-00:07:00.235 --> 00:07:02.150
-for its pinned Exchange module.
-
-113
-00:07:02.150 --> 00:07:05.175
+00:06:54.743 --> 00:06:57.767
 Install and pin the version
 the decision record names.
 
-114
-00:07:05.175 --> 00:07:07.902
+113
+00:06:57.767 --> 00:07:00.494
 Create a new, empty report
 folder for each run,
 
-115
-00:07:07.902 --> 00:07:11.513
+114
+00:07:00.494 --> 00:07:04.105
 restricted to the run account
 and the evidence custodians.
 
-116
-00:07:11.513 --> 00:07:16.107
+115
+00:07:04.105 --> 00:07:08.700
 In step ten, the unaltered export
 moves into the evidence repository,
 
-117
-00:07:16.107 --> 00:07:19.720
+116
+00:07:08.700 --> 00:07:12.310
 the copy is hashed, and the
 local folder is deleted.
 
-118
-00:07:23.520 --> 00:07:25.082
+117
+00:07:16.110 --> 00:07:17.672
 Step four connects.
 
-119
-00:07:25.082 --> 00:07:29.526
+118
+00:07:17.672 --> 00:07:22.116
 The tool signs in separately to
 Microsoft Graph, Azure, Exchange Online,
 
-120
-00:07:29.526 --> 00:07:34.551
+119
+00:07:22.116 --> 00:07:27.141
 Security and Compliance, SharePoint
 Online and Azure Information Protection,
 
-121
-00:07:34.551 --> 00:07:37.521
+120
+00:07:27.141 --> 00:07:30.111
 and a Graph connection
 doesn't grant the others.
 
-122
-00:07:37.521 --> 00:07:42.828
+121
+00:07:30.111 --> 00:07:35.418
 Learn's get-started page shows only the
 commercial command, which G C C also uses,
 
-123
-00:07:42.828 --> 00:07:47.320
+122
+00:07:35.418 --> 00:07:39.910
 because G C C uses the worldwide
 endpoints: the Global environment.
 
-124
-00:07:47.320 --> 00:07:52.495
+123
+00:07:39.910 --> 00:07:45.085
 Then confirm the tenant and cloud with
 Get M G Context and Get A Z Context.
 
-125
-00:07:52.495 --> 00:07:54.923
+124
+00:07:45.085 --> 00:07:47.513
 Pass the SharePoint
 admin U R L explicitly,
 
-126
-00:07:54.923 --> 00:07:58.045
+125
+00:07:47.513 --> 00:07:50.635
 or the tool infers one from
 the tenant's initial domain.
 
-127
-00:07:58.045 --> 00:08:01.055
+126
+00:07:50.635 --> 00:07:53.645
 If a service won't connect,
 connect the rest, run,
 
-128
-00:08:01.055 --> 00:08:05.410
+127
+00:07:53.645 --> 00:07:58.000
 and record its tests as skipped,
 disconnected, with the reason.
 
-129
-00:08:09.210 --> 00:08:10.672
+128
+00:08:01.800 --> 00:08:03.262
 Step five runs it.
 
+129
+00:08:03.262 --> 00:08:07.949
+The assessment doesn't remediate anything
+and writes its reports to a local folder.
+
 130
-00:08:10.672 --> 00:08:13.797
-The assessment is read-only
-and stores its data locally.
+00:08:07.949 --> 00:08:12.262
+Microsoft Learn says the runtime varies
+with the tenant's size and throttling;
 
 131
-00:08:13.797 --> 00:08:17.183
-On a large tenant it can take
-more than twenty-four hours,
+00:08:12.262 --> 00:08:14.517
+the default timeout is twenty-four hours,
 
 132
-00:08:17.183 --> 00:08:20.936
-and Learn says not to stop it, even
-if it logs warnings or errors.
+00:08:14.517 --> 00:08:18.962
+and the progress dashboard and diagnostic
+files show whether it's still working.
 
 133
-00:08:20.936 --> 00:08:24.908
+00:08:18.962 --> 00:08:22.935
 The disable-telemetry switch
 suppresses the one telemetry event,
 
 134
-00:08:24.908 --> 00:08:28.448
+00:08:22.935 --> 00:08:26.475
 which carries the tenant I D;
 using it is the see-so's decision.
 
 135
-00:08:28.448 --> 00:08:31.534
+00:08:26.475 --> 00:08:29.562
 The no-browser switch keeps
 the report off a shared screen.
 
 136
-00:08:31.534 --> 00:08:36.750
+00:08:29.562 --> 00:08:34.778
 As soon as the run finishes, before
 anyone opens or copies anything,
 
 137
-00:08:36.750 --> 00:08:41.585
+00:08:34.778 --> 00:08:39.613
 hash the export, S H A two fifty-six,
 and hash every file into a C S V.
 
 138
-00:08:41.585 --> 00:08:44.297
+00:08:39.613 --> 00:08:42.325
 Those hashes show the
 output wasn't modified.
 
 139
-00:08:44.297 --> 00:08:48.024
+00:08:42.325 --> 00:08:46.051
 If the run fails, capture a support
 package in the same session,
 
 140
-00:08:48.024 --> 00:08:49.923
+00:08:46.051 --> 00:08:47.950
 to a separate protected folder.
 
 141
-00:08:49.923 --> 00:08:53.825
+00:08:47.950 --> 00:08:51.853
 Everything under the zt-export
 folder, including the jay-son
 
 142
-00:08:53.825 --> 00:08:57.890
+00:08:51.853 --> 00:08:55.900
 report data the kit reads, is
 assessment data, not just logs.
 
 143
-00:09:01.690 --> 00:09:04.353
+00:08:59.700 --> 00:09:02.363
 Steps six and seven read the results.
 
 144
-00:09:04.353 --> 00:09:06.352
+00:09:02.363 --> 00:09:04.362
 Each pillar owner reads their tab.
 
 145
-00:09:06.352 --> 00:09:09.911
+00:09:04.362 --> 00:09:07.921
 Every test ends in one
 of six statuses: passed,
 
 146
-00:09:09.911 --> 00:09:13.566
+00:09:07.921 --> 00:09:11.576
 failed, investigate,
 skipped, planned, or error.
 
 147
-00:09:13.566 --> 00:09:16.048
+00:09:11.576 --> 00:09:14.058
 Investigate means a person needs to look,
 
 148
-00:09:16.048 --> 00:09:20.065
+00:09:14.058 --> 00:09:18.075
 and skipped carries a reason, such
 as not licensed or not connected.
 
 149
-00:09:20.065 --> 00:09:23.493
+00:09:18.075 --> 00:09:21.503
 The kit records every result
 twice: the tool's value,
 
 150
-00:09:23.493 --> 00:09:26.677
+00:09:21.503 --> 00:09:24.687
 unchanged, and one of
 seven normalized results.
 
 151
-00:09:26.677 --> 00:09:28.290
+00:09:24.687 --> 00:09:26.300
 That's the rule in the title.
 
 152
-00:09:28.290 --> 00:09:31.965
+00:09:26.300 --> 00:09:29.975
 A skipped test is not a failed
 control, and it's not a pass.
 
 153
-00:09:31.965 --> 00:09:37.277
+00:09:29.975 --> 00:09:35.287
 It goes in its own column, with its reason:
 a licensing decision, or a run to fix.
 
 154
-00:09:37.277 --> 00:09:42.241
+00:09:35.287 --> 00:09:40.251
 Investigate counts as a finding until a
 recorded review confirms or dismisses it.
 
 155
-00:09:42.241 --> 00:09:43.790
+00:09:40.251 --> 00:09:41.800
 Two federal cases.
 
 156
-00:09:43.790 --> 00:09:46.495
+00:09:41.800 --> 00:09:44.505
 Not dot gov domain
 usually means the agency's
 
 157
-00:09:46.495 --> 00:09:49.053
+00:09:44.505 --> 00:09:47.063
 dot gov domain isn't
 verified in the tenant.
 
 158
-00:09:49.053 --> 00:09:53.132
+00:09:47.063 --> 00:09:51.142
 And each pillar owner notes every
 failed result whose feature may not be
 
 159
-00:09:53.132 --> 00:09:57.260
+00:09:51.142 --> 00:09:55.270
 available in the tenant's cloud, so
 it's reviewed, not counted blindly.
 
 160
-00:10:01.060 --> 00:10:03.547
+00:09:59.070 --> 00:10:01.557
 Step eight opens the closure register.
 
 161
-00:10:03.547 --> 00:10:07.468
+00:10:01.557 --> 00:10:05.478
 Every finding gets one entry
 with the closure chain's fields,
 
 162
-00:10:07.468 --> 00:10:11.993
+00:10:05.478 --> 00:10:10.003
 from the Zero Trust and Assessment
 book: the finding and tool version,
 
 163
-00:10:11.993 --> 00:10:15.724
+00:10:10.003 --> 00:10:13.734
 the attack path, the owner,
 dependencies, the change, pilot,
 
 164
-00:10:15.724 --> 00:10:20.885
+00:10:13.734 --> 00:10:18.895
 enforcement and test, the evidence,
 residual risk, reassessment and weighting.
 
 165
-00:10:20.885 --> 00:10:24.032
+00:10:18.895 --> 00:10:22.042
 Each finding family routes to
 the page that remediates it,
 
 166
-00:10:24.032 --> 00:10:26.785
+00:10:22.042 --> 00:10:24.795
 with the evidence that shows
 it's ready for closure.
 
 167
-00:10:26.785 --> 00:10:29.628
+00:10:24.795 --> 00:10:27.638
 Emergency access goes to
 Access and Privilege,
 
 168
-00:10:29.628 --> 00:10:31.960
+00:10:27.638 --> 00:10:29.970
 with a test sign-in that fired its alert.
 
 169
-00:10:31.960 --> 00:10:35.042
+00:10:29.970 --> 00:10:33.052
 Conditional Access gaps
 go to its policy library,
 
 170
-00:10:35.042 --> 00:10:37.447
+00:10:33.052 --> 00:10:35.457
 with a test sign-in blocked as designed.
 
 171
-00:10:37.447 --> 00:10:40.210
+00:10:35.457 --> 00:10:38.220
 Skipped tests go to step
 seven's dispositions.
 
 172
-00:10:40.210 --> 00:10:44.035
+00:10:38.220 --> 00:10:42.045
 A finding with no family goes
 to the Zero Trust program lead.
 
 173
-00:10:44.035 --> 00:10:47.935
+00:10:42.045 --> 00:10:45.945
 The kit sets a default priority,
 and the owner writes the rationale.
 
 174
-00:10:47.935 --> 00:10:50.915
+00:10:45.945 --> 00:10:48.925
 An exception with an expiry
 is the see-so's decision;
 
 175
-00:10:50.915 --> 00:10:53.398
+00:10:48.925 --> 00:10:51.408
 one without is the authorizing official's.
 
 176
-00:10:53.398 --> 00:10:56.461
+00:10:51.408 --> 00:10:54.471
 The kit never marks a
 finding ready for closure.
 
 177
-00:11:00.260 --> 00:11:02.135
+00:10:58.270 --> 00:11:00.145
 Step nine reconciles.
 
 178
-00:11:02.135 --> 00:11:05.476
+00:11:00.145 --> 00:11:03.486
 Tools with different identifiers
 can't be matched directly,
 
 179
-00:11:05.476 --> 00:11:09.546
+00:11:03.486 --> 00:11:07.556
 so the program matches each to a common
 spine: the setting, and the control
 
 180
-00:11:09.546 --> 00:11:13.548
+00:11:07.556 --> 00:11:11.558
 it supports in the NIST special
 publication eight hundred fifty-three.
 
 181
-00:11:13.548 --> 00:11:17.760
+00:11:11.558 --> 00:11:15.770
 Two tools failing the same setting
 under the same control are one finding,
 
 182
-00:11:17.760 --> 00:11:20.109
+00:11:15.770 --> 00:11:18.119
 with two pieces of evidence and one owner.
 
 183
-00:11:20.109 --> 00:11:24.698
+00:11:18.119 --> 00:11:22.708
 CISA maps every SCuBA policy to those
 controls in the fed-ramp High baseline.
 
 184
-00:11:24.698 --> 00:11:29.409
+00:11:22.708 --> 00:11:27.419
 On AWS, Security Hub's standard for that
 publication supports a subset of it,
 
 185
-00:11:29.409 --> 00:11:31.157
+00:11:27.419 --> 00:11:29.167
 with automated checks only,
 
 186
-00:11:31.157 --> 00:11:35.260
+00:11:29.167 --> 00:11:33.270
 and each finding lists its related
 requirements: that's the spine.
 
 187
-00:11:35.260 --> 00:11:39.709
+00:11:33.270 --> 00:11:37.719
 Its statuses map to the taxonomy, and
 A W S warns that a control with no
 
 188
-00:11:39.709 --> 00:11:44.873
+00:11:37.719 --> 00:11:42.883
 resources passes at the account level, so
 a pass can mean nothing was evaluated.
 
 189
-00:11:44.873 --> 00:11:49.104
+00:11:42.883 --> 00:11:47.114
 On the other clouds, Oracle Cloud
 Infrastructure's Cloud Guard and Google
 
 190
-00:11:49.104 --> 00:11:54.270
+00:11:47.114 --> 00:11:52.280
 Cloud's Security Command Center are compared
 in Security Operations and Telemetry.
 
 191
-00:11:58.070 --> 00:11:59.995
+00:11:56.080 --> 00:11:58.005
 Step ten makes it repeatable.
 
 192
-00:11:59.995 --> 00:12:03.165
+00:11:58.005 --> 00:12:01.175
 The kit compares each
 run with the last: new,
 
 193
-00:12:03.165 --> 00:12:07.120
+00:12:01.175 --> 00:12:05.130
 regressed, fixed, still open,
 and no longer evaluated.
 
 194
-00:12:07.120 --> 00:12:09.133
+00:12:05.130 --> 00:12:07.143
 That last class matters most.
 
 195
-00:12:09.133 --> 00:12:13.907
+00:12:07.143 --> 00:12:11.917
 A finding the tool skipped this time
 isn't fixed: fix the run and run it again.
 
 196
-00:12:13.907 --> 00:12:16.364
+00:12:11.917 --> 00:12:14.374
 Runs from different tool
 versions are refused
 
 197
-00:12:16.364 --> 00:12:18.695
+00:12:14.374 --> 00:12:16.705
 until someone records
 a review of the change.
 
 198
-00:12:18.695 --> 00:12:23.310
+00:12:16.705 --> 00:12:21.320
 Then seal the evidence: each output
 folder becomes a chained record with its
 
 199
-00:12:23.310 --> 00:12:26.753
+00:12:21.320 --> 00:12:24.763
 controls, every file's hash,
 and the previous record's hash,
 
 200
-00:12:26.753 --> 00:12:29.170
+00:12:24.763 --> 00:12:27.180
 which the I S S O can
 check without the kit.
 
 201
-00:12:29.170 --> 00:12:34.471
+00:12:27.180 --> 00:12:32.481
 The cadence is design guidance from the
 day-two runbook in Compliance Automation and
 
 202
-00:12:34.471 --> 00:12:37.830
+00:12:32.481 --> 00:12:35.840
 Day-2 Operations: monthly,
 after each remediation wave,
 
 203
-00:12:37.830 --> 00:12:40.070
+00:12:35.840 --> 00:12:38.080
 before a tool upgrade, and quarterly.
 
 204
-00:12:40.070 --> 00:12:44.687
+00:12:38.080 --> 00:12:42.697
 Learn's weekly digest playbook comes with
 two cautions: report counts, not its
 
 205
-00:12:44.687 --> 00:12:49.820
+00:12:42.697 --> 00:12:47.830
 pass rate, and whether it runs against three
 point one point oh isn't yet specified.
 
 206
-00:12:53.620 --> 00:12:55.645
+00:12:51.630 --> 00:12:53.655
 To close, the dangers.
 
 207
-00:12:55.645 --> 00:12:58.495
+00:12:53.655 --> 00:12:56.505
 Counting a skipped test
 as a failure or a pass.
 
 208
-00:12:58.495 --> 00:13:01.445
+00:12:56.505 --> 00:12:59.455
 Calling a finding fixed because
 the next run skipped it.
 
 209
-00:13:01.445 --> 00:13:03.983
+00:12:59.455 --> 00:13:01.993
 Treating the pass rate
 as a maturity score.
 
 210
-00:13:03.983 --> 00:13:07.133
+00:13:01.993 --> 00:13:05.143
 Running the Zero Trust
 Assessment instead of ScubaGear.
 
 211
-00:13:07.133 --> 00:13:11.920
+00:13:05.143 --> 00:13:09.930
 Global Administrator for every run, or
 consent on the shared Graph application.
 
 212
-00:13:11.920 --> 00:13:14.808
+00:13:09.930 --> 00:13:12.818
 And a report folder left
 on the host or shared.
 
 213
-00:13:14.808 --> 00:13:16.633
+00:13:12.818 --> 00:13:14.643
 Each has its guard in the steps.
 
 214
-00:13:16.633 --> 00:13:20.312
+00:13:14.643 --> 00:13:18.322
 The guide is plain about what it
 couldn't verify: G C C on Learn,
 
 215
-00:13:20.312 --> 00:13:24.816
+00:13:18.322 --> 00:13:22.826
 Azure Information Protection's
 environment name, which run roles apply,
 
 216
-00:13:24.816 --> 00:13:28.270
+00:13:22.826 --> 00:13:26.280
 and the export's schema, which
 Microsoft doesn't publish.
 
 217
-00:13:28.270 --> 00:13:30.133
+00:13:26.280 --> 00:13:28.143
 Nothing was run against a tenant.
 
 218
-00:13:30.133 --> 00:13:34.685
+00:13:28.143 --> 00:13:32.695
 To practice, start the learning path,
 The Zero Trust Assessment as Evidence:
 
 219
-00:13:34.685 --> 00:13:37.182
+00:13:32.695 --> 00:13:35.192
 four modules, each with a knowledge check.
 
 220
-00:13:37.182 --> 00:13:41.621
+00:13:35.192 --> 00:13:39.631
 Module one's first lab runs on the kit's
 fictional fixtures, with no tenant.
 
 221
-00:13:41.621 --> 00:13:42.530
+00:13:39.631 --> 00:13:40.540
 Thank you.

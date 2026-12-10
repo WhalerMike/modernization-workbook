@@ -200,8 +200,8 @@ endModule(SWHAT);
   const s = content(SWHO, "Consent once, run as a reader: who does what");
   tag(s, "Who");
   const p1 = panel(s, "Consent", 0.6, 1.45, W2, null, HEX.teal, HEX.tealTint, "CONSENT ONCE, AS A CONSENT ADMINISTRATOR", null, [
-    "Tool's guide: Cloud Application Administrator or Application Administrator; Learn says Global Administrator",
-    "Graph read permissions: Learn lists 21, the 3.1.0 source requests 34",
+    "Learn and the tool's guide: Cloud Application Administrator or Application Administrator",
+    "Graph read permissions: 34, on Learn and in the 3.1.0 source",
     "A dedicated application (-ClientId), not the shared Graph PowerShell app (design guidance)",
   ], 12);
   const p2 = panel(s, "Run", 0.6 + W2 + G2, 1.45, W2, null, HEX.navy, HEX.navyTint, "RUN AS AN ELIGIBLE READER", null, [
@@ -220,7 +220,7 @@ endModule(SWHAT);
   fit("RACI", tb);
   sources(s, "Sources: Guide, Step 3, \"RACI\"; Microsoft Learn, Get started with the Zero Trust Assessment; Graph PowerShell authentication cmdlets; Run the Zero Trust Assessment.");
   notes(s,
-`Now, who. The first connection asks an administrator to consent to the tool's Microsoft Graph read permissions; later runs don't ask again unless a new version adds one. The sources differ on who. Learn says a Global Administrator. The tool's guide for three point one point oh says a Cloud Application Administrator or Application Administrator, and that consent assigns no runtime role. Learn lists twenty-one permissions; the source requests thirty-four, all read. The program follows the tool's guide. The consent administrator consents and doesn't run the assessment. The run account is a dedicated reader whose roles are activated through pim before each run; SharePoint Administrator is the one write-capable role it needs. Consent lands on the shared Graph PowerShell application by default, so the workbook recommends a dedicated one. The guide's RACI names who is responsible and accountable for each activity.`,
+`Now, who. The first connection asks an administrator to consent to the tool's Microsoft Graph read permissions; later runs don't ask again unless a new version adds one. Microsoft Learn and the tool's guide for three point one point oh now agree on who: a Cloud Application Administrator or Application Administrator, and consent assigns no runtime role. Both list thirty-four permissions, all read. The program follows the tool's guide. The consent administrator consents and doesn't run the assessment. The run account is a dedicated reader whose roles are activated through pim before each run; SharePoint Administrator is the one write-capable role it needs. Consent lands on the shared Graph PowerShell application by default, so the workbook recommends a dedicated one. The guide's RACI names who is responsible and accountable for each activity.`,
   `${G} — Step 3 (consent and roles by source; what consent leaves behind), "RACI"; Microsoft Learn — "Get started with the Zero Trust Assessment," "Authentication module cmdlets in Microsoft Graph PowerShell"; the tool's guide, 3.1.0.`);
 }
 endModule(SWHO);
@@ -244,17 +244,17 @@ endModule(SWHO);
     "Remove-Item -Recurse -Force <report-folder>",
   ], { label: "THE GUIDE'S COMMANDS (PLACEHOLDERS IN ANGLE BRACKETS)", pt: 10.5 });
   const p1 = panel(s, "Why", 0.6, c + 0.15, W2, null, HEX.red, HEX.redTint, "THE OUTPUT IS A MAP OF THE TENANT", null, [
-    "Learn: share only with authorized personnel, store securely, delete the folder after",
+    "Learn: limit access to the output; remove it when no longer needed",
     "Tool's guide: exports and logs can hold personal data; the PowerShell log folder stays",
   ], 11.5);
   const p2 = panel(s, "Host", 0.6 + W2 + G2, c + 0.15, W2, null, HEX.navy, HEX.navyTint, "THE HOST", null, [
-    "Learn says PowerShell 7; the tool's guide asks 7.6 for its pinned Exchange module",
+    "Learn and the tool's guide: PowerShell 7.6, for the pinned Exchange module",
     "Windows for SharePoint and AIP checks; elsewhere they're skipped",
   ], 11.5);
   fit("Host panels", Math.max(p1, p2));
   sources(s, "Sources: Guide, Step 2, Step 10, \"Prerequisites\"; Microsoft Learn, Get started with the Zero Trust Assessment; Run the Zero Trust Assessment (the tool's guide, 3.1.0).");
   notes(s,
-`Now how, starting with the host. The report and export hold tenant information an attacker could use. Learn says to share them only with authorized personnel, store the report securely, and delete the generated folder when the assessment is complete. The tool's guide adds that exports and logs can hold personal information, and that deleting the report folder doesn't remove the PowerShell logging folder. So open a clean PowerShell session on a dedicated host inside the boundary. Learn says PowerShell seven; the tool's guide asks for seven point six, for its pinned Exchange module. Install and pin the version the decision record names. Create a new, empty report folder for each run, restricted to the run account and the evidence custodians. In step ten, the unaltered export moves into the evidence repository, the copy is hashed, and the local folder is deleted.`,
+`Now how, starting with the host. The report and export hold tenant information an attacker could use. Microsoft Learn says to limit access to the output folder and to remove it when it's no longer needed. The tool's guide adds that exports and logs can hold personal information, and that deleting the report folder doesn't remove the PowerShell logging folder. So open a clean PowerShell session on a dedicated host inside the boundary. Learn and the tool's guide both ask for PowerShell seven point six, for the pinned Exchange module. Install and pin the version the decision record names. Create a new, empty report folder for each run, restricted to the run account and the evidence custodians. In step ten, the unaltered export moves into the evidence repository, the copy is hashed, and the local folder is deleted.`,
   `${G} — Step 2, steps 1 to 3; Step 10, step 3; "Prerequisites"; Microsoft Learn — "Get started with the Zero Trust Assessment"; the tool's guide, 3.1.0 (data handling; install).`);
 }
 
@@ -304,7 +304,7 @@ endModule(SWHO);
   ], { label: "THE GUIDE'S COMMANDS, FROM MICROSOFT LEARN AND THE TOOL'S GUIDE", pt: 10.5 });
   const p1 = panel(s, "Long", 0.6, c + 0.15, W3, null, HEX.amber, HEX.amberTint, "READ-ONLY, AND LONG", null, [
     "Read-only; stores its data locally",
-    "Can take over 24 hours on a large tenant: Learn says don't stop it, even with warnings",
+    "Runtime varies with tenant size; the default timeout is 24 hours",
   ], 11.5);
   const p2 = panel(s, "Flags", 0.6 + W3 + G3, c + 0.15, W3, null, HEX.navy, HEX.navyTint, "TWO FLAGS", null, [
     "-DisableTelemetry suppresses the one event, which carries the tenant ID",
@@ -317,7 +317,7 @@ endModule(SWHO);
   fit("Run panels", Math.max(p1, p2, p3));
   sources(s, "Sources: Guide, Step 5; Microsoft Learn, Get started with the Zero Trust Assessment; Run the Zero Trust Assessment (the tool's guide, 3.1.0).");
   notes(s,
-`Step five runs it. The assessment is read-only and stores its data locally. On a large tenant it can take more than twenty-four hours, and Learn says not to stop it, even if it logs warnings or errors. The disable-telemetry switch suppresses the one telemetry event, which carries the tenant I D; using it is the see-so's decision. The no-browser switch keeps the report off a shared screen. As soon as the run finishes, before anyone opens or copies anything, hash the export, S H A two fifty-six, and hash every file into a C S V. Those hashes show the output wasn't modified. If the run fails, capture a support package in the same session, to a separate protected folder. Everything under the zt-export folder, including the jay-son report data the kit reads, is assessment data, not just logs.`,
+`Step five runs it. The assessment doesn't remediate anything and writes its reports to a local folder. Microsoft Learn says the runtime varies with the tenant's size and throttling; the default timeout is twenty-four hours, and the progress dashboard and diagnostic files show whether it's still working. The disable-telemetry switch suppresses the one telemetry event, which carries the tenant I D; using it is the see-so's decision. The no-browser switch keeps the report off a shared screen. As soon as the run finishes, before anyone opens or copies anything, hash the export, S H A two fifty-six, and hash every file into a C S V. Those hashes show the output wasn't modified. If the run fails, capture a support package in the same session, to a separate protected folder. Everything under the zt-export folder, including the jay-son report data the kit reads, is assessment data, not just logs.`,
   `${G} — Step 5 (steps 1 to 3, the outputs, Validate); Microsoft Learn — "Get started with the Zero Trust Assessment"; the tool's guide, 3.1.0 (run, telemetry, outputs).`);
 }
 

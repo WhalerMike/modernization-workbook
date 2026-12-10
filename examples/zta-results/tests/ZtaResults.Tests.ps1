@@ -126,6 +126,31 @@ Describe 'Normalizing a run' {
     It 'never copies the tool''s result text, which can name tenant objects' {
         foreach ($f in 'results.json', 'results.csv', 'dispositions.csv', 'summary.md') { Get-Content -Raw (Join-Path $TestDrive "run2/$f") | Should -Not -Match 'Fictional fixture: ' }
     }
+    It 'writes no detail digest unless asked' {
+        $N2.DetailPath | Should -BeNullOrEmpty
+        Join-Path $TestDrive 'run2-detail.md' | Should -Not -Exist
+    }
+    It 'with -Detail, writes the findings'' text beside the output folder, not inside it' {
+        $r = Invoke-ZtaNormalization -ExportPath $Run1 -OutputPath (Join-Path $TestDrive 'd1') -Detail
+        $r.DetailPath | Should -Be (Join-Path $TestDrive 'd1-detail.md')
+        $r.DetailPath | Should -Exist
+        @(Get-ChildItem -LiteralPath (Join-Path $TestDrive 'd1') -Recurse -File | Where-Object Name -Like '*detail*').Count | Should -Be 0
+        (Read-ZtaJson -Path (Join-Path $TestDrive 'd1/manifest.json')).files.Keys | Should -Not -Contain 'detail.md'
+        $md = Get-Content -Raw $r.DetailPath
+        $md | Should -Match 'Keep this file inside the boundary'
+        $md | Should -Match 'Fictional fixture: '
+        ([regex]::Matches($md, '(?m)^### ')).Count | Should -Be $r.Findings
+        $md | Should -Match '(?m)^## Unrouted$'
+        $md | Should -Match 'Investigate: a manual review'
+    }
+    It 'puts the tool''s headings under the test''s own and cuts very long text' {
+        $d = Copy-Export $Run1 { param($j) $t = @($j.Tests | Where-Object TestStatus -EQ 'Failed')[0]; $t.TestResult = "## Policies`r`n`r`n| Name |`r`n|---|`r`n" + ("| p |`r`n" * 50) }
+        $r = Invoke-ZtaNormalization -ExportPath $d -OutputPath (Join-Path $TestDrive 'd2') -Detail -DetailMaxChars 100
+        $md = Get-Content -Raw $r.DetailPath
+        $md | Should -Match '(?m)^##### Policies$'
+        $md | Should -Not -Match "`r"
+        $md | Should -Match 'Cut at 100 characters'
+    }
     It 'lists every result that is neither a pass nor a finding as a disposition' {
         $d = Import-Csv (Join-Path $TestDrive 'run2/dispositions.csv')
         $d.Count | Should -Be 9

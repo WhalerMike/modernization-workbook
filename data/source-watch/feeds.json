@@ -367,6 +367,16 @@
       "source": "Releases of https://github.com/cisagov/ScubaGoggles (CISA's Google Workspace assessment tool, ScubaGear's counterpart)."
     },
     {
+      "id": "zero-trust-assessment-releases",
+      "name": "Microsoft Zero Trust Assessment releases",
+      "type": "github_releases",
+      "repo": "microsoft/zerotrustassessment",
+      "books": [
+        "B11"
+      ],
+      "source": "Releases of https://github.com/microsoft/zerotrustassessment (the ZeroTrustAssessment PowerShell module; the guide, Book 11 and the Microsoft Practice Crosswalk pin a release)."
+    },
+    {
       "id": "csv2scim-commits",
       "name": "Microsoft CSV2SCIM sample (AzureAD/entra-id-inbound-provisioning commits)",
       "type": "github_commits",
