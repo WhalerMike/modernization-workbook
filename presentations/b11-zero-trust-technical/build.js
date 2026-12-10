@@ -434,34 +434,35 @@ Authorizing officials may accept risk for deviations under agency policy, and a 
 {
   const s = content(P1, "The mandatory list is a subset of the baselines");
   tag(s, "What");
-  const r = (a, b, c) => [a, b, c];
-  table(s, "Mandatory", 1.5, [3.1, 1.5, 1.5], ["Product", "Mandatory", "1.8.0 baseline"], [
-    r("Microsoft Entra ID", "20", "30"),
-    r("Microsoft Defender", "8", "19"),
-    r("Exchange Online", "10", "40"),
-    r("Power Platform", "4", "9"),
-    r("SharePoint Online and OneDrive", "4", "8"),
-    r("Microsoft Teams", "4", "20"),
-    r("Power BI", "none listed", "8"),
-    r("Microsoft 365 total", "50", "134"),
-  ], { fontSize: 12.5, center: true, limit: 5.0 });
+  const r = (a, b, c, d) => [a, b, c, d];
+  table(s, "Mandatory", 1.5, [2.65, 1.1, 1.15, 1.2], ["Product", "CISA list", "2.0.0 baseline", "Marked in 2.0.0"], [
+    r("Microsoft Entra ID", "20", "34", "22"),
+    r("Defender (retired in 2.0.0)", "8", "—", "—"),
+    r("Security Suite", "none listed", "24", "8"),
+    r("Exchange Online", "10", "12", "10"),
+    r("Power Platform", "4", "9", "4"),
+    r("SharePoint Online and OneDrive", "4", "8", "8"),
+    r("Microsoft Teams", "4", "14", "4"),
+    r("Power BI", "none listed", "8", "0"),
+    r("Microsoft 365 total", "50", "109", "56"),
+  ], { fontSize: 11.5, center: true, limit: 5.0 });
   callout(s, "Page", 5.15, 1.3, "FaListCheck", HEX.navy, "The page governs: ",
     "track CISA's Required Configurations page, pin the baseline version you assess against, and treat a new repository indicator as notice.");
   panel(s, "Moves", 6.75, 1.5, 6.0, 1.75, HEX.amber, HEX.amberTint, "THE LIST MOVES", null, [
     "Revisions get a new suffix: one Entra policy in July 2025, three Teams in February 2026",
-    "ScubaGear 1.8.0 (May 7, 2026); development baselines mark 22 Entra policies, not 20",
+    "ScubaGear 2.0.0 (Oct. 22, 2026) marks 56 policies required; CISA's page lists 50",
   ], 12);
   panel(s, "Workspace", 6.75, 3.4, 6.0, 1.6, HEX.teal, HEX.tealTint, "GOOGLE WORKSPACE IS IN SCOPE", null, [
     "Seven products; policies due December 1, 2026 (guidance: inventory Nov. 2)",
     "ScubaGoggles 1.0.0 shipped July 24, 2026",
   ], 12);
-  sources(s, "Sources: CISA BOD 25-01 Required Configurations; ScubaGear 1.8.0 baselines; PowerShell Gallery (ScubaGear 2.0.0-rc2); ScubaGoggles releases; CISA guidance. Book 11, Ch 04.");
+  sources(s, "Sources: CISA BOD 25-01 Required Configurations; ScubaGear 2.0.0 baselines, release notes and Defender-to-Security Suite migration file; ScubaGoggles releases; CISA guidance. Book 11, Ch 04.");
   notes(s,
 `Confusing the baselines with the mandatory list leads to two opposite mistakes: treating every SHALL as binding, or treating the list as all of good practice.
 
-The Required Configurations page is the authority. For Microsoft 365 it lists 50 policies. Against the numbered statements in ScubaGear 1.8.0's baselines: Entra ID 20 of 30, Defender 8 of 19, Exchange Online 10 of 40, Power Platform 4 of 9, SharePoint and OneDrive 4 of 8, Teams 4 of 20, and Power BI none of 8. The total of 134 is simply those counts added up. So, for example, MS.AAD.3.5, disabling SMS, voice and email one-time passcodes, is CISA's recommendation but not a directive obligation at the time of writing.
+The Required Configurations page is the authority. For Microsoft 365 it lists 50 policies. Against the numbered statements in ScubaGear 2.0.0's baselines: Entra ID 20 of 34, Exchange Online 10 of 12, Power Platform 4 of 9, SharePoint and OneDrive 4 of 8, Teams 4 of 14, and Power BI none of 8. The page's eight Defender policies have no 2.0.0 baseline of their own: release 2.0.0 retired the Defender baseline and moved its policies, with Exchange Online sections 8 to 17 and Teams sections 6 to 8, into a new Security Suite baseline of 24 policies. That move is most of the fall from 134 policies in 1.8.0 to 109 in 2.0.0; CISA publishes a migration file that maps every old policy ID to its new one. So, for example, MS.AAD.3.5, disabling SMS, voice and email one-time passcodes, is CISA's recommendation but not on CISA's page at the time of writing, though ScubaGear 2.0.0 now marks it required.
 
-The list moves. Revised policies carry a new version suffix: MS.AAD.3.3 went to v2 in July 2025, and three Teams policies in February 2026. ScubaGear 1.8.0 shipped May 7, 2026; 2.0.0 is in preview, release candidate 2 on October 8, and the development-branch baselines run ahead: 22 Entra policies marked with a BOD 25-01 indicator against 20 on CISA's page. Until the page changes, the page governs. Track it, pin the baseline you assess against, and treat a new indicator as notice, not obligation.
+The list moves. Revised policies carry a new version suffix: MS.AAD.3.3 went to v2 in July 2025, and three Teams policies in February 2026. ScubaGear 2.0.0, released October 22, 2026, is now ahead of the list: its baselines mark 56 policies with a BOD 25-01 indicator, against 50 on CISA's page, 22 of them in Entra ID against 20. A 2.0.0 report can't be matched to the page by ID, because the page's Defender IDs don't appear in it; reconcile through CISA's migration file. A 2.0.0 failure on a policy the page doesn't list is notice of what's coming, not yet a deviation. Until the page changes, the page governs. Track it, pin the baseline you assess against, and treat a new indicator as notice, not obligation.
 
 Google Workspace is in scope too: Common Controls, Gmail, Calendar, Chat, Drive and Docs, Groups for Business and Meet. The Required Configurations page sets December 1, 2026; the implementation guidance sets inventory by November 2, tool deployment by December 1 and policies by December 31. The pages disagree, so plan to December 1. ScubaGoggles reached 1.0.0 on July 24, 2026.`,
   "Book 11, Chapter 04 — SCuBA and BOD 25-01, \"The mandatory list is a subset of the baselines,\" \"Google Workspace is in scope.\"");
@@ -503,8 +504,8 @@ And the edge. The directive governs cloud tenant configuration for products with
   table(s, "Glance", 1.5, [2.25, 4.95, 4.95], ["", "ScubaGear (CISA)", "Zero Trust Assessment (Microsoft)"], [
     ["Question", "Does the tenant meet the federal baseline?", "How mature is the environment against Zero Trust guidance?"],
     ["Authority", "SCuBA baselines; BOD 25-01 requires deploying it", "Microsoft's Zero Trust and Secure Future Initiative guidance"],
-    ["Current version", "1.8.0 (May 7, 2026); 2.0.0 in prerelease", "3.1.0 (October 20, 2026)"],
-    ["How it runs", "Windows PowerShell 5; OPA evaluates Rego policies", "PowerShell 7 module; Graph, Azure, Exchange, SharePoint"],
+    ["Current version", "2.0.0 (October 22, 2026); was 1.8.0 (May 7, 2026)", "3.1.0 (October 20, 2026)"],
+    ["How it runs", "Windows PowerShell 5; OPA evaluates Rego policies", "PowerShell 7.6 module; Graph, Azure, Exchange, SharePoint"],
     ["Finding ID; severity", "Policy ID; SHALL or SHOULD, mandatory or not", "Numeric test ID; risk High, Medium or Low"],
     ["Run roles", "Global Reader; Power Platform and Power BI need admin roles and licenses", "Admin consent first; then reader roles; 34 Graph read permissions"],
     ["Clouds", "-M365Environment commercial or gcc", "Docs silent; source: GCC uses the default Global environment"],
@@ -528,7 +529,7 @@ Read-only describes behavior, not privilege. ScubaGear needs Global Reader for m
   tag(s, "What");
   img(s, "ch05-two-tools-overlap", 0.6, 1.5, 6.6, 4.4);
   panel(s, "Caveats", 7.45, 1.5, 5.3, 4.4, HEX.red, HEX.redTint, "TWO CAVEATS BEFORE ANY PERCENTAGE", null, [
-    "Shared surface isn't duplicate checks: 30 Entra policies (20 mandatory) against 135 identity tests",
+    "Shared surface isn't duplicate checks: 34 Entra policies (20 mandatory) against 135 identity tests",
     "Only a subset have a true one-to-one counterpart",
     "Inverse gap: 22 of the 50 mandatory policies sit in Exchange, Teams, SharePoint and Power Platform",
     "Release 3.1.0: 364 tests, now including Defender threat policies",
@@ -539,11 +540,11 @@ Read-only describes behavior, not privilege. ScubaGear needs Global Reader for m
     { text: "Keep both: ", options: { bold: true, color: HEX.teal } },
     { text: "ScubaGear for the directive, the Zero Trust Assessment for breadth; reconcile at the control." },
   ], { x: 0.6, y: 6.0, w: 12.15, h: 0.45, fontSize: 14, valign: "middle", align: "center" });
-  sources(s, "Sources: SCuBA baselines (ScubaGear 1.8.0); CISA Required Configurations; ZeroTrustAssessment 3.1.0 source and release notes. Book 11, Ch 05.");
+  sources(s, "Sources: SCuBA baselines (ScubaGear 2.0.0); CISA Required Configurations; ZeroTrustAssessment 3.1.0 source and release notes. Book 11, Ch 05.");
   notes(s,
 `Here's the overlap. Both tools test Entra ID identity: legacy authentication, MFA, Conditional Access, privileged roles, risky users, application consent. As of 3.1.0, released October 20, 2026, the Zero Trust Assessment also tests Defender for Office 365 threat policies: Safe Links, Safe Attachments, anti-phishing and anti-spam. Only ScubaGear covers Exchange mail flow, including external forwarding, SPF, DKIM and DMARC, plus Teams meeting and external access, SharePoint and OneDrive sharing, and Power Platform and Power BI. Only the Zero Trust Assessment covers Intune, Azure networking and Global Secure Access, Purview labels and DLP, and security operations and AI-agent checks. Release 3.1.0 holds 364 tests: Identity 135, Network 70, Security Operations 57, Devices 43, then smaller Data, AI and Infrastructure groups.
 
-Two caveats matter more than any percentage. Shared surface isn't duplicate checks. SCuBA's Entra baseline has 30 policies, 20 of them mandatory; the Zero Trust Assessment has 135 identity tests. Only a subset have a true one-to-one counterpart; the rest goes deeper than the federal baseline. And the inverse gap: 22 of the 50 mandatory Microsoft 365 policies sit in Exchange, Teams, SharePoint and Power Platform, with no Zero Trust Assessment counterpart. Drop ScubaGear because the other tool covers identity and you leave mandatory policies unassessed and stop the reporting the directive requires.
+Two caveats matter more than any percentage. Shared surface isn't duplicate checks. SCuBA's Entra baseline has 34 policies in ScubaGear 2.0.0, 20 of them on CISA's list; the Zero Trust Assessment has 135 identity tests. Only a subset have a true one-to-one counterpart; the rest goes deeper than the federal baseline. And the inverse gap: 22 of the 50 mandatory Microsoft 365 policies sit in Exchange, Teams, SharePoint and Power Platform, with no Zero Trust Assessment counterpart. Drop ScubaGear because the other tool covers identity and you leave mandatory policies unassessed and stop the reporting the directive requires.
 
 An earlier analysis of Microsoft's demo report put about 47 percent of its checks in SCuBA-covered areas. The book labels that illustrative, to be replaced before external release; it predates 3.1.0, and your split comes from running both tools against your tenant. Keep ScubaGear for the directive, add the Zero Trust Assessment for breadth, and reconcile at the control.`,
   "Book 11, Chapter 05 — ScubaGear and Microsoft's Zero Trust Assessment, \"Where they overlap, and where they don't,\" \"What this means for an agency.\"");
@@ -735,7 +736,7 @@ Three notes. The Zero Trust Assessment's guide says a highly privileged administ
     "Design the Conditional Access set, legacy-auth retirement or device identity",
     "Build the naming plane under the SPF and DMARC records it checks",
     "Resolve a conflict between TIC 3.0, Zero Trust and FedRAMP",
-    "Note: no 1.8.0 baseline has a DNSSEC policy",
+    "Note: no 2.0.0 baseline has a DNSSEC policy",
   ], 13);
   panel(s, "Layers", 5.55, 3.95, 7.2, 2.5, HEX.teal, HEX.tealTint, "CLOSE FIRST: FOUR LAYERS, IN ORDER (DESIGN GUIDANCE)", null, [
     "Naming, addressing and certificates",
@@ -813,7 +814,7 @@ endModule("Module 3");
 
 Scope. BOD 25-01's tenant inventory, updated every first quarter, is ScubaGear's scope list. The Zero Trust Assessment reaches wider and its coverage depends on connections, permissions and licenses, so its scope is written per run, including which Azure subscriptions are tagged for its Infrastructure pillar.
 
-The host. ScubaGear runs only on Windows, because at least one Microsoft library it depends on is tied to Windows PowerShell 5. The Zero Trust Assessment needs PowerShell 7 and, for full coverage, Windows, since its SharePoint Online and Azure Information Protection checks are skipped elsewhere. Their dependencies conflict, and its guide recommends a dedicated virtual machine, so the workbook recommends a separate clean host or session per tool, inside the authorization boundary.
+The host. ScubaGear runs only on Windows, because at least one Microsoft library it depends on is tied to Windows PowerShell 5. The Zero Trust Assessment needs PowerShell 7.6 or later and, for full coverage, Windows, since its SharePoint Online and Azure Information Protection checks are skipped elsewhere. Their dependencies conflict, and its guide recommends a dedicated virtual machine, so the workbook recommends a separate clean host or session per tool, inside the authorization boundary.
 
 Accounts. A dedicated, CISO-approved reader per tool and a separate one-time consent by an administrator authorized to grant it.
 
@@ -827,8 +828,8 @@ Logging. M-26-14 requires logs that identify the identity used for operations an
 {
   const s = content(P2, "Running both tools: pin, record, never edit the output");
   tag(s, "How");
-  table(s, "Run", 1.5, [2.0, 5.05, 5.1], ["", "ScubaGear 1.8.0", "Zero Trust Assessment 3.1.0"], [
-    ["Runtime", "Windows PowerShell 5.1; Initialize-SCuBA installs OPA", "PowerShell 7.6 or later; Install-PSResource or Install-Module"],
+  table(s, "Run", 1.5, [2.0, 5.05, 5.1], ["", "ScubaGear 2.0.0", "Zero Trust Assessment 3.1.0"], [
+    ["Runtime", "Windows PowerShell 5.1; Install-ScubaDependencies installs OPA", "PowerShell 7.6 or later; Install-PSResource or Install-Module"],
     ["Government cloud", "-M365Environment gcc", "GCC uses the default Global environment"],
     ["Connections", "The Microsoft 365 APIs", "Graph, Azure, Exchange, Security & Compliance, SharePoint, AIP: each separate"],
     ["Recorded each run", "Tool version, configuration file hash, organization", "Tool version; review before comparing across versions"],
@@ -838,15 +839,15 @@ Logging. M-26-14 requires logs that identify the identity used for operations an
   ], { fontSize: 12.5, limit: 5.2 });
   callout(s, "Goggles", 5.05, 1.3, "FaPlugCircleXmark", HEX.amber, "A stated gap: ",
     "ScubaGoggles reached 1.0.0, but the program's adapter registry has no ScubaGoggles entry, so Workspace evidence isn't in the chain yet.");
-  sources(s, "Sources: ScubaGear repository, release v1.8.0 and README; ZeroTrustAssessment guide and 3.1.0 release; Microsoft Learn — Zero Trust Assessment; Graph national clouds. Book 11, Ch 09.");
+  sources(s, "Sources: ScubaGear repository, release v2.0.0, README and dependencies; ZeroTrustAssessment guide and 3.1.0 release; Microsoft Learn — Zero Trust Assessment; Graph national clouds. Book 11, Ch 09.");
   notes(s,
 `The run itself. The commands are in Chapter 09, illustrative and untested against production.
 
-ScubaGear installs from the PowerShell Gallery in Windows PowerShell 5.1; Initialize-SCuBA installs the dependencies, OPA included. For BOD 25-01 submissions, CISA's documentation calls for a configuration file and the organization's tenant name; M365Environment picks gcc. The configuration file is where the agency's baseline decisions live: annotations with action plans, omissions with rationales and optional expiry, exclusions such as emergency access accounts. It's an input to the run, so it's versioned and its hash is recorded, exactly like the tool version.
+ScubaGear installs from the PowerShell Gallery in Windows PowerShell 5.1; Install-ScubaDependencies installs the dependencies, OPA included. Before 2.0.0 the command was Initialize-SCuBA, and that name remains as an alias. A configuration file written for 1.8.0 has to be migrated before it runs under 2.0.0: defender becomes securitysuite in ProductNames, and each migrated policy ID changes. For BOD 25-01 submissions, CISA's documentation calls for a configuration file and the organization's tenant name; M365Environment picks gcc. The configuration file is where the agency's baseline decisions live: annotations with action plans, omissions with rationales and optional expiry, exclusions such as emergency access accounts. It's an input to the run, so it's versioned and its hash is recorded, exactly like the tool version.
 
 Each run writes a time-stamped directory. BaselineReports.html and the individual reports are for humans. The JSON file carries run and tenant metadata, summary counts, every result and the raw provider output, and it's the evidence: never edited, renamed or regenerated, only hashed and copied, the same rule CISA applies to CyberScope submissions. ActionPlan.csv lists failing SHALL controls only and seeds the POA&M.
 
-The Zero Trust Assessment is a community project maintained by Microsoft employees, not a supported product, and it moves fast: 3.1.0 asks for PowerShell 7.6 or later. Connect-ZtAssessment connects separately to Graph, Azure, Exchange Online, Security and Compliance, SharePoint and Azure Information Protection; one success doesn't grant the others. A GCC tenant uses the default Global environment. Expect more than a day on a large tenant, and don't stop it when it logs warnings. Its evidence is the JSON report data in the export folder, and the export folder also holds a database of sensitive tenant data, kept only as the records decision allows.`,
+The Zero Trust Assessment is a community project maintained by Microsoft employees, not a supported product, and it moves fast: 3.1.0 asks for PowerShell 7.6 or later. Connect-ZtAssessment connects separately to Graph, Azure, Exchange Online, Security and Compliance, SharePoint and Azure Information Protection; one success doesn't grant the others. A GCC tenant uses the default Global environment. Microsoft Learn says the run time varies with the tenant's size; the tool's default timeout is 24 hours. Earlier, Learn said a run could take more than 24 hours and shouldn't be stopped. Its evidence is the JSON report data in the export folder, and the export folder also holds a database of sensitive tenant data, kept only as the records decision allows.`,
   "Book 11, Chapter 09 — Running the Assessment, \"Running ScubaGear,\" \"Running the Zero Trust Assessment.\"");
 }
 
@@ -981,7 +982,7 @@ ScubaGear provides the mechanism. Its configuration file can annotate a policy w
 
 Everything not fixed in the next change window and not excepted becomes a POA&M item. Three outputs seed it: ActionPlan.csv, the playbook's tracker, and OSCAL POA&M items from the bundle. Each names the owner, the control, the closing evidence and the re-test.
 
-Re-assess on the lead's calendar and after each remediation wave, so a finding closes by evidence, not ticket status. Quarterly is ScubaGear's floor for manual and agency-hosted reporting. Each re-run adds an interval rather than replacing a report. Invoke-SCuBADiff, which compares two results files, is on the development branch, not in 1.8.0. Compare Zero Trust Assessment scores only on the same version, and send interval-to-interval drift to the authorizing official.`,
+Re-assess on the lead's calendar and after each remediation wave, so a finding closes by evidence, not ticket status. Quarterly is ScubaGear's floor for manual and agency-hosted reporting. Each re-run adds an interval rather than replacing a report. Invoke-SCuBADiff, which compares two results files offline, ships in ScubaGear 2.0.0. Compare Zero Trust Assessment scores only on the same version, and send interval-to-interval drift to the authorizing official.`,
   "Book 11, Chapter 10 — Evidence, Not Verdicts, \"Exceptions belong in the configuration file,\" \"From findings to plans of action and milestones,\" \"Re-assess on a cadence.\"");
 }
 
@@ -1071,7 +1072,7 @@ sourceSlide("Sources behind the orientation and Module 1", [
 ]);
 sourceSlide("Sources behind Module 2 — SCuBA, the tools, beyond M365", [
   "CISA BOD 25-01, Implementing Secure Practices for Cloud Services (Dec. 17, 2024); Required Configurations page; implementation guidance (updated July 27, 2026).",
-  "CISA SCuBA project; ScubaGear repository, baselines, parameters, permissions and release 1.8.0 (May 7, 2026); PowerShell Gallery, ScubaGear 2.0.0-rc2 (Oct. 8, 2026); ScubaGoggles 1.0.0 and 1.0.1; ScubaConnect.",
+  "CISA SCuBA project; ScubaGear repository, baselines, parameters, permissions, release 2.0.0 (Oct. 22, 2026) and its Defender-to-Security Suite migration file; PowerShell Gallery version history (1.8.0, May 7, 2026); ScubaGoggles 1.0.0 and 1.0.1; ScubaConnect.",
   "CISA SCuBA control mappings to NIST SP 800-53 Rev. 5 (FedRAMP High).  ·  Microsoft Learn: What is the Zero Trust Assessment?; Get started with the Zero Trust Assessment.",
   "ZeroTrustAssessment GitHub repository: source, guide and release 3.1.0 (Oct. 20, 2026).",
   "NIST SP 800-53 Rev. 5: CM-8, SC-20, SC-21, SC-22.  ·  CISA BOD 23-01, Improving Asset Visibility and Vulnerability Detection on Federal Networks (Oct. 3, 2022).  ·  NVD, CVE-2024-37085.",
@@ -1084,11 +1085,11 @@ sourceSlide("Sources behind Module 3 — Owners; close before assessing", [
   "CISA ZTMM v2.0 (adoption, risk acceptance not addressed, Governance).  ·  OMB M-22-09 (C-suite alignment; strategy implementation lead).  ·  OMB M-26-14 (logs for the top-level SOC).",
   "CISA BOD 25-01 and its implementation guidance (deviations, Omitted, reporting routes).  ·  CISA ScubaGear configuration file documentation (annotations, omissions, incorrect results) and permissions.",
   "ZeroTrustAssessment repository guide (roles, consent, telemetry).  ·  Microsoft Learn, Get started with the Zero Trust Assessment.",
-  "SCuBA Exchange Online baseline (SPF, DMARC); ScubaGear 1.8.0 baselines (no DNSSEC policy).  ·  FedRAMP Key Security Indicators (46 indicators, ten themes).",
+  "SCuBA Exchange Online baseline (SPF, DMARC); ScubaGear 2.0.0 baselines (no DNSSEC policy).  ·  FedRAMP Key Security Indicators (46 indicators, ten themes).",
   "Full footnotes with links and access dates: Book 11, Chapters 07–08.",
 ]);
 sourceSlide("Sources behind Module 4 — The run, evidence, the map", [
-  "ScubaGear repository: dependencies, README, configuration file, reports and results schema; release v1.8.0; Invoke-SCuBADiff on the development branch; SCuBA control mappings.",
+  "ScubaGear repository: dependencies, README, configuration file, reports and results schema; release v2.0.0; Invoke-SCuBADiff; SCuBA control mappings.",
   "ZeroTrustAssessment repository: guide, status definitions, Connect-ZtAssessment source; release 3.1.0.  ·  Microsoft Learn: Zero Trust Assessment get started and glossary.",
   "Microsoft Graph national cloud deployments; government cloud feature availability.  ·  PyPI, the unrelated fmp package.  ·  CISA Logging Reference Architecture (Aug. 20, 2026).",
   "NIST OSCAL assessment-results and POA&M models.  ·  NIST SP 800-53 Rev. 5 (release 5.2.0): CA-5, CA-7, RA-7 and the controls in Appendix A; SP 800-53B Moderate profile.  ·  NIST SP 800-37 Rev. 2.",

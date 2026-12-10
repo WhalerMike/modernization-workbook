@@ -264,20 +264,20 @@ That's the decision with the nearest date. The CISO decides how the Agency Loggi
     acts.map((r, i) => [bold(r[0]), { text: r[1], options: { bold: i >= 2 && i <= 4, color: i >= 2 && i <= 4 ? HEX.navy : HEX.ink } }, { text: r[2] }]),
     [0.5, 3.6, 2.8], [0.42, 0.53, 0.53, 0.53, 0.53, 0.53, 0.53], 13);
   sideBox(s, "Scope", "FaListCheck", HEX.teal, HEX.tealTint, "Scope and the 50 policies", [
-    "50 mandatory Microsoft 365 policies; Entra ID: 20 of 30",
+    "50 mandatory Microsoft 365 policies; Entra ID: 20 of 34",
     "SaaS only: Azure subscriptions and on-premises AD are out",
     "Google Workspace: inventory Nov 2, 2026; tools and policies Dec 1",
     "Actions 3 to 5 are architecture; the rest take days",
   ]);
   decision(s, "Inventory every Google Workspace tenant, and measure compliance by mandatory policies held and deviations owned, not by reports filed",
     "CISO", "Workspace inventory by November 2, 2026");
-  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024); Required Configurations page; Implementation Guidance (updated July 27, 2026); ScubaGear v1.8.0 baselines. Book 11, Chapters 04 and 07.");
+  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024); Required Configurations page; Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines. Book 11, Chapters 04 and 07.");
   narrate(s,
 `BOD 25-01 is narrower and more concrete. CISA issued it on December 17, 2024. It binds federal civilian agencies, for every production cloud tenant of a product with a finalized SCuBA baseline.
 
 It has six required actions. Inventory the in-scope tenants, by February 21, 2025, and every year in the first quarter. Deploy the SCuBA assessment tools and begin reporting, by April 25, 2025. Implement the mandatory policies, by June 20, 2025. Implement later policy updates on CISA's timelines. Baseline every new tenant, and begin continuous monitoring, before its authorization to operate. And explain deviations with each report.
 
-The mandatory list is a subset of the baselines. For Microsoft 365, CISA's Required Configurations page lists 50 policies; in Entra ID, that's 20 of the 30 in the current baseline. CISA's guidance limits scope to software as a service, so Azure subscriptions are out even when they share the tenant, and on-premises Active Directory, endpoints and networks are untouched.
+The mandatory list is a subset of the baselines. For Microsoft 365, CISA's Required Configurations page lists 50 policies; in Entra ID, that's 20 of the 34 in ScubaGear 2.0.0's baseline. CISA's guidance limits scope to software as a service, so Azure subscriptions are out even when they share the tenant, and on-premises Active Directory, endpoints and networks are untouched.
 
 Google Workspace is now in scope. Its tenant inventory is due November 2, 2026, and the tools by December 1. CISA's two pages disagree on the policy date, December 1 or December 31, so plan to December 1. Even a small tenant used by one component carries all six obligations.
 
@@ -339,7 +339,7 @@ Two decisions follow. The CISO picks the reporting route, and the assessment ope
   ]);
   decision(s, "Approve both tools, with pinned versions, for production tenants, and require their output to stay inside the authorization boundary",
     "CISO", "Before the next production run");
-  sources(s, "Sources: CISA ScubaGear v1.8.0; BOD 25-01 Required Configurations; Zero Trust Assessment 3.1.0; Microsoft Learn. Book 11, Chapters 05, 07 and 09.");
+  sources(s, "Sources: CISA ScubaGear v2.0.0; BOD 25-01 Required Configurations; Zero Trust Assessment 3.1.0; Microsoft Learn. Book 11, Chapters 05, 07 and 09.");
   narrate(s,
 `Agencies run two free, read-only assessments of their Microsoft cloud, and often drop one because it covers identity. They answer different questions.
 
@@ -437,7 +437,7 @@ The decision is the CIO's, and the book puts it in this quarter: name an agency-
   ]);
   decision(s, "Move every exception out of documents into the versioned configuration file, with an expiration, and route each standing one to the AO",
     "CISO", "This quarter");
-  sources(s, "Sources: CISA Zero Trust Maturity Model v2.0; CISA BOD 25-01; ScubaGear v1.8.0 configuration file documentation; NIST SP 800-37 Rev. 2. Book 11, Chapters 07 and 10.");
+  sources(s, "Sources: CISA Zero Trust Maturity Model v2.0; CISA BOD 25-01; ScubaGear v2.0.0 configuration file documentation; NIST SP 800-37 Rev. 2. Book 11, Chapters 07 and 10.");
   narrate(s,
 `Pillar by pillar, the book maps CISA's five pillars to the teams that own them after modernization. Identity engineering owns identity. Endpoint engineering owns devices. Network engineering, with security architecture, owns networks. Application owners, with the platform teams, own applications and workloads. And the data owners and the data office own data, the one pillar without a workbook book of its own yet.
 
@@ -625,7 +625,7 @@ Each is a structural step that compounds. Unify first, assess second, and let na
 {
   const s = D.content("Backup", "Sources: tools, providers and incidents");
   const src = [
-    "CISA SCuBA project; ScubaGear v1.8.0 (May 7, 2026): README, baselines, configuration file, reports, tool output schema, SP 800-53 mappings; PowerShell Gallery version history; ScubaGoggles v1.0.0 (July 24, 2026); ScubaConnect.",
+    "CISA SCuBA project; ScubaGear v2.0.0 (Oct. 22, 2026; was 1.8.0, May 7, 2026): README, baselines, configuration file, reports, tool output schema, SP 800-53 mappings; PowerShell Gallery version history; ScubaGoggles v1.0.0 (July 24, 2026); ScubaConnect.",
     "Microsoft Zero Trust Assessment 3.1.0 (October 20, 2026): release, source and repository guide.  ·  Microsoft Learn: Zero Trust Assessment overview, get-started and terminology; Office 365 GCC; PIM; emergency access accounts.",
     "AWS Security Hub CSPM, NIST SP 800-53 Rev. 5 standard.  ·  Azure Policy, NIST SP 800-53 Rev. 5 regulatory compliance initiative.  ·  Broadcom, VMware Cloud Foundation security and compliance guidelines.",
     "Cyber Safety Review Board, Review of the Summer 2023 Microsoft Exchange Online Intrusion (March 20, 2024).  ·  CISA and FBI AA23-039A, ESXiArgs (February 8, 2023).  ·  Microsoft Threat Intelligence, CVE-2024-37085 (July 29, 2024).",
