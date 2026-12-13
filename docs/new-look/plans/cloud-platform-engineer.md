@@ -17,9 +17,9 @@ hide-description: true
 ## Week 2: network and DNS
 
 - [Book 09 — Network & Transport](../../books/b09-network/index.md) (Book, 16 chapters, about 8 hr 39 min). Transport is a physics decision; control is a compliance decision: why physics decides the architecture, what TIC 3.0 and the network control plane require, who owns the network, and how to move branches without a compliance regression.
-- [Book 08 — DNS, DHCP & IPAM](../../books/b08-ddi/index.md) (Book, 15 chapters, about 5 hr 44 min). Governing DNS, DHCP and IPAM as the hybrid multi-cloud control plane: why DNS is now the control plane, what has to change, who owns it, and how to migrate and run it.
+- [Book 08 — DNS, DHCP & IPAM](../../books/b08-ddi/index.md) (Book, 15 chapters, about 5 hr 45 min). Governing DNS, DHCP and IPAM as the hybrid multi-cloud control plane: why DNS is now the control plane, what has to change, who owns it, and how to migrate and run it.
 
-*Milestone 2: about 14 hr 23 min.*
+*Milestone 2: about 14 hr 24 min.*
 
 ## Week 3: provider notices
 
@@ -35,5 +35,5 @@ hide-description: true
 
 *Milestone 4: about 1 hr 33 min.*
 
-**Whole plan:** about 35 hr 22 min of reading and video, plus the labs.
+**Whole plan:** about 35 hr 23 min of reading and video, plus the labs.
 

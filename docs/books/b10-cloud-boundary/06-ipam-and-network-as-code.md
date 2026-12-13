@@ -224,11 +224,11 @@ The naming module carries the load, because it's the source of truth the name-re
 
 | Declared property | Why it's declared, not clicked | Control |
 |---|---|---|
-| The zone is authoritative and DNSSEC-signed | Signed responses become an attestable property of source | SC-20 |
+| The zone is authoritative, and DNSSEC-signed if it's public or the authorization requires internal signing | Signed responses become an attestable property of source; NIST SP 800-81r3 recommends against signing internal zones unless required ([Book 08, Chapter 06](../b08-ddi/06-dns-identity-and-dnssec.md)) | SC-20 |
 | The recursive resolver validates DNSSEC | Validation can't be turned off in a portal without a diff | SC-21 |
 | Authoritative and recursive roles are separate resources | Role separation is visible in the code | SC-22 |
 | Query logging is on | Every resolution is telemetry | AU-12 |
-| The response policy zone is attached to a named Protective DNS feed, starting in log-only mode | Blocking is a reviewed change, not a toggle | SC-7, SI-4 |
+| The response policy zone names its threat-intelligence feeds, starting in log-only mode, and the resolver forwards to CISA Protective DNS as its upstream resolver service | Blocking is a reviewed change, not a toggle | SC-7, SI-4 |
 | The zone's identifier is an output | The inventory join consumes it | CM-8 |
 
 The workbook gives no resource code for this module, because the resource schema depends on the provider chosen. Use the DDI vendor's provider or the cloud's DNS resources, and see [Book 08, Chapter 06](../b08-ddi/06-dns-identity-and-dnssec.md) for DNSSEC and [Book 08, Chapter 05](../b08-ddi/05-edge-interception-and-bypass.md) for Protective DNS. Because DHCP scopes and the address plan come from the same `ipam` source, a device's lease, its address and its inventory record form one chain of custody instead of three independent guesses.
@@ -260,7 +260,7 @@ The program's closure argument from Volume I is that no scanner *creates* an aut
 |---|---|---|
 | SC-7 | Boundary Protection | Segmentation and firewall and route intent as code at the enforcement edge |
 | SC-20 | Secure Name/Address Resolution Service (Authoritative Source) | A DNSSEC-signing authoritative zone declared in code |
-| SC-21 | Secure Name/Address Resolution Service (Recursive or Caching Resolver) | A validating resolver plus a Protective DNS response policy |
+| SC-21 | Secure Name/Address Resolution Service (Recursive or Caching Resolver) | A validating resolver with response policy zones, forwarding to CISA Protective DNS |
 | SC-22 | Architecture and Provisioning for Name/Address Resolution Service | Authoritative and recursive roles as distinct resources |
 | CM-8 | System Component Inventory | An address-keyed inventory derived from the IPAM source of truth |
 | AC-4 | Information Flow Enforcement | Flow policy at the SASE or TIC policy enforcement point |
@@ -270,7 +270,7 @@ Control titles are from SP 800-53 Rev. 5, release 5.2.0.[^c06-sp80053] How the e
 ## Honest limits
 
 - The code deploys the mechanism; it doesn't repeal operational discipline. An out-of-band portal change still causes drift, which is why the deployed state is re-asserted by tests and Azure Policy keeps evaluating ([Chapter 07](07-the-front-door.md)).
-- Protective DNS is only as current as the threat feed behind it.
+- A response policy zone is only as current as the threat feed behind it.
 - Mirroring isn't federation. Until a cloud lets an external IPAM allocate directly, the mirror and the reconciliation job are a second copy that can lag; monitor sync health.
 - Multi-cloud substitution changes syntax and connectors, not the mechanism, but each substitution has its own boundary status to check.
 

@@ -58,6 +58,9 @@ Checked 2026-10-20 against Microsoft Learn (Learn MCP search and fetch: Windows 
 | 48 | SQL Server shift to Entra auth, managed identities, certificates | SQL Server section | restated (series text; Book 06 owns it) | — |
 | 49 | SQL bullets: SPNs, SANs, private connectivity, revocation endpoints | SQL Server section | restated-as-design; revocation bullet corrected from "OCSP and CRL" to the CRL for Entra CBA (no OCSP), consistent with Book 07 Ch02 | Book 07 Ch02 (c02-cba-ca) |
 | 50 | Series footnote c04-adds combined two pages | Footnotes | split into adds and srv, both re-opened | — |
+| 51 | Microsoft's model delegates _msdcs, _sites, _tcp, _udp, DomainDnsZones and ForestDnsZones from the existing parent to Windows DNS | Locator records (two models) | verified 2026-12-13 (page names all six; written for Windows 2000, updated 2026-02-19) | integrate |
+| 52 | Infoblox NIOS can generate the six underscore subzones (an option, not a default), accepts GSS-TSIG updates from DCs, and the subzones can't be edited or imported into | Locator records (two models) | verified 2026-12-13 | nios-gss9 |
+| 53 | Recommended position: DDI-hosted model where the DDI platform is authoritative; delegation where Windows DNS remains authoritative | Locator records (two models) | restated-as-design (editor's decision on the subdomain strategy, Dec 13, 2026) | — |
 
 ## 2. Carry-forward ledger
 
