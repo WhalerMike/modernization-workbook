@@ -3083,7 +3083,8 @@ pages:
   description: 'Learn more about: Selecting the Forest Root Domain'
   coverage: out-of-scope
   note: Greenfield AD DS design and planning; the program retires AD, it does not design or deploy new domains, sites or DCs
-  cited_by: []
+  cited_by:
+  - docs/books/b08-ddi/08-reference-architecture.md
 - path: WindowsServerDocs/identity/ad-ds/plan/Service-Administrator-Scope-of-Authority.md
   url: https://learn.microsoft.com/windows-server/identity/ad-ds/plan/service-administrator-scope-of-authority
   title: Service Administrator Scope of Authority
