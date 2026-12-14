@@ -363,7 +363,7 @@ In modern hybrid multi-cloud environments, DNS is a **control plane** — not me
 
 ### Why Legacy DNS Fails in Multi-Cloud {#sec-subdomain-why}
 
-Legacy DNS was designed for a flat environment: one zone, manual A records, a single trust boundary. (The full strategic argument — why per-CSP DNS sync fails structurally, the AD DNS departure, the certificate-DNS surface, and DNS as the Layer 7 application surface — is developed in [Book 08 — DNS, DHCP & IPAM](../books/b08-ddi/index.md); this book owns the landing-zone build and control closure.) {{< meta agency.short >}} now operates across four cloud environments with dynamic workloads, ephemeral IPs, and a security model where every service-to-service call is mutually authenticated by certificate. Three failure modes emerge without namespace governance:
+Legacy DNS was designed for a flat environment: one zone, manual A records, a single trust boundary. (The full strategic argument — why per-CSP DNS sync fails structurally, the AD DNS departure, the certificate-DNS surface, and DNS as the Layer 7 application surface — is developed in [Book 08 — DNS, DHCP & IPAM](../books/b08-ddi/index.md); this book owns the landing-zone build and control closure.. The namespace rules themselves (one subdomain per owner, boundary and policy set; where service records live; certificate, firewall and per-cloud rules by subdomain) are in [Book 08, Chapter 08](../books/b08-ddi/08-reference-architecture.md#subdomains-as-a-policy-unit); the tree below applies them to this landing zone.) {{< meta agency.short >}} now operates across four cloud environments with dynamic workloads, ephemeral IPs, and a security model where every service-to-service call is mutually authenticated by certificate. Three failure modes emerge without namespace governance:
 
 **Certificate chaos.** Wildcard certificates (`*.{{< meta agency.domain >}}`) match one label to the left of the wildcard per RFC 9525 (which obsoletes RFC 6125) — they cover `api.{{< meta agency.domain >}}` but not `prod.api.{{< meta agency.domain >}}`. Without consistent subdomain depth, every new workload either requires a dedicated SAN certificate or causes a multi-SAN certificate to be manually updated. Structured subdomains enable structured wildcards: `*.api.{{< meta agency.domain >}}` covers all API workloads at one wildcard.
 
@@ -403,7 +403,7 @@ The namespace structure directly determines certificate coverage. Each functiona
 
 | Wildcard | Covers | Does Not Cover |
 |---|---|---|
-| `*.{{< meta agency.domain >}}` | **Not issued.** The Federal PKI Common Policy prohibits a third-level wildcard such as `*.[agency].gov` and limits a wildcard to one application, cloud service or system boundary. `api`, `vc` and `auth` get their own certificates | — |
+| `*.{{< meta agency.domain >}}` | **Not issued.** The Federal PKI Common Policy doesn't allow a wildcard directly to the left of the agency's own name, such as `*.[agency].gov`, and limits a wildcard to one application, cloud service or system boundary. `api`, `vc` and `auth` get their own certificates | — |
 | `*.api.{{< meta agency.domain >}}` | `prod.api.{{< meta agency.domain >}}`, `staging.api.{{< meta agency.domain >}}`, only where one API gateway terminates every name under it | deeper labels |
 | `*.internal.{{< meta agency.domain >}}` | `vmw.internal.{{< meta agency.domain >}}`, `azure.internal.{{< meta agency.domain >}}` | deeper labels |
 | `*.vc.{{< meta agency.domain >}}` | all video conferencing endpoints | deeper labels |
