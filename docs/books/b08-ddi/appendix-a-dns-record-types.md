@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this appendix
-A catalog of about twenty DNS record types, grouped by function, with the standard that defines each and what goes wrong when the record differs across DNS surfaces; a matrix that summarizes how each type relates to DNSSEC, PKI, split-brain risk, threat defense and routing; the integrations any DDI platform needs; and a glossary of the book's terms. It is meant to stand alone as a reference.
+A catalog of about twenty DNS record types, grouped by function, the public records a Microsoft 365 tenant publishes, with the standard that defines each and what goes wrong when the record differs across DNS surfaces; a matrix that summarizes how each type relates to DNSSEC, PKI, split-brain risk, threat defense and routing; the integrations any DDI platform needs; and a glossary of the book's terms. It is meant to stand alone as a reference.
 :::
 
 ## How to read the catalog
@@ -86,6 +86,27 @@ Email authentication is published almost entirely in TXT records (plus HTTPS for
 - **DMARC (RFC 9989).** A TXT record at `_dmarc.<domain>` tells receivers what to do when SPF and DKIM alignment fail (`none`, `quarantine` or `reject`) and where to send reports. RFC 9989 (May 2026) obsoletes RFC 7489 and RFC 9091; it removes the `pct` tag and replaces Public Suffix List lookups with a DNS tree walk to find the organizational domain. Aggregate and failure reporting moved to companion RFCs 9990 and 9991.[^aA-rfc9989] CISA BOD 18-01 required agencies to publish DMARC on all second-level domains and to reach `p=reject` on all second-level domains and mail-sending hosts by October 16, 2018.[^aA-bod1801] Aggregate reports are how an agency discovers who is sending mail as its domain, including spoofers.
 - **BIMI (Internet-Draft, not an RFC).** Brand Indicators for Message Identification publishes a TXT record at `<selector>._bimi.<domain>` (`default._bimi` by default) pointing to a logo and, optionally, an evidence document such as a Verified Mark Certificate or Common Mark Certificate. The draft requires DMARC enforcement (`quarantine` or `reject`) on both the organizational domain and the From domain. It is an individual Internet-Draft (revision 15, October 2026) with "no formal standing" in the IETF standards process.[^aA-bimi] Treat it as an industry specification, not a federal requirement.
 - **MTA-STS (RFC 8461).** A TXT record at `_mta-sts.<domain>` plus a policy file at `https://mta-sts.<domain>/.well-known/mta-sts.txt` tell sending servers to require TLS when delivering to the domain, with modes `enforce`, `testing` and `none`. The policy host must present a valid certificate, and in `enforce` mode the MX hosts must too.[^aA-rfc8461] MTA-STS therefore adds both a web-server dependency and a PKI dependency to mail delivery.
+
+## The Microsoft 365 public record set
+
+A GCC Moderate tenant publishes the same public records for each custom domain as a commercial tenant. Microsoft's DNS-record pages are published only in Worldwide and 21Vianet versions and don't name GCC; the Worldwide endpoint list is the one Microsoft says applies to plans including GCC,[^aA-m365ww] so the Worldwide record set is the one to expect. Take the exact values from the tenant's own admin center (**Settings > Domains**, then the domain's DNS records), which Microsoft says to copy from; the patterns below are what to check them against.[^aA-m365connect] These records belong at the public apex in the external view, change-controlled and static ([Chapter 08](08-reference-architecture.md)).
+
+| Purpose | Name | Type | Value pattern | Source |
+|---|---|---|---|---|
+| Domain verification | `@` | TXT | `MS=ms<number>`, from the domain setup wizard | [^aA-m365dns] |
+| Mail delivery | `@` | MX | `<MX token>.mail.protection.outlook.com`, TTL 3600 | [^aA-m365dns] |
+| Mail client discovery | `autodiscover` | CNAME | `autodiscover.outlook.com` | [^aA-m365dns] |
+| SPF | `@` | TXT | `v=spf1 include:spf.protection.outlook.com -all`, merged into the domain's one SPF record ([above](#email-authentication-records)) | [^aA-m365dns] |
+| DKIM | `selector1._domainkey`, `selector2._domainkey` | CNAME | Values from the admin center | [^aA-m365connect] |
+| DMARC | `_dmarc` | TXT | The agency's policy ([above](#email-authentication-records)) | — |
+| Teams federation | `_sipfederationtls._tcp` | SRV | `sipfed.online.lync.com`, port 5061, priority 100, weight 1 | [^aA-m365dns] |
+| Teams sign-in (Skype for Business Online heritage) | `_sip._tls` | SRV | `sipdir.online.lync.com`, port 443 | [^aA-m365windns] |
+| Teams sign-in (Skype for Business Online heritage) | `sip` | CNAME | `sipdir.online.lync.com` | [^aA-m365windns] |
+| Teams client discovery (Skype for Business Online heritage) | `lyncdiscover` | CNAME | `webdir.online.lync.com` | [^aA-m365windns][^aA-teamsonly] |
+| Device registration (Microsoft Entra) | `enterpriseregistration` | CNAME | `enterpriseregistration.windows.net` | [^aA-m365connect] |
+| Device enrollment (Intune) | `enterpriseenrollment` | CNAME | `enterpriseenrollment-s.manage.microsoft.com` | [^aA-m365connect] |
+
+Microsoft's pages disagree about the three Skype for Business Online heritage records. The reference list of external records gives only the federation SRV record for a tenant in Teams Only mode.[^aA-m365dns] The Windows DNS setup page still lists `_sip._tls`, `sip` and `lyncdiscover` under Teams,[^aA-m365windns] and Microsoft's troubleshooting guidance for switching a tenant to Teams Only says `lyncdiscover` must point to Microsoft 365 for every SIP-enabled domain.[^aA-teamsonly] The workbook's recommended position is to publish all three alongside the federation record until Microsoft's pages agree: they point only at Microsoft 365, and a missing `lyncdiscover` record can block the switch to Teams Only. The agency decides.
 
 ## Modern service binding records
 
@@ -217,3 +238,8 @@ Every change to DNS records, DHCP scopes, IPAM allocations and policy objects sh
 [^aA-ib-pan]: Infoblox, *PAN Firewall & Infoblox NIOS Outbound API Integration*, deployment guide, December 2023, <https://infoblox.com/resources/deployment-guides/infoblox-nios-integration-with-palo-alto-networks-firewall> (accessed Oct 20, 2026). Third-party source.
 [^aA-ib-tenable]: Infoblox, *Tenable.io + Infoblox NIOS Outbound API Integration*, deployment guide, <https://infoblox.com/resources/deployment-guides/integration-with-tenable-io> (accessed Oct 20, 2026). Third-party source.
 [^aA-53]: NIST, SP 800-53 Rev. 5, *Security and Privacy Controls for Information Systems and Organizations* (Release 5.2.0), CM-3, Configuration Change Control, <https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final>; control text checked against NIST's OSCAL Rev. 5 catalog, <https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5> (both accessed Oct 20, 2026).
+[^aA-m365ww]: Microsoft Learn, "Microsoft 365 URLs and IP address ranges" (Microsoft 365 Worldwide, including GCC), <https://learn.microsoft.com/en-us/microsoft-365/enterprise/urls-and-ip-address-ranges> (accessed Dec 14, 2026).
+[^aA-m365dns]: Microsoft Learn, "External Domain Name System records for Microsoft 365," <https://learn.microsoft.com/en-us/microsoft-365/enterprise/external-domain-name-system-records> (accessed Dec 14, 2026).
+[^aA-m365connect]: Microsoft Learn, "Connect your domain by adding DNS records," <https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-with-domains/create-dns-records-at-any-dns-hosting-provider> (accessed Dec 14, 2026).
+[^aA-m365windns]: Microsoft Learn, "Create DNS records for Microsoft using Windows-based DNS," <https://learn.microsoft.com/en-us/microsoft-365/admin/dns/create-dns-records-using-windows-based-dns> (accessed Dec 14, 2026).
+[^aA-teamsonly]: Microsoft Learn, "Unable to switch a tenant to Teams Only mode," <https://learn.microsoft.com/en-us/troubleshoot/microsoftteams/teams-administration/cannot-switch-to-teams-only-mode> (accessed Dec 14, 2026).
