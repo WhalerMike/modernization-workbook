@@ -34,6 +34,25 @@ Checked 2026-10-20 against CISA, Microsoft Learn (Learn MCP), AWS documentation,
 | 27 | INR Worldwide commercial only; not GCC-Moderate | Comparison table | verified (WP 10.3 column header grouped GCC-Moderate with the federal clouds correctly for INR; table re-cut by authorization level) | c08-inr |
 | 28 | WP 9.2 M365 optimization via direct breakout and application-aware routing | Comparison table | cross-referenced to Ch05, not re-stated | Ch05 |
 | 29 | WP Appendix B open questions Q1–Q6 | Questions to settle with vendors | carried, vendor-neutral; Q1 status updated with verified Endpoint behavior; Q2 status updated (limits published, private-endpoint effect not) | c08-ibxendpoint, Ch07 |
+| 30 | Subdomain as a policy unit (one owner, boundary, policy set) | Subdomains as a policy unit | restated-as-design (editor's decision, Dec 13, 2026) | — |
+| 31 | FPKI CP v2.13 §3.1.1.2: wildcard within one application, cloud service or system accreditation boundary; not across distinct application platforms; evidence of scope; third-level wildcard allowed for a name dedicated to one application; §3.2.3.2 no wildcard directly left of an agency name | Subdomains as a policy unit; certificate table | verified 2026-12-14 (text extracted from the idmanagement.gov PDF); corrects the draft's "third-level wildcards prohibited" | c08-fpki |
+| 32 | Federal Public Trust TLS CP v1.3 §3.2.2.6 refuses `*.gov`; §4.2.1 CAA checked before .gov issuance | Subdomains as a policy unit; certificate table | verified 2026-12-14 (devicepki URL redirects to idmanagement.gov) | c08-fptls |
+| 33 | SP 800-81r3: internal/external separation and names (§5.3), dynamic updates (§3.3), transfers (§3.1.1), SRV as reconnaissance (§3.5.1), delegation and dangling (§3.2.1, §3.6) | Subdomains as a policy unit | carried from the Dec 4 subdomain research; section numbers not re-opened on Dec 14 | c08-nist81 |
+| 34 | Microsoft AD naming: registered name with AD as a subdomain | Label rules | carried from the Dec 4 research | c08-adname |
+| 35 | HSTS preload of .gov with includeSubDomains forces valid HTTPS on internal names under the apex | Label rules | inference, labeled as such in the text | — |
+| 36 | NSA ALPACA CSI: key storage secured to all covered applications' requirements; per-application certificates, wildcard acceptable on a routing proxy; SNI filtering at gateway or WAF | Certificate table | verified 2026-12-14 against a copy carrying NSA's document number U/OO/190416-21; media.defense.gov and nsa.gov refused automated reads, so not confirmed at the publisher | c08-alpaca |
+| 37 | RFC 8659 issuewild with no issuer forbids wildcard issuance | Certificate table | verified by inference (§4.2, §4.3) | Appendix A |
+| 38 | ACM and Application Gateway: `*.zone` doesn't cover the apex | Certificate table | verified 2026-12-14 (Application Gateway page speaks to listener host names) | c08-acm; c08-appgw |
+| 39 | Infoblox RPZs ordered per view; rules per name | Firewall table | verified 2026-12-13 | c08-ibxrpz |
+| 40 | Azure DNS resolver policy: priority order, parent covers subdomains, same-region links, one policy per VNet | Firewall table | verified 2026-12-14 | c08-azrp |
+| 41 | Route 53 DNS Firewall wildcards and redirection-chain inspection; VPC ID absent from logs only through Profiles | Firewall table | verified 2026-12-14; corrects the draft's "a shared rule group doesn't log which VPC asked" | c08-r53fw; c08-r53ql |
+| 42 | Azure Firewall application rules: Host for HTTP, SNI only for HTTPS; `*.contoso.com` doesn't match `contoso.com` | Firewall table | verified 2026-12-14; the draft's "SNI is unverified without TLS inspection" isn't stated by Learn and was dropped | c08-azfwrules; c08-azfwfaq |
+| 43 | Azure Firewall network-rule FQDNs need DNS proxy; wildcards only in West Central US, East Asia, UK South | Firewall table | verified 2026-12-14 | c08-azfwfqdn |
+| 44 | AWS Network Firewall `.example.com` semantics, SNI/Host, resolved-domain target, HOME_NET, manipulation warning | Firewall table | verified 2026-12-14; "HTTP/S only" qualified | c08-anfw |
+| 45 | PAN-OS `*` and `^`; FQDN objects take no wildcards | Firewall table | verified 2026-12-14 (FQDN point from the vendor KB, not the admin guide) | c08-panurl; c08-panfqdn |
+| 46 | Route 53 Profiles share zones, rules, firewall groups; 300 VPCs per zone; first matching Profile wins, then most specific against VPC settings | Private DNS by cloud | verified 2026-12-14; corrects the draft | c08-r53profiles |
+| 47 | No fallback to parent zone; Route 53 public fallback per private zone; Azure fallback only on privatelink zones | Private DNS by cloud | verified 2026-12-14; corrects the draft's "no fallback" | c08-r53pvt; c08-aznx |
+| 48 | Universal DDI can't create private zones; simple-routing records only; Split View/Consolidate fixed after discovery | Private DNS by cloud | verified 2026-12-14 | c08-ibxsync |
 
 ## 2. Carry-forward ledger
 

@@ -1,6 +1,6 @@
 ---
 title: "Chapter 08 — Reference Architecture and the Five Critical Decisions"
-description: "The end-to-end governed resolution path, the five configuration decisions that carry most of its operational risk and how to check each one, the components of a DDI policy plane, the move from per-cloud syncs to one authoritative state, how the design changes across commercial and federal clouds, and the questions still open with vendors."
+description: "The end-to-end governed resolution path, the five configuration decisions that carry most of its operational risk and how to check each one, the components of a DDI policy plane, the move from per-cloud syncs to one authoritative state, how the design changes across commercial and federal clouds, and the naming rules that make a subdomain a policy unit, the questions still open with vendors."
 doc-type: workbook-chapter
 audience: [Executive, Technical, Customer]
 family: b08-ddi
@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-The governed resolution path from the branch edge to the per-cloud private zones, and the five configuration decisions that carry most of its operational risk, each with the check to run before the next change. What a DDI policy plane is made of and how it relates to the cloud DNS services it governs. The target operating model for agencies that already copy records into every cloud, how the design differs between commercial and federal clouds, and the vendor questions that are still open.
+The governed resolution path from the branch edge to the per-cloud private zones, and the five configuration decisions that carry most of its operational risk, each with the check to run before the next change. What a DDI policy plane is made of and how it relates to the cloud DNS services it governs. How to structure the namespace so a subdomain stands for one owner, one boundary and one policy set. The target operating model for agencies that already copy records into every cloud, how the design differs between commercial and federal clouds, and the vendor questions that are still open.
 :::
 
 ## The end-to-end resolution flow and five decisions
@@ -68,6 +68,80 @@ SRV records, conditional forwarders and namespace delegations held in AD DNS are
 PKI validation endpoints must resolve consistently from on-premises, every cloud and every branch (Chapter 06). OCSP and CRL names that exist only in AD DNS today must be published in the policy plane with forwarding that makes them reachable from cloud-originated queries; otherwise certificate validation fails in the cloud while it succeeds on premises, and the failure looks like a certificate problem.
 
 - **Check:** resolve every OCSP responder and CRL distribution point named in the agency's issuing CA certificates from each origin, and fetch one response from each.
+
+## Subdomains as a policy unit
+
+The five decisions govern how a query travels. This section governs what the names mean, because every control that is written against a name inherits the structure of the namespace. The workbook's recommended position is **one subdomain for one owner, one authorization boundary and one policy set.** A subdomain isn't a security boundary by itself. It becomes one only where a control is bound to it: a certificate whose scope stops at that subdomain, a response policy rule, a Layer 7 firewall rule, a DNS view, or a dynamic-update and zone-transfer permission. When the namespace lines up with boundaries that already exist (authorization boundaries, environments, clouds), each of those controls can be written once, against a name. The agency decides how far to apply it.
+
+The federal anchor is the Federal PKI Common Policy, which already ties certificate scope to the system boundary. A wildcard may cover only subdomains within one application, cloud service or system accreditation boundary, and must not be used in subdomains that host more than one distinct application platform. The agency must show evidence of that scope before requesting one, and a wildcard can't sit directly to the left of an agency's own name, so `*.[agency].gov` isn't allowed; a third-level wildcard for a name dedicated to one application, such as `*.[application].gov`, can be.[^c08-fpki] The Federal Public Trust TLS policy has its CAs refuse `*.gov` outright and check CAA records before issuing for any .gov name.[^c08-fptls] NIST SP 800-81r3 supplies the DNS hygiene around the names: separate internal and external servers, different names for internal and external zones, restricted dynamic updates and transfers, delegation checks and dangling-record cleanup.[^c08-nist81] Neither source prescribes subdomains as a policy unit; that is the workbook's design built on them.
+
+### Order the labels by what controls bind to
+
+| Axis | Where the label goes | Why there | Example |
+|---|---|---|---|
+| **System** (authorization boundary) | First label under the apex | Certificate scope, ownership, change approval and delegation all follow the boundary | `grants.agency.example` |
+| **Environment** | Under the system | Production and non-production are usually separate boundaries with separate policies | `test.grants.agency.example` |
+| **Platform** (cloud) | Internal namespace only | Resolution authority has to follow the platform that answers ([Chapter 07](07-cloud-private-endpoints-and-ipam.md)) | `grants.azure.int.agency.example` |
+| **Geography** | Only where a region carries its own certificate, policy or routing | A region label is a residency or containment scope, and every extra label adds split-brain exposure ([Chapter 06](06-dns-identity-and-dnssec.md#geographic-scoping-wildcards-sans-and-name-constraints)) | `app.eastus.agency.example` |
+| **Function** (`api`, `auth`, `vc`, `mgmt`) | Only where one platform serves the whole function | A function label spans many systems unless one gateway or proxy terminates it | `vc.agency.example` for one conferencing platform |
+
+- **Keep the apex minimal and signed.** The public apex holds only what must be public: web, mail, domain-verification TXT records and the Microsoft 365 records.
+- **Use a distinct internal name.** SP 800-81r3 recommends different names for internal and external zones,[^c08-nist81] and Microsoft's Active Directory naming guidance is a registered name with AD as a subdomain, such as `corp.agency.example`.[^c08-adname] Because .gov domains are HSTS-preloaded with `includeSubDomains` under M-22-09, an internal name under the public .gov apex has to serve valid HTTPS; that follows from how preloading works rather than from a stated rule.
+- **Keep depth shallow.** A certificate wildcard matches exactly one label ([Chapter 06](06-dns-identity-and-dnssec.md#geographic-scoping-wildcards-sans-and-name-constraints)), so three or four labels below the apex keep wildcards usable.
+
+### Where service records live
+
+SRV, MX, TXT and TLSA records map an estate for anyone who can read them; SP 800-81r3 treats them as reconnaissance data.[^c08-nist81] Segregate them by who may see them, who may write them and where they resolve.
+
+| Record set | Where it lives | Who writes it | Who can see it |
+|---|---|---|---|
+| **AD locator** (`_msdcs`, `_sites`, `_tcp`, `_udp`, `DomainDnsZones`, `ForestDnsZones`) | Internal namespace only, under the AD domain; [Chapter 04](04-active-directory-dns-departure.md) has the two ways to host them | Domain controllers only, by secure dynamic update (GSS-TSIG) | Internal view only; transfers only to named secondaries |
+| **Microsoft 365** (verification, autodiscover, MX, SPF, DKIM, DMARC, Teams federation) | Public apex | Change-controlled, static | External view: they are meant to be public |
+| **Unified communications** (SIP, H.323, conferencing SRV) | Its own subdomain, such as `vc.agency.example` | Change-controlled, static | Public SRV only for federation and interoperability; internal SRV in the internal view |
+| **Workload service discovery** (SRV per application) | Under the system's subdomain | The system's pipeline, with a TSIG key scoped to that subdomain | Internal view |
+
+Following SP 800-81r3,[^c08-nist81] zones that accept dynamic updates are kept apart from static zones on dedicated hidden primaries; each dynamic subdomain names its allowed update senders (domain controller accounts for AD, the DHCP server's dedicated credentials for client records as in [Chapter 04](04-active-directory-dns-departure.md#secure-dynamic-updates-and-the-dhcp-server), one pipeline TSIG key per system); and zone transfers are limited by access list to named secondaries, authenticated with TSIG or carried over TLS.
+
+### Certificates by subdomain
+
+| Rule | Source |
+|---|---|
+| No apex wildcard. For .gov it isn't allowed at all | Federal PKI Common Policy;[^c08-fpki] Federal Public Trust TLS policy[^c08-fptls] |
+| A wildcard covers one system boundary, and every place its private key is stored is secured to the level all the applications it covers require | Federal PKI Common Policy;[^c08-fpki] NSA[^c08-alpaca] |
+| Prefer one certificate per application. A wildcard is acceptable on a gateway or proxy that routes for the applications behind it | NSA[^c08-alpaca] |
+| Turn on SNI filtering at the application gateway or web application firewall in front of servers that share a certificate | NSA[^c08-alpaca] |
+| Publish CAA per zone, and `issuewild ";"` on zones that must never receive a wildcard | RFC 8659 ([Appendix A](appendix-a-dns-record-types.md)) |
+| ACME `dns-01` makes the zone the issuance gate, so only the system's pipeline may write `_acme-challenge` in its subdomain | [Chapter 06](06-dns-identity-and-dnssec.md) |
+| `*.zone` never covers the apex. Request both names when both are needed | AWS Certificate Manager;[^c08-acm] Application Gateway host names[^c08-appgw] |
+
+### Firewall and filter rules by subdomain
+
+A subdomain is a reliable selector at the DNS layer and at Layer 7. It is a weak one at Layers 3 and 4, where a name becomes IP addresses that other names may share.
+
+| Device or service | How it matches a subdomain | Limits |
+|---|---|---|
+| **DDI response policy zones** | Rules per name; RPZs are assigned and ordered per DNS view[^c08-ibxrpz] | Apply only at the resolver that answers, so clients must not bypass it ([Chapter 02](02-split-brain-dns.md), [Chapter 05](05-edge-interception-and-bypass.md)) |
+| **Azure DNS resolver policy** | Domain lists in priority order; a rule on a parent domain applies to its subdomains[^c08-azrp] | Links only to virtual networks in its own region, one policy per network |
+| **Route 53 Resolver DNS Firewall** | Domain lists with `*.example.com` entries, listed beside `example.com`; inspects the whole CNAME chain by default[^c08-r53fw] | Query logs carry the VPC ID, except when logging is applied through a Route 53 Profile[^c08-r53ql] |
+| **Azure Firewall application rules** | Host header for HTTP, SNI only for HTTPS; wildcards allowed[^c08-azfwrules] | `*.contoso.com` doesn't match `contoso.com`[^c08-azfwfaq] |
+| **Azure Firewall network rules** | FQDNs resolved to addresses; needs the firewall's DNS proxy[^c08-azfwfqdn] | Wildcard FQDNs work only in West Central US, East Asia and UK South, so use application rules in US regions[^c08-azfwfqdn] |
+| **AWS Network Firewall** | `.example.com` matches the name and all its subdomains, by SNI for HTTPS and Host for HTTP; a resolved-domain target covers other protocols[^c08-anfw] | AWS warns that SNI and Host values can be manipulated; a central firewall's `HOME_NET` must include the spoke ranges[^c08-anfw] |
+| **Palo Alto Networks firewalls** | Custom URL categories: `*` matches one or more labels, `^` exactly one[^c08-panurl] | `*.example.com` doesn't match `example.com`; FQDN address objects take no wildcards[^c08-panfqdn] |
+
+- **Write policy at the DNS layer first.** It is the one place every protocol passes through. Add Layer 7 rules for HTTP and HTTPS on top.
+- **List the apex explicitly.** Most products' `*.zone` excludes it.
+- **Resolve through the agency resolver and the right view.** An FQDN object enforces whatever answer the firewall itself receives.
+- **Keep segmentation and identity as the actual boundary.** The subdomain is how that boundary gets a name, not a substitute for it.
+
+### Private DNS by cloud
+
+- **The agency's own names get one child zone per cloud,** such as `azure.int.agency.example` and `aws.int.agency.example`, each authoritative in its cloud, with the DDI platform holding the parent and the internal view. The parent forwards to each cloud's inbound resolver endpoint, never delegates to it (Decision 3; [Chapter 07](07-cloud-private-endpoints-and-ipam.md)).
+- **Route 53 Profiles** share private hosted zones, Resolver rules and DNS Firewall rule groups across many VPCs; a single private hosted zone is limited to 300 VPC associations. When Profiles overlap, the first Profile in priority order that matches wins even if a later one is more specific, and that answer is then compared with the VPC's own settings, where the most specific name wins.[^c08-r53profiles]
+- **A missing record in the most specific private zone is NXDOMAIN.** Route 53 doesn't fall back to the parent zone unless public fallback is turned on for that private zone, and Azure offers fallback only on `privatelink` zones.[^c08-r53pvt][^c08-aznx] [Chapter 06](06-dns-identity-and-dnssec.md) calls this geographic split-brain; monitor for NXDOMAIN, not only wrong answers.
+- **DDI cloud sync has limits.** Infoblox's Universal DDI, for example, can't create Azure or Route 53 private zones, syncs only simple-routing records, and the Split View or Consolidate choice can't be changed after discovery is configured.[^c08-ibxsync] Create the zones in code and let the DDI platform import them.
+- **Provider service names aren't split by cloud; they're centralized.** `privatelink` zones are Microsoft's names, not the agency's, and are held once in the connectivity subscription ([Chapter 09](09-who-owns-dns.md)).
+
+The subdomain's owner is the system owner, and high-impact changes (NS and DS, SRV and `_msdcs`, wildcards, response policy) go to the DNS service owner ([Chapter 09](09-who-owns-dns.md)). Retiring a system removes its delegation and zone data together, and stale and dangling records are cleaned up as [Chapter 11](11-operating-the-control-plane.md#record-hygiene) describes.
 
 ## What a DDI policy plane is made of
 
@@ -136,6 +210,7 @@ Some behaviors that the five decisions depend on are not documented by any vendo
 2. Five decisions carry most of the operational risk; each fails silently and needs a check in the running configuration.
 3. Cloud DNS services become consumers of one authoritative state, not independently authored sources; the policy plane overlays them rather than replacing them.
 4. Authorization, not architecture, is what changes between commercial and federal clouds.
+5. A subdomain is a policy unit only where controls are bound to it: one owner, one authorization boundary and one policy set per subdomain lets certificates, DNS and Layer 7 rules be written once against a name.
 :::
 
 ::: {.callout-tip}
@@ -154,3 +229,24 @@ Some behaviors that the five decisions depend on are not documented by any vendo
 [^c08-azpezones]: Microsoft Learn, "Azure Private Endpoint private DNS zone values," <https://learn.microsoft.com/azure/private-link/private-endpoint-dns> (accessed Oct 20, 2026).
 [^c08-awsipam]: AWS, "Amazon VPC IPAM automates IP assignments from Infoblox IPAM," What's New, November 17, 2025, <https://aws.amazon.com/about-aws/whats-new/2025/11/amazon-vpc-ipam-automates-ip-from-infoblox/> (accessed Oct 20, 2026).
 [^c08-inr]: Microsoft Learn, "Microsoft 365 informed network routing," <https://learn.microsoft.com/microsoft-365/enterprise/office-365-network-mac-perf-cpe> (accessed Oct 20, 2026).
+[^c08-fpki]: Federal PKI, *X.509 Certificate Policy for the U.S. Federal PKI Common Policy Framework*, v2.13, December 16, 2025, §3.1.1.2 (wildcards in subject alternative names) and §3.2.3.2, <https://www.idmanagement.gov/docs/fpki-x509-cert-policy-common.pdf> (accessed Dec 14, 2026).
+[^c08-fptls]: Federal PKI, *U.S. Federal Public Trust TLS PKI Certificate Policy*, v1.3, May 18, 2026, §3.2.2.6 (wildcard domain validation; `*.gov` refused) and §4.2.1 (CAA checked before issuance for .gov), <https://www.idmanagement.gov/docs/us-federal-public-trust-tls-cp.pdf> (accessed Dec 14, 2026).
+[^c08-nist81]: NIST SP 800-81r3, *Secure Domain Name System (DNS) Deployment Guide*, March 2026, §3.1.1 (zone transfers), §3.2.1 and §3.6 (delegation checks, dangling records), §3.3 (dynamic updates), §3.5.1 (service records as reconnaissance data), §5.3 (internal and external names), <https://csrc.nist.gov/pubs/sp/800/81/r3/final> (accessed Dec 14, 2026).
+[^c08-adname]: Microsoft Learn, "Deployment and operation of Active Directory domains," <https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/deployment-operation-ad-domains> (accessed Dec 14, 2026).
+[^c08-alpaca]: National Security Agency, Cybersecurity Information Sheet "Avoid Dangers of Wildcard TLS Certificates and the ALPACA Technique," U/OO/190416-21, October 2021, <https://media.defense.gov/2021/Oct/07/2002869955/-1/-1/0/CSI_AVOID%20DANGERS%20OF%20WILDCARD%20TLS%20CERTIFICATES%20AND%20THE%20ALPACA%20TECHNIQUE_211007.PDF> (accessed Dec 14, 2026).
+[^c08-acm]: AWS, *AWS Certificate Manager User Guide*, "AWS Certificate Manager public certificate characteristics and limitations" (a wildcard protects only subdomains, not the apex), <https://docs.aws.amazon.com/acm/latest/userguide/acm-certificate.html> (accessed Dec 14, 2026).
+[^c08-appgw]: Microsoft Learn, "Hosting multiple sites on Azure Application Gateway" (`*.contoso.com` doesn't match `contoso.com`), <https://learn.microsoft.com/en-us/azure/application-gateway/multiple-site-overview> (accessed Dec 14, 2026).
+[^c08-ibxrpz]: **Third-party source (vendor).** Infoblox NIOS 9.0 documentation, "Managing RPZs" (order of RPZs in each view) and "Configuring Rules for RPZs" (each rule matches a host name, domain name or IP address), <https://docs.infoblox.com/space/nios90/280402532> and <https://docs.infoblox.com/space/nios90/280269891> (accessed Dec 14, 2026).
+[^c08-azrp]: Microsoft Learn, "DNS resolver policy," <https://learn.microsoft.com/en-us/azure/dns/dns-security-policy> (accessed Dec 14, 2026).
+[^c08-r53fw]: AWS, *Amazon Route 53 Developer Guide*, "Managing your own domain lists" and "Rule settings in DNS Firewall" (redirection chain inspection), <https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-user-managed-domain-lists.html> and <https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-dns-firewall-rule-settings.html> (accessed Dec 14, 2026).
+[^c08-r53ql]: AWS, *Amazon Route 53 Developer Guide*, "Values that appear in VPC Resolver query logs," <https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver-query-logs-format.html> (accessed Dec 14, 2026).
+[^c08-azfwrules]: Microsoft Learn, "Azure Firewall rule processing logic," <https://learn.microsoft.com/en-us/azure/firewall/rule-processing> (accessed Dec 14, 2026).
+[^c08-azfwfaq]: Microsoft Learn, "Azure Firewall FAQ," <https://learn.microsoft.com/en-us/azure/firewall/firewall-faq> (accessed Dec 14, 2026).
+[^c08-azfwfqdn]: Microsoft Learn, "Azure Firewall FQDN filtering in network rules," <https://learn.microsoft.com/en-us/azure/firewall/fqdn-filtering-network-rules> (accessed Dec 14, 2026).
+[^c08-anfw]: AWS, *AWS Network Firewall Developer Guide*, "Stateful domain list rule groups in AWS Network Firewall," <https://docs.aws.amazon.com/network-firewall/latest/developerguide/stateful-rule-groups-domain-names.html> (accessed Dec 14, 2026).
+[^c08-panurl]: **Third-party source (vendor).** Palo Alto Networks, "Guidelines for URL Category Exceptions," <https://docs.paloaltonetworks.com/advanced-url-filtering/administration/configuring-url-filtering/url-category-exceptions/guidelines-for-url-category-exceptions> (accessed Dec 14, 2026).
+[^c08-panfqdn]: **Third-party source (vendor knowledge base).** Palo Alto Networks, "DotW: FQDN Policy," <https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClRfCAK> (accessed Dec 14, 2026).
+[^c08-r53profiles]: AWS, *Amazon Route 53 Developer Guide*, "What are Amazon Route 53 Profiles?" and "Quotas" (300 VPC associations per private hosted zone), <https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/profiles.html> and <https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/DNSLimitations.html> (accessed Dec 14, 2026).
+[^c08-r53pvt]: AWS, *Amazon Route 53 Developer Guide*, "Considerations when working with a private hosted zone," <https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zone-private-considerations.html> (accessed Dec 14, 2026).
+[^c08-aznx]: Microsoft Learn, "Troubleshoot NXDOMAIN from a Private DNS zone" (fallback to internet resolution on `privatelink` zones), <https://learn.microsoft.com/en-us/troubleshoot/azure/dns/troubleshoot-private-dns-zone-override-nxdomain> (accessed Dec 14, 2026).
+[^c08-ibxsync]: **Third-party source (vendor).** Infoblox Universal DDI documentation, "Amazon Web Services Integration," "Microsoft Azure Integration" and "Enabling Split View," <https://infoblox-docs.atlassian.net/wiki/spaces/BloxOneDDI/pages/186400623>, <https://docs.infoblox.com/space/BloxOneDDI/365429893> and <https://infoblox-docs.atlassian.net/wiki/spaces/BloxOneDDI/pages/444039264/Enabling+Split+View> (accessed Dec 14, 2026).
