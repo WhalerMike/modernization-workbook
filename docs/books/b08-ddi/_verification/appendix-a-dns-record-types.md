@@ -172,3 +172,15 @@ Re-checked after the weekly source watch (issue #299, week of November 2, 2026) 
 | Claim | Where | Verdict | Source |
 |---|---|---|---|
 | Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |
+
+## Added December 14, 2026: the Microsoft 365 public record set
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Learn's DNS-record pages exist only in Worldwide and 21Vianet versions and don't name GCC; the Worldwide endpoint list applies to plans including GCC | Microsoft 365 public record set | verified; that GCC uses the Worldwide record set is an inference from the endpoint list, stated as such | aA-m365ww; aA-m365dns |
+| Verification TXT, MX `<token>.mail.protection.outlook.com` (TTL 3600), autodiscover CNAME, SPF include, `_sipfederationtls` SRV to sipfed.online.lync.com 5061 (100/1) | Record table | verified | aA-m365dns |
+| DKIM selector CNAMEs from the admin center; enterpriseregistration and enterpriseenrollment CNAMEs; copy values from the admin center | Record table | verified | aA-m365connect |
+| `_sip._tls` SRV 443, `sip` and `lyncdiscover` CNAMEs listed under Teams | Record table | verified | aA-m365windns |
+| `lyncdiscover` must point to Microsoft 365 for every SIP-enabled domain before switching to Teams Only | Record table, paragraph | verified | aA-teamsonly |
+| Learn pages disagree on Teams-only records; publish all three heritage records | Paragraph | restated-as-design (editor's decision, Dec 14, 2026) | — |
+
