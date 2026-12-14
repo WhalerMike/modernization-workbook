@@ -379,12 +379,12 @@ The following hierarchy applies five patterns — functional, geographic, enviro
 
 ```
 {{< meta agency.domain >}}                           (root — public, DNSSEC-signed, minimal records)
-├── internal.{{< meta agency.domain >}}              (split-view — private resolution only, never public)
-│   ├── vmw.internal.{{< meta agency.domain >}}     (VMware VCF on-premises workloads)
-│   ├── azure.internal.{{< meta agency.domain >}}   (Azure private endpoints, Arc-enrolled servers)
-│   ├── aws.internal.{{< meta agency.domain >}}     (AWS GovCloud VPC workloads)
-│   ├── oci.internal.{{< meta agency.domain >}}     (Oracle OCI / OPM HRIT resources)
-│   └── mgmt.internal.{{< meta agency.domain >}}    (management interfaces: switches, firewalls, BMCs, hypervisors; privileged access paths only)
+├── int.{{< meta agency.domain >}}                   (split-view — private resolution only, never public)
+│   ├── vmw.int.{{< meta agency.domain >}}          (VMware VCF on-premises workloads)
+│   ├── azure.int.{{< meta agency.domain >}}        (Azure private endpoints, Arc-enrolled servers)
+│   ├── aws.int.{{< meta agency.domain >}}          (AWS GovCloud VPC workloads)
+│   ├── oci.int.{{< meta agency.domain >}}          (Oracle OCI / OPM HRIT resources)
+│   └── mgmt.int.{{< meta agency.domain >}}         (management interfaces: switches, firewalls, BMCs, hypervisors; privileged access paths only)
 ├── api.{{< meta agency.domain >}}                   (backend services — split-view or public)
 │   ├── prod.api.{{< meta agency.domain >}}
 │   └── staging.api.{{< meta agency.domain >}}
@@ -393,7 +393,7 @@ The following hierarchy applies five patterns — functional, geographic, enviro
 └── mon.{{< meta agency.domain >}}                   (monitoring — ThousandEyes, Azure Monitor)
 ```
 
-*Figure description (image not included; the opening of the description was not preserved):* … as root with five functional first-level subdomains: internal (split-view, green), api, auth, vc (blue), and mgmt (orange, admin-only). The figure predates the move of `mgmt` into the internal namespace: management interfaces resolve only internally, Intune enrollment needs only the `enterpriseenrollment` record at the public apex, and Arc-enabled servers connect out to Azure's own endpoints ([Book 08, Chapter 08](../books/b08-ddi/08-reference-architecture.md#where-each-kind-of-identity-lives)). Each L1 zone shows its wildcard cert scope, DNS view assignment, and RPZ policy. Sub-zone pills under internal show cloud platforms vmw/azure/aws/oci; under api show env tiers prod/staging; under vc show geographic nodes us-east and teamsconn.
+*Figure description (image not included; the opening of the description was not preserved):* … as root with five functional first-level subdomains: internal (split-view, green), api, auth, vc (blue), and mgmt (orange, admin-only). The figure predates the move of `mgmt` into the internal namespace and the rename of the internal label from `internal` to `int`: management interfaces resolve only internally, Intune enrollment needs only the `enterpriseenrollment` record at the public apex, and Arc-enabled servers connect out to Azure's own endpoints ([Book 08, Chapter 08](../books/b08-ddi/08-reference-architecture.md#where-each-kind-of-identity-lives)). Each L1 zone shows its wildcard cert scope, DNS view assignment, and RPZ policy. Sub-zone pills under internal show cloud platforms vmw/azure/aws/oci; under api show env tiers prod/staging; under vc show geographic nodes us-east and teamsconn.
 
 **Depth guideline:** Prefer three labels or fewer. `prod.api.{{< meta agency.domain >}}` is preferable to `us-east.prod.api.{{< meta agency.domain >}}` unless geography carries an independent operational meaning (separate certificate, separate RPZ policy, separate routing). Each additional label multiplies certificate scope complexity and diagnostic friction.
 
@@ -405,12 +405,12 @@ The namespace structure directly determines certificate coverage. Each functiona
 |---|---|---|
 | `*.{{< meta agency.domain >}}` | **Not issued.** The Federal PKI Common Policy doesn't allow a wildcard directly to the left of the agency's own name, such as `*.[agency].gov`, and limits a wildcard to one application, cloud service or system boundary. `api`, `vc` and `auth` get their own certificates | — |
 | `*.api.{{< meta agency.domain >}}` | `prod.api.{{< meta agency.domain >}}`, `staging.api.{{< meta agency.domain >}}`, only where one API gateway terminates every name under it | deeper labels |
-| `*.internal.{{< meta agency.domain >}}` | `vmw.internal.{{< meta agency.domain >}}`, `azure.internal.{{< meta agency.domain >}}` | deeper labels |
+| `*.int.{{< meta agency.domain >}}` | `vmw.int.{{< meta agency.domain >}}`, `azure.int.{{< meta agency.domain >}}` | deeper labels |
 | `*.vc.{{< meta agency.domain >}}` | all video conferencing endpoints | deeper labels |
 
 : Wildcard certificate scope by namespace level {.striped .hover}
 
-The certificate lifecycle described in [Section -@sec-certs] — SCEP enrollment triggered by Infoblox IP host record creation — follows this wildcard boundary. When a new workload provisions in `azure.internal.{{< meta agency.domain >}}`, Infoblox creates the DNS record and triggers SCEP enrollment against the Azure GCC private CA, issuing a certificate with a SAN valid under `*.azure.internal.{{< meta agency.domain >}}`. The namespace zone determines the CA path; no per-workload certificate configuration is required.
+The certificate lifecycle described in [Section -@sec-certs] — SCEP enrollment triggered by Infoblox IP host record creation — follows this wildcard boundary. When a new workload provisions in `azure.int.{{< meta agency.domain >}}`, Infoblox creates the DNS record and triggers SCEP enrollment against the Azure GCC private CA, issuing a certificate with a SAN valid under `*.azure.int.{{< meta agency.domain >}}`. The namespace zone determines the CA path; no per-workload certificate configuration is required.
 
 ### Split-Horizon DNS — Infoblox View Configuration {#sec-subdomain-split}
 
@@ -420,13 +420,13 @@ Infoblox DNS views for {{< meta agency.short >}}'s four-environment topology:
 
 | View | Source Networks | Zones Served | Private IPs Exposed |
 |---|---|---|---|
-| `internal-view` | 10.0.0.0/8, VPN pool CIDRs | `internal.{{< meta agency.domain >}}`, `{{< meta agency.domain >}}` (private records) | Yes |
-| `cloud-internal-view` | Azure VNet CIDRs, AWS VPC CIDRs, OCI VCN CIDRs | `*.internal.{{< meta agency.domain >}}`, conditional forwarders to cloud-native DNS | Yes |
+| `internal-view` | 10.0.0.0/8, VPN pool CIDRs | `int.{{< meta agency.domain >}}`, `{{< meta agency.domain >}}` (private records) | Yes |
+| `cloud-internal-view` | Azure VNet CIDRs, AWS VPC CIDRs, OCI VCN CIDRs | `*.int.{{< meta agency.domain >}}`, conditional forwarders to cloud-native DNS | Yes |
 | `external-view` | All other sources (internet) | `{{< meta agency.domain >}}` public records only, DNSSEC-signed | No |
 
 : Infoblox DNS view configuration for {{< meta agency.short >}} {.striped .hover}
 
-The `internal.{{< meta agency.domain >}}` zone exists **only** in the `internal-view`. A request from an internet source hits the `external-view`, which has no `internal.{{< meta agency.domain >}}` zone — the response is NXDOMAIN. Private IP space never appears in the external view.
+The `int.{{< meta agency.domain >}}` zone exists **only** in the `internal-view`. A request from an internet source hits the `external-view`, which has no `int.{{< meta agency.domain >}}` zone — the response is NXDOMAIN. Private IP space never appears in the external view.
 
 **Integration with cloud-native DNS:** Azure Private DNS Zones (e.g., `privatelink.database.windows.net` for SQL managed instances) are reachable from on-premises via conditional forwarders in Infoblox — queries for `*.privatelink.database.windows.net` are forwarded to the Azure Private DNS Resolver inbound endpoint in {{< meta agency.short >}}'s Azure VNet. AWS Route 53 Resolver inbound endpoints serve the same function for GovCloud VPC private zones. Legacy Active Directory DNS servers forward queries for modern subdomains (`api.{{< meta agency.domain >}}`, `vc.{{< meta agency.domain >}}`) to Infoblox via stub zones — AD DNS remains authoritative only for Kerberos and LDAP SRV records.
 
@@ -457,10 +457,10 @@ resource "infoblox_cname_record" "teamsconn_active" {
 
 | Platform | vDiscovery Template | Zone |
 |---|---|---|
-| VMware vSphere | `{vm_name}.vmw.internal.{{< meta agency.domain >}}` | `vmw.internal.{{< meta agency.domain >}}` |
-| Azure | `{resource_name}.azure.internal.{{< meta agency.domain >}}` | `azure.internal.{{< meta agency.domain >}}` |
-| AWS GovCloud | `{instance_name}.aws.internal.{{< meta agency.domain >}}` | `aws.internal.{{< meta agency.domain >}}` |
-| Oracle OCI | `{instance_name}.oci.internal.{{< meta agency.domain >}}` | `oci.internal.{{< meta agency.domain >}}` |
+| VMware vSphere | `{vm_name}.vmw.int.{{< meta agency.domain >}}` | `vmw.int.{{< meta agency.domain >}}` |
+| Azure | `{resource_name}.azure.int.{{< meta agency.domain >}}` | `azure.int.{{< meta agency.domain >}}` |
+| AWS GovCloud | `{instance_name}.aws.int.{{< meta agency.domain >}}` | `aws.int.{{< meta agency.domain >}}` |
+| Oracle OCI | `{instance_name}.oci.int.{{< meta agency.domain >}}` | `oci.int.{{< meta agency.domain >}}` |
 
 : vDiscovery naming templates by cloud platform {.striped .hover}
 
@@ -476,12 +476,12 @@ DNS Firewall RPZs in Infoblox are assigned and ordered per DNS view, and each ru
 |---|---|
 | `{{< meta agency.domain >}}` external view | Threat-intelligence feeds + M365 GCC allow-list; the resolvers forward to CISA Protective DNS as the upstream resolver service |
 | `vc.{{< meta agency.domain >}}` | SIP/H.323 federation allow-list; block unapproved conferencing endpoints |
-| `internal.{{< meta agency.domain >}}` | Internal-only flag — NXDOMAIN for any external resolution attempt |
-| `mgmt.internal.{{< meta agency.domain >}}` (internal view) | Strict: allow-list of management-plane destinations only; block all others |
+| `int.{{< meta agency.domain >}}` | Internal-only flag — NXDOMAIN for any external resolution attempt |
+| `mgmt.int.{{< meta agency.domain >}}` (internal view) | Strict: allow-list of management-plane destinations only; block all others |
 
 : RPZ rules by subdomain {.striped .hover}
 
-A query resolving through `mgmt.internal.{{< meta agency.domain >}}` that does not match the management-plane allow-list returns an RPZ NXDOMAIN before any TCP connection is attempted. The subdomain boundary is the security boundary — without it, RPZ policy must be applied at the individual record level, which is operationally unmanageable at scale.
+A query resolving through `mgmt.int.{{< meta agency.domain >}}` that does not match the management-plane allow-list returns an RPZ NXDOMAIN before any TCP connection is attempted. The subdomain boundary is the security boundary — without it, RPZ policy must be applied at the individual record level, which is operationally unmanageable at scale.
 
 ### Additional NIST Controls from Namespace Design {#sec-subdomain-nist}
 
