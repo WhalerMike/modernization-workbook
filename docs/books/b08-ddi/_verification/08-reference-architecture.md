@@ -102,3 +102,12 @@ The workbook targets FedRAMP Moderate civilian agencies. Configuration authority
 ## AWS GovCloud restored (November 16, 2026)
 
 Under WD-157 the program's AWS workloads run in AWS GovCloud (US). The AWS GovCloud changes made on November 15, 2026 under WD-156 (PR #627) were reversed on this page: its GovCloud claims, footnotes and wording are back as verified before that date, and the rest of this record stands.
+
+## Correction, December 14, 2026: internal names and HSTS preload
+
+| Claim | Where | Verdict | Source |
+|---|---|---|---|
+| Claim 35 said .gov domains are HSTS-preloaded with includeSubDomains "under M-22-09", forcing valid HTTPS on internal names, as an inference | Label rules | corrected: M-22-09 requires agencies to submit their .gov domains; DotGov has auto-preloaded new .gov domains since 2020; the .gov TLD itself isn't preloaded (hstspreload.org status "unknown", checked Dec 14); the subdomain rule is stated by hstspreload.org, not inferred; it binds browsers, not directory protocols | c08-m2209; c08-hsts |
+| Claim 33's §5.3 reading ("different names for internal and external zones") | Label rules; principle paragraph | corrected: §5.3 says "ideally" different names, in the context of mobile hosts validating DNSSEC; reworded to that scope | c08-nist81 (PDF read via doi.org; csrc returned 503) |
+| Claim 34: Microsoft's AD naming guidance | Label rules | re-sourced to "Selecting the Forest Root Domain" (registered name, new prefix under a registered suffix) and KB 254680 (separate domain or subdomain; no overlap) | c08-adname; c08-dnsns |
+
