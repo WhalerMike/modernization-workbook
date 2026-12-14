@@ -93,7 +93,7 @@
       "evidence": [
         "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md:151 — configure constrained delegation, or resource-based constrained delegation on the destination",
         "docs/books/b01-transformation-arc/10-analyzing-the-estate.md:103 — Microsoft's guidance is to remove it or move to constrained delegation.",
-        "docs/books/b02-identity/08-assessing-the-forest.md:350 — every other unconstrained entry becomes a critical issue"
+        "docs/books/b02-identity/08-assessing-the-forest.md:363 — every other unconstrained entry becomes a critical issue"
       ],
       "note": "No page gives a general procedure for removing unconstrained delegation from a computer that isn't a domain controller. R06 covers the SQL Server double hop only; Book 02 Chapter 08 (the assessment) and Book 01 Chapter 10 (the analysis) say what to do but give no steps."
     },
@@ -107,7 +107,7 @@
       "ready": "The account is moved to constrained or resource-based constrained delegation, scoped to the SPNs it actually needs, and the application still works; TrustedForDelegation reads False and the next run's UserDelegationReport.csv no longer lists it as Unconstrained.",
       "confidence": "low",
       "evidence": [
-        "docs/books/b02-identity/08-assessing-the-forest.md:352 — Move each one to constrained or resource-based constrained delegation, scoped to the SPNs it actually needs.",
+        "docs/books/b02-identity/08-assessing-the-forest.md:365 — Move each one to constrained or resource-based constrained delegation, scoped to the SPNs it actually needs.",
         "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md:151 — configure constrained delegation, or resource-based constrained delegation on the destination"
       ],
       "note": "Follows Book 02 Chapter 08 (owner's decision, 2026-12-01): move the account to constrained delegation. The service account guide's decision path instead keeps an unconstrained account on Kerberos under the authorizing official's acceptance; that guide differs. No page gives steps to convert an account that isn't SQL Server's; R06 covers SQL Server's."
@@ -122,8 +122,8 @@
       "confidence": "high",
       "evidence": [
         "docs/books/b04-access/04-privileged-roles-and-tiers.md:86 — Mark every Tier 0 account **Account is sensitive and cannot be delegated**",
-        "docs/books/b02-identity/08-assessing-the-forest.md:354 — Prefer the flag for administrator accounts; add Protected Users after testing",
-        "docs/books/b02-identity/08-assessing-the-forest.md:356 — `PrivilegedDelegable.csv` for privileged users that can still be delegated"
+        "docs/books/b02-identity/08-assessing-the-forest.md:367 — Prefer the flag for administrator accounts; add Protected Users after testing",
+        "docs/books/b02-identity/08-assessing-the-forest.md:369 — `PrivilegedDelegable.csv` for privileged users that can still be delegated"
       ],
       "note": "Book 04 sets the standard; the testing caution and the report's name come from Book 02 Chapter 08."
     },
@@ -139,7 +139,7 @@
       "evidence": [
         "docs/books/b02-identity/09-building-the-entra-target.md:175 — Treat it as a lead to investigate, not a finding.",
         "docs/books/b02-identity/07-read-only-discovery.md:58 — That makes it a useful clean-up list, but it is not the current privileged population.",
-        "docs/books/b02-identity/08-assessing-the-forest.md:364 — The assessment reports those *orphaned* `adminCount=1` accounts."
+        "docs/books/b02-identity/08-assessing-the-forest.md:377 — The assessment reports those *orphaned* `adminCount=1` accounts."
       ],
       "note": "Follows Book 02 Chapter 09 (owner's decision, 2026-12-01): an orphaned adminCount is a lead to investigate, not a finding of a privileged account; the kit's recursive-membership check narrows it. No page gives the clean-up steps (clear adminCount, restore inheritance)."
     },

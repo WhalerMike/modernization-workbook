@@ -175,7 +175,20 @@ The two generations don't behave the same, so a client's result can depend on wh
 To keep the new domain controllers to the clients you choose while you test, use the domain controller locator. A client prefers a domain controller in its own site, and falls back to the domain controllers that register the site-less DNS records.[^c08-dc-location]
 
 1. **Give the Windows Server 2025 domain controllers their own site.** Map to it only the subnets of the machines that should use them: test servers and dMSA hosts.
-2. **Keep them out of the site-less records.** Set the Group Policy "DC locator DNS records not registered by the DCs" (the registry value `DnsAvoidRegisterRecords`) on them to `LdapIpAddress Ldap DcByGuid Kdc Dc Rfc1510Kdc Rfc1510UdpKdc Rfc1510Kpwd Rfc1510UdpKpwd`, adding `Gc GcIpAddress GenericGc` for a global catalog.[^c08-dc-location]
+2. **Keep them out of the site-less records.** Set the registry value `DnsAvoidRegisterRecords` on each of them to `LdapIpAddress`, `Ldap`, `DcByGuid`, `Kdc`, `Dc`, `Rfc1510Kdc`, `Rfc1510UdpKdc`, `Rfc1510Kpwd` and `Rfc1510UdpKpwd`, adding `Gc`, `GcIpAddress` and `GenericGc` for a global catalog.[^c08-dc-location] Netlogon picks up the change without a restart.[^c08-dc-ad-dns] Run this in an elevated Windows PowerShell session on each Windows Server 2025 domain controller (add the three global catalog names to the list on a global catalog):
+
+   ```powershell
+   Set-ItemProperty -Path 'HKLM:\SYSTEM\CurrentControlSet\Services\Netlogon\Parameters' -Name DnsAvoidRegisterRecords -Type MultiString -Value 'LdapIpAddress','Ldap','DcByGuid','Kdc','Dc','Rfc1510Kdc','Rfc1510UdpKdc','Rfc1510Kpwd','Rfc1510UdpKpwd'
+   (Get-ItemProperty -Path 'HKLM:\SYSTEM\CurrentControlSet\Services\Netlogon\Parameters').DnsAvoidRegisterRecords
+   ```
+
+   The second command lists the nine names, one per line. When the test ends, run this on each domain controller to put it back in the site-less records:
+
+   ```powershell
+   Remove-ItemProperty -Path 'HKLM:\SYSTEM\CurrentControlSet\Services\Netlogon\Parameters' -Name DnsAvoidRegisterRecords
+   ```
+
+   The workbook's recommended position is the registry value rather than the Group Policy setting "Specify DC Locator DNS records not registered by the DCs": Microsoft documents a defect in which SRV exclusions applied through that policy make SRV records disappear and reappear as domain controllers keep rewriting the same DNS record, and suggests a per-DC setting as the workaround.[^c08-dns-missing] The registry value also stays on the domain controllers it is set on. If the agency uses the policy instead, filter it to those domain controllers only, enter the names separated by spaces rather than one per line, and check the site-less records after it applies.[^c08-dc-location][^c08-dc-ad-dns]
 3. **If they must cover another site, rank them last.** The policy "Priority Set in the domain controller locator DNS SRV Records" (`LdapSrvPriority`) gives a lower priority, but it applies to every record the domain controller registers, its own site's included.[^c08-dc-location]
 
 From a client in another site, check that the locator doesn't return them:
@@ -618,6 +631,8 @@ Every JSON file is either a root object with an `AssessmentTimestamp` and named 
 [^c08-dmsa-faq]: Microsoft Learn, "Delegated Managed Service Accounts frequently asked questions" (at least one Windows Server 2025 domain controller, discoverable by the client or member server), <https://learn.microsoft.com/windows-server/identity/ad-ds/manage/delegated-managed-service-accounts/delegated-managed-service-accounts-faq> (accessed Nov 13, 2026).
 [^c08-ldap-signing]: Microsoft Learn, "LDAP signing overview for Active Directory Domain Services" (upgrades keep existing policy; with no policy set, Windows Server 2025 requires signing), <https://learn.microsoft.com/windows-server/identity/ad-ds/ldap-signing> (accessed Nov 13, 2026).
 [^c08-trust-etype]: Microsoft Learn, "Kerberos unsupported etype error when you access a resource in a trusted domain," <https://learn.microsoft.com/troubleshoot/windows-server/windows-security/unsupported-etype-error-accessing-trusted-domain> (accessed Nov 13, 2026).
+[^c08-dc-ad-dns]: Microsoft Learn, "Problems occur with DCs in AD integrated DNS zones" (KB 267855; `DnsAvoidRegisterRecords` takes effect without restarting Netlogon; a policy linked to the Domain Controllers OU and filtered to a group of domain controllers), <https://learn.microsoft.com/en-us/troubleshoot/windows-server/active-directory/problems-with-dc-ad-integrated-dns-zones> (accessed Dec 14, 2026).
+[^c08-dns-missing]: Microsoft Learn, "DNS records not shown in DNS zones" (KB 2985877), Cause 3, "DnsAvoidRegisterRecord defined in a GPO," <https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/dns-records-not-present> (accessed Dec 14, 2026).
 [^c08-dc-location]: Microsoft Learn, "Optimize domain controller location" (KB 306602; `DnsAvoidRegisterRecords` mnemonics, `LdapSrvPriority`, site-less records), <https://learn.microsoft.com/troubleshoot/windows-server/active-directory/optimize-dc-location-global-catalog> (accessed Nov 13, 2026).
 [^c08-admodule]: Microsoft Learn, "ActiveDirectory Module," cmdlet index, <https://learn.microsoft.com/powershell/module/activedirectory/?view=windowsserver2025-ps> (accessed Oct 20, 2026).
 [^c08-gpinheritance]: Microsoft Learn, "Get-GPInheritance," <https://learn.microsoft.com/powershell/module/grouppolicy/get-gpinheritance?view=windowsserver2025-ps> (accessed Oct 20, 2026).
