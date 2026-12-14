@@ -112,3 +112,15 @@ Under WD-157 the program's AWS workloads run in AWS GovCloud (US). The AWS GovCl
 | Claim 33's §5.3 reading ("different names for internal and external zones") | Label rules; principle paragraph | corrected: §5.3 says "ideally" different names, in the context of mobile hosts validating DNSSEC; reworded to that scope | c08-nist81 (PDF read via doi.org; csrc returned 503) |
 | Claim 34: Microsoft's AD naming guidance | Label rules | re-sourced to "Selecting the Forest Root Domain" (registered name, new prefix under a registered suffix) and KB 254680 (separate domain or subdomain; no overlap) | c08-adname; c08-dnsns |
 
+## Added December 14, 2026: where each kind of identity lives
+
+| # | Claim (short) | Where | Verdict | Source |
+|---|---|---|---|---|
+| I1 | Org structure stays out of DNS; host names follow the platform, service names follow the system | Where each kind of identity lives | restated-as-design (Book 03 Ch05 structure-as-attributes; editor's decision, Dec 14, 2026) | — |
+| I2 | One internal label under the existing registered domain rather than a separate registered name; Microsoft supports either if namespaces don't overlap; a new .gov registration is auto-preloaded too | Where each kind of identity lives | verified (KB 254680; M-22-09 automatic preloading since 2020); recommended position is the editor's decision, Dec 14, 2026; corrects the draft's reason (a separate name doesn't escape preloading) | c08-dnsns; c08-m2209 |
+| I3 | Entra joined device: no AD computer account; clients try nonsecure update first; a secure-only zone refuses it; secure update is Kerberos-only; DHCP registers on the client's behalf | Identity table, Clients | verified 2026-12-14; corrects the draft's "doesn't register itself because Entra ID doesn't run DNS" (sourced to a Q&A answer). No Learn page addresses Entra joined devices directly; the conclusion follows from the Dynamic update page | c08-dynupdate |
+| I4 | Primary DNS suffix through the ADMX_DnsClient `DNS_PrimaryDnsSuffix` policy | Identity table, Clients | verified 2026-12-14 (device scope; Pro, Enterprise, Education). Settings catalog availability not checked; the text says only "through Intune", which the ADMX-backed CSP supports as a custom setting | c08-dnsclient |
+| I5 | A virtual network can autoregister into one private zone only | Identity table, Servers | verified 2026-12-14; carried from Ch07 | Ch07 c07-azautoreg |
+| I6 | UPN suffix must be a verified domain | Identity table, People | linked to Book 02 Ch09, not restated | Book 02 Ch09 |
+| I7 | Management interfaces in `mgmt.int`, internal only; Intune enrollment needs only the `enterpriseenrollment` record at the apex; Vol I Book 01 moved to match | Identity table, Infrastructure; Vol I Book 01 namespace tree | restated-as-design (editor's decision, Dec 14, 2026); the enrollment record verified in Appendix A | Appendix A |
+
