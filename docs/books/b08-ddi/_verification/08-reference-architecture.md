@@ -53,6 +53,7 @@ Checked 2026-10-20 against CISA, Microsoft Learn (Learn MCP), AWS documentation,
 | 46 | Route 53 Profiles share zones, rules, firewall groups; 300 VPCs per zone; first matching Profile wins, then most specific against VPC settings | Private DNS by cloud | verified 2026-12-14; corrects the draft | c08-r53profiles |
 | 47 | No fallback to parent zone; Route 53 public fallback per private zone; Azure fallback only on privatelink zones | Private DNS by cloud | verified 2026-12-14; corrects the draft's "no fallback" | c08-r53pvt; c08-aznx |
 | 48 | Universal DDI can't create private zones; simple-routing records only; Split View/Consolidate fixed after discovery | Private DNS by cloud | verified 2026-12-14 | c08-ibxsync |
+| 49 | `DnsAvoidRegisterRecords` by per-DC registry value, not the Group Policy setting, because of the documented defect | Where service records live | verified 2026-12-14 (KB 2985877 Cause 3); the Dec 4 draft cited KB 267855 and KB 198767 for this, and neither carries the warning; recommended position is the editor's decision, Dec 14, 2026 | c08-dnsmissing |
 
 ## 2. Carry-forward ledger
 
