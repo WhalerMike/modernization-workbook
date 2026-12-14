@@ -383,17 +383,17 @@ The following hierarchy applies five patterns — functional, geographic, enviro
 │   ├── vmw.internal.{{< meta agency.domain >}}     (VMware VCF on-premises workloads)
 │   ├── azure.internal.{{< meta agency.domain >}}   (Azure private endpoints, Arc-enrolled servers)
 │   ├── aws.internal.{{< meta agency.domain >}}     (AWS GovCloud VPC workloads)
-│   └── oci.internal.{{< meta agency.domain >}}     (Oracle OCI / OPM HRIT resources)
+│   ├── oci.internal.{{< meta agency.domain >}}     (Oracle OCI / OPM HRIT resources)
+│   └── mgmt.internal.{{< meta agency.domain >}}    (management interfaces: switches, firewalls, BMCs, hypervisors; privileged access paths only)
 ├── api.{{< meta agency.domain >}}                   (backend services — split-view or public)
 │   ├── prod.api.{{< meta agency.domain >}}
 │   └── staging.api.{{< meta agency.domain >}}
 ├── auth.{{< meta agency.domain >}}                  (Entra ID, SAML, OIDC endpoints)
 ├── vc.{{< meta agency.domain >}}                    (video conferencing — Pexip, Teams Connector)
-├── mgmt.{{< meta agency.domain >}}                  (Azure Arc, Intune enrollment, management plane)
 └── mon.{{< meta agency.domain >}}                   (monitoring — ThousandEyes, Azure Monitor)
 ```
 
-*Figure description (image not included; the opening of the description was not preserved):* … as root with five functional first-level subdomains: internal (split-view, green), api, auth, vc (blue), and mgmt (orange, admin-only). Each L1 zone shows its wildcard cert scope, DNS view assignment, and RPZ policy. Sub-zone pills under internal show cloud platforms vmw/azure/aws/oci; under api show env tiers prod/staging; under vc show geographic nodes us-east and teamsconn.
+*Figure description (image not included; the opening of the description was not preserved):* … as root with five functional first-level subdomains: internal (split-view, green), api, auth, vc (blue), and mgmt (orange, admin-only). The figure predates the move of `mgmt` into the internal namespace: management interfaces resolve only internally, Intune enrollment needs only the `enterpriseenrollment` record at the public apex, and Arc-enabled servers connect out to Azure's own endpoints ([Book 08, Chapter 08](../books/b08-ddi/08-reference-architecture.md#where-each-kind-of-identity-lives)). Each L1 zone shows its wildcard cert scope, DNS view assignment, and RPZ policy. Sub-zone pills under internal show cloud platforms vmw/azure/aws/oci; under api show env tiers prod/staging; under vc show geographic nodes us-east and teamsconn.
 
 **Depth guideline:** Prefer three labels or fewer. `prod.api.{{< meta agency.domain >}}` is preferable to `us-east.prod.api.{{< meta agency.domain >}}` unless geography carries an independent operational meaning (separate certificate, separate RPZ policy, separate routing). Each additional label multiplies certificate scope complexity and diagnostic friction.
 
@@ -477,11 +477,11 @@ DNS Firewall RPZs in Infoblox are assigned and ordered per DNS view, and each ru
 | `{{< meta agency.domain >}}` external view | Threat-intelligence feeds + M365 GCC allow-list; the resolvers forward to CISA Protective DNS as the upstream resolver service |
 | `vc.{{< meta agency.domain >}}` | SIP/H.323 federation allow-list; block unapproved conferencing endpoints |
 | `internal.{{< meta agency.domain >}}` | Internal-only flag — NXDOMAIN for any external resolution attempt |
-| `mgmt.{{< meta agency.domain >}}` | Strict: allow-list of management-plane destinations only; block all others |
+| `mgmt.internal.{{< meta agency.domain >}}` (internal view) | Strict: allow-list of management-plane destinations only; block all others |
 
 : RPZ rules by subdomain {.striped .hover}
 
-A query resolving through `mgmt.{{< meta agency.domain >}}` that does not match the management-plane allow-list returns an RPZ NXDOMAIN before any TCP connection is attempted. The subdomain boundary is the security boundary — without it, RPZ policy must be applied at the individual record level, which is operationally unmanageable at scale.
+A query resolving through `mgmt.internal.{{< meta agency.domain >}}` that does not match the management-plane allow-list returns an RPZ NXDOMAIN before any TCP connection is attempted. The subdomain boundary is the security boundary — without it, RPZ policy must be applied at the individual record level, which is operationally unmanageable at scale.
 
 ### Additional NIST Controls from Namespace Design {#sec-subdomain-nist}
 
