@@ -1877,6 +1877,11 @@
   "page": "infoblox-ddi-federal.docx",
   "title": "Evaluations"
  },
+ "docs/evaluations/microsoft-security-suite-or-specialists.md": {
+  "bundle": "evaluations-bundle.docx",
+  "page": "microsoft-security-suite-or-specialists.docx",
+  "title": "Evaluations"
+ },
  "docs/evaluations/oracle-contingent-worker-contractor-source.md": {
   "bundle": "evaluations-bundle.docx",
   "page": "oracle-contingent-worker-contractor-source.docx",

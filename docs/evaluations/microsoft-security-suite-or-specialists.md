@@ -17,12 +17,12 @@ Agencies on Microsoft 365 GCC often already hold licenses for much of Microsoft'
 
 ::: {.callout-note}
 ## Sources and labels
-Facts were checked on December 15, 2026, and are footnoted. Statements marked *(design guidance)* are the workbook's recommendations. Statements marked *(general knowledge)* reflect common market understanding and have no primary source here. Product names are examples, not endorsements. The [verification log](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/evaluations/_verification/microsoft-security-suite-or-specialists.md) lists every claim.
+This page covers FedRAMP Moderate civilian agencies on Microsoft 365 GCC with commercial Azure ([WD-155](../about/decision-register.md#wd-155)). Facts were checked on December 15, 2026, and are footnoted. Statements marked *(design guidance)* are the workbook's recommendations. Statements marked *(general knowledge)* reflect common market understanding and have no primary source here. Product names are examples, not endorsements. The [verification log](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/evaluations/_verification/microsoft-security-suite-or-specialists.md) lists every claim.
 :::
 
 ## What the research found
 
-- **Both are widely authorized.** Microsoft 365 GCC has 99 recorded agency authorizations, and CrowdStrike, Okta, Zscaler and Splunk each have more than 25.[^sts-mkt]
+- **Both are widely authorized.** The FedRAMP Marketplace names 51 civilian agencies that authorized Microsoft 365 GCC, 24 for Okta, 19 for CrowdStrike, 15 for Zscaler Internet Access and 14 for Splunk Cloud.[^sts-mkt]
 - **No public source counts who runs Defender, Sentinel or Purview.** The Marketplace records Microsoft 365 and Azure as whole offerings, so it can't show which security products inside them an agency turned on.
 - **The government lacks a full view too.** In June 2025 GAO reported that CISA "has not fully achieved government-wide visibility into agency EDR solutions."[^sts-gao]
 - **Licensing shapes the choice.** Microsoft offered agencies free, limited-time G5 security features and installation help after a 2021 White House summit, according to ProPublica.[^sts-propublica]
@@ -30,7 +30,7 @@ Facts were checked on December 15, 2026, and are footnoted. Statements marked *(
 
 ## What agencies have authorized {#what-agencies-have-authorized}
 
-The FedRAMP Marketplace records each agency authorization of a cloud offering. It is the best public evidence of federal use, with three limits:
+The FedRAMP Marketplace names the agencies that authorized each cloud offering. The table counts civilian agencies only. It is the best public evidence of federal use, with three limits:
 
 - An authorization shows that an agency approved the offering, not how widely it is deployed.
 - Software an agency runs itself, such as an on-premises SIEM or scanner, doesn't appear.
@@ -38,34 +38,36 @@ The FedRAMP Marketplace records each agency authorization of a cloud offering. I
 
 Compare the rows with care. They aren't market shares.
 
-| Offering | Main category | Certification class | Authorizations | Agencies named |
-|---|---|---|---|---|
-| Microsoft 365 GCC | Whole productivity suite | D | 99 | 52 |
-| Azure Commercial Cloud | Whole cloud platform, including Sentinel | D | 89 | 42 |
-| Okta (two offerings) | Identity | C and D | 48 | 25 |
-| Zscaler Private Access (two) | Private application access | C and D | 42 | 21 |
-| CrowdStrike Falcon for Government | EDR | D | 37 | 20 |
-| Zscaler Internet Access (two) | Secure web gateway | C and D | 35 | 19 |
-| Splunk Cloud Platform (two) | SIEM and log analytics | C and D | 29 | 16 |
-| Google Cloud | Whole cloud platform, including Google SecOps | D | 29 | 14 |
-| Palo Alto Networks (two) | Cortex, Prisma and other services | C and D | 28 | 17 |
-| Tenable Government Solutions | Vulnerability management | C | 19 | 12 |
-| Qualys (two) | Vulnerability management | C and D | 19 | 16 |
-| RelativityOne Government | eDiscovery | C | 19 | 15 |
-| Varonis (two) | Data security | C | 10 | 5 |
-| BeyondTrust | Privileged access | C | 9 | 8 |
-| Elastic Cloud (two) | SIEM and search | C and D | 9 | 7 |
-| Proofpoint email security (two) | Email security | C | 9 | 4 |
-| SentinelOne Singularity | EDR | D | 8 | 4 |
-| Wiz for U.S. Government | Cloud posture | D | 8 | 8 |
-| Armis | Asset and OT visibility | C | 7 | 6 |
-| Tanium Cloud | Endpoint management | C | 5 | 3 |
-| Netskope NewEdge Government | Security service edge | D | 4 | 4 |
-| Trellix GovCloud Security Platform | Endpoint security | D | 4 | 4 |
+Where a vendor lists a separate Moderate offering, only that one is counted. Some vendors, and Microsoft itself, have a single listing certified above Moderate. Those rows are marked *single listing*. A Moderate system can use one when the boundary treatment is documented ([Book 12, Chapter 08](../books/b12-security-operations/08-cloud-native-posture.md#the-owned-tool-first-decision-across-a-multi-cloud-estate)).
 
-: Agency authorizations recorded on the FedRAMP Marketplace, December 15, 2026[^sts-mkt] {.striped .hover}
+| Offering | Main category | Listing | Civilian agencies |
+|---|---|---|---|
+| Microsoft 365 GCC | Whole productivity suite | Single listing | 51 |
+| Azure Commercial Cloud | Whole cloud platform, including Sentinel | Single listing | 41 |
+| Okta IDaaS Regulated Cloud | Identity | Moderate | 24 |
+| CrowdStrike Falcon for Government | EDR | Single listing | 19 |
+| Palo Alto Networks Government Cloud Services | Cortex, Prisma and other services | Moderate | 16 |
+| Zscaler Internet Access | Secure web gateway | Moderate | 15 |
+| RelativityOne Government | eDiscovery | Moderate | 15 |
+| Splunk Cloud Platform | SIEM and log analytics | Moderate | 14 |
+| Qualys Cloud Platform | Vulnerability management | Moderate | 14 |
+| Google Cloud | Whole cloud platform, including Google SecOps | Single listing | 13 |
+| Zscaler Private Access | Private application access | Moderate | 13 |
+| Tenable Government Solutions | Vulnerability management | Moderate | 12 |
+| BeyondTrust | Privileged access | Moderate | 8 |
+| Wiz for U.S. Government | Cloud posture | Single listing | 7 |
+| Elastic Cloud | SIEM and search | Moderate | 6 |
+| Armis | Asset and OT visibility | Moderate | 6 |
+| Varonis (two offerings) | Data security | Moderate | 5 |
+| Proofpoint email security (two offerings) | Email security | Moderate | 4 |
+| SentinelOne Singularity | EDR | Single listing | 4 |
+| Netskope NewEdge Government | Security service edge | Single listing | 4 |
+| Tanium Cloud | Endpoint management | Moderate | 3 |
+| Trellix GovCloud Security Platform | Endpoint security | Single listing | 3 |
 
-Where a row covers two offerings, the authorizations are added together, and an agency that uses both is counted once under "Agencies named."
+: Civilian agencies named as authorizing each offering on the FedRAMP Marketplace, December 15, 2026[^sts-mkt] {.striped .hover}
+
+Where a row covers two offerings, an agency that authorized both is counted once.
 
 ## The suite, category by category {#the-suite}
 
@@ -198,7 +200,7 @@ A discount is not a reason to choose a tool. Price the renewal, not only the fir
 
 **Status:** research draft. It needs the editor's review before it is used as guidance.
 
-[^sts-mkt]: FedRAMP Marketplace product data, <https://www.fedramp.gov/marketplace/products.json> (last change December 15, 2026; accessed Dec 15, 2026). "Authorizations" is the record's own count; "Agencies named" counts the distinct names in its agency authorization list. Offering IDs are in the verification log.
+[^sts-mkt]: FedRAMP Marketplace product data, <https://www.fedramp.gov/marketplace/products.json> (last change December 15, 2026; accessed Dec 15, 2026). Counts are the distinct civilian agency names in each record's authorization list. Offering IDs are in the verification log.
 [^sts-gao]: Government Accountability Office, GAO-25-107470, *Cybersecurity: Network Monitoring Program Needs Further Guidance and Actions*, June 11, 2025, <https://files.gao.gov/reports/GAO-25-107470/index.html> (accessed Dec 15, 2026).
 [^sts-propublica]: ProPublica, "Microsoft's 'Free' Plan to Upgrade Government Cybersecurity Boxed Out Competitors, Insiders Say," November 15, 2024, <https://www.propublica.org/article/microsoft-white-house-offer-cybersecurity-biden-nadella> (accessed Dec 15, 2026). Third-party source.
 [^sts-cs2021]: CrowdStrike, "CISA Selects CrowdStrike to Protect the Nation's Critical Endpoints and Workloads," December 1, 2021, <https://www.crowdstrike.com/en-us/press-releases/cisa-selects-crowdstrike-to-protect-the-nations-critical-endpoints-and-workloads/> (accessed Dec 15, 2026). Vendor statement.
