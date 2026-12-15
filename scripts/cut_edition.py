@@ -18,7 +18,9 @@ holding the edition's built files. This script:
      points every deck link at the new edition (deck_assets.py verify and links);
   4. writes the entry into data/editions.yml, the Release's file list into
      data/edition-assets/<id>.json, and regenerates the revision histories
-     and the Archive page (scripts/generate_revisions.py).
+     and the Archive page (scripts/generate_revisions.py) and the video
+     manifest (scripts/generate_video_manifest.py), whose deck links name
+     the current edition.
 
 Publishing the Release starts the "Edition files" workflow
 (.github/workflows/edition.yml), which builds the Word editions and kit zips
@@ -160,6 +162,12 @@ def upload(release: str, files: list[Path]) -> None:
                          + ", ".join(left[:5]))
 
 
+def video_manifest() -> int:
+    """Regenerate the video manifest: each video's deck link names the current edition."""
+    return subprocess.run([sys.executable, str(ROOT / "scripts" / "generate_video_manifest.py")],
+                          cwd=ROOT).returncode
+
+
 def refresh_assets(eid: str) -> list[dict]:
     view = json.loads(run("gh", "release", "view", eid, "--repo", REPO, "--json", "assets"))
     assets = sorted(({"name": a["name"], "size": a["size"]} for a in view["assets"]), key=lambda a: a["name"].lower())
@@ -227,7 +235,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.refresh_assets:
         refresh_assets(args.refresh_assets)
-        return gr.main([])
+        return gr.main([]) or video_manifest()
 
     eid = args.edition or ap.error("name the edition, for example edition-2026.10")
     if not gr.EDITION_ID.fullmatch(eid):
@@ -307,10 +315,11 @@ def main(argv: list[str] | None = None) -> int:
         da.verify(eid, da.audio_release(eid) if audio else None)
         da.links(check=False)
         shutil.rmtree(staging)
-    code = gr.main([])
+    code = gr.main([]) or video_manifest()
     print(f"cut_edition: done. Edit the change lines for {eid} in data/editions.yml if you like, wait for the "
           f"'Edition files' workflow to attach the Word editions, run `python scripts/cut_edition.py "
-          f"--refresh-assets {eid}`, and open a pull request with data/ and the regenerated pages.")
+          f"--refresh-assets {eid}`, and open a pull request with data/, the regenerated pages and "
+          f"docs/presentations/videos.json.")
     return code
 
 
