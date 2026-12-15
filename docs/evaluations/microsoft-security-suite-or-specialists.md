@@ -1,8 +1,8 @@
 ---
 title: "Microsoft's Security Suite or Specialist Tools"
 subtitle: "What federal agencies have authorized, where the suite fits a Microsoft 365 GCC agency, and when to keep or add another vendor"
-description: "Research draft: Microsoft Defender, Sentinel, Purview, Entra and Intune compared with the specialist tools agencies also use, category by category, with the agency authorizations recorded on the FedRAMP Marketplace, the evidence on why agencies run a mix, GCC limits, and a rule for choosing."
-research-status: draft
+description: "Research under review: Microsoft Defender, Sentinel, Purview, Entra and Intune compared with the specialist tools agencies also use, category by category, with the agency authorizations recorded on the FedRAMP Marketplace, the evidence on why agencies run a mix, GCC limits, and a rule for choosing."
+research-status: in review
 research-type: evaluation
 research-book: "Book 12"
 date-modified: 2026-12-15
@@ -198,7 +198,11 @@ A discount is not a reason to choose a tool. Price the renewal, not only the fir
 - Whether Security Copilot is available in GCC.
 - The alternatives marked *(general knowledge)*. They are examples to start a market survey, not the result of one.
 
-**Status:** research draft. It needs the editor's review before it is used as guidance.
+## Status and review
+
+**Status:** in review. The workbook's editor approved this page for publication on December 15, 2026. It is complete, sourced and open for comment.
+
+**What would move it to Proved:** one agency pilot that compares an owned Microsoft tool with a specialist, using the measures under [What to measure in a pilot](#what-to-measure-in-a-pilot), with the evidence recorded on this page.
 
 [^sts-mkt]: FedRAMP Marketplace product data, <https://www.fedramp.gov/marketplace/products.json> (last change December 15, 2026; accessed Dec 15, 2026). Counts are the distinct civilian agency names in each record's authorization list. Offering IDs are in the verification log.
 [^sts-gao]: Government Accountability Office, GAO-25-107470, *Cybersecurity: Network Monitoring Program Needs Further Guidance and Actions*, June 11, 2025, <https://files.gao.gov/reports/GAO-25-107470/index.html> (accessed Dec 15, 2026).
