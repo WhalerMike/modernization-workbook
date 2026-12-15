@@ -98,5 +98,16 @@ class DryRun(unittest.TestCase):
         self.assertEqual(ce.gr.RECORD.read_bytes(), record)
 
 
+class VideoManifest(unittest.TestCase):
+    """Each video's deck link names the current edition, so a cut regenerates the manifest."""
+
+    def test_refresh_assets_regenerates_the_manifest(self):
+        calls = []
+        with mock.patch.object(ce, "refresh_assets"), mock.patch.object(ce.gr, "main", return_value=0), \
+                mock.patch.object(ce.subprocess, "run", side_effect=lambda cmd, **kw: calls.append(cmd) or mock.Mock(returncode=0)):
+            self.assertEqual(ce.main(["--refresh-assets", EID]), 0)
+        self.assertTrue(any(str(c[-1]).endswith("generate_video_manifest.py") for c in calls), calls)
+
+
 if __name__ == "__main__":
     unittest.main()
