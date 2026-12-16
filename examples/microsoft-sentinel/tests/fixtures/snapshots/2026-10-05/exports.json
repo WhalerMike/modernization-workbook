@@ -1,0 +1,23 @@
+{
+  "available": true,
+  "items": [
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/dataExports/evidence",
+      "name": "evidence",
+      "properties": {
+        "destination": {
+          "resourceId": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-evidence/providers/Microsoft.Storage/storageAccounts/contosoevidence",
+          "type": "StorageAccount"
+        },
+        "enable": false,
+        "tableNames": [
+          "SigninLogs",
+          "AuditLogs",
+          "AzureActivity",
+          "OfficeActivity"
+        ]
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/export"
+    }
+  ]
+}

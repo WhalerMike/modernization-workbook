@@ -1,0 +1,7 @@
+// Analytics rules that didn't run cleanly (Microsoft Learn, Monitor the health of analytics rules).
+_SentinelHealth()
+| where TimeGenerated > ago(7d)
+| where SentinelResourceType == "Analytics Rule"
+| where Status != "Success"
+| summarize Failures = count(), Last = max(TimeGenerated) by RuleName = SentinelResourceName, Reason
+| sort by Failures desc

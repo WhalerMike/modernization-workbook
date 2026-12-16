@@ -1,0 +1,32 @@
+PS> ./Invoke-SnInventory.ps1 -SettingsPath tests/fixtures/settings.november.json -SnapshotPath tests/fixtures/snapshots/2026-11-30 -OutputPath "$Run/inventory-november" -AsOf 2026-11-30T12:00:00Z
+WS-01        Pass  Sentinel: on in this workspace
+WS-02        Pass  Query access: not limited to private endpoints
+WS-03        Pass  Customer-managed key: not in use
+WS-04        Pass  Daily cap: none
+CN-01        Info  Connectors: 3 listed: AzureActiveDirectory, Office365, ThreatIntelligence
+TB-01        Pass  CommonSecurityLog: on the source register
+TB-02        Pass  SecurityEvent: on the source register
+TB-03        Pass  Syslog: on the source register
+TB-04        Pass  SigninLogs: on the source register
+TB-05        Pass  OfficeActivity: on the source register
+TB-06        Pass  AuditLogs: on the source register
+TB-07        Pass  AzureActivity: on the source register
+TB-08        Pass  ThreatIntelIndicators: on the source register
+TB-09        Pass  SecurityAlert: alerts, written by Sentinel and Defender
+TB-10        Pass  SecurityIncident: incidents, written by Sentinel and Defender
+TB-11        Pass  AADRiskyUsers: on the source register
+TB-12        Pass  SentinelAudit: Sentinel's own audit records
+TB-13        Pass  SentinelHealth: Sentinel's own health records
+RL-01        Pass  FMP-DET-01 Impossible travel: library
+RL-02        Pass  FMP-DET-11 Privileged role activation outside hours: library
+RL-03        Pass  FMP-DET-15 DNS beaconing: library
+RL-04        Pass  FMP-DET-19 NTLM after the block date: library
+RL-05        Pass  FMP-DET-21 Sign-in from a known bad address: library
+RL-06        Pass  FMP-DET-22 Tenant auditing turned off: library
+RL-07        Pass  FMP-DET-23 Diagnostic setting deleted: library
+RL-08        Pass  FMP-DET-38 User at high risk or confirmed compromised: library
+AC-01        Pass  Cloud platform owners: Owner: runs the subscription; through PIM
+AC-02        Pass  sentinel-deploy: Microsoft Sentinel Contributor: the rule pipeline
+AC-03        Pass  SOC analysts: Microsoft Sentinel Responder: works the incidents
+AC-04        Pass  sentinel-checks: Microsoft Sentinel Reader: runs this kit
+inventory: Pass (29 pass, 0 fail, 1 other). Written to ../../results/microsoft-sentinel-01/lab1/<run>/inventory-november

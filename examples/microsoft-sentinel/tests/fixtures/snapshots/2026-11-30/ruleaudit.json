@@ -1,0 +1,61 @@
+{
+  "available": true,
+  "items": [
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "sentinel-deploy",
+      "Changes": 1,
+      "Last": "2026-11-09T16:20:00Z",
+      "RuleName": "FMP-DET-01 Impossible travel"
+    },
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "sentinel-deploy",
+      "Changes": 1,
+      "Last": "2026-11-09T16:20:00Z",
+      "RuleName": "FMP-DET-11 Privileged role activation outside hours"
+    },
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "sentinel-deploy",
+      "Changes": 1,
+      "Last": "2026-11-09T16:20:00Z",
+      "RuleName": "FMP-DET-15 DNS beaconing"
+    },
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "sentinel-deploy",
+      "Changes": 1,
+      "Last": "2026-11-09T16:20:00Z",
+      "RuleName": "FMP-DET-19 NTLM after the block date"
+    },
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "sentinel-deploy",
+      "Changes": 1,
+      "Last": "2026-11-09T16:20:00Z",
+      "RuleName": "FMP-DET-21 Sign-in from a known bad address"
+    },
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "sentinel-deploy",
+      "Changes": 1,
+      "Last": "2026-11-09T16:20:00Z",
+      "RuleName": "FMP-DET-22 Tenant auditing turned off"
+    },
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "sentinel-deploy",
+      "Changes": 1,
+      "Last": "2026-11-09T16:20:00Z",
+      "RuleName": "FMP-DET-23 Diagnostic setting deleted"
+    },
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "sentinel-deploy",
+      "Changes": 1,
+      "Last": "2026-11-09T16:20:00Z",
+      "RuleName": "FMP-DET-38 User at high risk or confirmed compromised"
+    }
+  ]
+}

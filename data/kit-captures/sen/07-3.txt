@@ -1,0 +1,14 @@
+PS> ./Invoke-SnMove.ps1 -SettingsPath tests/fixtures/settings.october.json -SnapshotPath tests/fixtures/snapshots/2026-10-05 -OutputPath "$Run/move-october" -AsOf 2026-10-05T12:00:00Z
+MV-01        Warn  Production: not connected; 177 days until support in the Azure portal ends
+PR-01        Pass  Private-only queries: off
+PR-02        Pass  Customer-managed key: not in use
+PR-03        Fail  Table permissions on IdentityInfo: not reviewed: they stop working in the Defender portal
+PR-04        Pass  Primary workspace: one workspace; Security engineering, 2026-10-01
+PR-05        Fail  Data handling terms: not reviewed: Defender XDR's data policies apply
+AU-01        Pass  Send to the ticket queue: uses no field the move changes
+AU-02        Fail  Close test incidents: uses IncidentTitle, which the move changes
+AU-03        Fail  Route Defender incidents: uses IncidentProviderName, which the move changes
+IN-01        Info  Incident provider: checked once production is connected
+EE-01        Fail  Start-to-finish test: no time recorded for: event, alert, incident, automation, ticket, closed
+RB-01        Fail  Runbooks: still link to the Azure portal: triage.md line 3
+move: Fail (4 pass, 6 fail, 2 other). Written to ../../results/microsoft-sentinel-07/lab1/<run>/move-october

@@ -1,0 +1,55 @@
+{
+  "_comment": "Azure built-in roles that can change a Sentinel workspace or who may reach it, by role definition ID, from Microsoft Learn's built-in roles page, read on December 16, 2026 (https://learn.microsoft.com/azure/role-based-access-control/built-in-roles). A custom role isn't here: the check reports any role it doesn't know.",
+  "change": [
+    [
+      "8e3af657-a8ff-443c-a75c-2fe8c4bcb635",
+      "Owner"
+    ],
+    [
+      "b24988ac-6180-42a0-ab88-20f7382dd24c",
+      "Contributor"
+    ],
+    [
+      "18d7d88d-d35e-4fb5-a5c3-7773c20a72d9",
+      "User Access Administrator"
+    ],
+    [
+      "f58310d9-a9f6-439a-9e8d-f62e7b41a168",
+      "Role Based Access Control Administrator"
+    ],
+    [
+      "ab8e14d6-4a74-4a29-9ba8-549422addade",
+      "Microsoft Sentinel Contributor"
+    ],
+    [
+      "92aaf0da-9dab-42b6-94a3-d43ce8d16293",
+      "Log Analytics Contributor"
+    ]
+  ],
+  "read": [
+    [
+      "acdd72a7-3385-48ef-bd42-f606fba81ae7",
+      "Reader"
+    ],
+    [
+      "8d289c81-5878-46d4-8554-54e1e3d8b5cb",
+      "Microsoft Sentinel Reader"
+    ],
+    [
+      "3e150937-b8fe-4cfb-8069-0eaf05ecd056",
+      "Microsoft Sentinel Responder"
+    ],
+    [
+      "51d6186e-6489-4900-b93f-92e23144cca5",
+      "Microsoft Sentinel Playbook Operator"
+    ],
+    [
+      "f4c81013-99ee-4d62-a7ee-b3f1f648599a",
+      "Microsoft Sentinel Automation Contributor"
+    ],
+    [
+      "73c42c96-874c-492b-b04d-ab87d138a893",
+      "Log Analytics Reader"
+    ]
+  ]
+}

@@ -2891,6 +2891,66 @@
    "title": "Information Protection"
   }
  ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/01-what-the-workspace-holds.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/02-the-source-register.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/03-proving-delivery.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/04-retention-and-tiers.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/05-rules-as-code.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/06-cost-without-blind-spots.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/07-the-move-to-the-defender-portal.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/08-operating-and-evidence.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/09-deploying-to-test-and-production.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/index.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
  "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md": [
   {
    "id": "non-person-identity",

@@ -1,0 +1,5 @@
+// Who made the last week's incidents.
+SecurityIncident
+| where TimeGenerated > ago(7d)
+| summarize Incidents = dcount(IncidentNumber), Last = max(CreatedTime) by ProviderName
+| sort by ProviderName asc

@@ -287,6 +287,8 @@ website:
             text: "Building Defender XDR"
           - href: docs/project-plans/developer-workbooks/information-protection/index.md
             text: "Building Information Protection"
+          - href: docs/project-plans/developer-workbooks/microsoft-sentinel/index.md
+            text: "Building Microsoft Sentinel"
           - href: docs/project-plans/developer-workbooks/security-tool-selection/index.md
             text: "Building Security Tool Selection"
           - href: docs/project-plans/developer-workbooks/global-secure-access/index.md
@@ -512,6 +514,10 @@ website:
               href: docs/project-plans/developer-workbooks/information-protection/index.md
               contents:
                 - auto: "docs/project-plans/developer-workbooks/information-protection/*-*.md"
+            - section: "Building Microsoft Sentinel"
+              href: docs/project-plans/developer-workbooks/microsoft-sentinel/index.md
+              contents:
+                - auto: "docs/project-plans/developer-workbooks/microsoft-sentinel/*-*.md"
             - section: "Building Security Tool Selection"
               href: docs/project-plans/developer-workbooks/security-tool-selection/index.md
               contents:

@@ -1,0 +1,6 @@
+// The last day against the same day last week, for every table that sent more than 1 MB then.
+Usage
+| where TimeGenerated > ago(8d)
+| summarize LastDayMB = round(sumif(Quantity, TimeGenerated > ago(1d)), 1), WeekAgoMB = round(sumif(Quantity, TimeGenerated < ago(7d)), 1) by DataType
+| where WeekAgoMB > 1
+| sort by DataType asc

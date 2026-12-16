@@ -44,8 +44,22 @@ The implementation guides, the developer workbook and its code.
 | Page | What it is |
 |---|---|
 | [Microsoft Sentinel: An Implementation Guide](../books/guides/sentinel-implementation.md) | A gated guide for running Microsoft Sentinel in a Microsoft 365 GCC agency at FedRAMP Moderate: eight gates, from the inventory of workspaces, connectors and rules through a source register, connectors that are proven to deliver,… |
+| [Building Microsoft Sentinel](../project-plans/developer-workbooks/microsoft-sentinel/index.md) | A developer workbook for the Microsoft Sentinel guide: read-only checks that compare one Sentinel workspace with the agency's source register and rule library. |
+| [Microsoft Sentinel: An Implementation Guide](../books/guides/sentinel-implementation.md) | A gated guide for running Microsoft Sentinel in a Microsoft 365 GCC agency at FedRAMP Moderate: eight gates, from the inventory of workspaces, connectors and rules through a source register, connectors that are proven to deliver,… |
 
 : Build {.striped .hover}
+
+The code is in [`examples/microsoft-sentinel`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/microsoft-sentinel) on GitHub, and in the code zip under [Download](#download).
+
+## Learn {#learn}
+
+The learning path and its hands-on labs.
+
+| Page | What it is |
+|---|---|
+| [Labs](../training/labs.md#sen) | Every lab in Building Microsoft Sentinel: what each needs, where it runs, and its commands. |
+
+: Learn {.striped .hover}
 
 ## Download {#download}
 
@@ -53,6 +67,7 @@ Word editions and code, rebuilt on every site deploy.
 
 | File | What it is |
 |---|---|
+| [microsoft-sentinel-code.zip](../../downloads/microsoft-sentinel-code.zip) | Code: the scripts, tests and fixtures, as committed |
 | [sentinel-implementation-guide.docx](../../downloads/sentinel-implementation-guide.docx) | Word edition: Microsoft Sentinel: An Implementation Guide |
 
 : Downloads {.striped .hover}
@@ -77,9 +92,6 @@ What the workbook doesn't have on Microsoft Sentinel, and whether it should. [Al
 |---|---|
 | Project plan | Not needed, because the guide's eight gates sequence the work, and Sentinel is an operating capability of security operations (Book 12) rather than a project with an end. |
 | Videos | Needed: a narrated deck series at the level of the guide's gates. |
-| Developer workbook | Needed: a developer workbook that checks connectors, retention, rules and cost against the source register. |
 | Learning path | Needed: a learning path that teaches the guide's gates. |
-| Labs | Needed: Lab 1 on fixtures and Lab 2 in a test tenant, in the developer workbook. |
-| Code | Needed: the read-only check kit behind the developer workbook. |
 
 : Not here {.striped .hover}

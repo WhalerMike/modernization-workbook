@@ -1,0 +1,39 @@
+{
+  "id": "<rule-id>",
+  "name": "<a new GUID, kept for the life of the rule>",
+  "kind": "Scheduled",
+  "tables": [
+    "<table>"
+  ],
+  "functions": [],
+  "properties": {
+    "displayName": "<rule-id> <what it finds>",
+    "description": "<why the rule exists>",
+    "severity": "<Informational | Low | Medium | High>",
+    "enabled": true,
+    "query": "<KQL>",
+    "queryFrequency": "PT1H",
+    "queryPeriod": "PT1H",
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0,
+    "suppressionEnabled": false,
+    "suppressionDuration": "PT5H",
+    "tactics": [
+      "<ATT&CK tactic>"
+    ],
+    "entityMappings": [
+      {
+        "entityType": "Account",
+        "fieldMappings": [
+          {
+            "identifier": "FullName",
+            "columnName": "<column>"
+          }
+        ]
+      }
+    ],
+    "incidentConfiguration": {
+      "createIncident": false
+    }
+  }
+}

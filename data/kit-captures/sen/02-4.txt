@@ -1,0 +1,29 @@
+PS> ./Invoke-SnRegister.ps1 -SettingsPath tests/fixtures/settings.october.json -OutputPath "$Run/register" -AsOf 2026-10-05T12:00:00Z
+RG-01        Pass  Entra sign-ins: SigninLogs, 183 and 1095 days, owner Identity
+RG-02        Pass  Entra audit: AuditLogs, 183 and 1095 days, owner Identity
+RG-03        Pass  Entra risky users: AADRiskyUsers, 183 and 1095 days, owner Identity
+RG-04        Pass  DNS appliances: Syslog, 183 and 1095 days, owner Network
+RG-05        Pass  Firewalls: CommonSecurityLog, 183 and 1095 days, owner Network; no rule: kept for investigations; no rule reads it yet
+RG-06        Pass  Azure activity: AzureActivity, 183 and 1095 days, owner Cloud
+RG-07        Pass  Windows events: SecurityEvent, 183 and 1095 days, owner Servers
+RG-08        Pass  Microsoft 365 audit: OfficeActivity, 183 and 1095 days, owner Messaging
+RG-09        Pass  Threat intelligence: ThreatIntelIndicators, 183 and 365 days, owner SOC
+RX-01        Pass  FMP-DET-01: reads SigninLogs
+RX-02        Pass  FMP-DET-11: reads AuditLogs
+RX-03        Pass  FMP-DET-15: reads Syslog
+RX-04        Pass  FMP-DET-19: reads SecurityEvent
+RX-05        Pass  FMP-DET-21: reads SigninLogs, ThreatIntelIndicators
+RX-06        Pass  FMP-DET-22: reads OfficeActivity
+RX-07        Pass  FMP-DET-23: reads AzureActivity
+RX-08        Pass  FMP-DET-38: reads AADRiskyUsers
+BA-a         Pass  the identity used for operations: 1 source(s), 2 rule(s)
+BA-b         Pass  source and destination addresses, protocols, ports and session attributes: 1 source(s), 1 rule(s)
+BA-c         Pass  object and resource events, including accessed, modified or destroyed items: 1 source(s), 1 rule(s)
+BA-d         Pass  changes to privilege levels: 1 source(s), 1 rule(s)
+BA-e         Pass  infrastructure changes: 1 source(s), 1 rule(s)
+BA-f         Pass  suspicious activity identified by security tooling: 1 source(s), 1 rule(s)
+BA-g         Pass  known indicators of compromise: 1 source(s), 1 rule(s)
+BA-h         Pass  anomalous activity: 1 source(s), 2 rule(s)
+BA-i         Pass  the quantity and types of data affected: 1 source(s), 1 rule(s)
+BA-j         Pass  attack vectors and lateral movement: 1 source(s), 1 rule(s)
+register: Pass (27 pass, 0 fail, 0 other). Written to ../../results/microsoft-sentinel-02/lab1/<run>/register

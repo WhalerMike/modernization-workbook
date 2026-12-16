@@ -1,0 +1,24 @@
+{
+  "_comment": "Dates and times in UTC, such as 2026-11-21T14:00:00Z. Leave a placeholder until the step is done; a placeholder fails its check. List an automation rule under automationTested when it still uses a field the move changes and has been tested since.",
+  "productionConnectedOn": "<time>",
+  "reviewed": {
+    "customerManagedKey": "<who reviewed it, when, and the result>",
+    "identityInfoPermissions": "<who reviewed it, when, and the result>",
+    "primaryWorkspace": "<who reviewed it, when, and the result>",
+    "dataHandling": "<who reviewed it, when, and the result>"
+  },
+  "automationTested": [
+    {
+      "rule": "<automation rule name>",
+      "record": "<change record>"
+    }
+  ],
+  "endToEndTest": {
+    "event": "<time>",
+    "alert": "<time>",
+    "incident": "<time>",
+    "automation": "<time>",
+    "ticket": "<time>",
+    "closed": "<time>"
+  }
+}

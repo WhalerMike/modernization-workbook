@@ -1,0 +1,38 @@
+{
+  "id": "FMP-DET-11",
+  "name": "de700000-0000-4000-8000-000000000011",
+  "kind": "Scheduled",
+  "tables": [
+    "AuditLogs"
+  ],
+  "properties": {
+    "displayName": "FMP-DET-11 Privileged role activation outside hours",
+    "description": "Privileged role activation outside hours. Owner: detection engineer.",
+    "severity": "Medium",
+    "enabled": true,
+    "query": "// FMP-DET-11 PIM activation outside business hours. NRT, or every 5m.\nlet Tz = \"US/Eastern\";              // the agency's primary time zone\nlet StartHour = 7; let EndHour = 19;  // TUNE: the agency's business day\nAuditLogs\n| where OperationName == \"Add member to role completed (PIM activation)\"\n| extend Local = datetime_utc_to_local(TimeGenerated, Tz)\n| extend LocalHour = hourofday(Local), LocalDay = dayofweek(Local)\n| where LocalHour < StartHour or LocalHour >= EndHour or LocalDay in (0d, 6d)\n| extend Initiator = tostring(InitiatedBy.user.userPrincipalName)\n| mv-apply R = TargetResources on (\n    where R.type =~ \"Role\"\n    | extend RoleName = tostring(R.displayName))\n| project TimeGenerated, Local, Initiator, RoleName, Result, CorrelationId",
+    "queryFrequency": "PT5M",
+    "queryPeriod": "PT5M",
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0,
+    "suppressionEnabled": false,
+    "suppressionDuration": "PT5H",
+    "tactics": [
+      "PrivilegeEscalation"
+    ],
+    "entityMappings": [
+      {
+        "entityType": "Account",
+        "fieldMappings": [
+          {
+            "identifier": "FullName",
+            "columnName": "Initiator"
+          }
+        ]
+      }
+    ],
+    "incidentConfiguration": {
+      "createIncident": true
+    }
+  }
+}

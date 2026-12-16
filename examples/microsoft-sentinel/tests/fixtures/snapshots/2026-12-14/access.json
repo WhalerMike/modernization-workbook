@@ -1,0 +1,60 @@
+{
+  "available": true,
+  "items": [
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.Authorization/roleAssignments/r1",
+      "name": "r1",
+      "properties": {
+        "principalId": "00000000-0000-4000-8000-0000000000a1",
+        "principalType": "Group",
+        "roleDefinitionId": "/subscriptions/00000000-0000-4000-8000-00000000005b/providers/Microsoft.Authorization/roleDefinitions/8e3af657-a8ff-443c-a75c-2fe8c4bcb635",
+        "scope": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel"
+      },
+      "type": "Microsoft.Authorization/roleAssignments"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.Authorization/roleAssignments/r2",
+      "name": "r2",
+      "properties": {
+        "principalId": "00000000-0000-4000-8000-0000000000a2",
+        "principalType": "ServicePrincipal",
+        "roleDefinitionId": "/subscriptions/00000000-0000-4000-8000-00000000005b/providers/Microsoft.Authorization/roleDefinitions/ab8e14d6-4a74-4a29-9ba8-549422addade",
+        "scope": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel"
+      },
+      "type": "Microsoft.Authorization/roleAssignments"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.Authorization/roleAssignments/r3",
+      "name": "r3",
+      "properties": {
+        "principalId": "00000000-0000-4000-8000-0000000000a3",
+        "principalType": "Group",
+        "roleDefinitionId": "/subscriptions/00000000-0000-4000-8000-00000000005b/providers/Microsoft.Authorization/roleDefinitions/3e150937-b8fe-4cfb-8069-0eaf05ecd056",
+        "scope": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel"
+      },
+      "type": "Microsoft.Authorization/roleAssignments"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.Authorization/roleAssignments/r5",
+      "name": "r5",
+      "properties": {
+        "principalId": "00000000-0000-4000-8000-0000000000a5",
+        "principalType": "ServicePrincipal",
+        "roleDefinitionId": "/subscriptions/00000000-0000-4000-8000-00000000005b/providers/Microsoft.Authorization/roleDefinitions/8d289c81-5878-46d4-8554-54e1e3d8b5cb",
+        "scope": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel"
+      },
+      "type": "Microsoft.Authorization/roleAssignments"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.Authorization/roleAssignments/r6",
+      "name": "r6",
+      "properties": {
+        "principalId": "00000000-0000-4000-8000-0000000000a1",
+        "principalType": "Group",
+        "roleDefinitionId": "/subscriptions/00000000-0000-4000-8000-00000000005b/providers/Microsoft.Authorization/roleDefinitions/ab8e14d6-4a74-4a29-9ba8-549422addade",
+        "scope": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel"
+      },
+      "type": "Microsoft.Authorization/roleAssignments"
+    }
+  ]
+}

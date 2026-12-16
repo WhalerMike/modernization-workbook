@@ -2276,6 +2276,56 @@
   "page": "index.docx",
   "title": "Building Information Protection"
  },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/01-what-the-workspace-holds.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "01-what-the-workspace-holds.docx",
+  "title": "Building Microsoft Sentinel"
+ },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/02-the-source-register.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "02-the-source-register.docx",
+  "title": "Building Microsoft Sentinel"
+ },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/03-proving-delivery.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "03-proving-delivery.docx",
+  "title": "Building Microsoft Sentinel"
+ },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/04-retention-and-tiers.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "04-retention-and-tiers.docx",
+  "title": "Building Microsoft Sentinel"
+ },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/05-rules-as-code.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "05-rules-as-code.docx",
+  "title": "Building Microsoft Sentinel"
+ },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/06-cost-without-blind-spots.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "06-cost-without-blind-spots.docx",
+  "title": "Building Microsoft Sentinel"
+ },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/07-the-move-to-the-defender-portal.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "07-the-move-to-the-defender-portal.docx",
+  "title": "Building Microsoft Sentinel"
+ },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/08-operating-and-evidence.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "08-operating-and-evidence.docx",
+  "title": "Building Microsoft Sentinel"
+ },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/09-deploying-to-test-and-production.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "09-deploying-to-test-and-production.docx",
+  "title": "Building Microsoft Sentinel"
+ },
+ "docs/project-plans/developer-workbooks/microsoft-sentinel/index.md": {
+  "bundle": "building-microsoft-sentinel-bundle.docx",
+  "page": "index.docx",
+  "title": "Building Microsoft Sentinel"
+ },
  "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md": {
   "bundle": "building-non-person-identity-bundle.docx",
   "page": "01-non-person-identity-inventory-as-code.docx",

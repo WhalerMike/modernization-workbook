@@ -1,0 +1,8 @@
+[
+  {
+    "RuleName": "FMP-DET-15 DNS beaconing",
+    "Reason": "The query was blocked as it was consuming too many resources.",
+    "Failures": 3,
+    "Last": "2026-12-13T04:00:00Z"
+  }
+]

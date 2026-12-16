@@ -1,0 +1,12 @@
+PS> ./Invoke-SnRetention.ps1 -SettingsPath tests/fixtures/settings.november.json -SnapshotPath tests/fixtures/snapshots/2026-11-30 -OutputPath "$Run/retention-november" -AsOf 2026-11-30T12:00:00Z
+RT-01        Pass  AADRiskyUsers: Analytics, 183 and 1095 days
+RT-02        Pass  AuditLogs: Analytics, 183 and 1095 days
+RT-03        Pass  AzureActivity: Analytics, 183 and 1095 days
+RT-04        Pass  CommonSecurityLog: Analytics, 183 and 1095 days
+RT-05        Pass  OfficeActivity: Analytics, 183 and 1095 days
+RT-06        Pass  SecurityEvent: Analytics, 183 and 1095 days
+RT-07        Pass  SigninLogs: Analytics, 183 and 1095 days
+RT-08        Pass  Syslog: Analytics, 183 and 1095 days
+RT-09        Pass  ThreatIntelIndicators: Analytics, 183 and 365 days
+XP-01        Pass  Evidence copy: AuditLogs, AzureActivity, OfficeActivity, SigninLogs exported; check the storage account's immutability policy by hand
+retention: Pass (10 pass, 0 fail, 0 other). Written to ../../results/microsoft-sentinel-04/lab1/<run>/retention-november

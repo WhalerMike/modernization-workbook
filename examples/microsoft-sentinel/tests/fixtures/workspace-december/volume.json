@@ -1,0 +1,27 @@
+[
+  {
+    "DataType": "AuditLogs",
+    "LastDayMB": 603.9,
+    "WeekAgoMB": 600.2
+  },
+  {
+    "DataType": "CommonSecurityLog",
+    "LastDayMB": 19702.7,
+    "WeekAgoMB": 19688.0
+  },
+  {
+    "DataType": "SecurityEvent",
+    "LastDayMB": 5501.2,
+    "WeekAgoMB": 5544.9
+  },
+  {
+    "DataType": "SigninLogs",
+    "LastDayMB": 2012.6,
+    "WeekAgoMB": 2040.1
+  },
+  {
+    "DataType": "Syslog",
+    "LastDayMB": 3177.4,
+    "WeekAgoMB": 3188.8
+  }
+]

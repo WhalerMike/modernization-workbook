@@ -1,0 +1,37 @@
+{
+  "available": true,
+  "items": [
+    {
+      "LastEvent": "2026-10-05T11:52:00Z",
+      "TableName": "AuditLogs"
+    },
+    {
+      "LastEvent": "2026-10-05T11:05:00Z",
+      "TableName": "AzureActivity"
+    },
+    {
+      "LastEvent": "2026-10-05T11:52:00Z",
+      "TableName": "CommonSecurityLog"
+    },
+    {
+      "LastEvent": "2026-10-05T11:52:00Z",
+      "TableName": "OfficeActivity"
+    },
+    {
+      "LastEvent": "2026-10-05T11:52:00Z",
+      "TableName": "SecurityEvent"
+    },
+    {
+      "LastEvent": "2026-10-05T11:52:00Z",
+      "TableName": "SigninLogs"
+    },
+    {
+      "LastEvent": "2026-10-05T06:40:00Z",
+      "TableName": "Syslog"
+    },
+    {
+      "LastEvent": "2026-10-05T07:30:00Z",
+      "TableName": "ThreatIntelIndicators"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+PS> ./Invoke-SnOperate.ps1 -SettingsPath tests/fixtures/settings.december.json -BaselinePath tests/fixtures/snapshots/2026-11-30 -SnapshotPath tests/fixtures/snapshots/2026-12-14 -OutputPath "$Run/operate" -AsOf 2026-12-14T12:00:00Z
+DF-01        Fail  rule:FMP-DET-11 Privileged role activation outside hours: changed: queryFrequency, queryPeriod; not in the change log
+DF-02        Fail  table:SecurityEvent: searchable for 90 days, was 183; not in the change log
+DF-03        Pass  access:00000000-0000-4000-8000-0000000000a1/ab8e14d6-4a74-4a29-9ba8-549422addade: a role was granted on this workspace; CHG-3112
+RH-01        Fail  FMP-DET-15 DNS beaconing: failed 3 time(s) in 7 days: The query was blocked as it was consuming too many resources.
+RA-01        Fail  FMP-DET-11 Privileged role activation outside hours: changed 1 time(s) by jordan.lee@contoso.example, not by the deployment identity
+operate: Fail (1 pass, 4 fail, 0 other). Written to ../../results/microsoft-sentinel-08/lab1/<run>/operate

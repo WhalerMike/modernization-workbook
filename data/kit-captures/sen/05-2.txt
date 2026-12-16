@@ -1,0 +1,4 @@
+PS> $Run = "C:\FMWLabs\results\microsoft-sentinel-05\lab1\$(Get-Date -AsUTC -Format 'yyyy-MM-ddTHHmmssZ')"
+PS> New-Item -ItemType Directory -Path $Run -Force | Out-Null
+PS> $Run
+C:/FMWLabs/results/microsoft-sentinel-05/lab1/<run>

@@ -1,0 +1,38 @@
+{
+  "id": "FMP-DET-38",
+  "name": "de700000-0000-4000-8000-000000000038",
+  "kind": "Scheduled",
+  "tables": [
+    "AADRiskyUsers"
+  ],
+  "properties": {
+    "displayName": "FMP-DET-38 User at high risk or confirmed compromised",
+    "description": "User at high risk or confirmed compromised. Owner: detection engineer.",
+    "severity": "High",
+    "enabled": true,
+    "query": "// FMP-DET-38 User at high risk or confirmed compromised. Every 15m, lookback 1h.\nAADRiskyUsers\n| where TimeGenerated > ago(1h)\n| summarize arg_max(RiskLastUpdatedDateTime, *) by Id\n| where RiskState == \"confirmedCompromised\" or (RiskState == \"atRisk\" and RiskLevel == \"high\")\n| project RiskLastUpdatedDateTime, UserPrincipalName, RiskLevel, RiskState, RiskDetail",
+    "queryFrequency": "PT15M",
+    "queryPeriod": "PT1H",
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0,
+    "suppressionEnabled": false,
+    "suppressionDuration": "PT5H",
+    "tactics": [
+      "CredentialAccess"
+    ],
+    "entityMappings": [
+      {
+        "entityType": "Account",
+        "fieldMappings": [
+          {
+            "identifier": "FullName",
+            "columnName": "UserPrincipalName"
+          }
+        ]
+      }
+    ],
+    "incidentConfiguration": {
+      "createIncident": true
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "available": true,
+  "items": [
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/tables/AADRiskyUsers",
+      "name": "AADRiskyUsers",
+      "properties": {
+        "plan": "Analytics",
+        "provisioningState": "Succeeded",
+        "retentionInDays": 183,
+        "totalRetentionInDays": 1095
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/tables"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/tables/AuditLogs",
+      "name": "AuditLogs",
+      "properties": {
+        "plan": "Analytics",
+        "provisioningState": "Succeeded",
+        "retentionInDays": 183,
+        "totalRetentionInDays": 1095
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/tables"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/tables/AzureActivity",
+      "name": "AzureActivity",
+      "properties": {
+        "plan": "Analytics",
+        "provisioningState": "Succeeded",
+        "retentionInDays": 183,
+        "totalRetentionInDays": 1095
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/tables"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/tables/CommonSecurityLog",
+      "name": "CommonSecurityLog",
+      "properties": {
+        "plan": "Analytics",
+        "provisioningState": "Succeeded",
+        "retentionInDays": 183,
+        "totalRetentionInDays": 1095
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/tables"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/tables/OfficeActivity",
+      "name": "OfficeActivity",
+      "properties": {
+        "plan": "Analytics",
+        "provisioningState": "Succeeded",
+        "retentionInDays": 183,
+        "totalRetentionInDays": 1095
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/tables"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/tables/SecurityEvent",
+      "name": "SecurityEvent",
+      "properties": {
+        "plan": "Analytics",
+        "provisioningState": "Succeeded",
+        "retentionInDays": 90,
+        "totalRetentionInDays": 1095
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/tables"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/tables/SigninLogs",
+      "name": "SigninLogs",
+      "properties": {
+        "plan": "Analytics",
+        "provisioningState": "Succeeded",
+        "retentionInDays": 183,
+        "totalRetentionInDays": 1095
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/tables"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/tables/Syslog",
+      "name": "Syslog",
+      "properties": {
+        "plan": "Analytics",
+        "provisioningState": "Succeeded",
+        "retentionInDays": 183,
+        "totalRetentionInDays": 1095
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/tables"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/tables/ThreatIntelIndicators",
+      "name": "ThreatIntelIndicators",
+      "properties": {
+        "plan": "Analytics",
+        "provisioningState": "Succeeded",
+        "retentionInDays": 183,
+        "totalRetentionInDays": 365
+      },
+      "type": "Microsoft.OperationalInsights/workspaces/tables"
+    }
+  ]
+}

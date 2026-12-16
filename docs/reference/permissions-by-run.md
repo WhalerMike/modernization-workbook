@@ -28,6 +28,7 @@ Every **Reads only** run, grouped by the identity that runs it against productio
 | [Defender XDR](#defender-xdr) | 11 | 9 | 2 | `CustomDetection.Read.All`<br>`SecurityIncident.Read.All`<br>`ThreatHunting.Read.All` |
 | [Azure Security](#azure-security) | 8 | 8 | 0 | — |
 | [Information Protection](#information-protection) | 8 | 8 | 0 | — |
+| [Microsoft Sentinel](#microsoft-sentinel) | 1 | 1 | 0 | — |
 | [Security Tool Selection](#security-tool-selection) | 1 | 1 | 0 | `LicenseAssignment.Read.All` |
 | [Provider Notices](#provider-notices) | 1 | 1 | 0 | `ServiceHealth.Read.All`<br>`ServiceMessage.Read.All` |
 | [SQL Server Identity](#sql-server-identity) | 3 | 2 | 1 | — |
@@ -192,6 +193,14 @@ From [`examples/information-protection/config/calls.json`](https://github.com/Wh
 | `inventory` | — | Reads only | — | Compliance Administrator, or the DLP Compliance Management role group<br>Content Explorer List viewer | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
 | `labels` | — | Reads only | — | Compliance Administrator, or Information Protection Admin | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
 | `protection` | — | Reads only | — | Compliance Administrator<br>Compliance Administrator, or Information Protection Admin<br>Global Reader, or another role Connect-AipService accepts<br>Organization Management, or View-Only Configuration | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
+
+## Microsoft Sentinel {#microsoft-sentinel}
+
+From [`examples/microsoft-sentinel/config/calls.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/microsoft-sentinel/config/calls.json). Taught in [Microsoft Sentinel](../../docs/project-plans/developer-workbooks/microsoft-sentinel/index.md).
+
+| Run | Chapter or runbook | Reads or changes | Microsoft Graph permissions | Roles | Other rights | On the platform host (WD-181) |
+|---|---|---|---|---|---|---|
+| `export` | 01 | Reads only | — | Microsoft Sentinel Reader | — | `gmsa-fmpassess$`; Azure as the Sentinel checks app |
 
 ## Security Tool Selection {#security-tool-selection}
 
@@ -388,6 +397,12 @@ One weekly scheduled run of four kits ([WD-180](../about/decision-register.md#wd
 | Information Protection | `dlp` | [Chapter 06](../../docs/project-plans/developer-workbooks/information-protection/06-dlp-and-auto-labeling.md) | — | Compliance Administrator, or the DLP Compliance Management role group | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
 | Information Protection | `audit` | [Chapter 07](../../docs/project-plans/developer-workbooks/information-protection/07-audit-and-the-synthetic-events.md) | — | Audit Logs, or View-Only Audit Logs<br>Compliance Administrator, or Organization Management | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
 | Information Protection | `drift` | [Chapter 08](../../docs/project-plans/developer-workbooks/information-protection/08-drift-metrics-and-the-monthly-evidence-run.md) | — | Audit Logs, or View-Only Audit Logs<br>Compliance Administrator<br>Compliance Administrator, or Information Protection Admin<br>Compliance Administrator, or Organization Management<br>Compliance Administrator, or the DLP Compliance Management role group<br>Global Reader, or another role Connect-AipService accepts<br>Organization Management, or View-Only Configuration | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
+
+### Microsoft Sentinel reader app {#production-microsoft-sentinel}
+
+| Kit | Run | Taught in | Microsoft Graph permissions | Roles | Other rights | Identity |
+|---|---|---|---|---|---|---|
+| Microsoft Sentinel | `export` | [Chapter 01](../../docs/project-plans/developer-workbooks/microsoft-sentinel/01-what-the-workspace-holds.md) | — | Microsoft Sentinel Reader | — | `gmsa-fmpassess$`; Azure as the Sentinel checks app |
 
 ### Security Tool Selection reader app {#production-security-tool-selection}
 

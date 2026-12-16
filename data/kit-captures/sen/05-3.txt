@@ -1,0 +1,21 @@
+PS> ./Invoke-SnRules.ps1 -SettingsPath tests/fixtures/settings.october.json -SnapshotPath tests/fixtures/snapshots/2026-10-05 -OutputPath "$Run/rules-october" -AsOf 2026-10-05T12:00:00Z
+DR-01        Pass  FMP-DET-01: same as the library; on, makes incidents
+TS-01        Pass  FMP-DET-01: fired in a test on 2026-08-20, version e3e80b660947
+DR-02        Fail  FMP-DET-11: differs from the library: query
+TS-02        Fail  FMP-DET-11: changed since it fired on 2026-05-12: version 4f99530281ee, tested 3f0d2a7c91be
+DR-03        Pass  FMP-DET-15: same as the library; on, makes incidents
+TS-03        Fail  FMP-DET-15: no test on record in which it fired
+DR-04        Fail  FMP-DET-19: differs from the library: enabled
+TS-04        Pass  FMP-DET-19: fired in a test on 2026-09-02, version 674296d06147
+DR-05        Pass  FMP-DET-21: same as the library; on, makes incidents
+TS-05        Pass  FMP-DET-21: fired in a test on 2026-08-20, version e9a521e0508d
+DR-06        Fail  FMP-DET-22: turned off by Sentinel after repeated failures
+TS-06        Pass  FMP-DET-22: fired in a test on 2026-08-20, version 9e0f279775f1
+DR-07        Fail  FMP-DET-23: not in the workspace
+TS-07        Fail  FMP-DET-23: no test on record in which it fired
+DR-08        Pass  FMP-DET-38: same as the library; on, makes incidents
+TS-08        Pass  FMP-DET-38: fired in a test on 2026-08-20, version 3e604bb914b6
+XR-01        Pass  Advanced Multistage Attack Detection: built-in: Fusion
+XR-02        Fail  Rare application consent: in the workspace and not in the library; last changed 2026-04-11
+XR-03        Fail  test rule - delete me: in the workspace and not in the library; last changed 2026-06-30
+rules: Fail (10 pass, 9 fail, 0 other). Written to ../../results/microsoft-sentinel-05/lab1/<run>/rules-october

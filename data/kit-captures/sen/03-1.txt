@@ -1,0 +1,1 @@
+PS> Set-Location C:\FMWLabs\microsoft-sentinel-code\microsoft-sentinel

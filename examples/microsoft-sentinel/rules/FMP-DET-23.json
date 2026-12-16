@@ -1,0 +1,38 @@
+{
+  "id": "FMP-DET-23",
+  "name": "de700000-0000-4000-8000-000000000023",
+  "kind": "Scheduled",
+  "tables": [
+    "AzureActivity"
+  ],
+  "properties": {
+    "displayName": "FMP-DET-23 Diagnostic setting deleted",
+    "description": "Diagnostic setting deleted. Owner: detection engineer.",
+    "severity": "High",
+    "enabled": true,
+    "query": "// FMP-DET-23 Diagnostic setting deleted. Schedule: every 1h, lookback 1h.\nAzureActivity\n| where OperationNameValue =~ \"Microsoft.Insights/diagnosticSettings/delete\"\n| summarize arg_max(TimeGenerated, *) by CorrelationId\n| project TimeGenerated, Caller, CallerIpAddress, ActivityStatusValue, _ResourceId",
+    "queryFrequency": "PT1H",
+    "queryPeriod": "PT1H",
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0,
+    "suppressionEnabled": false,
+    "suppressionDuration": "PT5H",
+    "tactics": [
+      "DefenseEvasion"
+    ],
+    "entityMappings": [
+      {
+        "entityType": "IP",
+        "fieldMappings": [
+          {
+            "identifier": "Address",
+            "columnName": "CallerIpAddress"
+          }
+        ]
+      }
+    ],
+    "incidentConfiguration": {
+      "createIncident": true
+    }
+  }
+}

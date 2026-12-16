@@ -1,0 +1,12 @@
+[
+  {
+    "ProviderName": "Azure Sentinel",
+    "Incidents": 31,
+    "Last": "2026-10-05T10:12:00Z"
+  },
+  {
+    "ProviderName": "Microsoft 365 Defender",
+    "Incidents": 18,
+    "Last": "2026-10-05T09:40:00Z"
+  }
+]

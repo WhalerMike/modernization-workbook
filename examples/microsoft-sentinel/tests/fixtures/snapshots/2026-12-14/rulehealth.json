@@ -1,0 +1,11 @@
+{
+  "available": true,
+  "items": [
+    {
+      "Failures": 3,
+      "Last": "2026-12-13T04:00:00Z",
+      "Reason": "The query was blocked as it was consuming too many resources.",
+      "RuleName": "FMP-DET-15 DNS beaconing"
+    }
+  ]
+}

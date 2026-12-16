@@ -1,0 +1,234 @@
+{
+  "_comment": "Each step of the Sentinel kit, with the NIST SP 800-53 Rev 5 controls it supports and the FedRAMP Key Security Indicators aligned to them. The pairs are the Microsoft Sentinel guide's 'Requirements and KSIs' table. Control parts are short paraphrases, not NIST's text. KSIs are FedRAMP's indicators for cloud service providers: the agency lines its own evidence up with them and doesn't report KSIs itself. Cost has no KSI, because none covers log storage capacity. Which step supports which control is the program's reading; the agency's assessor decides. 'stages' lists the steps each stage's evidence must hold before the go/no-go.",
+  "version": 1,
+  "controls": {
+    "AC-6": {
+      "title": "Least Privilege",
+      "part": "give people and processes only the access they need"
+    },
+    "AU-2": {
+      "title": "Event Logging",
+      "part": "decide which events to log and review the choice"
+    },
+    "AU-4": {
+      "title": "Audit Log Storage Capacity",
+      "part": "allocate enough storage for the audit log"
+    },
+    "AU-5": {
+      "title": "Response to Audit Logging Process Failures",
+      "part": "alert someone when logging fails"
+    },
+    "AU-6": {
+      "title": "Audit Record Review, Analysis, and Reporting",
+      "part": "review and analyze audit records and report findings"
+    },
+    "AU-6(3)": {
+      "title": "Audit Record Review, Analysis, and Reporting | Correlate Audit Record Repositories",
+      "part": "correlate records across repositories"
+    },
+    "AU-9": {
+      "title": "Protection of Audit Information",
+      "part": "protect audit information from change and deletion"
+    },
+    "AU-11": {
+      "title": "Audit Record Retention",
+      "part": "retain audit records for a defined period"
+    },
+    "AU-12": {
+      "title": "Audit Record Generation",
+      "part": "generate audit records for the chosen events"
+    },
+    "CA-7": {
+      "title": "Continuous Monitoring",
+      "part": "a continuous monitoring strategy with metrics and assessment frequencies"
+    },
+    "CM-2": {
+      "title": "Baseline Configuration",
+      "part": "keep a current baseline configuration under configuration control"
+    },
+    "CM-3": {
+      "title": "Configuration Change Control",
+      "part": "review, approve, document and monitor configuration-controlled changes"
+    },
+    "CM-3(2)": {
+      "title": "Configuration Change Control | Testing, Validation, and Documentation of Changes",
+      "part": "test changes before they're finally put in place"
+    },
+    "CM-8": {
+      "title": "System Component Inventory",
+      "part": "an accurate inventory of system components"
+    },
+    "IR-4": {
+      "title": "Incident Handling",
+      "part": "an incident handling capability from preparation to recovery"
+    },
+    "SI-4": {
+      "title": "System Monitoring",
+      "part": "monitor the system to detect attacks and unauthorized use"
+    }
+  },
+  "steps": {
+    "EXPORT": {
+      "script": "Export-SnSnapshot.ps1",
+      "title": "The dated snapshot of the workspace",
+      "controls": [
+        "CM-8"
+      ],
+      "ksis": [
+        "KSI-PIY-GIV"
+      ]
+    },
+    "INVENTORY": {
+      "script": "Invoke-SnInventory.ps1",
+      "title": "What the workspace holds and who can change it",
+      "controls": [
+        "CM-8",
+        "AC-6"
+      ],
+      "ksis": [
+        "KSI-PIY-GIV",
+        "KSI-IAM-ELP"
+      ]
+    },
+    "REGISTER": {
+      "script": "Invoke-SnRegister.ps1",
+      "title": "The source register",
+      "controls": [
+        "AU-2",
+        "AU-11"
+      ],
+      "ksis": [
+        "KSI-MLA-LET",
+        "KSI-MLA-OSM"
+      ]
+    },
+    "DELIVERY": {
+      "script": "Invoke-SnDelivery.ps1",
+      "title": "Delivery from each source",
+      "controls": [
+        "AU-12",
+        "AU-5",
+        "AU-6(3)"
+      ],
+      "ksis": [
+        "KSI-MLA-LET",
+        "KSI-MLA-OSM"
+      ]
+    },
+    "RETENTION": {
+      "script": "Invoke-SnRetention.ps1",
+      "title": "Retention and tiers",
+      "controls": [
+        "AU-11",
+        "AU-9"
+      ],
+      "ksis": [
+        "KSI-MLA-OSM"
+      ]
+    },
+    "RULES": {
+      "script": "Invoke-SnRules.ps1",
+      "title": "The rules against the library",
+      "controls": [
+        "CM-3(2)",
+        "CM-2",
+        "SI-4"
+      ],
+      "ksis": [
+        "KSI-CMT-VTD",
+        "KSI-MLA-EVC",
+        "KSI-MLA-RVL"
+      ]
+    },
+    "COST": {
+      "script": "Invoke-SnCost.ps1",
+      "title": "Volume, budget and reductions",
+      "controls": [
+        "AU-4"
+      ],
+      "ksis": []
+    },
+    "MOVE": {
+      "script": "Invoke-SnMove.ps1",
+      "title": "The move to the Defender portal",
+      "controls": [
+        "IR-4",
+        "CM-3",
+        "AU-6"
+      ],
+      "ksis": [
+        "KSI-INR-RIR",
+        "KSI-CMT-LMC",
+        "KSI-MLA-RVL"
+      ]
+    },
+    "OPERATE": {
+      "script": "Invoke-SnOperate.ps1",
+      "title": "Changes since the approved snapshot",
+      "controls": [
+        "AU-6",
+        "CA-7",
+        "AU-5"
+      ],
+      "ksis": [
+        "KSI-MLA-RVL",
+        "KSI-MLA-EVC",
+        "KSI-MLA-OSM"
+      ]
+    },
+    "EVIDENCE": {
+      "script": "Invoke-SnEvidence.ps1",
+      "title": "The evidence record",
+      "controls": [
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC"
+      ]
+    },
+    "PREFLIGHT": {
+      "script": "deploy/Test-SnPreflight.ps1",
+      "title": "The preflight for test or production",
+      "controls": [
+        "CM-3"
+      ],
+      "ksis": [
+        "KSI-CMT-LMC"
+      ]
+    },
+    "SCHEDULEDRUN": {
+      "script": "deploy/Invoke-SnScheduledRun.ps1",
+      "title": "The scheduled run",
+      "controls": [
+        "CA-7",
+        "CM-3"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC",
+        "KSI-CMT-LMC"
+      ]
+    }
+  },
+  "stages": {
+    "test": [
+      "PREFLIGHT",
+      "EXPORT",
+      "REGISTER",
+      "RETENTION",
+      "RULES",
+      "SCHEDULEDRUN"
+    ],
+    "production": [
+      "PREFLIGHT",
+      "EXPORT",
+      "INVENTORY",
+      "REGISTER",
+      "DELIVERY",
+      "RETENTION",
+      "RULES",
+      "MOVE",
+      "OPERATE",
+      "SCHEDULEDRUN"
+    ]
+  }
+}

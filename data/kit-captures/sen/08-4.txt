@@ -1,0 +1,9 @@
+PS> ./Invoke-SnCaseRun.ps1 -SettingsPath tests/fixtures/settings.november.json -SnapshotPath tests/fixtures/snapshots/2026-11-30 -RunRoot "$Run/case" -EvidencePath "$Run/evidence" -AsOf 2026-11-30T12:00:00Z
+inventory      Pass      0 fail  0001
+register       Pass      0 fail  0002
+delivery       Pass      0 fail  0003
+retention      Pass      0 fail  0004
+rules          Pass      0 fail  0005
+cost           Pass      0 fail  0006
+move           Pass      0 fail  0007
+operate        Not yet   0 fail        waiting for: an approved snapshot

@@ -1,0 +1,12 @@
+PS> ./Invoke-SnRetention.ps1 -SettingsPath tests/fixtures/settings.october.json -SnapshotPath tests/fixtures/snapshots/2026-10-05 -OutputPath "$Run/retention-october" -AsOf 2026-10-05T12:00:00Z
+RT-01        Fail  AADRiskyUsers: not in the workspace
+RT-02        Pass  AuditLogs: Analytics, 183 and 1095 days
+RT-03        Fail  AzureActivity: retrievable for 183 days, not 1095
+RT-04        Pass  CommonSecurityLog: Analytics, 183 and 1095 days
+RT-05        Pass  OfficeActivity: Analytics, 183 and 1095 days
+RT-06        Pass  SecurityEvent: Analytics, 183 and 1095 days
+RT-07        Pass  SigninLogs: Analytics, 183 and 1095 days
+RT-08        Fail  Syslog: searchable for 90 days, not 183
+RT-09        Pass  ThreatIntelIndicators: Analytics, 183 and 365 days
+XP-01        Fail  Evidence copy: no enabled export rule copies AuditLogs, AzureActivity, OfficeActivity, SigninLogs
+retention: Fail (6 pass, 4 fail, 0 other). Written to ../../results/microsoft-sentinel-04/lab1/<run>/retention-october

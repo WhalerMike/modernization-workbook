@@ -1,0 +1,14 @@
+PS> ./Invoke-SnMove.ps1 -SettingsPath tests/fixtures/settings.november.json -SnapshotPath tests/fixtures/snapshots/2026-11-30 -OutputPath "$Run/move-november" -AsOf 2026-11-30T12:00:00Z
+MV-01        Pass  Production: connected to the Defender portal on 2026-11-20
+PR-01        Pass  Private-only queries: off
+PR-02        Pass  Customer-managed key: not in use
+PR-03        Pass  Table permissions on IdentityInfo: none set; Security engineering, 2026-10-14
+PR-04        Pass  Primary workspace: one workspace; Security engineering, 2026-10-01
+PR-05        Pass  Data handling terms: read by the ISSO and the privacy officer, 2026-10-29
+AU-01        Pass  Send to the ticket queue: uses no field the move changes
+AU-02        Pass  Close test incidents: uses no field the move changes
+AU-03        Pass  Route Defender incidents: uses IncidentProviderName; tested in CHG-3090
+IN-01        Pass  Incident provider: Microsoft XDR made 41 incident(s) in the last week
+EE-01        Pass  Start-to-finish test: from event to closure in 2.5 hours
+RB-01        Pass  Runbooks: 2 file(s), none links to the Azure portal
+move: Pass (12 pass, 0 fail, 0 other). Written to ../../results/microsoft-sentinel-07/lab1/<run>/move-november

@@ -1,0 +1,38 @@
+{
+  "id": "FMP-DET-22",
+  "name": "de700000-0000-4000-8000-000000000022",
+  "kind": "Scheduled",
+  "tables": [
+    "OfficeActivity"
+  ],
+  "properties": {
+    "displayName": "FMP-DET-22 Tenant auditing turned off",
+    "description": "Tenant auditing turned off. Owner: detection engineer.",
+    "severity": "High",
+    "enabled": true,
+    "query": "// FMP-DET-22 Tenant auditing turned off. Schedule: every 1h, lookback 1h.\nOfficeActivity\n| where Operation == \"Set-AdminAuditLogConfig\"\n| where Parameters has \"UnifiedAuditLogIngestionEnabled\" and Parameters has \"False\"\n| project TimeGenerated, UserId, Operation, Parameters",
+    "queryFrequency": "PT1H",
+    "queryPeriod": "PT1H",
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0,
+    "suppressionEnabled": false,
+    "suppressionDuration": "PT5H",
+    "tactics": [
+      "DefenseEvasion"
+    ],
+    "entityMappings": [
+      {
+        "entityType": "Account",
+        "fieldMappings": [
+          {
+            "identifier": "FullName",
+            "columnName": "UserId"
+          }
+        ]
+      }
+    ],
+    "incidentConfiguration": {
+      "createIncident": true
+    }
+  }
+}

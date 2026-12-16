@@ -1,0 +1,193 @@
+{
+  "_comment": "Every read the kit makes: Azure Resource Manager GETs with Invoke-AzRestMethod and Log Analytics queries with Invoke-AzOperationalInsightsQuery, on commercial Azure (AzureCloud), where a Microsoft 365 GCC tenant's workspace lives. Paths, API versions, property names and the role's actions were read on the cited Microsoft Learn pages on December 16, 2026. {workspace} is the workspace's resource path from the settings. An optional read that fails is recorded as unavailable, never as empty. The kit writes nothing.",
+  "readOn": "2026-12-16",
+  "tasks": {
+    "export": {
+      "chapter": "01",
+      "mode": "read"
+    }
+  },
+  "calls": [
+    {
+      "id": "workspace",
+      "kind": "arm",
+      "method": "GET",
+      "path": "{workspace}",
+      "apiVersion": "2026-03-01",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/rest/api/loganalytics/workspaces/get",
+      "tasks": [
+        "export"
+      ],
+      "writes": false,
+      "single": true
+    },
+    {
+      "id": "onboarding",
+      "kind": "arm",
+      "method": "GET",
+      "path": "{workspace}/providers/Microsoft.SecurityInsights/onboardingStates",
+      "apiVersion": "2025-09-01",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/rest/api/securityinsights/sentinel-onboarding-states/list",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "connectors",
+      "kind": "arm",
+      "method": "GET",
+      "path": "{workspace}/providers/Microsoft.SecurityInsights/dataConnectors",
+      "apiVersion": "2025-09-01",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/rest/api/securityinsights/data-connectors/list",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "tables",
+      "kind": "arm",
+      "method": "GET",
+      "path": "{workspace}/tables",
+      "apiVersion": "2026-03-01",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/rest/api/loganalytics/tables/list-by-workspace",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "exports",
+      "kind": "arm",
+      "method": "GET",
+      "path": "{workspace}/dataExports",
+      "apiVersion": "2026-03-01",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/rest/api/loganalytics/data-exports/list-by-workspace",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "rules",
+      "kind": "arm",
+      "method": "GET",
+      "path": "{workspace}/providers/Microsoft.SecurityInsights/alertRules",
+      "apiVersion": "2025-09-01",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/rest/api/securityinsights/alert-rules/list",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "automation",
+      "kind": "arm",
+      "method": "GET",
+      "path": "{workspace}/providers/Microsoft.SecurityInsights/automationRules",
+      "apiVersion": "2025-09-01",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/rest/api/securityinsights/automation-rules/list",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "access",
+      "kind": "arm",
+      "method": "GET",
+      "path": "{workspace}/providers/Microsoft.Authorization/roleAssignments",
+      "apiVersion": "2022-04-01",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/rest/api/authorization/role-assignments/list-for-scope",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "usage",
+      "kind": "kql",
+      "cmdlet": "Invoke-AzOperationalInsightsQuery",
+      "queryFile": "queries/usage.kql",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/azure/sentinel/billing-monitor-costs",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "volume",
+      "kind": "kql",
+      "cmdlet": "Invoke-AzOperationalInsightsQuery",
+      "queryFile": "queries/volume.kql",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/azure/azure-monitor/reference/tables/usage",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "freshness",
+      "kind": "kql",
+      "cmdlet": "Invoke-AzOperationalInsightsQuery",
+      "queryFile": "queries/freshness.kql",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/azure/azure-monitor/logs/data-platform-logs",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "incidents",
+      "kind": "kql",
+      "cmdlet": "Invoke-AzOperationalInsightsQuery",
+      "queryFile": "queries/incidents.kql",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/azure/sentinel/move-to-defender",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "rulehealth",
+      "kind": "kql",
+      "cmdlet": "Invoke-AzOperationalInsightsQuery",
+      "queryFile": "queries/rulehealth.kql",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/azure/sentinel/monitor-analytics-rule-integrity",
+      "tasks": [
+        "export"
+      ],
+      "writes": false,
+      "optional": true,
+      "needs": "auditing and health monitoring turned on (guide G3)"
+    },
+    {
+      "id": "ruleaudit",
+      "kind": "kql",
+      "cmdlet": "Invoke-AzOperationalInsightsQuery",
+      "queryFile": "queries/ruleaudit.kql",
+      "role": "Microsoft Sentinel Reader",
+      "doc": "https://learn.microsoft.com/azure/sentinel/monitor-analytics-rule-integrity",
+      "tasks": [
+        "export"
+      ],
+      "writes": false,
+      "optional": true,
+      "needs": "auditing and health monitoring turned on (guide G3)"
+    }
+  ]
+}

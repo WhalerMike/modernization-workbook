@@ -1,0 +1,60 @@
+{
+  "available": true,
+  "items": [
+    {
+      "BillableGB": 610.2,
+      "DataType": "CommonSecurityLog",
+      "TotalGB": 610.2
+    },
+    {
+      "BillableGB": 412.5,
+      "DataType": "SecurityEvent",
+      "TotalGB": 412.5
+    },
+    {
+      "BillableGB": 240.8,
+      "DataType": "ContosoApp_CL",
+      "TotalGB": 240.8
+    },
+    {
+      "BillableGB": 98.4,
+      "DataType": "Syslog",
+      "TotalGB": 98.4
+    },
+    {
+      "BillableGB": 61.0,
+      "DataType": "SigninLogs",
+      "TotalGB": 61.0
+    },
+    {
+      "BillableGB": 18.3,
+      "DataType": "AuditLogs",
+      "TotalGB": 18.3
+    },
+    {
+      "BillableGB": 1.1,
+      "DataType": "ThreatIntelIndicators",
+      "TotalGB": 1.1
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "OfficeActivity",
+      "TotalGB": 22.0
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "AzureActivity",
+      "TotalGB": 6.2
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "SecurityAlert",
+      "TotalGB": 0.4
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "SecurityIncident",
+      "TotalGB": 0.3
+    }
+  ]
+}

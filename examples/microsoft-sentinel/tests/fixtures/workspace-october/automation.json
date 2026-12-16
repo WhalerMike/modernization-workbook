@@ -1,0 +1,99 @@
+[
+  {
+    "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/automationRules/au1",
+    "name": "au1",
+    "type": "Microsoft.SecurityInsights/automationRules",
+    "properties": {
+      "displayName": "Send to the ticket queue",
+      "order": 1,
+      "triggeringLogic": {
+        "isEnabled": true,
+        "triggersOn": "Incidents",
+        "triggersWhen": "Created",
+        "conditions": [
+          {
+            "conditionType": "Property",
+            "conditionProperties": {
+              "propertyName": "IncidentSeverity",
+              "operator": "Contains",
+              "propertyValues": [
+                "High",
+                "Medium"
+              ]
+            }
+          }
+        ]
+      },
+      "actions": [
+        {
+          "order": 1,
+          "actionType": "RunPlaybook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/automationRules/au2",
+    "name": "au2",
+    "type": "Microsoft.SecurityInsights/automationRules",
+    "properties": {
+      "displayName": "Close test incidents",
+      "order": 2,
+      "triggeringLogic": {
+        "isEnabled": true,
+        "triggersOn": "Incidents",
+        "triggersWhen": "Created",
+        "conditions": [
+          {
+            "conditionType": "Property",
+            "conditionProperties": {
+              "propertyName": "IncidentTitle",
+              "operator": "Contains",
+              "propertyValues": [
+                "Test"
+              ]
+            }
+          }
+        ]
+      },
+      "actions": [
+        {
+          "order": 1,
+          "actionType": "ModifyProperties"
+        }
+      ]
+    }
+  },
+  {
+    "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/automationRules/au3",
+    "name": "au3",
+    "type": "Microsoft.SecurityInsights/automationRules",
+    "properties": {
+      "displayName": "Route Defender incidents",
+      "order": 3,
+      "triggeringLogic": {
+        "isEnabled": true,
+        "triggersOn": "Incidents",
+        "triggersWhen": "Created",
+        "conditions": [
+          {
+            "conditionType": "Property",
+            "conditionProperties": {
+              "propertyName": "IncidentProviderName",
+              "operator": "Contains",
+              "propertyValues": [
+                "Microsoft 365 Defender"
+              ]
+            }
+          }
+        ]
+      },
+      "actions": [
+        {
+          "order": 1,
+          "actionType": "RunPlaybook"
+        }
+      ]
+    }
+  }
+]

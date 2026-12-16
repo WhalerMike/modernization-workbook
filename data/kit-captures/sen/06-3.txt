@@ -1,0 +1,9 @@
+PS> ./Invoke-SnCost.ps1 -SettingsPath tests/fixtures/settings.october.json -SnapshotPath tests/fixtures/snapshots/2026-10-05 -OutputPath "$Run/cost-october" -AsOf 2026-10-05T12:00:00Z
+BV-01        Pass  CommonSecurityLog: 610.2 GB, 42%: kept for investigations; no rule reads it yet
+BV-02        Pass  SecurityEvent: 412.5 GB, 29%: read by FMP-DET-19
+BV-03        Fail  ContosoApp_CL: 240.8 GB, 17%: no rule reads it, and no reason is written
+BV-04        Pass  Syslog: 98.4 GB, 7%: read by FMP-DET-15
+BV-05        Pass  SigninLogs: 61.0 GB, 4%: read by FMP-DET-01, FMP-DET-21
+BG-01        Fail  Budget: 1442.3 GB billable in 31 days against 1200 GB
+CUT-01       Fail  SecurityEvent: only chosen event IDs are collected: the detection engineer hasn't agreed; not tested since the cut: FMP-DET-19
+cost: Fail (4 pass, 3 fail, 0 other). Written to ../../results/microsoft-sentinel-06/lab1/<run>/cost-october

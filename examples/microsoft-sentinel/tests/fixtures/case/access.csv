@@ -1,0 +1,6 @@
+principalId,who,role,reason
+00000000-0000-4000-8000-0000000000a1,Cloud platform owners,Owner,runs the subscription; through PIM
+00000000-0000-4000-8000-0000000000a2,sentinel-deploy,Microsoft Sentinel Contributor,the rule pipeline
+00000000-0000-4000-8000-0000000000a3,SOC analysts,Microsoft Sentinel Responder,works the incidents
+00000000-0000-4000-8000-0000000000a5,sentinel-checks,Microsoft Sentinel Reader,runs this kit
+00000000-0000-4000-8000-0000000000a1,Cloud platform owners,Microsoft Sentinel Contributor,automation repair; CHG-3112; ends 2026-12-18

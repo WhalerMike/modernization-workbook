@@ -1,0 +1,28 @@
+{
+  "schema": "fmp-sn-manifest/1",
+  "task": "export",
+  "asOf": "2026-12-14T12:00:00Z",
+  "mode": "Fixture",
+  "environment": "lab",
+  "cloud": "gcc",
+  "kit": "examples/microsoft-sentinel",
+  "result": "Pass",
+  "snapshot": null,
+  "files": {
+    "access.json": "c22df76b5135304e2425825c203dd3f901e5bf8f5378916c48e7cdb69efaff7c",
+    "automation.json": "08a95b330b6e95a8e2e1d029dbbb2e11c20adc99d652a5a535181815883bc095",
+    "connectors.json": "f2946eabc5aa6beccf86864de40a7809b5463904229afd9f4670c916aa2aeb1d",
+    "exports.json": "af3f580366a90dc95dd37e1999d45ebfc056e342cb08a6680b8a000a6d14b055",
+    "freshness.json": "0afe3f033854c1bb55ebd6254c148cb22c497509ea0477b0182d07c3efd8e6b3",
+    "incidents.json": "96c5e14d9e7a6c5f04bbb0312b979a249d4ddc2efde3c556a262e2b36e598b0c",
+    "onboarding.json": "ef52c11aa1efdedd6883801e99550cd025c71effa25e7e765ee31ed7e49ee222",
+    "results.csv": "0d59c1206142e7d05f4cf81300c133f83eeb6c55e6a8002f168da6e35d104888",
+    "ruleaudit.json": "394f21b82f7ee39f8959e38f220712a92b2989559fb3132e41a3bdaff9cb97d3",
+    "rulehealth.json": "1a862a0028f7aa8900bd060a088fa5821ddb155a4843863a185a52e002e6516a",
+    "rules.json": "8662f08a8e2804190fd25ada562f0f5e45d636e99b672b8b05c02d2a52f6d96d",
+    "tables.json": "ab7836550700cb0150e58c1982ad41dae19ee800d78b75af747b260fc2b882d2",
+    "usage.json": "e0f05c90ef512a822d8685f7ad5225a201ff143ce10b9ea5943b611a1a9f7f42",
+    "volume.json": "519643573ef4594aefb397eea592429a6945c4740e3a52cf8dec823cbc43375c",
+    "workspace.json": "8ed325d3b6213094e64989c4baf75e6a7206dc676fa8ee895f7a38c05d37743b"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "FMP-DET-15",
+  "name": "de700000-0000-4000-8000-000000000015",
+  "kind": "Scheduled",
+  "tables": [
+    "Syslog"
+  ],
+  "functions": [
+    "_Im_Dns"
+  ],
+  "properties": {
+    "displayName": "FMP-DET-15 DNS beaconing",
+    "description": "DNS beaconing. Owner: detection engineer.",
+    "severity": "Medium",
+    "enabled": true,
+    "query": "// FMP-DET-15 DNS beaconing. Schedule: every 1h, lookback 1h.\nlet MinQueries   = 20;    // TUNE\nlet MaxJitterSec = 5.0;   // TUNE: standard deviation of the gap, in seconds\nlet Allow = _GetWatchlist('FMP-DnsBeaconAllow') | project SearchKey;  // monitoring and health-check hosts\n_Im_Dns(starttime = ago(1h), endtime = now())\n| where isnotempty(SrcIpAddr) and isnotempty(DnsQuery)\n| where SrcIpAddr !in (Allow)\n| summarize Times = make_list(TimeGenerated, 1000), Queries = count() by SrcIpAddr, DnsQuery\n| where Queries >= MinQueries\n| mv-apply T = Times to typeof(datetime) on (\n    order by T asc\n    | extend GapSec = datetime_diff('second', T, prev(T))\n    | where isnotnull(GapSec)\n    | summarize MeanGapSec = avg(GapSec), StdGapSec = stdev(GapSec))\n| where StdGapSec <= MaxJitterSec\n| project SrcIpAddr, DnsQuery, Queries, MeanGapSec = round(MeanGapSec, 1), StdGapSec = round(StdGapSec, 2)",
+    "queryFrequency": "PT1H",
+    "queryPeriod": "PT1H",
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0,
+    "suppressionEnabled": false,
+    "suppressionDuration": "PT5H",
+    "tactics": [
+      "CommandAndControl"
+    ],
+    "entityMappings": [
+      {
+        "entityType": "IP",
+        "fieldMappings": [
+          {
+            "identifier": "Address",
+            "columnName": "SrcIpAddr"
+          }
+        ]
+      }
+    ],
+    "incidentConfiguration": {
+      "createIncident": true
+    }
+  }
+}

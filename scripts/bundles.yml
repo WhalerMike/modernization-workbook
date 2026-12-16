@@ -622,6 +622,12 @@ bundles:
     root: docs/project-plans/developer-workbooks/information-protection
     warn_unlisted: ["*.md"]
     pages: [index.md, "[0-9][0-9]-*.md"]
+  - output: building-microsoft-sentinel-bundle.docx
+    title: "Building Microsoft Sentinel"
+    subtitle: "A developer workbook — Federal Modernization Workbook, combined edition"
+    root: docs/project-plans/developer-workbooks/microsoft-sentinel
+    warn_unlisted: ["*.md"]
+    pages: [index.md, "[0-9][0-9]-*.md"]
   - output: building-security-tool-selection-bundle.docx
     title: "Building Security Tool Selection"
     subtitle: "A developer workbook — Federal Modernization Workbook, combined edition"

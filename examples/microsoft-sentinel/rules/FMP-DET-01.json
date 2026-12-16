@@ -1,0 +1,47 @@
+{
+  "id": "FMP-DET-01",
+  "name": "de700000-0000-4000-8000-000000000001",
+  "kind": "Scheduled",
+  "tables": [
+    "SigninLogs"
+  ],
+  "properties": {
+    "displayName": "FMP-DET-01 Impossible travel",
+    "description": "Impossible travel. Owner: detection engineer.",
+    "severity": "Medium",
+    "enabled": true,
+    "query": "// FMP-DET-01 Impossible travel. Schedule: every 1h, lookback 1d.\nlet MaxKmPerHour = 900;   // TUNE: faster than a commercial flight\nlet MinKm        = 500;   // TUNE: ignore short hops and geolocation noise\nlet Egress = _GetWatchlist('FMP-ApprovedEgress') | project SearchKey;  // VPN and proxy exits\nSigninLogs\n| where TimeGenerated > ago(1d)\n| where ResultType == \"0\"\n| where IPAddress !in (Egress)\n| extend Lat = todouble(LocationDetails.geoCoordinates.latitude),\n         Lon = todouble(LocationDetails.geoCoordinates.longitude),\n         Country = tostring(LocationDetails.countryOrRegion)\n| where isnotnull(Lat) and isnotnull(Lon)\n| project TimeGenerated, UserPrincipalName, IPAddress, Lat, Lon, Country, AppDisplayName\n| sort by UserPrincipalName asc, TimeGenerated asc\n| extend PrevUser = prev(UserPrincipalName), PrevTime = prev(TimeGenerated),\n         PrevLat = prev(Lat), PrevLon = prev(Lon),\n         PrevIP = prev(IPAddress), PrevCountry = prev(Country)\n| where UserPrincipalName == PrevUser\n| extend Km    = geo_distance_2points(PrevLon, PrevLat, Lon, Lat) / 1000.0,\n         Hours = datetime_diff('second', TimeGenerated, PrevTime) / 3600.0\n| where Km >= MinKm and Hours > 0 and Km / Hours > MaxKmPerHour\n| project TimeGenerated, UserPrincipalName, PrevIP, PrevCountry, IPAddress, Country,\n          Km = round(Km), Hours = round(Hours, 2), AppDisplayName",
+    "queryFrequency": "PT1H",
+    "queryPeriod": "P1D",
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0,
+    "suppressionEnabled": false,
+    "suppressionDuration": "PT5H",
+    "tactics": [
+      "InitialAccess"
+    ],
+    "entityMappings": [
+      {
+        "entityType": "Account",
+        "fieldMappings": [
+          {
+            "identifier": "FullName",
+            "columnName": "UserPrincipalName"
+          }
+        ]
+      },
+      {
+        "entityType": "IP",
+        "fieldMappings": [
+          {
+            "identifier": "Address",
+            "columnName": "IPAddress"
+          }
+        ]
+      }
+    ],
+    "incidentConfiguration": {
+      "createIncident": true
+    }
+  }
+}

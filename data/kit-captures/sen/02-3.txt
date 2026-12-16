@@ -1,0 +1,32 @@
+PS> ./Invoke-SnRegister.ps1 -SettingsPath tests/fixtures/settings.draft.json -OutputPath "$Run/register-draft" -AsOf 2026-10-05T12:00:00Z
+RG-01        Pass  Entra sign-ins: SigninLogs, 183 and 1095 days, owner Identity
+RG-02        Pass  Entra audit: AuditLogs, 183 and 1095 days, owner Identity
+RG-03        Pass  Entra risky users: AADRiskyUsers, 183 and 1095 days, owner Identity
+RG-04        Fail  DNS appliances: searchable for 90 days; the floor is 183
+RG-05        Pass  Linux servers: Syslog, 183 and 1095 days, owner Servers
+RG-06        Pass  Firewalls: CommonSecurityLog, 183 and 1095 days, owner Network; no rule: kept for investigations; no rule reads it yet
+RG-07        Pass  Azure activity: AzureActivity, 183 and 1095 days, owner Cloud
+RG-08        Fail  Windows events: no owner
+RG-09        Fail  Microsoft 365 audit: no rule reads it, and no reason is written
+RG-10        Pass  Threat intelligence: ThreatIntelIndicators, 183 and 365 days, owner SOC
+TD-01        Fail  DNS appliances and Linux servers: share Syslog and ask for different days; a table has one setting, so give both rows the longer values
+RX-01        Fail  FMP-DET-32: on the register, and no such rule in the library
+RX-02        Pass  FMP-DET-01: reads SigninLogs
+RX-03        Pass  FMP-DET-11: reads AuditLogs
+RX-04        Pass  FMP-DET-15: reads Syslog
+RX-05        Pass  FMP-DET-19: reads SecurityEvent
+RX-06        Pass  FMP-DET-21: reads SigninLogs, ThreatIntelIndicators
+RX-07        Fail  FMP-DET-22: reads OfficeActivity, and no row there names this rule
+RX-08        Fail  FMP-DET-23: reads AzureActivity, and no row there names this rule
+RX-09        Pass  FMP-DET-38: reads AADRiskyUsers
+BA-a         Pass  the identity used for operations: 1 source(s), 2 rule(s)
+BA-b         Pass  source and destination addresses, protocols, ports and session attributes: 1 source(s), 1 rule(s)
+BA-c         Fail  object and resource events, including accessed, modified or destroyed items: a source, but no rule
+BA-d         Pass  changes to privilege levels: 1 source(s), 1 rule(s)
+BA-e         Pass  infrastructure changes: 1 source(s), 1 rule(s)
+BA-f         Pass  suspicious activity identified by security tooling: 1 source(s), 1 rule(s)
+BA-g         Pass  known indicators of compromise: 1 source(s), 1 rule(s)
+BA-h         Pass  anomalous activity: 1 source(s), 2 rule(s)
+BA-i         Fail  the quantity and types of data affected: a source, but no rule
+BA-j         Pass  attack vectors and lateral movement: 1 source(s), 1 rule(s)
+register: Fail (21 pass, 9 fail, 0 other). Written to ../../results/microsoft-sentinel-02/lab1/<run>/register-draft

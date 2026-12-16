@@ -1,0 +1,3 @@
+id,table,action,madeOn,change,agreedBy
+CUT-01,SecurityEvent,only chosen event IDs are collected,2026-09-28,CHG-2988,Detection engineer
+CUT-02,ContosoApp_CL,moved to a workspace without Sentinel,2026-10-26,CHG-3051,

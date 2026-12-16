@@ -440,6 +440,8 @@ topics:
   - id: microsoft-sentinel
     title: Microsoft Sentinel
     subject: Microsoft Sentinel
+    workbook: sen
+    kit: microsoft-sentinel
     summary: >-
       Running Microsoft Sentinel as a working detection service: a register of every log source,
       connectors proven to deliver, retention and data tiers, detection rules deployed as code and
@@ -469,10 +471,7 @@ topics:
         Not needed, because the guide's eight gates sequence the work, and Sentinel is an operating
         capability of security operations (Book 12) rather than a project with an end.
       videos: "Needed: a narrated deck series at the level of the guide's gates."
-      workbook: "Needed: a developer workbook that checks connectors, retention, rules and cost against the source register."
       path: "Needed: a learning path that teaches the guide's gates."
-      labs: "Needed: Lab 1 on fixtures and Lab 2 in a test tenant, in the developer workbook."
-      code: "Needed: the read-only check kit behind the developer workbook."
 
   - id: security-tool-selection
     title: Security Tool Selection

@@ -1,0 +1,3 @@
+PS> ./Invoke-SnEvidence.ps1 -EvidencePath "$Run/evidence" -Check
+SUMS               Pass  38 files match SHA256SUMS
+CHAIN              Pass  7 records, chain unbroken
