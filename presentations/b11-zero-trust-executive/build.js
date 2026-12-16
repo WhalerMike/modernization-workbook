@@ -271,7 +271,7 @@ That's the decision with the nearest date. The CISO decides how the Agency Loggi
   ]);
   decision(s, "Inventory every Google Workspace tenant, and measure compliance by mandatory policies held and deviations owned, not by reports filed",
     "CISO", "Workspace inventory by November 2, 2026");
-  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024); Required Configurations page (updated December 11, 2026); Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines. Book 11, Chapters 04 and 07.");
+  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024); Required Configurations page (updated December 11, 2026); BOD 25-01 Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines. Book 11, Chapters 04 and 07.");
   narrate(s,
 `BOD 25-01 is narrower and more concrete. CISA issued it on December 17, 2024. It binds federal civilian agencies, for every production cloud tenant of a product with a finalized SCuBA baseline.
 

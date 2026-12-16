@@ -218,7 +218,7 @@ And no federal document defines a Zero Trust score, or requires a maturity stage
   ], 13.5), { x: 8.0, y: 2.42, w: 4.6, h: 2.55, paraSpaceAfter: 6 });
   callout(s, "Substantive", 5.3, 1.2, "FaClipboardCheck", HEX.amber, "Half the actions are administrative: ",
     "inventory, deployment and explanations take days. Actions 3 to 5, implementing the policies, keeping up and baselining new tenants, are architecture, and they're what the directive exists for.");
-  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024), Required Configurations page (updated December 11, 2026), Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines; ScubaGoggles releases. Book 11, Chapter 04.");
+  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024), Required Configurations page (updated December 11, 2026), BOD 25-01 Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines; ScubaGoggles releases. Book 11, Chapter 04.");
   narrate(s,
 `BOD 25-01 is narrower and more concrete. CISA issued it on December 17, 2024, for every production cloud tenant with a finalized SCuBA baseline. It has six required actions: inventory the tenants by February 21, 2025; deploy the SCuBA tools and report by April 25; implement the mandatory policies by June 20; keep up with updates; baseline every new tenant before its ATO; and explain deviations with each report.
 
