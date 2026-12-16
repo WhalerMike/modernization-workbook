@@ -1219,6 +1219,10 @@
  ],
  "docs/books/b12-security-operations/02-the-evidence-contract.md": [
   {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  },
+  {
    "id": "defender-xdr",
    "title": "Defender XDR"
   }
@@ -1249,6 +1253,10 @@
  ],
  "docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md": [
   {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  },
+  {
    "id": "defender-xdr",
    "title": "Defender XDR"
   }
@@ -1266,6 +1274,10 @@
   }
  ],
  "docs/books/b12-security-operations/08-cloud-native-posture.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  },
   {
    "id": "defender-xdr",
    "title": "Defender XDR"
@@ -1298,6 +1310,10 @@
   }
  ],
  "docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  },
   {
    "id": "defender-xdr",
    "title": "Defender XDR"
@@ -1548,6 +1564,10 @@
   }
  ],
  "docs/books/b14-compliance/appendix-b-product-inventory-questionnaire.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  },
   {
    "id": "compliance-evidence",
    "title": "Compliance and Evidence"
@@ -2301,6 +2321,12 @@
    "title": "Provider Notices"
   }
  ],
+ "docs/books/guides/security-tool-selection-implementation.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
  "docs/books/guides/service-account-migration.md": [
   {
    "id": "non-person-identity",
@@ -2347,12 +2373,22 @@
   {
    "id": "privileged-access",
    "title": "Privileged Access"
+  },
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
   }
  ],
  "docs/evaluations/infoblox-ddi-federal.md": [
   {
    "id": "dns-dhcp-ipam",
    "title": "DNS, DHCP and IPAM"
+  }
+ ],
+ "docs/evaluations/microsoft-security-suite-or-specialists.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
   }
  ],
  "docs/evaluations/oracle-contingent-worker-contractor-source.md": [

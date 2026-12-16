@@ -60,6 +60,7 @@
    "Zero Trust Assessment",
    "Provider Notices",
    "Network and SD-WAN",
+   "Security Tool Selection",
    "Attribute-Driven Migration",
    "Endpoints",
    "Data Platform and SQL Server",
@@ -149,7 +150,8 @@
     "Azure Security",
     "Zero Trust Assessment",
     "Provider Notices",
-    "Network and SD-WAN"
+    "Network and SD-WAN",
+    "Security Tool Selection"
    ]
   },
   {
@@ -1941,6 +1943,42 @@
     "Oracle"
    ],
    "tier": "Recommended",
+   "foundational_rank": null
+  },
+  {
+   "id": "docs/books/guides/security-tool-selection-implementation.md",
+   "type": "Implementation guide",
+   "title": "Security Tool Selection: An Implementation Guide",
+   "description": "A gated guide for choosing between the security tools an agency already owns and a specialist product, and for proving the choice: eight gates, from the inventory of tools and unused licenses through the written requirement, the…",
+   "url": "docs/books/guides/security-tool-selection-implementation.html",
+   "count": 8,
+   "unit": "steps",
+   "reading_minutes": 25,
+   "reading_source": "estimate",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Intermediate",
+   "level_source": "audience",
+   "roles": [
+    "Endpoint engineer",
+    "ISSO and assessor"
+   ],
+   "topics": [
+    "Security Tool Selection"
+   ],
+   "status": "Draft",
+   "family": "security-tool-selection",
+   "featured": false,
+   "subjects": [
+    "Intune and endpoints",
+    "Compliance and authorization"
+   ],
+   "card": true,
+   "includes": [],
+   "platforms": [
+    "Microsoft"
+   ],
+   "tier": "Specialized",
    "foundational_rank": null
   },
   {
