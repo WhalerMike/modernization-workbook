@@ -74,7 +74,7 @@ An implementation guide is finished when it has its deck series, developer workb
 | This guide | Draft, December 15, 2026; waiting for the editor's review |
 | Developer workbook and kit: [*Building Security Tool Selection*](../../project-plans/developer-workbooks/security-tool-selection/index.md), nine chapters | Draft, December 15, 2026; waiting for the editor's review. Each gate's checks as code, with Lab 1 on fictional files |
 | Training path: [Security Tool Selection](../../training/security-tool-selection/index.md), five modules | Draft, December 15, 2026; waiting for the editor's review |
-| Narrated deck and video | Planned |
+| Narrated decks: one for this guide, and a story deck for the workbook | Deck sources built December 15, 2026; not recorded yet |
 
 : The guide's pieces {.striped .hover}
 
