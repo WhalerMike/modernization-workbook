@@ -2441,6 +2441,56 @@
   "page": "index.docx",
   "title": "Building Provider Notices"
  },
+ "docs/project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "01-what-the-agency-owns.docx",
+  "title": "Building Security Tool Selection"
+ },
+ "docs/project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "02-the-requirement-and-the-pilot-plan.docx",
+  "title": "Building Security Tool Selection"
+ },
+ "docs/project-plans/developer-workbooks/security-tool-selection/03-the-shortlist-and-fedramp.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "03-the-shortlist-and-fedramp.docx",
+  "title": "Building Security Tool Selection"
+ },
+ "docs/project-plans/developer-workbooks/security-tool-selection/04-coverage-against-the-inventory.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "04-coverage-against-the-inventory.docx",
+  "title": "Building Security Tool Selection"
+ },
+ "docs/project-plans/developer-workbooks/security-tool-selection/05-detections-effort-and-cost.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "05-detections-effort-and-cost.docx",
+  "title": "Building Security Tool Selection"
+ },
+ "docs/project-plans/developer-workbooks/security-tool-selection/06-gaps-and-the-decision.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "06-gaps-and-the-decision.docx",
+  "title": "Building Security Tool Selection"
+ },
+ "docs/project-plans/developer-workbooks/security-tool-selection/07-the-change-and-the-retirement.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "07-the-change-and-the-retirement.docx",
+  "title": "Building Security Tool Selection"
+ },
+ "docs/project-plans/developer-workbooks/security-tool-selection/08-reassessment-and-evidence.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "08-reassessment-and-evidence.docx",
+  "title": "Building Security Tool Selection"
+ },
+ "docs/project-plans/developer-workbooks/security-tool-selection/09-deploying-to-test-and-production.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "09-deploying-to-test-and-production.docx",
+  "title": "Building Security Tool Selection"
+ },
+ "docs/project-plans/developer-workbooks/security-tool-selection/index.md": {
+  "bundle": "building-security-tool-selection-bundle.docx",
+  "page": "index.docx",
+  "title": "Building Security Tool Selection"
+ },
  "docs/project-plans/developer-workbooks/sql-server-identity/01-the-estate-and-the-consolidation-gate.md": {
   "bundle": "building-sql-server-identity-bundle.docx",
   "page": "01-the-estate-and-the-consolidation-gate.docx",

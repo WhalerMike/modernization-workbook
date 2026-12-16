@@ -1,0 +1,11 @@
+PS> Import-Csv "$Run/coverage/coverage.csv" | Format-Table -AutoSize
+Tool        Platform       Inventory Covered Percent
+----        --------       --------- ------- -------
+owned-edr   All            12        11      91.6
+owned-edr   Linux          2         2       100.0
+owned-edr   Windows        6         5       83.3
+owned-edr   Windows Server 4         4       100.0
+current-edr All            12        10      83.3
+current-edr Linux          2         0       0.0
+current-edr Windows        6         6       100.0
+current-edr Windows Server 4         4       100.0

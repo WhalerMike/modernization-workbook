@@ -1,0 +1,5 @@
+PS> ./Invoke-TsChange.ps1 -SettingsPath tests/fixtures/settings.lab.json -OutputPath "$Run/change" -AsOf 2026-09-21T12:00:00Z
+CHG-01       Fail  No unwatched day: neither tool reported: ws-004 (2 day(s), first 2026-09-16)
+CHG-02       Fail  Detections moved: Macro starts a shell: not tested in the new tool
+CHG-03       Fail  Old logs have a home: no home after the change: Device timeline, kept until 2027-03-31
+change: Fail (0 pass, 3 fail, 0 other). Written to ../../results/security-tool-selection-07/lab1/<run>/change

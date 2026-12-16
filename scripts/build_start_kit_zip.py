@@ -59,7 +59,7 @@ KITS = ("start-kit", "copilot-agent-pack", "app-modernization", "ansible", "vali
         "privileged-access-code", "non-person-identity-code", "microsoft-automation-code",
         "cisco-sdwan", "ticket-to-machine-task-catalog", "dp-consolidation", "provider-notices-code",
         "zta-results", "global-secure-access-code", "azure-security-code", "defender-xdr-code",
-        "daily-checks-workbook-code", "information-protection-code",
+        "daily-checks-workbook-code", "information-protection-code", "security-tool-selection-code",
         "sql-server-identity-code", "msa-request-pack", "platform-host-code", "estate-inventory-code", "help-desk-automation", "ad-retirement-evidence", "app-retirement", "all-kits")
 # Kits packed from several examples folders, each kept under its own path, instead of
 # from examples/<kit>. The Attribute-Driven Migration developer workbook's chapters 01-11
@@ -124,6 +124,8 @@ BUNDLES = {
     "daily-checks-workbook-code": ("daily-checks-workbook",),
     # The information protection kit (Building Information Protection).
     "information-protection-code": ("information-protection",),
+    # The security tool selection kit (Building Security Tool Selection).
+    "security-tool-selection-code": ("security-tool-selection",),
     # The platform host's interface check and lab build (The Platform Host: An Implementation Guide).
     "platform-host-code": ("platform-host",),
     # The SQL Server identity kit (Building SQL Server Identity, Book 06).

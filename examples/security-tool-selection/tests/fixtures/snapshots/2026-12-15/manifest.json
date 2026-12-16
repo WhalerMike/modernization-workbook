@@ -1,0 +1,16 @@
+{
+  "schema": "fmp-ts-manifest/1",
+  "task": "export",
+  "asOf": "2026-12-15T12:00:00Z",
+  "mode": "Fixture",
+  "environment": "lab",
+  "cloud": "gcc",
+  "kit": "examples/security-tool-selection",
+  "result": "Pass",
+  "snapshot": null,
+  "files": {
+    "fedramp.json": "40cdcab3b16d9a49b1c84635a7b08f302c97fc48e1902be05ac2036291985f2e",
+    "licenses.json": "4144d0f6efa54e74e4d04d1da9f65003fad532bb6eb0c6dc7b7874a6327eda6c",
+    "results.csv": "df45b89f33f2d7107859089bcfeca5c5f3135a1bc8b641f1095e543c3f478930"
+  }
+}

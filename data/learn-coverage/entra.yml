@@ -29172,6 +29172,8 @@ pages:
   - docs/project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md
   - docs/project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md
   - docs/project-plans/developer-workbooks/privileged-access/09-deploying-to-test-and-production.md
+  - docs/project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md
+  - examples/security-tool-selection/config/functions.json
 - path: docs/identity/users/linkedin-integration.md
   url: https://learn.microsoft.com/entra/identity/users/linkedin-integration
   title: Admin consent for LinkedIn account connections

@@ -1,0 +1,2 @@
+trigger,record
+<trigger id from changes.csv>,<record that handled it>

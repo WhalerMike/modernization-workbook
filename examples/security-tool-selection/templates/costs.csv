@@ -1,0 +1,2 @@
+tool,item,year,amount,basis
+<short id>,<license | ingestion | servers | training | staff | exit>,1,<amount without commas>,<quote | contract | renewal | measured | estimate>

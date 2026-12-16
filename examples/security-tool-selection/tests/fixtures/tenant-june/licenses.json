@@ -1,0 +1,56 @@
+[
+  {
+    "SkuPartNumber": "M365_G5_GCC",
+    "CapabilityStatus": "Enabled",
+    "ConsumedUnits": 480,
+    "PrepaidUnits": {
+      "Enabled": 500
+    },
+    "ServicePlans": [
+      {
+        "ServicePlanName": "AAD_PREMIUM_P2",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "ADALLOM_S_STANDALONE",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "ATA",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "ATP_ENTERPRISE_GOV",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "COMMUNICATIONS_DLP",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "EXCHANGE_S_ENTERPRISE_GOV",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "MICROSOFTENDPOINTDLP",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "MIP_S_CLP2",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "TEAMS_GOV",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "THREAT_INTELLIGENCE_GOV",
+        "ProvisioningStatus": "Success"
+      },
+      {
+        "ServicePlanName": "WINDEFATP",
+        "ProvisioningStatus": "Success"
+      }
+    ]
+  }
+]

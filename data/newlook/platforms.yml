@@ -526,6 +526,14 @@ resources:
       "Google Cloud": "docs/project-plans/developer-workbooks/provider-notices/05-google-cloud-personalized-service-health.md:247 — gcloud services enable servicehealth.googleapis.com"
       "Oracle": "docs/project-plans/developer-workbooks/provider-notices/03-oracle-cloud-infrastructure-announcements.md:252 — oci announce announcements list"
       "ServiceNow": "docs/project-plans/developer-workbooks/provider-notices/06-routing-to-owners-and-ticket-to-machine-tasks.md:289 — Lab 2: a ServiceNow developer instance"
+  docs/project-plans/developer-workbooks/security-tool-selection/index.md:
+    title: "Building Security Tool Selection"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md:280 — Connect-MgGraph -Environment Global"
+    note: "The other tools in the labs are fictional."
   docs/project-plans/developer-workbooks/sql-server-identity/index.md:
     title: "Building SQL Server Identity"
     platforms: ["Microsoft"]

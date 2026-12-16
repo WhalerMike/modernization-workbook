@@ -1,0 +1,9 @@
+PS> ./Invoke-TsCoverage.ps1 -SettingsPath tests/fixtures/settings.lab.json -OutputPath "$Run/coverage" -AsOf 2026-07-31T12:00:00Z
+EDR-1        Pass  owned-edr: 11 of 12 (91.6%), pass mark 90%; not covered: ws-006 (stale)
+EDR-5        Pass  owned-edr: 2 of 2 (100.0%), pass mark 100%
+EXPLAIN      Warn  owned-edr: no explanation for ws-006
+UNKNOWN      Warn  owned-edr: not in the inventory: old-09; fix the inventory, it isn't extra coverage
+EDR-1        Fail  current-edr: 10 of 12 (83.3%), pass mark 90%; not covered: lnx-01, lnx-02
+EDR-5        Warn  current-edr: 0 of 2 (0.0%), pass mark 100%; not covered: lnx-01, lnx-02
+EXPLAIN      Pass  current-edr: every device that isn't covered has an explanation
+coverage: Fail (3 pass, 1 fail, 3 other). Written to ../../results/security-tool-selection-06/lab1/<run>/coverage

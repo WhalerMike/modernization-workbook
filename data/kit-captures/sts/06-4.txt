@@ -1,0 +1,17 @@
+PS> ./Invoke-TsPilot.ps1 -SettingsPath tests/fixtures/settings.lab.json -OutputPath "$Run/pilot" -AsOf 2026-07-31T12:00:00Z
+AVMODE       Fail  Defender Antivirus mode: ws-003 is Normal; the plan allows Passive or Passive mode
+T1           Pass  owned-edr: Credential access simulation: alert in 3 min
+T1           Pass  current-edr: Credential access simulation: alert in 2 min
+T2           Pass  owned-edr: Script-based download simulation: alert in 4 min (run 2; the first was a miss)
+T2           Pass  current-edr: Script-based download simulation: alert in 5 min
+T3           Pass  owned-edr: Remote service creation simulation: alert in 6 min
+T3           Pass  current-edr: Remote service creation simulation: alert in 6 min
+T4           Fail  owned-edr: Isolate a workstation: done in 22 min
+T4           Pass  current-edr: Isolate a workstation: done in 6 min
+T5           Pass  owned-edr: Follow a test alert to the SIEM: done in 4 min
+T5           Pass  current-edr: Follow a test alert to the SIEM: done in 9 min
+EFFORT       Warn  owned-edr: 11.5 h on 4 day(s), 1 analyst(s); analyst-2 never worked this tool, so the hours aren't comparable
+EFFORT       Pass  current-edr: 12.0 h on 4 day(s), 2 analyst(s)
+COST         Warn  owned-edr: 33,200 over 3 year(s); ingestion is an estimate, not the measured volume
+COST         Pass  current-edr: 77,000 over 3 year(s)
+pilot: Fail (11 pass, 2 fail, 2 other). Written to ../../results/security-tool-selection-06/lab1/<run>/pilot

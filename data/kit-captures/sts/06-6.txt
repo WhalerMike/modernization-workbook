@@ -1,0 +1,9 @@
+PS> ./Invoke-TsDecision.ps1 -SettingsPath tests/fixtures/settings.lab.json -CoverageRun "$Run/coverage" -PilotRun "$Run/pilot" -OutputPath "$Run/decision" -AsOf 2026-08-10T12:00:00Z
+MUSTS        Info  owned-edr: missed EDR-3
+MUSTS        Info  current-edr: missed EDR-1
+GAP-1        Pass  owned-edr misses EDR-3: accept; approver Authorizing official; review by 2027-01-31
+DEC-01       Pass  Outcome: owned: owned-edr
+DEC-02       Pass  Missed musts have gap records: each one has a complete record, or there are none
+DEC-03       Pass  Numbers match the runs: coverage, hours and cost
+DEC-04       Pass  Record complete: signed 2026-08-10; next review 2027-08-10
+decision: Pass (5 pass, 0 fail, 2 other). Written to ../../results/security-tool-selection-06/lab1/<run>/decision

@@ -1,0 +1,2 @@
+id,requirement,tool,compensatingControl,disposition,owner,approver,reviewBy
+GAP-1,EDR-3,owned-edr,The network team blocks the device's switch port within 10 minutes,accept,SOC lead,Authorizing official,2027-01-31

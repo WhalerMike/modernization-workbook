@@ -1,0 +1,2 @@
+id,tool,role,hosting,fedrampId,offering,disposition,note
+<short id>,<tool>,owned,cloud,<FedRAMP ID>,<offering exactly as listed>,keep,<boundary treatment; flag; or the reason it was dropped>

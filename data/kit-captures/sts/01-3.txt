@@ -1,0 +1,4 @@
+PS> ./Export-TsSnapshot.ps1 -SettingsPath tests/fixtures/settings.lab.json -FixturePath tests/fixtures/tenant-june -OutputPath "$Run/snapshot" -AsOf 2026-06-22T12:00:00Z
+EX-01        Pass  Licenses: 1 license(s) read
+EX-02        Pass  FedRAMP listings: 4 of 4 candidate ID(s) found
+export: Pass (2 pass, 0 fail, 0 other). Written to ../../results/security-tool-selection-01/lab1/<run>/snapshot

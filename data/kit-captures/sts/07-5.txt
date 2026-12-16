@@ -1,0 +1,12 @@
+PS> ./Invoke-TsRetirement.ps1 -SettingsPath tests/fixtures/settings.lab.json -OutputPath "$Run/retirement" -AsOf 2026-10-30T12:00:00Z
+RET-01       Fail  Fabrikam software: 10 install(s) before, 1 now
+RET-02       Pass  Every kind of leftover listed: 8 item(s)
+RET-03       Pass  agent: Endpoint agent on every device: done 2026-10-02; software-after.csv
+RET-04       Pass  exclusion: Antivirus exclusions made for the old agent: done 2026-10-05; CHG-LAB-0027
+RET-05       Pass  account: svc-fabrikam-deploy: done 2026-10-06; CHG-LAB-0028
+RET-06       Fail  key: API key for the ticketing connector: still there
+RET-07       Fail  firewall: Outbound rule to the vendor console: marked done 2026-10-06 with no evidence
+RET-08       Pass  connector: Old tool's SIEM connector: done 2026-10-06; CHG-LAB-0028
+RET-09       Pass  data: Vendor's deletion confirmation: done 2026-10-20; letter-2026-10-20.pdf
+RET-10       Pass  contract: Notice of non-renewal: done 2026-09-28; contract file
+retirement: Fail (7 pass, 3 fail, 0 other). Written to ../../results/security-tool-selection-07/lab1/<run>/retirement

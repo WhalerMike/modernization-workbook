@@ -1,0 +1,13 @@
+PS> ./Invoke-TsRequirement.ps1 -SettingsPath tests/fixtures/settings.lab.json -OutputPath "$Run/signed" -AsOf 2026-06-22T12:00:00Z
+EDR-1        Pass  must: Report from every in-scope server and workstation: SI-4; OMB M-22-09; pass mark 90
+EDR-2        Pass  must: Alert on each agreed test technique: SI-4; pass mark every technique
+EDR-3        Pass  must: Isolate a device on an analyst's order, in minutes: IR-4; pass mark 15
+EDR-4        Pass  must: Send alerts to the SIEM with the device ID: AU-6; pass mark arrives
+EDR-5        Pass  should: Cover Linux servers with the same console: Agency risk R-12; pass mark 100
+SIGN         Pass  Requirement record signed: 2026-06-08, by the CISO and the platform owner
+PLAN-01      Pass  Every must has a test: 5 test(s); coverage is measured, not tested
+PLAN-02      Pass  Signed before the pilot started: record 2026-06-08, plan 2026-06-15, start 2026-06-22
+PLAN-03      Pass  Pass marks unchanged: the requirement record is the one the plan quotes
+PLAN-04      Pass  Pilot length: 39 days; the settings ask for 30
+PLAN-05      Pass  Backout triggers: 2 listed
+requirement: Pass (11 pass, 0 fail, 0 other). Written to ../../results/security-tool-selection-02/lab1/<run>/signed

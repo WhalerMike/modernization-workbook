@@ -1,0 +1,2 @@
+rule,lastAlert,decision,reason,testedOn
+<rule>,<yyyy-mm-dd>,<keep | change | drop>,<reason>,<yyyy-mm-dd>

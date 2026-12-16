@@ -1,0 +1,2 @@
+tool,vendor,function,status,owner,renewal,noticeBy,servicePlans
+<tool>,<vendor>,<function-id>,active,<owner role>,<yyyy-mm-dd>,<yyyy-mm-dd>,<service plans the tool uses; or empty>

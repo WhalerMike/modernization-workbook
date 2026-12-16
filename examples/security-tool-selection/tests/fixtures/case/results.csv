@@ -1,0 +1,12 @@
+test,tool,ranAt,result,minutes,evidence
+T1,owned-edr,2026-07-07T13:10:00Z,alert,3,t1-owned.json
+T1,current-edr,2026-07-07T13:10:00Z,alert,2,t1-current.json
+T2,owned-edr,2026-07-07T13:40:00Z,miss,,t2-owned-1.json
+T2,owned-edr,2026-07-21T13:40:00Z,alert,4,t2-owned-2.json
+T2,current-edr,2026-07-07T13:40:00Z,alert,5,t2-current.json
+T3,owned-edr,2026-07-07T14:10:00Z,alert,6,t3-owned.json
+T3,current-edr,2026-07-07T14:10:00Z,alert,6,t3-current.json
+T4,owned-edr,2026-07-21T14:30:00Z,done,22,t4-owned.txt
+T4,current-edr,2026-07-21T14:30:00Z,done,6,t4-current.txt
+T5,owned-edr,2026-07-21T15:00:00Z,done,4,t5-owned.json
+T5,current-edr,2026-07-21T15:00:00Z,done,9,t5-current.json
