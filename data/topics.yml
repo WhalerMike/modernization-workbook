@@ -529,7 +529,6 @@ topics:
         Not needed, because the guide's eight gates sequence the work for one security function at a
         time, and each function's contract renewal date sets its schedule.
       videos: "Needed: a narrated deck series at the level of the guide's gates."
-      path: "Needed: a learning path that teaches the guide's gates."
 
   - id: defender-xdr
     title: Defender XDR

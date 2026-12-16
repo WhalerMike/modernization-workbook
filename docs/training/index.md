@@ -1,7 +1,7 @@
 ---
 title: "Training"
 subtitle: "Learning paths: modules to work through in order, and the vendors' own training mapped to the workbook's roles"
-description: "The Federal Modernization Workbook's training: its learning paths in a suggested order (Microsoft Automation, HR-Driven Identity, Ticket-to-Machine, Privileged Access, Non-Person Identity, Attribute-Driven Migration, PKI and Certificates, Data Platform and SQL Server Identity, DNS, DHCP and IPAM, Global Secure Access, the SD-WAN Governor, Azure Security Engineering, Defender XDR, Information Protection, Zero Trust Assessment, Provider Notices, the Daily Checks Dashboard, Help Desk Automation and Application Modernization), each with a video to watch first, and external learning paths from product vendors."
+description: "The Federal Modernization Workbook's training: its learning paths in a suggested order (Microsoft Automation, HR-Driven Identity, Ticket-to-Machine, Privileged Access, Non-Person Identity, Attribute-Driven Migration, PKI and Certificates, Data Platform and SQL Server Identity, DNS, DHCP and IPAM, Global Secure Access, the SD-WAN Governor, Azure Security Engineering, Security Tool Selection, Defender XDR, Information Protection, Zero Trust Assessment, Provider Notices, the Daily Checks Dashboard, Help Desk Automation and Application Modernization), each with a video to watch first, and external learning paths from product vendors."
 doc-type: section-landing
 fmw-eyebrow: "Training"
 listing:
@@ -90,13 +90,14 @@ Take the paths in this order if you're working through more than one. It is a su
 | 11 | [Global Secure Access](global-secure-access/index.md) | 6 | 6 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Global_Secure_Access_Narrated), 16 min | The identity-aware network layer, once identities and devices are in Entra |
 | 12 | [SD-WAN Governor](network-sd-wan/index.md) | 4 | 0 | [▶ The guide's deck](../presentations/watch.html?v=Research_Cisco_SDWAN_Narrated), 17 min | Secures the WAN fabric the field offices move onto, beside Global Secure Access |
 | 13 | [Azure Security Engineering](azure-security/index.md) | 5 | 5 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Azure_Security_Narrated), 17 min | Proves the security of the Azure estate the other paths deploy into |
-| 14 | [Defender XDR](defender-xdr/index.md) | 5 | 5 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Defender_XDR_Narrated), 16 min | Detection and response on the clients and servers the earlier paths moved |
-| 15 | [Information Protection](information-protection/index.md) | 5 | 0 | [▶ Book 20's presentation](../presentations/watch.html?v=B20_Information_Protection_Narrated), 16 min | Protects the data itself, once access and devices are governed |
-| 16 | [Zero Trust Assessment](zero-trust-assessment/index.md) | 4 | 4 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Zero_Trust_Assessment_Narrated), 14 min | Measures the tenant as evidence and routes each finding to the path that closes it |
-| 17 | [Provider Notices](provider-notices/index.md) | 9 | 9 | [▶ The story deck](../presentations/watch.html?v=PN_Story_One_Retirement_Notice_Narrated), 16 min | Day-two operations begin; routes each notice to its owner as a Ticket-to-Machine task |
-| 18 | [Daily Checks Dashboard](daily-checks-dashboard/index.md) | 2 | 2 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Daily_Checks_Dashboard_Narrated), 9 min | Puts the operator runbook's daily checks on one workbook |
-| 19 | [Help Desk Automation](help-desk-automation/index.md) | 6 | 0 | [▶ Book 15's presentation](../presentations/watch.html?v=B15_Day2_Operations_Narrated), 12 min | Turns the help desk's riskiest tasks into typed, approved requests; it builds on Ticket-to-Machine |
-| 20 | [Application Modernization](application-modernization/index.md) | 8 | 0 | [▶ Book 18's presentation](../presentations/watch.html?v=B18_Application_Modernization_Narrated), 10 min | Modernizes one application end to end on the platform the earlier paths built |
+| 14 | [Security Tool Selection](security-tool-selection/index.md) | 5 | 0 | [▶ Book 12's presentation](../presentations/watch.html?v=B12_Security_Operations_Narrated), 14 min | Settles which security tool the agency runs before the next paths build on one |
+| 15 | [Defender XDR](defender-xdr/index.md) | 5 | 5 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Defender_XDR_Narrated), 16 min | Detection and response on the clients and servers the earlier paths moved |
+| 16 | [Information Protection](information-protection/index.md) | 5 | 0 | [▶ Book 20's presentation](../presentations/watch.html?v=B20_Information_Protection_Narrated), 16 min | Protects the data itself, once access and devices are governed |
+| 17 | [Zero Trust Assessment](zero-trust-assessment/index.md) | 4 | 4 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Zero_Trust_Assessment_Narrated), 14 min | Measures the tenant as evidence and routes each finding to the path that closes it |
+| 18 | [Provider Notices](provider-notices/index.md) | 9 | 9 | [▶ The story deck](../presentations/watch.html?v=PN_Story_One_Retirement_Notice_Narrated), 16 min | Day-two operations begin; routes each notice to its owner as a Ticket-to-Machine task |
+| 19 | [Daily Checks Dashboard](daily-checks-dashboard/index.md) | 2 | 2 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Daily_Checks_Dashboard_Narrated), 9 min | Puts the operator runbook's daily checks on one workbook |
+| 20 | [Help Desk Automation](help-desk-automation/index.md) | 6 | 0 | [▶ Book 15's presentation](../presentations/watch.html?v=B15_Day2_Operations_Narrated), 12 min | Turns the help desk's riskiest tasks into typed, approved requests; it builds on Ticket-to-Machine |
+| 21 | [Application Modernization](application-modernization/index.md) | 8 | 0 | [▶ Book 18's presentation](../presentations/watch.html?v=B18_Application_Modernization_Narrated), 10 min | Modernizes one application end to end on the platform the earlier paths built |
 
 : The learning paths in the suggested order {.striped .hover}
 
@@ -118,6 +119,7 @@ Each learning path's code downloads as one zip, rebuilt from the repository on e
 | Help Desk Automation | [help-desk-automation.zip](../../downloads/help-desk-automation.zip) | `C:\FMWLabs\help-desk-automation` | PowerShell 7.1 |
 | Zero Trust Assessment | [zta-results.zip](../../downloads/zta-results.zip) | `C:\FMWLabs\zta-results` | PowerShell 7.1 |
 | PKI and Certificates | [start-kit.zip](../../downloads/start-kit.zip); for Module 7, [validation-kit.zip](../../downloads/validation-kit.zip) | `C:\FMWLabs\start-kit`; `C:\FMWLabs\validation-kit` | Windows PowerShell 5.1 |
+| Security Tool Selection | [security-tool-selection-code.zip](../../downloads/security-tool-selection-code.zip) | `C:\FMWLabs\security-tool-selection-code\security-tool-selection` | PowerShell 7.1 |
 | Defender XDR | [defender-xdr-code.zip](../../downloads/defender-xdr-code.zip) | `C:\FMWLabs\defender-xdr-code\defender-xdr` | PowerShell 7.1 |
 | Global Secure Access | [global-secure-access-code.zip](../../downloads/global-secure-access-code.zip) | `C:\FMWLabs\global-secure-access-code\global-secure-access` | PowerShell 7.1 |
 | SD-WAN Governor | [cisco-sdwan.zip](../../downloads/cisco-sdwan.zip) | `C:\FMWLabs\cisco-sdwan` | Python 3.10; PowerShell 5.1 or 7 to read the output |
@@ -293,6 +295,12 @@ Four modules on running Microsoft's Zero Trust Assessment as evidence rather tha
 Modules on the certificate estate that outlives every migration, in the order of [Book 07, PKI & Certificates](../books/b07-pki/index.md): what AD CS holds up, from the Public Key Services objects to a starting MIGRATE, BRIDGE, RETAIN or RETIRE class for every template; hardening what stays, from the ESC misconfigurations the Start Kit checks and CA auditing to a remediation proven by a second run; the target PKI and who owns it, from each template's issuer and the CRL and AIA locations Entra certificate-based authentication and a BYOCA issuing CA need to a renewal owner for each certificate class; and device and user certificates, from Intune's delivery paths and Entra certificate-based authentication to the strong certificate mapping evidence; coexistence and migration, from the domain controller template to CRL freshness and the six waves; lifecycle, monitoring and decommissioning, from the renewal engines to what keeps a CA from retiring; and PIV and derived PIV, with the validation kit's binding check. Lab 1 runs the Start Kit, or the validation kit in Module 7, on fictional data with no directory or tenant; Lab 2 runs it in your own test forest or tenant; each module ends with a knowledge check. Start at the [learning path](pki/index.md).
 
 **Code:** [start-kit.zip](../../downloads/start-kit.zip), and for Module 7 [validation-kit.zip](../../downloads/validation-kit.zip), or [`examples/start-kit`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/start-kit) and [`examples/validation-kit`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/validation-kit) in the repository. The path's page says [how to unzip them and where](pki/index.md#get-the-code).
+
+## Security Tool Selection learning path
+
+Five modules on choosing between a security tool the agency owns and a specialist, in the order of the eight gates of the [security tool selection guide](../books/guides/security-tool-selection-implementation.md): what the agency owns and what it needs; the shortlist, FedRAMP status and a fair pilot plan; the side-by-side pilot; the gaps and the decision; and the change, the retirement and the reassessment. Each module has a lab on fictional files, a second lab that only reads, and a knowledge check. No module recommends a product. *Draft, awaiting review.* Start at the [learning path](security-tool-selection/index.md).
+
+**Code:** [security-tool-selection-code.zip](../../downloads/security-tool-selection-code.zip), or [`examples/security-tool-selection`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/security-tool-selection) in the repository.
 
 ## Defender XDR learning path
 

@@ -3372,6 +3372,36 @@
   "page": "index.docx",
   "title": "Learning path: Provider Notices"
  },
+ "docs/training/security-tool-selection/01-owned-tools-and-the-requirement.md": {
+  "bundle": "training-security-tool-selection-bundle.docx",
+  "page": "01-owned-tools-and-the-requirement.docx",
+  "title": "Learning path: Security Tool Selection"
+ },
+ "docs/training/security-tool-selection/02-the-shortlist-and-the-pilot-plan.md": {
+  "bundle": "training-security-tool-selection-bundle.docx",
+  "page": "02-the-shortlist-and-the-pilot-plan.docx",
+  "title": "Learning path: Security Tool Selection"
+ },
+ "docs/training/security-tool-selection/03-the-side-by-side-pilot.md": {
+  "bundle": "training-security-tool-selection-bundle.docx",
+  "page": "03-the-side-by-side-pilot.docx",
+  "title": "Learning path: Security Tool Selection"
+ },
+ "docs/training/security-tool-selection/04-gaps-and-the-decision.md": {
+  "bundle": "training-security-tool-selection-bundle.docx",
+  "page": "04-gaps-and-the-decision.docx",
+  "title": "Learning path: Security Tool Selection"
+ },
+ "docs/training/security-tool-selection/05-change-retirement-and-evidence.md": {
+  "bundle": "training-security-tool-selection-bundle.docx",
+  "page": "05-change-retirement-and-evidence.docx",
+  "title": "Learning path: Security Tool Selection"
+ },
+ "docs/training/security-tool-selection/index.md": {
+  "bundle": "training-security-tool-selection-bundle.docx",
+  "page": "index.docx",
+  "title": "Learning path: Security Tool Selection"
+ },
  "docs/training/ticket-to-machine/01-the-loop-and-the-typed-task.md": {
   "bundle": "training-ticket-to-machine-bundle.docx",
   "page": "01-the-loop-and-the-typed-task.docx",

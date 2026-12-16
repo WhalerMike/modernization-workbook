@@ -22,7 +22,7 @@ Each row shows what a topic has. A cell that says **gap** is something readers n
 | [HR-Driven Identity](hr-driven-identity.md) | 7 | 1 | 2 | 8 chapters | 7 modules | yes | 25 | 1 zip |
 | [Global Secure Access](global-secure-access.md) | 7 | 1 | 1 | 9 chapters | 6 modules | yes | 17 | 1 zip |
 | [Microsoft Sentinel](microsoft-sentinel.md) | 5 | [not needed](#gaps) | 1 | [gap](#gaps) | [gap](#gaps) | [gap](#gaps) | [gap](#gaps) | [gap](#gaps) |
-| [Security Tool Selection](security-tool-selection.md) | 2 | [not needed](#gaps) | 2 | 9 chapters | [gap](#gaps) | yes | [gap](#gaps) | 1 zip |
+| [Security Tool Selection](security-tool-selection.md) | 2 | [not needed](#gaps) | 2 | 9 chapters | 5 modules | yes | [gap](#gaps) | 1 zip |
 | [Defender XDR](defender-xdr.md) | 5 | [not needed](#gaps) | 1 | 9 chapters | 5 modules | yes | 19 | 1 zip |
 | [Azure Security](azure-security.md) | 6 | [not needed](#gaps) | 1 | 9 chapters | 5 modules | yes | 19 | 1 zip |
 | [Microsoft Automation](microsoft-automation.md) | 2 | [not needed](#gaps) | [not needed](#gaps) | [not needed](#gaps) | 4 modules | yes | 5 | 1 zip |
@@ -55,7 +55,6 @@ A gap is filled only where readers need it. Where nothing is needed, the note sa
 | [Microsoft Sentinel](microsoft-sentinel.md#gaps) | Videos | Needed: a narrated deck series at the level of the guide's gates. |
 | [Microsoft Sentinel](microsoft-sentinel.md#gaps) | Code | Needed: the read-only check kit behind the developer workbook. |
 | [Security Tool Selection](security-tool-selection.md#gaps) | Project plan | Not needed, because the guide's eight gates sequence the work for one security function at a time, and each function's contract renewal date sets its schedule. |
-| [Security Tool Selection](security-tool-selection.md#gaps) | Learning path | Needed: a learning path that teaches the guide's gates. |
 | [Security Tool Selection](security-tool-selection.md#gaps) | Videos | Needed: a narrated deck series at the level of the guide's gates. |
 | [Defender XDR](defender-xdr.md#gaps) | Project plan | Not needed, because the implementation guide's ten gates sequence the rollout, and it is an operating capability of security operations (Book 12) rather than a project with an end. |
 | [Azure Security](azure-security.md#gaps) | Project plan | Not needed, because the implementation guide's ten steps sequence the work and the landing zone it hardens is Book 10's; a project plan would repeat the guide. |
