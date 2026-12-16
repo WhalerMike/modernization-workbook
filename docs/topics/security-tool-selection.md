@@ -108,6 +108,6 @@ What the workbook doesn't have on security tool selection, and whether it should
 | Missing | Why |
 |---|---|
 | Project plan | Not needed, because the guide's eight gates sequence the work for one security function at a time, and each function's contract renewal date sets its schedule. |
-| Videos | Needed: a narrated deck series at the level of the guide's gates. |
+| Videos | Needed: recordings of the guide's deck and the workbook's story deck. Their sources are in presentations/guide-security-tool-selection and presentations/sts-story-one-endpoint-decision. |
 
 : Not here {.striped .hover}

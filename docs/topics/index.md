@@ -55,7 +55,7 @@ A gap is filled only where readers need it. Where nothing is needed, the note sa
 | [Microsoft Sentinel](microsoft-sentinel.md#gaps) | Videos | Needed: a narrated deck series at the level of the guide's gates. |
 | [Microsoft Sentinel](microsoft-sentinel.md#gaps) | Code | Needed: the read-only check kit behind the developer workbook. |
 | [Security Tool Selection](security-tool-selection.md#gaps) | Project plan | Not needed, because the guide's eight gates sequence the work for one security function at a time, and each function's contract renewal date sets its schedule. |
-| [Security Tool Selection](security-tool-selection.md#gaps) | Videos | Needed: a narrated deck series at the level of the guide's gates. |
+| [Security Tool Selection](security-tool-selection.md#gaps) | Videos | Needed: recordings of the guide's deck and the workbook's story deck. Their sources are in presentations/guide-security-tool-selection and presentations/sts-story-one-endpoint-decision. |
 | [Defender XDR](defender-xdr.md#gaps) | Project plan | Not needed, because the implementation guide's ten gates sequence the rollout, and it is an operating capability of security operations (Book 12) rather than a project with an end. |
 | [Azure Security](azure-security.md#gaps) | Project plan | Not needed, because the implementation guide's ten steps sequence the work and the landing zone it hardens is Book 10's; a project plan would repeat the guide. |
 | [Microsoft Automation](microsoft-automation.md#gaps) | Project plan | Not needed, because this is a learning path for the people who build the other topics, not a project. |
