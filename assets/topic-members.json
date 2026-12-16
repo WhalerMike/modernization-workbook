@@ -3055,6 +3055,66 @@
    "title": "Provider Notices"
   }
  ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/03-the-shortlist-and-fedramp.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/04-coverage-against-the-inventory.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/05-detections-effort-and-cost.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/06-gaps-and-the-decision.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/07-the-change-and-the-retirement.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/08-reassessment-and-evidence.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/09-deploying-to-test-and-production.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
+ "docs/project-plans/developer-workbooks/security-tool-selection/index.md": [
+  {
+   "id": "security-tool-selection",
+   "title": "Security Tool Selection"
+  }
+ ],
  "docs/project-plans/developer-workbooks/sql-server-identity/01-the-estate-and-the-consolidation-gate.md": [
   {
    "id": "data-platform",

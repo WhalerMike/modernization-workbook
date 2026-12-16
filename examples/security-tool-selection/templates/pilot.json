@@ -1,0 +1,32 @@
+{
+  "_comment": "requirementSha256 is the hash Invoke-TsRequirement.ps1 prints (PLAN-03) for the signed requirement record.",
+  "function": "<function-id>",
+  "start": "<yyyy-mm-dd>",
+  "end": "<yyyy-mm-dd>",
+  "requirementSha256": "<hash>",
+  "antivirusModes": [
+    "Passive",
+    "Passive mode"
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "requirement": "<ID>",
+      "name": "<test>"
+    }
+  ],
+  "windows": [
+    {
+      "from": "<yyyy-mm-ddThh:mm:ssZ>",
+      "to": "<yyyy-mm-ddThh:mm:ssZ>"
+    }
+  ],
+  "backoutTriggers": [
+    "<condition that stops the pilot>"
+  ],
+  "signed": {
+    "ciso": "<role>",
+    "pilotLead": "<role>",
+    "on": "<yyyy-mm-dd>"
+  }
+}

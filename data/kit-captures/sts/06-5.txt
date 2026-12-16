@@ -1,0 +1,9 @@
+PS> ./Invoke-TsDecision.ps1 -SettingsPath tests/fixtures/settings.draft-decision.json -CoverageRun "$Run/coverage" -PilotRun "$Run/pilot" -OutputPath "$Run/draft" -AsOf 2026-08-10T12:00:00Z
+MUSTS        Info  owned-edr: missed EDR-3
+MUSTS        Info  current-edr: missed EDR-1
+GAP-1        Fail  owned-edr misses EDR-3: no compensatingControl; no approver
+DEC-01       Pass  Outcome: owned: owned-edr
+DEC-02       Fail  Missed musts have gap records: no complete gap record for EDR-3
+DEC-03       Fail  Numbers match the runs: coverage for owned-edr: the record says 95, the run 91.6; cost for current-edr: the record says 59000, the run 77000
+DEC-04       Fail  Record complete: signed 2026-07-20, before the pilot ended on 2026-07-31; no best argument for the other option
+decision: Fail (1 pass, 4 fail, 2 other). Written to ../../results/security-tool-selection-06/lab1/<run>/draft

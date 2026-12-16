@@ -1,0 +1,2 @@
+log,keepUntil,home
+<log set>,<yyyy-mm-dd>,<where it's kept after the change>

@@ -1,0 +1,5 @@
+id,tool,role,hosting,fedrampId,offering,disposition,note
+owned-edr,Microsoft Defender for Endpoint,owned,cloud,FX-OWNED-01,Contoso Productivity Cloud,keep,Class D treatment in system security plan section 10
+current-edr,Fabrikam Endpoint,current,cloud,FX-FABRIKAM-01,Fabrikam Endpoint for Government,keep,
+proseware,Proseware Detect,other,cloud,FX-PROSEWARE-01,Proseware Detect for Government,keep,
+tailspin,Tailspin Sensor,other,cloud,FX-TAILSPIN-01,Tailspin Sensor,keep,

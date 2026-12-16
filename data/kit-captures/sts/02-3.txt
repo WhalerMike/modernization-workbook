@@ -1,0 +1,13 @@
+PS> ./Invoke-TsRequirement.ps1 -SettingsPath tests/fixtures/settings.draft-shortlist.json -OutputPath "$Run/draft" -AsOf 2026-06-22T12:00:00Z
+EDR-1        Pass  must: Report from every in-scope server and workstation: SI-4; OMB M-22-09; pass mark 90
+EDR-2        Fail  must: Alert as well as Fabrikam Endpoint on each test technique: names a product or vendor: Fabrikam, Fabrikam Endpoint
+EDR-3        Fail  must: Isolate a device on an analyst's order, in minutes: no passMark
+EDR-4        Pass  must: Send alerts to the SIEM with the device ID: AU-6; pass mark arrives
+EDR-5        Fail  should: Cover Linux servers with the same console: no source
+SIGN         Fail  Requirement record signed: missing: platformOwner
+PLAN-01      Pass  Every must has a test: 5 test(s); coverage is measured, not tested
+PLAN-02      Fail  Signed before the pilot started: record 2026-06-08, plan 2026-06-15, start 2026-06-22
+PLAN-03      Fail  Pass marks unchanged: the plan quotes another version; this record's hash is 22e9d0c06465e7dc5ae9628882d71da445a193d4d4b3d21a5db805f56ea58739
+PLAN-04      Pass  Pilot length: 39 days; the settings ask for 30
+PLAN-05      Pass  Backout triggers: 2 listed
+requirement: Fail (5 pass, 6 fail, 0 other). Written to ../../results/security-tool-selection-02/lab1/<run>/draft

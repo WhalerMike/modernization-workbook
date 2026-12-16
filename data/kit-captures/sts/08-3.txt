@@ -1,0 +1,4 @@
+PS> ./Invoke-TsReassess.ps1 -SettingsPath tests/fixtures/settings.reassess.json -BaselinePath tests/fixtures/snapshots/2026-06-22 -SnapshotPath tests/fixtures/snapshots/2026-12-15 -OutputPath "$Run/reassess" -AsOf 2026-12-15T12:00:00Z
+TRG-01       Pass  Microsoft Defender for Endpoint: was Contoso Productivity Cloud, FedRAMP Certified, Class C; is Contoso Productivity Cloud, FedRAMP Certified, Class D; handled in CHG-LAB-0031
+TRG-02       Fail  INSIDER_RISK: a security plan the licenses now include; not in the trigger log (plan:INSIDER_RISK)
+reassess: Fail (1 pass, 1 fail, 0 other). Written to ../../results/security-tool-selection-08/lab1/<run>/reassess

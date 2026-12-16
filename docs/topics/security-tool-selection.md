@@ -59,8 +59,22 @@ The implementation guides, the developer workbook and its code.
 | Page | What it is |
 |---|---|
 | [Security Tool Selection: An Implementation Guide](../books/guides/security-tool-selection-implementation.md) | A gated guide for choosing between the security tools an agency already owns and a specialist product, and for proving the choice: eight gates, from the inventory of tools and unused licenses through the written requirement, the shortlist… |
+| [Building Security Tool Selection](../project-plans/developer-workbooks/security-tool-selection/index.md) | A developer workbook for the security tool selection guide: the read-only checks that turn a choice between an owned security tool and a specialist into data an assessor can follow. |
+| [Security Tool Selection: An Implementation Guide](../books/guides/security-tool-selection-implementation.md) | A gated guide for choosing between the security tools an agency already owns and a specialist product, and for proving the choice: eight gates, from the inventory of tools and unused licenses through the written requirement, the shortlist… |
 
 : Build {.striped .hover}
+
+The code is in [`examples/security-tool-selection`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/security-tool-selection) on GitHub, and in the code zip under [Download](#download).
+
+## Learn {#learn}
+
+The learning path and its hands-on labs.
+
+| Page | What it is |
+|---|---|
+| [Labs](../training/labs.md#sts) | Every lab in Building Security Tool Selection: what each needs, where it runs, and its commands. |
+
+: Learn {.striped .hover}
 
 ## Download {#download}
 
@@ -68,6 +82,7 @@ Word editions and code, rebuilt on every site deploy.
 
 | File | What it is |
 |---|---|
+| [security-tool-selection-code.zip](../../downloads/security-tool-selection-code.zip) | Code: the scripts, tests and fixtures, as committed |
 | [security-tool-selection-implementation-guide.docx](../../downloads/security-tool-selection-implementation-guide.docx) | Word edition: Security Tool Selection: An Implementation Guide |
 
 : Downloads {.striped .hover}
@@ -93,9 +108,6 @@ What the workbook doesn't have on security tool selection, and whether it should
 |---|---|
 | Project plan | Not needed, because the guide's eight gates sequence the work for one security function at a time, and each function's contract renewal date sets its schedule. |
 | Videos | Needed: a narrated deck series at the level of the guide's gates. |
-| Developer workbook | Needed: a developer workbook that compares two tools' exports for coverage, detection, effort and cost. |
 | Learning path | Needed: a learning path that teaches the guide's gates. |
-| Labs | Needed: Lab 1 on fixtures and Lab 2 in a test tenant, in the developer workbook. |
-| Code | Needed: the comparison kit behind the developer workbook. |
 
 : Not here {.striped .hover}

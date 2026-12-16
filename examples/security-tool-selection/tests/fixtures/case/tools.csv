@@ -1,0 +1,11 @@
+tool,vendor,function,status,owner,renewal,noticeBy,servicePlans
+Fabrikam Endpoint,Fabrikam,endpoint-detection,active,SOC lead,2026-12-31,2026-09-30,
+Microsoft Defender for Endpoint,Microsoft,endpoint-detection,off,M365 license manager,2027-09-30,2027-06-30,WINDEFATP
+Microsoft Defender for Office 365,Microsoft,email-security,active,M365 license manager,2027-09-30,2027-06-30,ATP_ENTERPRISE_GOV;THREAT_INTELLIGENCE_GOV
+Microsoft Defender for Identity,Microsoft,identity-threat,off,M365 license manager,2027-09-30,2027-06-30,ATA
+Microsoft Purview,Microsoft,data-protection,active,M365 license manager,2027-09-30,2027-06-30,MIP_S_CLP2;COMMUNICATIONS_DLP;MICROSOFTENDPOINTDLP
+Northwind SIEM,Northwind,siem,active,SOC lead,2027-03-31,2027-01-31,
+Microsoft Sentinel,Microsoft,siem,active,Cloud platform owner,2027-05-31,,
+Litware Scanner,Litware,vulnerability-management,active,,2027-04-30,2027-02-28,
+Litware Vault,Litware,privileged-access,active,Identity lead,2027-08-31,2027-06-30,
+Microsoft Entra Privileged Identity Management,Microsoft,privileged-access,active,M365 license manager,2027-09-30,2027-06-30,AAD_PREMIUM_P2

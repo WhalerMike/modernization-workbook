@@ -1953,7 +1953,7 @@
    "url": "docs/books/guides/security-tool-selection-implementation.html",
    "count": 8,
    "unit": "steps",
-   "reading_minutes": 25,
+   "reading_minutes": 27,
    "reading_source": "estimate",
    "videos": 0,
    "video_minutes": 0,
@@ -1974,7 +1974,10 @@
     "Compliance and authorization"
    ],
    "card": true,
-   "includes": [],
+   "includes": [
+    "Labs",
+    "Code kit"
+   ],
    "platforms": [
     "Microsoft"
    ],
@@ -2755,6 +2758,44 @@
     "Google Cloud",
     "Oracle",
     "ServiceNow"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
+  },
+  {
+   "id": "docs/project-plans/developer-workbooks/security-tool-selection/index.md",
+   "type": "Developer workbook",
+   "title": "Building Security Tool Selection",
+   "description": "A developer workbook for the security tool selection implementation guide",
+   "url": "docs/project-plans/developer-workbooks/security-tool-selection/index.html",
+   "count": 9,
+   "unit": "chapters",
+   "reading_minutes": 85,
+   "reading_source": "estimate",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Advanced",
+   "level_source": "audience",
+   "roles": [
+    "Developer",
+    "ISSO and assessor"
+   ],
+   "topics": [
+    "Security Tool Selection"
+   ],
+   "status": "Draft",
+   "family": "security-tool-selection",
+   "featured": false,
+   "subjects": [
+    "Compliance and authorization"
+   ],
+   "card": true,
+   "includes": [
+    "Labs",
+    "Code kit"
+   ],
+   "platforms": [
+    "Microsoft"
    ],
    "tier": "Specialized",
    "foundational_rank": null
@@ -4464,6 +4505,34 @@
    "includes": [],
    "platforms": [],
    "tier": "Recommended",
+   "foundational_rank": null
+  },
+  {
+   "id": "docs/training/labs.md#sts",
+   "type": "Lab set",
+   "title": "Labs: Building Security Tool Selection",
+   "description": "18 hands-on labs across 9 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Security Tool Selection.",
+   "url": "docs/training/labs.html#sts",
+   "count": 18,
+   "unit": "labs",
+   "reading_minutes": null,
+   "reading_source": null,
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Unrated",
+   "level_source": "path",
+   "roles": [],
+   "topics": [
+    "Security Tool Selection"
+   ],
+   "status": "Approved",
+   "family": "security-tool-selection",
+   "featured": false,
+   "subjects": [],
+   "card": false,
+   "includes": [],
+   "platforms": [],
+   "tier": "Specialized",
    "foundational_rank": null
   },
   {

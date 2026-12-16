@@ -1,0 +1,30 @@
+{
+  "_comment": "A fictional decision record. It shows the shape, not advice about any product.",
+  "function": "endpoint-detection",
+  "outcome": "owned",
+  "tools": [
+    "owned-edr"
+  ],
+  "boundary": "",
+  "cites": {
+    "coverage": {
+      "owned-edr": 95,
+      "current-edr": 83.3
+    },
+    "hours": {
+      "owned-edr": 11.5,
+      "current-edr": 12
+    },
+    "cost": {
+      "owned-edr": 33200,
+      "current-edr": 59000
+    }
+  },
+  "bestArgumentForOther": "",
+  "overlapRetiresOn": "2026-10-30",
+  "nextReview": "2027-08-10",
+  "signed": {
+    "ciso": "CISO, Contoso",
+    "on": "2026-07-20"
+  }
+}

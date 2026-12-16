@@ -1,0 +1,4 @@
+PS> Invoke-Pester -Path tests/Evidence.Tests.ps1 -TagFilter ch08 -Output None -PassThru | Select-Object PassedCount, FailedCount
+PassedCount FailedCount
+----------- -----------
+         10           0

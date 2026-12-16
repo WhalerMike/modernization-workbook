@@ -1,0 +1,5 @@
+PS> Import-Csv "$Run/pilot/cost.csv" | Format-Table -AutoSize
+Tool        license ingestion servers training staff exit Total
+----        ------- --------- ------- -------- ----- ---- -----
+owned-edr   0       7200      0       9000     12000 5000 33200
+current-edr 66000   0         3000    0        8000  0    77000

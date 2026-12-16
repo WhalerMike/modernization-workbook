@@ -1,0 +1,2 @@
+DeviceName,AMRunningMode
+<device>,<AMRunningMode from Get-MpComputerStatus>

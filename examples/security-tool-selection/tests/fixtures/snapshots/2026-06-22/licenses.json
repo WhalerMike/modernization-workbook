@@ -1,0 +1,54 @@
+[
+  {
+    "sku": "M365_G5_GCC",
+    "status": "Enabled",
+    "enabled": 500,
+    "assigned": 480,
+    "plans": [
+      {
+        "name": "AAD_PREMIUM_P2",
+        "status": "Success"
+      },
+      {
+        "name": "ADALLOM_S_STANDALONE",
+        "status": "Success"
+      },
+      {
+        "name": "ATA",
+        "status": "Success"
+      },
+      {
+        "name": "ATP_ENTERPRISE_GOV",
+        "status": "Success"
+      },
+      {
+        "name": "COMMUNICATIONS_DLP",
+        "status": "Success"
+      },
+      {
+        "name": "EXCHANGE_S_ENTERPRISE_GOV",
+        "status": "Success"
+      },
+      {
+        "name": "MICROSOFTENDPOINTDLP",
+        "status": "Success"
+      },
+      {
+        "name": "MIP_S_CLP2",
+        "status": "Success"
+      },
+      {
+        "name": "TEAMS_GOV",
+        "status": "Success"
+      },
+      {
+        "name": "THREAT_INTELLIGENCE_GOV",
+        "status": "Success"
+      },
+      {
+        "name": "WINDEFATP",
+        "status": "Success"
+      }
+    ]
+  }
+]

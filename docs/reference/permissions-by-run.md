@@ -28,6 +28,7 @@ Every **Reads only** run, grouped by the identity that runs it against productio
 | [Defender XDR](#defender-xdr) | 11 | 9 | 2 | `CustomDetection.Read.All`<br>`SecurityIncident.Read.All`<br>`ThreatHunting.Read.All` |
 | [Azure Security](#azure-security) | 8 | 8 | 0 | — |
 | [Information Protection](#information-protection) | 8 | 8 | 0 | — |
+| [Security Tool Selection](#security-tool-selection) | 1 | 1 | 0 | `LicenseAssignment.Read.All` |
 | [Provider Notices](#provider-notices) | 1 | 1 | 0 | `ServiceHealth.Read.All`<br>`ServiceMessage.Read.All` |
 | [SQL Server Identity](#sql-server-identity) | 3 | 2 | 1 | — |
 | [Help Desk Automation](#help-desk-automation) | 11 | 5 | 6 | `ConsentRequest.Read.All`<br>`DeviceManagementRBAC.Read.All`<br>`Organization.Read.All`<br>`RoleManagement.Read.Directory`<br>`ServiceHealth.Read.All`<br>`User.Read.All` |
@@ -191,6 +192,14 @@ From [`examples/information-protection/config/calls.json`](https://github.com/Wh
 | `inventory` | — | Reads only | — | Compliance Administrator, or the DLP Compliance Management role group<br>Content Explorer List viewer | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
 | `labels` | — | Reads only | — | Compliance Administrator, or Information Protection Admin | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
 | `protection` | — | Reads only | — | Compliance Administrator<br>Compliance Administrator, or Information Protection Admin<br>Global Reader, or another role Connect-AipService accepts<br>Organization Management, or View-Only Configuration | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
+
+## Security Tool Selection {#security-tool-selection}
+
+From [`examples/security-tool-selection/config/calls.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/security-tool-selection/config/calls.json). Taught in [Security Tool Selection](../../docs/project-plans/developer-workbooks/security-tool-selection/index.md).
+
+| Run | Chapter or runbook | Reads or changes | Microsoft Graph permissions | Roles | Other rights | On the platform host (WD-181) |
+|---|---|---|---|---|---|---|
+| `export` | 01 | Reads only | `LicenseAssignment.Read.All` | — | — | `gmsa-fmpassess$`; Graph as the Security Tool Selection reader app |
 
 ## Provider Notices {#provider-notices}
 
@@ -379,6 +388,12 @@ One weekly scheduled run of four kits ([WD-180](../about/decision-register.md#wd
 | Information Protection | `dlp` | [Chapter 06](../../docs/project-plans/developer-workbooks/information-protection/06-dlp-and-auto-labeling.md) | — | Compliance Administrator, or the DLP Compliance Management role group | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
 | Information Protection | `audit` | [Chapter 07](../../docs/project-plans/developer-workbooks/information-protection/07-audit-and-the-synthetic-events.md) | — | Audit Logs, or View-Only Audit Logs<br>Compliance Administrator, or Organization Management | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
 | Information Protection | `drift` | [Chapter 08](../../docs/project-plans/developer-workbooks/information-protection/08-drift-metrics-and-the-monthly-evidence-run.md) | — | Audit Logs, or View-Only Audit Logs<br>Compliance Administrator<br>Compliance Administrator, or Information Protection Admin<br>Compliance Administrator, or Organization Management<br>Compliance Administrator, or the DLP Compliance Management role group<br>Global Reader, or another role Connect-AipService accepts<br>Organization Management, or View-Only Configuration | — | `gmsa-fmpassess$`; Purview's modules as the Information Protection reader app |
+
+### Security Tool Selection reader app {#production-security-tool-selection}
+
+| Kit | Run | Taught in | Microsoft Graph permissions | Roles | Other rights | Identity |
+|---|---|---|---|---|---|---|
+| Security Tool Selection | `export` | [Chapter 01](../../docs/project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md) | `LicenseAssignment.Read.All` | — | — | `gmsa-fmpassess$`; Graph as the Security Tool Selection reader app |
 
 ### Provider Notices reader app {#production-provider-notices}
 

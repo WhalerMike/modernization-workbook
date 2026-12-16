@@ -1,0 +1,4 @@
+PS> Import-Csv "$Run/inventory/owned-plans.csv" | Where-Object Function -EQ 'endpoint-detection' | Format-Table -AutoSize
+Function           Plan      PlanName                        License     Enabled Assigned Unassigned
+--------           ----      --------                        -------     ------- -------- ----------
+endpoint-detection WINDEFATP Microsoft Defender for Endpoint M365_G5_GCC 500     480      20

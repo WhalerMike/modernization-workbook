@@ -1,0 +1,36 @@
+{
+  "_comment": "The two reads the kit makes. The first needs a Microsoft Graph session in the Global environment, which Microsoft 365 GCC uses; the second is public data and needs no sign-in. Permission read on Microsoft Learn on December 15, 2026. The kit writes nothing.",
+  "readOn": "2026-12-15",
+  "tasks": {
+    "export": {
+      "chapter": "01",
+      "mode": "read"
+    }
+  },
+  "calls": [
+    {
+      "id": "licenses",
+      "cmdlet": "Get-MgSubscribedSku",
+      "method": "GET",
+      "path": "/subscribedSkus",
+      "permission": "LicenseAssignment.Read.All",
+      "doc": "https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/get-mgsubscribedsku",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    },
+    {
+      "id": "marketplace",
+      "cmdlet": "Invoke-RestMethod",
+      "method": "GET",
+      "path": "https://www.fedramp.gov/marketplace/products.json",
+      "permission": "",
+      "doc": "https://www.fedramp.gov/marketplace/products.json",
+      "tasks": [
+        "export"
+      ],
+      "writes": false
+    }
+  ]
+}

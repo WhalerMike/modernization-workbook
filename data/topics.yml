@@ -440,6 +440,8 @@ topics:
   - id: security-tool-selection
     title: Security Tool Selection
     subject: security tool selection
+    workbook: sts
+    kit: security-tool-selection
     summary: >-
       Choosing between the security tools an agency already owns and a specialist product, and
       proving the choice: what agencies have authorized, the inventory of tools and unused
@@ -490,10 +492,7 @@ topics:
         Not needed, because the guide's eight gates sequence the work for one security function at a
         time, and each function's contract renewal date sets its schedule.
       videos: "Needed: a narrated deck series at the level of the guide's gates."
-      workbook: "Needed: a developer workbook that compares two tools' exports for coverage, detection, effort and cost."
       path: "Needed: a learning path that teaches the guide's gates."
-      labs: "Needed: Lab 1 on fixtures and Lab 2 in a test tenant, in the developer workbook."
-      code: "Needed: the comparison kit behind the developer workbook."
 
   - id: defender-xdr
     title: Defender XDR

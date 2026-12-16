@@ -1,0 +1,124 @@
+{
+  "_comment": "The security functions the guide compares, and the Microsoft 365 service plans that provide each. Names and IDs are from Microsoft Learn, 'Product names and service plan identifiers for licensing', read on December 15, 2026: the GCC plans from the Microsoft 365 GCC G5 row (M365_G5_GCC), the commercial ones from the Microsoft 365 E5 row (SPE_E5). Which function a plan serves is this kit's grouping. A function with no plans has no Microsoft 365 license to find: Microsoft Sentinel and Defender for Cloud are billed through Azure. The agency can add rows.",
+  "readOn": "2026-12-15",
+  "source": "https://learn.microsoft.com/entra/identity/users/licensing-service-plan-reference",
+  "functions": [
+    {
+      "id": "endpoint-detection",
+      "name": "Endpoint detection",
+      "plans": [
+        {
+          "plan": "WINDEFATP",
+          "id": "871d91ec-ec1a-452b-a83f-bd76c7d770ef",
+          "name": "Microsoft Defender for Endpoint"
+        }
+      ]
+    },
+    {
+      "id": "email-security",
+      "name": "Email security",
+      "plans": [
+        {
+          "plan": "ATP_ENTERPRISE_GOV",
+          "id": "493ff600-6a2b-4db6-ad37-a7d4eb214516",
+          "name": "Microsoft Defender for Office 365 (Plan 1) for Government"
+        },
+        {
+          "plan": "THREAT_INTELLIGENCE_GOV",
+          "id": "900018f1-0cdb-4ecb-94d4-90281760fdc6",
+          "name": "Microsoft Defender for Office 365 (Plan 2) for Government"
+        },
+        {
+          "plan": "ATP_ENTERPRISE",
+          "id": "f20fedf3-f3c3-43c3-8267-2bfdd51c0939",
+          "name": "Microsoft Defender for Office 365 (Plan 1)"
+        },
+        {
+          "plan": "THREAT_INTELLIGENCE",
+          "id": "8e0c0a52-6a6c-4d40-8370-dd62790dcd70",
+          "name": "Microsoft Defender for Office 365 (Plan 2)"
+        }
+      ]
+    },
+    {
+      "id": "identity-threat",
+      "name": "Identity threat detection",
+      "plans": [
+        {
+          "plan": "ATA",
+          "id": "14ab5db5-e6c4-4b20-b4bc-13e36fd2227f",
+          "name": "Microsoft Defender for Identity"
+        }
+      ]
+    },
+    {
+      "id": "cloud-app-security",
+      "name": "Cloud app security",
+      "plans": [
+        {
+          "plan": "ADALLOM_S_STANDALONE",
+          "id": "2e2ddb96-6af9-4b1d-a3f0-d6ecfd22edb2",
+          "name": "Microsoft Defender for Cloud Apps"
+        }
+      ]
+    },
+    {
+      "id": "data-protection",
+      "name": "Data protection",
+      "plans": [
+        {
+          "plan": "MIP_S_CLP2",
+          "id": "efb0351d-3b08-4503-993d-383af8de41e3",
+          "name": "Information Protection for Office 365 - Premium"
+        },
+        {
+          "plan": "COMMUNICATIONS_DLP",
+          "id": "6dc145d6-95dd-4191-b9c3-185575ee6f6b",
+          "name": "Microsoft Communications DLP"
+        },
+        {
+          "plan": "MICROSOFTENDPOINTDLP",
+          "id": "64bfac92-2b17-4482-b5e5-a0304429de3e",
+          "name": "Microsoft Endpoint DLP"
+        }
+      ]
+    },
+    {
+      "id": "insider-risk",
+      "name": "Insider risk",
+      "plans": [
+        {
+          "plan": "INSIDER_RISK",
+          "id": "d587c7a3-bda9-4f99-8776-9bcf59c84f75",
+          "name": "Microsoft Insider Risk Management"
+        }
+      ]
+    },
+    {
+      "id": "siem",
+      "name": "SIEM",
+      "plans": []
+    },
+    {
+      "id": "vulnerability-management",
+      "name": "Vulnerability management",
+      "plans": []
+    },
+    {
+      "id": "cloud-posture",
+      "name": "Cloud posture",
+      "plans": []
+    },
+    {
+      "id": "privileged-access",
+      "name": "Privileged access",
+      "plans": [
+        {
+          "plan": "AAD_PREMIUM_P2",
+          "id": "eec0eb4f-6444-4f95-aba0-50c24d67f998",
+          "name": "Microsoft Entra ID P2"
+        }
+      ]
+    }
+  ]
+}
