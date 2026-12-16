@@ -55,6 +55,7 @@
    "Privileged Access",
    "Compliance and Evidence",
    "Defender XDR",
+   "Microsoft Sentinel",
    "Daily Checks Dashboard",
    "Azure Security",
    "Zero Trust Assessment",
@@ -146,6 +147,7 @@
    "reason": "M-26-14 logging Level 1 by December 18, 2026 and Level 2 by February 16, 2027; BOD 26-04 by December 7, 2026; FedRAMP's Consolidated Rules from January 1, 2027; BOD 26-02 edge devices by February 5, 2027.",
    "topics": [
     "Defender XDR",
+    "Microsoft Sentinel",
     "Daily Checks Dashboard",
     "Azure Security",
     "Zero Trust Assessment",
@@ -1804,6 +1806,40 @@
    "featured": false,
    "subjects": [
     "Intune and endpoints"
+   ],
+   "card": true,
+   "includes": [],
+   "platforms": [
+    "Microsoft"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
+  },
+  {
+   "id": "docs/books/guides/sentinel-implementation.md",
+   "type": "Implementation guide",
+   "title": "Microsoft Sentinel: An Implementation Guide",
+   "description": "A gated guide for running Microsoft Sentinel in a Microsoft 365 GCC agency at FedRAMP Moderate: eight gates, from the inventory of workspaces, connectors and rules through a source register, connectors that are proven to deliver…",
+   "url": "docs/books/guides/sentinel-implementation.html",
+   "count": 8,
+   "unit": "steps",
+   "reading_minutes": 28,
+   "reading_source": "estimate",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Intermediate",
+   "level_source": "audience",
+   "roles": [
+    "Security operations"
+   ],
+   "topics": [
+    "Microsoft Sentinel"
+   ],
+   "status": "Draft",
+   "family": "sentinel",
+   "featured": false,
+   "subjects": [
+    "Security operations"
    ],
    "card": true,
    "includes": [],
