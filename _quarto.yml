@@ -127,6 +127,8 @@ website:
           - text: "Security"
           - href: docs/topics/global-secure-access.md
             text: "Global Secure Access"
+          - href: docs/topics/microsoft-sentinel.md
+            text: "Microsoft Sentinel"
           - href: docs/topics/security-tool-selection.md
             text: "Security Tool Selection"
           - href: docs/topics/defender-xdr.md
@@ -217,6 +219,8 @@ website:
             text: "Guide: Privileged Access Implementation"
           - href: docs/books/guides/provider-notices-implementation.md
             text: "Guide: Provider Notices Implementation"
+          - href: docs/books/guides/sentinel-implementation.md
+            text: "Guide: Microsoft Sentinel"
           - href: docs/books/guides/security-tool-selection-implementation.md
             text: "Guide: Security Tool Selection"
           - href: docs/books/guides/defender-xdr-implementation.md
@@ -630,6 +634,7 @@ website:
                 - docs/books/guides/msa-request-pack.md
             - docs/books/guides/privileged-access-implementation.md
             - docs/books/guides/provider-notices-implementation.md
+            - docs/books/guides/sentinel-implementation.md
             - docs/books/guides/security-tool-selection-implementation.md
             - docs/books/guides/defender-xdr-implementation.md
             - docs/books/guides/information-protection-implementation.md

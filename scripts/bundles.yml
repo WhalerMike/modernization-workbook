@@ -678,6 +678,12 @@ bundles:
     subtitle: "Federal Modernization Workbook companion guide"
     root: docs/books/guides
     pages: [defender-xdr-implementation.md]
+  - output: sentinel-implementation-guide.docx
+    title: "Microsoft Sentinel: An Implementation Guide"
+    subtitle: "Federal Modernization Workbook companion guide"
+    root: docs/books/guides
+    pages: [sentinel-implementation.md]
+
   - output: security-tool-selection-implementation-guide.docx
     title: "Security Tool Selection: An Implementation Guide"
     subtitle: "Federal Modernization Workbook companion guide"
