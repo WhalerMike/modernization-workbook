@@ -154,7 +154,7 @@ Prefer Git Bash? Go to the folder with `cd /c/FMWLabs/microsoft-sentinel-code/mi
      "deploymentIdentity": "<name of the deployment identity>",
      "app": { "appId": "<app-id, or leave as a placeholder for a person's sign-in>", "certificateThumbprint": "<thumbprint>" },
      "minAnalyticsDays": 183,
-     "minTotalDays": 365,
+     "minTotalDays": 366,
      "volumeDropPercent": 50,
      "silenceTestMaxAgeDays": 365,
      "ruleTestMaxAgeDays": 365,

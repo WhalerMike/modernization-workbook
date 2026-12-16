@@ -1,4 +1,6 @@
 PS> Invoke-Pester -Path tests/Kit.Tests.ps1 -TagFilter ch01 -Output None -PassThru | Select-Object PassedCount, FailedCount
 PassedCount FailedCount
 ----------- -----------
-         15           0
+         14           1
+
+(exit code 1)

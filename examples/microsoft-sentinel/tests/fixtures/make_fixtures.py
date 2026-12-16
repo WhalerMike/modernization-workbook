@@ -172,7 +172,7 @@ def workspace(folder, cap, days, export, usage, volume, fresh, rules, access, au
 
 def days(**change):
     d = {t: (183, 1095) for t in LOGS}
-    d["ThreatIntelIndicators"] = (183, 365)
+    d["ThreatIntelIndicators"] = (183, 366)
     d.update(change)
     return {k: v for k, v in d.items() if v}
 
@@ -242,7 +242,7 @@ register = [
     ["Azure activity", "AzureActivity", 183, 1095, "4h", "Cloud", "FMP-DET-23", "e", "yes"],
     ["Windows events", "SecurityEvent", 183, 1095, "1h", "Servers", "FMP-DET-19", "j", ""],
     ["Microsoft 365 audit", "OfficeActivity", 183, 1095, "4h", "Messaging", "FMP-DET-22", "c; i", "yes"],
-    ["Threat intelligence", "ThreatIntelIndicators", 183, 365, "1d", "SOC", "FMP-DET-21", "g", ""]]
+    ["Threat intelligence", "ThreatIntelIndicators", 183, 366, "1d", "SOC", "FMP-DET-21", "g", ""]]
 table("source-register.csv", REG, register)
 draft = copy.deepcopy(register)
 draft[3][2] = 90                                   # DNS appliances: below the floor
@@ -290,7 +290,7 @@ for folder, link in (("runbooks-october", "https://portal.azure.com"), ("runbook
         p.write_text(text, encoding="utf-8", newline="\n")
 
 BASE = {"_comment": "", "environment": "lab", "cloud": "gcc", "tenantId": "00000000-0000-4000-8000-0000000000c0", "subscriptionId": SUB,
-        "resourceGroup": "rg-security", "workspaceName": "contoso-sentinel", "deploymentIdentity": "sentinel-deploy", "minAnalyticsDays": 183, "minTotalDays": 365,
+        "resourceGroup": "rg-security", "workspaceName": "contoso-sentinel", "deploymentIdentity": "sentinel-deploy", "minAnalyticsDays": 183, "minTotalDays": 366,
         "volumeDropPercent": 50, "silenceTestMaxAgeDays": 365, "ruleTestMaxAgeDays": 365, "budgetGB": 1200}
 OCT = {"register": "case/source-register.csv", "library": "../../rules", "explanations": "case/explanations.csv", "access": "case/access.csv",
        "silenceTests": "case/silence-tests-october.csv", "ruleTests": "case/rule-tests-october.csv", "cuts": "case/cuts-october.csv",

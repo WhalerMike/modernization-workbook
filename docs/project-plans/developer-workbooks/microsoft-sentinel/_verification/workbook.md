@@ -38,7 +38,7 @@ No existing kit compares a Sentinel workspace with a source register. No conflic
 ## What the workbook adds (program design, not a Learn claim)
 
 - The register's `Activities` and `Evidence` columns, and the file formats for explanations, access, silence tests, rule tests, cuts, changes and the move.
-- The floors as 183 and 365 days, the 50 percent volume drop, and one year as the life of a test.
+- The 50 percent volume drop, and one year as the life of a test. The floors of 183 and 366 days are Book 12, Chapter 12's count, carried.
 - The rule file format, and the version made from a hash of a rule's settings.
 - Counting gigabytes rather than dollars.
 - The list of what counts as a change, and the rule that a change fails until a record names it.

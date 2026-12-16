@@ -190,7 +190,7 @@ $Required = @{
 $Tables = Get-AzOperationalInsightsTable -ResourceGroupName $ResourceGroup -WorkspaceName $Workspace
 
 $Report = foreach ($Name in $Required.Keys) {
-    $Table = $Tables | Where-Object TableName -eq $Name
+    $Table = $Tables | Where-Object { $_.Name, $_.TableName -contains $Name }
     $Need  = $Required[$Name]
     [pscustomobject]@{
         TableName        = $Name

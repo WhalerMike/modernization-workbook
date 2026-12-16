@@ -83,7 +83,7 @@
     "properties": {
       "plan": "Analytics",
       "retentionInDays": 183,
-      "totalRetentionInDays": 365,
+      "totalRetentionInDays": 366,
       "provisioningState": "Succeeded"
     }
   }

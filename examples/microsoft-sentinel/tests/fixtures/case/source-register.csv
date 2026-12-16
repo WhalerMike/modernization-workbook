@@ -7,4 +7,4 @@ Firewalls,CommonSecurityLog,183,1095,1h,Network,,,
 Azure activity,AzureActivity,183,1095,4h,Cloud,FMP-DET-23,e,yes
 Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 Microsoft 365 audit,OfficeActivity,183,1095,4h,Messaging,FMP-DET-22,c; i,yes
-Threat intelligence,ThreatIntelIndicators,183,365,1d,SOC,FMP-DET-21,g,
+Threat intelligence,ThreatIntelIndicators,183,366,1d,SOC,FMP-DET-21,g,

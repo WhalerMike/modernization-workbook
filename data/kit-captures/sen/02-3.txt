@@ -8,7 +8,7 @@ RG-06        Pass  Firewalls: CommonSecurityLog, 183 and 1095 days, owner Networ
 RG-07        Pass  Azure activity: AzureActivity, 183 and 1095 days, owner Cloud
 RG-08        Fail  Windows events: no owner
 RG-09        Fail  Microsoft 365 audit: no rule reads it, and no reason is written
-RG-10        Pass  Threat intelligence: ThreatIntelIndicators, 183 and 365 days, owner SOC
+RG-10        Pass  Threat intelligence: ThreatIntelIndicators, 183 and 366 days, owner SOC
 TD-01        Fail  DNS appliances and Linux servers: share Syslog and ask for different days; a table has one setting, so give both rows the longer values
 RX-01        Fail  FMP-DET-32: on the register, and no such rule in the library
 RX-02        Pass  FMP-DET-01: reads SigninLogs

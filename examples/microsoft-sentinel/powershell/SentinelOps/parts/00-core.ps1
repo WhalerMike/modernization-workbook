@@ -216,8 +216,8 @@ function Read-SnSettings {
         $v = "$(Get-SnV $s $k)"
         if (-not (Test-SnPlaceholder $v) -and -not [IO.Path]::IsPathRooted($v)) { $s[$k] = [IO.Path]::GetFullPath((Join-Path $dir $v)) }
     }
-    # M-26-14's floors are six months searchable and one year retrievable; 183 and 365 days are the kit's count.
-    foreach ($d in @(@('minAnalyticsDays', 183), @('minTotalDays', 365), @('volumeDropPercent', 50), @('silenceTestMaxAgeDays', 365), @('ruleTestMaxAgeDays', 365), @('budgetGB', 0))) { if (-not $s.Contains($d[0])) { $s[$d[0]] = $d[1] } }
+    # M-26-14's floors are six months searchable and one year retrievable; 183 and 366 days count them as Book 12, Chapter 12 does.
+    foreach ($d in @(@('minAnalyticsDays', 183), @('minTotalDays', 366), @('volumeDropPercent', 50), @('silenceTestMaxAgeDays', 365), @('ruleTestMaxAgeDays', 365), @('budgetGB', 0))) { if (-not $s.Contains($d[0])) { $s[$d[0]] = $d[1] } }
     $s._path = (Resolve-Path -LiteralPath $Path).Path
     $s
 }
