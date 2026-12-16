@@ -1,0 +1,19 @@
+{
+  "available": true,
+  "items": [
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "jordan.lee@contoso.example",
+      "Changes": 1,
+      "Last": "2026-12-08T22:41:00Z",
+      "RuleName": "FMP-DET-11 Privileged role activation outside hours"
+    },
+    {
+      "Activity": "Create or update analytics rule.",
+      "Caller": "sentinel-deploy",
+      "Changes": 1,
+      "Last": "2026-12-02T15:05:00Z",
+      "RuleName": "FMP-DET-15 DNS beaconing"
+    }
+  ]
+}

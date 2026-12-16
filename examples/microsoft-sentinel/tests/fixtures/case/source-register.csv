@@ -1,0 +1,10 @@
+Source,Table,AnalyticsDays,TotalDays,MaxSilence,Owner,Rules,Activities,Evidence
+Entra sign-ins,SigninLogs,183,1095,1h,Identity,FMP-DET-01; FMP-DET-21,a; h,yes
+Entra audit,AuditLogs,183,1095,4h,Identity,FMP-DET-11,d,yes
+Entra risky users,AADRiskyUsers,183,1095,3d,Identity,FMP-DET-38,f,
+DNS appliances,Syslog,183,1095,30m,Network,FMP-DET-15,b,
+Firewalls,CommonSecurityLog,183,1095,1h,Network,,,
+Azure activity,AzureActivity,183,1095,4h,Cloud,FMP-DET-23,e,yes
+Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
+Microsoft 365 audit,OfficeActivity,183,1095,4h,Messaging,FMP-DET-22,c; i,yes
+Threat intelligence,ThreatIntelIndicators,183,365,1d,SOC,FMP-DET-21,g,

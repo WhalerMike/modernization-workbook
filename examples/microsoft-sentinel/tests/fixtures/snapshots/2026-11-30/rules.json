@@ -1,0 +1,408 @@
+{
+  "available": true,
+  "items": [
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/alertRules/de700000-0000-4000-8000-000000000001",
+      "kind": "Scheduled",
+      "name": "de700000-0000-4000-8000-000000000001",
+      "properties": {
+        "alertRuleTemplateName": null,
+        "description": "Impossible travel. Owner: detection engineer.",
+        "displayName": "FMP-DET-01 Impossible travel",
+        "enabled": true,
+        "entityMappings": [
+          {
+            "entityType": "Account",
+            "fieldMappings": [
+              {
+                "columnName": "UserPrincipalName",
+                "identifier": "FullName"
+              }
+            ]
+          },
+          {
+            "entityType": "IP",
+            "fieldMappings": [
+              {
+                "columnName": "IPAddress",
+                "identifier": "Address"
+              }
+            ]
+          }
+        ],
+        "eventGroupingSettings": {
+          "aggregationKind": "SingleAlert"
+        },
+        "incidentConfiguration": {
+          "createIncident": true,
+          "groupingConfiguration": {
+            "enabled": false,
+            "lookbackDuration": "PT5H",
+            "matchingMethod": "AllEntities",
+            "reopenClosedIncident": false
+          }
+        },
+        "lastModifiedUtc": "2026-09-01T14:00:00Z",
+        "query": "// FMP-DET-01 Impossible travel. Schedule: every 1h, lookback 1d.\r\nlet MaxKmPerHour = 900;   // TUNE: faster than a commercial flight\r\nlet MinKm        = 500;   // TUNE: ignore short hops and geolocation noise\r\nlet Egress = _GetWatchlist('FMP-ApprovedEgress') | project SearchKey;  // VPN and proxy exits\r\nSigninLogs\r\n| where TimeGenerated > ago(1d)\r\n| where ResultType == \"0\"\r\n| where IPAddress !in (Egress)\r\n| extend Lat = todouble(LocationDetails.geoCoordinates.latitude),\r\n         Lon = todouble(LocationDetails.geoCoordinates.longitude),\r\n         Country = tostring(LocationDetails.countryOrRegion)\r\n| where isnotnull(Lat) and isnotnull(Lon)\r\n| project TimeGenerated, UserPrincipalName, IPAddress, Lat, Lon, Country, AppDisplayName\r\n| sort by UserPrincipalName asc, TimeGenerated asc\r\n| extend PrevUser = prev(UserPrincipalName), PrevTime = prev(TimeGenerated),\r\n         PrevLat = prev(Lat), PrevLon = prev(Lon),\r\n         PrevIP = prev(IPAddress), PrevCountry = prev(Country)\r\n| where UserPrincipalName == PrevUser\r\n| extend Km    = geo_distance_2points(PrevLon, PrevLat, Lon, Lat) / 1000.0,\r\n         Hours = datetime_diff('second', TimeGenerated, PrevTime) / 3600.0\r\n| where Km >= MinKm and Hours > 0 and Km / Hours > MaxKmPerHour\r\n| project TimeGenerated, UserPrincipalName, PrevIP, PrevCountry, IPAddress, Country,\r\n          Km = round(Km), Hours = round(Hours, 2), AppDisplayName",
+        "queryFrequency": "PT1H",
+        "queryPeriod": "PT24H",
+        "severity": "Medium",
+        "suppressionDuration": "PT5H",
+        "suppressionEnabled": false,
+        "tactics": [
+          "InitialAccess"
+        ],
+        "triggerOperator": "GreaterThan",
+        "triggerThreshold": 0
+      },
+      "type": "Microsoft.SecurityInsights/alertRules"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/alertRules/de700000-0000-4000-8000-000000000011",
+      "kind": "Scheduled",
+      "name": "de700000-0000-4000-8000-000000000011",
+      "properties": {
+        "alertRuleTemplateName": null,
+        "description": "Privileged role activation outside hours. Owner: detection engineer.",
+        "displayName": "FMP-DET-11 Privileged role activation outside hours",
+        "enabled": true,
+        "entityMappings": [
+          {
+            "entityType": "Account",
+            "fieldMappings": [
+              {
+                "columnName": "Initiator",
+                "identifier": "FullName"
+              }
+            ]
+          }
+        ],
+        "eventGroupingSettings": {
+          "aggregationKind": "SingleAlert"
+        },
+        "incidentConfiguration": {
+          "createIncident": true,
+          "groupingConfiguration": {
+            "enabled": false,
+            "lookbackDuration": "PT5H",
+            "matchingMethod": "AllEntities",
+            "reopenClosedIncident": false
+          }
+        },
+        "lastModifiedUtc": "2026-09-01T14:00:00Z",
+        "query": "// FMP-DET-11 PIM activation outside business hours. NRT, or every 5m.\r\nlet Tz = \"US/Eastern\";              // the agency's primary time zone\r\nlet StartHour = 7; let EndHour = 19;  // TUNE: the agency's business day\r\nAuditLogs\r\n| where OperationName == \"Add member to role completed (PIM activation)\"\r\n| extend Local = datetime_utc_to_local(TimeGenerated, Tz)\r\n| extend LocalHour = hourofday(Local), LocalDay = dayofweek(Local)\r\n| where LocalHour < StartHour or LocalHour >= EndHour or LocalDay in (0d, 6d)\r\n| extend Initiator = tostring(InitiatedBy.user.userPrincipalName)\r\n| mv-apply R = TargetResources on (\r\n    where R.type =~ \"Role\"\r\n    | extend RoleName = tostring(R.displayName))\r\n| project TimeGenerated, Local, Initiator, RoleName, Result, CorrelationId",
+        "queryFrequency": "PT5M",
+        "queryPeriod": "PT5M",
+        "severity": "Medium",
+        "suppressionDuration": "PT5H",
+        "suppressionEnabled": false,
+        "tactics": [
+          "PrivilegeEscalation"
+        ],
+        "triggerOperator": "GreaterThan",
+        "triggerThreshold": 0
+      },
+      "type": "Microsoft.SecurityInsights/alertRules"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/alertRules/de700000-0000-4000-8000-000000000015",
+      "kind": "Scheduled",
+      "name": "de700000-0000-4000-8000-000000000015",
+      "properties": {
+        "alertRuleTemplateName": null,
+        "description": "DNS beaconing. Owner: detection engineer.",
+        "displayName": "FMP-DET-15 DNS beaconing",
+        "enabled": true,
+        "entityMappings": [
+          {
+            "entityType": "IP",
+            "fieldMappings": [
+              {
+                "columnName": "SrcIpAddr",
+                "identifier": "Address"
+              }
+            ]
+          }
+        ],
+        "eventGroupingSettings": {
+          "aggregationKind": "SingleAlert"
+        },
+        "incidentConfiguration": {
+          "createIncident": true,
+          "groupingConfiguration": {
+            "enabled": false,
+            "lookbackDuration": "PT5H",
+            "matchingMethod": "AllEntities",
+            "reopenClosedIncident": false
+          }
+        },
+        "lastModifiedUtc": "2026-09-01T14:00:00Z",
+        "query": "// FMP-DET-15 DNS beaconing. Schedule: every 1h, lookback 1h.\r\nlet MinQueries   = 20;    // TUNE\r\nlet MaxJitterSec = 5.0;   // TUNE: standard deviation of the gap, in seconds\r\nlet Allow = _GetWatchlist('FMP-DnsBeaconAllow') | project SearchKey;  // monitoring and health-check hosts\r\n_Im_Dns(starttime = ago(1h), endtime = now())\r\n| where isnotempty(SrcIpAddr) and isnotempty(DnsQuery)\r\n| where SrcIpAddr !in (Allow)\r\n| summarize Times = make_list(TimeGenerated, 1000), Queries = count() by SrcIpAddr, DnsQuery\r\n| where Queries >= MinQueries\r\n| mv-apply T = Times to typeof(datetime) on (\r\n    order by T asc\r\n    | extend GapSec = datetime_diff('second', T, prev(T))\r\n    | where isnotnull(GapSec)\r\n    | summarize MeanGapSec = avg(GapSec), StdGapSec = stdev(GapSec))\r\n| where StdGapSec <= MaxJitterSec\r\n| project SrcIpAddr, DnsQuery, Queries, MeanGapSec = round(MeanGapSec, 1), StdGapSec = round(StdGapSec, 2)",
+        "queryFrequency": "PT1H",
+        "queryPeriod": "PT1H",
+        "severity": "Medium",
+        "suppressionDuration": "PT5H",
+        "suppressionEnabled": false,
+        "tactics": [
+          "CommandAndControl"
+        ],
+        "triggerOperator": "GreaterThan",
+        "triggerThreshold": 0
+      },
+      "type": "Microsoft.SecurityInsights/alertRules"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/alertRules/de700000-0000-4000-8000-000000000019",
+      "kind": "Scheduled",
+      "name": "de700000-0000-4000-8000-000000000019",
+      "properties": {
+        "alertRuleTemplateName": null,
+        "description": "NTLM after the block date. Owner: detection engineer.",
+        "displayName": "FMP-DET-19 NTLM after the block date",
+        "enabled": true,
+        "entityMappings": [
+          {
+            "entityType": "Host",
+            "fieldMappings": [
+              {
+                "columnName": "Computer",
+                "identifier": "FullName"
+              }
+            ]
+          },
+          {
+            "entityType": "IP",
+            "fieldMappings": [
+              {
+                "columnName": "IpAddress",
+                "identifier": "Address"
+              }
+            ]
+          }
+        ],
+        "eventGroupingSettings": {
+          "aggregationKind": "SingleAlert"
+        },
+        "incidentConfiguration": {
+          "createIncident": true,
+          "groupingConfiguration": {
+            "enabled": false,
+            "lookbackDuration": "PT5H",
+            "matchingMethod": "AllEntities",
+            "reopenClosedIncident": false
+          }
+        },
+        "lastModifiedUtc": "2026-09-01T14:00:00Z",
+        "query": "// FMP-DET-19 NTLM after the block date (after Book 06, Runbook R09). Schedule: every 1h, lookback 1h.\r\nSecurityEvent\r\n| where EventID == 4624 and LogonType == 3\r\n| where AuthenticationPackageName == \"NTLM\"\r\n| summarize Logons = count(), LastSeen = max(TimeGenerated) by Computer, Account, IpAddress, WorkstationName",
+        "queryFrequency": "PT1H",
+        "queryPeriod": "PT1H",
+        "severity": "Medium",
+        "suppressionDuration": "PT5H",
+        "suppressionEnabled": false,
+        "tactics": [
+          "LateralMovement"
+        ],
+        "triggerOperator": "GreaterThan",
+        "triggerThreshold": 0
+      },
+      "type": "Microsoft.SecurityInsights/alertRules"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/alertRules/de700000-0000-4000-8000-000000000021",
+      "kind": "Scheduled",
+      "name": "de700000-0000-4000-8000-000000000021",
+      "properties": {
+        "alertRuleTemplateName": null,
+        "description": "Sign-in from a known bad address. Owner: detection engineer.",
+        "displayName": "FMP-DET-21 Sign-in from a known bad address",
+        "enabled": true,
+        "entityMappings": [
+          {
+            "entityType": "Account",
+            "fieldMappings": [
+              {
+                "columnName": "UserPrincipalName",
+                "identifier": "FullName"
+              }
+            ]
+          },
+          {
+            "entityType": "IP",
+            "fieldMappings": [
+              {
+                "columnName": "IPAddress",
+                "identifier": "Address"
+              }
+            ]
+          }
+        ],
+        "eventGroupingSettings": {
+          "aggregationKind": "SingleAlert"
+        },
+        "incidentConfiguration": {
+          "createIncident": true,
+          "groupingConfiguration": {
+            "enabled": false,
+            "lookbackDuration": "PT5H",
+            "matchingMethod": "AllEntities",
+            "reopenClosedIncident": false
+          }
+        },
+        "lastModifiedUtc": "2026-09-01T14:00:00Z",
+        "query": "// FMP-DET-21 Sign-in from an address on an active indicator. Schedule: every 1h, lookback 14d for indicators.\r\nlet Addresses = ThreatIntelIndicators\r\n    | summarize arg_max(TimeGenerated, *) by Id\r\n    | where IsActive and not(IsDeleted) and ObservableKey == \"ipv4-addr:value\"\r\n    | project Id, Confidence, ObservableValue;\r\nSigninLogs\r\n| where TimeGenerated > ago(1h)\r\n| join kind = inner Addresses on $left.IPAddress == $right.ObservableValue\r\n| project TimeGenerated, UserPrincipalName, IPAddress, ResultType, Indicator = Id, Confidence",
+        "queryFrequency": "PT1H",
+        "queryPeriod": "P14D",
+        "severity": "High",
+        "suppressionDuration": "PT5H",
+        "suppressionEnabled": false,
+        "tactics": [
+          "InitialAccess"
+        ],
+        "triggerOperator": "GreaterThan",
+        "triggerThreshold": 0
+      },
+      "type": "Microsoft.SecurityInsights/alertRules"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/alertRules/de700000-0000-4000-8000-000000000022",
+      "kind": "Scheduled",
+      "name": "de700000-0000-4000-8000-000000000022",
+      "properties": {
+        "alertRuleTemplateName": null,
+        "description": "Tenant auditing turned off. Owner: detection engineer.",
+        "displayName": "FMP-DET-22 Tenant auditing turned off",
+        "enabled": true,
+        "entityMappings": [
+          {
+            "entityType": "Account",
+            "fieldMappings": [
+              {
+                "columnName": "UserId",
+                "identifier": "FullName"
+              }
+            ]
+          }
+        ],
+        "eventGroupingSettings": {
+          "aggregationKind": "SingleAlert"
+        },
+        "incidentConfiguration": {
+          "createIncident": true,
+          "groupingConfiguration": {
+            "enabled": false,
+            "lookbackDuration": "PT5H",
+            "matchingMethod": "AllEntities",
+            "reopenClosedIncident": false
+          }
+        },
+        "lastModifiedUtc": "2026-09-01T14:00:00Z",
+        "query": "// FMP-DET-22 Tenant auditing turned off. Schedule: every 1h, lookback 1h.\r\nOfficeActivity\r\n| where Operation == \"Set-AdminAuditLogConfig\"\r\n| where Parameters has \"UnifiedAuditLogIngestionEnabled\" and Parameters has \"False\"\r\n| project TimeGenerated, UserId, Operation, Parameters",
+        "queryFrequency": "PT1H",
+        "queryPeriod": "PT1H",
+        "severity": "High",
+        "suppressionDuration": "PT5H",
+        "suppressionEnabled": false,
+        "tactics": [
+          "DefenseEvasion"
+        ],
+        "triggerOperator": "GreaterThan",
+        "triggerThreshold": 0
+      },
+      "type": "Microsoft.SecurityInsights/alertRules"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/alertRules/de700000-0000-4000-8000-000000000023",
+      "kind": "Scheduled",
+      "name": "de700000-0000-4000-8000-000000000023",
+      "properties": {
+        "alertRuleTemplateName": null,
+        "description": "Diagnostic setting deleted. Owner: detection engineer.",
+        "displayName": "FMP-DET-23 Diagnostic setting deleted",
+        "enabled": true,
+        "entityMappings": [
+          {
+            "entityType": "IP",
+            "fieldMappings": [
+              {
+                "columnName": "CallerIpAddress",
+                "identifier": "Address"
+              }
+            ]
+          }
+        ],
+        "eventGroupingSettings": {
+          "aggregationKind": "SingleAlert"
+        },
+        "incidentConfiguration": {
+          "createIncident": true,
+          "groupingConfiguration": {
+            "enabled": false,
+            "lookbackDuration": "PT5H",
+            "matchingMethod": "AllEntities",
+            "reopenClosedIncident": false
+          }
+        },
+        "lastModifiedUtc": "2026-09-01T14:00:00Z",
+        "query": "// FMP-DET-23 Diagnostic setting deleted. Schedule: every 1h, lookback 1h.\r\nAzureActivity\r\n| where OperationNameValue =~ \"Microsoft.Insights/diagnosticSettings/delete\"\r\n| summarize arg_max(TimeGenerated, *) by CorrelationId\r\n| project TimeGenerated, Caller, CallerIpAddress, ActivityStatusValue, _ResourceId",
+        "queryFrequency": "PT1H",
+        "queryPeriod": "PT1H",
+        "severity": "High",
+        "suppressionDuration": "PT5H",
+        "suppressionEnabled": false,
+        "tactics": [
+          "DefenseEvasion"
+        ],
+        "triggerOperator": "GreaterThan",
+        "triggerThreshold": 0
+      },
+      "type": "Microsoft.SecurityInsights/alertRules"
+    },
+    {
+      "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/alertRules/de700000-0000-4000-8000-000000000038",
+      "kind": "Scheduled",
+      "name": "de700000-0000-4000-8000-000000000038",
+      "properties": {
+        "alertRuleTemplateName": null,
+        "description": "User at high risk or confirmed compromised. Owner: detection engineer.",
+        "displayName": "FMP-DET-38 User at high risk or confirmed compromised",
+        "enabled": true,
+        "entityMappings": [
+          {
+            "entityType": "Account",
+            "fieldMappings": [
+              {
+                "columnName": "UserPrincipalName",
+                "identifier": "FullName"
+              }
+            ]
+          }
+        ],
+        "eventGroupingSettings": {
+          "aggregationKind": "SingleAlert"
+        },
+        "incidentConfiguration": {
+          "createIncident": true,
+          "groupingConfiguration": {
+            "enabled": false,
+            "lookbackDuration": "PT5H",
+            "matchingMethod": "AllEntities",
+            "reopenClosedIncident": false
+          }
+        },
+        "lastModifiedUtc": "2026-09-01T14:00:00Z",
+        "query": "// FMP-DET-38 User at high risk or confirmed compromised. Every 15m, lookback 1h.\r\nAADRiskyUsers\r\n| where TimeGenerated > ago(1h)\r\n| summarize arg_max(RiskLastUpdatedDateTime, *) by Id\r\n| where RiskState == \"confirmedCompromised\" or (RiskState == \"atRisk\" and RiskLevel == \"high\")\r\n| project RiskLastUpdatedDateTime, UserPrincipalName, RiskLevel, RiskState, RiskDetail",
+        "queryFrequency": "PT15M",
+        "queryPeriod": "PT1H",
+        "severity": "High",
+        "suppressionDuration": "PT5H",
+        "suppressionEnabled": false,
+        "tactics": [
+          "CredentialAccess"
+        ],
+        "triggerOperator": "GreaterThan",
+        "triggerThreshold": 0
+      },
+      "type": "Microsoft.SecurityInsights/alertRules"
+    }
+  ]
+}

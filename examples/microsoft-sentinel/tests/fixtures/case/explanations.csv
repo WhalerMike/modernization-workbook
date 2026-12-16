@@ -1,0 +1,6 @@
+item,reason,record,reviewBy
+Firewalls,kept for investigations; no rule reads it yet,ADR-0041,2027-06-30
+SecurityAlert,"alerts, written by Sentinel and Defender",,
+SecurityIncident,"incidents, written by Sentinel and Defender",,
+SentinelHealth,Sentinel's own health records,,
+SentinelAudit,Sentinel's own audit records,,

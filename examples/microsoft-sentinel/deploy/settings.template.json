@@ -1,0 +1,31 @@
+{
+  "_comment": "One per environment (test, production). No secrets: a person's sign-in, or an app with a certificate in the Windows certificate store, named by thumbprint. Paths resolve against this file's folder. deploymentIdentity is the name Sentinel's audit table shows for the pipeline that deploys the rules. Leave an input as a placeholder until you have it. Keep the filled copy inside the agency's boundary.",
+  "environment": "<test | production>",
+  "cloud": "gcc",
+  "tenantId": "<tenant-id>",
+  "subscriptionId": "<subscription-id>",
+  "resourceGroup": "<resource-group>",
+  "workspaceName": "<workspace-name>",
+  "deploymentIdentity": "<name of the deployment identity>",
+  "app": { "appId": "<app-id, or leave as a placeholder for a person's sign-in>", "certificateThumbprint": "<thumbprint>" },
+  "minAnalyticsDays": 183,
+  "minTotalDays": 365,
+  "volumeDropPercent": 50,
+  "silenceTestMaxAgeDays": 365,
+  "ruleTestMaxAgeDays": 365,
+  "budgetGB": 0,
+  "outputRoot": "<folder inside the agency's boundary>",
+  "baselinePath": "<the last approved snapshot's folder>",
+  "inputs": {
+    "register": "<source-register.csv>",
+    "library": "<folder with one JSON file per rule>",
+    "explanations": "<explanations.csv>",
+    "access": "<access.csv>",
+    "silenceTests": "<silence-tests.csv>",
+    "ruleTests": "<rule-tests.csv>",
+    "cuts": "<cuts.csv>",
+    "move": "<move.json>",
+    "runbooks": "<folder with the SOC's runbooks>",
+    "changes": "<changes.csv>"
+  }
+}

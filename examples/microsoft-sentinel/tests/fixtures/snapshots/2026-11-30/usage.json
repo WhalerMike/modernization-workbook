@@ -1,0 +1,70 @@
+{
+  "available": true,
+  "items": [
+    {
+      "BillableGB": 604.9,
+      "DataType": "CommonSecurityLog",
+      "TotalGB": 604.9
+    },
+    {
+      "BillableGB": 171.3,
+      "DataType": "SecurityEvent",
+      "TotalGB": 171.3
+    },
+    {
+      "BillableGB": 99.0,
+      "DataType": "Syslog",
+      "TotalGB": 99.0
+    },
+    {
+      "BillableGB": 62.4,
+      "DataType": "SigninLogs",
+      "TotalGB": 62.4
+    },
+    {
+      "BillableGB": 18.8,
+      "DataType": "AuditLogs",
+      "TotalGB": 18.8
+    },
+    {
+      "BillableGB": 1.2,
+      "DataType": "ThreatIntelIndicators",
+      "TotalGB": 1.2
+    },
+    {
+      "BillableGB": 0.1,
+      "DataType": "AADRiskyUsers",
+      "TotalGB": 0.1
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "OfficeActivity",
+      "TotalGB": 22.0
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "AzureActivity",
+      "TotalGB": 6.2
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "SecurityAlert",
+      "TotalGB": 0.4
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "SecurityIncident",
+      "TotalGB": 0.3
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "SentinelHealth",
+      "TotalGB": 0.1
+    },
+    {
+      "BillableGB": 0,
+      "DataType": "SentinelAudit",
+      "TotalGB": 0.1
+    }
+  ]
+}

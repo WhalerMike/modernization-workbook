@@ -1,0 +1,45 @@
+{
+  "_comment": "The baseline logging activities of OMB M-26-14, (a) to (j), paraphrased as in Book 12, Chapter 01 ('The six planes that must emit'). The memo's eleventh item is automated alerts for all of them, which the register check tests by asking for a rule as well as a source.",
+  "activities": [
+    {
+      "id": "a",
+      "text": "the identity used for operations"
+    },
+    {
+      "id": "b",
+      "text": "source and destination addresses, protocols, ports and session attributes"
+    },
+    {
+      "id": "c",
+      "text": "object and resource events, including accessed, modified or destroyed items"
+    },
+    {
+      "id": "d",
+      "text": "changes to privilege levels"
+    },
+    {
+      "id": "e",
+      "text": "infrastructure changes"
+    },
+    {
+      "id": "f",
+      "text": "suspicious activity identified by security tooling"
+    },
+    {
+      "id": "g",
+      "text": "known indicators of compromise"
+    },
+    {
+      "id": "h",
+      "text": "anomalous activity"
+    },
+    {
+      "id": "i",
+      "text": "the quantity and types of data affected"
+    },
+    {
+      "id": "j",
+      "text": "attack vectors and lateral movement"
+    }
+  ]
+}

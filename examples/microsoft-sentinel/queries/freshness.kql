@@ -1,0 +1,5 @@
+// The newest record in each table on the register. The kit replaces {tables} with the register's table names.
+union withsource = TableName isfuzzy = true {tables}
+| where TimeGenerated > ago(7d)
+| summarize LastEvent = max(TimeGenerated) by TableName
+| sort by TableName asc

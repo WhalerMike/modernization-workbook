@@ -1,0 +1,27 @@
+{
+  "_comment": "The same workspace after the gates, November 30, 2026. Inputs resolve against this file's folder.",
+  "environment": "lab",
+  "cloud": "gcc",
+  "tenantId": "00000000-0000-4000-8000-0000000000c0",
+  "subscriptionId": "00000000-0000-4000-8000-00000000005b",
+  "resourceGroup": "rg-security",
+  "workspaceName": "contoso-sentinel",
+  "deploymentIdentity": "sentinel-deploy",
+  "minAnalyticsDays": 183,
+  "minTotalDays": 365,
+  "volumeDropPercent": 50,
+  "silenceTestMaxAgeDays": 365,
+  "ruleTestMaxAgeDays": 365,
+  "budgetGB": 1200,
+  "inputs": {
+    "register": "case/source-register.csv",
+    "library": "../../rules",
+    "explanations": "case/explanations.csv",
+    "access": "case/access.csv",
+    "silenceTests": "case/silence-tests.csv",
+    "ruleTests": "case/rule-tests.csv",
+    "cuts": "case/cuts.csv",
+    "move": "case/move.json",
+    "runbooks": "case/runbooks"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "FMP-DET-19",
+  "name": "de700000-0000-4000-8000-000000000019",
+  "kind": "Scheduled",
+  "tables": [
+    "SecurityEvent"
+  ],
+  "properties": {
+    "displayName": "FMP-DET-19 NTLM after the block date",
+    "description": "NTLM after the block date. Owner: detection engineer.",
+    "severity": "Medium",
+    "enabled": true,
+    "query": "// FMP-DET-19 NTLM after the block date (after Book 06, Runbook R09). Schedule: every 1h, lookback 1h.\nSecurityEvent\n| where EventID == 4624 and LogonType == 3\n| where AuthenticationPackageName == \"NTLM\"\n| summarize Logons = count(), LastSeen = max(TimeGenerated) by Computer, Account, IpAddress, WorkstationName",
+    "queryFrequency": "PT1H",
+    "queryPeriod": "PT1H",
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0,
+    "suppressionEnabled": false,
+    "suppressionDuration": "PT5H",
+    "tactics": [
+      "LateralMovement"
+    ],
+    "entityMappings": [
+      {
+        "entityType": "Host",
+        "fieldMappings": [
+          {
+            "identifier": "FullName",
+            "columnName": "Computer"
+          }
+        ]
+      },
+      {
+        "entityType": "IP",
+        "fieldMappings": [
+          {
+            "identifier": "Address",
+            "columnName": "IpAddress"
+          }
+        ]
+      }
+    ],
+    "incidentConfiguration": {
+      "createIncident": true
+    }
+  }
+}

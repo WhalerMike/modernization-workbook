@@ -1,0 +1,23 @@
+[
+  {
+    "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/dataConnectors/c1",
+    "name": "c1",
+    "type": "Microsoft.SecurityInsights/dataConnectors",
+    "kind": "AzureActiveDirectory",
+    "properties": {}
+  },
+  {
+    "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/dataConnectors/c2",
+    "name": "c2",
+    "type": "Microsoft.SecurityInsights/dataConnectors",
+    "kind": "Office365",
+    "properties": {}
+  },
+  {
+    "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel/providers/Microsoft.SecurityInsights/dataConnectors/c3",
+    "name": "c3",
+    "type": "Microsoft.SecurityInsights/dataConnectors",
+    "kind": "ThreatIntelligence",
+    "properties": {}
+  }
+]

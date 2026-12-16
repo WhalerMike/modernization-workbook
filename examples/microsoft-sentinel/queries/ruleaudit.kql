@@ -1,0 +1,7 @@
+// Who changed analytics rules. Learn spells the resource type "Analytic Rule" in this table.
+_SentinelAudit()
+| where TimeGenerated > ago(31d)
+| where SentinelResourceType == "Analytic Rule"
+| extend Caller = tostring(ExtendedProperties.CallerName)
+| summarize Changes = count(), Last = max(TimeGenerated) by Caller, RuleName = SentinelResourceName, Activity = Description
+| sort by Last desc

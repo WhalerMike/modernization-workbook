@@ -1,0 +1,23 @@
+{
+  "productionConnectedOn": "2026-11-20T21:00:00Z",
+  "reviewed": {
+    "customerManagedKey": "<not in use>",
+    "identityInfoPermissions": "none set; Security engineering, 2026-10-14",
+    "primaryWorkspace": "one workspace; Security engineering, 2026-10-01",
+    "dataHandling": "read by the ISSO and the privacy officer, 2026-10-29"
+  },
+  "automationTested": [
+    {
+      "rule": "Route Defender incidents",
+      "record": "CHG-3090"
+    }
+  ],
+  "endToEndTest": {
+    "event": "2026-11-21T14:00:00Z",
+    "alert": "2026-11-21T14:58:00Z",
+    "incident": "2026-11-21T15:01:00Z",
+    "automation": "2026-11-21T15:07:00Z",
+    "ticket": "2026-11-21T15:08:00Z",
+    "closed": "2026-11-21T16:30:00Z"
+  }
+}

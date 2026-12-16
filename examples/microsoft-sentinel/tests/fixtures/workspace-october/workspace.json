@@ -1,0 +1,16 @@
+{
+  "id": "/subscriptions/00000000-0000-4000-8000-00000000005b/resourceGroups/rg-security/providers/Microsoft.OperationalInsights/workspaces/contoso-sentinel",
+  "name": "contoso-sentinel",
+  "type": "Microsoft.OperationalInsights/workspaces",
+  "location": "eastus",
+  "properties": {
+    "customerId": "00000000-0000-4000-8000-00000000c1d0",
+    "provisioningState": "Succeeded",
+    "retentionInDays": 183,
+    "workspaceCapping": {
+      "dailyQuotaGb": 60
+    },
+    "publicNetworkAccessForIngestion": "Enabled",
+    "publicNetworkAccessForQuery": "Enabled"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "FMP-DET-21",
+  "name": "de700000-0000-4000-8000-000000000021",
+  "kind": "Scheduled",
+  "tables": [
+    "SigninLogs",
+    "ThreatIntelIndicators"
+  ],
+  "properties": {
+    "displayName": "FMP-DET-21 Sign-in from a known bad address",
+    "description": "Sign-in from a known bad address. Owner: detection engineer.",
+    "severity": "High",
+    "enabled": true,
+    "query": "// FMP-DET-21 Sign-in from an address on an active indicator. Schedule: every 1h, lookback 14d for indicators.\nlet Addresses = ThreatIntelIndicators\n    | summarize arg_max(TimeGenerated, *) by Id\n    | where IsActive and not(IsDeleted) and ObservableKey == \"ipv4-addr:value\"\n    | project Id, Confidence, ObservableValue;\nSigninLogs\n| where TimeGenerated > ago(1h)\n| join kind = inner Addresses on $left.IPAddress == $right.ObservableValue\n| project TimeGenerated, UserPrincipalName, IPAddress, ResultType, Indicator = Id, Confidence",
+    "queryFrequency": "PT1H",
+    "queryPeriod": "P14D",
+    "triggerOperator": "GreaterThan",
+    "triggerThreshold": 0,
+    "suppressionEnabled": false,
+    "suppressionDuration": "PT5H",
+    "tactics": [
+      "InitialAccess"
+    ],
+    "entityMappings": [
+      {
+        "entityType": "Account",
+        "fieldMappings": [
+          {
+            "identifier": "FullName",
+            "columnName": "UserPrincipalName"
+          }
+        ]
+      },
+      {
+        "entityType": "IP",
+        "fieldMappings": [
+          {
+            "identifier": "Address",
+            "columnName": "IPAddress"
+          }
+        ]
+      }
+    ],
+    "incidentConfiguration": {
+      "createIncident": true
+    }
+  }
+}

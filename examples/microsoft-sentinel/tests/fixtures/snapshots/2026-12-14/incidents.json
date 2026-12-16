@@ -1,0 +1,10 @@
+{
+  "available": true,
+  "items": [
+    {
+      "Incidents": 44,
+      "Last": "2026-12-14T11:02:00Z",
+      "ProviderName": "Microsoft XDR"
+    }
+  ]
+}
