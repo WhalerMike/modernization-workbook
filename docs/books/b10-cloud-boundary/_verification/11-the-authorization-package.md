@@ -70,3 +70,15 @@ Re-checked after the weekly source watch (issue #499) reported a change in a cit
 |---|---|---|---|
 | Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |
 | The chain of inheritance for a Microsoft 365 GCC system runs through three provider packages (Microsoft 365 GCC, Azure Government, Azure Commercial), and the external-services entry names all three | Know whose package you are reading | corrected (was two packages, from the October 21, 2026 record, which named Azure Government only) | FedRAMP Marketplace `products.json`, MSO365MTA service description, read December 10, 2026 |
+
+## Secure Configuration Guide rules, added December 16, 2026
+
+Search first: Chapters 08 and 11 already stated the agency's duty (AGU-USE-RSG) and the Marketplace field. No page said what the provider's guide must contain. The new section extends Chapter 11.
+
+| # | Claim (short) | Verdict | Source |
+|---|---|---|---|
+| 1 | Two MUST rules (RSC, AUP); PUB, SDF and the five enhanced capabilities are SHOULD | verified | FedRAMP, Secure Configuration Guide |
+| 2 | Rev5 and 20x, Classes B to D; effective March 1, 2026; grace period ended July 1, 2026 | verified | Same page |
+| 3 | AGU-USE-RSG relates to CM-5, CM-6, CM-10, IA-11 | verified | FedRAMP, Agency Use |
+| 4 | The rules name no hardening standard | verified (full read) | Secure Configuration Guide page |
+| 5 | Four steps for the system owner | restated-as-design | Program design from AGU-USE-RSG and CM-6 |

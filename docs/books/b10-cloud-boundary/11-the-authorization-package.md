@@ -36,7 +36,7 @@ The 2026 rules then say what the agency's half contains, and, as important, what
 
 - The agency's system security plan "should only contain information that the agency is responsible for," and covers what the agency implements, configures, operates or inherits.[^c11-fedramp-resp][^c11-fedramp-use]
 - The agency shouldn't copy the provider's package into its own. FedRAMP's guidance for Rev5 packages says: "Do not copy and paste provider controls into the agency System Security Plan," and provider vulnerabilities and corrective actions "should not be blindly copied into agency POA&Ms."[^c11-fedramp-rev5]
-- The agency reviews the provider's package for the service boundary, included services, inherited controls and customer responsibilities, and configures the agency's tenant, accounts, integrations, logging and data flows accordingly.[^c11-fedramp-rev5] It must review the provider's secure configuration guides and configure the relevant security settings.[^c11-fedramp-agu]
+- The agency reviews the provider's package for the service boundary, included services, inherited controls and customer responsibilities, and configures the agency's tenant, accounts, integrations, logging and data flows accordingly.[^c11-fedramp-rev5] It must review the provider's secure configuration guides and configure the relevant security settings ([what the guide has to contain](#secure-configuration-guide)).[^c11-fedramp-agu]
 - After authorizing, the agency notifies FedRAMP through its ATO letter form, with a copy of the authorization letter.[^c11-fedramp-agu]
 - The agency's governance, risk and compliance tools must be able to produce and ingest machine-readable artifacts in formats FedRAMP identifies, at minimum OSCAL and JSON.[^c11-fedramp-agu]
 
@@ -75,6 +75,31 @@ Two of these rows deserve emphasis. **SA-9** asks the agency to define and docum
 An agency reviewing a provider's package should confirm what the package itself inherits. The FedRAMP Marketplace record for Microsoft 365 GCC (MSO365MT, read October 21, 2026) stated that the service "leverages Azure Government as the IaaS/PaaS for the underlying infrastructure," relies on Azure Government-inherited services, and refers readers to the Azure Government package for them. The record for MSO365MTA, the Class D package that has replaced it on the Marketplace, says GCC "leverages Azure Government as the IaaS/PaaS for underlying infrastructure and hardware," that "certain management plane functions and M365-owned baremetal servers are hosted in Azure Commercial datacenters," and that GCC "therefore relies on both Azure Government and Azure Commercial inherited services" (read December 10, 2026); on October 21, 2026 the same record also stated that customers must purchase a GCC SKU to be covered by the GCC authorization, a message the listing no longer carried on November 9, 2026.[^c11-fr] The Marketplace lists Azure Government (F1603087869) and Azure Commercial Cloud (F1209051525) as separate packages, both FedRAMP Certified at Class D (High).[^c11-fr] [Chapter 04](04-gcc-and-the-feature-gap.md) explains how that statement sits beside Microsoft's description of GCC as paired with Entra ID in commercial Azure. For the package, the consequence is that the chain of inheritance for a Microsoft 365 GCC system runs through three provider packages before it reaches the agency (Microsoft 365 GCC, Azure Government and Azure Commercial), and the agency's external-services entry should name all three, together with the SKU that puts the tenant inside the certified service.
 
 The same Marketplace record carries empty fields for a trust center and for secure configuration guidance as of October 21, 2026.[^c11-fr] That isn't evidence that the guidance doesn't exist; it's evidence that the agency has to obtain it through the package rather than from the listing, and the system owner should record where it came from. By December 10, 2026 the record for MSO365MTA, the current GCC package, filled both fields: Microsoft's Service Trust Portal for the trust center and Microsoft Learn's FedRAMP page for secure configuration guidance.[^c11-fr] Microsoft's own FedRAMP page states that customers can use the certifications of Microsoft cloud services as the foundation of an agency authorization, but "need to achieve your own authorizations for components outside these services."[^c11-ms-fedramp] Those components are what the boundary record lists.
+
+### What the Secure Configuration Guide must contain {#secure-configuration-guide}
+
+FedRAMP's Secure Configuration Guide rules bind the provider; the agency-use rule AGU-USE-RSG binds the agency. Together they make the guide an input to the agency's own CM-6 settings: FedRAMP relates AGU-USE-RSG to CM-5, CM-6, CM-10 and IA-11.[^c11-scg-agu] The provider rules apply to Rev5 and 20x certifications in Classes B, C and D. They took effect March 1, 2026, and the grace period ended July 1, 2026, so an agency can ask for a guide now.[^c11-scg]
+
+| Rule | What the provider does | Strength |
+|---|---|---|
+| SCG-CSO-RSC | Makes available instructions for securely accessing, configuring, operating and decommissioning top-level administrative accounts, and explains the security settings only those accounts can change | MUST. Covering settings for other privileged accounts is recommended |
+| SCG-CSO-AUP | Says in the certification package how to get and use the guide | MUST |
+| SCG-CSO-PUB | Makes the guide public | SHOULD |
+| SCG-CSO-SDF | Sets administrative and privileged accounts to the recommended secure defaults when they're first provisioned | SHOULD |
+| SCG-ENH-CMP | Lets the customer compare current administrative and privileged account settings with the recommended defaults | SHOULD |
+| SCG-ENH-EXP, SCG-ENH-API | Exports security settings in a machine-readable format; lets the customer view and change them through an API | SHOULD |
+| SCG-ENH-MRG, SCG-ENH-VRH | Publishes the guide in a machine-readable format, and keeps versions and a release history of the recommended defaults | SHOULD |
+
+: FedRAMP's Secure Configuration Guide rules, read December 16, 2026 {.striped .hover}
+
+Two limits matter. The required content centers on top-level administrative accounts, so a guide can follow the rules and still say little about sharing, logging or data settings. And the rules don't name a hardening standard for the guide to follow, so the agency still chooses its own ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle)).
+
+In the workbook's recommended design the system owner does four things for each certified service:
+
+1. **Get the guide** from the location the certification package gives, and record its source, its version or date, and the date read. If the package doesn't say how to get it, ask the provider and cite SCG-CSO-AUP.
+2. **Decide each setting.** Adopt it, or record why the agency's setting differs and who approved that. For Microsoft 365 and Google Workspace, BOD 25-01's required policies come first ([Book 11, Chapter 04](../b11-zero-trust/04-scuba-and-bod-25-01.md)); the guide fills in what they don't address.
+3. **Apply and export.** Keep the configuration export as evidence, through the provider's export or API where it offers one.
+4. **Review again when it changes.** Where the provider keeps a release history, compare versions. Otherwise compare the guide with the copy on file at each Quarterly Review.
 
 ## Writing control narratives at the boundary
 
@@ -146,6 +171,8 @@ An agency will hold packages in more than one form for several years. Providers 
 [^c11-fedramp-resp]: FedRAMP, "Federal Agencies" shared responsibilities, *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/responsibilities/agencies/> (accessed Oct 21, 2026).
 [^c11-fedramp-rev5]: FedRAMP, "Rev5 Certification Packages," *FedRAMP Consolidated Rules for 2026*, <https://fedramp.gov/2026/agencies/use/packages/rev5/> (accessed Oct 21, 2026).
 [^c11-fedramp-agu]: FedRAMP, "Agency Use" rules, *FedRAMP Consolidated Rules for 2026*, rules AGU-USE-ABU, AGU-USE-RSG, AGU-USE-NFC, AGU-USE-DSO, AGU-AGC-NAA and AGU-AGC-GRC, <https://www.fedramp.gov/2026/agencies/rules/agency-use/> (accessed Oct 21, 2026).
+[^c11-scg]: FedRAMP, "Secure Configuration Guide," *FedRAMP Consolidated Rules for 2026*, rules SCG-CSO-RSC, SCG-CSO-AUP, SCG-CSO-PUB, SCG-CSO-SDF, SCG-ENH-CMP, SCG-ENH-EXP, SCG-ENH-API, SCG-ENH-MRG and SCG-ENH-VRH, <https://www.fedramp.gov/2026/reference/secure-configuration-guide/> (accessed Dec 16, 2026).
+[^c11-scg-agu]: FedRAMP, "Agency Use," *FedRAMP Consolidated Rules for 2026*, rule AGU-USE-RSG (related controls updated October 13, 2026), <https://www.fedramp.gov/2026/reference/agency-use/> (accessed Dec 16, 2026).
 [^c11-sp80053]: National Institute of Standards and Technology, SP 800-53 Rev. 5, *Security and Privacy Controls for Information Systems and Organizations*, controls PL-2, SA-9, CA-3, CA-5 and CA-7, <https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final>; control text checked against the release 5.2.0 OSCAL catalog, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (accessed Oct 21, 2026).
 [^c11-oscal]: National Institute of Standards and Technology, OSCAL, "Component Definition Model" (implementation layer; site navigation lists the System Security Plan model in the implementation layer and the Plan of Action and Milestones model in the assessment layer), <https://pages.nist.gov/OSCAL/learn/concepts/layer/implementation/component-definition/> (accessed Oct 21, 2026).
 [^c11-fedramp-ccm]: FedRAMP, "Collaborative Continuous Monitoring," *FedRAMP Consolidated Rules for 2026*, rules CCM-AGM-ROR and CCM-AGM-CSC, <https://www.fedramp.gov/2026/reference/collaborative-continuous-monitoring/> (accessed Oct 21, 2026).
