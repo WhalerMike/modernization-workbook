@@ -45,6 +45,7 @@ const WORKBOOKS = {
   xdr: { dir: "docs/project-plans/developer-workbooks/defender-xdr", name: "Building Defender XDR", kit: "examples/defender-xdr", approved: true },
   dc: { dir: "docs/project-plans/developer-workbooks/daily-checks", name: "Building the Daily Checks Workbook", kit: "examples/daily-checks-workbook", approved: true },
   ip: { dir: "docs/project-plans/developer-workbooks/information-protection", name: "Building Information Protection", kit: "examples/information-protection", approved: true },
+  sts: { dir: "docs/project-plans/developer-workbooks/security-tool-selection", name: "Building Security Tool Selection", kit: "examples/security-tool-selection" },
   // The platform host has no developer workbook (its topic records it as not needed): its guide's deck uses page mode.
   ph: { dir: "docs/training/platform-host", name: "The Platform Host", kit: "examples/platform-host", approved: true },
 };
