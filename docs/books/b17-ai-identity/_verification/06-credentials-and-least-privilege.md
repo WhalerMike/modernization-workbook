@@ -138,3 +138,9 @@ Follow-up: the agent-credential section's Applies line now links Book 04's gover
 | # | Change | Where | Verdict | Source |
 |---|---|---|---|---|
 | CSA-1 | The block-unapproved agent policy excludes approved agents as selected agent identities until the tenant check; the handshake adds each one | see the change | changed *(design guidance)* | WD-176; Mike, November 25, 2026 |
+
+## Required Configurations update, checked December 16, 2026
+
+CISA updated the BOD 25-01 Required Configurations page on December 11, 2026: 56 Microsoft 365 policies, the same IDs ScubaGear 2.0.0 marks as required. The full check is in the [Book 11, Chapter 04 log](../../b11-zero-trust/_verification/04-scuba-and-bod-25-01.md).
+
+Updated: MS.AAD.9.1v1 is on the mandatory list, so the chapter no longer treats it as notice of what is coming. The advice for tenants without the preview condition or the licenses (explain the deviation; risk acceptance by the authorizing official) is restated-as-design from BOD 25-01's action 6 and its risk-acceptance provision. MS.AAD.5.5v1 to 5.7v1 are still not listed.

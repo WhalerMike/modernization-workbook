@@ -77,3 +77,17 @@ Follows the source watch above (issue #160). Sources: ScubaGear tag `v2.0.0` (ba
 | 8 | Row 15 (main-branch 5.5–5.7, 9.1v1, 22 indicators) now released in 2.0.0; 5.5–5.7 are SHOULD, April 2026, no indicator | Mandatory list | verified (superseded dev-branch claim) | v2.0.0 `aad.md` |
 | 9 | Three consequences (no ID match; 2.0.0 failure not yet a deviation; `~all` passes 2.2v3 but not 2.2v2) | The tool and the list disagree | restated-as-design | Derived from rows above; directive action 4 (updates on the page's timelines) |
 | H1 | HISG compares four authentication approaches and recommends passwordless, cloud-primary authentication with cloud-only privileged accounts | What SCuBA is | verified (added Oct 31, 2026) | c04-hisg, HISG §1.4, §3.1 <https://www.cisa.gov/resources-tools/services/hybrid-identity-solutions-guidance-hisg> |
+
+## Required Configurations update, checked December 16, 2026
+
+CISA updated the Required Configurations page on December 11, 2026. IDs were extracted from the page HTML and compared with the policies carrying the "BOD 25-01 Requirement" badge in the ScubaGear `v2.0.0` baseline documents. ScubaGear 2.0.0 was still the latest release. This supersedes row 3 and row 9 of the October 26 table above.
+
+| # | Claim (short) | Where | Verdict | Source |
+|---|---|---|---|---|
+| 1 | 56 M365 IDs: Entra 22, EXO 10, Power Platform 4, Security Suite 8, SharePoint 8, Teams 4; no Defender, no Power BI | Mandatory list table | updated (was 50) | Required Configurations page |
+| 2 | The page's 56 IDs and the 56 badged in v2.0.0 are the same set | Mandatory list; What changed | verified (no ID on one side only) | Page; v2.0.0 baseline documents |
+| 3 | Every M365 policy is due "End of each fiscal quarter"; no separate date for the new ones | Mandatory list; What changed | verified | Required Configurations page |
+| 4 | Plan to December 31, 2026 for the newly listed policies | What changed, item 2 | restated-as-design | Writer's reading: first fiscal quarter end after the update |
+| 5 | Teams policy dates: 1.2v2 August 2025; 2.1v2 and 2.2v2 August 2026 | What changed | corrected (was February 2026) | Required Configurations page, "Date Added / Modified" |
+| 6 | MS.AAD.3.3v2 "modified in July 2025" | What changed | removed: the page gives March 2025 | Required Configurations page |
+| 7 | Eight newly binding policies: AAD 3.5v2, 9.1v1; Security Suite 6.1v1, 6.2v1; SharePoint 1.3v1, 3.1v1, 3.2v1, 3.3v2 | What changed, item 1 | verified | October 26 list against the December 11 list |
