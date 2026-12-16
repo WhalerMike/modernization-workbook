@@ -96,6 +96,29 @@ For day two the useful features are continuous export, which streams regulatory 
 
 Vulnerability findings and patch results from Defender for Cloud, Defender Vulnerability Management and Azure Update Manager feed the same loop for RA-5 and SI-2. [Book 12, Chapter 06](../b12-security-operations/06-vulnerability-management.md) and [Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md) build those queues; this chapter doesn't repeat them.
 
+### The CIS Azure Foundations benchmark {#cis-azure-foundations}
+
+The Center for Internet Security (CIS) publishes a hardening benchmark for Azure subscriptions, the CIS Microsoft Azure Foundations Benchmark. No federal requirement found makes it mandatory. It's one source an agency can choose for its CM-6 settings ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle)), and SCuBA doesn't compete with it here: BOD 25-01 leaves Azure subscriptions out of scope ([Book 11, Chapter 04](../b11-zero-trust/04-scuba-and-bod-25-01.md#what-in-scope-means)).
+
+Microsoft's built-in copies are several versions behind the benchmark. On December 16, 2026:
+
+| Where | Version |
+|---|---|
+| CIS, current benchmark | 7.0.0, with companion benchmarks for compute (2.0.1), database (2.0.1), storage (2.0.1), and AI and machine learning services (1.0.0)[^c08-cis-azure] |
+| Azure Policy, newest built-in initiative | 3.0.0, with 53 policies; 1.1.0, 1.3.0, 1.4.0, 2.0.0 and 2.1.0 are also listed[^c08-policy-builtins] |
+| Defender for Cloud, regulatory compliance standard | 2.1.0[^c08-mdc-standards-dec] |
+
+: CIS Azure Foundations versions {.striped .hover}
+
+Version 7.0.0 maps every recommendation to NIST SP 800-53 and the Cybersecurity Framework. CIS says the release added 28 recommendations, updated 63 and removed 18, and moved some service-specific content into the companion benchmarks.[^c08-cis-dec] So a result from a built-in copy describes an older benchmark, and it can't be read as a result for 7.0.0.
+
+The workbook's recommendation:
+
+1. **Keep the FedRAMP Moderate initiative as the main source of findings.** It's organized by the agency's own controls. Don't replace it with a CIS standard.
+2. **Add CIS only if the agency has chosen it for CM-6.** Assign the 3.0.0 initiative in audit, next to the FedRAMP one. Many of the same settings can appear in both, so send each failing resource and policy to one task, not two.
+3. **Write the version into the evidence.** Record "CIS Azure Foundations 3.0.0, Azure Policy built-in," never "CIS" alone. Assess what 7.0.0 adds by hand, or record it as not yet assessed.
+4. **Don't report a score as compliance.** Microsoft's caveat above applies to these initiatives too, and CIS's terms restrict claiming a level of compliance with its products.[^c08-cis-terms]
+
 ### Azure Resource Graph as the read path
 
 Azure Resource Graph is the simplest read-only way to pull both kinds of result at scale. Policy compliance states are in the `PolicyResources` table (`microsoft.policyinsights/policystates`), and Defender for Cloud's per-standard regulatory compliance state, with passed, failed, skipped and unsupported control counts, is in the `SecurityResources` table (`microsoft.security/regulatorycompliancestandards`).[^c08-arg-policy][^c08-arg-mdc] Exempt resources and the compliance state they would have without the exemption can be queried the same way.[^c08-exemption] It returns at most 1,000 records per request, so a collector has to page with a skip token.[^c08-arg-paging]
@@ -262,6 +285,11 @@ The mapping is the program's, not a published crosswalk.
 [^c08-policy-eval]: Microsoft Learn, "Get compliance data of Azure resources," evaluation triggers and on-demand evaluation scan, <https://learn.microsoft.com/azure/governance/policy/how-to/get-compliance-data> (accessed Oct 21, 2026).
 [^c08-exemption]: Microsoft Learn, "Azure Policy exemption structure," exemption category, expiration and compliance substate, <https://learn.microsoft.com/azure/governance/policy/concepts/exemption-structure> (accessed Oct 21, 2026).
 [^c08-mdc-standards]: Microsoft Learn, "Regulatory compliance standards in Microsoft Defender for Cloud," compliance controls and available compliance standards, <https://learn.microsoft.com/azure/defender-for-cloud/concept-regulatory-compliance-standards> (accessed Oct 21, 2026).
+[^c08-mdc-standards-dec]: Microsoft Learn, "Regulatory compliance standards in Microsoft Defender for Cloud," available compliance standards ("CIS Azure Foundations v2.1.0"), <https://learn.microsoft.com/azure/defender-for-cloud/concept-regulatory-compliance-standards> (accessed Dec 16, 2026).
+[^c08-policy-builtins]: Microsoft Learn, "List of built-in policy initiatives," Regulatory Compliance, <https://learn.microsoft.com/azure/governance/policy/samples/built-in-initiatives> (accessed Dec 16, 2026).
+[^c08-cis-azure]: Center for Internet Security, "CIS Microsoft Azure Benchmarks," <https://www.cisecurity.org/benchmark/azure> (accessed Dec 16, 2026).
+[^c08-cis-dec]: Center for Internet Security, "CIS Benchmarks December 2026 Update," CIS Microsoft Azure Foundations Benchmark v7.0.0, <https://www.cisecurity.org/insights/blog/cis-benchmarks-december-2026-update> (accessed Dec 16, 2026).
+[^c08-cis-terms]: Center for Internet Security, "Terms of Use for Non-Member CIS Products," <https://www.cisecurity.org/terms-of-use-for-non-member-cis-products> (accessed Dec 16, 2026).
 [^c08-mdc-assign]: Microsoft Learn, "Assign regulatory compliance standards in Microsoft Defender for Cloud," prerequisites, <https://learn.microsoft.com/azure/defender-for-cloud/assign-regulatory-compliance-standards> (accessed Oct 21, 2026).
 [^c08-mdc-dashboard]: Microsoft Learn, "Improve regulatory compliance," continuously export compliance status and trigger a workflow when assessments change, <https://learn.microsoft.com/azure/defender-for-cloud/regulatory-compliance-dashboard> (accessed Oct 21, 2026).
 [^c08-mdc-matrix]: Microsoft Learn, "Support matrices for Defender for Cloud," cloud support (Azure column), <https://learn.microsoft.com/azure/defender-for-cloud/support-matrix-defender-for-cloud> (accessed Oct 21, 2026).
