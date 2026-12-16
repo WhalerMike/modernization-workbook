@@ -437,6 +437,43 @@ topics:
       evidence:
         - page: docs/books/b11-zero-trust/10-evidence-not-verdicts.md
 
+  - id: microsoft-sentinel
+    title: Microsoft Sentinel
+    subject: Microsoft Sentinel
+    summary: >-
+      Running Microsoft Sentinel as a working detection service: a register of every log source,
+      connectors proven to deliver, retention and data tiers, detection rules deployed as code and
+      compared with the workspace, cost control that blinds no rule, the move from the Azure portal
+      to the Defender portal before March 31, 2027, and monthly evidence.
+    sections:
+      understand:
+        - page: docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md
+          note: Start here. What a SIEM has to do, and how each source connects.
+        - page: docs/books/b12-security-operations/03-identity-telemetry.md
+        - page: docs/books/b12-security-operations/04-platform-and-m365-telemetry.md
+        - page: docs/books/b12-security-operations/11-detection-engineering-and-response.md
+          note: The rule library, its lifecycle and the response playbooks.
+        - page: docs/books/b12-security-operations/appendix-b-identity-and-application-detections.md
+      plan:
+        - page: docs/books/b12-security-operations/10-who-runs-security-operations.md
+          note: Who decides what is collected, kept and suppressed.
+      build:
+        - page: docs/books/guides/sentinel-implementation.md
+      evidence:
+        - page: docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md
+          note: Retention tiers, the metric set and the evidence pipeline.
+    downloads:
+      - sentinel-implementation-guide.docx
+    gaps:
+      plan: >-
+        Not needed, because the guide's eight gates sequence the work, and Sentinel is an operating
+        capability of security operations (Book 12) rather than a project with an end.
+      videos: "Needed: a narrated deck series at the level of the guide's gates."
+      workbook: "Needed: a developer workbook that checks connectors, retention, rules and cost against the source register."
+      path: "Needed: a learning path that teaches the guide's gates."
+      labs: "Needed: Lab 1 on fixtures and Lab 2 in a test tenant, in the developer workbook."
+      code: "Needed: the read-only check kit behind the developer workbook."
+
   - id: security-tool-selection
     title: Security Tool Selection
     subject: security tool selection

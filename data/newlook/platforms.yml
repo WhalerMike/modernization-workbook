@@ -295,6 +295,13 @@ resources:
     evidence:
       "Infoblox": "docs/books/guides/infoblox-nios-implementation.md:34 — 1. Build the Grid | The Grid Master HA pair"
     note: "Summary page for a deck."
+  docs/books/guides/sentinel-implementation.md:
+    title: "Microsoft Sentinel: An Implementation Guide"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/books/guides/sentinel-implementation.md:167 — Get-AzSentinelOnboardingState"
   docs/books/guides/security-tool-selection-implementation.md:
     title: "Security Tool Selection: An Implementation Guide"
     platforms: ["Microsoft"]

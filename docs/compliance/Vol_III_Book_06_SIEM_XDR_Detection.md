@@ -99,11 +99,35 @@ Microsoft Sentinel produces items 1 and 2 natively through its incident workflow
 
 # Microsoft Sentinel Connector Architecture
 
+::: {.aan-important}
+## Where Book 12 is newer
+
+[Book 12](../books/b12-security-operations/index.md) was written from this volume and checked against current sources. Where the two differ, follow Book 12. The original text stays below so that earlier references still work.
+
+| Subject | This volume says | Follow instead |
+|---|---|---|
+| Log forwarder | Linux VM running the Log Analytics agent | Linux VM running the Azure Monitor Agent ([Chapter 05](../books/b12-security-operations/05-from-log-warehouse-to-detection.md#dns-and-ddi-appliances)). Microsoft retired the Log Analytics agent on August 31, 2024, and says its uploads can stop at any time after March 2, 2026 |
+| Searchable retention | 90 days, then archive | At least six months in the analytics tier for tables that detections read ([Chapter 12](../books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md#retention-tiers-and-tamper-protected-copies)) |
+| Defender tables | `DeviceAlertEvents`, `DeviceVulnerabilityAssessmentEvent` | Neither table can be streamed. Exploitation arrives as a Defender alert ([Chapter 05](../books/b12-security-operations/05-from-log-warehouse-to-detection.md#microsoft-defender-xdr)) |
+| Threat intelligence table | `ThreatIntelligenceIndicator` | `ThreatIntelIndicators` and `ThreatIntelObjects` ([Chapter 05](../books/b12-security-operations/05-from-log-warehouse-to-detection.md#threat-intelligence)) |
+| MFA result | `MfaDetail` | `AuthenticationDetails` ([Chapter 11](../books/b12-security-operations/11-detection-engineering-and-response.md#example-rules)) |
+| SQL audit events | One path into `AzureDiagnostics` | The path and table depend on where the database runs ([Chapter 05](../books/b12-security-operations/05-from-log-warehouse-to-detection.md#sql-audit)) |
+| FedRAMP 20x | FedRAMP's automation queries Sentinel tables | The indicators apply to cloud providers and state outcomes, not queries ([Chapter 12](../books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md#fedramps-key-security-indicators)) |
+
+: Points where Book 12 replaces this volume {.striped .hover}
+
+The [Microsoft Sentinel guide](../books/guides/sentinel-implementation.md) puts the Book 12 design in order, with commands. The agent dates are from Microsoft Learn, ["Migrate to Azure Monitor Agent from Log Analytics agent"](https://learn.microsoft.com/azure/azure-monitor/agents/azure-monitor-agent-migration) (accessed Dec 16, 2026).
+:::
+
 ## Overview
 
 Microsoft Sentinel connects to log sources through named data connectors. Each connector handles authentication to the source system, normalization of incoming events into the Azure Monitor Sentinel table schema, and optional field parsing into the Advanced Security Information Model (ASIM) normalized schema. The log sources from the Volume I, Volume II, and Volume III books preceding this one map directly to available Sentinel connectors with no custom integration required for the primary sources.
 
 ## Connector: InfoBlox NIOS Syslog (CEF/Syslog)
+
+::: {.aan-important}
+**Use the Azure Monitor Agent.** Where this section says Log Analytics agent, install the Azure Monitor Agent instead. See [Where Book 12 is newer](#where-book-12-is-newer).
+:::
 
 InfoBlox NIOS does not have a native Sentinel connector with first-party schema mapping. The integration path uses the Common Event Format (CEF) over syslog to a log forwarder VM running the Log Analytics agent.
 
@@ -161,6 +185,10 @@ foreach ($Table in $Tables) {
 
 ## Connector: Microsoft Defender for Endpoint (Microsoft 365 Defender Connector)
 
+::: {.aan-important}
+**Two of the tables below can't be streamed:** `DeviceAlertEvents` and `DeviceVulnerabilityAssessmentEvent`. See [Where Book 12 is newer](#where-book-12-is-newer).
+:::
+
 The Microsoft 365 Defender connector streams raw device telemetry, alert data, and Advanced Hunting events from the Microsoft 365 Defender portal into Sentinel. This connector is required for the KEV exploitation detection rules in Section 4 and for the automated device isolation playbook in Section 6.
 
 **Enabling the connector:** In Sentinel, select the Microsoft 365 Defender connector. Enable streaming for: DeviceEvents, DeviceAlertEvents, DeviceVulnerabilityAssessmentEvents, DeviceNetworkEvents, DeviceLogonEvents, and DeviceProcessEvents. The connector uses the Microsoft 365 Defender Streaming API and requires the Sentinel workspace to be in the same Azure geography as the M365 Defender tenant data residency.
@@ -189,6 +217,10 @@ SQL Server audit logs from Arc-connected instances flow through the Azure Monito
 
 ## Connector: InfoBlox Threat Intelligence (TIDE) via TAXII
 
+::: {.aan-important}
+**The table name has changed.** Indicators now land in `ThreatIntelIndicators`, not `ThreatIntelligenceIndicator`. See [Where Book 12 is newer](#where-book-12-is-newer).
+:::
+
 InfoBlox Threat Intelligence Data Exchange (TIDE) exposes a TAXII 2.1 server that publishes indicators of compromise (IOCs) — malicious domains, IPs, URLs, and file hashes — from InfoBlox's threat research pipeline. The Sentinel Threat Intelligence TAXII connector ingests TIDE indicators directly into the `ThreatIntelligenceIndicator` table, enabling automatic correlation of all log sources against known malicious indicators.
 
 **Enabling the connector:** In Sentinel, select the Threat Intelligence — TAXII connector. Configure the TAXII server URL from the InfoBlox Cloud Services Portal (format: `https://csp.infoblox.com/ti-taxii/taxii2/`), and the collection ID for the TIDE intelligence feed. Set the polling interval to 60 minutes. TIDE IOC volume is typically 5,000–50,000 active indicators depending on the TIDE subscription tier.
@@ -196,6 +228,21 @@ InfoBlox Threat Intelligence Data Exchange (TIDE) exposes a TAXII 2.1 server tha
 **Automatic correlation:** Once TIDE indicators are in `ThreatIntelligenceIndicator`, Sentinel's built-in TI map analytic rules automatically cross-reference all connected log sources against the indicator table every 15 minutes. Any DNS query in `CommonSecurityLog` matching a TIDE malicious domain fires a Sentinel incident automatically with no custom KQL required.
 
 ## Log Analytics Workspace Retention Configuration
+
+::: {.aan-important}
+**Set six months, not 90 days.** For every table that a detection reads, Book 12 keeps at least six months in the analytics tier, its reading of OMB M-26-14 ([Chapter 12](../books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md#retention-tiers-and-tamper-protected-copies)). The three-year total below is unchanged.
+
+The commands below also name a cmdlet, `Set-AzOperationalInsightsTable`, that Microsoft's reference doesn't list. The documented cmdlet is [`Update-AzOperationalInsightsTable`](https://learn.microsoft.com/powershell/module/az.operationalinsights/update-azoperationalinsightstable) (accessed Dec 16, 2026). Use this form for each table:
+
+```powershell
+Update-AzOperationalInsightsTable `
+    -ResourceGroupName "<resource-group>" `
+    -WorkspaceName "<workspace-name>" `
+    -TableName "SigninLogs" `
+    -RetentionInDays 183 `
+    -TotalRetentionInDays 1095
+```
+:::
 
 All Sentinel connectors write to a single Log Analytics workspace. Retention must be configured at the table level to satisfy AU-11 requirements. The cost and retention model has three tiers:
 
@@ -400,6 +447,10 @@ AuditLogs
 
 ### Entra ID: MFA Fatigue Attack Detection [KQL INCLUDED]
 
+::: {.aan-important}
+**Use the Book 12 version of this rule.** This query reads `MfaDetail`, which is deprecated. FMP-DET-10 in [Book 12, Chapter 11](../books/b12-security-operations/11-detection-engineering-and-response.md#example-rules) reads `AuthenticationDetails`.
+:::
+
 **Threat:** MFA fatigue (also called MFA push bombing) involves sending repeated MFA push notifications to a user until exhaustion or accident causes them to approve a fraudulent authentication. The CISA advisory AA22-119A documents this technique as actively used against federal agencies by nation-state actors. More than 5 MFA prompts within 1 hour that did not result in a successful sign-in is a strong indicator of this attack pattern.
 
 ```kql
@@ -482,6 +533,10 @@ DeviceLogonEvents
 **Expected state:** Zero results after the enforcement date. Any result is a P1 incident requiring immediate investigation. Create a Sentinel watchlist of devices with documented NTLM exemptions and join-exclude them from this rule.
 
 ### Defender for Endpoint: KEV CVE Actively Exploited on Enrolled Host [RULE ONLY]
+
+::: {.aan-important}
+**Don't build this rule as written.** The table it queries can't be streamed to Sentinel. Work the Defender alert instead. See [Where Book 12 is newer](#where-book-12-is-newer).
+:::
 
 **Threat:** A vulnerability from the CISA KEV catalog is present on an enrolled device, elevated to "exploit detected" status by Defender for Endpoint's threat intelligence correlation. This means active exploitation activity, not merely the presence of a vulnerable software version.
 
@@ -731,6 +786,10 @@ FedRAMP assessors evaluating IR-8 request a specific set of documented artifacts
 
 ## Three-Tier Design
 
+::: {.aan-important}
+**Tier 1 is six months for detection tables, not 90 days.** Tiers 2 and 3 are unchanged, so the archive starts after six months. See [Where Book 12 is newer](#where-book-12-is-newer).
+:::
+
 The AU-11 retention requirement — preserve audit records for a period sufficient to support after-the-fact investigations — maps to a three-tier architecture that balances query performance, cost, and compliance assurance.
 
 **Tier 1 — Interactive (90 days):** All ingested logs remain in the hot Log Analytics workspace for 90 days. Events in this tier are queryable in real-time via KQL, available for Sentinel analytics rules, and accessible to UEBA. This tier is the most expensive (per-GB ingestion plus per-GB retention) but is required for active detection operations. The 90-day window ensures that a detection rule authored today can look back through the full quarter without an archive retrieval delay.
@@ -784,6 +843,10 @@ Add-AzRmStorageContainerImmutabilityPolicy `
 
 ## Cost Model
 
+::: {.aan-important}
+**The retention rows below assume 90 days.** Microsoft charges for analytics retention beyond 90 days, so six months costs more than this table shows. Gate 6 of the [Microsoft Sentinel guide](../books/guides/sentinel-implementation.md) measures the real volume.
+:::
+
 Log Analytics pricing at scale is a primary budget consideration for SIEM deployments. The following model is illustrative at the EPS volumes estimated in Section 3.
 
 | Component | Daily Volume (GB) | Monthly Cost Model |
@@ -801,6 +864,10 @@ Log Analytics pricing at scale is a primary budget consideration for SIEM deploy
 :::
 
 # NIST Control Closure
+
+::: {.aan-important}
+**AU-11 row:** read "90-day interactive" as six months for tables that detections read. See [Where Book 12 is newer](#where-book-12-is-newer).
+:::
 
 The following table documents the NIST SP 800-53 Rev 5 controls addressed by this document, the gap that existed before implementation, the mechanism this document provides, and the authoritative reference.
 
@@ -828,6 +895,8 @@ The following table documents the NIST SP 800-53 Rev 5 controls addressed by thi
 
 ::: {.aan-important}
 ## FedRAMP 20x Key Security Indicator Alignment
+
+**Corrected by Book 12:** the indicators apply to cloud service providers, not to an agency's workspace, and FedRAMP publishes no check that queries Sentinel tables. Read the paragraphs below as a description of useful evidence, not of a FedRAMP test ([Book 12, Chapter 12](../books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md#fedramps-key-security-indicators)).
 
 FedRAMP 20x replaces the point-in-time assessment model with continuous Key Security Indicators (KSIs) evaluated through machine-readable evidence. The controls this document closes map to two CR26 KSI themes — KSI-MLA (which subsumes both the audit and the detection dimensions) and KSI-INR:
 
