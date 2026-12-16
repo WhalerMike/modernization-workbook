@@ -678,6 +678,11 @@ bundles:
     subtitle: "Federal Modernization Workbook companion guide"
     root: docs/books/guides
     pages: [defender-xdr-implementation.md]
+  - output: security-tool-selection-implementation-guide.docx
+    title: "Security Tool Selection: An Implementation Guide"
+    subtitle: "Federal Modernization Workbook companion guide"
+    root: docs/books/guides
+    pages: [security-tool-selection-implementation.md]
   - output: information-protection-implementation-guide.docx
     title: "Information Protection with Microsoft Purview: An Implementation Guide"
     subtitle: "Federal Modernization Workbook companion guide"

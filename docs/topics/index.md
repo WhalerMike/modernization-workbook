@@ -21,6 +21,7 @@ Each row shows what a topic has. A cell that says **gap** is something readers n
 | [Ticket-to-Machine](ticket-to-machine.md) | 4 | 1 | 4 | 9 chapters | 7 modules | yes | 21 | 3 zips |
 | [HR-Driven Identity](hr-driven-identity.md) | 7 | 1 | 2 | 8 chapters | 7 modules | yes | 25 | 1 zip |
 | [Global Secure Access](global-secure-access.md) | 7 | 1 | 1 | 9 chapters | 6 modules | yes | 17 | 1 zip |
+| [Security Tool Selection](security-tool-selection.md) | 2 | [not needed](#gaps) | 1 | [gap](#gaps) | [gap](#gaps) | [gap](#gaps) | [gap](#gaps) | [gap](#gaps) |
 | [Defender XDR](defender-xdr.md) | 5 | [not needed](#gaps) | 1 | 9 chapters | 5 modules | yes | 19 | 1 zip |
 | [Azure Security](azure-security.md) | 6 | [not needed](#gaps) | 1 | 9 chapters | 5 modules | yes | 19 | 1 zip |
 | [Microsoft Automation](microsoft-automation.md) | 2 | [not needed](#gaps) | [not needed](#gaps) | [not needed](#gaps) | 4 modules | yes | 5 | 1 zip |
@@ -46,6 +47,12 @@ A gap is filled only where readers need it. Where nothing is needed, the note sa
 |---|---|---|
 | [Provider Notices](provider-notices.md#gaps) | Project plan | Not needed, because the implementation guide's seven gates and the developer workbook's chapters already sequence the work, and it runs inside day-two operations (Book 15). |
 | [Help Desk Automation](help-desk-automation.md#gaps) | Project plan | Not needed, because the help desk's work is day-two operations (Book 15), decisions WD-181 to WD-183 settle where it runs, and the developer workbook's runbook sequences the rollout. |
+| [Security Tool Selection](security-tool-selection.md#gaps) | Project plan | Not needed, because the guide's eight gates sequence the work for one security function at a time, and each function's contract renewal date sets its schedule. |
+| [Security Tool Selection](security-tool-selection.md#gaps) | Developer workbook | Needed: a developer workbook that compares two tools' exports for coverage, detection, effort and cost. |
+| [Security Tool Selection](security-tool-selection.md#gaps) | Learning path | Needed: a learning path that teaches the guide's gates. |
+| [Security Tool Selection](security-tool-selection.md#gaps) | Labs | Needed: Lab 1 on fixtures and Lab 2 in a test tenant, in the developer workbook. |
+| [Security Tool Selection](security-tool-selection.md#gaps) | Videos | Needed: a narrated deck series at the level of the guide's gates. |
+| [Security Tool Selection](security-tool-selection.md#gaps) | Code | Needed: the comparison kit behind the developer workbook. |
 | [Defender XDR](defender-xdr.md#gaps) | Project plan | Not needed, because the implementation guide's ten gates sequence the rollout, and it is an operating capability of security operations (Book 12) rather than a project with an end. |
 | [Azure Security](azure-security.md#gaps) | Project plan | Not needed, because the implementation guide's ten steps sequence the work and the landing zone it hardens is Book 10's; a project plan would repeat the guide. |
 | [Microsoft Automation](microsoft-automation.md#gaps) | Project plan | Not needed, because this is a learning path for the people who build the other topics, not a project. |

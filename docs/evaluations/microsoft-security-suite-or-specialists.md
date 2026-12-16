@@ -137,6 +137,8 @@ This applies the owned-tool-first rule in [Book 12, Chapter 08](../books/b12-sec
 5. **Add a specialist for that gap.** Check its FedRAMP listing on the day of the decision.
 6. **Retire the overlap.** Two tools for one job need a reason and an owner.
 
+The [Security Tool Selection guide](../books/guides/security-tool-selection-implementation.md) turns these steps into eight gates, with commands, record templates and the evidence to keep.
+
 **Don't replace a working EDR or SIEM only because a license now includes another.** Run both side by side first, and compare detections, coverage, analyst effort and full cost.
 
 ### What to measure in a pilot
