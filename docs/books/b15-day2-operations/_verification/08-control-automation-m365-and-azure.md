@@ -113,3 +113,16 @@ A read of the book against Book 04 Chapter 06, Book 11 Chapter 04 and its own ch
 | # | Claim (short) | Where | Verdict | Source |
 |---|---|---|---|---|
 | 1 | BOD 25-01 reporting: the directive allows continuous reporting or quarterly submission; CISA's implementation guidance (updated July 27, 2026) names three methods: CISA-hosted ScubaConnect, agency-hosted semi-automated, manual CyberScope upload | ScubaGear and the secure configuration baselines | added, checked against the published chapter | Book 11 Ch04, How agencies report |
+
+## CIS Azure Foundations benchmark, added December 16, 2026
+
+Search of `docs/`, `data/` and `examples/` first: no page covered this benchmark. The PDF was not downloaded; nothing from it is quoted or paraphrased.
+
+| # | Claim (short) | Verdict | Source |
+|---|---|---|---|
+| 1 | Foundations 7.0.0; Compute, Database and Storage 2.0.1; AI & ML 1.0.0 | verified | CIS Azure benchmark page |
+| 2 | 7.0.0: NIST SP 800-53 and CSF mappings on every recommendation; 28 added, 63 updated, 18 removed | verified | CIS December 2026 update |
+| 3 | Azure Policy built-ins 1.1.0, 1.3.0, 1.4.0, 2.0.0, 2.1.0, 3.0.0 (53 policies) | verified | Learn, built-in initiatives |
+| 4 | Defender for Cloud lists CIS Azure Foundations v2.1.0 | verified | Learn, regulatory compliance standards |
+| 5 | Four-step recommendation; overlap between the two initiatives | restated-as-design | Program design; overlap not measured |
+| 6 | CIS terms restrict compliance-level claims | verified | CIS terms of use |
