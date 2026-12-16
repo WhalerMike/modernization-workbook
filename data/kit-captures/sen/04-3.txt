@@ -7,6 +7,6 @@ RT-05        Pass  OfficeActivity: Analytics, 183 and 1095 days
 RT-06        Pass  SecurityEvent: Analytics, 183 and 1095 days
 RT-07        Pass  SigninLogs: Analytics, 183 and 1095 days
 RT-08        Fail  Syslog: searchable for 90 days, not 183
-RT-09        Pass  ThreatIntelIndicators: Analytics, 183 and 365 days
+RT-09        Pass  ThreatIntelIndicators: Analytics, 183 and 366 days
 XP-01        Fail  Evidence copy: no enabled export rule copies AuditLogs, AzureActivity, OfficeActivity, SigninLogs
 retention: Fail (6 pass, 4 fail, 0 other). Written to ../../results/microsoft-sentinel-04/lab1/<run>/retention-october

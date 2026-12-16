@@ -15,7 +15,7 @@
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/security-operations.html">Security operations</a></p>
     <p class="nl-tile-desc">Monitoring, detections, hunting and incident response.</p>
-    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Security+operations#browse">6 learning paths</a> · <a href="plans/security-operations.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Security+operations#browse">7 learning paths</a> · <a href="plans/security-operations.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/cloud-platform-engineer.html">Cloud and platform engineer</a></p>

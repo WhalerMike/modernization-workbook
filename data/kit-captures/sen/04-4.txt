@@ -7,6 +7,6 @@ RT-05        Pass  OfficeActivity: Analytics, 183 and 1095 days
 RT-06        Pass  SecurityEvent: Analytics, 183 and 1095 days
 RT-07        Pass  SigninLogs: Analytics, 183 and 1095 days
 RT-08        Pass  Syslog: Analytics, 183 and 1095 days
-RT-09        Pass  ThreatIntelIndicators: Analytics, 183 and 365 days
+RT-09        Pass  ThreatIntelIndicators: Analytics, 183 and 366 days
 XP-01        Pass  Evidence copy: AuditLogs, AzureActivity, OfficeActivity, SigninLogs exported; check the storage account's immutability policy by hand
 retention: Pass (10 pass, 0 fail, 0 other). Written to ../../results/microsoft-sentinel-04/lab1/<run>/retention-november

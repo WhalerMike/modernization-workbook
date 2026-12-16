@@ -752,6 +752,44 @@
    "foundational_rank": null
   },
   {
+   "id": "docs/training/microsoft-sentinel/index.md",
+   "type": "Learning path",
+   "title": "Learning path: Microsoft Sentinel",
+   "description": "Five modules on running Microsoft Sentinel as a working detection service",
+   "url": "docs/training/microsoft-sentinel/index.html",
+   "count": 5,
+   "unit": "modules",
+   "reading_minutes": 180,
+   "reading_source": "page",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Intermediate",
+   "level_source": "page",
+   "roles": [
+    "Security operations"
+   ],
+   "topics": [
+    "Microsoft Sentinel"
+   ],
+   "status": "Draft",
+   "family": "microsoft-sentinel",
+   "featured": false,
+   "subjects": [
+    "Security operations"
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "platforms": [
+    "Microsoft"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
+  },
+  {
    "id": "docs/training/non-person-identity/index.md",
    "type": "Learning path",
    "title": "Learning path: Non-Person Identity in Microsoft Entra ID",
@@ -1823,7 +1861,7 @@
    "url": "docs/books/guides/sentinel-implementation.html",
    "count": 8,
    "unit": "steps",
-   "reading_minutes": 31,
+   "reading_minutes": 32,
    "reading_source": "estimate",
    "videos": 0,
    "video_minutes": 0,
@@ -2734,6 +2772,7 @@
    ],
    "card": true,
    "includes": [
+    "Learning path",
     "Labs",
     "Code kit"
    ],
@@ -4526,7 +4565,7 @@
    "reading_source": null,
    "videos": 0,
    "video_minutes": 0,
-   "level": "Unrated",
+   "level": "Intermediate",
    "level_source": "path",
    "roles": [
     "Security operations"
@@ -4534,7 +4573,7 @@
    "topics": [
     "Microsoft Sentinel"
    ],
-   "status": "Approved",
+   "status": "Draft",
    "family": "microsoft-sentinel",
    "featured": false,
    "subjects": [
@@ -4543,7 +4582,7 @@
    "card": false,
    "includes": [],
    "platforms": [],
-   "tier": "Specialized",
+   "tier": "Recommended",
    "foundational_rank": null
   },
   {

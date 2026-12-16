@@ -3961,6 +3961,42 @@
    "title": "Microsoft Automation"
   }
  ],
+ "docs/training/microsoft-sentinel/01-what-exists-and-what-should.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/training/microsoft-sentinel/02-delivery-and-retention.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/training/microsoft-sentinel/03-rules-as-code.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/training/microsoft-sentinel/04-cost-and-the-portal-move.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/training/microsoft-sentinel/05-the-monthly-run-and-its-evidence.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
+ "docs/training/microsoft-sentinel/index.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  }
+ ],
  "docs/training/ms-automation-arc.md": [
   {
    "id": "microsoft-automation",

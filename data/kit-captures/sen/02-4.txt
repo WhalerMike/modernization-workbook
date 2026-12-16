@@ -7,7 +7,7 @@ RG-05        Pass  Firewalls: CommonSecurityLog, 183 and 1095 days, owner Networ
 RG-06        Pass  Azure activity: AzureActivity, 183 and 1095 days, owner Cloud
 RG-07        Pass  Windows events: SecurityEvent, 183 and 1095 days, owner Servers
 RG-08        Pass  Microsoft 365 audit: OfficeActivity, 183 and 1095 days, owner Messaging
-RG-09        Pass  Threat intelligence: ThreatIntelIndicators, 183 and 365 days, owner SOC
+RG-09        Pass  Threat intelligence: ThreatIntelIndicators, 183 and 366 days, owner SOC
 RX-01        Pass  FMP-DET-01: reads SigninLogs
 RX-02        Pass  FMP-DET-11: reads AuditLogs
 RX-03        Pass  FMP-DET-15: reads Syslog

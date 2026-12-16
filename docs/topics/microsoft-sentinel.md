@@ -57,6 +57,7 @@ The learning path and its hands-on labs.
 
 | Page | What it is |
 |---|---|
+| [Learning path: Microsoft Sentinel](../training/microsoft-sentinel/index.md) | A learning path in five modules for security engineers, detection engineers, SOC leads and ISSO reviewers, built from the Microsoft Sentinel implementation guide: what the workspace holds and the source register; delivery and retention;… |
 | [Labs](../training/labs.md#sen) | Every lab in Building Microsoft Sentinel: what each needs, where it runs, and its commands. |
 
 : Learn {.striped .hover}
@@ -92,6 +93,5 @@ What the workbook doesn't have on Microsoft Sentinel, and whether it should. [Al
 |---|---|
 | Project plan | Not needed, because the guide's eight gates sequence the work, and Sentinel is an operating capability of security operations (Book 12) rather than a project with an end. |
 | Videos | Needed: a narrated deck series at the level of the guide's gates. |
-| Learning path | Needed: a learning path that teaches the guide's gates. |
 
 : Not here {.striped .hover}

@@ -54,7 +54,7 @@ Describe 'Snapshot' -Tag ch01 {
     }
     It 'stops when a read it needs fails' {
         $d = Join-Path $TestDrive 'norules'; Copy-Item -Recurse (Join-Path $Fx 'workspace-october') $d; Remove-Item (Join-Path $d 'rules.json')
-        { Export-SnSnapshot -Settings (Lab october) -Runner (New-SnFixtureRunner -Path $d) -OutputPath (Join-Path $TestDrive 'x') -AsOf 2026-10-05 } | Should -Throw '*not found*'
+        { Export-SnSnapshot -Settings (Lab october) -Runner (New-SnFixtureRunner -Path $d) -OutputPath (Join-Path $TestDrive 'x') -AsOf 2026-10-05 } | Should -Throw '*has no rules.json*'
     }
     It 'puts only plain table names in a query' {
         $c = (Read-SnJson -Path (Join-Path $PSScriptRoot '../config/calls.json')).calls | Where-Object id -EQ 'freshness'

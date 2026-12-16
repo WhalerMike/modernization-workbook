@@ -3137,6 +3137,36 @@
   "page": "index.docx",
   "title": "Learning path: Information Protection with Microsoft Purview"
  },
+ "docs/training/microsoft-sentinel/01-what-exists-and-what-should.md": {
+  "bundle": "training-microsoft-sentinel-bundle.docx",
+  "page": "01-what-exists-and-what-should.docx",
+  "title": "Learning path: Microsoft Sentinel"
+ },
+ "docs/training/microsoft-sentinel/02-delivery-and-retention.md": {
+  "bundle": "training-microsoft-sentinel-bundle.docx",
+  "page": "02-delivery-and-retention.docx",
+  "title": "Learning path: Microsoft Sentinel"
+ },
+ "docs/training/microsoft-sentinel/03-rules-as-code.md": {
+  "bundle": "training-microsoft-sentinel-bundle.docx",
+  "page": "03-rules-as-code.docx",
+  "title": "Learning path: Microsoft Sentinel"
+ },
+ "docs/training/microsoft-sentinel/04-cost-and-the-portal-move.md": {
+  "bundle": "training-microsoft-sentinel-bundle.docx",
+  "page": "04-cost-and-the-portal-move.docx",
+  "title": "Learning path: Microsoft Sentinel"
+ },
+ "docs/training/microsoft-sentinel/05-the-monthly-run-and-its-evidence.md": {
+  "bundle": "training-microsoft-sentinel-bundle.docx",
+  "page": "05-the-monthly-run-and-its-evidence.docx",
+  "title": "Learning path: Microsoft Sentinel"
+ },
+ "docs/training/microsoft-sentinel/index.md": {
+  "bundle": "training-microsoft-sentinel-bundle.docx",
+  "page": "index.docx",
+  "title": "Learning path: Microsoft Sentinel"
+ },
  "docs/training/ms-automation-arc.md": {
   "bundle": "training-microsoft-automation-bundle.docx",
   "page": "ms-automation-arc.docx",

@@ -1,7 +1,7 @@
 ---
 title: "Training"
 subtitle: "Learning paths: modules to work through in order, and the vendors' own training mapped to the workbook's roles"
-description: "The Federal Modernization Workbook's training: its learning paths in a suggested order (Microsoft Automation, HR-Driven Identity, Ticket-to-Machine, Privileged Access, Non-Person Identity, Attribute-Driven Migration, PKI and Certificates, Data Platform and SQL Server Identity, DNS, DHCP and IPAM, Global Secure Access, the SD-WAN Governor, Azure Security Engineering, Security Tool Selection, Defender XDR, Information Protection, Zero Trust Assessment, Provider Notices, the Daily Checks Dashboard, Help Desk Automation and Application Modernization), each with a video to watch first, and external learning paths from product vendors."
+description: "The Federal Modernization Workbook's training: its learning paths in a suggested order (Microsoft Automation, HR-Driven Identity, Ticket-to-Machine, Privileged Access, Non-Person Identity, Attribute-Driven Migration, PKI and Certificates, Data Platform and SQL Server Identity, DNS, DHCP and IPAM, Global Secure Access, the SD-WAN Governor, Azure Security Engineering, Security Tool Selection, Defender XDR, Microsoft Sentinel, Information Protection, Zero Trust Assessment, Provider Notices, the Daily Checks Dashboard, Help Desk Automation and Application Modernization), each with a video to watch first, and external learning paths from product vendors."
 doc-type: section-landing
 fmw-eyebrow: "Training"
 listing:
@@ -92,12 +92,13 @@ Take the paths in this order if you're working through more than one. It is a su
 | 13 | [Azure Security Engineering](azure-security/index.md) | 5 | 5 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Azure_Security_Narrated), 17 min | Proves the security of the Azure estate the other paths deploy into |
 | 14 | [Security Tool Selection](security-tool-selection/index.md) | 5 | 0 | [▶ Book 12's presentation](../presentations/watch.html?v=B12_Security_Operations_Narrated), 14 min | Settles which security tool the agency runs before the next paths build on one |
 | 15 | [Defender XDR](defender-xdr/index.md) | 5 | 5 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Defender_XDR_Narrated), 16 min | Detection and response on the clients and servers the earlier paths moved |
-| 16 | [Information Protection](information-protection/index.md) | 5 | 0 | [▶ Book 20's presentation](../presentations/watch.html?v=B20_Information_Protection_Narrated), 16 min | Protects the data itself, once access and devices are governed |
-| 17 | [Zero Trust Assessment](zero-trust-assessment/index.md) | 4 | 4 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Zero_Trust_Assessment_Narrated), 14 min | Measures the tenant as evidence and routes each finding to the path that closes it |
-| 18 | [Provider Notices](provider-notices/index.md) | 9 | 9 | [▶ The story deck](../presentations/watch.html?v=PN_Story_One_Retirement_Notice_Narrated), 16 min | Day-two operations begin; routes each notice to its owner as a Ticket-to-Machine task |
-| 19 | [Daily Checks Dashboard](daily-checks-dashboard/index.md) | 2 | 2 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Daily_Checks_Dashboard_Narrated), 9 min | Puts the operator runbook's daily checks on one workbook |
-| 20 | [Help Desk Automation](help-desk-automation/index.md) | 6 | 0 | [▶ Book 15's presentation](../presentations/watch.html?v=B15_Day2_Operations_Narrated), 12 min | Turns the help desk's riskiest tasks into typed, approved requests; it builds on Ticket-to-Machine |
-| 21 | [Application Modernization](application-modernization/index.md) | 8 | 0 | [▶ Book 18's presentation](../presentations/watch.html?v=B18_Application_Modernization_Narrated), 10 min | Modernizes one application end to end on the platform the earlier paths built |
+| 16 | [Microsoft Sentinel](microsoft-sentinel/index.md) | 5 | 0 | [▶ Book 12's presentation](../presentations/watch.html?v=B12_Security_Operations_Narrated), 14 min | Brings the logs of every earlier path into one place where a tested rule reads them |
+| 17 | [Information Protection](information-protection/index.md) | 5 | 0 | [▶ Book 20's presentation](../presentations/watch.html?v=B20_Information_Protection_Narrated), 16 min | Protects the data itself, once access and devices are governed |
+| 18 | [Zero Trust Assessment](zero-trust-assessment/index.md) | 4 | 4 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Zero_Trust_Assessment_Narrated), 14 min | Measures the tenant as evidence and routes each finding to the path that closes it |
+| 19 | [Provider Notices](provider-notices/index.md) | 9 | 9 | [▶ The story deck](../presentations/watch.html?v=PN_Story_One_Retirement_Notice_Narrated), 16 min | Day-two operations begin; routes each notice to its owner as a Ticket-to-Machine task |
+| 20 | [Daily Checks Dashboard](daily-checks-dashboard/index.md) | 2 | 2 | [▶ The guide's deck](../presentations/watch.html?v=Guide_Daily_Checks_Dashboard_Narrated), 9 min | Puts the operator runbook's daily checks on one workbook |
+| 21 | [Help Desk Automation](help-desk-automation/index.md) | 6 | 0 | [▶ Book 15's presentation](../presentations/watch.html?v=B15_Day2_Operations_Narrated), 12 min | Turns the help desk's riskiest tasks into typed, approved requests; it builds on Ticket-to-Machine |
+| 22 | [Application Modernization](application-modernization/index.md) | 8 | 0 | [▶ Book 18's presentation](../presentations/watch.html?v=B18_Application_Modernization_Narrated), 10 min | Modernizes one application end to end on the platform the earlier paths built |
 
 : The learning paths in the suggested order {.striped .hover}
 
@@ -121,6 +122,7 @@ Each learning path's code downloads as one zip, rebuilt from the repository on e
 | PKI and Certificates | [start-kit.zip](../../downloads/start-kit.zip); for Module 7, [validation-kit.zip](../../downloads/validation-kit.zip) | `C:\FMWLabs\start-kit`; `C:\FMWLabs\validation-kit` | Windows PowerShell 5.1 |
 | Security Tool Selection | [security-tool-selection-code.zip](../../downloads/security-tool-selection-code.zip) | `C:\FMWLabs\security-tool-selection-code\security-tool-selection` | PowerShell 7.1 |
 | Defender XDR | [defender-xdr-code.zip](../../downloads/defender-xdr-code.zip) | `C:\FMWLabs\defender-xdr-code\defender-xdr` | PowerShell 7.1 |
+| Microsoft Sentinel | [microsoft-sentinel-code.zip](../../downloads/microsoft-sentinel-code.zip) | `C:\FMWLabs\microsoft-sentinel-code\microsoft-sentinel` | PowerShell 7.1 |
 | Global Secure Access | [global-secure-access-code.zip](../../downloads/global-secure-access-code.zip) | `C:\FMWLabs\global-secure-access-code\global-secure-access` | PowerShell 7.1 |
 | SD-WAN Governor | [cisco-sdwan.zip](../../downloads/cisco-sdwan.zip) | `C:\FMWLabs\cisco-sdwan` | Python 3.10; PowerShell 5.1 or 7 to read the output |
 | Azure Security Engineering | [azure-security-code.zip](../../downloads/azure-security-code.zip) | `C:\FMWLabs\azure-security-code\azure-security` | PowerShell 7.1 |
@@ -307,6 +309,12 @@ Five modules on choosing between a security tool the agency owns and a specialis
 Five modules on engineering and operating Microsoft Defender XDR on Windows clients and Windows Server, in the order of the ten gates of the [Defender XDR implementation guide](../books/guides/defender-xdr-implementation.md): the service architecture, government-cloud availability, unified RBAC roles and onboarding with proof of sensor health; endpoint prevention and Attack Surface Reduction through audit, warn and block; exposure management without Security Exposure Management, and incidents triaged to a severity table; advanced hunting, custom detections deployed as code through Microsoft Graph, and identity and cloud-app signals; and automation levels set to the response ladder, with the monthly evidence run. Each module's Lab 1 runs chapters of the developer workbook [*Building Defender XDR*](../project-plans/developer-workbooks/defender-xdr/index.md) on the kit's fictional fixtures, with no tenant; its Lab 2 runs the guide's own Validate commands in your own test tenant; each module ends with a knowledge check. Start at the [learning path](defender-xdr/index.md).
 
 **Code:** [defender-xdr-code.zip](../../downloads/defender-xdr-code.zip), or [`examples/defender-xdr`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/defender-xdr) in the repository. The path's page says [how to unzip it and where](defender-xdr/index.md#get-the-code).
+
+## Microsoft Sentinel learning path
+
+Five modules on running Microsoft Sentinel as a working detection service, in the order of the eight gates of the [Microsoft Sentinel guide](../books/guides/sentinel-implementation.md): what the workspace holds and the source register; delivery and retention; rules as code; cost and the move to the Defender portal before March 31, 2027; and the monthly run and its evidence. Each module has a lab on fictional files, a second lab that only reads a test workspace, and a knowledge check. *Draft, awaiting review.* Start at the [learning path](microsoft-sentinel/index.md).
+
+**Code:** [microsoft-sentinel-code.zip](../../downloads/microsoft-sentinel-code.zip), or [`examples/microsoft-sentinel`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/microsoft-sentinel) in the repository.
 
 ## Information Protection learning path
 

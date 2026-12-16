@@ -8,7 +8,7 @@
   "workspaceName": "contoso-sentinel",
   "deploymentIdentity": "sentinel-deploy",
   "minAnalyticsDays": 183,
-  "minTotalDays": 365,
+  "minTotalDays": 366,
   "volumeDropPercent": 50,
   "silenceTestMaxAgeDays": 365,
   "ruleTestMaxAgeDays": 365,

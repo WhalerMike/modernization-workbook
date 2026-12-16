@@ -85,7 +85,7 @@
         "plan": "Analytics",
         "provisioningState": "Succeeded",
         "retentionInDays": 183,
-        "totalRetentionInDays": 365
+        "totalRetentionInDays": 366
       },
       "type": "Microsoft.OperationalInsights/workspaces/tables"
     }

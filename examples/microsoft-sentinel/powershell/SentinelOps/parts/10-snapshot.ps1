@@ -62,7 +62,7 @@ function New-SnFixtureRunner {
     #>
     param([Parameter(Mandatory)][string]$Path)
     $root = (Resolve-Path -LiteralPath $Path).Path
-    @{ Mode = 'Fixture'; Read = { param($Call, $Query) $list = ConvertTo-SnList (Read-SnJson -Path (Join-Path $root "$($Call.id).json")); $list }.GetNewClosure() }
+    @{ Mode = 'Fixture'; Read = { param($Call, $Query) $f = Join-Path $root "$($Call.id).json"; if (-not (Test-Path -LiteralPath $f)) { throw "The fixture has no $($Call.id).json" }; $list = ConvertTo-SnList (Read-SnJson -Path $f); $list }.GetNewClosure() }
 }
 
 function Get-SnQuery {

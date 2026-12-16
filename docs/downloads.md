@@ -276,6 +276,7 @@ Each learning path downloads as one Word document: its overview and every module
 | [Defender XDR Engineering and Operations](training/defender-xdr/index.md) | [training-defender-xdr-bundle.docx](../downloads/training-defender-xdr-bundle.docx) |
 | [Information Protection with Microsoft Purview](training/information-protection/index.md) | [training-information-protection-bundle.docx](../downloads/training-information-protection-bundle.docx) |
 | [Security Tool Selection](training/security-tool-selection/index.md) | [training-security-tool-selection-bundle.docx](../downloads/training-security-tool-selection-bundle.docx) |
+| [Microsoft Sentinel](training/microsoft-sentinel/index.md) | [training-microsoft-sentinel-bundle.docx](../downloads/training-microsoft-sentinel-bundle.docx) |
 | [DNS, DHCP and IPAM](training/dns-dhcp-ipam/index.md) | [training-dns-dhcp-ipam-bundle.docx](../downloads/training-dns-dhcp-ipam-bundle.docx) |
 | [Global Secure Access as the Identity-Aware Network](training/global-secure-access/index.md) | [training-global-secure-access-bundle.docx](../downloads/training-global-secure-access-bundle.docx) |
 | [HR-Driven Identity in Microsoft Entra ID](training/hr-driven-identity/index.md) | [training-hr-driven-identity-bundle.docx](../downloads/training-hr-driven-identity-bundle.docx) |
