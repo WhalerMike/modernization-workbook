@@ -1,0 +1,14 @@
+DeviceName,LastSeen
+srv-01.contoso.example,2026-07-31T06:00:00Z
+srv-02.contoso.example,2026-07-31T06:00:00Z
+srv-03.contoso.example,2026-07-31T06:00:00Z
+srv-04.contoso.example,2026-07-31T06:00:00Z
+lnx-01.contoso.example,2026-07-31T06:00:00Z
+lnx-02.contoso.example,2026-07-31T06:00:00Z
+ws-001.contoso.example,2026-07-31T06:00:00Z
+ws-002.contoso.example,2026-07-31T06:00:00Z
+ws-003.contoso.example,2026-07-31T06:00:00Z
+ws-004.contoso.example,2026-07-31T06:00:00Z
+ws-005.contoso.example,2026-07-31T06:00:00Z
+ws-006.contoso.example,2026-07-12T06:00:00Z
+old-09.contoso.example,2026-07-30T06:00:00Z

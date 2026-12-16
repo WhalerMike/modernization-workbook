@@ -1,0 +1,8 @@
+{
+  "_comment": "The move from one tool to the other. retiredVendor is the vendor name Defender Vulnerability Management reports.",
+  "from": "<short id>",
+  "to": "<short id>",
+  "start": "<yyyy-mm-dd>",
+  "end": "<yyyy-mm-dd>",
+  "retiredVendor": "<vendor>"
+}

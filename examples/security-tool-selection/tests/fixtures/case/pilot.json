@@ -1,0 +1,57 @@
+{
+  "_comment": "A fictional pilot plan. requirementSha256 is the hash of the signed requirement record; Invoke-TsRequirement.ps1 prints it.",
+  "function": "endpoint-detection",
+  "start": "2026-06-22",
+  "end": "2026-07-31",
+  "requirementSha256": "b8236c66505ae5d07593b5311bc8ec8484d509df8f4b9f9fd914e73c58fbf3c8",
+  "antivirusModes": [
+    "Passive",
+    "Passive mode"
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "requirement": "EDR-2",
+      "name": "Credential access simulation"
+    },
+    {
+      "id": "T2",
+      "requirement": "EDR-2",
+      "name": "Script-based download simulation"
+    },
+    {
+      "id": "T3",
+      "requirement": "EDR-2",
+      "name": "Remote service creation simulation"
+    },
+    {
+      "id": "T4",
+      "requirement": "EDR-3",
+      "name": "Isolate a workstation"
+    },
+    {
+      "id": "T5",
+      "requirement": "EDR-4",
+      "name": "Follow a test alert to the SIEM"
+    }
+  ],
+  "windows": [
+    {
+      "from": "2026-07-07T13:00:00Z",
+      "to": "2026-07-07T17:00:00Z"
+    },
+    {
+      "from": "2026-07-21T13:00:00Z",
+      "to": "2026-07-21T17:00:00Z"
+    }
+  ],
+  "backoutTriggers": [
+    "A production application fails on a pilot device",
+    "Either agent raises CPU use above 25 percent for an hour"
+  ],
+  "signed": {
+    "ciso": "CISO, Contoso",
+    "pilotLead": "Pilot lead, Contoso",
+    "on": "2026-06-15"
+  }
+}

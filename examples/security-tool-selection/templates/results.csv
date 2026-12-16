@@ -1,0 +1,2 @@
+test,tool,ranAt,result,minutes,evidence
+<test id>,<short id>,<yyyy-mm-ddThh:mm:ssZ>,<alert | miss | done | failed>,<minutes>,<file in the raw evidence folder>

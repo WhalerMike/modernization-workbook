@@ -120,6 +120,11 @@ kits:
     requires: examples/information-protection/powershell/InformationProtection/InformationProtection.psm1
     code: docs/training/information-protection/index.md#get-the-code
     data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  security-tool-selection-code/security-tool-selection:
+    folder: security-tool-selection-code\security-tool-selection
+    requires: examples/security-tool-selection/powershell/ToolSelection/ToolSelection.psm1
+    code: docs/project-plans/developer-workbooks/security-tool-selection/index.md#get-the-code
+    data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
   microsoft-automation-code/ms-automation:
     folder: microsoft-automation-code\ms-automation
     requires: examples/ms-automation/powershell/FmwArm.psm1
@@ -315,6 +320,44 @@ labs:
     1:
       kit: information-protection-code/information-protection
       run: information-protection-09
+      data: 'This lab writes nothing in it: the tests work in Pester''s own temporary drive, so the folder records only that you ran the lab.'
+      close_note: the kit's folder is as you unzipped it
+  docs/project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md:
+    1:
+      kit: security-tool-selection-code/security-tool-selection
+      run: security-tool-selection-01
+  docs/project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md:
+    1:
+      kit: security-tool-selection-code/security-tool-selection
+      run: security-tool-selection-02
+  docs/project-plans/developer-workbooks/security-tool-selection/03-the-shortlist-and-fedramp.md:
+    1:
+      kit: security-tool-selection-code/security-tool-selection
+      run: security-tool-selection-03
+  docs/project-plans/developer-workbooks/security-tool-selection/04-coverage-against-the-inventory.md:
+    1:
+      kit: security-tool-selection-code/security-tool-selection
+      run: security-tool-selection-04
+  docs/project-plans/developer-workbooks/security-tool-selection/05-detections-effort-and-cost.md:
+    1:
+      kit: security-tool-selection-code/security-tool-selection
+      run: security-tool-selection-05
+  docs/project-plans/developer-workbooks/security-tool-selection/06-gaps-and-the-decision.md:
+    1:
+      kit: security-tool-selection-code/security-tool-selection
+      run: security-tool-selection-06
+  docs/project-plans/developer-workbooks/security-tool-selection/07-the-change-and-the-retirement.md:
+    1:
+      kit: security-tool-selection-code/security-tool-selection
+      run: security-tool-selection-07
+  docs/project-plans/developer-workbooks/security-tool-selection/08-reassessment-and-evidence.md:
+    1:
+      kit: security-tool-selection-code/security-tool-selection
+      run: security-tool-selection-08
+  docs/project-plans/developer-workbooks/security-tool-selection/09-deploying-to-test-and-production.md:
+    1:
+      kit: security-tool-selection-code/security-tool-selection
+      run: security-tool-selection-09
       data: 'This lab writes nothing in it: the tests work in Pester''s own temporary drive, so the folder records only that you ran the lab.'
       close_note: the kit's folder is as you unzipped it
   docs/project-plans/developer-workbooks/sql-server-identity/01-the-estate-and-the-consolidation-gate.md:

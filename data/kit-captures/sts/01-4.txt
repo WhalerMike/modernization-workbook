@@ -1,0 +1,23 @@
+PS> ./Invoke-TsInventory.ps1 -SettingsPath tests/fixtures/settings.lab.json -SnapshotPath "$Run/snapshot" -OutputPath "$Run/inventory" -AsOf 2026-06-22T12:00:00Z
+FN-01        Warn  Endpoint detection: owned but off: Fabrikam Endpoint is active; the licenses also include WINDEFATP
+FN-02        Pass  Email security: one tool: Microsoft Defender for Office 365
+FN-03        Warn  Identity threat detection: owned but off: the licenses also include ATA
+FN-04        Warn  Cloud app security: owned but off: the licenses also include ADALLOM_S_STANDALONE
+PL-04        Fail  Cloud app security: owned and not in the register: ADALLOM_S_STANDALONE
+FN-05        Pass  Data protection: one tool: Microsoft Purview
+FN-06        Warn  Insider risk: nothing: no active tool in the register
+FN-07        Warn  SIEM: overlap: Northwind SIEM and Microsoft Sentinel are active
+FN-08        Pass  Vulnerability management: one tool: Litware Scanner
+FN-09        Warn  Cloud posture: nothing: no active tool in the register
+FN-10        Warn  Privileged access: overlap: Litware Vault and Microsoft Entra Privileged Identity Management are active
+TL-01        Warn  Fabrikam Endpoint: 100 day(s) to the notice date
+TL-02        Pass  Microsoft Defender for Endpoint: owner M365 license manager; renews 2027-09-30
+TL-03        Pass  Microsoft Defender for Office 365: owner M365 license manager; renews 2027-09-30
+TL-04        Pass  Microsoft Defender for Identity: owner M365 license manager; renews 2027-09-30
+TL-05        Pass  Microsoft Purview: owner M365 license manager; renews 2027-09-30
+TL-06        Pass  Northwind SIEM: owner SOC lead; renews 2027-03-31
+TL-07        Pass  Microsoft Sentinel: owner Cloud platform owner; renews 2027-05-31
+TL-08        Fail  Litware Scanner: no owner
+TL-09        Pass  Litware Vault: owner Identity lead; renews 2027-08-31
+TL-10        Pass  Microsoft Entra Privileged Identity Management: owner M365 license manager; renews 2027-09-30
+inventory: Fail (11 pass, 2 fail, 8 other). Written to ../../results/security-tool-selection-01/lab1/<run>/inventory

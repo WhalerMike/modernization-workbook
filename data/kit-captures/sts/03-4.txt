@@ -1,0 +1,7 @@
+PS> ./Invoke-TsAuthorization.ps1 -SettingsPath tests/fixtures/settings.lab.json -SnapshotPath tests/fixtures/snapshots/2026-06-22 -OutputPath "$Run/final" -AsOf 2026-06-22T12:00:00Z
+LIST         Pass  Shortlist: 2 candidates, with the owned tool and today's tool
+owned-edr    Pass  Microsoft Defender for Endpoint: FX-OWNED-01, FedRAMP Certified, Class C
+current-edr  Pass  Fabrikam Endpoint: FX-FABRIKAM-01, FedRAMP Certified, Class C
+proseware    Info  Proseware Detect: dropped: can't isolate a device (EDR-3)
+tailspin     Info  Tailspin Sensor: dropped: not certified in time for the pilot
+authorization: Pass (3 pass, 0 fail, 2 other). Written to ../../results/security-tool-selection-03/lab1/<run>/final

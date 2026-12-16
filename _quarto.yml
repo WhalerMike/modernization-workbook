@@ -283,6 +283,8 @@ website:
             text: "Building Defender XDR"
           - href: docs/project-plans/developer-workbooks/information-protection/index.md
             text: "Building Information Protection"
+          - href: docs/project-plans/developer-workbooks/security-tool-selection/index.md
+            text: "Building Security Tool Selection"
           - href: docs/project-plans/developer-workbooks/global-secure-access/index.md
             text: "Building Global Secure Access"
           - href: docs/project-plans/developer-workbooks/azure-security/index.md
@@ -502,6 +504,10 @@ website:
               href: docs/project-plans/developer-workbooks/information-protection/index.md
               contents:
                 - auto: "docs/project-plans/developer-workbooks/information-protection/*-*.md"
+            - section: "Building Security Tool Selection"
+              href: docs/project-plans/developer-workbooks/security-tool-selection/index.md
+              contents:
+                - auto: "docs/project-plans/developer-workbooks/security-tool-selection/*-*.md"
             - section: "Building Global Secure Access"
               href: docs/project-plans/developer-workbooks/global-secure-access/index.md
               contents:

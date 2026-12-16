@@ -1,0 +1,37 @@
+{
+  "source": "https://www.fedramp.gov/marketplace/products.json",
+  "readOn": "2026-06-22T12:00:00Z",
+  "dataChanged": "2026-06-19T18:00:00Z",
+  "searched": [
+    "FX-FABRIKAM-01",
+    "FX-OWNED-01",
+    "FX-PROSEWARE-01",
+    "FX-TAILSPIN-01"
+  ],
+  "listings": [
+    {
+      "id": "FX-FABRIKAM-01",
+      "offering": "Fabrikam Endpoint for Government",
+      "status": "FedRAMP Certified",
+      "class": "Class C"
+    },
+    {
+      "id": "FX-OWNED-01",
+      "offering": "Contoso Productivity Cloud",
+      "status": "FedRAMP Certified",
+      "class": "Class C"
+    },
+    {
+      "id": "FX-PROSEWARE-01",
+      "offering": "Proseware Detect Commercial",
+      "status": "FedRAMP Certified",
+      "class": "Class B"
+    },
+    {
+      "id": "FX-TAILSPIN-01",
+      "offering": "Tailspin Sensor",
+      "status": "Agency Authorization In Process",
+      "class": "Class C"
+    }
+  ]
+}

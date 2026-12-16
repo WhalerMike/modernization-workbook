@@ -1,0 +1,16 @@
+PS> Import-Csv "$Run/final/fedramp-status.csv" | Format-List
+Candidate   : owned-edr
+FedrampId   : FX-OWNED-01
+Offering    : Contoso Productivity Cloud
+Status      : FedRAMP Certified
+Class       : Class C
+ReadOn      : 2026-06-22T12:00:00Z
+DataChanged : 2026-06-19T18:00:00Z
+
+Candidate   : current-edr
+FedrampId   : FX-FABRIKAM-01
+Offering    : Fabrikam Endpoint for Government
+Status      : FedRAMP Certified
+Class       : Class C
+ReadOn      : 2026-06-22T12:00:00Z
+DataChanged : 2026-06-19T18:00:00Z

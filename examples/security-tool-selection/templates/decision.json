@@ -1,0 +1,28 @@
+{
+  "_comment": "outcome is owned, specialist, both or neither. Copy the numbers in cites from decision-numbers.md.",
+  "function": "<function-id>",
+  "outcome": "<outcome>",
+  "tools": [
+    "<short id>"
+  ],
+  "boundary": "<when two tools stay: what each one covers>",
+  "cites": {
+    "coverage": {
+      "<short id>": 0
+    },
+    "hours": {
+      "<short id>": 0
+    },
+    "cost": {
+      "<short id>": 0
+    }
+  },
+  "bestArgumentForOther": "<one honest paragraph>",
+  "overlapRetiresOn": "<yyyy-mm-dd>",
+  "overlapReason": "<or why both stay>",
+  "nextReview": "<yyyy-mm-dd>",
+  "signed": {
+    "ciso": "<role>",
+    "on": "<yyyy-mm-dd>"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "_comment": "Each step of the tool selection kit, with the NIST SP 800-53 Rev 5 controls it supports and the FedRAMP Key Security Indicators aligned to them. The pairs are the security tool selection guide's 'Requirements and KSIs' table. Control parts are short paraphrases, not NIST's text. KSIs are FedRAMP's indicators for cloud service providers: the agency lines its own evidence up with them and doesn't report KSIs itself. Which step supports which control is the program's reading; the agency's assessor decides. 'stages' lists the steps each stage's evidence must hold before the go/no-go.",
+  "version": 1,
+  "controls": {
+    "AC-2": {
+      "title": "Account Management",
+      "part": "create, review, disable and remove accounts"
+    },
+    "AU-6": {
+      "title": "Audit Record Review, Analysis, and Reporting",
+      "part": "review and analyze audit records and report findings"
+    },
+    "AU-11": {
+      "title": "Audit Record Retention",
+      "part": "retain audit records for a defined period"
+    },
+    "CA-2": {
+      "title": "Control Assessments",
+      "part": "assess controls under a plan and document the results"
+    },
+    "CA-5": {
+      "title": "Plan of Action and Milestones",
+      "part": "record the planned correction of weaknesses"
+    },
+    "CA-6": {
+      "title": "Authorization",
+      "part": "a senior official accepts the risk of operating"
+    },
+    "CA-7": {
+      "title": "Continuous Monitoring",
+      "part": "a continuous monitoring strategy with metrics and assessment frequencies"
+    },
+    "CM-3": {
+      "title": "Configuration Change Control",
+      "part": "review, approve, document and monitor configuration-controlled changes"
+    },
+    "CM-3(2)": {
+      "title": "Configuration Change Control | Testing, Validation, and Documentation of Changes",
+      "part": "test changes before they're finally put in place"
+    },
+    "CM-8": {
+      "title": "System Component Inventory",
+      "part": "an accurate inventory of system components"
+    },
+    "MP-6": {
+      "title": "Media Sanitization",
+      "part": "sanitize media before disposal or release"
+    },
+    "RA-3": {
+      "title": "Risk Assessment",
+      "part": "assess risk and document the result"
+    },
+    "SA-4": {
+      "title": "Acquisition Process",
+      "part": "put security requirements in acquisition contracts"
+    },
+    "SA-9": {
+      "title": "External System Services",
+      "part": "require providers of external services to meet the agency's security requirements"
+    },
+    "SI-4": {
+      "title": "System Monitoring",
+      "part": "monitor for attacks and unauthorized activity"
+    },
+    "SR-3": {
+      "title": "Supply Chain Controls and Processes",
+      "part": "a process to find and address supply chain weaknesses"
+    }
+  },
+  "steps": {
+    "EXPORT": {
+      "script": "Export-TsSnapshot.ps1",
+      "title": "The tenant's licenses and the candidates' FedRAMP listings (guide G1, G3)",
+      "controls": [
+        "CM-8"
+      ],
+      "ksis": [
+        "KSI-PIY-GIV"
+      ]
+    },
+    "INVENTORY": {
+      "script": "Invoke-TsInventory.ps1",
+      "title": "The tool register against the licenses (guide G1)",
+      "controls": [
+        "CM-8"
+      ],
+      "ksis": [
+        "KSI-PIY-GIV"
+      ]
+    },
+    "REQUIREMENT": {
+      "script": "Invoke-TsRequirement.ps1",
+      "title": "The requirement record and the pilot plan (guide G2, G4)",
+      "controls": [
+        "SA-4",
+        "CA-2",
+        "CM-3(2)"
+      ],
+      "ksis": [
+        "KSI-PIY-RIS"
+      ]
+    },
+    "AUTHORIZATION": {
+      "script": "Invoke-TsAuthorization.ps1",
+      "title": "The shortlist's FedRAMP status (guide G3)",
+      "controls": [
+        "SA-9",
+        "SR-3"
+      ],
+      "ksis": [
+        "KSI-SCR-MIT",
+        "KSI-SCR-MON"
+      ]
+    },
+    "COVERAGE": {
+      "script": "Invoke-TsCoverage.ps1",
+      "title": "Each tool's coverage of the device inventory (guide G5, G7)",
+      "controls": [
+        "SI-4",
+        "CA-2"
+      ],
+      "ksis": [
+        "KSI-MLA-RVL",
+        "KSI-PIY-RIS"
+      ]
+    },
+    "PILOT": {
+      "script": "Invoke-TsPilot.ps1",
+      "title": "Test results, effort and cost (guide G5)",
+      "controls": [
+        "SI-4",
+        "AU-6",
+        "CA-2"
+      ],
+      "ksis": [
+        "KSI-MLA-RVL",
+        "KSI-PIY-RIS"
+      ]
+    },
+    "DECISION": {
+      "script": "Invoke-TsDecision.ps1",
+      "title": "The gap and decision records (guide G6)",
+      "controls": [
+        "RA-3",
+        "CA-5",
+        "CA-6"
+      ],
+      "ksis": [
+        "KSI-SCR-MIT"
+      ]
+    },
+    "CHANGE": {
+      "script": "Invoke-TsChange.ps1",
+      "title": "The move to the chosen tool (guide G7)",
+      "controls": [
+        "CM-3",
+        "SI-4",
+        "AU-11"
+      ],
+      "ksis": [
+        "KSI-CMT-LMC",
+        "KSI-MLA-RVL",
+        "KSI-MLA-OSM"
+      ]
+    },
+    "RETIREMENT": {
+      "script": "Invoke-TsRetirement.ps1",
+      "title": "The old tool removed (guide G8)",
+      "controls": [
+        "CM-8",
+        "AC-2",
+        "MP-6"
+      ],
+      "ksis": [
+        "KSI-PIY-GIV",
+        "KSI-IAM-APM"
+      ]
+    },
+    "REASSESS": {
+      "script": "Invoke-TsReassess.ps1",
+      "title": "What changed since the last approved export (guide G8)",
+      "controls": [
+        "CA-7",
+        "SA-9"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC",
+        "KSI-SCR-MON"
+      ]
+    },
+    "EVIDENCE": {
+      "script": "Invoke-TsEvidence.ps1",
+      "title": "The evidence record",
+      "controls": [
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC"
+      ]
+    },
+    "PREFLIGHT": {
+      "script": "deploy/Test-TsPreflight.ps1",
+      "title": "The preflight for test or production",
+      "controls": [
+        "CM-3"
+      ],
+      "ksis": [
+        "KSI-CMT-LMC"
+      ]
+    },
+    "SCHEDULEDRUN": {
+      "script": "deploy/Invoke-TsScheduledRun.ps1",
+      "title": "The scheduled reassessment",
+      "controls": [
+        "CA-7",
+        "CM-3"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC",
+        "KSI-CMT-LMC"
+      ]
+    }
+  },
+  "stages": {
+    "test": [
+      "PREFLIGHT",
+      "EXPORT",
+      "INVENTORY",
+      "AUTHORIZATION",
+      "SCHEDULEDRUN"
+    ],
+    "production": [
+      "PREFLIGHT",
+      "EXPORT",
+      "INVENTORY",
+      "AUTHORIZATION",
+      "REASSESS",
+      "SCHEDULEDRUN"
+    ]
+  }
+}

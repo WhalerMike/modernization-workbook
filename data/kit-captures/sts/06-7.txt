@@ -1,0 +1,9 @@
+PS> Get-Content "$Run/decision/decision-numbers.md"
+# Numbers for the selection decision record: Endpoint detection
+
+From the coverage and pilot runs, as of 2026-08-10T12:00:00Z. Copy them into the record. The decision, the best argument for the other option and the signatures are the agency's.
+
+| Tool | Musts missed | Coverage | Analyst hours | Cost |
+|---|---|---|---|---|
+| owned-edr | EDR-3 | 91.6% | 11.5 | 33200 |
+| current-edr | EDR-1 | 83.3% | 12.0 | 77000 |

@@ -616,6 +616,12 @@ bundles:
     root: docs/project-plans/developer-workbooks/information-protection
     warn_unlisted: ["*.md"]
     pages: [index.md, "[0-9][0-9]-*.md"]
+  - output: building-security-tool-selection-bundle.docx
+    title: "Building Security Tool Selection"
+    subtitle: "A developer workbook — Federal Modernization Workbook, combined edition"
+    root: docs/project-plans/developer-workbooks/security-tool-selection
+    warn_unlisted: ["*.md"]
+    pages: [index.md, "[0-9][0-9]-*.md"]
   - output: building-global-secure-access-bundle.docx
     title: "Building Global Secure Access"
     subtitle: "A developer workbook — Federal Modernization Workbook, combined edition"

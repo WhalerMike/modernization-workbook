@@ -1,0 +1,67 @@
+{
+  "_comment": "A fictional requirement record. The pass marks are examples, not federal values.",
+  "function": "endpoint-detection",
+  "owner": "SOC lead",
+  "platforms": {
+    "Windows Server": 4,
+    "Windows": 6,
+    "Linux": 2
+  },
+  "evidence": "Device ID, user, time in UTC, rule and severity, as JSON, to the SIEM",
+  "exit": "Alerts and custom rules, as JSON or CSV",
+  "requirements": [
+    {
+      "id": "EDR-1",
+      "type": "must",
+      "kind": "coverage",
+      "text": "Report from every in-scope server and workstation",
+      "source": "SI-4; OMB M-22-09",
+      "test": "Coverage comparison",
+      "passMark": 90
+    },
+    {
+      "id": "EDR-2",
+      "type": "must",
+      "kind": "detection",
+      "text": "Alert on each agreed test technique",
+      "source": "SI-4",
+      "test": "Test run",
+      "passMark": "every technique"
+    },
+    {
+      "id": "EDR-3",
+      "type": "must",
+      "kind": "timed",
+      "text": "Isolate a device on an analyst's order, in minutes",
+      "source": "IR-4",
+      "test": "Timed drill",
+      "passMark": 15
+    },
+    {
+      "id": "EDR-4",
+      "type": "must",
+      "kind": "check",
+      "text": "Send alerts to the SIEM with the device ID",
+      "source": "AU-6",
+      "test": "Follow one test alert",
+      "passMark": "arrives"
+    },
+    {
+      "id": "EDR-5",
+      "type": "should",
+      "kind": "coverage",
+      "text": "Cover Linux servers with the same console",
+      "source": "Agency risk R-12",
+      "test": "Coverage by platform",
+      "passMark": 100,
+      "platforms": [
+        "Linux"
+      ]
+    }
+  ],
+  "signed": {
+    "ciso": "CISO, Contoso",
+    "platformOwner": "Endpoint platform owner, Contoso",
+    "on": "2026-06-08"
+  }
+}

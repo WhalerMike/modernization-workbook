@@ -1,0 +1,2 @@
+id,requirement,tool,compensatingControl,disposition,owner,approver,reviewBy
+<gap id>,<requirement id>,<short id>,<compensating control>,<specialist | accept | wait>,<owner role>,<approver role>,<yyyy-mm-dd>

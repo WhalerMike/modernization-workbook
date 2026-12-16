@@ -1,0 +1,5 @@
+rule,lastAlert,decision,reason,testedOn
+Credential dump by unsigned process,2026-08-02,keep,,2026-09-10
+Service installed remotely,2026-07-19,change,Field names differ,2026-09-10
+Macro starts a shell,2026-06-28,keep,,
+Legacy toolbar found,2024-03-11,drop,No alert in two years,

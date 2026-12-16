@@ -49,6 +49,7 @@ WORKBOOKS = {
     "azs": ("docs/project-plans/developer-workbooks/azure-security", "examples/azure-security"),
     "dc": ("docs/project-plans/developer-workbooks/daily-checks", "examples/daily-checks-workbook"),
     "ip": ("docs/project-plans/developer-workbooks/information-protection", "examples/information-protection"),
+    "sts": ("docs/project-plans/developer-workbooks/security-tool-selection", "examples/security-tool-selection"),
     "sql": ("docs/project-plans/developer-workbooks/sql-server-identity", "examples/sql-server-identity"),
     "am": ("docs/project-plans/developer-workbooks/application-modernization", "examples/app-modernization"),
     "hr": ("docs/project-plans/developer-workbooks/hr-driven-identity", "examples/hr-lifecycle"),

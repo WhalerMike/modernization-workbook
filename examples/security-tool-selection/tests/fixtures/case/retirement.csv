@@ -1,0 +1,9 @@
+kind,item,doneOn,evidence
+agent,Endpoint agent on every device,2026-10-02,software-after.csv
+exclusion,Antivirus exclusions made for the old agent,2026-10-05,CHG-LAB-0027
+account,svc-fabrikam-deploy,2026-10-06,CHG-LAB-0028
+key,API key for the ticketing connector,,
+firewall,Outbound rule to the vendor console,2026-10-06,
+connector,Old tool's SIEM connector,2026-10-06,CHG-LAB-0028
+data,Vendor's deletion confirmation,2026-10-20,letter-2026-10-20.pdf
+contract,Notice of non-renewal,2026-09-28,contract file

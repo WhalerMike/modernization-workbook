@@ -1,0 +1,10 @@
+PS> ./Invoke-TsCaseRun.ps1 -SettingsPath tests/fixtures/settings.lab.json -SnapshotPath tests/fixtures/snapshots/2026-06-22 -RunRoot "$Run/case" -EvidencePath "$Run/evidence" -AsOf 2026-10-30T12:00:00Z
+inventory      Fail      2 fail  0001
+requirement    Pass      0 fail  0002
+authorization  Pass      0 fail  0003
+coverage       Fail      1 fail  0004
+pilot          Fail      2 fail  0005
+decision       Pass      0 fail  0006
+change         Fail      3 fail  0007
+retirement     Fail      3 fail  0008
+reassess       Not yet   0 fail        waiting for: an approved snapshot

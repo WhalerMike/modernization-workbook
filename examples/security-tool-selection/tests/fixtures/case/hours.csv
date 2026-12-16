@@ -1,0 +1,11 @@
+date,analyst,tool,hours
+2026-06-23,analyst-1,owned-edr,3
+2026-06-23,analyst-1,current-edr,1
+2026-06-30,analyst-1,owned-edr,2.5
+2026-06-30,analyst-1,current-edr,1.5
+2026-07-07,analyst-1,owned-edr,4
+2026-07-07,analyst-1,current-edr,3
+2026-07-07,analyst-2,current-edr,3
+2026-07-21,analyst-1,owned-edr,2
+2026-07-21,analyst-1,current-edr,2
+2026-07-21,analyst-2,current-edr,1.5

@@ -1,0 +1,26 @@
+{
+  "_comment": "One record per function. kind is coverage (passMark is a percent), detection, timed (passMark is minutes) or check. Name no product or vendor.",
+  "function": "<function-id>",
+  "owner": "<role>",
+  "platforms": {
+    "<platform>": 0
+  },
+  "evidence": "<fields, format, destination>",
+  "exit": "<data and rules the agency must be able to export, and the format>",
+  "requirements": [
+    {
+      "id": "<ID>",
+      "type": "must",
+      "kind": "coverage",
+      "text": "<what it must do>",
+      "source": "<control, memorandum or signed risk>",
+      "test": "<test>",
+      "passMark": "<value>"
+    }
+  ],
+  "signed": {
+    "ciso": "<role>",
+    "platformOwner": "<role>",
+    "on": "<yyyy-mm-dd>"
+  }
+}
