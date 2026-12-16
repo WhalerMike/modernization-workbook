@@ -254,3 +254,16 @@ Phase 4 follow-ups 1 and 2 and the conventions for the seven phases. ES-005 move
 | P4-5 | Audit 30 days, warn 14 days, block for every rule; help-desk staffing for warn; rollback one stage | ES-005; hardening rollout | restated-as-design (matches the Defender XDR guide's Gate 4 ring table) | program design; docs/books/guides/defender-xdr-implementation.md#step-4-attack-surface-reduction | Nov 11, 2026 |
 | P4-6 | GCC is the commercial instance | Migration control states, Applies | verified (new footnote c08-p4-gov) | Learn, Intune service description for US Government, https://learn.microsoft.com/intune/fundamentals/government-service | Nov 11, 2026 |
 | P4-9 | Migration rings, exit criteria, backout triggers, owners, evidence | Migration control states | restated-as-design | program design | Nov 11, 2026 |
+
+## CIS Benchmarks for Windows 11, Intune and Edge, added December 16, 2026
+
+Search of `docs/` and `data/` first: no page covered these benchmarks or the Intune CIS audit baseline. No benchmark PDF was downloaded and no benchmark text is quoted or paraphrased.
+
+| # | Claim (short) | Verdict | Source |
+|---|---|---|---|
+| 1 | Versions: Intune for Windows 11 5.0.1; Windows 11 Enterprise 5.1.1; Intune for Edge 1.0.0; Edge 5.0.1; Intune for Office 1.1.0; Intune Defender Antivirus 1.0.1 | verified | CIS Benchmarks list |
+| 2 | CIS audit baseline: preview, audit only, benchmark 5.0.0, 404 settings, no subset, no actual values, 24 hours or longer, Advanced Analytics | verified | Learn, cis-audit-baseline |
+| 3 | GCC support | open: the page names no cloud; the chapter says to confirm in the tenant | Learn, cis-audit-baseline |
+| 4 | Microsoft baselines aren't one to one with CIS; auditing doesn't certify compliance | verified | Learn, security baselines overview, Q & A |
+| 5 | Which benchmark to use when; one enforcing baseline with CIS as a test | restated-as-design | Program design; CM-6 |
+| 6 | CIS terms restrict reposting and compliance-level claims | verified | CIS terms of use |
