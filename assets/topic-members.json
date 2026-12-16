@@ -1233,6 +1233,10 @@
    "title": "Global Secure Access"
   },
   {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  },
+  {
    "id": "defender-xdr",
    "title": "Defender XDR"
   },
@@ -1247,11 +1251,19 @@
    "title": "Provider Notices"
   },
   {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  },
+  {
    "id": "defender-xdr",
    "title": "Defender XDR"
   }
  ],
  "docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  },
   {
    "id": "security-tool-selection",
    "title": "Security Tool Selection"
@@ -1299,17 +1311,29 @@
  ],
  "docs/books/b12-security-operations/10-who-runs-security-operations.md": [
   {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  },
+  {
    "id": "defender-xdr",
    "title": "Defender XDR"
   }
  ],
  "docs/books/b12-security-operations/11-detection-engineering-and-response.md": [
   {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  },
+  {
    "id": "defender-xdr",
    "title": "Defender XDR"
   }
  ],
  "docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  },
   {
    "id": "security-tool-selection",
    "title": "Security Tool Selection"
@@ -1330,6 +1354,10 @@
   }
  ],
  "docs/books/b12-security-operations/appendix-b-identity-and-application-detections.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
+  },
   {
    "id": "defender-xdr",
    "title": "Defender XDR"
@@ -2325,6 +2353,12 @@
   {
    "id": "security-tool-selection",
    "title": "Security Tool Selection"
+  }
+ ],
+ "docs/books/guides/sentinel-implementation.md": [
+  {
+   "id": "microsoft-sentinel",
+   "title": "Microsoft Sentinel"
   }
  ],
  "docs/books/guides/service-account-migration.md": [

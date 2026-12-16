@@ -28,7 +28,7 @@ groups:
         page: docs/books/guides/msa-request-pack.md#msa-standard
   - title: "2. Deadlines already running"
     reason: "M-26-14 logging Level 1 by December 18, 2026 and Level 2 by February 16, 2027; BOD 26-04 by December 7, 2026; FedRAMP's Consolidated Rules from January 1, 2027; BOD 26-02 edge devices by February 5, 2027."
-    topics: [defender-xdr, daily-checks-dashboard, azure-security, zero-trust-assessment, provider-notices, network-sd-wan, security-tool-selection]
+    topics: [defender-xdr, microsoft-sentinel, daily-checks-dashboard, azure-security, zero-trust-assessment, provider-notices, network-sd-wan, security-tool-selection]
   - title: "3. Migrate identities, devices and access"
     reason: "Roadmap Phases 2 and 3 (weeks 9 to 36). Windows Server 2016 reaches end of support on January 12, 2027."
     topics: [attribute-driven-migration, endpoints, data-platform, global-secure-access, ticket-to-machine, help-desk-automation]
