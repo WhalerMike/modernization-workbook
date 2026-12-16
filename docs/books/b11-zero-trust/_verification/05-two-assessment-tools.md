@@ -95,3 +95,9 @@ The workbook targets FedRAMP Moderate civilian agencies. Framing that read as Hi
 | Before | After | Check |
 |---|---|---|
 | Link text "Vol VII Book 02 of the Federal Compliance series" | Link text is Book 15 Chapter 08's title; the old label stays in brackets | Decision of Nov 8, 2026; title read from b15-day2-operations/08-control-automation-m365-and-azure.md |
+
+## Required Configurations update, checked December 16, 2026
+
+CISA updated the BOD 25-01 Required Configurations page on December 11, 2026: 56 Microsoft 365 policies, the same IDs ScubaGear 2.0.0 marks as required. The full check is in the [Book 11, Chapter 04 log](04-scuba-and-bod-25-01.md).
+
+Updated: 22 of 34 Entra ID policies on CISA's list (was 20); 26 of 56 mandatory Microsoft 365 policies in Exchange Online, Teams, SharePoint and Power Platform (was 22 of 50; 10+4+8+4); the tool and the list now agree.

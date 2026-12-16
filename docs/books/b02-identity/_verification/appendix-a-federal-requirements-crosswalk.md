@@ -81,3 +81,9 @@ Microsoft Learn pages listed as covered but uncited for this appendix were read 
 | # | Claim (short) | Where | Verdict | Source |
 |---|---|---|---|---|
 | R1 | AUs and scoped roles carry OU delegation; policy targeting moves to groups | Contract requirement 2 | restated-as-design (was "replace delegation through OUs") | Program design; Chapter 05 |
+
+## Required Configurations update, checked December 16, 2026
+
+CISA updated the BOD 25-01 Required Configurations page on December 11, 2026: 56 Microsoft 365 policies, the same IDs ScubaGear 2.0.0 marks as required. The full check is in the [Book 11, Chapter 04 log](../../b11-zero-trust/_verification/04-scuba-and-bod-25-01.md).
+
+Updated: 22 mandatory Entra ID policies (was 20); MS.AAD.3.2v2 replaces 3.2v1; MS.AAD.3.5v2 and MS.AAD.9.1v1 added.

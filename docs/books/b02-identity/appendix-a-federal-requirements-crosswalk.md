@@ -118,7 +118,7 @@ Notes on the rows that the Active Directory estate changes most:
 
 - **Password expiration is disabled.** For users in scope of password hash synchronization, the cloud password is set to never expire by default, and the on-premises password policy still governs the password itself.[^aA-phs] Meeting the SCuBA policy for synced users means changing the on-premises policy too, which is why this row is hybrid-touching.
 - **Use cloud authentication.** Microsoft's reasoning is that an on-premises federation server is a central point an attacker can use to forge tokens and pivot into the cloud; the remediation is migrating from federation to password hash synchronization or another cloud method.[^aA-zt-identities] For a federated agency, that is a domain-by-domain migration, not a toggle.
-- **Phishing-resistant authentication.** OMB M-22-09 requires agency staff to use phishing-resistant multifactor authentication.[^aA-m2209] SCuBA makes it mandatory for all users (MS.AAD.3.1v1), with an alternative MFA method required in the meantime (MS.AAD.3.2v1).[^aA-bod-required] Entra certificate-based authentication with PIV, FIDO2 security keys, and Windows Hello for Business are the qualifying methods Microsoft lists for M-22-09; Microsoft Authenticator alone isn't phishing-resistant.[^aA-ms-m2209]
+- **Phishing-resistant authentication.** OMB M-22-09 requires agency staff to use phishing-resistant multifactor authentication.[^aA-m2209] SCuBA makes it mandatory for all users (MS.AAD.3.1v1), and separately requires MFA of some kind for all users (MS.AAD.3.2v2), which covers the time until then.[^aA-bod-required] Entra certificate-based authentication with PIV, FIDO2 security keys, and Windows Hello for Business are the qualifying methods Microsoft lists for M-22-09; Microsoft Authenticator alone isn't phishing-resistant.[^aA-ms-m2209]
 - **The source's control names.** Several names in the source material were shortened ("All privileged role assignments are just-in-time"). The table uses Microsoft's current wording so assessment output joins cleanly.
 
 ## Sequencing
@@ -141,18 +141,20 @@ CISA issued Binding Operational Directive 25-01, *Implementing Secure Practices 
 
 : BOD 25-01 required actions {.striped .hover}
 
-The directive distinguishes mandatory "shall" policies from recommended "should" policies, which are left to the agency.[^aA-bod2501] For Microsoft Entra ID, the Required Configurations page lists twenty mandatory policies, from blocking legacy authentication (MS.AAD.1.1v1) through alerting on Global Administrator activation (MS.AAD.7.8v1).[^aA-bod-required] Policies the crosswalk table doesn't already show:
+The directive distinguishes mandatory "shall" policies from recommended "should" policies, which are left to the agency.[^aA-bod2501] For Microsoft Entra ID, the Required Configurations page lists twenty-two mandatory policies as of its December 11, 2026 update, from blocking legacy authentication (MS.AAD.1.1v1) through blocking risky AI agents (MS.AAD.9.1v1).[^aA-bod-required] Policies the crosswalk table doesn't already show:
 
 | SCuBA policy | Requirement (paraphrased) |
 |---|---|
-| MS.AAD.3.2v1 | If phishing-resistant MFA isn't yet enforced, enforce an alternative MFA method for all users. ScubaGear 2.0.0 checks this as MS.AAD.3.2v2, "MFA shall be enforced for all users"[^aA-scuba-32v2] |
+| MS.AAD.3.2v2 | Enforce MFA for all users. Until December 11, 2026 the list had MS.AAD.3.2v1, an alternative MFA method where phishing-resistant MFA wasn't yet enforced[^aA-scuba-32v2] |
 | MS.AAD.3.3v2 | If Microsoft Authenticator is enabled, show login context information |
 | MS.AAD.3.4v1 | Set the Authentication Methods Manage Migration feature to Migration Complete |
+| MS.AAD.3.5v2 | Disable SMS, voice call and email one-time passcodes as authentication methods (added to the list December 11, 2026) |
 | MS.AAD.7.1v1 | Assign the Global Administrator role to between two and eight users |
 | MS.AAD.7.2v1 | Give privileged users finer-grained roles instead of Global Administrator |
 | MS.AAD.7.5v1 | Don't provision highly privileged roles outside a privileged access management system |
 | MS.AAD.7.7v1 | Alert on eligible and active highly privileged role assignments |
 | MS.AAD.7.8v1 | Alert when a user activates the Global Administrator role |
+| MS.AAD.9.1v1 | Block risky AI agents (added to the list December 11, 2026; [Book 17, Chapter 06](../b17-ai-identity/06-credentials-and-least-privilege.md#enforcing-the-order)) |
 
 : Remaining BOD 25-01 mandatory Entra ID policies {.striped .hover}
 
@@ -254,8 +256,8 @@ The specification supports account management, access enforcement, and continuou
 [^aA-configure-security]: Microsoft Learn, "Configure Microsoft Entra for increased security (Preview)," <https://learn.microsoft.com/entra/fundamentals/configure-security> (accessed Oct 20, 2026).
 [^aA-gsa-limits]: Microsoft Learn, "Known limitations for Global Secure Access," section "Global Secure Access In Government Cloud limitations," <https://learn.microsoft.com/entra/global-secure-access/reference-current-known-limitations> (accessed Oct 20, 2026).
 [^aA-gcc-entra]: Microsoft Learn, "Dynamics 365 US Government," <https://learn.microsoft.com/power-platform/admin/microsoft-dynamics-365-government> (accessed Oct 20, 2026). The page says GCC uses the public Microsoft Entra ID service.
-[^aA-scuba-32v2]: Cybersecurity and Infrastructure Security Agency, ScubaGear Microsoft Entra ID secure configuration baseline (`aad.md`, released with ScubaGear v2.0.0 on October 22, 2026), policy MS.AAD.3.2v2, last modified February 2026, <https://github.com/cisagov/ScubaGear/blob/main/PowerShell/ScubaGear/baselines/aad.md> (accessed Oct 25, 2026). The BOD 25-01 Required Configurations page still lists MS.AAD.3.2v1 on that date.
-[^aA-bod-required]: Cybersecurity and Infrastructure Security Agency, "BOD 25-01: Implementing Secure Practices for Cloud Services Required Configurations," <https://www.cisa.gov/resources-tools/services/bod-25-01-implementing-secure-practices-cloud-services-required-configurations> (accessed Oct 20, 2026).
+[^aA-scuba-32v2]: Cybersecurity and Infrastructure Security Agency, ScubaGear Microsoft Entra ID secure configuration baseline (`aad.md`, released with ScubaGear v2.0.0 on October 22, 2026), policy MS.AAD.3.2v2, last modified February 2026, <https://github.com/cisagov/ScubaGear/blob/main/PowerShell/ScubaGear/baselines/aad.md> (accessed Oct 25, 2026). The BOD 25-01 Required Configurations page listed MS.AAD.3.2v1 on that date and has listed MS.AAD.3.2v2 since December 11, 2026.
+[^aA-bod-required]: Cybersecurity and Infrastructure Security Agency, "BOD 25-01: Implementing Secure Practices for Cloud Services Required Configurations," <https://www.cisa.gov/resources-tools/services/bod-25-01-implementing-secure-practices-cloud-services-required-configurations>, updated December 11, 2026 (accessed Dec 16, 2026).
 [^aA-phs]: Microsoft Learn, "Implement password hash synchronization with Microsoft Entra Connect Sync," <https://learn.microsoft.com/entra/identity/hybrid/connect/how-to-connect-password-hash-synchronization> (accessed Oct 20, 2026).
 [^aA-zt-identities]: Microsoft Learn, "Configure Microsoft Entra for Zero Trust: Protect identities and secrets," <https://learn.microsoft.com/entra/fundamentals/zero-trust-protect-identities> (accessed Oct 20, 2026).
 [^aA-m2209]: Office of Management and Budget, M-22-09, *Moving the U.S. Government Toward Zero Trust Cybersecurity Principles*, January 26, 2022, <https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/01/M-22-09.pdf> (accessed Oct 20, 2026).

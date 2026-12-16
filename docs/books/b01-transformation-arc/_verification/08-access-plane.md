@@ -98,3 +98,9 @@ Editor W4. Verified October 21, 2026. Sources: the series chapter as copied in (
 | # | Claim | Where | Verdict | Source |
 |---|---|---|---|---|
 | C1 | Emergency access accounts: the program standard is two accounts | §Privileged access (two mechanisms and two special populations) | corrected (Old: "at least two". New: "two", matching the standard in Book 04 Chapter 04 and Book 02 Chapter 09; "at least two" remains Microsoft's wording where Book 01 attributes it to Microsoft) | Book 04 Chapter 04 §Emergency access accounts; Microsoft Learn, "Manage emergency access accounts in Microsoft Entra ID" |
+
+## Required Configurations update, checked December 16, 2026
+
+CISA updated the BOD 25-01 Required Configurations page on December 11, 2026: 56 Microsoft 365 policies, the same IDs ScubaGear 2.0.0 marks as required. The full check is in the [Book 11, Chapter 04 log](../../b11-zero-trust/_verification/04-scuba-and-bod-25-01.md).
+
+Corrected: MS.AAD.3.5v2 (SMS, voice and email one-time passcodes disabled) is now on the mandatory list. This supersedes row 25.

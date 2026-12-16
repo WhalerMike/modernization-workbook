@@ -93,3 +93,9 @@ Pages read on 2026-11-09 through the Microsoft Learn documentation service. Adde
 | L3 | Keep production isolated from test and pre-production; guest access limited to approved tenants; protected actions for Conditional Access, cross-tenant access settings and other high-impact tasks | Same | verified | `c06-ms-tenants` |
 | L4 | GA activation requires approval; no standing GA access to Azure subscriptions; app and service principal creation restricted to privileged users; workload identities not assigned privileged roles | Same | verified | `c06-ms-engineering`, Learn "Protect engineering systems" (read Nov 9, 2026) |
 | L5 | Unmanaged tenants and deployment pipelines belong in the one inventory and under the Tier 0 controls | Same | restated-as-design | Program design, tied to the chapter's inventory and unification-layer sections |
+
+## Required Configurations update, checked December 16, 2026
+
+CISA updated the BOD 25-01 Required Configurations page on December 11, 2026: 56 Microsoft 365 policies, the same IDs ScubaGear 2.0.0 marks as required. The full check is in the [Book 11, Chapter 04 log](04-scuba-and-bod-25-01.md).
+
+Updated: the Microsoft 365 product list names Security Suite, which replaced Defender on CISA's page.

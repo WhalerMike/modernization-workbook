@@ -71,3 +71,9 @@ Checked October 21, 2026 by writer W1. Sources: `docs/whitepapers/zero-trust-who
 | # | Claim (short) | Where | Verdict | Source |
 |---|---|---|---|---|
 | R1 | Tool overlap: was "Mostly Entra identity" | comparison table | corrected (consistency) | Aligned with Ch05 lines 68-72 (Defender threat policies added in Zero Trust Assessment 3.1.0, cited there); links Ch05; no new external claim beyond Ch05's cited fact |
+
+## Required Configurations update, checked December 16, 2026
+
+CISA updated the BOD 25-01 Required Configurations page on December 11, 2026: 56 Microsoft 365 policies, the same IDs ScubaGear 2.0.0 marks as required. The full check is in the [Book 11, Chapter 04 log](04-scuba-and-bod-25-01.md).
+
+Updated: the `c01-scuba-req` footnote names Security Suite, which replaced Defender on CISA's page.

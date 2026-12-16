@@ -269,3 +269,9 @@ New subsections "Privileged sessions" (after Wave 2) and "The policy design matr
 | # | Change | Where | Verdict | Source |
 |---|---|---|---|---|
 | CSA-1 | CA030 to CA032: each policy lists its environment's applications by name until a tenant check confirms custom security attributes in GCC | see the change | changed *(design guidance)* | WD-176; Mike, November 25, 2026 |
+
+## Required Configurations update, checked December 16, 2026
+
+CISA updated the BOD 25-01 Required Configurations page on December 11, 2026: 56 Microsoft 365 policies, the same IDs ScubaGear 2.0.0 marks as required. The full check is in the [Book 11, Chapter 04 log](../../b11-zero-trust/_verification/04-scuba-and-bod-25-01.md).
+
+Updated: MS.AAD.3.2v2 replaces 3.2v1; MS.AAD.9.1v1 added as a required Conditional Access item, with its home in Book 17, Chapter 06.

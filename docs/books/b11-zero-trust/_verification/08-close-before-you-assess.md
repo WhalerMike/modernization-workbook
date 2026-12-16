@@ -112,3 +112,9 @@ Full read of the page, top to bottom, after the first reader covered it by diff.
 ## Zero Trust closure, Phase 4, November 11, 2026
 
 Added `#finding-families`, a map from each Zero Trust assessment finding family (closure-map rows CM-01 to CM-15) to the pages that carry its closure content. Links only; no new claim.
+
+## Required Configurations update, checked December 16, 2026
+
+CISA updated the BOD 25-01 Required Configurations page on December 11, 2026: 56 Microsoft 365 policies, the same IDs ScubaGear 2.0.0 marks as required. The full check is in the [Book 11, Chapter 04 log](04-scuba-and-bod-25-01.md).
+
+Updated: CISA's list now names MS.EXO.2.2v3 (soft or hard fail), replacing MS.EXO.2.2v2. This supersedes the October 26 row 1.
