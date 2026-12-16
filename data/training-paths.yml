@@ -167,6 +167,14 @@ paths:
         about: one Office macro followed through the nine chapters
     why: Detection and response on the clients and servers the earlier paths moved
 
+  - key: sen
+    name: Microsoft Sentinel
+    page: docs/training/microsoft-sentinel/index.md
+    modules: docs/training/microsoft-sentinel/[0-9][0-9]-*.md
+    video: B12_Security_Operations_Narrated
+    about: what a security operations center has to see and prove, and where a SIEM fits
+    why: Brings the logs of every earlier path into one place where a tested rule reads them
+
   - key: ip
     name: Information Protection
     page: docs/training/information-protection/index.md

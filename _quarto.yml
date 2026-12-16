@@ -427,6 +427,10 @@ website:
           href: docs/training/defender-xdr/index.md
           contents:
             - auto: "docs/training/defender-xdr/*.md"
+        - section: "Microsoft Sentinel learning path"
+          href: docs/training/microsoft-sentinel/index.md
+          contents:
+            - auto: "docs/training/microsoft-sentinel/*.md"
         - section: "Information Protection learning path"
           href: docs/training/information-protection/index.md
           contents:

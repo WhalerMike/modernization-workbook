@@ -793,6 +793,13 @@ resources:
     evidence:
       "Microsoft": "docs/training/platform-host/02-building-the-lab-host.md:69 — Windows Server 2025, IIS and the Gitea service"
     note: "Gitea not in the vocabulary."
+  docs/training/microsoft-sentinel/index.md:
+    title: "Learning path: Microsoft Sentinel"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: high
+    evidence:
+      "Microsoft": "docs/training/microsoft-sentinel/01-what-exists-and-what-should.md:64 — Connect-AzAccount -Environment AzureCloud"
   docs/training/security-tool-selection/index.md:
     title: "Learning path: Security Tool Selection"
     platforms: ["Microsoft"]

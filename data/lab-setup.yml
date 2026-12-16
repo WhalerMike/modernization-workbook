@@ -123,7 +123,7 @@ kits:
   microsoft-sentinel-code/microsoft-sentinel:
     folder: microsoft-sentinel-code\microsoft-sentinel
     requires: examples/microsoft-sentinel/powershell/SentinelOps/SentinelOps.psm1
-    code: docs/project-plans/developer-workbooks/microsoft-sentinel/index.md#get-the-code
+    code: docs/training/microsoft-sentinel/index.md#get-the-code
     data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
   security-tool-selection-code/security-tool-selection:
     folder: security-tool-selection-code\security-tool-selection

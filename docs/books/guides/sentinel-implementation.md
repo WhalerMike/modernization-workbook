@@ -77,7 +77,7 @@ An implementation guide is finished when it has its deck series, developer workb
 |---|---|
 | This guide | Draft, December 16, 2026; waiting for the editor's review |
 | Developer workbook and kit | Draft, December 16, 2026: [*Building Microsoft Sentinel*](../../project-plans/developer-workbooks/microsoft-sentinel/index.md), nine chapters with labs, and the kit [`examples/microsoft-sentinel`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/microsoft-sentinel) |
-| Training path | Planned |
+| Training path: [Microsoft Sentinel](../../training/microsoft-sentinel/index.md), five modules | Draft, December 16, 2026; waiting for the editor's review |
 | Narrated decks | Planned |
 
 : The guide's pieces {.striped .hover}
@@ -199,6 +199,9 @@ Learn's availability page also has an *Azure commercial* column, which is the on
 ## Try it: G1 Record what exists
 - **On a laptop, no tenant:** [Chapter 01, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/01-what-the-workspace-holds.md#lab-1-fixtures-no-tenant) of *What the Workspace Holds*
 - **In a test workspace:** [Chapter 01, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/01-what-the-workspace-holds.md#lab-2-a-test-workspace)
+- **On a laptop, no tenant:** [Chapter 02, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/02-the-source-register.md#lab-1-fixtures-no-tenant) of *The Source Register*
+- **In your own register:** [Chapter 02, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/02-the-source-register.md#lab-2-your-own-register)
+- **As training:** [Module 1: What exists, and what should](../../training/microsoft-sentinel/01-what-exists-and-what-should.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -238,7 +241,6 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 3. Set the days with the records officer. Six months searchable and one year retrievable is M-26-14's floor; the records schedule may ask for more ([Book 12, Chapter 12](../b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md#retention-tiers-and-tamper-protected-copies)). The 1,095 days above is only an example.
 4. Do the privacy review before connecting a source, not after ([Book 12, Chapter 10](../b12-security-operations/10-who-runs-security-operations.md)).
 5. Save the approved file as `source-register.csv` in the evidence folder.
-
 6. Check the file with the kit: `Invoke-SnRegister` looks at every row and all ten activities ([*Building Microsoft Sentinel*, Chapter 02](../../project-plans/developer-workbooks/microsoft-sentinel/02-the-source-register.md)).
 
 **Done when.** The CISO has approved the register, and every row has an owner.
@@ -254,8 +256,11 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 
 ::: {.callout-tip}
 ## Try it: G2 Plan each source
+- **On a laptop, no tenant:** [Chapter 01, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/01-what-the-workspace-holds.md#lab-1-fixtures-no-tenant) of *What the Workspace Holds*
+- **In a test workspace:** [Chapter 01, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/01-what-the-workspace-holds.md#lab-2-a-test-workspace)
 - **On a laptop, no tenant:** [Chapter 02, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/02-the-source-register.md#lab-1-fixtures-no-tenant) of *The Source Register*
 - **In your own register:** [Chapter 02, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/02-the-source-register.md#lab-2-your-own-register)
+- **As training:** [Module 1: What exists, and what should](../../training/microsoft-sentinel/01-what-exists-and-what-should.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -302,6 +307,9 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 ## Try it: G3 Connect sources and prove delivery
 - **On a laptop, no tenant:** [Chapter 03, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/03-proving-delivery.md#lab-1-fixtures-no-tenant) of *Proving Delivery*
 - **In a test workspace:** [Chapter 03, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/03-proving-delivery.md#lab-2-a-test-workspace)
+- **On a laptop, no tenant:** [Chapter 04, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/04-retention-and-tiers.md#lab-1-fixtures-no-tenant) of *Retention and Tiers*
+- **In a test workspace:** [Chapter 04, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/04-retention-and-tiers.md#lab-2-a-test-workspace)
+- **As training:** [Module 2: Delivery and retention](../../training/microsoft-sentinel/02-delivery-and-retention.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -338,7 +346,7 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
     $plan   = Import-Csv "<evidence-folder>/source-register.csv"
     $tables = Get-AzOperationalInsightsTable -ResourceGroupName '<resource-group>' -WorkspaceName '<workspace-name>'
     $report = foreach ($row in $plan) {
-      $table = $tables | Where-Object TableName -eq $row.Table
+      $table = $tables | Where-Object { $_.Name, $_.TableName -contains $row.Table }
       [pscustomobject]@{
         Table         = $row.Table
         Plan          = $table.Plan
@@ -374,8 +382,11 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 
 ::: {.callout-tip}
 ## Try it: G4 Set retention and tiers
+- **On a laptop, no tenant:** [Chapter 03, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/03-proving-delivery.md#lab-1-fixtures-no-tenant) of *Proving Delivery*
+- **In a test workspace:** [Chapter 03, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/03-proving-delivery.md#lab-2-a-test-workspace)
 - **On a laptop, no tenant:** [Chapter 04, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/04-retention-and-tiers.md#lab-1-fixtures-no-tenant) of *Retention and Tiers*
 - **In a test workspace:** [Chapter 04, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/04-retention-and-tiers.md#lab-2-a-test-workspace)
+- **As training:** [Module 2: Delivery and retention](../../training/microsoft-sentinel/02-delivery-and-retention.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -512,6 +523,7 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 ## Try it: G5 Deploy rules as code
 - **On a laptop, no tenant:** [Chapter 05, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/05-rules-as-code.md#lab-1-fixtures-no-tenant) of *Rules as Code*
 - **In a test workspace:** [Chapter 05, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/05-rules-as-code.md#lab-2-a-test-workspace)
+- **As training:** [Module 3: Rules as code](../../training/microsoft-sentinel/03-rules-as-code.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -560,6 +572,9 @@ Sentinel's bill comes mostly from how much data arrives and how long it stays. C
 ## Try it: G6 Control the cost
 - **On a laptop, no tenant:** [Chapter 06, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/06-cost-without-blind-spots.md#lab-1-fixtures-no-tenant) of *Cost Without Blind Spots*
 - **In a test workspace:** [Chapter 06, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/06-cost-without-blind-spots.md#lab-2-a-test-workspace)
+- **On a laptop, no tenant:** [Chapter 07, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/07-the-move-to-the-defender-portal.md#lab-1-fixtures-no-tenant) of *The Move to the Defender Portal*
+- **In a test workspace:** [Chapter 07, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/07-the-move-to-the-defender-portal.md#lab-2-a-test-workspace)
+- **As training:** [Module 4: Cost and the portal move](../../training/microsoft-sentinel/04-cost-and-the-portal-move.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -643,8 +658,11 @@ After **March 31, 2027**, Sentinel is supported only in the Defender portal. The
 
 ::: {.callout-tip}
 ## Try it: G7 Move to the Defender portal
+- **On a laptop, no tenant:** [Chapter 06, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/06-cost-without-blind-spots.md#lab-1-fixtures-no-tenant) of *Cost Without Blind Spots*
+- **In a test workspace:** [Chapter 06, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/06-cost-without-blind-spots.md#lab-2-a-test-workspace)
 - **On a laptop, no tenant:** [Chapter 07, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/07-the-move-to-the-defender-portal.md#lab-1-fixtures-no-tenant) of *The Move to the Defender Portal*
 - **In a test workspace:** [Chapter 07, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/07-the-move-to-the-defender-portal.md#lab-2-a-test-workspace)
+- **As training:** [Module 4: Cost and the portal move](../../training/microsoft-sentinel/04-cost-and-the-portal-move.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -706,6 +724,7 @@ Detections decay: sources go quiet, queries break and thresholds stop making sen
 - **In a test workspace:** [Chapter 08, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/08-operating-and-evidence.md#lab-2-a-test-workspace)
 - **On a laptop, no tenant:** [Chapter 09, Lab 1](../../project-plans/developer-workbooks/microsoft-sentinel/09-deploying-to-test-and-production.md#lab-1-fixtures-no-tenant) of *Deploying to Test and Production*
 - **In a test workspace:** [Chapter 09, Lab 2](../../project-plans/developer-workbooks/microsoft-sentinel/09-deploying-to-test-and-production.md#lab-2-a-test-workspace)
+- **As training:** [Module 5: The monthly run and its evidence](../../training/microsoft-sentinel/05-the-monthly-run-and-its-evidence.md), with a knowledge check
 :::
 
 <!-- labs:end -->

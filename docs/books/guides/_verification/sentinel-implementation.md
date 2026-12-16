@@ -38,6 +38,7 @@ Sources are the guide's footnotes.
 | 19 | Primary workspace behavior | G7 | verified | sen-multi | Dec 16, 2026 |
 | 20 | Onboarding roles; offboarding disconnects the Defender XDR connector | G7 | verified | sen-onb | Dec 16, 2026 |
 | 21 | Option to retain Sentinel incident creation behavior | G7 | verified | sen-group | Dec 16, 2026 |
+| 9a | A table object's name property is `Name` in Learn's API reference and the module's source; one printed example on Learn shows `TableName`. The G4 check had used `TableName` alone and now accepts either | G4 | corrected | PSTable class (Learn .NET reference; Azure/azure-powershell) | Dec 16, 2026 |
 | 22 | Retention check, rule comparison and automation check | G4, G5, G7 | logic run on made-up responses in PowerShell 7.6; no tenant | Local run | Dec 16, 2026 |
 | 23 | M-26-14 dates and the six-month, one-year floor | Where agencies are, G2 | carried | Book 00, Chapter 01; Book 12, Chapters 01 and 12 | Dec 16, 2026 |
 | 24 | Control and KSI pairings | Each gate | carried | Book 13, Appendix A; AU-4 has no row there, so no KSI is claimed | Dec 16, 2026 |
