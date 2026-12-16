@@ -73,7 +73,7 @@ An implementation guide is finished when it has its deck series, developer workb
 |---|---|
 | This guide | Draft, December 15, 2026; waiting for the editor's review |
 | Developer workbook and kit: [*Building Security Tool Selection*](../../project-plans/developer-workbooks/security-tool-selection/index.md), nine chapters | Draft, December 15, 2026; waiting for the editor's review. Each gate's checks as code, with Lab 1 on fictional files |
-| Training path | Planned |
+| Training path: [Security Tool Selection](../../training/security-tool-selection/index.md), five modules | Draft, December 15, 2026; waiting for the editor's review |
 | Narrated deck and video | Planned |
 
 : The guide's pieces {.striped .hover}
@@ -186,6 +186,9 @@ Agencies are already expected to know this. The MEGABYTE Act of 2016 had OMB dir
 ## Try it: G1 Record what the agency owns
 - **On a laptop, no tenant:** [Chapter 01, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md#lab-1-fixtures-no-tenant) of *What the Agency Owns*
 - **In a test tenant:** [Chapter 01, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md#lab-2-a-test-tenant)
+- **On a laptop, no tenant:** [Chapter 02, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md#lab-1-fixtures-no-tenant) of *The Requirement and the Pilot Plan*
+- **In your own records:** [Chapter 02, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md#lab-2-your-own-records)
+- **As training:** [Module 1: Owned tools and the requirement](../../training/security-tool-selection/01-owned-tools-and-the-requirement.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -230,8 +233,11 @@ An example for endpoint detection, with illustrative pass marks:
 
 ::: {.callout-tip}
 ## Try it: G2 Write the requirement
+- **On a laptop, no tenant:** [Chapter 01, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md#lab-1-fixtures-no-tenant) of *What the Agency Owns*
+- **In a test tenant:** [Chapter 01, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/01-what-the-agency-owns.md#lab-2-a-test-tenant)
 - **On a laptop, no tenant:** [Chapter 02, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md#lab-1-fixtures-no-tenant) of *The Requirement and the Pilot Plan*
 - **In your own records:** [Chapter 02, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md#lab-2-your-own-records)
+- **As training:** [Module 1: Owned tools and the requirement](../../training/security-tool-selection/01-owned-tools-and-the-requirement.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -291,6 +297,7 @@ Software the agency runs on its own servers has no FedRAMP listing. It is assess
 ## Try it: G3 Shortlist and check authorization
 - **On a laptop, no tenant:** [Chapter 03, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/03-the-shortlist-and-fedramp.md#lab-1-fixtures-no-tenant) of *The Shortlist and FedRAMP*
 - **In the public Marketplace:** [Chapter 03, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/03-the-shortlist-and-fedramp.md#lab-2-the-public-marketplace)
+- **As training:** [Module 2: The shortlist and the pilot plan](../../training/security-tool-selection/02-the-shortlist-and-the-pilot-plan.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -325,8 +332,9 @@ Set the rules before either tool runs. A pass mark chosen after the results are 
 
 ::: {.callout-tip}
 ## Try it: G4 Plan the pilot
-- **On a laptop, no tenant:** [Chapter 02, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md#lab-1-fixtures-no-tenant) of *The Requirement and the Pilot Plan*
-- **In your own records:** [Chapter 02, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md#lab-2-your-own-records)
+- **On a laptop, no tenant:** [Chapter 03, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/03-the-shortlist-and-fedramp.md#lab-1-fixtures-no-tenant) of *The Shortlist and FedRAMP*
+- **In the public Marketplace:** [Chapter 03, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/03-the-shortlist-and-fedramp.md#lab-2-the-public-marketplace)
+- **As training:** [Module 2: The shortlist and the pilot plan](../../training/security-tool-selection/02-the-shortlist-and-the-pilot-plan.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -451,6 +459,7 @@ For every test, record the technique, the time, whether each tool raised an aler
 - **In a test tenant:** [Chapter 04, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/04-coverage-against-the-inventory.md#lab-2-a-test-tenant)
 - **On a laptop, no tenant:** [Chapter 05, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/05-detections-effort-and-cost.md#lab-1-fixtures-no-tenant) of *Detections, Effort and Cost*
 - **In one test device:** [Chapter 05, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/05-detections-effort-and-cost.md#lab-2-one-test-device)
+- **As training:** [Module 3: The side-by-side pilot](../../training/security-tool-selection/03-the-side-by-side-pilot.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -492,6 +501,7 @@ For every test, record the technique, the time, whether each tool raised an aler
 ## Try it: G6 Record the gaps and decide
 - **On a laptop, no tenant:** [Chapter 06, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/06-gaps-and-the-decision.md#lab-1-fixtures-no-tenant) of *Gaps and the Decision*
 - **In your own decision:** [Chapter 06, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/06-gaps-and-the-decision.md#lab-2-your-own-decision)
+- **As training:** [Module 4: Gaps and the decision](../../training/security-tool-selection/04-gaps-and-the-decision.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -526,10 +536,13 @@ If G6 kept today's tool, skip to G8. Otherwise the main risk is a period when ne
 
 ::: {.callout-tip}
 ## Try it: G7 Make the change safely
-- **On a laptop, no tenant:** [Chapter 04, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/04-coverage-against-the-inventory.md#lab-1-fixtures-no-tenant) of *Coverage Against the Inventory*
-- **In a test tenant:** [Chapter 04, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/04-coverage-against-the-inventory.md#lab-2-a-test-tenant)
 - **On a laptop, no tenant:** [Chapter 07, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/07-the-change-and-the-retirement.md#lab-1-fixtures-no-tenant) of *The Change and the Retirement*
 - **In a test tenant:** [Chapter 07, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/07-the-change-and-the-retirement.md#lab-2-a-test-tenant)
+- **On a laptop, no tenant:** [Chapter 08, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/08-reassessment-and-evidence.md#lab-1-fixtures-no-tenant) of *Reassessment and Evidence*
+- **In a test tenant:** [Chapter 08, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/08-reassessment-and-evidence.md#lab-2-a-test-tenant)
+- **On a laptop, no tenant:** [Chapter 09, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/09-deploying-to-test-and-production.md#lab-1-fixtures-no-tenant) of *Deploying to Test and Production*
+- **In a test tenant:** [Chapter 09, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/09-deploying-to-test-and-production.md#lab-2-a-test-tenant)
+- **As training:** [Module 5: Change, retirement and evidence](../../training/security-tool-selection/05-change-retirement-and-evidence.md), with a knowledge check
 :::
 
 <!-- labs:end -->
@@ -575,6 +588,7 @@ An old agent left running is still software with high privileges, still a cost, 
 - **In a test tenant:** [Chapter 08, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/08-reassessment-and-evidence.md#lab-2-a-test-tenant)
 - **On a laptop, no tenant:** [Chapter 09, Lab 1](../../project-plans/developer-workbooks/security-tool-selection/09-deploying-to-test-and-production.md#lab-1-fixtures-no-tenant) of *Deploying to Test and Production*
 - **In a test tenant:** [Chapter 09, Lab 2](../../project-plans/developer-workbooks/security-tool-selection/09-deploying-to-test-and-production.md#lab-2-a-test-tenant)
+- **As training:** [Module 5: Change, retirement and evidence](../../training/security-tool-selection/05-change-retirement-and-evidence.md), with a knowledge check
 :::
 
 <!-- labs:end -->

@@ -413,6 +413,10 @@ website:
           href: docs/training/azure-security/index.md
           contents:
             - auto: "docs/training/azure-security/*.md"
+        - section: "Security Tool Selection learning path"
+          href: docs/training/security-tool-selection/index.md
+          contents:
+            - auto: "docs/training/security-tool-selection/*.md"
         - section: "Defender XDR learning path"
           href: docs/training/defender-xdr/index.md
           contents:

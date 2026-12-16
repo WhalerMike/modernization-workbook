@@ -15,7 +15,7 @@
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/security-operations.html">Security operations</a></p>
     <p class="nl-tile-desc">Monitoring, detections, hunting and incident response.</p>
-    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Security+operations#browse">5 learning paths</a> · <a href="plans/security-operations.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=Security+operations#browse">6 learning paths</a> · <a href="plans/security-operations.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/cloud-platform-engineer.html">Cloud and platform engineer</a></p>
@@ -30,7 +30,7 @@
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/isso.html">ISSO and assessor</a></p>
     <p class="nl-tile-desc">Federal requirements, evidence and what an assessor reads.</p>
-    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=ISSO+and+assessor#browse">17 learning paths</a> · <a href="plans/isso.html">Reading plan</a></p>
+    <p class="nl-tile-links"><a href="index.html?type=Learning+path&amp;role=ISSO+and+assessor#browse">18 learning paths</a> · <a href="plans/isso.html">Reading plan</a></p>
   </li>
   <li class="nl-tile">
     <p class="nl-tile-title" role="heading" aria-level="3"><a href="plans/program-lead.html">Program lead and service owner</a></p>

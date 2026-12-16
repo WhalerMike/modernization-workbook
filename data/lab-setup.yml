@@ -123,7 +123,7 @@ kits:
   security-tool-selection-code/security-tool-selection:
     folder: security-tool-selection-code\security-tool-selection
     requires: examples/security-tool-selection/powershell/ToolSelection/ToolSelection.psm1
-    code: docs/project-plans/developer-workbooks/security-tool-selection/index.md#get-the-code
+    code: docs/training/security-tool-selection/index.md#get-the-code
     data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
   microsoft-automation-code/ms-automation:
     folder: microsoft-automation-code\ms-automation

@@ -928,6 +928,46 @@
    "foundational_rank": null
   },
   {
+   "id": "docs/training/security-tool-selection/index.md",
+   "type": "Learning path",
+   "title": "Learning path: Security Tool Selection",
+   "description": "Five modules on choosing between a security tool the agency owns and a specialist, and proving the choice",
+   "url": "docs/training/security-tool-selection/index.html",
+   "count": 5,
+   "unit": "modules",
+   "reading_minutes": 180,
+   "reading_source": "page",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Intermediate",
+   "level_source": "page",
+   "roles": [
+    "Security operations",
+    "ISSO and assessor"
+   ],
+   "topics": [
+    "Security Tool Selection"
+   ],
+   "status": "Draft",
+   "family": "security-tool-selection",
+   "featured": false,
+   "subjects": [
+    "Security operations",
+    "Compliance and authorization"
+   ],
+   "card": true,
+   "includes": [
+    "Learning path",
+    "Labs",
+    "Code kit"
+   ],
+   "platforms": [
+    "Microsoft"
+   ],
+   "tier": "Recommended",
+   "foundational_rank": null
+  },
+  {
    "id": "docs/training/daily-checks-dashboard/index.md",
    "type": "Learning path",
    "title": "Learning path: The Daily Checks on One Dashboard",
@@ -1953,7 +1993,7 @@
    "url": "docs/books/guides/security-tool-selection-implementation.html",
    "count": 8,
    "unit": "steps",
-   "reading_minutes": 27,
+   "reading_minutes": 28,
    "reading_source": "estimate",
    "videos": 0,
    "video_minutes": 0,
@@ -1961,6 +2001,7 @@
    "level_source": "audience",
    "roles": [
     "Endpoint engineer",
+    "Security operations",
     "ISSO and assessor"
    ],
    "topics": [
@@ -1975,13 +2016,14 @@
    ],
    "card": true,
    "includes": [
+    "Learning path",
     "Labs",
     "Code kit"
    ],
    "platforms": [
     "Microsoft"
    ],
-   "tier": "Specialized",
+   "tier": "Recommended",
    "foundational_rank": null
   },
   {
@@ -2770,13 +2812,14 @@
    "url": "docs/project-plans/developer-workbooks/security-tool-selection/index.html",
    "count": 9,
    "unit": "chapters",
-   "reading_minutes": 85,
+   "reading_minutes": 86,
    "reading_source": "estimate",
    "videos": 0,
    "video_minutes": 0,
    "level": "Advanced",
    "level_source": "audience",
    "roles": [
+    "Security operations",
     "Developer",
     "ISSO and assessor"
    ],
@@ -2791,6 +2834,7 @@
    ],
    "card": true,
    "includes": [
+    "Learning path",
     "Labs",
     "Code kit"
    ],
@@ -4519,20 +4563,26 @@
    "reading_source": null,
    "videos": 0,
    "video_minutes": 0,
-   "level": "Unrated",
+   "level": "Intermediate",
    "level_source": "path",
-   "roles": [],
+   "roles": [
+    "Security operations",
+    "ISSO and assessor"
+   ],
    "topics": [
     "Security Tool Selection"
    ],
-   "status": "Approved",
+   "status": "Draft",
    "family": "security-tool-selection",
    "featured": false,
-   "subjects": [],
+   "subjects": [
+    "Security operations",
+    "Compliance and authorization"
+   ],
    "card": false,
    "includes": [],
    "platforms": [],
-   "tier": "Specialized",
+   "tier": "Recommended",
    "foundational_rank": null
   },
   {

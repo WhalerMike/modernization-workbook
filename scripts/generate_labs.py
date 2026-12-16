@@ -104,7 +104,7 @@ WORKBOOKS = [
                     "8": ["06"], "9": ["06"], "10": ["01", "07"], "11": ["06", "07"], "12": ["02", "08", "09"]}),
     Workbook("sts", "Building Security Tool Selection", "docs/project-plans/developer-workbooks/security-tool-selection",
              "security-tool-selection-code.zip", "docs/books/guides/security-tool-selection-implementation.md",
-             gates={"1": ["01"], "2": ["02"], "3": ["03"], "4": ["02"], "5": ["04", "05"], "6": ["06"], "7": ["04", "07"], "8": ["07", "08", "09"]}),
+             "docs/training/security-tool-selection", gates={"1": ["01"], "2": ["02"], "3": ["03"], "4": ["02"], "5": ["04", "05"], "6": ["06"], "7": ["04", "07"], "8": ["07", "08", "09"]}),
     # Book 06's runbooks R01 to R10 are its implementation guide, so there is no guide here.
     Workbook("sql", "Building SQL Server Identity", "docs/project-plans/developer-workbooks/sql-server-identity",
              "sql-server-identity-code.zip", training="docs/training/data-platform"),

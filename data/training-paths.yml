@@ -148,6 +148,14 @@ paths:
     note: Each module names the guide's slides that cover it.
     why: Proves the security of the Azure estate the other paths deploy into
 
+  - key: sts
+    name: Security Tool Selection
+    page: docs/training/security-tool-selection/index.md
+    modules: docs/training/security-tool-selection/[0-9][0-9]-*.md
+    video: B12_Security_Operations_Narrated
+    about: what a security operations center has to see and prove, whichever tool it uses
+    why: Settles which security tool the agency runs before the next paths build on one
+
   - key: xdr
     name: Defender XDR
     page: docs/training/defender-xdr/index.md

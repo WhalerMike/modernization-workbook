@@ -72,6 +72,7 @@ The learning path and its hands-on labs.
 
 | Page | What it is |
 |---|---|
+| [Learning path: Security Tool Selection](../training/security-tool-selection/index.md) | A learning path in five modules for CISO staff, SOC leads, platform owners and ISSO reviewers, built from the security tool selection implementation guide: what the agency owns and what it needs; the shortlist, FedRAMP status and a fair… |
 | [Labs](../training/labs.md#sts) | Every lab in Building Security Tool Selection: what each needs, where it runs, and its commands. |
 
 : Learn {.striped .hover}
@@ -108,6 +109,5 @@ What the workbook doesn't have on security tool selection, and whether it should
 |---|---|
 | Project plan | Not needed, because the guide's eight gates sequence the work for one security function at a time, and each function's contract renewal date sets its schedule. |
 | Videos | Needed: a narrated deck series at the level of the guide's gates. |
-| Learning path | Needed: a learning path that teaches the guide's gates. |
 
 : Not here {.striped .hover}
