@@ -1,0 +1,13 @@
+PS> ./Invoke-SnDelivery.ps1 -SettingsPath tests/fixtures/settings.october.json -SnapshotPath tests/fixtures/snapshots/2026-10-05 -OutputPath "$Run/delivery-october" -AsOf 2026-10-05T12:00:00Z
+FR-01        Fail  AADRiskyUsers: NO DATA IN 7 DAYS; tell Identity
+FR-02        Pass  AuditLogs: quiet for 8 minutes; the limit is 4 hours
+FR-03        Pass  AzureActivity: quiet for 55 minutes; the limit is 4 hours
+FR-04        Pass  CommonSecurityLog: quiet for 8 minutes; the limit is 60 minutes
+FR-05        Pass  OfficeActivity: quiet for 8 minutes; the limit is 4 hours
+FR-06        Pass  SecurityEvent: quiet for 8 minutes; the limit is 60 minutes
+FR-07        Pass  SigninLogs: quiet for 8 minutes; the limit is 60 minutes
+FR-08        Fail  Syslog: STALE: quiet for 5.3 hours; the limit is 30 minutes; tell Network
+FR-09        Pass  ThreatIntelIndicators: quiet for 4.5 hours; the limit is 24 hours
+VL-01        Fail  SecurityEvent: -61.9% against the same day last week; some senders may have stopped
+ST-01        Fail  Silence test: Syslog was stopped on 2026-09-24 and no alert came
+delivery: Fail (7 pass, 4 fail, 0 other). Written to ../../results/microsoft-sentinel-03/lab1/<run>/delivery-october

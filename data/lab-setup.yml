@@ -120,6 +120,11 @@ kits:
     requires: examples/information-protection/powershell/InformationProtection/InformationProtection.psm1
     code: docs/training/information-protection/index.md#get-the-code
     data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
+  microsoft-sentinel-code/microsoft-sentinel:
+    folder: microsoft-sentinel-code\microsoft-sentinel
+    requires: examples/microsoft-sentinel/powershell/SentinelOps/SentinelOps.psm1
+    code: docs/project-plans/developer-workbooks/microsoft-sentinel/index.md#get-the-code
+    data: The data's date is `-AsOf`, which stays the same, so every run's results match this page.
   security-tool-selection-code/security-tool-selection:
     folder: security-tool-selection-code\security-tool-selection
     requires: examples/security-tool-selection/powershell/ToolSelection/ToolSelection.psm1
@@ -358,6 +363,44 @@ labs:
     1:
       kit: security-tool-selection-code/security-tool-selection
       run: security-tool-selection-09
+      data: 'This lab writes nothing in it: the tests work in Pester''s own temporary drive, so the folder records only that you ran the lab.'
+      close_note: the kit's folder is as you unzipped it
+  docs/project-plans/developer-workbooks/microsoft-sentinel/01-what-the-workspace-holds.md:
+    1:
+      kit: microsoft-sentinel-code/microsoft-sentinel
+      run: microsoft-sentinel-01
+  docs/project-plans/developer-workbooks/microsoft-sentinel/02-the-source-register.md:
+    1:
+      kit: microsoft-sentinel-code/microsoft-sentinel
+      run: microsoft-sentinel-02
+  docs/project-plans/developer-workbooks/microsoft-sentinel/03-proving-delivery.md:
+    1:
+      kit: microsoft-sentinel-code/microsoft-sentinel
+      run: microsoft-sentinel-03
+  docs/project-plans/developer-workbooks/microsoft-sentinel/04-retention-and-tiers.md:
+    1:
+      kit: microsoft-sentinel-code/microsoft-sentinel
+      run: microsoft-sentinel-04
+  docs/project-plans/developer-workbooks/microsoft-sentinel/05-rules-as-code.md:
+    1:
+      kit: microsoft-sentinel-code/microsoft-sentinel
+      run: microsoft-sentinel-05
+  docs/project-plans/developer-workbooks/microsoft-sentinel/06-cost-without-blind-spots.md:
+    1:
+      kit: microsoft-sentinel-code/microsoft-sentinel
+      run: microsoft-sentinel-06
+  docs/project-plans/developer-workbooks/microsoft-sentinel/07-the-move-to-the-defender-portal.md:
+    1:
+      kit: microsoft-sentinel-code/microsoft-sentinel
+      run: microsoft-sentinel-07
+  docs/project-plans/developer-workbooks/microsoft-sentinel/08-operating-and-evidence.md:
+    1:
+      kit: microsoft-sentinel-code/microsoft-sentinel
+      run: microsoft-sentinel-08
+  docs/project-plans/developer-workbooks/microsoft-sentinel/09-deploying-to-test-and-production.md:
+    1:
+      kit: microsoft-sentinel-code/microsoft-sentinel
+      run: microsoft-sentinel-09
       data: 'This lab writes nothing in it: the tests work in Pester''s own temporary drive, so the folder records only that you ran the lab.'
       close_note: the kit's folder is as you unzipped it
   docs/project-plans/developer-workbooks/sql-server-identity/01-the-estate-and-the-consolidation-gate.md:

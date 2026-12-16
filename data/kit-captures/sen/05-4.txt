@@ -1,0 +1,18 @@
+PS> ./Invoke-SnRules.ps1 -SettingsPath tests/fixtures/settings.november.json -SnapshotPath tests/fixtures/snapshots/2026-11-30 -OutputPath "$Run/rules-november" -AsOf 2026-11-30T12:00:00Z
+DR-01        Pass  FMP-DET-01: same as the library; on, makes incidents
+TS-01        Pass  FMP-DET-01: fired in a test on 2026-11-10, version e3e80b660947
+DR-02        Pass  FMP-DET-11: same as the library; on, makes incidents
+TS-02        Pass  FMP-DET-11: fired in a test on 2026-11-10, version 4f99530281ee
+DR-03        Pass  FMP-DET-15: same as the library; on, makes incidents
+TS-03        Pass  FMP-DET-15: fired in a test on 2026-11-10, version 8ecfe4039cf0
+DR-04        Pass  FMP-DET-19: same as the library; on, makes incidents
+TS-04        Pass  FMP-DET-19: fired in a test on 2026-11-10, version 674296d06147
+DR-05        Pass  FMP-DET-21: same as the library; on, makes incidents
+TS-05        Pass  FMP-DET-21: fired in a test on 2026-11-10, version e9a521e0508d
+DR-06        Pass  FMP-DET-22: same as the library; on, makes incidents
+TS-06        Pass  FMP-DET-22: fired in a test on 2026-11-10, version 9e0f279775f1
+DR-07        Pass  FMP-DET-23: same as the library; on, makes incidents
+TS-07        Pass  FMP-DET-23: fired in a test on 2026-11-10, version 5432daf0e5fe
+DR-08        Pass  FMP-DET-38: same as the library; on, makes incidents
+TS-08        Pass  FMP-DET-38: fired in a test on 2026-11-10, version 3e604bb914b6
+rules: Pass (16 pass, 0 fail, 0 other). Written to ../../results/microsoft-sentinel-05/lab1/<run>/rules-november

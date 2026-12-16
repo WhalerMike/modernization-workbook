@@ -117,6 +117,7 @@ KIT_CAPTURES = {"ttm": ("docs/project-plans/developer-workbooks/ticket-to-machin
                 "gsa": ("docs/project-plans/developer-workbooks/global-secure-access", "examples/global-secure-access"),
                 "dc": ("docs/project-plans/developer-workbooks/daily-checks", "examples/daily-checks-workbook"),
                 "ip": ("docs/project-plans/developer-workbooks/information-protection", "examples/information-protection"),
+                "sen": ("docs/project-plans/developer-workbooks/microsoft-sentinel", "examples/microsoft-sentinel"),
                 "sts": ("docs/project-plans/developer-workbooks/security-tool-selection", "examples/security-tool-selection"),
                 "sql": ("docs/project-plans/developer-workbooks/sql-server-identity", "examples/sql-server-identity"),
                 "ht": ("docs/project-plans/developer-workbooks/help-desk-automation", "examples/help-desk-automation"),

@@ -1823,7 +1823,7 @@
    "url": "docs/books/guides/sentinel-implementation.html",
    "count": 8,
    "unit": "steps",
-   "reading_minutes": 28,
+   "reading_minutes": 31,
    "reading_source": "estimate",
    "videos": 0,
    "video_minutes": 0,
@@ -2697,6 +2697,44 @@
     "Learning path",
     "Labs",
     "Video",
+    "Code kit"
+   ],
+   "platforms": [
+    "Microsoft"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
+  },
+  {
+   "id": "docs/project-plans/developer-workbooks/microsoft-sentinel/index.md",
+   "type": "Developer workbook",
+   "title": "Building Microsoft Sentinel",
+   "description": "A developer workbook for the Microsoft Sentinel implementation guide",
+   "url": "docs/project-plans/developer-workbooks/microsoft-sentinel/index.html",
+   "count": 9,
+   "unit": "chapters",
+   "reading_minutes": 91,
+   "reading_source": "estimate",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Advanced",
+   "level_source": "audience",
+   "roles": [
+    "Security operations",
+    "Developer"
+   ],
+   "topics": [
+    "Microsoft Sentinel"
+   ],
+   "status": "Draft",
+   "family": "microsoft-sentinel",
+   "featured": false,
+   "subjects": [
+    "Security operations"
+   ],
+   "card": true,
+   "includes": [
+    "Labs",
     "Code kit"
    ],
    "platforms": [
@@ -4474,6 +4512,38 @@
    "includes": [],
    "platforms": [],
    "tier": "Recommended",
+   "foundational_rank": null
+  },
+  {
+   "id": "docs/training/labs.md#sen",
+   "type": "Lab set",
+   "title": "Labs: Building Microsoft Sentinel",
+   "description": "18 hands-on labs across 9 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Microsoft Sentinel.",
+   "url": "docs/training/labs.html#sen",
+   "count": 18,
+   "unit": "labs",
+   "reading_minutes": null,
+   "reading_source": null,
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Unrated",
+   "level_source": "path",
+   "roles": [
+    "Security operations"
+   ],
+   "topics": [
+    "Microsoft Sentinel"
+   ],
+   "status": "Approved",
+   "family": "microsoft-sentinel",
+   "featured": false,
+   "subjects": [
+    "Security operations"
+   ],
+   "card": false,
+   "includes": [],
+   "platforms": [],
+   "tier": "Specialized",
    "foundational_rank": null
   },
   {

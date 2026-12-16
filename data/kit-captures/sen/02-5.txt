@@ -1,0 +1,13 @@
+PS> Import-Csv "$Run/register/activities.csv" | Format-Table Activity, Sources, Rules -AutoSize
+Activity Sources             Rules
+-------- -------             -----
+a        Entra sign-ins      FMP-DET-01; FMP-DET-21
+b        DNS appliances      FMP-DET-15
+c        Microsoft 365 audit FMP-DET-22
+d        Entra audit         FMP-DET-11
+e        Azure activity      FMP-DET-23
+f        Entra risky users   FMP-DET-38
+g        Threat intelligence FMP-DET-21
+h        Entra sign-ins      FMP-DET-01; FMP-DET-21
+i        Microsoft 365 audit FMP-DET-22
+j        Windows events      FMP-DET-19

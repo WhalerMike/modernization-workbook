@@ -1,0 +1,32 @@
+PS> ./Invoke-SnInventory.ps1 -SettingsPath tests/fixtures/settings.october.json -SnapshotPath "$Run/snapshot" -OutputPath "$Run/inventory-october" -AsOf 2026-10-05T12:00:00Z
+WS-01        Pass  Sentinel: on in this workspace
+WS-02        Pass  Query access: not limited to private endpoints
+WS-03        Pass  Customer-managed key: not in use
+WS-04        Fail  Daily cap: 60 GB a day: collection of billable logs stops when it is reached
+CN-01        Info  Connectors: 3 listed: AzureActiveDirectory, Office365, ThreatIntelligence
+TB-01        Pass  CommonSecurityLog: on the source register
+TB-02        Pass  SecurityEvent: on the source register
+TB-03        Fail  ContosoApp_CL: 240.8 GB in 31 days, and nobody has explained it
+TB-04        Pass  Syslog: on the source register
+TB-05        Pass  SigninLogs: on the source register
+TB-06        Pass  OfficeActivity: on the source register
+TB-07        Pass  AuditLogs: on the source register
+TB-08        Pass  AzureActivity: on the source register
+TB-09        Pass  ThreatIntelIndicators: on the source register
+TB-10        Pass  SecurityAlert: alerts, written by Sentinel and Defender
+TB-11        Pass  SecurityIncident: incidents, written by Sentinel and Defender
+RL-01        Pass  Advanced Multistage Attack Detection: built-in: Fusion
+RL-02        Pass  AUTO DISABLED FMP-DET-22 Tenant auditing turned off: library
+RL-03        Pass  FMP-DET-01 Impossible travel: library
+RL-04        Pass  FMP-DET-11 Privileged role activation outside hours: library
+RL-05        Pass  FMP-DET-15 DNS beaconing: library
+RL-06        Pass  FMP-DET-19 NTLM after the block date: library
+RL-07        Pass  FMP-DET-21 Sign-in from a known bad address: library
+RL-08        Pass  FMP-DET-38 User at high risk or confirmed compromised: library
+RL-09        Warn  Rare application consent: template: made from Microsoft's template and not in the library
+RL-10        Fail  test rule - delete me: unknown: not in the library and made from no template
+AC-01        Pass  Cloud platform owners: Owner: runs the subscription; through PIM
+AC-02        Pass  sentinel-deploy: Microsoft Sentinel Contributor: the rule pipeline
+AC-03        Pass  SOC analysts: Microsoft Sentinel Responder: works the incidents
+AC-04        Fail  principal 00000000-0000-4000-8000-0000000000a4: Contributor, can change, and isn't on the access list with a reason
+inventory: Fail (24 pass, 4 fail, 2 other). Written to ../../results/microsoft-sentinel-01/lab1/<run>/inventory-october

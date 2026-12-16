@@ -1,0 +1,10 @@
+PS> ./Invoke-SnCost.ps1 -SettingsPath tests/fixtures/settings.november.json -SnapshotPath tests/fixtures/snapshots/2026-11-30 -OutputPath "$Run/cost-november" -AsOf 2026-11-30T12:00:00Z
+BV-01        Pass  CommonSecurityLog: 604.9 GB, 63%: kept for investigations; no rule reads it yet
+BV-02        Pass  SecurityEvent: 171.3 GB, 18%: read by FMP-DET-19
+BV-03        Pass  Syslog: 99.0 GB, 10%: read by FMP-DET-15
+BV-04        Pass  SigninLogs: 62.4 GB, 7%: read by FMP-DET-01, FMP-DET-21
+BV-05        Pass  AuditLogs: 18.8 GB, 2%: read by FMP-DET-11
+BG-01        Pass  Budget: 957.7 GB billable in 31 days against 1200 GB
+CUT-01       Pass  SecurityEvent: only chosen event IDs are collected: CHG-2988; every rule that reads it has fired since
+CUT-02       Pass  ContosoApp_CL: moved to a workspace without Sentinel: CHG-3051
+cost: Pass (8 pass, 0 fail, 0 other). Written to ../../results/microsoft-sentinel-06/lab1/<run>/cost-november

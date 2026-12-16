@@ -1,0 +1,11 @@
+PS> Import-Csv "$Run/rules-november/rules.csv" | Format-Table Id, Version, LastTest, Workspace -AutoSize
+Id         Version      LastTest   Workspace
+--         -------      --------   ---------
+FMP-DET-01 e3e80b660947 2026-11-10 same
+FMP-DET-11 4f99530281ee 2026-11-10 same
+FMP-DET-15 8ecfe4039cf0 2026-11-10 same
+FMP-DET-19 674296d06147 2026-11-10 same
+FMP-DET-21 e9a521e0508d 2026-11-10 same
+FMP-DET-22 9e0f279775f1 2026-11-10 same
+FMP-DET-23 5432daf0e5fe 2026-11-10 same
+FMP-DET-38 3e604bb914b6 2026-11-10 same
