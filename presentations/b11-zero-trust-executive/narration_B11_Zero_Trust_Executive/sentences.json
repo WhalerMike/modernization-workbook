@@ -473,78 +473,78 @@
  ],
  "7": [
   [
-   0.05,
-   3.875,
+   0.1,
+   3.425,
    "B O D twenty-five oh-one is narrower and more concrete."
   ],
   [
-   3.925,
-   10.812,
+   3.475,
+   10.0,
    "sis-uh issued it on December 17, 2024, and it binds federal civilian agencies for every production cloud tenant of a product with a finalized scuba baseline."
   ],
   [
-   14.738,
-   14.488,
+   13.475,
+   13.45,
    "It has six required actions, from inventorying tenants and deploying the assessment tools to implementing the mandatory policies by June 20, 2025, and baselining every new tenant before its authorization to operate."
   ],
   [
-   29.225,
-   6.7,
-   "The mandatory list is a subset of the baselines: 50 policies for Microsoft 365."
+   26.925,
+   9.613,
+   "The mandatory list is a subset of the baselines: 56 policies for Microsoft 365, since sis-uh's update in December 2026."
   ],
   [
-   35.925,
-   8.55,
+   36.538,
+   8.412,
    "And the scope is software as a service only, so Azure subscriptions, on-premises Active Directory, endpoints and networks are untouched."
   ],
   [
-   44.475,
-   2.237,
+   44.95,
+   2.375,
    "Google Workspace is now in scope."
   ],
   [
-   46.712,
-   6.213,
+   47.325,
+   5.8,
    "Its tenant inventory is due November 2, 2026, and the tools by December 1."
   ],
   [
-   52.925,
-   4.838,
+   53.125,
+   4.737,
    "sis-uh's pages disagree on the policy date, so plan to December 1."
   ],
   [
-   57.763,
-   4.812,
+   57.862,
+   4.175,
    "Even a small tenant used by one component carries all six obligations."
   ],
   [
-   62.575,
-   1.275,
+   62.038,
+   1.337,
    "Now count honestly."
   ],
   [
-   63.85,
-   2.525,
+   63.375,
+   2.237,
    "Inventory and reporting take days."
   ],
   [
-   66.375,
-   5.688,
+   65.612,
+   5.188,
    "Implementing and holding the policies is architecture, and that's what the directive exists for."
   ],
   [
-   72.062,
-   12.088,
+   70.8,
+   11.088,
    "So measure compliance by how many mandatory policies hold, and whether every open deviation is either being fixed on a date or carried as the authorizing official's documented risk acceptance."
   ],
   [
-   84.15,
-   6.287,
+   81.888,
+   5.763,
    "The see-so owns the inventory and reporting, and the Workspace inventory is due November 2."
   ],
   [
-   90.438,
-   1.363,
+   87.65,
+   1.538,
    "Next, reporting."
   ]
  ],
@@ -622,88 +622,88 @@
  ],
  "9": [
   [
-   0.05,
-   8.0,
+   0.1,
+   7.338,
    "Agencies can run two free, read-only assessments of their Microsoft cloud, and often drop one because both cover identity."
   ],
   [
-   8.05,
-   1.675,
+   7.388,
+   1.825,
    "They answer different questions."
   ],
   [
-   9.725,
-   2.025,
+   9.213,
+   2.1,
    "ScubaGear is sis-uh's tool."
   ],
   [
-   11.75,
-   6.612,
+   11.312,
+   6.062,
    "It asks a compliance question: does this Microsoft 365 tenant meet the federal baselines?"
   ],
   [
-   18.363,
-   4.6,
+   17.375,
+   4.263,
    "It's the tool the directive names, and its output is what sis-uh receives."
   ],
   [
-   22.962,
-   7.713,
+   21.637,
+   6.95,
    "Microsoft's Zero Trust Assessment asks a maturity question: how close is the environment to Microsoft's own guidance?"
   ],
   [
-   30.675,
-   8.35,
+   28.587,
+   7.737,
    "It's a community project maintained by Microsoft employees, not an official product, and it isn't a B O D twenty-five oh-one tool."
   ],
   [
-   39.025,
-   2.112,
+   36.325,
+   2.15,
    "They overlap mostly on identity."
   ],
   [
-   41.138,
-   8.725,
-   "Only ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, where 22 of the 50 mandatory policies sit."
+   38.475,
+   9.125,
+   "Only ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, where 26 of the 56 mandatory policies sit."
   ],
   [
-   49.862,
-   5.625,
+   47.6,
+   5.35,
    "Drop ScubaGear and mandatory policies go unassessed and the required reporting stops."
   ],
   [
-   55.487,
-   4.112,
+   52.95,
+   3.962,
    "Drop the other, and devices, network and data go unmeasured."
   ],
   [
-   59.6,
-   4.138,
+   56.913,
+   3.788,
    "Even running both is one vendor's answer about one vendor's platform."
   ],
   [
-   63.737,
-   3.725,
+   60.7,
+   3.788,
    "Neither sees another cloud, the network or the hypervisors."
   ],
   [
-   67.463,
-   2.837,
+   64.487,
+   2.913,
    "And a score is a reading, not a treatment plan."
   ],
   [
-   70.3,
-   12.088,
+   67.4,
+   11.012,
    "The see-so decides, before the next production run: approve both tools, with pinned versions, and keep their output inside the authorization boundary, because it's a map of where the tenant is weak."
   ],
   [
-   82.388,
-   4.625,
+   78.412,
+   4.125,
    "Expect the score to move when a version changes, even if the tenant didn't."
   ],
   [
-   87.013,
-   3.788,
+   82.537,
+   3.65,
    "Next, everything beyond Microsoft 365."
   ]
  ],

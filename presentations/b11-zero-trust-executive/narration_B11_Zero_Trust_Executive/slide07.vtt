@@ -1,112 +1,117 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.925
+00:00:00.100 --> 00:00:03.525
 BOD 25-01 is narrower and more concrete.
 
 2
-00:00:03.925 --> 00:00:09.162
+00:00:03.525 --> 00:00:08.319
 CISA issued it on December 17, 2024,
 and it binds federal civilian agencies
 
 3
-00:00:09.162 --> 00:00:14.737
+00:00:08.319 --> 00:00:13.475
 for every production cloud tenant of a
 product with a finalized SCuBA baseline.
 
 4
-00:00:14.737 --> 00:00:16.589
+00:00:13.475 --> 00:00:15.194
 It has six required actions,
 
 5
-00:00:16.589 --> 00:00:22.223
+00:00:15.194 --> 00:00:20.424
 from inventorying tenants and deploying
 the assessment tools to implementing the
 
 6
-00:00:22.223 --> 00:00:24.558
+00:00:20.424 --> 00:00:22.591
 mandatory policies by June 20, 2025,
 
 7
-00:00:24.558 --> 00:00:29.226
+00:00:22.591 --> 00:00:26.925
 and baselining every new tenant
 before its authorization to operate.
 
 8
-00:00:29.226 --> 00:00:35.925
-The mandatory list is a subset of the
-baselines: 50 policies for Microsoft 365.
+00:00:26.925 --> 00:00:30.871
+The mandatory list is a
+subset of the baselines:
 
 9
-00:00:35.925 --> 00:00:40.124
+00:00:30.871 --> 00:00:36.538
+56 policies for Microsoft 365, since
+CISA's update in December 2026.
+
+10
+00:00:36.538 --> 00:00:40.669
 And the scope is software as a
 service only, so Azure subscriptions,
 
-10
-00:00:40.124 --> 00:00:44.475
+11
+00:00:40.669 --> 00:00:44.950
 on-premises Active Directory,
 endpoints and networks are untouched.
 
-11
-00:00:44.475 --> 00:00:46.712
+12
+00:00:44.950 --> 00:00:47.325
 Google Workspace is now in scope.
 
-12
-00:00:46.712 --> 00:00:52.925
+13
+00:00:47.325 --> 00:00:53.125
 Its tenant inventory is due November
 2, 2026, and the tools by December 1.
 
-13
-00:00:52.925 --> 00:00:57.763
+14
+00:00:53.125 --> 00:00:57.862
 CISA's pages disagree on the policy
 date, so plan to December 1.
 
-14
-00:00:57.763 --> 00:01:02.575
+15
+00:00:57.862 --> 00:01:02.037
 Even a small tenant used by one
 component carries all six obligations.
 
-15
-00:01:02.575 --> 00:01:03.850
+16
+00:01:02.037 --> 00:01:03.375
 Now count honestly.
 
-16
-00:01:03.850 --> 00:01:06.375
+17
+00:01:03.375 --> 00:01:05.612
 Inventory and reporting take days.
 
-17
-00:01:06.375 --> 00:01:09.717
+18
+00:01:05.612 --> 00:01:08.660
 Implementing and holding the
 policies is architecture,
 
-18
-00:01:09.717 --> 00:01:12.063
+19
+00:01:08.660 --> 00:01:10.800
 and that's what the directive exists for.
 
-19
-00:01:12.063 --> 00:01:15.764
+20
+00:01:10.800 --> 00:01:14.196
 So measure compliance by how
 many mandatory policies hold,
 
-20
-00:01:15.764 --> 00:01:19.768
+21
+00:01:14.196 --> 00:01:17.869
 and whether every open deviation
 is either being fixed on a date
 
-21
-00:01:19.768 --> 00:01:24.150
+22
+00:01:17.869 --> 00:01:21.888
 or carried as the authorizing
 official's documented risk acceptance.
 
-22
-00:01:24.150 --> 00:01:27.209
+23
+00:01:21.888 --> 00:01:24.692
 The CISO owns the inventory and reporting,
 
-23
-00:01:27.209 --> 00:01:30.437
+24
+00:01:24.692 --> 00:01:27.651
 and the Workspace inventory
 is due November 2.
 
-24
-00:01:30.437 --> 00:01:31.850
+25
+00:01:27.651 --> 00:01:29.210
 Next, reporting.

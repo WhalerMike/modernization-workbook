@@ -34,51 +34,56 @@ apps have no passwords,
 and that credential lifetimes are capped.
 
 8
-00:00:25.088 --> 00:00:28.197
-And it marks blocking risky
-AI agents as required,
+00:00:25.088 --> 00:00:31.225
+And blocking risky AI agents is now on
+CISA's required list, since December 2026.
 
 9
-00:00:28.197 --> 00:00:31.687
-though CISA's own list didn't
-include it in late October.
+00:00:31.225 --> 00:00:33.692
+Enforce it where the agent risk condition,
 
 10
-00:00:31.687 --> 00:00:34.102
-So record it now, and
-enforce it when agent
+00:00:33.692 --> 00:00:36.512
+still in preview, and its
+licenses are available.
 
 11
-00:00:34.102 --> 00:00:36.588
-risk is generally available in your cloud.
+00:00:36.512 --> 00:00:39.412
+Where they aren't, report it
+as an explained deviation,
 
 12
-00:00:36.588 --> 00:00:38.925
-Run the checks on the monitoring cadence,
+00:00:39.412 --> 00:00:42.113
+with the authorizing
+official's risk acceptance.
 
 13
-00:00:38.925 --> 00:00:42.087
+00:00:42.113 --> 00:00:44.450
+Run the checks on the monitoring cadence,
+
+14
+00:00:44.450 --> 00:00:47.612
 and file each run with its
 date, tenant and check version.
 
-14
-00:00:42.087 --> 00:00:44.375
+15
+00:00:47.612 --> 00:00:49.900
 Rollback is defined for every step.
 
-15
-00:00:44.375 --> 00:00:49.025
+16
+00:00:49.900 --> 00:00:54.550
 Part 1's steps roll back by re-deciding,
 or by an exception with an end date.
 
-16
-00:00:49.025 --> 00:00:51.350
+17
+00:00:54.550 --> 00:00:56.875
 Least privilege goes back to report-only.
 
-17
-00:00:51.350 --> 00:00:53.600
+18
+00:00:56.875 --> 00:00:59.125
 Conversion re-enables the old account.
 
-18
-00:00:53.600 --> 00:00:57.562
+19
+00:00:59.125 --> 00:01:03.100
 And decommissioning reactivates,
 or restores within thirty days.

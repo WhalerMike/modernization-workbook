@@ -50,655 +50,660 @@ Then it shows how the pages fit together,
 who should open which one first,
 
 11
-00:00:34.512 --> 00:00:37.550
+00:00:34.512 --> 00:00:33.140
 and how each page tells
 you how far to trust it.
 
 12
-00:00:41.300 --> 00:00:44.950
+00:00:33.140 --> 00:00:36.790
 Each book answers one question
 in depth, in reading order.
 
 13
-00:00:44.950 --> 00:00:48.937
+00:00:36.790 --> 00:00:40.777
 But an engineer, an ISSO or an
 authorizing official usually
 
 14
-00:00:48.937 --> 00:00:53.087
+00:00:40.777 --> 00:00:44.927
 arrives with a question that cuts
 across all twenty-one books.
 
 15
-00:00:53.087 --> 00:00:57.613
+00:00:44.927 --> 00:00:49.453
 The Reference tab exists for those
 questions, and they fall into three kinds.
 
 16
-00:00:57.613 --> 00:01:01.863
+00:00:49.453 --> 00:00:53.703
 Run it: which command does the
 job, and which chapter teaches it.
 
 17
-00:01:01.863 --> 00:01:05.390
+00:00:53.703 --> 00:00:57.230
 Prove it: which federal requirement
 a piece of work supports,
 
 18
-00:01:05.390 --> 00:01:07.788
+00:00:57.230 --> 00:00:59.628
 and what evidence an assessor would read.
 
 19
-00:01:07.788 --> 00:01:11.676
+00:00:59.628 --> 00:01:03.516
 Trust it: whether the sources behind
 all of this are still current.
 
 20
-00:01:11.676 --> 00:01:15.010
+00:01:03.516 --> 00:01:06.790
 Every page on the tab
 answers one of those three.
 
 21
-00:01:18.760 --> 00:01:22.085
+00:01:10.430 --> 00:01:13.755
 Here are the six pages,
 with the job each one does.
 
 22
-00:01:22.085 --> 00:01:25.360
+00:01:13.755 --> 00:01:17.030
 One page helps you run the
 kits: the Command Reference.
 
 23
-00:01:25.360 --> 00:01:30.203
+00:01:17.030 --> 00:01:21.873
 Four help you prove compliance: the
 Federal Framework Crosswalk, the RMF Map,
 
 24
-00:01:30.203 --> 00:01:35.660
+00:01:21.873 --> 00:01:27.330
 the M-19-17 and FICAM Crosswalk, and
 the Microsoft Practice Crosswalk.
 
 25
-00:01:35.660 --> 00:01:39.235
+00:01:27.330 --> 00:01:30.905
 And one keeps everything
 trustworthy: the Source Register.
 
 26
-00:01:39.235 --> 00:01:41.847
+00:01:30.905 --> 00:01:33.517
 The next six slides take
 them one at a time.
 
 27
-00:01:41.847 --> 00:01:46.333
+00:01:33.517 --> 00:01:38.003
 The tab also carries two site-only
 pages, the Learn Coverage Map and the
 
 28
-00:01:46.333 --> 00:01:51.270
+00:01:38.003 --> 00:01:37.640
 Zero Trust Closure Coverage tracker,
 which this briefing doesn't cover.
 
 29
-00:01:55.020 --> 00:01:59.586
+00:01:37.640 --> 00:01:42.206
 The Command Reference lists every
 command in the example kits:
 
 30
-00:01:59.586 --> 00:02:02.045
+00:01:42.206 --> 00:01:44.665
 718 of them across seventeen kits.
 
 31
-00:02:02.045 --> 00:02:06.552
+00:01:44.665 --> 00:01:49.172
 That is 615 functions exported
 by PowerShell modules,
 
 32
-00:02:06.552 --> 00:02:10.057
+00:01:49.172 --> 00:01:52.677
 55 PowerShell scripts and 48 Python tools.
 
 33
-00:02:10.057 --> 00:02:12.383
+00:01:52.677 --> 00:01:55.003
 What makes it trustworthy
 is how it's made.
 
 34
-00:02:12.383 --> 00:02:17.333
+00:01:55.003 --> 00:01:59.953
 The page is generated from each command's
 own help text every time the site builds.
 
 35
-00:02:17.333 --> 00:02:21.828
+00:01:59.953 --> 00:02:04.448
 If the help changes, the page changes
 with it, so the two never drift apart,
 
 36
-00:02:21.828 --> 00:02:26.171
+00:02:04.448 --> 00:02:08.791
 and a public command without a synopsis
 or an example fails the check.
 
 37
-00:02:26.171 --> 00:02:30.913
+00:02:08.791 --> 00:02:13.533
 Each row also links back to the chapters
 and training modules that teach the
 
 38
-00:02:30.913 --> 00:02:34.075
+00:02:13.533 --> 00:02:16.695
 command, so an engineer can
 go from what does this do,
 
 39
-00:02:34.075 --> 00:02:36.480
+00:02:16.695 --> 00:02:19.100
 to where do I learn it, in one click.
 
 40
-00:02:40.230 --> 00:02:43.674
+00:02:22.850 --> 00:02:26.294
 The Federal Framework Crosswalk
 scores every book against
 
 41
-00:02:43.674 --> 00:02:47.118
+00:02:26.294 --> 00:02:29.738
 the frameworks a federal
 modernization program answers to.
 
 42
-00:02:47.118 --> 00:02:52.249
+00:02:29.738 --> 00:02:34.869
 That goes well beyond security controls:
 how IT investments are chosen and funded,
 
 43
-00:02:52.249 --> 00:02:56.853
+00:02:34.869 --> 00:02:39.473
 how enterprise architecture is kept,
 how digital services are delivered,
 
 44
-00:02:56.853 --> 00:02:59.343
+00:02:39.473 --> 00:02:41.963
 and how privacy and records are handled.
 
 45
-00:02:59.343 --> 00:03:04.028
+00:02:41.963 --> 00:02:46.648
 Each book gets a score from zero, not
 addressed, to three, evidence-backed,
 
 46
-00:03:04.028 --> 00:03:08.317
+00:02:46.648 --> 00:02:50.937
 for each framework, and the scores
 come from reading the chapters,
 
 47
-00:03:08.317 --> 00:03:10.143
+00:02:50.937 --> 00:02:52.763
 not from counting keywords.
 
 48
-00:03:10.143 --> 00:03:12.575
+00:02:52.763 --> 00:02:55.195
 Just as important, the page checks each
 
 49
-00:03:12.575 --> 00:03:15.692
+00:02:55.195 --> 00:02:58.312
 framework's current status
 at its primary source.
 
 50
-00:03:15.692 --> 00:03:20.475
+00:02:58.312 --> 00:03:03.095
 It found that OMB M-22-18
 was rescinded by M-26-05,
 
 51
-00:03:20.475 --> 00:03:23.252
+00:03:03.095 --> 00:03:05.872
 the Federal Data Strategy
 is being retired,
 
 52
-00:03:23.252 --> 00:03:28.266
+00:03:05.872 --> 00:03:10.886
 and the Federal Enterprise Architecture
 Framework survives only as history,
 
 53
-00:03:28.266 --> 00:03:32.431
+00:03:10.886 --> 00:03:15.051
 while Circular A-130 still requires
 an enterprise architecture.
 
 54
-00:03:32.431 --> 00:03:40.180
+00:03:15.051 --> 00:03:22.800
 Executive Order 14028 is in force as
 amended, and FITARA has a new memo, M-26-10.
 
 55
-00:03:40.180 --> 00:03:44.217
+00:03:22.800 --> 00:03:26.837
 Without that check, the books would
 cite frameworks that no longer apply.
 
 56
-00:03:44.217 --> 00:03:46.190
+00:03:26.837 --> 00:03:28.810
 The page is in review.
 
 57
-00:03:49.940 --> 00:03:53.410
+00:03:32.560 --> 00:03:36.030
 The RMF Map is for the people
 who sign off: the ISSO,
 
 58
-00:03:53.410 --> 00:03:57.140
+00:03:36.030 --> 00:03:39.760
 the control assessor and
 the authorizing official.
 
 59
-00:03:57.140 --> 00:04:01.108
+00:03:39.760 --> 00:03:43.728
 Their question is where the Risk
 Management Framework is in the workbook,
 
 60
-00:04:01.108 --> 00:04:02.865
+00:03:43.728 --> 00:03:45.485
 and what each step leaves behind.
 
 61
-00:04:02.865 --> 00:04:07.640
+00:03:45.485 --> 00:03:50.260
 The books answer it chapter by chapter;
 this page puts the answer in one place.
 
 62
-00:04:07.640 --> 00:04:15.202
+00:03:50.260 --> 00:03:57.822
 It walks all seven steps of NIST SP
 800-37 Revision 2 and their 47 tasks.
 
 63
-00:04:15.202 --> 00:04:18.180
+00:03:57.822 --> 00:04:00.800
 For each task it gives where
 the workbook treats it,
 
 64
-00:04:18.180 --> 00:04:21.939
+00:04:00.800 --> 00:04:04.559
 the evidence an assessor would
 read, and the kit that produces it.
 
 65
-00:04:21.939 --> 00:04:25.851
+00:04:04.559 --> 00:04:08.471
 The marks today: 24 covered, 14
 partial, 9 partial by design,
 
 66
-00:04:25.851 --> 00:04:29.762
+00:04:08.471 --> 00:04:12.382
 where the workbook gives a
 template and a prompt because
 
 67
-00:04:29.762 --> 00:04:33.590
+00:04:12.382 --> 00:04:16.210
 the decision belongs to the
 agency, and none not covered.
 
 68
-00:04:33.590 --> 00:04:37.465
+00:04:16.210 --> 00:04:20.085
 It also corrects a common
 mistake: FISMA isn't a level.
 
 69
-00:04:37.465 --> 00:04:41.390
+00:04:20.085 --> 00:04:24.010
 FISMA Moderate is shorthand for
 a categorization and a baseline.
 
 70
-00:04:41.390 --> 00:04:46.180
+00:04:24.010 --> 00:04:28.800
 The page is in review, waiting for a
 reviewer who didn't write the marks.
 
 71
-00:04:49.930 --> 00:04:56.530
+00:04:32.550 --> 00:04:39.150
 OMB M-19-17 is the federal policy for
 identity, credential and access management.
 
 72
-00:04:56.530 --> 00:05:02.405
+00:04:39.150 --> 00:04:45.025
 It tells agencies to run identity as one
 program, to manage devices and automated
 
 73
-00:05:02.405 --> 00:05:07.667
+00:04:45.025 --> 00:04:50.287
 technologies as well as people, to use
 PIV and derived PIV, and to federate.
 
 74
-00:05:07.667 --> 00:05:11.618
+00:04:50.287 --> 00:04:54.238
 The FICAM Architecture breaks
 the same ground into services.
 
 75
-00:05:11.618 --> 00:05:16.006
+00:04:54.238 --> 00:04:58.626
 This crosswalk maps both to the
 workbook's books, guides and kits.
 
 76
-00:05:16.006 --> 00:05:19.569
+00:04:58.626 --> 00:05:02.189
 It starts with nine identity
 areas, from workforce and
 
 77
-00:05:19.569 --> 00:05:24.005
+00:05:02.189 --> 00:05:06.625
 non-person identity to federation,
 governance and public identity.
 
 78
-00:05:24.005 --> 00:05:29.380
+00:05:06.625 --> 00:05:12.000
 Then it checks M-19-17 section by section
 and the FICAM services one by one.
 
 79
-00:05:29.380 --> 00:05:34.127
+00:05:12.000 --> 00:05:16.747
 Across those forty-two rows, the
 marks are 15 strong, 20 partial,
 
 80
-00:05:34.127 --> 00:05:38.780
+00:05:16.747 --> 00:05:21.400
 5 gaps, and 2 deliberately out of
 scope, with the reason stated.
 
 81
-00:05:38.780 --> 00:05:41.655
+00:05:21.400 --> 00:05:24.275
 Every mark comes from
 reading the linked pages.
 
 82
-00:05:41.655 --> 00:05:44.805
+00:05:24.275 --> 00:05:27.425
 Identity is where most of
 this program's work lands,
 
 83
-00:05:44.805 --> 00:05:49.005
+00:05:27.425 --> 00:05:31.625
 so naming the gaps plainly matters
 as much as showing the strengths.
 
 84
-00:05:49.005 --> 00:05:50.970
+00:05:31.625 --> 00:05:33.590
 The page is in review.
 
 85
-00:05:54.720 --> 00:05:58.520
+00:05:37.390 --> 00:05:41.004
 The books recommend Microsoft
 practices chapter by chapter:
 
 86
-00:05:58.520 --> 00:06:02.395
+00:05:41.004 --> 00:05:44.689
 block legacy authentication,
 require phishing-resistant MFA,
 
 87
-00:06:02.395 --> 00:06:06.270
+00:05:44.689 --> 00:05:48.374
 put privileged roles behind
 Privileged Identity Management,
 
 88
-00:06:06.270 --> 00:06:08.953
+00:05:48.374 --> 00:05:50.925
 use device compliance
 as the access signal,
 
 89
-00:06:08.953 --> 00:06:14.095
+00:05:50.925 --> 00:05:55.815
 connect servers through Azure Arc, and
 move SQL Server to Entra authentication.
 
 90
-00:06:14.095 --> 00:06:18.358
+00:05:55.815 --> 00:05:59.440
 This crosswalk puts 33 of
 those practices in one table.
 
 91
-00:06:18.358 --> 00:06:21.149
+00:05:59.440 --> 00:06:02.128
 Each row gives the
 practice and its chapter,
 
 92
-00:06:21.149 --> 00:06:26.189
+00:06:02.128 --> 00:06:06.980
 the Microsoft Learn page that defines
 it, the automated check that confirms it,
 
 93
-00:06:26.189 --> 00:06:30.143
+00:06:06.980 --> 00:06:10.788
 either a CISA ScubaGear policy
 ID or an Azure Policy built-in,
 
 94
-00:06:30.143 --> 00:06:32.546
+00:06:10.788 --> 00:06:13.102
 and the date the row was last reviewed.
 
 95
-00:06:32.546 --> 00:06:36.620
+00:06:13.102 --> 00:06:17.027
 Seeing them side by side surfaced
 things no single chapter shows.
 
 96
-00:06:36.620 --> 00:06:43.420
-One policy carries two version numbers
-between ScubaGear and the BOD 25-01 list.
+00:06:17.027 --> 00:06:23.354
+One policy carried two version numbers
+between ScubaGear and the BOD 25-01 list,
 
 97
-00:06:43.420 --> 00:06:45.882
-Intune has no ScubaGear coverage.
+00:06:23.354 --> 00:06:26.477
+until CISA updated the
+list in December 2026.
 
 98
-00:06:45.882 --> 00:06:49.182
+00:06:26.477 --> 00:06:28.866
+Intune has no ScubaGear coverage.
+
+99
+00:06:28.866 --> 00:06:32.046
 And Arc-enabled SQL Server
 has no built-in policy
 
-99
-00:06:49.182 --> 00:06:52.482
+100
+00:06:32.046 --> 00:06:35.227
 for Entra authentication,
 so it needs a custom check.
 
-100
-00:06:52.482 --> 00:06:54.300
+101
+00:06:35.227 --> 00:06:37.110
 The page is a draft.
 
-101
-00:06:58.050 --> 00:07:01.475
+102
+00:06:40.670 --> 00:06:44.095
 The Source Register is the
 foundation under everything else.
 
-102
-00:07:01.475 --> 00:07:06.012
+103
+00:06:44.095 --> 00:06:48.632
 A slide or a video description doesn't
 link straight to a publisher's page.
 
-103
-00:07:06.012 --> 00:07:10.737
+104
+00:06:48.632 --> 00:06:53.357
 It links to the source's row in this
 register, and the row links to the original.
 
-104
-00:07:10.737 --> 00:07:14.375
+105
+00:06:53.357 --> 00:06:56.995
 That matters because a released
 deck or video can't change,
 
-105
-00:07:14.375 --> 00:07:16.800
+106
+00:06:56.995 --> 00:06:59.420
 but publishers move pages all the time.
 
-106
-00:07:16.800 --> 00:07:18.788
+107
+00:06:59.420 --> 00:07:01.408
 With the register in between,
 
-107
-00:07:18.788 --> 00:07:23.013
+108
+00:07:01.408 --> 00:07:05.633
 a link in a released deck stays
 right: only the row has to change.
 
-108
-00:07:23.013 --> 00:07:27.687
+109
+00:07:05.633 --> 00:07:10.307
 The register holds 540 sources
 today, under three rules.
 
-109
-00:07:27.687 --> 00:07:33.488
+110
+00:07:10.307 --> 00:07:16.108
 A source's address is permanent: a row can
 be retired, but never deleted or renamed.
 
-110
-00:07:33.488 --> 00:07:36.642
+111
+00:07:16.108 --> 00:07:19.262
 Every change goes through
 a reviewed pull request,
 
-111
-00:07:36.642 --> 00:07:41.450
+112
+00:07:19.262 --> 00:07:24.070
 adds to the revision history, and sends
 the page back to its owner for approval.
 
-112
-00:07:41.450 --> 00:07:45.675
+113
+00:07:24.070 --> 00:07:28.295
 And the weekly source watch reads
 every row, shows the result in
 
-113
-00:07:45.675 --> 00:07:50.430
+114
+00:07:28.295 --> 00:07:33.050
 the Last scan column, and proposes
 fixes, but never edits on its own.
 
-114
-00:07:54.180 --> 00:07:57.805
+115
+00:07:36.800 --> 00:07:40.425
 The pages aren't six separate
 lists; they build on each other.
 
-115
-00:07:57.805 --> 00:08:00.995
+116
+00:07:40.425 --> 00:07:43.615
 The Federal Framework
 Crosswalk is the wide view,
 
-116
-00:08:00.995 --> 00:08:03.330
+117
+00:07:43.615 --> 00:07:45.950
 every book against every framework.
 
-117
-00:08:03.330 --> 00:08:08.744
+118
+00:07:45.950 --> 00:07:51.364
 The RMF Map takes its Risk Management
 Framework row and goes task by task; where
 
-118
-00:08:08.744 --> 00:08:13.992
+119
+00:07:51.364 --> 00:07:56.612
 the two disagree, the map wins, and the
 crosswalk's RMF score is derived from it.
 
-119
-00:08:13.992 --> 00:08:19.768
+120
+00:07:56.612 --> 00:08:02.388
 The M-19-17 and FICAM Crosswalk does
 the same deep dive for identity policy.
 
-120
-00:08:19.768 --> 00:08:24.596
+121
+00:08:02.388 --> 00:08:07.216
 The Microsoft Practice Crosswalk shows the
 specific practices behind the evidence,
 
-121
-00:08:24.596 --> 00:08:26.364
+122
+00:08:07.216 --> 00:08:08.984
 each tied to an automated check,
 
-122
-00:08:26.364 --> 00:08:30.717
+123
+00:08:08.984 --> 00:08:13.337
 and the Command Reference lists the kit
 commands that produce that evidence.
 
-123
-00:08:30.717 --> 00:08:34.768
+124
+00:08:13.337 --> 00:08:17.388
 Underneath all of them sits the
 Source Register, so every source the
 
-124
-00:08:34.768 --> 00:08:39.550
+125
+00:08:17.388 --> 00:08:22.170
 slides and videos cite has a permanent
 address that is checked every week.
 
-125
-00:08:43.300 --> 00:08:45.387
+126
+00:08:25.920 --> 00:08:28.007
 So who should open which page first?
 
-126
-00:08:45.387 --> 00:08:48.750
+127
+00:08:28.007 --> 00:08:31.370
 An engineer running the kits
 opens the Command Reference.
 
-127
-00:08:48.750 --> 00:08:52.963
+128
+00:08:31.370 --> 00:08:35.583
 An ISSO or a control
 assessor opens the RMF Map.
 
-128
-00:08:52.963 --> 00:08:59.250
+129
+00:08:35.583 --> 00:08:41.870
 An authorizing official reads the RMF Map,
 then the M-19-17 and FICAM Crosswalk.
 
-129
-00:08:59.250 --> 00:09:03.838
+130
+00:08:41.870 --> 00:08:46.458
 A CIO or program lead starts with
 the Federal Framework Crosswalk.
 
-130
-00:09:03.838 --> 00:09:08.624
+131
+00:08:46.458 --> 00:08:51.244
 An identity or cloud architect opens
 the Microsoft Practice Crosswalk.
 
-131
-00:09:08.624 --> 00:09:12.180
+132
+00:08:51.244 --> 00:08:54.800
 And anyone citing a source
 uses the Source Register.
 
-132
-00:09:15.930 --> 00:09:18.928
+133
+00:08:58.550 --> 00:09:01.548
 Finally, a reference page
 is only useful if you
 
-133
-00:09:18.928 --> 00:09:21.768
+134
+00:09:01.548 --> 00:09:04.388
 know how far to trust it,
 so each one tells you.
 
-134
-00:09:21.768 --> 00:09:25.794
+135
+00:09:04.388 --> 00:09:08.414
 The marks come from reading the
 chapters, not counting keywords:
 
-135
-00:09:25.794 --> 00:09:29.593
+136
+00:09:08.414 --> 00:09:12.213
 every hit is opened in context,
 and false matches are dropped.
 
-136
-00:09:29.593 --> 00:09:33.523
+137
+00:09:12.213 --> 00:09:16.143
 Each page shows its status,
 draft, in review or approved,
 
-137
-00:09:33.523 --> 00:09:36.231
+138
+00:09:16.143 --> 00:09:18.851
 and the date someone last reviewed it.
 
-138
-00:09:36.231 --> 00:09:39.950
+139
+00:09:18.851 --> 00:09:22.570
 A page left unreviewed for more
 than 90 days is flagged on the
 
-139
-00:09:39.950 --> 00:09:44.042
+140
+00:09:22.570 --> 00:09:26.662
 page and in the weekly source-watch
 issue until someone reviews it.
 
-140
-00:09:44.042 --> 00:09:45.906
+141
+00:09:26.662 --> 00:09:28.526
 And the gaps stay on the page.
 
-141
-00:09:45.906 --> 00:09:50.207
+142
+00:09:28.526 --> 00:09:32.827
 Partial rows, gaps and out-of-scope
 items are listed with their reasons,
 
-142
-00:09:50.207 --> 00:09:54.955
+143
+00:09:32.827 --> 00:09:37.575
 and where no automated check exists, the
 row says so rather than inventing one.
 
-143
-00:09:54.955 --> 00:09:59.969
+144
+00:09:37.575 --> 00:09:42.589
 Each of the six core pages also downloads
 as a Word document, and the Reference
 
-144
-00:09:59.969 --> 00:10:04.592
+145
+00:09:42.589 --> 00:09:47.212
 Set puts all six in one file, from the
 Reference tab or the Downloads page.
 
-145
-00:10:04.592 --> 00:10:05.420
+146
+00:09:47.212 --> 00:09:47.974
 Thank you.

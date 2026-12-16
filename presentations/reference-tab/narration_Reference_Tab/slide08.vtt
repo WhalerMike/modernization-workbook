@@ -1,78 +1,83 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.850
+00:00:00.100 --> 00:00:03.714
 The books recommend Microsoft
 practices chapter by chapter:
 
 2
-00:00:03.850 --> 00:00:07.725
+00:00:03.714 --> 00:00:07.399
 block legacy authentication,
 require phishing-resistant MFA,
 
 3
-00:00:07.725 --> 00:00:11.600
+00:00:07.399 --> 00:00:11.084
 put privileged roles behind
 Privileged Identity Management,
 
 4
-00:00:11.600 --> 00:00:14.283
+00:00:11.084 --> 00:00:13.635
 use device compliance
 as the access signal,
 
 5
-00:00:14.283 --> 00:00:19.425
+00:00:13.635 --> 00:00:18.525
 connect servers through Azure Arc, and
 move SQL Server to Entra authentication.
 
 6
-00:00:19.425 --> 00:00:23.688
+00:00:18.525 --> 00:00:22.150
 This crosswalk puts 33 of
 those practices in one table.
 
 7
-00:00:23.688 --> 00:00:26.479
+00:00:22.150 --> 00:00:24.838
 Each row gives the
 practice and its chapter,
 
 8
-00:00:26.479 --> 00:00:31.519
+00:00:24.838 --> 00:00:29.690
 the Microsoft Learn page that defines
 it, the automated check that confirms it,
 
 9
-00:00:31.519 --> 00:00:35.473
+00:00:29.690 --> 00:00:33.498
 either a CISA ScubaGear policy
 ID or an Azure Policy built-in,
 
 10
-00:00:35.473 --> 00:00:37.876
+00:00:33.498 --> 00:00:35.812
 and the date the row was last reviewed.
 
 11
-00:00:37.876 --> 00:00:41.950
+00:00:35.812 --> 00:00:39.737
 Seeing them side by side surfaced
 things no single chapter shows.
 
 12
-00:00:41.950 --> 00:00:48.750
-One policy carries two version numbers
-between ScubaGear and the BOD 25-01 list.
+00:00:39.737 --> 00:00:46.064
+One policy carried two version numbers
+between ScubaGear and the BOD 25-01 list,
 
 13
-00:00:48.750 --> 00:00:51.212
-Intune has no ScubaGear coverage.
+00:00:46.064 --> 00:00:49.187
+until CISA updated the
+list in December 2026.
 
 14
-00:00:51.212 --> 00:00:54.512
+00:00:49.187 --> 00:00:51.576
+Intune has no ScubaGear coverage.
+
+15
+00:00:51.576 --> 00:00:54.756
 And Arc-enabled SQL Server
 has no built-in policy
 
-15
-00:00:54.512 --> 00:00:57.812
+16
+00:00:54.756 --> 00:00:57.937
 for Entra authentication,
 so it needs a custom check.
 
-16
-00:00:57.812 --> 00:00:59.330
+17
+00:00:57.937 --> 00:00:59.520
 The page is a draft.

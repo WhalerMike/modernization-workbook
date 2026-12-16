@@ -1200,132 +1200,137 @@ apps have no passwords,
 and that credential lifetimes are capped.
 
 251
-00:15:17.608 --> 00:15:20.717
-And it marks blocking risky
-AI agents as required,
+00:15:17.608 --> 00:15:23.745
+And blocking risky AI agents is now on
+CISA's required list, since December 2026.
 
 252
-00:15:20.717 --> 00:15:24.207
-though CISA's own list didn't
-include it in late October.
+00:15:23.745 --> 00:15:26.212
+Enforce it where the agent risk condition,
 
 253
-00:15:24.207 --> 00:15:26.622
-So record it now, and
-enforce it when agent
+00:15:26.212 --> 00:15:29.032
+still in preview, and its
+licenses are available.
 
 254
-00:15:26.622 --> 00:15:29.108
-risk is generally available in your cloud.
+00:15:29.032 --> 00:15:31.932
+Where they aren't, report it
+as an explained deviation,
 
 255
-00:15:29.108 --> 00:15:31.445
-Run the checks on the monitoring cadence,
+00:15:31.932 --> 00:15:34.633
+with the authorizing
+official's risk acceptance.
 
 256
-00:15:31.445 --> 00:15:34.607
+00:15:34.633 --> 00:15:36.970
+Run the checks on the monitoring cadence,
+
+257
+00:15:36.970 --> 00:15:40.132
 and file each run with its
 date, tenant and check version.
 
-257
-00:15:34.607 --> 00:15:36.895
+258
+00:15:40.132 --> 00:15:42.420
 Rollback is defined for every step.
 
-258
-00:15:36.895 --> 00:15:41.545
+259
+00:15:42.420 --> 00:15:47.070
 Part 1's steps roll back by re-deciding,
 or by an exception with an end date.
 
-259
-00:15:41.545 --> 00:15:43.870
+260
+00:15:47.070 --> 00:15:49.395
 Least privilege goes back to report-only.
 
-260
-00:15:43.870 --> 00:15:46.120
+261
+00:15:49.395 --> 00:15:51.645
 Conversion re-enables the old account.
 
-261
-00:15:46.120 --> 00:15:50.382
+262
+00:15:51.645 --> 00:15:55.920
 And decommissioning reactivates,
 or restores within thirty days.
 
-262
-00:15:53.760 --> 00:15:55.522
+263
+00:15:59.720 --> 00:16:01.482
 Keep five dangers in view.
 
-263
-00:15:55.522 --> 00:15:58.556
+264
+00:16:01.482 --> 00:16:04.516
 Every app owner can add a
 credential and act as the app,
 
-264
-00:15:58.556 --> 00:16:01.360
+265
+00:16:04.516 --> 00:16:07.320
 so keep owners to the two
 people who configure it.
 
-265
-00:16:01.360 --> 00:16:05.100
+266
+00:16:07.320 --> 00:16:11.060
 Disabled isn't revoked, because
 issued tokens stay valid,
 
-266
-00:16:05.100 --> 00:16:08.123
+267
+00:16:11.060 --> 00:16:14.083
 so in an incident, also
 remove the credentials.
 
-267
-00:16:08.123 --> 00:16:12.748
+268
+00:16:14.083 --> 00:16:18.708
 A privileged service principal is a
 control-plane asset, not an ordinary app.
 
-268
-00:16:12.748 --> 00:16:16.367
+269
+00:16:18.708 --> 00:16:22.327
 Workload Conditional Access
 silently skips managed identities,
 
-269
-00:16:16.367 --> 00:16:19.460
+270
+00:16:22.327 --> 00:16:25.420
 multitenant apps, and anything
 assigned through a group.
 
-270
-00:16:19.460 --> 00:16:23.067
+271
+00:16:25.420 --> 00:16:29.027
 And by default, whoever builds
 an agent becomes its sponsor,
 
-271
-00:16:23.067 --> 00:16:26.673
+272
+00:16:29.027 --> 00:16:32.633
 so close blueprint creation
 and set the sponsor on purpose.
 
-272
-00:16:26.673 --> 00:16:31.660
+273
+00:16:32.633 --> 00:16:37.620
 Where to go next: Part 1 covers inventory,
 decisions and credential rules.
 
-273
-00:16:31.660 --> 00:16:35.108
+274
+00:16:37.620 --> 00:16:41.068
 The developer workbook,
 Building Non-Person Identity,
 
-274
-00:16:35.108 --> 00:16:38.785
+275
+00:16:41.068 --> 00:16:44.745
 has chapters five to ten for
 these gates, each with its labs.
 
-275
-00:16:38.785 --> 00:16:40.573
+276
+00:16:44.745 --> 00:16:46.533
 The Labs page lists them all.
 
-276
-00:16:40.573 --> 00:16:42.898
+277
+00:16:46.533 --> 00:16:48.858
 A person leaves and HR tells you.
 
-277
-00:16:42.898 --> 00:16:45.822
+278
+00:16:48.858 --> 00:16:51.782
 A service account's owner
 leaves and nothing tells you.
 
-278
-00:16:45.822 --> 00:16:48.020
+279
+00:16:51.782 --> 00:16:53.980
 These gates build the record that does.

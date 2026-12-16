@@ -130,7 +130,7 @@ const W3 = 3.9, G3 = 0.225;
   const p1 = panel(s, "Scuba", 0.6, 1.45, W2, null, HEX.red, HEX.redTint, "SCUBAGEAR: THE BOD 25-01 TOOL", null, [
     "BOD 25-01 names CISA's SCuBA assessment tools; the Zero Trust Assessment isn't one",
     "Covers Exchange Online, Teams, SharePoint and Power Platform, which the Zero Trust Assessment doesn't test",
-    "22 of BOD 25-01's 50 mandatory Microsoft 365 policies sit in those four products",
+    "26 of BOD 25-01's 56 mandatory Microsoft 365 policies sit in those four products",
   ], 13);
   const p2 = panel(s, "ZTA", 0.6 + W2 + G2, 1.45, W2, null, HEX.navy, HEX.navyTint, "ZERO TRUST ASSESSMENT: BREADTH", null, [
     "Devices, network, data and security operations, which ScubaGear doesn't cover",
@@ -145,7 +145,7 @@ const W3 = 3.9, G3 = 0.225;
     "because \"the Zero Trust Assessment covers identity\" leaves mandatory policies unassessed and stops the reporting BOD 25-01 requires.");
   sources(s, "Sources: Guide, Step 1, Step 9, \"Federal requirements and KSIs\"; Book 11, Ch 05; CISA BOD 25-01; CISA ScubaGear.");
   notes(s,
-`So run it alongside ScubaGear, never instead. CISA's directive B O D twenty-five oh-one names CISA's SCuBA tools, and the Zero Trust Assessment isn't one of them. ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, which the Zero Trust Assessment doesn't test, and the Zero Trust and Assessment book counts twenty-two of the directive's fifty mandatory Microsoft three sixty-five policies in those four products. The Zero Trust Assessment brings breadth instead: devices, network, data and security operations. The two overlap mostly on Entra I D identity and email threat policies, and a shared area isn't a duplicate check. When both fail the same setting, the ScubaGear finding is the directive's deviation and carries its reporting; the Zero Trust Assessment finding is supporting evidence for the same control. Nothing in this guide reports to CISA.`,
+`So run it alongside ScubaGear, never instead. CISA's directive B O D twenty-five oh-one names CISA's SCuBA tools, and the Zero Trust Assessment isn't one of them. ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, which the Zero Trust Assessment doesn't test, and the Zero Trust and Assessment book counts twenty-six of the directive's fifty-six mandatory Microsoft three sixty-five policies in those four products. The Zero Trust Assessment brings breadth instead: devices, network, data and security operations. The two overlap mostly on Entra I D identity and email threat policies, and a shared area isn't a duplicate check. When both fail the same setting, the ScubaGear finding is the directive's deviation and carries its reporting; the Zero Trust Assessment finding is supporting evidence for the same control. Nothing in this guide reports to CISA.`,
   `${G} — Step 1 ("Not a substitute for ScubaGear"), Step 9 ("ScubaGear"), "Federal requirements and KSIs"; Book 11, Chapter 05 — "Where they overlap, and where they don't," "What this means for an agency."`);
 }
 endModule(SWHY);

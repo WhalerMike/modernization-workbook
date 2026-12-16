@@ -281,100 +281,100 @@
  ],
  "6": [
   [
-   0.05,
-   4.112,
+   0.1,
+   3.6,
    "B O D twenty-five oh-one is narrower and much more concrete."
   ],
   [
-   4.162,
-   6.787,
+   3.65,
+   6.325,
    "sis-uh issued it in December 2024 for every production cloud tenant with a finalized scuba baseline."
   ],
   [
-   10.95,
-   12.3,
+   9.975,
+   11.238,
    "It has six required actions, from inventorying tenants and deploying the scuba tools, to implementing the mandatory policies and explaining deviations with each report; the slide has the dates."
   ],
   [
-   23.25,
-   6.9,
-   "The mandatory list is a subset of the baselines: for Microsoft 365 it's 50 policies."
+   21.212,
+   9.838,
+   "The mandatory list is a subset of the baselines: for Microsoft 365 it's 56 policies, since sis-uh's update in December 2026."
   ],
   [
-   30.15,
-   6.525,
+   31.05,
+   6.1,
    "Google Workspace is in scope now too, with its policies due December 1, 2026."
   ],
   [
-   36.675,
-   9.175,
+   37.15,
+   8.525,
    "Scope is limited to software as a service, so Azure subscriptions are out even when they share the tenant, and on-premises Active Directory is untouched."
   ],
   [
-   45.85,
-   3.525,
+   45.675,
+   3.538,
    "Inventory, deployment and explanations take days."
   ],
   [
-   49.375,
-   5.45,
+   49.212,
+   5.1,
    "Implementing the policies is architecture, and that's what the directive really exists for."
   ],
   [
-   54.825,
-   2.425,
+   54.312,
+   2.325,
    "Next, the two tools that measure it."
   ]
  ],
  "7": [
   [
-   0.05,
-   8.438,
+   0.1,
+   7.45,
    "Agencies run two free, read-only assessments of their Microsoft cloud, and often drop one because both seem to cover identity."
   ],
   [
-   8.488,
-   1.825,
+   7.5,
+   1.913,
    "But they answer different questions."
   ],
   [
-   10.312,
-   5.15,
+   9.412,
+   4.638,
    "ScubaGear is sis-uh's tool, and asks whether the tenant meets the federal baseline."
   ],
   [
-   15.463,
-   6.0,
+   14.05,
+   5.65,
    "Microsoft's Zero Trust Assessment asks how mature the environment is against Microsoft's guidance."
   ],
   [
-   21.462,
-   7.112,
+   19.7,
+   6.963,
    "It's a community project maintained by Microsoft employees, not an official product, and no support program covers it."
   ],
   [
-   28.575,
-   3.65,
-   "They overlap on Entra ID and some Defender policies."
+   26.663,
+   3.5,
+   "They overlap on Entra I D and some Defender policies."
   ],
   [
-   32.225,
-   8.85,
-   "But only ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, and 22 of the 50 mandatory policies live there."
+   30.163,
+   9.262,
+   "But only ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, and 26 of the 56 mandatory policies liv there."
   ],
   [
-   41.075,
-   6.475,
+   39.425,
+   6.438,
    "Drop ScubaGear and you leave mandatory policies unassessed, and stop the reporting the directive requires."
   ],
   [
-   47.55,
-   8.45,
+   45.862,
+   8.412,
    "So run both, and reconcile at the control level: the tenant setting, and the special publication eight hundred fifty-three control it supports."
   ],
   [
-   56.0,
-   3.788,
+   54.275,
+   3.65,
    "Next, everything beyond Microsoft 365."
   ]
  ],

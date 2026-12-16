@@ -255,10 +255,10 @@ Wave four is risk and workloads, including CA039, which blocks the synchronizati
     [k("2.1"), c("Users detected as high risk shall be blocked"), c("CA013, in its block form")],
     [k("2.3"), c("Sign-ins detected as high risk shall be blocked"), c("CA019 (CA012 until retired)")],
     [k("3.1"), c("Phishing-resistant MFA for all users"), c("CA022; CA003 for admins")],
-    [k("3.2"), c("Another MFA method until 3.1 is enforced"), c("CA006, CA009, CA018")],
+    [k("3.2"), c("MFA for all users; covers the time until 3.1"), c("CA006, CA009, CA018")],
     [k("3.6"), c("Phishing-resistant MFA for highly privileged roles"), c("CA003")],
   ], [1.2, 3.8, 2.4], { y: 1.5, fontSize: 12.5, rowH: [0.4, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5] });
-  txt(s, "Should note", "SCuBA SHOULD items also met: CA007 (MS.AAD.3.7, managed devices) and CA020 (MS.AAD.3.8, managed devices to register MFA).",
+  txt(s, "Should note", "SCuBA SHOULD items also met: CA007 (MS.AAD.3.7) and CA020 (MS.AAD.3.8). MS.AAD.9.1, risky AI agents blocked, required since December 11, 2026, is in AI Identity Governance, not this library.",
     { x: 0.6, y: 5.02, w: 7.4, h: 0.5, fontSize: 12, italic: true, color: HEX.slate });
   panel(s, "Conflict", 8.25, 1.5, 4.5, 3.95, HEX.redTint, HEX.red, "When guidance conflicts", [
     "Microsoft recommends “require risk remediation” for high-risk users",
@@ -271,7 +271,7 @@ Wave four is risk and workloads, including CA039, which blocks the synchronizati
   sources(s, "Sources: CISA BOD 25-01 and its required configurations; SCuBA Entra ID baseline; Microsoft Learn — managed policies, grant controls. Book 04, Ch. 03 and 07.");
   notes(s, `Why does the library look this way? Much of it is the answer to CISA's BOD 25-01, which requires federal civilian agencies to implement CISA's mandatory configurations for in-scope cloud tenants. The deadline for the configurations effective at issuance was June 20, 2025.
 
-The table lists the Entra ID items that Conditional Access answers. Legacy authentication blocked: CA001. High-risk users blocked: CA013. High-risk sign-ins blocked: CA019. Phishing-resistant MFA for all users: CA022, with CA003 for administrators. Another MFA method until then: CA006, CA009 and CA018, as the interim. And phishing-resistant MFA for highly privileged roles: CA003. Two SHOULD items from the SCuBA baseline are met by CA007 and CA020. The other mandatory Entra items, such as authentication methods settings, application consent and the privileged-role rules, aren't Conditional Access settings, and the book covers them elsewhere.
+The table lists the Entra ID items that Conditional Access answers. Legacy authentication blocked: CA001. High-risk users blocked: CA013. High-risk sign-ins blocked: CA019. Phishing-resistant MFA for all users: CA022, with CA003 for administrators. MFA for all users, MS.AAD.3.2v2 since CISA's December 11, 2026 update: CA006, CA009 and CA018, which cover the time until then. And phishing-resistant MFA for highly privileged roles: CA003. Two SHOULD items from the SCuBA baseline are also met: managed devices, by CA007, and managed devices to register MFA, by CA020. The same update added MS.AAD.9.1v1, risky AI agents blocked. Its Conditional Access block isn't in this library; it's in AI Identity Governance. The other mandatory Entra items, such as authentication methods settings, application consent and the privileged-role rules, aren't Conditional Access settings, and the book covers them elsewhere.
 
 One conflict is worth understanding. Book 02 adopted Microsoft's current recommendation for high-risk users, require risk remediation. BOD 25-01 says high-risk users shall be blocked. Both can't win, because when several risk policies apply, block overrides remediation. So in any tenant within the directive's scope, CA013's grant is Block, it includes all users rather than only members, and recovery runs through the help desk: an administrator confirms the account, resets credentials and dismisses the risk. Where the directive doesn't apply, CA013 uses remediation for members.
 

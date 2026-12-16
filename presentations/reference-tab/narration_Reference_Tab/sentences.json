@@ -270,43 +270,43 @@
  ],
  "8": [
   [
-   0.05,
-   19.375,
+   0.1,
+   18.425,
    "The books recommend Microsoft practices chapter by chapter: block legacy authentication, require phishing-resistant M F A, put privileged roles behind Privileged Identity Management, use device compliance as the access signal, connect servers through Azure Arc, and move sequel Server to Entra authentication."
   ],
   [
-   19.425,
-   4.263,
+   18.525,
+   3.625,
    "This crosswalk puts 33 of those practices in one table."
   ],
   [
-   23.688,
-   14.188,
+   22.15,
+   13.662,
    "Each row gives the practice and its chapter, the Microsoft Learn page that defines it, the automated check that confirms it, either a sis-uh ScubaGear policy I D or an Azure Policy built-in, and the date the row was last reviewed."
   ],
   [
-   37.875,
-   4.075,
+   35.812,
+   3.925,
    "Seeing them side by side surfaced things no single chapter shows."
   ],
   [
-   41.95,
-   6.8,
-   "One policy carries two version numbers between ScubaGear and the B O D twenty-five oh-one list."
+   39.737,
+   9.45,
+   "One policy carried two version numbers between ScubaGear and the B O D twenty-five oh-one list, until sis-uh updated the list in December 2026."
   ],
   [
-   48.75,
-   2.462,
+   49.188,
+   2.388,
    "Intune has no ScubaGear coverage."
   ],
   [
-   51.212,
-   6.6,
+   51.575,
+   6.362,
    "And Arc-enabled sequel Server has no built-in policy for Entra authentication, so it needs a custom check."
   ],
   [
-   57.812,
-   1.462,
+   57.938,
+   1.575,
    "The page is a draft."
   ]
  ],

@@ -296,1343 +296,1343 @@ And every policy is created
 in report-only first.
 
 62
-00:04:01.087 --> 00:04:03.680
+00:04:01.087 --> 00:04:00.690
 Next, who those policies reach.
 
 63
-00:04:07.430 --> 00:04:12.283
+00:04:00.690 --> 00:04:05.543
 Policies target populations, never
 people, and the populations are personas,
 
 64
-00:04:12.283 --> 00:04:15.467
+00:04:05.543 --> 00:04:08.727
 kept identical to those in
 Identity and Directory.
 
 65
-00:04:15.467 --> 00:04:19.055
+00:04:08.727 --> 00:04:12.315
 Admins carry the most risk and
 get the strictest policies.
 
 66
-00:04:19.055 --> 00:04:21.667
+00:04:12.315 --> 00:04:14.927
 Internals are employees and contractors.
 
 67
-00:04:21.667 --> 00:04:25.872
+00:04:14.927 --> 00:04:19.132
 Externals are partner guests, Guests
 are everyone else from outside,
 
 68
-00:04:25.872 --> 00:04:28.896
+00:04:19.132 --> 00:04:22.156
 and workload identities
 are service principals,
 
 69
-00:04:28.896 --> 00:04:32.880
+00:04:22.156 --> 00:04:26.140
 which have to be assigned to a policy
 directly, not through a group.
 
 70
-00:04:32.880 --> 00:04:35.766
+00:04:26.140 --> 00:04:29.026
 And break-glass, the
 two emergency accounts,
 
 71
-00:04:35.766 --> 00:04:38.492
+00:04:29.026 --> 00:04:31.752
 are excluded from every enforced policy.
 
 72
-00:04:38.492 --> 00:04:41.068
+00:04:31.752 --> 00:04:34.328
 Here's the failure mode
 that shapes the design.
 
 73
-00:04:41.068 --> 00:04:44.893
+00:04:34.328 --> 00:04:38.153
 Persona groups are built from
 attributes, so a user with an empty
 
 74
-00:04:44.893 --> 00:04:49.006
+00:04:38.153 --> 00:04:42.266
 attribute falls outside every policy
 that includes only that group.
 
 75
-00:04:49.006 --> 00:04:51.280
+00:04:42.266 --> 00:04:44.540
 That's an exclusion nobody approved.
 
 76
-00:04:51.280 --> 00:04:55.382
+00:04:44.540 --> 00:04:48.642
 So the library includes all
 users, excludes narrowly,
 
 77
-00:04:55.382 --> 00:05:01.800
+00:04:48.642 --> 00:04:55.060
 and adds a deliberately redundant catch-all:
 MFA for all users on all resources.
 
 78
-00:05:05.550 --> 00:05:10.337
+00:04:58.810 --> 00:05:03.597
 The library is enforced in five
 waves, each closing a class of risk.
 
 79
-00:05:10.337 --> 00:05:15.575
+00:05:03.597 --> 00:05:08.835
 Wave one is the foundation, and anyone
 already on modern clients won't notice it.
 
 80
-00:05:15.575 --> 00:05:19.648
+00:05:08.835 --> 00:05:12.908
 It blocks legacy authentication,
 after at least two weeks of hunting
 
 81
-00:05:19.648 --> 00:05:23.650
+00:05:12.908 --> 00:05:16.910
 down remaining clients like
 multifunction devices that send mail.
 
 82
-00:05:23.650 --> 00:05:28.530
+00:05:16.910 --> 00:05:21.790
 It also stops an attacker with a password
 from registering their own MFA method,
 
 83
-00:05:28.530 --> 00:05:31.562
+00:05:21.790 --> 00:05:24.822
 and blocks the flows used
 in device-code phishing.
 
 84
-00:05:31.562 --> 00:05:36.428
+00:05:24.822 --> 00:05:29.688
 Wave two is administrators: phishing-resistant
 strength, compliant devices,
 
 85
-00:05:36.428 --> 00:05:41.750
+00:05:29.688 --> 00:05:35.010
 trusted locations, and admin portals
 reachable only from privileged workstations.
 
 86
-00:05:41.750 --> 00:05:46.425
+00:05:35.010 --> 00:05:39.685
 Wave three is the one users
 notice, the workforce MFA baseline,
 
 87
-00:05:46.425 --> 00:05:50.550
+00:05:39.685 --> 00:05:43.810
 managed devices, partners and
 guests, and the catch-all.
 
 88
-00:05:50.550 --> 00:05:52.912
+00:05:43.810 --> 00:05:46.172
 Wave four is risk and workloads.
 
 89
-00:05:52.912 --> 00:05:58.940
+00:05:46.172 --> 00:05:52.200
 And wave five is the end state:
 phishing-resistant MFA for every member.
 
 90
-00:06:02.690 --> 00:06:04.553
+00:05:55.950 --> 00:05:57.813
 Why does the library look this way?
 
 91
-00:06:04.553 --> 00:06:07.954
+00:05:57.813 --> 00:06:01.214
 Much of it answers CISA's BOD 25-01,
 
 92
-00:06:07.954 --> 00:06:13.362
+00:06:01.214 --> 00:06:06.622
 which requires federal civilian
 agencies to implement CISA's mandatory
 
 93
-00:06:13.362 --> 00:06:16.502
+00:06:06.622 --> 00:06:09.762
 configurations for in-scope cloud tenants,
 
 94
-00:06:16.502 --> 00:06:19.903
+00:06:09.762 --> 00:06:13.163
 with a deadline of June
 20, 2025 for the first set.
 
 95
-00:06:19.903 --> 00:06:24.190
+00:06:13.163 --> 00:06:17.450
 The table maps each Entra ID item
 to the policy that meets it,
 
 96
-00:06:24.190 --> 00:06:29.877
+00:06:17.450 --> 00:06:23.137
 from blocking legacy authentication to
 phishing-resistant MFA for everyone.
 
 97
-00:06:29.877 --> 00:06:32.128
+00:06:23.137 --> 00:06:25.388
 One conflict is worth understanding.
 
 98
-00:06:32.128 --> 00:06:37.246
+00:06:25.388 --> 00:06:30.506
 Microsoft Learn's Conditional Access
 guidance recommends require risk remediation
 
 99
-00:06:37.246 --> 00:06:42.150
+00:06:30.506 --> 00:06:35.410
 for high-risk users, but the directive's
 required configurations say block them, and
 
 100
-00:06:42.150 --> 00:06:46.841
+00:06:35.410 --> 00:06:40.101
 Microsoft Learn's page on managed policies
 says that when both apply, block wins.
 
 101
-00:06:46.841 --> 00:06:49.281
+00:06:40.101 --> 00:06:42.541
 So in a tenant within
 the directive's scope,
 
 102
-00:06:49.281 --> 00:06:52.978
+00:06:42.541 --> 00:06:46.238
 high-risk users are blocked and
 recovered through the help desk.
 
 103
-00:06:52.978 --> 00:06:57.707
+00:06:46.238 --> 00:06:50.967
 Last, Microsoft creates some policies
 itself and turns them on later,
 
 104
-00:06:57.707 --> 00:07:02.290
+00:06:50.967 --> 00:06:55.550
 so the program records a decision
 for each: adopt or supersede.
 
 105
-00:07:06.040 --> 00:07:09.665
+00:06:59.300 --> 00:07:02.925
 Module two is getting the
 library into production safely.
 
 106
-00:07:09.665 --> 00:07:12.451
+00:07:02.925 --> 00:07:05.711
 A policy that targets
 all users can lock out
 
 107
-00:07:12.451 --> 00:07:15.702
+00:07:05.711 --> 00:07:08.962
 the whole organization,
 administrators included.
 
 108
-00:07:15.702 --> 00:07:20.238
+00:07:08.962 --> 00:07:13.498
 So this module covers the gates,
 reading report-only and rolling back,
 
 109
-00:07:20.238 --> 00:07:25.200
+00:07:13.498 --> 00:07:18.460
 governed exclusions, break-glass
 accounts, and what the logs must show.
 
 110
-00:07:28.950 --> 00:07:32.863
+00:07:22.210 --> 00:07:26.123
 Every policy, in every
 wave, passes the same gates.
 
 111
-00:07:32.863 --> 00:07:37.899
+00:07:26.123 --> 00:07:31.159
 First report-only for two to four weeks,
 while impact and gaps are reviewed.
 
 112
-00:07:37.899 --> 00:07:41.400
+00:07:31.159 --> 00:07:34.660
 Then a two-week pilot with
 IT and security staff.
 
 113
-00:07:41.400 --> 00:07:46.800
+00:07:34.660 --> 00:07:40.060
 Then expansion ring by ring, and finally
 steady state, enforced and monitored.
 
 114
-00:07:46.800 --> 00:07:50.769
+00:07:40.060 --> 00:07:44.029
 Inside that runs a seven-step
 cycle: check the prerequisites,
 
 115
-00:07:50.769 --> 00:07:54.658
+00:07:44.029 --> 00:07:47.918
 create the policy in report-only,
 measure for at least a week,
 
 116
-00:07:54.658 --> 00:08:00.214
+00:07:47.918 --> 00:07:53.474
 fix the causes rather than adding exclusions,
 get owner approval as change evidence,
 
 117
-00:08:00.214 --> 00:08:04.262
+00:07:53.474 --> 00:07:57.522
 enforce ring by ring, and watch
 each ring for forty-eight hours.
 
 118
-00:08:04.262 --> 00:08:08.912
+00:07:57.522 --> 00:08:02.172
 Turning an all-users policy straight
 from off to on is never allowed.
 
 119
-00:08:08.912 --> 00:08:12.491
+00:08:02.172 --> 00:08:05.751
 And the readiness gates are
 measured numbers, not estimates:
 
 120
-00:08:12.491 --> 00:08:16.068
+00:08:05.751 --> 00:08:09.328
 ninety-five percent of users
 ready for the policy's strength,
 
 121
-00:08:16.068 --> 00:08:19.650
+00:08:09.328 --> 00:08:12.910
 and ninety percent of devices
 enrolled and compliant.
 
 122
-00:08:23.400 --> 00:08:27.125
+00:08:16.660 --> 00:08:20.385
 Report-only is a policy state,
 not a test environment.
 
 123
-00:08:27.125 --> 00:08:31.572
+00:08:20.385 --> 00:08:24.832
 The policy is evaluated at every
 sign-in and the result is logged,
 
 124
-00:08:31.572 --> 00:08:33.250
+00:08:24.832 --> 00:08:26.510
 but nothing is enforced.
 
 125
-00:08:33.250 --> 00:08:34.712
+00:08:26.510 --> 00:08:27.972
 There are four results.
 
 126
-00:08:34.712 --> 00:08:37.988
+00:08:27.972 --> 00:08:31.248
 Success means the controls
 were already satisfied.
 
 127
-00:08:37.988 --> 00:08:40.162
+00:08:31.248 --> 00:08:33.422
 Failure means a block would have happened.
 
 128
-00:08:40.162 --> 00:08:43.662
+00:08:33.422 --> 00:08:36.922
 User action required means the
 user would have been prompted.
 
 129
-00:08:43.662 --> 00:08:46.745
+00:08:36.922 --> 00:08:40.005
 And not applied means the
 conditions didn't match,
 
 130
-00:08:46.745 --> 00:08:48.925
+00:08:40.005 --> 00:08:42.185
 often because the user is excluded.
 
 131
-00:08:48.925 --> 00:08:52.506
+00:08:42.185 --> 00:08:45.766
 To change an enforced policy,
 make a report-only copy,
 
 132
-00:08:52.506 --> 00:08:55.337
+00:08:45.766 --> 00:08:48.597
 compare the two, then update the original.
 
 133
-00:08:55.337 --> 00:08:59.593
+00:08:48.597 --> 00:08:52.853
 Rollback has four sizes, from
 reverting one policy to report-only
 
 134
-00:08:59.593 --> 00:09:03.138
+00:08:52.853 --> 00:08:56.398
 up to setting a whole wave
 back and opening an incident.
 
 135
-00:09:03.138 --> 00:09:07.750
+00:08:56.398 --> 00:09:01.010
 What's never on the list is deletion, because
 it breaks the policy's change history.
 
 136
-00:09:07.750 --> 00:09:12.970
+00:09:01.010 --> 00:09:06.230
 And if the tenant locks out entirely, an
 emergency account reverses the change.
 
 137
-00:09:16.720 --> 00:09:21.806
+00:09:09.980 --> 00:09:15.066
 An exclusion overrides everything, so
 each one is a standing hole in policy,
 
 138
-00:09:21.806 --> 00:09:25.333
+00:09:15.066 --> 00:09:18.593
 and they pile up the way
 Group Policy exceptions did.
 
 139
-00:09:25.333 --> 00:09:29.407
+00:09:18.593 --> 00:09:22.667
 That's why the program treats every
 exclusion as a governed object.
 
 140
-00:09:29.407 --> 00:09:32.858
+00:09:22.667 --> 00:09:26.118
 The only permanent one is
 the emergency access group.
 
 141
-00:09:32.858 --> 00:09:37.020
+00:09:26.118 --> 00:09:30.280
 Every other exclusion is tied
 to one policy and one reason.
 
 142
-00:09:37.020 --> 00:09:41.353
+00:09:30.280 --> 00:09:34.613
 Approved travel, for example, lets
 a traveler past the country block
 
 143
-00:09:41.353 --> 00:09:45.995
+00:09:34.613 --> 00:09:39.255
 for at most fourteen days, granted
 through PIM after an approved request.
 
 144
-00:09:45.995 --> 00:09:50.092
+00:09:39.255 --> 00:09:43.352
 The rules apply to all of
 them: an exclusion is a group,
 
 145
-00:09:50.092 --> 00:09:55.333
+00:09:43.352 --> 00:09:48.593
 never a named user, and it has an owner,
 a reason, an expiry and a review.
 
 146
-00:09:55.333 --> 00:09:58.070
+00:09:48.593 --> 00:09:51.330
 Test the exclusion, not just the policy.
 
 147
-00:09:58.070 --> 00:10:01.707
+00:09:51.330 --> 00:09:54.967
 And remember the quieter
 failure, an empty attribute that
 
 148
-00:10:01.707 --> 00:10:05.860
+00:09:54.967 --> 00:09:59.120
 drops someone out of a dynamic
 group nobody meant to exclude.
 
 149
-00:10:09.660 --> 00:10:12.819
+00:10:02.920 --> 00:10:06.079
 Every control that blocks
 an administrative path also
 
 150
-00:10:12.819 --> 00:10:15.772
+00:10:06.079 --> 00:10:09.032
 creates a way to lock the
 agency out of its own tenant.
 
 151
-00:10:15.772 --> 00:10:18.988
+00:10:09.032 --> 00:10:12.248
 Emergency access accounts,
 break-glass, are the answer,
 
 152
-00:10:18.988 --> 00:10:23.197
+00:10:12.248 --> 00:10:16.457
 and they're the only standing privilege
 the program accepts by design.
 
 153
-00:10:23.197 --> 00:10:27.434
+00:10:16.457 --> 00:10:20.694
 There are two, cloud-only, not tied
 to any one person, holding permanent
 
 154
-00:10:27.434 --> 00:10:31.597
+00:10:20.694 --> 00:10:24.857
 Global Administrator, and signing
 in with a passkey or certificate.
 
 155
-00:10:31.597 --> 00:10:34.636
+00:10:24.857 --> 00:10:27.896
 A password in a sealed
 envelope no longer works,
 
 156
-00:10:34.636 --> 00:10:38.998
+00:10:27.896 --> 00:10:32.258
 because Microsoft's mandatory MFA
 now applies to the admin portals.
 
 157
-00:10:38.998 --> 00:10:41.701
+00:10:32.258 --> 00:10:34.961
 They're excluded from
 every restrictive policy,
 
 158
-00:10:41.701 --> 00:10:44.810
+00:10:34.961 --> 00:10:38.070
 and every use is a critical
 incident until it's reviewed.
 
 159
-00:10:44.810 --> 00:10:49.413
+00:10:38.070 --> 00:10:42.673
 They're tested at least every ninety days,
 and because NIST expects such accounts
 
 160
-00:10:49.413 --> 00:10:53.810
+00:10:42.673 --> 00:10:47.070
 to disable automatically, the security
 plan records a documented deviation.
 
 161
-00:10:53.810 --> 00:10:57.070
+00:10:47.070 --> 00:10:50.820
 And they exist before any
 approval is switched on.
 
 162
-00:11:00.820 --> 00:11:04.345
+00:10:57.680 --> 00:11:01.205
 Once policies are on, the
 sign-in logs are the instrument.
 
 163
-00:11:04.345 --> 00:11:06.328
+00:11:01.205 --> 00:11:03.188
 The chapter gives the queries in full,
 
 164
-00:11:06.328 --> 00:11:10.613
+00:11:03.188 --> 00:11:07.473
 but they're illustrative and haven't been
 tested against a production workspace,
 
 165
-00:11:10.613 --> 00:11:13.683
+00:11:07.473 --> 00:11:10.543
 so check them against your own
 data before you rely on them.
 
 166
-00:11:13.683 --> 00:11:15.157
+00:11:10.543 --> 00:11:12.017
 Six signals matter.
 
 167
-00:11:15.157 --> 00:11:17.434
+00:11:12.017 --> 00:11:14.294
 Per-policy results, blocked sign-ins,
 
 168
-00:11:17.434 --> 00:11:20.621
+00:11:14.294 --> 00:11:17.481
 the users who would still
 fail the end-state policy,
 
 169
-00:11:20.621 --> 00:11:25.553
+00:11:17.481 --> 00:11:22.413
 which drives the enrollment campaign,
 any legacy authentication still in use,
 
 170
-00:11:25.553 --> 00:11:28.285
+00:11:22.413 --> 00:11:25.145
 successful sign-ins
 that no policy touched,
 
 171
-00:11:28.285 --> 00:11:32.307
+00:11:25.145 --> 00:11:29.167
 and emergency account use, which
 should be zero outside testing.
 
 172
-00:11:32.307 --> 00:11:33.271
+00:11:29.167 --> 00:11:30.131
 Then drift.
 
 173
-00:11:33.271 --> 00:11:38.312
+00:11:30.131 --> 00:11:35.172
 The policies in the tenant must match the
 policies in source control, and any change
 
 174
-00:11:38.312 --> 00:11:43.208
+00:11:35.172 --> 00:11:40.068
 outside the pipeline raises an alert,
 especially a change to the emergency group.
 
 175
-00:11:43.208 --> 00:11:46.396
+00:11:40.068 --> 00:11:43.256
 Protected actions narrow
 who can cause drift at all.
 
 176
-00:11:46.396 --> 00:11:48.450
+00:11:43.256 --> 00:11:45.310
 Module three builds them.
 
 177
-00:11:52.200 --> 00:11:56.900
+00:11:49.060 --> 00:11:53.760
 Module three is Privileged Identity
 Management, self-request with approval.
 
 178
-00:11:56.900 --> 00:12:01.200
+00:11:53.760 --> 00:11:58.060
 An eligible role is only as safe
 as the moment it turns active.
 
 179
-00:12:01.200 --> 00:12:05.166
+00:11:58.060 --> 00:12:02.026
 That moment needs fresh proof,
 a reason, a second person,
 
 180
-00:12:05.166 --> 00:12:08.700
+00:12:02.026 --> 00:12:05.560
 and a record that outlives
 the audit window.
 
 181
-00:12:12.450 --> 00:12:14.412
+00:12:09.310 --> 00:12:11.272
 Self-request has two layers.
 
 182
-00:12:14.412 --> 00:12:17.361
+00:12:11.272 --> 00:12:14.221
 One asks whether a person
 may ever hold a role;
 
 183
-00:12:17.361 --> 00:12:21.025
+00:12:14.221 --> 00:12:17.885
 that's eligibility, decided
 in entitlement management.
 
 184
-00:12:21.025 --> 00:12:26.087
+00:12:17.885 --> 00:12:22.947
 The other asks whether they may use it right
 now; that's activation, decided in PIM.
 
 185
-00:12:26.087 --> 00:12:30.619
+00:12:22.947 --> 00:12:27.479
 This module builds the second layer,
 because it leaves a per-use, time-bound,
 
 186
-00:12:30.619 --> 00:12:35.150
+00:12:27.479 --> 00:12:32.010
 justified record of privileged use,
 which is what assessors test against.
 
 187
-00:12:35.150 --> 00:12:37.670
+00:12:32.010 --> 00:12:34.530
 Eligibility without an activation gate is
 
 188
-00:12:37.670 --> 00:12:40.400
+00:12:34.530 --> 00:12:37.260
 standing privilege through
 a nicer front door.
 
 189
-00:12:40.400 --> 00:12:41.675
+00:12:37.260 --> 00:12:38.535
 The flow is simple.
 
 190
-00:12:41.675 --> 00:12:46.183
+00:12:38.535 --> 00:12:43.043
 The admin requests activation with a
 reason and a ticket, signs in fresh with
 
 191
-00:12:46.183 --> 00:12:50.763
+00:12:43.043 --> 00:12:47.623
 a phishing-resistant method, and an
 approver from outside their tier decides.
 
 192
-00:12:50.763 --> 00:12:53.912
+00:12:47.623 --> 00:12:50.772
 Undecided after twenty-four
 hours, it lapses.
 
 193
-00:12:53.912 --> 00:12:58.512
+00:12:50.772 --> 00:12:55.372
 One dependency people miss: if the
 license lapses, eligible assignments
 
 194
-00:12:58.512 --> 00:13:03.000
+00:12:55.372 --> 00:12:59.860
 and PIM settings are removed, so
 keep the role inventory exported.
 
 195
-00:13:06.750 --> 00:13:10.612
+00:13:03.610 --> 00:13:07.472
 PIM settings are set per role,
 and the program sets them by tier.
 
 196
-00:13:10.612 --> 00:13:14.443
+00:13:07.472 --> 00:13:11.303
 Tier 0, the control plane,
 gets four-hour activations,
 
 197
-00:13:14.443 --> 00:13:19.163
+00:13:11.303 --> 00:13:16.023
 a fresh strong sign-in, a ticket,
 and approval from the Tier 0 group.
 
 198
-00:13:19.163 --> 00:13:23.688
+00:13:16.023 --> 00:13:20.548
 Tier 1 gets eight hours, and lower
 tiers progressively less ceremony.
 
 199
-00:13:23.688 --> 00:13:28.026
+00:13:20.548 --> 00:13:24.886
 Now, what the controls really do,
 because older guides got several wrong.
 
 200
-00:13:28.026 --> 00:13:32.200
+00:13:24.886 --> 00:13:29.060
 The activation maximum is your
 exposure window, so keep it short.
 
 201
-00:13:32.200 --> 00:13:36.981
+00:13:29.060 --> 00:13:33.841
 The plain MFA-on-activation setting may
 not prompt at all if the user signed
 
 202
-00:13:36.981 --> 00:13:41.762
+00:13:33.841 --> 00:13:38.622
 in strongly earlier, so every role uses
 an authentication context instead.
 
 203
-00:13:41.762 --> 00:13:44.387
+00:13:38.622 --> 00:13:41.247
 Ticket numbers are recorded
 but never checked.
 
 204
-00:13:44.387 --> 00:13:48.683
+00:13:41.247 --> 00:13:45.543
 And the assignment rules close the
 side door: no permanent assignments,
 
 205
-00:13:48.683 --> 00:13:52.177
+00:13:45.543 --> 00:13:49.037
 except Global Administrator
 for the emergency accounts,
 
 206
-00:13:52.177 --> 00:13:56.320
+00:13:49.037 --> 00:13:53.180
 so nobody can bypass the gate by
 being made permanently active.
 
 207
-00:14:00.070 --> 00:14:02.270
+00:13:56.930 --> 00:13:59.130
 Order matters here more than anywhere.
 
 208
-00:14:02.270 --> 00:14:04.418
+00:13:59.130 --> 00:14:01.278
 Step zero can't be skipped or moved:
 
 209
-00:14:04.418 --> 00:14:09.482
+00:14:01.278 --> 00:14:06.342
 switching on approval before the emergency
 accounts exist is the one sequence
 
 210
-00:14:09.482 --> 00:14:14.008
+00:14:06.342 --> 00:14:10.868
 that can lock an agency out of its own
 tenant, and Microsoft documents it.
 
 211
-00:14:14.008 --> 00:14:16.459
+00:14:10.868 --> 00:14:13.319
 If every top role needs approval and no
 
 212
-00:14:16.459 --> 00:14:19.370
+00:14:13.319 --> 00:14:16.230
 approvers are configured,
 nobody can approve.
 
 213
-00:14:19.370 --> 00:14:24.482
+00:14:16.230 --> 00:14:21.342
 So build the emergency accounts first,
 then named approver groups for every tier.
 
 214
-00:14:24.482 --> 00:14:29.254
+00:14:21.342 --> 00:14:26.114
 Next comes the authentication context
 and its Conditional Access policy,
 
 215
-00:14:29.254 --> 00:14:32.794
+00:14:26.114 --> 00:14:29.654
 which must exist and be switched
 on before PIM can use it.
 
 216
-00:14:32.794 --> 00:14:37.618
+00:14:29.654 --> 00:14:34.478
 Then apply the role settings, and convert
 standing assignments by creating the
 
 217
-00:14:37.618 --> 00:14:42.295
+00:14:34.478 --> 00:14:39.155
 eligible one first, confirming it works,
 and only then removing the active one.
 
 218
-00:14:42.295 --> 00:14:46.468
+00:14:39.155 --> 00:14:43.328
 Finally, protected actions guard
 editing policies themselves,
 
 219
-00:14:46.468 --> 00:14:48.730
+00:14:43.328 --> 00:14:45.590
 which PIM alone doesn't cover.
 
 220
-00:14:52.480 --> 00:14:54.780
+00:14:49.340 --> 00:14:51.640
 The approval engine shapes the design.
 
 221
-00:14:54.780 --> 00:14:58.494
+00:14:51.640 --> 00:14:55.354
 Approvers don't need a role, nobody
 can approve their own request,
 
 222
-00:14:58.494 --> 00:15:01.017
+00:14:55.354 --> 00:14:57.877
 and service principals
 can't approve at all.
 
 223
-00:15:01.017 --> 00:15:03.018
+00:14:57.877 --> 00:14:59.878
 From that come the separation rules.
 
 224
-00:15:03.018 --> 00:15:06.867
+00:14:59.878 --> 00:15:03.727
 A tier's approvers aren't in
 that tier's eligible population,
 
 225
-00:15:06.867 --> 00:15:09.380
+00:15:03.727 --> 00:15:06.240
 or approval turns into mutual sign-off.
 
 226
-00:15:09.380 --> 00:15:14.083
+00:15:06.240 --> 00:15:10.943
 Keep at least two approvers per tier,
 held as governed groups, and require
 
 227
-00:15:14.083 --> 00:15:18.942
+00:15:10.943 --> 00:15:15.802
 the approver's own justification, so the
 record holds a decision, not a click.
 
 228
-00:15:18.942 --> 00:15:22.160
+00:15:15.802 --> 00:15:19.020
 The most important alert is
 a role assigned outside PIM,
 
 229
-00:15:22.160 --> 00:15:24.679
+00:15:19.020 --> 00:15:21.539
 because that assignment
 never met the gate.
 
 230
-00:15:24.679 --> 00:15:27.794
+00:15:21.539 --> 00:15:24.654
 The approval window is a
 fixed twenty-four hours,
 
 231
-00:15:27.794 --> 00:15:32.542
+00:15:24.654 --> 00:15:29.402
 so out-of-hours emergencies use the
 emergency procedure, not a workaround.
 
 232
-00:15:32.542 --> 00:15:36.404
+00:15:29.402 --> 00:15:33.264
 PIM history keeps thirty days,
 so export it before go-live.
 
 233
-00:15:36.404 --> 00:15:42.720
+00:15:33.264 --> 00:15:39.580
 And the legacy beta API stops
 returning data on October 28, 2026.
 
 234
-00:15:46.470 --> 00:15:48.957
+00:15:43.330 --> 00:15:45.817
 Module four is access governance.
 
 235
-00:15:48.957 --> 00:15:52.743
+00:15:45.817 --> 00:15:49.603
 Conditional Access decides
 whether a session may proceed,
 
 236
-00:15:52.743 --> 00:15:54.983
+00:15:49.603 --> 00:15:51.843
 and PIM whether a role may be active.
 
 237
-00:15:54.983 --> 00:15:59.132
+00:15:51.843 --> 00:15:55.992
 Neither decides whether a person
 should still hold last year's access.
 
 238
-00:15:59.132 --> 00:16:04.140
+00:15:55.992 --> 00:16:01.000
 Requests, reviews and lifecycle events
 close that gap without a ticket.
 
 239
-00:16:07.940 --> 00:16:10.869
+00:16:04.800 --> 00:16:07.729
 Entitlement management
 turns access into requests
 
 240
-00:16:10.869 --> 00:16:13.265
+00:16:07.729 --> 00:16:10.125
 that someone approves
 and that end on a date.
 
 241
-00:16:13.265 --> 00:16:18.374
+00:16:10.125 --> 00:16:15.234
 A catalog holds the resources for one
 business domain, an access package bundles
 
 242
-00:16:18.374 --> 00:16:22.840
+00:16:15.234 --> 00:16:19.700
 them, and a policy says who may request,
 who approves, and when it expires.
 
 243
-00:16:22.840 --> 00:16:26.052
+00:16:19.700 --> 00:16:22.912
 The approval chain follows
 the application's risk tier.
 
 244
-00:16:26.052 --> 00:16:30.738
+00:16:22.912 --> 00:16:27.598
 Low-risk access goes to the manager and
 lasts a year, while the most sensitive tier
 
 245
-00:16:30.738 --> 00:16:35.564
+00:16:27.598 --> 00:16:32.424
 adds a second stage with the identity
 governance office and expires in ninety days.
 
 246
-00:16:35.564 --> 00:16:39.828
+00:16:32.424 --> 00:16:36.688
 External users get a stricter policy,
 and nothing ever lasts forever.
 
 247
-00:16:39.828 --> 00:16:43.562
+00:16:36.688 --> 00:16:40.422
 Underneath, applications are
 assigned to groups, never users,
 
 248
-00:16:43.562 --> 00:16:48.028
+00:16:40.422 --> 00:16:44.888
 and nested groups are prohibited,
 because only direct members get access.
 
 249
-00:16:48.028 --> 00:16:51.318
+00:16:44.888 --> 00:16:48.178
 Group names end in the
 risk tier, written R1,
 
 250
-00:16:51.318 --> 00:16:54.703
+00:16:48.178 --> 00:16:51.563
 R2 or R3 so it can't be
 read as a privilege tier.
 
 251
-00:16:54.703 --> 00:16:58.902
+00:16:51.563 --> 00:16:55.762
 And privileged roles arrive through PIM
 eligibility, never through a package.
 
 252
-00:16:58.902 --> 00:17:02.000
+00:16:55.762 --> 00:16:58.850
 Next, keeping those
 grants honest over time.
 
 253
-00:17:05.750 --> 00:17:10.808
+00:16:59.890 --> 00:17:04.948
 Access reviews are recurring proof that
 each person still needs what they hold,
 
 254
-00:17:10.808 --> 00:17:14.640
+00:17:04.948 --> 00:17:08.780
 on a schedule set by risk:
 privileged roles monthly for Tier 0,
 
 255
-00:17:14.640 --> 00:17:18.165
+00:17:08.780 --> 00:17:12.305
 sensitive application groups
 quarterly in two stages,
 
 256
-00:17:18.165 --> 00:17:22.150
+00:17:12.305 --> 00:17:16.290
 lower tiers less often, and guests
 quarterly by their sponsors.
 
 257
-00:17:22.150 --> 00:17:23.950
+00:17:16.290 --> 00:17:18.090
 Four rules make reviews bite.
 
 258
-00:17:23.950 --> 00:17:27.626
+00:17:18.090 --> 00:17:21.766
 Review the groups, not the
 applications, because reviewing an
 
 259
-00:17:27.626 --> 00:17:31.950
+00:17:21.766 --> 00:17:26.090
 application doesn't remove the people
 who get access through its groups.
 
 260
-00:17:31.950 --> 00:17:35.025
+00:17:26.090 --> 00:17:29.165
 Add a fallback reviewer
 for users with no manager.
 
 261
-00:17:35.025 --> 00:17:37.657
+00:17:29.165 --> 00:17:31.797
 Choose the no-response default on purpose:
 
 262
-00:17:37.657 --> 00:17:41.342
+00:17:31.797 --> 00:17:35.482
 remove access where an unreviewed
 grant is the bigger risk,
 
 263
-00:17:41.342 --> 00:17:45.027
+00:17:35.482 --> 00:17:39.167
 like privileged roles and
 guests, and escalate instead for
 
 264
-00:17:45.027 --> 00:17:48.787
+00:17:39.167 --> 00:17:42.927
 business applications, where a
 mass removal would stop work.
 
 265
-00:17:48.787 --> 00:17:51.912
+00:17:42.927 --> 00:17:46.052
 And require a justification
 on every decision.
 
 266
-00:17:51.912 --> 00:17:57.260
+00:17:46.052 --> 00:17:51.400
 Review history only stays downloadable for
 thirty days, so export it straight away.
 
 267
-00:18:01.010 --> 00:18:03.673
+00:17:55.150 --> 00:17:57.813
 The third mechanism is lifecycle events.
 
 268
-00:18:03.673 --> 00:18:07.957
+00:17:57.813 --> 00:18:02.097
 The HR-driven lifecycle itself
 belongs to HR-Driven Identity;
 
 269
-00:18:07.957 --> 00:18:12.410
+00:18:02.097 --> 00:18:06.550
 this chapter covers only the
 workflow tasks that change access.
 
 270
-00:18:12.410 --> 00:18:16.122
+00:18:06.550 --> 00:18:10.262
 A joiner gets access through
 packages, never a direct add.
 
 271
-00:18:16.122 --> 00:18:21.361
+00:18:10.262 --> 00:18:15.501
 A move is a re-derivation, not an extra
 grant: the old department's access goes,
 
 272
-00:18:21.361 --> 00:18:26.009
+00:18:15.501 --> 00:18:20.149
 the new department's arrives, and
 anything left over goes to review.
 
 273
-00:18:26.009 --> 00:18:30.797
+00:18:20.149 --> 00:18:24.937
 A leaver loses every package, every
 group, and their refresh tokens.
 
 274
-00:18:30.797 --> 00:18:33.560
+00:18:24.937 --> 00:18:27.700
 An inactivity workflow catches accounts
 
 275
-00:18:33.560 --> 00:18:36.560
+00:18:27.700 --> 00:18:30.700
 whose HR record never
 produced a leaver event.
 
 276
-00:18:36.560 --> 00:18:39.966
+00:18:30.700 --> 00:18:34.106
 Guests are where unreviewed
 access piles up fastest,
 
 277
-00:18:39.966 --> 00:18:43.760
+00:18:34.106 --> 00:18:37.900
 because nobody's HR record ends
 when a partner project does.
 
 278
-00:18:43.760 --> 00:18:47.535
+00:18:37.900 --> 00:18:41.675
 So guests arrive through a package
 with a sponsor and an expiry.
 
 279
-00:18:47.535 --> 00:18:51.861
+00:18:41.675 --> 00:18:46.001
 All of this needs Entra ID Governance
 licensing for the whole workforce,
 
 280
-00:18:51.861 --> 00:18:54.080
+00:18:46.001 --> 00:18:48.220
 or some people stay ungoverned.
 
 281
-00:18:57.830 --> 00:19:01.992
+00:18:51.970 --> 00:18:56.132
 Module five is access as code,
 and the evidence it produces.
 
 282
-00:19:01.992 --> 00:19:06.028
+00:18:56.132 --> 00:19:00.168
 A policy that exists only as
 portal clicks can't be diffed,
 
 283
-00:19:06.028 --> 00:19:09.118
+00:19:00.168 --> 00:19:03.258
 reviewed or replayed, so
 it can't be assessed.
 
 284
-00:19:09.118 --> 00:19:13.970
+00:19:03.258 --> 00:19:08.110
 So every decision gets a source of
 truth, a pipeline, and a monitor.
 
 285
-00:19:17.720 --> 00:19:22.056
+00:19:11.860 --> 00:19:16.196
 Every access object the program
 governs has a file in the repository,
 
 286
-00:19:22.056 --> 00:19:25.632
+00:19:16.196 --> 00:19:19.772
 one per object, and the safety
 rules travel with the files.
 
 287
-00:19:25.632 --> 00:19:28.506
+00:19:19.772 --> 00:19:22.646
 Every policy excludes the emergency group,
 
 288
-00:19:28.506 --> 00:19:33.295
+00:19:22.646 --> 00:19:27.435
 every package has an expiry, and leaver
 workflows revoke refresh tokens.
 
 289
-00:19:33.295 --> 00:19:38.107
+00:19:27.435 --> 00:19:32.247
 Several tools can manage those objects,
 and they all end in Microsoft Graph.
 
 290
-00:19:38.107 --> 00:19:41.433
+00:19:32.247 --> 00:19:35.573
 They differ in coverage, and
 the slide shows the gaps.
 
 291
-00:19:41.433 --> 00:19:46.195
+00:19:35.573 --> 00:19:40.335
 The program's reference choice is
 Microsoft365DSC as the writer,
 
 292
-00:19:46.195 --> 00:19:50.782
+00:19:40.335 --> 00:19:44.922
 because it's the only declarative
 tool that covers every class.
 
 293
-00:19:50.782 --> 00:19:54.995
+00:19:44.922 --> 00:19:49.135
 It's a community project, so pin its
 version and read the release notes.
 
 294
-00:19:54.995 --> 00:19:58.857
+00:19:49.135 --> 00:19:52.997
 A team already invested in Terraform
 can use it where it covers.
 
 295
-00:19:58.857 --> 00:20:02.072
+00:19:52.997 --> 00:19:56.212
 The rule that matters is
 one writer per object class,
 
 296
-00:20:02.072 --> 00:20:06.830
+00:19:56.212 --> 00:20:00.970
 recorded in the repository, with
 drift detection running alongside it.
 
 297
-00:20:10.580 --> 00:20:13.894
+00:20:04.720 --> 00:20:08.034
 The repository is the only
 normal path to production,
 
 298
-00:20:13.894 --> 00:20:16.605
+00:20:08.034 --> 00:20:10.745
 and six change-control
 rules make that true.
 
 299
-00:20:16.605 --> 00:20:21.105
+00:20:10.745 --> 00:20:15.245
 Two people per change, with a
 security approver for Tier 0 objects.
 
 300
-00:20:21.105 --> 00:20:23.080
+00:20:15.245 --> 00:20:17.220
 Automated checks before merge.
 
 301
-00:20:23.080 --> 00:20:28.280
+00:20:17.220 --> 00:20:22.420
 Report-only first, then enabled in a second
 change that cites the impact review.
 
 302
-00:20:28.280 --> 00:20:31.952
+00:20:22.420 --> 00:20:26.092
 A pipeline identity with no
 secret, treated as Tier 0,
 
 303
-00:20:31.952 --> 00:20:35.368
+00:20:26.092 --> 00:20:29.508
 because it can change
 every policy in the tenant.
 
 304
-00:20:35.368 --> 00:20:39.192
+00:20:29.508 --> 00:20:33.332
 Emergency portal changes
 back-ported within one business day.
 
 305
-00:20:39.192 --> 00:20:42.780
+00:20:33.332 --> 00:20:36.920
 And rollback as a revert, so
 it leaves the same record.
 
 306
-00:20:42.780 --> 00:20:45.336
+00:20:36.920 --> 00:20:39.476
 Drift detection catches
 what code can't stop,
 
 307
-00:20:45.336 --> 00:20:49.205
+00:20:39.476 --> 00:20:43.345
 since a Global Administrator can
 still change the tenant directly.
 
 308
-00:20:49.205 --> 00:20:53.817
+00:20:43.345 --> 00:20:47.957
 The monitor's results expire, so export
 them before changing a baseline.
 
 309
-00:20:53.817 --> 00:20:57.225
+00:20:47.957 --> 00:20:51.365
 Every drift is either
 redeployed or back-ported,
 
 310
-00:20:57.225 --> 00:21:01.090
+00:20:51.365 --> 00:20:55.230
 and drift on a Tier 0 object
 is a security incident.
 
 311
-00:21:04.840 --> 00:21:07.978
+00:20:58.980 --> 00:21:02.118
 Configuration evidence
 proves a setting existed.
 
 312
-00:21:07.978 --> 00:21:10.703
+00:21:02.118 --> 00:21:04.843
 Operational evidence
 proves it did its job.
 
 313
-00:21:10.703 --> 00:21:14.102
+00:21:04.843 --> 00:21:08.242
 An assessor needs both, for
 the whole assessment period,
 
 314
-00:21:14.102 --> 00:21:15.802
+00:21:08.242 --> 00:21:09.942
 not just the day of the visit.
 
 315
-00:21:15.802 --> 00:21:20.202
+00:21:09.942 --> 00:21:14.342
 The table maps each control family
 to what meets it and what proves it.
 
 316
-00:21:20.202 --> 00:21:25.047
+00:21:14.342 --> 00:21:19.187
 Account management, for example, is
 met by packages, reviews and workflows,
 
 317
-00:21:25.047 --> 00:21:29.177
+00:21:19.187 --> 00:21:23.317
 and proven by their run history,
 not by the configuration alone.
 
 318
-00:21:29.177 --> 00:21:31.599
+00:21:23.317 --> 00:21:25.739
 Retention is only met by the export,
 
 319
-00:21:31.599 --> 00:21:36.277
+00:21:25.739 --> 00:21:30.417
 and the test is an activation still
 queryable after thirty-one days.
 
 320
-00:21:36.277 --> 00:21:39.265
+00:21:30.417 --> 00:21:33.406
 Under FedRAMP 20x, the
 same records support
 
 321
-00:21:39.265 --> 00:21:42.253
+00:21:33.406 --> 00:21:36.393
 the identity and
 change-management indicators.
 
 322
-00:21:42.253 --> 00:21:47.117
+00:21:36.393 --> 00:21:41.257
 And the honest limits: a correct policy
 file says nothing about whether reviewers
 
 323
-00:21:47.117 --> 00:21:51.552
+00:21:41.257 --> 00:21:45.692
 read what they approved, native retention
 is short, and tool coverage moves.
 
 324
-00:21:51.552 --> 00:21:55.490
+00:21:45.692 --> 00:21:49.630
 This is a design-intent mapping,
 not an assessment result.
 
 325
-00:21:59.240 --> 00:22:02.003
+00:21:53.380 --> 00:21:56.143
 To close, here's what to
 take back to the tenant.
 
 326
-00:22:02.003 --> 00:22:06.271
+00:21:56.143 --> 00:22:00.411
 Build the prerequisites before the
 first policy, measure readiness,
 
 327
-00:22:06.271 --> 00:22:10.240
+00:22:00.411 --> 00:22:04.380
 create everything in report-only,
 and enforce the waves in order.
 
 328
-00:22:10.240 --> 00:22:14.311
+00:22:04.380 --> 00:22:08.451
 Make every exclusion a governed
 group with an owner and an expiry,
 
 329
-00:22:14.311 --> 00:22:17.552
+00:22:08.451 --> 00:22:11.692
 and test the break-glass
 accounts every ninety days.
 
 330
-00:22:17.552 --> 00:22:19.898
+00:22:11.692 --> 00:22:14.038
 For PIM: emergency accounts first,
 
 331
-00:22:19.898 --> 00:22:24.253
+00:22:14.038 --> 00:22:18.393
 then the authentication context
 policy, then named approvers.
 
 332
-00:22:24.253 --> 00:22:29.252
+00:22:18.393 --> 00:22:23.392
 Make packages that always expire,
 and review groups, not applications.
 
 333
-00:22:29.252 --> 00:22:33.002
+00:22:23.392 --> 00:22:27.142
 Keep one writer per object
 class and two people per change.
 
 334
-00:22:33.002 --> 00:22:37.440
+00:22:27.142 --> 00:22:31.580
 And export the evidence before
 Microsoft's thirty-day window closes.
 
 335
-00:22:37.440 --> 00:22:42.525
+00:22:31.580 --> 00:22:36.665
 In Zero Trust, every access decision is
 a policy decision, and this session has
 
 336
-00:22:42.525 --> 00:22:47.690
+00:22:36.665 --> 00:22:41.830
 been about making those policies explicit,
 testing them, and keeping the proof.
 
 337
-00:22:47.690 --> 00:22:52.790
+00:22:41.830 --> 00:22:46.930
 Devices and Endpoints covers the device
 compliance that Conditional Access reads.
 
 338
-00:22:52.790 --> 00:22:53.620
+00:22:46.930 --> 00:22:47.760
 Thank you.

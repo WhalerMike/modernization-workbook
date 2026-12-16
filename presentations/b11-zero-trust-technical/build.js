@@ -436,33 +436,34 @@ Authorizing officials may accept risk for deviations under agency policy, and a 
   tag(s, "What");
   const r = (a, b, c, d) => [a, b, c, d];
   table(s, "Mandatory", 1.5, [2.65, 1.1, 1.15, 1.2], ["Product", "CISA list", "2.0.0 baseline", "Marked in 2.0.0"], [
-    r("Microsoft Entra ID", "20", "34", "22"),
-    r("Defender (retired in 2.0.0)", "8", "—", "—"),
-    r("Security Suite", "none listed", "24", "8"),
+    r("Microsoft Entra ID", "22", "34", "22"),
+    r("Security Suite (was Defender)", "8", "24", "8"),
     r("Exchange Online", "10", "12", "10"),
     r("Power Platform", "4", "9", "4"),
-    r("SharePoint Online and OneDrive", "4", "8", "8"),
+    r("SharePoint Online and OneDrive", "8", "8", "8"),
     r("Microsoft Teams", "4", "14", "4"),
     r("Power BI", "none listed", "8", "0"),
-    r("Microsoft 365 total", "50", "109", "56"),
+    r("Microsoft 365 total", "56", "109", "56"),
   ], { fontSize: 11.5, center: true, limit: 5.0 });
   callout(s, "Page", 5.15, 1.3, "FaListCheck", HEX.navy, "The page governs: ",
     "track CISA's Required Configurations page, pin the baseline version you assess against, and treat a new repository indicator as notice.");
   panel(s, "Moves", 6.75, 1.5, 6.0, 1.75, HEX.amber, HEX.amberTint, "THE LIST MOVES", null, [
-    "Revisions get a new suffix: one Entra policy in July 2025, three Teams in February 2026",
-    "ScubaGear 2.0.0 (Oct. 22, 2026) marks 56 policies required; CISA's page lists 50",
+    "Dec. 11, 2026: 50 policies became 56, the same IDs ScubaGear 2.0.0 marks required",
+    "Eight newly binding: 2 Entra ID, 2 Security Suite, 4 SharePoint; plan to Dec. 31, 2026",
   ], 12);
   panel(s, "Workspace", 6.75, 3.4, 6.0, 1.6, HEX.teal, HEX.tealTint, "GOOGLE WORKSPACE IS IN SCOPE", null, [
     "Seven products; policies due December 1, 2026 (guidance: inventory Nov. 2)",
     "ScubaGoggles 1.0.0 shipped July 24, 2026",
   ], 12);
-  sources(s, "Sources: CISA BOD 25-01 Required Configurations; ScubaGear 2.0.0 baselines, release notes and Defender-to-Security Suite migration file; ScubaGoggles releases; CISA guidance. Book 11, Ch 04.");
+  sources(s, "Sources: CISA BOD 25-01 Required Configurations (Dec. 11, 2026); ScubaGear 2.0.0 baselines, release notes and Defender-to-Security Suite migration file; ScubaGoggles releases; CISA guidance. Book 11, Ch 04.");
   notes(s,
 `Confusing the baselines with the mandatory list leads to two opposite mistakes: treating every SHALL as binding, or treating the list as all of good practice.
 
-The Required Configurations page is the authority. For Microsoft 365 it lists 50 policies. Against the numbered statements in ScubaGear 2.0.0's baselines: Entra ID 20 of 34, Exchange Online 10 of 12, Power Platform 4 of 9, SharePoint and OneDrive 4 of 8, Teams 4 of 14, and Power BI none of 8. The page's eight Defender policies have no 2.0.0 baseline of their own: release 2.0.0 retired the Defender baseline and moved its policies, with Exchange Online sections 8 to 17 and Teams sections 6 to 8, into a new Security Suite baseline of 24 policies. That move is most of the fall from 134 policies in 1.8.0 to 109 in 2.0.0; CISA publishes a migration file that maps every old policy ID to its new one. So, for example, MS.AAD.3.5, disabling SMS, voice and email one-time passcodes, is CISA's recommendation but not on CISA's page at the time of writing, though ScubaGear 2.0.0 now marks it required.
+The Required Configurations page is the authority. As updated December 11, 2026, it lists 56 policies for Microsoft 365. Against the numbered statements in ScubaGear 2.0.0's baselines: Entra ID 22 of 34, Security Suite 8 of 24, Exchange Online 10 of 12, Power Platform 4 of 9, SharePoint and OneDrive 8 of 8, Teams 4 of 14, and Power BI none of 8. Release 2.0.0 retired the Defender baseline and moved its policies, with Exchange Online sections 8 to 17 and Teams sections 6 to 8, into a new Security Suite baseline of 24 policies. That move is most of the fall from 134 policies in 1.8.0 to 109 in 2.0.0; CISA publishes a migration file that maps every old policy ID to its new one.
 
-The list moves. Revised policies carry a new version suffix: MS.AAD.3.3 went to v2 in July 2025, and three Teams policies in February 2026. ScubaGear 2.0.0, released October 22, 2026, is now ahead of the list: its baselines mark 56 policies with a BOD 25-01 indicator, against 50 on CISA's page, 22 of them in Entra ID against 20. A 2.0.0 report can't be matched to the page by ID, because the page's Defender IDs don't appear in it; reconcile through CISA's migration file. A 2.0.0 failure on a policy the page doesn't list is notice of what's coming, not yet a deviation. Until the page changes, the page governs. Track it, pin the baseline you assess against, and treat a new indicator as notice, not obligation.
+The list moves, and revised policies carry a new version suffix. CISA's page still listed 50 policies on October 26, 2026, after ScubaGear 2.0.0 had marked 56. The December 11 update adopted every one of the tool's changes, and the two sets now match ID for ID. MS.AAD.3.2v2 replaces 3.2v1 and requires MFA for all users; MS.EXO.2.2v3 accepts an SPF soft fail as well as a hard fail; and eight MS.SECURITYSUITE policies take the place of the eight MS.DEFENDER ones. A 1.8.0 report no longer matches the list by ID, so compare it through CISA's migration file.
+
+Eight policies are newly binding: MS.AAD.3.5v2, SMS, voice and email one-time passcodes disabled; MS.AAD.9.1v1, risky AI agents blocked; MS.SECURITYSUITE.6.1v1 and 6.2v1, on spam and allowed domains; and four SharePoint policies, 1.3v1, 3.1v1, 3.2v1 and 3.3v2. A failure on one is now a BOD 25-01 deviation: fix it, or explain it in the report with the authorizing official's risk acceptance. The page makes every policy due at the end of each fiscal quarter and gives the new ones no separate date, so the workbook recommends planning to December 31, 2026. The tool and the list can part again at the next release. When they do, the page governs: track it, pin the baseline you assess against, and treat a new indicator as notice, not obligation.
 
 Google Workspace is in scope too: Common Controls, Gmail, Calendar, Chat, Drive and Docs, Groups for Business and Meet. The Required Configurations page sets December 1, 2026; the implementation guidance sets inventory by November 2, tool deployment by December 1 and policies by December 31. The pages disagree, so plan to December 1. ScubaGoggles reached 1.0.0 on July 24, 2026.`,
   "Book 11, Chapter 04 — SCuBA and BOD 25-01, \"The mandatory list is a subset of the baselines,\" \"Google Workspace is in scope.\"");
@@ -529,9 +530,9 @@ Read-only describes behavior, not privilege. ScubaGear needs Global Reader for m
   tag(s, "What");
   img(s, "ch05-two-tools-overlap", 0.6, 1.5, 6.6, 4.4);
   panel(s, "Caveats", 7.45, 1.5, 5.3, 4.4, HEX.red, HEX.redTint, "TWO CAVEATS BEFORE ANY PERCENTAGE", null, [
-    "Shared surface isn't duplicate checks: 34 Entra policies (20 mandatory) against 135 identity tests",
+    "Shared surface isn't duplicate checks: 34 Entra policies (22 mandatory) against 135 identity tests",
     "Only a subset have a true one-to-one counterpart",
-    "Inverse gap: 22 of the 50 mandatory policies sit in Exchange, Teams, SharePoint and Power Platform",
+    "Inverse gap: 26 of the 56 mandatory policies sit in Exchange, Teams, SharePoint and Power Platform",
     "Release 3.1.0: 364 tests, now including Defender threat policies",
     "Drop ScubaGear and the directive's reporting stops too",
     "An earlier 47% overlap figure is illustrative and predates 3.1.0",
@@ -544,7 +545,7 @@ Read-only describes behavior, not privilege. ScubaGear needs Global Reader for m
   notes(s,
 `Here's the overlap. Both tools test Entra ID identity: legacy authentication, MFA, Conditional Access, privileged roles, risky users, application consent. As of 3.1.0, released October 20, 2026, the Zero Trust Assessment also tests Defender for Office 365 threat policies: Safe Links, Safe Attachments, anti-phishing and anti-spam. Only ScubaGear covers Exchange mail flow, including external forwarding, SPF, DKIM and DMARC, plus Teams meeting and external access, SharePoint and OneDrive sharing, and Power Platform and Power BI. Only the Zero Trust Assessment covers Intune, Azure networking and Global Secure Access, Purview labels and DLP, and security operations and AI-agent checks. Release 3.1.0 holds 364 tests: Identity 135, Network 70, Security Operations 57, Devices 43, then smaller Data, AI and Infrastructure groups.
 
-Two caveats matter more than any percentage. Shared surface isn't duplicate checks. SCuBA's Entra baseline has 34 policies in ScubaGear 2.0.0, 20 of them on CISA's list; the Zero Trust Assessment has 135 identity tests. Only a subset have a true one-to-one counterpart; the rest goes deeper than the federal baseline. And the inverse gap: 22 of the 50 mandatory Microsoft 365 policies sit in Exchange, Teams, SharePoint and Power Platform, with no Zero Trust Assessment counterpart. Drop ScubaGear because the other tool covers identity and you leave mandatory policies unassessed and stop the reporting the directive requires.
+Two caveats matter more than any percentage. Shared surface isn't duplicate checks. SCuBA's Entra baseline has 34 policies in ScubaGear 2.0.0, 22 of them on CISA's list; the Zero Trust Assessment has 135 identity tests. Only a subset have a true one-to-one counterpart; the rest goes deeper than the federal baseline. And the inverse gap: 26 of the 56 mandatory Microsoft 365 policies sit in Exchange, Teams, SharePoint and Power Platform, with no Zero Trust Assessment counterpart. Drop ScubaGear because the other tool covers identity and you leave mandatory policies unassessed and stop the reporting the directive requires.
 
 An earlier analysis of Microsoft's demo report put about 47 percent of its checks in SCuBA-covered areas. The book labels that illustrative, to be replaced before external release; it predates 3.1.0, and your split comes from running both tools against your tenant. Keep ScubaGear for the directive, add the Zero Trust Assessment for breadth, and reconcile at the control.`,
   "Book 11, Chapter 05 — ScubaGear and Microsoft's Zero Trust Assessment, \"Where they overlap, and where they don't,\" \"What this means for an agency.\"");
@@ -1071,7 +1072,7 @@ sourceSlide("Sources behind the orientation and Module 1", [
   "Full footnotes with links and access dates: Book 11, Chapters 01–03.",
 ]);
 sourceSlide("Sources behind Module 2 — SCuBA, the tools, beyond M365", [
-  "CISA BOD 25-01, Implementing Secure Practices for Cloud Services (Dec. 17, 2024); Required Configurations page; implementation guidance (updated July 27, 2026).",
+  "CISA BOD 25-01, Implementing Secure Practices for Cloud Services (Dec. 17, 2024); Required Configurations page (updated Dec. 11, 2026); implementation guidance (updated July 27, 2026).",
   "CISA SCuBA project; ScubaGear repository, baselines, parameters, permissions, release 2.0.0 (Oct. 22, 2026) and its Defender-to-Security Suite migration file; PowerShell Gallery version history (1.8.0, May 7, 2026); ScubaGoggles 1.0.0 and 1.0.1; ScubaConnect.",
   "CISA SCuBA control mappings to NIST SP 800-53 Rev. 5 (FedRAMP High).  ·  Microsoft Learn: What is the Zero Trust Assessment?; Get started with the Zero Trust Assessment.",
   "ZeroTrustAssessment GitHub repository: source, guide and release 3.1.0 (Oct. 20, 2026).",

@@ -689,41 +689,46 @@
   ],
   [
    25.087,
-   6.6,
-   "And it marks blocking risky A I agents as required, though sis-uh's own list didn't include it in late October."
+   6.138,
+   "And blocking risky A I agents is now on sis-uh's required list, since December 2026."
   ],
   [
-   31.688,
-   4.9,
-   "So record it now, and enforce it when agent risk is generally available in your cloud."
+   31.225,
+   5.287,
+   "Enforce it where the agent risk condition, still in preview, and its licenses are available."
   ],
   [
-   36.587,
+   36.513,
+   5.6,
+   "Where they aren't, report it as an explained deviation, with the authorizing official's risk acceptance."
+  ],
+  [
+   42.112,
    5.5,
    "Run the checks on the monitoring cadence, and file each run with its date, tenant and check version."
   ],
   [
-   42.087,
+   47.612,
    2.288,
    "Rollback is defined for every step."
   ],
   [
-   44.375,
+   49.9,
    4.65,
    "Part 1's steps roll back by re-deciding, or by an exception with an end date."
   ],
   [
-   49.025,
+   54.55,
    2.325,
    "Least privilege goes back to report-only."
   ],
   [
-   51.35,
+   56.875,
    2.25,
    "Conversion re-enables the old account."
   ],
   [
-   53.6,
+   59.125,
    3.962,
    "And decommissioning reactivates, or restores within thirty days."
   ]

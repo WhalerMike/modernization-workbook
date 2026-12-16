@@ -362,684 +362,689 @@ Next, the directive that
 is concrete: BOD 25-01.
 
 77
-00:04:47.430 --> 00:04:51.542
+00:04:47.480 --> 00:04:51.080
 BOD 25-01 is narrower
 and much more concrete.
 
 78
-00:04:51.542 --> 00:04:55.222
+00:04:51.080 --> 00:04:54.459
 CISA issued it in December
 2024 for every production
 
 79
-00:04:55.222 --> 00:04:58.329
+00:04:54.459 --> 00:04:57.355
 cloud tenant with a
 finalized SCuBA baseline.
 
 80
-00:04:58.329 --> 00:05:00.087
+00:04:57.355 --> 00:04:58.960
 It has six required actions,
 
 81
-00:05:00.087 --> 00:05:05.053
+00:04:58.960 --> 00:05:03.498
 from inventorying tenants and deploying
 the SCuBA tools, to implementing the
 
 82
-00:05:05.053 --> 00:05:09.178
+00:05:03.498 --> 00:05:07.267
 mandatory policies and explaining
 deviations with each report;
 
 83
-00:05:09.178 --> 00:05:10.630
+00:05:07.267 --> 00:05:08.593
 the slide has the dates.
 
 84
-00:05:10.630 --> 00:05:17.530
-The mandatory list is a subset of the
-baselines: for Microsoft 365 it's 50 policies.
+00:05:08.593 --> 00:05:12.507
+The mandatory list is a
+subset of the baselines:
 
 85
-00:05:17.530 --> 00:05:24.055
+00:05:12.507 --> 00:05:18.430
+for Microsoft 365 it's 56 policies,
+since CISA's update in December 2026.
+
+86
+00:05:18.430 --> 00:05:24.530
 Google Workspace is in scope now too,
 with its policies due December 1, 2026.
 
-86
-00:05:24.055 --> 00:05:28.459
+87
+00:05:24.530 --> 00:05:28.622
 Scope is limited to software as a
 service, so Azure subscriptions are out
 
-87
-00:05:28.459 --> 00:05:33.230
+88
+00:05:28.622 --> 00:05:33.055
 even when they share the tenant, and
 on-premises Active Directory is untouched.
 
-88
-00:05:33.230 --> 00:05:36.755
+89
+00:05:33.055 --> 00:05:36.593
 Inventory, deployment and
 explanations take days.
 
-89
-00:05:36.755 --> 00:05:39.408
+90
+00:05:36.593 --> 00:05:39.075
 Implementing the policies is architecture,
 
-90
-00:05:39.408 --> 00:05:42.205
+91
+00:05:39.075 --> 00:05:41.692
 and that's what the
 directive really exists for.
 
-91
-00:05:42.205 --> 00:05:44.990
+92
+00:05:41.692 --> 00:05:44.320
 Next, the two tools that measure it.
 
-92
-00:05:48.740 --> 00:05:53.498
+93
+00:05:48.120 --> 00:05:52.315
 Agencies run two free, read-only
 assessments of their Microsoft cloud,
 
-93
-00:05:53.498 --> 00:05:57.186
+94
+00:05:52.315 --> 00:05:55.570
 and often drop one because
 both seem to cover identity.
 
-94
-00:05:57.186 --> 00:05:59.015
+95
+00:05:55.570 --> 00:05:57.433
 But they answer different questions.
 
-95
-00:05:59.015 --> 00:06:04.172
+96
+00:05:57.433 --> 00:06:02.070
 ScubaGear is CISA's tool, and asks whether
 the tenant meets the federal baseline.
 
-96
-00:06:04.172 --> 00:06:07.212
+97
+00:06:02.070 --> 00:06:04.929
 Microsoft's Zero Trust
 Assessment asks how mature
 
-97
-00:06:07.212 --> 00:06:10.179
+98
+00:06:04.929 --> 00:06:07.720
 the environment is against
 Microsoft's guidance.
 
-98
-00:06:10.179 --> 00:06:13.850
+99
+00:06:07.720 --> 00:06:11.309
 It's a community project
 maintained by Microsoft employees,
 
-99
-00:06:13.850 --> 00:06:17.307
+100
+00:06:11.309 --> 00:06:14.683
 not an official product, and
 no support program covers it.
 
-100
-00:06:17.307 --> 00:06:20.962
+101
+00:06:14.683 --> 00:06:18.183
 They overlap on Entra ID
 and some Defender policies.
 
-101
-00:06:20.962 --> 00:06:24.422
+102
+00:06:18.183 --> 00:06:21.834
 But only ScubaGear covers
 Exchange Online, Teams,
 
-102
-00:06:24.422 --> 00:06:29.739
-SharePoint and Power Platform, and 22 of
-the 50 mandatory policies live there.
-
 103
-00:06:29.739 --> 00:06:33.417
+00:06:21.834 --> 00:06:27.445
+SharePoint and Power Platform, and 26 of
+the 56 mandatory policies live there.
+
+104
+00:06:27.445 --> 00:06:31.093
 Drop ScubaGear and you leave
 mandatory policies unassessed,
 
-104
-00:06:33.417 --> 00:06:36.226
+105
+00:06:31.093 --> 00:06:33.883
 and stop the reporting
 the directive requires.
 
-105
-00:06:36.226 --> 00:06:38.974
+106
+00:06:33.883 --> 00:06:36.614
 So run both, and reconcile
 at the control level:
 
-106
-00:06:38.974 --> 00:06:44.687
+107
+00:06:36.614 --> 00:06:42.294
 the tenant setting, and the SP
 800-53 control it supports.
 
-107
-00:06:44.687 --> 00:06:48.850
+108
+00:06:42.294 --> 00:06:46.260
 Next, everything beyond Microsoft 365.
 
-108
-00:06:52.600 --> 00:06:56.800
+109
+00:06:50.010 --> 00:06:54.210
 Everything so far stops at
 the edge of Microsoft 365.
 
-109
-00:06:56.800 --> 00:07:01.484
+110
+00:06:54.210 --> 00:06:58.894
 Nothing on BOD 25-01's list
 covers infrastructure accounts,
 
-110
-00:07:01.484 --> 00:07:04.450
+111
+00:06:58.894 --> 00:07:01.860
 the agency network or
 the virtualized estate.
 
-111
-00:07:04.450 --> 00:07:08.149
+112
+00:07:01.860 --> 00:07:05.559
 So the whole-agency argument
 rests on the Zero Trust documents,
 
-112
-00:07:08.149 --> 00:07:14.337
+113
+00:07:05.559 --> 00:07:11.747
 and on the SP 800-53 controls every
 security plan already asserts.
 
-113
-00:07:14.337 --> 00:07:17.113
+114
+00:07:11.747 --> 00:07:14.523
 Three things get reconciled
 before you assess.
 
-114
-00:07:17.113 --> 00:07:20.387
+115
+00:07:14.523 --> 00:07:17.797
 One inventory, with no
 component counted twice.
 
-115
-00:07:20.387 --> 00:07:26.299
+116
+00:07:17.797 --> 00:07:23.709
 One naming authority, because each cloud
 and VMware ships its own private DNS.
 
-116
-00:07:26.299 --> 00:07:30.208
+117
+00:07:23.709 --> 00:07:27.618
 And no implicit trust from any
 boundary: a site-to-site VPN,
 
-117
-00:07:30.208 --> 00:07:35.612
+118
+00:07:27.618 --> 00:07:33.022
 a default virtual network and a flat
 virtualized segment are the same mistake.
 
-118
-00:07:35.612 --> 00:07:39.718
+119
+00:07:33.022 --> 00:07:37.128
 The hypervisor is its own threat
 class, so its management plane
 
-119
-00:07:39.718 --> 00:07:43.587
+120
+00:07:37.128 --> 00:07:40.997
 is assessed as its own surface,
 not inferred from its guests.
 
-120
-00:07:43.587 --> 00:07:47.238
+121
+00:07:40.997 --> 00:07:44.648
 And every provider's tool answers
 only for its own platform.
 
-121
-00:07:47.238 --> 00:07:49.630
+122
+00:07:44.648 --> 00:07:47.040
 Next, who owns the posture.
 
-122
-00:07:53.380 --> 00:07:55.418
+123
+00:07:50.790 --> 00:07:52.828
 Every pillar already has an owner.
 
-123
-00:07:55.418 --> 00:07:58.992
+124
+00:07:52.828 --> 00:07:56.402
 What most agencies lack is an
 owner for the posture itself.
 
-124
-00:07:58.992 --> 00:08:03.569
+125
+00:07:56.402 --> 00:08:00.979
 M-22-09 already required a Zero
 Trust implementation lead,
 
-125
-00:08:03.569 --> 00:08:06.904
+126
+00:08:00.979 --> 00:08:04.314
 and many agencies will give
 this role to that person.
 
-126
-00:08:06.904 --> 00:08:11.468
+127
+00:08:04.314 --> 00:08:08.878
 The program lead owns the definition of
 the whole-agency score, what it covers
 
-127
-00:08:11.468 --> 00:08:16.317
+128
+00:08:08.878 --> 00:08:13.727
 and what it leaves out, plus cross-pillar
 correlation and the assessment calendar.
 
-128
-00:08:16.317 --> 00:08:19.335
+129
+00:08:13.727 --> 00:08:16.745
 The lead decides priority
 but doesn't accept risk,
 
-129
-00:08:19.335 --> 00:08:24.118
+130
+00:08:16.745 --> 00:08:21.528
 and shouldn't also own the relationship
 with the agency's largest cloud vendor.
 
-130
-00:08:24.118 --> 00:08:26.943
+131
+00:08:21.528 --> 00:08:24.353
 The CIO decides scope and sequence.
 
-131
-00:08:26.943 --> 00:08:30.517
+132
+00:08:24.353 --> 00:08:27.927
 The CISO sets the evidence
 standard and approves the tools.
 
-132
-00:08:30.517 --> 00:08:33.618
+133
+00:08:27.927 --> 00:08:31.028
 The authorizing official
 accepts residual risk.
 
-133
-00:08:33.618 --> 00:08:38.645
+134
+00:08:31.028 --> 00:08:36.055
 Exceptions split on time: one with an
 expiration date is a CISO decision;
 
-134
-00:08:38.645 --> 00:08:42.331
+135
+00:08:36.055 --> 00:08:39.741
 one with no end date goes to
 the authorizing official.
 
-135
-00:08:42.331 --> 00:08:47.018
+136
+00:08:39.741 --> 00:08:44.428
 And pillar owners decide how to fix a
 finding, never that it doesn't need fixing.
 
-136
-00:08:47.018 --> 00:08:49.050
+137
+00:08:44.428 --> 00:08:46.460
 Next, how to get there.
 
-137
-00:08:52.800 --> 00:08:53.825
+138
+00:08:50.210 --> 00:08:51.235
 How do you get there?
 
-138
-00:08:53.825 --> 00:08:56.150
+139
+00:08:51.235 --> 00:08:53.560
 First, close before you assess.
 
-139
-00:08:56.150 --> 00:09:00.388
+140
+00:08:53.560 --> 00:08:57.798
 Many agencies met BOD
 25-01's early dates and
 
-140
-00:09:00.388 --> 00:09:03.725
+141
+00:08:57.798 --> 00:09:01.135
 now treat ScubaGear
 reporting as the answer.
 
-141
-00:09:03.725 --> 00:09:08.250
+142
+00:09:01.135 --> 00:09:05.660
 But ScubaGear measures deviation from
 a baseline; it doesn't close any.
 
-142
-00:09:08.250 --> 00:09:12.300
+143
+00:09:05.660 --> 00:09:09.710
 A thermometer that reports a fever
 every day isn't a treatment plan.
 
-143
-00:09:12.300 --> 00:09:16.779
+144
+00:09:09.710 --> 00:09:14.189
 So the program's six-phase sequence
 puts the assessors at step five,
 
-144
-00:09:16.779 --> 00:09:21.503
+145
+00:09:14.189 --> 00:09:18.913
 as confirmation rather than discovery:
 understand, design, implement,
 
-145
-00:09:21.503 --> 00:09:25.575
+146
+00:09:18.913 --> 00:09:22.985
 govern, validate, and then the
 authorizing official decides.
 
-146
-00:09:25.575 --> 00:09:28.275
+147
+00:09:22.985 --> 00:09:25.685
 That's the Risk Management
 Framework's own order.
 
-147
-00:09:28.275 --> 00:09:31.917
+148
+00:09:25.685 --> 00:09:29.327
 Before validating, build the
 layers a finding depends on,
 
-148
-00:09:31.917 --> 00:09:36.488
+149
+00:09:29.327 --> 00:09:33.898
 like naming, certificates, workload
 identity and governed exceptions.
 
-149
-00:09:36.488 --> 00:09:41.908
+150
+00:09:33.898 --> 00:09:39.318
 Meanwhile, route every current finding
 to exactly one response: a configuration
 
-150
-00:09:41.908 --> 00:09:46.925
+151
+00:09:39.318 --> 00:09:44.335
 change now, architectural work with an
 owner and a date, or a risk acceptance.
 
-151
-00:09:46.925 --> 00:09:49.925
+152
+00:09:44.335 --> 00:09:47.335
 A finding with no response
 is the only failure.
 
-152
-00:09:49.925 --> 00:09:52.210
+153
+00:09:47.335 --> 00:09:49.620
 Next, running the assessment.
 
-153
-00:09:56.010 --> 00:09:59.110
+154
+00:09:53.420 --> 00:09:56.520
 Then run the assessment,
 and keep the evidence clean.
 
-154
-00:09:59.110 --> 00:10:02.973
+155
+00:09:56.520 --> 00:10:00.383
 A few things are decided before either
 tool touches a production tenant.
 
-155
-00:10:02.973 --> 00:10:06.897
+156
+00:10:00.383 --> 00:10:04.307
 Scope comes from the BOD
 25-01 tenant inventory.
 
-156
-00:10:06.897 --> 00:10:10.234
+157
+00:10:04.307 --> 00:10:07.644
 Each tool gets its own dedicated
 host inside the boundary,
 
-157
-00:10:10.234 --> 00:10:13.986
+158
+00:10:07.644 --> 00:10:11.396
 because their dependencies conflict,
 and its own reader account.
 
-158
-00:10:13.986 --> 00:10:16.121
+159
+00:10:11.396 --> 00:10:13.531
 Output is handled as controlled data,
 
-159
-00:10:16.121 --> 00:10:19.772
+160
+00:10:13.531 --> 00:10:17.182
 and the assessment accounts belong
 in the agency's logging plan.
 
-160
-00:10:19.772 --> 00:10:23.473
+161
+00:10:17.182 --> 00:10:20.883
 For ScubaGear, the configuration
 file is the exception record:
 
-161
-00:10:23.473 --> 00:10:26.461
+162
+00:10:20.883 --> 00:10:23.871
 omissions with a rationale
 and an expiration date.
 
-162
-00:10:26.461 --> 00:10:29.514
+163
+00:10:23.871 --> 00:10:26.924
 It's versioned, and its hash
 is recorded with every run,
 
-163
-00:10:29.514 --> 00:10:31.110
+164
+00:10:26.924 --> 00:10:28.520
 along with the tool version.
 
-164
-00:10:31.110 --> 00:10:35.847
+165
+00:10:28.520 --> 00:10:33.257
 The results file is never renamed
 or edited, only hashed and copied.
 
-165
-00:10:35.847 --> 00:10:37.617
+166
+00:10:33.257 --> 00:10:35.027
 For the Zero Trust Assessment,
 
-166
-00:10:37.617 --> 00:10:41.298
+167
+00:10:35.027 --> 00:10:38.708
 Microsoft Learn says the run time
 varies with the tenant's size.
 
-167
-00:10:41.298 --> 00:10:45.894
+168
+00:10:38.708 --> 00:10:43.304
 And one caution: install the program's
 toolkit only from its own repository,
 
-168
-00:10:45.894 --> 00:10:49.823
+169
+00:10:43.304 --> 00:10:47.233
 because a public Python package
 with the same name is unrelated.
 
-169
-00:10:49.823 --> 00:10:52.350
+170
+00:10:47.233 --> 00:10:49.760
 Next, ingesting the evidence.
 
-170
-00:10:56.860 --> 00:11:00.609
+171
+00:10:53.510 --> 00:10:57.259
 Most agencies run ScubaGear,
 save the HTML report,
 
-171
-00:11:00.609 --> 00:11:03.260
+172
+00:10:57.259 --> 00:10:59.910
 and reopen it when an assessor asks.
 
-172
-00:11:03.260 --> 00:11:08.653
+173
+00:10:59.910 --> 00:11:05.303
 The program treats each tool as an adapter
 instead: one input to one evidence chain,
 
-173
-00:11:08.653 --> 00:11:12.460
+174
+00:11:05.303 --> 00:11:09.110
 with the tools left exactly as
 their publishers ship them.
 
-174
-00:11:12.460 --> 00:11:14.873
+175
+00:11:09.110 --> 00:11:11.523
 Each run flows through four stages.
 
-175
-00:11:14.873 --> 00:11:16.810
+176
+00:11:11.523 --> 00:11:13.460
 The tool writes its raw output.
 
-176
-00:11:16.810 --> 00:11:22.347
+177
+00:11:13.460 --> 00:11:18.997
 Each result becomes a claim, stamped with
 who issued it, when, and a lineage hash.
 
-177
-00:11:22.347 --> 00:11:25.473
+178
+00:11:18.997 --> 00:11:22.123
 Claims from one interval
 are sealed into a bundle.
 
-178
-00:11:25.473 --> 00:11:29.861
+179
+00:11:22.123 --> 00:11:26.511
 And the bundle emits OSCAL
 assessment results and POA&M items.
 
-179
-00:11:29.861 --> 00:11:34.548
+180
+00:11:26.511 --> 00:11:31.198
 Take one example: the policy that
 blocks legacy authentication fails.
 
-180
-00:11:34.548 --> 00:11:38.985
+181
+00:11:31.198 --> 00:11:35.635
 The claim ties back to the raw result,
 and the bundle opens a POA&M item.
 
-181
-00:11:38.985 --> 00:11:42.155
+182
+00:11:35.635 --> 00:11:38.805
 Months later, an assessor
 can rebuild the bundle and
 
-182
-00:11:42.155 --> 00:11:45.547
+183
+00:11:38.805 --> 00:11:42.197
 walk back to the raw output
 without re-running anything.
 
-183
-00:11:45.547 --> 00:11:48.709
+184
+00:11:42.197 --> 00:11:45.359
 The limits are stated too:
 it runs on an interval,
 
-184
-00:11:48.709 --> 00:11:51.060
+185
+00:11:45.359 --> 00:11:47.710
 and Google Workspace is still a gap.
 
-185
-00:11:51.060 --> 00:11:54.210
+186
+00:11:47.710 --> 00:11:50.860
 Next, turning findings into a program.
 
-186
-00:11:57.960 --> 00:12:00.598
+187
+00:11:54.610 --> 00:11:57.248
 Last, turn findings into a program.
 
-187
-00:12:00.598 --> 00:12:02.935
+188
+00:11:57.248 --> 00:11:59.585
 Read each result before counting it.
 
-188
-00:12:02.935 --> 00:12:05.460
+189
+00:11:59.585 --> 00:12:02.110
 Only failures and warnings are findings.
 
-189
-00:12:05.460 --> 00:12:08.460
+190
+00:12:02.110 --> 00:12:05.110
 A skipped check isn't
 a gap and isn't a pass.
 
-190
-00:12:08.460 --> 00:12:11.509
+191
+00:12:05.110 --> 00:12:08.159
 It's absence of evidence,
 recorded with the reason,
 
-191
-00:12:11.509 --> 00:12:15.598
+192
+00:12:08.159 --> 00:12:12.248
 often a license or a government-cloud
 feature that isn't available.
 
-192
-00:12:15.598 --> 00:12:18.605
+193
+00:12:12.248 --> 00:12:15.255
 Findings are scored with
 a documented method,
 
-193
-00:12:18.605 --> 00:12:23.748
+194
+00:12:15.255 --> 00:12:20.398
 priority weighs severity against effort,
 and the buckets run from P1 down to P4.
 
-194
-00:12:23.748 --> 00:12:26.489
+195
+00:12:20.398 --> 00:12:23.139
 Quick wins go into the next change window;
 
-195
-00:12:26.489 --> 00:12:29.472
+196
+00:12:23.139 --> 00:12:26.122
 major projects go on a
 pillar owner's roadmap.
 
-196
-00:12:29.472 --> 00:12:35.871
+197
+00:12:26.122 --> 00:12:32.521
 Both tools' findings are reconciled
 against the same SP 800-53 control,
 
-197
-00:12:35.871 --> 00:12:39.247
+198
+00:12:32.521 --> 00:12:35.897
 so two pieces of evidence become
 one finding for one owner.
 
-198
-00:12:39.247 --> 00:12:43.753
+199
+00:12:35.897 --> 00:12:40.403
 Anything not fixed and not excepted
 becomes a POA&M item the authorizing
 
-199
-00:12:43.753 --> 00:12:47.884
+200
+00:12:40.403 --> 00:12:44.534
 official approves, and drift goes
 to the authorizing official too.
 
-200
-00:12:47.884 --> 00:12:49.964
+201
+00:12:44.534 --> 00:12:46.614
 Then re-run after every wave,
 
-201
-00:12:49.964 --> 00:12:54.122
+202
+00:12:46.614 --> 00:12:50.772
 so a finding is closed by
 evidence, not by a ticket status.
 
-202
-00:12:54.122 --> 00:12:56.310
+203
+00:12:50.772 --> 00:12:52.960
 Let's close with the decisions.
 
-203
-00:13:00.060 --> 00:13:01.435
+204
+00:12:56.710 --> 00:12:58.085
 So, four decisions.
 
-204
-00:13:01.435 --> 00:13:04.597
+205
+00:12:58.085 --> 00:13:01.247
 Name an agency-level owner
 of the Zero Trust posture,
 
-205
-00:13:04.597 --> 00:13:07.685
+206
+00:13:01.247 --> 00:13:04.335
 separate from every cloud
 provider relationship.
 
-206
-00:13:07.685 --> 00:13:11.415
+207
+00:13:04.335 --> 00:13:08.065
 Reconcile the network, every
 cloud and the virtualization
 
-207
-00:13:11.415 --> 00:13:15.373
+208
+00:13:08.065 --> 00:13:12.023
 estate to one authoritative record
 before scoring any of them.
 
-208
-00:13:15.373 --> 00:13:21.777
+209
+00:13:12.023 --> 00:13:18.427
 Close the BOD 25-01 mandatory
 findings before measuring maturity,
 
-209
-00:13:21.777 --> 00:13:25.173
+210
+00:13:18.427 --> 00:13:21.823
 with Google Workspace
 due December 1, 2026.
 
-210
-00:13:25.173 --> 00:13:29.153
+211
+00:13:21.823 --> 00:13:25.803
 And move every exception into
 the versioned configuration file,
 
-211
-00:13:29.153 --> 00:13:33.723
+212
+00:13:25.803 --> 00:13:30.373
 with an expiration, routing each standing
 one to the authorizing official.
 
-212
-00:13:33.723 --> 00:13:35.922
+213
+00:13:30.373 --> 00:13:32.572
 The next step needs no procurement.
 
-213
-00:13:35.922 --> 00:13:40.015
+214
+00:13:32.572 --> 00:13:36.665
 Find out, pillar by pillar, which
 evidence can be re-run without
 
-214
-00:13:40.015 --> 00:13:44.348
+215
+00:13:36.665 --> 00:13:40.998
 the operator's help, because every
 no marks the adoption boundary.
 
-215
-00:13:44.348 --> 00:13:48.059
+216
+00:13:40.998 --> 00:13:44.709
 And put the assessment hosts and
 accounts in the logging plan now.
 
-216
-00:13:48.059 --> 00:13:49.736
+217
+00:13:44.709 --> 00:13:46.386
 Unify first, assess second,
 
-217
-00:13:49.736 --> 00:13:53.698
+218
+00:13:46.386 --> 00:13:50.348
 and let named people make the
 decisions the evidence supports.
 
-218
-00:13:53.698 --> 00:13:58.286
+219
+00:13:50.348 --> 00:13:54.936
 Zero Trust and Assessment has the
 detail, every claim footnoted.
 
-219
-00:13:58.286 --> 00:13:59.100
+220
+00:13:54.936 --> 00:13:55.750
 Thank you.
