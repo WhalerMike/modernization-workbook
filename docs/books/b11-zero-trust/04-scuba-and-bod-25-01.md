@@ -100,6 +100,31 @@ What this means for an agency:
 
 The tool and the list can part again at the next release. When they do, the page governs: the directive makes later updates mandatory on the timelines the page sets.[^c04-bod2501] An agency should track the page, pin the baseline version it assesses against, and treat a new indicator in the repository as notice of what is coming rather than as an obligation already in force. ScubaGear 2.0.0 also adds three Entra ID SHOULD policies, MS.AAD.5.5v1 to 5.7v1 (application password and certificate lifetimes), that carry no BOD 25-01 indicator.[^c04-aad]
 
+### SCuBA and the CIS Microsoft 365 benchmark {#scuba-and-cis-m365}
+
+The Center for Internet Security (CIS) also publishes a baseline for the same tenant: the CIS Microsoft 365 Foundations Benchmark, version 7.0.0.[^c04-cis-m365] Agencies ask whether they need both. For a federal civilian tenant the answer is SCuBA: BOD 25-01 makes its listed policies binding, and neither the directive nor its required list mentions CIS Benchmarks.[^c04-bod2501][^c04-required]
+
+| Question | SCuBA baselines for Microsoft 365 | CIS Microsoft 365 Foundations Benchmark |
+|---|---|---|
+| Who publishes it | CISA | CIS, a nonprofit, through a community consensus process[^c04-cis-m365] |
+| Is it binding on a federal civilian agency? | Yes, for the 56 policies on the Required Configurations page[^c04-required] | Not by any federal requirement found for this chapter. An agency can choose it as a source of CM-6 settings |
+| How strength is marked | SHALL or SHOULD, with a BOD 25-01 indicator on the required policies[^c04-baselines] | Level 1 for essential settings, Level 2 for stronger ones that may reduce functionality[^c04-cis-learn] |
+| What it covers | Entra ID, Security Suite, Exchange Online, Power BI, Power Platform, SharePoint and OneDrive, and Teams, each in its own document[^c04-baselines] | In Microsoft's summary: accounts and authentication, data management, application permissions, storage and other policy areas[^c04-cis-learn] |
+| Mapping to NIST SP 800-53 | In each policy's entry[^c04-baselines] | Check the benchmark itself |
+| Assessment tool | ScubaGear, free; BOD 25-01 requires the SCuBA tools[^c04-bod2501] | CIS-CAT Pro, for CIS SecureSuite members.[^c04-cis-m365] Microsoft Purview Compliance Manager has Level 1 and Level 2 templates, but for version 4.0.0[^c04-cis-purview] |
+| Terms of use | Open: Creative Commons Zero, except as noted[^c04-scubagear] | Free PDF for noncommercial use; CIS's terms restrict reposting, derivative works and claims of a compliance level[^c04-cis-m365][^c04-cis-terms] |
+
+The two overlap in subject, but no official CISA or CIS mapping between them was found on December 16, 2026. Don't assume that a passing CIS result covers a SCuBA policy, or the reverse. This chapter compares what the publishers say about the two documents; it doesn't compare them setting by setting.
+
+The workbook's recommendation for a tenant in scope:
+
+1. **Start with SCuBA.** Implement the 56 required policies, then decide on the remaining SHALL and SHOULD policies as the agency's CM-6 settings.
+2. **Use CIS as an optional cross-check.** It can point to a setting SCuBA doesn't address. If the agency adopts one, record it as the agency's own CM-6 choice, with its source and version, not as a BOD 25-01 requirement.
+3. **Where they differ on a required policy, follow SCuBA.** Choosing the CIS value instead is a deviation: explain it in the report and have the authorizing official accept the risk.
+4. **Report only SCuBA results to CISA.** A CIS score isn't a substitute: the directive asks for the output of CISA's tools.[^c04-bod2501]
+
+Outside the tenant the roles change. SCuBA doesn't cover servers, network devices or cloud accounts, and there CIS Benchmarks are one of the usual sources ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle)).
+
 ## Google Workspace is in scope
 
 BOD 25-01 is no longer a Microsoft 365 directive only. CISA's Required Configurations page now lists mandatory policies for Google Workspace: Common Controls, Gmail, Google Calendar, Chat, Drive and Docs, Groups for Business and Meet, all with a due date of December 1, 2026.[^c04-required] The implementation guidance sets the Workspace milestones as tenant inventory by November 2, 2026, deployment of the assessment tools by December 1, 2026, and implementation of the mandatory policies by December 31, 2026.[^c04-guidance] The two CISA pages disagree on the policy date, so plan to December 1.
@@ -149,4 +174,8 @@ The workbook's recommended position follows. Count the administrative obligation
 [^c04-release]: Cybersecurity and Infrastructure Security Agency, ScubaGear release v2.0.0, October 22, 2026, release notes, section "Baselines," subsection "BOD 25-01 required configuration policy changes" (Additions, Removals and Updates), <https://github.com/cisagov/ScubaGear/releases/tag/v2.0.0> (accessed Oct 26, 2026).
 [^c04-transition]: Cybersecurity and Infrastructure Security Agency, ScubaGear v2.0.0 documentation, "Transitioning from Defender to the Security Suite Baseline," <https://github.com/cisagov/ScubaGear/blob/v2.0.0/docs/configuration/defender-to-securitysuite-transition.md>, and the policy migration mapping `scuba-baseline-policy-migrations.csv`, <https://github.com/cisagov/ScubaGear/blob/v2.0.0/PowerShell/ScubaGear/mappings/scuba-baseline-policy-migrations.csv> (both accessed Oct 26, 2026).
 [^c04-goggles]: Cybersecurity and Infrastructure Security Agency, ScubaGoggles releases (v1.0.0, July 24, 2026; v1.0.1, July 28, 2026; v1.1.0, October 22, 2026, whose notes state that no new required configuration policies were added), <https://github.com/cisagov/ScubaGoggles/releases> (accessed Oct 26, 2026).
+[^c04-cis-m365]: Center for Internet Security, "CIS Microsoft 365 Benchmarks" (Microsoft 365 Foundations 7.0.0; community consensus process; free PDF for noncommercial use; CIS-CAT Pro for SecureSuite members), <https://www.cisecurity.org/benchmark/microsoft_365> (accessed Dec 16, 2026).
+[^c04-cis-terms]: Center for Internet Security, "Terms of Use for Non-Member CIS Products," <https://www.cisecurity.org/terms-of-use-for-non-member-cis-products> (accessed Dec 16, 2026).
+[^c04-cis-learn]: Microsoft Learn, "Center for Internet Security (CIS) Benchmarks," <https://learn.microsoft.com/en-us/compliance/regulatory/offering-cis-benchmark> (accessed Dec 16, 2026).
+[^c04-cis-purview]: Microsoft Learn, Microsoft Purview Compliance Manager regulations list ("CIS Microsoft 365 Foundations Benchmark Level 1 V4.0.0" and "Level 2 V4.0.0"), <https://learn.microsoft.com/en-us/purview/compliance-manager-regulations-list> (accessed Dec 16, 2026).
 [^c04-connect]: Cybersecurity and Infrastructure Security Agency, ScubaConnect README, <https://github.com/cisagov/ScubaConnect> (accessed Oct 21, 2026).
