@@ -375,6 +375,12 @@ Describe 'NP6.6: agent Conditional Access in report-only' {
     It 'NPI-AI-19: the high-risk block is missing (a preview watch item, Warn)' {
         (Get-F 'NPI-AI-19').Severity | Should -Be 'Warn'
         (Get-F 'NPI-AI-19').Issue | Should -Match 'preview watch item'
+        # Turned on, the reviewed policy is no finding (BOD 25-01 requires it, MS.AAD.9.1v1); turned on and changed, it is.
+        $on = Get-Content -LiteralPath (Join-Path $PSScriptRoot '../config/agent-ca-ch09/block-high-risk-agents.json') -Raw | ConvertFrom-Json -AsHashtable
+        $on.state = 'enabled'
+        @((Invoke-TestCheck -Mutate { param($e) $e.conditionalAccessPolicies = @($e.conditionalAccessPolicies) + @($on) }.GetNewClosure()).Result.Findings | Where-Object Rule -EQ 'NPI-AI-19').Count | Should -Be 0
+        $on.conditions.agentIdRiskLevels = 'low'
+        (@((Invoke-TestCheck -Mutate { param($e) $e.conditionalAccessPolicies = @($e.conditionalAccessPolicies) + @($on) }.GetNewClosure()).Result.Findings | Where-Object Rule -EQ 'NPI-AI-19')[0]).Issue | Should -Match 'Differs from the reviewed policy'
     }
     It 'NPI-AI-20 in GCC: an agent excluded by name without a complete handshake gets through the block; an approved one left out is blocked' {
         (Get-F 'NPI-AI-20' -Severity Finding).Object | Should -Be 'Sandbox Helper (AgentIdentity)'

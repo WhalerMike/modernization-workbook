@@ -648,7 +648,9 @@ function Test-NpiAgentId {
         $watch = "preview watch item: $($Capability.AgentConditionalAccess.stage)"
         if (-not $have) { & $add $rule $sev "ca:$kind" $want.displayName "Not in the tenant ($watch): create it report-only through the reviewed plan" ; continue }
         $problems = @(Test-NpiAgentCaPolicyShape -Policy $have -Kind $kind -ApprovalRule $rules.approvalAttribute -Mode $(if ($named) { 'Named' } else { 'Attribute' }))
-        if ($have.state -eq 'enabled') { & $add $rule 'Warn' "ca:$kind" $want.displayName "Enforced while agent targeting is a $watch; D-NP6 keeps it report-only until the label is removed in this cloud" }
+        # The high-risk block may be on: BOD 25-01 requires it (MS.AAD.9.1v1), so its state alone is no problem.
+        if ($kind -eq 'HighRisk' -and $have.state -eq 'enabled') { $problems = @($problems | Where-Object { $_ -notmatch '^state is ' }) }
+        if ($kind -ne 'HighRisk' -and $have.state -eq 'enabled') { & $add $rule 'Warn' "ca:$kind" $want.displayName "Enforced while agent targeting is a $watch; D-NP6 keeps it report-only until the label is removed in this cloud" }
         elseif ($problems.Count) { & $add $rule $sev "ca:$kind" $want.displayName ("Differs from the reviewed policy: {0}" -f ($problems -join '; ')) }
     }
 
