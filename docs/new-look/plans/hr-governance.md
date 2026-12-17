@@ -16,9 +16,9 @@ hide-description: true
 
 ## Week 2: the HR-driven path
 
-- [HR-Driven Identity in Microsoft Entra ID](../../training/hr-driven-identity/index.md) (Learning path, 7 modules, 7 hr 32 min). Seven modules, one per gate of the HR-driven identity implementation guide, each with a lab on fixtures and a lab in your own test tenant.
+- [HR-Driven Identity in Microsoft Entra ID](../../training/hr-driven-identity/index.md) (Learning path, 7 modules, 7 hr 31 min). Seven modules, one per gate of the HR-driven identity implementation guide, each with a lab on fixtures and a lab in your own test tenant.
 
-*Milestone 2: about 7 hr 32 min.*
+*Milestone 2: about 7 hr 31 min.*
 
 ## Week 3: AI identity governance
 
@@ -32,5 +32,5 @@ hide-description: true
 
 *Milestone 4: about 47 min.*
 
-**Whole plan:** about 20 hr 59 min of reading and video, plus the labs.
+**Whole plan:** about 20 hr 58 min of reading and video, plus the labs.
 

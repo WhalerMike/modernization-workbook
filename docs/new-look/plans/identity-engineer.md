@@ -23,10 +23,10 @@ hide-description: true
 
 ## Week 3: HR-driven identity
 
-- [HR-Driven Identity in Microsoft Entra ID](../../training/hr-driven-identity/index.md) (Learning path, 7 modules, 7 hr 32 min). Seven modules, one per gate of the HR-driven identity implementation guide, each with a lab on fixtures and a lab in your own test tenant.
+- [HR-Driven Identity in Microsoft Entra ID](../../training/hr-driven-identity/index.md) (Learning path, 7 modules, 7 hr 31 min). Seven modules, one per gate of the HR-driven identity implementation guide, each with a lab on fixtures and a lab in your own test tenant.
 - [Labs: Building HR-Driven Identity](../../training/labs.md#hr) (Lab set, 14 labs). 14 hands-on labs across 7 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building HR-Driven Identity.
 
-*Milestone 3: about 7 hr 32 min.*
+*Milestone 3: about 7 hr 31 min.*
 
 ## Week 4: non-person identity
 
@@ -35,5 +35,5 @@ hide-description: true
 
 *Milestone 4: about 19 hr 54 min.*
 
-**Whole plan:** about 53 hr 14 min of reading and video, plus the labs.
+**Whole plan:** about 53 hr 13 min of reading and video, plus the labs.
 
