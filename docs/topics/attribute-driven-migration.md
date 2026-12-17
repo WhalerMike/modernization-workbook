@@ -79,7 +79,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | Video | Minutes |
 |---|---|
 | [Attribute-Driven Migration to Entra ID — deeper dive implementation, Part 1: reading the tree to flowing attributes](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_1_Narrated) | 15 |
-| [Attribute-Driven Migration to Entra ID — deeper dive implementation, Part 2: groups, targeting and moving Group Policy](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_2_Narrated) | 17 |
+| [Attribute-Driven Migration to Entra ID — deeper dive implementation, Part 2: groups, targeting and moving Group Policy](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_2_Narrated) | 16 |
 | [Attribute-Driven Migration to Entra ID — deeper dive implementation, Part 3: proving it, cutting over and keeping it true](../presentations/watch.html?v=Attribute_Driven_Migration_Deeper_Dive_Part_3_Narrated) | 15 |
 | [Attribute-Driven Migration to Entra ID — technical deep dive, Part 1: the model and the HR track](../presentations/watch.html?v=Attribute_Driven_Migration_Technical_Part_1_Narrated) | 18 |
 | [Attribute-Driven Migration to Entra ID — technical deep dive, Part 2: devices, servers, non-person identities, and running it](../presentations/watch.html?v=Attribute_Driven_Migration_Technical_Part_2_Narrated) | 19 |
@@ -108,7 +108,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 |---|---|
 | [Attribute-Driven Migration learning path, Module 1: Send HR records through a middleware that fails closed](../presentations/watch.html?v=Training_ADM_Module_1_Narrated) | 14 |
 | [Attribute-Driven Migration learning path, Module 2: Write a validation kit check](../presentations/watch.html?v=Training_ADM_Module_2_Narrated) | 13 |
-| [Attribute-Driven Migration learning path, Module 3: Keep dynamic rules as code](../presentations/watch.html?v=Training_ADM_Module_3_Narrated) | 13 |
+| [Attribute-Driven Migration learning path, Module 3: Keep dynamic rules as code](../presentations/watch.html?v=Training_ADM_Module_3_Narrated) | 12 |
 | [Attribute-Driven Migration learning path, Module 4: Move Group Policy as code](../presentations/watch.html?v=Training_ADM_Module_4_Narrated) | 15 |
 | [Attribute-Driven Migration learning path, Module 5: Build machine configuration packages](../presentations/watch.html?v=Training_ADM_Module_5_Narrated) | 15 |
 | [Attribute-Driven Migration learning path, Module 6: Onboard servers with Ansible beside Arc](../presentations/watch.html?v=Training_ADM_Module_6_Narrated) | 15 |
