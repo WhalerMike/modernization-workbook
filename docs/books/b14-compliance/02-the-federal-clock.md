@@ -73,7 +73,7 @@ The program's earlier executive brief also said that from January 1, 2027 "all C
 
 CISA issued BOD 26-04, *Prioritizing Security Updates Based on Risk*, on June 10, 2026. It revokes BOD 19-02 and BOD 22-01 and supersedes both.[^c02-bod2604] Its required actions come in three phases:[^c02-bod2604]
 
-- **Phase I, effective on issuance:** review and update vulnerability management policy, mitigate Known Exploited Vulnerabilities (KEV) on the directive's timelines, automate KEV status reporting through the CDM dashboard (or report manually every two weeks), keep Cyber Hygiene scanning unblocked, and attest quarterly to publicly exposed IP addresses and domains.
+- **Phase I, effective on issuance:** review and update vulnerability management policy, mitigate Known Exploited Vulnerabilities (KEV) on the directive's timelines, automate KEV status reporting through the CDM dashboard (or report manually every two weeks), keep Cyber Hygiene scanning unblocked, and attest quarterly to publicly exposed IP addresses and domains ([how to run Cyber Hygiene](../b12-security-operations/06-vulnerability-management.md#b12-06-cyber-hygiene)).
 - **Phase II, within 60 days of issuance:** update vulnerability management processes and procedures to support ongoing remediation based on the CVE database (or an equivalent service) and the KEV catalog. Counted from June 10, that is August 9, 2026.
 - **Phase III, within 180 days of issuance:** remediate each vulnerability no later than the directive's Table 1 timelines, continuously identify and tag every asset reachable from outside the agency network, and make sure CDM records include each asset's private as well as public addresses. Counted from June 10, that is December 7, 2026.
 
