@@ -53,7 +53,7 @@ What Learn says about the engine sets the stakes:
 - String and regex comparisons aren't case sensitive; property names are.[^c04-rules] `fin-led` matches `"FIN-LED"`, so the HR side has to keep codes clean.
 - A tenant can have at most 15,000 dynamic membership groups.[^c04-rules] Each unique user in a dynamic group needs a Microsoft Entra ID P1 license.[^c04-rules]
 - Processing is sequential per tenant. Changes are usually applied within a few hours but can take more than 24, and `-match`, `-contains` and `memberOf` slow it down.[^c04-processing]
-- `memberOf` is a preview that ends on November 3, 2026. After that date, groups that use it stop updating and stay in their last state. It is available only in the public cloud.[^c04-memberof]
+- `memberOf` was a preview that ended on November 3, 2026. Groups that still use it have stopped updating and stay in their last state. It was available only in the public cloud.[^c04-memberof]
 - An agent's user account is a user to the engine and is included by user rules unless the rule excludes it.[^c04-rules] Learn doesn't yet name the property to exclude it with, so the guards in this chapter can't include that clause (see [the book index](index.md#changes-from-the-first-outline)).
 
 ## Start with Learn's samples
@@ -416,7 +416,7 @@ Get-DrDynamicCollections -Invoke $invoke -Endpoint (Get-DrGraphEndpoint -Cloud <
 | Dynamic groups per tenant | 15,000 | [^c04-rules] |
 | License | Microsoft Entra ID P1 for each unique user in a dynamic group | [^c04-rules] |
 | Processing time | Usually within a few hours; can exceed 24; `Match`, `Contains` and `memberOf` slow it | [^c04-processing] |
-| `memberOf` | Preview ending November 3, 2026; then stops updating; public cloud only; 500 per tenant | [^c04-memberof] |
+| `memberOf` | Preview ended November 3, 2026; groups that use it stopped updating; public cloud only; 500 per tenant | [^c04-memberof] |
 | Evaluate a rule | `POST /beta/groups/evaluateDynamicMembership`; delegated only; `User.Read.All` or `Device.Read.All` with a rule, plus `Group.Read.All` with a group ID; global service, which GCC uses | [^c04-evaluate] |
 | Pause and resume | `membershipRuleProcessingState` `On` or `Paused`; Groups Administrator for groups, Privileged Role Administrator for administrative units | [^c04-samples] [^c04-group] |
 | Waiting before resuming | At least 12 hours (samples page) or at least 24 hours (processing guidance) | [^c04-samples] [^c04-processing] |
@@ -456,7 +456,7 @@ Key Security Indicators are FedRAMP 20x indicators for cloud service providers. 
 | A rule change that moves hundreds of people | Access, licenses and policy follow within hours | Tests per rule, the shadow diff in the pull request, then VK-DG-04 live |
 | A code typed in the wrong case | `fin-led` matches `FIN-LED`, because the engine compares without case | Code-list validation at the HR source ([Chapter 01](01-the-hr-to-entra-middleware.md)); a fixture user that proves it |
 | An empty slot under `-ne` | A worker with no type passes "everyone but contractors" | DR-10, and the `-ne null` clause where an empty slot must not qualify |
-| `memberOf` after November 3, 2026 | The group stops updating and holds stale access | DR-06 in the pull request; VK-DG-06 live |
+| `memberOf` still in a rule (the preview ended November 3, 2026) | The group has stopped updating and holds stale access | DR-06 in the pull request; VK-DG-06 live |
 | Resuming everything after an incident | Groups paused on purpose start moving members again | The pause manifest; resume only what it paused |
 | The wrong cloud | A run signs in to a cloud nobody chose | `Get-DrGraphEndpoint` refuses unknown names |
 | Resuming too soon | The backlog returns | 24-hour default for noncritical resumes; critical ones by name |
