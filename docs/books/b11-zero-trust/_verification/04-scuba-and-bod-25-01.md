@@ -106,3 +106,15 @@ Search of `docs/`, `data/` and `presentations/` first: no page covered the CIS M
 | 6 | No official CISA or CIS mapping between the two | not found; absence, not proof | CISA and CIS public pages; ScubaGear README and baselines |
 | 7 | CIS terms restrict reposting, derivative works and compliance-level claims | verified | CIS terms of use |
 | 8 | Four-step recommendation | restated-as-design | Directive actions 3 and 6, risk-acceptance provision; CM-6 |
+
+## CIS Microsoft 365 benchmark, read December 16, 2026
+
+The workbook owner supplied the benchmark's text. The table of contents was read and the full text searched; the benchmark wasn't read recommendation by recommendation. Nothing from it is quoted, and no CIS file is stored in this repository.
+
+| # | Claim (short) | Verdict | Source |
+|---|---|---|---|
+| 1 | Version 7.0.0 covers nine areas, from the Microsoft 365 admin center to Fabric | verified; replaces Microsoft's summary | Table of contents |
+| 2 | No Power Platform section | verified (no such section; one passing mention of Power Automate) | Table of contents; text search |
+| 3 | No NIST SP 800-53 mapping in version 7.0.0 | verified (no match for the publication number) | Text search |
+
+The workbook owner approved the addition on December 16, 2026 ("Yes to all").
