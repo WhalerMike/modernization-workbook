@@ -5734,15 +5734,15 @@
     "AWS: Config and Security Hub CSPM, not Audit Manager"
    ],
    [
-    1090,
+    1092,
     "VMware: the evidence the agency produces itself"
    ],
    [
-    1134,
+    1136,
     "Who runs day two: one decider per row"
    ],
    [
-    1180,
+    1182,
     "Decisions to make, and next steps for day two"
    ]
   ],
@@ -7614,79 +7614,79 @@
     "Tier 2: Unix, Linux beyond Arc, and network gear"
    ],
    [
-    384,
+    381,
     "VMware, Infoblox, Windows and cloud VMs: who owns what"
    ],
    [
-    426,
+    423,
     "Module 2: Ansible Automation Platform in a federal setting"
    ],
    [
-    452,
+    450,
     "Versions, and authorization status as published"
    ],
    [
-    494,
+    490,
     "FIPS mode and baseline content: what's published"
    ],
    [
-    553,
+    548,
     "Where the controller can run"
    ],
    [
-    597,
+    591,
     "Sign-in, logging and content: the controls to set"
    ],
    [
-    642,
+    637,
     "The controller is a non-person identity"
    ],
    [
-    684,
+    676,
     "Module 3: Evidence and dangers"
    ],
    [
-    707,
+    699,
     "Evidence for CM-2, CM-3, CM-6, CM-7 and CM-8"
    ],
    [
-    747,
+    740,
     "Audit, privilege, supply chain, and the evidence store"
    ],
    [
-    783,
+    776,
     "Dangers: blast radius, inventory drift, credential sprawl"
    ],
    [
-    829,
+    822,
     "Dangers: two tools, Galaxy content, root and idempotence"
    ],
    [
-    872,
+    865,
     "Module 4: Adoption and the example playbooks"
    ],
    [
-    896,
+    889,
     "A phased path: read-only first, enforcement later"
    ],
    [
-    939,
+    932,
     "The CMDB-driven inventory: groups from attributes"
    ],
    [
-    979,
+    972,
     "Four example playbooks, and what each one proves"
    ],
    [
-    1021,
+    1014,
     "How the examples are tested, and what they don't prove"
    ],
    [
-    1060,
+    1053,
     "The adoption checklist, area by area"
    ],
    [
-    1096,
+    1089,
     "Decisions, owners, and where to start"
    ]
   ],
@@ -9565,35 +9565,35 @@
     "Before you buy: check the evidence, not the brochure"
    ],
    [
-    421,
+    419,
     "Product evidence status, as of October 22, 2026"
    ],
    [
-    473,
+    469,
     "Divisions get a fenced scope; everything else is denied"
    ],
    [
-    525,
+    518,
     "Overlapping space, views and tags keep divisions apart"
    ],
    [
-    575,
+    568,
     "Approvals work only if nothing goes around them"
    ],
    [
-    625,
+    618,
     "Four delegation patterns, four sets of trade-offs"
    ],
    [
-    672,
+    665,
     "Worked example: four divisions, one governed platform"
    ],
    [
-    721,
+    714,
     "Who decides, under Book 08's responsibility matrix"
    ],
    [
-    771,
+    764,
     "Decisions to make, and the next steps"
    ]
   ],
@@ -10222,87 +10222,87 @@
     "vNIOS on VMware, Azure and AWS"
    ],
    [
-    366,
+    365,
     "Part 2: Migrate from Microsoft"
    ],
    [
-    385,
+    384,
     "Method A: manage the Windows servers, then take over"
    ],
    [
-    433,
+    432,
     "Method B: import zones by transfer; bulk data by CSV"
    ],
    [
-    480,
+    479,
     "AD zones and Kerberos-signed updates: use AES"
    ],
    [
-    535,
+    534,
     "DHCP takeover: change assignments, never remove first"
    ],
    [
-    582,
+    581,
     "DHCP failover and DHCPv6 on NIOS"
    ],
    [
-    632,
+    631,
     "Rollback: what reverses, and how"
    ],
    [
-    681,
+    680,
     "Part 3: Sign and harden"
    ],
    [
-    700,
+    699,
     "DNSSEC on NIOS: set parameters before you sign"
    ],
    [
-    749,
+    748,
     "The HSM and DS publication"
    ],
    [
-    796,
+    795,
     "Hardening NIOS: the agency's settings baseline"
    ],
    [
-    868,
+    864,
     "FIPS mode: the procedure and what it changes"
    ],
    [
-    914,
+    910,
     "Administrator access and two upgrade gates"
    ],
    [
-    961,
+    957,
     "Part 4: Operate and evidence"
    ],
    [
-    980,
+    976,
     "Upgrades: five steps, and the point of no return"
    ],
    [
-    1030,
+    1026,
     "Patching: hotfixes, images and known exploits"
    ],
    [
-    1071,
+    1067,
     "Backup, restore and Grid Master recovery"
    ],
    [
-    1120,
+    1116,
     "Logging and evidence for the SIEM"
    ],
    [
-    1167,
+    1164,
     "Automation: what you can codify, and what you can't"
    ],
    [
-    1214,
+    1210,
     "The build mapped to Book 08's six phases"
    ],
    [
-    1265,
+    1261,
     "Decisions, vendor asks and next steps"
    ]
   ],
@@ -10343,119 +10343,119 @@
     "Grid architecture: one database, many members"
    ],
    [
-    230,
+    225,
     "Universal DDI and the Infoblox Portal, with its limits"
    ],
    [
-    280,
+    275,
     "DNS: views, DNSSEC, DNS Firewall and encrypted DNS"
    ],
    [
-    335,
+    330,
     "DHCP and IPAM: failover, network views, discovery"
    ],
    [
-    385,
+    380,
     "Threat Defense: DNS-layer security and intelligence"
    ],
    [
-    438,
+    433,
     "Automation and logging: APIs, IaC, SIEM, reporting"
    ],
    [
-    489,
+    484,
     "Module 2: Why Infoblox, and why federal needs it"
    ],
    [
-    509,
+    504,
     "From requirement to capability to Infoblox feature"
    ],
    [
-    563,
+    558,
     "FedRAMP scope: what the Moderate listing covers"
    ],
    [
-    616,
+    608,
     "Trinzic hardware against the workbook's design"
    ],
    [
-    669,
+    662,
     "Trinzic alone, or with cloud DDI?"
    ],
    [
-    727,
+    719,
     "Assurance: baselines, FIPS 140, NIAP and SP 800-81r3"
    ],
    [
-    792,
+    781,
     "A fair comparison: dedicated DDI and native clouds"
    ],
    [
-    849,
+    833,
     "Risks: certifications, vulnerabilities, authorization"
    ],
    [
-    901,
+    885,
     "Risks: cost, capacity, features, and procurement asks"
    ],
    [
-    951,
+    935,
     "Module 3: Divisions on NIOS"
    ],
    [
-    969,
+    952,
     "The NIOS permission model: deny first, most specific"
    ],
    [
-    1018,
+    1001,
     "Scoping an admin group to one division"
    ],
    [
-    1064,
+    1047,
     "Network views, DNS views and extensible attributes"
    ],
    [
-    1115,
+    1098,
     "Approval workflow, and the CSV import gap"
    ],
    [
-    1163,
+    1146,
     "Admin sign-in: PIV, SAML with Entra, directories"
    ],
    [
-    1211,
+    1192,
     "Microsoft servers, what stays central, and reporting"
    ],
    [
-    1263,
+    1244,
     "Separating DNS, DHCP and IPAM by team"
    ],
    [
-    1316,
+    1296,
     "Service teams and divisions together"
    ],
    [
-    1366,
+    1347,
     "Module 4: Universal DDI divisions and operating model"
    ],
    [
-    1385,
+    1365,
     "Universal DDI: access views, IP spaces, federation"
    ],
    [
-    1438,
+    1419,
     "Four delegation patterns and their trade-offs"
    ],
    [
-    1489,
+    1470,
     "Worked example: four divisions on one Grid"
    ],
    [
-    1540,
+    1521,
     "Who does what: the DDI responsibility matrix"
    ],
    [
-    1592,
+    1573,
     "Rollout sequence, decisions and next steps"
    ]
   ],
