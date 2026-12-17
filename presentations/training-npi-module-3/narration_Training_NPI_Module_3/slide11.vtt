@@ -1,71 +1,71 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.112
+00:00:00.100 --> 00:00:04.756
 Lab 2 runs the matrix against your
 own test tenant, worldwide or G C C,
 
 2
-00:00:05.112 --> 00:00:08.242
+00:00:04.756 --> 00:00:07.635
 never production, with fictional people,
 
 3
-00:00:08.242 --> 00:00:12.200
+00:00:07.635 --> 00:00:11.275
 and with the Lab 2 runs of
 Modules 1 and 2 already done.
 
 4
-00:00:12.200 --> 00:00:13.938
+00:00:11.275 --> 00:00:12.750
 The run only reads.
 
 5
-00:00:13.938 --> 00:00:17.151
+00:00:12.750 --> 00:00:15.823
 Grant User dot Read dot
 All and License Assignment
 
 6
-00:00:17.151 --> 00:00:19.675
+00:00:15.823 --> 00:00:18.237
 dot Read dot All to
 Module 1's reading app.
 
 7
-00:00:19.675 --> 00:00:22.546
+00:00:18.237 --> 00:00:20.772
 Write the owners' inputs
 for your test accounts:
 
 8
-00:00:22.546 --> 00:00:25.638
+00:00:20.772 --> 00:00:23.501
 where each workload runs,
 and each owner's decision.
 
 9
-00:00:25.638 --> 00:00:26.887
+00:00:23.501 --> 00:00:24.800
 Run the matrix.
 
 10
-00:00:26.887 --> 00:00:28.919
+00:00:24.800 --> 00:00:26.834
 Record what the license read shows,
 
 11
-00:00:28.919 --> 00:00:33.052
+00:00:26.834 --> 00:00:30.972
 and check in the admin center which
 principals Conditional Access can
 
 12
-00:00:33.052 --> 00:00:36.975
+00:00:30.972 --> 00:00:34.900
 actually target, because that's the
 scope the D N P 4 decision rests on.
 
 13
-00:00:36.975 --> 00:00:41.587
+00:00:34.900 --> 00:00:39.175
 To back it out, step six removes the
 two permissions and deletes the output.
 
 14
-00:00:41.587 --> 00:00:43.737
+00:00:39.175 --> 00:00:41.213
 The authors haven't run Lab 2.
 
 15
-00:00:43.737 --> 00:00:46.875
+00:00:41.213 --> 00:00:44.280
 The workbook's Chapter 3
 has the exact commands.

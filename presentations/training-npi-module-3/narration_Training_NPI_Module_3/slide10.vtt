@@ -79,11 +79,11 @@ it to a managed identity, and
 managed identities aren't covered.
 
 17
-00:00:58.524 --> 00:01:01.925
+00:00:58.524 --> 00:01:02.275
 Step eight runs every test:
-five hundred eleven pass.
+five hundred sixty-seven pass.
 
 18
-00:01:01.925 --> 00:01:05.180
-Then delete the output, which
-names accounts and owners.
+00:01:02.275 --> 00:01:06.410
+There's nothing to clean up: the run's
+results stay in their own dated folder.

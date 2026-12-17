@@ -505,34 +505,34 @@
  ],
  "15": [
   [
-   0.05,
-   1.3,
+   0.1,
+   1.65,
    "Next, the waves."
   ],
   [
-   1.35,
-   3.575,
+   1.7,
+   3.688,
    "The first wave has a named rollback owner and a clear way back."
   ],
   [
-   4.925,
-   4.912,
+   5.388,
+   4.737,
    "The second has an empty owner, which is exactly why it drew a finding a moment ago."
   ],
   [
-   9.838,
-   10.588,
+   10.125,
+   10.325,
    "Then the licensing scope: six apps could be covered by Conditional Access today, but only four after conversion, because one moves to a managed identity and one is retired."
   ],
   [
-   20.425,
-   3.312,
+   20.45,
+   3.288,
    "That's the kind of thing you'd want to know before buying licenses."
   ],
   [
    23.738,
-   7.787,
-   "Finally, run the whole suite: five hundred eleven tests pass, and the run made just three requests, all reads."
+   7.325,
+   "Finally, run the whole suite: five hundred sixty-seven tests pass, and the run made just three requests, all reads."
   ]
  ]
 }

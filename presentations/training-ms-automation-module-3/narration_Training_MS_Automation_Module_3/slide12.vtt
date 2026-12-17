@@ -1,78 +1,78 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.362
+00:00:00.100 --> 00:00:01.487
 Where are agencies?
 
 2
-00:00:01.362 --> 00:00:07.208
+00:00:01.487 --> 00:00:07.091
 The agency the workbook's device plan
 describes manages Windows with Group Policy,
 
 3
-00:00:07.208 --> 00:00:09.580
+00:00:07.091 --> 00:00:09.385
 and often Configuration Manager,
 
 4
-00:00:09.580 --> 00:00:13.900
+00:00:09.385 --> 00:00:13.563
 and is moving the fleet to Intune
 in a Microsoft 365 GCC tenant.
 
 5
-00:00:13.900 --> 00:00:17.171
+00:00:13.563 --> 00:00:16.833
 During the move some devices
 have no compliance policy,
 
 6
-00:00:17.171 --> 00:00:21.863
+00:00:16.833 --> 00:00:21.525
 the tenant-wide default may still mark
 them compliant, and stale records pile up.
 
 7
-00:00:21.863 --> 00:00:24.375
+00:00:21.525 --> 00:00:23.875
 GCC has no separate Intune instance:
 
 8
-00:00:24.375 --> 00:00:29.400
+00:00:23.875 --> 00:00:28.575
 it uses the commercial Intune service,
 and the worldwide Graph endpoint.
 
 9
-00:00:29.400 --> 00:00:33.077
+00:00:28.575 --> 00:00:31.826
 The Intune feature gaps a
 GCC tenant does have are the
 
 10
-00:00:33.077 --> 00:00:36.838
+00:00:31.826 --> 00:00:35.150
 subject of the Devices and
 Endpoints book's Chapter 10.
 
 11
-00:00:36.838 --> 00:00:42.087
+00:00:35.150 --> 00:00:40.212
 For example, Windows Update for Business
 reports don't meet GCC requirements.
 
 12
-00:00:42.087 --> 00:00:46.314
+00:00:40.212 --> 00:00:44.107
 The interim paths, which are design
 guidance: run compliance coverage
 
 13
-00:00:46.314 --> 00:00:50.687
+00:00:44.107 --> 00:00:48.137
 until it lists nothing, then change
 the tenant's default to not compliant.
 
 14
-00:00:50.687 --> 00:00:55.364
+00:00:48.137 --> 00:00:52.807
 Devices still on Group Policy or
 Configuration Manager aren't in Intune yet,
 
 15
-00:00:55.364 --> 00:00:59.000
+00:00:52.807 --> 00:00:56.438
 so track them with the validation
 kit's platform inventory.
 
 16
-00:00:59.000 --> 00:01:04.100
+00:00:56.438 --> 00:01:01.320
 And label the Settings Catalog export as
 beta, and re-run it after a beta change.

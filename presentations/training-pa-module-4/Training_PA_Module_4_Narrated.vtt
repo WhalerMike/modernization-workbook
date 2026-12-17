@@ -126,926 +126,927 @@ And PIM itself won't remove the
 last active Global Administrator.
 
 27
-00:01:47.770 --> 00:01:50.610
+00:01:47.820 --> 00:01:50.589
 Here's what you'll be able to
 do by the end of this module,
 
 28
-00:01:50.610 --> 00:01:53.257
+00:01:50.589 --> 00:01:53.170
 which takes about fifty-five
 minutes with the lab.
 
 29
-00:01:53.257 --> 00:01:58.332
+00:01:53.170 --> 00:01:57.620
 You'll explain the documented lockout's two
 halves, and the check that refuses each.
 
 30
-00:01:58.332 --> 00:02:02.167
+00:01:57.620 --> 00:02:01.368
 You'll name the seven activation and
 assignment rules the code manages,
 
 31
-00:02:02.167 --> 00:02:03.921
+00:02:01.368 --> 00:02:03.083
 and where their bounds come from.
 
 32
-00:02:03.921 --> 00:02:08.520
+00:02:03.083 --> 00:02:07.183
 You'll read a role's diff and the
 plan's findings, pim oh one to oh nine.
 
 33
-00:02:08.520 --> 00:02:11.503
+00:02:07.183 --> 00:02:10.047
 You'll explain what the
 read-only alert check,
 
 34
-00:02:11.503 --> 00:02:15.533
+00:02:10.047 --> 00:02:13.919
 pim ten to thirteen, looks for,
 and where each finding is fixed.
 
 35
-00:02:15.533 --> 00:02:20.057
+00:02:13.919 --> 00:02:18.095
 You'll explain the rollout waves, and why
 a later wave waits for an earlier one.
 
 36
-00:02:20.057 --> 00:02:23.582
+00:02:18.095 --> 00:02:21.370
 And you'll explain the order for
 converting a standing assignment.
 
 37
-00:02:23.582 --> 00:02:28.580
+00:02:21.370 --> 00:02:26.158
 Before you start, finish Module 2,
 for the emergency accounts this module
 
 38
-00:02:28.580 --> 00:02:33.994
+00:02:26.158 --> 00:02:31.345
 refuses to proceed without, and Module 3,
 for the activation gate and its policy.
 
 39
-00:02:33.994 --> 00:02:39.808
+00:02:31.345 --> 00:02:36.796
 Lab 2 needs a worldwide or G C C test
 tenant, never production, with Microsoft
 
 40
-00:02:39.808 --> 00:02:42.340
+00:02:36.796 --> 00:02:42.210
 Entra I D P2 or I D Governance licenses
 for the test users and approvers.
 
 41
-00:02:42.340 --> 00:02:45.715
+00:02:45.960 --> 00:02:49.335
 Unit 1: settings, rules and the lockout.
 
 42
-00:02:45.715 --> 00:02:49.415
+00:02:49.335 --> 00:02:53.035
 Settings are per role, and
 Microsoft Graph calls them rules.
 
 43
-00:02:49.415 --> 00:02:52.716
+00:02:53.035 --> 00:02:56.336
 Microsoft Learn's mapping
 guide for rules in PIM shows
 
 44
-00:02:52.716 --> 00:02:56.090
+00:02:56.336 --> 00:02:59.710
 that each role's policy has
 seventeen predefined rules.
 
 45
-00:02:56.090 --> 00:02:59.284
+00:02:59.710 --> 00:03:02.904
 By the program's design, the
 code manages seven of them,
 
 46
-00:02:59.284 --> 00:03:04.002
+00:03:02.904 --> 00:03:07.622
 the activation and assignment rules,
 and leaves the notification rules alone.
 
 47
-00:03:04.002 --> 00:03:07.826
+00:03:07.622 --> 00:03:11.446
 For the person who activates:
 how long the activation lasts,
 
 48
-00:03:07.826 --> 00:03:12.664
+00:03:11.446 --> 00:03:16.284
 what it requires, such as a ticket, the
 authentication context, and approval.
 
 49
-00:03:12.664 --> 00:03:17.236
+00:03:16.284 --> 00:03:20.856
 For the administrator who assigns: how
 long an eligible assignment may last,
 
 50
-00:03:17.236 --> 00:03:21.952
+00:03:20.856 --> 00:03:25.572
 how long an active assignment may last,
 and what an active assignment requires.
 
 51
-00:03:21.952 --> 00:03:27.315
+00:03:25.572 --> 00:03:30.935
 The authentication context needs its
 policy first; that's Module 3's gate.
 
 52
-00:03:27.315 --> 00:03:28.753
+00:03:30.935 --> 00:03:32.373
 And remember the lockout.
 
 53
-00:03:28.753 --> 00:03:32.953
+00:03:32.373 --> 00:03:36.573
 Microsoft Learn's PIM settings page
 says that with no approvers selected,
 
 54
-00:03:32.953 --> 00:03:36.534
+00:03:36.573 --> 00:03:40.154
 the active Privileged Role and
 Global Administrators become
 
 55
-00:03:36.534 --> 00:03:39.702
+00:03:40.154 --> 00:03:43.322
 the default approvers, and in
 the lockout there are none.
 
 56
-00:03:39.702 --> 00:03:44.970
+00:03:43.322 --> 00:03:48.590
 Learn's fix has two halves: emergency
 access accounts, and named approvers.
 
 57
-00:03:48.720 --> 00:03:53.470
+00:03:52.390 --> 00:03:57.127
 Unit 2: the files, the checks, the
 alert check and the conversion.
 
 58
-00:03:53.470 --> 00:03:58.520
+00:03:57.127 --> 00:04:01.814
 The role files are twenty-two, one per
 role, with approvers named by alias.
 
 59
-00:03:58.520 --> 00:04:02.521
+00:04:01.814 --> 00:04:05.673
 Beside them, a tiers file holds
 Microsoft Learn's bounds and the
 
 60
-00:04:02.521 --> 00:04:06.983
+00:04:05.673 --> 00:04:09.977
 program's caps for each tier, which
 are this workbook's design guidance.
 
 61
-00:04:06.983 --> 00:04:12.094
+00:04:09.977 --> 00:04:14.778
 Learn's pages disagree on how long an
 activation may last: the role settings
 
 62
-00:04:12.094 --> 00:04:16.794
+00:04:14.778 --> 00:04:19.191
 page allows up to twenty-four hours,
 the PIM A P I overview at most eight.
 
 63
-00:04:16.794 --> 00:04:19.545
+00:04:19.191 --> 00:04:21.878
 The code follows the
 stricter, eight hours.
 
 64
-00:04:19.545 --> 00:04:23.607
+00:04:21.878 --> 00:04:25.727
 Active assignments are capped at
 fifteen days, the owner's decision.
 
 65
-00:04:23.607 --> 00:04:25.471
+00:04:25.727 --> 00:04:27.653
 And the plan's order is fixed.
 
 66
-00:04:25.471 --> 00:04:28.753
+00:04:27.653 --> 00:04:30.790
 The owner chose Tier 1 as the pilot class,
 
 67
-00:04:28.753 --> 00:04:32.832
+00:04:30.790 --> 00:04:34.689
 so wave one is Tier 1, then
 Tier 0, Tier 2 and read-only.
 
 68
-00:04:32.832 --> 00:04:36.708
+00:04:34.689 --> 00:04:38.665
 The order after the first wave is
 this workbook's design guidance.
 
 69
-00:04:36.708 --> 00:04:42.196
+00:04:38.665 --> 00:04:43.970
 Rule pim oh seven refuses a wave until
 every earlier wave matches its files.
 
 70
-00:04:45.020 --> 00:04:47.545
+00:04:47.720 --> 00:04:50.245
 The checks, pim oh one to oh nine.
 
 71
-00:04:47.545 --> 00:04:50.172
+00:04:50.245 --> 00:04:52.872
 Oh one and oh two are
 the lockout's two halves,
 
 72
-00:04:50.172 --> 00:04:54.259
+00:04:52.872 --> 00:04:56.959
 from Microsoft Learn's PIM settings
 page: approval with no approver,
 
 73
-00:04:54.259 --> 00:04:58.857
+00:04:56.959 --> 00:05:01.557
 and too few emergency accounts holding
 Global Administrator permanently.
 
 74
-00:04:58.857 --> 00:05:02.713
+00:05:01.557 --> 00:05:05.413
 Oh three is the program's design:
 an approver group that's also
 
 75
-00:05:02.713 --> 00:05:06.570
+00:05:05.413 --> 00:05:09.270
 the role's eligible group, so
 approval becomes self-approval.
 
 76
-00:05:06.570 --> 00:05:10.882
+00:05:09.270 --> 00:05:13.582
 Oh four is a file outside Microsoft
 Learn's bounds or its tier's cap.
 
 77
-00:05:10.882 --> 00:05:16.471
+00:05:13.582 --> 00:05:19.171
 Oh five warns on an authentication context,
 because its policy must be On first.
 
 78
-00:05:16.471 --> 00:05:19.483
+00:05:19.171 --> 00:05:22.183
 Oh six is a role with no
 policy at tenant scope.
 
 79
-00:05:19.483 --> 00:05:21.433
+00:05:22.183 --> 00:05:24.133
 Oh seven is the wave order.
 
 80
-00:05:21.433 --> 00:05:25.297
+00:05:24.133 --> 00:05:27.997
 Oh eight is eligibility
 outside the role's P R V group,
 
 81
-00:05:25.297 --> 00:05:28.532
+00:05:27.997 --> 00:05:31.232
 which the access review
 in Module 7 removes.
 
 82
-00:05:28.532 --> 00:05:31.540
+00:05:31.232 --> 00:05:34.240
 And oh nine is a standing
 active assignment:
 
 83
-00:05:31.540 --> 00:05:35.132
+00:05:34.240 --> 00:05:37.832
 a user to convert, or a
 service principal to document.
 
 84
-00:05:35.132 --> 00:05:39.498
+00:05:37.832 --> 00:05:42.198
 Reads and writes are different tasks,
 and the code follows the Graph A P I
 
 85
-00:05:39.498 --> 00:05:44.530
+00:05:42.198 --> 00:05:47.230
 reference pages, which name narrower
 permissions than Learn's how-to guides.
 
 86
-00:05:48.280 --> 00:05:49.393
+00:05:51.030 --> 00:05:52.330
 The alert check.
 
 87
-00:05:49.393 --> 00:05:52.894
+00:05:52.330 --> 00:05:55.370
 CISA's baseline under B
 O D twenty-five oh-one
 
 88
-00:05:52.894 --> 00:05:56.205
+00:05:55.370 --> 00:05:58.293
 asks for two alerts the
 role files don't set.
 
 89
-00:05:56.205 --> 00:06:00.267
+00:05:58.293 --> 00:06:01.828
 M S A A D seven point seven:
 an alert on every eligible
 
 90
-00:06:00.267 --> 00:06:05.005
+00:06:01.828 --> 00:06:05.954
 or active assignment to the
 eight highly privileged roles.
 
 91
-00:06:05.005 --> 00:06:09.893
+00:06:05.954 --> 00:06:10.455
 And seven point eight: an alert on
 every Global Administrator activation.
 
 92
-00:06:09.893 --> 00:06:13.780
+00:06:10.455 --> 00:06:14.065
 So a separate script reads them
 under its own read-only task,
 
 93
-00:06:13.780 --> 00:06:15.843
+00:06:14.065 --> 00:06:15.980
 pim alerts, and changes nothing.
 
 94
-00:06:15.843 --> 00:06:19.893
+00:06:15.980 --> 00:06:19.817
 Pim ten and pim eleven check each
 role's notification settings.
 
 95
-00:06:19.893 --> 00:06:22.951
+00:06:19.817 --> 00:06:22.755
 Pim twelve and pim thirteen
 check the PIM for Groups
 
 96
-00:06:22.951 --> 00:06:26.293
+00:06:22.755 --> 00:06:25.967
 member policy of each group
 that holds one of those roles.
 
 97
-00:06:26.293 --> 00:06:31.698
+00:06:25.967 --> 00:06:31.021
 Each is a finding until an additional
 recipient, the security monitoring mailbox,
 
 98
-00:06:31.698 --> 00:06:35.117
+00:06:31.021 --> 00:06:34.216
 is set: under the role's role
 settings, notifications,
 
 99
-00:06:35.117 --> 00:06:39.092
+00:06:34.216 --> 00:06:37.931
 or the group's PIM for Groups
 settings, member, notifications.
 
 100
-00:06:39.092 --> 00:06:41.380
+00:06:37.931 --> 00:06:40.205
 PIM's default recipients don't count.
 
 101
-00:06:41.380 --> 00:06:44.818
+00:06:40.205 --> 00:06:43.192
 On the fictional tenant,
 all eleven are findings.
 
 102
-00:06:44.818 --> 00:06:31.300
+00:06:43.192 --> 00:06:47.220
 Its tests are a separate suite,
 in the baseline tests folder.
 
 103
-00:06:31.300 --> 00:06:34.629
+00:06:51.020 --> 00:06:54.162
 Converting standing assignments
 goes in a fixed order,
 
 104
-00:06:34.629 --> 00:06:36.438
+00:06:54.162 --> 00:06:55.870
 and each row carries its state.
 
 105
-00:06:36.438 --> 00:06:41.588
+00:06:55.870 --> 00:07:00.758
 Waiting For Eligibility: the role's
 P R V group is made eligible first.
 
 106
-00:06:41.588 --> 00:06:46.562
+00:07:00.758 --> 00:07:05.634
 Waiting For Confirmed Activation: the person
 activates the role through the group,
 
 107
-00:06:46.562 --> 00:06:49.301
+00:07:05.634 --> 00:07:08.320
 and the activation is
 confirmed, with a ticket.
 
 108
-00:06:49.301 --> 00:06:53.175
+00:07:08.320 --> 00:07:12.132
 Confirmed: only now can the
 active assignment be removed.
 
 109
-00:06:53.175 --> 00:06:57.089
+00:07:12.132 --> 00:07:15.671
 Only the Apply switch with the
 Convert switch removes anything,
 
 110
-00:06:57.089 --> 00:07:02.038
+00:07:15.671 --> 00:07:20.144
 and only for confirmed rows; the
 confirmed-activations file carries each ticket.
 
 111
-00:07:02.038 --> 00:07:05.538
+00:07:20.144 --> 00:07:23.645
 So no one loses a role before
 they've shown they can activate it.
 
 112
-00:07:05.538 --> 00:07:11.026
+00:07:23.645 --> 00:07:28.420
 And as a backstop, PIM won't remove
 the last active Global Administrator.
 
 113
-00:07:22.720 --> 00:07:23.445
+00:07:32.220 --> 00:07:33.107
 Try it.
 
 114
-00:07:23.445 --> 00:07:26.186
+00:07:33.107 --> 00:07:35.440
 Lab 1 runs in one PowerShell 7 session,
 
 115
-00:07:26.186 --> 00:07:30.695
+00:07:35.440 --> 00:07:39.358
 because steps four to six use
 the settings step three defines.
 
 116
-00:07:30.695 --> 00:07:35.057
+00:07:39.358 --> 00:07:43.370
 Step one sends Microsoft Learn's
 samples to the fake, as published.
 
 117
-00:07:35.057 --> 00:07:36.632
+00:07:43.370 --> 00:07:45.158
 Thirteen tests pass.
 
 118
-00:07:36.632 --> 00:07:39.894
+00:07:45.158 --> 00:07:48.139
 The fourth shows that all
 six of Learn's updates apply,
 
 119
-00:07:39.894 --> 00:07:45.083
+00:07:48.139 --> 00:07:52.882
 and yet Application Administrator still
 differs from its file in six of seven rules.
 
 120
-00:07:45.083 --> 00:07:47.545
+00:07:52.882 --> 00:07:55.507
 Learn's samples aren't
 the program's settings.
 
 121
-00:07:47.545 --> 00:07:50.245
+00:07:55.507 --> 00:07:57.957
 Step two lists each task's permissions.
 
 122
-00:07:50.245 --> 00:07:53.713
+00:07:57.957 --> 00:08:01.116
 Planning needs three reads:
 role assignment schedules,
 
 123
-00:07:53.713 --> 00:07:57.407
+00:08:01.116 --> 00:08:04.482
 role eligibility schedules
 and role management policies.
 
 124
-00:07:57.407 --> 00:08:03.219
+00:08:04.482 --> 00:08:09.370
 Applying adds two writes: role eligibility
 schedules and role management policies.
 
 125
-00:08:03.219 --> 00:08:07.358
+00:08:09.370 --> 00:08:13.245
 And converting adds only one
 write: role assignment schedules.
 
 126
-00:08:07.358 --> 00:08:08.580
+00:08:13.245 --> 00:08:16.080
 The output on the slide is wrapped to fit.
 
 127
-00:08:08.580 --> 00:08:12.805
+00:08:19.880 --> 00:08:23.643
 Step three dry-runs wave one,
 the pilot class, Tier 1.
 
 128
-00:08:12.805 --> 00:08:17.484
+00:08:23.643 --> 00:08:28.022
 First you put the run's settings in
 one variable, the lab table: the cloud,
 
 129
-00:08:17.484 --> 00:08:21.195
+00:08:28.022 --> 00:08:31.535
 the fixture tenant, the bindings
 from aliases to groups,
 
 130
-00:08:21.195 --> 00:08:26.680
+00:08:31.535 --> 00:08:36.729
 the emergency access file, the exceptions,
 the confirmed activations, and the date.
 
 131
-00:08:26.680 --> 00:08:28.230
+00:08:36.729 --> 00:08:38.292
 Later steps reuse it.
 
 132
-00:08:28.230 --> 00:08:29.643
+00:08:38.292 --> 00:08:39.604
 Then run wave one.
 
 133
-00:08:29.643 --> 00:08:33.056
+00:08:39.604 --> 00:08:42.805
 Nine roles, no findings,
 thirteen warnings.
 
 134
-00:08:33.056 --> 00:08:37.730
+00:08:42.805 --> 00:08:47.312
 The plan: forty-three rule updates,
 eight eligibility requests, and two
 
 135
-00:08:37.730 --> 00:08:43.130
+00:08:47.312 --> 00:08:52.518
 standing assignments to convert, none
 confirmed yet, so neither would be removed.
 
 136
-00:08:43.130 --> 00:08:45.230
+00:08:52.518 --> 00:08:54.456
 It's a dry run, so nothing was sent,
 
 137
-00:08:45.230 --> 00:08:51.118
+00:08:54.456 --> 00:08:59.460
 and the manifest lists every request it
 would send and the hash of every file.
 
 138
-00:09:13.080 --> 00:09:17.255
+00:09:03.260 --> 00:09:06.960
 Step four reads the diff for one
 role, Exchange Administrator.
 
 139
-00:09:17.255 --> 00:09:20.605
+00:09:06.960 --> 00:09:10.122
 It was partly set by hand,
 so its diff is short.
 
 140
-00:09:20.605 --> 00:09:23.455
+00:09:10.122 --> 00:09:12.848
 The authentication context goes to C one.
 
 141
-00:09:23.455 --> 00:09:28.166
+00:09:12.848 --> 00:09:17.088
 Approval goes to required, single
 stage, with justification,
 
 142
-00:09:28.166 --> 00:09:33.443
+00:09:17.088 --> 00:09:21.836
 one day to decide, and the approvers
 named: the group P I M Approvers T1.
 
 143
-00:09:33.443 --> 00:09:37.993
+00:09:21.836 --> 00:09:25.973
 And the active assignment maximum goes
 from a hundred eighty days to fifteen.
 
 144
-00:09:37.993 --> 00:09:41.621
+00:09:25.973 --> 00:09:29.176
 Then the findings, leaving
 out the nine pim oh five rows,
 
 145
-00:09:41.621 --> 00:09:44.604
+00:09:29.176 --> 00:09:31.810
 which ask you to confirm
 the activation gate.
 
 146
-00:09:44.604 --> 00:09:47.358
+00:09:31.810 --> 00:09:34.473
 Three are pim oh nine,
 standing assignments:
 
 147
-00:09:47.358 --> 00:09:52.558
+00:09:34.473 --> 00:09:39.502
 Erin Patel on Application Administrator
 and Carl Ops on Exchange Administrator,
 
 148
-00:09:52.558 --> 00:09:57.299
+00:09:39.502 --> 00:09:44.088
 both to convert through the P R V group,
 and an automation service principal
 
 149
-00:09:57.299 --> 00:10:02.117
+00:09:44.088 --> 00:09:48.748
 to document as an exception or replace,
 because this code removes users only.
 
 150
-00:10:02.117 --> 00:10:07.449
+00:09:48.748 --> 00:09:53.678
 And one is pim oh eight: Dana Reyes
 is eligible outside the P R V group,
 
 151
-00:10:07.449 --> 00:10:11.617
+00:09:53.678 --> 00:09:57.534
 which Module 7's access review
 removes, not this code.
 
 152
-00:10:11.617 --> 00:10:10.460
+00:09:57.534 --> 00:09:59.620
 The slide trims the output.
 
 153
-00:10:10.460 --> 00:10:15.160
+00:10:03.420 --> 00:10:07.720
 Step five tries wave two, Tier
 0, before wave one is done.
 
 154
-00:10:15.160 --> 00:10:19.730
+00:10:07.720 --> 00:10:11.977
 Five roles, nine findings, five
 warnings and two information items,
 
 155
-00:10:19.730 --> 00:10:23.635
+00:10:11.977 --> 00:10:15.657
 and the run is blocked: fix
 every finding before the apply.
 
 156
-00:10:23.635 --> 00:10:26.003
+00:10:15.657 --> 00:10:17.748
 The nine findings are pim oh seven,
 
 157
-00:10:26.003 --> 00:10:29.723
+00:10:17.748 --> 00:10:21.033
 one for each Tier 1 role that
 doesn't match its file yet.
 
 158
-00:10:29.723 --> 00:10:33.972
+00:10:21.033 --> 00:10:25.120
 The two Info rows are the emergency
 accounts, kept permanent active.
 
 159
-00:10:33.972 --> 00:10:36.597
+00:10:25.120 --> 00:10:27.508
 Step six applies wave one to the fake.
 
 160
-00:10:36.597 --> 00:10:41.748
+00:10:27.508 --> 00:10:32.639
 The first command stops before any write:
 the plan sets an authentication context,
 
 161
-00:10:41.748 --> 00:10:46.898
+00:10:32.639 --> 00:10:37.770
 so confirm its Conditional Access policy
 is On, then pass Activation Gate Checked.
 
 162
-00:10:46.898 --> 00:10:48.697
+00:10:37.770 --> 00:10:39.645
 The second command passes it.
 
 163
-00:10:48.697 --> 00:10:53.302
+00:10:39.645 --> 00:10:43.816
 It sends the rule updates first and
 the eligibility requests second,
 
 164
-00:10:53.302 --> 00:10:58.148
+00:10:43.816 --> 00:10:48.207
 fifty-one requests, then reads back:
 zero differences from the role files.
 
 165
-00:10:58.148 --> 00:11:01.580
+00:10:48.207 --> 00:10:51.683
 Step seven runs the tests,
-three hundred thirty pass,
+and three hundred thirty pass.
 
 166
-00:11:01.580 --> 00:11:04.535
-and you delete the output folder.
+00:10:51.683 --> 00:10:56.110
+There's nothing to clean up: the run's
+results stay in their own dated folder.
 
 167
-00:11:08.390 --> 00:11:14.452
+00:10:59.910 --> 00:11:05.599
 Lab 2 works one role in your own test
 tenant, worldwide or G C C, never production,
 
 168
-00:11:14.452 --> 00:11:17.862
+00:11:05.599 --> 00:11:08.799
 with Microsoft Entra I
 D P2 or I D Governance
 
 169
-00:11:17.862 --> 00:11:21.177
+00:11:08.799 --> 00:11:11.910
 licenses for the test users and approvers.
 
 170
-00:11:21.177 --> 00:11:23.087
+00:11:11.910 --> 00:11:13.582
 Use a test copy of the files,
 
 171
-00:11:23.087 --> 00:11:27.165
+00:11:13.582 --> 00:11:17.260
 and the emergency access file
 you wrote in Module 2's Lab 2.
 
 172
-00:11:27.165 --> 00:11:31.346
+00:11:17.260 --> 00:11:21.281
 Check the prerequisites first:
 Module 2's check with no finding,
 
 173
-00:11:31.346 --> 00:11:33.678
+00:11:21.281 --> 00:11:23.523
 and the activation gate's policy On.
 
 174
-00:11:33.678 --> 00:11:36.026
+00:11:23.523 --> 00:11:25.728
 Then make the lab's role and groups,
 
 175
-00:11:36.026 --> 00:11:39.214
+00:11:25.728 --> 00:11:28.722
 dry-run as a reader app,
 and apply as a writer app.
 
 176
-00:11:39.214 --> 00:11:43.665
+00:11:28.722 --> 00:11:32.986
 Then activate as a second test user,
 and convert their standing assignment.
 
 177
-00:11:43.665 --> 00:11:48.260
+00:11:32.986 --> 00:11:37.149
 The reader gets the three plan permissions;
 the writer adds the two apply writes;
 
 178
-00:11:48.260 --> 00:11:52.577
+00:11:37.149 --> 00:11:41.060
 and the role assignment schedule write
 is granted only for the conversion.
 
 179
-00:11:52.577 --> 00:11:56.511
+00:11:41.060 --> 00:11:44.942
 To back out, restore the rules
 from the apply run's before file,
 
 180
-00:11:56.511 --> 00:12:00.052
+00:11:44.942 --> 00:11:48.435
 remove what the apply added,
 and delete the lab folders.
 
 181
-00:12:00.052 --> 00:12:03.002
+00:11:48.435 --> 00:11:50.773
 The authors haven't run Lab 2.
 
 182
-00:12:17.360 --> 00:12:18.747
+00:11:54.570 --> 00:11:56.170
 The federal requirement.
 
 183
-00:12:18.747 --> 00:12:23.097
+00:11:56.170 --> 00:12:00.605
 The role files, the plan
 and the read-back are the
 
 184
-00:12:23.097 --> 00:12:27.111
+00:12:00.605 --> 00:12:04.745
 evidence for the plan's
 tasks A1.6, A2.1 and A2.2.
 
 185
-00:12:27.111 --> 00:12:33.068
+00:12:04.745 --> 00:12:10.500
 From NIST special publication eight
 hundred fifty-three they support A C six,
 
 186
-00:12:33.068 --> 00:12:38.560
+00:12:10.500 --> 00:12:15.806
 least privilege in time; A C two and
 A C three, approval before activation;
 
 187
-00:12:38.560 --> 00:12:42.935
+00:12:15.806 --> 00:12:20.032
 A C five, separation of duties;
 and A C six, enhancement five.
 
 188
-00:12:42.935 --> 00:12:47.921
+00:12:20.032 --> 00:12:24.605
 And from CISA's B O D twenty-five
 oh-one and its ScubaGear baseline:
 
 189
-00:12:47.921 --> 00:12:53.923
+00:12:24.605 --> 00:12:30.109
 M S A A D seven point four, no standing
 assignment; seven point five, provisioning
 
 190
-00:12:53.923 --> 00:13:00.110
+00:12:30.109 --> 00:12:35.782
 only through PIM; and seven point six,
 approval to activate Global Administrator.
 
 191
-00:13:00.110 --> 00:13:03.863
+00:12:35.782 --> 00:12:39.471
 The alert check's findings support
 A U six, audit record review,
 
 192
-00:13:03.863 --> 00:13:06.512
+00:12:39.471 --> 00:12:42.074
 and seven point seven
 and seven point eight,
 
 193
-00:13:06.512 --> 00:13:11.810
+00:12:42.074 --> 00:12:47.282
 the alerts on highly privileged assignments
 and on Global Administrator activation.
 
 194
-00:13:11.810 --> 00:13:14.799
+00:12:47.282 --> 00:12:50.245
 C M three and C M four, enhancement two,
 
 195
-00:13:14.799 --> 00:13:18.885
+00:12:50.245 --> 00:12:54.295
 cover the change: reviewed
 before, verified after.
 
 196
-00:13:18.885 --> 00:13:24.397
+00:12:54.295 --> 00:12:59.358
 The evidence an ISSO keeps: the role files
 and the tiers file; each wave's plan,
 
 197
-00:13:24.397 --> 00:13:28.931
+00:12:59.358 --> 00:13:03.522
 diff and before files; the apply's
 verify file and manifest; and,
 
 198
-00:13:28.931 --> 00:12:59.860
+00:13:03.522 --> 00:13:08.400
 for each conversion, the confirmed
 activations with their tickets.
 
 199
-00:12:59.860 --> 00:13:01.835
+00:13:12.200 --> 00:13:14.250
 Check yourself with two questions.
 
 200
-00:13:01.835 --> 00:13:05.985
+00:13:14.250 --> 00:13:18.150
 First: a role file requires
 approval and names no approver.
 
 201
-00:13:05.985 --> 00:13:06.997
+00:13:18.150 --> 00:13:19.188
 What happens?
 
 202
-00:13:06.997 --> 00:13:10.748
+00:13:19.188 --> 00:13:22.876
 The answer is b: rule pim
 oh one fails the file.
 
 203
-00:13:10.748 --> 00:13:13.923
+00:13:22.876 --> 00:13:25.875
 It's half of the lockout
 Microsoft Learn documents.
 
 204
-00:13:13.923 --> 00:13:17.998
+00:13:25.875 --> 00:13:29.800
 Second: why does the apply need
 the Activation Gate Checked switch?
 
 205
-00:13:17.998 --> 00:13:23.155
+00:13:29.800 --> 00:13:34.852
 The answer is b: the gate's policy state
 can't be read from version one point oh, so
 
 206
-00:13:23.155 --> 00:13:28.473
+00:13:34.852 --> 00:13:40.062
 a person states that the activation gate's
 policy is On before the context is set.
 
 207
-00:13:28.473 --> 00:13:33.335
+00:13:40.062 --> 00:13:44.750
 You saw the first apply in Lab 1,
 step six, stop before any write.
 
 208
-00:13:33.335 --> 00:13:39.035
+00:13:44.750 --> 00:13:49.410
 The module page has two more questions,
 each linked to the section that answers it.
 
 209
-00:13:46.170 --> 00:13:47.195
+00:13:53.210 --> 00:13:54.235
 To sum up.
 
 210
-00:13:47.195 --> 00:13:50.510
+00:13:54.235 --> 00:13:57.550
 You dry-ran the pilot wave, read
 a role's diff rule by rule,
 
 211
-00:13:50.510 --> 00:13:55.371
+00:13:57.550 --> 00:14:02.411
 saw Tier 0 wait for Tier 1, saw the apply
 refuse until a person confirmed the gate,
 
 212
-00:13:55.371 --> 00:14:00.157
+00:14:02.411 --> 00:14:07.197
 and then applied fifty-one requests with
 no differences left on the read-back.
 
 213
-00:14:00.157 --> 00:14:05.346
+00:14:07.197 --> 00:14:12.386
 Carry one thing forward: eligibility for
 each role goes to the role's P R V group.
 
 214
-00:14:05.346 --> 00:14:09.657
+00:14:12.386 --> 00:14:16.697
 Next is Module 5: PIM for
 Groups and the P R V groups.
 
 215
-00:14:09.657 --> 00:14:14.165
+00:14:16.697 --> 00:14:21.205
 A P R V group's own state has to be
 governed too: who is a member or owner,
 
 216
-00:14:14.165 --> 00:14:18.182
+00:14:21.205 --> 00:14:25.222
 until when, on which ticket,
 and how membership is activated.
 
 217
-00:14:18.182 --> 00:14:21.206
+00:14:25.222 --> 00:14:28.246
 In Module 5 you keep that
 state in one reviewed file,
 
 218
-00:14:21.206 --> 00:14:25.094
+00:14:28.246 --> 00:14:32.134
 and see the guards that keep people
 from losing access by mistake.

@@ -1,46 +1,46 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.035
+00:00:00.100 --> 00:00:02.791
 Lab 2 moves to a test
 tenant, never production,
 
 2
-00:00:03.035 --> 00:00:06.263
+00:00:02.791 --> 00:00:05.700
 with fictional users that
 match the population.
 
 3
-00:00:06.263 --> 00:00:11.300
+00:00:05.700 --> 00:00:10.512
 You create the groups from the library,
 paused, so they can't move anyone yet.
 
 4
-00:00:11.300 --> 00:00:15.283
+00:00:10.512 --> 00:00:14.353
 Then the key step: ask Graph's own
 evaluator about every test user,
 
 5
-00:00:15.283 --> 00:00:17.988
+00:00:14.353 --> 00:00:16.962
 and compare its answer
 with the offline one.
 
 6
-00:00:17.988 --> 00:00:21.888
+00:00:16.962 --> 00:00:20.674
 Any disagreement is a finding
 against the offline evaluator.
 
 7
-00:00:21.888 --> 00:00:25.212
+00:00:20.674 --> 00:00:23.912
 Next you turn processing on
 and diff two rules live.
 
 8
-00:00:25.212 --> 00:00:28.865
+00:00:23.912 --> 00:00:27.144
 Finally you drill an incident:
 take the record, pause,
 
 9
-00:00:28.865 --> 00:00:33.112
+00:00:27.144 --> 00:00:30.910
 resume the critical groups by
 name, then back everything out.

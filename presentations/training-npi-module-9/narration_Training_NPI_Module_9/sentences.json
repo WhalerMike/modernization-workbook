@@ -84,11 +84,11 @@
   ],
   [
    49.775,
-   1.962,
-   "Two report-only policies."
+   9.925,
+   "Two Conditional Access policies start in report-only: one blocks unapproved agents, and one blocks high-risk agents, which B O D twenty-five oh-one requires."
   ],
   [
-   51.737,
+   59.7,
    2.562,
    "And three kinds of drift are top priority."
   ]
@@ -241,58 +241,58 @@
  ],
  "14": [
   [
-   0.05,
-   1.387,
+   0.1,
+   1.6,
    "The federal requirement."
   ],
   [
-   1.438,
-   10.775,
-   "The guide's A I agents section adds to the gates, and its evidence table carries sis-uh's ScubaGear baseline policy for risky agents, M S dot A A D dot nine dot one."
+   1.65,
+   17.2,
+   "The guide's A I agents section adds to the gates, and its evidence table carries sis-uh's ScubaGear baseline policy for risky agents, M S dot A A D dot nine dot one, which sis-uh made a required configuration under B O D twenty-five oh-one on December 11, 2026."
   ],
   [
-   12.213,
-   4.075,
+   18.85,
+   4.037,
    "The controls are nist special publication eight hundred fifty-three's."
   ],
   [
-   16.288,
-   2.763,
+   22.887,
+   2.487,
    "The module's table maps each lab step."
   ],
   [
-   19.05,
-   10.988,
+   25.375,
+   10.588,
    "Account management and section three B five of O M B M twenty-five twenty-one: the A I identities file, with a sponsor, group, owner and record for each."
   ],
   [
-   30.038,
-   3.925,
+   35.962,
+   3.837,
    "Separation of duties: the handshake and sponsor findings."
   ],
   [
-   33.962,
-   4.838,
+   39.8,
+   4.362,
    "Authenticators and least privilege: the credential and privilege findings."
   ],
   [
-   38.8,
-   6.325,
+   44.163,
+   5.625,
    "Inventory and automated audit actions: the drift findings, so no shadow A I identity."
   ],
   [
-   45.125,
-   7.588,
+   49.788,
+   7.037,
    "Access enforcement and change control: the policy plan, with the dry run's and the apply's results and manifest."
   ],
   [
-   52.712,
-   3.462,
+   56.825,
+   3.45,
    "And external system services: the capabilities file."
   ],
   [
-   56.175,
-   3.663,
+   60.275,
+   3.575,
    "Which file supports which K S I is the program's mapping."
   ]
  ],
@@ -507,65 +507,80 @@
   ],
   [
    34.587,
-   3.062,
-   "Preview features are reported, never enforced."
+   3.837,
+   "Preview features are reported, not enforced, with one exception."
   ],
   [
-   37.65,
+   38.425,
+   15.363,
+   "Since December 11, 2026, sis-uh's required configurations for B O D twenty-five oh-one include blocking risky A I agents, so that block goes in report-only first, and then it's turned on where the agent risk condition and its licenses are available."
+  ],
+  [
+   53.788,
+   5.1,
+   "Where they aren't, it's an explained deviation, with the authorizing official's risk acceptance."
+  ],
+  [
+   58.888,
    1.65,
    "That's design guidance."
   ]
  ],
  "8": [
   [
-   0.05,
-   6.45,
+   0.1,
+   6.2,
    "The only thing this chapter ever writes is the two agent policies, report-only, and that's the kit's design."
   ],
   [
-   6.5,
-   7.188,
+   6.25,
+   6.7,
    "The plan compares the two reviewed policies with the tenant's, and says create, in place, or differs for each."
   ],
   [
-   13.688,
-   6.537,
+   12.95,
+   6.062,
    "Where decision D N P six says agent Conditional Access isn't published, it marks them not available."
   ],
   [
-   20.225,
-   3.763,
+   19.012,
+   3.362,
    "And it refuses a reviewed file that isn't report-only Block."
   ],
   [
-   23.988,
-   2.225,
+   22.375,
+   2.312,
    "The write path is a separate script."
   ],
   [
-   26.212,
-   7.862,
+   24.688,
+   7.175,
    "It refuses to run unless the plan's hash is the approved one, for this tenant and cloud, and no more than seven days old."
   ],
   [
-   34.075,
-   4.625,
+   31.863,
+   4.1,
    "Every write creates a report-only policy with Block as the only grant."
   ],
   [
-   38.7,
-   4.013,
+   35.962,
+   3.85,
    "It runs as a person with the Conditional Access Administrator role."
   ],
   [
-   42.712,
-   1.938,
+   39.812,
+   2.062,
    "And it never turns a policy on."
   ],
   [
-   44.65,
-   9.912,
-   "Microsoft Learn's page on Conditional Access for agents lists the feature as preview, so that waits until the agent targets leave preview in the agency's cloud."
+   41.875,
+   7.475,
+   "A person turns on the high-risk block, once its report-only results are reviewed, because B O D twenty-five oh-one requires it."
+  ],
+  [
+   49.35,
+   9.85,
+   "Microsoft Learn's page on Conditional Access for agents lists the feature as preview, so the other policy waits until the agent targets leave preview in the agency's cloud."
   ]
  ],
  "9": [

@@ -1,109 +1,109 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.763
+00:00:00.100 --> 00:00:04.238
 The check runs ten rules,
 N P I K R B oh one to ten.
 
 2
-00:00:04.763 --> 00:00:09.288
+00:00:04.238 --> 00:00:08.489
 Oh one, oh four and oh eight come from
 Microsoft Learn's pages on the root key,
 
 3
-00:00:09.288 --> 00:00:14.406
+00:00:08.489 --> 00:00:13.354
 delegated managed service accounts and
 securing group managed service accounts;
 
 4
-00:00:14.406 --> 00:00:17.150
+00:00:13.354 --> 00:00:15.963
 the others are the
 program's design guidance.
 
 5
-00:00:17.150 --> 00:00:19.286
+00:00:15.963 --> 00:00:18.012
 Oh one: there's no K D S root key,
 
 6
-00:00:19.286 --> 00:00:23.000
+00:00:18.012 --> 00:00:21.575
 or one that became usable
 less than ten hours ago.
 
 7
-00:00:23.000 --> 00:00:26.374
+00:00:21.575 --> 00:00:24.598
 Oh two: a Kerberos
 account has no disposition
 
 8
-00:00:26.374 --> 00:00:29.475
+00:00:24.598 --> 00:00:27.375
 in Chapter 3's decisions,
 or an unknown one.
 
 9
-00:00:29.475 --> 00:00:35.158
+00:00:27.375 --> 00:00:32.535
 Oh three: the accounts allowed to retrieve
 a managed password in Active Directory
 
 10
-00:00:35.158 --> 00:00:40.088
+00:00:32.535 --> 00:00:37.012
 differ from the reviewed list, or a G M
 S A's list isn't one group of its hosts.
 
 11
-00:00:40.088 --> 00:00:43.762
+00:00:37.012 --> 00:00:40.551
 Oh four is the one to
 remember: an unusable target.
 
 12
-00:00:43.762 --> 00:00:48.595
+00:00:40.551 --> 00:00:45.166
 Learn's overview and F A Q for delegated
 managed service accounts say a D M S A
 
 13
-00:00:48.595 --> 00:00:51.245
+00:00:45.166 --> 00:00:47.698
 can't come from a managed service account,
 
 14
-00:00:51.245 --> 00:00:56.388
+00:00:47.698 --> 00:00:52.612
 can't serve an account with unconstrained
 delegation, which stops working once
 
 15
-00:00:56.388 --> 00:01:01.688
+00:00:52.612 --> 00:00:57.675
 the migration completes, and needs Windows
 Server 2025 on the hosts and the domain.
 
 16
-00:01:01.688 --> 00:01:07.614
+00:00:57.675 --> 00:01:03.099
 Oh five and oh six: an account that stays
 with no S P N owner where Chapter 3 asks
 
 17
-00:01:07.614 --> 00:01:12.599
+00:01:03.099 --> 00:01:07.663
 for one, or no end date, or one past
 its bound: G 5, or the island's end of
 
 18
-00:01:12.599 --> 00:01:18.525
+00:01:07.663 --> 00:01:13.087
 life where the program keeps a Kerberos
 island, for every account that stays.
 
 19
-00:01:18.525 --> 00:01:22.125
+00:01:13.087 --> 00:01:16.351
 Oh seven: an account not
 reconciled with the end state.
 
 20
-00:01:22.125 --> 00:01:27.112
+00:01:16.351 --> 00:01:21.250
 Oh eight warns about a privileged group,
 and oh nine hands SQL Server accounts on.
 
 21
-00:01:27.112 --> 00:01:30.877
+00:01:21.250 --> 00:01:24.867
 And ten: a write with no
 SailPoint request or ServiceNow
 
 22
-00:01:30.877 --> 00:01:34.724
+00:01:24.867 --> 00:01:28.580
 change isn't planned at all;
 the plan records it as blocked.

@@ -105,7 +105,7 @@
  },
  {
   "slide": 7,
-  "title": "The decision table: seven rules, first match wins",
+  "title": "The decision table: six rules in order, then an override",
   "links": [
    {
     "text": "Book 18, Ch 02",
@@ -127,7 +127,7 @@
  },
  {
   "slide": 8,
-  "title": "Owner review, the decision record and calibration",
+  "title": "Owner review, the triage record and calibration",
   "links": [
    {
     "text": "Book 18, Ch 02",

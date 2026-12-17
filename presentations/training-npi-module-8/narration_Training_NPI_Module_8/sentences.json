@@ -1,75 +1,75 @@
 {
  "1": [
   [
-   0.05,
-   8.475,
+   0.1,
+   7.888,
    "Welcome to Module 8 of the Non-Person Identity learning path: convert Kerberos accounts to group and delegated managed service accounts."
   ],
   [
-   8.525,
-   6.737,
+   7.938,
+   6.325,
    "This module is the on-premises part of Gate 5, Conversion, with Chapter 6 of the developer workbook."
   ],
   [
-   15.262,
-   23.238,
+   14.262,
+   21.788,
    "You'll read each Kerberos account's reviewed disposition, the owner's decision from Module 3, plan its move to a G M S A or, on a Windows Server 2025 domain, a D M S A, list what stays on the Kerberos island with an end date and, where it has S P N's, an S P N owner, and reconcile every managed account with the program's end state."
   ],
   [
-   38.5,
-   3.9,
+   36.05,
+   3.812,
    "Then you'll see the write path run a plan only by its approved hash."
   ],
   [
-   42.4,
-   4.812,
+   39.862,
+   4.475,
    "The domain is fictional, and the apply changes only a fake, in memory."
   ]
  ],
  "2": [
   [
-   0.05,
-   1.15,
+   0.1,
+   1.337,
    "Why does this matter?"
   ],
   [
-   1.2,
-   2.513,
+   1.387,
+   2.55,
    "Some workloads can't leave Kerberos yet."
   ],
   [
-   3.712,
-   6.188,
+   3.938,
+   5.963,
    "A traditional service account with an S P N and a password that never expires is the riskiest of them."
   ],
   [
    9.9,
-   9.425,
+   8.512,
    "Microsoft Learn's guidance on securing group managed service accounts says a G M S A gives the same workload a password that Windows changes for it."
   ],
   [
-   19.325,
-   11.55,
+   18.413,
+   10.762,
    "And Learn's overview of delegated managed service accounts says a D M S A, on a Windows Server 2025 domain, supersedes the old account and disables its password."
   ],
   [
-   30.875,
-   8.537,
+   29.175,
+   8.0,
    "But a G M S A works only while Active Directory is authoritative, which is why the program's guidance gives every one an end date."
   ],
   [
-   39.413,
-   1.925,
+   37.175,
+   1.825,
    "So converting isn't the end."
   ],
   [
-   41.337,
-   13.537,
+   39.0,
+   12.9,
    "Every G M S A and D M S A must either move to a workload identity, retire, or sit on a dated Kerberos island list, with an end date and, where it has S P N's, an S P N owner."
   ],
   [
-   54.875,
-   5.65,
+   51.9,
+   5.35,
    "In this module you plan all three, and you see the write path refuse a plan nobody approved."
   ]
  ],
@@ -112,135 +112,145 @@
  ],
  "5": [
   [
-   0.05,
-   3.2,
+   0.1,
+   3.25,
    "Unit 2 starts with the context the code depends on."
   ],
   [
-   3.25,
-   12.512,
+   3.3,
+   11.863,
    "Every Kerberos account has one of four dispositions, and it's the application owner's decision from Module 3, D N P three, which this chapter reads from Chapter 3's run, never from a second list."
   ],
   [
-   15.762,
-   15.062,
+   15.162,
+   14.287,
    "Replatform: to a G M S A or a D M S A, converted here, with the new account's name, the workload and its hosts in one more reviewed file; to a managed identity or an app registration, Chapter 5 moves it."
   ],
   [
-   30.825,
-   11.012,
+   29.45,
+   10.3,
    "Keep: it stays, with an end date no later than G 5, or the island's end of life where the program keeps a Kerberos island, and an S P N owner if it has S P N's."
   ],
   [
-   41.837,
-   10.825,
+   39.75,
+   10.238,
    "Keep Kerberos: it stays on Kerberos with the authorizing official's acceptance, an S P N owner, and an end date with the same bound, recorded by decision D oh eight."
   ],
   [
-   52.663,
-   3.862,
+   49.987,
+   3.675,
    "Or retire, through the plan's reviewed decommission process."
   ],
   [
-   56.525,
-   4.862,
+   53.663,
+   4.713,
    "The program adds rules of its own, its design guidance, not Microsoft's."
   ],
   [
-   61.388,
-   2.425,
+   58.375,
+   2.337,
    "The disposition is Chapter 3's."
   ],
   [
-   63.812,
-   9.15,
+   60.712,
+   8.312,
    "Who may retrieve a managed password is reviewed data: for a G M S A, one domain local group of its hosts, never a computer account."
   ],
   [
-   72.963,
-   3.375,
+   69.025,
+   3.3,
    "Every new account follows the managed service account standard."
   ],
   [
-   76.338,
-   4.188,
+   72.325,
+   3.712,
    "Every write carries its SailPoint request and ServiceNow change."
   ],
   [
-   80.525,
-   6.412,
+   76.037,
+   5.862,
    "The pipeline's own G M S A sends what it can, and a person sends the D M S A steps."
   ],
   [
-   86.938,
-   4.513,
+   81.9,
+   4.225,
    "A D M S A migration runs thirty days before it completes."
   ],
   [
-   91.45,
-   3.075,
+   86.125,
+   2.663,
    "Every account that stays ends within its bound."
   ],
   [
-   94.525,
-   7.75,
-   "And never delete: the old account is disabled and moved to a holding O U, and a person deletes it through the decommission ticket."
+   88.787,
+   4.725,
+   "And the code never deletes: the old account is disabled and moved to a holding O U."
+  ],
+  [
+   93.513,
+   7.6,
+   "If a G M S A replaced it, a person deletes it through the decommission ticket, after ninety days disabled with no sign-ins."
+  ],
+  [
+   101.112,
+   4.7,
+   "If a D M S A replaced it, it stays disabled and is never deleted."
   ]
  ],
  "6": [
   [
-   0.05,
-   4.713,
+   0.1,
+   4.138,
    "The check runs ten rules, N P I K R B oh one to ten."
   ],
   [
-   4.763,
-   12.387,
+   4.188,
+   11.775,
    "Oh one, oh four and oh eight come from Microsoft Learn's pages on the root key, delegated managed service accounts and securing group managed service accounts; the others are the program's design guidance."
   ],
   [
-   17.15,
-   5.85,
+   15.963,
+   5.612,
    "Oh one: there's no K D S root key, or one that became usable less than ten hours ago."
   ],
   [
-   23.0,
-   6.475,
+   21.575,
+   5.8,
    "Oh two: a Kerberos account has no disposition in Chapter 3's decisions, or an unknown one."
   ],
   [
-   29.475,
-   10.613,
+   27.375,
+   9.637,
    "Oh three: the accounts allowed to retrieve a managed password in Active Directory differ from the reviewed list, or a G M S A's list isn't one group of its hosts."
   ],
   [
-   40.087,
-   3.675,
+   37.013,
+   3.538,
    "Oh four is the one to remember: an unusable target."
   ],
   [
-   43.763,
-   17.925,
+   40.55,
+   17.125,
    "Learn's overview and F A Q for delegated managed service accounts say a D M S A can't come from a managed service account, can't serve an account with unconstrained delegation, which stops working once the migration completes, and needs Windows Server 2025 on the hosts and the domain."
   ],
   [
-   61.688,
-   16.837,
+   57.675,
+   15.412,
    "Oh five and oh six: an account that stays with no S P N owner where Chapter 3 asks for one, or no end date, or one past its bound: G 5, or the island's end of life where the program keeps a Kerberos island, for every account that stays."
   ],
   [
-   78.525,
-   3.6,
+   73.088,
+   3.263,
    "Oh seven: an account not reconciled with the end state."
   ],
   [
-   82.125,
-   4.987,
+   76.35,
+   4.9,
    "Oh eight warns about a privileged group, and oh nine hands sequel Server accounts on."
   ],
   [
-   87.112,
-   7.612,
+   81.25,
+   7.312,
    "And ten: a write with no SailPoint request or ServiceNow change isn't planned at all; the plan records it as blocked."
   ]
  ],
@@ -422,83 +432,88 @@
  ],
  "10": [
   [
-   0.05,
-   3.625,
+   0.1,
+   3.4,
    "Step four checks the Kerberos accounts and builds the plan."
   ],
   [
-   3.675,
-   3.4,
+   3.45,
+   3.275,
    "Nine accounts are in scope, and the root key is ready."
   ],
   [
-   7.075,
-   3.962,
+   6.725,
+   3.837,
    "There are six findings, one warning and two information items."
   ],
   [
-   11.037,
-   8.537,
+   10.562,
+   7.95,
    "The plan has ten actions, five of them writes: one completed migration, two new G M S A's, and two retriever changes."
   ],
   [
-   19.575,
-   1.175,
+   18.512,
+   1.225,
    "Nothing is sent."
   ],
   [
-   20.75,
-   4.85,
+   19.738,
+   4.575,
    "Run by counts the writes by who sends them: four the pipeline's, one a person's."
   ],
   [
-   25.6,
-   6.425,
+   24.312,
+   6.088,
    "The island list holds six accounts, four of them ready for P four point six, so the hand-off isn't ready."
   ],
   [
-   32.025,
-   3.638,
+   30.4,
+   3.125,
    "The reconciliation leaves one account unreconciled."
   ],
   [
-   35.663,
-   6.438,
+   33.525,
+   6.05,
    "The dispositions come from Chapter 3's run, and the program dates file must have the hash that run recorded."
   ],
   [
-   42.1,
-   3.875,
+   39.575,
+   3.288,
    "The plan's hash is the same on every run with these inputs."
   ],
   [
-   45.975,
-   2.325,
+   42.862,
+   2.013,
    "Step five reads the findings."
   ],
   [
-   48.3,
-   18.337,
-   "svc webfront is trusted for unconstrained delegation, which stops working once a D M S A migration completes, so in Chapter 3 its owner kept it on Kerberos, with the authorizing official's acceptance; N P I K R B oh five flags it because it has no S P N owner."
+   44.875,
+   7.0,
+   "svc webfront is still trusted for unconstrained delegation, which Book 2 moves to constrained delegation first."
   ],
   [
-   66.638,
-   11.062,
+   51.875,
+   12.812,
+   "In Chapter 3 its owner kept it on Kerberos, with the authorizing official's acceptance, because the vendor's web tier supports no managed account; N P I K R B oh five flags it because it has no S P N owner."
+  ],
+  [
+   64.688,
+   10.662,
    "Oh five and oh six flag svc intranet: Chapter 3 re-platforms it to a G M S A, but it has no S P N owner and its end date is after G 5."
   ],
   [
-   77.7,
-   10.387,
+   75.35,
+   9.238,
    "The kept G M S A's end in August twenty twenty-seven, after D oh eight, which bounds no end date, and before the island's end of life, which is their bound."
   ],
   [
-   88.088,
-   3.575,
+   84.588,
+   3.4,
    "And oh eight warns that gmsa ops is in Domain Admins."
   ],
   [
-   91.662,
-   12.5,
+   87.987,
+   10.463,
    "N P I K R B oh three flags gmsa ops and gmsa web, because Active Directory still names computer accounts as their retrievers, where the reviewed list names each one's hosts group."
   ]
  ],
@@ -680,58 +695,68 @@
  ],
  "15": [
   [
-   0.05,
-   1.975,
+   0.1,
+   2.05,
    "Check yourself with two questions."
   ],
   [
-   2.025,
-   3.975,
+   2.1,
+   4.025,
    "First: an account is kept on Kerberos, Keep Kerberos."
   ],
   [
-   6.0,
-   1.125,
+   6.125,
+   1.188,
    "What must it have?"
   ],
   [
-   7.125,
-   9.188,
+   7.312,
+   9.012,
    "The answer is b: the authorizing official's acceptance, an S P N owner and an end date no later than G 5, or the island's end of life."
   ],
   [
-   16.312,
-   13.025,
+   16.325,
+   12.5,
    "That's Chapter 3's rule for an account kept on Kerberos, recorded by D oh eight; a kept G M S A or D M S A has the same bound, and needs an S P N owner only if it has S P N's."
   ],
   [
-   29.337,
-   4.838,
+   28.825,
+   4.638,
    "The check enforces it with N P I K R B oh five and oh six."
   ],
   [
-   34.175,
-   7.5,
-   "Second: why would this chapter block a D M S A for svc webfront, the reason its owner kept it on Kerberos?"
+   33.462,
+   4.688,
+   "Second: why would this chapter block a D M S A for svc webfront?"
   ],
   [
-   41.675,
-   1.225,
+   38.15,
+   1.375,
    "The answer is b."
   ],
   [
-   42.9,
-   11.775,
+   39.525,
+   11.0,
    "The account is trusted for unconstrained delegation, and Microsoft Learn's delegated managed service account documentation says that stops working once a D M S A migration completes."
   ],
   [
-   54.675,
-   7.9,
-   "That's N P I K R B oh four, and it's why the owner kept the account on Kerberos instead of planning a D M S A."
+   50.525,
+   2.25,
+   "That's N P I K R B oh four."
   ],
   [
-   62.575,
-   4.925,
+   52.775,
+   6.588,
+   "The delegation itself is fixed first: move the account to constrained or resource-based constrained delegation."
+  ],
+  [
+   59.362,
+   2.587,
+   "It's never a reason to keep the account as it is."
+  ],
+  [
+   61.95,
+   4.3,
    "The module page has three more questions, each linked to the section that answers it."
   ]
  ],
@@ -769,53 +794,53 @@
  ],
  "4": [
   [
-   0.05,
-   1.825,
+   0.1,
+   1.975,
    "Unit 1 is the guide's gate."
   ],
   [
-   1.875,
-   10.75,
+   2.025,
+   9.537,
    "Its Step 5 is the program's guidance: build the target, give it two human owners, run old and new in parallel for thirty days, then disable the legacy account."
   ],
   [
-   12.625,
-   1.1,
-   "Never delete it."
+   11.562,
+   1.962,
+   "The migration never deletes it."
   ],
   [
-   13.725,
-   3.938,
+   13.525,
+   3.15,
    "Step 2 adds the prerequisites for a G M S A."
   ],
   [
-   17.663,
-   15.85,
+   16.675,
+   14.137,
    "The forest needs one K D S root key, created once: Microsoft Learn calls it a one-time operation in the forest, and its page on creating the key says domain controllers wait up to ten hours after it's created before they allow a G M S A."
   ],
   [
-   33.513,
-   5.438,
+   30.812,
+   4.525,
    "And a G M S A's name must be unique in the forest, not just the domain."
   ],
   [
-   38.95,
-   15.162,
+   35.337,
+   13.688,
    "Step 3's seventh step covers the Active Directory side of credentials: Learn's guidance on securing group managed service accounts says Windows changes the password every thirty days by default, and the interval can be set only when the account is created."
   ],
   [
-   54.112,
-   6.138,
+   49.025,
+   5.975,
    "The rollback for Step 5 is to re-enable the legacy account and revert the application's configuration."
   ],
   [
-   60.25,
-   13.225,
+   55.0,
+   12.25,
    "A delegated account runs the same thirty days: Learn's overview of delegated managed service accounts says to wait at least two ticket lifetimes, equivalent to fourteen days, and recommends four, twenty-eight days."
   ],
   [
-   73.475,
-   6.388,
+   67.25,
+   6.075,
    "The program's thirty days is its own choice, longer than that, and it completes a migration only then."
   ]
  ],

@@ -298,10 +298,10 @@ endModule(SC);
     "Plan: 43 rule updates, 8 eligibility requests, 2 standing assignments to convert (0 confirmed)",
     "Applied: 51 requests sent; 0 differences from the role files after reading back",
   ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (EACH RUN'S \"Written to\" LINE LEFT OUT)", pt: 10.5 });
-  line(s, "Tests", "Step 7: Invoke-Pester -Path tests prints Tests Passed: 330, Failed: 0. Then Remove-Item -Recurse -Force out.", c + 0.25, 0.45, 13);
+  line(s, "Tests", "Step 7: Invoke-Pester -Path tests prints Tests Passed: 330, Failed: 0. Nothing to clean up: results stay in $Run.", c + 0.25, 0.45, 13);
   sources(s, "Sources: Module 4, \"Exercise: Lab 1,\" steps 5 to 7; examples/privileged-access: Invoke-PaPimRoleSettings.ps1.");
   notes(s,
-`Step five tries wave two, Tier 0, before wave one is done. Five roles, nine findings, five warnings and two information items, and the run is blocked: fix every finding before the apply. The nine findings are pim oh seven, one for each Tier 1 role that doesn't match its file yet. The two Info rows are the emergency accounts, kept permanent active. Step six applies wave one to the fake. The first command stops before any write: the plan sets an authentication context, so confirm its Conditional Access policy is On, then pass Activation Gate Checked. The second command passes it. It sends the rule updates first and the eligibility requests second, fifty-one requests, then reads back: zero differences from the role files. Step seven runs the tests, three hundred thirty pass, and you delete the output folder.`,
+`Step five tries wave two, Tier 0, before wave one is done. Five roles, nine findings, five warnings and two information items, and the run is blocked: fix every finding before the apply. The nine findings are pim oh seven, one for each Tier 1 role that doesn't match its file yet. The two Info rows are the emergency accounts, kept permanent active. Step six applies wave one to the fake. The first command stops before any write: the plan sets an authentication context, so confirm its Conditional Access policy is On, then pass Activation Gate Checked. The second command passes it. It sends the rule updates first and the eligibility requests second, fifty-one requests, then reads back: zero differences from the role files. Step seven runs the tests, and three hundred thirty pass. There's nothing to clean up: the run's results stay in their own dated folder.`,
   `${M} — Unit "Exercise: Lab 1, fixtures, no tenant," steps 5 to 7.`);
 }
 

@@ -204,419 +204,424 @@
  ],
  "10": [
   [
-   0.05,
-   8.137,
+   0.1,
+   7.075,
    "Lab 2 runs the library in a test tenant, never production, with fictional users whose slots match the population fixture."
   ],
   [
-   8.188,
-   5.938,
+   7.125,
+   5.65,
    "Sign in to the right cloud with the least you need: a Groups Administrator, in a delegated session."
   ],
   [
-   14.125,
-   3.675,
+   12.775,
+   3.487,
    "Create the library's groups paused, so nothing moves yet."
   ],
   [
-   17.8,
-   7.5,
+   16.262,
+   7.075,
    "Compare the offline evaluator with Graph's beta evaluator for every test, so you know the evaluator agrees with the engine."
   ],
   [
-   25.3,
-   8.3,
+   23.337,
+   7.6,
    "Then turn processing on and shadow-diff liv with V K D G oh four, and drill an incident pause and resume with the manifest."
   ],
   [
-   33.6,
-   11.5,
+   30.938,
+   11.062,
    "To back it out, step six deletes the test groups, then lists every dynamic group and administrative unit that isn't on, to confirm nothing is left paused that the record didn't pause before."
   ],
   [
-   45.1,
-   2.15,
+   42.0,
+   2.038,
    "The authors haven't run Lab 2."
   ],
   [
-   47.25,
-   3.413,
+   44.038,
+   3.487,
    "Follow Chapter 04's Lab 2, step by step."
   ]
  ],
  "13": [
   [
-   0.05,
-   0.825,
+   0.1,
+   1.025,
    "To sum up."
   ],
   [
-   0.875,
-   10.15,
+   1.075,
+   9.887,
    "You kept the rules as reviewed files with tests, linted them for the guards, saw whom a one-clause change adds, and saw why an incident pause needs a record of what was paused before."
   ],
   [
-   11.025,
-   8.475,
+   10.963,
+   7.213,
    "The evidence an I S S O keeps: the rule library and its commits, and each pull request's check run and check results."
   ],
   [
-   19.5,
-   8.188,
+   18.175,
+   7.537,
    "In Lab 2, the Entra audit log for the paused creation, the evaluator comparison, the live shadow diff and the drill manifest."
   ],
   [
-   27.688,
-   4.35,
+   25.712,
+   4.062,
    "Before shipping a rule change, work through the Chapter 04 checklist."
   ],
   [
-   32.038,
-   3.587,
+   29.775,
+   3.525,
    "Next is Module 4: move Group Policy as code."
   ],
   [
-   35.625,
-   6.963,
+   33.3,
+   6.987,
    "The organizational unit (O U) tree scoped Group Policy, and Group Policy inheritance retires with it."
   ],
   [
-   42.587,
-   11.45,
+   40.288,
+   11.088,
    "You'll turn Group Policy analytics into a per-setting move plan, keep settings catalog policies as reviewed files, and create only what a dry run showed, with the least permission that works."
   ]
  ],
  "1": [
   [
-   0.05,
-   6.287,
+   0.1,
+   6.0,
    "Welcome to Module 3 of the Attribute-Driven Migration learning path: keep dynamic rules as code."
   ],
   [
-   6.338,
-   9.512,
+   6.05,
+   8.812,
    "This module serves Gate 4, the dynamic group library and administrative units, and takes Chapter 04 of Building the Attribute-Driven Migration."
   ],
   [
-   15.85,
-   11.963,
+   14.863,
+   10.775,
    "You'll write each dynamic group as a reviewed file with tests, lint it for the guards every user rule needs, show whom a change adds and removes, and see how to pause and resume safely in an incident."
   ],
   [
-   27.812,
-   9.537,
+   25.637,
+   9.125,
    "In the lab you'll lint the program's rule pattern table, evaluate a rule against a fictional population, run the pull request check, and break a rule on purpose."
   ],
   [
-   37.35,
-   10.438,
+   34.763,
+   10.025,
    "The code is illustrative: tested against fixtures and a fake tenant, and the evaluator follows Microsoft Learn's page on dynamic membership rules but isn't the service."
   ]
  ],
  "3": [
   [
-   0.05,
-   5.175,
+   0.1,
+   5.0,
    "Here's what you'll be able to do by the end of this module, which takes about fifty minutes with the lab."
   ],
   [
-   5.225,
-   4.888,
+   5.05,
+   4.537,
    "You'll describe what Learn's pause and resume samples do well, and what they leave to you."
   ],
   [
-   10.113,
-   3.575,
+   9.588,
+   3.263,
    "You'll write a rule as one file, with an owner and tests."
   ],
   [
-   13.688,
-   5.7,
+   12.85,
+   5.5,
    "You'll explain the guards the linter enforces, and why it works on the parsed rule rather than its text."
   ],
   [
-   19.387,
-   3.337,
+   18.35,
+   3.087,
    "You'll run the pull request check and read its shadow diff."
   ],
   [
-   22.725,
-   5.825,
+   21.438,
+   5.612,
    "And you'll explain how the pause manifest keeps a resume from turning on a group that was paused on purpose."
   ],
   [
-   28.55,
-   5.713,
+   27.05,
+   5.362,
    "Before you start, finish Module 2, for how the validation kit's dynamic group checks are built."
   ],
   [
-   34.263,
-   5.263,
+   32.413,
+   4.513,
    "Microsoft Automation Module 2 is optional background on groups through Graph."
   ],
   [
-   39.525,
-   8.863,
-   "You need PowerShell 7.1 or later, Pester 5, and a Git clone of the repository, because step three compares the library with HEAD."
+   36.925,
+   8.088,
+   "You need PowerShell 7.1 or later, Pester 5, and Git for Windows, because step three compares the library with a Git commit."
   ]
  ],
  "5": [
   [
-   0.05,
-   13.625,
+   0.1,
+   12.875,
    "Microsoft Learn publishes five PowerShell samples for dynamic membership processing, for an incident: when a rule change or a mass update starts moving members you didn't intend, pause processing, then resume it in order."
   ],
   [
-   13.675,
-   11.363,
+   12.925,
+   10.088,
    "Read as published on October thirtieth, 2026, they do a lot well: pause all skips a group already paused, and signs in to the chosen cloud with only the scopes it needs."
   ],
   [
-   25.038,
-   1.65,
+   23.012,
+   1.75,
    "But they leave you four things."
   ],
   [
-   26.688,
-   2.5,
+   24.762,
+   2.575,
    "Pause all records nothing about what it paused."
   ],
   [
-   29.188,
-   6.4,
+   27.337,
+   6.05,
    "Resume noncritical turns on every paused group, including one paused on purpose before the incident."
   ],
   [
-   35.587,
-   11.213,
+   33.388,
+   10.575,
    "An answer the cloud prompt doesn't recognize, such as G C C, selects the worldwide endpoint without saying so: right for G C C by accident, but a typo isn't caught."
   ],
   [
-   46.8,
-   2.688,
+   43.962,
+   2.663,
    "And nothing enforces a wait before a resume."
   ],
   [
-   49.487,
-   5.025,
+   46.625,
+   4.537,
    "The verdict, which is this workbook's guidance: use the samples as the model."
   ],
   [
-   54.513,
-   6.425,
-   "The runbook uses the manifest-based functions, because during recovery the question is \"what did we pause?\""
+   51.163,
+   6.05,
+   "The runbook uses the manifest-based functions, because during recovery the question is \"what did we pause?"
   ]
  ],
  "8": [
   [
-   0.05,
-   0.725,
+   0.1,
+   0.887,
    "Try it."
   ],
   [
-   0.775,
-   5.075,
+   0.938,
+   4.8,
    "Lab 1 runs in the dynamic-rules folder of the examples, in PowerShell 7."
   ],
   [
-   5.85,
-   4.888,
+   5.737,
+   4.412,
    "Step one lints the program's own rule pattern table, this workbook's design."
   ],
   [
-   10.738,
-   1.288,
+   10.15,
+   1.363,
    "Two rows come back."
   ],
   [
-   12.025,
-   7.562,
+   11.512,
+   7.312,
    "The Legal employer pattern is a Finding, D R oh five: it reads a display-name attribute instead of a coded slot."
   ],
   [
-   19.587,
-   2.138,
+   18.825,
+   2.25,
    "The row exists to show that case."
   ],
   [
-   21.725,
-   14.338,
+   21.075,
+   13.387,
    "The Direct reports pattern is Info, D R oh three: Microsoft Learn's page on dynamic membership rules says that rule can't be combined with any other, so it carries no guards, and the group must not grant access on its own."
   ],
   [
-   36.062,
-   7.662,
+   34.462,
+   7.075,
    "Step two evaluates a rule against the fictional population: the two guards, and the FIN-LED organization code."
   ],
   [
-   43.725,
-   6.175,
+   41.538,
+   5.7,
    "Five members match: u oh one, oh two, oh six, oh eight and oh nine."
   ],
   [
-   49.9,
-   6.05,
+   47.237,
+   5.8,
    "The guards keep out u oh four, who is disabled, and u oh five, a guest with a copied code."
   ],
   [
-   55.95,
-   9.188,
-   "Step three runs the pull request check against HEAD: six rules, no findings, no warnings, no changed files, and exit code zero."
+   53.038,
+   12.412,
+   "Step three copies the rules into the run's own folder, commits them there with Git, and runs the pull request check against that commit: six rules, no findings, no warnings, no changed files, and exit code zero."
   ]
  ],
  "9": [
   [
-   0.05,
-   2.525,
+   0.1,
+   2.312,
    "Step four breaks a rule on purpose."
   ],
   [
-   2.575,
-   9.35,
-   "You delete the empty-slot clause, extension attribute eleven not null, from the FIN-LED everyone but contractors rule, and run the check again."
+   2.362,
+   9.162,
+   "You delete the empty-slot clause, extension attribute eleven not null, from the FIN-LED everyone but contractors rule in your copy, and run the check again."
   ],
   [
-   11.925,
-   1.25,
+   11.525,
+   1.325,
    "Three things catch it."
   ],
   [
-   13.175,
-   6.775,
+   12.85,
+   6.088,
    "The linter notes D R ten: not-equals on the worker-type slot also admits users whose slot is empty."
   ],
   [
-   19.95,
-   7.675,
+   18.938,
+   7.325,
    "The rule's own test fails, D R eleven: u oh six should be outside the group, and the evaluator now says true."
   ],
   [
-   27.625,
-   3.562,
+   26.262,
+   3.325,
    "u oh six is the worker with the empty worker-type slot."
   ],
   [
-   31.188,
-   4.938,
+   29.587,
+   4.812,
    "And the shadow diff prints the change: the file changed, and it adds u oh six."
   ],
   [
-   36.125,
-   5.763,
+   34.4,
+   5.575,
    "One finding, one changed file, and exit code two, so the pull request can't merge."
   ],
   [
-   41.888,
-   1.325,
+   39.975,
+   1.35,
    "Put the clause back."
   ],
   [
-   43.212,
-   3.75,
-   "Step five runs the tests: all fifty-seven pass."
+   41.325,
+   8.25,
+   "Step five runs the tests: fifty-six pass and one is skipped, because it reads a book page that's in a clone of the repository, not in the zip."
   ],
   [
-   46.962,
-   2.612,
-   "No module, tenant or network needed."
+   49.575,
+   2.587,
+   "In a clone, all fifty-seven pass."
+  ],
+  [
+   52.163,
+   2.225,
+   "No tenant or network is needed."
   ]
  ],
  "11": [
   [
-   0.05,
-   1.387,
+   0.1,
+   1.6,
    "The federal requirement."
   ],
   [
-   1.438,
-   13.838,
+   1.65,
+   14.062,
    "The controls are nist special publication eight hundred fifty-three controls in its Moderate baseline: A C two, A C three, C M three, C M four, C M three enhancement two, and A C six."
   ],
   [
-   15.275,
-   4.725,
+   15.713,
+   4.425,
    "A rule change is a configuration change, and its review is the evidence."
   ],
   [
-   20.0,
-   10.075,
+   20.137,
+   9.675,
    "The guards keep disabled accounts and guests out, for account management and access enforcement; the evidence is the rule library and its fixture, in the repository."
   ],
   [
-   30.075,
-   10.613,
+   29.812,
+   9.775,
    "Every rule passes its tests and each change's adds and removes are listed, for change control and impact analysis; that's the pull request, with its check results."
   ],
   [
-   40.688,
-   3.763,
+   39.587,
+   3.712,
    "A broken rule fails the check, which is the testing of changes."
   ],
   [
-   44.45,
-   8.213,
+   43.3,
+   7.25,
    "In Lab 2, the incident pause records each state first, and the resume touches only what it paused: the drill manifest."
   ],
   [
-   52.663,
-   5.125,
+   50.55,
+   4.6,
    "And the session asks only for what it needs, shown in the sign-in and audit logs."
   ],
   [
-   57.788,
-   4.85,
+   55.15,
+   4.713,
    "The Key Security Indicators come from fed-ramp's Key Security Indicators list."
   ],
   [
-   62.638,
-   3.562,
+   59.862,
+   3.462,
    "Which output supports which control is this workbook's reading."
   ]
  ],
  "12": [
   [
-   0.05,
-   1.975,
+   0.1,
+   2.05,
    "Check yourself with two questions."
   ],
   [
-   2.025,
-   3.6,
+   2.1,
+   3.5,
    "First: Learn's resume sample runs after an incident."
   ],
   [
-   5.625,
-   3.75,
+   5.6,
+   3.562,
    "What happens to a group that was paused for review before the incident?"
   ],
   [
-   9.375,
-   2.938,
+   9.162,
+   2.837,
    "The answer is b: it's turned on with the rest."
   ],
   [
-   12.312,
-   8.4,
+   12.0,
+   7.925,
    "That's a gap Learn's sample leaves to you, and it's why the program's runbook uses the pause manifest, whose resume touches only what it paused."
   ],
   [
-   20.712,
-   4.3,
+   19.925,
+   4.15,
    "Second: why does the linter work on the parsed rule, not on its text?"
   ],
   [
-   25.012,
-   6.325,
+   24.075,
+   6.025,
    "The answer is b: a guard inside an or protects nothing, and a text search can't tell the difference."
   ],
   [
-   31.337,
-   2.775,
+   30.1,
+   2.663,
    "The guards must be and-ed at the top of the rule."
   ],
   [
-   34.112,
-   10.325,
+   32.763,
+   9.475,
    "The module page has two more questions, on what the pull request check shows for a broken rule and which collections a responder can resume, each linked to the section that answers it."
   ]
  ]

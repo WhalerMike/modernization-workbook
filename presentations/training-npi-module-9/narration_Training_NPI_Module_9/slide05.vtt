@@ -44,10 +44,35 @@ So the rules don't change by cloud;
 only what the code reads does.
 
 10
-00:00:34.587 --> 00:00:37.649
-Preview features are
-reported, never enforced.
+00:00:34.587 --> 00:00:38.424
+Preview features are reported,
+not enforced, with one exception.
 
 11
-00:00:37.649 --> 00:00:39.800
+00:00:38.424 --> 00:00:43.701
+Since December 11, 2026, CISA's required
+configurations for B O D twenty-five oh-one
+
+12
+00:00:43.701 --> 00:00:48.589
+include blocking risky A I agents, so
+that block goes in report-only first, and
+
+13
+00:00:48.589 --> 00:00:53.788
+then it's turned on where the agent risk
+condition and its licenses are available.
+
+14
+00:00:53.788 --> 00:00:56.207
+Where they aren't, it's
+an explained deviation,
+
+15
+00:00:56.207 --> 00:00:58.888
+with the authorizing
+official's risk acceptance.
+
+16
+00:00:58.888 --> 00:01:00.550
 That's design guidance.

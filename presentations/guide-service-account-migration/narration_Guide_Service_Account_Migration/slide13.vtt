@@ -6,133 +6,143 @@ Before the S P Ns move, check
 the old account's delegation.
 
 2
-00:00:04.050 --> 00:00:08.513
-Unconstrained delegation stops the
-move: that account stays on Kerberos.
+00:00:04.050 --> 00:00:08.641
+If it has unconstrained delegation,
+stop: move the account to constrained or
 
 3
-00:00:08.513 --> 00:00:13.737
+00:00:08.641 --> 00:00:13.725
+resource-based constrained delegation first,
+test the application, then come back.
+
+4
+00:00:13.725 --> 00:00:16.312
+It's never a reason to
+keep the account as it is.
+
+5
+00:00:16.312 --> 00:00:21.537
 Constrained delegation, and any back-end
 resource that trusted the old account,
 
-4
-00:00:13.737 --> 00:00:17.774
+6
+00:00:21.537 --> 00:00:25.574
 carries across to the G M S A in
 the same change, as a person's step.
 
-5
-00:00:17.774 --> 00:00:22.300
+7
+00:00:25.574 --> 00:00:30.100
 A5 happens in one change window,
 because an S P N left on the old account
 
-6
-00:00:22.300 --> 00:00:26.587
+8
+00:00:30.100 --> 00:00:34.387
 while the service runs as the G M
 S A breaks Kerberos to the service.
 
-7
-00:00:26.587 --> 00:00:29.287
+9
+00:00:34.387 --> 00:00:37.088
 Each S P N must have exactly one owner.
 
-8
-00:00:29.287 --> 00:00:34.600
+10
+00:00:37.088 --> 00:00:42.399
 Remove it from the old account, add it to
 the G M S A, and list it with set S P N.
 
-9
-00:00:34.600 --> 00:00:36.738
+11
+00:00:42.399 --> 00:00:44.538
 Then change the workload's identity.
 
-10
-00:00:36.738 --> 00:00:39.401
+12
+00:00:44.538 --> 00:00:47.202
 A G M S A logs on with a blank password,
 
-11
-00:00:39.401 --> 00:00:43.075
+13
+00:00:47.202 --> 00:00:50.876
 which Windows fills in, as
 Learn's Entra page says.
 
-12
-00:00:43.075 --> 00:00:46.031
+14
+00:00:50.876 --> 00:00:53.831
 For a Windows service, S
 C config sets the account,
 
-13
-00:00:46.031 --> 00:00:48.913
+15
+00:00:53.831 --> 00:00:56.713
 and the managed-account
 query must report true.
 
-14
-00:00:48.913 --> 00:00:52.737
+16
+00:00:56.713 --> 00:01:00.536
 A scheduled task gets a new principal
 with the password logon type,
 
-15
-00:00:52.737 --> 00:00:55.935
+17
+00:01:00.536 --> 00:01:03.734
 as Learn's assessment pages do
 it, and an I I S application
 
-16
-00:00:55.935 --> 00:00:59.063
+18
+00:01:03.734 --> 00:01:06.862
 pool gets identity type three
 with the blank password.
 
-17
-00:00:59.063 --> 00:01:01.780
+19
+00:01:06.862 --> 00:01:09.580
 The guide notes that
 Learn has no single page
 
-18
-00:01:01.780 --> 00:01:04.424
+20
+00:01:09.580 --> 00:01:12.224
 showing that last one
 end to end, so verify it.
 
-19
-00:01:04.424 --> 00:01:08.267
+21
+00:01:12.224 --> 00:01:16.067
 If the old account is vaulted in
 CyberArk, take each switched service off
 
-20
-00:01:08.267 --> 00:01:12.237
+22
+00:01:16.067 --> 00:01:20.037
 its usages in the same change, and keep
 the account vaulted for the rollback.
 
-21
-00:01:12.237 --> 00:01:15.487
+23
+00:01:20.037 --> 00:01:23.287
 A6 is the thirty-day parallel
 run: test end to end,
 
-22
-00:01:15.487 --> 00:01:19.237
+24
+00:01:23.287 --> 00:01:27.037
 keep the old account enabled,
 and watch its logons stop.
 
-23
-00:01:19.237 --> 00:01:23.906
+25
+00:01:27.037 --> 00:01:31.706
 A7 disables the old account and moves
 it to the holding organizational unit;
 
-24
-00:01:23.906 --> 00:01:27.537
+26
+00:01:31.706 --> 00:01:35.337
 Chapter 6 plans the two together,
 and the pipeline runs them.
 
-25
-00:01:27.537 --> 00:01:32.534
+27
+00:01:35.337 --> 00:01:40.335
 Deletion comes only after ninety days
 disabled with no sign-in seen, with its S
 
-26
-00:01:32.534 --> 00:01:37.687
+28
+00:01:40.335 --> 00:01:45.488
 P N and L D A P bind dependencies checked
 first, through the decommission process.
 
-27
-00:01:37.687 --> 00:01:40.724
+29
+00:01:45.488 --> 00:01:48.523
 To roll back, switch the
 workload back with the old
 
-28
-00:01:40.724 --> 00:01:43.538
+30
+00:01:48.523 --> 00:01:51.340
 password from the vault,
 and move the S P Ns back.

@@ -77,7 +77,7 @@
   {
     "slide": 16,
     "title": "The roadmap: seven phases, gated by data",
-    "say": "Chapter 12 puts it all in sequence: an illustrative fifty-two-week program, seven phases from pre-flight to steady state, with five workstreams in parallel. Large federal estates usually take several years; the weeks are a sequencing model, not a promise. A phase opens only when the previous gate clears, and gates read from data. “Zero drift for fourteen days” is a query, not a signature. Underneath it all is one structural move: separate truth from enforcement. A governance layer holds and reconciles the authoritative state, while the identity, network and device platforms enforce it at runtime. And read one clock carefully: FedRAMP's 2027 date is about certifying cloud providers. The agency still authorizes its own systems. That brings us to the decisions."
+    "say": "Chapter 12 puts it all in sequence: an illustrative forty-eight-week program, with steady state from week forty-nine. It has seven phases, from pre-flight to steady state, and five workstreams in parallel. Large federal estates usually take several years; the weeks are a sequencing model, not a promise. A phase opens only when the previous gate clears, and gates read from data. “Zero drift for fourteen days” is a query, not a signature. Underneath it all is one structural move: separate truth from enforcement. A governance layer holds and reconciles the authoritative state, while the identity, network and device platforms enforce it at runtime. And read one clock carefully: FedRAMP's 2027 date is about certifying cloud providers. The agency still authorizes its own systems. That brings us to the decisions."
   },
   {
     "slide": 17,

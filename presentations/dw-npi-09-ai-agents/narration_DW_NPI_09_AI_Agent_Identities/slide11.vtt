@@ -46,6 +46,20 @@ It runs as a person with the
 Conditional Access administrator role.
 
 10
-00:00:37.763 --> 00:00:42.138
-And it never turns a policy on; that
-waits until the feature leaves preview.
+00:00:37.763 --> 00:00:39.825
+And it never turns a policy on.
+
+11
+00:00:39.825 --> 00:00:44.684
+A person turns on the high-risk block,
+once its report-only results are reviewed,
+
+12
+00:00:44.684 --> 00:00:47.300
+because B O D twenty-five
+oh-one requires it.
+
+13
+00:00:47.300 --> 00:00:50.570
+The other policy waits until
+the feature leaves preview.

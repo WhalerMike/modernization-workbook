@@ -1,74 +1,74 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.861
+00:00:00.100 --> 00:00:02.816
 Here's what you'll be able to
 do by the end of this module,
 
 2
-00:00:02.861 --> 00:00:05.225
+00:00:02.816 --> 00:00:05.100
 which takes about fifty
 minutes with the lab.
 
 3
-00:00:05.225 --> 00:00:08.667
+00:00:05.100 --> 00:00:08.245
 You'll describe what Learn's
 pause and resume samples do well,
 
 4
-00:00:08.667 --> 00:00:10.113
+00:00:08.245 --> 00:00:09.587
 and what they leave to you.
 
 5
-00:00:10.113 --> 00:00:13.688
+00:00:09.587 --> 00:00:12.851
 You'll write a rule as one
 file, with an owner and tests.
 
 6
-00:00:13.688 --> 00:00:16.298
+00:00:12.851 --> 00:00:15.368
 You'll explain the guards
 the linter enforces,
 
 7
-00:00:16.298 --> 00:00:19.388
+00:00:15.368 --> 00:00:18.350
 and why it works on the parsed
 rule rather than its text.
 
 8
-00:00:19.388 --> 00:00:22.724
+00:00:18.350 --> 00:00:21.437
 You'll run the pull request
 check and read its shadow diff.
 
 9
-00:00:22.724 --> 00:00:25.805
+00:00:21.437 --> 00:00:24.405
 And you'll explain how the
 pause manifest keeps a resume
 
 10
-00:00:25.805 --> 00:00:28.550
+00:00:24.405 --> 00:00:27.050
 from turning on a group
 that was paused on purpose.
 
 11
-00:00:28.550 --> 00:00:30.580
+00:00:27.050 --> 00:00:28.955
 Before you start, finish Module 2,
 
 12
-00:00:30.580 --> 00:00:34.263
+00:00:28.955 --> 00:00:32.412
 for how the validation kit's
 dynamic group checks are built.
 
 13
-00:00:34.263 --> 00:00:39.526
+00:00:32.412 --> 00:00:36.926
 Microsoft Automation Module 2 is optional
 background on groups through Graph.
 
 14
-00:00:39.526 --> 00:00:44.739
-You need PowerShell 7.1 or later, Pester
-5, and a Git clone of the repository,
+00:00:36.926 --> 00:00:41.011
+You need PowerShell 7.1 or later,
+Pester 5, and Git for Windows,
 
 15
-00:00:44.739 --> 00:00:48.388
+00:00:41.011 --> 00:00:45.020
 because step three compares
-the library with HEAD.
+the library with a Git commit.

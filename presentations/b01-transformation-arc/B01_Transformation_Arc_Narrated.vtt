@@ -967,131 +967,139 @@ And when nothing has drifted,
 the next run plans zero actions.
 
 201
-00:13:19.370 --> 00:13:24.087
+00:13:19.420 --> 00:13:23.937
 Chapter 12 puts it all in sequence: an
-illustrative fifty-two-week program,
+illustrative forty-eight-week program,
 
 202
-00:13:24.087 --> 00:13:29.192
-seven phases from pre-flight to steady
-state, with five workstreams in parallel.
+00:13:23.937 --> 00:13:26.232
+with steady state from week forty-nine.
 
 203
-00:13:29.192 --> 00:13:32.344
+00:13:26.232 --> 00:13:29.354
+It has seven phases, from
+pre-flight to steady state,
+
+204
+00:13:29.354 --> 00:13:31.469
+and five workstreams in parallel.
+
+205
+00:13:31.469 --> 00:13:34.548
 Large federal estates
 usually take several years;
 
-204
-00:13:32.344 --> 00:13:35.182
+206
+00:13:34.548 --> 00:13:37.332
 the weeks are a sequencing
 model, not a promise.
 
-205
-00:13:35.182 --> 00:13:39.765
+207
+00:13:37.332 --> 00:13:41.657
 A phase opens only when the previous
 gate clears, and gates read from data.
 
-206
-00:13:39.765 --> 00:13:43.711
+208
+00:13:41.657 --> 00:13:45.920
 “Zero drift for fourteen days”
 is a query, not a signature.
 
-207
-00:13:43.711 --> 00:13:48.621
+209
+00:13:45.920 --> 00:13:50.145
 Underneath it all is one structural
 move: separate truth from enforcement.
 
-208
-00:13:48.621 --> 00:13:52.569
+210
+00:13:50.145 --> 00:13:54.035
 A governance layer holds and
 reconciles the authoritative state,
 
-209
-00:13:52.569 --> 00:13:56.704
+211
+00:13:54.035 --> 00:13:58.207
 while the identity, network and device
 platforms enforce it at runtime.
 
-210
-00:13:56.704 --> 00:13:58.426
+212
+00:13:58.207 --> 00:14:00.194
 And read one clock carefully:
 
-211
-00:13:58.426 --> 00:14:02.438
+213
+00:14:00.194 --> 00:14:04.083
 FedRAMP's 2027 date is about
 certifying cloud providers.
 
-212
-00:14:02.438 --> 00:14:05.484
+214
+00:14:04.083 --> 00:14:07.083
 The agency still authorizes
 its own systems.
 
-213
-00:14:05.484 --> 00:14:08.270
+215
+00:14:07.083 --> 00:14:09.250
 That brings us to the decisions.
 
-214
-00:14:12.140 --> 00:14:13.852
+216
+00:14:13.050 --> 00:14:14.762
 So, four decisions.
 
-215
-00:14:13.852 --> 00:14:18.128
+217
+00:14:14.762 --> 00:14:19.038
 First, name the owners, one decider per
 decision, starting with the sponsor,
 
-216
-00:14:18.128 --> 00:14:20.610
+218
+00:14:19.038 --> 00:14:21.520
 the authorizing official and the steward,
 
-217
-00:14:20.610 --> 00:14:25.290
+219
+00:14:21.520 --> 00:14:26.200
 and confirm who holds the Zero Trust
 lead role that M-22-09 required.
 
-218
-00:14:25.290 --> 00:14:30.390
+220
+00:14:26.200 --> 00:14:31.300
 Second, run the read-only assessment across
 all eleven categories, with provenance.
 
-219
-00:14:30.390 --> 00:14:35.565
+221
+00:14:31.300 --> 00:14:36.475
 Third, stand up the platform host, so
 every change has one writer and a plan.
 
-220
-00:14:35.565 --> 00:14:39.115
+222
+00:14:36.475 --> 00:14:40.025
 And fourth, set the dates: gate
 dates on the sponsor's calendar,
 
-221
-00:14:39.115 --> 00:14:42.665
+223
+00:14:40.025 --> 00:14:43.575
 and every exception's end date
 on the authorizing official's.
 
-222
-00:14:42.665 --> 00:14:45.190
+224
+00:14:43.575 --> 00:14:46.100
 None of this needs a vendor
 decision on day one.
 
-223
-00:14:45.190 --> 00:14:48.340
+225
+00:14:46.100 --> 00:14:49.250
 Start with an inventory,
 an owner, and a date.
 
-224
-00:14:48.340 --> 00:14:52.152
+226
+00:14:49.250 --> 00:14:53.062
 Modernization is a governance
 rebuild, not a platform swap.
 
-225
-00:14:52.152 --> 00:14:54.834
+227
+00:14:53.062 --> 00:14:55.744
 This book is the map,
 and the books that follow
 
-226
-00:14:54.834 --> 00:14:57.952
+228
+00:14:55.744 --> 00:14:58.862
 carry each part in depth,
 with every claim footnoted.
 
-227
-00:14:57.952 --> 00:14:58.840
+229
+00:14:58.862 --> 00:14:59.750
 Thank you.

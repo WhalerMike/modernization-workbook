@@ -58,7 +58,7 @@ Reading the output is where the rules turn real. Six accounts are proposed for r
 
 ## Slide 15 — Lab 1: the waves, the D-NP4 scope, the tests
 
-Next, the waves. The first wave has a named rollback owner and a clear way back. The second has an empty owner, which is exactly why it drew a finding a moment ago. Then the licensing scope: six apps could be covered by Conditional Access today, but only four after conversion, because one moves to a managed identity and one is retired. That's the kind of thing you'd want to know before buying licenses. Finally, run the whole suite: five hundred eleven tests pass, and the run made just three requests, all reads.
+Next, the waves. The first wave has a named rollback owner and a clear way back. The second has an empty owner, which is exactly why it drew a finding a moment ago. Then the licensing scope: six apps could be covered by Conditional Access today, but only four after conversion, because one moves to a managed identity and one is retired. That's the kind of thing you'd want to know before buying licenses. Finally, run the whole suite: five hundred sixty-seven tests pass, and the run made just three requests, all reads.
 
 ## Slide 16 — Lab 2: a test tenant, read only
 

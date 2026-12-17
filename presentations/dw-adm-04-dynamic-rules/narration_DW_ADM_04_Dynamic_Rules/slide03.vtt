@@ -1,49 +1,50 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.550
+00:00:00.100 --> 00:00:03.475
 What Learn says about the engine is
 what makes this worth the trouble.
 
 2
-00:00:03.550 --> 00:00:08.225
+00:00:03.475 --> 00:00:08.063
 The rule language is small and precise,
 so a parser can follow it exactly.
 
 3
-00:00:08.225 --> 00:00:12.195
+00:00:08.063 --> 00:00:11.863
 Comparisons ignore case, so a
 lower-case code still matches,
 
 4
-00:00:12.195 --> 00:00:14.950
+00:00:11.863 --> 00:00:14.500
 and the HR side has to
 keep its codes clean.
 
 5
-00:00:14.950 --> 00:00:19.041
+00:00:14.500 --> 00:00:18.278
 Processing runs one tenant at a
 time and can take more than a day,
 
 6
-00:00:19.041 --> 00:00:21.638
+00:00:18.278 --> 00:00:20.675
 so a mistake doesn't undo itself quickly.
 
 7
-00:00:21.638 --> 00:00:25.027
-The memberOf operator is a
-preview that ends in November,
+00:00:20.675 --> 00:00:24.985
+The memberOf operator was a
+preview that ended on November 3,
 
 8
-00:00:25.027 --> 00:00:26.975
-after which those groups freeze.
+00:00:24.985 --> 00:00:28.175
+2026, so any group that
+still uses it is frozen.
 
 9
-00:00:26.975 --> 00:00:30.666
+00:00:28.175 --> 00:00:31.384
 And agents' user accounts
 are included unless excluded,
 
 10
-00:00:30.666 --> 00:00:33.940
+00:00:31.384 --> 00:00:34.180
 with no documented property
 to exclude them yet.

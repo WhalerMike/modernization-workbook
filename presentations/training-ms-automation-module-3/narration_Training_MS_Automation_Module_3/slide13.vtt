@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.437
+00:00:00.100 --> 00:00:01.700
 The federal requirement.
 
 2
-00:00:01.437 --> 00:00:06.522
+00:00:01.700 --> 00:00:06.509
 Every control the checks evidence is in
 the NIST special publication eight hundred
 
 3
-00:00:06.522 --> 00:00:10.734
+00:00:06.509 --> 00:00:10.534
 fifty-three Moderate baseline:
 configuration baseline and settings,
 
 4
-00:00:10.734 --> 00:00:14.583
+00:00:10.534 --> 00:00:14.213
 the component inventory, protection
 of information at rest and
 
 5
-00:00:14.583 --> 00:00:18.650
+00:00:14.213 --> 00:00:18.100
 encryption on mobile devices, and
 flaw remediation for the OS floor.
 
 6
-00:00:18.650 --> 00:00:24.795
+00:00:18.100 --> 00:00:23.681
 Through Entra ID, compliance is the
 device-level signal that M-22-09 asks agencies
 
 7
-00:00:24.795 --> 00:00:27.159
+00:00:23.681 --> 00:00:25.827
 to consider when authorizing users,
 
 8
-00:00:27.159 --> 00:00:30.625
+00:00:25.827 --> 00:00:28.975
 and that ScubaGear's
 managed-device policy relies on.
 
 9
-00:00:30.625 --> 00:00:33.788
+00:00:28.975 --> 00:00:31.925
 ScubaGear has no Intune
 baseline of its own.
 
 10
-00:00:33.788 --> 00:00:38.977
+00:00:31.925 --> 00:00:36.693
 Appendix A of the Zero Trust and
 Assessment book has the M-22-09 mapping,
 
 11
-00:00:38.977 --> 00:00:43.188
+00:00:36.693 --> 00:00:40.562
 and Chapter 10 of Devices and
 Endpoints says what an assessor reads.
 
 12
-00:00:43.188 --> 00:00:46.796
+00:00:40.562 --> 00:00:43.817
 The evidence an ISSO keeps:
 each check's dated output,
 
 13
-00:00:46.796 --> 00:00:51.661
+00:00:43.817 --> 00:00:48.207
 with its evidences list and the beta
 label; the coverage result and the
 
 14
-00:00:51.661 --> 00:00:56.863
+00:00:48.207 --> 00:00:52.920
 changed default; and encryption findings
 confirmed in Intune's own report.

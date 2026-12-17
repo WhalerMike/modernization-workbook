@@ -1,83 +1,83 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.163
+00:00:00.100 --> 00:00:01.400
 The alert check.
 
 2
-00:00:01.163 --> 00:00:04.664
+00:00:01.400 --> 00:00:04.440
 CISA's baseline under B
 O D twenty-five oh-one
 
 3
-00:00:04.664 --> 00:00:07.975
+00:00:04.440 --> 00:00:07.363
 asks for two alerts the
 role files don't set.
 
 4
-00:00:07.975 --> 00:00:12.037
+00:00:07.363 --> 00:00:10.898
 M S A A D seven point seven:
 an alert on every eligible
 
 5
-00:00:12.037 --> 00:00:16.775
+00:00:10.898 --> 00:00:15.024
 or active assignment to the
 eight highly privileged roles.
 
 6
-00:00:16.775 --> 00:00:21.663
+00:00:15.024 --> 00:00:19.525
 And seven point eight: an alert on
 every Global Administrator activation.
 
 7
-00:00:21.663 --> 00:00:25.550
+00:00:19.525 --> 00:00:23.135
 So a separate script reads them
 under its own read-only task,
 
 8
-00:00:25.550 --> 00:00:27.613
+00:00:23.135 --> 00:00:25.050
 pim alerts, and changes nothing.
 
 9
-00:00:27.613 --> 00:00:31.663
+00:00:25.050 --> 00:00:28.887
 Pim ten and pim eleven check each
 role's notification settings.
 
 10
-00:00:31.663 --> 00:00:34.721
+00:00:28.887 --> 00:00:31.825
 Pim twelve and pim thirteen
 check the PIM for Groups
 
 11
-00:00:34.721 --> 00:00:38.063
+00:00:31.825 --> 00:00:35.037
 member policy of each group
 that holds one of those roles.
 
 12
-00:00:38.063 --> 00:00:43.468
+00:00:35.037 --> 00:00:40.091
 Each is a finding until an additional
 recipient, the security monitoring mailbox,
 
 13
-00:00:43.468 --> 00:00:46.887
+00:00:40.091 --> 00:00:43.286
 is set: under the role's role
 settings, notifications,
 
 14
-00:00:46.887 --> 00:00:50.862
+00:00:43.286 --> 00:00:47.001
 or the group's PIM for Groups
 settings, member, notifications.
 
 15
-00:00:50.862 --> 00:00:53.150
+00:00:47.001 --> 00:00:49.275
 PIM's default recipients don't count.
 
 16
-00:00:53.150 --> 00:00:56.588
+00:00:49.275 --> 00:00:52.262
 On the fictional tenant,
 all eleven are findings.
 
 17
-00:00:56.588 --> 00:01:00.537
+00:00:52.262 --> 00:00:55.990
 Its tests are a separate suite,
 in the baseline tests folder.

@@ -1,39 +1,39 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.813
+00:00:00.100 --> 00:00:04.425
 Lab 1 runs on a laptop, with
 Chapters 1 and 2's output in place.
 
 2
-00:00:04.813 --> 00:00:09.799
+00:00:04.425 --> 00:00:09.275
 First, send Learn's samples to the fake,
 and read the one test that matters most:
 
 3
-00:00:09.799 --> 00:00:14.074
+00:00:09.275 --> 00:00:13.475
 the block-all-agents policy has
 no exclusion for approved agents.
 
 4
-00:00:14.074 --> 00:00:19.431
+00:00:13.475 --> 00:00:18.363
 Then list each task's permissions, and
 read the decision table for each cloud:
 
 5
-00:00:19.431 --> 00:00:24.788
+00:00:18.363 --> 00:00:23.250
 agent mode in both the worldwide and G C
 C clouds, with each capability's stage.
 
 6
-00:00:24.788 --> 00:00:26.617
+00:00:23.250 --> 00:00:24.887
 Then run the check in G C C.
 
 7
-00:00:26.617 --> 00:00:29.726
+00:00:24.887 --> 00:00:27.669
 Eight AI identities, twenty-two findings,
 
 8
-00:00:29.726 --> 00:00:34.663
+00:00:27.669 --> 00:00:32.090
 four of them top priority, and two
 orphan candidates for Chapter 2.

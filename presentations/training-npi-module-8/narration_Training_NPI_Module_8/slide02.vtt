@@ -1,76 +1,76 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.200
+00:00:00.100 --> 00:00:01.437
 Why does this matter?
 
 2
-00:00:01.200 --> 00:00:03.713
+00:00:01.437 --> 00:00:03.937
 Some workloads can't leave Kerberos yet.
 
 3
-00:00:03.713 --> 00:00:06.655
+00:00:03.937 --> 00:00:06.774
 A traditional service
 account with an S P N and a
 
 4
-00:00:06.655 --> 00:00:09.900
+00:00:06.774 --> 00:00:09.901
 password that never expires
 is the riskiest of them.
 
 5
-00:00:09.900 --> 00:00:14.885
+00:00:09.901 --> 00:00:14.402
 Microsoft Learn's guidance on securing
 group managed service accounts says
 
 6
-00:00:14.885 --> 00:00:19.325
+00:00:14.402 --> 00:00:18.412
 a G M S A gives the same workload a
 password that Windows changes for it.
 
 7
-00:00:19.325 --> 00:00:24.833
+00:00:18.412 --> 00:00:23.546
 And Learn's overview of delegated managed
 service accounts says a D M S A, on a
 
 8
-00:00:24.833 --> 00:00:30.875
+00:00:23.546 --> 00:00:29.175
 Windows Server 2025 domain, supersedes
 the old account and disables its password.
 
 9
-00:00:30.875 --> 00:00:35.185
+00:00:29.175 --> 00:00:33.214
 But a G M S A works only while
 Active Directory is authoritative,
 
 10
-00:00:35.185 --> 00:00:39.412
+00:00:33.214 --> 00:00:37.175
 which is why the program's guidance
 gives every one an end date.
 
 11
-00:00:39.412 --> 00:00:41.338
+00:00:37.175 --> 00:00:39.000
 So converting isn't the end.
 
 12
-00:00:41.338 --> 00:00:47.246
+00:00:39.000 --> 00:00:44.631
 Every G M S A and D M S A must either
 move to a workload identity, retire,
 
 13
-00:00:47.246 --> 00:00:50.577
+00:00:44.631 --> 00:00:47.805
 or sit on a dated Kerberos island list,
 
 14
-00:00:50.577 --> 00:00:54.874
+00:00:47.805 --> 00:00:51.900
 with an end date and, where it
 has S P N's, an S P N owner.
 
 15
-00:00:54.874 --> 00:00:56.965
+00:00:51.900 --> 00:00:53.879
 In this module you plan all three,
 
 16
-00:00:56.965 --> 00:01:00.525
+00:00:53.879 --> 00:00:57.260
 and you see the write path
 refuse a plan nobody approved.

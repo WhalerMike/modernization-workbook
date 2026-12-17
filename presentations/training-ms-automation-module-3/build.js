@@ -57,7 +57,7 @@ const SS = "Check and summary";
 {
   const s = objectives(SI, "What you'll be able to do in Module 3", [
     "Name the Graph API, least-privileged permission and stage for each Book 05 evidence question",
-    "Explain which three things are beta-only, and what that means for evidence",
+    "Explain which of the things the program relies on are beta-only, and what that means for evidence",
     "Read managed devices and compliance status, including the device-name join",
     "Keep remote actions and export jobs out of a read-only collector",
     "Say why GCC follows commercial Intune, and run the five checks on fixtures",
@@ -65,10 +65,10 @@ const SS = "Check and summary";
     "Module 1; Module 2 for the Conditional Access side",
     "Lab 1: the kit, Python and PowerShell; no tenant",
     "Lab 2: a test tenant with an Intune license and test devices",
-  ], 85);
+  ], 86);
   sources(s, "Sources: Module 3, Unit 1 \"Learning objectives,\" \"Prerequisites\"; Unit 9 \"Exercise: Lab 2.\"");
   notes(s,
-`Here's what you'll be able to do by the end of this module, which takes about eighty-five minutes with the lab. You'll name the Graph API, least-privileged permission and stage for each of the workbook's device evidence questions. You'll explain which three things the program relies on are beta-only. You'll read managed devices and per-policy compliance status, including why the checks join on device name. You'll keep remote actions and export jobs out of a read-only collector. And you'll say why GCC follows commercial Intune, and run the five checks. You need Module 1, and Module 2 for the Conditional Access side. Lab 2 needs a test tenant with an Intune license and a few test devices.`,
+`Here's what you'll be able to do by the end of this module, which takes about eighty-six minutes with the lab. You'll name the Graph API, least-privileged permission and stage for each of the workbook's device evidence questions. You'll explain which of the things the program relies on are beta-only. You'll read managed devices and per-policy compliance status, including why the checks join on device name. You'll keep remote actions and export jobs out of a read-only collector. And you'll say why GCC follows commercial Intune, and run the five checks. You need Module 1, and Module 2 for the Conditional Access side. Lab 2 needs a test tenant with an Intune license and a few test devices.`,
   `${M} — Unit 1 "Learning objectives," "Prerequisites."`);
 }
 endModule(SI);
@@ -94,12 +94,12 @@ endModule(SI);
 
 // ================================================================== 5 Beta
 {
-  const s = content(SC, "Three things the program relies on are beta-only");
+  const s = content(SC, "Beta-only: three things the program uses, and two more");
   tag(s, "What");
   const w = 3.9, gap = 0.22;
   const items = [
     ["SETTINGS CATALOG", "configurationPolicies", ["Book 05's policy library is mostly Settings Catalog", "Exporting it as code (CM-2) depends on beta"]],
-    ["ASSIGNMENT FILTERS", "assignmentFilters", ["The filter list is beta", "v1.0 can't tell which filter an assignment uses", "So VK-INT-04 needs -IncludeBeta"]],
+    ["ASSIGNMENT FILTERS", "assignmentFilters", ["The filter list is beta", "v1.0 can't tell which filter an assignment uses", "VK-INT-04 needs -IncludeBeta to read the Settings Catalog"]],
     ["AUTOPILOT PROFILES", "deploymentProfileAssignmentStatus", ["v1.0 lists registrations", "Profile status and profiles are beta"]],
   ];
   let bottom = 0;
@@ -107,11 +107,11 @@ endModule(SI);
     bottom = Math.max(bottom, panel(s, `B${k + 1}`, 0.6 + k * (w + gap), 1.45, w, 2.3, [HEX.navy, HEX.teal, HEX.amber][k],
       [HEX.navyTint, HEX.tealTint, HEX.amberTint][k], lab, head, pts, 13));
   });
-  callout(s, "Beta", bottom + 0.3, 1.0, "FaTriangleExclamation", HEX.amber, "Microsoft: ",
-    "beta APIs \"are subject to more frequent change.\" Re-run a beta-dependent check after a beta change before using it as evidence (design guidance).");
+  callout(s, "Beta", bottom + 0.3, 1.0, "FaTriangleExclamation", HEX.amber, "Two more, and the rule: ",
+    "compliance-policy settings and Group Policy analytics are beta too. Microsoft: beta APIs \"are subject to more frequent change.\" Re-run a beta-dependent check after a beta change before using it as evidence (design guidance).");
   sources(s, "Sources: Module 3, Unit 2 \"v1.0 versus beta\": Learn, configurationPolicies; assignmentFilters; assignment targets; Autopilot identity v1.0 and beta (Oct. 30, 2026).");
   notes(s,
-`Microsoft supports the Intune beta APIs, but says they're subject to more frequent change, and recommends version one point oh where it can be used. Three things the program relies on are beta-only today. The Settings Catalog: the workbook's Intune policy library is mostly Settings Catalog profiles, so exporting the library as code depends on beta. Assignment filters: the filter list is beta, and version one point oh can't tell you which filter an assignment uses, which is why the validation kit's filter check needs its include-beta switch. And Autopilot profiles: version one point oh lists registrations, but the profile assignment status and the profiles themselves are beta. As design guidance, re-run a beta-dependent check after each beta change before you use its result as evidence.`,
+`Microsoft supports the Intune beta APIs, but says they're subject to more frequent change, and recommends version one point oh where it can be used. Three of the things the program relies on are beta-only today, and two more come from Book 5. The Settings Catalog: the workbook's Intune policy library is mostly Settings Catalog profiles, so exporting the library as code depends on beta. Assignment filters: the filter list is beta, and version one point oh can't tell you which filter an assignment uses. The validation kit's filter check also needs its include-beta switch, to read the Settings Catalog's assignments. And Autopilot profiles: version one point oh lists registrations, but the profile assignment status and the profiles themselves are beta. The two more are compliance-policy settings, such as firewall and T P M, and Group Policy analytics. As design guidance, re-run a beta-dependent check after each beta change before you use its result as evidence.`,
   `${M} — Unit 2 "The APIs, and v1.0 versus beta": "v1.0 versus beta."`);
 }
 
@@ -310,7 +310,7 @@ endModule(SA);
   tag(s, "How");
   const l = panel(s, "Did", 0.6, 1.45, 7.0, null, HEX.navy, HEX.navyTint, "IN THIS MODULE YOU", null, [
     "Mapped Book 05's questions to Intune APIs, permissions and stage",
-    "Learned which three things are beta-only",
+    "Learned which things are beta-only",
     "Read devices and compliance status, and why the checks join on name",
     "Kept remote actions and export jobs out of the collector",
     "Ran the five checks, and saw which one depends on beta",
@@ -323,7 +323,7 @@ endModule(SA);
     "four modules, about 5 hours 55 minutes in all.");
   sources(s, "Sources: Module 3, Unit 11 \"Summary,\" \"Continue the path\"; Module 1, Unit 1 (the modules); Module 4; Training index; Intune track guide, Gate 6.");
   notes(s,
-`To sum up. You mapped the workbook's device evidence questions to Intune APIs, their least-privileged permissions and their stage. You learned which three things the program relies on are beta-only. You read managed devices and compliance status, and saw why the checks join on device name. You kept remote actions and export jobs out of the collector. And you ran the five checks, and saw which one depends on beta. To put the checks on a schedule, go to the Intune track implementation guide's Gate 6. Next is Module 4, Azure Arc through Azure Resource Manager and Resource Graph, which leaves Graph for the server estate. With it, the Microsoft Automation learning path has four modules, about five hours and fifty-five minutes in all. Modules on Teams, and on monitoring and evidence, are planned.`,
+`To sum up. You mapped the workbook's device evidence questions to Intune APIs, their least-privileged permissions and their stage. You learned which of the things the program relies on are beta-only. You read managed devices and compliance status, and saw why the checks join on device name. You kept remote actions and export jobs out of the collector. And you ran the five checks, and saw which one depends on beta. To put the checks on a schedule, go to the Intune track implementation guide's Gate 6. Next is Module 4, Azure Arc through Azure Resource Manager and Resource Graph, which leaves Graph for the server estate. With it, the Microsoft Automation learning path has four modules, about five hours and fifty-five minutes in all. Modules on Teams, and on monitoring and evidence, are planned.`,
   `${M} — Unit 11 "Summary," "Continue the path"; Module 1 — Unit 1 "Introduction" (the modules); Module 4.`);
 }
 endModule(SS);

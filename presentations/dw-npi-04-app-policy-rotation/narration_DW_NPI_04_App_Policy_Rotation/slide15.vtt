@@ -1,40 +1,40 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.412
+00:00:00.100 --> 00:00:03.437
 The rotation plan is where
 the design becomes concrete.
 
 2
-00:00:03.412 --> 00:00:06.413
+00:00:03.437 --> 00:00:06.463
 Each fictional app is at a
 different point in its life.
 
 3
-00:00:06.413 --> 00:00:10.337
+00:00:06.463 --> 00:00:10.263
 One is due and freshly approved,
 so it's renewed in Key Vault.
 
 4
-00:00:10.337 --> 00:00:12.551
+00:00:10.263 --> 00:00:12.343
 One was already renewed by the vault,
 
 5
-00:00:12.551 --> 00:00:15.575
+00:00:12.343 --> 00:00:15.187
 so the new certificate is
 attached beside the old.
 
 6
-00:00:15.575 --> 00:00:20.450
+00:00:15.187 --> 00:00:19.901
 One has been verified and has finished
 its overlap, so its old certificate goes.
 
 7
-00:00:20.450 --> 00:00:24.700
+00:00:19.901 --> 00:00:23.762
 And three apps still use secrets,
 which are flagged for replacement.
 
 8
-00:00:24.700 --> 00:00:29.900
+00:00:23.762 --> 00:00:29.060
 Apply it to the fake, run the full suite,
-and five hundred eleven tests pass.
+and five hundred sixty-seven tests pass.

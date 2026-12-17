@@ -1,87 +1,95 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.151
+00:00:00.100 --> 00:00:02.150
 Check yourself with two questions.
 
 2
-00:00:02.151 --> 00:00:06.263
+00:00:02.150 --> 00:00:06.125
 First: an account is kept
 on Kerberos, Keep Kerberos.
 
 3
-00:00:06.263 --> 00:00:07.481
+00:00:06.125 --> 00:00:07.313
 What must it have?
 
 4
-00:00:07.481 --> 00:00:11.764
+00:00:07.313 --> 00:00:11.327
 The answer is b: the authorizing
 official's acceptance,
 
 5
-00:00:11.764 --> 00:00:17.205
+00:00:11.327 --> 00:00:16.324
 an S P N owner and an end date no later
 than G 5, or the island's end of life.
 
 6
-00:00:17.205 --> 00:00:23.963
+00:00:16.324 --> 00:00:22.525
 That's Chapter 3's rule for an account
 kept on Kerberos, recorded by D oh eight;
 
 7
-00:00:23.963 --> 00:00:27.233
+00:00:22.525 --> 00:00:25.525
 a kept G M S A or D M
 S A has the same bound,
 
 8
-00:00:27.233 --> 00:00:30.988
+00:00:25.525 --> 00:00:28.825
 and needs an S P N owner
 only if it has S P N's.
 
 9
-00:00:30.988 --> 00:00:35.663
+00:00:28.825 --> 00:00:33.463
 The check enforces it with N
 P I K R B oh five and oh six.
 
 10
-00:00:35.663 --> 00:00:40.351
+00:00:33.463 --> 00:00:38.150
 Second: why would this chapter
 block a D M S A for svc webfront?
 
 11
-00:00:40.351 --> 00:00:41.499
+00:00:38.150 --> 00:00:39.525
 The answer is b.
 
 12
-00:00:41.499 --> 00:00:45.452
+00:00:39.525 --> 00:00:42.760
 The account is trusted for
 unconstrained delegation,
 
 13
-00:00:45.452 --> 00:00:50.363
+00:00:42.760 --> 00:00:47.146
 and Microsoft Learn's delegated
 managed service account documentation
 
 14
-00:00:50.363 --> 00:00:54.146
+00:00:47.146 --> 00:00:50.525
 says that stops working once
 a D M S A migration completes.
 
 15
-00:00:54.146 --> 00:00:57.922
-That's N P I K R B oh four,
-and it's why the owner kept
+00:00:50.525 --> 00:00:52.775
+That's N P I K R B oh four.
 
 16
-00:00:57.922 --> 00:01:02.261
-the account on Kerberos
-instead of planning a D M S A.
+00:00:52.775 --> 00:00:54.948
+The delegation itself is fixed first:
 
 17
-00:01:02.261 --> 00:01:04.887
-The module page has three more questions,
+00:00:54.948 --> 00:00:59.363
+move the account to constrained or
+resource-based constrained delegation.
 
 18
-00:01:04.887 --> 00:01:07.500
+00:00:59.363 --> 00:01:01.949
+It's never a reason to
+keep the account as it is.
+
+19
+00:01:01.949 --> 00:01:04.069
+The module page has three more questions,
+
+20
+00:01:04.069 --> 00:01:06.260
 each linked to the
 section that answers it.

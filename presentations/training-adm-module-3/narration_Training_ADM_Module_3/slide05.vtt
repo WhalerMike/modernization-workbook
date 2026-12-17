@@ -1,79 +1,79 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.590
+00:00:00.100 --> 00:00:05.335
 Microsoft Learn publishes five PowerShell
 samples for dynamic membership processing,
 
 2
-00:00:05.590 --> 00:00:09.558
+00:00:05.335 --> 00:00:09.084
 for an incident: when a rule change
 or a mass update starts moving
 
 3
-00:00:09.558 --> 00:00:13.675
+00:00:09.084 --> 00:00:12.975
 members you didn't intend, pause
 processing, then resume it in order.
 
 4
-00:00:13.675 --> 00:00:18.032
+00:00:12.975 --> 00:00:16.793
 Read as published on October
 thirtieth, 2026, they do a lot well:
 
 5
-00:00:18.032 --> 00:00:20.766
+00:00:16.793 --> 00:00:19.221
 pause all skips a group already paused,
 
 6
-00:00:20.766 --> 00:00:25.038
+00:00:19.221 --> 00:00:23.013
 and signs in to the chosen cloud
 with only the scopes it needs.
 
 7
-00:00:25.038 --> 00:00:26.688
+00:00:23.013 --> 00:00:24.762
 But they leave you four things.
 
 8
-00:00:26.688 --> 00:00:29.188
+00:00:24.762 --> 00:00:27.337
 Pause all records nothing
 about what it paused.
 
 9
-00:00:29.188 --> 00:00:32.236
+00:00:27.337 --> 00:00:30.218
 Resume noncritical turns
 on every paused group,
 
 10
-00:00:32.236 --> 00:00:35.588
+00:00:30.218 --> 00:00:33.387
 including one paused on
 purpose before the incident.
 
 11
-00:00:35.588 --> 00:00:41.326
+00:00:33.387 --> 00:00:38.800
 An answer the cloud prompt doesn't recognize,
 such as G C C, selects the worldwide
 
 12
-00:00:41.326 --> 00:00:46.800
+00:00:38.800 --> 00:00:43.963
 endpoint without saying so: right for G
 C C by accident, but a typo isn't caught.
 
 13
-00:00:46.800 --> 00:00:49.488
+00:00:43.963 --> 00:00:46.625
 And nothing enforces a
 wait before a resume.
 
 14
-00:00:49.488 --> 00:00:54.512
+00:00:46.625 --> 00:00:51.162
 The verdict, which is this workbook's
 guidance: use the samples as the model.
 
 15
-00:00:54.512 --> 00:00:57.393
+00:00:51.162 --> 00:00:53.875
 The runbook uses the
 manifest-based functions,
 
 16
-00:00:57.393 --> 00:01:00.938
+00:00:53.875 --> 00:00:57.220
 because during recovery the
 question is "what did we pause?"

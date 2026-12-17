@@ -10,11 +10,11 @@ Why treat a one-line rule as code? Because in this migration, access follows the
 
 ## Slide 3 — What Learn says about the engine sets the stakes
 
-What Learn says about the engine is what makes this worth the trouble. The rule language is small and precise, so a parser can follow it exactly. Comparisons ignore case, so a lower-case code still matches, and the HR side has to keep its codes clean. Processing runs one tenant at a time and can take more than a day, so a mistake doesn't undo itself quickly. The memberOf operator is a preview that ends in November, after which those groups freeze. And agents' user accounts are included unless excluded, with no documented property to exclude them yet.
+What Learn says about the engine is what makes this worth the trouble. The rule language is small and precise, so a parser can follow it exactly. Comparisons ignore case, so a lower-case code still matches, and the HR side has to keep its codes clean. Processing runs one tenant at a time and can take more than a day, so a mistake doesn't undo itself quickly. The memberOf operator was a preview that ended on November 3, 2026, so any group that still uses it is frozen. And agents' user accounts are included unless excluded, with no documented property to exclude them yet.
 
 ## Slide 4 — Which cloud: sign-in, evaluator and memberOf
 
-Which cloud you're in matters here in a quiet way. Learn's incident samples ask you for the cloud, but if they don't recognize your answer, such as GCC, they fall back to the worldwide endpoint without saying so. That's right for GCC by accident: a typo isn't caught, and nothing records which cloud the run was meant for. The chapter's code uses the same hosts but refuses a cloud name it doesn't know. Graph's own rule evaluator is a beta, delegated-only action, listed for the global service, which GCC uses. And the memberOf preview is public cloud only, which is one more reason the library doesn't use it.
+Which cloud you're in matters here in a quiet way. Learn's incident samples ask you for the cloud, but if they don't recognize your answer, such as GCC, they fall back to the worldwide endpoint without saying so. That's right for GCC by accident: a typo isn't caught, and nothing records which cloud the run was meant for. The chapter's code uses the same hosts but refuses a cloud name it doesn't know. Graph's own rule evaluator is a beta, delegated-only action, listed for the global service, which GCC uses. And the memberOf preview, which was public cloud only, has ended, which is one more reason the library doesn't use it.
 
 ## Slide 5 — What Learn gives you: syntax, and five samples
 

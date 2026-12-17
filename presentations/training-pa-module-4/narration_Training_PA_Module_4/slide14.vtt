@@ -1,84 +1,84 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.437
+00:00:00.100 --> 00:00:01.700
 The federal requirement.
 
 2
-00:00:01.437 --> 00:00:05.787
+00:00:01.700 --> 00:00:06.135
 The role files, the plan
 and the read-back are the
 
 3
-00:00:05.787 --> 00:00:09.801
+00:00:06.135 --> 00:00:10.275
 evidence for the plan's
 tasks A1.6, A2.1 and A2.2.
 
 4
-00:00:09.801 --> 00:00:15.758
+00:00:10.275 --> 00:00:16.030
 From NIST special publication eight
 hundred fifty-three they support A C six,
 
 5
-00:00:15.758 --> 00:00:21.250
+00:00:16.030 --> 00:00:21.336
 least privilege in time; A C two and
 A C three, approval before activation;
 
 6
-00:00:21.250 --> 00:00:25.625
+00:00:21.336 --> 00:00:25.562
 A C five, separation of duties;
 and A C six, enhancement five.
 
 7
-00:00:25.625 --> 00:00:30.611
+00:00:25.562 --> 00:00:30.135
 And from CISA's B O D twenty-five
 oh-one and its ScubaGear baseline:
 
 8
-00:00:30.611 --> 00:00:36.613
+00:00:30.135 --> 00:00:35.639
 M S A A D seven point four, no standing
 assignment; seven point five, provisioning
 
 9
-00:00:36.613 --> 00:00:42.800
+00:00:35.639 --> 00:00:41.312
 only through PIM; and seven point six,
 approval to activate Global Administrator.
 
 10
-00:00:42.800 --> 00:00:46.553
+00:00:41.312 --> 00:00:45.001
 The alert check's findings support
 A U six, audit record review,
 
 11
-00:00:46.553 --> 00:00:49.202
+00:00:45.001 --> 00:00:47.604
 and seven point seven
 and seven point eight,
 
 12
-00:00:49.202 --> 00:00:54.500
+00:00:47.604 --> 00:00:52.812
 the alerts on highly privileged assignments
 and on Global Administrator activation.
 
 13
-00:00:54.500 --> 00:00:57.489
+00:00:52.812 --> 00:00:55.775
 C M three and C M four, enhancement two,
 
 14
-00:00:57.489 --> 00:01:01.575
+00:00:55.775 --> 00:00:59.825
 cover the change: reviewed
 before, verified after.
 
 15
-00:01:01.575 --> 00:01:07.087
+00:00:59.825 --> 00:01:04.888
 The evidence an ISSO keeps: the role files
 and the tiers file; each wave's plan,
 
 16
-00:01:07.087 --> 00:01:11.621
+00:01:04.888 --> 00:01:09.052
 diff and before files; the apply's
 verify file and manifest; and,
 
 17
-00:01:11.621 --> 00:01:16.600
+00:01:09.052 --> 00:01:13.630
 for each conversion, the confirmed
 activations with their tickets.

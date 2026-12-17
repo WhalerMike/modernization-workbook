@@ -1,53 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.128
+00:00:00.100 --> 00:00:01.350
 Here's the target.
 
 2
-00:00:01.128 --> 00:00:04.369
+00:00:01.350 --> 00:00:04.213
 React front ends that only call A P I's.
 
 3
-00:00:04.369 --> 00:00:07.018
+00:00:04.213 --> 00:00:06.742
 A thin Node layer where
 a front end needs one,
 
 4
-00:00:07.018 --> 00:00:11.362
+00:00:06.742 --> 00:00:10.888
 and a gateway that also acts as the
 switch for incremental replacement.
 
 5
-00:00:11.362 --> 00:00:16.282
+00:00:10.888 --> 00:00:15.487
 Java and Spring Boot services that each
 publish a contract and own their data.
 
 6
-00:00:16.282 --> 00:00:18.949
+00:00:15.487 --> 00:00:18.088
 And everything in
 containers on Kubernetes.
 
 7
-00:00:18.949 --> 00:00:23.238
+00:00:18.088 --> 00:00:22.122
 These are mainstream choices with big
 labor pools and long support windows,
 
 8
-00:00:23.238 --> 00:00:26.097
+00:00:22.122 --> 00:00:24.812
 because these business
 rules will live for decades.
 
 9
-00:00:26.097 --> 00:00:29.078
+00:00:24.812 --> 00:00:27.837
 And they're the program's
 design, not a federal rule.
 
 10
-00:00:29.078 --> 00:00:33.247
+00:00:27.837 --> 00:00:31.812
 An agency built on .NET can keep
 the structure and swap the list.
 
 11
-00:00:33.247 --> 00:00:34.750
+00:00:31.812 --> 00:00:33.380
 Next, the clocks.

@@ -65,9 +65,15 @@ sponsor confirms within ten business
 days, or the agent is orphaned.
 
 14
-00:00:49.776 --> 00:00:51.737
-Two report-only policies.
+00:00:49.776 --> 00:00:55.245
+Two Conditional Access policies start in
+report-only: one blocks unapproved agents,
 
 15
-00:00:51.737 --> 00:00:54.799
+00:00:55.245 --> 00:00:59.700
+and one blocks high-risk agents, which
+B O D twenty-five oh-one requires.
+
+16
+00:00:59.700 --> 00:01:02.280
 And three kinds of drift are top priority.

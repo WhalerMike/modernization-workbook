@@ -255,46 +255,46 @@
   ],
   [
    59.087,
-   7.375,
-   "Six: must it stay a traditional account, because the service supports no managed account or relies on unconstrained delegation?"
+   9.0,
+   "Before any of this, an account trusted for unconstrained delegation is moved to constrained delegation, as Book 2 says; it's never a reason to keep an account."
   ],
   [
-   66.463,
+   68.088,
+   5.225,
+   "Six: must it stay a traditional account, because the service supports no managed account?"
+  ],
+  [
+   73.312,
    5.987,
    "Keep it on Kerberos, with the authorizing official's acceptance, an S P N owner and an end date."
   ],
   [
-   72.45,
-   8.025,
-   "That comes before the D M S A question, because unconstrained delegation stops working once a D M S A migration completes."
-  ],
-  [
-   80.475,
+   79.3,
    8.463,
    "Seven: a traditional account that needs Kerberos, with a Windows Server 2025 domain controller and every host on 2025?"
   ],
   [
-   88.938,
+   87.763,
    7.55,
    "A D M S A, through Migration B. Eight: any other case that needs Kerberos, a standalone account included?"
   ],
   [
-   96.487,
+   95.312,
    2.725,
    "A G M S A, through Migration A."
   ],
   [
-   99.213,
+   98.037,
    6.612,
    "Then question nine, for every target from five to eight: does it need Kerberos to a resource with no Entra equivalent?"
   ],
   [
-   105.825,
+   104.65,
    2.737,
    "Then it also goes on the Kerberos island list."
   ],
   [
-   108.562,
+   107.388,
    13.412,
    "This lines up with Microsoft Learn: use a G M S A unless the service doesn't support one, then a standalone account, then a user account; and you can't migrate a standalone account or a G M S A to a D M S A."
   ]
@@ -374,56 +374,56 @@
  "7": [
   [
    0.1,
-   7.675,
-   "The guide now carries a standard that every managed service account follows, from request to retirement, with the same evidence each time."
+   10.1,
+   "The workbook has a standard, on its own page beside the request forms, that every managed service account follows, from request to retirement, with the same evidence each time."
   ],
   [
-   7.725,
+   10.15,
    10.65,
    "It's the workbook's recommended standard, design guidance, which an agency adopts or changes as its own, and its rule fits in one line: machines run the steps; people decide."
   ],
   [
-   18.375,
+   20.8,
    11.113,
    "Every step a script can run, it runs: the request's checks, the plan, the Active Directory writes, the re-read that closes the ticket, the monitoring, the certifications and the evidence."
   ],
   [
-   29.488,
+   31.913,
    7.362,
    "People decide, approve in SailPoint, accept risk, and run the few steps that need Domain Admins or that delete something."
   ],
   [
-   36.85,
+   39.275,
    0.713,
    "Why?"
   ],
   [
-   37.562,
+   39.987,
    10.463,
    "nist special publication eight hundred fifty-three has enhancements written for it, automated account management, disabling accounts and automated audit, all in the Moderate baseline."
   ],
   [
-   48.025,
+   50.45,
    4.487,
    "fed-ramp's indicators name automating account management and secret management."
   ],
   [
-   52.513,
+   54.938,
    5.825,
    "sis-uh's Zero Trust Maturity Model makes automation and orchestration a cross-cutting capability."
   ],
   [
-   58.337,
+   60.763,
    7.4,
    "And a script leaves a record a person can't: the approved plan's hash, the exact call, the re-read and a hashed evidence file."
   ],
   [
-   65.737,
+   68.162,
    12.812,
    "The standard keeps automation's limits: approvals still come from people, separation of duties keeps the approver, the pipeline's owner and the person who deletes apart, and the pipeline's own identity gets the narrowest rights."
   ],
   [
-   78.55,
+   80.975,
    3.6,
    "Automation supports a requirement; the assessor decides."
   ]
@@ -816,76 +816,81 @@
   ],
   [
    4.0,
-   4.513,
-   "Unconstrained delegation stops the move: that account stays on Kerberos."
+   9.725,
+   "If it has unconstrained delegation, stop: move the account to constrained or resource-based constrained delegation first, test the application, then come back."
   ],
   [
-   8.512,
+   13.725,
+   2.587,
+   "It's never a reason to keep the account as it is."
+  ],
+  [
+   16.312,
    9.262,
    "Constrained delegation, and any back-end resource that trusted the old account, carries across to the G M S A in the same change, as a person's step."
   ],
   [
-   17.775,
+   25.575,
    8.812,
    "A5 happens in one change window, because an S P N left on the old account while the service runs as the G M S A breaks Kerberos to the service."
   ],
   [
-   26.587,
+   34.388,
    2.7,
    "Each S P N must have exactly one owner."
   ],
   [
-   29.288,
+   37.087,
    5.312,
    "Remove it from the old account, add it to the G M S A, and list it with set S P N."
   ],
   [
-   34.6,
+   42.4,
    2.138,
    "Then change the workload's identity."
   ],
   [
-   36.737,
+   44.538,
    6.338,
    "A G M S A logs on with a blank password, which Windows fills in, as Learn's Entra page says."
   ],
   [
-   43.075,
+   50.875,
    5.838,
    "For a Windows service, S C config sets the account, and the managed-account query must report true."
   ],
   [
-   48.913,
+   56.712,
    10.15,
    "A scheduled task gets a new principal with the password logon type, as Learn's assessment pages do it, and an I I S application pool gets identity type three with the blank password."
   ],
   [
-   59.062,
+   66.862,
    5.362,
    "The guide notes that Learn has no single page showing that last one end to end, so verify it."
   ],
   [
-   64.425,
+   72.225,
    7.812,
    "If the old account is vaulted in CyberArk, take each switched service off its usages in the same change, and keep the account vaulted for the rollback."
   ],
   [
-   72.237,
+   80.037,
    7.0,
    "A6 is the thirty-day parallel run: test end to end, keep the old account enabled, and watch its logons stop."
   ],
   [
-   79.237,
+   87.037,
    8.3,
    "A7 disables the old account and moves it to the holding organizational unit; Chapter 6 plans the two together, and the pipeline runs them."
   ],
   [
-   87.537,
+   95.338,
    10.15,
    "Deletion comes only after ninety days disabled with no sign-in seen, with its S P N and L D A P bind dependencies checked first, through the decommission process."
   ],
   [
-   97.688,
+   105.487,
    5.85,
    "To roll back, switch the workload back with the old password from the vault, and move the S P Ns back."
   ]

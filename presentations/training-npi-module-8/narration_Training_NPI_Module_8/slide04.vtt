@@ -1,107 +1,107 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.875
+00:00:00.100 --> 00:00:02.075
 Unit 1 is the guide's gate.
 
 2
-00:00:01.875 --> 00:00:07.293
+00:00:02.075 --> 00:00:06.832
 Its Step 5 is the program's guidance:
 build the target, give it two human owners,
 
 3
-00:00:07.293 --> 00:00:12.625
+00:00:06.832 --> 00:00:11.562
 run old and new in parallel for thirty
 days, then disable the legacy account.
 
 4
-00:00:12.625 --> 00:00:13.725
-Never delete it.
+00:00:11.562 --> 00:00:13.524
+The migration never deletes it.
 
 5
-00:00:13.725 --> 00:00:17.663
+00:00:13.524 --> 00:00:16.675
 Step 2 adds the
 prerequisites for a G M S A.
 
 6
-00:00:17.663 --> 00:00:20.919
+00:00:16.675 --> 00:00:19.579
 The forest needs one K D
 S root key, created once:
 
 7
-00:00:20.919 --> 00:00:25.117
+00:00:19.579 --> 00:00:23.323
 Microsoft Learn calls it a
 one-time operation in the forest,
 
 8
-00:00:25.117 --> 00:00:29.486
+00:00:23.323 --> 00:00:27.220
 and its page on creating the
 key says domain controllers wait
 
 9
-00:00:29.486 --> 00:00:33.513
+00:00:27.220 --> 00:00:30.812
 up to ten hours after it's created
 before they allow a G M S A.
 
 10
-00:00:33.513 --> 00:00:38.951
+00:00:30.812 --> 00:00:35.337
 And a G M S A's name must be unique
 in the forest, not just the domain.
 
 11
-00:00:38.951 --> 00:00:43.118
+00:00:35.337 --> 00:00:39.100
 Step 3's seventh step covers the
 Active Directory side of credentials:
 
 12
-00:00:43.118 --> 00:00:48.292
+00:00:39.100 --> 00:00:43.770
 Learn's guidance on securing group managed
 service accounts says Windows changes the
 
 13
-00:00:48.292 --> 00:00:50.591
+00:00:43.770 --> 00:00:45.846
 password every thirty days by default,
 
 14
-00:00:50.591 --> 00:00:54.112
+00:00:45.846 --> 00:00:49.025
 and the interval can be set only
 when the account is created.
 
 15
-00:00:54.112 --> 00:00:57.035
+00:00:49.025 --> 00:00:51.870
 The rollback for Step 5 is
 to re-enable the legacy
 
 16
-00:00:57.035 --> 00:01:00.250
+00:00:51.870 --> 00:00:55.000
 account and revert the
 application's configuration.
 
 17
-00:01:00.250 --> 00:01:03.105
+00:00:55.000 --> 00:00:57.645
 A delegated account runs
 the same thirty days:
 
 18
-00:01:03.105 --> 00:01:08.140
+00:00:57.645 --> 00:01:02.308
 Learn's overview of delegated managed
 service accounts says to wait at least two
 
 19
-00:01:08.140 --> 00:01:11.070
+00:01:02.308 --> 00:01:05.023
 ticket lifetimes, equivalent
 to fourteen days,
 
 20
-00:01:11.070 --> 00:01:13.475
+00:01:05.023 --> 00:01:07.250
 and recommends four, twenty-eight days.
 
 21
-00:01:13.475 --> 00:01:16.235
+00:01:07.250 --> 00:01:09.875
 The program's thirty
 days is its own choice,
 
 22
-00:01:16.235 --> 00:01:19.863
+00:01:09.875 --> 00:01:13.340
 longer than that, and it
 completes a migration only then.
