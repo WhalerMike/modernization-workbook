@@ -1,66 +1,61 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.512
+00:00:00.100 --> 00:00:01.687
 Here's a fair comparison.
 
 2
-00:00:01.512 --> 00:00:06.032
+00:00:01.687 --> 00:00:05.837
 On FedRAMP, Infoblox is the only
 dedicated DDI vendor with a listing,
 
 3
-00:00:06.032 --> 00:00:10.875
+00:00:05.837 --> 00:00:10.337
 though the hyperscalers' government
 clouds sit at High, a higher ceiling.
 
 4
-00:00:10.875 --> 00:00:19.125
+00:00:10.337 --> 00:00:17.313
 On FIPS 140, BlueCat leads with an active
 FIPS 140-3 certificate valid to 2029.
 
 5
-00:00:19.125 --> 00:00:22.401
-Infoblox is the only
-one with its own STIGs,
+00:00:17.313 --> 00:00:22.587
+Infoblox is the only one with its own STIGs,
+and has the broadest DNS security set.
 
 6
-00:00:22.401 --> 00:00:26.987
-a High only reference, and has
-the broadest DNS security set.
-
-7
-00:00:26.987 --> 00:00:29.475
+00:00:22.587 --> 00:00:24.775
 On automation, it has the deepest.
 
-8
-00:00:29.475 --> 00:00:35.163
+7
+00:00:24.775 --> 00:00:29.925
 DHCPv6 failover is missing everywhere
 we checked, so it's no differentiator.
 
-9
-00:00:35.163 --> 00:00:37.405
+8
+00:00:29.925 --> 00:00:32.000
 And alternatives do win in places:
 
-10
-00:00:37.405 --> 00:00:42.049
+9
+00:00:32.000 --> 00:00:36.297
 BlueCat's Micetro manages existing
 Windows and BIND servers in place,
 
-11
-00:00:42.049 --> 00:00:46.213
+10
+00:00:36.297 --> 00:00:40.150
 and a single-cloud workload may
 need no third-party plane at all.
 
-12
-00:00:46.213 --> 00:00:50.364
+11
+00:00:40.150 --> 00:00:44.266
 So the fair claim is a strong
 default for a hybrid federal estate,
 
-13
-00:00:50.364 --> 00:00:52.087
+12
+00:00:44.266 --> 00:00:45.975
 not the only viable choice.
 
-14
-00:00:52.087 --> 00:00:53.300
+13
+00:00:45.975 --> 00:00:47.230
 Now the risks.

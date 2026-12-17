@@ -1,69 +1,74 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.112
+00:00:00.100 --> 00:00:03.225
 F I P S and baseline
 content come up first,
 
 2
-00:00:03.112 --> 00:00:06.175
+00:00:03.225 --> 00:00:06.350
 and on F I P S the honest
 answer is partial.
 
 3
-00:00:06.175 --> 00:00:11.547
+00:00:06.350 --> 00:00:11.253
 Red Hat's F I P S certificates cover the
 operating system, but the current platform
 
 4
-00:00:11.547 --> 00:00:16.437
+00:00:11.253 --> 00:00:15.763
 documentation doesn't say whether the
 platform is supported in F I P S mode.
 
 5
-00:00:16.437 --> 00:00:21.138
+00:00:15.763 --> 00:00:19.874
 So treat that as unverified: ask
 Red Hat in writing, and test it.
 
 6
-00:00:21.138 --> 00:00:25.951
+00:00:19.874 --> 00:00:24.259
 Where your agency needs validated
 cryptography, the controller's host
 
 7
-00:00:25.951 --> 00:00:29.949
+00:00:24.259 --> 00:00:27.900
 runs in F I P S mode, so that
 support is what you have to confirm.
 
 8
-00:00:29.949 --> 00:00:32.579
+00:00:27.900 --> 00:00:30.405
 For the baseline, start from the C I S
 
 9
-00:00:32.579 --> 00:00:36.025
+00:00:30.405 --> 00:00:33.687
 Benchmarks and your agency's
 own C M 6 settings.
 
 10
-00:00:36.025 --> 00:00:40.602
+00:00:33.687 --> 00:00:37.793
 Red Hat ships C I S profiles with
 an Ansible playbook to apply them,
 
 11
-00:00:40.602 --> 00:00:45.263
+00:00:37.793 --> 00:00:41.975
 and community C I S roles exist too,
 as long as you review and pin them.
 
 12
-00:00:45.263 --> 00:00:48.451
+00:00:41.975 --> 00:00:45.163
 The controller's host is
 hardened like any other server.
 
 13
-00:00:48.451 --> 00:00:53.937
-A S T I G for the controller exists, but
-that's High only, an optional reference.
+00:00:45.163 --> 00:00:48.368
+A S T I G is another baseline
+an agency can choose,
 
 14
-00:00:53.937 --> 00:00:55.270
+00:00:48.368 --> 00:00:51.738
+as long as it tailors and
+tests the settings first.
+
+15
+00:00:51.738 --> 00:00:53.180
 Next, hosting.

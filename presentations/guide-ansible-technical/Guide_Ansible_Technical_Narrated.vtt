@@ -433,998 +433,1003 @@ behind a confirmation gate.
 Next, the hosts Arc can't take at all.
 
 93
-00:05:38.720 --> 00:05:44.023
+00:05:38.770 --> 00:05:43.965
 A good share of a federal estate sits
 outside Arc's support list: the Unix systems,
 
 94
-00:05:44.023 --> 00:05:46.835
+00:05:43.965 --> 00:05:46.720
 and several older Linux releases that got
 
 95
-00:05:46.835 --> 00:05:49.808
+00:05:46.720 --> 00:05:49.633
 their last new agent
 version in October 2026.
 
 96
-00:05:49.808 --> 00:05:54.145
+00:05:49.633 --> 00:05:53.319
 Those are tier two, and Ansible
 reaches them over S S H.
 
 97
-00:05:54.145 --> 00:05:55.308
+00:05:53.319 --> 00:05:54.508
 Two cautions.
 
 98
-00:05:55.308 --> 00:05:58.832
+00:05:54.508 --> 00:05:57.765
 Privilege escalation can't be
 narrowed to specific commands,
 
 99
-00:05:58.832 --> 00:06:03.532
+00:05:57.765 --> 00:06:02.108
 so that account has broad rights and has
 to be governed like a privileged identity.
 
 100
-00:06:03.532 --> 00:06:08.471
+00:06:02.108 --> 00:06:06.546
 And check mode is only a simulation, so
 each drift check should stand on its own.
 
 101
-00:06:08.471 --> 00:06:10.807
+00:06:06.546 --> 00:06:08.432
 Network gear is the easy win.
 
 102
-00:06:10.807 --> 00:06:13.388
+00:06:08.432 --> 00:06:10.852
 A read-only facts run gives you the model,
 
 103
-00:06:13.388 --> 00:06:17.220
+00:06:10.852 --> 00:06:14.445
 serial and version of every
 device, with nothing installed.
 
 104
-00:06:17.220 --> 00:06:21.132
+00:06:14.445 --> 00:06:18.110
 Where a vendor controller exists,
 it owns the configuration.
 
 105
-00:06:24.430 --> 00:06:27.364
+00:06:21.860 --> 00:06:24.794
 The remaining targets
 all follow one pattern:
 
 106
-00:06:27.364 --> 00:06:32.305
+00:06:24.794 --> 00:06:29.735
 find the tool that already owns the setting,
 and let Ansible do only what's left.
 
 107
-00:06:32.305 --> 00:06:35.269
+00:06:29.735 --> 00:06:32.699
 On VMware, the virtual
 machines can go to Arc,
 
 108
-00:06:35.269 --> 00:06:40.292
+00:06:32.699 --> 00:06:37.722
 while the hypervisor and appliances,
 which can't run an agent, are Ansible's.
 
 109
-00:06:40.292 --> 00:06:43.296
+00:06:37.722 --> 00:06:40.726
 On Infoblox, Ansible
 works through the A P I,
 
 110
-00:06:43.296 --> 00:06:46.730
+00:06:40.726 --> 00:06:44.160
 with an account scoped to
 the objects it manages.
 
 111
-00:06:46.730 --> 00:06:50.339
+00:06:44.160 --> 00:06:47.769
 On a Windows server under Arc,
 the operating system belongs
 
 112
-00:06:50.339 --> 00:06:54.168
+00:06:47.769 --> 00:06:51.598
 to machine configuration, but
 the application can be Ansible's.
 
 113
-00:06:54.168 --> 00:06:57.392
+00:06:51.598 --> 00:06:54.822
 And in the cloud, the
 provider's inventory is for
 
 114
-00:06:57.392 --> 00:07:00.368
+00:06:54.822 --> 00:06:57.798
 checking against the C
 M D B, not replacing it.
 
 115
-00:07:00.368 --> 00:07:02.580
+00:06:57.798 --> 00:07:00.010
 Next, running the platform.
 
 116
-00:07:06.330 --> 00:07:09.013
+00:07:03.760 --> 00:07:06.443
 The second module is about
 running the Automation
 
 117
-00:07:09.013 --> 00:07:12.080
+00:07:06.443 --> 00:07:09.510
 Platform somewhere a federal
 assessor will look closely.
 
 118
-00:07:12.080 --> 00:07:17.805
+00:07:09.510 --> 00:07:15.235
 The key fact is that, in almost every
 option, it's software the agency runs itself.
 
 119
-00:07:17.805 --> 00:07:20.345
+00:07:15.235 --> 00:07:17.775
 We'll cover what's
 authorized and what isn't,
 
 120
-00:07:20.345 --> 00:07:23.900
+00:07:17.775 --> 00:07:21.330
 the cryptography and hardening
 questions, where to host it,
 
 121
-00:07:23.900 --> 00:07:28.970
+00:07:21.330 --> 00:07:26.400
 the controls to switch on, and why the
 controller is an identity in its own right.
 
 122
-00:07:32.770 --> 00:07:34.657
+00:07:30.200 --> 00:07:32.087
 Start with what you're authorizing.
 
 123
-00:07:34.657 --> 00:07:39.476
+00:07:32.087 --> 00:07:36.906
 The current release has full support
 into 2027, with maintenance after that,
 
 124
-00:07:39.476 --> 00:07:42.721
+00:07:36.906 --> 00:07:40.151
 and it installs only as
 containers or on OpenShift.
 
 125
-00:07:42.721 --> 00:07:45.633
+00:07:40.151 --> 00:07:43.063
 On authorization, be careful with words.
 
 126
-00:07:45.633 --> 00:07:48.386
+00:07:43.063 --> 00:07:45.816
 The self-managed platform
 isn't a cloud service,
 
 127
-00:07:48.386 --> 00:07:53.045
+00:07:45.816 --> 00:07:50.475
 so it isn't on the FedRAMP Marketplace,
 and nobody publishes a statement about it.
 
 128
-00:07:53.045 --> 00:07:55.329
+00:07:50.475 --> 00:07:52.759
 Neither managed offering is listed either,
 
 129
-00:07:55.329 --> 00:07:58.058
+00:07:52.759 --> 00:07:55.488
 and both are published for
 commercial regions only.
 
 130
-00:07:58.058 --> 00:08:02.696
+00:07:55.488 --> 00:08:00.126
 So the workbook's recommendation, which is
 design guidance, is to run it yourself,
 
 131
-00:08:02.696 --> 00:08:06.632
+00:08:00.126 --> 00:08:04.062
 inside your own boundary, and
 authorize it like any other component.
 
 132
-00:08:06.632 --> 00:08:09.760
+00:08:04.062 --> 00:08:07.190
 Then come the two questions
 every assessor asks.
 
 133
-00:08:13.510 --> 00:08:16.572
+00:08:10.990 --> 00:08:14.115
 F I P S and baseline
 content come up first,
 
 134
-00:08:16.572 --> 00:08:19.635
+00:08:14.115 --> 00:08:17.240
 and on F I P S the honest
 answer is partial.
 
 135
-00:08:19.635 --> 00:08:25.007
+00:08:17.240 --> 00:08:22.143
 Red Hat's F I P S certificates cover the
 operating system, but the current platform
 
 136
-00:08:25.007 --> 00:08:29.897
+00:08:22.143 --> 00:08:26.653
 documentation doesn't say whether the
 platform is supported in F I P S mode.
 
 137
-00:08:29.897 --> 00:08:34.598
+00:08:26.653 --> 00:08:30.764
 So treat that as unverified: ask
 Red Hat in writing, and test it.
 
 138
-00:08:34.598 --> 00:08:39.411
+00:08:30.764 --> 00:08:35.149
 Where your agency needs validated
 cryptography, the controller's host
 
 139
-00:08:39.411 --> 00:08:43.409
+00:08:35.149 --> 00:08:38.790
 runs in F I P S mode, so that
 support is what you have to confirm.
 
 140
-00:08:43.409 --> 00:08:46.039
+00:08:38.790 --> 00:08:41.295
 For the baseline, start from the C I S
 
 141
-00:08:46.039 --> 00:08:49.485
+00:08:41.295 --> 00:08:44.577
 Benchmarks and your agency's
 own C M 6 settings.
 
 142
-00:08:49.485 --> 00:08:54.062
+00:08:44.577 --> 00:08:48.683
 Red Hat ships C I S profiles with
 an Ansible playbook to apply them,
 
 143
-00:08:54.062 --> 00:08:58.723
+00:08:48.683 --> 00:08:52.865
 and community C I S roles exist too,
 as long as you review and pin them.
 
 144
-00:08:58.723 --> 00:09:01.911
+00:08:52.865 --> 00:08:56.053
 The controller's host is
 hardened like any other server.
 
 145
-00:09:01.911 --> 00:09:07.397
-A S T I G for the controller exists, but
-that's High only, an optional reference.
+00:08:56.053 --> 00:08:59.258
+A S T I G is another baseline
+an agency can choose,
 
 146
-00:09:07.397 --> 00:09:09.030
-Next, hosting.
+00:08:59.258 --> 00:09:02.628
+as long as it tailors and
+tests the settings first.
 
 147
-00:09:12.780 --> 00:09:15.730
+00:09:02.628 --> 00:09:04.370
+Next, hosting.
+
+148
+00:09:08.120 --> 00:09:11.070
 Where the controller runs
 decides what it inherits.
 
-148
-00:09:15.730 --> 00:09:18.592
+149
+00:09:11.070 --> 00:09:13.932
 On premises puts it
 closest to the targets.
 
-149
-00:09:18.592 --> 00:09:23.148
+150
+00:09:13.932 --> 00:09:18.488
 Self-managed on cloud virtual machines
 inherits that cloud's authorization,
 
-150
-00:09:23.148 --> 00:09:25.996
+151
+00:09:18.488 --> 00:09:21.336
 checked service by service
 and region by region,
 
-151
-00:09:25.996 --> 00:09:29.555
+152
+00:09:21.336 --> 00:09:24.895
 and on an Azure virtual machine
 it can use a managed identity.
 
-152
-00:09:29.555 --> 00:09:32.924
+153
+00:09:24.895 --> 00:09:28.264
 The two managed offerings aren't
 FedRAMP-listed, and that,
 
-153
-00:09:32.924 --> 00:09:36.867
+154
+00:09:28.264 --> 00:09:32.207
 not their commercial regions, is
 what keeps them out of the default.
 
-154
-00:09:36.867 --> 00:09:39.819
+155
+00:09:32.207 --> 00:09:35.159
 One of them also erases
 job logs after thirty days,
 
-155
-00:09:39.819 --> 00:09:42.842
+156
+00:09:35.159 --> 00:09:38.182
 so you'd have to export them
 to keep your audit trail.
 
-156
-00:09:42.842 --> 00:09:47.025
+157
+00:09:38.182 --> 00:09:42.365
 And wherever it runs, the traffic
 to its targets crosses a boundary,
 
-157
-00:09:47.025 --> 00:09:50.143
+158
+00:09:42.365 --> 00:09:45.483
 so record each channel as
 an external connection.
 
-158
-00:09:50.143 --> 00:09:52.580
+159
+00:09:45.483 --> 00:09:47.920
 Now, the settings to switch on.
 
-159
-00:09:56.330 --> 00:10:00.192
+160
+00:09:51.670 --> 00:09:55.532
 Three groups of settings decide
 whether the controller is auditable.
 
-160
-00:10:00.192 --> 00:10:01.556
+161
+00:09:55.532 --> 00:09:56.896
 First, sign-in.
 
-161
-00:10:01.556 --> 00:10:05.491
+162
+00:09:56.896 --> 00:10:00.831
 Federate it to your identity provider,
 so your conditional access and
 
-162
-00:10:05.491 --> 00:10:09.630
+163
+00:10:00.831 --> 00:10:04.970
 phishing-resistant sign-in apply, and
 keep local accounts for break-glass.
 
-163
-00:10:09.630 --> 00:10:12.600
+164
+00:10:04.970 --> 00:10:07.940
 The default lifetime used
 to be a thousand years,
 
-164
-00:10:12.600 --> 00:10:15.867
+165
+00:10:07.940 --> 00:10:11.207
 and old tokens keep it, so
 revoke them when you upgrade.
 
-165
-00:10:15.867 --> 00:10:17.292
+166
+00:10:11.207 --> 00:10:12.632
 Second, logging.
 
-166
-00:10:17.292 --> 00:10:21.980
+167
+00:10:12.632 --> 00:10:17.320
 Send everything to your SIEM, and set
 the cleanup jobs to match your retention.
 
-167
-00:10:21.980 --> 00:10:23.530
+168
+00:10:17.320 --> 00:10:18.870
 Third, content.
 
-168
-00:10:23.530 --> 00:10:26.430
+169
+00:10:18.870 --> 00:10:21.770
 Hub signing is off by
 default, so turn it on.
 
-169
-00:10:26.430 --> 00:10:28.755
+170
+00:10:21.770 --> 00:10:24.095
 And project signing is the quiet hero,
 
-170
-00:10:28.755 --> 00:10:31.980
+171
+00:10:24.095 --> 00:10:27.320
 because a project that fails
 its signature won't run.
 
-171
-00:10:31.980 --> 00:10:35.317
+172
+00:10:27.320 --> 00:10:30.657
 That links the reviewed change
 to what actually executes.
 
-172
-00:10:35.317 --> 00:10:38.000
+173
+00:10:30.657 --> 00:10:33.340
 Which brings us to the controller itself.
 
-173
-00:10:41.800 --> 00:10:45.862
+174
+00:10:37.140 --> 00:10:41.202
 Think about what a controller holds:
 the keys to every host it manages.
 
-174
-00:10:45.862 --> 00:10:50.162
+175
+00:10:41.202 --> 00:10:45.502
 That's more reach than almost any
 administrator, so the workbook recommends
 
-175
-00:10:50.162 --> 00:10:54.512
+176
+00:10:45.502 --> 00:10:49.852
 treating it as a privileged non-person
 identity, and this is design guidance.
 
-176
-00:10:54.512 --> 00:10:56.474
+177
+00:10:49.852 --> 00:10:51.814
 It gets two named human owners.
 
-177
-00:10:56.474 --> 00:11:00.413
+178
+00:10:51.814 --> 00:10:55.753
 Each credential does one job,
 in one scope, and expires.
 
-178
-00:11:00.413 --> 00:11:04.199
+179
+00:10:55.753 --> 00:10:59.539
 Where you can avoid it, no secret
 is stored in the controller at all:
 
-179
-00:11:04.199 --> 00:11:07.004
+180
+00:10:59.539 --> 00:11:02.344
 use a managed identity
 first, then certificates,
 
-180
-00:11:07.004 --> 00:11:09.949
+181
+00:11:02.344 --> 00:11:05.289
 and fetch anything left from
 your vault at run time.
 
-181
-00:11:09.949 --> 00:11:13.663
+182
+00:11:05.289 --> 00:11:09.003
 Launching a job that changes
 production is a privileged action,
 
-182
-00:11:13.663 --> 00:11:16.325
+183
+00:11:09.003 --> 00:11:11.665
 logged to a person and
 reviewed every quarter.
 
-183
-00:11:16.325 --> 00:11:17.860
+184
+00:11:11.665 --> 00:11:13.200
 That's the platform.
 
-184
-00:11:21.610 --> 00:11:23.672
+185
+00:11:16.950 --> 00:11:19.012
 The third module is about proof.
 
-185
-00:11:23.672 --> 00:11:28.813
+186
+00:11:19.012 --> 00:11:24.153
 Used properly, Ansible produces evidence
 as a side effect: the playbook is a
 
-186
-00:11:28.813 --> 00:11:33.622
+187
+00:11:24.153 --> 00:11:28.962
 file in Git, the change is a pull request,
 and the run is a job with a result.
 
-187
-00:11:33.622 --> 00:11:37.647
+188
+00:11:28.962 --> 00:11:32.987
 We'll map that to the controls assessors
 test, show where the results land,
 
-188
-00:11:37.647 --> 00:11:40.750
+189
+00:11:32.987 --> 00:11:36.090
 and then walk through the
 seven ways it goes wrong.
 
-189
-00:11:44.500 --> 00:11:47.938
+190
+00:11:39.840 --> 00:11:43.278
 Assessors want five things
 from configuration management,
 
-190
-00:11:47.938 --> 00:11:50.688
+191
+00:11:43.278 --> 00:11:46.028
 and Ansible can show each
 one without extra work.
 
-191
-00:11:50.688 --> 00:11:55.037
+192
+00:11:46.028 --> 00:11:50.377
 The baseline is simply the playbook
 version, by Git commit and tag.
 
-192
-00:11:55.037 --> 00:11:58.713
+193
+00:11:50.377 --> 00:11:54.053
 Change control is the pull
 request with a required reviewer.
 
-193
-00:11:58.713 --> 00:12:03.134
+194
+00:11:54.053 --> 00:11:58.474
 The same playbook that applies settings
 can run in check mode to report drift,
 
-194
-00:12:03.134 --> 00:12:06.312
+195
+00:11:58.474 --> 00:12:01.652
 so implementation and monitoring
 come from one source.
 
-195
-00:12:06.312 --> 00:12:09.888
+196
+00:12:01.652 --> 00:12:05.228
 Removing packages you don't
 need shows least functionality.
 
-196
-00:12:09.888 --> 00:12:14.812
+197
+00:12:05.228 --> 00:12:10.152
 And because the inventory comes from the
 C M D B, Ansible never invents a host,
 
-197
-00:12:14.812 --> 00:12:19.101
+198
+00:12:10.152 --> 00:12:14.441
 and anything it couldn't reach says
 so instead of passing quietly.
 
-198
-00:12:19.101 --> 00:12:21.490
+199
+00:12:14.441 --> 00:12:16.830
 Here's where all that evidence goes.
 
-199
-00:12:25.240 --> 00:12:29.290
+200
+00:12:20.580 --> 00:12:24.630
 The rest of the evidence covers audit,
 privilege and the supply chain.
 
-200
-00:12:29.290 --> 00:12:32.515
+201
+00:12:24.630 --> 00:12:27.855
 Job records and the activity
 stream go to the SIEM.
 
-201
-00:12:32.515 --> 00:12:36.478
+202
+00:12:27.855 --> 00:12:31.818
 Least privilege comes from the
 per-purpose credentials we just covered,
 
-202
-00:12:36.478 --> 00:12:40.177
+203
+00:12:31.818 --> 00:12:35.517
 and supply chain evidence comes
 from pinned, verified collections.
 
-203
-00:12:40.177 --> 00:12:41.553
+204
+00:12:35.517 --> 00:12:36.893
 Then comes the payoff.
 
-204
-00:12:41.553 --> 00:12:46.625
+205
+00:12:36.893 --> 00:12:41.965
 Every job result goes to the program's
 evidence store in the same shape every other
 
-205
-00:12:46.625 --> 00:12:50.728
+206
+00:12:41.965 --> 00:12:46.068
 tool uses, and because the inventory
 came from the C M D B, each result
 
-206
-00:12:50.728 --> 00:12:55.353
+207
+00:12:46.068 --> 00:12:50.693
 already carries the configuration item
 number that joins it all together.
 
-207
-00:12:55.353 --> 00:12:57.270
+208
+00:12:50.693 --> 00:12:52.610
 Now, the dangers.
 
-208
-00:13:01.020 --> 00:13:04.107
+209
+00:12:56.360 --> 00:12:59.447
 Most Ansible disasters
 come from three failures.
 
-209
-00:13:04.107 --> 00:13:05.894
+210
+00:12:59.447 --> 00:13:01.234
 The first is blast radius,
 
-210
-00:13:05.894 --> 00:13:10.145
+211
+00:13:01.234 --> 00:13:05.485
 where one playbook aimed too
 wide changes every host at once.
 
-211
-00:13:10.145 --> 00:13:14.797
+212
+00:13:05.485 --> 00:13:10.137
 So run in check mode first, target
 narrowly, and change in small batches,
 
-212
-00:13:14.797 --> 00:13:18.807
+213
+00:13:10.137 --> 00:13:14.147
 where the first batch is a canary
 and a failure stops the rest.
 
-213
-00:13:18.807 --> 00:13:24.507
+214
+00:13:14.147 --> 00:13:19.847
 The second is inventory drift, where a
 hand-kept host list disagrees with reality.
 
-214
-00:13:24.507 --> 00:13:28.184
+215
+00:13:19.847 --> 00:13:23.524
 Generate the inventory from
 the C M D B on every run,
 
-215
-00:13:28.184 --> 00:13:31.233
+216
+00:13:23.524 --> 00:13:26.573
 and fail on a bad record
 rather than guess.
 
-216
-00:13:31.233 --> 00:13:33.207
+217
+00:13:26.573 --> 00:13:28.547
 The third is credential sprawl.
 
-217
-00:13:33.207 --> 00:13:37.357
+218
+00:13:28.547 --> 00:13:32.697
 Keep credentials in one controller,
 and keep secrets out of the output.
 
-218
-00:13:37.357 --> 00:13:42.033
+219
+00:13:32.697 --> 00:13:37.373
 A strict lint profile on every pull
 request makes much of this automatic.
 
-219
-00:13:42.033 --> 00:13:43.390
+220
+00:13:37.373 --> 00:13:38.730
 Four more to go.
 
-220
-00:13:47.140 --> 00:13:48.477
+221
+00:13:42.480 --> 00:13:43.817
 These four are quieter.
 
-221
-00:13:48.477 --> 00:13:52.791
+222
+00:13:43.817 --> 00:13:48.131
 Two tools on one setting flip it back
 and forth while both report success,
 
-222
-00:13:52.791 --> 00:13:57.177
+223
+00:13:48.131 --> 00:13:52.517
 and the fix is the ownership rule,
 checked inside every changing playbook.
 
-223
-00:13:57.177 --> 00:14:00.557
+224
+00:13:52.517 --> 00:13:55.897
 Public Galaxy content can
 change under you between runs,
 
-224
-00:14:00.557 --> 00:14:04.296
+225
+00:13:55.897 --> 00:13:59.636
 so pull collections from a reviewed
 source, pin exact versions,
 
-225
-00:14:04.296 --> 00:14:08.178
+226
+00:13:59.636 --> 00:14:03.518
 verify them, and keep that list as
 your software bill of materials.
 
-226
-00:14:08.178 --> 00:14:11.957
+227
+00:14:03.518 --> 00:14:07.297
 Running everything as root gives
 every mistake root's reach,
 
-227
-00:14:11.957 --> 00:14:14.527
+228
+00:14:07.297 --> 00:14:09.867
 so escalate only on
 the tasks that need it.
 
-228
-00:14:14.527 --> 00:14:19.390
+229
+00:14:09.867 --> 00:14:14.730
 And commands that report a change every
 time turn drift reports into noise.
 
-229
-00:14:19.390 --> 00:14:23.990
+230
+00:14:14.730 --> 00:14:19.330
 Run each playbook twice in test, and
 the second run should change nothing.
 
-230
-00:14:23.990 --> 00:14:26.610
+231
+00:14:19.330 --> 00:14:21.950
 Now, how to adopt all of this.
 
-231
-00:14:30.360 --> 00:14:33.460
+232
+00:14:25.700 --> 00:14:28.800
 The last module turns
 all of this into a path.
 
-232
-00:14:33.460 --> 00:14:38.798
+233
+00:14:28.800 --> 00:14:34.138
 It starts read-only and earns its way to
 enforcement, with a gate at each step.
 
-233
-00:14:38.798 --> 00:14:43.178
+234
+00:14:34.138 --> 00:14:38.518
 Then we'll open the example folder:
 the inventory every playbook reads,
 
-234
-00:14:43.178 --> 00:14:45.896
+235
+00:14:38.518 --> 00:14:41.236
 the four playbooks and
 what each one proves,
 
-235
-00:14:45.896 --> 00:14:50.190
+236
+00:14:41.236 --> 00:14:45.530
 how they're tested, and finally
 the checklist and the decisions.
 
-236
-00:14:53.940 --> 00:14:57.430
+237
+00:14:49.280 --> 00:14:52.770
 The adoption path is design
 guidance, and its point is that
 
-237
-00:14:57.430 --> 00:15:01.065
+238
+00:14:52.770 --> 00:14:56.405
 nothing gets write access until
 the read-only evidence is in.
 
-238
-00:15:01.065 --> 00:15:05.851
+239
+00:14:56.405 --> 00:15:01.191
 Phase zero is just facts, from an
 inventory built off the C M D B.
 
-239
-00:15:05.851 --> 00:15:09.202
+240
+00:15:01.191 --> 00:15:04.542
 Phase one onboards
 servers to Arc in waves.
 
-240
-00:15:09.202 --> 00:15:12.723
+241
+00:15:04.542 --> 00:15:08.063
 Phase two writes baselines
 for the tier two platforms,
 
-241
-00:15:12.723 --> 00:15:15.852
+242
+00:15:08.063 --> 00:15:11.192
 but runs them in check mode
 only, reporting drift.
 
-242
-00:15:15.852 --> 00:15:20.470
+243
+00:15:11.192 --> 00:15:15.810
 Only in phase three does anything
 get enforced, by pull request,
 
-243
-00:15:20.470 --> 00:15:25.177
+244
+00:15:15.810 --> 00:15:20.517
 canary first, on hosts Ansible
 owns, and only after two clean runs.
 
-244
-00:15:25.177 --> 00:15:31.191
+245
+00:15:20.517 --> 00:15:26.531
 And phase zero can start this week, with
 a small control node and a C M D B export.
 
-245
-00:15:31.191 --> 00:15:33.190
+246
+00:15:26.531 --> 00:15:28.530
 Now, that inventory.
 
-246
-00:15:36.940 --> 00:15:40.496
+247
+00:15:32.280 --> 00:15:35.836
 Every pattern in the examples
 depends on one file:
 
-247
-00:15:40.496 --> 00:15:43.965
+248
+00:15:35.836 --> 00:15:39.305
 the inventory script that
 reads the C M D B export.
 
-248
-00:15:43.965 --> 00:15:49.362
+249
+00:15:39.305 --> 00:15:44.702
 It turns each record's attributes into
 groups, by tier, by platform, by environment,
 
-249
-00:15:49.362 --> 00:15:52.423
+250
+00:15:44.702 --> 00:15:47.763
 and most importantly by
 configuration owner,
 
-250
-00:15:52.423 --> 00:15:56.290
+251
+00:15:47.763 --> 00:15:51.630
 so the baseline check can only
 ever see hosts Ansible owns.
 
-251
-00:15:56.290 --> 00:16:01.765
+252
+00:15:51.630 --> 00:15:57.105
 A server with no owner isn't a target at
 all; it's a finding to fix in the C M D B.
 
-252
-00:16:01.765 --> 00:16:04.706
+253
+00:15:57.105 --> 00:16:00.046
 And if the export has a
 duplicate or a missing column,
 
-253
-00:16:04.706 --> 00:16:07.990
+254
+00:16:00.046 --> 00:16:03.330
 the script stops rather than
 hand you a partial inventory.
 
-254
-00:16:07.990 --> 00:16:11.327
+255
+00:16:03.330 --> 00:16:06.667
 In production, you'd use an
 inventory plugin instead.
 
-255
-00:16:11.327 --> 00:16:13.530
+256
+00:16:06.667 --> 00:16:08.870
 Now, the playbooks themselves.
 
-256
-00:16:17.280 --> 00:16:21.918
+257
+00:16:12.620 --> 00:16:17.258
 There are four small playbooks, and each
 one proves a single idea from the guide.
 
-257
-00:16:21.918 --> 00:16:26.247
+258
+00:16:17.258 --> 00:16:21.587
 The first is the inventory feed:
 what each server actually is,
 
-258
-00:16:26.247 --> 00:16:31.356
+259
+00:16:21.587 --> 00:16:26.696
 beside what the C M D B says, with
 unreached hosts marked as not collected.
 
-259
-00:16:31.356 --> 00:16:35.368
+260
+00:16:26.696 --> 00:16:30.708
 The second is the only one that
 changes anything, and it's gated.
 
-260
-00:16:35.368 --> 00:16:39.895
+261
+00:16:30.708 --> 00:16:35.235
 Without an explicit confirmation it
 only simulates, and when it does run,
 
-261
-00:16:39.895 --> 00:16:43.367
+262
+00:16:35.235 --> 00:16:38.707
 it starts with one canary and
 stops at the first failure.
 
-262
-00:16:43.367 --> 00:16:46.529
+263
+00:16:38.707 --> 00:16:41.869
 The third is a drift check
 locked into check mode,
 
-263
-00:16:46.529 --> 00:16:48.979
+264
+00:16:41.869 --> 00:16:44.319
 so a change result simply means drift.
 
-264
-00:16:48.979 --> 00:16:52.980
+265
+00:16:44.319 --> 00:16:48.320
 And the fourth reads network and
 Infoblox facts without any agent.
 
-265
-00:16:52.980 --> 00:16:55.020
+266
+00:16:48.320 --> 00:16:50.360
 Next, how they're tested.
 
-266
-00:16:58.770 --> 00:17:01.095
+267
+00:16:54.110 --> 00:16:56.435
 The tests matter as much as the playbooks.
 
-267
-00:17:01.095 --> 00:17:05.382
+268
+00:16:56.435 --> 00:17:00.722
 Everything passes the strictest
 lint profile and a syntax check.
 
-268
-00:17:05.382 --> 00:17:08.275
+269
+00:17:00.722 --> 00:17:03.615
 A read-only checker fails
 on any ungated write,
 
-269
-00:17:08.275 --> 00:17:11.320
+270
+00:17:03.615 --> 00:17:06.660
 and its own negative tests
 prove it catches them.
 
-270
-00:17:11.320 --> 00:17:14.445
+271
+00:17:06.660 --> 00:17:09.785
 The inventory tests prove
 that bad records fail.
 
-271
-00:17:14.445 --> 00:17:16.220
+272
+00:17:09.785 --> 00:17:11.560
 But be clear about the limits.
 
-272
-00:17:16.220 --> 00:17:18.658
+273
+00:17:11.560 --> 00:17:13.998
 The tests ran on a control node only.
 
-273
-00:17:18.658 --> 00:17:22.222
+274
+00:17:13.998 --> 00:17:17.562
 The Arc, Windows, Cisco and
 Infoblox paths pass lint,
 
-274
-00:17:22.222 --> 00:17:25.108
+275
+00:17:17.562 --> 00:17:20.448
 but they haven't touched those platforms.
 
-275
-00:17:25.108 --> 00:17:30.519
+276
+00:17:20.448 --> 00:17:25.859
 And the baseline is a handful of example
 settings, not a C I S Benchmark profile.
 
-276
-00:17:30.519 --> 00:17:32.407
+277
+00:17:25.859 --> 00:17:27.747
 Treat them as illustrations.
 
-277
-00:17:32.407 --> 00:17:34.420
+278
+00:17:27.747 --> 00:17:29.760
 Next, the checklist.
 
-278
-00:17:38.170 --> 00:17:40.848
+279
+00:17:33.510 --> 00:17:36.188
 If you take one thing
 away, take the checklist,
 
-279
-00:17:40.848 --> 00:17:44.395
+280
+00:17:36.188 --> 00:17:39.735
 because it turns the whole guide
 into things you can verify.
 
-280
-00:17:44.395 --> 00:17:48.096
+281
+00:17:39.735 --> 00:17:43.436
 It runs across eight areas,
 from ownership and inventory,
 
-281
-00:17:48.096 --> 00:17:53.057
+282
+00:17:43.436 --> 00:17:48.397
 through change safety and credentials,
 to evidence and the platform itself.
 
-282
-00:17:53.057 --> 00:17:55.187
+283
+00:17:48.397 --> 00:17:50.527
 Each item is phrased as done when,
 
-283
-00:17:55.187 --> 00:17:58.420
+284
+00:17:50.527 --> 00:17:53.760
 so it works as a review gate
 rather than a reminder.
 
-284
-00:17:58.420 --> 00:17:59.945
+285
+00:17:53.760 --> 00:17:55.285
 You've seen most of it today.
 
-285
-00:17:59.945 --> 00:18:04.889
+286
+00:17:55.285 --> 00:18:00.229
 The items teams skip are the quiet ones:
 requiring a second run with no changes,
 
-286
-00:18:04.889 --> 00:18:08.133
+287
+00:18:00.229 --> 00:18:03.473
 and never counting an
 unreached host as compliant.
 
-287
-00:18:08.133 --> 00:18:10.290
+288
+00:18:03.473 --> 00:18:05.630
 Let's finish with the decisions.
 
-288
-00:18:14.040 --> 00:18:18.327
+289
+00:18:09.380 --> 00:18:13.667
 Every decision here has one owner,
 and this is design guidance.
 
-289
-00:18:18.327 --> 00:18:21.428
+290
+00:18:13.667 --> 00:18:16.768
 The C M D B owner, working
 with the platform teams,
 
-290
-00:18:21.428 --> 00:18:25.403
+291
+00:18:16.768 --> 00:18:20.743
 decides the attributes and the
 configuration owner values.
 
-291
-00:18:25.403 --> 00:18:29.677
+292
+00:18:20.743 --> 00:18:25.017
 Server infrastructure picks the
 onboarding identity and the waves.
 
-292
-00:18:29.677 --> 00:18:33.715
+293
+00:18:25.017 --> 00:18:29.055
 The CISO's configuration authority
 picks the baseline content.
 
-293
-00:18:33.715 --> 00:18:38.377
+294
+00:18:29.055 --> 00:18:33.717
 Platform owners decide when enforcement
 goes live, through change control.
 
-294
-00:18:38.377 --> 00:18:41.631
+295
+00:18:33.717 --> 00:18:36.971
 And the system owner and the
 authorizing official decide
 
-295
-00:18:41.631 --> 00:18:44.614
+296
+00:18:36.971 --> 00:18:39.954
 where the platform runs and
 how it holds credentials.
 
-296
-00:18:44.614 --> 00:18:47.705
+297
+00:18:39.954 --> 00:18:43.045
 You can start this week:
 add the owner attribute,
 
-297
-00:18:47.705 --> 00:18:50.240
+298
+00:18:43.045 --> 00:18:45.580
 build groups from it, and run facts only.
 
-298
-00:18:50.240 --> 00:18:52.502
+299
+00:18:45.580 --> 00:18:47.842
 Ansible can reach almost anything,
 
-299
-00:18:52.502 --> 00:18:56.090
+300
+00:18:47.842 --> 00:18:51.430
 so decide where it may write,
 and let the evidence follow.
 
-300
-00:18:56.090 --> 00:18:56.900
+301
+00:18:51.430 --> 00:18:52.240
 Thank you.

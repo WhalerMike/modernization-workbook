@@ -129,7 +129,7 @@ const P2 = "Part 2 — Divisions under central governance";
 After a three-minute orientation, it comes in two parts, of about thirteen and twelve minutes, in four modules you can watch on their own. Part 1 covers the platform, then the case for it: which federal requirements it answers, what its FedRAMP listing actually covers, how it compares with BlueCat, EfficientIP, Microsoft and the native cloud services, and the risks you have to manage if you choose it. Part 2 covers divisions: how a central team hands DNS, DHCP and address management to bureaus and offices, on NIOS and on Universal DDI, without losing control, and it ends with a worked example, a responsibility matrix and a rollout sequence.
 
 Two ground rules. Every fact here comes from a primary source opened on October twenty-second, 2026. And anything that is only Infoblox marketing is called a vendor claim when it appears.`,
-  "Infoblox NIOS 9.1.x and Universal DDI docs; FedRAMP Marketplace products.json; NIST CMVP; the STIG file store (High only reference); OMB and CISA publications; CIS Benchmarks list and NIST SP 800-53 CM-6 (Oct. 29, 2026); Book 08.");
+  "Infoblox NIOS 9.1.x and Universal DDI docs; FedRAMP Marketplace products.json; NIST CMVP; the STIG file store; OMB and CISA publications; CIS Benchmarks list and NIST SP 800-53 CM-6 (Oct. 29, 2026); Book 08.");
 }
 
 // ================================================================== 2 Control plane
@@ -420,12 +420,12 @@ And the built-in Reporting appliances have daily ingest caps: ten gigabytes on t
 {
   const s = divider(P1, "Module 2: Why Infoblox, and why federal needs it", "Part 1 — The platform and the case for it",
     ["Requirement → capability → Infoblox feature", "FedRAMP scope and boundary; baselines, FIPS 140, NIAP", "A fair comparison, the risks and the procurement asks"], 8,
-    "Sources: FedRAMP Marketplace; CIS Benchmarks; STIG store (High only); NIST CMVP; NIAP PCL; CISA CDM APL; NVD; CISA KEV; vendor and cloud docs.");
+    "Sources: FedRAMP Marketplace; CIS Benchmarks; STIG store; NIST CMVP; NIAP PCL; CISA CDM APL; NVD; CISA KEV; vendor and cloud docs.");
   notes(s,
 `Module 2: why Infoblox is a top recommendation, and why federal networks need what it does.
 
 We'll build the case in four steps. First, map each federal requirement to the capability it demands and to the Infoblox feature that delivers it. Second, look closely at what the FedRAMP listing covers and what stays inside the agency's own boundary. Third, compare the assurance evidence and the features against BlueCat, EfficientIP, Microsoft and the native cloud services. And fourth, lay out the risks plainly, with how to manage each one and what to ask for in the contract. A recommendation that hides its risks isn't one an authorizing official can use.`,
-  "FedRAMP Marketplace products.json; CIS Benchmarks list; STIG file store (High only reference); NIST CMVP; NIAP PCL; CISA CDM APL; NVD; CISA KEV.");
+  "FedRAMP Marketplace products.json; CIS Benchmarks list; STIG file store; NIST CMVP; NIAP PCL; CISA CDM APL; NVD; CISA KEV.");
 }
 
 // ================================================================== 12 Mapping
@@ -596,7 +596,7 @@ The bottom row is design guidance, not a rule. Mostly on premises: Option C. Hyb
   const s = content(P1, "Assurance: baselines, FIPS 140, NIAP and SP 800-81r3");
   tag(s, "What");
   table(s, "Assurance", 1.5, [2.25, 5.4], ["Check (Oct. 22, 2026)", "Infoblox status"], [
-    [{ text: "Hardening baseline" }, "No CIS Benchmark for NIOS: the agency's CM-6 settings from SP 800-81r3 and Infoblox docs. NIOS 9.x and IB 8.x DNS STIGs: optional cross-checks (High only)"],
+    [{ text: "Hardening baseline" }, "No CIS Benchmark for NIOS: the agency's CM-6 settings from SP 800-81r3 and Infoblox docs. NIOS 9.x and IB 8.x DNS STIGs: a cross-check, or the agency's choice"],
     ["FIPS 140, active", "None"],
     ["FIPS 140-2", "#4531 (hardware), #4535 (virtual): Historical since the Sept. 21, 2026 sunset; existing systems only"],
     ["FIPS 140-3", "Four modules in CMVP review or pending review (Sept. 29 – Oct. 9, 2026)"],
@@ -609,18 +609,18 @@ The bottom row is design guidance, not a rule. Mostly on premises: Option C. Hyb
     "Two of its three authors, Cricket Liu and Ross Gibson, are Infoblox employees",
     "That's influence, not an authorization: disclose it when citing 800-81r3 for Infoblox",
   ], 12.5);
-  sources(s, "Sources: CIS Benchmarks list; NIST SP 800-53 CM-6; STIG store (High only); NIST CMVP #4531, #4535, MIP list; NIAP PCL; CC Portal; CISA CDM APL; NIST SP 800-81r3.");
+  sources(s, "Sources: CIS Benchmarks list; NIST SP 800-53 CM-6; STIG store; NIST CMVP #4531, #4535, MIP list; NIAP PCL; CC Portal; CISA CDM APL; NIST SP 800-81r3.");
   notes(s,
 `Assurance evidence, checked on October twenty-second.
 
-First, the hardening baseline. For a Moderate civilian agency it's the agency's own configuration settings, under NIST SP 800-53 control CM-6, drawn from a common secure configuration it chooses. There's no CIS Benchmark for NIOS, so the settings come from NIST SP 800-81 revision 3 and Infoblox's documentation. There are product-specific checklists, an Infoblox NIOS 9.x STIG, version 1 release 1, with forty-five rules, and an Infoblox 8.x DNS STIG at version 1 release 4, with sixty-nine rules. They're High only, but they're useful cross-checks, and neither BlueCat nor EfficientIP has a vendor-specific STIG. High only marks material that applies to FedRAMP High environments, not to the Moderate civilian baseline this workbook targets.
+First, the hardening baseline. For a Moderate civilian agency it's the agency's own configuration settings, under NIST SP 800-53 control CM-6, drawn from a common secure configuration it chooses. There's no CIS Benchmark for NIOS, so the settings come from NIST SP 800-81 revision 3 and Infoblox's documentation. There are product-specific checklists, an Infoblox NIOS 9.x STIG, version 1 release 1, with forty-five rules, and an Infoblox 8.x DNS STIG at version 1 release 4, with sixty-nine rules. They're useful cross-checks, and an agency can also choose one as its baseline for the DNS settings it covers, after tailoring and testing it. Neither BlueCat nor EfficientIP has a vendor-specific STIG.
 
 FIPS 140 is the weak spot, so say it plainly. Infoblox has no active FIPS 140 certificate today. Its FIPS 140-2 certificates, 4531 for hardware and 4535 for virtual appliances, moved to the Historical list with the September 21, 2026 sunset, and NIST says Historical modules may be used for existing systems only. Four FIPS 140-3 submissions are in the CMVP queue, in review or pending review since late September and early October. Until those certificates post, a new NIOS deployment that depends on validated crypto can't cite an active certificate.
 
 NIAP: there's no current Common Criteria certificate. NIOS 9.0 has been in evaluation since August 17, 2026. Infoblox isn't on the CDM Approved Products List, and that list isn't accepting new submissions, so don't expect it to change.
 
 And a word on NIST SP 800-81 Revision 3, the Secure DNS Deployment Guide, final in March 2026. It's the best practical guide we have: Protective DNS, query logging, lease history, encrypted DNS, DNSSEC. But two of its three authors, Cricket Liu and Ross Gibson, are Infoblox employees. That's expertise and influence, not an authorization. Whenever you cite 800-81r3 in support of choosing Infoblox, disclose it.`,
-  "Center for Internet Security, CIS Benchmarks list (no NIOS benchmark; accessed Oct. 29, 2026); NIST SP 800-53 Rev. 5 CM-6 (OSCAL catalog, read Oct. 29, 2026); STIG file store, U_Infoblox_NIOS_9-x_V1R1 and U_IB_8-x_DNS_V1R4 (High only reference); NIST CMVP certificates 4531, 4535 and modules-in-process list; NIAP PCL; Common Criteria Portal; CISA CDM APL, April 2025; NIST SP 800-81r3 title page.");
+  "Center for Internet Security, CIS Benchmarks list (no NIOS benchmark; accessed Oct. 29, 2026); NIST SP 800-53 Rev. 5 CM-6 (OSCAL catalog, read Oct. 29, 2026); STIG file store, U_Infoblox_NIOS_9-x_V1R1 and U_IB_8-x_DNS_V1R4; NIST CMVP certificates 4531, 4535 and modules-in-process list; NIAP PCL; Common Criteria Portal; CISA CDM APL, April 2025; NIST SP 800-81r3 title page.");
 }
 
 // ================================================================== 15 Comparison
@@ -631,7 +631,7 @@ And a word on NIST SP 800-81 Revision 3, the Secure DNS Deployment Guide, final 
   table(s, "Compare", 1.5, [1.9, 2.1, 2.0, 1.75, 1.85, 2.55], ["Dimension", "Infoblox", "BlueCat", "EfficientIP", "Windows Server", "Azure / AWS / Google"], [
     ["FedRAMP", C("Moderate SaaS"), C("None"), C("None"), C("n/a (agency-run)"), C("High (each CSP)")],
     ["FIPS 140 active", C("None; 140-3 in review"), C("#5506, 140-3, to 2029"), C("None"), C("CNG (not re-verified)"), C("Inherit CSP")],
-    ["STIG (High only)", C("NIOS 9.x, IB 8.x DNS"), C("None"), C("None"), C("Windows DNS"), C("n/a")],
+    ["STIG", C("NIOS 9.x, IB 8.x DNS"), C("None"), C("None"), C("Windows DNS"), C("n/a")],
     ["Multi-cloud DNS", C("Route 53, Azure, Google (one console)"), C("AWS, Azure, GCP (vendor)"), C("Route 53, Azure; GCP (vendor)"), C("None"), C("Own cloud only")],
     ["DNS security", C("RPZ, TIDE, tunneling, DGA"), C("RPZ, feeds (vendor)"), C("DNS Guardian (vendor)"), C("Query policies; no feeds"), C("Firewall or policy lists; AWS adds DGA")],
     ["DHCPv6 failover", C("No (IPv4 only)"), C("Not verified"), C("Claims HA modes"), C("No (IPv4 only)"), C("n/a")],
@@ -639,7 +639,7 @@ And a word on NIST SP 800-81 Revision 3, the Secure DNS Deployment Guide, final 
   ], { fontSize: 11 });
   callout(s, "Fair", 5.35, 1.1, "FaScaleBalanced", HEX.teal, "Fair framing: ",
     "the only purpose-built DDI platform with a FedRAMP-authorized SaaS, integrated by AWS and Google. A strong default for a hybrid estate, not the only viable choice.");
-  sources(s, "Sources: FedRAMP products.json; NIST CMVP #5506; STIG store (High only); BlueCat, EfficientIP pages (vendor); Microsoft Learn; AWS, Google Cloud docs; Terraform; Ansible Galaxy.");
+  sources(s, "Sources: FedRAMP products.json; NIST CMVP #5506; STIG store; BlueCat, EfficientIP pages (vendor); Microsoft Learn; AWS, Google Cloud docs; Terraform; Ansible Galaxy.");
   notes(s,
 `A fair comparison, column by column.
 
@@ -647,7 +647,7 @@ FedRAMP: Infoblox is the only dedicated DDI vendor here with a listing, at Moder
 
 FIPS 140: BlueCat leads. It holds an active FIPS 140-3 certificate, number 5506, valid to 2029. Infoblox's is still in review, and EfficientIP has none.
 
-STIGs, a High only reference: Infoblox has two current vendor-specific STIGs; BlueCat and EfficientIP have none, and Windows DNS has its own. For a Moderate civilian agency the baseline in every column is its own CM-6 settings; a published checklist just makes them easier to write.
+STIGs: Infoblox has two current vendor-specific STIGs; BlueCat and EfficientIP have none, and Windows DNS has its own. For a Moderate civilian agency the baseline in every column is its own CM-6 settings; a published checklist just makes them easier to write.
 
 Multi-cloud DNS: Infoblox manages Route 53, Azure DNS and Google Cloud DNS from one interface. BlueCat and EfficientIP claim similar coverage on their product pages. Each cloud's native service covers only that cloud, and Windows covers none.
 
@@ -658,7 +658,7 @@ DHCPv6 failover is missing everywhere we checked, Infoblox and Windows included,
 Automation: two partner-tier Terraform providers, two Ansible collections and ServiceNow give Infoblox the deepest set. EfficientIP's Terraform provider is community tier.
 
 Where alternatives win: BlueCat's Micetro manages existing Windows and BIND servers in place, and a single-cloud workload may need no third-party plane. So the fair claim is the one on the slide: a strong default for a hybrid federal estate, not the only viable choice.`,
-  "FedRAMP Marketplace products.json; NIST CMVP certificate 5506; STIG store; BlueCat Integrity and Micetro pages, EfficientIP SOLIDserver datasheet (vendor); Microsoft Learn DNS Policies and DHCP failover; Azure DNS resolver policy; Route 53 DNS Firewall Advanced; Google Cloud response policies and DNS Armor; Terraform Registry; Ansible Galaxy. The STIG store is a High only reference.");
+  "FedRAMP Marketplace products.json; NIST CMVP certificate 5506; STIG store; BlueCat Integrity and Micetro pages, EfficientIP SOLIDserver datasheet (vendor); Microsoft Learn DNS Policies and DHCP failover; Azure DNS resolver policy; Route 53 DNS Firewall Advanced; Google Cloud response policies and DNS Armor; Terraform Registry; Ansible Galaxy. ");
 }
 
 // ================================================================== 16 Risks 1
@@ -1250,7 +1250,7 @@ srcSlide("Sources behind the orientation and Module 1", [
 ]);
 srcSlide("Sources behind Module 2 — Federal fit and risks", [
   "FedRAMP Marketplace dataset, fedramp.gov/marketplace/products.json (meta last_change Oct. 22, 2026): FR2017257053 Infoblox Government Cloud; Azure, AWS GovCloud and Google Services listings.",
-  "STIG file store (High only): U_Infoblox_NIOS_9-x_V1R1_STIG (benchmark Jul. 28, 2026); U_IB_8-x_DNS_V1R4_STIG (Sept. 30, 2026); DNS SRG V4R3.",
+  "STIG file store: U_Infoblox_NIOS_9-x_V1R1_STIG (benchmark Jul. 28, 2026); U_IB_8-x_DNS_V1R4_STIG (Sept. 30, 2026); DNS SRG V4R3.",
   "NIST CMVP: certificates #4531, #4535, #3332, #3330 (Infoblox, Historical); #5506 and #4692 (BlueCat); validated-modules search (EfficientIP, Men&Mice); Modules In Process list; FIPS 140-3 transition page.",
   "NIAP Product Compliant List (API) — Infoblox Trinzic Appliances with NIOS v9.0, In Progress; Common Criteria Portal certified and archived CSVs  ·  CISA CDM APL page and April 2025 APL workbook.",
   "NVD CVE API (keyword Infoblox): CVE-2024-37566, -37567, -36046, -36047; CVE-2025-61880, -61879  ·  CISA KEV JSON, catalog 2026.10.21 (incl. CVE-2015-5477)  ·  Infoblox Cloud release notes (NIOS-X DNS 3.8.11, 3.8.12).",

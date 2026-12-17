@@ -3,7 +3,7 @@
 // Build:  node presentations/research-ddi-requirements/build.js presentations/research-ddi-requirements/B08_DDI_Requirements.pptx
 // Every claim comes from Book 08 (docs/books/b08-ddi/, footnoted) or from primary sources checked on
 // October 22, 2026 (FedRAMP products.json, NIST CMVP, NIAP PCL, the STIG file store, CISA, OMB, vendor docs);
-// civilian hardening sources (CIS Benchmarks list, NIST NCP, NIST SP 800-53 CM-6) read October 29, 2026. STIGs are "High only".
+// civilian hardening sources (CIS Benchmarks list, NIST NCP, NIST SP 800-53 CM-6) read October 29, 2026. A STIG is one baseline an agency can choose (Book 12, Ch. 07).
 // Vendor-neutral: products appear only as examples of a requirement or as dated status facts, never ranked.
 const D = require("../_build/lib.js")({
   book: "Book 08",
@@ -351,7 +351,7 @@ Capacity is where designs fail. Microsoft measured about five percent degradatio
     ["FedRAMP listing", "The exact offering, its class (impact level) and what its scope covers"],
     ["Deployment model", "SaaS can be in FedRAMP scope; software you run sits in your boundary"],
     ["Impact level", "A Moderate certification doesn't cover High"],
-    ["Hardening guide", "A CIS Benchmark, vendor guide or NCP checklist; a STIG is High only"],
+    ["Hardening guide", "A CIS Benchmark, STIG, vendor guide or other NCP checklist"],
     ["FIPS 140-3", "An ACTIVE certificate; 140-2 certificates went historical Sept. 21, 2026", HEX.red],
     ["NIAP", "A current Common Criteria certification, or one in evaluation"],
     ["CDM APL", "Closed to new submissions; the latest list is April 2025"],
@@ -365,16 +365,16 @@ Capacity is where designs fail. Microsoft measured about five percent degradatio
     "Historical FIPS modules: \"existing systems only\"",
     "BIND: CISA added a 2015 BIND CVE to KEV on Oct. 8, 2026",
   ], 12.5);
-  sources(s, "Sources: FedRAMP Rules and Marketplace; NIST CMVP; NIAP PCL; CIS Benchmarks; NIST NCP; STIGs (High only); CISA CDM APL and KEV; Azure prices. Book 08, Ch. 03, 12.");
+  sources(s, "Sources: FedRAMP Rules and Marketplace; NIST CMVP; NIAP PCL; CIS Benchmarks; NIST NCP; STIGs; CISA CDM APL and KEV; Azure prices. Book 08, Ch. 03, 12.");
   narrate(s,
 `Before buying any DDI product, check the evidence an assessor will ask for, not the feature list.
 
 Start with FedRAMP, and read the listing's scope, not just its badge. FedRAMP certifies a specific cloud service offering. A SaaS management plane needs a certification at the right level, and the agency still authorizes its own DDI system. Software and appliances the agency runs aren't covered by any listing; they sit inside the agency's own boundary. And a Moderate certification doesn't cover High workloads.
 
-Then the hardening baseline. The agency writes its own configuration settings for the product, under NIST SP 800-53 control CM-6, so ask what they can be written from: a CIS Benchmark, the vendor's own hardening guide, or a checklist in NIST's National Checklist Program. A vendor-specific STIG, or the generic DNS security requirements guide, is High only, though a civilian agency may borrow one when it's the only published checklist for a product. High only marks material that applies to FedRAMP High environments, not to the Moderate civilian baseline this workbook targets. Ask for an active FIPS 140-3 certificate, and look up its status yourself. FIPS 140-2 certificates moved to NIST's historical list on September 21, 2026, and historical modules may be used for existing systems only. So a new deployment that relies on validated cryptography can't cite a historical certificate. Ask about NIAP. And know that CISA's CDM Approved Products List isn't accepting new submissions; the latest list is from April 2025.
+Then the hardening baseline. The agency writes its own configuration settings for the product, under NIST SP 800-53 control CM-6, so ask what they can be written from: a CIS Benchmark, a STIG, the vendor's own hardening guide, or another checklist in NIST's National Checklist Program. The agency chooses, then tailors, documents and monitors the settings. No STIG is required at Moderate, and NIST warns that settings written for military environments are generally a high-water mark for civilian agencies, so test each one first. Ask for an active FIPS 140-3 certificate, and look up its status yourself. FIPS 140-2 certificates moved to NIST's historical list on September 21, 2026, and historical modules may be used for existing systems only. So a new deployment that relies on validated cryptography can't cite a historical certificate. Ask about NIAP. And know that CISA's CDM Approved Products List isn't accepting new submissions; the latest list is from April 2025.
 
 Advisory response: does the vendor track the open-source DNS code underneath? CISA added an old BIND vulnerability to its Known Exploited Vulnerabilities catalog on October 8, 2026. And licensing: know what's metered. Azure's DNS Private Resolver bills 180 dollars a month per endpoint at list price; one DDI vendor's SaaS uses subscription tokens that expire at term end. Model three to five years.`,
-  "Book 08, Chapter 03 (FedRAMP and agency authorization), Chapter 12 — Platform Selection, Cost and Residual Risk (What the cloud-native path meters; Selection criteria; Authorization status, as the Marketplace shows it) — with verified research beyond the book: NIST CMVP program and FIPS 140-3 transition pages (140-2 certificates historical September 21, 2026; \"existing systems only\"); NIAP PCL; Center for Internet Security, CIS Benchmarks list (no NIOS benchmark), NIST SP 800-70 Rev. 5 and the National Checklist Program, and NIST SP 800-53 Rev. 5 CM-6, read October 29, 2026; the STIG file store and DNS SRG V4R3 (High only reference); CISA CDM APL page (not accepting new submissions; April 2025 list); CISA KEV catalog 2026.10.21 (CVE-2015-5477 added October 8, 2026); Infoblox Universal DDI tokens FAQ (vendor), checked October 22, 2026.");
+  "Book 08, Chapter 03 (FedRAMP and agency authorization), Chapter 12 — Platform Selection, Cost and Residual Risk (What the cloud-native path meters; Selection criteria; Authorization status, as the Marketplace shows it) — with verified research beyond the book: NIST CMVP program and FIPS 140-3 transition pages (140-2 certificates historical September 21, 2026; \"existing systems only\"); NIAP PCL; Center for Internet Security, CIS Benchmarks list (no NIOS benchmark), NIST SP 800-70 Rev. 5 and the National Checklist Program, and NIST SP 800-53 Rev. 5 CM-6, read October 29, 2026; the STIG file store and DNS SRG V4R3; CISA CDM APL page (not accepting new submissions; April 2025 list); CISA KEV catalog 2026.10.21 (CVE-2015-5477 added October 8, 2026); Infoblox Universal DDI tokens FAQ (vendor), checked October 22, 2026.");
 }
 
 // ================================================================== 9 What: status table
@@ -383,27 +383,27 @@ Advisory response: does the vendor track the open-source DNS code underneath? CI
   tag(s, "What");
   const b = table(s, "Status", 1.45, [2.35, 3.25, 2.4, 2.0, 2.15], ["Check", "Infoblox", "BlueCat", "EfficientIP", "Micetro"], [
     ["FedRAMP Marketplace", "Infoblox Government Cloud: Certified, Moderate (Class C), SaaS in AWS GovCloud; 1 agency authorization", "No listing", "No listing", "No listing"],
-    ["STIG (High only)", "NIOS 9.x V1R1 (2026); Infoblox 8.x DNS V1R4; no CIS Benchmark", "None found", "None found", "None found"],
+    ["STIG", "NIOS 9.x V1R1 (2026); Infoblox 8.x DNS V1R4; no CIS Benchmark", "None found", "None found", "None found"],
     ["Active FIPS 140 certificate", "None: 140-2 certificates historical; four 140-3 modules in NIST review", "#5506, FIPS 140-3, Level 1; sunset Aug. 2029", "None found", "None found"],
     ["NIAP / Common Criteria", "None current; NIOS 9.0 in evaluation", "Archived only (2013)", "None found", "None found"],
     ["CDM APL (April 2025)", "Not listed", "Not listed", "Not listed", "Not listed"],
   ], { fontSize: 12, minRow: 0.42 });
   callout(s, "Read", b + 0.25, Math.min(1.45, 6.5 - b - 0.25), "FaScaleBalanced", HEX.navy, "Status, not a ranking: ",
     "FedRAMP covers only vendor-run cloud services; products run inside your boundary are assessed in your own authorization. Cloud DNS services inherit their cloud's authorization. Not verified: GSA schedules, whether #5506 covers Micetro.");
-  sources(s, "Sources: FedRAMP products.json; NIST CMVP certificates and Modules In Process list; NIAP PCL; CC Portal; STIG store (High only); CIS list (Oct. 29); CISA CDM APL (April 2025). Checked Oct. 22, 2026. Book 08, Ch. 12.");
+  sources(s, "Sources: FedRAMP products.json; NIST CMVP certificates and Modules In Process list; NIAP PCL; CC Portal; STIG store; CIS list (Oct. 29); CISA CDM APL (April 2025). Checked Oct. 22, 2026. Book 08, Ch. 12.");
   narrate(s,
 `Here's what those checks returned for four DDI products on October 22, 2026. It's a status snapshot, not a ranking, and any cell can change, so confirm on the day you decide.
 
 FedRAMP. One of the four has a listing: Infoblox Government Cloud, Certified at Class C, Moderate, as SaaS in AWS GovCloud, with one agency authorization. It covers the SaaS, not on-premises NIOS appliances. BlueCat, EfficientIP and Micetro have no listing. Their products run as software or appliances inside the agency's own boundary, where the agency's authorization covers them.
 
-STIGs, a High only reference. There are vendor-specific STIGs for Infoblox: NIOS 9.x, version 1 release 1, and the 8.x DNS STIG, version 1 release 4. None was found for the other three. There's no CIS Benchmark for NIOS, so for Infoblox the STIG is the only product-specific checklist, useful as a cross-check on the agency's own settings.
+STIGs. There are vendor-specific STIGs for Infoblox: NIOS 9.x, version 1 release 1, and the 8.x DNS STIG, version 1 release 4. None was found for the other three. There's no CIS Benchmark for NIOS, so for Infoblox the STIG is the only product-specific checklist, which the agency can choose as its baseline for DNS or use as a cross-check on its own settings.
 
 FIPS 140. BlueCat holds an active FIPS 140-3 certificate, number 5506, a Level 1 software module that sunsets in August 2029. Infoblox's FIPS 140-2 certificates are now historical, and four FIPS 140-3 modules are in NIST's review queue. No certificate was found for EfficientIP or Micetro, and it wasn't verified whether BlueCat's certificate covers Micetro.
 
 NIAP. None of the four has a current certification. Infoblox's NIOS 9.0 is in evaluation, and BlueCat's entries are archived. And none appears on the April 2025 CDM list.
 
 So every candidate has a gap to close, in the contract or in a plan of action and milestones, whether that's an authorization, a hardening checklist or a validated module.`,
-  "Book 08, Chapter 12 (Authorization status, as the Marketplace shows it), Chapter 03 (FedRAMP and agency authorization) — with verified research beyond the book: FedRAMP products.json (meta last_change October 22, 2026; FR2017257053); NIST CMVP certificates #5506, #4692, #4535, #4531, #3332, #3330 and the Modules In Process list; NIAP Product Compliant List API; Common Criteria Portal certified and archived CSVs; the STIG file store (U_Infoblox_NIOS_9-x_V1R1_STIG, U_IB_8-x_DNS_V1R4_STIG; High only reference); CIS Benchmarks list, accessed October 29, 2026; CISA CDM APL April 2025, all checked October 22, 2026.");
+  "Book 08, Chapter 12 (Authorization status, as the Marketplace shows it), Chapter 03 (FedRAMP and agency authorization) — with verified research beyond the book: FedRAMP products.json (meta last_change October 22, 2026; FR2017257053); NIST CMVP certificates #5506, #4692, #4535, #4531, #3332, #3330 and the Modules In Process list; NIAP Product Compliant List API; Common Criteria Portal certified and archived CSVs; the STIG file store (U_Infoblox_NIOS_9-x_V1R1_STIG, U_IB_8-x_DNS_V1R4_STIG); CIS Benchmarks list, accessed October 29, 2026; CISA CDM APL April 2025, all checked October 22, 2026.");
 }
 
 // ================================================================== 10 Who: fenced scope
@@ -667,7 +667,7 @@ srcSlide("Sources: product evidence and vendor documentation", [
   "FedRAMP Marketplace: Infoblox Government Cloud (FR2017257053); no BlueCat, EfficientIP or Micetro listing; Azure, AWS and Google Cloud listings.",
   "NIST CMVP certificates: BlueCat #5506 (FIPS 140-3, Active) and #4692 (Historical); Infoblox #4535, #4531, #3332, #3330 (FIPS 140-2, Historical); four Infoblox FIPS 140-3 modules on the Modules In Process list; no EfficientIP or Micetro certificate.",
   "NIAP Product Compliant List (API): Infoblox Trinzic Appliances with NIOS v9.0, In Progress; archived BlueCat and Infoblox entries  ·  Common Criteria Portal certified and archived lists.",
-  "STIG file store (High only): Infoblox NIOS 9.x STIG V1R1; Infoblox 8.x DNS STIG V1R4; DNS SRG V4R3. None found for BlueCat, EfficientIP or Micetro.",
+  "STIG file store: Infoblox NIOS 9.x STIG V1R1; Infoblox 8.x DNS STIG V1R4; DNS SRG V4R3. None found for BlueCat, EfficientIP or Micetro.",
   "CIS Benchmarks list (no NIOS benchmark); NIST SP 800-70 Rev. 5 and the National Checklist Program; NIST SP 800-53 Rev. 5 CM-6; all read Oct. 29, 2026.",
   "Infoblox documentation (vendor): NIOS 9.0/9.1 admin guide (permissions, admin groups and roles, network and DNS views, extensible attributes, approval workflows, audit log, authentication, SAML, PIV, Microsoft servers, DNSSEC, DHCP failover, reporting, dnstap, WAPI); Universal DDI (access views, IP spaces, IPAM Federation, tags); Universal DDI tokens FAQ.",
   "Microsoft Learn: DHCP failover; DNS logging and diagnostics; Azure DNSSEC; DNS resolver policy; Azure Private DNS; Windows DNSSEC zone signing  ·  AWS: Route 53 DNSSEC signing; VPC IPAM and the Infoblox integration (not in GovCloud).",

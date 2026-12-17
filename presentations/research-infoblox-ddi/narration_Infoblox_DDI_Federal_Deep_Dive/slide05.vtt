@@ -1,53 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.752
+00:00:00.100 --> 00:00:04.356
 The NIOS Grid is a group of appliances
 sharing one distributed database,
 
 2
-00:00:04.752 --> 00:00:09.925
+00:00:04.356 --> 00:00:09.038
 run from a single point, the Grid Master,
 which every administrator goes through.
 
 3
-00:00:09.925 --> 00:00:14.194
+00:00:09.038 --> 00:00:13.206
 Members can be physical hardware or
 virtual appliances, singly or in
 
 4
-00:00:14.194 --> 00:00:19.212
+00:00:13.206 --> 00:00:18.163
 high-availability pairs, and they talk to
 the Grid Master over encrypted tunnels.
 
 5
-00:00:19.212 --> 00:00:21.909
+00:00:18.163 --> 00:00:20.757
 A Grid Master Candidate holds a full copy,
 
 6
-00:00:21.909 --> 00:00:26.112
+00:00:20.757 --> 00:00:24.801
 but promoting it is a manual job
 you can't do from the cloud portal.
 
 7
-00:00:26.112 --> 00:00:28.722
+00:00:24.801 --> 00:00:27.145
 The current hardware is Trinzic X6,
 
 8
-00:00:28.722 --> 00:00:33.400
+00:00:27.145 --> 00:00:31.350
 and the virtual appliances run
 on VMware and every major cloud.
 
 9
-00:00:33.400 --> 00:00:38.100
+00:00:31.350 --> 00:00:35.794
 On versions, NIOS 9.1.0
 went GA in March 2026,
 
 10
-00:00:38.100 --> 00:00:42.800
+00:00:35.794 --> 00:00:40.237
 and 9.0.6 started a
 long-term-support train.
 
 11
-00:00:42.800 --> 00:00:45.362
+00:00:40.237 --> 00:00:42.340
 Next, the cloud-managed side.

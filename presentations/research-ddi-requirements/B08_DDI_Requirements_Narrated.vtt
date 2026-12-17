@@ -427,533 +427,533 @@ with the SIEM unreachable.
 Next, buying.
 
 90
-00:06:00.770 --> 00:06:02.220
+00:06:00.820 --> 00:06:02.313
 Before buying anything,
 
 91
-00:06:02.220 --> 00:06:05.845
+00:06:02.313 --> 00:06:06.045
 check the evidence an assessor
 will ask for, not the brochure.
 
 92
-00:06:05.845 --> 00:06:10.207
+00:06:06.045 --> 00:06:10.107
 Start with FedRAMP, and read a
 listing's scope, not just its badge.
 
 93
-00:06:10.207 --> 00:06:14.472
+00:06:10.107 --> 00:06:14.142
 It covers a specific cloud offering,
 not the software or appliances
 
 94
-00:06:14.472 --> 00:06:18.583
+00:06:14.142 --> 00:06:18.032
 the agency runs itself, and Moderate
 doesn't cover High workloads.
 
 95
-00:06:18.583 --> 00:06:23.003
-Then ask what hardening guidance
-the agency's settings can come from:
+00:06:18.032 --> 00:06:22.687
+Then ask what hardening guidance the
+agency's settings can come from: a C I S
 
 96
-00:06:23.003 --> 00:06:27.345
-a C I S Benchmark, the vendor's own
-hardening guide, or a NIST checklist.
+00:06:22.687 --> 00:06:27.495
+Benchmark, a STIG, the vendor's own
+hardening guide, or another NIST checklist.
 
 97
-00:06:27.345 --> 00:06:30.283
-A STIG is High only,
-an optional reference.
+00:06:27.495 --> 00:06:30.908
+The agency chooses, then
+tailors and documents it.
 
 98
-00:06:30.283 --> 00:06:36.132
+00:06:30.908 --> 00:06:36.608
 And ask for an active FIPS 140-3
 certificate, checking its status yourself.
 
 99
-00:06:36.132 --> 00:06:42.508
+00:06:36.608 --> 00:06:42.434
 FIPS 140-2 certificates moved to NIST's
 historical list on September 21,
 
 100
-00:06:42.508 --> 00:06:45.858
+00:06:42.434 --> 00:06:45.495
 2026, so a new deployment can't cite one.
 
 101
-00:06:45.858 --> 00:06:50.446
+00:06:45.495 --> 00:06:49.295
 Ask how the vendor tracks the
 open-source DNS code underneath.
 
 102
-00:06:50.446 --> 00:06:55.107
+00:06:49.295 --> 00:06:53.633
 And understand what's metered, then
 model the cost over three to five years.
 
 103
-00:06:55.107 --> 00:06:57.130
+00:06:53.633 --> 00:06:55.740
 Here's what those checks returned.
 
 104
-00:07:00.880 --> 00:07:06.830
+00:06:59.540 --> 00:07:05.602
 Here's what those checks returned for
 four DDI products on October 22, 2026.
 
 105
-00:07:06.830 --> 00:07:10.880
+00:07:05.602 --> 00:07:09.589
 It's a snapshot, not a ranking,
 so confirm on the day you decide.
 
 106
-00:07:10.880 --> 00:07:15.297
+00:07:09.589 --> 00:07:13.798
 Only Infoblox Government Cloud has
 a FedRAMP listing, at Moderate,
 
 107
-00:07:15.297 --> 00:07:18.830
+00:07:13.798 --> 00:07:17.165
 and it covers the SaaS, not
 the on-premises appliances.
 
 108
-00:07:18.830 --> 00:07:21.955
+00:07:17.165 --> 00:07:20.053
 The others run inside the
 agency's own boundary.
 
 109
-00:07:21.955 --> 00:07:26.742
-Only Infoblox has vendor-specific
-STIGs, which are a High only reference.
+00:07:20.053 --> 00:07:25.003
+Only Infoblox has vendor-specific STIGs,
+which an agency can choose as a baseline.
 
 110
-00:07:26.742 --> 00:07:30.607
+00:07:25.003 --> 00:07:28.583
 Only BlueCat holds an active
 FIPS 140-3 certificate,
 
 111
-00:07:30.607 --> 00:07:35.280
+00:07:28.583 --> 00:07:32.914
 while Infoblox's newer modules
 are still in NIST's review queue.
 
 112
-00:07:35.280 --> 00:07:38.814
+00:07:32.914 --> 00:07:36.276
 None of the four has a
 current NIAP certification,
 
 113
-00:07:38.814 --> 00:07:41.142
+00:07:36.276 --> 00:07:38.490
 and none is on the latest CDM list.
 
 114
-00:07:41.142 --> 00:07:43.721
+00:07:38.490 --> 00:07:40.817
 So every candidate has a gap to close,
 
 115
-00:07:43.721 --> 00:07:47.417
+00:07:40.817 --> 00:07:44.152
 in the contract or in a plan
 of action and milestones.
 
 116
-00:07:47.417 --> 00:07:48.960
+00:07:44.152 --> 00:07:45.890
 Now, who runs it.
 
 117
-00:07:52.710 --> 00:07:57.992
+00:07:49.690 --> 00:07:54.964
 Now the question many agencies care about
 most: can divisions run their own DNS,
 
 118
-00:07:57.992 --> 00:08:01.648
+00:07:54.964 --> 00:07:58.615
 DHCP and IPAM without
 breaking central governance?
 
 119
-00:08:01.648 --> 00:08:06.836
+00:07:58.615 --> 00:08:03.453
 The workbook's DNS design says yes, if
 the platform supports the right model.
 
 120
-00:08:06.836 --> 00:08:12.091
+00:08:03.453 --> 00:08:08.405
 Corporate administrators see everything,
 and each division gets a fenced scope of
 
 121
-00:08:12.091 --> 00:08:14.909
+00:08:08.405 --> 00:08:11.060
 its own zones, address
 blocks and DHCP scopes,
 
 122
-00:08:14.909 --> 00:08:17.423
+00:08:11.060 --> 00:08:13.428
 with everything else denied by default.
 
 123
-00:08:17.423 --> 00:08:21.783
+00:08:13.428 --> 00:08:17.346
 In Infoblox, for example, one setting
 stops a division with access to a
 
 124
-00:08:21.783 --> 00:08:26.297
+00:08:17.346 --> 00:08:21.402
 shared zone from pointing a name into
 another division's address space.
 
 125
-00:08:26.297 --> 00:08:29.633
+00:08:21.402 --> 00:08:24.533
 Only central superusers
 create groups and roles,
 
 126
-00:08:29.633 --> 00:08:32.236
+00:08:24.533 --> 00:08:26.977
 so a division can't widen its own rights.
 
 127
-00:08:32.236 --> 00:08:35.636
+00:08:26.977 --> 00:08:30.337
 Administrators sign in with
 PIV, or single sign-on,
 
 128
-00:08:35.636 --> 00:08:38.373
+00:08:30.337 --> 00:08:33.040
 and you keep a local break-glass account.
 
 129
-00:08:38.373 --> 00:08:40.620
+00:08:33.040 --> 00:08:35.230
 So how are divisions kept apart?
 
 130
-00:08:44.370 --> 00:08:46.732
+00:08:38.980 --> 00:08:41.342
 Three constructs keep divisions apart.
 
 131
-00:08:46.732 --> 00:08:49.108
+00:08:41.342 --> 00:08:43.718
 First, separate address spaces.
 
 132
-00:08:49.108 --> 00:08:54.145
+00:08:43.718 --> 00:08:48.755
 When a lab's private range overlaps
 headquarters and renumbering isn't practical,
 
 133
-00:08:54.145 --> 00:08:59.257
+00:08:48.755 --> 00:08:53.867
 the platform needs a separate routing domain
 so the same addresses can exist twice,
 
 134
-00:08:59.257 --> 00:09:02.295
+00:08:53.867 --> 00:08:56.905
 and that division then
 needs its own DHCP servers.
 
 135
-00:09:02.295 --> 00:09:07.058
+00:08:56.905 --> 00:09:01.668
 Second, DNS views, which give
 different answers to different clients.
 
 136
-00:09:07.058 --> 00:09:09.895
+00:09:01.668 --> 00:09:04.505
 The first match wins,
 so the order matters.
 
 137
-00:09:09.895 --> 00:09:14.170
+00:09:04.505 --> 00:09:08.780
 Third, tags for ownership,
 like division or cost center.
 
 138
-00:09:14.170 --> 00:09:18.053
+00:09:08.780 --> 00:09:12.663
 They drive reports, not permissions,
 and a required tag can be
 
 139
-00:09:18.053 --> 00:09:21.858
+00:09:12.663 --> 00:09:16.468
 skipped through the API, so the
 automation has to enforce it.
 
 140
-00:09:21.858 --> 00:09:25.929
+00:09:16.468 --> 00:09:20.539
 One trap to watch: report data
 may ignore object permissions,
 
 141
-00:09:25.929 --> 00:09:28.208
+00:09:20.539 --> 00:09:22.818
 so share dashboards per division.
 
 142
-00:09:28.208 --> 00:09:30.390
+00:09:22.818 --> 00:09:25.000
 Next, change control.
 
 143
-00:09:34.140 --> 00:09:39.090
+00:09:28.750 --> 00:09:33.700
 Delegation needs change control, and the
 useful pattern is an approval workflow.
 
 144
-00:09:39.090 --> 00:09:43.345
+00:09:33.700 --> 00:09:37.955
 A division submits a change with a ticket
 number, a central group approves it,
 
 145
-00:09:43.345 --> 00:09:46.384
+00:09:37.955 --> 00:09:40.994
 and the task runs with the
 submitter's own permissions,
 
 146
-00:09:46.384 --> 00:09:49.490
+00:09:40.994 --> 00:09:44.100
 so approval can't grant rights
 the division doesn't have.
 
 147
-00:09:49.490 --> 00:09:52.665
+00:09:44.100 --> 00:09:47.275
 The weakness of any workflow
 is what goes around it.
 
 148
-00:09:52.665 --> 00:09:57.522
+00:09:47.275 --> 00:09:52.132
 In NIOS, for example, CSV imports
 and service restarts skip approval,
 
 149
-00:09:57.522 --> 00:10:01.165
+00:09:52.132 --> 00:09:55.775
 so remove import rights
 from every division group.
 
 150
-00:10:01.165 --> 00:10:05.827
+00:09:55.775 --> 00:10:00.437
 And a zone delegated to a division's own
 servers leaves the platform entirely.
 
 151
-00:10:05.827 --> 00:10:11.547
+00:10:00.437 --> 00:10:06.157
 So decide what stays central in every
 pattern: superusers, roles, approvals,
 
 152
-00:10:11.547 --> 00:10:17.728
+00:10:06.157 --> 00:10:12.338
 sign-in policy, DNSSEC keys, security policy,
 top-level address blocks, and logging.
 
 153
-00:10:17.728 --> 00:10:20.210
+00:10:12.338 --> 00:10:14.820
 Those pieces make four patterns.
 
 154
-00:10:23.960 --> 00:10:26.828
+00:10:18.570 --> 00:10:21.438
 Those pieces make four
 delegation patterns,
 
 155
-00:10:26.828 --> 00:10:30.548
+00:10:21.438 --> 00:10:25.158
 each with a cost, and they apply
 to any comparable platform.
 
 156
-00:10:30.548 --> 00:10:34.695
+00:10:25.158 --> 00:10:29.305
 Pattern A is one central platform
 with delegated admin groups:
 
 157
-00:10:34.695 --> 00:10:38.523
+00:10:29.305 --> 00:10:33.133
 one database, one audit log,
 but a risk of permission sprawl.
 
 158
-00:10:38.523 --> 00:10:42.152
+00:10:33.133 --> 00:10:36.762
 Pattern B adds division-owned
 servers inside the platform,
 
 159
-00:10:42.152 --> 00:10:46.448
+00:10:36.762 --> 00:10:41.058
 for local resilience, while signed
 zones still keep a central primary.
 
 160
-00:10:46.448 --> 00:10:49.636
+00:10:41.058 --> 00:10:44.246
 Pattern C gives a division
 its own network view,
 
 161
-00:10:49.636 --> 00:10:52.823
+00:10:44.246 --> 00:10:47.433
 the only way to hold
 overlapping address space.
 
 162
-00:10:52.823 --> 00:10:58.228
+00:10:47.433 --> 00:10:52.838
 And pattern D delegates a zone to servers
 the division runs itself: full autonomy,
 
 163
-00:10:58.228 --> 00:11:03.311
+00:10:52.838 --> 00:10:57.921
 but central loses the audit trail, policy
 coverage and signing for that zone.
 
 164
-00:11:03.311 --> 00:11:07.430
+00:10:57.921 --> 00:11:02.040
 The patterns combine, and the
 worked example uses all four.
 
 165
-00:11:11.180 --> 00:11:15.206
+00:11:05.790 --> 00:11:09.816
 Here's an illustrative design,
 not a validated configuration,
 
 166
-00:11:15.206 --> 00:11:17.417
+00:11:09.816 --> 00:11:12.027
 for an agency with four divisions.
 
 167
-00:11:17.417 --> 00:11:20.438
+00:11:12.027 --> 00:11:15.048
 Headquarters is the
 central operations team,
 
 168
-00:11:20.438 --> 00:11:25.367
+00:11:15.048 --> 00:11:19.977
 holding its own block and zone under
 pattern A, plus the central superusers.
 
 169
-00:11:25.367 --> 00:11:30.154
+00:11:19.977 --> 00:11:24.764
 A law-enforcement bureau needs confidentiality
 from the other divisions, so it
 
 170
-00:11:30.154 --> 00:11:34.868
+00:11:24.764 --> 00:11:29.478
 gets its own block, zone and servers, and
 its data stays out of shared dashboards.
 
 171
-00:11:34.868 --> 00:11:40.297
+00:11:29.478 --> 00:11:34.907
 A regional office still runs Windows DNS
 and DHCP, which the platform manages,
 
 172
-00:11:40.297 --> 00:11:44.368
+00:11:34.907 --> 00:11:38.978
 with the region's group given
 rights on those servers only.
 
 173
-00:11:44.368 --> 00:11:49.163
+00:11:38.978 --> 00:11:43.773
 And a research lab that numbered itself
 into an overlapping range gets its
 
 174
-00:11:49.163 --> 00:11:53.805
+00:11:43.773 --> 00:11:48.415
 own network view and DHCP pair, with
 its zone delegated to its own servers.
 
 175
-00:11:53.805 --> 00:11:56.240
+00:11:48.415 --> 00:11:50.850
 Then the question is who decides.
 
 176
-00:11:59.990 --> 00:12:01.290
+00:11:54.600 --> 00:11:55.900
 Who decides all this?
 
 177
-00:12:01.290 --> 00:12:05.885
+00:11:55.900 --> 00:12:00.495
 The workbook's DNS responsibility
 matrix gives one decider per row,
 
 178
-00:12:05.885 --> 00:12:08.265
+00:12:00.495 --> 00:12:02.875
 and separates deciding from doing.
 
 179
-00:12:08.265 --> 00:12:12.540
+00:12:02.875 --> 00:12:07.150
 The sponsor and CIO choose the
 platform and how divisions are scoped.
 
 180
-00:12:12.540 --> 00:12:15.950
+00:12:07.150 --> 00:12:10.560
 The authorizing official decides
 whether a cloud-delivered
 
 181
-00:12:15.950 --> 00:12:19.827
+00:12:10.560 --> 00:12:14.437
 management plane is authorized, and
 accepts the standing exceptions.
 
 182
-00:12:19.827 --> 00:12:23.664
+00:12:14.437 --> 00:12:18.274
 The CISO and ISSO set
 the control requirements.
 
 183
-00:12:23.664 --> 00:12:27.869
+00:12:18.274 --> 00:12:22.479
 And the DNS and DDI team owns the
 namespace and the address plan,
 
 184
-00:12:27.869 --> 00:12:30.133
+00:12:22.479 --> 00:12:24.743
 and approves high-impact changes,
 
 185
-00:12:30.133 --> 00:12:35.227
+00:12:24.743 --> 00:12:29.837
 while routine record changes inside a
 division's own space are pre-approved.
 
 186
-00:12:35.227 --> 00:12:40.123
+00:12:29.837 --> 00:12:34.733
 Because that team holds the most powerful
 roles, the workbook scopes its automation,
 
 187
-00:12:40.123 --> 00:12:42.919
+00:12:34.733 --> 00:12:37.529
 adds a second approver
 for the riskiest changes,
 
 188
-00:12:42.919 --> 00:12:46.420
+00:12:37.529 --> 00:12:41.030
 and keeps its privileged
 roles eligible, not standing.
 
 189
-00:12:50.170 --> 00:12:53.157
+00:12:44.780 --> 00:12:47.767
 To wrap up, the decisions and next steps.
 
 190
-00:12:53.157 --> 00:12:59.277
+00:12:47.767 --> 00:12:53.887
 The sponsor and CIO authorize one
 authoritative DDI policy plane, and the DNS and
 
 191
-00:12:59.277 --> 00:13:05.396
+00:12:53.887 --> 00:13:00.006
 DDI team settles the workbook's five DNS
 configuration decisions within 90 days.
 
 192
-00:13:05.396 --> 00:13:07.928
+00:13:00.006 --> 00:13:02.538
 Write the requirement as capabilities,
 
 193
-00:13:07.928 --> 00:13:11.382
+00:13:02.538 --> 00:13:05.992
 each mapped to its rule,
 because no rule names a product.
 
 194
-00:13:11.382 --> 00:13:16.657
+00:13:05.992 --> 00:13:11.267
 Ask every candidate for the same evidence
 pack, and record every gap with an owner.
 
 195
-00:13:16.657 --> 00:13:19.957
+00:13:11.267 --> 00:13:14.567
 Pick a delegation pattern
 per division, and pilot it,
 
 196
-00:13:19.957 --> 00:13:23.333
+00:13:14.567 --> 00:13:17.943
 ideally with one that has
 overlapping address space.
 
 197
-00:13:23.333 --> 00:13:26.470
+00:13:17.943 --> 00:13:21.080
 And size logging for
 retention, tested at peak.
 
 198
-00:13:26.470 --> 00:13:30.631
+00:13:21.080 --> 00:13:25.241
 The next step needs no award:
 list every DNS, DHCP and IPAM
 
 199
-00:13:30.631 --> 00:13:35.745
+00:13:25.241 --> 00:13:30.355
 requirement your systems inherit,
 and the evidence that would prove it.
 
 200
-00:13:35.745 --> 00:13:36.560
+00:13:30.355 --> 00:13:31.170
 Thank you.

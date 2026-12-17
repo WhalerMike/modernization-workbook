@@ -285,48 +285,48 @@
  ],
  "9": [
   [
-   0.05,
-   5.95,
+   0.1,
+   6.062,
    "Here's what those checks returned for four D D I products on October 22, 2026."
   ],
   [
-   6.0,
-   4.05,
+   6.112,
+   4.037,
    "It's a snapshot, not a ranking, so confirm on the day you decide."
   ],
   [
-   10.05,
-   7.95,
+   10.15,
+   7.575,
    "Only Infoblox Government Cloud has a fed-ramp listing, at Moderate, and it covers the SaaS, not the on-premises appliances."
   ],
   [
-   18.0,
-   3.125,
+   17.725,
+   2.888,
    "The others run inside the agency's own boundary."
   ],
   [
-   21.125,
-   4.787,
-   "Only Infoblox has vendor-specific STIGs, which are a High only reference."
+   20.613,
+   4.95,
+   "Only Infoblox has vendor-specific STIGs, which an agency can choose as a baseline."
   ],
   [
-   25.913,
-   8.537,
+   25.562,
+   7.912,
    "Only BlueCat holds an active FIPS 140-3 certificate, while Infoblox's newer modules are still in nist's review queue."
   ],
   [
-   34.45,
-   5.862,
+   33.475,
+   5.575,
    "None of the four has a current NIAP certification, and none is on the latest CDM list."
   ],
   [
-   40.312,
-   6.275,
+   39.05,
+   5.662,
    "So every candidate has a gap to close, in the contract or in a plan of action and milestones."
   ],
   [
-   46.587,
-   1.188,
+   44.712,
+   1.438,
    "Now, who runs it."
   ]
  ],
@@ -559,89 +559,89 @@
  ],
  "8": [
   [
-   0.05,
-   5.075,
+   0.1,
+   5.225,
    "Before buying anything, check the evidence an assessor will ask for, not the brochure."
   ],
   [
-   5.125,
-   4.362,
+   5.275,
+   4.112,
    "Start with fed-ramp, and read a listing's scope, not just its badge."
   ],
   [
-   9.488,
-   8.375,
+   9.387,
+   7.925,
    "It covers a specific cloud offering, not the software or appliances the agency runs itself, and Moderate doesn't cover High workloads."
   ],
   [
-   17.863,
-   8.762,
-   "Then ask what hardening guidance the agency's settings can come from: a C I S Benchmark, the vendor's own hardening guide, or a nist checklist."
+   17.312,
+   9.463,
+   "Then ask what hardening guidance the agency's settings can come from: a C I S Benchmark, a STIG, the vendor's own hardening guide, or another nist checklist."
   ],
   [
-   26.625,
-   2.938,
-   "A STIG is High only, an optional reference."
+   26.775,
+   3.413,
+   "The agency chooses, then tailors and documents it."
   ],
   [
-   29.562,
-   5.85,
+   30.188,
+   5.7,
    "And ask for an active FIPS 140-3 certificate, checking its status yourself."
   ],
   [
-   35.413,
-   9.725,
+   35.888,
+   8.887,
    "FIPS 140-2 certificates moved to nist's historical list on September 21, 2026, so a new deployment can't cite one."
   ],
   [
-   45.138,
-   4.588,
+   44.775,
+   3.8,
    "Ask how the vendor tracks the open-source D N S code underneath."
   ],
   [
-   49.725,
-   4.662,
+   48.575,
+   4.338,
    "And understand what's metered, then model the cost over three to five years."
   ],
   [
-   54.388,
-   1.675,
+   52.913,
+   1.8,
    "Here's what those checks returned."
   ]
  ],
  "10": [
   [
-   0.05,
-   8.938,
+   0.1,
+   8.925,
    "Now the question many agencies care about most: can divisions run their own D N S, DHCP and eye-pam without breaking central governance?"
   ],
   [
-   8.988,
-   5.188,
+   8.975,
+   4.888,
    "The workbook's D N S design says yes, if the platform supports the right model."
   ],
   [
-   14.175,
-   10.588,
+   13.863,
+   9.975,
    "Corporate administrators see everything, and each division gets a fenced scope of its own zones, address blocks and DHCP scopes, with everything else denied by default."
   ],
   [
-   24.762,
-   8.875,
+   23.837,
+   7.975,
    "In Infoblox, for example, one setting stops a division with access to a shared zone from pointing a name into another division's address space."
   ],
   [
-   33.638,
-   5.938,
+   31.812,
+   5.575,
    "Only central superusers create groups and roles, so a division can't widen its own rights."
   ],
   [
-   39.575,
-   6.138,
+   37.388,
+   6.062,
    "Administrators sign in with piv, or single sign-on, and you keep a local break-glass account."
   ],
   [
-   45.712,
+   43.45,
    1.887,
    "So how are divisions kept apart?"
   ]

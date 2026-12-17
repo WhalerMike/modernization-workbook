@@ -367,1126 +367,1126 @@ lapses, sync to the Windows servers stops.
 Now, the virtual appliances.
 
 78
-00:05:15.110 --> 00:05:20.860
+00:05:15.160 --> 00:05:20.798
 Virtual appliances, vNIOS,
 run on VMware, Azure and AWS.
 
 79
-00:05:20.860 --> 00:05:24.414
+00:05:20.798 --> 00:05:24.007
 On VMware, the advice is to
 leave the VM's settings alone,
 
 80
-00:05:24.414 --> 00:05:29.310
+00:05:24.007 --> 00:05:28.498
 because changing them may violate the
 licensing terms and stop it joining.
 
 81
-00:05:29.310 --> 00:05:35.667
+00:05:28.498 --> 00:05:34.710
 On Azure and AWS, high availability arrived
 in 9.0.4, with limits to plan around,
 
 82
-00:05:35.667 --> 00:05:41.923
+00:05:34.710 --> 00:05:40.823
 such as both nodes in the same region
 and zone, and no IPv6 failover.
 
 83
-00:05:41.923 --> 00:05:46.592
+00:05:40.823 --> 00:05:45.336
 Here's the gap that matters for
 government: the HA prerequisites list only
 
 84
-00:05:46.592 --> 00:05:50.112
+00:05:45.336 --> 00:05:48.741
 commercial cloud endpoints,
 with nothing for GovCloud,
 
 85
-00:05:50.112 --> 00:05:52.485
+00:05:48.741 --> 00:05:51.035
 where the program's AWS workloads run.
 
 86
-00:05:52.485 --> 00:05:57.885
+00:05:51.035 --> 00:05:55.697
 So ask Infoblox, in writing, before
 you rely on vNIOS failover there.
 
 87
-00:05:57.885 --> 00:06:03.960
+00:05:55.697 --> 00:06:01.440
 And one constraint that shapes Part 2: vNIOS
 members can't manage Microsoft servers.
 
 88
-00:06:07.710 --> 00:06:11.694
+00:06:05.190 --> 00:06:09.174
 Part 2 is the migration from
 Microsoft, and it's the longest part,
 
 89
-00:06:11.694 --> 00:06:14.223
+00:06:09.174 --> 00:06:11.703
 because it's where a mistake hurts users.
 
 90
-00:06:14.223 --> 00:06:17.640
+00:06:11.703 --> 00:06:15.120
 We'll cover managing,
 importing, signed updates,
 
 91
-00:06:17.640 --> 00:06:23.080
+00:06:15.120 --> 00:06:20.560
 the DHCP takeover and its one
 destructive trap, failover, and rollback.
 
 92
-00:06:26.830 --> 00:06:30.793
+00:06:24.310 --> 00:06:28.273
 Method A is the one the workbook's
 coexistence phase leans on:
 
 93
-00:06:30.793 --> 00:06:34.280
+00:06:28.273 --> 00:06:31.760
 manage the Windows servers
 first, then take them over.
 
 94
-00:06:34.280 --> 00:06:40.073
+00:06:31.760 --> 00:06:37.553
 Grid members manage Windows DNS and DHCP
 without an agent, read-only or read-write,
 
 95
-00:06:40.073 --> 00:06:44.655
+00:06:37.553 --> 00:06:42.135
 using a physical member with the
 Microsoft Management license.
 
 96
-00:06:44.655 --> 00:06:48.625
+00:06:42.135 --> 00:06:46.105
 Most zone types and records sync,
 but conditional forwarders don't,
 
 97
-00:06:48.625 --> 00:06:52.667
+00:06:46.105 --> 00:06:50.147
 so you still need the workbook's
 PowerShell export to recreate them.
 
 98
-00:06:52.667 --> 00:06:57.527
+00:06:50.147 --> 00:06:55.007
 A few rules bite: each Windows server
 syncs into one view, the first sync
 
 99
-00:06:57.527 --> 00:07:02.554
+00:06:55.007 --> 00:07:00.034
 belongs off-hours, and a failover
 mid-sync loses recent Grid-side changes.
 
 100
-00:07:02.554 --> 00:07:07.029
+00:07:00.034 --> 00:07:04.509
 The design guidance is to add the
 Windows servers read-only in Phase 1,
 
 101
-00:07:07.029 --> 00:07:09.855
+00:07:04.509 --> 00:07:07.335
 so the synced views
 become a live inventory.
 
 102
-00:07:09.855 --> 00:07:11.720
+00:07:07.335 --> 00:07:09.200
 Then you move the zones.
 
 103
-00:07:15.470 --> 00:07:18.095
+00:07:12.950 --> 00:07:15.575
 Method B moves zones by zone transfer.
 
 104
-00:07:18.095 --> 00:07:22.049
+00:07:15.575 --> 00:07:19.529
 You let the Windows server transfer
 each zone to the Grid Master,
 
 105
-00:07:22.049 --> 00:07:25.629
+00:07:19.529 --> 00:07:23.109
 create the same zone on NIOS,
 import it, and check the record
 
 106
-00:07:25.629 --> 00:07:29.732
+00:07:23.109 --> 00:07:27.212
 counts and answers before you
 change any delegation or forwarder.
 
 107
-00:07:29.732 --> 00:07:31.844
+00:07:27.212 --> 00:07:29.324
 That's the workbook's cutover loop.
 
 108
-00:07:31.844 --> 00:07:34.345
+00:07:29.324 --> 00:07:31.825
 The import brings in the ordinary records,
 
 109
-00:07:34.345 --> 00:07:38.988
+00:07:31.825 --> 00:07:36.468
 but recreates the zone's own name server
 and start-of-authority records rather
 
 110
-00:07:38.988 --> 00:07:43.845
+00:07:36.468 --> 00:07:41.325
 than copying them, which matches the workbook's
 rule never to migrate the zone apex.
 
 111
-00:07:43.845 --> 00:07:47.595
+00:07:41.325 --> 00:07:45.075
 Subzones come in as delegations,
 so import them separately.
 
 112
-00:07:47.595 --> 00:07:51.463
+00:07:45.075 --> 00:07:48.943
 For bulk data there's an import
 wizard, but Infoblox warns mass
 
 113
-00:07:51.463 --> 00:07:55.483
+00:07:48.943 --> 00:07:52.963
 imports can cause a service outage,
 so run them in a change window.
 
 114
-00:07:55.483 --> 00:07:58.100
+00:07:52.963 --> 00:07:55.580
 Next, Active Directory zones.
 
 115
-00:08:01.850 --> 00:08:04.903
+00:07:59.330 --> 00:08:02.383
 Active Directory zones and
 Kerberos-signed updates
 
 116
-00:08:04.903 --> 00:08:08.025
+00:08:02.383 --> 00:08:05.505
 start with a correction to
 the vendor's documentation.
 
 117
-00:08:08.025 --> 00:08:12.788
+00:08:05.505 --> 00:08:10.268
 Infoblox's page for generating
 the key file shows RC4 encryption.
 
 118
-00:08:12.788 --> 00:08:18.275
+00:08:10.268 --> 00:08:15.755
 But Microsoft's July 2026 update
 moved Kerberos RC4 protections into
 
 119
-00:08:18.275 --> 00:08:24.613
+00:08:15.755 --> 00:08:22.093
 enforcement on domain controllers, so
 generate the key file with AES 256 instead.
 
 120
-00:08:24.613 --> 00:08:30.839
+00:08:22.093 --> 00:08:28.319
 The workbook's DNS design keeps the AD
 locator zones on AD DNS by default until the
 
 121
-00:08:30.839 --> 00:08:33.069
+00:08:28.319 --> 00:08:30.549
 last domain controller goes,
 
 122
-00:08:33.069 --> 00:08:38.274
+00:08:30.549 --> 00:08:35.754
 and even then NIOS needs AES keys so
 its DHCP can send signed updates.
 
 123
-00:08:38.274 --> 00:08:42.558
+00:08:35.754 --> 00:08:40.038
 The alternative, NIOS hosting
 the AD zone itself, works,
 
 124
-00:08:42.558 --> 00:08:47.888
+00:08:40.038 --> 00:08:45.368
 but no Infoblox page names Windows
 Server 2025 domain controllers.
 
 125
-00:08:47.888 --> 00:08:50.275
+00:08:45.368 --> 00:08:47.755
 Confirm support before you take that path.
 
 126
-00:08:50.275 --> 00:08:53.050
+00:08:47.755 --> 00:08:50.530
 Now, the DHCP takeover.
 
 127
-00:08:56.800 --> 00:09:00.088
+00:08:54.280 --> 00:08:57.568
 The DHCP takeover has
 one destructive trap.
 
 128
-00:09:00.088 --> 00:09:04.882
+00:08:57.568 --> 00:09:02.362
 Infoblox documents that removing
 a managed Windows DHCP server from
 
 129
-00:09:04.882 --> 00:09:09.512
+00:09:02.362 --> 00:09:06.992
 Grid management deletes all its
 ranges, leases and fixed addresses.
 
 130
-00:09:09.512 --> 00:09:13.924
+00:09:06.992 --> 00:09:11.404
 So take the scopes over first, and
 remove the server from management last.
 
 131
-00:09:13.924 --> 00:09:17.660
+00:09:11.404 --> 00:09:15.140
 The takeover itself is a handful
 of steps that move each range
 
 132
-00:09:17.660 --> 00:09:21.175
+00:09:15.140 --> 00:09:18.655
 and fixed address from the
 Windows server to a Grid member.
 
 133
-00:09:21.175 --> 00:09:25.893
+00:09:18.655 --> 00:09:23.373
 On the client side, Windows clients keep
 renewing with the server that issued their
 
 134
-00:09:25.893 --> 00:09:30.475
+00:09:23.373 --> 00:09:27.955
 lease, so the old Windows scope has to stop
 answering, or clients keep its settings.
 
 135
-00:09:30.475 --> 00:09:34.389
+00:09:27.955 --> 00:09:31.869
 Whether a client keeps its
 address isn't documented, so,
 
 136
-00:09:34.389 --> 00:09:38.650
+00:09:31.869 --> 00:09:36.130
 as an inference, pilot one scope
 and lower lease times first.
 
 137
-00:09:38.650 --> 00:09:40.270
+00:09:36.130 --> 00:09:37.750
 Then failover.
 
 138
-00:09:44.020 --> 00:09:49.220
+00:09:41.500 --> 00:09:46.700
 DHCP failover pairs two servers,
 and at least one must be NIOS.
 
 139
-00:09:49.220 --> 00:09:53.860
+00:09:46.700 --> 00:09:51.340
 A mixed Windows and NIOS pair isn't
 offered, which is why the workbook's
 
 140
-00:09:53.860 --> 00:09:59.070
+00:09:51.340 --> 00:09:56.550
 DNS design moves both partners of a
 Windows failover relationship together.
 
 141
-00:09:59.070 --> 00:10:03.381
+00:09:56.550 --> 00:10:00.861
 Leave the default settings alone unless
 you understand the consequences,
 
 142
-00:10:03.381 --> 00:10:06.232
+00:10:00.861 --> 00:10:03.712
 and configure everything
 before you turn DHCP on.
 
 143
-00:10:06.232 --> 00:10:08.300
+00:10:03.712 --> 00:10:05.780
 One common assumption is wrong:
 
 144
-00:10:08.300 --> 00:10:12.594
+00:10:05.780 --> 00:10:10.074
 the Grid Master plays no part in
 failover; the peers talk directly.
 
 145
-00:10:12.594 --> 00:10:14.583
+00:10:10.074 --> 00:10:12.063
 IPv6 is different.
 
 146
-00:10:14.583 --> 00:10:18.838
+00:10:12.063 --> 00:10:16.318
 An IPv6 range is served by a
 single member with no failover,
 
 147
-00:10:18.838 --> 00:10:23.245
+00:10:16.318 --> 00:10:20.725
 so redundancy comes from making that
 member a high-availability pair.
 
 148
-00:10:23.245 --> 00:10:28.420
+00:10:20.725 --> 00:10:25.900
 That's not a regression, since
 Microsoft's DHCPv6 has no failover either.
 
 149
-00:10:28.420 --> 00:10:30.130
+00:10:25.900 --> 00:10:27.610
 Now, how to back out.
 
 150
-00:10:33.880 --> 00:10:35.780
+00:10:31.360 --> 00:10:33.260
 Every method needs a way back.
 
 151
-00:10:35.780 --> 00:10:40.655
+00:10:33.260 --> 00:10:38.135
 Managing read-only is easy to undo,
 because nothing on Windows changed.
 
 152
-00:10:40.655 --> 00:10:46.392
+00:10:38.135 --> 00:10:43.872
 Read-write is riskier, since switching back
 silently reverts recent Grid-side edits.
 
 153
-00:10:46.392 --> 00:10:51.262
+00:10:43.872 --> 00:10:48.742
 For zone import, the Windows zone stays
 authoritative until you change delegation,
 
 154
-00:10:51.262 --> 00:10:54.580
+00:10:48.742 --> 00:10:52.060
 so the workbook's cutover loop
 is the real rollback point.
 
 155
-00:10:54.580 --> 00:10:59.517
+00:10:52.060 --> 00:10:56.997
 For the DHCP takeover, no Infoblox
 rollback procedure was found, so,
 
 156
-00:10:59.517 --> 00:11:04.543
+00:10:56.997 --> 00:11:02.023
 as an inference, reverse the steps
 and reactivate the Windows scope.
 
 157
-00:11:04.543 --> 00:11:09.128
+00:11:02.023 --> 00:11:06.608
 The NIOS database snapshot is a quick
 undo for configuration mistakes,
 
 158
-00:11:09.128 --> 00:11:13.480
+00:11:06.608 --> 00:11:10.960
 but there's only one, and it isn't
 for migration data clients depend on.
 
 159
-00:11:13.480 --> 00:11:16.298
+00:11:10.960 --> 00:11:13.778
 Throughout, each phase
 ends with a rollback
 
 160
-00:11:16.298 --> 00:11:19.780
+00:11:13.778 --> 00:11:17.260
 point and a consistency
 test, not a calendar date.
 
 161
-00:11:23.530 --> 00:11:25.892
+00:11:21.010 --> 00:11:23.372
 Part 3 is signing and hardening.
 
 162
-00:11:25.892 --> 00:11:29.669
+00:11:23.372 --> 00:11:27.149
 We'll cover DNSSEC on NIOS,
 the hardware security module,
 
 163
-00:11:29.669 --> 00:11:34.593
+00:11:27.149 --> 00:11:32.073
 the agency's own hardening baseline,
 FIPS mode, and administrator access,
 
 164
-00:11:34.593 --> 00:11:38.560
+00:11:32.073 --> 00:11:36.040
 including two upgrade gates
 that can lock people out.
 
 165
-00:11:42.310 --> 00:11:47.323
+00:11:39.790 --> 00:11:44.803
 On a Grid, only the Grid Master
 signs, acting as a hidden primary.
 
 166
-00:11:47.323 --> 00:11:50.761
+00:11:44.803 --> 00:11:48.241
 The key rule is to set the
 parameters before you sign anything,
 
 167
-00:11:50.761 --> 00:11:52.447
+00:11:48.241 --> 00:11:49.927
 because the defaults are weak.
 
 168
-00:11:52.447 --> 00:11:58.942
+00:11:49.927 --> 00:11:56.422
 Change the algorithm from RSA with SHA-1
 to SHA-256 or an elliptic curve option,
 
 169
-00:11:58.942 --> 00:12:03.305
+00:11:56.422 --> 00:12:00.785
 and raise the zone-signing
 key from 1024 bits to 2048,
 
 170
-00:12:03.305 --> 00:12:07.161
+00:12:00.785 --> 00:12:04.641
 which matches NIST's
 guide for DNS deployment.
 
 171
-00:12:07.161 --> 00:12:11.248
+00:12:04.641 --> 00:12:08.728
 The other defaults are fine,
 including automatic key rollovers.
 
 172
-00:12:11.248 --> 00:12:14.843
+00:12:08.728 --> 00:12:12.323
 One decision to document:
 NIST prefers NSEC,
 
 173
-00:12:14.843 --> 00:12:20.535
+00:12:12.323 --> 00:12:18.015
 while NIOS defaults to NSEC3, so decide
 which you use and write it down.
 
 174
-00:12:20.535 --> 00:12:23.364
+00:12:18.015 --> 00:12:20.844
 And if you ever change a
 signed zone's algorithm,
 
 175
-00:12:23.364 --> 00:12:25.685
+00:12:20.844 --> 00:12:23.165
 add the new one before removing the old.
 
 176
-00:12:25.685 --> 00:12:27.750
+00:12:23.165 --> 00:12:25.230
 Next, the HSM.
 
 177
-00:12:31.500 --> 00:12:35.237
+00:12:28.980 --> 00:12:32.717
 The hardware security module keeps
 the signing keys off the Grid.
 
 178
-00:12:35.237 --> 00:12:38.813
+00:12:32.717 --> 00:12:36.293
 NIOS supports Thales Luna
 and Entrust nShield.
 
 179
-00:12:38.813 --> 00:12:43.023
+00:12:36.293 --> 00:12:40.503
 The important step is registering both
 the Grid Master and the candidate,
 
 180
-00:12:43.023 --> 00:12:46.474
+00:12:40.503 --> 00:12:43.954
 because the candidate becomes
 the signer after a promotion.
 
 181
-00:12:46.474 --> 00:12:49.782
+00:12:43.954 --> 00:12:47.262
 Signing moves to the HSM
 at the next key rollover,
 
 182
-00:12:49.782 --> 00:12:53.337
+00:12:47.262 --> 00:12:50.817
 not immediately, and NIOS
 never deletes keys from it.
 
 183
-00:12:53.337 --> 00:12:56.125
+00:12:50.817 --> 00:12:53.605
 Then you publish DS
 records to the parent zone.
 
 184
-00:12:56.125 --> 00:13:00.159
+00:12:53.605 --> 00:12:57.639
 If the parent is in the same
 Grid, that's automatic;
 
 185
-00:13:00.159 --> 00:13:06.512
+00:12:57.639 --> 00:13:03.992
 otherwise you export them, and, as an
 inference, submit only the SHA-256 digest.
 
 186
-00:13:06.512 --> 00:13:08.864
+00:13:03.992 --> 00:13:06.344
 For zones already signed on Windows,
 
 187
-00:13:08.864 --> 00:13:12.549
+00:13:06.344 --> 00:13:10.029
 sign on NIOS and validate before
 you stop the old signing.
 
 188
-00:13:12.549 --> 00:13:14.780
+00:13:10.029 --> 00:13:12.260
 Now, the hardening baseline.
 
 189
-00:13:18.530 --> 00:13:20.155
+00:13:16.060 --> 00:13:17.760
 How do you harden NIOS?
 
 190
-00:13:20.155 --> 00:13:23.423
+00:13:17.760 --> 00:13:20.800
 This workbook is for
 Moderate civilian agencies,
 
 191
-00:13:23.423 --> 00:13:25.655
+00:13:20.800 --> 00:13:22.910
 so the baseline is the agency's own.
 
 192
-00:13:25.655 --> 00:13:30.723
+00:13:22.910 --> 00:13:27.620
 NIST's control C M 6 has you document your
 configuration settings for each product,
 
 193
-00:13:30.723 --> 00:13:33.630
+00:13:27.620 --> 00:13:30.322
 from a common secure
 configuration you choose.
 
 194
-00:13:33.630 --> 00:13:38.709
+00:13:30.322 --> 00:13:35.079
 For most products that's a C I S
 Benchmark or the vendor's hardening guide,
 
 195
-00:13:38.709 --> 00:13:41.292
+00:13:35.079 --> 00:13:37.498
 but there's no C I S Benchmark for NIOS.
 
 196
-00:13:41.292 --> 00:13:47.030
+00:13:37.498 --> 00:13:43.072
 So write the settings from NIST's DNS
 deployment guide and Infoblox's documentation:
 
 197
-00:13:47.030 --> 00:13:51.456
+00:13:43.072 --> 00:13:47.372
 zone transfers only to named
 secondaries, with signed transfers;
 
 198
-00:13:51.456 --> 00:13:56.621
+00:13:47.372 --> 00:13:52.389
 restricted dynamic updates; authoritative
 and recursive roles kept apart;
 
 199
-00:13:56.621 --> 00:13:59.899
+00:13:52.389 --> 00:13:55.574
 a hidden primary and
 strong signing algorithms;
 
 200
-00:13:59.899 --> 00:14:04.080
+00:13:55.574 --> 00:13:59.635
 administrator sign-in with PIV or
 SAML; and DNS logs in the SIEM.
 
 201
-00:14:04.080 --> 00:14:08.137
+00:13:59.635 --> 00:14:03.396
 The STIG for NIOS 9 is the only
 product-specific checklist,
 
 202
-00:14:08.137 --> 00:14:11.518
-so it makes a useful
-cross-check, but it's High only.
+00:14:03.396 --> 00:14:08.410
+so it makes a useful cross-check, and an
+agency can choose it as its DNS baseline.
 
 203
-00:14:11.518 --> 00:14:16.180
+00:14:08.410 --> 00:14:12.660
 It covers only the appliance's
 DNS, with forty-five rules.
 
 204
-00:14:16.180 --> 00:14:18.589
+00:14:12.660 --> 00:14:14.942
 One tip from it applies to any baseline:
 
 205
-00:14:18.589 --> 00:14:22.580
+00:14:14.942 --> 00:14:18.722
 check these settings at the zone
 level, not only at the Grid level.
 
 206
-00:14:22.580 --> 00:14:24.880
+00:14:18.722 --> 00:14:21.010
 Next, FIPS mode.
 
 207
-00:14:28.630 --> 00:14:33.606
+00:14:24.760 --> 00:14:29.736
 Turning on FIPS mode is a short
 procedure built around a factory reset,
 
 208
-00:14:33.606 --> 00:14:36.780
+00:14:29.736 --> 00:14:32.910
 a longer shared secret,
 and a self-test reboot.
 
 209
-00:14:36.780 --> 00:14:40.785
+00:14:32.910 --> 00:14:36.915
 The order matters: on a high-availability
 pair, set it on each node
 
 210
-00:14:40.785 --> 00:14:45.167
+00:14:36.915 --> 00:14:41.297
 before forming the pair, and join
 special members before you enable it.
 
 211
-00:14:45.167 --> 00:14:49.842
+00:14:41.297 --> 00:14:45.972
 After an upgrade, there's one extra
 command to make Grid traffic compliant.
 
 212
-00:14:49.842 --> 00:14:51.692
+00:14:45.972 --> 00:14:47.822
 What changes is significant.
 
 213
-00:14:51.692 --> 00:14:56.486
+00:14:47.822 --> 00:14:52.616
 Only modern TLS stays on, weak algorithms
 are flagged, and portal and cloud
 
 214
-00:14:56.486 --> 00:15:01.830
+00:14:52.616 --> 00:14:57.960
 connections are disabled, and they aren't
 restored if FIPS mode is later turned off.
 
 215
-00:15:01.830 --> 00:15:04.330
+00:14:57.960 --> 00:15:00.460
 Threat updates have to
 be uploaded by hand.
 
 216
-00:15:04.330 --> 00:15:08.367
+00:15:00.460 --> 00:15:04.497
 And remember slide three: the certificates
 themselves are still pending.
 
 217
-00:15:08.367 --> 00:15:10.980
+00:15:04.497 --> 00:15:07.110
 Next, administrator access.
 
 218
-00:15:14.730 --> 00:15:20.271
+00:15:10.860 --> 00:15:16.401
 Administrators should sign in with PIV,
 checked by OCSP, or with SAML through Entra,
 
 219
-00:15:20.271 --> 00:15:24.367
+00:15:16.401 --> 00:15:20.497
 keeping the local admin as
 break-glass for directory outages.
 
 220
-00:15:24.367 --> 00:15:26.945
+00:15:20.497 --> 00:15:23.075
 Put the GUI and API on
 the management port,
 
 221
-00:15:26.945 --> 00:15:30.355
+00:15:23.075 --> 00:15:26.485
 restrict who can reach them,
 and add the consent banner.
 
 222
-00:15:30.355 --> 00:15:34.905
+00:15:26.485 --> 00:15:31.035
 Now the two gates in the 9.1.0
 upgrade that can lock people out.
 
 223
-00:15:34.905 --> 00:15:39.083
+00:15:31.035 --> 00:15:35.213
 The test upgrade fails on administrator
 usernames that don't comply,
 
 224
-00:15:39.083 --> 00:15:42.967
+00:15:35.213 --> 00:15:39.097
 and those users can't log in after
 the upgrade, so check them first.
 
 225
-00:15:42.967 --> 00:15:46.756
+00:15:39.097 --> 00:15:42.886
 And older TLS versions must be
 turned off before you upgrade.
 
 226
-00:15:46.756 --> 00:15:51.588
+00:15:42.886 --> 00:15:47.718
 For the settings baseline, the evidence
 is an authentication policy with
 
 227
-00:15:51.588 --> 00:15:56.105
+00:15:47.718 --> 00:15:52.235
 a remote service, a password policy,
 and only the agency's approved CAs.
 
 228
-00:15:56.105 --> 00:15:57.990
+00:15:52.235 --> 00:15:54.120
 That closes Part 3.
 
 229
-00:16:01.740 --> 00:16:04.528
+00:15:57.870 --> 00:16:00.658
 Part 4 is running it
 and producing evidence.
 
 230
-00:16:04.528 --> 00:16:09.713
+00:16:00.658 --> 00:16:05.843
 We'll cover upgrades and the point of no
 return, patching, backup and recovery,
 
 231
-00:16:09.713 --> 00:16:12.923
+00:16:05.843 --> 00:16:09.053
 logging, automation, and
 the whole build mapped
 
 232
-00:16:12.923 --> 00:16:16.580
+00:16:09.053 --> 00:16:12.710
 onto the workbook's DNS
 design and its six phases.
 
 233
-00:16:20.330 --> 00:16:26.268
+00:16:16.460 --> 00:16:22.398
 Upgrades follow five steps: download,
 upload, distribute, test, and upgrade.
 
 234
-00:16:26.268 --> 00:16:30.829
+00:16:22.398 --> 00:16:26.959
 The step to respect is distribution,
 because it's the point of no return.
 
 235
-00:16:30.829 --> 00:16:34.430
+00:16:26.959 --> 00:16:30.560
 It removes the ability to revert
 to the version you had before.
 
 236
-00:16:34.430 --> 00:16:37.681
+00:16:30.560 --> 00:16:33.811
 The test upgrade is
 mandatory from 9.1.0 onward,
 
 237
-00:16:37.681 --> 00:16:41.018
+00:16:33.811 --> 00:16:37.148
 and it catches data errors
 before they hurt you.
 
 238
-00:16:41.018 --> 00:16:44.645
+00:16:37.148 --> 00:16:40.775
 During the upgrade, avoid
 changing or restarting members,
 
 239
-00:16:44.645 --> 00:16:49.481
+00:16:40.775 --> 00:16:45.611
 and recreate scheduled tasks afterward,
 because a full upgrade deletes them.
 
 240
-00:16:49.481 --> 00:16:53.355
+00:16:45.611 --> 00:16:49.485
 Reverting a single member is
 possible only in a short window,
 
 241
-00:16:53.355 --> 00:16:56.842
+00:16:49.485 --> 00:16:52.972
 and reverting the whole Grid
 loses every change since.
 
 242
-00:16:56.842 --> 00:17:00.930
+00:16:52.972 --> 00:16:57.060
 As for long-term support, by
 inference the current train runs
 
 243
-00:17:00.930 --> 00:17:04.854
+00:16:57.060 --> 00:17:00.984
 to about April 2027, so confirm
 the approved federal build.
 
 244
-00:17:04.854 --> 00:17:06.520
+00:17:00.984 --> 00:17:02.650
 Next, patching.
 
 245
-00:17:10.270 --> 00:17:12.070
+00:17:06.400 --> 00:17:08.200
 Patching has a couple of catches.
 
 246
-00:17:12.070 --> 00:17:14.977
+00:17:08.200 --> 00:17:11.107
 Hotfixes go to the Grid
 Master and every member,
 
 247
-00:17:14.977 --> 00:17:18.182
+00:17:11.107 --> 00:17:14.312
 and members that join later
 need them applied again.
 
 248
-00:17:18.182 --> 00:17:22.696
+00:17:14.312 --> 00:17:18.826
 Common Criteria Grids need a different
 upgrade image, so check which one you upload.
 
 249
-00:17:22.696 --> 00:17:24.657
+00:17:18.826 --> 00:17:20.787
 The bigger point is what to watch.
 
 250
-00:17:24.657 --> 00:17:30.446
+00:17:20.787 --> 00:17:26.576
 CISA's catalog of known exploited
 vulnerabilities lists no Infoblox product,
 
 251
-00:17:30.446 --> 00:17:35.621
+00:17:26.576 --> 00:17:31.751
 but it does list an old BIND vulnerability,
 added on October eighth, 2026.
 
 252
-00:17:35.621 --> 00:17:40.922
+00:17:31.751 --> 00:17:37.052
 Because NIOS ships BIND, the program's
 patch watch covers BIND advisories too,
 
 253
-00:17:40.922 --> 00:17:45.395
+00:17:37.052 --> 00:17:41.525
 not only Infoblox's own notices,
 mapped against the release notes.
 
 254
-00:17:45.395 --> 00:17:48.060
+00:17:41.525 --> 00:17:44.190
 Next, backup and recovery.
 
 255
-00:17:51.810 --> 00:17:54.601
+00:17:47.940 --> 00:17:50.731
 Backup is off by default, so schedule it,
 
 256
-00:17:54.601 --> 00:17:59.748
+00:17:50.731 --> 00:17:55.878
 and send it by SCP rather than FTP,
 which sends credentials in clear text.
 
 257
-00:17:59.748 --> 00:18:03.422
+00:17:55.878 --> 00:17:59.552
 Back up before every
 upgrade, restore or revert.
 
 258
-00:18:03.422 --> 00:18:08.743
+00:17:59.552 --> 00:18:04.873
 Restoring has a wrinkle: SCP isn't listed
 as a restore source, so, as an inference,
 
 259
-00:18:08.743 --> 00:18:14.147
+00:18:04.873 --> 00:18:10.277
 copy backups back to the management
 system and rehearse restoring from there.
 
 260
-00:18:14.147 --> 00:18:18.285
+00:18:10.277 --> 00:18:14.415
 Losing the Grid Master means promoting
 the candidate from its console.
 
 261
-00:18:18.285 --> 00:18:23.251
+00:18:14.415 --> 00:18:19.381
 Notify members one at a time, which
 Infoblox says can minimize DNS outages,
 
 262
-00:18:23.251 --> 00:18:26.182
+00:18:19.381 --> 00:18:22.312
 then confirm every member has reconnected,
 
 263
-00:18:26.182 --> 00:18:31.148
+00:18:22.312 --> 00:18:27.278
 and update anything that pointed at
 the old Grid Master, including the HSM.
 
 264
-00:18:31.148 --> 00:18:35.236
+00:18:27.278 --> 00:18:31.366
 Written down, those steps are your
 documented promotion procedure.
 
 265
-00:18:35.236 --> 00:18:36.720
+00:18:31.366 --> 00:18:32.850
 Next, logging.
 
 266
-00:18:40.470 --> 00:18:42.483
+00:18:36.600 --> 00:18:38.613
 Logging is where the evidence comes from.
 
 267
-00:18:42.483 --> 00:18:48.058
+00:18:38.613 --> 00:18:44.188
 Send syslog to external servers over
 secure TCP, use the detailed audit log,
 
 268
-00:18:48.058 --> 00:18:53.095
+00:18:44.188 --> 00:18:49.225
 which also records API calls, and
 copy the audit log to syslog as well.
 
 269
-00:18:53.095 --> 00:18:57.477
+00:18:49.225 --> 00:18:53.607
 Be careful with full DNS query
 logging, because Infoblox warns it
 
 270
-00:18:57.477 --> 00:19:02.183
+00:18:53.607 --> 00:18:58.313
 significantly affects performance,
 so use capture or dnstap instead.
 
 271
-00:19:02.183 --> 00:19:07.132
+00:18:58.313 --> 00:19:03.262
 DHCP lease history is what ties an
 address to a device at a point in time.
 
 272
-00:19:07.132 --> 00:19:12.569
+00:19:03.262 --> 00:19:08.699
 On a FIPS Grid, the portal-managed
 Data Connector is likely unavailable,
 
 273
-00:19:12.569 --> 00:19:15.794
+00:19:08.699 --> 00:19:11.924
 as an inference, so rely
 on syslog or dnstap.
 
 274
-00:19:15.794 --> 00:19:17.778
+00:19:11.924 --> 00:19:13.908
 And the SIEM is the system of record,
 
 275
-00:19:17.778 --> 00:19:22.383
+00:19:13.908 --> 00:19:18.513
 because local retention can't meet the
 six-month and twelve-month requirement.
 
 276
-00:19:22.383 --> 00:19:24.180
+00:19:18.513 --> 00:19:20.310
 Next, automation.
 
 277
-00:19:27.930 --> 00:19:30.930
+00:19:24.060 --> 00:19:27.060
 Much of the Grid can be
 codified, but not all of it.
 
 278
-00:19:30.930 --> 00:19:37.620
+00:19:27.060 --> 00:19:33.750
 Terraform's NIOS provider version 2 needs
 NIOS 9.1.0 and covers most of the build,
 
 279
-00:19:37.620 --> 00:19:42.355
+00:19:33.750 --> 00:19:38.485
 from members and zones to
 DHCP, failover and admin roles.
 
 280
-00:19:42.355 --> 00:19:47.179
+00:19:38.485 --> 00:19:43.309
 A new combined provider is in beta
 and isn't backward compatible, so,
 
 281
-00:19:47.179 --> 00:19:52.267
+00:19:43.309 --> 00:19:48.397
 as an inference, build on version 2
 now and plan to re-import state later.
 
 282
-00:19:52.267 --> 00:19:56.717
+00:19:48.397 --> 00:19:52.847
 Ansible covers a lot too, but has
 nothing for failover or DNSSEC.
 
 283
-00:19:56.717 --> 00:20:00.929
+00:19:52.847 --> 00:19:57.059
 And some things stay manual:
 FIPS mode, the factory reset,
 
 284
-00:20:00.929 --> 00:20:04.867
+00:19:57.059 --> 00:20:00.997
 promoting the candidate,
 the HSM and DNSSEC signing.
 
 285
-00:20:04.867 --> 00:20:08.179
+00:20:00.997 --> 00:20:04.309
 Write those as runbooks that
 capture their evidence as they go.
 
 286
-00:20:08.179 --> 00:20:10.560
+00:20:04.309 --> 00:20:06.690
 Now, the whole build in order.
 
 287
-00:20:14.310 --> 00:20:19.201
+00:20:10.440 --> 00:20:15.331
 Here's the whole build laid onto the
 six phases of the workbook's DNS design,
 
 288
-00:20:19.201 --> 00:20:22.248
+00:20:15.331 --> 00:20:18.378
 and the order is the
 program's design guidance.
 
 289
-00:20:22.248 --> 00:20:24.672
+00:20:18.378 --> 00:20:20.802
 Phase 0 makes the four decisions.
 
 290
-00:20:24.672 --> 00:20:29.816
+00:20:20.802 --> 00:20:25.946
 Phase 1 builds a lab Grid, then production
 in order, from the Grid Master pair and
 
 291
-00:20:29.816 --> 00:20:35.197
+00:20:25.946 --> 00:20:31.327
 candidate to sign-in, logging and backups,
 with the Windows servers added read-only.
 
 292
-00:20:35.197 --> 00:20:40.123
+00:20:31.327 --> 00:20:36.253
 Phase 2 coexists, adding members
 on premises and in each cloud hub.
 
 293
-00:20:40.123 --> 00:20:44.076
+00:20:36.253 --> 00:20:40.206
 Phase 3 moves authority zone
 by zone and scope by scope,
 
 294
-00:20:44.076 --> 00:20:46.360
+00:20:40.206 --> 00:20:42.490
 re-signing signed zones on NIOS.
 
 295
-00:20:46.360 --> 00:20:52.310
+00:20:42.490 --> 00:20:48.440
 Phase 4 federates the clouds, with
 Universal DDI only on non-FIPS scopes.
 
 296
-00:20:52.310 --> 00:20:56.847
+00:20:48.440 --> 00:20:52.977
 Phase 5 decommissions behind the
 design's gates, locator zones last.
 
 297
-00:20:56.847 --> 00:21:01.770
+00:20:52.977 --> 00:20:57.900
 And Phase 6 finishes the remaining
 baseline settings and the evidence.
 
 298
-00:21:05.520 --> 00:21:06.445
+00:21:01.650 --> 00:21:02.575
 To close.
 
 299
-00:21:06.445 --> 00:21:11.541
+00:21:02.575 --> 00:21:07.671
 The decisions are yours: FIPS mode,
 knowing it costs cloud management,
 
 300
-00:21:11.541 --> 00:21:16.637
+00:21:07.671 --> 00:21:12.767
 whether the signing keys go in an HSM,
 NSEC or NSEC3 for internal zones,
 
 301
-00:21:16.637 --> 00:21:22.270
+00:21:12.767 --> 00:21:18.400
 where the locator zones live, and how
 many physical managing members you need.
 
 302
-00:21:22.270 --> 00:21:25.384
+00:21:18.400 --> 00:21:21.514
 There are questions to put
 to Infoblox in writing,
 
 303
-00:21:25.384 --> 00:21:29.486
+00:21:21.514 --> 00:21:25.616
 mainly around the approved federal
 build, certification timing,
 
 304
-00:21:29.486 --> 00:21:33.208
+00:21:25.616 --> 00:21:29.338
 Windows Server 2025, and failover
 in the government clouds.
 
 305
-00:21:33.208 --> 00:21:37.380
+00:21:29.338 --> 00:21:33.510
 The next steps are concrete: stand
 up a lab Grid, sign a test zone,
 
 306
-00:21:37.380 --> 00:21:42.370
+00:21:33.510 --> 00:21:38.500
 pilot one DHCP takeover, and check the
 lab against your settings baseline.
 
 307
-00:21:42.370 --> 00:21:47.202
+00:21:38.500 --> 00:21:43.332
 The program's view is plain: NIOS
 can carry the workbook's DNS design,
 
 308
-00:21:47.202 --> 00:21:51.858
+00:21:43.332 --> 00:21:47.988
 and its risks are manageable if
 the Phase 0 decisions come first.
 
 309
-00:21:51.858 --> 00:21:54.898
+00:21:47.988 --> 00:21:51.028
 This is the program's
 research, under review,
 
 310
-00:21:54.898 --> 00:21:57.770
+00:21:51.028 --> 00:21:53.900
 not an endorsement by any federal agency.
 
 311
-00:21:57.770 --> 00:21:58.580
+00:21:53.900 --> 00:21:54.710
 Thank you.

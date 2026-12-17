@@ -1,55 +1,55 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.108
+00:00:00.100 --> 00:00:04.086
 FedRAMP is the most misquoted
 part of any Infoblox proposal,
 
 2
-00:00:04.108 --> 00:00:05.650
+00:00:04.086 --> 00:00:05.600
 so let's read the record.
 
 3
-00:00:05.650 --> 00:00:11.522
+00:00:05.600 --> 00:00:11.189
 The Marketplace lists Infoblox Government
 Cloud as FedRAMP Certified at Moderate,
 
 4
-00:00:11.522 --> 00:00:16.975
+00:00:11.189 --> 00:00:16.425
 as SaaS in AWS GovCloud, with one agency
 authorization and a reuse count of zero.
 
 5
-00:00:16.975 --> 00:00:20.443
+00:00:16.425 --> 00:00:19.712
 It covers Universal DDI
 and some security services,
 
 6
-00:00:20.443 --> 00:00:25.362
+00:00:19.712 --> 00:00:24.375
 but not everything; ask Infoblox for
 the authorization boundary diagram.
 
 7
-00:00:25.362 --> 00:00:29.691
+00:00:24.375 --> 00:00:28.703
 And the biggest point: NIOS appliances
 and virtual appliances on agency
 
 8
-00:00:29.691 --> 00:00:34.451
+00:00:28.703 --> 00:00:33.463
 infrastructure aren't a cloud service,
 so no FedRAMP authorization covers them.
 
 9
-00:00:34.451 --> 00:00:39.388
+00:00:33.463 --> 00:00:37.962
 They sit inside the agency's own boundary,
 and that's the path for High systems.
 
 10
-00:00:39.388 --> 00:00:43.188
+00:00:37.962 --> 00:00:41.799
 With reuse at zero, expect
 to do your own ATO work.
 
 11
-00:00:43.188 --> 00:00:48.526
+00:00:41.799 --> 00:00:46.440
 Ask, too, for a list of features the
 FedRAMP instance has versus commercial.
