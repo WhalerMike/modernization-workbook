@@ -10088,23 +10088,23 @@
     "Patching, settings and hardening baselines"
    ],
    [
-    696,
+    705,
     "Who owns the configuration: Git and Ansible"
    ],
    [
-    752,
+    760,
     "The alignment checklist: seven questions"
    ],
    [
-    822,
+    831,
     "Federal mapping: configuration and inventory"
    ],
    [
-    894,
+    903,
     "Federal mapping: resolution, logging and Protective DNS"
    ],
    [
-    971,
+    979,
     "Where Infoblox fits, and what to confirm"
    ]
   ],
