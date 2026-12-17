@@ -50,7 +50,7 @@ Exit codes for the check: 0 passed (warnings and information allowed), 2 finding
 | DR-03 | Finding | A user rule ANDs `(user.accountEnabled -eq true)` at the top |
 | DR-04 | Finding | A user rule ANDs `(user.userType -eq "Member")` at the top |
 | DR-05 | Finding | No display-name attribute (`department`, `jobTitle`, `companyName`), as VK-DG-02 |
-| DR-06 | Finding | No `memberOf` (preview ending November 3, 2026; public cloud only) |
+| DR-06 | Finding | No `memberOf` (preview ended November 3, 2026; public cloud only) |
 | DR-07 | Warn | `-match`, `-notMatch`, `-contains`, `-notContains` (Learn: slower processing) |
 | DR-08 | Warn | Three or more `-or` tests of one property (Learn: use `-in`) |
 | DR-09 | Finding | Reads user and device properties together, or disagrees with the file's kind |
