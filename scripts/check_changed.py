@@ -262,6 +262,10 @@ def render_targets(pages: list[str], published_pages: Iterable[str]) -> list[str
 LEARN_SCANNED_DECK_FILE = re.compile(r"presentations/[^/]+/(build\.js|narration[^/]*\.json|[^/]*Narration_Script\.md)")
 
 
+# A file that says what a deck's narration is, or how long its recorded clips are.
+NARRATION_FILE = re.compile(r"(presentations/[^/]+)/(?:narration\.json|[^/]*_Narration_Script\.md|narration_[^/]+/(?:durations|sentences)\.json)")
+
+
 def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit", "copilot-agent-pack",
                                                                      "app-modernization", "ansible"),
                    bundles: dict | None = None) -> dict:
@@ -285,6 +289,12 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
             add("a11y", p)
     if "presentations/_build/a11y_check.py" in every:
         tasks["a11y"] = ["*"]                       # the checker changed: every deck
+    for p in every:
+        m = NARRATION_FILE.fullmatch(p)
+        if m:
+            add("narration-audio", m.group(1))
+    if any(p in ("scripts/check_narration_audio.py", "presentations/_build/narrate.py") for p in every):
+        tasks["narration-audio"] = ["*"]            # the checker or the spoken-form rules changed: every deck
     for p in every:
         parts = p.split("/")
         if len(parts) > 2 and parts[0] == "examples" and parts[1] in kits:
@@ -346,6 +356,7 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
         if p in ("scripts/check_changed.py", "scripts/check_evidence_maps.py", "scripts/check_neutrality.py",
                  "scripts/check_claims.py", "scripts/check_identifiers.py", "scripts/zta_coverage.py",
                  "scripts/check_ksi_pairs.py", "scripts/check_facts.py", "scripts/render_authorities_table.py",
+                 "scripts/check_narration_audio.py", "presentations/_build/narrate.py",
                  "scripts/generate_revisions.py", "scripts/deck_assets.py", "scripts/command_reference.py",
                  "scripts/run_example_tests.py", ".github/workflows/pr-checks.yml",
                  "scripts/build_catalog.py", "data/catalog-overrides.yml") or p.startswith(("scripts/tests/", "docs/new-look/")):
@@ -1163,6 +1174,11 @@ class Checker:
         if "a11y" in t:
             steps.append(("Deck accessibility" + (" (every deck)" if t["a11y"] == ["*"] else f" ({len(t['a11y'])} deck(s))"),
                           self.a11y))
+        if "narration-audio" in t:
+            decks = [d for d in t["narration-audio"] if d == "*" or (REPO / d).is_dir()]
+            if decks:
+                steps.append(("Narration audio matches its text" + (" (every deck)" if decks == ["*"] else f" ({len(decks)} deck(s))"),
+                              self.simple([PY, "scripts/check_narration_audio.py"] + ([] if decks == ["*"] else decks))))
         if "video-manifest" in t and p.tier != "FULL":
             steps.append(("Video manifest is current", self.simple([PY, "scripts/generate_video_manifest.py", "--check"])))
         if "deck-links" in t and p.tier != "FULL":

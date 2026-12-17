@@ -17,6 +17,7 @@ One shared kit so every Federal Modernization Workbook book's 15-minute presenta
 | `devwb.js` | The layout for the developer-workbook chapter tours (`presentations/dw-*/`): each tour's `build.js` passes its slides as data, and `devwb.js` lays them out, fits the text, reads the chapter's front matter and footnotes, and writes the notes (narration, Detail part, the cited footnotes in full) and the backup section. It refuses a deck with a missing part, an unknown footnote name, an over-long title or narration, or an agency or out-of-scope term. In page mode (`pages: [...]` instead of `chapter`) it lays out a guide's, a story's or a training module's deck the same way, citing those pages' footnotes |
 | `qa_export.ps1` | Exports each deck's slides to PNG through PowerPoint and reports text that overflows its box, sits too low or overlaps another box; exits 1 on any problem |
 | `export_mp4.ps1` | Exports a narrated deck to MP4 in a fresh PowerPoint, for when `build_narrated.ps1 -Video` stalls |
+| `../../scripts/check_narration_audio.py` | Fails when a slide's clip was recorded from older text: compares each clip's length with its sentence timings, and the recorded words with the script and `narration.json`. With the built files in the folder it also checks the MP3s, the narrated deck and the MP4. The pull request check runs it for every changed deck, and `build_narrated.ps1` before it builds |
 | `link_sources.py` | Turns the source references on a built deck's slides into links, without touching narration, timings or captions: books, chapters and section names to the site, and every other source to its permanent row in the [Source Register](../../docs/reference/source-register.md) (`data/source-register.json`), which links to the original. On a narrated deck it also writes `<Base>_Narrated_sources.json`, which the Watch page and `scripts/youtube_description.py` read. Only the Start series and Book 00 are linked so far |
 | `link_tours.py` | Writes each developer-workbook tour's README and links the tours from the chapter pages, the workbook landing pages and the Presentations page, between `tour:begin` / `tour:end` markers |
 
@@ -60,6 +61,14 @@ powershell -File presentations/_build/export_mp4.ps1 -Src <abs path>\DW_PA_02_Em
 ```
 
 A tour's Lab 1 slides show what the kit really prints: `{ terminal: "NN-k", lines: "1,17-23,33" }` draws capture `NN-k` (Chapter NN's k-th command block) from `data/kit-captures/<workbook>/` as a terminal window, with any skipped lines shown as "…". `python scripts/kit_captures.py <workbook> --images --pages` runs each chapter's Lab 1 commands on the fixtures, writes the captures and puts the same output on the chapter pages as terminal images; the tiered check fails when a capture no longer matches the kit. Only Ticket-to-Machine (`ttm`) is captured so far.
+
+Before uploading an MP4, check that the recording, the narrated deck and the MP4 all belong to the current text:
+
+```bash
+python scripts/check_narration_audio.py --require-built presentations/dw-pa-02-emergency-access
+```
+
+The edition's audio can be older than the text in git, so run it without `--require-built` after a `deck_assets.py fetch` too, and delete the MP3 of every slide it names before `narrate.py`.
 
 Upload the MP4 to the videos release, run `scripts/generate_video_manifest.py --verify` and then without `--verify` (with the narrated deck here, it also refreshes the video's chapters in `data/video-chapters.json`), and finally `presentations/_build/link_tours.py "<recording date>"`. A new tour's deck links point at its folder on GitHub until an edition carries the deck, and a tour whose video isn't on the videos release yet gets no player, Watch or MP4 link, so the link checks pass in between; a workbook recorded on another day takes its own date (`link_tours.py "October 31, 2026" ttm="November 1, 2026"`). A tour runs about eleven minutes: a title slide and about seventeen content slides in Why, What, Who and How order. Rebuild and re-record a tour when its chapter changes.
 

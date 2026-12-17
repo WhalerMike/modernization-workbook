@@ -20,6 +20,9 @@ $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $py   = if ($env:PYTHON) { $env:PYTHON } else { "python" }
 
 if (-not (Test-Path (Join-Path $nar "slide01.vtt"))) { throw "no captions in $nar - run captions.py first" }
+# Stop before building on a clip recorded from older text, or one that isn't the take durations.json describes.
+& $py (Join-Path $here "..\..\scripts\check_narration_audio.py") --clips-only $Dir
+if ($LASTEXITCODE) { throw "the narration audio doesn't match the narration - see the slides above" }
 # New-Object attaches to a running PowerPoint and Quit() would close it, including someone's open window.
 if (Get-Process POWERPNT -ErrorAction SilentlyContinue) { throw "PowerPoint is already running; close it first" }
 $started = Get-Date
