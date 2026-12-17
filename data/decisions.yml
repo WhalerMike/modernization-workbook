@@ -2269,7 +2269,7 @@
   date: 2026-11-20
   question: How long is a disabled service account kept before it's deleted?
   options: ["30 days", "60 days", "90 days"]
-  choice: "90 days after it's disabled, with no sign-in seen in that time, then deleted through the decommission ticket."
+  choice: "90 days after it's disabled, with no sign-in seen in that time, then deleted through the decommission ticket. An account superseded by a dMSA is the exception: it stays disabled and is never deleted."
   rationale: "The same 90 days as the program's service principal inactivity rule (VK-NPI-09) and Defender for Identity's stale service account assessment."
   basis: workbook-design
   sources:

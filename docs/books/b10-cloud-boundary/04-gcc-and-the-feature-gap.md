@@ -1,6 +1,6 @@
 ---
 title: "Chapter 04 — GCC and the Commercial Feature Gap"
-description: "What Microsoft 365 GCC is in Microsoft's own documentation, why its feature gaps are published one feature at a time, what agencies verifiably lose (the admin center's network connectivity layer above all), the two Microsoft 365 GCC packages on the FedRAMP Marketplace including a second one pursuing Class D (High), and why impact level and feature availability are different axes."
+description: "What Microsoft 365 GCC is in Microsoft's own documentation, why its feature gaps are published one feature at a time, what agencies verifiably lose (the admin center's network connectivity layer above all), the two Microsoft 365 GCC packages on the FedRAMP Marketplace including the second one, certified at Class D (High) on October 19, 2026, and why impact level and feature availability are different axes."
 doc-type: workbook-chapter
 audience: [Executive, Technical, Customer]
 family: b10-cloud-boundary
@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-How Microsoft itself describes GCC; why its feature gaps form a list rather than a perimeter; what an agency in GCC verifiably loses, starting with the network connectivity layer of the Microsoft 365 admin center; the two Microsoft 365 GCC packages on the FedRAMP Marketplace, including a second one now pursuing Class D (High); and why a higher certification class would not by itself bring the missing features back. [Chapter 09](09-equivalents-and-exceptions.md) covers what to do about each gap.
+How Microsoft itself describes GCC; why its feature gaps form a list rather than a perimeter; what an agency in GCC verifiably loses, starting with the network connectivity layer of the Microsoft 365 admin center; the two Microsoft 365 GCC packages on the FedRAMP Marketplace, including the second one, certified at Class D (High) on October 19, 2026; and why the higher certification class doesn't by itself bring the missing features back. [Chapter 09](09-equivalents-and-exceptions.md) covers what to do about each gap.
 :::
 
 Federal reasoning about Microsoft 365 Government Community Cloud (GCC) usually starts from a picture: a compliance boundary drawn around the commercial service that filters out telemetry and withholds features for accreditation reasons. If that picture were right, an agency would have two moves: accept the boundary, or leave the service. Microsoft's documentation doesn't describe GCC that way. It describes a service that shares the commercial network footprint, with specific features excluded and each exclusion published in its own note. That is a different problem with different remedies, because a published list of exclusions can be inventoried, prioritized and argued feature by feature.

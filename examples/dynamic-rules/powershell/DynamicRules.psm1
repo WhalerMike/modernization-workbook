@@ -374,7 +374,7 @@ function Test-DrRule {
       DR-03 Finding  a user rule without (user.accountEnabled -eq true) ANDed at the top
       DR-04 Finding  a user rule without (user.userType -eq "Member") ANDed at the top
       DR-05 Finding  reads a display-name attribute (department, jobTitle, companyName), as VK-DG-02
-      DR-06 Finding  memberOf (preview; ends November 3, 2026; public cloud only)
+      DR-06 Finding  memberOf (preview; ended November 3, 2026; public cloud only)
       DR-07 Warn     -match, -notMatch, -contains or -notContains (Learn: slower processing)
       DR-08 Warn     three or more -or tests of one property (Learn: use -in)
       DR-09 Finding  reads user and device properties together, or a kind that disagrees with the file
@@ -412,7 +412,7 @@ function Test-DrRule {
         New-DrFinding -Severity Finding -Rule 'DR-05' -Group $Group -Issue 'Rule reads a display-name attribute instead of a coded slot' -Detail ($display -join ', ')
     }
     if ($nodes | Where-Object { $_.Kind -in 'cmp', 'any', 'all' -and $_.Property -match '(?i)\.memberof$' }) {
-        New-DrFinding -Severity Finding -Rule 'DR-06' -Group $Group -Issue 'memberOf is a preview that ends November 3, 2026, and is available only in the public cloud'
+        New-DrFinding -Severity Finding -Rule 'DR-06' -Group $Group -Issue 'memberOf was a preview that ended November 3, 2026, and was available only in the public cloud'
     }
     $slow = @($nodes | Where-Object { $_.Kind -eq 'cmp' -and $_.Op -in 'match', 'notmatch', 'contains', 'notcontains' } | ForEach-Object { "-$($_.Op)" } | Sort-Object -Unique)
     if ($slow.Count) {
