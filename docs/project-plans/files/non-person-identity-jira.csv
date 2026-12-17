@@ -191,7 +191,7 @@ Source: https://whalermike.github.io/modernization-workbook/docs/project-plans/i
 55,Task,48,NP6.5 Sponsorship tasks added to the HR-driven mover and leaver workflows; ten-business-day confirmation; human workflows kept off agents' user accounts,"NP6.5 · Task · owner or approver: Identity engineering
 Duration 10 working days · wk 17–18 · total float 58 d · predecessors: NP6.2, X-IG4
 Source: https://whalermike.github.io/modernization-workbook/docs/books/b17-ai-identity/05-owners-sponsors-and-lifecycle.html#when-the-sponsor-moves-or-leaves",fmw,fmw-non-person-identity,fmw-id-np6.5,task,owner-identity-engineering,,2027-04-26,2027-05-07,58,,,,
-56,Task,48,"NP6.6 Agent Conditional Access in report-only: block all agent identities except those approved by attribute; block high-risk agents (preview, watch item)","NP6.6 · Task · owner or approver: Identity engineering
+56,Task,48,NP6.6 Agent Conditional Access in report-only: block all agent identities except those approved by attribute; block high-risk agents (required by BOD 25-01; turned on after report-only),"NP6.6 · Task · owner or approver: Identity engineering
 Duration 10 working days · wk 9–11 · total float 95 d · predecessors: NP6.2
 Source: https://whalermike.github.io/modernization-workbook/docs/books/b17-ai-identity/06-credentials-and-least-privilege.html#the-token-subject-decides-which-policy-applies",fmw,fmw-non-person-identity,fmw-id-np6.6,task,owner-identity-engineering,,2027-03-04,2027-03-17,58,,,,
 57,Task,48,"NP6.7 AI drift checks running: agentic system with no governed identity, shadow AI identity, no accountable human, credential added outside the pipeline","NP6.7 · Task · owner or approver: Security operations

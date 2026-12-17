@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 02"
 review-status: approved
-reviewed-sha256: b6f08e4d1459acc3acb5871086d98887954f26d0f5a8d52535ff0635dc793a03
-last-reviewed: 2026-12-10
+reviewed-sha256: e1561d36e760d162e44117929f29710e1acf9a3d6468654c6e2216c34171678d
+last-reviewed: 2026-12-17
 ---
 # Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities
 
@@ -102,7 +102,7 @@ A service principal name (SPN) is how Kerberos finds the account behind a servic
 
 : Common SPN service classes (design guidance for the last column) {.striped .hover}
 
-**Delegation names SPNs too.** Constrained delegation lists, on the account that delegates, the SPNs it may get tickets to: the `msDS-AllowedToDelegateTo` attribute "contains a list of Service Principal Names".[^sam-a2d2] Resource-based constrained delegation is set the other way round, on the back-end resource's account, naming the front-end accounts allowed to delegate to it (`PrincipalsAllowedToDelegateToAccount`).[^sam-kcd-overview] So a move can break delegation in two ways: the old account delegated to something and the gMSA doesn't, or a back-end resource trusted the old account and doesn't trust the gMSA. A5's delegation check carries both across. An account with unconstrained delegation isn't moved this way at all: it's `KeepKerberos` (question 6).
+**Delegation names SPNs too.** Constrained delegation lists, on the account that delegates, the SPNs it may get tickets to: the `msDS-AllowedToDelegateTo` attribute "contains a list of Service Principal Names".[^sam-a2d2] Resource-based constrained delegation is set the other way round, on the back-end resource's account, naming the front-end accounts allowed to delegate to it (`PrincipalsAllowedToDelegateToAccount`).[^sam-kcd-overview] So a move can break delegation in two ways: the old account delegated to something and the gMSA doesn't, or a back-end resource trusted the old account and doesn't trust the gMSA. A5's delegation check carries both across. An account with unconstrained delegation is moved to constrained or resource-based constrained delegation first, before any of this ([the decision path](#decision-path)).
 
 **The commands.** `setspn -L <account>` lists an account's SPNs; `setspn -Q <spn>` finds the account that holds one; `setspn -X` searches for duplicates.[^sam-setspn] The PowerShell equivalents for a move are A5's `Set-ADUser` and `Set-ADServiceAccount` with `-ServicePrincipalNames`.
 

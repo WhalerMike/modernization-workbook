@@ -3023,7 +3023,7 @@ There are **193** workbook entries: 182 recommended (9 of them not yet run), 0 c
 | | |
 |---|---|
 | **Options considered** | 30 days; 60 days; 90 days |
-| **Recommendation** | 90 days after it's disabled, with no sign-in seen in that time, then deleted through the decommission ticket. |
+| **Recommendation** | 90 days after it's disabled, with no sign-in seen in that time, then deleted through the decommission ticket. An account superseded by a dMSA is the exception: it stays disabled and is never deleted. |
 | **Rationale** | The same 90 days as the program's service principal inactivity rule (VK-NPI-09) and Defender for Identity's stale service account assessment. |
 | **Basis** | Workbook design |
 | **Sources** | [Microsoft Learn, Security posture assessments for accounts (Defender for Identity)](https://learn.microsoft.com/defender-for-identity/security-posture-assessments/accounts) |
