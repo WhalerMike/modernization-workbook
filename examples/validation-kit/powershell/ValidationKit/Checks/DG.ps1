@@ -231,7 +231,7 @@ function Invoke-VkDg06 {
         Invoke-VkDg06 -Context $ctx
     .DESCRIPTION
     #>
-    <# VK-DG-06. Groups with membershipRuleProcessingState Paused, and rules using memberOf (preview ending November 3, 2026). #>
+    <# VK-DG-06. Groups with membershipRuleProcessingState Paused, and rules using memberOf (preview ended November 3, 2026). #>
     [CmdletBinding()] param([Parameter(Mandatory)]$Context)
     Invoke-VkCheckBody 'VK-DG-06' $Context {
         param($Context)
@@ -240,7 +240,7 @@ function Invoke-VkDg06 {
                 ConvertTo-VkFinding -Severity Finding -Object $g.displayName -ObjectId $g.id -Issue 'Dynamic processing is paused: membership no longer updates'
             }
             if ("$($g.membershipRule)" -match '(?i)\.memberof\b') {
-                ConvertTo-VkFinding -Severity Finding -Object $g.displayName -ObjectId $g.id -Issue 'Rule uses the memberOf preview, which ends November 3, 2026; the group then freezes in its last state' -Data ([ordered]@{ Rule = $g.membershipRule })
+                ConvertTo-VkFinding -Severity Finding -Object $g.displayName -ObjectId $g.id -Issue 'Rule uses the memberOf preview, which ended November 3, 2026; the group is frozen in its last state' -Data ([ordered]@{ Rule = $g.membershipRule })
             }
         }
         Get-VkOutcome -Rows @($rows)

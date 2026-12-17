@@ -8,7 +8,7 @@ graph: {nodesep: 0.35, ranksep: 0.4}
 nodes:
   hr: {tone: slate, width: 200, tag: "Authoritative source", title: "HR and governed attributes", body: ["=Joiner, mover and leaver events"], size: 12}
   idp: {tone: blue, width: 230, tag: "Identity plane (stays)", title: "Microsoft Entra ID", body: ["Users, groups, attributes", "Conditional Access at sign-in", "Provisioning and sign-in logs"], size: 12}
-  m365: {tone: blue, width: 230, tag: "Collaboration workload", title: "Microsoft 365 GCC", body: ["=Certified Class C (Moderate)"], size: 12}
+  m365: {tone: blue, width: 230, tag: "Collaboration workload", title: "Microsoft 365 GCC", body: ["=Certified Class D (High)"], size: 12}
   alt: {tone: amber, width: 230, tag: "Collaboration workload", title: "Alternative suite", body: ["=For example, a Class D (High) suite", "Its directory is derived, not authoritative"], size: 12}
   pkg: {tone: violet, width: 230, tag: "Agency evidence", title: "Authorization package", body: ["Certification class checked", "Configuration and integrations", "Drift between planes reported"], size: 12}
 order: [[m365, alt]]
