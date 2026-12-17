@@ -91,3 +91,18 @@ CISA updated the Required Configurations page on December 11, 2026. IDs were ext
 | 5 | Teams policy dates: 1.2v2 August 2025; 2.1v2 and 2.2v2 August 2026 | What changed | corrected (was February 2026) | Required Configurations page, "Date Added / Modified" |
 | 6 | MS.AAD.3.3v2 "modified in July 2025" | What changed | removed: the page gives March 2025 | Required Configurations page |
 | 7 | Eight newly binding policies: AAD 3.5v2, 9.1v1; Security Suite 6.1v1, 6.2v1; SharePoint 1.3v1, 3.1v1, 3.2v1, 3.3v2 | What changed, item 1 | verified | October 26 list against the December 11 list |
+
+## SCuBA and the CIS Microsoft 365 benchmark, added December 16, 2026
+
+Search of `docs/`, `data/` and `presentations/` first: no page covered the CIS Microsoft 365 Foundations Benchmark or compared it with SCuBA. Consistent with WD-076 and WD-155 (SCuBA for Microsoft 365). The benchmark PDF was not downloaded; nothing from it is quoted or paraphrased.
+
+| # | Claim (short) | Verdict | Source |
+|---|---|---|---|
+| 1 | Version 7.0.0; consensus process; free PDF for noncommercial use; CIS-CAT Pro for members | verified | CIS benchmark page |
+| 2 | Level 1 and Level 2 meanings; policy areas covered | verified | Microsoft Learn, CIS offering page |
+| 3 | Compliance Manager templates are for v4.0.0 | verified | Learn regulations list |
+| 4 | BOD 25-01 and the required list don't mention CIS Benchmarks | verified (text search) | Directive; Required Configurations page |
+| 5 | Every ScubaGear 2.0.0 policy entry carries a NIST SP 800-53 mapping | verified (109 of 109) | v2.0.0 baseline documents |
+| 6 | No official CISA or CIS mapping between the two | not found; absence, not proof | CISA and CIS public pages; ScubaGear README and baselines |
+| 7 | CIS terms restrict reposting, derivative works and compliance-level claims | verified | CIS terms of use |
+| 8 | Four-step recommendation | restated-as-design | Directive actions 3 and 6, risk-acceptance provision; CM-6 |
