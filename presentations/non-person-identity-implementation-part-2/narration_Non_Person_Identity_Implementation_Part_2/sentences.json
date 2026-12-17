@@ -430,53 +430,53 @@
  ],
  "10": [
   [
-   0.05,
-   5.625,
+   0.1,
+   5.638,
    "A service account's events come from its owning system and from credential expiry, not from H R."
   ],
   [
-   5.675,
-   1.925,
+   5.688,
+   2.125,
    "The one exception is the sponsor."
   ],
   [
-   7.6,
-   5.55,
+   7.812,
+   5.338,
    "When an owner leaves or changes roles, the transfer starts at least ten business days ahead."
   ],
   [
    13.15,
-   5.7,
+   5.487,
    "Make it a step in that person's H R mover and leaver workflows, so nobody has to remember it."
   ],
   [
-   18.85,
-   2.55,
+   18.637,
+   2.263,
    "An app with no named owner is an orphan."
   ],
   [
-   21.4,
-   7.075,
+   20.9,
+   6.825,
    "It becomes Tier 1, the governance office takes it over, and there are thirty days to find an owner or start retiring it."
   ],
   [
-   28.475,
-   3.0,
+   27.725,
+   2.837,
    "On day thirty-one, access is suspended."
   ],
   [
-   31.475,
-   5.562,
+   30.562,
+   5.375,
    "An A I agent is disabled as soon as the finding is confirmed, because an agent can act."
   ],
   [
-   37.038,
-   6.65,
+   35.938,
+   6.138,
    "Inactivity is a second orphan signal, from a preview report of each service principal's last sign-in."
   ],
   [
-   43.688,
-   6.2,
+   42.075,
+   5.425,
    "And owners review their app's permissions every quarter, with at least two owners per app where possible."
   ]
  ],
@@ -611,58 +611,58 @@
  ],
  "14": [
   [
-   0.05,
-   4.125,
+   0.1,
+   4.112,
    "sequel Server follows the same logic, with three kinds of principal."
   ],
   [
-   4.175,
-   4.475,
+   4.162,
+   4.263,
    "The engine's service account works only while Active Directory is in charge."
   ],
   [
-   8.65,
-   1.8,
+   8.425,
+   1.925,
    "Azure Arc doesn't replace it."
   ],
   [
-   10.45,
-   3.163,
+   10.35,
+   3.0,
    "It only changes what Entra I D and Azure see."
   ],
   [
-   13.613,
-   7.438,
+   13.35,
+   7.162,
    "The instance's own Entra identity is a managed identity on sequel Server 2025, with no credential at all."
   ],
   [
-   21.05,
-   7.263,
+   20.512,
+   6.65,
    "On sequel Server 2022 it's an app registration with a Key Vault certificate, which needs a named renewal owner."
   ],
   [
-   28.312,
-   10.325,
+   27.163,
+   9.35,
    "Application logins move from sequel passwords to Entra logins: a managed identity first, then a certificate, and a secret only as a documented exception."
   ],
   [
-   38.638,
-   2.837,
+   36.513,
+   2.812,
    "And the same thirty-day parallel run applies."
   ],
   [
-   41.475,
-   1.512,
+   39.325,
+   1.575,
    "Two dangers stand out."
   ],
   [
-   42.987,
-   5.338,
+   40.9,
+   5.213,
    "A renewed certificate that nobody uploaded fails at expiry, so automate the upload."
   ],
   [
-   48.325,
-   8.438,
+   46.112,
+   7.675,
    "And on an Arc server, every allowed process presents the same identity, so treat one login per server as the unit of attribution."
   ]
  ],
@@ -844,53 +844,53 @@
  ],
  "13": [
   [
-   0.05,
-   9.4,
+   0.1,
+   9.225,
    "On the federal side, account management calls for the identity record, the owner-change and decommission tickets, and the kit runs for owners and agent sponsors."
   ],
   [
-   9.45,
-   5.263,
+   9.275,
+   5.062,
    "Identifier management calls for a record keyed by object I D, never reused."
   ],
   [
-   14.713,
-   7.6,
+   14.338,
+   6.963,
    "Audit controls call for the logs routed out of Entra I D, including every credential added and every deactivation."
   ],
   [
-   22.312,
-   3.837,
+   21.3,
+   3.625,
    "To validate, run the owner and expiry checks every week."
   ],
   [
-   26.15,
-   3.9,
+   24.925,
+   3.35,
    "A new app with fewer than two owners opens a ticket that week."
   ],
   [
-   30.05,
-   4.088,
+   28.275,
+   4.112,
    "No agent may go past ten business days without a confirmed sponsor."
   ],
   [
-   34.138,
-   4.287,
+   32.388,
+   4.15,
    "An optional preview check lists service principals idle for ninety days."
   ],
   [
-   38.425,
-   4.7,
+   36.538,
+   4.1,
    "Then run one test owner change and one test decommission, end to end."
   ],
   [
-   43.125,
-   5.35,
+   40.638,
+   5.162,
    "The sign-in activity report is listed for the commercial service, so G C C has it."
   ],
   [
-   48.475,
-   6.987,
+   45.8,
+   6.388,
    "To roll back, reactivate, or restore within thirty days and re-create the Conditional Access assignments."
   ]
  ],
