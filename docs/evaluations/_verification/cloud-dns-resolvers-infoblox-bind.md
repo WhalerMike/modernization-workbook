@@ -168,3 +168,12 @@ Under WD-157 the program's AWS workloads run in AWS GovCloud (US). The AWS GovCl
 ## STIG wording, changed December 16, 2026
 
 The page treated STIGs as "High only." It now says a Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline. Source and verdicts: the log for [Book 12, Chapter 07](../../books/b12-security-operations/_verification/07-patch-configuration-and-baselines.md); approval: WD-155's note.
+
+## CIS BIND benchmarks, re-checked December 16, 2026
+
+| Claim | Verdict | Source |
+|---|---|---|
+| CIS lists ISC BIND DNS Server 9.11 (1.0.0) and 9.9 (3.0.1) | corrected (the page said CIS no longer listed a BIND benchmark, which was true on November 9, 2026); row 91 stands again | <https://www.cisecurity.org/benchmark/bind>, read December 16, 2026 |
+| CIS has no benchmark for BIND 9.18 or 9.20 | verified (neither is on the page) | Same page |
+
+The workbook owner approved the correction on December 16, 2026 ("Yes to all"). The deck `research-cloud-dns-part-2` still says CIS no longer lists a BIND benchmark (slide text, narration and sources); it isn't changed here.

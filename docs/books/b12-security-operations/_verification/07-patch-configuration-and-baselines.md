@@ -151,3 +151,16 @@ The page said STIGs were "High only." The workbook owner approved the rewording 
 | 2 | Settings written for military environments are generally a high-water mark for civilian agencies, and each setting should be tested | verified | Same section |
 | 3 | No federal rule limits STIGs to High systems or requires a Moderate agency to use them | none found (a search result, not proof) | NIST, CISA, OMB and FedRAMP sources read December 16, 2026 |
 | 4 | The agency chooses, documents and monitors its settings | verified | SP 800-53 Rev. 5 CM-6 |
+
+## Picking a CIS Benchmark, added December 16, 2026
+
+The workbook owner supplied the benchmarks' text. Selected parts were read and the full text searched. Nothing from them is quoted except a section title, and no CIS file is stored in this repository.
+
+| # | Claim (short) | Verdict | Source |
+|---|---|---|---|
+| 1 | CIS has separate Windows benchmarks for Group Policy, Intune and stand-alone systems, and the wrong one gives invalid results | verified | CIS Microsoft 365 Foundations Benchmark 7.0.0, overview |
+| 2 | Windows Server 2022 Stand-alone 2.0.1 adds SP 800-53 Rev. 5 and CSF 2.0 mappings; 2.0.0 has none | verified | Change history of 2.0.1; text search of both versions |
+| 3 | The same change is in Intune for Microsoft Defender Antivirus 1.0.1 (November 20, 2026) | verified | Change history; text search of 1.0.0 and 1.0.1 |
+| 4 | Microsoft 365 Foundations 7.0.0 has no SP 800-53 mapping | verified | Text search |
+
+The workbook owner approved the addition on December 16, 2026 ("Yes to all").
