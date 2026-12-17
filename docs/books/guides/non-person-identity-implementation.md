@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 744321d691cc8dbf09d28cd1a58666437ed81d4ee8967ce09e46da1b471022dc
-last-reviewed: 2026-12-16
+reviewed-sha256: a737e1eac7488cc156b9c6cae49ffa8773c715b2f06e2457179056c3869b94aa
+last-reviewed: 2026-12-17
 ---
 # Non-Person Identity: An Implementation Guide
 
