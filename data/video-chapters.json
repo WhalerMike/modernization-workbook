@@ -597,47 +597,47 @@
    "Seven phases, six gates, and who clears each"
   ],
   [
-   677,
+   674,
    "Five workstreams in parallel, one critical path"
   ],
   [
-   750,
+   748,
    "Seven projects, run inside the program"
   ],
   [
-   821,
+   819,
    "Who decides: one decider per row"
   ],
   [
-   893,
+   891,
    "Three decisions the plans put on the wrong desk"
   ],
   [
-   962,
+   960,
    "The people the program needs, and its rhythm"
   ],
   [
-   1032,
+   1030,
    "Pre-flight: assessment before action"
   ],
   [
-   1102,
+   1099,
    "Foundation and pilot: prove it on one division"
   ],
   [
-   1175,
+   1172,
    "Roll out in waves, then retire only what nothing uses"
   ],
   [
-   1247,
+   1245,
    "Steady state, and what success looks like"
   ],
   [
-   1318,
+   1315,
    "The risk register: what can sink the program"
   ],
   [
-   1395,
+   1393,
    "Decisions to make, and who makes them"
   ]
  ],
@@ -701,79 +701,79 @@
    "Who Leads the Governance Rebuild?"
   ],
   [
-   64,
+   61,
    "Every new mandate assumes a foundation never built"
   ],
   [
-   136,
+   133,
    "Active Directory was the governance nobody wrote down"
   ],
   [
-   218,
+   211,
    "Five things must be true before the target holds"
   ],
   [
-   294,
+   287,
    "Platform: one governed host, one authoritative writer"
   ],
   [
-   373,
+   366,
    "Identity: the attributes have to be true first"
   ],
   [
-   449,
+   443,
    "Four tracks, four sources of truth, one end state"
   ],
   [
-   504,
+   497,
    "Policy: regenerate Group Policy; don't copy it"
   ],
   [
-   585,
+   578,
    "Network services: DNS, DHCP and IPAM move together"
   ],
   [
-   665,
+   659,
    "Compute: the domain join is the last thing to go"
   ],
   [
-   743,
+   736,
    "Access: log in to applications, not networks"
   ],
   [
-   825,
+   816,
    "Microsoft supplies the instruments, not the orchestra"
   ],
   [
-   904,
+   890,
    "One decider per decision; the AO signs for risk"
   ],
   [
-   981,
+   967,
    "Three decisions that land on the wrong desk"
   ],
   [
-   1057,
+   1042,
    "Analyze the estate first: read-only, with provenance"
   ],
   [
-   1130,
+   1116,
    "Analyze, plan, deliver: nothing moves without a plan"
   ],
   [
-   1205,
+   1190,
    "The roadmap: seven phases, six gates, five workstreams"
   ],
   [
-   1277,
+   1258,
    "Gates go green on data, and rollback has an end"
   ],
   [
-   1354,
+   1334,
    "The clocks: FedRAMP's dates don't set the agency's"
   ],
   [
-   1454,
+   1429,
    "Decisions, owners, and where to start"
   ]
  ],
