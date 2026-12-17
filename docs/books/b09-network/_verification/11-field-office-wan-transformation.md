@@ -188,6 +188,6 @@ New subsection "Remote networks to a security service edge". Microsoft Learn pag
 | Claim | Verdict | Source |
 |---|---|---|
 | CIS lists a Microsoft IIS 10 Benchmark, version 1.2.1 | corrected (the page said CIS no longer listed one, which was true on November 9, 2026) | CIS Benchmarks list and <https://www.cisecurity.org/benchmark/microsoft_iis>, both read December 16, 2026 |
-| The workbook recommends the IIS STIGs | unchanged: the editor's decision of November 9, 2026. Its stated reason, that CIS listed no IIS benchmark, no longer holds | Editor's decision |
+| The workbook recommends the IIS STIGs | unchanged: the editor's decision of November 9, 2026, confirmed December 16, 2026 although its first reason, that CIS listed no IIS benchmark, no longer holds | Editor's decision: asked "Do you want to keep the IIS STIGs as the recommended IIS baseline?", the editor answered "Yes to all" |
 
 The workbook owner approved the correction on December 16, 2026 ("Yes to all").
