@@ -66,3 +66,7 @@ Verified: 2026-11-09. A scripted pass matched each source-table row to the Sourc
 | Learn page | URL | Date read | Supports |
 |---|---|---|---|
 | Memo 22-09 enterprise-wide identity management system | <https://learn.microsoft.com/entra/standards/memo-22-09-enterprise-wide-identity-management-system> | 2026-11-09 | The authority register's M-22-09 row: the memo's enterprise identity scope (consolidating agency identity platforms), as Microsoft reads it for Entra ID; the primary source stays `reg-m2209` |
+
+## STIG wording, changed December 16, 2026
+
+The page treated STIGs as "High only." It now says a Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline. Source and verdicts: the log for [Book 12, Chapter 07](../../books/b12-security-operations/_verification/07-patch-configuration-and-baselines.md); approval: WD-155's note.

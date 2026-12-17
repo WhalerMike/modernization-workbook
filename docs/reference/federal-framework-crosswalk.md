@@ -133,9 +133,7 @@ Each gap was closed in the books with endnoted text, checked against the primary
 
 ## Additions made, October 29, 2026
 
-- **Configuration baselines for a Moderate civilian agency.** The workbook targets FedRAMP Moderate civilian agencies, so its configuration authority is CISA and NIST. Books 11, 12 and 15 now say what a civilian agency uses. CISA's SCuBA baselines cover Microsoft 365 and Google Workspace,[^scuba] and BOD 25-01 makes their "shall" policies mandatory for in-scope tenants of Federal Civilian Executive Branch agencies.[^bod2501] For servers, network devices, hypervisors and cloud accounts, the agency sets its own CM-6 settings from common secure configurations it chooses,[^cm6] drawing on CIS Benchmarks,[^cis] the NIST National Checklist Program[^ncp] and the vendor's own hardening guide. STIGs stay only as an optional reference (High only), for a product with no other published checklist.
-
-*High only* marks material that applies to FedRAMP High environments, such as STIGs, not to the Moderate civilian baseline this workbook targets. It's kept as an optional reference.
+- **Configuration baselines for a Moderate civilian agency.** The workbook targets FedRAMP Moderate civilian agencies, so its configuration authority is CISA and NIST. Books 11, 12 and 15 now say what a civilian agency uses. CISA's SCuBA baselines cover Microsoft 365 and Google Workspace,[^scuba] and BOD 25-01 makes their "shall" policies mandatory for in-scope tenants of Federal Civilian Executive Branch agencies.[^bod2501] For servers, network devices, hypervisors and cloud accounts, the agency sets its own CM-6 settings from common secure configurations it chooses,[^cm6] drawing on CIS Benchmarks,[^cis] the NIST National Checklist Program[^ncp] and the vendor's own hardening guide. The position on STIGs recorded here was replaced on [December 16, 2026](#stig-choice).
 
 ## Additions made, October 30, 2026
 
@@ -196,6 +194,10 @@ Two instruments from the December 3 list are now cited, so their rows moved to [
 ## Additions made, December 10, 2026
 
 - **Vendor advisories under SI-5.** SP 800-53 SI-5 asks the organization to receive security alerts and advisories from external organizations on an ongoing basis. [Book 12, Chapter 06](../books/b12-security-operations/06-vulnerability-management.md#b12-06-msrc) now names Microsoft's Security Update Guide as that intake for the Microsoft estate, read beside CISA's KEV catalog. Microsoft's "exploited" flag is an early warning; the BOD 26-04 clock still starts at KEV listing or first detection. Microsoft's cloud service CVEs are recorded as inherited risk, which is the shared-responsibility line BOD 26-04's guidance draws. No federal source was added or changed: SI-5, BOD 26-04 and the KEV catalog were already cited, and the Security Update Guide is a vendor source, so it is mapped in the [Microsoft Practice Crosswalk](graph-practice-crosswalk.md#microsoft-security-advisories) rather than here.
+
+## Changes made, December 16, 2026 {#stig-choice}
+
+- **STIGs aren't limited to High systems.** On October 29 this page labeled STIGs "High only," an optional reference for a product with no other published checklist. No federal rule found limits them that way, and NIST SP 800-70 Rev. 5 points civilian agencies to government checklists, DISA's included, before vendor ones.[^ncp] A Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline, then tailor, document and monitor it under CM-6 ([Book 12, Chapter 07](../books/b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle); [WD-155](../about/decision-register.md#wd-155)). BOD 25-01's required settings still apply to Microsoft 365 and Google Workspace tenants.
 
 ## Every federal source the books cite
 
@@ -489,7 +491,7 @@ The sweep also found and corrected five inconsistencies on October 23, 2026: Boo
 | Instrument | What it is | Books citing it | Status, as the books state it |
 |---|---|---|---|
 | [CUI program (generic)](source-register.md#controlled-unclassified-information-cui){#controlled-unclassified-information-cui} | Controlled Unclassified Information | Book 00 (Orientation & Program); Book 12 (Security Operations & Telemetry) | Cited as current |
-| STIGs | Security technical implementation guides | Book 09 (Network & Transport); Book 12 (Security Operations & Telemetry); Book 15 (Compliance Automation & Day-2 Operations) | High only: an optional reference since October 29, 2026, not the civilian baseline |
+| STIGs | Security technical implementation guides | Book 09 (Network & Transport); Book 12 (Security Operations & Telemetry); Book 15 (Compliance Automation & Day-2 Operations) | An optional source: a Moderate agency can choose one for its CM-6 settings. Not required ([December 16, 2026](#stig-choice)) |
 | FBI CJIS Security Policy | Criminal Justice Information Services | Book 15 (Compliance Automation & Day-2 Operations) | Cited as current |
 | FCC 19-76 | Report and Order implementing Kari's Law and RAY BAUM'S Act | Book 15 (Compliance Automation & Day-2 Operations) | Cited as current |
 | Federal Enterprise Architecture Framework | FEAF | Book 00 (Orientation & Program); Book 18 (Application Modernization) | Historical: survives on an archived 2013 page; A-130 §5.a(2) is the live requirement |

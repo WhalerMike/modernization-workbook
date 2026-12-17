@@ -17,3 +17,7 @@ Verdicts: **verified** (the source says it); **inference** (labelled on the page
 | 2 | No CIS Benchmark for Infoblox NIOS, so its STIGs are the only product-specific checklists there | What it covers | verified (absence on the CIS list) | ddireq-cis |
 | 3 | Deck slide 8 row "STIG" replaced by "Hardening guide"; slide 9 row relabelled "STIG (High only)" | Deck | reframed | — |
 | 4 | Intro: "capabilities a platform must deliver to meet them" narrowed to "to support them" (supports-not-satisfies claim language); no source change | Intro | reframed | — |
+
+## STIG wording, changed December 16, 2026
+
+The page treated STIGs as "High only." It now says a Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline. Source and verdicts: the log for [Book 12, Chapter 07](../../b12-security-operations/_verification/07-patch-configuration-and-baselines.md); approval: WD-155's note.

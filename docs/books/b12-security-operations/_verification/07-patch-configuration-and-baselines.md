@@ -140,3 +140,14 @@ Added `#b12-07-control-states` with change safety for baseline enforcement (G-01
 | # | Claim (short) | Where | Verdict | Source | Checked |
 |---|---|---|---|---|---|
 | P4-1 | Microsoft's safe-deployment practice for policy assignments: least critical tier first, validate compliance and application health, widen tier by tier | Control states, rollout and evidence | verified (new) | Learn, "Safe deployment of Azure Policy assignments" and "Azure Policy assignment structure," Enforcement mode, https://learn.microsoft.com/azure/governance/policy/how-to/policy-safe-deployment-practices | Nov 11, 2026 |
+
+## STIG wording, changed December 16, 2026
+
+The page said STIGs were "High only." The workbook owner approved the rewording on December 16, 2026 (WD-155's note quotes the question and the answer).
+
+| # | Claim (short) | Verdict | Source |
+|---|---|---|---|
+| 1 | Civilian agencies look first for NIST checklists, then DISA, NSA or CISA ones, then vendor ones, then others | verified | SP 800-70 Rev. 5, section 4.2 (PDF read December 16, 2026) |
+| 2 | Settings written for military environments are generally a high-water mark for civilian agencies, and each setting should be tested | verified | Same section |
+| 3 | No federal rule limits STIGs to High systems or requires a Moderate agency to use them | none found (a search result, not proof) | NIST, CISA, OMB and FedRAMP sources read December 16, 2026 |
+| 4 | The agency chooses, documents and monitors its settings | verified | SP 800-53 Rev. 5 CM-6 |

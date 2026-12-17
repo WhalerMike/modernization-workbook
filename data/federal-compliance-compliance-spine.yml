@@ -30,8 +30,8 @@
 # assessor decides it.
 #
 # Configuration-baseline wording follows the series' Moderate civilian framing:
-# the agency's CM-6 baseline (CIS Benchmarks, vendor hardening guides, the NIST
-# National Checklist Program); STIGs only as "(High only)" references.
+# the agency chooses its CM-6 baseline (a CIS Benchmark, a STIG, a vendor hardening
+# guide, a NIST National Checklist Program checklist or another documented source).
 
 tables:
   book-net-enforce:

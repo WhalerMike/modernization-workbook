@@ -53,7 +53,7 @@ No single posture tool sees every provider equally well, and every provider ship
 
 The table below gives the mechanism for each platform and what the FedRAMP Marketplace lists for the offering that includes it, as of the dataset published October 21, 2026.[^c08-marketplace] Whether a platform is "owned" is agency-specific; the right-hand column states the program's treatment either way.
 
-*High only* marks material that applies to FedRAMP High environments, such as STIGs, not to the Moderate civilian baseline this workbook targets. It's kept as an optional reference.
+A STIG is one of the common secure configurations a Moderate agency can choose for its CM-6 settings, like a CIS Benchmark, a vendor guide or another documented baseline. It isn't required, and its settings need tailoring and testing first ([Book 12, Chapter 07](07-patch-configuration-and-baselines.md#the-baseline-lifecycle)).
 
 | Platform | Posture mechanism | FedRAMP listing of the offering that includes it | Program treatment |
 |---|---|---|---|
@@ -61,7 +61,7 @@ The table below gives the mechanism for each platform and what the FedRAMP Marke
 | AWS | AWS Config conformance packs (including the NIST SP 800-53 Rev. 5 pack) and AWS Security Hub CSPM, including its CIS AWS Foundations Benchmark standard[^c08-aws-config][^c08-aws-shub][^c08-aws-cis] | Both services are listed under AWS US East/West (Class C, Moderate) and AWS GovCloud (Class D, High); the program's AWS workloads run in AWS GovCloud (US), which is a valid location for a Moderate system | Primary for AWS where owned, ahead of routing AWS evidence through Defender for Cloud |
 | Google Cloud | Security Command Center for posture[^c08-gcp-scc] | Sits within the Google Services offering, FedRAMP Certified at Class D (High) | Adoption default; until then, Defender for Cloud's Google Cloud connector is the only mechanism |
 | Oracle Cloud Infrastructure | Cloud Guard[^c08-oci-cg] | Listed in the Oracle Cloud Infrastructure-Government Cloud offering, Class D (High) | Adoption default and the only posture mechanism for OCI and its Kubernetes clusters; Defender for Cloud doesn't cover OCI[^c08-mdc-multicloud] |
-| VMware private cloud | Broadcom's *VMware Cloud Foundation Security Configuration and Hardening Guide*, measured by Security Posture Management in VCF Operations, with the CIS VMware ESXi benchmarks as a cross-check;[^c08-vcf-spm][^c08-cis] Broadcom's STIG readiness content is an optional reference (High only)[^c08-vcf-stig] | Customer-operated software has no FedRAMP certification of its own | Inherits the agency system's own authorization; posture evidence is the agency's to produce |
+| VMware private cloud | Broadcom's *VMware Cloud Foundation Security Configuration and Hardening Guide*, measured by Security Posture Management in VCF Operations, with the CIS VMware ESXi benchmarks as a cross-check;[^c08-vcf-spm][^c08-cis] Broadcom's STIG readiness content is another source the agency can choose[^c08-vcf-stig] | Customer-operated software has no FedRAMP certification of its own | Inherits the agency system's own authorization; posture evidence is the agency's to produce |
 
 : Posture mechanism, FedRAMP listing and program treatment per platform {.striped .hover}
 

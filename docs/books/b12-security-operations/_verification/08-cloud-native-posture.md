@@ -100,3 +100,7 @@ Under WD-156 the program's AWS workloads run in the commercial Regions and Assur
 ## AWS GovCloud restored (November 16, 2026)
 
 Under WD-157 the program's AWS workloads run in AWS GovCloud (US). The AWS row, the AWS corrections bullet and footnotes `c08-marketplace` and `c08-aws-fedramp` name the GovCloud offering again (claims 6 and 41). The Google Cloud changes of November 15 stand: Assured Workloads stays out of the program's mechanisms.
+
+## STIG wording, changed December 16, 2026
+
+The page treated STIGs as "High only." It now says a Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline. Source and verdicts: the log for [Book 12, Chapter 07](07-patch-configuration-and-baselines.md); approval: WD-155's note.

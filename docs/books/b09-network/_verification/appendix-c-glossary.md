@@ -92,3 +92,7 @@ The claim language was narrowed under the workbook's supports-not-satisfies rule
 | It is the one control family transport selection closes. | It is the one control family transport selection supports. | no source change |
 | It closes protection controls that transport can't, and it is a high-value target that needs its own controls. | It provides protection controls that transport can't, the agency and its assessor still own what is left, and it is a high-value target that needs its own controls. | no source change |
 | like every pipe, closes no protection control; | like every pipe, provides no protection control; | no source change |
+
+## STIG wording, changed December 16, 2026
+
+The page treated STIGs as "High only." It now says a Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline. Source and verdicts: the log for [Book 12, Chapter 07](../../b12-security-operations/_verification/07-patch-configuration-and-baselines.md); approval: WD-155's note.

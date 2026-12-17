@@ -108,3 +108,7 @@ No "must", "shall" or "required" was relabeled: each one in the guide states a p
 | P4-1 | `DoNotEnforce` evaluates without enforcing; recommended for testing a new assignment; remediation tasks can start in `DoNotEnforce` (used for the policy rollback row) | Control states; How-template coverage, Rollback | verified (unchanged; the page now also documents an `Enroll` mode for staged enforcement, which the guide doesn't use) | Microsoft Learn, "Azure Policy assignment structure," Enforcement mode, <https://learn.microsoft.com/azure/governance/policy/concepts/assignment-structure> | Nov 11, 2026 |
 | P4-2 | Conditional Access not supported with the Entra join extension on Arc servers (why emergency access exclusion is not applicable) | How-template coverage, Exclusions | carried from Book 05 Ch 09 by link | [Book 05, Chapter 09](../../b05-devices/09-servers-under-azure-arc.md#microsoft-entra-id-sign-in) | Nov 11, 2026 |
 | P4-3 | Rings, change window, backout triggers and post-change validation | Change safety | restated-as-design (the existing waves; new statements marked *design guidance*) | Book 00 Appendix D, change safety | Nov 11, 2026 |
+
+## STIG wording, changed December 16, 2026
+
+The page treated STIGs as "High only." It now says a Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline. Source and verdicts: the log for [Book 12, Chapter 07](../../b12-security-operations/_verification/07-patch-configuration-and-baselines.md); approval: WD-155's note.

@@ -237,7 +237,7 @@ SSE (security service edge)
 : The security services layer of SASE: the secure web gateway, cloud access security broker, firewall and zero trust network access functions that sit above SD-WAN and inspect and govern traffic. See [Chapter 02](02-transport-is-physics-control-is-compliance.md) and [Chapter 05](05-sd-wan-sase-and-governed-transport.md).
 
 STIG (Security Technical Implementation Guide)
-: A configuration guide for a specific product and version.[^aC-stig] It isn't part of the Moderate civilian baseline; since CIS stopped listing an IIS benchmark, the workbook recommends the IIS STIGs as the IIS hardening baseline ([Chapter 11](11-field-office-wan-transformation.md)). See CIS Benchmarks, CM-6 and NCP.
+: A configuration guide for a specific product and version.[^aC-stig] A Moderate agency can choose one as a source of its CM-6 settings, after tailoring and testing ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle)); no federal rule found requires it. Since CIS stopped listing an IIS benchmark, the workbook recommends the IIS STIGs as the IIS hardening baseline ([Chapter 11](11-field-office-wan-transformation.md)). See CIS Benchmarks, CM-6 and NCP.
 
 ## T–Z
 
