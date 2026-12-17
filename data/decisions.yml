@@ -2095,7 +2095,7 @@
   date: 2026-11-13
   question: Which Microsoft 365 cloud and which federal sources does the workbook cover?
   options: ["GCC Moderate as the target, with other clouds and their sources as side notes", "GCC Moderate only, with civilian sources"]
-  choice: "The workbook covers Microsoft 365 GCC Moderate only, with commercial Azure: no GCC High or DoD, and none of the DoD policy sources (its zero trust strategy and reference architecture, the cloud computing SRG and impact levels, the 8140 and 8570 workforce directives, CMMC, or STIGs framed as its material). Where a page needs an authority, it cites the civilian source: the CISA Zero Trust Maturity Model, OMB M-22-09, NIST SP 800-207, SP 800-53 and SP 800-63, or FedRAMP."
+  choice: "The workbook covers Microsoft 365 GCC Moderate only, with commercial Azure: no GCC High or DoD, and none of the DoD policy sources (its zero trust strategy and reference architecture, the cloud computing SRG and impact levels, the 8140 and 8570 workforce directives, or CMMC). For CM-6 settings a Moderate agency can choose STIGs, CIS Benchmarks or another documented baseline, which it documents and monitors; BOD 25-01's required settings still apply. Where a page needs an authority, it cites the civilian source: the CISA Zero Trust Maturity Model, OMB M-22-09, NIST SP 800-207, SP 800-53 and SP 800-63, or FedRAMP."
   rationale: "GCC Moderate is the only environment the workbook is written for; other clouds and their sources added noise and kept creeping back into pages, decks and kits."
   basis: workbook-design
   sources:
@@ -2106,7 +2106,7 @@
   prs: [613, 615, 616, 617]
   status: recommended
   editorial: true
-  note: "Basis: workbook owner decision, November 13, 2026. Supersedes WD-004, WD-076, WD-085, WD-091 and WD-145. The kits sweep PR applies it to the example code. On November 13, 2026 the owner also had the superseded entries' recorded wording rewritten to remove GCC High and DoD."
+  note: "Basis: workbook owner decision, November 13, 2026. Supersedes WD-004, WD-076, WD-085, WD-091 and WD-145. The kits sweep PR applies it to the example code. On November 13, 2026 the owner also had the superseded entries' recorded wording rewritten to remove GCC High and DoD. Reworded December 16, 2026 on STIGs only; the scope is unchanged. The earlier wording listed \"STIGs framed as its material\" among the excluded sources. The owner was asked: \"the workbook says DISA STIGs are for High systems only. The research found no federal rule that limits them that way. May the CIS session reword it to say that a Moderate agency can choose STIGs, CIS Benchmarks or another documented baseline? I recommend yes. It would also change the wording of decision WD-155, but the workbook would still cover GCC Moderate only.\" The owner answered: \"Yes\". Source: NIST SP 800-70 Rev. 5, section 4.2."
 
 - id: WD-156
   date: 2026-11-15

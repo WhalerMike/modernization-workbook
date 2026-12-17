@@ -232,7 +232,7 @@ Verify all authorization claims on the FedRAMP Marketplace at procurement.
 | Google Security Command Center (GCP, adoption default, FedRAMP-authorized above Moderate) | <https://cloud.google.com/security-command-center> |
 | VCF Operations Security Posture Management (VMware, owned; benchmarks include the VMware Cloud Foundation Security Configuration and Hardening Guide) | <https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-1/security-and-compliance/security-posture-management/compliance-assessment-and-reporting-using-security-posture-management.html> |
 | CIS VMware ESXi 8.0 (1.4.0) and 9.0 (1.0.0) Benchmarks (VMware, vendor-neutral cross-check) | <https://www.cisecurity.org/cis-benchmarks> (accessed Oct 29, 2026) |
-| Broadcom VCF STIG content (optional reference, High only: material for FedRAMP High environments, not the Moderate civilian baseline) | <https://techdocs.broadcom.com/us/en/vmware-cis/vcf/stig/9-0/vcf-stig-documentation/docs-tutorials-Aria-aria.html> |
+| Broadcom VCF STIG content (optional: one of the baselines an agency can choose) | <https://techdocs.broadcom.com/us/en/vmware-cis/vcf/stig/9-0/vcf-stig-documentation/docs-tutorials-Aria-aria.html> |
 | Oracle Cloud Guard (OCI, adoption default, residual-gap closer, FedRAMP Class D (High)) | <https://www.oracle.com/security/cloud-security/cloud-guard/> |
 | Palo Alto Prisma Cloud (CNAPP; FedRAMP Moderate and High offerings) | <https://www.paloaltonetworks.com/blog/prisma-cloud/fedramp-high-impact-ready/> |
 | Wiz for Government (CNAPP, FedRAMP High) | <https://www.wiz.io/blog/wiz-achieves-fedramp-high-authorization> |

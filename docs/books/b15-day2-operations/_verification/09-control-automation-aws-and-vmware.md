@@ -126,3 +126,7 @@ Re-checked after the weekly source watch (issue #499) reported a change in a cit
 ## AWS GovCloud restored (November 16, 2026)
 
 Under WD-157 the program's AWS workloads run in AWS GovCloud (US). The AWS GovCloud changes made on November 15, 2026 under WD-156 (PR #627) were reversed on this page: its GovCloud claims, footnotes and wording are back as verified before that date, and the rest of this record stands.
+
+## STIG wording, changed December 16, 2026
+
+The page treated STIGs as "High only." It now says a Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline. Source and verdicts: the log for [Book 12, Chapter 07](../../b12-security-operations/_verification/07-patch-configuration-and-baselines.md); approval: WD-155's note.

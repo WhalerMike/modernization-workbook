@@ -178,3 +178,7 @@ Under WD-157 the program's AWS workloads run in AWS GovCloud (US). The AWS GovCl
 | Figure | Where | Verdict | Source |
 |---|---|---|---|
 | Figure `ansible-one-owner-per-setting`: the CMDB record's `config_owner` and `patch_owner` decide which tool writes and patches; Ansible writes only where it owns; `PatchOwner` tag and Update Manager; job results to the evidence store; the four coverage tiers | One owning tool per setting | restated-as-design | Program design from this guide's rules 1 to 5 and the tier table; Learn, "Connect machines to Azure Arc at scale with Ansible" and "Azure Connected Machine agent deployment options" (Ansible among the at-scale methods) |
+
+## STIG wording, changed December 16, 2026
+
+The page treated STIGs as "High only." It now says a Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline. Source and verdicts: the log for [Book 12, Chapter 07](../../b12-security-operations/_verification/07-patch-configuration-and-baselines.md); approval: WD-155's note.

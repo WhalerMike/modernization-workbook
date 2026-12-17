@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 0ed075113247fb4c97944ecca7ea044f95212599845ef83c3cdf211128938878
-last-reviewed: 2026-12-02
+reviewed-sha256: 9f8b59c4128e13d90d8ef03eebd6386a8035e2f67ec6ff7163678afaebc60275
+last-reviewed: 2026-12-16
 ---
 # Ansible for Configuration Automation
 
@@ -39,7 +39,7 @@ It follows the identity and device material's four tracks: HR for people, Intune
 
 Facts in this guide come from the chapters it links to, and the ones the chapters don't carry were checked on October 29, 2026 against Microsoft Learn, Red Hat's documentation, the FedRAMP Marketplace, AWS, CISA, CIS, NIST, the Ansible Lockdown project and the Ansible documentation, and are footnoted. The Ansible community documentation site refused automated requests on that date, so Ansible facts were checked against the source files the site is built from, and the footnotes give the published address. Statements marked *(design guidance)* are the program's recommendations, as in the books. Product names are examples, not endorsements.
 
-The guide is written for a FedRAMP Moderate civilian agency, so configuration baselines are the agency's own CM-6 settings, drawn from civilian sources such as the CIS Benchmarks, the NIST National Checklist Program and the vendor's hardening guide. *High only* marks material that applies to FedRAMP High systems, such as STIGs, not to the Moderate civilian baseline this workbook targets. It's kept as an optional reference.
+The guide is written for a FedRAMP Moderate civilian agency, so configuration baselines are the agency's own CM-6 settings, drawn from civilian sources such as the CIS Benchmarks, the NIST National Checklist Program and the vendor's hardening guide. A STIG is one of the common secure configurations a Moderate agency can choose for its CM-6 settings, like a CIS Benchmark, a vendor guide or another documented baseline. It isn't required, and its settings need tailoring and testing first ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle)).
 
 ## What Ansible is, and what it isn't {#what-ansible-is}
 
@@ -143,7 +143,7 @@ Ownership needs care here *(design guidance)*. Where a vendor controller already
 
 ### VMware {#vmware}
 
-Two layers, two owners. Virtual machines on vCenter can be tier 1: Arc-enabled VMware vSphere installs the Connected Machine agent on supported VMs at scale ([Book 05, Chapter 09](../b05-devices/09-servers-under-azure-arc.md#choose-a-method)). The hypervisor and its appliances can't run an operating system agent, and that's where Ansible fits. Their baseline is the agency's CM-6 settings, drawn from Broadcom's VMware Cloud Foundation Security Configuration and Hardening Guide and the CIS VMware ESXi 8.0 (1.4.0) and 9.0 (1.0.0) Benchmarks;[^ans-cis] Book 15 covers how VMware's own tools assess them ([Book 15, Chapter 09](../b15-day2-operations/09-control-automation-aws-and-vmware.md#vmware-hardening-content)). Broadcom's STIG readiness content for VMware Cloud Foundation 9 *(High only)* also remediates appliances with Ansible playbooks, an optional reference. Book 15 records which content version each scan used, and the same discipline applies to the playbook version that remediated.
+Two layers, two owners. Virtual machines on vCenter can be tier 1: Arc-enabled VMware vSphere installs the Connected Machine agent on supported VMs at scale ([Book 05, Chapter 09](../b05-devices/09-servers-under-azure-arc.md#choose-a-method)). The hypervisor and its appliances can't run an operating system agent, and that's where Ansible fits. Their baseline is the agency's CM-6 settings, drawn from Broadcom's VMware Cloud Foundation Security Configuration and Hardening Guide and the CIS VMware ESXi 8.0 (1.4.0) and 9.0 (1.0.0) Benchmarks;[^ans-cis] Book 15 covers how VMware's own tools assess them ([Book 15, Chapter 09](../b15-day2-operations/09-control-automation-aws-and-vmware.md#vmware-hardening-content)). Broadcom's STIG readiness content for VMware Cloud Foundation 9, which an agency can choose instead or as a cross-check, also remediates appliances with Ansible playbooks. Book 15 records which content version each scan used, and the same discipline applies to the playbook version that remediated.
 
 For VM inventory, use the `vmware.vmware.vms` inventory plugin. The older `community.vmware.vmware_vm_inventory` plugin was removed in community.vmware 7.0.0, which points to `vmware.vmware.vms` instead.[^ans-vmware-inv] The `vmware.vmware_rest` collection reads vCenter through its REST API, for example `vcenter_vm_info` to list virtual machines.[^ans-vmware-rest] Where VMware's own Configuration Profiles or Security Posture Management already govern a setting, those own it ([Book 15, Chapter 09](../b15-day2-operations/09-control-automation-aws-and-vmware.md)), and Ansible reads.
 

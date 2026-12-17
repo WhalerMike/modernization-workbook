@@ -53,7 +53,7 @@ Each baseline moves through four as-code stages; the last two are what turn a on
 |---|---|---|---|
 | SCuBA baseline conformance packs | CM-6 cloud business-app baseline | ScubaGear assessment + policy-as-code | equivalent CIS cloud benchmark packs |
 | Guest/machine-config baselines | CM-2/6 OS configuration | Azure Machine Config (Guest Config) | AWS SSM State Manager; GCP OS Config |
-| Host hardening roles | CM-6/7 least functionality | Ansible/DSC roles mapped to CIS Benchmarks or the vendor guide (STIG roles only as an optional High-only reference) | Chef/Puppet equivalents |
+| Host hardening roles | CM-6/7 least functionality | Ansible/DSC roles mapped to the baseline the agency chose: a CIS Benchmark, a STIG or the vendor guide | Chef/Puppet equivalents |
 | Drift detection + reconciliation | CM-3 change control; SI-2 flaw feed | Config drift export to evidence contract | native config-compliance exports |
 
 ## Illustrative artifact — a machine-config baseline with drift export
@@ -118,4 +118,4 @@ Volume III proves conformance tooling *measures drift from an intended state; it
 
 # Provenance
 
-Draft. Products are deployed examples; substitution columns preserve the mechanism. The baseline YAML is an illustrative pattern to adapt, not a drop-in pack. Baseline sources (CISA SCuBA, CIS Benchmarks, NIST National Checklist Program, vendor hardening guides) cite their publishing authority. This workbook targets FedRAMP Moderate civilian agencies: NIST SP 800-53 Rev. 5 CM-6 lets the agency choose its common secure configurations (vendors, federal agencies, consortia and others; https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), so a STIG is never the required baseline. It may be borrowed as an optional reference (High only: material for FedRAMP High environments) where it is the only published checklist for a product.
+Draft. Products are deployed examples; substitution columns preserve the mechanism. The baseline YAML is an illustrative pattern to adapt, not a drop-in pack. Baseline sources (CISA SCuBA, CIS Benchmarks, NIST National Checklist Program, vendor hardening guides) cite their publishing authority. This workbook targets FedRAMP Moderate civilian agencies: NIST SP 800-53 Rev. 5 CM-6 lets the agency choose its common secure configurations (vendors, federal agencies, consortia and others; https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), so an agency can choose a STIG, a CIS Benchmark or another documented baseline, and none of them is required. How to choose is in [Book 12, Chapter 07](../books/b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle).
