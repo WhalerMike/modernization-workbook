@@ -523,23 +523,23 @@
  ],
  "3": [
   [
-   0.05,
-   0.9,
+   0.1,
+   1.113,
    "Which cloud?"
   ],
   [
-   0.95,
-   12.375,
+   1.163,
+   11.738,
    "For this estate, a G C C tenant, every Graph read and write goes to the worldwide endpoint, and the three Graph calls this chapter writes with are all listed for the global service that G C C uses."
   ],
   [
-   13.325,
-   8.9,
+   12.9,
+   8.488,
    "The code takes the host from its cloud table and checks it on every request, which matters because Learn's tutorial simply hard-codes the worldwide host."
   ],
   [
-   22.225,
-   10.363,
+   21.387,
+   9.387,
    "On the directory side, the disables go only to the domain you name, and one detail to remember: the disable command won't work against a read-only domain controller."
   ]
  ]

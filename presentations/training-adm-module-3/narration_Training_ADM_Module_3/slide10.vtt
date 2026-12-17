@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.831
+00:00:00.100 --> 00:00:03.387
 Lab 2 runs the library in a
 test tenant, never production,
 
 2
-00:00:03.831 --> 00:00:08.187
+00:00:03.387 --> 00:00:07.175
 with fictional users whose slots
 match the population fixture.
 
 3
-00:00:08.187 --> 00:00:11.195
+00:00:07.175 --> 00:00:09.986
 Sign in to the right cloud
 with the least you need:
 
 4
-00:00:11.195 --> 00:00:14.126
+00:00:09.986 --> 00:00:12.775
 a Groups Administrator,
 in a delegated session.
 
 5
-00:00:14.126 --> 00:00:17.800
+00:00:12.775 --> 00:00:16.262
 Create the library's groups
 paused, so nothing moves yet.
 
 6
-00:00:17.800 --> 00:00:22.330
+00:00:16.262 --> 00:00:20.535
 Compare the offline evaluator with
 Graph's beta evaluator for every test,
 
 7
-00:00:22.330 --> 00:00:25.300
+00:00:20.535 --> 00:00:23.337
 so you know the evaluator
 agrees with the engine.
 
 8
-00:00:25.300 --> 00:00:29.578
+00:00:23.337 --> 00:00:27.255
 Then turn processing on and
 shadow-diff live with V K D G oh four,
 
 9
-00:00:29.578 --> 00:00:33.600
+00:00:27.255 --> 00:00:30.937
 and drill an incident pause
 and resume with the manifest.
 
 10
-00:00:33.600 --> 00:00:36.475
+00:00:30.937 --> 00:00:33.703
 To back it out, step six
 deletes the test groups,
 
 11
-00:00:36.475 --> 00:00:40.788
+00:00:33.703 --> 00:00:37.852
 then lists every dynamic group and
 administrative unit that isn't on,
 
 12
-00:00:40.788 --> 00:00:45.100
+00:00:37.852 --> 00:00:42.000
 to confirm nothing is left paused
 that the record didn't pause before.
 
 13
-00:00:45.100 --> 00:00:47.250
+00:00:42.000 --> 00:00:44.038
 The authors haven't run Lab 2.
 
 14
-00:00:47.250 --> 00:00:51.163
+00:00:44.038 --> 00:00:47.540
 Follow Chapter 04's Lab 2, step by step.

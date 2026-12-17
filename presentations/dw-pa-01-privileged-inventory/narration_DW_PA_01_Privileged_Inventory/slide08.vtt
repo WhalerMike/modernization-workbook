@@ -1,47 +1,47 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.988
+00:00:00.100 --> 00:00:02.912
 The rest of the gaps are
 about trust and reach.
 
 2
-00:00:02.988 --> 00:00:06.983
+00:00:02.912 --> 00:00:06.768
 The sample prints raw identifiers
 with no names and no tier,
 
 3
-00:00:06.983 --> 00:00:09.675
+00:00:06.768 --> 00:00:09.399
 and a reviewer can't act on an identifier.
 
 4
-00:00:09.675 --> 00:00:13.650
+00:00:09.399 --> 00:00:13.100
 It signs in without naming a
 cloud or limiting its permissions.
 
 5
-00:00:13.650 --> 00:00:15.713
+00:00:13.100 --> 00:00:14.921
 Its transitive read uses beta,
 
 6
-00:00:15.713 --> 00:00:19.425
+00:00:14.921 --> 00:00:18.200
 on a worldwide host fixed in
 the code and never checked.
 
 7
-00:00:19.425 --> 00:00:21.307
+00:00:18.200 --> 00:00:20.054
 And it says nothing about Azure,
 
 8
-00:00:21.307 --> 00:00:25.287
+00:00:20.054 --> 00:00:23.975
 where Owner and User Access
 Administrator are just as privileged.
 
 9
-00:00:25.287 --> 00:00:29.481
+00:00:23.975 --> 00:00:27.993
 So the verdict is: keep Learn's page
 as the model and the cross-check,
 
 10
-00:00:29.481 --> 00:00:32.388
+00:00:27.993 --> 00:00:30.310
 but don't use its loop as the inventory.

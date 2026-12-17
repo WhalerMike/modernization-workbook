@@ -1,68 +1,68 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.313
+00:00:00.100 --> 00:00:03.375
 If the agency does run its
 own servers, which ones?
 
 2
-00:00:03.313 --> 00:00:08.787
+00:00:03.375 --> 00:00:08.225
 Where its DNS runs on an Infoblox
 Grid, vNIOS is the natural choice.
 
 3
-00:00:08.787 --> 00:00:11.476
+00:00:08.225 --> 00:00:10.747
 It joins the same Grid
 and takes its policy
 
 4
-00:00:11.476 --> 00:00:14.012
+00:00:10.747 --> 00:00:13.125
 from the Grid Master, in the same console.
 
 5
-00:00:14.012 --> 00:00:18.600
+00:00:13.125 --> 00:00:17.463
 One caution: vNIOS failover in
 GovCloud is a point to confirm.
 
 6
-00:00:18.600 --> 00:00:21.056
+00:00:17.463 --> 00:00:19.857
 BIND is the choice when there's no Grid,
 
 7
-00:00:21.056 --> 00:00:24.700
+00:00:19.857 --> 00:00:23.412
 for a small footprint, or when
 a tool expects BIND itself.
 
 8
-00:00:24.700 --> 00:00:29.642
+00:00:23.412 --> 00:00:27.768
 BIND has no policy plane of its
 own; in the workbook's DNS design,
 
 9
-00:00:29.642 --> 00:00:33.325
+00:00:27.768 --> 00:00:31.013
 its policy comes from
 the DDI platform and Git.
 
 10
-00:00:33.325 --> 00:00:34.313
+00:00:31.013 --> 00:00:32.024
 Which BIND?
 
 11
-00:00:34.313 --> 00:00:38.337
+00:00:32.024 --> 00:00:35.400
 ISC supports each even-numbered
 branch for four years.
 
 12
-00:00:38.337 --> 00:00:44.142
+00:00:35.400 --> 00:00:41.088
 As of October twenty-ninth, 9.20 is
 the supported production branch,
 
 13
-00:00:44.142 --> 00:00:49.525
+00:00:41.088 --> 00:00:46.363
 with end of life in 2028, and 9.18
 reached end of life in June 2026.
 
 14
-00:00:49.525 --> 00:00:54.500
+00:00:46.363 --> 00:00:51.140
 Operating-system packages follow their
 vendor, so record which support you rely on.

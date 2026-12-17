@@ -1,76 +1,76 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.763
+00:00:00.100 --> 00:00:04.462
 Azure private endpoints are the most common
 source of private-address split-brain.
 
 2
-00:00:04.763 --> 00:00:09.020
+00:00:04.462 --> 00:00:08.486
 When you create one, Azure writes
 its record into a private zone,
 
 3
-00:00:09.020 --> 00:00:11.476
+00:00:08.486 --> 00:00:10.837
 and public DNS points into that name.
 
 4
-00:00:11.476 --> 00:00:13.626
+00:00:10.837 --> 00:00:12.763
 You only get the private answer if your
 
 5
-00:00:13.626 --> 00:00:16.113
+00:00:12.763 --> 00:00:14.988
 query reaches a resolver
 linked to that zone.
 
 6
-00:00:16.113 --> 00:00:17.625
+00:00:14.988 --> 00:00:16.500
 So the rule is simple.
 
 7
-00:00:17.625 --> 00:00:21.958
+00:00:16.500 --> 00:00:20.508
 Every origin, whether on-premises,
 another cloud or the branch,
 
 8
-00:00:21.958 --> 00:00:26.800
+00:00:20.508 --> 00:00:24.988
 forwards the service's public zone
 to the Azure DNS Private Resolver.
 
 9
-00:00:26.800 --> 00:00:28.075
+00:00:24.988 --> 00:00:26.363
 Not the private zone.
 
 10
-00:00:28.075 --> 00:00:30.630
+00:00:26.363 --> 00:00:28.789
 And use Microsoft's
 recommended zone names,
 
 11
-00:00:30.630 --> 00:00:34.250
+00:00:28.789 --> 00:00:32.225
 because records are generated
 automatically only for those.
 
 12
-00:00:34.250 --> 00:00:37.579
+00:00:32.225 --> 00:00:35.454
 The Private Resolver is a
 bridge, not an authority,
 
 13
-00:00:37.579 --> 00:00:42.613
+00:00:35.454 --> 00:00:40.338
 so you reach it by forwarding, never by
 delegation, and deploy one per region.
 
 14
-00:00:42.613 --> 00:00:44.862
+00:00:40.338 --> 00:00:42.304
 Addresses need the same discipline,
 
 15
-00:00:44.862 --> 00:00:49.962
+00:00:42.304 --> 00:00:46.762
 with the enterprise IPAM as the authority
 and the clouds reconciled against it.
 
 16
-00:00:49.962 --> 00:00:52.924
+00:00:46.762 --> 00:00:49.460
 Put it together, and you
 get one governed path.

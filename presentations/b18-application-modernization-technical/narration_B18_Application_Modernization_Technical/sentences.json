@@ -244,74 +244,74 @@
   ],
   [
    2.788,
-   5.388,
-   "Seven rules run in order, and the first match wins, which keeps the cheapest answer on top."
+   5.338,
+   "Six rules run in order, and the first match wins, which keeps the cheapest answer on top."
   ],
   [
-   8.175,
+   8.125,
    6.463,
    "Retire, retain, rehost and replatform come first, and only then refactor and rebuild."
   ],
   [
-   14.637,
-   2.675,
-   "The seventh rule is what makes this work at scale."
+   14.588,
+   5.588,
+   "Then a seventh rule is checked against that result, as an override, and it's what makes this work at scale."
   ],
   [
-   17.312,
+   20.175,
    12.412,
    "High-impact systems headed for a rewrite, high-impact systems with open dependency questions, applications that hold a master record with many outside exchanges, and anything an owner disputes, get a deep study."
   ],
   [
-   29.725,
+   32.587,
    2.962,
    "Everything else gets a decision for the cost of scoring."
   ],
   [
-   32.688,
+   35.55,
    5.025,
    "So thousands of applications get decided, and the real analysis goes where it counts."
   ],
   [
-   37.712,
+   40.575,
    2.275,
    "Next, the people who confirm it."
   ]
  ],
  "8": [
   [
-   0.05,
-   2.688,
+   0.1,
+   2.725,
    "The rubric proposes; owners confirm."
   ],
   [
-   2.737,
-   8.338,
+   2.775,
+   8.062,
    "Each application's owner gets a fixed window to agree, or to contest with evidence, and a bad score gets corrected, not argued around."
   ],
   [
-   11.075,
-   8.175,
-   "What comes out is a decision record: the disposition, the scores, the rule that fired, the owner's agreement and a review date."
+   10.838,
+   7.625,
+   "What comes out is a triage record: the disposition, the scores, the rule that fired, the owner's agreement and a review date."
   ],
   [
-   19.25,
-   4.787,
+   18.462,
+   4.65,
    "That one record serves the architecture plan, capital planning and the auditor."
   ],
   [
-   24.038,
-   6.675,
+   23.113,
+   6.612,
    "And before you run it across the portfolio, calibrate it on a few dozen applications your architects already know well."
   ],
   [
-   30.712,
-   1.312,
+   29.725,
+   1.2,
    "That's Module 1."
   ],
   [
-   32.025,
-   1.188,
+   30.925,
+   1.325,
    "Now, the target."
   ]
  ],
@@ -334,48 +334,48 @@
  ],
  "10": [
   [
-   0.05,
-   1.075,
+   0.1,
+   1.25,
    "Here's the target."
   ],
   [
-   1.125,
-   3.237,
+   1.3,
+   2.913,
    "React front ends that only call A P I's."
   ],
   [
-   4.362,
-   6.975,
+   4.213,
+   6.675,
    "A thin Node layer where a front end needs one, and a gateway that also acts as the switch for incremental replacement."
   ],
   [
-   11.338,
-   4.912,
+   10.887,
+   4.6,
    "Java and Spring Boot services that each publish a contract and own their data."
   ],
   [
-   16.25,
-   2.663,
+   15.488,
+   2.6,
    "And everything in containers on Kubernetes."
   ],
   [
-   18.913,
-   7.2,
-   "These are mainstream choices with big labor pools and long support windows, because these business rules will live for decades."
+   18.087,
+   6.725,
+   "These are mainstream choices with big labor pools and long support windows, because these business rules will liv for decades."
   ],
   [
-   26.113,
-   2.975,
+   24.812,
+   3.025,
    "And they're the program's design, not a federal rule."
   ],
   [
-   29.087,
-   4.162,
+   27.837,
+   3.975,
    "An agency built on .NET can keep the structure and swap the list."
   ],
   [
-   33.25,
-   1.45,
+   31.812,
+   1.55,
    "Next, the clocks."
   ]
  ],
@@ -507,33 +507,33 @@
  ],
  "14": [
   [
-   0.05,
-   7.3,
+   0.1,
+   6.825,
    "Code can be replaced a piece at a time, but data moves once, and the move isn't done until you can prove nothing was lost."
   ],
   [
-   7.35,
-   8.6,
+   6.875,
+   8.05,
    "So the program treats it as three jobs: convert the schema, move the rows, and prove the result, looping back on any mismatch."
   ],
   [
-   15.95,
-   3.562,
+   14.925,
+   3.413,
    "Choosing the engine is usually settled by what you already run."
   ],
   [
-   19.512,
-   4.175,
+   18.337,
+   4.013,
    "And remember that the engine also decides which conversion tools you can use."
   ],
   [
-   23.688,
-   5.925,
-   "If the target is SQL Server, arrive already on Book 6's modern sign-in pattern."
+   22.35,
+   5.4,
+   "If the target is sequel Server, arrive already on Book 6's modern sign-in pattern."
   ],
   [
-   29.613,
-   2.25,
+   27.75,
+   2.325,
    "Next, where conversions go wrong."
   ]
  ],
@@ -660,38 +660,38 @@
  ],
  "18": [
   [
-   0.05,
-   6.287,
+   0.1,
+   6.05,
    "There are three ways to cut over: all at once, in phases, or by running both systems in parallel."
   ],
   [
-   6.338,
-   5.562,
+   6.1,
+   5.188,
    "All three end at the same gate: three clean validation results and a rehearsed way back."
   ],
   [
-   11.9,
-   10.537,
-   "Phases and parallel runs mean both systems live side by side for a while, and here's the rule that matters most: never let the application write to both databases."
+   11.287,
+   9.525,
+   "Phases and parallel runs mean both systems liv side by side for a while, and here's the rule that matters most: never let the application write to both databases."
   ],
   [
-   22.438,
-   2.237,
+   20.812,
+   2.112,
    "Those writes drift apart silently."
   ],
   [
-   24.675,
-   5.475,
+   22.925,
+   4.662,
    "Instead, one system owns each table, and changes are replicated from the log."
   ],
   [
-   30.15,
-   1.312,
+   27.587,
+   1.288,
    "That's Module 2."
   ],
   [
-   31.462,
-   1.363,
+   28.875,
+   1.525,
    "Next, Part 2."
   ]
  ],

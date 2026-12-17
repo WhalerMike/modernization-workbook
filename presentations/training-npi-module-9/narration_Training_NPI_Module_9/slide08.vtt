@@ -1,73 +1,88 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.148
+00:00:00.100 --> 00:00:04.039
 The only thing this chapter ever
 writes is the two agent policies,
 
 2
-00:00:04.148 --> 00:00:06.500
+00:00:04.039 --> 00:00:06.300
 report-only, and that's the kit's design.
 
 3
-00:00:06.500 --> 00:00:10.714
+00:00:06.300 --> 00:00:10.178
 The plan compares the two reviewed
 policies with the tenant's,
 
 4
-00:00:10.714 --> 00:00:13.688
+00:00:10.178 --> 00:00:12.950
 and says create, in place,
 or differs for each.
 
 5
-00:00:13.688 --> 00:00:16.835
+00:00:12.950 --> 00:00:15.869
 Where decision D N P six
 says agent Conditional
 
 6
-00:00:16.835 --> 00:00:20.225
+00:00:15.869 --> 00:00:19.012
 Access isn't published, it
 marks them not available.
 
 7
-00:00:20.225 --> 00:00:23.988
+00:00:19.012 --> 00:00:22.374
 And it refuses a reviewed file
 that isn't report-only Block.
 
 8
-00:00:23.988 --> 00:00:26.213
+00:00:22.374 --> 00:00:24.687
 The write path is a separate script.
 
 9
-00:00:26.213 --> 00:00:30.227
+00:00:24.687 --> 00:00:28.352
 It refuses to run unless the
 plan's hash is the approved one,
 
 10
-00:00:30.227 --> 00:00:34.074
+00:00:28.352 --> 00:00:31.863
 for this tenant and cloud, and
 no more than seven days old.
 
 11
-00:00:34.074 --> 00:00:38.700
+00:00:31.863 --> 00:00:35.963
 Every write creates a report-only
 policy with Block as the only grant.
 
 12
-00:00:38.700 --> 00:00:42.713
+00:00:35.963 --> 00:00:39.812
 It runs as a person with the
 Conditional Access Administrator role.
 
 13
-00:00:42.713 --> 00:00:44.650
+00:00:39.812 --> 00:00:41.874
 And it never turns a policy on.
 
 14
-00:00:44.650 --> 00:00:49.493
+00:00:41.874 --> 00:00:46.734
+A person turns on the high-risk block,
+once its report-only results are reviewed,
+
+15
+00:00:46.734 --> 00:00:49.350
+because B O D twenty-five
+oh-one requires it.
+
+16
+00:00:49.350 --> 00:00:53.821
 Microsoft Learn's page on Conditional
 Access for agents lists the feature as
 
-15
-00:00:49.493 --> 00:00:54.562
-preview, so that waits until the agent
-targets leave preview in the agency's cloud.
+17
+00:00:53.821 --> 00:00:56.336
+preview, so the other
+policy waits until the
+
+18
+00:00:56.336 --> 00:00:59.210
+agent targets leave preview
+in the agency's cloud.

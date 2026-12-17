@@ -263,38 +263,38 @@
  ],
  "7": [
   [
-   0.05,
-   2.975,
-   "\u201cIs this required at Moderate?\u201d sounds like one question."
+   0.1,
+   3.163,
+   "Is this required at Moderate?\u201d sounds like one question."
   ],
   [
-   3.025,
-   6.05,
+   3.212,
+   5.838,
    "It's two: nist's baseline for the agency's system, and fed-ramp's class for the provider's service."
   ],
   [
-   9.075,
-   9.062,
-   "The series crosswalk indexes 149 controls, but it's a pointer to where each one is treated, not proof it's closed or inherited."
+   9.05,
+   8.325,
+   "The series crosswalk indexes 152 controls, but it's a pointer to where each one is treated, not proof it's closed or inherited."
   ],
   [
-   18.137,
-   5.35,
+   17.375,
+   5.175,
    "It covers fewer than half the Moderate baseline, so it can't stand in for the security plan."
   ],
   [
-   23.488,
-   11.688,
+   22.55,
+   11.15,
    "The decision: fill the product inventory questionnaire against the estate as it is, verify each fed-ramp status on the day you record it, and decide every flag before the security plan is written."
   ],
   [
-   35.175,
-   4.825,
+   33.7,
+   4.55,
    "An uncertified service inside the boundary goes to the authorizing official."
   ],
   [
-   40.0,
-   2.325,
+   38.25,
+   2.413,
    "Next, when a control is closed."
   ]
  ],

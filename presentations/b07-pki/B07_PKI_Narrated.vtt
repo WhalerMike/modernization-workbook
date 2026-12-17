@@ -132,862 +132,862 @@ And the rules certificates live
 under are already changing.
 
 28
-00:01:42.800 --> 00:01:47.162
+00:01:42.850 --> 00:01:47.038
 A certificate estate used to be something
 you could leave alone between renewals.
 
 29
-00:01:47.162 --> 00:01:48.850
+00:01:47.038 --> 00:01:48.812
 Three changes have ended that.
 
 30
-00:01:48.850 --> 00:01:53.125
+00:01:48.812 --> 00:01:52.900
 First, public TLS lifetimes are
 shrinking on a fixed schedule.
 
 31
-00:01:53.125 --> 00:01:57.438
+00:01:52.900 --> 00:01:56.757
 The maximum fell to
 200 days in March 2026,
 
 32
-00:01:57.438 --> 00:02:03.400
+00:01:56.757 --> 00:02:02.088
 drops to 100 days in March 2027,
 and to 47 days in March 2029.
 
 33
-00:02:03.400 --> 00:02:07.825
+00:02:02.088 --> 00:02:06.313
 On the book's arithmetic, a thousand
 certificates means about seven
 
 34
-00:02:07.825 --> 00:02:12.013
+00:02:06.313 --> 00:02:10.312
 renewals every working day today,
 and about thirty-one at 47 days.
 
 35
-00:02:12.013 --> 00:02:14.850
+00:02:10.312 --> 00:02:12.844
 Second, the rules for
 mapping certificates to
 
 36
-00:02:14.850 --> 00:02:18.137
+00:02:12.844 --> 00:02:15.775
 accounts changed under
 certificates already in use.
 
 37
-00:02:18.137 --> 00:02:23.300
+00:02:15.775 --> 00:02:20.550
 Domain controllers moved to full
 enforcement in 2025, with no way back.
 
 38
-00:02:23.300 --> 00:02:25.912
+00:02:20.550 --> 00:02:23.175
 Third, the algorithms have a horizon.
 
 39
-00:02:25.912 --> 00:02:32.600
+00:02:23.175 --> 00:02:29.471
 NIST's final transition plan, published
 in October 2026, deprecates RSA, ECDSA
 
 40
-00:02:32.600 --> 00:02:39.601
+00:02:29.471 --> 00:02:36.062
 and EdDSA signatures at every strength
 after 2030, and disallows them after 2035.
 
 41
-00:02:39.601 --> 00:02:42.723
+00:02:36.062 --> 00:02:39.111
 Put together, manual
 renewal can't keep up,
 
 42
-00:02:42.723 --> 00:02:45.938
+00:02:39.111 --> 00:02:42.250
 so the move off AD CS
 runs as its own program.
 
 43
-00:02:45.938 --> 00:02:48.890
+00:02:42.250 --> 00:02:45.400
 First, what does AD CS hold up?
 
 44
-00:02:48.890 --> 00:02:52.333
+00:02:49.150 --> 00:02:52.593
 Before you can move AD CS, you
 need to know what it holds up,
 
 45
-00:02:52.333 --> 00:02:53.980
+00:02:52.593 --> 00:02:54.240
 and it isn't just one server.
 
 46
-00:02:53.980 --> 00:02:58.590
+00:02:54.240 --> 00:02:58.850
 It's a hierarchy of CAs, a set of
 forest-wide objects like templates and
 
 47
-00:02:58.590 --> 00:03:03.526
+00:02:58.850 --> 00:03:03.786
 the NTAuth store, and Group Policy
 autoenrollment on every domain member.
 
 48
-00:03:03.526 --> 00:03:07.056
+00:03:03.786 --> 00:03:07.316
 The inventory has four layers:
 the CAs, the templates,
 
 49
-00:03:07.056 --> 00:03:11.081
+00:03:07.316 --> 00:03:11.341
 the certificates actually
 issued, and the relying parties.
 
 50
-00:03:11.081 --> 00:03:14.918
+00:03:11.341 --> 00:03:15.178
 The relying parties set the order
 of work, because a new issuer is
 
 51
-00:03:14.918 --> 00:03:19.033
+00:03:15.178 --> 00:03:19.293
 useful only once everything that
 checks its certificates trusts it.
 
 52
-00:03:19.033 --> 00:03:22.698
+00:03:19.293 --> 00:03:22.958
 Then every template and use
 case gets one of four verdicts.
 
 53
-00:03:22.698 --> 00:03:24.177
+00:03:22.958 --> 00:03:24.437
 Migrate it to the cloud.
 
 54
-00:03:24.177 --> 00:03:26.290
+00:03:24.437 --> 00:03:26.550
 Bridge it, running both issuers,
 
 55
-00:03:26.290 --> 00:03:30.205
+00:03:26.550 --> 00:03:30.465
 where the consumer depends on
 AD, like domain controllers.
 
 56
-00:03:30.205 --> 00:03:34.590
+00:03:30.465 --> 00:03:34.850
 Retain it where there's no cloud
 equivalent, like HSM-held code signing.
 
 57
-00:03:34.590 --> 00:03:35.618
+00:03:34.850 --> 00:03:35.878
 Or retire it.
 
 58
-00:03:35.618 --> 00:03:38.637
+00:03:35.878 --> 00:03:38.897
 The book also corrects its source here:
 
 59
-00:03:38.637 --> 00:03:42.999
+00:03:38.897 --> 00:03:43.259
 internal web and SQL Server
 TLS can't move to Cloud PKI.
 
 60
-00:03:42.999 --> 00:03:45.400
+00:03:43.259 --> 00:03:45.660
 And whatever stays has to be hardened.
 
 61
-00:03:49.150 --> 00:03:53.401
+00:03:49.410 --> 00:03:53.661
 AD CS keeps issuing trusted
 credentials while the migration runs,
 
 62
-00:03:53.401 --> 00:03:58.425
+00:03:53.661 --> 00:03:58.685
 so the CA you're leaving has to be the
 best-defended system you own until it's gone.
 
 63
-00:03:58.425 --> 00:04:01.029
+00:03:58.685 --> 00:04:01.289
 The book treats hardening
 as a detect-and-fix
 
 64
-00:04:01.029 --> 00:04:03.563
+00:04:01.289 --> 00:04:03.823
 checklist of eight known weakness classes.
 
 65
-00:04:03.563 --> 00:04:07.220
+00:04:03.823 --> 00:04:07.480
 Think of things like templates that
 let a requester name any subject,
 
 66
-00:04:07.220 --> 00:04:10.363
+00:04:07.480 --> 00:04:10.623
 or permissions that let the
 wrong people change a template.
 
 67
-00:04:10.363 --> 00:04:12.112
+00:04:10.623 --> 00:04:12.372
 The slide lists all eight.
 
 68
-00:04:12.112 --> 00:04:17.125
+00:04:12.372 --> 00:04:17.385
 Defender for Identity detects most of
 them, as long as its sensor is on the CA.
 
 69
-00:04:17.125 --> 00:04:20.850
+00:04:17.385 --> 00:04:21.110
 One class has no automated
 check, so it's a manual review.
 
 70
-00:04:20.850 --> 00:04:22.125
+00:04:21.110 --> 00:04:22.385
 The gate is simple.
 
 71
-00:04:22.125 --> 00:04:27.341
+00:04:22.385 --> 00:04:27.601
 Every Critical and High finding is fixed
 and verified before any workload migrates,
 
 72
-00:04:27.341 --> 00:04:31.588
+00:04:27.601 --> 00:04:31.848
 because the recommended cloud issuer
 chains to this same hierarchy.
 
 73
-00:04:31.588 --> 00:04:35.112
+00:04:31.848 --> 00:04:35.372
 And none of it has evidence
 until CA auditing is turned on,
 
 74
-00:04:35.112 --> 00:04:37.287
+00:04:35.372 --> 00:04:37.547
 which takes two settings together.
 
 75
-00:04:37.287 --> 00:04:40.420
+00:04:37.547 --> 00:04:40.680
 With the old side secured,
 what are we moving to?
 
 76
-00:04:44.170 --> 00:04:48.695
+00:04:44.430 --> 00:04:48.955
 The target isn't simply
 Cloud PKI instead of AD CS.
 
 77
-00:04:48.695 --> 00:04:51.795
+00:04:48.955 --> 00:04:52.055
 That's true for devices
 and wrong for the estate.
 
 78
-00:04:51.795 --> 00:04:55.532
+00:04:52.055 --> 00:04:55.792
 The target is four issuers,
 each serving what only it can.
 
 79
-00:04:55.532 --> 00:04:59.995
+00:04:55.792 --> 00:05:00.255
 Cloud PKI issues to Intune-managed
 devices, and only to them.
 
 80
-00:04:59.995 --> 00:05:04.314
+00:05:00.255 --> 00:05:04.574
 A smaller, hardened AD CS
 stays for domain controllers,
 
 81
-00:05:04.314 --> 00:05:09.208
+00:05:04.574 --> 00:05:09.468
 RADIUS, internal server TLS,
 network devices and code signing.
 
 82
-00:05:09.208 --> 00:05:14.632
+00:05:09.468 --> 00:05:14.892
 The Federal PKI keeps issuing PIV,
 and the target's job is to trust it.
 
 83
-00:05:14.632 --> 00:05:18.194
+00:05:14.892 --> 00:05:18.454
 And a public CA serves names
 the internet must trust.
 
 84
-00:05:18.194 --> 00:05:20.920
+00:05:18.454 --> 00:05:21.180
 One decision ties them together: the root.
 
 85
-00:05:20.920 --> 00:05:25.560
+00:05:21.180 --> 00:05:25.820
 For an established hierarchy, the
 program recommends bring-your-own-CA,
 
 86
-00:05:25.560 --> 00:05:29.807
+00:05:25.820 --> 00:05:30.067
 where the cloud issuing CA is signed
 by the existing offline root.
 
 87
-00:05:29.807 --> 00:05:31.004
+00:05:30.067 --> 00:05:31.264
 That keeps the chain,
 
 88
-00:05:31.004 --> 00:05:34.733
+00:05:31.264 --> 00:05:34.993
 but it makes the root's revocation
 list a production dependency.
 
 89
-00:05:34.733 --> 00:05:39.478
+00:05:34.993 --> 00:05:39.738
 And check the licensing: the 2026
 change that bundles Cloud PKI into
 
 90
-00:05:39.478 --> 00:05:44.394
+00:05:39.738 --> 00:05:44.654
 E5 covers commercial customers, so
 confirm it for a government tenant.
 
 91
-00:05:44.394 --> 00:05:47.420
+00:05:44.654 --> 00:05:47.680
 Four issuers need one
 way to keep them renewed.
 
 92
-00:05:51.170 --> 00:05:53.757
+00:05:51.430 --> 00:05:54.017
 Four issuers need one lifecycle platform.
 
 93
-00:05:53.757 --> 00:05:58.108
+00:05:54.017 --> 00:05:58.368
 Intune and Cloud PKI renew what
 they put on managed devices.
 
 94
-00:05:58.108 --> 00:06:02.947
+00:05:58.368 --> 00:06:03.207
 But nothing Microsoft-native does
 that for AD CS server certificates,
 
 95
-00:06:02.947 --> 00:06:07.369
+00:06:03.207 --> 00:06:07.629
 public TLS, appliances, or the
 certificates nobody inventoried.
 
 96
-00:06:07.369 --> 00:06:10.633
+00:06:07.629 --> 00:06:10.893
 That's the job of certificate
 lifecycle management:
 
 97
-00:06:10.633 --> 00:06:14.883
+00:06:10.893 --> 00:06:15.143
 find every certificate, give it an
 owner, and renew it automatically.
 
 98
-00:06:14.883 --> 00:06:18.282
+00:06:15.143 --> 00:06:18.542
 The program's platform is
 CyberArk Certificate Manager.
 
 99
-00:06:18.282 --> 00:06:20.994
+00:06:18.542 --> 00:06:21.254
 CyberArk is the program's existing vendor,
 
 100
-00:06:20.994 --> 00:06:24.558
+00:06:21.254 --> 00:06:24.818
 so it consolidates there
 instead of adding a second one.
 
 101
-00:06:24.558 --> 00:06:27.401
+00:06:24.818 --> 00:06:27.661
 The names have shifted over
 the last couple of years,
 
 102
-00:06:27.401 --> 00:06:29.120
+00:06:27.661 --> 00:06:29.380
 and the notes trace the history.
 
 103
-00:06:29.120 --> 00:06:31.058
+00:06:29.380 --> 00:06:31.318
 Two facts shape the deployment.
 
 104
-00:06:31.058 --> 00:06:34.438
+00:06:31.318 --> 00:06:34.698
 There's no FedRAMP listing
 for the certificate product,
 
 105
-00:06:34.438 --> 00:06:39.508
+00:06:34.698 --> 00:06:39.768
 so the program runs the self-hosted edition
 inside its own authorization boundary.
 
 106
-00:06:39.508 --> 00:06:43.267
+00:06:39.768 --> 00:06:43.527
 And its AD CS account holds
 certificate-manager rights,
 
 107
-00:06:43.267 --> 00:06:47.108
+00:06:43.527 --> 00:06:47.368
 so it's scoped and reviewed
 like any certificate manager.
 
 108
-00:06:47.108 --> 00:06:49.240
+00:06:47.368 --> 00:06:49.500
 Which raises the people question.
 
 109
-00:06:52.990 --> 00:06:55.065
+00:06:53.250 --> 00:06:55.325
 Who owns the certificate estate today?
 
 110
-00:06:55.065 --> 00:06:57.783
+00:06:55.325 --> 00:06:58.043
 In most forests, whoever installed the CA.
 
 111
-00:06:57.783 --> 00:07:02.021
+00:06:58.043 --> 00:07:02.281
 Domain and enterprise admins are
 CA administrators by default,
 
 112
-00:07:02.021 --> 00:07:03.940
+00:07:02.281 --> 00:07:04.200
 and nobody ever decided that.
 
 113
-00:07:03.940 --> 00:07:07.103
+00:07:04.200 --> 00:07:07.363
 The book fixes it by separating
 deciding from doing.
 
 114
-00:07:07.103 --> 00:07:12.801
+00:07:07.363 --> 00:07:13.061
 The sponsor and CIO decide the target
 hierarchy, when each piece of AD CS retires,
 
 115
-00:07:12.801 --> 00:07:16.427
+00:07:13.061 --> 00:07:16.687
 and who owns renewal for
 each class of certificate.
 
 116
-00:07:16.427 --> 00:07:19.607
+00:07:16.687 --> 00:07:19.867
 The CISO and ISSO decide issuance policy,
 
 117
-00:07:19.607 --> 00:07:23.240
+00:07:19.867 --> 00:07:23.500
 trust anchors and the
 minimum binding strength.
 
 118
-00:07:23.240 --> 00:07:26.465
+00:07:23.500 --> 00:07:26.725
 The authorizing official
 accepts standing exceptions.
 
 119
-00:07:26.465 --> 00:07:29.738
+00:07:26.725 --> 00:07:29.998
 On the doing side, PKI
 administrators run the CAs,
 
 120
-00:07:29.738 --> 00:07:35.384
+00:07:29.998 --> 00:07:35.644
 the identity team owns the Entra trust
 store, endpoint engineering owns the Intune
 
 121
-00:07:35.384 --> 00:07:40.703
+00:07:35.644 --> 00:07:40.963
 profiles, and the lifecycle platform
 owner runs discovery and server renewal.
 
 122
-00:07:40.703 --> 00:07:43.203
+00:07:40.963 --> 00:07:43.463
 The principle is separation of duties.
 
 123
-00:07:43.203 --> 00:07:48.328
+00:07:43.463 --> 00:07:48.588
 Whoever can change a CA must never be the
 only person who decides what it issues.
 
 124
-00:07:48.328 --> 00:07:51.560
+00:07:48.588 --> 00:07:51.820
 Now, how the certificates
 actually get delivered.
 
 125
-00:07:55.310 --> 00:07:56.735
+00:07:55.570 --> 00:07:56.995
 Start with devices.
 
 126
-00:07:56.735 --> 00:07:59.446
+00:07:56.995 --> 00:07:59.706
 Intune delivers certificates three ways,
 
 127
-00:07:59.446 --> 00:08:03.010
+00:07:59.706 --> 00:08:03.270
 and each needs the trusted
 root profile deployed first.
 
 128
-00:08:03.010 --> 00:08:07.842
+00:08:03.270 --> 00:08:08.102
 SCEP from Cloud PKI is the cleanest:
 the device makes its own key,
 
 129
-00:08:07.842 --> 00:08:10.723
+00:08:08.102 --> 00:08:10.983
 with no on-premises server in the path.
 
 130
-00:08:10.723 --> 00:08:14.994
+00:08:10.983 --> 00:08:15.254
 SCEP from AD CS runs through an
 NDES server and a connector,
 
 131
-00:08:14.994 --> 00:08:17.486
+00:08:15.254 --> 00:08:17.746
 so its permissions are kept tight.
 
 132
-00:08:17.486 --> 00:08:21.447
+00:08:17.746 --> 00:08:21.707
 PKCS makes the key on the
 connector server and exports it,
 
 133
-00:08:21.447 --> 00:08:24.060
+00:08:21.707 --> 00:08:24.320
 which is why the program prefers SCEP.
 
 134
-00:08:24.060 --> 00:08:27.647
+00:08:24.320 --> 00:08:27.907
 The big change is strong mapping,
 and it's no longer optional.
 
 135
-00:08:27.647 --> 00:08:31.648
+00:08:27.907 --> 00:08:31.908
 Domain controllers have been in
 full enforcement since 2025,
 
 136
-00:08:31.648 --> 00:08:33.060
+00:08:31.908 --> 00:08:33.320
 and there's no way back.
 
 137
-00:08:33.060 --> 00:08:35.828
+00:08:33.320 --> 00:08:36.088
 A certificate used against
 a domain controller
 
 138
-00:08:35.828 --> 00:08:38.597
+00:08:36.088 --> 00:08:38.857
 without a strong mapping
 is simply rejected now.
 
 139
-00:08:38.597 --> 00:08:41.726
+00:08:38.857 --> 00:08:41.986
 So the SCEP profiles add
 the user's or device's
 
 140
-00:08:41.726 --> 00:08:45.447
+00:08:41.986 --> 00:08:45.707
 on-premises security
 identifier to the certificate.
 
 141
-00:08:45.447 --> 00:08:50.623
+00:08:45.707 --> 00:08:50.883
 Pilot that in a new profile, because editing
 an existing one revokes what it issued.
 
 142
-00:08:50.623 --> 00:08:52.047
+00:08:50.883 --> 00:08:52.307
 That's the device side.
 
 143
-00:08:52.047 --> 00:08:55.390
+00:08:52.307 --> 00:08:55.650
 On the user side, Entra
 checks certificates.
 
 144
-00:08:59.140 --> 00:09:02.690
+00:08:59.400 --> 00:09:02.950
 Entra certificate-based
 authentication is a relying party.
 
 145
-00:09:02.690 --> 00:09:07.228
+00:09:02.950 --> 00:09:07.488
 It checks certificates and issues
 none, so its risk runs the other way:
 
 146
-00:09:07.228 --> 00:09:10.015
+00:09:07.488 --> 00:09:10.275
 a certificate that should fail might pass.
 
 147
-00:09:10.015 --> 00:09:12.403
+00:09:10.275 --> 00:09:12.663
 Trust and revocation come first.
 
 148
-00:09:12.403 --> 00:09:16.646
+00:09:12.663 --> 00:09:16.906
 Upload every CA in the chain,
 give each one a revocation list
 
 149
-00:09:16.646 --> 00:09:20.890
+00:09:16.906 --> 00:09:21.150
 Entra can reach quickly, and
 turn on Require CRL validation.
 
 150
-00:09:20.890 --> 00:09:25.415
+00:09:21.150 --> 00:09:25.675
 A CA uploaded without a CRL lets
 revoked certificates keep working.
 
 151
-00:09:25.415 --> 00:09:29.515
+00:09:25.675 --> 00:09:29.775
 Then binding, meaning how a
 certificate is matched to a user.
 
 152
-00:09:29.515 --> 00:09:33.615
+00:09:29.775 --> 00:09:33.875
 Some bindings are high affinity,
 like issuer and serial number.
 
 153
-00:09:33.615 --> 00:09:38.852
+00:09:33.875 --> 00:09:39.112
 Others, like a name or email, are low,
 and the old guide got one of those wrong.
 
 154
-00:09:38.852 --> 00:09:42.150
+00:09:39.112 --> 00:09:42.410
 A certificate counts as
 multifactor only when
 
 155
-00:09:42.150 --> 00:09:45.278
+00:09:42.410 --> 00:09:45.538
 a PIN or biometric protects
 it, like a PIV card.
 
 156
-00:09:45.278 --> 00:09:47.780
+00:09:45.538 --> 00:09:48.040
 Production requires high affinity,
 
 157
-00:09:47.780 --> 00:09:51.366
+00:09:48.040 --> 00:09:51.626
 because CBA is only as strong
 as its weakest binding.
 
 158
-00:09:51.366 --> 00:09:56.340
+00:09:51.626 --> 00:09:56.600
 But only switch once every user's certificate
 IDs are right, or they're locked out.
 
 159
-00:09:56.340 --> 00:09:59.510
+00:09:56.600 --> 00:09:59.770
 Next, running both PKIs at once.
 
 160
-00:10:03.260 --> 00:10:06.860
+00:10:03.520 --> 00:10:07.120
 For most of the migration,
 both PKIs are in production.
 
 161
-00:10:06.860 --> 00:10:12.485
+00:10:07.120 --> 00:10:12.745
 Devices carry certificates from both issuers,
 and relying parties trust both chains.
 
 162
-00:10:12.485 --> 00:10:14.247
+00:10:12.745 --> 00:10:14.507
 Three rules make that safe.
 
 163
-00:10:14.247 --> 00:10:16.609
+00:10:14.507 --> 00:10:16.869
 Trust goes up before issuance moves.
 
 164
-00:10:16.609 --> 00:10:21.160
+00:10:16.869 --> 00:10:21.420
 Nothing is revoked to force a move;
 old certificates leave at renewal.
 
 165
-00:10:21.160 --> 00:10:25.804
+00:10:21.420 --> 00:10:26.064
 And every revocation list must be
 reachable from inside, from the internet
 
 166
-00:10:25.804 --> 00:10:30.822
+00:10:26.064 --> 00:10:31.082
 and from Entra, because most coexistence
 outages are really revocation outages.
 
 167
-00:10:30.822 --> 00:10:33.181
+00:10:31.082 --> 00:10:33.441
 The migration runs in six gated waves,
 
 168
-00:10:33.181 --> 00:10:37.973
+00:10:33.441 --> 00:10:38.233
 about forty-four weeks on the program's
 planning figures for a single forest.
 
 169
-00:10:37.973 --> 00:10:41.308
+00:10:38.233 --> 00:10:41.568
 It goes from assessment,
 through a foundation and pilot,
 
 170
-00:10:41.308 --> 00:10:44.933
+00:10:41.568 --> 00:10:45.193
 to scaling across every managed
 device, cutting over sign-in,
 
 171
-00:10:44.933 --> 00:10:48.123
+00:10:45.193 --> 00:10:48.383
 and finally decommissioning
 what's no longer needed.
 
 172
-00:10:48.123 --> 00:10:50.348
+00:10:48.383 --> 00:10:50.608
 The slide shows each wave's gate.
 
 173
-00:10:50.348 --> 00:10:52.924
+00:10:50.608 --> 00:10:53.184
 Every wave has a rehearsed rollback,
 
 174
-00:10:52.924 --> 00:10:56.960
+00:10:53.184 --> 00:10:57.220
 and AD FS stays restorable
 for thirty days after cutover.
 
 175
-00:10:56.960 --> 00:10:59.910
+00:10:57.220 --> 00:11:00.170
 But the migration ending isn't the end.
 
 176
-00:11:03.660 --> 00:11:06.935
+00:11:03.920 --> 00:11:07.195
 Migration ends on a
 date; certificates don't.
 
 177
-00:11:06.935 --> 00:11:10.006
+00:11:07.195 --> 00:11:10.266
 With public TLS lifetimes
 heading to 47 days,
 
 178
-00:11:10.006 --> 00:11:14.323
+00:11:10.266 --> 00:11:14.583
 no certificate class can depend
 on someone remembering a date.
 
 179
-00:11:14.323 --> 00:11:16.685
+00:11:14.583 --> 00:11:16.945
 Three renewal engines cover the target.
 
 180
-00:11:16.685 --> 00:11:18.997
+00:11:16.945 --> 00:11:19.257
 Intune renews managed devices.
 
 181
-00:11:18.997 --> 00:11:24.847
+00:11:19.257 --> 00:11:25.107
 AD CS autoenrollment renews domain
 controllers and RADIUS while the forest stays.
 
 182
-00:11:24.847 --> 00:11:28.438
+00:11:25.107 --> 00:11:28.698
 And CyberArk Certificate
 Manager renews servers,
 
 183
-00:11:28.438 --> 00:11:33.311
+00:11:28.698 --> 00:11:33.571
 appliances and public TLS, using
 ACME where the endpoint supports it.
 
 184
-00:11:33.311 --> 00:11:38.340
+00:11:33.571 --> 00:11:38.600
 Monitoring watches for warning signs,
 not outages: a certificate with
 
 185
-00:11:38.340 --> 00:11:43.023
+00:11:38.600 --> 00:11:43.283
 no renewal path, a stale revocation
 list, issuance outside policy.
 
 186
-00:11:43.023 --> 00:11:47.048
+00:11:43.283 --> 00:11:47.308
 The checks run at least weekly,
 and their history is the evidence.
 
 187
-00:11:47.048 --> 00:11:52.210
+00:11:47.308 --> 00:11:52.470
 Retiring an AD CS CA comes last, and
 the slide walks through the steps.
 
 188
-00:11:52.210 --> 00:11:56.146
+00:11:52.470 --> 00:11:56.406
 The key one is easy to forget:
 keep its revocation endpoints
 
 189
-00:11:56.146 --> 00:11:59.760
+00:11:56.406 --> 00:12:00.020
 serving until the last
 certificate it issued expires.
 
 190
-00:11:59.760 --> 00:12:03.898
+00:12:00.020 --> 00:12:04.158
 Under bring-your-own-CA, the root
 that signed the cloud issuer stays.
 
 191
-00:12:03.898 --> 00:12:05.830
+00:12:04.158 --> 00:12:06.090
 So, what do we need decided?
 
 192
-00:12:09.630 --> 00:12:11.255
+00:12:09.890 --> 00:12:11.515
 Here are the four decisions.
 
 193
-00:12:11.255 --> 00:12:15.766
+00:12:11.515 --> 00:12:16.026
 First, confirm the root: bring-your-own-CA,
 signed by the offline root,
 
 194
-00:12:15.766 --> 00:12:18.918
+00:12:16.026 --> 00:12:19.178
 once the hierarchy passes
 the hardening gate.
 
 195
-00:12:18.918 --> 00:12:22.863
+00:12:19.178 --> 00:12:23.123
 Second, settle the Cloud PKI
 licensing for the government tenant,
 
 196
-00:12:22.863 --> 00:12:26.079
+00:12:23.123 --> 00:12:26.339
 rather than assuming the
 commercial change applies.
 
 197
-00:12:26.079 --> 00:12:30.470
+00:12:26.339 --> 00:12:30.730
 Third, stand up the self-hosted
 CyberArk Certificate Manager inside the
 
 198
-00:12:30.470 --> 00:12:33.616
+00:12:30.730 --> 00:12:33.876
 authorization boundary as
 the system of record for
 
 199
-00:12:33.616 --> 00:12:37.055
+00:12:33.876 --> 00:12:37.315
 every certificate Intune and
 the PIV system don't manage.
 
 200
-00:12:37.055 --> 00:12:41.854
+00:12:37.315 --> 00:12:42.114
 And fourth, name the owners: issuance
 policy and trust anchors with the CISO,
 
 201
-00:12:41.854 --> 00:12:45.205
+00:12:42.114 --> 00:12:45.465
 and one renewal owner for
 every class of certificate.
 
 202
-00:12:45.205 --> 00:12:47.880
+00:12:45.465 --> 00:12:48.140
 The next step is wave one, Assess.
 
 203
-00:12:47.880 --> 00:12:52.461
+00:12:48.140 --> 00:12:52.721
 That's four weeks to inventory every
 CA and template, close the Critical
 
 204
-00:12:52.461 --> 00:12:57.042
+00:12:52.721 --> 00:12:57.302
 and High findings, classify every use
 case, and list every relying party.
 
 205
-00:12:57.042 --> 00:12:59.093
+00:12:57.302 --> 00:12:59.353
 Run certificates on their own clock,
 
 206
-00:12:59.093 --> 00:13:02.168
+00:12:59.353 --> 00:13:02.428
 and the old CAs can retire
 without stranding anything.
 
 207
-00:13:02.168 --> 00:13:05.637
+00:13:02.428 --> 00:13:05.897
 PKI and Certificates has the
 detail, every claim footnoted,
 
 208
-00:13:05.637 --> 00:13:09.318
+00:13:05.897 --> 00:13:09.578
 with deployment checklists and
 a template-by-template matrix.
 
 209
-00:13:09.318 --> 00:13:10.230
+00:13:09.578 --> 00:13:10.490
 Thank you.

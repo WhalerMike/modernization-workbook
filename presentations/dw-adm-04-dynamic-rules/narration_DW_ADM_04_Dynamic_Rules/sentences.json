@@ -60,66 +60,66 @@
  ],
  "3": [
   [
-   0.05,
-   3.5,
+   0.1,
+   3.375,
    "What Learn says about the engine is what makes this worth the trouble."
   ],
   [
-   3.55,
-   4.675,
+   3.425,
+   4.638,
    "The rule language is small and precise, so a parser can follow it exactly."
   ],
   [
-   8.225,
-   6.725,
+   8.062,
+   6.438,
    "Comparisons ignore case, so a lower-case code still matches, and the H R side has to keep its codes clean."
   ],
   [
-   14.95,
-   6.688,
+   14.5,
+   6.175,
    "Processing runs one tenant at a time and can take more than a day, so a mistake doesn't undo itself quickly."
   ],
   [
-   21.637,
-   5.338,
-   "The memberOf operator is a preview that ends in November, after which those groups freeze."
+   20.675,
+   7.5,
+   "The memberOf operator was a preview that ended on November 3, 2026, so any group that still uses it is frozen."
   ],
   [
-   26.975,
-   6.9,
+   28.175,
+   6.0,
    "And agents' user accounts are included unless excluded, with no documented property to exclude them yet."
   ]
  ],
  "4": [
   [
-   0.05,
-   2.587,
+   0.1,
+   2.625,
    "Which cloud you're in matters here in a quiet way."
   ],
   [
-   2.638,
-   9.725,
+   2.675,
+   8.988,
    "Learn's incident samples ask you for the cloud, but if they don't recognize your answer, such as G C C, they fall back to the worldwide endpoint without saying so."
   ],
   [
-   12.363,
-   7.025,
+   11.662,
+   6.612,
    "That's right for G C C by accident: a typo isn't caught, and nothing records which cloud the run was meant for."
   ],
   [
-   19.387,
-   4.675,
+   18.275,
+   4.487,
    "The chapter's code uses the same hosts but refuses a cloud name it doesn't know."
   ],
   [
-   24.062,
-   7.938,
+   22.762,
+   7.7,
    "Graph's own rule evaluator is a beta, delegated-only action, listed for the global service, which G C C uses."
   ],
   [
-   32.0,
-   5.763,
-   "And the memberOf preview is public cloud only, which is one more reason the library doesn't use it."
+   30.462,
+   6.888,
+   "And the memberOf preview, which was public cloud only, has ended, which is one more reason the library doesn't use it."
   ]
  ],
  "5": [
@@ -156,380 +156,380 @@
  ],
  "7": [
   [
-   0.05,
-   1.9,
+   0.1,
+   2.112,
    "Here's what a rule looks like as code."
   ],
   [
-   1.95,
-   13.975,
+   2.163,
+   13.037,
    "Each group is one small file: a name, whether it holds users or devices, an owner who approves changes, a flag saying whether it's critical in an incident, the rule itself with its two guards at the top, and a few tests."
   ],
   [
-   15.925,
-   11.875,
+   15.2,
+   11.0,
    "The tests name people in a fictional population built to trip every guard: someone disabled, a guest who copied an organization code, a worker with an empty type, a code in lower case."
   ],
   [
-   27.8,
-   3.95,
+   26.2,
+   3.625,
    "If the rule ever lets the wrong person in, a test says so."
   ]
  ],
  "8": [
   [
-   0.05,
-   3.525,
+   0.1,
+   3.462,
    "To test rules without a tenant, the code needs to read them."
   ],
   [
-   3.575,
-   9.662,
+   3.513,
+   8.95,
    "The parser follows the grammar on Learn's syntax page: the operators, lists, collections, nulls, escaped quotes and the order of precedence."
   ],
   [
-   13.238,
-   5.312,
+   12.463,
+   4.725,
    "It even accepts the en dash that some of Learn's own examples print instead of a hyphen."
   ],
   [
-   18.55,
-   7.188,
+   17.188,
+   6.425,
    "The evaluator then checks a parsed rule against one fictional person, ignoring case, just as the engine does."
   ],
   [
-   25.738,
-   5.15,
+   23.613,
+   5.062,
    "It's honest about its limits: anything it can't evaluate faithfully, it refuses."
   ],
   [
-   30.887,
-   4.525,
+   28.675,
+   4.312,
    "It's a test tool, not the engine, and Lab 2 checks it against Graph's."
   ]
  ],
  "9": [
   [
-   0.05,
-   2.737,
+   0.1,
+   2.688,
    "The linter is where the guards become enforceable."
   ],
   [
-   2.788,
-   5.9,
+   2.737,
+   5.213,
    "Its most important check is that the two guards sit at the top of the rule, and-ed with everything else."
   ],
   [
-   8.688,
-   7.05,
+   7.95,
+   6.237,
    "A guard tucked inside an \"or\" protects nothing, yet a simple text search would still find it and call the rule fine."
   ],
   [
-   15.738,
-   3.388,
+   14.188,
+   3.312,
    "That's why the linter works on the parsed rule, not the text."
   ],
   [
-   19.125,
-   6.487,
+   17.5,
+   5.787,
    "Another check is subtler: \"not equal to contractor\" also lets in someone whose worker type is empty."
   ],
   [
-   25.613,
-   2.763,
+   23.288,
+   2.75,
    "The linter flags it, and the owner decides."
   ]
  ],
  "10": [
   [
-   0.05,
-   3.725,
+   0.1,
+   3.487,
    "The best proof a linter is useful is that it finds something real."
   ],
   [
-   3.775,
-   6.312,
+   3.538,
+   5.5,
    "Run against the H R-Driven Identity book's own table of rule patterns, it found three things."
   ],
   [
-   10.088,
-   6.725,
+   9.037,
+   6.562,
    "One pattern had no guest guard, so a guest with a matching employer name could have qualified; that's now fixed."
   ],
   [
-   16.812,
-   6.3,
+   15.6,
+   5.938,
    "Another let in a worker with an empty type, and the owner decided that shouldn't count, so it gained a clause."
   ],
   [
-   23.113,
-   7.95,
+   21.538,
+   7.45,
    "And the direct reports rule can't carry guards at all, because Learn says it can't be combined with anything, so the linter just notes it."
   ]
  ],
  "11": [
   [
-   0.05,
-   1.975,
+   0.1,
+   2.125,
    "Two more pieces finish the code."
   ],
   [
-   2.025,
-   10.012,
+   2.175,
+   8.725,
    "The shadow diff runs the old rule and the new one over the fictional population and lists exactly who a change adds and who it removes, right in the pull request."
   ],
   [
-   12.037,
-   3.163,
+   10.9,
+   2.925,
    "The same idea runs liv in the validation kit."
   ],
   [
-   15.2,
-   11.8,
+   13.825,
+   11.113,
    "The pause manifest is the record Learn's samples leave out: before anything is paused, it writes down every group's state, then pauses only what was on, and later resumes only what it paused."
   ],
   [
-   27.0,
-   4.525,
+   24.938,
+   3.975,
    "Fifty-seven tests cover all of it, with no tenant and no network."
   ]
  ],
  "12": [
   [
-   0.05,
-   1.062,
+   0.1,
+   1.325,
    "Who is this for?"
   ],
   [
-   1.113,
-   3.7,
+   1.375,
+   3.475,
    "Developers build and maintain the library and its checks."
   ],
   [
-   4.812,
-   6.575,
+   4.85,
+   5.862,
    "Identity engineers own the group library, and every rule file names the owner who approves its changes."
   ],
   [
-   11.387,
-   4.237,
+   10.713,
+   3.587,
    "Reviewers approve each change, with the shadow diff in front of them."
   ],
   [
-   15.625,
-   2.6,
+   14.3,
+   2.425,
    "And each step asks for the least it needs."
   ],
   [
-   18.225,
-   4.287,
+   16.725,
+   3.962,
    "Creating groups needs group write rights with the Groups Administrator role."
   ],
   [
-   22.512,
-   4.487,
+   20.688,
+   3.975,
    "Testing a rule with Graph needs only read rights when you supply the rule."
   ],
   [
-   27.0,
-   5.562,
+   24.663,
+   5.263,
    "Pausing administrative units is the heavier one: it needs the Privileged Role Administrator."
   ]
  ],
  "13": [
   [
-   0.05,
-   4.138,
+   0.1,
+   3.975,
    "Lab 1 needs only a laptop with PowerShell 7 and Pester."
   ],
   [
-   4.188,
-   4.1,
+   4.025,
+   3.612,
    "First you lint the rule table from the H R-Driven Identity book."
   ],
   [
-   8.287,
-   9.575,
+   7.638,
+   9.75,
    "Two rows come back: a finding on the rule that reads a display-name attribute instead of a coded slot, and a note on the direct reports rule, which can't carry guards."
   ],
   [
-   17.863,
-   3.15,
+   17.387,
+   2.788,
    "Then you evaluate a rule over the fictional people."
   ],
   [
-   21.012,
-   7.2,
+   20.175,
+   7.1,
    "The disabled account and the guest stay out, because of the guards, and the lower-case code gets in, just as Learn says it will."
   ]
  ],
  "14": [
   [
-   0.05,
-   2.362,
+   0.1,
+   2.625,
    "Now the part that makes the case for all this."
   ],
   [
-   2.413,
-   5.225,
+   2.675,
+   5.338,
    "Run the pull request check and it passes cleanly: six rules, no findings."
   ],
   [
-   7.638,
-   5.763,
+   8.012,
+   5.612,
    "Then break a rule on purpose by deleting the clause that keeps out empty worker types, and run it again."
   ],
   [
-   13.4,
-   1.7,
+   13.625,
+   1.75,
    "Three things fire at once."
   ],
   [
-   15.1,
-   8.925,
+   15.375,
+   8.262,
    "The linter flags the empty-slot risk, the membership test for the worker with no type fails, and the shadow diff shows exactly who the change would let in."
   ],
   [
-   24.025,
-   4.625,
+   23.637,
+   4.3,
    "Put the clause back, run the whole suite, and fifty-seven tests pass."
   ]
  ],
  "15": [
   [
-   0.05,
-   6.213,
+   0.1,
+   5.6,
    "Lab 2 moves to a test tenant, never production, with fictional users that match the population."
   ],
   [
-   6.263,
-   5.037,
+   5.65,
+   4.862,
    "You create the groups from the library, paused, so they can't move anyone yet."
   ],
   [
-   11.3,
-   6.688,
+   10.512,
+   6.45,
    "Then the key step: ask Graph's own evaluator about every test user, and compare its answer with the offline one."
   ],
   [
-   17.988,
-   3.9,
+   16.962,
+   3.712,
    "Any disagreement is a finding against the offline evaluator."
   ],
   [
-   21.887,
-   3.325,
+   20.675,
+   3.237,
    "Next you turn processing on and diff two rules liv."
   ],
   [
-   25.212,
-   7.9,
+   23.913,
+   6.987,
    "Finally you drill an incident: take the record, pause, resume the critical groups by name, then back everything out."
   ]
  ],
  "16": [
   [
-   0.05,
-   6.338,
+   0.1,
+   6.15,
    "Each of these dangers has a guard, and most of them are rules that run every time rather than someone remembering."
   ],
   [
-   6.388,
-   8.075,
+   6.2,
+   6.963,
    "The quietest one is a guard hidden inside an \"or\": the rule looks right, a text search agrees, and guests get in anyway."
   ],
   [
-   14.463,
-   6.625,
+   13.162,
+   6.438,
    "The loudest is a change that moves hundreds of people within hours, which is why every change carries tests and a diff."
   ],
   [
-   21.087,
-   3.7,
+   19.6,
+   3.35,
    "After an incident, resuming everything is its own danger."
   ],
   [
-   24.788,
-   5.55,
+   22.95,
+   4.9,
    "And one row stays honestly open: agents' accounts, until Learn names the property."
   ]
  ],
  "17": [
   [
-   0.05,
-   1.35,
+   0.1,
+   1.575,
    "Here's what done looks like."
   ],
   [
-   1.4,
-   4.475,
+   1.625,
+   4.138,
    "Every group has a file with an owner and tests for someone in and someone out."
   ],
   [
-   5.875,
-   4.15,
+   5.763,
+   3.788,
    "The pull request check passes, with its diff in front of the reviewer."
   ],
   [
-   10.025,
-   7.975,
+   9.55,
+   7.487,
    "Every rule starts with the two guards, avoids memberOf and display-name attributes, and makes a written decision about empty slots."
   ],
   [
-   18.0,
-   3.9,
+   17.038,
+   3.475,
    "The offline evaluator agrees with Graph's for every test."
   ],
   [
-   21.9,
-   4.537,
+   20.512,
+   4.225,
    "And the incident runbook takes its record before pausing and resumes from it."
   ],
   [
-   26.438,
-   4.425,
+   24.738,
+   4.438,
    "Next, Chapter 5 builds Lifecycle Workflows custom extensions."
   ],
   [
-   30.863,
-   1.1,
+   29.175,
+   1.262,
    "Thanks for watching."
   ]
  ],
  "6": [
   [
-   0.05,
-   1.762,
+   0.1,
+   1.788,
    "This is the heart of the chapter."
   ],
   [
-   1.812,
-   4.513,
+   1.837,
+   4.175,
    "Learn's pause script does its job well, and the code keeps it as the model."
   ],
   [
-   6.325,
-   2.35,
+   6.013,
+   2.375,
    "But it records nothing about what it paused."
   ],
   [
-   8.675,
-   8.012,
+   8.387,
+   7.213,
    "So when you resume, Learn's script turns on every paused group, including one that was deliberately frozen before the incident started."
   ],
   [
-   16.688,
-   8.025,
+   15.6,
+   7.338,
    "It also falls back to the worldwide cloud, silently, on an answer it doesn't know, and nothing makes you wait before resuming."
   ],
   [
-   24.712,
-   5.438,
+   22.938,
+   5.7,
    "The verdict: during recovery, the questions are what did we pause, and what was already off."
   ],
   [
-   30.15,
-   1.6,
+   28.637,
+   1.688,
    "Only a record answers them."
   ]
  ]

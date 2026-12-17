@@ -694,110 +694,110 @@
  ],
  "12": [
   [
-   0.05,
-   12.887,
+   0.1,
+   12.4,
    "Many estates already run Red Hat on AWS with Ansible, and Arc can connect it: Red Hat is on the agent's list, and EC2 instances take the agent, one by one or through the multicloud connector."
   ],
   [
-   12.938,
-   2.475,
+   12.45,
+   2.462,
    "The danger is two tools on one setting."
   ],
   [
-   15.412,
-   7.138,
+   14.912,
+   6.9,
    "Under auto-correct, Ansible and machine configuration can flip a value back and forth while both report success."
   ],
   [
-   22.55,
-   3.875,
+   21.812,
+   3.712,
    "So the Ansible guide sets five rules, as design guidance."
   ],
   [
-   26.425,
-   4.25,
+   25.525,
+   3.962,
    "The owner is an attribute, config_owner in the CMDB."
   ],
   [
-   30.675,
-   6.125,
+   29.488,
+   5.537,
    "Ansible writes only what it owns, enforced by its inventory group and an assertion in the playbook."
   ],
   [
-   36.8,
-   1.688,
+   35.025,
+   1.525,
    "Onboarding isn't owning."
   ],
   [
-   38.487,
+   36.55,
    2.1,
    "An exception is a dated record."
   ],
   [
-   40.587,
-   5.737,
+   38.65,
+   5.5,
    "And patching has one owner too, so where Ansible patches, Update Manager only assesses."
   ],
   [
-   46.325,
-   2.975,
+   44.15,
+   2.925,
    "Both owners are mirrored to Arc tags at onboarding."
   ],
   [
-   49.3,
-   7.725,
+   47.075,
+   7.025,
    "VK-ARC-07 then catches a server another tool owns that machine configuration is also enforcing."
   ]
  ],
  "14": [
   [
-   0.05,
-   2.325,
+   0.1,
+   2.362,
    "Gate 6 is the piv binding."
   ],
   [
-   2.375,
-   12.088,
+   2.413,
+   10.7,
    "Certificate sign-in is attribute-driven too: Entra I D matches a field of the certificate to a field of the account, so whoever writes that field decides which certificate signs in as whom."
   ],
   [
-   14.463,
-   4.662,
+   13.113,
+   4.062,
    "The binding lives in certificateUserIds, as prefixed values."
   ],
   [
-   19.125,
-   2.663,
+   17.175,
+   2.688,
    "Names and email addresses are low affinity."
   ],
   [
-   21.788,
-   7.287,
+   19.863,
+   7.438,
    "The key identifier, the public key hash, and issuer with serial number are high affinity, because they can't be reused."
   ],
   [
-   29.075,
-   3.837,
+   27.3,
+   3.962,
    "That also means a reissued or renewed card changes the value."
   ],
   [
-   32.913,
-   6.3,
+   31.262,
+   6.025,
    "The limits: ten values per user, each unique in the tenant, with case-sensitive prefixes."
   ],
   [
-   39.212,
-   5.25,
+   37.288,
+   5.088,
    "For cloud-only users, a Privileged Authentication Administrator or Graph writes it."
   ],
   [
-   44.462,
-   8.725,
+   42.375,
+   8.312,
    "For synced users, only Entra Connect can, from altSecurityIdentities in A D, and Microsoft doesn't document Cloud Sync for it."
   ],
   [
-   53.188,
-   3.125,
+   50.688,
+   2.975,
    "Treat that A D write path like an access slot."
   ]
  ]

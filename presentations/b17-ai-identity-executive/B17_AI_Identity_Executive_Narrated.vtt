@@ -431,641 +431,641 @@ without a link to its identity record.
 Next, what kind of identity.
 
 92
-00:05:49.920 --> 00:05:52.620
+00:05:49.970 --> 00:05:52.670
 An AI system's identity isn't the model.
 
 93
-00:05:52.620 --> 00:05:56.357
+00:05:52.670 --> 00:05:56.370
 It's the software around it,
 sorted by whose token it presents.
 
 94
-00:05:56.357 --> 00:05:59.919
+00:05:56.370 --> 00:05:59.970
 A signed-in user's, so it can
 do everything that user can.
 
 95
-00:05:59.919 --> 00:06:02.873
+00:05:59.970 --> 00:06:02.627
 Its own, as a workload or agent identity,
 
 96
-00:06:02.873 --> 00:06:06.657
+00:06:02.627 --> 00:06:06.032
 where today the only policy
 control is to block it.
 
 97
-00:06:06.657 --> 00:06:08.946
+00:06:06.032 --> 00:06:08.308
 Or no token at all, just a key.
 
 98
-00:06:08.946 --> 00:06:14.707
+00:06:08.308 --> 00:06:13.962
 Microsoft's agent identity platform
 became generally available in April 2026,
 
 99
-00:06:14.707 --> 00:06:19.683
+00:06:13.962 --> 00:06:18.845
 but the agent policies are still
 preview, and G C C has a partial subset.
 
 100
-00:06:19.683 --> 00:06:23.482
+00:06:18.845 --> 00:06:22.420
 And licensing governance for people
 doesn't license it for agents.
 
 101
-00:06:23.482 --> 00:06:27.026
+00:06:22.420 --> 00:06:25.714
 So the CIO budgets the
 licenses, and every capability
 
 102
-00:06:27.026 --> 00:06:31.532
+00:06:25.714 --> 00:06:29.460
 is confirmed in your own cloud
 before anyone plans on it.
 
 103
-00:06:38.820 --> 00:06:41.916
+00:06:33.210 --> 00:06:36.306
 An agent has no hire date
 and no separation date,
 
 104
-00:06:41.916 --> 00:06:45.170
+00:06:36.306 --> 00:06:39.560
 so its lifecycle has to hang
 from a person who does.
 
 105
-00:06:45.170 --> 00:06:49.795
+00:06:39.560 --> 00:06:44.185
 Left to the defaults, the sponsor is
 whoever built it, often a developer.
 
 106
-00:06:49.795 --> 00:06:54.663
+00:06:44.185 --> 00:06:49.053
 The book's rule is two named humans and
 a record: a federal employee as sponsor,
 
 107
-00:06:54.663 --> 00:06:58.759
+00:06:49.053 --> 00:06:53.149
 a technical owner who holds the
 credentials but never sponsors,
 
 108
-00:06:58.759 --> 00:07:02.082
+00:06:53.149 --> 00:06:56.472
 and an inventory record that
 names the same sponsor.
 
 109
-00:07:02.082 --> 00:07:05.849
+00:06:56.472 --> 00:07:00.239
 When the sponsor leaves,
 sponsorship moves to their manager,
 
 110
-00:07:05.849 --> 00:07:10.520
+00:07:00.239 --> 00:07:04.910
 who has ten business days to confirm,
 or the agent is orphaned and suspended.
 
 111
-00:07:10.520 --> 00:07:13.745
+00:07:04.910 --> 00:07:08.135
 And access expires unless
 the sponsor renews it.
 
 112
-00:07:13.745 --> 00:07:17.821
+00:07:08.135 --> 00:07:12.211
 The decision is the system owner's:
 name that sponsor at creation,
 
 113
-00:07:17.821 --> 00:07:21.190
+00:07:12.211 --> 00:07:15.580
 and move it to the using
 program at publication.
 
 114
-00:07:24.940 --> 00:07:27.651
+00:07:19.330 --> 00:07:22.041
 An agent can't be asked
 for a second factor,
 
 115
-00:07:27.651 --> 00:07:30.840
+00:07:22.041 --> 00:07:25.230
 so everything it may do is
 decided before it asks.
 
 116
-00:07:30.840 --> 00:07:36.040
+00:07:25.230 --> 00:07:30.430
 Credentials first: a managed identity or
 federation, so there's no stored secret;
 
 117
-00:07:36.040 --> 00:07:41.240
+00:07:30.430 --> 00:07:35.630
 a certificate only where neither works;
 and a client secret never in production.
 
 118
-00:07:41.240 --> 00:07:42.490
+00:07:35.630 --> 00:07:36.880
 Then permissions.
 
 119
-00:07:42.490 --> 00:07:45.452
+00:07:36.880 --> 00:07:39.842
 Microsoft blocks the very
 top roles for agents,
 
 120
-00:07:45.452 --> 00:07:49.402
+00:07:39.842 --> 00:07:43.792
 but still lets one hold Exchange
 or SharePoint administrator.
 
 121
-00:07:49.402 --> 00:07:51.727
+00:07:43.792 --> 00:07:46.117
 That's a floor, not least privilege.
 
 122
-00:07:51.727 --> 00:07:56.238
+00:07:46.117 --> 00:07:50.628
 So the book's rule is no standing
 privileged role for any AI identity,
 
 123
-00:07:56.238 --> 00:07:59.783
+00:07:50.628 --> 00:07:54.173
 and a policy that blocks
 every agent not yet approved,
 
 124
-00:07:59.783 --> 00:08:02.602
+00:07:54.173 --> 00:07:56.992
 kept in report-only mode
 while it's preview.
 
 125
-00:08:02.602 --> 00:08:04.628
+00:07:56.992 --> 00:07:59.018
 The CISO sets those requirements,
 
 126
-00:08:04.628 --> 00:08:09.250
+00:07:59.018 --> 00:08:03.640
 and identity engineering builds them,
 before the first production agent.
 
 127
-00:08:13.000 --> 00:08:17.075
+00:08:07.390 --> 00:08:11.465
 An AI identity nobody watches
 drifts the day after it's issued,
 
 128
-00:08:17.075 --> 00:08:20.112
+00:08:11.465 --> 00:08:14.502
 and AI nobody declared
 is drift from the start.
 
 129
-00:08:20.112 --> 00:08:23.639
+00:08:14.502 --> 00:08:18.029
 So the program compares three
 things: what was declared,
 
 130
-00:08:23.639 --> 00:08:27.625
+00:08:18.029 --> 00:08:22.015
 what known identities are seen
 doing, and what discovery finds.
 
 131
-00:08:27.625 --> 00:08:31.806
+00:08:22.015 --> 00:08:26.196
 Shadow AI shows up in four
 places: AI services staff use,
 
 132
-00:08:31.806 --> 00:08:38.125
+00:08:26.196 --> 00:08:32.515
 apps holding consented access, agents on
 endpoints, and AI built in your own clouds.
 
 133
-00:08:38.125 --> 00:08:42.075
+00:08:32.515 --> 00:08:36.465
 No single tool sees all four,
 and none sees a static key.
 
 134
-00:08:42.075 --> 00:08:45.218
+00:08:36.465 --> 00:08:39.608
 Each gap becomes a finding
 with an owner and a clock,
 
 135
-00:08:45.218 --> 00:08:47.538
+00:08:39.608 --> 00:08:41.928
 and the serious ones halt for a person.
 
 136
-00:08:47.538 --> 00:08:50.374
+00:08:41.928 --> 00:08:44.764
 Security operations contains shadow AI.
 
 137
-00:08:50.374 --> 00:08:56.112
+00:08:44.764 --> 00:08:50.502
 Then the system owner decides its future,
 or the CIO, when it belongs to no system.
 
 138
-00:08:56.112 --> 00:08:57.600
+00:08:50.502 --> 00:08:51.990
 So who owns it?
 
 139
-00:09:01.350 --> 00:09:05.874
+00:08:55.740 --> 00:09:00.264
 Ask who owns an agent's identity and the
 AI office points at the identity team,
 
 140
-00:09:05.874 --> 00:09:07.669
+00:09:00.264 --> 00:09:02.059
 the identity team points back,
 
 141
-00:09:07.669 --> 00:09:11.762
+00:09:02.059 --> 00:09:06.152
 and the program office says it
 already signed the impact assessment.
 
 142
-00:09:11.762 --> 00:09:13.501
+00:09:06.152 --> 00:09:07.891
 The answer is two tracks.
 
 143
-00:09:13.501 --> 00:09:16.469
+00:09:07.891 --> 00:09:10.859
 The Chief AI Officer
 owns the declared side:
 
 144
-00:09:16.469 --> 00:09:20.263
+00:09:10.859 --> 00:09:14.653
 the inventory, high-impact
 determinations and waivers.
 
 145
-00:09:20.263 --> 00:09:24.537
+00:09:14.653 --> 00:09:18.927
 The authorizing official alone
 accepts the system's residual risk.
 
 146
-00:09:24.537 --> 00:09:26.616
+00:09:18.927 --> 00:09:21.006
 Neither stands in for the other,
 
 147
-00:09:26.616 --> 00:09:31.013
+00:09:21.006 --> 00:09:25.403
 and AI adds no new authorizing
 official and no new account manager.
 
 148
-00:09:31.013 --> 00:09:34.756
+00:09:25.403 --> 00:09:29.146
 A few separations keep it honest;
 for example, the official who
 
 149
-00:09:34.756 --> 00:09:39.087
+00:09:29.146 --> 00:09:33.477
 waived a practice shouldn't be that
 system's sole authorizing official.
 
 150
-00:09:39.087 --> 00:09:41.525
+00:09:33.477 --> 00:09:35.915
 And one rule underpins everything:
 
 151
-00:09:41.525 --> 00:09:45.726
+00:09:35.915 --> 00:09:40.116
 the identity record exists
 before any credential is issued.
 
 152
-00:09:45.726 --> 00:09:48.660
+00:09:40.116 --> 00:09:43.050
 The identity governance
 officer decides that.
 
 153
-00:09:52.410 --> 00:09:56.147
+00:09:46.800 --> 00:09:50.537
 Here's the matrix in one view,
 with one decider per row.
 
 154
-00:09:56.147 --> 00:10:01.286
+00:09:50.537 --> 00:09:55.676
 The Chief AI Officer owns the inventory,
 the high-impact calls and waivers.
 
 155
-00:10:01.286 --> 00:10:04.722
+00:09:55.676 --> 00:09:59.112
 The use-case risk acceptor
 signs the impact assessment;
 
 156
-00:10:04.722 --> 00:10:07.935
+00:09:59.112 --> 00:10:02.325
 the authorizing official
 signs the authorization.
 
 157
-00:10:07.935 --> 00:10:10.645
+00:10:02.325 --> 00:10:05.035
 The CISO sets the control requirements,
 
 158
-00:10:10.645 --> 00:10:14.632
+00:10:05.035 --> 00:10:09.022
 the CIO owns licenses and shadow
 AI that belongs to no system,
 
 159
-00:10:14.632 --> 00:10:19.335
+00:10:09.022 --> 00:10:13.725
 and the system owner names the sponsor
 and decides what the AI may reach.
 
 160
-00:10:19.335 --> 00:10:21.881
+00:10:13.725 --> 00:10:16.271
 Contractors can build and run agents;
 
 161
-00:10:21.881 --> 00:10:25.822
+00:10:16.271 --> 00:10:20.212
 government officials sponsor,
 authorize and accept risk.
 
 162
-00:10:25.822 --> 00:10:29.472
+00:10:20.212 --> 00:10:23.862
 And because agents change
 quickly, one decision recurs.
 
 163
-00:10:29.472 --> 00:10:33.867
+00:10:23.862 --> 00:10:28.258
 Every new tool, permission, user
 account or model is raised by the system
 
 164
-00:10:33.867 --> 00:10:38.710
+00:10:28.258 --> 00:10:33.100
 owner as a possible significant change,
 and the authorizing official decides.
 
 165
-00:10:38.710 --> 00:10:40.800
+00:10:33.100 --> 00:10:35.190
 Now, finding the gaps.
 
 166
-00:10:44.550 --> 00:10:49.509
+00:10:38.940 --> 00:10:43.899
 The inventory scan is cheap, because it
 reads answers agencies have already given.
 
 167
-00:10:49.509 --> 00:10:54.609
+00:10:43.899 --> 00:10:48.999
 It's useful only if every answer it questions
 ends with an owner who goes and looks.
 
 168
-00:10:54.609 --> 00:10:59.827
+00:10:48.999 --> 00:10:54.217
 Run over the published 2025 file, the
 simple checks hit 72 percent of the live
 
 169
-00:10:59.827 --> 00:11:05.382
+00:10:54.217 --> 00:10:59.772
 entries: more than half give no authorization
 answer, and a third name no contact.
 
 170
-00:11:05.382 --> 00:11:09.277
+00:10:59.772 --> 00:11:03.667
 Those are answers to reconcile,
 not verdicts on agencies.
 
 171
-00:11:09.277 --> 00:11:13.478
+00:11:03.667 --> 00:11:07.868
 The checks that matter most, like
 an agent with no identity record,
 
 172
-00:11:13.478 --> 00:11:16.666
+00:11:07.868 --> 00:11:11.056
 need the directory, so only
 the agency can run them.
 
 173
-00:11:16.666 --> 00:11:21.483
+00:11:11.056 --> 00:11:15.873
 The decision: run the checks on your own
 submission every vintage, agentic and
 
 174
-00:11:21.483 --> 00:11:23.439
+00:11:15.873 --> 00:11:17.829
 authorization findings first,
 
 175
-00:11:23.439 --> 00:11:26.899
+00:11:17.829 --> 00:11:21.289
 and close a finding only when
 a later look shows it fixed.
 
 176
-00:11:26.899 --> 00:11:28.290
+00:11:21.289 --> 00:11:22.680
 And centrally?
 
 177
-00:11:32.040 --> 00:11:34.500
+00:11:26.430 --> 00:11:28.890
 The same answer checks could run once,
 
 178
-00:11:34.500 --> 00:11:37.515
+00:11:28.890 --> 00:11:31.905
 centrally, over every
 agency's published file.
 
 179
-00:11:37.515 --> 00:11:40.528
+00:11:31.905 --> 00:11:34.918
 That's the book's proposal,
 not a federal program.
 
 180
-00:11:40.528 --> 00:11:44.652
+00:11:34.918 --> 00:11:39.042
 It borrows one thing from Continuous
 Diagnostics and Mitigation:
 
 181
-00:11:44.652 --> 00:11:47.877
+00:11:39.042 --> 00:11:42.267
 a central view, with agencies
 doing the remediation.
 
 182
-00:11:47.877 --> 00:11:52.451
+00:11:42.267 --> 00:11:46.841
 But it reads public answers, not tool
 output, so it can't see whether a
 
 183
-00:11:52.451 --> 00:11:57.939
+00:11:46.841 --> 00:11:52.329
 credential exists, rotated or was revoked,
 and it can't see AI nobody inventoried.
 
 184
-00:11:57.939 --> 00:12:02.927
+00:11:52.329 --> 00:11:57.317
 A central scan is a good way to start a
 conversation with every agency at once.
 
 185
-00:12:02.927 --> 00:12:04.490
+00:11:57.317 --> 00:11:58.880
 It isn't a way to finish one.
 
 186
-00:12:04.490 --> 00:12:07.215
+00:11:58.880 --> 00:12:01.605
 Governing the credential
 stays with the agency,
 
 187
-00:12:07.215 --> 00:12:11.050
+00:12:01.605 --> 00:12:05.440
 which brings us to what the
 authorizing official needs to see.
 
 188
-00:12:14.800 --> 00:12:19.537
+00:12:09.190 --> 00:12:13.927
 Every record so far ends up in one
 place: the authorization package.
 
 189
-00:12:19.537 --> 00:12:23.012
+00:12:13.927 --> 00:12:17.402
 First question: whose
 boundary does the AI run in?
 
 190
-00:12:23.012 --> 00:12:28.412
+00:12:17.402 --> 00:12:22.802
 Inside an authorized system, it's a new
 component and a possible significant change.
 
 191
-00:12:28.412 --> 00:12:30.562
+00:12:22.802 --> 00:12:24.952
 On its own, it's a new system.
 
 192
-00:12:30.562 --> 00:12:35.288
+00:12:24.952 --> 00:12:29.678
 On a provider's certified cloud service,
 the certification covers the provider,
 
 193
-00:12:35.288 --> 00:12:39.800
+00:12:29.678 --> 00:12:34.190
 but the identities and grants that
 service creates in your tenant are yours.
 
 194
-00:12:39.800 --> 00:12:44.361
+00:12:34.190 --> 00:12:38.751
 Then the package answers five questions:
 who owns it, how it signs in,
 
 195
-00:12:44.361 --> 00:12:48.175
+00:12:38.751 --> 00:12:42.565
 what it can reach, who's watching,
 and when its access ends.
 
 196
-00:12:48.175 --> 00:12:50.993
+00:12:42.565 --> 00:12:45.383
 One gap to close: the control for services
 
 197
-00:12:50.993 --> 00:12:54.475
+00:12:45.383 --> 00:12:48.865
 authenticating to each
 other isn't in any baseline.
 
 198
-00:12:54.475 --> 00:12:59.830
+00:12:48.865 --> 00:12:54.220
 So the system owner tailors it in, and the
 authorizing official approves the plan.
 
 199
-00:13:03.580 --> 00:13:04.792
+00:12:57.970 --> 00:12:59.182
 Then keep it current.
 
 200
-00:13:04.792 --> 00:13:10.117
+00:12:59.182 --> 00:13:04.507
 AI governance adds three clocks beside the
 annual security testing you already run.
 
 201
-00:13:10.117 --> 00:13:12.381
+00:13:04.507 --> 00:13:06.771
 The inventory, at least once a year.
 
 202
-00:13:12.381 --> 00:13:16.830
+00:13:06.771 --> 00:13:11.220
 The compliance plan, every two
 years, with the next due in 2027,
 
 203
-00:13:16.830 --> 00:13:20.568
+00:13:11.220 --> 00:13:14.958
 and it's easy to miss if you
 only track the inventory.
 
 204
-00:13:20.568 --> 00:13:26.130
+00:13:14.958 --> 00:13:20.520
 And waivers, certified every year and
 reported within thirty days of any change.
 
 205
-00:13:26.130 --> 00:13:30.855
+00:13:20.520 --> 00:13:25.245
 NIST's control overlays for AI aren't
 out yet; there's no public draft.
 
 206
-00:13:30.855 --> 00:13:31.893
+00:13:25.245 --> 00:13:26.283
 So don't wait.
 
 207
-00:13:31.893 --> 00:13:35.218
+00:13:26.283 --> 00:13:29.608
 Tailor the baseline now and
 compare when they're final.
 
 208
-00:13:35.218 --> 00:13:40.363
+00:13:29.608 --> 00:13:34.753
 The decision: every waiver and pilot
 certification becomes a governed exception
 
 209
-00:13:40.363 --> 00:13:45.130
+00:13:34.753 --> 00:13:39.520
 with an expiry date, and one with no end
 date goes to the authorizing official.
 
 210
-00:13:45.130 --> 00:13:47.340
+00:13:39.520 --> 00:13:41.730
 Let's pull the decisions together.
 
 211
-00:13:51.090 --> 00:13:52.665
+00:13:45.480 --> 00:13:47.055
 So, the decisions.
 
 212
-00:13:52.665 --> 00:13:56.409
+00:13:47.055 --> 00:13:50.799
 System owners treat any agent
 with no governed identity
 
 213
-00:13:56.409 --> 00:13:59.515
+00:13:50.799 --> 00:13:53.905
 as a high-priority finding
 the moment it's found.
 
 214
-00:13:59.515 --> 00:14:03.633
+00:13:53.905 --> 00:13:58.023
 Authorizing officials authorize
 AI through the existing process,
 
 215
-00:14:03.633 --> 00:14:07.677
+00:13:58.023 --> 00:14:02.067
 before deployment, with both
 high-impact signatures on one record.
 
 216
-00:14:07.677 --> 00:14:11.365
+00:14:02.067 --> 00:14:05.755
 The Chief AI Officer links
 every live inventory entry
 
 217
-00:14:11.365 --> 00:14:14.890
+00:14:05.755 --> 00:14:09.280
 to an identity record and
 runs the scan each vintage.
 
 218
-00:14:14.890 --> 00:14:17.328
+00:14:09.280 --> 00:14:11.718
 The CIO budgets the licenses.
 
 219
-00:14:17.328 --> 00:14:21.295
+00:14:11.718 --> 00:14:15.685
 System owners name an agency
 employee as every sponsor,
 
 220
-00:14:21.295 --> 00:14:25.003
+00:14:15.685 --> 00:14:19.393
 and raise each new tool or
 model as a possible change.
 
 221
-00:14:25.003 --> 00:14:29.840
+00:14:19.393 --> 00:14:24.230
 The CISO sets the rules: no production
 secrets, no standing privilege.
 
 222
-00:14:29.840 --> 00:14:33.740
+00:14:24.230 --> 00:14:28.130
 And no credential is issued before
 its identity record exists.
 
 223
-00:14:33.740 --> 00:14:35.940
+00:14:28.130 --> 00:14:30.330
 None of this needs a new authorization.
 
 224
-00:14:35.940 --> 00:14:40.203
+00:14:30.330 --> 00:14:34.593
 AI Identity Governance has the
 detail, every claim footnoted.
 
 225
-00:14:40.203 --> 00:14:41.030
+00:14:34.593 --> 00:14:35.420
 Thank you.

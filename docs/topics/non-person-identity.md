@@ -47,7 +47,7 @@ For the people who request, approve, create, attest and retire managed service a
 
 Three videos cover the ground; the others under [Watch](#watch) go deeper:
 
-- [Companion guide — Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) (25 minutes)
+- [Companion guide — Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) (30 minutes)
 - [Non-Person Identity learning path, Module 15: Your first gMSA: set up the forest, then create a new gMSA](../presentations/watch.html?v=Training_NPI_Module_15_Narrated) (13 minutes)
 - [Building Non-Person Identity, Chapter 12 — The Managed Service Account Standard: narrated tour](../presentations/watch.html?v=DW_NPI_12_MSA_Standard_Narrated) (12 minutes)
 
@@ -118,7 +118,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Book 17 — AI Identity Governance: presentation](../presentations/watch.html?v=B17_AI_Identity_Narrated) | 13 |
 | [Book 17 — AI Identity Governance: technical deep dive](../presentations/watch.html?v=B17_AI_Identity_Technical_Narrated) | 21 |
 | [Companion guide — Non-Person Identity: Zero Trust, SASE and Other Clouds](../presentations/watch.html?v=Guide_NPI_Zero_Trust_SASE_Narrated) | 20 |
-| [Companion guide — Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) | 25 |
+| [Companion guide — Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) | 30 |
 | [Non-Person Identity — implementation, Part 1: inventory, decisions and credential rules](../presentations/watch.html?v=Non_Person_Identity_Implementation_Part_1_Narrated) | 17 |
 | [Non-Person Identity — implementation, Part 2: privilege, conversion and lifecycle](../presentations/watch.html?v=Non_Person_Identity_Implementation_Part_2_Narrated) | 17 |
 
@@ -131,7 +131,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Building Non-Person Identity, Chapter 03 — The Migration Path Matrix as Code: narrated tour](../presentations/watch.html?v=DW_NPI_03_Migration_Path_Matrix_Narrated) | 11 |
 | [Building Non-Person Identity, Chapter 04 — App Management Policies and Certificate Rotation: narrated tour](../presentations/watch.html?v=DW_NPI_04_App_Policy_Rotation_Narrated) | 11 |
 | [Building Non-Person Identity, Chapter 05 — Workload Identity Federation and Managed Identities: narrated tour](../presentations/watch.html?v=DW_NPI_05_Workload_Federation_Narrated) | 12 |
-| [Building Non-Person Identity, Chapter 06 — gMSAs, dMSAs and the Kerberos Island: narrated tour](../presentations/watch.html?v=DW_NPI_06_gMSA_dMSA_Narrated) | 11 |
+| [Building Non-Person Identity, Chapter 06 — gMSAs, dMSAs and the Kerberos Island: narrated tour](../presentations/watch.html?v=DW_NPI_06_gMSA_dMSA_Narrated) | 14 |
 | [Building Non-Person Identity, Chapter 07 — Least Privilege for Service Principals: narrated tour](../presentations/watch.html?v=DW_NPI_07_Least_Privilege_Narrated) | 11 |
 | [Building Non-Person Identity, Chapter 08 — Conditional Access for Workload Identities: narrated tour](../presentations/watch.html?v=DW_NPI_08_Workload_CA_Narrated) | 11 |
 | [Building Non-Person Identity, Chapter 09 — AI Agent Identities: narrated tour](../presentations/watch.html?v=DW_NPI_09_AI_Agent_Identities_Narrated) | 12 |
@@ -151,8 +151,8 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Non-Person Identity learning path, Module 5: Cut the privilege of service principals](../presentations/watch.html?v=Training_NPI_Module_5_Narrated) | 15 |
 | [Non-Person Identity learning path, Module 6: Conditional Access for workload identities](../presentations/watch.html?v=Training_NPI_Module_6_Narrated) | 15 |
 | [Non-Person Identity learning path, Module 7: Convert to managed identities and federation](../presentations/watch.html?v=Training_NPI_Module_7_Narrated) | 15 |
-| [Non-Person Identity learning path, Module 8: Convert Kerberos accounts to gMSAs and dMSAs](../presentations/watch.html?v=Training_NPI_Module_8_Narrated) | 16 |
-| [Non-Person Identity learning path, Module 9: Govern AI agent identities](../presentations/watch.html?v=Training_NPI_Module_9_Narrated) | 15 |
+| [Non-Person Identity learning path, Module 8: Convert Kerberos accounts to gMSAs and dMSAs](../presentations/watch.html?v=Training_NPI_Module_8_Narrated) | 20 |
+| [Non-Person Identity learning path, Module 9: Govern AI agent identities](../presentations/watch.html?v=Training_NPI_Module_9_Narrated) | 14 |
 | [Non-Person Identity learning path, Module 10: Find drift and file the evidence](../presentations/watch.html?v=Training_NPI_Module_10_Narrated) | 16 |
 | [Non-Person Identity learning path, Module 11: Deploy to test, then production](../presentations/watch.html?v=Training_NPI_Module_11_Narrated) | 15 |
 | [Non-Person Identity learning path, Module 12: Migrate a service account](../presentations/watch.html?v=Training_NPI_Module_12_Narrated) | 14 |

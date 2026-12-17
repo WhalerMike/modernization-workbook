@@ -1,30 +1,30 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.413
+00:00:00.100 --> 00:00:01.912
 Next, which cloud.
 
 2
-00:00:01.413 --> 00:00:07.133
+00:00:01.912 --> 00:00:07.023
 For a GCC tenant like this estate's, every
 call goes to the worldwide Graph host,
 
 3
-00:00:07.133 --> 00:00:10.351
+00:00:07.023 --> 00:00:09.925
 and sign-in goes to the
 worldwide login page.
 
 4
-00:00:10.351 --> 00:00:15.824
+00:00:09.925 --> 00:00:15.137
 Every PIM for Groups API page the chapter
 read lists the global service that
 
 5
-00:00:15.824 --> 00:00:21.038
+00:00:15.137 --> 00:00:20.100
 G C C uses, and the governance licensing
 PIM depends on is available in G C C.
 
 6
-00:00:21.038 --> 00:00:26.210
+00:00:20.100 --> 00:00:24.840
 The module never guesses: you name the
 cloud on every run, and there's no default.

@@ -1,40 +1,40 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.413
+00:00:00.100 --> 00:00:01.912
 Next, which cloud.
 
 2
-00:00:01.413 --> 00:00:06.013
+00:00:01.912 --> 00:00:06.013
 The new read in this chapter is the
 directory audit log in Microsoft Graph.
 
 3
-00:00:06.013 --> 00:00:09.991
+00:00:06.013 --> 00:00:09.615
 This estate's GCC tenant uses
 the worldwide Graph endpoint,
 
 4
-00:00:09.991 --> 00:00:14.213
+00:00:09.615 --> 00:00:13.438
 and its Azure reads go to the
 commercial Resource Manager host.
 
 5
-00:00:14.213 --> 00:00:19.620
+00:00:13.438 --> 00:00:18.461
 Learn lists the audit API as available
 in the global service that G C C uses,
 
 6
-00:00:19.620 --> 00:00:23.875
+00:00:18.461 --> 00:00:22.413
 and PIM is part of the governance
 product available in G C C.
 
 7
-00:00:23.875 --> 00:00:28.148
+00:00:22.413 --> 00:00:26.248
 As in every chapter, the cloud is
 a required choice with no default,
 
 8
-00:00:28.148 --> 00:00:32.050
+00:00:26.248 --> 00:00:29.301
 and the reader refuses to
 send a token anywhere else.

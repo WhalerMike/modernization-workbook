@@ -518,48 +518,48 @@
  ],
  "8": [
   [
-   0.05,
-   4.338,
+   0.1,
+   4.013,
    "One more thing changes, and users will feel it: how they sign in."
   ],
   [
-   4.388,
-   6.688,
+   4.062,
+   5.963,
    "M twenty-two oh-nine requires phishing-resistant M F A, and it names piv as the simplest route."
   ],
   [
-   11.075,
-   1.988,
+   10.025,
+   1.925,
    "That flips the usual roadmap."
   ],
   [
-   13.062,
-   3.112,
+   11.95,
+   2.975,
    "Older plans saved smart-card sign-in for last."
   ],
   [
-   16.175,
-   11.588,
+   14.925,
+   11.675,
    "But federal staff already carry piv cards, so certificate-based authentication in Entra I D is the fastest path: the credential's already issued, and no federation server is needed."
   ],
   [
-   27.762,
-   10.312,
+   26.6,
+   9.525,
    "The book runs four waves: privileged accounts first, then card holders, then managed Windows devices with Windows Hello, and finally everyone else with passkeys."
   ],
   [
-   38.075,
-   7.638,
+   36.125,
+   7.175,
    "Along the way, SMS and voice codes go for staff, and so do legacy protocols that send a password with every request."
   ],
   [
-   45.712,
-   5.2,
+   43.3,
+   4.925,
    "Those are found in the sign-in logs, fixed, blocked, and watched for thirty days."
   ],
   [
-   50.913,
-   5.9,
+   48.225,
+   5.438,
    "One thing stays on: password hash sync, for leaked-credential detection and as a fallback."
   ]
  ]

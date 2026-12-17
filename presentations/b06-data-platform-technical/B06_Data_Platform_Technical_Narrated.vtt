@@ -882,689 +882,689 @@ so you can test the whole chain
 without touching a live estate.
 
 184
-00:12:53.130 --> 00:12:57.930
+00:12:52.620 --> 00:12:57.420
 Runbook R02 is count everything
 first, decide what survives second.
 
 185
-00:12:57.930 --> 00:13:02.354
+00:12:57.420 --> 00:13:01.844
 The program's scripts find instances
 from their SPNs and a target list,
 
 186
-00:13:02.354 --> 00:13:04.719
+00:13:01.844 --> 00:13:04.209
 but they miss anything without an SPN,
 
 187
-00:13:04.719 --> 00:13:09.830
+00:13:04.209 --> 00:13:09.320
 like an Express instance an installer
 quietly dropped on an application server.
 
 188
-00:13:09.830 --> 00:13:13.118
+00:13:09.320 --> 00:13:12.608
 So cast a wider net with
 the other discovery tools.
 
 189
-00:13:13.118 --> 00:13:17.882
+00:13:12.608 --> 00:13:17.372
 The inventory function then merges
 every source, collapses duplicates,
 
 190
-00:13:17.882 --> 00:13:22.248
+00:13:17.372 --> 00:13:21.738
 records which tool found each
 instance, and makes a first-pass call:
 
 191
-00:13:22.248 --> 00:13:27.568
+00:13:21.738 --> 00:13:27.058
 long unused means retire, older engines
 consolidate, and newer ones are retained.
 
 192
-00:13:27.568 --> 00:13:32.167
+00:13:27.058 --> 00:13:31.657
 Anything unclear lands in
 review, never silently in retain.
 
 193
-00:13:32.167 --> 00:13:36.433
+00:13:31.657 --> 00:13:35.923
 One caution: usage statistics
 reset whenever the engine restarts,
 
 194
-00:13:36.433 --> 00:13:38.605
+00:13:35.923 --> 00:13:38.095
 so read the start time beside them.
 
 195
-00:13:38.605 --> 00:13:43.392
+00:13:38.095 --> 00:13:42.882
 Architects confirm or override each
 verdict, with the reason recorded.
 
 196
-00:13:43.392 --> 00:13:47.120
+00:13:42.882 --> 00:13:46.610
 And warn security operations
 before network sweeps.
 
 197
-00:13:50.870 --> 00:13:54.158
+00:13:50.360 --> 00:13:53.648
 Runbook R03 is the audit script itself.
 
 198
-00:13:54.158 --> 00:13:57.782
+00:13:53.648 --> 00:13:57.272
 It changes nothing, so run
 it first and run it often.
 
 199
-00:13:57.782 --> 00:14:01.049
+00:13:57.272 --> 00:14:00.539
 Watch one trap: an
 under-privileged audit account
 
 200
-00:14:01.049 --> 00:14:03.996
+00:14:00.539 --> 00:14:03.486
 sees only part of the
 login list, with no error.
 
 201
-00:14:03.996 --> 00:14:07.090
+00:14:03.486 --> 00:14:06.580
 So grant the narrowest read
 that sees every login,
 
 202
-00:14:07.090 --> 00:14:09.883
+00:14:06.580 --> 00:14:09.373
 and check the count
 against a known instance.
 
 203
-00:14:09.883 --> 00:14:14.182
+00:14:09.373 --> 00:14:13.672
 It runs in three passes, from
 discovery only up to the deep audit,
 
 204
-00:14:14.182 --> 00:14:17.407
+00:14:13.672 --> 00:14:16.897
 and produces a readiness
 verdict per instance,
 
 205
-00:14:17.407 --> 00:14:22.120
+00:14:16.897 --> 00:14:21.610
 flagging blockers like mixed mode,
 an enabled SA and orphaned logins.
 
 206
-00:14:22.120 --> 00:14:24.730
+00:14:21.610 --> 00:14:24.220
 It doesn't spot failover
 cluster instances,
 
 207
-00:14:24.730 --> 00:14:27.195
+00:14:24.220 --> 00:14:26.685
 so flag those from the cluster inventory.
 
 208
-00:14:27.195 --> 00:14:30.383
+00:14:26.685 --> 00:14:29.873
 The slide notes two input
 defects to work around.
 
 209
-00:14:30.383 --> 00:14:32.869
+00:14:29.873 --> 00:14:32.359
 And the script degrades
 rather than crashing.
 
 210
-00:14:32.869 --> 00:14:35.784
+00:14:32.359 --> 00:14:35.274
 Keep every run under version control,
 
 211
-00:14:35.784 --> 00:14:39.720
+00:14:35.274 --> 00:14:39.210
 because it's the raw input
 to monitoring in R09.
 
 212
-00:14:43.470 --> 00:14:46.925
+00:14:42.960 --> 00:14:46.415
 Runbook R04 gives the
 host its cloud identity.
 
 213
-00:14:46.925 --> 00:14:50.738
+00:14:46.415 --> 00:14:50.228
 Connecting a server to Arc
 creates a managed identity with no
 
 214
-00:14:50.738 --> 00:14:54.700
+00:14:50.228 --> 00:14:54.190
 secret anyone has to manage, and
 without it there's no Entra login.
 
 215
-00:14:54.700 --> 00:14:56.919
+00:14:54.190 --> 00:14:56.409
 The prerequisites carry the traps.
 
 216
-00:14:56.919 --> 00:15:00.153
+00:14:56.409 --> 00:14:59.643
 In a GCC-Moderate tenant,
 the Arc resources live
 
 217
-00:15:00.153 --> 00:15:03.558
+00:14:59.643 --> 00:15:03.048
 in a commercial subscription
 in the same tenant.
 
 218
-00:15:03.558 --> 00:15:08.138
+00:15:03.048 --> 00:15:07.628
 And the engine contacts Entra ID
 directly, not through the agent's proxy,
 
 219
-00:15:08.138 --> 00:15:13.178
+00:15:07.628 --> 00:15:12.668
 which is the one people miss: the agent
 shows Connected while Entra logins fail.
 
 220
-00:15:13.178 --> 00:15:18.027
+00:15:12.668 --> 00:15:17.517
 Then four steps: enroll, validate
 the token, confirm the extension,
 
 221
-00:15:18.027 --> 00:15:21.713
+00:15:17.517 --> 00:15:21.203
 and turn on Entra
 authentication, on a pilot first.
 
 222
-00:15:21.713 --> 00:15:25.611
+00:15:21.203 --> 00:15:25.101
 Two program functions need correcting
 before you run them for real.
 
 223
-00:15:25.611 --> 00:15:29.589
+00:15:25.101 --> 00:15:29.079
 And rollback has a catch:
 reconnecting creates a new identity,
 
 224
-00:15:29.589 --> 00:15:32.370
+00:15:29.079 --> 00:15:31.860
 so permissions must be granted again.
 
 225
-00:15:36.170 --> 00:15:39.963
+00:15:35.660 --> 00:15:39.453
 Runbook R05 adds the Entra
 login beside the Windows one,
 
 226
-00:15:39.963 --> 00:15:43.920
+00:15:39.453 --> 00:15:43.410
 watches both for thirty days,
 and disables before it drops.
 
 227
-00:15:43.920 --> 00:15:47.911
+00:15:43.410 --> 00:15:47.401
 Don't start until the instance
 is on SQL Server 2022 or later,
 
 228
-00:15:47.911 --> 00:15:51.020
+00:15:47.401 --> 00:15:50.510
 connected to Arc, and the
 estate is consolidated.
 
 229
-00:15:51.020 --> 00:15:55.520
+00:15:50.510 --> 00:15:55.010
 The one piece of real judgment is mapping
 each Windows login to an Entra principal.
 
 230
-00:15:55.520 --> 00:15:59.076
+00:15:55.010 --> 00:15:58.566
 The program builds that from
 the identity reconciliation,
 
 231
-00:15:59.076 --> 00:16:02.995
+00:15:58.566 --> 00:16:02.485
 not a spreadsheet, prefers groups,
 and flags anything unresolved.
 
 232
-00:16:02.995 --> 00:16:06.482
+00:16:02.485 --> 00:16:05.972
 Then create matching database
 users with the same permissions.
 
 233
-00:16:06.482 --> 00:16:10.264
+00:16:05.972 --> 00:16:09.754
 During the thirty days, capture
 logins with SQL Server Audit,
 
 234
-00:16:10.264 --> 00:16:13.545
+00:16:09.754 --> 00:16:13.035
 because a point-in-time query
 misses short connections.
 
 235
-00:16:13.545 --> 00:16:17.420
+00:16:13.035 --> 00:16:16.910
 You exit when every application
 also shows up on its Entra login.
 
 236
-00:16:17.420 --> 00:16:21.491
+00:16:16.910 --> 00:16:20.981
 Cutover is disabling the old login,
 so rollback is just re-enabling it,
 
 237
-00:16:21.491 --> 00:16:26.133
+00:16:20.981 --> 00:16:25.623
 and the login is dropped only after thirty
 more days show nothing depends on it.
 
 238
-00:16:26.133 --> 00:16:30.182
+00:16:25.623 --> 00:16:29.690
 And close an enabled SA here:
 disable it and rename it.
 
 239
-00:16:31.070 --> 00:16:36.239
+00:16:33.440 --> 00:16:38.609
 Module 5 covers the last five runbooks:
 NTLM, groups and the Conditional
 
 240
-00:16:36.239 --> 00:16:41.670
+00:16:38.609 --> 00:16:44.040
 Access perimeter, applications,
 continuous monitoring, and certificates.
 
 241
-00:16:41.670 --> 00:16:46.920
+00:16:44.040 --> 00:16:49.290
 Detection stays read-only, and every change
 is dry-run first through change control.
 
 242
-00:16:46.920 --> 00:16:51.310
+00:16:49.290 --> 00:16:53.680
 By the end, the posture is
 provable on every scheduled run.
 
 243
-00:16:55.060 --> 00:16:57.814
+00:16:57.430 --> 00:17:00.184
 Runbook R06 is detect, then remediate,
 
 244
-00:16:57.814 --> 00:17:03.410
+00:17:00.184 --> 00:17:05.780
 and most of what you find is a missing or
 misplaced name, not a protocol choice.
 
 245
-00:17:03.410 --> 00:17:07.166
+00:17:05.780 --> 00:17:09.536
 In the program's experience,
 a missing SPN is the most
 
 246
-00:17:07.166 --> 00:17:11.272
+00:17:09.536 --> 00:17:13.642
 common cause of silent NTLM,
 and a duplicate is the second.
 
 247
-00:17:11.272 --> 00:17:16.772
+00:17:13.642 --> 00:17:19.142
 Three read-only audits map the SPNs, the
 collisions and the delegation settings.
 
 248
-00:17:16.772 --> 00:17:21.797
+00:17:19.142 --> 00:17:24.167
 Remediation changes production, so the
 tools only produce reviewable plans.
 
 249
-00:17:21.797 --> 00:17:26.509
+00:17:24.167 --> 00:17:28.879
 Register missing SPNs, leave each
 one with exactly one enabled owner,
 
 250
-00:17:26.509 --> 00:17:29.567
+00:17:28.879 --> 00:17:31.937
 and move linked servers
 to Entra or Kerberos,
 
 251
-00:17:29.567 --> 00:17:33.286
+00:17:31.937 --> 00:17:35.656
 with a stored password only
 as a documented exception.
 
 252
-00:17:33.286 --> 00:17:36.840
+00:17:35.656 --> 00:17:39.210
 The Group Policy steps tighten in stages,
 
 253
-00:17:36.840 --> 00:17:40.185
+00:17:39.210 --> 00:17:42.555
 with the full block
 last, on April 1, 2027.
 
 254
-00:17:40.185 --> 00:17:44.222
+00:17:42.555 --> 00:17:46.592
 Verify from a remote client that
 the connection reads Kerberos.
 
 255
-00:17:44.222 --> 00:17:49.840
+00:17:46.592 --> 00:17:52.210
 Because the block comes last, the fixes
 are proven long before anything is refused.
 
 256
-00:17:53.590 --> 00:17:57.310
+00:17:55.960 --> 00:17:59.680
 Runbook R07 moves the
 access-control layer.
 
 257
-00:17:57.310 --> 00:17:59.007
+00:17:59.680 --> 00:18:01.377
 The group model survives.
 
 258
-00:17:59.007 --> 00:18:02.971
+00:18:01.377 --> 00:18:05.341
 What changes is who maintains
 membership, who can administer it,
 
 259
-00:18:02.971 --> 00:18:05.588
+00:18:05.341 --> 00:18:07.958
 and the boundary every
 sign-in has to cross.
 
 260
-00:18:05.588 --> 00:18:10.771
+00:18:07.958 --> 00:18:13.141
 Phase 1 is read-only: export the groups
 and the Conditional Access policies,
 
 261
-00:18:10.771 --> 00:18:16.461
+00:18:13.141 --> 00:18:18.831
 and classify every group into one of four
 types, from organizational unit (OU)-based
 
 262
-00:18:16.461 --> 00:18:21.987
+00:18:18.831 --> 00:18:24.357
 groups that become dynamic, to distribution
 lists that never get a SQL login.
 
 263
-00:18:21.987 --> 00:18:23.684
+00:18:24.357 --> 00:18:26.054
 Phase 2 has a fixed order.
 
 264
-00:18:23.684 --> 00:18:27.509
+00:18:26.054 --> 00:18:29.879
 Create the DBA administrative
 unit with restricted management
 
 265
-00:18:27.509 --> 00:18:30.846
+00:18:29.879 --> 00:18:33.216
 turned on at creation, because
 that can't be changed later.
 
 266
-00:18:30.846 --> 00:18:35.509
+00:18:33.216 --> 00:18:37.879
 Then scope the DBA lead's admin role
 to it through PIM, and add the groups.
 
 267
-00:18:35.509 --> 00:18:40.453
+00:18:37.879 --> 00:18:42.823
 The payoff: once every login is an Entra
 principal, Conditional Access becomes
 
 268
-00:18:40.453 --> 00:18:45.300
+00:18:42.823 --> 00:18:47.670
 the perimeter for human access, which
 the pilot needs to confirm for Arc.
 
 269
-00:18:49.050 --> 00:18:51.713
+00:18:51.420 --> 00:18:54.083
 Runbook R08 is the last mile.
 
 270
-00:18:51.713 --> 00:18:56.530
+00:18:54.083 --> 00:18:58.900
 An application that signs users in with
 Entra ID but reaches the database with
 
 271
-00:18:56.530 --> 00:19:01.200
+00:18:58.900 --> 00:19:03.570
 a stored password has moved its front
 door and left the back door where it was.
 
 272
-00:19:01.200 --> 00:19:04.942
+00:19:03.570 --> 00:19:07.312
 Phase 1 inventories which
 applications still bind to LDAP,
 
 273
-00:19:04.942 --> 00:19:08.909
+00:19:07.312 --> 00:19:11.279
 using domain controller logs, and
 joins that to the audit so each
 
 274
-00:19:08.909 --> 00:19:12.950
+00:19:11.279 --> 00:19:15.320
 application gets a class and a
 planned connection-string change.
 
 275
-00:19:12.950 --> 00:19:16.425
+00:19:15.320 --> 00:19:18.795
 Phase 2 is the simplest
 change and the most gated.
 
 276
-00:19:16.425 --> 00:19:20.100
+00:19:18.795 --> 00:19:22.470
 It's made in application
 configuration, never by a script.
 
 277
-00:19:20.100 --> 00:19:24.600
+00:19:22.470 --> 00:19:26.970
 In production, name a specific
 authentication mode rather than the default,
 
 278
-00:19:24.600 --> 00:19:28.100
+00:19:26.970 --> 00:19:30.470
 which tries providers in sequence
 and can switch identity.
 
 279
-00:19:28.100 --> 00:19:32.389
+00:19:30.470 --> 00:19:34.759
 Three gates come before cutover: the
 login exists, it has the right role,
 
 280
-00:19:32.389 --> 00:19:36.012
+00:19:34.759 --> 00:19:38.382
 and the change was tested on
 a production-equivalent stack.
 
 281
-00:19:36.012 --> 00:19:38.670
+00:19:38.382 --> 00:19:41.040
 Rollback is the old connection string.
 
 282
-00:19:42.420 --> 00:19:45.545
+00:19:44.790 --> 00:19:47.915
 Runbook R09 keeps proving the posture.
 
 283
-00:19:45.545 --> 00:19:47.806
+00:19:47.915 --> 00:19:50.176
 Closure isn't a day on the calendar;
 
 284
-00:19:47.806 --> 00:19:52.733
+00:19:50.176 --> 00:19:55.103
 it's a record that keeps coming back
 clean, and everything here is read-only.
 
 285
-00:19:52.733 --> 00:19:54.787
+00:19:55.103 --> 00:19:57.157
 The deep audit runs on a schedule,
 
 286
-00:19:54.787 --> 00:19:59.504
+00:19:57.157 --> 00:20:01.874
 and each run is projected onto the
 per-instance closure record, which comes
 
 287
-00:19:59.504 --> 00:20:04.145
+00:20:01.874 --> 00:20:06.515
 out closed, closed with an exception,
 or open, with the failing fields named.
 
 288
-00:20:04.145 --> 00:20:07.597
+00:20:06.515 --> 00:20:09.967
 The difference between two
 runs becomes drift events,
 
 289
-00:20:07.597 --> 00:20:11.432
+00:20:09.967 --> 00:20:13.802
 like mixed mode turned back on
 or the Arc agent going offline.
 
 290
-00:20:11.432 --> 00:20:16.270
+00:20:13.802 --> 00:20:18.640
 One caution: a registry change is
 invisible until the service restarts.
 
 291
-00:20:16.270 --> 00:20:19.006
+00:20:18.640 --> 00:20:21.376
 On top of that sits a behavioral layer,
 
 292
-00:20:19.006 --> 00:20:23.420
+00:20:21.376 --> 00:20:25.790
 where any NTLM or Kerberos
 connection is an immediate alert.
 
 293
-00:20:23.420 --> 00:20:28.408
+00:20:25.790 --> 00:20:30.777
 When six evidence sets hold together
 across the validation period,
 
 294
-00:20:28.408 --> 00:20:33.770
+00:20:30.777 --> 00:20:36.140
 the transformation is closed, and
 April 1, 2027 arrives as a non-event.
 
 295
-00:20:37.520 --> 00:20:40.757
+00:20:39.890 --> 00:20:43.127
 Runbook R10 is discovery,
 not provisioning.
 
 296
-00:20:40.757 --> 00:20:44.608
+00:20:43.127 --> 00:20:46.978
 Before anyone sets a date to switch
 off the certificate authority,
 
 297
-00:20:44.608 --> 00:20:47.058
+00:20:46.978 --> 00:20:49.428
 someone has to find out
 what it still signs.
 
 298
-00:20:47.058 --> 00:20:52.682
+00:20:49.428 --> 00:20:55.052
 The PKI and Certificates book has made
 the decision: a retained AD CS hierarchy
 
 299
-00:20:52.682 --> 00:20:58.133
+00:20:55.052 --> 00:21:00.503
 for internal server certificates, and
 Cloud PKI for Intune-managed devices.
 
 300
-00:20:58.133 --> 00:21:00.914
+00:21:00.503 --> 00:21:03.284
 So this runbook gathers
 the evidence for how
 
 301
-00:21:00.914 --> 00:21:03.771
+00:21:03.284 --> 00:21:06.141
 it applies to each SQL Server certificate.
 
 302
-00:21:03.771 --> 00:21:07.890
+00:21:06.141 --> 00:21:10.260
 A read-only audit records the
 issuing CA on every certificate,
 
 303
-00:21:07.890 --> 00:21:10.233
+00:21:10.260 --> 00:21:12.603
 with a few checks inside the engine.
 
 304
-00:21:10.233 --> 00:21:11.971
+00:21:12.603 --> 00:21:14.341
 Then three dependencies.
 
 305
-00:21:11.971 --> 00:21:14.633
+00:21:14.341 --> 00:21:17.003
 The engine's TLS certificate matters most,
 
 306
-00:21:14.633 --> 00:21:18.058
+00:21:17.003 --> 00:21:20.428
 because every Entra connection
 requires encryption.
 
 307
-00:21:18.058 --> 00:21:21.957
+00:21:20.428 --> 00:21:24.327
 Certificate-mapped logins carry
 less risk than the source claimed.
 
 308
-00:21:21.957 --> 00:21:24.062
+00:21:24.327 --> 00:21:26.432
 And certificate-based sign-in,
 
 309
-00:21:24.062 --> 00:21:28.944
+00:21:26.432 --> 00:21:31.314
 the interim answer for the NTLM long
 tail, needs a replacement CA first.
 
 310
-00:21:28.944 --> 00:21:31.460
+00:21:31.314 --> 00:21:33.830
 The finding comes down to one question:
 
 311
-00:21:31.460 --> 00:21:34.682
+00:21:33.830 --> 00:21:37.052
 does AD CS retire before
 its replacement is ready?
 
 312
-00:21:34.682 --> 00:21:38.850
+00:21:37.052 --> 00:21:41.220
 If so, the interim posture is
 lost exactly when it's needed.
 
 313
-00:21:42.600 --> 00:21:45.550
+00:21:44.970 --> 00:21:47.920
 To close, five things to
 take back to the estate.
 
 314
-00:21:45.550 --> 00:21:48.763
+00:21:47.920 --> 00:21:51.133
 Count before you migrate,
 because migrating an instance
 
 315
-00:21:48.763 --> 00:21:52.112
+00:21:51.133 --> 00:21:54.482
 you should have retired is wasted
 work against a fixed date.
 
 316
-00:21:52.112 --> 00:21:58.587
+00:21:54.482 --> 00:22:00.957
 Measure, don't assume, because a missing
 SPN turns Kerberos into NTLM silently.
 
 317
-00:21:58.587 --> 00:22:05.000
+00:22:00.957 --> 00:22:07.370
 Keep it reversible: create, validate,
 disable, observe for thirty days, then drop.
 
 318
-00:22:05.000 --> 00:22:08.194
+00:22:07.370 --> 00:22:10.564
 Finish the chain, because an
 instance isn't closed while
 
 319
-00:22:08.194 --> 00:22:11.388
+00:22:10.564 --> 00:22:13.758
 an application still reaches
 it with a stored password.
 
 320
-00:22:11.388 --> 00:22:16.137
+00:22:13.758 --> 00:22:18.507
 And prove it continuously, so done is a
 queryable posture rather than a claim.
 
 321
-00:22:16.137 --> 00:22:20.087
+00:22:18.507 --> 00:22:22.457
 April 1, 2027 is the program's backstop.
 
 322
-00:22:20.087 --> 00:22:22.379
+00:22:22.457 --> 00:22:24.749
 If the work is finished well before it,
 
 323
-00:22:22.379 --> 00:22:26.888
+00:22:24.749 --> 00:22:29.258
 and the evidence has been clean for
 months, the block arrives as a non-event.
 
 324
-00:22:26.888 --> 00:22:30.490
+00:22:29.258 --> 00:22:32.860
 Data Platform has the chapters
 and all ten runbooks,
 
 325
-00:22:30.490 --> 00:22:33.087
+00:22:32.860 --> 00:22:35.457
 with every external claim footnoted.
 
 326
-00:22:33.087 --> 00:22:33.910
+00:22:35.457 --> 00:22:36.280
 Thank you.

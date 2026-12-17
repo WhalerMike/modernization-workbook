@@ -651,44 +651,54 @@
  ],
  "16": [
   [
-   0.05,
-   10.25,
-   "Chapter 12 puts it all in sequence: an illustrative fifty-two-week program, seven phases from pre-flight to steady state, with five workstreams in parallel."
+   0.1,
+   6.812,
+   "Chapter 12 puts it all in sequence: an illustrative forty-eight-week program, with steady state from week forty-nine."
   ],
   [
-   10.3,
-   6.237,
+   6.862,
+   5.287,
+   "It has seven phases, from pre-flight to steady state, and five workstreams in parallel."
+  ],
+  [
+   12.15,
+   5.862,
    "Large federal estates usually take several years; the weeks are a sequencing model, not a promise."
   ],
   [
-   16.538,
-   4.8,
+   18.012,
+   4.325,
    "A phase opens only when the previous gate clears, and gates read from data."
   ],
   [
-   21.337,
-   4.3,
-   "\u201cZero drift for fourteen days\u201d is a query, not a signature."
+   22.337,
+   4.263,
+   "Zero drift for fourteen days\u201d is a query, not a signature."
   ],
   [
-   25.637,
-   4.9,
+   26.6,
+   4.225,
    "Underneath it all is one structural move: separate truth from enforcement."
   ],
   [
-   30.538,
-   8.338,
+   30.825,
+   8.062,
    "A governance layer holds and reconciles the authoritative state, while the identity, network and device platforms enforce it at runtime."
   ],
   [
-   38.875,
-   6.325,
+   38.888,
+   5.875,
    "And read one clock carefully: fed-ramp's 2027 date is about certifying cloud providers."
   ],
   [
-   45.2,
-   2.95,
+   44.763,
+   3.0,
    "The agency still authorizes its own systems."
+  ],
+  [
+   47.763,
+   1.85,
+   "That brings us to the decisions."
   ]
  ],
  "17": [

@@ -236,354 +236,354 @@
  ],
  "11": [
   [
-   0.05,
-   8.15,
+   0.1,
+   7.6,
    "Lab 2 moves to your own test tenant, never production, with certificate-based authentication configured for a test certificate authority."
   ],
   [
-   8.2,
-   6.975,
+   7.65,
+   6.55,
    "You create a reader app with a certificate that holds only the three permissions you listed in step one, with admin consent."
   ],
   [
-   15.175,
-   10.787,
+   14.2,
+   10.037,
    "You export the configuration, measure the real revocation lists from outside the agency network, and run the check with your test P K I's thumbprints and policy O I Ds."
   ],
   [
-   25.962,
-   7.175,
+   24.238,
+   6.862,
    "Then the proof: revoke a test certificate, and confirm Entra refuses it after the next revocation list is published."
   ],
   [
-   33.138,
-   10.275,
+   31.1,
+   9.812,
    "To back it out, remove the permissions, delete the reader app and its certificate, reissue the test user's certificate if you need it, and delete the export and output folders."
   ],
   [
-   43.413,
-   2.15,
+   40.913,
+   2.038,
    "The authors haven't run Lab 2."
   ]
  ],
  "12": [
   [
-   0.05,
-   1.387,
+   0.1,
+   1.6,
    "The federal requirement."
   ],
   [
-   1.438,
-   14.35,
+   1.65,
+   13.512,
    "This gate supports two controls in nist special publication eight hundred fifty-three: I A two, enhancement twelve, acceptance of piv credentials, and I A five, enhancement two, public key-based authentication."
   ],
   [
-   15.787,
-   9.775,
+   15.162,
+   8.8,
    "It supports scuba's two phishing-resistant multifactor policies, three point one and three point six, which B O D twenty-five oh-one requires."
   ],
   [
-   25.562,
-   9.037,
+   23.962,
+   8.363,
    "And it supports FIPS two oh one dash three's issuance and termination rules, and special publication eight hundred sixty-three dash four."
   ],
   [
-   34.6,
-   7.325,
+   32.325,
+   6.787,
    "Your organization still sets the organization-defined parameters, and the assessor decides whether each is satisfied."
   ],
   [
-   41.925,
-   10.05,
+   39.112,
+   8.475,
    "The evidence an I S S O keeps for Gate 5: the configuration export and the check's findings and manifest, dated, with each list's measurement."
   ],
   [
-   51.975,
-   4.5,
+   47.587,
+   4.287,
    "The C B nine and C B ten rows, beside the ScubaGear report."
   ],
   [
-   56.475,
-   5.388,
+   51.875,
+   4.625,
    "Lab 2's refused sign-in, with the revocation record and the list that published it."
   ],
   [
-   61.862,
-   2.038,
+   56.5,
+   1.95,
    "And the mode rules in the export."
   ]
  ],
  "1": [
   [
-   0.05,
-   6.763,
+   0.1,
+   6.175,
    "Welcome to Module 5 of the H R-Driven Identity learning path: check certificate-based authentication."
   ],
   [
-   6.812,
-   7.05,
+   6.225,
+   7.025,
    "This is Gate 5 of the implementation guide, credentials, and it goes with Chapter 05 of the developer workbook."
   ],
   [
-   13.863,
-   5.463,
+   13.25,
+   5.275,
    "A piv card's revocation reaches sign-in only through the certificate revocation list."
   ],
   [
-   19.325,
-   16.6,
+   18.525,
+   16.0,
    "So in this module you'll measure every revocation list and check the tenant's certificate-based authentication settings against the limits for your cloud: the trust store, each list against the cloud's limit, the multifactor mapping, revocation list validation and the phishing-resistant strength."
   ],
   [
-   35.925,
-   6.325,
+   34.525,
+   6.112,
    "You'll run the check on a fictional tenant for G C C, and see how the G C C limit sets its warnings."
   ],
   [
-   42.25,
-   2.812,
+   40.638,
+   2.8,
    "The module takes about fifty minutes with its lab."
   ]
  ],
  "3": [
   [
-   0.05,
-   2.913,
+   0.1,
+   2.663,
    "Here's what you'll be able to do by the end of the module."
   ],
   [
-   2.962,
-   5.638,
+   2.712,
+   5.25,
    "You'll state the interactive revocation list limit for G C C, and the download time limit."
   ],
   [
-   8.6,
-   3.775,
+   7.963,
+   3.65,
    "You'll measure a set of lists and record the failures as findings."
   ],
   [
-   12.375,
-   5.588,
+   11.613,
+   5.175,
    "You'll run the certificate-based authentication check for a named cloud and explain what it finds."
   ],
   [
-   17.962,
-   6.138,
+   16.788,
+   6.013,
    "And you'll explain why a list under the G C C limit can still be a warning, and why the check runs every day."
   ],
   [
-   24.1,
-   9.025,
+   22.8,
+   8.3,
    "Before you start, finish Module 3: there, the Temporary Access Pass bridges a new hire to the card, and this gate ends that bridge."
   ],
   [
-   33.125,
-   14.287,
+   31.1,
+   13.812,
    "Some familiarity with P K I terms helps, like issuing authority, revocation list and policy O I D; Chapter 06 of the Federal Modernization Workbook's P K I and Certificates book explains them for Entra."
   ],
   [
-   47.413,
-   3.225,
+   44.913,
+   3.25,
    "Lab 1 needs Python and pytest, and no tenant."
   ]
  ],
  "4": [
   [
-   0.05,
-   5.037,
+   0.1,
+   4.725,
    "Unit 1 starts in the guide's Step 5, bind credentials to H R events."
   ],
   [
-   5.088,
-   8.875,
+   4.775,
+   7.812,
    "Its first step gives the revocation list limits, and its later steps tie card issuance and revocation to H R and contractor events."
   ],
   [
-   13.963,
-   11.6,
+   12.588,
+   10.812,
    "Chapter 09 of the H R-Driven Identity book explains why revocation checking matters, and that a reissued card changes the binding between the piv certificate and the Entra user."
   ],
   [
-   25.562,
-   2.2,
+   23.4,
+   2.312,
    "Notice what this module doesn't cover."
   ],
   [
-   27.762,
-   10.125,
+   25.712,
+   9.6,
    "Binding coverage and affinity for each user belong to the validation kit's check, V K piv oh one, and to Gate 6 of the attribute-driven migration guide."
   ],
   [
-   37.888,
-   14.025,
+   35.312,
+   13.137,
    "This module checks the tenant's settings: the certificate authorities in the trust store, the X dot five-oh-nine certificate method, the authentication strengths and the Conditional Access policies, plus a measurement of each revocation list."
   ]
  ],
  "5": [
   [
-   0.05,
-   3.3,
+   0.1,
+   2.575,
    "Here are the limits the check holds G C C to."
   ],
   [
-   3.35,
-   7.575,
+   2.625,
+   6.85,
    "Microsoft Learn's page on the certificate revocation list gives them for public Entra I D, which includes G C C."
   ],
   [
-   10.925,
-   6.862,
+   9.475,
+   6.463,
    "For interactive sign-in, a revocation list must stay under twenty megabytes and download within ten seconds."
   ],
   [
-   17.788,
-   3.138,
+   15.938,
+   3.087,
    "The service-side limit is sixty-five megabytes."
   ],
   [
-   20.925,
-   8.1,
+   19.025,
+   7.338,
    "Learn gives those limits in megabytes; the kit reads them as decimal megabytes, a million bytes each, which is the stricter reading."
   ],
   [
-   29.025,
-   5.2,
+   26.363,
+   4.938,
    "There's no default cloud in the kit: you name it every time, with cloud G C C."
   ],
   [
-   34.225,
-   10.912,
+   31.3,
+   10.312,
    "Two thresholds are the program's design guidance, not Learn's: a warning at eighty percent of the interactive limit, and a warning when an authority's certificate expires within ninety days."
   ]
  ],
  "10": [
   [
-   0.05,
-   3.75,
+   0.1,
+   3.125,
    "Step three checks the fictional tenant for G C C."
   ],
   [
-   3.8,
-   5.162,
+   3.175,
+   4.737,
    "The first line names the limits it's using: twenty million bytes, and ten seconds."
   ],
   [
-   8.963,
-   4.537,
+   7.912,
+   4.562,
    "Then the count: five Findings, seven Warns, and exit code two."
   ],
   [
-   13.5,
-   2.05,
+   12.475,
+   2.025,
    "The lab asks you to find four of them."
   ],
   [
-   15.55,
-   10.025,
+   14.5,
+   8.938,
    "C B four: one authority's list took eleven point four seconds to download, over the ten-second limit, so in real life sign-in would fail for its cards."
   ],
   [
-   25.575,
-   7.175,
+   23.438,
+   6.675,
    "C B five: that same list is eighteen and a half million bytes, more than eighty percent of the G C C limit."
   ],
   [
-   32.75,
-   5.188,
+   30.113,
+   4.875,
    "C B nine: the piv policy O I D isn't mapped to multifactor."
   ],
   [
-   37.938,
-   4.975,
+   34.987,
+   4.638,
    "And C B ten: no enabled policy requires a phishing-resistant strength."
   ],
   [
-   42.913,
-   6.8,
+   39.625,
+   6.0,
    "You'll also see a legacy intermediate with no list at all, and an issuing authority missing from the trust store."
   ],
   [
-   49.712,
-   3.288,
+   45.625,
+   3.175,
    "Step four runs the tests: fifty-seven pass."
   ],
   [
-   53.0,
-   1.613,
-   "Then delete the out folder."
+   48.8,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ],
  "13": [
   [
-   0.05,
-   3.5,
+   0.1,
+   3.462,
    "Check yourself with two questions from the module's knowledge check."
   ],
   [
-   3.55,
-   6.775,
+   3.513,
+   5.987,
    "First: what happens when an issuing certificate authority in the trust store has no revocation list configured?"
   ],
   [
-   10.325,
-   6.662,
+   9.5,
+   6.487,
    "The answer is b. Entra doesn't check revocation for that authority's certificates, which is rule C B one."
   ],
   [
-   16.988,
-   5.737,
+   15.988,
+   5.713,
    "Second: an eighteen and a half million byte list raises C B five in G C C."
   ],
   [
-   22.725,
-   0.688,
+   21.7,
+   0.713,
    "Why?"
   ],
   [
-   23.413,
-   12.375,
+   22.413,
+   12.312,
    "The answer is b. C B five warns at eighty percent of the interactive limit, and G C C's limit is twenty megabytes, so eighteen and a half million bytes is over the line, though still under the limit."
   ],
   [
-   35.788,
-   4.875,
+   34.725,
+   4.463,
    "The module page has two more questions, each linked to the section that teaches it."
   ]
  ],
  "14": [
   [
-   0.05,
-   0.825,
+   0.1,
+   1.025,
    "To sum up."
   ],
   [
-   0.875,
-   7.287,
+   1.075,
+   6.588,
    "You learned the interactive revocation list limits for G C C: twenty megabytes, and ten seconds to download."
   ],
   [
-   8.162,
-   5.487,
+   7.662,
+   5.013,
    "You measured three lists, and the missing one became a recorded finding instead of a crash."
   ],
   [
-   13.65,
-   6.662,
+   12.675,
+   6.175,
    "You checked a fictional tenant for G C C, and saw how the G C C limit sets the C B five warning."
   ],
   [
-   20.312,
-   6.612,
+   18.85,
+   5.975,
    "Keep the measurement and the check running every day, because a list that fits today can cross the limit next month."
   ],
   [
-   26.925,
-   8.15,
+   24.825,
+   7.4,
    "Next is Module 6, time separations from the logs: separation-to-block and separation-to-revocation for every leaver."
   ],
   [
-   35.075,
-   5.65,
+   32.225,
+   5.312,
    "It builds on this module, because a card's revocation reaches sign-in through the revocation list."
   ]
  ]

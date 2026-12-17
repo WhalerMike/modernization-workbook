@@ -69,11 +69,11 @@ const SS = "Check and summary";
   ], [
     "Module 2, for how the VK-DG checks Gate 4 names are built",
     "Optional: Microsoft Automation, Module 2",
-    "PowerShell 7.1+ and Pester 5, and a Git clone: step 3 compares with HEAD",
+    "PowerShell 7.1+, Pester 5 and Git for Windows: step 3 compares the rules with a commit",
   ], 50);
   sources(s, "Sources: Module 3, \"Learning objectives,\" \"Prerequisites\"; learning path index, \"What you need for the labs.\"");
   notes(s,
-`Here's what you'll be able to do by the end of this module, which takes about fifty minutes with the lab. You'll describe what Learn's pause and resume samples do well, and what they leave to you. You'll write a rule as one file, with an owner and tests. You'll explain the guards the linter enforces, and why it works on the parsed rule rather than its text. You'll run the pull request check and read its shadow diff. And you'll explain how the pause manifest keeps a resume from turning on a group that was paused on purpose. Before you start, finish Module 2, for how the validation kit's dynamic group checks are built. Microsoft Automation Module 2 is optional background on groups through Graph. You need PowerShell 7.1 or later, Pester 5, and a Git clone of the repository, because step three compares the library with HEAD.`,
+`Here's what you'll be able to do by the end of this module, which takes about fifty minutes with the lab. You'll describe what Learn's pause and resume samples do well, and what they leave to you. You'll write a rule as one file, with an owner and tests. You'll explain the guards the linter enforces, and why it works on the parsed rule rather than its text. You'll run the pull request check and read its shadow diff. And you'll explain how the pause manifest keeps a resume from turning on a group that was paused on purpose. Before you start, finish Module 2, for how the validation kit's dynamic group checks are built. Microsoft Automation Module 2 is optional background on groups through Graph. You need PowerShell 7.1 or later, Pester 5, and Git for Windows, because step three compares the library with a Git commit.`,
   `${M} — Unit 1 "Learning objectives," "Prerequisites"; learning path index — "What you need for the labs."`);
 }
 endModule(SI);
@@ -188,14 +188,14 @@ endModule(SC);
     "u06",
     "u08",
     "u09",
-    "# Step 3: the pull request check",
-    "$ pwsh ./powershell/Invoke-DrLibraryCheck.ps1 -BaseRef HEAD",
+    "# Step 3: the pull request check, on your committed copy of the rules",
+    "$ pwsh ./powershell/Invoke-DrLibraryCheck.ps1 -Library \"$Run\\rules\" -BaseRef HEAD -OutputPath \"$Run\\check\"",
     "6 rule(s); 0 finding(s), 0 warning(s); 0 changed file(s)",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (TRIMMED AND WRAPPED)", pt: 10 });
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, AS ON THE MODULE PAGE (TRIMMED AND WRAPPED)", pt: 10 });
   line(s, "Read", "The guards keep out u04 (disabled) and u05 (a guest). The check exits 0.", c + 0.2, 0.45, 13.5);
   sources(s, "Sources: Module 3, Lab 1, steps 1 to 3; the kit's fixtures (fictional); Microsoft Learn, \"Manage rules for dynamic membership groups\" (direct reports).");
   notes(s,
-`Try it. Lab 1 runs in the dynamic-rules folder of the examples, in PowerShell 7. Step one lints the program's own rule pattern table, this workbook's design. Two rows come back. The Legal employer pattern is a Finding, D R oh five: it reads a display-name attribute instead of a coded slot. The row exists to show that case. The Direct reports pattern is Info, D R oh three: Microsoft Learn's page on dynamic membership rules says that rule can't be combined with any other, so it carries no guards, and the group must not grant access on its own. Step two evaluates a rule against the fictional population: the two guards, and the FIN-LED organization code. Five members match: u oh one, oh two, oh six, oh eight and oh nine. The guards keep out u oh four, who is disabled, and u oh five, a guest with a copied code. Step three runs the pull request check against HEAD: six rules, no findings, no warnings, no changed files, and exit code zero.`,
+`Try it. Lab 1 runs in the dynamic-rules folder of the examples, in PowerShell 7. Step one lints the program's own rule pattern table, this workbook's design. Two rows come back. The Legal employer pattern is a Finding, D R oh five: it reads a display-name attribute instead of a coded slot. The row exists to show that case. The Direct reports pattern is Info, D R oh three: Microsoft Learn's page on dynamic membership rules says that rule can't be combined with any other, so it carries no guards, and the group must not grant access on its own. Step two evaluates a rule against the fictional population: the two guards, and the FIN-LED organization code. Five members match: u oh one, oh two, oh six, oh eight and oh nine. The guards keep out u oh four, who is disabled, and u oh five, a guest with a copied code. Step three copies the rules into the run's own folder, commits them there with Git, and runs the pull request check against that commit: six rules, no findings, no warnings, no changed files, and exit code zero.`,
   `${M} — Unit 4 "Exercise: Lab 1 (fixtures, no tenant)," steps 1 to 3.`);
 }
 
@@ -206,7 +206,7 @@ endModule(SC);
   const c = code(s, "Break", 0.6, 1.45, 12.15, [
     "# Step 4: delete the empty-slot clause from one rule, and run the check again",
     "$ (Get-Content -Raw $f).Replace(' -and (user.extensionAttribute11 -ne null)', '') | Set-Content -NoNewline $f",
-    "$ pwsh ./powershell/Invoke-DrLibraryCheck.ps1 -BaseRef HEAD",
+    "$ pwsh ./powershell/Invoke-DrLibraryCheck.ps1 -Library \"$Run\\rules\" -BaseRef HEAD -OutputPath \"$Run\\check-broken\"",
     "Info     DR-10 FIN-LED everyone but contractors user.extensionAttribute11 -ne also admits users whose",
     "                                                slot is empty; add (user.extensionAttribute11 -ne null) ...",
     "Finding  DR-11 FIN-LED everyone but contractors Expected u06 to be outside; the evaluator says True",
@@ -215,12 +215,12 @@ endModule(SC);
     "(exit code 2)",
     "# put the clause back; then step 5, the tests",
     "$ Invoke-Pester ./tests",
-    "Tests Passed: 57, Failed: 0, Skipped: 0, Inconclusive: 0, NotRun: 0",
-  ], { label: "TRY IT  ·  LAB 1 OUTPUT, RUN NOVEMBER 3, 2026 (TRIMMED: \"...\" MARKS CUTS)", pt: 10.5 });
+    "Tests Passed: 56, Failed: 0, Skipped: 1, Inconclusive: 0, NotRun: 0",
+  ], { label: "TRY IT  ·  LAB 1 OUTPUT, AS ON THE MODULE PAGE (TRIMMED: \"...\" MARKS CUTS)", pt: 10.5 });
   line(s, "Read", "One clause gone: the linter notes it, u06's test fails, and the shadow diff shows exactly whom it adds.", c + 0.25, 0.45, 13.5);
   sources(s, "Sources: Module 3, \"Exercise: Lab 1,\" steps 4 and 5; examples/dynamic-rules/rules/fin-led-not-contractors.json.");
   notes(s,
-`Step four breaks a rule on purpose. You delete the empty-slot clause, extension attribute eleven not null, from the FIN-LED everyone but contractors rule, and run the check again. Three things catch it. The linter notes D R ten: not-equals on the worker-type slot also admits users whose slot is empty. The rule's own test fails, D R eleven: u oh six should be outside the group, and the evaluator now says true. u oh six is the worker with the empty worker-type slot. And the shadow diff prints the change: the file changed, and it adds u oh six. One finding, one changed file, and exit code two, so the pull request can't merge. Put the clause back. Step five runs the tests: all fifty-seven pass. No module, tenant or network needed.`,
+`Step four breaks a rule on purpose. You delete the empty-slot clause, extension attribute eleven not null, from the FIN-LED everyone but contractors rule in your copy, and run the check again. Three things catch it. The linter notes D R ten: not-equals on the worker-type slot also admits users whose slot is empty. The rule's own test fails, D R eleven: u oh six should be outside the group, and the evaluator now says true. u oh six is the worker with the empty worker-type slot. And the shadow diff prints the change: the file changed, and it adds u oh six. One finding, one changed file, and exit code two, so the pull request can't merge. Put the clause back. Step five runs the tests: fifty-six pass and one is skipped, because it reads a book page that's in a clone of the repository, not in the zip. In a clone, all fifty-seven pass. No tenant or network is needed.`,
   `${M} — Unit 4 "Exercise: Lab 1 (fixtures, no tenant)," steps 4 and 5; Book 19, Chapter 04 — "The tests."`);
 }
 

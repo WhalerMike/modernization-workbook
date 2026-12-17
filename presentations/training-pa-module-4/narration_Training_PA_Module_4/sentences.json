@@ -33,315 +33,320 @@
  ],
  "15": [
   [
-   0.05,
-   1.975,
+   0.1,
+   2.05,
    "Check yourself with two questions."
   ],
   [
-   2.025,
-   4.15,
+   2.1,
+   3.95,
    "First: a role file requires approval and names no approver."
   ],
   [
-   6.175,
-   1.012,
+   6.05,
+   1.038,
    "What happens?"
   ],
   [
-   7.188,
-   3.75,
+   7.088,
+   3.688,
    "The answer is b: rule pim oh one fails the file."
   ],
   [
-   10.938,
-   3.175,
+   10.775,
+   3.0,
    "It's half of the lockout Microsoft Learn documents."
   ],
   [
-   14.113,
-   4.075,
+   13.775,
+   3.925,
    "Second: why does the apply need the Activation Gate Checked switch?"
   ],
   [
-   18.188,
-   10.475,
+   17.7,
+   10.262,
    "The answer is b: the gate's policy state can't be read from version one point oh, so a person states that the activation gate's policy is On before the context is set."
   ],
   [
-   28.663,
-   4.862,
+   27.962,
+   4.688,
    "You saw the first apply in Lab 1, step six, stop before any write."
   ],
   [
-   33.525,
-   4.9,
+   32.65,
+   4.338,
    "The module page has two more questions, each linked to the section that answers it."
   ]
  ],
  "13": [
   [
-   0.05,
-   12.787,
+   0.1,
+   12.0,
    "Lab 2 works one role in your own test tenant, worldwide or G C C, never production, with Microsoft Entra I D P2 or I D Governance licenses for the test users and approvers."
   ],
   [
-   12.838,
-   5.987,
+   12.05,
+   5.4,
    "Use a test copy of the files, and the emergency access file you wrote in Module 2's Lab 2."
   ],
   [
-   18.825,
-   6.513,
+   17.45,
+   6.263,
    "Check the prerequisites first: Module 2's check with no finding, and the activation gate's policy On."
   ],
   [
-   25.337,
-   5.537,
+   23.712,
+   5.2,
    "Then make the lab's role and groups, dry-run as a reader app, and apply as a writer app."
   ],
   [
-   30.875,
-   4.45,
+   28.913,
+   4.263,
    "Then activate as a second test user, and convert their standing assignment."
   ],
   [
-   35.325,
-   8.912,
+   33.175,
+   8.075,
    "The reader gets the three plan permissions; the writer adds the two apply writes; and the role assignment schedule write is granted only for the conversion."
   ],
   [
-   44.237,
-   7.475,
+   41.25,
+   7.375,
    "To back out, restore the rules from the apply run's before file, remove what the apply added, and delete the lab folders."
   ],
   [
-   51.712,
-   2.15,
+   48.625,
+   2.038,
    "The authors haven't run Lab 2."
   ]
  ],
  "12": [
   [
-   0.05,
-   4.7,
+   0.1,
+   4.3,
    "Step five tries wave two, Tier 0, before wave one is done."
   ],
   [
-   4.75,
-   8.475,
+   4.35,
+   7.987,
    "Five roles, nine findings, five warnings and two information items, and the run is blocked: fix every finding before the apply."
   ],
   [
-   13.225,
-   6.088,
+   12.338,
+   5.375,
    "The nine findings are pim oh seven, one for each Tier 1 role that doesn't match its file yet."
   ],
   [
-   19.312,
-   4.25,
+   17.712,
+   4.088,
    "The two Info rows are the emergency accounts, kept permanent active."
   ],
   [
-   23.562,
-   2.625,
+   21.8,
+   2.388,
    "Step six applies wave one to the fake."
   ],
   [
-   26.188,
-   10.3,
+   24.188,
+   10.262,
    "The first command stops before any write: the plan sets an authentication context, so confirm its Conditional Access policy is On, then pass Activation Gate Checked."
   ],
   [
-   36.487,
-   1.8,
+   34.45,
+   1.875,
    "The second command passes it."
   ],
   [
-   38.288,
-   9.45,
+   36.325,
+   8.562,
    "It sends the rule updates first and the eligibility requests second, fifty-one requests, then reads back: zero differences from the role files."
   ],
   [
-   47.737,
-   5.588,
-   "Step seven runs the tests, three hundred thirty pass, and you delete the output folder."
+   44.888,
+   3.475,
+   "Step seven runs the tests, and three hundred thirty pass."
+  ],
+  [
+   48.362,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ],
  "11": [
   [
-   0.05,
-   4.175,
+   0.1,
+   3.7,
    "Step four reads the diff for one role, Exchange Administrator."
   ],
   [
-   4.225,
-   3.35,
+   3.75,
+   3.212,
    "It was partly set by hand, so its diff is short."
   ],
   [
-   7.575,
-   2.85,
+   6.963,
+   2.725,
    "The authentication context goes to C one."
   ],
   [
-   10.425,
-   9.988,
+   9.688,
+   8.988,
    "Approval goes to required, single stage, with justification, one day to decide, and the approvers named: the group P I M Approvers T1."
   ],
   [
-   20.413,
-   4.55,
+   18.675,
+   4.138,
    "And the active assignment maximum goes from a hundred eighty days to fifteen."
   ],
   [
-   24.962,
-   6.612,
+   22.812,
+   5.838,
    "Then the findings, leaving out the nine pim oh five rows, which ask you to confirm the activation gate."
   ],
   [
-   31.575,
-   17.512,
+   28.65,
+   16.938,
    "Three are pim oh nine, standing assignments: Erin Patel on Application Administrator and Carl Ops on Exchange Administrator, both to convert through the P R V group, and an automation service principal to document as an exception or replace, because this code removes users only."
   ],
   [
-   49.087,
-   9.5,
+   45.587,
+   8.787,
    "And one is pim oh eight: Dana Reyes is eligible outside the P R V group, which Module 7's access review removes, not this code."
   ],
   [
-   58.587,
-   1.863,
+   54.375,
+   1.775,
    "The slide trims the output."
   ]
  ],
  "10": [
   [
-   0.05,
-   4.225,
+   0.1,
+   3.763,
    "Step three dry-runs wave one, the pilot class, Tier 1."
   ],
   [
-   4.275,
-   13.875,
+   3.812,
+   13.137,
    "First you put the run's settings in one variable, the lab table: the cloud, the fixture tenant, the bindings from aliases to groups, the emergency access file, the exceptions, the confirmed activations, and the date."
   ],
   [
-   18.15,
-   1.55,
+   16.95,
+   1.562,
    "Later steps reuse it."
   ],
   [
-   19.7,
-   1.413,
+   18.512,
+   1.312,
    "Then run wave one."
   ],
   [
-   21.113,
-   3.413,
+   19.825,
+   3.2,
    "Nine roles, no findings, thirteen warnings."
   ],
   [
-   24.525,
-   10.075,
+   23.025,
+   9.713,
    "The plan: forty-three rule updates, eight eligibility requests, and two standing assignments to convert, none confirmed yet, so neither would be removed."
   ],
   [
-   34.6,
-   7.188,
+   32.737,
+   6.638,
    "It's a dry run, so nothing was sent, and the manifest lists every request it would send and the hash of every file."
   ]
  ],
  "9": [
   [
-   0.05,
-   0.725,
+   0.1,
+   0.887,
    "Try it."
   ],
   [
-   0.775,
-   7.25,
+   0.938,
+   6.3,
    "Lab 1 runs in one PowerShell 7 session, because steps four to six use the settings step three defines."
   ],
   [
-   8.025,
-   4.362,
+   7.237,
+   4.013,
    "Step one sends Microsoft Learn's samples to the fake, as published."
   ],
   [
-   12.387,
-   1.575,
+   11.25,
+   1.788,
    "Thirteen tests pass."
   ],
   [
-   13.963,
-   8.45,
+   13.037,
+   7.725,
    "The fourth shows that all six of Learn's updates apply, and yet Application Administrator still differs from its file in six of seven rules."
   ],
   [
-   22.413,
-   2.462,
+   20.762,
+   2.625,
    "Learn's samples aren't the program's settings."
   ],
   [
-   24.875,
-   2.7,
+   23.387,
+   2.45,
    "Step two lists each task's permissions."
   ],
   [
-   27.575,
-   7.162,
+   25.837,
+   6.525,
    "Planning needs three reads: role assignment schedules, role eligibility schedules and role management policies."
   ],
   [
-   34.737,
-   5.812,
+   32.362,
+   4.888,
    "Applying adds two writes: role eligibility schedules and role management policies."
   ],
   [
-   40.55,
-   4.138,
+   37.25,
+   3.875,
    "And converting adds only one write: role assignment schedules."
   ],
   [
-   44.688,
-   2.675,
+   41.125,
+   2.513,
    "The output on the slide is wrapped to fit."
   ]
  ],
  "8": [
   [
-   0.05,
-   5.138,
+   0.1,
+   4.85,
    "Converting standing assignments goes in a fixed order, and each row carries its state."
   ],
   [
-   5.188,
-   5.15,
+   4.9,
+   4.938,
    "Waiting For Eligibility: the role's P R V group is made eligible first."
   ],
   [
-   10.338,
-   7.713,
+   9.838,
+   7.562,
    "Waiting For Confirmed Activation: the person activates the role through the group, and the activation is confirmed, with a ticket."
   ],
   [
-   18.05,
-   3.875,
+   17.4,
+   3.812,
    "Confirmed: only now can the active assignment be removed."
   ],
   [
-   21.925,
-   8.863,
+   21.212,
+   8.012,
    "Only the Apply switch with the Convert switch removes anything, and only for confirmed rows; the confirmed-activations file carries each ticket."
   ],
   [
-   30.788,
+   29.225,
    3.5,
    "So no one loses a role before they've shown they can activate it."
   ],
   [
-   34.288,
-   4.688,
+   32.725,
+   4.463,
    "And as a backstop, pim won't remove the last active Global Administrator."
   ]
  ],
@@ -535,194 +540,194 @@
  ],
  "3": [
   [
-   0.05,
-   5.487,
+   0.1,
+   5.35,
    "Here's what you'll be able to do by the end of this module, which takes about fifty-five minutes with the lab."
   ],
   [
-   5.537,
-   5.075,
+   5.4,
+   4.5,
    "You'll explain the documented lockout's two halves, and the check that refuses each."
   ],
   [
-   10.613,
-   5.588,
+   9.9,
+   5.463,
    "You'll name the seven activation and assignment rules the code manages, and where their bounds come from."
   ],
   [
-   16.2,
-   4.6,
+   15.363,
+   4.1,
    "You'll read a role's diff and the plan's findings, pim oh one to oh nine."
   ],
   [
-   20.8,
-   7.013,
+   19.462,
+   6.737,
    "You'll explain what the read-only alert check, pim ten to thirteen, looks for, and where each finding is fixed."
   ],
   [
-   27.812,
-   4.525,
+   26.2,
+   4.175,
    "You'll explain the rollout waves, and why a later wave waits for an earlier one."
   ],
   [
-   32.337,
-   3.525,
+   30.375,
+   3.275,
    "And you'll explain the order for converting a standing assignment."
   ],
   [
-   35.862,
-   10.412,
+   33.65,
+   9.975,
    "Before you start, finish Module 2, for the emergency accounts this module refuses to proceed without, and Module 3, for the activation gate and its policy."
   ],
   [
-   46.275,
-   11.25,
+   43.625,
+   10.55,
    "Lab 2 needs a worldwide or G C C test tenant, never production, with Microsoft Entra I D P2 or I D Governance licenses for the test users and approvers."
   ]
  ],
  "5": [
   [
-   0.05,
-   4.75,
+   0.1,
+   4.737,
    "Unit 2: the files, the checks, the alert check and the conversion."
   ],
   [
-   4.8,
-   5.05,
+   4.787,
+   4.737,
    "The role files are twenty-two, one per role, with approvers named by alias."
   ],
   [
-   9.85,
-   8.463,
+   9.525,
+   8.162,
    "Beside them, a tiers file holds Microsoft Learn's bounds and the program's caps for each tier, which are this workbook's design guidance."
   ],
   [
-   18.312,
-   9.812,
+   17.688,
+   9.213,
    "Learn's pages disagree on how long an activation may last: the role settings page allows up to twenty-four hours, the pim A P I overview at most eight."
   ],
   [
-   28.125,
-   2.75,
+   26.9,
+   2.688,
    "The code follows the stricter, eight hours."
   ],
   [
-   30.875,
-   4.062,
+   29.587,
+   3.85,
    "Active assignments are capped at fifteen days, the owner's decision."
   ],
   [
-   34.938,
-   1.863,
+   33.438,
+   1.925,
    "And the plan's order is fixed."
   ],
   [
-   36.8,
-   7.362,
+   35.362,
+   7.037,
    "The owner chose Tier 1 as the pilot class, so wave one is Tier 1, then Tier 0, Tier 2 and read-only."
   ],
   [
-   44.163,
-   3.875,
+   42.4,
+   3.975,
    "The order after the first wave is this workbook's design guidance."
   ],
   [
-   48.038,
-   5.188,
+   46.375,
+   4.987,
    "Rule pim oh seven refuses a wave until every earlier wave matches its files."
   ]
  ],
  "7": [
   [
-   0.05,
-   1.113,
+   0.1,
+   1.3,
    "The alert check."
   ],
   [
-   1.163,
-   6.812,
+   1.35,
+   6.013,
    "sis-uh's baseline under B O D twenty-five oh-one asks for two alerts the role files don't set."
   ],
   [
-   7.975,
-   8.8,
+   7.362,
+   7.662,
    "M S A A D seven point seven: an alert on every eligible or active assignment to the eight highly privileged roles."
   ],
   [
-   16.775,
-   4.888,
+   15.025,
+   4.5,
    "And seven point eight: an alert on every Global Administrator activation."
   ],
   [
-   21.663,
-   5.95,
+   19.525,
+   5.525,
    "So a separate script reads them under its own read-only task, pim alerts, and changes nothing."
   ],
   [
-   27.613,
-   4.05,
+   25.05,
+   3.837,
    "Pim ten and pim eleven check each role's notification settings."
   ],
   [
-   31.663,
-   6.4,
+   28.887,
+   6.15,
    "Pim twelve and pim thirteen check the pim for Groups member policy of each group that holds one of those roles."
   ],
   [
-   38.062,
-   12.8,
+   35.038,
+   11.963,
    "Each is a finding until an additional recipient, the security monitoring mailbox, is set: under the role's role settings, notifications, or the group's pim for Groups settings, member, notifications."
   ],
   [
-   50.862,
-   2.288,
+   47.0,
+   2.275,
    "pim's default recipients don't count."
   ],
   [
-   53.15,
-   3.438,
+   49.275,
+   2.987,
    "On the fictional tenant, all eleven are findings."
   ],
   [
-   56.587,
-   3.95,
+   52.263,
+   3.725,
    "Its tests are a separate suite, in the baseline tests folder."
   ]
  ],
  "14": [
   [
-   0.05,
-   1.387,
+   0.1,
+   1.6,
    "The federal requirement."
   ],
   [
-   1.438,
-   8.363,
+   1.65,
+   8.625,
    "The role files, the plan and the read-back are the evidence for the plan's tasks A1.6, A2.1 and A2.2."
   ],
   [
-   9.8,
-   15.825,
+   10.275,
+   15.287,
    "From nist special publication eight hundred fifty-three they support A C six, least privilege in time; A C two and A C three, approval before activation; A C five, separation of duties; and A C six, enhancement five."
   ],
   [
-   25.625,
-   17.175,
+   25.562,
+   15.75,
    "And from sis-uh's B O D twenty-five oh-one and its ScubaGear baseline: M S A A D seven point four, no standing assignment; seven point five, provisioning only through pim; and seven point six, approval to activate Global Administrator."
   ],
   [
-   42.8,
-   11.7,
+   41.312,
+   11.5,
    "The alert check's findings support A U six, audit record review, and seven point seven and seven point eight, the alerts on highly privileged assignments and on Global Administrator activation."
   ],
   [
-   54.5,
-   7.075,
+   52.812,
+   7.013,
    "C M three and C M four, enhancement two, cover the change: reviewed before, verified after."
   ],
   [
-   61.575,
-   15.025,
+   59.825,
+   13.8,
    "The evidence an I S S O keeps: the role files and the tiers file; each wave's plan, diff and before files; the apply's verify file and manifest; and, for each conversion, the confirmed activations with their tickets."
   ]
  ]

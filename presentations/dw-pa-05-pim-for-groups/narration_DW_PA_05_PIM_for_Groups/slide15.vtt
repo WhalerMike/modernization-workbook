@@ -1,60 +1,60 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.325
+00:00:00.100 --> 00:00:03.212
 Reading the results is where
 the rules become concrete.
 
 2
-00:00:03.325 --> 00:00:08.375
+00:00:03.212 --> 00:00:07.924
 On the tier zero group, someone holds
 permanent membership the file never granted,
 
 3
-00:00:08.375 --> 00:00:11.123
+00:00:07.924 --> 00:00:10.515
 and an owner is eligible
 with no active owner,
 
 4
-00:00:11.123 --> 00:00:14.688
+00:00:10.515 --> 00:00:13.876
 which is exactly the trap where
 activation can't be undone.
 
 5
-00:00:14.688 --> 00:00:18.231
+00:00:13.876 --> 00:00:17.180
 The policy also allows
 activation without approval,
 
 6
-00:00:18.231 --> 00:00:23.063
+00:00:17.180 --> 00:00:21.687
 for twice as long as it should, and with
 M F A instead of the activation gate.
 
 7
-00:00:23.063 --> 00:00:26.262
+00:00:21.687 --> 00:00:24.925
 On the Azure group, another
 group is nested inside.
 
 8
-00:00:26.262 --> 00:00:30.087
+00:00:24.925 --> 00:00:28.275
 The diff shows each change
 in a line, removals last.
 
 9
-00:00:30.087 --> 00:00:33.775
+00:00:28.275 --> 00:00:31.887
 Then set a tight removal limit
 and watch a guard refuse to run.
 
 10
-00:00:33.775 --> 00:00:37.411
+00:00:31.887 --> 00:00:35.245
 Finally apply to the fake:
 it refuses until you state
 
 11
-00:00:37.411 --> 00:00:40.625
+00:00:35.245 --> 00:00:38.212
 the gate's policy is On,
 then sends ten requests.
 
 12
-00:00:40.625 --> 00:00:42.125
+00:00:38.212 --> 00:00:39.720
 And run the full suite.

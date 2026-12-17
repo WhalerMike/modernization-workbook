@@ -1,65 +1,65 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.112
+00:00:00.100 --> 00:00:04.587
 Can Trinzic run an agency's DDI alone
 once workloads move to the clouds?
 
 2
-00:00:05.112 --> 00:00:07.313
+00:00:04.587 --> 00:00:06.508
 On its own, it can see into them,
 
 3
-00:00:07.313 --> 00:00:13.000
+00:00:06.508 --> 00:00:11.599
 discovering networks and importing zones
 one way, but it can't own cloud DNS.
 
 4
-00:00:13.000 --> 00:00:16.368
+00:00:11.599 --> 00:00:14.887
 There are three ways to
 extend it, and they combine:
 
 5
-00:00:16.368 --> 00:00:19.654
+00:00:14.887 --> 00:00:18.093
 virtual appliances in each
 cloud, Universal DDI,
 
 6
-00:00:19.654 --> 00:00:23.761
+00:00:18.093 --> 00:00:22.101
 which is the only Infoblox path
 that writes back to cloud DNS,
 
 7
-00:00:23.761 --> 00:00:28.525
+00:00:22.101 --> 00:00:26.750
 or native cloud resolvers wired to
 the Grid with forwarding both ways.
 
 8
-00:00:28.525 --> 00:00:31.662
+00:00:26.750 --> 00:00:29.835
 The design guidance is
 this: mostly on premises,
 
 9
-00:00:31.662 --> 00:00:36.328
+00:00:29.835 --> 00:00:34.423
 use native resolvers with forwarding;
 hybrid, add virtual appliances;
 
 10
-00:00:36.328 --> 00:00:40.753
+00:00:34.423 --> 00:00:38.774
 multi-cloud at Moderate, add Universal
 DDI; in GovCloud at Moderate,
 
 11
-00:00:40.753 --> 00:00:46.062
+00:00:38.774 --> 00:00:43.995
 where the program's AWS workloads run,
 confirm the government edition supports
 
 12
-00:00:46.062 --> 00:00:51.050
+00:00:43.995 --> 00:00:48.900
 those accounts first; and for FedRAMP
 High, don't depend on the Moderate SaaS.
 
 13
-00:00:51.050 --> 00:00:53.650
+00:00:48.900 --> 00:00:51.410
 The Trinzic explainer
 has the full reasoning.

@@ -1085,70 +1085,70 @@
  ],
  "8": [
   [
-   0.05,
-   1.525,
+   0.1,
+   1.775,
    "DHCP first."
   ],
   [
-   1.575,
-   6.588,
+   1.825,
+   6.225,
    "Failover peers talk to each other directly; the Grid Master isn't involved, whatever older material says."
   ],
   [
-   8.162,
-   7.487,
+   8.05,
+   7.312,
    "But failover is IPv4 only, which matters under the I P version six mandate, though Windows has the same gap."
   ],
   [
-   15.65,
-   4.963,
+   15.363,
+   4.7,
    "Lease history is archived, which is the address-to-asset record nist asks for."
   ],
   [
-   20.613,
-   14.088,
+   20.062,
+   13.137,
    "On the eye-pam side, a network view is a single routing domain, and discovery tools read both the network and the clouds, though the deeper device discovery needs its own license and dedicated appliances, so budget for that."
   ],
   [
-   34.7,
-   5.7,
+   33.2,
+   5.487,
    "Two corrections to common claims: separate network views permit overlap, they don't prevent it."
   ],
   [
-   40.4,
-   4.338,
+   38.688,
+   3.975,
    "And the AWS address-management integration excludes GovCloud."
   ],
   [
-   44.737,
-   1.9,
+   42.663,
+   1.863,
    "Now, the security layer."
   ]
  ],
  "15": [
   [
-   0.05,
-   5.062,
+   0.1,
+   4.487,
    "Can Trinzic run an agency's D D I alone once workloads move to the clouds?"
   ],
   [
-   5.112,
-   7.888,
+   4.537,
+   7.062,
    "On its own, it can see into them, discovering networks and importing zones one way, but it can't own cloud D N S."
   ],
   [
-   13.0,
-   15.525,
+   11.6,
+   15.15,
    "There are three ways to extend it, and they combine: virtual appliances in each cloud, Universal D D I, which is the only Infoblox path that writes back to cloud D N S, or native cloud resolvers wired to the Grid with forwarding both ways."
   ],
   [
-   28.525,
-   22.525,
+   26.75,
+   22.15,
    "The design guidance is this: mostly on premises, use native resolvers with forwarding; hybrid, add virtual appliances; multi-cloud at Moderate, add Universal D D I; in GovCloud at Moderate, where the program's AWS workloads run, confirm the government edition supports those accounts first; and for fed-ramp High, don't depend on the Moderate SaaS."
   ],
   [
-   51.05,
-   2.6,
+   48.9,
+   2.5,
    "The Trinzic explainer has the full reasoning."
   ]
  ]

@@ -1,62 +1,62 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.550
+00:00:00.100 --> 00:00:03.562
 Check yourself with two questions
 from the module's knowledge check.
 
 2
-00:00:03.550 --> 00:00:07.120
+00:00:03.562 --> 00:00:06.667
 First: what happens when an
 issuing certificate authority
 
 3
-00:00:07.120 --> 00:00:10.325
+00:00:06.667 --> 00:00:09.500
 in the trust store has no
 revocation list configured?
 
 4
-00:00:10.325 --> 00:00:11.288
+00:00:09.500 --> 00:00:10.438
 The answer is b.
 
 5
-00:00:11.288 --> 00:00:13.937
+00:00:10.438 --> 00:00:13.017
 Entra doesn't check revocation for that
 
 6
-00:00:13.937 --> 00:00:16.987
+00:00:13.017 --> 00:00:15.987
 authority's certificates,
 which is rule C B one.
 
 7
-00:00:16.987 --> 00:00:22.725
+00:00:15.987 --> 00:00:21.701
 Second: an eighteen and a half million
 byte list raises C B five in GCC.
 
 8
-00:00:22.725 --> 00:00:23.413
+00:00:21.701 --> 00:00:22.413
 Why?
 
 9
-00:00:23.413 --> 00:00:24.371
+00:00:22.413 --> 00:00:23.366
 The answer is b.
 
 10
-00:00:24.371 --> 00:00:28.123
+00:00:23.366 --> 00:00:27.100
 C B five warns at eighty percent
 of the interactive limit,
 
 11
-00:00:28.123 --> 00:00:31.876
+00:00:27.100 --> 00:00:30.833
 and GCC's limit is twenty
 megabytes, so eighteen and a half
 
 12
-00:00:31.876 --> 00:00:35.788
+00:00:30.833 --> 00:00:34.725
 million bytes is over the line,
 though still under the limit.
 
 13
-00:00:35.788 --> 00:00:41.163
+00:00:34.725 --> 00:00:39.190
 The module page has two more questions,
 each linked to the section that teaches it.

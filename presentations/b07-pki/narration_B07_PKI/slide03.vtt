@@ -1,78 +1,78 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.412
+00:00:00.100 --> 00:00:04.288
 A certificate estate used to be something
 you could leave alone between renewals.
 
 2
-00:00:04.412 --> 00:00:06.100
+00:00:04.288 --> 00:00:06.062
 Three changes have ended that.
 
 3
-00:00:06.100 --> 00:00:10.375
+00:00:06.062 --> 00:00:10.150
 First, public TLS lifetimes are
 shrinking on a fixed schedule.
 
 4
-00:00:10.375 --> 00:00:14.688
+00:00:10.150 --> 00:00:14.007
 The maximum fell to
 200 days in March 2026,
 
 5
-00:00:14.688 --> 00:00:20.650
+00:00:14.007 --> 00:00:19.338
 drops to 100 days in March 2027,
 and to 47 days in March 2029.
 
 6
-00:00:20.650 --> 00:00:25.075
+00:00:19.338 --> 00:00:23.563
 On the book's arithmetic, a thousand
 certificates means about seven
 
 7
-00:00:25.075 --> 00:00:29.263
+00:00:23.563 --> 00:00:27.562
 renewals every working day today,
 and about thirty-one at 47 days.
 
 8
-00:00:29.263 --> 00:00:32.100
+00:00:27.562 --> 00:00:30.094
 Second, the rules for
 mapping certificates to
 
 9
-00:00:32.100 --> 00:00:35.387
+00:00:30.094 --> 00:00:33.025
 accounts changed under
 certificates already in use.
 
 10
-00:00:35.387 --> 00:00:40.550
+00:00:33.025 --> 00:00:37.800
 Domain controllers moved to full
 enforcement in 2025, with no way back.
 
 11
-00:00:40.550 --> 00:00:43.162
+00:00:37.800 --> 00:00:40.425
 Third, the algorithms have a horizon.
 
 12
-00:00:43.162 --> 00:00:49.850
+00:00:40.425 --> 00:00:46.721
 NIST's final transition plan, published
 in October 2026, deprecates RSA, ECDSA
 
 13
-00:00:49.850 --> 00:00:56.851
+00:00:46.721 --> 00:00:53.312
 and EdDSA signatures at every strength
 after 2030, and disallows them after 2035.
 
 14
-00:00:56.851 --> 00:00:59.973
+00:00:53.312 --> 00:00:56.361
 Put together, manual
 renewal can't keep up,
 
 15
-00:00:59.973 --> 00:01:03.188
+00:00:56.361 --> 00:00:59.500
 so the move off AD CS
 runs as its own program.
 
 16
-00:01:03.188 --> 00:01:05.675
+00:00:59.500 --> 00:01:02.350
 First, what does AD CS hold up?

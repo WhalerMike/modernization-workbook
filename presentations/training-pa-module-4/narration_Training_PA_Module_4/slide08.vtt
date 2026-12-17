@@ -1,50 +1,50 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.379
+00:00:00.100 --> 00:00:03.242
 Converting standing assignments
 goes in a fixed order,
 
 2
-00:00:03.379 --> 00:00:05.188
+00:00:03.242 --> 00:00:04.950
 and each row carries its state.
 
 3
-00:00:05.188 --> 00:00:10.338
+00:00:04.950 --> 00:00:09.838
 Waiting For Eligibility: the role's
 P R V group is made eligible first.
 
 4
-00:00:10.338 --> 00:00:15.312
+00:00:09.838 --> 00:00:14.714
 Waiting For Confirmed Activation: the person
 activates the role through the group,
 
 5
-00:00:15.312 --> 00:00:18.051
+00:00:14.714 --> 00:00:17.400
 and the activation is
 confirmed, with a ticket.
 
 6
-00:00:18.051 --> 00:00:21.925
+00:00:17.400 --> 00:00:21.212
 Confirmed: only now can the
 active assignment be removed.
 
 7
-00:00:21.925 --> 00:00:25.839
+00:00:21.212 --> 00:00:24.751
 Only the Apply switch with the
 Convert switch removes anything,
 
 8
-00:00:25.839 --> 00:00:30.788
+00:00:24.751 --> 00:00:29.224
 and only for confirmed rows; the
 confirmed-activations file carries each ticket.
 
 9
-00:00:30.788 --> 00:00:34.288
+00:00:29.224 --> 00:00:32.725
 So no one loses a role before
 they've shown they can activate it.
 
 10
-00:00:34.288 --> 00:00:39.476
+00:00:32.725 --> 00:00:37.200
 And as a backstop, PIM won't remove
 the last active Global Administrator.

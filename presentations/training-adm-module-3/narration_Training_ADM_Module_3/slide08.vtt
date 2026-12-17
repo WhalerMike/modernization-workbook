@@ -1,86 +1,91 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.775
+00:00:00.100 --> 00:00:00.987
 Try it.
 
 2
-00:00:00.775 --> 00:00:05.850
+00:00:00.987 --> 00:00:05.738
 Lab 1 runs in the dynamic-rules folder
 of the examples, in PowerShell 7.
 
 3
-00:00:05.850 --> 00:00:10.738
+00:00:05.738 --> 00:00:10.149
 Step one lints the program's own rule
 pattern table, this workbook's design.
 
 4
-00:00:10.738 --> 00:00:12.026
+00:00:10.149 --> 00:00:11.513
 Two rows come back.
 
 5
-00:00:12.026 --> 00:00:15.548
+00:00:11.513 --> 00:00:14.919
 The Legal employer pattern
 is a Finding, D R oh five:
 
 6
-00:00:15.548 --> 00:00:19.587
+00:00:14.919 --> 00:00:18.824
 it reads a display-name attribute
 instead of a coded slot.
 
 7
-00:00:19.587 --> 00:00:21.725
+00:00:18.824 --> 00:00:21.075
 The row exists to show that case.
 
 8
-00:00:21.725 --> 00:00:24.838
+00:00:21.075 --> 00:00:23.982
 The Direct reports pattern
 is Info, D R oh three:
 
 9
-00:00:24.838 --> 00:00:30.492
+00:00:23.982 --> 00:00:29.260
 Microsoft Learn's page on dynamic membership
 rules says that rule can't be combined
 
 10
-00:00:30.492 --> 00:00:33.032
+00:00:29.260 --> 00:00:31.632
 with any other, so it carries no guards,
 
 11
-00:00:33.032 --> 00:00:36.063
+00:00:31.632 --> 00:00:34.462
 and the group must not
 grant access on its own.
 
 12
-00:00:36.063 --> 00:00:40.319
+00:00:34.462 --> 00:00:38.393
 Step two evaluates a rule
 against the fictional population:
 
 13
-00:00:40.319 --> 00:00:43.724
+00:00:38.393 --> 00:00:41.537
 the two guards, and the
 FIN-LED organization code.
 
 14
-00:00:43.724 --> 00:00:49.900
+00:00:41.537 --> 00:00:47.238
 Five members match: u oh one, oh
 two, oh six, oh eight and oh nine.
 
 15
-00:00:49.900 --> 00:00:53.151
+00:00:47.238 --> 00:00:50.353
 The guards keep out u oh
 four, who is disabled,
 
 16
-00:00:53.151 --> 00:00:55.950
+00:00:50.353 --> 00:00:53.037
 and u oh five, a guest with a copied code.
 
 17
-00:00:55.950 --> 00:01:00.636
-Step three runs the pull request
-check against HEAD: six rules,
+00:00:53.037 --> 00:00:57.973
+Step three copies the rules into the run's
+own folder, commits them there with Git,
 
 18
-00:01:00.636 --> 00:01:05.138
+00:00:57.973 --> 00:01:01.786
+and runs the pull request check
+against that commit: six rules,
+
+19
+00:01:01.786 --> 00:01:05.450
 no findings, no warnings, no
 changed files, and exit code zero.

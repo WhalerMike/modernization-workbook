@@ -29,43 +29,48 @@
  "2": [
   [
    0.1,
-   2.45,
-   "Why does this chapter have an end date built in?"
+   2.075,
+   "Why does this chapter have an end date?"
   ],
   [
-   2.5,
-   10.1,
-   "Because a group managed service account only works while A D is in charge, and anything still running under one of these accounts loses its credential when the last domain controller goes."
+   2.125,
+   9.1,
+   "Because a group managed service account only works while A D is in charge, and anything still using one loses its credential when the last domain controller goes."
   ],
   [
-   12.6,
-   5.737,
-   "So every account must end up moving to a workload identity, retiring, or on a dated island list."
+   11.225,
+   5.6,
+   "So every account ends up moving to a workload identity, retiring, or on a dated island list."
   ],
   [
-   18.337,
-   6.562,
-   "The program's rules, as design guidance: each account's disposition is the owner's decision from Chapter 3."
+   16.825,
+   6.088,
+   "The program's rules (design guidance): each account's disposition is the owner's decision from Chapter 3."
   ],
   [
-   24.9,
-   6.25,
-   "New accounts follow the managed service account standard, and a group account's retrievers are one group of its hosts."
+   22.913,
+   5.787,
+   "New accounts follow the managed account standard, and a group account's retrievers are one group of its hosts."
   ],
   [
-   31.15,
+   28.7,
    3.712,
    "Every write carries its SailPoint request and ServiceNow change."
   ],
   [
-   34.862,
+   32.413,
    5.2,
    "The pipeline's own account sends what it can; a person sends the delegated account steps."
   ],
   [
-   40.062,
-   6.2,
-   "And never delete: the old account is disabled and moved to a holding O U, and a person deletes it later."
+   37.612,
+   4.95,
+   "And the code never deletes: it disables the old account and moves it to a holding O U."
+  ],
+  [
+   42.562,
+   7.725,
+   "One a group account replaced is deleted by a person after ninety days without sign-ins; one a delegated account replaced, never."
   ]
  ],
  "3": [
@@ -468,26 +473,31 @@
   ],
   [
    6.25,
-   12.938,
-   "One web server account is trusted for unconstrained delegation, which stops working after a delegated migration, so its owner kept it on Kerberos, with the authorizing official's acceptance, but it has no S P N owner."
+   7.075,
+   "One web server account is still trusted for unconstrained delegation, which Book 2 moves to constrained delegation first."
   ],
   [
-   19.188,
+   13.325,
+   9.35,
+   "Its owner kept it on Kerberos, with the authorizing official's acceptance, because the vendor's product supports no managed account, but it has no S P N owner."
+  ],
+  [
+   22.675,
    8.1,
    "Two group accounts still name computer accounts as retrievers, while their reviewed lists name one group of hosts each, so the plan corrects both."
   ],
   [
-   27.288,
+   30.775,
    6.112,
    "An intranet account being re-platformed has no owner and an end date years out, so it can't be reconciled."
   ],
   [
-   33.4,
+   36.888,
    9.037,
    "Meanwhile the plan completes a migration that started forty days ago, and creates two group accounts with a thirty-day interval; the print account's is outbound-only."
   ],
   [
-   42.438,
+   45.925,
    3.612,
    "Each write shows its request, its change, and who sends it."
   ]

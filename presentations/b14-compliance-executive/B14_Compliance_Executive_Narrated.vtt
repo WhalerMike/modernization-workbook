@@ -357,809 +357,809 @@ risk of keeping it, as an open item.
 Next, what each control needs.
 
 76
-00:04:57.070 --> 00:05:00.045
+00:04:57.120 --> 00:05:00.283
 “Is this required at Moderate?”
 sounds like one question.
 
 77
-00:05:00.045 --> 00:05:03.070
+00:05:00.283 --> 00:05:03.151
 It's two: NIST's baseline
 for the agency's system,
 
 78
-00:05:03.070 --> 00:05:06.095
+00:05:03.151 --> 00:05:06.070
 and FedRAMP's class for
 the provider's service.
 
 79
-00:05:06.095 --> 00:05:09.325
+00:05:06.070 --> 00:05:09.037
 The series crosswalk indexes 152 controls,
 
 80
-00:05:09.325 --> 00:05:15.157
+00:05:09.037 --> 00:05:14.395
 but it's a pointer to where each one is
 treated, not proof it's closed or inherited.
 
 81
-00:05:15.157 --> 00:05:18.089
+00:05:14.395 --> 00:05:17.231
 It covers fewer than half
 the Moderate baseline,
 
 82
-00:05:18.089 --> 00:05:20.507
+00:05:17.231 --> 00:05:19.570
 so it can't stand in
 for the security plan.
 
 83
-00:05:20.507 --> 00:05:25.580
+00:05:19.570 --> 00:05:24.409
 The decision: fill the product inventory
 questionnaire against the estate as it is,
 
 84
-00:05:25.580 --> 00:05:28.668
+00:05:24.409 --> 00:05:27.354
 verify each FedRAMP status
 on the day you record it,
 
 85
-00:05:28.668 --> 00:05:32.196
+00:05:27.354 --> 00:05:30.720
 and decide every flag before
 the security plan is written.
 
 86
-00:05:32.196 --> 00:05:37.020
+00:05:30.720 --> 00:05:35.270
 An uncertified service inside the boundary
 goes to the authorizing official.
 
 87
-00:05:37.020 --> 00:05:39.700
+00:05:35.270 --> 00:05:38.000
 Next, when a control is closed.
 
 88
-00:05:43.450 --> 00:05:44.875
+00:05:41.750 --> 00:05:43.175
 Is a control closed?
 
 89
-00:05:44.875 --> 00:05:46.996
+00:05:43.175 --> 00:05:45.296
 Too often the answer is that the product
 
 90
-00:05:46.996 --> 00:05:49.375
+00:05:45.296 --> 00:05:47.675
 was bought or the ticket
 was marked complete.
 
 91
-00:05:49.375 --> 00:05:51.575
+00:05:47.675 --> 00:05:49.875
 None of those is the control operating.
 
 92
-00:05:51.575 --> 00:05:53.438
+00:05:49.875 --> 00:05:51.738
 The book applies two tests.
 
 93
-00:05:53.438 --> 00:05:56.987
+00:05:51.738 --> 00:05:55.287
 The mechanism exists and
 reaches what the control covers.
 
 94
-00:05:56.987 --> 00:06:00.423
+00:05:55.287 --> 00:05:58.723
 And its proof is recorded:
 a machine-readable check,
 
 95
-00:06:00.423 --> 00:06:02.550
+00:05:58.723 --> 00:06:00.850
 a time, and what did the checking.
 
 96
-00:06:02.550 --> 00:06:07.193
+00:06:00.850 --> 00:06:05.493
 A control that passes the first and
 fails the second is worse than open:
 
 97
-00:06:07.193 --> 00:06:09.675
+00:06:05.493 --> 00:06:07.975
 it looks closed and can't be shown to be.
 
 98
-00:06:09.675 --> 00:06:14.813
+00:06:07.975 --> 00:06:13.113
 And a vendor roadmap isn't a commitment;
 date every claim and confirm it first.
 
 99
-00:06:14.813 --> 00:06:18.619
+00:06:13.113 --> 00:06:16.919
 The decision: count a control
 closed only on both tests,
 
 100
-00:06:18.619 --> 00:06:21.663
+00:06:16.919 --> 00:06:19.963
 and keep roadmap items
 in the plan of action.
 
 101
-00:06:21.663 --> 00:06:24.360
+00:06:19.963 --> 00:06:22.660
 Next, what no provider can close.
 
 102
-00:06:28.110 --> 00:06:31.648
+00:06:26.410 --> 00:06:29.948
 Some control families no cloud
 provider can close for you,
 
 103
-00:06:31.648 --> 00:06:33.860
+00:06:29.948 --> 00:06:32.160
 and program management is the first.
 
 104
-00:06:33.860 --> 00:06:37.055
+00:06:32.160 --> 00:06:35.355
 NIST marks the whole
 family organization-wide,
 
 105
-00:06:37.055 --> 00:06:41.397
+00:06:35.355 --> 00:06:39.697
 outside every system baseline,
 and FedRAMP certifies none of it.
 
 106
-00:06:41.397 --> 00:06:44.955
+00:06:39.697 --> 00:06:43.255
 The obligation comes from
 FISMA and Circular A-130,
 
 107
-00:06:44.955 --> 00:06:49.698
+00:06:43.255 --> 00:06:47.998
 and it binds the agency whether or
 not it uses a single cloud service.
 
 108
-00:06:49.698 --> 00:06:53.622
+00:06:47.998 --> 00:06:51.922
 No product can write a risk tolerance
 or appoint a senior official.
 
 109
-00:06:53.622 --> 00:06:56.477
+00:06:51.922 --> 00:06:54.777
 These controls close when
 the artifact exists,
 
 110
-00:06:56.477 --> 00:07:00.797
+00:06:54.777 --> 00:06:59.097
 a named official approved it, and the
 agency can show it's still followed.
 
 111
-00:07:00.797 --> 00:07:05.470
+00:06:59.097 --> 00:07:03.770
 The decision belongs to the head of
 agency: approve the risk strategy and its
 
 112
-00:07:05.470 --> 00:07:08.289
+00:07:03.770 --> 00:07:06.589
 tolerance, because every
 later plan-of-action
 
 113
-00:07:08.289 --> 00:07:10.959
+00:07:06.589 --> 00:07:09.259
 date and every risk
 acceptance will cite it.
 
 114
-00:07:10.959 --> 00:07:12.950
+00:07:09.259 --> 00:07:11.250
 Next, contingency.
 
 115
-00:07:16.700 --> 00:07:20.736
+00:07:15.000 --> 00:07:19.036
 An agency can have tested failover,
 two circuits and good backups,
 
 116
-00:07:20.736 --> 00:07:23.800
+00:07:19.036 --> 00:07:22.100
 and still carry an open
 contingency plan finding.
 
 117
-00:07:23.800 --> 00:07:28.679
+00:07:22.100 --> 00:07:26.979
 The control asks for a plan, not a
 capability: who declares a contingency,
 
 118
-00:07:28.679 --> 00:07:33.475
+00:07:26.979 --> 00:07:31.775
 who's told, what comes back first, and
 when operations are back to normal.
 
 119
-00:07:33.475 --> 00:07:35.450
+00:07:31.775 --> 00:07:33.750
 The runbooks are its appendices.
 
 120
-00:07:35.450 --> 00:07:39.183
+00:07:33.750 --> 00:07:37.483
 For a Moderate system, NIST
 recommends a functional exercise
 
 121
-00:07:39.183 --> 00:07:42.550
+00:07:37.483 --> 00:07:40.850
 that includes a restore from
 backup, not just a tabletop.
 
 122
-00:07:42.550 --> 00:07:44.349
+00:07:40.850 --> 00:07:42.649
 And a replica isn't a backup;
 
 123
-00:07:44.349 --> 00:07:48.275
+00:07:42.649 --> 00:07:46.575
 it copies ransomware as
 faithfully as a good transaction.
 
 124
-00:07:48.275 --> 00:07:50.587
+00:07:46.575 --> 00:07:48.887
 The most important number isn't technical.
 
 125
-00:07:50.587 --> 00:07:55.212
+00:07:48.887 --> 00:07:53.512
 So the decision: each mission owner
 signs the maximum tolerable downtime,
 
 126
-00:07:55.212 --> 00:07:58.926
+00:07:53.512 --> 00:07:57.226
 and it's never lowered to fit
 a convenient technical answer.
 
 127
-00:07:58.926 --> 00:08:00.820
+00:07:57.226 --> 00:07:59.120
 Next, supply chain.
 
 128
-00:08:04.570 --> 00:08:07.904
+00:08:02.870 --> 00:08:06.204
 Most of the code an agency runs
 was written by someone else,
 
 129
-00:08:07.904 --> 00:08:10.196
+00:08:06.204 --> 00:08:08.496
 and federal policy on it moved this year.
 
 130
-00:08:10.196 --> 00:08:18.389
+00:08:08.496 --> 00:08:16.689
 In January, OMB's M-26-05 rescinded the
 secure-development attestation mandate.
 
 131
-00:08:18.389 --> 00:08:22.247
+00:08:16.689 --> 00:08:20.547
 The complete software and hardware
 inventory is still required.
 
 132
-00:08:22.247 --> 00:08:26.722
+00:08:20.547 --> 00:08:25.022
 Attestations and software bills of
 materials became agency choices,
 
 133
-00:08:26.722 --> 00:08:28.594
+00:08:25.022 --> 00:08:26.894
 made through contract terms.
 
 134
-00:08:28.594 --> 00:08:34.157
+00:08:26.894 --> 00:08:32.457
 Even so, a supply chain policy, plan,
 acquisition terms and notification agreements
 
 135
-00:08:34.157 --> 00:08:39.312
+00:08:32.457 --> 00:08:37.612
 sit in every NIST baseline, and they
 close through governance, not technology.
 
 136
-00:08:39.312 --> 00:08:43.417
+00:08:37.612 --> 00:08:41.717
 From December 7, FedRAMP's
 vulnerability rules bind providers,
 
 137
-00:08:43.417 --> 00:08:47.448
+00:08:41.717 --> 00:08:45.748
 and the agency folds their reports
 into its own plan of action.
 
 138
-00:08:47.448 --> 00:08:52.242
+00:08:45.748 --> 00:08:50.542
 The decision for the contracting
 officer: acquisition by acquisition,
 
 139
-00:08:52.242 --> 00:08:55.256
+00:08:50.542 --> 00:08:53.556
 decide whether to require
 an SBOM on request.
 
 140
-00:08:55.256 --> 00:08:57.000
+00:08:53.556 --> 00:08:55.300
 Next, privacy.
 
 141
-00:09:00.750 --> 00:09:03.155
+00:08:59.050 --> 00:09:01.455
 Privacy compliance is a public promise:
 
 142
-00:09:03.155 --> 00:09:08.037
+00:09:01.455 --> 00:09:06.337
 why the agency holds each kind of personal
 information, and under what authority.
 
 143
-00:09:08.037 --> 00:09:11.877
+00:09:06.337 --> 00:09:10.177
 NIST's privacy baseline applies
 whatever the impact level,
 
 144
-00:09:11.877 --> 00:09:15.716
+00:09:10.177 --> 00:09:14.016
 and FedRAMP certifies none of
 it, so the agency closes these
 
 145
-00:09:15.716 --> 00:09:19.476
+00:09:14.016 --> 00:09:17.776
 controls end to end, through
 documents the public can read.
 
 146
-00:09:19.476 --> 00:09:21.625
+00:09:17.776 --> 00:09:19.925
 One timeline catches programs out.
 
 147
-00:09:21.625 --> 00:09:26.770
+00:09:19.925 --> 00:09:25.070
 A new or significantly changed system of
 records is reported to OMB and Congress at
 
 148
-00:09:26.770 --> 00:09:30.797
+00:09:25.070 --> 00:09:29.097
 least thirty days before its notice
 goes to the Federal Register,
 
 149
-00:09:30.797 --> 00:09:34.600
+00:09:29.097 --> 00:09:32.900
 and new routine uses then wait
 out a thirty-day comment period.
 
 150
-00:09:34.600 --> 00:09:37.744
+00:09:32.900 --> 00:09:36.044
 So the decision for counsel
 and the privacy official:
 
 151
-00:09:37.744 --> 00:09:41.675
+00:09:36.044 --> 00:09:39.975
 start that notice at least sixty
 days before the first collection.
 
 152
-00:09:41.675 --> 00:09:43.410
+00:09:39.975 --> 00:09:41.710
 Next, training.
 
 153
-00:09:47.160 --> 00:09:50.935
+00:09:45.460 --> 00:09:49.235
 Training is the one family
 no configuration can close.
 
 154
-00:09:50.935 --> 00:09:53.738
+00:09:49.235 --> 00:09:52.038
 It closes when the right
 people were trained for the
 
 155
-00:09:53.738 --> 00:09:56.410
+00:09:52.038 --> 00:09:54.710
 roles they actually hold,
 and the record proves it.
 
 156
-00:09:56.410 --> 00:10:01.472
+00:09:54.710 --> 00:09:59.772
 A dashboard showing ninety-eight percent
 completion is a number with no denominator.
 
 157
-00:10:01.472 --> 00:10:03.123
+00:09:59.772 --> 00:10:01.423
 Measured against which roster?
 
 158
-00:10:03.123 --> 00:10:06.947
+00:10:01.423 --> 00:10:05.247
 And are the people in high-risk roles in
 the two percent who haven't finished?
 
 159
-00:10:06.947 --> 00:10:09.798
+00:10:05.247 --> 00:10:08.098
 The rules are simpler
 than most programs think:
 
 160
-00:10:09.798 --> 00:10:13.234
+00:10:08.098 --> 00:10:11.534
 training before access, and
 awareness at least annually.
 
 161
-00:10:13.234 --> 00:10:16.709
+00:10:11.534 --> 00:10:15.009
 Social engineering awareness
 is required at Moderate;
 
 162
-00:10:16.709 --> 00:10:18.823
+00:10:15.009 --> 00:10:17.123
 phishing exercises are optional.
 
 163
-00:10:18.823 --> 00:10:23.340
+00:10:17.123 --> 00:10:21.640
 The decision is the CISO's: set the
 completion threshold, and treat every
 
 164
-00:10:23.340 --> 00:10:28.234
+00:10:21.640 --> 00:10:26.534
 overdue person in a privileged role as
 a finding, whatever the percentage says.
 
 165
-00:10:28.234 --> 00:10:30.390
+00:10:26.534 --> 00:10:28.690
 Next, who owns all this.
 
 166
-00:10:34.140 --> 00:10:38.373
+00:10:32.440 --> 00:10:36.673
 Ask who owns compliance, and the
 answer is often the security office,
 
 167
-00:10:38.373 --> 00:10:40.490
+00:10:36.673 --> 00:10:38.790
 which means nobody in particular.
 
 168
-00:10:40.490 --> 00:10:45.252
+00:10:38.790 --> 00:10:43.552
 The failures happen between the jobs: a
 plan of action nobody updates, a privacy
 
 169
-00:10:45.252 --> 00:10:49.940
+00:10:43.552 --> 00:10:48.240
 plan nobody approved, a risk acceptance
 signed by someone who couldn't sign it.
 
 170
-00:10:49.940 --> 00:10:53.752
+00:10:48.240 --> 00:10:52.052
 The Risk Management Framework
 names an owner for every task.
 
 171
-00:10:53.752 --> 00:10:56.565
+00:10:52.052 --> 00:10:54.865
 The system owner owns
 more of them than anyone.
 
 172
-00:10:56.565 --> 00:11:00.453
+00:10:54.865 --> 00:10:58.753
 The authorizing official is the
 only one who can accept risk.
 
 173
-00:11:00.453 --> 00:11:04.203
+00:10:58.753 --> 00:11:02.503
 And six roles are government-only,
 so a contractor-heavy team
 
 174
-00:11:04.203 --> 00:11:07.878
+00:11:02.503 --> 00:11:06.178
 can prepare every package but
 sign none of those decisions.
 
 175
-00:11:07.878 --> 00:11:10.683
+00:11:06.178 --> 00:11:08.983
 The decision for the
 head of agency and CIO:
 
 176
-00:11:10.683 --> 00:11:15.653
+00:11:08.983 --> 00:11:13.953
 make every role a signed appointment
 with a name, not an organization chart.
 
 177
-00:11:15.653 --> 00:11:18.310
+00:11:13.953 --> 00:11:16.610
 Next, the authorization path.
 
 178
-00:11:22.060 --> 00:11:25.962
+00:11:20.360 --> 00:11:24.262
 The authorization path is where
 ownership gaps show first,
 
 179
-00:11:25.962 --> 00:11:28.510
+00:11:24.262 --> 00:11:26.810
 because each step hands off to the next.
 
 180
-00:11:28.510 --> 00:11:32.423
+00:11:26.810 --> 00:11:30.723
 The system owner and ISSO
 categorize and plan.
 
 181
-00:11:32.423 --> 00:11:35.810
+00:11:30.723 --> 00:11:34.110
 The authorizing official
 approves, picks the assessor,
 
 182
-00:11:35.810 --> 00:11:39.272
+00:11:34.110 --> 00:11:37.572
 and approves the assessment
 plan, before testing starts.
 
 183
-00:11:39.272 --> 00:11:40.784
+00:11:37.572 --> 00:11:39.084
 The assessor reports.
 
 184
-00:11:40.784 --> 00:11:44.597
+00:11:39.084 --> 00:11:42.897
 The system owner fixes what was
 found and assembles the package.
 
 185
-00:11:44.597 --> 00:11:47.347
+00:11:42.897 --> 00:11:45.647
 And the authorizing
 official alone decides.
 
 186
-00:11:47.347 --> 00:11:49.866
+00:11:45.647 --> 00:11:48.166
 The handoffs fail in predictable ways,
 
 187
-00:11:49.866 --> 00:11:53.172
+00:11:48.166 --> 00:11:51.472
 like a system owner who
 picks and pays the assessor.
 
 188
-00:11:53.172 --> 00:11:56.625
+00:11:51.472 --> 00:11:54.925
 So keep the roles apart: nobody
 assesses their own work,
 
 189
-00:11:56.625 --> 00:11:59.923
+00:11:54.925 --> 00:11:58.223
 and the authorizing official
 isn't the system owner.
 
 190
-00:11:59.923 --> 00:12:03.514
+00:11:58.223 --> 00:12:01.814
 The decision: the authorizing
 official selects the assessor
 
 191
-00:12:03.514 --> 00:12:06.823
+00:12:01.814 --> 00:12:05.123
 and sets its independence
 before the assessment starts.
 
 192
-00:12:06.823 --> 00:12:08.680
+00:12:05.123 --> 00:12:06.980
 Next, the package.
 
 193
-00:12:12.430 --> 00:12:15.843
+00:12:10.730 --> 00:12:14.143
 The authorizing official doesn't
 read the evidence directly.
 
 194
-00:12:15.843 --> 00:12:18.998
+00:12:14.143 --> 00:12:17.298
 They read a package that
 summarizes it: the plans,
 
 195
-00:12:18.998 --> 00:12:22.154
+00:12:17.298 --> 00:12:20.454
 the assessment, the report,
 and the plan of action.
 
 196
-00:12:22.154 --> 00:12:25.097
+00:12:20.454 --> 00:12:23.397
 NIST says the package may
 be generated by a tool,
 
 197
-00:12:25.097 --> 00:12:28.868
+00:12:23.397 --> 00:12:27.168
 and FedRAMP's agency rules
 expect machine-readable records.
 
 198
-00:12:28.868 --> 00:12:33.855
+00:12:27.168 --> 00:12:32.155
 Generated, the package describes the system
 today, not the day someone assembled it.
 
 199
-00:12:33.855 --> 00:12:38.733
+00:12:32.155 --> 00:12:37.033
 Every failing item gets one disposition:
 open, with an owner and a deadline;
 
 200
-00:12:38.733 --> 00:12:43.930
+00:12:37.033 --> 00:12:42.230
 an exception with an expiry date; or a
 lapsed acceptance that falls back to open.
 
 201
-00:12:43.930 --> 00:12:46.030
+00:12:42.230 --> 00:12:44.330
 Nothing is permanently satisfied.
 
 202
-00:12:46.030 --> 00:12:50.150
+00:12:44.330 --> 00:12:48.450
 The decision for the authorizing
 official: before accepting a clean
 
 203
-00:12:50.150 --> 00:12:54.342
+00:12:48.450 --> 00:12:52.642
 result or an empty plan of action, ask
 what the assessment didn't look at.
 
 204
-00:12:54.342 --> 00:12:56.500
+00:12:52.642 --> 00:12:54.800
 Next, keeping it current.
 
 205
-00:13:00.250 --> 00:13:03.688
+00:12:58.550 --> 00:13:01.988
 A package describes the system
 on the day it was generated.
 
 206
-00:13:03.688 --> 00:13:06.412
+00:13:01.988 --> 00:13:04.712
 Continuous monitoring
 keeps that day recent.
 
 207
-00:13:06.412 --> 00:13:11.180
+00:13:04.712 --> 00:13:09.480
 The program's rhythm, as its own design:
 every month, regenerate the results
 
 208
-00:13:11.180 --> 00:13:15.713
+00:13:09.480 --> 00:13:14.013
 and the plan of action, and report
 posture to the authorizing official.
 
 209
-00:13:15.713 --> 00:13:19.799
+00:13:14.013 --> 00:13:18.099
 Every quarter, review each
 provider's certification report;
 
 210
-00:13:19.799 --> 00:13:22.087
+00:13:18.099 --> 00:13:20.387
 FedRAMP's rule says agencies must.
 
 211
-00:13:22.087 --> 00:13:26.262
+00:13:20.387 --> 00:13:24.562
 Every year, an independent assessor
 re-assesses every control.
 
 212
-00:13:26.262 --> 00:13:30.950
+00:13:24.562 --> 00:13:29.250
 Once monitoring is mature, a review
 frequency can replace the end date.
 
 213
-00:13:30.950 --> 00:13:35.000
+00:13:29.250 --> 00:13:33.300
 And vendor posture scores stay
 signals, not assessment evidence.
 
 214
-00:13:35.000 --> 00:13:40.259
+00:13:33.300 --> 00:13:38.559
 The decision for the CISO: name the
 federal senior official who reviews each
 
 215
-00:13:40.259 --> 00:13:43.710
+00:13:38.559 --> 00:13:42.010
 provider's report, and keep
 a record of every review,
 
 216
-00:13:43.710 --> 00:13:47.325
+00:13:42.010 --> 00:13:45.625
 before FedRAMP's rules become
 mandatory on January 1.
 
 217
-00:13:47.325 --> 00:13:49.200
+00:13:45.625 --> 00:13:47.500
 Next, what remains.
 
 218
-00:13:52.950 --> 00:13:56.863
+00:13:51.250 --> 00:13:55.163
 Build everything the book
 describes, and risk still remains.
 
 219
-00:13:56.863 --> 00:14:00.500
+00:13:55.163 --> 00:13:58.800
 Self-assessment, until an
 independent assessor confirms it.
 
 220
-00:14:00.500 --> 00:14:04.700
+00:13:58.800 --> 00:14:03.000
 What automation can't see, like
 policies and whether training worked.
 
 221
-00:14:04.700 --> 00:14:06.775
+00:14:03.000 --> 00:14:05.075
 Risk inherited from providers.
 
 222
-00:14:06.775 --> 00:14:09.125
+00:14:05.075 --> 00:14:07.425
 Evidence that quietly stops arriving.
 
 223
-00:14:09.125 --> 00:14:13.275
+00:14:07.425 --> 00:14:11.575
 Risks outside control testing,
 like mission and insider risk.
 
 224
-00:14:13.275 --> 00:14:16.925
+00:14:11.575 --> 00:14:15.225
 And design not yet built, or
 vendor features not yet shipped.
 
 225
-00:14:16.925 --> 00:14:19.113
+00:14:15.225 --> 00:14:17.413
 None of this argues against the program.
 
 226
-00:14:19.113 --> 00:14:21.400
+00:14:17.413 --> 00:14:19.700
 It argues for writing the remainder down.
 
 227
-00:14:21.400 --> 00:14:25.525
+00:14:19.700 --> 00:14:23.825
 One green score hides the same risk
 and makes it the official's anyway.
 
 228
-00:14:25.525 --> 00:14:30.849
+00:14:23.825 --> 00:14:29.149
 So the decision: from the next update,
 every package lists what's proven, asserted,
 
 229
-00:14:30.849 --> 00:14:35.850
+00:14:29.149 --> 00:14:34.150
 inherited and accepted, and the authorizing
 official accepts it, or doesn't.
 
 230
-00:14:35.850 --> 00:14:38.440
+00:14:34.150 --> 00:14:36.740
 Finally, the decisions together.
 
 231
-00:14:42.190 --> 00:14:44.828
+00:14:40.490 --> 00:14:43.128
 So, the decisions and their owners.
 
 232
-00:14:44.828 --> 00:14:46.228
+00:14:43.128 --> 00:14:44.528
 None is a procurement.
 
 233
-00:14:46.228 --> 00:14:51.108
+00:14:44.528 --> 00:14:49.408
 The authorizing official authorizes
 the agency's own system, approves each
 
 234
-00:14:51.108 --> 00:14:53.975
+00:14:49.408 --> 00:14:52.275
 categorization first,
 selects the assessor,
 
 235
-00:14:53.975 --> 00:14:56.841
+00:14:52.275 --> 00:14:55.141
 and decides on every
 unsupported component.
 
 236
-00:14:56.841 --> 00:15:00.494
+00:14:55.141 --> 00:14:58.794
 The head of agency approves
 the risk tolerance and,
 
 237
-00:15:00.494 --> 00:15:03.278
+00:14:58.794 --> 00:15:01.578
 with the CIO, signs named appointments.
 
 238
-00:15:03.278 --> 00:15:05.711
+00:15:01.578 --> 00:15:04.011
 The CIO funds the mechanisms that produce
 
 239
-00:15:05.711 --> 00:15:08.215
+00:15:04.011 --> 00:15:06.515
 records before the
 tools that measure them.
 
 240
-00:15:08.215 --> 00:15:13.440
+00:15:06.515 --> 00:15:11.740
 The CISO sets the training threshold and
 names who reviews each provider's report.
 
 241
-00:15:13.440 --> 00:15:18.696
+00:15:11.740 --> 00:15:16.996
 Mission owners sign their downtime limits,
 counsel and the privacy official start
 
 242
-00:15:18.696 --> 00:15:21.895
+00:15:16.996 --> 00:15:20.195
 notices early, and system
 owners show what's proven,
 
 243
-00:15:21.895 --> 00:15:24.028
+00:15:20.195 --> 00:15:22.328
 asserted, inherited and accepted.
 
 244
-00:15:24.028 --> 00:15:26.466
+00:15:22.328 --> 00:15:24.766
 A promise is true on the day it's signed.
 
 245
-00:15:26.466 --> 00:15:28.190
+00:15:24.766 --> 00:15:26.490
 Proof keeps showing itself.
 
 246
-00:15:28.190 --> 00:15:29.010
+00:15:26.490 --> 00:15:27.310
 Thank you.

@@ -800,373 +800,373 @@ Test it in audit mode before
 anything enforces it.
 
 166
-00:11:32.250 --> 00:11:37.491
+00:11:32.300 --> 00:11:37.343
 Many estates already run Red Hat on AWS
 with Ansible, and Arc can connect it:
 
 167
-00:11:37.491 --> 00:11:41.786
+00:11:37.343 --> 00:11:41.476
 Red Hat is on the agent's list,
 and EC2 instances take the agent,
 
 168
-00:11:41.786 --> 00:11:45.137
+00:11:41.476 --> 00:11:44.700
 one by one or through
 the multicloud connector.
 
 169
-00:11:45.137 --> 00:11:47.613
+00:11:44.700 --> 00:11:47.112
 The danger is two tools on one setting.
 
 170
-00:11:47.613 --> 00:11:51.143
+00:11:47.112 --> 00:11:50.525
 Under auto-correct, Ansible
 and machine configuration
 
 171
-00:11:51.143 --> 00:11:54.750
+00:11:50.525 --> 00:11:54.012
 can flip a value back and forth
 while both report success.
 
 172
-00:11:54.750 --> 00:11:58.625
+00:11:54.012 --> 00:11:57.724
 So the Ansible guide sets five
 rules, as design guidance.
 
 173
-00:11:58.625 --> 00:12:02.875
+00:11:57.724 --> 00:12:01.687
 The owner is an attribute,
 config_owner in the CMDB.
 
 174
-00:12:02.875 --> 00:12:04.917
+00:12:01.687 --> 00:12:03.534
 Ansible writes only what it owns,
 
 175
-00:12:04.917 --> 00:12:09.000
+00:12:03.534 --> 00:12:07.225
 enforced by its inventory group
 and an assertion in the playbook.
 
 176
-00:12:09.000 --> 00:12:10.688
+00:12:07.225 --> 00:12:08.750
 Onboarding isn't owning.
 
 177
-00:12:10.688 --> 00:12:12.787
+00:12:08.750 --> 00:12:10.850
 An exception is a dated record.
 
 178
-00:12:12.787 --> 00:12:14.807
+00:12:10.850 --> 00:12:12.787
 And patching has one owner too,
 
 179
-00:12:14.807 --> 00:12:18.524
+00:12:12.787 --> 00:12:16.350
 so where Ansible patches,
 Update Manager only assesses.
 
 180
-00:12:18.524 --> 00:12:21.500
+00:12:16.350 --> 00:12:19.275
 Both owners are mirrored
 to Arc tags at onboarding.
 
 181
-00:12:21.500 --> 00:12:25.020
+00:12:19.275 --> 00:12:22.476
 VK-ARC-07 then catches
 a server another tool
 
 182
-00:12:25.020 --> 00:12:30.025
+00:12:22.476 --> 00:12:26.620
 owns that machine configuration
 is also enforcing.
 
 183
-00:12:34.570 --> 00:12:37.645
+00:12:30.370 --> 00:12:33.445
 One honest slide on what
 the overview simplified.
 
 184
-00:12:37.645 --> 00:12:39.957
+00:12:33.445 --> 00:12:35.757
 This framing is design guidance.
 
 185
-00:12:39.957 --> 00:12:42.871
+00:12:35.757 --> 00:12:38.671
 First, many groups don't
 follow the org chart.
 
 186
-00:12:42.871 --> 00:12:47.682
+00:12:38.671 --> 00:12:43.482
 Only a group whose membership follows
 attributes exactly becomes dynamic.
 
 187
-00:12:47.682 --> 00:12:52.660
+00:12:43.482 --> 00:12:48.460
 Others stay synced, go cloud-only or
 retire, privileged groups stay assigned,
 
 188
-00:12:52.660 --> 00:12:56.057
+00:12:48.460 --> 00:12:51.857
 and what a rule can't decide
 moves to access packages.
 
 189
-00:12:56.057 --> 00:12:57.395
+00:12:51.857 --> 00:12:53.195
 Expect a lot of them.
 
 190
-00:12:57.395 --> 00:13:01.957
+00:12:53.195 --> 00:12:57.757
 Second, Group Policy analytics tells
 you what can move, not what should.
 
 191
-00:13:01.957 --> 00:13:05.128
+00:12:57.757 --> 00:13:00.928
 It finds the landing zone;
 it never decides whether a
 
 192
-00:13:05.128 --> 00:13:08.520
+00:13:00.928 --> 00:13:04.320
 setting is still needed, so
 retire before you translate.
 
 193
-00:13:08.520 --> 00:13:12.983
+00:13:04.320 --> 00:13:08.783
 Third, running two tools side by
 side is where breakage hides.
 
 194
-00:13:12.983 --> 00:13:17.014
+00:13:08.783 --> 00:13:12.814
 GPOs beside Intune in the pilot,
 Group Policy beside Azure
 
 195
-00:13:17.014 --> 00:13:21.382
+00:13:12.814 --> 00:13:17.182
 Policy while auditing, Ansible
 beside machine configuration.
 
 196
-00:13:21.382 --> 00:13:25.419
+00:13:17.182 --> 00:13:21.219
 Each tests clean on its own,
 and the overlap is what fails.
 
 197
-00:13:25.419 --> 00:13:28.111
+00:13:21.219 --> 00:13:23.911
 So count the groups that won't go dynamic,
 
 198
-00:13:28.111 --> 00:13:31.240
+00:13:23.911 --> 00:13:27.040
 and test every overlap,
 not just each tool.
 
 199
-00:13:34.990 --> 00:13:37.315
+00:13:30.840 --> 00:13:33.202
 Gate 6 is the PIV binding.
 
 200
-00:13:37.315 --> 00:13:40.238
+00:13:33.202 --> 00:13:35.741
 Certificate sign-in is
 attribute-driven too:
 
 201
-00:13:40.238 --> 00:13:44.663
+00:13:35.741 --> 00:13:39.657
 Entra ID matches a field of the
 certificate to a field of the account,
 
 202
-00:13:44.663 --> 00:13:49.403
+00:13:39.657 --> 00:13:43.853
 so whoever writes that field decides
 which certificate signs in as whom.
 
 203
-00:13:49.403 --> 00:13:54.065
+00:13:43.853 --> 00:13:47.915
 The binding lives in
 certificateUserIds, as prefixed values.
 
 204
-00:13:54.065 --> 00:13:56.728
+00:13:47.915 --> 00:13:50.603
 Names and email addresses
 are low affinity.
 
 205
-00:13:56.728 --> 00:13:59.183
+00:13:50.603 --> 00:13:53.108
 The key identifier, the public key hash,
 
 206
-00:13:59.183 --> 00:14:04.015
+00:13:53.108 --> 00:13:58.041
 and issuer with serial number are high
 affinity, because they can't be reused.
 
 207
-00:14:04.015 --> 00:14:07.852
+00:13:58.041 --> 00:14:02.002
 That also means a reissued or
 renewed card changes the value.
 
 208
-00:14:07.852 --> 00:14:10.071
+00:14:02.002 --> 00:14:04.123
 The limits: ten values per user,
 
 209
-00:14:10.071 --> 00:14:14.153
+00:14:04.123 --> 00:14:08.027
 each unique in the tenant,
 with case-sensitive prefixes.
 
 210
-00:14:14.153 --> 00:14:19.402
+00:14:08.027 --> 00:14:13.116
 For cloud-only users, a Privileged
 Authentication Administrator or Graph writes it.
 
 211
-00:14:19.402 --> 00:14:24.705
+00:14:13.116 --> 00:14:18.167
 For synced users, only Entra Connect
 can, from altSecurityIdentities in AD,
 
 212
-00:14:24.705 --> 00:14:28.127
+00:14:18.167 --> 00:14:21.427
 and Microsoft doesn't
 document Cloud Sync for it.
 
 213
-00:14:28.127 --> 00:14:32.053
+00:14:21.427 --> 00:14:24.703
 Treat that AD write path
 like an access slot.
 
 214
-00:14:36.020 --> 00:14:38.783
+00:14:28.500 --> 00:14:31.263
 The rest of Gate 6 is a short sequence.
 
 215
-00:14:38.783 --> 00:14:41.509
+00:14:31.263 --> 00:14:33.989
 Measure coverage for
 every pilot card holder,
 
 216
-00:14:41.509 --> 00:14:44.870
+00:14:33.989 --> 00:14:37.350
 and list the gaps by account,
 never by certificate value.
 
 217
-00:14:44.870 --> 00:14:48.041
+00:14:37.350 --> 00:14:40.521
 Name the writer: the card
 management system, not HR,
 
 218
-00:14:48.041 --> 00:14:52.758
+00:14:40.521 --> 00:14:45.238
 because a reissued card changes the
 binding, while HR supplies the person.
 
 219
-00:14:52.758 --> 00:14:54.582
+00:14:45.238 --> 00:14:47.062
 Decide the required affinity.
 
 220
-00:14:54.582 --> 00:14:58.000
+00:14:47.062 --> 00:14:50.480
 The tenant default is low, and
 sign-in is only as strong as the
 
 221
-00:14:58.000 --> 00:15:02.183
+00:14:50.480 --> 00:14:54.663
 weakest binding allowed, so the
 workbook recommends high in production.
 
 222
-00:15:02.183 --> 00:15:04.998
+00:14:54.663 --> 00:14:57.478
 Pilot high affinity with
 a rule per issuer before
 
 223
-00:15:04.998 --> 00:15:07.607
+00:14:57.478 --> 00:15:00.087
 you change the tenant, or
 people get locked out.
 
 224
-00:15:07.607 --> 00:15:10.758
+00:15:00.087 --> 00:15:03.238
 Make the leaver remove the binding
 as well as revoke the card.
 
 225
-00:15:10.758 --> 00:15:13.069
+00:15:03.238 --> 00:15:05.549
 And decide who writes it after AD.
 
 226
-00:15:13.069 --> 00:15:18.268
+00:15:05.549 --> 00:15:10.748
 The recommended design is that the card
 system writes it through Graph at issuance,
 
 227
-00:15:18.268 --> 00:15:21.658
+00:15:10.748 --> 00:15:14.138
 but that's unverified, and it's
 an open pilot in issue 130.
 
 228
-00:15:21.658 --> 00:15:27.299
+00:15:14.138 --> 00:15:19.779
 VK-PIV-01 proves coverage: it lists
 pilot card holders with no value,
 
 229
-00:15:27.299 --> 00:15:30.582
+00:15:19.779 --> 00:15:23.062
 or only low-affinity values, by account.
 
 230
-00:15:30.582 --> 00:15:33.315
+00:15:23.062 --> 00:15:25.795
 It can't tell whether a
 value is a current card,
 
 231
-00:15:33.315 --> 00:15:37.250
+00:15:25.795 --> 00:15:29.730
 so reconcile with the card system,
 and check the sign-in logs.
 
 232
-00:15:41.000 --> 00:15:45.200
+00:15:33.480 --> 00:15:37.680
 Four decisions close this part, each
 with one owner from the project plan.
 
 233
-00:15:45.200 --> 00:15:50.825
+00:15:37.680 --> 00:15:43.305
 Identity engineering decides restriction,
 unit by unit, before each unit exists.
 
 234
-00:15:50.825 --> 00:15:55.700
+00:15:43.305 --> 00:15:48.180
 The CISO decides the persona set,
 and the required affinity for PIV.
 
 235
-00:15:55.700 --> 00:16:01.012
+00:15:48.180 --> 00:15:53.492
 And the ICAM governance body decides who
 writes the binding after AD; that one
 
 236
-00:16:01.012 --> 00:16:06.325
+00:15:53.492 --> 00:15:58.805
 can wait until issuance moves off AD CS,
 which gives the open pilot time to report.
 
 237
-00:16:06.325 --> 00:16:08.037
+00:15:58.805 --> 00:16:00.517
 Watch the margins, too.
 
 238
-00:16:08.037 --> 00:16:11.663
+00:16:00.517 --> 00:16:04.143
 The tightest here is just two
 working days, between the pilot's
 
 239
-00:16:11.663 --> 00:16:15.574
+00:16:04.143 --> 00:16:08.054
 shadow comparison and the program
 assigning the pilot's policies.
 
 240
-00:16:15.574 --> 00:16:20.671
+00:16:08.054 --> 00:16:13.151
 Part 3 takes Gates 7 to 9: proving one
 mover across the tracks with no ticket,
 
 241
-00:16:20.671 --> 00:16:24.598
+00:16:13.151 --> 00:16:17.078
 cutting over by attribute
 query and retiring the OU tree,
 
 242
-00:16:24.598 --> 00:16:27.188
+00:16:17.078 --> 00:16:19.668
 and then keeping the attributes true.
 
 243
-00:16:27.188 --> 00:16:28.010
+00:16:19.668 --> 00:16:20.490
 Thank you.

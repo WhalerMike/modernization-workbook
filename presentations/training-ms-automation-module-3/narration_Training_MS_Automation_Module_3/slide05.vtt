@@ -1,61 +1,80 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.688
+00:00:00.100 --> 00:00:04.694
 Microsoft supports the Intune beta
 APIs, but says they're subject to more
 
 2
-00:00:04.688 --> 00:00:09.325
+00:00:04.694 --> 00:00:09.288
 frequent change, and recommends version
 one point oh where it can be used.
 
 3
-00:00:09.325 --> 00:00:12.463
-Three things the program
-relies on are beta-only today.
+00:00:09.288 --> 00:00:12.868
+Three of the things the program
+relies on are beta-only today,
 
 4
-00:00:12.463 --> 00:00:16.803
+00:00:12.868 --> 00:00:14.538
+and two more come from Book 5.
+
+5
+00:00:14.538 --> 00:00:18.960
 The Settings Catalog: the workbook's
 Intune policy library is mostly
 
-5
-00:00:16.803 --> 00:00:21.600
+6
+00:00:18.960 --> 00:00:23.849
 Settings Catalog profiles, so exporting
 the library as code depends on beta.
 
-6
-00:00:21.600 --> 00:00:24.185
+7
+00:00:23.849 --> 00:00:26.464
 Assignment filters: the
 filter list is beta,
 
-7
-00:00:24.185 --> 00:00:28.351
-and version one point oh can't tell
-you which filter an assignment uses,
-
 8
-00:00:28.351 --> 00:00:32.875
-which is why the validation kit's filter
-check needs its include-beta switch.
+00:00:26.464 --> 00:00:30.675
+and version one point oh can't tell
+you which filter an assignment uses.
 
 9
-00:00:32.875 --> 00:00:37.066
+00:00:30.675 --> 00:00:34.560
+The validation kit's filter check
+also needs its include-beta switch,
+
+10
+00:00:34.560 --> 00:00:37.013
+to read the Settings
+Catalog's assignments.
+
+11
+00:00:37.013 --> 00:00:41.108
 And Autopilot profiles: version
 one point oh lists registrations,
 
-10
-00:00:37.066 --> 00:00:41.637
+12
+00:00:41.108 --> 00:00:45.575
 but the profile assignment status
 and the profiles themselves are beta.
 
-11
-00:00:41.637 --> 00:00:45.182
+13
+00:00:45.575 --> 00:00:48.616
+The two more are
+compliance-policy settings,
+
+14
+00:00:48.616 --> 00:00:52.150
+such as firewall and T P M,
+and Group Policy analytics.
+
+15
+00:00:52.150 --> 00:00:55.393
 As design guidance, re-run
 a beta-dependent check after
 
-12
-00:00:45.182 --> 00:00:48.790
+16
+00:00:55.393 --> 00:00:58.660
 each beta change before you
 use its result as evidence.

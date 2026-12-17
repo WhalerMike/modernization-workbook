@@ -555,7 +555,7 @@ When nothing has drifted, the next run produces a zero-action plan.`,
     "\"zero drift for fourteen days\" is a query, not a signature. The weeks are illustrative; large federal estates typically run multi-year.");
   sources(s, "Sources: NIST SP 800-207; FedRAMP Consolidated Rules for 2026 and \"Using a FedRAMP Certified Cloud Service\"; Microsoft Learn — emergency access, DC demotion. Book 01, Chapter 12.");
   narrate(s,
-`Chapter 12 sequences everything as an illustrative fifty-two-week program: seven phases, from pre-flight to steady state, with five workstreams running in parallel. Large federal estates typically run multi-year; the weeks are a sequencing model, not a commitment.
+`Chapter 12 sequences everything as an illustrative forty-eight-week program, with steady state from week forty-nine: seven phases, from pre-flight to steady state, with five workstreams running in parallel. Large federal estates typically run multi-year; the weeks are a sequencing model, not a commitment.
 
 A phase opens only when the last gate clears, and gates read from data: "zero drift for fourteen days" is a query, not a signature. The steward clears most gates; the sponsor and CIO sign the one that says Active Directory is retired.
 

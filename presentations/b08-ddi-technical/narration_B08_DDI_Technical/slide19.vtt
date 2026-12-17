@@ -1,62 +1,62 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.963
+00:00:00.100 --> 00:00:03.513
 Two rules turn Azure private
 endpoints into something governed.
 
 2
-00:00:03.963 --> 00:00:06.049
+00:00:03.513 --> 00:00:05.637
 First, forward the public zone.
 
 3
-00:00:06.049 --> 00:00:10.927
+00:00:05.637 --> 00:00:10.244
 Every resolver outside Azure, on-premises,
 in other clouds and at branches,
 
 4
-00:00:10.927 --> 00:00:15.005
+00:00:10.244 --> 00:00:14.094
 forwards each service's public
 zone, not the privatelink zone,
 
 5
-00:00:15.005 --> 00:00:19.962
+00:00:14.094 --> 00:00:18.775
 to the Private Resolver's inbound
 endpoint or an agency resolver that does.
 
 6
-00:00:19.962 --> 00:00:22.329
+00:00:18.775 --> 00:00:21.024
 Use Microsoft's recommended zone names,
 
 7
-00:00:22.329 --> 00:00:25.987
+00:00:21.024 --> 00:00:24.500
 because records are generated
 automatically only for those.
 
 8
-00:00:25.987 --> 00:00:31.293
+00:00:24.500 --> 00:00:29.389
 Second, build the resolver in the hub as
 a forwarding bridge, not an authority,
 
 9
-00:00:31.293 --> 00:00:36.513
+00:00:29.389 --> 00:00:34.200
 so on-premises DNS reaches it by
 conditional forwarding, never delegation.
 
 10
-00:00:36.513 --> 00:00:38.901
+00:00:34.200 --> 00:00:36.550
 The slide carries the sizing limits.
 
 11
-00:00:38.901 --> 00:00:43.850
+00:00:36.550 --> 00:00:41.269
 The traps are worth remembering: don't
 link a ruleset to the network its own rule
 
 12
-00:00:43.850 --> 00:00:45.145
+00:00:41.269 --> 00:00:42.503
 points at, or it loops,
 
 13
-00:00:45.145 --> 00:00:48.800
+00:00:42.503 --> 00:00:46.010
 and don't list a custom resolver
 beside Azure's built-in one.

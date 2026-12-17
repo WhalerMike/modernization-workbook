@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.075
+00:00:00.100 --> 00:00:03.925
 Step seven computes the plan's hash
 and dry-runs the plan with it.
 
 2
-00:00:04.075 --> 00:00:08.540
+00:00:03.925 --> 00:00:08.010
 Without the Apply switch, the write
 path runs its prechecks and stops,
 
 3
-00:00:08.540 --> 00:00:13.239
+00:00:08.010 --> 00:00:12.362
 reporting three writes it would send:
 a directory disable for svc backup,
 
 4
-00:00:13.239 --> 00:00:17.155
+00:00:12.362 --> 00:00:15.989
 a PATCH that turns off the Legacy
 Reports service principal,
 
 5
-00:00:17.155 --> 00:00:19.975
+00:00:15.989 --> 00:00:18.600
 and a POST that adds an
 owner to HR Connector.
 
 6
-00:00:19.975 --> 00:00:23.725
+00:00:18.600 --> 00:00:22.013
 Step eight sends them to the
 fake with Apply: three sent.
 
 7
-00:00:23.725 --> 00:00:28.101
+00:00:22.013 --> 00:00:26.157
 In the results file, each disable
 tells the operator to record disabled
 
 8
-00:00:28.101 --> 00:00:32.700
+00:00:26.157 --> 00:00:30.512
 on October thirtieth, and that the
 claim window ends November twenty-ninth.
 
 9
-00:00:32.700 --> 00:00:35.889
+00:00:30.512 --> 00:00:33.480
 Then you run the same plan
 with a hash of all zeros,
 
 10
-00:00:35.889 --> 00:00:40.275
+00:00:33.480 --> 00:00:37.562
 which nobody approved, and it refuses
 to run a plan nobody reviewed.
 
 11
-00:00:40.275 --> 00:00:44.175
+00:00:37.562 --> 00:00:41.287
 Step nine runs every test:
-five hundred eleven pass.
+five hundred sixty-seven pass.
 
 12
-00:00:44.175 --> 00:00:48.940
-Delete the output folder when you're done,
-because it names accounts and owners.
+00:00:41.287 --> 00:00:45.410
+There's nothing to clean up: the run's
+results stay in their own dated folder.

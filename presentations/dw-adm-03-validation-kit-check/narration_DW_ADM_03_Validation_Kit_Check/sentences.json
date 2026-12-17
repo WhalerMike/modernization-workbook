@@ -570,28 +570,28 @@
  ],
  "3": [
   [
-   0.05,
-   1.363,
+   0.1,
+   1.812,
    "Next, which cloud."
   ],
   [
-   1.413,
-   3.975,
+   1.863,
+   3.837,
    "The kit reads Microsoft Graph, and the host depends on the tenant."
   ],
   [
-   5.388,
-   6.875,
+   5.7,
+   6.138,
    "A G C C tenant sits on the worldwide endpoints, so it reads the same Graph host as a commercial tenant."
   ],
   [
-   12.262,
-   4.2,
+   11.838,
+   4.412,
    "The sync read this chapter needs is available there, at version one point oh."
   ],
   [
-   16.462,
-   10.713,
+   16.25,
+   9.9,
    "And the kit holds the line on hosts: if Graph hands back a next page that points anywhere other than the cloud's own Graph host, the kit refuses it, so the token never leaves."
   ]
  ]

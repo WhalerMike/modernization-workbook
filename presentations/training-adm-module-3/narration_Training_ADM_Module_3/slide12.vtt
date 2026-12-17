@@ -1,64 +1,64 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.025
+00:00:00.100 --> 00:00:02.150
 Check yourself with two questions.
 
 2
-00:00:02.025 --> 00:00:05.625
+00:00:02.150 --> 00:00:05.600
 First: Learn's resume sample
 runs after an incident.
 
 3
-00:00:05.625 --> 00:00:09.375
+00:00:05.600 --> 00:00:09.162
 What happens to a group that was
 paused for review before the incident?
 
 4
-00:00:09.375 --> 00:00:12.313
+00:00:09.162 --> 00:00:11.999
 The answer is b: it's
 turned on with the rest.
 
 5
-00:00:12.313 --> 00:00:16.177
+00:00:11.999 --> 00:00:15.647
 That's a gap Learn's sample leaves
 to you, and it's why the program's
 
 6
-00:00:16.177 --> 00:00:20.712
+00:00:15.647 --> 00:00:19.925
 runbook uses the pause manifest, whose
 resume touches only what it paused.
 
 7
-00:00:20.712 --> 00:00:25.012
+00:00:19.925 --> 00:00:24.075
 Second: why does the linter work on
 the parsed rule, not on its text?
 
 8
-00:00:25.012 --> 00:00:28.499
+00:00:24.075 --> 00:00:27.396
 The answer is b: a guard
 inside an or protects nothing,
 
 9
-00:00:28.499 --> 00:00:31.337
+00:00:27.396 --> 00:00:30.100
 and a text search can't
 tell the difference.
 
 10
-00:00:31.337 --> 00:00:34.112
+00:00:30.100 --> 00:00:32.763
 The guards must be ANDed
 at the top of the rule.
 
 11
-00:00:34.112 --> 00:00:36.329
+00:00:32.763 --> 00:00:34.798
 The module page has two more questions,
 
 12
-00:00:36.329 --> 00:00:40.695
+00:00:34.798 --> 00:00:38.804
 on what the pull request check shows
 for a broken rule and which collections
 
 13
-00:00:40.695 --> 00:00:44.937
+00:00:38.804 --> 00:00:42.240
 a responder can resume, each linked
 to the section that answers it.

@@ -1,68 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.800
+00:00:00.100 --> 00:00:03.225
 Step three checks the
 fictional tenant for GCC.
 
 2
-00:00:03.800 --> 00:00:08.962
+00:00:03.225 --> 00:00:07.912
 The first line names the limits it's using:
 twenty million bytes, and ten seconds.
 
 3
-00:00:08.962 --> 00:00:13.500
+00:00:07.912 --> 00:00:12.474
 Then the count: five Findings,
 seven Warns, and exit code two.
 
 4
-00:00:13.500 --> 00:00:15.550
+00:00:12.474 --> 00:00:14.500
 The lab asks you to find four of them.
 
 5
-00:00:15.550 --> 00:00:20.562
+00:00:14.500 --> 00:00:18.969
 C B four: one authority's list took
 eleven point four seconds to download,
 
 6
-00:00:20.562 --> 00:00:25.575
+00:00:18.969 --> 00:00:23.438
 over the ten-second limit, so in real
 life sign-in would fail for its cards.
 
 7
-00:00:25.575 --> 00:00:29.775
+00:00:23.438 --> 00:00:27.345
 C B five: that same list is
 eighteen and a half million bytes,
 
 8
-00:00:29.775 --> 00:00:32.750
+00:00:27.345 --> 00:00:30.113
 more than eighty percent of the GCC limit.
 
 9
-00:00:32.750 --> 00:00:37.938
+00:00:30.113 --> 00:00:34.988
 C B nine: the PIV policy O I
 D isn't mapped to multifactor.
 
 10
-00:00:37.938 --> 00:00:42.913
+00:00:34.988 --> 00:00:39.625
 And C B ten: no enabled policy requires
 a phishing-resistant strength.
 
 11
-00:00:42.913 --> 00:00:46.350
+00:00:39.625 --> 00:00:42.658
 You'll also see a legacy
 intermediate with no list at all,
 
 12
-00:00:46.350 --> 00:00:49.713
+00:00:42.658 --> 00:00:45.625
 and an issuing authority
 missing from the trust store.
 
 13
-00:00:49.713 --> 00:00:53.000
+00:00:45.625 --> 00:00:48.800
 Step four runs the
 tests: fifty-seven pass.
 
 14
-00:00:53.000 --> 00:00:54.613
-Then delete the out folder.
+00:00:48.800 --> 00:00:52.920
+There's nothing to clean up: the run's
+results stay in their own dated folder.

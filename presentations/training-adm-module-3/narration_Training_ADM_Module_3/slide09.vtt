@@ -1,66 +1,75 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.575
+00:00:00.100 --> 00:00:02.412
 Step four breaks a rule on purpose.
 
 2
-00:00:02.575 --> 00:00:07.250
+00:00:02.412 --> 00:00:06.870
 You delete the empty-slot clause,
-extension attribute eleven not null,
+extension attribute eleven not null, from
 
 3
-00:00:07.250 --> 00:00:11.925
-from the FIN-LED everyone but contractors
-rule, and run the check again.
+00:00:06.870 --> 00:00:11.524
+the FIN-LED everyone but contractors rule
+in your copy, and run the check again.
 
 4
-00:00:11.925 --> 00:00:13.175
+00:00:11.524 --> 00:00:12.850
 Three things catch it.
 
 5
-00:00:13.175 --> 00:00:16.041
+00:00:12.850 --> 00:00:15.426
 The linter notes D R
 ten: not-equals on the
 
 6
-00:00:16.041 --> 00:00:19.950
+00:00:15.426 --> 00:00:18.938
 worker-type slot also admits
 users whose slot is empty.
 
 7
-00:00:19.950 --> 00:00:22.539
+00:00:18.938 --> 00:00:21.409
 The rule's own test fails, D R eleven:
 
 8
-00:00:22.539 --> 00:00:27.625
+00:00:21.409 --> 00:00:26.263
 u oh six should be outside the group,
 and the evaluator now says true.
 
 9
-00:00:27.625 --> 00:00:31.187
+00:00:26.263 --> 00:00:29.587
 u oh six is the worker with
 the empty worker-type slot.
 
 10
-00:00:31.187 --> 00:00:36.126
+00:00:29.587 --> 00:00:34.399
 And the shadow diff prints the change:
 the file changed, and it adds u oh six.
 
 11
-00:00:36.126 --> 00:00:41.888
+00:00:34.399 --> 00:00:39.975
 One finding, one changed file, and exit
 code two, so the pull request can't merge.
 
 12
-00:00:41.888 --> 00:00:43.213
+00:00:39.975 --> 00:00:41.325
 Put the clause back.
 
 13
-00:00:43.213 --> 00:00:46.962
+00:00:41.325 --> 00:00:44.882
 Step five runs the tests:
-all fifty-seven pass.
+fifty-six pass and one is skipped,
 
 14
-00:00:46.962 --> 00:00:50.074
-No module, tenant or network needed.
+00:00:44.882 --> 00:00:49.575
+because it reads a book page that's in a
+clone of the repository, not in the zip.
+
+15
+00:00:49.575 --> 00:00:52.162
+In a clone, all fifty-seven pass.
+
+16
+00:00:52.162 --> 00:00:54.410
+No tenant or network is needed.

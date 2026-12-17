@@ -824,33 +824,33 @@
  ],
  "10": [
   [
-   0.05,
-   2.125,
+   0.1,
+   2.025,
    "Two facts shape where this runs."
   ],
   [
-   2.175,
-   12.6,
+   2.075,
+   11.75,
    "sequel Server needs the Azure public cloud to use Entra authentication, so the design uses a commercial Azure subscription in the same directory as the government tenant, and the hosts need a path to the public cloud."
   ],
   [
-   14.775,
-   6.463,
+   13.825,
+   5.888,
    "The services it leans on are each listed in scope for fed-ramp High, but a listing isn't an authorization."
   ],
   [
-   21.238,
-   10.575,
+   19.712,
+   10.088,
    "On cost, Entra authentication itself works under a plain sequel Server license; the extras are Conditional Access, privileged access management and Defender plans."
   ],
   [
-   31.812,
-   8.35,
+   29.8,
+   7.638,
    "So the authorizing official decides: accept these leveraged services, after reviewing each package, before production onboarding."
   ],
   [
-   40.163,
-   1.55,
+   37.438,
+   1.675,
    "Now, who decides what."
   ]
  ]

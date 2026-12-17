@@ -96,716 +96,716 @@ overlapped, and only then cleaned up.
 Let's see where it runs.
 
 21
-00:01:17.530 --> 00:01:18.893
+00:01:17.580 --> 00:01:19.392
 Next, which cloud.
 
 22
-00:01:18.893 --> 00:01:22.556
+00:01:19.392 --> 00:01:22.943
 This chapter talks to two
 services, so it needs two hosts.
 
 23
-00:01:22.556 --> 00:01:26.398
+00:01:22.943 --> 00:01:26.500
 The policy and application
 calls go to Microsoft Graph,
 
 24
-00:01:26.398 --> 00:01:31.493
+00:01:26.500 --> 00:01:31.218
 and for a GCC tenant like this estate's,
 that's the worldwide Graph endpoint.
 
 25
-00:01:31.493 --> 00:01:36.724
+00:01:31.218 --> 00:01:36.092
 The certificates live in Key Vault, and
 because GCC's estate uses commercial Azure,
 
 26
-00:01:36.724 --> 00:01:39.692
+00:01:36.092 --> 00:01:38.856
 the vault sits on the
 commercial vault domain.
 
 27
-00:01:39.692 --> 00:01:44.942
+00:01:38.856 --> 00:01:43.980
 Every policy page the chapter calls
 lists the global service that GCC uses.
 
 28
-00:01:44.942 --> 00:01:50.354
+00:01:43.980 --> 00:01:48.910
 The code never guesses: you pass the
 cloud, and it builds both hosts from it.
 
 29
-00:01:56.570 --> 00:01:58.395
+00:01:52.660 --> 00:01:54.485
 Before the code, the model.
 
 30
-00:01:58.395 --> 00:02:00.783
+00:01:54.485 --> 00:01:56.873
 Learn describes two kinds of policy.
 
 31
-00:02:00.783 --> 00:02:04.789
+00:01:56.873 --> 00:02:00.879
 There's one tenant default, which
 always exists and starts switched off,
 
 32
-00:02:04.789 --> 00:02:07.505
+00:02:00.879 --> 00:02:03.595
 with separate restrictions
 for apps that live in
 
 33
-00:02:07.505 --> 00:02:10.221
+00:02:03.595 --> 00:02:06.311
 the tenant and apps
 provisioned from elsewhere.
 
 34
-00:02:10.221 --> 00:02:13.393
+00:02:06.311 --> 00:02:09.483
 And there are app-specific
 policies, one per app at most,
 
 35
-00:02:13.393 --> 00:02:16.495
+00:02:09.483 --> 00:02:12.585
 which override the default
 for whatever they define.
 
 36
-00:02:16.495 --> 00:02:20.169
+00:02:12.585 --> 00:02:16.259
 Restrictions only bite on apps
 created after a date you choose,
 
 37
-00:02:20.169 --> 00:02:23.420
+00:02:16.259 --> 00:02:19.510
 and they never stop an existing
 app from getting tokens.
 
 38
-00:02:23.420 --> 00:02:25.745
+00:02:19.510 --> 00:02:21.835
 They just refuse the
 change that breaks them.
 
 39
-00:02:25.745 --> 00:02:30.520
+00:02:21.835 --> 00:02:26.610
 Beta adds more restriction types, but
 this chapter stays on version one.
 
 40
-00:02:34.270 --> 00:02:38.632
+00:02:30.360 --> 00:02:34.722
 Here are the program's own rules, and
 most of them are labeled design guidance.
 
 41
-00:02:38.632 --> 00:02:43.017
+00:02:34.722 --> 00:02:39.107
 New apps can't use secrets, and their
 certificates are capped at a hundred and
 
 42
-00:02:43.017 --> 00:02:45.593
+00:02:39.107 --> 00:02:41.683
 eighty days, set on both
 object types because
 
 43
-00:02:45.593 --> 00:02:47.820
+00:02:41.683 --> 00:02:43.910
 the admin center expects them to match.
 
 44
-00:02:47.820 --> 00:02:50.211
+00:02:43.910 --> 00:02:46.301
 An app that truly can't use a certificate
 
 45
-00:02:50.211 --> 00:02:52.820
+00:02:46.301 --> 00:02:48.910
 gets a time-limited
 exception with a record.
 
 46
-00:02:52.820 --> 00:02:55.182
+00:02:48.910 --> 00:02:51.272
 Older apps get a year while they're fixed.
 
 47
-00:02:55.182 --> 00:02:57.832
+00:02:51.272 --> 00:02:53.922
 Every registered app
 gets the property lock.
 
 48
-00:02:57.832 --> 00:02:59.658
+00:02:53.922 --> 00:02:55.748
 No extra license is needed.
 
 49
-00:02:59.658 --> 00:03:03.340
+00:02:55.748 --> 00:02:59.430
 And rotation joins Key Vault,
 which can renew a certificate,
 
 50
-00:03:03.340 --> 00:03:07.160
+00:02:59.430 --> 00:03:03.250
 to the app registration, which
 renews nothing on its own.
 
 51
-00:03:10.910 --> 00:03:14.257
+00:03:07.000 --> 00:03:10.347
 Here's what Microsoft gives
 you: five Learn sources that,
 
 52
-00:03:14.257 --> 00:03:16.585
+00:03:10.347 --> 00:03:12.675
 between them, hold the whole procedure.
 
 53
-00:03:16.585 --> 00:03:19.575
+00:03:12.675 --> 00:03:15.665
 There's the request that
 turns on the tenant default,
 
 54
-00:03:19.575 --> 00:03:24.233
+00:03:15.665 --> 00:03:20.323
 the pair that create and assign an app
 policy, Learn's configuration walkthrough,
 
 55
-00:03:24.233 --> 00:03:28.335
+00:03:20.323 --> 00:03:24.425
 the request that adds a certificate to
 an app, and the Key Vault examples.
 
 56
-00:03:28.335 --> 00:03:33.539
+00:03:24.425 --> 00:03:29.629
 Those samples only live inside web pages,
 so the repository pins their sources,
 
 57
-00:03:33.539 --> 00:03:37.198
+00:03:29.629 --> 00:03:33.288
 unmodified and hashed, with
 a weekly watch for changes.
 
 58
-00:03:37.198 --> 00:03:42.572
+00:03:33.288 --> 00:03:38.662
 Then a harness sends each request,
 exactly as written, to a fake Graph.
 
 59
-00:03:42.572 --> 00:03:45.620
+00:03:38.662 --> 00:03:41.710
 That's how you find out
 what each one really does.
 
 60
-00:03:49.370 --> 00:03:51.612
+00:03:45.460 --> 00:03:47.702
 This is where the samples get interesting,
 
 61
-00:03:51.612 --> 00:03:54.558
+00:03:47.702 --> 00:03:50.648
 because run as published,
 several of them would hurt you.
 
 62
-00:03:54.558 --> 00:03:57.574
+00:03:50.648 --> 00:03:53.664
 The tenant update's start
 dates reach back years,
 
 63
-00:03:57.574 --> 00:04:01.270
+00:03:53.664 --> 00:03:57.360
 so it would refuse the next
 normal certificate on an old app.
 
 64
-00:04:01.270 --> 00:04:03.258
+00:03:57.360 --> 00:03:59.348
 Its body isn't even strict.
 
 65
-00:04:03.258 --> 00:04:07.558
+00:03:59.348 --> 00:04:03.648
 Learn's own procedure updates only
 two restrictions, and since an update
 
 66
-00:04:07.558 --> 00:04:12.145
+00:04:03.648 --> 00:04:08.235
 replaces the whole collection, anything
 it forgets is silently switched off.
 
 67
-00:04:12.145 --> 00:04:14.755
+00:04:08.235 --> 00:04:10.845
 The assignment sample sends a placeholder,
 
 68
-00:04:14.755 --> 00:04:17.945
+00:04:10.845 --> 00:04:14.035
 and the tutorial uses a
 property version one refuses.
 
 69
-00:04:17.945 --> 00:04:23.530
+00:04:14.035 --> 00:04:19.620
 The code keeps the good shape and fixes
 each of these, and a test pins every row.
 
 70
-00:04:27.280 --> 00:04:29.780
+00:04:23.370 --> 00:04:25.870
 The certificate samples
 have a sharper problem.
 
 71
-00:04:29.780 --> 00:04:35.039
+00:04:25.870 --> 00:04:31.129
 Learn's first example for adding a
 certificate replaces every certificate the app
 
 72
-00:04:35.039 --> 00:04:39.917
+00:04:31.129 --> 00:04:36.007
 had, so the old one vanishes the instant
 the new one lands, with no overlap at all.
 
 73
-00:04:39.917 --> 00:04:44.131
+00:04:36.007 --> 00:04:40.221
 The Key Vault example asks for six
 months, which is just over the cap.
 
 74
-00:04:44.131 --> 00:04:48.363
+00:04:40.221 --> 00:04:44.453
 And none of the samples ever puts
 the renewed certificate on the app,
 
 75
-00:04:48.363 --> 00:04:50.630
+00:04:44.453 --> 00:04:46.720
 asks the owner, or removes the old one.
 
 76
-00:04:50.630 --> 00:04:55.113
+00:04:46.720 --> 00:04:51.203
 So the verdict is: keep the version
 one requests as models for the writes,
 
 77
-00:04:55.113 --> 00:04:57.750
+00:04:51.203 --> 00:04:53.840
 and don't run any of them as published.
 
 78
-00:05:01.500 --> 00:05:02.825
+00:04:57.590 --> 00:04:58.915
 So what does the code add?
 
 79
-00:05:02.825 --> 00:05:08.000
+00:04:58.915 --> 00:05:04.090
 One module, two scripts that only read, and
 a single separate script that can write.
 
 80
-00:05:08.000 --> 00:05:12.275
+00:05:04.090 --> 00:05:08.365
 What drives it is a handful of small
 files, each with a clear keeper.
 
 81
-00:05:12.275 --> 00:05:17.542
+00:05:08.365 --> 00:05:13.632
 Identity engineering owns the reviewed
 policy file and the rotation settings,
 
 82
-00:05:17.542 --> 00:05:20.575
+00:05:13.632 --> 00:05:16.665
 like how early to raise
 and how long to overlap.
 
 83
-00:05:20.575 --> 00:05:23.462
+00:05:16.665 --> 00:05:19.552
 Application owners keep
 three simple records:
 
 84
-00:05:23.462 --> 00:05:27.682
+00:05:19.552 --> 00:05:23.772
 which vault holds each app's
 certificate, who approved each rotation,
 
 85
-00:05:27.682 --> 00:05:31.087
+00:05:23.772 --> 00:05:27.177
 and who confirmed the workload
 signs in with the new one.
 
 86
-00:05:31.087 --> 00:05:35.640
+00:05:27.177 --> 00:05:31.730
 Every rotation carries one
 request ID from start to finish.
 
 87
-00:05:39.390 --> 00:05:41.290
+00:05:35.480 --> 00:05:37.380
 Here's how the policy side works.
 
 88
-00:05:41.290 --> 00:05:43.604
+00:05:37.380 --> 00:05:39.694
 The code reads the tenant's default,
 
 89
-00:05:43.604 --> 00:05:47.515
+00:05:39.694 --> 00:05:43.605
 every app policy and what it's
 assigned to, and each app's lock.
 
 90
-00:05:47.515 --> 00:05:52.052
+00:05:43.605 --> 00:05:48.142
 Then it compares, restriction by
 restriction, on both object types.
 
 91
-00:05:52.052 --> 00:05:55.441
+00:05:48.142 --> 00:05:51.531
 Where the tenant is weaker,
 it adds the program's rule.
 
 92
-00:05:55.441 --> 00:05:57.724
+00:05:51.531 --> 00:05:53.814
 Where the tenant is already stricter,
 
 93
-00:05:57.724 --> 00:06:01.628
+00:05:53.814 --> 00:05:57.718
 or holds something the file doesn't
 mention, it keeps the tenant's.
 
 94
-00:06:01.628 --> 00:06:06.766
+00:05:57.718 --> 00:06:02.856
 That merged body is the key: an update
 can never drop or loosen anything.
 
 95
-00:06:06.766 --> 00:06:08.442
+00:06:02.856 --> 00:06:04.532
 The plan then turns the diff,
 
 96
-00:06:08.442 --> 00:06:12.810
+00:06:04.532 --> 00:06:08.900
 the exceptions and the locks into
 actions, and nothing in it writes.
 
 97
-00:06:16.560 --> 00:06:19.584
+00:06:12.650 --> 00:06:15.674
 Rotation works the same
 way: read everything,
 
 98
-00:06:19.584 --> 00:06:22.935
+00:06:15.674 --> 00:06:19.025
 then give each certificate
 exactly one next step.
 
 99
-00:06:22.935 --> 00:06:26.047
+00:06:19.025 --> 00:06:22.137
 A certificate far from
 expiry is left alone.
 
 100
-00:06:26.047 --> 00:06:28.497
+00:06:22.137 --> 00:06:24.587
 One that's due waits
 for an owner's approval,
 
 101
-00:06:28.497 --> 00:06:32.347
+00:06:24.587 --> 00:06:28.437
 and an approval only counts if it's
 recent and from an enabled owner.
 
 102
-00:06:32.347 --> 00:06:36.236
+00:06:28.437 --> 00:06:32.326
 Approved, it's renewed in Key
 Vault using the vault's own policy.
 
 103
-00:06:36.236 --> 00:06:41.073
+00:06:32.326 --> 00:06:37.163
 The new certificate is attached beside
 the old one, the owner confirms the
 
 104
-00:06:41.073 --> 00:06:45.673
+00:06:37.163 --> 00:06:41.763
 workload uses it, a week of overlap
 runs, and only then does the old one go.
 
 105
-00:06:45.673 --> 00:06:47.560
+00:06:41.763 --> 00:06:43.650
 Secrets aren't rotated at all.
 
 106
-00:06:47.560 --> 00:06:49.620
+00:06:43.650 --> 00:06:45.710
 They're flagged for replacement.
 
 107
-00:06:53.370 --> 00:06:57.258
+00:06:49.460 --> 00:06:53.348
 Only one script in this chapter can
 write, and it's built to say no.
 
 108
-00:06:57.258 --> 00:07:01.928
+00:06:53.348 --> 00:06:58.018
 It won't run a plan unless the plan's
 hash matches the one a reviewer approved,
 
 109
-00:07:01.928 --> 00:07:05.920
+00:06:58.018 --> 00:07:02.010
 and the plan is for this tenant, this
 cloud, and less than a week old.
 
 110
-00:07:05.920 --> 00:07:10.584
+00:07:02.010 --> 00:07:06.674
 Every request body is checked against
 what's allowed: the policy can't loosen,
 
 111
-00:07:10.584 --> 00:07:13.027
+00:07:06.674 --> 00:07:09.117
 an attach adds exactly one certificate,
 
 112
-00:07:13.027 --> 00:07:16.432
+00:07:09.117 --> 00:07:12.522
 and the Key Vault request can't
 change the vault's policy.
 
 113
-00:07:16.432 --> 00:07:21.383
+00:07:12.522 --> 00:07:17.473
 Just before each write, it re-reads the
 target and skips anything that changed.
 
 114
-00:07:21.383 --> 00:07:26.260
+00:07:17.473 --> 00:07:22.350
 And a live run is always a signed-in
 person, never an unattended app.
 
 115
-00:07:30.010 --> 00:07:31.072
+00:07:26.100 --> 00:07:27.162
 Who is this for?
 
 116
-00:07:31.072 --> 00:07:32.061
+00:07:27.162 --> 00:07:28.151
 Four groups.
 
 117
-00:07:32.061 --> 00:07:33.447
+00:07:28.151 --> 00:07:29.537
 Developers build it.
 
 118
-00:07:33.447 --> 00:07:36.985
+00:07:29.537 --> 00:07:33.075
 Identity engineers run it
 and keep the reviewed files.
 
 119
-00:07:36.985 --> 00:07:42.373
+00:07:33.075 --> 00:07:38.463
 Application owners approve each rotation
 and confirm their workloads still sign in.
 
 120
-00:07:42.373 --> 00:07:45.459
+00:07:38.463 --> 00:07:41.549
 And the I S S Os review the evidence.
 
 121
-00:07:45.459 --> 00:07:49.850
+00:07:41.549 --> 00:07:45.940
 The permissions are split cleanly:
 the reads hold only read permissions,
 
 122
-00:07:49.850 --> 00:07:53.435
+00:07:45.940 --> 00:07:49.525
 and anything that writes is
 delegated to a signed-in person.
 
 123
-00:07:53.435 --> 00:07:56.758
+00:07:49.525 --> 00:07:52.848
 That matters, because an
 unattended app with permission to
 
 124
-00:07:56.758 --> 00:08:00.285
+00:07:52.848 --> 00:07:56.375
 update every application could
 add a credential to all of them.
 
 125
-00:08:00.285 --> 00:08:05.610
+00:07:56.375 --> 00:08:01.700
 Microsoft does offer a self-rolling key
 option, but it skips the owner's approval.
 
 126
-00:08:09.360 --> 00:08:13.522
+00:08:05.450 --> 00:08:09.612
 Lab 1 needs only a laptop,
 PowerShell 7 and Pester.
 
 127
-00:08:13.522 --> 00:08:17.777
+00:08:09.612 --> 00:08:13.867
 First you send Microsoft's samples to
 the fakes, and the tests show what you'd
 
 128
-00:08:17.777 --> 00:08:19.149
+00:08:13.867 --> 00:08:15.239
 otherwise take on trust,
 
 129
-00:08:19.149 --> 00:08:22.648
+00:08:15.239 --> 00:08:18.738
 including Learn's own update
 quietly dropping a restriction.
 
 130
-00:08:22.648 --> 00:08:25.586
+00:08:18.738 --> 00:08:21.676
 Then you compare the
 policy and build its plan.
 
 131
-00:08:25.586 --> 00:08:28.767
+00:08:21.676 --> 00:08:24.857
 It finds six restrictions
 to add, one to change,
 
 132
-00:08:28.767 --> 00:08:31.697
+00:08:24.857 --> 00:08:27.787
 and one to keep exactly
 as the tenant has it.
 
 133
-00:08:31.697 --> 00:08:36.847
+00:08:27.787 --> 00:08:32.937
 You dry-run the plan, apply it to the
 fake, and then try a hash nobody approved.
 
 134
-00:08:36.847 --> 00:08:38.386
+00:08:32.937 --> 00:08:34.476
 The script refuses.
 
 135
-00:08:38.386 --> 00:08:40.790
+00:08:34.476 --> 00:08:36.880
 Next, the rotation half.
 
 136
-00:08:44.540 --> 00:08:47.902
+00:08:40.680 --> 00:08:44.017
 The rotation plan is where
 the design becomes concrete.
 
 137
-00:08:47.902 --> 00:08:50.903
+00:08:44.017 --> 00:08:47.043
 Each fictional app is at a
 different point in its life.
 
 138
-00:08:50.903 --> 00:08:54.827
+00:08:47.043 --> 00:08:50.843
 One is due and freshly approved,
 so it's renewed in Key Vault.
 
 139
-00:08:54.827 --> 00:08:57.041
+00:08:50.843 --> 00:08:52.923
 One was already renewed by the vault,
 
 140
-00:08:57.041 --> 00:09:00.065
+00:08:52.923 --> 00:08:55.767
 so the new certificate is
 attached beside the old.
 
 141
-00:09:00.065 --> 00:09:04.940
+00:08:55.767 --> 00:09:00.481
 One has been verified and has finished
 its overlap, so its old certificate goes.
 
 142
-00:09:04.940 --> 00:09:09.190
+00:09:00.481 --> 00:09:04.342
 And three apps still use secrets,
 which are flagged for replacement.
 
 143
-00:09:09.190 --> 00:09:14.690
+00:09:04.342 --> 00:09:09.940
 Apply it to the fake, run the full suite,
-and five hundred eleven tests pass.
+and five hundred sixty-seven tests pass.
 
 144
-00:09:18.440 --> 00:09:22.816
+00:09:13.690 --> 00:09:18.066
 Lab 2 moves to a test tenant and a test
 vault, never production, and it's built
 
 145
-00:09:22.816 --> 00:09:27.765
+00:09:18.066 --> 00:09:23.015
 to answer the open questions the chapter
 couldn't settle from documentation alone.
 
 146
-00:09:27.765 --> 00:09:32.212
+00:09:23.015 --> 00:09:27.462
 You read and plan with read-only rights,
 keep the policy as it was before,
 
 147
-00:09:32.212 --> 00:09:36.890
+00:09:27.462 --> 00:09:32.140
 then apply as a signed-in administrator
 and check the admin center agrees.
 
 148
-00:09:36.890 --> 00:09:39.140
+00:09:32.140 --> 00:09:34.390
 You try to break the policy on purpose.
 
 149
-00:09:39.140 --> 00:09:42.545
+00:09:34.390 --> 00:09:37.795
 Then you carry one certificate
 through a full rotation,
 
 150
-00:09:42.545 --> 00:09:45.728
+00:09:37.795 --> 00:09:40.978
 recording what Graph and
 Key Vault actually return.
 
 151
-00:09:45.728 --> 00:09:50.920
+00:09:40.978 --> 00:09:46.170
 Finally, because this code never
 loosens a policy, a person backs it out.
 
 152
-00:09:54.670 --> 00:09:59.008
+00:09:49.920 --> 00:09:54.258
 Each of these dangers has a guard in
 the code, not a reminder in a runbook.
 
 153
-00:09:59.008 --> 00:10:03.793
+00:09:54.258 --> 00:09:59.043
 The most dangerous is the quiet one: an
 update that forgets a restriction and
 
 154
-00:10:03.793 --> 00:10:08.958
+00:09:59.043 --> 00:10:04.208
 switches it off, so the writer re-reads the
 live policy and refuses anything looser.
 
 155
-00:10:08.958 --> 00:10:13.096
+00:10:04.208 --> 00:10:08.346
 A retroactive start date breaks
 rotations on the very day they're due.
 
 156
-00:10:13.096 --> 00:10:16.832
+00:10:08.346 --> 00:10:12.082
 A certificate that replaces the
 old one takes the workload down.
 
 157
-00:10:16.832 --> 00:10:21.408
+00:10:12.082 --> 00:10:16.658
 And an unattended app that can update
 every application is a standing risk,
 
 158
-00:10:21.408 --> 00:10:23.770
+00:10:16.658 --> 00:10:19.020
 so writes are always a signed-in person.
 
 159
-00:10:23.770 --> 00:10:27.440
+00:10:19.020 --> 00:10:22.690
 Notice the pattern: each
 guard runs every time.
 
 160
-00:10:31.190 --> 00:10:32.540
+00:10:26.440 --> 00:10:27.790
 Here's what done looks like.
 
 161
-00:10:32.540 --> 00:10:36.637
+00:10:27.790 --> 00:10:31.887
 On the policy side: a reviewed file
 with an approved effective date,
 
 162
-00:10:36.637 --> 00:10:41.554
+00:10:31.887 --> 00:10:36.804
 the tenant default matching it on both
 object types with no warning in the admin
 
 163
-00:10:41.554 --> 00:10:43.938
+00:10:36.804 --> 00:10:39.188
 center, every app policy accounted for,
 
 164
-00:10:43.938 --> 00:10:47.365
+00:10:39.188 --> 00:10:42.615
 every exception dated, and
 every registered app locked.
 
 165
-00:10:47.365 --> 00:10:50.702
+00:10:42.615 --> 00:10:45.952
 On the rotation side: every
 certificate bound to a vault,
 
 166
-00:10:50.702 --> 00:10:55.707
+00:10:45.952 --> 00:10:50.957
 every rotation approved and overlapped,
 every plan approved by someone other than
 
 167
-00:10:55.707 --> 00:11:00.277
+00:10:50.957 --> 00:10:55.527
 the person who applied it, and the pinned
 samples still the ones you reviewed.
 
 168
-00:11:00.277 --> 00:11:02.754
+00:10:55.527 --> 00:10:58.004
 Next, Chapter 5 replaces those flagged
 
 169
-00:11:02.754 --> 00:11:05.927
+00:10:58.004 --> 00:11:01.177
 secrets with federation
 and managed identities.
 
 170
-00:11:05.927 --> 00:11:07.090
+00:11:01.177 --> 00:11:02.340
 Thanks for watching.

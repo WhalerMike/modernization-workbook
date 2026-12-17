@@ -1,53 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.275
+00:00:00.100 --> 00:00:03.863
 Step three dry-runs wave one,
 the pilot class, Tier 1.
 
 2
-00:00:04.275 --> 00:00:08.954
+00:00:03.863 --> 00:00:08.242
 First you put the run's settings in
 one variable, the lab table: the cloud,
 
 3
-00:00:08.954 --> 00:00:12.665
+00:00:08.242 --> 00:00:11.755
 the fixture tenant, the bindings
 from aliases to groups,
 
 4
-00:00:12.665 --> 00:00:18.150
+00:00:11.755 --> 00:00:16.949
 the emergency access file, the exceptions,
 the confirmed activations, and the date.
 
 5
-00:00:18.150 --> 00:00:19.700
+00:00:16.949 --> 00:00:18.512
 Later steps reuse it.
 
 6
-00:00:19.700 --> 00:00:21.113
+00:00:18.512 --> 00:00:19.824
 Then run wave one.
 
 7
-00:00:21.113 --> 00:00:24.526
+00:00:19.824 --> 00:00:23.025
 Nine roles, no findings,
 thirteen warnings.
 
 8
-00:00:24.526 --> 00:00:29.200
+00:00:23.025 --> 00:00:27.532
 The plan: forty-three rule updates,
 eight eligibility requests, and two
 
 9
-00:00:29.200 --> 00:00:34.600
+00:00:27.532 --> 00:00:32.738
 standing assignments to convert, none
 confirmed yet, so neither would be removed.
 
 10
-00:00:34.600 --> 00:00:36.700
+00:00:32.738 --> 00:00:34.676
 It's a dry run, so nothing was sent,
 
 11
-00:00:36.700 --> 00:00:42.288
+00:00:34.676 --> 00:00:39.380
 and the manifest lists every request it
 would send and the hash of every file.

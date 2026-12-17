@@ -1,73 +1,83 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.437
+00:00:00.100 --> 00:00:01.700
 The federal requirement.
 
 2
-00:00:01.437 --> 00:00:06.825
-The guide's A I agents section adds to
-the gates, and its evidence table carries
+00:00:01.700 --> 00:00:04.870
+The guide's A I agents
+section adds to the gates,
 
 3
-00:00:06.825 --> 00:00:12.213
-CISA's ScubaGear baseline policy for risky
-agents, M S dot A A D dot nine dot one.
+00:00:04.870 --> 00:00:10.716
+and its evidence table carries CISA's
+ScubaGear baseline policy for risky agents,
 
 4
-00:00:12.213 --> 00:00:16.288
+00:00:10.716 --> 00:00:14.444
+M S dot A A D dot nine dot one,
+which CISA made a required
+
+5
+00:00:14.444 --> 00:00:18.850
+configuration under B O D twenty-five
+oh-one on December 11, 2026.
+
+6
+00:00:18.850 --> 00:00:22.887
 The controls are NIST special
 publication eight hundred fifty-three's.
 
-5
-00:00:16.288 --> 00:00:19.051
+7
+00:00:22.887 --> 00:00:25.374
 The module's table maps each lab step.
 
-6
-00:00:19.051 --> 00:00:24.775
+8
+00:00:25.374 --> 00:00:30.891
 Account management and section three B
 five of O M B M twenty-five twenty-one:
 
-7
-00:00:24.775 --> 00:00:30.038
+9
+00:00:30.891 --> 00:00:35.963
 the A I identities file, with a sponsor,
 group, owner and record for each.
 
-8
-00:00:30.038 --> 00:00:33.963
+10
+00:00:35.963 --> 00:00:39.799
 Separation of duties: the
 handshake and sponsor findings.
 
-9
-00:00:33.963 --> 00:00:38.800
+11
+00:00:39.799 --> 00:00:44.162
 Authenticators and least privilege:
 the credential and privilege findings.
 
-10
-00:00:38.800 --> 00:00:41.825
+12
+00:00:44.162 --> 00:00:46.853
 Inventory and automated audit actions:
 
-11
-00:00:41.825 --> 00:00:45.125
+13
+00:00:46.853 --> 00:00:49.788
 the drift findings, so
 no shadow A I identity.
 
-12
-00:00:45.125 --> 00:00:49.003
+14
+00:00:49.788 --> 00:00:53.385
 Access enforcement and change
 control: the policy plan,
 
-13
-00:00:49.003 --> 00:00:52.713
+15
+00:00:53.385 --> 00:00:56.825
 with the dry run's and the
 apply's results and manifest.
 
-14
-00:00:52.713 --> 00:00:56.174
+16
+00:00:56.825 --> 00:01:00.275
 And external system services:
 the capabilities file.
 
-15
-00:00:56.174 --> 00:00:59.900
+17
+00:01:00.275 --> 00:01:03.860
 Which file supports which K
 S I is the program's mapping.

@@ -1,66 +1,66 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.725
+00:00:00.100 --> 00:00:04.688
 The landing zone is where the boundary
 stops being a diagram and becomes policy.
 
 2
-00:00:04.725 --> 00:00:06.729
+00:00:04.688 --> 00:00:06.591
 Each workload gets a subscription,
 
 3
-00:00:06.729 --> 00:00:09.700
+00:00:06.591 --> 00:00:09.488
 placed in a management group
 that carries its rules.
 
 4
-00:00:09.700 --> 00:00:13.923
+00:00:09.488 --> 00:00:13.410
 The baseline hierarchy puts an
 intermediate root under the tenant root,
 
 5
-00:00:13.923 --> 00:00:16.175
+00:00:13.410 --> 00:00:15.501
 and that's where boundary policy lives.
 
 6
-00:00:16.175 --> 00:00:20.424
+00:00:15.501 --> 00:00:19.620
 Platform groups hold shared services
 like security and connectivity;
 
 7
-00:00:20.424 --> 00:00:22.800
+00:00:19.620 --> 00:00:21.925
 landing zone groups hold the workloads.
 
 8
-00:00:22.800 --> 00:00:28.162
+00:00:21.925 --> 00:00:26.975
 Make Sandbox the default, so no new
 subscription lands outside the boundary policy.
 
 9
-00:00:28.162 --> 00:00:32.682
+00:00:26.975 --> 00:00:31.147
 Each boundary decision then gets a
 mechanism, from allowed locations and
 
 10
-00:00:32.682 --> 00:00:37.276
+00:00:31.147 --> 00:00:35.387
 resource types to exemptions that carry
 an expiry date; the slide maps them.
 
 11
-00:00:37.276 --> 00:00:40.362
+00:00:35.387 --> 00:00:38.188
 Roll every policy out in audit mode first.
 
 12
-00:00:40.362 --> 00:00:43.096
+00:00:38.188 --> 00:00:40.819
 Microsoft's accelerators
 deploy it from code,
 
 13
-00:00:43.096 --> 00:00:47.700
+00:00:40.819 --> 00:00:45.250
 and they're supported for public Azure,
 where the workbook's landing zone runs.
 
 14
-00:00:47.700 --> 00:00:49.962
+00:00:45.250 --> 00:00:47.113
 Next, the address plan.

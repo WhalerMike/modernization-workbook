@@ -526,47 +526,47 @@
  ],
  "5": [
   [
-   0.05,
-   5.85,
+   0.1,
+   5.013,
    "What replaces the domain join is Azure Arc, which gives each instance an Entra identity."
   ],
   [
-   5.9,
-   8.062,
+   5.062,
+   7.062,
    "On sequel Server 2025, that's a managed identity; on 2022, it's an app registration with a certificate."
   ],
   [
-   13.963,
-   3.3,
+   12.125,
+   3.337,
    "The limits matter, and the old documents missed several."
   ],
   [
-   17.262,
-   4.3,
+   15.463,
+   3.975,
    "Failover cluster instances can't use Entra authentication at all."
   ],
   [
-   21.562,
-   9.338,
+   19.438,
+   8.325,
    "sequel Server needs the Azure public cloud to use Entra authentication, so a G C C tenant uses a commercial subscription in the same tenant."
   ],
   [
-   30.9,
-   2.062,
+   27.762,
+   2.013,
    "fido two isn't supported here."
   ],
   [
-   32.962,
-   7.125,
+   29.775,
+   6.662,
    "And granting the instance its Graph permissions takes a privileged role administrator, so that step can't sit with the DBAs."
   ],
   [
-   40.087,
-   9.812,
+   36.438,
+   9.25,
    "Arc isn't the only path, but it wins because it also brings inventory, policy, updates and Defender for the host, which Devices and Endpoints covers."
   ],
   [
-   49.9,
+   45.688,
    2.237,
    "Next, the logins themselves."
   ]

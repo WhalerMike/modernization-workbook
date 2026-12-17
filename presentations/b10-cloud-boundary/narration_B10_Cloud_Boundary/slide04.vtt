@@ -1,77 +1,77 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.750
+00:00:00.100 --> 00:00:03.613
 To reason about any boundary,
 the book uses its own model.
 
 2
-00:00:03.750 --> 00:00:07.663
+00:00:03.613 --> 00:00:07.162
 A boundary is any surface across
 which four things change.
 
 3
-00:00:07.663 --> 00:00:11.149
+00:00:07.162 --> 00:00:10.762
 Telemetry: which signals
 actually arrive on your side.
 
 4
-00:00:11.149 --> 00:00:16.041
+00:00:10.762 --> 00:00:15.383
 Identity: who a claim's issuer resolves
 to, and GCC pairs with Entra ID in
 
 5
-00:00:16.041 --> 00:00:19.161
+00:00:15.383 --> 00:00:18.330
 commercial Azure, so a
 trust into a different
 
 6
-00:00:19.161 --> 00:00:22.450
+00:00:18.330 --> 00:00:21.437
 Microsoft cloud crosses
 an identity boundary.
 
 7
-00:00:22.450 --> 00:00:25.532
+00:00:21.437 --> 00:00:24.257
 Enforcement: who has to enforce a control,
 
 8
-00:00:25.532 --> 00:00:29.612
+00:00:24.257 --> 00:00:27.988
 which in GCC often means the
 agency's own measurements.
 
 9
-00:00:29.612 --> 00:00:34.150
+00:00:27.988 --> 00:00:32.663
 And provenance: whether a claim is
 still authoritative, or only derived.
 
 10
-00:00:34.150 --> 00:00:36.717
+00:00:32.663 --> 00:00:35.064
 Each of these raises
 its own kind of drift,
 
 11
-00:00:36.717 --> 00:00:41.700
+00:00:35.064 --> 00:00:39.725
 and detection for them is at different
 stages; the slide shows where each stands.
 
 12
-00:00:41.700 --> 00:00:43.650
+00:00:39.725 --> 00:00:41.812
 One more point worth holding onto.
 
 13
-00:00:43.650 --> 00:00:46.442
+00:00:41.812 --> 00:00:44.610
 FedRAMP's definition of
 federal customer data
 
 14
-00:00:46.442 --> 00:00:49.163
+00:00:44.610 --> 00:00:47.337
 excludes the telemetry
 a provider generates.
 
 15
-00:00:49.163 --> 00:00:51.676
+00:00:47.337 --> 00:00:49.924
 No certification promises you a signal.
 
 16
-00:00:51.676 --> 00:00:53.838
+00:00:49.924 --> 00:00:52.225
 Next, what changed at FedRAMP.

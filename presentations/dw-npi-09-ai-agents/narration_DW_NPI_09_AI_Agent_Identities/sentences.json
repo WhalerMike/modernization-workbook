@@ -285,8 +285,18 @@
   ],
   [
    37.763,
-   4.375,
-   "And it never turns a policy on; that waits until the feature leaves preview."
+   2.062,
+   "And it never turns a policy on."
+  ],
+  [
+   39.825,
+   7.475,
+   "A person turns on the high-risk block, once its report-only results are reviewed, because B O D twenty-five oh-one requires it."
+  ],
+  [
+   47.3,
+   3.263,
+   "The other policy waits until the feature leaves preview."
   ]
  ],
  "12": [
@@ -387,92 +397,97 @@
  ],
  "18": [
   [
-   0.05,
-   1.35,
+   0.1,
+   1.575,
    "Here's what done looks like."
   ],
   [
-   1.4,
-   3.075,
+   1.625,
+   2.763,
    "Creation is closed and the reading is recent."
   ],
   [
-   4.475,
-   7.737,
+   4.388,
+   7.638,
    "Every production agent had its handshake reviewed before it existed, with a real employee sponsor, a group, and a separate owner."
   ],
   [
-   12.213,
-   7.412,
+   12.025,
+   6.675,
    "No production blueprint holds a secret, nothing inherits every role, and no agent holds a standing directory role."
   ],
   [
-   19.625,
-   4.625,
+   18.7,
+   4.487,
    "Every sponsor transfer was confirmed on time, or handed to the orphan rule."
   ],
   [
-   24.25,
-   5.425,
-   "Both policies are report-only and reviewed, and no top-priority drift is open."
+   23.188,
+   8.238,
+   "Both policies' report-only results are reviewed, the high-risk block is on where its licenses are available, and no top-priority drift is open."
   ],
   [
-   29.675,
-   5.65,
+   31.425,
+   5.375,
    "Next, Chapter 10 brings it all together: drift and evidence for the security officer."
   ],
   [
-   35.325,
-   1.1,
+   36.8,
+   1.262,
    "Thanks for watching."
   ]
  ],
  "3": [
   [
-   0.05,
-   5.725,
+   0.1,
+   5.588,
    "Before any code, you need to know what's actually available, because the pieces are at different stages."
   ],
   [
-   5.775,
-   2.513,
+   5.638,
+   2.462,
    "The core objects are generally available."
   ],
   [
-   8.287,
-   7.975,
+   8.1,
+   7.425,
    "Conditional Access for agents and agent risk are preview, and the Graph properties for agent policies exist only in beta."
   ],
   [
-   16.262,
-   6.862,
+   15.525,
+   14.287,
+   "One preview piece is required all the same: since December 11, 2026, sis-uh's required configurations for B O D twenty-five oh-one include blocking risky A I agents, so that block goes on, report-only first."
+  ],
+  [
+   29.812,
+   6.425,
    "In this estate's G C C cloud, the documented subset is listed, mostly for delegated access."
   ],
   [
-   23.125,
-   12.838,
+   36.237,
+   11.887,
    "So the program's decision is held as data: in G C C the code reads agent identities, and where a cloud has none, it falls back to applying the same rules to service principals and managed identities."
   ]
  ],
  "13": [
   [
-   0.05,
-   4.763,
+   0.1,
+   4.325,
    "Lab 1 runs on a laptop, with Chapters 1 and 2's output in place."
   ],
   [
-   4.812,
-   9.262,
+   4.375,
+   9.1,
    "First, send Learn's samples to the fake, and read the one test that matters most: the block-all-agents policy has no exclusion for approved agents."
   ],
   [
-   14.075,
-   10.713,
+   13.475,
+   9.775,
    "Then list each task's permissions, and read the decision table for each cloud: agent mode in both the worldwide and G C C clouds, with each capability's stage."
   ],
   [
-   24.788,
-   9.875,
+   23.25,
+   8.838,
    "Then run the check in G C C. Eight A I identities, twenty-two findings, four of them top priority, and two orphan candidates for Chapter 2."
   ]
  ],
@@ -510,38 +525,38 @@
  ],
  "17": [
   [
-   0.05,
-   2.837,
+   0.1,
+   2.625,
    "Agents make every familiar danger faster."
   ],
   [
-   2.888,
-   4.7,
+   2.675,
+   4.338,
    "Open creation means whoever builds an agent becomes its sponsor and owner."
   ],
   [
-   7.588,
-   4.9,
+   7.013,
+   4.213,
    "A secret on a blueprint isn't one credential, it's every agent made from it."
   ],
   [
-   12.488,
-   5.175,
+   11.225,
+   4.312,
    "Allow-all inheritance turns one future grant into a grant to every agent."
   ],
   [
-   17.663,
-   4.025,
+   15.537,
+   3.987,
    "A sponsor who leaves unnoticed leaves an agent nobody answers for."
   ],
   [
-   21.688,
-   8.213,
-   "And preview features bring their own risks: enforcing a policy on a feature that can still change, or assuming a cloud has objects it doesn't."
+   19.525,
+   9.588,
+   "And preview features bring their own risks: enforcing a policy on a feature that can still change when nothing requires it, or assuming a cloud has objects it doesn't."
   ],
   [
-   29.9,
-   2.875,
+   29.113,
+   2.788,
    "Each danger has a guard that runs every week."
   ]
  ]

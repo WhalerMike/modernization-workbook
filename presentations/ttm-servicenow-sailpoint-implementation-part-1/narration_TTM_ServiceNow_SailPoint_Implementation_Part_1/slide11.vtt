@@ -1,71 +1,71 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.644
+00:00:00.100 --> 00:00:03.464
 The third gate connects the
 sources, then measures how far
 
 2
-00:00:03.644 --> 00:00:07.462
+00:00:03.464 --> 00:00:07.038
 the directory has drifted from
 HR before anything gets fixed.
 
 3
-00:00:07.462 --> 00:00:11.713
+00:00:07.038 --> 00:00:10.962
 Pull HR into SailPoint as the
 authoritative source, read-only.
 
 4
-00:00:11.713 --> 00:00:14.535
+00:00:10.962 --> 00:00:13.613
 Connect Entra ID through
 SailPoint's connector,
 
 5
-00:00:14.535 --> 00:00:17.851
+00:00:13.613 --> 00:00:16.726
 and Active Directory through
 its on-premises appliance.
 
 6
-00:00:17.851 --> 00:00:20.673
+00:00:16.726 --> 00:00:19.329
 Correlate everything on the employee I D.
 
 7
-00:00:20.673 --> 00:00:25.738
+00:00:19.329 --> 00:00:24.000
 Treat uncorrelated accounts as possible
 orphans, not errors to suppress.
 
 8
-00:00:25.738 --> 00:00:27.653
+00:00:24.000 --> 00:00:25.767
 Turn on native change detection,
 
 9
-00:00:27.653 --> 00:00:32.050
+00:00:25.767 --> 00:00:29.825
 which fires one event for each account
 that changed between aggregations.
 
 10
-00:00:32.050 --> 00:00:34.637
+00:00:29.825 --> 00:00:32.250
 Then run the kit's drift reconciliation.
 
 11
-00:00:34.637 --> 00:00:37.688
+00:00:32.250 --> 00:00:35.056
 It joins HR, Graph and
 SailPoint on the key,
 
 12
-00:00:37.688 --> 00:00:40.738
+00:00:35.056 --> 00:00:37.862
 and reports the workbook's drift classes.
 
 13
-00:00:40.738 --> 00:00:43.087
+00:00:37.862 --> 00:00:40.187
 File that first run as the baseline.
 
 14
-00:00:43.087 --> 00:00:46.887
+00:00:40.187 --> 00:00:43.738
 And expect a burst of high-severity
 findings in the first month.
 
 15
-00:00:46.887 --> 00:00:49.060
+00:00:43.738 --> 00:00:45.980
 That just means the
 measurement is working.

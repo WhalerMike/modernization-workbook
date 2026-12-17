@@ -107,33 +107,43 @@
  ],
  "5": [
   [
-   0.05,
-   9.275,
+   0.1,
+   9.188,
    "Microsoft supports the Intune beta A P I's, but says they're subject to more frequent change, and recommends version one point oh where it can be used."
   ],
   [
-   9.325,
-   3.138,
-   "Three things the program relies on are beta-only today."
+   9.238,
+   5.3,
+   "Three of the things the program relies on are beta-only today, and two more come from Book 5."
   ],
   [
-   12.463,
-   9.137,
+   14.537,
+   9.312,
    "The Settings Catalog: the workbook's Intune policy library is mostly Settings Catalog profiles, so exporting the library as code depends on beta."
   ],
   [
-   21.6,
-   11.275,
-   "Assignment filters: the filter list is beta, and version one point oh can't tell you which filter an assignment uses, which is why the validation kit's filter check needs its include-beta switch."
+   23.85,
+   6.825,
+   "Assignment filters: the filter list is beta, and version one point oh can't tell you which filter an assignment uses."
   ],
   [
-   32.875,
-   8.762,
+   30.675,
+   6.338,
+   "The validation kit's filter check also needs its include-beta switch, to read the Settings Catalog's assignments."
+  ],
+  [
+   37.013,
+   8.562,
    "And Autopilot profiles: version one point oh lists registrations, but the profile assignment status and the profiles themselves are beta."
   ],
   [
-   41.638,
-   7.088,
+   45.575,
+   6.575,
+   "The two more are compliance-policy settings, such as firewall and T P M, and Group Policy analytics."
+  ],
+  [
+   52.15,
+   6.487,
    "As design guidance, re-run a beta-dependent check after each beta change before you use its result as evidence."
   ]
  ],
@@ -344,268 +354,268 @@
  ],
  "13": [
   [
-   0.05,
-   1.387,
+   0.1,
+   1.6,
    "The federal requirement."
   ],
   [
-   1.438,
-   17.212,
+   1.65,
+   16.45,
    "Every control the checks evidence is in the nist special publication eight hundred fifty-three Moderate baseline: configuration baseline and settings, the component inventory, protection of information at rest and encryption on mobile devices, and flaw remediation for the OS floor."
   ],
   [
-   18.65,
-   11.975,
+   18.1,
+   10.875,
    "Through Entra I D, compliance is the device-level signal that M twenty-two oh-nine asks agencies to consider when authorizing users, and that ScubaGear's managed-device policy relies on."
   ],
   [
-   30.625,
-   3.163,
+   28.975,
+   2.95,
    "ScubaGear has no Intune baseline of its own."
   ],
   [
-   33.788,
-   9.4,
+   31.925,
+   8.637,
    "Appendix A of the Zero Trust and Assessment book has the M twenty-two oh-nine mapping, and Chapter 10 of Devices and Endpoints says what an assessor reads."
   ],
   [
-   43.188,
-   13.675,
+   40.562,
+   12.338,
    "The evidence an I S S O keeps: each check's dated output, with its evidences list and the beta label; the coverage result and the changed default; and encryption findings confirmed in Intune's own report."
   ]
  ],
  "3": [
   [
-   0.05,
-   5.45,
-   "Here's what you'll be able to do by the end of this module, which takes about eighty-five minutes with the lab."
+   0.1,
+   5.237,
+   "Here's what you'll be able to do by the end of this module, which takes about eighty-six minutes with the lab."
   ],
   [
-   5.5,
-   7.412,
+   5.287,
+   6.4,
    "You'll name the Graph A P I, least-privileged permission and stage for each of the workbook's device evidence questions."
   ],
   [
-   12.912,
-   3.8,
-   "You'll explain which three things the program relies on are beta-only."
+   11.688,
+   3.712,
+   "You'll explain which of the things the program relies on are beta-only."
   ],
   [
-   16.712,
-   6.388,
+   15.4,
+   5.912,
    "You'll read managed devices and per-policy compliance status, including why the checks join on device name."
   ],
   [
-   23.1,
-   4.275,
+   21.312,
+   4.075,
    "You'll keep remote actions and export jobs out of a read-only collector."
   ],
   [
-   27.375,
-   4.925,
+   25.387,
+   4.938,
    "And you'll say why G C C follows commercial Intune, and run the five checks."
   ],
   [
-   32.3,
-   4.125,
+   30.325,
+   4.162,
    "You need Module 1, and Module 2 for the Conditional Access side."
   ],
   [
-   36.425,
-   4.638,
+   34.487,
+   4.6,
    "Lab 2 needs a test tenant with an Intune license and a few test devices."
   ]
  ],
  "10": [
   [
-   0.05,
-   0.725,
+   0.1,
+   0.887,
    "Try it."
   ],
   [
-   0.775,
-   6.925,
+   0.938,
+   5.812,
    "Lab 1 runs each check against a fictional fleet of nine devices and six Autopilot registrations."
   ],
   [
-   7.7,
-   2.462,
+   6.75,
+   2.3,
    "Here's step two, compliance coverage."
   ],
   [
-   10.162,
-   7.737,
+   9.05,
+   7.5,
    "Two policies reach no device: the kiosk policy has only an exclusion, and an old Mac pilot has no assignment at all."
   ],
   [
-   17.9,
-   7.812,
+   16.55,
+   7.713,
    "Two devices, a kiosk and a Mac, have no policy reporting on them, so with the tenant's default setting they count as compliant."
   ],
   [
-   25.712,
-   8.662,
+   24.262,
+   8.0,
    "And W S zero zero zero two is flagged as ambiguous: two devices share that name, so a status row could belong to either."
   ],
   [
-   34.375,
-   6.287,
+   32.263,
+   6.0,
    "Step five reads Autopilot profile assignment, which is only in beta, and the result says so."
   ],
   [
-   40.663,
-   10.912,
+   38.263,
+   10.238,
    "Of six registrations, two are assigned in sync and four aren't: one out of sync, one failed on hardware requirements, one not assigned, and one pending with no group tag."
   ],
   [
-   51.575,
-   6.9,
+   48.5,
+   6.412,
    "The lab repeats two checks in PowerShell, with the same results, and the Intune tests pass: seventeen."
   ]
  ],
  "12": [
   [
-   0.05,
-   1.312,
+   0.1,
+   1.387,
    "Where are agencies?"
   ],
   [
-   1.363,
-   12.537,
+   1.438,
+   12.125,
    "The agency the workbook's device plan describes manages Windows with Group Policy, and often Configuration Manager, and is moving the fleet to Intune in a Microsoft 365 G C C tenant."
   ],
   [
-   13.9,
+   13.562,
    7.963,
    "During the move some devices have no compliance policy, the tenant-wide default may still mark them compliant, and stale records pile up."
   ],
   [
-   21.863,
-   7.537,
+   21.525,
+   7.05,
    "G C C has no separate Intune instance: it uses the commercial Intune service, and the worldwide Graph endpoint."
   ],
   [
-   29.4,
-   7.438,
+   28.575,
+   6.575,
    "The Intune feature gaps a G C C tenant does have are the subject of the Devices and Endpoints book's Chapter 10."
   ],
   [
-   36.837,
-   5.25,
+   35.15,
+   5.062,
    "For example, Windows Update for Business reports don't meet G C C requirements."
   ],
   [
-   42.087,
-   8.6,
+   40.212,
+   7.925,
    "The interim paths, which are design guidance: run compliance coverage until it lists nothing, then change the tenant's default to not compliant."
   ],
   [
-   50.688,
-   8.312,
+   48.138,
+   8.3,
    "Devices still on Group Policy or Configuration Manager aren't in Intune yet, so track them with the validation kit's platform inventory."
   ],
   [
-   59.0,
-   5.1,
+   56.438,
+   4.875,
    "And label the Settings Catalog export as beta, and re-run it after a beta change."
   ]
  ],
  "14": [
   [
-   0.05,
-   1.975,
+   0.1,
+   2.05,
    "Check yourself with two questions."
   ],
   [
-   2.025,
-   4.5,
+   2.1,
+   4.45,
    "First: a compliance policy's only assignment is an exclusion group."
   ],
   [
-   6.525,
-   1.3,
+   6.55,
+   1.413,
    "Which check reports it?"
   ],
   [
-   7.825,
-   2.625,
+   7.963,
+   2.513,
    "The answer is b, compliance coverage."
   ],
   [
-   10.45,
-   6.662,
+   10.475,
+   6.213,
    "A policy with only exclusions reaches no device, and by default an unassigned device counts as compliant."
   ],
   [
-   17.113,
-   2.788,
+   16.688,
+   2.725,
    "Second: which of these is beta-only today?"
   ],
   [
-   19.9,
-   5.875,
+   19.413,
+   5.737,
    "The answer is c: reading an Autopilot registration's deployment profile assignment status."
   ],
   [
-   25.775,
-   7.375,
+   25.15,
+   7.125,
    "The profile assignment status, the profiles themselves, the Settings Catalog and assignment filters are all beta-only."
   ],
   [
-   33.15,
-   4.8,
+   32.275,
+   4.275,
    "The module page has two more questions, each linked to the unit that answers it."
   ]
  ],
  "15": [
   [
-   0.05,
-   0.825,
+   0.1,
+   1.025,
    "To sum up."
   ],
   [
-   0.875,
-   7.625,
+   1.075,
+   6.588,
    "You mapped the workbook's device evidence questions to Intune A P I's, their least-privileged permissions and their stage."
   ],
   [
-   8.5,
-   3.575,
-   "You learned which three things the program relies on are beta-only."
+   7.662,
+   3.5,
+   "You learned which of the things the program relies on are beta-only."
   ],
   [
-   12.075,
-   5.125,
+   11.162,
+   5.188,
    "You read managed devices and compliance status, and saw why the checks join on device name."
   ],
   [
-   17.2,
-   3.65,
+   16.35,
+   3.55,
    "You kept remote actions and export jobs out of the collector."
   ],
   [
-   20.85,
-   3.6,
+   19.9,
+   3.575,
    "And you ran the five checks, and saw which one depends on beta."
   ],
   [
-   24.45,
-   5.263,
+   23.475,
+   5.1,
    "To put the checks on a schedule, go to the Intune track implementation guide's Gate 6."
   ],
   [
-   29.712,
-   7.763,
+   28.575,
+   7.562,
    "Next is Module 4, Azure Arc through Azure Resource Manager and Resource Graph, which leaves Graph for the server estate."
   ],
   [
-   37.475,
-   7.125,
+   36.138,
+   6.75,
    "With it, the Microsoft Automation learning path has four modules, about five hours and fifty-five minutes in all."
   ],
   [
-   44.6,
-   4.162,
+   42.888,
+   3.875,
    "Modules on Teams, and on monitoring and evidence, are planned."
   ]
  ]

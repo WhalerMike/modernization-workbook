@@ -1332,316 +1332,316 @@ they come back on the next sync.
 Quarterly reviews close the loop.
 
 276
-00:19:06.730 --> 00:19:10.455
+00:19:06.780 --> 00:19:10.367
 Authentication modernization starts
 from the federal requirement.
 
 277
-00:19:10.455 --> 00:19:14.791
+00:19:10.367 --> 00:19:14.125
 OMB M-22-09 requires
 phishing-resistant MFA,
 
 278
-00:19:14.791 --> 00:19:19.680
+00:19:14.125 --> 00:19:18.418
 and an end to methods like SMS and
 voice codes for routine access.
 
 279
-00:19:19.680 --> 00:19:23.320
+00:19:18.418 --> 00:19:21.855
 Its targets were set for
 the end of fiscal year 2024,
 
 280
-00:19:23.320 --> 00:19:26.180
+00:19:21.855 --> 00:19:24.556
 so these are requirements now, not goals.
 
 281
-00:19:26.180 --> 00:19:27.930
+00:19:24.556 --> 00:19:26.280
 That reorders the roadmap.
 
 282
-00:19:27.930 --> 00:19:33.285
+00:19:26.280 --> 00:19:31.616
 Older plans put smart cards last, but a
 federal workforce already carries PIV cards,
 
 283
-00:19:33.285 --> 00:19:38.717
+00:19:31.616 --> 00:19:37.030
 so certificate-based authentication straight
 against Entra ID is the fastest path.
 
 284
-00:19:38.717 --> 00:19:44.163
+00:19:37.030 --> 00:19:42.021
 The program goes in four phases: privileged
 accounts first, then every card holder,
 
 285
-00:19:44.163 --> 00:19:49.368
+00:19:42.021 --> 00:19:46.792
 then managed Windows devices on Windows
 Hello, then everyone else on passkeys.
 
 286
-00:19:49.368 --> 00:19:53.195
+00:19:46.792 --> 00:19:50.188
 Then the legacy cutoff: find
 the remaining legacy sign-ins,
 
 287
-00:19:53.195 --> 00:19:58.381
+00:19:50.188 --> 00:19:54.380
 move them, block them, and watch for
 thirty days until there are none.
 
 288
-00:20:02.450 --> 00:20:05.956
+00:19:58.130 --> 00:20:01.636
 The migration runs in eleven
 phases, zero through ten,
 
 289
-00:20:05.956 --> 00:20:10.975
+00:20:01.636 --> 00:20:06.655
 and each one starts only when the previous
 one's validation criteria are met.
 
 290
-00:20:10.975 --> 00:20:13.750
+00:20:06.655 --> 00:20:09.430
 Every phase also has a rollback procedure.
 
 291
-00:20:13.750 --> 00:20:17.552
+00:20:09.430 --> 00:20:13.232
 The durations are planning
 estimates, not measured results,
 
 292
-00:20:17.552 --> 00:20:20.138
+00:20:13.232 --> 00:20:15.818
 and the total runs forty to seventy weeks.
 
 293
-00:20:20.138 --> 00:20:23.448
+00:20:15.818 --> 00:20:19.128
 It starts with the assessment,
 then the sync deployment,
 
 294
-00:20:23.448 --> 00:20:26.326
+00:20:19.128 --> 00:20:22.006
 with object counts matching
 within one percent.
 
 295
-00:20:26.326 --> 00:20:29.199
+00:20:22.006 --> 00:20:24.879
 Then sign-in, groups,
 service accounts and PIM,
 
 296
-00:20:29.199 --> 00:20:34.325
+00:20:24.879 --> 00:20:30.005
 which ends with no permanent admin
 assignments except the emergency accounts.
 
 297
-00:20:34.325 --> 00:20:37.705
+00:20:30.005 --> 00:20:33.385
 Conditional Access is
 enforced only after MFA
 
 298
-00:20:37.705 --> 00:20:42.125
+00:20:33.385 --> 00:20:37.805
 registration passes ninety-five
 percent in each population.
 
 299
-00:20:42.125 --> 00:20:47.119
+00:20:37.805 --> 00:20:42.799
 Then come the phishing-resistant roadmap,
 the legacy cutoff, retiring federation,
 
 300
-00:20:47.119 --> 00:20:52.550
+00:20:42.799 --> 00:20:48.230
 and finally steady-state governance, with
 the operations runbook committed to Git.
 
 301
-00:20:56.300 --> 00:21:02.062
+00:20:51.980 --> 00:20:57.742
 Proving it starts with logs, because Entra
 ID keeps them only briefly: seven days
 
 302
-00:21:02.062 --> 00:21:07.388
+00:20:57.742 --> 00:21:03.068
 on the free tier, thirty on P1 or P2,
 and upgrading doesn't recover older data.
 
 303
-00:21:07.388 --> 00:21:10.993
+00:21:03.068 --> 00:21:06.673
 So stream everything to Log
 Analytics and keep sign-in
 
 304
-00:21:10.993 --> 00:21:14.199
+00:21:06.673 --> 00:21:09.879
 and audit logs for three
 hundred sixty-five days.
 
 305
-00:21:14.199 --> 00:21:18.538
+00:21:09.879 --> 00:21:14.218
 On top of that, scheduled detections
 watch for things like stale accounts,
 
 306
-00:21:18.538 --> 00:21:22.663
+00:21:14.218 --> 00:21:18.343
 late-night privileged activations,
 and any emergency account sign-in.
 
 307
-00:21:22.663 --> 00:21:27.893
+00:21:18.343 --> 00:21:23.573
 For compliance, the controls map to
 FedRAMP 20x Key Security Indicators,
 
 308
-00:21:27.893 --> 00:21:32.225
+00:21:23.573 --> 00:21:27.905
 evidenced by the workflows, reviews
 and PIM you've already built.
 
 309
-00:21:32.225 --> 00:21:33.862
+00:21:27.905 --> 00:21:29.542
 And drift lives in Git.
 
 310
-00:21:33.862 --> 00:21:38.357
+00:21:29.542 --> 00:21:34.037
 A weekly scan compares against a baseline
 and opens an issue with the diff,
 
 311
-00:21:38.357 --> 00:21:42.262
+00:21:34.037 --> 00:21:37.942
 and each finding is fixed at the
 source, never by editing the copy.
 
 312
-00:21:42.262 --> 00:21:47.210
+00:21:37.942 --> 00:21:42.890
 Today that covers user additions
 and removals; the rest is planned.
 
 313
-00:21:50.960 --> 00:21:54.967
+00:21:46.640 --> 00:21:50.647
 Chapter 11 puts it all together
 on one representative estate.
 
 314
-00:21:54.967 --> 00:21:59.508
+00:21:50.647 --> 00:21:55.188
 It's a composite, not a real engagement,
 and the counts are illustrative.
 
 315
-00:21:59.508 --> 00:22:03.639
+00:21:55.188 --> 00:21:59.319
 Picture about fifty thousand
 users in two forests,
 
 316
-00:22:03.639 --> 00:22:10.049
+00:21:59.319 --> 00:22:05.729
 joined by a forest trust nobody documented
 or owns, moving to Microsoft 365 GCC.
 
 317
-00:22:10.049 --> 00:22:12.833
+00:22:05.729 --> 00:22:08.513
 There are five phases, and
 each ends with a signed
 
 318
-00:22:12.833 --> 00:22:15.518
+00:22:08.513 --> 00:22:11.198
 readiness bundle that
 the next one starts from.
 
 319
-00:22:15.518 --> 00:22:20.720
+00:22:11.198 --> 00:22:16.400
 Discovery finds about four hundred
 accounts with service principal names, and
 
 320
-00:22:20.720 --> 00:22:26.332
+00:22:16.400 --> 00:22:22.012
 every SQL Server one is captured, because
 a missing one silently falls back to NTLM.
 
 321
-00:22:26.332 --> 00:22:30.126
+00:22:22.012 --> 00:22:25.806
 Normalizing resolves a clash
 between two Operations OUs
 
 322
-00:22:30.126 --> 00:22:33.686
+00:22:25.806 --> 00:22:29.366
 in an organizational registry,
 not by renaming groups.
 
 323
-00:22:33.686 --> 00:22:37.083
+00:22:29.366 --> 00:22:32.763
 Mapping finds four adapters
 that carry the risk,
 
 324
-00:22:37.083 --> 00:22:40.479
+00:22:32.763 --> 00:22:36.159
 including PKI and RADIUS,
 which move in lockstep.
 
 325
-00:22:40.479 --> 00:22:45.040
+00:22:36.159 --> 00:22:40.720
 Then migration and validation,
 with every operation recorded.
 
 326
-00:22:48.790 --> 00:22:50.703
+00:22:44.470 --> 00:22:46.383
 Last, what all this produces.
 
 327
-00:22:50.703 --> 00:22:54.738
+00:22:46.383 --> 00:22:50.418
 During migration, the program
 classifies drift into five kinds,
 
 328
-00:22:54.738 --> 00:22:59.078
+00:22:50.418 --> 00:22:54.758
 and it's honest about maturity: two
 are detected automatically today,
 
 329
-00:22:59.078 --> 00:23:03.190
+00:22:54.758 --> 00:22:58.870
 one partly, and two still rely on
 people reviewing the assessment.
 
 330
-00:23:03.190 --> 00:23:08.350
+00:22:58.870 --> 00:23:04.030
 From Phase 2 on, the agency can produce
 an evidence bundle at any time, with the
 
 331
-00:23:08.350 --> 00:23:11.053
+00:23:04.030 --> 00:23:06.733
 readiness bundles, the SPN inventories,
 
 332
-00:23:11.053 --> 00:23:14.165
+00:23:06.733 --> 00:23:09.845
 the provenance chain
 and every drift finding.
 
 333
-00:23:14.165 --> 00:23:18.431
+00:23:09.845 --> 00:23:14.111
 It goes to the security control
 assessor and the authorizing official
 
 334
-00:23:18.431 --> 00:23:22.190
+00:23:14.111 --> 00:23:17.870
 as the work happens, not assembled
 over most of a year afterward.
 
 335
-00:23:22.190 --> 00:23:24.103
+00:23:17.870 --> 00:23:19.783
 And it belongs to the agency.
 
 336
-00:23:24.103 --> 00:23:27.040
+00:23:19.783 --> 00:23:22.720
 When the integrator
 leaves, the evidence stays.
 
 337
-00:23:27.040 --> 00:23:32.645
+00:23:22.720 --> 00:23:28.325
 So, from Monday: start read-only
 discovery, keep the access request narrow,
 
 338
-00:23:32.645 --> 00:23:36.102
+00:23:28.325 --> 00:23:31.782
 make every run evidence,
 and gate every phase.
 
 339
-00:23:36.102 --> 00:23:38.927
+00:23:31.782 --> 00:23:34.607
 HR-Driven Identity picks up next.
 
 340
-00:23:38.927 --> 00:23:39.740
+00:23:34.607 --> 00:23:35.420
 Thank you.

@@ -1,56 +1,56 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.838
+00:00:00.100 --> 00:00:02.811
 Here's what you'll be able to
 do by the end of this module,
 
 2
-00:00:02.838 --> 00:00:05.500
-which takes about eighty-five
+00:00:02.811 --> 00:00:05.337
+which takes about eighty-six
 minutes with the lab.
 
 3
-00:00:05.500 --> 00:00:09.168
+00:00:05.337 --> 00:00:08.454
 You'll name the Graph API,
 least-privileged permission and
 
 4
-00:00:09.168 --> 00:00:12.912
+00:00:08.454 --> 00:00:11.687
 stage for each of the workbook's
 device evidence questions.
 
 5
-00:00:12.912 --> 00:00:16.712
-You'll explain which three things
+00:00:11.687 --> 00:00:15.400
+You'll explain which of the things
 the program relies on are beta-only.
 
 6
-00:00:16.712 --> 00:00:20.414
+00:00:15.400 --> 00:00:18.826
 You'll read managed devices and
 per-policy compliance status,
 
 7
-00:00:20.414 --> 00:00:23.100
+00:00:18.826 --> 00:00:21.312
 including why the checks
 join on device name.
 
 8
-00:00:23.100 --> 00:00:27.375
+00:00:21.312 --> 00:00:25.387
 You'll keep remote actions and export
 jobs out of a read-only collector.
 
 9
-00:00:27.375 --> 00:00:32.300
+00:00:25.387 --> 00:00:30.325
 And you'll say why GCC follows commercial
 Intune, and run the five checks.
 
 10
-00:00:32.300 --> 00:00:36.425
+00:00:30.325 --> 00:00:34.487
 You need Module 1, and Module 2
 for the Conditional Access side.
 
 11
-00:00:36.425 --> 00:00:41.520
+00:00:34.487 --> 00:00:39.100
 Lab 2 needs a test tenant with an
 Intune license and a few test devices.

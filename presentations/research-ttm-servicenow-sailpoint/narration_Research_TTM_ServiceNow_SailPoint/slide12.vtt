@@ -1,59 +1,59 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.387
+00:00:00.100 --> 00:00:03.025
 Federal availability is
 where you need the most care.
 
 2
-00:00:03.387 --> 00:00:09.450
+00:00:03.025 --> 00:00:08.375
 For a Microsoft 365 GCC tenant, the
 worldwide Graph endpoints apply.
 
 3
-00:00:09.450 --> 00:00:13.447
+00:00:08.375 --> 00:00:12.066
 ServiceNow's Entra spoke fits
 GCC through its default endpoint,
 
 4
-00:00:13.447 --> 00:00:16.312
+00:00:12.066 --> 00:00:14.713
 and it needs an Integration
 Hub subscription.
 
 5
-00:00:16.312 --> 00:00:20.962
+00:00:14.713 --> 00:00:18.851
 SailPoint's ServiceNow apps aren't
 confirmed in ServiceNow's government Store.
 
 6
-00:00:20.962 --> 00:00:22.549
+00:00:18.851 --> 00:00:20.350
 Then three cautions.
 
 7
-00:00:22.549 --> 00:00:26.317
+00:00:20.350 --> 00:00:23.888
 SailPoint's cloud connectors call
 Graph from SailPoint's cloud,
 
 8
-00:00:26.317 --> 00:00:30.227
+00:00:23.888 --> 00:00:27.559
 and only Active Directory runs
 through its on-premises appliance,
 
 9
-00:00:30.227 --> 00:00:33.212
+00:00:27.559 --> 00:00:30.362
 so record which actions run
 from the vendor's cloud.
 
 10
-00:00:33.212 --> 00:00:38.212
+00:00:30.362 --> 00:00:34.626
 A vendor's MFA feature isn't a help
 desk reset with identity proofing.
 
 11
-00:00:38.212 --> 00:00:42.475
+00:00:34.626 --> 00:00:38.775
 And confirm what's in the FedRAMP
 environment before relying on any of it.
 
 12
-00:00:42.475 --> 00:00:43.750
+00:00:38.775 --> 00:00:40.320
 So, what's next?

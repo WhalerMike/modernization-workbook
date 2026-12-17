@@ -533,71 +533,71 @@
  ],
  "3": [
   [
-   0.05,
-   1.363,
+   0.1,
+   1.812,
    "Next, which cloud."
   ],
   [
-   1.413,
-   3.663,
+   1.863,
+   3.6,
    "This chapter talks to two services, so it needs two hosts."
   ],
   [
-   5.075,
-   8.938,
+   5.463,
+   8.275,
    "The policy and application calls go to Microsoft Graph, and for a G C C tenant like this estate's, that's the worldwide Graph endpoint."
   ],
   [
-   14.012,
-   8.2,
+   13.738,
+   7.638,
    "The certificates liv in Key Vault, and because G C C's estate uses commercial Azure, the vault sits on the commercial vault domain."
   ],
   [
-   22.212,
-   5.25,
+   21.375,
+   5.125,
    "Every policy page the chapter calls lists the global service that G C C uses."
   ],
   [
-   27.462,
-   4.612,
+   26.5,
+   4.625,
    "The code never guesses: you pass the cloud, and it builds both hosts from it."
   ]
  ],
  "15": [
   [
-   0.05,
-   3.362,
+   0.1,
+   3.337,
    "The rotation plan is where the design becomes concrete."
   ],
   [
-   3.413,
-   3.0,
+   3.388,
+   3.075,
    "Each fictional app is at a different point in its life."
   ],
   [
-   6.412,
-   3.925,
+   6.463,
+   3.8,
    "One is due and freshly approved, so it's renewed in Key Vault."
   ],
   [
-   10.338,
-   5.237,
+   10.262,
+   4.925,
    "One was already renewed by the vault, so the new certificate is attached beside the old."
   ],
   [
-   15.575,
-   4.875,
+   15.188,
+   4.713,
    "One has been verified and has finished its overlap, so its old certificate goes."
   ],
   [
-   20.45,
-   4.25,
+   19.9,
+   3.862,
    "And three apps still use secrets, which are flagged for replacement."
   ],
   [
-   24.7,
-   4.938,
-   "Apply it to the fake, run the full suite, and five hundred eleven tests pass."
+   23.762,
+   5.287,
+   "Apply it to the fake, run the full suite, and five hundred sixty-seven tests pass."
   ]
  ]
 }

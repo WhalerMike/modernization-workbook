@@ -1,46 +1,46 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.375
+00:00:00.100 --> 00:00:03.550
 The verified facts, all
 read on November first.
 
 2
-00:00:03.375 --> 00:00:08.656
+00:00:03.550 --> 00:00:08.529
 The CRL limits are generally available:
 twenty megabytes for interactive sign-in,
 
 3
-00:00:08.656 --> 00:00:11.762
+00:00:08.529 --> 00:00:11.487
 a ten-second download, and
 a larger service limit.
 
 4
-00:00:11.762 --> 00:00:15.499
+00:00:11.487 --> 00:00:14.776
 Entra checks CRLs up to
 ten CAs toward the root.
 
 5
-00:00:15.499 --> 00:00:20.156
+00:00:14.776 --> 00:00:19.406
 The trust store, the certificate method,
 the strengths and the Conditional Access
 
 6
-00:00:20.156 --> 00:00:24.675
+00:00:19.406 --> 00:00:23.900
 policies are all in Graph version one point
 oh, with the permissions you just saw.
 
 7
-00:00:24.675 --> 00:00:27.467
+00:00:23.900 --> 00:00:26.546
 The certificate method's
 bindings include the
 
 8
-00:00:27.467 --> 00:00:30.188
+00:00:26.546 --> 00:00:29.125
 low-affinity principal
 name and email fields.
 
 9
-00:00:30.188 --> 00:00:34.680
+00:00:29.125 --> 00:00:33.290
 And both features are part of the
 commercial service G C C uses.

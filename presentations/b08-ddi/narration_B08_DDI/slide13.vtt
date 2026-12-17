@@ -1,78 +1,78 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.925
+00:00:00.100 --> 00:00:02.857
 Choose the platform on
 the evidence it produces
 
 2
-00:00:02.925 --> 00:00:05.225
+00:00:02.857 --> 00:00:05.063
 for your own boundary, not on a brochure.
 
 3
-00:00:05.225 --> 00:00:08.295
+00:00:05.063 --> 00:00:07.910
 Commercial DDI pricing
 is quoted per agency,
 
 4
-00:00:08.295 --> 00:00:11.200
+00:00:07.910 --> 00:00:10.651
 so get every quote on
 the same assumptions.
 
 5
-00:00:11.200 --> 00:00:15.762
+00:00:10.651 --> 00:00:14.725
 The cloud-native pieces have public
 prices and show up in every model.
 
 6
-00:00:15.762 --> 00:00:21.138
+00:00:14.725 --> 00:00:19.984
 As one example, a hub with one inbound
 and one outbound Azure resolver endpoint
 
 7
-00:00:21.138 --> 00:00:26.100
+00:00:19.984 --> 00:00:24.838
 costs about 362 dollars a month per
 region, and a second region doubles it.
 
 8
-00:00:26.100 --> 00:00:30.587
+00:00:24.838 --> 00:00:29.262
 Remember that authorization belongs
 to a specific offering, not a vendor.
 
 9
-00:00:30.587 --> 00:00:33.669
+00:00:29.262 --> 00:00:32.271
 The slide shows which DDI
 offerings have a FedRAMP
 
 10
-00:00:33.669 --> 00:00:37.412
+00:00:32.271 --> 00:00:35.924
 authorization and which run
 inside the agency's own boundary.
 
 11
-00:00:37.412 --> 00:00:40.650
+00:00:35.924 --> 00:00:39.213
 And a Moderate authorization
 doesn't cover High systems.
 
 12
-00:00:40.650 --> 00:00:42.513
+00:00:39.213 --> 00:00:41.024
 Some risk remains either way.
 
 13
-00:00:42.513 --> 00:00:45.625
+00:00:41.024 --> 00:00:43.900
 Sync lag becomes the new
 source of divergence.
 
 14
-00:00:45.625 --> 00:00:49.650
+00:00:43.900 --> 00:00:47.712
 A management outage blocks changes,
 though resolution keeps working.
 
 15
-00:00:49.650 --> 00:00:55.163
+00:00:47.712 --> 00:00:53.062
 And encrypted DNS bypass stays possible
 where endpoint controls are incomplete.
 
 16
-00:00:55.163 --> 00:00:57.288
+00:00:53.062 --> 00:00:54.624
 So, the decisions.

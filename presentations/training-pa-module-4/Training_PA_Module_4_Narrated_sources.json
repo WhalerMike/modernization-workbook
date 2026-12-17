@@ -45,6 +45,20 @@
  },
  {
   "slide": 7,
+  "title": "The alert check: PA-PIM-10 to PA-PIM-13",
+  "links": [
+   {
+    "text": "Chapter 04",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/project-plans/developer-workbooks/privileged-access/04-pim-for-entra-roles-as-code.html"
+   },
+   {
+    "text": "CISA BOD 25-01",
+    "url": "https://whalermike.github.io/modernization-workbook/docs/reference/source-register.html#bod-25-01"
+   }
+  ]
+ },
+ {
+  "slide": 8,
   "title": "Converting a standing assignment, in order",
   "links": [
    {
@@ -54,7 +68,7 @@
   ]
  },
  {
-  "slide": 8,
+  "slide": 9,
   "title": "Try it: Learn's samples, and each task's permissions",
   "links": [
    {
@@ -64,7 +78,7 @@
   ]
  },
  {
-  "slide": 13,
+  "slide": 14,
   "title": "The federal requirement and the evidence for Module 4",
   "links": [
    {

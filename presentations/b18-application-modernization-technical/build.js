@@ -191,7 +191,7 @@ endModule("Orientation");
   notes(s,
 `Module 1: the portfolio and the triage. Before anyone picks a framework or a database, every application needs a decision about what it becomes. In a portfolio of thousands that can't be a study per application; a three-month assessment of each would outlast most of them.
 
-So: why the application is the unit of decision, and the six dispositions with the vendor vocabularies they line up with; the six criteria and where their data already lives; the two axes and the confidence flags; the seven-rule decision table; and the owner review, decision record and calibration that keep it honest.`,
+So: why the application is the unit of decision, and the six dispositions with the vendor vocabularies they line up with; the six criteria and where their data already lives; the two axes and the confidence flags; the seven-rule decision table; and the owner review, triage record and calibration that keep it honest.`,
   "Book 18, Chapter 01 — A Portfolio, Not a Rewrite; Chapter 02 — Triaging the Portfolio.");
 }
 
@@ -275,10 +275,10 @@ And keep it honest by scoring what's measured before what's believed. Utilizatio
 
 // ================================================================== 7 Decision table
 {
-  const s = content(P1, "The decision table: seven rules, first match wins");
+  const s = content(P1, "The decision table: six rules in order, then an override");
   tag(s, "How");
   const tb = table(s, "Rules", 1.5, [0.55, 6.0, 2.35, 3.25], ["#", "Condition", "Proposed disposition", "Why"], [
-    ["1", "Mission value low (≤ 2), or a commercial or shared service already provides the function", "Retire", "Cheapest outcome; A-130 prefers existing alternatives"],
+    ["1", "Mission value low (≤ 2) and technical health not high (< 4), or a commercial or shared service already provides the function", "Retire", "Cheapest outcome; A-130 prefers existing alternatives"],
     ["2", "Technical health high (≥ 4) and no platform exit is forcing a move", "Retain, with a review date", "Don't spend on what works and is supported"],
     ["3", "Technical health high, but the hosting platform is being exited", "Rehost", "The application is sound; only its location changes"],
     ["4", "Code sound (condition and skills ≥ 3), but platform, runtime or database unsupported or costly", "Replatform", "Fix what is broken, keep what works"],
@@ -290,9 +290,9 @@ And keep it honest by scoring what's measured before what's believed. Utilizatio
     "most applications get a disposition from rules 1 to 4 for the cost of scoring; deep study goes to the dozens that need it.");
   sources(s, "Sources: Book 18, Ch 02 (the rubric, thresholds and rules are program design); OMB Circular A-130 §5.a(3)(c)–(d). Book 18, Ch 02.");
   notes(s,
-`The decision table turns scores into a proposed disposition. The rules run in order and the first match wins, which is what keeps the cheapest disposition winning.
+`The decision table turns scores into a proposed disposition. Rules 1 to 6 run in order and the first match wins, which is what keeps the cheapest disposition winning. Rule 7 is checked afterward, against the disposition they proposed.
 
-Rule 1: mission value 2 or below, or a commercial or shared service already provides the function: retire. Rule 2: technical health 4 or above and no platform exit forcing a move: retain, with a review date. Rule 3: healthy, but the hosting platform is being exited: rehost. Rule 4: the code is sound, condition and skills both 3 or above, but the platform, runtime or database is unsupported or costly: replatform.
+Rule 1: mission value 2 or below and technical health below 4, or a commercial or shared service already provides the function: retire. Low value with high health falls to rule 2, with a review date at which retirement is reconsidered. Rule 2: technical health 4 or above and no platform exit forcing a move: retain, with a review date. Rule 3: healthy, but the hosting platform is being exited: rehost. Rule 4: the code is sound, condition and skills both 3 or above, but the platform, runtime or database is unsupported or costly: replatform.
 
 Rule 5: mission value high, the code hard to change or staff, and the application can be intercepted behind an interface: refactor, because incremental replacement keeps the mission running. Rule 6: high value and the code can't be salvaged, or requirements have outgrown it: rebuild, still in increments, and only after rules 1 to 5 are ruled out.
 
@@ -304,10 +304,10 @@ One more discipline: don't let the rubric pick the technology. The disposition s
 
 // ================================================================== 8 Owner review and record
 {
-  const s = content(P1, "Owner review, the decision record and calibration");
+  const s = content(P1, "Owner review, the triage record and calibration");
   tag(s, "Who");
   img(s, "ch02-triage-funnel", 0.6, 1.5, 6.6, 4.95);
-  const a = panel(s, "Record", 7.45, 1.5, 5.3, null, HEX.teal, HEX.tealTint, "THE DECISION RECORD (PROGRAM DESIGN)", null, [
+  const a = panel(s, "Record", 7.45, 1.5, 5.3, null, HEX.teal, HEX.tealTint, "THE TRIAGE RECORD (PROGRAM DESIGN)", null, [
     "The disposition, the six scores and their confidence flags",
     "The rule that produced it, the owner's agreement and a review date",
     "A contested score is corrected with evidence, not argued around",
@@ -324,7 +324,7 @@ One more discipline: don't let the rubric pick the technology. The disposition s
 
 Owner review works like this. The proposed disposition goes to the application owner for a fixed window; where the application is an authorized system, the system owner owns its compliance, and the two may be the same person. The application owner can agree, or contest with evidence, and a contested score is corrected, not argued around.
 
-The decision record holds the disposition, the six scores and their confidence flags, the rule that produced the disposition, the owner's agreement and a review date. It's the artifact the enterprise architecture's transition plan, the capital planning process and an auditor will all ask for, and Chapter 07 places it under the architecture review board as Gate 1.
+The triage record holds the disposition, the six scores and their confidence flags, the rule that produced the disposition, the owner's agreement and a review date. It's the artifact the enterprise architecture's transition plan, the capital planning process and an auditor will all ask for, and Chapter 07 places it under the architecture review board as Gate 1.
 
 Calibration comes first. Before the rubric touches the portfolio, run it on a pilot set of thirty to fifty applications experienced architects already know well, and compare answers. Where they disagree, the weights or thresholds change, not the architects' judgment of those applications. Repeat it after the first wave, when there are real costs for each disposition.
 

@@ -6,61 +6,66 @@ This is where scores become
 a proposed decision.
 
 2
-00:00:02.837 --> 00:00:05.781
-Seven rules run in order,
+00:00:02.837 --> 00:00:05.686
+Six rules run in order,
 and the first match wins,
 
 3
-00:00:05.781 --> 00:00:08.176
+00:00:05.686 --> 00:00:08.126
 which keeps the cheapest answer on top.
 
 4
-00:00:08.176 --> 00:00:11.922
+00:00:08.126 --> 00:00:11.872
 Retire, retain, rehost
 and replatform come first,
 
 5
-00:00:11.922 --> 00:00:14.638
+00:00:11.872 --> 00:00:14.588
 and only then refactor and rebuild.
 
 6
-00:00:14.638 --> 00:00:17.312
-The seventh rule is what
-makes this work at scale.
+00:00:14.588 --> 00:00:17.382
+Then a seventh rule is
+checked against that result,
 
 7
-00:00:17.312 --> 00:00:19.737
-High-impact systems headed for a rewrite,
+00:00:17.382 --> 00:00:20.176
+as an override, and it's what
+makes this work at scale.
 
 8
-00:00:19.737 --> 00:00:22.876
+00:00:20.176 --> 00:00:22.600
+High-impact systems headed for a rewrite,
+
+9
+00:00:22.600 --> 00:00:25.739
 high-impact systems with
 open dependency questions,
 
-9
-00:00:22.876 --> 00:00:26.942
+10
+00:00:25.739 --> 00:00:29.805
 applications that hold a master
 record with many outside exchanges,
 
-10
-00:00:26.942 --> 00:00:29.724
+11
+00:00:29.805 --> 00:00:32.587
 and anything an owner
 disputes, get a deep study.
 
-11
-00:00:29.724 --> 00:00:32.687
+12
+00:00:32.587 --> 00:00:35.549
 Everything else gets a decision
 for the cost of scoring.
 
-12
-00:00:32.687 --> 00:00:35.201
+13
+00:00:35.549 --> 00:00:38.062
 So thousands of applications get decided,
 
-13
-00:00:35.201 --> 00:00:37.713
+14
+00:00:38.062 --> 00:00:40.575
 and the real analysis
 goes where it counts.
 
-14
-00:00:37.713 --> 00:00:40.010
+15
+00:00:40.575 --> 00:00:42.860
 Next, the people who confirm it.

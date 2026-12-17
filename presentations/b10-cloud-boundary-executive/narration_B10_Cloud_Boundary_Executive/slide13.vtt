@@ -1,98 +1,98 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.662
+00:00:00.100 --> 00:00:04.113
 The third response is a different
 certified service for the workload.
 
 2
-00:00:03.662 --> 00:00:05.982
+00:00:04.113 --> 00:00:06.179
 The book works through collaboration,
 
 3
-00:00:05.982 --> 00:00:10.113
+00:00:06.179 --> 00:00:09.950
 and its first rule is to read the
 certification, not the announcement.
 
 4
-00:00:10.113 --> 00:00:14.032
+00:00:09.950 --> 00:00:13.651
 On the Marketplace, Google
 Workspace is certified at Class D,
 
 5
-00:00:14.032 --> 00:00:18.185
+00:00:13.651 --> 00:00:17.575
 while Gemini for Government is a
 separate listing at Class B, Low,
 
 6
-00:00:18.185 --> 00:00:23.201
+00:00:17.575 --> 00:00:22.313
 even though Google says Gemini in
 Workspace apps is FedRAMP High authorized.
 
 7
-00:00:23.201 --> 00:00:27.454
+00:00:22.313 --> 00:00:26.527
 Which features sit inside which
 certification is a question for the package,
 
 8
-00:00:27.454 --> 00:00:30.112
+00:00:26.527 --> 00:00:29.162
 and details like that decide
 what you can turn on.
 
 9
-00:00:30.112 --> 00:00:32.526
+00:00:29.162 --> 00:00:31.463
 The public record shows one such move.
 
 10
-00:00:32.526 --> 00:00:38.256
+00:00:31.463 --> 00:00:36.739
 In September 2025 a cabinet-level department
 signed a five-year agreement worth up
 
 11
-00:00:38.256 --> 00:00:43.489
+00:00:36.739 --> 00:00:41.557
 to 89 million dollars to move more than
 50,000 employees to Google Workspace,
 
 12
-00:00:43.489 --> 00:00:46.562
+00:00:41.557 --> 00:00:44.387
 with a temporary 71
 percent price reduction.
 
 13
-00:00:46.562 --> 00:00:49.700
+00:00:44.387 --> 00:00:47.463
 So a five-year model has to
 price the renewal years.
 
 14
-00:00:49.700 --> 00:00:53.475
+00:00:47.463 --> 00:00:51.225
 And coexistence costs run
 until the last component moves.
 
 15
-00:00:53.475 --> 00:00:57.275
+00:00:51.225 --> 00:00:54.587
 The choice is only safe if
 the identity plane stays put.
 
 16
-00:00:57.275 --> 00:01:01.447
+00:00:54.587 --> 00:00:58.286
 Entra ID remains the source,
 and the suite consumes identity,
 
 17
-00:01:01.447 --> 00:01:04.450
+00:00:58.286 --> 00:01:00.949
 with Conditional Access
 applied at sign-in.
 
 18
-00:01:04.450 --> 00:01:08.962
+00:01:00.949 --> 00:01:05.030
 The sponsor and CIO make the suite
 decision as its own approval, separate
 
 19
-00:01:08.962 --> 00:01:13.850
+00:01:05.030 --> 00:01:09.450
 from identity modernization, and read
 the listing again on the day they decide.
 
 20
-00:01:13.850 --> 00:01:16.500
+00:01:09.450 --> 00:01:11.660
 Next, what to ask your provider.

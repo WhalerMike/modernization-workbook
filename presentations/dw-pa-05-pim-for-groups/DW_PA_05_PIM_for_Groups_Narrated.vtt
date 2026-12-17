@@ -88,722 +88,722 @@ the code reads the tenant first and treats
 anything it didn't put there as drift.
 
 19
-00:01:15.660 --> 00:01:17.023
+00:01:15.710 --> 00:01:17.522
 Next, which cloud.
 
 20
-00:01:17.023 --> 00:01:22.743
+00:01:17.522 --> 00:01:22.633
 For a GCC tenant like this estate's, every
 call goes to the worldwide Graph host,
 
 21
-00:01:22.743 --> 00:01:25.961
+00:01:22.633 --> 00:01:25.535
 and sign-in goes to the
 worldwide login page.
 
 22
-00:01:25.961 --> 00:01:31.434
+00:01:25.535 --> 00:01:30.747
 Every PIM for Groups API page the chapter
 read lists the global service that
 
 23
-00:01:31.434 --> 00:01:36.648
+00:01:30.747 --> 00:01:35.710
 G C C uses, and the governance licensing
 PIM depends on is available in G C C.
 
 24
-00:01:36.648 --> 00:01:42.120
+00:01:35.710 --> 00:01:40.750
 The module never guesses: you name the
 cloud on every run, and there's no default.
 
 25
-00:01:45.870 --> 00:01:50.845
+00:01:44.500 --> 00:01:49.475
 Two Microsoft features meet in a P R V
 group, and it helps to keep them apart.
 
 26
-00:01:50.845 --> 00:01:55.293
+00:01:49.475 --> 00:01:53.923
 A role-assignable group is the only kind
 that can hold an Entra role; you choose
 
 27
-00:01:55.293 --> 00:01:59.533
+00:01:53.923 --> 00:01:58.163
 that at creation and can never change
 it, and there's a limit of five hundred.
 
 28
-00:01:59.533 --> 00:02:01.352
+00:01:58.163 --> 00:01:59.982
 PIM for Groups is separate:
 
 29
-00:02:01.352 --> 00:02:05.570
+00:01:59.982 --> 00:02:04.200
 just-in-time membership or
 ownership, each with its own policy.
 
 30
-00:02:05.570 --> 00:02:09.483
+00:02:04.200 --> 00:02:08.113
 The workbook's privileged-access
 design combines them two ways.
 
 31
-00:02:09.483 --> 00:02:14.033
+00:02:08.113 --> 00:02:12.663
 For an Entra role, the group is eligible
 and its members activate the role.
 
 32
-00:02:14.033 --> 00:02:17.420
+00:02:12.663 --> 00:02:16.050
 For anything else, people are
 eligible for the group itself.
 
 33
-00:02:17.420 --> 00:02:19.290
+00:02:16.050 --> 00:02:17.920
 The file records which.
 
 34
-00:02:23.040 --> 00:02:26.065
+00:02:21.670 --> 00:02:24.695
 Here's where a group's
 privileged state actually lives.
 
 35
-00:02:26.065 --> 00:02:30.965
+00:02:24.695 --> 00:02:29.595
 Not in the members list: eligible members
 don't appear there until they activate.
 
 36
-00:02:30.965 --> 00:02:36.023
+00:02:29.595 --> 00:02:34.653
 Instead there are separate collections for
 eligible and active schedules, filtered
 
 37
-00:02:36.023 --> 00:02:40.440
+00:02:34.653 --> 00:02:39.070
 by group, and two policies per group
 whose IDs you only learn by reading them.
 
 38
-00:02:40.440 --> 00:02:43.078
+00:02:39.070 --> 00:02:41.708
 A few facts shape everything that follows.
 
 39
-00:02:43.078 --> 00:02:45.887
+00:02:41.708 --> 00:02:44.517
 A group joins PIM the
 first time you touch it,
 
 40
-00:02:45.887 --> 00:02:49.477
+00:02:44.517 --> 00:02:48.107
 its policy IDs change when it
 does, and it can never leave.
 
 41
-00:02:49.477 --> 00:02:52.025
+00:02:48.107 --> 00:02:50.655
 And access packages are deferred to later,
 
 42
-00:02:52.025 --> 00:02:55.590
+00:02:50.655 --> 00:02:54.220
 with one warning about expiry
 dates carried forward.
 
 43
-00:02:59.340 --> 00:03:04.215
+00:02:57.970 --> 00:03:02.845
 Microsoft doesn't publish an end-to-end
 tutorial for PIM for Groups in Graph.
 
 44
-00:03:04.215 --> 00:03:08.960
+00:03:02.845 --> 00:03:07.590
 What it does publish is a handful of
 single requests in the API reference,
 
 45
-00:03:08.960 --> 00:03:11.490
+00:03:07.590 --> 00:03:10.120
 plus a how-to for updating policy rules.
 
 46
-00:03:11.490 --> 00:03:16.584
+00:03:10.120 --> 00:03:15.214
 Those requests only exist inside web
 pages, so the repository pins the page
 
 47
-00:03:16.584 --> 00:03:21.678
+00:03:15.214 --> 00:03:20.308
 source unmodified, with hashes a test
 checks and a weekly watch for changes.
 
 48
-00:03:21.678 --> 00:03:25.817
+00:03:20.308 --> 00:03:24.447
 Then a small harness sends each
 request, exactly as published,
 
 49
-00:03:25.817 --> 00:03:29.714
+00:03:24.447 --> 00:03:28.344
 to a fake Graph that checks them
 the way Learn says PIM does.
 
 50
-00:03:29.714 --> 00:03:32.850
+00:03:28.344 --> 00:03:31.480
 Nothing signs in and
 nothing leaves the machine.
 
 51
-00:03:36.600 --> 00:03:38.362
+00:03:35.230 --> 00:03:36.992
 This is the heart of the chapter.
 
 52
-00:03:38.362 --> 00:03:42.162
+00:03:36.992 --> 00:03:40.792
 The request shapes are good, and
 the plan copies them exactly.
 
 53
-00:03:42.162 --> 00:03:46.274
+00:03:40.792 --> 00:03:44.904
 But run as published, the samples
 go wrong in instructive ways.
 
 54
-00:03:46.274 --> 00:03:50.988
+00:03:44.904 --> 00:03:49.618
 The first example is titled an ownership
 request and actually grants membership.
 
 55
-00:03:50.988 --> 00:03:53.554
+00:03:49.618 --> 00:03:52.184
 Its comment and its dates disagree,
 
 56
-00:03:53.554 --> 00:03:57.713
+00:03:52.184 --> 00:03:56.343
 and the dates are from 2023, so
 today the fake refuses them.
 
 57
-00:03:57.713 --> 00:04:01.775
+00:03:56.343 --> 00:04:00.405
 Nothing reads the tenant first,
 so a second run grants twice.
 
 58
-00:04:01.775 --> 00:04:05.825
+00:04:00.405 --> 00:04:04.455
 And one sample is a user's
 self-activation, not an admin's.
 
 59
-00:04:05.825 --> 00:04:10.860
+00:04:04.455 --> 00:04:09.490
 So the verdict: keep the shapes, take
 everything else from the reviewed file.
 
 60
-00:04:14.610 --> 00:04:15.548
+00:04:13.240 --> 00:04:14.178
 Now the code.
 
 61
-00:04:15.548 --> 00:04:19.199
+00:04:14.178 --> 00:04:17.829
 The chapter adds its own module,
 its own list of allowed calls,
 
 62
-00:04:19.199 --> 00:04:23.873
+00:04:17.829 --> 00:04:22.503
 and an entry script, and borrows nothing
 from Chapter 1 except the cloud table.
 
 63
-00:04:23.873 --> 00:04:28.664
+00:04:22.503 --> 00:04:27.294
 Everything is driven by one reviewed
 file: for each group, who may be a
 
 64
-00:04:28.664 --> 00:04:33.884
+00:04:27.294 --> 00:04:32.514
 member or owner, whether active or
 eligible, until when, and on which ticket.
 
 65
-00:04:33.884 --> 00:04:38.957
+00:04:32.514 --> 00:04:37.587
 A second file sets the activation policy
 per tier, and it's labeled design guidance:
 
 66
-00:04:38.957 --> 00:04:44.029
+00:04:37.587 --> 00:04:42.659
 shorter activation and approval for the
 top tiers, longer eligibility lower down,
 
 67
-00:04:44.029 --> 00:04:47.880
+00:04:42.659 --> 00:04:46.510
 and one-hour owner activation
 with approval everywhere.
 
 68
-00:04:51.630 --> 00:04:54.505
+00:04:50.310 --> 00:04:53.348
 Two details in the policy
 deserve a closer look.
 
 69
-00:04:54.505 --> 00:04:58.333
+00:04:53.348 --> 00:04:56.866
 Learn's pages disagree on how
 long an activation may last:
 
 70
-00:04:58.333 --> 00:05:02.242
+00:04:56.866 --> 00:05:00.510
 one says eight hours at most,
 another says up to twenty-four.
 
 71
-00:05:02.242 --> 00:05:06.117
+00:05:00.510 --> 00:05:04.122
 The code takes the stricter
 reading and flags anything longer.
 
 72
-00:05:06.117 --> 00:05:09.280
+00:05:04.122 --> 00:05:07.272
 Then there's the authentication
 context from Chapter 3.
 
 73
-00:05:09.280 --> 00:05:14.419
+00:05:07.272 --> 00:05:12.140
 Every member and owner policy selects
 it, as Book 04, Access and Privilege,
 
 74
-00:05:14.419 --> 00:05:19.472
+00:05:12.140 --> 00:05:16.927
 requires, so the rules ask for
 justification and a ticket instead of M F A.
 
 75
-00:05:19.472 --> 00:05:23.926
+00:05:16.927 --> 00:05:21.146
 Learn says to turn the context's
 policy on before PIM selects it,
 
 76
-00:05:23.926 --> 00:05:27.780
+00:05:21.146 --> 00:05:24.797
 so the apply refuses unless
 a person states that it's On.
 
 77
-00:05:27.780 --> 00:05:32.679
+00:05:24.797 --> 00:05:29.129
 And it only forces a fresh sign-in on
 every activation if its policy says so,
 
 78
-00:05:32.679 --> 00:05:35.330
+00:05:29.129 --> 00:05:31.472
 and even then there's a ten-minute window.
 
 79
-00:05:35.330 --> 00:05:27.960
+00:05:31.472 --> 00:05:36.280
 Learn also disagrees on whether it's preview,
 so the chapter treats it as preview.
 
 80
-00:05:27.960 --> 00:05:29.661
+00:05:40.030 --> 00:05:41.731
 Before anything is planned,
 
 81
-00:05:29.661 --> 00:05:33.210
+00:05:41.731 --> 00:05:45.280
 the code reads the tenant and
 checks it against nine rules.
 
 82
-00:05:33.210 --> 00:05:37.793
+00:05:45.280 --> 00:05:49.863
 Some come straight from Learn: only
 role-assignable groups can hold a role, PIM
 
 83
-00:05:37.793 --> 00:05:40.443
+00:05:49.863 --> 00:05:52.513
 can't manage dynamic or
 synchronized groups,
 
 84
-00:05:40.443 --> 00:05:42.735
+00:05:52.513 --> 00:05:54.805
 and there's a hard limit of five hundred.
 
 85
-00:05:42.735 --> 00:05:47.838
+00:05:54.805 --> 00:05:59.908
 Others are the program's design, and
 they're labeled that way: no nesting at all,
 
 86
-00:05:47.838 --> 00:05:52.051
+00:05:59.908 --> 00:06:04.121
 every entry has an end and a ticket,
 no owners on tier zero groups,
 
 87
-00:05:52.051 --> 00:05:55.210
+00:06:04.121 --> 00:06:07.280
 and anything the file
 doesn't grant is a finding.
 
 88
-00:05:55.210 --> 00:05:58.822
+00:06:07.280 --> 00:06:10.892
 One subtle one is the owner
 trap, which we'll see in the lab.
 
 89
-00:05:58.822 --> 00:06:02.720
+00:06:10.892 --> 00:06:14.790
 Activations are ignored, since
 they aren't standing state.
 
 90
-00:06:06.470 --> 00:06:11.657
+00:06:18.590 --> 00:06:23.439
 Once the differences are known, the plan
 turns them into requests in a fixed order:
 
 91
-00:06:11.657 --> 00:06:15.605
+00:06:23.439 --> 00:06:27.129
 create any missing groups, then
 set the policy rules so they're
 
 92
-00:06:15.605 --> 00:06:19.708
+00:06:27.129 --> 00:06:30.965
 in force before anyone is granted,
 then grants, and removals last.
 
 93
-00:06:19.708 --> 00:06:24.032
+00:06:30.965 --> 00:06:35.090
 Each request carries its permission
 and a line of diff a reviewer can read.
 
 94
-00:06:24.032 --> 00:06:27.816
+00:06:35.090 --> 00:06:38.772
 Nothing is sent unless you ask for
 it, and a plan that selects the
 
 95
-00:06:27.816 --> 00:06:32.471
+00:06:38.772 --> 00:06:43.303
 authentication context also needs a
 person's statement that its policy is On.
 
 96
-00:06:32.471 --> 00:06:37.701
+00:06:43.303 --> 00:06:48.262
 And even then, seven guards can refuse the
 whole run: losing approval on a top tier,
 
 97
-00:06:37.701 --> 00:06:40.555
+00:06:48.262 --> 00:06:50.967
 a permanent grant, a
 group approving itself,
 
 98
-00:06:40.555 --> 00:06:43.850
+00:06:50.967 --> 00:06:56.400
 or suddenly removing more people than
 expected, which usually means a broken file.
 
 99
-00:06:43.850 --> 00:06:48.226
+00:07:00.150 --> 00:07:04.526
 Learn isn't always consistent with
 itself, and the chapter writes down
 
 100
-00:06:48.226 --> 00:06:52.300
+00:07:04.526 --> 00:07:08.600
 every place it isn't, so a later edit
 doesn't quietly loosen the code.
 
 101
-00:06:52.300 --> 00:06:54.313
+00:07:08.600 --> 00:07:10.613
 Activation length is one.
 
 102
-00:06:54.313 --> 00:06:59.301
+00:07:10.613 --> 00:07:15.601
 Whether PIM for Groups is generally
 available or still beta is another:
 
 103
-00:06:59.301 --> 00:07:02.599
+00:07:15.601 --> 00:07:18.899
 the API pages say one thing,
 a how-to says another.
 
 104
-00:07:02.599 --> 00:07:06.461
+00:07:18.899 --> 00:07:22.761
 The permissions for role-assignable
 groups differ between pages,
 
 105
-00:07:06.461 --> 00:07:08.637
+00:07:22.761 --> 00:07:24.937
 and the Lab 2 run is how you settle that.
 
 106
-00:07:08.637 --> 00:07:13.754
+00:07:24.937 --> 00:07:30.054
 Even the obvious PowerShell cmdlet
 disagrees with its own API page,
 
 107
-00:07:13.754 --> 00:07:16.670
+00:07:30.054 --> 00:07:32.970
 so the code calls the API directly.
 
 108
-00:07:20.420 --> 00:07:21.482
+00:07:36.720 --> 00:07:37.782
 Who is this for?
 
 109
-00:07:21.482 --> 00:07:26.597
+00:07:37.782 --> 00:07:42.897
 Developers building the write path, the
 identity engineers who own the groups
 
 110
-00:07:26.597 --> 00:07:30.846
+00:07:42.897 --> 00:07:47.146
 and the file, and the I S S O's who
 review each plan before it's applied.
 
 111
-00:07:30.846 --> 00:07:32.657
+00:07:47.146 --> 00:07:48.957
 Then, what the code may do.
 
 112
-00:07:32.657 --> 00:07:35.357
+00:07:48.957 --> 00:07:51.657
 Every call gets its
 least-privileged permission.
 
 113
-00:07:35.357 --> 00:07:38.771
+00:07:51.657 --> 00:07:55.071
 The read side needs four permissions
 and none of them can write.
 
 114
-00:07:38.771 --> 00:07:42.582
+00:07:55.071 --> 00:07:58.882
 The plan lists exactly the
 permissions its own changes need,
 
 115
-00:07:42.582 --> 00:07:45.632
+00:07:58.882 --> 00:08:01.932
 so the app that applies it
 holds those and no more.
 
 116
-00:07:45.632 --> 00:07:50.399
+00:08:01.932 --> 00:08:06.699
 And the one powerful permission, the
 one that can assign any directory role,
 
 117
-00:07:50.399 --> 00:07:54.680
+00:08:06.699 --> 00:08:10.980
 is kept off the pipeline entirely:
 create these groups by hand.
 
 118
-00:07:58.430 --> 00:08:04.330
+00:08:14.730 --> 00:08:20.630
 Lab 1 runs on a laptop: PowerShell 7
 and Pester, no tenant and no network.
 
 119
-00:08:04.330 --> 00:08:07.493
+00:08:20.630 --> 00:08:23.793
 First you send Microsoft's
 samples, as published,
 
 120
-00:08:07.493 --> 00:08:11.130
+00:08:23.793 --> 00:08:27.430
 to the fake, and the tests
 confirm each gap from the table.
 
 121
-00:08:11.130 --> 00:08:15.161
+00:08:27.430 --> 00:08:31.461
 Then you send the first example
 by hand and see it for yourself:
 
 122
-00:08:15.161 --> 00:08:18.086
+00:08:31.461 --> 00:08:34.386
 it's titled ownership,
 it asks for membership,
 
 123
-00:08:18.086 --> 00:08:21.880
+00:08:34.386 --> 00:08:38.180
 and the fake refuses it because
 its end date passed in 2023.
 
 124
-00:08:21.880 --> 00:08:25.805
+00:08:38.180 --> 00:08:42.105
 Next you list the read permissions,
 four and none that can write.
 
 125
-00:08:25.805 --> 00:08:29.605
+00:08:42.105 --> 00:08:45.905
 Finally you plan against a
 fictional tenant, as a dry run.
 
 126
-00:08:29.605 --> 00:08:31.320
+00:08:45.905 --> 00:08:47.620
 Let's read what it found.
 
 127
-00:08:35.070 --> 00:08:38.345
+00:08:51.420 --> 00:08:54.532
 Reading the results is where
 the rules become concrete.
 
 128
-00:08:38.345 --> 00:08:43.395
+00:08:54.532 --> 00:08:59.244
 On the tier zero group, someone holds
 permanent membership the file never granted,
 
 129
-00:08:43.395 --> 00:08:46.143
+00:08:59.244 --> 00:09:01.835
 and an owner is eligible
 with no active owner,
 
 130
-00:08:46.143 --> 00:08:49.708
+00:09:01.835 --> 00:09:05.196
 which is exactly the trap where
 activation can't be undone.
 
 131
-00:08:49.708 --> 00:08:53.251
+00:09:05.196 --> 00:09:08.500
 The policy also allows
 activation without approval,
 
 132
-00:08:53.251 --> 00:08:58.083
+00:09:08.500 --> 00:09:13.007
 for twice as long as it should, and with
 M F A instead of the activation gate.
 
 133
-00:08:58.083 --> 00:09:01.282
+00:09:13.007 --> 00:09:16.245
 On the Azure group, another
 group is nested inside.
 
 134
-00:09:01.282 --> 00:09:05.107
+00:09:16.245 --> 00:09:19.595
 The diff shows each change
 in a line, removals last.
 
 135
-00:09:05.107 --> 00:09:08.795
+00:09:19.595 --> 00:09:23.207
 Then set a tight removal limit
 and watch a guard refuse to run.
 
 136
-00:09:08.795 --> 00:09:12.431
+00:09:23.207 --> 00:09:26.565
 Finally apply to the fake:
 it refuses until you state
 
 137
-00:09:12.431 --> 00:09:15.645
+00:09:26.565 --> 00:09:29.532
 the gate's policy is On,
 then sends ten requests.
 
 138
-00:09:15.645 --> 00:09:13.010
+00:09:29.532 --> 00:09:31.340
 And run the full suite.
 
 139
-00:09:13.010 --> 00:09:17.191
+00:09:35.140 --> 00:09:39.070
 Lab 2 moves to a test tenant with
 fictional people, never production,
 
 140
-00:09:17.191 --> 00:09:21.522
+00:09:39.070 --> 00:09:43.140
 and because a group can never leave
 PIM, you make groups just for the lab.
 
 141
-00:09:21.522 --> 00:09:24.264
+00:09:43.140 --> 00:09:45.803
 Create them by hand, register two apps,
 
 142
-00:09:24.264 --> 00:09:27.360
+00:09:45.803 --> 00:09:48.865
 a reader and a writer,
 and plan as the reader.
 
 143
-00:09:27.360 --> 00:09:30.200
+00:09:48.865 --> 00:09:51.716
 Then confirm the activation
 gate's policy is On,
 
 144
-00:09:30.200 --> 00:09:33.623
+00:09:51.716 --> 00:09:55.152
 apply as the writer, and compare
 the portal with your file.
 
 145
-00:09:33.623 --> 00:09:38.541
+00:09:55.152 --> 00:09:59.648
 This lab also settles open questions:
 whether the narrower permissions are enough,
 
 146
-00:09:38.541 --> 00:09:41.035
+00:09:59.648 --> 00:10:01.928
 and whether the policy update really took.
 
 147
-00:09:41.035 --> 00:09:43.773
+00:10:01.928 --> 00:10:04.432
 Rerun to see zero
 changes, try one removal,
 
 148
-00:09:43.773 --> 00:09:48.985
+00:10:04.432 --> 00:10:09.230
 and then back everything out, because
 the output names privileged people.
 
 149
-00:09:49.910 --> 00:09:52.972
+00:10:12.980 --> 00:10:16.042
 Each of these dangers has
 a matching rule or guard.
 
 150
-00:09:52.972 --> 00:09:57.198
+00:10:16.042 --> 00:10:20.268
 The quietest is drift: someone
 changes membership in the portal,
 
 151
-00:09:57.198 --> 00:10:02.460
+00:10:20.268 --> 00:10:25.530
 and nobody ever reviews it, so every run
 reads first and flags what it didn't grant.
 
 152
-00:10:02.460 --> 00:10:05.585
+00:10:25.530 --> 00:10:28.655
 The sharpest is dropping
 approval on a top-tier group,
 
 153
-00:10:05.585 --> 00:10:10.272
+00:10:28.655 --> 00:10:33.342
 which Learn specifically warns lets a
 lesser admin act on someone else's behalf.
 
 154
-00:10:10.272 --> 00:10:14.248
+00:10:33.342 --> 00:10:37.318
 And the bluntest is a truncated
 file that would remove everyone,
 
 155
-00:10:14.248 --> 00:10:18.298
+00:10:37.318 --> 00:10:41.368
 which is why removals go last and
 a guard stops more than a handful.
 
 156
-00:10:18.298 --> 00:10:22.390
+00:10:41.368 --> 00:10:45.460
 Notice again: each guard is
 code that runs every time.
 
 157
-00:10:26.140 --> 00:10:27.490
+00:10:49.260 --> 00:10:50.835
 Here's what done looks like.
 
 158
-00:10:27.490 --> 00:10:30.714
+00:10:50.835 --> 00:10:53.914
 On the group side: a file
 that passes its own check,
 
 159
-00:10:30.714 --> 00:10:33.213
+00:10:53.914 --> 00:10:56.339
 with an end and a ticket on every entry;
 
 160
-00:10:33.213 --> 00:10:37.082
+00:10:56.339 --> 00:11:00.093
 role-assignable groups wherever
 a role is held; no nesting,
 
 161
-00:10:37.082 --> 00:10:41.919
+00:11:00.093 --> 00:11:04.787
 and no owners on tier zero; and policies
 that match the reviewed settings,
 
 162
-00:10:41.919 --> 00:10:45.627
+00:11:04.787 --> 00:11:08.385
 with the activation gate
 selected once its policy is On.
 
 163
-00:10:45.627 --> 00:10:49.062
+00:11:08.385 --> 00:11:11.705
 On the run side: approver groups
 with at least two people,
 
 164
-00:10:49.062 --> 00:10:53.989
+00:11:11.705 --> 00:11:16.469
 a plan reviewed by someone other than its
 author, a rerun that shows nothing left
 
 165
-00:10:53.989 --> 00:10:58.841
+00:11:16.469 --> 00:11:21.160
 to change, apps holding exactly what they
 need, and pinned pages still matching.
 
 166
-00:10:58.841 --> 00:11:02.677
+00:11:21.160 --> 00:11:24.472
 Next, Chapter 6 takes
 PIM to Azure resources.
 
 167
-00:11:02.677 --> 00:11:03.777
+00:11:24.472 --> 00:11:25.740
 Thanks for watching.

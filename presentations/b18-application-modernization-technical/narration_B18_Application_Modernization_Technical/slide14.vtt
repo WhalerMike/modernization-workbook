@@ -1,40 +1,40 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.596
+00:00:00.100 --> 00:00:03.440
 Code can be replaced a piece at
 a time, but data moves once,
 
 2
-00:00:03.596 --> 00:00:07.295
+00:00:03.440 --> 00:00:06.925
 and the move isn't done until
 you can prove nothing was lost.
 
 3
-00:00:07.295 --> 00:00:11.341
+00:00:06.925 --> 00:00:10.697
 So the program treats it as
 three jobs: convert the schema,
 
 4
-00:00:11.341 --> 00:00:15.825
+00:00:10.697 --> 00:00:14.925
 move the rows, and prove the result,
 looping back on any mismatch.
 
 5
-00:00:15.825 --> 00:00:19.386
+00:00:14.925 --> 00:00:18.338
 Choosing the engine is usually
 settled by what you already run.
 
 6
-00:00:19.386 --> 00:00:23.536
+00:00:18.338 --> 00:00:22.350
 And remember that the engine also decides
 which conversion tools you can use.
 
 7
-00:00:23.536 --> 00:00:29.630
+00:00:22.350 --> 00:00:27.750
 If the target is SQL Server, arrive
 already on Book 6's modern sign-in pattern.
 
 8
-00:00:29.630 --> 00:00:31.920
+00:00:27.750 --> 00:00:30.100
 Next, where conversions go wrong.

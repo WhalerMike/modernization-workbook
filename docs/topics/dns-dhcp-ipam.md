@@ -92,7 +92,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Research: Who Names the Device After AD? — explainer](../presentations/watch.html?v=Research_Device_Naming_Narrated) | 11 |
 | [Research: DNS for HR-Driven Identity Across Clouds — explainer](../presentations/watch.html?v=Research_HR_Identity_DNS_Narrated) | 10 |
 | [Research: Implementing Book 08 on Infoblox NIOS — implementation guide](../presentations/watch.html?v=Research_Infoblox_Impl_Narrated) | 22 |
-| [Research: Trinzic Alone, or Trinzic Plus Cloud DDI? — explainer](../presentations/watch.html?v=Research_Trinzic_MultiCloud_Narrated) | 9 |
+| [Research: Trinzic Alone, or Trinzic Plus Cloud DDI? — explainer](../presentations/watch.html?v=Research_Trinzic_MultiCloud_Narrated) | 8 |
 
 : Research {.striped .hover}
 

@@ -1,53 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.240
+00:00:00.100 --> 00:00:03.120
 This crosswalk is the
 reference you'll come back to,
 
 2
-00:00:03.240 --> 00:00:06.582
+00:00:03.120 --> 00:00:06.283
 the store table seen by object
 type: every object type,
 
 3
-00:00:06.582 --> 00:00:10.760
+00:00:06.283 --> 00:00:10.237
 the store its attributes live in,
 who writes them and what reads them.
 
 4
-00:00:10.760 --> 00:00:14.176
+00:00:10.237 --> 00:00:13.413
 Users, devices, Arc servers
 and service principals
 
 5
-00:00:14.176 --> 00:00:17.596
+00:00:13.413 --> 00:00:16.638
 each have their own stores
 and their own consumers.
 
 6
-00:00:17.596 --> 00:00:19.581
+00:00:16.638 --> 00:00:18.625
 The highpoint is the third column.
 
 7
-00:00:19.581 --> 00:00:23.292
+00:00:18.625 --> 00:00:22.132
 Every row names one writer,
 whether that's HR provisioning,
 
 8
-00:00:23.292 --> 00:00:27.546
+00:00:22.132 --> 00:00:26.150
 device registration, the Arc agent
 or an attribute administrator.
 
 9
-00:00:27.546 --> 00:00:30.923
+00:00:26.150 --> 00:00:29.537
 That's the same single-writer
 rule we set for the user schema,
 
 10
-00:00:30.923 --> 00:00:32.232
+00:00:29.537 --> 00:00:30.850
 applied to everything.
 
 11
-00:00:32.232 --> 00:00:35.437
+00:00:30.850 --> 00:00:33.820
 And one user row leads straight into PIV.

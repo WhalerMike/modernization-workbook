@@ -1,68 +1,68 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.737
+00:00:00.100 --> 00:00:04.735
 On the federal side, separation of duties
 calls for the table of one approval
 
 2
-00:00:04.737 --> 00:00:09.200
+00:00:04.735 --> 00:00:09.150
 system per class, merged with its
 review, so the requester never approves.
 
 3
-00:00:09.200 --> 00:00:11.512
+00:00:09.150 --> 00:00:11.363
 Change control calls for the lane table.
 
 4
-00:00:11.512 --> 00:00:16.025
+00:00:11.363 --> 00:00:15.525
 Account management calls for the attribute
 map, with each attribute's writer.
 
 5
-00:00:16.025 --> 00:00:20.562
+00:00:15.525 --> 00:00:19.837
 And any autonomous class needs the
 authorizing official's signed acceptance.
 
 6
-00:00:20.562 --> 00:00:24.650
+00:00:19.837 --> 00:00:23.812
 To validate, the writer check
 flags attributes with two writers.
 
 7
-00:00:24.650 --> 00:00:29.129
+00:00:23.812 --> 00:00:27.912
 The rest is a manual review:
 one writer, one approval system,
 
 8
-00:00:29.129 --> 00:00:32.488
+00:00:27.912 --> 00:00:30.987
 one lane and one record
 type each, all merged.
 
 9
-00:00:32.488 --> 00:00:34.387
+00:00:30.987 --> 00:00:32.750
 This gate uses nothing new.
 
 10
-00:00:34.387 --> 00:00:38.950
+00:00:32.750 --> 00:00:37.000
 In GCC, the Entra features it relies
 on are the commercial service.
 
 11
-00:00:38.950 --> 00:00:42.815
+00:00:37.000 --> 00:00:40.460
 If the HR pipeline isn't live
 yet, decide the writers now,
 
 12
-00:00:42.815 --> 00:00:46.937
+00:00:40.460 --> 00:00:44.150
 and run the next gates against
 the HR extract the kit reads.
 
 13
-00:00:46.937 --> 00:00:50.213
+00:00:44.150 --> 00:00:47.125
 To roll back, re-decide
 through a reviewed change.
 
 14
-00:00:50.213 --> 00:00:52.060
+00:00:47.125 --> 00:00:48.980
 The record keeps the history.

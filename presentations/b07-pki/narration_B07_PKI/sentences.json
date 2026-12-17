@@ -100,58 +100,58 @@
  ],
  "3": [
   [
-   0.05,
-   4.362,
+   0.1,
+   4.188,
    "A certificate estate used to be something you could leave alone between renewals."
   ],
   [
-   4.412,
-   1.688,
+   4.237,
+   1.825,
    "Three changes have ended that."
   ],
   [
-   6.1,
-   4.275,
+   6.062,
+   4.088,
    "First, public TLS lifetimes are shrinking on a fixed schedule."
   ],
   [
-   10.375,
-   10.275,
+   10.15,
+   9.188,
    "The maximum fell to 200 days in March 2026, drops to 100 days in March 2027, and to 47 days in March 2029."
   ],
   [
-   20.65,
-   8.613,
+   19.337,
+   8.225,
    "On the book's arithmetic, a thousand certificates means about seven renewals every working day today, and about thirty-one at 47 days."
   ],
   [
-   29.262,
-   6.125,
+   27.562,
+   5.463,
    "Second, the rules for mapping certificates to accounts changed under certificates already in use."
   ],
   [
-   35.388,
-   5.162,
+   33.025,
+   4.775,
    "Domain controllers moved to full enforcement in 2025, with no way back."
   ],
   [
-   40.55,
-   2.612,
+   37.8,
+   2.625,
    "Third, the algorithms have a horizon."
   ],
   [
-   43.163,
-   13.688,
+   40.425,
+   12.887,
    "nist's final transition plan, published in October 2026, deprecates RSA, ECDSA and EdDSA signatures at every strength after 2030, and disallows them after 2035."
   ],
   [
-   56.85,
-   6.338,
+   53.312,
+   6.188,
    "Put together, manual renewal can't keep up, so the move off A D CS runs as its own program."
   ],
   [
-   63.188,
-   2.487,
+   59.5,
+   2.837,
    "First, what does A D CS hold up?"
   ]
  ],

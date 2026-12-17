@@ -503,38 +503,38 @@
  ],
  "2": [
   [
-   0.05,
-   2.05,
+   0.1,
+   2.138,
    "Why does ownership matter so much?"
   ],
   [
-   2.1,
-   7.487,
+   2.188,
+   7.237,
    "Because, as the program's guidance on app ownership warns, an owner can add a credential to an app, and then act as the app."
   ],
   [
-   9.588,
-   3.188,
+   9.425,
+   2.938,
    "So owners are a control, not a contact list."
   ],
   [
-   12.775,
-   13.062,
+   12.363,
+   12.338,
    "The program wants two human owners on every app registration and service principal, a record in the system inventory, and an application owner for every Active Directory account, found before the account is touched."
   ],
   [
-   25.837,
-   6.425,
+   24.7,
+   5.8,
    "An identity with no owner is an orphan, and the plan's decision D N P 2 says what happens to it."
   ],
   [
-   32.263,
-   2.987,
+   30.5,
+   2.85,
    "Whatever happens, the rule is never delete."
   ],
   [
-   35.25,
-   9.0,
+   33.35,
+   8.35,
    "In this module you check ownership as code, and you build the orphan rule as a plan that a reviewer approves by its hash, before anything changes."
   ]
  ],
@@ -629,39 +629,39 @@
  ],
  "11": [
   [
-   0.05,
-   4.025,
+   0.1,
+   3.825,
    "Step seven computes the plan's hash and dry-runs the plan with it."
   ],
   [
-   4.075,
-   15.9,
+   3.875,
+   14.725,
    "Without the Apply switch, the write path runs its prechecks and stops, reporting three writes it would send: a directory disable for svc backup, a PATCH that turns off the Legacy Reports service principal, and a POST that adds an owner to H R Connector."
   ],
   [
-   19.975,
-   3.75,
+   18.6,
+   3.413,
    "Step eight sends them to the fake with Apply: three sent."
   ],
   [
-   23.725,
-   8.975,
+   22.012,
+   8.5,
    "In the results file, each disable tells the operator to record disabled on October thirtieth, and that the claim window ends November twenty-ninth."
   ],
   [
-   32.7,
-   7.575,
+   30.512,
+   7.05,
    "Then you run the same plan with a hash of all zeros, which nobody approved, and it refuses to run a plan nobody reviewed."
   ],
   [
-   40.275,
-   3.9,
-   "Step nine runs every test: five hundred eleven pass."
+   37.562,
+   3.725,
+   "Step nine runs every test: five hundred sixty-seven pass."
   ],
   [
-   44.175,
-   4.487,
-   "Delete the output folder when you're done, because it names accounts and owners."
+   41.288,
+   4.112,
+   "There's nothing to clean up: the run's results stay in their own dated folder."
   ]
  ]
 }

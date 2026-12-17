@@ -1,49 +1,49 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.231
+00:00:00.100 --> 00:00:04.030
 Lab 2 moves to a test tenant with
 fictional people, never production,
 
 2
-00:00:04.231 --> 00:00:08.562
+00:00:04.030 --> 00:00:08.100
 and because a group can never leave
 PIM, you make groups just for the lab.
 
 3
-00:00:08.562 --> 00:00:11.304
+00:00:08.100 --> 00:00:10.763
 Create them by hand, register two apps,
 
 4
-00:00:11.304 --> 00:00:14.400
+00:00:10.763 --> 00:00:13.825
 a reader and a writer,
 and plan as the reader.
 
 5
-00:00:14.400 --> 00:00:17.240
+00:00:13.825 --> 00:00:16.676
 Then confirm the activation
 gate's policy is On,
 
 6
-00:00:17.240 --> 00:00:20.663
+00:00:16.676 --> 00:00:20.112
 apply as the writer, and compare
 the portal with your file.
 
 7
-00:00:20.663 --> 00:00:25.581
+00:00:20.112 --> 00:00:24.608
 This lab also settles open questions:
 whether the narrower permissions are enough,
 
 8
-00:00:25.581 --> 00:00:28.075
+00:00:24.608 --> 00:00:26.888
 and whether the policy update really took.
 
 9
-00:00:28.075 --> 00:00:30.813
+00:00:26.888 --> 00:00:29.392
 Rerun to see zero
 changes, try one removal,
 
 10
-00:00:30.813 --> 00:00:35.725
+00:00:29.392 --> 00:00:33.890
 and then back everything out, because
 the output names privileged people.

@@ -46,7 +46,7 @@ powershell -File presentations/_build/build_narrated.ps1 -Dir (Resolve-Path pres
 python presentations/_build/a11y_check.py
 ```
 
-Python needs `edge-tts`, `mutagen`, `python-pptx` and `lxml`. Narration is regenerated only for slides whose MP3 is missing or has no sentence timings, so delete a slide's MP3 after changing its notes. `build_narrated.ps1` refuses to start while PowerPoint is open (it would attach to that window and close it), and needs the deck folder as an absolute path.
+Python needs `edge-tts`, `mutagen`, `python-pptx` and `lxml`. Narration is regenerated only for slides whose MP3 is missing or has no sentence timings, so delete a slide's MP3 after changing its notes. When a narrated deck was already here, run `captions.py` again after `build_narrated.ps1`: the caption track takes its slide times from the narrated deck, so the first run can use the old one's. `build_narrated.ps1` refuses to start while PowerPoint is open (it would attach to that window and close it), and needs the deck folder as an absolute path.
 
 ## Build a developer-workbook chapter tour
 

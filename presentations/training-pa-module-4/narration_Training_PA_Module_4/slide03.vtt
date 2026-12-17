@@ -1,70 +1,70 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.890
+00:00:00.100 --> 00:00:02.869
 Here's what you'll be able to
 do by the end of this module,
 
 2
-00:00:02.890 --> 00:00:05.537
+00:00:02.869 --> 00:00:05.450
 which takes about fifty-five
 minutes with the lab.
 
 3
-00:00:05.537 --> 00:00:10.612
+00:00:05.450 --> 00:00:09.900
 You'll explain the documented lockout's two
 halves, and the check that refuses each.
 
 4
-00:00:10.612 --> 00:00:14.447
+00:00:09.900 --> 00:00:13.648
 You'll name the seven activation and
 assignment rules the code manages,
 
 5
-00:00:14.447 --> 00:00:16.201
+00:00:13.648 --> 00:00:15.363
 and where their bounds come from.
 
 6
-00:00:16.201 --> 00:00:20.800
+00:00:15.363 --> 00:00:19.463
 You'll read a role's diff and the
 plan's findings, pim oh one to oh nine.
 
 7
-00:00:20.800 --> 00:00:23.783
+00:00:19.463 --> 00:00:22.327
 You'll explain what the
 read-only alert check,
 
 8
-00:00:23.783 --> 00:00:27.813
+00:00:22.327 --> 00:00:26.199
 pim ten to thirteen, looks for,
 and where each finding is fixed.
 
 9
-00:00:27.813 --> 00:00:32.337
+00:00:26.199 --> 00:00:30.375
 You'll explain the rollout waves, and why
 a later wave waits for an earlier one.
 
 10
-00:00:32.337 --> 00:00:35.862
+00:00:30.375 --> 00:00:33.650
 And you'll explain the order for
 converting a standing assignment.
 
 11
-00:00:35.862 --> 00:00:40.860
+00:00:33.650 --> 00:00:38.438
 Before you start, finish Module 2,
 for the emergency accounts this module
 
 12
-00:00:40.860 --> 00:00:46.274
+00:00:38.438 --> 00:00:43.625
 refuses to proceed without, and Module 3,
 for the activation gate and its policy.
 
 13
-00:00:46.274 --> 00:00:52.087
+00:00:43.625 --> 00:00:49.076
 Lab 2 needs a worldwide or G C C test
 tenant, never production, with Microsoft
 
 14
-00:00:52.087 --> 00:00:57.525
+00:00:49.076 --> 00:00:54.190
 Entra I D P2 or I D Governance licenses
 for the test users and approvers.

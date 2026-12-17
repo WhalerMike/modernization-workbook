@@ -1,60 +1,60 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.925
+00:00:00.100 --> 00:00:03.138
 Two details in the policy
 deserve a closer look.
 
 2
-00:00:02.925 --> 00:00:06.753
+00:00:03.138 --> 00:00:06.656
 Learn's pages disagree on how
 long an activation may last:
 
 3
-00:00:06.753 --> 00:00:10.662
+00:00:06.656 --> 00:00:10.300
 one says eight hours at most,
 another says up to twenty-four.
 
 4
-00:00:10.662 --> 00:00:14.537
+00:00:10.300 --> 00:00:13.912
 The code takes the stricter
 reading and flags anything longer.
 
 5
-00:00:14.537 --> 00:00:17.700
+00:00:13.912 --> 00:00:17.062
 Then there's the authentication
 context from Chapter 3.
 
 6
-00:00:17.700 --> 00:00:22.839
+00:00:17.062 --> 00:00:21.930
 Every member and owner policy selects
 it, as Book 04, Access and Privilege,
 
 7
-00:00:22.839 --> 00:00:27.892
+00:00:21.930 --> 00:00:26.717
 requires, so the rules ask for
 justification and a ticket instead of M F A.
 
 8
-00:00:27.892 --> 00:00:32.346
+00:00:26.717 --> 00:00:30.936
 Learn says to turn the context's
 policy on before PIM selects it,
 
 9
-00:00:32.346 --> 00:00:36.200
+00:00:30.936 --> 00:00:34.587
 so the apply refuses unless
 a person states that it's On.
 
 10
-00:00:36.200 --> 00:00:41.099
+00:00:34.587 --> 00:00:38.919
 And it only forces a fresh sign-in on
 every activation if its policy says so,
 
 11
-00:00:41.099 --> 00:00:43.750
+00:00:38.919 --> 00:00:41.262
 and even then there's a ten-minute window.
 
 12
-00:00:43.750 --> 00:00:48.400
+00:00:41.262 --> 00:00:45.770
 Learn also disagrees on whether it's preview,
 so the chapter treats it as preview.

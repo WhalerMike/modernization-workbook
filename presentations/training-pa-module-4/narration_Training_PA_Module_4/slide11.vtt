@@ -1,74 +1,74 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.225
+00:00:00.100 --> 00:00:03.800
 Step four reads the diff for one
 role, Exchange Administrator.
 
 2
-00:00:04.225 --> 00:00:07.575
+00:00:03.800 --> 00:00:06.962
 It was partly set by hand,
 so its diff is short.
 
 3
-00:00:07.575 --> 00:00:10.425
+00:00:06.962 --> 00:00:09.688
 The authentication context goes to C one.
 
 4
-00:00:10.425 --> 00:00:15.136
+00:00:09.688 --> 00:00:13.928
 Approval goes to required, single
 stage, with justification,
 
 5
-00:00:15.136 --> 00:00:20.413
+00:00:13.928 --> 00:00:18.676
 one day to decide, and the approvers
 named: the group P I M Approvers T1.
 
 6
-00:00:20.413 --> 00:00:24.963
+00:00:18.676 --> 00:00:22.813
 And the active assignment maximum goes
 from a hundred eighty days to fifteen.
 
 7
-00:00:24.963 --> 00:00:28.591
+00:00:22.813 --> 00:00:26.016
 Then the findings, leaving
 out the nine pim oh five rows,
 
 8
-00:00:28.591 --> 00:00:31.574
+00:00:26.016 --> 00:00:28.650
 which ask you to confirm
 the activation gate.
 
 9
-00:00:31.574 --> 00:00:34.328
+00:00:28.650 --> 00:00:31.313
 Three are pim oh nine,
 standing assignments:
 
 10
-00:00:34.328 --> 00:00:39.528
+00:00:31.313 --> 00:00:36.342
 Erin Patel on Application Administrator
 and Carl Ops on Exchange Administrator,
 
 11
-00:00:39.528 --> 00:00:44.269
+00:00:36.342 --> 00:00:40.928
 both to convert through the P R V group,
 and an automation service principal
 
 12
-00:00:44.269 --> 00:00:49.087
+00:00:40.928 --> 00:00:45.588
 to document as an exception or replace,
 because this code removes users only.
 
 13
-00:00:49.087 --> 00:00:54.419
+00:00:45.588 --> 00:00:50.518
 And one is pim oh eight: Dana Reyes
 is eligible outside the P R V group,
 
 14
-00:00:54.419 --> 00:00:58.587
+00:00:50.518 --> 00:00:54.374
 which Module 7's access review
 removes, not this code.
 
 15
-00:00:58.587 --> 00:01:00.450
+00:00:54.374 --> 00:00:56.160
 The slide trims the output.

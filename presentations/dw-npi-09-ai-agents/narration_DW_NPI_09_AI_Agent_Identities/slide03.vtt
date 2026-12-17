@@ -1,49 +1,64 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.321
+00:00:00.100 --> 00:00:03.293
 Before any code, you need to
 know what's actually available,
 
 2
-00:00:03.321 --> 00:00:05.775
+00:00:03.293 --> 00:00:05.688
 because the pieces are
 at different stages.
 
 3
-00:00:05.775 --> 00:00:08.288
+00:00:05.688 --> 00:00:08.100
 The core objects are generally available.
 
 4
-00:00:08.288 --> 00:00:12.115
+00:00:08.100 --> 00:00:11.664
 Conditional Access for agents
 and agent risk are preview,
 
 5
-00:00:12.115 --> 00:00:16.262
+00:00:11.664 --> 00:00:15.525
 and the Graph properties for
 agent policies exist only in beta.
 
 6
-00:00:16.262 --> 00:00:18.263
-In this estate's G C C cloud,
+00:00:15.525 --> 00:00:20.258
+One preview piece is required all
+the same: since December 11, 2026,
 
 7
-00:00:18.263 --> 00:00:23.124
+00:00:20.258 --> 00:00:25.167
+CISA's required configurations for
+B O D twenty-five oh-one include
+
+8
+00:00:25.167 --> 00:00:29.812
+blocking risky A I agents, so that
+block goes on, report-only first.
+
+9
+00:00:29.812 --> 00:00:31.686
+In this estate's G C C cloud,
+
+10
+00:00:31.686 --> 00:00:36.237
 the documented subset is listed,
 mostly for delegated access.
 
-8
-00:00:23.124 --> 00:00:28.406
+11
+00:00:36.237 --> 00:00:41.127
 So the program's decision is held as data:
 in G C C the code reads agent identities,
 
-9
-00:00:28.406 --> 00:00:32.063
+12
+00:00:41.127 --> 00:00:44.513
 and where a cloud has none,
 it falls back to applying the
 
-10
-00:00:32.063 --> 00:00:36.463
+13
+00:00:44.513 --> 00:00:48.140
 same rules to service principals
 and managed identities.

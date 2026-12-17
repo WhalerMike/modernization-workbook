@@ -23,17 +23,17 @@ hide-description: true
 
 ## Week 3: HR-driven identity
 
-- [HR-Driven Identity in Microsoft Entra ID](../../training/hr-driven-identity/index.md) (Learning path, 7 modules, 7 hr 32 min). Seven modules, one per gate of the HR-driven identity implementation guide, each with a lab on fixtures and a lab in your own test tenant.
+- [HR-Driven Identity in Microsoft Entra ID](../../training/hr-driven-identity/index.md) (Learning path, 7 modules, 7 hr 31 min). Seven modules, one per gate of the HR-driven identity implementation guide, each with a lab on fixtures and a lab in your own test tenant.
 - [Labs: Building HR-Driven Identity](../../training/labs.md#hr) (Lab set, 14 labs). 14 hands-on labs across 7 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building HR-Driven Identity.
 
-*Milestone 3: about 7 hr 32 min.*
+*Milestone 3: about 7 hr 31 min.*
 
 ## Week 4: non-person identity
 
-- [Non-Person Identity in Microsoft Entra ID](../../training/non-person-identity/index.md) (Learning path, 15 modules, 18 hr 1 min). Fifteen modules: one per chapter of the developer workbook, in the order of the implementation guide's six gates, then the deployment runbook, then one service account migrated by hand, then the managed service account standard, then….
-- [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../../books/guides/service-account-migration.md) (Implementation guide, about 1 hr 53 min). A comparison and migration guide for every kind of service identity, on premises and in the cloud: a user account used as a service, a standalone MSA, a group managed service account (gMSA), a Windows Server 2025 delegated managed….
+- [Non-Person Identity in Microsoft Entra ID](../../training/non-person-identity/index.md) (Learning path, 15 modules, 18 hr 5 min). Fifteen modules: one per chapter of the developer workbook, in the order of the implementation guide's six gates, then the deployment runbook, then one service account migrated by hand, then the managed service account standard, then….
+- [Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities](../../books/guides/service-account-migration.md) (Implementation guide, about 1 hr 58 min). A comparison and migration guide for every kind of service identity, on premises and in the cloud: a user account used as a service, a standalone MSA, a group managed service account (gMSA), a Windows Server 2025 delegated managed….
 
-*Milestone 4: about 19 hr 54 min.*
+*Milestone 4: about 20 hr 3 min.*
 
-**Whole plan:** about 53 hr 14 min of reading and video, plus the labs.
+**Whole plan:** about 53 hr 22 min of reading and video, plus the labs.
 

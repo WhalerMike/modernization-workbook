@@ -1,64 +1,64 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.995
+00:00:00.100 --> 00:00:03.702
 Welcome to Module 5 of the
 HR-Driven Identity learning path:
 
 2
-00:00:03.995 --> 00:00:06.813
+00:00:03.702 --> 00:00:06.275
 check certificate-based authentication.
 
 3
-00:00:06.813 --> 00:00:10.415
+00:00:06.275 --> 00:00:09.816
 This is Gate 5 of the
 implementation guide, credentials,
 
 4
-00:00:10.415 --> 00:00:13.862
+00:00:09.816 --> 00:00:13.250
 and it goes with Chapter 05
 of the developer workbook.
 
 5
-00:00:13.862 --> 00:00:16.325
+00:00:13.250 --> 00:00:15.627
 A PIV card's revocation reaches sign-in
 
 6
-00:00:16.325 --> 00:00:19.326
+00:00:15.627 --> 00:00:18.525
 only through the
 certificate revocation list.
 
 7
-00:00:19.326 --> 00:00:23.559
+00:00:18.525 --> 00:00:22.606
 So in this module you'll measure every
 revocation list and check the tenant's
 
 8
-00:00:23.559 --> 00:00:27.995
+00:00:22.606 --> 00:00:26.881
 certificate-based authentication settings
 against the limits for your cloud:
 
 9
-00:00:27.995 --> 00:00:32.229
+00:00:26.881 --> 00:00:30.962
 the trust store, each list against the
 cloud's limit, the multifactor mapping,
 
 10
-00:00:32.229 --> 00:00:35.925
+00:00:30.962 --> 00:00:34.525
 revocation list validation and
 the phishing-resistant strength.
 
 11
-00:00:35.925 --> 00:00:39.298
+00:00:34.525 --> 00:00:37.785
 You'll run the check on a
 fictional tenant for GCC,
 
 12
-00:00:39.298 --> 00:00:42.250
+00:00:37.785 --> 00:00:40.637
 and see how the GCC
 limit sets its warnings.
 
 13
-00:00:42.250 --> 00:00:45.562
+00:00:40.637 --> 00:00:43.440
 The module takes about
 fifty minutes with its lab.

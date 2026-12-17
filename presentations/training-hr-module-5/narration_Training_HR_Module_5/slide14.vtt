@@ -1,63 +1,63 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.875
+00:00:00.100 --> 00:00:01.125
 To sum up.
 
 2
-00:00:00.875 --> 00:00:05.015
+00:00:01.125 --> 00:00:04.818
 You learned the interactive
 revocation list limits for GCC:
 
 3
-00:00:05.015 --> 00:00:08.162
+00:00:04.818 --> 00:00:07.663
 twenty megabytes, and
 ten seconds to download.
 
 4
-00:00:08.162 --> 00:00:09.719
+00:00:07.663 --> 00:00:09.085
 You measured three lists,
 
 5
-00:00:09.719 --> 00:00:13.649
+00:00:09.085 --> 00:00:12.675
 and the missing one became a
 recorded finding instead of a crash.
 
 6
-00:00:13.649 --> 00:00:16.611
+00:00:12.675 --> 00:00:15.419
 You checked a fictional tenant for GCC,
 
 7
-00:00:16.611 --> 00:00:20.312
+00:00:15.419 --> 00:00:18.850
 and saw how the GCC limit
 sets the C B five warning.
 
 8
-00:00:20.312 --> 00:00:23.407
+00:00:18.850 --> 00:00:21.647
 Keep the measurement and
 the check running every day,
 
 9
-00:00:23.407 --> 00:00:26.924
+00:00:21.647 --> 00:00:24.825
 because a list that fits today
 can cross the limit next month.
 
 10
-00:00:26.924 --> 00:00:30.271
+00:00:24.825 --> 00:00:27.863
 Next is Module 6, time
 separations from the logs:
 
 11
-00:00:30.271 --> 00:00:35.075
+00:00:27.863 --> 00:00:32.225
 separation-to-block and
 separation-to-revocation for every leaver.
 
 12
-00:00:35.075 --> 00:00:38.112
+00:00:32.225 --> 00:00:35.080
 It builds on this module,
 because a card's revocation
 
 13
-00:00:38.112 --> 00:00:40.725
+00:00:35.080 --> 00:00:37.540
 reaches sign-in through
 the revocation list.

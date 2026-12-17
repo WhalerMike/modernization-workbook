@@ -87,10 +87,10 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Building Privileged Access, Chapter 02 — Emergency Access Accounts as Code: narrated tour](../presentations/watch.html?v=DW_PA_02_Emergency_Access_Narrated) | 10 |
 | [Building Privileged Access, Chapter 03 — Conditional Access for Administrators and the Activation Gate: narrated tour](../presentations/watch.html?v=DW_PA_03_CA_Activation_Gate_Narrated) | 11 |
 | [Building Privileged Access, Chapter 04 — PIM for Microsoft Entra Roles as Code: narrated tour](../presentations/watch.html?v=DW_PA_04_PIM_Entra_Roles_Narrated) | 11 |
-| [Building Privileged Access, Chapter 05 — PIM for Groups and the PRV Groups: narrated tour](../presentations/watch.html?v=DW_PA_05_PIM_for_Groups_Narrated) | 11 |
+| [Building Privileged Access, Chapter 05 — PIM for Groups and the PRV Groups: narrated tour](../presentations/watch.html?v=DW_PA_05_PIM_for_Groups_Narrated) | 12 |
 | [Building Privileged Access, Chapter 06 — PIM for Azure Resources: narrated tour](../presentations/watch.html?v=DW_PA_06_PIM_Azure_Resources_Narrated) | 12 |
 | [Building Privileged Access, Chapter 07 — Access Reviews of Privileged Roles: narrated tour](../presentations/watch.html?v=DW_PA_07_Access_Reviews_Narrated) | 12 |
-| [Building Privileged Access, Chapter 08 — Evidence and Drift for the ISSO: narrated tour](../presentations/watch.html?v=DW_PA_08_Evidence_Drift_Narrated) | 12 |
+| [Building Privileged Access, Chapter 08 — Evidence and Drift for the ISSO: narrated tour](../presentations/watch.html?v=DW_PA_08_Evidence_Drift_Narrated) | 11 |
 
 : Developer workbook chapter tours {.striped .hover}
 
@@ -99,7 +99,7 @@ Narrated videos. Each opens in the site's player, with chapters and captions.
 | [Privileged Access learning path, Module 1: Inventory every privileged assignment](../presentations/watch.html?v=Training_PA_Module_1_Narrated) | 14 |
 | [Privileged Access learning path, Module 2: Emergency access first](../presentations/watch.html?v=Training_PA_Module_2_Narrated) | 13 |
 | [Privileged Access learning path, Module 3: Conditional Access for administrators and the activation gate](../presentations/watch.html?v=Training_PA_Module_3_Narrated) | 14 |
-| [Privileged Access learning path, Module 4: PIM for Microsoft Entra roles as code](../presentations/watch.html?v=Training_PA_Module_4_Narrated) | 14 |
+| [Privileged Access learning path, Module 4: PIM for Microsoft Entra roles as code](../presentations/watch.html?v=Training_PA_Module_4_Narrated) | 15 |
 | [Privileged Access learning path, Module 5: PIM for Groups and the PRV groups](../presentations/watch.html?v=Training_PA_Module_5_Narrated) | 15 |
 | [Privileged Access learning path, Module 6: PIM for Azure resources](../presentations/watch.html?v=Training_PA_Module_6_Narrated) | 13 |
 | [Privileged Access learning path, Module 7: Access reviews of privileged roles](../presentations/watch.html?v=Training_PA_Module_7_Narrated) | 13 |

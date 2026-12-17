@@ -1,40 +1,40 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.188
+00:00:00.100 --> 00:00:04.075
 Lab 1 needs only a laptop
 with PowerShell 7 and Pester.
 
 2
-00:00:04.188 --> 00:00:08.288
+00:00:04.075 --> 00:00:07.637
 First you lint the rule table
 from the HR-Driven Identity book.
 
 3
-00:00:08.288 --> 00:00:12.819
+00:00:07.637 --> 00:00:12.253
 Two rows come back: a finding on the
 rule that reads a display-name attribute
 
 4
-00:00:12.819 --> 00:00:14.207
+00:00:12.253 --> 00:00:13.667
 instead of a coded slot,
 
 5
-00:00:14.207 --> 00:00:17.862
+00:00:13.667 --> 00:00:17.388
 and a note on the direct reports
 rule, which can't carry guards.
 
 6
-00:00:17.862 --> 00:00:21.013
+00:00:17.388 --> 00:00:20.175
 Then you evaluate a rule
 over the fictional people.
 
 7
-00:00:21.013 --> 00:00:24.900
+00:00:20.175 --> 00:00:24.009
 The disabled account and the guest
 stay out, because of the guards,
 
 8
-00:00:24.900 --> 00:00:28.712
+00:00:24.009 --> 00:00:27.290
 and the lower-case code gets
 in, just as Learn says it will.

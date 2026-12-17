@@ -1,54 +1,54 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.460
+00:00:00.100 --> 00:00:04.298
 There are three routes from a native
 result into the ticketing platform: the
 
 2
-00:00:04.460 --> 00:00:09.150
+00:00:04.298 --> 00:00:08.762
 vendor's own connector, the platform's
 import, or the program's read-only collector.
 
 3
-00:00:09.150 --> 00:00:12.353
+00:00:08.762 --> 00:00:11.779
 Which one you can use depends
 on what the agency runs;
 
 4
-00:00:12.353 --> 00:00:16.450
+00:00:11.779 --> 00:00:15.700
 the Defender connector, for instance,
 needs the Defender CSPM plan.
 
 5
-00:00:16.450 --> 00:00:18.955
+00:00:15.700 --> 00:00:18.072
 The important rule is
 one route per source,
 
 6
-00:00:18.955 --> 00:00:23.250
+00:00:18.072 --> 00:00:22.138
 because two routes give you two tasks
 and two clocks for the same finding.
 
 7
-00:00:23.250 --> 00:00:25.025
+00:00:22.138 --> 00:00:23.949
 And the clock itself matters.
 
 8
-00:00:25.025 --> 00:00:30.261
+00:00:23.949 --> 00:00:29.126
 For vulnerabilities it's CISA's new
 directive on prioritizing security updates,
 
 9
-00:00:30.261 --> 00:00:34.419
+00:00:29.126 --> 00:00:33.237
 set by exposure and known
 exploitation, not FedRAMP's timeframes,
 
 10
-00:00:34.419 --> 00:00:37.037
+00:00:33.237 --> 00:00:35.825
 which bind cloud providers, not agencies.
 
 11
-00:00:37.037 --> 00:00:40.813
+00:00:35.825 --> 00:00:39.410
 Next, AWS, where the
 ground shifted this year.

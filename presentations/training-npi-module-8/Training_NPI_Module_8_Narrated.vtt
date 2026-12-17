@@ -1,1452 +1,1470 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.767
+00:00:00.100 --> 00:00:03.560
 Welcome to Module 8 of the
 Non-Person Identity learning path:
 
 2
-00:00:03.767 --> 00:00:08.525
+00:00:03.560 --> 00:00:07.988
 convert Kerberos accounts to group and
 delegated managed service accounts.
 
 3
-00:00:08.525 --> 00:00:11.557
+00:00:07.988 --> 00:00:10.784
 This module is the
 on-premises part of Gate 5,
 
 4
-00:00:11.557 --> 00:00:15.262
+00:00:10.784 --> 00:00:14.263
 Conversion, with Chapter 6
 of the developer workbook.
 
 5
-00:00:15.262 --> 00:00:19.671
+00:00:14.263 --> 00:00:18.396
 You'll read each Kerberos
 account's reviewed disposition,
 
 6
-00:00:19.671 --> 00:00:24.080
+00:00:18.396 --> 00:00:22.529
 the owner's decision from Module
 3, plan its move to a G M S A or,
 
 7
-00:00:24.080 --> 00:00:26.927
+00:00:22.529 --> 00:00:25.199
 on a Windows Server
 2025 domain, a D M S A,
 
 8
-00:00:26.927 --> 00:00:32.622
+00:00:25.199 --> 00:00:30.538
 list what stays on the Kerberos island with
 an end date and, where it has S P N's,
 
 9
-00:00:32.622 --> 00:00:38.500
+00:00:30.538 --> 00:00:36.050
 an S P N owner, and reconcile every managed
 account with the program's end state.
 
 10
-00:00:38.500 --> 00:00:42.400
+00:00:36.050 --> 00:00:39.862
 Then you'll see the write path run
 a plan only by its approved hash.
 
 11
-00:00:42.400 --> 00:00:47.300
+00:00:39.862 --> 00:00:44.650
 The domain is fictional, and the
 apply changes only a fake, in memory.
 
 12
-00:00:47.300 --> 00:00:48.450
+00:00:48.450 --> 00:00:49.787
 Why does this matter?
 
 13
-00:00:48.450 --> 00:00:50.963
+00:00:49.787 --> 00:00:52.287
 Some workloads can't leave Kerberos yet.
 
 14
-00:00:50.963 --> 00:00:53.905
+00:00:52.287 --> 00:00:55.124
 A traditional service
 account with an S P N and a
 
 15
-00:00:53.905 --> 00:00:57.150
+00:00:55.124 --> 00:00:58.251
 password that never expires
 is the riskiest of them.
 
 16
-00:00:57.150 --> 00:01:02.135
+00:00:58.251 --> 00:01:02.752
 Microsoft Learn's guidance on securing
 group managed service accounts says
 
 17
-00:01:02.135 --> 00:01:06.575
+00:01:02.752 --> 00:01:06.762
 a G M S A gives the same workload a
 password that Windows changes for it.
 
 18
-00:01:06.575 --> 00:01:12.083
+00:01:06.762 --> 00:01:11.896
 And Learn's overview of delegated managed
 service accounts says a D M S A, on a
 
 19
-00:01:12.083 --> 00:01:18.125
+00:01:11.896 --> 00:01:17.525
 Windows Server 2025 domain, supersedes
 the old account and disables its password.
 
 20
-00:01:18.125 --> 00:01:22.435
+00:01:17.525 --> 00:01:21.564
 But a G M S A works only while
 Active Directory is authoritative,
 
 21
-00:01:22.435 --> 00:01:26.662
+00:01:21.564 --> 00:01:25.525
 which is why the program's guidance
 gives every one an end date.
 
 22
-00:01:26.662 --> 00:01:28.588
+00:01:25.525 --> 00:01:27.350
 So converting isn't the end.
 
 23
-00:01:28.588 --> 00:01:34.496
+00:01:27.350 --> 00:01:32.981
 Every G M S A and D M S A must either
 move to a workload identity, retire,
 
 24
-00:01:34.496 --> 00:01:37.827
+00:01:32.981 --> 00:01:36.155
 or sit on a dated Kerberos island list,
 
 25
-00:01:37.827 --> 00:01:42.124
+00:01:36.155 --> 00:01:40.250
 with an end date and, where it
 has S P N's, an S P N owner.
 
 26
-00:01:42.124 --> 00:01:44.215
+00:01:40.250 --> 00:01:42.229
 In this module you plan all three,
 
 27
-00:01:44.215 --> 00:01:48.075
+00:01:42.229 --> 00:01:45.910
 and you see the write path
 refuse a plan nobody approved.
 
 28
-00:01:49.740 --> 00:01:52.578
+00:01:49.660 --> 00:01:52.498
 Here's what you'll be able to
 do by the end of this module,
 
 29
-00:01:52.578 --> 00:01:54.965
+00:01:52.498 --> 00:01:54.885
 which takes about sixty
 minutes with the lab.
 
 30
-00:01:54.965 --> 00:01:58.490
+00:01:54.885 --> 00:01:58.410
 You'll name the four dispositions
 a Kerberos account can have,
 
 31
-00:01:58.490 --> 00:01:59.803
+00:01:58.410 --> 00:01:59.723
 and what each one needs.
 
 32
-00:01:59.803 --> 00:02:04.243
+00:01:59.723 --> 00:02:04.163
 You'll explain why a D M S A can't be
 used for a managed service account,
 
 33
-00:02:04.243 --> 00:02:07.553
+00:02:04.163 --> 00:02:07.473
 or for an account with
 unconstrained delegation.
 
 34
-00:02:07.553 --> 00:02:12.553
+00:02:07.473 --> 00:02:12.473
 You'll read the plan, the island list and
 the reconciliation for a fictional domain.
 
 35
-00:02:12.553 --> 00:02:17.465
+00:02:12.473 --> 00:02:17.385
 And you'll show that the write path runs
 only a plan whose hash was approved, sends
 
 36
-00:02:17.465 --> 00:02:22.153
+00:02:17.385 --> 00:02:22.073
 each write only as the pipeline or the
 person it belongs to, and never deletes.
 
 37
-00:02:22.153 --> 00:02:28.699
+00:02:22.073 --> 00:02:28.619
 Before you start, finish Module 1, because
 the lab reads Chapter 1's register, and
 
 38
-00:02:28.699 --> 00:02:34.742
+00:02:28.619 --> 00:02:34.662
 Module 3, where the matrix sends Kerberos-only
 accounts to a G M S A or a D M S A.
 
 39
-00:02:34.742 --> 00:02:39.577
+00:02:34.662 --> 00:02:39.497
 Lab 1 needs PowerShell 7.1 or
 later with Pester 5, and a clone.
 
 40
-00:02:39.577 --> 00:02:40.250
+00:02:39.497 --> 00:02:40.790
 No tenant.
 
 41
-00:02:40.250 --> 00:02:42.075
+00:02:44.590 --> 00:02:46.565
 Unit 1 is the guide's gate.
 
 42
-00:02:42.075 --> 00:02:47.493
+00:02:46.565 --> 00:02:51.322
 Its Step 5 is the program's guidance:
 build the target, give it two human owners,
 
 43
-00:02:47.493 --> 00:02:52.825
+00:02:51.322 --> 00:02:56.052
 run old and new in parallel for thirty
 days, then disable the legacy account.
 
 44
-00:02:52.825 --> 00:02:53.925
-Never delete it.
+00:02:56.052 --> 00:02:58.014
+The migration never deletes it.
 
 45
-00:02:53.925 --> 00:02:57.863
+00:02:58.014 --> 00:03:01.165
 Step 2 adds the
 prerequisites for a G M S A.
 
 46
-00:02:57.863 --> 00:03:01.119
+00:03:01.165 --> 00:03:04.069
 The forest needs one K D
 S root key, created once:
 
 47
-00:03:01.119 --> 00:03:05.317
+00:03:04.069 --> 00:03:07.813
 Microsoft Learn calls it a
 one-time operation in the forest,
 
 48
-00:03:05.317 --> 00:03:09.686
+00:03:07.813 --> 00:03:11.710
 and its page on creating the
 key says domain controllers wait
 
 49
-00:03:09.686 --> 00:03:13.713
+00:03:11.710 --> 00:03:15.302
 up to ten hours after it's created
 before they allow a G M S A.
 
 50
-00:03:13.713 --> 00:03:19.151
+00:03:15.302 --> 00:03:19.827
 And a G M S A's name must be unique
 in the forest, not just the domain.
 
 51
-00:03:19.151 --> 00:03:23.318
+00:03:19.827 --> 00:03:23.590
 Step 3's seventh step covers the
 Active Directory side of credentials:
 
 52
-00:03:23.318 --> 00:03:28.492
+00:03:23.590 --> 00:03:28.260
 Learn's guidance on securing group managed
 service accounts says Windows changes the
 
 53
-00:03:28.492 --> 00:03:30.791
+00:03:28.260 --> 00:03:30.336
 password every thirty days by default,
 
 54
-00:03:30.791 --> 00:03:34.312
+00:03:30.336 --> 00:03:33.515
 and the interval can be set only
 when the account is created.
 
 55
-00:03:34.312 --> 00:03:37.235
+00:03:33.515 --> 00:03:36.360
 The rollback for Step 5 is
 to re-enable the legacy
 
 56
-00:03:37.235 --> 00:03:40.450
+00:03:36.360 --> 00:03:39.490
 account and revert the
 application's configuration.
 
 57
-00:03:40.450 --> 00:03:43.305
+00:03:39.490 --> 00:03:42.135
 A delegated account runs
 the same thirty days:
 
 58
-00:03:43.305 --> 00:03:48.340
+00:03:42.135 --> 00:03:46.798
 Learn's overview of delegated managed
 service accounts says to wait at least two
 
 59
-00:03:48.340 --> 00:03:51.270
+00:03:46.798 --> 00:03:49.513
 ticket lifetimes, equivalent
 to fourteen days,
 
 60
-00:03:51.270 --> 00:03:53.675
+00:03:49.513 --> 00:03:51.740
 and recommends four, twenty-eight days.
 
 61
-00:03:53.675 --> 00:03:56.435
+00:03:51.740 --> 00:03:54.365
 The program's thirty
 days is its own choice,
 
 62
-00:03:56.435 --> 00:03:49.360
+00:03:54.365 --> 00:03:58.130
 longer than that, and it
 completes a migration only then.
 
 63
-00:03:49.360 --> 00:03:52.560
+00:04:01.930 --> 00:04:05.180
 Unit 2 starts with the
 context the code depends on.
 
 64
-00:03:52.560 --> 00:03:56.135
+00:04:05.180 --> 00:04:08.519
 Every Kerberos account has
 one of four dispositions,
 
 65
-00:03:56.135 --> 00:04:00.441
+00:04:08.519 --> 00:04:12.602
 and it's the application owner's
 decision from Module 3, D N P three,
 
 66
-00:04:00.441 --> 00:04:05.072
+00:04:12.602 --> 00:04:16.993
 which this chapter reads from Chapter
 3's run, never from a second list.
 
 67
-00:04:05.072 --> 00:04:10.843
+00:04:16.993 --> 00:04:22.466
 Replatform: to a G M S A or a D M S A,
 converted here, with the new account's name,
 
 68
-00:04:10.843 --> 00:04:15.048
+00:04:22.466 --> 00:04:26.455
 the workload and its hosts
 in one more reviewed file;
 
 69
-00:04:15.048 --> 00:04:20.134
+00:04:26.455 --> 00:04:31.279
 to a managed identity or an app
 registration, Chapter 5 moves it.
 
 70
-00:04:20.134 --> 00:04:25.594
+00:04:31.279 --> 00:04:36.386
 Keep: it stays, with an end date no later
 than G 5, or the island's end of life
 
 71
-00:04:25.594 --> 00:04:31.147
+00:04:36.386 --> 00:04:41.580
 where the program keeps a Kerberos island,
 and an S P N owner if it has S P N's.
 
 72
-00:04:31.147 --> 00:04:36.809
+00:04:41.580 --> 00:04:46.935
 Keep Kerberos: it stays on Kerberos with
 the authorizing official's acceptance, an
 
 73
-00:04:36.809 --> 00:04:41.972
+00:04:46.935 --> 00:04:51.818
 S P N owner, and an end date with the same
 bound, recorded by decision D oh eight.
 
 74
-00:04:41.972 --> 00:04:45.835
+00:04:51.818 --> 00:04:55.492
 Or retire, through the plan's
 reviewed decommission process.
 
 75
-00:04:45.835 --> 00:04:50.697
+00:04:55.492 --> 00:05:00.206
 The program adds rules of its own,
 its design guidance, not Microsoft's.
 
 76
-00:04:50.697 --> 00:04:53.123
+00:05:00.206 --> 00:05:02.542
 The disposition is Chapter 3's.
 
 77
-00:04:53.123 --> 00:04:57.787
+00:05:02.542 --> 00:05:06.779
 Who may retrieve a managed password
 is reviewed data: for a G M S A,
 
 78
-00:04:57.787 --> 00:05:02.272
+00:05:06.779 --> 00:05:10.854
 one domain local group of its
 hosts, never a computer account.
 
 79
-00:05:02.272 --> 00:05:05.648
+00:05:10.854 --> 00:05:14.155
 Every new account follows the
 managed service account standard.
 
 80
-00:05:05.648 --> 00:05:09.836
+00:05:14.155 --> 00:05:17.867
 Every write carries its SailPoint
 request and ServiceNow change.
 
 81
-00:05:09.836 --> 00:05:16.247
+00:05:17.867 --> 00:05:23.729
 The pipeline's own G M S A sends what it
 can, and a person sends the D M S A steps.
 
 82
-00:05:16.247 --> 00:05:20.761
+00:05:23.729 --> 00:05:27.955
 A D M S A migration runs thirty
 days before it completes.
 
 83
-00:05:20.761 --> 00:05:23.835
+00:05:27.955 --> 00:05:30.618
 Every account that stays
 ends within its bound.
 
 84
-00:05:23.835 --> 00:05:28.083
-And never delete: the old account is
-disabled and moved to a holding O U,
+00:05:30.618 --> 00:05:35.342
+And the code never deletes: the old account
+is disabled and moved to a holding O U.
 
 85
-00:05:28.083 --> 00:04:47.650
-and a person deletes it through
-the decommission ticket.
+00:05:35.342 --> 00:05:40.122
+If a G M S A replaced it, a person deletes
+it through the decommission ticket,
 
 86
-00:04:47.650 --> 00:04:52.363
+00:05:40.122 --> 00:05:42.943
+after ninety days disabled
+with no sign-ins.
+
+87
+00:05:42.943 --> 00:05:47.950
+If a D M S A replaced it, it stays
+disabled and is never deleted.
+
+88
+00:05:51.750 --> 00:05:55.888
 The check runs ten rules,
 N P I K R B oh one to ten.
 
-87
-00:04:52.363 --> 00:04:56.888
+89
+00:05:55.888 --> 00:06:00.139
 Oh one, oh four and oh eight come from
 Microsoft Learn's pages on the root key,
 
-88
-00:04:56.888 --> 00:05:02.006
+90
+00:06:00.139 --> 00:06:05.004
 delegated managed service accounts and
 securing group managed service accounts;
 
-89
-00:05:02.006 --> 00:05:04.750
+91
+00:06:05.004 --> 00:06:07.613
 the others are the
 program's design guidance.
 
-90
-00:05:04.750 --> 00:05:06.886
+92
+00:06:07.613 --> 00:06:09.662
 Oh one: there's no K D S root key,
 
-91
-00:05:06.886 --> 00:05:10.600
+93
+00:06:09.662 --> 00:06:13.225
 or one that became usable
 less than ten hours ago.
 
-92
-00:05:10.600 --> 00:05:13.974
+94
+00:06:13.225 --> 00:06:16.248
 Oh two: a Kerberos
 account has no disposition
 
-93
-00:05:13.974 --> 00:05:17.075
+95
+00:06:16.248 --> 00:06:19.025
 in Chapter 3's decisions,
 or an unknown one.
 
-94
-00:05:17.075 --> 00:05:22.758
+96
+00:06:19.025 --> 00:06:24.185
 Oh three: the accounts allowed to retrieve
 a managed password in Active Directory
 
-95
-00:05:22.758 --> 00:05:27.688
+97
+00:06:24.185 --> 00:06:28.662
 differ from the reviewed list, or a G M
 S A's list isn't one group of its hosts.
 
-96
-00:05:27.688 --> 00:05:31.362
+98
+00:06:28.662 --> 00:06:32.201
 Oh four is the one to
 remember: an unusable target.
 
-97
-00:05:31.362 --> 00:05:36.195
+99
+00:06:32.201 --> 00:06:36.816
 Learn's overview and F A Q for delegated
 managed service accounts say a D M S A
 
-98
-00:05:36.195 --> 00:05:38.845
+100
+00:06:36.816 --> 00:06:39.348
 can't come from a managed service account,
 
-99
-00:05:38.845 --> 00:05:43.988
+101
+00:06:39.348 --> 00:06:44.262
 can't serve an account with unconstrained
 delegation, which stops working once
 
-100
-00:05:43.988 --> 00:05:49.288
+102
+00:06:44.262 --> 00:06:49.325
 the migration completes, and needs Windows
 Server 2025 on the hosts and the domain.
 
-101
-00:05:49.288 --> 00:05:55.214
+103
+00:06:49.325 --> 00:06:54.749
 Oh five and oh six: an account that stays
 with no S P N owner where Chapter 3 asks
 
-102
-00:05:55.214 --> 00:06:00.199
+104
+00:06:54.749 --> 00:06:59.313
 for one, or no end date, or one past
 its bound: G 5, or the island's end of
 
-103
-00:06:00.199 --> 00:06:06.125
+105
+00:06:59.313 --> 00:07:04.737
 life where the program keeps a Kerberos
 island, for every account that stays.
 
-104
-00:06:06.125 --> 00:06:09.725
+106
+00:07:04.737 --> 00:07:08.001
 Oh seven: an account not
 reconciled with the end state.
 
-105
-00:06:09.725 --> 00:06:14.712
+107
+00:07:08.001 --> 00:07:12.900
 Oh eight warns about a privileged group,
 and oh nine hands SQL Server accounts on.
 
-106
-00:06:14.712 --> 00:06:18.477
+108
+00:07:12.900 --> 00:07:16.517
 And ten: a write with no
 SailPoint request or ServiceNow
 
-107
-00:06:18.477 --> 00:06:04.060
+109
+00:07:16.517 --> 00:07:20.530
 change isn't planned at all;
 the plan records it as blocked.
 
-108
-00:06:04.060 --> 00:06:07.425
+110
+00:07:24.280 --> 00:07:27.645
 Each account becomes one
 action in the plan, or,
 
-109
-00:06:07.425 --> 00:06:11.410
+111
+00:07:27.645 --> 00:07:31.630
 for a superseded account, a
 disable and a move together.
 
-110
-00:06:11.410 --> 00:06:16.520
+112
+00:07:31.630 --> 00:07:36.740
 The G M S A path: create it in the service
 account O U with a thirty-day interval,
 
-111
-00:06:16.520 --> 00:06:21.135
+113
+00:07:36.740 --> 00:07:41.355
 once the root key is ready and its
 retrievers are one reviewed group.
 
-112
-00:06:21.135 --> 00:06:25.398
+114
+00:07:41.355 --> 00:07:45.618
 Wait while the server owner installs
 it and changes the service's identity.
 
-113
-00:06:25.398 --> 00:06:28.798
+115
+00:07:45.618 --> 00:07:49.018
 Then a thirty-day parallel
 run, the program's guidance,
 
-114
-00:06:28.798 --> 00:06:32.972
+116
+00:07:49.018 --> 00:07:53.192
 and only then disable the old account
 and move it to the holding O U.
 
-115
-00:06:32.972 --> 00:06:36.534
+117
+00:07:53.192 --> 00:07:56.754
 The pipeline's own G M
 S A sends those writes.
 
-116
-00:06:36.534 --> 00:06:42.460
+118
+00:07:56.754 --> 00:08:02.680
 The D M S A path: create it, if it passes
 every limit, and start the migration.
 
-117
-00:06:42.460 --> 00:06:45.510
+119
+00:08:02.680 --> 00:08:05.730
 After the thirty-day
 parallel run, complete it.
 
-118
-00:06:45.510 --> 00:06:50.447
+120
+00:08:05.730 --> 00:08:10.667
 Microsoft Learn's overview of
 delegated managed service accounts says
 
-119
-00:06:50.447 --> 00:06:54.973
+121
+00:08:10.667 --> 00:08:15.193
 completing disables the old account
 and moves its S P N's to the D M S A.
 
-120
-00:06:54.973 --> 00:06:56.872
+122
+00:08:15.193 --> 00:08:17.092
 A person sends those steps.
 
-121
-00:06:56.872 --> 00:07:00.697
+123
+00:08:17.092 --> 00:08:20.917
 Set retrievers fixes a list that
 differs from the reviewed one.
 
-122
-00:07:00.697 --> 00:07:04.348
+124
+00:08:20.917 --> 00:08:24.568
 Anything else is recorded with
 its reason, and writes nothing.
 
-123
-00:07:04.348 --> 00:07:03.960
+125
+00:08:24.568 --> 00:08:29.860
 The same inputs always give the same
 bytes, so a reviewer approves one hash.
 
-124
-00:07:03.960 --> 00:07:05.385
+126
+00:08:33.610 --> 00:08:35.035
 These are the kit's design.
 
-125
-00:07:05.385 --> 00:07:07.997
+127
+00:08:35.035 --> 00:08:37.647
 Two outputs carry the chapter's end date.
 
-126
-00:07:07.997 --> 00:07:11.796
+128
+00:08:37.647 --> 00:08:41.446
 The island list holds every
 account that stays on Kerberos,
 
-127
-00:07:11.796 --> 00:07:14.975
+129
+00:08:41.446 --> 00:08:44.625
 with its disposition from
 Chapter 3, its S P N owner,
 
-128
-00:07:14.975 --> 00:07:17.455
+130
+00:08:44.625 --> 00:08:47.105
 its end date and the date that bounds it,
 
-129
-00:07:17.455 --> 00:07:22.029
+131
+00:08:47.105 --> 00:08:51.679
 the authorizing official's acceptance
 for an account kept on Kerberos,
 
-130
-00:07:22.029 --> 00:07:26.835
+132
+00:08:51.679 --> 00:08:56.485
 and whether it's ready for P four point
 six, the program's S P N retirement work.
 
-131
-00:07:26.835 --> 00:07:29.822
+133
+00:08:56.485 --> 00:08:59.472
 The hand-off is ready
 only when every row is.
 
-132
-00:07:29.822 --> 00:07:34.005
+134
+00:08:59.472 --> 00:09:03.655
 The reconciliation covers
 every G M S A and D M S A,
 
-133
-00:07:34.005 --> 00:07:37.973
+135
+00:09:03.655 --> 00:09:07.623
 existing or planned, and
 says where it ends up.
 
-134
-00:07:37.973 --> 00:07:41.051
+136
+00:09:07.623 --> 00:09:10.701
 Writing to the domain
 lives in a separate script,
 
-135
-00:07:41.051 --> 00:07:44.978
+137
+00:09:10.701 --> 00:09:14.628
 and it refuses to run unless the
 plan's hash is the approved one,
 
-136
-00:07:44.978 --> 00:07:48.596
+138
+00:09:14.628 --> 00:09:18.246
 the plan is for this domain and
 no more than seven days old,
 
-137
-00:07:48.596 --> 00:07:52.984
+139
+00:09:18.246 --> 00:09:22.634
 and each write carries its SailPoint
 request and ServiceNow change.
 
-138
-00:07:52.984 --> 00:07:54.973
+140
+00:09:22.634 --> 00:09:24.623
 Each write also says who sends it.
 
-139
-00:07:54.973 --> 00:08:01.238
+141
+00:09:24.623 --> 00:09:30.888
 Run as the pipeline, which must be the
 pipeline's own G M S A, it sends the G M S
 
-140
-00:08:01.238 --> 00:08:08.034
+142
+00:09:30.888 --> 00:09:37.684
 A creations, retriever changes, disables
 and moves, and refuses the D M S A steps.
 
-141
-00:08:08.034 --> 00:08:13.347
+143
+00:09:37.684 --> 00:09:42.997
 Run as a person, it sends the D M S
 A steps and refuses the pipeline's.
 
-142
-00:08:13.347 --> 00:08:16.323
+144
+00:09:42.997 --> 00:09:45.973
 So one approved plan is
 applied in two runs.
 
-143
-00:08:16.323 --> 00:08:20.422
+145
+00:09:45.973 --> 00:09:50.072
 Nothing that removes, undoes
 or resets is ever run.
 
-144
-00:08:20.422 --> 00:08:23.232
+146
+00:09:50.072 --> 00:09:52.882
 And the read holds no
 domain administration:
 
-145
-00:08:23.232 --> 00:08:28.470
+147
+00:09:52.882 --> 00:09:58.120
 Microsoft Learn's page for the root key
 class says its default security descriptor
 
-146
-00:08:28.470 --> 00:08:32.038
+148
+00:09:58.120 --> 00:10:01.688
 grants only Enterprise Admins,
 Domain Admins and SYSTEM,
 
-147
-00:08:32.038 --> 00:08:08.610
+149
+00:10:01.688 --> 00:10:07.050
 so the read gets a delegated read of the
 key's start and create times, nothing more.
 
-148
-00:08:08.610 --> 00:08:09.335
+150
+00:10:10.800 --> 00:10:11.525
 Try it.
 
-149
-00:08:09.335 --> 00:08:15.010
+151
+00:10:11.525 --> 00:10:17.200
 Lab 1 runs in the non-person identity
 folder of the examples, in PowerShell 7.
 
-150
-00:08:15.010 --> 00:08:20.267
+152
+00:10:17.200 --> 00:10:22.457
 Its step one makes the three runs Chapter
 6 reads: Chapter 1's register, Chapter
 
-151
-00:08:20.267 --> 00:08:25.360
+153
+00:10:22.457 --> 00:10:27.550
 2's owners and Chapter 3's decisions, so
 the chapter's steps are one ahead here.
 
-152
-00:08:25.360 --> 00:08:26.510
+154
+00:10:27.550 --> 00:10:28.700
 It prints nothing.
 
-153
-00:08:26.510 --> 00:08:30.931
+155
+00:10:28.700 --> 00:10:33.121
 The three folders hold the register,
 the owners and the owners' D
 
-154
-00:08:30.931 --> 00:08:35.522
+156
+00:10:33.121 --> 00:10:37.712
 N P three decisions, which Chapter
 6 reads instead of a second list.
 
-155
-00:08:35.522 --> 00:08:39.097
+157
+00:10:37.712 --> 00:10:41.287
 Step two runs Microsoft
 Learn's published gMSA,
 
-156
-00:08:39.097 --> 00:08:44.872
+158
+00:10:41.287 --> 00:10:47.062
 dMSA and root key procedures against the
 stand-ins: seventeen pass, none fail.
 
-157
-00:08:44.872 --> 00:08:47.510
+159
+00:10:47.062 --> 00:10:49.700
 Step three lists what each task runs.
 
-158
-00:08:47.510 --> 00:08:52.676
+160
+00:10:49.700 --> 00:10:54.866
 The read task, kerberos island, runs
 only the directory Get cmdlets:
 
-159
-00:08:52.676 --> 00:08:57.935
+161
+00:10:54.866 --> 00:11:00.125
 computers, domain controllers,
 objects, service accounts and users.
 
-160
-00:08:57.935 --> 00:08:59.961
+162
+00:11:00.125 --> 00:11:02.151
 The write task, kerberos apply,
 
-161
-00:08:59.961 --> 00:09:04.986
+163
+00:11:02.151 --> 00:11:07.176
 adds the cmdlets that create and set a
 service account, start and complete a
 
-162
-00:09:04.986 --> 00:09:10.011
+164
+00:11:07.176 --> 00:11:12.201
 migration, disable an account, and move
 a disabled account to the holding O U.
 
-163
-00:09:10.011 --> 00:09:15.360
+165
+00:11:12.201 --> 00:11:17.550
 Notice what's missing from both lists: no
 cmdlet that removes or undoes anything.
 
-164
-00:09:15.360 --> 00:09:08.630
+166
+00:11:17.550 --> 00:11:21.150
 The output on the slide is
 trimmed and wrapped to fit.
 
-165
-00:09:08.630 --> 00:09:12.109
+167
+00:11:24.950 --> 00:11:28.350
 Step four checks the Kerberos
 accounts and builds the plan.
 
-166
-00:09:12.109 --> 00:09:15.359
+168
+00:11:28.350 --> 00:11:31.575
 Nine accounts are in scope,
 and the root key is ready.
 
-167
-00:09:15.359 --> 00:09:19.173
+169
+00:11:31.575 --> 00:11:35.412
 There are six findings, one
 warning and two information items.
 
-168
-00:09:19.173 --> 00:09:22.353
+170
+00:11:35.412 --> 00:11:38.592
 The plan has ten actions,
 five of them writes:
 
-169
-00:09:22.353 --> 00:09:27.269
+171
+00:11:38.592 --> 00:11:43.362
 one completed migration, two new G
 M S A's, and two retriever changes.
 
-170
-00:09:27.269 --> 00:09:28.439
+172
+00:11:43.362 --> 00:11:44.587
 Nothing is sent.
 
-171
-00:09:28.439 --> 00:09:33.201
+173
+00:11:44.587 --> 00:11:49.163
 Run by counts the writes by who sends
 them: four the pipeline's, one a person's.
 
-172
-00:09:33.201 --> 00:09:35.411
+174
+00:11:49.163 --> 00:11:51.342
 The island list holds six accounts,
 
-173
-00:09:35.411 --> 00:09:39.370
+175
+00:11:51.342 --> 00:11:55.250
 four of them ready for P four point
 six, so the hand-off isn't ready.
 
-174
-00:09:39.370 --> 00:09:42.838
+176
+00:11:55.250 --> 00:11:58.375
 The reconciliation leaves
 one account unreconciled.
 
-175
-00:09:42.838 --> 00:09:45.443
+177
+00:11:58.375 --> 00:12:00.809
 The dispositions come
 from Chapter 3's run,
 
-176
-00:09:45.443 --> 00:09:49.136
+178
+00:12:00.809 --> 00:12:04.425
 and the program dates file must
 have the hash that run recorded.
 
-177
-00:09:49.136 --> 00:09:52.640
+179
+00:12:04.425 --> 00:12:07.713
 The plan's hash is the same on
 every run with these inputs.
 
-178
-00:09:52.640 --> 00:09:54.585
+180
+00:12:07.713 --> 00:12:09.725
 Step five reads the findings.
 
-179
-00:09:54.585 --> 00:09:59.150
+181
+00:12:09.725 --> 00:12:13.523
 svc webfront is still trusted
 for unconstrained delegation,
 
-180
-00:09:59.150 --> 00:10:02.860
+182
+00:12:13.523 --> 00:12:16.725
 which Book 2 moves to
 constrained delegation first.
 
-181
-00:10:02.860 --> 00:10:05.793
+183
+00:12:16.725 --> 00:12:19.448
 In Chapter 3 its owner
 kept it on Kerberos,
 
-182
-00:10:05.793 --> 00:10:11.746
+184
+00:12:19.448 --> 00:12:24.973
 with the authorizing official's acceptance,
 because the vendor's web tier supports
 
-183
-00:10:11.746 --> 00:10:17.053
+185
+00:12:24.973 --> 00:12:29.537
 no managed account; N P I K R B oh five
 flags it because it has no S P N owner.
 
-184
-00:10:17.053 --> 00:10:23.292
+186
+00:12:29.537 --> 00:12:35.803
 Oh five and oh six flag svc intranet:
 Chapter 3 re-platforms it to a G M S A,
 
-185
-00:10:23.292 --> 00:10:27.353
+187
+00:12:35.803 --> 00:12:40.200
 but it has no S P N owner and
 its end date is after G 5.
 
-186
-00:10:27.353 --> 00:10:31.831
+188
+00:12:40.200 --> 00:12:44.349
 The kept G M S A's end in August
 twenty twenty-seven, after D oh eight,
 
-187
-00:10:31.831 --> 00:10:37.301
+189
+00:12:44.349 --> 00:12:49.438
 which bounds no end date, and before the
 island's end of life, which is their bound.
 
-188
-00:10:37.301 --> 00:10:40.745
+190
+00:12:49.438 --> 00:12:52.838
 And oh eight warns that gmsa
 ops is in Domain Admins.
 
-189
-00:10:40.745 --> 00:10:43.681
+191
+00:12:52.838 --> 00:12:55.398
 N P I K R B oh three flags
 gmsa ops and gmsa web,
 
-190
-00:10:43.681 --> 00:10:49.134
+192
+00:12:55.398 --> 00:13:00.154
 because Active Directory still names
 computer accounts as their retrievers,
 
-191
-00:10:49.134 --> 00:10:09.630
+193
+00:13:00.154 --> 00:13:03.600
 where the reviewed list
 names each one's hosts group.
 
-192
-00:10:09.630 --> 00:10:11.342
+194
+00:13:07.350 --> 00:13:09.062
 Step six reads the plan.
 
-193
-00:10:11.342 --> 00:10:14.030
+195
+00:13:09.062 --> 00:13:11.750
 Ten actions, and these
 are the five writes.
 
-194
-00:10:14.030 --> 00:10:17.168
+196
+00:13:11.750 --> 00:13:14.888
 Set retrievers for gmsa ops and gmsa web.
 
-195
-00:10:17.168 --> 00:10:21.858
+197
+00:13:14.888 --> 00:13:19.578
 Create a G M S A for the managed
 service account msa print oh one,
 
-196
-00:10:21.858 --> 00:10:26.271
+198
+00:13:19.578 --> 00:13:23.991
 outbound-only because it holds
 no S P N, and for svc intranet,
 
-197
-00:10:26.271 --> 00:10:30.593
+199
+00:13:23.991 --> 00:13:28.313
 both in the service account O
 U with a thirty-day interval.
 
-198
-00:10:30.593 --> 00:10:34.290
+200
+00:13:28.313 --> 00:13:32.010
 And complete the D M S A
 migration for svc h r sync,
 
-199
-00:10:34.290 --> 00:10:39.979
+201
+00:13:32.010 --> 00:13:37.699
 whose migration started forty days
 ago, past the thirty-day parallel run.
 
-200
-00:10:39.979 --> 00:10:43.929
+202
+00:13:37.699 --> 00:13:41.649
 Each write carries its SailPoint
 request and ServiceNow change,
 
-201
-00:10:43.929 --> 00:10:45.392
+203
+00:13:41.649 --> 00:13:43.112
 or it wouldn't be planned.
 
-202
-00:10:45.392 --> 00:10:51.542
+204
+00:13:43.112 --> 00:13:49.262
 gmsa ops, gmsa web and svc webfront stay
 on the island, as Chapter 3 decided.
 
-203
-00:10:51.542 --> 00:10:55.180
+205
+00:13:49.262 --> 00:13:52.900
 The other actions are recorded with
 their reasons and write nothing.
 
-204
-00:10:55.180 --> 00:10:58.905
+206
+00:13:52.900 --> 00:13:56.625
 Step seven reads the island
 list and the reconciliation.
 
-205
-00:10:58.905 --> 00:11:02.980
+207
+00:13:56.625 --> 00:14:00.700
 Six island rows, each under the
 name the account will end up with
 
-206
-00:11:02.980 --> 00:11:07.055
+208
+00:14:00.700 --> 00:14:04.775
 and with its disposition, four of
 them ready for P four point six.
 
-207
-00:11:07.055 --> 00:11:11.649
+209
+00:14:04.775 --> 00:14:09.369
 gmsa intranet has no S P N owner
 and ends at the end of 2028,
 
-208
-00:11:11.649 --> 00:11:17.043
+210
+00:14:09.369 --> 00:14:14.763
 so it isn't ready, and its
 reconciliation outcome is unreconciled.
 
-209
-00:11:17.043 --> 00:11:22.162
+211
+00:14:14.763 --> 00:14:19.882
 svc webfront carries the authorizing
 official's acceptance from Chapter 3,
 
-210
-00:11:22.162 --> 00:11:06.240
+212
+00:14:19.882 --> 00:14:23.080
 so it becomes ready once
 it has an S P N owner.
 
-211
-00:11:06.240 --> 00:11:09.790
+213
+00:14:26.880 --> 00:14:30.430
 Step eight is the write path's
 dry run, as the pipeline.
 
-212
-00:11:09.790 --> 00:11:13.081
+214
+00:14:30.430 --> 00:14:33.721
 You take the plan's hash, which
 in a real run a second person
 
-213
-00:11:13.081 --> 00:11:16.565
+215
+00:14:33.721 --> 00:14:37.205
 would review and pass to you,
 and give it to the action script.
 
-214
-00:11:16.565 --> 00:11:20.201
+216
+00:14:37.205 --> 00:14:40.841
 It reports four would-send
 lines, the pipeline's writes,
 
-215
-00:11:20.201 --> 00:11:24.240
+217
+00:14:40.841 --> 00:14:44.880
 and refuses the fifth: the D M S
 A's completion is a person's step.
 
-216
-00:11:24.240 --> 00:11:25.465
+218
+00:14:44.880 --> 00:14:46.105
 It sends nothing.
 
-217
-00:11:25.465 --> 00:11:28.852
+219
+00:14:46.105 --> 00:14:49.492
 Step nine applies it to the
 fake, first as the pipeline,
 
-218
-00:11:28.852 --> 00:11:31.623
+220
+00:14:49.492 --> 00:14:52.263
 which sends its four
 writes, then as a person,
 
-219
-00:11:31.623 --> 00:11:36.627
+221
+00:14:52.263 --> 00:14:57.267
 which sends the completed migration for
 svc h r sync and refuses the other four.
 
-220
-00:11:36.627 --> 00:11:38.628
+222
+00:14:57.267 --> 00:14:59.268
 Each run re-reads every write.
 
-221
-00:11:38.628 --> 00:11:42.152
+223
+00:14:59.268 --> 00:15:02.792
 Then you pass a hash of zeros,
 a hash nobody approved.
 
-222
-00:11:42.152 --> 00:11:45.752
+224
+00:15:02.792 --> 00:15:06.392
 The script refuses: the plan's
 hash isn't the approved one,
 
-223
-00:11:45.752 --> 00:11:48.178
+225
+00:15:06.392 --> 00:15:08.818
 and it won't run a plan nobody reviewed.
 
-224
-00:11:48.178 --> 00:11:52.028
+226
+00:15:08.818 --> 00:15:12.668
 Pasted line by line, your shell
 carries on after the refusal.
 
-225
-00:11:52.028 --> 00:11:56.528
+227
+00:15:12.668 --> 00:15:17.168
 Step ten runs every test: five
 hundred sixty-seven pass, none fail.
 
-226
-00:11:56.528 --> 00:12:00.940
+228
+00:15:17.168 --> 00:15:21.580
 There's nothing to clean up: the run's
 results stay in their own dated folder.
 
-227
-00:12:04.690 --> 00:12:09.561
+229
+00:15:25.330 --> 00:15:30.201
 Lab 2 moves to a test Active
 Directory domain, never production,
 
-228
-00:12:09.561 --> 00:12:15.276
+230
+00:15:30.201 --> 00:15:35.916
 with at least one Windows Server 2025
 domain controller, a Windows Server
 
-229
-00:12:15.276 --> 00:12:20.428
+231
+00:15:35.916 --> 00:15:41.068
 2025 member server, an existing K D S
 root key, and Chapter 1's Lab 2 run.
 
-230
-00:12:20.428 --> 00:12:24.792
+232
+00:15:41.068 --> 00:15:45.432
 Make a traditional test account,
 a test managed service account,
 
-231
-00:12:24.792 --> 00:12:27.427
+233
+00:15:45.432 --> 00:15:48.067
 and the G M S A's domain
 local hosts group.
 
-232
-00:12:27.427 --> 00:12:32.307
+234
+00:15:48.067 --> 00:15:52.947
 Write the three inputs, with a test
 SailPoint request and ServiceNow change,
 
-233
-00:12:32.307 --> 00:12:34.553
+235
+00:15:52.947 --> 00:15:55.193
 and the test domain's standard file.
 
-234
-00:12:34.553 --> 00:12:38.978
+236
+00:15:55.193 --> 00:15:59.618
 Grant the read only the root key's
 two date attributes, nothing else.
 
-235
-00:12:38.978 --> 00:12:42.409
+237
+00:15:59.618 --> 00:16:03.049
 Run the check, then apply the
 plan as a person with Domain
 
-236
-00:12:42.409 --> 00:12:45.915
+238
+00:16:03.049 --> 00:16:06.555
 Admins or equivalent rights,
 with the test domain switch.
 
-237
-00:12:45.915 --> 00:12:51.526
+239
+00:16:06.555 --> 00:16:12.166
 The D M S A steps are a person's; in a
 test domain, before the pipeline exists,
 
-238
-00:12:51.526 --> 00:12:55.141
+240
+00:16:12.166 --> 00:16:15.781
 a person may also send the
 pipeline's G M S A step,
 
-239
-00:12:55.141 --> 00:12:59.040
+241
+00:16:15.781 --> 00:16:19.680
 which in production the
 pipeline's own G M S A sends.
 
-240
-00:12:59.040 --> 00:13:04.577
+242
+00:16:19.680 --> 00:16:25.217
 Start the D M S A migration, and complete
 it after the thirty-day parallel run.
 
-241
-00:13:04.577 --> 00:13:09.340
+243
+00:16:25.217 --> 00:16:29.980
 To back it out, step six runs the undo
 command from Microsoft Learn's page on
 
-242
-00:13:09.340 --> 00:13:12.931
+244
+00:16:29.980 --> 00:16:33.571
 setting up delegated managed
 service accounts, by hand,
 
-243
-00:13:12.931 --> 00:13:16.678
+245
+00:16:33.571 --> 00:16:37.318
 because the code never runs it,
 re-enables the test account,
 
-244
-00:13:16.678 --> 00:13:20.816
+246
+00:16:37.318 --> 00:16:41.456
 removes the test objects by hand,
 and deletes the output folders.
 
-245
-00:13:20.816 --> 00:13:22.965
+247
+00:16:41.456 --> 00:16:43.605
 The authors haven't run Lab 2.
 
-246
-00:13:22.965 --> 00:13:05.040
+248
+00:16:43.605 --> 00:16:47.110
 The workbook's Chapter 6
 has the exact commands.
 
-247
-00:13:05.040 --> 00:13:06.427
+249
+00:16:50.860 --> 00:16:52.247
 The federal requirement.
 
-248
-00:13:06.427 --> 00:13:11.332
+250
+00:16:52.247 --> 00:16:57.152
 The Kerberos accounts are the on-premises
 part of Gate 5, and the guide's
 
-249
-00:13:11.332 --> 00:13:15.728
+251
+00:16:57.152 --> 00:17:01.548
 validate step names I A five, I A
 nine and A U two for the whole gate.
 
-250
-00:13:15.728 --> 00:13:19.790
+252
+00:17:01.548 --> 00:17:05.610
 These are NIST special publication
 eight hundred fifty-three controls.
 
-251
-00:13:19.790 --> 00:13:23.255
+253
+00:17:05.610 --> 00:17:09.075
 The module's table gives the
 workbook chapter's main rows,
 
-252
-00:13:23.255 --> 00:13:24.803
+254
+00:17:09.075 --> 00:17:10.623
 with each step's evidence.
 
-253
-00:13:24.803 --> 00:13:28.291
+255
+00:17:10.623 --> 00:17:14.111
 For authenticator management
 and change control,
 
-254
-00:13:28.291 --> 00:13:31.614
+256
+00:17:14.111 --> 00:17:17.434
 the plan, with the register's
 and each input's hash.
 
-255
-00:13:31.614 --> 00:13:33.890
+257
+00:17:17.434 --> 00:17:19.710
 For account management, the findings.
 
-256
-00:13:33.890 --> 00:13:39.170
+258
+00:17:19.710 --> 00:17:24.990
 For least privilege and access restrictions
 for change, the rights each task holds,
 
-257
-00:13:39.170 --> 00:13:43.302
+259
+00:17:24.990 --> 00:17:29.122
 who sends each call, and the reviewed
 list of password retrievers.
 
-258
-00:13:43.302 --> 00:13:48.130
+260
+00:17:29.122 --> 00:17:33.950
 For automated system account
 management and separation of duties,
 
-259
-00:13:48.130 --> 00:13:52.268
+261
+00:17:33.950 --> 00:17:38.088
 the refused rows and the run-as
 record in each apply folder:
 
-260
-00:13:52.268 --> 00:13:56.665
+262
+00:17:38.088 --> 00:17:42.485
 the pipeline sends only its steps,
 a person only the D M S A steps.
 
-261
-00:13:56.665 --> 00:13:59.417
+263
+00:17:42.485 --> 00:17:45.237
 For account management and change control,
 
-262
-00:13:59.417 --> 00:14:03.240
+264
+00:17:45.237 --> 00:17:49.060
 the SailPoint request and
 ServiceNow change on every write.
 
-263
-00:14:03.240 --> 00:14:06.890
+265
+00:17:49.060 --> 00:17:52.710
 For the inventory, the island
 list and the reconciliation.
 
-264
-00:14:06.890 --> 00:14:09.988
+266
+00:17:52.710 --> 00:17:55.808
 And for change control
 and disabling accounts,
 
-265
-00:14:09.988 --> 00:14:14.515
+267
+00:17:55.808 --> 00:18:00.335
 the results and manifest in each
 apply folder, with each write re-read.
 
-266
-00:14:14.515 --> 00:14:18.645
+268
+00:18:00.335 --> 00:18:04.465
 K S I's are FedRAMP twenty X indicators
 for cloud service providers;
 
-267
-00:14:18.645 --> 00:14:21.272
+269
+00:18:04.465 --> 00:18:07.092
 the agency lines its
 evidence up with them,
 
-268
-00:14:21.272 --> 00:14:04.140
+270
+00:18:07.092 --> 00:18:11.510
 and which file supports which
 indicator is the program's mapping.
 
-269
-00:14:04.140 --> 00:14:06.241
+271
+00:18:15.310 --> 00:18:17.360
 Check yourself with two questions.
 
-270
-00:14:06.241 --> 00:14:10.353
+272
+00:18:17.360 --> 00:18:21.335
 First: an account is kept
 on Kerberos, Keep Kerberos.
 
-271
-00:14:10.353 --> 00:14:11.571
+273
+00:18:21.335 --> 00:18:22.523
 What must it have?
 
-272
-00:14:11.571 --> 00:14:15.854
+274
+00:18:22.523 --> 00:18:26.537
 The answer is b: the authorizing
 official's acceptance,
 
-273
-00:14:15.854 --> 00:14:21.295
+275
+00:18:26.537 --> 00:18:31.534
 an S P N owner and an end date no later
 than G 5, or the island's end of life.
 
-274
-00:14:21.295 --> 00:14:28.053
+276
+00:18:31.534 --> 00:18:37.735
 That's Chapter 3's rule for an account
 kept on Kerberos, recorded by D oh eight;
 
-275
-00:14:28.053 --> 00:14:31.323
+277
+00:18:37.735 --> 00:18:40.735
 a kept G M S A or D M
 S A has the same bound,
 
-276
-00:14:31.323 --> 00:14:35.078
+278
+00:18:40.735 --> 00:18:44.035
 and needs an S P N owner
 only if it has S P N's.
 
-277
-00:14:35.078 --> 00:14:39.753
+279
+00:18:44.035 --> 00:18:48.673
 The check enforces it with N
 P I K R B oh five and oh six.
 
-278
-00:14:39.753 --> 00:14:44.441
+280
+00:18:48.673 --> 00:18:53.360
 Second: why would this chapter
 block a D M S A for svc webfront?
 
-279
-00:14:44.441 --> 00:14:45.589
+281
+00:18:53.360 --> 00:18:54.735
 The answer is b.
 
-280
-00:14:45.589 --> 00:14:49.542
+282
+00:18:54.735 --> 00:18:57.970
 The account is trusted for
 unconstrained delegation,
 
-281
-00:14:49.542 --> 00:14:54.453
+283
+00:18:57.970 --> 00:19:02.356
 and Microsoft Learn's delegated
 managed service account documentation
 
-282
-00:14:54.453 --> 00:14:58.236
+284
+00:19:02.356 --> 00:19:05.735
 says that stops working once
 a D M S A migration completes.
 
-283
-00:14:58.236 --> 00:15:02.012
-That's N P I K R B oh four,
-and it's why the owner kept
-
-284
-00:15:02.012 --> 00:15:06.351
-the account on Kerberos
-instead of planning a D M S A.
-
 285
-00:15:06.351 --> 00:15:08.977
-The module page has three more questions,
+00:19:05.735 --> 00:19:07.985
+That's N P I K R B oh four.
 
 286
-00:15:08.977 --> 00:14:58.490
+00:19:07.985 --> 00:19:10.158
+The delegation itself is fixed first:
+
+287
+00:19:10.158 --> 00:19:14.573
+move the account to constrained or
+resource-based constrained delegation.
+
+288
+00:19:14.573 --> 00:19:17.159
+It's never a reason to
+keep the account as it is.
+
+289
+00:19:17.159 --> 00:19:19.279
+The module page has three more questions,
+
+290
+00:19:19.279 --> 00:19:21.770
 each linked to the
 section that answers it.
 
-287
-00:14:58.490 --> 00:14:59.315
+291
+00:19:25.520 --> 00:19:26.345
 To sum up.
 
-288
-00:14:59.315 --> 00:15:03.157
+292
+00:19:26.345 --> 00:19:30.187
 You checked nine Kerberos
 accounts in a fictional domain,
 
-289
-00:15:03.157 --> 00:15:06.439
+293
+00:19:30.187 --> 00:19:33.469
 read a plan with five writes,
 each with its request,
 
-290
-00:15:06.439 --> 00:15:11.801
+294
+00:19:33.469 --> 00:19:38.831
 change record and the identity that sends
 it, an island list and a reconciliation,
 
-291
-00:15:11.801 --> 00:15:14.203
+295
+00:19:38.831 --> 00:19:41.233
 applied the plan to a fake by its hash,
 
-292
-00:15:14.203 --> 00:15:18.765
+296
+00:19:41.233 --> 00:19:45.795
 as the pipeline and as a person, and
 saw a plan nobody approved refused.
 
-293
-00:15:18.765 --> 00:15:24.350
+297
+00:19:45.795 --> 00:19:51.380
 The evidence an ISSO keeps for Gate 5 from
 this module is the plan with its approved
 
-294
-00:15:24.350 --> 00:15:28.046
+298
+00:19:51.380 --> 00:19:55.076
 hash, the findings, the island
 list, the reconciliation,
 
-295
-00:15:28.046 --> 00:15:33.302
+299
+00:19:55.076 --> 00:20:00.332
 and the two apply folders' results and
 manifests, all dated, and the test result.
 
-296
-00:15:33.302 --> 00:15:36.377
+300
+00:20:00.332 --> 00:20:03.407
 Before you ship, work through
 the chapter's checklist.
 
-297
-00:15:36.377 --> 00:15:40.653
+301
+00:20:03.407 --> 00:20:07.683
 Next is Module 9: govern
 AI agent identities.
 
-298
-00:15:40.653 --> 00:15:46.099
+302
+00:20:07.683 --> 00:20:13.129
 Agents follow every gate you've done so far,
 and add three things: an agent can act,
 
-299
-00:15:46.099 --> 00:15:51.127
+303
+00:20:13.129 --> 00:20:18.220
 a blueprint holds every agent's
 credentials, and creation has to be gated.

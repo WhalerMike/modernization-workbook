@@ -1,59 +1,59 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.775
+00:00:00.100 --> 00:00:03.687
 Authentication modernization starts
 from the federal requirement.
 
 2
-00:00:03.775 --> 00:00:08.111
+00:00:03.687 --> 00:00:07.445
 OMB M-22-09 requires
 phishing-resistant MFA,
 
 3
-00:00:08.111 --> 00:00:13.000
+00:00:07.445 --> 00:00:11.738
 and an end to methods like SMS and
 voice codes for routine access.
 
 4
-00:00:13.000 --> 00:00:16.640
+00:00:11.738 --> 00:00:15.175
 Its targets were set for
 the end of fiscal year 2024,
 
 5
-00:00:16.640 --> 00:00:19.500
+00:00:15.175 --> 00:00:17.876
 so these are requirements now, not goals.
 
 6
-00:00:19.500 --> 00:00:21.250
+00:00:17.876 --> 00:00:19.600
 That reorders the roadmap.
 
 7
-00:00:21.250 --> 00:00:26.605
+00:00:19.600 --> 00:00:24.936
 Older plans put smart cards last, but a
 federal workforce already carries PIV cards,
 
 8
-00:00:26.605 --> 00:00:32.037
+00:00:24.936 --> 00:00:30.350
 so certificate-based authentication straight
 against Entra ID is the fastest path.
 
 9
-00:00:32.037 --> 00:00:37.483
+00:00:30.350 --> 00:00:35.341
 The program goes in four phases: privileged
 accounts first, then every card holder,
 
 10
-00:00:37.483 --> 00:00:42.688
+00:00:35.341 --> 00:00:40.112
 then managed Windows devices on Windows
 Hello, then everyone else on passkeys.
 
 11
-00:00:42.688 --> 00:00:46.515
+00:00:40.112 --> 00:00:43.508
 Then the legacy cutoff: find
 the remaining legacy sign-ins,
 
 12
-00:00:46.515 --> 00:00:51.401
+00:00:43.508 --> 00:00:47.400
 move them, block them, and watch for
 thirty days until there are none.

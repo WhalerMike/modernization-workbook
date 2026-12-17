@@ -1,82 +1,82 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.775
+00:00:00.100 --> 00:00:00.987
 Try it.
 
 2
-00:00:00.775 --> 00:00:04.151
+00:00:00.987 --> 00:00:03.771
 Lab 1 runs each check
 against a fictional fleet
 
 3
-00:00:04.151 --> 00:00:07.700
+00:00:03.771 --> 00:00:06.750
 of nine devices and six
 Autopilot registrations.
 
 4
-00:00:07.700 --> 00:00:10.162
+00:00:06.750 --> 00:00:09.050
 Here's step two, compliance coverage.
 
 5
-00:00:10.162 --> 00:00:14.871
+00:00:09.050 --> 00:00:13.615
 Two policies reach no device: the
 kiosk policy has only an exclusion,
 
 6
-00:00:14.871 --> 00:00:17.899
+00:00:13.615 --> 00:00:16.550
 and an old Mac pilot has
 no assignment at all.
 
 7
-00:00:17.899 --> 00:00:21.806
+00:00:16.550 --> 00:00:20.407
 Two devices, a kiosk and a Mac,
 have no policy reporting on them,
 
 8
-00:00:21.806 --> 00:00:25.712
+00:00:20.407 --> 00:00:24.263
 so with the tenant's default
 setting they count as compliant.
 
 9
-00:00:25.712 --> 00:00:29.398
+00:00:24.263 --> 00:00:27.666
 And W S zero zero zero two
 is flagged as ambiguous:
 
 10
-00:00:29.398 --> 00:00:34.374
+00:00:27.666 --> 00:00:32.262
 two devices share that name, so a
 status row could belong to either.
 
 11
-00:00:34.374 --> 00:00:37.688
+00:00:32.262 --> 00:00:35.425
 Step five reads Autopilot
 profile assignment,
 
 12
-00:00:37.688 --> 00:00:40.662
+00:00:35.425 --> 00:00:38.263
 which is only in beta,
 and the result says so.
 
 13
-00:00:40.662 --> 00:00:45.712
+00:00:38.263 --> 00:00:43.000
 Of six registrations, two are assigned in
 sync and four aren't: one out of sync,
 
 14
-00:00:45.712 --> 00:00:48.236
+00:00:43.000 --> 00:00:45.368
 one failed on hardware requirements,
 
 15
-00:00:48.236 --> 00:00:51.575
+00:00:45.368 --> 00:00:48.501
 one not assigned, and one
 pending with no group tag.
 
 16
-00:00:51.575 --> 00:00:54.436
+00:00:48.501 --> 00:00:51.159
 The lab repeats two checks in PowerShell,
 
 17
-00:00:54.436 --> 00:00:58.475
+00:00:51.159 --> 00:00:54.912
 with the same results, and the
 Intune tests pass: seventeen.

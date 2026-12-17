@@ -1,53 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.400
+00:00:00.100 --> 00:00:01.675
 Here's what done looks like.
 
 2
-00:00:01.400 --> 00:00:04.624
+00:00:01.675 --> 00:00:04.754
 On the group side: a file
 that passes its own check,
 
 3
-00:00:04.624 --> 00:00:07.123
+00:00:04.754 --> 00:00:07.179
 with an end and a ticket on every entry;
 
 4
-00:00:07.123 --> 00:00:10.992
+00:00:07.179 --> 00:00:10.933
 role-assignable groups wherever
 a role is held; no nesting,
 
 5
-00:00:10.992 --> 00:00:15.829
+00:00:10.933 --> 00:00:15.627
 and no owners on tier zero; and policies
 that match the reviewed settings,
 
 6
-00:00:15.829 --> 00:00:19.537
+00:00:15.627 --> 00:00:19.225
 with the activation gate
 selected once its policy is On.
 
 7
-00:00:19.537 --> 00:00:22.972
+00:00:19.225 --> 00:00:22.545
 On the run side: approver groups
 with at least two people,
 
 8
-00:00:22.972 --> 00:00:27.899
+00:00:22.545 --> 00:00:27.309
 a plan reviewed by someone other than its
 author, a rerun that shows nothing left
 
 9
-00:00:27.899 --> 00:00:32.751
+00:00:27.309 --> 00:00:32.000
 to change, apps holding exactly what they
 need, and pinned pages still matching.
 
 10
-00:00:32.751 --> 00:00:36.587
+00:00:32.000 --> 00:00:35.312
 Next, Chapter 6 takes
 PIM to Azure resources.
 
 11
-00:00:36.587 --> 00:00:37.687
+00:00:35.312 --> 00:00:36.580
 Thanks for watching.
