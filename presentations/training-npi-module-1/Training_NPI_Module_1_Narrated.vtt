@@ -264,758 +264,758 @@ and for the program's workload identities
 in AWS GovCloud and O C I, check ten.
 
 56
-00:03:39.710 --> 00:03:42.085
+00:03:40.670 --> 00:03:43.045
 Unit 2 is the register as code.
 
 57
-00:03:42.085 --> 00:03:45.063
+00:03:43.045 --> 00:03:46.023
 It reads two collections
 from Active Directory,
 
 58
-00:03:45.063 --> 00:03:48.935
+00:03:46.023 --> 00:03:49.895
 nine from Microsoft Graph, and
 one from Azure Resource Manager.
 
 59
-00:03:48.935 --> 00:03:52.337
+00:03:49.895 --> 00:03:53.297
 From the directory: the user
 accounts used as services,
 
 60
-00:03:52.337 --> 00:03:57.252
+00:03:53.297 --> 00:03:58.212
 found with Learn's three criteria and
 the naming convention in one server-side
 
 61
-00:03:57.252 --> 00:04:00.579
+00:03:58.212 --> 00:04:01.539
 query; and the managed service
 accounts of every kind,
 
 62
-00:04:00.579 --> 00:04:02.847
+00:04:01.539 --> 00:04:03.807
 with who may retrieve each password.
 
 63
-00:04:02.847 --> 00:04:07.731
+00:04:03.807 --> 00:04:08.691
 From Graph: app registrations with
 their owners and federated credentials;
 
 64
-00:04:07.731 --> 00:04:12.847
+00:04:08.691 --> 00:04:13.807
 service principals by type; Graph's own app
 roles, so a permission shows up by name;
 
 65
-00:04:12.847 --> 00:04:18.273
+00:04:13.807 --> 00:04:19.233
 and the delegated consent grants, where
 tenant-wide consent shows as all principals.
 
 66
-00:04:18.273 --> 00:04:21.812
+00:04:19.233 --> 00:04:22.772
 And one read people forget:
 a user-assigned identity's
 
 67
-00:04:21.812 --> 00:04:25.834
+00:04:22.772 --> 00:04:26.794
 federated credentials live in
 Resource Manager, not in Graph.
 
 68
-00:04:25.834 --> 00:04:29.003
+00:04:26.794 --> 00:04:29.963
 Every identity gets one
 row with the same columns,
 
 69
-00:04:29.003 --> 00:04:33.000
+00:04:29.963 --> 00:04:33.960
 whatever its type, so the whole
 register lands in one file.
 
 70
-00:04:36.750 --> 00:04:39.159
+00:04:37.710 --> 00:04:40.119
 Every call goes through one reader,
 
 71
-00:04:39.159 --> 00:04:43.062
+00:04:40.119 --> 00:04:44.022
 built for one task in one cloud,
 and it enforces five rules.
 
 72
-00:04:43.062 --> 00:04:48.025
+00:04:44.022 --> 00:04:48.985
 Only declared calls: the configuration
 file lists each call with its permission,
 
 73
-00:04:48.025 --> 00:04:52.025
+00:04:48.985 --> 00:04:52.985
 and a call the task doesn't declare
 throws before anything is sent.
 
 74
-00:04:52.025 --> 00:04:53.743
+00:04:52.985 --> 00:04:54.703
 Reads only: it sends GET,
 
 75
-00:04:53.743 --> 00:04:58.175
+00:04:54.703 --> 00:04:59.135
 and runs only the directory Get
 cmdlets the call list names.
 
 76
-00:04:58.175 --> 00:05:01.655
+00:04:59.135 --> 00:05:02.615
 One host: every URL,
 including every next link,
 
 77
-00:05:01.655 --> 00:05:07.675
+00:05:02.615 --> 00:05:08.635
 must be on the cloud's own Graph or Resource
 Manager host, or the token isn't sent.
 
 78
-00:05:07.675 --> 00:05:12.925
+00:05:08.635 --> 00:05:13.885
 One tenant: a live run refuses a session
 in another cloud or another tenant.
 
 79
-00:05:12.925 --> 00:05:16.262
+00:05:13.885 --> 00:05:17.222
 And every page: collections
 are read to the end.
 
 80
-00:05:16.262 --> 00:05:18.237
+00:05:17.222 --> 00:05:19.197
 One permission deserves a note.
 
 81
-00:05:18.237 --> 00:05:22.942
+00:05:19.197 --> 00:05:23.902
 The inventory holds Directory dot Read dot
 All only because Microsoft Learn's page
 
 82
-00:05:22.942 --> 00:05:27.851
+00:05:23.902 --> 00:05:28.811
 for listing delegated permission grants
 names it as the least-privileged permission.
 
 83
-00:05:27.851 --> 00:05:32.730
+00:05:28.811 --> 00:05:33.690
 It's the broadest read the inventory
 holds, and that's the only reason.
 
 84
-00:05:36.480 --> 00:05:40.420
+00:05:37.440 --> 00:05:41.380
 Risk, the candidate target and the
 stale lead come from the program,
 
 85
-00:05:40.420 --> 00:05:43.142
+00:05:41.380 --> 00:05:44.102
 not from Microsoft, so
 they're design guidance.
 
 86
-00:05:43.142 --> 00:05:47.983
+00:05:44.102 --> 00:05:48.943
 An enabled identity is high risk for a
 password that never expires or hasn't changed
 
 87
-00:05:47.983 --> 00:05:52.473
+00:05:48.943 --> 00:05:53.433
 in more than three hundred sixty-five
 days, membership of a privileged Active
 
 88
-00:05:52.473 --> 00:05:57.243
+00:05:53.433 --> 00:05:58.203
 Directory group, unconstrained delegation,
 or a high-privilege Graph permission.
 
 89
-00:05:57.243 --> 00:06:01.046
+00:05:58.203 --> 00:06:02.006
 Other enabled traditional
 accounts, managed service accounts,
 
 90
-00:06:01.046 --> 00:06:05.567
+00:06:02.006 --> 00:06:06.527
 legacy service principals and anything
 holding a client secret are medium.
 
 91
-00:06:05.567 --> 00:06:06.992
+00:06:06.527 --> 00:06:07.952
 Everything else is low.
 
 92
-00:06:06.992 --> 00:06:11.680
+00:06:07.952 --> 00:06:12.640
 The target is only a candidate;
 Module 3 makes the decision.
 
 93
-00:06:11.680 --> 00:06:16.316
+00:06:12.640 --> 00:06:17.276
 A stale lead is an enabled directory
 account with no logon in ninety days,
 
 94
-00:06:16.316 --> 00:06:19.794
+00:06:17.276 --> 00:06:20.754
 and it's only a lead, because
 Microsoft Learn documents
 
 95
-00:06:19.794 --> 00:06:23.580
+00:06:20.754 --> 00:06:24.540
 that the last logon timestamp
 isn't updated at every sign-in.
 
 96
-00:06:23.580 --> 00:06:27.705
+00:06:24.540 --> 00:06:28.665
 Confirm it against the domain
 controller and Entra sign-in logs.
 
 97
-00:06:27.705 --> 00:06:31.555
+00:06:28.665 --> 00:06:32.515
 The code never disables,
 moves or deletes anything.
 
 98
-00:06:31.555 --> 00:06:36.660
+00:06:32.515 --> 00:06:37.620
 And SQL Server and LDAP-bind accounts
 are handed to the Data Platform plan.
 
 99
-00:06:40.410 --> 00:06:46.860
+00:06:41.370 --> 00:06:47.820
 The register becomes findings, under nine
 rules, N P I I N V oh one to oh nine.
 
 100
-00:06:46.860 --> 00:06:50.458
+00:06:47.820 --> 00:06:51.418
 Only the first is a hard
 finding: a high-risk identity,
 
 101
-00:06:50.458 --> 00:06:53.135
+00:06:51.418 --> 00:06:54.095
 with its reasons and candidate target.
 
 102
-00:06:53.135 --> 00:06:56.298
+00:06:54.095 --> 00:06:57.258
 The rest are warnings to
 act on, or information.
 
 103
-00:06:56.298 --> 00:06:58.448
+00:06:57.258 --> 00:06:59.408
 Oh two is a stale lead to confirm.
 
 104
-00:06:58.448 --> 00:07:01.062
+00:06:59.408 --> 00:07:02.022
 Oh three is an app registration or legacy
 
 105
-00:07:01.062 --> 00:07:03.984
+00:07:02.022 --> 00:07:04.944
 service principal with
 fewer than two owners.
 
 106
-00:07:03.984 --> 00:07:09.410
+00:07:04.944 --> 00:07:10.370
 Oh four is a client secret, and oh five an
 expired credential still on the object.
 
 107
-00:07:09.410 --> 00:07:13.323
+00:07:10.370 --> 00:07:14.283
 Oh six is a delegated grant
 consented for all users.
 
 108
-00:07:13.323 --> 00:07:18.347
+00:07:14.283 --> 00:07:19.307
 Oh seven, information only, is an
 account handed to the Data Platform plan.
 
 109
-00:07:18.347 --> 00:07:21.365
+00:07:19.307 --> 00:07:22.325
 Oh eight is an account
 found only by a password
 
 110
-00:07:21.365 --> 00:07:23.985
+00:07:22.325 --> 00:07:24.945
 that never expires, which may be a person.
 
 111
-00:07:23.985 --> 00:07:27.072
+00:07:24.945 --> 00:07:28.032
 And oh nine is a type the
 register doesn't classify.
 
 112
-00:07:27.072 --> 00:07:32.760
+00:07:28.032 --> 00:07:33.720
 Every finding has a stable I D, so the
 same gap keeps its name from run to run.
 
 113
-00:07:36.510 --> 00:07:37.235
+00:07:37.470 --> 00:07:38.195
 Try it.
 
 114
-00:07:37.235 --> 00:07:41.566
+00:07:38.195 --> 00:07:42.526
 Lab 1 runs in the non-person
 identity folder of the examples,
 
 115
-00:07:41.566 --> 00:07:44.748
+00:07:42.526 --> 00:07:45.708
 in PowerShell 7, against
 a fictional estate.
 
 116
-00:07:44.748 --> 00:07:47.760
+00:07:45.708 --> 00:07:48.720
 Nothing signs in to anything
 or sends a request.
 
 117
-00:07:47.760 --> 00:07:53.047
+00:07:48.720 --> 00:07:54.007
 Step one runs Learn's own samples,
 exactly as published, against stand-ins.
 
 118
-00:07:53.047 --> 00:07:58.697
+00:07:54.007 --> 00:07:59.657
 Twenty pass, none fail, and ten aren't
 run, because those ten are Chapter 2's.
 
 119
-00:07:58.697 --> 00:08:01.285
+00:07:59.657 --> 00:08:02.245
 Step two lists what the inventory needs.
 
 120
-00:08:01.285 --> 00:08:06.535
+00:08:02.245 --> 00:08:07.495
 Two Graph permissions: Application dot Read
 dot All and Directory dot Read dot All.
 
 121
-00:08:06.535 --> 00:08:08.073
+00:08:07.495 --> 00:08:09.033
 The Reader role in Azure.
 
 122
-00:08:08.073 --> 00:08:13.723
+00:08:09.033 --> 00:08:14.683
 And in Active Directory, only the default
 read every authenticated domain user has.
 
 123
-00:08:13.723 --> 00:08:16.098
+00:08:14.683 --> 00:08:17.058
 Notice that nothing ends in ReadWrite.
 
 124
-00:08:16.098 --> 00:08:18.159
+00:08:17.058 --> 00:08:19.119
 The inventory can't change anything,
 
 125
-00:08:18.159 --> 00:08:22.840
+00:08:19.119 --> 00:08:23.800
 and that's what you'd show an assessor
 who asks what the reading process may do.
 
 126
-00:08:26.590 --> 00:08:30.427
+00:08:27.550 --> 00:08:31.387
 Step three runs the inventory
 against the fictional estate.
 
 127
-00:08:30.427 --> 00:08:34.839
+00:08:31.387 --> 00:08:35.799
 It reads thirty-five identities,
 fifteen from Active Directory and
 
 128
-00:08:34.839 --> 00:08:39.328
+00:08:35.799 --> 00:08:40.288
 twenty from Entra, and rates eight
 high, eight medium and nineteen low.
 
 129
-00:08:39.328 --> 00:08:43.322
+00:08:40.288 --> 00:08:44.282
 That's eight findings, eleven
 warnings and three information items,
 
 130
-00:08:43.322 --> 00:08:46.389
+00:08:44.282 --> 00:08:47.349
 and three accounts handed
 to the Data Platform plan.
 
 131
-00:08:46.389 --> 00:08:51.478
+00:08:47.349 --> 00:08:52.438
 The manifest records the tenant, every
 request, and a hash of every file.
 
 132
-00:08:51.478 --> 00:08:54.453
+00:08:52.438 --> 00:08:55.413
 Step four reads the eight
 high-risk identities.
 
 133
-00:08:54.453 --> 00:08:59.063
+00:08:55.413 --> 00:09:00.023
 Three accounts have passwords that
 never expire, and one of them,
 
 134
-00:08:59.063 --> 00:09:02.891
+00:09:00.023 --> 00:09:03.851
 svc oldftp, is also a stale
 lead, so verify its use first.
 
 135
-00:09:02.891 --> 00:09:06.534
+00:09:03.851 --> 00:09:07.494
 j doe was found only by a
 password that never expires,
 
 136
-00:09:06.534 --> 00:09:09.415
+00:09:07.494 --> 00:09:10.375
 so it may be a person,
 not a service account.
 
 137
-00:09:09.415 --> 00:09:12.537
+00:09:10.375 --> 00:09:13.497
 Others sit in Backup
 Operators or Domain Admins,
 
 138
-00:09:12.537 --> 00:09:15.503
+00:09:13.497 --> 00:09:16.463
 or are trusted for
 unconstrained delegation.
 
 139
-00:09:15.503 --> 00:09:19.640
+00:09:16.463 --> 00:09:20.600
 And the Mail Automation app holds
 a directory-wide write permission.
 
 140
-00:09:23.440 --> 00:09:26.228
+00:09:24.400 --> 00:09:27.188
 Step five shows the
 reader's rules at work.
 
 141
-00:09:26.228 --> 00:09:29.832
+00:09:27.188 --> 00:09:30.792
 You build a reader for the inventory
 task, with the fixture invoker
 
 142
-00:09:29.832 --> 00:09:33.752
+00:09:30.792 --> 00:09:34.712
 standing in for the network, and ask it
 for a call the task doesn't declare.
 
 143
-00:09:33.752 --> 00:09:35.538
+00:09:34.712 --> 00:09:36.498
 It refuses before anything is sent,
 
 144
-00:09:35.538 --> 00:09:38.802
+00:09:36.498 --> 00:09:39.762
 and tells you to add the call to
 the call list with its permission.
 
 145
-00:09:38.802 --> 00:09:43.448
+00:09:39.762 --> 00:09:44.408
 Then you ask for the cloud G C C in
 capitals, and it refuses that too:
 
 146
-00:09:43.448 --> 00:09:47.391
+00:09:44.408 --> 00:09:48.351
 the cloud names are global
 and gcc, and it never guesses.
 
 147
-00:09:47.391 --> 00:09:50.553
+00:09:48.351 --> 00:09:51.513
 Step six reads the hand-off
 to the Data Platform plan.
 
 148
-00:09:50.553 --> 00:09:55.984
+00:09:51.513 --> 00:09:56.944
 Two accounts go by their SQL Server
 service principal names, svc sqlprod and
 
 149
-00:09:55.984 --> 00:10:00.839
+00:09:56.944 --> 00:10:01.799
 the group managed account gmsa sql, and
 one, svc ldapbind, goes by its name.
 
 150
-00:10:00.839 --> 00:10:05.377
+00:10:01.799 --> 00:10:06.337
 Step seven runs every test: five
 hundred sixty-seven pass, none fail.
 
 151
-00:10:05.377 --> 00:10:09.790
+00:10:06.337 --> 00:10:10.750
 There's nothing to clean up: the run's
 results stay in their own dated folder.
 
 152
-00:10:13.540 --> 00:10:17.465
+00:10:14.500 --> 00:10:18.425
 Lab 2 runs the same inventory
 against your own test tenant.
 
 153
-00:10:17.465 --> 00:10:20.907
+00:10:18.425 --> 00:10:21.867
 You need a test tenant in
 the worldwide or G C C cloud,
 
 154
-00:10:20.907 --> 00:10:25.415
+00:10:21.867 --> 00:10:26.375
 with a test Azure subscription,
 and a test Active Directory domain.
 
 155
-00:10:25.415 --> 00:10:28.140
+00:10:26.375 --> 00:10:29.100
 Never production, and
 only fictional people.
 
 156
-00:10:28.140 --> 00:10:31.615
+00:10:29.100 --> 00:10:32.575
 Register a reading app with
 a certificate, not a secret.
 
 157
-00:10:31.615 --> 00:10:35.866
+00:10:32.575 --> 00:10:36.826
 Grant it Application dot Read dot
 All and Directory dot Read dot All,
 
 158
-00:10:35.866 --> 00:10:37.915
+00:10:36.826 --> 00:10:38.875
 and Reader on one resource group.
 
 159
-00:10:37.915 --> 00:10:39.484
+00:10:38.875 --> 00:10:40.444
 Then run the inventory live,
 
 160
-00:10:39.484 --> 00:10:42.977
+00:10:40.444 --> 00:10:43.937
 and compare the register with
 the lists in the admin center.
 
 161
-00:10:42.977 --> 00:10:45.684
+00:10:43.937 --> 00:10:46.644
 That comparison is what
 tells you whether a real
 
 162
-00:10:45.684 --> 00:10:48.390
+00:10:46.644 --> 00:10:49.350
 tenant returns the shapes
 the fixtures assumed.
 
 163
-00:10:48.390 --> 00:10:53.080
+00:10:49.350 --> 00:10:54.040
 To back it out, step eight removes the
 Reader assignment and the two permissions,
 
 164
-00:10:53.080 --> 00:10:57.415
+00:10:54.040 --> 00:10:58.375
 deletes the app registration and its
 certificate, and deletes the output.
 
 165
-00:10:57.415 --> 00:10:59.565
+00:10:58.375 --> 00:11:00.525
 The authors haven't run Lab 2.
 
 166
-00:10:59.565 --> 00:11:02.890
+00:11:00.525 --> 00:11:03.850
 The workbook's Chapter 1
 has the exact commands.
 
 167
-00:11:06.640 --> 00:11:08.027
+00:11:07.600 --> 00:11:08.987
 The federal requirement.
 
 168
-00:11:08.027 --> 00:11:11.810
+00:11:08.987 --> 00:11:12.770
 Gate 1 supports NIST
 special publication eight
 
 169
-00:11:11.810 --> 00:11:15.403
+00:11:12.770 --> 00:11:16.363
 hundred fifty-three A C two,
 I A four and C M eight.
 
 170
-00:11:15.403 --> 00:11:19.577
+00:11:16.363 --> 00:11:20.537
 Your organization still sets the
 organization-defined parameters,
 
 171
-00:11:19.577 --> 00:11:22.727
+00:11:20.537 --> 00:11:23.687
 and the assessor decides
 whether each is satisfied.
 
 172
-00:11:22.727 --> 00:11:25.964
+00:11:23.687 --> 00:11:26.924
 The module's table maps
 each one to its evidence.
 
 173
-00:11:25.964 --> 00:11:29.871
+00:11:26.924 --> 00:11:30.831
 For C M eight, system component
 inventory, it's the register,
 
 174
-00:11:29.871 --> 00:11:34.265
+00:11:30.831 --> 00:11:35.225
 as JSON and as a spreadsheet file,
 and the Data Platform hand-off.
 
 175
-00:11:34.265 --> 00:11:36.932
+00:11:35.225 --> 00:11:37.892
 For account and identifier management,
 
 176
-00:11:36.932 --> 00:11:40.327
+00:11:37.892 --> 00:11:41.287
 it's the register's identity,
 type and owner columns.
 
 177
-00:11:40.327 --> 00:11:44.877
+00:11:41.287 --> 00:11:45.837
 For privileged accounts and authenticator
 management, the high-risk findings.
 
 178
-00:11:44.877 --> 00:11:47.877
+00:11:45.837 --> 00:11:48.837
 For least privilege of the
 reading process itself,
 
 179
-00:11:47.877 --> 00:11:50.091
+00:11:48.837 --> 00:11:51.051
 the permission list and the call list.
 
 180
-00:11:50.091 --> 00:11:52.903
+00:11:51.051 --> 00:11:53.863
 And for the run's integrity, the manifest,
 
 181
-00:11:52.903 --> 00:11:57.165
+00:11:53.863 --> 00:11:58.125
 which holds the tenant, every
 request, and a hash of every file.
 
 182
-00:11:57.165 --> 00:12:01.803
+00:11:58.125 --> 00:12:02.763
 K S I's are FedRAMP twenty X indicators
 for cloud service providers.
 
 183
-00:12:01.803 --> 00:12:06.242
+00:12:02.763 --> 00:12:07.202
 The agency lines its evidence up
 with what its providers report;
 
 184
-00:12:06.242 --> 00:12:08.252
+00:12:07.202 --> 00:12:09.212
 it doesn't report K S I's itself.
 
 185
-00:12:08.252 --> 00:12:11.860
+00:12:09.212 --> 00:12:12.820
 Which file supports which
 indicator is the program's mapping.
 
 186
-00:12:15.610 --> 00:12:17.585
+00:12:16.570 --> 00:12:18.545
 Check yourself with two questions.
 
 187
-00:12:17.585 --> 00:12:22.685
+00:12:18.545 --> 00:12:23.645
 First: an enabled Active Directory
 account has had no logon for ninety days.
 
 188
-00:12:22.685 --> 00:12:23.947
+00:12:23.645 --> 00:12:24.907
 What does the code do?
 
 189
-00:12:23.947 --> 00:12:25.172
+00:12:24.907 --> 00:12:26.132
 The answer is b.
 
 190
-00:12:25.172 --> 00:12:29.658
+00:12:26.132 --> 00:12:30.618
 It raises a stale lead, N P I I N
 V oh two, to confirm against the
 
 191
-00:12:29.658 --> 00:12:34.611
+00:12:30.618 --> 00:12:35.571
 domain controller and Entra sign-in
 logs, and it changes nothing.
 
 192
-00:12:34.611 --> 00:12:36.719
+00:12:35.571 --> 00:12:37.679
 A stale account is only a lead,
 
 193
-00:12:36.719 --> 00:12:40.672
+00:12:37.679 --> 00:12:41.632
 and the code never disables,
 moves or deletes anything.
 
 194
-00:12:40.672 --> 00:12:46.710
+00:12:41.632 --> 00:12:47.670
 Second: j doe is high risk, and
 also carries N P I I N V oh eight.
 
 195
-00:12:46.710 --> 00:12:47.898
+00:12:47.670 --> 00:12:48.858
 Why does that matter?
 
 196
-00:12:47.898 --> 00:12:49.034
+00:12:48.858 --> 00:12:49.994
 The answer is a.
 
 197
-00:12:49.034 --> 00:12:52.342
+00:12:49.994 --> 00:12:53.302
 It was found only by a
 password that never expires,
 
 198
-00:12:52.342 --> 00:12:55.085
+00:12:53.302 --> 00:12:56.045
 so it may be a person,
 not a service account.
 
 199
-00:12:55.085 --> 00:12:57.125
+00:12:56.045 --> 00:12:58.085
 Learn's criteria can find people too,
 
 200
-00:12:57.125 --> 00:13:01.273
+00:12:58.085 --> 00:13:02.233
 so someone confirms it before the next
 module applies the ownership rule.
 
 201
-00:13:01.273 --> 00:13:03.699
+00:13:02.233 --> 00:13:04.659
 The module page has three more questions,
 
 202
-00:13:03.699 --> 00:13:06.550
+00:13:04.659 --> 00:13:07.510
 each linked to the
 section that answers it.
 
 203
-00:13:10.300 --> 00:13:11.125
+00:13:11.260 --> 00:13:12.085
 To sum up.
 
 204
-00:13:11.125 --> 00:13:15.734
+00:13:12.085 --> 00:13:16.694
 You read a fictional estate of
 thirty-five identities into one register,
 
 205
-00:13:15.734 --> 00:13:20.266
+00:13:16.694 --> 00:13:21.226
 found the eight high-risk ones, saw
 the reader refuse an undeclared call,
 
 206
-00:13:20.266 --> 00:13:25.412
+00:13:21.226 --> 00:13:26.372
 and handed three SQL Server and LDAP-bind
 accounts to the Data Platform plan.
 
 207
-00:13:25.412 --> 00:13:30.066
+00:13:26.372 --> 00:13:31.026
 The evidence an ISSO keeps for Gate
 1 from this module is the register,
 
 208
-00:13:30.066 --> 00:13:34.066
+00:13:31.026 --> 00:13:35.026
 the findings, the hand-off and
 the manifest that hashes them,
 
 209
-00:13:34.066 --> 00:13:38.312
+00:13:35.026 --> 00:13:39.272
 all dated; the permission list from
 step two; and the test result.
 
 210
-00:13:38.312 --> 00:13:41.387
+00:13:39.272 --> 00:13:42.347
 Before you ship, work through
 the chapter's checklist.
 
 211
-00:13:41.387 --> 00:13:45.900
+00:13:42.347 --> 00:13:46.860
 Next is Module 2: owners,
 sponsors and the orphan rule.
 
 212
-00:13:45.900 --> 00:13:50.163
+00:13:46.860 --> 00:13:51.123
 Every identity in this register
 needs two human owners and a sponsor,
 
 213
-00:13:50.163 --> 00:13:54.700
+00:13:51.123 --> 00:13:55.660
 and Module 2 checks who they are and
 what happens when there's nobody left.

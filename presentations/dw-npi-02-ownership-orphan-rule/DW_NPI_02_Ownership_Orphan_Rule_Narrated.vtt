@@ -128,666 +128,666 @@ to remember: the disable command won't work
 against a read-only domain controller.
 
 27
-00:01:52.710 --> 00:01:53.772
+00:01:51.390 --> 00:01:52.452
 So what's the rule?
 
 28
-00:01:53.772 --> 00:01:56.433
+00:01:52.452 --> 00:01:55.113
 Learn is permissive: a service principal's
 
 29
-00:01:56.433 --> 00:01:59.473
+00:01:55.113 --> 00:01:58.153
 owners can be users or
 other service principals.
 
 30
-00:01:59.473 --> 00:02:03.322
+00:01:58.153 --> 00:02:02.002
 The program is stricter, and
 this is labeled design guidance.
 
 31
-00:02:03.322 --> 00:02:08.672
+00:02:02.002 --> 00:02:07.352
 Every app needs two human owners who are
 enabled members, not guests and not bots.
 
 32
-00:02:08.672 --> 00:02:11.555
+00:02:07.352 --> 00:02:10.235
 Its reference has to
 point at a real record in
 
 33
-00:02:11.555 --> 00:02:14.360
+00:02:10.235 --> 00:02:13.040
 the system inventory,
 not a line of free text.
 
 34
-00:02:14.360 --> 00:02:17.860
+00:02:13.040 --> 00:02:16.540
 And every directory service
 account needs an application owner.
 
 35
-00:02:17.860 --> 00:02:21.542
+00:02:16.540 --> 00:02:20.222
 Active Directory has no owners
 attribute the code can trust,
 
 36
-00:02:21.542 --> 00:02:25.000
+00:02:20.222 --> 00:02:23.680
 so that owner comes from a
 file kept with the record.
 
 37
-00:02:28.750 --> 00:02:30.450
+00:02:27.430 --> 00:02:29.130
 Now the orphan rule itself.
 
 38
-00:02:30.450 --> 00:02:34.696
+00:02:29.130 --> 00:02:33.376
 The plan's decision, owned by the
 chief information security officer,
 
 39
-00:02:34.696 --> 00:02:38.868
+00:02:33.376 --> 00:02:37.548
 is to disable first, once the
 identity governance officer confirms,
 
 40
-00:02:38.868 --> 00:02:41.550
+00:02:37.548 --> 00:02:40.230
 then give the office
 thirty days to claim it.
 
 41
-00:02:41.550 --> 00:02:45.420
+00:02:40.230 --> 00:02:44.100
 Access and Privilege's own
 policy runs the other way round,
 
 42
-00:02:45.420 --> 00:02:48.807
+00:02:44.100 --> 00:02:47.487
 thirty days to assign an
 owner and then suspension,
 
 43
-00:02:48.807 --> 00:02:53.000
+00:02:47.487 --> 00:02:51.680
 but the program's rule is settled:
 the plan's order, disable first.
 
 44
-00:02:53.000 --> 00:02:56.350
+00:02:51.680 --> 00:02:55.030
 Learn agrees on the shape:
 disable, don't delete.
 
 45
-00:02:56.350 --> 00:02:58.875
+00:02:55.030 --> 00:02:57.555
 It offers two reversible switches.
 
 46
-00:02:58.875 --> 00:03:01.812
+00:02:57.555 --> 00:03:00.493
 One deactivates the
 registration everywhere,
 
 47
-00:03:01.812 --> 00:03:04.750
+00:03:00.493 --> 00:03:03.430
 but its procedure is still
 on the beta endpoint.
 
 48
-00:03:04.750 --> 00:03:08.657
+00:03:03.430 --> 00:03:07.337
 The other disables sign-in in this
 tenant on the stable endpoint,
 
 49
-00:03:08.657 --> 00:03:10.860
+00:03:07.337 --> 00:03:09.540
 and that's the one the code uses.
 
 50
-00:03:14.610 --> 00:03:17.760
+00:03:13.290 --> 00:03:16.440
 Microsoft's starting point
 here is a Graph tutorial.
 
 51
-00:03:17.760 --> 00:03:21.741
+00:03:16.440 --> 00:03:20.421
 It gives a query for service
 principals with no owner or just one,
 
 52
-00:03:21.741 --> 00:03:26.172
+00:03:20.421 --> 00:03:24.852
 requests that add an owner, and a
 sample that sets the service reference.
 
 53
-00:03:26.172 --> 00:03:31.309
+00:03:24.852 --> 00:03:29.989
 As before, those samples exist only
 inside the page, so the repository pins
 
 54
-00:03:31.309 --> 00:03:36.698
+00:03:29.989 --> 00:03:35.378
 its source unchanged, with hashes a test
 checks and a weekly watch for changes.
 
 55
-00:03:36.698 --> 00:03:41.514
+00:03:35.378 --> 00:03:40.194
 The harness then reads each request straight
 out of the page and sends it to a fake
 
 56
-00:03:41.514 --> 00:03:43.743
+00:03:40.194 --> 00:03:42.423
 Graph, which behaves like the real one,
 
 57
-00:03:43.743 --> 00:03:48.630
+00:03:42.423 --> 00:03:47.310
 right down to refusing an advanced query
 that's missing its required header.
 
 58
-00:03:52.380 --> 00:03:55.717
+00:03:51.060 --> 00:03:54.397
 Sending the samples to the fake
 shows the problem quickly.
 
 59
-00:03:55.717 --> 00:03:58.856
+00:03:54.397 --> 00:03:57.536
 The query's shape is right,
 so it's kept as the model.
 
 60
-00:03:58.856 --> 00:04:03.301
+00:03:57.536 --> 00:04:01.981
 But most of what it calls ownerless
 is noise: managed identities,
 
 61
-00:04:03.301 --> 00:04:07.580
+00:04:01.981 --> 00:04:06.260
 which have no owners to add, a
 third party's app, and Graph itself.
 
 62
-00:04:07.580 --> 00:04:10.774
+00:04:06.260 --> 00:04:09.454
 It checks the service principal,
 when the owners who matter
 
 63
-00:04:10.774 --> 00:04:13.968
+00:04:09.454 --> 00:04:12.648
 are the ones on the registration,
 where the credentials live.
 
 64
-00:04:13.968 --> 00:04:17.505
+00:04:12.648 --> 00:04:16.185
 It counts a guest or a bot as
 an owner, just like a person.
 
 65
-00:04:17.505 --> 00:04:20.342
+00:04:16.185 --> 00:04:19.022
 And it labels a simple read
 with a write permission.
 
 66
-00:04:20.342 --> 00:04:22.820
+00:04:19.022 --> 00:04:21.500
 Each of these is pinned by a test.
 
 67
-00:04:26.570 --> 00:04:28.920
+00:04:25.250 --> 00:04:27.600
 Then there's what the
 samples don't cover at all.
 
 68
-00:04:28.920 --> 00:04:32.157
+00:04:27.600 --> 00:04:30.837
 They'll add any object as
 an owner, a bot included.
 
 69
-00:04:32.157 --> 00:04:35.535
+00:04:30.837 --> 00:04:34.215
 The reference they set is free
 text, even though Learn's own
 
 70
-00:04:35.535 --> 00:04:38.983
+00:04:34.215 --> 00:04:37.663
 guidance says to point at the
 service management database.
 
 71
-00:04:38.983 --> 00:04:42.983
+00:04:37.663 --> 00:04:41.663
 They say nothing about directory service
 accounts, which is half the gate.
 
 72
-00:04:42.983 --> 00:04:47.070
+00:04:41.663 --> 00:04:45.750
 And there's no orphan rule, no
 disable and no claim window.
 
 73
-00:04:47.070 --> 00:04:52.187
+00:04:45.750 --> 00:04:50.867
 So the verdict: keep Learn's query and its
 owner requests as the model for the reads
 
 74
-00:04:52.187 --> 00:04:56.770
+00:04:50.867 --> 00:04:55.450
 and for the one write that adds an owner,
 but don't use the query as the check.
 
 75
-00:04:56.770 --> 00:05:00.160
+00:04:55.450 --> 00:04:58.840
 It counts the wrong owners,
 on the wrong object.
 
 76
-00:05:03.910 --> 00:05:04.972
+00:05:02.590 --> 00:05:03.652
 Here's the check.
 
 77
-00:05:04.972 --> 00:05:07.573
+00:05:03.652 --> 00:05:06.253
 It reads each owner and each nominee once,
 
 78
-00:05:07.573 --> 00:05:10.555
+00:05:06.253 --> 00:05:09.235
 with a single call and a
 single read permission,
 
 79
-00:05:10.555 --> 00:05:15.373
+00:05:09.235 --> 00:05:14.053
 so it can tell a member from a guest and
 an enabled account from a disabled one.
 
 80
-00:05:15.373 --> 00:05:17.134
+00:05:14.053 --> 00:05:15.814
 Then it applies nine rules.
 
 81
-00:05:17.134 --> 00:05:21.737
+00:05:15.814 --> 00:05:20.417
 The findings are the ones that block the
 gate: no valid human owner, only one,
 
 82
-00:05:21.737 --> 00:05:26.566
+00:05:20.417 --> 00:05:25.246
 a missing reference, a reference that
 points at nothing or at a retired record,
 
 83
-00:05:26.566 --> 00:05:29.735
+00:05:25.246 --> 00:05:28.415
 and a directory account
 with no application owner.
 
 84
-00:05:29.735 --> 00:05:32.923
+00:05:28.415 --> 00:05:31.603
 Guests, bots and disabled
 owners are warnings.
 
 85
-00:05:32.923 --> 00:05:37.540
+00:05:31.603 --> 00:05:36.220
 And anything that might be a person
 isn't checked until someone confirms it.
 
 86
-00:05:41.290 --> 00:05:45.065
+00:05:39.970 --> 00:05:43.745
 The orphan rule becomes a plan,
 and nothing in the plan writes.
 
 87
-00:05:45.065 --> 00:05:49.940
+00:05:43.745 --> 00:05:48.620
 Each orphan candidate and each
 claim turns into exactly one action.
 
 88
-00:05:49.940 --> 00:05:53.909
+00:05:48.620 --> 00:05:52.589
 Most are bookkeeping: waiting
 for the officer's confirmation,
 
 89
-00:05:53.909 --> 00:05:57.411
+00:05:52.589 --> 00:05:56.091
 a claim window still open, an
 exception with an end date,
 
 90
-00:05:57.411 --> 00:06:00.602
+00:05:56.091 --> 00:05:59.282
 or a retirement candidate
 once the window closes.
 
 91
-00:06:00.602 --> 00:06:04.434
+00:05:59.282 --> 00:06:03.114
 Only two actions ever write:
 disabling a confirmed orphan,
 
 92
-00:06:04.434 --> 00:06:06.828
+00:06:03.114 --> 00:06:05.508
 and adding an owner someone claimed.
 
 93
-00:06:06.828 --> 00:06:08.164
+00:06:05.508 --> 00:06:06.844
 Here's the clever part.
 
 94
-00:06:08.164 --> 00:06:11.825
+00:06:06.844 --> 00:06:10.505
 The same inputs always give
 the same plan, byte for byte,
 
 95
-00:06:11.825 --> 00:06:14.753
+00:06:10.505 --> 00:06:13.433
 so a reviewer doesn't
 approve a description.
 
 96
-00:06:14.753 --> 00:06:16.460
+00:06:13.433 --> 00:06:15.140
 They approve a hash.
 
 97
-00:06:20.210 --> 00:06:24.798
+00:06:18.890 --> 00:06:23.478
 This is the only code in the example that
 can write, and it's built to refuse.
 
 98
-00:06:24.798 --> 00:06:28.830
+00:06:23.478 --> 00:06:27.510
 It won't run unless the plan's hash
 is the one the reviewer approved,
 
 99
-00:06:28.830 --> 00:06:33.011
+00:06:27.510 --> 00:06:31.691
 the plan belongs to this tenant and
 cloud, and it's less than a week old.
 
 100
-00:06:33.011 --> 00:06:35.372
+00:06:31.691 --> 00:06:34.052
 It can only send a body that disables,
 
 101
-00:06:35.372 --> 00:06:38.285
+00:06:34.052 --> 00:06:36.965
 or one that adds an owner,
 and it never deletes.
 
 102
-00:06:38.285 --> 00:06:42.322
+00:06:36.965 --> 00:06:41.002
 Before each write it looks again,
 and skips if an owner has appeared.
 
 103
-00:06:42.322 --> 00:06:44.821
+00:06:41.002 --> 00:06:43.501
 And it runs only as a
 person, never an app,
 
 104
-00:06:44.821 --> 00:06:49.348
+00:06:43.501 --> 00:06:48.028
 because the permission it needs could
 let an app act as every other app.
 
 105
-00:06:49.348 --> 00:06:51.880
+00:06:48.028 --> 00:06:50.560
 Disabling is never automatic.
 
 106
-00:06:55.630 --> 00:06:56.680
+00:06:54.310 --> 00:06:55.360
 Who's involved?
 
 107
-00:06:56.680 --> 00:06:58.418
+00:06:55.360 --> 00:06:57.098
 Developers build the code.
 
 108
-00:06:58.418 --> 00:07:03.387
+00:06:57.098 --> 00:07:02.067
 The identity governance officer confirms
 every orphan before anything is disabled,
 
 109
-00:07:03.387 --> 00:07:07.167
+00:07:02.067 --> 00:07:05.847
 and the chief information security
 officer owns the rule itself.
 
 110
-00:07:07.167 --> 00:07:10.990
+00:07:05.847 --> 00:07:09.670
 Application owners and security
 officers review the results,
 
 111
-00:07:10.990 --> 00:07:13.268
+00:07:09.670 --> 00:07:11.948
 and a second person approves the plan.
 
 112
-00:07:13.268 --> 00:07:15.703
+00:07:11.948 --> 00:07:14.383
 The inputs are deliberately plain files,
 
 113
-00:07:15.703 --> 00:07:18.782
+00:07:14.383 --> 00:07:17.462
 each kept by the people who
 actually know the answer:
 
 114
-00:07:18.782 --> 00:07:23.436
+00:07:17.462 --> 00:07:22.116
 application owners for directory accounts,
 the system inventory for records,
 
 115
-00:07:23.436 --> 00:07:28.305
+00:07:22.116 --> 00:07:26.985
 the governance officer for confirmations,
 and the offices that claim an identity.
 
 116
-00:07:28.305 --> 00:07:30.900
+00:07:26.985 --> 00:07:29.580
 You don't need a tenant until Lab 2.
 
 117
-00:07:34.650 --> 00:07:39.512
+00:07:33.330 --> 00:07:38.192
 Lab 1 runs on a laptop, using the
 register you built in Chapter 1's lab.
 
 118
-00:07:39.512 --> 00:07:43.318
+00:07:38.192 --> 00:07:41.998
 First, send Learn's samples to
 the fake, and read the test that
 
 119
-00:07:43.318 --> 00:07:47.512
+00:07:41.998 --> 00:07:46.192
 drops the required header: the fake
 refuses it, just as Graph would.
 
 120
-00:07:47.512 --> 00:07:51.013
+00:07:46.192 --> 00:07:49.693
 Second, list what each task
 needs, and notice the split:
 
 121
-00:07:51.013 --> 00:07:55.787
+00:07:49.693 --> 00:07:54.467
 the check needs one read permission,
 and only the write path asks for more.
 
 122
-00:07:55.787 --> 00:07:58.551
+00:07:54.467 --> 00:07:57.231
 Third, run the check and build the plan.
 
 123
-00:07:58.551 --> 00:08:02.551
+00:07:57.231 --> 00:08:01.231
 Twenty-two identities are checked,
 seven are orphan candidates,
 
 124
-00:08:02.551 --> 00:08:06.250
+00:08:01.231 --> 00:08:04.930
 and the plan has ten actions,
 only three of which would write.
 
 125
-00:08:06.250 --> 00:08:09.720
+00:08:04.930 --> 00:08:08.400
 Run it again, and the
 plan's hash is the same.
 
 126
-00:08:13.470 --> 00:08:14.795
+00:08:12.150 --> 00:08:13.475
 Now read what it found.
 
 127
-00:08:14.795 --> 00:08:17.020
+00:08:13.475 --> 00:08:15.700
 Two apps have no valid owner at all.
 
 128
-00:08:17.020 --> 00:08:21.317
+00:08:15.700 --> 00:08:19.997
 Four have only one, and the other
 "owner" turns out to be a bot,
 
 129
-00:08:21.317 --> 00:08:23.420
+00:08:19.997 --> 00:08:22.100
 a guest, or someone who's left.
 
 130
-00:08:23.420 --> 00:08:27.819
+00:08:22.100 --> 00:08:26.499
 Several references are missing, free
 text, or point at a retired record,
 
 131
-00:08:27.819 --> 00:08:31.308
+00:08:26.499 --> 00:08:29.988
 and five directory accounts
 have no application owner.
 
 132
-00:08:31.308 --> 00:08:33.193
+00:08:29.988 --> 00:08:31.873
 The plan shows the rule at work:
 
 133
-00:08:33.193 --> 00:08:38.246
+00:08:31.873 --> 00:08:36.926
 one account disabled last month and never
 claimed is now a retirement candidate,
 
 134
-00:08:38.246 --> 00:08:42.395
+00:08:36.926 --> 00:08:41.075
 another's window is still open, and
 a claim naming a guest is refused.
 
 135
-00:08:42.395 --> 00:08:45.320
+00:08:41.075 --> 00:08:44.000
 Then you dry-run the plan,
 apply it to the fake,
 
 136
-00:08:45.320 --> 00:08:48.450
+00:08:44.000 --> 00:08:47.130
 and watch an unapproved hash get refused.
 
 137
-00:08:52.200 --> 00:08:56.500
+00:08:50.880 --> 00:08:55.180
 Lab 2 moves to a test tenant and
 a test domain, never production.
 
 138
-00:08:56.500 --> 00:09:01.082
+00:08:55.180 --> 00:08:59.762
 You create two deliberate orphans, an
 app with no owners and a service account
 
 139
-00:09:01.082 --> 00:09:05.450
+00:08:59.762 --> 00:09:04.130
 with no application owner, and run the
 check with a single read permission.
 
 140
-00:09:05.450 --> 00:09:06.638
+00:09:04.130 --> 00:09:05.318
 Both should show up.
 
 141
-00:09:06.638 --> 00:09:09.854
+00:09:05.318 --> 00:09:08.534
 Then you do what the governance
 officer would: confirm them,
 
 142
-00:09:09.854 --> 00:09:12.413
+00:09:08.534 --> 00:09:11.093
 and have a second person
 approve the plan's hash.
 
 143
-00:09:12.413 --> 00:09:16.425
+00:09:11.093 --> 00:09:15.105
 Only then do you sign in as
 a person, dry-run, and apply.
 
 144
-00:09:16.425 --> 00:09:19.386
+00:09:15.105 --> 00:09:18.066
 The admin center shows
 the app as deactivated,
 
 145
-00:09:19.386 --> 00:09:22.425
+00:09:18.066 --> 00:09:21.105
 the account is disabled,
 and you record the date.
 
 146
-00:09:22.425 --> 00:09:24.870
+00:09:21.105 --> 00:09:23.550
 Then put everything back the way it was.
 
 147
-00:09:28.620 --> 00:09:30.408
+00:09:27.300 --> 00:09:29.088
 Every danger here has a guard.
 
 148
-00:09:30.408 --> 00:09:35.144
+00:09:29.088 --> 00:09:33.824
 The quiet one is counting the wrong owners,
 a guest, a bot or someone who's left,
 
 149
-00:09:35.144 --> 00:09:38.582
+00:09:33.824 --> 00:09:37.262
 so the gate passes on people
 who can't answer for the app.
 
 150
-00:09:38.582 --> 00:09:43.094
+00:09:37.262 --> 00:09:41.774
 The loud ones are a disable on a guess
 and a delete, and the code answers both:
 
 151
-00:09:43.094 --> 00:09:47.532
+00:09:41.774 --> 00:09:46.212
 nothing is disabled without the
 officer's confirmation and a fresh look,
 
 152
-00:09:47.532 --> 00:09:49.307
+00:09:46.212 --> 00:09:47.987
 and there is simply no delete.
 
 153
-00:09:49.307 --> 00:09:51.678
+00:09:47.987 --> 00:09:50.358
 A plan changed after review won't run,
 
 154
-00:09:51.678 --> 00:09:54.996
+00:09:50.358 --> 00:09:53.676
 and the write path can't
 send anything but a disable.
 
 155
-00:09:54.996 --> 00:10:00.410
+00:09:53.676 --> 00:09:59.090
 Notice, again, that each guard is a
 rule the code enforces every time.
 
 156
-00:10:04.160 --> 00:10:05.510
+00:10:02.840 --> 00:10:04.190
 Here's what done looks like.
 
 157
-00:10:05.510 --> 00:10:08.783
+00:10:04.190 --> 00:10:07.463
 Every app has two owners who
 are real, enabled people,
 
 158
-00:10:08.783 --> 00:10:11.523
+00:10:07.463 --> 00:10:10.203
 or a finding with someone
 assigned to fix it.
 
 159
-00:10:11.523 --> 00:10:13.862
+00:10:10.203 --> 00:10:12.542
 Every reference points at a live record,
 
 160
-00:10:13.862 --> 00:10:18.047
+00:10:12.542 --> 00:10:16.727
 and every directory account has an
 application owner or is a candidate.
 
 161
-00:10:18.047 --> 00:10:22.085
+00:10:16.727 --> 00:10:20.765
 No orphan was disabled without the
 governance officer's confirmation.
 
 162
-00:10:22.085 --> 00:10:26.597
+00:10:20.765 --> 00:10:25.277
 The plan's hash was approved by someone
 other than the person who applied it,
 
 163
-00:10:26.597 --> 00:10:29.872
+00:10:25.277 --> 00:10:28.552
 the write ran as a person, and
 every disable has its date.
 
 164
-00:10:29.872 --> 00:10:31.229
+00:10:28.552 --> 00:10:29.909
 With owners in place,
 
 165
-00:10:31.229 --> 00:10:35.460
+00:10:29.909 --> 00:10:34.140
 Chapter 3 turns each account's
 candidate target into a decision.
 
 166
-00:10:35.460 --> 00:10:36.630
+00:10:34.140 --> 00:10:35.310
 Thanks for watching.
