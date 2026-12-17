@@ -4256,39 +4256,39 @@
     "BOD 25-01: six actions, and the half that matters"
    ],
    [
-    620,
+    617,
     "Reporting to CISA, and where deviations go"
    ],
    [
-    703,
+    700,
     "Two assessment tools, two questions, no verdict"
    ],
    [
-    798,
+    791,
     "Beyond Microsoft 365, each tool answers for itself"
    ],
    [
-    889,
+    882,
     "Every pillar has an owner; the posture needs one too"
    ],
    [
-    974,
+    967,
     "Who owns each pillar, and three calls that go astray"
    ],
    [
-    1056,
+    1049,
     "Close before you assess: assessors run at step five"
    ],
    [
-    1141,
+    1134,
     "Read the result before you count it"
    ],
    [
-    1226,
+    1219,
     "From findings to a program the AO can see"
    ],
    [
-    1310,
+    1303,
     "Decisions to make this quarter, and who makes them"
    ]
   ],
@@ -4330,38 +4330,38 @@
    ],
    [
     287,
-    "BOD 25-01: six actions and 50 required policies"
+    "BOD 25-01: six actions and 56 required policies"
    ],
    [
     348,
     "Two assessment tools answer two different questions"
    ],
    [
-    412,
+    409,
     "Beyond Microsoft 365: networks, clouds, hypervisors"
    ],
    [
-    473,
+    470,
     "Who owns the posture, not just the pillars"
    ],
    [
-    532,
+    530,
     "Close before you assess: assessors run at step five"
    ],
    [
-    595,
+    593,
     "Run the assessment: pin it, record it, never edit it"
    ],
    [
-    656,
+    653,
     "Ingest the evidence: four stages to OSCAL"
    ],
    [
-    717,
+    714,
     "From findings to a program the AO can see"
    ],
    [
-    779,
+    776,
     "Decisions to make, and next steps"
    ]
   ],
@@ -4430,83 +4430,83 @@
     "The mandatory list is a subset of the baselines"
    ],
    [
-    444,
+    452,
     "Reporting to CISA, and what the directive doesn't cover"
    ],
    [
-    484,
+    492,
     "ScubaGear and the Zero Trust Assessment at a glance"
    ],
    [
-    526,
+    534,
     "Where the two tools overlap, and the inverse gap"
    ],
    [
-    568,
+    575,
     "Beyond Microsoft 365: each tool answers for its platform"
    ],
    [
-    608,
+    615,
     "Reconcile first: inventory, naming, no implicit trust"
    ],
    [
-    648,
+    656,
     "Module 3: Who owns Zero Trust, and close before assessing"
    ],
    [
-    665,
+    673,
     "The posture needs an owner no pillar or provider holds"
    ],
    [
-    707,
+    714,
     "The responsibility matrix: one decider per row"
    ],
    [
-    745,
+    753,
     "Least-privilege roles for running and reading the tools"
    ],
    [
-    784,
+    791,
     "Architecture first: the assessors run at step five"
    ],
    [
-    823,
+    831,
     "Route every finding to one of three responses"
    ],
    [
-    860,
+    867,
     "Module 4: Running the assessment, evidence not verdicts"
    ],
    [
-    878,
+    885,
     "Before the first run: scope, host, accounts, output, logs"
    ],
    [
-    919,
+    927,
     "Running both tools: pin, record, never edit the output"
    ],
    [
-    957,
+    965,
     "From result to claim: four stages and one worked trace"
    ],
    [
-    995,
+    1003,
     "Findings, manual checks and absence of evidence"
    ],
    [
-    1033,
+    1040,
     "Score, rank and reconcile at the control, not the tool"
    ],
    [
-    1069,
+    1077,
     "Exceptions, POA&Ms and re-assessment on a cadence"
    ],
    [
-    1108,
+    1115,
     "Requirements mapping: the controls the evidence supports"
    ],
    [
-    1145,
+    1152,
     "Decisions for this quarter, none of them a purchase"
    ]
   ],
@@ -8417,11 +8417,11 @@
     "Run it alongside ScubaGear, never instead"
    ],
    [
-    223,
+    224,
     "The ten steps on one page"
    ],
    [
-    278,
+    279,
     "GCC: the tool's defaults, the worldwide endpoints"
    ],
    [
@@ -8437,15 +8437,15 @@
     "Step 4: connect in the GCC tenant"
    ],
    [
-    481,
+    482,
     "Step 5: run it, then hash the export first"
    ],
    [
-    539,
+    540,
     "Steps 6 and 7: a skipped test is not a failed control"
    ],
    [
-    598,
+    599,
     "Step 8: the closure register routes every finding"
    ],
    [
@@ -8453,11 +8453,11 @@
     "Step 9: reconcile through the setting and the control"
    ],
    [
-    715,
+    716,
     "Step 10: re-run, compare and seal the evidence"
    ],
    [
-    771,
+    772,
     "Dangers, open questions and where training starts"
    ]
   ],
@@ -9079,7 +9079,7 @@
     "Evidence and rollback across the track"
    ],
    [
-    953,
+    959,
     "The dangers to keep in view, and where to go next"
    ]
   ],
@@ -9314,7 +9314,7 @@
     "How the six pages fit together"
    ],
    [
-    505,
+    506,
     "Where to start, by role"
    ],
    [
