@@ -264,445 +264,445 @@ the token by client credentials and
 from a vault, and both paging styles.
 
 56
-00:03:35.850 --> 00:03:39.400
+00:03:35.900 --> 00:03:39.150
 The SailPoint facts, each
 read on November first.
 
 57
-00:03:39.400 --> 00:03:42.639
+00:03:39.150 --> 00:03:42.096
 The token endpoint supports
 client credentials
 
 58
-00:03:42.639 --> 00:03:45.562
+00:03:42.096 --> 00:03:44.800
 and personal access
 tokens, up to ten per user.
 
 59
-00:03:45.562 --> 00:03:48.848
+00:03:44.800 --> 00:03:47.842
 A client-credentials
 token has no user context,
 
 60
-00:03:48.848 --> 00:03:53.987
+00:03:47.842 --> 00:03:52.600
 and SailPoint warns that most admin
 APIs often return forbidden with one.
 
 61
-00:03:53.987 --> 00:03:58.876
+00:03:52.600 --> 00:03:57.100
 Search needs the search read scope and
 pages past ten thousand with search-after.
 
 62
-00:03:58.876 --> 00:04:02.300
+00:03:57.100 --> 00:04:00.125
 Its indexes include
 identities but no accounts.
 
 63
-00:04:02.300 --> 00:04:05.984
+00:04:00.125 --> 00:04:03.643
 The Accounts list and get
 accept a read or manage scope,
 
 64
-00:04:05.984 --> 00:04:08.112
+00:04:03.643 --> 00:04:05.675
 at most two hundred fifty a page.
 
 65
-00:04:08.112 --> 00:04:11.616
+00:04:05.675 --> 00:04:09.122
 And creating a workflow needs
 the workflow manage scope,
 
 66
-00:04:11.616 --> 00:04:15.630
+00:04:09.122 --> 00:04:14.280
 and on a November ninth re-read, both
 workflow calls name the org admin user level.
 
 67
-00:04:15.630 --> 00:04:17.043
+00:04:18.080 --> 00:04:19.630
 And the Graph facts.
 
 68
-00:04:17.043 --> 00:04:21.673
+00:04:19.630 --> 00:04:23.862
 User dot Read dot All is the
 least-privileged application permission both
 
 69
-00:04:21.673 --> 00:04:26.155
+00:04:23.862 --> 00:04:28.005
 to list users and to read one, and the
 audit needs AuditLog dot Read dot All.
 
 70
-00:04:26.155 --> 00:04:30.864
+00:04:28.005 --> 00:04:32.412
 One wrinkle: application permissions
 aren't supported on the manager endpoint,
 
 71
-00:04:30.864 --> 00:04:34.930
+00:04:32.412 --> 00:04:36.218
 and Learn documents expanding the
 manager on the users list instead.
 
 72
-00:04:34.930 --> 00:04:39.930
+00:04:36.218 --> 00:04:40.856
 Microsoft 365 GCC uses
 the worldwide Graph host.
 
 73
-00:04:39.930 --> 00:04:44.060
+00:04:40.856 --> 00:04:44.870
 SailPoint's Identity Security
 Cloud is FedRAMP Moderate.
 
 74
-00:04:47.810 --> 00:04:49.185
+00:04:48.620 --> 00:04:49.995
 Four points are still open.
 
 75
-00:04:49.185 --> 00:04:54.460
+00:04:49.995 --> 00:04:55.270
 SailPoint's public pages don't say
 what API domain a FedRAMP tenant uses.
 
 76
-00:04:54.460 --> 00:04:57.391
+00:04:55.270 --> 00:04:58.201
 They don't say whether a
 client-credentials token gets
 
 77
-00:04:57.391 --> 00:05:00.322
+00:04:58.201 --> 00:05:01.132
 data from Search and Accounts
 or a forbidden response.
 
 78
-00:05:00.322 --> 00:05:02.637
+00:05:01.132 --> 00:05:03.447
 Learn doesn't settle whether expanding the
 
 79
-00:05:02.637 --> 00:05:05.210
+00:05:03.447 --> 00:05:06.020
 manager works under an
 application permission.
 
 80
-00:05:05.210 --> 00:05:09.617
+00:05:06.020 --> 00:05:10.427
 And feature parity in SailPoint's
 FedRAMP environment, for Search,
 
 81
-00:05:09.617 --> 00:05:14.585
+00:05:10.427 --> 00:05:15.395
 Workflows and the Accounts API, is a
 question to put to SailPoint in writing.
 
 82
-00:05:14.585 --> 00:05:17.440
+00:05:15.395 --> 00:05:18.250
 Each one is on the kit's verify list.
 
 83
-00:05:21.190 --> 00:05:25.717
+00:05:22.000 --> 00:05:26.527
 What this proves: the drift and
 re-read clients hold read scopes only,
 
 84
-00:05:25.717 --> 00:05:30.002
+00:05:26.527 --> 00:05:30.812
 and the workflow client holds one
 scope and is removed after use.
 
 85
-00:05:30.002 --> 00:05:33.558
+00:05:30.812 --> 00:05:34.368
 That's least privilege and
 account management at Moderate,
 
 86
-00:05:33.558 --> 00:05:37.040
+00:05:34.368 --> 00:05:37.850
 with the comparison kept beside
 the API client's approval.
 
 87
-00:05:37.040 --> 00:05:40.477
+00:05:37.850 --> 00:05:41.287
 The Graph app registration
 holds only what it reads,
 
 88
-00:05:40.477 --> 00:05:44.553
+00:05:41.287 --> 00:05:45.363
 with a certificate, which adds
 authenticator management, IA-5.
 
 89
-00:05:44.553 --> 00:05:49.058
+00:05:45.363 --> 00:05:49.868
 And no part of Pass 1 can write to
 SailPoint, Entra ID or Active Directory,
 
 90
-00:05:49.058 --> 00:05:52.647
+00:05:49.868 --> 00:05:53.457
 which is the Federal
 Modernization Workbook's rule that
 
 91
-00:05:52.647 --> 00:05:56.820
+00:05:53.457 --> 00:05:57.630
 the coordination layer never
 writes configuration itself.
 
 92
-00:06:00.570 --> 00:06:01.608
+00:06:01.380 --> 00:06:02.418
 Who owns this?
 
 93
-00:06:01.608 --> 00:06:07.531
+00:06:02.418 --> 00:06:08.341
 Developers who own the clients, the identity
 engineers who own the SailPoint side,
 
 94
-00:06:07.531 --> 00:06:10.232
+00:06:08.341 --> 00:06:11.042
 and the I S S O who approves API clients.
 
 95
-00:06:10.232 --> 00:06:12.608
+00:06:11.042 --> 00:06:13.418
 There are three non-person
 identities here.
 
 96
-00:06:12.608 --> 00:06:16.470
+00:06:13.418 --> 00:06:17.280
 A standing SailPoint reader
 with exactly two read scopes.
 
 97
-00:06:16.470 --> 00:06:18.955
+00:06:17.280 --> 00:06:19.765
 A workflow client with one manage scope,
 
 98
-00:06:18.955 --> 00:06:22.495
+00:06:19.765 --> 00:06:23.305
 used once to create the three
 workflows and then removed.
 
 99
-00:06:22.495 --> 00:06:26.064
+00:06:23.305 --> 00:06:26.874
 And a Graph app registration
 with the user read permission,
 
 100
-00:06:26.064 --> 00:06:31.300
+00:06:26.874 --> 00:06:32.110
 plus the audit permission only if you read
 the audit, signed in with a certificate.
 
 101
-00:06:35.050 --> 00:06:36.950
+00:06:35.860 --> 00:06:37.760
 Lab 1 runs on a laptop.
 
 102
-00:06:36.950 --> 00:06:40.388
+00:06:37.760 --> 00:06:41.198
 First, the kit's four
 SailPoint client tests pass.
 
 103
-00:06:40.388 --> 00:06:44.675
+00:06:41.198 --> 00:06:45.486
 Then list what the drift client needs
 from SailPoint: a token, Search with
 
 104
-00:06:44.675 --> 00:06:48.963
+00:06:45.486 --> 00:06:49.773
 the search read scope, and the Accounts
 list with the accounts read scope.
 
 105
-00:06:48.963 --> 00:06:50.263
+00:06:49.773 --> 00:06:51.073
 That's two scopes.
 
 106
-00:06:50.263 --> 00:06:53.200
+00:06:51.073 --> 00:06:54.010
 Now give it a manage
 scope as well and compare.
 
 107
-00:06:53.200 --> 00:06:56.046
+00:06:54.010 --> 00:06:56.856
 Nothing is missing, the
 manage scope is extra,
 
 108
-00:06:56.046 --> 00:07:00.200
+00:06:56.856 --> 00:07:01.010
 least privilege doesn't hold, and
 the command exits with a failure.
 
 109
-00:07:00.200 --> 00:07:04.390
+00:07:01.010 --> 00:07:05.200
 That one line is the
 review an I S S O needs.
 
 110
-00:07:08.140 --> 00:07:11.578
+00:07:08.950 --> 00:07:12.388
 Next, check the reader's scopes
 against the workflow task.
 
 111
-00:07:11.578 --> 00:07:15.352
+00:07:12.388 --> 00:07:16.162
 The workflow scope is missing
 and both read scopes are extra:
 
 112
-00:07:15.352 --> 00:07:19.052
+00:07:16.162 --> 00:07:19.862
 the comparison fails in both
 directions, which is the point.
 
 113
-00:07:19.052 --> 00:07:20.953
+00:07:19.862 --> 00:07:21.763
 Two jobs need two clients.
 
 114
-00:07:20.953 --> 00:07:22.853
+00:07:21.763 --> 00:07:23.663
 Then the Graph app registration.
 
 115
-00:07:22.853 --> 00:07:27.604
+00:07:23.663 --> 00:07:28.414
 Holding only the user read permission, it
 fails a drift run that reads the audit,
 
 116
-00:07:27.604 --> 00:07:30.089
+00:07:28.414 --> 00:07:30.899
 because the audit permission is missing.
 
 117
-00:07:30.089 --> 00:07:31.965
+00:07:30.899 --> 00:07:32.775
 With the required-only option,
 
 118
-00:07:31.965 --> 00:07:36.230
+00:07:32.775 --> 00:07:37.040
 the same grant passes for a drift
 run that doesn't read the audit.
 
 119
-00:07:39.980 --> 00:07:42.499
+00:07:40.790 --> 00:07:43.309
 Lab 2 is in a SailPoint sandbox tenant,
 
 120
-00:07:42.499 --> 00:07:45.668
+00:07:43.309 --> 00:07:46.478
 never production, and the
 authors haven't run it.
 
 121
-00:07:45.668 --> 00:07:51.154
+00:07:46.478 --> 00:07:51.964
 Find the tenant's API base from its own
 O auth info page rather than guessing.
 
 122
-00:07:51.154 --> 00:07:54.730
+00:07:51.964 --> 00:07:55.540
 Create the two API
 clients and compare each.
 
 123
-00:07:54.730 --> 00:07:56.955
+00:07:55.540 --> 00:07:57.765
 Try the reader against the sandbox.
 
 124
-00:07:56.955 --> 00:08:01.909
+00:07:57.765 --> 00:08:02.719
 If Search or Accounts refuses a
 client-credentials token, use a personal token
 
 125
-00:08:01.909 --> 00:08:06.405
+00:08:02.719 --> 00:08:07.215
 for a dedicated user at the lowest
 level that works, and record which one.
 
 126
-00:08:06.405 --> 00:08:09.293
+00:08:07.215 --> 00:08:10.103
 Find where the HR key
 lives on an identity.
 
 127
-00:08:09.293 --> 00:08:12.250
+00:08:10.103 --> 00:08:13.060
 Then delete both clients and the output.
 
 128
-00:08:16.000 --> 00:08:17.025
+00:08:16.810 --> 00:08:17.835
 The dangers.
 
 129
-00:08:17.025 --> 00:08:20.156
+00:08:17.835 --> 00:08:20.966
 A manage scope on a read
 client means a stolen token
 
 130
-00:08:20.156 --> 00:08:23.137
+00:08:20.966 --> 00:08:23.947
 can change accounts, and
 the comparison flags it.
 
 131
-00:08:23.137 --> 00:08:27.425
+00:08:23.947 --> 00:08:28.235
 The workflow scope left on a standing
 client lets anyone add workflows
 
 132
-00:08:27.425 --> 00:08:30.913
+00:08:28.235 --> 00:08:31.723
 that call out of SailPoint, so
 it lives on a client used once.
 
 133
-00:08:30.913 --> 00:08:35.081
+00:08:31.723 --> 00:08:35.891
 An administrator's personal token
 runs the kit as an org admin,
 
 134
-00:08:35.081 --> 00:08:37.288
+00:08:35.891 --> 00:08:38.098
 so use a dedicated low-level user.
 
 135
-00:08:37.288 --> 00:08:41.226
+00:08:38.098 --> 00:08:42.036
 Offset paging past ten thousand
 results stops silently,
 
 136
-00:08:41.226 --> 00:08:43.237
+00:08:42.036 --> 00:08:44.047
 so the code uses search-after.
 
 137
-00:08:43.237 --> 00:08:45.526
+00:08:44.047 --> 00:08:46.336
 The wrong Graph cloud is refused.
 
 138
-00:08:45.526 --> 00:08:49.590
+00:08:46.336 --> 00:08:50.400
 And Graph signs in with a
 certificate first, not a secret.
 
 139
-00:08:53.340 --> 00:08:54.540
+00:08:54.150 --> 00:08:55.350
 Done looks like this.
 
 140
-00:08:54.540 --> 00:08:58.090
+00:08:55.350 --> 00:08:58.900
 The SailPoint reader holds
 exactly its two read scopes.
 
 141
-00:08:58.090 --> 00:09:02.915
+00:08:58.900 --> 00:09:03.725
 No standing client holds the workflow
 scope, and the workflow client is gone.
 
 142
-00:09:02.915 --> 00:09:05.734
+00:09:03.725 --> 00:09:06.544
 Any personal token belongs to a dedicated
 
 143
-00:09:05.734 --> 00:09:08.715
+00:09:06.544 --> 00:09:09.525
 user at the lowest level
 that works, recorded.
 
 144
-00:09:08.715 --> 00:09:12.490
+00:09:09.525 --> 00:09:13.300
 The Graph app holds only what
 it reads, with a certificate.
 
 145
-00:09:12.490 --> 00:09:15.315
+00:09:13.300 --> 00:09:16.125
 The API base came from the tenant itself.
 
 146
-00:09:15.315 --> 00:09:19.127
+00:09:16.125 --> 00:09:19.937
 And the call-list test passes,
 including the no-write assertion.
 
 147
-00:09:19.127 --> 00:09:22.027
+00:09:19.937 --> 00:09:22.837
 Next, Chapter 4 turns a SailPoint event
 
 148
-00:09:22.027 --> 00:09:25.289
+00:09:22.837 --> 00:09:26.099
 into a typed task and
 sees the exact payload.
 
 149
-00:09:25.289 --> 00:09:26.460
+00:09:26.099 --> 00:09:27.270
 Thanks for watching.

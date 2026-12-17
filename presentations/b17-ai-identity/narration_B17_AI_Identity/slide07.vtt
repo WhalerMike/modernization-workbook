@@ -1,72 +1,72 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.010
+00:00:00.100 --> 00:00:02.931
 The agency's cloud
 decides what it can use,
 
 2
-00:00:03.010 --> 00:00:07.275
+00:00:02.931 --> 00:00:07.012
 so this book dates every product
 statement to October 2026.
 
 3
-00:00:07.275 --> 00:00:12.811
+00:00:07.012 --> 00:00:12.241
 The core Agent ID platform, with
 blueprints, agent identities and sponsors,
 
 4
-00:00:12.811 --> 00:00:16.650
+00:00:12.241 --> 00:00:15.901
 was announced as generally
 available in April 2026.
 
 5
-00:00:16.650 --> 00:00:19.196
+00:00:15.901 --> 00:00:18.232
 But several controls are still preview,
 
 6
-00:00:19.196 --> 00:00:22.437
+00:00:18.232 --> 00:00:21.200
 including agent targeting
 in Conditional Access.
 
 7
-00:00:22.437 --> 00:00:23.726
+00:00:21.200 --> 00:00:22.563
 The slide lists them.
 
 8
-00:00:23.726 --> 00:00:25.937
+00:00:22.563 --> 00:00:24.874
 The government clouds
 are the bigger issue.
 
 9
-00:00:25.937 --> 00:00:31.551
+00:00:24.874 --> 00:00:30.488
 GCC has a partial, documented subset:
 identity and access governance for agents,
 
 10
-00:00:31.551 --> 00:00:36.313
+00:00:30.488 --> 00:00:35.250
 but not Microsoft's audit, data loss
 prevention or network controls.
 
 11
-00:00:36.313 --> 00:00:41.251
+00:00:35.250 --> 00:00:39.773
 Treat any agent capability that isn't
 listed for GCC as unavailable until
 
 12
-00:00:41.251 --> 00:00:47.000
+00:00:39.773 --> 00:00:45.037
 Microsoft confirms otherwise in writing,
 and govern AI as workload identities there.
 
 13
-00:00:47.000 --> 00:00:51.291
+00:00:45.037 --> 00:00:49.352
 The rule is simple: build on what's
 generally available in your own cloud,
 
 14
-00:00:51.291 --> 00:00:53.763
+00:00:49.352 --> 00:00:51.838
 and keep preview features as watch items.
 
 15
-00:00:53.763 --> 00:00:56.763
+00:00:51.838 --> 00:00:54.380
 Next, the person behind each agent.

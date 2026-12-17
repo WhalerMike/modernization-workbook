@@ -518,50 +518,50 @@
  ],
  "3": [
   [
-   0.05,
-   1.363,
+   0.1,
+   1.812,
    "Next, which cloud."
   ],
   [
-   1.413,
-   9.762,
+   1.863,
+   8.988,
    "This estate's tenant is G C C on the worldwide endpoints, with commercial Azure, so every call in this chapter goes to the commercial Resource Manager host."
   ],
   [
-   11.175,
-   7.55,
+   10.85,
+   7.362,
    "The licenses for G C C are hosted in commercial Azure, and the governance product pim needs is available in G C C."
   ],
   [
-   18.725,
-   8.238,
+   18.212,
+   7.625,
    "Even so, the code makes you name the cloud every time, with no default, and refuses a desired-state file written for a different one."
   ]
  ],
  "8": [
   [
-   0.05,
-   4.525,
+   0.1,
+   4.325,
    "The rest of the gaps aren't mistakes, they're things the examples never try to do."
   ],
   [
-   4.575,
-   6.463,
+   4.375,
+   5.975,
    "They show one rule patched at one subscription, but settings don't inherit, so every scope needs its own."
   ],
   [
-   11.037,
-   4.088,
+   10.35,
+   4.013,
    "Nothing in them finds standing Owner, which is the whole point of the project."
   ],
   [
-   15.125,
-   4.612,
+   14.363,
+   4.3,
    "Every write is a request you send by hand, with nothing to review first."
   ],
   [
-   19.738,
-   7.85,
+   18.663,
+   7.475,
    "So the verdict: use the walkthroughs as the procedure and the examples as the contract for shapes, but don't drive the estate from them."
   ]
  ]

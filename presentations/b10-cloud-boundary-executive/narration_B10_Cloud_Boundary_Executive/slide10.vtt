@@ -1,124 +1,124 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.488
+00:00:00.100 --> 00:00:04.300
 The most consequential boundary decisions
 don't look like boundary decisions.
 
 2
-00:00:04.488 --> 00:00:06.243
+00:00:04.300 --> 00:00:06.030
 They look like engineering tickets,
 
 3
-00:00:06.243 --> 00:00:09.112
+00:00:06.030 --> 00:00:08.938
 and that's how they slip past
 the people who should make them.
 
 4
-00:00:09.112 --> 00:00:10.175
+00:00:08.938 --> 00:00:10.088
 Take placement.
 
 5
-00:00:10.175 --> 00:00:13.052
+00:00:10.088 --> 00:00:12.730
 Vending a new subscription
 is a platform task,
 
 6
-00:00:13.052 --> 00:00:18.125
+00:00:12.730 --> 00:00:17.388
 but whether a workload is inside the
 authorized system is the system owner's call.
 
 7
-00:00:18.125 --> 00:00:21.335
+00:00:17.388 --> 00:00:20.241
 The cheapest way to turn
 an authorized system into
 
 8
-00:00:21.335 --> 00:00:24.775
+00:00:20.241 --> 00:00:23.299
 an unauthorized one is a
 subscription no one recorded.
 
 9
-00:00:24.775 --> 00:00:29.387
+00:00:23.299 --> 00:00:27.700
 So a workload whose subscription isn't
 in the boundary record doesn't go live.
 
 10
-00:00:29.387 --> 00:00:30.637
+00:00:27.700 --> 00:00:29.012
 Then the contract.
 
 11
-00:00:30.637 --> 00:00:36.187
+00:00:29.012 --> 00:00:34.062
 In October, the GCC listing said
 coverage requires a GCC SKU.
 
 12
-00:00:36.187 --> 00:00:39.476
+00:00:34.062 --> 00:00:37.263
 That message is gone from the
 listing now, so the contracting
 
 13
-00:00:39.476 --> 00:00:43.225
+00:00:37.263 --> 00:00:40.912
 officer confirms the condition with
 the provider and in the package.
 
 14
-00:00:43.225 --> 00:00:48.313
+00:00:40.912 --> 00:00:45.725
 A licensing choice is a boundary choice,
 and it belongs to the contracting officer.
 
 15
-00:00:48.313 --> 00:00:52.013
+00:00:45.725 --> 00:00:49.185
 Provider changes that might affect
 the agency's risk go to the
 
 16
-00:00:52.013 --> 00:00:55.787
+00:00:49.185 --> 00:00:52.712
 authorizing official, not whoever
 is on the distribution list.
 
 17
-00:00:55.787 --> 00:00:58.431
+00:00:52.712 --> 00:00:55.235
 And agencies can't
 demand more than FedRAMP
 
 18
-00:00:58.431 --> 00:01:01.001
+00:00:55.235 --> 00:00:57.687
 requires without a formal finding of need.
 
 19
-00:01:01.001 --> 00:01:05.075
+00:00:57.687 --> 00:01:01.451
 The landing zone makes these decisions
 checkable, but it doesn't make them.
 
 20
-00:01:05.075 --> 00:01:07.000
+00:01:01.451 --> 00:01:03.400
 Two planning facts for leaders.
 
 21
-00:01:07.000 --> 00:01:10.469
+00:01:03.400 --> 00:01:06.728
 Microsoft's landing-zone
 accelerators deploy it from code,
 
 22
-00:01:10.469 --> 00:01:15.000
+00:01:06.728 --> 00:01:11.075
 and they're supported for public Azure,
 where the workbook's landing zone runs.
 
 23
-00:01:15.000 --> 00:01:18.809
+00:01:11.075 --> 00:01:14.705
 And the pipeline that builds it is
 part of the boundary question too,
 
 24
-00:01:18.809 --> 00:01:20.850
+00:01:14.705 --> 00:01:16.650
 because its state data is sensitive.
 
 25
-00:01:20.850 --> 00:01:23.013
+00:01:16.650 --> 00:01:18.887
 Plan both; don't discover them.
 
 26
-00:01:23.013 --> 00:01:26.151
+00:01:18.887 --> 00:01:22.100
 Next, what to do when a
 capability is outside.

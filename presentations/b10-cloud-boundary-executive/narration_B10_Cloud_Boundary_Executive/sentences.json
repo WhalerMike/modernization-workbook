@@ -945,68 +945,68 @@
  ],
  "7": [
   [
-   0.05,
-   6.112,
+   0.1,
+   5.463,
    "Microsoft's own documents don't describe G C C as a dimmed version of the commercial service."
   ],
   [
-   6.162,
-   5.1,
+   5.513,
+   4.638,
    "G C C is the worldwide service, minus a published list of exclusions."
   ],
   [
-   11.262,
-   4.7,
+   10.15,
+   4.425,
    "G C C users reach the same network endpoints as commercial users."
   ],
   [
-   15.963,
-   6.713,
+   14.575,
+   5.7,
    "And each exclusion is published in its own note, so each one can be read, argued and asked about."
   ],
   [
-   22.675,
-   4.0,
+   20.275,
+   3.675,
    "The largest documented loss is the network connectivity layer."
   ],
   [
-   26.675,
-   14.575,
+   23.95,
+   13.775,
    "A commercial tenant gets, at no extra license cost, a daily network score for each location, a view of its egress and front doors, insights such as detecting TLS interception, and performance attributed to named network providers."
   ],
   [
-   41.25,
+   37.725,
    8.775,
    "An agency choosing between sassy or transport providers in a commercial tenant gets that comparative evidence from Microsoft, in its own admin center."
   ],
   [
-   50.025,
-   3.275,
+   46.5,
+   2.862,
    "The same agency in G C C gets none of it."
   ],
   [
-   53.3,
-   7.4,
+   49.362,
+   7.325,
    "Microsoft's connectivity test tool does run in G C C, and it closes part of the gap, but not the provider comparison."
   ],
   [
-   60.7,
-   2.25,
+   56.688,
+   2.325,
    "So this decision is a budget line."
   ],
   [
-   62.95,
-   6.037,
+   59.013,
+   6.088,
    "Fund the independent measurement that replaces that layer, before you pick a transport or sassy provider."
   ],
   [
-   68.987,
-   4.013,
+   65.1,
+   3.775,
    "That's the sponsor and C I O's call, because they fund the platform."
   ],
   [
-   73.0,
-   2.975,
+   68.875,
+   3.112,
    "Next, why a higher certification won't fix it."
   ]
  ],
@@ -1079,155 +1079,155 @@
  ],
  "10": [
   [
-   0.05,
-   4.438,
+   0.1,
+   4.2,
    "The most consequential boundary decisions don't look like boundary decisions."
   ],
   [
-   4.487,
-   4.625,
+   4.25,
+   4.688,
    "They look like engineering tickets, and that's how they slip past the people who should make them."
   ],
   [
-   9.113,
-   1.062,
+   8.938,
+   1.15,
    "Take placement."
   ],
   [
-   10.175,
-   7.95,
+   10.088,
+   7.3,
    "Vending a new subscription is a platform task, but whether a workload is inside the authorized system is the system owner's call."
   ],
   [
-   18.125,
-   6.65,
+   17.387,
+   5.912,
    "The cheapest way to turn an authorized system into an unauthorized one is a subscription no one recorded."
   ],
   [
-   24.775,
-   4.612,
+   23.3,
+   4.4,
    "So a workload whose subscription isn't in the boundary record doesn't go lyve."
   ],
   [
-   29.387,
-   1.25,
+   27.7,
+   1.312,
    "Then the contract."
   ],
   [
-   30.637,
-   5.55,
+   29.012,
+   5.05,
    "In October, the G C C listing said coverage requires a G C C SKU."
   ],
   [
-   36.188,
-   7.037,
+   34.062,
+   6.85,
    "That message is gone from the listing now, so the contracting officer confirms the condition with the provider and in the package."
   ],
   [
-   43.225,
-   5.088,
+   40.913,
+   4.812,
    "A licensing choice is a boundary choice, and it belongs to the contracting officer."
   ],
   [
-   48.312,
-   7.475,
+   45.725,
+   6.987,
    "Provider changes that might affect the agency's risk go to the authorizing official, not whoever is on the distribution list."
   ],
   [
-   55.788,
-   5.213,
+   52.712,
+   4.975,
    "And agencies can't demand more than fed-ramp requires without a formal finding of need."
   ],
   [
-   61.0,
-   4.075,
+   57.688,
+   3.763,
    "The landing zone makes these decisions checkable, but it doesn't make them."
   ],
   [
-   65.075,
-   1.925,
+   61.45,
+   1.95,
    "Two planning facts for leaders."
   ],
   [
-   67.0,
-   8.0,
+   63.4,
+   7.675,
    "Microsoft's landing-zone accelerators deploy it from code, and they're supported for public Azure, where the workbook's landing zone runs."
   ],
   [
-   75.0,
-   5.85,
+   71.075,
+   5.575,
    "And the pipeline that builds it is part of the boundary question too, because its state data is sensitive."
   ],
   [
-   80.85,
-   2.163,
+   76.65,
+   2.237,
    "Plan both; don't discover them."
   ],
   [
-   83.013,
-   3.138,
+   78.888,
+   3.2,
    "Next, what to do when a capability is outside."
   ]
  ],
  "13": [
   [
-   0.05,
-   3.612,
+   0.1,
+   4.013,
    "The third response is a different certified service for the workload."
   ],
   [
-   3.663,
-   6.45,
+   4.062,
+   5.888,
    "The book works through collaboration, and its first rule is to read the certification, not the announcement."
   ],
   [
-   10.113,
-   13.088,
+   9.95,
+   12.363,
    "On the Marketplace, Google Workspace is certified at Class D, while Gemini for Government is a separate listing at Class B, Low, even though Google says Gemini in Workspace apps is fed-ramp High authorized."
   ],
   [
-   23.2,
-   6.912,
+   22.312,
+   6.85,
    "Which features sit inside which certification is a question for the package, and details like that decide what you can turn on."
   ],
   [
-   30.113,
-   2.413,
+   29.163,
+   2.3,
    "The public record shows one such move."
   ],
   [
-   32.525,
-   14.037,
+   31.462,
+   12.925,
    "In September 2025 a cabinet-level department signed a five-year agreement worth up to 89 million dollars to move more than 50,000 employees to Google Workspace, with a temporary 71 percent price reduction."
   ],
   [
-   46.562,
-   3.138,
+   44.388,
+   3.075,
    "So a five-year model has to price the renewal years."
   ],
   [
-   49.7,
-   3.775,
+   47.462,
+   3.763,
    "And coexistence costs run until the last component moves."
   ],
   [
-   53.475,
-   3.8,
+   51.225,
+   3.362,
    "The choice is only safe if the identity plane stays put."
   ],
   [
-   57.275,
-   7.175,
+   54.587,
+   6.362,
    "Entra I D remains the source, and the suite consumes identity, with Conditional Access applied at sign-in."
   ],
   [
-   64.45,
-   9.4,
+   60.95,
+   8.5,
    "The sponsor and C I O make the suite decision as its own approval, separate from identity modernization, and read the listing again on the day they decide."
   ],
   [
-   73.85,
-   2.15,
+   69.45,
+   2.2,
    "Next, what to ask your provider."
   ]
  ]

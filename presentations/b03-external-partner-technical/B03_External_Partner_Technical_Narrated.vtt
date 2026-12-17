@@ -1037,86 +1037,86 @@ offering that the agency's
 own authorization relies on.
 
 215
-00:15:17.230 --> 00:15:21.147
+00:15:17.280 --> 00:15:20.881
 Last, the government-cloud
 check, read on November 6,
 
 216
-00:15:21.147 --> 00:15:24.505
+00:15:20.881 --> 00:15:23.968
 2026 and rechecked
 before each new partner.
 
 217
-00:15:24.505 --> 00:15:26.250
+00:15:23.968 --> 00:15:25.523
 For an agency tenant in GCC,
 
 218
-00:15:26.250 --> 00:15:30.849
+00:15:25.523 --> 00:15:29.756
 entitlement management and connected
 organizations are available,
 
 219
-00:15:30.849 --> 00:15:35.766
+00:15:29.756 --> 00:15:34.281
 and a partner in another Microsoft cloud
 connects as Entra ID in that cloud,
 
 220
-00:15:35.766 --> 00:15:38.780
+00:15:34.281 --> 00:15:37.054
 with both tenants enabling
 each other's cloud.
 
 221
-00:15:38.780 --> 00:15:43.860
+00:15:37.054 --> 00:15:41.707
 B2B direct connect isn't supported across
 clouds, and Teams doesn't support external
 
 222
-00:15:43.860 --> 00:15:48.868
+00:15:41.707 --> 00:15:46.293
 members across clouds, so check each
 application's government service description.
 
 223
-00:15:48.868 --> 00:15:51.355
+00:15:46.293 --> 00:15:48.581
 Cross-cloud sync carries users only.
 
 224
-00:15:51.355 --> 00:15:54.417
+00:15:48.581 --> 00:15:51.455
 Several things are honestly
 marked not verified.
 
 225
-00:15:54.417 --> 00:15:57.760
+00:15:51.455 --> 00:15:54.604
 Whether cross-cloud sync
 is generally available:
 
 226
-00:15:57.760 --> 00:16:01.755
+00:15:54.604 --> 00:15:58.367
 one Microsoft page called it
 public preview in August 2025.
 
 227
-00:16:01.755 --> 00:16:04.805
+00:15:58.367 --> 00:16:01.318
 The FedRAMP boundary rules
 for each feature used.
 
 228
-00:16:04.805 --> 00:16:07.930
+00:16:01.318 --> 00:16:04.168
 The records schedules for
 agreements and reviews.
 
 229
-00:16:07.930 --> 00:16:13.443
+00:16:04.168 --> 00:16:09.355
 And the SP 800-63C-4 planning note.
 
 230
-00:16:13.443 --> 00:16:15.831
+00:16:09.355 --> 00:16:11.493
 Confirm each before you rely on it.
 
 231
-00:16:15.831 --> 00:16:21.030
+00:16:11.493 --> 00:16:16.205
 The chapter, the record and the Entra
 profile carry every command and footnote.
 
 232
-00:16:21.030 --> 00:16:22.292
+00:16:16.205 --> 00:16:17.110
 Thank you.

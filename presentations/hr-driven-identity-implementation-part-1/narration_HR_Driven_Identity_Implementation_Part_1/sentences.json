@@ -680,127 +680,127 @@
  ],
  "1": [
   [
-   0.05,
-   4.713,
+   0.1,
+   4.2,
    "Welcome to Part 1 of the implementation series for H R-driven identity."
   ],
   [
-   4.763,
-   2.638,
+   4.25,
+   2.663,
    "The H R pipeline makes an account exist."
   ],
   [
-   7.4,
-   5.987,
+   6.912,
+   6.037,
    "This guide makes the H R record decide everything that happens to that account afterward, and proves it did."
   ],
   [
-   13.387,
-   1.725,
+   12.95,
+   1.712,
    "It does that in seven gates."
   ],
   [
-   15.113,
-   14.113,
+   14.662,
+   13.175,
    "For each gate, we'll cover what done means, the steps, the commands from the developer workbook's first lab, the federal requirement and the evidence an I S S O keeps, what's available in G C C, and how to roll it back."
   ],
   [
-   29.225,
-   9.2,
+   27.837,
+   8.312,
    "Part 1 takes the first three gates: one writer for every account state, employees and contractors from their sources, and joiners ready on day one."
   ],
   [
-   38.425,
-   1.875,
+   36.15,
+   1.863,
    "Part 2 takes the other four."
   ],
   [
-   40.3,
-   7.263,
+   38.013,
+   6.775,
    "Design guidance is labeled, and the workbook's code is illustrative, tested against fixtures rather than a lyve tenant."
   ]
  ],
  "2": [
   [
-   0.05,
-   2.237,
+   0.1,
+   2.225,
    "Here are all seven gates on one page."
   ],
   [
-   2.288,
-   7.875,
+   2.275,
+   7.725,
    "The first is done when every account state and H R attribute has exactly one recorded writer, and the other write paths are gone."
   ],
   [
-   10.162,
-   6.662,
+   10.0,
+   6.388,
    "The second is done when employees come from H R, and contractors come from a named source with an enforced end date."
   ],
   [
-   16.825,
-   6.6,
+   16.387,
+   6.138,
    "The third is done when the pre-hire and day-one workflows run with limits, and day-one readiness is measured."
   ],
   [
-   23.425,
-   16.238,
+   22.525,
+   15.6,
    "Part 2 picks up from there: access assigned from attributes, with a review of what a move leaves behind; piv credentials tied to H R events; separations that block access first and dispose of the account last; and drift found and closed at the source."
   ],
   [
-   39.663,
-   6.3,
+   38.125,
+   5.963,
    "Each gate names the validation kit checks that prove part of it, and says plainly where no check exists yet."
   ],
   [
-   45.962,
-   5.3,
+   44.087,
+   4.775,
    "Every threshold is a proposed starting point the agency approves or replaces."
   ]
  ],
  "11": [
   [
-   0.05,
-   11.688,
+   0.1,
+   11.438,
    "On the federal side, account management and external personnel security call for the source decision, the reconciliation report, and how long each contractor's access took to block after their end date."
   ],
   [
-   11.738,
-   5.625,
+   11.488,
+   4.975,
    "Identifying each person by status means the worker type code appears on every account."
   ],
   [
-   17.363,
-   12.025,
+   16.462,
+   11.7,
    "O M B's zero trust memo says enterprise identity draws on H R, contract management and personnel security, so the governance body signs a table that names one authority for each fact."
   ],
   [
-   29.387,
-   6.638,
+   28.163,
+   6.3,
    "To validate, one kit check lists enabled accounts with no key, which is where contractors without one show up."
   ],
   [
-   36.025,
-   7.35,
+   34.462,
+   6.3,
    "No check reads end dates, so the evidence is the reconciliation re-run, with no contractor past their end."
   ],
   [
-   43.375,
-   6.688,
+   40.763,
+   5.725,
    "In G C C, A P I-driven inbound provisioning and access reviews are the commercial service."
   ],
   [
-   50.062,
-   6.888,
+   46.487,
+   6.575,
    "Until the contractor source is automated, keep the contract end date as the leave date so the leaver still fires."
   ],
   [
-   56.95,
-   2.625,
+   53.062,
+   2.55,
    "To roll back, pause the contractor app."
   ],
   [
-   59.575,
-   1.275,
+   55.612,
+   1.337,
    "It keeps its state."
   ]
  ],

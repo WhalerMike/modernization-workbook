@@ -217,43 +217,43 @@
    "Administrative units: three tiers, restriction first"
   ],
   [
-   363,
+   358,
    "Conditional Access personas from slot 11"
   ],
   [
-   434,
+   429,
    "Device targeting: device slots, groups, filters"
   ],
   [
-   502,
+   497,
    "Moving device GPOs: adopt Microsoft's tools"
   ],
   [
-   573,
+   569,
    "The Migrate step, the pilot, and rollback"
   ],
   [
-   633,
+   629,
    "Moving server GPOs: audit beside Group Policy first"
   ],
   [
-   696,
+   692,
    "RHEL on AWS under Ansible: one owner per setting"
   ],
   [
-   759,
+   750,
    "What the overview simplified"
   ],
   [
-   819,
+   810,
    "PIV binding: certificateUserIds values and limits"
   ],
   [
-   880,
+   868,
    "Affinity, the binding's writer, and the open pilot"
   ],
   [
-   948,
+   933,
    "Decisions, owners, and on to Part 3"
   ]
  ],
@@ -475,87 +475,87 @@
    "What Azure Arc covers"
   ],
   [
-   312,
+   318,
    "Beyond users: Azure Arc servers, through Resource Manager"
   ],
   [
-   352,
+   358,
    "Devices neither covers: the strategy"
   ],
   [
-   397,
+   403,
    "Module 2: The non-person track and PIV"
   ],
   [
-   420,
+   426,
    "Non-person track: service accounts, MSAs and gMSAs"
   ],
   [
-   466,
+   472,
    "Non-person track: workload identities and AI agents"
   ],
   [
-   513,
+   519,
    "Non-person identities: where they live, attributes or tags"
   ],
   [
-   556,
+   573,
    "Beyond users: service principals and custom attributes"
   ],
   [
-   596,
+   614,
    "The object-type crosswalk: stores, writers, consumers"
   ],
   [
-   635,
+   652,
    "PIV: the certificate binding is an attribute"
   ],
   [
-   681,
+   689,
    "certificateUserIds: who writes it, and the open pilot"
   ],
   [
-   700,
+   732,
    "Module 3: Running the migration"
   ],
   [
-   738,
+   750,
    "Worked example: one analyst, every mechanism"
   ],
   [
-   774,
+   786,
    "The mover event: one personnel action, no ticket"
   ],
   [
-   814,
+   820,
    "Stage 7: cut over in phases, wave by wave"
   ],
   [
-   853,
+   859,
    "Stage 8: detect drift and fix it at the source"
   ],
   [
-   893,
+   895,
    "Limits: administrative units"
   ],
   [
-   935,
+   932,
    "Lifecycle Workflows: the pieces and the limits"
   ],
   [
-   980,
+   972,
    "Lifecycle Workflows at our scale: what could break"
   ],
   [
-   1022,
+   1015,
    "What still needs AD during hybrid"
   ],
   [
-   1063,
+   1056,
    "The checklist, stage by stage"
   ],
   [
-   1108,
+   1095,
    "Decisions, owners, and where to start"
   ]
  ],
@@ -663,35 +663,35 @@
    "How the workbook works: twenty books, four questions"
   ],
   [
-   302,
+   301,
    "The charter: the page the sponsor signs"
   ],
   [
-   366,
+   364,
    "Six success criteria, each tested at a gate"
   ],
   [
-   423,
+   422,
    "Fifteen principles in five groups"
   ],
   [
-   481,
+   480,
    "Seven phases and six gates: the workbook's model"
   ],
   [
-   545,
+   544,
    "Seven complementary projects, run inside the program"
   ],
   [
-   607,
+   606,
    "Who decides: one owner for every decision"
   ],
   [
-   664,
+   663,
    "From pre-flight to steady state: what each stretch proves"
   ],
   [
-   724,
+   723,
    "Decisions to make, and next steps"
   ]
  ],
@@ -955,23 +955,23 @@
    "Delegation has to be rebuilt without OUs"
   ],
   [
-   406,
+   403,
    "Sign-in moves to phishing-resistant credentials"
   ],
   [
-   467,
+   461,
    "Who decides, who does the work"
   ],
   [
-   528,
+   522,
    "How: discover, assess, build, migrate, prove"
   ],
   [
-   588,
+   582,
    "What a reference deployment produces"
   ],
   [
-   643,
+   637,
    "What we're asking for"
   ]
  ],
@@ -1009,87 +1009,87 @@
    "Module 2: Assessing the forest"
   ],
   [
-   359,
+   358,
    "Eight collection areas, each on the narrowest right"
   ],
   [
-   412,
+   410,
    "Topology, OUs and Group Policy: what the inventory must get right"
   ],
   [
-   465,
+   463,
    "AD CS: the escalation patterns the assessment checks"
   ],
   [
-   518,
+   517,
    "Delegation, privileged groups and service accounts"
   ],
   [
-   568,
+   566,
    "Trusts: decode the bits, state the direction plainly"
   ],
   [
-   621,
+   620,
    "Every run is evidence: manifest, Git and drift"
   ],
   [
-   673,
+   671,
    "Module 3: Building the Entra ID target"
   ],
   [
-   694,
+   693,
    "Decompose first: where each AD construct lands, and its license"
   ],
   [
-   750,
+   748,
    "The attributes you know, side by side"
   ],
   [
-   799,
+   798,
    "Choosing the sync engine: Cloud Sync unless a Connect-only need applies"
   ],
   [
-   848,
+   847,
    "Sign-in method and object matching"
   ],
   [
-   904,
+   901,
    "Groups and service accounts: one recorded decision per object"
   ],
   [
-   961,
+   958,
    "Privileged access: no standing admin, two break-glass accounts"
   ],
   [
-   1014,
+   1011,
    "Conditional Access: personas, a baseline, and a staged rollout"
   ],
   [
-   1077,
+   1074,
    "Module 4: Migrating, governing and proving it"
   ],
   [
-   1098,
+   1095,
    "Governance runs as a loop: joiner, mover, leaver, review"
   ],
   [
-   1149,
+   1146,
    "Phishing-resistant authentication, then the legacy cutoff"
   ],
   [
-   1205,
+   1198,
    "The eleven-phase playbook: each phase gated on validation"
   ],
   [
-   1259,
+   1251,
    "Proving it: logs, FedRAMP 20x indicators and drift"
   ],
   [
-   1313,
+   1306,
    "Reference deployment: one estate, five gated phases"
   ],
   [
-   1371,
+   1364,
    "What the assessor receives, and what the agency keeps"
   ]
  ],
@@ -1309,35 +1309,35 @@
    "Why now: two migrations open one design window"
   ],
   [
-   225,
+   223,
    "Four options, weighed against what leadership must balance"
   ],
   [
-   290,
+   288,
    "One owner per fact, one model, one person key"
   ],
   [
-   350,
+   349,
    "Provisioning: personnel records in, governed identities out"
   ],
   [
-   413,
+   411,
    "Who owns, who uses, who guards"
   ],
   [
-   474,
+   472,
    "Personnel actions drive joiner, mover and leaver"
   ],
   [
-   531,
+   530,
    "From attributes to access, with evidence built in"
   ],
   [
-   591,
+   589,
    "Seven phases, each gate the next phase's precondition"
   ],
   [
-   648,
+   646,
    "How we'll know it works, and what we need"
   ]
  ],
@@ -2017,43 +2017,43 @@
    "Where it runs, and what it costs"
   ],
   [
-   472,
+   467,
    "Access is now decided in five places"
   ],
   [
-   518,
+   513,
    "DBAs run the engine; application owners own the chain"
   ],
   [
-   562,
+   558,
    "Privileged steps sit outside the DBA team on purpose"
   ],
   [
-   606,
+   601,
    "Applications are the other half of the chain"
   ],
   [
-   646,
+   642,
    "NTLM: discover, restrict, then block on 2027-04-01"
   ],
   [
-   698,
+   693,
    "Certificates the AD CS retirement plan can't see"
   ],
   [
-   751,
+   746,
    "Done means five conditions, proven continuously"
   ],
   [
-   797,
+   792,
    "Risks that can still derail the schedule"
   ],
   [
-   842,
+   837,
    "The platform question comes after, per data domain"
   ],
   [
-   890,
+   885,
    "Decisions to make, owners and timing"
   ]
  ],
@@ -2079,27 +2079,27 @@
    "Azure Arc gives each instance an Entra identity"
   ],
   [
-   274,
+   265,
    "Logins move to Entra principals, in parallel"
   ],
   [
-   336,
+   326,
    "Who decides, who does the work for the data platform"
   ],
   [
-   399,
+   389,
    "Eliminate NTLM in three phases"
   ],
   [
-   464,
+   455,
    "Access by attribute, applications by driver"
   ],
   [
-   523,
+   513,
    "Closure is a posture you keep proving"
   ],
   [
-   585,
+   575,
    "What we need"
   ]
  ],
@@ -2189,31 +2189,31 @@
    "R05 — Login migration and the parallel run"
   ],
   [
-   990,
+   993,
    "Module 5 — Runbooks R06–R10: NTLM to certificates"
   ],
   [
-   1014,
+   1017,
    "R06 — NTLM detection and remediation"
   ],
   [
-   1073,
+   1075,
    "R07 — Groups, admin units and the CA perimeter"
   ],
   [
-   1128,
+   1131,
    "R08 — Application chain and connection strings"
   ],
   [
-   1181,
+   1184,
    "R09 — Continuous monitoring and closure"
   ],
   [
-   1236,
+   1239,
    "R10 — Certificate discovery for AD CS"
   ],
   [
-   1302,
+   1304,
    "What to take back to the estate"
   ]
  ],
@@ -2305,7 +2305,7 @@
    "The rules are moving under certificates already issued"
   ],
   [
-   168,
+   169,
    "What AD CS holds up, and the four verdicts"
   ],
   [
@@ -2321,7 +2321,7 @@
    "One lifecycle platform: CyberArk Certificate Manager"
   ],
   [
-   412,
+   413,
    "Who decides, who does the work for certificates"
   ],
   [
@@ -2579,27 +2579,27 @@
    "Forward the public zone to one point in Azure"
   ],
   [
-   456,
+   454,
    "One governed path, five decisions that fail silently"
   ],
   [
-   514,
+   512,
    "Who decides, who does the work for DNS, DHCP and IPAM"
   ],
   [
-   577,
+   575,
    "Six phases, one cutover loop, rollback at every step"
   ],
   [
-   638,
+   636,
    "Operate it as one plane, and keep the evidence"
   ],
   [
-   698,
+   696,
    "Choose on evidence, price the meters, record the risk"
   ],
   [
-   760,
+   755,
    "Decisions to make, and next steps"
   ]
  ],
@@ -2679,111 +2679,111 @@
    "Why this matters: DNS now decides far more than an address"
   ],
   [
-   111,
+   108,
    "What the mandates require, and the sequence that meets them"
   ],
   [
-   172,
+   170,
    "Module 1: Split-brain DNS and the AD DNS departure"
   ],
   [
-   196,
+   193,
    "Split-brain: same name, different answers, and no error"
   ],
   [
-   247,
+   245,
    "AD-integrated DNS: seven components, seven decisions"
   ],
   [
-   303,
+   301,
    "Locator records: what Netlogon registers, what fails"
   ],
   [
-   361,
+   358,
    "Secure dynamic updates, and the DHCP server's part in them"
   ],
   [
-   416,
+   414,
    "What Entra ID doesn't carry, and what to reprovision"
   ],
   [
-   469,
+   467,
    "Module 2: Edge interception, DNS identity and DNSSEC"
   ],
   [
-   492,
+   489,
    "SD-WAN redirect-dns: the destination decides policy"
   ],
   [
-   547,
+   545,
    "Encrypted DNS: terminate at agency resolvers"
   ],
   [
-   605,
+   602,
    "Rogue DHCP and router advertisements"
   ],
   [
-   659,
+   656,
    "DNS identity: certificate and token failures"
   ],
   [
-   711,
+   709,
    "DNSSEC: sign external zones, validate on resolvers"
   ],
   [
-   766,
+   761,
    "Operating DNSSEC and moving signed zones"
   ],
   [
-   818,
+   813,
    "Module 3: Private endpoints, IPAM and the reference architecture"
   ],
   [
-   837,
+   832,
    "Five private DNS models, and Azure private endpoints"
   ],
   [
-   889,
+   882,
    "Forward the public zone; Private Resolver in the hub"
   ],
   [
-   941,
+   932,
    "IPAM is the authority for address blocks"
   ],
   [
-   992,
+   981,
    "The governed path, and five decisions that fail silently"
   ],
   [
-   1047,
+   1037,
    "The policy plane, and what federal clouds change"
   ],
   [
-   1108,
+   1103,
    "Module 4: Migration sequence and operating the control plane"
   ],
   [
-   1131,
+   1126,
    "Six phases, each closed by its validation, not by a date"
   ],
   [
-   1184,
+   1179,
    "Phases 1 and 2: sort every component, then coexist"
   ],
   [
-   1235,
+   1230,
    "Phase 3: move zones, scopes and clients, with a way back"
   ],
   [
-   1287,
+   1282,
    "Phases 4 and 5: prove it, then decommission by gate"
   ],
   [
-   1338,
+   1333,
    "Operating the plane: delegation, one API, telemetry"
   ],
   [
-   1390,
+   1385,
    "Keeping it honest: troubleshooting and the evidence checklist"
   ]
  ],
@@ -3251,39 +3251,39 @@
    "GCC is the worldwide service, minus a published list"
   ],
   [
-   570,
+   563,
    "A higher certification class won't bring the features back"
   ],
   [
-   647,
+   640,
    "One decider per row: who owns the boundary"
   ],
   [
-   729,
+   722,
    "Five decisions that look like engineering tickets"
   ],
   [
-   811,
+   808,
    "Three honest responses when a capability is outside"
   ],
   [
-   894,
+   892,
    "Exceptions: the provider's path, and the rules' limits"
   ],
   [
-   978,
+   976,
    "The alternative path: change the suite, keep the identity plane"
   ],
   [
-   1066,
+   1052,
    "What to ask a cloud provider for"
   ],
   [
-   1151,
+   1136,
    "Evidence the boundary in your own package"
   ],
   [
-   1228,
+   1213,
    "Five decisions, five owners, and the next step"
   ]
  ],
@@ -3301,51 +3301,51 @@
    "The invisible boundary, and the example corrected"
   ],
   [
-   159,
+   154,
    "Four things change across any boundary"
   ],
   [
-   216,
+   210,
    "FedRAMP 2026: classes, obligations, business days"
   ],
   [
-   275,
+   269,
    "GCC is the worldwide service, minus a list"
   ],
   [
-   333,
+   327,
    "The landing zone turns the boundary into policy"
   ],
   [
-   388,
+   379,
    "The address plan is the join key the evidence needs"
   ],
   [
-   446,
+   437,
    "The front door: no landing zone without a request"
   ],
   [
-   505,
+   496,
    "Who decides, who keeps the record, who does the work"
   ],
   [
-   562,
+   553,
    "Inventory, probe, then compensate or except"
   ],
   [
-   614,
+   605,
    "Change the suite, keep the identity plane"
   ],
   [
-   670,
+   657,
    "Write the boundary once; cite it everywhere"
   ],
   [
-   727,
+   714,
    "What to ask a cloud provider for"
   ],
   [
-   771,
+   758,
    "Decisions to make, and next steps"
   ]
  ],
@@ -3367,7 +3367,7 @@
    "Three checks, three owners, one overlap you can use"
   ],
   [
-   141,
+   142,
    "Why the boundary stays invisible, and a claim corrected"
   ],
   [
@@ -3431,39 +3431,39 @@
    "AWS, GovCloud and automation that declares its boundary"
   ],
   [
-   766,
+   765,
    "The address plan: the denominator every inventory needs"
   ],
   [
-   804,
+   803,
    "Mirror the authority, enforce the pool"
   ],
   [
-   843,
+   842,
    "Network as code: five modules in dependency order"
   ],
   [
-   884,
+   883,
    "The front door: six steps from request to closed change"
   ],
   [
-   926,
+   925,
    "Building the loop, and why the pipeline is in scope"
   ],
   [
-   963,
+   962,
    "Module 4: Who owns it, and the package"
   ],
   [
-   980,
+   979,
    "One decider per row: who owns the boundary"
   ],
   [
-   1021,
+   1020,
    "The boundary record: write it once, cite it everywhere"
   ],
   [
-   1060,
+   1059,
    "Narratives at the boundary, and whose package you read"
   ],
   [
@@ -3471,11 +3471,11 @@
    "Keeping the package current: one review, one decider"
   ],
   [
-   1136,
+   1135,
    "What to ask a cloud provider for, with the basis"
   ],
   [
-   1177,
+   1176,
    "Decisions to make, and the first week's work"
   ]
  ],
@@ -4365,51 +4365,51 @@
    "Two facts and one index: the baseline and the crosswalk"
   ],
   [
-   343,
+   341,
    "A control closes only with its proof"
   ],
   [
-   388,
+   386,
    "Program management: the agency's, never the provider's"
   ],
   [
-   436,
+   434,
    "Contingency: a plan, not a capability"
   ],
   [
-   484,
+   482,
    "Supply chain: know what you run; contract for the rest"
   ],
   [
-   540,
+   539,
    "Privacy: a public promise the agency keeps true"
   ],
   [
-   587,
+   585,
    "Training: a record with a denominator"
   ],
   [
-   634,
+   632,
    "Who owns compliance: one decider per row"
   ],
   [
-   682,
+   680,
    "The authorization path, and what keeps it honest"
   ],
   [
-   732,
+   730,
    "The package: four linked, machine-readable records"
   ],
   [
-   780,
+   778,
    "Continuous monitoring keeps the package current"
   ],
   [
-   832,
+   831,
    "What remains: the residual risk the AO must see"
   ],
   [
-   882,
+   880,
    "Decisions to make, owners and timing"
   ]
  ],
@@ -4709,7 +4709,7 @@
    "Who runs day two: one decider per row"
   ],
   [
-   1182,
+   1181,
    "Decisions to make, and next steps for day two"
   ]
  ],
@@ -4937,43 +4937,43 @@
    "Kinds of AI identity, and what your cloud has today"
   ],
   [
-   398,
+   393,
    "A named human, and a lifecycle that ends"
   ],
   [
-   444,
+   439,
    "No stored secrets, no standing privilege"
   ],
   [
-   492,
+   487,
    "Watch it, and find what nobody declared"
   ],
   [
-   541,
+   535,
    "Two decision tracks meet on one AI system"
   ],
   [
-   592,
+   586,
    "Who decides what for an AI identity"
   ],
   [
-   644,
+   638,
    "Run the inventory scan on the agency's own file"
   ],
   [
-   691,
+   686,
    "A central scan starts the conversation, not the fix"
   ],
   [
-   734,
+   729,
    "Evidence the authorizing official can use"
   ],
   [
-   783,
+   777,
    "Keep the evidence current: three AI clocks"
   ],
   [
-   831,
+   825,
    "Decisions to make, owners and timing"
   ]
  ],
@@ -5007,31 +5007,31 @@
    "Release stage and government cloud, October 2026"
   ],
   [
-   385,
+   381,
    "A named human, and a lifecycle that ends"
   ],
   [
-   438,
+   435,
    "No stored secrets, no standing privilege"
   ],
   [
-   491,
+   487,
    "Watch it, find what nobody declared, raise findings"
   ],
   [
-   550,
+   546,
    "Two decision tracks, one identity record"
   ],
   [
-   605,
+   601,
    "Run the inventory scan"
   ],
   [
-   660,
+   657,
    "Evidence the authorizing official can use"
   ],
   [
-   716,
+   713,
    "Decisions to make, and next steps"
   ]
  ],
@@ -5709,63 +5709,63 @@
    "Which cloud: the Graph host and the read's reach"
   ],
   [
-   114,
+   109,
    "The anatomy of a check: five parts"
   ],
   [
-   151,
+   146,
    "The catalog entry, and the lesson in it"
   ],
   [
-   184,
+   180,
    "When the only supported role is Global Administrator"
   ],
   [
-   220,
+   216,
    "The function, and the wrapper every check shares"
   ],
   [
-   257,
+   252,
    "One data path, and evidence of which path was used"
   ],
   [
-   294,
+   289,
    "Rows and outcome: three severities, unsafe defaults"
   ],
   [
-   331,
+   327,
    "Fixtures and tests: both directions, exact counts"
   ],
   [
-   371,
+   366,
    "The safety tests, and why the fix stays out"
   ],
   [
-   407,
+   402,
    "Verified facts: the calls behind the check"
   ],
   [
-   445,
+   440,
    "Who extends the kit, who runs what, with which role"
   ],
   [
-   481,
+   476,
    "Lab 1: run the check on the fixtures"
   ],
   [
-   516,
+   511,
    "Lab 1: scope, default run, and a planted mistake"
   ],
   [
-   553,
+   548,
    "Lab 2: an export from a test tenant"
   ],
   [
-   591,
+   586,
    "Dangers, and the guard for each"
   ],
   [
-   627,
+   622,
    "Done when: the reviewer's checklist"
   ]
  ],
@@ -7573,39 +7573,39 @@
    "The reads, the clouds and the tests"
   ],
   [
-   334,
+   331,
    "The verified facts, and where Learn stops"
   ],
   [
-   371,
+   366,
    "What the output proves, and for whom"
   ],
   [
-   412,
+   407,
    "Who builds, who owns, who reviews"
   ],
   [
-   448,
+   443,
    "Lab 1: the reads, and a clean lint"
   ],
   [
-   480,
+   475,
    "Lab 1: five broken policies"
   ],
   [
-   518,
+   512,
    "Lab 1: the memberOf scan and a mover's residual"
   ],
   [
-   558,
+   553,
    "Lab 2: one policy and one move, in a test tenant"
   ],
   [
-   595,
+   589,
    "Dangers, and the guard for each"
   ],
   [
-   632,
+   626,
    "Done when: the Gate 4 checklist"
   ]
  ],
@@ -7623,59 +7623,59 @@
    "Which cloud: the limits for GCC"
   ],
   [
-   108,
+   105,
    "What Microsoft gives you"
   ],
   [
-   150,
+   147,
    "What it leaves to you"
   ],
   [
-   187,
+   184,
    "cba_check.py: measure, then check"
   ],
   [
-   227,
+   223,
    "The check: CB-01 to CB-13"
   ],
   [
-   268,
+   265,
    "Three read permissions, and the root CA"
   ],
   [
-   309,
+   305,
    "The verified facts"
   ],
   [
-   347,
+   343,
    "Where Learn says nothing, or differs"
   ],
   [
-   385,
+   380,
    "What the check proves, and for whom"
   ],
   [
-   424,
+   420,
    "Who builds, who runs the CAs, who keeps it"
   ],
   [
-   461,
+   456,
    "Lab 1: the read, and the measurement"
   ],
   [
-   495,
+   491,
    "Lab 1: the fictional tenant, checked for GCC"
   ],
   [
-   534,
+   532,
    "Lab 2: a test tenant, and a revoked card"
   ],
   [
-   565,
+   568,
    "Dangers, and the guard for each"
   ],
   [
-   603,
+   605,
    "Done when: the CBA checklist"
   ]
  ],
@@ -8399,63 +8399,63 @@
    "Which cloud and which directory, for this read"
   ],
   [
-   115,
+   110,
    "What the register has to hold"
   ],
   [
-   154,
+   149,
    "Two directory reads, nine Graph, one Resource Manager"
   ],
   [
-   193,
+   188,
    "Risk, candidate target and stale lead: the program's"
   ],
   [
-   229,
+   224,
    "What Learn gives you, and the pinned copies"
   ],
   [
-   270,
+   265,
    "What the samples miss in Active Directory"
   ],
   [
-   308,
+   303,
    "What the samples miss in Entra, and the verdict"
   ],
   [
-   347,
+   342,
    "The reader: five rules every call obeys"
   ],
   [
-   381,
+   376,
    "The register: one row, the same columns, every type"
   ],
   [
-   423,
+   418,
    "The findings, the manifest and the tests"
   ],
   [
-   462,
+   457,
    "Who builds it, who runs it, what it may read"
   ],
   [
-   501,
+   496,
    "Lab 1: Learn's samples, the permissions, the run"
   ],
   [
-   539,
+   534,
    "Lab 1: the eight HIGH rows, the guards, the hand-off"
   ],
   [
-   575,
+   570,
    "Lab 2: a test tenant and a test domain"
   ],
   [
-   618,
+   613,
    "Dangers, and the guard for each"
   ],
   [
-   655,
+   650,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8473,59 +8473,59 @@
    "Which cloud, for this check and these writes"
   ],
   [
-   112,
+   111,
    "The rule the code holds: stricter than Learn's"
   ],
   [
-   148,
+   147,
    "The orphan rule: disable first, never delete"
   ],
   [
-   194,
+   193,
    "Learn's Graph samples, pinned and sent to a fake"
   ],
   [
-   232,
+   231,
    "What the query counts wrong"
   ],
   [
-   266,
+   265,
    "What the samples leave out entirely, and the verdict"
   ],
   [
-   303,
+   302,
    "The check: nine rules, NPI-OWN-01 to NPI-OWN-09"
   ],
   [
-   341,
+   339,
    "The orphan rule as a plan nothing in it writes"
   ],
   [
-   380,
+   378,
    "The separate write path, and why it's a person"
   ],
   [
-   415,
+   414,
    "Who keeps each input, and who decides"
   ],
   [
-   454,
+   453,
    "Lab 1: samples, permissions, the check and the plan"
   ],
   [
-   493,
+   492,
    "Lab 1: the findings, the plan, and a refused hash"
   ],
   [
-   532,
+   530,
    "Lab 2: two test orphans, confirmed and disabled"
   ],
   [
-   568,
+   567,
    "Dangers, and the guard for each"
   ],
   [
-   604,
+   602,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8691,63 +8691,63 @@
    "Which cloud: Graph, Resource Manager, sign-in"
   ],
   [
-   122,
+   117,
    "What a federated credential is, and its rules"
   ],
   [
-   162,
+   157,
    "Learn's samples, pinned and sent to fakes"
   ],
   [
-   203,
+   198,
    "What the samples accept in silence"
   ],
   [
-   241,
+   235,
    "What the samples leave to you"
   ],
   [
-   278,
+   273,
    "The code: one module, a reviewed file, a cutover log"
   ],
   [
-   317,
+   312,
    "The checks: nine rules, NPI-WIF-01 to NPI-WIF-09"
   ],
   [
-   356,
+   350,
    "What the workload presents, and the exchange test"
   ],
   [
-   395,
+   390,
    "The plan: actions, and the evidence for a clean run"
   ],
   [
-   438,
+   432,
    "The separate write path: an approved hash, one at a time"
   ],
   [
-   477,
+   472,
    "Who builds it, who runs it, what it may touch"
   ],
   [
-   517,
+   512,
    "Lab 1: Microsoft's samples, then the plan"
   ],
   [
-   556,
+   551,
    "Lab 1: findings, conversions, dry run and apply"
   ],
   [
-   595,
+   589,
    "Lab 2: a test tenant, a real token, a real disable"
   ],
   [
-   634,
+   629,
    "Dangers, and the guard for each"
   ],
   [
-   671,
+   666,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -8835,11 +8835,11 @@
    "What an app can reach, and which cloud reads it"
   ],
   [
-   80,
+   79,
    "The program's rules: review, justify, narrow, hand off"
   ],
   [
-   118,
+   117,
    "Learn's review-and-revoke script, pinned and run"
   ],
   [
@@ -8847,11 +8847,11 @@
    "What the script gets wrong: removals and targets"
   ],
   [
-   197,
+   196,
    "What the script misses: reads, roles and hosts"
   ],
   [
-   237,
+   236,
    "The code, its inputs and the sweep"
   ],
   [
@@ -8859,35 +8859,35 @@
    "The check: nine rules, NPI-LP-01 to NPI-LP-09"
   ],
   [
-   314,
+   313,
    "The hand-off and the quarterly owner review"
   ],
   [
-   353,
+   352,
    "The plan: one action per broad grant or decision"
   ],
   [
-   394,
+   393,
    "The separate write path, and why it's a person"
   ],
   [
-   430,
+   429,
    "Who answers the review, and what each task may hold"
   ],
   [
-   464,
+   463,
    "Lab 1: Learn's script, then the sweep"
   ],
   [
-   502,
+   501,
    "Lab 1: the findings, the hand-off and the review"
   ],
   [
-   539,
+   538,
    "Lab 1: the plan, a dry run and a refusal"
   ],
   [
-   578,
+   577,
    "Lab 2: a test tenant, one real removal"
   ],
   [
@@ -8895,7 +8895,7 @@
    "Dangers, and the guard for each"
   ],
   [
-   651,
+   650,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -9073,11 +9073,11 @@
    "What it misses: the pipeline, names and scope"
   ],
   [
-   240,
+   239,
    "The run, the approved baseline and the reads"
   ],
   [
-   280,
+   279,
    "The drift rules: NPI-DRF-01 to NPI-DRF-09"
   ],
   [
@@ -9093,7 +9093,7 @@
    "Who runs it, who signs it, and what it may read"
   ],
   [
-   433,
+   432,
    "Lab 1: the rule, then two days of runs"
   ],
   [
@@ -9101,11 +9101,11 @@
    "Lab 1: reading the drift and the vintage"
   ],
   [
-   509,
+   508,
    "Lab 1: package, verify, the period, then break it"
   ],
   [
-   550,
+   549,
    "Lab 2: a test tenant, three changes to see"
   ],
   [
@@ -9113,7 +9113,7 @@
    "Dangers, and the guard for each"
   ],
   [
-   625,
+   624,
    "Done when: the checklist, and the workbook's end"
   ]
  ],
@@ -9349,63 +9349,63 @@
    "Which cloud: Graph and Resource Manager hosts"
   ],
   [
-   117,
+   112,
    "What the inventory reads: five collections"
   ],
   [
-   154,
+   149,
    "The tier comes from the program, not Microsoft"
   ],
   [
-   193,
+   188,
    "Learn's samples, pinned and run against stand-ins"
   ],
   [
-   235,
+   230,
    "What the samples miss: eligibility, paging, groups"
   ],
   [
-   270,
+   265,
    "What the samples miss: names, clouds, Azure"
   ],
   [
-   307,
+   300,
    "The reader and its four rules"
   ],
   [
-   342,
+   335,
    "The rows: one per assignment, counted once"
   ],
   [
-   379,
+   372,
    "The findings: nine rules, PA-INV-01 to PA-INV-09"
   ],
   [
-   420,
+   412,
    "The manifest, the tests, and one known gap"
   ],
   [
-   456,
+   448,
    "Who builds it, who reviews it, what it may read"
   ],
   [
-   493,
+   486,
    "Lab 1: run Learn's samples and the inventory offline"
   ],
   [
-   530,
+   522,
    "Lab 1: reading the findings and the refusals"
   ],
   [
-   568,
+   561,
    "Lab 2: a test tenant, read-only, cross-checked"
   ],
   [
-   605,
+   597,
    "Dangers, and the guard for each"
   ],
   [
-   641,
+   634,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -9637,63 +9637,63 @@
    "Which cloud: the Graph host and availability"
   ],
   [
-   110,
+   104,
    "Two independent features meet in a PRV group"
   ],
   [
-   147,
+   141,
    "Where a group's PIM state lives in Graph"
   ],
   [
-   183,
+   177,
    "Microsoft's samples, pinned and sent to a fake"
   ],
   [
-   220,
+   215,
    "What the samples leave to you"
   ],
   [
-   258,
+   253,
    "The code, the reviewed file and the tier policy"
   ],
   [
-   295,
+   290,
    "Activation limits and the authentication context"
   ],
   [
-   332,
+   339,
    "The findings: PA-PG-01 to PA-PG-09"
   ],
   [
-   370,
+   378,
    "The plan, the dry run, -Apply and seven guards"
   ],
   [
-   407,
+   420,
    "Where Learn's pages differ, recorded on purpose"
   ],
   [
-   444,
+   456,
    "Who builds it, and the least privilege per call"
   ],
   [
-   482,
+   494,
    "Lab 1: Microsoft's samples, then a dry run"
   ],
   [
-   519,
+   531,
    "Lab 1: findings, the diff, a guard and -Apply"
   ],
   [
-   557,
+   575,
    "Lab 2: a test tenant, lab groups, two apps"
   ],
   [
-   594,
+   612,
    "Dangers, and the guard for each"
   ],
   [
-   630,
+   649,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -9711,63 +9711,63 @@
    "Which cloud: the Resource Manager host"
   ],
   [
-   115,
+   105,
    "Resource Manager, not Graph: three resource types"
   ],
   [
-   154,
+   144,
    "The version, the scopes and who can be eligible"
   ],
   [
-   192,
+   182,
    "Microsoft's sample: walkthroughs and pinned examples"
   ],
   [
-   232,
+   222,
    "What the examples get wrong if read naively"
   ],
   [
-   272,
+   262,
    "What the examples leave out entirely"
   ],
   [
-   307,
+   293,
    "The code: a call list with least-privileged roles"
   ],
   [
-   347,
+   333,
    "The desired state: settings by tier, and its refusals"
   ],
   [
-   388,
+   374,
    "The read and the plan, in the order it must run"
   ],
   [
-   428,
+   414,
    "Findings, and an apply that is off by default"
   ],
   [
-   470,
+   456,
    "Who owns it, who reviews it, what it runs as"
   ],
   [
-   509,
+   495,
    "Lab 1: replay the examples and plan a dry run"
   ],
   [
-   547,
+   533,
    "Lab 1: reading the plan, applying, the refusals"
   ],
   [
-   588,
+   574,
    "Lab 2: a test subscription, a live plan, a back-out"
   ],
   [
-   629,
+   615,
    "Dangers, and the guard for each"
   ],
   [
-   669,
+   654,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -9859,63 +9859,63 @@
    "Which cloud: the audit read's Graph host"
   ],
   [
-   117,
+   113,
    "Learn's PIM audit page and its three queries"
   ],
   [
-   156,
+   152,
    "What the queries find, and what they mix up"
   ],
   [
-   198,
+   194,
    "What the queries leave out entirely"
   ],
   [
-   238,
+   234,
    "The run: state, events, and one folder per run"
   ],
   [
-   277,
+   273,
    "The audit read, and what it flags"
   ],
   [
-   314,
+   310,
    "Where Learn's pages differ, and why it fails closed"
   ],
   [
-   351,
+   346,
    "Compare, by fingerprint; Tier 0 drift is an incident"
   ],
   [
-   390,
+   386,
    "No names in the tracker; packages in a hash chain"
   ],
   [
-   430,
+   426,
    "The period the ISSO receives, and the schedule"
   ],
   [
-   471,
+   466,
    "Who runs it, who receives it, what it may read"
   ],
   [
-   506,
+   502,
    "Lab 1: Learn's queries and two days of runs"
   ],
   [
-   544,
+   540,
    "Lab 1: compare, package, the period, a break"
   ],
   [
-   582,
+   578,
    "Lab 2: a test tenant, one activation, read twice"
   ],
   [
-   621,
+   617,
    "Dangers, and the guard for each"
   ],
   [
-   658,
+   654,
    "Done when: the chapter's checklist"
   ]
  ],
@@ -10677,39 +10677,39 @@
    "The verified facts: ISC token, Search, Accounts"
   ],
   [
-   255,
+   257,
    "The verified facts: Graph, GCC and FedRAMP"
   ],
   [
-   295,
+   288,
    "What couldn't be verified on SailPoint and Graph"
   ],
   [
-   328,
+   321,
    "What the scopes prove, and for whom"
   ],
   [
-   368,
+   361,
    "Who owns the SailPoint side"
   ],
   [
-   402,
+   395,
    "Lab 1: what the drift client needs from ISC"
   ],
   [
-   435,
+   428,
    "Lab 1: two jobs, two clients; the Graph app"
   ],
   [
-   467,
+   460,
    "Lab 2: two API clients in a sandbox tenant"
   ],
   [
-   503,
+   496,
    "Dangers, and the guard for each"
   ],
   [
-   540,
+   534,
    "Done when: the SailPoint and Graph checklist"
   ]
  ],
@@ -12557,63 +12557,63 @@
    "Part 1: Writers, sources and joiners"
   ],
   [
-   53,
+   48,
    "The seven gates on one page: done when, proved by"
   ],
   [
-   108,
+   101,
    "Before G1: what the gates assume, and where they run"
   ],
   [
-   176,
+   169,
    "G1: the lifecycle rows of the writer register"
   ],
   [
-   237,
+   230,
    "G1: version the scope, remove the other writers"
   ],
   [
-   295,
+   287,
    "G1 in code: check the register, scan the audit log"
   ],
   [
-   350,
+   343,
    "G1: requirement, evidence, availability, rollback"
   ],
   [
-   410,
+   403,
    "G2: employees from HR, contractors from their own source"
   ],
   [
-   473,
+   465,
    "G2: ship the contractor leaver first: the earliest end"
   ],
   [
-   531,
+   524,
    "G2 in code: extract, build the requests, reconcile"
   ],
   [
-   591,
+   584,
    "G2: requirement, evidence, availability, rollback"
   ],
   [
-   655,
+   645,
    "G3: few workflows, scoped by code, with limits"
   ],
   [
-   715,
+   704,
    "G3: the Temporary Access Pass bridge and day-one access"
   ],
   [
-   773,
+   762,
    "G3 in code: lint, plan, and measure day one"
   ],
   [
-   834,
+   823,
    "G3: requirement, evidence, availability, rollback"
   ],
   [
-   897,
+   877,
    "Handing G1–G3 to Part 2"
   ]
  ],
@@ -12839,107 +12839,107 @@
    "DHCP and IPAM: failover, network views, discovery"
   ],
   [
-   380,
+   378,
    "Threat Defense: DNS-layer security and intelligence"
   ],
   [
-   433,
+   431,
    "Automation and logging: APIs, IaC, SIEM, reporting"
   ],
   [
-   484,
+   482,
    "Module 2: Why Infoblox, and why federal needs it"
   ],
   [
-   504,
+   502,
    "From requirement to capability to Infoblox feature"
   ],
   [
-   558,
+   556,
    "FedRAMP scope: what the Moderate listing covers"
   ],
   [
-   608,
+   606,
    "Trinzic hardware against the workbook's design"
   ],
   [
-   662,
+   660,
    "Trinzic alone, or with cloud DDI?"
   ],
   [
-   719,
+   715,
    "Assurance: baselines, FIPS 140, NIAP and SP 800-81r3"
   ],
   [
-   781,
+   777,
    "A fair comparison: dedicated DDI and native clouds"
   ],
   [
-   833,
+   829,
    "Risks: certifications, vulnerabilities, authorization"
   ],
   [
-   885,
+   881,
    "Risks: cost, capacity, features, and procurement asks"
   ],
   [
-   935,
+   931,
    "Module 3: Divisions on NIOS"
   ],
   [
-   952,
+   948,
    "The NIOS permission model: deny first, most specific"
   ],
   [
-   1001,
+   997,
    "Scoping an admin group to one division"
   ],
   [
-   1047,
+   1043,
    "Network views, DNS views and extensible attributes"
   ],
   [
-   1098,
+   1094,
    "Approval workflow, and the CSV import gap"
   ],
   [
-   1146,
+   1142,
    "Admin sign-in: PIV, SAML with Entra, directories"
   ],
   [
-   1192,
+   1188,
    "Microsoft servers, what stays central, and reporting"
   ],
   [
-   1244,
+   1240,
    "Separating DNS, DHCP and IPAM by team"
   ],
   [
-   1296,
+   1292,
    "Service teams and divisions together"
   ],
   [
-   1347,
+   1343,
    "Module 4: Universal DDI divisions and operating model"
   ],
   [
-   1365,
+   1361,
    "Universal DDI: access views, IP spaces, federation"
   ],
   [
-   1419,
+   1415,
    "Four delegation patterns and their trade-offs"
   ],
   [
-   1470,
+   1466,
    "Worked example: four divisions on one Grid"
   ],
   [
-   1521,
+   1517,
    "Who does what: the DDI responsibility matrix"
   ],
   [
-   1573,
+   1569,
    "Rollout sequence, decisions and next steps"
   ]
  ],
@@ -13049,59 +13049,59 @@
    "The six gates on one page: done when, proved by"
   ],
   [
-   121,
+   126,
    "Before G1: the record, the roles and the licenses"
   ],
   [
-   184,
+   189,
    "G1: inventory every kind of non-person identity"
   ],
   [
-   250,
+   255,
    "G1: join each identity to a record, owner and sponsor"
   ],
   [
-   309,
+   327,
    "G1 in code: one register, and the HIGH-risk rows"
   ],
   [
-   369,
+   387,
    "G1 in code: two human owners and the orphan plan"
   ],
   [
-   426,
+   443,
    "G1: requirement, evidence, availability, rollback"
   ],
   [
-   490,
+   515,
    "G2: five targets, decided by type and where it runs"
   ],
   [
-   554,
+   579,
    "G2 in code: propose, check each decision, plan waves"
   ],
   [
-   616,
+   641,
    "G2: requirement, evidence, availability, rollback"
   ],
   [
-   680,
+   702,
    "G3: the tenant policy blocks secrets, caps certificates"
   ],
   [
-   742,
+   763,
    "G3: the vault, the upload, and secrets by exception"
   ],
   [
-   805,
+   825,
    "G3 in code: compare the policy, plan the rotation"
   ],
   [
-   865,
+   885,
    "G3: requirement, evidence, availability, rollback"
   ],
   [
-   930,
+   967,
    "Handing G1–G3 to Part 2"
   ]
  ],
@@ -13637,55 +13637,55 @@
    "vNIOS or BIND, and which BIND to run"
   ],
   [
-   213,
+   210,
    "Three roles, kept apart"
   ],
   [
-   259,
+   256,
    "Placement and high availability in each cloud"
   ],
   [
-   320,
+   316,
    "Forwarding to and from the native resolver"
   ],
   [
-   377,
+   374,
    "An illustrative forwarder configuration"
   ],
   [
-   443,
+   440,
    "DNSSEC validation and signing in the cloud"
   ],
   [
-   505,
+   501,
    "Response policy zones and CISA Protective DNS"
   ],
   [
-   569,
+   565,
    "Query and response logging into the SOC"
   ],
   [
-   633,
+   630,
    "Patching, settings and hardening baselines"
   ],
   [
-   705,
+   702,
    "Who owns the configuration: Git and Ansible"
   ],
   [
-   760,
+   757,
    "The alignment checklist: seven questions"
   ],
   [
-   831,
+   828,
    "Federal mapping: configuration and inventory"
   ],
   [
-   903,
+   900,
    "Federal mapping: resolution, logging and Protective DNS"
   ],
   [
-   979,
+   976,
    "Where Infoblox fits, and what to confirm"
   ]
  ],
@@ -14149,27 +14149,27 @@
    "The lanes on these products"
   ],
   [
-   314,
+   336,
    "Gaps 1 and 2: ticket status, and who approves"
   ],
   [
-   361,
+   383,
    "Gaps 3 and 4: change records, and one writer"
   ],
   [
-   413,
+   435,
    "Identity fixes: HR facts, leavers and stray writes"
   ],
   [
-   458,
+   481,
    "Identity fixes: matching, contractors and rules"
   ],
   [
-   503,
+   526,
    "Federal availability and cautions"
   ],
   [
-   558,
+   570,
    "What to verify, decide, and read next"
   ]
  ],
@@ -14191,27 +14191,27 @@
    "What Trinzic alone sees in the clouds, and can't control"
   ],
   [
-   206,
+   204,
    "Option A: vNIOS members inside each cloud"
   ],
   [
-   262,
+   260,
    "Option B: the Grid joined to Universal DDI"
   ],
   [
-   312,
+   310,
    "Option C: Trinzic alongside native cloud DNS"
   ],
   [
-   363,
+   361,
    "The rules that prevent split-brain"
   ],
   [
-   411,
+   409,
    "Which option fits your agency? Design guidance"
   ],
   [
-   469,
+   460,
    "Where this fits the workbook, and next steps"
   ]
  ],
@@ -14421,39 +14421,39 @@
    "G2: a lane for every operation class"
   ],
   [
-   451,
+   449,
    "G2 in code: find the attribute with two writers"
   ],
   [
-   506,
+   504,
    "G2: requirement, evidence, availability, rollback"
   ],
   [
-   564,
+   557,
    "G3: aggregate, correlate on employeeId, detect change"
   ],
   [
-   623,
+   607,
    "G3 in code: the starting drift, day one and day two"
   ],
   [
-   683,
+   667,
    "G3: requirement, evidence, availability, rollback"
   ],
   [
-   742,
+   726,
    "G4: one front door for findings and requests"
   ],
   [
-   802,
+   786,
    "G4 in code: the contract, and what a workflow posts"
   ],
   [
-   857,
+   842,
    "G4: requirement, evidence, availability, rollback"
   ],
   [
-   919,
+   903,
    "Handing G1–G4 to Part 2"
   ]
  ],
@@ -17581,47 +17581,47 @@
    "What Gate 1 asks for: six sub-steps, one record"
   ],
   [
-   219,
+   220,
    "The register: two AD reads, nine Graph, one ARM"
   ],
   [
-   276,
+   277,
    "The reader: five rules every call obeys"
   ],
   [
-   336,
+   337,
    "Risk, the candidate target, stale leads, the hand-off"
   ],
   [
-   400,
+   401,
    "The findings: NPI-INV-01 to NPI-INV-09"
   ],
   [
-   456,
+   457,
    "Try it: Learn's samples, and what the inventory needs"
   ],
   [
-   506,
+   507,
    "Try it: run the inventory, read the HIGH-risk rows"
   ],
   [
-   563,
+   564,
    "Try it: the reader refuses, and the hand-off"
   ],
   [
-   613,
+   614,
    "Lab 2: inventory your own test tenant"
   ],
   [
-   666,
+   667,
    "The federal requirement and evidence for Gate G1"
   ],
   [
-   735,
+   736,
    "Check yourself: two questions on the inventory"
   ],
   [
-   790,
+   791,
    "Summary, and next: Module 2, owners and orphans"
   ]
  ],

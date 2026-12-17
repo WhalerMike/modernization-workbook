@@ -92,731 +92,731 @@ but its request ID never changes.
 That request ID becomes the key.
 
 20
-00:01:20.290 --> 00:01:21.653
+00:01:20.340 --> 00:01:22.152
 Next, which cloud.
 
 21
-00:01:21.653 --> 00:01:26.253
+00:01:22.152 --> 00:01:26.253
 The new read in this chapter is the
 directory audit log in Microsoft Graph.
 
 22
-00:01:26.253 --> 00:01:30.231
+00:01:26.253 --> 00:01:29.855
 This estate's GCC tenant uses
 the worldwide Graph endpoint,
 
 23
-00:01:30.231 --> 00:01:34.453
+00:01:29.855 --> 00:01:33.678
 and its Azure reads go to the
 commercial Resource Manager host.
 
 24
-00:01:34.453 --> 00:01:39.860
+00:01:33.678 --> 00:01:38.701
 Learn lists the audit API as available
 in the global service that G C C uses,
 
 25
-00:01:39.860 --> 00:01:44.115
+00:01:38.701 --> 00:01:42.653
 and PIM is part of the governance
 product available in G C C.
 
 26
-00:01:44.115 --> 00:01:48.388
+00:01:42.653 --> 00:01:46.488
 As in every chapter, the cloud is
 a required choice with no default,
 
 27
-00:01:48.388 --> 00:01:52.590
+00:01:46.488 --> 00:01:49.841
 and the reader refuses to
 send a token anywhere else.
 
 28
-00:01:57.670 --> 00:01:59.382
+00:01:53.590 --> 00:01:55.302
 Here's what Microsoft gives you.
 
 29
-00:01:59.382 --> 00:02:04.394
+00:01:55.302 --> 00:02:00.314
 Learn's audit history page shows PIM's own
 audit view, says it covers thirty days,
 
 30
-00:02:04.394 --> 00:02:09.175
+00:02:00.314 --> 00:02:05.095
 and gives three sample queries: one for
 role activations, one that follows a
 
 31
-00:02:09.175 --> 00:02:14.495
+00:02:05.095 --> 00:02:10.415
 single request, and one that follows a
 whole cycle from activation to deactivation.
 
 32
-00:02:14.495 --> 00:02:17.584
+00:02:10.415 --> 00:02:13.504
 Learn's activity list
 names every event PIM logs,
 
 33
-00:02:17.584 --> 00:02:20.982
+00:02:13.504 --> 00:02:16.902
 and its security operations
 guide says what to watch.
 
 34
-00:02:20.982 --> 00:02:25.411
+00:02:16.902 --> 00:02:21.331
 The queries only exist in the web
 page, so the repository pins it,
 
 35
-00:02:25.411 --> 00:02:30.520
+00:02:21.331 --> 00:02:26.440
 unmodified, and the tests run all three
 over a set of fictional audit rows.
 
 36
-00:02:30.520 --> 00:02:33.030
+00:02:26.440 --> 00:02:28.950
 It's a test, not a query engine.
 
 37
-00:02:36.780 --> 00:02:40.817
+00:02:32.700 --> 00:02:36.737
 Running the queries over fictional
 rows shows exactly what they catch.
 
 38
-00:02:40.817 --> 00:02:44.143
+00:02:36.737 --> 00:02:40.063
 The first query finds the
 activations, which is good.
 
 39
-00:02:44.143 --> 00:02:47.747
+00:02:40.063 --> 00:02:43.667
 But it also sweeps in two role
 assignments made outside PIM,
 
 40
-00:02:47.747 --> 00:02:51.867
+00:02:43.667 --> 00:02:47.787
 so a standing Tier 0 assignment
 looks like just another activation.
 
 41
-00:02:51.867 --> 00:02:56.767
+00:02:47.787 --> 00:02:52.687
 It misses deactivations and the setting
 change Learn says to always alert on.
 
 42
-00:02:56.767 --> 00:03:00.026
+00:02:52.687 --> 00:02:55.946
 And the second query, copied
 with its placeholder,
 
 43
-00:03:00.026 --> 00:03:04.793
+00:02:55.946 --> 00:03:00.713
 doesn't select one request at all; it
 returns everything with a request ID.
 
 44
-00:03:04.793 --> 00:03:08.948
+00:03:00.713 --> 00:03:04.868
 Given a real ID, though, the
 queries show the key idea:
 
 45
-00:03:08.948 --> 00:03:13.104
+00:03:04.868 --> 00:03:09.024
 one request, three correlation
 IDs, one activation.
 
 46
-00:03:13.104 --> 00:03:14.730
+00:03:09.024 --> 00:03:10.650
 The code keeps that.
 
 47
-00:03:18.480 --> 00:03:21.268
+00:03:14.400 --> 00:03:17.188
 The bigger gaps are about scale and proof.
 
 48
-00:03:21.268 --> 00:03:25.492
+00:03:17.188 --> 00:03:21.412
 The queries look at one request at
 a time, with no window, no tier,
 
 49
-00:03:25.492 --> 00:03:27.978
+00:03:21.412 --> 00:03:23.898
 and no check that anyone approved it,
 
 50
-00:03:27.978 --> 00:03:32.617
+00:03:23.898 --> 00:03:28.537
 and "every elevation in the period"
 can't be shown one request at a time.
 
 51
-00:03:32.617 --> 00:03:34.954
+00:03:28.537 --> 00:03:30.874
 They also only run in Log Analytics,
 
 52
-00:03:34.954 --> 00:03:38.418
+00:03:30.874 --> 00:03:34.338
 which needs a workspace
 before any evidence exists.
 
 53
-00:03:38.418 --> 00:03:41.746
+00:03:34.338 --> 00:03:37.666
 And they stop at the
 query: nothing compares,
 
 54
-00:03:41.746 --> 00:03:44.705
+00:03:37.666 --> 00:03:40.625
 packages or hands anything to the ISSO.
 
 55
-00:03:44.705 --> 00:03:49.390
+00:03:40.625 --> 00:03:45.310
 So the verdict: keep Learn's request
 ID as the key and its activity names
 
 56
-00:03:49.390 --> 00:03:54.680
+00:03:45.310 --> 00:03:50.600
 as the vocabulary, but don't treat the
 first query as evidence of elevation.
 
 57
-00:03:58.430 --> 00:04:03.310
+00:03:54.350 --> 00:03:59.230
 Now the code, in two pieces: a PowerShell
 run that reads the tenant, and new
 
 58
-00:04:03.310 --> 00:04:08.768
+00:03:59.230 --> 00:04:04.688
 Python files beside the first workbook's
 drift pipeline, which stays unchanged.
 
 59
-00:04:08.768 --> 00:04:10.592
+00:04:04.688 --> 00:04:06.512
 The design has three parts.
 
 60
-00:04:10.592 --> 00:04:13.606
+00:04:06.512 --> 00:04:09.526
 Chapters 1 and 2 describe
 the tenant's state.
 
 61
-00:04:13.606 --> 00:04:16.505
+00:04:09.526 --> 00:04:12.425
 The audit read describes
 the events in a window.
 
 62
-00:04:16.505 --> 00:04:20.092
+00:04:12.425 --> 00:04:16.012
 And comparing with the last
 run turns state into drift.
 
 63
-00:04:20.092 --> 00:04:22.246
+00:04:16.012 --> 00:04:18.166
 Chain those windows with no gaps,
 
 64
-00:04:22.246 --> 00:04:25.517
+00:04:18.166 --> 00:04:21.437
 and you have every elevation
 in the period, in code.
 
 65
-00:04:25.517 --> 00:04:30.154
+00:04:21.437 --> 00:04:26.075
 Each run writes one folder, with
 a run file that records the cloud,
 
 66
-00:04:30.154 --> 00:04:33.940
+00:04:26.075 --> 00:04:29.860
 tenant, window and a hash
 of each task's manifest.
 
 67
-00:04:37.690 --> 00:04:41.925
+00:04:33.610 --> 00:04:37.845
 The audit read asks Graph's directory
 audit log for one window at a time:
 
 68
-00:04:41.925 --> 00:04:44.919
+00:04:37.845 --> 00:04:40.839
 everything PIM logged,
 plus the role assignments
 
 69
-00:04:44.919 --> 00:04:47.840
+00:04:40.839 --> 00:04:43.760
 the directory logs when
 someone goes around PIM.
 
 70
-00:04:47.840 --> 00:04:51.153
+00:04:43.760 --> 00:04:47.073
 It goes through the same
 careful reader as Chapter 1,
 
 71
-00:04:51.153 --> 00:04:53.773
+00:04:47.073 --> 00:04:49.693
 refuses a window older than the log keeps,
 
 72
-00:04:53.773 --> 00:04:58.165
+00:04:49.693 --> 00:04:54.085
 and starts each window where the last
 one ended, so no hour goes unread.
 
 73
-00:04:58.165 --> 00:05:00.490
+00:04:54.085 --> 00:04:56.410
 It keeps IDs and drops names.
 
 74
-00:05:00.490 --> 00:05:05.239
+00:04:56.410 --> 00:05:01.159
 Then four checks: a role assigned
 outside PIM, a sensitive activation with
 
 75
-00:05:05.239 --> 00:05:10.440
+00:05:01.159 --> 00:05:06.360
 no approval, someone approving their
 own request, and a PIM setting changed.
 
 76
-00:05:14.190 --> 00:05:17.553
+00:05:10.110 --> 00:05:13.473
 Learn's pages disagree in
 two places that matter here,
 
 77
-00:05:17.553 --> 00:05:22.215
+00:05:13.473 --> 00:05:18.135
 and the chapter writes both down so
 nobody quietly loosens the code later.
 
 78
-00:05:22.215 --> 00:05:24.973
+00:05:18.135 --> 00:05:20.893
 They name PIM's logging
 service differently,
 
 79
-00:05:24.973 --> 00:05:28.327
+00:05:20.893 --> 00:05:24.247
 so the code asks for both
 names and removes duplicates.
 
 80
-00:05:28.327 --> 00:05:30.853
+00:05:24.247 --> 00:05:26.773
 And they disagree on where
 approvals are logged.
 
 81
-00:05:30.853 --> 00:05:35.393
+00:05:26.773 --> 00:05:31.313
 The code reads PIM's service, so if an
 approval only shows up somewhere else,
 
 82
-00:05:35.393 --> 00:05:37.552
+00:05:31.313 --> 00:05:33.472
 the no-approval check fires anyway.
 
 83
-00:05:37.552 --> 00:05:42.741
+00:05:33.472 --> 00:05:38.661
 That's deliberate: it fails closed, giving
 a false finding rather than a missed one.
 
 84
-00:05:42.741 --> 00:05:47.300
+00:05:38.661 --> 00:05:43.220
 The lab in a test tenant then records
 which way each one really goes.
 
 85
-00:05:51.050 --> 00:05:53.825
+00:05:46.970 --> 00:05:49.745
 The comparison is where
 state becomes drift.
 
 86
-00:05:53.825 --> 00:05:59.174
+00:05:49.745 --> 00:05:55.094
 Before it compares anything, it checks both
 runs: every file against its manifest,
 
 87
-00:05:59.174 --> 00:06:03.725
+00:05:55.094 --> 00:05:59.645
 the same tenant, cloud and mode, and
 a current run that's actually later.
 
 88
-00:06:03.725 --> 00:06:05.800
+00:05:59.645 --> 00:06:01.720
 Then every difference gets a result.
 
 89
-00:06:05.800 --> 00:06:07.875
+00:06:01.720 --> 00:06:03.795
 Two of them are careful by design.
 
 90
-00:06:07.875 --> 00:06:11.372
+00:06:03.795 --> 00:06:07.292
 A task that failed this time
 is unverified, not resolved,
 
 91
-00:06:11.372 --> 00:06:15.250
+00:06:07.292 --> 00:06:11.170
 so a permissions error can't make
 yesterday's findings vanish.
 
 92
-00:06:15.250 --> 00:06:18.178
+00:06:11.170 --> 00:06:14.098
 And activations are left
 out of assignment drift,
 
 93
-00:06:18.178 --> 00:06:22.463
+00:06:14.098 --> 00:06:18.383
 because they come and go within hours
 and the audit already records them.
 
 94
-00:06:22.463 --> 00:06:27.160
+00:06:18.383 --> 00:06:23.080
 Any Tier 0 change is an incident;
 that's the workbook's design.
 
 95
-00:06:30.910 --> 00:06:33.397
+00:06:26.830 --> 00:06:29.317
 Two design choices protect the evidence.
 
 96
-00:06:33.397 --> 00:06:36.260
+00:06:29.317 --> 00:06:32.180
 First, no names reach the issue tracker.
 
 97
-00:06:36.260 --> 00:06:41.494
+00:06:32.180 --> 00:06:37.414
 Issue titles come from a fixed catalog,
 bodies carry object IDs and fingerprints,
 
 98
-00:06:41.494 --> 00:06:45.322
+00:06:37.414 --> 00:06:41.242
 and a test checks that no name
 from either run slips through.
 
 99
-00:06:45.322 --> 00:06:48.298
+00:06:41.242 --> 00:06:44.218
 Names stay in the
 access-controlled evidence store.
 
 100
-00:06:48.298 --> 00:06:52.134
+00:06:44.218 --> 00:06:48.054
 Second, each package records
 the hash of the one before it,
 
 101
-00:06:52.134 --> 00:06:54.011
+00:06:48.054 --> 00:06:49.931
 so the packages form a chain.
 
 102
-00:06:54.011 --> 00:06:58.010
+00:06:49.931 --> 00:06:53.930
 Replace a package, or skip a day,
 and the chain breaks visibly.
 
 103
-00:06:58.010 --> 00:07:01.893
+00:06:53.930 --> 00:06:57.813
 There's no signature; the hashes
 plus storage that can't be
 
 104
-00:07:01.893 --> 00:07:06.630
+00:06:57.813 --> 00:07:02.550
 edited or deleted do that job, and
 signing stays the ISSO's choice.
 
 105
-00:07:10.380 --> 00:07:11.793
+00:07:06.300 --> 00:07:07.713
 This is the deliverable.
 
 106
-00:07:11.793 --> 00:07:15.953
+00:07:07.713 --> 00:07:11.873
 For any period, the code verifies
 every package, checks the chain,
 
 107
-00:07:15.953 --> 00:07:19.565
+00:07:11.873 --> 00:07:15.485
 confirms the windows cover
 the whole period with no gap,
 
 108
-00:07:19.565 --> 00:07:22.392
+00:07:15.485 --> 00:07:18.312
 and writes a summary
 laid out against Gate 4.
 
 109
-00:07:22.392 --> 00:07:24.577
+00:07:18.312 --> 00:07:20.497
 It's clear about who decides what:
 
 110
-00:07:24.577 --> 00:07:28.948
+00:07:20.497 --> 00:07:24.868
 the authorizing official accepts
 residual standing privilege,
 
 111
-00:07:28.948 --> 00:07:32.266
+00:07:24.868 --> 00:07:28.186
 the ISSO judges the
 elevations, and one criterion,
 
 112
-00:07:32.266 --> 00:07:36.717
+00:07:28.186 --> 00:07:32.637
 retiring old group policy settings,
 simply isn't a privileged read.
 
 113
-00:07:36.717 --> 00:07:41.059
+00:07:32.637 --> 00:07:36.979
 The sample workflow runs daily with
 a federated sign-in and no secret,
 
 114
-00:07:41.059 --> 00:07:43.954
+00:07:36.979 --> 00:07:39.874
 and assembles last month's
 period on the first.
 
 115
-00:07:43.954 --> 00:07:47.330
+00:07:39.874 --> 00:07:43.250
 Six-hourly runs need
 only a shorter schedule.
 
 116
-00:07:51.080 --> 00:07:52.142
+00:07:47.000 --> 00:07:48.062
 Who is this for?
 
 117
-00:07:52.142 --> 00:07:55.943
+00:07:48.062 --> 00:07:51.863
 Developers and pipeline engineers
 own the scheduled checks.
 
 118
-00:07:55.943 --> 00:08:00.002
+00:07:51.863 --> 00:07:55.922
 The ISSO and the identity governance
 officers receive the evidence,
 
 119
-00:08:00.002 --> 00:08:04.704
+00:07:55.922 --> 00:08:00.624
 and they can check every package with
 nothing more than a standard hashing tool.
 
 120
-00:08:04.704 --> 00:08:07.433
+00:08:00.624 --> 00:08:03.353
 The governance officer
 signs the period summary,
 
 121
-00:08:07.433 --> 00:08:11.692
+00:08:03.353 --> 00:08:07.612
 and the authorizing official accepts
 whatever standing privilege remains.
 
 122
-00:08:11.692 --> 00:08:14.490
+00:08:07.612 --> 00:08:10.410
 The reader app holds
 nine Graph permissions,
 
 123
-00:08:14.490 --> 00:08:18.193
+00:08:10.410 --> 00:08:14.113
 and not one of them can write,
 plus Reader on each Azure scope.
 
 124
-00:08:18.193 --> 00:08:23.060
+00:08:14.113 --> 00:08:18.980
 It signs in with a certificate or a
 federated credential, never a secret.
 
 125
-00:08:26.810 --> 00:08:29.610
+00:08:22.730 --> 00:08:25.530
 Lab 1 runs on a laptop with no tenant.
 
 126
-00:08:29.610 --> 00:08:33.460
+00:08:25.530 --> 00:08:29.380
 First, run Learn's queries
 over the fictional audit rows.
 
 127
-00:08:33.460 --> 00:08:36.206
+00:08:29.380 --> 00:08:32.126
 Eight tests pass, and
 the third shows the trap:
 
 128
-00:08:36.206 --> 00:08:40.660
+00:08:32.126 --> 00:08:36.580
 two of the rows the first query returns
 are assignments made outside PIM.
 
 129
-00:08:40.660 --> 00:08:42.985
+00:08:36.580 --> 00:08:38.905
 Next, list the run's permissions.
 
 130
-00:08:42.985 --> 00:08:45.385
+00:08:38.905 --> 00:08:41.305
 There are nine, and
 none of them can write.
 
 131
-00:08:45.385 --> 00:08:48.273
+00:08:41.305 --> 00:08:44.193
 Then run two days against
 the fictional tenant.
 
 132
-00:08:48.273 --> 00:08:52.788
+00:08:44.193 --> 00:08:48.708
 The second day has three Tier 0
 findings: a role assigned outside PIM,
 
 133
-00:08:52.788 --> 00:08:56.659
+00:08:48.708 --> 00:08:52.579
 an activation nobody approved,
 and a changed role setting.
 
 134
-00:08:56.659 --> 00:09:00.950
+00:08:52.579 --> 00:08:56.870
 Open the events file, and
 you'll see IDs, not names.
 
 135
-00:09:04.700 --> 00:09:09.590
+00:09:00.620 --> 00:09:05.510
 The second half of the lab follows
 the evidence all the way to the ISSO.
 
 136
-00:09:09.590 --> 00:09:12.163
+00:09:05.510 --> 00:09:08.083
 Compare day one, and it's the baseline.
 
 137
-00:09:12.163 --> 00:09:17.475
+00:09:08.083 --> 00:09:13.395
 Compare day two, and six incidents
 appear, while six old findings resolve.
 
 138
-00:09:17.475 --> 00:09:20.486
+00:09:13.395 --> 00:09:16.406
 Draft the issues, and a
 search for the fictional
 
 139
-00:09:20.486 --> 00:09:23.575
+00:09:16.406 --> 00:09:19.495
 domain finds nothing: no
 names reach the tracker.
 
 140
-00:09:23.575 --> 00:09:27.537
+00:09:19.495 --> 00:09:23.457
 Package day two, chained to
 day one, and it verifies.
 
 141
-00:09:27.537 --> 00:09:31.749
+00:09:23.457 --> 00:09:27.669
 Assemble the period, and the Gate
 4 table shows two criteria not met,
 
 142
-00:09:31.749 --> 00:09:34.199
+00:09:27.669 --> 00:09:30.119
 which is exactly right for this tenant.
 
 143
-00:09:34.199 --> 00:09:39.130
+00:09:30.119 --> 00:09:35.050
 Finally, edit one file or swap
 the days, and the checks refuse.
 
 144
-00:09:42.930 --> 00:09:47.393
+00:09:38.850 --> 00:09:43.313
 Lab 2 uses a test tenant, never
 production, and the run only reads.
 
 145
-00:09:47.393 --> 00:09:51.633
+00:09:43.313 --> 00:09:47.553
 A kit lab tool registers the reader
 app and grants its nine permissions;
 
 146
-00:09:51.633 --> 00:09:56.069
+00:09:47.553 --> 00:09:51.989
 you make one test activation of a low-tier
 role, from PowerShell or My roles,
 
 147
-00:09:56.069 --> 00:09:59.268
+00:09:51.989 --> 00:09:55.188
 and run the evidence twice,
 once before and once after.
 
 148
-00:09:59.268 --> 00:10:03.277
+00:09:55.188 --> 00:09:59.197
 Then comes the real point of the lab:
 checking what the fixtures assumed,
 
 149
-00:10:03.277 --> 00:10:07.830
+00:09:59.197 --> 00:10:03.750
 like which service name PIM's events carry
 and whether the request ID is filled in.
 
 150
-00:10:07.830 --> 00:10:10.279
+00:10:03.750 --> 00:10:06.199
 Cross-check against PIM's own audit view,
 
 151
-00:10:10.279 --> 00:10:13.768
+00:10:06.199 --> 00:10:09.688
 as Learn describes, then compare
 and package the two runs.
 
 152
-00:10:13.768 --> 00:10:17.740
+00:10:09.688 --> 00:10:13.660
 Back it out, and in production,
 lock the retention policy.
 
 153
-00:10:20.940 --> 00:10:23.603
+00:10:17.410 --> 00:10:20.073
 Every danger here is a
 way evidence can lie.
 
 154
-00:10:23.603 --> 00:10:26.694
+00:10:20.073 --> 00:10:23.164
 The quietest is a failed
 read that looks like a fix:
 
 155
-00:10:26.694 --> 00:10:30.464
+00:10:23.164 --> 00:10:26.934
 a permissions error, and
 yesterday's findings simply vanish.
 
 156
-00:10:30.464 --> 00:10:34.340
+00:10:26.934 --> 00:10:30.810
 The code marks the task as an error
 and keeps those findings open.
 
 157
-00:10:34.340 --> 00:10:36.524
+00:10:30.810 --> 00:10:32.994
 Close behind is a day nobody read,
 
 158
-00:10:36.524 --> 00:10:39.678
+00:10:32.994 --> 00:10:36.148
 which would let a gate pass
 on the days that were.
 
 159
-00:10:39.678 --> 00:10:43.635
+00:10:36.148 --> 00:10:40.105
 Others are about trust: names
 leaking into the tracker,
 
 160
-00:10:43.635 --> 00:10:47.328
+00:10:40.105 --> 00:10:43.798
 a run edited or swapped, a
 package quietly replaced.
 
 161
-00:10:47.328 --> 00:10:51.024
+00:10:43.798 --> 00:10:47.494
 And one is about attention:
 count every activation as drift,
 
 162
-00:10:51.024 --> 00:10:54.090
+00:10:47.494 --> 00:10:50.560
 and people stop reading
 the incident queue.
 
 163
-00:10:57.840 --> 00:10:59.190
+00:10:54.310 --> 00:10:55.660
 Here's what done looks like.
 
 164
-00:10:59.190 --> 00:11:01.880
+00:10:55.660 --> 00:10:58.350
 On the run side: all three tasks succeed,
 
 165
-00:11:01.880 --> 00:11:07.428
+00:10:58.350 --> 00:11:03.898
 the reader holds exactly nine read-only
 permissions and no secret, every window
 
 166
-00:11:07.428 --> 00:11:12.303
+00:11:03.898 --> 00:11:08.773
 picks up where the last one ended, and
 every Tier 0 incident has a record.
 
 167
-00:11:12.303 --> 00:11:15.136
+00:11:08.773 --> 00:11:11.606
 On the evidence side: no
 names in the tracker,
 
 168
-00:11:15.136 --> 00:11:20.018
+00:11:11.606 --> 00:11:16.488
 every package verifies with a standard
 hashing tool, the chain is unbroken,
 
 169
-00:11:20.018 --> 00:11:24.427
+00:11:16.488 --> 00:11:20.897
 the storage is locked, and the period
 summary is signed and accepted.
 
 170
-00:11:24.427 --> 00:11:27.902
+00:11:20.897 --> 00:11:24.372
 Next is Chapter 9, deploying
 to test and production.
 
 171
-00:11:27.902 --> 00:11:29.060
+00:11:24.372 --> 00:11:25.530
 Thanks for watching.

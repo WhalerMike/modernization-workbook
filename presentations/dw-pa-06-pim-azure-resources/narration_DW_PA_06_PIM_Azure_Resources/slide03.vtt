@@ -1,35 +1,35 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.413
+00:00:00.100 --> 00:00:01.912
 Next, which cloud.
 
 2
-00:00:01.413 --> 00:00:06.371
+00:00:01.912 --> 00:00:06.428
 This estate's tenant is GCC on the
 worldwide endpoints, with commercial Azure,
 
 3
-00:00:06.371 --> 00:00:11.175
+00:00:06.428 --> 00:00:10.851
 so every call in this chapter goes to
 the commercial Resource Manager host.
 
 4
-00:00:11.175 --> 00:00:14.782
+00:00:10.851 --> 00:00:14.367
 The licenses for G C C are
 hosted in commercial Azure,
 
 5
-00:00:14.782 --> 00:00:18.725
+00:00:14.367 --> 00:00:18.212
 and the governance product PIM
 needs is available in G C C.
 
 6
-00:00:18.725 --> 00:00:23.040
+00:00:18.212 --> 00:00:22.206
 Even so, the code makes you name the
 cloud every time, with no default,
 
 7
-00:00:23.040 --> 00:00:27.463
+00:00:22.206 --> 00:00:25.850
 and refuses a desired-state file
 written for a different one.

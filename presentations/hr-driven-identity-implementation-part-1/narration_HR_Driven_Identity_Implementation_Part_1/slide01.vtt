@@ -1,63 +1,63 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.763
+00:00:00.100 --> 00:00:04.300
 Welcome to Part 1 of the implementation
 series for HR-driven identity.
 
 2
-00:00:04.763 --> 00:00:07.401
+00:00:04.300 --> 00:00:06.913
 The HR pipeline makes an account exist.
 
 3
-00:00:07.401 --> 00:00:10.462
+00:00:06.913 --> 00:00:09.999
 This guide makes the HR
 record decide everything that
 
 4
-00:00:10.462 --> 00:00:13.387
+00:00:09.999 --> 00:00:12.949
 happens to that account
 afterward, and proves it did.
 
 5
-00:00:13.387 --> 00:00:15.112
+00:00:12.949 --> 00:00:14.662
 It does that in seven gates.
 
 6
-00:00:15.112 --> 00:00:18.557
+00:00:14.662 --> 00:00:17.877
 For each gate, we'll cover
 what done means, the steps,
 
 7
-00:00:18.557 --> 00:00:24.018
+00:00:17.877 --> 00:00:22.975
 the commands from the developer workbook's
 first lab, the federal requirement
 
 8
-00:00:24.018 --> 00:00:29.226
+00:00:22.975 --> 00:00:27.837
 and the evidence an ISSO keeps, what's
 available in GCC, and how to roll it back.
 
 9
-00:00:29.226 --> 00:00:33.632
+00:00:27.837 --> 00:00:31.818
 Part 1 takes the first three gates:
 one writer for every account state,
 
 10
-00:00:33.632 --> 00:00:38.425
+00:00:31.818 --> 00:00:36.149
 employees and contractors from their
 sources, and joiners ready on day one.
 
 11
-00:00:38.425 --> 00:00:40.300
+00:00:36.149 --> 00:00:38.013
 Part 2 takes the other four.
 
 12
-00:00:40.300 --> 00:00:44.450
+00:00:38.013 --> 00:00:41.884
 Design guidance is labeled, and the
 workbook's code is illustrative,
 
 13
-00:00:44.450 --> 00:00:48.063
+00:00:41.884 --> 00:00:44.810
 tested against fixtures
 rather than a live tenant.

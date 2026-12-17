@@ -1,87 +1,87 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.837
+00:00:00.100 --> 00:00:01.012
 Why now?
 
 2
-00:00:00.837 --> 00:00:04.050
+00:00:01.012 --> 00:00:03.851
 Because two migrations
 open one design window.
 
 3
-00:00:04.050 --> 00:00:09.081
+00:00:03.851 --> 00:00:08.705
 On the HR side, an OMB and OPM
 memo creates Federal HR 2.0,
 
 4
-00:00:09.081 --> 00:00:12.625
+00:00:08.705 --> 00:00:12.125
 one government-wide core HR platform.
 
 5
-00:00:12.625 --> 00:00:16.900
+00:00:12.125 --> 00:00:16.200
 OPM awarded the platform
 contract in June 2026.
 
 6
-00:00:16.900 --> 00:00:19.405
+00:00:16.200 --> 00:00:18.689
 The first wave is planned to finish,
 
 7
-00:00:19.405 --> 00:00:22.687
+00:00:18.689 --> 00:00:21.950
 and the second wave to
 move, during fiscal 2027.
 
 8
-00:00:22.687 --> 00:00:25.865
+00:00:21.950 --> 00:00:24.986
 The sample timeline is about
 eight months per agency,
 
 9
-00:00:25.865 --> 00:00:29.763
+00:00:24.986 --> 00:00:28.713
 with the agency's interconnections
 going live around month five.
 
 10
-00:00:29.763 --> 00:00:34.114
+00:00:28.713 --> 00:00:32.601
 On the identity side, agencies
 are already moving to Entra ID,
 
 11
-00:00:34.114 --> 00:00:36.812
+00:00:32.601 --> 00:00:35.012
 which Identity and Directory covers.
 
 12
-00:00:36.812 --> 00:00:41.194
+00:00:35.012 --> 00:00:39.381
 There, attributes drive Conditional
 Access, groups and delegation,
 
 13
-00:00:41.194 --> 00:00:44.637
+00:00:39.381 --> 00:00:42.813
 and feeding them from an HR
 system is a supported path.
 
 14
-00:00:44.637 --> 00:00:49.223
+00:00:42.813 --> 00:00:47.332
 So the window is this: design the
 identity feed in during HR onboarding,
 
 15
-00:00:49.223 --> 00:00:53.413
+00:00:47.332 --> 00:00:51.462
 before those interconnections go
 live, not bolted on afterward.
 
 16
-00:00:53.413 --> 00:00:58.113
+00:00:51.462 --> 00:00:55.999
 One honest limit: HR 2.0
 covers federal employees only.
 
 17
-00:00:58.113 --> 00:01:01.143
+00:00:55.999 --> 00:00:58.856
 Contractors need their
 own authoritative source,
 
 18
-00:01:01.143 --> 00:01:04.174
+00:00:58.856 --> 00:01:01.730
 and onboarding is the right
 time to decide that too.

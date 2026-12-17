@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.950
+00:00:00.100 --> 00:00:02.200
 To close, where this fits.
 
 2
-00:00:01.950 --> 00:00:06.770
+00:00:02.200 --> 00:00:06.951
 The workbook's DNS, DHCP and IPAM
 book makes the vendor-neutral case,
 
 3
-00:00:06.770 --> 00:00:09.307
+00:00:06.951 --> 00:00:09.478
 from split-brain to the policy plane,
 
 4
-00:00:09.307 --> 00:00:14.212
+00:00:09.478 --> 00:00:14.363
 and the research deep dive on Infoblox
 DDI covers the platform itself.
 
 5
-00:00:14.212 --> 00:00:18.698
+00:00:14.363 --> 00:00:18.663
 The decisions to take are which option
 for each cloud and FedRAMP level,
 
 6
-00:00:18.698 --> 00:00:21.967
+00:00:18.663 --> 00:00:21.796
 one named owner for every
 zone, where DNSSEC keys live,
 
 7
-00:00:21.967 --> 00:00:24.475
+00:00:21.796 --> 00:00:24.201
 and how address blocks reach each cloud.
 
 8
-00:00:24.475 --> 00:00:27.849
+00:00:24.201 --> 00:00:27.272
 The next steps start with
 Infoblox: ask for the Government
 
 9
-00:00:27.849 --> 00:00:31.575
+00:00:27.272 --> 00:00:30.663
 Cloud boundary and a feature
 matrix for its government edition.
 
 10
-00:00:31.575 --> 00:00:34.993
+00:00:30.663 --> 00:00:34.089
 Then size NIOS-X capacity if
 you want cloud forwarders,
 
 11
-00:00:34.993 --> 00:00:37.500
+00:00:34.089 --> 00:00:36.601
 and test forwarding in both directions.
 
 12
-00:00:37.500 --> 00:00:42.425
+00:00:36.601 --> 00:00:40.962
 This is research under review, not an
 endorsement by any federal agency.
 
 13
-00:00:42.425 --> 00:00:43.687
+00:00:40.962 --> 00:00:41.860
 Thank you.

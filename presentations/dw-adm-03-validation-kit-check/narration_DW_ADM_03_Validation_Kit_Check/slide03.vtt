@@ -1,39 +1,39 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.413
+00:00:00.100 --> 00:00:01.912
 Next, which cloud.
 
 2
-00:00:01.413 --> 00:00:05.388
+00:00:01.912 --> 00:00:05.700
 The kit reads Microsoft Graph, and
 the host depends on the tenant.
 
 3
-00:00:05.388 --> 00:00:08.528
+00:00:05.700 --> 00:00:08.504
 A GCC tenant sits on
 the worldwide endpoints,
 
 4
-00:00:08.528 --> 00:00:12.263
+00:00:08.504 --> 00:00:11.838
 so it reads the same Graph
 host as a commercial tenant.
 
 5
-00:00:12.263 --> 00:00:16.462
+00:00:11.838 --> 00:00:16.250
 The sync read this chapter needs is
 available there, at version one point oh.
 
 6
-00:00:16.462 --> 00:00:18.652
+00:00:16.250 --> 00:00:18.273
 And the kit holds the line on hosts:
 
 7
-00:00:18.652 --> 00:00:22.952
+00:00:18.273 --> 00:00:22.248
 if Graph hands back a next page
 that points anywhere other than the
 
 8
-00:00:22.952 --> 00:00:27.675
+00:00:22.248 --> 00:00:26.160
 cloud's own Graph host, the kit
 refuses it, so the token never leaves.

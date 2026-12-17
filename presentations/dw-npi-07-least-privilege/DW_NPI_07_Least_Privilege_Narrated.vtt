@@ -45,46 +45,46 @@ One note before we begin: the code is
 illustrative, tested against fixtures.
 
 10
-00:00:42.040 --> 00:00:43.978
+00:00:42.090 --> 00:00:44.202
 Start with what we're actually measuring.
 
 11
-00:00:43.978 --> 00:00:48.026
+00:00:44.202 --> 00:00:47.871
 An app can hold two kinds of
 permission: an application permission,
 
 12
-00:00:48.026 --> 00:00:51.559
+00:00:47.871 --> 00:00:51.116
 which is a role it holds on
 another app's service principal,
 
 13
-00:00:51.559 --> 00:00:56.416
+00:00:51.116 --> 00:00:55.578
 and a delegated permission, which is a
 grant to act for one person or for everyone.
 
 14
-00:00:56.416 --> 00:00:59.916
+00:00:55.578 --> 00:00:59.005
 Learn's way to see what an app
 can reach is to walk every service
 
 15
-00:00:59.916 --> 00:01:04.103
+00:00:59.005 --> 00:01:03.103
 principal's role assignments, paying
 close attention to Microsoft Graph.
 
 16
-00:01:04.103 --> 00:01:08.278
+00:01:03.103 --> 00:01:06.866
 And remember that directory roles
 and mail roles grant access too.
 
 17
-00:01:08.278 --> 00:01:13.317
+00:01:06.866 --> 00:01:11.805
 For this estate, everything goes to the
 worldwide Graph and commercial Azure,
 
 18
-00:01:13.317 --> 00:01:17.553
+00:01:11.805 --> 00:01:15.990
 and every call is listed for the
 global service that G C C uses.
 

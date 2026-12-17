@@ -473,55 +473,55 @@
  ],
  "3": [
   [
-   0.05,
-   1.363,
+   0.1,
+   1.812,
    "Next, which cloud."
   ],
   [
-   1.413,
-   11.963,
+   1.863,
+   11.2,
    "For this estate's tenant, Microsoft 365 G C C with commercial Azure, every host is a worldwide one: the normal Graph endpoint and the normal Resource Manager endpoint."
   ],
   [
-   13.375,
-   11.762,
+   13.062,
+   11.25,
    "The licenses for G C C are hosted in Azure commercial, the governance product that pim needs is available in G C C, and every Graph call the chapter uses is listed for the global service."
   ],
   [
-   25.137,
-   6.537,
+   24.312,
+   6.125,
    "The code never guesses: you name the cloud explicitly, and it refuses any name it doesn't recognize."
   ]
  ],
  "8": [
   [
-   0.05,
-   2.938,
+   0.1,
+   2.812,
    "The rest of the gaps are about trust and reach."
   ],
   [
-   2.987,
-   6.688,
+   2.862,
+   6.537,
    "The sample prints raw identifiers with no names and no tier, and a reviewer can't act on an identifier."
   ],
   [
-   9.675,
-   3.975,
+   9.4,
+   3.7,
    "It signs in without naming a cloud or limiting its permissions."
   ],
   [
-   13.65,
-   5.775,
+   13.1,
+   5.1,
    "Its transitive read uses beta, on a worldwide host fixed in the code and never checked."
   ],
   [
-   19.425,
-   5.862,
+   18.2,
+   5.775,
    "And it says nothing about Azure, where Owner and User Access Administrator are just as privileged."
   ],
   [
-   25.288,
-   6.6,
+   23.975,
+   6.325,
    "So the verdict is: keep Learn's page as the model and the cross-check, but don't use its loop as the inventory."
   ]
  ]

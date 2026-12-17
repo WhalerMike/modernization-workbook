@@ -1,74 +1,74 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.025
+00:00:00.100 --> 00:00:02.412
 So why don't people see the gap sooner?
 
 2
-00:00:02.025 --> 00:00:05.012
+00:00:02.412 --> 00:00:05.262
 Because it's invisible until
 a design depends on it.
 
 3
-00:00:05.012 --> 00:00:11.276
+00:00:05.262 --> 00:00:10.813
 The surfaces are shared: Intune in GCC is
 the same instance as commercial Intune.
 
 4
-00:00:11.276 --> 00:00:14.987
+00:00:10.813 --> 00:00:14.424
 The exclusions are scattered,
 one sentence per feature page.
 
 5
-00:00:14.987 --> 00:00:17.188
+00:00:14.424 --> 00:00:16.500
 And absence doesn't announce itself.
 
 6
-00:00:17.188 --> 00:00:21.388
+00:00:16.500 --> 00:00:20.625
 A detection whose input never arrives
 looks exactly like a quiet day.
 
 7
-00:00:21.388 --> 00:00:24.429
+00:00:20.625 --> 00:00:23.456
 The book then tests a
 widely repeated example,
 
 8
-00:00:24.429 --> 00:00:27.711
+00:00:23.456 --> 00:00:26.511
 that five features are
 silently missing from GCC.
 
 9
-00:00:27.711 --> 00:00:31.394
+00:00:26.511 --> 00:00:29.938
 Checked against Microsoft's
 documentation, only one is:
 
 10
-00:00:31.394 --> 00:00:35.637
+00:00:29.938 --> 00:00:33.887
 the Locations view of network
 connectivity in the admin center.
 
 11
-00:00:35.637 --> 00:00:39.352
+00:00:33.887 --> 00:00:37.322
 Three of the others aren't
 documented GCC gaps at all,
 
 12
-00:00:39.352 --> 00:00:42.288
+00:00:37.322 --> 00:00:40.038
 and the last sits inside
 Azure's own scope.
 
 13
-00:00:42.288 --> 00:00:45.638
+00:00:40.038 --> 00:00:42.988
 The lesson: an unverified
 boundary story sends an
 
 14
-00:00:45.638 --> 00:00:48.988
+00:00:42.988 --> 00:00:45.938
 agency off to build
 compensations it doesn't need.
 
 15
-00:00:48.988 --> 00:00:52.349
+00:00:45.938 --> 00:00:48.720
 Now, what actually
 changes across a boundary.

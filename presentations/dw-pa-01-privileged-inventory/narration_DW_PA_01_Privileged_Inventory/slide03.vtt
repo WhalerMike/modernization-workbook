@@ -1,40 +1,40 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.413
+00:00:00.100 --> 00:00:01.912
 Next, which cloud.
 
 2
-00:00:01.413 --> 00:00:07.262
+00:00:01.912 --> 00:00:07.339
 For this estate's tenant, Microsoft 365
 GCC with commercial Azure, every host is a
 
 3
-00:00:07.262 --> 00:00:13.376
+00:00:07.339 --> 00:00:13.063
 worldwide one: the normal Graph endpoint
 and the normal Resource Manager endpoint.
 
 4
-00:00:13.376 --> 00:00:16.769
+00:00:13.063 --> 00:00:16.309
 The licenses for GCC are
 hosted in Azure commercial,
 
 5
-00:00:16.769 --> 00:00:20.559
+00:00:16.309 --> 00:00:19.933
 the governance product that
 PIM needs is available in GCC,
 
 6
-00:00:20.559 --> 00:00:25.137
+00:00:19.933 --> 00:00:24.312
 and every Graph call the chapter uses
 is listed for the global service.
 
 7
-00:00:25.137 --> 00:00:28.732
+00:00:24.312 --> 00:00:27.681
 The code never guesses: you
 name the cloud explicitly,
 
 8
-00:00:28.732 --> 00:00:32.174
+00:00:27.681 --> 00:00:30.460
 and it refuses any name
 it doesn't recognize.

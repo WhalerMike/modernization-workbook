@@ -1,69 +1,69 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.894
+00:00:00.100 --> 00:00:02.537
 What replaces the domain
 join is Azure Arc,
 
 2
-00:00:02.894 --> 00:00:05.900
+00:00:02.537 --> 00:00:05.113
 which gives each instance
 an Entra identity.
 
 3
-00:00:05.900 --> 00:00:09.782
+00:00:05.113 --> 00:00:08.462
 On SQL Server 2025, that's
 a managed identity;
 
 4
-00:00:09.782 --> 00:00:13.962
+00:00:08.462 --> 00:00:12.124
 on 2022, it's an app
 registration with a certificate.
 
 5
-00:00:13.962 --> 00:00:17.263
+00:00:12.124 --> 00:00:15.462
 The limits matter, and the
 old documents missed several.
 
 6
-00:00:17.263 --> 00:00:21.562
+00:00:15.462 --> 00:00:19.438
 Failover cluster instances can't
 use Entra authentication at all.
 
 7
-00:00:21.562 --> 00:00:26.477
+00:00:19.438 --> 00:00:23.820
 SQL Server needs the Azure public
 cloud to use Entra authentication,
 
 8
-00:00:26.477 --> 00:00:30.900
+00:00:23.820 --> 00:00:27.763
 so a GCC tenant uses a commercial
 subscription in the same tenant.
 
 9
-00:00:30.900 --> 00:00:32.962
+00:00:27.763 --> 00:00:29.775
 FIDO2 isn't supported here.
 
 10
-00:00:32.962 --> 00:00:36.944
+00:00:29.775 --> 00:00:33.498
 And granting the instance its Graph
 permissions takes a privileged
 
 11
-00:00:36.944 --> 00:00:40.087
+00:00:33.498 --> 00:00:36.437
 role administrator, so that
 step can't sit with the DBAs.
 
 12
-00:00:40.087 --> 00:00:44.622
+00:00:36.437 --> 00:00:40.713
 Arc isn't the only path, but it wins
 because it also brings inventory,
 
 13
-00:00:44.622 --> 00:00:49.899
+00:00:40.713 --> 00:00:45.688
 policy, updates and Defender for the
 host, which Devices and Endpoints covers.
 
 14
-00:00:49.899 --> 00:00:52.637
+00:00:45.688 --> 00:00:47.930
 Next, the logins themselves.

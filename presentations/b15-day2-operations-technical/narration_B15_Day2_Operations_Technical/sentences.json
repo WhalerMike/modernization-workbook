@@ -824,33 +824,33 @@
  ],
  "25": [
   [
-   0.05,
-   9.1,
+   0.1,
+   8.662,
    "There are three routes from a native result into the ticketing platform: the vendor's own connector, the platform's import, or the program's read-only collector."
   ],
   [
-   9.15,
-   7.3,
+   8.713,
+   6.987,
    "Which one you can use depends on what the agency runs; the Defender connector, for instance, needs the Defender CSPM plan."
   ],
   [
-   16.45,
-   6.8,
+   15.7,
+   6.438,
    "The important rule is one route per source, because two routes give you two tasks and two clocks for the same finding."
   ],
   [
-   23.25,
-   1.775,
+   22.137,
+   1.812,
    "And the clock itself matters."
   ],
   [
-   25.025,
-   12.012,
+   23.95,
+   11.875,
    "For vulnerabilities it's sis-uh's new directive on prioritizing security updates, set by exposure and known exploitation, not fed-ramp's timeframes, which bind cloud providers, not agencies."
   ],
   [
-   37.038,
-   3.775,
+   35.825,
+   3.562,
    "Next, AWS, where the ground shifted this year."
   ]
  ],

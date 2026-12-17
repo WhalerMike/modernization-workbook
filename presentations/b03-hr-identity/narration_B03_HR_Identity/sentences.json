@@ -137,58 +137,58 @@
  ],
  "4": [
   [
-   0.05,
-   0.787,
+   0.1,
+   0.912,
    "Why now?"
   ],
   [
-   0.838,
-   3.212,
+   0.963,
+   2.888,
    "Because two migrations open one design window."
   ],
   [
-   4.05,
-   8.575,
+   3.85,
+   8.275,
    "On the H R side, an O M B and OPM memo creates Federal H R 2.0, one government-wide core H R platform."
   ],
   [
-   12.625,
-   4.275,
+   12.125,
+   4.075,
    "OPM awarded the platform contract in June 2026."
   ],
   [
-   16.9,
-   5.787,
+   16.2,
+   5.75,
    "The first wave is planned to finish, and the second wave to move, during fiscal 2027."
   ],
   [
-   22.688,
-   7.075,
+   21.95,
+   6.763,
    "The sample timeline is about eight months per agency, with the agency's interconnections going lyve around month five."
   ],
   [
-   29.762,
-   7.05,
+   28.712,
+   6.3,
    "On the identity side, agencies are already moving to Entra I D, which Identity and Directory covers."
   ],
   [
-   36.812,
-   7.825,
+   35.013,
+   7.8,
    "There, attributes drive Conditional Access, groups and delegation, and feeding them from an H R system is a supported path."
   ],
   [
-   44.638,
-   8.775,
+   42.812,
+   8.65,
    "So the window is this: design the identity feed in during H R onboarding, before those interconnections go lyve, not bolted on afterward."
   ],
   [
-   53.413,
-   4.7,
+   51.462,
+   4.537,
    "One honest limit: H R 2.0 covers federal employees only."
   ],
   [
-   58.112,
-   6.062,
+   56.0,
+   5.713,
    "Contractors need their own authoritative source, and onboarding is the right time to decide that too."
   ]
  ],

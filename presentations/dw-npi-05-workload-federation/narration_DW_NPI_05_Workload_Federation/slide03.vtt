@@ -1,39 +1,39 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.413
+00:00:00.100 --> 00:00:01.912
 Next, which cloud.
 
 2
-00:00:01.413 --> 00:00:06.384
+00:00:01.912 --> 00:00:06.492
 This chapter talks to three hosts:
 Microsoft Graph for app registrations and
 
 3
-00:00:06.384 --> 00:00:11.588
+00:00:06.492 --> 00:00:11.338
 sign-ins, Resource Manager for managed
 identities, and the sign-in host for tokens.
 
 4
-00:00:11.588 --> 00:00:16.193
+00:00:11.338 --> 00:00:15.771
 The estate is a G C C tenant with
 commercial Azure, so all three are the
 
 5
-00:00:16.193 --> 00:00:20.963
+00:00:15.771 --> 00:00:20.363
 worldwide endpoints, and the code
 takes all three from its cloud table.
 
 6
-00:00:20.963 --> 00:00:25.426
+00:00:20.363 --> 00:00:24.671
 The token exchange test never leaves
 the laptop, but the request it builds is
 
 7
-00:00:25.426 --> 00:00:27.765
+00:00:24.671 --> 00:00:26.928
 addressed to the cloud's own sign-in host,
 
 8
-00:00:27.765 --> 00:00:31.099
+00:00:26.928 --> 00:00:29.663
 with the audience the
 federation check accepts.

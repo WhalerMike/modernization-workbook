@@ -107,46 +107,46 @@ events and an approved baseline
 into evidence with no gaps.
 
 23
-00:01:26.860 --> 00:01:29.373
+00:01:26.910 --> 00:01:29.635
 Learn gives the facts the design turns on.
 
 24
-00:01:29.373 --> 00:01:32.382
+00:01:29.635 --> 00:01:32.558
 A credential added to an
 existing app is high risk,
 
 25
-00:01:32.382 --> 00:01:36.347
+00:01:32.558 --> 00:01:36.473
 and one added outside the expected
 process could be an attacker's.
 
 26
-00:01:36.347 --> 00:01:41.707
+00:01:36.473 --> 00:01:41.271
 Learn names the exact audit events, keeps
 the log for thirty days with a premium
 
 27
-00:01:41.707 --> 00:01:46.984
+00:01:41.271 --> 00:01:45.997
 license, and defines expiring as within
 thirty days and unused as over ninety.
 
 28
-00:01:46.984 --> 00:01:50.510
+00:01:45.997 --> 00:01:49.261
 For this estate, Graph is
 the worldwide endpoint.
 
 29
-00:01:50.510 --> 00:01:55.569
+00:01:49.261 --> 00:01:54.135
 One report, the service principal sign-in
 activity, is beta, and it's listed
 
 30
-00:01:55.569 --> 00:02:00.797
+00:01:54.135 --> 00:01:59.172
 for the global service, so a G C C tenant
 can read it on the worldwide endpoint.
 
 31
-00:02:00.797 --> 00:02:04.235
+00:01:59.172 --> 00:02:02.440
 And the other chapters feed
 in through a small contract.
 

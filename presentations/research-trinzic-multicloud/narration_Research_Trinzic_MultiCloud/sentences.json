@@ -201,112 +201,112 @@
  ],
  "8": [
   [
-   0.05,
-   3.538,
+   0.1,
+   3.312,
    "Whatever option you pick, four rules keep split-brain away."
   ],
   [
-   3.587,
-   8.075,
+   3.362,
+   7.838,
    "First, every zone has exactly one writable owner, never two, and everything else forwards to it or holds a read-only copy."
   ],
   [
-   11.662,
-   4.25,
+   11.2,
+   4.188,
    "Decide ownership before you turn sync on, because sync overwrites."
   ],
   [
-   15.912,
-   2.763,
+   15.387,
+   2.775,
    "Second, divide the namespace by owner."
   ],
   [
-   18.675,
-   7.963,
-   "For example, corp dot agency dot gov lives on the Grid, and aws dot corp dot agency dot gov lives in Route 53."
+   18.163,
+   8.463,
+   "For example, corp dot agency dot example lives on the Grid, and aws dot corp dot agency dot example lives in Route 53."
   ],
   [
-   26.637,
-   8.012,
+   26.625,
+   7.925,
    "Third, DNSSEC keys stay on the Grid Master or its hardware security module, and validation belongs on agency resolvers."
   ],
   [
-   34.65,
-   6.662,
+   34.55,
+   6.213,
    "Fourth, address authority stays on the Grid, with clouds getting delegated blocks so overlaps get caught."
   ],
   [
-   41.312,
-   2.663,
+   40.763,
+   2.812,
    "With those rules in place, here's how to choose."
   ]
  ],
  "10": [
   [
-   0.05,
-   1.9,
+   0.1,
+   2.1,
    "To close, where this fits."
   ],
   [
-   1.95,
-   12.262,
+   2.15,
+   12.213,
    "The workbook's D N S, DHCP and eye-pam book makes the vendor-neutral case, from split-brain to the policy plane, and the research deep dive on Infoblox D D I covers the platform itself."
   ],
   [
-   14.213,
-   10.262,
+   14.363,
+   9.838,
    "The decisions to take are which option for each cloud and fed-ramp level, one named owner for every zone, where DNSSEC keys liv, and how address blocks reach each cloud."
   ],
   [
-   24.475,
-   7.1,
+   24.2,
+   6.463,
    "The next steps start with Infoblox: ask for the Government Cloud boundary and a feature matrix for its government edition."
   ],
   [
-   31.575,
-   5.925,
+   30.663,
+   5.938,
    "Then size NIOS-X capacity if you want cloud forwarders, and test forwarding in both directions."
   ],
   [
-   37.5,
-   4.925,
+   36.6,
+   4.362,
    "This is research under review, not an endorsement by any federal agency."
   ],
   [
-   42.425,
-   0.762,
+   40.962,
+   0.887,
    "Thank you."
   ]
  ],
  "4": [
   [
-   0.05,
-   4.162,
+   0.1,
+   4.263,
    "At the cloud edge, Trinzic alone can see, but it can't control."
   ],
   [
-   4.213,
-   9.812,
+   4.312,
+   9.525,
    "It can discover cloud networks and virtual machines on a schedule, including GovCloud, and it can import cloud zones so on-premises clients resolve cloud names."
   ],
   [
-   14.025,
-   4.362,
+   13.838,
+   4.0,
    "But that import is one way, and edits made in NIOS get overwritten."
   ],
   [
-   18.387,
-   13.512,
+   17.837,
+   13.525,
    "It can't create or own a cloud private zone, manage cloud resolver rules, act as the outside authority for AWS VPC eye-pam, or run DHCP for cloud subnets; the clouds hand out their own addresses."
   ],
   [
-   31.9,
-   9.475,
+   31.363,
+   9.075,
    "So, as an inference: in the cloud, Infoblox's job is D N S and eye-pam, and the cloud's own resolver still answers cloud private zones."
   ],
   [
-   41.375,
-   1.85,
+   40.438,
+   1.762,
    "That leads to three options."
   ]
  ],
@@ -354,33 +354,33 @@
  ],
  "9": [
   [
-   0.05,
-   5.225,
+   0.1,
+   4.612,
    "Here's the decision table, and every row is design guidance, not an endorsement."
   ],
   [
-   5.275,
-   8.688,
+   4.662,
+   8.262,
    "If you're mostly on premises with a small cloud footprint, Trinzic plus native cloud resolvers and conditional forwarding is the lowest-cost start."
   ],
   [
-   13.963,
-   7.125,
+   12.925,
+   6.425,
    "Hybrid with one cloud, add a vNIOS pair in a hub network so resolution stays local if the WAN fails."
   ],
   [
-   21.087,
-   13.5,
+   19.35,
+   12.738,
    "Multi-cloud at fed-ramp Moderate and below, consider Universal D D I through Government Cloud, whether those workloads run in commercial regions or in GovCloud; there, confirm which features Infoblox supports first."
   ],
   [
-   34.587,
-   6.588,
+   32.087,
+   6.75,
    "And for fed-ramp High systems, stay with options A and C, because Infoblox's service is Moderate-only."
   ],
   [
-   41.175,
-   8.887,
+   38.837,
+   8.338,
    "In short: Trinzic plus native resolvers as the baseline, with vNIOS and Universal D D I added only where they earn their place."
   ]
  ]

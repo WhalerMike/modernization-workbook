@@ -94,750 +94,750 @@ Access Administrator, with Microsoft's
 ceiling of three subscription owners on top.
 
 20
-00:01:15.630 --> 00:01:16.993
+00:01:15.680 --> 00:01:17.492
 Next, which cloud.
 
 21
-00:01:16.993 --> 00:01:21.951
+00:01:17.492 --> 00:01:22.008
 This estate's tenant is GCC on the
 worldwide endpoints, with commercial Azure,
 
 22
-00:01:21.951 --> 00:01:26.755
+00:01:22.008 --> 00:01:26.431
 so every call in this chapter goes to
 the commercial Resource Manager host.
 
 23
-00:01:26.755 --> 00:01:30.362
+00:01:26.431 --> 00:01:29.947
 The licenses for G C C are
 hosted in commercial Azure,
 
 24
-00:01:30.362 --> 00:01:34.305
+00:01:29.947 --> 00:01:33.792
 and the governance product PIM
 needs is available in G C C.
 
 25
-00:01:34.305 --> 00:01:38.620
+00:01:33.792 --> 00:01:37.786
 Even so, the code makes you name the
 cloud every time, with no default,
 
 26
-00:01:38.620 --> 00:01:43.343
+00:01:37.786 --> 00:01:41.730
 and refuses a desired-state file
 written for a different one.
 
 27
-00:01:55.440 --> 00:01:57.301
+00:01:45.480 --> 00:01:47.341
 Here's the first thing to know:
 
 28
-00:01:57.301 --> 00:02:00.790
+00:01:47.341 --> 00:01:50.830
 PIM for Azure resources isn't
 in Microsoft Graph at all.
 
 29
-00:02:00.790 --> 00:02:03.658
+00:01:50.830 --> 00:01:53.698
 Entra roles and groups
 are managed through Graph,
 
 30
-00:02:03.658 --> 00:02:08.065
+00:01:53.698 --> 00:01:58.105
 but Azure resources go through Resource
 Manager, with no Graph permissions.
 
 31
-00:02:08.065 --> 00:02:11.982
+00:01:58.105 --> 00:02:02.022
 Three resource types do the work:
 one for eligible assignments,
 
 32
-00:02:11.982 --> 00:02:16.577
+00:02:02.022 --> 00:02:06.617
 one for active assignments and activations,
 and one for the role settings.
 
 33
-00:02:16.577 --> 00:02:21.403
+00:02:06.617 --> 00:02:11.443
 The schedules they produce are the same
 lists Chapter 1's inventory already reads.
 
 34
-00:02:21.403 --> 00:02:25.896
+00:02:11.443 --> 00:02:15.936
 And there's a deadline: the old
 beta endpoint stops returning data
 
 35
-00:02:25.896 --> 00:02:30.750
+00:02:15.936 --> 00:02:20.790
 at the end of October 2026, so the
 chapter uses only the current API.
 
 36
-00:02:34.500 --> 00:02:36.188
+00:02:24.540 --> 00:02:26.228
 Three facts shape the code.
 
 37
-00:02:36.188 --> 00:02:41.381
+00:02:26.228 --> 00:02:31.421
 First, the version: the generally available
 release covers every PIM resource type,
 
 38
-00:02:41.381 --> 00:02:44.166
+00:02:31.421 --> 00:02:34.206
 and the code pins it, even
 though one of Learn's
 
 39
-00:02:44.166 --> 00:02:46.725
+00:02:34.206 --> 00:02:36.765
 how-to pages still shows an older preview.
 
 40
-00:02:46.725 --> 00:02:48.387
+00:02:36.765 --> 00:02:38.427
 When Learn's pages disagree,
 
 41
-00:02:48.387 --> 00:02:52.650
+00:02:38.427 --> 00:02:42.690
 the chapter follows the stricter one
 and writes the disagreement down.
 
 42
-00:02:52.650 --> 00:02:54.850
+00:02:42.690 --> 00:02:44.890
 Second, settings don't inherit.
 
 43
-00:02:54.850 --> 00:02:59.050
+00:02:44.890 --> 00:02:49.090
 A resource group under a governed
 subscription keeps its defaults,
 
 44
-00:02:59.050 --> 00:03:01.150
+00:02:49.090 --> 00:02:51.190
 so the file has to list every scope.
 
 45
-00:03:01.150 --> 00:03:04.487
+00:02:51.190 --> 00:02:54.527
 Third, only users and
 groups can be eligible.
 
 46
-00:03:04.487 --> 00:03:09.050
+00:02:54.527 --> 00:02:59.090
 A pipeline's service principal can't
 activate, so it can't be converted.
 
 47
-00:03:12.800 --> 00:03:14.512
+00:03:02.840 --> 00:03:04.552
 Here's what Microsoft gives you.
 
 48
-00:03:14.512 --> 00:03:17.509
+00:03:04.552 --> 00:03:07.549
 Learn has three walkthroughs, one per job:
 
 49
-00:03:17.509 --> 00:03:21.387
+00:03:07.549 --> 00:03:11.427
 eligible access, active
 access, and the role settings.
 
 50
-00:03:21.387 --> 00:03:24.927
+00:03:11.427 --> 00:03:14.967
 Together they show how to
 list, grant, remove, activate,
 
 51
-00:03:24.927 --> 00:03:30.075
+00:03:14.967 --> 00:03:20.115
 and patch a role's rules, and which errors
 come back when a request breaks a rule.
 
 52
-00:03:30.075 --> 00:03:32.988
+00:03:20.115 --> 00:03:23.028
 Their source isn't public,
 so they can't be pinned.
 
 53
-00:03:32.988 --> 00:03:37.380
+00:03:23.028 --> 00:03:27.420
 But Microsoft's request and response
 examples for the same calls are,
 
 54
-00:03:37.380 --> 00:03:41.926
+00:03:27.420 --> 00:03:31.966
 so the repository pins six of them,
 unmodified, with hashes a test checks.
 
 55
-00:03:41.926 --> 00:03:45.683
+00:03:31.966 --> 00:03:35.723
 A stand-in Resource Manager then
 replays them through the code,
 
 56
-00:03:45.683 --> 00:03:48.570
+00:03:35.723 --> 00:03:38.610
 and nothing signs in
 or leaves the machine.
 
 57
-00:03:52.320 --> 00:03:55.358
+00:03:42.360 --> 00:03:45.398
 Replaying the examples
 turns up some real traps.
 
 58
-00:03:55.358 --> 00:03:58.688
+00:03:45.398 --> 00:03:48.728
 The list examples show
 one page for one person,
 
 59
-00:03:58.688 --> 00:04:01.669
+00:03:48.728 --> 00:03:51.709
 but a busy subscription spans many pages.
 
 60
-00:04:01.669 --> 00:04:04.959
+00:03:51.709 --> 00:03:54.999
 One example's role ID and
 its friendly name disagree,
 
 61
-00:04:04.959 --> 00:04:08.707
+00:03:54.999 --> 00:03:58.747
 so code that trusts the name
 files a row under the wrong role.
 
 62
-00:04:08.707 --> 00:04:12.675
+00:03:58.747 --> 00:04:02.715
 Another example says "assigned",
 but it's really an activation,
 
 63
-00:04:12.675 --> 00:04:15.770
+00:04:02.715 --> 00:04:05.810
 and read naively it looks
 like standing access.
 
 64
-00:04:15.770 --> 00:04:20.458
+00:04:05.810 --> 00:04:10.498
 The scope is written three different
 ways, which quietly breaks any diff.
 
 65
-00:04:20.458 --> 00:04:23.192
+00:04:10.498 --> 00:04:13.232
 And the sample eligibility lasts a year,
 
 66
-00:04:23.192 --> 00:04:26.671
+00:04:13.232 --> 00:04:16.711
 with no justification,
 longer than any tier allows.
 
 67
-00:04:26.671 --> 00:04:29.150
+00:04:16.711 --> 00:04:19.190
 Each of these is pinned by a test.
 
 68
-00:04:32.900 --> 00:04:37.425
+00:04:22.990 --> 00:04:27.315
 The rest of the gaps aren't mistakes,
 they're things the examples never try to do.
 
 69
-00:04:37.425 --> 00:04:40.426
+00:04:27.315 --> 00:04:30.039
 They show one rule patched
 at one subscription,
 
 70
-00:04:40.426 --> 00:04:43.888
+00:04:30.039 --> 00:04:33.240
 but settings don't inherit,
 so every scope needs its own.
 
 71
-00:04:43.888 --> 00:04:47.975
+00:04:33.240 --> 00:04:37.253
 Nothing in them finds standing Owner,
 which is the whole point of the project.
 
 72
-00:04:47.975 --> 00:04:52.587
+00:04:37.253 --> 00:04:41.553
 Every write is a request you send by
 hand, with nothing to review first.
 
 73
-00:04:52.587 --> 00:04:56.765
+00:04:41.553 --> 00:04:45.531
 So the verdict: use the walkthroughs
 as the procedure and the examples
 
 74
-00:04:56.765 --> 00:05:01.238
+00:04:45.531 --> 00:04:49.330
 as the contract for shapes, but
 don't drive the estate from them.
 
 75
-00:05:07.400 --> 00:05:08.338
+00:04:53.080 --> 00:04:54.018
 Now the code.
 
 76
-00:05:08.338 --> 00:05:13.067
+00:04:54.018 --> 00:04:58.747
 It's a second module that imports
 Chapter 1's and changes nothing in it,
 
 77
-00:05:13.067 --> 00:05:16.801
+00:04:58.747 --> 00:05:02.481
 so every read is declared,
 paged to the end, and recorded.
 
 78
-00:05:16.801 --> 00:05:18.788
+00:05:02.481 --> 00:05:04.468
 The call list has two tasks.
 
 79
-00:05:18.788 --> 00:05:20.538
+00:05:04.468 --> 00:05:06.218
 Reading needs only Reader.
 
 80
-00:05:20.538 --> 00:05:24.302
+00:05:06.218 --> 00:05:09.982
 Writing needs User Access
 Administrator, which can manage role
 
 81
-00:05:24.302 --> 00:05:28.563
+00:05:09.982 --> 00:05:14.243
 assignments but can't change the
 resources themselves, the way Owner can.
 
 82
-00:05:28.563 --> 00:05:32.772
+00:05:14.243 --> 00:05:18.452
 There's one more candidate, the
 role-based access control administrator,
 
 83
-00:05:32.772 --> 00:05:34.737
+00:05:18.452 --> 00:05:20.417
 which holds the same write action.
 
 84
-00:05:34.737 --> 00:05:38.882
+00:05:20.417 --> 00:05:24.562
 But the PIM pages name only Owner
 and User Access Administrator,
 
 85
-00:05:38.882 --> 00:05:43.630
+00:05:24.562 --> 00:05:29.310
 so the code takes the stricter
 reading until a lab proves otherwise.
 
 86
-00:05:47.380 --> 00:05:50.505
+00:05:33.060 --> 00:05:36.185
 The heart of the configuration
 is one reviewed file.
 
 87
-00:05:50.505 --> 00:05:55.116
+00:05:36.185 --> 00:05:40.796
 It names the scopes, the roles, who's
 eligible, and the settings for each tier,
 
 88
-00:05:55.116 --> 00:05:58.367
+00:05:40.796 --> 00:05:44.047
 taken from the workbook's
 privileged-access design:
 
 89
-00:05:58.367 --> 00:06:03.054
+00:05:44.047 --> 00:05:48.734
 shorter activations and tighter
 eligibility for the most sensitive tier,
 
 90
-00:06:03.054 --> 00:06:07.892
+00:05:48.734 --> 00:05:53.572
 approval by a named group, and a
 justification and ticket on every activation.
 
 91
-00:06:07.892 --> 00:06:10.642
+00:05:53.572 --> 00:05:56.322
 Those values are the
 program's design guidance.
 
 92
-00:06:10.642 --> 00:06:14.492
+00:05:56.322 --> 00:06:00.172
 The loader also refuses what
 Learn or the program rules out.
 
 93
-00:06:14.492 --> 00:06:17.092
+00:06:00.172 --> 00:06:02.772
 The subtle one is authentication context:
 
 94
-00:06:17.092 --> 00:06:21.845
+00:06:02.772 --> 00:06:07.525
 Learn says to create its Conditional
 Access policy before you point PIM at it,
 
 95
-00:06:21.845 --> 00:06:24.950
+00:06:07.525 --> 00:06:10.630
 so the file can't use it
 until that's confirmed.
 
 96
-00:06:28.700 --> 00:06:31.973
+00:06:14.380 --> 00:06:17.653
 The read is straightforward:
 at each governed scope,
 
 97
-00:06:31.973 --> 00:06:34.713
+00:06:17.653 --> 00:06:20.393
 both schedule lists and
 one policy per role.
 
 98
-00:06:34.713 --> 00:06:39.051
+00:06:20.393 --> 00:06:24.731
 A schedule counts as permanently
 active only when it's assigned,
 
 99
-00:06:39.051 --> 00:06:41.999
+00:06:24.731 --> 00:06:27.679
 never ends, isn't an
 activation, and is direct.
 
 100
-00:06:41.999 --> 00:06:43.950
+00:06:27.679 --> 00:06:29.630
 The plan is where order matters.
 
 101
-00:06:43.950 --> 00:06:48.713
+00:06:29.630 --> 00:06:34.393
 Policies go first, because a request
 that breaks the policy is refused.
 
 102
-00:06:48.713 --> 00:06:50.924
+00:06:34.393 --> 00:06:36.604
 New eligible assignments go second.
 
 103
-00:06:50.924 --> 00:06:53.296
+00:06:36.604 --> 00:06:38.976
 And standing access is removed last,
 
 104
-00:06:53.296 --> 00:06:56.537
+00:06:38.976 --> 00:06:42.217
 so nobody loses a role
 before they can activate it.
 
 105
-00:06:56.537 --> 00:07:00.580
+00:06:42.217 --> 00:06:46.260
 Anything eligible that the file
 doesn't mention is reported,
 
 106
-00:07:00.580 --> 00:07:04.830
+00:06:46.260 --> 00:06:50.510
 not removed: taking access away
 is its own reviewed change.
 
 107
-00:07:08.580 --> 00:07:13.255
+00:06:54.260 --> 00:06:58.935
 The plan also reports what it found, and
 just as important, what it won't touch.
 
 108
-00:07:13.255 --> 00:07:16.930
+00:06:58.935 --> 00:07:02.610
 Standing privileged roles outside
 owned exceptions are findings.
 
 109
-00:07:16.930 --> 00:07:21.717
+00:07:02.610 --> 00:07:07.397
 A service principal is reported, never
 converted, because it can't activate.
 
 110
-00:07:21.717 --> 00:07:24.606
+00:07:07.397 --> 00:07:10.286
 Root-scope elevation is
 flagged for removal.
 
 111
-00:07:24.606 --> 00:07:28.602
+00:07:10.286 --> 00:07:14.282
 The identity running the plan
 never plans away its own access;
 
 112
-00:07:28.602 --> 00:07:31.267
+00:07:14.282 --> 00:07:16.947
 that's decided last, from another session.
 
 113
-00:07:31.267 --> 00:07:35.130
+00:07:16.947 --> 00:07:20.810
 And a subscription that would end up
 with more than three owners is flagged.
 
 114
-00:07:35.130 --> 00:07:38.208
+00:07:20.810 --> 00:07:23.888
 Writing, meanwhile, is
 hard to do by accident:
 
 115
-00:07:38.208 --> 00:07:42.825
+00:07:23.888 --> 00:07:28.505
 it's a dry run unless you ask to
 apply, and every run leaves evidence,
 
 116
-00:07:42.825 --> 00:07:46.680
+00:07:28.505 --> 00:07:32.360
 including the state as read,
 which is your back-out.
 
 117
-00:07:50.430 --> 00:07:51.492
+00:07:36.110 --> 00:07:37.172
 Who is this for?
 
 118
-00:07:51.492 --> 00:07:53.789
+00:07:37.172 --> 00:07:39.469
 The platform engineers who own the Azure
 
 119
-00:07:53.789 --> 00:07:56.693
+00:07:39.469 --> 00:07:42.373
 management group hierarchy
 write and keep the file.
 
 120
-00:07:56.693 --> 00:08:00.886
+00:07:42.373 --> 00:07:46.566
 The identity engineers and the
 information system security officers
 
 121
-00:08:00.886 --> 00:08:05.079
+00:07:46.566 --> 00:07:50.759
 review every change before it's applied,
 by reading the diff and the plan.
 
 122
-00:08:05.079 --> 00:08:09.120
+00:07:50.759 --> 00:07:54.800
 The eligible holders are people
 and groups, licensed for PIM,
 
 123
-00:08:09.120 --> 00:08:12.918
+00:07:54.800 --> 00:07:58.598
 who'll now activate with a
 reason, a ticket and an approval.
 
 124
-00:08:12.918 --> 00:08:18.172
+00:07:58.598 --> 00:08:03.852
 And the automation itself runs with as
 little as possible: Reader for the dry run,
 
 125
-00:08:18.172 --> 00:08:22.390
+00:08:03.852 --> 00:08:08.070
 User Access Administrator held only
 for a day or so for the apply,
 
 126
-00:08:22.390 --> 00:08:25.620
+00:08:08.070 --> 00:08:11.300
 never Owner, and no
 Graph permissions at all.
 
 127
-00:08:29.370 --> 00:08:33.420
+00:08:15.050 --> 00:08:19.100
 Lab 1 runs on a laptop, with
 no tenant and no network.
 
 128
-00:08:33.420 --> 00:08:37.883
+00:08:19.100 --> 00:08:23.563
 First you replay Microsoft's own
 examples, and the six tests pass.
 
 129
-00:08:37.883 --> 00:08:42.732
+00:08:23.563 --> 00:08:28.412
 Read the second one: Microsoft's assignment
 example is really an activation.
 
 130
-00:08:42.732 --> 00:08:46.469
+00:08:28.412 --> 00:08:32.149
 Next, ask the code which
 roles each task needs.
 
 131
-00:08:46.469 --> 00:08:48.258
+00:08:32.149 --> 00:08:33.938
 Owner isn't needed for anything.
 
 132
-00:08:48.258 --> 00:08:52.095
+00:08:33.938 --> 00:08:37.775
 Then plan against a small
 fictional estate, as a dry run.
 
 133
-00:08:52.095 --> 00:08:57.288
+00:08:37.775 --> 00:08:42.969
 It reads the schedules and policies, plans
 eleven policy updates, five new eligible
 
 134
-00:08:57.288 --> 00:09:02.482
+00:08:42.969 --> 00:08:48.162
 assignments and three removals, and writes
 nineteen requests without sending one.
 
 135
-00:09:02.482 --> 00:09:04.230
+00:08:48.162 --> 00:08:49.910
 Let's read what it planned.
 
 136
-00:09:07.980 --> 00:09:10.255
+00:08:53.660 --> 00:08:55.935
 Now read the plan the
 way a reviewer would.
 
 137
-00:09:10.255 --> 00:09:13.061
+00:08:55.935 --> 00:08:58.741
 Three standing assignments
 become eligible,
 
 138
-00:09:13.061 --> 00:09:17.417
+00:08:58.741 --> 00:09:03.097
 each with a matching removal, and
 two declared groups gain eligibility.
 
 139
-00:09:17.417 --> 00:09:22.268
+00:09:03.097 --> 00:09:07.948
 Seventy policy rules change, but a policy
 that's already right isn't touched.
 
 140
-00:09:22.268 --> 00:09:26.526
+00:09:07.948 --> 00:09:12.206
 The findings tell the rest: the
 automation's own access is left alone,
 
 141
-00:09:26.526 --> 00:09:31.392
+00:09:12.206 --> 00:09:17.072
 a root-scope elevation is flagged, a
 pipeline's service principal is reported,
 
 142
-00:09:31.392 --> 00:09:35.118
+00:09:17.072 --> 00:09:20.798
 not converted, and one subscription
 would have four owners.
 
 143
-00:09:35.118 --> 00:09:39.730
+00:09:20.798 --> 00:09:25.410
 Then apply against the fake, and a
 fresh read shows nothing left to change.
 
 144
-00:09:39.730 --> 00:09:45.120
+00:09:25.410 --> 00:09:30.800
 Finally, watch the code refuse an undeclared
 write and a scope it doesn't govern.
 
 145
-00:09:48.920 --> 00:09:53.282
+00:09:34.600 --> 00:09:38.962
 Lab 2 moves to a test tenant and a
 test subscription, never production.
 
 146
-00:09:53.282 --> 00:09:56.321
+00:09:38.962 --> 00:09:42.001
 A kit lab tool makes the app,
 with no Graph permission,
 
 147
-00:09:56.321 --> 00:09:58.332
+00:09:42.001 --> 00:09:44.012
 and you give it nothing but Reader.
 
 148
-00:09:58.332 --> 00:10:01.714
+00:09:44.012 --> 00:09:47.394
 You write a small desired state,
 from the fixture's own file,
 
 149
-00:10:01.714 --> 00:10:05.026
+00:09:47.394 --> 00:09:50.706
 with one hand-made standing
 Owner to convert, and plan live,
 
 150
-00:10:05.026 --> 00:10:08.619
+00:09:50.706 --> 00:09:54.299
 comparing what the code read with
 what the admin center shows.
 
 151
-00:10:08.619 --> 00:10:11.703
+00:09:54.299 --> 00:09:57.383
 Then you grant the write role
 for a single day, apply,
 
 152
-00:10:11.703 --> 00:10:14.932
+00:09:57.383 --> 00:10:00.612
 and activate as the test user
 to see the approval flow.
 
 153
-00:10:14.932 --> 00:10:17.254
+00:10:00.612 --> 00:10:02.934
 There's also a small
 scripted experiment to
 
 154
-00:10:17.254 --> 00:10:19.833
+00:10:02.934 --> 00:10:05.513
 settle an open question
 about the narrower role.
 
 155
-00:10:19.833 --> 00:10:22.427
+00:10:05.513 --> 00:10:08.107
 And to back it out, wait
 five minutes first:
 
 156
-00:10:22.427 --> 00:10:25.940
+00:10:08.107 --> 00:10:11.620
 Learn says a new assignment
 can't be removed sooner.
 
 157
-00:10:29.690 --> 00:10:33.988
+00:10:15.370 --> 00:10:19.668
 Every danger here is a way a well-meant
 change goes wrong in production,
 
 158
-00:10:33.988 --> 00:10:35.840
+00:10:19.668 --> 00:10:21.520
 and each has a guard in the code.
 
 159
-00:10:35.840 --> 00:10:39.926
+00:10:21.520 --> 00:10:25.606
 The worst is order: remove
 standing Owner before the eligible
 
 160
-00:10:39.926 --> 00:10:43.852
+00:10:25.606 --> 00:10:29.532
 role exists and someone loses
 access in the middle of a task.
 
 161
-00:10:43.852 --> 00:10:49.015
+00:10:29.532 --> 00:10:34.695
 Close behind is the automation removing
 its own access halfway through a run.
 
 162
-00:10:49.015 --> 00:10:53.590
+00:10:34.695 --> 00:10:39.270
 Others are quieter: a resource group
 nobody listed keeps its defaults, an
 
 163
-00:10:53.590 --> 00:10:57.326
+00:10:39.270 --> 00:10:43.006
 authentication context points
 at a policy that isn't there,
 
 164
-00:10:57.326 --> 00:10:59.003
+00:10:43.006 --> 00:10:44.683
 or a typo lands unreviewed.
 
 165
-00:10:59.003 --> 00:11:01.446
+00:10:44.683 --> 00:10:47.126
 The pattern is the same as before:
 
 166
-00:11:01.446 --> 00:11:05.440
+00:10:47.126 --> 00:10:51.120
 a dry run by default, and
 rules that run every time.
 
 167
-00:11:09.190 --> 00:11:10.540
+00:10:54.870 --> 00:10:56.220
 Here's what done looks like.
 
 168
-00:11:10.540 --> 00:11:13.564
+00:10:56.220 --> 00:10:59.244
 On the estate side: every
 governed scope is listed,
 
 169
-00:11:13.564 --> 00:11:18.432
+00:10:59.244 --> 00:11:04.112
 and you've written down what isn't; each
 role's settings match the tier everywhere,
 
 170
-00:11:18.432 --> 00:11:23.373
+00:11:04.112 --> 00:11:09.053
 and a fresh read after the apply shows
 nothing left; no standing privileged roles
 
 171
-00:11:23.373 --> 00:11:28.315
+00:11:09.053 --> 00:11:13.995
 remain outside owned exceptions; and no
 subscription has more than three owners.
 
 172
-00:11:28.315 --> 00:11:33.407
+00:11:13.995 --> 00:11:19.087
 On the run side: the right roles, held
 briefly, the right cloud, a reviewer who read
 
 173
-00:11:33.407 --> 00:11:38.577
+00:11:19.087 --> 00:11:24.257
 the plan before the apply, and pinned
 examples still matching what was reviewed.
 
 174
-00:11:38.577 --> 00:11:42.578
+00:11:24.257 --> 00:11:28.258
 Next, Chapter 7 reviews who
 holds these privileged roles.
 
 175
-00:11:42.578 --> 00:11:43.750
+00:11:28.258 --> 00:11:29.430
 Thanks for watching.

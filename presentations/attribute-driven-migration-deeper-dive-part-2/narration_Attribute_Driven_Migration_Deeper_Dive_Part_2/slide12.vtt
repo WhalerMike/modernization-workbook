@@ -1,81 +1,81 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.291
+00:00:00.100 --> 00:00:05.143
 Many estates already run Red Hat on AWS
 with Ansible, and Arc can connect it:
 
 2
-00:00:05.291 --> 00:00:09.586
+00:00:05.143 --> 00:00:09.276
 Red Hat is on the agent's list,
 and EC2 instances take the agent,
 
 3
-00:00:09.586 --> 00:00:12.937
+00:00:09.276 --> 00:00:12.500
 one by one or through
 the multicloud connector.
 
 4
-00:00:12.937 --> 00:00:15.413
+00:00:12.500 --> 00:00:14.912
 The danger is two tools on one setting.
 
 5
-00:00:15.413 --> 00:00:18.943
+00:00:14.912 --> 00:00:18.325
 Under auto-correct, Ansible
 and machine configuration
 
 6
-00:00:18.943 --> 00:00:22.550
+00:00:18.325 --> 00:00:21.812
 can flip a value back and forth
 while both report success.
 
 7
-00:00:22.550 --> 00:00:26.425
+00:00:21.812 --> 00:00:25.524
 So the Ansible guide sets five
 rules, as design guidance.
 
 8
-00:00:26.425 --> 00:00:30.675
+00:00:25.524 --> 00:00:29.487
 The owner is an attribute,
 config_owner in the CMDB.
 
 9
-00:00:30.675 --> 00:00:32.717
+00:00:29.487 --> 00:00:31.334
 Ansible writes only what it owns,
 
 10
-00:00:32.717 --> 00:00:36.800
+00:00:31.334 --> 00:00:35.025
 enforced by its inventory group
 and an assertion in the playbook.
 
 11
-00:00:36.800 --> 00:00:38.488
+00:00:35.025 --> 00:00:36.550
 Onboarding isn't owning.
 
 12
-00:00:38.488 --> 00:00:40.587
+00:00:36.550 --> 00:00:38.650
 An exception is a dated record.
 
 13
-00:00:40.587 --> 00:00:42.607
+00:00:38.650 --> 00:00:40.587
 And patching has one owner too,
 
 14
-00:00:42.607 --> 00:00:46.324
+00:00:40.587 --> 00:00:44.150
 so where Ansible patches,
 Update Manager only assesses.
 
 15
-00:00:46.324 --> 00:00:49.300
+00:00:44.150 --> 00:00:47.075
 Both owners are mirrored
 to Arc tags at onboarding.
 
 16
-00:00:49.300 --> 00:00:52.820
+00:00:47.075 --> 00:00:50.276
 VK-ARC-07 then catches
 a server another tool
 
 17
-00:00:52.820 --> 00:00:57.525
+00:00:50.276 --> 00:00:54.120
 owns that machine configuration
 is also enforcing.

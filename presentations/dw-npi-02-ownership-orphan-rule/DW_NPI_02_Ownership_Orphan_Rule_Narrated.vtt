@@ -90,40 +90,40 @@ record that outlives any one person,
 and a short list reviewed regularly.
 
 19
-00:01:16.600 --> 00:01:17.500
+00:01:16.650 --> 00:01:17.763
 Which cloud?
 
 20
-00:01:17.500 --> 00:01:19.336
+00:01:17.763 --> 00:01:19.455
 For this estate, a GCC tenant,
 
 21
-00:01:19.336 --> 00:01:24.446
+00:01:19.455 --> 00:01:24.301
 every Graph read and write goes to the
 worldwide endpoint, and the three Graph
 
 22
-00:01:24.446 --> 00:01:29.875
+00:01:24.301 --> 00:01:29.451
 calls this chapter writes with are all
 listed for the global service that GCC uses.
 
 23
-00:01:29.875 --> 00:01:34.218
+00:01:29.451 --> 00:01:33.592
 The code takes the host from its cloud
 table and checks it on every request,
 
 24
-00:01:34.218 --> 00:01:38.775
+00:01:33.592 --> 00:01:37.938
 which matters because Learn's tutorial
 simply hard-codes the worldwide host.
 
 25
-00:01:38.775 --> 00:01:43.878
+00:01:37.938 --> 00:01:42.559
 On the directory side, the disables go only
 to the domain you name, and one detail
 
 26
-00:01:43.878 --> 00:01:49.438
+00:01:42.559 --> 00:01:47.640
 to remember: the disable command won't work
 against a read-only domain controller.
 

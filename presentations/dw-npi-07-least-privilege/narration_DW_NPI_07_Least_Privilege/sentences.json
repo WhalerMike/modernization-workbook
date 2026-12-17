@@ -530,28 +530,28 @@
  ],
  "2": [
   [
-   0.05,
-   1.938,
+   0.1,
+   2.112,
    "Start with what we're actually measuring."
   ],
   [
-   1.988,
-   12.438,
+   2.163,
+   11.425,
    "An app can hold two kinds of permission: an application permission, which is a role it holds on another app's service principal, and a delegated permission, which is a grant to act for one person or for everyone."
   ],
   [
-   14.425,
-   7.688,
+   13.588,
+   7.525,
    "Learn's way to see what an app can reach is to walk every service principal's role assignments, paying close attention to Microsoft Graph."
   ],
   [
-   22.113,
-   4.175,
+   21.113,
+   3.763,
    "And remember that directory roles and mail roles grant access too."
   ],
   [
-   26.288,
-   8.975,
+   24.875,
+   8.8,
    "For this estate, everything goes to the worldwide Graph and commercial Azure, and every call is listed for the global service that G C C uses."
   ]
  ]

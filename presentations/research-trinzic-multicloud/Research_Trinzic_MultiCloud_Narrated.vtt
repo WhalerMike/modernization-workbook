@@ -185,414 +185,414 @@ than as a FedRAMP cloud service.
 The open question is the cloud edge.
 
 40
-00:02:38.370 --> 00:02:42.532
+00:02:38.420 --> 00:02:42.683
 At the cloud edge, Trinzic alone
 can see, but it can't control.
 
 41
-00:02:42.532 --> 00:02:47.290
+00:02:42.683 --> 00:02:47.250
 It can discover cloud networks and
 virtual machines on a schedule, including
 
 42
-00:02:47.290 --> 00:02:52.345
+00:02:47.250 --> 00:02:52.157
 GovCloud, and it can import cloud zones so
 on-premises clients resolve cloud names.
 
 43
-00:02:52.345 --> 00:02:56.707
+00:02:52.157 --> 00:02:56.158
 But that import is one way, and
 edits made in NIOS get overwritten.
 
 44
-00:02:56.707 --> 00:03:01.796
+00:02:56.158 --> 00:03:01.251
 It can't create or own a cloud private
 zone, manage cloud resolver rules,
 
 45
-00:03:01.796 --> 00:03:05.218
+00:03:01.251 --> 00:03:04.676
 act as the outside
 authority for AWS VPC IPAM,
 
 46
-00:03:05.218 --> 00:03:10.219
+00:03:04.676 --> 00:03:09.682
 or run DHCP for cloud subnets; the
 clouds hand out their own addresses.
 
 47
-00:03:10.219 --> 00:03:14.912
+00:03:09.682 --> 00:03:14.176
 So, as an inference: in the cloud,
 Infoblox's job is DNS and IPAM,
 
 48
-00:03:14.912 --> 00:03:19.695
+00:03:14.176 --> 00:03:18.758
 and the cloud's own resolver
 still answers cloud private zones.
 
 49
-00:03:19.695 --> 00:03:22.345
+00:03:18.758 --> 00:03:20.840
 That leads to three options.
 
 50
-00:03:26.650 --> 00:03:30.032
+00:03:24.590 --> 00:03:27.972
 Option A puts vNIOS
 members inside each cloud,
 
 51
-00:03:30.032 --> 00:03:35.638
+00:03:27.972 --> 00:03:33.578
 as Grid members in high-availability
 pairs, usually in a shared-services hub.
 
 52
-00:03:35.638 --> 00:03:39.599
+00:03:33.578 --> 00:03:37.539
 Signed zones stay signed, with
 the keys kept on the Grid Master.
 
 53
-00:03:39.599 --> 00:03:42.925
+00:03:37.539 --> 00:03:40.865
 Workloads reach vNIOS in one of two ways.
 
 54
-00:03:42.925 --> 00:03:47.965
+00:03:40.865 --> 00:03:45.905
 Either you point the network's DNS
 straight at vNIOS, which is simple,
 
 55
-00:03:47.965 --> 00:03:53.725
+00:03:45.905 --> 00:03:51.665
 but in Azure it means vNIOS must forward
 Azure-private names back to Azure DNS.
 
 56
-00:03:53.725 --> 00:03:56.770
+00:03:51.665 --> 00:03:54.710
 Or you keep the cloud's
 own resolver and forward
 
 57
-00:03:56.770 --> 00:04:00.050
+00:03:54.710 --> 00:03:57.990
 chosen domains to vNIOS,
 so clients change nothing.
 
 58
-00:04:00.050 --> 00:04:05.282
+00:03:57.990 --> 00:04:03.222
 One AWS caution: to resolve Route 53
 private zones for other networks,
 
 59
-00:04:05.282 --> 00:04:10.238
+00:04:03.222 --> 00:04:08.178
 forward to an inbound endpoint,
 not the built-in resolver address.
 
 60
-00:04:10.238 --> 00:04:13.178
+00:04:08.178 --> 00:04:11.118
 And every vNIOS member is agency-operated,
 
 61
-00:04:13.178 --> 00:04:16.201
+00:04:11.118 --> 00:04:14.141
 with no FedRAMP authorization covering it.
 
 62
-00:04:16.201 --> 00:04:18.500
+00:04:14.141 --> 00:04:16.440
 Next, the cloud service.
 
 63
-00:04:22.250 --> 00:04:27.741
+00:04:20.190 --> 00:04:25.681
 Option B joins the Grid to Universal
 DDI, Infoblox's software-as-a-service
 
 64
-00:04:27.741 --> 00:04:32.225
+00:04:25.681 --> 00:04:30.165
 control plane, while the Grid
 stays primary for its DNS data.
 
 65
-00:04:32.225 --> 00:04:35.166
+00:04:30.165 --> 00:04:33.106
 What it adds is the one
 thing the others lack:
 
 66
-00:04:35.166 --> 00:04:40.150
+00:04:33.106 --> 00:04:38.090
 it's the only documented Infoblox
 mechanism that writes back to cloud DNS.
 
 67
-00:04:40.150 --> 00:04:44.947
+00:04:38.090 --> 00:04:42.887
 It syncs Route 53, Azure DNS
 and Google Cloud DNS both ways,
 
 68
-00:04:44.947 --> 00:04:50.662
+00:04:42.887 --> 00:04:48.602
 and on commercial AWS it can be
 the outside authority for VPC IPAM.
 
 69
-00:04:50.662 --> 00:04:52.312
+00:04:48.602 --> 00:04:50.252
 The limits are real, though.
 
 70
-00:04:52.312 --> 00:04:56.640
+00:04:50.252 --> 00:04:54.580
 DNSSEC records aren't synced, some
 zones can't be created from the portal,
 
 71
-00:04:56.640 --> 00:04:59.501
+00:04:54.580 --> 00:04:57.441
 and the Grid Master stays
 the recovery console.
 
 72
-00:04:59.501 --> 00:05:02.978
+00:04:57.441 --> 00:05:00.918
 The government edition is
 FedRAMP Certified at Moderate,
 
 73
-00:05:02.978 --> 00:05:07.325
+00:05:00.918 --> 00:05:05.265
 but with narrower cloud discovery, so
 confirm the details with Infoblox.
 
 74
-00:05:07.325 --> 00:05:09.130
+00:05:05.265 --> 00:05:07.070
 Now the simplest option.
 
 75
-00:05:12.880 --> 00:05:16.806
+00:05:10.820 --> 00:05:14.746
 Option C keeps the Grid
 authoritative for agency zones
 
 76
-00:05:16.806 --> 00:05:20.818
+00:05:14.746 --> 00:05:18.758
 and lets each cloud's native
 DNS own its own private zones.
 
 77
-00:05:20.818 --> 00:05:24.975
+00:05:18.758 --> 00:05:22.915
 The two meet through conditional
 forwarding: a rule that says,
 
 78
-00:05:24.975 --> 00:05:28.155
+00:05:22.915 --> 00:05:26.095
 for names ending in this
 domain, ask that server.
 
 79
-00:05:28.155 --> 00:05:32.177
+00:05:26.095 --> 00:05:30.117
 The Grid forwards cloud domains
 inward to the cloud's endpoints,
 
 80
-00:05:32.177 --> 00:05:35.668
+00:05:30.117 --> 00:05:33.608
 and each cloud forwards agency
 domains back to the Grid.
 
 81
-00:05:35.668 --> 00:05:38.092
+00:05:33.608 --> 00:05:36.032
 Google recommends exactly this design.
 
 82
-00:05:38.092 --> 00:05:41.757
+00:05:36.032 --> 00:05:39.697
 One fact to keep in mind: a
 Route 53 private zone asked from
 
 83
-00:05:41.757 --> 00:05:46.280
+00:05:39.697 --> 00:05:44.220
 outside its linked networks resolves
 on the public internet instead.
 
 84
-00:05:46.280 --> 00:05:48.205
+00:05:44.220 --> 00:05:46.145
 Addresses follow the same idea.
 
 85
-00:05:48.205 --> 00:05:52.527
+00:05:46.145 --> 00:05:50.467
 The Grid owns the agency's blocks
 and hands each cloud a block,
 
 86
-00:05:52.527 --> 00:05:57.455
+00:05:50.467 --> 00:05:55.395
 automated on commercial AWS and
 manual in GovCloud, Azure and Google.
 
 87
-00:05:57.455 --> 00:06:00.120
+00:05:55.395 --> 00:05:58.060
 Whichever you pick, some rules apply.
 
 88
-00:06:03.870 --> 00:06:07.356
+00:06:01.860 --> 00:06:05.172
 Whatever option you pick, four
 rules keep split-brain away.
 
 89
-00:06:07.356 --> 00:06:11.286
+00:06:05.172 --> 00:06:09.001
 First, every zone has exactly
 one writable owner, never two,
 
 90
-00:06:11.286 --> 00:06:15.305
+00:06:09.001 --> 00:06:12.960
 and everything else forwards to
 it or holds a read-only copy.
 
 91
-00:06:15.305 --> 00:06:19.506
+00:06:12.960 --> 00:06:17.148
 Decide ownership before you turn
 sync on, because sync overwrites.
 
 92
-00:06:19.506 --> 00:06:22.193
+00:06:17.148 --> 00:06:19.922
 Second, divide the namespace by owner.
 
 93
-00:06:22.193 --> 00:06:26.516
+00:06:19.922 --> 00:06:24.200
 For example, corp dot agency
 dot example lives on the Grid,
 
 94
-00:06:26.516 --> 00:06:30.723
+00:06:24.200 --> 00:06:28.386
 and aws dot corp dot agency
 dot example lives in Route 53.
 
 95
-00:06:30.723 --> 00:06:35.637
+00:06:28.386 --> 00:06:33.318
 Third, DNSSEC keys stay on the Grid
 Master or its hardware security module,
 
 96
-00:06:35.637 --> 00:06:38.609
+00:06:33.318 --> 00:06:36.310
 and validation belongs
 on agency resolvers.
 
 97
-00:06:38.609 --> 00:06:41.325
+00:06:36.310 --> 00:06:38.881
 Fourth, address authority
 stays on the Grid,
 
 98
-00:06:41.325 --> 00:06:45.171
+00:06:38.881 --> 00:06:42.523
 with clouds getting delegated
 blocks so overlaps get caught.
 
 99
-00:06:45.171 --> 00:06:48.160
+00:06:42.523 --> 00:06:45.640
 With those rules in place,
 here's how to choose.
 
 100
-00:06:51.910 --> 00:06:57.135
+00:06:49.440 --> 00:06:54.052
 Here's the decision table, and every row
 is design guidance, not an endorsement.
 
 101
-00:06:57.135 --> 00:07:01.265
+00:06:54.052 --> 00:06:57.930
 If you're mostly on premises with a
 small cloud footprint, Trinzic plus
 
 102
-00:07:01.265 --> 00:07:05.823
+00:06:57.930 --> 00:07:02.264
 native cloud resolvers and conditional
 forwarding is the lowest-cost start.
 
 103
-00:07:05.823 --> 00:07:09.160
+00:07:02.264 --> 00:07:05.274
 Hybrid with one cloud,
 add a vNIOS pair in a hub
 
 104
-00:07:09.160 --> 00:07:12.948
+00:07:05.274 --> 00:07:08.690
 network so resolution stays
 local if the WAN fails.
 
 105
-00:07:12.948 --> 00:07:15.601
+00:07:08.690 --> 00:07:11.195
 Multi-cloud at FedRAMP Moderate and below,
 
 106
-00:07:15.601 --> 00:07:18.787
+00:07:11.195 --> 00:07:14.200
 consider Universal DDI
 through Government Cloud,
 
 107
-00:07:18.787 --> 00:07:22.958
+00:07:14.200 --> 00:07:18.136
 whether those workloads run in
 commercial regions or in GovCloud;
 
 108
-00:07:22.958 --> 00:07:26.447
+00:07:18.136 --> 00:07:21.428
 there, confirm which features
 Infoblox supports first.
 
 109
-00:07:26.447 --> 00:07:30.026
+00:07:21.428 --> 00:07:25.094
 And for FedRAMP High systems,
 stay with options A and C,
 
 110
-00:07:30.026 --> 00:07:33.035
+00:07:25.094 --> 00:07:28.177
 because Infoblox's
 service is Moderate-only.
 
 111
-00:07:33.035 --> 00:07:37.043
+00:07:28.177 --> 00:07:31.937
 In short: Trinzic plus native
 resolvers as the baseline,
 
 112
-00:07:37.043 --> 00:07:42.722
+00:07:31.937 --> 00:07:36.820
 with vNIOS and Universal DDI added
 only where they earn their place.
 
 113
-00:07:49.090 --> 00:07:50.990
+00:07:40.620 --> 00:07:42.720
 To close, where this fits.
 
 114
-00:07:50.990 --> 00:07:55.810
+00:07:42.720 --> 00:07:47.471
 The workbook's DNS, DHCP and IPAM
 book makes the vendor-neutral case,
 
 115
-00:07:55.810 --> 00:07:58.347
+00:07:47.471 --> 00:07:49.998
 from split-brain to the policy plane,
 
 116
-00:07:58.347 --> 00:08:03.252
+00:07:49.998 --> 00:07:54.883
 and the research deep dive on Infoblox
 DDI covers the platform itself.
 
 117
-00:08:03.252 --> 00:08:07.738
+00:07:54.883 --> 00:07:59.183
 The decisions to take are which option
 for each cloud and FedRAMP level,
 
 118
-00:08:07.738 --> 00:08:11.007
+00:07:59.183 --> 00:08:02.316
 one named owner for every
 zone, where DNSSEC keys live,
 
 119
-00:08:11.007 --> 00:08:13.515
+00:08:02.316 --> 00:08:04.721
 and how address blocks reach each cloud.
 
 120
-00:08:13.515 --> 00:08:16.889
+00:08:04.721 --> 00:08:07.792
 The next steps start with
 Infoblox: ask for the Government
 
 121
-00:08:16.889 --> 00:08:20.615
+00:08:07.792 --> 00:08:11.183
 Cloud boundary and a feature
 matrix for its government edition.
 
 122
-00:08:20.615 --> 00:08:24.033
+00:08:11.183 --> 00:08:14.609
 Then size NIOS-X capacity if
 you want cloud forwarders,
 
 123
-00:08:24.033 --> 00:08:26.540
+00:08:14.609 --> 00:08:17.121
 and test forwarding in both directions.
 
 124
-00:08:26.540 --> 00:08:31.465
+00:08:17.121 --> 00:08:21.482
 This is research under review, not an
 endorsement by any federal agency.
 
 125
-00:08:31.465 --> 00:08:32.727
+00:08:21.482 --> 00:08:22.380
 Thank you.

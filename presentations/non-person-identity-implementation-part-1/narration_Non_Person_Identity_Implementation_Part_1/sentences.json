@@ -676,73 +676,73 @@
  ],
  "12": [
   [
-   0.05,
-   2.4,
+   0.1,
+   2.487,
    "The third gate sets the credential rules."
   ],
   [
-   2.45,
-   1.975,
+   2.538,
+   2.1,
    "They're design guidance from the books."
   ],
   [
-   4.425,
-   1.825,
+   4.638,
+   1.775,
    "No long-lived secrets."
   ],
   [
-   6.25,
-   4.9,
+   6.412,
+   4.662,
    "Managed identities first, then federated credentials, then certificates."
   ],
   [
-   11.15,
-   3.812,
+   11.075,
+   3.288,
    "And every certificate in a vault, on a rotation calendar."
   ],
   [
-   14.963,
-   3.7,
+   14.363,
+   3.362,
    "Step one turns on the tenant's default app management policy."
   ],
   [
-   18.663,
-   6.325,
+   17.725,
+   6.013,
    "It blocks new password secrets and symmetric keys, and caps new certificates at a hundred and eighty days."
   ],
   [
-   24.988,
-   2.487,
+   23.738,
+   2.625,
    "Those are Microsoft's recommended settings."
   ],
   [
-   27.475,
-   6.525,
+   26.363,
+   6.438,
    "Each restriction applies only to apps created after a chosen date, so set it to the policy's effective date."
   ],
   [
-   34.0,
-   3.55,
+   32.8,
+   3.3,
    "The panel shows the workbook's diff against a fictional tenant."
   ],
   [
-   37.55,
-   9.012,
+   36.1,
+   9.425,
    "Its default policy is off, so turning it on is a change, and every restriction is an add, for both application and service principal objects."
   ],
   [
-   46.562,
-   3.75,
+   45.525,
+   3.525,
    "A restriction the tenant already had is kept, never dropped."
   ],
   [
-   50.312,
-   3.962,
+   49.05,
+   3.5,
    "Existing workloads rotate at least yearly while they're fixed."
   ],
   [
-   54.275,
-   4.425,
+   52.55,
+   4.438,
    "New ones start under the cap, which addresses the scuba certificate policy."
   ]
  ],
@@ -981,68 +981,68 @@
  ],
  "11": [
   [
-   0.05,
-   3.737,
+   0.1,
+   3.913,
    "The guide's evidence table maps by requirement, not by gate."
   ],
   [
-   3.788,
-   2.663,
+   3.962,
+   2.538,
    "So which rows this gate feeds is our reading."
   ],
   [
-   6.45,
-   7.975,
+   6.5,
+   7.8,
    "The decisions set the order that authenticator management asks for: managed identities and federation first, and no new secrets."
   ],
   [
-   14.425,
-   4.85,
+   14.3,
+   4.463,
    "Retire decisions lead to disabled accounts, which account management asks for."
   ],
   [
-   19.275,
-   5.138,
+   18.762,
+   4.775,
    "And the fourth phase of the workbook's directory migration is its gate for service accounts."
   ],
   [
-   24.413,
-   4.55,
+   23.538,
+   4.412,
    "To validate, every row in the record has a target and a decide-by date."
   ],
   [
-   28.962,
-   6.013,
+   27.95,
+   5.55,
    "The kit check for Active Directory accounts shows every high-risk one in the first wave, or retired."
   ],
   [
-   34.975,
-   3.112,
+   33.5,
+   2.788,
    "The check for secrets lists each app that holds one."
   ],
   [
-   38.087,
-   4.162,
+   36.288,
+   4.263,
    "Each has a credential target, or an exception that says why it can't move."
   ],
   [
-   42.25,
-   5.838,
+   40.55,
+   5.475,
    "Whether the Workload I D Premium trial is offered to a G C C tenant is a lab check."
   ],
   [
-   48.087,
-   7.775,
+   46.025,
+   7.175,
    "The interim path is an account kept on Kerberos, islanded, with an owner and an end date the authorizing official accepts."
   ],
   [
-   55.862,
-   1.875,
+   53.2,
+   2.075,
    "To roll back, re-decide."
   ],
   [
-   57.737,
-   1.775,
+   55.275,
+   1.837,
    "The record keeps the history."
   ]
  ]

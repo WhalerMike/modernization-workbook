@@ -832,514 +832,514 @@ is on the premium list,
 though Conditional Access can't cover it.
 
 175
-00:10:41.160 --> 00:10:44.897
+00:10:41.210 --> 00:10:45.123
 The guide's evidence table maps
 by requirement, not by gate.
 
 176
-00:10:44.897 --> 00:10:47.561
+00:10:45.123 --> 00:10:47.610
 So which rows this gate
 feeds is our reading.
 
 177
-00:10:47.561 --> 00:10:51.808
+00:10:47.610 --> 00:10:51.765
 The decisions set the order that
 authenticator management asks for:
 
 178
-00:10:51.808 --> 00:10:55.535
+00:10:51.765 --> 00:10:55.410
 managed identities and federation
 first, and no new secrets.
 
 179
-00:10:55.535 --> 00:11:00.385
+00:10:55.410 --> 00:10:59.873
 Retire decisions lead to disabled accounts,
 which account management asks for.
 
 180
-00:11:00.385 --> 00:11:03.089
+00:10:59.873 --> 00:11:02.385
 And the fourth phase of
 the workbook's directory
 
 181
-00:11:03.089 --> 00:11:05.523
+00:11:02.385 --> 00:11:04.647
 migration is its gate
 for service accounts.
 
 182
-00:11:05.523 --> 00:11:10.073
+00:11:04.647 --> 00:11:09.060
 To validate, every row in the record
 has a target and a decide-by date.
 
 183
-00:11:10.073 --> 00:11:13.190
+00:11:09.060 --> 00:11:11.938
 The kit check for Active
 Directory accounts shows
 
 184
-00:11:13.190 --> 00:11:16.085
+00:11:11.938 --> 00:11:14.610
 every high-risk one in the
 first wave, or retired.
 
 185
-00:11:16.085 --> 00:11:19.197
+00:11:14.610 --> 00:11:17.398
 The check for secrets lists
 each app that holds one.
 
 186
-00:11:19.197 --> 00:11:23.359
+00:11:17.398 --> 00:11:21.661
 Each has a credential target, or an
 exception that says why it can't move.
 
 187
-00:11:23.359 --> 00:11:29.198
+00:11:21.661 --> 00:11:27.135
 Whether the Workload ID Premium trial is
 offered to a GCC tenant is a lab check.
 
 188
-00:11:29.198 --> 00:11:32.888
+00:11:27.135 --> 00:11:30.541
 The interim path is an account
 kept on Kerberos, islanded,
 
 189
-00:11:32.888 --> 00:11:36.972
+00:11:30.541 --> 00:11:34.310
 with an owner and an end date
 the authorizing official accepts.
 
 190
-00:11:36.972 --> 00:11:38.847
+00:11:34.310 --> 00:11:36.385
 To roll back, re-decide.
 
 191
-00:11:38.847 --> 00:11:41.422
+00:11:36.385 --> 00:11:38.530
 The record keeps the history.
 
 192
-00:11:45.300 --> 00:11:47.700
+00:11:42.330 --> 00:11:44.817
 The third gate sets the credential rules.
 
 193
-00:11:47.700 --> 00:11:49.675
+00:11:44.817 --> 00:11:46.868
 They're design guidance from the books.
 
 194
-00:11:49.675 --> 00:11:51.500
+00:11:46.868 --> 00:11:48.643
 No long-lived secrets.
 
 195
-00:11:51.500 --> 00:11:56.400
+00:11:48.643 --> 00:11:53.304
 Managed identities first, then federated
 credentials, then certificates.
 
 196
-00:11:56.400 --> 00:12:00.212
+00:11:53.304 --> 00:11:56.593
 And every certificate in a
 vault, on a rotation calendar.
 
 197
-00:12:00.212 --> 00:12:03.913
+00:11:56.593 --> 00:11:59.955
 Step one turns on the tenant's
 default app management policy.
 
 198
-00:12:03.913 --> 00:12:06.966
+00:11:59.955 --> 00:12:02.858
 It blocks new password
 secrets and symmetric keys,
 
 199
-00:12:06.966 --> 00:12:10.238
+00:12:02.858 --> 00:12:05.968
 and caps new certificates at
 a hundred and eighty days.
 
 200
-00:12:10.238 --> 00:12:12.725
+00:12:05.968 --> 00:12:08.593
 Those are Microsoft's
 recommended settings.
 
 201
-00:12:12.725 --> 00:12:16.850
+00:12:08.593 --> 00:12:12.663
 Each restriction applies only to
 apps created after a chosen date,
 
 202
-00:12:16.850 --> 00:12:19.250
+00:12:12.663 --> 00:12:15.031
 so set it to the policy's effective date.
 
 203
-00:12:19.250 --> 00:12:22.800
+00:12:15.031 --> 00:12:18.330
 The panel shows the workbook's
 diff against a fictional tenant.
 
 204
-00:12:22.800 --> 00:12:26.229
+00:12:18.330 --> 00:12:21.917
 Its default policy is off, so
 turning it on is a change,
 
 205
-00:12:26.229 --> 00:12:31.812
+00:12:21.917 --> 00:12:27.755
 and every restriction is an add, for both
 application and service principal objects.
 
 206
-00:12:31.812 --> 00:12:35.562
+00:12:27.755 --> 00:12:31.280
 A restriction the tenant already
 had is kept, never dropped.
 
 207
-00:12:35.562 --> 00:12:39.524
+00:12:31.280 --> 00:12:34.780
 Existing workloads rotate at
 least yearly while they're fixed.
 
 208
-00:12:39.524 --> 00:12:44.250
+00:12:34.780 --> 00:12:39.530
 New ones start under the cap, which
 addresses the SCuBA certificate policy.
 
 209
-00:12:47.880 --> 00:12:50.992
+00:12:43.280 --> 00:12:46.392
 The rest of the third gate is
 about where credentials live.
 
 210
-00:12:50.992 --> 00:12:56.131
+00:12:46.392 --> 00:12:51.531
 Keep private keys in Azure Key Vault or
 a hardware module, never on a file share.
 
 211
-00:12:56.131 --> 00:13:00.657
+00:12:51.531 --> 00:12:56.057
 Key Vault renews a certificate
 automatically only when it's self-signed,
 
 212
-00:13:00.657 --> 00:13:04.430
+00:12:56.057 --> 00:12:59.830
 or comes from a partnered
 authority, DigiCert or GlobalSign.
 
 213
-00:13:04.430 --> 00:13:07.957
+00:12:59.830 --> 00:13:03.357
 Certificates from an agency's
 own authority aren't renewed,
 
 214
-00:13:07.957 --> 00:13:10.693
+00:13:03.357 --> 00:13:06.093
 though the vault can
 email before they expire.
 
 215
-00:13:10.693 --> 00:13:12.842
+00:13:06.093 --> 00:13:08.242
 And a renewed certificate in the vault
 
 216
-00:13:12.842 --> 00:13:15.393
+00:13:08.242 --> 00:13:10.793
 doesn't change the app
 registration by itself.
 
 217
-00:13:15.393 --> 00:13:18.529
+00:13:10.793 --> 00:13:13.929
 Microsoft's own procedure
 for SQL Server on Arc
 
 218
-00:13:18.529 --> 00:13:21.442
+00:13:13.929 --> 00:13:16.842
 uploads the new certificate
 as a separate step.
 
 219
-00:13:21.442 --> 00:13:25.780
+00:13:16.842 --> 00:13:21.180
 So automate that upload, or make it
 a named owner's task with a date.
 
 220
-00:13:25.780 --> 00:13:28.043
+00:13:21.180 --> 00:13:23.443
 A client secret is an exception.
 
 221
-00:13:28.043 --> 00:13:30.861
+00:13:23.443 --> 00:13:26.261
 The governance office
 and the CISO approve it,
 
 222
-00:13:30.861 --> 00:13:34.692
+00:13:26.261 --> 00:13:30.092
 it lasts at most six months, and
 it's never renewed automatically.
 
 223
-00:13:34.692 --> 00:13:37.774
+00:13:30.092 --> 00:13:33.174
 A traditional account that
 has to stay gets a long
 
 224
-00:13:37.774 --> 00:13:40.705
+00:13:33.174 --> 00:13:36.105
 random password in the
 vault, an owner and a date.
 
 225
-00:13:40.705 --> 00:13:44.110
+00:13:36.105 --> 00:13:39.510
 And a new federated credential
 is a credential change,
 
 226
-00:13:44.110 --> 00:13:46.810
+00:13:39.510 --> 00:13:42.210
 approved and recorded like any other.
 
 227
-00:13:50.560 --> 00:13:54.314
+00:13:45.960 --> 00:13:49.714
 The workbook's fourth chapter holds
 the policy as a reviewed file,
 
 228
-00:13:54.314 --> 00:13:57.372
+00:13:49.714 --> 00:13:52.772
 compares it with the tenant,
 and plans the difference.
 
 229
-00:13:57.372 --> 00:14:01.922
+00:13:52.772 --> 00:13:57.322
 Against the fictional tenant, the
 diff has six adds and one change.
 
 230
-00:14:01.922 --> 00:14:04.844
+00:13:57.322 --> 00:14:00.244
 The plan has eight writes:
 the default policy,
 
 231
-00:14:04.844 --> 00:14:10.135
+00:14:00.244 --> 00:14:05.535
 one dated exception policy and its assignment,
 and the property lock on five apps.
 
 232
-00:14:10.135 --> 00:14:14.310
+00:14:05.535 --> 00:14:09.710
 Nothing is sent, and the write path
 can't loosen or drop a restriction.
 
 233
-00:14:14.310 --> 00:14:18.297
+00:14:09.710 --> 00:14:13.697
 Then the rotation plan joins Key
 Vault to the app registrations.
 
 234
-00:14:18.297 --> 00:14:23.085
+00:14:13.697 --> 00:14:18.485
 A rotation is raised sixty days before
 expiry, and an owner approves it.
 
 235
-00:14:23.085 --> 00:14:24.885
+00:14:18.485 --> 00:14:20.285
 The vault makes the next version.
 
 236
-00:14:24.885 --> 00:14:27.635
+00:14:20.285 --> 00:14:23.035
 The new certificate goes
 on beside the old one.
 
 237
-00:14:27.635 --> 00:14:30.649
+00:14:23.035 --> 00:14:26.049
 The owner confirms the
 workload signs in with it,
 
 238
-00:14:30.649 --> 00:14:33.210
+00:14:26.049 --> 00:14:28.610
 and seven days later
 the old one comes off.
 
 239
-00:14:33.210 --> 00:14:38.660
+00:14:28.610 --> 00:14:34.060
 Here, one certificate renews in the vault,
 one is attached, and one is removed.
 
 240
-00:14:38.660 --> 00:14:43.410
+00:14:34.060 --> 00:14:38.810
 One app's certificate isn't in the vault
 at all, and three apps still hold secrets.
 
 241
-00:14:43.410 --> 00:14:46.230
+00:14:38.810 --> 00:14:41.630
 Secrets are replaced, not rotated.
 
 242
-00:14:50.030 --> 00:14:54.005
+00:14:45.430 --> 00:14:49.405
 On the federal side, authenticator
 management is the main requirement.
 
 243
-00:14:54.005 --> 00:14:58.993
+00:14:49.405 --> 00:14:54.393
 The evidence is the policy export, the
 kit runs for credentials and secrets,
 
 244
-00:14:58.993 --> 00:15:02.568
+00:14:54.393 --> 00:14:57.968
 in AWS and Oracle Cloud too,
 and the rotation calendar.
 
 245
-00:15:02.568 --> 00:15:05.631
+00:14:57.968 --> 00:15:01.031
 The policy also addresses
 three SCuBA policies:
 
 246
-00:15:05.631 --> 00:15:09.767
+00:15:01.031 --> 00:15:05.167
 no app passwords, and capped
 password and certificate lifetimes.
 
 247
-00:15:09.767 --> 00:15:13.514
+00:15:05.167 --> 00:15:08.914
 They're SHOULD policies in ScubaGear,
 not required configurations,
 
 248
-00:15:13.514 --> 00:15:15.655
+00:15:08.914 --> 00:15:11.055
 and their report is filed with the gate.
 
 249
-00:15:15.655 --> 00:15:18.174
+00:15:11.055 --> 00:15:13.574
 Audit requirements cover
 credential changes,
 
 250
-00:15:18.174 --> 00:15:21.467
+00:15:13.574 --> 00:15:16.867
 so the entries for added
 credentials are logged and reviewed.
 
 251
-00:15:21.467 --> 00:15:24.419
+00:15:16.867 --> 00:15:19.819
 To validate, the credential
 check shows nothing issued
 
 252
-00:15:24.419 --> 00:15:27.306
+00:15:19.819 --> 00:15:22.706
 after the effective date that
 runs longer than the cap.
 
 253
-00:15:27.306 --> 00:15:31.967
+00:15:22.706 --> 00:15:27.367
 Every credential that expires within sixty
 days has an owner and a renewal date.
 
 254
-00:15:31.967 --> 00:15:36.114
+00:15:27.367 --> 00:15:31.514
 The secrets check shows each app still
 on a secret is in a conversion wave,
 
 255
-00:15:36.114 --> 00:15:38.118
+00:15:31.514 --> 00:15:33.518
 or has an exception with an end date.
 
 256
-00:15:38.118 --> 00:15:43.330
+00:15:33.518 --> 00:15:38.730
 And for AWS GovCloud and Oracle Cloud,
 the tenth check shows every access key,
 
 257
-00:15:43.330 --> 00:15:48.046
+00:15:38.730 --> 00:15:43.446
 A P I key, auth token and customer
 secret key under a current exception,
 
 258
-00:15:48.046 --> 00:15:50.776
+00:15:43.446 --> 00:15:46.176
 no Oracle A P I key
 older than ninety days,
 
 259
-00:15:50.776 --> 00:15:55.906
+00:15:46.176 --> 00:15:51.306
 and an imported revocation list for
 every IAM Roles Anywhere trust anchor.
 
 260
-00:15:55.906 --> 00:15:58.269
+00:15:51.306 --> 00:15:53.669
 App management policies are free,
 
 261
-00:15:58.269 --> 00:16:02.067
+00:15:53.669 --> 00:15:57.467
 and their calls list the global
 service, which GCC uses.
 
 262
-00:16:02.067 --> 00:16:04.677
+00:15:57.467 --> 00:16:00.077
 To roll back, give one
 application a policy
 
 263
-00:16:04.677 --> 00:16:08.256
+00:16:00.077 --> 00:16:03.656
 exception with an end date,
 in the exception register.
 
 264
-00:16:12.000 --> 00:16:16.900
+00:16:07.400 --> 00:16:12.300
 To close Part 1, here's what each gate
 leaves behind, and where Part 2 picks it up.
 
 265
-00:16:16.900 --> 00:16:19.836
+00:16:12.300 --> 00:16:15.236
 The first gate leaves
 the record, with owners,
 
 266
-00:16:19.836 --> 00:16:24.200
+00:16:15.236 --> 00:16:19.600
 sponsors and risk, plus the register
 and the SQL Server hand-off.
 
 267
-00:16:24.200 --> 00:16:28.012
+00:16:19.600 --> 00:16:23.412
 Gate four restores a removed
 grant only from that export.
 
 268
-00:16:28.012 --> 00:16:30.237
+00:16:23.412 --> 00:16:25.637
 Gate six runs the orphan rule.
 
 269
-00:16:30.237 --> 00:16:33.523
+00:16:25.637 --> 00:16:28.923
 The second gate leaves a target
 and a date for every row,
 
 270
-00:16:33.523 --> 00:16:37.100
+00:16:28.923 --> 00:16:32.500
 the waves and their rollback,
 and the premium license scope.
 
 271
-00:16:37.100 --> 00:16:39.914
+00:16:32.500 --> 00:16:35.314
 Gate four puts the most
 important single-tenant
 
 272
-00:16:39.914 --> 00:16:42.587
+00:16:35.314 --> 00:16:37.987
 service principals
 under workload policies.
 
 273
-00:16:42.587 --> 00:16:47.050
+00:16:37.987 --> 00:16:42.450
 Gate five converts wave by wave,
 with a thirty-day parallel run.
 
 274
-00:16:47.050 --> 00:16:50.576
+00:16:42.450 --> 00:16:45.976
 The third gate leaves the
 policy, the rotation calendar,
 
 275
-00:16:50.576 --> 00:16:52.875
+00:16:45.976 --> 00:16:48.275
 the exceptions and the SCuBA result.
 
 276
-00:16:52.875 --> 00:16:57.624
+00:16:48.275 --> 00:16:53.024
 Gate five drops a secret only after the
 new credential carries real traffic,
 
 277
-00:16:57.624 --> 00:17:00.338
+00:16:53.024 --> 00:16:55.738
 and gate six checks
 credentials every week.
 
 278
-00:17:00.338 --> 00:17:03.692
+00:16:55.738 --> 00:16:59.092
 To build Part 1's code,
 use the developer workbook,
 
 279
-00:17:03.692 --> 00:17:07.213
+00:16:59.092 --> 00:17:02.613
 Building Non-Person Identity,
 chapters one to four.
 
 280
-00:17:07.213 --> 00:17:09.890
+00:17:02.613 --> 00:17:05.290
 Each has its labs and a narrated tour.

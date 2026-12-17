@@ -1,54 +1,54 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.818
+00:00:00.100 --> 00:00:03.577
 If the boundary says a service
 is out of scope but the landing
 
 2
-00:00:03.818 --> 00:00:07.813
+00:00:03.577 --> 00:00:07.262
 zone lets a team deploy it anyway,
 the boundary is just a document.
 
 3
-00:00:07.813 --> 00:00:11.362
+00:00:07.262 --> 00:00:10.588
 The management group hierarchy
 is where it becomes a control.
 
 4
-00:00:11.362 --> 00:00:14.200
+00:00:10.588 --> 00:00:13.223
 Boundary policy goes on
 an intermediate root,
 
 5
-00:00:14.200 --> 00:00:16.963
+00:00:13.223 --> 00:00:15.788
 and every subscription
 beneath inherits it.
 
 6
-00:00:16.963 --> 00:00:21.957
+00:00:15.788 --> 00:00:20.479
 Keep the tree flat, separate environments
 by subscription so test faces the same
 
 7
-00:00:21.957 --> 00:00:24.865
+00:00:20.479 --> 00:00:23.211
 rules as production, and
 protect the hierarchy
 
 8
-00:00:24.865 --> 00:00:27.474
+00:00:23.211 --> 00:00:25.662
 so new subscriptions
 can't land outside it.
 
 9
-00:00:27.474 --> 00:00:32.331
+00:00:25.662 --> 00:00:30.519
 And deploy it from code: Microsoft's
 accelerators are supported for public Azure,
 
 10
-00:00:32.331 --> 00:00:34.650
+00:00:30.519 --> 00:00:32.838
 where the workbook's landing zone runs.
 
 11
-00:00:34.650 --> 00:00:36.862
+00:00:32.838 --> 00:00:35.180
 Next, the policies themselves.

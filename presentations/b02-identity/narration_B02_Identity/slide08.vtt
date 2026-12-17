@@ -1,68 +1,68 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:04.388
+00:00:00.100 --> 00:00:04.113
 One more thing changes, and users
 will feel it: how they sign in.
 
 2
-00:00:04.388 --> 00:00:11.076
+00:00:04.113 --> 00:00:10.025
 M-22-09 requires phishing-resistant MFA,
 and it names PIV as the simplest route.
 
 3
-00:00:11.076 --> 00:00:13.063
+00:00:10.025 --> 00:00:11.950
 That flips the usual roadmap.
 
 4
-00:00:13.063 --> 00:00:16.174
+00:00:11.950 --> 00:00:14.925
 Older plans saved smart-card
 sign-in for last.
 
 5
-00:00:16.174 --> 00:00:18.915
+00:00:14.925 --> 00:00:17.686
 But federal staff already carry PIV cards,
 
 6
-00:00:18.915 --> 00:00:23.378
+00:00:17.686 --> 00:00:22.182
 so certificate-based authentication
 in Entra ID is the fastest path:
 
 7
-00:00:23.378 --> 00:00:27.763
+00:00:22.182 --> 00:00:26.600
 the credential's already issued,
 and no federation server is needed.
 
 8
-00:00:27.763 --> 00:00:32.569
+00:00:26.600 --> 00:00:31.040
 The book runs four waves: privileged
 accounts first, then card holders, then
 
 9
-00:00:32.569 --> 00:00:38.074
+00:00:31.040 --> 00:00:36.125
 managed Windows devices with Windows Hello,
 and finally everyone else with passkeys.
 
 10
-00:00:38.074 --> 00:00:41.147
+00:00:36.125 --> 00:00:39.011
 Along the way, SMS and
 voice codes go for staff,
 
 11
-00:00:41.147 --> 00:00:45.713
+00:00:39.011 --> 00:00:43.300
 and so do legacy protocols that
 send a password with every request.
 
 12
-00:00:45.713 --> 00:00:50.912
+00:00:43.300 --> 00:00:48.225
 Those are found in the sign-in logs, fixed,
 blocked, and watched for thirty days.
 
 13
-00:00:50.912 --> 00:00:53.418
+00:00:48.225 --> 00:00:50.534
 One thing stays on: password hash sync,
 
 14
-00:00:53.418 --> 00:00:57.313
+00:00:50.534 --> 00:00:53.663
 for leaked-credential
 detection and as a fallback.

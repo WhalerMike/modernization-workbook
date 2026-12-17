@@ -1,67 +1,67 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.437
+00:00:00.100 --> 00:00:01.638
 Here's why this matters.
 
 2
-00:00:01.437 --> 00:00:06.025
+00:00:01.638 --> 00:00:05.834
 Almost every connection begins
 with a DNS query, and in a hybrid,
 
 3
-00:00:06.025 --> 00:00:10.876
+00:00:05.834 --> 00:00:10.325
 multi-cloud agency the answer now
 decides far more than an address.
 
 4
-00:00:10.876 --> 00:00:17.937
+00:00:10.325 --> 00:00:16.725
 NIST's 2026 DNS guide says DNS has become
 a security control, not just a service.
 
 5
-00:00:17.937 --> 00:00:20.169
+00:00:16.725 --> 00:00:18.822
 Chapter 01 names six jobs it now does,
 
 6
-00:00:20.169 --> 00:00:24.483
+00:00:18.822 --> 00:00:22.876
 from publishing private addresses
 for cloud endpoints to anchoring
 
 7
-00:00:24.483 --> 00:00:28.500
+00:00:22.876 --> 00:00:26.650
 certificate checks, because
 revocation endpoints are names too.
 
 8
-00:00:28.500 --> 00:00:34.816
+00:00:26.650 --> 00:00:32.693
 Yet most agencies run DNS on as many
 as six platforms that share no state:
 
 9
-00:00:34.816 --> 00:00:40.062
+00:00:32.693 --> 00:00:37.712
 on-premises, AWS, Azure, Google
 Cloud, Oracle Cloud and VMware.
 
 10
-00:00:40.062 --> 00:00:42.587
+00:00:37.712 --> 00:00:39.924
 The cost shows up on every change.
 
 11
-00:00:42.587 --> 00:00:47.026
+00:00:39.924 --> 00:00:43.998
 A new Azure private endpoint
 can need four more DNS changes,
 
 12
-00:00:47.026 --> 00:00:49.562
+00:00:43.998 --> 00:00:46.325
 on four consoles, in four syntaxes.
 
 13
-00:00:49.562 --> 00:00:52.039
+00:00:46.325 --> 00:00:48.726
 And the forwarding
 rules that connect those
 
 14
-00:00:52.039 --> 00:00:54.450
+00:00:48.726 --> 00:00:51.070
 platforms usually belong
 to no single team.

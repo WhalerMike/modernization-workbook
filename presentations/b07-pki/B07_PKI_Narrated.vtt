@@ -132,80 +132,80 @@ And the rules certificates live
 under are already changing.
 
 28
-00:01:42.800 --> 00:01:47.162
+00:01:42.850 --> 00:01:47.038
 A certificate estate used to be something
 you could leave alone between renewals.
 
 29
-00:01:47.162 --> 00:01:48.850
+00:01:47.038 --> 00:01:48.812
 Three changes have ended that.
 
 30
-00:01:48.850 --> 00:01:53.125
+00:01:48.812 --> 00:01:52.900
 First, public TLS lifetimes are
 shrinking on a fixed schedule.
 
 31
-00:01:53.125 --> 00:01:57.438
+00:01:52.900 --> 00:01:56.757
 The maximum fell to
 200 days in March 2026,
 
 32
-00:01:57.438 --> 00:02:03.400
+00:01:56.757 --> 00:02:02.088
 drops to 100 days in March 2027,
 and to 47 days in March 2029.
 
 33
-00:02:03.400 --> 00:02:07.825
+00:02:02.088 --> 00:02:06.313
 On the book's arithmetic, a thousand
 certificates means about seven
 
 34
-00:02:07.825 --> 00:02:12.013
+00:02:06.313 --> 00:02:10.312
 renewals every working day today,
 and about thirty-one at 47 days.
 
 35
-00:02:12.013 --> 00:02:14.850
+00:02:10.312 --> 00:02:12.844
 Second, the rules for
 mapping certificates to
 
 36
-00:02:14.850 --> 00:02:18.137
+00:02:12.844 --> 00:02:15.775
 accounts changed under
 certificates already in use.
 
 37
-00:02:18.137 --> 00:02:23.300
+00:02:15.775 --> 00:02:20.550
 Domain controllers moved to full
 enforcement in 2025, with no way back.
 
 38
-00:02:23.300 --> 00:02:25.912
+00:02:20.550 --> 00:02:23.175
 Third, the algorithms have a horizon.
 
 39
-00:02:25.912 --> 00:02:32.600
+00:02:23.175 --> 00:02:29.471
 NIST's final transition plan, published
 in October 2026, deprecates RSA, ECDSA
 
 40
-00:02:32.600 --> 00:02:39.601
+00:02:29.471 --> 00:02:36.062
 and EdDSA signatures at every strength
 after 2030, and disallows them after 2035.
 
 41
-00:02:39.601 --> 00:02:42.723
+00:02:36.062 --> 00:02:39.111
 Put together, manual
 renewal can't keep up,
 
 42
-00:02:42.723 --> 00:02:45.938
+00:02:39.111 --> 00:02:42.250
 so the move off AD CS
 runs as its own program.
 
 43
-00:02:45.938 --> 00:02:48.890
+00:02:42.250 --> 00:02:45.400
 First, what does AD CS hold up?
 
 44

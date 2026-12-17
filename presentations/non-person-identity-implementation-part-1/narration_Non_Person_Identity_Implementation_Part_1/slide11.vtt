@@ -1,84 +1,84 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.787
+00:00:00.100 --> 00:00:04.013
 The guide's evidence table maps
 by requirement, not by gate.
 
 2
-00:00:03.787 --> 00:00:06.451
+00:00:04.013 --> 00:00:06.500
 So which rows this gate
 feeds is our reading.
 
 3
-00:00:06.451 --> 00:00:10.698
+00:00:06.500 --> 00:00:10.655
 The decisions set the order that
 authenticator management asks for:
 
 4
-00:00:10.698 --> 00:00:14.425
+00:00:10.655 --> 00:00:14.300
 managed identities and federation
 first, and no new secrets.
 
 5
-00:00:14.425 --> 00:00:19.275
+00:00:14.300 --> 00:00:18.763
 Retire decisions lead to disabled accounts,
 which account management asks for.
 
 6
-00:00:19.275 --> 00:00:21.979
+00:00:18.763 --> 00:00:21.275
 And the fourth phase of
 the workbook's directory
 
 7
-00:00:21.979 --> 00:00:24.413
+00:00:21.275 --> 00:00:23.537
 migration is its gate
 for service accounts.
 
 8
-00:00:24.413 --> 00:00:28.963
+00:00:23.537 --> 00:00:27.950
 To validate, every row in the record
 has a target and a decide-by date.
 
 9
-00:00:28.963 --> 00:00:32.080
+00:00:27.950 --> 00:00:30.828
 The kit check for Active
 Directory accounts shows
 
 10
-00:00:32.080 --> 00:00:34.975
+00:00:30.828 --> 00:00:33.500
 every high-risk one in the
 first wave, or retired.
 
 11
-00:00:34.975 --> 00:00:38.087
+00:00:33.500 --> 00:00:36.288
 The check for secrets lists
 each app that holds one.
 
 12
-00:00:38.087 --> 00:00:42.249
+00:00:36.288 --> 00:00:40.551
 Each has a credential target, or an
 exception that says why it can't move.
 
 13
-00:00:42.249 --> 00:00:48.088
+00:00:40.551 --> 00:00:46.025
 Whether the Workload ID Premium trial is
 offered to a GCC tenant is a lab check.
 
 14
-00:00:48.088 --> 00:00:51.778
+00:00:46.025 --> 00:00:49.431
 The interim path is an account
 kept on Kerberos, islanded,
 
 15
-00:00:51.778 --> 00:00:55.862
+00:00:49.431 --> 00:00:53.200
 with an owner and an end date
 the authorizing official accepts.
 
 16
-00:00:55.862 --> 00:00:57.737
+00:00:53.200 --> 00:00:55.275
 To roll back, re-decide.
 
 17
-00:00:57.737 --> 00:01:00.012
+00:00:55.275 --> 00:00:57.120
 The record keeps the history.

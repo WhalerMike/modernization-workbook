@@ -1,39 +1,39 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:00.950
+00:00:00.100 --> 00:00:01.213
 Which cloud?
 
 2
-00:00:00.950 --> 00:00:02.786
+00:00:01.213 --> 00:00:02.905
 For this estate, a GCC tenant,
 
 3
-00:00:02.786 --> 00:00:07.896
+00:00:02.905 --> 00:00:07.751
 every Graph read and write goes to the
 worldwide endpoint, and the three Graph
 
 4
-00:00:07.896 --> 00:00:13.325
+00:00:07.751 --> 00:00:12.901
 calls this chapter writes with are all
 listed for the global service that GCC uses.
 
 5
-00:00:13.325 --> 00:00:17.668
+00:00:12.901 --> 00:00:17.042
 The code takes the host from its cloud
 table and checks it on every request,
 
 6
-00:00:17.668 --> 00:00:22.225
+00:00:17.042 --> 00:00:21.388
 which matters because Learn's tutorial
 simply hard-codes the worldwide host.
 
 7
-00:00:22.225 --> 00:00:27.328
+00:00:21.388 --> 00:00:26.009
 On the directory side, the disables go only
 to the domain you name, and one detail
 
 8
-00:00:27.328 --> 00:00:32.588
+00:00:26.009 --> 00:00:30.790
 to remember: the disable command won't work
 against a read-only domain controller.

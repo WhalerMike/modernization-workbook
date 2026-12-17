@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.988
+00:00:00.100 --> 00:00:02.212
 Start with what we're actually measuring.
 
 2
-00:00:01.988 --> 00:00:06.036
+00:00:02.212 --> 00:00:05.881
 An app can hold two kinds of
 permission: an application permission,
 
 3
-00:00:06.036 --> 00:00:09.569
+00:00:05.881 --> 00:00:09.126
 which is a role it holds on
 another app's service principal,
 
 4
-00:00:09.569 --> 00:00:14.426
+00:00:09.126 --> 00:00:13.588
 and a delegated permission, which is a
 grant to act for one person or for everyone.
 
 5
-00:00:14.426 --> 00:00:17.926
+00:00:13.588 --> 00:00:17.015
 Learn's way to see what an app
 can reach is to walk every service
 
 6
-00:00:17.926 --> 00:00:22.113
+00:00:17.015 --> 00:00:21.113
 principal's role assignments, paying
 close attention to Microsoft Graph.
 
 7
-00:00:22.113 --> 00:00:26.288
+00:00:21.113 --> 00:00:24.876
 And remember that directory roles
 and mail roles grant access too.
 
 8
-00:00:26.288 --> 00:00:31.327
+00:00:24.876 --> 00:00:29.815
 For this estate, everything goes to the
 worldwide Graph and commercial Azure,
 
 9
-00:00:31.327 --> 00:00:35.263
+00:00:29.815 --> 00:00:33.700
 and every call is listed for the
 global service that G C C uses.

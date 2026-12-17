@@ -1,53 +1,53 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:02.750
+00:00:00.100 --> 00:00:02.800
 An AI system's identity isn't the model.
 
 2
-00:00:02.750 --> 00:00:06.487
+00:00:02.800 --> 00:00:06.500
 It's the software around it,
 sorted by whose token it presents.
 
 3
-00:00:06.487 --> 00:00:10.049
+00:00:06.500 --> 00:00:10.100
 A signed-in user's, so it can
 do everything that user can.
 
 4
-00:00:10.049 --> 00:00:13.003
+00:00:10.100 --> 00:00:12.757
 Its own, as a workload or agent identity,
 
 5
-00:00:13.003 --> 00:00:16.787
+00:00:12.757 --> 00:00:16.162
 where today the only policy
 control is to block it.
 
 6
-00:00:16.787 --> 00:00:19.076
+00:00:16.162 --> 00:00:18.438
 Or no token at all, just a key.
 
 7
-00:00:19.076 --> 00:00:24.837
+00:00:18.438 --> 00:00:24.092
 Microsoft's agent identity platform
 became generally available in April 2026,
 
 8
-00:00:24.837 --> 00:00:29.813
+00:00:24.092 --> 00:00:28.975
 but the agent policies are still
 preview, and G C C has a partial subset.
 
 9
-00:00:29.813 --> 00:00:33.612
+00:00:28.975 --> 00:00:32.550
 And licensing governance for people
 doesn't license it for agents.
 
 10
-00:00:33.612 --> 00:00:37.156
+00:00:32.550 --> 00:00:35.844
 So the CIO budgets the
 licenses, and every capability
 
 11
-00:00:37.156 --> 00:00:41.362
+00:00:35.844 --> 00:00:39.290
 is confirmed in your own cloud
 before anyone plans on it.

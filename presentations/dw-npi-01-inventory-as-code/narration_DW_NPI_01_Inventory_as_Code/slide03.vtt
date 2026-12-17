@@ -1,44 +1,44 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.413
+00:00:00.100 --> 00:00:01.912
 Next, which cloud.
 
 2
-00:00:01.413 --> 00:00:04.644
+00:00:01.912 --> 00:00:04.952
 This estate is a GCC tenant
 with commercial Azure,
 
 3
-00:00:04.644 --> 00:00:07.795
+00:00:04.952 --> 00:00:07.966
 so every host the read
 touches is a worldwide one:
 
 4
-00:00:07.795 --> 00:00:12.838
+00:00:07.966 --> 00:00:12.788
 the worldwide Graph endpoint and the
 commercial Resource Manager endpoint.
 
 5
-00:00:12.838 --> 00:00:18.125
+00:00:12.788 --> 00:00:17.925
 The Graph pages this chapter relies on
 list the global service that GCC uses.
 
 6
-00:00:18.125 --> 00:00:21.533
+00:00:17.925 --> 00:00:21.039
 The code never guesses: you
 name the cloud explicitly,
 
 7
-00:00:21.533 --> 00:00:23.625
+00:00:21.039 --> 00:00:22.950
 and it refuses one it doesn't know.
 
 8
-00:00:23.625 --> 00:00:28.046
+00:00:22.950 --> 00:00:26.796
 The directory reads work the same way,
 going only to the domain you name,
 
 9
-00:00:28.046 --> 00:00:31.900
+00:00:26.796 --> 00:00:29.713
 never to whatever domain the
 machine happens to be in.

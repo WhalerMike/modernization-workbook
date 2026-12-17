@@ -1,60 +1,60 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.536
+00:00:00.100 --> 00:00:03.412
 Whatever option you pick, four
 rules keep split-brain away.
 
 2
-00:00:03.536 --> 00:00:07.466
+00:00:03.412 --> 00:00:07.241
 First, every zone has exactly
 one writable owner, never two,
 
 3
-00:00:07.466 --> 00:00:11.485
+00:00:07.241 --> 00:00:11.200
 and everything else forwards to
 it or holds a read-only copy.
 
 4
-00:00:11.485 --> 00:00:15.686
+00:00:11.200 --> 00:00:15.388
 Decide ownership before you turn
 sync on, because sync overwrites.
 
 5
-00:00:15.686 --> 00:00:18.373
+00:00:15.388 --> 00:00:18.162
 Second, divide the namespace by owner.
 
 6
-00:00:18.373 --> 00:00:22.696
+00:00:18.162 --> 00:00:22.440
 For example, corp dot agency
 dot example lives on the Grid,
 
 7
-00:00:22.696 --> 00:00:26.903
+00:00:22.440 --> 00:00:26.626
 and aws dot corp dot agency
 dot example lives in Route 53.
 
 8
-00:00:26.903 --> 00:00:31.817
+00:00:26.626 --> 00:00:31.558
 Third, DNSSEC keys stay on the Grid
 Master or its hardware security module,
 
 9
-00:00:31.817 --> 00:00:34.789
+00:00:31.558 --> 00:00:34.550
 and validation belongs
 on agency resolvers.
 
 10
-00:00:34.789 --> 00:00:37.505
+00:00:34.550 --> 00:00:37.121
 Fourth, address authority
 stays on the Grid,
 
 11
-00:00:37.505 --> 00:00:41.351
+00:00:37.121 --> 00:00:40.763
 with clouds getting delegated
 blocks so overlaps get caught.
 
 12
-00:00:41.351 --> 00:00:44.040
+00:00:40.763 --> 00:00:43.580
 With those rules in place,
 here's how to choose.

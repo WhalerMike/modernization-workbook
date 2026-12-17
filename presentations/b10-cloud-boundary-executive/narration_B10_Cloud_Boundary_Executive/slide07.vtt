@@ -1,104 +1,104 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.065
+00:00:00.100 --> 00:00:02.795
 Microsoft's own documents
 don't describe GCC
 
 2
-00:00:03.065 --> 00:00:06.162
+00:00:02.795 --> 00:00:05.563
 as a dimmed version of
 the commercial service.
 
 3
-00:00:06.162 --> 00:00:11.262
+00:00:05.563 --> 00:00:10.151
 GCC is the worldwide service, minus
 a published list of exclusions.
 
 4
-00:00:11.262 --> 00:00:15.962
+00:00:10.151 --> 00:00:14.575
 GCC users reach the same network
 endpoints as commercial users.
 
 5
-00:00:15.962 --> 00:00:19.408
+00:00:14.575 --> 00:00:17.500
 And each exclusion is
 published in its own note,
 
 6
-00:00:19.408 --> 00:00:22.676
+00:00:17.500 --> 00:00:20.275
 so each one can be read,
 argued and asked about.
 
 7
-00:00:22.676 --> 00:00:26.675
+00:00:20.275 --> 00:00:23.950
 The largest documented loss is
 the network connectivity layer.
 
 8
-00:00:26.675 --> 00:00:29.854
+00:00:23.950 --> 00:00:26.954
 A commercial tenant gets,
 at no extra license cost,
 
 9
-00:00:29.854 --> 00:00:34.660
+00:00:26.954 --> 00:00:31.497
 a daily network score for each location,
 a view of its egress and front doors,
 
 10
-00:00:34.660 --> 00:00:37.606
+00:00:31.497 --> 00:00:34.281
 insights such as detecting
 TLS interception,
 
 11
-00:00:37.606 --> 00:00:41.250
+00:00:34.281 --> 00:00:37.725
 and performance attributed
 to named network providers.
 
 12
-00:00:41.250 --> 00:00:45.498
+00:00:37.725 --> 00:00:41.973
 An agency choosing between SASE or
 transport providers in a commercial
 
 13
-00:00:45.498 --> 00:00:50.025
+00:00:41.973 --> 00:00:46.500
 tenant gets that comparative evidence
 from Microsoft, in its own admin center.
 
 14
-00:00:50.025 --> 00:00:53.300
+00:00:46.500 --> 00:00:49.362
 The same agency in GCC gets none of it.
 
 15
-00:00:53.300 --> 00:00:56.678
+00:00:49.362 --> 00:00:52.706
 Microsoft's connectivity
 test tool does run in GCC,
 
 16
-00:00:56.678 --> 00:01:00.700
+00:00:52.706 --> 00:00:56.687
 and it closes part of the gap,
 but not the provider comparison.
 
 17
-00:01:00.700 --> 00:01:02.950
+00:00:56.687 --> 00:00:59.013
 So this decision is a budget line.
 
 18
-00:01:02.950 --> 00:01:06.380
+00:00:59.013 --> 00:01:02.472
 Fund the independent measurement
 that replaces that layer,
 
 19
-00:01:06.380 --> 00:01:08.987
+00:01:02.472 --> 00:01:05.101
 before you pick a
 transport or SASE provider.
 
 20
-00:01:08.987 --> 00:01:13.000
+00:01:05.101 --> 00:01:08.875
 That's the sponsor and CIO's call,
 because they fund the platform.
 
 21
-00:01:13.000 --> 00:01:16.475
+00:01:08.875 --> 00:01:12.000
 Next, why a higher
 certification won't fix it.

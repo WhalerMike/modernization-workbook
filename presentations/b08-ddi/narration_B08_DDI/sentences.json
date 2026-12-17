@@ -700,115 +700,115 @@
  ],
  "8": [
   [
-   0.05,
-   4.713,
+   0.1,
+   4.362,
    "Azure private endpoints are the most common source of private-address split-brain."
   ],
   [
-   4.763,
-   6.713,
+   4.412,
+   6.425,
    "When you create one, Azure writes its record into a private zone, and public D N S points into that name."
   ],
   [
-   11.475,
-   4.638,
+   10.838,
+   4.15,
    "You only get the private answer if your query reaches a resolver linked to that zone."
   ],
   [
-   16.113,
+   14.988,
    1.512,
    "So the rule is simple."
   ],
   [
-   17.625,
-   9.175,
+   16.5,
+   8.488,
    "Every origin, whether on-premises, another cloud or the branch, forwards the service's public zone to the Azure D N S Private Resolver."
   ],
   [
-   26.8,
-   1.275,
+   24.988,
+   1.375,
    "Not the private zone."
   ],
   [
-   28.075,
-   6.175,
+   26.363,
+   5.862,
    "And use Microsoft's recommended zone names, because records are generated automatically only for those."
   ],
   [
-   34.25,
-   8.363,
+   32.225,
+   8.113,
    "The Private Resolver is a bridge, not an authority, so you reach it by forwarding, never by delegation, and deploy one per region."
   ],
   [
-   42.612,
-   7.35,
+   40.337,
+   6.425,
    "Addresses need the same discipline, with the enterprise eye-pam as the authority and the clouds reconciled against it."
   ],
   [
-   49.962,
-   2.962,
+   46.763,
+   2.688,
    "Put it together, and you get one governed path."
   ]
  ],
  "13": [
   [
-   0.05,
-   5.175,
+   0.1,
+   4.963,
    "Choose the platform on the evidence it produces for your own boundary, not on a brochure."
   ],
   [
-   5.225,
-   5.975,
+   5.013,
+   5.638,
    "Commercial D D I pricing is quoted per agency, so get every quote on the same assumptions."
   ],
   [
-   11.2,
-   4.562,
+   10.65,
+   4.075,
    "The cloud-native pieces have public prices and show up in every model."
   ],
   [
-   15.762,
-   10.338,
+   14.725,
+   10.113,
    "As one example, a hub with one inbound and one outbound Azure resolver endpoint costs about 362 dollars a month per region, and a second region doubles it."
   ],
   [
-   26.1,
-   4.487,
+   24.837,
+   4.425,
    "Remember that authorization belongs to a specific offering, not a vendor."
   ],
   [
-   30.587,
-   6.825,
+   29.262,
+   6.662,
    "The slide shows which D D I offerings have a fed-ramp authorization and which run inside the agency's own boundary."
   ],
   [
-   37.413,
-   3.237,
+   35.925,
+   3.288,
    "And a Moderate authorization doesn't cover High systems."
   ],
   [
-   40.65,
-   1.863,
+   39.212,
+   1.812,
    "Some risk remains either way."
   ],
   [
-   42.513,
-   3.112,
+   41.025,
+   2.875,
    "Sync lag becomes the new source of divergence."
   ],
   [
-   45.625,
-   4.025,
+   43.9,
+   3.812,
    "A management outage blocks changes, though resolution keeps working."
   ],
   [
-   49.65,
-   5.513,
+   47.712,
+   5.35,
    "And encrypted D N S bypass stays possible where endpoint controls are incomplete."
   ],
   [
-   55.163,
-   1.625,
+   53.062,
+   1.562,
    "So, the decisions."
   ]
  ]
