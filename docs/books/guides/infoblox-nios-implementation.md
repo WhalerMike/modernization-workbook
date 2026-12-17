@@ -9,8 +9,8 @@ date-modified: 2026-10-29
 aliases:
   - /docs/research/infoblox-nios-implementation.html
 review-status: approved
-reviewed-sha256: d8327b7afcb2de04607bdf433a12e188d3c7f57dd7dc4b86f261ce2a6dacce64
-last-reviewed: 2026-11-22
+reviewed-sha256: 65e457a2587ec1c481cc8194066d9c36f6ea61f8819b6da198334e450f9a2f5c
+last-reviewed: 2026-12-16
 ---
 # Implementing Book 08 on Infoblox NIOS {.unnumbered}
 

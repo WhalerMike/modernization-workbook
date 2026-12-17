@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 0ed075113247fb4c97944ecca7ea044f95212599845ef83c3cdf211128938878
-last-reviewed: 2026-12-02
+reviewed-sha256: 9f8b59c4128e13d90d8ef03eebd6386a8035e2f67ec6ff7163678afaebc60275
+last-reviewed: 2026-12-16
 ---
 # Ansible for Configuration Automation
 
