@@ -179,6 +179,12 @@ class NoneTier(unittest.TestCase):
 
 
 class NonSiteTasks(unittest.TestCase):
+    def test_narration_files_select_the_audio_check(self):
+        for path in ("narration.json", "A_Narration_Script.md", "narration_A/durations.json", "narration_A/sentences.json"):
+            self.assertEqual(cc.non_site_tasks(mods(f"presentations/a/{path}"))["narration-audio"], ["presentations/a"], path)
+        self.assertNotIn("narration-audio", cc.non_site_tasks(mods("presentations/a/narration_A/slide01.vtt", "presentations/a/README.md")))
+        self.assertEqual(cc.non_site_tasks(mods("presentations/_build/narrate.py"))["narration-audio"], ["*"])
+
     def test_checker_change_runs_every_deck(self):
         t = cc.non_site_tasks(mods("presentations/_build/a11y_check.py", "presentations/a/A.pptx"))
         self.assertEqual(t["a11y"], ["*"])

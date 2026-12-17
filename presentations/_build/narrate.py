@@ -12,13 +12,6 @@ import re
 import sys
 from pathlib import Path
 
-import edge_tts
-from mutagen.mp3 import MP3
-from pptx import Presentation
-
-DECK = Path(sys.argv[1])
-OUT = DECK.parent / f"narration_{DECK.stem}"
-OUT.mkdir(exist_ok=True)
 VOICE = "en-US-AndrewNeural"
 RATE = "+0%"
 
@@ -136,6 +129,8 @@ def spoken(text: str) -> str:
 
 async def synth(text: str, mp3: Path) -> list:
     """Write one clip; return its sentence timings as [start s, duration s, spoken text] (for captions)."""
+    import edge_tts  # only a recording needs it; audio_check.py reads the rules above without it
+
     sents = []
     with open(mp3, "wb") as f:
         async for ch in edge_tts.Communicate(text, VOICE, rate=RATE, boundary="SentenceBoundary").stream():
@@ -146,21 +141,18 @@ async def synth(text: str, mp3: Path) -> list:
     return sents
 
 
-async def main():
-    timing_file = OUT / "sentences.json"
-    timings = json.loads(timing_file.read_text(encoding="utf-8")) if timing_file.exists() else {}
-    prs = Presentation(DECK)
+def narration(prs, deck: Path) -> list[tuple[int, str, str]]:
+    """(slide, title, text) for each narrated slide: what the voice says, before the spoken-form fixes."""
     introduced = set()
     # Spoken narration written for the deck (narration.json next to it): one entry per narrated slide,
     # {"slide": n, "title": "...", "say": "..."}. When it exists, the voice says that instead of the
     # speaker notes, which keep their full detail for presenters. The title must match the slide's, so
     # a deck rebuilt with slides added or moved fails loudly instead of narrating the wrong slide.
-    spoken_file = DECK.parent / "narration.json"
-    say = {}
+    spoken_file = deck.parent / "narration.json"
+    say, out = {}, []
     if spoken_file.exists():
         for e in json.loads(spoken_file.read_text(encoding="utf-8")):
             say[int(e["slide"])] = e
-    script, durations = [f"# {prs.core_properties.title or DECK.stem} — narration script (practice copy)\n"], {}
     for i, slide in enumerate(prs.slides, 1):
         title = next((sh.text_frame.text for sh in slide.shapes if sh.is_placeholder and sh.placeholder_format.idx == 0 and sh.has_text_frame), None)             or next((sh.text_frame.text for sh in slide.shapes if sh.has_text_frame and sh.text_frame.text.strip()), f"Slide {i}")
         if title.strip() == "Backup":  # executive cut: the backup section is not narrated
@@ -179,8 +171,23 @@ async def main():
         text = name_workbook(text, introduced)
         if title.startswith("More modernizations"):  # teaser: drop the stage direction
             text = re.sub(r"^Leave up during questions.*?\n", "", text).strip()
+        out.append((i, title, text))
+    return out
+
+
+async def main(deck: Path):
+    from mutagen.mp3 import MP3
+    from pptx import Presentation
+
+    out = deck.parent / f"narration_{deck.stem}"
+    out.mkdir(exist_ok=True)
+    timing_file = out / "sentences.json"
+    timings = json.loads(timing_file.read_text(encoding="utf-8")) if timing_file.exists() else {}
+    prs = Presentation(deck)
+    script, durations = [f"# {prs.core_properties.title or deck.stem} — narration script (practice copy)\n"], {}
+    for i, title, text in narration(prs, deck):
         script.append(f"\n## Slide {i} — {title}\n\n{text}\n")
-        mp3 = OUT / f"slide{i:02d}.mp3"
+        mp3 = out / f"slide{i:02d}.mp3"
         # A clip is re-recorded if it is missing, truncated, or has no sentence timings (captions need them).
         if not (mp3.exists() and mp3.stat().st_size > 10000 and str(i) in timings):
             for attempt in range(5):
@@ -200,12 +207,14 @@ async def main():
             timing_file.write_text(json.dumps(timings, indent=1), encoding="utf-8")
         durations[i] = round(MP3(mp3).info.length, 2)
         print(f"slide {i:2d}: {durations[i]:6.1f}s  {title[:60]}")
-    (OUT / "durations.json").write_text(json.dumps(durations, indent=1), encoding="utf-8")
+    (out / "durations.json").write_text(json.dumps(durations, indent=1), encoding="utf-8")
     timings = {k: v for k, v in timings.items() if int(k) in durations}
-    (OUT / "sentences.json").write_text(json.dumps(timings, indent=1), encoding="utf-8")
-    (DECK.parent / f"{DECK.stem}_Narration_Script.md").write_text("".join(script), encoding="utf-8")
+    (out / "sentences.json").write_text(json.dumps(timings, indent=1), encoding="utf-8")
+    (deck.parent / f"{deck.stem}_Narration_Script.md").write_text("".join(script), encoding="utf-8")
     last = max(durations)
     total = sum(v for k, v in durations.items() if k != last)
     print(f"total (without teaser): {total/60:.1f} min; with teaser: {sum(durations.values())/60:.1f} min")
 
-asyncio.run(main())
+
+if __name__ == "__main__":
+    asyncio.run(main(Path(sys.argv[1])))
