@@ -19,6 +19,10 @@ before an MP4 is uploaded:
   - the narrated deck plays exactly those MP3s, and
   - the MP4 is as long as the clips and the slides' pauses add up to.
 
+Slides known to be stale are listed in data/narration-audio-baseline.txt, so the check can run before they're all
+recorded again. A listed slide that is fixed must be taken off the list. --clips-only and --require-built ignore the
+list: nothing on it may be built or uploaded.
+
     python scripts/check_narration_audio.py                          # every deck
     python scripts/check_narration_audio.py presentations/b02-identity ...
     python scripts/check_narration_audio.py --require-built presentations/b02-identity   # before an upload
@@ -37,6 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PRES = ROOT / "presentations"
+BASELINE = ROOT / "data" / "narration-audio-baseline.txt"
 sys.path.insert(0, str(PRES / "_build"))
 
 import narrate  # noqa: E402
@@ -106,6 +111,17 @@ def compare(durations: dict, sentences: dict, script: dict[int, str], written: d
             c = words(written.get(i, ""))
             if c != b:
                 out.append((i, f"narration.json and the script differ: {first_difference(c, b)}"))
+    return out
+
+
+def known_stale(text: str) -> set[tuple[str, int]]:
+    """(deck folder, slide) pairs from the baseline: one "<deck folder> <slide>, <slide>..." line a deck."""
+    out = set()
+    for line in text.splitlines():
+        line = line.split("#")[0].strip()
+        if line:
+            deck, slides = line.split(None, 1)
+            out |= {(deck, int(n)) for n in slides.replace(",", " ").split()}
     return out
 
 
@@ -197,12 +213,22 @@ def main(argv: list[str] | None = None) -> int:
     if args.folders and not recordings:
         print("narration audio: no narration folder in " + ", ".join(str(f) for f in args.folders), file=sys.stderr)
         return 1
-    bad = 0
+    strict = args.clips_only or args.require_built
+    known = known_stale(BASELINE.read_text(encoding="utf-8")) if BASELINE.exists() and not strict else set()
+    bad, held = 0, 0
     for nar in recordings:
+        deck = nar.parent.name
         problems = check(nar, args.require_built, args.clips_only)
-        bad += bool(problems)
-        for slide, text in problems:
-            print(f"{nar.parent.name}{f' slide {slide}' if slide else ''}: {text}")
+        stale = {(deck, slide) for slide, _ in problems}
+        held += len(stale & known)
+        shown = [(slide, text) for slide, text in problems if (deck, slide) not in known]
+        shown += [(slide, "matches its text now: take it off data/narration-audio-baseline.txt")
+                  for d, slide in sorted(known - stale) if d == deck]
+        bad += bool(shown)
+        for slide, text in shown:
+            print(f"{deck}{f' slide {slide}' if slide else ''}: {text}")
+    if held:
+        print(f"narration audio: {held} slide(s) known to be stale are on data/narration-audio-baseline.txt")
     print(f"narration audio: {len(recordings)} deck(s) checked, {bad} with a problem")
     if bad:
         print("Delete the MP3s of the slides named, run narrate.py, captions.py and build_narrated.ps1 again, and export "

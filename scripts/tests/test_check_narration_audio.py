@@ -14,6 +14,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -104,6 +105,22 @@ class Folder(unittest.TestCase):
                 (nar / "durations.json").write_text(json.dumps({"1": length}), encoding="utf-8")
                 with contextlib.redirect_stdout(io.StringIO()):
                     self.assertEqual(ca.main([tmp]), code)
+
+    def test_a_known_stale_slide_passes_until_it_is_fixed_and_never_for_a_build(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            nar, listed = Path(tmp) / "deck-x" / "narration_X", Path(tmp) / "baseline.txt"
+            nar.mkdir(parents=True)
+            listed.write_text("# why\ndeck-x 1, 2\n", encoding="utf-8")
+            self.assertEqual(ca.known_stale(listed.read_text(encoding="utf-8")), {("deck-x", 1), ("deck-x", 2)})
+            listed.write_text("deck-x 1\n", encoding="utf-8")
+            (nar / "sentences.json").write_text(json.dumps(SAID), encoding="utf-8")
+            (nar.parent / "X_Narration_Script.md").write_text(f"# X\n\n## Slide 1 — One\n\n{SCRIPT[1]}\n", encoding="utf-8")
+            with mock.patch.object(ca, "BASELINE", listed), contextlib.redirect_stdout(io.StringIO()):
+                (nar / "durations.json").write_text(json.dumps({"1": 11.0}), encoding="utf-8")
+                self.assertEqual(ca.main([str(nar.parent)]), 0)
+                self.assertEqual(ca.main(["--clips-only", str(nar.parent)]), 1)
+                (nar / "durations.json").write_text(json.dumps({"1": 9.36}), encoding="utf-8")
+                self.assertEqual(ca.main([str(nar.parent)]), 1)
 
     def test_every_deck_in_the_repository_has_the_files_it_needs(self):
         for nar in ca.PRES.glob("*/narration_*/"):

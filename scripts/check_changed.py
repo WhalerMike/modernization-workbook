@@ -293,7 +293,8 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
         m = NARRATION_FILE.fullmatch(p)
         if m:
             add("narration-audio", m.group(1))
-    if any(p in ("scripts/check_narration_audio.py", "presentations/_build/narrate.py") for p in every):
+    if any(p in ("scripts/check_narration_audio.py", "presentations/_build/narrate.py",
+                  "data/narration-audio-baseline.txt") for p in every):
         tasks["narration-audio"] = ["*"]            # the checker or the spoken-form rules changed: every deck
     for p in every:
         parts = p.split("/")
