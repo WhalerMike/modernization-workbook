@@ -361,7 +361,7 @@ The gates are owned in proportion to what they end. The steward clears G0, G1 an
 
 And five constraints bind every phase, from provenance on every change to no rip-and-replace.
 
-The program's detailed master plan sequences 48 milestones over an illustrative 52 weeks, but its cutover ends with AD DS still running. Book 01's own fifty-two-week sequence models a mid-size, clean forest, and large federal estates typically run multi-year. So the decision for the sponsor and CIO, when they accept the plan: budget the AD DS retirement phase on top of the master plan's 52 weeks.`,
+The program's detailed master plan sequences 48 milestones over an illustrative 52 weeks, but its cutover ends with AD DS still running. Book 01's own forty-eight-week sequence models a mid-size, clean forest, and large federal estates typically run multi-year. So the decision for the sponsor and CIO, when they accept the plan: budget the AD DS retirement phase on top of the master plan's 52 weeks.`,
   "Book 00, Chapter 05 — The Program Plan: Phases and Gates (One plan, three altitudes; The constraints every phase obeys; The seven phases and six gates; Mapping the master plan onto the gates; The first five actions, item 1); Chapter 07 — Who Runs the Program (Who decides what).");
 }
 

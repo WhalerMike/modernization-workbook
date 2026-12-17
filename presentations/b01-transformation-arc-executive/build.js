@@ -596,7 +596,7 @@ So before the first production delivery, the authorizing official agrees the cei
     "Executive sponsor; authorizing official", "Gate G0 dated in Phase 0");
   sources(s, "Sources: NIST SP 800-207; Microsoft Learn — block legacy authentication; emergency access accounts; CBA for M-22-09. Book 01, Chapters 09 and 12.");
   narrate(s,
-`The roadmap sequences all of this as an illustrative fifty-two-week program. The weeks are a sequencing model, not a commitment; large federal estates typically run multi-year.
+`The roadmap sequences all of this as an illustrative forty-eight-week program. The weeks are a sequencing model, not a commitment; large federal estates typically run multi-year.
 
 There are seven phases and six gates. Phase 0, pre-flight, stands up the platform host and runs the assessment; G0 is Ready to Plan. Phase 1, foundation, puts the identity primitives in place, including the access baseline and the HR feed; G1 is Foundation Complete. Phase 2 proves the whole pattern on one pilot division, typically IT; G2, Pilot Clean, needs zero drift for a hold period. Phase 3, the longest, rolls out division by division, two or three at a time. Phase 4 retires legacy policy, groups, DNS, DHCP and the last service principal names; G4 is Legacy Quiet. Phase 5, the shortest, retires AD DS. And Phase 6 is steady state.
 

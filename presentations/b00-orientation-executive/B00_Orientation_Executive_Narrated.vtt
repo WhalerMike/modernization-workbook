@@ -710,1067 +710,1067 @@ expectations every later change must meet.
 Next, the phases and gates.
 
 148
-00:10:04.630 --> 00:10:07.962
+00:10:04.680 --> 00:10:08.045
 A plan earns its keep by saying
 what has to be true before
 
 149
-00:10:07.962 --> 00:10:11.005
+00:10:08.045 --> 00:10:11.118
 the next step starts, not by
 putting dates on a chart.
 
 150
-00:10:11.005 --> 00:10:16.087
+00:10:11.118 --> 00:10:15.916
 The workbook's program model sets
 seven phases and six gates: pre-flight,
 
 151
-00:10:16.087 --> 00:10:20.739
+00:10:15.916 --> 00:10:20.354
 foundation, a pilot division,
 general rollout, legacy retirement,
 
 152
-00:10:20.739 --> 00:10:25.993
+00:10:20.354 --> 00:10:25.367
 retirement of AD DS itself, and then
 steady state, which runs indefinitely.
 
 153
-00:10:25.993 --> 00:10:28.681
+00:10:25.367 --> 00:10:27.918
 The gates are owned in
 proportion to what they end.
 
 154
-00:10:28.681 --> 00:10:31.104
+00:10:27.918 --> 00:10:30.301
 The steward clears G0, G1 and G4,
 
 155
-00:10:31.104 --> 00:10:35.467
+00:10:30.301 --> 00:10:34.592
 and co-signs the pilot gate
 with the executive sponsor.
 
 156
-00:10:35.467 --> 00:10:38.517
+00:10:34.592 --> 00:10:37.329
 The sponsor and steering
 committee clear rollout.
 
 157
-00:10:38.517 --> 00:10:42.630
+00:10:37.329 --> 00:10:41.230
 The sponsor and CIO clear
 the retirement of AD DS.
 
 158
-00:10:42.630 --> 00:10:44.155
+00:10:41.230 --> 00:10:42.755
 Here's the budget catch.
 
 159
-00:10:44.155 --> 00:10:50.057
+00:10:42.755 --> 00:10:48.456
 The program's master plan sequences 48
 milestones over an illustrative 52 weeks,
 
 160
-00:10:50.057 --> 00:10:53.317
+00:10:48.456 --> 00:10:51.605
 but its cutover ends with
 AD DS still running.
 
 161
-00:10:53.317 --> 00:10:57.039
-And the workbook's own 52-week
+00:10:51.605 --> 00:10:55.067
+And the workbook's own 48-week
 model assumes a mid-size,
 
 162
-00:10:57.039 --> 00:11:01.354
+00:10:55.067 --> 00:10:59.080
 clean forest; large federal
 estates typically run multi-year.
 
 163
-00:11:01.354 --> 00:11:06.012
+00:10:59.080 --> 00:11:03.671
 So the decision for the sponsor
 and CIO, when they accept the plan:
 
 164
-00:11:06.012 --> 00:11:10.142
+00:11:03.671 --> 00:11:07.742
 budget the AD DS retirement
 phase on top of those 52 weeks.
 
 165
-00:11:10.142 --> 00:11:13.420
+00:11:07.742 --> 00:11:10.980
 Next, the workstreams inside the phases.
 
 166
-00:11:17.170 --> 00:11:23.320
+00:11:14.730 --> 00:11:20.880
 Five workstreams carry the work: identity,
 policy, services, compute and access.
 
 167
-00:11:23.320 --> 00:11:26.054
+00:11:20.880 --> 00:11:23.614
 They run together, because
 finishing one before
 
 168
-00:11:26.054 --> 00:11:28.720
+00:11:23.614 --> 00:11:26.280
 starting the next roughly
 doubles the program.
 
 169
-00:11:28.720 --> 00:11:30.032
+00:11:26.280 --> 00:11:27.592
 They still have an order.
 
 170
-00:11:30.032 --> 00:11:33.495
+00:11:27.592 --> 00:11:31.055
 Identity comes first,
 because policy, access,
 
 171
-00:11:33.495 --> 00:11:37.894
+00:11:31.055 --> 00:11:35.454
 devices and data all decide
 based on who or what is asking.
 
 172
-00:11:37.894 --> 00:11:39.607
+00:11:35.454 --> 00:11:37.167
 Policy follows identity.
 
 173
-00:11:39.607 --> 00:11:43.433
+00:11:37.167 --> 00:11:40.993
 Services, naming and
 addressing, can run in parallel.
 
 174
-00:11:43.433 --> 00:11:46.740
+00:11:40.993 --> 00:11:44.300
 Compute comes mid to late,
 and access comes later,
 
 175
-00:11:46.740 --> 00:11:49.882
+00:11:44.300 --> 00:11:47.442
 because it consumes both
 identity and policy.
 
 176
-00:11:49.882 --> 00:11:54.097
+00:11:47.442 --> 00:11:51.657
 The master plan organized the same
 work as five technology pillars,
 
 177
-00:11:54.097 --> 00:11:57.633
+00:11:51.657 --> 00:11:55.193
 and that left two gaps: nobody
 owned the question of which
 
 178
-00:11:57.633 --> 00:12:01.395
+00:11:55.193 --> 00:11:58.955
 policy surface owns a setting,
 and access had no pillar at all.
 
 179
-00:12:01.395 --> 00:12:05.771
+00:11:58.955 --> 00:12:03.331
 The workbook's program model closes
 them, with a security-engineering
 
 180
-00:12:05.771 --> 00:12:09.845
+00:12:03.331 --> 00:12:07.405
 lead for policy and a joint identity
 and security lead for access.
 
 181
-00:12:09.845 --> 00:12:15.119
+00:12:07.405 --> 00:12:12.679
 Every week lost in assessment or
 attribute design moves every later gate,
 
 182
-00:12:15.119 --> 00:12:19.183
+00:12:12.679 --> 00:12:16.743
 and one dependency never
 relaxes: PKI waits for identity.
 
 183
-00:12:19.183 --> 00:12:25.020
+00:12:16.743 --> 00:12:22.580
 The decision, during Phase 0: name the five
 workstream leads, including those two.
 
 184
-00:12:25.020 --> 00:12:26.970
+00:12:22.580 --> 00:12:24.530
 Next, the projects.
 
 185
-00:12:30.720 --> 00:12:35.914
+00:12:28.280 --> 00:12:33.474
 Seven projects turn the program's most
 common gaps into executable work,
 
 186
-00:12:35.914 --> 00:12:38.770
+00:12:33.474 --> 00:12:36.330
 each with its own sponsor, lead and pilot.
 
 187
-00:12:38.770 --> 00:12:44.254
+00:12:36.330 --> 00:12:41.814
 They cover identity lifecycle, devices,
 network and access, continuous monitoring
 
 188
-00:12:44.254 --> 00:12:49.420
+00:12:41.814 --> 00:12:46.980
 and evidence, privileged access, data
 platforms, and the software supply chain.
 
 189
-00:12:49.420 --> 00:12:51.420
+00:12:46.980 --> 00:12:48.980
 The suggested order matters.
 
 190
-00:12:51.420 --> 00:12:56.702
+00:12:48.980 --> 00:12:54.262
 Identity goes first, because everything
 else consumes its attributes and owners;
 
 191
-00:12:56.702 --> 00:13:01.595
+00:12:54.262 --> 00:12:59.155
 a device project started on unreliable
 attributes produces policy bypass.
 
 192
-00:13:01.595 --> 00:13:06.122
+00:12:59.155 --> 00:13:03.682
 Privileged access is chartered fifth
 but isn't fifth in practice, because the
 
 193
-00:13:06.122 --> 00:13:10.720
+00:13:03.682 --> 00:13:08.280
 Foundation gate already needs emergency
 access accounts vaulted and tested.
 
 194
-00:13:10.720 --> 00:13:14.570
+00:13:08.280 --> 00:13:12.130
 Every charter asks for a working
 pilot, not a finished estate.
 
 195
-00:13:14.570 --> 00:13:17.020
+00:13:12.130 --> 00:13:14.580
 Two rules keep the portfolio coherent.
 
 196
-00:13:17.020 --> 00:13:19.789
+00:13:14.580 --> 00:13:17.349
 No project designates
 a second authoritative
 
 197
-00:13:19.789 --> 00:13:22.345
+00:13:17.349 --> 00:13:19.905
 source for something another project owns.
 
 198
-00:13:22.345 --> 00:13:27.358
+00:13:19.905 --> 00:13:24.918
 And every project emits evidence in the
 shape the monitoring project defines.
 
 199
-00:13:27.358 --> 00:13:30.008
+00:13:24.918 --> 00:13:27.568
 The projects aren't a second
 governance structure.
 
 200
-00:13:30.008 --> 00:13:32.842
+00:13:27.568 --> 00:13:30.402
 No project clears a
 program gate on its own,
 
 201
-00:13:32.842 --> 00:13:35.919
+00:13:30.402 --> 00:13:33.479
 and every project lead
 reports to the steward.
 
 202
-00:13:35.919 --> 00:13:37.860
+00:13:33.479 --> 00:13:35.420
 Next, who decides.
 
 203
-00:13:41.610 --> 00:13:42.635
+00:13:39.170 --> 00:13:40.195
 Who decides?
 
 204
-00:13:42.635 --> 00:13:45.774
+00:13:40.195 --> 00:13:43.334
 The book's advice: name the
 people allowed to say no,
 
 205
-00:13:45.774 --> 00:13:50.598
+00:13:43.334 --> 00:13:48.158
 give each decision one of them, and make
 the repository remember who said yes.
 
 206
-00:13:50.598 --> 00:13:55.352
+00:13:48.158 --> 00:13:52.912
 The executive sponsor, with the CIO,
 owns scope, funding and sequence,
 
 207
-00:13:55.352 --> 00:14:00.022
+00:13:52.912 --> 00:13:57.582
 breaks ties, and decides when
 Active Directory components retire.
 
 208
-00:14:00.022 --> 00:14:04.672
+00:13:57.582 --> 00:14:02.232
 The CISO sets the control requirements
 every target surface must meet.
 
 209
-00:14:04.672 --> 00:14:07.604
+00:14:02.232 --> 00:14:05.164
 The authorizing official
 is the only official
 
 210
-00:14:07.604 --> 00:14:10.160
+00:14:05.164 --> 00:14:07.720
 who can accept security and privacy risk.
 
 211
-00:14:10.160 --> 00:14:14.697
+00:14:07.720 --> 00:14:12.257
 The steward leads the program office
 and owns the plan and the repository.
 
 212
-00:14:14.697 --> 00:14:18.148
+00:14:12.257 --> 00:14:15.708
 HR decides what each
 organizational attribute means.
 
 213
-00:14:18.148 --> 00:14:22.959
+00:14:15.708 --> 00:14:20.519
 And workstream leads own their designs,
 inside the CISO's requirements.
 
 214
-00:14:22.959 --> 00:14:26.035
+00:14:20.519 --> 00:14:23.595
 Federal requirements already
 name some of these people.
 
 215
-00:14:26.035 --> 00:14:30.028
+00:14:23.595 --> 00:14:27.588
 M-22-09 required a zero
 trust implementation lead,
 
 216
-00:14:30.028 --> 00:14:35.097
+00:14:27.588 --> 00:14:32.657
 and M-19-17 requires an agency-wide
 ICAM governance structure.
 
 217
-00:14:35.097 --> 00:14:39.399
+00:14:32.657 --> 00:14:36.959
 So the decision for the sponsor and
 CIO, in Phase 0: name the sponsor,
 
 218
-00:14:39.399 --> 00:14:42.028
+00:14:36.959 --> 00:14:39.588
 the steward and the steering committee,
 
 219
-00:14:42.028 --> 00:14:46.010
+00:14:39.588 --> 00:14:43.570
 and build them from those existing
 roles, not alongside them.
 
 220
-00:14:46.010 --> 00:14:49.830
+00:14:43.570 --> 00:14:47.390
 Next, three decisions the
 plans put on the wrong desk.
 
 221
-00:14:53.580 --> 00:14:56.968
+00:14:51.140 --> 00:14:54.528
 Most of what the program's plans
 said about decisions holds.
 
 222
-00:14:56.968 --> 00:14:58.230
+00:14:54.528 --> 00:14:55.790
 Three items don't.
 
 223
-00:14:58.230 --> 00:14:59.880
+00:14:55.790 --> 00:14:57.440
 Residual risk first.
 
 224
-00:14:59.880 --> 00:15:03.630
+00:14:57.440 --> 00:15:01.190
 The plans let the security lead
 and the steward accept it jointly.
 
 225
-00:15:03.630 --> 00:15:07.980
+00:15:01.190 --> 00:15:05.540
 Under the Risk Management Framework,
 only the authorizing official can.
 
 226
-00:15:07.980 --> 00:15:13.149
+00:15:05.540 --> 00:15:10.709
 The others prepare and recommend, and
 the acceptance carries a justification,
 
 227
-00:15:13.149 --> 00:15:15.693
+00:15:10.709 --> 00:15:13.253
 compensating controls and an end date.
 
 228
-00:15:15.693 --> 00:15:19.820
+00:15:13.253 --> 00:15:17.380
 Second, budget and licenses
 belong to the sponsor and CIO,
 
 229
-00:15:19.820 --> 00:15:23.156
+00:15:17.380 --> 00:15:20.716
 who own funding; the
 steward prepares the case.
 
 230
-00:15:23.156 --> 00:15:28.192
+00:15:20.716 --> 00:15:25.752
 Third, the master plan made the steward
 the sole signatory at every gate.
 
 231
-00:15:28.192 --> 00:15:32.267
+00:15:25.752 --> 00:15:29.827
 The workbook's program model spreads
 the gates across the steward,
 
 232
-00:15:32.267 --> 00:15:35.156
+00:15:29.827 --> 00:15:32.716
 the sponsor, the steering
 committee and the CIO.
 
 233
-00:15:35.156 --> 00:15:37.793
+00:15:32.716 --> 00:15:35.353
 A few separations keep
 the governance honest.
 
 234
-00:15:37.793 --> 00:15:42.305
+00:15:35.353 --> 00:15:39.865
 The authorizing official is a government
 official, and the decision can't
 
 235
-00:15:42.305 --> 00:15:46.818
+00:15:39.865 --> 00:15:44.378
 be delegated: contractors can prepare
 a risk acceptance, but can't sign one.
 
 236
-00:15:46.818 --> 00:15:49.543
+00:15:44.378 --> 00:15:47.103
 And requesters don't
 approve their own changes.
 
 237
-00:15:49.543 --> 00:15:52.894
+00:15:47.103 --> 00:15:50.454
 So from G0 onward, every
 risk acceptance comes from
 
 238
-00:15:52.894 --> 00:15:56.405
+00:15:50.454 --> 00:15:53.965
 the authorizing official in
 writing, with an end date.
 
 239
-00:15:56.405 --> 00:15:59.060
+00:15:53.965 --> 00:15:56.620
 Next, the people and the rhythm.
 
 240
-00:16:02.810 --> 00:16:03.835
+00:16:00.370 --> 00:16:01.395
 Who does the work?
 
 241
-00:16:03.835 --> 00:16:08.193
+00:16:01.395 --> 00:16:05.753
 The master plan estimated the program
 office and workstreams at about
 
 242
-00:16:08.193 --> 00:16:12.698
+00:16:05.753 --> 00:16:10.258
 five and a half full-time equivalents
 for an illustrative 52-week program.
 
 243
-00:16:12.698 --> 00:16:15.410
+00:16:10.258 --> 00:16:12.970
 It's a planning model,
 not a staffing standard.
 
 244
-00:16:15.410 --> 00:16:18.579
+00:16:12.970 --> 00:16:16.139
 What matters more is what
 the estimate leaves out:
 
 245
-00:16:18.579 --> 00:16:22.057
+00:16:16.139 --> 00:16:19.617
 application owners for every
 application that moves,
 
 246
-00:16:22.057 --> 00:16:26.848
+00:16:19.617 --> 00:16:24.408
 help desk capacity for every wave, HR
 and contractor-source owners, records
 
 247
-00:16:26.848 --> 00:16:31.872
+00:16:24.408 --> 00:16:29.432
 and privacy, and the CISO's and authorizing
 official's time for risk decisions.
 
 248
-00:16:31.872 --> 00:16:35.750
+00:16:29.432 --> 00:16:33.310
 The program can't run without them,
 so budget for them explicitly,
 
 249
-00:16:35.750 --> 00:16:38.311
+00:16:33.310 --> 00:16:35.871
 and cross-train two people per workstream.
 
 250
-00:16:38.311 --> 00:16:39.735
+00:16:35.871 --> 00:16:37.295
 The rhythm is simple.
 
 251
-00:16:39.735 --> 00:16:43.923
+00:16:37.295 --> 00:16:41.483
 A weekly report rates each
 workstream green, yellow or red.
 
 252
-00:16:43.923 --> 00:16:49.365
+00:16:41.483 --> 00:16:46.925
 The steering committee meets every two
 weeks, gate readiness is reviewed monthly,
 
 253
-00:16:49.365 --> 00:16:52.886
+00:16:46.925 --> 00:16:50.446
 and each gate review ends in
 go, no-go or conditional go.
 
 254
-00:16:52.886 --> 00:16:56.823
+00:16:50.446 --> 00:16:54.383
 Two consecutive red weeks for
 any workstream go to the sponsor.
 
 255
-00:16:56.823 --> 00:17:02.151
+00:16:54.383 --> 00:16:59.711
 The decision for the sponsor and CIO: put
 those people in the Phase 0 business case,
 
 256
-00:17:02.151 --> 00:17:06.685
+00:16:59.711 --> 00:17:04.245
 alongside the licenses, and approve
 the budget before design begins.
 
 257
-00:17:06.685 --> 00:17:09.110
+00:17:04.245 --> 00:17:06.670
 Now, how the program runs.
 
 258
-00:17:12.860 --> 00:17:17.198
+00:17:10.420 --> 00:17:14.758
 It starts with pre-flight, and one
 rule: assessment before action.
 
 259
-00:17:17.198 --> 00:17:21.860
+00:17:14.758 --> 00:17:19.420
 No migration work starts until the
 whole forest is inventoried, classified
 
 260
-00:17:21.860 --> 00:17:26.448
+00:17:19.420 --> 00:17:24.008
 and committed to the repository, and
 every plan is generated from that data.
 
 261
-00:17:26.448 --> 00:17:31.076
+00:17:24.008 --> 00:17:28.636
 First, the program builds the place
 where every decision gets written down:
 
 262
-00:17:31.076 --> 00:17:34.660
+00:17:28.636 --> 00:17:32.220
 a platform host with one
 authoritative, protected writer.
 
 263
-00:17:34.660 --> 00:17:38.274
+00:17:32.220 --> 00:17:35.834
 It's a Tier 0 system, and a
 branch protection the steward
 
 264
-00:17:38.274 --> 00:17:41.647
+00:17:35.834 --> 00:17:39.207
 can quietly override is a
 convention, not a control.
 
 265
-00:17:41.647 --> 00:17:44.360
+00:17:39.207 --> 00:17:41.920
 Then it reads the estate, read-only first,
 
 266
-00:17:44.360 --> 00:17:50.034
+00:17:41.920 --> 00:17:47.594
 and the phase delivers twenty-three artifacts,
 fifteen of them committed before G0.
 
 267
-00:17:50.034 --> 00:17:54.015
+00:17:47.594 --> 00:17:51.575
 G0 has three conditions: the
 platform host is operational,
 
 268
-00:17:54.015 --> 00:17:58.410
+00:17:51.575 --> 00:17:55.970
 the assessment is committed, and
 no priority-one finding is open.
 
 269
-00:17:58.410 --> 00:18:01.330
+00:17:55.970 --> 00:17:58.890
 Every finding is classed Critical, High,
 
 270
-00:18:01.330 --> 00:18:05.135
+00:17:58.890 --> 00:18:02.695
 Medium or Low, and each class
 has a gate that closes it.
 
 271
-00:18:05.135 --> 00:18:07.660
+00:18:02.695 --> 00:18:05.220
 The decision point is
 the Critical finding.
 
 272
-00:18:07.660 --> 00:18:13.081
+00:18:05.220 --> 00:18:10.641
 It's remediated before G0, or formally
 accepted by the authorizing official,
 
 273
-00:18:13.081 --> 00:18:15.835
+00:18:10.641 --> 00:18:13.395
 and the steward clears G0 on that basis.
 
 274
-00:18:15.835 --> 00:18:18.390
+00:18:13.395 --> 00:18:15.950
 Next, foundation and pilot.
 
 275
-00:18:22.140 --> 00:18:28.362
+00:18:19.700 --> 00:18:25.922
 Phase 1, Foundation, generates the plans
 from the committed assessment and designs
 
 276
-00:18:28.362 --> 00:18:32.240
+00:18:25.922 --> 00:18:29.800
 every surface from them:
 attributes, dynamic groups,
 
 277
-00:18:32.240 --> 00:18:36.027
+00:18:29.800 --> 00:18:33.587
 Intune policy, Conditional
 Access, sync, DNS and PKI.
 
 278
-00:18:36.027 --> 00:18:40.453
+00:18:33.587 --> 00:18:38.013
 One planning note: group processing
 is planned in hours, not minutes.
 
 279
-00:18:40.453 --> 00:18:43.739
+00:18:38.013 --> 00:18:41.299
 The steward clears G1 when
 the designs are approved,
 
 280
-00:18:43.739 --> 00:18:48.784
+00:18:41.299 --> 00:18:46.344
 the baseline Conditional Access policies
 are enforced after at least a week in
 
 281
-00:18:48.784 --> 00:18:52.987
+00:18:46.344 --> 00:18:50.547
 report-only, the emergency access
 accounts are vaulted and tested,
 
 282
-00:18:52.987 --> 00:18:56.503
+00:18:50.547 --> 00:18:54.063
 the HR feed is live, and every
 High finding is remediated.
 
 283
-00:18:56.503 --> 00:18:59.779
+00:18:54.063 --> 00:18:57.339
 Phase 2 proves the whole
 pattern on real people:
 
 284
-00:18:59.779 --> 00:19:03.978
+00:18:57.339 --> 00:19:01.538
 one division, typically IT,
 which tolerates disruption best.
 
 285
-00:19:03.978 --> 00:19:08.903
+00:19:01.538 --> 00:19:06.463
 It's measured against eight criteria,
 from sign-in success to help desk volume.
 
 286
-00:19:08.903 --> 00:19:12.580
+00:19:06.463 --> 00:19:10.140
 Set the thresholds in the decision
 log before the pilot opens,
 
 287
-00:19:12.580 --> 00:19:15.464
+00:19:10.140 --> 00:19:13.024
 and judge them from the
 systems, not from opinion.
 
 288
-00:19:15.464 --> 00:19:17.802
+00:19:13.024 --> 00:19:15.362
 Every surface has a rollback trigger.
 
 289
-00:19:17.802 --> 00:19:23.310
+00:19:15.362 --> 00:19:20.870
 G2 is signed jointly by the steward and
 the executive sponsor: zero drift for the
 
 290
-00:19:23.310 --> 00:19:28.902
+00:19:20.870 --> 00:19:26.462
 agreed hold period, every criterion met,
 and no hybrid-joined PC without a cut date.
 
 291
-00:19:28.902 --> 00:19:31.490
+00:19:26.462 --> 00:19:29.050
 Next, rollout and retirement.
 
 292
-00:19:35.240 --> 00:19:40.444
+00:19:32.800 --> 00:19:38.004
 Phase 3 repeats the proven pattern in
 waves until every division has moved,
 
 293
-00:19:40.444 --> 00:19:43.465
+00:19:38.004 --> 00:19:41.025
 usually by region,
 lowest-risk region first.
 
 294
-00:19:43.465 --> 00:19:46.390
+00:19:41.025 --> 00:19:43.950
 Group Policy links stay
 in place during a wave,
 
 295
-00:19:46.390 --> 00:19:49.853
+00:19:43.950 --> 00:19:47.413
 and come off only after seven
 days of clean compliance.
 
 296
-00:19:49.853 --> 00:19:52.729
+00:19:47.413 --> 00:19:50.289
 The sponsor and steering
 committee clear G3
 
 297
-00:19:52.729 --> 00:19:55.839
+00:19:50.289 --> 00:19:53.399
 when every division has
 passed its own exit gate.
 
 298
-00:19:55.839 --> 00:19:59.965
+00:19:53.399 --> 00:19:57.525
 Then the work changes character:
 these phases take old things away.
 
 299
-00:19:59.965 --> 00:20:06.033
+00:19:57.525 --> 00:20:03.593
 Phase 4 retires legacy pieces such as AD
 FS, DNS forwarders, Group Policy links and
 
 300
-00:20:06.033 --> 00:20:12.102
+00:20:03.593 --> 00:20:09.662
 legacy servers, each through its own plan,
 and only while its rollback still works.
 
 301
-00:20:12.102 --> 00:20:14.028
+00:20:09.662 --> 00:20:11.588
 The steward clears G4.
 
 302
-00:20:14.028 --> 00:20:18.799
+00:20:11.588 --> 00:20:16.359
 Phase 5 retires AD DS itself, which
 the master plan never reached,
 
 303
-00:20:18.799 --> 00:20:23.390
+00:20:16.359 --> 00:20:20.950
 or reduces it to a documented
 Kerberos island with an end date.
 
 304
-00:20:23.390 --> 00:20:25.378
+00:20:20.950 --> 00:20:22.938
 Two steps are easy to forget.
 
 305
-00:20:25.378 --> 00:20:27.215
+00:20:22.938 --> 00:20:24.775
 Records come before hardware.
 
 306
-00:20:27.215 --> 00:20:31.305
+00:20:24.775 --> 00:20:28.865
 And because domain controllers
 store every account's password hash,
 
 307
-00:20:31.305 --> 00:20:34.103
+00:20:28.865 --> 00:20:31.663
 retired hosts and their
 storage are sanitized.
 
 308
-00:20:34.103 --> 00:20:39.129
+00:20:31.663 --> 00:20:36.689
 The sponsor and CIO clear G5, and
 decide when each component retires,
 
 309
-00:20:39.129 --> 00:20:42.090
+00:20:36.689 --> 00:20:39.650
 after the records officer is consulted.
 
 310
-00:20:42.090 --> 00:20:44.130
+00:20:39.650 --> 00:20:41.690
 Next, steady state.
 
 311
-00:20:47.880 --> 00:20:51.217
+00:20:45.440 --> 00:20:48.777
 Phase 6, steady state, has no exit gate.
 
 312
-00:20:51.217 --> 00:20:56.206
+00:20:48.777 --> 00:20:53.766
 The modernized estate runs under continuous
 governance: drift detection daily,
 
 313
-00:20:56.206 --> 00:20:59.333
+00:20:53.766 --> 00:20:56.893
 reassessment weekly, a
 monthly compliance report,
 
 314
-00:20:59.333 --> 00:21:03.130
+00:20:56.893 --> 00:21:00.690
 quarterly access reviews and
 an annual architecture review.
 
 315
-00:21:03.130 --> 00:21:08.042
+00:21:00.690 --> 00:21:05.602
 The finish line is zero drift findings
 and signed evidence flowing to the SIEM.
 
 316
-00:21:08.042 --> 00:21:11.879
+00:21:05.602 --> 00:21:09.439
 Every finding gets a severity,
 and every severity a clock.
 
 317
-00:21:11.879 --> 00:21:14.916
+00:21:09.439 --> 00:21:12.476
 The master plan's defaults
 run from four hours for
 
 318
-00:21:14.916 --> 00:21:17.730
+00:21:12.476 --> 00:21:15.290
 a Critical finding to
 thirty days for a Low one.
 
 319
-00:21:17.730 --> 00:21:22.840
+00:21:15.290 --> 00:21:20.400
 The agency sets its own values; what the
 program insists on is that there are some,
 
 320
-00:21:22.840 --> 00:21:26.943
+00:21:20.400 --> 00:21:24.503
 written into its continuous
 monitoring strategy and measured.
 
 321
-00:21:26.943 --> 00:21:28.942
+00:21:24.503 --> 00:21:26.502
 Success is measured twice.
 
 322
-00:21:28.942 --> 00:21:31.855
+00:21:26.502 --> 00:21:29.415
 Delivery measures turn green gate by gate.
 
 323
-00:21:31.855 --> 00:21:36.167
+00:21:29.415 --> 00:21:33.727
 Outcome measures are what operations
 keeps green after the project ends.
 
 324
-00:21:36.167 --> 00:21:39.386
+00:21:33.727 --> 00:21:36.946
 A program can meet every
 delivery measure and still
 
 325
-00:21:39.386 --> 00:21:42.305
+00:21:36.946 --> 00:21:39.865
 fail if the outcomes drift
 once the team leaves.
 
 326
-00:21:42.305 --> 00:21:44.818
+00:21:39.865 --> 00:21:42.378
 That's why the handover
 is part of the scorecard.
 
 327
-00:21:44.818 --> 00:21:49.400
+00:21:42.378 --> 00:21:46.960
 Before the team leaves, the steward
 records who owns the repository,
 
 328
-00:21:49.400 --> 00:21:52.592
+00:21:46.960 --> 00:21:50.152
 each drift class, each
 severity and each review.
 
 329
-00:21:52.592 --> 00:21:54.420
+00:21:50.152 --> 00:21:51.980
 Next, the risks.
 
 330
-00:21:58.170 --> 00:22:03.032
+00:21:55.730 --> 00:22:00.592
 The risk register names what can sink the
 program, starting with five program risks.
 
 331
-00:22:03.032 --> 00:22:05.032
+00:22:00.592 --> 00:22:02.592
 Hidden dependencies get missed,
 
 332
-00:22:05.032 --> 00:22:09.032
+00:22:02.592 --> 00:22:06.592
 so a structured assessment and
 the pilot surface unknowns early.
 
 333
-00:22:09.032 --> 00:22:11.349
+00:22:06.592 --> 00:22:08.909
 Competing sources of truth persist,
 
 334
-00:22:11.349 --> 00:22:14.670
+00:22:08.909 --> 00:22:12.230
 so each object class gets
 one authoritative origin.
 
 335
-00:22:14.670 --> 00:22:18.059
+00:22:12.230 --> 00:22:15.619
 The organization resists
 making authority explicit,
 
 336
-00:22:18.059 --> 00:22:20.695
+00:22:15.619 --> 00:22:18.255
 so decision rights get
 one decider per row.
 
 337
-00:22:20.695 --> 00:22:25.122
+00:22:18.255 --> 00:22:22.682
 And tooling leads the design, which
 is why the target model comes first:
 
 338
-00:22:25.122 --> 00:22:28.557
+00:22:22.682 --> 00:22:26.117
 tools bought first automate
 the old ambiguity faster.
 
 339
-00:22:28.557 --> 00:22:33.558
+00:22:26.117 --> 00:22:31.118
 Beneath them sit twenty-five delivery risks,
 and a few deserve executive attention.
 
 340
-00:22:33.558 --> 00:22:38.903
+00:22:31.118 --> 00:22:36.463
 Legacy applications that depend on NTLM
 can't be evaluated by Conditional Access,
 
 341
-00:22:38.903 --> 00:22:43.620
+00:22:36.463 --> 00:22:41.180
 so each dependency becomes a finding
 with an owner and a dated exception.
 
 342
-00:22:43.620 --> 00:22:46.680
+00:22:41.180 --> 00:22:44.240
 Strong certificate mapping
 isn't a future risk:
 
 343
-00:22:46.680 --> 00:22:49.270
+00:22:44.240 --> 00:22:46.830
 domain controllers already enforce it.
 
 344
-00:22:49.270 --> 00:22:52.095
+00:22:46.830 --> 00:22:49.655
 And governance can decay
 once the team leaves.
 
 345
-00:22:52.095 --> 00:22:56.227
+00:22:49.655 --> 00:22:53.787
 The register doesn't satisfy a
 control, but it tells the agency
 
 346
-00:22:56.227 --> 00:23:00.683
+00:22:53.787 --> 00:22:58.243
 when to update its security plan
 and risk assessment: at every gate.
 
 347
-00:23:00.683 --> 00:23:04.978
+00:22:58.243 --> 00:23:02.538
 The authorizing official accepts
 residual risk, and security risk
 
 348
-00:23:04.978 --> 00:23:09.120
+00:23:02.538 --> 00:23:06.680
 left open past a gate becomes a
 plan of action and milestones item.
 
 349
-00:23:09.120 --> 00:23:12.080
+00:23:06.680 --> 00:23:09.640
 Finally, the decisions in one place.
 
 350
-00:23:15.830 --> 00:23:18.530
+00:23:13.390 --> 00:23:16.090
 So, the decisions, with their owners.
 
 351
-00:23:18.530 --> 00:23:22.106
+00:23:16.090 --> 00:23:19.666
 The executive sponsor charters
 the program as governance
 
 352
-00:23:22.106 --> 00:23:25.755
+00:23:19.666 --> 00:23:23.315
 reconstruction and signs the
 charter as Phase 0's entry work.
 
 353
-00:23:25.755 --> 00:23:31.207
+00:23:23.315 --> 00:23:28.767
 The sponsor and CIO fund one sequenced
 program, with the AD DS retirement phase
 
 354
-00:23:31.207 --> 00:23:36.743
+00:23:28.767 --> 00:23:34.303
 and the people beyond the core team in
 the budget, approved before design begins.
 
 355
-00:23:36.743 --> 00:23:40.282
+00:23:34.303 --> 00:23:37.842
 And they build the steward and
 steering committee from the
 
 356
-00:23:40.282 --> 00:23:44.255
+00:23:37.842 --> 00:23:41.815
 zero trust lead and ICAM governance
 body the agency already has.
 
 357
-00:23:44.255 --> 00:23:47.782
+00:23:41.815 --> 00:23:45.342
 The CISO's office confirms
 the M-26-14 dates,
 
 358
-00:23:47.782 --> 00:23:53.955
+00:23:45.342 --> 00:23:51.515
 starting with the Agency Logging Plan,
 due November 18 by the program's count.
 
 359
-00:23:53.955 --> 00:23:59.329
+00:23:51.515 --> 00:23:56.889
 The authorizing official decides whether
 anything runs past end of support,
 
 360
-00:23:59.329 --> 00:24:03.780
+00:23:56.889 --> 00:24:01.340
 including any Windows Server 2016
 server left after January 12.
 
 361
-00:24:03.780 --> 00:24:08.290
+00:24:01.340 --> 00:24:05.850
 The steward sets the evidence
 expectations before the first change,
 
 362
-00:24:08.290 --> 00:24:12.562
+00:24:05.850 --> 00:24:10.122
 clears G0 only when every Critical
 finding is closed or accepted,
 
 363
-00:24:12.562 --> 00:24:16.993
+00:24:10.122 --> 00:24:14.553
 and, with the sponsor, records the
 pilot's thresholds before it opens.
 
 364
-00:24:16.993 --> 00:24:20.267
+00:24:14.553 --> 00:24:17.827
 And the steward records the
 handover before the team leaves.
 
 365
-00:24:20.267 --> 00:24:21.917
+00:24:17.827 --> 00:24:19.477
 None of these is a purchase.
 
 366
-00:24:21.917 --> 00:24:24.911
+00:24:19.477 --> 00:24:22.471
 The estate's governance
 was never written down,
 
 367
-00:24:24.911 --> 00:24:29.362
+00:24:22.471 --> 00:24:26.922
 the dates that bind it now belong to
 others, and the only way to meet them
 
 368
-00:24:29.362 --> 00:24:34.580
+00:24:26.922 --> 00:24:32.140
 without losing that governance is to recover
 it deliberately, once, in one program.
 
 369
-00:24:34.580 --> 00:24:35.410
+00:24:32.140 --> 00:24:32.970
 Thank you.
