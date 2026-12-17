@@ -182,3 +182,12 @@ New subsection "Remote networks to a security service edge". Microsoft Learn pag
 | Claim | Where | Verdict | Source |
 |---|---|---|---|
 | Microsoft 365 GCC's FedRAMP package is MSO365MTA, FedRAMP Certified, Class D, certification date October 19, 2026, 99 authorizations; the Class C package MSO365MT is no longer listed | Every sentence and footnote that named MSO365MT at Class C | corrected | FedRAMP Marketplace `products.json`, `last_change` 2026-12-10T05:01:55Z (MSO365MTA record, `event_log` ending "Status changed from FedRAMP In Process to FedRAMP Certified" on 2026-10-19; no MSO365MT record); <https://www.fedramp.gov/marketplace/products/MSO365MT/> returns 404 and <https://www.fedramp.gov/marketplace/products/MSO365MTA/> returns 200; Microsoft Learn, "FedRAMP" (updated Nov 16, 2026): "Microsoft 365 U.S. Government (GCC and GCCH) have FedRAMP Class D Certifications" |
+
+## CIS IIS benchmark, re-checked December 16, 2026
+
+| Claim | Verdict | Source |
+|---|---|---|
+| CIS lists a Microsoft IIS 10 Benchmark, version 1.2.1 | corrected (the page said CIS no longer listed one, which was true on November 9, 2026) | CIS Benchmarks list and <https://www.cisecurity.org/benchmark/microsoft_iis>, both read December 16, 2026 |
+| The workbook recommends the IIS STIGs | unchanged: the editor's decision of November 9, 2026, confirmed December 16, 2026 although its first reason, that CIS listed no IIS benchmark, no longer holds | Editor's decision: asked "Do you want to keep the IIS STIGs as the recommended IIS baseline?", the editor answered "Yes to all" |
+
+The workbook owner approved the correction on December 16, 2026 ("Yes to all").
