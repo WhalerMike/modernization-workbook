@@ -1,65 +1,65 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.438
+00:00:00.100 --> 00:00:03.575
 Now the assurance evidence,
 checked on October twenty-second.
 
 2
-00:00:03.438 --> 00:00:08.930
+00:00:03.575 --> 00:00:08.504
 There's no C I S Benchmark for NIOS, so
 the hardening baseline is the agency's
 
 3
-00:00:08.930 --> 00:00:14.151
+00:00:08.504 --> 00:00:13.238
 own settings, drawn from NIST's DNS
 guide and Infoblox's documentation.
 
 4
-00:00:14.151 --> 00:00:19.540
+00:00:13.238 --> 00:00:18.185
 Infoblox does have two current STIGs,
 which neither BlueCat nor EfficientIP has;
 
 5
-00:00:19.540 --> 00:00:22.275
-they're High only, but
-useful cross-checks.
+00:00:18.185 --> 00:00:22.763
+they're useful cross-checks, and an agency
+can choose one as its DNS baseline.
 
 6
-00:00:22.275 --> 00:00:26.437
+00:00:22.763 --> 00:00:26.462
 FIPS 140 is the weak spot,
 so let's say it plainly.
 
 7
-00:00:26.437 --> 00:00:29.126
+00:00:26.462 --> 00:00:29.074
 Infoblox has no active certificate today.
 
 8
-00:00:29.126 --> 00:00:35.853
+00:00:29.074 --> 00:00:35.474
 Its FIPS 140-2 certificates moved to the
 historical list with the September 21,
 
 9
-00:00:35.853 --> 00:00:41.650
+00:00:35.474 --> 00:00:40.987
 2026 sunset, and four FIPS 140-3
 submissions are still in NIST's queue.
 
 10
-00:00:41.650 --> 00:00:47.512
+00:00:40.987 --> 00:00:46.387
 There's no current NIAP certificate
 either, with NIOS 9.0 in evaluation.
 
 11
-00:00:47.512 --> 00:00:52.195
+00:00:46.387 --> 00:00:50.858
 And a note on NIST's DNS deployment guide:
 it's the best practical guide we have,
 
 12
-00:00:52.195 --> 00:00:55.391
+00:00:50.858 --> 00:00:53.909
 but two of its three authors
 are Infoblox employees,
 
 13
-00:00:55.391 --> 00:01:00.201
+00:00:53.909 --> 00:00:58.030
 so disclose that whenever you cite
 it in support of choosing Infoblox.

@@ -263,21 +263,21 @@ That's the decision with the nearest date. The CISO decides how the Agency Loggi
   leftTable(s, ["#", "Required action", "Deadline"],
     acts.map((r, i) => [bold(r[0]), { text: r[1], options: { bold: i >= 2 && i <= 4, color: i >= 2 && i <= 4 ? HEX.navy : HEX.ink } }, { text: r[2] }]),
     [0.5, 3.6, 2.8], [0.42, 0.53, 0.53, 0.53, 0.53, 0.53, 0.53], 13);
-  sideBox(s, "Scope", "FaListCheck", HEX.teal, HEX.tealTint, "Scope and the 50 policies", [
-    "50 mandatory Microsoft 365 policies; Entra ID: 20 of 34",
+  sideBox(s, "Scope", "FaListCheck", HEX.teal, HEX.tealTint, "Scope and the 56 policies", [
+    "56 mandatory Microsoft 365 policies; Entra ID: 22 of 34",
     "SaaS only: Azure subscriptions and on-premises AD are out",
     "Google Workspace: inventory Nov 2, 2026; tools and policies Dec 1",
     "Actions 3 to 5 are architecture; the rest take days",
   ]);
   decision(s, "Inventory every Google Workspace tenant, and measure compliance by mandatory policies held and deviations owned, not by reports filed",
     "CISO", "Workspace inventory by November 2, 2026");
-  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024); Required Configurations page; Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines. Book 11, Chapters 04 and 07.");
+  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024); Required Configurations page (updated December 11, 2026); BOD 25-01 Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines. Book 11, Chapters 04 and 07.");
   narrate(s,
 `BOD 25-01 is narrower and more concrete. CISA issued it on December 17, 2024. It binds federal civilian agencies, for every production cloud tenant of a product with a finalized SCuBA baseline.
 
 It has six required actions. Inventory the in-scope tenants, by February 21, 2025, and every year in the first quarter. Deploy the SCuBA assessment tools and begin reporting, by April 25, 2025. Implement the mandatory policies, by June 20, 2025. Implement later policy updates on CISA's timelines. Baseline every new tenant, and begin continuous monitoring, before its authorization to operate. And explain deviations with each report.
 
-The mandatory list is a subset of the baselines. For Microsoft 365, CISA's Required Configurations page lists 50 policies; in Entra ID, that's 20 of the 34 in ScubaGear 2.0.0's baseline. CISA's guidance limits scope to software as a service, so Azure subscriptions are out even when they share the tenant, and on-premises Active Directory, endpoints and networks are untouched.
+The mandatory list is a subset of the baselines. For Microsoft 365, CISA's Required Configurations page, updated December 11, 2026, lists 56 policies, the same ones ScubaGear 2.0.0 marks as required; in Entra ID, that's 22 of the 34 in its baseline. Eight of the 56 are newly binding, and the page makes each policy due at the end of each fiscal quarter, so the workbook recommends planning to December 31, 2026. CISA's guidance limits scope to software as a service, so Azure subscriptions are out even when they share the tenant, and on-premises Active Directory, endpoints and networks are untouched.
 
 Google Workspace is now in scope. Its tenant inventory is due November 2, 2026, and the tools by December 1. CISA's two pages disagree on the policy date, December 1 or December 31, so plan to December 1. Even a small tenant used by one component carries all six obligations.
 
@@ -334,7 +334,7 @@ Two decisions follow. The CISO picks the reporting route, and the assessment ope
   sideBox(s, "Overlap", "FaFilter", HEX.amber, HEX.amberTint, "Where they overlap", [
     "Both: Entra ID identity; Defender threat policies",
     "ScubaGear only: Exchange, Teams, SharePoint, Power Platform",
-    "22 of the 50 mandatory policies sit in those four",
+    "26 of the 56 mandatory policies sit in those four",
     "Neither sees other clouds, the network or hypervisors",
   ]);
   decision(s, "Approve both tools, with pinned versions, for production tenants, and require their output to stay inside the authorization boundary",
@@ -347,7 +347,7 @@ ScubaGear is CISA's tool. It asks a compliance question: does this Microsoft 365
 
 Microsoft's Zero Trust Assessment asks a maturity question: how close is the Microsoft cloud environment, across identity, devices, network and data, to Microsoft's Zero Trust guidance? Release 3.1.0, from October 20, 2026, holds 364 tests. It's a community project maintained by Microsoft employees, not an official product, and no Microsoft support program covers it. It isn't a BOD 25-01 tool.
 
-They overlap mostly on Entra ID identity, and now on Defender threat policies. Only ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, and 22 of the 50 mandatory policies sit in those four products. Dropping ScubaGear would leave mandatory policies unassessed and stop the reporting the directive requires. Dropping the Zero Trust Assessment leaves devices, network and data unmeasured against Microsoft's guidance.
+They overlap mostly on Entra ID identity, and now on Defender threat policies. Only ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, and 26 of the 56 mandatory policies sit in those four products. Dropping ScubaGear would leave mandatory policies unassessed and stop the reporting the directive requires. Dropping the Zero Trust Assessment leaves devices, network and data unmeasured against Microsoft's guidance.
 
 Running both, fully, is still one vendor's answer about one vendor's platform. Neither sees another cloud, the network or the hypervisors. And neither closes a finding: a score is a reading, not a treatment plan. Both outputs are maps of where the tenant is weak, so they're handled as sensitive.
 
@@ -616,7 +616,7 @@ Each is a structural step that compounds. Unify first, assess second, and let na
     "Executive Order 14028, Improving the Nation's Cybersecurity (May 12, 2021), §3(b)(ii) and §10(k).",
     "OMB M-22-09, Moving the U.S. Government Toward Zero Trust Cybersecurity Principles (January 26, 2022), §II, §III.A–§III.F.  ·  OMB M-26-14 (May 22, 2026; rescinds M-21-31).  ·  OMB memoranda index.",
     "CISA Zero Trust Maturity Model v2.0 (April 2023) and its landing page, marked “Archived Content.”  ·  CISA Logging Reference Architecture (August 20, 2026).",
-    "CISA BOD 25-01, Implementing Secure Practices for Cloud Services (December 17, 2024); Required Configurations page; Implementation Guidance (updated July 27, 2026).  ·  CISA BOD 23-01 (October 3, 2022).",
+    "CISA BOD 25-01, Implementing Secure Practices for Cloud Services (December 17, 2024); Required Configurations page (updated December 11, 2026); Implementation Guidance (updated July 27, 2026).  ·  CISA BOD 23-01 (October 3, 2022).",
     "NIST SP 800-207, Zero Trust Architecture (August 2020).  ·  SP 800-53 Rev. 5, release 5.2.0 (CA-5, CA-7, CM-8, RA-7, SC-20 to SC-22) and SP 800-53B.  ·  SP 800-37 Rev. 2, Appendix D.  ·  SP 1800-35.  ·  OSCAL.",
     "FedRAMP Consolidated Rules for 2026: “Using a FedRAMP Certified Cloud Service” and Key Security Indicators.",
   ];

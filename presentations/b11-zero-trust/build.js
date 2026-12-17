@@ -195,7 +195,7 @@ And no federal document defines a Zero Trust score, or requires a maturity stage
 
 // ------------------------------------------------------------------ What 2
 {
-  const s = D.content("What the mandates cover", "BOD 25-01: six actions and 50 required policies");
+  const s = D.content("What the mandates cover", "BOD 25-01: six actions and 56 required policies");
   tag(s, "What");
   const acts = [
     ["1", "Inventory in-scope tenants", "Feb 21, 2025; yearly in Q1"],
@@ -209,20 +209,20 @@ And no federal document defines a Zero Trust score, or requires a maturity stage
     tableOpts([0.5, 3.6, 2.8], { y: 1.5, fontSize: 13, rowH: [0.42, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5] }));
   box(s, "Policies box", 7.75, 1.5, 5.0, 3.55, HEX.tealTint);
   icon(s, "FaListCheck", 8.0, 1.68, 0.6, HEX.teal);
-  txt(s, "Policies head", "50 Microsoft 365 policies", { x: 8.75, y: 1.68, w: 3.9, h: 0.6, bold: true, color: HEX.teal, fontSize: 17, fontFace: "Cambria", valign: "middle" });
+  txt(s, "Policies head", "56 Microsoft 365 policies", { x: 8.75, y: 1.68, w: 3.9, h: 0.6, bold: true, color: HEX.teal, fontSize: 17, fontFace: "Cambria", valign: "middle" });
   txt(s, "Policies list", bullets([
-    "Entra ID: 20 of the 2.0.0 baseline's 34; Exchange Online: 10 of 12",
-    "Defender 8 (now Security Suite); Power Platform, SharePoint, Teams 4 each",
+    "Entra ID: 22 of the 2.0.0 baseline's 34; Exchange Online: 10 of 12",
+    "Security Suite (was Defender) and SharePoint 8 each; Power Platform and Teams 4 each",
     "Google Workspace policies due December 1, 2026",
     "SaaS only: Azure subscriptions and on-premises AD are out",
   ], 13.5), { x: 8.0, y: 2.42, w: 4.6, h: 2.55, paraSpaceAfter: 6 });
   callout(s, "Substantive", 5.3, 1.2, "FaClipboardCheck", HEX.amber, "Half the actions are administrative: ",
     "inventory, deployment and explanations take days. Actions 3 to 5, implementing the policies, keeping up and baselining new tenants, are architecture, and they're what the directive exists for.");
-  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024), Required Configurations page, Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines; ScubaGoggles releases. Book 11, Chapter 04.");
+  sources(s, "Sources: CISA BOD 25-01 (December 17, 2024), Required Configurations page (updated December 11, 2026), BOD 25-01 Implementation Guidance (updated July 27, 2026); ScubaGear v2.0.0 baselines; ScubaGoggles releases. Book 11, Chapter 04.");
   narrate(s,
 `BOD 25-01 is narrower and more concrete. CISA issued it on December 17, 2024, for every production cloud tenant with a finalized SCuBA baseline. It has six required actions: inventory the tenants by February 21, 2025; deploy the SCuBA tools and report by April 25; implement the mandatory policies by June 20; keep up with updates; baseline every new tenant before its ATO; and explain deviations with each report.
 
-The mandatory list is a subset of the baselines. For Microsoft 365, CISA's Required Configurations page lists 50 policies; in Entra ID, that's 20 of the 34 in ScubaGear 2.0.0's baseline. Google Workspace is now in scope too, with its policies due December 1, 2026. CISA's guidance limits scope to software as a service, so Azure subscriptions are out even when they share the tenant, and on-premises Active Directory is untouched.
+The mandatory list is a subset of the baselines. For Microsoft 365, CISA's Required Configurations page, updated December 11, 2026, lists 56 policies, the same ones ScubaGear 2.0.0 marks as required; in Entra ID, that's 22 of the 34 in its baseline. Before the update the page listed 50. Google Workspace is now in scope too, with its policies due December 1, 2026. CISA's guidance limits scope to software as a service, so Azure subscriptions are out even when they share the tenant, and on-premises Active Directory is untouched.
 
 Inventory, deployment and explanations take days. Implementing the policies is architecture, and that's what the directive exists for.`,
   "Book 11, Chapter 04 — SCuBA and BOD 25-01.");
@@ -248,7 +248,7 @@ Inventory, deployment and explanations take days. Implementing the policies is a
     "Both: Entra ID identity; Defender threat policies",
     "ScubaGear only: Exchange, Teams, SharePoint, Power Platform",
     "Zero Trust Assessment only: Intune, Azure, Purview, SecOps",
-    "22 of the 50 mandatory policies have no ZTA counterpart",
+    "26 of the 56 mandatory policies have no ZTA counterpart",
   ], 13.5), { x: 8.0, y: 2.42, w: 4.6, h: 2.55, paraSpaceAfter: 6 });
   callout(s, "Both", 5.3, 1.2, "FaCodeBranch", HEX.teal, "Run both; reconcile at the control: ",
     "match findings through the tenant setting and its NIST SP 800-53 control, never tool to tool. Both outputs map where the tenant is weak, so keep them inside the boundary.");
@@ -256,7 +256,7 @@ Inventory, deployment and explanations take days. Implementing the policies is a
   narrate(s,
 `Agencies run two free, read-only assessments of their Microsoft cloud, and often drop one because it covers identity. They answer different questions. ScubaGear is CISA's tool, and asks whether the tenant meets the federal baseline. Version 2.0.0 shipped October 22, 2026, replacing the Defender baseline with a Security Suite baseline. Microsoft's Zero Trust Assessment asks how mature the environment is against Microsoft's guidance. Release 3.1.0 shipped October 20, 2026, with 364 tests. It's a community project maintained by Microsoft employees, not an official product, and no Microsoft support program covers it.
 
-They overlap on Entra ID identity and, in 3.1.0, on Defender threat policies. Only ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, and 22 of the 50 mandatory policies sit in those four products. Dropping ScubaGear leaves mandatory policies unassessed and stops the reporting the directive requires.
+They overlap on Entra ID identity and, in 3.1.0, on Defender threat policies. Only ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, and 26 of the 56 mandatory policies sit in those four products. Dropping ScubaGear leaves mandatory policies unassessed and stops the reporting the directive requires.
 
 So run both, and reconcile at the control level: the tenant setting and the SP 800-53 control it supports.`,
   "Book 11, Chapter 05 — ScubaGear and Microsoft's Zero Trust Assessment; Chapter 09 (community project, not supported).");
@@ -484,7 +484,7 @@ Unify first, assess second, and let named people make the decisions the evidence
   const s = D.content("Backup", "Sources behind the slides");
   const src = [
     "Executive Order 14028 (May 12, 2021).  ·  OMB M-22-09 (January 26, 2022); M-26-14 (May 22, 2026; rescinds M-21-31); OMB memoranda index.",
-    "CISA: Zero Trust Maturity Model v2.0 (April 2023) and its archived landing page; BOD 23-01; BOD 25-01 (December 17, 2024), Required Configurations, Implementation Guidance (July 27, 2026); Logging Reference Architecture.",
+    "CISA: Zero Trust Maturity Model v2.0 (April 2023) and its archived landing page; BOD 23-01; BOD 25-01 (December 17, 2024), Required Configurations (updated December 11, 2026), Implementation Guidance (July 27, 2026); Logging Reference Architecture.",
     "CISA SCuBA: ScubaGear v2.0.0 (README, baselines, parameters, permissions, configuration file, reports, output schema, SP 800-53 mappings); ScubaGoggles v1.0.0; ScubaConnect.",
     "Microsoft: Zero Trust Assessment 3.1.0 (release, source, repository guide); Microsoft Learn — Zero Trust Assessment, continuous access evaluation, PIM, emergency access, government feature availability.",
     "NIST SP 800-207; SP 800-53 Rev. 5 (release 5.2.0) and SP 800-53B; SP 800-37 Rev. 2; SP 1800-35; OSCAL.  ·  FedRAMP Consolidated Rules for 2026 and Key Security Indicators.",

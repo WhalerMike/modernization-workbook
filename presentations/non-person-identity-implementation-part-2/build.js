@@ -620,7 +620,7 @@ endModule(SX);
   const tb = table(s, "Ev", 1.45, [5.6, 6.55], ["Requirement", "Evidence to file"], [
     ["AC-2, AC-6, IA-4, IA-5, IA-9, AU-2, AU-6, AU-12 and their enhancements", "The record; the tickets; the VK-NPI runs with justifications; PIM review results; the policy export; sign-in and audit logs"],
     ["CISA SCuBA MS.AAD.5.5v1 to 5.7v1 (SHOULD, ScubaGear 2.0.0): no app passwords, lifetimes capped", "The ScubaGear report; VK-NPI-02"],
-    ["CISA SCuBA MS.AAD.9.1v1, risky AI agents blocked: marked required in ScubaGear, not on CISA's Required Configurations page (October 26, 2026)", "Recorded per tenant now; enforced when the agent risk condition is generally available in the agency's cloud"],
+    ["CISA SCuBA MS.AAD.9.1v1, risky AI agents blocked: a BOD 25-01 required configuration since CISA's December 11, 2026 update", "The ScubaGear result. Enforced where the agent risk condition (preview) and its licenses are available; otherwise an explained deviation with the authorizing official's risk acceptance"],
   ], { fontSize: 11, limit: 6.6 });
   const tb2 = table(s, "Back", tb + 0.2, [2.4, 9.75], ["Step", "Rollback"], [
     ["1–3 (Part 1)", "Inventory: read-only. Decision: re-decide; the record keeps the history. Credential rules: an exception with an end date"],
@@ -635,7 +635,7 @@ endModule(SX);
 
 The controls the three gates of Part 2 and the three of Part 1 produce evidence for are AC-2 and its disable enhancement, AC-6 with privileged accounts and review, IA-4, IA-5, IA-9, which is tailored in, and AU-2, AU-6 and AU-12. Together the evidence is the record, the owner-change and decommission tickets, the VK-NPI runs with their justifications, the PIM access review results, the application management policy export and the rotation calendar, and the sign-in and audit logs routed out of Entra ID.
 
-Three SCuBA rows sit across the track. MS.AAD.5.1 to 5.3, required under BOD 25-01, appeared with G4. MS.AAD.5.5 to 5.7 are SHOULD policies in ScubaGear 2.0.0: no app passwords, and password and certificate lifetimes capped, which is G3's application management policy. And MS.AAD.9.1v1, risky AI agents blocked, is marked as a BOD 25-01 requirement in ScubaGear, but wasn't on CISA's Required Configurations page on October 26, 2026. The program records it per tenant now and enforces it when the agent risk condition is generally available in the agency's cloud.
+Three SCuBA rows sit across the track. MS.AAD.5.1 to 5.3, required under BOD 25-01, appeared with G4. MS.AAD.5.5 to 5.7 are SHOULD policies in ScubaGear 2.0.0: no app passwords, and password and certificate lifetimes capped, which is G3's application management policy. And MS.AAD.9.1v1, risky AI agents blocked, has been a BOD 25-01 required configuration since CISA's December 11, 2026 update, due at the end of each fiscal quarter. The program enforces it where the agent risk condition, which is in preview, and its licenses are available, report-only first. Where they aren't, the failed ScubaGear result is a deviation: explain it in the report, with a date, and have the authorizing official accept the risk until the block can be turned on.
 
 Run the checks on the continuous monitoring cadence, and file their output with the date, the tenant and the check version. Book 02's scheduled drift comparison is where a regression shows up as an issue.
 

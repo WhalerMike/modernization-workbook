@@ -1,68 +1,68 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.500
+00:00:00.100 --> 00:00:01.593
 Before buying anything,
 
 2
-00:00:01.500 --> 00:00:05.125
+00:00:01.593 --> 00:00:05.325
 check the evidence an assessor
 will ask for, not the brochure.
 
 3
-00:00:05.125 --> 00:00:09.487
+00:00:05.325 --> 00:00:09.387
 Start with FedRAMP, and read a
 listing's scope, not just its badge.
 
 4
-00:00:09.487 --> 00:00:13.752
+00:00:09.387 --> 00:00:13.422
 It covers a specific cloud offering,
 not the software or appliances
 
 5
-00:00:13.752 --> 00:00:17.863
+00:00:13.422 --> 00:00:17.312
 the agency runs itself, and Moderate
 doesn't cover High workloads.
 
 6
-00:00:17.863 --> 00:00:22.283
-Then ask what hardening guidance
-the agency's settings can come from:
+00:00:17.312 --> 00:00:21.967
+Then ask what hardening guidance the
+agency's settings can come from: a C I S
 
 7
-00:00:22.283 --> 00:00:26.625
-a C I S Benchmark, the vendor's own
-hardening guide, or a NIST checklist.
+00:00:21.967 --> 00:00:26.775
+Benchmark, a STIG, the vendor's own
+hardening guide, or another NIST checklist.
 
 8
-00:00:26.625 --> 00:00:29.563
-A STIG is High only,
-an optional reference.
+00:00:26.775 --> 00:00:30.188
+The agency chooses, then
+tailors and documents it.
 
 9
-00:00:29.563 --> 00:00:35.412
+00:00:30.188 --> 00:00:35.888
 And ask for an active FIPS 140-3
 certificate, checking its status yourself.
 
 10
-00:00:35.412 --> 00:00:41.788
+00:00:35.888 --> 00:00:41.714
 FIPS 140-2 certificates moved to NIST's
 historical list on September 21,
 
 11
-00:00:41.788 --> 00:00:45.138
+00:00:41.714 --> 00:00:44.775
 2026, so a new deployment can't cite one.
 
 12
-00:00:45.138 --> 00:00:49.726
+00:00:44.775 --> 00:00:48.575
 Ask how the vendor tracks the
 open-source DNS code underneath.
 
 13
-00:00:49.726 --> 00:00:54.387
+00:00:48.575 --> 00:00:52.913
 And understand what's metered, then
 model the cost over three to five years.
 
 14
-00:00:54.387 --> 00:00:56.110
+00:00:52.913 --> 00:00:54.720
 Here's what those checks returned.

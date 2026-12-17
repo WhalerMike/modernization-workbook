@@ -431,63 +431,58 @@
  ],
  "12": [
   [
-   0.05,
+   0.1,
    3.925,
    "The patching sources are ISC's, and the clock is sis-uh's."
   ],
   [
    3.975,
-   6.237,
+   5.7,
    "Subscribe to ISC's bind-announce list and check its vulnerability matrix for each version in use."
   ],
   [
-   10.213,
-   16.125,
+   9.675,
+   15.738,
    "And patch to sis-uh's clock: Binding Operational Directive 26-04, from June 2026, replaced the older remediation directives with risk-based timelines, the shortest three days for the highest-risk flaws in publicly exposed assets."
   ],
   [
-   26.337,
-   2.087,
+   25.413,
+   1.812,
    "Version none hides the version."
   ],
   [
-   28.425,
-   6.713,
+   27.225,
+   6.213,
    "Query access defaults to all hosts, so restrict it, and restrict recursion to the agency's clients."
   ],
   [
-   35.138,
-   4.338,
+   33.438,
+   3.975,
    "Restrict zone transfers and authenticate them with TSIG keys."
   ],
   [
-   39.475,
-   4.725,
+   37.413,
+   3.562,
    "Run named unprivileged, and keep the host to D N S only."
   ],
   [
-   44.2,
-   4.688,
-   "For a baseline, CIS no longer lists a BIND benchmark of its own."
+   40.975,
+   10.35,
+   "For a baseline, CIS lists two BIND benchmarks, both for old branches, 9.11 and 9.9, as of December 16, 2026."
   ],
   [
-   48.888,
-   14.713,
-   "On October 29, 2026 it listed two, for BIND 9.11 and 9.9; by November 9 its BIND benchmark page returned not found, and it points to CIS WorkBench for benchmarks it no longer supports."
-  ],
-  [
-   63.6,
-   3.638,
+   51.325,
+   3.6,
    "There's none for 9.20 or 9.18."
   ],
   [
-   67.237,
-   7.15,
-   "The retired 9.11 benchmark can still be read for its intent, checked against the 9.20 ARM."
+   54.925,
+   7.362,
+   "The 9.11 benchmark can be read for its intent, but check its settings against the 9.20 ARM before use."
   ],
   [
-   74.388,
-   5.737,
+   62.288,
+   5.263,
    "So the agency states its own profile, approved by the see-so, as design guidance."
   ]
  ],
@@ -738,48 +733,48 @@
  ],
  "17": [
   [
-   0.05,
-   1.6,
+   0.1,
+   1.5,
    "Where does Infoblox fit?"
   ],
   [
-   1.65,
-   9.4,
+   1.55,
+   8.588,
    "Where the Grid already runs the agency's D N S, vNIOS is the choice, because it joins the same Grid and gets its policy from the Grid Master."
   ],
   [
-   11.05,
-   2.462,
+   10.137,
+   2.487,
    "The same criteria apply as for BIND."
   ],
   [
-   13.512,
-   2.337,
+   12.625,
+   2.312,
    "Confirm its failover in GovCloud."
   ],
   [
-   15.85,
-   12.137,
+   14.938,
+   11.825,
    "The open points for this part: whether Oracle's VCN resolver passes DNSSEC data to a resolver behind it, and whether sis-uh's Protective D N S returns DNSSEC data to agency forwarders."
   ],
   [
-   27.988,
-   4.075,
+   26.762,
+   3.775,
    "And the illustrative configuration hasn't yet run in a VPC."
   ],
   [
-   32.062,
-   13.037,
+   30.538,
+   11.825,
    "The next steps: ask the seven questions of every cloud BIND server, build the forwarder pattern in a test account in each Region and realm, and run the workbook's D N S validation matrix from every origin."
   ],
   [
-   45.1,
-   4.925,
+   42.362,
+   4.362,
    "This is research under review, not an endorsement by any federal agency."
   ],
   [
-   50.025,
-   0.762,
+   46.725,
+   0.887,
    "Thank you."
   ]
  ]

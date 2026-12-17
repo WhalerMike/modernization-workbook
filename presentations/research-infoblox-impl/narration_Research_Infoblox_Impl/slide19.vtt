@@ -1,86 +1,86 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.675
+00:00:00.100 --> 00:00:01.800
 How do you harden NIOS?
 
 2
-00:00:01.675 --> 00:00:04.943
+00:00:01.800 --> 00:00:04.840
 This workbook is for
 Moderate civilian agencies,
 
 3
-00:00:04.943 --> 00:00:07.175
+00:00:04.840 --> 00:00:06.950
 so the baseline is the agency's own.
 
 4
-00:00:07.175 --> 00:00:12.243
+00:00:06.950 --> 00:00:11.660
 NIST's control C M 6 has you document your
 configuration settings for each product,
 
 5
-00:00:12.243 --> 00:00:15.150
+00:00:11.660 --> 00:00:14.362
 from a common secure
 configuration you choose.
 
 6
-00:00:15.150 --> 00:00:20.229
+00:00:14.362 --> 00:00:19.119
 For most products that's a C I S
 Benchmark or the vendor's hardening guide,
 
 7
-00:00:20.229 --> 00:00:22.812
+00:00:19.119 --> 00:00:21.538
 but there's no C I S Benchmark for NIOS.
 
 8
-00:00:22.812 --> 00:00:28.550
+00:00:21.538 --> 00:00:27.112
 So write the settings from NIST's DNS
 deployment guide and Infoblox's documentation:
 
 9
-00:00:28.550 --> 00:00:32.976
+00:00:27.112 --> 00:00:31.412
 zone transfers only to named
 secondaries, with signed transfers;
 
 10
-00:00:32.976 --> 00:00:38.141
+00:00:31.412 --> 00:00:36.429
 restricted dynamic updates; authoritative
 and recursive roles kept apart;
 
 11
-00:00:38.141 --> 00:00:41.419
+00:00:36.429 --> 00:00:39.614
 a hidden primary and
 strong signing algorithms;
 
 12
-00:00:41.419 --> 00:00:45.600
+00:00:39.614 --> 00:00:43.675
 administrator sign-in with PIV or
 SAML; and DNS logs in the SIEM.
 
 13
-00:00:45.600 --> 00:00:49.657
+00:00:43.675 --> 00:00:47.436
 The STIG for NIOS 9 is the only
 product-specific checklist,
 
 14
-00:00:49.657 --> 00:00:53.038
-so it makes a useful
-cross-check, but it's High only.
+00:00:47.436 --> 00:00:52.450
+so it makes a useful cross-check, and an
+agency can choose it as its DNS baseline.
 
 15
-00:00:53.038 --> 00:00:57.700
+00:00:52.450 --> 00:00:56.700
 It covers only the appliance's
 DNS, with forty-five rules.
 
 16
-00:00:57.700 --> 00:01:00.109
+00:00:56.700 --> 00:00:58.982
 One tip from it applies to any baseline:
 
 17
-00:01:00.109 --> 00:01:04.100
+00:00:58.982 --> 00:01:02.762
 check these settings at the zone
 level, not only at the Grid level.
 
 18
-00:01:04.100 --> 00:01:06.100
+00:01:02.762 --> 00:01:04.750
 Next, FIPS mode.

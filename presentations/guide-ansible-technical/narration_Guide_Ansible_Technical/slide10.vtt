@@ -1,57 +1,57 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.353
+00:00:00.100 --> 00:00:05.295
 A good share of a federal estate sits
 outside Arc's support list: the Unix systems,
 
 2
-00:00:05.353 --> 00:00:08.165
+00:00:05.295 --> 00:00:08.050
 and several older Linux releases that got
 
 3
-00:00:08.165 --> 00:00:11.138
+00:00:08.050 --> 00:00:10.963
 their last new agent
 version in October 2026.
 
 4
-00:00:11.138 --> 00:00:15.475
+00:00:10.963 --> 00:00:14.649
 Those are tier two, and Ansible
 reaches them over S S H.
 
 5
-00:00:15.475 --> 00:00:16.638
+00:00:14.649 --> 00:00:15.838
 Two cautions.
 
 6
-00:00:16.638 --> 00:00:20.162
+00:00:15.838 --> 00:00:19.095
 Privilege escalation can't be
 narrowed to specific commands,
 
 7
-00:00:20.162 --> 00:00:24.862
+00:00:19.095 --> 00:00:23.438
 so that account has broad rights and has
 to be governed like a privileged identity.
 
 8
-00:00:24.862 --> 00:00:29.801
+00:00:23.438 --> 00:00:27.876
 And check mode is only a simulation, so
 each drift check should stand on its own.
 
 9
-00:00:29.801 --> 00:00:32.137
+00:00:27.876 --> 00:00:29.762
 Network gear is the easy win.
 
 10
-00:00:32.137 --> 00:00:34.718
+00:00:29.762 --> 00:00:32.182
 A read-only facts run gives you the model,
 
 11
-00:00:34.718 --> 00:00:38.550
+00:00:32.182 --> 00:00:35.775
 serial and version of every
 device, with nothing installed.
 
 12
-00:00:38.550 --> 00:00:42.162
+00:00:35.775 --> 00:00:39.140
 Where a vendor controller exists,
 it owns the configuration.

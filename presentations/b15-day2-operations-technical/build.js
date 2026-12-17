@@ -927,7 +927,7 @@ vSphere Configuration Profiles sets one desired configuration for all hosts in a
 
 In VCF 9.1 the compliance benchmarks of VCF Operations, formerly Aria Operations, which included STIG and NIST 800-53 R5, were deprecated in favor of Security Posture Management. No 800-53 benchmark is listed, so an agency moving to 9.1 can lose the 800-53 view it had.
 
-For a Moderate civilian agency the baseline is Broadcom's own VMware Cloud Foundation Security Configuration and Hardening Guide, which Security Posture Management measures, with CIS's ESXi 8.0 and 9.0 benchmarks as a cross-check, written as the agency's CM-6 settings. Broadcom's STIG readiness content is High only: an optional reference, not a civilian requirement. An agency that borrows it records the readiness-guide version, because identifiers will change.
+For a Moderate civilian agency the baseline is Broadcom's own VMware Cloud Foundation Security Configuration and Hardening Guide, which Security Posture Management measures, with CIS's ESXi 8.0 and 9.0 benchmarks as a cross-check, written as the agency's CM-6 settings. Broadcom's STIG readiness content is another source the agency can choose, not a requirement; it tailors and tests those settings first. An agency that uses it records the readiness-guide version, because identifiers will change.
 
 No current VMware-to-ServiceNow compliance integration could be verified, so the collector is the default. Where no machine reaches, Book 13's rule applies: a declared, time-boxed, proxied, recorded privileged session, closing a task as a documented process, never a pipeline-validated change.`,
   "Book 15, Chapter 09, \"VMware: the on-premises evidence gap\" and \"One contract, four platforms.\"");
@@ -1055,7 +1055,7 @@ sourceSlide("Sources behind Module 4 — Control automation and roles", [
   "FedRAMP Consolidated Rules for 2026, Vulnerability Detection and Response.  ·  FedRAMP Marketplace products.json, ServiceNow F1305072116.",
   "AWS docs: Config conformance packs and samples; FedRAMP (Moderate) practices; get-conformance-pack-compliance-details; remediation; Config remediation Regions; Config in GovCloud.",
   "AWS docs: Security Hub CSPM, NIST 800-53 Rev. 5, endpoints, Regional limits, ASFF filters; Security Hub in GovCloud and ServiceNow; Audit Manager change; SMC end of support; CIS AWS Foundations Benchmark in Security Hub CSPM; AWS FedRAMP and services in scope.",
-  "Broadcom: vSphere Configuration Profiles and vLCM (9.0); VCF Operations compliance (9.0) and Security Posture Management (9.1); CIS Benchmarks (VMware ESXi 8.0, 9.0); VCF 9.1 STIG blog (High only reference); Advanced Cyber Compliance blog.",
+  "Broadcom: vSphere Configuration Profiles and vLCM (9.0); VCF Operations compliance (9.0) and Security Posture Management (9.1); CIS Benchmarks (VMware ESXi 8.0, 9.0); VCF 9.1 STIG blog; Advanced Cyber Compliance blog.",
   "NIST SP 800-37 Rev. 2; SP 800-53 Rev. 5 (AC-5, CM-3, CM-5, CM-8, CM-9); SP 800-128.  ·  Full footnotes: Book 15, Chapters 08–10.",
 ]);
 

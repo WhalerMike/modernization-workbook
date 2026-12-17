@@ -158,26 +158,26 @@
   ],
   [
    10.012,
-   16.45,
-   "ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, which the Zero Trust Assessment doesn't test, and the Zero Trust and Assessment book counts twenty-two of the directive's fifty mandatory Microsoft three sixty-five policies in those four products."
+   17.0,
+   "ScubaGear covers Exchange Online, Teams, SharePoint and Power Platform, which the Zero Trust Assessment doesn't test, and the Zero Trust and Assessment book counts twenty-six of the directive's fifty-six mandatory Microsoft three sixty-five policies in those four products."
   ],
   [
-   26.462,
+   27.012,
    6.75,
    "The Zero Trust Assessment brings breadth instead: devices, network, data and security operations."
   ],
   [
-   33.212,
+   33.763,
    7.45,
    "The two overlap mostly on Entra I D identity and email threat policies, and a shared area isn't a duplicate check."
   ],
   [
-   40.663,
+   41.212,
    10.0,
    "When both fail the same setting, the ScubaGear finding is the directive's deviation and carries its reporting; the Zero Trust Assessment finding is supporting evidence for the same control."
   ],
   [
-   50.663,
+   51.212,
    2.325,
    "Nothing in this guide reports to sis-uh."
   ]

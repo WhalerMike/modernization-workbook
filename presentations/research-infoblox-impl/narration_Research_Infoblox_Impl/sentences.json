@@ -560,48 +560,48 @@
  ],
  "19": [
   [
-   0.05,
-   1.625,
+   0.1,
+   1.7,
    "How do you harden NIOS?"
   ],
   [
-   1.675,
-   5.5,
+   1.75,
+   5.2,
    "This workbook is for Moderate civilian agencies, so the baseline is the agency's own."
   ],
   [
-   7.175,
-   7.975,
+   6.95,
+   7.412,
    "nist's control C M 6 has you document your configuration settings for each product, from a common secure configuration you choose."
   ],
   [
-   15.15,
-   7.662,
+   14.363,
+   7.175,
    "For most products that's a C I S Benchmark or the vendor's hardening guide, but there's no C I S Benchmark for NIOS."
   ],
   [
-   22.812,
-   22.788,
+   21.538,
+   22.137,
    "So write the settings from nist's D N S deployment guide and Infoblox's documentation: zone transfers only to named secondaries, with signed transfers; restricted dynamic updates; authoritative and recursive roles kept apart; a hidden primary and strong signing algorithms; administrator sign-in with piv or sam-ul; and D N S logs in the sim."
   ],
   [
-   45.6,
-   7.438,
-   "The STIG for NIOS 9 is the only product-specific checklist, so it makes a useful cross-check, but it's High only."
+   43.675,
+   8.775,
+   "The STIG for NIOS 9 is the only product-specific checklist, so it makes a useful cross-check, and an agency can choose it as its D N S baseline."
   ],
   [
-   53.038,
-   4.662,
+   52.45,
+   4.25,
    "It covers only the appliance's D N S, with forty-five rules."
   ],
   [
-   57.7,
-   6.4,
+   56.7,
+   6.062,
    "One tip from it applies to any baseline: check these settings at the zone level, not only at the Grid level."
   ],
   [
-   64.1,
-   1.938,
+   62.763,
+   1.975,
    "Next, FIPS mode."
   ]
  ],
@@ -967,33 +967,33 @@
  ],
  "8": [
   [
-   0.05,
-   5.75,
+   0.1,
+   5.638,
    "Virtual appliances, vNIOS, run on VMware, Azure and AWS."
   ],
   [
-   5.8,
-   8.45,
+   5.688,
+   7.75,
    "On VMware, the advice is to leave the VM's settings alone, because changing them may violate the licensing terms and stop it joining."
   ],
   [
-   14.25,
-   12.613,
+   13.438,
+   12.325,
    "On Azure and AWS, high availability arrived in 9.0.4, with limits to plan around, such as both nodes in the same region and zone, and no I P version six failover."
   ],
   [
-   26.863,
-   10.562,
+   25.762,
+   10.213,
    "Here's the gap that matters for government: the HA prerequisites list only commercial cloud endpoints, with nothing for GovCloud, where the program's AWS workloads run."
   ],
   [
-   37.425,
-   5.4,
+   35.975,
+   4.662,
    "So ask Infoblox, in writing, before you rely on vNIOS failover there."
   ],
   [
-   42.825,
-   5.725,
+   40.638,
+   5.425,
    "And one constraint that shapes Part 2: vNIOS members can't manage Microsoft servers."
   ]
  ]

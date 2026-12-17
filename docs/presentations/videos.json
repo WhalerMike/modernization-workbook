@@ -2111,95 +2111,95 @@
     "One library, numbered once"
    ],
    [
-    240,
+    247,
     "Personas decide who each policy reaches"
    ],
    [
-    298,
+    305,
     "Five enforcement waves, CA001 to CA090"
    ],
    [
-    355,
+    362,
     "Why the library looks like this: BOD 25-01"
    ],
    [
-    419,
+    425,
     "Module 2 — Rollout, exclusions and break-glass"
    ],
    [
-    442,
+    448,
     "Every policy passes the same gates"
    ],
    [
-    496,
+    503,
     "Reading report-only, rolling back without deleting"
    ],
    [
-    549,
+    556,
     "Exclusions are governed objects"
    ],
    [
-    602,
+    609,
     "Break-glass: the one standing exception"
    ],
    [
-    657,
+    660,
     "Monitoring: what the sign-in logs must show"
    ],
    [
-    709,
+    712,
     "Module 3 — PIM self-request with approval"
    ],
    [
-    729,
+    732,
     "Eligible, requested, approved: the activation gate"
    ],
    [
-    783,
+    786,
     "Activation controls, set per role and by tier"
    ],
    [
-    836,
+    840,
     "Build it in order: emergency access first"
    ],
    [
-    889,
+    892,
     "Approvers, alerts and the record PIM leaves"
    ],
    [
-    943,
+    946,
     "Module 4 — Access governance"
    ],
    [
-    964,
+    967,
     "Access packages: who requests, who approves, how long"
    ],
    [
-    1019,
+    1025,
     "Reviews on a calendar, removals by default"
    ],
    [
-    1075,
+    1080,
     "Lifecycle events and guest access"
    ],
    [
-    1131,
+    1137,
     "Module 5 — Access as code, and the evidence"
    ],
    [
-    1151,
+    1157,
     "One file per object, one writer per class"
    ],
    [
-    1204,
+    1210,
     "Change control, and closing drift at the source"
    ],
    [
-    1258,
+    1264,
     "What the assessor reads"
    ],
    [
-    1313,
+    1319,
     "Taking it back to the tenant"
    ]
   ],
@@ -4256,39 +4256,39 @@
     "BOD 25-01: six actions, and the half that matters"
    ],
    [
-    620,
+    617,
     "Reporting to CISA, and where deviations go"
    ],
    [
-    703,
+    700,
     "Two assessment tools, two questions, no verdict"
    ],
    [
-    798,
+    791,
     "Beyond Microsoft 365, each tool answers for itself"
    ],
    [
-    889,
+    882,
     "Every pillar has an owner; the posture needs one too"
    ],
    [
-    974,
+    967,
     "Who owns each pillar, and three calls that go astray"
    ],
    [
-    1056,
+    1049,
     "Close before you assess: assessors run at step five"
    ],
    [
-    1141,
+    1134,
     "Read the result before you count it"
    ],
    [
-    1226,
+    1219,
     "From findings to a program the AO can see"
    ],
    [
-    1310,
+    1303,
     "Decisions to make this quarter, and who makes them"
    ]
   ],
@@ -4330,38 +4330,38 @@
    ],
    [
     287,
-    "BOD 25-01: six actions and 50 required policies"
+    "BOD 25-01: six actions and 56 required policies"
    ],
    [
     348,
     "Two assessment tools answer two different questions"
    ],
    [
-    412,
+    409,
     "Beyond Microsoft 365: networks, clouds, hypervisors"
    ],
    [
-    473,
+    470,
     "Who owns the posture, not just the pillars"
    ],
    [
-    532,
+    530,
     "Close before you assess: assessors run at step five"
    ],
    [
-    595,
+    593,
     "Run the assessment: pin it, record it, never edit it"
    ],
    [
-    656,
+    653,
     "Ingest the evidence: four stages to OSCAL"
    ],
    [
-    717,
+    714,
     "From findings to a program the AO can see"
    ],
    [
-    779,
+    776,
     "Decisions to make, and next steps"
    ]
   ],
@@ -4430,83 +4430,83 @@
     "The mandatory list is a subset of the baselines"
    ],
    [
-    444,
+    452,
     "Reporting to CISA, and what the directive doesn't cover"
    ],
    [
-    484,
+    492,
     "ScubaGear and the Zero Trust Assessment at a glance"
    ],
    [
-    526,
+    534,
     "Where the two tools overlap, and the inverse gap"
    ],
    [
-    568,
+    575,
     "Beyond Microsoft 365: each tool answers for its platform"
    ],
    [
-    608,
+    615,
     "Reconcile first: inventory, naming, no implicit trust"
    ],
    [
-    648,
+    656,
     "Module 3: Who owns Zero Trust, and close before assessing"
    ],
    [
-    665,
+    673,
     "The posture needs an owner no pillar or provider holds"
    ],
    [
-    707,
+    714,
     "The responsibility matrix: one decider per row"
    ],
    [
-    745,
+    753,
     "Least-privilege roles for running and reading the tools"
    ],
    [
-    784,
+    791,
     "Architecture first: the assessors run at step five"
    ],
    [
-    823,
+    831,
     "Route every finding to one of three responses"
    ],
    [
-    860,
+    867,
     "Module 4: Running the assessment, evidence not verdicts"
    ],
    [
-    878,
+    885,
     "Before the first run: scope, host, accounts, output, logs"
    ],
    [
-    919,
+    927,
     "Running both tools: pin, record, never edit the output"
    ],
    [
-    957,
+    965,
     "From result to claim: four stages and one worked trace"
    ],
    [
-    995,
+    1003,
     "Findings, manual checks and absence of evidence"
    ],
    [
-    1033,
+    1040,
     "Score, rank and reconcile at the control, not the tool"
    ],
    [
-    1069,
+    1077,
     "Exceptions, POA&Ms and re-assessment on a cadence"
    ],
    [
-    1108,
+    1115,
     "Requirements mapping: the controls the evidence supports"
    ],
    [
-    1145,
+    1152,
     "Decisions for this quarter, none of them a purchase"
    ]
   ],
@@ -5734,15 +5734,15 @@
     "AWS: Config and Security Hub CSPM, not Audit Manager"
    ],
    [
-    1090,
+    1092,
     "VMware: the evidence the agency produces itself"
    ],
    [
-    1134,
+    1136,
     "Who runs day two: one decider per row"
    ],
    [
-    1180,
+    1182,
     "Decisions to make, and next steps for day two"
    ]
   ],
@@ -7614,79 +7614,79 @@
     "Tier 2: Unix, Linux beyond Arc, and network gear"
    ],
    [
-    384,
+    381,
     "VMware, Infoblox, Windows and cloud VMs: who owns what"
    ],
    [
-    426,
+    423,
     "Module 2: Ansible Automation Platform in a federal setting"
    ],
    [
-    452,
+    450,
     "Versions, and authorization status as published"
    ],
    [
-    494,
+    490,
     "FIPS mode and baseline content: what's published"
    ],
    [
-    553,
+    548,
     "Where the controller can run"
    ],
    [
-    597,
+    591,
     "Sign-in, logging and content: the controls to set"
    ],
    [
-    642,
+    637,
     "The controller is a non-person identity"
    ],
    [
-    684,
+    676,
     "Module 3: Evidence and dangers"
    ],
    [
-    707,
+    699,
     "Evidence for CM-2, CM-3, CM-6, CM-7 and CM-8"
    ],
    [
-    747,
+    740,
     "Audit, privilege, supply chain, and the evidence store"
    ],
    [
-    783,
+    776,
     "Dangers: blast radius, inventory drift, credential sprawl"
    ],
    [
-    829,
+    822,
     "Dangers: two tools, Galaxy content, root and idempotence"
    ],
    [
-    872,
+    865,
     "Module 4: Adoption and the example playbooks"
    ],
    [
-    896,
+    889,
     "A phased path: read-only first, enforcement later"
    ],
    [
-    939,
+    932,
     "The CMDB-driven inventory: groups from attributes"
    ],
    [
-    979,
+    972,
     "Four example playbooks, and what each one proves"
    ],
    [
-    1021,
+    1014,
     "How the examples are tested, and what they don't prove"
    ],
    [
-    1060,
+    1053,
     "The adoption checklist, area by area"
    ],
    [
-    1096,
+    1089,
     "Decisions, owners, and where to start"
    ]
   ],
@@ -8417,11 +8417,11 @@
     "Run it alongside ScubaGear, never instead"
    ],
    [
-    223,
+    224,
     "The ten steps on one page"
    ],
    [
-    278,
+    279,
     "GCC: the tool's defaults, the worldwide endpoints"
    ],
    [
@@ -8437,15 +8437,15 @@
     "Step 4: connect in the GCC tenant"
    ],
    [
-    481,
+    482,
     "Step 5: run it, then hash the export first"
    ],
    [
-    539,
+    540,
     "Steps 6 and 7: a skipped test is not a failed control"
    ],
    [
-    598,
+    599,
     "Step 8: the closure register routes every finding"
    ],
    [
@@ -8453,11 +8453,11 @@
     "Step 9: reconcile through the setting and the control"
    ],
    [
-    715,
+    716,
     "Step 10: re-run, compare and seal the evidence"
    ],
    [
-    771,
+    772,
     "Dangers, open questions and where training starts"
    ]
   ],
@@ -9023,27 +9023,27 @@
     "G4–G6 on one page: done when, validate with, rollback"
    ],
    [
-    115,
+    117,
     "G4: cut privilege across five surfaces"
    ],
    [
-    183,
+    186,
     "G4 in code: sweep the grants, ring the policies"
    ],
    [
-    241,
+    244,
     "G4: requirement, evidence, availability, rollback"
    ],
    [
-    302,
+    299,
     "G5: build the target, run in parallel, then disable"
    ],
    [
-    360,
+    357,
     "G5 in code: test the exchange, plan the Kerberos moves"
    ],
    [
-    417,
+    414,
     "G5: the managed service account standard"
    ],
    [
@@ -9051,35 +9051,35 @@
     "G5: requirement, evidence, availability, rollback"
    ],
    [
-    533,
+    552,
     "G6: owner change, orphans and owner reviews"
    ],
    [
-    588,
+    603,
     "G6: disable first, then delete"
    ],
    [
-    644,
+    664,
     "G6 in code: drift, the review cycle, the evidence chain"
    ],
    [
-    705,
+    715,
     "G6: requirement, evidence, availability, rollback"
    ],
    [
-    766,
+    771,
     "SQL Server: the engine, the instance, the applications"
    ],
    [
-    828,
+    829,
     "AI agents: sponsors, blueprints and gated creation"
    ],
    [
-    892,
+    887,
     "Evidence and rollback across the track"
    ],
    [
-    953,
+    954,
     "The dangers to keep in view, and where to go next"
    ]
   ],
@@ -9278,47 +9278,47 @@
     "The Reference Tab"
    ],
    [
-    33,
+    39,
     "Why a Reference tab"
    ],
    [
-    70,
+    74,
     "Six core pages at a glance"
    ],
    [
-    97,
+    109,
     "Run it: the Command Reference"
    ],
    [
-    142,
+    154,
     "Prove it: the Federal Framework Crosswalk"
    ],
    [
-    212,
+    224,
     "Prove it: the RMF Map"
    ],
    [
-    272,
+    284,
     "Prove it: the M-19-17 and FICAM Crosswalk"
    ],
    [
-    337,
+    349,
     "Prove it: the Microsoft Practice Crosswalk"
    ],
    [
-    400,
+    412,
     "Trust it: the Source Register"
    ],
    [
-    456,
+    468,
     "How the six pages fit together"
    ],
    [
-    505,
+    517,
     "Where to start, by role"
    ],
    [
-    538,
+    550,
     "How the pages stay honest"
    ]
   ],
@@ -9565,35 +9565,35 @@
     "Before you buy: check the evidence, not the brochure"
    ],
    [
-    421,
+    419,
     "Product evidence status, as of October 22, 2026"
    ],
    [
-    473,
+    469,
     "Divisions get a fenced scope; everything else is denied"
    ],
    [
-    525,
+    518,
     "Overlapping space, views and tags keep divisions apart"
    ],
    [
-    575,
+    568,
     "Approvals work only if nothing goes around them"
    ],
    [
-    625,
+    618,
     "Four delegation patterns, four sets of trade-offs"
    ],
    [
-    672,
+    665,
     "Worked example: four divisions, one governed platform"
    ],
    [
-    721,
+    714,
     "Who decides, under Book 08's responsibility matrix"
    ],
    [
-    771,
+    764,
     "Decisions to make, and the next steps"
    ]
   ],
@@ -10088,23 +10088,23 @@
     "Patching, settings and hardening baselines"
    ],
    [
-    696,
+    705,
     "Who owns the configuration: Git and Ansible"
    ],
    [
-    752,
+    760,
     "The alignment checklist: seven questions"
    ],
    [
-    822,
+    831,
     "Federal mapping: configuration and inventory"
    ],
    [
-    894,
+    903,
     "Federal mapping: resolution, logging and Protective DNS"
    ],
    [
-    971,
+    979,
     "Where Infoblox fits, and what to confirm"
    ]
   ],
@@ -10222,87 +10222,87 @@
     "vNIOS on VMware, Azure and AWS"
    ],
    [
-    366,
+    365,
     "Part 2: Migrate from Microsoft"
    ],
    [
-    385,
+    384,
     "Method A: manage the Windows servers, then take over"
    ],
    [
-    433,
+    432,
     "Method B: import zones by transfer; bulk data by CSV"
    ],
    [
-    480,
+    479,
     "AD zones and Kerberos-signed updates: use AES"
    ],
    [
-    535,
+    534,
     "DHCP takeover: change assignments, never remove first"
    ],
    [
-    582,
+    581,
     "DHCP failover and DHCPv6 on NIOS"
    ],
    [
-    632,
+    631,
     "Rollback: what reverses, and how"
    ],
    [
-    681,
+    680,
     "Part 3: Sign and harden"
    ],
    [
-    700,
+    699,
     "DNSSEC on NIOS: set parameters before you sign"
    ],
    [
-    749,
+    748,
     "The HSM and DS publication"
    ],
    [
-    796,
+    795,
     "Hardening NIOS: the agency's settings baseline"
    ],
    [
-    868,
+    864,
     "FIPS mode: the procedure and what it changes"
    ],
    [
-    914,
+    910,
     "Administrator access and two upgrade gates"
    ],
    [
-    961,
+    957,
     "Part 4: Operate and evidence"
    ],
    [
-    980,
+    976,
     "Upgrades: five steps, and the point of no return"
    ],
    [
-    1030,
+    1026,
     "Patching: hotfixes, images and known exploits"
    ],
    [
-    1071,
+    1067,
     "Backup, restore and Grid Master recovery"
    ],
    [
-    1120,
+    1116,
     "Logging and evidence for the SIEM"
    ],
    [
-    1167,
+    1164,
     "Automation: what you can codify, and what you can't"
    ],
    [
-    1214,
+    1210,
     "The build mapped to Book 08's six phases"
    ],
    [
-    1265,
+    1261,
     "Decisions, vendor asks and next steps"
    ]
   ],
@@ -10343,119 +10343,119 @@
     "Grid architecture: one database, many members"
    ],
    [
-    230,
+    225,
     "Universal DDI and the Infoblox Portal, with its limits"
    ],
    [
-    280,
+    275,
     "DNS: views, DNSSEC, DNS Firewall and encrypted DNS"
    ],
    [
-    335,
+    330,
     "DHCP and IPAM: failover, network views, discovery"
    ],
    [
-    385,
+    380,
     "Threat Defense: DNS-layer security and intelligence"
    ],
    [
-    438,
+    433,
     "Automation and logging: APIs, IaC, SIEM, reporting"
    ],
    [
-    489,
+    484,
     "Module 2: Why Infoblox, and why federal needs it"
    ],
    [
-    509,
+    504,
     "From requirement to capability to Infoblox feature"
    ],
    [
-    563,
+    558,
     "FedRAMP scope: what the Moderate listing covers"
    ],
    [
-    616,
+    608,
     "Trinzic hardware against the workbook's design"
    ],
    [
-    669,
+    662,
     "Trinzic alone, or with cloud DDI?"
    ],
    [
-    727,
+    719,
     "Assurance: baselines, FIPS 140, NIAP and SP 800-81r3"
    ],
    [
-    792,
+    781,
     "A fair comparison: dedicated DDI and native clouds"
    ],
    [
-    849,
+    833,
     "Risks: certifications, vulnerabilities, authorization"
    ],
    [
-    901,
+    885,
     "Risks: cost, capacity, features, and procurement asks"
    ],
    [
-    951,
+    935,
     "Module 3: Divisions on NIOS"
    ],
    [
-    969,
+    952,
     "The NIOS permission model: deny first, most specific"
    ],
    [
-    1018,
+    1001,
     "Scoping an admin group to one division"
    ],
    [
-    1064,
+    1047,
     "Network views, DNS views and extensible attributes"
    ],
    [
-    1115,
+    1098,
     "Approval workflow, and the CSV import gap"
    ],
    [
-    1163,
+    1146,
     "Admin sign-in: PIV, SAML with Entra, directories"
    ],
    [
-    1211,
+    1192,
     "Microsoft servers, what stays central, and reporting"
    ],
    [
-    1263,
+    1244,
     "Separating DNS, DHCP and IPAM by team"
    ],
    [
-    1316,
+    1296,
     "Service teams and divisions together"
    ],
    [
-    1366,
+    1347,
     "Module 4: Universal DDI divisions and operating model"
    ],
    [
-    1385,
+    1365,
     "Universal DDI: access views, IP spaces, federation"
    ],
    [
-    1438,
+    1419,
     "Four delegation patterns and their trade-offs"
    ],
    [
-    1489,
+    1470,
     "Worked example: four divisions on one Grid"
    ],
    [
-    1540,
+    1521,
     "Who does what: the DDI responsibility matrix"
    ],
    [
-    1592,
+    1573,
     "Rollout sequence, decisions and next steps"
    ]
   ],

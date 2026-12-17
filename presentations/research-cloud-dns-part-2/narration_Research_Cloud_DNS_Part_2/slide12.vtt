@@ -1,93 +1,84 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:03.975
+00:00:00.100 --> 00:00:04.025
 The patching sources are ISC's,
 and the clock is CISA's.
 
 2
-00:00:03.975 --> 00:00:07.016
+00:00:04.025 --> 00:00:06.754
 Subscribe to ISC's
 bind-announce list and check
 
 3
-00:00:07.016 --> 00:00:10.212
+00:00:06.754 --> 00:00:09.675
 its vulnerability matrix
 for each version in use.
 
 4
-00:00:10.212 --> 00:00:15.702
+00:00:09.675 --> 00:00:15.033
 And patch to CISA's clock: Binding
 Operational Directive 26-04, from June 2026,
 
 5
-00:00:15.702 --> 00:00:20.763
+00:00:15.033 --> 00:00:19.972
 replaced the older remediation
 directives with risk-based timelines,
 
 6
-00:00:20.763 --> 00:00:26.338
+00:00:19.972 --> 00:00:25.413
 the shortest three days for the highest-risk
 flaws in publicly exposed assets.
 
 7
-00:00:26.338 --> 00:00:28.424
+00:00:25.413 --> 00:00:27.225
 Version none hides the version.
 
 8
-00:00:28.424 --> 00:00:31.865
+00:00:27.225 --> 00:00:30.409
 Query access defaults to
 all hosts, so restrict it,
 
 9
-00:00:31.865 --> 00:00:35.138
+00:00:30.409 --> 00:00:33.438
 and restrict recursion
 to the agency's clients.
 
 10
-00:00:35.138 --> 00:00:39.476
+00:00:33.438 --> 00:00:37.413
 Restrict zone transfers and
 authenticate them with TSIG keys.
 
 11
-00:00:39.476 --> 00:00:44.200
+00:00:37.413 --> 00:00:40.975
 Run named unprivileged, and
 keep the host to DNS only.
 
 12
-00:00:44.200 --> 00:00:48.888
-For a baseline, CIS no longer
-lists a BIND benchmark of its own.
+00:00:40.975 --> 00:00:45.703
+For a baseline, CIS lists
+two BIND benchmarks,
 
 13
-00:00:48.888 --> 00:00:53.077
-On October 29, 2026 it listed
-two, for BIND 9.11 and 9.9;
+00:00:45.703 --> 00:00:51.325
+both for old branches, 9.11 and
+9.9, as of December 16, 2026.
 
 14
-00:00:53.077 --> 00:00:57.879
-by November 9 its BIND benchmark
-page returned not found,
-
-15
-00:00:57.879 --> 00:01:03.601
-and it points to CIS WorkBench for
-benchmarks it no longer supports.
-
-16
-00:01:03.601 --> 00:01:07.238
+00:00:51.325 --> 00:00:54.925
 There's none for 9.20 or 9.18.
 
+15
+00:00:54.925 --> 00:00:58.238
+The 9.11 benchmark can
+be read for its intent,
+
+16
+00:00:58.238 --> 00:01:02.287
+but check its settings against
+the 9.20 ARM before use.
+
 17
-00:01:07.238 --> 00:01:12.071
-The retired 9.11 benchmark can
-still be read for its intent,
-
-18
-00:01:12.071 --> 00:01:14.387
-checked against the 9.20 ARM.
-
-19
-00:01:14.387 --> 00:01:20.125
+00:01:02.287 --> 00:01:07.560
 So the agency states its own profile,
 approved by the CISO, as design guidance.

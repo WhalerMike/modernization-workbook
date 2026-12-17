@@ -1,62 +1,62 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:05.332
+00:00:00.100 --> 00:00:05.374
 Now the question many agencies care about
 most: can divisions run their own DNS,
 
 2
-00:00:05.332 --> 00:00:08.988
+00:00:05.374 --> 00:00:09.025
 DHCP and IPAM without
 breaking central governance?
 
 3
-00:00:08.988 --> 00:00:14.176
+00:00:09.025 --> 00:00:13.863
 The workbook's DNS design says yes, if
 the platform supports the right model.
 
 4
-00:00:14.176 --> 00:00:19.431
+00:00:13.863 --> 00:00:18.815
 Corporate administrators see everything,
 and each division gets a fenced scope of
 
 5
-00:00:19.431 --> 00:00:22.249
+00:00:18.815 --> 00:00:21.470
 its own zones, address
 blocks and DHCP scopes,
 
 6
-00:00:22.249 --> 00:00:24.763
+00:00:21.470 --> 00:00:23.838
 with everything else denied by default.
 
 7
-00:00:24.763 --> 00:00:29.123
+00:00:23.838 --> 00:00:27.756
 In Infoblox, for example, one setting
 stops a division with access to a
 
 8
-00:00:29.123 --> 00:00:33.637
+00:00:27.756 --> 00:00:31.812
 shared zone from pointing a name into
 another division's address space.
 
 9
-00:00:33.637 --> 00:00:36.973
+00:00:31.812 --> 00:00:34.943
 Only central superusers
 create groups and roles,
 
 10
-00:00:36.973 --> 00:00:39.576
+00:00:34.943 --> 00:00:37.387
 so a division can't widen its own rights.
 
 11
-00:00:39.576 --> 00:00:42.976
+00:00:37.387 --> 00:00:40.747
 Administrators sign in with
 PIV, or single sign-on,
 
 12
-00:00:42.976 --> 00:00:45.713
+00:00:40.747 --> 00:00:43.450
 and you keep a local break-glass account.
 
 13
-00:00:45.713 --> 00:00:47.660
+00:00:43.450 --> 00:00:45.340
 So how are divisions kept apart?

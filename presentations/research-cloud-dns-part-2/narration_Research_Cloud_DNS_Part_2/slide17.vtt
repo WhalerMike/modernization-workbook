@@ -1,66 +1,66 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:01.650
+00:00:00.100 --> 00:00:01.600
 Where does Infoblox fit?
 
 2
-00:00:01.650 --> 00:00:06.094
+00:00:01.600 --> 00:00:05.610
 Where the Grid already runs the
 agency's DNS, vNIOS is the choice,
 
 3
-00:00:06.094 --> 00:00:11.050
+00:00:05.610 --> 00:00:10.138
 because it joins the same Grid and
 gets its policy from the Grid Master.
 
 4
-00:00:11.050 --> 00:00:13.512
+00:00:10.138 --> 00:00:12.624
 The same criteria apply as for BIND.
 
 5
-00:00:13.512 --> 00:00:15.849
+00:00:12.624 --> 00:00:14.937
 Confirm its failover in GovCloud.
 
 6
-00:00:15.849 --> 00:00:17.818
+00:00:14.937 --> 00:00:16.856
 The open points for this part:
 
 7
-00:00:17.818 --> 00:00:22.739
+00:00:16.856 --> 00:00:21.649
 whether Oracle's VCN resolver passes
 DNSSEC data to a resolver behind it,
 
 8
-00:00:22.739 --> 00:00:27.987
+00:00:21.649 --> 00:00:26.763
 and whether CISA's Protective DNS
 returns DNSSEC data to agency forwarders.
 
 9
-00:00:27.987 --> 00:00:32.063
+00:00:26.763 --> 00:00:30.537
 And the illustrative configuration
 hasn't yet run in a VPC.
 
 10
-00:00:32.063 --> 00:00:36.355
+00:00:30.537 --> 00:00:34.432
 The next steps: ask the seven
 questions of every cloud BIND server,
 
 11
-00:00:36.355 --> 00:00:40.965
+00:00:34.432 --> 00:00:38.614
 build the forwarder pattern in a test
 account in each Region and realm,
 
 12
-00:00:40.965 --> 00:00:45.099
+00:00:38.614 --> 00:00:42.363
 and run the workbook's DNS
 validation matrix from every origin.
 
 13
-00:00:45.099 --> 00:00:50.025
+00:00:42.363 --> 00:00:46.724
 This is research under review, not an
 endorsement by any federal agency.
 
 14
-00:00:50.025 --> 00:00:51.287
+00:00:46.724 --> 00:00:47.620
 Thank you.

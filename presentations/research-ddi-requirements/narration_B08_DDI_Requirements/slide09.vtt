@@ -1,63 +1,63 @@
 WEBVTT
 
 1
-00:00:00.050 --> 00:00:06.000
+00:00:00.100 --> 00:00:06.162
 Here's what those checks returned for
 four DDI products on October 22, 2026.
 
 2
-00:00:06.000 --> 00:00:10.050
+00:00:06.162 --> 00:00:10.149
 It's a snapshot, not a ranking,
 so confirm on the day you decide.
 
 3
-00:00:10.050 --> 00:00:14.467
+00:00:10.149 --> 00:00:14.358
 Only Infoblox Government Cloud has
 a FedRAMP listing, at Moderate,
 
 4
-00:00:14.467 --> 00:00:18.000
+00:00:14.358 --> 00:00:17.725
 and it covers the SaaS, not
 the on-premises appliances.
 
 5
-00:00:18.000 --> 00:00:21.125
+00:00:17.725 --> 00:00:20.613
 The others run inside the
 agency's own boundary.
 
 6
-00:00:21.125 --> 00:00:25.912
-Only Infoblox has vendor-specific
-STIGs, which are a High only reference.
+00:00:20.613 --> 00:00:25.563
+Only Infoblox has vendor-specific STIGs,
+which an agency can choose as a baseline.
 
 7
-00:00:25.912 --> 00:00:29.777
+00:00:25.563 --> 00:00:29.143
 Only BlueCat holds an active
 FIPS 140-3 certificate,
 
 8
-00:00:29.777 --> 00:00:34.450
+00:00:29.143 --> 00:00:33.474
 while Infoblox's newer modules
 are still in NIST's review queue.
 
 9
-00:00:34.450 --> 00:00:37.984
+00:00:33.474 --> 00:00:36.836
 None of the four has a
 current NIAP certification,
 
 10
-00:00:37.984 --> 00:00:40.312
+00:00:36.836 --> 00:00:39.050
 and none is on the latest CDM list.
 
 11
-00:00:40.312 --> 00:00:42.891
+00:00:39.050 --> 00:00:41.377
 So every candidate has a gap to close,
 
 12
-00:00:42.891 --> 00:00:46.587
+00:00:41.377 --> 00:00:44.712
 in the contract or in a plan
 of action and milestones.
 
 13
-00:00:46.587 --> 00:00:47.830
+00:00:44.712 --> 00:00:46.150
 Now, who runs it.

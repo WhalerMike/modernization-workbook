@@ -1,97 +1,97 @@
 {
  "1": [
   [
-   0.05,
-   6.338,
+   0.1,
+   6.25,
    "The Reference tab of the Federal Modernization Workbook holds six core pages that nobody reads front to back."
   ],
   [
-   6.388,
-   9.412,
+   6.3,
+   9.262,
    "You open them when you need an answer: which command does this, which framework applies, where the Risk Management Framework is covered, whether a source is still current."
   ],
   [
-   15.8,
-   7.138,
+   15.562,
+   6.737,
    "Two newer pages sit beside them on the site only, the Learn Coverage Map and the Zero Trust Closure Coverage tracker."
   ],
   [
-   22.938,
-   7.287,
+   22.3,
+   6.513,
    "This briefing walks through each of the six core pages, the question it answers, and why the workbook would be weaker without it."
   ],
   [
-   30.225,
-   6.975,
+   28.812,
+   6.575,
    "Then it shows how the pages fit together, who should open which one first, and how each page tells you how far to trust it."
   ]
  ],
  "2": [
   [
-   0.05,
-   3.65,
+   0.1,
+   3.45,
    "Each book answers one question in depth, in reading order."
   ],
   [
-   3.7,
-   8.137,
+   3.5,
+   7.513,
    "But an engineer, an I S S O or an authorizing official usually arrives with a question that cuts across all twenty-one books."
   ],
   [
-   11.838,
-   4.525,
+   11.012,
+   4.2,
    "The Reference tab exists for those questions, and they fall into three kinds."
   ],
   [
-   16.363,
-   4.25,
+   15.213,
+   3.812,
    "Run it: which command does the job, and which chapter teaches it."
   ],
   [
-   20.613,
-   5.925,
+   19.025,
+   5.575,
    "Prove it: which federal requirement a piece of work supports, and what evidence an assessor would read."
   ],
   [
-   26.538,
-   3.888,
+   24.6,
+   3.95,
    "Trust it: whether the sources behind all of this are still current."
   ],
   [
-   30.425,
-   2.975,
+   28.55,
+   2.7,
    "Every page on the tab answers one of those three."
   ]
  ],
  "3": [
   [
-   0.05,
-   3.325,
+   0.1,
+   2.987,
    "Here are the six pages, with the job each one does."
   ],
   [
-   3.375,
-   3.275,
+   3.038,
+   3.175,
    "One page helps you run the kits: the Command Reference."
   ],
   [
-   6.65,
-   10.3,
+   6.213,
+   10.213,
    "Four help you prove compliance: the Federal Framework Crosswalk, the RMF Map, the M nineteen seventeen and fye-cam Crosswalk, and the Microsoft Practice Crosswalk."
   ],
   [
-   16.95,
-   3.575,
+   16.425,
+   3.5,
    "And one keeps everything trustworthy: the Source Register."
   ],
   [
-   20.525,
-   2.612,
+   19.925,
+   2.388,
    "The next six slides take them one at a time."
   ],
   [
-   23.137,
-   9.05,
+   22.312,
+   8.537,
    "The tab also carries two site-only pages, the Learn Coverage Map and the Zero Trust Closure Coverage tracker, which this briefing doesn't cover."
   ]
  ],
@@ -270,43 +270,43 @@
  ],
  "8": [
   [
-   0.05,
-   19.375,
+   0.1,
+   18.425,
    "The books recommend Microsoft practices chapter by chapter: block legacy authentication, require phishing-resistant M F A, put privileged roles behind Privileged Identity Management, use device compliance as the access signal, connect servers through Azure Arc, and move sequel Server to Entra authentication."
   ],
   [
-   19.425,
-   4.263,
+   18.525,
+   3.625,
    "This crosswalk puts 33 of those practices in one table."
   ],
   [
-   23.688,
-   14.188,
+   22.15,
+   13.662,
    "Each row gives the practice and its chapter, the Microsoft Learn page that defines it, the automated check that confirms it, either a sis-uh ScubaGear policy I D or an Azure Policy built-in, and the date the row was last reviewed."
   ],
   [
-   37.875,
-   4.075,
+   35.812,
+   3.925,
    "Seeing them side by side surfaced things no single chapter shows."
   ],
   [
-   41.95,
-   6.8,
-   "One policy carries two version numbers between ScubaGear and the B O D twenty-five oh-one list."
+   39.737,
+   9.45,
+   "One policy carried two version numbers between ScubaGear and the B O D twenty-five oh-one list, until sis-uh updated the list in December 2026."
   ],
   [
-   48.75,
-   2.462,
+   49.188,
+   2.388,
    "Intune has no ScubaGear coverage."
   ],
   [
-   51.212,
-   6.6,
+   51.575,
+   6.362,
    "And Arc-enabled sequel Server has no built-in policy for Entra authentication, so it needs a custom check."
   ],
   [
-   57.812,
-   1.462,
+   57.938,
+   1.575,
    "The page is a draft."
   ]
  ],
@@ -428,43 +428,43 @@
  ],
  "12": [
   [
-   0.05,
-   5.838,
+   0.1,
+   5.713,
    "Finally, a reference page is only useful if you know how far to trust it, so each one tells you."
   ],
   [
-   5.888,
-   7.825,
+   5.763,
+   7.263,
    "The marks come from reading the chapters, not counting keywords: every hit is opened in context, and false matches are dropped."
   ],
   [
-   13.713,
-   6.638,
+   13.025,
+   5.987,
    "Each page shows its status, draft, in review or approved, and the date someone last reviewed it."
   ],
   [
-   20.35,
-   7.812,
+   19.012,
+   7.125,
    "A page left unreviewed for more than 90 days is flagged on the page and in the weekly source-watch issue until someone reviews it."
   ],
   [
-   28.163,
-   1.863,
+   26.137,
+   1.788,
    "And the gaps stay on the page."
   ],
   [
-   30.025,
-   9.05,
+   27.925,
+   8.5,
    "Partial rows, gaps and out-of-scope items are listed with their reasons, and where no automated check exists, the row says so rather than inventing one."
   ],
   [
-   39.075,
-   9.637,
+   36.425,
+   8.863,
    "Each of the six core pages also downloads as a Word document, and the Reference Set puts all six in one file, from the Reference tab or the Downloads page."
   ],
   [
-   48.712,
-   0.762,
+   45.288,
+   0.887,
    "Thank you."
   ]
  ]

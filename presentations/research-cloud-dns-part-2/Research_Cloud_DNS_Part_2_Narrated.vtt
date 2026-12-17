@@ -715,441 +715,432 @@ BIND's log is the record of who asked.
 Without it, cloud DNS is a blind spot.
 
 151
-00:10:33.640 --> 00:10:37.565
+00:10:33.690 --> 00:10:37.615
 The patching sources are ISC's,
 and the clock is CISA's.
 
 152
-00:10:37.565 --> 00:10:40.606
+00:10:37.615 --> 00:10:40.344
 Subscribe to ISC's
 bind-announce list and check
 
 153
-00:10:40.606 --> 00:10:43.802
+00:10:40.344 --> 00:10:43.265
 its vulnerability matrix
 for each version in use.
 
 154
-00:10:43.802 --> 00:10:49.292
+00:10:43.265 --> 00:10:48.623
 And patch to CISA's clock: Binding
 Operational Directive 26-04, from June 2026,
 
 155
-00:10:49.292 --> 00:10:54.353
+00:10:48.623 --> 00:10:53.562
 replaced the older remediation
 directives with risk-based timelines,
 
 156
-00:10:54.353 --> 00:10:59.928
+00:10:53.562 --> 00:10:59.003
 the shortest three days for the highest-risk
 flaws in publicly exposed assets.
 
 157
-00:10:59.928 --> 00:11:02.014
+00:10:59.003 --> 00:11:00.815
 Version none hides the version.
 
 158
-00:11:02.014 --> 00:11:05.455
+00:11:00.815 --> 00:11:03.999
 Query access defaults to
 all hosts, so restrict it,
 
 159
-00:11:05.455 --> 00:11:08.728
+00:11:03.999 --> 00:11:07.028
 and restrict recursion
 to the agency's clients.
 
 160
-00:11:08.728 --> 00:11:13.066
+00:11:07.028 --> 00:11:11.003
 Restrict zone transfers and
 authenticate them with TSIG keys.
 
 161
-00:11:13.066 --> 00:11:17.790
+00:11:11.003 --> 00:11:14.565
 Run named unprivileged, and
 keep the host to DNS only.
 
 162
-00:11:17.790 --> 00:11:22.478
-For a baseline, CIS no longer
-lists a BIND benchmark of its own.
+00:11:14.565 --> 00:11:19.293
+For a baseline, CIS lists
+two BIND benchmarks,
 
 163
-00:11:22.478 --> 00:11:26.667
-On October 29, 2026 it listed
-two, for BIND 9.11 and 9.9;
+00:11:19.293 --> 00:11:24.915
+both for old branches, 9.11 and
+9.9, as of December 16, 2026.
 
 164
-00:11:26.667 --> 00:11:31.469
-by November 9 its BIND benchmark
-page returned not found,
-
-165
-00:11:31.469 --> 00:11:37.191
-and it points to CIS WorkBench for
-benchmarks it no longer supports.
-
-166
-00:11:37.191 --> 00:11:40.828
+00:11:24.915 --> 00:11:28.515
 There's none for 9.20 or 9.18.
 
+165
+00:11:28.515 --> 00:11:31.828
+The 9.11 benchmark can
+be read for its intent,
+
+166
+00:11:31.828 --> 00:11:35.877
+but check its settings against
+the 9.20 ARM before use.
+
 167
-00:11:40.828 --> 00:11:45.661
-The retired 9.11 benchmark can
-still be read for its intent,
-
-168
-00:11:45.661 --> 00:11:47.977
-checked against the 9.20 ARM.
-
-169
-00:11:47.977 --> 00:11:36.850
+00:11:35.877 --> 00:11:41.450
 So the agency states its own profile,
 approved by the CISO, as design guidance.
 
-170
-00:11:36.850 --> 00:11:39.575
+168
+00:11:45.200 --> 00:11:47.925
 Who owns a cloud BIND
 server's configuration?
 
-171
-00:11:39.575 --> 00:11:42.588
+169
+00:11:47.925 --> 00:11:50.938
 The workbook's Ansible
 guide manages such Linux
 
-172
-00:11:42.588 --> 00:11:45.450
+170
+00:11:50.938 --> 00:11:53.800
 hosts by playbook from
 a reviewed repository.
 
-173
-00:11:45.450 --> 00:11:48.588
+171
+00:11:53.800 --> 00:11:56.938
 Four practices make it
 work, as design guidance.
 
-174
-00:11:48.588 --> 00:11:52.392
+172
+00:11:56.938 --> 00:12:00.742
 Rendered, not typed: BIND's
 configuration is a template
 
-175
-00:11:52.392 --> 00:11:55.775
+173
+00:12:00.742 --> 00:12:04.125
 rendered from data the
 DDI policy plane exports.
 
-176
-00:11:55.775 --> 00:12:00.735
+174
+00:12:04.125 --> 00:12:09.085
 Checked before it lands: every change
 arrives by reviewed pull request,
 
-177
-00:12:00.735 --> 00:12:04.013
+175
+00:12:09.085 --> 00:12:12.363
 and CI and the playbook
 both run BIND's checkers.
 
-178
-00:12:04.013 --> 00:12:08.498
+176
+00:12:12.363 --> 00:12:16.848
 Git is the evidence: the commit
 and tag are the CM-2 baseline,
 
-179
-00:12:08.498 --> 00:12:14.200
+177
+00:12:16.848 --> 00:12:22.550
 the pull request is the CM-3 change
 record, and check-mode runs report drift.
 
-180
-00:12:14.200 --> 00:12:19.975
+178
+00:12:22.550 --> 00:12:28.325
 One owning tool: Ansible owns named.conf on
 these hosts, and nothing else writes it.
 
-181
-00:12:19.975 --> 00:12:22.550
+179
+00:12:28.325 --> 00:12:30.900
 A hand edit is drift, to be reverted.
 
-182
-00:12:22.550 --> 00:12:24.215
+180
+00:12:30.900 --> 00:12:32.565
 And secrets stay out of Git:
 
-183
-00:12:24.215 --> 00:12:28.440
+181
+00:12:32.565 --> 00:12:36.790
 keys and certificates come from
 the secrets store at run time.
 
-184
-00:12:32.190 --> 00:12:35.865
+182
+00:12:40.540 --> 00:12:44.215
 Here's the checklist, seven
 questions an agency asks
 
-185
-00:12:35.865 --> 00:12:39.540
+183
+00:12:44.215 --> 00:12:47.890
 of each BIND server it adds
 in AWS, as design guidance.
 
-186
-00:12:39.540 --> 00:12:45.040
+184
+00:12:47.890 --> 00:12:53.390
 First establish whether they're EC2
 instances or VMware guests on AWS.
 
-187
-00:12:45.040 --> 00:12:51.065
+185
+00:12:53.390 --> 00:12:59.415
 One, role: a forwarder, resolver or
 secondary aligns; a primary doesn't.
 
-188
-00:12:51.065 --> 00:12:56.715
+186
+00:12:59.415 --> 00:13:05.065
 Two, source of truth: no zones, or
 zones transferred from the DDI platform.
 
-189
-00:12:56.715 --> 00:13:02.290
+187
+00:13:05.065 --> 00:13:10.640
 Three, why BIND: a stated need from the
 criteria, or a bridge with an end date.
 
-190
-00:13:02.290 --> 00:13:04.439
+188
+00:13:10.640 --> 00:13:12.789
 Four, configuration: rendered,
 
-191
-00:13:04.439 --> 00:13:08.565
+189
+00:13:12.789 --> 00:13:16.915
 reviewed and applied by
 automation, not edited on the host.
 
-192
-00:13:08.565 --> 00:13:12.029
+190
+00:13:16.915 --> 00:13:20.379
 Five, placement: the
 hub VPC of each Region,
 
-193
-00:13:12.029 --> 00:13:15.290
+191
+00:13:20.379 --> 00:13:23.640
 at least two servers, rules shared once.
 
-194
-00:13:15.290 --> 00:13:20.372
+192
+00:13:23.640 --> 00:13:28.722
 Six, shared policy: logs in the
 SIEM with the M-26-14 retention,
 
-195
-00:13:20.372 --> 00:13:26.090
+193
+00:13:28.722 --> 00:13:34.440
 the same policy-zone feed, and
 Protective DNS as the only upstream.
 
-196
-00:13:26.090 --> 00:13:32.252
+194
+00:13:34.440 --> 00:13:40.602
 Seven: a supported branch, a stated
 baseline, a CMDB record and a named owner.
 
-197
-00:13:32.252 --> 00:13:35.089
+195
+00:13:40.602 --> 00:13:43.439
 Rows two and four are the serious signals.
 
-198
-00:13:35.089 --> 00:13:39.210
+196
+00:13:43.439 --> 00:13:47.560
 Row three alone means the
 servers may not be needed at all.
 
-199
-00:13:42.960 --> 00:13:48.899
+197
+00:13:51.310 --> 00:13:57.249
 The federal mapping reuses
 the NIST SP 800-53 controls
 
-200
-00:13:48.899 --> 00:13:52.173
+198
+00:13:57.249 --> 00:14:00.523
 that the workbook's DNS
 design has already verified.
 
-201
-00:13:52.173 --> 00:13:57.360
+199
+00:14:00.523 --> 00:14:05.710
 It's illustrative, so validate it against
 the system's own authorization boundary.
 
-202
-00:13:57.360 --> 00:13:59.935
+200
+00:14:05.710 --> 00:14:08.285
 Configuration and inventory first.
 
-203
-00:13:59.935 --> 00:14:03.113
+201
+00:14:08.285 --> 00:14:11.463
 CM-2, the baseline:
 the evidence is the Git
 
-204
-00:14:03.113 --> 00:14:06.773
+202
+00:14:11.463 --> 00:14:15.123
 commit and tag of the
 rendered configuration.
 
-205
-00:14:06.773 --> 00:14:11.648
+203
+00:14:15.123 --> 00:14:19.998
 CM-3, change control: pull
 requests with required review.
 
-206
-00:14:11.648 --> 00:14:18.248
+204
+00:14:19.998 --> 00:14:26.598
 CM-6, configuration settings: the agency's
 stated profile, plus drift reports.
 
-207
-00:14:18.248 --> 00:14:23.567
+205
+00:14:26.598 --> 00:14:31.917
 CM-7, least functionality: a dedicated
 DNS host, one role per server,
 
-208
-00:14:23.567 --> 00:14:28.197
+206
+00:14:31.917 --> 00:14:36.547
 the version hidden, and
 recursion and transfers limited.
 
-209
-00:14:28.197 --> 00:14:32.050
+207
+00:14:36.547 --> 00:14:40.400
 CM-8, inventory: a CMDB
 record for each server
 
-210
-00:14:32.050 --> 00:14:36.436
+208
+00:14:40.400 --> 00:14:44.786
 and an IPAM entry for each
 address, with an owner.
 
-211
-00:14:36.436 --> 00:14:40.400
+209
+00:14:44.786 --> 00:14:48.750
 And SI-2, flaw remediation:
 a supported BIND branch,
 
-212
-00:14:40.400 --> 00:14:44.461
+210
+00:14:48.750 --> 00:14:52.811
 ISC's announcement list
 and vulnerability matrix,
 
-213
-00:14:44.461 --> 00:14:51.110
+211
+00:14:52.811 --> 00:14:59.460
 and remediation inside the timelines of
 Binding Operational Directive 26-04.
 
-214
-00:14:54.860 --> 00:14:58.180
+212
+00:15:03.210 --> 00:15:06.530
 Then resolution, logging
 and Protective DNS.
 
-215
-00:14:58.180 --> 00:15:03.293
+213
+00:15:06.530 --> 00:15:11.643
 SC-20 asks for signed authoritative
 data: the zone's one owner signs it,
 
-216
-00:15:03.293 --> 00:15:07.510
+214
+00:15:11.643 --> 00:15:15.860
 and cloud secondaries serve
 signed data and hold no keys.
 
-217
-00:15:07.510 --> 00:15:13.761
+215
+00:15:15.860 --> 00:15:22.111
 SC-21 asks for validation: validation on,
 the exceptions list from the policy plane,
 
-218
-00:15:13.761 --> 00:15:17.897
+216
+00:15:22.111 --> 00:15:26.247
 and VPC Resolver validation
 where BIND forwards to it.
 
-219
-00:15:17.897 --> 00:15:23.134
+217
+00:15:26.247 --> 00:15:31.484
 SC-22: at least two servers
 per Region, roles separated.
 
-220
-00:15:23.134 --> 00:15:28.973
+218
+00:15:31.484 --> 00:15:37.323
 SI-4 treats DNS as a detection source,
 with every filter's hits in the SIEM.
 
-221
-00:15:28.973 --> 00:15:35.748
+219
+00:15:37.323 --> 00:15:44.098
 AU-2 and AU-12: BIND's logs beside
 the three clouds' resolver logs,
 
-222
-00:15:35.748 --> 00:15:38.936
+220
+00:15:44.098 --> 00:15:47.286
 kept for the M-26-14 retention.
 
-223
-00:15:38.936 --> 00:15:46.391
+221
+00:15:47.286 --> 00:15:54.741
 For M-22-09's encrypted DNS and resolver
 logging: encrypted DNS to clients,
 
-224
-00:15:46.391 --> 00:15:51.747
+222
+00:15:54.741 --> 00:16:00.097
 DNS over TLS upstream from BIND
 9.20, and logs at the BIND server.
 
-225
-00:15:51.747 --> 00:15:56.591
+223
+00:16:00.097 --> 00:16:04.941
 CISA's guidance: internet-bound
 forwarding only to Protective
 
-226
-00:15:56.591 --> 00:16:00.611
+224
+00:16:04.941 --> 00:16:08.961
 DNS or agency resolvers, and
 other DNS egress blocked.
 
-227
-00:16:00.611 --> 00:16:07.490
+225
+00:16:08.961 --> 00:16:15.840
 And Emergency Directive 19-01 is sunset,
 but its four actions remain sound practice.
 
-228
-00:16:11.240 --> 00:16:12.840
+226
+00:16:19.640 --> 00:16:21.140
 Where does Infoblox fit?
 
-229
-00:16:12.840 --> 00:16:17.284
+227
+00:16:21.140 --> 00:16:25.150
 Where the Grid already runs the
 agency's DNS, vNIOS is the choice,
 
-230
-00:16:17.284 --> 00:16:22.240
+228
+00:16:25.150 --> 00:16:29.678
 because it joins the same Grid and
 gets its policy from the Grid Master.
 
-231
-00:16:22.240 --> 00:16:24.702
+229
+00:16:29.678 --> 00:16:32.164
 The same criteria apply as for BIND.
 
-232
-00:16:24.702 --> 00:16:27.039
+230
+00:16:32.164 --> 00:16:34.477
 Confirm its failover in GovCloud.
 
-233
-00:16:27.039 --> 00:16:29.008
+231
+00:16:34.477 --> 00:16:36.396
 The open points for this part:
 
-234
-00:16:29.008 --> 00:16:33.929
+232
+00:16:36.396 --> 00:16:41.189
 whether Oracle's VCN resolver passes
 DNSSEC data to a resolver behind it,
 
-235
-00:16:33.929 --> 00:16:39.177
+233
+00:16:41.189 --> 00:16:46.303
 and whether CISA's Protective DNS
 returns DNSSEC data to agency forwarders.
 
-236
-00:16:39.177 --> 00:16:43.253
+234
+00:16:46.303 --> 00:16:50.077
 And the illustrative configuration
 hasn't yet run in a VPC.
 
-237
-00:16:43.253 --> 00:16:47.545
+235
+00:16:50.077 --> 00:16:53.972
 The next steps: ask the seven
 questions of every cloud BIND server,
 
-238
-00:16:47.545 --> 00:16:52.155
+236
+00:16:53.972 --> 00:16:58.154
 build the forwarder pattern in a test
 account in each Region and realm,
 
-239
-00:16:52.155 --> 00:16:56.289
+237
+00:16:58.154 --> 00:17:01.903
 and run the workbook's DNS
 validation matrix from every origin.
 
-240
-00:16:56.289 --> 00:17:01.215
+238
+00:17:01.903 --> 00:17:06.264
 This is research under review, not an
 endorsement by any federal agency.
 
-241
-00:17:01.215 --> 00:17:02.477
+239
+00:17:06.264 --> 00:17:07.160
 Thank you.

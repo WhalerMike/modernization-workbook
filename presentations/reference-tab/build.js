@@ -186,7 +186,7 @@ const card = (s, name, x, y, w, h, iconName, color, tint, headText, body, size) 
       { x: x + 0.2, y: 2.2, w: 2.55, h: 1.8, paraSpaceAfter: 6 });
   });
   callout(s, "Why", 4.3, 1.85, "FaFilter", HEX.navy, "Why it matters: ",
-    "it finds what the chapters can't see alone: one policy with two version numbers between ScubaGear and the BOD 25-01 list, Intune with no ScubaGear coverage, and no built-in policy for Entra authentication on Arc-enabled SQL Server.");
+    "it finds what the chapters can't see alone: one policy that had two version numbers between ScubaGear and the BOD 25-01 list until December 11, 2026, Intune with no ScubaGear coverage, and no built-in policy for Entra authentication on Arc-enabled SQL Server.");
   sources(s, "Sources: Microsoft Practice Crosswalk (last reviewed October 25, 2026); CISA ScubaGear; Microsoft Learn pages listed on the crosswalk.");
   notes(s, t, "Reference, Microsoft Practice Crosswalk.");
 }

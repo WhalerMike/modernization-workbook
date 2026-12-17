@@ -288,7 +288,7 @@ None of the controls says "just in time" in so many words. The book's position i
     ["MS.AAD.2.1  Block high-risk users", "CA013, block form"],
     ["MS.AAD.2.3  Block high-risk sign-ins", "CA019"],
     ["MS.AAD.3.1  Phishing-resistant MFA, all users", "CA022"],
-    ["MS.AAD.3.2  Other MFA only until then", "CA006, CA009, CA018"],
+    ["MS.AAD.3.2  MFA for all users", "CA006, CA009, CA018"],
     ["MS.AAD.3.6  Phishing-resistant MFA, privileged", "CA003"],
   ];
   leftTable(s, ["CISA required configuration", "Library policy"], req.map((r) => [{ text: r[0] }, bold(r[1], HEX.teal)]),
@@ -306,7 +306,7 @@ None of the controls says "just in time" in so many words. The book's position i
   narrate(s,
 `Now the what. The book's Conditional Access library is one policy set, numbered once: Book 02's baseline, CA001 to CA017, kept, and CA018 to CA039 for risk, privileged workstations, segmented applications and workload identities, plus a report-only probe that never enforces.
 
-It's built to CISA's Binding Operational Directive 25-01, which requires federal civilian agencies to implement CISA's mandatory configurations for in-scope cloud tenants; the deadline for the configurations effective at issuance was June 20, 2025. The table shows the Entra ID requirements that Conditional Access answers: block legacy authentication; block high-risk users; block high-risk sign-ins; phishing-resistant MFA for all users, with another method only until then; and phishing-resistant MFA for highly privileged roles.
+It's built to CISA's Binding Operational Directive 25-01, which requires federal civilian agencies to implement CISA's mandatory configurations for in-scope cloud tenants; the deadline for the configurations effective at issuance was June 20, 2025. The table shows the Entra ID requirements that Conditional Access answers: block legacy authentication; block high-risk users; block high-risk sign-ins; phishing-resistant MFA for all users; MFA of some kind for all users, which covers the time until then; and phishing-resistant MFA for highly privileged roles. CISA's December 11, 2026 update added one more that Conditional Access answers, blocking risky AI agents; that policy is in AI Identity Governance, not in this library.
 
 One choice needs an executive's attention. Microsoft's current recommendation for high-risk users is to require risk remediation. CISA's required configuration says block. The two can't both win, so in any tenant within the directive's scope the program blocks, and recovery goes through the help desk.
 
