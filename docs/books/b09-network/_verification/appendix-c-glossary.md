@@ -96,3 +96,12 @@ The claim language was narrowed under the workbook's supports-not-satisfies rule
 ## STIG wording, changed December 16, 2026
 
 The page treated STIGs as "High only." It now says a Moderate agency can choose a STIG, a CIS Benchmark or another documented baseline. Source and verdicts: the log for [Book 12, Chapter 07](../../b12-security-operations/_verification/07-patch-configuration-and-baselines.md); approval: WD-155's note.
+
+## CIS IIS benchmark, re-checked December 16, 2026
+
+| Claim | Verdict | Source |
+|---|---|---|
+| CIS lists a Microsoft IIS 10 Benchmark, version 1.2.1 | corrected (the page said CIS no longer listed one, which was true on November 9, 2026) | CIS Benchmarks list and <https://www.cisecurity.org/benchmark/microsoft_iis>, both read December 16, 2026 |
+| The workbook recommends the IIS STIGs | unchanged: the editor's decision of November 9, 2026. Its stated reason, that CIS listed no IIS benchmark, no longer holds | Editor's decision |
+
+The workbook owner approved the correction on December 16, 2026 ("Yes to all").
