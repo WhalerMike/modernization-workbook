@@ -21,7 +21,7 @@ It has one proposal, and I'll take it through four questions, the way I'd take i
 
 Book 02 made the case that identity is now where every access decision is made. This book asks where the facts behind that identity should come from. The answer is the HR system of record, starting now.
 
-Workbook: Book 03, index and Chapter 01.`);
+Workbook: HR-Driven Identity, index and Chapter 01 — Overview and Applicability.`);
 }
 
 // ------------------------------------------------------------------ Track: this book is the HR track
@@ -65,7 +65,7 @@ You know you're there when every enabled account matches an authoritative record
 
 What this book doesn't cover: devices and servers, which are Book 05, and service accounts, application principals and AI agents, which are Books 02, 06 and 17. HR never describes them.
 
-Workbook: Book 03, Chapters 01, 06, 08, 10 and 11; Book 05, Chapter 03; the attribute-driven migration guide, "Beyond users."`);
+Workbook: HR-Driven Identity, Chapters 01, 06, 08, 10 and 11; Devices & Endpoints, Chapter 03 — Where Device and Server Data Lives; the attribute-driven migration guide, "Beyond users."`);
 }
 
 // ------------------------------------------------------------------ Why 1
@@ -110,7 +110,7 @@ Zero Trust makes the gap visible. A token proves cryptographically who signed it
 
 If we do nothing, HR moves to Core HCM, identity moves to Entra ID, and we rebuild the same manual process twice, on new platforms.
 
-Workbook: Book 03, Chapters 01 and 02; Chapter 07 for the PIV office.`);
+Workbook: HR-Driven Identity, Chapters 01 and 02; Chapter 07 — Who Owns Workforce Identity, for the PIV office.`);
 }
 
 // ------------------------------------------------------------------ Why 2
@@ -153,7 +153,7 @@ So there's a window. The identity feed has to be designed in during onboarding, 
 
 One honest limit: Federal HR 2.0 covers federal employees only. Contractors and vendors need their own authoritative source, and the onboarding is the right time to decide it too.
 
-Workbook: Book 03, Chapter 03 — Federal HR 2.0 and the Core HCM Platform.`);
+Workbook: HR-Driven Identity, Chapter 03 — Federal HR 2.0 and the Core HCM Platform.`);
 }
 
 // ------------------------------------------------------------------ What 1: options
@@ -189,7 +189,7 @@ Option D starts now: HR as the source of truth, expressed in OPM's standard pers
 
 The judgment call: if HR 2.0 slipped a long way, C becomes reasonable. But D's first step, data standards, ownership and the person key, is no-regret either way.
 
-Workbook: Book 03, Chapters 01 and 03.`);
+Workbook: HR-Driven Identity, Chapters 01 and 03.`);
 }
 
 // ------------------------------------------------------------------ What 2: the data
@@ -224,7 +224,7 @@ That model is the canonical workforce identity model. Its contract is OPM's stan
 
 The rule that makes it work: every attribute gets one name, one definition and one accountable owner. When a fact is wrong, it gets fixed in its source, never patched in the directory.
 
-Workbook: Book 03, Chapter 04 — Attribute Authority; Chapter 06 — The Canonical Workforce Identity Model.`);
+Workbook: HR-Driven Identity, Chapter 04 — Attribute Authority; Chapter 06 — The Canonical Workforce Identity Model.`);
 }
 
 // ------------------------------------------------------------------ What 3: pipeline
@@ -261,7 +261,7 @@ The design fails closed. Unknown worker types are refused. A failed record is re
 
 The technology is the example, not the point. Today it's Oracle Core HCM feeding Entra ID. If the vendors change, the model and the rules hold; only the boundary changes.
 
-Workbook: Book 03, Chapter 05 — Provisioning Services.`);
+Workbook: HR-Driven Identity, Chapter 05 — Provisioning Services.`);
 }
 
 // ------------------------------------------------------------------ Who
@@ -306,7 +306,7 @@ Guards. The privacy office is in from the start. Sharing HR records with identit
 
 The data architect ties it together: owning the standards, the crosswalk and the person key, making sure every attribute has one accountable owner, and carrying the standard to the interagency forums where it's adopted.
 
-Workbook: Book 03, Chapter 07 — Who Owns Workforce Identity.`);
+Workbook: HR-Driven Identity, Chapter 07 — Who Owns Workforce Identity.`);
 }
 
 // ------------------------------------------------------------------ How 1: lifecycle and credentials
@@ -346,7 +346,7 @@ The book is precise about what the platform actually does. Lifecycle Workflows r
 
 Credentials follow the same events: PIV issuance, certificate binding and termination, and device certificates retired before the account is deleted.
 
-Workbook: Book 03, Chapter 08 — Joiner, Mover, Leaver; Chapter 09 — Credentials and Certificates; Appendix A.`);
+Workbook: HR-Driven Identity, Chapter 08 — Joiner, Mover, Leaver; Chapter 09 — Credentials and Certificates; Appendix A.`);
 }
 
 // ------------------------------------------------------------------ How 2: access and evidence
@@ -384,7 +384,7 @@ Drift is found by comparison, not by complaint: scheduled checks compare HR, the
 
 The evidence comes as a byproduct. The same records that run the lifecycle answer the auditor's oldest question: does every account belong to a current person with a current reason?
 
-Workbook: Book 03, Chapter 10 — From Attributes to Access; Chapter 11 — Drift, Metrics and Evidence.`);
+Workbook: HR-Driven Identity, Chapter 10 — From Attributes to Access; Chapter 11 — Drift, Metrics and Evidence.`);
 }
 
 // ------------------------------------------------------------------ How 3: plan
@@ -418,7 +418,7 @@ Four rules run through it. Start now, from the HR data the agency already has, a
 
 The gate thresholds, like ninety-nine percent correlation, are proposals. They're starting criteria the agency approves through its own risk governance, not federal requirements. Chapter 13 walks an illustrative agency through all seven phases.
 
-Workbook: Book 03, Chapter 12 — Execution Plan; Appendix C; Chapter 13.`);
+Workbook: HR-Driven Identity, Chapter 12 — Execution Plan; Appendix C; Chapter 13 — Reference Deployment (Illustrative).`);
 }
 
 // ------------------------------------------------------------------ Close
@@ -451,7 +451,7 @@ What we need from leadership is one decision: start HR-driven identity now, as a
 
 Book 03 has the full design, with every external claim footnoted, and Book 02 covers the directory migration it builds on. Thank you.
 
-Workbook: Book 03, Chapters 11 and 12.`);
+Workbook: HR-Driven Identity, Chapters 11 and 12.`);
 }
 
 // ------------------------------------------------------------------ Backup

@@ -18,7 +18,7 @@ const OUT = process.argv[2] || "B06_Data_Platform.pptx";
 
 Every identity program eventually reaches the database, and the database is where it finds the most Windows authentication still in use. I'll take it through why that is, what replaces it, who owns the work, and how to do it, from the estate inventory to a closure condition you can keep proving.
 
-Workbook: Book 06, index.`);
+Workbook: Data Platform: SQL Server Identity, index.`);
 }
 
 // ------------------------------------------------------------------ Why 1
@@ -55,7 +55,7 @@ Three facts make the inheritance hard to see. Windows Authentication can't be tu
 
 The book is careful about one thing: Windows Authentication was good engineering for a domain-joined estate. The case for replacing it rests on that world no longer existing, not on calling it a mistake.
 
-Workbook: Book 06, Chapter 01 — What Windows Authentication Actually Is.`);
+Workbook: Data Platform: SQL Server Identity, Chapter 01 — What Windows Authentication Actually Is.`);
 }
 
 // ------------------------------------------------------------------ Why 2
@@ -89,7 +89,7 @@ Third, service-account credentials. The directory modernization in Book 02 ends 
 
 The book is precise about 2027. There's no external NTLM deadline; Microsoft hasn't dated the disable-by-default step. The dates that are real are support dates: SQL Server 2016 went out of support in July 2026, Windows Server 2016 follows in January 2027, the last SQL Server 2014 extended-security year ends in July 2027, and SQL Server 2017 goes out of support in October 2027. SQL Server 2014 and 2017 can't use Entra authentication at all, so they reach the closed state only by upgrade or retirement.
 
-Workbook: Book 06, Chapter 02 — Why the Inheritance Must End; Chapter 21 — What Done Looks Like.`);
+Workbook: Data Platform: SQL Server Identity, Chapter 02 — Why the Inheritance Must End; Chapter 21 — What Done Looks Like.`);
 }
 
 // ------------------------------------------------------------------ What 1
@@ -119,7 +119,7 @@ The inventory has to cover the whole forest. The setspn tool needs its -F switch
 
 This is the gate for the whole program. Migrating an instance that should have been retired is the most expensive mistake it can make.
 
-Workbook: Book 06, Chapters 03 to 06; Runbook R02.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 03 to 06; Runbook R02.`);
 }
 
 // ------------------------------------------------------------------ What 2
@@ -149,7 +149,7 @@ The limits matter, and the old documents missed several. Failover cluster instan
 
 Arc is the program's chosen path, not the only one: Microsoft documents a manual setup for SQL Server 2022 and later on Windows. Arc wins because it also carries inventory, policy, updates and Defender for the host, which is Book 05.
 
-Workbook: Book 06, Chapters 09 and 10; Runbook R04.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 09 and 10; Runbook R04.`);
 }
 
 // ------------------------------------------------------------------ What 3
@@ -175,7 +175,7 @@ The migration is a parallel run. Create the Entra user beside the Windows user a
 
 One trap: the instance's Entra administrator becomes sysadmin, and changing that administrator leaves the old login as sysadmin until a DBA drops it.
 
-Workbook: Book 06, Chapters 11 and 12; Runbook R05.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 11 and 12; Runbook R05.`);
 }
 
 // ------------------------------------------------------------------ Who
@@ -209,7 +209,7 @@ Supporting: developers change connection strings and drivers, the help desk hand
 
 And there are hidden administrators. Azure Contributor on an Arc server is an indirect administrator of SQL Server on that host, and Owner or Contributor on the SQL resource can switch SQL authentication back on. Azure role assignments need the same care as sysadmin.
 
-Workbook: Book 06, Chapter 13 — Who Owns the Data Platform.`);
+Workbook: Data Platform: SQL Server Identity, Chapter 13 — Who Owns the Data Platform.`);
 }
 
 // ------------------------------------------------------------------ How 1
@@ -240,7 +240,7 @@ The details matter. LAN Manager authentication level five refuses LM and NTLM ve
 
 The fastest exit is migration itself. An instance whose logins have moved to Entra ID isn't affected by the block, so login migration and NTLM elimination are the same work.
 
-Workbook: Book 06, Chapters 14 and 15; Runbook R06.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 14 and 15; Runbook R06.`);
 }
 
 // ------------------------------------------------------------------ How 2
@@ -270,7 +270,7 @@ The application chain: the book sorts SQL-consuming applications into four class
 
 The last mile is the connection string. Every application that still says Integrated Security keeps the Windows path alive, so the application inventory is part of closure, not a follow-up.
 
-Workbook: Book 06, Chapters 16 to 19; Runbooks R07 and R08.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 16 to 19; Runbooks R07 and R08.`);
 }
 
 // ------------------------------------------------------------------ How 3
@@ -305,7 +305,7 @@ One correction matters for assessors. Entra sign-in logs can't prove per-instanc
 
 And there's a certificate layer underneath. SQL Server's TLS certificates still come from Active Directory Certificate Services in most estates. Microsoft Cloud PKI issues only to Intune-managed devices, and Intune doesn't manage Windows Server, so the server-certificate issuer is its own decision.
 
-Workbook: Book 06, Chapters 20 to 22; Runbooks R09 and R10.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 20 to 22; Runbooks R09 and R10.`);
 }
 
 // ------------------------------------------------------------------ Close
@@ -343,7 +343,7 @@ The database is where legacy authentication hides longest. Bringing it into Entr
 
 Book 06 has the narrative and ten runbooks, with every external claim footnoted. Book 05 covers Arc on servers, and Book 04 the access policy it plugs into. Thank you.
 
-Workbook: Book 06, index.`);
+Workbook: Data Platform: SQL Server Identity, index.`);
 }
 
 // ------------------------------------------------------------------ Backup

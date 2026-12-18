@@ -391,7 +391,7 @@ const CH = "Book 15, Ch 13";
     "Office of Management and Budget: M-25-21, Accelerating Federal Use of AI through Innovation, Governance, and Public Trust (April 3, 2025); M-25-22, Driving Efficient Acquisition of AI in Government (April 3, 2025); M-26-05, Adopting a Risk-based Approach to Software and Hardware Security (January 23, 2026).",
     "NIST: SP 800-218, SSDF Version 1.1 (February 2022); SP 800-218 Rev. 1, SSDF Version 1.2 (draft, December 17, 2025); SP 800-218A, generative-AI community profile (July 2024); SP 800-53 Rev. 5 release 5.2.0 and SP 800-53B baselines.",
     "ServiceNow documentation: Policy and Compliance Management; Continuous Authorization and Monitoring; Understanding PDIs; source control integration; update sets; the Automated Test Framework. ServiceNow Developer Blog, PDI reclamation (July 10, 2026). SailPoint documentation: certifications; role discovery.",
-    "Workbook: Book 15, Chapters 03, 10, 11 and 13; Book 13, Chapter 10 and Appendix B; Book 04, Chapter 09. Full footnotes with links and access dates are in each chapter at whalermike.github.io/modernization-workbook.",
+    "Workbook: Compliance Automation & Day-2 Operations, Chapters 03, 10, 11 and 13; Governance, Drift & Evidence, Chapter 10 — Operational Tempo: Ticket to Machine, Not Ticket to Human, and Appendix B; Access & Privilege, Chapter 09 — Access Governance: Packages, Reviews and Lifecycle. Full footnotes with links and access dates are in each chapter at whalermike.github.io/modernization-workbook.",
   ], 13), { x: 0.6, y: 1.5, w: 12.1, h: 5.0, paraSpaceAfter: 6, fontSize: 13 });
   sources(s, "Sources: as listed. Facts as of October 2026.");
 }

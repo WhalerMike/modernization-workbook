@@ -189,7 +189,7 @@ It runs about fifty minutes, in two parts. Part 1 is the strategy, in three modu
 
 One convention throughout. April 1, 2027 is the program's own NTLM backstop, not a Microsoft deadline, and I'll say which dates are external.
 
-Workbook: Book 06, index; Chapter 02; Runbook R01.`);
+Workbook: Data Platform: SQL Server Identity, index; Chapter 02 — Why the Inheritance Must End; Runbook R01.`);
 }
 
 // ================================================================== MODULE 1
@@ -200,7 +200,7 @@ divider(MODS[0], [
 ], "Sources: Book 06, Chapters 01–06.",
 `Module 1: the inheritance and the estate. Three slides. First, what Windows Authentication in SQL Server actually is, precisely enough to see where NTLM hides. Second, the three drivers that end it, and the 2027 dates that are real. Third, the inventory, the rationalization lenses and the retain, consolidate or retire gate, which decides which instances enter the migration at all. The book's whole order, assess and consolidate, enable Arc, migrate logins, then eliminate NTLM, comes out of this module.
 
-Workbook: Book 06, Chapters 01 to 06.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 01 to 06.`);
 
 // ------------------------------------------------------------------ 1.1 Windows Authentication
 {
@@ -245,7 +245,7 @@ The identities are anchored in Active Directory too: a domain account with a han
 
 None of this was a mistake. It was correct engineering for a domain-joined world that no longer exists.
 
-Workbook: Book 06, Chapter 01 — What Windows Authentication Actually Is.`);
+Workbook: Data Platform: SQL Server Identity, Chapter 01 — What Windows Authentication Actually Is.`);
 }
 
 // ------------------------------------------------------------------ 1.2 Drivers and dates
@@ -286,7 +286,7 @@ What's actually due in 2027 are lifecycle dates. Windows Server 2016 leaves exte
 
 The dependencies set the order: assess and consolidate, enable Arc, migrate logins, then eliminate NTLM.
 
-Workbook: Book 06, Chapter 02 — Why the Inheritance Must End; Runbook R09.`);
+Workbook: Data Platform: SQL Server Identity, Chapter 02 — Why the Inheritance Must End; Runbook R09.`);
 }
 
 // ------------------------------------------------------------------ 1.3 Inventory, lenses, gate
@@ -325,7 +325,7 @@ Then three lenses. Utilization finds zombies: no connections in over a year, no 
 
 The lenses resolve into one verdict per instance. Retain goes straight to the audit. Consolidate moves the workload and retires the source. Retire removes the instance and every login it carries. Targets are chosen during the assessment, standalone or availability-group SQL Server on Arc hosts, since failover cluster instances can't use Entra authentication, or Azure SQL, so authentication is migrated once, in its final shape. And record the constraints honestly.
 
-Workbook: Book 06, Chapters 04, 05 and 06.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 04, 05 and 06.`);
 }
 
 // ================================================================== MODULE 2
@@ -337,7 +337,7 @@ divider(MODS[1], [
 ], "Sources: Book 06, Chapters 07, 08, 11 and 12.",
 `Module 2: the audit, the principals and the decision. Four slides. What the authentication audit reads on every surviving instance, and why its output is a compliance record rather than a spreadsheet. The three Arc-eligibility categories, and the distinction between the engine and the operating system moving to Entra ID. The three principal types that replace Windows and SQL logins. And the parallel run, with the five decisions that turn the migration pattern into enforceable policy.
 
-Workbook: Book 06, Chapters 07, 08, 11 and 12.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 07, 08, 11 and 12.`);
 
 // ------------------------------------------------------------------ 2.1 The audit
 {
@@ -373,7 +373,7 @@ Every login is classified by its type in sys.server_principals: U, a Windows use
 
 The audit captures the engine's service account and checks its SPN. And each run is compared with the last: a new SQL login, a revert to mixed mode, or a new passthrough linked server is drift, and drift is a compliance violation.
 
-Workbook: Book 06, Chapters 07 and 12; Runbook R03.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 07 and 12; Runbook R03.`);
 }
 
 // ------------------------------------------------------------------ 2.2 Categories and layers
@@ -419,7 +419,7 @@ Category 3 isn't yet eligible. An engine older than 2022 can't accept Entra logi
 
 Then the distinction the book calls the most common misunderstanding. Layer 1 is the engine accepting Entra tokens: SQL Server 2022 or later, not a cluster instance, plus Arc and the extension. It doesn't need the server unjoined or Windows Server 2025; a domain-joined Windows Server 2019 host can have Entra logins today. Layer 2 is administrators signing in to the server itself with Entra ID. That needs Windows Server 2025 with Desktop Experience and Entra-joins the server, so it's a separate program, sequenced on its own.
 
-Workbook: Book 06, Chapters 07 and 08.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 07 and 08.`);
 }
 
 // ------------------------------------------------------------------ 2.3 Principal types
@@ -457,7 +457,7 @@ An Entra group login, type X, is the familiar AD group pattern. With a dynamic g
 
 And an application login, also type E, for a managed identity or service principal, replacing a SQL login and its stored password. Conditional Access doesn't cover these; service principals are reachable only through separately licensed workload-identity policies. On an Arc server the managed identity belongs to the server, so one login per server is the honest unit of attribution.
 
-Workbook: Book 06, Chapter 11 — Three Principal Types.`);
+Workbook: Data Platform: SQL Server Identity, Chapter 11 — Three Principal Types.`);
 }
 
 // ------------------------------------------------------------------ 2.4 Parallel run and five decisions
@@ -493,7 +493,7 @@ Observation needs evidence, not silence. Login metadata says what exists; only a
 
 Around the pattern sit five decisions. One, consolidation gates migration. Two, the parallel run is required; non-production may shorten the window only with documented owner sign-off. Three, SQL Authentication is eliminated: every active SQL login migrates to a service principal or managed identity, or carries an exception with a compensating control and a sunset date, and SA is disabled and renamed, with emergency access as a monitored break-glass procedure. On SQL Server 2025 with Arc, the Disable SQL Authentication setting closes the door for every SQL login at once, without a restart. Four, pre-2022 instances and failover cluster instances upgrade, re-platform or carry a sunset-dated exception; connections that can't reach Kerberos or Entra by the backstop use certificate-based authentication as the interim posture. Five, the per-instance compliance record is the closure artifact, so done becomes a queryable posture instead of a claim.
 
-Workbook: Book 06, Chapters 11 and 12.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 11 and 12.`);
 }
 
 // ================================================================== MODULE 3
@@ -505,7 +505,7 @@ divider(MODS[2], [
 ], "Sources: Book 06, Chapters 14, 15, 18 and 20.",
 `Module 3: NTLM, applications and closure, the last of the strategy. Four slides. The four connection patterns that generate NTLM at the SQL layer, because NTLM is a protocol, not a setting, and no single switch removes it. The three phases that do remove it: discover, restrict, eliminate. The four-class pattern for the applications upstream of the database, read on two axes. And the closure condition: five conditions that must hold at once, and keep holding.
 
-Workbook: Book 06, Chapters 14, 15, 18 and 20.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 14, 15, 18 and 20.`);
 
 // ------------------------------------------------------------------ 3.1 Four patterns
 {
@@ -536,7 +536,7 @@ Pattern four, clients with no domain ticket. An application on an unjoined host 
 
 And NTLM version 1 found anywhere is a critical finding, not a migration item.
 
-Workbook: Book 06, Chapter 14 — NTLMv1, NTLMv2 and the Patterns That Generate NTLM.`);
+Workbook: Data Platform: SQL Server Identity, Chapter 14 — NTLMv1, NTLMv2 and the Patterns That Generate NTLM.`);
 }
 
 // ------------------------------------------------------------------ 3.2 Three phases
@@ -583,7 +583,7 @@ Phase B restricts. First, the LAN Manager authentication level set to five. Be p
 
 Phase C eliminates: Restrict NTLM set to deny on every host. It's safe only after login migration is complete, and an instance on Entra logins is immune, because it isn't using NTLM. The book leaves one decision open: whether the date holds for the pre-2022 long tail.
 
-Workbook: Book 06, Chapters 14 and 15.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 14 and 15.`);
 }
 
 // ------------------------------------------------------------------ 3.3 Four classes, two axes
@@ -620,7 +620,7 @@ The class describes only the user axis. The database connection is a second axis
 
 The application audit supplies the user axis, and it has to be joined to the authentication audit before an instance shows its full chain.
 
-Workbook: Book 06, Chapter 18 — The Four-Class Pattern Applied to SQL-Consuming Applications.`);
+Workbook: Data Platform: SQL Server Identity, Chapter 18 — The Four-Class Pattern Applied to SQL-Consuming Applications.`);
 }
 
 // ------------------------------------------------------------------ 3.4 Closure
@@ -657,7 +657,7 @@ Two details govern how evidence is read. Every SQL resource shares one token aud
 
 Drift is a violation: LoginMode moving from one to two, a new SQL, user or group login, or the Arc agent going offline. And the final months before April 2027 are for validation, not migration.
 
-Workbook: Book 06, Chapters 12 and 20 — The Closure Condition.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 12 and 20 — The Closure Condition.`);
 }
 
 // ================================================================== MODULE 4
@@ -670,7 +670,7 @@ divider(MODS[3], [
 ], "Sources: Book 06, Runbooks R01–R05.",
 `Part 2: the runbooks for DBAs. Module 4 covers the first five: prerequisites, discovery and the consolidation gate, the authentication audit, Arc and the managed identity, and login migration with its parallel run. For each, the steps, the gate that has to hold before the next runbook starts, and the evidence it leaves. One rule runs through all ten: read-only and derivation functions run directly, and anything that changes state plans by default or writes a reviewable script, then goes through change control. The commands are illustrative and untested against a production estate, so each runs first in a test environment.
 
-Workbook: Book 06, Runbooks R01 to R05.`);
+Workbook: Data Platform: SQL Server Identity, Runbooks R01 to R05.`);
 
 runbook(MODS[3], {
   title: "R01 — Prerequisites and the evidence model",
@@ -699,7 +699,7 @@ Step three, the safety model. Read-only and derivation functions run directly. S
 
 Step four, offline snapshots: every function accepts captured input, so the chain can be tested without touching a live estate. The run order is on the right, and nothing touches production until R02 has defined the retain and target set.
 
-Workbook: Book 06, Runbook R01 — Prerequisites and Using This Companion.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R01 — Prerequisites and Using This Companion.`,
 });
 
 runbook(MODS[3], {
@@ -730,7 +730,7 @@ The lenses come next, with one caution. The index-usage DMV resets whenever the 
 
 Finally the architects confirm or override each verdict, with the reason recorded. The evidence is the sealed inventory, with its classification counts and its denominator. And schedule network sweeps with security operations, because intrusion detection can flag them.
 
-Workbook: Book 06, Runbook R02 — Estate Discovery and the Consolidation Gate.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R02 — Estate Discovery and the Consolidation Gate.`,
 });
 
 runbook(MODS[3], {
@@ -763,7 +763,7 @@ Two input defects to work around. The SPN-inventory input file doesn't match wha
 
 The script degrades rather than crashing: a failed connection is recorded as Query Failed, a slow port as Timeout. Keep every run under version control, because the audit JSON is the raw input to continuous monitoring in Runbook R09.
 
-Workbook: Book 06, Runbook R03 — The Authentication Audit.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R03 — The Authentication Audit.`,
 });
 
 runbook(MODS[3], {
@@ -793,7 +793,7 @@ Two program functions need correcting before you execute with them: the onboardi
 
 Rollback runs in order: remove extensions, disconnect, uninstall. Reconnecting creates a new identity, so permissions are granted again. On SQL Server 2025, treat Entra authentication as one-way.
 
-Workbook: Book 06, Runbook R04 — Arc Deployment and the Managed Identity.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R04 — Arc Deployment and the Managed Identity.`,
 });
 
 runbook(MODS[3], {
@@ -826,7 +826,7 @@ Step three is the thirty-day parallel run. Capture successful logins for the who
 
 Step four cuts over by disabling, including any group logins a principal also arrives through, and rollback is re-enabling. Then observe for thirty days with the same audit running, failed logins added, and drop the login only when nothing still depends on it: create, validate, disable, observe, drop. And close an enabled SA here: confirm another sysadmin can sign in, then disable it and rename it, as the workbook recommends. On SQL Server 2025 connected to Arc, the portal option to disable SQL authentication comes after the SQL logins themselves are migrated.
 
-Workbook: Book 06, Runbook R05 — Login Migration and Parallel-Run Validation.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R05 — Login Migration and Parallel-Run Validation.`,
 });
 
 // ================================================================== MODULE 5
@@ -839,7 +839,7 @@ divider(MODS[4], [
 ], "Sources: Book 06, Runbooks R06–R10.",
 `Module 5 covers the last five runbooks: NTLM detection and remediation; groups, administrative units and the Conditional Access perimeter; the application chain and connection strings; continuous monitoring and the closure record; and certificate discovery for AD CS. The pattern holds. Detection and inventory are read-only and script-backed, and every remediation, provisioning or configuration change is review-required, dry run first, through change control. By the end of this module the posture isn't just reached; it's provable on every scheduled run.
 
-Workbook: Book 06, Runbooks R06 to R10.`);
+Workbook: Data Platform: SQL Server Identity, Runbooks R06 to R10.`);
 
 runbook(MODS[4], {
   title: "R06 — NTLM detection and remediation",
@@ -871,7 +871,7 @@ Then the Group Policy phases: level five refuses LM and version 1; the Restrict 
 
 Verify with klist purge, reconnect and klist, and check that the auth scheme reads KERBEROS from a remote client. Rollback is SetSPN dash D and the prior policy values, and because the block is last, the Kerberos fixes are proven long before anything is refused.
 
-Workbook: Book 06, Runbook R06 — NTLM Detection and Remediation.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R06 — NTLM Detection and Remediation.`,
 });
 
 runbook(MODS[4], {
@@ -903,7 +903,7 @@ Phase 2 is review-required, and its order is fixed. First the DBA administrative
 
 The dividend: once every login is an Entra principal, Conditional Access is the perimeter for human access. Microsoft documents targeting the Azure SQL Database application; that it governs Arc-enabled SQL Server is the program's working assumption, to confirm in the pilot. It reaches users only, and risk conditions need P2.
 
-Workbook: Book 06, Runbook R07 — Groups, Administrative Units and the Conditional Access Perimeter.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R07 — Groups, Administrative Units and the Conditional Access Perimeter.`,
 });
 
 runbook(MODS[4], {
@@ -933,7 +933,7 @@ Phase 2 is the simplest change and the most gated, and it's made in application 
 
 Three gates before cutover: the Entra login exists, the identity holds the right database role, and the change was tested on a production-equivalent Arc stack. The audience is database.windows.net, and pooled applications use the access-token callback. Rollback is the prior connection string, with the legacy login disabled, not dropped.
 
-Workbook: Book 06, Runbook R08 — The Application Chain and Connection-String Migration.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R08 — The Application Chain and Connection-String Migration.`,
 });
 
 runbook(MODS[4], {
@@ -966,7 +966,7 @@ Step four is the behavioral layer, three sources with distinct jobs. Defender fo
 
 The transformation is closed when six evidence sets hold together across the validation period: closure records, sign-in logs, protocol telemetry, the SA report, the MFA report and the exception registry. Then April 1, 2027 arrives as a non-event.
 
-Workbook: Book 06, Runbook R09 — Continuous Monitoring and the Closure Record.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R09 — Continuous Monitoring and the Closure Record.`,
 });
 
 runbook(MODS[4], {
@@ -997,7 +997,7 @@ Step three orders the CA migration, roots before issuing CAs, with cycles and cr
 
 The finding is one question: does the AD CS decommission run earlier than its replacement? If it does, the interim posture is lost exactly when it's needed.
 
-Workbook: Book 06, Runbook R10 — Certificate Discovery for SQL Server's AD CS Dependencies.`,
+Workbook: Data Platform: SQL Server Identity, Runbook R10 — Certificate Discovery for SQL Server's AD CS Dependencies.`,
 });
 
 // ------------------------------------------------------------------ Close
@@ -1037,7 +1037,7 @@ Fifth, prove it continuously. The closure record, drift detection and the six ev
 
 April 1, 2027 is the program's backstop. If the work is finished well before it and the evidence has been clean for months, the block arrives as a non-event. Book 06 has the narrative chapters and the ten runbooks, with every external claim footnoted. Thank you.
 
-Workbook: Book 06, Chapters 06, 11, 14, 18 and 20; Runbooks R05, R09 and R10.`);
+Workbook: Data Platform: SQL Server Identity, Chapters 06, 11, 14, 18 and 20; Runbooks R05, R09 and R10.`);
 }
 
 // ================================================================== Backup

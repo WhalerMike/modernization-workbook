@@ -23,7 +23,7 @@ The short version: this is not a directory upgrade. It decides whether every sec
 
 What Book 02 accomplishes: a directory in which OU placement has become attributes and rules, delegation has moved to administrative units, and every service account has an owner and a target. Of the workbook's four tracks it carries the directory side of the HR track and the service accounts on the non-person track. Where people's attributes come from is Book 03; end-user devices and servers, the Intune and Arc tracks, are Book 05; AI agents are Book 17.
 
-Workbook: Book 02, index; Appendix A.`);
+Workbook: Identity & Directory, index; Appendix A.`);
 }
 
 // ------------------------------------------------------------------ 2 Why: identity is the control plane
@@ -67,7 +67,7 @@ What that means in practice is that the identity provider enforces whatever it b
 
 So if the facts are wrong, every policy built on them is wrong, at machine speed. That's why moving from Active Directory to Entra ID isn't a directory upgrade. It decides whether every later control has true facts to act on.
 
-Workbook: Book 02, Chapter 01 — Why Identity Matters.`);
+Workbook: Identity & Directory, Chapter 01 — Why Identity Matters.`);
 }
 
 // ------------------------------------------------------------------ 3 Why: forced, and what lift-and-shift does
@@ -104,7 +104,7 @@ Behind those dates is a direction: Cloud Sync replacing Connect Sync, cloud auth
 
 The trap is the lift and shift. Synchronize the forest as it stands, and twenty-five years of organizational units, stale accounts and undocumented trusts arrive in the tenant. Meanwhile the governance that the hierarchy carried, who could manage what and where policy applied, is left behind, because Entra ID has no OU tree to carry it.
 
-Workbook: Book 02, Chapters 01 and 02; Chapter 03 for the protocol timeline.`);
+Workbook: Identity & Directory, Chapters 01 and 02; Chapter 03 — Active Directory and Entra ID, Side by Side, for the protocol timeline.`);
 }
 
 // ------------------------------------------------------------------ 4 What: two worlds
@@ -136,7 +136,7 @@ Policy in AD is Group Policy linked to OUs. In the cloud it's Conditional Access
 
 The key idea is the bottom line. In Active Directory, governance is implied by where an object sits. In Entra ID it has to be stated explicitly, as data and rules, or it simply doesn't exist.
 
-Workbook: Book 02, Chapter 02 — The Structural Problem; Chapter 03 — Active Directory and Entra ID, Side by Side.`);
+Workbook: Identity & Directory, Chapter 02 — The Structural Problem; Chapter 03 — Active Directory and Entra ID, Side by Side.`);
 }
 
 // ------------------------------------------------------------------ 5 What: four tracks (new)
@@ -166,7 +166,7 @@ The non-person track is the service accounts, MSAs and gMSAs, service principals
 
 What Book 02 accomplishes: a directory where placement has become attributes and rules, and every service account has an owner and a target. Appendix A maps that work to NIST SP 800-53 Rev. 5: account management, AC-2, attribute-based access control, AC-3(13), and least privilege, AC-6; and to OMB M-22-09's enterprise-managed identities with phishing-resistant MFA.
 
-Workbook: Book 02, Chapters 02, 08 and 09; Appendix A — "NIST SP 800-53 Rev. 5 control mapping," "OMB M-22-09"; Books 03, 05 and 17.`);
+Workbook: Identity & Directory, Chapters 02, 08 and 09; Appendix A — "NIST SP 800-53 Rev. 5 control mapping," "OMB M-22-09"; HR-Driven Identity, Devices & Endpoints and AI Identity Governance.`);
 }
 
 // ------------------------------------------------------------------ 6 What: hidden surface
@@ -207,7 +207,7 @@ None of those move just because users sync to the cloud. Some, like the NPS exte
 
 The program's answer is an adapter for each dependency: an owner, a target, a cutover test and a validation check, retired in priority order rather than all at once.
 
-Workbook: Book 02, Chapter 04 — The Hidden Migration Surface.`);
+Workbook: Identity & Directory, Chapter 04 — The Hidden Migration Surface.`);
 }
 
 // ------------------------------------------------------------------ 6 What: delegation
@@ -247,7 +247,7 @@ The platform sets real limits, and the old design documents got several wrong. A
 
 So the workbook recommends that administrative units be unrestricted by default, so that no one is taken out of Entra ID Governance by accident. Restricted management is a per-unit choice for sensitive accounts, recorded in the registry before the unit exists.
 
-Workbook: Book 02, Chapter 05 — Delegation Without OUs.`);
+Workbook: Identity & Directory, Chapter 05 — Delegation Without OUs.`);
 }
 
 // ------------------------------------------------------------------ 6b What: authentication
@@ -288,7 +288,7 @@ Some things go away: SMS and voice codes for staff, which the memo requires agen
 
 One thing stays on: password hash sync. It enables leaked-credential detection, and it's the manual fallback if pass-through agents or AD FS fail.
 
-Workbook: Book 02, Chapter 10 — Migrating and Governing.`);
+Workbook: Identity & Directory, Chapter 10 — Migrating and Governing.`);
 }
 
 // ------------------------------------------------------------------ 7 Who
@@ -333,7 +333,7 @@ Supplying and accepting: HR supplies the facts the directory can't verify on its
 
 One owner is usually missing. Microsoft's native tools each own a slice of the picture. Nobody owns the gaps between them unless the program names someone.
 
-Workbook: Book 02, Chapter 06 — Who Owns the Migration.`);
+Workbook: Identity & Directory, Chapter 06 — Who Owns the Migration.`);
 }
 
 // ------------------------------------------------------------------ 8 How
@@ -369,7 +369,7 @@ Three, build the target. The book recommends Cloud Sync unless a Connect-only re
 
 A few rules hold for every wave. Never enforce an untested policy on all users. Keep two cloud-only break-glass accounts on phishing-resistant credentials. Convert service accounts to managed or workload identities. And treat every closure as unproven until it carries its evidence.
 
-Workbook: Book 02, Chapters 07 through 11.`);
+Workbook: Identity & Directory, Chapters 07 through 11.`);
 }
 
 // ------------------------------------------------------------------ 8b How: reference deployment
@@ -413,7 +413,7 @@ It runs in five phases. Discover: a read-only survey of both forests, including 
 
 What comes out is an evidence bundle. It goes to the authorizing official and the security control assessor, who authorize the agency's own system under the Risk Management Framework. And it belongs to the agency. When the integrator leaves, the registry, the schemas, the findings and the evidence stay behind for the next authorization cycle.
 
-Workbook: Book 02, Chapter 11 — Reference Deployment.`);
+Workbook: Identity & Directory, Chapter 11 — Reference Deployment.`);
 }
 
 // ------------------------------------------------------------------ 9 Close
@@ -453,7 +453,7 @@ Identity matters because it is now where every access decision is made. Getting 
 
 Book 02 has the full argument and the runbooks, with every external claim footnoted. Book 03, HR-Driven Identity, picks up where the facts in the directory should come from. Thank you.
 
-Workbook: Book 02, Chapter 11 — Reference Deployment, and Book 03.`);
+Workbook: Identity & Directory, Chapter 11 — Reference Deployment, and HR-Driven Identity.`);
 }
 
 // ------------------------------------------------------------------ Backup

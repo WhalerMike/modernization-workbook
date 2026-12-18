@@ -886,7 +886,7 @@ sourceSlide("Sources behind the orientation and Module 1", [
   "Microsoft Learn: Connected Machine agent prerequisites (supported operating systems); Remediation options for machine configuration; PowerShell DSC in machine configuration; Azure Connected Machine agent deployment options.",
   "Microsoft Learn: Connect machines to Azure Arc at scale with Ansible (azure.azcollection.azure_arc); Arc-enabled servers identity and authorization; azcmagent connect; azcmagent CLI reference.",
   "Collections: cisco.ios ios_facts; community.vmware changelog 7.0.0 and vmware.vmware vms plugin; vmware.vmware_rest vcenter_vm_info; infoblox.nios_modules lookups; amazon.aws aws_ec2, google.cloud gcp_compute, azure.azcollection azure_rm.",
-  "Workbook: Book 05, Chapters 01, 03, 04 and 09; Book 08, Chapter 11 and Appendix A; Book 12, Chapter 07; Book 15, Chapter 09; Infoblox NIOS implementation guide (research).",
+  "Workbook: Devices & Endpoints, Chapters 01, 03, 04 and 09; DNS, DHCP & IPAM, Chapter 11 — Operating the Control Plane: Delegation, Automation and Evidence, and Appendix A; Security Operations & Telemetry, Chapter 07 — Patch, Configuration and Hardening Baselines; Compliance Automation & Day-2 Operations, Chapter 09 — Control Compliance Automation: AWS and VMware; Infoblox NIOS implementation guide (research).",
   "Full footnotes with links and access dates (Oct. 29, 2026): Companion guide, Ansible for Configuration Automation, \"What Ansible is\" and \"Where Ansible fits\"; verification log.",
 ]);
 sourceSlide("Sources behind Module 2 — The platform, federal setting", [
@@ -895,13 +895,13 @@ sourceSlide("Sources behind Module 2 — The platform, federal setting", [
   "Red Hat: AAP on Microsoft Azure guide; AAP Service on AWS; deployment options. AWS: FedRAMP; FedRAMP services in scope. Red Hat Customer Portal: FIPS. AAP 2.5 release notes (AAP-39146); AAP 2.7 installing on hardened hosts.",
   "Red Hat AAP 2.7: host-level security controls and security profiles; logging to third-party aggregators; activity streams; secure logging; content in automation hub; content signing; project signing; webhooks; credential types; Vault OIDC credentials. AAP 2.5 cleanup jobs.",
   "Red Hat: RHEL 9 and RHEL 10 Security hardening (CIS profiles; remediating with an SSG Ansible playbook). CIS Benchmarks. Ansible Lockdown (RHEL9-CIS, RHEL9-CIS-Audit). CISA SCuBA. Ansible documentation: Ansible Vault; Logging Ansible output (no_log).",
-  "Workbook: Book 02, Chapter 09; Book 04, Chapter 05; Book 05, Chapter 09; Book 12, Chapter 07. Full footnotes (Oct. 29, 2026): the guide, \"Ansible Automation Platform in a federal setting.\"",
+  "Workbook: Identity & Directory, Chapter 09 — Building the Entra ID Target; Access & Privilege, Chapter 05 — Applications and Workload Identities; Devices & Endpoints, Chapter 09 — Servers Under Azure Arc; Security Operations & Telemetry, Chapter 07 — Patch, Configuration and Hardening Baselines. Full footnotes (Oct. 29, 2026): the guide, \"Ansible Automation Platform in a federal setting.\"",
 ]);
 sourceSlide("Sources behind Modules 3 and 4 — Evidence and adoption", [
   "NIST SP 800-53 Rev. 5, release 5.2.0, and its OSCAL catalog and Moderate baseline profile: CM-2, CM-3, CM-6, CM-7, CM-8, AU-2, AU-12, AC-6, AC-6(5), SR-3, SR-11; SA-12 withdrawn.",
   "Ansible documentation: Patterns (--limit); Strategies (serial); Error handling; Working with dynamic inventory; constructed inventory; Galaxy glossary; Installing collections; Verifying collections; command module.",
   "Ansible Lint documentation: Profiles (min to production); rules no-changed-when, risky-shell-pipe and fqcn.",
-  "Workbook: Book 12, Chapter 07 (evidence contract; CM-2, CM-3, CM-6); Book 05, Chapters 03 and 09; Book 00, Chapter 08 (the Start Kit's house rules).",
+  "Workbook: Security Operations & Telemetry, Chapter 07 — Patch, Configuration and Hardening Baselines (evidence contract; CM-2, CM-3, CM-6); Devices & Endpoints, Chapters 03 and 09; Orientation & Program, Chapter 08 — Pre-Flight: Platform and Assessment (the Start Kit's house rules).",
   "Example folder: examples/ansible README (inventory groups, playbooks, read-only enforcement, tests, known limits), downloadable as ansible-examples.zip.",
   "Full footnotes (Oct. 29, 2026): the guide, \"Evidence to the program,\" \"Dangers,\" \"A phased adoption path,\" \"The example playbooks,\" \"Checklist\"; verification log.",
 ]);

@@ -20,7 +20,7 @@ I'll take it through four questions: why Group Policy can't simply be carried to
 
 The short version: this is not a settings migration. It's a governance rebuild.
 
-Workbook: Book 05, index.`);
+Workbook: Devices & Endpoints, index.`);
 }
 
 // ------------------------------------------------------------------ Tracks: this book is the Intune and Arc tracks
@@ -58,7 +58,7 @@ A device's attributes come from device provisioning: the Autopilot registration 
 
 Group Policy splits the same way. User settings go with people, to the HR track and Conditional Access; computer settings go with devices and servers. The evidence supports CM-2, CM-6, CM-8 and SI-2.
 
-Workbook: Book 05, Chapter 03 (one source per device fact; not the primary user's department); Chapter 04 (group tags); Chapter 07 (unlink one population at a time); Chapter 08 (attribute targeting); Chapter 09 (tags, Azure Policy); Chapter 10 (the controls). The attribute-driven migration guide (device rules can't read the owner's attributes; user settings to user groups). Book 01, Appendix A (M-22-09; SA-22). Success criteria are program design guidance.`);
+Workbook: Devices & Endpoints, Chapter 03 — Where Device and Server Data Lives (one source per device fact; not the primary user's department); Chapter 04 — Intune-First Onboarding (group tags); Chapter 07 — The GPO Sunset Program (unlink one population at a time); Chapter 08 — GPO to Intune Policy Migration (attribute targeting); Chapter 09 — Servers Under Azure Arc (tags, Azure Policy); Chapter 10 — Operating and Evidencing the Fleet (the controls). The attribute-driven migration guide (device rules can't read the owner's attributes; user settings to user groups). The Transformation Arc, Appendix A (M-22-09; SA-22). Success criteria are program design guidance.`);
 }
 
 // ------------------------------------------------------------------ Coverage: which platforms Intune and Arc reach, and the tiers
@@ -105,7 +105,7 @@ Azure Arc reaches servers wherever they run: Windows Server 2016 to 2025 and the
 
 So every class of device goes in one of four tiers, as program design guidance. One: managed by Intune or Arc, the default. Two: managed by the platform's own tool, with an evidence feed and the CMDB as the attribute source. Three: discovered and monitored only, through Defender device discovery, network access control and CISA's CDM feeds. Four: segmented and isolated, or retired, with a risk acceptance and a date. That's how the inventory supports CM-8: every component, none counted twice. A device in no tier is a finding.
 
-Workbook: Book 05, Chapter 03 (Which end-user devices Intune covers; What Intune and Arc don't reach, the four tiers, CM-8); Chapter 09 (Which servers Arc reaches); Chapter 10 (CM-8). Platform facts as Microsoft Learn documented them on October 29, 2026. The tiers are program design guidance.`);
+Workbook: Devices & Endpoints, Chapter 03 — Where Device and Server Data Lives (Which end-user devices Intune covers; What Intune and Arc don't reach, the four tiers, CM-8); Chapter 09 — Servers Under Azure Arc (Which servers Arc reaches); Chapter 10 — Operating and Evidencing the Fleet (CM-8). Platform facts as Microsoft Learn documented them on October 29, 2026. The tiers are program design guidance.`);
 }
 
 // ------------------------------------------------------------------ Why 1
@@ -145,7 +145,7 @@ An Entra-joined, Intune-managed device has none of that. Policy is assigned flat
 
 So this is not a settings migration. Teams that copy GPOs into Intune discover the governance loss after the targeting model has already changed. Every job the tree did implicitly has to be rebuilt explicitly.
 
-Workbook: Book 05, Chapter 01 — Why Group Policy Can't Come to the Cloud.`);
+Workbook: Devices & Endpoints, Chapter 01 — Why Group Policy Can't Come to the Cloud.`);
 }
 
 // ------------------------------------------------------------------ Why 2
@@ -180,7 +180,7 @@ Here's the trap. Turning on hybrid join for a fleet is, mechanically, close to a
 
 So the governed path uses hybrid join where it helps, and plans each device's move to Entra join at a natural event: the next hardware refresh, operating-system upgrade or rebuild. That way the waypoint doesn't quietly become the destination.
 
-Workbook: Book 05, Chapter 02 — The Hybrid Join Trap.`);
+Workbook: Devices & Endpoints, Chapter 02 — The Hybrid Join Trap.`);
 }
 
 // ------------------------------------------------------------------ What 1
@@ -217,7 +217,7 @@ For new devices, the book's doctrine is Intune-first: governed from day zero. Th
 
 Because each system is authoritative for one thing, the program correlates them on stable keys and reconciles the inventory continuously, so the fleet has one answer to "what do we have, and is it governed?"
 
-Workbook: Book 05, Chapter 03 — Where Device and Server Data Lives; Chapter 04 — Intune-First Onboarding.`);
+Workbook: Devices & Endpoints, Chapter 03 — Where Device and Server Data Lives; Chapter 04 — Intune-First Onboarding.`);
 }
 
 // ------------------------------------------------------------------ What 1b: Intune-first
@@ -256,7 +256,7 @@ One practical choice: in a GCC tenant, the book defaults to classic Autopilot, w
 
 These pillars are program doctrine for net-new devices. The existing fleet takes one of three paths.
 
-Workbook: Book 05, Chapter 04 — Intune-First Onboarding.`);
+Workbook: Devices & Endpoints, Chapter 04 — Intune-First Onboarding.`);
 }
 
 // ------------------------------------------------------------------ What 2
@@ -292,7 +292,7 @@ The retrofit path brings an estate that was already modernized by hand, before t
 
 All three end in the same place: the device or server enrolled, baselined and reconciled. What differs is how much of the proof is produced automatically and how much has to be collected by hand. The chapter also corrects a few things the old path guides got wrong, for example that LAN Manager authentication level five still accepts NTLM version two; blocking NTLM takes the separate Restrict NTLM policies.
 
-Workbook: Book 05, Chapter 05 — The Governed, Manual and Retrofit Paths.`);
+Workbook: Devices & Endpoints, Chapter 05 — The Governed, Manual and Retrofit Paths.`);
 }
 
 // ------------------------------------------------------------------ Who
@@ -328,7 +328,7 @@ Consulted and affected: application owners supply test results and app packaging
 
 One rule applies to the people as much as the devices: least privilege. Day-to-day work runs on scoped Intune roles, not Intune Administrator; Microsoft advises against using the broad role for routine administration.
 
-Workbook: Book 05, Chapter 06 — Who Owns the Endpoint.`);
+Workbook: Devices & Endpoints, Chapter 06 — Who Owns the Endpoint.`);
 }
 
 // ------------------------------------------------------------------ How 1
@@ -362,7 +362,7 @@ The coexistence rules matter, and the old guides had them wrong. While a device 
 
 One more thing: measure, don't assume. Microsoft publishes no typical percentage of settings that migrate, so the program runs Group Policy analytics against the estate's own exports.
 
-Workbook: Book 05, Chapter 07 — The GPO Sunset Program; Appendix A — GPO to Intune Crosswalk.`);
+Workbook: Devices & Endpoints, Chapter 07 — The GPO Sunset Program; Appendix A — GPO to Intune Crosswalk.`);
 }
 
 // ------------------------------------------------------------------ How 2
@@ -398,7 +398,7 @@ The book also sets a floor: Windows 11 version 24H2. Windows 10 is out of suppor
 
 These are planning estimates for a large fleet with an existing Configuration Manager estate, not promises. Every gate is the next phase's precondition, and every phase has a rollback while it's open.
 
-Workbook: Book 05, Chapter 08 — GPO to Intune Policy Migration.`);
+Workbook: Devices & Endpoints, Chapter 08 — GPO to Intune Policy Migration.`);
 }
 
 // ------------------------------------------------------------------ How 3
@@ -440,7 +440,7 @@ Two dates make this urgent. Extended security updates for Windows Server 2012 an
 
 The book is careful about rollback too: remove extensions before disconnecting the agent, because disconnecting deletes the Azure resource, which the onboarding role isn't allowed to do.
 
-Workbook: Book 05, Chapter 09 — Servers Under Azure Arc.`);
+Workbook: Devices & Endpoints, Chapter 09 — Servers Under Azure Arc.`);
 }
 
 // ------------------------------------------------------------------ Close
@@ -473,7 +473,7 @@ What we need from leadership is four things. Approve Intune-first for every new 
 
 Book 05 has the full migration, with every external claim footnoted. Book 04 covers what a compliant device may reach, and Book 02 the identity it rests on. Thank you.
 
-Workbook: Book 05, Chapter 10 — Operating and Evidencing the Fleet.`);
+Workbook: Devices & Endpoints, Chapter 10 — Operating and Evidencing the Fleet.`);
 }
 
 // ------------------------------------------------------------------ Backup

@@ -1114,7 +1114,7 @@ sourceSlide("Sources behind Module 4 — Implementation and waves", [
   "The Open Group: TOGAF Standard 10th Edition launch (Apr. 25, 2022); C220 publication page (May 19, 2025, TC1); licensed downloads; ADM online chapter index; Guide to Security Architecture in TOGAF ADM (W055, 2005).",
   "Zachman Framework for Enterprise Architecture v3.0 (© 1987–2011); Zachman International, About and Evolution.  ·  Archived FEAF v2 (Jan. 29, 2013).  ·  NIST SP 800-53 Rev. 5: PM-5, PM-7, PL-8, CM-8, SA-22.",
   "AWS Prescriptive Guidance: wave planning; phases of a large migration.  ·  Microsoft CAF: migration wave planning; plan your migration.  ·  DORA software delivery performance metrics.",
-  "TMF: fit, process and 2026 call.  ·  MGT Act, Pub. L. 115-91 §1077(b).  ·  40 U.S.C. §11312(a).  ·  OMB M-26-10.  ·  OMB Circular A-130 §5.a(1).  ·  Workbook: Book 01, Chapter 12; Book 13, Chapter 04.",
+  "TMF: fit, process and 2026 call.  ·  MGT Act, Pub. L. 115-91 §1077(b).  ·  40 U.S.C. §11312(a).  ·  OMB M-26-10.  ·  OMB Circular A-130 §5.a(1).  ·  Workbook: The Transformation Arc, Chapter 12 — The Migration Roadmap; Governance, Drift & Evidence, Chapter 04 — Change Control and Provenance.",
   "Full footnotes with links and access dates (Oct. 28, 2026): Book 18, Chapters 08–10.",
 ]);
 
