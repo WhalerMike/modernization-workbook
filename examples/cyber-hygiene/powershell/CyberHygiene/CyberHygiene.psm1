@@ -468,12 +468,12 @@ function Write-CyhEvidence {
     $files = @(foreach ($k in $t.Manifest.files.Keys) { [ordered]@{ path = "runs/$name/$k"; sha256 = $t.Manifest.files[$k] } }) + @([ordered]@{ path = "runs/$name/manifest.json"; sha256 = (Get-CyhFileHash -Path (Join-Path $RunPath 'manifest.json')) })
     $controls = @($steps | ForEach-Object { $req.steps[$_].controls } | Sort-Object -Unique)
     $ksis = @($steps | ForEach-Object { $req.steps[$_].ksis } | Sort-Object -Unique)
-    $directives = @($steps | ForEach-Object { $req.steps[$_].directives } | Where-Object { $_ } | Sort-Object -Unique)
+    $directives = @($steps | ForEach-Object { $req.steps[$_]['mandates'] } | Where-Object { $_ } | Sort-Object -Unique)
     $rec = [ordered]@{
         schema = 'fmp-cyh-evidence/1'; sequence = $seq; recordedAt = $AsOf; task = 'attest'; quarter = $t.Manifest.quarter; runDate = $t.Manifest.runDate
         operator = $Operator; command = $Command.Trim(); result = $(if ($t.Ok) { 'Pass' } else { 'Fail' }); detail = $t.Detail; note = $Note
-        steps = @($steps | ForEach-Object { [ordered]@{ id = $_; title = $req.steps[$_].title; directives = @($req.steps[$_].directives); controls = @($req.steps[$_].controls); ksis = @($req.steps[$_].ksis) } })
-        directives = @($directives | ForEach-Object { [ordered]@{ id = $_; title = $req.directives[$_].title } })
+        steps = @($steps | ForEach-Object { [ordered]@{ id = $_; title = $req.steps[$_].title; mandates = @($req.steps[$_]['mandates'] | Where-Object { $_ }); controls = @($req.steps[$_].controls); ksis = @($req.steps[$_].ksis) } })
+        directives = @($directives | ForEach-Object { [ordered]@{ id = $_; title = $req.source[$_].title } })
         controls = @($controls | ForEach-Object { [ordered]@{ id = $_; title = $req.controls[$_].title } }); ksis = $ksis
         claim = 'Supports the directive action and controls listed; the agency attests to CISA, and the agency''s assessor decides whether a control is satisfied. KSIs are FedRAMP 20x indicators for cloud service providers; this record lines the agency''s evidence up with them.'
         files = $files; previousRecordSha256 = $prev
