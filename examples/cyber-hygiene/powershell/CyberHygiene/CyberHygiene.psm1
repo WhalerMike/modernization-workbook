@@ -69,6 +69,12 @@ function Get-CyhFileHash {
     (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash.ToLowerInvariant()
 }
 function ConvertTo-CyhUtc {
+    <#
+    .SYNOPSIS
+        Returns a date and time as UTC text, yyyy-MM-ddTHH:mm:ssZ.
+    .EXAMPLE
+        ConvertTo-CyhUtc '2026-12-18T10:00:00-05:00'     # 2026-12-18T15:00:00Z
+    #>
     param([Parameter(Mandatory)][string]$Value)
     ([DateTimeOffset]::Parse($Value, [Globalization.CultureInfo]::InvariantCulture)).UtcDateTime.ToString("yyyy-MM-dd'T'HH:mm:ss'Z'")
 }
@@ -140,6 +146,8 @@ function Test-CyhNetworkContains {
     <#
     .SYNOPSIS
         True when network $Outer contains network $Inner (same family, shorter or equal prefix, same leading bits).
+    .EXAMPLE
+        Test-CyhNetworkContains -Outer (ConvertTo-CyhNetwork '192.0.2.0/28') -Inner (ConvertTo-CyhNetwork '192.0.2.9')
     #>
     param([Parameter(Mandatory)]$Outer, [Parameter(Mandatory)]$Inner)
     if ($Outer.Family -ne $Inner.Family -or $Outer.Prefix -gt $Inner.Prefix) { return $false }
@@ -153,6 +161,8 @@ function Test-CyhPublic {
     <#
     .SYNOPSIS
         True unless the network overlaps private, shared or special-purpose space.
+    .EXAMPLE
+        Test-CyhPublic (ConvertTo-CyhNetwork '10.20.0.5')     # False
     #>
     param([Parameter(Mandatory)]$Network)
     foreach ($r in $script:NotPublic) {
@@ -165,6 +175,8 @@ function ConvertTo-CyhName {
     <#
     .SYNOPSIS
         Lowercases a domain or host name and drops a trailing dot. Returns $null if it isn't a valid name.
+    .EXAMPLE
+        ConvertTo-CyhName 'Portal.Contoso.Example.'     # portal.contoso.example
     #>
     param([Parameter(Mandatory)][AllowEmptyString()][string]$Value)
     $v = $Value.Trim().TrimEnd('.').ToLowerInvariant()
@@ -400,6 +412,8 @@ function Test-CyhRunFolder {
     .SYNOPSIS
         Checks an attestation folder against its manifest: every listed file is present and unchanged, and
         no file is unlisted. Returns Ok, Detail and the manifest.
+    .EXAMPLE
+        Test-CyhRunFolder -Path out/q4
     #>
     param([Parameter(Mandatory)][string]$Path)
     $mp = Join-Path $Path 'manifest.json'
