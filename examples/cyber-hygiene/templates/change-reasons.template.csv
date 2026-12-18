@@ -1,0 +1,2 @@
+type,value,reason,change,approvedOn
+<ip | domain>,<value>,<why it was added or removed>,<change ticket number>,<yyyy-mm-dd>

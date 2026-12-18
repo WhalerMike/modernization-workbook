@@ -58,7 +58,7 @@ KITS = ("start-kit", "copilot-agent-pack", "app-modernization", "ansible", "vali
         "attribute-driven-migration-code", "ticket-to-machine-code", "hr-driven-identity-code",
         "privileged-access-code", "non-person-identity-code", "microsoft-automation-code",
         "cisco-sdwan", "ticket-to-machine-task-catalog", "dp-consolidation", "provider-notices-code",
-        "zta-results", "global-secure-access-code", "azure-security-code", "defender-xdr-code",
+        "zta-results", "cyber-hygiene", "global-secure-access-code", "azure-security-code", "defender-xdr-code",
         "daily-checks-workbook-code", "information-protection-code", "security-tool-selection-code",
     "microsoft-sentinel-code",
         "sql-server-identity-code", "msa-request-pack", "platform-host-code", "estate-inventory-code", "help-desk-automation", "ad-retirement-evidence", "app-retirement", "all-kits")

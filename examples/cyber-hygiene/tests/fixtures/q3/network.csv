@@ -1,0 +1,5 @@
+type,value,owner,source,hosting,system,notes
+ip,192.0.2.0/28,network-engineering,edge firewall NAT,agency,Primary data center edge,
+ip,192.0.2.33,network-engineering,internet provider assignment,agency,Field office VPN,
+ip,192.0.2.40,network-engineering,edge firewall NAT,agency,Mail gateway,
+ip,2001:db8:40::/48,network-engineering,registry allocation,agency,IPv6 allocation,
