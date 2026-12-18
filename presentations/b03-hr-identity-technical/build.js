@@ -1093,7 +1093,7 @@ sourceSlide("Sources behind Module 4 — Evidence and the plan", [
   "OMB/OPM Federal HR 2.0 memo (Phase 0 actions).  ·  Microsoft Learn: LCW overview and tasks; bulkUpload limits; access package Manager as approver.",
   "Microsoft Learn: LCW templates; provisioning logs; pause a provisioning job.  ·  NARA General Records Schedule 3.2, items 030 and 031.",
   "Oracle: Create a worker work relationship (WorkerType values); How You Convert Pending Workers; Change Worker Type.  ·  NIST FIPS 201-3 (IAL3, six-year validity).",
-  "Workbook: Book 01, Chapter 12 (Phase 1 Foundation, Gate G1, risk register); Book 00, Chapter 09 (Gate G1 checklist).",
+  "Workbook: The Transformation Arc, Chapter 12 — The Migration Roadmap (Phase 1 Foundation, Gate G1, risk register); Orientation & Program, Chapter 09 — Design, Pilot and Rollout (Gate G1 checklist).",
   "Full footnotes with links and access dates: Book 03, Chapters 06, 07, 11, 12 and Appendices B–C.",
 ]);
 

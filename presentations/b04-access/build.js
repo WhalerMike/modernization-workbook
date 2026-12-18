@@ -20,7 +20,7 @@ Book 02 moved the identity. Book 03 made its facts trustworthy. This book is abo
 
 I'll take it through why, what, who and how. The short version: in Zero Trust, every access decision is a policy decision, and the policy library is the agency's access control in practice.
 
-Workbook: Book 04, index.`);
+Workbook: Access & Privilege, index.`);
 }
 
 // ------------------------------------------------------------------ Why 1
@@ -61,7 +61,7 @@ What it replaces is access decided once and trusted afterward. Inside the networ
 
 Two consequences run through the book. Every exclusion is a standing hole, so each one needs an owner and a review. And policy is only as good as the attributes it reads, which is why Book 03 matters here.
 
-Workbook: Book 04, Chapter 01 — Access Is a Policy Decision.`);
+Workbook: Access & Privilege, Chapter 01 — Access Is a Policy Decision.`);
 }
 
 // ------------------------------------------------------------------ Why 2
@@ -95,7 +95,7 @@ NSA and CISA rank poor separation of user and administrator privilege among the 
 
 There's one standing exception: two break-glass accounts stay permanently active, so the tenant can be recovered if everything else fails. They're safe only when they're governed: phishing-resistant, monitored, tested every ninety days, and documented as a deviation in the system security plan.
 
-Workbook: Book 04, Chapter 02 — Why Standing Privilege Fails.`);
+Workbook: Access & Privilege, Chapter 02 — Why Standing Privilege Fails.`);
 }
 
 // ------------------------------------------------------------------ What 1
@@ -127,7 +127,7 @@ Three operating rules run through the library. Every policy runs in report-only 
 
 One recent platform change matters: the approved client app grant became read-only on June 30, 2026, so mobile access now relies on app protection policies.
 
-Workbook: Book 04, Chapter 03 — The Conditional Access Model.`);
+Workbook: Access & Privilege, Chapter 03 — The Conditional Access Model.`);
 }
 
 // ------------------------------------------------------------------ What 2
@@ -157,7 +157,7 @@ For applications: application owners actually hold administrator rights over the
 
 What people get wrong: consent grants never expire, and revoking one leaves already-issued tokens valid. So application access needs the same review discipline as people.
 
-Workbook: Book 04, Chapter 04 — Privileged Roles and Tiers; Chapter 05 — Applications and Workload Identities.`);
+Workbook: Access & Privilege, Chapter 04 — Privileged Roles and Tiers; Chapter 05 — Applications and Workload Identities.`);
 }
 
 // ------------------------------------------------------------------ Who
@@ -191,7 +191,7 @@ Assuring: the ISSO owns the evidence and findings, the authorizing official owns
 
 The rule that holds it together: the people who execute access changes never approve them. That's why the help desk works under a custom role that manages assignments only, while consent and administrator roles stay with identity engineering. The old guide gave the help desk Application Administrator, which can grant consent and act as any app, so that rule existed only on paper.
 
-Workbook: Book 04, Chapter 06 — Who Decides Access.`);
+Workbook: Access & Privilege, Chapter 06 — Who Decides Access.`);
 }
 
 // ------------------------------------------------------------------ How 1
@@ -221,7 +221,7 @@ Every policy passes the same gates: two to four weeks in report-only, then a pil
 
 The library is built to CISA's baseline. It keeps Book 02's policies CA001 to CA017 and adds CA018 to CA039 for the BOD 25-01 Entra ID requirements, including blocking high-risk users and requiring phishing-resistant MFA for all members.
 
-Workbook: Book 04, Chapter 07 — The Conditional Access Policy Library; Appendix A.`);
+Workbook: Access & Privilege, Chapter 07 — The Conditional Access Policy Library; Appendix A.`);
 }
 
 // ------------------------------------------------------------------ How 2
@@ -253,7 +253,7 @@ The details matter, and the old guides had several wrong. Activation can run fro
 
 Appendix B sets every role's activation time, approvers, context and notifications, tighter for Tier 0 and Tier 1 than Book 02's first table.
 
-Workbook: Book 04, Chapter 08 — PIM Self-Request with Approval; Appendix B.`);
+Workbook: Access & Privilege, Chapter 08 — PIM Self-Request with Approval; Appendix B.`);
 }
 
 // ------------------------------------------------------------------ How 3
@@ -286,7 +286,7 @@ Evidence: the book maps all of this to the access-control, identification and co
 
 Two traps in the tooling. Reviewing an application doesn't remove members of the groups assigned to it, so the groups themselves have to be reviewed. And Entra keeps sign-in and audit logs only thirty days with P1 or P2, so the evidence has to be exported from day one.
 
-Workbook: Book 04, Chapter 09 — Access Governance; Chapter 10 — Access as Code, and the Evidence It Produces.`);
+Workbook: Access & Privilege, Chapter 09 — Access Governance; Chapter 10 — Access as Code, and the Evidence It Produces.`);
 }
 
 // ------------------------------------------------------------------ Close
@@ -324,7 +324,7 @@ In Zero Trust, every access decision is a policy decision. Writing that policy d
 
 Book 04 has the full library and settings, with every external claim footnoted. Book 05 covers the device compliance that Conditional Access reads. Thank you.
 
-Workbook: Book 04, index.`);
+Workbook: Access & Privilege, index.`);
 }
 
 // ------------------------------------------------------------------ Backup

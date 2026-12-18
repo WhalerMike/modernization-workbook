@@ -306,7 +306,7 @@ const decision = (s, text) => callout(s, "Decision", 5.55, 0.95, "FaScaleBalance
     "FICAM Architecture, version 3.3.  ·  CISA Zero Trust Maturity Model, version 2.0.  ·  NIST SP 800-53 Rev. 5 (AC-2, AC-3, AC-6, AU-6, CA-3, CA-7, IA-8, PT-2, PT-3, RA-8).",
     "Privacy Act of 1974, 5 U.S.C. 552a (a)(5) and (m).  ·  NARA GRS 3.2, items 030 and 031.  ·  Section 508, 29 U.S.C. 794d.",
     "Microsoft Learn: cross-tenant synchronization overview; Govern access for external users in entitlement management.",
-    "Workbook: Book 03, Chapter 15 and Appendix D; Book 04, Appendix C (all draft, November 6, 2026). Decision register WD-132 to WD-143.",
+    "Workbook: HR-Driven Identity, Chapter 15 — External Partner Identity, and Appendix D; Access & Privilege, Appendix C (all draft, November 6, 2026). Decision register WD-132 to WD-143.",
   ];
   txt(s, "Source list", bullets(src, 13.5), { x: 0.6, y: 1.55, w: 12.1, h: 5.0, paraSpaceAfter: 8 });
 }

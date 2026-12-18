@@ -415,7 +415,7 @@ const divider = (sec, t, sub, items, mins) => {
     "Microsoft Learn: entitlementManagementSettings; accessPackageAssignmentPolicy; View, add, and remove assignments for an access package; Cross-tenant access overview; Conditional Access for External ID.",
     "Microsoft Learn: properties of B2B guest users; signIn resource type; Cross-cloud collaboration with Microsoft 365; Microsoft Entra feature availability. All accessed November 6, 2026.",
     "NIST SP 800-63-4 and SP 800-63C-4 (July 31, 2025).  ·  NIST SP 800-53 Rev. 5.  ·  FedRAMP KSIs (Consolidated Rules for 2026).  ·  Using a FedRAMP Certified Cloud Service.",
-    "Workbook: Book 03, Chapter 15 and Appendix D; Book 04, Appendix C (all draft, November 6, 2026); Book 04, Appendix A (the policy templates).",
+    "Workbook: HR-Driven Identity, Chapter 15 — External Partner Identity, and Appendix D; Access & Privilege, Appendix C (all draft, November 6, 2026); Access & Privilege, Appendix A (the policy templates).",
   ];
   txt(s, "Source list", bullets(src, 13.5), { x: 0.6, y: 1.55, w: 12.1, h: 5.0, paraSpaceAfter: 8 });
 }

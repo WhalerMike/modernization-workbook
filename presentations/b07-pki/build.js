@@ -18,7 +18,7 @@ const OUT = process.argv[2] || "B07_PKI.pptx";
 
 Every other migration changes which system answers the question "who is this?" Certificates are how that answer gets proved. I'll cover why certificates outlive every migration, what the target PKI is, who owns the certificate estate, and how to move it without stranding a single certificate.
 
-Workbook: Book 07, index.`);
+Workbook: PKI & Certificates, index.`);
 }
 
 // ------------------------------------------------------------------ Why 1
@@ -59,7 +59,7 @@ That gives the program two clocks. On the directory's clock, cutover is declared
 
 So the estate outlives the directory twice over: issued certificates run until they expire, and the forest needs an issuer until its last domain controller retires.
 
-Workbook: Book 07, Chapter 01 — Why Certificates Outlive Every Migration.`);
+Workbook: PKI & Certificates, Chapter 01 — Why Certificates Outlive Every Migration.`);
 }
 
 // ------------------------------------------------------------------ Why 2
@@ -98,7 +98,7 @@ Third, the algorithms have a horizon. NIST's transition plan, final on October 2
 
 So manual lifecycle management can't keep up, and the move off AD CS runs as its own program.
 
-Workbook: Book 07, Chapter 01 — Why Certificates Outlive Every Migration.`);
+Workbook: PKI & Certificates, Chapter 01 — Why Certificates Outlive Every Migration.`);
 }
 
 // ------------------------------------------------------------------ What 1
@@ -135,7 +135,7 @@ Then every template and use case gets one of four verdicts. MIGRATE, where Cloud
 
 The book corrects its source here: internal web and SQL Server TLS can't move to Cloud PKI, and S/MIME stays BRIDGE because its key history has to survive.
 
-Workbook: Book 07, Chapter 02 — What AD CS Holds Up.`);
+Workbook: PKI & Certificates, Chapter 02 — What AD CS Holds Up.`);
 }
 
 // ------------------------------------------------------------------ What 2
@@ -168,7 +168,7 @@ Defender for Identity detects most of them, and the CA-level checks need its sen
 
 The gate is simple: every Critical and High finding is fixed and verified before any workload migrates, because the recommended cloud issuer chains to this hierarchy. And none of it has evidence until CA auditing is on, which takes two settings together.
 
-Workbook: Book 07, Chapter 03 — Hardening What Stays.`);
+Workbook: PKI & Certificates, Chapter 03 — Hardening What Stays.`);
 }
 
 // ------------------------------------------------------------------ What 3
@@ -204,7 +204,7 @@ One decision ties them together: the root. For an established hierarchy, the pro
 
 Check the entitlement too. The July 2026 change that puts Cloud PKI in Microsoft 365 E5 and E7 covers commercial customers, so confirm it for a government tenant.
 
-Workbook: Book 07, Chapter 04 — The Target PKI: Cloud PKI, AD CS and Federal PKI.`);
+Workbook: PKI & Certificates, Chapter 04 — The Target PKI: Cloud PKI, AD CS and Federal PKI.`);
 }
 
 // ------------------------------------------------------------------ What 4
@@ -238,7 +238,7 @@ The program's platform is CyberArk Certificate Manager, now part of Palo Alto Ne
 
 Two facts shape the deployment. The FedRAMP Marketplace has no listing for the certificate product, so the program runs Certificate Manager, Self-Hosted inside its own authorization boundary. And its AD CS account holds the certificate-manager permission, so it's scoped and reviewed like any other certificate manager.
 
-Workbook: Book 07, Chapter 04 — The Target PKI: Cloud PKI, AD CS and Federal PKI; Chapter 01 — Why Certificates Outlive Every Migration.`);
+Workbook: PKI & Certificates, Chapter 04 — The Target PKI: Cloud PKI, AD CS and Federal PKI; Chapter 01 — Why Certificates Outlive Every Migration.`);
 }
 
 // ------------------------------------------------------------------ Who
@@ -270,7 +270,7 @@ PKI and CA administrators run the CAs, templates, CRLs and key ceremonies. The i
 
 The principle is separation of duties. Whoever can change a CA must never be the only person who decides what it issues. And whoever administers directory sync can change which account a certificate signs in as.
 
-Workbook: Book 07, Chapter 05 — Who Owns the Certificate Estate.`);
+Workbook: PKI & Certificates, Chapter 05 — Who Owns the Certificate Estate.`);
 }
 
 // ------------------------------------------------------------------ How 1
@@ -303,7 +303,7 @@ Strong mapping is no longer optional. KB5014754 began in compatibility mode in M
 
 So SCEP profiles add the on-premises security identifier as a SAN URI, for user certificates on every platform and device certificates on hybrid-joined Windows. Pilot it in a new profile, because editing one revokes what it issued.
 
-Workbook: Book 07, Chapter 06 — Device and User Certificates: Intune and Entra CBA.`);
+Workbook: PKI & Certificates, Chapter 06 — Device and User Certificates: Intune and Entra CBA.`);
 }
 
 // ------------------------------------------------------------------ How 2
@@ -333,7 +333,7 @@ Then binding. Issuer and serial number, subject key identifier and public-key ha
 
 Production requires high affinity, because CBA is only as strong as its weakest binding. But switch only once every user's certificate user IDs are right, or those users are locked out.
 
-Workbook: Book 07, Chapter 06 — Device and User Certificates: Intune and Entra CBA.`);
+Workbook: PKI & Certificates, Chapter 06 — Device and User Certificates: Intune and Entra CBA.`);
 }
 
 // ------------------------------------------------------------------ How 3
@@ -370,7 +370,7 @@ The migration runs in six gated waves, about forty-four weeks on the program's p
 
 Every wave has a rehearsed rollback. Autoenrollment stays on through the pilot, and AD FS stays restorable for thirty days after cutover, with a four-hour recovery objective.
 
-Workbook: Book 07, Chapter 07 — Coexistence and Migration.`);
+Workbook: PKI & Certificates, Chapter 07 — Coexistence and Migration.`);
 }
 
 // ------------------------------------------------------------------ How 4
@@ -410,7 +410,7 @@ Monitoring watches signals, not outages: expiry with no renewal path, a stale CR
 
 Retiring an AD CS CA comes last. Confirm nothing depends on it. Stop issuance, and back up the database and key. Revoke what's left for cessation of operation and publish a final CRL. Remove the role services and clean every trust store. And keep the CRL and AIA endpoints serving until the last certificate expires. Under bring-your-own-CA, the CA that signed the cloud issuer stays.
 
-Workbook: Book 07, Chapter 08 — Lifecycle, Monitoring and Decommissioning.`);
+Workbook: PKI & Certificates, Chapter 08 — Lifecycle, Monitoring and Decommissioning.`);
 }
 
 // ------------------------------------------------------------------ Close
@@ -449,7 +449,7 @@ The next step is wave one, Assess: four weeks to inventory every CA and template
 
 Run certificates on their own clock, and the old CAs can retire without stranding anything. Book 07 has the detail, every claim footnoted, with deployment checklists and a template-by-template matrix. Thank you.
 
-Workbook: Book 07, index; Chapters 04, 05 and 07; Appendices A and B.`);
+Workbook: PKI & Certificates, index; Chapters 04, 05 and 07; Appendices A and B.`);
 }
 
 // ------------------------------------------------------------------ Backup

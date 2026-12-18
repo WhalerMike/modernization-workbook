@@ -16,7 +16,7 @@ const notes = (s, body, ref) => {
   const start = clock;
   clock += (words / WPM) * 60;
   spokenWords += words;
-  s.addNotes(`[${mmss(start)}–${mmss(clock)}]  ${body.trim()}\n\nWorkbook: Book 04, ${ref}`);
+  s.addNotes(`[${mmss(start)}–${mmss(clock)}]  ${body.trim()}\n\nWorkbook: Access & Privilege, ${ref}`);
 };
 const c = (t, o) => ({ text: t, options: o || {} });
 const k = (t, color) => c(t, { bold: true, color: color || HEX.navy }); // bold key cell
