@@ -1,0 +1,16 @@
+{
+  "_comment": "Every finding the attestation step can report. 'source' is CISA's text where the rule follows it, otherwise the workbook's design guidance, which the agency adopts or changes. Fail: fix before the CISO approves the list. Warn: explain in the cover note. Info: shown for the record.",
+  "version": 1,
+  "rules": {
+    "CYH-01": { "severity": "Fail", "title": "A row has no owner", "source": "Design guidance: every exposed address and domain has an accountable owner (CM-8)" },
+    "CYH-02": { "severity": "Fail", "title": "A value isn't a valid address, range, domain or host name for its type", "source": "Design guidance" },
+    "CYH-03": { "severity": "Fail", "title": "The same value comes from two sources with different owners", "source": "Design guidance: one owner per value (CM-8, no duplicates)" },
+    "CYH-04": { "severity": "Fail", "title": "A private, shared or reserved address is in the list: it isn't publicly exposed", "source": "Design guidance" },
+    "CYH-05": { "severity": "Info", "title": "A provider-shared address is left out; the agency's domain is attested instead", "source": "The workbook's recommendation (Book 12, Chapter 06), confirmed by the editor on Dec 18, 2026" },
+    "CYH-06": { "severity": "Fail", "title": "A host name isn't under any agency-owned domain in the list", "source": "BOD 26-04 action 4.2 asks for agency-owned domain names; design guidance for the check" },
+    "CYH-07": { "severity": "Warn", "title": "In CISA's attested scope but not in this list: removed, or a source is missing", "source": "Implementation guidance: the weekly report's Attachment section lists the attested scope" },
+    "CYH-08": { "severity": "Info", "title": "In this list but not in CISA's attested scope: it is added by this update", "source": "Implementation guidance" },
+    "CYH-09": { "severity": "Warn", "title": "An addition or removal since last quarter has no recorded reason", "source": "BOD 26-04 action 4.2 asks for the additions and removals; design guidance for the reason" },
+    "CYH-10": { "severity": "Warn", "title": "A third-party-hosted value: confirm the provider reports its vulnerabilities to the agency", "source": "Implementation guidance: agencies inventory assets hosted by third parties; providers report the status of outstanding vulnerabilities" }
+  }
+}

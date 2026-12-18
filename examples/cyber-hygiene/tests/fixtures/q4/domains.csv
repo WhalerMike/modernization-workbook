@@ -1,0 +1,4 @@
+type,value,owner,source,hosting,system,notes
+domain,contoso.example,dns-ddi-team,registrar,agency,,
+domain,contoso-benefits.example,dns-ddi-team,registrar,agency,,
+domain,contoso-careers.example,dns-ddi-team,registrar,agency,,New recruiting site

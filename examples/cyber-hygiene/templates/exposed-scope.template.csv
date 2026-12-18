@@ -1,0 +1,2 @@
+type,value,owner,source,hosting,system,notes
+<ip | domain | hostname>,<address or CIDR range or domain or host name>,<owner role or team>,<where the row came from>,<agency | provider-shared | third-party>,<system name>,<notes>

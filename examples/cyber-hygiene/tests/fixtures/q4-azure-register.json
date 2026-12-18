@@ -1,0 +1,9 @@
+[
+  { "resourceId": "/subscriptions/11111111-1111-4111-8111-111111111111/resourceGroups/rg-hub/providers/Microsoft.Network/publicIPAddresses/pip-afw-hub", "type": "PublicIP", "name": "pip-afw-hub", "publicName": "203.0.113.10", "owner": "platform-team" },
+  { "resourceId": "/subscriptions/11111111-1111-4111-8111-111111111111/resourceGroups/rg-hub/providers/Microsoft.Network/publicIPAddresses/pip-appgw-portal", "type": "PublicIP", "name": "pip-appgw-portal", "publicName": "portal-gw.contoso.example (203.0.113.20)", "owner": "portal-team" },
+  { "resourceId": "/subscriptions/11111111-1111-4111-8111-111111111111/resourceGroups/rg-hub/providers/Microsoft.Network/publicIPAddresses/pip-nat-egress", "type": "PublicIP", "name": "pip-nat-egress", "publicName": "203.0.113.30", "owner": "platform-team" },
+  { "resourceId": "/subscriptions/11111111-1111-4111-8111-111111111111/resourceGroups/rg-edge/providers/Microsoft.Cdn/profiles/afd-portal", "type": "FrontDoor Premium", "name": "afd-portal", "publicName": "portal.contoso.example", "owner": "portal-team" },
+  { "resourceId": "/subscriptions/44444444-4444-4444-8444-444444444444/resourceGroups/rg-careers/providers/Microsoft.Cdn/profiles/afd-careers", "type": "FrontDoor Standard", "name": "afd-careers", "publicName": "careers.contoso-careers.example", "owner": "hr-web-team" },
+  { "resourceId": "/subscriptions/11111111-1111-4111-8111-111111111111/resourceGroups/rg-hub/providers/Microsoft.Network/applicationGateways/appgw-portal", "type": "ApplicationGateway WAF_v2", "name": "appgw-portal", "publicName": "portal-gw.contoso.example", "owner": "portal-team" },
+  { "resourceId": "/subscriptions/44444444-4444-4444-8444-444444444444/resourceGroups/rg-careers/providers/Microsoft.Storage/storageAccounts/stcareersweb", "type": "PaaS microsoft.storage/storageaccounts", "name": "stcareersweb", "publicName": "publicNetworkAccess Enabled; private endpoints 0", "owner": "hr-web-team" }
+]

@@ -1,0 +1,5 @@
+type,value,reason,change,approvedOn
+ip,203.0.113.30,New NAT gateway for outbound traffic from the hub,CHG-0412,2026-11-03
+domain,contoso-careers.example,Registered for the recruiting site,CHG-0398,2026-10-20
+ip,192.0.2.40,Mail gateway retired; NAT rule removed,CHG-0420,2026-11-17
+domain,oldprogram.example,Program ended; registration lapsed,CHG-0377,2026-10-06

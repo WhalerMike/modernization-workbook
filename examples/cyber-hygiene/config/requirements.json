@@ -1,0 +1,29 @@
+{
+  "_comment": "Each step of the Cyber Hygiene attestation kit, with the NIST SP 800-53 Rev. 5 controls whose statements it supports and the FedRAMP 20x Key Security Indicators Book 13, Appendix A lists for them (CM-8 to KSI-PIY-GIV; RA-5 to KSI-SCR-MON; SC-7 to KSI-CNA-ULN and KSI-SVC-EIS; CA-7 to KSI-MLA-EVC; AU-9 to KSI-MLA-OSM). The directive row is BOD 26-04, required action 4.2, which the agency must meet; the kit's output supports it and the agency attests. KSIs are FedRAMP's indicators for cloud service providers: the agency lines its own evidence up with them and doesn't report KSIs itself. Which step supports which control is the program's reading (design guidance); the agency's assessor decides. 'packages' lists the steps a package's evidence must hold before the ISSO accepts it.",
+  "version": 1,
+  "directives": {
+    "BOD-26-04-4.2": { "title": "BOD 26-04, required action 4.2", "part": "once per quarter, or on CISA's request, update and attest publicly exposed IP addresses and agency-owned domain names through the Cyber Hygiene scope change process, with a list of additions and removals since the previous quarter", "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk" }
+  },
+  "controls": {
+    "CM-8": { "title": "System Component Inventory", "part": "an inventory that reflects the system, includes every component, has no duplicates and carries accountability information" },
+    "RA-5": { "title": "Vulnerability Monitoring and Scanning", "part": "scan at a defined frequency; analyze; remediate" },
+    "SC-7": { "title": "Boundary Protection", "part": "monitor and control communications at external managed interfaces" },
+    "CA-7": { "title": "Continuous Monitoring", "part": "ongoing assessments; correlation and analysis; response actions; reporting" },
+    "AU-9": { "title": "Protection of Audit Information", "part": "protect audit information from unauthorized modification and deletion" }
+  },
+  "ksis": {
+    "KSI-PIY-GIV": "Book 13, Appendix A's KSI for CM-8",
+    "KSI-SCR-MON": "Book 13, Appendix A's KSI for RA-5",
+    "KSI-CNA-ULN": "Book 13, Appendix A's KSI for SC-7",
+    "KSI-SVC-EIS": "Book 13, Appendix A's KSI for SC-7",
+    "KSI-MLA-EVC": "Evaluating Configurations (Book 13, Appendix A's KSI for CA-7)",
+    "KSI-MLA-OSM": "Book 13, Appendix A's KSI for AU-9"
+  },
+  "steps": {
+    "ATTEST": { "script": "Invoke-CyhAttestation.ps1", "title": "Build the quarter's list of publicly exposed addresses and agency-owned domains, with its additions and removals, and check it against CISA's attested scope", "directives": ["BOD-26-04-4.2"], "controls": ["CM-8", "RA-5", "SC-7", "CA-7"], "ksis": ["KSI-PIY-GIV", "KSI-SCR-MON", "KSI-CNA-ULN", "KSI-SVC-EIS", "KSI-MLA-EVC"] },
+    "EVIDENCE": { "script": "Invoke-CyhEvidence.ps1", "title": "Record the attestation as timestamped, hashed, chained evidence", "directives": [], "controls": ["AU-9", "CA-7"], "ksis": ["KSI-MLA-OSM", "KSI-MLA-EVC"] }
+  },
+  "packages": {
+    "quarterly": ["ATTEST"]
+  }
+}

@@ -1,0 +1,3 @@
+type,value,owner,source,hosting,system,notes
+ip,203.0.113.10,platform-team,Azure exposure register,agency,Hub firewall,
+ip,203.0.113.20,portal-team,Azure exposure register,agency,Portal gateway,
