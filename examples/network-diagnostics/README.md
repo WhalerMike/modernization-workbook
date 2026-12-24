@@ -9,6 +9,7 @@ Tested on a simulated network and by its own test suite, not against a live tena
 ```
 ednd.py                             probe, handshake, pac, record, validate, report
 ednd_pac.py, pac_eval.js            the PAC comparison, and the script that asks a PAC file for its decisions
+Send-EdndEvidence.ps1               hands a case's evidence to PRTG, Splunk or Log Analytics
 config/profile.m365-copilot.json    the workload profile: expected issuers, thresholds and their basis
 config/requirements.json            the controls each test's evidence can support
 schema/                             the evidence and finding records (JSON Schema 2020-12)
@@ -31,6 +32,8 @@ tests/                              the test suite; needs no network
 | `<list-version>` | The version the web service returned |
 | `<proxy-port>` | The port clients use to reach the proxy, such as 8080 |
 | `<capture-file>` | An authorized packet capture taken at the client |
+| `<splunk-host>` | The server that runs Splunk's HTTP Event Collector |
+| `<ingestion-endpoint>`, `<dcr-id>` | The logs ingestion address and immutable ID of your data collection rule |
 
 ## Lab 1: the sample case, no network
 
@@ -114,6 +117,29 @@ python ednd.py report --case out/<site>
 
 `report` stops if any record or finding has a problem. A case can hold site names and addresses, so keep `out/` out of Git (the kit's `.gitignore` does) and follow your handling policy.
 
+## Send results to a monitoring tool
+
+`Send-EdndEvidence.ps1` runs in Windows PowerShell 5.1 or PowerShell 7. It sends evidence records, never findings, because a person reviews those first. **It's tested against a local web server and the documented formats, not against a live PRTG, Splunk or Azure service.** Get the destination approved: records hold host names and addresses.
+
+**PRTG.** Copy the script to the `Custom Sensors\EXEXML` folder on the probe and add an EXE/Script Advanced sensor with these parameters:
+
+```powershell
+.\Send-EdndEvidence.ps1 -CasePath out\<site> -Target Prtg -MaxAgeMinutes 90
+```
+
+The sensor shows an error when a check fails, when any test's newest result is too old, or when the case can't be read. Use one case for each site. PRTG applies the limits only when it first creates a channel, so change them in PRTG afterward.
+
+**Splunk and Log Analytics.** Without `-Send`, the script prints what it would send:
+
+```powershell
+.\Send-EdndEvidence.ps1 -CasePath out\<site> -Target Splunk -Uri https://<splunk-host>:8088
+.\Send-EdndEvidence.ps1 -CasePath out\<site> -Target LogAnalytics -Uri https://<ingestion-endpoint> -DcrImmutableId <dcr-id>
+```
+
+To send, put the token in the environment variable `EDND_SEND_TOKEN` from your secret store and add `-Send`. For Log Analytics that's a bearer token for `https://monitor.azure.com`, or `https://monitor.azure.us` in Azure Government. Create the table and data collection rule first, with columns named as in the preview; `measurements` is dynamic.
+
+Sending a case twice stores its records twice. `record_id` is the hash of the saved record, so use it to remove repeats and to trace a row back to its file.
+
 ## Limits
 
 - The probe connects directly. It doesn't follow a configured proxy or PAC file, so on a client that uses one it tests a different path from the browser's.
@@ -128,4 +154,10 @@ python ednd.py report --case out/<site>
 ```bash
 python -m pip install pytest cryptography jsonschema
 python -m pytest tests
+```
+
+The sender's tests are skipped when PowerShell isn't installed.
+
+```text
+49 passed
 ```

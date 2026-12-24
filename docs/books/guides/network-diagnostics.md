@@ -132,6 +132,8 @@ This kit tests a path when someone runs it. It doesn't watch the path overnight.
 
 To use a Connection Monitor result as evidence, export it and keep the file with the kit's `record` command.
 
+**To see this kit's results beside your other monitoring,** its [sender script](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/network-diagnostics#send-results-to-a-monitoring-tool) hands evidence records to PRTG, Splunk or a Log Analytics workspace. It hasn't been run against a live one. The saved record stays the source of truth. Findings aren't sent: a person reviews them, and the report goes where people read it.
+
 ## Worked example: a simulated site
 
 A test client reached the same streaming service twice across a simulated 20 ms network: once directly, and once through a TLS inspection proxy that buffers responses. **This is a lab result. It shows the method, not the performance of any product or agency network.**
