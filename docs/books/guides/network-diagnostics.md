@@ -109,6 +109,29 @@ A person who didn't write the finding accepts, revises or rejects it, and the re
 
 **Validate.** The kit's `validate` command reports no problems, and an engineer who hasn't seen the findings reaches the same ones from the evidence.
 
+## Between tests: continuous monitoring {#nd-continuous}
+
+This kit tests a path when someone runs it. It doesn't watch the path overnight. Azure's Connection Monitor does: sources you choose test destinations at a set interval, and the results are kept for alerts and history.[^nd-cm]
+
+![Connection Monitor's parts: sources on the left, destinations above and below, stored results on the right. The label under Non-Azure Hosts is out of date: on-premises sources now need Azure Arc, and the Log Analytics agent is no longer supported. Image: Microsoft Learn, [Connection monitor overview](https://learn.microsoft.com/azure/network-watcher/connection-monitor-overview), CC BY 4.0.](../../images/learn/azure-network-watcher-connection-monitor-overview/connection-monitor-diagram.png){#fig-learn-connection-monitor-diagram fig-alt="Architecture diagram. Azure VMs and VM scale sets with the Network Watcher extension, and non-Azure hosts with a monitoring agent, both send tests through Connection Monitor in the center. Connection Monitor tests two kinds of destination: endpoints such as Microsoft 365 services and web addresses, and Azure VMs or VM scale sets. Its data is stored in Azure Monitor metrics and alerts, and in an Azure Monitor Log Analytics workspace."}
+
+| Concept | What it means | What to plan for |
+|---|---|---|
+| Source | An Azure VM, a scale set, or an on-premises machine connected through Azure Arc | One Arc-connected machine at each office you want to watch |
+| Destination | A URL, name, IP address, Azure VM or on-premises machine | Destinations need no agent |
+| Test configuration | Protocol (HTTP, TCP or ICMP), port, frequency and thresholds | Set thresholds yourself; the default latency warning for TCP and ICMP is 750 ms |
+| Test group | Sources, destinations and configurations combined into tests | 3 sources, 2 destinations and 2 configurations make 12 tests |
+| Result | Percentage of failed checks and round-trip time; Pass, Warning, Fail or Indeterminate | No data shows as Indeterminate, which isn't a pass |
+| Storage | Azure Monitor metrics, 30 days by default; Log Analytics, for as long as you choose | Decide the history you need before you start |
+
+: Connection Monitor's concepts, and what each one means for a rollout {.striped .hover}
+
+**It has the same blind spot as any TCP test.** Its round-trip time is the time to whatever answers, so an inspecting proxy can make a path look faster. It also can't name the hop at fault on an on-premises network, and it doesn't check a PAC file. *Design guidance:* let Connection Monitor show when a path changed, then run this kit to find out what changed.
+
+**Check the scale first.** A monitor allows 100 sources and destinations, and a subscription allows 100 monitors in each region.[^nd-cm] An agency with 1,500 offices needs at least 15 monitors to cover them all, and more if the limit counts sources and destinations together. Microsoft lists government clouds as supported; confirm it in your own tenant.
+
+To use a Connection Monitor result as evidence, export it and keep the file with the kit's `record` command.
+
 ## Worked example: a simulated site
 
 A test client reached the same streaming service twice across a simulated 20 ms network: once directly, and once through a TLS inspection proxy that buffers responses. **This is a lab result. It shows the method, not the performance of any product or agency network.**
@@ -194,4 +217,5 @@ This guide has not been published in an edition yet. Each edition is kept, with 
 [^nd-tls]: Microsoft Learn, "Bypass TLS decryption for Microsoft 365 and Microsoft Copilot," <https://learn.microsoft.com/microsoft-365/networking/network-intermediation?view=o365-worldwide> (accessed Dec 24, 2026).
 [^nd-pac]: Microsoft Learn, "Managing Microsoft 365 endpoints," section "Use a PAC file for direct routing," <https://learn.microsoft.com/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide> (accessed Dec 24, 2026).
 [^nd-principles]: Microsoft Learn, "Microsoft 365 network connectivity principles," section "Optimizing connectivity to Microsoft 365 services," <https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-network-connectivity-principles?view=o365-worldwide> (accessed Dec 24, 2026).
+[^nd-cm]: Microsoft Learn, "Connection monitor overview," <https://learn.microsoft.com/azure/network-watcher/connection-monitor-overview> (accessed Dec 24, 2026; last updated Nov 17, 2026).
 [^nd-rfc]: IETF, RFC 8446, *The Transport Layer Security (TLS) Protocol Version 1.3*, section 1.2, <https://www.rfc-editor.org/rfc/rfc8446> (accessed Dec 24, 2026).

@@ -906,3 +906,9 @@ pairs:
     link: examples/cisco-sdwan (sdwan_evidence.py) reads SD-WAN release data only, and the GSA kit''s calls.json
     reads forwardingProfiles?$expand=policies (Microsoft traffic profile state; capture gsa/04-3, GSA-MS-01 ''Microsoft
     traffic profile: state: enabled'') but no remoteNetworks call.'
+- page: docs/books/guides/network-diagnostics.md
+  figure: fig-learn-connection-monitor-diagram
+  learn: https://learn.microsoft.com/azure/network-watcher/connection-monitor-overview
+  shows: 'Learn diagram, not a portal screen: Connection Monitor''s sources, destinations and stored results'
+  tab: none
+  reason: 'A Learn diagram, not a portal screen: there is no portal step for a script to mirror.'

@@ -22,6 +22,10 @@ First draft, 2026-12-24, with the kit `examples/network-diagnostics`. It replace
 | 14 | Signed-in reports go to the tenant's administrators and, by default, to Microsoft employees without personal identification | Step 2 | supported live; added in the recheck | `nd-tool` |
 | 15 | Bypassing decryption and bypassing a proxy are separate decisions | PAC section | supported live; added in the recheck | `nd-tls` |
 | 16 | Microsoft recommends bypassing proxies for all required endpoints | PAC section | supported live; added in the recheck | `nd-principles` |
+| 17 | Connection Monitor: sources, destinations, test groups, states, 750 ms default, storage, scale limits, government cloud support | Continuous monitoring | supported live, full page read 2026-12-24 (last updated 11/17/2026) | `nd-cm` |
+| 18 | The diagram's non-Azure agent label is out of date | Continuous monitoring | supported live: the page says only Azure Arc-enabled on-premises hosts are supported as sources and the Log Analytics agent no longer is. The same page still mentions Log Analytics agents in its diagnosis section | `nd-cm` |
+| 19 | Connection Monitor has the TCP blind spot and doesn't check PAC files | Continuous monitoring | **the program's reasoning**, from how the page says it measures round-trip time; not tested | `nd-cm` |
+| 20 | 1,500 offices need at least 15 monitors | Continuous monitoring | arithmetic, one source an office; the limit's wording may count sources and destinations together, which would need more | `nd-cm` |
 
 ## Not proven
 

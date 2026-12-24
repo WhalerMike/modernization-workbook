@@ -1680,6 +1680,17 @@
         "RES"
       ],
       "source": "Commits to the Microsoft Learn image docs/images/learn/hybrid-cloud-sync-custom-attribute-mapping/schema-1.png pins at one commit, shown in the guides. A new commit means: look at the new image; if it changed, re-pin it with scripts/learn_images/pin.py in a reviewed pull request and check the figure's alt text."
+    },
+    {
+      "id": "learn-image-azure-network-watcher-connection-monitor-overview-connection-monitor-diagram",
+      "name": "Learn image: Connection monitor overview (connection-monitor-diagram.png, MicrosoftDocs/azure-docs commits)",
+      "type": "github_commits",
+      "repo": "MicrosoftDocs/azure-docs",
+      "path": "articles/network-watcher/media/connection-monitor-overview/connection-monitor-diagram.png",
+      "books": [
+        "RES"
+      ],
+      "source": "Commits to the Microsoft Learn image docs/images/learn/azure-network-watcher-connection-monitor-overview/connection-monitor-diagram.png pins at one commit, shown in the guides. A new commit means: look at the new image; if it changed, re-pin it with scripts/learn_images/pin.py in a reviewed pull request and check the figure's alt text."
     }
   ]
 }
