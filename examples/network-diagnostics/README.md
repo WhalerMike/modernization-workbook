@@ -24,7 +24,7 @@ tests/                              the test suite; needs no network
 | `<site>` | A neutral label for the site, such as `site-a` |
 | `<host>` | The service name to test, from Microsoft's current endpoint list |
 | `<resolver-1>`, `<resolver-2>` | IP addresses of the DNS resolvers to compare |
-| `<report-file>`, `<tool-version>` | The connectivity test's JSON report, and the tool's version |
+| `<report-file>`, `<tool-version>` | The connectivity test's report, saved from the browser (a PDF, for example), and the tool's version or the date you ran it |
 | `<observed>`, `<status>` | The result as the report states it; `Pass`, `Fail`, `Warning` or `Inconclusive` |
 | `<guid>` | Any GUID you generate; the endpoint web service asks for one |
 | `<pac-url>` | The address the first command below prints |
@@ -65,10 +65,10 @@ Get authorization first. Run the probe from an affected client:
 python ednd.py probe --case out/<site> --host <host> --resolver <resolver-1> --resolver <resolver-2> --source-context "<site> client" --environment test
 ```
 
-Keep Microsoft's connectivity test report as evidence:
+Keep Microsoft's connectivity test report as evidence. Run the Copilot tests in a browser, because the published test list for the command-line version doesn't name them:
 
 ```bash
-python ednd.py record --case out/<site> --label m365 --artifact <report-file> --collector MicrosoftConnectivityTest --tool-version <tool-version> --test-id M365-COPILOT-WSS --target <host> --expected "WebSocket connects" --observed "<observed>" --status <status> --reference "https://learn.microsoft.com/microsoft-365/enterprise/office-365-network-mac-perf-onboarding-tool" --limitation "One client at one time" --source-context "<site> client"
+python ednd.py record --case out/<site> --label m365 --artifact <report-file> --collector M365-connectivity-test-web --tool-version <tool-version> --test-id M365-COPILOT-WSS --target <host> --expected "WebSocket connects" --observed "<observed>" --status <status> --reference "https://learn.microsoft.com/microsoft-365/enterprise/office-365-network-mac-perf-onboarding-tool" --limitation "One client at one time" --source-context "<site> client"
 ```
 
 If you hold an authorized capture, export only the handshake fields, then read them:

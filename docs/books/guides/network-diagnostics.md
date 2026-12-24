@@ -47,7 +47,7 @@ This guide builds on three chapters and doesn't repeat them. [Book 09, Chapter 1
 
 ## Step 1: Scope the case
 
-Record the symptom, the site in neutral terms, the time window, who authorized the test, and how long results are kept. Microsoft's guidance is that Microsoft 365 traffic shouldn't be decrypted,[^nd-tls] but check for exceptions your agency made on purpose. [Decrypting sign-in addresses to insert tenant restriction headers](../b09-network/12-microsoft-365-traffic.md#tenant-restrictions-the-case-an-assessor-will-build) is one.
+Record the symptom, the site in neutral terms, the time window, who authorized the test, and how long results are kept. Microsoft doesn't support decrypting Microsoft 365 traffic,[^nd-tls] but check for exceptions your agency made on purpose. [Decrypting sign-in addresses to insert tenant restriction headers](../b09-network/12-microsoft-365-traffic.md#tenant-restrictions-the-case-an-assessor-will-build) is one.
 
 Capture packets only if the other checks leave a question open, and only with authorization. The kit reads five handshake fields, exported on the machine that holds the capture, so payloads never leave it.
 
@@ -55,7 +55,9 @@ Capture packets only if the other checks leave a question open, and only with au
 
 Run Microsoft's test first, then the probe, from an affected client. The [kit's README](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/network-diagnostics/README.md) has the exact commands.
 
-1. Run the [Microsoft 365 network connectivity test](https://connectivity.m365.cloud.microsoft) and keep its report. Microsoft says average latency above 250 ms may mean a slower Copilot experience.[^nd-tool] Store the report with the kit's `record` command.
+1. Run the [Microsoft 365 network connectivity test](https://connectivity.m365.cloud.microsoft) in a browser, and keep its report. The published test list for its command-line version names no Copilot tests.[^nd-tool] Microsoft says average latency above 250 ms may mean a slower Copilot experience.[^nd-tool] Store the report with the kit's `record` command.
+
+   **Decide about sign-in first.** When the tester is signed in, the report goes to the tenant's administrators, and Microsoft employees can see it, without personal identification, unless an administrator turns that sharing off.[^nd-tool]
 2. Run the kit's `probe` command against the same service.
 3. If you can, repeat both on a path you know isn't inspected. Without that comparison, a cause stays a hypothesis.
 
@@ -64,12 +66,14 @@ Run Microsoft's test first, then the probe, from an affected client. The [kit's 
 A proxy automatic configuration (PAC) file tells a browser which addresses go direct and which go to the proxy. Three things can disagree: Microsoft's endpoint list, the PAC file, and what clients do. The kit's `pac` command compares all three.
 
 1. Save the current endpoint list and its version from [Microsoft's web service](https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service). GCC uses the Worldwide list ([Book 09, Chapter 12](../b09-network/12-microsoft-365-traffic.md#microsofts-endpoint-categories)).
-2. Save the PAC file the clients use. Microsoft's `Get-PacFile` script writes a sample: type 1 sends Optimize addresses direct, and type 2 sends Optimize and Allow.[^nd-pac] Use the type your exception covers.
+2. Save the PAC file the clients use. Microsoft's `Get-PacFile` script writes a sample: type 1 sends Optimize addresses direct, and type 2 sends Optimize and Allow.[^nd-pac] Use the type your exception covers. Both are narrower than Microsoft's current advice, which is to bypass proxies for every required endpoint.[^nd-principles]
 3. Run the comparison. Add an authorized capture's connection fields to check the routes too.
 
 Read the two route checks together. If `PAC-ROUTE` passes and `ENDPOINT-ROUTE` fails, clients are obeying a PAC file that's wrong. If both fail, something isn't following the file.
 
-The list is the authority, not the capture. Microsoft says not to build a bypass list from network traces.[^nd-tls] A PAC file also can't steer Teams media, which has no names; check that against routes and firewall rules.
+**Route and decryption are separate questions.** Microsoft treats bypassing a proxy and bypassing decryption as separate decisions: a proxy can stay in the path without decrypting.[^nd-tls] A failed route check doesn't show that traffic was inspected, and a passed one doesn't show that it wasn't. `TLS-ISSUER` answers that.
+
+The list is the authority, not the capture. Microsoft says not to build Microsoft 365 definitions, such as URLs and domains, from network traces.[^nd-tls] A PAC file also can't steer Teams media, which has no names; check that against routes and firewall rules.
 
 Each result becomes one evidence record: what was expected, what was observed, the source of the requirement, the original file's SHA-256, and at least one limitation.
 
@@ -148,7 +152,7 @@ The records can support an assessment. The assessor or authorizing official deci
 
 ## Government cloud availability and interim path
 
-Microsoft lists its connectivity test as available to US Government (GCC), including the Copilot tests, with public report sharing turned off.[^nd-tool] The per-location assessments in the Microsoft 365 admin center aren't available to GCC Moderate tenants ([Book 10, Chapter 09](../b10-cloud-boundary/09-equivalents-and-exceptions.md)). The interim path is to run the test from each site on a schedule and mark those records `derived`.
+Microsoft lists its connectivity test as available to US Government (GCC), including the Copilot tests, with public report sharing turned off.[^nd-tool] The per-location assessments in the Microsoft 365 admin center aren't available to GCC Moderate tenants ([Book 10, Chapter 09](../b10-cloud-boundary/09-equivalents-and-exceptions.md)). The interim path is to run the test at each site and mark those records `derived`. The command-line version can run on a schedule; the Copilot tests need someone to run them in a browser.
 
 ## What DNS evidence can and can't justify
 
@@ -189,4 +193,5 @@ This guide has not been published in an edition yet. Each edition is kept, with 
 [^nd-tool]: Microsoft Learn, "Microsoft 365 network connectivity test tool," Copilot tests, TLS inspection result and cloud support table, <https://learn.microsoft.com/microsoft-365/enterprise/office-365-network-mac-perf-onboarding-tool?view=o365-worldwide> (accessed Dec 24, 2026).
 [^nd-tls]: Microsoft Learn, "Bypass TLS decryption for Microsoft 365 and Microsoft Copilot," <https://learn.microsoft.com/microsoft-365/networking/network-intermediation?view=o365-worldwide> (accessed Dec 24, 2026).
 [^nd-pac]: Microsoft Learn, "Managing Microsoft 365 endpoints," section "Use a PAC file for direct routing," <https://learn.microsoft.com/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide> (accessed Dec 24, 2026).
+[^nd-principles]: Microsoft Learn, "Microsoft 365 network connectivity principles," section "Optimizing connectivity to Microsoft 365 services," <https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-network-connectivity-principles?view=o365-worldwide> (accessed Dec 24, 2026).
 [^nd-rfc]: IETF, RFC 8446, *The Transport Layer Security (TLS) Protocol Version 1.3*, section 1.2, <https://www.rfc-editor.org/rfc/rfc8446> (accessed Dec 24, 2026).
