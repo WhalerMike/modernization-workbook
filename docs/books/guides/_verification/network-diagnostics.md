@@ -26,6 +26,8 @@ First draft, 2026-12-24, with the kit `examples/network-diagnostics`. It replace
 | 18 | The diagram's non-Azure agent label is out of date | Continuous monitoring | supported live: the page says only Azure Arc-enabled on-premises hosts are supported as sources and the Log Analytics agent no longer is. The same page still mentions Log Analytics agents in its diagnosis section | `nd-cm` |
 | 19 | Connection Monitor has the TCP blind spot and doesn't check PAC files | Continuous monitoring | **the program's reasoning**, from how the page says it measures round-trip time; not tested | `nd-cm` |
 | 20 | 1,500 offices need at least 15 monitors | Continuous monitoring | arithmetic, one source an office; the limit's wording may count sources and destinations together, which would need more | `nd-cm` |
+| 21 | ThousandEyes web test results include the certificate issuer each agent saw | Continuous monitoring | confirmed on Cisco's page: `issuerName`, returned with `expand=certificate`; the page doesn't say whether it's a common name, and its example is one | `nd-te` |
+| 22 | An issuer can be checked against Microsoft's published list | Continuous monitoring | names copied from Microsoft's page into the profile; the page describes Azure endpoints, so confirm them on a path that isn't inspected | `nd-te` |
 
 ## Not proven
 
@@ -33,3 +35,4 @@ First draft, 2026-12-24, with the kit `examples/network-diagnostics`. It replace
 - `STREAM-FIRST-BYTE` needs an address known to stream. No public Copilot address for that purpose was identified; an agency can host a test service behind the same inspection policy.
 - The PAC checks haven't been run on a `Get-PacFile` output or the live endpoint list, and `pac_eval.js` is this kit's own version of the PAC functions, not a browser's.
 - The 20 ms handshake and 80% streaming thresholds are design guidance.
+- `Get-ThousandEyesEvidence.ps1` hasn't been run against a live ThousandEyes account, and Cisco's result page names only the commercial server.

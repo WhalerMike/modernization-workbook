@@ -10,6 +10,7 @@ Tested on a simulated network and by its own test suite, not against a live tena
 ednd.py                             probe, handshake, pac, record, validate, report
 ednd_pac.py, pac_eval.js            the PAC comparison, and the script that asks a PAC file for its decisions
 Send-EdndEvidence.ps1               hands a case's evidence to PRTG, Splunk or Log Analytics
+Get-ThousandEyesEvidence.ps1        turns ThousandEyes web test results into evidence
 config/profile.m365-copilot.json    the workload profile: expected issuers, thresholds and their basis
 config/requirements.json            the controls each test's evidence can support
 schema/                             the evidence and finding records (JSON Schema 2020-12)
@@ -32,6 +33,7 @@ tests/                              the test suite; needs no network
 | `<list-version>` | The version the web service returned |
 | `<proxy-port>` | The port clients use to reach the proxy, such as 8080 |
 | `<capture-file>` | An authorized packet capture taken at the client |
+| `<test-id>` | The number of an HTTP Server test in ThousandEyes |
 | `<splunk-host>` | The server that runs Splunk's HTTP Event Collector |
 | `<ingestion-endpoint>`, `<dcr-id>` | The logs ingestion address and immutable ID of your data collection rule |
 
@@ -117,6 +119,34 @@ python ednd.py report --case out/<site>
 
 `report` stops if any record or finding has a problem. A case can hold site names and addresses, so keep `out/` out of Git (the kit's `.gitignore` does) and follow your handling policy.
 
+## Use ThousandEyes results
+
+If you already run Cisco ThousandEyes, read its results instead of probing the same paths again. `Get-ThousandEyesEvidence.ps1` is read-only and runs in Windows PowerShell 5.1 or PowerShell 7. For each agent, it records who issued the certificate the agent saw. **It's tested on made-up results in Cisco's documented format, not against a live ThousandEyes account.**
+
+Try it on the sample first:
+
+```powershell
+.\Get-ThousandEyesEvidence.ps1 -CasePath out\te-sample -TargetHost service.contoso.example -InputPath tests\fixtures\thousandeyes-http-server.json -DataOrigin simulated -Environment lab
+```
+
+```text
+Pass         ThousandEyes agent site-a (1001)        Issuer: Microsoft Azure RSA TLS Issuing CA 03; read in 2 of 2 rounds
+Fail         ThousandEyes agent site-b (1002)        Issuer: Contoso Inspection CA; read in 2 of 2 rounds; not on the list in 2
+```
+
+The other two sample agents show an inspecting proxy on only some rounds, and a test that got no certificate.
+
+For real results, put a read-only API token in the environment variable `EDND_TE_TOKEN` from your secret store. Use `https://api.thousandeyes.com/v7` for the commercial edition:
+
+```powershell
+.\Get-ThousandEyesEvidence.ps1 -CasePath out\te -TargetHost <host> -ApiBase https://api.thousandeyes.us/v7 -TestId <test-id> -Window 12h
+```
+
+- **Fail** means the issuer isn't in the profile's `issuer_names`. Either something re-signed TLS, or Microsoft added an authority. Check a path you know isn't inspected before you rely on it.
+- **An agent isn't a user.** The result matches a user's path only if the agent uses the same network, proxy and PAC file.
+- `-TargetHost` is the host the test ends at. If the test follows a redirect to another host, name that one.
+- The artifact holds agent names and addresses. Keep it in `out/`, which Git ignores.
+
 ## Send results to a monitoring tool
 
 `Send-EdndEvidence.ps1` runs in Windows PowerShell 5.1 or PowerShell 7. It sends evidence records, never findings, because a person reviews those first. **It's tested against a local web server and the documented formats, not against a live PRTG, Splunk or Azure service.** Get the destination approved: records hold host names and addresses.
@@ -156,8 +186,8 @@ python -m pip install pytest cryptography jsonschema
 python -m pytest tests
 ```
 
-The sender's tests are skipped when PowerShell isn't installed.
+The PowerShell scripts' tests are skipped when PowerShell isn't installed.
 
 ```text
-49 passed
+63 passed
 ```
