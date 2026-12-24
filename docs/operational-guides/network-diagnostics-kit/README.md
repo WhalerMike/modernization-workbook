@@ -19,7 +19,11 @@ This operational kit establishes a reusable method to diagnose network and servi
 
 - [Task definition and phased implementation](task-definition.md)
 - [Evidence and findings contract](evidence-contract.md)
+- [Evidence JSON Schema](schemas/evidence.schema.json)
+- [Finding JSON Schema](schemas/finding.schema.json)
 - [Copilot connectivity pilot profile](copilot-connectivity.md)
+- [Copilot repeatable workflow](copilot-pilot-workflow.md)
+- [Validation plan](validation-plan.md)
 
 ## Operating constraints
 
@@ -27,7 +31,7 @@ Packet captures can contain sensitive data. Collection must be authorized, scope
 
 ## FMW integration
 
-This is a cross-cutting operational kit. Planned cross-references include network SD-WAN, DNS/DHCP/IPAM, Global Secure Access, Zero Trust assessment, identity, endpoint management, and compliance evidence. Navigation and topic links will be integrated after review of the site's existing information architecture.
+This is a cross-cutting operational kit. Planned cross-references include network SD-WAN, DNS/DHCP/IPAM, Global Secure Access, Zero Trust assessment, identity, endpoint management, and compliance evidence. The Operational Guides README links to this kit. Broader generated topic-hub integration should be made through its source data and generator, not by hand-editing generated pages.
 
 ## Sources
 
