@@ -225,21 +225,21 @@ The options, in the order the workbook recommends them *(risk-based recommended)
 
 ### What happens offline, and after an account or device is disabled
 
-The first sign-in on a PC needs the network: on an Entra-joined device, Entra ID validates the user and issues the Primary Refresh Token before Windows lets the user in.[^c04-si-prt] After that, Windows can validate a returning user locally, without a connection.[^c04-si-prt] Microsoft states that this cache can't be disabled or made to expire on an Entra-joined device.[^c04-si-faq]
+The first sign-in on a PC needs the network: on an Entra-joined device, Entra ID validates the user and issues the Primary Refresh Token before Windows lets the user in.[^c04-si-prt] After that, Windows can validate a returning user locally, without a connection.[^c04-si-prt] Microsoft states that this cached sign-in can't be disabled or made to expire on an Entra-joined device; its FAQ describes the cache as a user name and password, so test 5 below checks each other credential type.[^c04-si-faq]
 
 That makes disabling the *user* and disabling the *device* different actions:
 
 | Action in Entra ID | Tokens and cloud access | The Windows desktop, for someone who has signed in there before |
 |---|---|---|
 | Disable or delete the **user** | Primary Refresh Token invalidated[^c04-si-prt] | Still opens until Windows learns of the change, typically in under four hours; then blocked[^c04-si-faq] |
-| Disable or delete the **device** | Tokens on that device invalidated[^c04-si-prt] | Still opens. Windows isn't aware that the device was disabled[^c04-si-faq] |
+| Disable or delete the **device** | Tokens on that device invalidated,[^c04-si-prt] which can take up to an hour to apply; resources protected by device-based Conditional Access are then blocked[^c04-si-faq] | Still opens. Windows isn't aware that the device was disabled[^c04-si-faq] |
 
 : What each action stops {.striped .hover}
 
-A PC that stays offline can't learn that its user was disabled, so the four-hour figure shouldn't be relied on for one. The consequences for the runbooks:
+A PC that stays offline can't learn that its user was disabled, so the four-hour figure shouldn't be relied on for one. Disabling the device has a limit too: the FAQ describes the block for resources that device-based Conditional Access protects, so don't assume that other apps are closed to a user who is still enabled. The consequences for the runbooks:
 
 - **A leaver:** disable the user first, as the [canonical leaver sequence](../b03-hr-identity/09-credentials-and-certificates.md#the-canonical-leaver-sequence) does. Disabling only the device leaves the desktop, and the files on it, open to the person who used it.
-- **A lost or stolen PC:** disable the device to cut its tokens, and send the Intune wipe, which Microsoft recommends for enrolled devices.[^c04-si-faq] The wipe acts only when the PC is next online, so until then BitLocker and the sign-in credential protect the data.
+- **A lost or stolen PC:** disable the device to cut its tokens, allow up to an hour for that to apply, and send the Intune wipe, which Microsoft recommends for enrolled devices.[^c04-si-faq] The wipe acts only when the PC is next online, so until then BitLocker and the sign-in credential protect the data.
 - **Evidence:** record the time of the disable and the time of the confirmed wipe separately. The first doesn't stand in for the second.
 
 ### Test it before the first wave
@@ -254,7 +254,7 @@ Documentation doesn't settle the mismatch question, so test it on an Entra-joine
 | 4 | A user who has never used the PC, with no network | Sign-in fails | Investigate: a first sign-in should need Entra ID |
 | 5 | A returning user, with no network, for each credential type in use | Sign-in succeeds | Record which credentials work offline, and tell the help desk |
 | 6 | Returning user disabled in Entra ID; PC online | Desktop blocked, typically in under four hours | Record the measured time for the leaver runbook |
-| 7 | Device disabled in Entra ID; user still enabled | Desktop still opens; cloud access fails | Correct the runbook to match what was measured |
+| 7 | Device disabled in Entra ID; user still enabled | Desktop still opens; within about an hour, resources protected by device-based Conditional Access are blocked | Record the measured time, and which apps stay reachable, for the lost-device runbook |
 
 : Windows sign-in tests for an Entra-joined PC {.striped .hover}
 
@@ -540,10 +540,10 @@ The keys these checks join on, and a read-only script that finds three of the fi
 [^c04-z-graph-managed]: Microsoft Graph v1.0 reference, "managedDevice resource type" (`managedDeviceOwnerType`: `unknown`, `company`, `personal`; `serialNumber`; `lastSyncDateTime`), <https://learn.microsoft.com/graph/api/resources/intune-devices-manageddevice?view=graph-rest-1.0> (accessed Nov 11, 2026).
 [^c04-z-graph-autopilot]: Microsoft Graph v1.0 reference, "List windowsAutopilotDeviceIdentities," <https://learn.microsoft.com/graph/api/intune-enrollment-windowsautopilotdeviceidentity-list?view=graph-rest-1.0> (accessed Nov 11, 2026).
 [^c04-si-smartcard]: Microsoft Learn, "Windows smart card sign-in using Microsoft Entra certificate-based authentication," <https://learn.microsoft.com/entra/identity/authentication/concept-certificate-based-authentication-smartcard> (accessed Dec 24, 2026).
-[^c04-si-authcsp]: Microsoft Learn, "Policy CSP - Authentication," `PreferredAadTenantDomainName`, <https://learn.microsoft.com/windows/client-management/mdm/policy-csp-authentication> (accessed Dec 13, 2026).
+[^c04-si-authcsp]: Microsoft Learn, "Policy CSP - Authentication," `PreferredAadTenantDomainName`, <https://learn.microsoft.com/windows/client-management/mdm/policy-csp-authentication> (accessed Dec 24, 2026).
 [^c04-si-vdw]: Peter van der Woude, "Being careful with the ability to configure the preferred Entra tenant domain name," Feb 9, 2026 (practitioner source, not Microsoft), <https://petervanderwoude.nl/post/being-careful-with-the-ability-to-configure-the-preferred-entra-tenant-domain-name/> (accessed Dec 24, 2026).
-[^c04-si-localadmin]: Microsoft Learn, "How to manage local administrators on Microsoft Entra joined devices," <https://learn.microsoft.com/entra/identity/devices/assign-local-admin> (accessed Dec 5, 2026).
-[^c04-si-hint]: Microsoft Learn, "Smart Card Group Policy and Registry Settings," section "Allow user name hint," <https://learn.microsoft.com/windows/security/identity-protection/smart-cards/smart-card-group-policy-and-registry-settings> (accessed Nov 20, 2026).
-[^c04-si-hintcsp]: Microsoft Learn, "Policy CSP - ADMX_Smartcard," `X509HintsNeeded`, <https://learn.microsoft.com/windows/client-management/mdm/policy-csp-admx-smartcard> (accessed Oct 29, 2026).
+[^c04-si-localadmin]: Microsoft Learn, "How to manage local administrators on Microsoft Entra joined devices," <https://learn.microsoft.com/entra/identity/devices/assign-local-admin> (accessed Dec 24, 2026).
+[^c04-si-hint]: Microsoft Learn, "Smart Card Group Policy and Registry Settings," section "Allow user name hint," <https://learn.microsoft.com/windows/security/identity-protection/smart-cards/smart-card-group-policy-and-registry-settings> (accessed Dec 24, 2026).
+[^c04-si-hintcsp]: Microsoft Learn, "Policy CSP - ADMX_Smartcard," `X509HintsNeeded`, <https://learn.microsoft.com/windows/client-management/mdm/policy-csp-admx-smartcard> (accessed Dec 24, 2026).
 [^c04-si-prt]: Microsoft Learn, "Understanding Primary Refresh Token (PRT)," <https://learn.microsoft.com/entra/identity/devices/concept-primary-refresh-token> (accessed Dec 24, 2026).
-[^c04-si-faq]: Microsoft Learn, "Microsoft Entra device management FAQ," <https://learn.microsoft.com/entra/identity/devices/faq> (accessed Dec 21, 2026).
+[^c04-si-faq]: Microsoft Learn, "Microsoft Entra device management FAQ," <https://learn.microsoft.com/entra/identity/devices/faq> (accessed Dec 24, 2026).
