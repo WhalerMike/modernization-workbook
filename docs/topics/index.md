@@ -30,8 +30,8 @@ Each row shows what a topic has. A cell that says **gap** is something readers n
 | [Daily Checks Dashboard](daily-checks-dashboard.md) | 4 | [not needed](#gaps) | 1 | 4 chapters | 2 modules | yes | 8 | 1 zip |
 | [Data Platform and SQL Server](data-platform.md) | 11 | 1 | [not needed](#gaps) | 10 chapters | 10 modules | yes | 14 | 2 zips |
 | [PKI and Certificates](pki.md) | 8 | 1 | 1 | [not needed](#gaps) | 7 modules | yes | 5 | 2 zips |
-| [DNS, DHCP and IPAM](dns-dhcp-ipam.md) | 8 | 1 | 1 | [not needed](#gaps) | 6 modules | yes | 11 | 1 zip |
-| [Network and SD-WAN](network-sd-wan.md) | 8 | 1 | 3 | [not needed](#gaps) | 4 modules | yes | 7 | 1 zip |
+| [DNS, DHCP and IPAM](dns-dhcp-ipam.md) | 8 | 1 | 2 | [not needed](#gaps) | 6 modules | yes | 11 | 1 zip |
+| [Network and SD-WAN](network-sd-wan.md) | 8 | 1 | 4 | [not needed](#gaps) | 4 modules | yes | 7 | 1 zip |
 | [Endpoints](endpoints.md) | 8 | 2 | 5 | [not needed](#gaps) | [not needed](#gaps) | [not needed](#gaps) | 14 | 3 zips |
 | [Platform Host](platform-host.md) | 4 | [not needed](#gaps) | 2 | [not needed](#gaps) | 4 modules | yes | 1 | 1 zip |
 | [Information Protection](information-protection.md) | 6 | 1 | 2 | 9 chapters | 5 modules | yes | 13 | 1 zip |

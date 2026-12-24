@@ -1,0 +1,100 @@
+{
+  "_comment": "What each test's evidence can support, for the ISSO. A record supports a control's assessment; only the assessor or authorizing official decides that a control is satisfied. KSIs are those Book 13, Appendix A lists.",
+  "version": 1,
+  "checks": {
+    "TLS-ISSUER": {
+      "title": "Whether a documented traffic-flow exception (Book 09, Chapter 12) is in effect at this site",
+      "script": "ednd.py",
+      "controls": [
+        "SC-7(4)",
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-CNA-MAT",
+        "KSI-MLA-EVC"
+      ],
+      "evidence": "evidence/EV-<label>-TLS-ISSUER.json"
+    },
+    "TLS-HANDSHAKE-GAP": {
+      "title": "A passive cross-check on TLS-ISSUER",
+      "script": "ednd.py",
+      "controls": [
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC"
+      ],
+      "evidence": "evidence/EV-<label>-TLS-HANDSHAKE-GAP.json"
+    },
+    "STREAM-FIRST-BYTE": {
+      "title": "Whether something on the path holds back streamed responses",
+      "script": "ednd.py",
+      "controls": [
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC"
+      ],
+      "evidence": "evidence/EV-<label>-STREAM-FIRST-BYTE.json"
+    },
+    "TCP-CONNECT": {
+      "title": "Latency to whatever answers TCP, which may be a proxy",
+      "script": "ednd.py",
+      "controls": [
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC"
+      ],
+      "evidence": "evidence/EV-<label>-TCP-CONNECT.json"
+    },
+    "DNS-RESOLVER-SPREAD": {
+      "title": "Whether clients' resolvers lead to equally near front doors (Book 08)",
+      "script": "ednd.py",
+      "controls": [
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC"
+      ],
+      "evidence": "evidence/EV-<label>-DNS-RESOLVER-SPREAD.json"
+    },
+    "PAC-COVERAGE": {
+      "title": "Whether the deployed PAC file still matches the endpoint categories an exception names",
+      "script": "ednd.py",
+      "controls": [
+        "SC-7(4)",
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-CNA-MAT",
+        "KSI-MLA-EVC"
+      ],
+      "evidence": "evidence/EV-<label>-PAC-COVERAGE.json"
+    },
+    "PAC-ROUTE": {
+      "title": "Whether clients follow the PAC file",
+      "script": "ednd.py",
+      "controls": [
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-MLA-EVC"
+      ],
+      "evidence": "evidence/EV-<label>-PAC-ROUTE.json"
+    },
+    "ENDPOINT-ROUTE": {
+      "title": "Whether observed connections stay inside a documented traffic-flow exception (Book 09, Chapter 12)",
+      "script": "ednd.py",
+      "controls": [
+        "SC-7(4)",
+        "CA-7"
+      ],
+      "ksis": [
+        "KSI-CNA-MAT",
+        "KSI-MLA-EVC"
+      ],
+      "evidence": "evidence/EV-<label>-ENDPOINT-ROUTE.json"
+    }
+  }
+}

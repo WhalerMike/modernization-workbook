@@ -1,0 +1,31 @@
+{
+  "evidence_id": "EV-inspected-DNS-RESOLVER-SPREAD",
+  "collection_time_utc": "2026-12-24T06:14:56Z",
+  "collector_id": "fmw-ednd-probe",
+  "collector_version": "0.1.0",
+  "workload": "Simulated streaming service",
+  "environment": "lab",
+  "source_context": "Same client and service, path through a buffering TLS inspection proxy 2 ms away",
+  "target": "service.contoso.example",
+  "test_id": "DNS-RESOLVER-SPREAD",
+  "expected_result": "Each resolver's answer connects within 25 ms of the fastest",
+  "observed_result": "127.0.0.1 -> 10.9.0.10 (2 ms); 127.0.0.2 -> 10.9.0.11 (60 ms)",
+  "result_status": "Warning",
+  "authoritative_reference": "Microsoft Learn, Microsoft 365 network connectivity principles: https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-network-connectivity-principles",
+  "artifact_reference": "artifacts/inspected-probe.json",
+  "integrity_hash": "sha256:806a9d49a9de6ca537cf75a7684f6044eaa7dc68a34265483138c5698c0a36f5",
+  "sensitivity": "public",
+  "limitations": [
+    "Direct connections from this client at this time; a proxy the client is configured to use is not followed.",
+    "Compares the first A record from each resolver; IPv6 answers aren't read.",
+    "If TLS-ISSUER failed, connect times are to the inspecting device and can hide the difference."
+  ],
+  "data_origin": "simulated",
+  "measurements": {
+    "connect_median_ms": {
+      "127.0.0.1": 2.3,
+      "127.0.0.2": 60.5
+    },
+    "spread_ms": 58.2
+  }
+}

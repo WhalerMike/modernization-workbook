@@ -1,0 +1,27 @@
+{
+  "evidence_id": "EV-inspected-TCP-CONNECT",
+  "collection_time_utc": "2026-12-24T06:14:56Z",
+  "collector_id": "fmw-ednd-probe",
+  "collector_version": "0.1.0",
+  "workload": "Simulated streaming service",
+  "environment": "lab",
+  "source_context": "Same client and service, path through a buffering TLS inspection proxy 2 ms away",
+  "target": "service.contoso.example:443 (10.9.0.10)",
+  "test_id": "TCP-CONNECT",
+  "expected_result": "Recorded for comparison; no pass or fail on its own",
+  "observed_result": "Median 2.5 ms over 5 connections",
+  "result_status": "Inconclusive",
+  "authoritative_reference": "Microsoft Learn, Microsoft 365 network connectivity principles: https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-network-connectivity-principles",
+  "artifact_reference": "artifacts/inspected-probe.json",
+  "integrity_hash": "sha256:806a9d49a9de6ca537cf75a7684f6044eaa7dc68a34265483138c5698c0a36f5",
+  "sensitivity": "public",
+  "limitations": [
+    "Direct connections from this client at this time; a proxy the client is configured to use is not followed.",
+    "Times whatever answers TCP. If TLS-ISSUER failed, that's the inspecting device, and a low number says nothing about the service."
+  ],
+  "data_origin": "simulated",
+  "measurements": {
+    "median_ms": 2.5,
+    "samples": 5
+  }
+}

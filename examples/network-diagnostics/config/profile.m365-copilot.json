@@ -1,0 +1,16 @@
+{
+  "_comment": "Workload profile FMW-NET-M365-COPILOT-001. Thresholds marked 'source' come from the page named; those marked 'design guidance' are this workbook's and are yours to change.",
+  "profile_id": "FMW-NET-M365-COPILOT-001",
+  "workload": "Microsoft 365 Copilot",
+  "issuer_organizations": ["Microsoft Corporation", "DigiCert Inc"],
+  "issuer_note": "Organization names inferred from the CA names on the page below, which describes Azure service endpoints. Confirm them from a path you know isn't inspected before relying on a Fail.",
+  "issuer_reference": "Microsoft Learn, Azure and Microsoft 365 certificate chains: https://learn.microsoft.com/purview/encryption-office-365-certificate-chains",
+  "inspection_reference": "Microsoft Learn, Bypass TLS decryption for Microsoft 365 and Microsoft Copilot: https://learn.microsoft.com/microsoft-365/networking/network-intermediation",
+  "dns_reference": "Microsoft Learn, Microsoft 365 network connectivity principles: https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-network-connectivity-principles",
+  "pac_reference": "Microsoft Learn, Managing Microsoft 365 endpoints: https://learn.microsoft.com/microsoft-365/enterprise/managing-office-365-endpoints",
+  "thresholds": {
+    "handshake_excess_ms": { "value": 20, "basis": "design guidance: a server that answers for itself adds a few milliseconds" },
+    "resolver_connect_spread_ms": { "value": 25, "basis": "source: Microsoft's connectivity test ties an egress distance over 500 miles to more than 25 ms of added TCP latency; applying it to resolvers is design guidance" },
+    "stream_first_byte_share": { "value": 0.8, "basis": "design guidance: a streamed response whose first byte arrives after 80% of the total time was held back" }
+  }
+}

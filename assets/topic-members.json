@@ -2315,6 +2315,16 @@
    "title": "Non-Person Identity"
   }
  ],
+ "docs/books/guides/network-diagnostics.md": [
+  {
+   "id": "dns-dhcp-ipam",
+   "title": "DNS, DHCP and IPAM"
+  },
+  {
+   "id": "network-sd-wan",
+   "title": "Network and SD-WAN"
+  }
+ ],
  "docs/books/guides/non-person-identity-implementation.md": [
   {
    "id": "non-person-identity",

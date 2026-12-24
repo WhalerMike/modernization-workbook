@@ -51,6 +51,7 @@ The implementation guides, the developer workbook and its code.
 | [Building Book 09's SD-WAN Design on Cisco Catalyst SD-WAN](../books/guides/cisco-sdwan-implementation.md) | Research under review: an implementation guide for building Book 09's governed branch transport on Cisco Catalyst SD-WAN. |
 | [Distribution Point Consolidation: A Decision Guide Before You Fund a Refresh](../books/guides/dp-consolidation.md) | Configuration Manager distribution points in field offices, from Book 09's Chapter 11. |
 | [Distribution Point Consolidation: An Implementation Guide](../books/guides/dp-consolidation-implementation.md) | A step-by-step guide to consolidating Configuration Manager distribution points, from the analysis of the existing estate to the last distribution point retired and its site roles cleaned up: inventory and analysis, sizing against… |
+| [Network Path Diagnostics: Evidence Before Cause](../books/guides/network-diagnostics.md) | Testing a site's path to Microsoft 365, and what the results do and don't show. |
 
 : Build {.striped .hover}
 

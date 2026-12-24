@@ -1,0 +1,32 @@
+{
+  "evidence_id": "EV-direct-TLS-ISSUER",
+  "collection_time_utc": "2026-12-24T06:14:35Z",
+  "collector_id": "fmw-ednd-probe",
+  "collector_version": "0.1.0",
+  "workload": "Simulated streaming service",
+  "environment": "lab",
+  "source_context": "Simulated client, direct path, 20 ms round trip",
+  "target": "service.contoso.example:443 (10.9.0.10)",
+  "test_id": "TLS-ISSUER",
+  "expected_result": "Certificate issued by one of: Lab Public CA",
+  "observed_result": "Issuer: Lab Public CA",
+  "result_status": "Pass",
+  "authoritative_reference": "Microsoft Learn, Bypass TLS decryption for Microsoft 365 and Microsoft Copilot: https://learn.microsoft.com/microsoft-365/networking/network-intermediation",
+  "artifact_reference": "artifacts/direct-probe.json",
+  "integrity_hash": "sha256:85e201cb258bd1cf0c6fe5f27329bde5a5bd6703633b5e248cb1ae532b4f2b38",
+  "sensitivity": "public",
+  "limitations": [
+    "Direct connections from this client at this time; a proxy the client is configured to use is not followed.",
+    "The issuer list is kept by hand: a public CA the service starts using also fails until it's added.",
+    "Shows whether TLS was re-signed, not which device did it."
+  ],
+  "data_origin": "simulated",
+  "measurements": {
+    "issuers": [
+      "Lab Public CA"
+    ],
+    "tls_versions": [
+      "TLSv1.3"
+    ]
+  }
+}

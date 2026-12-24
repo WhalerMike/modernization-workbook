@@ -1,0 +1,7 @@
+[
+  {"id": 1, "serviceArea": "Exchange", "urls": ["mail.contoso.example"], "ips": ["10.9.0.10/32"], "tcpPorts": "80,443", "expressRoute": true, "category": "Optimize", "required": true},
+  {"id": 11, "serviceArea": "Skype", "ips": ["10.9.1.0/24"], "udpPorts": "3478,3479,3480,3481", "expressRoute": true, "category": "Optimize", "required": true},
+  {"id": 31, "serviceArea": "SharePoint", "urls": ["*.files.contoso.example"], "ips": ["10.9.0.11/32"], "tcpPorts": "80,443", "expressRoute": true, "category": "Optimize", "required": true},
+  {"id": 56, "serviceArea": "Common", "urls": ["login.contoso.example"], "ips": ["10.9.0.12/32"], "tcpPorts": "80,443", "expressRoute": true, "category": "Allow", "required": true},
+  {"id": 125, "serviceArea": "Common", "urls": ["help.contoso.example"], "tcpPorts": "80,443", "expressRoute": false, "category": "Default", "required": true}
+]

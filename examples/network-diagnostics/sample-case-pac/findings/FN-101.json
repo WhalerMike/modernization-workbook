@@ -1,0 +1,23 @@
+{
+  "finding_id": "FN-101",
+  "finding_statement": "The faulty PAC file sent the simulated browser's file-storage connections to the proxy.",
+  "claim_type": "cause",
+  "confidence_level": "C3",
+  "supporting_evidence": [
+    "EV-faulty-PAC-COVERAGE",
+    "EV-faulty-PAC-ROUTE",
+    "EV-faulty-ENDPOINT-ROUTE",
+    "EV-correct-ENDPOINT-ROUTE"
+  ],
+  "conflicting_evidence": [],
+  "requirement_reference": "Microsoft Learn, Managing Microsoft 365 endpoints: https://learn.microsoft.com/microsoft-365/enterprise/managing-office-365-endpoints",
+  "alternative_explanations": [
+    "A browser policy or a network redirect could send the same connections to a proxy; the correct PAC file on the same client rules that out here."
+  ],
+  "recommended_validation": [
+    "Repeat with the corrected PAC file after it's deployed."
+  ],
+  "recommended_action": "In a real case, correct the PAC file under change control.",
+  "reviewer_status": "Pending",
+  "controlled_validation": "Same client, browser, proxy and services; only the PAC file changed. With the correct file, the same address went direct."
+}

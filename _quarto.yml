@@ -219,6 +219,8 @@ website:
             text: "Guide: Privileged Access Implementation"
           - href: docs/books/guides/provider-notices-implementation.md
             text: "Guide: Provider Notices Implementation"
+          - href: docs/books/guides/network-diagnostics.md
+            text: "Guide: Network Path Diagnostics"
           - href: docs/books/guides/sentinel-implementation.md
             text: "Guide: Microsoft Sentinel"
           - href: docs/books/guides/security-tool-selection-implementation.md
@@ -662,6 +664,7 @@ website:
             - docs/books/guides/global-secure-access-implementation.md
             - docs/books/guides/daily-checks-dashboard-implementation.md
             - docs/books/guides/platform-host-implementation.md
+            - docs/books/guides/network-diagnostics.md
             - docs/books/guides/github-enterprise-server-on-hyper-v.md
             - docs/books/guides/zero-trust-assessment-implementation.md
             - docs/books/guides/ansible-configuration-automation.md

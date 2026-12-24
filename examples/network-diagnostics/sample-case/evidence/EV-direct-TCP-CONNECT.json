@@ -1,0 +1,27 @@
+{
+  "evidence_id": "EV-direct-TCP-CONNECT",
+  "collection_time_utc": "2026-12-24T06:14:35Z",
+  "collector_id": "fmw-ednd-probe",
+  "collector_version": "0.1.0",
+  "workload": "Simulated streaming service",
+  "environment": "lab",
+  "source_context": "Simulated client, direct path, 20 ms round trip",
+  "target": "service.contoso.example:443 (10.9.0.10)",
+  "test_id": "TCP-CONNECT",
+  "expected_result": "Recorded for comparison; no pass or fail on its own",
+  "observed_result": "Median 20.7 ms over 5 connections",
+  "result_status": "Inconclusive",
+  "authoritative_reference": "Microsoft Learn, Microsoft 365 network connectivity principles: https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-network-connectivity-principles",
+  "artifact_reference": "artifacts/direct-probe.json",
+  "integrity_hash": "sha256:85e201cb258bd1cf0c6fe5f27329bde5a5bd6703633b5e248cb1ae532b4f2b38",
+  "sensitivity": "public",
+  "limitations": [
+    "Direct connections from this client at this time; a proxy the client is configured to use is not followed.",
+    "Times whatever answers TCP. If TLS-ISSUER failed, that's the inspecting device, and a low number says nothing about the service."
+  ],
+  "data_origin": "simulated",
+  "measurements": {
+    "median_ms": 20.7,
+    "samples": 5
+  }
+}

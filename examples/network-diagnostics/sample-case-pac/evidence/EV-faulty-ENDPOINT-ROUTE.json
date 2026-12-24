@@ -1,0 +1,29 @@
+{
+  "evidence_id": "EV-faulty-ENDPOINT-ROUTE",
+  "collection_time_utc": "2026-12-24T06:30:01Z",
+  "collector_id": "fmw-ednd-pac",
+  "collector_version": "0.2.0",
+  "workload": "Microsoft 365 Copilot",
+  "environment": "lab",
+  "source_context": "Simulated client, browser using the faulty PAC file",
+  "target": "PAC file d9bc01834474, endpoint list simulated-1",
+  "test_id": "ENDPOINT-ROUTE",
+  "expected_result": "Optimize connections go direct; all others go to the proxy",
+  "observed_result": "8 connections to 4 listed addresses; team.files.contoso.example went proxy, list says direct",
+  "result_status": "Fail",
+  "authoritative_reference": "Microsoft Learn, Managing Microsoft 365 endpoints: https://learn.microsoft.com/microsoft-365/enterprise/managing-office-365-endpoints",
+  "artifact_reference": "artifacts/faulty-pac-routes.json",
+  "integrity_hash": "sha256:9fc693cf8006d292c7789a971515d4345dd627f579c81185994138e9315d06a4",
+  "sensitivity": "public",
+  "limitations": [
+    "Covers only the connections in this capture; an address nobody used isn't tested.",
+    "A direct route isn't proof that nothing decrypted the traffic; read TLS-ISSUER for that.",
+    "UDP isn't read, so Teams media and QUIC connections aren't covered.",
+    "Connections left out: 4 to unlisted names, 0 with no visible name, 0 whose name an encrypted proxy connection hides."
+  ],
+  "data_origin": "simulated",
+  "measurements": {
+    "connections": 8,
+    "mismatched_addresses": 1
+  }
+}
