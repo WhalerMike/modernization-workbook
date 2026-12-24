@@ -1,0 +1,259 @@
+{
+ "_comment": "Made-up data in the shape Cisco documents for GET /v7/test-results/{testId}/http-server?expand=certificate. No real network, agent or test.",
+ "test": {
+  "testId": "5001",
+  "testName": "Example web test",
+  "type": "http-server"
+ },
+ "results": [
+  {
+   "agent": {
+    "agentId": "1001",
+    "agentName": "site-a",
+    "countryId": "US",
+    "location": "Example"
+   },
+   "date": "2026-12-24T15:00:00Z",
+   "serverIp": "203.0.113.10",
+   "responseCode": 200,
+   "connectTime": 10,
+   "sslTime": 20,
+   "errorType": "None",
+   "errorDetails": "",
+   "sslCertificates": [
+    {
+     "issuerName": "Lab Root",
+     "subjectName": "Microsoft Azure RSA TLS Issuing CA 03",
+     "validAfter": "2026-01-01T00:00:00Z",
+     "validBefore": "2030-01-01T00:00:00Z",
+     "daysUntilExpiry": 1000,
+     "isFetchDateInValidCertDateRange": true
+    },
+    {
+     "issuerName": "Microsoft Azure RSA TLS Issuing CA 03",
+     "subjectName": "service.contoso.example",
+     "subjectAlternativeNames": [
+      "*.contoso.example"
+     ],
+     "validAfter": "2026-11-01T00:00:00Z",
+     "validBefore": "2027-05-01T00:00:00Z",
+     "daysUntilExpiry": 128,
+     "isFetchDateInValidCertDateRange": true
+    }
+   ]
+  },
+  {
+   "agent": {
+    "agentId": "1002",
+    "agentName": "site-b",
+    "countryId": "US",
+    "location": "Example"
+   },
+   "date": "2026-12-24T15:00:00Z",
+   "serverIp": "203.0.113.10",
+   "responseCode": 200,
+   "connectTime": 10,
+   "sslTime": 62,
+   "errorType": "None",
+   "errorDetails": "",
+   "sslCertificates": [
+    {
+     "issuerName": "Lab Root",
+     "subjectName": "Contoso Inspection CA",
+     "validAfter": "2026-01-01T00:00:00Z",
+     "validBefore": "2030-01-01T00:00:00Z",
+     "daysUntilExpiry": 1000,
+     "isFetchDateInValidCertDateRange": true
+    },
+    {
+     "issuerName": "Contoso Inspection CA",
+     "subjectName": "service.contoso.example",
+     "subjectAlternativeNames": [
+      "*.contoso.example"
+     ],
+     "validAfter": "2026-11-01T00:00:00Z",
+     "validBefore": "2027-05-01T00:00:00Z",
+     "daysUntilExpiry": 128,
+     "isFetchDateInValidCertDateRange": true
+    }
+   ]
+  },
+  {
+   "agent": {
+    "agentId": "1004",
+    "agentName": "site-d",
+    "countryId": "US",
+    "location": "Example"
+   },
+   "date": "2026-12-24T15:00:00Z",
+   "serverIp": "203.0.113.10",
+   "connectTime": 10,
+   "errorType": "SSL",
+   "errorDetails": "unable to get local issuer certificate"
+  },
+  {
+   "agent": {
+    "agentId": "1001",
+    "agentName": "site-a",
+    "countryId": "US",
+    "location": "Example"
+   },
+   "date": "2026-12-24T15:05:00Z",
+   "serverIp": "203.0.113.10",
+   "responseCode": 200,
+   "connectTime": 10,
+   "sslTime": 20,
+   "errorType": "None",
+   "errorDetails": "",
+   "sslCertificates": [
+    {
+     "issuerName": "Lab Root",
+     "subjectName": "Microsoft Azure RSA TLS Issuing CA 03",
+     "validAfter": "2026-01-01T00:00:00Z",
+     "validBefore": "2030-01-01T00:00:00Z",
+     "daysUntilExpiry": 1000,
+     "isFetchDateInValidCertDateRange": true
+    },
+    {
+     "issuerName": "Microsoft Azure RSA TLS Issuing CA 03",
+     "subjectName": "service.contoso.example",
+     "subjectAlternativeNames": [
+      "*.contoso.example"
+     ],
+     "validAfter": "2026-11-01T00:00:00Z",
+     "validBefore": "2027-05-01T00:00:00Z",
+     "daysUntilExpiry": 128,
+     "isFetchDateInValidCertDateRange": true
+    }
+   ]
+  },
+  {
+   "agent": {
+    "agentId": "1002",
+    "agentName": "site-b",
+    "countryId": "US",
+    "location": "Example"
+   },
+   "date": "2026-12-24T15:05:00Z",
+   "serverIp": "203.0.113.10",
+   "responseCode": 200,
+   "connectTime": 10,
+   "sslTime": 62,
+   "errorType": "None",
+   "errorDetails": "",
+   "sslCertificates": [
+    {
+     "issuerName": "Lab Root",
+     "subjectName": "Contoso Inspection CA",
+     "validAfter": "2026-01-01T00:00:00Z",
+     "validBefore": "2030-01-01T00:00:00Z",
+     "daysUntilExpiry": 1000,
+     "isFetchDateInValidCertDateRange": true
+    },
+    {
+     "issuerName": "Contoso Inspection CA",
+     "subjectName": "service.contoso.example",
+     "subjectAlternativeNames": [
+      "*.contoso.example"
+     ],
+     "validAfter": "2026-11-01T00:00:00Z",
+     "validBefore": "2027-05-01T00:00:00Z",
+     "daysUntilExpiry": 128,
+     "isFetchDateInValidCertDateRange": true
+    }
+   ]
+  },
+  {
+   "agent": {
+    "agentId": "1004",
+    "agentName": "site-d",
+    "countryId": "US",
+    "location": "Example"
+   },
+   "date": "2026-12-24T15:05:00Z",
+   "serverIp": "203.0.113.10",
+   "connectTime": 10,
+   "errorType": "SSL",
+   "errorDetails": "unable to get local issuer certificate"
+  },
+  {
+   "agent": {
+    "agentId": "1003",
+    "agentName": "site-c",
+    "countryId": "US",
+    "location": "Example"
+   },
+   "date": "2026-12-24T15:00:00Z",
+   "serverIp": "203.0.113.10",
+   "responseCode": 200,
+   "connectTime": 10,
+   "sslTime": 20,
+   "errorType": "None",
+   "errorDetails": "",
+   "sslCertificates": [
+    {
+     "issuerName": "Lab Root",
+     "subjectName": "Microsoft Azure RSA TLS Issuing CA 03",
+     "validAfter": "2026-01-01T00:00:00Z",
+     "validBefore": "2030-01-01T00:00:00Z",
+     "daysUntilExpiry": 1000,
+     "isFetchDateInValidCertDateRange": true
+    },
+    {
+     "issuerName": "Microsoft Azure RSA TLS Issuing CA 03",
+     "subjectName": "service.contoso.example",
+     "subjectAlternativeNames": [
+      "*.contoso.example"
+     ],
+     "validAfter": "2026-11-01T00:00:00Z",
+     "validBefore": "2027-05-01T00:00:00Z",
+     "daysUntilExpiry": 128,
+     "isFetchDateInValidCertDateRange": true
+    }
+   ]
+  },
+  {
+   "agent": {
+    "agentId": "1003",
+    "agentName": "site-c",
+    "countryId": "US",
+    "location": "Example"
+   },
+   "date": "2026-12-24T15:05:00Z",
+   "serverIp": "203.0.113.10",
+   "responseCode": 200,
+   "connectTime": 10,
+   "sslTime": 60,
+   "errorType": "None",
+   "errorDetails": "",
+   "sslCertificates": [
+    {
+     "issuerName": "Lab Root",
+     "subjectName": "Contoso Inspection CA",
+     "validAfter": "2026-01-01T00:00:00Z",
+     "validBefore": "2030-01-01T00:00:00Z",
+     "daysUntilExpiry": 1000,
+     "isFetchDateInValidCertDateRange": true
+    },
+    {
+     "issuerName": "Contoso Inspection CA",
+     "subjectName": "service.contoso.example",
+     "subjectAlternativeNames": [
+      "*.contoso.example"
+     ],
+     "validAfter": "2026-11-01T00:00:00Z",
+     "validBefore": "2027-05-01T00:00:00Z",
+     "daysUntilExpiry": 128,
+     "isFetchDateInValidCertDateRange": true
+    }
+   ]
+  }
+ ],
+ "startDate": "2026-12-24T03:00:00Z",
+ "endDate": "2026-12-24T15:10:00Z",
+ "_links": {
+  "self": {
+   "href": "https://api.thousandeyes.com/v7/link/to/resource/id"
+  }
+ }
+}

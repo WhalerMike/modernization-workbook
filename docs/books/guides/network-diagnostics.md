@@ -132,6 +132,8 @@ This kit tests a path when someone runs it. It doesn't watch the path overnight.
 
 To use a Connection Monitor result as evidence, export it and keep the file with the kit's `record` command.
 
+**If you already run Cisco ThousandEyes,** use its results instead of testing the same paths twice. The kit's [reader script](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/network-diagnostics#use-thousandeyes-results) records the certificate issuer each agent saw, and flags one that isn't on Microsoft's published list.[^nd-te] It hasn't been run against a live account. An agent shows a user's path only if it uses the same network, proxy and PAC file.
+
 **To see this kit's results beside your other monitoring,** its [sender script](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/network-diagnostics#send-results-to-a-monitoring-tool) hands evidence records to PRTG, Splunk or a Log Analytics workspace. It hasn't been run against a live one. The saved record stays the source of truth. Findings aren't sent: a person reviews them, and the report goes where people read it.
 
 ## Worked example: a simulated site
@@ -220,4 +222,6 @@ This guide has not been published in an edition yet. Each edition is kept, with 
 [^nd-pac]: Microsoft Learn, "Managing Microsoft 365 endpoints," section "Use a PAC file for direct routing," <https://learn.microsoft.com/microsoft-365/enterprise/managing-office-365-endpoints?view=o365-worldwide> (accessed Dec 24, 2026).
 [^nd-principles]: Microsoft Learn, "Microsoft 365 network connectivity principles," section "Optimizing connectivity to Microsoft 365 services," <https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-network-connectivity-principles?view=o365-worldwide> (accessed Dec 24, 2026).
 [^nd-cm]: Microsoft Learn, "Connection monitor overview," <https://learn.microsoft.com/azure/network-watcher/connection-monitor-overview> (accessed Dec 24, 2026; last updated Nov 17, 2026).
+
+[^nd-te]: Cisco DevNet, "Get HTTP server test results," <https://developer.cisco.com/docs/thousandeyes/get-http-server-test-results/>, for the result fields; Microsoft Learn, "Azure Certificate Authority details," <https://learn.microsoft.com/azure/security/fundamentals/azure-certificate-authority-details>, for the issuer names (both accessed Dec 24, 2026).
 [^nd-rfc]: IETF, RFC 8446, *The Transport Layer Security (TLS) Protocol Version 1.3*, section 1.2, <https://www.rfc-editor.org/rfc/rfc8446> (accessed Dec 24, 2026).
