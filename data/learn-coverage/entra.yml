@@ -17328,6 +17328,7 @@ pages:
   note: ''
   cited_by:
   - docs/books/b01-transformation-arc/07-compute-transformation.md
+  - docs/books/b05-devices/04-intune-first-onboarding.md
   - docs/books/b16-people/07-end-user-training.md
   - docs/books/explainers/hybrid-credentials.md
 - path: docs/identity/authentication/concept-certificate-based-authentication-technical-deep-dive.md
@@ -20147,6 +20148,7 @@ pages:
   cited_by:
   - docs/books/b02-identity/03-ad-and-entra-side-by-side.md
   - docs/books/b02-identity/_verification/03-ad-and-entra-side-by-side.md
+  - docs/books/b05-devices/04-intune-first-onboarding.md
 - path: docs/identity/devices/browser-access-guidance-third-party-devices.md
   url: https://learn.microsoft.com/entra/identity/devices/browser-access-guidance-third-party-devices
   title: Browser access guidance for third party mobile device management providers
@@ -20205,6 +20207,7 @@ pages:
   note: ''
   cited_by:
   - docs/books/b05-devices/02-the-hybrid-join-trap.md
+  - docs/books/b05-devices/04-intune-first-onboarding.md
 - path: docs/identity/devices/concept-soft-delete-devices.md
   url: https://learn.microsoft.com/entra/identity/devices/concept-soft-delete-devices
   title: Device soft delete in Microsoft Entra ID (preview)
@@ -20382,6 +20385,7 @@ pages:
   note: ''
   cited_by:
   - docs/books/b05-devices/02-the-hybrid-join-trap.md
+  - docs/books/b05-devices/04-intune-first-onboarding.md
   - docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md
   - docs/books/guides/attribute-driven-migration.md
 - path: docs/identity/devices/how-to-hybrid-join-using-microsoft-entra-kerberos.md

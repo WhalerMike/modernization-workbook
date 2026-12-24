@@ -19,7 +19,7 @@ lifecycle_review: 2027-04-01
 
 ::: {.callout-note}
 ## In this chapter
-The doctrine for devices that have never been on the network: what Intune-first means, its five pillars and four exception paths, and the five-phase process that carries an organizational assignment from the purchase order to a validated, compliant device. The Windows mechanics in detail (Windows Autopilot versus Autopilot device preparation, registration and group tags, enrollment restrictions, naming, the Enrollment Status Page, and the compliance and configuration baseline), then the other platforms, and the drift checks that catch a device that slipped through.
+The doctrine for devices that have never been on the network: what Intune-first means, its five pillars and four exception paths, and the five-phase process that carries an organizational assignment from the purchase order to a validated, compliant device. The Windows mechanics in detail (Windows Autopilot versus Autopilot device preparation, registration and group tags, enrollment restrictions, naming, the Enrollment Status Page, and the compliance and configuration baseline), what the user types at the Windows sign-in screen and what Windows does with it, then the other platforms, and the drift checks that catch a device that slipped through.
 :::
 
 ::: {.callout-important}
@@ -187,6 +187,78 @@ A net-new device should arrive at a known baseline before it's used. The baselin
 **Compliance**, which decides access. Set the tenant-wide **Mark devices with no compliance policy assigned as** to *Not compliant*, so an unassigned device can't pass Conditional Access by default; Microsoft recommends this whenever compliance feeds Conditional Access.[^c04-compliance] A Windows compliance policy for net-new devices typically requires BitLocker, Secure Boot and code integrity under device health; firewall, TPM, antivirus and antispyware under system security; Microsoft Defender Antimalware with current security intelligence and real-time protection; and a minimum OS version.[^c04-bp-compliance] With Defender for Endpoint connected, add **Require the device to be at or under the machine risk score**.[^c04-mde-risk] The access-policy side, Conditional Access requiring a compliant device, is in [Book 04](../b04-access/index.md).
 
 **Configuration**, which sets the device up. Start from Microsoft's security baselines in Intune: the Security Baseline for Windows 10 and later (version 25H2 is the latest Windows baseline) and the Microsoft Defender for Endpoint baseline. Existing baseline profiles don't update to a new version automatically, and different baselines can set the same setting to different defaults, so review overlaps before you deploy more than one.[^c04-baselines] Then add BitLocker with recovery-key escrow to Entra ID, Windows Hello for Business ([Chapter 10 of Book 02](../b02-identity/10-migrating-and-governing.md)), firewall profiles and Windows LAPS. Because these devices never had Group Policy, there's no GPO conflict to resolve; that's the payoff of Intune-first, and [Chapter 08](08-gpo-to-intune-policy-migration.md) covers the existing fleet where there is one.
+
+## What the user types, and what Windows does with it {#windows-sign-in}
+
+On a domain-joined PC, the user typed a short name and a domain controller answered. On an Entra-joined PC there is no domain controller in the exchange. Windows sends the sign-in to Microsoft Entra ID, and the name that identifies the user is the user principal name (UPN). The user may never type it: a PIV card or Windows Hello for Business replaces the user name and password prompt. The steps users are taught are in [Book 16, Chapter 07](../b16-people/07-end-user-training.md); this section covers what the endpoint team has to design and test.
+
+### What identifies the user
+
+| At the sign-in screen | What identifies the user | What must be true first |
+|---|---|---|
+| PIV card and card PIN | The certificate. Windows sends the principal name from its Subject Alternative Name (SAN) or, if there is none, the RFC822 name[^c04-si-smartcard] | Entra certificate-based authentication (CBA) is configured, and the user is in a managed domain or in staged rollout; federated users aren't supported[^c04-si-smartcard] |
+| Windows Hello for Business PIN, face or fingerprint | The credential enrolled for that user on that PC | The user has enrolled on this PC ([Book 02, Chapter 10](../b02-identity/10-migrating-and-governing.md)) |
+| User name and password | The full UPN, such as `abby@contoso.example` | The UPN suffix is a domain verified in the tenant ([Book 02, Chapter 09](../b02-identity/09-building-the-entra-target.md#upn-suffixes-and-alternate-login-id)) |
+
+: What identifies the user at Windows sign-in on an Entra-joined PC {.striped .hover}
+
+**The short name can stay, with a side effect.** The `PreferredAadTenantDomainName` policy supplies the domain, so a user can type `abby` instead of `abby@contoso.example`. It is a device-scope setting, available from Windows 10 version 1809.[^c04-si-authcsp] The supplied domain can also be applied to local accounts, which has been reported to break automatic sign-in with a local account.[^c04-si-vdw] Assign it to user PCs only, and keep it off kiosks and any device that signs in locally. *(Optional: it helps only while passwords remain in use.)*
+
+**The local form of the name depends on where the user is mastered.** When adding a user to a local group, Microsoft documents `AzureAD\<UserUPN>` for a user created in Entra ID, and the on-premises `<domain>\<username>` for a user synchronized from Active Directory.[^c04-si-localadmin] Scripts that build these names need to change when a user's source moves to the cloud.
+
+### When the name on the card isn't the user's UPN
+
+Two separate things have to work in a PIV sign-in, and they are easy to confuse:
+
+1. **The name Windows sends.** On an Entra-joined PC it comes from the certificate at every sign-in, not only the first.[^c04-si-smartcard]
+2. **The binding Entra ID checks.** It ties the certificate to one account. The workbook recommends a high-affinity binding in `certificateUserIds` ([Book 07, Chapter 06](../b07-pki/06-device-and-user-certificates.md#username-bindings-and-affinity)).
+
+A correct binding doesn't show that the right name was sent. The card's issuer writes the SAN, so its principal name can differ from the UPN in the tenant. For hybrid-joined PCs, Microsoft documents a fallback that looks for the name in `onPremisesUserPrincipalName`. The same page describes no such fallback for Entra-joined PCs.[^c04-si-smartcard] A card that works on a hybrid-joined PC is therefore not evidence that it will work on an Entra-joined one.
+
+Windows can show an optional user name field beside the PIN, through the **Allow user name hint** policy (`X509HintsNeeded`), which is off by default and can be set from Intune.[^c04-si-hint][^c04-si-hintcsp] Microsoft says the hint is needed when the certificate carries neither name, and that it must be in UPN format.[^c04-si-smartcard] It also says that a hint is always sent when the user supplies one.[^c04-si-smartcard] It doesn't say which name Entra ID uses when the hint and the certificate's principal name differ. That makes the hint a likely fix for a mismatch, but not a documented one; the test below decides.
+
+The options, in the order the workbook recommends them *(risk-based recommended)*:
+
+1. **Align the UPN with the name on the card**, where the suffix can be verified in the tenant and the change is acceptable to applications.
+2. **Use the user name hint**, only if the test shows it resolves the mismatch.
+3. **Change the name at the next card issuance**, agreed with the card issuer. This is the slowest path, because it follows the card's reissue cycle.
+
+### What happens offline, and after an account or device is disabled
+
+The first sign-in on a PC needs the network: on an Entra-joined device, Entra ID validates the user and issues the Primary Refresh Token before Windows lets the user in.[^c04-si-prt] After that, Windows can validate a returning user locally, without a connection.[^c04-si-prt] Microsoft states that this cache can't be disabled or made to expire on an Entra-joined device.[^c04-si-faq]
+
+That makes disabling the *user* and disabling the *device* different actions:
+
+| Action in Entra ID | Tokens and cloud access | The Windows desktop, for someone who has signed in there before |
+|---|---|---|
+| Disable or delete the **user** | Primary Refresh Token invalidated[^c04-si-prt] | Still opens until Windows learns of the change, typically in under four hours; then blocked[^c04-si-faq] |
+| Disable or delete the **device** | Tokens on that device invalidated[^c04-si-prt] | Still opens. Windows isn't aware that the device was disabled[^c04-si-faq] |
+
+: What each action stops {.striped .hover}
+
+A PC that stays offline can't learn that its user was disabled, so the four-hour figure shouldn't be relied on for one. The consequences for the runbooks:
+
+- **A leaver:** disable the user first, as the [canonical leaver sequence](../b03-hr-identity/09-credentials-and-certificates.md#the-canonical-leaver-sequence) does. Disabling only the device leaves the desktop, and the files on it, open to the person who used it.
+- **A lost or stolen PC:** disable the device to cut its tokens, and send the Intune wipe, which Microsoft recommends for enrolled devices.[^c04-si-faq] The wipe acts only when the PC is next online, so until then BitLocker and the sign-in credential protect the data.
+- **Evidence:** record the time of the disable and the time of the confirmed wipe separately. The first doesn't stand in for the second.
+
+### Test it before the first wave
+
+Documentation doesn't settle the mismatch question, so test it on an Entra-joined PC with production-issued PIV cards. Use test-population users, and set the same affinity requirement for them that production will use.
+
+| # | Test | Expected | If it differs |
+|---|---|---|---|
+| 1 | Card whose principal name equals the UPN | Sign-in succeeds; the Entra sign-in log shows certificate-based authentication | Check the trust store, CRL and binding in [Book 07, Chapter 06](../b07-pki/06-device-and-user-certificates.md#entra-certificate-based-authentication) |
+| 2 | Card whose principal name differs from the UPN; correct high-affinity binding | Not documented; record the result and any error code | If it fails, choose from the options above |
+| 3 | Test 2 again, with the user name hint enabled and the UPN entered | Not documented; record the result | If it fails, remove the hint from the options |
+| 4 | A user who has never used the PC, with no network | Sign-in fails | Investigate: a first sign-in should need Entra ID |
+| 5 | A returning user, with no network, for each credential type in use | Sign-in succeeds | Record which credentials work offline, and tell the help desk |
+| 6 | Returning user disabled in Entra ID; PC online | Desktop blocked, typically in under four hours | Record the measured time for the leaver runbook |
+| 7 | Device disabled in Entra ID; user still enabled | Desktop still opens; cloud access fails | Correct the runbook to match what was measured |
+
+: Windows sign-in tests for an Entra-joined PC {.striped .hover}
+
+Keep each result with its date, tester, Windows build and join state (`dsregcmd /status`). The record provides evidence for NIST SP 800-53 IA-2, IA-5 and PS-4; the assessor decides whether each is satisfied. <!-- claims-ok: what an assessor determines, not a claim --> If test 2 fails and none of the options works, PIV sign-in isn't ready for those users, and their PCs shouldn't move to Entra join in that wave.
 
 ## Other platforms
 
@@ -420,6 +492,7 @@ The keys these checks join on, and a read-only script that finds three of the fi
 3. In a GCC tenant, classic Autopilot with Entra join and OEM or reseller registration is the default, because its registration carries the procurement attribute; device preparation needs the attribute carried by the mapping table.
 4. Blocking personal Windows enrollment turns an unregistered device into an enrollment failure, which is the doctrine's quarantine in practice.
 5. Five drift checks catch the devices that slipped through, and they join on the keys from [Chapter 03](03-where-device-and-server-data-lives.md).
+6. On an Entra-joined PC the PIV certificate supplies the user name, so a card whose name differs from the UPN is tested before the first wave; disabling a device doesn't lock its desktop.
 
 [Chapter 05](05-the-governed-manual-and-retrofit-paths.md) takes up how the existing fleet reaches the same end state.
 
@@ -466,3 +539,11 @@ The keys these checks join on, and a read-only script that finds three of the fi
 [^c04-z-graph-ids]: Microsoft Graph beta reference, "List importedDeviceIdentities" (national cloud availability; DeviceManagementServiceConfig.Read.All) and "importedDeviceIdentity resource type" (`importedDeviceIdentifier`, `importedDeviceIdentityType`, `enrollmentState`), <https://learn.microsoft.com/graph/api/intune-enrollment-importeddeviceidentity-list?view=graph-rest-beta>, <https://learn.microsoft.com/graph/api/resources/intune-enrollment-importeddeviceidentity?view=graph-rest-beta> (both accessed Nov 11, 2026).
 [^c04-z-graph-managed]: Microsoft Graph v1.0 reference, "managedDevice resource type" (`managedDeviceOwnerType`: `unknown`, `company`, `personal`; `serialNumber`; `lastSyncDateTime`), <https://learn.microsoft.com/graph/api/resources/intune-devices-manageddevice?view=graph-rest-1.0> (accessed Nov 11, 2026).
 [^c04-z-graph-autopilot]: Microsoft Graph v1.0 reference, "List windowsAutopilotDeviceIdentities," <https://learn.microsoft.com/graph/api/intune-enrollment-windowsautopilotdeviceidentity-list?view=graph-rest-1.0> (accessed Nov 11, 2026).
+[^c04-si-smartcard]: Microsoft Learn, "Windows smart card sign-in using Microsoft Entra certificate-based authentication," <https://learn.microsoft.com/entra/identity/authentication/concept-certificate-based-authentication-smartcard> (accessed Dec 24, 2026).
+[^c04-si-authcsp]: Microsoft Learn, "Policy CSP - Authentication," `PreferredAadTenantDomainName`, <https://learn.microsoft.com/windows/client-management/mdm/policy-csp-authentication> (accessed Dec 13, 2026).
+[^c04-si-vdw]: Peter van der Woude, "Being careful with the ability to configure the preferred Entra tenant domain name," Feb 9, 2026 (practitioner source, not Microsoft), <https://petervanderwoude.nl/post/being-careful-with-the-ability-to-configure-the-preferred-entra-tenant-domain-name/> (accessed Dec 24, 2026).
+[^c04-si-localadmin]: Microsoft Learn, "How to manage local administrators on Microsoft Entra joined devices," <https://learn.microsoft.com/entra/identity/devices/assign-local-admin> (accessed Dec 5, 2026).
+[^c04-si-hint]: Microsoft Learn, "Smart Card Group Policy and Registry Settings," section "Allow user name hint," <https://learn.microsoft.com/windows/security/identity-protection/smart-cards/smart-card-group-policy-and-registry-settings> (accessed Nov 20, 2026).
+[^c04-si-hintcsp]: Microsoft Learn, "Policy CSP - ADMX_Smartcard," `X509HintsNeeded`, <https://learn.microsoft.com/windows/client-management/mdm/policy-csp-admx-smartcard> (accessed Oct 29, 2026).
+[^c04-si-prt]: Microsoft Learn, "Understanding Primary Refresh Token (PRT)," <https://learn.microsoft.com/entra/identity/devices/concept-primary-refresh-token> (accessed Dec 24, 2026).
+[^c04-si-faq]: Microsoft Learn, "Microsoft Entra device management FAQ," <https://learn.microsoft.com/entra/identity/devices/faq> (accessed Dec 21, 2026).

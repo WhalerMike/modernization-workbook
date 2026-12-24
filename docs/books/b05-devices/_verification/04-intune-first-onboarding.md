@@ -135,3 +135,21 @@ Instruction B05-04 (enrollment) of the Zero Trust Assessment closure update. Add
 | 15 | managedDeviceOwnerType values unknown, company, personal | Evidence | verified | Graph v1.0, "managedDevice resource type" | Nov 11, 2026 |
 | 16 | windowsAutopilotDeviceIdentities v1.0 list | Evidence | verified (endpoint already used by the book's Intune track guide) | Graph v1.0, "List windowsAutopilotDeviceIdentities" | Nov 11, 2026 |
 | 17 | Ownership table, pilot criteria, 90-day line, exception register, owners | Enrollment controls | restated-as-design | program design | Nov 11, 2026 |
+
+## Windows sign-in section (Dec 24, 2026)
+
+Scope: the new section "What the user types, and what Windows does with it." Sources were read through a fetch tool that returned stored copies; the Checked column gives each copy's retrieval date. Rows 1 to 3 were then confirmed on the live page. Recheck the others before approval.
+
+| # | Claim (short) | Where | Verdict | Source | Checked |
+|---|---|---|---|---|---|
+| 1 | Entra-joined PC sends SAN principal name, then RFC822 name; every sign-in; hint if neither, and always sent if supplied; UPN format | What identifies the user; When the name differs | verified | Learn, "Windows smart card sign-in using Microsoft Entra CBA" | Dec 24, 2026 |
+| 2 | Managed domain or staged rollout; not federated | What identifies the user | verified | same | Dec 24, 2026 |
+| 3 | onPremisesUserPrincipalName lookup described for hybrid join only | When the name differs | verified (absence for Entra join is an inference from silence) | same | Dec 24, 2026 |
+| 4 | PreferredAadTenantDomainName: device scope, 1809, short name | What identifies the user | verified | Learn, "Policy CSP - Authentication" | Dec 13, 2026 |
+| 5 | Side effect on local-account automatic sign-in | What identifies the user | secondary source only | P. van der Woude, Feb 9, 2026 | Dec 24, 2026 |
+| 6 | AzureAD\UPN for cloud users; domain\username for synchronized users | What identifies the user | verified | Learn, "How to manage local administrators on Microsoft Entra joined devices" | Dec 5, 2026 |
+| 7 | Allow user name hint: off by default; Intune-settable | When the name differs | verified | Learn, smart card policy settings; ADMX_Smartcard CSP | Nov 20 and Oct 29, 2026 |
+| 8 | PRT issued before Windows sign-in on Entra join; cached sign-in works offline; PRT invalidated on user or device disable | Offline | verified | Learn, "Understanding Primary Refresh Token" | Dec 24, 2026 |
+| 9 | Cache can't be disabled or expired; disabled user typically blocked in under four hours; disabled device still opens; wipe recommended | Offline | verified (the FAQ describes the cache as user name and password; test 5 covers other credentials) | Learn, "Microsoft Entra device management FAQ" | Dec 21, 2026 |
+| 10 | Mismatched principal name with a high-affinity binding on Entra join; which name Entra ID uses when hint and certificate differ | Tests 2 and 3 | not documented; needs a live test | none | open |
+| 11 | Order of options, test table, wave gate | When the name differs; Test it | restated-as-design | program design | Dec 24, 2026 |
