@@ -1,0 +1,18 @@
+{
+  "finding_id": "FN-001",
+  "finding_statement": "On the inspected path, TLS was re-signed before it reached the simulated client.",
+  "claim_type": "observation",
+  "confidence_level": "C3",
+  "supporting_evidence": [
+    "EV-inspected-TLS-ISSUER",
+    "EV-inspected-TLS-HANDSHAKE-GAP"
+  ],
+  "conflicting_evidence": [],
+  "requirement_reference": "Microsoft Learn, Bypass TLS decryption for Microsoft 365 and Microsoft Copilot: https://learn.microsoft.com/microsoft-365/networking/network-intermediation",
+  "alternative_explanations": [],
+  "recommended_validation": [
+    "Repeat from a second client on the same path."
+  ],
+  "recommended_action": "Compare the path with the site's approved traffic-flow exceptions.",
+  "reviewer_status": "Pending"
+}

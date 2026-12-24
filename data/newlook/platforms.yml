@@ -333,6 +333,14 @@ resources:
     confidence: high
     evidence:
       "Microsoft": "docs/books/guides/intune-track-implementation.md:103 — Step 1.2: Autopilot registration and group tags"
+  docs/books/guides/network-diagnostics.md:
+    title: "Network Path Diagnostics: Evidence Before Cause"
+    platforms: ["Microsoft"]
+    other_clouds: false
+    confidence: low
+    evidence:
+      "Microsoft": "docs/books/guides/network-diagnostics.md:58 — Run the Microsoft 365 network connectivity test"
+    note: "The method is vendor-neutral; the first workload profile is Microsoft 365 Copilot."
   docs/books/guides/non-person-identity-implementation.md:
     title: "Non-Person Identity: An Implementation Guide"
     platforms: ["Microsoft", "AWS", "Oracle"]

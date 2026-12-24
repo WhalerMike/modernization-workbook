@@ -13,8 +13,9 @@ Practical how-to documents for modernization activities.
 | [Read-Only AD Assessment Guide](../books/b02-identity/07-read-only-discovery.md) | Safe discovery of Active Directory state before any modernization action. |
 | [PIM Self-Request with Approval](../books/b04-access/08-pim-self-request-with-approval.md) | Just-in-time privileged access pattern with recorded approval. |
 | [Zero Trust Assessment](../books/b11-zero-trust/09-running-the-assessment.md) | Dimensions and evidence sources for Zero Trust maturity. |
+| [HR-Driven Identity — Execution Plan](../books/b03-hr-identity/12-execution-plan.md) | Execution plan for HR-agnostic provisioning against Federal HR 2.0. |
+| [Network Path Diagnostics](../books/guides/network-diagnostics.md) | Evidence-driven troubleshooting of a network path, starting with Microsoft 365 Copilot: TLS inspection, streaming and DNS checks, confidence levels and human review. |
 
 ---
 
 *Cleaned extractions for project use.*
-| [HR-Driven Identity — Execution Plan](../books/b03-hr-identity/12-execution-plan.md) | Execution plan for HR-agnostic provisioning against Federal HR 2.0. |

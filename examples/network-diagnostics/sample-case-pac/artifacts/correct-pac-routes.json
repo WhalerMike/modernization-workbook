@@ -1,0 +1,57 @@
+{
+  "pac_sha256": "sha256:1c6928480a0381ed3e05b980021c5d40dbc4f0407c7719313849c8694c606011",
+  "endpoints_sha256": "sha256:6ffc1988ff772a685ecb7b8a0e9b37b5d8d642d4d264a4cce321c2827f8ab252",
+  "endpoints_version": "simulated-1",
+  "policy": "Optimize direct, everything else to the proxy",
+  "connections_not_reported": {
+    "not_listed": 4,
+    "name_hidden_by_proxy": 0,
+    "no_name": 0
+  },
+  "routes": [
+    {
+      "host": "help.contoso.example",
+      "category": "Default",
+      "sets": [
+        125
+      ],
+      "seen": "proxy",
+      "pac": "proxy",
+      "list": "proxy",
+      "connections": 2
+    },
+    {
+      "host": "login.contoso.example",
+      "category": "Allow",
+      "sets": [
+        56
+      ],
+      "seen": "proxy",
+      "pac": "proxy",
+      "list": "proxy",
+      "connections": 2
+    },
+    {
+      "host": "mail.contoso.example",
+      "category": "Optimize",
+      "sets": [
+        1
+      ],
+      "seen": "direct",
+      "pac": "direct",
+      "list": "direct",
+      "connections": 2
+    },
+    {
+      "host": "team.files.contoso.example",
+      "category": "Optimize",
+      "sets": [
+        31
+      ],
+      "seen": "direct",
+      "pac": "direct",
+      "list": "direct",
+      "connections": 2
+    }
+  ]
+}

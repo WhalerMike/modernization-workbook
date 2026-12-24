@@ -1824,6 +1824,9 @@
  "docs/books/guides/msa-request-pack.md": {
   "page": "msa-request-pack.docx"
  },
+ "docs/books/guides/network-diagnostics.md": {
+  "page": "network-diagnostics.docx"
+ },
  "docs/books/guides/non-person-identity-implementation.md": {
   "page": "non-person-identity-implementation.docx"
  },

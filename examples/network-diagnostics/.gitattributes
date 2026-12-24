@@ -1,0 +1,5 @@
+# Evidence hashes cover exact bytes, so Git must not convert line endings here.
+sample-case/artifacts/** -text
+sample-case-pac/artifacts/** -text
+sample-case-pac/inputs/** -text
+sample-case*/report.md text eol=lf

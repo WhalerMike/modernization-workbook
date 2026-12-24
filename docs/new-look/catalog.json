@@ -1888,6 +1888,45 @@
    "foundational_rank": null
   },
   {
+   "id": "docs/books/guides/network-diagnostics.md",
+   "type": "Implementation guide",
+   "title": "Network Path Diagnostics: Evidence Before Cause",
+   "description": "Testing a site's path to Microsoft 365 Copilot, and saying only what the results show",
+   "url": "docs/books/guides/network-diagnostics.html",
+   "count": 4,
+   "unit": "steps",
+   "reading_minutes": 11,
+   "reading_source": "estimate",
+   "videos": 0,
+   "video_minutes": 0,
+   "level": "Intermediate",
+   "level_source": "audience",
+   "roles": [
+    "Identity engineer",
+    "Endpoint engineer",
+    "Cloud and platform engineer"
+   ],
+   "topics": [
+    "DNS, DHCP and IPAM",
+    "Network and SD-WAN"
+   ],
+   "status": "Not tracked",
+   "family": "network-diagnostics",
+   "featured": false,
+   "subjects": [
+    "Intune and endpoints",
+    "DNS, DHCP and IPAM",
+    "PKI and certificates"
+   ],
+   "card": true,
+   "includes": [],
+   "platforms": [
+    "Microsoft"
+   ],
+   "tier": "Specialized",
+   "foundational_rank": null
+  },
+  {
    "id": "docs/books/guides/non-person-identity-implementation.md",
    "type": "Implementation guide",
    "title": "Non-Person Identity: An Implementation Guide",

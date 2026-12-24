@@ -1,0 +1,21 @@
+{
+  "finding_id": "FN-002",
+  "finding_statement": "The inspected path held back the simulated streamed response until it was complete.",
+  "claim_type": "cause",
+  "confidence_level": "C3",
+  "supporting_evidence": [
+    "EV-direct-STREAM-FIRST-BYTE",
+    "EV-inspected-STREAM-FIRST-BYTE"
+  ],
+  "conflicting_evidence": [],
+  "requirement_reference": "Microsoft Learn, Bypass TLS decryption for Microsoft 365 and Microsoft Copilot: https://learn.microsoft.com/microsoft-365/networking/network-intermediation",
+  "alternative_explanations": [
+    "A service that sent everything at once would look the same; the direct run rules that out here."
+  ],
+  "recommended_validation": [
+    "Turn off response buffering on the inspecting device and repeat."
+  ],
+  "recommended_action": "In a real case, ask the device's owner to test a bypass for this destination under change control.",
+  "reviewer_status": "Pending",
+  "controlled_validation": "Same client and service, with the same 20 ms leg to the service; the inspecting proxy, 2 ms from the client, was the only addition. First byte moved from about 85 ms to about 2,090 ms of a 2,090 ms response."
+}

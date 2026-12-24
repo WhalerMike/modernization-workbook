@@ -1,0 +1,31 @@
+{
+  "evidence_id": "EV-ignored-PAC-COVERAGE",
+  "collection_time_utc": "2026-12-24T06:30:10Z",
+  "collector_id": "fmw-ednd-pac",
+  "collector_version": "0.2.0",
+  "workload": "Microsoft 365 Copilot",
+  "environment": "lab",
+  "source_context": "Simulated client, a tool that ignores the PAC file",
+  "target": "PAC file 1c6928480a03, endpoint list simulated-1",
+  "test_id": "PAC-COVERAGE",
+  "expected_result": "Optimize addresses go direct; all others go to the proxy",
+  "observed_result": "4 addresses checked; all as the policy asks",
+  "result_status": "Pass",
+  "authoritative_reference": "Microsoft Learn, Managing Microsoft 365 endpoints: https://learn.microsoft.com/microsoft-365/enterprise/managing-office-365-endpoints",
+  "artifact_reference": "artifacts/ignored-pac-coverage.json",
+  "integrity_hash": "sha256:2f837302bd3b240813bca7ba2f522d691a96d2d9300a45890f40d97090ee5a1d",
+  "sensitivity": "public",
+  "limitations": [
+    "Reads what the PAC file decides, not what any client did.",
+    "A wildcard is tested with one made-up name, so an exception inside it can be missed.",
+    "A decision that depends on DNS or the clock is reported as not settled.",
+    "Endpoint sets 11 publish no names, so a PAC file can't steer them; check them against routes and firewall rules."
+  ],
+  "data_origin": "simulated",
+  "measurements": {
+    "addresses": 4,
+    "wrongly_proxied": 0,
+    "beyond_policy": 0,
+    "not_settled": 0
+  }
+}

@@ -204,6 +204,7 @@ To get one chapter, open it and choose **Download (Word): this page** under its 
 | [Non-Person Identity: An Implementation Guide](books/guides/non-person-identity-implementation.md) | [non-person-identity-implementation-guide.docx](../downloads/non-person-identity-implementation-guide.docx) |
 | [Distribution Point Consolidation: A Decision Guide Before You Fund a Refresh](books/guides/dp-consolidation.md) | [dp-consolidation-guide.docx](../downloads/dp-consolidation-guide.docx) |
 | [Distribution Point Consolidation: An Implementation Guide](books/guides/dp-consolidation-implementation.md) | [dp-consolidation-implementation-guide.docx](../downloads/dp-consolidation-implementation-guide.docx) |
+| [Network Path Diagnostics: Evidence Before Cause](books/guides/network-diagnostics.md) | [network-diagnostics-guide.docx](../downloads/network-diagnostics-guide.docx) |
 | [Ansible for Configuration Automation](books/guides/ansible-configuration-automation.md) | [ansible-configuration-automation-guide.docx](../downloads/ansible-configuration-automation-guide.docx) |
 | [Azure Security Engineering](books/guides/azure-security-implementation.md) | [azure-security-implementation-guide.docx](../downloads/azure-security-implementation-guide.docx) |
 | [Building Book 09's SD-WAN Design on Cisco Catalyst SD-WAN](books/guides/cisco-sdwan-implementation.md) | [cisco-sdwan-implementation-guide.docx](../downloads/cisco-sdwan-implementation-guide.docx) |

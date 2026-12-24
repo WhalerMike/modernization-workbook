@@ -1,0 +1,20 @@
+{
+  "finding_id": "FN-003",
+  "finding_statement": "The two resolvers led the simulated client to addresses about 40 ms apart.",
+  "claim_type": "observation",
+  "confidence_level": "C2",
+  "supporting_evidence": [
+    "EV-direct-DNS-RESOLVER-SPREAD",
+    "EV-inspected-DNS-RESOLVER-SPREAD"
+  ],
+  "conflicting_evidence": [],
+  "requirement_reference": "Microsoft Learn, Microsoft 365 network connectivity principles: https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-network-connectivity-principles",
+  "alternative_explanations": [
+    "Load balancing can return a different address on the next query."
+  ],
+  "recommended_validation": [
+    "Repeat over several days and compare the full answer sets."
+  ],
+  "recommended_action": "Check which resolver the site's clients are given and where it leaves the network.",
+  "reviewer_status": "Pending"
+}

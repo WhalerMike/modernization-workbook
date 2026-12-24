@@ -54,6 +54,7 @@ The implementation guides, the developer workbook and its code.
 | Page | What it is |
 |---|---|
 | [Implementing Book 08 on Infoblox NIOS](../books/guides/infoblox-nios-implementation.md) | Research under review: a narrated implementation guide for building Book 08's DNS, DHCP and IPAM design on Infoblox NIOS: Phase 0 decisions, the Grid build, migration from Microsoft DNS and DHCP, DNSSEC and the HSM, the agency's NIOS… |
+| [Network Path Diagnostics: Evidence Before Cause](../books/guides/network-diagnostics.md) | Its resolver check shows where each resolver sends a client. |
 
 : Build {.striped .hover}
 

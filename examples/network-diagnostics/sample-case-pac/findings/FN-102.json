@@ -1,0 +1,17 @@
+{
+  "finding_id": "FN-102",
+  "finding_statement": "One simulated tool didn't follow the PAC file for a sign-in address.",
+  "claim_type": "observation",
+  "confidence_level": "C3",
+  "supporting_evidence": [
+    "EV-ignored-PAC-ROUTE"
+  ],
+  "conflicting_evidence": [],
+  "requirement_reference": "Microsoft Learn, Managing Microsoft 365 endpoints: https://learn.microsoft.com/microsoft-365/enterprise/managing-office-365-endpoints",
+  "alternative_explanations": [],
+  "recommended_validation": [
+    "Identify the process on the client; a capture doesn't name it."
+  ],
+  "recommended_action": "Decide whether the tool should use the proxy, and set it there.",
+  "reviewer_status": "Pending"
+}

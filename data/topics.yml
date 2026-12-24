@@ -844,6 +844,8 @@ topics:
           note: Whether the cloud DNS comparison covers Oracle Cloud as well as AWS and Azure.
       build:
         - page: docs/books/guides/infoblox-nios-implementation.md
+        - page: docs/books/guides/network-diagnostics.md
+          note: Its resolver check shows where each resolver sends a client.
       learn:
         - page: docs/training/infoblox-training.md
           note: The vendor's own training, arranged as paths by role; not a workbook learning path.
@@ -891,6 +893,8 @@ topics:
         - page: docs/books/guides/dp-consolidation.md
           note: Configuration Manager distribution points in field offices, from Book 09's Chapter 11.
         - page: docs/books/guides/dp-consolidation-implementation.md
+        - page: docs/books/guides/network-diagnostics.md
+          note: Testing a site's path to Microsoft 365, and what the results do and don't show.
       evidence:
         - page: docs/books/b09-network/13-sequencing-cost-and-evidence.md
         - page: docs/books/b09-network/appendix-b-requirements-mapping.md

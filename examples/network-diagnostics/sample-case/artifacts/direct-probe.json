@@ -1,0 +1,108 @@
+{
+  "host": "service.contoso.example",
+  "port": 443,
+  "path": "/stream",
+  "collector": "0.1.0",
+  "collected": "2026-12-24T06:14:35Z",
+  "resolvers": [
+    {
+      "resolver": "127.0.0.1",
+      "ms": 0.2,
+      "rcode": 0,
+      "truncated": false,
+      "addresses": [
+        "10.9.0.10"
+      ],
+      "connect_ms": [
+        22.4,
+        20.5,
+        20.4,
+        20.7,
+        20.5
+      ]
+    },
+    {
+      "resolver": "127.0.0.2",
+      "ms": 0.2,
+      "rcode": 0,
+      "truncated": false,
+      "addresses": [
+        "10.9.0.11"
+      ],
+      "connect_ms": [
+        60.6,
+        60.6,
+        60.5,
+        60.6,
+        60.8
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 20.7,
+      "tls_done_ms": 48.2,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Public CA",
+      "issuer_common_name": "Lab Public Root",
+      "header_ms": 91.1,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 91.1,
+      "total_ms": 2099.9,
+      "body_bytes": 265
+    },
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 20.7,
+      "tls_done_ms": 43.5,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Public CA",
+      "issuer_common_name": "Lab Public Root",
+      "header_ms": 85.4,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 85.4,
+      "total_ms": 2094.0,
+      "body_bytes": 265
+    },
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 20.6,
+      "tls_done_ms": 42.7,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Public CA",
+      "issuer_common_name": "Lab Public Root",
+      "header_ms": 84.5,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 84.6,
+      "total_ms": 2093.1,
+      "body_bytes": 265
+    },
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 20.7,
+      "tls_done_ms": 42.9,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Public CA",
+      "issuer_common_name": "Lab Public Root",
+      "header_ms": 85.2,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 85.3,
+      "total_ms": 2093.9,
+      "body_bytes": 265
+    },
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 20.7,
+      "tls_done_ms": 42.8,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Public CA",
+      "issuer_common_name": "Lab Public Root",
+      "header_ms": 85.2,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 85.2,
+      "total_ms": 2094.1,
+      "body_bytes": 265
+    }
+  ]
+}

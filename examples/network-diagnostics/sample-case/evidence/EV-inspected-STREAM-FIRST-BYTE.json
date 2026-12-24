@@ -1,0 +1,28 @@
+{
+  "evidence_id": "EV-inspected-STREAM-FIRST-BYTE",
+  "collection_time_utc": "2026-12-24T06:14:56Z",
+  "collector_id": "fmw-ednd-probe",
+  "collector_version": "0.1.0",
+  "workload": "Simulated streaming service",
+  "environment": "lab",
+  "source_context": "Same client and service, path through a buffering TLS inspection proxy 2 ms away",
+  "target": "service.contoso.example:443 (10.9.0.10)/stream",
+  "test_id": "STREAM-FIRST-BYTE",
+  "expected_result": "A streamed response starts before 80% of its total time",
+  "observed_result": "First byte at 2090 ms of 2090 ms",
+  "result_status": "Warning",
+  "authoritative_reference": "Microsoft Learn, Bypass TLS decryption for Microsoft 365 and Microsoft Copilot: https://learn.microsoft.com/microsoft-365/networking/network-intermediation",
+  "artifact_reference": "artifacts/inspected-probe.json",
+  "integrity_hash": "sha256:806a9d49a9de6ca537cf75a7684f6044eaa7dc68a34265483138c5698c0a36f5",
+  "sensitivity": "public",
+  "limitations": [
+    "Direct connections from this client at this time; a proxy the client is configured to use is not followed.",
+    "Valid only for a path known to stream its response; a slow server that sends everything at once looks the same."
+  ],
+  "data_origin": "simulated",
+  "measurements": {
+    "first_body_ms": 2089.9,
+    "total_ms": 2090.3,
+    "samples": 5
+  }
+}

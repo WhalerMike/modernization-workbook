@@ -95,6 +95,11 @@ bundles:
     subtitle: "An implementation guide — Federal Modernization Workbook companion guide"
     root: docs/books/guides
     pages: [dp-consolidation-implementation.md]
+  - output: network-diagnostics-guide.docx
+    title: "Network Path Diagnostics: Evidence Before Cause"
+    subtitle: "Federal Modernization Workbook companion guide"
+    root: docs/books/guides
+    pages: [network-diagnostics.md]
   # ---------------------------------------------------------------------
   # Reference pages: one Word edition each, and the Reference Set with all six.
   # The Learn Coverage Map (3,000+ table rows generated from data/learn-coverage/) is site only.

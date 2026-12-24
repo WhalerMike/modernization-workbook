@@ -1,0 +1,108 @@
+{
+  "host": "service.contoso.example",
+  "port": 443,
+  "path": "/stream",
+  "collector": "0.1.0",
+  "collected": "2026-12-24T06:14:56Z",
+  "resolvers": [
+    {
+      "resolver": "127.0.0.1",
+      "ms": 0.2,
+      "rcode": 0,
+      "truncated": false,
+      "addresses": [
+        "10.9.0.10"
+      ],
+      "connect_ms": [
+        3.4,
+        2.6,
+        2.3,
+        2.2,
+        2.3
+      ]
+    },
+    {
+      "resolver": "127.0.0.2",
+      "ms": 0.2,
+      "rcode": 0,
+      "truncated": false,
+      "addresses": [
+        "10.9.0.11"
+      ],
+      "connect_ms": [
+        60.6,
+        60.5,
+        60.5,
+        60.4,
+        60.7
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 3.1,
+      "tls_done_ms": 66.8,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Inspection CA",
+      "issuer_common_name": "Lab TLS Inspection",
+      "header_ms": 2104.6,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 2105.0,
+      "total_ms": 2105.5,
+      "body_bytes": 171
+    },
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 2.4,
+      "tls_done_ms": 52.9,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Inspection CA",
+      "issuer_common_name": "Lab TLS Inspection",
+      "header_ms": 2089.5,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 2089.5,
+      "total_ms": 2090.0,
+      "body_bytes": 171
+    },
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 2.5,
+      "tls_done_ms": 56.5,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Inspection CA",
+      "issuer_common_name": "Lab TLS Inspection",
+      "header_ms": 2093.1,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 2093.2,
+      "total_ms": 2093.8,
+      "body_bytes": 171
+    },
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 2.5,
+      "tls_done_ms": 53.7,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Inspection CA",
+      "issuer_common_name": "Lab TLS Inspection",
+      "header_ms": 2089.8,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 2089.9,
+      "total_ms": 2090.3,
+      "body_bytes": 171
+    },
+    {
+      "address": "10.9.0.10",
+      "tcp_ms": 2.5,
+      "tls_done_ms": 53.6,
+      "tls_version": "TLSv1.3",
+      "issuer_organization": "Lab Inspection CA",
+      "issuer_common_name": "Lab TLS Inspection",
+      "header_ms": 2089.3,
+      "http_status": "HTTP/1.1 200 OK",
+      "first_body_ms": 2089.4,
+      "total_ms": 2089.9,
+      "body_bytes": 171
+    }
+  ]
+}

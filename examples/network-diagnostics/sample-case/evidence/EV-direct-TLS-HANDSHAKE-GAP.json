@@ -1,0 +1,31 @@
+{
+  "evidence_id": "EV-direct-TLS-HANDSHAKE-GAP",
+  "collection_time_utc": "2026-12-24T06:14:36Z",
+  "collector_id": "fmw-ednd-handshake",
+  "collector_version": "0.1.0",
+  "workload": "Simulated streaming service",
+  "environment": "lab",
+  "source_context": "Simulated client, direct path, 20 ms round trip",
+  "target": "service.contoso.example:443 (10.9.0.10)",
+  "test_id": "TLS-HANDSHAKE-GAP",
+  "expected_result": "ServerHello within 20 ms of the TCP round trip (median, 5 or more handshakes)",
+  "observed_result": "TCP round trip 20.5 ms; ServerHello 0.7 ms later than that, over 5 handshakes",
+  "result_status": "Pass",
+  "authoritative_reference": "Microsoft Learn, Bypass TLS decryption for Microsoft 365 and Microsoft Copilot: https://learn.microsoft.com/microsoft-365/networking/network-intermediation",
+  "artifact_reference": "artifacts/direct-handshakes.tsv",
+  "integrity_hash": "sha256:4b028946be0263aa199f194874181100c1d57006d622aa44ff7e72e445ccfcf6",
+  "sensitivity": "public",
+  "limitations": [
+    "Timing only: a slow or distant server behind a load balancer looks the same as an inspecting proxy.",
+    "A proxy that already holds a connection to the service, or serves from cache, shows no gap; a Pass doesn't rule out inspection.",
+    "Valid only when captured at the client side of the path."
+  ],
+  "data_origin": "simulated",
+  "measurements": {
+    "tcp_round_trip_median_ms": 20.5,
+    "excess_median_ms": 0.7,
+    "excess_min_ms": 0.5,
+    "excess_max_ms": 3.1,
+    "handshakes": 5
+  }
+}

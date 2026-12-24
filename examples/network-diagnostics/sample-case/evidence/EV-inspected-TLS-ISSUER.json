@@ -1,0 +1,32 @@
+{
+  "evidence_id": "EV-inspected-TLS-ISSUER",
+  "collection_time_utc": "2026-12-24T06:14:56Z",
+  "collector_id": "fmw-ednd-probe",
+  "collector_version": "0.1.0",
+  "workload": "Simulated streaming service",
+  "environment": "lab",
+  "source_context": "Same client and service, path through a buffering TLS inspection proxy 2 ms away",
+  "target": "service.contoso.example:443 (10.9.0.10)",
+  "test_id": "TLS-ISSUER",
+  "expected_result": "Certificate issued by one of: Lab Public CA",
+  "observed_result": "Issuer: Lab Inspection CA",
+  "result_status": "Fail",
+  "authoritative_reference": "Microsoft Learn, Bypass TLS decryption for Microsoft 365 and Microsoft Copilot: https://learn.microsoft.com/microsoft-365/networking/network-intermediation",
+  "artifact_reference": "artifacts/inspected-probe.json",
+  "integrity_hash": "sha256:806a9d49a9de6ca537cf75a7684f6044eaa7dc68a34265483138c5698c0a36f5",
+  "sensitivity": "public",
+  "limitations": [
+    "Direct connections from this client at this time; a proxy the client is configured to use is not followed.",
+    "The issuer list is kept by hand: a public CA the service starts using also fails until it's added.",
+    "Shows whether TLS was re-signed, not which device did it."
+  ],
+  "data_origin": "simulated",
+  "measurements": {
+    "issuers": [
+      "Lab Inspection CA"
+    ],
+    "tls_versions": [
+      "TLSv1.3"
+    ]
+  }
+}

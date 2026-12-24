@@ -1,0 +1,19 @@
+{
+  "finding_id": "FN-004",
+  "finding_statement": "Which product re-signed TLS on the inspected path isn't established.",
+  "claim_type": "cause",
+  "confidence_level": "C0",
+  "supporting_evidence": [
+    "EV-inspected-TLS-ISSUER"
+  ],
+  "conflicting_evidence": [],
+  "requirement_reference": "Microsoft Learn, Bypass TLS decryption for Microsoft 365 and Microsoft Copilot: https://learn.microsoft.com/microsoft-365/networking/network-intermediation",
+  "alternative_explanations": [
+    "Any device whose CA the client trusts could have done it."
+  ],
+  "recommended_validation": [
+    "Ask the owner of the CA named in the artifact which devices it signs for."
+  ],
+  "recommended_action": "None until the device is identified.",
+  "reviewer_status": "Pending"
+}
