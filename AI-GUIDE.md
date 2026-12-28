@@ -656,7 +656,7 @@ For a chat assistant, give it [this page's address](https://whalermike.github.io
 
 - **[llms.txt](https://whalermike.github.io/modernization-workbook/llms.txt):** an index of every page, in the [llms.txt](https://llmstxt.org/) format. It lists this guide first.
 - **A Markdown copy of each page:** the page's address with `.md` in place of `.html`. This guide's copy is [using-fmw-with-ai.md](https://whalermike.github.io/modernization-workbook/using-fmw-with-ai.md).
-- **llms-full:** each book and section as one Markdown file, every page in it headed by its address. llms.txt links each one.
+- **llms-full:** each book and section as one Markdown file, every page in it headed by its address. Each book is one file; a section larger than about 150,000 tokens, such as the training paths, is in numbered parts, split between pages so each part fits a tool that reads 200,000 tokens at once; its own file lists the parts. llms.txt links each one.
 - **[Knowledge pack](https://whalermike.github.io/modernization-workbook/downloads/fmw-knowledge-pack.zip):** the full-text files as .txt, llms.txt, this guide and a README, to load into an AI tool your organization approves.
 - **[`data/ai/corpus-map.yml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/ai/corpus-map.yml):** where each kind of question starts, as repository paths.
 - **[`data/ai/test-questions.yml`](https://github.com/WhalerMike/modernization-workbook/blob/main/data/ai/test-questions.yml):** the reasoning test below, with the pages a good answer draws on and the scoring elements that apply.

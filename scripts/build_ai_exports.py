@@ -11,7 +11,9 @@ in the site folder whose .md or .qmd source is in the repository) it writes:
   llms.txt                        an index of every page, in the llms.txt format
                                   (https://llmstxt.org/), grouped by book and type
   llms-full/<area>.md             each book, the guides, the training paths and so
-                                  on as one file, every page headed by its address
+                                  on as one file, every page headed by its address;
+                                  an area other than a book over MAX_TOKENS is in parts,
+                                  llms-full/<area>-1.md and on, and <area>.md lists them
   downloads/fmw-knowledge-pack.zip  AI-GUIDE.md, llms.txt, the full-text files as .txt
                                   and a README, to load into a reader's own approved AI tool
 
@@ -26,6 +28,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import io
+import os
 import re
 import shutil
 import subprocess
@@ -47,6 +50,12 @@ CREDIT = (f"*{SITE_TITLE}*, by Michael F. Stratton, https://whalermike.github.io
 # Generated listings, too long and too repetitive to help in a full-text file. Each
 # still gets its own .md page and its line in llms.txt, under Optional.
 OPTIONAL = {"docs/reference/learn-coverage.md", "docs/about/archive.md"}
+# The most a full-text file holds, in estimated tokens (characters / 4). An area larger than
+# this, such as the training paths, is published in parts, each small enough for a tool with
+# a 200,000-token context to read whole beside AI-GUIDE.md and a question. Absolute links
+# tokenize densely, so the estimate runs low and the margin is deliberate. A topic book is
+# always one file, whatever its size: it is read as a whole, and the largest is about 235k.
+MAX_TOKENS = 150_000
 # How an AI tool should reason with the workbook. The page includes AI-GUIDE.md from the
 # repository root; llms.txt names it first and the knowledge pack carries it.
 GUIDE = "using-fmw-with-ai.qmd"
@@ -244,6 +253,88 @@ def page_markdown(p: Page, base_url: str) -> str:
     return f"# {p.title}\n\n{head}\n{body}"
 
 
+@dataclass
+class Part:
+    """One full-text file: a whole area, or one part of an area too large for one file."""
+    key: str                    # llms-full/<key>.md on the site, full/<key>.txt in the pack
+    title: str
+    pages: list[Page]
+    covers: list[str]           # the titles of what it holds: training paths, chapters, pages
+    text: str = ""
+
+    @property
+    def size(self) -> int:
+        return tokens(self.text)
+
+
+Unit = tuple[str, list[Page]]   # a title and the pages it groups
+
+
+def units_of(area: Area, sizes: dict[str, int], limit: int) -> list[Unit]:
+    """An area's pages in reading order, grouped so that a split keeps related pages together.
+
+    A unit is a folder directly under the area's own folder (a training path, a developer
+    workbook's subfolder, the presentations under About) or a single page. A folder with no
+    landing page to name it, or larger than the limit by itself, is broken into its pages."""
+    dirs = [Path(p.source).parent.as_posix() for p in area.pages]
+    root = os.path.commonpath(dirs) if dirs else ""
+    root = "" if root in (".", "") else Path(root).as_posix() + "/"
+    groups: dict[str, list[Page]] = {}
+    for p in area.pages:
+        groups.setdefault(p.source[len(root):].split("/", 1)[0], []).append(p)
+    units: list[Unit] = []
+    for name, pages in groups.items():
+        landing = next((p for p in pages if p.source.endswith(("/index.md", "/index.qmd"))), None)
+        if len(pages) == 1:
+            units.append((pages[0].title, pages))
+        elif landing is None or sum(sizes[p.source] for p in pages) > limit:
+            units += [(p.title, [p]) for p in pages]
+        else:
+            units.append((landing.title, pages))
+    return units
+
+
+def plan_parts(area: Area, sizes: dict[str, int], limit: int = 0) -> list[list[Unit]]:
+    """Split an area into the fewest parts that fit the limit, keeping the units in order.
+
+    Parts break only between units, so a training path or a page is never cut; a single
+    page larger than the limit is a part by itself. Of the splits with the fewest parts, the
+    one whose largest part is smallest wins, so the parts come out about the same size. An
+    area within the limit is one part."""
+    limit = limit or MAX_TOKENS
+    units = units_of(area, sizes, limit)
+    weights = [sum(sizes[p.source] for p in pages) for _, pages in units]
+    if sum(weights) <= limit:
+        return [units]
+    n = len(units)
+    # best[i]: (parts, largest part, start of the last part) for the first i units.
+    best: list[tuple[int, int, int]] = [(0, 0, 0)] + [(n + 1, 0, 0)] * n
+    for i in range(1, n + 1):
+        size = 0
+        for j in range(i - 1, -1, -1):          # the last part holds units j .. i-1
+            size += weights[j]
+            if size > limit and j < i - 1:
+                break
+            count, largest, _ = best[j]
+            cand = (count + 1, max(largest, size), j)
+            if cand[:2] < best[i][:2]:
+                best[i] = cand
+    parts: list[list[Unit]] = []
+    i = n
+    while i:
+        j = best[i][2]
+        parts.insert(0, units[j:i])
+        i = j
+    return parts
+
+
+def covers_text(covers: list[str]) -> str:
+    """What a part holds, short enough for one line of llms.txt."""
+    if len(covers) <= 3:
+        return "; ".join(covers)
+    return f"{covers[0]} to {covers[-1]}"
+
+
 def short(text: str, limit: int = 160) -> str:
     """A description cut at a word boundary, for the llms.txt index."""
     if len(text) <= limit:
@@ -266,20 +357,30 @@ def guide_lines(areas: list[Area], base_url: str) -> list[str]:
             "and verify consequential claims against the primary sources the pages cite.", ""]
 
 
-def llms_txt(areas: list[Area], base_url: str, built: str, full_sizes: dict[str, int]) -> str:
+def llms_txt(areas: list[Area], base_url: str, built: str, parts: dict[str, list[Part]]) -> str:
     out = [f"# {SITE_TITLE}", "", f"> {SUMMARY}", ""] + guide_lines(areas, base_url) + [
            "An independent technical workbook by one author. It is not an official U.S. government website "
            "and is not reviewed or endorsed by any federal agency. Recommendations say what a step supports; "
            "only an assessor or authorizing official decides that a control is satisfied.", "",
            f"Content license: CC BY-NC-ND 4.0; credit it as {CREDIT} Code in examples/ is MIT.", "",
            "Each link below is a Markdown copy of one page; the page itself is the same address ending in .html. "
-           "The Full text section has each book and section as one file, every page in it headed by its address, "
-           f"and {PACK_NAME} has all of them to load into your own approved AI tool. Built {built}.", "",
+           "The Full text section has each book and section as one file, every page in it headed by its address; "
+           f"each book is one file, and a section larger than about {MAX_TOKENS // 1000}k tokens is in parts, split between pages, "
+           f"and its own file lists them. {PACK_NAME} has all of them to load into your own approved AI tool. "
+           f"Built {built}.", "",
            "## Full text", ""]
     for a in areas:
-        out.append(f"- [{a.title}]({base_url}llms-full/{a.key}.md): "
-                   f"{len([p for p in a.pages if p.source not in OPTIONAL])} pages, "
-                   f"about {full_sizes[a.key] // 1000:,}k tokens")
+        ps = parts[a.key]
+        pages = sum(len(x.pages) for x in ps)
+        total = sum(x.size for x in ps)
+        if len(ps) == 1:
+            out.append(f"- [{a.title}]({base_url}llms-full/{a.key}.md): {pages} pages, about {total // 1000:,}k tokens")
+            continue
+        out.append(f"- [{a.title}]({base_url}llms-full/{a.key}.md): {pages} pages in {len(ps)} parts, "
+                   f"about {total // 1000:,}k tokens")
+        for i, x in enumerate(ps, 1):
+            out.append(f"  - [Part {i} of {len(ps)}]({base_url}llms-full/{x.key}.md): {len(x.pages)} pages, "
+                       f"about {x.size // 1000:,}k tokens: {covers_text(x.covers)}")
     out.append(f"- [Knowledge pack]({base_url}downloads/{PACK_NAME}): every full-text file as .txt, with a README")
     optional = []
     for a in areas:
@@ -292,9 +393,10 @@ def llms_txt(areas: list[Area], base_url: str, built: str, full_sizes: dict[str,
     return "\n".join(out) + "\n"
 
 
-def pack_readme(areas: list[Area], base_url: str, built: str, commit: str, sizes: dict[str, int]) -> str:
-    rows = "\n".join(f"  full/{a.key}.txt  {a.title} (about {sizes[a.key] // 1000:,}k tokens)" for a in areas)
-    low, high = min(sizes.values()) // 1000, max(sizes.values()) // 1000
+def pack_readme(parts: list[Part], base_url: str, built: str, commit: str) -> str:
+    rows = "\n".join(f"  full/{x.key}.txt  {x.title} (about {x.size // 1000:,}k tokens)" for x in parts)
+    sizes = [x.size for x in parts]
+    low, high = min(sizes) // 1000, max(sizes) // 1000
     return f"""{SITE_TITLE}: knowledge pack
 Built {built} from commit {commit} of {base_url}
 
@@ -303,7 +405,10 @@ What this is
   file per book or section, for a reader to load into an AI tool their
   organization already approves. Nothing in it is new: every page is on the
   site, and each page in these files starts with its title and its address, so
-  an answer can point back to the page.
+  an answer can point back to the page. Each book is one file. A section
+  larger than about {MAX_TOKENS // 1000}k tokens is in numbered parts (training-1.txt,
+  training-2.txt and so on), split between pages, so a tool can read each part
+  whole.
 
   It is a snapshot. The site changes; download the pack again for the current
   text, or check the page address an answer cites.
@@ -358,7 +463,51 @@ def git_commit() -> str:
         return "unknown"
 
 
-def build(site: Path, out: Path) -> dict[str, int]:
+def is_book(key: str) -> bool:
+    """A topic book's area (b07-pki), which is one full-text file whatever its size."""
+    return re.fullmatch(r"b\d\d-.+", key) is not None
+
+
+def full_text_parts(areas: list[Area], base_url: str, built: str, max_tokens: int = 0) -> dict[str, list[Part]]:
+    """Each area's full-text files: one, or numbered parts when the area is too large."""
+    out: dict[str, list[Part]] = {}
+    for a in areas:
+        shown = Area(a.key, a.title, a.rank, [p for p in a.pages if p.source not in OPTIONAL])
+        texts = {p.source: page_markdown(p, base_url) for p in shown.pages}
+        sizes = {k: tokens(v) for k, v in texts.items()}
+        # A topic book is never split (MAX_TOKENS).
+        plan = [[(p.title, [p]) for p in shown.pages]] if is_book(a.key) else plan_parts(shown, sizes, max_tokens)
+        out[a.key] = []
+        for i, units in enumerate(plan, 1):
+            pages = [p for _, ps in units for p in ps]
+            covers = [title for title, _ in units]
+            if len(plan) == 1:
+                key, title = a.key, a.title
+                head = f"# {a.title}\n\nFrom the {SITE_TITLE}, {base_url} (built {built}). {CREDIT}\n"
+            else:
+                key, title = f"{a.key}-{i}", f"{a.title}, part {i} of {len(plan)}"
+                head = (f"# {title}\n\nFrom the {SITE_TITLE}, {base_url} (built {built}). {CREDIT}\n\n"
+                        f"This part has {len(pages)} pages: {covers_text(covers)}. {a.title} is in {len(plan)} parts, "
+                        f"listed at {base_url}llms-full/{a.key}.md.\n")
+            text = "\n\n---\n\n".join([head] + [texts[p.source] for p in pages])
+            out[a.key].append(Part(key, title, pages, covers, text))
+    return out
+
+
+def parts_index(area: Area, parts: list[Part], base_url: str, built: str, limit: int = 0) -> str:
+    """The short file at an area's own address when the area is published in parts."""
+    lines = [f"# {area.title}", "", f"From the {SITE_TITLE}, {base_url} (built {built}). {CREDIT}", "",
+             f"{area.title} is larger than one file should be for an AI tool to read whole, so it is in "
+             f"{len(parts)} parts of at most about {(limit or MAX_TOKENS) // 1000}k tokens each, split between pages. "
+             "Load the parts your question needs; each page in them is headed by its address.", ""]
+    for i, x in enumerate(parts, 1):
+        lines.append(f"- [Part {i} of {len(parts)}]({base_url}llms-full/{x.key}.md): {len(x.pages)} pages, "
+                     f"about {x.size // 1000:,}k tokens")
+        lines += [f"  - {c}" for c in x.covers]
+    return "\n".join(lines) + "\n"
+
+
+def build(site: Path, out: Path, max_tokens: int = 0) -> dict[str, int]:
     base_url = site_url()
     built = dt.date.today().isoformat()
     pages = published_pages(site)
@@ -376,15 +525,17 @@ def build(site: Path, out: Path) -> dict[str, int]:
 
     full_dir = out / "llms-full"
     full_dir.mkdir(parents=True, exist_ok=True)
-    full_text: dict[str, str] = {}
+    parts = full_text_parts(areas, base_url, built, max_tokens)
     for a in areas:
-        parts = [f"# {a.title}\n\nFrom the {SITE_TITLE}, {base_url} (built {built}). {CREDIT}\n"]
-        parts += [page_markdown(p, base_url) for p in a.pages if p.source not in OPTIONAL]
-        full_text[a.key] = "\n\n---\n\n".join(parts)
-        (full_dir / f"{a.key}.md").write_text(full_text[a.key], encoding="utf-8", newline="\n")
-    sizes = {k: tokens(v) for k, v in full_text.items()}
+        for x in parts[a.key]:
+            (full_dir / f"{x.key}.md").write_text(x.text, encoding="utf-8", newline="\n")
+        if len(parts[a.key]) > 1:
+            # The area's own address lists its parts, so a link to the whole area still works.
+            (full_dir / f"{a.key}.md").write_text(parts_index(a, parts[a.key], base_url, built, max_tokens),
+                                                  encoding="utf-8", newline="\n")
+    files = [x for a in areas for x in parts[a.key]]
 
-    index = llms_txt(areas, base_url, built, sizes)
+    index = llms_txt(areas, base_url, built, parts)
     (out / "llms.txt").write_text(index, encoding="utf-8", newline="\n")
 
     downloads = out / "downloads"
@@ -396,15 +547,16 @@ def build(site: Path, out: Path) -> dict[str, int]:
             info = zipfile.ZipInfo(f"fmw-knowledge-pack/{name}", stamp)
             info.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(info, text.encode("utf-8"))
-        add("README.txt", pack_readme(areas, base_url, built, git_commit(), sizes))
+        add("README.txt", pack_readme(files, base_url, built, git_commit()))
         add("llms.txt", index)
         guide = REPO / GUIDE_FILE
         if guide.is_file():
             add(GUIDE_FILE, guide.read_text(encoding="utf-8"))
-        for a in areas:
-            add(f"full/{a.key}.txt", full_text[a.key])
+        for x in files:
+            add(f"full/{x.key}.txt", x.text)
     (downloads / PACK_NAME).write_bytes(buf.getvalue())
-    return {"pages": len(pages), "areas": len(areas), "tokens": sum(sizes.values()),
+    return {"pages": len(pages), "areas": len(areas), "files": len(files), "largest": max(x.size for x in files),
+            "tokens": sum(x.size for x in files),
             "llms_bytes": len(index.encode("utf-8")), "pack_bytes": len(buf.getvalue())}
 
 
@@ -423,7 +575,8 @@ def main(argv: list[str] | None = None) -> int:
     finally:
         if tmp:
             shutil.rmtree(tmp, ignore_errors=True)
-    print(f"build_ai_exports: {stats['pages']} pages in {stats['areas']} full-text files "
+    print(f"build_ai_exports: {stats['pages']} pages in {stats['areas']} areas, {stats['files']} full-text files "
+          f"(largest about {stats['largest'] // 1000:,}k tokens) "
           f"(about {stats['tokens'] // 1000:,}k tokens); llms.txt {stats['llms_bytes'] // 1024} KB; "
           f"{PACK_NAME} {stats['pack_bytes'] // 1024} KB" + (" (check only, nothing written)" if tmp else ""))
     return 0

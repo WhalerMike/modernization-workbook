@@ -143,5 +143,103 @@ class Build(unittest.TestCase):
             self.assertEqual(pages, {"index.html": "docs/new-look/index.md"})
 
 
+def page(source: str, title: str = "") -> "ex.Page":
+    return ex.Page(source, source.rsplit(".", 1)[0] + ".html", title or source, "")
+
+
+class Parts(unittest.TestCase):
+    """An area larger than the limit is split between units, into the fewest parts."""
+
+    def area(self, sources: list[str], key: str = "training") -> "ex.Area":
+        return ex.Area(key, "Training paths", (4,), [page(s) for s in sources])
+
+    def test_small_area_is_one_part(self):
+        a = self.area(["docs/training/index.md", "docs/training/labs.md"])
+        plan = ex.plan_parts(a, {p.source: 10 for p in a.pages}, limit=100)
+        self.assertEqual(len(plan), 1)
+
+    def test_folders_with_a_landing_page_stay_together(self):
+        a = self.area(["docs/training/index.md",
+                       "docs/training/pki/index.md", "docs/training/pki/01-a.md", "docs/training/pki/02-b.md",
+                       "docs/training/ddi/index.md", "docs/training/ddi/01-a.md"])
+        units = ex.units_of(a, {p.source: 10 for p in a.pages}, limit=100)
+        self.assertEqual([len(ps) for _, ps in units], [1, 3, 2])
+        self.assertEqual(units[1][0], "docs/training/pki/index.md")    # named by its landing page
+
+    def test_folder_without_a_landing_page_or_over_the_limit_is_split_into_pages(self):
+        a = self.area(["docs/about/a.md", "docs/about/b.md", "docs/topics/index.md", "docs/topics/x.md"], "about")
+        units = ex.units_of(a, {p.source: 10 for p in a.pages}, limit=100)
+        self.assertEqual([len(ps) for _, ps in units], [1, 1, 2])
+        units = ex.units_of(a, {p.source: 60 for p in a.pages}, limit=100)
+        self.assertEqual([len(ps) for _, ps in units], [1, 1, 1, 1])
+
+    def test_fewest_parts_each_within_the_limit_in_order(self):
+        sources = [f"docs/books/b02-identity/{i:02d}-c.md" for i in range(1, 9)]
+        a = self.area(sources, "b02-identity")
+        sizes = dict(zip(sources, [40, 40, 20, 50, 50, 30, 30, 40]))
+        plan = ex.plan_parts(a, sizes, limit=100)
+        # 300 in all: 40+40+20, 50+50, 30+30+40 is the only way into three.
+        self.assertEqual([len(part) for part in plan], [3, 2, 3])
+        self.assertEqual([p.source for part in plan for _, ps in part for p in ps], sources)
+        for part in plan:
+            self.assertLessEqual(sum(sizes[p.source] for _, ps in part for p in ps), 100)
+
+    def test_a_page_over_the_limit_is_a_part_by_itself(self):
+        sources = ["docs/reference/a.md", "docs/reference/b.md", "docs/reference/c.md"]
+        plan = ex.plan_parts(self.area(sources, "reference"), dict(zip(sources, [20, 250, 20])), limit=100)
+        self.assertEqual([[p.source for _, ps in part for p in ps] for part in plan],
+                         [[sources[0]], [sources[1]], [sources[2]]])
+
+    @staticmethod
+    def stand_in(site: Path, sources: list[str]) -> None:
+        for src in sources:
+            html = site / (src[:-3] + ".html")
+            html.parent.mkdir(parents=True, exist_ok=True)
+            html.write_text("<html></html>", encoding="utf-8")
+
+    def test_build_writes_parts_an_index_at_the_area_address_and_pack_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            sources = sorted(p.relative_to(ex.REPO).as_posix()
+                             for p in (ex.REPO / "docs/books/guides").glob("*.md"))[:4]
+            self.stand_in(site, sources)
+            stats = ex.build(site, site, max_tokens=8_000)
+            self.assertGreater(stats["files"], stats["areas"])
+            full = site / "llms-full"
+            parts = sorted(full.glob("guides-*.md"))
+            self.assertGreater(len(parts), 1)
+            index = (full / "guides.md").read_text(encoding="utf-8")
+            self.assertIn(f"in {len(parts)} parts", index)
+            self.assertIn("llms-full/guides-1.md", index)
+            # Every page is in exactly one part, each headed by its address.
+            text = "".join(p.read_text(encoding="utf-8") for p in parts)
+            for src in sources:
+                self.assertEqual(text.count(f"Source: {ex.site_url()}{src[:-3]}.html\n"), 1, src)
+            llms = (site / "llms.txt").read_text(encoding="utf-8")
+            self.assertIn(f"pages in {len(parts)} parts", llms)
+            self.assertIn(f"  - [Part 1 of {len(parts)}](", llms)
+            with zipfile.ZipFile(site / "downloads" / ex.PACK_NAME) as z:
+                names = set(z.namelist())
+                readme = z.read("fmw-knowledge-pack/README.txt").decode("utf-8")
+            self.assertIn("fmw-knowledge-pack/full/guides-1.txt", names)
+            self.assertNotIn("fmw-knowledge-pack/full/guides.txt", names)
+            self.assertIn("full/guides-1.txt", readme)
+
+    def test_a_book_is_one_file_whatever_its_size(self):
+        self.assertTrue(ex.is_book("b02-identity"))
+        self.assertFalse(ex.is_book("guides"))
+        self.assertFalse(ex.is_book("workbook-privileged-access"))
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            sources = ["docs/books/b07-pki/index.md"] + sorted(
+                p.relative_to(ex.REPO).as_posix() for p in (ex.REPO / "docs/books/b07-pki").glob("0[1-3]-*.md"))
+            self.stand_in(site, sources)
+            stats = ex.build(site, site, max_tokens=8_000)
+            self.assertEqual(stats["files"], stats["areas"])
+            self.assertEqual(list((site / "llms-full").glob("b07-pki-*.md")), [])
+            text = (site / "llms-full/b07-pki.md").read_text(encoding="utf-8")
+            for src in sources:
+                self.assertIn(f"Source: {ex.site_url()}{src[:-3]}.html\n", text)
+
 if __name__ == "__main__":
     unittest.main()
