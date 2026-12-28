@@ -167,7 +167,7 @@ jobs:
 
       - name: Build the exports for AI tools
         # llms.txt, a Markdown copy of every page beside its .html, llms-full/<area>.md
-        # (each book or section as one file, or in parts past 150k tokens) and downloads/fmw-knowledge-pack.zip,
+        # (each book or section as one file; a section past 150k tokens in parts) and downloads/fmw-knowledge-pack.zip,
         # linked from the Downloads page.
         run: python3 scripts/build_ai_exports.py --site _site-newlook
 

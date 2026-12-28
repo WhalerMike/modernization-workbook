@@ -190,23 +190,27 @@ class Parts(unittest.TestCase):
         self.assertEqual([[p.source for _, ps in part for p in ps] for part in plan],
                          [[sources[0]], [sources[1]], [sources[2]]])
 
+    @staticmethod
+    def stand_in(site: Path, sources: list[str]) -> None:
+        for src in sources:
+            html = site / (src[:-3] + ".html")
+            html.parent.mkdir(parents=True, exist_ok=True)
+            html.write_text("<html></html>", encoding="utf-8")
+
     def test_build_writes_parts_an_index_at_the_area_address_and_pack_files(self):
         with tempfile.TemporaryDirectory() as tmp:
             site = Path(tmp)
-            sources = ["docs/books/b07-pki/index.md"] + sorted(
-                p.relative_to(ex.REPO).as_posix() for p in (ex.REPO / "docs/books/b07-pki").glob("0[1-3]-*.md"))
-            for src in sources:
-                html = site / (src[:-3] + ".html")
-                html.parent.mkdir(parents=True, exist_ok=True)
-                html.write_text("<html></html>", encoding="utf-8")
+            sources = sorted(p.relative_to(ex.REPO).as_posix()
+                             for p in (ex.REPO / "docs/books/guides").glob("*.md"))[:4]
+            self.stand_in(site, sources)
             stats = ex.build(site, site, max_tokens=8_000)
             self.assertGreater(stats["files"], stats["areas"])
             full = site / "llms-full"
-            parts = sorted(full.glob("b07-pki-*.md"))
+            parts = sorted(full.glob("guides-*.md"))
             self.assertGreater(len(parts), 1)
-            index = (full / "b07-pki.md").read_text(encoding="utf-8")
+            index = (full / "guides.md").read_text(encoding="utf-8")
             self.assertIn(f"in {len(parts)} parts", index)
-            self.assertIn("llms-full/b07-pki-1.md", index)
+            self.assertIn("llms-full/guides-1.md", index)
             # Every page is in exactly one part, each headed by its address.
             text = "".join(p.read_text(encoding="utf-8") for p in parts)
             for src in sources:
@@ -217,10 +221,25 @@ class Parts(unittest.TestCase):
             with zipfile.ZipFile(site / "downloads" / ex.PACK_NAME) as z:
                 names = set(z.namelist())
                 readme = z.read("fmw-knowledge-pack/README.txt").decode("utf-8")
-            self.assertIn("fmw-knowledge-pack/full/b07-pki-1.txt", names)
-            self.assertNotIn("fmw-knowledge-pack/full/b07-pki.txt", names)
-            self.assertIn("full/b07-pki-1.txt", readme)
+            self.assertIn("fmw-knowledge-pack/full/guides-1.txt", names)
+            self.assertNotIn("fmw-knowledge-pack/full/guides.txt", names)
+            self.assertIn("full/guides-1.txt", readme)
 
+    def test_a_book_is_one_file_whatever_its_size(self):
+        self.assertTrue(ex.is_book("b02-identity"))
+        self.assertFalse(ex.is_book("guides"))
+        self.assertFalse(ex.is_book("workbook-privileged-access"))
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            sources = ["docs/books/b07-pki/index.md"] + sorted(
+                p.relative_to(ex.REPO).as_posix() for p in (ex.REPO / "docs/books/b07-pki").glob("0[1-3]-*.md"))
+            self.stand_in(site, sources)
+            stats = ex.build(site, site, max_tokens=8_000)
+            self.assertEqual(stats["files"], stats["areas"])
+            self.assertEqual(list((site / "llms-full").glob("b07-pki-*.md")), [])
+            text = (site / "llms-full/b07-pki.md").read_text(encoding="utf-8")
+            for src in sources:
+                self.assertIn(f"Source: {ex.site_url()}{src[:-3]}.html\n", text)
 
 if __name__ == "__main__":
     unittest.main()

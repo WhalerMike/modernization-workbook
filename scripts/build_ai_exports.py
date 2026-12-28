@@ -12,7 +12,7 @@ in the site folder whose .md or .qmd source is in the repository) it writes:
                                   (https://llmstxt.org/), grouped by book and type
   llms-full/<area>.md             each book, the guides, the training paths and so
                                   on as one file, every page headed by its address;
-                                  an area over MAX_TOKENS is in parts,
+                                  an area other than a book over MAX_TOKENS is in parts,
                                   llms-full/<area>-1.md and on, and <area>.md lists them
   downloads/fmw-knowledge-pack.zip  AI-GUIDE.md, llms.txt, the full-text files as .txt
                                   and a README, to load into a reader's own approved AI tool
@@ -53,7 +53,8 @@ OPTIONAL = {"docs/reference/learn-coverage.md", "docs/about/archive.md"}
 # The most a full-text file holds, in estimated tokens (characters / 4). An area larger than
 # this, such as the training paths, is published in parts, each small enough for a tool with
 # a 200,000-token context to read whole beside AI-GUIDE.md and a question. Absolute links
-# tokenize densely, so the estimate runs low and the margin is deliberate.
+# tokenize densely, so the estimate runs low and the margin is deliberate. A topic book is
+# always one file, whatever its size: it is read as a whole, and the largest is about 235k.
 MAX_TOKENS = 150_000
 # How an AI tool should reason with the workbook. The page includes AI-GUIDE.md from the
 # repository root; llms.txt names it first and the knowledge pack carries it.
@@ -364,7 +365,7 @@ def llms_txt(areas: list[Area], base_url: str, built: str, parts: dict[str, list
            f"Content license: CC BY-NC-ND 4.0; credit it as {CREDIT} Code in examples/ is MIT.", "",
            "Each link below is a Markdown copy of one page; the page itself is the same address ending in .html. "
            "The Full text section has each book and section as one file, every page in it headed by its address; "
-           f"a book or section larger than about {MAX_TOKENS // 1000}k tokens is in parts, split between pages, "
+           f"each book is one file, and a section larger than about {MAX_TOKENS // 1000}k tokens is in parts, split between pages, "
            f"and its own file lists them. {PACK_NAME} has all of them to load into your own approved AI tool. "
            f"Built {built}.", "",
            "## Full text", ""]
@@ -404,9 +405,10 @@ What this is
   file per book or section, for a reader to load into an AI tool their
   organization already approves. Nothing in it is new: every page is on the
   site, and each page in these files starts with its title and its address, so
-  an answer can point back to the page. A book or section larger than about
-  {MAX_TOKENS // 1000}k tokens is in numbered parts (training-1.txt, training-2.txt
-  and so on), split between pages, so a tool can read each part whole.
+  an answer can point back to the page. Each book is one file. A section
+  larger than about {MAX_TOKENS // 1000}k tokens is in numbered parts (training-1.txt,
+  training-2.txt and so on), split between pages, so a tool can read each part
+  whole.
 
   It is a snapshot. The site changes; download the pack again for the current
   text, or check the page address an answer cites.
@@ -461,13 +463,20 @@ def git_commit() -> str:
         return "unknown"
 
 
+def is_book(key: str) -> bool:
+    """A topic book's area (b07-pki), which is one full-text file whatever its size."""
+    return re.fullmatch(r"b\d\d-.+", key) is not None
+
+
 def full_text_parts(areas: list[Area], base_url: str, built: str, max_tokens: int = 0) -> dict[str, list[Part]]:
     """Each area's full-text files: one, or numbered parts when the area is too large."""
     out: dict[str, list[Part]] = {}
     for a in areas:
         shown = Area(a.key, a.title, a.rank, [p for p in a.pages if p.source not in OPTIONAL])
         texts = {p.source: page_markdown(p, base_url) for p in shown.pages}
-        plan = plan_parts(shown, {k: tokens(v) for k, v in texts.items()}, max_tokens)
+        sizes = {k: tokens(v) for k, v in texts.items()}
+        # A topic book is never split (MAX_TOKENS).
+        plan = [[(p.title, [p]) for p in shown.pages]] if is_book(a.key) else plan_parts(shown, sizes, max_tokens)
         out[a.key] = []
         for i, units in enumerate(plan, 1):
             pages = [p for _, ps in units for p in ps]
