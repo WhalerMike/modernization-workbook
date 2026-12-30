@@ -288,7 +288,7 @@ format:
   <div class="mw-inner">
     <p class="section-label">How Every Book Works</p>
     <h2 class="section-title">One question. Four parts. Every claim sourced.</h2>
-    <p class="section-body">Each book takes one modernization topic and answers the same four questions in order. Every external fact is checked against a primary source (Microsoft Learn, NIST, OMB, CISA, FedRAMP, the IETF) and footnoted, the diagrams share one house style, and each book comes with a Word edition and a 15-minute presentation.</p>
+    <p class="section-body">Each book takes one modernization topic and answers the same four questions in order. Every external fact is checked against a primary source (Microsoft Learn, NIST, OMB, CISA, FedRAMP, the IETF) and footnoted, every figure is checked against its chapter, and each book comes with a Word edition and a 15-minute presentation.</p>
     <div class="pillars">
       <div class="pillar">
         <div class="pillar-label">Why</div>
