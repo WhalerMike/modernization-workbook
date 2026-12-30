@@ -41,6 +41,8 @@ project:
     - "docs/new-look/catalog.json"
     - "docs/new-look/*.js"
     - "newlook/*.js"
+    # Keep the original diagram addresses after the book's artwork was replaced.
+    - "docs/images/diagrams/b01-transformation-arc/svg/*.svg"
 
 website:
   # Replaces.

@@ -129,6 +129,15 @@ class Primary(unittest.TestCase):
         self.assertFalse([l for l in lines if assemble.index_piece(l)])
         self.assertFalse([a for a in lines if assemble.hashed_lib(a)])
 
+    def test_published_book_diagrams_are_site_resources(self) -> None:
+        prefix = "docs/images/diagrams/b01-transformation-arc/svg/"
+        baseline = [p for p in assemble.read_baseline(REPO / "data/site-addresses.txt")
+                    if p.startswith(prefix) and p.endswith(".svg")]
+        self.assertTrue(baseline)
+        resources = {p.relative_to(REPO).as_posix()
+                     for pattern in self.cfg["project"]["resources"] for p in REPO.glob(pattern) if p.is_file()}
+        self.assertFalse(set(baseline) - resources)
+
     def test_hashed_search_files_are_index_pieces(self) -> None:
         # The deploy for #929 failed on pagefind.en_<hash>.pf_meta: its name changes every build.
         self.assertTrue(assemble.index_piece("pagefind/pagefind.en_98f66a3546.pf_meta"))
