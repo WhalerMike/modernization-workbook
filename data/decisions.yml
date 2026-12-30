@@ -98,9 +98,9 @@
 - id: WD-006
   date: 2026-10-18
   question: How are figures produced?
-  options: [Keep the AI-generated or dark-themed rasters, Redraw from text sources in one house style]
-  choice: Figures are drawn from YAML sources by one shared renderer on a white background, at most 800 px wide, each with a caption and alt text. Word bundles embed the PNG versions.
-  rationale: The old rasters had unreadable text, vendor logos and factual errors such as wrong dates and labels.
+  options: [Keep the AI-generated or dark-themed rasters, Redraw from text sources in one house style, Allow an AI-generated image after its words and arrows are checked against the chapter and corrected]
+  choice: Figures are drawn from YAML sources by one shared renderer on a white background, at most 800 px wide, each with a caption and alt text. Word bundles embed the PNG versions. An AI-generated image may replace a drawn figure once its words, labels and arrows are checked against the chapter and corrected; it carries a caption and full alt text, and the drawn version stays in the repository. Book 01 is the first to use them.
+  rationale: The old rasters had unreadable text, vendor logos and factual errors such as wrong dates and labels. Corrected images keep the detail and visual quality readers prefer without those errors.
   basis: workbook-design
   sources: []
   pages: [docs/images/diagrams/README.md, scripts/diagrams/render.py]

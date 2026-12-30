@@ -28,7 +28,7 @@ The structural move the whole program turns on and the five principles that foll
 
 This chapter sequences Chapters 03 to 08 as an **illustrative forty-eight-week program** (steady state follows from week 49) with five parallel workstreams (identity, policy, services, compute, access) and six named gates, G0 to G5. The week numbers are a sequencing model, not a commitment: large federal estates typically run multi-year. The roadmap lives in the authoritative repository, and every gate criterion can be evaluated mechanically.
 
-![The seven phases of the roadmap and the six gates between them.](../../images/diagrams/b01-transformation-arc/svg/ch12-phase-gates.svg){#fig-ch12-phase-gates fig-alt="Seven stacked phase boxes joined by arrows labeled with gates. Phase 0, Pre-flight, weeks 1 to 4, slate: platform host, assessment, repository; gate G0 Ready to Plan. Phase 1, Foundation, weeks 5 to 8, blue: groups, administrative units, Conditional Access baseline, HR feed; gate G1 Foundation Complete. Phase 2, Pilot division, weeks 9 to 16, blue: the whole pattern on one division; gate G2 Pilot Clean. Phase 3, General rollout, weeks 17 to 36, blue: division by division, two or three at a time; gate G3 Rollout Complete. Phase 4, Legacy retirement, weeks 37 to 44, amber: GPOs, OU groups, DNS, DHCP, AD CS logon, SPNs; gate G4 Legacy Quiet. Phase 5, AD DS retirement, weeks 45 to 48, red: or a documented Kerberos island with an end date; gate G5 AD Retired. Phase 6, Steady state, week 49 on, green: assess, plan and check drift on a cadence."}
+![The seven phases of the roadmap and the six gates between them.](../../images/diagrams/b01-transformation-arc/art/ch12-phase-gates.png){#fig-ch12-phase-gates fig-alt="Seven phases from left to right, each with its weeks: 0, pre-flight, weeks 1 to 4; 1, foundation, weeks 5 to 8; 2, pilot division, weeks 9 to 16; 3, general rollout, weeks 17 to 36; 4, legacy retirement, weeks 37 to 44; 5, AD DS retirement, weeks 45 to 48; and 6, steady state, from week 49. Arrows lead from phases 0 to 5 down to gates G0 Ready to Plan, G1 Foundation Complete, G2 Pilot Clean, G3 Rollout Complete, G4 Legacy Quiet and G5 AD Retired. Five workstreams (identity, policy, services, compute and access) run through every phase. A gate that fails halts the program, and the next phase stays closed until a retest passes."}
 
 Two properties define the program:
 
@@ -162,6 +162,8 @@ Rollback triggers are thresholds, not judgment calls. The values are the agency'
 | SLA breach on a priority-one finding | Any | Notify steward and sponsor |
 
 Pilots exist to catch problems before they become rollbacks.
+
+![A gate opens on evidence, and a wave that misses its criteria is fixed, halted or rolled back.](../../images/diagrams/b01-transformation-arc/art/ch12-wave-gate.png){#fig-ch12-wave-gate fig-alt="A wave starts from a known prior state and moves through three steps: check entry criteria, execute the scoped wave, and verify the after-state and evidence. A gate decision then has four results: pass, advance to the next wave; drift, remediate and reverify; halt, freeze and review; or rollback, restore the prior state by a dashed line back to the start."}
 
 | Gate | Authority | Backup |
 |---|---|---|
