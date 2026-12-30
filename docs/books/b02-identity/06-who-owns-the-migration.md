@@ -190,6 +190,8 @@ The program-built discovery is read-only and PowerShell-first, using the same Ac
 
 The program's import adapters (the `FMPImportAdapters` PowerShell module, specified in FMP_182) take a report that an operator or another tool has already exported and normalize it into the program's assessment schema. The design is deliberately file-based. Each importer reads a report from `-ReportPath` and writes normalized JSON to `-OutputPath`, and the module never calls a live API. That keeps ingestion read-only, credential-free and auditable inside the agency's boundary.
 
+![What Microsoft provides, what the program provides, and the exported reports and data between them.](../../images/diagrams/b02-identity/art/ch06-technology-and-program.png){#fig-ch06-technology-and-program fig-alt="Three columns. Left, Microsoft-provided technology: Entra ID, Entra Connect and Cloud Sync, Microsoft Graph, Conditional Access, Privileged Identity Management, Intune, and native logs and assessment tools. Center, the integration seam of exported reports and data: tools supply capabilities and data to the program, and the program supplies governance and direction. Right, the modernization program: attribute model, dependency inventory, data normalization, migration sequencing, approval gates, drift detection, integration contracts and evidence packaging."}
+
 | Function | Consumes | Produces |
 |---|---|---|
 | `Import-FMPAzureMigrateReport` | Azure Migrate assessment export | Computer inventory |

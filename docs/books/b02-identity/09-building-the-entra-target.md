@@ -178,6 +178,8 @@ Entra ID has no AdminSDHolder. The nearest controls are Privileged Identity Mana
 
 ## The Entra ID identity architecture
 
+![The target in one view: authoritative data feeds Entra ID, Conditional Access decides each sign-in, and telemetry becomes evidence.](../../images/diagrams/b02-identity/art/ch09-target-overview.png){#fig-ch09-target-overview fig-alt="Left, authoritative identity data from HR, contractor and personnel security systems feeds Microsoft Entra ID and, during coexistence, on-premises Active Directory, which synchronizes scoped identities to Entra ID through Cloud Sync or Connect Sync. Center, Entra ID holds identities, dynamic groups, administrative units, and roles and governance. Its signals feed Conditional Access, evaluated at each sign-in, which allows, limits or blocks access to applications and resources. Right, Privileged Identity Management and workload identities, with managed service accounts only on documented Kerberos islands. Below, telemetry flows to a SIEM and on to identity governance."}
+
 ### The object model
 
 Entra ID is a flat, attribute-driven directory, where Active Directory is hierarchical and container-based. These object types make up the target architecture.
@@ -331,6 +333,8 @@ Never run two Connect Sync servers in active (non-staging) mode against the same
 :::
 
 ### Choosing the sign-in method
+
+![How a user and an application reach a sign-in: the identity model, what the application needs, the policy, and the result.](../../images/diagrams/b02-identity/art/ch09-sync-and-sign-in.png){#fig-ch09-sync-and-sign-in fig-alt="Five columns. 1, identify the user population and the application dependency. 2, determine the identity model: a synchronized coexistence user who signs in by password hash sync, or a cloud-managed user. 3, evaluate the application: token capable, the preferred state, or dependent on Kerberos, reached by application proxy with constrained delegation or by Entra Private Access. 4, validate attributes and apply policy, since synchronization grants no cloud access by itself. 5, the result: access granted, time-bound, monitored, or denied. Below, a staged transition: assess, design, pilot, expand, optimize."}
 
 The sign-in method decides where passwords are validated. Microsoft's comparison and the workbook's recommendation:[^c09-choose-authn]
 
@@ -659,6 +663,8 @@ Disconnect-MgGraph
 ## Modernizing service accounts
 
 ### The migration path matrix
+
+![From a discovered service account or SPN to the right target identity, with an owner and evidence.](../../images/diagrams/b02-identity/art/ch09-service-account-decision.png){#fig-ch09-service-account-decision fig-alt="A flow from left to right. 1, a service account or SPN is found. 2, its needs are classified. 3 and 4, one of four targets is chosen and implemented: a cloud-capable workload uses a managed identity or workload identity federation; a workload that needs domain Kerberos uses a dMSA or gMSA; an on-premises workload that calls Entra-protected APIs uses the Arc-enabled server's managed identity or an application certificate; an unused account is retired. 5, the outcome is documented and closed. 6, all of them stay under usage monitoring, regular review and named ownership. A line returns to the start for the next account."}
 
 This section and the rest of this part are the **non-person identity track** ([companion guide](../guides/attribute-driven-migration.md#non-person-identity-track)); SQL Server service and application principals continue in [Book 06](../b06-data-platform/index.md). Each AD service account maps to an Entra ID construct that depends on where the workload runs. The general rule is to eliminate stored secrets: managed identities for Azure-hosted workloads, workload identity federation for workloads that already have an identity from another trusted issuer, and certificates only where neither applies.
 

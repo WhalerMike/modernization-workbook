@@ -43,7 +43,9 @@ For each bundle the script:
   4. Runs pandoc once over the pages with scripts/bundle-filter.lua, which
      removes web-only navigation, download callouts and listings, and turns
      links to other pages into plain text.
-  5. Verifies that every referenced image is embedded in the .docx.
+  5. Saves each embedded PNG with a 256-color palette where that doesn't show
+     (small_png; needs Pillow), which more than halves the Word files. Then
+     verifies that every referenced image is embedded in the .docx.
   6. For a book (root docs/books/bNN-*), puts the book's cover illustration
      (docs/images/covers/light/, from scripts/covers/build_covers.py) above
      the title, on the bundle and on each of its chapter files.
@@ -63,6 +65,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import concurrent.futures as cf
 import json
 import os
@@ -78,6 +81,11 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 import yaml
+
+try:
+    from PIL import Image, ImageChops
+except ImportError:            # the images then go in at full size (see small_png)
+    Image = None
 
 REPO = Path(__file__).resolve().parent.parent
 CONFIG = REPO / "scripts/bundles.yml"
@@ -806,6 +814,58 @@ def add_svg_vectors(docx: Path, svg_to_png: dict) -> int:
     return added
 
 
+# A pixel counts as changed when a color channel moves by more than this (of 255), and
+# an image keeps its original file when more than this share of its pixels changed.
+COLOR_STEP, CHANGED_SHARE = 24, 0.005
+
+
+def small_png(data: bytes) -> bytes:
+    """The same picture with a 256-color palette, or the original where that shows or saves nothing.
+
+    Diagrams use few colors, so a palette cuts most of them by more than half at the same
+    pixel size. Transparent pixels become white, the color of the page behind them.
+    """
+    if Image is None:
+        return data
+    with Image.open(io.BytesIO(data)) as im:
+        if im.format != "PNG" or im.mode == "P":
+            return data
+        if "A" in im.getbands() or "transparency" in im.info:
+            rgba = im.convert("RGBA")
+            full = Image.alpha_composite(Image.new("RGBA", im.size, "white"), rgba).convert("RGB")
+        else:
+            full = im.convert("RGB")
+        dpi = im.info.get("dpi")
+    small = full.quantize(256, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
+    red, green, blue = ImageChops.difference(full, small.convert("RGB")).split()
+    worst = ImageChops.lighter(ImageChops.lighter(red, green), blue).histogram()
+    if sum(worst[COLOR_STEP + 1:]) > CHANGED_SHARE * full.width * full.height:
+        return data
+    out = io.BytesIO()
+    small.save(out, "PNG", optimize=True, **({"dpi": dpi} if dpi else {}))
+    return min(data, out.getvalue(), key=len)
+
+
+def shrink_images(docx: Path, done: dict[str, bytes]) -> int:
+    """Swap each PNG in a Word file for its small_png. Returns the bytes saved.
+
+    `done` holds the finished images by content hash: most appear in several files.
+    """
+    tmp, saved = docx.with_suffix(".img.tmp"), 0
+    with zipfile.ZipFile(docx) as zin, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            if item.filename.startswith("word/media/") and item.filename.endswith(".png"):
+                key = hashlib.sha1(data).hexdigest()
+                if key not in done:
+                    done[key] = small_png(data)
+                saved += len(data) - len(done[key])
+                data = done[key]
+            zout.writestr(item, data)
+    tmp.replace(docx)
+    return saved
+
+
 EXPLICIT_ID = re.compile(r"\{#([A-Za-z][\w:.-]*)(?=[\s}])")
 
 
@@ -857,6 +917,7 @@ class Builder:
         self.media.mkdir(parents=True)
         self.prepared: dict[Path, Prepared] = {}
         self.word_ready: dict[Path, Path] = {}
+        self.small_images: dict[str, bytes] = {}   # by content hash, shared by every file
         cfg_defaults = yaml.safe_load(CONFIG.read_text(encoding="utf-8")).get("defaults") or {}
         reference = cfg_defaults.get("reference_doc", "assets/reference-mslearn.docx")
         self.reference_doc = REPO / reference
@@ -991,6 +1052,7 @@ class Builder:
             raise BuildError(f"{b.output}: the cover illustration isn't above the title")
         add_svg_vectors(output, {**{r: word_png(r) for r in unique if word_png(r)},
                                  **({cover_svg: cover[1]} if cover else {})})
+        shrink_images(output, self.small_images)
         with zipfile.ZipFile(output) as z:
             media = [n for n in z.namelist() if n.startswith("word/media/")]
             doc = z.read("word/document.xml").decode("utf-8")
@@ -1122,6 +1184,8 @@ def main() -> None:
             f"{sum(r['refs'] for r in chapter_results)} image placements, "
             f"{sum(r['size'] for r in chapter_results) / 1e6:.1f} MB; "
             f"slowest {slowest['output']} ({slowest['seconds']:.1f}s)")
+    if Image is None:
+        log("WARNING: Pillow isn't installed, so the images are at full size and the Word files are larger")
     log(f"Built {len(results)} bundles ({sum(len(r['aliases']) for r in results)} aliases) "
         f"in {time.monotonic() - started:.1f}s")
 

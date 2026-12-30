@@ -17,6 +17,7 @@ files. Don't edit `svg/` or `png/` by hand.
 ## Corrected AI-generated images
 
 Book 01 uses images in `b01-transformation-arc/art/` in place of most of its
+drawn figures, and Book 02 uses images in `b02-identity/art/`, mostly beside its
 drawn figures ([WD-006](../../about/decision-register.md#wd-006)). Before one is
 added or changed:
 

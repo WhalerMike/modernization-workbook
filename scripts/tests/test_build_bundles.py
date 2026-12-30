@@ -113,6 +113,54 @@ class WordLayout(unittest.TestCase):
         self.assertFalse(any(c.book for c in bb.chapter_bundles(bundles, Path("/site"), "")))
 
 
+@unittest.skipIf(bb.Image is None, "Pillow isn't installed")
+class SmallImages(unittest.TestCase):
+    @staticmethod
+    def png(image) -> bytes:
+        import io
+        out = io.BytesIO()
+        image.save(out, "PNG", dpi=(192, 192))
+        return out.getvalue()
+
+    def test_a_diagram_gets_a_palette_and_keeps_its_size_and_resolution(self):
+        import io
+        from PIL import Image, ImageDraw
+        im = Image.new("RGB", (900, 600), "white")
+        draw = ImageDraw.Draw(im)
+        for i in range(40):
+            draw.rectangle((i * 20, i * 10, i * 20 + 90, i * 10 + 70), fill=(i * 6, 90, 200 - i * 4), outline="black")
+        data = self.png(im)
+        small = bb.small_png(data)
+        self.assertLess(len(small), len(data))
+        with Image.open(io.BytesIO(small)) as got:
+            self.assertEqual((got.mode, got.size), ("P", (900, 600)))
+            self.assertAlmostEqual(got.info["dpi"][0], 192, delta=1)
+
+    def test_an_image_a_palette_would_change_is_left_alone(self):
+        import random
+        from PIL import Image
+        rng = random.Random(7)
+        data = self.png(Image.frombytes("RGB", (200, 200), rng.randbytes(120000)))
+        self.assertEqual(bb.small_png(data), data)
+
+    def test_each_image_is_swapped_in_the_word_file_and_nothing_else(self):
+        import tempfile
+        import zipfile
+        from PIL import Image
+        data = self.png(Image.linear_gradient("L").convert("RGB").resize((600, 600)))
+        with tempfile.TemporaryDirectory() as tmp:
+            docx, done = Path(tmp) / "a.docx", {}
+            with zipfile.ZipFile(docx, "w") as z:
+                z.writestr("word/document.xml", "<w/>")
+                z.writestr("word/media/rId1.png", data)
+            saved = bb.shrink_images(docx, done)
+            with zipfile.ZipFile(docx) as z:
+                self.assertEqual(z.namelist(), ["word/document.xml", "word/media/rId1.png"])
+                self.assertEqual(z.read("word/document.xml"), b"<w/>")
+                self.assertEqual(len(data) - len(z.read("word/media/rId1.png")), saved)
+            self.assertEqual(len(done), 1)
+
+
 class UniqueIds(unittest.TestCase):
     def test_a_later_page_repeating_an_explicit_id_gets_a_renamed_copy(self):
         import tempfile
