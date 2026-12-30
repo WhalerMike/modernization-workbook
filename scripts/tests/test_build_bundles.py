@@ -55,6 +55,54 @@ class ChapterBundles(unittest.TestCase):
         self.assertEqual(c.subtitle, "From First, Federal Modernization Workbook")
 
 
+def _p(text: str, style: str = "Compact") -> str:
+    return f'<w:p><w:pPr><w:pStyle w:val="{style}"/></w:pPr><w:r><w:t>{text}</w:t></w:r></w:p>'
+
+
+def _table(rows: int, text: str = "word") -> str:
+    row = "<w:tr>" + 2 * f"<w:tc>{_p(text)}</w:tc>" + "</w:tr>"
+    return '<w:tbl><w:tblGrid><w:gridCol w:w="4680"/><w:gridCol w:w="4680"/></w:tblGrid>' + rows * row + "</w:tbl>"
+
+
+class WordLayout(unittest.TestCase):
+    def test_a_table_that_fits_keeps_every_row_but_the_last_with_the_next(self):
+        out = bb.tidy_tables(_table(5))
+        self.assertEqual(out.count("<w:keepNext/>"), 8)          # two cells in each of four rows
+        self.assertEqual(out.count("<w:cantSplit/>"), 5)
+
+    def test_a_long_table_may_split_but_not_at_its_first_or_last_rows(self):
+        out = bb.tidy_tables(_table(60))
+        self.assertEqual(out.count("<w:keepNext/>"), 6)          # rows 1, 2 and 59
+        self.assertEqual(out.count("<w:cantSplit/>"), 60)
+
+    def test_the_line_that_introduces_a_table_stays_with_it(self):
+        self.assertIn("<w:keepNext/>", bb.tidy_tables(_p("as four tracks:", "BodyText") + _table(60)).split("<w:tbl>")[0])
+        self.assertNotIn("<w:keepNext/>", bb.tidy_tables(_p("A sentence.", "BodyText") + _table(60)).split("<w:tbl>")[0])
+
+    def test_every_section_gets_the_running_header(self):
+        first = '<w:p><w:pPr><w:sectPr><w:pgSz w:w="15840" w:h="12240"/></w:sectPr></w:pPr></w:p>'
+        last = '<w:sectPr><w:headerReference r:id="rId9" w:type="default"/></w:sectPr>'
+        self.assertEqual(bb.tidy_pages(first + last).count('r:id="rId9"'), 2)
+
+    def test_an_image_taller_than_the_page_is_scaled_in_proportion(self):
+        inch = 914400
+        drawing = (f'<w:drawing><wp:extent cx="{4 * inch}" cy="{10 * inch}"/>'
+                   f'<a:ext cx="{4 * inch}" cy="{10 * inch}"/></w:drawing>')
+        out = bb.tidy_pages(drawing)
+        self.assertEqual(out.count(f'cx="{4 * bb.MAX_IMAGE // 10}" cy="{bb.MAX_IMAGE}"'), 2)
+
+    def test_a_page_break_goes_on_the_next_paragraph(self):
+        self.assertIn('<w:pStyle w:val="Heading2"/><w:pageBreakBefore/>', bb.break_before(_p("Next", "Heading2"), 0))
+
+    def test_whole_books_get_the_book_layout_and_chapters_do_not(self):
+        bundles = bb.load_bundles(bb.RenderRules())
+        books = {b.output for b in bundles if b.book}
+        self.assertIn("b01-transformation-arc-bundle.docx", books)
+        self.assertNotIn("attribute-driven-migration-guide.docx", books)
+        self.assertTrue(all(b.notes == "book" for b in bundles if b.book))
+        self.assertFalse(any(c.book for c in bb.chapter_bundles(bundles, Path("/site"), "")))
+
+
 class UniqueIds(unittest.TestCase):
     def test_a_later_page_repeating_an_explicit_id_gets_a_renamed_copy(self):
         import tempfile

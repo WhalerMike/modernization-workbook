@@ -27,6 +27,10 @@
 --   * With BUNDLE_REVISIONS=appendix, the "Version and revision history"
 --     section moves from the front of the book to its last appendix, and the
 --     version goes on the cover.
+--   * With BUNDLE_OPENERS=page, each chapter and appendix opens on a page of
+--     its own: a large number or letter, the title, the one-line summary and
+--     "In this chapter". build_bundles.py (book_layout) turns the marker after
+--     it into the page break and defines the styles.
 
 local listing_ids = {}
 for id in (os.getenv("BUNDLE_LISTING_IDS") or "chapters,book-chapters"):gmatch("[^,]+") do
@@ -185,9 +189,6 @@ local function Pandoc(doc)
   return doc
 end
 
-local PAGE_BREAK = '<w:p><w:r><w:br w:type="page"/></w:r></w:p>'
-local function page_break() return pandoc.RawBlock("openxml", PAGE_BREAK) end
-
 -- The version history as the book's last appendix, with the version on the cover.
 local function Revisions(doc)
   if os.getenv("BUNDLE_REVISIONS") ~= "appendix" then return nil end
@@ -214,9 +215,68 @@ local function Revisions(doc)
   if number then
     doc.meta.date = pandoc.Inlines("Version " .. number .. " · Edition " .. edition .. " · " .. day)
   end
-  kept:insert(page_break())
   kept:extend(moved)
   doc.blocks = kept
+  return doc
+end
+
+local OPENER_END = "<!--fmw-opener-end-->"
+
+local function styled(name, blocks)
+  return pandoc.Div(blocks, pandoc.Attr("", {}, { ["custom-style"] = name }))
+end
+
+-- The opening page of each chapter and appendix. It runs from the title through the
+-- "In this chapter" callout, plus a dependency-chain line right after it. A chapter
+-- without that callout only starts on a new page.
+local function Openers(doc)
+  if os.getenv("BUNDLE_OPENERS") ~= "page" then return nil end
+  local function is_in_this(b)
+    return b.t == "Header" and pandoc.utils.stringify(b.content):match("^In this %a+$") ~= nil
+  end
+  local out, blocks, i = pandoc.Blocks({}), doc.blocks, 1
+  while i <= #blocks do
+    local b = blocks[i]
+    local text = b.t == "Header" and b.level == 1 and pandoc.utils.stringify(b.content) or ""
+    local mark = text:match("^Chapter (%d+) ") or text:match("^Appendix (%u) ")
+    if not mark then
+      out:insert(b)
+      i = i + 1
+    else
+      -- find the callout before the chapter's first section
+      local at
+      for j = i + 1, math.min(i + 6, #blocks) do
+        local c = blocks[j]
+        if c.t == "Header" then break end
+        if c.t == "Div" and c.content[1] and is_in_this(c.content[1]) then at = j break end
+      end
+      out:insert(styled("Chapter Number", { pandoc.Para({ pandoc.Str(mark) }) }))
+      out:insert(b)
+      i = i + 1
+      if at then
+        while i < at do
+          out:insert(blocks[i].t == "Para" and styled("Chapter Summary", { blocks[i] }) or blocks[i])
+          i = i + 1
+        end
+        local inside = pandoc.Blocks({})
+        for k, c in ipairs(blocks[at].content) do
+          if k == 1 then
+            inside:insert(styled("Chapter Label", { pandoc.Para(c.content) }))
+          else
+            inside:insert(c)
+          end
+        end
+        out:extend(inside)
+        i = at + 1
+        while blocks[i] and blocks[i].t == "BlockQuote" do
+          out:insert(blocks[i])
+          i = i + 1
+        end
+        out:insert(pandoc.RawBlock("openxml", OPENER_END))
+      end
+    end
+  end
+  doc.blocks = out
   return doc
 end
 
@@ -273,7 +333,6 @@ local function Endnotes(doc)
   end
   flush()
   if #book > 0 then
-    out:insert(page_break())
     out:insert(pandoc.Header(1, { pandoc.Str("Notes") }, pandoc.Attr("book-notes", { "unnumbered" })))
     out:extend(book)
   end
@@ -290,5 +349,6 @@ return {
   { Pandoc = Pandoc },
   { Image = Image, Link = Link },
   { Pandoc = Revisions },
+  { Pandoc = Openers },
   { Pandoc = Endnotes },
 }

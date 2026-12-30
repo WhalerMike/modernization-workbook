@@ -226,6 +226,144 @@ def fill_toc(docx: Path, depth: int) -> int:
     return len(entries)
 
 
+# Word measures in twentieths of a point: a portrait page has 12,960 of text height and 9,360 of width.
+PAGE_HEIGHT, PAGE_WIDTH = 12960, 9360
+KEEP_WHOLE = 0.75          # a table up to this share of a page moves to the next page rather than split
+BOOK_STYLES = """
+<w:style w:type="paragraph" w:customStyle="1" w:styleId="ChapterNumber"><w:name w:val="Chapter Number"/><w:basedOn w:val="Normal"/><w:next w:val="Heading1"/><w:pPr><w:keepNext/><w:pageBreakBefore/><w:spacing w:before="1800" w:after="0" w:line="240" w:lineRule="auto"/></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:hAnsiTheme="majorHAnsi"/><w:color w:val="0078D4"/><w:sz w:val="144"/><w:szCs w:val="144"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:customStyle="1" w:styleId="ChapterSummary"><w:name w:val="Chapter Summary"/><w:basedOn w:val="Normal"/><w:pPr><w:pBdr><w:top w:val="single" w:sz="12" w:space="12" w:color="0078D4"/></w:pBdr><w:spacing w:before="240" w:after="480"/></w:pPr><w:rPr><w:sz w:val="28"/><w:szCs w:val="28"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:customStyle="1" w:styleId="ChapterLabel"><w:name w:val="Chapter Label"/><w:basedOn w:val="Normal"/><w:pPr><w:keepNext/><w:spacing w:before="240" w:after="80"/></w:pPr><w:rPr><w:b/><w:color w:val="0F4761"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr></w:style>
+"""
+OPENER_END = "<!--fmw-opener-end-->"
+
+
+def rewrite(docx: Path, change) -> None:
+    """Apply change(name, text) to the document and styles parts of a Word file."""
+    tmp = docx.with_name(docx.name + ".tmp")
+    with zipfile.ZipFile(docx) as zin, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+        for info in zin.infolist():
+            data = zin.read(info)
+            if info.filename in ("word/document.xml", "word/styles.xml"):
+                data = change(info.filename, data.decode("utf-8")).encode("utf-8")
+            zout.writestr(info, data, compress_type=zipfile.ZIP_DEFLATED)
+    tmp.replace(docx)
+
+
+def table_height(tbl: str) -> float:
+    """A table's height on a portrait page, estimated from its text and column widths."""
+    cols = [int(w) for w in re.findall(r'<w:gridCol w:w="(\d+)"', tbl)]
+    if not cols:
+        return PAGE_HEIGHT
+    small = "TableSmall" in tbl
+    char, line = (100, 270) if small else (120, 320)       # one character's width, one line's height
+    scale, height = PAGE_WIDTH / sum(cols), 0.0
+    for row in re.findall(r"<w:tr>.*?</w:tr>", tbl, re.S):
+        lines = 1
+        for width, cell in zip(cols, re.findall(r"<w:tc>.*?</w:tc>", row, re.S)):
+            room = max(4, (width * scale - 216) / char)
+            paras = ["".join(re.findall(r"<w:t(?:\s[^>]*)?>([^<]*)</w:t>", p)) for p in re.findall(r"<w:p>.*?</w:p>", cell, re.S)]
+            lines = max(lines, sum(max(1, -(-len(t) // room)) for t in paras))
+        height += lines * line + 232                       # cell margins and paragraph spacing
+    return height
+
+
+def keep_with_next(para_xml: str) -> str:
+    """The same paragraphs, each kept on the page of the one that follows."""
+    return re.sub(r'(<w:p><w:pPr><w:pStyle w:val="[^"]+"\s*/>)(?!<w:keepNext)', r"\1<w:keepNext/>",
+                  re.sub(r"<w:p>(?!<w:pPr>)", '<w:p><w:pPr><w:pStyle w:val="Compact"/></w:pPr>', para_xml))
+
+
+def tidy_tables(doc: str) -> str:
+    """Keep each table on one page where it fits, and split the others cleanly.
+
+    Every table repeats its header row on each page (pandoc marks it) and never splits a
+    row. A table up to KEEP_WHOLE of a page keeps all its rows together, so Word moves it to
+    the next page rather than split it. A longer one keeps its header with the first two rows
+    and its last two rows together, so no page starts or ends with a stray row.
+    """
+    def one(m: re.Match) -> str:
+        tbl = m.group(0)
+        if tbl.count("<w:tbl>") > 1:
+            return tbl
+        rows = re.findall(r"<w:tr>.*?</w:tr>", tbl, re.S)
+        whole = table_height(tbl) <= KEEP_WHOLE * PAGE_HEIGHT
+        out = []
+        for i, row in enumerate(rows):
+            if "<w:cantSplit" not in row:
+                row = (row.replace("<w:trPr>", "<w:trPr><w:cantSplit/>", 1) if "<w:trPr>" in row
+                       else row.replace("<w:tr>", "<w:tr><w:trPr><w:cantSplit/></w:trPr>", 1))
+            if i < len(rows) - 1 and (whole or i < 2 or i == len(rows) - 2):
+                row = keep_with_next(row)
+            out.append(row)
+        return tbl[:tbl.index("<w:tr>")] + "".join(out) + "</w:tbl>"
+    doc = re.sub(r"<w:tbl>.*?</w:tbl>", one, doc, flags=re.S)
+    # The line that introduces a table ("... as four tracks:") stays with it.
+    intro = (r'(<w:p><w:pPr><w:pStyle w:val="(?:FirstParagraph|BodyText)"\s*/>)((?:(?!</w:p>).)*?:</w:t></w:r></w:p>)'
+             r'(?=\s*(?:<w:p><w:pPr><w:pStyle w:val="TableCaption"|<w:tbl>))')
+    return re.sub(intro, r"\1<w:keepNext/>\2", doc, flags=re.S)
+
+
+SECTION = re.compile(r"<w:sectPr.*?</w:sectPr>", re.S)
+MAX_IMAGE = int(7.9 * 914400)      # an image's height limit, so its caption fits on the same page
+
+
+def tidy_pages(doc: str) -> str:
+    """Running headers and page numbers in every section, no stranded heading, no image taller than its page."""
+    sections = list(SECTION.finditer(doc))
+    refs = "".join(re.findall(r"<w:(?:header|footer)Reference[^>]*/>", sections[-1].group(0))) if sections else ""
+    if refs:                       # a landscape table ends a section, and those ends carried no header
+        doc = SECTION.sub(lambda m: m.group(0) if "Reference " in m.group(0)
+                          else re.sub(r"^<w:sectPr[^>]*>", lambda t: t.group(0) + refs, m.group(0)), doc)
+
+    # A heading (and one line of text) right before a landscape table goes onto the table's page.
+    para = r"<w:p>(?:(?!</w:p>).)*?</w:p>"
+    gap = r"(?:\s|<w:bookmark(?:Start|End)[^>]*>)*"
+    doc = re.sub(rf'((?:<w:bookmarkStart[^>]*>\s*)*<w:p><w:pPr><w:pStyle w:val="Heading[2-4]"\s*/>(?:(?!</w:p>).)*?</w:p>'
+                 rf'{gap}(?:(?!<w:p><w:pPr><w:(?:pStyle w:val="Heading|sectPr)){para}{gap})?)'
+                 r'(<w:p><w:pPr><w:sectPr>(?:(?!</w:sectPr>).)*?w:w="12240" w:h="15840"(?:(?!</w:sectPr>).)*?</w:sectPr></w:pPr></w:p>)',
+                 r"\2\1", doc, flags=re.S)
+
+    def fit(m: re.Match) -> str:
+        xml = m.group(0)
+        w, h = map(int, re.search(r'<wp:extent cx="(\d+)" cy="(\d+)"', xml).groups())
+        if h <= MAX_IMAGE:
+            return xml
+        size = f'cx="{w * MAX_IMAGE // h}" cy="{MAX_IMAGE}"'
+        return re.sub(r'(<(?:wp:extent|a:ext) )cx="\d+" cy="\d+"', lambda t: t.group(1) + size, xml)
+    return re.sub(r"<w:drawing>.*?</w:drawing>", fit, doc, flags=re.S)
+
+
+def break_before(doc: str, at: int) -> str:
+    """Start the paragraph at or after position `at` on a new page."""
+    m = re.compile(r"(?:\s|<w:bookmark(?:Start|End)[^>]*>)*<w:p>(<w:pPr>(?:<w:pStyle [^>]*>)?)?").match(doc, at)
+    if not m:                                              # a table comes next
+        return doc[:at] + '<w:p><w:r><w:br w:type="page"/></w:r></w:p>' + doc[at:]
+    if m.group(1):
+        return doc[:m.end()] + "<w:pageBreakBefore/>" + doc[m.end():]
+    return doc[:m.end()] + "<w:pPr><w:pageBreakBefore/></w:pPr>" + doc[m.end():]
+
+
+def book_layout(docx: Path) -> None:
+    """New pages for the contents list, each chapter opening, the text after it and the back matter."""
+    def change(name: str, text: str) -> str:
+        if name == "word/styles.xml":
+            for style in ("ChapterNumber", "ChapterSummary", "ChapterLabel"):
+                text = re.sub(rf'<w:style [^>]*w:styleId="{style}".*?</w:style>', "", text, flags=re.S)
+            return text.replace("</w:styles>", BOOK_STYLES + "</w:styles>")
+        while OPENER_END in text:
+            at = text.index(OPENER_END)
+            text = break_before(text[:at] + text[at + len(OPENER_END):], at)
+        starts = [m.start() for m in re.finditer(r'<w:p><w:pPr><w:pStyle w:val="(?:Heading1|TOCHeading)"\s*/>', text)]
+        for at in reversed(starts):
+            before = re.sub(r"(?:\s|<w:bookmark(?:Start|End)[^>]*>)*$", "", text[max(0, at - 1500):at])
+            if 'w:val="ChapterNumber"' not in before[before.rfind("<w:p>"):]:
+                text = break_before(text, at)
+        # No running header or footer on the cover.
+        return SECTION.sub(lambda m: m.group(0).replace("</w:sectPr>", "<w:titlePg/></w:sectPr>")
+                           if "<w:titlePg" not in m.group(0) else m.group(0), text, count=1)
+    rewrite(docx, change)
+
+
 COVERS = REPO / "docs/images/covers/light"   # scripts/covers/build_covers.py
 COVER_STYLE = "Cover Art"
 
@@ -422,6 +560,9 @@ class Bundle:
     image_dir: Path | None = None
     toc_depth: int = 2
     path: Path | None = None             # set for a chapter file: where it is written
+    notes: str = "chapter"               # or "book": every chapter's notes at the end
+    book: bool = False                   # chapter opening pages, version history as an appendix
+    toc: bool = True
 
 
 def ordered_tree(root: Path, rules: RenderRules, cache: dict) -> list[Path]:
@@ -502,6 +643,9 @@ def load_bundles(rules: RenderRules) -> list[Bundle]:
             image_dir=(REPO / spec["image_dir"]) if spec.get("image_dir") else None,
             toc_depth=spec.get("toc_depth", defaults.get("toc_depth", 2)),
         ))
+        # A whole book: laid out like one, with its notes at the back.
+        if book_cover(root) and len(pages) > 1:
+            bundles[-1].book, bundles[-1].notes = True, "book"
     return bundles
 
 
@@ -807,7 +951,9 @@ class Builder:
         output = b.path or (self.out_dir / b.output)
         output.parent.mkdir(parents=True, exist_ok=True)
         env = dict(os.environ, BUNDLE_IMAGE_MAP=str(map_file),
-                   BUNDLE_LISTING_IDS=",".join(sorted(listing_ids | {"chapters", "book-chapters"})))
+                   BUNDLE_LISTING_IDS=",".join(sorted(listing_ids | {"chapters", "book-chapters"})),
+                   BUNDLE_NOTES=b.notes, BUNDLE_REVISIONS="appendix" if b.book else "",
+                   BUNDLE_OPENERS="page" if b.book else "")
         cmd = self.pandoc + [
             "--from", "markdown+rebase_relative_paths",
             *([str(cover[0])] if cover else []),
@@ -817,7 +963,7 @@ class Builder:
             "--metadata", f"title={b.title}",
             *(["--metadata", f"subtitle={b.subtitle}"] if b.subtitle else []),
             *(["--metadata", f"abstract={self.disclaimer}"] if self.disclaimer else []),
-            "--toc", f"--toc-depth={b.toc_depth}",
+            *(["--toc", f"--toc-depth={b.toc_depth}"] if b.toc else []),
             "--lua-filter", str(FILTER),
             "--lua-filter", str(TABLES),
             "--reference-doc", str(self.reference_doc),
@@ -827,7 +973,10 @@ class Builder:
         res = subprocess.run(cmd, cwd=self.work, env=env, capture_output=True, text=True)
         if res.returncode != 0:
             raise BuildError(f"{b.output}: pandoc failed (exit {res.returncode})\n{res.stderr}")
-        if not fill_toc(output, b.toc_depth):
+        rewrite(output, lambda name, text: tidy_pages(tidy_tables(text)) if name == "word/document.xml" else text)
+        if b.book:
+            book_layout(output)
+        if b.toc and not fill_toc(output, b.toc_depth):
             raise BuildError(f"{b.output}: table of contents has no entries")
         if cover and not place_cover(output):
             raise BuildError(f"{b.output}: the cover illustration isn't above the title")
@@ -884,6 +1033,9 @@ def check_download_links(rules: RenderRules, out_dir: Path) -> list[str]:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT, help="output folder (default _site/downloads)")
+    ap.add_argument("--notes", choices=("book", "chapter"),
+                    help="where a file's notes go: all at the end, or after each chapter (a whole book's default is book)")
+    ap.add_argument("--no-toc", action="store_true", help="leave out the table of contents")
     ap.add_argument("--only", nargs="+", metavar="NAME", help="build only these bundles (output file names)")
     ap.add_argument("--jobs", type=int, default=os.cpu_count() or 2)
     ap.add_argument("--list", action="store_true", help="print each manifest and exit")
@@ -908,6 +1060,8 @@ def main() -> None:
         if unknown:
             fail("unknown bundle(s): " + ", ".join(sorted(unknown)))
         bundles = [b for b in bundles if b.output in args.only]
+    for b in bundles:
+        b.notes, b.toc = args.notes or b.notes, b.toc and not args.no_toc
     if args.list:
         for b in bundles:
             log(f"{b.output}  ({len(b.pages)} pages) — {b.title}")
