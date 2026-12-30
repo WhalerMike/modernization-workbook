@@ -12,6 +12,23 @@ files. Don't edit `svg/` or `png/` by hand.
 | `<series>/src/` | One source per diagram (`*.flow.yaml`, `*.seq.yaml`, or `*.dot`) | `scripts/diagrams/render.py` |
 | `<series>/svg/` | Web rendering, text converted to outlines so it needs no web font | The site pages (`![caption](…/svg/NAME.svg){fig-alt="…"}`) |
 | `<series>/png/` | 2x rendering on white, tagged 192 dpi | The Word bundles: `scripts/build_bundles.py` embeds `png/NAME.png` in place of `svg/NAME.svg` |
+| `<series>/art/` | Corrected AI-generated images (PNG), where a series uses them | The site pages and the Word bundles, which embed the same file |
+
+## Corrected AI-generated images
+
+Book 01 uses images in `b01-transformation-arc/art/` in place of most of its
+drawn figures ([WD-006](../../about/decision-register.md#wd-006)). Before one is
+added or changed:
+
+- Check every word, label, number and arrow against the chapter it sits in, and
+  correct the image, not the chapter, where they differ.
+- Write a caption and a `fig-alt` that describes the corrected image.
+- Keep the drawn version in `src/`, `svg/` and `png/`. It is the text source for
+  the same content, and its web address stays live.
+- Check the owner's terms before showing a company or product logo.
+
+The renderer doesn't touch `art/`. These images carry a title inside the image,
+unlike the drawn figures.
 
 ## Rendering
 

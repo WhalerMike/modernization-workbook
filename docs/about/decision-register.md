@@ -327,9 +327,9 @@ There are **193** workbook entries: 182 recommended (9 of them not yet run), 0 c
 | | |
 |---|---|
 | **Kind** | Editorial: a choice about the site, not advice to an agency |
-| **Options considered** | Keep the AI-generated or dark-themed rasters; Redraw from text sources in one house style |
-| **Recommendation** | Figures are drawn from YAML sources by one shared renderer on a white background, at most 800 px wide, each with a caption and alt text. Word bundles embed the PNG versions. |
-| **Rationale** | The old rasters had unreadable text, vendor logos and factual errors such as wrong dates and labels. |
+| **Options considered** | Keep the AI-generated or dark-themed rasters; Redraw from text sources in one house style; Allow an AI-generated image after its words and arrows are checked against the chapter and corrected |
+| **Recommendation** | Figures are drawn from YAML sources by one shared renderer on a white background, at most 800 px wide, each with a caption and alt text. Word bundles embed the PNG versions. An AI-generated image may replace a drawn figure once its words, labels and arrows are checked against the chapter and corrected; it carries a caption and full alt text, and the drawn version stays in the repository. *The Transformation Arc* is the first to use them. |
+| **Rationale** | The old rasters had unreadable text, vendor logos and factual errors such as wrong dates and labels. Corrected images keep the detail and visual quality readers prefer without those errors. |
 | **Basis** | Workbook design |
 | **Sources** | None external: the choice rests on the pages it shaped. |
 | **Pages affected** | [`docs/images/diagrams/README.md`](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/images/diagrams/README.md), [`scripts/diagrams/render.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/diagrams/render.py) |
