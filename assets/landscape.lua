@@ -67,7 +67,9 @@ local function measure(tbl)
         local text = pandoc.utils.stringify(cell.contents)
         table.insert(lens[i], #text)
         local function word_width(word, cap)
-          local w = bold and math.ceil(#word * 1.1) or #word
+          -- capitals, m and w are wider than the average letter ("FedRAMP", "Workstream")
+          local _, wide = word:gsub("[%umw]", "")
+          local w = math.ceil((#word + 0.35 * wide) * (bold and 1.1 or 1))
           if cap and w > cap then w = cap end
           if w > longest[i] then longest[i] = w end
         end
@@ -147,6 +149,22 @@ local function shares(mean, longest, capacity)
   return out, sum_min
 end
 
+-- Lines of small text a table needs upright: each row's tallest cell, plus a line of cell padding.
+-- A page holds about 46.
+local UPRIGHT_LINES, UPRIGHT_ROW = 40, 7
+local function table_lines(lens, w, rows)
+  local total = 0
+  for r = 1, rows do
+    local tallest = 1
+    for i = 1, #lens do
+      local room = math.max(w[i] * PORTRAIT_CHARS * SMALL_GAIN - CELL_PAD, 4)
+      tallest = math.max(tallest, math.ceil((lens[i][r] or 0) / room))
+    end
+    total = total + tallest + 1
+  end
+  return total
+end
+
 -- A caption written ": Title {.striped .hover}" keeps its attributes as text in Word (the site reads
 -- them as classes). Drop a trailing "{...}" group from the caption.
 local function clean_caption(tbl)
@@ -179,11 +197,22 @@ local function layout_table(tbl)
     rows = math.max(rows, #lens[i])
   end
   local inside_landscape = tbl.attr.classes:includes(KEEP)
+  local crowded = false
   -- Landscape when there are many columns, when the short columns alone take most of a portrait
   -- page, or when rows carry a lot of text.
   local wide = n >= 7 or (n >= 5 and (sum_min - n * CELL_PAD > 0.6 * PORTRAIT_CHARS or (rows > 0 and chars / rows > 260)))
+  -- A table stays upright in the small style when every word fits and it is short, or its rows are:
+  -- a sideways page costs up to two part-empty pages, one before it and one after it.
+  local turned = wide
+  if wide and sum_min <= PORTRAIT_CHARS * SMALL_GAIN then
+    local lines = table_lines(lens, shares(mean, longest, PORTRAIT_CHARS * SMALL_GAIN), rows)
+    wide = lines > UPRIGHT_LINES and lines / rows > UPRIGHT_ROW
+  end
+  if turned and not wide then
+    crowded = true
+  end
   local landscape = inside_landscape or wide
-  local small = landscape or n >= 6 or (rows > 0 and chars / rows > 180)
+  local small = landscape or crowded or n >= 6 or (rows > 0 and chars / rows > 180)
   local capacity = (landscape and LANDSCAPE_CHARS or PORTRAIT_CHARS) * (small and SMALL_GAIN or 1)
   local w = shares(mean, longest, capacity)
   for i = 1, n do tbl.colspecs[i] = { tbl.colspecs[i][1], w[i] } end

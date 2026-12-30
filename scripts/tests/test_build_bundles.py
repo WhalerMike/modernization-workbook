@@ -4,8 +4,12 @@
 """
 from __future__ import annotations
 
+import os
+import shutil
+import subprocess
 import sys
 import unittest
+import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -104,13 +108,48 @@ class WordLayout(unittest.TestCase):
     def test_a_page_break_goes_on_the_next_paragraph(self):
         self.assertIn('<w:pStyle w:val="Heading2"/><w:pageBreakBefore/>', bb.break_before(_p("Next", "Heading2"), 0))
 
-    def test_whole_books_get_the_book_layout_and_chapters_do_not(self):
+    def test_every_file_of_several_pages_gets_the_book_layout_and_chapters_do_not(self):
         bundles = bb.load_bundles(bb.RenderRules())
-        books = {b.output for b in bundles if b.book}
-        self.assertIn("b01-transformation-arc-bundle.docx", books)
-        self.assertNotIn("attribute-driven-migration-guide.docx", books)
-        self.assertTrue(all(b.notes == "book" for b in bundles if b.book))
+        for b in bundles:
+            self.assertEqual((b.book, b.notes), (True, "book") if len(b.pages) > 1 else (False, "chapter"), b.output)
+        self.assertIn("b01-transformation-arc-bundle.docx", {b.output for b in bundles if b.book})
         self.assertFalse(any(c.book for c in bb.chapter_bundles(bundles, Path("/site"), "")))
+
+
+@unittest.skipUnless(shutil.which("quarto") or shutil.which("pandoc"), "pandoc isn't installed")
+class WordFilters(unittest.TestCase):
+    @staticmethod
+    def run_filter(path: Path, markdown: str, **env: str) -> str:
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "a.docx"
+            subprocess.run([*bb.find_pandoc(), "-f", "markdown", "-o", str(out), "--lua-filter", str(path)], input=markdown,
+                           capture_output=True, text=True, encoding="utf-8", check=True, env={**os.environ, **env})
+            with zipfile.ZipFile(out) as z:
+                return z.read("word/document.xml").decode("utf-8")
+
+    def opening(self, lead_words: int, then: str) -> str:
+        page = ("# Chapter 01 — Title\n\n*Summary.*\n\n::: {.callout-note}\n## In this chapter\n\nWhat it covers.\n:::\n\n"
+                + "LEAD " + "word " * lead_words + "\n\n" + then + "\n")
+        return self.run_filter(bb.FILTER, page, BUNDLE_OPENERS="page")
+
+    def test_a_short_lead_stays_on_the_chapter_opening_page(self):
+        out = self.opening(40, "## First section")
+        self.assertLess(out.index("LEAD"), out.index(bb.OPENER_END))
+        self.assertLess(out.index(bb.OPENER_END), out.index("First section"))
+
+    def test_a_long_lead_starts_on_the_next_page_unless_a_figure_follows_it(self):
+        out = self.opening(220, "## First section")
+        self.assertLess(out.index(bb.OPENER_END), out.index("LEAD"))
+        self.assertNotIn(bb.OPENER_END, self.opening(220, "![Caption](missing.png)"))
+
+    def test_only_a_long_table_with_tall_rows_turns_sideways(self):
+        def turns(rows: int, words: int) -> bool:
+            page = "\n".join(["| A | B | C | D | E |", "|---|---|---|---|---|"] + rows * ["|" + " plain" * words + " |" + (" plain" * words + " |") * 4])
+            return "landscape" in self.run_filter(bb.TABLES, page)
+        self.assertFalse(turns(3, 30))       # short
+        self.assertFalse(turns(30, 11))      # long, short rows
+        self.assertTrue(turns(30, 30))       # long, tall rows
 
 
 @unittest.skipIf(bb.Image is None, "Pillow isn't installed")
@@ -145,7 +184,6 @@ class SmallImages(unittest.TestCase):
 
     def test_each_image_is_swapped_in_the_word_file_and_nothing_else(self):
         import tempfile
-        import zipfile
         from PIL import Image
         data = self.png(Image.linear_gradient("L").convert("RGB").resize((600, 600)))
         with tempfile.TemporaryDirectory() as tmp:

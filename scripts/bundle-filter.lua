@@ -229,6 +229,21 @@ end
 -- The opening page of each chapter and appendix. It runs from the title through the
 -- "In this chapter" callout, plus a dependency-chain line right after it. A chapter
 -- without that callout only starts on a new page.
+local LEAD_WORDS, OPENER_WORDS, RUN_ON_WORDS = 150, 260, 350
+
+local function word_count(block)
+  local n = 0
+  -- a note's text prints with the notes, not here
+  block:walk({ Note = function() return {} end }):walk({ Str = function() n = n + 1 end })
+  return n
+end
+
+local function has_image(block)
+  local found = false
+  block:walk({ Image = function() found = true end })
+  return found
+end
+
 local function Openers(doc)
   if os.getenv("BUNDLE_OPENERS") ~= "page" then return nil end
   local function is_in_this(b)
@@ -272,7 +287,24 @@ local function Openers(doc)
           out:insert(blocks[i])
           i = i + 1
         end
-        out:insert(pandoc.RawBlock("openxml", OPENER_END))
+        -- A short lead before the first section or figure stays on the opening page: on a page of
+        -- its own it would stand alone above whatever moves to the page after.
+        local j, words = i, 0
+        while blocks[j] and (blocks[j].t == "Para" or blocks[j].t == "BulletList") and not has_image(blocks[j]) do
+          words = words + word_count(blocks[j])
+          j = j + 1
+        end
+        -- A longer lead that ends at a figure starts on the opening page and runs on, with no page
+        -- break, so its last lines share the figure's page.
+        local short = words <= LEAD_WORDS and words + word_count(pandoc.Div(inside)) <= OPENER_WORDS
+        local runs_on = not short and words <= RUN_ON_WORDS and blocks[j] and has_image(blocks[j])
+        if blocks[j] and (short or runs_on) then
+          while i < j do
+            out:insert(blocks[i])
+            i = i + 1
+          end
+        end
+        if not runs_on then out:insert(pandoc.RawBlock("openxml", OPENER_END)) end
       end
     end
   end
@@ -294,7 +326,8 @@ local function Endnotes(doc)
     if #notes == 0 then return end
     local where, heading = out, "Notes"
     if at_end then where, heading = book, title end
-    where:insert(pandoc.Header(2, { pandoc.Str(heading) }, pandoc.Attr("", { "unnumbered" })))
+    -- Level 3 at the end of a book, so the contents list doesn't name every chapter twice.
+    where:insert(pandoc.Header(at_end and 3 or 2, { pandoc.Str(heading) }, pandoc.Attr("", { "unnumbered" })))
     local items = {}
     for n, blocks in ipairs(notes) do
       if at_end and #blocks > 0 and blocks[#blocks].content then

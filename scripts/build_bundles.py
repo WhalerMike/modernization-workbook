@@ -50,6 +50,11 @@ For each bundle the script:
      (docs/images/covers/light/, from scripts/covers/build_covers.py) above
      the title, on the bundle and on each of its chapter files.
 
+  7. Lays the file out: whole tables, repeated heading rows, running headers,
+     and, for a file of several pages, chapter opening pages, notes at the end
+     and the version history as an appendix (--notes and --no-toc change
+     that). CONTRIBUTING.md, "How the Word files are laid out", has the rules.
+
 Download (Word) links: assets/word-downloads.json maps each bundled page to
 its chapter file and its bundle. assets/fmw-word-download.lua reads it and
 assets/partials/title-block.html shows "Download (Word)" under the page title.
@@ -236,7 +241,7 @@ def fill_toc(docx: Path, depth: int) -> int:
 
 # Word measures in twentieths of a point: a portrait page has 12,960 of text height and 9,360 of width.
 PAGE_HEIGHT, PAGE_WIDTH = 12960, 9360
-KEEP_WHOLE = 0.75          # a table up to this share of a page moves to the next page rather than split
+KEEP_WHOLE = 0.5           # a table up to this share of a page moves to the next page rather than split
 BOOK_STYLES = """
 <w:style w:type="paragraph" w:customStyle="1" w:styleId="ChapterNumber"><w:name w:val="Chapter Number"/><w:basedOn w:val="Normal"/><w:next w:val="Heading1"/><w:pPr><w:keepNext/><w:pageBreakBefore/><w:spacing w:before="1800" w:after="0" w:line="240" w:lineRule="auto"/></w:pPr><w:rPr><w:rFonts w:asciiTheme="majorHAnsi" w:hAnsiTheme="majorHAnsi"/><w:color w:val="0078D4"/><w:sz w:val="144"/><w:szCs w:val="144"/></w:rPr></w:style>
 <w:style w:type="paragraph" w:customStyle="1" w:styleId="ChapterSummary"><w:name w:val="Chapter Summary"/><w:basedOn w:val="Normal"/><w:pPr><w:pBdr><w:top w:val="single" w:sz="12" w:space="12" w:color="0078D4"/></w:pBdr><w:spacing w:before="240" w:after="480"/></w:pPr><w:rPr><w:sz w:val="28"/><w:szCs w:val="28"/></w:rPr></w:style>
@@ -313,7 +318,7 @@ def tidy_tables(doc: str) -> str:
 
 SECTION = re.compile(r"<w:sectPr.*?</w:sectPr>", re.S)
 LONG_LISTING = 25                  # lines
-MAX_IMAGE = int(7.9 * 914400)      # an image's height limit, so its caption fits on the same page
+MAX_IMAGE = int(6.5 * 914400)      # an image's height limit: taller ones leave most of the page before them empty
 
 
 def tidy_pages(doc: str) -> str:
@@ -660,8 +665,8 @@ def load_bundles(rules: RenderRules) -> list[Bundle]:
             image_dir=(REPO / spec["image_dir"]) if spec.get("image_dir") else None,
             toc_depth=spec.get("toc_depth", defaults.get("toc_depth", 2)),
         ))
-        # A whole book: laid out like one, with its notes at the back.
-        if book_cover(root) and len(pages) > 1:
+        # Several pages in one file: laid out like a book, with the notes at the back.
+        if len(pages) > 1:
             bundles[-1].book, bundles[-1].notes = True, "book"
     return bundles
 
