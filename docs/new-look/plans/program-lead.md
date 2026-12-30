@@ -9,10 +9,10 @@ hide-description: true
 
 ## Week 1: orientation
 
-- [Book 00 — Orientation & Program](../../books/b00-orientation/index.md) (Book, 14 chapters, about 4 hr 59 min). Why modernize, and why now: the case for one governed program, how the workbook is organized, and the program's charter, principles, plan, projects and decision rights.
+- [Book 00 — Orientation & Program](../../books/b00-orientation/index.md) (Book, 14 chapters, about 5 hr). Why modernize, and why now: the case for one governed program, how the workbook is organized, and the program's charter, principles, plan, projects and decision rights.
 - [The One-Page Ask](../../books/guides/one-page-ask.md) (Companion guide, about 4 min). A fill-in page for the meeting where leadership approves the pre-flight.
 
-*Milestone 1: about 5 hr 3 min.*
+*Milestone 1: about 5 hr 4 min.*
 
 ## Week 2: the transformation arc
 
@@ -35,5 +35,5 @@ hide-description: true
 
 *Milestone 4: about 12 hr 39 min.*
 
-**Whole plan:** about 30 hr 50 min of reading and video, plus the labs.
+**Whole plan:** about 30 hr 51 min of reading and video, plus the labs.
 
