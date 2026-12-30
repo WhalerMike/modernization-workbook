@@ -227,6 +227,8 @@ The registry and matrix are the desired state; the tenant is the actual state. D
 | Missing AU: registry entry with no tenant AU | High | Yes: create it with the registry's restriction setting |
 | Dynamic group used as a role principal | Critical | Not possible in Entra ID; flag any registry entry that assumes it |
 
+![The delegation drift loop: the registry and matrix are compared with the tenant, and every difference is classified, corrected through governed change, and recorded.](../../images/diagrams/b02-identity/art/ch05-delegation-drift-loop.png){#fig-ch05-delegation-drift-loop fig-alt="Eight numbered steps in a loop. 1, the desired delegation model, set by a governed source. 2, observe the current state. 3, compare. 4, classify drift: a role assignment not in the matrix, an administrative unit rule that differs from the registry, paused rule processing, a restriction setting mismatch, or a unit that is missing or has no roles. 5, alert, with severity from critical to low. 6, remediate through governed change. 7, verify. 8, evidence, which updates the desired model."}
+
 Two of these rows differ from the source design. "Unrestricted AU" was marked auto-fixable; it can't be, because the restricted setting can only be set at creation.[^c05-rmau] "Rule processing paused" is new: an AU's dynamic rule can be paused, and a paused rule leaves membership frozen while every other check passes.[^c05-update-au] Restricted management changes are recorded in the Entra audit log (adding a restricted AU, adding or removing members, and adding or removing role members scoped over it), which gives the drift engine an event stream to watch between scheduled comparisons.[^c05-rmau]
 
 The scheduled comparison starts from a read of the tenant's actual state:
