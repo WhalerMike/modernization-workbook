@@ -135,6 +135,25 @@ Locally the changed files include uncommitted edits to tracked files (`--committ
 
 The deploy workflow (`.github/workflows/quarto-pages.yml`) runs two builds in parallel. The **site** job renders every page in the site's design with `python scripts/newlook/render.py` (`_quarto.yml` with `newlook/_quarto-newlook.yml`; the home page is `docs/new-look/index.md`), then writes the exports for AI tools beside the pages (`scripts/build_ai_exports.py --site _site-newlook`: llms.txt, a `.md` copy of each page, llms-full and the knowledge pack) and the search index. The **downloads** job renders each page's Word file (`quarto render --to docx`) and builds the Word editions and chapter files (`scripts/build_bundles.py --out _downloads/downloads --chapters _downloads`) and every kit zip, at the paths the site serves them from. `scripts/newlook/assemble.py` puts the two together, forwards the addresses of the earlier `/new-look/` preview and `/classic/` copy to the same pages at the root, and fails the deploy if any address in `data/site-addresses.txt` (every file the site served when the list was last refreshed) no longer resolves, or if a forwarding page has no target; the run's summary lists what changed. Refresh that list only on purpose, after adding a redirect for each page that moves: copy `site-addresses.txt` from a deploy's `url-diff` artifact over it, or run `assemble.py` with `--write-baseline`. The previous design (`_quarto.yml` on its own, with a "classic" profile and home page `index.qmd`) is archived (WD-190): it is no longer built or published. `index.qmd` and `_quarto.yml` stay, because the site's build reads them. To see a page locally, run `python scripts/newlook/render.py docs/new-look` (or another page or folder) after `python scripts/command_reference.py` and `python scripts/generate_workbook_map.py`; the output is in `_site-newlook/`.
 
+### How the Word files are laid out
+
+`scripts/build_bundles.py` applies one layout to every Word file, so a page needs no Word formatting of its own.
+
+**In every file, a single chapter included:**
+
+- A table up to half a page stays on one page. A longer one splits only between rows, repeats its heading row on each page, and never leaves one row alone at the top or bottom. The line that introduces it ("... as four tracks:") stays with it.
+- A wide table goes on a sideways page only when its words don't fit upright, or when it is long and its rows would be tall, because each sideways page leaves part of the pages around it empty (`assets/landscape.lua`).
+- An image is at most 6.5 inches tall, so its caption stays with it and the page before isn't left mostly empty.
+- Every page has the running header and page number.
+
+**In a file that joins several pages (a book, a guide, a developer workbook, a reference set):**
+
+- Each page of the site starts on a new page. A chapter or appendix with an "In this chapter" callout gets an opening page: its number, title, one-line summary, the callout, and the lead before the first section when it is short.
+- Footnotes go into one Notes section at the end, grouped by chapter. The numbers restart in each chapter and each note links back to the text. In a single-chapter file, the notes end that chapter.
+- The version and revision history (a level-2 heading with the id `version-history`) becomes the last appendix, and the version goes on the cover.
+
+To build one file differently, use `python scripts/build_bundles.py --only <name>.docx` with `--notes chapter` (notes after each chapter) or `--no-toc` (no contents list). Text left alone on a page usually means a long lead before a tall figure; move the figure in the chapter rather than adding a page break.
+
 ## Help for example commands
 
 Every command in `examples/` needs help, because the [Command Reference](docs/reference/commands.md) is built from it on every deploy:

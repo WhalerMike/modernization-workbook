@@ -20,6 +20,17 @@
 --     ends with a "Notes" section, numbered from 1 per chapter, and each
 --     reference is a superscript number linked to its note. A note cited
 --     more than once in a chapter is listed once.
+--   * With BUNDLE_NOTES=book, the notes of every chapter go into one "Notes"
+--     section at the end of the file instead, under a heading for each
+--     chapter. The numbers stay the same, so a citation such as "Chapter 04,
+--     note 12" is right in either layout, and each note links back to the text.
+--   * With BUNDLE_REVISIONS=appendix, the "Version and revision history"
+--     section moves from the front of the book to its last appendix, and the
+--     version goes on the cover.
+--   * With BUNDLE_OPENERS=page, each chapter and appendix opens on a page of
+--     its own: a large number or letter, the title, the one-line summary and
+--     "In this chapter". build_bundles.py (book_layout) turns the marker after
+--     it into the page break and defines the styles.
 
 local listing_ids = {}
 for id in (os.getenv("BUNDLE_LISTING_IDS") or "chapters,book-chapters"):gmatch("[^,]+") do
@@ -178,22 +189,154 @@ local function Pandoc(doc)
   return doc
 end
 
+-- The version history as the book's last appendix, with the version on the cover.
+local function Revisions(doc)
+  if os.getenv("BUNDLE_REVISIONS") ~= "appendix" then return nil end
+  local kept, moved, taking, last = pandoc.Blocks({}), pandoc.Blocks({}), false, nil
+  for _, block in ipairs(doc.blocks) do
+    if block.t == "Header" then
+      if block.level == 2 and block.identifier == "version-history" then
+        taking = true
+      elseif taking and block.level <= 2 then
+        taking = false
+      end
+      if block.level == 1 then
+        last = pandoc.utils.stringify(block.content):match("^Appendix (%u)%f[%W]") or last
+      end
+    end
+    (taking and moved or kept):insert(block)
+  end
+  if #moved == 0 then return nil end
+  local letter = last and string.char(last:byte() + 1) or "A"
+  local title = "Appendix " .. letter .. " — " .. pandoc.utils.stringify(moved[1].content)
+  moved[1] = pandoc.Header(1, { pandoc.Str(title) }, moved[1].attr)
+  local version = pandoc.utils.stringify(moved[2] or "")
+  local number, edition, day = version:match("^Version ([%d.]+), in edition ([%d.]+) %((.-)%)")
+  if number then
+    doc.meta.date = pandoc.Inlines("Version " .. number .. " · Edition " .. edition .. " · " .. day)
+  end
+  kept:extend(moved)
+  doc.blocks = kept
+  return doc
+end
+
+local OPENER_END = "<!--fmw-opener-end-->"
+
+local function styled(name, blocks)
+  return pandoc.Div(blocks, pandoc.Attr("", {}, { ["custom-style"] = name }))
+end
+
+-- The opening page of each chapter and appendix. It runs from the title through the
+-- "In this chapter" callout, plus a dependency-chain line right after it. A chapter
+-- without that callout only starts on a new page.
+local LEAD_WORDS, OPENER_WORDS, RUN_ON_WORDS = 150, 260, 350
+
+local function word_count(block)
+  local n = 0
+  -- a note's text prints with the notes, not here
+  block:walk({ Note = function() return {} end }):walk({ Str = function() n = n + 1 end })
+  return n
+end
+
+local function has_image(block)
+  local found = false
+  block:walk({ Image = function() found = true end })
+  return found
+end
+
+local function Openers(doc)
+  if os.getenv("BUNDLE_OPENERS") ~= "page" then return nil end
+  local function is_in_this(b)
+    return b.t == "Header" and pandoc.utils.stringify(b.content):match("^In this %a+$") ~= nil
+  end
+  local out, blocks, i = pandoc.Blocks({}), doc.blocks, 1
+  while i <= #blocks do
+    local b = blocks[i]
+    local text = b.t == "Header" and b.level == 1 and pandoc.utils.stringify(b.content) or ""
+    local mark = text:match("^Chapter (%d+) ") or text:match("^Appendix (%u) ")
+    if not mark then
+      out:insert(b)
+      i = i + 1
+    else
+      -- find the callout before the chapter's first section
+      local at
+      for j = i + 1, math.min(i + 6, #blocks) do
+        local c = blocks[j]
+        if c.t == "Header" then break end
+        if c.t == "Div" and c.content[1] and is_in_this(c.content[1]) then at = j break end
+      end
+      out:insert(styled("Chapter Number", { pandoc.Para({ pandoc.Str(mark) }) }))
+      out:insert(b)
+      i = i + 1
+      if at then
+        while i < at do
+          out:insert(blocks[i].t == "Para" and styled("Chapter Summary", { blocks[i] }) or blocks[i])
+          i = i + 1
+        end
+        local inside = pandoc.Blocks({})
+        for k, c in ipairs(blocks[at].content) do
+          if k == 1 then
+            inside:insert(styled("Chapter Label", { pandoc.Para(c.content) }))
+          else
+            inside:insert(c)
+          end
+        end
+        out:extend(inside)
+        i = at + 1
+        while blocks[i] and blocks[i].t == "BlockQuote" do
+          out:insert(blocks[i])
+          i = i + 1
+        end
+        -- A short lead before the first section or figure stays on the opening page: on a page of
+        -- its own it would stand alone above whatever moves to the page after.
+        local j, words = i, 0
+        while blocks[j] and (blocks[j].t == "Para" or blocks[j].t == "BulletList") and not has_image(blocks[j]) do
+          words = words + word_count(blocks[j])
+          j = j + 1
+        end
+        -- A longer lead that ends at a figure starts on the opening page and runs on, with no page
+        -- break, so its last lines share the figure's page.
+        local short = words <= LEAD_WORDS and words + word_count(pandoc.Div(inside)) <= OPENER_WORDS
+        local runs_on = not short and words <= RUN_ON_WORDS and blocks[j] and has_image(blocks[j])
+        if blocks[j] and (short or runs_on) then
+          while i < j do
+            out:insert(blocks[i])
+            i = i + 1
+          end
+        end
+        if not runs_on then out:insert(pandoc.RawBlock("openxml", OPENER_END)) end
+      end
+    end
+  end
+  doc.blocks = out
+  return doc
+end
+
 -- Chapter endnotes. Runs last, after links are flattened, so the links to
 -- the notes survive.
 local function Endnotes(doc)
   local out = pandoc.Blocks({})
-  local chapter, notes, seen = 0, {}, {}
+  local at_end = os.getenv("BUNDLE_NOTES") == "book"
+  local book = pandoc.Blocks({})
+  local chapter, notes, seen, title = 0, {}, {}, "Front matter"
 
   local function anchor(n) return "note-" .. chapter .. "-" .. n end
 
   local function flush()
     if #notes == 0 then return end
-    out:insert(pandoc.Header(2, { pandoc.Str("Notes") }, pandoc.Attr("", { "unnumbered" })))
+    local where, heading = out, "Notes"
+    if at_end then where, heading = book, title end
+    -- Level 3 at the end of a book, so the contents list doesn't name every chapter twice.
+    where:insert(pandoc.Header(at_end and 3 or 2, { pandoc.Str(heading) }, pandoc.Attr("", { "unnumbered" })))
     local items = {}
     for n, blocks in ipairs(notes) do
+      if at_end and #blocks > 0 and blocks[#blocks].content then
+        blocks[#blocks].content:extend({ pandoc.Space(),
+          pandoc.Link({ pandoc.Str("Back") }, "#" .. anchor(n) .. "-ref") })
+      end
       items[n] = { pandoc.Div(blocks, pandoc.Attr(anchor(n))) }
     end
-    out:insert(pandoc.OrderedList(items))
+    where:insert(pandoc.OrderedList(items))
     notes, seen = {}, {}
   end
 
@@ -201,21 +344,31 @@ local function Endnotes(doc)
     if block.t == "Header" and block.level == 1 then
       flush()
       chapter = chapter + 1
+      title = pandoc.utils.stringify(block.content)
     end
     out:insert(block:walk({
       Note = function(note)
         local key = pandoc.utils.stringify(note.content)
         local n = seen[key]
+        local first = not n
         if not n then
           table.insert(notes, note.content)
           n = #notes
           seen[key] = n
         end
-        return pandoc.Superscript({ pandoc.Link({ pandoc.Str(tostring(n)) }, "#" .. anchor(n)) })
+        local link = pandoc.Link({ pandoc.Str(tostring(n)) }, "#" .. anchor(n))
+        if at_end and first then
+          return pandoc.Superscript({ pandoc.Span({ link }, pandoc.Attr(anchor(n) .. "-ref")) })
+        end
+        return pandoc.Superscript({ link })
       end,
     }))
   end
   flush()
+  if #book > 0 then
+    out:insert(pandoc.Header(1, { pandoc.Str("Notes") }, pandoc.Attr("book-notes", { "unnumbered" })))
+    out:extend(book)
+  end
   doc.blocks = out
   return doc
 end
@@ -228,5 +381,7 @@ end
 return {
   { Pandoc = Pandoc },
   { Image = Image, Link = Link },
+  { Pandoc = Revisions },
+  { Pandoc = Openers },
   { Pandoc = Endnotes },
 }
