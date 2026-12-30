@@ -304,6 +304,7 @@ def tidy_tables(doc: str) -> str:
 
 
 SECTION = re.compile(r"<w:sectPr.*?</w:sectPr>", re.S)
+LONG_LISTING = 25                  # lines
 MAX_IMAGE = int(7.9 * 914400)      # an image's height limit, so its caption fits on the same page
 
 
@@ -322,6 +323,14 @@ def tidy_pages(doc: str) -> str:
                  rf'{gap}(?:(?!<w:p><w:pPr><w:(?:pStyle w:val="Heading|sectPr)){para}{gap})?)'
                  r'(<w:p><w:pPr><w:sectPr>(?:(?!</w:sectPr>).)*?w:w="12240" w:h="15840"(?:(?!</w:sectPr>).)*?</w:sectPr></w:pPr></w:p>)',
                  r"\2\1", doc, flags=re.S)
+    # Two landscape tables in a row then have an empty portrait page between them: join their sections.
+    end = r"<w:p><w:pPr><w:sectPr>(?:(?!</w:sectPr>).)*?%s(?:(?!</w:sectPr>).)*?</w:sectPr></w:pPr></w:p>"
+    doc = re.sub(end % 'w:orient="landscape"' + rf"({gap})" + end % 'w:w="12240" w:h="15840"', r"\1", doc, flags=re.S)
+
+    # A code listing longer than half a page may split, or it leaves its heading alone on a page.
+    doc = re.sub(r'(<w:p><w:pPr><w:pStyle w:val="SourceCode"\s*/>)((?:(?!</w:p>).)*</w:p>)',
+                 lambda m: m.group(1) + '<w:keepLines w:val="0"/>' + m.group(2)
+                 if m.group(2).count("<w:br") > LONG_LISTING else m.group(0), doc, flags=re.S)
 
     def fit(m: re.Match) -> str:
         xml = m.group(0)

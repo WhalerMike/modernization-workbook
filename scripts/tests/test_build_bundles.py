@@ -84,6 +84,16 @@ class WordLayout(unittest.TestCase):
         last = '<w:sectPr><w:headerReference r:id="rId9" w:type="default"/></w:sectPr>'
         self.assertEqual(bb.tidy_pages(first + last).count('r:id="rId9"'), 2)
 
+    def test_a_heading_moves_to_its_landscape_table_and_leaves_no_empty_page(self):
+        def end(page: str) -> str:
+            return f"<w:p><w:pPr><w:sectPr><w:pgSz {page}/></w:sectPr></w:pPr></w:p>"
+        portrait, landscape = end('w:w="12240" w:h="15840"'), end('w:w="15840" w:h="12240" w:orient="landscape"')
+        one = _p("Text") + _p("First", "Heading2") + portrait + _table(2) + landscape
+        self.assertLess(bb.tidy_pages(one).index("12240"), bb.tidy_pages(one).index("First"))
+        two = bb.tidy_pages(one + _p("Second", "Heading2") + portrait + _table(2) + landscape)
+        self.assertEqual(two.count("<w:sectPr>"), 2)     # one portrait end, one landscape end
+        self.assertIn("Second", two)
+
     def test_an_image_taller_than_the_page_is_scaled_in_proportion(self):
         inch = 914400
         drawing = (f'<w:drawing><wp:extent cx="{4 * inch}" cy="{10 * inch}"/>'
