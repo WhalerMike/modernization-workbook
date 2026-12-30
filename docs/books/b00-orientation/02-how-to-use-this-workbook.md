@@ -94,9 +94,12 @@ The claims log is where corrections are visible. When an earlier page said somet
 
 ## Diagrams
 
-Diagrams are drawn in one house style and committed as source files. Each one is generated from a short text source by a shared renderer, so every diagram in every book uses the same palette, type and layout rules, and changing a diagram means editing its source and rendering it again. The site shows the SVG rendering; the Word editions use a PNG rendering at twice the resolution.
+The books use two kinds of figure. [WD-006](../../about/decision-register.md#wd-006) records the choice.
 
-Colors carry meaning, and the meaning is the same in every book:
+- **Drawn diagrams** share one house style and are committed as source files. Each one is generated from a short text source by a shared renderer, so they all use the same palette, type and layout rules, and changing one means editing its source and rendering it again. The site shows the SVG rendering; the Word editions use a PNG rendering at twice the resolution.
+- **Corrected AI-generated images** replace or join drawn diagrams where they explain more. Each one's words, labels and arrows are checked against its chapter and corrected before it is published. The site and the Word editions use the same PNG file, and the drawn version of a replaced diagram stays in the repository. [Book 01](../b01-transformation-arc/index.md) is the first to use them.
+
+In the drawn diagrams colors carry meaning, and the meaning is the same in every book:
 
 | Color | Meaning |
 |---|---|
@@ -107,7 +110,9 @@ Colors carry meaning, and the meaning is the same in every book:
 | Red | Legacy risk, blocked, fails |
 | Violet | Governance, monitoring, delegation |
 
-Every diagram has a white background and no title inside the image. The caption beneath it carries the title, and each figure has a full text description for screen readers. A diagram states only what its chapter argues or what a vendor documents; color is never the only signal, because each box carries its words. Where a diagram and its chapter disagree, the chapter is authoritative.
+An AI-generated image may use colors differently, so read its labels rather than relying on this table.
+
+A drawn diagram has a white background and no title inside the image; an AI-generated image may carry its own title. Either way, a caption sits beneath the figure, and each figure has a full text description for screen readers. A figure states only what its chapter argues or what a vendor documents; color is never the only signal, because each box carries its words. Where a figure and its chapter disagree, the chapter is authoritative.
 
 ## Word editions
 
