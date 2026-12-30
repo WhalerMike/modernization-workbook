@@ -44,7 +44,7 @@ echo "::warning::apt failed again; installing the Python packages from PyPI inst
 declare -A PIP_NAME=(
   [python3-yaml]=pyyaml [python3-jsonschema]=jsonschema [python3-regex]=regex
   [python3-pytest]=pytest [python3-cryptography]=cryptography
-  [python3-requests]=requests [python3-openpyxl]=openpyxl
+  [python3-pil]=pillow [python3-requests]=requests [python3-openpyxl]=openpyxl
 )
 pip=() missing=()
 for p in "${PACKAGES[@]}"; do

@@ -79,6 +79,8 @@ Fine-grained password policies are managed by Domain Admins by default.[^c07-fgp
 
 Each gap is recorded with four facts: what is missing, the narrowest right or export that would close it, why the migration plan needs it, and whether there's a read-only substitute. A program-standard gap list starts with the rows below and is then edited to match the pre-flight's actual results.
 
+![Read-only discovery in five steps: see what a standard account can see, name the gaps, and ask only for what closes them.](../../images/diagrams/b02-identity/art/ch07-discovery-overview.png){#fig-ch07-discovery-overview fig-alt="Five columns. 1, start with read-only access and collect topology, users, computers, groups and configuration. 2, analyze and identify gaps: DNS server settings, restricted objects such as Deleted Objects, logs and databases such as domain controller events and issued certificates, and replication health. 3, request limited delegated access, naming the objects, the purpose, an owner, an expiration and an approval. 4, collect and secure the evidence. 5, remove the access or let it expire, and verify. A line returns to the first step for further gaps. A note says no standing broad administrative access for assessment."}
+
 | Gap | Narrowest way to close it | Why the plan needs it | Read-only substitute |
 |---|---|---|---|
 | Replication health and convergence | An administrator-run replication summary, or SIEM data[^c07-repl-status] | Cutover sequencing; domain controllers that fail to converge | None reliable |
@@ -102,6 +104,8 @@ The gap list becomes a short written request to the directory team or security r
 - **Preferably an export.** Where the directory team can run a report and hand over the output (replication summary, DNS server settings, CA database export), that is better than granting a right at all.
 
 The directory team implements the delegations with its own change process. The program doesn't hand over commands for others to run with their privileges.
+
+![How a gap becomes a narrow, approved and temporary request, and what is sent back.](../../images/diagrams/b02-identity/art/ch07-delegated-discovery.png){#fig-ch07-delegated-discovery fig-alt="A flow of seven steps. 1, collect with normal read permissions. 2, compare the required evidence with what was collected. A decision asks whether all required evidence is collected: yes leads to store the evidence and close; no leads to 3, prepare a narrow access request. A broad or unjustified request is rejected and returns to be refined. An acceptable request goes to 4, approval, then 5, collect the missing evidence, 6, verify it is complete, and 7, revoke the delegation or let it expire."}
 
 ## Running the assessment safely
 
