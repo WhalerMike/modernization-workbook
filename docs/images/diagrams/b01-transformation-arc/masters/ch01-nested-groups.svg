@@ -6,12 +6,13 @@
   <fmw:id>b01-transformation-arc/ch01-nested-groups</fmw:id>
   <fmw:status>approved</fmw:status>
   <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
-  <fmw:version>1</fmw:version>
+  <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>
   <fmw:source>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:source>
   <fmw:source>docs/books/b04-access/08-pim-self-request-with-approval.md</fmw:source>
   <fmw:source>docs/books/b04-access/09-access-governance.md</fmw:source>
+  <fmw:point id="unowned-groups" view="134 443 458 371" hide="connector-3">The last two groups before a critical system have nobody to answer for them: one owner has left and the other is unknown.</fmw:point>
 </metadata>
 <defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0a4a9c"/></linearGradient><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="hS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#64748b"/><stop offset="1" stop-color="#3d4a5e"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
 <rect id="background" width="1536" height="1022" fill="#ffffff"/>

@@ -51,6 +51,31 @@ styles or linked files, so it opens the same in Inkscape, Illustrator, Figma and
 - **Icons are vendors' own artwork, unaltered**, tagged with `data-icon-id` and `data-icon-sha256`. A product with no
   icon that may be used gets a plain label. A drawing made for the workbook is tagged `data-fmw-original`.
 
+### Overviews and point images
+
+A figure can be read at two sizes. The **overview** is the whole master, near the start of its section. A **point
+image** is a close-up of it that makes one point, beside the paragraph it explains. The master records each one, and
+`build_art.py` builds it beside the overview as `art/<name>--<point>.png`, so a correction reaches both:
+
+```xml
+<fmw:point id="ticket-outlives-decision" view="26 400 700 370" hide="connector-2">A ticket can outlive the decision behind it: ...</fmw:point>
+```
+
+`view` is the part to show (x, y, width, height in the master's units), `hide` lists ids to leave out, such as an arrow
+the edge would cut, and the text is the caption. `--check` fails when an edge cuts through a word, a picture is stale,
+or the page's caption differs from the master's.
+
+- **One image, one claim.** The caption is a full sentence that states the point. If you can't write it, leave the
+  image out.
+- **Use one where it helps:** a sequence, a comparison, a limit or number, a cause and its effect, or a common mistake.
+  Lists and definitions stay as text.
+- **Keep it apart from its overview,** or it only says the same thing twice.
+- **Keep it small:** about five elements, readable at half a page in Word. Set `width=` on the page so its lettering is
+  close to the size of the text around it.
+- **At most one in a section and about four in a chapter.**
+- **The editor approves each new point image** by reviewing the pull request that adds it. The drawing's own approval
+  doesn't cover it, so don't turn on auto-merge for that pull request.
+
 ## Corrected AI-generated images
 
 Book 01 uses images in `b01-transformation-arc/art/` in place of most of its
