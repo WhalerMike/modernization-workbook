@@ -382,14 +382,14 @@ The platform has four functional planes:
 
 | Plane | Component | What It Does |
 |---|---|---|
-| **Management** | SD-WAN Manager (vManage) | Policy authoring, template deployment, telemetry aggregation, audit logging — the authoritative governance surface for all WAN configuration |
-| **Control** | SD-WAN Controller (vSmart) | Distributes routing policy and reachability information to all WAN Edge devices; OMP (Overlay Management Protocol) equivalent of BGP for the SD-WAN fabric |
-| **Orchestration** | SD-WAN Validator (vBond) | Zero-touch provisioning; authenticates WAN Edge devices before they join the fabric; single network-facing IP that field offices reach to onboard |
-| **Data** | WAN Edge (cEdge / ISR / ASR) | The physical or virtual device at the branch; applies policy, measures paths, performs DPI, steers traffic — the only plane users' packets traverse |
+| **Management** | SD-WAN Manager (formerly vManage) | Policy authoring, template deployment, telemetry aggregation, audit logging — the authoritative governance surface for all WAN configuration |
+| **Control** | SD-WAN Controller (formerly vSmart) | Distributes routing policy and reachability information to all WAN Edge devices; OMP (Overlay Management Protocol) equivalent of BGP for the SD-WAN fabric |
+| **Orchestration** | SD-WAN Validator (formerly vBond) | Zero-touch provisioning; authenticates WAN Edge devices before they join the fabric; single network-facing IP that field offices reach to onboard |
+| **Data** | WAN Edge (formerly vEdge, or cEdge on IOS XE) | The physical or virtual device at the branch; applies policy, measures paths, performs DPI, steers traffic — the only plane users' packets traverse |
 
 : Cisco Catalyst SD-WAN Functional Planes {.striped .hover}
 
-**The FedRAMP boundary implication:** Only SD-WAN Manager (the management plane) is a cloud-hosted SaaS component when using the cloud-delivered model. The data plane (cEdge at the branch) is hardware deployed within the agency boundary. The control and orchestration planes operate at the agency-managed FedRAMP boundary or in GovCloud. This boundary partitioning is the first question an Authorizing Official must document.
+**The FedRAMP boundary implication:** Only SD-WAN Manager (the management plane) is a cloud-hosted SaaS component when using the cloud-delivered model. The data plane (the WAN Edge at the branch) is hardware deployed within the agency boundary. The control and orchestration planes operate at the agency-managed FedRAMP boundary or in GovCloud. This boundary partitioning is the first question an Authorizing Official must document.
 
 ::: {.aan-important}
 **What Cisco Catalyst SD-WAN does not provide by itself.** Like all SD-WAN platforms, Cisco Catalyst SD-WAN does not provide user identity awareness, device posture enforcement, or data classification. It provides application identification (via DPI signatures and FQDN matching), path quality measurement, and application-steered routing. The SASE layer — Cisco Umbrella, or a third-party CASB/SWG — provides the identity and data planes. The two must be present together for the full AAN control stack.
@@ -462,10 +462,10 @@ In a Cisco Catalyst SD-WAN + Microsoft INR deployment, the boundary documentatio
 
 | Component | Inside or Outside FedRAMP Boundary | Documentation Required |
 |---|---|---|
-| Branch WAN Edge (cEdge) | **Inside** | Component inventory; CM-8 entry |
+| Branch WAN Edge | **Inside** | Component inventory; CM-8 entry |
 | SD-WAN Manager (self-hosted GovCloud) | **Inside** | Full FedRAMP control inheritance |
 | SD-WAN Manager (Cisco cloud SaaS) | **Outside** — external service | Interconnection Security Agreement (ISA); verify Cisco SD-WAN Manager FedRAMP authorization status |
-| SD-WAN Controller (vSmart) | **Inside** | Component inventory |
+| SD-WAN Controller | **Inside** | Component inventory |
 | Microsoft M365 GCC | **Outside** — FedRAMP-authorized external service | Microsoft CSP ISA; FedRAMP Moderate package reference (M365 GCC) |
 | Azure Virtual WAN hub (commercial) | **Outside** — FedRAMP-authorized external service | Azure FedRAMP Moderate package reference; data flow to/from |
 | MAPS carrier hand-off point | **Outside** — carrier service | Service agreement; no federal data at rest at carrier POP |
@@ -498,13 +498,13 @@ TIC 3.0 Use Cases E (Branch/Remote Office Internet Access) and F (Remote Users) 
 
 | NIST SP 800-53 Rev 5 Control | What It Requires | How Cisco Catalyst SD-WAN + INR Satisfies It |
 |---|---|---|
-| **SC-8** Transmission Confidentiality and Integrity | Encrypt all WAN traffic | IPsec BFD tunnels between all cEdge WAN Edges — including DIA and 5G paths; Cisco's DTLS-over-UDP for data-plane encryption; cipher suite is configurable to FIPS 140-3 validated AES-256-GCM |
+| **SC-8** Transmission Confidentiality and Integrity | Encrypt all WAN traffic | IPsec BFD tunnels between all WAN Edges — including DIA and 5G paths; Cisco's DTLS-over-UDP for data-plane encryption; cipher suite is configurable to FIPS 140-3 validated AES-256-GCM |
 | **SC-20 / SC-21** Secure DNS | DNS responses integrity-protected | Cisco Umbrella (DNS-over-HTTPS / DNS-over-TLS) on branch; SD-WAN Manager integrates Umbrella DNS policy — all branch DNS queries resolve through Umbrella, not local recursive resolvers |
 | **AC-4** Information Flow Enforcement | Application-layer flow control | DPI-based application identification classifies each flow by application ID (Teams, SharePoint, O365, etc.); Cloud OnRamp policy applies per-application path selection; CASB in Umbrella applies per-application data classification and DLP |
 | **AU-2 / AU-12** Event Logging / Audit Record Generation | Every flow traceable to source, destination, application, policy decision | SD-WAN Manager retains full flow telemetry: WAN Edge ID, source/destination IP, application ID, path selected, policy applied, timestamp; exported via syslog or streaming telemetry to SIEM |
 | **CA-7** Continuous Monitoring | Real-time observation of security posture | Cloud OnRamp path-quality metrics (per-transport latency, jitter, loss) exported continuously; Umbrella DNS security events; deviation from desired path policy triggers alert in SD-WAN Manager |
 | **SI-4** System Monitoring | Detect anomalies in communications | Cisco SD-WAN integrates with Cisco Cyber Vision and Cisco XDR for behavioral anomaly detection; Umbrella cloud-delivered security provides CASB and threat intelligence integration |
-| **CM-7** Least Functionality | Disable unused services on branch devices | cEdge configuration templates in SD-WAN Manager enforce device hardening baseline (no unused services, no local management plane access); template drift is detected and alerted by SD-WAN Manager |
+| **CM-7** Least Functionality | Disable unused services on branch devices | WAN Edge configuration templates in SD-WAN Manager enforce device hardening baseline (no unused services, no local management plane access); template drift is detected and alerted by SD-WAN Manager |
 | **CM-2** Baseline Configuration | Maintain authorized baseline | SD-WAN Manager configuration templates ARE the authoritative baseline — every device must conform to the template; configuration drift triggers an automated alert and corrective action |
 | **IR-4** Incident Handling | Contain and isolate during incident | SD-WAN Manager policy can be pushed to isolate a branch or device within seconds — change the data-plane policy to block all traffic except OOB management; no physical access to branch required |
 
@@ -537,7 +537,7 @@ The following table maps the Compliance evidence layer to FedRAMP 20x KSI themes
 | **KSI-CNA** (Cloud Native Architecture) | KSI-CNA-EIS | Cloud OnRamp SaaS policy defines authorized M365 egress paths; deviation from policy is a logged event | SD-WAN Manager audit log (JSON) |
 | **KSI-MLA** (Monitoring, Logging, Alerting) | KSI-MLA-OSM | Per-flow telemetry: every WAN Edge flow with application ID, path selected, policy applied, timestamp | Streaming telemetry to SIEM (structured JSON or syslog) |
 | **KSI-MLA** | KSI-MLA-OSM | SD-WAN Manager alert correlation: path quality degradation + flow reroute event = correlated security event | Cisco XDR or SIEM correlation rule |
-| **KSI-SVC** (Service Configuration) | KSI-SVC-VRI | cEdge device configuration must match SD-WAN Manager template; any drift is detected and logged | Configuration compliance report (SD-WAN Manager REST API export) |
+| **KSI-SVC** (Service Configuration) | KSI-SVC-VRI | WAN Edge device configuration must match SD-WAN Manager template; any drift is detected and logged | Configuration compliance report (SD-WAN Manager REST API export) |
 | **KSI-CMT** (Change Management) | KSI-CMT-LMC | Every policy change in SD-WAN Manager is a timestamped audit log entry: who changed what, when, from what prior state | SD-WAN Manager change audit log (JSON) |
 | **KSI-CMT** | KSI-CMT-VTD | Policy template validation runs in dry-run mode before commit; template is version-controlled in Git | SD-WAN Manager template commit log + Git SHA reference |
 
@@ -553,7 +553,7 @@ The following sequence reflects what a Cisco Catalyst SD-WAN + Microsoft INR dep
 
 **Step 1 — Boundary documentation.** Classify every SD-WAN component against the FedRAMP Moderate boundary table in §A.4.1. Determine whether SD-WAN Manager will be self-hosted or cloud-delivered (Cisco SaaS); verify that the cloud-delivered option holds a current FedRAMP Moderate authorization on the FedRAMP Marketplace before including it in the authorization boundary. Draft ISAs for all external service connections (Microsoft M365 GCC, Azure VWan if used).
 
-**Step 2 — Baseline template development.** Build cEdge configuration templates in SD-WAN Manager for each branch archetype (small office, large office, high-availability site). Templates should enforce: FIPS mode, no local management plane, Umbrella DNS integration, minimum cipher suite (AES-256-GCM), NTP synchronized to agency time sources, SNMP disabled in favor of streaming telemetry.
+**Step 2 — Baseline template development.** Build WAN Edge configuration templates in SD-WAN Manager for each branch archetype (small office, large office, high-availability site). Templates should enforce: FIPS mode, no local management plane, Umbrella DNS integration, minimum cipher suite (AES-256-GCM), NTP synchronized to agency time sources, SNMP disabled in favor of streaming telemetry.
 
 **Step 3 — Cloud OnRamp policy for M365.** Configure Cloud OnRamp for SaaS using Microsoft's published Optimize and Allow category endpoint lists (the Worldwide instance, which covers GCC). Validate that Teams media (Optimize category) is steered to the best-measured DIA/5G path, not through a proxy. Configure the fallback policy for when all local paths degrade below threshold — fail to the MPLS circuit with minimal additional latency rather than dropping sessions.
 
