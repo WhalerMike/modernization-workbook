@@ -4,7 +4,8 @@
 <desc id="figure-desc">Eight numbered steps from left to right: define the desired state, observe the actual state, compare and classify, propose a correction, an authorization gate, apply through the execution identity, verify the outcome and record evidence. At the gate, human approval is the default for every change; a pre-approved policy applies to listed low-risk kinds only. A red box, step 9, halts on a failed verification and returns to the proposal. A blue line returns from the evidence to the desired state.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch11-control-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/11-analysis-plan-delivery.md</fmw:used-in>
@@ -15,7 +16,7 @@
 <rect id="background" width="1536" height="1024" fill="#ffffff"/>
 <g id="heading" data-name="heading">
 <text x="765" y="45" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.8">Governance Automation Control Loop</text>
-<text x="768" y="81" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#24499a" text-anchor="middle" letter-spacing="-0.1">From desired state to verified, evidence-based change — with human oversight for higher-risk actions</text>
+<text x="768" y="81" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#24499a" text-anchor="middle" letter-spacing="-0.1">From desired state to verified, evidence-based change — with human approval by default</text>
 <text x="751" y="115" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.4" font-weight="400" fill="#24499a" text-anchor="middle">A closed loop that keeps configuration and access in compliance with policy and intent</text>
 </g>
 <g id="1-define-desired-state" data-name="1-define-desired-state">

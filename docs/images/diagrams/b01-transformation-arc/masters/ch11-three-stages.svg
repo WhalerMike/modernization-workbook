@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three stages from left to right: Analyze, read-only discovery; Plan, authorized change; and Deliver, controlled execution with an independent re-read. Two rows show who acts. The governance identity reads the estate, writes, validates and authorizes the plan, and never writes to a target; the execution identity has no role until it runs the authorized plan. Below are two gates and a check. A no leads to a red box, stop and correct the plan: nothing runs from a plan that fails a gate, a failed write halts by default, and rollback runs only where the plan sets it.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch11-three-stages</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/11-analysis-plan-delivery.md</fmw:used-in>
