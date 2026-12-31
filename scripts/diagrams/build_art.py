@@ -128,6 +128,10 @@ def lines(root: ET.Element):
     for t in root.iter(SVG + "text"):
         size, weight, anchor = float(t.get("font-size", 0)), int(t.get("font-weight", 400)), t.get("text-anchor", "start")
         spans = t.findall(SVG + "tspan")
+        if spans and not any(s.get("x") for s in spans):      # one line in several weights: measure it whole, at the boldest
+            yield ("".join(s.text or "" for s in spans), float(t.get("x", 0)), float(t.get("y", 0)), size,
+                   max(int(s.get("font-weight", weight)) for s in spans), anchor)
+            continue
         for s in spans or [t]:
             yield (s.text or "", float(s.get("x", t.get("x", 0))), float(s.get("y", t.get("y", 0))), size,
                    int(s.get("font-weight", weight)), anchor)
