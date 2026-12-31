@@ -407,7 +407,7 @@ Every control in the policy plane, response policy zones, DNSSEC validation, log
     { head: "External resolver", color: HEX.red, tint: HEX.redTint }, { head: "Public recursion", color: HEX.red, tint: HEX.redTint },
   ], 11.5);
   panel(s, "Limits", 0.6, 3.7, 5.95, 2.75, HEX.navy, HEX.navyTint, "CISCO CATALYST SD-WAN (THE BOOK'S EXAMPLE)", null, [
-    "Service-side VPNs from IOS XE 17.8.1a / vManage 20.8.1",
+    "Service-side VPNs from IOS XE 17.8.1a / SD-WAN Manager 20.8.1",
     "IPv4 and UDP only: TCP DNS isn't redirected",
     "Not overlay-tunnel DNS, fragments or the router's own queries",
     "Umbrella's local bypass list is a second copy of the namespace",
