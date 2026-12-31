@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1024" height="1536" viewBox="0 0 1024 1536" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Privileged access management in a modern identity platform</title>
+<desc id="figure-desc">Four columns: just-in-time access with PIM for human administrators; a privileged access vault for accounts that cannot use PIM; two cloud-only emergency access accounts for tenant recovery; and service and workload identities, with managed identities first. All four lead to one policy and approval step, then to access that is time-bound, scoped, monitored and removed at expiration. Logs feed drift detection, which looks for unauthorized standing access and for vaulted accounts with no owner.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch08-privileged-access</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/08-access-plane.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch08-privileged-access.png</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4658"/><stop offset="1" stop-color="#1a2231"/></linearGradient></defs>
+<rect id="background" width="1024" height="1536" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="512" y="43" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.7">Privileged access management in a modern identity platform</text>
+<text x="509" y="75" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#0b2a5b" text-anchor="middle">Just-in-time, vaulted and emergency access working together</text>
+<text x="511" y="103" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#24499a" text-anchor="middle">No standing privilege by default, with audited exceptions for operational needs.</text>
+</g>
+<g id="just-in-time-access" data-name="just-in-time-access">
+<rect x="4" y="132" width="249" height="658" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="5" y="131.5" width="247" height="656.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="5" y="130" width="247" height="655" rx="9" fill="url(#tB)" stroke="#4d93e0" stroke-width="1.7"/>
+<circle cx="32" cy="161" r="18" fill="#0b5cb8"/>
+<text x="32" y="167.48" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.6"><tspan x="59" y="157" font-weight="700" fill="#0a4a9c">Just-in-time</tspan><tspan x="59" y="179.18" font-weight="700" fill="#0a4a9c">access (PIM)</tspan></text>
+<text x="128.5" y="208" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44" text-anchor="middle">For human administrators</text>
+<g id="icon-privileged-identity-management-1" data-icon-id="microsoft:azure:pim" data-icon-sha256="dc24256babf9e22aaa67c539e71fb88c0bc67d075826455ed191446c7a924f2c" transform="translate(89.5 226) scale(4.33333)">
+<defs><linearGradient id="icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207" x1="-85" y1="777.516" x2="-85" y2="795.516" gradientTransform="translate(94 795.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset=".82" stop-color="#a67af4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93" x1="7.996" y1="779.969" x2="12.911" y2="785.714" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#225086" /><stop offset="1" stop-color="#0055c5" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb" x1="9" y1="777.497" x2="9" y2="792.036" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44dbf9" /><stop offset="1" stop-color="#cbf8ff" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3" x1="6.97" y1="779.196" x2="6.97" y2="791.703" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6df" /><stop offset="1" stop-color="#0294e4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d" x1="12.463" y1="776.546" x2="12.463" y2="788.909" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#041642" /><stop offset="1" stop-color="#041642" stop-opacity=".25" /></linearGradient></defs><circle cx="9" cy="9" r="9" fill="url(#icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207)" stroke-width="0" /><g><path d="m15.655,9.667l-5.773-6.512c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625l5.773,3.609c.385.241.884.241,1.269,0l5.773-3.609c.578-.361.694-1.122.249-1.625h0Z" fill="url(#icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93)" stroke-width="0" /><polygon points="5.64 9.845 5.68 9.87 9 11.945 9 11.945 12.359 9.845 12.36 9.845 12.359 9.845 9 6.055 5.64 9.845" fill="url(#icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb)" stroke-width="0" /><g><path d="m9.883,3.154c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625,0,0,2.137,1.336,2.406,1.504.299.186.795.393,1.32.393.478,0,.921-.139,1.29-.375,0,0,0,0,.002,0l1.389-.868-3.359-2.1,3.444-3.885c.423-.483,1.06-.79,1.772-.79.363,0,.706.082,1.012.225l-1.985-2.239v-.002Z" fill="url(#icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3)" stroke-width="0" /><path d="m9,15.081c.221,0,.442-.06.634-.18l5.773-3.609c.578-.361.694-1.122.249-1.625l-5.773-6.512c-.231-.26-.557-.39-.883-.39v12.317Z" fill="url(#icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d)" fill-opacity=".5" isolation="isolate" opacity=".5" stroke-width="0" /></g></g>
+</g>
+<text x="128.5" y="328" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="700" fill="#0a4a9c" text-anchor="middle">Eligible role</text>
+<circle cx="24.35" cy="349.58" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="33.73" y="354" font-weight="400" fill="#1f2a44">Assigned as eligible (not</tspan><tspan x="33.73" y="370.35" font-weight="400" fill="#1f2a44">permanent)</tspan></text>
+<circle cx="24.35" cy="387.9" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="33.73" y="392.32" font-weight="400" fill="#1f2a44">Requires approval (for</tspan><tspan x="33.73" y="408.67" font-weight="400" fill="#1f2a44">high-privilege roles)</tspan></text>
+<circle cx="24.35" cy="426.23" r="2.28" fill="#1f2a44"/>
+<text x="33.73" y="430.65" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">MFA required</text>
+<circle cx="24.35" cy="448.2" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="33.73" y="452.62" font-weight="400" fill="#1f2a44">Time-bound activation (e.g.,</tspan><tspan x="33.73" y="468.97" font-weight="400" fill="#1f2a44">hours)</tspan></text>
+<circle cx="24.35" cy="486.53" r="2.28" fill="#1f2a44"/>
+<text x="33.73" y="490.95" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">Automatic expiration</text>
+<circle cx="24.35" cy="508.5" r="2.28" fill="#1f2a44"/>
+<text x="33.73" y="512.92" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">All activity logged</text>
+<rect x="16" y="560" width="225" height="180" rx="6" fill="#dcecfd" stroke="#dcecfd" stroke-width="1"/>
+<text x="29" y="584" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="700" fill="#0a4a9c">Common roles</text>
+<circle cx="32.25" cy="605.71" r="2.21" fill="#1f2a44"/>
+<text x="41.35" y="610" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Global Administrator</text>
+<circle cx="32.25" cy="628.46" r="2.21" fill="#1f2a44"/>
+<text x="41.35" y="632.75" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Privileged role administrator</text>
+<circle cx="32.25" cy="651.21" r="2.21" fill="#1f2a44"/>
+<text x="41.35" y="655.5" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">User administrator</text>
+<circle cx="32.25" cy="673.96" r="2.21" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13"><tspan x="41.35" y="678.25" font-weight="400" fill="#1f2a44">Conditional Access</tspan><tspan x="41.35" y="693.85" font-weight="400" fill="#1f2a44">administrator</tspan></text>
+<circle cx="32.25" cy="712.31" r="2.21" fill="#1f2a44"/>
+<text x="41.35" y="716.6" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Etc.</text>
+</g>
+<g id="privileged-access-vault" data-name="privileged-access-vault">
+<rect x="257" y="132" width="275" height="658" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="258" y="131.5" width="273" height="656.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="258" y="130" width="273" height="655" rx="9" fill="url(#tG)" stroke="#22a86d" stroke-width="1.7"/>
+<circle cx="285" cy="161" r="18" fill="#076540"/>
+<text x="285" y="167.48" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.6"><tspan x="312" y="157" font-weight="700" fill="#076540">Privileged access</tspan><tspan x="312" y="179.18" font-weight="700" fill="#076540">vault</tspan></text>
+<text x="394.5" y="208" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44" text-anchor="middle">For accounts that cannot use PIM</text>
+<g id="vault-1" data-fmw-original="fmw:security:vault">
+<rect x="356.5" y="228" width="76" height="69.92" rx="7" fill="url(#sv)"/>
+<rect x="362.5" y="234" width="64" height="57.92" rx="5" fill="#2c394d" stroke="#7d8fa8" stroke-width="2"/>
+<circle cx="391.46" cy="262.96" r="17" fill="#dfe7f1" stroke="#0d1420" stroke-width="2"/><path d="M378.46 262.96H404.46M391.46 249.96V275.96" stroke="#51627d" stroke-width="3.4" stroke-linecap="round"/><circle cx="391.46" cy="262.96" r="5" fill="#1670d2"/>
+<rect x="423.5" y="242" width="6" height="11" rx="2" fill="#a9b8cf"/>
+<rect x="423.5" y="274" width="6" height="11" rx="2" fill="#a9b8cf"/>
+</g>
+<circle cx="277.35" cy="333.58" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="286.73" y="338" font-weight="400" fill="#1f2a44">Stores and protects standing</tspan><tspan x="286.73" y="354.35" font-weight="400" fill="#1f2a44">credentials (on-premises and other</tspan><tspan x="286.73" y="370.7" font-weight="400" fill="#1f2a44">non-federated systems)</tspan></text>
+<circle cx="277.35" cy="388.25" r="2.28" fill="#1f2a44"/>
+<text x="286.73" y="392.67" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">Check-out with approval</text>
+<circle cx="277.35" cy="410.23" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="286.73" y="414.65" font-weight="400" fill="#1f2a44">Session recording (video, keystrokes,</tspan><tspan x="286.73" y="431" font-weight="400" fill="#1f2a44">commands)</tspan></text>
+<circle cx="277.35" cy="448.55" r="2.28" fill="#1f2a44"/>
+<text x="286.73" y="452.97" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">Automatic rotation on release</text>
+<circle cx="277.35" cy="470.53" r="2.28" fill="#1f2a44"/>
+<text x="286.73" y="474.95" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">Justified, time-bound access</text>
+<circle cx="277.35" cy="492.5" r="2.28" fill="#1f2a44"/>
+<text x="286.73" y="496.92" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">All activity logged to the SIEM</text>
+<rect x="269" y="560" width="251" height="200" rx="6" fill="#cdeedd" stroke="#cdeedd" stroke-width="1"/>
+<text x="282" y="584" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="700" fill="#076540">Typical use cases</text>
+<circle cx="285.25" cy="605.71" r="2.21" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13"><tspan x="294.35" y="610" font-weight="400" fill="#1f2a44">On-premises Tier-0 accounts during</tspan><tspan x="294.35" y="625.6" font-weight="400" fill="#1f2a44">coexistence</tspan></text>
+<circle cx="285.25" cy="644.06" r="2.21" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13"><tspan x="294.35" y="648.35" font-weight="400" fill="#1f2a44">Appliances and infrastructure</tspan><tspan x="294.35" y="663.95" font-weight="400" fill="#1f2a44">(without modern identity)</tspan></text>
+<circle cx="285.25" cy="682.41" r="2.21" fill="#1f2a44"/>
+<text x="294.35" y="686.7" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Legacy or non-federated systems</text>
+<circle cx="285.25" cy="705.16" r="2.21" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13"><tspan x="294.35" y="709.45" font-weight="400" fill="#1f2a44">Break-glass local accounts (if</tspan><tspan x="294.35" y="725.05" font-weight="400" fill="#1f2a44">required)</tspan></text>
+</g>
+<g id="emergency-access-accounts" data-name="emergency-access-accounts">
+<rect x="537" y="132" width="230" height="658" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="131.5" width="228" height="656.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="130" width="228" height="655" rx="9" fill="url(#tA)" stroke="#e8a02b" stroke-width="1.7"/>
+<circle cx="565" cy="161" r="18" fill="#b85400"/>
+<text x="565" y="167.48" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.6"><tspan x="592" y="157" font-weight="700" fill="#a84300">Emergency</tspan><tspan x="592" y="179.18" font-weight="700" fill="#a84300">access accounts</tspan></text>
+<text x="652" y="208" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44" text-anchor="middle">For tenant recovery only</text>
+<g id="icon-alert-1" data-icon-id="microsoft:azure:alerts" data-icon-sha256="7aef6aec8edcee33270555d2ed7cbaa65737266beced0649de3f484623512bc9" transform="translate(613 226) scale(4.33333)">
+<defs><linearGradient id="icon-alert-1-e4e1e494-21f1-4e9c-a6fa-0993efff08d3" x1="9" y1="17.2" x2="9" y2="-3.28" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5e9624" /><stop offset="0.18" stop-color="#629c25" /><stop offset="0.44" stop-color="#6dae2a" /><stop offset="0.73" stop-color="#7fcb30" /><stop offset="0.82" stop-color="#86d633" /></linearGradient></defs><g><path d="M17.5,2.5V13.33a.58.58,0,0,1-.58.58H12.4a.15.15,0,0,0-.15.14V15.8a.28.28,0,0,1-.45.23L9.08,13.94l-.09,0H1.08a.58.58,0,0,1-.58-.58V2.5a.58.58,0,0,1,.58-.59H16.92A.58.58,0,0,1,17.5,2.5Z" fill="url(#icon-alert-1-e4e1e494-21f1-4e9c-a6fa-0993efff08d3)" /><path d="M9.54,9.63H8.38A.36.36,0,0,1,8,9.29L7.8,3.43a.35.35,0,0,1,.35-.36h1.7a.35.35,0,0,1,.35.37L9.89,9.3A.35.35,0,0,1,9.54,9.63Z" fill="#fff" /><rect x="8.13" y="10.62" width="1.69" height="1.69" rx="0.61" fill="#fff" /></g>
+</g>
+<circle cx="557.35" cy="333.58" r="2.28" fill="#1f2a44"/>
+<text x="566.73" y="338" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">Two cloud-only accounts</text>
+<circle cx="557.35" cy="355.55" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="566.73" y="359.98" font-weight="400" fill="#1f2a44">Permanent Global</tspan><tspan x="566.73" y="376.32" font-weight="400" fill="#1f2a44">Administrator</tspan></text>
+<circle cx="557.35" cy="393.88" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="566.73" y="398.3" font-weight="400" fill="#1f2a44">Phishing-resistant credentials</tspan><tspan x="566.73" y="414.65" font-weight="400" fill="#1f2a44">(e.g., FIDO2 or PIV/CBA)</tspan></text>
+<circle cx="557.35" cy="432.2" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="566.73" y="436.62" font-weight="400" fill="#1f2a44">Excluded from blocking</tspan><tspan x="566.73" y="452.97" font-weight="400" fill="#1f2a44">Conditional Access policies</tspan></text>
+<circle cx="557.35" cy="470.53" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="566.73" y="474.95" font-weight="400" fill="#1f2a44">Stored securely with limited</tspan><tspan x="566.73" y="491.3" font-weight="400" fill="#1f2a44">custodians</tspan></text>
+<circle cx="557.35" cy="508.85" r="2.28" fill="#1f2a44"/>
+<text x="566.73" y="513.27" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">Alerted on every use</text>
+<circle cx="557.35" cy="530.83" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="566.73" y="535.25" font-weight="400" fill="#1f2a44">Validated at least every 90</tspan><tspan x="566.73" y="551.6" font-weight="400" fill="#1f2a44">days</tspan></text>
+<rect x="549" y="584" width="206" height="158" rx="6" fill="#fde2b8" stroke="#fde2b8" stroke-width="1"/>
+<text x="562" y="608" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="700" fill="#a84300">Usage principles</text>
+<circle cx="565.25" cy="629.71" r="2.21" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13"><tspan x="574.35" y="634" font-weight="400" fill="#1f2a44">Use only for true</tspan><tspan x="574.35" y="649.6" font-weight="400" fill="#1f2a44">emergencies</tspan></text>
+<circle cx="565.25" cy="668.06" r="2.21" fill="#1f2a44"/>
+<text x="574.35" y="672.35" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">No day-to-day use</text>
+<circle cx="565.25" cy="690.81" r="2.21" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13"><tspan x="574.35" y="695.1" font-weight="400" fill="#1f2a44">Follow documented</tspan><tspan x="574.35" y="710.7" font-weight="400" fill="#1f2a44">procedure</tspan></text>
+<circle cx="565.25" cy="729.16" r="2.21" fill="#1f2a44"/>
+<text x="574.35" y="733.45" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Record and review after use</text>
+</g>
+<g id="service-and-workload-identities" data-name="service-and-workload-identities">
+<rect x="772" y="132" width="248" height="658" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="773" y="131.5" width="246" height="656.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="773" y="130" width="246" height="655" rx="9" fill="url(#tP)" stroke="#8a63ea" stroke-width="1.7"/>
+<circle cx="800" cy="161" r="18" fill="#5b2fc0"/>
+<text x="800" y="167.48" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.6"><tspan x="827" y="157" font-weight="700" fill="#5b2fc0">Service and</tspan><tspan x="827" y="179.18" font-weight="700" fill="#5b2fc0">workload identities</tspan></text>
+<text x="896" y="208" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44" text-anchor="middle">For applications and automation</text>
+<g id="icon-managed-identity-1" data-icon-id="microsoft:azure:managed-identity" data-icon-sha256="2100bf636095348d0b75220450b5d88672c720f49c79972e95916e41e91ae169" transform="translate(857 226) scale(4.33333)">
+<defs><linearGradient id="icon-managed-identity-1-uuid-38c07977-ab9a-48eb-a668-cda3102bbd85" x1="7.697" y1="779.168" x2="14.082" y2="786.631" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#225086" /><stop offset="1" stop-color="#0055c5" /></linearGradient><linearGradient id="icon-managed-identity-1-uuid-aed4a7bc-b380-4c34-b841-2d0f34d24f17" x1="6.364" y1="778.164" x2="6.364" y2="794.412" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6df" /><stop offset="1" stop-color="#0294e4" /></linearGradient><linearGradient id="icon-managed-identity-1-uuid-e2a7b7f2-bf16-4a76-ba27-7d149ab8a194" x1="9.001" y1="775.956" x2="9.001" y2="794.845" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44dbf9" /><stop offset="1" stop-color="#cbf8ff" /></linearGradient><linearGradient id="icon-managed-identity-1-uuid-c67f3364-071c-41f9-a175-d3de1f837e0a" x1="13.5" y1="774.721" x2="13.5" y2="790.782" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#041642" /><stop offset="1" stop-color="#041642" stop-opacity=".25" /></linearGradient></defs><g><path d="m17.647,9.906L10.147,1.445c-.599-.676-1.694-.676-2.294,0L.353,9.906c-.579.654-.428,1.641.323,2.111l7.499,4.688c.5.313,1.148.313,1.648,0l7.499-4.688c.751-.469.902-1.457.323-2.111h0Z" fill="url(#icon-managed-identity-1-uuid-38c07977-ab9a-48eb-a668-cda3102bbd85)" stroke-width="0" /><path d="m10.148,1.445c-.599-.676-1.694-.676-2.294,0L.354,9.906c-.579.654-.428,1.641.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.197-.18,1.676-.487,0,0,0,0,.002-.001l1.804-1.128-4.364-2.728,4.474-5.047c.55-.627,1.377-1.026,2.302-1.026.472,0,.917.107,1.314.292l-2.579-2.909v-.002Z" fill="url(#icon-managed-identity-1-uuid-aed4a7bc-b380-4c34-b841-2d0f34d24f17)" stroke-width="0" /><polygon points="4.636 10.138 4.688 10.17 9.001 12.866 9.001 12.866 13.365 10.138 13.366 10.138 13.365 10.138 9.001 5.214 4.636 10.138" fill="url(#icon-managed-identity-1-uuid-e2a7b7f2-bf16-4a76-ba27-7d149ab8a194)" stroke-width="0" /><path d="m9.001,16.939c.287,0,.574-.078.824-.234l7.499-4.688c.751-.469.902-1.457.323-2.111L10.148,1.445c-.3-.338-.723-.507-1.147-.507v16.001Z" fill="url(#icon-managed-identity-1-uuid-c67f3364-071c-41f9-a175-d3de1f837e0a)" fill-opacity=".5" isolation="isolate" opacity=".5" stroke-width="0" /></g><g><path id="icon-managed-identity-1-uuid-f6648d86-048a-4f40-a6df-7ce120116a98" d="m16.512,10.831c.464-.458.468-1.206.01-1.67-.003-.003-.006-.006-.01-.01h0l-2.035-2.035c-.461-.461-1.208-.461-1.669,0h0l-2.035,2.035c-.456.467-.456,1.213,0,1.679l1.7,1.7c.061.063.094.147.092.234v3.155c-.003.108.041.213.122.285l.773.773c.095.104.255.112.359.017.006-.005.012-.011.017-.017l.743-.743h0l.448-.448c.058-.059.058-.154,0-.214l-.316-.315c-.067-.059-.074-.162-.014-.23.005-.005.009-.01.014-.014l.316-.316c.059-.063.059-.161,0-.224l-.316-.316c-.065-.054-.073-.15-.019-.215.006-.007.012-.013.019-.019l.316-.326c.058-.059.058-.154,0-.214l-.448-.448v-.163l1.934-1.944Zm-2.87-3.226c.371,0,.672.301.672.672s-.301.672-.672.672-.672-.301-.672-.672h0c0-.371.301-.672.672-.672Z" fill="#ffca00" stroke-width="0" /><path id="icon-managed-identity-1-uuid-e1697bf4-8e5d-4d62-90c9-6569d79d4944" d="m13.133,16.042h0c.055.057.145.058.201.003.031-.03.047-.072.043-.115v-2.605c.002-.051-.021-.1-.061-.132h0c-.064-.045-.153-.03-.199.034-.02.029-.029.064-.025.098v2.555c-.02.058-.004.122.041.163Z" fill="#ff9300" isolation="isolate" opacity=".75" stroke-width="0" /><rect id="icon-managed-identity-1-uuid-c930d4c2-9f41-48c7-adf7-acbd73af6fbf" x="12.014" y="9.834" width="3.348" height=".397" rx=".183" ry=".183" fill="#ff9300" isolation="isolate" opacity=".75" stroke-width="0" /><rect id="icon-managed-identity-1-uuid-755aaa46-8b89-45f5-9da0-8a42782c5ddd" x="12.014" y="10.475" width="3.348" height=".397" rx=".183" ry=".183" fill="#ff9300" isolation="isolate" opacity=".75" stroke-width="0" /></g>
+</g>
+<circle cx="792.35" cy="333.58" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="801.73" y="338" font-weight="400" fill="#1f2a44">Use managed identities where</tspan><tspan x="801.73" y="354.35" font-weight="400" fill="#1f2a44">possible (Azure, Arc, cloud</tspan><tspan x="801.73" y="370.7" font-weight="400" fill="#1f2a44">services)</tspan></text>
+<circle cx="792.35" cy="388.25" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="801.73" y="392.67" font-weight="400" fill="#1f2a44">Use workload identity federation</tspan><tspan x="801.73" y="409.02" font-weight="400" fill="#1f2a44">for external platforms</tspan></text>
+<circle cx="792.35" cy="426.57" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="801.73" y="431" font-weight="400" fill="#1f2a44">Use group managed service</tspan><tspan x="801.73" y="447.34" font-weight="400" fill="#1f2a44">accounts (gMSAs) on remaining</tspan><tspan x="801.73" y="463.69" font-weight="400" fill="#1f2a44">Kerberos islands</tspan></text>
+<circle cx="792.35" cy="481.25" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="801.73" y="485.67" font-weight="400" fill="#1f2a44">Vaulted service accounts only as</tspan><tspan x="801.73" y="502.02" font-weight="400" fill="#1f2a44">a last resort</tspan></text>
+<circle cx="792.35" cy="519.57" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="801.73" y="523.99" font-weight="400" fill="#1f2a44">Assign the minimum required</tspan><tspan x="801.73" y="540.34" font-weight="400" fill="#1f2a44">privilege</tspan></text>
+<circle cx="792.35" cy="557.89" r="2.28" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="801.73" y="562.32" font-weight="400" fill="#1f2a44">Monitor for privilege drift and</tspan><tspan x="801.73" y="578.66" font-weight="400" fill="#1f2a44">orphaned accounts</tspan></text>
+<rect x="784" y="636" width="224" height="140" rx="6" fill="#dccffa" stroke="#dccffa" stroke-width="1"/>
+<text x="797" y="660" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="700" fill="#5b2fc0">Examples</text>
+<circle cx="800.25" cy="676.71" r="2.21" fill="#1f2a44"/>
+<text x="809.35" y="681" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Automation and runbooks</text>
+<circle cx="800.25" cy="695.17" r="2.21" fill="#1f2a44"/>
+<text x="809.35" y="699.46" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Infrastructure services</text>
+<circle cx="800.25" cy="713.63" r="2.21" fill="#1f2a44"/>
+<text x="809.35" y="717.92" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Applications and APIs</text>
+<circle cx="800.25" cy="732.09" r="2.21" fill="#1f2a44"/>
+<text x="809.35" y="736.38" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Data platform services</text>
+<circle cx="800.25" cy="750.55" r="2.21" fill="#1f2a44"/>
+<text x="809.35" y="754.84" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#1f2a44">Legacy integrations</text>
+</g>
+<g id="to-policy" data-name="to-policy">
+<path d="M123 787V825H902V787M380 787V809H513M650 787V809H513" stroke="#0b5cb8" stroke-width="2.8" fill="none"/>
+<g id="connector-1">
+<path d="M513 856L507.06 843.76L513 846.7L518.94 843.76Z" fill="#0b5cb8"/>
+<path d="M513 808L513 847.43" stroke="#0b5cb8" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="access-request" data-name="access-request">
+<rect x="4" y="858" width="253" height="214" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="5" y="857.5" width="251" height="212.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="5" y="856" width="251" height="211" rx="9" fill="#f3f5f9" stroke="#a9b8cf" stroke-width="1.7"/>
+<text x="25" y="888" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.6" font-weight="700" fill="#0b2a5b">Access request</text>
+<g id="icon-administrator-1" data-icon-id="microsoft:azure:entra-identity-roles-and-administrators" data-icon-sha256="5e88e52170776cc04df1ad5ffe86f0c76db85c29535a09433654368590bccb3c" transform="translate(33 900) scale(4)">
+<defs><linearGradient id="icon-administrator-1-e78519cd-36d2-4ee5-987f-be84be24d95e" x1="7.93" y1="17.95" x2="7.93" y2="5.62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5e9624" /><stop offset="1" stop-color="#b4ec36" /></linearGradient><linearGradient id="icon-administrator-1-ac3f95ec-6391-4f34-b431-9534d4cdf013" x1="7.95" y1="9.21" x2="7.95" y2="-2.02" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5e9624" /><stop offset="1" stop-color="#b4ec36" /></linearGradient></defs><path d="M14,16.85a1.3,1.3,0,0,0,1.32-1.31.81.81,0,0,0,0-.16c-.52-4.15-2.88-7.53-7.4-7.53S1,10.71.51,15.39A1.34,1.34,0,0,0,1.7,16.85H14Z" fill="url(#icon-administrator-1-e78519cd-36d2-4ee5-987f-be84be24d95e)" /><path d="M8,8.83a4.16,4.16,0,0,1-2.26-.66L7.92,14l2.22-5.79A4.2,4.2,0,0,1,8,8.83Z" fill="#fff" /><circle cx="7.95" cy="4.67" r="4.17" fill="url(#icon-administrator-1-ac3f95ec-6391-4f34-b431-9534d4cdf013)" /><polygon points="17.49 11.13 17.49 15.37 13.85 17.5 13.85 13.26 17.49 11.13" fill="#32bedd" /><polygon points="17.49 11.13 13.85 13.26 10.21 11.13 13.85 9 17.49 11.13" fill="#9cebff" /><polygon points="13.85 13.26 13.85 17.5 10.21 15.37 10.21 11.13 13.85 13.26" fill="#50e6ff" /><polygon points="10.21 15.37 13.85 13.26 13.85 17.5 10.21 15.37" fill="#9cebff" /><polygon points="17.49 15.37 13.85 13.26 13.85 17.5 17.49 15.37" fill="#50e6ff" />
+</g>
+<g id="icon-endpoint-device-1" data-icon-id="microsoft:azure:devices" data-icon-sha256="b62d93b39a01d598b88e229ce71a867bdbef0b40f68630dda49f27c6549ff521" transform="translate(130 900) scale(4.22222)">
+<defs><linearGradient id="icon-endpoint-device-1-aea576e5-fef8-4bf5-a6dd-590c075a08c5" x1="8.34" y1="11.96" x2="8.34" y2="1.86" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d2ebff" /><stop offset="1" stop-color="#f0fffd" /></linearGradient><linearGradient id="icon-endpoint-device-1-ae1611cd-4cf1-4ed1-b5e1-db19220ee586" x1="14.15" y1="20.41" x2="14.15" y2="2.34" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.17" stop-color="#1c84dc" /><stop offset="0.38" stop-color="#3990e4" /><stop offset="0.59" stop-color="#4d99ea" /><stop offset="0.8" stop-color="#5a9eee" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-endpoint-device-1-bb0a651b-bb97-4569-a23e-5fed56c1e359" x1="14.15" y1="15.53" x2="14.15" y2="5.2" href="#icon-endpoint-device-1-aea576e5-fef8-4bf5-a6dd-590c075a08c5" /></defs><rect y="1.03" width="16.68" height="11.87" rx="0.6" fill="#0078d4" /><rect x="0.97" y="1.86" width="14.74" height="10.1" rx="0.3" opacity="0.9" fill="url(#icon-endpoint-device-1-aea576e5-fef8-4bf5-a6dd-590c075a08c5)" /><rect x="10.3" y="4.12" width="7.7" height="12.85" rx="0.3" fill="url(#icon-endpoint-device-1-ae1611cd-4cf1-4ed1-b5e1-db19220ee586)" /><rect x="13.27" y="4.55" width="1.77" height="0.24" rx="0.11" fill="#f2f2f2" /><rect x="11.03" y="5.2" width="6.25" height="10.33" rx="0.14" opacity="0.9" fill="url(#icon-endpoint-device-1-bb0a651b-bb97-4569-a23e-5fed56c1e359)" /><rect x="7.48" y="1.4" width="1.77" height="0.24" rx="0.11" fill="#f2f2f2" /><rect x="13.72" y="15.96" width="0.86" height="0.73" rx="0.2" fill="#f2f2f2" />
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4"><tspan x="22" y="1006" font-weight="400" fill="#1f2a44">Administrator, support staff</tspan><tspan x="22" y="1026.94" font-weight="400" fill="#1f2a44">or service requests elevated</tspan><tspan x="22" y="1047.89" font-weight="400" fill="#1f2a44">access to a resource.</tspan></text>
+</g>
+<g id="policy-and-approval" data-name="policy-and-approval">
+<rect x="297" y="861" width="432" height="211" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="298" y="860.5" width="430" height="209.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="298" y="859" width="430" height="208" rx="9" fill="url(#tB)" stroke="#1f7ad1" stroke-width="1.7"/>
+<text x="519" y="891" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.6" font-weight="700" fill="#0a4a9c" text-anchor="middle">Policy and approval</text>
+<g id="icon-azure-policy-1" data-icon-id="microsoft:azure:policy" data-icon-sha256="c3dc70003e793bf73b497f8d8501cdc81f930ce1777fdbfe9b7450afe477771a" transform="translate(314 918) scale(4.77778)">
+<defs><linearGradient id="icon-azure-policy-1-a7f731a9-5c58-44f4-8037-3c3627e98008" x1="8.45" y1="11.47" x2="8.45" y2="6.24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#198ab3" /><stop offset="0.16" stop-color="#1f9ac2" /><stop offset="0.5" stop-color="#29bade" /><stop offset="0.8" stop-color="#30cdef" /><stop offset="1" stop-color="#32d4f5" /></linearGradient></defs><ellipse cx="8.45" cy="8.85" rx="2.6" ry="2.61" fill="url(#icon-azure-policy-1-a7f731a9-5c58-44f4-8037-3c3627e98008)" /><ellipse cx="15.73" cy="4.77" rx="1.27" ry="1.28" fill="#32bedd" /><ellipse cx="15.73" cy="8.95" rx="1.27" ry="1.28" fill="#32bedd" /><ellipse cx="15.73" cy="13.12" rx="1.27" ry="1.28" fill="#32bedd" /><ellipse cx="12.83" cy="6.91" rx="1.27" ry="1.28" fill="#50e6ff" /><ellipse cx="12.83" cy="11.09" rx="1.27" ry="1.28" fill="#50e6ff" /><path d="M2.41,5.58A.24.24,0,0,1,2.5,5.5L8.32,2.11c.08,0,5,2.78,5,2.78a.24.24,0,0,0,.36-.21V3.59a.24.24,0,0,0-.12-.21S8.4.46,8.33.5L1.11,4.64,1,4.72Z" fill="#949494" /><path d="M13.3,13.14,8.56,15.87a.35.35,0,0,1-.11,0v1.6a.2.2,0,0,0,.11,0l5-2.86a.24.24,0,0,0,.12-.2V13.35A.24.24,0,0,0,13.3,13.14Z" fill="#949494" /><path d="M8.45,15.9a.31.31,0,0,1-.13,0L2.5,12.47a.22.22,0,0,1-.12-.2V5.7a.27.27,0,0,1,0-.12L1,4.72a.28.28,0,0,0,0,.13v8.27a.24.24,0,0,0,.11.21l7.22,4.14a.24.24,0,0,0,.12,0Z" fill="#b3b3b3" />
+</g>
+<circle cx="429.85" cy="920.92" r="2.62" fill="#1f2a44"/>
+<text x="440.63" y="926" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="400" fill="#1f2a44">Evaluate request against policy</text>
+<circle cx="429.85" cy="946.48" r="2.62" fill="#1f2a44"/>
+<text x="440.63" y="951.56" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="400" fill="#1f2a44">Check identity, device and risk signals</text>
+<circle cx="429.85" cy="972.05" r="2.62" fill="#1f2a44"/>
+<text x="440.63" y="977.13" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="400" fill="#1f2a44">Require approval where configured</text>
+<circle cx="429.85" cy="997.61" r="2.62" fill="#1f2a44"/>
+<text x="440.63" y="1002.69" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="400" fill="#1f2a44">Enforce time, scope and justification</text>
+<circle cx="429.85" cy="1023.17" r="2.62" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4"><tspan x="440.63" y="1028.26" font-weight="400" fill="#1f2a44">Use PIM, vault or emergency path as</tspan><tspan x="440.63" y="1047.66" font-weight="400" fill="#1f2a44">appropriate</tspan></text>
+</g>
+<g id="granted-access" data-name="granted-access">
+<rect x="769" y="858" width="251" height="214" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="770" y="857.5" width="249" height="212.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="770" y="856" width="249" height="211" rx="9" fill="url(#tP)" stroke="#8a63ea" stroke-width="1.7"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19"><tspan x="786" y="885" font-weight="700" fill="#5b2fc0">Granted access</tspan><tspan x="786" y="908.56" font-weight="700" fill="#5b2fc0">(with controls)</tspan></text>
+<g id="icon-conditional-access-1" data-icon-id="microsoft:azure:conditional-access" data-icon-sha256="a2b134ba1ea7e774a0e493b3e4e4a8d4b72e5dfc6e1b350960360e1f0c26243a" transform="translate(786 928) scale(3.33333)">
+<defs><linearGradient id="icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c" x1="9" y1="16.79" x2="9" y2="1.21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.06" stop-color="#0a7cd7" /><stop offset="0.34" stop-color="#2e8ce1" /><stop offset="0.59" stop-color="#4897e9" /><stop offset="0.82" stop-color="#589eed" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient></defs><path d="M16.08,8.44c0,4.57-5.62,8.25-6.85,9a.43.43,0,0,1-.46,0c-1.23-.74-6.85-4.42-6.85-9V2.94a.44.44,0,0,1,.43-.44C6.73,2.39,5.72.5,9,.5s2.27,1.89,6.65,2a.44.44,0,0,1,.43.44Z" fill="#0078d4" /><path d="M15.5,8.48c0,4.2-5.16,7.57-6.29,8.25a.4.4,0,0,1-.42,0C7.66,16.05,2.5,12.68,2.5,8.48v-5A.41.41,0,0,1,2.9,3C6.92,2.93,6,1.21,9,1.21S11.08,2.93,15.1,3a.41.41,0,0,1,.4.4Z" fill="url(#icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c)" /><path d="M11.85,7.66h-.4V6.24a2.62,2.62,0,0,0-.7-1.81,2.37,2.37,0,0,0-3.48,0,2.61,2.61,0,0,0-.7,1.81V7.66h-.4A.32.32,0,0,0,5.82,8v3.68a.32.32,0,0,0,.33.32h5.7a.32.32,0,0,0,.33-.32V8A.32.32,0,0,0,11.85,7.66Zm-1.55,0H7.7V6.22a1.43,1.43,0,0,1,.41-1,1.19,1.19,0,0,1,1.78,0,1.56,1.56,0,0,1,.16.2h0a1.4,1.4,0,0,1,.25.79Z" fill="#ffbd02" /><path d="M6.15,7.66h5.7a.32.32,0,0,1,.21.08L5.94,11.9a.33.33,0,0,1-.12-.24V8A.32.32,0,0,1,6.15,7.66Z" fill="#ffe452" /><path d="M11.85,7.66H6.15a.32.32,0,0,0-.21.08l6.12,4.16a.3.3,0,0,0,.12-.24V8A.32.32,0,0,0,11.85,7.66Z" fill="#ffd400" opacity="0.5" />
+</g>
+<circle cx="861.25" cy="938.71" r="2.21" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13"><tspan x="870.35" y="943" font-weight="400" fill="#1f2a44">Time-bound and</tspan><tspan x="870.35" y="959.9" font-weight="400" fill="#1f2a44">scoped</tspan></text>
+<circle cx="861.25" cy="979.01" r="2.21" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13"><tspan x="870.35" y="983.3" font-weight="400" fill="#1f2a44">Monitored and</tspan><tspan x="870.35" y="1000.2" font-weight="400" fill="#1f2a44">recorded</tspan></text>
+<circle cx="861.25" cy="1019.31" r="2.21" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13"><tspan x="870.35" y="1023.6" font-weight="400" fill="#1f2a44">Automatically removed</tspan><tspan x="870.35" y="1040.5" font-weight="400" fill="#1f2a44">at expiration</tspan></text>
+</g>
+<g id="request-flow" data-name="request-flow">
+<g id="connector-2">
+<path d="M296 955L283.76 960.94L286.7 955L283.76 949.06Z" fill="#64748b"/>
+<path d="M258 955L287.43 955" stroke="#64748b" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+<g id="connector-3">
+<path d="M768 955L755.76 960.94L758.7 955L755.76 949.06Z" fill="#64748b"/>
+<path d="M730 955L759.43 955" stroke="#64748b" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+<path d="M900 1069V1109H124V1090" stroke="#64748b" stroke-width="3.4" fill="none"/>
+<g id="connector-4">
+<path d="M124 1069L129.61 1080.56L124 1077.79L118.39 1080.56Z" fill="#64748b"/>
+<path d="M124 1100L124 1077.09" stroke="#64748b" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<text x="506" y="1100" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.6" font-weight="700" fill="#0b2a5b" text-anchor="middle">Access expires or is revoked</text>
+<text x="506" y="1134" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.6" font-weight="400" fill="#1f2a44" text-anchor="middle">All activity is logged and reviewed</text>
+</g>
+<g id="monitoring-and-governance" data-name="monitoring-and-governance">
+<rect x="5" y="1159" width="1014" height="193" rx="9" fill="#dceefd" stroke="#8dbdf0" stroke-width="1.6"/>
+<rect x="13" y="1185" width="566" height="154" rx="7" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<rect x="612" y="1185" width="400" height="154" rx="7" fill="#f7fbff" stroke="#f7fbff" stroke-width="1"/>
+<g id="icon-metrics-1" data-icon-id="microsoft:azure:metrics" data-icon-sha256="6e02b7c9aa4381d3b1f7e691a5b76310536d15b94cc90d5b18d96cc60b4f3136" transform="translate(28 1222) scale(4.22222)">
+<defs><linearGradient id="icon-metrics-1-e1d73f47-752a-4159-9841-f0e298db8522" x1="6.57" y1="7.06" x2="6.57" y2="3.76" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset="1" stop-color="#b77af4" /></linearGradient><linearGradient id="icon-metrics-1-e8c6440a-2701-4507-8d04-c5dedd18bcf2" x1="11.02" y1="11.15" x2="11.02" y2="7.86" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset="1" stop-color="#b77af4" /></linearGradient><linearGradient id="icon-metrics-1-b40385c6-522c-4b7d-afa0-c8216f314bdf" x1="15.15" y1="3.79" x2="15.15" y2="0.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset="1" stop-color="#b77af4" /></linearGradient><linearGradient id="icon-metrics-1-a5c9d1e7-33fb-4353-b4bd-5d3732a54634" x1="2.85" y1="11.86" x2="2.85" y2="8.57" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset="1" stop-color="#b77af4" /></linearGradient></defs><polygon points="14.73 1.62 10.74 8.72 6.52 4.42 2.17 10.06 3.19 10.86 6.64 6.41 11.02 10.88 15.86 2.27 14.73 1.62" fill="#b796f9" /><ellipse cx="6.57" cy="5.41" rx="1.64" ry="1.65" fill="url(#icon-metrics-1-e1d73f47-752a-4159-9841-f0e298db8522)" /><ellipse cx="11.02" cy="9.5" rx="1.64" ry="1.65" fill="url(#icon-metrics-1-e8c6440a-2701-4507-8d04-c5dedd18bcf2)" /><ellipse cx="15.15" cy="2.15" rx="1.64" ry="1.65" fill="url(#icon-metrics-1-b40385c6-522c-4b7d-afa0-c8216f314bdf)" /><ellipse cx="2.85" cy="10.22" rx="1.64" ry="1.65" fill="url(#icon-metrics-1-a5c9d1e7-33fb-4353-b4bd-5d3732a54634)" /><rect x="5.67" y="9.92" width="2.58" height="7.58" rx="0.28" fill="#0078d4" /><rect x="9.78" y="12.54" width="2.58" height="4.96" rx="0.28" fill="#005ba1" /><rect x="13.89" y="7.38" width="2.58" height="10.12" rx="0.28" fill="#005ba1" /><rect x="1.56" y="12.54" width="2.58" height="4.96" rx="0.28" fill="#5ea0ef" />
+</g>
+<text x="116" y="1215" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Monitoring, evidence and drift detection</text>
+<circle cx="125.6" cy="1238.25" r="2.45" fill="#1f2a44"/>
+<text x="135.68" y="1243" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.4" font-weight="400" fill="#1f2a44">PIM, vault, sign-in and audit logs flow to the SIEM</text>
+<circle cx="125.6" cy="1263.02" r="2.45" fill="#1f2a44"/>
+<text x="135.68" y="1267.77" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.4" font-weight="400" fill="#1f2a44">Detect privilege drift (unauthorized standing access)</text>
+<circle cx="125.6" cy="1287.78" r="2.45" fill="#1f2a44"/>
+<text x="135.68" y="1292.54" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.4" font-weight="400" fill="#1f2a44">Detect orphaned credentials (vaulted accounts with no owner)</text>
+<circle cx="125.6" cy="1312.55" r="2.45" fill="#1f2a44"/>
+<text x="135.68" y="1317.3" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.4" font-weight="400" fill="#1f2a44">Generate evidence for compliance and authorization</text>
+<path d="M583 1241H596V1234L609 1248L596 1262V1255H583Z" fill="#8a9bb3"/>
+<g id="icon-authoritative-database-1" data-icon-id="microsoft:azure:production-ready-database" data-icon-sha256="47fc274cb11fb329d3e98106eba95b4d637e807161a23b1c8535b06d2cb510ca" transform="translate(620 1218) scale(3.77778)">
+<defs><linearGradient id="icon-authoritative-database-1-bbea4008-b54f-481b-9ea1-2a2ddabf3b42" x1="0.072" y1="12.971" x2="12.822" y2="12.971" gradientTransform="translate(2.584 -2.826) rotate(0.147)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.068" stop-color="#0060a9" /><stop offset="0.356" stop-color="#0071c8" /><stop offset="0.517" stop-color="#0078d4" /><stop offset="0.642" stop-color="#0074cd" /><stop offset="0.82" stop-color="#006abb" /><stop offset="1" stop-color="#005ba1" /></linearGradient></defs><g id="icon-authoritative-database-1-bdd66f0d-1091-4867-9f64-cdf433204a8a"><g><g><path d="M9.01,5.145C5.489,5.136,2.638,4.089,2.641,2.806L2.609,15.161c0,1.272,2.8,2.312,6.282,2.338h.087c3.521.009,6.378-1.023,6.381-2.306l.032-12.355C15.388,4.122,12.531,5.154,9.01,5.145Z" fill="url(#icon-authoritative-database-1-bbea4008-b54f-481b-9ea1-2a2ddabf3b42)" /><path d="M15.391,2.839c0,1.282-2.86,2.315-6.381,2.306S2.638,4.089,2.641,2.806,5.5.491,9.022.5s6.372,1.056,6.369,2.339" fill="#e6e6e6" /><path d="M13.9,2.647c0,.816-2.192,1.471-4.89,1.464S4.127,3.438,4.129,2.622,6.321,1.151,9.02,1.158s4.885.673,4.883,1.489" fill="#50e6ff" /><path d="M9.015,2.975a11.749,11.749,0,0,0-3.872.55,11.336,11.336,0,0,0,3.87.586,11.343,11.343,0,0,0,3.872-.566A11.74,11.74,0,0,0,9.015,2.975Z" fill="#198ab3" /></g><g><path d="M5.986,10.089h.852a.262.262,0,0,1,.262.262v3.385A.262.262,0,0,1,6.838,14h-.59a.262.262,0,0,1-.262-.262V10.089A0,0,0,0,1,5.986,10.089Z" transform="translate(19.687 15.934) rotate(135)" fill="#fff" /><path d="M9.7,6.562h.852a0,0,0,0,1,0,0v7.785a.262.262,0,0,1-.262.262H9.7a.262.262,0,0,1-.262-.262V6.825A.262.262,0,0,1,9.7,6.562Z" transform="translate(9.575 25.138) rotate(-135)" fill="#f2f2f2" /></g></g></g>
+</g>
+<text x="706" y="1212" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4" font-weight="700" fill="#0a4a9c" letter-spacing="-0.2">Governance and continuous review</text>
+<circle cx="705.15" cy="1233.84" r="2.14" fill="#1f2a44"/>
+<text x="713.97" y="1238" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="400" fill="#1f2a44">Regular access reviews and certifications</text>
+<circle cx="705.15" cy="1255.51" r="2.14" fill="#1f2a44"/>
+<text x="713.97" y="1259.67" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="400" fill="#1f2a44">Remove unnecessary privileged access</text>
+<circle cx="705.15" cy="1277.19" r="2.14" fill="#1f2a44"/>
+<text x="713.97" y="1281.34" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="400" fill="#1f2a44">Validate emergency accounts</text>
+<circle cx="705.15" cy="1298.86" r="2.14" fill="#1f2a44"/>
+<text x="713.97" y="1303.02" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="400" fill="#1f2a44">Track exceptions and document risk acceptance</text>
+<circle cx="705.15" cy="1320.53" r="2.14" fill="#1f2a44"/>
+<text x="713.97" y="1324.69" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="400" fill="#1f2a44">Report to leadership and oversight bodies</text>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="5" y="1370" width="1014" height="149" rx="9" fill="#e6f7ee" stroke="#8fd6b8" stroke-width="1.6"/>
+<g id="icon-evidence-record-1" data-icon-id="microsoft:azure:compliance" data-icon-sha256="761466138e3ca1a5f75967554394b3369416b3317f14ab79f0b77e5201288706" transform="translate(32 1400) scale(4.66667)">
+<defs><linearGradient id="icon-evidence-record-1-ec34cf3c-0705-4609-8eda-9dd9d51977d2" x1="9" y1="17.5" x2="9" y2="0.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.82" stop-color="#5ea0ef" /></linearGradient></defs><g><path d="M10,.63H2.73a.57.57,0,0,0-.57.57V16.8a.57.57,0,0,0,.57.57H15.27a.57.57,0,0,0,.57-.57V6.48a.58.58,0,0,0-.57-.58H11.11a.56.56,0,0,1-.57-.57V1.2A.57.57,0,0,0,10,.63Z" fill="#fff" /><path d="M9.7,1.36V5.28a1.44,1.44,0,0,0,1.44,1.43h3.95v9.93H2.91V1.36H9.7M10,.5H2.64a.58.58,0,0,0-.58.58V16.92a.58.58,0,0,0,.58.58H15.36a.58.58,0,0,0,.58-.58V6.44a.58.58,0,0,0-.58-.58H11.14a.58.58,0,0,1-.58-.58V1.08A.58.58,0,0,0,10,.5Z" fill="url(#icon-evidence-record-1-ec34cf3c-0705-4609-8eda-9dd9d51977d2)" /><path d="M15.72,6,10.36.63V5a1,1,0,0,0,1,1Z" fill="#0078d4" /><path id="icon-evidence-record-1-a3a9e1d3-9e08-4e6c-b1f3-95c11e84f06a" d="M10.41,11.18a2.21,2.21,0,0,1-2.93,0L7.3,14.81a.29.29,0,0,0,.5.22l1.12-1.15L10.06,15a.29.29,0,0,0,.49-.22Z" fill="#b31b1b" /><ellipse id="icon-evidence-record-1-a09a1db5-9087-43a3-902a-422185a7e3a0" cx="8.98" cy="9.31" rx="2.61" ry="2.62" fill="#e62323" /><ellipse id="icon-evidence-record-1-ac490612-dbc7-498b-b2fc-d820fcb1a7b0" cx="8.98" cy="9.31" rx="1.98" ry="1.99" fill="#ffd400" /></g>
+</g>
+<g id="connector-5">
+<path d="M140 1390L140 1502" stroke="#22a86d" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text x="160" y="1411" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#076540">Result</text>
+<text x="160" y="1437" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.4" font-weight="700" fill="#076540" letter-spacing="-0.3">Controlled privileged access with strong security and accountability</text>
+<circle cx="165.47" cy="1465.41" r="2.36" fill="#1f2a44"/>
+<text x="175.21" y="1470" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.9" font-weight="400" fill="#1f2a44">Just-in-time for people, vaulted for what cannot be JIT, emergency only for recovery, and modern identities for workloads.</text>
+<circle cx="165.47" cy="1490.43" r="2.36" fill="#1f2a44"/>
+<text x="175.21" y="1495.02" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.9" font-weight="400" fill="#1f2a44">Full visibility, auditability and evidence across all privileged access paths.</text>
+</g>
+</svg>
