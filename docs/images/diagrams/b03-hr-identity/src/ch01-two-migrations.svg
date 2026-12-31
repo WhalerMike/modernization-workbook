@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024"><rect width="1536" height="1024" fill="#FFFFFF"/>
+<text x="768" y="38" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="34" font-weight="700" fill="#082957" text-anchor="middle">Book 03 – Chapter 01: Overview and Applicability</text>
+<text x="768" y="70" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="24" font-weight="700" fill="#0878C9" text-anchor="middle">Two migrations. One governed, HR-driven identity program.</text>
+<text x="768" y="100" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="17" font-weight="400" fill="#082957" text-anchor="middle">Use Federal HR 2.0 and the Active Directory to Microsoft Entra ID migration together to establish HR-driven identity:</text>
+<text x="768" y="122" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="17" font-weight="400" fill="#082957" text-anchor="middle">authoritative workforce facts, governed identity services, and consistent access with evidence.</text>
+<defs>
+<symbol id="i-building" viewBox="0 0 48 52"><path fill="currentColor" d="M24 0 0 14h6v5h36v-5h6L24 0zM5 47h38v5H5zM9 20h6v24H9zm12 0h6v24h-6zm12 0h6v24h-6z"/></symbol>
+<symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="5" fill="currentColor"/><path d="M4 23c0-7 16-7 16 0" fill="currentColor"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M8 8h8M8 13h8M8 18h6" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-org" viewBox="0 0 24 24"><circle cx="12" cy="5" r="4" fill="currentColor"/><circle cx="5" cy="18" r="4" fill="currentColor"/><circle cx="19" cy="18" r="4" fill="currentColor"/><path d="M12 9v4M5 14l7-4 7 4" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8z" fill="currentColor"/><circle cx="12" cy="10" r="3" fill="white"/></symbol>
+<symbol id="i-server" viewBox="0 0 48 48"><rect x="2" y="1" width="44" height="46" rx="3" fill="currentColor"/><circle cx="10" cy="13" r="2.5" fill="white"/><path d="M17 13h22M17 24h22M17 35h22" stroke="white" stroke-width="4"/><circle cx="10" cy="24" r="2.5" fill="white"/><circle cx="10" cy="35" r="2.5" fill="white"/></symbol>
+<symbol id="i-shield" viewBox="0 0 50 60"><path d="M25 1c12 9 22 10 22 10v19c0 18-22 29-22 29S3 48 3 30V11S13 10 25 1z" fill="currentColor"/><path d="m14 30 8 8 16-19" stroke="white" stroke-width="4" fill="none"/></symbol>
+<symbol id="i-db" viewBox="0 0 44 48"><ellipse cx="22" cy="7" rx="21" ry="7" fill="currentColor"/><path d="M1 7v14c0 5 9 8 21 8s21-3 21-8V7c0 5-9 8-21 8S1 12 1 7zm0 17v14c0 5 9 8 21 8s21-3 21-8V24c0 5-9 8-21 8S1 29 1 24z" fill="currentColor"/></symbol>
+<symbol id="i-gear" viewBox="0 0 48 48"><path fill="currentColor" d="M24 1l4 6 7-1 2 7 6 3-2 7 4 6-6 4-1 7-7 1-5 6-6-4-7 2-3-7-7-2 1-7-4-5 6-5 1-7 7-2 4-6z"/><circle cx="24" cy="24" r="7" fill="white"/></symbol>
+<symbol id="i-id" viewBox="0 0 76 56"><rect x="1" y="1" width="74" height="54" rx="6" fill="currentColor"/><circle cx="23" cy="21" r="8" fill="white"/><path d="M11 44c2-12 22-12 24 0" fill="white"/><path d="M43 17h24M43 29h24" stroke="white" stroke-width="4"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 48 32"><path d="M6 30h36a10 10 0 0 0 0-20 15 15 0 0 0-29-1A12 12 0 0 0 6 30z" fill="currentColor"/></symbol>
+<symbol id="i-lock" viewBox="0 0 44 54"><rect x="5" y="22" width="34" height="30" rx="3" fill="currentColor"/><path d="M12 22v-8a10 10 0 0 1 20 0v8" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="22" cy="36" r="3" fill="white"/><rect x="20" y="38" width="4" height="8" fill="white"/></symbol>
+<symbol id="i-laptop" viewBox="0 0 52 42"><rect x="5" y="2" width="42" height="29" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><path d="M2 37h48M17 37l4-6m14 6-4-6" stroke="currentColor" stroke-width="3" fill="none"/></symbol>
+<symbol id="i-apps" viewBox="0 0 46 46"><g fill="currentColor"><rect x="1" y="1" width="19" height="19" rx="2"/><rect x="26" y="1" width="19" height="19" rx="2"/><rect x="1" y="26" width="19" height="19" rx="2"/><rect x="26" y="26" width="19" height="19" rx="2"/></g></symbol>
+<symbol id="i-evidence" viewBox="0 0 56 58"><path d="M3 2h29l12 12v41H3z" fill="currentColor"/><path d="M32 2v13h12" fill="#DCECF9"/><circle cx="39" cy="41" r="9" fill="none" stroke="#DCECF9" stroke-width="4"/><path d="m46 48 8 8" stroke="currentColor" stroke-width="5"/></symbol>
+</defs>
+<rect x="25" y="140" width="360" height="346" rx="15" fill="#E7F4FE" stroke="#91CFF4" stroke-width="1"/>
+<use href="#i-building" x="46" y="152" width="48" height="52" style="color:#174F88"/>
+<text x="112" y="173" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="20" font-weight="700" fill="#082957" text-anchor="start">Federal HR / Core HCM</text>
+<text x="112" y="197" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="16" font-weight="400" fill="#082957" text-anchor="start">Authoritative workforce facts</text>
+<use href="#i-person" x="46" y="218" width="20" height="20" style="color:#174F88"/>
+<text x="80" y="235" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Employee (OPM standards)</text>
+<use href="#i-doc" x="46" y="244" width="20" height="20" style="color:#174F88"/>
+<text x="80" y="261" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Position / series / grade</text>
+<use href="#i-org" x="46" y="270" width="20" height="20" style="color:#174F88"/>
+<text x="80" y="287" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Organization / department</text>
+<use href="#i-pin" x="46" y="296" width="20" height="20" style="color:#174F88"/>
+<text x="80" y="313" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Location / worksite</text>
+<use href="#i-doc" x="46" y="322" width="20" height="20" style="color:#174F88"/>
+<text x="80" y="339" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Employment status (effective-dated)</text>
+<use href="#i-doc" x="46" y="348" width="20" height="20" style="color:#174F88"/>
+<text x="80" y="365" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Action type (hire, transfer, conversion,</text>
+<text x="80" y="391" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">leave, separation, etc.)</text>
+<use href="#i-person" x="46" y="400" width="20" height="20" style="color:#174F88"/>
+<text x="80" y="417" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Contractors and vendors: their own source</text>
+<rect x="30" y="431" width="350" height="50" rx="4" fill="#287FBE" stroke="#287FBE" stroke-width="1"/>
+<text x="205.0" y="451" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AUTHORITY: HR</text>
+<text x="205.0" y="472" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">Employment facts, federal employees only</text>
+<rect x="25" y="504" width="360" height="319" rx="15" fill="#E9F6F0" stroke="#9DD9B7" stroke-width="1"/>
+<use href="#i-server" x="47" y="520" width="44" height="48" style="color:#177746"/>
+<text x="110" y="536" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#124B34" text-anchor="start">Active Directory (current state)</text>
+<text x="110" y="560" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="16" font-weight="400" fill="#124B34" text-anchor="start">Existing identities and dependencies</text>
+<use href="#i-person" x="46" y="583" width="20" height="20" style="color:#177746"/>
+<text x="80" y="600" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#123E2E" text-anchor="start">Users, computers and service accounts</text>
+<use href="#i-org" x="46" y="611" width="20" height="20" style="color:#177746"/>
+<text x="80" y="628" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#123E2E" text-anchor="start">Groups and OUs</text>
+<use href="#i-doc" x="46" y="639" width="20" height="20" style="color:#177746"/>
+<text x="80" y="656" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#123E2E" text-anchor="start">Group Policy and configuration</text>
+<use href="#i-apps" x="46" y="667" width="20" height="20" style="color:#177746"/>
+<text x="80" y="684" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#123E2E" text-anchor="start">Applications and legacy systems</text>
+<use href="#i-gear" x="46" y="695" width="20" height="20" style="color:#177746"/>
+<text x="80" y="712" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#123E2E" text-anchor="start">Trusts and domain relationships</text>
+<use href="#i-org" x="46" y="723" width="20" height="20" style="color:#177746"/>
+<text x="80" y="740" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#123E2E" text-anchor="start">SPNs and Kerberos dependencies</text>
+<rect x="30" y="762" width="350" height="55" rx="4" fill="#177746" stroke="#177746" stroke-width="1"/>
+<text x="205.0" y="782" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AUTHORITY: CURRENT DIRECTORY</text>
+<text x="205.0" y="803" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">Identity data until migration is complete</text>
+<rect x="439" y="183" width="190" height="648" rx="14" fill="#F4F8FC" stroke="#C9D6E4" stroke-width="1"/>
+<text x="534" y="218" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#082957" text-anchor="middle">Source-boundary</text>
+<text x="534" y="241" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#082957" text-anchor="middle">validation and</text>
+<text x="534" y="264" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#082957" text-anchor="middle">normalization</text>
+<use href="#i-shield" x="511" y="292" width="48" height="58" style="color:#3C70A8"/>
+<text x="534" y="368" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">Validate source</text>
+<text x="534" y="390" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">data quality</text>
+<use href="#i-db" x="513" y="405" width="43" height="47" style="color:#346A9F"/>
+<text x="534" y="469" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">Transform to</text>
+<text x="534" y="491" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">OPM standard</text>
+<text x="534" y="513" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">attributes</text>
+<use href="#i-gear" x="511" y="529" width="47" height="47" style="color:#315F92"/>
+<text x="534" y="591" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">Apply business</text>
+<text x="534" y="613" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">rules and mappings</text>
+<use href="#i-doc" x="518" y="630" width="34" height="39" style="color:#365F90"/>
+<text x="534" y="692" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">Handle exceptions</text>
+<text x="534" y="714" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">and corrections</text>
+<rect x="445" y="728" width="178" height="96" rx="4" fill="#36577D" stroke="#36577D" stroke-width="1"/>
+<text x="534.0" y="748" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AUTHORITY: JOINT</text>
+<text x="534.0" y="769" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">Validate, normalize</text>
+<text x="534.0" y="787" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">and map to the</text>
+<text x="534.0" y="805" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">workforce identity model</text>
+<rect x="654" y="183" width="231" height="648" rx="14" fill="#E7F4FE" stroke="#91CDF3" stroke-width="1"/>
+<text x="770" y="218" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#082957" text-anchor="middle">Governed</text>
+<text x="770" y="241" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#082957" text-anchor="middle">workforce identity</text>
+<text x="770" y="264" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#082957" text-anchor="middle">model</text>
+<use href="#i-id" x="731" y="293" width="76" height="56" style="color:#3974AD"/>
+<text x="678" y="384" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Unified identity model</text>
+<text x="678" y="405" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">(people, roles, organizations)</text>
+<text x="678" y="441" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">OPM standard attributes</text>
+<text x="678" y="478" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Employees and contractors</text>
+<text x="678" y="499" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">in a common model</text>
+<text x="678" y="536" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Lifecycle rules (joiner,</text>
+<text x="678" y="557" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">mover, leaver, rehire)</text>
+<text x="678" y="594" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">Attribute-driven groups</text>
+<text x="678" y="615" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="start">and entitlements</text>
+<rect x="659" y="728" width="220" height="96" rx="4" fill="#287FBE" stroke="#287FBE" stroke-width="1"/>
+<text x="769.0" y="748" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AUTHORITY: PROGRAM</text>
+<text x="769.0" y="769" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">Identity model, rules</text>
+<text x="769.0" y="787" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">and lifecycle governance</text>
+<rect x="909" y="183" width="256" height="648" rx="14" fill="#F4F8FC" stroke="#C3D1DE" stroke-width="1"/>
+<text x="1037" y="218" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#082957" text-anchor="middle">Provisioning and</text>
+<text x="1037" y="241" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#082957" text-anchor="middle">lifecycle services</text>
+<use href="#i-gear" x="946" y="244" width="32" height="32" style="color:#3974AD"/>
+<use href="#i-gear" x="934" y="260" width="26" height="26" style="color:#3974AD"/>
+<rect x="928" y="290" width="220" height="177" rx="10" fill="#D3EBFE" stroke="#77C1EF" stroke-width="1"/>
+<use href="#i-cloud" x="946" y="305" width="42" height="29" style="color:#1685C8"/>
+<text x="990" y="323" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="700" fill="#082957" text-anchor="start">Microsoft Entra ID</text>
+<text x="948" y="359" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">User accounts</text>
+<text x="948" y="388" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Groups and administrative units</text>
+<text x="948" y="417" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Dynamic groups (attributes)</text>
+<text x="948" y="446" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Conditional Access evaluation</text>
+<rect x="928" y="488" width="220" height="202" rx="10" fill="#E2F4E8" stroke="#9FD8B3" stroke-width="1"/>
+<use href="#i-server" x="946" y="502" width="34" height="36" style="color:#176E47"/>
+<text x="990" y="517" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="700" fill="#124B34" text-anchor="start">Active Directory</text>
+<text x="990" y="538" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#124B34" text-anchor="start">(remaining)</text>
+<use href="#i-person" x="947" y="556" width="18" height="18" style="color:#176E47"/>
+<use href="#i-doc" x="947" y="607" width="18" height="20" style="color:#176E47"/>
+<use href="#i-doc" x="947" y="653" width="18" height="20" style="color:#176E47"/>
+<text x="973" y="570" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#124B34" text-anchor="start">Accounts for applications</text>
+<text x="973" y="590" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#124B34" text-anchor="start">that still require AD</text>
+<text x="973" y="627" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#124B34" text-anchor="start">Provisioned from the same</text>
+<text x="973" y="647" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#124B34" text-anchor="start">HR source</text>
+<text x="973" y="674" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#124B34" text-anchor="start">Decommission over time</text>
+<rect x="915" y="724" width="244" height="100" rx="4" fill="#36577D" stroke="#36577D" stroke-width="1"/>
+<text x="1037.0" y="744" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AUTHORITY: IDENTITY PLATFORM</text>
+<text x="1037.0" y="765" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">Accounts, authentication,</text>
+<text x="1037.0" y="783" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">sessions, directory objects,</text>
+<text x="1037.0" y="801" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">and policy enforcement</text>
+<rect x="1197" y="142" width="321" height="646" rx="12" fill="#F3F8FC" stroke="#C7D4E0" stroke-width="1"/>
+<text x="1358" y="172" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="19" font-weight="700" fill="#082957" text-anchor="middle">Downstream services</text>
+<text x="1358" y="193" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="15" font-weight="400" fill="#082957" text-anchor="middle">(consume identity)</text>
+<rect x="1208" y="207" width="300" height="120" rx="11" fill="#E7E0F5" stroke="#BBA7DD" stroke-width="1"/>
+<use href="#i-lock" x="1225" y="221" width="46" height="46" style="color:#6D4794"/>
+<text x="1283" y="232" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#19264A" text-anchor="start">Credentialing (PIV / CBA)</text>
+<text x="1283" y="256" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Issue, renew, revoke credentials</text>
+<text x="1283" y="276" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Map to workforce identity</text>
+<rect x="1208" y="284" width="300" height="43" rx="4" fill="#8160A9" stroke="#8160A9" stroke-width="1"/>
+<text x="1358.0" y="304" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AUTHORITY: PIV SYSTEM</text>
+<text x="1358.0" y="325" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">Credential issuance and revocation</text>
+<rect x="1208" y="340" width="300" height="130" rx="11" fill="#D6F1E7" stroke="#9DD8B7" stroke-width="1"/>
+<use href="#i-laptop" x="1225" y="354" width="46" height="46" style="color:#176E47"/>
+<text x="1283" y="365" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#19264A" text-anchor="start">Endpoints and device certificates</text>
+<text x="1283" y="389" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Enroll and manage devices</text>
+<text x="1283" y="409" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Issue and rotate certificates</text>
+<rect x="1208" y="427" width="300" height="43" rx="4" fill="#4AA781" stroke="#4AA781" stroke-width="1"/>
+<text x="1358.0" y="447" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AUTHORITY: ENDPOINT / PKI</text>
+<text x="1358.0" y="468" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">Device actions and certificates</text>
+<rect x="1208" y="487" width="300" height="130" rx="11" fill="#FDF2DA" stroke="#E5C778" stroke-width="1"/>
+<use href="#i-apps" x="1225" y="501" width="46" height="46" style="color:#A47A24"/>
+<text x="1283" y="512" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#19264A" text-anchor="start">Applications and entitlements</text>
+<text x="1283" y="536" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Grant and remove application access</text>
+<text x="1283" y="556" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">App-specific role mapping</text>
+<rect x="1208" y="574" width="300" height="43" rx="4" fill="#C49A39" stroke="#C49A39" stroke-width="1"/>
+<text x="1358.0" y="594" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AUTHORITY: APPLICATION OWNERS</text>
+<text x="1358.0" y="615" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">Application-specific entitlements</text>
+<rect x="1208" y="635" width="300" height="137" rx="11" fill="#D5E7F9" stroke="#9BC8EE" stroke-width="1"/>
+<use href="#i-evidence" x="1225" y="649" width="46" height="46" style="color:#2D6EA9"/>
+<text x="1283" y="660" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#19264A" text-anchor="start">Evidence and monitoring</text>
+<text x="1283" y="684" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Logs, audit records and change history</text>
+<text x="1283" y="704" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">Drift detection and reconciliation</text>
+<rect x="1208" y="729" width="300" height="43" rx="4" fill="#2F94CF" stroke="#2F94CF" stroke-width="1"/>
+<text x="1358.0" y="749" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">AUTHORITY: SECURITY / GOVERNANCE</text>
+<text x="1358.0" y="770" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="13" font-weight="400" fill="#fff" text-anchor="middle">Independent evidence and assurance</text>
+<path d="M385 230H402Q410 230 410 240V383H439" fill="none" stroke="#087AC7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="439,383 426,372 426,394" fill="#087AC7"/>
+<path d="M385 708H402Q410 708 410 699V627H439" fill="none" stroke="#168558" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="439,627 426,616 426,638" fill="#168558"/>
+<path d="M629 391H654" fill="none" stroke="#087AC7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="654,391 641,380 641,402" fill="#087AC7"/>
+<path d="M885 391H928" fill="none" stroke="#087AC7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="928,391 915,380 915,402" fill="#087AC7"/>
+<path d="M885 568H928" fill="none" stroke="#168558" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="928,568 915,557 915,579" fill="#168558"/>
+<path d="M1148 366H1166V261H1208" fill="none" stroke="#7651A5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1208,261 1195,250 1195,272" fill="#7651A5"/>
+<path d="M1148 391H1208" fill="none" stroke="#168558" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1208,391 1195,380 1195,402" fill="#168558"/>
+<path d="M1148 423H1168V540H1208" fill="none" stroke="#C49936" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1208,540 1195,529 1195,551" fill="#C49936"/>
+<path d="M1148 577H1178V691H1208" fill="none" stroke="#087AC7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1208,691 1195,680 1195,702" fill="#087AC7"/>
+<rect x="25" y="850" width="1493" height="84" rx="12" fill="#E0E9F4" stroke="#8EBBE3" stroke-width="1"/>
+<use href="#i-db" x="64" y="865" width="46" height="55" style="color:#14528C"/>
+<text x="768" y="878" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#082957" text-anchor="middle">Evidence, transparency and continuous reconciliation</text>
+<text x="142" y="907" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="400" fill="#082957" text-anchor="start">HR events   |   Provisioning actions   |   Credential and device changes   |   Application entitlements   |   Policy decisions   |   Exceptions and remediations</text>
+<path d="M1126 899H1202" fill="none" stroke="#347DB6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1202,899 1189,888 1189,910" fill="#347DB6"/>
+<use href="#i-doc" x="1233" y="870" width="42" height="52" style="color:#14528C"/>
+<text x="1283" y="890" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="14" font-weight="700" fill="#082957" text-anchor="start">Evidence repository</text>
+<text x="1283" y="910" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="11" font-weight="400" fill="#082957" text-anchor="start">Audit, reporting and continuous improvement</text>
+<rect x="25" y="946" width="1493" height="42" rx="12" fill="#123A69" stroke="#123A69" stroke-width="1"/>
+<text x="768" y="974" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Authoritative workforce facts  →  Governed identity services  →  Consistent access  →  Measurable outcomes</text>
+<text x="1512" y="1005" font-family="Segoe UI, Aptos, Arial, sans-serif" font-size="12" font-weight="400" fill="#173454" text-anchor="end">Federal Modernization Workbook  |  Book 03 – Chapter 01</text>
+</svg>
