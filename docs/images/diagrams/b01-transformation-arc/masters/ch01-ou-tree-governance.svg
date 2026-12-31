@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left panel, Active Directory: an example domain with organizational units for corporate, shared services and field operations, which carry organizational placement, delegated administration and policy targeting. Middle, three arrows: lift identity data, retire OU dependencies, and rebuild governance deliberately. Right panel, Microsoft Entra ID: authoritative organizational attributes, dynamic groups, administrative units, explicit scoped roles, Conditional Access and policy assignments, and evidence and provenance. A red band warns that copying identities without rebuilding the governance contract loses delegation and policy meaning.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch01-ou-tree-governance</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>

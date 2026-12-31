@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven columns from left to right: regional beginnings; consolidation adds layers; policy grows around the structure; service accounts and application dependencies; groups outlive their purpose; trusts and exceptions multiply; and, in red, local fixes and enterprise uncertainty. An arrow beneath runs from initial simplicity to high governance debt. A strip at the bottom says that Active Directory remains a supported platform and that the real problem is unowned structure.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch01-directory-governance-debt</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>
