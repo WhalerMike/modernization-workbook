@@ -1,6 +1,6 @@
 # The product icons the diagrams may use, per vendor set: name -> path inside that
 # set's download. Names are unique across sets.
-# Add a line, then run: python scripts/diagrams/icons/vendor.py azure=<zip> entra=<zip> aws=<zip> google-core=<zip> google-category=<zip>
+# Add one with: python scripts/diagrams/icons/vendor.py --add <name>=<set>:<file> (README.md, "Adding an icon").
 # Microsoft Azure architecture icons (Azure_Public_Service_Icons/Icons/...)
 azure:
   app-gateway: networking/10076-icon-service-Application-Gateways.svg
@@ -76,3 +76,31 @@ google-category:
   gcp-networking: Category Icons/Networking/SVG/Networking-512-color-rgb.svg
   gcp-management-tools: Category Icons/Management Tools/SVG/ManagementTools-512-color.svg
   gcp-compute: Category Icons/Compute/SVG/Compute-512-color.svg
+# Microsoft Power Platform icons, Power-Platform-icons-scalable.zip
+power-platform:
+  agent-365: Agent365_scalable.svg
+  copilot-studio: CopilotStudio_scalable.svg
+  ai-builder: Power Platform/AIBuilder_scalable.svg
+  dataverse: Power Platform/Dataverse_scalable.svg
+  power-apps: Power Platform/PowerApps_scalable.svg
+  power-automate: Power Platform/PowerAutomate_scalable.svg
+  power-pages: Power Platform/PowerPages_scalable.svg
+  power-platform: Power Platform/PowerPlatform_scalable.svg
+# Microsoft Dynamics 365 icons, Dynamics-365-icons-scalable.zip
+dynamics:
+  d365-business-central: Dynamics 365 App Icons/BusinessCentral_scalable.svg
+  d365-commerce: Dynamics 365 App Icons/Commerce_scalable.svg
+  d365-contact-center: Dynamics 365 App Icons/ContactCenter_scalable.svg
+  d365-customer-insights: Dynamics 365 App Icons/CustomerInsights_scalable.svg
+  d365-customer-service: Dynamics 365 App Icons/CustomerServices_scalable.svg
+  d365-customer-voice: Dynamics 365 App Icons/CustomerVoice_scalable.svg
+  d365-field-service: Dynamics 365 App Icons/FieldService_scalable.svg
+  d365-finance-operations: Dynamics 365 App Icons/FinanceOperations_scalable.svg
+  d365-finance: Dynamics 365 App Icons/Finance_scalable.svg
+  d365-human-resources: Dynamics 365 App Icons/HumanResources_scalable.svg
+  d365-intelligent-order-management: Dynamics 365 App Icons/IntelligentOrderManagement_scalable.svg
+  d365-project-operations: Dynamics 365 App Icons/ProjectOperations_scalable.svg
+  d365-sales-insights: Dynamics 365 App Icons/SalesInsights_scalable.svg
+  d365-sales: Dynamics 365 App Icons/Sales_scalable.svg
+  d365-supply-chain-management: Dynamics 365 App Icons/SupplyChainManagement_scalable.svg
+  dynamics-365: Dynamics 365 Product Family Icons/Dynamics365_scalable.svg

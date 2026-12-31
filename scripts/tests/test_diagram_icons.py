@@ -27,7 +27,8 @@ class DiagramIcons(unittest.TestCase):
             body = (ICONS / rel).read_bytes()
             self.assertEqual(hashlib.sha256(body).hexdigest(), meta["sha256"], f"{rel} differs from Microsoft's file")
         for name, d in manifest["downloads"].items():
-            self.assertIn("diagrams", d["terms"], f"{name}: the vendor's terms for diagram use are missing")
+            self.assertTrue("diagrams" in d["terms"] or d["terms"].startswith("MIT License"),
+                            f"{name}: the vendor's terms for diagram use are missing")
 
     def test_manifest_matches_icons_yml(self):
         want = yaml.safe_load((ICONS / "icons.yml").read_text(encoding="utf-8"))
