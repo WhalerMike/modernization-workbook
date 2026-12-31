@@ -56,6 +56,31 @@ class Masters(unittest.TestCase):
         self.assertEqual(self.found(GOOD, width), "")
         self.assertIn("past its box", self.found(GOOD.replace("Short", "A line far too long for the card it is in"), width))
 
+    def test_points(self):
+        def width(text, size, weight):
+            return len(text) * size * .5
+        good = '<fmw:point id="one-claim" view="10 100 300 200" hide="one">This picture makes a single clear point.</fmw:point></metadata>'
+        self.assertEqual(self.found(GOOD.replace("</metadata>", good), width), "")
+        for change, message in (
+            (("one-claim", "One Claim"), "lowercase-with-hyphens"),
+            (("This picture makes a single clear point.", "Tickets"), "one full sentence"),
+            (('hide="one"', 'hide="nine"'), "isn't in the master"),
+            (("10 100 300 200", "10 100"), "view must be"),
+            (("10 100 300 200", "10 100 3000 200"), "outside the figure"),
+            (("10 100 300 200", "10 135 300 200"), "cuts through"),
+        ):
+            with self.subTest(rule=message):
+                self.assertIn(message, self.found(GOOD.replace("</metadata>", good.replace(*change)), width))
+
+    def test_point_leaves_out_what_it_hides(self):
+        self.master.write_text(GOOD.replace("</metadata>", '<fmw:point id="p" view="10 100 300 200" hide="one">A point.</fmw:point></metadata>'), encoding="utf-8")
+        root = build_art.ET.parse(self.master).getroot()
+        out = Path(self.tmp.name) / "cut.svg"
+        build_art.cut(self.master, build_art.points(root)[0], out)
+        cut = build_art.ET.parse(out).getroot()
+        self.assertEqual(build_art.layers(cut), ["two", "three"])
+        self.assertEqual(cut.get("viewBox"), "10 100 300 200")
+
     def test_stale_png(self):
         text = GOOD.replace(">draft<", ">approved<").replace("<fmw:source>", "<fmw:approved-by>Editor</fmw:approved-by><fmw:source>")
         self.assertIn("isn't built", self.found(text))

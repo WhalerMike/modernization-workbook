@@ -6,10 +6,12 @@
   <fmw:id>b01-transformation-arc/ch01-four-eras</fmw:id>
   <fmw:status>approved</fmw:status>
   <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
-  <fmw:version>1</fmw:version>
+  <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>
   <fmw:source>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:source>
+  <fmw:point id="separate-records" view="373 858 428 285">The same person can be several records, and nobody can say which one is right.</fmw:point>
+  <fmw:point id="truth-and-enforcement" view="24 1299 808 248">One place holds the truth; other places decide and enforce with it.</fmw:point>
 </metadata>
 <defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6eafd"/></linearGradient></defs>
 <rect id="background" width="1092" height="1566" fill="#ffffff"/>
