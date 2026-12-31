@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six panels from left to right. 1, a clean start: one domain, one or a few domain controllers, a simple OU structure. 2, regional expansion: child domains for east, west and south. 3, OU sprawl: the organization chart encoded in the tree. 4, layered Group Policy: domain, OU, role-specific and exception policies that are inherited and cumulative. 5, hidden identities: unowned service accounts, broad privileged accounts, cross-domain and cross-forest trusts. 6, a dependency web of legacy applications, databases, infrastructure and management tools. A band beneath narrows from simple, known and manageable to a widening governance and dependency burden. A note says to discover, understand and address the full extent before migration.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch01-accumulation</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/01-why-identity-matters.md</fmw:used-in>

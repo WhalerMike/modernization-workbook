@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three columns lead down to one box. Federal direction: centralized identity, multifactor authentication at the application layer, phishing-resistant methods for staff, contractors and partners, and continuous authorization. Microsoft technology direction: cloud authentication, Cloud Sync replacing Connect Sync, legacy protocol reduction, and synced users and groups that can become cloud-managed one object at a time, not yet confirmed in GCC. Risk in today&#x27;s estate: stale and excessive identities, unowned dependencies, identity-directed attack paths and lost design intent. The box is governed, phased identity modernization, which leads to stronger security, simpler operations, greater visibility and support for mission outcomes.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch01-two-forces</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/01-why-identity-matters.md</fmw:used-in>

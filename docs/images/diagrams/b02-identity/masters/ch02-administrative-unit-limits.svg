@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two panels. Left, Active Directory: a forest, a domain and three OUs, one with nested East and West OUs, each holding users, computers, groups and inherited Group Policy. Right, Microsoft Entra ID: one tenant with three administrative units as siblings, one with a dynamic rule for users, one with a dynamic rule for devices, and one with static membership for groups, each with its own scoped role. Notes: administrative units cannot nest; a group brings itself, not its members; a dynamic unit holds users or devices, never both; on-premises extension attributes are read-only in Entra ID for synchronized users; roles are assigned to each unit directly.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch02-administrative-unit-limits</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/02-the-structural-problem.md</fmw:used-in>
