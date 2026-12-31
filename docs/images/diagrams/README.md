@@ -50,6 +50,9 @@ styles or linked files, so it opens the same in Inkscape, Illustrator, Figma and
 - **Changing an approved master's content makes it a draft again** until the editor approves it.
 - **Icons are vendors' own artwork, unaltered**, tagged with `data-icon-id` and `data-icon-sha256`. A product with no
   icon that may be used gets a plain label. A drawing made for the workbook is tagged `data-fmw-original`.
+- **Ideas and on-premises servers use Microsoft's symbols** from [`assets/figure-icons/`](../../../assets/figure-icons/README.md),
+  tagged with `data-fmw-icon` and `data-fmw-icon-sha256`: a handshake for trusts, a server with a triangle for Active
+  Directory. A product icon stands only for its own product, never for an idea. `--check` compares each one with its file.
 
 ### Overviews and point images
 
