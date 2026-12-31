@@ -4,7 +4,8 @@
 <desc id="figure-desc">Legacy directory-bound services (AD-integrated DNS, AD-authorized DHCP and a spreadsheet IPAM) are replaced by governed IPAM, the single source of truth for address ranges, owners, and reservations. DNS and DHCP derive from it: DNS with the governed on-premises authority, Azure DNS Private Resolver as the bridge and Azure private DNS zones; DHCP with governed on-premises DHCP and Azure platform DHCP inside virtual networks. Any disagreement between IPAM and DNS or DHCP is hierarchy drift.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch06-ipam-authority</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/06-network-services.md</fmw:used-in>
