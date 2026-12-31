@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left, current state: an Active Directory forest with organizational units for HQ, Finance and IT, which carry delegated administrators, inherited Group Policy, OU-driven group membership, delegation authority and the audit boundary. An arrow labeled Rebuild explicitly leads to the target state in Microsoft Entra ID: organizational attributes, dynamic groups, administrative units without nesting, Conditional Access, and Intune with Azure Arc, feeding governed users, groups and applications. Below, a source of truth and drift detection keep both states correct: monitor for drift, enforce standards, measure compliance.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch02-ou-governance-tree</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/02-the-problem.md</fmw:used-in>
