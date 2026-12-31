@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left to right: a user or application signs in to Entra ID, an access token goes to an API gateway or z/OS Connect, the mapped identity goes to RACF, and the authorized request goes to CICS, IMS or batch. A second row shows the audit trail with the original identity: Entra ID sign-in logs, gateway logs, RACF security logs in SMF records, the SIEM and the repository.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch08-racf-identity-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>
