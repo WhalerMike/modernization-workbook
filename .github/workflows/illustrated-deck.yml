@@ -1,0 +1,76 @@
+# Illustrated deck: build a picture tour (presentations/_build/illustrated.js) on a GitHub runner, with its narration.
+#
+# Builds the slides from build.js, records the narration with narrate.py (Microsoft's online neural voice, through
+# edge-tts, the voice every deck uses), times the captions, adds the audio with embed_audio.py and checks the result.
+# The decks, clips, captions and script come back as the "illustrated-deck" artifact. It commits and publishes
+# nothing: a person reviews the deck, and an edition carries it like any other (presentations/_build/README.md).
+#
+# Runs by hand (Actions > Illustrated deck > Run workflow) and on pull requests that change a picture tour.
+name: Illustrated deck
+
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: Deck folder under presentations/
+        required: true
+        default: b01-ch01-illustrated
+      base:
+        description: Deck file name, without .pptx
+        required: true
+        default: B01_Ch01_Illustrated
+  pull_request:
+    paths:
+      - presentations/b01-ch01-illustrated/build.js
+      - presentations/b01-ch01-illustrated/img/**
+      - presentations/_build/illustrated.js
+      - presentations/_build/zoom.py
+      - presentations/_build/embed_audio.py
+      - .github/workflows/illustrated-deck.yml
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FOLDER: ${{ inputs.folder || 'b01-ch01-illustrated' }}
+      BASE: ${{ inputs.base || 'B01_Ch01_Illustrated' }}
+      PYTHON: python3
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Packages
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          echo "$RUNNER_TEMP/py/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/py/bin/pip" install --disable-pip-version-check lxml python-pptx edge-tts mutagen
+          npm install --prefix "$RUNNER_TEMP/js" --no-audit --no-fund pptxgenjs@4.0.1
+          echo "NODE_PATH=$RUNNER_TEMP/js/node_modules" >> "$GITHUB_ENV"
+
+      - name: Slides
+        run: node "presentations/$FOLDER/build.js" "presentations/$FOLDER/$BASE.pptx"
+
+      - name: Narration and captions
+        run: |
+          python3 presentations/_build/narrate.py "presentations/$FOLDER/$BASE.pptx"
+          python3 presentations/_build/captions.py "presentations/$FOLDER/$BASE.pptx"
+
+      - name: Narrated deck
+        run: python3 presentations/_build/embed_audio.py "presentations/$FOLDER/$BASE.pptx"
+
+      - name: Checks
+        run: |
+          python3 presentations/_build/a11y_check.py "presentations/$FOLDER/$BASE.pptx" "presentations/$FOLDER/${BASE}_Narrated.pptx"
+          python3 scripts/check_narration_audio.py "presentations/$FOLDER"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: illustrated-deck
+          path: |
+            presentations/${{ env.FOLDER }}/${{ env.BASE }}*
+            presentations/${{ env.FOLDER }}/narration_${{ env.BASE }}/
+          if-no-files-found: error
+          retention-days: 30
