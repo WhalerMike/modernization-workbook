@@ -19,12 +19,12 @@
 <text x="56" y="116" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4" font-weight="400" fill="#24499a">Keep Entra role and administrative unit (AU) assignments aligned with the desired, documented model.</text>
 </g>
 <g id="continuous-governance" data-name="continuous-governance">
-<path d="M888.71 393.55A177 177 0 0 1 919.72 614.16" stroke="#cdd6e4" stroke-width="17" fill="none"/><path d="M936.14 621.76L902.11 638.52L905.1 603.52Z" fill="#a9b7cc"/>
-<path d="M897.45 643.71A177 177 0 0 1 676.84 674.72" stroke="#cdd6e4" stroke-width="17" fill="none"/><path d="M669.24 691.14L652.48 657.11L687.48 660.1Z" fill="#a9b7cc"/>
-<path d="M647.29 652.45A177 177 0 0 1 616.28 431.84" stroke="#cdd6e4" stroke-width="17" fill="none"/><path d="M599.86 424.24L633.89 407.48L630.9 442.48Z" fill="#a9b7cc"/>
-<path d="M638.55 402.29A177 177 0 0 1 859.16 371.28" stroke="#cdd6e4" stroke-width="17" fill="none"/><path d="M866.76 354.86L883.52 388.89L848.52 385.9Z" fill="#a9b7cc"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="28" text-anchor="middle"><tspan x="768" y="471" font-weight="700" fill="#0b2a5b">Continuous</tspan><tspan x="768" y="506.84" font-weight="700" fill="#0b2a5b">Governance</tspan></text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4" text-anchor="middle"><tspan x="768" y="547" font-weight="400" fill="#1f2a44">Detect drift.</tspan><tspan x="768" y="575.15" font-weight="400" fill="#1f2a44">Restore intent.</tspan><tspan x="768" y="603.3" font-weight="400" fill="#1f2a44">Prove it.</tspan></text>
+<path d="M888.03 364.28A176 176 0 0 1 918.86 583.65" stroke="#cdd6e4" stroke-width="17" fill="none"/><path d="M935.28 591.25L901.35 607.86L904.24 573.02Z" fill="#a9b7cc"/>
+<path d="M896.72 613.03A176 176 0 0 1 677.35 643.86" stroke="#cdd6e4" stroke-width="17" fill="none"/><path d="M669.75 660.28L653.14 626.35L687.98 629.24Z" fill="#a9b7cc"/>
+<path d="M647.97 621.72A176 176 0 0 1 617.14 402.35" stroke="#cdd6e4" stroke-width="17" fill="none"/><path d="M600.72 394.75L634.65 378.14L631.76 412.98Z" fill="#a9b7cc"/>
+<path d="M639.28 372.97A176 176 0 0 1 858.65 342.14" stroke="#cdd6e4" stroke-width="17" fill="none"/><path d="M866.25 325.72L882.86 359.65L848.02 356.76Z" fill="#a9b7cc"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="28" text-anchor="middle"><tspan x="768" y="441" font-weight="700" fill="#0b2a5b">Continuous</tspan><tspan x="768" y="476.84" font-weight="700" fill="#0b2a5b">Governance</tspan></text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4" text-anchor="middle"><tspan x="768" y="517" font-weight="400" fill="#1f2a44">Detect drift.</tspan><tspan x="768" y="545.15" font-weight="400" fill="#1f2a44">Restore intent.</tspan><tspan x="768" y="573.3" font-weight="400" fill="#1f2a44">Prove it.</tspan></text>
 </g>
 <g id="loop-arrows" data-name="loop-arrows">
 <path d="M223 250C223 222 238 211 262 211H524" stroke="#1c4b91" stroke-width="11" fill="none"/><path d="M522 194L543 211L522 228Z" fill="#1c4b91"/>
