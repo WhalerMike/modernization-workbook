@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Which certificates this book uses, and what renews them</title>
+<desc id="figure-desc">A table with four rows and three columns: the certificates, what renews them, and what the certificate platform does. Servers the platform looks after, meaning platform host TLS and the RADIUS and NPS server certificates, are renewed by CyberArk Certificate Manager, which also installs the platform host&#x27;s own. AD CS templates and certificate authorities are renewed by AD CS autoenrollment, built in to Windows; the platform watches and keeps the inventory current. Smart cards, for PIV sign-in through Entra certificate-based authentication, are renewed by the PIV card system under the Federal PKI; the platform does nothing. The service principal certificate used for Azure Arc onboarding is renewed by the app&#x27;s owner or Key Vault; the platform does nothing. A note says the assessment&#x27;s inventory is a snapshot that the certificate platform keeps current through CA import and network discovery.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch10-certificate-renewal</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/10-analyzing-the-estate.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/10-analyzing-the-estate.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="56" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.9">Which Certificates This Book Uses, and What Renews Them</text>
+<text x="768" y="97" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="400" fill="#24499a" text-anchor="middle" letter-spacing="-0.1">Four kinds, four owners. The platform renews only the first.</text>
+</g>
+<g id="column-headings" data-name="column-headings">
+<rect x="30" y="124" width="560" height="56" rx="8" fill="url(#hN)"/>
+<text x="310" y="160" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.3">Certificates</text>
+<rect x="642" y="124" width="386" height="56" rx="8" fill="url(#hN)"/>
+<text x="835" y="160" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.3">What renews them</text>
+<rect x="1080" y="124" width="426" height="56" rx="8" fill="url(#hN)"/>
+<text x="1293" y="160" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.3">What the platform does</text>
+</g>
+<g id="servers-the-platform-looks-after" data-name="servers-the-platform-looks-after">
+<rect x="29" y="198" width="562" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="197.5" width="560" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="196" width="560" height="156" rx="10" fill="url(#tB)" stroke="#1f7ad1" stroke-width="2"/>
+<rect x="641" y="198" width="388" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="642" y="197.5" width="386" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="642" y="196" width="386" height="156" rx="10" fill="#fff" stroke="#1f7ad1" stroke-width="2"/>
+<rect x="1079" y="198" width="428" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="197.5" width="426" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="196" width="426" height="156" rx="10" fill="#fff" stroke="#1f7ad1" stroke-width="2"/>
+<g id="icon-server-1" data-icon-id="microsoft:azure:server-farm" data-icon-sha256="09c8686d71d521b7466730fd3895aec86b05282b9ba003b939da36073acb3eaf" transform="translate(54 230) scale(4.88889)">
+<defs><linearGradient id="icon-server-1-b50cf5f1-c6e1-4f11-b8cc-ac5883e58b03" x1="5.759" y1="0.5" x2="5.759" y2="16.523" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#b3b2b3" /><stop offset="0.375" stop-color="#afaeaf" /><stop offset="0.763" stop-color="#a2a2a2" /><stop offset="1" stop-color="#979797" /></linearGradient><linearGradient id="icon-server-1-e6a4aefe-099f-4820-80ab-37d0a9752ce4" x1="11.676" y1="17.5" x2="11.676" y2="8.901" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.156" stop-color="#1380da" /><stop offset="0.528" stop-color="#3c91e5" /><stop offset="0.822" stop-color="#559cec" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient></defs><g id="icon-server-1-abb598c4-c86a-468d-9987-3d53df2d9db9"><g><path d="M10.96,15.98a.574.574,0,0,1-.6.543h-9.2a.574.574,0,0,1-.6-.543V1.043A.574.574,0,0,1,1.158.5h9.2a.574.574,0,0,1,.6.543Z" fill="url(#icon-server-1-b50cf5f1-c6e1-4f11-b8cc-ac5883e58b03)" /><path d="M2.086,7.35A1.193,1.193,0,0,1,3.217,6.1H8.394A1.193,1.193,0,0,1,9.525,7.35h0A1.193,1.193,0,0,1,8.394,8.6H3.217A1.193,1.193,0,0,1,2.086,7.35Z" fill="#003067" /><path d="M2.086,3.649A1.193,1.193,0,0,1,3.217,2.4H8.394A1.193,1.193,0,0,1,9.525,3.649h0A1.193,1.193,0,0,1,8.394,4.895H3.217A1.193,1.193,0,0,1,2.086,3.649Z" fill="#003067" /><circle cx="3.542" cy="3.649" r="0.836" fill="#50e6ff" /><circle cx="3.542" cy="7.35" r="0.836" fill="#50e6ff" /><path d="M14.849,10.484,11.676,8.9,8.388,10.484l-1.2,2.35v4.381a.286.286,0,0,0,.286.285h8.405a.286.286,0,0,0,.286-.285V12.834Z" fill="url(#icon-server-1-e6a4aefe-099f-4820-80ab-37d0a9752ce4)" /><path d="M6.481,14.1a.438.438,0,0,1-.4-.62L7.491,10.4a.439.439,0,0,1,.191-.2l3.854-2.073a.438.438,0,0,1,.42,0L15.677,10.2a.434.434,0,0,1,.178.187L17.4,13.465a.437.437,0,1,1-.782.392L15.133,10.9l-3.394-1.89L8.226,10.9,6.879,13.843A.438.438,0,0,1,6.481,14.1Z" fill="#50e6ff" /><rect x="10.742" y="11.41" width="1.787" height="1.871" rx="0.285" fill="#005ba1" /><g><path d="M11.635,15.94l1.728-1.157a.283.283,0,0,0-.16-.049H10.067a.285.285,0,0,0-.16.049Z" fill="#005ba1" /><polygon points="13.488 17.18 13.488 15.053 11.899 16.117 13.488 17.18" fill="#005ba1" /><polygon points="11.371 16.117 9.782 15.053 9.782 17.18 11.371 16.117" fill="#005ba1" /><polygon points="13.475 17.5 13.488 17.5 13.488 17.479 13.475 17.5" fill="#005ba1" /><polygon points="9.782 17.479 9.782 17.5 9.796 17.5 9.782 17.479" fill="#005ba1" /><polygon points="9.833 17.5 13.437 17.5 11.635 16.294 9.833 17.5" fill="#005ba1" /></g></g></g>
+</g>
+<text x="166" y="246" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Servers the platform looks after</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.6"><tspan x="166" y="280" font-weight="400" fill="#1f2a44">Platform host TLS, RADIUS and NPS server</tspan><tspan x="166" y="307.83" font-weight="400" fill="#1f2a44">certificates</tspan></text>
+<g id="connector-1">
+<path d="M636 274L605.4 288.85L612.74 274L605.4 259.15Z" fill="#1f7ad1"/>
+<path d="M594 274L614.58 274" stroke="#1f7ad1" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<g id="icon-certificate-1" data-icon-id="microsoft:azure:app-service-certificates" data-icon-sha256="b90934a8b965334d25af050f044a8c3a802c62fa91f81b3f43540ef3ed4e0e75" transform="translate(664 242) scale(3.55556)">
+<defs><linearGradient id="icon-certificate-1-efc95f57-28bf-41de-a09e-d4f8c25449a4" x1="9" y1="13.51" x2="9" y2="0.76" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f78d1e" /><stop offset="0.44" stop-color="#f8911e" /><stop offset="0.85" stop-color="#f99c1d" /><stop offset="1" stop-color="#faa21d" /></linearGradient></defs><rect y="0.76" width="18" height="12.75" rx="0.6" fill="url(#icon-certificate-1-efc95f57-28bf-41de-a09e-d4f8c25449a4)" /><rect x="1.05" y="1.88" width="15.9" height="10.5" rx="0.3" fill="#fff" /><path id="icon-certificate-1-bcc3d4fb-2f67-48ef-b6e7-f3c11ba0061b" d="M14.94,9.34a.29.29,0,0,1-.28.29H8.16a.29.29,0,0,1,0-.58h6.5a.28.28,0,0,1,.28.29" fill="#d15900" /><path id="icon-certificate-1-e696babd-447d-4e2b-bc61-f978fd3ed1bc" d="M14.94,7.54a.29.29,0,0,1-.28.29H8.16a.29.29,0,0,1,0-.58h6.5a.28.28,0,0,1,.28.29" fill="#d15900" /><path id="icon-certificate-1-b5d2bd6a-dd0a-43be-bfa5-16266f75812c" d="M14.94,4.93a.28.28,0,0,1-.28.29H3.77a.29.29,0,1,1,0-.58H14.66a.28.28,0,0,1,.28.29" fill="#d15900" /><path id="icon-certificate-1-aad840c2-43d5-415e-a865-328ca9d53f36" d="M5.13,12.69a2.52,2.52,0,0,1-3.37,0l-.21,4.19a.33.33,0,0,0,.57.25l1.3-1.32,1.31,1.33a.33.33,0,0,0,.57-.24Z" fill="#b31b1b" /><ellipse id="icon-certificate-1-beae3214-3e24-4a7c-af86-a4353a2d1797" cx="3.48" cy="10.54" rx="3.01" ry="3.02" fill="#e62323" /><ellipse id="icon-certificate-1-f1e213df-20de-4eb9-9bf3-0c6690c16a0a" cx="3.48" cy="10.54" rx="2.29" ry="2.29" fill="#ffb34d" />
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4"><tspan x="744" y="266.6" font-weight="700" fill="#0b2a5b">CyberArk Certificate</tspan><tspan x="744" y="295.16" font-weight="700" fill="#0b2a5b">Manager</tspan></text>
+<circle cx="1134" cy="274" r="30" fill="#1f7ad1"/>
+<path d="M1120 275L1130 286L1149 262" stroke="#fff" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="1182" y="266.4" font-weight="600" fill="#0b2a5b">Renews them. Installs the</tspan><tspan x="1182" y="295.8" font-weight="600" fill="#0b2a5b">platform host&#x27;s own.</tspan></text>
+</g>
+<g id="ad-cs-itself" data-name="ad-cs-itself">
+<rect x="29" y="370" width="562" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="369.5" width="560" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="368" width="560" height="156" rx="10" fill="url(#tP)" stroke="#8a63ea" stroke-width="2"/>
+<rect x="641" y="370" width="388" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="642" y="369.5" width="386" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="642" y="368" width="386" height="156" rx="10" fill="#fff" stroke="#8a63ea" stroke-width="2"/>
+<rect x="1079" y="370" width="428" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="369.5" width="426" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="368" width="426" height="156" rx="10" fill="#fff" stroke="#8a63ea" stroke-width="2"/>
+<g id="icon-certificate-2" data-icon-id="microsoft:azure:app-service-certificates" data-icon-sha256="b90934a8b965334d25af050f044a8c3a802c62fa91f81b3f43540ef3ed4e0e75" transform="translate(54 402) scale(4.88889)">
+<defs><linearGradient id="icon-certificate-2-efc95f57-28bf-41de-a09e-d4f8c25449a4" x1="9" y1="13.51" x2="9" y2="0.76" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f78d1e" /><stop offset="0.44" stop-color="#f8911e" /><stop offset="0.85" stop-color="#f99c1d" /><stop offset="1" stop-color="#faa21d" /></linearGradient></defs><rect y="0.76" width="18" height="12.75" rx="0.6" fill="url(#icon-certificate-2-efc95f57-28bf-41de-a09e-d4f8c25449a4)" /><rect x="1.05" y="1.88" width="15.9" height="10.5" rx="0.3" fill="#fff" /><path id="icon-certificate-2-bcc3d4fb-2f67-48ef-b6e7-f3c11ba0061b" d="M14.94,9.34a.29.29,0,0,1-.28.29H8.16a.29.29,0,0,1,0-.58h6.5a.28.28,0,0,1,.28.29" fill="#d15900" /><path id="icon-certificate-2-e696babd-447d-4e2b-bc61-f978fd3ed1bc" d="M14.94,7.54a.29.29,0,0,1-.28.29H8.16a.29.29,0,0,1,0-.58h6.5a.28.28,0,0,1,.28.29" fill="#d15900" /><path id="icon-certificate-2-b5d2bd6a-dd0a-43be-bfa5-16266f75812c" d="M14.94,4.93a.28.28,0,0,1-.28.29H3.77a.29.29,0,1,1,0-.58H14.66a.28.28,0,0,1,.28.29" fill="#d15900" /><path id="icon-certificate-2-aad840c2-43d5-415e-a865-328ca9d53f36" d="M5.13,12.69a2.52,2.52,0,0,1-3.37,0l-.21,4.19a.33.33,0,0,0,.57.25l1.3-1.32,1.31,1.33a.33.33,0,0,0,.57-.24Z" fill="#b31b1b" /><ellipse id="icon-certificate-2-beae3214-3e24-4a7c-af86-a4353a2d1797" cx="3.48" cy="10.54" rx="3.01" ry="3.02" fill="#e62323" /><ellipse id="icon-certificate-2-f1e213df-20de-4eb9-9bf3-0c6690c16a0a" cx="3.48" cy="10.54" rx="2.29" ry="2.29" fill="#ffb34d" />
+</g>
+<text x="166" y="418" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#5b2fc0" letter-spacing="-0.3">AD CS itself</text>
+<text x="166" y="452" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.6" font-weight="400" fill="#1f2a44">Templates and certificate authorities</text>
+<g id="connector-2">
+<path d="M636 446L605.4 460.85L612.74 446L605.4 431.15Z" fill="#8a63ea"/>
+<path d="M594 446L614.58 446" stroke="#8a63ea" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<g id="icon-active-directory-1" data-icon-id="fmw:directory:active-directory" data-icon-sha256="5d10ae9c72d79101d2f0a9280e40574a4a472b3f424d04dac746beb781881d7e" fill="none" transform="translate(664 414) scale(1.33333)">
+<defs>
+<linearGradient id="icon-active-directory-1-tile" x1="24" y1="3" x2="24" y2="45" gradientUnits="userSpaceOnUse"><stop stop-color="#64748B"/><stop offset="1" stop-color="#334155"/></linearGradient>
+<linearGradient id="icon-active-directory-1-leaf" x1="24" y1="29" x2="24" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#7DD3FC"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<rect x="3" y="3" width="42" height="42" rx="6" fill="url(#icon-active-directory-1-tile)"/>
+<path d="M22.75 18H25.25V23H36.25V30H33.75V25.5H14.25V30H11.75V23H22.75V18Z" fill="#CBD5E1"/>
+<rect x="18" y="10" width="12" height="9" rx="1.5" fill="#FBBF24"/>
+<rect x="8" y="29" width="10" height="9" rx="1.5" fill="url(#icon-active-directory-1-leaf)"/>
+<rect x="30" y="29" width="10" height="9" rx="1.5" fill="url(#icon-active-directory-1-leaf)"/>
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4"><tspan x="744" y="438.6" font-weight="700" fill="#0b2a5b">AD CS autoenrollment,</tspan><tspan x="744" y="467.16" font-weight="700" fill="#0b2a5b">built in to Windows</tspan></text>
+<circle cx="1134" cy="446" r="30" fill="#8a63ea"/>
+<g data-fmw-original="eye" transform="translate(1134 446)"><path d="M-20 0Q0 -22 20 0Q0 22 -20 0Z" fill="none" stroke="#fff" stroke-width="4.4"/><circle r="6" fill="#fff"/></g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="1182" y="438.4" font-weight="600" fill="#0b2a5b">Watches and keeps the</tspan><tspan x="1182" y="467.8" font-weight="600" fill="#0b2a5b">inventory current.</tspan></text>
+</g>
+<g id="smart-cards" data-name="smart-cards">
+<rect x="29" y="542" width="562" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="541.5" width="560" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="540" width="560" height="156" rx="10" fill="url(#tG)" stroke="#22a86d" stroke-width="2"/>
+<rect x="641" y="542" width="388" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="642" y="541.5" width="386" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="642" y="540" width="386" height="156" rx="10" fill="#fff" stroke="#22a86d" stroke-width="2"/>
+<rect x="1079" y="542" width="428" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="541.5" width="426" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="540" width="426" height="156" rx="10" fill="#fff" stroke="#22a86d" stroke-width="2"/>
+<g id="icon-entra-verified-id-1" data-icon-id="microsoft:entra:verified-id" data-icon-sha256="ae1f6e9472ca807c1234b100b82a4122d0f7630bd47b4909528f0d88ba7c3423" transform="translate(54 574) scale(4.88889)">
+<defs>
+    <linearGradient id="icon-entra-verified-id-1-uuid-0af6b584-dd4c-4308-9282-d2a7c9e792b7" x1="8.985" y1="13.416" x2="8.985" y2=".837" gradientUnits="userSpaceOnUse">
+      <stop offset=".089" stop-color="#225086"/>
+      <stop offset=".458" stop-color="#0055c5"/>
+    </linearGradient>
+    <linearGradient id="icon-entra-verified-id-1-uuid-7632880e-fcbf-4182-861a-db42fad415fd" x1="15.2" y1="17.152" x2="15.2" y2="8.114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0294e4"/>
+      <stop offset=".192" stop-color="#23aced"/>
+      <stop offset=".398" stop-color="#40c1f4"/>
+      <stop offset=".603" stop-color="#55d0fa"/>
+      <stop offset=".805" stop-color="#61d9fd"/>
+      <stop offset="1" stop-color="#6df"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="m11.95,10.924c0-1.797,1.458-3.26,3.25-3.26,1.17,0,2.197.623,2.77,1.556V1.437c0-.331-.268-.6-.6-.6H.6c-.331,0-.6.268-.6.6v11.379c0,.331.268.6.6.6h12.509c-.73-.617-1.159-1.529-1.159-2.492Z" fill="url(#icon-entra-verified-id-1-uuid-0af6b584-dd4c-4308-9282-d2a7c9e792b7)"/>
+    <g>
+      <path d="m6.616,10.125c.259.009.477-.193.486-.452,0-.005,0-.009,0-.014.002-.019.002-.038,0-.058-.193-1.532-1.063-2.771-2.723-2.771s-2.568,1.054-2.748,2.759c-.026.269.17.508.438.535h4.546Z" fill="#6df"/>
+      <path d="m4.398,7.194c-.288-.003-.569-.088-.811-.244l.811,2.145.82-2.13c-.247.151-.531.23-.82.229Z" fill="#f2f2f2"/>
+      <circle cx="4.388" cy="5.661" r="1.533" fill="#6df"/>
+    </g>
+    <rect x="7.828" y="4.128" width="7.631" height="1.483" rx=".741" ry=".741" fill="#6df"/>
+    <path d="m13.267,7.823h-4.697c-.409,0-.741.332-.741.741s.332.741.741.741h3.211c.284-.592.712-1.144,1.486-1.483Z" fill="#6df"/>
+  </g>
+  <path d="m18,10.924c0-1.552-1.254-2.81-2.8-2.81s-2.8,1.258-2.8,2.81c0,.948.469,1.784,1.185,2.293l-.18,3.598c-.009.171.123.316.293.325.088.004.174-.029.236-.092l1.217-.771,1.208.782c.12.122.316.124.438.005.063-.061.096-.146.093-.234l-.139-3.566c.753-.504,1.25-1.363,1.25-2.339Z" fill="url(#icon-entra-verified-id-1-uuid-7632880e-fcbf-4182-861a-db42fad415fd)"/>
+  <g id="icon-entra-verified-id-1-uuid-a7e8402a-60cf-4e4a-910f-8d3e78ed18c9">
+    <path d="m14.652,12.251c-.089,0-.174-.035-.237-.098l-.971-.971c-.125-.136-.116-.347.019-.472.128-.118.325-.118.453,0l.735.737,1.8-1.801c.136-.125.347-.116.472.019.118.128.118.325,0,.453l-2.036,2.036c-.063.062-.148.097-.236.096Z" fill="#fff"/>
+  </g>
+</g>
+<text x="166" y="590" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#076540" letter-spacing="-0.3">Smart cards</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.6"><tspan x="166" y="624" font-weight="400" fill="#1f2a44">PIV sign-in through Entra certificate-based</tspan><tspan x="166" y="651.83" font-weight="400" fill="#1f2a44">authentication</tspan></text>
+<g id="connector-3">
+<path d="M636 618L605.4 632.85L612.74 618L605.4 603.15Z" fill="#22a86d"/>
+<path d="M594 618L614.58 618" stroke="#22a86d" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<g id="icon-person-1" data-icon-id="microsoft:azure:users" data-icon-sha256="7c08aa6365b41e7f0b74833bfd420f174081f6e90ba278e0c01cd988027eb3ca" transform="translate(664 586) scale(3.55556)">
+<defs><linearGradient id="icon-person-1-be92901b-ec33-4c65-adf1-9b0eed06d677" x1="9" y1="6.88" x2="9" y2="20.45" gradientUnits="userSpaceOnUse"><stop offset="0.22" stop-color="#32d4f5" /><stop offset="1" stop-color="#198ab3" /></linearGradient><linearGradient id="icon-person-1-b46fc246-25d8-4398-8779-1042e8cacae7" x1="8.61" y1="-0.4" x2="9.6" y2="11.92" gradientUnits="userSpaceOnUse"><stop offset="0.22" stop-color="#32d4f5" /><stop offset="1" stop-color="#198ab3" /></linearGradient></defs><path d="M15.72,18a1.45,1.45,0,0,0,1.45-1.45.47.47,0,0,0,0-.17C16.59,11.81,14,8.09,9,8.09S1.34,11.24.83,16.39A1.46,1.46,0,0,0,2.14,18H15.72Z" fill="url(#icon-person-1-be92901b-ec33-4c65-adf1-9b0eed06d677)" /><path d="M9,9.17a4.59,4.59,0,0,1-2.48-.73L9,14.86l2.44-6.38A4.53,4.53,0,0,1,9,9.17Z" fill="#fff" opacity="0.8" /><circle cx="9.01" cy="4.58" r="4.58" fill="url(#icon-person-1-b46fc246-25d8-4398-8779-1042e8cacae7)" />
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4"><tspan x="744" y="610.6" font-weight="700" fill="#0b2a5b">PIV card system, under</tspan><tspan x="744" y="639.16" font-weight="700" fill="#0b2a5b">the Federal PKI</tspan></text>
+<circle cx="1134" cy="618" r="30" fill="#8fa3bd"/>
+<path d="M1120 618H1148" stroke="#fff" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="1182" y="625" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#4b5b7a">Nothing.</text>
+</g>
+<g id="azure-arc-onboarding" data-name="azure-arc-onboarding">
+<rect x="29" y="714" width="562" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="713.5" width="560" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="712" width="560" height="156" rx="10" fill="url(#tA)" stroke="#d9813c" stroke-width="2"/>
+<rect x="641" y="714" width="388" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="642" y="713.5" width="386" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="642" y="712" width="386" height="156" rx="10" fill="#fff" stroke="#d9813c" stroke-width="2"/>
+<rect x="1079" y="714" width="428" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="713.5" width="426" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="712" width="426" height="156" rx="10" fill="#fff" stroke="#d9813c" stroke-width="2"/>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(54 746) scale(4.88889)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<text x="166" y="762" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#a84300" letter-spacing="-0.3">Azure Arc onboarding</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.6"><tspan x="166" y="796" font-weight="400" fill="#1f2a44">The service principal certificate used to</tspan><tspan x="166" y="823.83" font-weight="400" fill="#1f2a44">connect servers</tspan></text>
+<g id="connector-4">
+<path d="M636 790L605.4 804.85L612.74 790L605.4 775.15Z" fill="#d9813c"/>
+<path d="M594 790L614.58 790" stroke="#d9813c" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<g id="icon-administrator-1" data-icon-id="microsoft:azure:entra-identity-roles-and-administrators" data-icon-sha256="5e88e52170776cc04df1ad5ffe86f0c76db85c29535a09433654368590bccb3c" transform="translate(664 758) scale(3.55556)">
+<defs><linearGradient id="icon-administrator-1-e78519cd-36d2-4ee5-987f-be84be24d95e" x1="7.93" y1="17.95" x2="7.93" y2="5.62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5e9624" /><stop offset="1" stop-color="#b4ec36" /></linearGradient><linearGradient id="icon-administrator-1-ac3f95ec-6391-4f34-b431-9534d4cdf013" x1="7.95" y1="9.21" x2="7.95" y2="-2.02" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5e9624" /><stop offset="1" stop-color="#b4ec36" /></linearGradient></defs><path d="M14,16.85a1.3,1.3,0,0,0,1.32-1.31.81.81,0,0,0,0-.16c-.52-4.15-2.88-7.53-7.4-7.53S1,10.71.51,15.39A1.34,1.34,0,0,0,1.7,16.85H14Z" fill="url(#icon-administrator-1-e78519cd-36d2-4ee5-987f-be84be24d95e)" /><path d="M8,8.83a4.16,4.16,0,0,1-2.26-.66L7.92,14l2.22-5.79A4.2,4.2,0,0,1,8,8.83Z" fill="#fff" /><circle cx="7.95" cy="4.67" r="4.17" fill="url(#icon-administrator-1-ac3f95ec-6391-4f34-b431-9534d4cdf013)" /><polygon points="17.49 11.13 17.49 15.37 13.85 17.5 13.85 13.26 17.49 11.13" fill="#32bedd" /><polygon points="17.49 11.13 13.85 13.26 10.21 11.13 13.85 9 17.49 11.13" fill="#9cebff" /><polygon points="13.85 13.26 13.85 17.5 10.21 15.37 10.21 11.13 13.85 13.26" fill="#50e6ff" /><polygon points="10.21 15.37 13.85 13.26 13.85 17.5 10.21 15.37" fill="#9cebff" /><polygon points="17.49 15.37 13.85 13.26 13.85 17.5 17.49 15.37" fill="#50e6ff" />
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4"><tspan x="744" y="782.6" font-weight="700" fill="#0b2a5b">The app&#x27;s owner</tspan><tspan x="744" y="811.16" font-weight="700" fill="#0b2a5b">or Key Vault</tspan></text>
+<circle cx="1134" cy="790" r="30" fill="#8fa3bd"/>
+<path d="M1120 790H1148" stroke="#fff" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="1182" y="797" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#4b5b7a">Nothing.</text>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="30" y="896" width="1476" height="102" rx="10" fill="url(#hN)"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" text-anchor="middle"><tspan x="768" y="938" font-weight="700" fill="#fff">The assessment&#x27;s inventory is a snapshot.</tspan><tspan x="768" y="971.58" font-weight="700" fill="#fff">The certificate platform keeps it current through CA import and network discovery.</tspan></text>
+</g>
+</svg>

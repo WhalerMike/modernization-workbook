@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The dependency adapter lifecycle</title>
+<desc id="figure-desc">Six phases from left to right, each ending at a governance gate. 1, Discover: inventory everything AD encodes for the service; the gate is an inventory signed off by the service owner. 2, Normalize: turn years of growth into a clean model; the gate is a review against the canonical model. 3, Map: translate AD constructs to modern equivalents; the gate is no governance gaps and no orphaned objects. 4, Migrate: move in steps with continuous validation; each step is validated before the next. 5, Validate: confirm governance survived the move; the drift scan, telemetry and user check pass. 6, Decommission: retire the legacy service after a stability window; the rollback window is closed and records are archived. Below, the six parts every adapter defines: discovery, risk assessment, target architecture, migration path, validation and rollback.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch04-adapter-lifecycle</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/04-the-hidden-migration-surface.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/04-the-hidden-migration-surface.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0a4a9c"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4658"/><stop offset="1" stop-color="#1a2231"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="58" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="47" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.9">The Dependency Adapter Lifecycle</text>
+<text x="768" y="99" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25" font-weight="400" fill="#24499a" text-anchor="middle" letter-spacing="-0.1">Every adapter follows the same six phases, and each phase ends at a governance gate.</text>
+</g>
+<g id="1-discover" data-name="1-discover">
+<rect x="29" y="134" width="224" height="379" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="133.5" width="222" height="377.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="132" width="222" height="376" rx="10" fill="url(#tB)" stroke="#1f7ad1" stroke-width="2.2"/>
+<path d="M30 200V142a10 10 0 0 1 10-10H242a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="141" y="175" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23.4" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.4">1. Discover</text>
+<g id="icon-search-1" data-icon-id="microsoft:azure:search" data-icon-sha256="694ee70fea9eb355ee1c742dd517589ef23f7d0d74dfabcadff58992d8a92e0a" transform="translate(91 222) scale(5.55556)">
+<defs><radialGradient id="icon-search-1-ea8ddd8a-48ba-441c-8311-10e5bddbfbfb" cx="10.629" cy="7.175" r="6.675" gradientUnits="userSpaceOnUse"><stop offset="0.225" stop-color="#32d4f5" /><stop offset="0.59" stop-color="#32d2f2" /><stop offset="0.825" stop-color="#32caea" /><stop offset="1" stop-color="#32bedd" /></radialGradient></defs><g id="icon-search-1-e958cf41-a31a-426c-90ab-58b20591ece8"><g><rect x="-0.375" y="12.598" width="9.73" height="2.216" rx="1.036" transform="translate(-8.376 7.19) rotate(-45)" fill="#198ab3" /><circle cx="10.629" cy="7.175" r="6.675" fill="url(#icon-search-1-ea8ddd8a-48ba-441c-8311-10e5bddbfbfb)" /><circle cx="10.615" cy="7.056" r="5.243" fill="#fff" /><path d="M5.535,8.353S6.97,1.171,13.676,2.8a5.14,5.14,0,0,0-6.186.047A5.121,5.121,0,0,0,5.535,8.353Z" fill="#c3f1ff" /></g></g>
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4" text-anchor="middle"><tspan x="141" y="364" font-weight="500" fill="#1f2a44">Inventory</tspan><tspan x="141" y="392.56" font-weight="500" fill="#1f2a44">everything AD</tspan><tspan x="141" y="421.12" font-weight="500" fill="#1f2a44">encodes for this</tspan><tspan x="141" y="449.68" font-weight="500" fill="#1f2a44">service</tspan></text>
+<path d="M257.5 151L280 166L257.5 181Z" fill="#1c4b91"/>
+</g>
+<g id="gate-1" data-name="gate-1">
+<g id="connector-1">
+<path d="M141.0 509L141.0 540" stroke="#1f7ad1" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<rect x="29" y="542" width="224" height="255" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="541.5" width="222" height="253.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="540" width="222" height="252" rx="10" fill="#fff" stroke="#1f7ad1" stroke-width="2.6"/>
+<rect x="89" y="556" width="104" height="40" rx="20" fill="#0b4f96"/>
+<text x="141" y="583" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">Gate</text>
+<g data-fmw-original="lock" transform="translate(123.75 612) scale(1.15)"><path d="M7 17V11a8 8 0 0 1 16 0V17" stroke="#0b4f96" stroke-width="4" fill="none"/><rect y="16" width="30" height="23" rx="4" fill="#0b4f96"/><circle cx="15" cy="26" r="3.4" fill="#fff"/><path d="M15 27V33" stroke="#fff" stroke-width="2.6"/></g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle"><tspan x="141" y="694" font-weight="700" fill="#0b2a5b">Inventory signed</tspan><tspan x="141" y="722" font-weight="700" fill="#0b2a5b">off by the service</tspan><tspan x="141" y="750" font-weight="700" fill="#0b2a5b">owner</tspan></text>
+</g>
+<g id="2-normalize" data-name="2-normalize">
+<rect x="280" y="134" width="224" height="379" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="281" y="133.5" width="222" height="377.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="281" y="132" width="222" height="376" rx="10" fill="url(#tB)" stroke="#1f7ad1" stroke-width="2.2"/>
+<path d="M281 200V142a10 10 0 0 1 10-10H493a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="392" y="175" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23.4" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.4">2. Normalize</text>
+<g id="icon-configuration-1" data-icon-id="microsoft:azure:gear" data-icon-sha256="cfc08d47427746c4110ac4682473b489867b9657c5edf93f1230058927bc5c7d" transform="translate(342 222) scale(5.55556)">
+<defs><linearGradient id="icon-configuration-1-b76ba356-3d29-41f5-a521-8647fe84a8b4" x1="9" y1="297.5" x2="9" y2="280.5" gradientTransform="translate(0 -280)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="1" stop-color="#32d4f5" /></linearGradient></defs><path d="M17.5,9.9V8l-.3-.1-2.1-.7-.5-1.3,1.1-2.2L14.3,2.3l-.3.1-1.9,1-1.3-.5L9.9.5H8L7.9.8l-.7,2-1.3.6L3.7,2.3,2.3,3.7l.1.3,1,1.9L2.9,7.2.5,8.1V10l.3.1,2.1.7.5,1.3L2.3,14.3l1.4,1.4.3-.1,1.9-1,1.3.5.9,2.3H10l.1-.3.7-2.1,1.3-.5,2.2,1.1,1.4-1.4-.1-.2-1-1.9.5-1.3Z" fill="url(#icon-configuration-1-b76ba356-3d29-41f5-a521-8647fe84a8b4)" /><path d="M12.3,6.5l-.8.7a2.911,2.911,0,0,1-.3,4.2A2.906,2.906,0,0,1,7,11.1,2.91,2.91,0,0,1,7,7.2h.1l.6.5h.1V7.6l-.2-2c0-.1-.1-.1-.2-.1l-1.9.3a.1.1,0,0,0-.1.1h0l.6.5H6v.1H6a3.976,3.976,0,1,0,6.1,5.1A3.63,3.63,0,0,0,12.3,6.5Z" fill="#fff" />
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4" text-anchor="middle"><tspan x="392" y="364" font-weight="500" fill="#1f2a44">Turn years of</tspan><tspan x="392" y="392.56" font-weight="500" fill="#1f2a44">growth into a clean</tspan><tspan x="392" y="421.12" font-weight="500" fill="#1f2a44">model</tspan></text>
+<path d="M508.5 151L531 166L508.5 181Z" fill="#1c4b91"/>
+</g>
+<g id="gate-2" data-name="gate-2">
+<g id="connector-2">
+<path d="M392.0 509L392.0 540" stroke="#1f7ad1" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<rect x="280" y="542" width="224" height="255" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="281" y="541.5" width="222" height="253.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="281" y="540" width="222" height="252" rx="10" fill="#fff" stroke="#1f7ad1" stroke-width="2.6"/>
+<rect x="340" y="556" width="104" height="40" rx="20" fill="#0b4f96"/>
+<text x="392" y="583" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">Gate</text>
+<g data-fmw-original="lock" transform="translate(374.75 612) scale(1.15)"><path d="M7 17V11a8 8 0 0 1 16 0V17" stroke="#0b4f96" stroke-width="4" fill="none"/><rect y="16" width="30" height="23" rx="4" fill="#0b4f96"/><circle cx="15" cy="26" r="3.4" fill="#fff"/><path d="M15 27V33" stroke="#fff" stroke-width="2.6"/></g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle"><tspan x="392" y="694" font-weight="700" fill="#0b2a5b">Model reviewed</tspan><tspan x="392" y="722" font-weight="700" fill="#0b2a5b">against the</tspan><tspan x="392" y="750" font-weight="700" fill="#0b2a5b">canonical model</tspan></text>
+</g>
+<g id="3-map" data-name="3-map">
+<rect x="531" y="134" width="224" height="379" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="133.5" width="222" height="377.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="132" width="222" height="376" rx="10" fill="url(#tB)" stroke="#1f7ad1" stroke-width="2.2"/>
+<path d="M532 200V142a10 10 0 0 1 10-10H744a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="643" y="175" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23.4" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.4">3. Map</text>
+<g id="icon-transformation-1" data-icon-id="microsoft:azure:input-output" data-icon-sha256="36f3807c1d7fc737ccde41f3e111a8c8538cc30941e65fe9c9e6cc57440ae47c" transform="translate(593 222) scale(5.55556)">
+<defs><linearGradient id="icon-transformation-1-bee85384-9e9c-4b99-860a-035f34594aeb" x1="-1803.596" y1="-323.82" x2="-1810.471" y2="-323.82" gradientTransform="translate(-319.458 1815.906) rotate(90)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset="1" stop-color="#a67af4" /></linearGradient><linearGradient id="icon-transformation-1-a79d202b-70d8-4e85-ba3f-172abdf18f47" x1="-1803.596" y1="-333.097" x2="-1810.471" y2="-333.097" gradientTransform="translate(-319.458 1815.906) rotate(90)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1b93eb" /><stop offset="1" stop-color="#6bb9f2" /></linearGradient></defs><g><g id="icon-transformation-1-bada6f51-f3a0-4c9c-9aba-1b96aae76e99"><g><g><path d="M1.313,1.746H2.549a0,0,0,0,1,0,0V5.2a.274.274,0,0,1-.274.274H1.039A.274.274,0,0,1,.765,5.2V2.294A.548.548,0,0,1,1.313,1.746Z" fill="#999" /><path d="M1.313,1.746H2.549a0,0,0,0,1,0,0V5.2a.274.274,0,0,1-.274.274H1.039A.274.274,0,0,1,.765,5.2V2.294A.548.548,0,0,1,1.313,1.746Z" fill="#999" opacity="0.5" /></g><g><path d="M15.271,1.746h1.236a.548.548,0,0,1,.548.548V5.2a.274.274,0,0,1-.274.274H15.545a.274.274,0,0,1-.274-.274V1.746A0,0,0,0,1,15.271,1.746Z" fill="#999" /><path d="M15.271,1.746h1.236a.548.548,0,0,1,.548.548V5.2a.274.274,0,0,1-.274.274H15.545a.274.274,0,0,1-.274-.274V1.746A0,0,0,0,1,15.271,1.746Z" fill="#999" opacity="0.5" /></g><path d="M8.584-5.53h1.2a0,0,0,0,1,0,0V10.76a0,0,0,0,1,0,0h-1.2a.543.543,0,0,1-.543-.543v-15.2A.543.543,0,0,1,8.584-5.53Z" transform="translate(11.525 -6.295) rotate(90)" fill="#949494" /><g><path d="M1.039,12.526H2.276a.274.274,0,0,1,.274.274v3.454a0,0,0,0,1,0,0H1.313a.548.548,0,0,1-.548-.548V12.8A.274.274,0,0,1,1.039,12.526Z" fill="#999" /><path d="M1.039,12.526H2.276a.274.274,0,0,1,.274.274v3.454a0,0,0,0,1,0,0H1.313a.548.548,0,0,1-.548-.548V12.8A.274.274,0,0,1,1.039,12.526Z" fill="#999" opacity="0.5" /></g><g><path d="M15.545,12.526h1.236a.274.274,0,0,1,.274.274v2.907a.548.548,0,0,1-.548.548H15.271a0,0,0,0,1,0,0V12.8A.274.274,0,0,1,15.545,12.526Z" fill="#999" /><path d="M15.545,12.526h1.236a.274.274,0,0,1,.274.274v2.907a.548.548,0,0,1-.548.548H15.271a0,0,0,0,1,0,0V12.8A.274.274,0,0,1,15.545,12.526Z" fill="#999" opacity="0.5" /></g><path d="M8.584,7.24h1.2a0,0,0,0,1,0,0V23.53a0,0,0,0,1,0,0h-1.2a.543.543,0,0,1-.543-.543V7.783A.543.543,0,0,1,8.584,7.24Z" transform="translate(-6.475 24.295) rotate(-90)" fill="#949494" /><path d="M4.989,5.484,8.114,8.609a.372.372,0,0,1,0,.527L4.989,12.261a.166.166,0,0,1-.284-.118V10.222a.166.166,0,0,0-.166-.167H.633A.132.132,0,0,1,.5,9.922v-2.1A.132.132,0,0,1,.633,7.69H4.539a.166.166,0,0,0,.166-.167V5.6A.166.166,0,0,1,4.989,5.484Z" fill="url(#icon-transformation-1-bee85384-9e9c-4b99-860a-035f34594aeb)" /><path d="M14.266,5.484l3.125,3.125a.374.374,0,0,1,0,.527l-3.125,3.125a.166.166,0,0,1-.284-.118V10.222a.167.167,0,0,0-.167-.167H9.909a.132.132,0,0,1-.132-.133v-2.1a.132.132,0,0,1,.132-.133h3.906a.167.167,0,0,0,.167-.167V5.6A.166.166,0,0,1,14.266,5.484Z" fill="url(#icon-transformation-1-a79d202b-70d8-4e85-ba3f-172abdf18f47)" /></g></g></g>
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4" text-anchor="middle"><tspan x="643" y="364" font-weight="500" fill="#1f2a44">Translate AD</tspan><tspan x="643" y="392.56" font-weight="500" fill="#1f2a44">constructs to</tspan><tspan x="643" y="421.12" font-weight="500" fill="#1f2a44">modern</tspan><tspan x="643" y="449.68" font-weight="500" fill="#1f2a44">equivalents</tspan></text>
+<path d="M759.5 151L782 166L759.5 181Z" fill="#1c4b91"/>
+</g>
+<g id="gate-3" data-name="gate-3">
+<g id="connector-3">
+<path d="M643.0 509L643.0 540" stroke="#1f7ad1" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<rect x="531" y="542" width="224" height="255" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="541.5" width="222" height="253.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="540" width="222" height="252" rx="10" fill="#fff" stroke="#1f7ad1" stroke-width="2.6"/>
+<rect x="591" y="556" width="104" height="40" rx="20" fill="#0b4f96"/>
+<text x="643" y="583" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">Gate</text>
+<g data-fmw-original="lock" transform="translate(625.75 612) scale(1.15)"><path d="M7 17V11a8 8 0 0 1 16 0V17" stroke="#0b4f96" stroke-width="4" fill="none"/><rect y="16" width="30" height="23" rx="4" fill="#0b4f96"/><circle cx="15" cy="26" r="3.4" fill="#fff"/><path d="M15 27V33" stroke="#fff" stroke-width="2.6"/></g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle"><tspan x="643" y="694" font-weight="700" fill="#0b2a5b">No governance</tspan><tspan x="643" y="722" font-weight="700" fill="#0b2a5b">gaps, no orphaned</tspan><tspan x="643" y="750" font-weight="700" fill="#0b2a5b">objects</tspan></text>
+</g>
+<g id="4-migrate" data-name="4-migrate">
+<rect x="782" y="134" width="224" height="379" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="783" y="133.5" width="222" height="377.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="783" y="132" width="222" height="376" rx="10" fill="url(#tA)" stroke="#d9813c" stroke-width="2.2"/>
+<path d="M783 200V142a10 10 0 0 1 10-10H995a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="894" y="175" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23.4" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.4">4. Migrate</text>
+<g id="icon-workflow-1" data-icon-id="microsoft:azure:workflow" data-icon-sha256="f6a1e2458f9033a26983a2f39b1ab0382917522d97954fe8df93b8121f1ce0e0" transform="translate(844 222) scale(5.55556)">
+<defs><linearGradient id="icon-workflow-1-e4fe130c-1194-40d1-b5a4-e2bb47010cb4" x1="2.624" y1="15.969" x2="2.624" y2="11.167" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#76bc2d" /><stop offset="0.601" stop-color="#81ce31" /><stop offset="0.822" stop-color="#86d633" /></linearGradient><linearGradient id="icon-workflow-1-ac1aac1d-90a5-47ab-b231-bd8d57cff665" x1="9.026" y1="18" x2="9.026" y2="13.198" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#76bc2d" /><stop offset="0.601" stop-color="#81ce31" /><stop offset="0.822" stop-color="#86d633" /></linearGradient><linearGradient id="icon-workflow-1-fb43c81d-62cd-430c-b971-97ce3b11776c" x1="15.376" y1="16.001" x2="15.376" y2="11.199" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#76bc2d" /><stop offset="0.601" stop-color="#81ce31" /><stop offset="0.822" stop-color="#86d633" /></linearGradient></defs><g id="icon-workflow-1-aac33089-9c97-4591-a4d0-bf17c24367ba"><g><path d="M15.509,7.868H10.052a.293.293,0,0,1-.293-.293V5.491H8.293V7.575A.294.294,0,0,1,8,7.868H2.479a.587.587,0,0,0-.587.587v2.7H3.358v-1.5a.294.294,0,0,1,.294-.293H8.293v3.918H9.759V9.368h4.577a.293.293,0,0,1,.293.293v1.53H16.1V8.455A.587.587,0,0,0,15.509,7.868Z" fill="#50e6ff" /><rect x="6.029" width="5.881" height="5.881" rx="0.532" fill="#0078d4" /><rect x="7.158" y="1.13" width="3.622" height="3.622" rx="0.328" fill="#fff" /><rect x="0.223" y="11.167" width="4.802" height="4.802" rx="0.435" fill="url(#icon-workflow-1-e4fe130c-1194-40d1-b5a4-e2bb47010cb4)" /><rect x="6.624" y="13.198" width="4.802" height="4.802" rx="0.435" fill="url(#icon-workflow-1-ac1aac1d-90a5-47ab-b231-bd8d57cff665)" /><rect x="12.975" y="11.199" width="4.802" height="4.802" rx="0.435" fill="url(#icon-workflow-1-fb43c81d-62cd-430c-b971-97ce3b11776c)" /></g></g>
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4" text-anchor="middle"><tspan x="894" y="364" font-weight="500" fill="#1f2a44">Move in steps, with</tspan><tspan x="894" y="392.56" font-weight="500" fill="#1f2a44">continuous</tspan><tspan x="894" y="421.12" font-weight="500" fill="#1f2a44">validation</tspan></text>
+<path d="M1010.5 151L1033 166L1010.5 181Z" fill="#1c4b91"/>
+</g>
+<g id="gate-4" data-name="gate-4">
+<g id="connector-4">
+<path d="M894.0 509L894.0 540" stroke="#d9813c" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<rect x="782" y="542" width="224" height="255" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="783" y="541.5" width="222" height="253.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="783" y="540" width="222" height="252" rx="10" fill="#fff" stroke="#d9813c" stroke-width="2.6"/>
+<rect x="842" y="556" width="104" height="40" rx="20" fill="#944f00"/>
+<text x="894" y="583" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">Gate</text>
+<g data-fmw-original="lock" transform="translate(876.75 612) scale(1.15)"><path d="M7 17V11a8 8 0 0 1 16 0V17" stroke="#944f00" stroke-width="4" fill="none"/><rect y="16" width="30" height="23" rx="4" fill="#944f00"/><circle cx="15" cy="26" r="3.4" fill="#fff"/><path d="M15 27V33" stroke="#fff" stroke-width="2.6"/></g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle"><tspan x="894" y="694" font-weight="700" fill="#0b2a5b">Each step validated</tspan><tspan x="894" y="722" font-weight="700" fill="#0b2a5b">before the next</tspan></text>
+</g>
+<g id="5-validate" data-name="5-validate">
+<rect x="1033" y="134" width="224" height="379" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1034" y="133.5" width="222" height="377.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1034" y="132" width="222" height="376" rx="10" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1034 200V142a10 10 0 0 1 10-10H1246a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1145" y="175" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23.4" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.4">5. Validate</text>
+<g id="icon-checklist-1" data-icon-id="microsoft:azure:backlog" data-icon-sha256="3cbfa83a364c36d68e927dc96ee9c79302d7f100c3cf938bdf9764bd8d7a414f" transform="translate(1095 222) scale(5.55556)">
+<defs><linearGradient id="icon-checklist-1-ae5004eb-b3cc-4afc-9498-a0eb145de4dc" x1="3.439" y1="6.801" x2="3.439" y2="1.432" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-checklist-1-a1226368-080a-4756-9af4-a472e9b2c59c" x1="3.439" y1="11.998" x2="3.439" y2="6.628" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-checklist-1-a87a55b1-552d-4fae-9ce3-1c309da31213" x1="3.439" y1="17.194" x2="3.439" y2="11.824" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient></defs><g id="icon-checklist-1-fb31d21f-8069-4bda-ba9f-5d4b1930b65d"><g><path d="M6.437,1.856l-.292-.292a.5.5,0,0,0-.707,0L2.606,4.392,1.441,3.229a.5.5,0,0,0-.707,0l-.293.293a.5.5,0,0,0,0,.707L2.253,6.044a.5.5,0,0,0,.354.146.5.5,0,0,0,.353-.146L6.437,2.563A.5.5,0,0,0,6.437,1.856Z" fill="url(#icon-checklist-1-ae5004eb-b3cc-4afc-9498-a0eb145de4dc)" /><rect x="7.339" y="2.949" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><rect x="7.339" y="8.073" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><rect x="7.339" y="13.196" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><path d="M6.437,7.053,6.145,6.76a.5.5,0,0,0-.707,0L2.606,9.588,1.441,8.425a.5.5,0,0,0-.707,0l-.293.293a.5.5,0,0,0,0,.707L2.253,11.24a.5.5,0,0,0,.354.147.5.5,0,0,0,.353-.147L6.437,7.76A.5.5,0,0,0,6.437,7.053Z" fill="url(#icon-checklist-1-a1226368-080a-4756-9af4-a472e9b2c59c)" /><path d="M6.437,12.249l-.292-.293a.5.5,0,0,0-.354-.146.494.494,0,0,0-.353.146L2.606,14.784,1.441,13.621a.5.5,0,0,0-.707,0l-.293.292a.5.5,0,0,0,0,.707l1.812,1.815a.5.5,0,0,0,.707,0l3.477-3.48A.5.5,0,0,0,6.437,12.249Z" fill="url(#icon-checklist-1-a87a55b1-552d-4fae-9ce3-1c309da31213)" /></g></g>
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4" text-anchor="middle"><tspan x="1145" y="364" font-weight="500" fill="#1f2a44">Confirm</tspan><tspan x="1145" y="392.56" font-weight="500" fill="#1f2a44">governance</tspan><tspan x="1145" y="421.12" font-weight="500" fill="#1f2a44">survived the move</tspan></text>
+<path d="M1261.5 151L1284 166L1261.5 181Z" fill="#1c4b91"/>
+</g>
+<g id="gate-5" data-name="gate-5">
+<g id="connector-5">
+<path d="M1145.0 509L1145.0 540" stroke="#22a86d" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<rect x="1033" y="542" width="224" height="255" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1034" y="541.5" width="222" height="253.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1034" y="540" width="222" height="252" rx="10" fill="#fff" stroke="#22a86d" stroke-width="2.6"/>
+<rect x="1093" y="556" width="104" height="40" rx="20" fill="#0b5f3a"/>
+<text x="1145" y="583" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">Gate</text>
+<g data-fmw-original="lock" transform="translate(1127.75 612) scale(1.15)"><path d="M7 17V11a8 8 0 0 1 16 0V17" stroke="#0b5f3a" stroke-width="4" fill="none"/><rect y="16" width="30" height="23" rx="4" fill="#0b5f3a"/><circle cx="15" cy="26" r="3.4" fill="#fff"/><path d="M15 27V33" stroke="#fff" stroke-width="2.6"/></g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle"><tspan x="1145" y="694" font-weight="700" fill="#0b2a5b">Drift scan,</tspan><tspan x="1145" y="722" font-weight="700" fill="#0b2a5b">telemetry and user</tspan><tspan x="1145" y="750" font-weight="700" fill="#0b2a5b">check pass</tspan></text>
+</g>
+<g id="6-decommission" data-name="6-decommission">
+<rect x="1284" y="134" width="224" height="379" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1285" y="133.5" width="222" height="377.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1285" y="132" width="222" height="376" rx="10" fill="url(#tR)" stroke="#d94a4a" stroke-width="2.2"/>
+<path d="M1285 200V142a10 10 0 0 1 10-10H1497a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="1396" y="175" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.4">6. Decommission</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:server-tower">
+<path d="M1364 232.4L1380.64 226H1428L1415.2 232.4Z" fill="#4b5768"/><path d="M1415.2 232.4L1428 226V312.32L1415.2 320Z" fill="#141b28"/>
+<rect x="1364" y="232.4" width="51.2" height="87.6" rx="1.6" fill="url(#sv)"/>
+<rect x="1368.48" y="238.8" width="42.24" height="6.17" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="1371.04" y="241.32" width="31.74" height="1.22" rx="0.6" fill="#3ea2ff"/>
+<rect x="1368.48" y="247.73" width="42.24" height="6.17" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="1371.04" y="250.25" width="31.74" height="1.22" rx="0.6" fill="#3ea2ff"/>
+<rect x="1368.48" y="256.66" width="42.24" height="6.17" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="1371.04" y="259.18" width="31.74" height="1.22" rx="0.6" fill="#3ea2ff"/>
+<rect x="1368.48" y="265.6" width="42.24" height="6.17" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="1371.04" y="268.11" width="31.74" height="1.22" rx="0.6" fill="#3ea2ff"/>
+<rect x="1368.48" y="277.78" width="42.24" height="1.46" rx="0.5" fill="#0d1420"/>
+<rect x="1368.48" y="281.84" width="42.24" height="1.46" rx="0.5" fill="#0d1420"/>
+<rect x="1368.48" y="285.9" width="42.24" height="1.46" rx="0.5" fill="#0d1420"/>
+<rect x="1368.48" y="289.96" width="42.24" height="1.46" rx="0.5" fill="#0d1420"/>
+<rect x="1368.48" y="294.02" width="42.24" height="1.46" rx="0.5" fill="#0d1420"/>
+<rect x="1368.48" y="298.08" width="42.24" height="1.46" rx="0.5" fill="#0d1420"/>
+<rect x="1368.48" y="302.14" width="42.24" height="1.46" rx="0.5" fill="#0d1420"/>
+<circle cx="1389.6" cy="311.88" r="2.24" fill="#0d1420" stroke="#3ea2ff" stroke-width="1.4"/></g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.4" text-anchor="middle"><tspan x="1396" y="364" font-weight="500" fill="#1f2a44">Retire the legacy</tspan><tspan x="1396" y="392.56" font-weight="500" fill="#1f2a44">service after a</tspan><tspan x="1396" y="421.12" font-weight="500" fill="#1f2a44">stability window</tspan></text>
+</g>
+<g id="gate-6" data-name="gate-6">
+<g id="connector-6">
+<path d="M1396.0 509L1396.0 540" stroke="#d94a4a" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<rect x="1284" y="542" width="224" height="255" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1285" y="541.5" width="222" height="253.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1285" y="540" width="222" height="252" rx="10" fill="#fff" stroke="#d94a4a" stroke-width="2.6"/>
+<rect x="1344" y="556" width="104" height="40" rx="20" fill="#a51313"/>
+<text x="1396" y="583" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">Gate</text>
+<g data-fmw-original="lock" transform="translate(1378.75 612) scale(1.15)"><path d="M7 17V11a8 8 0 0 1 16 0V17" stroke="#a51313" stroke-width="4" fill="none"/><rect y="16" width="30" height="23" rx="4" fill="#a51313"/><circle cx="15" cy="26" r="3.4" fill="#fff"/><path d="M15 27V33" stroke="#fff" stroke-width="2.6"/></g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle"><tspan x="1396" y="694" font-weight="700" fill="#0b2a5b">Rollback window</tspan><tspan x="1396" y="722" font-weight="700" fill="#0b2a5b">closed, records</tspan><tspan x="1396" y="750" font-weight="700" fill="#0b2a5b">archived</tspan></text>
+</g>
+<g id="six-parts" data-name="six-parts">
+<rect x="30" y="820" width="1476" height="178" rx="11" fill="#f1f4f9" stroke="#8fa3bd" stroke-width="2"/>
+<path d="M30 876V830a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V876Z" fill="url(#hSl)"/>
+<text x="768" y="857" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.3">Every adapter defines the same six parts</text>
+<g id="icon-search-2" data-icon-id="microsoft:azure:search" data-icon-sha256="694ee70fea9eb355ee1c742dd517589ef23f7d0d74dfabcadff58992d8a92e0a" transform="translate(124 884) scale(3.22222)">
+<defs><radialGradient id="icon-search-2-ea8ddd8a-48ba-441c-8311-10e5bddbfbfb" cx="10.629" cy="7.175" r="6.675" gradientUnits="userSpaceOnUse"><stop offset="0.225" stop-color="#32d4f5" /><stop offset="0.59" stop-color="#32d2f2" /><stop offset="0.825" stop-color="#32caea" /><stop offset="1" stop-color="#32bedd" /></radialGradient></defs><g id="icon-search-2-e958cf41-a31a-426c-90ab-58b20591ece8"><g><rect x="-0.375" y="12.598" width="9.73" height="2.216" rx="1.036" transform="translate(-8.376 7.19) rotate(-45)" fill="#198ab3" /><circle cx="10.629" cy="7.175" r="6.675" fill="url(#icon-search-2-ea8ddd8a-48ba-441c-8311-10e5bddbfbfb)" /><circle cx="10.615" cy="7.056" r="5.243" fill="#fff" /><path d="M5.535,8.353S6.97,1.171,13.676,2.8a5.14,5.14,0,0,0-6.186.047A5.121,5.121,0,0,0,5.535,8.353Z" fill="#c3f1ff" /></g></g>
+</g>
+<text x="153" y="974" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.2">Discovery</text>
+<path d="M399 892L422.52 934H375.48Z" fill="#e07a00" stroke="#e07a00" stroke-width="4.2" stroke-linejoin="round"/>
+<text x="399" y="928.12" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="30.24" font-weight="700" fill="#fff" text-anchor="middle">!</text>
+<text x="399" y="974" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.2">Risk assessment</text>
+<g id="connector-7">
+<path d="M276 890L276 984" stroke="#b6c3d6" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+<g id="icon-components-1" data-icon-id="microsoft:azure:cubes" data-icon-sha256="efea6c2d4c1c39d426c0b27b45c7a5b9316d45a987346b8a7cc8977f08d374d0" transform="translate(616 884) scale(3.22222)">
+<g id="icon-components-1-fb2be18e-454f-4104-869a-31c3b8ba961c"><g><g><polygon points="13.067 2.794 13.067 7.585 8.926 9.993 8.926 5.194 13.067 2.794" fill="#76bc2d" /><polygon points="13.067 2.794 8.926 5.201 4.785 2.793 8.926 0.386 13.067 2.794" fill="#b4ec36" /><polygon points="8.926 5.201 8.926 9.993 4.785 7.585 4.785 2.793 8.926 5.201" fill="#86d633" /></g><g><polygon points="8.782 10.416 8.782 15.207 4.641 17.614 4.641 12.816 8.782 10.416" fill="#76bc2d" /><polygon points="8.782 10.416 4.641 12.822 0.5 10.415 4.641 8.007 8.782 10.416" fill="#b4ec36" /><polygon points="4.641 12.822 4.641 17.614 0.5 15.207 0.5 10.415 4.641 12.822" fill="#86d633" /></g><g><polygon points="17.5 10.416 17.5 15.207 13.359 17.614 13.359 12.816 17.5 10.416" fill="#76bc2d" /><polygon points="17.5 10.416 13.36 12.822 9.218 10.415 13.36 8.007 17.5 10.416" fill="#b4ec36" /><polygon points="13.359 12.822 13.359 17.614 9.218 15.207 9.218 10.415 13.359 12.822" fill="#86d633" /></g></g></g>
+</g>
+<text x="645" y="974" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.2">Target architecture</text>
+<g id="connector-8">
+<path d="M522 890L522 984" stroke="#b6c3d6" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+<g id="icon-workflow-2" data-icon-id="microsoft:azure:workflow" data-icon-sha256="f6a1e2458f9033a26983a2f39b1ab0382917522d97954fe8df93b8121f1ce0e0" transform="translate(862 884) scale(3.22222)">
+<defs><linearGradient id="icon-workflow-2-e4fe130c-1194-40d1-b5a4-e2bb47010cb4" x1="2.624" y1="15.969" x2="2.624" y2="11.167" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#76bc2d" /><stop offset="0.601" stop-color="#81ce31" /><stop offset="0.822" stop-color="#86d633" /></linearGradient><linearGradient id="icon-workflow-2-ac1aac1d-90a5-47ab-b231-bd8d57cff665" x1="9.026" y1="18" x2="9.026" y2="13.198" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#76bc2d" /><stop offset="0.601" stop-color="#81ce31" /><stop offset="0.822" stop-color="#86d633" /></linearGradient><linearGradient id="icon-workflow-2-fb43c81d-62cd-430c-b971-97ce3b11776c" x1="15.376" y1="16.001" x2="15.376" y2="11.199" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#76bc2d" /><stop offset="0.601" stop-color="#81ce31" /><stop offset="0.822" stop-color="#86d633" /></linearGradient></defs><g id="icon-workflow-2-aac33089-9c97-4591-a4d0-bf17c24367ba"><g><path d="M15.509,7.868H10.052a.293.293,0,0,1-.293-.293V5.491H8.293V7.575A.294.294,0,0,1,8,7.868H2.479a.587.587,0,0,0-.587.587v2.7H3.358v-1.5a.294.294,0,0,1,.294-.293H8.293v3.918H9.759V9.368h4.577a.293.293,0,0,1,.293.293v1.53H16.1V8.455A.587.587,0,0,0,15.509,7.868Z" fill="#50e6ff" /><rect x="6.029" width="5.881" height="5.881" rx="0.532" fill="#0078d4" /><rect x="7.158" y="1.13" width="3.622" height="3.622" rx="0.328" fill="#fff" /><rect x="0.223" y="11.167" width="4.802" height="4.802" rx="0.435" fill="url(#icon-workflow-2-e4fe130c-1194-40d1-b5a4-e2bb47010cb4)" /><rect x="6.624" y="13.198" width="4.802" height="4.802" rx="0.435" fill="url(#icon-workflow-2-ac1aac1d-90a5-47ab-b231-bd8d57cff665)" /><rect x="12.975" y="11.199" width="4.802" height="4.802" rx="0.435" fill="url(#icon-workflow-2-fb43c81d-62cd-430c-b971-97ce3b11776c)" /></g></g>
+</g>
+<text x="891" y="974" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.2">Migration path</text>
+<g id="connector-9">
+<path d="M768 890L768 984" stroke="#b6c3d6" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+<g id="icon-checklist-2" data-icon-id="microsoft:azure:backlog" data-icon-sha256="3cbfa83a364c36d68e927dc96ee9c79302d7f100c3cf938bdf9764bd8d7a414f" transform="translate(1108 884) scale(3.22222)">
+<defs><linearGradient id="icon-checklist-2-ae5004eb-b3cc-4afc-9498-a0eb145de4dc" x1="3.439" y1="6.801" x2="3.439" y2="1.432" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-checklist-2-a1226368-080a-4756-9af4-a472e9b2c59c" x1="3.439" y1="11.998" x2="3.439" y2="6.628" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-checklist-2-a87a55b1-552d-4fae-9ce3-1c309da31213" x1="3.439" y1="17.194" x2="3.439" y2="11.824" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient></defs><g id="icon-checklist-2-fb31d21f-8069-4bda-ba9f-5d4b1930b65d"><g><path d="M6.437,1.856l-.292-.292a.5.5,0,0,0-.707,0L2.606,4.392,1.441,3.229a.5.5,0,0,0-.707,0l-.293.293a.5.5,0,0,0,0,.707L2.253,6.044a.5.5,0,0,0,.354.146.5.5,0,0,0,.353-.146L6.437,2.563A.5.5,0,0,0,6.437,1.856Z" fill="url(#icon-checklist-2-ae5004eb-b3cc-4afc-9498-a0eb145de4dc)" /><rect x="7.339" y="2.949" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><rect x="7.339" y="8.073" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><rect x="7.339" y="13.196" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><path d="M6.437,7.053,6.145,6.76a.5.5,0,0,0-.707,0L2.606,9.588,1.441,8.425a.5.5,0,0,0-.707,0l-.293.293a.5.5,0,0,0,0,.707L2.253,11.24a.5.5,0,0,0,.354.147.5.5,0,0,0,.353-.147L6.437,7.76A.5.5,0,0,0,6.437,7.053Z" fill="url(#icon-checklist-2-a1226368-080a-4756-9af4-a472e9b2c59c)" /><path d="M6.437,12.249l-.292-.293a.5.5,0,0,0-.354-.146.494.494,0,0,0-.353.146L2.606,14.784,1.441,13.621a.5.5,0,0,0-.707,0l-.293.292a.5.5,0,0,0,0,.707l1.812,1.815a.5.5,0,0,0,.707,0l3.477-3.48A.5.5,0,0,0,6.437,12.249Z" fill="url(#icon-checklist-2-a87a55b1-552d-4fae-9ce3-1c309da31213)" /></g></g>
+</g>
+<text x="1137" y="974" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.2">Validation</text>
+<g id="connector-10">
+<path d="M1014 890L1014 984" stroke="#b6c3d6" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+<g data-fmw-original="return-arrow" transform="translate(1359 886) scale(1.2)"><path d="M14 6L4 16L14 26M4 16H24Q36 16 36 27Q36 36 26 36" stroke="#0b2a5b" stroke-width="4.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1383" y="974" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.2">Rollback</text>
+<g id="connector-11">
+<path d="M1260 890L1260 984" stroke="#b6c3d6" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+</g>
+</svg>
