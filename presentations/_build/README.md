@@ -8,6 +8,8 @@ One shared kit so every Federal Modernization Workbook book's 15-minute presenta
 | `bg_title.png`, `bg_content.png`, `bg.py` | Slide backgrounds (`bg.py` regenerates them) |
 | `covers/`, `bg_title_cover.png` | A book deck's title slide (any deck in `presentations/bNN-*/`) shows its book's cover illustration on the right, on a background without the network motif. The PNGs come from `python3 scripts/covers/build_covers.py --png` (WSL, for `rsvg-convert`) |
 | `icons/`, `icons.js` | White-on-transparent Font Awesome icons placed on colored circles (`icons.js` regenerates them; needs `react`, `react-dom`, `react-icons`, `sharp`) |
+| `illustrated.js` | Picture tours: a chapter's figures, whole and then close up ([below](#build-a-picture-tour)). `zoom.py` writes the crops and Morph transitions, and `theme.js` the theme colors where the pptx skill isn't installed |
+| `embed_audio.py` | The narrated deck without PowerPoint: adds each clip, its autoplay, the slide timings and the captions. An MP4 still needs `build_narrated.ps1` |
 | `narrate.py` | Speaker notes → one neural-voice MP3 per slide (edge-tts), `durations.json`, `sentences.json` (sentence timings, for captions) and a practice script. Stops at a slide titled "Backup". Applies the spoken-form fixes in `PHON` (acronyms) to the audio only. When the deck folder has a `narration.json` (one `{slide, title, say}` entry per narrated slide), the voice speaks that instead of the notes; the title must match the slide's or it stops |
 | `captions.py` | WebVTT captions from the practice script and the sentence timings: `narration_<Base>/slideNN.vtt` (one track per slide, embedded in the narrated deck) and `<Base>_Narrated.vtt` (one track for the MP4) |
 | `vtt_split.py` | For a deck that already has a whole-video `.vtt`: cuts it into the per-slide tracks |
@@ -71,6 +73,19 @@ python scripts/check_narration_audio.py --require-built presentations/dw-pa-02-e
 The edition's audio can be older than the text in git, so run it without `--require-built` after a `deck_assets.py fetch` too, and delete the MP3 of every slide it names before `narrate.py`.
 
 Upload the MP4 to the videos release, run `scripts/generate_video_manifest.py --verify` and then without `--verify` (with the narrated deck here, it also refreshes the video's chapters in `data/video-chapters.json`), and finally `presentations/_build/link_tours.py "<recording date>"`. A new tour's deck links point at its folder on GitHub until an edition carries the deck, and a tour whose video isn't on the videos release yet gets no player, Watch or MP4 link, so the link checks pass in between; a workbook recorded on another day takes its own date (`link_tours.py "October 31, 2026" ttm="November 1, 2026"`). A tour runs about eleven minutes: a title slide and about seventeen content slides in Why, What, Who and How order. Rebuild and re-record a tour when its chapter changes.
+
+## Build a picture tour
+
+`illustrated.js` builds a deck that walks through a chapter's finished figures: each figure whole, with its points as text beside it, then close-ups of its regions, joined by PowerPoint's Morph transition so the slide show zooms from one to the next. `presentations/b01-ch01-illustrated/build.js` is the example. It needs pptxgenjs, and Python with `lxml`, `python-pptx`, `edge-tts` and `mutagen`; it doesn't need PowerPoint:
+
+```bash
+node presentations/b01-ch01-illustrated/build.js presentations/b01-ch01-illustrated/B01_Ch01_Illustrated.pptx
+python presentations/_build/narrate.py presentations/b01-ch01-illustrated/B01_Ch01_Illustrated.pptx
+python presentations/_build/captions.py presentations/b01-ch01-illustrated/B01_Ch01_Illustrated.pptx
+python presentations/_build/embed_audio.py presentations/b01-ch01-illustrated/B01_Ch01_Illustrated.pptx
+```
+
+The **Illustrated deck** workflow (`.github/workflows/illustrated-deck.yml`) runs the same commands on a GitHub runner and returns the decks as an artifact. It publishes nothing.
 
 ## Accessibility (Section 508 / WCAG 2.1 AA)
 
