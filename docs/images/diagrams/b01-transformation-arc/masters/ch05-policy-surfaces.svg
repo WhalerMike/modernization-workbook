@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Group Policy Regenerated into Three Modern Surfaces</title>
+<desc id="figure-desc">Group Policy, delivered by OU position and read from SYSVOL on a domain controller, leads to one canonical policy per category, keyed to attributes. Three arrows lead to the modern surfaces: Intune configuration and compliance for user devices; Conditional Access for sign-in; and Azure machine configuration through Azure Arc for servers, assigned at management group, subscription or resource group with tags as a filter. Every change starts in a report-only or pilot mode, and emergency access accounts are excluded from enforced Conditional Access policies.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch05-policy-surfaces</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/05-policy-transformation.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/05-policy-transformation.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch05-policy-surfaces.png</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4658"/><stop offset="1" stop-color="#1a2231"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+
+</g>
+<g id="group-policy" data-name="group-policy">
+<rect x="271" y="16" width="998" height="220" rx="13" fill="#0b2a5b" opacity=".05"/>
+<rect x="272" y="15.5" width="996" height="218.5" rx="12" fill="#0b2a5b" opacity=".08"/>
+<rect x="272" y="14" width="996" height="217" rx="12" fill="#f1f5fa" stroke="#4d5f7e" stroke-width="2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:server-tower">
+<path d="M314 43.2L332.72 36H386L371.6 43.2Z" fill="#4b5768"/><path d="M371.6 43.2L386 36V147.36L371.6 156Z" fill="#141b28"/>
+<rect x="314" y="43.2" width="57.6" height="112.8" rx="1.8" fill="url(#sv)"/>
+<rect x="319.04" y="50.4" width="47.52" height="8.03" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="321.92" y="53.67" width="35.71" height="1.58" rx="0.6" fill="#3ea2ff"/>
+<rect x="319.04" y="62.02" width="47.52" height="8.03" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="321.92" y="65.29" width="35.71" height="1.58" rx="0.6" fill="#3ea2ff"/>
+<rect x="319.04" y="73.63" width="47.52" height="8.03" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="321.92" y="76.91" width="35.71" height="1.58" rx="0.6" fill="#3ea2ff"/>
+<rect x="319.04" y="85.25" width="47.52" height="8.03" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="321.92" y="88.52" width="35.71" height="1.58" rx="0.6" fill="#3ea2ff"/>
+<rect x="319.04" y="101.09" width="47.52" height="1.9" rx="0.5" fill="#0d1420"/>
+<rect x="319.04" y="106.37" width="47.52" height="1.9" rx="0.5" fill="#0d1420"/>
+<rect x="319.04" y="111.65" width="47.52" height="1.9" rx="0.5" fill="#0d1420"/>
+<rect x="319.04" y="116.93" width="47.52" height="1.9" rx="0.5" fill="#0d1420"/>
+<rect x="319.04" y="122.21" width="47.52" height="1.9" rx="0.5" fill="#0d1420"/>
+<rect x="319.04" y="127.49" width="47.52" height="1.9" rx="0.5" fill="#0d1420"/>
+<rect x="319.04" y="132.77" width="47.52" height="1.9" rx="0.5" fill="#0d1420"/>
+<circle cx="342.8" cy="145.44" r="2.52" fill="#0d1420" stroke="#3ea2ff" stroke-width="1.4"/></g>
+<g id="icon-active-directory-1" data-icon-id="fmw:directory:active-directory" data-icon-sha256="5d10ae9c72d79101d2f0a9280e40574a4a472b3f424d04dac746beb781881d7e" fill="none" transform="translate(372 82) scale(1.625)">
+<defs>
+<linearGradient id="icon-active-directory-1-tile" x1="24" y1="3" x2="24" y2="45" gradientUnits="userSpaceOnUse"><stop stop-color="#64748B"/><stop offset="1" stop-color="#334155"/></linearGradient>
+<linearGradient id="icon-active-directory-1-leaf" x1="24" y1="29" x2="24" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#7DD3FC"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<rect x="3" y="3" width="42" height="42" rx="6" fill="url(#icon-active-directory-1-tile)"/>
+<path d="M22.75 18H25.25V23H36.25V30H33.75V25.5H14.25V30H11.75V23H22.75V18Z" fill="#CBD5E1"/>
+<rect x="18" y="10" width="12" height="9" rx="1.5" fill="#FBBF24"/>
+<rect x="8" y="29" width="10" height="9" rx="1.5" fill="url(#icon-active-directory-1-leaf)"/>
+<rect x="30" y="29" width="10" height="9" rx="1.5" fill="url(#icon-active-directory-1-leaf)"/>
+</g>
+<text x="391" y="189" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0b2a5b" text-anchor="middle">Active Directory</text>
+<text x="391" y="213" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44" text-anchor="middle">(Domain Controller)</text>
+<g id="connector-1">
+<path d="M516 36L516 212" stroke="#a9b8cf" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text x="548" y="52" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#4d5f7e">LEGACY</text>
+<text x="548" y="92" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="33" font-weight="700" fill="#0b2a5b" letter-spacing="-0.6">Group Policy</text>
+<circle cx="556.4" cy="125.19" r="2.99" fill="#1f2a44"/>
+<text x="568.72" y="131" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.6" font-weight="400" fill="#1f2a44">Settings delivered by OU position</text>
+<circle cx="556.4" cy="156.87" r="2.99" fill="#1f2a44"/>
+<text x="568.72" y="162.68" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.6" font-weight="400" fill="#1f2a44">Read from SYSVOL on a domain controller</text>
+<circle cx="556.4" cy="188.55" r="2.99" fill="#1f2a44"/>
+<text x="568.72" y="194.36" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.6" font-weight="400" fill="#1f2a44">Device and user configuration in one system</text>
+<g id="connector-2">
+<path d="M984 36L984 212" stroke="#a9b8cf" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<path d="M1084 78V89M1049 160V89H1126V100M1080 89V100" stroke="#0b2a5b" stroke-width="2" fill="none"/>
+<g id="icon-folder-1" data-icon-id="microsoft:azure:folder-blank" data-icon-sha256="c86586cfe1432acc00f7e9f4cf070508c8ec77abf1e8d27a3802293f3a913003" transform="translate(1062 38) scale(2.33333)">
+<defs><linearGradient id="icon-folder-1-ba550277-e5d9-459d-bfde-60aa3d6d8bb4" x1="9.252" y1="0.485" x2="8.842" y2="16.966" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd400" /><stop offset="0.415" stop-color="#ffd000" /><stop offset="0.845" stop-color="#ffc301" /><stop offset="1" stop-color="#ffbd02" /></linearGradient></defs><g id="icon-folder-1-a2d6bd0e-ea40-44ec-b813-9a41f466150e"><g><path d="M17.579,3.283H9.727a.419.419,0,0,1-.233-.07L7.251,1.721a.42.42,0,0,0-.233-.071H.421A.42.42,0,0,0,0,2.07V15.93a.42.42,0,0,0,.421.42H17.579A.42.42,0,0,0,18,15.93V3.7A.42.42,0,0,0,17.579,3.283Z" fill="#dfa500" /><rect x="1.636" y="2.455" width="4.091" height="0.818" rx="0.172" fill="#fff" /><path d="M17.579,3.263H8.956a.421.421,0,0,0-.3.123L7.272,4.773a.42.42,0,0,1-.3.123H.421A.42.42,0,0,0,0,5.316V15.91a.42.42,0,0,0,.421.419H17.579A.42.42,0,0,0,18,15.91V3.683A.42.42,0,0,0,17.579,3.263Z" fill="url(#icon-folder-1-ba550277-e5d9-459d-bfde-60aa3d6d8bb4)" /></g></g>
+</g>
+<g id="icon-folder-2" data-icon-id="microsoft:azure:folder-blank" data-icon-sha256="c86586cfe1432acc00f7e9f4cf070508c8ec77abf1e8d27a3802293f3a913003" transform="translate(1059 96) scale(2.33333)">
+<defs><linearGradient id="icon-folder-2-ba550277-e5d9-459d-bfde-60aa3d6d8bb4" x1="9.252" y1="0.485" x2="8.842" y2="16.966" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd400" /><stop offset="0.415" stop-color="#ffd000" /><stop offset="0.845" stop-color="#ffc301" /><stop offset="1" stop-color="#ffbd02" /></linearGradient></defs><g id="icon-folder-2-a2d6bd0e-ea40-44ec-b813-9a41f466150e"><g><path d="M17.579,3.283H9.727a.419.419,0,0,1-.233-.07L7.251,1.721a.42.42,0,0,0-.233-.071H.421A.42.42,0,0,0,0,2.07V15.93a.42.42,0,0,0,.421.42H17.579A.42.42,0,0,0,18,15.93V3.7A.42.42,0,0,0,17.579,3.283Z" fill="#dfa500" /><rect x="1.636" y="2.455" width="4.091" height="0.818" rx="0.172" fill="#fff" /><path d="M17.579,3.263H8.956a.421.421,0,0,0-.3.123L7.272,4.773a.42.42,0,0,1-.3.123H.421A.42.42,0,0,0,0,5.316V15.91a.42.42,0,0,0,.421.419H17.579A.42.42,0,0,0,18,15.91V3.683A.42.42,0,0,0,17.579,3.263Z" fill="url(#icon-folder-2-ba550277-e5d9-459d-bfde-60aa3d6d8bb4)" /></g></g>
+</g>
+<g id="icon-folder-3" data-icon-id="microsoft:azure:folder-blank" data-icon-sha256="c86586cfe1432acc00f7e9f4cf070508c8ec77abf1e8d27a3802293f3a913003" transform="translate(1105 96) scale(2.33333)">
+<defs><linearGradient id="icon-folder-3-ba550277-e5d9-459d-bfde-60aa3d6d8bb4" x1="9.252" y1="0.485" x2="8.842" y2="16.966" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd400" /><stop offset="0.415" stop-color="#ffd000" /><stop offset="0.845" stop-color="#ffc301" /><stop offset="1" stop-color="#ffbd02" /></linearGradient></defs><g id="icon-folder-3-a2d6bd0e-ea40-44ec-b813-9a41f466150e"><g><path d="M17.579,3.283H9.727a.419.419,0,0,1-.233-.07L7.251,1.721a.42.42,0,0,0-.233-.071H.421A.42.42,0,0,0,0,2.07V15.93a.42.42,0,0,0,.421.42H17.579A.42.42,0,0,0,18,15.93V3.7A.42.42,0,0,0,17.579,3.283Z" fill="#dfa500" /><rect x="1.636" y="2.455" width="4.091" height="0.818" rx="0.172" fill="#fff" /><path d="M17.579,3.263H8.956a.421.421,0,0,0-.3.123L7.272,4.773a.42.42,0,0,1-.3.123H.421A.42.42,0,0,0,0,5.316V15.91a.42.42,0,0,0,.421.419H17.579A.42.42,0,0,0,18,15.91V3.683A.42.42,0,0,0,17.579,3.263Z" fill="url(#icon-folder-3-ba550277-e5d9-459d-bfde-60aa3d6d8bb4)" /></g></g>
+</g>
+<g id="icon-folder-4" data-icon-id="microsoft:azure:folder-blank" data-icon-sha256="c86586cfe1432acc00f7e9f4cf070508c8ec77abf1e8d27a3802293f3a913003" transform="translate(1028 154) scale(2.33333)">
+<defs><linearGradient id="icon-folder-4-ba550277-e5d9-459d-bfde-60aa3d6d8bb4" x1="9.252" y1="0.485" x2="8.842" y2="16.966" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd400" /><stop offset="0.415" stop-color="#ffd000" /><stop offset="0.845" stop-color="#ffc301" /><stop offset="1" stop-color="#ffbd02" /></linearGradient></defs><g id="icon-folder-4-a2d6bd0e-ea40-44ec-b813-9a41f466150e"><g><path d="M17.579,3.283H9.727a.419.419,0,0,1-.233-.07L7.251,1.721a.42.42,0,0,0-.233-.071H.421A.42.42,0,0,0,0,2.07V15.93a.42.42,0,0,0,.421.42H17.579A.42.42,0,0,0,18,15.93V3.7A.42.42,0,0,0,17.579,3.283Z" fill="#dfa500" /><rect x="1.636" y="2.455" width="4.091" height="0.818" rx="0.172" fill="#fff" /><path d="M17.579,3.263H8.956a.421.421,0,0,0-.3.123L7.272,4.773a.42.42,0,0,1-.3.123H.421A.42.42,0,0,0,0,5.316V15.91a.42.42,0,0,0,.421.419H17.579A.42.42,0,0,0,18,15.91V3.683A.42.42,0,0,0,17.579,3.263Z" fill="url(#icon-folder-4-ba550277-e5d9-459d-bfde-60aa3d6d8bb4)" /></g></g>
+</g>
+<text x="1108" y="171" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#0b2a5b">OU hierarchy</text>
+<text x="1108" y="192" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="400" fill="#1f2a44">determines settings</text>
+</g>
+<g id="transform-arrow" data-name="transform-arrow">
+<path d="M761 233H777V253H788L769 277L750 253H761Z" fill="#8a9bb3"/>
+</g>
+<g id="one-canonical-policy-per-category" data-name="one-canonical-policy-per-category">
+<rect x="377" y="281" width="784" height="188" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="378" y="280.5" width="782" height="186.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="378" y="279" width="782" height="185" rx="11" fill="#fff6e8" stroke="#e8772b" stroke-width="2"/>
+<g id="icon-document-1" data-icon-id="microsoft:azure:file" data-icon-sha256="89c56bc2a1b0f3f1a061049c7b58ea385b1a4d687cefc22ea91ffa3002f341f8" transform="translate(414 306) scale(5.77778)">
+<defs><linearGradient id="icon-document-1-e5371565-cc9b-4729-9e54-9bac135a92bd" x1="9" y1="18" x2="9" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.817" stop-color="#5ea0ef" /></linearGradient></defs><g id="icon-document-1-abc3e3f9-d4db-41ad-8b60-378d1c3348f7"><g><g><path d="M10.023.134H2.362A.605.605,0,0,0,1.757.74V17.26a.605.605,0,0,0,.605.606H15.638a.605.605,0,0,0,.6-.606V6.327a.605.605,0,0,0-.6-.606H11.232a.605.605,0,0,1-.6-.605V.74A.6.6,0,0,0,10.023.134Z" fill="#fff" /><path d="M9.743.908V5.057a1.524,1.524,0,0,0,1.52,1.523h4.18V17.092H2.557V.908H9.743M10.036,0H2.264A.614.614,0,0,0,1.65.615v16.77A.614.614,0,0,0,2.264,18H15.736a.614.614,0,0,0,.614-.615V6.286a.614.614,0,0,0-.614-.614H11.263a.614.614,0,0,1-.613-.615V.615A.614.614,0,0,0,10.036,0Z" fill="url(#icon-document-1-e5371565-cc9b-4729-9e54-9bac135a92bd)" /><path d="M16.116,5.794,10.438.134V4.746a1.041,1.041,0,0,0,1.035,1.048Z" fill="#0078d4" /></g><rect x="4" y="8.196" width="9.999" height="1.341" rx="0.603" fill="#5ea0ef" /><rect x="4" y="10.599" width="9.999" height="1.341" rx="0.603" fill="#5ea0ef" /><rect x="4" y="13.002" width="6.302" height="1.341" rx="0.603" fill="#5ea0ef" /></g></g>
+</g>
+<g id="icon-configuration-1" data-icon-id="microsoft:azure:gear" data-icon-sha256="cfc08d47427746c4110ac4682473b489867b9657c5edf93f1230058927bc5c7d" transform="translate(456 364) scale(3.22222)">
+<defs><linearGradient id="icon-configuration-1-b76ba356-3d29-41f5-a521-8647fe84a8b4" x1="9" y1="297.5" x2="9" y2="280.5" gradientTransform="translate(0 -280)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="1" stop-color="#32d4f5" /></linearGradient></defs><path d="M17.5,9.9V8l-.3-.1-2.1-.7-.5-1.3,1.1-2.2L14.3,2.3l-.3.1-1.9,1-1.3-.5L9.9.5H8L7.9.8l-.7,2-1.3.6L3.7,2.3,2.3,3.7l.1.3,1,1.9L2.9,7.2.5,8.1V10l.3.1,2.1.7.5,1.3L2.3,14.3l1.4,1.4.3-.1,1.9-1,1.3.5.9,2.3H10l.1-.3.7-2.1,1.3-.5,2.2,1.1,1.4-1.4-.1-.2-1-1.9.5-1.3Z" fill="url(#icon-configuration-1-b76ba356-3d29-41f5-a521-8647fe84a8b4)" /><path d="M12.3,6.5l-.8.7a2.911,2.911,0,0,1-.3,4.2A2.906,2.906,0,0,1,7,11.1,2.91,2.91,0,0,1,7,7.2h.1l.6.5h.1V7.6l-.2-2c0-.1-.1-.1-.2-.1l-1.9.3a.1.1,0,0,0-.1.1h0l.6.5H6v.1H6a3.976,3.976,0,1,0,6.1,5.1A3.63,3.63,0,0,0,12.3,6.5Z" fill="#fff" />
+</g>
+<text x="549" y="311" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#a84300">TRANSFORM</text>
+<text x="548" y="348" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#a84300" letter-spacing="-0.5">One canonical policy per category</text>
+<circle cx="556.65" cy="378.86" r="3.16" fill="#a84300"/>
+<text x="569.67" y="385" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Keyed to attributes, not OU position</text>
+<circle cx="556.65" cy="408.62" r="3.16" fill="#a84300"/>
+<text x="569.67" y="414.76" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Overrides only where data justifies</text>
+<circle cx="556.65" cy="438.38" r="3.16" fill="#a84300"/>
+<text x="569.67" y="444.52" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Delivered through modern, purpose-built policy surfaces</text>
+</g>
+<g id="surface-arrows" data-name="surface-arrows">
+<g id="connector-3">
+<path d="M350 513L358.19 503.1L357.99 509.35L362.85 513.3Z" fill="#0b5cb8"/>
+<path d="M453 466L357.36 509.64" stroke="#0b5cb8" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-4">
+<path d="M769 515L763.39 503.44L769 506.21L774.61 503.44Z" fill="#5b2fc0"/>
+<path d="M769 466L769 506.91" stroke="#5b2fc0" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-5">
+<path d="M1187 513L1174.15 513.3L1179.01 509.35L1178.81 503.1Z" fill="#0a7a4b"/>
+<path d="M1084 466L1179.64 509.64" stroke="#0a7a4b" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="user-devices" data-name="user-devices">
+<rect x="27" y="523" width="492" height="355" rx="13" fill="#0b2a5b" opacity=".05"/>
+<rect x="28" y="522.5" width="490" height="353.5" rx="12" fill="#0b2a5b" opacity=".08"/>
+<rect x="28" y="521" width="490" height="352" rx="12" fill="url(#tB)" stroke="#1f8af0" stroke-width="2"/>
+<text x="53" y="557" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#0a4a9c">USER DEVICES</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25"><tspan x="52" y="594" font-weight="700" fill="#0a4a9c">Intune configuration</tspan><tspan x="52" y="625.5" font-weight="700" fill="#0a4a9c">and compliance</tspan></text>
+<circle cx="57.25" cy="663.39" r="2.89" fill="#1f2a44"/>
+<text x="69.15" y="669" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">Settings catalog and baselines</text>
+<circle cx="57.25" cy="693.65" r="2.89" fill="#1f2a44"/>
+<text x="69.15" y="699.26" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">Compliance policies</text>
+<circle cx="57.25" cy="723.91" r="2.89" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17"><tspan x="69.15" y="729.52" font-weight="400" fill="#1f2a44">Assignment by user, group or device attributes</tspan><tspan x="69.15" y="753.66" font-weight="400" fill="#1f2a44">(dynamic groups)</tspan></text>
+<rect x="49" y="786" width="448" height="70" rx="9" fill="#cfe4fb" stroke="#cfe4fb" stroke-width="1"/>
+<g id="icon-device-compliance-1" data-icon-id="microsoft:azure:device-compliance" data-icon-sha256="c669a2358e381899c6ae511e8f66ecfc5bb165ec32273fdf766f319a7119beaf" transform="translate(64 798) scale(2.55556)">
+<defs><linearGradient id="icon-device-compliance-1-b1fe53e9-3732-4e46-b453-fa1ea6f957c6" x1="6.36" y1="22.03" x2="6.36" y2="-1.85" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.17" stop-color="#1c84dc" /><stop offset="0.38" stop-color="#3990e4" /><stop offset="0.59" stop-color="#4d99ea" /><stop offset="0.8" stop-color="#5a9eee" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-device-compliance-1-e40ed2c4-7dda-4984-81b6-12828653a65c" x1="6.36" y1="15.59" x2="6.36" y2="1.94" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d2ebff" /><stop offset="1" stop-color="#f0fffd" /></linearGradient></defs><rect x="1.28" y="0.5" width="10.17" height="16.99" rx="0.51" fill="url(#icon-device-compliance-1-b1fe53e9-3732-4e46-b453-fa1ea6f957c6)" /><rect x="5.79" y="16.17" width="1.14" height="0.97" rx="0.27" fill="#f2f2f2" /><rect x="5.19" y="1.07" width="2.34" height="0.31" rx="0.15" fill="#f2f2f2" /><rect x="2.23" y="1.94" width="8.26" height="13.65" rx="0.19" opacity="0.9" fill="url(#icon-device-compliance-1-e40ed2c4-7dda-4984-81b6-12828653a65c)" /><rect x="9.2" y="9.98" width="7.52" height="7.52" rx="0.28" fill="#76bc2d" /><path d="M10.9,13.22h.61a.19.19,0,0,1,.19.19v2.44a.19.19,0,0,1-.19.19h-.43a.19.19,0,0,1-.19-.19V13.22a0,0,0,0,1,0,0Z" transform="translate(29.63 16.98) rotate(135)" fill="#fff" /><path d="M13.61,10.66h.61a0,0,0,0,1,0,0v5.6a.19.19,0,0,1-.19.19h-.43a.19.19,0,0,1-.19-.19V10.85a.19.19,0,0,1,.19-.19Z" transform="translate(14 32.92) rotate(-135)" fill="#fff" />
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4"><tspan x="136" y="814" font-weight="700" fill="#0a4a9c">Result: Consistent, governed</tspan><tspan x="136" y="837.62" font-weight="700" fill="#0a4a9c">device configuration and compliance</tspan></text>
+<g id="icon-endpoint-device-1" data-icon-id="microsoft:azure:devices" data-icon-sha256="b62d93b39a01d598b88e229ce71a867bdbef0b40f68630dda49f27c6549ff521" transform="translate(350 560) scale(4.55556)">
+<defs><linearGradient id="icon-endpoint-device-1-aea576e5-fef8-4bf5-a6dd-590c075a08c5" x1="8.34" y1="11.96" x2="8.34" y2="1.86" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d2ebff" /><stop offset="1" stop-color="#f0fffd" /></linearGradient><linearGradient id="icon-endpoint-device-1-ae1611cd-4cf1-4ed1-b5e1-db19220ee586" x1="14.15" y1="20.41" x2="14.15" y2="2.34" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.17" stop-color="#1c84dc" /><stop offset="0.38" stop-color="#3990e4" /><stop offset="0.59" stop-color="#4d99ea" /><stop offset="0.8" stop-color="#5a9eee" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-endpoint-device-1-bb0a651b-bb97-4569-a23e-5fed56c1e359" x1="14.15" y1="15.53" x2="14.15" y2="5.2" href="#icon-endpoint-device-1-aea576e5-fef8-4bf5-a6dd-590c075a08c5" /></defs><rect y="1.03" width="16.68" height="11.87" rx="0.6" fill="#0078d4" /><rect x="0.97" y="1.86" width="14.74" height="10.1" rx="0.3" opacity="0.9" fill="url(#icon-endpoint-device-1-aea576e5-fef8-4bf5-a6dd-590c075a08c5)" /><rect x="10.3" y="4.12" width="7.7" height="12.85" rx="0.3" fill="url(#icon-endpoint-device-1-ae1611cd-4cf1-4ed1-b5e1-db19220ee586)" /><rect x="13.27" y="4.55" width="1.77" height="0.24" rx="0.11" fill="#f2f2f2" /><rect x="11.03" y="5.2" width="6.25" height="10.33" rx="0.14" opacity="0.9" fill="url(#icon-endpoint-device-1-bb0a651b-bb97-4569-a23e-5fed56c1e359)" /><rect x="7.48" y="1.4" width="1.77" height="0.24" rx="0.11" fill="#f2f2f2" /><rect x="13.72" y="15.96" width="0.86" height="0.73" rx="0.2" fill="#f2f2f2" />
+</g>
+<g id="icon-mobile-device-1" data-icon-id="microsoft:azure:mobile" data-icon-sha256="130832a027309eb782ad1c2c3399765320e1de933ad27f91a15beadb0af6d260" transform="translate(434 576) scale(3.22222)">
+<defs><linearGradient id="icon-mobile-device-1-b861ecb1-69d3-40ff-b38a-443a49a377b1" x1="9" y1="22.81" x2="9" y2="-2.491" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.165" stop-color="#1c84dc" /><stop offset="0.378" stop-color="#3990e4" /><stop offset="0.59" stop-color="#4d99ea" /><stop offset="0.799" stop-color="#5a9eee" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-mobile-device-1-b829f877-fb68-49d0-8cb6-c12a07b10184" x1="9" y1="15.982" x2="9" y2="1.522" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d2ebff" /><stop offset="0.997" stop-color="#f0fffd" /></linearGradient></defs><g id="icon-mobile-device-1-abf8a417-4093-4c62-8738-0493c164e5d3"><g><rect x="3.612" width="10.777" height="18" rx="0.419" fill="url(#icon-mobile-device-1-b861ecb1-69d3-40ff-b38a-443a49a377b1)" /><rect x="7.758" y="0.604" width="2.483" height="0.333" rx="0.154" fill="#f2f2f2" /><rect x="4.623" y="1.522" width="8.754" height="14.461" rx="0.201" opacity="0.9" fill="url(#icon-mobile-device-1-b829f877-fb68-49d0-8cb6-c12a07b10184)" /><rect x="8.398" y="16.58" width="1.204" height="1.028" rx="0.286" fill="#f2f2f2" /><polygon points="11.882 7.378 11.882 10.624 9.077 12.255 9.077 9.004 11.882 7.378" fill="#005ba1" /><polygon points="11.882 7.378 9.078 9.009 6.272 7.378 9.078 5.747 11.882 7.378" fill="#5ea0ef" /><polygon points="9.077 9.009 9.077 12.255 6.272 10.624 6.272 7.378 9.077 9.009" fill="#0078d4" /></g></g>
+</g>
+</g>
+<g id="sign-in" data-name="sign-in">
+<rect x="532" y="523" width="474" height="355" rx="13" fill="#0b2a5b" opacity=".05"/>
+<rect x="533" y="522.5" width="472" height="353.5" rx="12" fill="#0b2a5b" opacity=".08"/>
+<rect x="533" y="521" width="472" height="352" rx="12" fill="url(#tP)" stroke="#8a63ea" stroke-width="2"/>
+<text x="558" y="557" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#5b2fc0">SIGN-IN</text>
+<text x="557" y="594" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#5b2fc0">Conditional Access</text>
+<circle cx="562.25" cy="663.39" r="2.89" fill="#1f2a44"/>
+<text x="574.15" y="669" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">Evaluates user, device, location and risk</text>
+<circle cx="562.25" cy="693.65" r="2.89" fill="#1f2a44"/>
+<text x="574.15" y="699.26" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">Uses a single, governed policy library</text>
+<circle cx="562.25" cy="723.91" r="2.89" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17"><tspan x="574.15" y="729.52" font-weight="400" fill="#1f2a44">Assignment by user, group or other attributes</tspan><tspan x="574.15" y="753.66" font-weight="400" fill="#1f2a44">(dynamic groups)</tspan></text>
+<rect x="554" y="786" width="430" height="70" rx="9" fill="#dccffa" stroke="#dccffa" stroke-width="1"/>
+<g id="icon-conditional-access-1" data-icon-id="microsoft:azure:conditional-access" data-icon-sha256="a2b134ba1ea7e774a0e493b3e4e4a8d4b72e5dfc6e1b350960360e1f0c26243a" transform="translate(569 798) scale(2.55556)">
+<defs><linearGradient id="icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c" x1="9" y1="16.79" x2="9" y2="1.21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.06" stop-color="#0a7cd7" /><stop offset="0.34" stop-color="#2e8ce1" /><stop offset="0.59" stop-color="#4897e9" /><stop offset="0.82" stop-color="#589eed" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient></defs><path d="M16.08,8.44c0,4.57-5.62,8.25-6.85,9a.43.43,0,0,1-.46,0c-1.23-.74-6.85-4.42-6.85-9V2.94a.44.44,0,0,1,.43-.44C6.73,2.39,5.72.5,9,.5s2.27,1.89,6.65,2a.44.44,0,0,1,.43.44Z" fill="#0078d4" /><path d="M15.5,8.48c0,4.2-5.16,7.57-6.29,8.25a.4.4,0,0,1-.42,0C7.66,16.05,2.5,12.68,2.5,8.48v-5A.41.41,0,0,1,2.9,3C6.92,2.93,6,1.21,9,1.21S11.08,2.93,15.1,3a.41.41,0,0,1,.4.4Z" fill="url(#icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c)" /><path d="M11.85,7.66h-.4V6.24a2.62,2.62,0,0,0-.7-1.81,2.37,2.37,0,0,0-3.48,0,2.61,2.61,0,0,0-.7,1.81V7.66h-.4A.32.32,0,0,0,5.82,8v3.68a.32.32,0,0,0,.33.32h5.7a.32.32,0,0,0,.33-.32V8A.32.32,0,0,0,11.85,7.66Zm-1.55,0H7.7V6.22a1.43,1.43,0,0,1,.41-1,1.19,1.19,0,0,1,1.78,0,1.56,1.56,0,0,1,.16.2h0a1.4,1.4,0,0,1,.25.79Z" fill="#ffbd02" /><path d="M6.15,7.66h5.7a.32.32,0,0,1,.21.08L5.94,11.9a.33.33,0,0,1-.12-.24V8A.32.32,0,0,1,6.15,7.66Z" fill="#ffe452" /><path d="M11.85,7.66H6.15a.32.32,0,0,0-.21.08l6.12,4.16a.3.3,0,0,0,.12-.24V8A.32.32,0,0,0,11.85,7.66Z" fill="#ffd400" opacity="0.5" />
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4"><tspan x="641" y="814" font-weight="700" fill="#5b2fc0">Result: Policy-driven access</tspan><tspan x="641" y="837.62" font-weight="700" fill="#5b2fc0">to applications and resources</tspan></text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(870 544) scale(4.88889)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+</g>
+<g id="servers" data-name="servers">
+<rect x="1019" y="523" width="491" height="355" rx="13" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="522.5" width="489" height="353.5" rx="12" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="521" width="489" height="352" rx="12" fill="url(#tG)" stroke="#22a86d" stroke-width="2"/>
+<text x="1045" y="557" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#076540">SERVERS</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25"><tspan x="1044" y="594" font-weight="700" fill="#076540">Azure machine</tspan><tspan x="1044" y="625.5" font-weight="700" fill="#076540">configuration</tspan></text>
+<circle cx="1049.25" cy="663.39" r="2.89" fill="#1f2a44"/>
+<text x="1061.15" y="669" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">Configuration through Azure Arc</text>
+<circle cx="1049.25" cy="693.65" r="2.89" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17"><tspan x="1061.15" y="699.26" font-weight="400" fill="#1f2a44">Assignment at management group, subscription</tspan><tspan x="1061.15" y="723.4" font-weight="400" fill="#1f2a44">or resource group; tags filter</tspan></text>
+<circle cx="1049.25" cy="748.05" r="2.89" fill="#1f2a44"/>
+<text x="1061.15" y="753.66" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2a44">Audits a server setting, or sets it</text>
+<rect x="1041" y="786" width="447" height="70" rx="9" fill="#c3efd9" stroke="#c3efd9" stroke-width="1"/>
+<g id="icon-configuration-2" data-icon-id="microsoft:azure:gear" data-icon-sha256="cfc08d47427746c4110ac4682473b489867b9657c5edf93f1230058927bc5c7d" transform="translate(1056 798) scale(2.55556)">
+<defs><linearGradient id="icon-configuration-2-b76ba356-3d29-41f5-a521-8647fe84a8b4" x1="9" y1="297.5" x2="9" y2="280.5" gradientTransform="translate(0 -280)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="1" stop-color="#32d4f5" /></linearGradient></defs><path d="M17.5,9.9V8l-.3-.1-2.1-.7-.5-1.3,1.1-2.2L14.3,2.3l-.3.1-1.9,1-1.3-.5L9.9.5H8L7.9.8l-.7,2-1.3.6L3.7,2.3,2.3,3.7l.1.3,1,1.9L2.9,7.2.5,8.1V10l.3.1,2.1.7.5,1.3L2.3,14.3l1.4,1.4.3-.1,1.9-1,1.3.5.9,2.3H10l.1-.3.7-2.1,1.3-.5,2.2,1.1,1.4-1.4-.1-.2-1-1.9.5-1.3Z" fill="url(#icon-configuration-2-b76ba356-3d29-41f5-a521-8647fe84a8b4)" /><path d="M12.3,6.5l-.8.7a2.911,2.911,0,0,1-.3,4.2A2.906,2.906,0,0,1,7,11.1,2.91,2.91,0,0,1,7,7.2h.1l.6.5h.1V7.6l-.2-2c0-.1-.1-.1-.2-.1l-1.9.3a.1.1,0,0,0-.1.1h0l.6.5H6v.1H6a3.976,3.976,0,1,0,6.1,5.1A3.63,3.63,0,0,0,12.3,6.5Z" fill="#fff" />
+</g>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4"><tspan x="1128" y="814" font-weight="700" fill="#076540">Result: Governed, scalable</tspan><tspan x="1128" y="837.62" font-weight="700" fill="#076540">server configuration</tspan></text>
+<g id="server-tower-2" data-fmw-original="fmw:hardware:server-tower">
+<path d="M1282 552.2L1298.12 546H1344L1331.6 552.2Z" fill="#4b5768"/><path d="M1331.6 552.2L1344 546V636.56L1331.6 644Z" fill="#141b28"/>
+<rect x="1282" y="552.2" width="49.6" height="91.8" rx="1.55" fill="url(#sv)"/>
+<rect x="1286.34" y="558.4" width="40.92" height="6.51" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="1288.82" y="561.05" width="30.75" height="1.28" rx="0.6" fill="#3ea2ff"/>
+<rect x="1286.34" y="567.82" width="40.92" height="6.51" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="1288.82" y="570.47" width="30.75" height="1.28" rx="0.6" fill="#3ea2ff"/>
+<rect x="1286.34" y="577.23" width="40.92" height="6.51" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="1288.82" y="579.89" width="30.75" height="1.28" rx="0.6" fill="#3ea2ff"/>
+<rect x="1286.34" y="586.65" width="40.92" height="6.51" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="1288.82" y="589.3" width="30.75" height="1.28" rx="0.6" fill="#3ea2ff"/>
+<rect x="1286.34" y="599.49" width="40.92" height="1.54" rx="0.5" fill="#0d1420"/>
+<rect x="1286.34" y="603.77" width="40.92" height="1.54" rx="0.5" fill="#0d1420"/>
+<rect x="1286.34" y="608.05" width="40.92" height="1.54" rx="0.5" fill="#0d1420"/>
+<rect x="1286.34" y="612.33" width="40.92" height="1.54" rx="0.5" fill="#0d1420"/>
+<rect x="1286.34" y="616.61" width="40.92" height="1.54" rx="0.5" fill="#0d1420"/>
+<rect x="1286.34" y="620.89" width="40.92" height="1.54" rx="0.5" fill="#0d1420"/>
+<rect x="1286.34" y="625.17" width="40.92" height="1.54" rx="0.5" fill="#0d1420"/>
+<circle cx="1306.8" cy="635.44" r="2.17" fill="#0d1420" stroke="#3ea2ff" stroke-width="1.4"/></g>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(1366 540) scale(3.44444)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<rect x="1354" y="608" width="120" height="36" rx="6" fill="#fff" stroke="#1f8af0" stroke-width="2.4"/>
+<text x="1414" y="632" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0a4a9c" text-anchor="middle">Azure Arc</text>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="32" y="893" width="1473" height="102" rx="9" fill="#e4f1fe" stroke="#8dbdf0" stroke-width="1.8"/>
+<g id="icon-checklist-1" data-icon-id="microsoft:azure:backlog" data-icon-sha256="3cbfa83a364c36d68e927dc96ee9c79302d7f100c3cf938bdf9764bd8d7a414f" transform="translate(312 914) scale(3.44444)">
+<defs><linearGradient id="icon-checklist-1-ae5004eb-b3cc-4afc-9498-a0eb145de4dc" x1="3.439" y1="6.801" x2="3.439" y2="1.432" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-checklist-1-a1226368-080a-4756-9af4-a472e9b2c59c" x1="3.439" y1="11.998" x2="3.439" y2="6.628" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-checklist-1-a87a55b1-552d-4fae-9ce3-1c309da31213" x1="3.439" y1="17.194" x2="3.439" y2="11.824" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient></defs><g id="icon-checklist-1-fb31d21f-8069-4bda-ba9f-5d4b1930b65d"><g><path d="M6.437,1.856l-.292-.292a.5.5,0,0,0-.707,0L2.606,4.392,1.441,3.229a.5.5,0,0,0-.707,0l-.293.293a.5.5,0,0,0,0,.707L2.253,6.044a.5.5,0,0,0,.354.146.5.5,0,0,0,.353-.146L6.437,2.563A.5.5,0,0,0,6.437,1.856Z" fill="url(#icon-checklist-1-ae5004eb-b3cc-4afc-9498-a0eb145de4dc)" /><rect x="7.339" y="2.949" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><rect x="7.339" y="8.073" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><rect x="7.339" y="13.196" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><path d="M6.437,7.053,6.145,6.76a.5.5,0,0,0-.707,0L2.606,9.588,1.441,8.425a.5.5,0,0,0-.707,0l-.293.293a.5.5,0,0,0,0,.707L2.253,11.24a.5.5,0,0,0,.354.147.5.5,0,0,0,.353-.147L6.437,7.76A.5.5,0,0,0,6.437,7.053Z" fill="url(#icon-checklist-1-a1226368-080a-4756-9af4-a472e9b2c59c)" /><path d="M6.437,12.249l-.292-.293a.5.5,0,0,0-.354-.146.494.494,0,0,0-.353.146L2.606,14.784,1.441,13.621a.5.5,0,0,0-.707,0l-.293.292a.5.5,0,0,0,0,.707l1.812,1.815a.5.5,0,0,0,.707,0l3.477-3.48A.5.5,0,0,0,6.437,12.249Z" fill="url(#icon-checklist-1-a87a55b1-552d-4fae-9ce3-1c309da31213)" /></g></g>
+</g>
+<text x="789" y="936" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0a4a9c" text-anchor="middle">Every change starts in a report-only or pilot mode.</text>
+<text x="810" y="968" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#24499a" text-anchor="middle">Emergency access accounts are excluded from all enforced Conditional Access policies.</text>
+</g>
+</svg>

@@ -60,6 +60,8 @@ Azure Arc projects an on-premises or other-cloud server into Azure as a resource
 
 Onboarding doesn't change how people sign in to the server. Windows Server 2025 with Desktop Experience can optionally use Microsoft Entra ID for Remote Desktop sign-in, with Azure roles deciding who may sign in. Enabling it Entra joins the machine, so it is meant for servers that won't stay joined to AD, and Conditional Access isn't supported for those servers.[^c07-arc-login]
 
+![Connecting a server to Azure Arc doesn't take it out of the domain; leaving the domain is a separate decision.](../../images/diagrams/b01-transformation-arc/art/ch07-device-paths--arc-is-not-unjoin.png){#fig-ch07-arc-is-not-unjoin width=65% fig-alt="Step 1, an Azure Arc-connected server: an Azure resource with a managed identity, Azure Policy and machine configuration, and monitoring, update management and inventory. A dashed orange arrow, labeled separate decision, after SPNs resolve and dependencies are met, leads down to the target: a server that is Arc-connected and not domain joined. The domain unjoin is performed in a planned window, services are reconfigured, and the server continues to be managed with Azure Arc and runs where it always did."}
+
 For each domain-joined server:
 
 1. **Connect to Arc.** Install the Connected Machine agent, register, and apply tags.[^c07-arc]

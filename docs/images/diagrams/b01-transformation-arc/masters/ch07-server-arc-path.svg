@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1024" height="1536" viewBox="0 0 1024 1536" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Server path: domain unjoin with SPN validation</title>
+<desc id="figure-desc">Six numbered steps from top to bottom: connect to Azure Arc; onboard reporting with Microsoft Defender for Servers; assign Azure Policy and machine configuration; validate; leave the domain, which is gated; and re-validate that the server reboots, reports and reapplies policy without Active Directory. A red box at the left, unresolved SPN blocks the unjoin, points to step 5: the server stays joined until each SPN is resolved.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch07-server-arc-path</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/07-compute-transformation.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/07-compute-transformation.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch07-server-arc-path.png</fmw:source>
+</metadata>
+<defs><linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4658"/><stop offset="1" stop-color="#1a2231"/></linearGradient></defs>
+<rect id="background" width="1024" height="1536" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="36" y="43" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="36.5" font-weight="700" fill="#0b2a5b" letter-spacing="-0.8">Server path: domain unjoin with SPN validation</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22"><tspan x="37" y="82" font-weight="400" fill="#3f5b8c">Six steps from Azure Arc onboarding to a clean, domain-unjoined server.</tspan><tspan x="37" y="113.68" font-weight="400" fill="#3f5b8c">Domain unjoin is gated on all service principal names (SPNs) resolved.</tspan></text>
+</g>
+<g id="connect-to-azure-arc" data-name="connect-to-azure-arc">
+<rect x="237" y="141" width="753" height="155" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="238" y="140.5" width="751" height="153.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="238" y="139" width="751" height="152" rx="10" fill="#e8f3fe" stroke="#1f7ad1" stroke-width="2"/>
+<circle cx="272" cy="171" r="24" fill="#0b5cb8"/>
+<text x="272" y="179.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:server-tower">
+<path d="M306 172.2L324.72 165H378L363.6 172.2Z" fill="#4b5768"/><path d="M363.6 172.2L378 165V260.36L363.6 269Z" fill="#141b28"/>
+<rect x="306" y="172.2" width="57.6" height="96.8" rx="1.8" fill="url(#sv)"/>
+<rect x="311.04" y="179.4" width="47.52" height="6.81" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="313.92" y="182.18" width="35.71" height="1.34" rx="0.6" fill="#3ea2ff"/>
+<rect x="311.04" y="189.26" width="47.52" height="6.81" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="313.92" y="192.03" width="35.71" height="1.34" rx="0.6" fill="#3ea2ff"/>
+<rect x="311.04" y="199.11" width="47.52" height="6.81" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="313.92" y="201.89" width="35.71" height="1.34" rx="0.6" fill="#3ea2ff"/>
+<rect x="311.04" y="208.97" width="47.52" height="6.81" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="313.92" y="211.75" width="35.71" height="1.34" rx="0.6" fill="#3ea2ff"/>
+<rect x="311.04" y="222.41" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="226.89" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="231.37" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="235.85" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="240.33" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="244.81" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="249.29" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<circle cx="334.8" cy="260.04" r="2.52" fill="#0d1420" stroke="#3ea2ff" stroke-width="1.4"/></g>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(350 209) scale(3.66667)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<text x="440" y="177" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#0a4a9c" letter-spacing="-0.4">Connect to Azure Arc</text>
+<circle cx="450.65" cy="207.86" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="214" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Install Connected Machine agent</text>
+<circle cx="450.65" cy="236.51" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="242.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Complete registration</text>
+<circle cx="450.65" cy="265.15" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="271.29" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Apply tags and inventory metadata</text>
+</g>
+<g id="step-arrows" data-name="step-arrows">
+<g id="connector-1">
+<path d="M613 325L606.4 311.4L613 314.66L619.6 311.4Z" fill="#64748b"/>
+<path d="M613 293L613 315.48" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-2">
+<path d="M613 511L606.4 497.4L613 500.66L619.6 497.4Z" fill="#64748b"/>
+<path d="M613 479L613 501.48" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-3">
+<path d="M613 676L606.4 662.4L613 665.66L619.6 662.4Z" fill="#64748b"/>
+<path d="M613 647L613 666.48" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-4">
+<path d="M613 869L606.4 855.4L613 858.66L619.6 855.4Z" fill="#64748b"/>
+<path d="M613 840L613 859.48" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-5">
+<path d="M613 1100L606.4 1086.4L613 1089.66L619.6 1086.4Z" fill="#0a7a4b"/>
+<path d="M613 1062L613 1090.48" stroke="#0a7a4b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="onboard-reporting" data-name="onboard-reporting">
+<rect x="237" y="329" width="753" height="153" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="238" y="328.5" width="751" height="151.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="238" y="327" width="751" height="150" rx="10" fill="#f0eafe" stroke="#6d42d8" stroke-width="2"/>
+<circle cx="272" cy="359" r="24" fill="#5b2fc0"/>
+<text x="272" y="367.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-defender-for-cloud-1" data-icon-id="microsoft:azure:defender-for-cloud" data-icon-sha256="23ab6fbba1cd0ac5ffdc6ee7084e7cac3029c402dc18b8896331626f135c9513" transform="translate(310 360) scale(4.77778)">
+<defs><linearGradient id="icon-defender-for-cloud-1-f36136e6-f568-4134-ab6f-c0fefbc04f83" x1="9" y1="16.795" x2="9" y2="1.205" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5e9624" /><stop offset="0.321" stop-color="#639d26" /><stop offset="0.794" stop-color="#6fb12a" /><stop offset="0.999" stop-color="#76bc2d" /></linearGradient></defs><g><path d="M16.083,8.438c0,4.571-5.626,8.25-6.85,9a.449.449,0,0,1-.466,0c-1.224-.747-6.85-4.426-6.85-9v-5.5A.44.44,0,0,1,2.351,2.5C6.728,2.386,5.72.5,9,.5s2.272,1.886,6.649,2a.44.44,0,0,1,.434.435Z" fill="#76bc2d" /><path d="M15.5,8.485c0,4.191-5.16,7.566-6.282,8.25a.412.412,0,0,1-.428,0C7.664,16.051,2.5,12.676,2.5,8.485V3.441a.4.4,0,0,1,.4-.4C6.916,2.935,5.992,1.205,9,1.205s2.084,1.73,6.1,1.837a.4.4,0,0,1,.4.4Z" fill="url(#icon-defender-for-cloud-1-f36136e6-f568-4134-ab6f-c0fefbc04f83)" /><path d="M11.853,7.66h-.408l0-1.417a2.652,2.652,0,0,0-.7-1.809,2.358,2.358,0,0,0-3.483,0,2.606,2.606,0,0,0-.7,1.808V7.66H6.147a.328.328,0,0,0-.326.32v3.682a.329.329,0,0,0,.326.32h5.706a.329.329,0,0,0,.326-.32V7.98A.328.328,0,0,0,11.853,7.66Zm-1.549,0H7.7V6.219a1.434,1.434,0,0,1,.41-.99,1.2,1.2,0,0,1,1.788,0,1.394,1.394,0,0,1,.153.2h0a1.445,1.445,0,0,1,.258.791Z" fill="#fff" /><path d="M6.148,7.658h5.705a.328.328,0,0,1,.21.08L5.938,11.9a.313.313,0,0,1-.116-.241V7.979A.328.328,0,0,1,6.148,7.658Z" fill="#b3b3b3" opacity="0.15" /><path d="M11.853,7.658H6.147a.328.328,0,0,0-.209.08L12.062,11.9a.314.314,0,0,0,.117-.241V7.979A.329.329,0,0,0,11.853,7.658Z" fill="#a3a3a3" opacity="0.09" /></g>
+</g>
+<text x="440" y="365" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#5b2fc0" letter-spacing="-0.4">Onboard reporting</text>
+<circle cx="450.65" cy="395.86" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="402" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Enable Microsoft Defender for Servers</text>
+<circle cx="450.65" cy="424.88" r="3.16" fill="#1f2a44"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6"><tspan x="463.67" y="431.02" font-weight="400" fill="#1f2a44">Verify security, monitoring, and machine configuration are</tspan><tspan x="463.67" y="454.08" font-weight="400" fill="#1f2a44">reporting to Azure</tspan></text>
+</g>
+<g id="assign-policy" data-name="assign-policy">
+<rect x="237" y="515" width="753" height="135" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="238" y="514.5" width="751" height="133.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="238" y="513" width="751" height="132" rx="10" fill="#e8f3fe" stroke="#1f7ad1" stroke-width="2"/>
+<circle cx="272" cy="545" r="24" fill="#0b5cb8"/>
+<text x="272" y="553.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-azure-policy-1" data-icon-id="microsoft:azure:policy" data-icon-sha256="c3dc70003e793bf73b497f8d8501cdc81f930ce1777fdbfe9b7450afe477771a" transform="translate(310 537) scale(4.77778)">
+<defs><linearGradient id="icon-azure-policy-1-a7f731a9-5c58-44f4-8037-3c3627e98008" x1="8.45" y1="11.47" x2="8.45" y2="6.24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#198ab3" /><stop offset="0.16" stop-color="#1f9ac2" /><stop offset="0.5" stop-color="#29bade" /><stop offset="0.8" stop-color="#30cdef" /><stop offset="1" stop-color="#32d4f5" /></linearGradient></defs><ellipse cx="8.45" cy="8.85" rx="2.6" ry="2.61" fill="url(#icon-azure-policy-1-a7f731a9-5c58-44f4-8037-3c3627e98008)" /><ellipse cx="15.73" cy="4.77" rx="1.27" ry="1.28" fill="#32bedd" /><ellipse cx="15.73" cy="8.95" rx="1.27" ry="1.28" fill="#32bedd" /><ellipse cx="15.73" cy="13.12" rx="1.27" ry="1.28" fill="#32bedd" /><ellipse cx="12.83" cy="6.91" rx="1.27" ry="1.28" fill="#50e6ff" /><ellipse cx="12.83" cy="11.09" rx="1.27" ry="1.28" fill="#50e6ff" /><path d="M2.41,5.58A.24.24,0,0,1,2.5,5.5L8.32,2.11c.08,0,5,2.78,5,2.78a.24.24,0,0,0,.36-.21V3.59a.24.24,0,0,0-.12-.21S8.4.46,8.33.5L1.11,4.64,1,4.72Z" fill="#949494" /><path d="M13.3,13.14,8.56,15.87a.35.35,0,0,1-.11,0v1.6a.2.2,0,0,0,.11,0l5-2.86a.24.24,0,0,0,.12-.2V13.35A.24.24,0,0,0,13.3,13.14Z" fill="#949494" /><path d="M8.45,15.9a.31.31,0,0,1-.13,0L2.5,12.47a.22.22,0,0,1-.12-.2V5.7a.27.27,0,0,1,0-.12L1,4.72a.28.28,0,0,0,0,.13v8.27a.24.24,0,0,0,.11.21l7.22,4.14a.24.24,0,0,0,.12,0Z" fill="#b3b3b3" />
+</g>
+<text x="440" y="551" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#0a4a9c" letter-spacing="-0.4">Assign policy</text>
+<circle cx="450.65" cy="581.86" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="588" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Apply Azure Policy and machine configuration</text>
+<circle cx="450.65" cy="610.51" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="616.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Replace Group Policy dependencies</text>
+</g>
+<g id="validate" data-name="validate">
+<rect x="237" y="680" width="753" height="163" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="238" y="679.5" width="751" height="161.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="238" y="678" width="751" height="160" rx="10" fill="#e9f9f0" stroke="#22a86d" stroke-width="2"/>
+<circle cx="272" cy="710" r="24" fill="#0a7a4b"/>
+<text x="272" y="718.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-checklist-1" data-icon-id="microsoft:azure:backlog" data-icon-sha256="3cbfa83a364c36d68e927dc96ee9c79302d7f100c3cf938bdf9764bd8d7a414f" transform="translate(310 716) scale(4.77778)">
+<defs><linearGradient id="icon-checklist-1-ae5004eb-b3cc-4afc-9498-a0eb145de4dc" x1="3.439" y1="6.801" x2="3.439" y2="1.432" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-checklist-1-a1226368-080a-4756-9af4-a472e9b2c59c" x1="3.439" y1="11.998" x2="3.439" y2="6.628" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-checklist-1-a87a55b1-552d-4fae-9ce3-1c309da31213" x1="3.439" y1="17.194" x2="3.439" y2="11.824" gradientUnits="userSpaceOnUse"><stop offset="0.2" stop-color="#0078d4" /><stop offset="0.287" stop-color="#1380da" /><stop offset="0.759" stop-color="#5ea0ef" /></linearGradient></defs><g id="icon-checklist-1-fb31d21f-8069-4bda-ba9f-5d4b1930b65d"><g><path d="M6.437,1.856l-.292-.292a.5.5,0,0,0-.707,0L2.606,4.392,1.441,3.229a.5.5,0,0,0-.707,0l-.293.293a.5.5,0,0,0,0,.707L2.253,6.044a.5.5,0,0,0,.354.146.5.5,0,0,0,.353-.146L6.437,2.563A.5.5,0,0,0,6.437,1.856Z" fill="url(#icon-checklist-1-ae5004eb-b3cc-4afc-9498-a0eb145de4dc)" /><rect x="7.339" y="2.949" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><rect x="7.339" y="8.073" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><rect x="7.339" y="13.196" width="10.366" height="1.895" rx="0.923" fill="#a3a3a3" /><path d="M6.437,7.053,6.145,6.76a.5.5,0,0,0-.707,0L2.606,9.588,1.441,8.425a.5.5,0,0,0-.707,0l-.293.293a.5.5,0,0,0,0,.707L2.253,11.24a.5.5,0,0,0,.354.147.5.5,0,0,0,.353-.147L6.437,7.76A.5.5,0,0,0,6.437,7.053Z" fill="url(#icon-checklist-1-a1226368-080a-4756-9af4-a472e9b2c59c)" /><path d="M6.437,12.249l-.292-.293a.5.5,0,0,0-.354-.146.494.494,0,0,0-.353.146L2.606,14.784,1.441,13.621a.5.5,0,0,0-.707,0l-.293.292a.5.5,0,0,0,0,.707l1.812,1.815a.5.5,0,0,0,.707,0l3.477-3.48A.5.5,0,0,0,6.437,12.249Z" fill="url(#icon-checklist-1-a87a55b1-552d-4fae-9ce3-1c309da31213)" /></g></g>
+</g>
+<text x="440" y="716" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#076540" letter-spacing="-0.4">Validate</text>
+<circle cx="450.65" cy="746.86" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="753" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Confirm required policies and configurations are applied</text>
+<circle cx="450.65" cy="775.51" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="781.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Verify compliance state</text>
+<circle cx="450.65" cy="804.15" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="810.29" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Confirm no critical configuration drift</text>
+</g>
+<g id="leave-the-domain-gated" data-name="leave-the-domain-gated">
+<rect x="237" y="873" width="753" height="192" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="238" y="872.5" width="751" height="190.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="238" y="871" width="751" height="189" rx="10" fill="#fff5e6" stroke="#e8892b" stroke-width="2"/>
+<circle cx="272" cy="903" r="24" fill="#b85400"/>
+<text x="272" y="911.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-active-directory-1" data-icon-id="fmw:directory:active-directory" data-icon-sha256="5d10ae9c72d79101d2f0a9280e40574a4a472b3f424d04dac746beb781881d7e" fill="none" transform="translate(310 923.5) scale(1.79167)">
+<defs>
+<linearGradient id="icon-active-directory-1-tile" x1="24" y1="3" x2="24" y2="45" gradientUnits="userSpaceOnUse"><stop stop-color="#64748B"/><stop offset="1" stop-color="#334155"/></linearGradient>
+<linearGradient id="icon-active-directory-1-leaf" x1="24" y1="29" x2="24" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#7DD3FC"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+</defs>
+<rect x="3" y="3" width="42" height="42" rx="6" fill="url(#icon-active-directory-1-tile)"/>
+<path d="M22.75 18H25.25V23H36.25V30H33.75V25.5H14.25V30H11.75V23H22.75V18Z" fill="#CBD5E1"/>
+<rect x="18" y="10" width="12" height="9" rx="1.5" fill="#FBBF24"/>
+<rect x="8" y="29" width="10" height="9" rx="1.5" fill="url(#icon-active-directory-1-leaf)"/>
+<rect x="30" y="29" width="10" height="9" rx="1.5" fill="url(#icon-active-directory-1-leaf)"/>
+</g>
+<text x="440" y="909" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#a84300" letter-spacing="-0.4">Leave the domain (gated)</text>
+<circle cx="450.65" cy="939.86" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="946" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Verify every service principal name (SPN) resolves</text>
+<circle cx="450.65" cy="968.51" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="974.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Confirm no AD-anchored local administrators</text>
+<circle cx="450.65" cy="997.15" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="1003.29" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Perform domain unjoin</text>
+<circle cx="450.65" cy="1025.79" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="1031.93" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Update system configuration</text>
+</g>
+<g id="re-validate" data-name="re-validate">
+<rect x="237" y="1104" width="753" height="201" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="238" y="1103.5" width="751" height="199.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="238" y="1102" width="751" height="198" rx="10" fill="#e9f9f0" stroke="#22a86d" stroke-width="2"/>
+<circle cx="272" cy="1134" r="24" fill="#0a7a4b"/>
+<text x="272" y="1142.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<g id="server-tower-2" data-fmw-original="fmw:hardware:server-tower">
+<path d="M306 1158.2L324.72 1151H378L363.6 1158.2Z" fill="#4b5768"/><path d="M363.6 1158.2L378 1151V1246.36L363.6 1255Z" fill="#141b28"/>
+<rect x="306" y="1158.2" width="57.6" height="96.8" rx="1.8" fill="url(#sv)"/>
+<rect x="311.04" y="1165.4" width="47.52" height="6.81" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="313.92" y="1168.18" width="35.71" height="1.34" rx="0.6" fill="#3ea2ff"/>
+<rect x="311.04" y="1175.26" width="47.52" height="6.81" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="313.92" y="1178.03" width="35.71" height="1.34" rx="0.6" fill="#3ea2ff"/>
+<rect x="311.04" y="1185.11" width="47.52" height="6.81" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="313.92" y="1187.89" width="35.71" height="1.34" rx="0.6" fill="#3ea2ff"/>
+<rect x="311.04" y="1194.97" width="47.52" height="6.81" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
+<rect x="313.92" y="1197.75" width="35.71" height="1.34" rx="0.6" fill="#3ea2ff"/>
+<rect x="311.04" y="1208.41" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="1212.89" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="1217.37" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="1221.85" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="1226.33" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="1230.81" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<rect x="311.04" y="1235.29" width="47.52" height="1.61" rx="0.5" fill="#0d1420"/>
+<circle cx="334.8" cy="1246.04" r="2.52" fill="#0d1420" stroke="#3ea2ff" stroke-width="1.4"/></g>
+<circle cx="388" cy="1223" r="25" fill="#0a7a4b"/><path d="M376.5 1224L384.5 1232.5L399.5 1215" stroke="#fff" stroke-width="5.75" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="440" y="1140" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#076540" letter-spacing="-0.4">Re-validate</text>
+<circle cx="450.65" cy="1170.86" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="1177" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Reboot and confirm normal operation</text>
+<circle cx="450.65" cy="1199.51" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="1205.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Verify Azure Arc continues to report</text>
+<circle cx="450.65" cy="1228.15" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="1234.29" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Confirm policies reapply without AD</text>
+<circle cx="450.65" cy="1256.79" r="3.16" fill="#1f2a44"/>
+<text x="463.67" y="1262.93" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Validate application and service functionality</text>
+</g>
+<g id="unresolved-spn" data-name="unresolved-spn">
+<rect x="22" y="677" width="161" height="162" rx="9" fill="#0b2a5b" opacity=".05"/>
+<rect x="23" y="676.5" width="159" height="160.5" rx="8" fill="#0b2a5b" opacity=".08"/>
+<rect x="23" y="675" width="159" height="159" rx="8" fill="#fdecec" stroke="#d6333f" stroke-width="2"/>
+<circle cx="103" cy="708" r="20" fill="#c81e1e"/>
+<text x="103" y="717" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">!</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" text-anchor="middle"><tspan x="103" y="757" font-weight="700" fill="#c81e1e">Unresolved</tspan><tspan x="103" y="783.88" font-weight="700" fill="#c81e1e">SPN blocks</tspan><tspan x="103" y="810.76" font-weight="700" fill="#c81e1e">the unjoin</tspan></text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.6" text-anchor="middle"><tspan x="103" y="861" font-weight="600" fill="#c81e1e">The server stays</tspan><tspan x="103" y="882.91" font-weight="600" fill="#c81e1e">joined until each</tspan><tspan x="103" y="904.82" font-weight="600" fill="#c81e1e">SPN is resolved.</tspan></text>
+<path d="M183 755H209V967" stroke="#c81e1e" stroke-width="3" stroke-dasharray="8 5" fill="none"/>
+<g id="connector-6">
+<path d="M237 967L226.8 971.95L229.25 967L226.8 962.05Z" fill="#c81e1e"/>
+<path d="M208 967L229.86 967" stroke="#c81e1e" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="34" y="1343" width="956" height="142" rx="10" fill="#e8f3fe"/>
+<g id="icon-evidence-record-1" data-icon-id="microsoft:azure:compliance" data-icon-sha256="761466138e3ca1a5f75967554394b3369416b3317f14ab79f0b77e5201288706" transform="translate(64 1370) scale(4.88889)">
+<defs><linearGradient id="icon-evidence-record-1-ec34cf3c-0705-4609-8eda-9dd9d51977d2" x1="9" y1="17.5" x2="9" y2="0.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.82" stop-color="#5ea0ef" /></linearGradient></defs><g><path d="M10,.63H2.73a.57.57,0,0,0-.57.57V16.8a.57.57,0,0,0,.57.57H15.27a.57.57,0,0,0,.57-.57V6.48a.58.58,0,0,0-.57-.58H11.11a.56.56,0,0,1-.57-.57V1.2A.57.57,0,0,0,10,.63Z" fill="#fff" /><path d="M9.7,1.36V5.28a1.44,1.44,0,0,0,1.44,1.43h3.95v9.93H2.91V1.36H9.7M10,.5H2.64a.58.58,0,0,0-.58.58V16.92a.58.58,0,0,0,.58.58H15.36a.58.58,0,0,0,.58-.58V6.44a.58.58,0,0,0-.58-.58H11.14a.58.58,0,0,1-.58-.58V1.08A.58.58,0,0,0,10,.5Z" fill="url(#icon-evidence-record-1-ec34cf3c-0705-4609-8eda-9dd9d51977d2)" /><path d="M15.72,6,10.36.63V5a1,1,0,0,0,1,1Z" fill="#0078d4" /><path id="icon-evidence-record-1-a3a9e1d3-9e08-4e6c-b1f3-95c11e84f06a" d="M10.41,11.18a2.21,2.21,0,0,1-2.93,0L7.3,14.81a.29.29,0,0,0,.5.22l1.12-1.15L10.06,15a.29.29,0,0,0,.49-.22Z" fill="#b31b1b" /><ellipse id="icon-evidence-record-1-a09a1db5-9087-43a3-902a-422185a7e3a0" cx="8.98" cy="9.31" rx="2.61" ry="2.62" fill="#e62323" /><ellipse id="icon-evidence-record-1-ac490612-dbc7-498b-b2fc-d820fcb1a7b0" cx="8.98" cy="9.31" rx="1.98" ry="1.99" fill="#ffd400" /></g>
+</g>
+<g id="connector-7">
+<path d="M191 1364L191 1462" stroke="#7fa6d8" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text x="225" y="1391" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#0a4a9c">Result</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.6"><tspan x="225" y="1428" font-weight="400" fill="#1f2a44">Domain unjoined, Azure Arc-managed server with compliant configuration</tspan><tspan x="225" y="1455.44" font-weight="400" fill="#1f2a44">and no AD dependency.</tspan></text>
+</g>
+</svg>
