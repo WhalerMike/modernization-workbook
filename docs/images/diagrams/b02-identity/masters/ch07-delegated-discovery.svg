@@ -4,7 +4,8 @@
 <desc id="figure-desc">A flow of seven steps. 1, collect with normal read permissions. 2, compare the required evidence with what was collected. A decision asks whether all required evidence is collected: yes leads to store the evidence and close; no leads to 3, prepare a narrow access request. A broad or unjustified request is rejected and returns to be refined. An acceptable request goes to 4, approval, then 5, collect the missing evidence, 6, verify it is complete, and 7, revoke the delegation or let it expire.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch07-delegated-discovery</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/07-read-only-discovery.md</fmw:used-in>
