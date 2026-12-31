@@ -60,6 +60,8 @@ MAX_TOKENS = 150_000
 # repository root; llms.txt names it first and the knowledge pack carries it.
 GUIDE = "using-fmw-with-ai.qmd"
 GUIDE_FILE = "AI-GUIDE.md"
+# The icon library's instructions for AI tools. The library is in the repository, not on the site.
+ICON_LIBRARY = "https://raw.githubusercontent.com/WhalerMike/modernization-workbook/main/assets/icons/README.md"
 
 FRONT = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
 INCLUDE = re.compile(r"\{\{<\s*include\s+(\S+?)\s*>\}\}")
@@ -362,6 +364,7 @@ def llms_txt(areas: list[Area], base_url: str, built: str, parts: dict[str, list
            "An independent technical workbook by one author. It is not an official U.S. government website "
            "and is not reviewed or endorsed by any federal agency. Recommendations say what a step supports; "
            "only an assessor or authorizing official decides that a control is satisfied.", "",
+           f"Drawing a figure? Icons come only from the icon library: {ICON_LIBRARY} says how to find and insert one.", "",
            f"Content license: CC BY-NC-ND 4.0; credit it as {CREDIT} Code in examples/ is MIT.", "",
            "Each link below is a Markdown copy of one page; the page itself is the same address ending in .html. "
            "The Full text section has each book and section as one file, every page in it headed by its address; "

@@ -1,0 +1,2 @@
+icon_id,official_name,kind,path,native_size,sha256,source_package,source_path,status
+fmw:directory:active-directory,Active Directory (drawn for the workbook),fmw,fmw/active-directory.svg,48x48,5d10ae9c72d79101d2f0a9280e40574a4a472b3f424d04dac746beb781881d7e,,,current

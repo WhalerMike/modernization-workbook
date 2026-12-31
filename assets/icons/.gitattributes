@@ -1,0 +1,5 @@
+# Icons are compared by SHA-256, so git must not change their line endings.
+*.svg -text
+*.csv text eol=lf
+*.md text eol=lf
+*.html text eol=lf

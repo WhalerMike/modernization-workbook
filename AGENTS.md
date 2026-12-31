@@ -25,6 +25,7 @@ The Federal Modernization Workbook: Markdown pages in `docs/` (books, guides, tr
 - **Kits evidence what they do.** Each scripted kit step names the requirements and KSIs it supports, and the script writes the evidence; agency inputs are neutral templates with Copilot prompts, and fixtures are fictional ([Labs and kits](CONTRIBUTING.md#labs-and-kits)).
 - **PowerShell edition.** Microsoft Graph, Azure and other cloud kits require PowerShell 7; on-premises kits (ActiveDirectory, GroupPolicy, DnsServer modules) require Windows PowerShell 5.1. Each script declares it with `#Requires -Version`, and captures run in that edition ([Set Up for the Labs](docs/training/lab-setup.md#powershell-7)).
 - **Narration names the original source.** Spoken narration attributes a fact to its original source (a Microsoft Learn page, a NIST control, an OMB memorandum, CISA, FedRAMP), not to "Book NN"; when a book must be mentioned, say its title ([Rules for every deck](presentations/_build/README.md#rules-for-every-deck)).
+- **Icons come from the library.** Never draw, retype or approximate an icon: find it and insert it as [assets/icons/README.md](assets/icons/README.md) says, and use a plain labeled box when there is none (`python assets/icons/icon.py check`).
 - **Research stays separate.** The workbook never links to, imports or builds from the separate FMW Research repository.
 
 ## Before a pull request

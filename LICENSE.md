@@ -10,6 +10,8 @@ This repository is under two licenses: one for the writing, one for the code.
 | **Code:** everything under `examples/` (except `examples/third_party/`) and `scripts/`, the deck build kit under `presentations/_build/`, each deck's `build.js`, Quarto filters and extensions, and workflow files | [MIT License](https://opensource.org/license/mit) | [LICENSE-CODE](LICENSE-CODE) |
 | **Third-party material:** Microsoft's and others' samples pinned under `examples/third_party/` | Each one's own license, kept in its folder | Each folder's `LICENSE` |
 
+**Vendor icons:** the Microsoft, AWS and Google Cloud icons in `assets/icons/`, and those icons where a figure shows them, belong to their owners and are used under each one's terms ([package-provenance.csv](assets/icons/manifests/package-provenance.csv)). Neither license above covers them.
+
 Where a file isn't clearly one or the other, code blocks inside a page (commands, scripts, payloads) are under the MIT License, and the rest of the page is under CC BY-NC-ND 4.0.
 
 ## What this means in practice
