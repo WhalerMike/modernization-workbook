@@ -25,6 +25,16 @@
       "download": "category-icons.zip",
       "documented_at": "https://cloud.google.com/icons",
       "terms": "Welcome to the official library for Google Cloud product icons. Here you can find the Google Cloud product icons you need for your diagrams, technical documentation, and more."
+    },
+    "power-platform": {
+      "download": "Power-Platform-icons-scalable.zip",
+      "documented_at": "https://learn.microsoft.com/power-platform/guidance/icons",
+      "terms": "Microsoft permits the use of these icons in architectural diagrams, training materials, or documentation. You can copy, distribute, and display the icons only for the permitted use unless granted explicit permission by Microsoft. Microsoft reserves all other rights."
+    },
+    "dynamics": {
+      "download": "Dynamics-365-icons-scalable.zip",
+      "documented_at": "https://learn.microsoft.com/dynamics365/get-started/icons",
+      "terms": "Microsoft permits the use of these icons in architectural diagrams, training materials, or documentation. You can copy, distribute, and display the icons only for the permitted use unless granted explicit permission by Microsoft. Microsoft reserves all other rights."
     }
   },
   "files": {
@@ -278,6 +288,86 @@
       "bytes": 1550,
       "sha256": "20b3064d62ff3c7944d71f852d34f0ecba8b3bcd2f3ff3e8d14634a116e57da4"
     },
+    "dynamics/d365-business-central.svg": {
+      "source": "Dynamics 365 App Icons/BusinessCentral_scalable.svg",
+      "bytes": 6149,
+      "sha256": "5effb9327ab3914ba1a4660c1a95282253ba6fb911580d227c62a222a4a76be8"
+    },
+    "dynamics/d365-commerce.svg": {
+      "source": "Dynamics 365 App Icons/Commerce_scalable.svg",
+      "bytes": 1638,
+      "sha256": "afc13a8f1cc879527d82284d948b042ea5f2d1b6e949da08290e04ce5b9d09f9"
+    },
+    "dynamics/d365-contact-center.svg": {
+      "source": "Dynamics 365 App Icons/ContactCenter_scalable.svg",
+      "bytes": 4904,
+      "sha256": "8b1a36486dbcdce1442a9915dbed2140c660205c9916d4603f49e08b40807778"
+    },
+    "dynamics/d365-customer-insights.svg": {
+      "source": "Dynamics 365 App Icons/CustomerInsights_scalable.svg",
+      "bytes": 5037,
+      "sha256": "dbdaedf0ada05ca316e7b42b7d0d5d74ab51da234031f97a23cb8dbec7981bf0"
+    },
+    "dynamics/d365-customer-service.svg": {
+      "source": "Dynamics 365 App Icons/CustomerServices_scalable.svg",
+      "bytes": 2825,
+      "sha256": "ecea20ecc386e7b92b22b79fcbad0d1c0672d6ed6df62d32fb08a6963ab9741a"
+    },
+    "dynamics/d365-customer-voice.svg": {
+      "source": "Dynamics 365 App Icons/CustomerVoice_scalable.svg",
+      "bytes": 7188,
+      "sha256": "0039b113f11ed87aa04ddd132b175b99c2c466b2df1577b2d87deaa094f26d1f"
+    },
+    "dynamics/d365-field-service.svg": {
+      "source": "Dynamics 365 App Icons/FieldService_scalable.svg",
+      "bytes": 4246,
+      "sha256": "b2d85d1a9abb56524483c5c56a89bff50ee10f6668e12354da87242c228b8177"
+    },
+    "dynamics/d365-finance-operations.svg": {
+      "source": "Dynamics 365 App Icons/FinanceOperations_scalable.svg",
+      "bytes": 4226,
+      "sha256": "cb3c76a254571104fc12adc666a52fa53ce09bd7322ea790fc925976c17a63f7"
+    },
+    "dynamics/d365-finance.svg": {
+      "source": "Dynamics 365 App Icons/Finance_scalable.svg",
+      "bytes": 3776,
+      "sha256": "ed70dcb0929202676654afe9455f4647f918ca92b5576ae447a86cf341461cab"
+    },
+    "dynamics/d365-human-resources.svg": {
+      "source": "Dynamics 365 App Icons/HumanResources_scalable.svg",
+      "bytes": 3543,
+      "sha256": "279cfdfd29d8bb87c69a17666a0b1da0f34dc4cc545b4248c80a9ef3a28f2091"
+    },
+    "dynamics/d365-intelligent-order-management.svg": {
+      "source": "Dynamics 365 App Icons/IntelligentOrderManagement_scalable.svg",
+      "bytes": 2839,
+      "sha256": "94a5fdb93f524b3fe44367ceff1d862522fee51441803ecbd7bb3400c380dd88"
+    },
+    "dynamics/d365-project-operations.svg": {
+      "source": "Dynamics 365 App Icons/ProjectOperations_scalable.svg",
+      "bytes": 5524,
+      "sha256": "9eb30c022127faf8576be58dc9fd7c2f7f8787e283e77d423f8b72015566ddc2"
+    },
+    "dynamics/d365-sales-insights.svg": {
+      "source": "Dynamics 365 App Icons/SalesInsights_scalable.svg",
+      "bytes": 5607,
+      "sha256": "cd66eedebd23e5d00f35701fc8f25dbaa2d52bea78ff3c700359e7caf034f58a"
+    },
+    "dynamics/d365-sales.svg": {
+      "source": "Dynamics 365 App Icons/Sales_scalable.svg",
+      "bytes": 4901,
+      "sha256": "af510c3f019faab2488dd8bdc2d0c358188ba242aec6ce6410663be5c8cfd3f4"
+    },
+    "dynamics/d365-supply-chain-management.svg": {
+      "source": "Dynamics 365 App Icons/SupplyChainManagement_scalable.svg",
+      "bytes": 4977,
+      "sha256": "4590d6037d9ff7b2eb255b90d36547a4e29cfd1690444de741a29a1a9057d8a6"
+    },
+    "dynamics/dynamics-365.svg": {
+      "source": "Dynamics 365 Product Family Icons/Dynamics365_scalable.svg",
+      "bytes": 4317,
+      "sha256": "5017e931a0f5e724247a9c49e15e22bb22e252d5343e0a40f7f38366d2aeb388"
+    },
     "entra/entra-id-governance.svg": {
       "source": "Microsoft Entra color icons SVG/Microsoft Entra ID Governance color icon.svg",
       "bytes": 2375,
@@ -347,6 +437,46 @@
       "source": "Unique Icons/Security Command Center/SVG/SecurityCommandCenter-512-color.svg",
       "bytes": 2698,
       "sha256": "d7cadf3c5bd7d4fea4bab88d72d3dff276f29728c86d1b8c5d99bede796ca542"
+    },
+    "power-platform/agent-365.svg": {
+      "source": "Agent365_scalable.svg",
+      "bytes": 3523,
+      "sha256": "7d7988f5d29d3d3b425bdbb1ebacdd32d74a3e0819a177ed389a99ed73cb0ed9"
+    },
+    "power-platform/ai-builder.svg": {
+      "source": "Power Platform/AIBuilder_scalable.svg",
+      "bytes": 7801,
+      "sha256": "09354060aae6bfd903f3ff8246e90fce8514f4c56c603e676931fd99d338cfa8"
+    },
+    "power-platform/copilot-studio.svg": {
+      "source": "CopilotStudio_scalable.svg",
+      "bytes": 9738,
+      "sha256": "c614fa6b9b7d33048c6c4efcdd508e5b7818d296cbd1cd7d8848bb2dd1be4fd0"
+    },
+    "power-platform/dataverse.svg": {
+      "source": "Power Platform/Dataverse_scalable.svg",
+      "bytes": 5067,
+      "sha256": "df71c0111148d116515a02c5cb07483caad2bcb779664fa16fd837a4709504ab"
+    },
+    "power-platform/power-apps.svg": {
+      "source": "Power Platform/PowerApps_scalable.svg",
+      "bytes": 4398,
+      "sha256": "c357907ad0a2d24a6d8c82b23fe4d2aaa4a4524076991f74770fc043a4cc455a"
+    },
+    "power-platform/power-automate.svg": {
+      "source": "Power Platform/PowerAutomate_scalable.svg",
+      "bytes": 2545,
+      "sha256": "2025db7bb3feec49d75681934b8561fb958cf11bdf0e2acf6e2b28db5c755e8d"
+    },
+    "power-platform/power-pages.svg": {
+      "source": "Power Platform/PowerPages_scalable.svg",
+      "bytes": 5922,
+      "sha256": "7fdc8facba1b64c4e30fbed3d331ecab78746d0d29c29bae593b18788e870631"
+    },
+    "power-platform/power-platform.svg": {
+      "source": "Power Platform/PowerPlatform_scalable.svg",
+      "bytes": 3680,
+      "sha256": "c58871d6adac53a51512341e65055d0ec12f29948a001666c11dc7b5bb5fe142"
     }
   }
 }
