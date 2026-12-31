@@ -12,7 +12,44 @@ files. Don't edit `svg/` or `png/` by hand.
 | `<series>/src/` | One source per diagram (`*.flow.yaml`, `*.seq.yaml`, or `*.dot`) | `scripts/diagrams/render.py` |
 | `<series>/svg/` | Web rendering, text converted to outlines so it needs no web font | The site pages (`![caption](…/svg/NAME.svg){fig-alt="…"}`) |
 | `<series>/png/` | 2x rendering on white, tagged 192 dpi | The Word bundles: `scripts/build_bundles.py` embeds `png/NAME.png` in place of `svg/NAME.svg` |
-| `<series>/art/` | Corrected AI-generated images (PNG), where a series uses them | The site pages and the Word bundles, which embed the same file |
+| `<series>/masters/` | Governed editable SVG masters: the one source of each illustrated figure | `scripts/diagrams/build_art.py` |
+| `<series>/art/` | Illustrated figures (PNG): built from a master, or a corrected AI-generated image that has no master yet | The site pages and the Word bundles, which embed the same file |
+
+## Governed editable SVG masters
+
+An illustrated figure has one source, `<series>/masters/<name>.svg`. A person or an AI tool corrects the master, and
+every PNG is built from it: the page's copy, a larger one for print, or one panel for a slide.
+
+```bash
+python scripts/diagrams/build_art.py --check                        # do the masters keep the rules?
+python scripts/diagrams/build_art.py b09-network                    # approved masters -> art/
+python scripts/diagrams/build_art.py --drafts --out /tmp/preview    # look at drafts, 3,072 px wide
+python scripts/diagrams/build_art.py --layers docs/images/diagrams/b09-network/masters/sdwan-four-parts.svg
+python scripts/diagrams/build_art.py --drafts --layer protect-it-first --out /tmp/preview docs/images/diagrams/b09-network/masters/sdwan-four-parts.svg
+```
+
+**What makes it editable.** Lettering is live text in Open Sans (Segoe UI where it isn't installed). Each panel is a
+named layer, and each connector, path and icon is its own group. There are only plain shapes: no pictures, filters,
+styles or linked files, so it opens the same in Inkscape, Illustrator, Figma and a browser.
+
+**What makes it governed.** The master carries its own record, and `--check` (run by the unit tests) enforces it:
+
+| Field | Meaning |
+|---|---|
+| `fmw:id` | `<series>/<name>`, the same as its path |
+| `fmw:status` | `draft`, or `approved` once the editor has reviewed it |
+| `fmw:approved-by` | Who approved it. Only the editor adds this; an AI tool never does |
+| `fmw:version`, `fmw:updated` | Raised with each change to an approved master |
+| `fmw:used-in` | The page it belongs to |
+| `fmw:source` | One line for each source, assumption or illustrative value behind the figure |
+| `<title>`, `<desc>` | The figure's name, and the text for its `fig-alt` |
+
+- **Drafts are never built into `art/`**, so a page can't show a figure nobody approved.
+- **A PNG records its master's SHA-256.** Change an approved master without rebuilding, and the check fails. Never edit
+  the PNG.
+- **Changing an approved master's content makes it a draft again** until the editor approves it.
+- **Icons are vendors' own artwork, unaltered**, tagged with `data-icon-id` and `data-icon-sha256`. A product with no
+  icon that may be used gets a plain label. A drawing made for the workbook is tagged `data-fmw-original`.
 
 ## Corrected AI-generated images
 
