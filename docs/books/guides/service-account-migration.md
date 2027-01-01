@@ -12,7 +12,7 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 02"
 review-status: approved
-reviewed-sha256: f2f29c295341c02e9cc9da8d40f04ef11119e3e7708c872be3d364c4d7c44fe0
+reviewed-sha256: 635bc7fee2a573015f5615a4a2db465cdc97bf32e41b36fd731800c8e1846c2d
 last-reviewed: 2027-01-01
 ---
 # Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities
@@ -231,9 +231,9 @@ sc.exe qc <service>
 
 ### A2. Make sure there is a KDS root key, and that it's old enough
 
-A gMSA needs one KDS root key in the forest. The domain controllers wait up to 10 hours from its creation before they allow a gMSA to be created, so that the key replicates first.[^sam-kds] Check for one:
-
 ![One KDS root key for the forest, then a 10-hour wait.](../../images/diagrams/guides/art/svc-wait-ten-hours.png){#fig-svc-wait-ten-hours fig-alt="One Key for the Whole Forest. Then Wait. Do this once, before the first gMSA. Step 1, Is there a key? Look first. Step 2, No? Make one: Only one, ever. Step 3, Wait 10 hours: So every domain controller has it. Step 4, Now make a gMSA: Not before. Saw a trick to skip the wait? It is for a test lab with one domain controller. Never in production. This is the KDS root key. A Domain Admin or Enterprise Admin makes it."}
+
+A gMSA needs one KDS root key in the forest. The domain controllers wait up to 10 hours from its creation before they allow a gMSA to be created, so that the key replicates first.[^sam-kds] Check for one:
 
 ```powershell
 Get-KdsRootKey
@@ -398,9 +398,9 @@ Test the application end to end. Learn says to validate that the service works u
 
 ### A7. Disable the old account, and retire it later
 
-After a clean 30 days, disable the old account and move it to the holding OU; don't delete it now:
-
 ![Thirty days running both, then ninety days disabled.](../../images/diagrams/guides/art/svc-thirty-then-ninety.png){#fig-svc-thirty-then-ninety fig-alt="How Long Does It Take to Be Done? About four months. Most of that is waiting. Step 1, Switch: Day 1. Step 2, Run both: For 30 days. Step 3, Turn off the old one: Do not delete it. Step 4, Wait: 90 more days. Step 5, Delete it: If nothing used it. Broke something in the first 30 days? Switch back. The old account still works. An account that a dMSA replaced is never deleted."}
+
+After a clean 30 days, disable the old account and move it to the holding OU; don't delete it now:
 
 ```powershell
 Disable-ADAccount -Identity <old-account>
@@ -511,9 +511,9 @@ Get-ADServiceAccount -Identity <dmsa-name> -Properties msDS-DelegatedMSAState | 
 
 ### B3. Wait, then complete
 
-Learn's overview says to wait at least two ticket lifetimes ("equivalent to 14 days") after the security descriptor changes before completing the migration, and recommends keeping the service in the start state for four ticket lifetimes (28 days); to delay the migration if domain controllers are partitioned or replication is broken; and to watch sites where replication takes longer than the default ticket renewal time of 10 hours, because the dMSA's `msDS-groupMSAMembership` is checked and updated at every ticket renewal.[^sam-dmsa-overview] The workbook recommends waiting 30 days from the start of the migration, its parallel run for every conversion; that covers the 28 days Learn recommends with margin *(design guidance, [WD-124](../../about/decision-register.md#wd-124))*. Then:
-
 ![A dMSA takes over in stages.](../../images/diagrams/guides/art/svc-dmsa-takes-over.png){#fig-svc-dmsa-takes-over fig-alt="A dMSA Takes Over Slowly: Start, wait, then finish. Step 1, Start: Old and new both work. Step 2, Wait: We say 30 days. Step 3, Finish: The names move by themselves. Step 4, The old one turns off: By itself. Never delete the old account: You need it if you ever have to go back. Microsoft Learn says to wait at least 14 days and recommends 28."}
+
+Learn's overview says to wait at least two ticket lifetimes ("equivalent to 14 days") after the security descriptor changes before completing the migration, and recommends keeping the service in the start state for four ticket lifetimes (28 days); to delay the migration if domain controllers are partitioned or replication is broken; and to watch sites where replication takes longer than the default ticket renewal time of 10 hours, because the dMSA's `msDS-groupMSAMembership` is checked and updated at every ticket renewal.[^sam-dmsa-overview] The workbook recommends waiting 30 days from the start of the migration, its parallel run for every conversion; that covers the 28 days Learn recommends with margin *(design guidance, [WD-124](../../about/decision-register.md#wd-124))*. Then:
 
 ```powershell
 Complete-ADServiceAccountMigration -Identity <dmsa-name> -SupersededAccount "<old-account-dn>"
@@ -764,9 +764,9 @@ Get-ADPermission "<connector-name>" -User "NT AUTHORITY\ANONYMOUS LOGON" | where
 
 A gMSA can't sign in to Exchange Online, so the workload sends as a Microsoft Entra workload identity: the app registration with a certificate from [C3](#sam-c3), or on an Arc-enabled host the Arc managed identity from [C2](#sam-c2). Graph `sendMail` sends a message from a mailbox and needs the `Mail.Send` application permission.[^sam-sendmail] RBAC for Applications in Exchange Online grants that permission with a resource scope, so the identity can send only as the mailboxes in scope; it replaces Application Access Policies.[^sam-app-rbac]
 
-Don't consent `Mail.Send` to the identity in Microsoft Entra ID. Learn says the two grants are a union, so an unscoped Entra grant beside a scoped Exchange grant leaves no effective scoping.[^sam-app-rbac] Read the identity's service principal (as a Global Reader or Application Administrator in Microsoft Graph PowerShell):
-
 ![Two grants add up; the wider one wins.](../../images/diagrams/guides/art/svc-permissions-add-up.png){#fig-svc-permissions-add-up fig-alt="Two Permissions Do Not Cancel Out: They add up. You set in Exchange: Send from one mailbox only. Someone said yes in Entra ID: Send from any mailbox. What the app gets: Any mailbox: The big one wins. So give it only the small one: And test that another mailbox says no. The permission is Mail.Send. The small grant is made with RBAC for Applications in Exchange Online, whose availability in GCC is not yet specified: test it in your tenant."}
+
+Don't consent `Mail.Send` to the identity in Microsoft Entra ID. Learn says the two grants are a union, so an unscoped Entra grant beside a scoped Exchange grant leaves no effective scoping.[^sam-app-rbac] Read the identity's service principal (as a Global Reader or Application Administrator in Microsoft Graph PowerShell):
 
 ```powershell
 Connect-MgGraph -TenantId <tenant-id> -Scopes 'Application.Read.All'

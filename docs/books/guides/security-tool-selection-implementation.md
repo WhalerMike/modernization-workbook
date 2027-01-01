@@ -353,9 +353,9 @@ How two tools share an estate depends on the function.
 
 ### Endpoint tools {#endpoint-tools}
 
-Microsoft advises against running two products that do the same job on one device, because they can conflict and slow it down. Where both must run, it recommends turning off duplicate functions and setting mutual exclusions.[^sts-sxs] So in a pilot, one product protects and the other watches:
-
 ![In a pilot, one product protects and the other watches.](../../images/diagrams/guides/art/tools-one-watches.png){#fig-tools-one-watches fig-alt="One Protects. One Watches. Two active tools on one PC can fight. The tool you have now: Active. It stops threats; Nothing changes for users. The one you are testing: Passive. It only watches; It tells you what it saw. Watching is not blocking: To test blocking, give each tool its own group of PCs. This is how Microsoft Defender Antivirus can run beside another product."}
+
+Microsoft advises against running two products that do the same job on one device, because they can conflict and slow it down. Where both must run, it recommends turning off duplicate functions and setting mutual exclusions.[^sts-sxs] So in a pilot, one product protects and the other watches:
 
 1. Keep today's product as the active antivirus.
 2. Run Microsoft Defender Antivirus in **passive mode** on the pilot devices. The device must be onboarded to Defender for Endpoint.[^sts-avcompat]

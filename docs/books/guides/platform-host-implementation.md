@@ -184,9 +184,9 @@ An agency with an internal artifact mirror substitutes its own URLs and keeps th
    [Environment]::SetEnvironmentVariable('NO_PROXY', 'localhost,127.0.0.1,.corp.contoso.com', 'Machine')
    ```
 
-The lab ran items 5 to 7 in their lab form (*lab output*):
-
 ![The two published ports.](../../images/diagrams/guides/art/phost-two-doors.png){#fig-phost-two-doors fig-alt="Two Doors. Everything Else Is a Wall. What can reach the host from the network? Open to users: Port 443: Web. Everyone comes in here. Open to users: Port 2222: Git over SSH. Admins only: Port 5986: From the admin network. Closed: Port 80, and all others: Nothing should answer. Gitea itself talks only to this machine: Port 3000 never answers on the network."}
+
+The lab ran items 5 to 7 in their lab form (*lab output*):
 
 ```text
 == M-001 (lab): folders, ACLs, firewall, TLS protocols
@@ -304,9 +304,9 @@ SSH host key on 2222:
 [git.fmp.lab.contoso.test]:2222 ssh-ed25519
 ```
 
-The refusal reaches the client as "Internal Server Error (no message for end users)". Gitea's own log on the host says why: `main` requires signed commits and the smoke test's commit isn't signed (*lab output*, the matching lines of `gitea.log`):
-
 ![When a push is refused without a reason.](../../images/diagrams/guides/art/phost-please-sign-it.png){#fig-phost-please-sign-it fig-alt="'Internal Server Error' May Mean 'Please Sign It': When Git says no and does not say why. Step 1, You push your change: It looks fine. Step 2, Git says 'server error': That is not much help. Step 3, Look in Gitea's own log: Not at the message. Step 4, Sign your change: And push again. Tell new people on their first day: Every change to the main branch must be signed."}
+
+The refusal reaches the client as "Internal Server Error (no message for end users)". Gitea's own log on the host says why: `main` requires signed commits and the smoke test's commit isn't signed (*lab output*, the matching lines of `gitea.log`):
 
 ```text
 2026/11/26 05:52:58 .../hook_verification.go:42:verifyCommits() [E] Unable to check commits from 20db0586f1b66d91ffa5bb22f581c7b911804d03 to 11968973faaaa4b467207f23e517259f96484c1a in <Repository 1:fmp/canon>: Unverified commit: 11968973faaaa4b467207f23e517259f96484c1a
@@ -371,9 +371,9 @@ foreach ($t in @(@{ name = 'Stewards'; permission = 'admin' }, @{ name = 'Contri
 Invoke-RestMethod -Method Post -Uri "$base/repos/migrate" -Headers $h -ContentType 'application/json' -Body (@{ clone_addr = 'https://github.com/example-org/fmp.git'; repo_owner = 'fmp'; repo_name = 'fmp-upstream'; service = 'git'; mirror = $true; mirror_interval = '15m0s'; private = $true } | ConvertTo-Json)
 ```
 
-The mirror is a quarantine copy: its syncs never pass through the receive hooks, so canon moves into the authoritative repository only by a push or merged pull request from it ([Appendix B, F.1](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#f.1-github-upstream-pull-mirror)). The lab mirrored a small public repository the same way (*lab output*):
-
 ![The mirror is a copy, not the record.](../../images/diagrams/guides/art/phost-copy-is-not-the-record.png){#fig-phost-copy-is-not-the-record fig-alt="The Copy Is Not the Record: Code from outside waits in its own place. Step 1, Outside: Someone else's code. Step 2, The copy: It updates by itself. Nobody uses it yet. Step 3, A person looks: And asks to bring it in. Step 4, The record: Checked and signed. Why wait? The copy skips our checks. The record does not."}
+
+The mirror is a quarantine copy: its syncs never pass through the receive hooks, so canon moves into the authoritative repository only by a push or merged pull request from it ([Appendix B, F.1](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#f.1-github-upstream-pull-mirror)). The lab mirrored a small public repository the same way (*lab output*):
 
 ```text
 == M-005 (lab): administrator, organization, teams, pull mirror

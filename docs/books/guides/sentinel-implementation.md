@@ -273,9 +273,9 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 
 ## Step 3: Connect sources and prove delivery {#step-3-connect-sources-and-prove-delivery}
 
-[Book 12, Chapter 05](../b12-security-operations/05-from-log-warehouse-to-detection.md#microsoft-sentinel-connector-architecture) gives the path for each source: Entra ID, Defender XDR, DNS, secure web gateway, SQL, privileged access and threat intelligence. Work through the register in this order:
-
 ![Why a quiet source needs an alarm.](../../images/diagrams/guides/art/sentinel-quiet-is-dangerous.png){#fig-sentinel-quiet-is-dangerous fig-alt="The Most Dangerous Alarm Is a Quiet One: Nothing looks broken. Step 1, A log stops coming: Nobody notices. Step 2, The rules still run: But they have nothing to read. Step 3, No alerts: It looks like a calm day. Step 4, It is not: You are blind. So make silence an alarm: Each log has a limit. How long may it be quiet? Test it: Stop one on purpose. Did someone get a call?"}
+
+[Book 12, Chapter 05](../b12-security-operations/05-from-log-warehouse-to-detection.md#microsoft-sentinel-connector-architecture) gives the path for each source: Entra ID, Defender XDR, DNS, secure web gateway, SQL, privileged access and threat intelligence. Work through the register in this order:
 
 1. **Free sources first.** Azure activity, Microsoft 365 audit records (`OfficeActivity`), Defender incidents and alerts, and Sentinel health data carry no Sentinel charge.[^sen-bill] They give the SOC something to work with while the paid sources are planned.
 2. **Identity next.** Most attacks on a cloud tenant show up in sign-in and audit logs first *(risk-based recommended)*.

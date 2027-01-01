@@ -102,9 +102,9 @@ Chapter 11's estate maps onto it like this *(design guidance)*:
 
 ### The decision to make first: hosted or on-premises
 
-Cisco offers on-premises control components, Cisco-hosted fabrics, and **Cisco SD-WAN for Government**, its FedRAMP environment.[^cs-sa-rpa] The FedRAMP Marketplace lists it as follows:[^cs-fr]
-
 ![Hosted or on-premises.](../../images/diagrams/guides/art/sdwan-impl-who-runs-it.png){#fig-sdwan-impl-who-runs-it fig-alt="Who Runs the Controller? Decide this first. Cisco runs it: In its government cloud. Cisco patches it; You do not build the servers; Start here. You run it: In your data centers. When your system is High impact; Or must be cut off from the internet; Or you must hold the evidence. Either way, do Gate 0: The hosted one was on the list too."}
+
+Cisco offers on-premises control components, Cisco-hosted fabrics, and **Cisco SD-WAN for Government**, its FedRAMP environment.[^cs-sa-rpa] The FedRAMP Marketplace lists it as follows:[^cs-fr]
 
 - **Listing:** "Cisco Catalyst SD-WAN for Government (SDWAN-G)," package FR2012534927.
 - **Status:** FedRAMP Certified, Class C (Moderate), agency path, certified March 14, 2024, with five agency authorizations.
