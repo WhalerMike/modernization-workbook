@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="545" viewBox="0 0 1536 545" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two hands on one switch</title>
+<desc id="figure-desc">A sequence. A leaver workflow disables the account. The pipeline, still sending active as true, turns it back on. The result is a separated person with a live account. The rule: one writer for each change of state. In this design the pipeline owns enable and disable, the workflow's disable task is a backstop, and the post-separation workflow owns deletion.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch08-two-writers</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="545" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Hands on One Switch</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A pipeline that is not told can undo a workflow.</text>
+</g>
+<g id="what-can-go-wrong" data-name="what-can-go-wrong">
+<rect x="30" y="134" width="1476" height="181.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">What can go wrong</text>
+</g>
+<g id="workflow" data-name="workflow">
+<rect x="53" y="192" width="447.333" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="445.333" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="445.333" height="105.099" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(68.327 205.88) scale(3.05608)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="154" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Workflow</text>
+<text x="154" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Turns the account off</text>
+</g>
+<g id="pipeline" data-name="pipeline">
+<rect x="544.333" y="192" width="447.333" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="545.333" y="191.5" width="445.333" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="545.333" y="190" width="445.333" height="105.099" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(565.333 211.549) scale(1.29167)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text x="645.333" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Pipeline</text>
+<text x="645.333" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Still says "active", so it turns it on</text>
+</g>
+<g id="still-open" data-name="still-open">
+<rect x="1035.67" y="192" width="447.333" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036.67" y="191.5" width="445.333" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036.67" y="190" width="445.333" height="105.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(1051 205.88) scale(1.52804)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1136.67" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Still open</text>
+<text x="1136.67" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">The person has left</text>
+</g>
+<g id="the-rule-one-writer-for-each-change" data-name="the-rule-one-writer-for-each-change">
+<text x="36" y="361.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">The rule: one writer for each change</text>
+</g>
+<g id="the-pipeline" data-name="the-pipeline">
+<rect x="35" y="381.099" width="475.333" height="138.948" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="380.599" width="473.333" height="137.448" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="379.099" width="473.333" height="135.948" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-gear-2" data-fmw-original="fmw:color:gear" transform="translate(56 399.099) scale(1.29167)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-green)" fill-rule="evenodd"/></g>
+<text x="136" y="423.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">The pipeline</text>
+<text x="136" y="458.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Owns enable and disable</text>
+</g>
+<g id="the-workflow-s-disable-task" data-name="the-workflow-s-disable-task">
+<rect x="530.333" y="381.099" width="475.333" height="138.948" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="531.333" y="380.599" width="473.333" height="137.448" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="531.333" y="379.099" width="473.333" height="135.948" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(551.333 399.099) scale(1.29167)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-slate)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="631.333" y="423.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">The workflow's disable task</text>
+<text x="631.333" y="458.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">A backstop only</text>
+</g>
+<g id="the-post-separation-workflow" data-name="the-post-separation-workflow">
+<rect x="1025.67" y="381.099" width="475.333" height="138.948" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1026.67" y="380.599" width="473.333" height="137.448" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1026.67" y="379.099" width="473.333" height="135.948" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1041 410.4) scale(1.52804)" fill="url(#ci-green)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="1126.67" y="422.12" font-weight="700" fill="#076540">The post-separation</tspan><tspan x="1126.67" y="452.97" font-weight="700" fill="#076540">workflow</tspan></text>
+<text x="1126.67" y="488.14" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Owns deletion</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M502.333 242.549L528.583 242.549" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M526.083 231.716L542.333 242.549L526.083 253.383Z" fill="#c81e1e"/>
+<path d="M993.667 242.549L1019.92 242.549" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1017.42 231.716L1033.67 242.549L1017.42 253.383Z" fill="#c81e1e"/>
+</g>
+</svg>

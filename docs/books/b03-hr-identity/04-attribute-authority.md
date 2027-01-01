@@ -41,6 +41,8 @@ The human capital system of record — Oracle Fusion Cloud HCM for agencies on F
 
 This book uses *source of authority* for the system that owns a person's facts: HR owns the personnel facts of employment, position, organization and dates. Microsoft uses *Source of Authority (SOA)* in a narrower, object-level sense: which directory, Active Directory or Entra ID, masters a user or group object and its attributes.[^c04-soa] Where that sense is meant, this book says **object SOA**. The two don't compete: HR can be the source of authority for a person while the person's account has its object SOA in Active Directory or in Entra ID.[^c04-soa-prep]
 
+![HR is the authority for the person even while Active Directory masters the account.](../../images/diagrams/b03-hr-identity/art/ch04-two-authorities.png){#fig-ch04-two-authorities fig-alt="Two questions with two answers. Who is the authority for the person? HR, for employment, position, organization and dates, and that does not change. Who masters the account? This is Microsoft's object source of authority: Active Directory today, and Entra ID after the move. Both can be true at once."}
+
 Naming the HCM as the source of authority for identity invites a predictable misreading — that it competes with the identity platform. It does not, and the boundary between them is worth stating precisely, because each is authoritative for a different category of fact:
 
 | Function | System of Record (HCM) | Identity Platform (Entra ID) |
@@ -62,11 +64,13 @@ The property that separates a system of record from a directory is **effective d
 
 This is not a bookkeeping nicety — it is what makes proactive automation possible. Day-one readiness (account, licenses, and group memberships waiting when a new hire badges in) requires knowing the hire *before* the start date. Same-day revocation requires knowing the separation *on* its effective date, not when the paperwork finishes circulating. A directory records state; the system of record records **state transitions with timestamps**, which is exactly the shape an event-driven lifecycle consumes.
 
+![A directory knows only today; the HR record already holds what changes next.](../../images/diagrams/b03-hr-identity/art/ch04-effective-dating.png){#fig-ch04-effective-dating fig-alt="Two records of the same person. The directory holds one value, Program Integrity, with no history and no future. The HR record holds a timeline: the prior assignment ended August 2, 2026, the current assignment began August 3, 2026, and a change already entered will take effect on a later date. That is why an account can be ready on day one and closed on the last day."}
+
 ## Authoritative versus derived attributes
 
 The discipline that makes the source of authority operable is a written, governed answer to one question per attribute: *which system owns this?* An attribute is **authoritative** where it is created by a business act, and **derived** everywhere else. Derived attributes are computed, stamped, and read — never edited in place.
 
-![The authority map: the HR system of record, the identity platform, and card management and PKI each own one class of fact; consumers only derive.](../../images/diagrams/b03-hr-identity/art/ch04-authority-map.png){fig-alt="Who Owns Which Fact? Everyone else just reads them. HR: It owns. Do you work here?; Job, office, boss; Start and end dates. Entra ID: It owns. Your account name; How you sign in; Which groups you are in. Badge office and PKI: It owns. Your PIV card; Your certificates; Is the card still good? These only read: Apps, groups, reviews and logs: They never change a fact. HR facts also start the badge process."}
+![The authority map: the HR system of record, the identity platform, and card management and PKI each own one class of fact; consumers only derive.](../../images/diagrams/b03-hr-identity/art/ch04-authority-map.png){fig-alt="Three authoritative systems. The HR system of record owns person and affiliation keys, worker type and status, position, series and grade, organization and duty station, and supervisor. The identity platform owns accounts and UPN, sessions and authentication, and group membership by rule. Card management and PKI own PIV and derived credentials and device certificates. HR feeds the identity platform as a governed projection, and card management through sponsorship and status. The consumers only derive: applications and token claims, access packages and reviews, Conditional Access, and SIEM and audit joins."}
 
 | Attribute | Authoritative system | Derived consumers |
 |---|---|---|
@@ -85,8 +89,6 @@ The discipline that makes the source of authority operable is a written, governe
 
 The map has one rule with no exceptions: **corrections flow upstream.** When a token carries a wrong department, the fix is a correction to the HR record (or to the derivation rule) — never a hand-edit of the directory attribute, because a hand-edited projection is a new fragment (Chapter 02).
 
-![Corrections flow upstream.](../../images/diagrams/b03-hr-identity/art/ch04-fix-it-at-the-source.png){#fig-ch04-fix-it-at-the-source fig-alt="Wrong Title? Fix It at HR. Do not fix the copy. Fix it in the directory: It looks fixed. HR is still wrong; The next update puts it back; The other copies stay wrong. Fix it at HR: It is fixed. HR is right; Every copy gets the change; There is a record of it. Help desk: send the person to HR: It takes longer once. Then it stays fixed."}
-
 
 ## One person, layered identifiers
 
@@ -94,7 +96,7 @@ IA-4 requires managing identifiers by receiving authorization to assign them, se
 
 That takes more than one identifier, because each layer has its own lifecycle:
 
-![Layered identifiers: one enterprise person key the agency controls, with source, affiliation, directory and credential keys mapped to it.](../../images/diagrams/b03-hr-identity/art/ch04-identifier-layers.png){fig-alt="One Person, Many Numbers: Only one of them never changes. Never changes: The person's own number: Your agency picks it, and keeps it for life. HR number: Changes with the HR system. Job number: New job, new number. Account ID: New account, new ID. Card number: New card, new number. Never use the Social Security number for this: It does not belong in the directory."}
+![Layered identifiers: one enterprise person key the agency controls, with source, affiliation, directory and credential keys mapped to it.](../../images/diagrams/b03-hr-identity/art/ch04-identifier-layers.png){fig-alt="One enterprise person key sits on top. It never changes once assigned, it is set by the agency's identifier decision, and it is often an existing ID such as a Mainframe PIN. Four keys map to it. The source person key changes with the source, and is Oracle PersonNumber today. The affiliation key covers one employment, contract or appointment. The directory object ID belongs to one account. Credential identifiers belong to one authenticator: PIV FASC-N or card UUID, and certificate SKI."}
 
 | Key | Identifies | Assigned by | Changes when |
 |---|---|---|---|
@@ -117,6 +119,8 @@ The enterprise person key is what makes audit joins possible at all: the token e
 Worker type stays the HR attribute described here; it classifies the agency's own workers. The External Partner Person is the parent class term ([Chapter 15](15-external-partner-identity.md#class-worker-type-and-persona)), and for a partner person the affiliation is authoritative at the partner, not in the agency's HR record, so no worker type is derived for them.
 
 One authoritative attribute deserves special notice because entire policy families hang from it: **worker type.** Employee, contractor, intern, volunteer, vendor, external — the classification determines member-versus-guest treatment in the tenant, license assignment, access ceilings, and which conditional-access baseline applies. When worker type is a directory field someone sets at account creation, it is wrong exactly as often as staffing paperwork is ambiguous, and the errors are invisible because nothing reconciles them. When it is derived from the worker record, the contractor whose engagement ends loses access on the engagement's end date (a leaver event for a non-employee), and the conversion seam — contractor on Friday, employee on Monday — is a re-derivation on the same identifier rather than a second identity with a second, forgotten first account. Core HCM supports the conversion directly: its Change Worker Type process converts a contingent worker to an employee in one guided transaction, instead of terminating one work relationship and keying a new one by hand.[^c04-oracle-cwt] IA-4(4)'s status characterization (identifying each individual by status, for example as a contractor)[^c04-nist-80053] falls out of the same attribute for free: the characteristic is asserted by the system that classifies workers as a business act, not annotated by an administrator who heard about it.
+
+![Contractor on Friday, employee on Monday: same person, same key.](../../images/diagrams/b03-hr-identity/art/ch04-conversion.png){#fig-ch04-conversion fig-alt="A conversion shown as a timeline. Until Friday the person is a contractor; from Monday the person is an employee. One enterprise person key runs unbroken through both. At the change, access is worked out again from the new worker type. What must not happen is a second identity with a forgotten first account."}
 
 ## Privacy: the disclosure basis for identity
 

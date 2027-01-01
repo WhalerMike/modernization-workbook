@@ -43,7 +43,7 @@ Its HR data exchange today is typical:
 - The agency is planning its move from Active Directory to Entra ID at the same time as its Core HCM onboarding.
 - About two-thirds of users are still mastered in on-premises AD.
 
-![The illustrative agency before and after: tickets as the only channel from HR to IT become one governed path from Core HCM standard attributes to Entra ID, with Active Directory only where still needed.](../../images/diagrams/b03-hr-identity/art/ch13-reference-estate.png){fig-alt="Before and After: The same people. A new path. Before, people pass notes. HR: Knows first. Email and tickets: Slow, and easy to miss. Active Directory: Typed in by hand. Entra ID: Gets a copy. After, HR starts it. HR: Sends each change. One clean record: Checked. Entra ID: Made by the pipeline. Active Directory: Only if needed. Each change has a date, a reason and a record: Before, it had an email, maybe."}
+![The illustrative agency before and after: tickets as the only channel from HR to IT become one governed path from Core HCM standard attributes to Entra ID, with Active Directory only where still needed.](../../images/diagrams/b03-hr-identity/art/ch13-reference-estate.png){fig-alt="Two rows. Before, with no HR-driven identity: an HR system that knows every hire, move and separation reaches IT only through tickets and email, which feed Active Directory, where accounts are created by hand, which syncs to Entra ID. After, with HR-driven identity: Core HCM, with OPM standard attributes, feeds a governed identity model with a record of every event, which feeds Entra ID for cloud-managed populations, and Active Directory only where it is still needed."}
 
 ## Phase by phase
 
@@ -57,7 +57,11 @@ Its HR data exchange today is typical:
 
 **Phase 4 — Lifecycle automation and derived access.** Leaver automation goes first. In the first month the drift report shows a burst of high-severity findings: separated workers whose accounts the manual process hadn't reached, and orphan accounts left by years of ticket-driven account creation that the HR-driven pipeline can now see (Chapter 11). Each high-severity finding blocks the dependent provisioning action until it's resolved. Dynamic groups replace hand-maintained ones application by application; a test reorganization in HR moves a division's access with no directory edits.
 
+![The first month's burst of findings is the measurement working.](../../images/diagrams/b03-hr-identity/art/ch13-first-month-burst.png){#fig-ch13-first-month-burst fig-alt="An illustration without real numbers. Before, years of missed leavers and orphan accounts exist but nobody sees them. In month one, the drift report shows a burst of high-severity findings, because the pipeline can now see them. After that the count falls as each is resolved. The problem did not grow; it became visible."}
+
 **Phase 5 — Cutover to cloud-mastered.** At the agency's Core HCM cutover, the source contract and boundary transformation switch source. New hires land cloud-mastered in Entra ID directly; existing AD-mastered populations follow per population as their dependencies on AD retire.
+
+![When the HR system changes, only the first link of the chain changes.](../../images/diagrams/b03-hr-identity/art/ch13-swap-the-source.png){#fig-ch13-swap-the-source fig-alt="At the Core HCM cutover, two things change: the HR system, from the legacy system to Core HCM, and the connection that translates its data. Everything after that stays as it is: the governed identity model, the lifecycle rules, the directories, the access rules and the evidence."}
 
 **Phase 6 — Sustained posture.** The six lifecycle metrics go into the monthly ConMon report. The separation-to-revocation interval, measured for the first time, becomes a number the agency can defend.
 

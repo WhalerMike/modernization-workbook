@@ -1,78 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="638" viewBox="0 0 1536 638" role="img" aria-labelledby="figure-title figure-desc">
-<title id="figure-title">From a Fact to a Door</title>
-<desc id="figure-desc">From a Fact to a Door: No one adds you by hand. Step 1, HR: You work in Finance. Step 2, Your account: Gets the code. Step 3, A group: A rule puts you in. Step 4, A door opens: Apps and files. Not for admins: HR only says who may ask: A person approves, and it ends after a while. Admin access uses assigned groups and Privileged Identity Management.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="578" viewBox="0 0 1536 578" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">From personnel record to access</title>
+<desc id="figure-desc">A chain in one direction. The personnel record holds standard attributes and the action that set them. Stamped attributes carry codes in native and extension attributes. Dynamic groups use rules, so nobody joins by hand. Entitlements follow: applications, access packages and Conditional Access. Privileged access is separate: HR decides eligibility only, never standing access, through assigned groups and PIM.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch10-derivation-chain</fmw:id>
   <fmw:status>approved</fmw:status>
-  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
   <fmw:version>1</fmw:version>
-  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:updated>2027-01-01</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/10-from-attributes-to-access.md</fmw:used-in>
   <fmw:source>docs/books/b03-hr-identity/10-from-attributes-to-access.md</fmw:source>
   <fmw:source>docs/images/diagrams/b03-hr-identity/svg/ch10-derivation-chain.svg (the diagram it replaces)</fmw:source>
 </metadata>
-<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
-<rect id="background" width="1536" height="638" fill="#ffffff"/>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="578" fill="#ffffff"/>
 <g id="heading" data-name="heading">
-<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">From a Fact to a Door</text>
-<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">No one adds you by hand.</text>
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">From Personnel Record to Access</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Nobody joins a group by hand.</text>
 </g>
-<g id="hr-134" data-name="hr-134">
-<rect x="35" y="136" width="341" height="323" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="135.5" width="339" height="321.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="134" width="339" height="320" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
-<circle cx="74" cy="174" r="25" fill="#d96a10"/>
-<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(159.5 186) scale(1.92)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
-<text x="205.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#a04a00" text-anchor="middle">HR</text>
-<text x="205.5" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">You work in Finance</text>
+<g id="personnel-record" data-name="personnel-record">
+<rect x="35" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="336" height="260.752" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(158 158) scale(1.91667)"><circle cx="10.5" cy="16" r="5.6" fill="#f08a35"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#f08a35"/><circle cx="37.5" cy="16" r="5.6" fill="#cf5200"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#cf5200"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="204" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="middle">Personnel record</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" text-anchor="middle"><tspan x="204" y="332.99" font-weight="400" fill="#1f2a44">Standard attributes, and the</tspan><tspan x="204" y="362.49" font-weight="400" fill="#1f2a44">action that set them</tspan></text>
 </g>
-<g id="your-account-134" data-name="your-account-134">
-<rect x="410" y="136" width="341" height="323" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="411" y="135.5" width="339" height="321.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="411" y="134" width="339" height="320" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
-<circle cx="449" cy="174" r="25" fill="#1158dc"/>
-<text x="449" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(526.07 177.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
-<text x="580.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">Your account</text>
-<text x="580.5" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">Gets the code</text>
+<g id="stamped-attributes" data-name="stamped-attributes">
+<rect x="411" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="412" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="412" y="134" width="336" height="260.752" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(525.58 149.58) scale(2.26742)" fill="url(#ci-blue)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="580" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Stamped attributes</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" text-anchor="middle"><tspan x="580" y="332.99" font-weight="400" fill="#1f2a44">Codes in native and</tspan><tspan x="580" y="362.49" font-weight="400" fill="#1f2a44">extension attributes</tspan></text>
 </g>
-<g id="a-group-134" data-name="a-group-134">
-<rect x="785" y="136" width="341" height="323" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="786" y="135.5" width="339" height="321.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="786" y="134" width="339" height="320" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
-<circle cx="824" cy="174" r="25" fill="#1158dc"/>
-<text x="824" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
-<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(909.5 186) scale(1.92)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
-<text x="955.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">A group</text>
-<text x="955.5" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">A rule puts you in</text>
+<g id="dynamic-groups" data-name="dynamic-groups">
+<rect x="787" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="134" width="336" height="260.752" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(901.58 149.58) scale(3.40112)" fill="url(#ci-blue)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="956" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Dynamic groups</text>
+<text x="956" y="332.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44" text-anchor="middle">Rules decide who is in</text>
 </g>
-<g id="a-door-opens-134" data-name="a-door-opens-134">
-<rect x="1160" y="136" width="341" height="323" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="1161" y="135.5" width="339" height="321.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="1161" y="134" width="339" height="320" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
-<circle cx="1199" cy="174" r="25" fill="#0a7a4b"/>
-<text x="1199" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
-<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(1276.07 177.57) scale(2.26780)" fill="url(#ci-green)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
-<text x="1330.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540" text-anchor="middle">A door opens</text>
-<text x="1330.5" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">Apps and files</text>
+<g id="entitlements" data-name="entitlements">
+<rect x="1163" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1164" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1164" y="134" width="336" height="260.752" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(1286 158) scale(1.91667)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text x="1332" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" text-anchor="middle">Entitlements</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" text-anchor="middle"><tspan x="1332" y="332.99" font-weight="400" fill="#1f2a44">Apps, access packages,</tspan><tspan x="1332" y="362.49" font-weight="400" fill="#1f2a44">Conditional Access</tspan></text>
 </g>
-<g id="hr-only-says-who-may-ask-36-490" data-name="hr-only-says-who-may-ask-36-490">
-<rect x="35" y="492" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="491.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="490" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
-<g id="icon-admin-1" data-fmw-original="fmw:color:admin" transform="translate(56 512) scale(1.79)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-red)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-red)"/><path d="M34.07 27.24L34.28 24.14L37.72 24.14L37.93 27.24L40.13 28.15L42.47 26.1L44.9 28.53L42.85 30.87L43.76 33.07L46.86 33.28L46.86 36.72L43.76 36.93L42.85 39.13L44.9 41.47L42.47 43.9L40.13 41.85L37.93 42.76L37.72 45.86L34.28 45.86L34.07 42.76L31.87 41.85L29.53 43.9L27.1 41.47L29.15 39.13L28.24 36.93L25.14 36.72L25.14 33.28L28.24 33.07L29.15 30.87L27.1 28.53L29.53 26.1L31.87 28.15ZM39.4 35A3.4 3.4 0 1 0 32.6 35A3.4 3.4 0 1 0 39.4 35Z" fill="#b01616" stroke="#fff" stroke-width="2.6" paint-order="stroke" fill-rule="evenodd"/></g>
-<text x="160" y="524" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Not for admins</text>
-<text x="160" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">HR only says who may ask</text>
-<text x="160" y="591" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">A person approves, and it ends after a while</text>
+<g id="privileged-access-is-separate" data-name="privileged-access-is-separate">
+<rect x="35" y="420.752" width="1466" height="134.536" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="420.252" width="1464" height="133.036" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="418.752" width="1464" height="131.536" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-privileged-identity-management-1" data-icon-id="microsoft:azure:pim" data-icon-sha256="dc24256babf9e22aaa67c539e71fb88c0bc67d075826455ed191446c7a924f2c" transform="translate(56 448.52) scale(4.00000)">
+<defs><linearGradient id="icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207" x1="-85" y1="777.516" x2="-85" y2="795.516" gradientTransform="translate(94 795.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset=".82" stop-color="#a67af4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93" x1="7.996" y1="779.969" x2="12.911" y2="785.714" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#225086" /><stop offset="1" stop-color="#0055c5" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb" x1="9" y1="777.497" x2="9" y2="792.036" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44dbf9" /><stop offset="1" stop-color="#cbf8ff" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3" x1="6.97" y1="779.196" x2="6.97" y2="791.703" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6df" /><stop offset="1" stop-color="#0294e4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d" x1="12.463" y1="776.546" x2="12.463" y2="788.909" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#041642" /><stop offset="1" stop-color="#041642" stop-opacity=".25" /></linearGradient></defs><circle cx="9" cy="9" r="9" fill="url(#icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207)" stroke-width="0" /><g><path d="m15.655,9.667l-5.773-6.512c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625l5.773,3.609c.385.241.884.241,1.269,0l5.773-3.609c.578-.361.694-1.122.249-1.625h0Z" fill="url(#icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93)" stroke-width="0" /><polygon points="5.64 9.845 5.68 9.87 9 11.945 9 11.945 12.359 9.845 12.36 9.845 12.359 9.845 9 6.055 5.64 9.845" fill="url(#icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb)" stroke-width="0" /><g><path d="m9.883,3.154c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625,0,0,2.137,1.336,2.406,1.504.299.186.795.393,1.32.393.478,0,.921-.139,1.29-.375,0,0,0,0,.002,0l1.389-.868-3.359-2.1,3.444-3.885c.423-.483,1.06-.79,1.772-.79.363,0,.706.082,1.012.225l-1.985-2.239v-.002Z" fill="url(#icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3)" stroke-width="0" /><path d="m9,15.081c.221,0,.442-.06.634-.18l5.773-3.609c.578-.361.694-1.122.249-1.625l-5.773-6.512c-.231-.26-.557-.39-.883-.39v12.317Z" fill="url(#icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d)" fill-opacity=".5" isolation="isolate" opacity=".5" stroke-width="0" /></g></g>
+</g>
+<text x="146" y="453.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Eligibility only</text>
+<text x="146" y="486.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Privileged access is separate</text>
+<text x="146" y="523.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">HR decides who is eligible, never who holds it. Assigned groups and PIM do the rest.</text>
 </g>
 <g id="flow" data-name="flow">
-<path d="M378 294L393.7 294" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
-<path d="M391.5 283.0L408.0 294.0L391.5 305.0Z" fill="#5b6f8c"/>
-<path d="M753 294L768.7 294" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
-<path d="M766.5 283.0L783.0 294.0L766.5 305.0Z" fill="#5b6f8c"/>
-<path d="M1128 294L1143.7 294" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
-<path d="M1141.5 283.0L1158.0 294.0L1141.5 305.0Z" fill="#5b6f8c"/>
+<path d="M375 264.376L395.25 264.376" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M392.75 253.543L409 264.376L392.75 275.209Z" fill="#5b6f8c"/>
+<path d="M751 264.376L771.25 264.376" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M768.75 253.543L785 264.376L768.75 275.209Z" fill="#5b6f8c"/>
+<path d="M1127 264.376L1147.25 264.376" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1144.75 253.543L1161 264.376L1144.75 275.209Z" fill="#5b6f8c"/>
 </g>
 </svg>

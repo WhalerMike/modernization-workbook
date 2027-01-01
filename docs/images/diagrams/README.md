@@ -96,7 +96,8 @@ added or changed:
 - Write a caption and a `fig-alt` that describes the corrected image.
 - Keep the drawn version in `src/`, `svg/` and `png/`. It is the text source for
   the same content, and its web address stays live.
-- Check the owner's terms before showing a company or product logo.
+- Check the owner's terms before showing a company or product logo. Icons whose terms
+  are already checked are in the [icon library](../../../assets/icons/README.md).
 
 The renderer doesn't touch `art/`. These images carry a title inside the image,
 unlike the drawn figures.

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="682" viewBox="0 0 1536 682" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The record that disappears</title>
+<desc id="figure-desc">Entra ID keeps provisioning logs for 30 days with a premium edition and 7 days with the free one, and the window slides forward every day. What expired before it was exported can't be recovered. An agency log store that receives the logs from the first day of the pilot keeps everything for the period the records schedule sets.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch11-thirty-day-window</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/11-drift-metrics-and-evidence.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/11-drift-metrics-and-evidence.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="hS2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient></defs>
+<rect id="background" width="1536" height="682" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Record That Disappears</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Entra ID forgets. Your log store should not.</text>
+</g>
+<g id="in-entra-id" data-name="in-entra-id">
+<text x="36" y="158" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">In Entra ID</text>
+</g>
+<g id="timeline" data-name="timeline">
+<rect x="50" y="186" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="70" y="186" width="1005.12" height="44" rx="8" fill="url(#hS2)"/>
+<text x="572.56" y="216.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Gone, and not recoverable</text>
+<rect x="1075.12" y="186" width="390.88" height="44" rx="8" fill="url(#hO)"/>
+<text x="1270.56" y="216.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Last 30 days</text>
+</g>
+<g id="today" data-name="today">
+<path d="M1466 186V254" stroke="#d96a10" stroke-width="5"/>
+<circle cx="1466" cy="208" r="11" fill="#fff" stroke="#d96a10" stroke-width="5"/>
+<text x="1506" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#a04a00" text-anchor="end">Today</text>
+</g>
+<g id="in-the-agency-log-store" data-name="in-the-agency-log-store">
+<text x="36" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">In the agency log store</text>
+</g>
+<g id="timeline-2" data-name="timeline-2">
+<rect x="50" y="378" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="70" y="378" width="1396" height="44" rx="8" fill="url(#hG)"/>
+<text x="768" y="408.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Everything, from the first day of the pilot</text>
+</g>
+<g id="day-one" data-name="day-one">
+<path d="M70 378V446" stroke="#0a7a4b" stroke-width="5"/>
+<circle cx="70" cy="400" r="11" fill="#fff" stroke="#0a7a4b" stroke-width="5"/>
+<text x="30" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#076540">Day one</text>
+<text x="30" y="501" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44">Turn on the export before the pilot starts</text>
+</g>
+<g id="with-the-free-edition-it-is-7-days" data-name="with-the-free-edition-it-is-7-days">
+<rect x="35" y="546.5" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="546" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="544.5" width="1464" height="110" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(49.412 556.91) scale(1.77450)" fill="url(#ci-blue)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="146" y="589.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">With the free edition it is 7 days</text>
+<text x="146" y="626.01" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">No federal records schedule is that short</text>
+</g>
+</svg>

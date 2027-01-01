@@ -122,6 +122,8 @@ Record version: <n>        Date: <YYYY-MM-DD>        Next review: <YYYY-MM-DD>
 
 A fictional state labor department, `fabrikam.example`, needs 40 caseworkers to read case files in an agency application at `contoso.example`. The example shows the shape of an entry, not a recommendation of any value.
 
+![Count people, not group members.](../../images/diagrams/b03-hr-identity/art/appd-count-people.png){#fig-appd-count-people fig-alt="Counting a partner population. The groups show 42 members. Two of them are the same people counted twice, because groups overlap. So there are 40 people, which matches the partner's own roster. The record holds the number of people."}
+
 ````markdown
 # Partner Identity Record: Fabrikam State Labor Department / Case file read access
 

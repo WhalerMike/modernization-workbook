@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="709" viewBox="0 0 1536 709" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Nobody waits for a notice</title>
+<desc id="figure-desc">The designed contractor path, marked pending proof. At the contractor's earliest end date the pipeline notifies the PIV office by itself and starts the leaver sequence. The 18-hour clock for a card that can't be collected runs from notification, so it starts on the day the engagement ends. Without this, it starts only when someone sends a notice.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch09-contractor-clock</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/09-credentials-and-certificates.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/09-credentials-and-certificates.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="hS2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient></defs>
+<rect id="background" width="1536" height="709" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Nobody Waits for a Notice</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The contract's end date starts the clock. Pending proof: this is a design, not yet proven in practice.</text>
+</g>
+<g id="by-design" data-name="by-design">
+<text x="36" y="158" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">By design</text>
+</g>
+<g id="timeline" data-name="timeline">
+<rect x="50" y="186" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="349.2" y="186" width="446.72" height="44" rx="8" fill="url(#hG)"/>
+<text x="572.56" y="216.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Within 18 hours</text>
+<rect x="795.92" y="186" width="670.08" height="44" rx="8" fill="url(#hS2)"/>
+<text x="1130.96" y="216.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Terminated</text>
+</g>
+<g id="the-contract-ends" data-name="the-contract-ends">
+<path d="M349.2 186V254" stroke="#0a7a4b" stroke-width="5"/>
+<circle cx="349.2" cy="208" r="11" fill="#fff" stroke="#0a7a4b" stroke-width="5"/>
+<text x="349.2" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#076540" text-anchor="middle">The contract ends</text>
+<text x="349.2" y="309" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44" text-anchor="middle">The pipeline notifies the PIV office</text>
+</g>
+<g id="waiting-for-someone-to-say-so" data-name="waiting-for-someone-to-say-so">
+<text x="36" y="376.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Waiting for someone to say so</text>
+</g>
+<g id="timeline-2" data-name="timeline-2">
+<rect x="50" y="404.5" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="349.2" y="404.5" width="586.32" height="44" rx="8" fill="url(#hR)"/>
+<text x="642.36" y="434.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">The card still works</text>
+<rect x="935.52" y="404.5" width="446.72" height="44" rx="8" fill="url(#hO)"/>
+<text x="1158.88" y="434.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Within 18 hours</text>
+</g>
+<g id="the-contract-ends-2" data-name="the-contract-ends-2">
+<path d="M349.2 404.5V472.5" stroke="#5b6f8c" stroke-width="5"/>
+<circle cx="349.2" cy="426.5" r="11" fill="#fff" stroke="#5b6f8c" stroke-width="5"/>
+<text x="349.2" y="500.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#33475f" text-anchor="middle">The contract ends</text>
+<text x="349.2" y="527.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44" text-anchor="middle">Nobody is told</text>
+</g>
+<g id="a-notice-arrives" data-name="a-notice-arrives">
+<path d="M935.52 404.5V472.5" stroke="#d96a10" stroke-width="5"/>
+<circle cx="935.52" cy="426.5" r="11" fill="#fff" stroke="#d96a10" stroke-width="5"/>
+<text x="935.52" y="500.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#a04a00" text-anchor="middle">A notice arrives</text>
+<text x="935.52" y="527.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44" text-anchor="middle">The clock starts only now</text>
+</g>
+<g id="pending-proof" data-name="pending-proof">
+<rect x="35" y="573" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="572.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="571" width="1464" height="110" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-info-48-filled-1" data-fmw-icon="fluent/info_48_filled.svg" data-fmw-icon-sha256="f55af502315b8939c9df054aca3b28e959d99836bf43bdacf6ae2a8ffcbad665" transform="translate(49.412 583.41) scale(1.77450)" fill="url(#ci-orange)"><path d="M44 24a20 20 0 1 1-40 0 20 20 0 0 1 40 0m-20-4c-.69 0-1.25.56-1.25 1.25v12.5a1.25 1.25 0 1 0 2.5 0v-12.5c0-.69-.56-1.25-1.25-1.25m0-3a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="146" y="616.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Pending proof</text>
+<text x="146" y="652.51" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">This is the program's design. It has not been validated in practice.</text>
+</g>
+</svg>

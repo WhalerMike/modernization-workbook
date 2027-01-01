@@ -51,6 +51,12 @@ class FullTier(unittest.TestCase):
             with self.subTest(p):
                 self.assert_full(mods(p))
 
+    def test_icon_library_renders_nothing(self):
+        plan = decide(mods("assets/icons/manifests/semantic-aliases.csv", "assets/icons/microsoft/azure/arc.svg"))
+        self.assertEqual(plan.tier, "NONE", plan.reasons)
+        self.assertIn("icons", plan.tasks)
+        self.assertIn("unit-tests", plan.tasks)
+
     def test_docs_underscore_include(self):
         self.assert_full(mods("docs/_shared-callout.md"), "docs/_* include")
         self.assert_full(mods("docs/_partials/footer.md"), "docs/_* include")

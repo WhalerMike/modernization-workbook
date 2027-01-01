@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="559" viewBox="0 0 1536 559" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">A rehearsal with nothing at stake</title>
+<desc id="figure-desc">Shadow mode in four steps. The pipeline reads real HR data. It works out what it would do. That is compared with what the directory holds now, with no writes. Every difference is explained and fixed at the right end. Only then is the pipeline allowed to act.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch12-shadow-mode</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/12-execution-plan.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/12-execution-plan.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="559" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">A Rehearsal with Nothing at Stake</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The pipeline says what it would do, and does nothing.</text>
+</g>
+<g id="read-hr" data-name="read-hr">
+<rect x="35" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="336" height="260.752" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="72" cy="170" r="22" fill="#d96a10"/>
+<text x="72" y="178.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(158 158) scale(1.91667)"><circle cx="10.5" cy="16" r="5.6" fill="#f08a35"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#f08a35"/><circle cx="37.5" cy="16" r="5.6" fill="#cf5200"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#cf5200"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="204" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="middle">Read HR</text>
+<text x="204" y="332.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44" text-anchor="middle">Real data</text>
+</g>
+<g id="work-it-out" data-name="work-it-out">
+<rect x="411" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="412" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="412" y="134" width="336" height="260.752" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="448" cy="170" r="22" fill="#1158dc"/>
+<text x="448" y="178.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(534 158) scale(1.91667)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="580" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Work it out</text>
+<text x="580" y="332.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44" text-anchor="middle">What would change?</text>
+</g>
+<g id="compare" data-name="compare">
+<rect x="787" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="134" width="336" height="260.752" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="824" cy="170" r="22" fill="#6a35e0"/>
+<text x="824" y="178.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-fluent-arrow-swap-28-filled-1" data-fmw-icon="fluent/arrow_swap_28_filled.svg" data-fmw-icon-sha256="5b0a9eb882d79c2606a832dcd956b465aa69566a95001472a4f77282664d3820" transform="translate(901.58 149.58) scale(3.88700)" fill="url(#ci-purple)"><path d="M16.3 3.7a1 1 0 0 1 1.4-1.4l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 0 1-1.4-1.4L19.58 9H6a1 1 0 0 1 0-2h13.59zm-4.6 12a1 1 0 0 0-1.4-1.4l-5 5a1 1 0 0 0 0 1.4l5 5a1 1 0 0 0 1.4-1.4L8.42 21H22a1 1 0 1 0 0-2H8.41z"/></g>
+<text x="956" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf" text-anchor="middle">Compare</text>
+<text x="956" y="332.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44" text-anchor="middle">With the directory as it is</text>
+</g>
+<g id="explain" data-name="explain">
+<rect x="1163" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1164" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1164" y="134" width="336" height="260.752" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="1200" cy="170" r="22" fill="#0a7a4b"/>
+<text x="1200" y="178.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1277.6 149.58) scale(2.26742)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1332" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" text-anchor="middle">Explain</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" text-anchor="middle"><tspan x="1332" y="332.99" font-weight="400" fill="#1f2a44">Every difference, fixed at the</tspan><tspan x="1332" y="362.49" font-weight="400" fill="#1f2a44">right end</tspan></text>
+</g>
+<g id="until-then" data-name="until-then">
+<rect x="35" y="420.752" width="723" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="420.252" width="721" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="418.752" width="721" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(49.412 431.16) scale(1.77450)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="146" y="463.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Until then</text>
+<text x="146" y="500.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Writing is switched off</text>
+</g>
+<g id="after-that" data-name="after-that">
+<rect x="778" y="420.752" width="723" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="779" y="420.252" width="721" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="779" y="418.752" width="721" height="110" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(792.41 431.16) scale(1.77450)" fill="url(#ci-green)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="889" y="463.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">After that</text>
+<text x="889" y="500.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Let it act</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M375 264.376L395.25 264.376" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M392.75 253.543L409 264.376L392.75 275.209Z" fill="#5b6f8c"/>
+<path d="M751 264.376L771.25 264.376" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M768.75 253.543L785 264.376L768.75 275.209Z" fill="#5b6f8c"/>
+<path d="M1127 264.376L1147.25 264.376" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1144.75 253.543L1161 264.376L1144.75 275.209Z" fill="#5b6f8c"/>
+</g>
+</svg>

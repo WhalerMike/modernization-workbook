@@ -9,3 +9,4 @@ Read [AGENTS.md](../AGENTS.md) (rules for editing this repository) and [AI-GUIDE
 - Search for existing or conflicting content before adding a page, table or fact; link it instead of repeating it.
 - Never cut existing content: move repeated material to its one home and link it; removing anything else needs the editor's approval.
 - Every lab step is an exact copy-paste command block, with expected output; no commands in prose.
+- Never draw, retype or approximate an icon: find it in the icon library and insert it with its tool, as [assets/icons/README.md](../assets/icons/README.md) says. No match means a plain labeled box.

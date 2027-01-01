@@ -1,111 +1,121 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="776" viewBox="0 0 1536 776" role="img" aria-labelledby="figure-title figure-desc">
-<title id="figure-title">Before and After</title>
-<desc id="figure-desc">Before and After: The same people. A new path. Before, people pass notes. HR: Knows first. Email and tickets: Slow, and easy to miss. Active Directory: Typed in by hand. Entra ID: Gets a copy. After, HR starts it. HR: Sends each change. One clean record: Checked. Entra ID: Made by the pipeline. Active Directory: Only if needed. Each change has a date, a reason and a record: Before, it had an email, maybe.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="634" viewBox="0 0 1536 634" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Before and after</title>
+<desc id="figure-desc">Two rows. Before, with no HR-driven identity: an HR system that knows every hire, move and separation reaches IT only through tickets and email, which feed Active Directory, where accounts are created by hand, which syncs to Entra ID. After, with HR-driven identity: Core HCM, with OPM standard attributes, feeds a governed identity model with a record of every event, which feeds Entra ID for cloud-managed populations, and Active Directory only where it is still needed.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch13-reference-estate</fmw:id>
   <fmw:status>approved</fmw:status>
-  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
   <fmw:version>1</fmw:version>
-  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:updated>2027-01-01</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/13-reference-deployment.md</fmw:used-in>
   <fmw:source>docs/books/b03-hr-identity/13-reference-deployment.md</fmw:source>
   <fmw:source>docs/images/diagrams/b03-hr-identity/svg/ch13-reference-estate.svg (the diagram it replaces)</fmw:source>
 </metadata>
-<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
-<rect id="background" width="1536" height="776" fill="#ffffff"/>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="634" fill="#ffffff"/>
 <g id="heading" data-name="heading">
 <text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Before and After</text>
-<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The same people. A new path.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">An illustrative agency, not a real one.</text>
 </g>
-<g id="l" data-name="l">
-<text x="36" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Before: people pass notes</text>
-<text x="36" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">After: HR starts it</text>
+<g id="before-tickets" data-name="before-tickets">
+<rect x="30" y="134" width="1476" height="240.198" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Before: tickets</text>
 </g>
-<g id="hr-36-194" data-name="hr-36-194">
-<rect x="35" y="196" width="332" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="195.5" width="330" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="194" width="330" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
-<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 216) scale(1.33)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-red)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
-<text x="138" y="257" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">HR</text>
-<text x="58" y="309" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Knows first</text>
+<g id="hr-system" data-name="hr-system">
+<rect x="53" y="192" width="329" height="167.198" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="327" height="165.698" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="327" height="164.198" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(74 210) scale(1.29167)"><circle cx="10.5" cy="16" r="5.6" fill="#647ba2"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#647ba2"/><circle cx="37.5" cy="16" r="5.6" fill="#33486e"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#33486e"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="154" y="234.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">HR system</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="154" y="269.19" font-weight="400" fill="#1f2a44">Knows every hire,</tspan><tspan x="154" y="297.44" font-weight="400" fill="#1f2a44">move and separation</tspan></text>
 </g>
-<g id="email-and-tickets-414-194" data-name="email-and-tickets-414-194">
-<rect x="413" y="196" width="332" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="414" y="195.5" width="330" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="414" y="194" width="330" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
-<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(428.14 210.14) scale(1.57760)" fill="url(#ci-red)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
-<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="516" y="242.25" font-weight="700" fill="#b01616">Email and</tspan><tspan x="516" y="271.75" font-weight="700" fill="#b01616">tickets</tspan></text>
-<text x="436" y="309" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Slow, and easy to miss</text>
+<g id="tickets-and-email" data-name="tickets-and-email">
+<rect x="420" y="192" width="329" height="167.198" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="421" y="191.5" width="327" height="165.698" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="421" y="190" width="327" height="164.198" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(435.33 235.43) scale(1.52804)" fill="url(#ci-red)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="521" y="233.02" font-weight="700" fill="#b01616">Tickets and</tspan><tspan x="521" y="263.87" font-weight="700" fill="#b01616">email</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="521" y="299.04" font-weight="400" fill="#1f2a44">The only way to</tspan><tspan x="521" y="327.29" font-weight="400" fill="#1f2a44">reach IT</tspan></text>
 </g>
-<g id="active-directory-792-194" data-name="active-directory-792-194">
-<rect x="791" y="196" width="332" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="792" y="195.5" width="330" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="792" y="194" width="330" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
-<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(812 216) scale(1.33)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
-<text x="894" y="257" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Active Directory</text>
-<text x="814" y="309" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Typed in by hand</text>
+<g id="active-directory" data-name="active-directory">
+<rect x="787" y="192" width="329" height="167.198" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="191.5" width="327" height="165.698" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="190" width="327" height="164.198" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(808 210) scale(1.29167)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="888" y="234.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Active Directory</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="888" y="269.19" font-weight="400" fill="#1f2a44">Accounts made</tspan><tspan x="888" y="297.44" font-weight="400" fill="#1f2a44">by hand</tspan></text>
 </g>
-<g id="entra-id-1170-194" data-name="entra-id-1170-194">
-<rect x="1169" y="196" width="332" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="1170" y="195.5" width="330" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="1170" y="194" width="330" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
-<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1190 216) scale(1.33)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
-<text x="1272" y="257" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Entra ID</text>
-<text x="1192" y="309" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Gets a copy</text>
+<g id="entra-id" data-name="entra-id">
+<rect x="1154" y="192" width="329" height="167.198" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1155" y="191.5" width="327" height="165.698" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1155" y="190" width="327" height="164.198" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(1175 210) scale(3.44444)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
 </g>
-<g id="hr-36-442" data-name="hr-36-442">
-<rect x="35" y="444" width="332" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="443.5" width="330" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="442" width="330" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
-<g id="icon-building-2" data-fmw-original="fmw:color:building" transform="translate(56 464) scale(1.33)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-green)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
-<text x="138" y="505" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">HR</text>
-<text x="58" y="557" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Sends each change</text>
+<text x="1255" y="234.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Entra ID</text>
+<text x="1255" y="269.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Synced from AD</text>
 </g>
-<g id="one-clean-record-414-442" data-name="one-clean-record-414-442">
-<rect x="413" y="444" width="332" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="414" y="443.5" width="330" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="414" y="442" width="330" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
-<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(434 464) scale(1.33)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="516" y="505" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">One clean record</text>
-<text x="436" y="557" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Checked</text>
+<g id="after-hr-driven" data-name="after-hr-driven">
+<rect x="30" y="396.198" width="1476" height="209.349" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="434.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">After: HR-driven</text>
 </g>
-<g id="entra-id-792-442" data-name="entra-id-792-442">
-<rect x="791" y="444" width="332" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="792" y="443.5" width="330" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="792" y="442" width="330" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
-<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(812 464) scale(1.33)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
-<text x="894" y="505" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Entra ID</text>
-<text x="814" y="557" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Made by the pipeline</text>
+<g id="core-hcm" data-name="core-hcm">
+<rect x="53" y="454.198" width="329" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="453.698" width="327" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="452.198" width="327" height="133.349" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(74 487.872) scale(1.29167)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="154" y="495.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Core HCM</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="154" y="530.39" font-weight="400" fill="#1f2a44">OPM standard</tspan><tspan x="154" y="558.64" font-weight="400" fill="#1f2a44">attributes</tspan></text>
 </g>
-<g id="active-directory-1170-442" data-name="active-directory-1170-442">
-<rect x="1169" y="444" width="332" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="1170" y="443.5" width="330" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="1170" y="442" width="330" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
-<g id="icon-ad-2" data-fmw-original="fmw:color:ad" transform="translate(1190 464) scale(1.33)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
-<text x="1272" y="505" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Active Directory</text>
-<text x="1192" y="557" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Only if needed</text>
+<g id="governed-model" data-name="governed-model">
+<rect x="420" y="454.198" width="329" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="421" y="453.698" width="327" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="421" y="452.198" width="327" height="133.349" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-people-2" data-fmw-original="fmw:color:people" transform="translate(441 487.872) scale(1.29167)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#0d55d8"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#0d55d8"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="521" y="495.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Governed model</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="521" y="530.39" font-weight="400" fill="#1f2a44">A record of</tspan><tspan x="521" y="558.64" font-weight="400" fill="#1f2a44">every event</tspan></text>
 </g>
-<g id="f" data-name="f">
-<path d="M370 269L392.4 269" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M390.0 257L408 269L390.0 281Z" fill="#c81e1e"/>
-<path d="M748 269L770.4 269" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M768.0 257L786 269L768.0 281Z" fill="#c81e1e"/>
-<path d="M1126 269L1148.4 269" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M1146.0 257L1164 269L1146.0 281Z" fill="#c81e1e"/>
-<path d="M370 517L392.4 517" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M390.0 505L408 517L390.0 529Z" fill="#0a7a4b"/>
-<path d="M748 517L770.4 517" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M768.0 505L786 517L768.0 529Z" fill="#0a7a4b"/>
-<path d="M1126 517L1148.4 517" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M1146.0 505L1164 517L1146.0 529Z" fill="#0a7a4b"/>
+<g id="entra-id-2" data-name="entra-id-2">
+<rect x="787" y="454.198" width="329" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="453.698" width="327" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="452.198" width="327" height="133.349" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-id-2" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(808 487.872) scale(3.44444)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
 </g>
-<g id="each-change-has-a-date-a-reason-and-a-record-36-628" data-name="each-change-has-a-date-a-reason-and-a-record-36-628">
-<rect x="35" y="630" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="629.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="628" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
-<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(48.86 642.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
-<text x="152" y="698.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Each change has a date, a reason and a record</text>
-<text x="152" y="735.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Before, it had an email, maybe</text>
+<text x="888" y="495.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Entra ID</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="888" y="530.39" font-weight="400" fill="#1f2a44">Cloud-managed</tspan><tspan x="888" y="558.64" font-weight="400" fill="#1f2a44">people</tspan></text>
+</g>
+<g id="active-directory-2" data-name="active-directory-2">
+<rect x="1154" y="454.198" width="329" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1155" y="453.698" width="327" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1155" y="452.198" width="327" height="133.349" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-ad-2" data-fmw-original="fmw:color:ad" transform="translate(1175 487.872) scale(1.29167)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="1255" y="495.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Active Directory</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="1255" y="530.39" font-weight="400" fill="#1f2a44">Only where</tspan><tspan x="1255" y="558.64" font-weight="400" fill="#1f2a44">still needed</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M384 272.099L404.25 272.099" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M401.75 261.266L418 272.099L401.75 282.932Z" fill="#c81e1e"/>
+<path d="M751 272.099L771.25 272.099" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M768.75 261.266L785 272.099L768.75 282.932Z" fill="#c81e1e"/>
+<path d="M1118 272.099L1138.25 272.099" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1135.75 261.266L1152 272.099L1135.75 282.932Z" fill="#c81e1e"/>
+<path d="M384 518.872L404.25 518.872" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M401.75 508.039L418 518.872L401.75 529.706Z" fill="#0a7a4b"/>
+<path d="M751 518.872L771.25 518.872" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M768.75 508.039L785 518.872L768.75 529.706Z" fill="#0a7a4b"/>
+<path d="M1118 518.872L1138.25 518.872" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M1135.75 508.039L1152 518.872L1135.75 529.706Z" fill="#0a7a4b"/>
 </g>
 </svg>

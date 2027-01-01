@@ -11,6 +11,8 @@ This repository is under two licenses: one for the writing, one for the code.
 | **Third-party material:** Microsoft's and others' samples pinned under `examples/third_party/` | Each one's own license, kept in its folder | Each folder's `LICENSE` |
 | **Microsoft icons:** the files in `assets/figure-icons/` and the copies of them inside figures | Microsoft's MIT License | [`assets/figure-icons/README.md`](assets/figure-icons/README.md) |
 
+**Vendor icons:** the Microsoft, AWS and Google Cloud icons in `assets/icons/`, and those icons where a figure shows them, belong to their owners and are used under each one's terms ([package-provenance.csv](assets/icons/manifests/package-provenance.csv)). Neither license above covers them.
+
 Where a file isn't clearly one or the other, code blocks inside a page (commands, scripts, payloads) are under the MIT License, and the rest of the page is under CC BY-NC-ND 4.0.
 
 ## What this means in practice

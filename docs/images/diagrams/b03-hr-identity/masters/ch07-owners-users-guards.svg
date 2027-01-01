@@ -1,81 +1,135 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="814" viewBox="0 0 1536 814" role="img" aria-labelledby="figure-title figure-desc">
-<title id="figure-title">Owners, Users and Guards</title>
-<desc id="figure-desc">Owners, Users and Guards: Who does what with a fact. They own it: Owners: HR, OPM&#x27;s program, and the contractor sources. Keeps it straight: The data architect: One name, one meaning, one owner for each fact. They read it: Users: Identity team, security, help desk, app owners. They can say no: Guards. Privacy office; Badge office; ISSO; Authorizing official. Users never change a fact: They tell the owner.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1026" viewBox="0 0 1536 1026" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who owns, guards and uses the data</title>
+<desc id="figure-desc">Three groups around one steward. The owners: HR owns personnel data and its quality at the source; the OPM Federal HR 2.0 program owns the platform, the data standards and the interconnection; the contractor sources, meaning the sponsor or COR, PIV sponsorship and the contingent worker record, own contractor facts. The data architect stewards one model, one key and one owner per attribute. The guards: the privacy office, for the disclosure basis, the privacy impact assessment and minimization; the PIV office, for sponsorship, proofing, issuance and termination; the ISSO and authorizing official, for authorization, risk acceptance and evidence. The users: the CIO identity team, for Entra ID, AD, provisioning and access; security, for Zero Trust policy and the leaver path; the help desk, for exceptions and not routine tickets; and application owners, for the access rules on their applications.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch07-owners-users-guards</fmw:id>
   <fmw:status>approved</fmw:status>
-  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
   <fmw:version>1</fmw:version>
-  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:updated>2027-01-01</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/07-who-owns-workforce-identity.md</fmw:used-in>
   <fmw:source>docs/books/b03-hr-identity/07-who-owns-workforce-identity.md</fmw:source>
   <fmw:source>docs/images/diagrams/b03-hr-identity/svg/ch07-owners-users-guards.svg (the diagram it replaces)</fmw:source>
 </metadata>
-<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
-<rect id="background" width="1536" height="814" fill="#ffffff"/>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient></defs>
+<rect id="background" width="1536" height="1026" fill="#ffffff"/>
 <g id="heading" data-name="heading">
-<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Owners, Users and Guards</text>
-<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Who does what with a fact.</text>
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Owns, Guards and Uses the Data</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One steward keeps the parts consistent.</text>
 </g>
-<g id="owners-36-134" data-name="owners-36-134">
-<rect x="35" y="136" width="946" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="135.5" width="944" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="134" width="944" height="140" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
-<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 156) scale(1.83)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
-<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">They own it</text>
-<text x="162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#a04a00">Owners</text>
-<text x="162" y="235" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">HR, OPM&#x27;s program, and the contractor sources</text>
+<g id="own-the-data" data-name="own-the-data">
+<rect x="30" y="134" width="1476" height="209.349" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Own the data</text>
 </g>
-<g id="the-data-architect-36-312" data-name="the-data-architect-36-312">
-<rect x="35" y="314" width="946" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="313.5" width="944" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="312" width="944" height="140" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
-<g id="icon-fluent-ruler-48-filled-1" data-fmw-icon="fluent/ruler_48_filled.svg" data-fmw-icon-sha256="69e0b43c2f7b49edff8446df8a2ff2be00831ecd1866e239bf007a9547f26896" transform="translate(47.94 325.94) scale(2.16920)" fill="url(#ci-blue)"><path d="M14.02 7.82A4.25 4.25 0 0 1 18.25 4h11.5C32.1 4 34 5.9 34 8.25v31.5C34 42.1 32.1 44 29.75 44h-11.5A4.25 4.25 0 0 1 14 39.75V8.25q0-.23.02-.43m2.48 2.43v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25V19h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5z"/></g>
-<text x="162" y="346" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Keeps it straight</text>
-<text x="162" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8">The data architect</text>
-<text x="162" y="413" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">One name, one meaning, one owner for each fact</text>
+<g id="hr" data-name="hr">
+<rect x="53" y="192" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="445.333" height="133.349" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(74 225.674) scale(1.29167)"><circle cx="10.5" cy="16" r="5.6" fill="#f08a35"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#f08a35"/><circle cx="37.5" cy="16" r="5.6" fill="#cf5200"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#cf5200"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="154" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">HR</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="154" y="268.19" font-weight="400" fill="#1f2a44">Personnel data and its quality, at</tspan><tspan x="154" y="296.44" font-weight="400" fill="#1f2a44">the source</tspan></text>
 </g>
-<g id="f1" data-name="f1">
-<path d="M508 278L508 290.1" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
-<path d="M495 287.5L508 307L521 287.5Z" fill="#1158dc"/>
+<g id="opm-federal-hr-2-0" data-name="opm-federal-hr-2-0">
+<rect x="544.333" y="192" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="545.333" y="191.5" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="545.333" y="190" width="445.333" height="133.349" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(565.333 225.674) scale(1.29167)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="645.333" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">OPM Federal HR 2.0</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="645.333" y="268.19" font-weight="400" fill="#1f2a44">Platform, standards,</tspan><tspan x="645.333" y="296.44" font-weight="400" fill="#1f2a44">interconnection</tspan></text>
 </g>
-<g id="users-36-490" data-name="users-36-490">
-<rect x="35" y="492" width="946" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="491.5" width="944" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="490" width="944" height="140" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
-<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 512) scale(1.83)"><circle cx="10.5" cy="16" r="5.6" fill="#15945c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#15945c"/><circle cx="37.5" cy="16" r="5.6" fill="#15945c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#15945c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
-<text x="162" y="524" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">They read it</text>
-<text x="162" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#076540">Users</text>
-<text x="162" y="591" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Identity team, security, help desk, app owners</text>
+<g id="contractor-sources" data-name="contractor-sources">
+<rect x="1035.67" y="192" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036.67" y="191.5" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036.67" y="190" width="445.333" height="133.349" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(1051 220) scale(2.29206)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="1136.67" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Contractor sources</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="1136.67" y="268.19" font-weight="400" fill="#1f2a44">Sponsor or COR, PIV</tspan><tspan x="1136.67" y="296.44" font-weight="400" fill="#1f2a44">sponsorship, contingent worker</tspan></text>
 </g>
-<g id="f2" data-name="f2">
-<path d="M508 456L508 468.1" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
-<path d="M495 465.5L508 485L521 465.5Z" fill="#0a7a4b"/>
+<g id="data-architect" data-name="data-architect">
+<rect x="35" y="385.349" width="1466" height="134.536" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="384.849" width="1464" height="133.036" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="383.349" width="1464" height="131.536" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(56 413.117) scale(1.50000)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#0d55d8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-blue)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-blue)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-blue)"/></g>
+<text x="146" y="418.35" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Stewards it</text>
+<text x="146" y="451.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Data architect</text>
+<text x="146" y="487.62" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">One model, one key, one owner per attribute</text>
 </g>
-<g id="they-can-say-no" data-name="they-can-say-no">
-<rect x="1019" y="136" width="482" height="499" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="1020" y="135.5" width="480" height="497.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="1020" y="134" width="480" height="496" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
-<path d="M1020 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hP)"/>
-<text x="1040" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">They can say no</text>
-<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1050 372) scale(1.75)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="1168" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf">Guards</text>
-<circle cx="1174.5" cy="273.42" r="4.42" fill="#6a35e0"/>
-<text x="1192.7" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Privacy office</text>
-<circle cx="1174.5" cy="316.58" r="4.42" fill="#6a35e0"/>
-<text x="1192.7" y="325.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Badge office</text>
-<circle cx="1174.5" cy="359.74" r="4.42" fill="#6a35e0"/>
-<text x="1192.7" y="368.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">ISSO</text>
-<circle cx="1174.5" cy="402.9" r="4.42" fill="#6a35e0"/>
-<text x="1192.7" y="411.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Authorizing official</text>
+<g id="use-the-data" data-name="use-the-data">
+<rect x="30" y="554.885" width="1476" height="209.349" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="592.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Use the data</text>
 </g>
-<g id="users-never-change-a-fact-36-666" data-name="users-never-change-a-fact-36-666">
-<rect x="35" y="668" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="667.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="666" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
-<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(48.86 680.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
-<text x="152" y="736.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Users never change a fact</text>
-<text x="152" y="773.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">They tell the owner</text>
+<g id="cio-identity-team" data-name="cio-identity-team">
+<rect x="53" y="612.885" width="344" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="612.385" width="342" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="610.885" width="342" height="133.349" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(74 646.559) scale(3.44444)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="154" y="653.91" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">CIO identity team</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="154" y="689.07" font-weight="400" fill="#1f2a44">Provisioning and</tspan><tspan x="154" y="717.32" font-weight="400" fill="#1f2a44">access</tspan></text>
+</g>
+<g id="security" data-name="security">
+<rect x="415" y="612.885" width="344" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="416" y="612.385" width="342" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="416" y="610.885" width="342" height="133.349" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(436 646.559) scale(1.29167)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="516" y="653.91" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Security</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="516" y="689.07" font-weight="400" fill="#1f2a44">Policy and the</tspan><tspan x="516" y="717.32" font-weight="400" fill="#1f2a44">leaver path</tspan></text>
+</g>
+<g id="help-desk" data-name="help-desk">
+<rect x="777" y="612.885" width="344" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="778" y="612.385" width="342" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="778" y="610.885" width="342" height="133.349" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-headset-48-filled-1" data-fmw-icon="fluent/headset_48_filled.svg" data-fmw-icon-sha256="5b9768263ed35b01eece8266e5e5d57bd9476d22f52932c2401018fb2ce1b8f3" transform="translate(792.33 640.89) scale(1.52804)" fill="url(#ci-green)"><path d="M12.5 18a11.5 11.5 0 1 1 23 0v2h-5.25C29.01 20 28 21 28 22.25v7.5c0 1.24 1 2.25 2.25 2.25h3.5C36.1 32 38 30.1 38 27.75V18a14 14 0 1 0-28 0v14c0 4.56 3.7 8.25 8.25 8.25h.9a5 5 0 1 0 0-2.5h-.9A5.75 5.75 0 0 1 12.5 32v-.38q.8.38 1.75.38h3.5c1.24 0 2.25-1 2.25-2.25v-7.5c0-1.24-1-2.25-2.25-2.25H12.5z"/></g>
+<text x="878" y="653.91" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Help desk</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="878" y="689.07" font-weight="400" fill="#1f2a44">Exceptions, not</tspan><tspan x="878" y="717.32" font-weight="400" fill="#1f2a44">routine tickets</tspan></text>
+</g>
+<g id="app-owners" data-name="app-owners">
+<rect x="1139" y="612.885" width="344" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1140" y="612.385" width="342" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1140" y="610.885" width="342" height="133.349" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(1160 646.559) scale(1.29167)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text x="1240" y="653.91" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">App owners</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="1240" y="689.07" font-weight="400" fill="#1f2a44">Access rules for</tspan><tspan x="1240" y="717.32" font-weight="400" fill="#1f2a44">their apps</tspan></text>
+</g>
+<g id="guard-the-data" data-name="guard-the-data">
+<rect x="30" y="786.234" width="1476" height="211.948" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="54" y="824.23" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Guard the data</text>
+</g>
+<g id="privacy-office" data-name="privacy-office">
+<rect x="53" y="844.234" width="447.333" height="138.948" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="843.734" width="445.333" height="137.448" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="842.234" width="445.333" height="135.948" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(74 879.207) scale(1.29167)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-purple)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-purple)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<text x="154" y="886.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Privacy office</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="154" y="921.72" font-weight="400" fill="#1f2a44">Disclosure basis,</tspan><tspan x="154" y="949.97" font-weight="400" fill="#1f2a44">PIA, minimization</tspan></text>
+</g>
+<g id="piv-office" data-name="piv-office">
+<rect x="544.333" y="844.234" width="447.333" height="138.948" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="545.333" y="843.734" width="445.333" height="137.448" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="545.333" y="842.234" width="445.333" height="135.948" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-card-1" data-fmw-original="fmw:color:card" transform="translate(565.333 879.207) scale(1.29167)"><rect x="2" y="8" width="44" height="32" rx="4.5" fill="url(#ci-purple)"/><rect x="7" y="15" width="11" height="9" rx="1.8" fill="#ffd35c"/><path d="M7 19.5H18M12.5 15V24" fill="none" stroke="#b98a12" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="30" width="18" height="3" rx="1.5" fill="#eefaf3"/><circle cx="36" cy="18" r="4.4" fill="#eefaf3"/><path d="M28.5 31.5C28.5 26.5 31.5 24.6 36 24.6S43.5 26.5 43.5 31.5Z" fill="#eefaf3"/></g>
+<text x="645.333" y="886.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">PIV office</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="645.333" y="921.72" font-weight="400" fill="#1f2a44">Sponsorship, proofing,</tspan><tspan x="645.333" y="949.97" font-weight="400" fill="#1f2a44">issuance, termination</tspan></text>
+</g>
+<g id="isso-and-authorizing-official" data-name="isso-and-authorizing-official">
+<rect x="1035.67" y="844.234" width="447.333" height="138.948" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036.67" y="843.734" width="445.333" height="137.448" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036.67" y="842.234" width="445.333" height="135.948" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(1056.67 879.207) scale(1.29167)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#4a14c6"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-purple)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="1136.67" y="885.26" font-weight="700" fill="#5a1fcf">ISSO and</tspan><tspan x="1136.67" y="916.11" font-weight="700" fill="#5a1fcf">authorizing official</tspan></text>
+<text x="1136.67" y="951.27" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Authorization, risk, evidence</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 346.349L768 359.099" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M752.833 356.599L768 379.349L783.167 356.599Z" fill="#d96a10"/>
+<path d="M768 517.885L768 530.635" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M752.833 528.135L768 550.885L783.167 528.135Z" fill="#1158dc"/>
 </g>
 </svg>

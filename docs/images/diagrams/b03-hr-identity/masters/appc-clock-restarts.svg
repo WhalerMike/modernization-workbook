@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="539" viewBox="0 0 1536 539" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Seven clean days</title>
+<desc id="figure-desc">A seven-day proof. For four days every change traces to HR. On day five someone edits an account by hand, which is a finding. The finding is closed, and the count starts again at day one. Seven clean days later, the proof holds and the ticket path can close.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/appc-clock-restarts</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/appendix-c-acceptance-and-cutover.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/appendix-c-acceptance-and-cutover.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient></defs>
+<rect id="background" width="1536" height="539" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Seven Clean Days</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One hand edit, and you start again.</text>
+</g>
+<g id="timeline" data-name="timeline">
+<rect x="50" y="234.5" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="70" y="234.5" width="376.92" height="44" rx="8" fill="url(#hG)"/>
+<text x="258.46" y="264.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Days 1 to 4: clean</text>
+<rect x="446.92" y="234.5" width="209.4" height="44" rx="8" fill="url(#hR)"/>
+<text x="551.62" y="264.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Finding</text>
+<rect x="656.32" y="234.5" width="809.68" height="44" rx="8" fill="url(#hG)"/>
+<text x="1061.16" y="264.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Days 1 to 7: clean</text>
+</g>
+<g id="day-5-a-hand-edit" data-name="day-5-a-hand-edit">
+<path d="M446.92 234.5V302.5" stroke="#c81e1e" stroke-width="5"/>
+<circle cx="446.92" cy="256.5" r="11" fill="#fff" stroke="#c81e1e" stroke-width="5"/>
+<text x="446.92" y="330.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#b01616" text-anchor="middle">Day 5: a hand edit</text>
+<text x="446.92" y="357.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44" text-anchor="middle">HR did not cause it</text>
+</g>
+<g id="finding-closed" data-name="finding-closed">
+<path d="M656.32 210.5V278.5" stroke="#d96a10" stroke-width="5"/>
+<circle cx="656.32" cy="256.5" r="11" fill="#fff" stroke="#d96a10" stroke-width="5"/>
+<text x="656.32" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#a04a00" text-anchor="middle">Finding closed</text>
+<text x="656.32" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44" text-anchor="middle">Back to day 1</text>
+</g>
+<g id="proof-holds" data-name="proof-holds">
+<path d="M1466 234.5V302.5" stroke="#0a7a4b" stroke-width="5"/>
+<circle cx="1466" cy="256.5" r="11" fill="#fff" stroke="#0a7a4b" stroke-width="5"/>
+<text x="1506" y="330.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#076540" text-anchor="end">Proof holds</text>
+<text x="1506" y="357.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44" text-anchor="end">Close the ticket path</text>
+</g>
+<g id="how-you-know" data-name="how-you-know">
+<rect x="35" y="403" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="402.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="401" width="1464" height="110" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 420) scale(1.50000)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#0d55d8" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#0d55d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="446.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">How you know</text>
+<text x="146" y="482.51" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Compare the provisioning logs with the directory audit log. No match means it came from somewhere else.</text>
+</g>
+</svg>

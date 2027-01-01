@@ -1,81 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="750" viewBox="0 0 1536 750" role="img" aria-labelledby="figure-title figure-desc">
-<title id="figure-title">One Person, Many Numbers</title>
-<desc id="figure-desc">One Person, Many Numbers: Only one of them never changes. Never changes: The person&#x27;s own number: Your agency picks it, and keeps it for life. HR number: Changes with the HR system. Job number: New job, new number. Account ID: New account, new ID. Card number: New card, new number. Never use the Social Security number for this: It does not belong in the directory.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="688" viewBox="0 0 1536 688" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One person, layered identifiers</title>
+<desc id="figure-desc">One enterprise person key sits on top. It never changes once assigned, it is set by the agency's identifier decision, and it is often an existing ID such as a Mainframe PIN. Four keys map to it. The source person key changes with the source, and is Oracle PersonNumber today. The affiliation key covers one employment, contract or appointment. The directory object ID belongs to one account. Credential identifiers belong to one authenticator: PIV FASC-N or card UUID, and certificate SKI.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch04-identifier-layers</fmw:id>
   <fmw:status>approved</fmw:status>
-  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
   <fmw:version>1</fmw:version>
-  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:updated>2027-01-01</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/04-attribute-authority.md</fmw:used-in>
   <fmw:source>docs/books/b03-hr-identity/04-attribute-authority.md</fmw:source>
   <fmw:source>docs/images/diagrams/b03-hr-identity/svg/ch04-identifier-layers.svg (the diagram it replaces)</fmw:source>
 </metadata>
-<defs><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
-<rect id="background" width="1536" height="750" fill="#ffffff"/>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="688" fill="#ffffff"/>
 <g id="heading" data-name="heading">
-<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Person, Many Numbers</text>
-<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Only one of them never changes.</text>
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Person, Layered Identifiers</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The top key never changes. Each key below it can.</text>
 </g>
-<g id="the-persons-own-number-36-134" data-name="the-persons-own-number-36-134">
-<rect x="35" y="136" width="1466" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="135.5" width="1464" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="134" width="1464" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
-<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 156) scale(1.83)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
-<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Never changes</text>
-<text x="162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#a04a00">The person&#x27;s own number</text>
-<text x="162" y="236" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Your agency picks it, and keeps it for life</text>
+<g id="enterprise-person-key" data-name="enterprise-person-key">
+<rect x="387" y="136" width="762" height="172.036" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="388" y="135.5" width="760" height="170.536" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="388" y="134" width="760" height="169.036" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(401.41 175.93) scale(2.66175)" fill="url(#ci-orange)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="498" y="173" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Never changes once assigned</text>
+<text x="498" y="205.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Enterprise person key</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6"><tspan x="498" y="242.28" font-weight="400" fill="#1f2a44">Set by the agency. Often an existing ID, such as a</tspan><tspan x="498" y="271.78" font-weight="400" fill="#1f2a44">Mainframe PIN.</tspan></text>
 </g>
-<g id="f" data-name="f">
-<path d="M768 268V294M201 294H1335" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M201 294V308" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M190 305.5L201 322L212 305.5Z" fill="#5b6f8c"/>
-<path d="M579 294V308" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M568 305.5L579 322L590 305.5Z" fill="#5b6f8c"/>
-<path d="M957 294V308" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M946 305.5L957 322L968 305.5Z" fill="#5b6f8c"/>
-<path d="M1335 294V308" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M1324 305.5L1335 322L1346 305.5Z" fill="#5b6f8c"/>
+<g id="source-person-key" data-name="source-person-key">
+<rect x="35" y="373.036" width="350" height="289.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="372.536" width="348" height="288.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="371.036" width="348" height="286.752" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(164 395.036) scale(1.91667)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-slate)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="210" y="523.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c" text-anchor="middle">Changes with the source</text>
+<text x="210" y="557.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Source person key</text>
+<text x="210" y="596.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44" text-anchor="middle">Oracle PersonNumber today</text>
 </g>
-<g id="hr-number" data-name="hr-number">
-<rect x="35" y="328" width="332" height="243" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="327.5" width="330" height="241.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="326" width="330" height="240" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
-<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(163 348) scale(1.58)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
-<text x="201" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f" text-anchor="middle">HR number</text>
-<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="201" y="504" font-weight="400" fill="#1f2a44">Changes with the HR</tspan><tspan x="201" y="534.48" font-weight="400" fill="#1f2a44">system</tspan></text>
+<g id="affiliation-key" data-name="affiliation-key">
+<rect x="407" y="373.036" width="350" height="289.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="372.536" width="348" height="288.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="371.036" width="348" height="286.752" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(527.58 386.62) scale(3.40112)" fill="url(#ci-slate)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="582" y="523.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c" text-anchor="middle">Per affiliation</text>
+<text x="582" y="557.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Affiliation key</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" text-anchor="middle"><tspan x="582" y="596.03" font-weight="400" fill="#1f2a44">One job, contract</tspan><tspan x="582" y="625.53" font-weight="400" fill="#1f2a44">or appointment</tspan></text>
 </g>
-<g id="job-number" data-name="job-number">
-<rect x="413" y="328" width="332" height="243" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="414" y="327.5" width="330" height="241.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="414" y="326" width="330" height="240" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
-<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(534.04 341.04) scale(1.87340)" fill="url(#ci-slate)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
-<text x="579" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f" text-anchor="middle">Job number</text>
-<text x="579" y="504" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">New job, new number</text>
+<g id="directory-object-id" data-name="directory-object-id">
+<rect x="779" y="373.036" width="350" height="289.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="372.536" width="348" height="288.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="371.036" width="348" height="286.752" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(908 395.036) scale(1.91667)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="954" y="523.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc" text-anchor="middle">Per account</text>
+<text x="954" y="557.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Directory object ID</text>
+<text x="954" y="596.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44" text-anchor="middle">One account in one directory</text>
 </g>
-<g id="account-id" data-name="account-id">
-<rect x="791" y="328" width="332" height="243" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="792" y="327.5" width="330" height="241.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="792" y="326" width="330" height="240" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
-<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(919 348) scale(1.58)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
-<text x="957" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f" text-anchor="middle">Account ID</text>
-<text x="957" y="504" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">New account, new ID</text>
+<g id="credential-identifiers" data-name="credential-identifiers">
+<rect x="1151" y="373.036" width="350" height="289.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1152" y="372.536" width="348" height="288.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1152" y="371.036" width="348" height="286.752" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-card-1" data-fmw-original="fmw:color:card" transform="translate(1280 395.036) scale(1.91667)"><rect x="2" y="8" width="44" height="32" rx="4.5" fill="url(#ci-purple)"/><rect x="7" y="15" width="11" height="9" rx="1.8" fill="#ffd35c"/><path d="M7 19.5H18M12.5 15V24" fill="none" stroke="#b98a12" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="30" width="18" height="3" rx="1.5" fill="#eefaf3"/><circle cx="36" cy="18" r="4.4" fill="#eefaf3"/><path d="M28.5 31.5C28.5 26.5 31.5 24.6 36 24.6S43.5 26.5 43.5 31.5Z" fill="#eefaf3"/></g>
+<text x="1326" y="523.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0" text-anchor="middle">Per credential</text>
+<text x="1326" y="557.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf" text-anchor="middle">Credential identifiers</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" text-anchor="middle"><tspan x="1326" y="596.03" font-weight="400" fill="#1f2a44">PIV FASC-N or card UUID,</tspan><tspan x="1326" y="625.53" font-weight="400" fill="#1f2a44">certificate SKI</tspan></text>
 </g>
-<g id="card-number" data-name="card-number">
-<rect x="1169" y="328" width="332" height="243" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="1170" y="327.5" width="330" height="241.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="1170" y="326" width="330" height="240" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
-<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(1297 348) scale(1.58)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#33486e"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-slate)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
-<text x="1335" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f" text-anchor="middle">Card number</text>
-<text x="1335" y="504" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">New card, new number</text>
-</g>
-<g id="never-use-the-social-security-number-for-this-36-602" data-name="never-use-the-social-security-number-for-this-36-602">
-<rect x="35" y="604" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="603.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="602" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
-<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(48.86 616.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
-<text x="152" y="672.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Never use the Social Security number for this</text>
-<text x="152" y="709.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It does not belong in the directory</text>
+<g id="flow" data-name="flow">
+<path d="M768 307.036L768 333.036" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M207 333.036L1329 333.036" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M210 333.036L210 350.036" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M197 347.536L210 367.036L223 347.536Z" fill="#d96a10"/>
+<path d="M582 333.036L582 350.036" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M569 347.536L582 367.036L595 347.536Z" fill="#d96a10"/>
+<path d="M954 333.036L954 350.036" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M941 347.536L954 367.036L967 347.536Z" fill="#d96a10"/>
+<path d="M1326 333.036L1326 350.036" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1313 347.536L1326 367.036L1339 347.536Z" fill="#d96a10"/>
 </g>
 </svg>

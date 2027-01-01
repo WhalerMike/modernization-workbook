@@ -32,7 +32,7 @@ Each phase's gate is the next phase's precondition. The order isn't optional: de
 
 **About the numbers in the gates.** Thresholds such as 99% correlation or "zero missed leavers across a pay-period cycle" are *proposed starting criteria*, not federal requirements. The agency approves or replaces each one through its risk governance, and a risk-tiered threshold — tighter for privileged and high-impact populations — is usually more useful than one enterprise-wide number. Where a gate says "risk-approved", the agency sets the value.
 
-![The phase model: seven phases, each gate the next phase's precondition, timed to the agency's Core HCM interconnection and its Entra ID migration.](../../images/diagrams/b03-hr-identity/art/ch12-phase-gates.png){fig-alt="Seven Phases, Seven Gates: Pass one before you start the next. 0. Line up: Get accounts into both plans. 1. Agree: Who owns each fact? Is privacy OK? 2. Build: Join, move and leave, in a test tenant. 3. Try it: Watch first. Then a small group. 4. Turn it on: Leavers first. 5. Switch over: Group by group, as they move to Entra ID. 6. Keep going: Check it, and report it. These are not Book 00's phase numbers: Chapter 12 shows how the two line up."}
+![The phase model: seven phases, each gate the next phase's precondition, timed to the agency's Core HCM interconnection and its Entra ID migration.](../../images/diagrams/b03-hr-identity/art/ch12-phase-gates.png){fig-alt="Seven phases. Phase 0, align: identity is named in both migrations. Phase 1, standards and authority: crosswalk, authority map, identifier and privacy basis. Phase 2, build and test: joiner, mover and leaver end to end with evidence. Phase 3, pilot: shadow mode first. Phase 4, automate: leavers first, and access by rule. Phase 5, cut over: per population, with its move to Entra ID. Phase 6, sustain: metrics on the continuous monitoring cadence. A phase that can't pass its gate stops the plan."}
 
 ## Phase 0 — Program alignment
 
@@ -61,6 +61,8 @@ Each phase's gate is the next phase's precondition. The order isn't optional: de
 - Baseline HR data against reality for worker type, organization, supervisor and status, and fix errors at the source. Populate `employeeId` on existing accounts; flag every unmatched enabled account as an orphan candidate with an owner.
 - Inventory the PIV issuing CAs' CRL distribution points and sizes against Entra's limits (Chapter 09).
 
+![Automate a wrong HR record and the wrong access arrives faster than any ticket could bring it.](../../images/diagrams/b03-hr-identity/art/ch12-wrong-at-speed.png){#fig-ch12-wrong-at-speed fig-alt="One wrong value in the HR record, such as the wrong organization, spreads by automation to group memberships, application access and approval routing, faster than a ticket queue could have done it. That is why correcting HR data is Phase 1 work, done before anything is automated."}
+
 **Gate:** the identifier decision, authority map and schema are signed; the disclosure basis is confirmed in writing by the privacy office, the PIA is updated and the minimized attribute set is agreed; the extension-attribute carriers are confirmed free; correlation-key population meets the approved threshold on the pilot cohort (proposed starting point: at least 99%); every enabled account is correlated to a worker record or on a dated exception list.
 
 ## Phase 2 — Pipeline build and test
@@ -79,6 +81,8 @@ Each phase's gate is the next phase's precondition. The order isn't optional: de
 - Run the initial full sync with scoping filters; reconcile mismatches **before** enabling deltas. Enable delta feeds immediately after the initial sync, with monitoring and alerting.
 - Run the pilot cohort in **shadow mode** first: the pipeline computes what it would do, and the output is compared with the directory's actual state. Then let it act.
 
+![In shadow mode the pipeline says what it would do, and does nothing.](../../images/diagrams/b03-hr-identity/art/ch12-shadow-mode.png){#fig-ch12-shadow-mode fig-alt="Shadow mode in four steps. The pipeline reads real HR data. It works out what it would do. That is compared with what the directory holds now, with no writes. Every difference is explained and fixed at the right end. Only then is the pipeline allowed to act."}
+
 **Gate:** the risk-approved observation period in which every pipeline-versus-directory difference is explained and fixed at the right end; a full joiner/mover/leaver cycle on the pilot cohort closes with evidence; zero unmatched-record creations.
 
 ## Phase 4 — Lifecycle automation and attribute-derived access
@@ -88,6 +92,8 @@ Each phase's gate is the next phase's precondition. The order isn't optional: de
 - Validate rehire and conversion matching against history before it acts.
 - Convert hand-maintained groups to rules for dynamic membership, group by group, with a shadow comparison before each cutover (Chapter 10). Re-base access packages so approvals route to the supervisor of record: entitlement management's "Manager as approver" reads the user's `manager` attribute, so the HR-written supervisor link becomes the approval route, with a fallback approver for users who have none.[^c12-ap-approval]
 - Inventory OU-bound policy for retirement in Phase 5.
+
+![Automate leavers first: that's where the risk is.](../../images/diagrams/b03-hr-identity/art/ch12-leavers-first.png){#fig-ch12-leavers-first fig-alt="The order for turning on automation. First, leavers: a missed leaver keeps access, so the risk and the evidence value are here. Measure both separation intervals from day one. Then joiners and movers, population by population: a late joiner waits, which is a nuisance rather than a breach."}
 
 **Gate (proposed starting criteria):** zero missed leavers across a full pay-period cycle; separation-to-block within the approved threshold and separation-to-revocation measured in hours; day-one readiness demonstrated; for covered applications, every entitlement resolves to a rule, an attribute and a worker record; a test reorganization in HR propagates to groups and approvals with zero manual directory changes.
 

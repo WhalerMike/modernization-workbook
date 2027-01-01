@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="690" viewBox="0 0 1536 690" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two organizations, two decisions</title>
+<desc id="figure-desc">Authority for a partner person splits in two. The partner is authoritative for who works there and in what role, the credential it issues, and when either ends. The agency is authoritative for whether to trust the partner's identity service, which people are eligible, what they may open, what assurance each transaction needs, and when access is suspended or ended. An account in the tenant is a fact about the partner's directory. It gives no access by itself.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch15-authority-splits</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/15-external-partner-identity.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/15-external-partner-identity.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="690" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Organizations, Two Decisions</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The partner vouches. The agency decides.</text>
+</g>
+<g id="the-partner-knows" data-name="the-partner-knows">
+<rect x="35" y="136" width="714" height="397" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="712" height="395.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="712" height="394" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 194V144a10 10 0 0 1 10-10H738a10 10 0 0 1 10 10V194Z" fill="url(#hO)"/>
+<text x="392" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">The partner knows</text>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(350 214) scale(1.75000)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="392" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00" text-anchor="middle">Is this person real, and ours?</text>
+<circle cx="62" cy="363.52" r="4.5" fill="#d96a10"/>
+<text x="78" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Who works there, and in what role</text>
+<circle cx="62" cy="401.77" r="4.5" fill="#d96a10"/>
+<text x="78" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">The credential it issues</text>
+<circle cx="62" cy="440.02" r="4.5" fill="#d96a10"/>
+<text x="78" y="447.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">When either one ends</text>
+</g>
+<g id="the-agency-decides" data-name="the-agency-decides">
+<rect x="787" y="136" width="714" height="397" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="135.5" width="712" height="395.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="134" width="712" height="394" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M788 194V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V194Z" fill="url(#hB)"/>
+<text x="1144" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">The agency decides</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1102 214) scale(1.75000)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1144" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">May this person come in?</text>
+<circle cx="814" cy="363.52" r="4.5" fill="#1158dc"/>
+<text x="830" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Whether to trust the partner's sign-in</text>
+<circle cx="814" cy="401.77" r="4.5" fill="#1158dc"/>
+<text x="830" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Who is eligible</text>
+<circle cx="814" cy="440.02" r="4.5" fill="#1158dc"/>
+<text x="830" y="447.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">What they may open, and how strong the sign-in must be</text>
+<circle cx="814" cy="478.27" r="4.5" fill="#1158dc"/>
+<text x="830" y="485.53" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">When access is suspended or ended</text>
+</g>
+<g id="an-account-is-not-access" data-name="an-account-is-not-access">
+<rect x="35" y="554" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="553.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="552" width="1464" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(49.412 564.41) scale(1.77450)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="146" y="597.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">An account is not access</text>
+<text x="146" y="633.51" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">No partner account gets in just because it exists</text>
+</g>
+</svg>

@@ -48,6 +48,8 @@ OMB Circular A-130 defines personally identifiable information as information th
 
 The design consequence: treat every attribute and every log in the pipeline as PII, and argue the exceptions, not the other way round. The correlation keys deserve the most care. Chapter 04's enterprise person key is what makes audit joins possible; it is also what makes a sign-in log, a database login and a badge swipe one person's history. It belongs in every log the program writes (it's how the program avoids copying names and payloads into them), but the stores that can resolve it to a name are the ones to protect.
 
+![One key turns a sign-in, a database login and a badge swipe into one person's history.](../../images/diagrams/b03-hr-identity/art/ch14-key-joins-history.png){#fig-ch14-key-joins-history fig-alt="Three separate logs: a sign-in, a database login and a badge swipe. Each alone says little. The enterprise person key joins them into one person's history of where they were and what they did. So the key belongs in every log, in place of names, and the stores that can turn a key back into a name are the ones to protect."}
+
 ## Is the flow covered by an existing SORN?
 
 A system of records is a group of records under an agency's control from which information is retrieved by a person's name or other identifier.[^c14-privacy-act] Both the HR system and a directory qualify. Most agencies answer the coverage question through government-wide notices, not one of their own.
@@ -75,6 +77,8 @@ A revised notice with a new or changed routine use can't be relied on for at lea
 Section 208 of the E-Government Act requires a privacy impact assessment before an agency develops or procures IT that collects, maintains or disseminates information in identifiable form, and before certain new collections; the agency's CIO or equivalent reviews it, and it is published if practicable.[^c14-egov] OMB M-03-22, which implements section 208, applies it to information about members of the public and doesn't require a PIA for a system that holds information only about government personnel and contractors, although "OMB encourages agencies to conduct PIAs for these systems as appropriate."[^c14-m0322] Circular A-130, the later policy, directs a PIA whenever an agency develops, procures or uses IT to process PII, absent an applicable exception under section 208,[^c14-a130] and SP 800-53 control RA-8, Privacy Impact Assessments, is in the privacy baseline that applies to every system.[^c14-sp80053b]
 
 Two facts make the personnel-only exception a poor fit for workforce identity. The directory rarely holds only employees and contractors: guest accounts for partners and other external collaborators are people outside the government. And the feed is exactly the kind of change M-03-22 names as a reason to update a PIA. The program's design is to treat the PIA as required and its update as a gate; whether an exception applies is the privacy office's call.
+
+![Every new attribute or integration goes back through the same privacy steps.](../../images/diagrams/b03-hr-identity/art/ch14-privacy-gate.png){#fig-ch14-privacy-gate fig-alt="The path for any change to the pipeline that touches personal data. One: propose the new attribute, connection or use. Two: write it in the register, the attribute purpose register or the integration register. Three: the privacy office decides whether the notice covers it and on what basis. Four: update the privacy impact assessment. Five: release through change control. A new or changed routine use can't be relied on until at least 30 days after it is published."}
 
 M-03-22 §II.B.2 lists the changes that require a PIA to be updated.[^c14-m0322] Most of them have an identity-engineering equivalent:
 
@@ -117,6 +121,8 @@ Three rules make the register work:
 - **A new use is a new purpose.** The organization code was collected to target access. Reusing it for something else, such as workforce analytics in a reporting tool, is a new purpose under PT-3, and goes back to the privacy office even though no new data moves.
 - **Nothing real in test.** Test and training tenants get synthetic identities on `contoso.example`, never an extract of production; that's SI-12(2) and PM-25, both in the privacy baseline.[^c14-sp80053][^c14-sp80053b]
 
+![No consumer, no attribute.](../../images/diagrams/b03-hr-identity/art/ch14-no-consumer.png){#fig-ch14-no-consumer fig-alt="Three attributes at the gate. The organization code is read by access rules, so it moves. The leave date is read by the leaver workflow, so it moves. An attribute that no rule, workflow or required field reads does not move, and one whose last reader is retired is removed from the mapping."}
+
 ## Disclosures to SaaS and cloud providers
 
 Every downstream system the pipeline feeds receives personnel data. The Privacy Act question is whether that is a use inside the agency or a disclosure outside it, and the answer depends on who operates the recipient.
@@ -139,6 +145,8 @@ So the accounting obligation follows the disclosure determination above: interna
 - Generate the accounting from those events per person: date, integration, attributes sent, purpose from the integration register, recipient name and address from the contract.
 - Keep it for five years or the life of the record, whichever is longer, and make it producible for one person on request.
 
+![Who operates the receiving system points to the privacy rule that applies; the privacy office decides each case.](../../images/diagrams/b03-hr-identity/art/ch14-who-operates-it.png){#fig-ch14-who-operates-it fig-alt="Three kinds of recipient. A provider operating a system for the agency: the Privacy Act's requirements apply to that system, with a notice, a routine use that permits disclosure to the contractor, and enforceable contract clauses. Another agency or a shared-service provider: a routine-use disclosure, and usually an information exchange agreement. The agency's own staff who need the record for their duties: need-to-know inside the agency, with no accounting of disclosures. The privacy office makes the determination in every case."}
+
 ## Correction and redress: through HR, not the directory
 
 The Privacy Act lets a person ask for a record to be corrected. The agency acknowledges the request within 10 working days and then promptly corrects the record or explains its refusal; a refusal can be appealed, with a final determination due within 30 working days.[^c14-privacy-act] Records used to make decisions about a person must be kept with the accuracy, relevance, timeliness and completeness needed for fairness, and anyone who received an accounted disclosure must be told about a correction or a notation of dispute.[^c14-privacy-act] OPM/GOVT-1 tells current employees to contact their current agency to amend their records.[^c14-govt1-2012] A-130 lists access and amendment as a Fair Information Practice Principle; SI-18, Personally Identifiable Information Quality Operations, and SI-18(4), Individual Requests, are the controls, both in the privacy baseline.[^c14-a130][^c14-sp80053b]
@@ -153,7 +161,7 @@ For workforce identity that means **one correction path, and it runs through the
 
 A directory-side edit would fix the symptom and leave the record wrong, and the next feed would overwrite it; it is also a drift event (Chapter 11).
 
-![How a wrong record gets fixed.](../../images/diagrams/b03-hr-identity/art/ch14-fix-a-wrong-record.png){#fig-ch14-fix-a-wrong-record fig-alt="A Worker Says 'That Is Wrong': How to fix it so that it stays fixed. Step 1, The worker calls: 'She is not my boss' Step 2, Send it to HR: Do not change it here. Step 3, HR fixes it: In the real record. Step 4, Every copy changes: By itself. Step 5, Look back: Did the wrong boss approve anything? HR has 10 working days to say 'we got it': That is a Privacy Act limit. For a contractor, the request goes to the contractor source."}
+![A wrong supervisor is fixed in HR, and the pipeline carries it everywhere.](../../images/diagrams/b03-hr-identity/art/ch14-correct-at-the-source.png){#fig-ch14-correct-at-the-source fig-alt="Four steps to correct a wrong supervisor. The help desk does not edit the directory; it sends the request to HR. HR corrects the personnel record. The pipeline carries the corrected value to every system that received the wrong one. If the wrong value drove a decision, such as an access review, the review is run again with the right person. Editing the directory instead would leave the record wrong, and the next feed would overwrite the edit."}
 
 **Partner persons.** People who belong to another organization (the External Partner Person class) have no agency HR record, but a directory of them, their access decisions and their sign-in logs is still retrieved by name and identifier, so the system-of-records question applies to them too. Collect only the attributes the agency's decisions read, and correct a wrong name or organization at the partner's source, not in the directory. [Chapter 15](15-external-partner-identity.md#privacy-records-and-redress) sets out the Privacy Act, minimization, records and redress points for the class.
 
@@ -187,13 +195,13 @@ For this book, the official (or the privacy staff the official delegates to) sig
 
 The other privacy-baseline controls this chapter uses are RA-8 (the PIA), PM-5(1) (inventory of PII), PM-21 (accounting of disclosures), PM-22 (PII quality management), PM-25 and SI-12(2) (no production PII in test), AU-3(3) (limit PII in audit records), SA-8(33) and SI-12(1) (minimization), SC-7(24) (PII at system boundaries), SI-18 and SI-18(4) (quality and individual requests), and AC-3(14) (individual access).[^c14-sp80053][^c14-sp80053b]
 
+![A Moderate system that holds PII carries two baselines, not one.](../../images/diagrams/b03-hr-identity/art/ch14-two-baselines.png){#fig-ch14-two-baselines fig-alt="Two control baselines in NIST SP 800-53B. The Moderate security baseline contains no PT control. The privacy baseline has 96 controls and enhancements: 43 are also in Moderate, and 53 come only from the privacy baseline, including all of PT, RA-8 and SI-18. The privacy baseline applies to systems that process personal information whatever their impact level."}
+
 **The NIST Privacy Framework** is a voluntary tool. Version 1.0 (January 16, 2020) organizes privacy risk management into five Functions, Identify-P, Govern-P, Control-P, Communicate-P and Protect-P; a Version 1.1 initial public draft exists but isn't final.[^c14-pf][^c14-pf-page] It adds no requirement to the controls above. An agency that uses it can file this chapter's registers under Identify-P (the inventory and purposes), its correction path and minimization under Control-P, and its notices under Communicate-P; that mapping is the program's suggestion, not NIST's.
 
 ## The privacy checklist
 
 Run it before a change reaches the pipeline's change control (Chapter 12, Phase 6), and attach the answers to the change record. Each line names who answers.
-
-![Five questions before adding an attribute.](../../images/diagrams/b03-hr-identity/art/ch14-before-you-add-a-fact.png){#fig-ch14-before-you-add-a-fact fig-alt="Before You Add a Fact: Five questions. No answer? Stop and ask. Step 1, Who reads it? No one? Then stop. Step 2, Who owns it? HR, or the contractor source. Step 3, Does the notice cover it? Ask privacy. Step 4, Who can see it? And do they need to? Step 5, When is it deleted? Write down the rule. 'We might need it later' is not a reason: Collect it when you need it."}
 
 **Before adding an attribute**
 

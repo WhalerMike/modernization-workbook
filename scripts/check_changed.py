@@ -151,6 +151,8 @@ def full_trigger(path: str) -> str | None:
     """Why a change to this path alone needs a full render, or None."""
     if path in FULL_FILES:
         return FULL_FILES[path]
+    if path.startswith("assets/icons/"):
+        return None                              # the icon library: figures copy from it; no page reads it
     for prefix, why in FULL_PREFIXES.items():
         if path.startswith(prefix):
             return why
@@ -354,13 +356,15 @@ def non_site_tasks(changes: Iterable[Change], kits: Iterable[str] = ("start-kit"
         if p.startswith("data/ai/") or p in ("AI-GUIDE.md", "scripts/check_ai_corpus.py") or (
                 p.startswith("docs/") and p not in live):
             add("ai-corpus", p)                  # a moved or deleted page can leave the AI routes pointing nowhere
+        if p.startswith(("assets/icons/", "scripts/diagrams/")) or (p.startswith(("docs/", "presentations/")) and p.endswith(".svg")):
+            add("icons", p)
         if p in ("scripts/check_changed.py", "scripts/check_evidence_maps.py", "scripts/check_neutrality.py",
                  "scripts/check_claims.py", "scripts/check_identifiers.py", "scripts/zta_coverage.py",
                  "scripts/check_ksi_pairs.py", "scripts/check_facts.py", "scripts/render_authorities_table.py",
                  "scripts/check_narration_audio.py", "presentations/_build/narrate.py",
                  "scripts/generate_revisions.py", "scripts/deck_assets.py", "scripts/command_reference.py",
                  "scripts/run_example_tests.py", ".github/workflows/pr-checks.yml",
-                 "scripts/build_catalog.py", "data/catalog-overrides.yml") or p.startswith(("scripts/tests/", "docs/new-look/")):
+                 "scripts/build_catalog.py", "data/catalog-overrides.yml") or p.startswith(("scripts/tests/", "docs/new-look/", "assets/icons/", "scripts/diagrams/")):
             add("unit-tests", p)
     import check_claims
     import check_neutrality
@@ -1242,6 +1246,8 @@ class Checker:
             every_kit = t["example-tests"] == ["*"]
             steps.append(("Example kit tests" + (" (every kit)" if every_kit else f" ({', '.join(t['example-tests'])})"),
                           self.simple([PY, "scripts/run_example_tests.py"] + (["--all"] if every_kit else t["example-tests"]))))
+        if "icons" in t:
+            steps.append(("Icon library and the icons in figures", self.simple([PY, "assets/icons/icon.py", "check"])))
         if "unit-tests" in t:
             steps.append(("Unit tests (scripts/tests)", self.simple([PY, "-m", "unittest", "discover", "-s", "scripts/tests", "-v"])))
         return steps

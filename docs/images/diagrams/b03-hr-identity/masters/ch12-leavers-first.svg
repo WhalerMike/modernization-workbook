@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="520" viewBox="0 0 1536 520" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Which switch first?</title>
+<desc id="figure-desc">The order for turning on automation. First, leavers: a missed leaver keeps access, so the risk and the evidence value are here. Measure both separation intervals from day one. Then joiners and movers, population by population: a late joiner waits, which is a nuisance rather than a breach.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch12-leavers-first</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/12-execution-plan.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/12-execution-plan.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="520" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Which Switch First?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Turn on the one that removes risk.</text>
+</g>
+<g id="first-leavers" data-name="first-leavers">
+<rect x="35" y="136" width="704" height="358.75" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="702" height="357.25" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="702" height="355.75" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 194V144a10 10 0 0 1 10-10H728a10 10 0 0 1 10 10V194Z" fill="url(#hR)"/>
+<text x="387" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">First: leavers</text>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(345 214) scale(1.75000)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-red)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-red)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<text x="387" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616" text-anchor="middle">If it goes wrong, access stays open</text>
+<circle cx="62" cy="363.52" r="4.5" fill="#c81e1e"/>
+<text x="78" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Most of the risk is here</text>
+<circle cx="62" cy="401.77" r="4.5" fill="#c81e1e"/>
+<text x="78" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">So is most of the evidence</text>
+<circle cx="62" cy="440.02" r="4.5" fill="#c81e1e"/>
+<text x="78" y="447.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Measure both clocks from day one</text>
+</g>
+<g id="then-joiners-and-movers" data-name="then-joiners-and-movers">
+<rect x="797" y="136" width="704" height="358.75" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="798" y="135.5" width="702" height="357.25" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="798" y="134" width="702" height="355.75" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M798 194V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V194Z" fill="url(#hB)"/>
+<text x="1149" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Then: joiners and movers</text>
+<g id="icon-fluent-person-add-48-filled-1" data-fmw-icon="fluent/person_add_48_filled.svg" data-fmw-icon-sha256="2427998c857fa7c390fc29ee550139b84f4eee5772ff5842e1683558a5c36909" transform="translate(1099.3 206.31) scale(2.07025)" fill="url(#ci-blue)"><path d="M22 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M10.25 28A4.25 4.25 0 0 0 6 32.25V33c0 3.76 1.94 6.57 4.92 8.38C13.85 43.16 17.79 44 22 44q1.76 0 3.43-.2A12.95 12.95 0 0 1 24.04 28zM46 35a11 11 0 1 1-22 0 11 11 0 0 1 22 0m-10-7a1 1 0 1 0-2 0v6h-6a1 1 0 1 0 0 2h6v6a1 1 0 1 0 2 0v-6h6a1 1 0 1 0 0-2h-6z"/></g>
+<text x="1149" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">If it goes wrong, someone waits</text>
+<circle cx="824" cy="363.52" r="4.5" fill="#1158dc"/>
+<text x="840" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">A nuisance, not an open door</text>
+<circle cx="824" cy="401.77" r="4.5" fill="#1158dc"/>
+<text x="840" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">One population at a time</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M741 311.875L781.25 311.875" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M778.75 301.042L795 311.875L778.75 322.708Z" fill="#5b6f8c"/>
+</g>
+</svg>
