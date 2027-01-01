@@ -4,7 +4,8 @@
 <desc id="figure-desc">Which workload identities Conditional Access can block. A single-tenant service principal assigned to the policy directly is covered. A service principal assigned through a group is not enforced. A managed identity is not covered; use access reviews instead. A multitenant or SaaS app, from Microsoft or a third party, is not covered.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch05-workload-coverage</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:used-in>

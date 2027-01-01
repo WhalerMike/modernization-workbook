@@ -4,7 +4,8 @@
 <desc id="figure-desc">When the tenant and the repository differ, the drift is one of two things. Nobody approved it, so it is unauthorized or accidental: fix the tenant by redeploying the repository version, and find out who made the change. It was intended, usually an emergency change: fix the repository by exporting the monitor results first and then opening a pull request.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch10-two-drifts</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:used-in>

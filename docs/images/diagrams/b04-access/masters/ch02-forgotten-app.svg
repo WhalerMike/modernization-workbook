@@ -4,7 +4,8 @@
 <desc id="figure-desc">The attack Microsoft disclosed in January 2024, in four steps. One: a password spray hit an old test account that had no multifactor authentication. Two: the attacker took over a forgotten test application that still had elevated access to the corporate environment. Three: the application was used to grant the full_access_as_app role. Four: that role allows access to mailboxes in Exchange Online. What was missing: multifactor authentication on the test account, an owner who knew what the application was for, and a limit on its privilege.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch02-forgotten-app</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/02-why-standing-privilege-fails.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">An app asks for access. If it asks only for low-impact permissions and comes from a verified publisher or is registered in this tenant, the user may consent, which covers sign-in and basic profile. For anything else, or an app that requires assignment, an admin consent request goes through a security review and then approval by risk tier.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch05-who-can-consent</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:used-in>

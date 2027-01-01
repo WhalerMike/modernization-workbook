@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four questions that set an application&#x27;s risk tier; stop at the first yes. Not classified yet: R1, until the governance office decides. Any one R1 sign, such as an application permission or no owner: R1. Every R3 sign, such as sign-in scopes only and one small team: R3. Anything else: R2, moderate risk.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch06-tier-test</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/06-who-decides-access.md</fmw:used-in>

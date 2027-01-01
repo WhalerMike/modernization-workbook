@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three conditions must all hold before emergency access is used: privileged access through PIM is not available; there is an active incident, critical outage or legal duty that cannot wait; and at least two senior administrators know. Then: take only the action needed, end within four hours, review within 24 hours, and replace or re-secure the credential.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch06-break-glass-test</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/06-who-decides-access.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">An emergency change in four steps. During an incident, an administrator changes a policy in the portal under PIM with a ticket number. Within hours the monitor reports it as drift, until someone closes it. Within one business day it goes back to the repository through a pull request reviewed by a second person. At the next run the drift closes because the tenant and the repository match again.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch10-emergency-change</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:used-in>

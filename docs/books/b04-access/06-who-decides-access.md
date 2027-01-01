@@ -34,6 +34,8 @@ NIST SP 800-53 asks organizations to identify the duties that must be separated 
 2. **Executors don't approve.** The help desk, cloud services and automation make changes only against an approved, assigned ticket, and have no approval authority of their own.
 3. **Nobody approves their own access.** A request from an approver for access to their own application goes to the next level up.
 
+![The approver decides, the ticket carries the decision, and the executor makes the change.](../../images/diagrams/b04-access/art/ch06-ticket-between.png){#fig-ch06-ticket-between fig-alt="The approver decides: an application owner, business approver or the governance office, who never makes the change. The ticket carries the decision: who approved and what exactly, assigned to the executor. The executor does: the help desk, cloud services or automation, who never approve. A request for access to your own app goes to the next level up, because nobody approves their own access."}
+
 The rules matter because Entra ID doesn't enforce them. As the next section shows, the roles that execute application changes can also grant consent and act as applications, so separation of duties has to be designed into the role assignments and the ticket flow, not assumed from the role names.
 
 ## The roles
@@ -124,6 +126,8 @@ Every enterprise application gets a risk tier from the IGO before anyone is give
 | Alerting | Every permission change | Consent grants | Standard audit log |
 
 An app qualifies for R1 if it meets any one R1 criterion, and for R3 only if it meets all the R3 criteria. Reclassification happens whenever the app's scopes, data, operator or owner change, or after a security incident involving it. Moving an app down a tier needs the IGO's documented approval. The tiers and every value in the table are the program's design; the permission names are Microsoft Graph's.
+
+![The order of questions that sets an application's risk tier.](../../images/diagrams/b04-access/art/ch06-tier-test.png){#fig-ch06-tier-test fig-alt="Four questions that set an application's risk tier; stop at the first yes. Not classified yet: R1, until the governance office decides. Any one R1 sign, such as an application permission or no owner: R1. Every R3 sign, such as sign-in scopes only and one small team: R3. Anything else: R2, moderate risk."}
 
 ## The enterprise-application approval model
 
@@ -255,6 +259,8 @@ Execution prefers automation. Most A0 to A2 tasks can run as connector actions i
 
 Before acting, an executor checks three things and puts the ticket on hold if any is missing: every stage of the approval chain shows approved; the task is in the executor's queue in an assigned state; and the ticket carries the approvers, requester, application, tier and the specific action. The executor then activates the needed role through PIM, makes the change, records the object IDs and audit log reference, and closes the ticket within an hour of the change.
 
+![The three checks an executor makes, and the steps that follow.](../../images/diagrams/b04-access/art/ch06-executor-checks.png){#fig-ch06-executor-checks fig-alt="Before acting, the executor checks three things: every stage of the chain is approved, the ticket is assigned in the executor's queue, and the ticket is complete with the app, tier and exact action. If one is missing, the ticket goes on hold. Then, in order: activate the role in PIM, make the change, record the object IDs, and close within an hour."}
+
 ## Ownership changes and orphaned apps
 
 An owner who leaves or changes roles starts a transfer at least ten business days before the change. The business approver nominates a successor, the IGO approves, the help desk updates the registry and, if the successor is a technical owner, the Owners list, and pending reviews and consent requests move to the successor, who completes an owner briefing within five business days.
@@ -265,6 +271,8 @@ An application is orphaned when it has no named owner in the registry or the Own
 2. The IGO takes interim ownership, and a ticket opens automatically.
 3. The IGO has 30 calendar days to assign an owner or start decommissioning.
 4. At day 31, access to the app is suspended, preferably by deactivating it so that it stops getting tokens but keeps its configuration ([Chapter 05](05-applications-and-workload-identities.md#two-objects-for-one-application)), and the business approver and CISO are told.[^c06-remove-access]
+
+![What happens to an application that has no owner.](../../images/diagrams/b04-access/art/ch06-orphaned-app.png){#fig-ch06-orphaned-app fig-alt="What happens to an app without an owner. Day 0: it is treated as high risk, tier R1, the governance office takes interim ownership and a ticket opens by itself. By day 30: a new owner is assigned or decommissioning starts. Day 31: the app is suspended, preferably deactivated so it gets no more tokens but keeps its configuration, and the business approver and CISO are told."}
 
 A weekly automated check for apps with fewer than two owners feeds this policy; the inventory script at the end of [Chapter 05](05-applications-and-workload-identities.md#a-read-only-inventory-to-start-from) is one way to start it.
 
@@ -301,6 +309,8 @@ Break-glass access is the one place where the normal chain is suspended, so the 
 | 5 | Alert the IGO, CISO and security operations automatically on sign-in | Monitoring |
 | 6 | Review every action within 24 hours | IGO |
 | 7 | Replace or re-secure the credential after every use | Privileged Role Administrator |
+
+![The three conditions for using emergency access, and the limits once it's in use.](../../images/diagrams/b04-access/art/ch06-break-glass-test.png){#fig-ch06-break-glass-test fig-alt="Three conditions must all hold before emergency access is used: privileged access through PIM is not available; there is an active incident, critical outage or legal duty that cannot wait; and at least two senior administrators know. Then: take only the action needed, end within four hours, review within 24 hours, and replace or re-secure the credential."}
 
 Using break-glass for convenience or to beat an SLA is a policy violation. How the emergency accounts themselves are built, authenticated, excluded from Conditional Access and tested is in [Book 02, Chapter 09](../b02-identity/09-building-the-entra-target.md#emergency-access-accounts).
 

@@ -4,7 +4,8 @@
 <desc id="figure-desc">The four report-only results. Success: the user already met the policy and would notice nothing. User action required: the user would have been prompted for MFA or terms of use. Failure: the user would have been stopped; this is what a block looks like. Not applied: the policy did not match, for example because the user is excluded.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch03-report-only-results</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/03-the-conditional-access-model.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Workload identity federation in four steps. A workload runs elsewhere, such as in GitHub Actions, Kubernetes or Google Cloud. Its own platform vouches for it by issuing a token that names the workload. Microsoft Entra ID checks the issuer, subject and audience. The result is an access token for the app or managed identity. You are trusting the issuer: anything it vouches for under that subject gets in, so the owner and the governance office approve each federated credential.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch05-federation</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:used-in>

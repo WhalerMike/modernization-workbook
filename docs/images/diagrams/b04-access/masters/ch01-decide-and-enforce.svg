@@ -4,7 +4,8 @@
 <desc id="figure-desc">The workbook&#x27;s reading of NIST SP 800-207 in Microsoft Entra ID, left to right. Signals: user and group, device and location, application, and risk. Policy engine: Conditional Access weighs every signal against policy and decides. Policy administrator: token issuance issues the token the decision allows, or refuses. Enforcement points: applications and gateways accept only tokens that Entra ID issued.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch01-decide-and-enforce</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:used-in>

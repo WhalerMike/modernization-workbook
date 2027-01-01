@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three ways to be outside a policy. Permanent: the emergency access group is out of policies that block or restrict sign-in, and is the only permanent exclusion. Temporary: a governed group, never a named user, with an owner, a reason, an expiry and a review. Accidental: a user with an empty attribute misses the dynamic group and nobody approved it; the fix is to include all users and exclude narrowly.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch03-exclusions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/03-the-conditional-access-model.md</fmw:used-in>

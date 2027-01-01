@@ -4,7 +4,8 @@
 <desc id="figure-desc">A Conditional Access policy as an if-then statement. If: who, meaning users, groups, roles or workloads; what, meaning apps, user actions or authentication contexts; where, meaning named locations and countries; and how, meaning risk, platform, client and device filter. Then: block, which stops the sign-in; grant, which allows it if the requirements are met; and session, which limits what happens next. Every part on the left must match.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch03-if-then</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/03-the-conditional-access-model.md</fmw:used-in>

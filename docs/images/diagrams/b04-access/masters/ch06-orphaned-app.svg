@@ -4,7 +4,8 @@
 <desc id="figure-desc">What happens to an app without an owner. Day 0: it is treated as high risk, tier R1, the governance office takes interim ownership and a ticket opens by itself. By day 30: a new owner is assigned or decommissioning starts. Day 31: the app is suspended, preferably deactivated so it gets no more tokens but keeps its configuration, and the business approver and CISO are told.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch06-orphaned-app</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/06-who-decides-access.md</fmw:used-in>
