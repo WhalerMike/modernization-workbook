@@ -28,7 +28,7 @@ The standard-attribute layer: why OPM's data standards, not vendor fields, are t
 
 The schema below names Oracle fields because Oracle Fusion Cloud HCM is the Core HCM platform. But the durable contract is one level up: **OPM's standard personnel data.** Every agency on the platform records the same data elements with the same codes and meanings, defined by OPM's data standards (formerly published as the *Guide to Data Standards*, now maintained in OPM's online metadata repository),[^c06-opm-gds][^c06-ehri] and every personnel action carries a nature-of-action code from the same standards (Chapter 08).[^c06-gppa] For federal employees, mapping identity to the standard rather than to vendor fields means one crosswalk serves every employee population, survives the next vendor change, and can be reused by any agency on the platform. The standard stops at federal employees, though; contractors and vendors are covered in the next section.
 
-![The standard-attribute layer: OPM standard data elements are the contract; one governed crosswalk maps them into the canonical model; Entra ID and Active Directory receive coded projections.](../../images/diagrams/b03-hr-identity/svg/ch06-standard-attribute-layer.svg){fig-alt="Three boxes left to right. Amber, OPM data standards, standard elements: agency or subelement; personnel office identifier; duty station; occupational series, pay plan, grade; supervisory status; tenure, appointment, work schedule; nature of action plus effective date; a footnote says Core HCM fields implement the standard and are not the contract. Arrow labelled one governed crosswalk to a blue canonical model box: enterprise person key; organization and location codes; position category; worker type and status; lifecycle event. Arrow to a green Entra ID and AD box: native attributes first; coded extension attributes; hire and leave dates; manager relationship. Below the standard elements, a violet box, not in HRIT: contractors and vendors, from three sources: the Core HCM contingent worker, PIV enrollment and sponsorship, and the contractor suitability register; a footnote says one authority per fact, with a federal sponsor accountable. It joins the canonical model by a dashed arrow labelled own sources."}
+![The standard-attribute layer: OPM standard data elements are the contract; one governed crosswalk maps them into the canonical model; Entra ID and Active Directory receive coded projections.](../../images/diagrams/b03-hr-identity/art/ch06-standard-attribute-layer.png){fig-alt="OPM data standards are the contract. Their standard elements are agency or subelement, personnel office identifier, duty station, occupational series, pay plan and grade, supervisory status, tenure, appointment and work schedule, and nature of action with its effective date. Core HCM fields implement the standard and are not the contract. One governed crosswalk maps them into the agency-owned canonical model: enterprise person key, organization and location codes, position category, worker type and status, and lifecycle event. Entra ID and Active Directory receive native attributes first, coded extension attributes, hire and leave dates, and the manager relationship. Contractors and vendors are not in HRIT and join the model from their own sources: the Core HCM contingent worker, PIV enrollment and sponsorship, and the contractor suitability register, with one authority per fact and a federal sponsor accountable."}
 
 | OPM standard data element | Identity use | Lands as (crosswalk below) |
 |---|---|---|
@@ -86,6 +86,8 @@ No single option is complete. The contingent worker record has no contract or ve
 
 A contractor's access ends at the **earliest** of: the contract end date passing; suitability withdrawn; the PIV card terminated or expired (a reissue doesn't end access); the sponsor leaving with no one taking over within a short grace period (for example 14 days); or the sponsor missing a periodic recertification (for example every 180 days). The last two close the gap that free-text sponsor fields leave open, because the sponsor is a live reference into HR, not a name on a form. Reconcile in both directions: a badge with no contractor record, and a contractor record that should hold a badge but has none, are both drift findings (Chapter 11).
 
+![A contractor's access ends at whichever end condition comes first.](../../images/diagrams/b03-hr-identity/art/ch06-earliest-end.png){#fig-ch06-earliest-end fig-alt="Five end conditions for a contractor's access: the contract end date passes; suitability is withdrawn; the PIV card is terminated or expires, though a reissue does not count; the sponsor leaves and no one takes over within a short grace period, for example 14 days; or the sponsor misses a periodic recertification, for example every 180 days. Access ends at the earliest of them."}
+
 ### Before a register becomes an authority
 
 Settle six things with the register's owner first. The first two decide whether it can be the leaver signal at all.
@@ -111,6 +113,8 @@ Settle six things with the register's owner first. The first two decide whether 
 4. **Use the same carrier in both landing zones.** `extensionAttribute1`–`15` exist in on-premises AD and in Entra ID. For synced users, AD is the source and the Entra values are read-only; for cloud-only users they can be set when the user is created or updated.[^c06-onprem-ext] A rule written against `user.extensionAttribute10` works the same for a hybrid user and a cloud-mastered one, which matters during the years of coexistence.
 5. **Don't build an organizational hierarchy into attributes.** The reporting line is the `manager` relationship; organizational placement is `department`, `employeeOrgData` and one organization code. There's no encoded path, tree or composite key to maintain. Where a rule needs division or cost center, the program attribute map gives each one a flat code that mirrors its `employeeOrgData` value, not a path.
 
+![Put the code in the access rule; a retyped name breaks it, a code doesn't.](../../images/diagrams/b03-hr-identity/art/ch06-codes-not-names.png){#fig-ch06-codes-not-names fig-alt="An access rule that looks for a department name breaks when the name is typed a different way: Finance Ledger, Fin. Ledger and Financial Ledger Office are the same office, and the rule matches only one. A rule that looks for the organization code FIN-LED keeps working, because the code changes only when the business fact changes."}
+
 ### The attribute stores
 
 Entra ID gives a value five places to live, and they differ in who can write them and what can read them. The order below is the order to reach for them.
@@ -126,6 +130,8 @@ Entra ID gives a value five places to live, and they differ in who can write the
 : Where an attribute can live in Entra ID {.striped .hover}
 
 That is why the program mirrors values into extension slots. `employeeType` and `employeeOrgData` already hold the worker type, division and cost center, but no rule can read them, so the program attribute map copies each one as a code into a slot a rule can read (slots 5, 6 and 11 below). The workbook recommends extension attributes over directory extensions for the reason in design rule 4: the same slot exists in AD and in Entra ID, so one rule works in both landing zones. Custom security attributes are for sensitive values no rule needs, because anyone who can read a user can read its extension attributes.[^c06-csa] The guide's [attributes section](../guides/attribute-driven-migration.md#attributes) compares each store with Active Directory, attribute by attribute.
+
+![A rule can't read employeeType, so a coded copy goes in a slot it can read.](../../images/diagrams/b03-hr-identity/art/ch06-coded-copy.png){#fig-ch06-coded-copy fig-alt="The worker type lives in the native property employeeType, which a dynamic membership rule cannot read. The program copies it as a code, such as EMP or CTR, into extensionAttribute11, which a rule can read. Division and cost center work the same way, in slots 6 and 5."}
 
 ## The schema
 
@@ -197,6 +203,8 @@ Device objects have their own fifteen extension attributes. They are mastered in
 
 A privileged access workstation carries `PAW` in slot 12 and `Tier0` in slot 11.
 
+![Slot 11 on a user and slot 11 on a device mean different things.](../../images/diagrams/b03-hr-identity/art/ch06-same-slot-two-objects.png){#fig-ch06-same-slot-two-objects fig-alt="The same slot numbers mean different things on a user and on a device. Slot 1 is the job code on a user and the region on a device. Slot 3 is the leave date on a user and the department or function on a device. Slot 11 is the worker type code on a user and the security tier on a device. Slot 12 is the position category on a user and the device role on a device. HR provisioning writes the user slots named here; device provisioning writes the device slots."}
+
 ## Writers
 
 A dynamic membership rule moves the access decision to whoever can write the attribute it reads. Microsoft's guidance is to check write permissions for every attribute a rule uses, in Entra ID and in any source directory, and to restrict self-service write access to attributes used in security-sensitive groups.[^c06-dyn-rules] For this schema that means:
@@ -205,6 +213,8 @@ A dynamic membership rule moves the access decision to whoever can write the att
 - Slots 7, 9 and 15 in the program attribute map aren't HR fields. Their writers are the ones the map names, and the same rule holds: one writer per slot.
 - Remove help-desk, self-service and Exchange-admin write paths to every slot in the program attribute map, starting with `extensionAttribute10`–`12` and the two date carriers. In AD, review the ACLs on the target OUs; in Exchange, the custom-attribute cmdlets are a write path.
 - Any write by another principal is a drift event (Chapter 11).
+
+![Whoever can write the attribute can grant the access.](../../images/diagrams/b03-hr-identity/art/ch06-who-can-write.png){#fig-ch06-who-can-write fig-alt="One approved writer, the provisioning service, sets the attribute; the rule reads it and grants access. Three other paths could write the same attribute and must be closed: help desk edits, self-service, and Exchange administration, whose custom-attribute commands write the same slots. Any write by another account is a drift event."}
 
 ## How other pages use this schema
 

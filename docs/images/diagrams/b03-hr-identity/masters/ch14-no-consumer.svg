@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="672" viewBox="0 0 1536 672" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Nobody reads it? It does not move.</title>
+<desc id="figure-desc">Three attributes at the gate. The organization code is read by access rules, so it moves. The leave date is read by the leaver workflow, so it moves. An attribute that no rule, workflow or required field reads does not move, and one whose last reader is retired is removed from the mapping.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch14-no-consumer</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/14-privacy-for-workforce-identity.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/14-privacy-for-workforce-identity.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="672" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Nobody Reads It? It Does Not Move.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Every attribute needs a named reader.</text>
+</g>
+<g id="column-heads" data-name="column-heads">
+<text x="138" y="156" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#5b6f8c">Attribute</text>
+<text x="640" y="156" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#5b6f8c">Who reads it</text>
+<text x="1120" y="156" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#5b6f8c">So</text>
+</g>
+<g id="organization-code" data-name="organization-code">
+<rect x="35" y="172" width="1466" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="171.5" width="1464" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="170" width="1464" height="104" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(52.51 186.51) scale(1.47875)" fill="url(#ci-green)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="138" y="231.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Organization code</text>
+<text x="640" y="230.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Access rules</text>
+<text x="1120" y="230.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#0a7a4b">It moves</text>
+</g>
+<g id="leave-date" data-name="leave-date">
+<rect x="35" y="290" width="1466" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="289.5" width="1464" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="288" width="1464" height="104" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(52.51 304.51) scale(1.47875)" fill="url(#ci-green)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="138" y="349.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Leave date</text>
+<text x="640" y="348.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">The leaver workflow</text>
+<text x="1120" y="348.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#0a7a4b">It moves</text>
+</g>
+<g id="something-we-might-need" data-name="something-we-might-need">
+<rect x="35" y="408" width="1466" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="407.5" width="1464" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="406" width="1464" height="104" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(52.51 422.51) scale(1.47875)" fill="url(#ci-red)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="138" y="467.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Something "we might need"</text>
+<text x="640" y="466.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Nobody</text>
+<text x="1120" y="466.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#c81e1e">It stays in HR</text>
+</g>
+<g id="last-reader-gone" data-name="last-reader-gone">
+<rect x="35" y="536" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="535.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="534" width="1464" height="110" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(49.412 546.41) scale(1.77450)" fill="url(#ci-orange)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="146" y="579.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Last reader gone?</text>
+<text x="146" y="615.51" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Take the attribute out of the mapping</text>
+</g>
+</svg>

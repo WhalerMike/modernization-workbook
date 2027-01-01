@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="700" viewBox="0 0 1536 700" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Same number, different meaning</title>
+<desc id="figure-desc">The same slot numbers mean different things on a user and on a device. Slot 1 is the job code on a user and the region on a device. Slot 3 is the leave date on a user and the department or function on a device. Slot 11 is the worker type code on a user and the security tier on a device. Slot 12 is the position category on a user and the device role on a device. HR provisioning writes the user slots named here; device provisioning writes the device slots.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch06-same-slot-two-objects</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient></defs>
+<rect id="background" width="1536" height="700" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Same Number, Different Meaning</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">User slots and device slots are two separate sets.</text>
+</g>
+<g id="on-a-user-written-from-hr" data-name="on-a-user-written-from-hr">
+<rect x="30" y="134" width="724" height="538.396" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">On a user, written from HR</text>
+</g>
+<g id="slot-1" data-name="slot-1">
+<rect x="53" y="192" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="676" height="105.099" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(74 211.549) scale(1.29167)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="154" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Slot 1</text>
+<text x="154" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Job code</text>
+</g>
+<g id="slot-3" data-name="slot-3">
+<rect x="53" y="311.099" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="310.599" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="309.099" width="676" height="105.099" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(74 330.649) scale(1.29167)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="154" y="352.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Slot 3</text>
+<text x="154" y="387.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Leave date</text>
+</g>
+<g id="slot-11" data-name="slot-11">
+<rect x="53" y="430.198" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="429.698" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="428.198" width="676" height="105.099" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-3" data-fmw-original="fmw:color:person" transform="translate(74 449.747) scale(1.29167)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="154" y="471.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Slot 11</text>
+<text x="154" y="506.39" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Worker type code</text>
+</g>
+<g id="slot-12" data-name="slot-12">
+<rect x="53" y="549.297" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="548.797" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="547.297" width="676" height="105.099" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-4" data-fmw-original="fmw:color:person" transform="translate(74 568.846) scale(1.29167)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="154" y="590.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Slot 12</text>
+<text x="154" y="625.49" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Position category</text>
+</g>
+<g id="on-a-device-written-by-device-provisioning" data-name="on-a-device-written-by-device-provisioning">
+<rect x="782" y="134" width="724" height="538.396" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="806" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">On a device, written by device provisioning</text>
+</g>
+<g id="slot-1-2" data-name="slot-1-2">
+<rect x="805" y="192" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="806" y="191.5" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="806" y="190" width="676" height="105.099" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(826 211.549) scale(1.29167)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-purple)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#4a14c6"/></g>
+<text x="906" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Slot 1</text>
+<text x="906" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Region</text>
+</g>
+<g id="slot-3-2" data-name="slot-3-2">
+<rect x="805" y="311.099" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="806" y="310.599" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="806" y="309.099" width="676" height="105.099" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-laptop-2" data-fmw-original="fmw:color:laptop" transform="translate(826 330.649) scale(1.29167)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-purple)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#4a14c6"/></g>
+<text x="906" y="352.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Slot 3</text>
+<text x="906" y="387.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Department or function</text>
+</g>
+<g id="slot-11-2" data-name="slot-11-2">
+<rect x="805" y="430.198" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="806" y="429.698" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="806" y="428.198" width="676" height="105.099" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-laptop-3" data-fmw-original="fmw:color:laptop" transform="translate(826 449.747) scale(1.29167)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-purple)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#4a14c6"/></g>
+<text x="906" y="471.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Slot 11</text>
+<text x="906" y="506.39" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Security tier</text>
+</g>
+<g id="slot-12-2" data-name="slot-12-2">
+<rect x="805" y="549.297" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="806" y="548.797" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="806" y="547.297" width="676" height="105.099" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-laptop-4" data-fmw-original="fmw:color:laptop" transform="translate(826 568.846) scale(1.29167)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-purple)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#4a14c6"/></g>
+<text x="906" y="590.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Slot 12</text>
+<text x="906" y="625.49" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Device role</text>
+</g>
+</svg>

@@ -39,13 +39,15 @@ An event-driven lifecycle is also a measured one: every interval from event to a
 
 None of these numbers exists in a ticket-driven estate, because the events they measure aren't recorded as events. Two inputs shape the leaver metrics and belong in their definitions. The Lifecycle Workflows schedule interval (Chapter 08), which is three hours by default and can be set from 1 to 24 hours,[^c11-lcw-schedule] shapes both the separation-to-block and the separation-to-revocation interval. The CRL publication interval of the PIV issuing CA (Chapter 09) shapes the separation-to-revocation interval only, because the block doesn't wait on the CRL.
 
+![Two clocks start at separation: one stops at the block, the other at the last revocation.](../../images/diagrams/b03-hr-identity/art/ch11-two-clocks.png){#fig-ch11-two-clocks fig-alt="Two intervals start at the HR effective date and time. The separation-to-block interval stops when the account is disabled and sessions are revoked; the workflow schedule, three hours by default, affects it. The separation-to-revocation interval stops at the last confirmed revocation of cards, devices and access; the workflow schedule and the certificate revocation list both affect it. The first is evidence for PS-4a and the second for PS-4b."}
+
 These metrics are also what CA-7 asks for. Continuous monitoring requires the organization to establish system-level metrics, the frequencies for monitoring them and for assessing control effectiveness, and the response actions and reporting that follow.[^c11-nist-80053] The six metrics above are candidates for those system-level metrics; choosing them, and their thresholds, is the agency's decision.
 
 ## Drift between HR and the directory
 
 Drift is any difference between what the HR record says and what the directory holds. Each class has a detection signal and a default severity:
 
-![Drift and evidence: a scheduled comparison of the HR record with the directories finds each drift class; findings are closed at the right end, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/svg/ch11-drift-evidence-loop.svg){#fig-ch11-drift-evidence-loop fig-alt="An amber HR record box (what should be true) and a blue directories and apps box (what is true) both feed a violet scheduled comparison box (missing, stale, orphan, attribute, write and credential drift). It feeds a green close-at-the-right-end box (fix the record or the rule, never the copy). Dashed lines from both go to a grey evidence box (provenance, workflow runs, findings, metrics)."}
+![Drift and evidence: a scheduled comparison of the HR record with the directories finds each drift class; findings are closed at the right end, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/art/ch11-drift-evidence-loop.png){#fig-ch11-drift-evidence-loop fig-alt="The HR record says what should be true. The directories and applications show what is true. A scheduled comparison of the two finds missing, stale, orphan, attribute, write and credential drift. Each finding is closed at the right end: fix the record or the rule, never the copy. The comparison and the fix both leave evidence: provenance, workflow runs, findings and metrics."}
 
 | Drift class | Example | Detection signal | Severity |
 |---|---|---|---|
@@ -64,6 +66,8 @@ Drift is any difference between what the HR record says and what the directory h
 
 The severities are this program's defaults, not an external standard. The provisioning logs are the first source for most of these: the API client already reads them for each record's result (Chapter 05). The rest are joins between the HR extract, the directory and the CMS, on the one identifier they share. Microsoft Entra ID Governance also offers Account Discovery, which finds existing accounts in a target application and identifies which have matching Entra accounts and which are orphans;[^c11-gov-licensing] it extends the orphan class past the directory.
 
+![Missing, stale and orphan are three different mismatches.](../../images/diagrams/b03-hr-identity/art/ch11-three-mismatches.png){#fig-ch11-three-mismatches fig-alt="Three high-severity differences between HR and the directory. Missing: HR has a worker and there is no account. Stale: HR says the person has separated and the account is still enabled. Orphan: there is an enabled account and HR has no record at all. Each has its own query on the employee ID."}
+
 In the first month of a new pipeline, expect a burst of high-severity findings: leavers the manual process hadn't caught up with, and orphan accounts that years of ticket-driven account creation left behind and the HR-driven pipeline can now see. That burst is the measurement working, not the pipeline failing.
 
 ## The evidence each event leaves
@@ -79,6 +83,8 @@ In the first month of a new pipeline, expect a burst of high-severity findings: 
 : Evidence by event {.striped .hover}
 
 Keep the evidence outside the directory, in the agency's log store, for the retention period the records schedule sets: the account itself is disposed of under the account-disposition rule (Chapter 08), and the evidence has to outlive it. Entra ID's own retention is far shorter than any federal records schedule, and it isn't retroactive: data that expired before it was exported can't be recovered.[^c11-retention] Route the audit, sign-in and provisioning logs to Azure Monitor, a storage account or the agency's SIEM from the first day of the pilot,[^c11-retention][^c11-prov-logs] and export entitlement-management audit events the same way.[^c11-em-logs]
+
+![Entra ID keeps provisioning logs for 30 days at most, so export them from day one.](../../images/diagrams/b03-hr-identity/art/ch11-thirty-day-window.png){#fig-ch11-thirty-day-window fig-alt="Entra ID keeps provisioning logs for 30 days with a premium edition and 7 days with the free one, and the window slides forward every day. What expired before it was exported can't be recovered. An agency log store that receives the logs from the first day of the pilot keeps everything for the period the records schedule sets."}
 
 That retention is AU-11, which requires audit records to be kept for an organization-defined period to support after-the-fact investigations and records requirements; the unauthorized-write signal in the drift table supports the review of audit records for inappropriate or unusual activity that AU-6 requires.[^c11-nist-80053]
 

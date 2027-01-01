@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="706" viewBox="0 0 1536 706" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Stop when it is too big</title>
+<desc id="figure-desc">Two cycles reach the same check. A normal cycle, with a typical number of changes, goes through. A cycle far larger than normal, for example a reorganization file loaded twice, is held for a person to confirm. The pause switch belongs to an operator role, not to the middleware.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/appb-large-change-hold</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/appendix-b-security-and-privacy.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/appendix-b-security-and-privacy.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="706" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Stop When It Is Too Big</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A normal day passes. A strange one waits.</text>
+</g>
+<g id="a-normal-cycle" data-name="a-normal-cycle">
+<rect x="30" y="134" width="1476" height="181.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">A normal cycle</text>
+</g>
+<g id="the-usual-changes" data-name="the-usual-changes">
+<rect x="53" y="192" width="447.333" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="445.333" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="445.333" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(74 211.549) scale(1.29167)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="154" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">The usual changes</text>
+<text x="154" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Hires, moves and leavers</text>
+</g>
+<g id="size-check" data-name="size-check">
+<rect x="544.333" y="192" width="447.333" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="545.333" y="191.5" width="445.333" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="545.333" y="190" width="445.333" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-gauge-32-filled-1" data-fmw-icon="fluent/gauge_32_filled.svg" data-fmw-icon-sha256="044886688ca02910fd24041c99b2bae0419c929b03a4387307c97ece5d5592ab" transform="translate(559.66 205.88) scale(2.29206)" fill="url(#ci-green)"><path d="M2 16a14 14 0 1 1 28 0 14 14 0 0 1-28 0m15.56-7.85a1 1 0 1 0 .39-1.96 10 10 0 0 0-7.1 1.24A10 10 0 0 0 7.7 21.59a1 1 0 1 0 1.66-1.12 8 8 0 0 1 8.2-12.32m5.68 2.4a1 1 0 0 0-.35 1.37 8 8 0 0 1-.24 8.54 1 1 0 1 0 1.66 1.11 10 10 0 0 0 .3-10.66 1 1 0 0 0-1.37-.36m-2.25-2.5-1.05.85a336 336 0 0 0-5.78 4.72q-.3.25-.56.54a2.46 2.46 0 0 0 3.75 3.2q.23-.3.44-.64.27-.43.63-1.04a205 205 0 0 0 3.13-5.4l.49-.86.18-.32a.82.82 0 0 0-1.23-1.05"/></g>
+<text x="645.333" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Size check</text>
+<text x="645.333" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">In the normal range</text>
+</g>
+<g id="applied" data-name="applied">
+<rect x="1035.67" y="192" width="447.333" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036.67" y="191.5" width="445.333" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036.67" y="190" width="445.333" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1051 205.88) scale(1.52804)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1136.67" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Applied</text>
+<text x="1136.67" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">No one has to look</text>
+</g>
+<g id="a-strange-cycle" data-name="a-strange-cycle">
+<rect x="30" y="337.099" width="1476" height="209.349" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="375.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">A strange cycle</text>
+</g>
+<g id="far-more-than-usual" data-name="far-more-than-usual">
+<rect x="53" y="395.099" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="394.599" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="393.099" width="445.333" height="133.349" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-document-multiple-24-filled-1" data-fmw-icon="fluent/document_multiple_24_filled.svg" data-fmw-icon-sha256="cb4dafca156529ff446499760079c3774a93e2cdd1e4b8bc4f6b4971c960caf7" transform="translate(68.327 423.1) scale(3.05608)" fill="url(#ci-red)"><path d="M4 4.25C4 3.01 5 2 6.25 2h4.25v4.75C10.5 7.99 11.51 9 12.75 9h4.75v8.25c0 1.24-1 2.25-2.25 2.25h-9c-1.24 0-2.25-1-2.25-2.25z"/><path d="M12 6.75V2.47l.22.19 4.62 4.62.2.22h-4.29a.75.75 0 0 1-.75-.75"/><path d="M8.75 22c-.98 0-1.81-.63-2.12-1.5h8.62c1.8 0 3.25-1.46 3.25-3.25V8.94l.84.84c.42.42.66 1 .66 1.59v5.88A4.75 4.75 0 0 1 15.25 22z"/></g>
+<text x="154" y="436.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Far more than usual</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="154" y="471.29" font-weight="400" fill="#1f2a44">A file loaded twice, or a</tspan><tspan x="154" y="499.54" font-weight="400" fill="#1f2a44">bad mapping</tspan></text>
+</g>
+<g id="size-check-2" data-name="size-check-2">
+<rect x="544.333" y="395.099" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="545.333" y="394.599" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="545.333" y="393.099" width="445.333" height="133.349" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-gauge-32-filled-2" data-fmw-icon="fluent/gauge_32_filled.svg" data-fmw-icon-sha256="044886688ca02910fd24041c99b2bae0419c929b03a4387307c97ece5d5592ab" transform="translate(559.66 407.43) scale(2.29206)" fill="url(#ci-red)"><path d="M2 16a14 14 0 1 1 28 0 14 14 0 0 1-28 0m15.56-7.85a1 1 0 1 0 .39-1.96 10 10 0 0 0-7.1 1.24A10 10 0 0 0 7.7 21.59a1 1 0 1 0 1.66-1.12 8 8 0 0 1 8.2-12.32m5.68 2.4a1 1 0 0 0-.35 1.37 8 8 0 0 1-.24 8.54 1 1 0 1 0 1.66 1.11 10 10 0 0 0 .3-10.66 1 1 0 0 0-1.37-.36m-2.25-2.5-1.05.85a336 336 0 0 0-5.78 4.72q-.3.25-.56.54a2.46 2.46 0 0 0 3.75 3.2q.23-.3.44-.64.27-.43.63-1.04a205 205 0 0 0 3.13-5.4l.49-.86.18-.32a.82.82 0 0 0-1.23-1.05"/></g>
+<text x="645.333" y="437.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Size check</text>
+<text x="645.333" y="472.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Too big</text>
+</g>
+<g id="held" data-name="held">
+<rect x="1035.67" y="395.099" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036.67" y="394.599" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036.67" y="393.099" width="445.333" height="133.349" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(1056.67 413.099) scale(1.29167)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="1136.67" y="437.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Held</text>
+<text x="1136.67" y="472.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">A person confirms it first</text>
+</g>
+<g id="the-pause-belongs-to-an-operator" data-name="the-pause-belongs-to-an-operator">
+<rect x="35" y="570.448" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="569.948" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="568.448" width="1464" height="110" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(49.412 580.86) scale(2.66175)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="146" y="613.63" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">The pause belongs to an operator</text>
+<text x="146" y="649.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">The middleware does not hold that permission</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M502.333 242.549L528.583 242.549" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M526.083 231.716L542.333 242.549L526.083 253.383Z" fill="#0a7a4b"/>
+<path d="M993.667 242.549L1019.92 242.549" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1017.42 231.716L1033.67 242.549L1017.42 253.383Z" fill="#0a7a4b"/>
+<path d="M502.333 459.774L528.583 459.774" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M526.083 448.94L542.333 459.774L526.083 470.607Z" fill="#c81e1e"/>
+<path d="M993.667 459.774L1019.92 459.774" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1017.42 448.94L1033.67 459.774L1017.42 470.607Z" fill="#c81e1e"/>
+</g>
+</svg>

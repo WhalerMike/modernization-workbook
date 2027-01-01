@@ -39,7 +39,7 @@ Furlough, leave without pay, suspension and similar nonpay or nonduty statuses (
 
 When two personnel actions for one person land in the same processing cycle, order them by effective date and then apply these rules:
 
-![Event precedence: a separation wins; a worker-type change is applied before a mover; nonpay status restricts but never disables as a leaver; corrections and cancellations re-derive from the corrected record.](../../images/diagrams/b03-hr-identity/svg/appa-event-precedence.svg){fig-alt="A vertical sequence of five boxes. Events for one person in one cycle, ordered by effective date, then by the rules below. Rule 1, red: separation present? The leaver wins; pending mover and conversion changes are dropped and logged. Rule 2, blue: worker type changed? Apply the conversion first, then evaluate the mover. Rule 3, amber: nonpay or nonduty status? Restrict; never disable as a leaver. Rule 4, violet: correction or cancellation? Re-derive from the corrected record; reverse with evidence."}
+![Event precedence: a separation wins; a worker-type change is applied before a mover; nonpay status restricts but never disables as a leaver; corrections and cancellations re-derive from the corrected record.](../../images/diagrams/b03-hr-identity/art/appa-event-precedence.png){fig-alt="Events for one person in one cycle are ordered by effective date and then by four rules. Rule 1, separation present: the leaver wins, and pending mover and conversion changes are dropped and logged. Rule 2, worker type changed: apply the conversion first, then evaluate the mover. Rule 3, nonpay or nonduty status: restrict, and never disable as a leaver. Rule 4, correction or cancellation: work it out again from the corrected record, and reverse with evidence."}
 
 ## Rescinded offers and cancellations
 
@@ -62,6 +62,8 @@ Records that fail validation, or actions that fail permanently, go to a quaranti
 
 This is the middleware's quarantine of failed *records*. Microsoft uses the same word for a state of the provisioning *job*: the job goes into quarantine on credential or configuration errors, when the mandatory notification email is empty, when accidental-deletion prevention trips, or when failures pass an escrow threshold; Microsoft emails a notification, incremental cycles slow to once a day, and a job left in quarantine for more than four weeks is disabled.[^aA-ms-quar][^aA-ms-config][^aA-ms-accdel] While the job is quarantined, no record moves, whatever this contract says. Each needs its own runbook: the record quarantine follows this contract; the job quarantine belongs to whoever operates the provisioning service, who restores the job and then has every record received in the meantime reconciled. Lifecycle Workflows uses the word a third way: a workflow whose scheduled run would exceed an execution limit is quarantined and doesn't run again until an administrator approves it ([Chapter 08](08-joiner-mover-leaver.md)).
 
+!["Quarantine" can mean a record, a job or a workflow, and each has its own way out.](../../images/diagrams/b03-hr-identity/art/appa-three-quarantines.png){#fig-appa-three-quarantines fig-alt="The word quarantine means three things. A record is held by the middleware because it failed validation; a person decides, and it goes back through the normal path. A provisioning job is held by Microsoft's service, for example on credential errors or too many deletions; whoever operates the service restores it, and after more than four weeks it is disabled. A workflow is held by Lifecycle Workflows because a run would exceed its limit; an administrator approves it."}
+
 ## Manager links
 
 The `manager` relationship carries approvals, reviews and org charts (Chapter 10) — entitlement management, for example, finds a requestor's approving manager from it[^aA-ap-approval] — so its integrity rules are explicit:
@@ -69,6 +71,8 @@ The `manager` relationship carries approvals, reviews and org charts (Chapter 10
 - an unresolved manager reference never blocks a joiner — the account is created and the link is resolved when the supervisor's record arrives;
 - a manager reference that points at a separated person is a finding;
 - when a supervisor separates, their direct reports are handed back to HR for reassignment. HR, not IT, writes the new supervisor.
+
+![When a supervisor leaves, HR reassigns the team; IT doesn't.](../../images/diagrams/b03-hr-identity/art/appa-manager-leaves.png){#fig-appa-manager-leaves fig-alt="A supervisor separates. Their direct reports now point at someone who has left, which is a finding. The reports are handed back to HR, which names the new supervisor. The pipeline carries the new link to the directory, and approvals and reviews have somewhere to go again. IT does not pick a name."}
 
 ## Contractor leavers {#contractor-leavers}
 
