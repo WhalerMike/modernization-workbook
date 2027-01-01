@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="630" viewBox="0 0 1536 630" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">While a domain controller remains</title>
+<desc id="figure-desc">Three panels for a domain controller that remains Tier 0. Harden: administer only from a privileged access workstation or secure host, no browser or internet, patch apart from other servers, and keep the built-in admin groups empty. Watch: advanced audit subcategories, auditpol to read the policy in effect, and investigate a single High event such as 4719. Plan: a compromised forest needs a known good backup, administration stays on cloud-only accounts, and retiring the forest is the end state.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch04-domain-controller-controls</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="630" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">While a Domain Controller Remains</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It stays Tier 0 until the day it is decommissioned.</text>
+</g>
+<g id="harden" data-name="harden">
+<rect x="35" y="136" width="452.67" height="469" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="450.67" height="467.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="450.67" height="466" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H476.67a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="261.33" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Harden</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(209.33 218) scale(2.17)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="261.33" y="353" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">Reduce the attack surface</text>
+<circle cx="63.75" cy="383.85" r="3.91" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="79.85" y="391.44" font-weight="400" fill="#1f2a44">Administer only from a PAW or</tspan><tspan x="79.85" y="421.34" font-weight="400" fill="#1f2a44">secure host</tspan></text>
+<circle cx="63.75" cy="454.23" r="3.91" fill="#1158dc"/>
+<text x="79.85" y="461.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No browser, no internet</text>
+<circle cx="63.75" cy="494.71" r="3.91" fill="#1158dc"/>
+<text x="79.85" y="502.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Patch apart from other servers</text>
+<circle cx="63.75" cy="535.19" r="3.91" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="79.85" y="542.78" font-weight="400" fill="#1f2a44">Keep the built-in admin groups</tspan><tspan x="79.85" y="572.68" font-weight="400" fill="#1f2a44">empty</tspan></text>
+</g>
+<g id="watch" data-name="watch">
+<rect x="541.67" y="136" width="452.67" height="469" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="542.67" y="135.5" width="450.67" height="467.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="542.67" y="134" width="450.67" height="466" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M542.67 200V144a10 10 0 0 1 10-10H983.33a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="768" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Watch</text>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(706.47 208.47) scale(2.56360)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="768" y="353" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">Look for signs of compromise</text>
+<circle cx="570.42" cy="383.85" r="3.91" fill="#6a35e0"/>
+<text x="586.52" y="391.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Advanced audit subcategories</text>
+<circle cx="570.42" cy="424.33" r="3.91" fill="#6a35e0"/>
+<text x="586.52" y="431.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">auditpol shows the policy in effect</text>
+<circle cx="570.42" cy="464.81" r="3.91" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="586.52" y="472.4" font-weight="400" fill="#1f2a44">Investigate one High event, such as</tspan><tspan x="586.52" y="502.3" font-weight="400" fill="#1f2a44">4719</tspan></text>
+</g>
+<g id="plan" data-name="plan">
+<rect x="1048.33" y="136" width="452.67" height="469" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1049.33" y="135.5" width="450.67" height="467.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1049.33" y="134" width="450.67" height="466" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1049.33 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="1274.67" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Plan</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1213.14 208.47) scale(2.56360)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1274.67" y="353" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#b01616" text-anchor="middle">Assume it can happen</text>
+<circle cx="1077.08" cy="383.85" r="3.91" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1093.18" y="391.44" font-weight="400" fill="#1f2a44">A compromised forest needs a</tspan><tspan x="1093.18" y="421.34" font-weight="400" fill="#1f2a44">known good backup</tspan></text>
+<circle cx="1077.08" cy="454.23" r="3.91" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1093.18" y="461.82" font-weight="400" fill="#1f2a44">Administration stays on cloud-only</tspan><tspan x="1093.18" y="491.72" font-weight="400" fill="#1f2a44">accounts</tspan></text>
+<circle cx="1077.08" cy="524.61" r="3.91" fill="#c81e1e"/>
+<text x="1093.18" y="532.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Retiring the forest is the end state</text>
+</g>
+</svg>

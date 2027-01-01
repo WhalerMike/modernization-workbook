@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="706" viewBox="0 0 1536 706" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The higher the risk, the longer the chain</title>
+<desc id="figure-desc">Approval chains by application risk tier. R3: one stage, the department owner, 7 days to decide; access expires in 365 days. R2: one stage, the application owner, 5 days to decide; access expires in 180 days. R1: two stages, the application owner and then the governance office, 5 days per stage; access expires in 90 days.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch09-approval-by-risk</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/09-access-governance.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/09-access-governance.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="706" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Higher the Risk, the Longer the Chain</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">And the sooner the access ends.</text>
+</g>
+<g id="r3" data-name="r3">
+<rect x="30" y="134" width="1476" height="162" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="96" y="232" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="700" fill="#076540" text-anchor="middle">R3</text>
+</g>
+<g id="department-owner-190-156" data-name="department-owner-190-156">
+<rect x="189" y="158" width="362" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="190" y="157.5" width="360" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="190" y="156" width="360" height="118" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(210 178) scale(1.42)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="296" y="190" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Stage 1</text>
+<text x="296" y="220" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Department owner</text>
+</g>
+<g id="r3-end" data-name="r3-end">
+<rect x="1079" y="158" width="404" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="157.5" width="402" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="156" width="402" height="118" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(1096.14 177.14) scale(1.57760)" fill="url(#ci-green)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1184" y="204" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Expires in 365 days</text>
+<text x="1184" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">7 days to decide</text>
+</g>
+<g id="r2" data-name="r2">
+<rect x="30" y="318" width="1476" height="162" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="96" y="416" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="700" fill="#a04a00" text-anchor="middle">R2</text>
+</g>
+<g id="application-owner-190-340" data-name="application-owner-190-340">
+<rect x="189" y="342" width="362" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="190" y="341.5" width="360" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="190" y="340" width="360" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(210 362) scale(1.42)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="296" y="374" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Stage 1</text>
+<text x="296" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Application owner</text>
+</g>
+<g id="r2-end" data-name="r2-end">
+<rect x="1079" y="342" width="404" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="341.5" width="402" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="340" width="402" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-2" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(1096.14 361.14) scale(1.57760)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1184" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Expires in 180 days</text>
+<text x="1184" y="424" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">5 days to decide</text>
+</g>
+<g id="r1" data-name="r1">
+<rect x="30" y="502" width="1476" height="162" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="96" y="600" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="700" fill="#b01616" text-anchor="middle">R1</text>
+</g>
+<g id="application-owner-190-524" data-name="application-owner-190-524">
+<rect x="189" y="526" width="362" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="190" y="525.5" width="360" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="190" y="524" width="360" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-person-3" data-fmw-original="fmw:color:person" transform="translate(210 546) scale(1.42)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-red)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-red)"/></g>
+<text x="296" y="558" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Stage 1</text>
+<text x="296" y="588" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Application owner</text>
+</g>
+<g id="governance-office-610-524" data-name="governance-office-610-524">
+<rect x="609" y="526" width="362" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="610" y="525.5" width="360" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="610" y="524" width="360" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(630 546) scale(1.42)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-red)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="716" y="558" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Stage 2</text>
+<text x="716" y="588" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Governance office</text>
+</g>
+<g id="r1-end" data-name="r1-end">
+<rect x="1079" y="526" width="404" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="525.5" width="402" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="524" width="402" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-3" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(1096.14 545.14) scale(1.57760)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1184" y="572" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Expires in 90 days</text>
+<text x="1184" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">5 days per stage</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M554 215L1059.1 215" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1056.5 202L1076 215L1056.5 228Z" fill="#0a7a4b"/>
+<path d="M554 399L1059.1 399" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1056.5 386L1076 399L1056.5 412Z" fill="#d96a10"/>
+<path d="M554 583L589.1 583" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M586.5 570L606 583L586.5 596Z" fill="#c81e1e"/>
+<path d="M974 583L1059.1 583" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1056.5 570L1076 583L1056.5 596Z" fill="#c81e1e"/>
+</g>
+</svg>

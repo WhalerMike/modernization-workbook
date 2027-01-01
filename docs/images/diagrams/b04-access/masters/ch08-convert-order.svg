@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="720" viewBox="0 0 1536 720" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Convert without stranding anyone</title>
+<desc id="figure-desc">Three steps in order: create the eligible assignment through the role-assignable group; prove it, by having the person activate the role once; and only then remove the active assignment. Repeat ring by ring: ring 0, read-only roles and the identity team&#x27;s own Tier 2 assignments; ring 1, other Tier 2 roles; ring 2, Tier 1 roles; ring 3, Tier 0 roles with Global Administrator last.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch08-convert-order</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/08-pim-self-request-with-approval.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/08-pim-self-request-with-approval.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="720" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Convert Without Stranding Anyone</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Remove the old access only after the new one works.</text>
+</g>
+<g id="first" data-name="first">
+<rect x="35" y="136" width="452.67" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="450.67" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="450.67" height="340" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H476.67a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="261.33" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">First</text>
+<g id="icon-fluent-person-add-48-filled-1" data-fmw-icon="fluent/person_add_48_filled.svg" data-fmw-icon-sha256="2427998c857fa7c390fc29ee550139b84f4eee5772ff5842e1683558a5c36909" transform="translate(196.26 207.92) scale(2.71150)" fill="url(#ci-blue)"><path d="M22 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M10.25 28A4.25 4.25 0 0 0 6 32.25V33c0 3.76 1.94 6.57 4.92 8.38C13.85 43.16 17.79 44 22 44q1.76 0 3.43-.2A12.95 12.95 0 0 1 24.04 28zM46 35a11 11 0 1 1-22 0 11 11 0 0 1 22 0m-10-7a1 1 0 1 0-2 0v6h-6a1 1 0 1 0 0 2h6v6a1 1 0 1 0 2 0v-6h6a1 1 0 1 0 0-2h-6z"/></g>
+<text x="261.33" y="360" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#0b3fb8" text-anchor="middle">Create eligible</text>
+<text x="261.33" y="398.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Through the role-assignable group</text>
+</g>
+<g id="then" data-name="then">
+<rect x="541.67" y="136" width="452.67" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="542.67" y="135.5" width="450.67" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="542.67" y="134" width="450.67" height="340" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M542.67 200V144a10 10 0 0 1 10-10H983.33a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="768" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Then</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(702.92 207.92) scale(2.71150)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="768" y="360" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">Prove it</text>
+<text x="768" y="398.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">The person activates the role once</text>
+</g>
+<g id="only-now" data-name="only-now">
+<rect x="1048.33" y="136" width="452.67" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1049.33" y="135.5" width="450.67" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1049.33" y="134" width="450.67" height="340" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1049.33 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1274.67" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Only now</text>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1209.59 207.92) scale(2.71150)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="1274.67" y="360" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">Remove active</text>
+<text x="1274.67" y="398.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">No standing access remains</text>
+</g>
+<g id="rings" data-name="rings">
+<rect x="30" y="510" width="1476" height="180" rx="13" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="54" y="550" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Repeat, ring by ring</text>
+</g>
+<g id="ring-0-read-only-own-tier-2" data-name="ring-0-read-only-own-tier-2">
+<rect x="53" y="572" width="338" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="571.5" width="336" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="570" width="336" height="96" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="222" y="627" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">0: read-only, own Tier 2</text>
+</g>
+<g id="ring-1-other-tier-2" data-name="ring-1-other-tier-2">
+<rect x="417" y="572" width="338" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="418" y="571.5" width="336" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="418" y="570" width="336" height="96" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="586" y="627" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">1: other Tier 2</text>
+</g>
+<g id="ring-2-tier-1" data-name="ring-2-tier-1">
+<rect x="781" y="572" width="338" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="782" y="571.5" width="336" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="782" y="570" width="336" height="96" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="950" y="627" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">2: Tier 1</text>
+</g>
+<g id="ring-3-tier-0-global-last" data-name="ring-3-tier-0-global-last">
+<rect x="1145" y="572" width="338" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1146" y="571.5" width="336" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1146" y="570" width="336" height="96" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="1314" y="627" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">3: Tier 0, Global last</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M490.67 304L520.47 304" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M517.6666666666667 290.0L538.6666666666667 304.0L517.6666666666667 318.0Z" fill="#5b6f8c"/>
+<path d="M997.33 304L1027.13 304" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1024.3333333333335 290.0L1045.3333333333335 304.0L1024.3333333333335 318.0Z" fill="#5b6f8c"/>
+<path d="M392 618L403 618" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M401.0 608L416 618L401.0 628Z" fill="#6a35e0"/>
+<path d="M756 618L767 618" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M765.0 608L780 618L765.0 628Z" fill="#6a35e0"/>
+<path d="M1120 618L1131 618" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1129.0 608L1144 618L1129.0 628Z" fill="#6a35e0"/>
+</g>
+</svg>
