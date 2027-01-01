@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="790" viewBox="0 0 1536 790" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What Azure Arc adds to a server</title>
+<desc id="figure-desc">Left to right. A gray card for the on-premises or other-cloud server running the Connected Machine agent, still domain joined until a separate decision. An arrow labeled outbound TCP 443 leads to a blue card for the Azure Arc machine resource, Microsoft.HybridCompute/machines, holding resource ID, tags, Azure RBAC and extensions. Below it, a blue card for the system-assigned managed identity in Microsoft Entra ID, connected by a dashed line. From the resource, three arrows lead to three cards on the right: a purple card, Govern, Azure Policy and machine configuration audit the security baseline; a green card, Patch, Azure Update Manager and Extended Security Updates; and a purple card, Protect and sign in, Defender for Servers onboards Defender for Endpoint, and the Entra ID sign-in extension on Windows Server 2025.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch09-arc-management-plane</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/09-servers-under-azure-arc.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/09-servers-under-azure-arc.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch09-arc-management-plane.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="790" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Azure Arc Adds to a Server</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One outbound connection gives it an Azure resource and an identity.</text>
+</g>
+<g id="server" data-name="server">
+<rect x="35" y="202" width="342" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="201.5" width="340" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="200" width="340" height="420" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 266V210a10 10 0 0 1 10-10H366a10 10 0 0 1 10 10V266Z" fill="url(#hSl)"/>
+<text x="206" y="242.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Server</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="207.68" cy="402.2" rx="47.04" ry="3.36" fill="#0b1a33" opacity=".16"/>
+<path d="M164 296L202.64 288.2V404L164 395Z" fill="url(#tw-side)"/><path d="M164 296L200.96 284L248 288.2V290.3H202.64Z" fill="#5a667a"/>
+<path d="M202.64 288.2H248V400.4L202.64 404Z" fill="url(#tw-front)"/><path d="M202.64 288.2V404" stroke="#7b889d" stroke-width="1.01"/>
+<rect x="207.18" y="296" width="36.29" height="8.16" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="208.63" y="302" width="33.38" height="1.32" rx="0.48" fill="url(#tw-led)"/>
+<rect x="207.18" y="305.84" width="36.29" height="8.16" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="208.63" y="311.84" width="33.38" height="1.32" rx="0.48" fill="url(#tw-led)"/>
+<rect x="207.18" y="315.68" width="36.29" height="8.16" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="208.63" y="321.68" width="33.38" height="1.32" rx="0.48" fill="url(#tw-led)"/>
+<rect x="207.18" y="325.52" width="36.29" height="8.16" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="208.63" y="331.52" width="33.38" height="1.32" rx="0.48" fill="url(#tw-led)"/>
+<rect x="207.18" y="335.36" width="36.29" height="8.16" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="208.63" y="341.36" width="33.38" height="1.32" rx="0.48" fill="url(#tw-led)"/>
+<rect x="207.18" y="347.6" width="36.29" height="39.6" rx="0.67" fill="#0a0e15" stroke="#323c4b" stroke-width="0.42"/>
+<rect x="208.99" y="349.76" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="353.06" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="356.36" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="359.66" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="362.96" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="366.26" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="369.56" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="372.86" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="376.16" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="379.46" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<rect x="208.99" y="382.76" width="32.66" height="1.08" rx="0.24" fill="#2b3442"/>
+<circle cx="225.32" cy="394.4" r="2.18" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.92"/></g>
+<text x="206" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">On-premises or other cloud</text>
+<circle cx="63.5" cy="463.9" r="3.74" fill="#5b6f8c"/>
+<text x="78.9" y="471.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Connected Machine agent</text>
+<circle cx="63.5" cy="502.62" r="3.74" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="509.88" font-weight="400" fill="#1f2a44">Still domain joined until a</tspan><tspan x="78.9" y="538.48" font-weight="400" fill="#1f2a44">separate decision</tspan></text>
+</g>
+<g id="arc-machine-resource" data-name="arc-machine-resource">
+<rect x="509" y="136" width="412" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="510" y="135.5" width="410" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="510" y="134" width="410" height="350" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M510 200V144a10 10 0 0 1 10-10H910a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="715" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Arc machine resource</text>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(665 218) scale(5.55556)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<text x="715" y="347.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#0b3fb8" text-anchor="middle">Azure Resource Manager</text>
+<circle cx="537.38" cy="376.92" r="3.66" fill="#1158dc"/>
+<text x="552.42" y="384.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Microsoft.HybridCompute/machines</text>
+<circle cx="537.38" cy="414.76" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="552.42" y="421.86" font-weight="400" fill="#1f2a44">Resource ID, tags, Azure RBAC,</tspan><tspan x="552.42" y="449.81" font-weight="400" fill="#1f2a44">extensions</tspan></text>
+</g>
+<g id="system-assigned-managed-identity-510" data-name="system-assigned-managed-identity-510">
+<rect x="509" y="562" width="412" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="510" y="561.5" width="410" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="510" y="560" width="410" height="190" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(530 582) scale(4)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="620" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Microsoft Entra ID</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="620" y="624" font-weight="700" fill="#0b3fb8">System-assigned</tspan><tspan x="620" y="652.32" font-weight="700" fill="#0b3fb8">managed identity</tspan></text>
+<text x="532" y="686.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Machine identity for Azure access</text>
+</g>
+<g id="azure-policy-and-machine-configuration-1040" data-name="azure-policy-and-machine-configuration-1040">
+<rect x="1039" y="136" width="462" height="197" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1040" y="135.5" width="460" height="195.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1040" y="134" width="460" height="194" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1060 156) scale(1.38)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1144" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Govern</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1144" y="198" font-weight="700" fill="#5a1fcf">Azure Policy and machine</tspan><tspan x="1144" y="225.73" font-weight="700" fill="#5a1fcf">configuration</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="1144" y="259.23" font-weight="400" fill="#1f2a44">Audit the compute security</tspan><tspan x="1144" y="285.88" font-weight="400" fill="#1f2a44">baseline</tspan></text>
+</g>
+<g id="update-manager-and-extended-security-updates-1040" data-name="update-manager-and-extended-security-updates-1040">
+<rect x="1039" y="350" width="462" height="197" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1040" y="349.5" width="460" height="195.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1040" y="348" width="460" height="194" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1053.95 363.95) scale(3.25380)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="1144" y="382" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Patch</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1144" y="412" font-weight="700" fill="#076540">Update Manager and</tspan><tspan x="1144" y="439.73" font-weight="700" fill="#076540">Extended Security Updates</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="1144" y="473.23" font-weight="400" fill="#1f2a44">Assess daily, patch in maintenance</tspan><tspan x="1144" y="499.88" font-weight="400" fill="#1f2a44">windows</tspan></text>
+</g>
+<g id="defender-for-servers-entra-id-sign-in-1040" data-name="defender-for-servers-entra-id-sign-in-1040">
+<rect x="1039" y="564" width="462" height="197" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1040" y="563.5" width="460" height="195.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1040" y="562" width="460" height="194" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1060 584) scale(1.38)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1144" y="596" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Protect and sign in</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1144" y="626" font-weight="700" fill="#5a1fcf">Defender for Servers; Entra</tspan><tspan x="1144" y="653.73" font-weight="700" fill="#5a1fcf">ID sign-in</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="1144" y="687.23" font-weight="400" fill="#1f2a44">Defender for Endpoint onboarded;</tspan><tspan x="1144" y="713.88" font-weight="400" fill="#1f2a44">sign-in extension on Windows</tspan><tspan x="1144" y="740.53" font-weight="400" fill="#1f2a44">Server 2025</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M380 330L489.1 330" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M486.5 317L506 330L486.5 343Z" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" text-anchor="middle"><tspan x="443" y="280" font-weight="700" fill="#33475f">outbound</tspan><tspan x="443" y="303" font-weight="700" fill="#33475f">TCP 443</tspan></text>
+<path d="M715 488V556" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M924 310H980M980 228V659" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M980 231L1020.4 231" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1018.0 219L1036 231L1018.0 243Z" fill="#6a35e0"/>
+<path d="M980 445L1020.4 445" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1018.0 433L1036 445L1018.0 457Z" fill="#0a7a4b"/>
+<path d="M980 659L1020.4 659" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1018.0 647L1036 659L1018.0 671Z" fill="#6a35e0"/>
+</g>
+</svg>

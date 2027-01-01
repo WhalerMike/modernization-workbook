@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="560" viewBox="0 0 1536 560" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How a purchase order reaches the device</title>
+<desc id="figure-desc">Four cards left to right. A purple card tagged procurement, purchase order, holding the organizational node code and serial number. An arrow labeled phase 2 leads to a blue card tagged OEM or reseller, Autopilot registration, whose group tag holds the node code. An arrow labeled registration creates object leads to a blue card tagged Entra ID, device object, with the node code as an OrderID entry in its physical IDs. A green arrow labeled membership rule leads to a green card tagged Entra ID, dynamic device group, where the Autopilot profile, compliance and configuration are assigned.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch04-assignment-carrier</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/04-intune-first-onboarding.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/04-intune-first-onboarding.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch04-assignment-carrier.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient></defs>
+<rect id="background" width="1536" height="560" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How a Purchase Order Reaches the Device</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One code, set at purchase, decides which configuration arrives.</text>
+</g>
+<g id="procurement" data-name="procurement">
+<rect x="35" y="136" width="266" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="264" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="264" height="390" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H290a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="168" y="175.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Procurement</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(116 218) scale(2.17)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="168" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5a1fcf" text-anchor="middle">Purchase order</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="168" y="389.3" font-weight="400" fill="#1f2a44">Organizational node</tspan><tspan x="168" y="419.9" font-weight="400" fill="#1f2a44">code and serial</tspan><tspan x="168" y="450.5" font-weight="400" fill="#1f2a44">number</tspan></text>
+</g>
+<g id="oem-or-reseller" data-name="oem-or-reseller">
+<rect x="435" y="136" width="266" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="436" y="135.5" width="264" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="436" y="134" width="264" height="390" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M436 200V144a10 10 0 0 1 10-10H690a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="568" y="175.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">OEM or reseller</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(516 218) scale(2.17)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="568" y="352.5" font-weight="600" fill="#0b3fb8">Autopilot</tspan><tspan x="568" y="381.3" font-weight="600" fill="#0b3fb8">registration</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="568" y="418.1" font-weight="400" fill="#1f2a44">Group tag holds the</tspan><tspan x="568" y="448.7" font-weight="400" fill="#1f2a44">node code</tspan></text>
+</g>
+<g id="entra-id" data-name="entra-id">
+<rect x="835" y="136" width="266" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="836" y="135.5" width="264" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="836" y="134" width="264" height="390" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M836 200V144a10 10 0 0 1 10-10H1090a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="968" y="175.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Entra ID</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(916 218) scale(5.77778)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="968" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#0b3fb8" text-anchor="middle">Device object</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="968" y="389.3" font-weight="400" fill="#1f2a44">[OrderID]: node code</tspan><tspan x="968" y="419.9" font-weight="400" fill="#1f2a44">in its physical IDs</tspan></text>
+<rect x="1235" y="136" width="266" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1236" y="135.5" width="264" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1236" y="134" width="264" height="390" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1236 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1368" y="175.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Entra ID</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1316 218) scale(2.17)"><circle cx="10.5" cy="16" r="5.6" fill="#15945c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#15945c"/><circle cx="37.5" cy="16" r="5.6" fill="#15945c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#15945c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1368" y="352.5" font-weight="600" fill="#076540">Dynamic device</tspan><tspan x="1368" y="381.3" font-weight="600" fill="#076540">group</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1368" y="418.1" font-weight="400" fill="#1f2a44">Profile, compliance</tspan><tspan x="1368" y="448.7" font-weight="400" fill="#1f2a44">and configuration</tspan><tspan x="1368" y="479.3" font-weight="400" fill="#1f2a44">assigned here</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M304 330L413.8 330" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M411.0 316L432 330L411.0 344Z" fill="#5b6f8c"/>
+<text x="368" y="306" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#33475f" text-anchor="middle">phase 2</text>
+<path d="M704 330L813.8 330" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M811.0 316L832 330L811.0 344Z" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" text-anchor="middle"><tspan x="768" y="283" font-weight="700" fill="#0b3fb8">registration</tspan><tspan x="768" y="305.42" font-weight="700" fill="#0b3fb8">creates object</tspan></text>
+<path d="M1104 330L1213.8 330" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1211.0 316L1232 330L1211.0 344Z" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" text-anchor="middle"><tspan x="1168" y="283" font-weight="700" fill="#076540">membership</tspan><tspan x="1168" y="305.42" font-weight="700" fill="#076540">rule</tspan></text>
+</g>
+</svg>

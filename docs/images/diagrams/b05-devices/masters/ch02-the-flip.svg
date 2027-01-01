@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="798" viewBox="0 0 1536 798" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How a whole estate flips to hybrid join</title>
+<desc id="figure-desc">Left to right. A gray card, administrator, two tenant-wide changes: add computer OUs to the sync scope, and publish the SCP with tenant ID and verified domain in each forest, or push it by GPO. An arrow labelled once per forest leads to a gray card, every domain-joined Windows device: the Automatic Device Join task runs at domain join and sign-in and retries hourly, reads the SCP, and writes a certificate to the computer object. An arrow labelled next sync cycle leads to a blue card, Microsoft Entra ID: device object created, registration completes, users get a Primary Refresh Token. A dashed red line from the device card leads to a red card, missing from every step: no per-device gate, no ownership check, no position check, no reconciliation.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch02-the-flip</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/02-the-hybrid-join-trap.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/02-the-hybrid-join-trap.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch02-the-flip.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="798" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How a Whole Estate Flips to Hybrid Join</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Two tenant-wide changes are enough. Nothing checks a single device.</text>
+</g>
+<g id="administrator-once" data-name="administrator-once">
+<rect x="35" y="136" width="412" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="410" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="410" height="400" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H436a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="241" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Administrator, once</text>
+<g id="icon-admin2-1" data-fmw-original="fmw:color:admin2" transform="translate(197 218) scale(1.83)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-slate)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-slate)"/><path d="M36 23C39 25.4 42 26.2 45 26.4V33.4C45 39 41.6 43 36 45.4C30.4 43 27 39 27 33.4V26.4C30 26.2 33 25.4 36 23Z" fill="#33486e" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="241" y="335.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#33475f" text-anchor="middle">Two tenant-wide changes</text>
+<circle cx="63.38" cy="364.92" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="372.02" font-weight="400" fill="#1f2a44">Add computer OUs to the sync</tspan><tspan x="78.42" y="399.97" font-weight="400" fill="#1f2a44">scope</tspan></text>
+<circle cx="63.38" cy="430.71" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="437.81" font-weight="400" fill="#1f2a44">Publish the service connection</tspan><tspan x="78.42" y="465.76" font-weight="400" fill="#1f2a44">point (tenant ID, verified domain)</tspan><tspan x="78.42" y="493.71" font-weight="400" fill="#1f2a44">in each forest, or push it by GPO</tspan></text>
+</g>
+<g id="every-domain-joined-pc" data-name="every-domain-joined-pc">
+<rect x="559" y="136" width="418" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="135.5" width="416" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="134" width="416" height="400" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M560 200V144a10 10 0 0 1 10-10H966a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="768" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Every domain-joined PC</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(724 218) scale(1.83)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="768" y="335.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#33475f" text-anchor="middle">Automatic Device Join task</text>
+<circle cx="587.38" cy="364.92" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="602.42" y="372.02" font-weight="400" fill="#1f2a44">Runs at domain join and sign-in;</tspan><tspan x="602.42" y="399.97" font-weight="400" fill="#1f2a44">retries hourly</tspan></text>
+<circle cx="587.38" cy="430.71" r="3.66" fill="#5b6f8c"/>
+<text x="602.42" y="437.81" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Reads the service connection point</text>
+<circle cx="587.38" cy="468.55" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="602.42" y="475.65" font-weight="400" fill="#1f2a44">Writes a certificate to the computer</tspan><tspan x="602.42" y="503.6" font-weight="400" fill="#1f2a44">object</tspan></text>
+</g>
+<g id="microsoft-entra-id" data-name="microsoft-entra-id">
+<rect x="1089" y="136" width="412" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1090" y="135.5" width="410" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1090" y="134" width="410" height="400" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M1090 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="1295" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Microsoft Entra ID</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(1251 218) scale(4.88889)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="1295" y="335.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#0b3fb8" text-anchor="middle">Device registered</text>
+<circle cx="1117.38" cy="364.92" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1132.42" y="372.02" font-weight="400" fill="#1f2a44">Device object created at the next</tspan><tspan x="1132.42" y="399.97" font-weight="400" fill="#1f2a44">sync</tspan></text>
+<circle cx="1117.38" cy="430.71" r="3.66" fill="#1158dc"/>
+<text x="1132.42" y="437.81" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Registration completes</text>
+<circle cx="1117.38" cy="468.55" r="3.66" fill="#1158dc"/>
+<text x="1132.42" y="475.65" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Users get a Primary Refresh Token</text>
+</g>
+<g id="missing-from-every-step" data-name="missing-from-every-step">
+<rect x="559" y="614" width="942" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="613.5" width="940" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="612" width="940" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-shield-error-48-filled-1" data-fmw-icon="fluent/shield_error_48_filled.svg" data-fmw-icon-sha256="972d3ccb2ced99ed91f0c270497ded9a63b122ddbcb94b1fd5d6439242951a67" transform="translate(574.67 639.67) scale(1.97200)" fill="url(#ci-red)"><path d="M23.35 4.18c.4-.25.9-.24 1.3 0C33.4 9.53 40.82 10.5 40.9 10.5c.63.08 1.1.61 1.1 1.24V24c0 6.03-3.08 11.4-8.9 15.54a33 33 0 0 1-8.74 4.41q-.18.05-.36.05a2 2 0 0 1-.36-.05 33 33 0 0 1-8.74-4.42C9.08 35.4 6 30.03 6 24V11.74c0-.63.47-1.16 1.1-1.24.09 0 7.5-.97 16.25-6.32M24 31.25a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M24 13c-.69 0-1.25.56-1.25 1.25v12.5a1.25 1.25 0 0 0 2.5 0v-12.5c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="686" y="660" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Missing from every step</text>
+<circle cx="693.75" cy="692.41" r="3.91" fill="#c81e1e"/>
+<text x="709.85" y="700" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No per-device gate</text>
+<circle cx="693.75" cy="728.06" r="3.91" fill="#c81e1e"/>
+<text x="709.85" y="735.65" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No ownership check</text>
+<circle cx="1093.75" cy="692.41" r="3.91" fill="#c81e1e"/>
+<text x="1109.85" y="700" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No position check</text>
+<circle cx="1093.75" cy="728.06" r="3.91" fill="#c81e1e"/>
+<text x="1109.85" y="735.65" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No reconciliation</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M450 334L537.8 334" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M535.0 320L556 334L535.0 348Z" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" text-anchor="middle"><tspan x="503" y="284" font-weight="700" fill="#33475f">once per</tspan><tspan x="503" y="306.43" font-weight="700" fill="#33475f">forest</tspan></text>
+<path d="M980 334L1067.8 334" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1065.0 320L1086 334L1065.0 348Z" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" text-anchor="middle"><tspan x="1033" y="284" font-weight="700" fill="#0b3fb8">next sync</tspan><tspan x="1033" y="306.43" font-weight="700" fill="#0b3fb8">cycle</tspan></text>
+<path d="M768 538L768 591.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M755 588.5L768 608L781 588.5Z" fill="#c81e1e"/>
+</g>
+</svg>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="720" viewBox="0 0 1536 720" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How far automation may go</title>
+<desc id="figure-desc">Five cards in a row, left to right. L0, Record, in gray: desired state written down. L1, Observe, in purple: read-only audits and drift. L2, Advise, in purple: change-set previewed, not applied. L3 ceiling, Gated, in green: human approves, applied through the provider API; the arrow into it is labeled approval reference. L4, Autonomous, in red: no human in the loop, refused by default; the dashed red arrow into it is labeled blocked.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch05-actuation-ladder</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/05-the-governed-manual-and-retrofit-paths.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/05-the-governed-manual-and-retrofit-paths.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch05-actuation-ladder.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="720" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Far Automation May Go</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The program stops at a human approval.</text>
+</g>
+<g id="l0" data-name="l0">
+<rect x="35" y="344" width="258" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="343.5" width="256" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="342" width="256" height="340" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 408V352a10 10 0 0 1 10-10H282a10 10 0 0 1 10 10V408Z" fill="url(#hSl)"/>
+<text x="164" y="384.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">L0</text>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(118 426) scale(1.92)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="164" y="548" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">Record</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="164" y="584.16" font-weight="400" fill="#1f2a44">Desired state written</tspan><tspan x="164" y="614.08" font-weight="400" fill="#1f2a44">down</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M295 512L319.4 512" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M317.0 500L335 512L317.0 524Z" fill="#5b6f8c"/>
+<path d="M597 460L621.4 460" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M619.0 448L637 460L619.0 472Z" fill="#5b6f8c"/>
+<path d="M899 408L923.4 408" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M921.0 396L939 408L921.0 420Z" fill="#0a7a4b"/>
+<path d="M1201 356L1225.4 356" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M1223.0 344L1241 356L1223.0 368Z" fill="#c81e1e"/>
+</g>
+<g id="l1" data-name="l1">
+<rect x="337" y="292" width="258" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="338" y="291.5" width="256" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="338" y="290" width="256" height="340" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M338 356V300a10 10 0 0 1 10-10H584a10 10 0 0 1 10 10V356Z" fill="url(#hP)"/>
+<text x="466" y="332.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">L1</text>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(411.57 365.57) scale(2.26780)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="466" y="496" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#5a1fcf" text-anchor="middle">Observe</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="466" y="532.16" font-weight="400" fill="#1f2a44">Read-only audits and</tspan><tspan x="466" y="562.08" font-weight="400" fill="#1f2a44">drift</tspan></text>
+</g>
+<g id="l2" data-name="l2">
+<rect x="639" y="240" width="258" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="640" y="239.5" width="256" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="640" y="238" width="256" height="340" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M640 304V248a10 10 0 0 1 10-10H886a10 10 0 0 1 10 10V304Z" fill="url(#hP)"/>
+<text x="768" y="280.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">L2</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(722 322) scale(1.92)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="768" y="444" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#5a1fcf" text-anchor="middle">Advise</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="768" y="480.16" font-weight="400" fill="#1f2a44">Change-set</tspan><tspan x="768" y="510.08" font-weight="400" fill="#1f2a44">previewed, not</tspan><tspan x="768" y="540" font-weight="400" fill="#1f2a44">applied</tspan></text>
+</g>
+<g id="l3-the-ceiling" data-name="l3-the-ceiling">
+<rect x="941" y="188" width="258" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="942" y="187.5" width="256" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="942" y="186" width="256" height="340" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M942 252V196a10 10 0 0 1 10-10H1188a10 10 0 0 1 10 10V252Z" fill="url(#hG)"/>
+<text x="1070" y="228.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">L3, the ceiling</text>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(1015.57 261.57) scale(3.40170)" fill="url(#ci-green)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="1070" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#076540" text-anchor="middle">Gated</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="1070" y="428.16" font-weight="400" fill="#1f2a44">A human approves;</tspan><tspan x="1070" y="458.08" font-weight="400" fill="#1f2a44">applied through the</tspan><tspan x="1070" y="488" font-weight="400" fill="#1f2a44">provider API</tspan></text>
+</g>
+<g id="l4" data-name="l4">
+<rect x="1243" y="136" width="258" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1244" y="135.5" width="256" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1244" y="134" width="256" height="340" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1244 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="1372" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">L4</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1317.57 209.57) scale(2.26780)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1372" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#b01616" text-anchor="middle">Autonomous</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="1372" y="376.16" font-weight="400" fill="#1f2a44">No human in the</tspan><tspan x="1372" y="406.08" font-weight="400" fill="#1f2a44">loop: refused by</tspan><tspan x="1372" y="436" font-weight="400" fill="#1f2a44">default</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="36" y="170" font-weight="600" fill="#0b2a5b">The arrow into L3 carries an approval reference.</tspan><tspan x="36" y="201.05" font-weight="600" fill="#0b2a5b">The arrow into L4 is blocked.</tspan></text>
+</g>
+</svg>

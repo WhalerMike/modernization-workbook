@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1084" viewBox="0 0 1536 1084" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Five phases from purchase order to production</title>
+<desc id="figure-desc">A top-to-bottom flow of five cards. Phase 1, Procure, owned by procurement: approved purchase order with the organizational assignment, gated on validation against the organizational registry. Phase 2, Pre-stage, owned by procurement and the vendor: vendor program record such as an Autopilot registration with group tag or an Apple Business Manager assignment, gated on the record carrying the assignment. Phase 3, Position, owned by the governance pipeline: mapping committed to the governance repository and reviewed. Phase 4, Provision, by the end user or IT with zero-touch: enrolled, assigned, compliant device, gated on compliance returning Compliant and Conditional Access granting access. Phase 5, Validate, owned by the governance pipeline: validation record in the audit log. Phases 1 to 4 are blue and phase 5 is green. A red card on the right labeled Quarantine, UNPOSITIONED plus a governance ticket, receives dashed red arrows labeled gate fails from phase 3, phase 4 and phase 5.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch04-five-phases</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/04-intune-first-onboarding.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/04-intune-first-onboarding.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch04-five-phases.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="1084" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Five Phases From Purchase Order to Production</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each gate must pass. A failure from phase 3 on quarantines the device.</text>
+</g>
+<g id="phase-1" data-name="phase-1">
+<rect x="35" y="136" width="1082" height="157" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1080" height="155.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1080" height="154" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="74" cy="176" r="25" fill="#1158dc"/>
+<text x="74" y="185" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(111 163) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="212" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#1158dc">Procurement</text>
+<text x="212" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Procure</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="212" y="238" font-weight="400" fill="#1f2a44">Purchase order with the organizational</tspan><tspan x="212" y="262.6" font-weight="400" fill="#1f2a44">assignment</tspan></text>
+<rect x="730" y="150" width="368" height="104" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.8"/>
+<text x="750" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8">Gate</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="750" y="209" font-weight="400" fill="#1f2a44">Validated against the</tspan><tspan x="750" y="234.62" font-weight="400" fill="#1f2a44">organizational registry</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M576 290L576 305.7" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M565 303.5L576 320L587 303.5Z" fill="#1158dc"/>
+<path d="M576 480L576 495.7" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M565 493.5L576 510L587 493.5Z" fill="#1158dc"/>
+<path d="M576 670L576 685.7" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M565 683.5L576 700L587 683.5Z" fill="#1158dc"/>
+<path d="M576 860L576 875.7" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M565 873.5L576 890L587 873.5Z" fill="#0a7a4b"/>
+</g>
+<g id="phase-2" data-name="phase-2">
+<rect x="35" y="326" width="1082" height="157" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="325.5" width="1080" height="155.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="324" width="1080" height="154" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="74" cy="366" r="25" fill="#1158dc"/>
+<text x="74" y="375" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-box-48-filled-1" data-fmw-icon="fluent/box_48_filled.svg" data-fmw-icon-sha256="45ccd66377ea6d4fcfd4fb1c157fa835a8319cf381e31ef488904b6198acbac1" transform="translate(103.86 345.86) scale(1.92270)" fill="url(#ci-blue)"><path d="M26.32 4.83a6.3 6.3 0 0 0-4.64 0l-5.3 2.12 18.75 7.5 7.34-2.93a4 4 0 0 0-1.14-.69zm5.44 10.97L13.02 8.3l-6.35 2.53q-.63.26-1.14.69L24 18.9zM4 14.78q0-.58.15-1.12l18.6 7.44v22.39a6 6 0 0 1-1.07-.32l-15-6A4.25 4.25 0 0 1 4 33.21zm22.32 28.39q-.52.2-1.07.32v-22.4l18.6-7.43q.15.54.15 1.12v18.44c0 1.74-1.06 3.3-2.67 3.94z"/></g>
+<text x="212" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#1158dc">Procurement and vendor</text>
+<text x="212" y="396" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Pre-stage</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="212" y="428" font-weight="400" fill="#1f2a44">Vendor record, such as an Autopilot registration</tspan><tspan x="212" y="452.6" font-weight="400" fill="#1f2a44">with its group tag</tspan></text>
+<rect x="730" y="340" width="368" height="104" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.8"/>
+<text x="750" y="370" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8">Gate</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="750" y="399" font-weight="400" fill="#1f2a44">The vendor record carries the</tspan><tspan x="750" y="424.62" font-weight="400" fill="#1f2a44">assignment</tspan></text>
+</g>
+<g id="phase-3" data-name="phase-3">
+<rect x="35" y="516" width="1082" height="157" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="515.5" width="1080" height="155.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="514" width="1080" height="154" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="74" cy="556" r="25" fill="#1158dc"/>
+<text x="74" y="565" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(111 543) scale(1.62)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="212" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#1158dc">Governance pipeline</text>
+<text x="212" y="586" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Position</text>
+<text x="212" y="618" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Mapping table entry keyed on serial number</text>
+<rect x="730" y="530" width="368" height="104" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.8"/>
+<text x="750" y="560" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8">Gate</text>
+<text x="750" y="589" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Mapping committed and reviewed</text>
+</g>
+<g id="phase-4" data-name="phase-4">
+<rect x="35" y="706" width="1082" height="157" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="705.5" width="1080" height="155.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="704" width="1080" height="154" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="74" cy="746" r="25" fill="#1158dc"/>
+<text x="74" y="755" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(111 733) scale(1.62)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="212" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#1158dc">User or IT, zero-touch</text>
+<text x="212" y="776" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Provision</text>
+<text x="212" y="808" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Enrolled, assigned, compliant device</text>
+<rect x="730" y="720" width="368" height="104" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.8"/>
+<text x="750" y="750" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8">Gate</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="750" y="779" font-weight="400" fill="#1f2a44">Compliant, and Conditional Access</tspan><tspan x="750" y="804.62" font-weight="400" fill="#1f2a44">grants access</tspan></text>
+</g>
+<g id="phase-5" data-name="phase-5">
+<rect x="35" y="896" width="1082" height="157" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="895.5" width="1080" height="155.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="894" width="1080" height="154" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="74" cy="936" r="25" fill="#0a7a4b"/>
+<text x="74" y="945" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(111 923) scale(1.62)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="212" y="934" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#0a7a4b">Governance pipeline</text>
+<text x="212" y="966" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Validate</text>
+<text x="212" y="998" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Validation record in the audit log</text>
+<rect x="730" y="910" width="368" height="104" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.8"/>
+<text x="750" y="940" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#076540">Gate</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="750" y="969" font-weight="400" fill="#1f2a44">All checks pass; the device enters</tspan><tspan x="750" y="994.62" font-weight="400" fill="#1f2a44">production</tspan></text>
+</g>
+<g id="quarantine" data-name="quarantine">
+<rect x="1229" y="516" width="272" height="363" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1230" y="515.5" width="270" height="361.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1230" y="514" width="270" height="360" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1230 580V524a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V580Z" fill="url(#hR)"/>
+<text x="1365" y="556.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Quarantine</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1310.57 589.57) scale(2.26780)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1365" y="720" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#b01616" text-anchor="middle">Never degraded</text>
+<circle cx="1257.5" cy="749.9" r="3.74" fill="#c81e1e"/>
+<text x="1272.9" y="757.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">/UNPOSITIONED</text>
+<circle cx="1257.5" cy="788.62" r="3.74" fill="#c81e1e"/>
+<text x="1272.9" y="795.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Governance ticket</text>
+</g>
+<g id="gate-fails" data-name="gate-fails">
+<path d="M1120 591L1209.1 591" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1206.5 578L1226 591L1206.5 604Z" fill="#c81e1e"/>
+<path d="M1120 781L1209.1 781" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1206.5 768L1226 781L1206.5 794Z" fill="#c81e1e"/>
+<path d="M1120 971L1365 971L1365 894.9" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1352 897.5L1365 878L1378 897.5Z" fill="#c81e1e"/>
+<text x="1173" y="573" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#b01616" text-anchor="middle">gate fails</text>
+</g>
+</svg>

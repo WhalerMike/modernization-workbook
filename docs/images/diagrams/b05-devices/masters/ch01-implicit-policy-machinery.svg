@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="730" viewBox="0 0 1536 730" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What Group Policy did without being asked</title>
+<desc id="figure-desc">Three cards left to right. A gray card, domain-joined device, headed What Group Policy did implicitly, lists: targeting by OU position, inheritance with enforced links and blocked inheritance, loopback for shared machines, security and WMI filtering, startup and logon scripts, drive maps and preferences, a 90-minute refresh, and gpresult and Resultant Set of Policy. An arrow labelled move to Entra join leads to a red card, Entra-joined, Intune-managed device, headed None of it carries over, listing: no OU and no inheritance, flat assignment to groups, conflicting settings not applied, check-in about every eight hours. An arrow labelled must be rebuilt leads to a purple card, What has to be built explicitly, listing: an attribute model for targeting, group and filter design, drift detection and evidence, role-based access and scope tags, and reset timing assumptions.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch01-implicit-policy-machinery</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/01-why-group-policy-cant-come-to-the-cloud.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/01-why-group-policy-cant-come-to-the-cloud.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch01-implicit-policy-machinery.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="730" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Group Policy Did Without Being Asked</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Move to Entra join, and every function has to be rebuilt on purpose.</text>
+</g>
+<g id="domain-joined-device" data-name="domain-joined-device">
+<rect x="35" y="136" width="432" height="563" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="430" height="561.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="430" height="560" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H456a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="251" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Domain-joined device</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="241.66" cy="293.58" rx="29.57" ry="2.28" fill="#0b1a33" opacity=".16"/>
+<path d="M214.2 221.36L238.49 216.06V294.8L214.2 288.68Z" fill="url(#tw-side)"/><path d="M214.2 221.36L237.43 213.2L267 216.06V217.48H238.49Z" fill="#5a667a"/>
+<path d="M238.49 216.06H267V292.35L238.49 294.8Z" fill="url(#tw-front)"/><path d="M238.49 216.06V294.8" stroke="#7b889d" stroke-width="0.63"/>
+<rect x="241.34" y="221.36" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="242.25" y="225.44" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="241.34" y="228.05" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="242.25" y="232.13" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="241.34" y="234.74" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="242.25" y="238.82" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="241.34" y="241.43" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="242.25" y="245.51" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="241.34" y="248.12" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="242.25" y="252.2" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="241.34" y="256.45" width="22.81" height="26.93" rx="0.42" fill="#0a0e15" stroke="#323c4b" stroke-width="0.26"/>
+<rect x="242.48" y="257.92" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="260.16" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="262.4" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="264.65" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="266.89" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="269.14" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="271.38" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="273.62" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="275.87" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="278.11" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="242.48" y="280.36" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<circle cx="252.74" cy="288.27" r="1.37" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.58"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(238.2 245.2) scale(1.2)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="251" y="327" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#33475f" text-anchor="middle">What Group Policy did implicitly</text>
+<circle cx="63.25" cy="355.95" r="3.57" fill="#5b6f8c"/>
+<text x="77.95" y="362.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Targeting by OU position</text>
+<circle cx="63.25" cy="392.91" r="3.57" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="77.95" y="399.84" font-weight="400" fill="#1f2a44">Inheritance, enforced links, blocked</tspan><tspan x="77.95" y="427.14" font-weight="400" fill="#1f2a44">inheritance</tspan></text>
+<circle cx="63.25" cy="457.17" r="3.57" fill="#5b6f8c"/>
+<text x="77.95" y="464.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Loopback for shared machines</text>
+<circle cx="63.25" cy="494.13" r="3.57" fill="#5b6f8c"/>
+<text x="77.95" y="501.06" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Security and WMI filtering</text>
+<circle cx="63.25" cy="531.09" r="3.57" fill="#5b6f8c"/>
+<text x="77.95" y="538.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Startup and logon scripts</text>
+<circle cx="63.25" cy="568.05" r="3.57" fill="#5b6f8c"/>
+<text x="77.95" y="574.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Drive maps and preferences</text>
+<circle cx="63.25" cy="605.01" r="3.57" fill="#5b6f8c"/>
+<text x="77.95" y="611.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">90-minute background refresh</text>
+<circle cx="63.25" cy="641.97" r="3.57" fill="#5b6f8c"/>
+<text x="77.95" y="648.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">gpresult and Resultant Set of Policy</text>
+</g>
+<g id="entra-joined-intune-managed" data-name="entra-joined-intune-managed">
+<rect x="565" y="136" width="412" height="563" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="566" y="135.5" width="410" height="561.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="566" y="134" width="410" height="560" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M566 200V144a10 10 0 0 1 10-10H966a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="771" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Entra-joined, Intune-managed</text>
+<g id="icon-intune-1" data-icon-id="microsoft:azure:intune" data-icon-sha256="a90c553f57031340c6ef44e3773c0a49249f9783eb26d83a6590b95c5370fb04" transform="translate(719 218) scale(5.77778)">
+<defs><linearGradient id="icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6" x1="8.05" y1="11.32" x2="8.05" y2="1.26" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.82" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9" x1="8.05" y1="15.21" x2="8.05" y2="11.32" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1490df" /><stop offset="0.98" stop-color="#1f56a3" /></linearGradient><linearGradient id="icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7" x1="8.05" y1="7.87" x2="8.05" y2="4.94" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d2ebff" /><stop offset="1" stop-color="#f0fffd" /></linearGradient></defs><rect x="0.5" y="1.26" width="15.1" height="10.06" rx="0.5" fill="url(#icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6)" /><rect x="1.34" y="2.1" width="13.42" height="8.39" rx="0.28" fill="#fff" /><path d="M11.08,14.37c-1.5-.23-1.56-1.31-1.55-3h-3c0,1.74-.06,2.82-1.55,3a.87.87,0,0,0-.74.84h7.54A.88.88,0,0,0,11.08,14.37Z" fill="url(#icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9)" /><path d="M17.17,5.91H10.29a2.31,2.31,0,1,0,0,.92H11v9.58a.33.33,0,0,0,.33.33h5.83a.33.33,0,0,0,.33-.33V6.24A.33.33,0,0,0,17.17,5.91Z" fill="#32bedd" /><rect x="11.62" y="6.82" width="5.27" height="8.7" rx="0.12" fill="#fff" /><circle cx="8.05" cy="6.41" r="1.46" opacity="0.9" fill="url(#icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7)" /><path d="M14.88,10.82,13.76,9.7a.06.06,0,0,0-.1.05v.68a.06.06,0,0,1-.06.06H11v.83H13.6a.06.06,0,0,1,.06.06v.69a.06.06,0,0,0,.1,0L14.88,11A.12.12,0,0,0,14.88,10.82Z" fill="#0078d4" />
+</g>
+<text x="771" y="353" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#b01616" text-anchor="middle">None of it carries over</text>
+<circle cx="593.75" cy="383.85" r="3.91" fill="#c81e1e"/>
+<text x="609.85" y="391.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No OU, no inheritance</text>
+<circle cx="593.75" cy="424.33" r="3.91" fill="#c81e1e"/>
+<text x="609.85" y="431.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Flat assignment to groups</text>
+<circle cx="593.75" cy="464.81" r="3.91" fill="#c81e1e"/>
+<text x="609.85" y="472.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Conflicting settings not applied</text>
+<circle cx="593.75" cy="505.29" r="3.91" fill="#c81e1e"/>
+<text x="609.85" y="512.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Check-in about every 8 hours</text>
+</g>
+<g id="governance-to-rebuild" data-name="governance-to-rebuild">
+<rect x="1075" y="136" width="426" height="563" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1076" y="135.5" width="424" height="561.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1076" y="134" width="424" height="560" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1076 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1288" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Governance to rebuild</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(1236 218) scale(2.17)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-purple)" fill-rule="evenodd"/></g>
+<text x="1288" y="353" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">What has to be built explicitly</text>
+<circle cx="1103.75" cy="383.85" r="3.91" fill="#6a35e0"/>
+<text x="1119.85" y="391.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Attribute model for targeting</text>
+<circle cx="1103.75" cy="424.33" r="3.91" fill="#6a35e0"/>
+<text x="1119.85" y="431.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Group and filter design</text>
+<circle cx="1103.75" cy="464.81" r="3.91" fill="#6a35e0"/>
+<text x="1119.85" y="472.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Drift detection and evidence</text>
+<circle cx="1103.75" cy="505.29" r="3.91" fill="#6a35e0"/>
+<text x="1119.85" y="512.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Role-based access and scope tags</text>
+<circle cx="1103.75" cy="545.77" r="3.91" fill="#6a35e0"/>
+<text x="1119.85" y="553.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Reset timing assumptions</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M470 414L543.8 414" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M541.0 400L562 414L541.0 428Z" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" text-anchor="middle"><tspan x="516" y="364" font-weight="700" fill="#b01616">move to</tspan><tspan x="516" y="385.85" font-weight="700" fill="#b01616">Entra join</tspan></text>
+<path d="M980 414L1053.8 414" stroke="#6a35e0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1051.0 400L1072 414L1051.0 428Z" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" text-anchor="middle"><tspan x="1026" y="364" font-weight="700" fill="#5a1fcf">must be</tspan><tspan x="1026" y="385.85" font-weight="700" fill="#5a1fcf">rebuilt</tspan></text>
+</g>
+</svg>
