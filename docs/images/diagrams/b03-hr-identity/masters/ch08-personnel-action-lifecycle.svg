@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="990" viewBox="0 0 1536 990" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The first digit tells you the event</title>
+<desc id="figure-desc">The first digit of the nature-of-action code on an SF-50 sets the identity event, and the effective date sets the time. 1xx, accessions: joiner; the account is ready before day one. 5xx, conversions: same person and key, with access worked out again. 7xx, position, duty station and name changes: mover; attributes are updated and remaining access reviewed. 4xx, nonpay or nonduty status: not a leaver; the person is kept and the account restricted by policy. 2xx, return to duty: reinstate and lift restrictions. 3xx, separations: leaver; block first, then revoke. 001 and 002, cancellations and corrections: reverse, or work it out again, with evidence. This is a proposed interpretation, not an OPM rule.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch08-personnel-action-lifecycle</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b03-hr-identity/svg/ch08-personnel-action-lifecycle.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="990" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The First Digit Tells You the Event</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Every SF-50 carries a nature-of-action code.</text>
+</g>
+<g id="column-heads" data-name="column-heads">
+<text x="138" y="156" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#5b6f8c">Code</text>
+<text x="320" y="156" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#5b6f8c">Personnel action</text>
+<text x="840" y="156" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#5b6f8c">What identity does</text>
+</g>
+<g id="1xx" data-name="1xx">
+<rect x="35" y="172" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="171.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="170" width="1464" height="82" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-person-add-48-filled-1" data-fmw-icon="fluent/person_add_48_filled.svg" data-fmw-icon-sha256="2427998c857fa7c390fc29ee550139b84f4eee5772ff5842e1683558a5c36909" transform="translate(52.51 175.51) scale(1.47875)" fill="url(#ci-green)"><path d="M22 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M10.25 28A4.25 4.25 0 0 0 6 32.25V33c0 3.76 1.94 6.57 4.92 8.38C13.85 43.16 17.79 44 22 44q1.76 0 3.43-.2A12.95 12.95 0 0 1 24.04 28zM46 35a11 11 0 1 1-22 0 11 11 0 0 1 22 0m-10-7a1 1 0 1 0-2 0v6h-6a1 1 0 1 0 0 2h6v6a1 1 0 1 0 2 0v-6h6a1 1 0 1 0 0-2h-6z"/></g>
+<text x="138" y="220.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">1xx</text>
+<text x="320" y="219.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Accession</text>
+<text x="840" y="219.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#0a7a4b">Joiner: account ready before day one</text>
+</g>
+<g id="5xx" data-name="5xx">
+<rect x="35" y="268" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="267.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="266" width="1464" height="82" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-swap-28-filled-1" data-fmw-icon="fluent/arrow_swap_28_filled.svg" data-fmw-icon-sha256="5b0a9eb882d79c2606a832dcd956b465aa69566a95001472a4f77282664d3820" transform="translate(52.51 271.51) scale(2.53500)" fill="url(#ci-blue)"><path d="M16.3 3.7a1 1 0 0 1 1.4-1.4l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 0 1-1.4-1.4L19.58 9H6a1 1 0 0 1 0-2h13.59zm-4.6 12a1 1 0 0 0-1.4-1.4l-5 5a1 1 0 0 0 0 1.4l5 5a1 1 0 0 0 1.4-1.4L8.42 21H22a1 1 0 1 0 0-2H8.41z"/></g>
+<text x="138" y="316.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">5xx</text>
+<text x="320" y="315.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Conversion</text>
+<text x="840" y="315.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#1158dc">Same person and key, access worked out again</text>
+</g>
+<g id="7xx" data-name="7xx">
+<rect x="35" y="364" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="363.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="362" width="1464" height="82" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(58 373) scale(1.25000)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-blue)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="138" y="412.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">7xx</text>
+<text x="320" y="411.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Position, duty station or name change</text>
+<text x="840" y="411.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#1158dc">Mover: update, and review what is left</text>
+</g>
+<g id="4xx" data-name="4xx">
+<rect x="35" y="460" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="459.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="458" width="1464" height="82" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(52.51 463.51) scale(1.47875)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="138" y="508.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">4xx</text>
+<text x="320" y="507.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Nonpay or nonduty status</text>
+<text x="840" y="507.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#d96a10">Not a leaver: keep the person, restrict by policy</text>
+</g>
+<g id="2xx" data-name="2xx">
+<rect x="35" y="556" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="555.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="554" width="1464" height="82" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(52.51 559.51) scale(1.47875)" fill="url(#ci-green)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="138" y="604.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">2xx</text>
+<text x="320" y="603.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Return to duty</text>
+<text x="840" y="603.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#0a7a4b">Reinstate: lift the restrictions</text>
+</g>
+<g id="3xx" data-name="3xx">
+<rect x="35" y="652" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="651.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="650" width="1464" height="82" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(58 661) scale(1.25000)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-red)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-red)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<text x="138" y="700.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">3xx</text>
+<text x="320" y="699.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Separation</text>
+<text x="840" y="699.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#c81e1e">Leaver: block first, then revoke</text>
+</g>
+<g id="001-002" data-name="001-002">
+<rect x="35" y="748" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="747.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="746" width="1464" height="82" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(58 757) scale(1.25000)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="138" y="796.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">001, 002</text>
+<text x="320" y="795.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Cancellation or correction</text>
+<text x="840" y="795.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#6a35e0">Reverse or redo it, with evidence</text>
+</g>
+<g id="a-proposed-reading-not-an-opm-rule" data-name="a-proposed-reading-not-an-opm-rule">
+<rect x="35" y="854" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="853.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="852" width="1464" height="110" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-info-48-filled-1" data-fmw-icon="fluent/info_48_filled.svg" data-fmw-icon-sha256="f55af502315b8939c9df054aca3b28e959d99836bf43bdacf6ae2a8ffcbad665" transform="translate(49.412 864.41) scale(1.77450)" fill="url(#ci-slate)"><path d="M44 24a20 20 0 1 1-40 0 20 20 0 0 1 40 0m-20-4c-.69 0-1.25.56-1.25 1.25v12.5a1.25 1.25 0 1 0 2.5 0v-12.5c0-.69-.56-1.25-1.25-1.25m0-3a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="146" y="897.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">A proposed reading, not an OPM rule</text>
+<text x="146" y="933.51" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">HR, security, labor relations and privacy validate it before automation</text>
+</g>
+</svg>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="614" viewBox="0 0 1536 614" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three questions about one sign-in</title>
+<desc id="figure-desc">Three separate assurance scales from NIST SP 800-63-4. IAL, identity assurance: how well was the person's identity proved? The partner usually does this. AAL, authentication assurance: how strong was the sign-in? The partner's identity service does this. FAL, federation assurance: how well is the message between the two protected? The agency sets this for each application. High on one scale says nothing about the others.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch15-three-scales</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/15-external-partner-identity.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/15-external-partner-identity.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="614" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Questions About One Sign-in</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Set each one for the transaction, not for the partner.</text>
+</g>
+<g id="ial-the-person" data-name="ial-the-person">
+<rect x="35" y="136" width="459.333" height="320.5" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="457.333" height="319" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="457.333" height="317.5" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 194V144a10 10 0 0 1 10-10H483.333a10 10 0 0 1 10 10V194Z" fill="url(#hO)"/>
+<text x="264.667" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">IAL: the person</text>
+<g id="icon-fluent-fingerprint-48-filled-1" data-fmw-icon="fluent/fingerprint_48_filled.svg" data-fmw-icon-sha256="cf60f9a0649b876222f2607b9ad9873f78dc914026dd40d502dfef41157a0b54" transform="translate(214.98 206.31) scale(2.07025)" fill="url(#ci-orange)"><path d="M15.25 9.9c2.32-1.34 5.6-2.02 9.02-1.88 3.43.14 6.83 1.08 9.4 2.8a1.5 1.5 0 1 0 1.66-2.5c-3.12-2.09-7.1-3.14-10.94-3.3s-7.7.59-10.64 2.28a1.5 1.5 0 0 0 1.5 2.6m10.46.9a1.5 1.5 0 0 0-.42 2.97c5.7.8 9.07 4.03 11.1 7.34a22 22 0 0 1 2.84 7.62 1.5 1.5 0 0 0 2.97-.46c-.17-1.05-.9-4.9-3.25-8.73a18 18 0 0 0-13.24-8.75m-6.88 10.5c-3.66 2.95-5.82 9.32-1.85 17.55a1.5 1.5 0 0 1-2.7 1.3c-4.45-9.21-2.3-17.2 2.67-21.19a11.3 11.3 0 0 1 8.7-2.47c3.17.45 6.23 2.3 8.64 5.63a1.5 1.5 0 0 1-2.43 1.76c-2-2.77-4.38-4.1-6.63-4.42a8.3 8.3 0 0 0-6.4 1.84m4.65 19.54c-2.48-5.08-3.2-9.33-2.72-12.1a4.7 4.7 0 0 1 1.32-2.8c.57-.51 1.38-.8 2.53-.7 1.55.15 2.24.65 2.66 1.2.5.67.78 1.63 1.1 3.08l.12.54c.59 2.71 1.38 6.37 5.1 9.2a1.5 1.5 0 0 0 1.82-2.4c-2.82-2.14-3.4-4.79-4-7.54l-.11-.46c-.3-1.38-.7-2.96-1.64-4.22-1.03-1.37-2.57-2.17-4.77-2.38a6.2 6.2 0 0 0-4.8 1.43 7.6 7.6 0 0 0-2.3 4.55c-.6 3.63.37 8.54 2.99 13.91a1.5 1.5 0 0 0 2.7-1.31M11.6 10.96a1.5 1.5 0 0 1-.1 2.12 18 18 0 0 0-3.32 4.16 1.5 1.5 0 0 1-2.6-1.48c.42-.76 1.74-2.92 3.9-4.9a1.5 1.5 0 0 1 2.12.1m24.86 17.51a1.5 1.5 0 1 0-2.94.56c.56 2.97 1.93 5.45 4.43 7a1.5 1.5 0 0 0 1.58-2.56c-1.6-.99-2.62-2.62-3.07-5m-12.33.03a1.5 1.5 0 0 1 1.62 1.37c.46 5.4 3.15 8.8 3.88 9.64a1.5 1.5 0 1 1-2.25 1.98 20 20 0 0 1-4.62-11.37 1.5 1.5 0 0 1 1.37-1.62M20.1 14.23a1.5 1.5 0 0 0-1.19-2.75c-6.86 2.98-10 8.05-11.37 12.62a24 24 0 0 0-.8 9.6 1.5 1.5 0 0 0 2.97-.4c-.12-.87-.46-4.41.7-8.35 1.16-3.88 3.79-8.16 9.7-10.72"/></g>
+<text x="264.667" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00" text-anchor="middle">Is it really them?</text>
+<circle cx="62" cy="363.52" r="4.5" fill="#d96a10"/>
+<text x="78" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">How well identity was proved</text>
+<circle cx="62" cy="401.77" r="4.5" fill="#d96a10"/>
+<text x="78" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">The partner does it</text>
+</g>
+<g id="aal-the-sign-in" data-name="aal-the-sign-in">
+<rect x="538.333" y="136" width="459.333" height="320.5" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="539.333" y="135.5" width="457.333" height="319" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="539.333" y="134" width="457.333" height="317.5" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M539.333 194V144a10 10 0 0 1 10-10H986.667a10 10 0 0 1 10 10V194Z" fill="url(#hB)"/>
+<text x="768" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">AAL: the sign-in</text>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(718.31 206.31) scale(3.10537)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="768" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">How strong was the sign-in?</text>
+<circle cx="565.333" cy="363.52" r="4.5" fill="#1158dc"/>
+<text x="581.333" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Which authenticators were used</text>
+<circle cx="565.333" cy="401.77" r="4.5" fill="#1158dc"/>
+<text x="581.333" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">The partner's service does it</text>
+</g>
+<g id="fal-the-message" data-name="fal-the-message">
+<rect x="1041.67" y="136" width="459.333" height="320.5" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1042.67" y="135.5" width="457.333" height="319" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1042.67" y="134" width="457.333" height="317.5" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1042.67 194V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V194Z" fill="url(#hP)"/>
+<text x="1271.33" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">FAL: the message</text>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(1221.6 206.31) scale(2.07025)" fill="url(#ci-purple)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="1271.33" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf" text-anchor="middle">Can we trust what we were told?</text>
+<circle cx="1068.67" cy="363.52" r="4.5" fill="#6a35e0"/>
+<text x="1084.67" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">How the two systems connect</text>
+<circle cx="1068.67" cy="401.77" r="4.5" fill="#6a35e0"/>
+<text x="1084.67" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">The agency sets it for each app</text>
+</g>
+<g id="high-on-one-says-nothing-about-the-others" data-name="high-on-one-says-nothing-about-the-others">
+<rect x="35" y="477.5" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="477" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="475.5" width="1464" height="110" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-gauge-32-filled-1" data-fmw-icon="fluent/gauge_32_filled.svg" data-fmw-icon-sha256="044886688ca02910fd24041c99b2bae0419c929b03a4387307c97ece5d5592ab" transform="translate(49.412 487.91) scale(2.66175)" fill="url(#ci-slate)"><path d="M2 16a14 14 0 1 1 28 0 14 14 0 0 1-28 0m15.56-7.85a1 1 0 1 0 .39-1.96 10 10 0 0 0-7.1 1.24A10 10 0 0 0 7.7 21.59a1 1 0 1 0 1.66-1.12 8 8 0 0 1 8.2-12.32m5.68 2.4a1 1 0 0 0-.35 1.37 8 8 0 0 1-.24 8.54 1 1 0 1 0 1.66 1.11 10 10 0 0 0 .3-10.66 1 1 0 0 0-1.37-.36m-2.25-2.5-1.05.85a336 336 0 0 0-5.78 4.72q-.3.25-.56.54a2.46 2.46 0 0 0 3.75 3.2q.23-.3.44-.64.27-.43.63-1.04a205 205 0 0 0 3.13-5.4l.49-.86.18-.32a.82.82 0 0 0-1.23-1.05"/></g>
+<text x="146" y="520.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">High on one says nothing about the others</text>
+<text x="146" y="557.01" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Record one row per protected transaction</text>
+</g>
+</svg>

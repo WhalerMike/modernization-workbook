@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="614" viewBox="0 0 1536 614" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Review what does not fit</title>
+<desc id="figure-desc">Two access reviews. In the first, a manager gets four hundred rows and approves them in bulk, so nothing is checked. In the second, the rules already explain most access, and the manager gets only the exceptions, which is access outside the baseline. A rejected item is removed by fixing the attribute, the rule or the exception that caused it, so it can't come back.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch10-review-the-exceptions</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/10-from-attributes-to-access.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/10-from-attributes-to-access.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="614" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Review What Does Not Fit</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A short list gets read. A long one gets approved.</text>
+</g>
+<g id="review-everything" data-name="review-everything">
+<rect x="30" y="134" width="724" height="320.198" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Review everything</text>
+</g>
+<g id="four-hundred-rows" data-name="four-hundred-rows">
+<rect x="53" y="192" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="676" height="105.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(74 211.549) scale(1.29167)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-red)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="154" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Four hundred rows</text>
+<text x="154" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Most are obviously fine</text>
+</g>
+<g id="approve-all" data-name="approve-all">
+<rect x="53" y="331.099" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="330.599" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="329.099" width="676" height="105.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(68.327 344.98) scale(1.52804)" fill="url(#ci-red)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="154" y="372.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">"Approve all"</text>
+<text x="154" y="407.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Nothing was really checked</text>
+</g>
+<g id="review-the-exceptions" data-name="review-the-exceptions">
+<rect x="782" y="134" width="724" height="320.198" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="806" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Review the exceptions</text>
+</g>
+<g id="a-short-list" data-name="a-short-list">
+<rect x="805" y="192" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="806" y="191.5" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="806" y="190" width="676" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(820.33 205.88) scale(2.29206)" fill="url(#ci-green)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="906" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">A short list</text>
+<text x="906" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Only access that no rule explains</text>
+</g>
+<g id="a-real-decision" data-name="a-real-decision">
+<rect x="805" y="331.099" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="806" y="330.599" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="806" y="329.099" width="676" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(820.33 344.98) scale(1.52804)" fill="url(#ci-green)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="906" y="372.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">A real decision</text>
+<text x="906" y="407.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Each one gets looked at</text>
+</g>
+<g id="said-no-fix-the-cause" data-name="said-no-fix-the-cause">
+<rect x="35" y="478.198" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="477.698" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="476.198" width="1464" height="110" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-wrench-24-filled-1" data-fmw-icon="fluent/wrench_24_filled.svg" data-fmw-icon-sha256="4cf891d4bd3e99186dc937981f793b7c4e325a40225047059643a4db00a66449" transform="translate(49.412 488.61) scale(3.54900)" fill="url(#ci-blue)"><path d="M16.5 2a5.5 5.5 0 0 0-5.35 6.79l-8.3 8.31a2.87 2.87 0 1 0 4.05 4.06l8.31-8.31a5.51 5.51 0 0 0 6.5-7.1.75.75 0 0 0-1.23-.29l-2.45 2.45c-.3.29-.77.29-1.06 0l-.88-.88a.75.75 0 0 1 0-1.06l2.45-2.45a.75.75 0 0 0-.3-1.24A6 6 0 0 0 16.5 2"/></g>
+<text x="146" y="521.38" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Said no? Fix the cause</text>
+<text x="146" y="557.71" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">The attribute, the rule or the exception, so it does not grow back</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M392 297.099L392 313.349" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M381.167 310.849L392 327.099L402.833 310.849Z" fill="#c81e1e"/>
+<path d="M1144 297.099L1144 313.349" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1133.17 310.849L1144 327.099L1154.83 310.849Z" fill="#0a7a4b"/>
+</g>
+</svg>

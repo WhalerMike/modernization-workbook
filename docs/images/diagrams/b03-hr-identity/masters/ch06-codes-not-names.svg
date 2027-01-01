@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="713" viewBox="0 0 1536 713" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Use the code, not the name</title>
+<desc id="figure-desc">An access rule that looks for a department name breaks when the name is typed a different way: Finance Ledger, Fin. Ledger and Financial Ledger Office are the same office, and the rule matches only one. A rule that looks for the organization code FIN-LED keeps working, because the code changes only when the business fact changes.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch06-codes-not-names</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="713" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Use the Code, Not the Name</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">People retype names. Nobody retypes a code.</text>
+</g>
+<g id="the-rule-reads-the-name" data-name="the-rule-reads-the-name">
+<rect x="30" y="134" width="724" height="419.297" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">The rule reads the name</text>
+</g>
+<g id="finance-ledger" data-name="finance-ledger">
+<rect x="53" y="192" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="676" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(68.327 205.88) scale(1.52804)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="154" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">"Finance Ledger"</text>
+<text x="154" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Matches</text>
+</g>
+<g id="fin-ledger" data-name="fin-ledger">
+<rect x="53" y="311.099" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="310.599" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="309.099" width="676" height="105.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(68.327 324.98) scale(1.52804)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="154" y="352.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">"Fin. Ledger"</text>
+<text x="154" y="387.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">No match, so no access</text>
+</g>
+<g id="financial-ledger-office" data-name="financial-ledger-office">
+<rect x="53" y="430.198" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="429.698" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="428.198" width="676" height="105.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-2" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(68.327 444.07) scale(1.52804)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="154" y="471.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">"Financial Ledger Office"</text>
+<text x="154" y="506.39" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">No match, so no access</text>
+</g>
+<g id="the-rule-reads-the-code" data-name="the-rule-reads-the-code">
+<rect x="782" y="134" width="724" height="419.297" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="806" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">The rule reads the code</text>
+</g>
+<g id="fin-led" data-name="fin-led">
+<rect x="805" y="192" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="806" y="191.5" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="806" y="190" width="676" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(820.33 205.88) scale(1.52804)" fill="url(#ci-green)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="906" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">FIN-LED</text>
+<text x="906" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Matches</text>
+</g>
+<g id="fin-led-2" data-name="fin-led-2">
+<rect x="805" y="311.099" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="806" y="310.599" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="806" y="309.099" width="676" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-2" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(820.33 324.98) scale(1.52804)" fill="url(#ci-green)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="906" y="352.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">FIN-LED</text>
+<text x="906" y="387.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Matches</text>
+</g>
+<g id="fin-led-3" data-name="fin-led-3">
+<rect x="805" y="430.198" width="678" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="806" y="429.698" width="676" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="806" y="428.198" width="676" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-3" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(820.33 444.07) scale(1.52804)" fill="url(#ci-green)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="906" y="471.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">FIN-LED</text>
+<text x="906" y="506.39" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Matches</text>
+</g>
+<g id="one-office-typed-three-ways" data-name="one-office-typed-three-ways">
+<rect x="35" y="577.297" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="576.797" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="575.297" width="1464" height="110" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-info-48-filled-1" data-fmw-icon="fluent/info_48_filled.svg" data-fmw-icon-sha256="f55af502315b8939c9df054aca3b28e959d99836bf43bdacf6ae2a8ffcbad665" transform="translate(49.412 587.71) scale(1.77450)" fill="url(#ci-blue)"><path d="M44 24a20 20 0 1 1-40 0 20 20 0 0 1 40 0m-20-4c-.69 0-1.25.56-1.25 1.25v12.5a1.25 1.25 0 1 0 2.5 0v-12.5c0-.69-.56-1.25-1.25-1.25m0-3a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="146" y="620.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">One office, typed three ways</text>
+<text x="146" y="656.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">A code changes only when the business fact changes</text>
+</g>
+</svg>

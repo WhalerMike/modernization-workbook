@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="546" viewBox="0 0 1536 546" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Wipe first, delete second</title>
+<desc id="figure-desc">Two orders for the same two steps. Right: retire or wipe the device, which revokes and removes its certificate, then delete the user. Wrong: delete the user first, and the certificate stays on the device, valid and not revoked, on hardware the agency may not get back.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch09-wipe-then-delete</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/09-credentials-and-certificates.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/09-credentials-and-certificates.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="546" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Wipe First, Delete Second</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">In the wrong order, the certificate stays behind.</text>
+</g>
+<g id="the-right-order" data-name="the-right-order">
+<rect x="30" y="134" width="1476" height="181.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">The right order</text>
+</g>
+<g id="retire-or-wipe-the-device" data-name="retire-or-wipe-the-device">
+<rect x="53" y="192" width="693" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="691" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="691" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(74 211.549) scale(1.29167)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-green)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#08734b"/></g>
+<text x="154" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Retire or wipe the device</text>
+<text x="154" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Its certificate is revoked and removed</text>
+</g>
+<g id="delete-the-user" data-name="delete-the-user">
+<rect x="790" y="192" width="693" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="791" y="191.5" width="691" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="791" y="190" width="691" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(811 211.549) scale(1.29167)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="891" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Delete the user</text>
+<text x="891" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Its certificate is already gone</text>
+</g>
+<g id="the-wrong-order" data-name="the-wrong-order">
+<rect x="30" y="337.099" width="1476" height="181.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="375.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">The wrong order</text>
+</g>
+<g id="delete-the-user-2" data-name="delete-the-user-2">
+<rect x="53" y="395.099" width="693" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="394.599" width="691" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="393.099" width="691" height="105.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(74 414.649) scale(1.29167)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-red)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-red)"/></g>
+<text x="154" y="436.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Delete the user</text>
+<text x="154" y="471.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Intune leaves the device certificate alone</text>
+</g>
+<g id="the-certificate-is-still-valid" data-name="the-certificate-is-still-valid">
+<rect x="790" y="395.099" width="693" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="791" y="394.599" width="691" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="791" y="393.099" width="691" height="105.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(811 414.649) scale(1.29167)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#b01616"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-red)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="891" y="436.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">The certificate is still valid</text>
+<text x="891" y="471.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">On a laptop you may not get back</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M748 242.549L774.25 242.549" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M771.75 231.716L788 242.549L771.75 253.383Z" fill="#0a7a4b"/>
+<path d="M748 445.649L774.25 445.649" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M771.75 434.815L788 445.649L771.75 456.482Z" fill="#c81e1e"/>
+</g>
+</svg>

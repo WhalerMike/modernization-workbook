@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="600" viewBox="0 0 1536 600" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The daily budget is in calls, not people</title>
+<desc id="figure-desc">Microsoft's limits on the bulk upload endpoint. Each call carries up to 50 operations. With Entra ID P1 or P2 a tenant may make 2,000 calls in 24 hours, which is up to 100,000 records. With Entra ID Governance it is 6,000 calls, up to 300,000 records. Sending one person per call cuts that to 2,000 or 6,000 records.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch05-call-budget</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/05-the-provisioning-pipeline.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/05-the-provisioning-pipeline.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="600" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Daily Budget Is in Calls, Not People</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Fill each call, and the cap goes a long way.</text>
+</g>
+<g id="entra-id-p1-or-p2" data-name="entra-id-p1-or-p2">
+<rect x="35" y="136" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="92" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(58 150) scale(3.33333)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="138" y="189.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Entra ID P1 or P2</text>
+<text x="520" y="188.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">50 records x 2,000 calls a day</text>
+<text x="1060" y="188.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#1158dc">100,000 records</text>
+</g>
+<g id="entra-id-governance" data-name="entra-id-governance">
+<rect x="35" y="242" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="241.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="240" width="1464" height="92" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(58 256) scale(1.25000)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="138" y="295.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Entra ID Governance</text>
+<text x="520" y="294.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">50 records x 6,000 calls a day</text>
+<text x="1060" y="294.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#0a7a4b">300,000 records</text>
+</g>
+<g id="one-record-per-call" data-name="one-record-per-call">
+<rect x="35" y="348" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="347.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="346" width="1464" height="92" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(58 362) scale(1.25000)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-red)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-red)"/></g>
+<text x="138" y="401.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">One record per call</text>
+<text x="520" y="400.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Same number of calls used up</text>
+<text x="1060" y="400.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="600" fill="#c81e1e">2,000 or 6,000 records</text>
+</g>
+<g id="there-is-a-speed-limit-too" data-name="there-is-a-speed-limit-too">
+<rect x="35" y="464" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="463.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="462" width="1464" height="110" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-gauge-32-filled-1" data-fmw-icon="fluent/gauge_32_filled.svg" data-fmw-icon-sha256="044886688ca02910fd24041c99b2bae0419c929b03a4387307c97ece5d5592ab" transform="translate(49.412 474.41) scale(2.66175)" fill="url(#ci-orange)"><path d="M2 16a14 14 0 1 1 28 0 14 14 0 0 1-28 0m15.56-7.85a1 1 0 1 0 .39-1.96 10 10 0 0 0-7.1 1.24A10 10 0 0 0 7.7 21.59a1 1 0 1 0 1.66-1.12 8 8 0 0 1 8.2-12.32m5.68 2.4a1 1 0 0 0-.35 1.37 8 8 0 0 1-.24 8.54 1 1 0 1 0 1.66 1.11 10 10 0 0 0 .3-10.66 1 1 0 0 0-1.37-.36m-2.25-2.5-1.05.85a336 336 0 0 0-5.78 4.72q-.3.25-.56.54a2.46 2.46 0 0 0 3.75 3.2q.23-.3.44-.64.27-.43.63-1.04a205 205 0 0 0 3.13-5.4l.49-.86.18-.32a.82.82 0 0 0-1.23-1.05"/></g>
+<text x="146" y="507.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">There is a speed limit too</text>
+<text x="146" y="543.51" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Microsoft's two pages disagree, so pace to the stricter one: 40 calls in any 5 seconds</text>
+</g>
+</svg>

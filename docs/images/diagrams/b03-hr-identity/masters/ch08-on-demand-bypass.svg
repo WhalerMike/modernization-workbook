@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="678" viewBox="0 0 1536 678" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">On-demand runs skip the safety checks</title>
+<desc id="figure-desc">Two ways to run the leaver workflow. A scheduled run passes two checks: the scope, which decides who qualifies, and the execution limit, which quarantines the run if too many people are caught. An on-demand run takes up to 10 people, ignores the scope, and is not checked against the limits, even on a quarantined workflow. So treat it as a change: approval through PIM, a second person to check the selection, and a log entry.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch08-on-demand-bypass</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="678" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">On-demand Runs Skip the Safety Checks</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It does what you select, to whoever you select.</text>
+</g>
+<g id="scheduled-run" data-name="scheduled-run">
+<rect x="30" y="134" width="1476" height="181.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Scheduled run</text>
+</g>
+<g id="scope-check" data-name="scope-check">
+<rect x="53" y="192" width="447.333" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="445.333" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="445.333" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(68.327 205.88) scale(2.29206)" fill="url(#ci-green)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="154" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Scope check</text>
+<text x="154" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Does this person qualify?</text>
+</g>
+<g id="limit-check" data-name="limit-check">
+<rect x="544.333" y="192" width="447.333" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="545.333" y="191.5" width="445.333" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="545.333" y="190" width="445.333" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-gauge-32-filled-1" data-fmw-icon="fluent/gauge_32_filled.svg" data-fmw-icon-sha256="044886688ca02910fd24041c99b2bae0419c929b03a4387307c97ece5d5592ab" transform="translate(559.66 205.88) scale(2.29206)" fill="url(#ci-green)"><path d="M2 16a14 14 0 1 1 28 0 14 14 0 0 1-28 0m15.56-7.85a1 1 0 1 0 .39-1.96 10 10 0 0 0-7.1 1.24A10 10 0 0 0 7.7 21.59a1 1 0 1 0 1.66-1.12 8 8 0 0 1 8.2-12.32m5.68 2.4a1 1 0 0 0-.35 1.37 8 8 0 0 1-.24 8.54 1 1 0 1 0 1.66 1.11 10 10 0 0 0 .3-10.66 1 1 0 0 0-1.37-.36m-2.25-2.5-1.05.85a336 336 0 0 0-5.78 4.72q-.3.25-.56.54a2.46 2.46 0 0 0 3.75 3.2q.23-.3.44-.64.27-.43.63-1.04a205 205 0 0 0 3.13-5.4l.49-.86.18-.32a.82.82 0 0 0-1.23-1.05"/></g>
+<text x="645.333" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Limit check</text>
+<text x="645.333" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Too many? It stops and waits.</text>
+</g>
+<g id="tasks-run" data-name="tasks-run">
+<rect x="1035.67" y="192" width="447.333" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036.67" y="191.5" width="445.333" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036.67" y="190" width="445.333" height="105.099" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1051 205.88) scale(3.05608)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="1136.67" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Tasks run</text>
+<text x="1136.67" y="268.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">On the right people</text>
+</g>
+<g id="on-demand-run" data-name="on-demand-run">
+<rect x="30" y="337.099" width="1476" height="181.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="375.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">On-demand run</text>
+</g>
+<g id="you-pick-up-to-10-people" data-name="you-pick-up-to-10-people">
+<rect x="53" y="395.099" width="693" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="394.599" width="691" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="393.099" width="691" height="105.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-person-accounts-24-filled-1" data-fmw-icon="fluent/person_accounts_24_filled.svg" data-fmw-icon-sha256="58cdb8818aecff21c759a78a2fc35691564d11c575ba036b999aac72bd59e173" transform="translate(68.327 408.98) scale(3.05608)" fill="url(#ci-red)"><path d="M13 14.05V14H4.25C3.01 14 2 15 2 16.25v.92q0 .88.51 1.6Q4.85 22 10 22q.53 0 1.04-.03-.04-.23-.04-.47v-5c0-1.2.86-2.22 2-2.45M10 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10m4 13h-.5c-.83 0-1.5.67-1.5 1.5v5c0 .83.67 1.5 1.5 1.5h8c.83 0 1.5-.67 1.5-1.5v-5c0-.83-.67-1.5-1.5-1.5H21v-1.25c0-.97-.78-1.75-1.75-1.75h-3.5c-.97 0-1.75.78-1.75 1.75zm1.5-1.25q.02-.23.25-.25h3.5q.23.02.25.25V15h-4z"/></g>
+<text x="154" y="436.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">You pick up to 10 people</text>
+<text x="154" y="471.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">No scope check. No limit check.</text>
+</g>
+<g id="tasks-run-2" data-name="tasks-run-2">
+<rect x="790" y="395.099" width="693" height="108.099" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="791" y="394.599" width="691" height="106.599" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="791" y="393.099" width="691" height="105.099" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(805.33 408.98) scale(1.52804)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="891" y="436.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Tasks run</text>
+<text x="891" y="471.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">On whoever you picked</text>
+</g>
+<g id="so-treat-it-as-a-change" data-name="so-treat-it-as-a-change">
+<rect x="35" y="542.198" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="541.698" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="540.198" width="1464" height="110" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-privileged-identity-management-1" data-icon-id="microsoft:azure:pim" data-icon-sha256="dc24256babf9e22aaa67c539e71fb88c0bc67d075826455ed191446c7a924f2c" transform="translate(56 559.198) scale(4.00000)">
+<defs><linearGradient id="icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207" x1="-85" y1="777.516" x2="-85" y2="795.516" gradientTransform="translate(94 795.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset=".82" stop-color="#a67af4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93" x1="7.996" y1="779.969" x2="12.911" y2="785.714" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#225086" /><stop offset="1" stop-color="#0055c5" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb" x1="9" y1="777.497" x2="9" y2="792.036" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44dbf9" /><stop offset="1" stop-color="#cbf8ff" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3" x1="6.97" y1="779.196" x2="6.97" y2="791.703" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6df" /><stop offset="1" stop-color="#0294e4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d" x1="12.463" y1="776.546" x2="12.463" y2="788.909" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#041642" /><stop offset="1" stop-color="#041642" stop-opacity=".25" /></linearGradient></defs><circle cx="9" cy="9" r="9" fill="url(#icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207)" stroke-width="0" /><g><path d="m15.655,9.667l-5.773-6.512c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625l5.773,3.609c.385.241.884.241,1.269,0l5.773-3.609c.578-.361.694-1.122.249-1.625h0Z" fill="url(#icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93)" stroke-width="0" /><polygon points="5.64 9.845 5.68 9.87 9 11.945 9 11.945 12.359 9.845 12.36 9.845 12.359 9.845 9 6.055 5.64 9.845" fill="url(#icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb)" stroke-width="0" /><g><path d="m9.883,3.154c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625,0,0,2.137,1.336,2.406,1.504.299.186.795.393,1.32.393.478,0,.921-.139,1.29-.375,0,0,0,0,.002,0l1.389-.868-3.359-2.1,3.444-3.885c.423-.483,1.06-.79,1.772-.79.363,0,.706.082,1.012.225l-1.985-2.239v-.002Z" fill="url(#icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3)" stroke-width="0" /><path d="m9,15.081c.221,0,.442-.06.634-.18l5.773-3.609c.578-.361.694-1.122.249-1.625l-5.773-6.512c-.231-.26-.557-.39-.883-.39v12.317Z" fill="url(#icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d)" fill-opacity=".5" isolation="isolate" opacity=".5" stroke-width="0" /></g></g>
+</g>
+<text x="146" y="585.38" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">So treat it as a change</text>
+<text x="146" y="621.71" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Approval, a second person to check the list, and a log entry</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M502.333 242.549L528.583 242.549" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M526.083 231.716L542.333 242.549L526.083 253.383Z" fill="#0a7a4b"/>
+<path d="M993.667 242.549L1019.92 242.549" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1017.42 231.716L1033.67 242.549L1017.42 253.383Z" fill="#0a7a4b"/>
+<path d="M748 445.649L774.25 445.649" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M771.75 434.815L788 445.649L771.75 456.482Z" fill="#c81e1e"/>
+</g>
+</svg>

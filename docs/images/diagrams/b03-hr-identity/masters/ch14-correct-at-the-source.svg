@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="557" viewBox="0 0 1536 557" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Fix it once, at the source</title>
+<desc id="figure-desc">Four steps to correct a wrong supervisor. The help desk does not edit the directory; it sends the request to HR. HR corrects the personnel record. The pipeline carries the corrected value to every system that received the wrong one. If the wrong value drove a decision, such as an access review, the review is run again with the right person. Editing the directory instead would leave the record wrong, and the next feed would overwrite the edit.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch14-correct-at-the-source</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/14-privacy-for-workforce-identity.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/14-privacy-for-workforce-identity.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="557" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Fix It Once, at the Source</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Her reviews go to a supervisor she left three months ago.</text>
+</g>
+<g id="help-desk" data-name="help-desk">
+<rect x="35" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="336" height="260.752" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="72" cy="170" r="22" fill="#5b6f8c"/>
+<text x="72" y="178.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-fluent-headset-48-filled-1" data-fmw-icon="fluent/headset_48_filled.svg" data-fmw-icon-sha256="5b9768263ed35b01eece8266e5e5d57bd9476d22f52932c2401018fb2ce1b8f3" transform="translate(149.58 149.58) scale(2.26742)" fill="url(#ci-slate)"><path d="M12.5 18a11.5 11.5 0 1 1 23 0v2h-5.25C29.01 20 28 21 28 22.25v7.5c0 1.24 1 2.25 2.25 2.25h3.5C36.1 32 38 30.1 38 27.75V18a14 14 0 1 0-28 0v14c0 4.56 3.7 8.25 8.25 8.25h.9a5 5 0 1 0 0-2.5h-.9A5.75 5.75 0 0 1 12.5 32v-.38q.8.38 1.75.38h3.5c1.24 0 2.25-1 2.25-2.25v-7.5c0-1.24-1-2.25-2.25-2.25H12.5z"/></g>
+<text x="204" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Help desk</text>
+<text x="204" y="332.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44" text-anchor="middle">Sends it to HR. Edits nothing.</text>
+</g>
+<g id="hr" data-name="hr">
+<rect x="411" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="412" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="412" y="134" width="336" height="260.752" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="448" cy="170" r="22" fill="#d96a10"/>
+<text x="448" y="178.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(534 158) scale(1.91667)"><circle cx="10.5" cy="16" r="5.6" fill="#f08a35"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#f08a35"/><circle cx="37.5" cy="16" r="5.6" fill="#cf5200"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#cf5200"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="580" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="middle">HR</text>
+<text x="580" y="332.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44" text-anchor="middle">Corrects the record</text>
+</g>
+<g id="pipeline" data-name="pipeline">
+<rect x="787" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="134" width="336" height="260.752" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="824" cy="170" r="22" fill="#1158dc"/>
+<text x="824" y="178.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(910 158) scale(1.91667)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="956" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Pipeline</text>
+<text x="956" y="332.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44" text-anchor="middle">Carries it to every system</text>
+</g>
+<g id="review" data-name="review">
+<rect x="1163" y="136" width="338" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1164" y="135.5" width="336" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1164" y="134" width="336" height="260.752" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="1200" cy="170" r="22" fill="#0a7a4b"/>
+<text x="1200" y="178.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(1277.6 149.58) scale(2.26742)" fill="url(#ci-green)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="1332" y="294.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" text-anchor="middle">Review</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" text-anchor="middle"><tspan x="1332" y="332.99" font-weight="400" fill="#1f2a44">Run again, with the</tspan><tspan x="1332" y="362.49" font-weight="400" fill="#1f2a44">right supervisor</tspan></text>
+</g>
+<g id="why-not-just-edit-the-directory" data-name="why-not-just-edit-the-directory">
+<rect x="35" y="420.752" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="420.252" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="418.752" width="1464" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(49.412 431.16) scale(1.77450)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="146" y="463.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Why not just edit the directory?</text>
+<text x="146" y="500.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">The record stays wrong, and the next feed puts the mistake back</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M375 264.376L395.25 264.376" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M392.75 253.543L409 264.376L392.75 275.209Z" fill="#5b6f8c"/>
+<path d="M751 264.376L771.25 264.376" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M768.75 253.543L785 264.376L768.75 275.209Z" fill="#5b6f8c"/>
+<path d="M1127 264.376L1147.25 264.376" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1144.75 253.543L1161 264.376L1144.75 275.209Z" fill="#5b6f8c"/>
+</g>
+</svg>

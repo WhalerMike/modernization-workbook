@@ -22,7 +22,7 @@ lifecycle_review: 2027-04-01
 Acceptance tests and who signs them. The validation report. Dry run, cutover and rollback. Proving HR is the sole source. Closing the ticket path. Where an agency does already run an HR connector.
 :::
 
-![Acceptance and cutover: acceptance tests by worker type, a signed validation report, a dry run on production data, cutover with rollback ready, seven days of proof that every change came from HR, then the ticket path closes for the population.](../../images/diagrams/b03-hr-identity/svg/appc-cutover-sequence.svg){fig-alt="Six boxes left to right: acceptance tests (business-language cases, by worker type); amber validation report (signed before cutover); dry run (production data, no writes); blue cutover (spot checks; rollback ready); green sole-source proof (every change for 7 days came from HR); red close the ticket path (manual account creation ends for the population)."}
+![Acceptance and cutover: acceptance tests by worker type, a signed validation report, a dry run on production data, cutover with rollback ready, seven days of proof that every change came from HR, then the ticket path closes for the population.](../../images/diagrams/b03-hr-identity/art/appc-cutover-sequence.png){fig-alt="Six steps. Acceptance tests: business-language cases, by worker type. Validation report: signed before cutover. Dry run: production data, with no writes. Cutover: spot checks, with rollback ready. Sole-source proof: every change for 7 days came from HR. Close the ticket path: manual account creation ends for the population."}
 
 ## Acceptance
 
@@ -57,6 +57,8 @@ A short report gates every cutover: the acceptance results, open defects and the
 ## Proving HR is the sole source
 
 The program's acceptance criterion *(risk-based recommended)*: for seven days after cutover, every create, change and disable for the population traces to an HR event and a provenance record. The provisioning logs record the outcome the provisioning service reached for each record it received,[^aC-prov-logs] so the comparison is between those logs and the directory's audit log: anything in the audit log without a matching provisioning record came from somewhere else. Any change that doesn't — a ticket, a script, a hand edit — is a finding, and the clock restarts once it is closed.
+
+![One change that HR didn't cause restarts the seven-day clock.](../../images/diagrams/b03-hr-identity/art/appc-clock-restarts.png){#fig-appc-clock-restarts fig-alt="A seven-day proof. For four days every change traces to HR. On day five someone edits an account by hand, which is a finding. The finding is closed, and the count starts again at day one. Seven clean days later, the proof holds and the ticket path can close."}
 
 ## Closing the ticket path
 

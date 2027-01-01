@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="878" viewBox="0 0 1536 878" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Four records, one person, no referee</title>
+<desc id="figure-desc">One person, recorded in four places that disagree. The OU tree says the account exists, but not whether the owner is still employed. The application user table says the login works, but not what position justified it. The spreadsheet says the contractor started, and is a copy the moment it is saved. The organization chart shows who reports to whom, and no policy engine can read it. No record is designated to win.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch02-four-opinions</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/02-why-hr-is-the-source-of-authority.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/02-why-hr-is-the-source-of-authority.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="878" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Four Records, One Person, No Referee</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask who works here and every system gives its own answer.</text>
+</g>
+<g id="one-worker" data-name="one-worker">
+<rect x="35" y="295.695" width="372" height="263.752" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="295.195" width="370" height="262.252" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="293.695" width="370" height="260.752" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(175 317.695) scale(1.91667)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="221" y="454.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">One worker</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" text-anchor="middle"><tspan x="221" y="492.69" font-weight="400" fill="#1f2a44">Employed? In what job?</tspan><tspan x="221" y="522.19" font-weight="400" fill="#1f2a44">Reporting to whom?</tspan></text>
+</g>
+<g id="the-account-exists" data-name="the-account-exists">
+<rect x="619" y="136" width="882" height="134.536" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="620" y="135.5" width="880" height="133.036" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="620" y="134" width="880" height="131.536" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(640 163.768) scale(1.50000)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="730" y="169" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Regional OU tree</text>
+<text x="730" y="201.95" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">"The account exists"</text>
+<text x="730" y="238.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Not whether its owner still works here</text>
+</g>
+<g id="the-login-works" data-name="the-login-works">
+<rect x="619" y="285.536" width="882" height="134.536" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="620" y="285.036" width="880" height="133.036" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="620" y="283.536" width="880" height="131.536" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(640 313.303) scale(1.50000)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-orange)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-orange)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="730" y="318.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Application user table</text>
+<text x="730" y="351.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">"The login works"</text>
+<text x="730" y="387.81" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Not which job justified it</text>
+</g>
+<g id="the-contractor-started" data-name="the-contractor-started">
+<rect x="619" y="435.071" width="882" height="134.536" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="620" y="434.571" width="880" height="133.036" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="620" y="433.071" width="880" height="131.536" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(640 462.839) scale(1.50000)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="730" y="468.07" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Spreadsheet</text>
+<text x="730" y="501.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">"The contractor started"</text>
+<text x="730" y="537.35" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">A copy the moment it is saved</text>
+</g>
+<g id="here-is-the-reporting-line" data-name="here-is-the-reporting-line">
+<rect x="619" y="584.607" width="882" height="134.536" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="620" y="584.107" width="880" height="133.036" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="620" y="582.607" width="880" height="131.536" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(640 612.374) scale(1.50000)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#33486e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-slate)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-slate)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-slate)"/></g>
+<text x="730" y="617.61" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Organization chart</text>
+<text x="730" y="650.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">"Here is the reporting line"</text>
+<text x="730" y="686.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">No policy engine can read it</text>
+</g>
+<g id="nobody-decides-which-one-is-right" data-name="nobody-decides-which-one-is-right">
+<rect x="35" y="742.142" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="741.642" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="740.142" width="1464" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(49.412 752.55) scale(1.77450)" fill="url(#ci-red)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="146" y="785.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Nobody decides which one is right</text>
+<text x="146" y="821.65" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">No record is designated to win</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M410 424.071L503 424.071" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M503 196.768L503 651.374" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M503 199.768L599 199.768" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M596.5 186.768L616 199.768L596.5 212.768Z" fill="#1158dc"/>
+<path d="M503 349.303L599 349.303" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M596.5 336.303L616 349.303L596.5 362.303Z" fill="#d96a10"/>
+<path d="M503 498.839L599 498.839" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M596.5 485.839L616 498.839L596.5 511.839Z" fill="#6a35e0"/>
+<path d="M503 648.374L599 648.374" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M596.5 635.374L616 648.374L596.5 661.374Z" fill="#5b6f8c"/>
+</g>
+</svg>

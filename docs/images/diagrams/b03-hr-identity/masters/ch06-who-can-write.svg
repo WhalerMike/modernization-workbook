@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="735" viewBox="0 0 1536 735" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who can write it can grant it</title>
+<desc id="figure-desc">One approved writer, the provisioning service, sets the attribute; the rule reads it and grants access. Three other paths could write the same attribute and must be closed: help desk edits, self-service, and Exchange administration, whose custom-attribute commands write the same slots. Any write by another account is a drift event.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch06-who-can-write</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="735" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Can Write It Can Grant It</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A rule gives access to whoever holds the value.</text>
+</g>
+<g id="one-writer" data-name="one-writer">
+<rect x="30" y="134" width="1476" height="209.349" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">One writer</text>
+</g>
+<g id="provisioning-service" data-name="provisioning-service">
+<rect x="53" y="192" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="445.333" height="133.349" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(74 210) scale(1.29167)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-green)" fill-rule="evenodd"/></g>
+<text x="154" y="234.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Provisioning service</text>
+<text x="154" y="269.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">The only writer</text>
+</g>
+<g id="the-attribute" data-name="the-attribute">
+<rect x="544.333" y="192" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="545.333" y="191.5" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="545.333" y="190" width="445.333" height="133.349" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(559.66 220) scale(1.52804)" fill="url(#ci-blue)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="645.333" y="233.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">The attribute</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="645.333" y="268.19" font-weight="400" fill="#1f2a44">For example, the</tspan><tspan x="645.333" y="296.44" font-weight="400" fill="#1f2a44">organization code</tspan></text>
+</g>
+<g id="access" data-name="access">
+<rect x="1035.67" y="192" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036.67" y="191.5" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036.67" y="190" width="445.333" height="133.349" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(1051 204.33) scale(1.52804)" fill="url(#ci-blue)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1136.67" y="234.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Access</text>
+<text x="1136.67" y="269.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Granted by rule</text>
+</g>
+<g id="three-doors-to-close" data-name="three-doors-to-close">
+<rect x="30" y="365.349" width="1476" height="209.349" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="403.35" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Three doors to close</text>
+</g>
+<g id="help-desk-edits" data-name="help-desk-edits">
+<rect x="53" y="423.349" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="422.849" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="421.349" width="445.333" height="133.349" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-headset-48-filled-1" data-fmw-icon="fluent/headset_48_filled.svg" data-fmw-icon-sha256="5b9768263ed35b01eece8266e5e5d57bd9476d22f52932c2401018fb2ce1b8f3" transform="translate(68.327 435.68) scale(1.52804)" fill="url(#ci-red)"><path d="M12.5 18a11.5 11.5 0 1 1 23 0v2h-5.25C29.01 20 28 21 28 22.25v7.5c0 1.24 1 2.25 2.25 2.25h3.5C36.1 32 38 30.1 38 27.75V18a14 14 0 1 0-28 0v14c0 4.56 3.7 8.25 8.25 8.25h.9a5 5 0 1 0 0-2.5h-.9A5.75 5.75 0 0 1 12.5 32v-.38q.8.38 1.75.38h3.5c1.24 0 2.25-1 2.25-2.25v-7.5c0-1.24-1-2.25-2.25-2.25H12.5z"/></g>
+<text x="154" y="465.37" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Help desk edits</text>
+<text x="154" y="500.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">A favor becomes access</text>
+</g>
+<g id="self-service" data-name="self-service">
+<rect x="544.333" y="423.349" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="545.333" y="422.849" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="545.333" y="421.349" width="445.333" height="133.349" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(565.333 441.349) scale(1.29167)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-red)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-red)"/></g>
+<text x="645.333" y="465.37" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Self-service</text>
+<text x="645.333" y="500.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">People set their own value</text>
+</g>
+<g id="exchange-admin" data-name="exchange-admin">
+<rect x="1035.67" y="423.349" width="447.333" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036.67" y="422.849" width="445.333" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036.67" y="421.349" width="445.333" height="133.349" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(1051 451.35) scale(1.52804)" fill="url(#ci-red)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text x="1136.67" y="464.37" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Exchange admin</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="1136.67" y="499.54" font-weight="400" fill="#1f2a44">Its commands write the</tspan><tspan x="1136.67" y="527.79" font-weight="400" fill="#1f2a44">same slots</tspan></text>
+</g>
+<g id="any-other-write-is-drift" data-name="any-other-write-is-drift">
+<rect x="35" y="598.698" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="598.198" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="596.698" width="1464" height="110" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(49.412 609.11) scale(1.77450)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="146" y="641.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Any other write is drift</text>
+<text x="146" y="678.21" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Find out who wrote it, and why</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M502.333 256.674L528.583 256.674" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M526.083 245.841L542.333 256.674L526.083 267.508Z" fill="#0a7a4b"/>
+<path d="M993.667 256.674L1019.92 256.674" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1017.42 245.841L1033.67 256.674L1017.42 267.508Z" fill="#0a7a4b"/>
+</g>
+</svg>

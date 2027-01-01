@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="540" viewBox="0 0 1536 540" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Contractor on Friday, employee on Monday</title>
+<desc id="figure-desc">A conversion shown as a timeline. Until Friday the person is a contractor; from Monday the person is an employee. One enterprise person key runs unbroken through both. At the change, access is worked out again from the new worker type. What must not happen is a second identity with a forgotten first account.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch04-conversion</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/04-attribute-authority.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/04-attribute-authority.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient></defs>
+<rect id="background" width="1536" height="540" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Contractor on Friday, Employee on Monday</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Same person, same key, new access.</text>
+</g>
+<g id="timeline" data-name="timeline">
+<rect x="50" y="234.5" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="70" y="234.5" width="698" height="44" rx="8" fill="url(#hO)"/>
+<text x="419" y="264.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Contractor</text>
+<rect x="768" y="234.5" width="698" height="44" rx="8" fill="url(#hB)"/>
+<text x="1117" y="264.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Employee</text>
+</g>
+<g id="the-worker-type-changes" data-name="the-worker-type-changes">
+<path d="M768 210.5V278.5" stroke="#5b6f8c" stroke-width="5"/>
+<circle cx="768" cy="256.5" r="11" fill="#fff" stroke="#5b6f8c" stroke-width="5"/>
+<text x="768" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#33475f" text-anchor="middle">The worker type changes</text>
+<text x="768" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44" text-anchor="middle">Access is worked out again</text>
+</g>
+<g id="timeline-2" data-name="timeline-2">
+<rect x="50" y="322.5" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="70" y="322.5" width="1396" height="44" rx="8" fill="url(#hG)"/>
+<text x="768" y="352.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">One enterprise person key</text>
+</g>
+<g id="one-identity" data-name="one-identity">
+<rect x="35" y="402.5" width="723" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="402" width="721" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="400.5" width="721" height="110" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(49.412 412.91) scale(1.77450)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="146" y="445.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">One identity</text>
+<text x="146" y="482.01" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">The same account, with new access</text>
+</g>
+<g id="not-two" data-name="not-two">
+<rect x="778" y="402.5" width="723" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="779" y="402" width="721" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="779" y="400.5" width="721" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-people2-1" data-fmw-original="fmw:color:people2" transform="translate(799 419.5) scale(1.50000)"><circle cx="35.5" cy="17" r="6" fill="#4c648c"/><path d="M25.5 38.8V36.37C25.5 28.59 30.3 26 35.5 26S45.5 28.59 45.5 36.37V38.8Q45.5 41 43.3 41H27.7Q25.5 41 25.5 38.8Z" fill="#4c648c"/><circle cx="18" cy="13.5" r="8.4" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M3.5 40.8V37.44C3.5 28.11 10.46 25 18 25S32.5 28.11 32.5 37.44V40.8Q32.5 43 30.3 43H5.7Q3.5 43 3.5 40.8Z" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="889" y="445.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Not two</text>
+<text x="889" y="482.01" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">A second account, and a first one nobody remembers</text>
+</g>
+</svg>

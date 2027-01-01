@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="604" viewBox="0 0 1536 604" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">When does the hire arrive?</title>
+<desc id="figure-desc">Two timelines for one hire, entered two weeks before the start date. Read by effective date, which is the default, the feed shows the hire only on the start date, and workflows catch up just three days past a trigger, so pre-hire steps set further ahead never run. Read by published date, the hire arrives when HR enters it, and the account, licenses and pass are ready for day one.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch05-read-by-published-date</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/05-the-provisioning-pipeline.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/05-the-provisioning-pipeline.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="hS2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient></defs>
+<rect id="background" width="1536" height="604" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">When Does the Hire Arrive?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The same record, read two ways.</text>
+</g>
+<g id="read-by-effective-date-the-default" data-name="read-by-effective-date-the-default">
+<text x="36" y="158" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Read by effective date (the default)</text>
+</g>
+<g id="timeline" data-name="timeline">
+<rect x="50" y="186" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="70" y="186" width="1005.12" height="44" rx="8" fill="url(#hS2)"/>
+<text x="572.56" y="216.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Nothing in the feed</text>
+<rect x="1075.12" y="186" width="390.88" height="44" rx="8" fill="url(#hR)"/>
+<text x="1270.56" y="216.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Too late</text>
+</g>
+<g id="hr-enters-the-hire" data-name="hr-enters-the-hire">
+<path d="M181.68 186V254" stroke="#5b6f8c" stroke-width="5"/>
+<circle cx="181.68" cy="208" r="11" fill="#fff" stroke="#5b6f8c" stroke-width="5"/>
+<text x="181.68" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#33475f" text-anchor="middle">HR enters the hire</text>
+<text x="181.68" y="309" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44" text-anchor="middle">Two weeks ahead</text>
+</g>
+<g id="start-date-it-appears" data-name="start-date-it-appears">
+<path d="M1075.12 186V254" stroke="#c81e1e" stroke-width="5"/>
+<circle cx="1075.12" cy="208" r="11" fill="#fff" stroke="#c81e1e" stroke-width="5"/>
+<text x="1075.12" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#b01616" text-anchor="middle">Start date: it appears</text>
+<text x="1075.12" y="309" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#1f2a44" text-anchor="middle">Pre-hire steps never ran</text>
+</g>
+<g id="read-by-published-date-recommended" data-name="read-by-published-date-recommended">
+<text x="36" y="376.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Read by published date (recommended)</text>
+</g>
+<g id="timeline-2" data-name="timeline-2">
+<rect x="50" y="404.5" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="181.68" y="404.5" width="893.44" height="44" rx="8" fill="url(#hG)"/>
+<text x="628.4" y="434.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Time to get ready</text>
+<rect x="1075.12" y="404.5" width="390.88" height="44" rx="8" fill="url(#hB)"/>
+<text x="1270.56" y="434.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">At work</text>
+</g>
+<g id="it-appears-at-once" data-name="it-appears-at-once">
+<path d="M181.68 404.5V472.5" stroke="#0a7a4b" stroke-width="5"/>
+<circle cx="181.68" cy="426.5" r="11" fill="#fff" stroke="#0a7a4b" stroke-width="5"/>
+<text x="181.68" y="500.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#076540" text-anchor="middle">It appears at once</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" text-anchor="middle"><tspan x="181.68" y="527.5" font-weight="400" fill="#1f2a44">The pipeline holds the</tspan><tspan x="181.68" y="554" font-weight="400" fill="#1f2a44">effective date</tspan></text>
+</g>
+<g id="start-date-ready" data-name="start-date-ready">
+<path d="M1075.12 404.5V472.5" stroke="#1158dc" stroke-width="5"/>
+<circle cx="1075.12" cy="426.5" r="11" fill="#fff" stroke="#1158dc" stroke-width="5"/>
+<text x="1075.12" y="500.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">Start date: ready</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.5" text-anchor="middle"><tspan x="1075.12" y="527.5" font-weight="400" fill="#1f2a44">Account, licenses and</tspan><tspan x="1075.12" y="554" font-weight="400" fill="#1f2a44">pass waiting</tspan></text>
+</g>
+</svg>

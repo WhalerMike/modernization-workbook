@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="802" viewBox="0 0 1536 802" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The standard is the contract</title>
+<desc id="figure-desc">OPM data standards are the contract. Their standard elements are agency or subelement, personnel office identifier, duty station, occupational series, pay plan and grade, supervisory status, tenure, appointment and work schedule, and nature of action with its effective date. Core HCM fields implement the standard and are not the contract. One governed crosswalk maps them into the agency-owned canonical model: enterprise person key, organization and location codes, position category, worker type and status, and lifecycle event. Entra ID and Active Directory receive native attributes first, coded extension attributes, hire and leave dates, and the manager relationship. Contractors and vendors are not in HRIT and join the model from their own sources: the Core HCM contingent worker, PIV enrollment and sponsorship, and the contractor suitability register, with one authority per fact and a federal sponsor accountable.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch06-standard-attribute-layer</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b03-hr-identity/svg/ch06-standard-attribute-layer.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient></defs>
+<rect id="background" width="1536" height="802" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Standard Is the Contract</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One crosswalk carries it into the identity model.</text>
+</g>
+<g id="opm-data-standards" data-name="opm-data-standards">
+<rect x="35" y="136" width="443.333" height="465.5" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="441.333" height="464" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="441.333" height="462.5" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 194V144a10 10 0 0 1 10-10H467.333a10 10 0 0 1 10 10V194Z" fill="url(#hO)"/>
+<text x="256.667" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">OPM data standards</text>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(214.667 214) scale(1.75000)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-orange)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-orange)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="256.667" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00" text-anchor="middle">The contract</text>
+<circle cx="62" cy="363.52" r="4.5" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2"><tspan x="78" y="370.78" font-weight="400" fill="#1f2a44">Agency, personnel office,</tspan><tspan x="78" y="401.03" font-weight="400" fill="#1f2a44">duty station</tspan></text>
+<circle cx="62" cy="432.02" r="4.5" fill="#d96a10"/>
+<text x="78" y="439.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Series, pay plan, grade</text>
+<circle cx="62" cy="470.27" r="4.5" fill="#d96a10"/>
+<text x="78" y="477.53" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Supervisory status</text>
+<circle cx="62" cy="508.52" r="4.5" fill="#d96a10"/>
+<text x="78" y="515.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Tenure, appointment, schedule</text>
+<circle cx="62" cy="546.77" r="4.5" fill="#d96a10"/>
+<text x="78" y="554.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Nature of action and its date</text>
+</g>
+<g id="canonical-model" data-name="canonical-model">
+<rect x="546.333" y="136" width="443.333" height="465.5" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="547.333" y="135.5" width="441.333" height="464" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="547.333" y="134" width="441.333" height="462.5" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M547.333 194V144a10 10 0 0 1 10-10H978.667a10 10 0 0 1 10 10V194Z" fill="url(#hB)"/>
+<text x="768" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Canonical model</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(726 214) scale(1.75000)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#0d55d8"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#0d55d8"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="768" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">Owned by the agency</text>
+<circle cx="573.333" cy="363.52" r="4.5" fill="#1158dc"/>
+<text x="589.333" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Enterprise person key</text>
+<circle cx="573.333" cy="401.77" r="4.5" fill="#1158dc"/>
+<text x="589.333" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Organization and location codes</text>
+<circle cx="573.333" cy="440.02" r="4.5" fill="#1158dc"/>
+<text x="589.333" y="447.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Position category</text>
+<circle cx="573.333" cy="478.27" r="4.5" fill="#1158dc"/>
+<text x="589.333" y="485.53" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Worker type and status</text>
+<circle cx="573.333" cy="516.52" r="4.5" fill="#1158dc"/>
+<text x="589.333" y="523.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Lifecycle event</text>
+</g>
+<g id="entra-id-and-ad" data-name="entra-id-and-ad">
+<rect x="1057.67" y="136" width="443.333" height="465.5" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1058.67" y="135.5" width="441.333" height="464" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1058.67" y="134" width="441.333" height="462.5" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1058.67 194V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V194Z" fill="url(#hG)"/>
+<text x="1279.33" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Entra ID and AD</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(1237.33 214) scale(4.66667)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="1279.33" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540" text-anchor="middle">What the directories receive</text>
+<circle cx="1084.67" cy="363.52" r="4.5" fill="#0a7a4b"/>
+<text x="1100.67" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Native attributes first</text>
+<circle cx="1084.67" cy="401.77" r="4.5" fill="#0a7a4b"/>
+<text x="1100.67" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Coded extension attributes</text>
+<circle cx="1084.67" cy="440.02" r="4.5" fill="#0a7a4b"/>
+<text x="1100.67" y="447.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Hire and leave dates</text>
+<circle cx="1084.67" cy="478.27" r="4.5" fill="#0a7a4b"/>
+<text x="1100.67" y="485.53" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Manager relationship</text>
+</g>
+<g id="contractors-and-vendors-join-from-their-own-sour" data-name="contractors-and-vendors-join-from-their-own-sour">
+<rect x="35" y="644.5" width="1466" height="134.536" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="644" width="1464" height="133.036" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="642.5" width="1464" height="131.536" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(49.412 665.68) scale(2.66175)" fill="url(#ci-purple)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="146" y="677.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Not in federal HR</text>
+<text x="146" y="710.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Contractors and vendors join from their own sources</text>
+<text x="146" y="746.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Contingent worker record, PIV sponsorship and suitability register. One authority per fact, and a federal sponsor.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M480.333 365.25L530.583 365.25" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M528.083 354.417L544.333 365.25L528.083 376.083Z" fill="#5b6f8c"/>
+<path d="M991.667 365.25L1041.92 365.25" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1039.42 354.417L1055.67 365.25L1039.42 376.083Z" fill="#5b6f8c"/>
+<path d="M768 640.5L768 622.75" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M783.167 625.25L768 602.5L752.833 625.25Z" fill="#6a35e0"/>
+</g>
+</svg>

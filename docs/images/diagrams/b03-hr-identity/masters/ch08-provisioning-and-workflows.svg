@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="550" viewBox="0 0 1536 550" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who does what</title>
+<desc id="figure-desc">Two Microsoft services share the work. An HR event, an effective-dated personnel action, goes to inbound provisioning, which creates the account, keeps attributes current, and enables or disables it from HR status. Dates and status pass to Lifecycle Workflows, which act only on users who already exist: pre-hire and day-one tasks, mover re-evaluation, leaver tasks. Custom task extensions carry the steps outside Entra: card management, Intune and applications.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch08-provisioning-and-workflows</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b03-hr-identity/svg/ch08-provisioning-and-workflows.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient></defs>
+<rect id="background" width="1536" height="550" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Does What</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One service makes the account. The other works with people who already have one.</text>
+</g>
+<g id="hr-event" data-name="hr-event">
+<rect x="35" y="136" width="333.5" height="389" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="331.5" height="387.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="331.5" height="386" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 194V144a10 10 0 0 1 10-10H357.5a10 10 0 0 1 10 10V194Z" fill="url(#hO)"/>
+<text x="201.75" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">HR event</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(159.75 214) scale(1.75000)"><circle cx="10.5" cy="16" r="5.6" fill="#f08a35"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#f08a35"/><circle cx="37.5" cy="16" r="5.6" fill="#cf5200"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#cf5200"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="201.75" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00" text-anchor="middle">A personnel action</text>
+<circle cx="62" cy="363.52" r="4.5" fill="#d96a10"/>
+<text x="78" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">With an effective date</text>
+</g>
+<g id="inbound-provisioning" data-name="inbound-provisioning">
+<rect x="412.5" y="136" width="333.5" height="389" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="413.5" y="135.5" width="331.5" height="387.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="413.5" y="134" width="331.5" height="386" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M413.5 194V144a10 10 0 0 1 10-10H735a10 10 0 0 1 10 10V194Z" fill="url(#hB)"/>
+<text x="579.25" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Inbound provisioning</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(537.25 214) scale(4.66667)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="579.25" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">Creates and updates</text>
+<circle cx="439.5" cy="363.52" r="4.5" fill="#1158dc"/>
+<text x="455.5" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Creates the account</text>
+<circle cx="439.5" cy="401.77" r="4.5" fill="#1158dc"/>
+<text x="455.5" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Keeps attributes current</text>
+<circle cx="439.5" cy="440.02" r="4.5" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2"><tspan x="455.5" y="447.28" font-weight="400" fill="#1f2a44">Enables or disables from</tspan><tspan x="455.5" y="477.53" font-weight="400" fill="#1f2a44">HR status</tspan></text>
+</g>
+<g id="lifecycle-workflows" data-name="lifecycle-workflows">
+<rect x="790" y="136" width="333.5" height="389" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="791" y="135.5" width="331.5" height="387.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="791" y="134" width="331.5" height="386" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M791 194V144a10 10 0 0 1 10-10H1112.5a10 10 0 0 1 10 10V194Z" fill="url(#hG)"/>
+<text x="956.75" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Lifecycle Workflows</text>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(907.06 206.31) scale(4.14050)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="956.75" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540" text-anchor="middle">Acts on existing users</text>
+<circle cx="817" cy="363.52" r="4.5" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2"><tspan x="833" y="370.78" font-weight="400" fill="#1f2a44">Pre-hire and</tspan><tspan x="833" y="401.03" font-weight="400" fill="#1f2a44">day-one tasks</tspan></text>
+<circle cx="817" cy="432.02" r="4.5" fill="#0a7a4b"/>
+<text x="833" y="439.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Mover re-evaluation</text>
+<circle cx="817" cy="470.27" r="4.5" fill="#0a7a4b"/>
+<text x="833" y="477.53" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Leaver tasks</text>
+</g>
+<g id="custom-extensions" data-name="custom-extensions">
+<rect x="1167.5" y="136" width="333.5" height="389" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1168.5" y="135.5" width="331.5" height="387.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1168.5" y="134" width="331.5" height="386" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1168.5 194V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V194Z" fill="url(#hP)"/>
+<text x="1334.25" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Custom extensions</text>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(1284.6 206.31) scale(2.07025)" fill="url(#ci-purple)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="1334.25" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf" text-anchor="middle">Reaches outside Entra</text>
+<circle cx="1194.5" cy="363.52" r="4.5" fill="#6a35e0"/>
+<text x="1210.5" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Card management</text>
+<circle cx="1194.5" cy="401.77" r="4.5" fill="#6a35e0"/>
+<text x="1210.5" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Intune</text>
+<circle cx="1194.5" cy="440.02" r="4.5" fill="#6a35e0"/>
+<text x="1210.5" y="447.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Applications</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370.5 327L396.75 327" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M394.25 316.167L410.5 327L394.25 337.833Z" fill="#5b6f8c"/>
+<path d="M748 327L774.25 327" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M771.75 316.167L788 327L771.75 337.833Z" fill="#5b6f8c"/>
+<path d="M1125.5 327L1151.75 327" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1149.25 316.167L1165.5 327L1149.25 337.833Z" fill="#5b6f8c"/>
+</g>
+</svg>

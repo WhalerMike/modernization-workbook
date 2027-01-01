@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="662" viewBox="0 0 1536 662" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Closed is not the same as gone</title>
+<desc id="figure-desc">What happens to open sessions after an account is disabled and its refresh tokens are revoked. New sign-ins stop at once. Access tokens already issued work until they expire, one hour by default, or less where the application supports continuous access evaluation. An application's own session lasts until that application ends it.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch08-sessions-outlive-disable</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient></defs>
+<rect id="background" width="1536" height="662" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Closed Is Not the Same as Gone</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">What is still open after you disable an account.</text>
+</g>
+<g id="new-sign-ins" data-name="new-sign-ins">
+<text x="36" y="158" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">New sign-ins</text>
+</g>
+<g id="timeline" data-name="timeline">
+<rect x="50" y="186" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="70" y="186" width="1396" height="44" rx="8" fill="url(#hG)"/>
+<text x="768" y="216.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Blocked at once</text>
+</g>
+<g id="tokens-already-issued" data-name="tokens-already-issued">
+<text x="36" y="288" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Tokens already issued</text>
+</g>
+<g id="timeline-2" data-name="timeline-2">
+<rect x="50" y="316" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="70" y="316" width="530.48" height="44" rx="8" fill="url(#hO)"/>
+<text x="335.24" y="346.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">One hour by default</text>
+<rect x="600.48" y="316" width="865.52" height="44" rx="8" fill="url(#hG)"/>
+<text x="1033.24" y="346.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Expired</text>
+</g>
+<g id="an-application-s-own-session" data-name="an-application-s-own-session">
+<text x="36" y="418" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">An application's own session</text>
+</g>
+<g id="timeline-3" data-name="timeline-3">
+<rect x="50" y="446" width="1436" height="44" rx="22" fill="#eaeff6" stroke="#8fa3bd" stroke-width="2"/>
+<rect x="70" y="446" width="1396" height="44" rx="8" fill="url(#hR)"/>
+<text x="768" y="476.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">Until that application ends it</text>
+</g>
+<g id="continuous-access-evaluation-shortens-the-middle" data-name="continuous-access-evaluation-shortens-the-middle">
+<rect x="35" y="526" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="525.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="524" width="1464" height="110" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 543) scale(1.50000)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="569.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Continuous access evaluation shortens the middle one</text>
+<text x="146" y="605.51" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">Only for applications that support it</text>
+</g>
+</svg>

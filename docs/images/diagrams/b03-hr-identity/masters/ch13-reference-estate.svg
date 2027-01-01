@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="634" viewBox="0 0 1536 634" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Before and after</title>
+<desc id="figure-desc">Two rows. Before, with no HR-driven identity: an HR system that knows every hire, move and separation reaches IT only through tickets and email, which feed Active Directory, where accounts are created by hand, which syncs to Entra ID. After, with HR-driven identity: Core HCM, with OPM standard attributes, feeds a governed identity model with a record of every event, which feeds Entra ID for cloud-managed populations, and Active Directory only where it is still needed.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch13-reference-estate</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/13-reference-deployment.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/13-reference-deployment.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b03-hr-identity/svg/ch13-reference-estate.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="634" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Before and After</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">An illustrative agency, not a real one.</text>
+</g>
+<g id="before-tickets" data-name="before-tickets">
+<rect x="30" y="134" width="1476" height="240.198" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Before: tickets</text>
+</g>
+<g id="hr-system" data-name="hr-system">
+<rect x="53" y="192" width="329" height="167.198" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="327" height="165.698" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="327" height="164.198" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(74 210) scale(1.29167)"><circle cx="10.5" cy="16" r="5.6" fill="#647ba2"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#647ba2"/><circle cx="37.5" cy="16" r="5.6" fill="#33486e"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#33486e"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="154" y="234.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">HR system</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="154" y="269.19" font-weight="400" fill="#1f2a44">Knows every hire,</tspan><tspan x="154" y="297.44" font-weight="400" fill="#1f2a44">move and separation</tspan></text>
+</g>
+<g id="tickets-and-email" data-name="tickets-and-email">
+<rect x="420" y="192" width="329" height="167.198" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="421" y="191.5" width="327" height="165.698" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="421" y="190" width="327" height="164.198" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(435.33 235.43) scale(1.52804)" fill="url(#ci-red)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="521" y="233.02" font-weight="700" fill="#b01616">Tickets and</tspan><tspan x="521" y="263.87" font-weight="700" fill="#b01616">email</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="521" y="299.04" font-weight="400" fill="#1f2a44">The only way to</tspan><tspan x="521" y="327.29" font-weight="400" fill="#1f2a44">reach IT</tspan></text>
+</g>
+<g id="active-directory" data-name="active-directory">
+<rect x="787" y="192" width="329" height="167.198" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="191.5" width="327" height="165.698" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="190" width="327" height="164.198" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(808 210) scale(1.29167)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="888" y="234.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Active Directory</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="888" y="269.19" font-weight="400" fill="#1f2a44">Accounts made</tspan><tspan x="888" y="297.44" font-weight="400" fill="#1f2a44">by hand</tspan></text>
+</g>
+<g id="entra-id" data-name="entra-id">
+<rect x="1154" y="192" width="329" height="167.198" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1155" y="191.5" width="327" height="165.698" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1155" y="190" width="327" height="164.198" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(1175 210) scale(3.44444)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="1255" y="234.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Entra ID</text>
+<text x="1255" y="269.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6" font-weight="400" fill="#1f2a44">Synced from AD</text>
+</g>
+<g id="after-hr-driven" data-name="after-hr-driven">
+<rect x="30" y="396.198" width="1476" height="209.349" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="434.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">After: HR-driven</text>
+</g>
+<g id="core-hcm" data-name="core-hcm">
+<rect x="53" y="454.198" width="329" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="453.698" width="327" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="452.198" width="327" height="133.349" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(74 487.872) scale(1.29167)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="154" y="495.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Core HCM</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="154" y="530.39" font-weight="400" fill="#1f2a44">OPM standard</tspan><tspan x="154" y="558.64" font-weight="400" fill="#1f2a44">attributes</tspan></text>
+</g>
+<g id="governed-model" data-name="governed-model">
+<rect x="420" y="454.198" width="329" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="421" y="453.698" width="327" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="421" y="452.198" width="327" height="133.349" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-people-2" data-fmw-original="fmw:color:people" transform="translate(441 487.872) scale(1.29167)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#0d55d8"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#0d55d8"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="521" y="495.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Governed model</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="521" y="530.39" font-weight="400" fill="#1f2a44">A record of</tspan><tspan x="521" y="558.64" font-weight="400" fill="#1f2a44">every event</tspan></text>
+</g>
+<g id="entra-id-2" data-name="entra-id-2">
+<rect x="787" y="454.198" width="329" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="453.698" width="327" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="452.198" width="327" height="133.349" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-id-2" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(808 487.872) scale(3.44444)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="888" y="495.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Entra ID</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="888" y="530.39" font-weight="400" fill="#1f2a44">Cloud-managed</tspan><tspan x="888" y="558.64" font-weight="400" fill="#1f2a44">people</tspan></text>
+</g>
+<g id="active-directory-2" data-name="active-directory-2">
+<rect x="1154" y="454.198" width="329" height="136.349" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1155" y="453.698" width="327" height="134.849" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1155" y="452.198" width="327" height="133.349" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-ad-2" data-fmw-original="fmw:color:ad" transform="translate(1175 487.872) scale(1.29167)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="1255" y="495.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Active Directory</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.6"><tspan x="1255" y="530.39" font-weight="400" fill="#1f2a44">Only where</tspan><tspan x="1255" y="558.64" font-weight="400" fill="#1f2a44">still needed</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M384 272.099L404.25 272.099" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M401.75 261.266L418 272.099L401.75 282.932Z" fill="#c81e1e"/>
+<path d="M751 272.099L771.25 272.099" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M768.75 261.266L785 272.099L768.75 282.932Z" fill="#c81e1e"/>
+<path d="M1118 272.099L1138.25 272.099" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1135.75 261.266L1152 272.099L1135.75 282.932Z" fill="#c81e1e"/>
+<path d="M384 518.872L404.25 518.872" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M401.75 508.039L418 518.872L401.75 529.706Z" fill="#0a7a4b"/>
+<path d="M751 518.872L771.25 518.872" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M768.75 508.039L785 518.872L768.75 529.706Z" fill="#0a7a4b"/>
+<path d="M1118 518.872L1138.25 518.872" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M1135.75 508.039L1152 518.872L1135.75 529.706Z" fill="#0a7a4b"/>
+</g>
+</svg>

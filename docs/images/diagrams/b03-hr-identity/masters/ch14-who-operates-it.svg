@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="652" viewBox="0 0 1536 652" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who runs the system that gets the data?</title>
+<desc id="figure-desc">Three kinds of recipient. A provider operating a system for the agency: the Privacy Act's requirements apply to that system, with a notice, a routine use that permits disclosure to the contractor, and enforceable contract clauses. Another agency or a shared-service provider: a routine-use disclosure, and usually an information exchange agreement. The agency's own staff who need the record for their duties: need-to-know inside the agency, with no accounting of disclosures. The privacy office makes the determination in every case.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch14-who-operates-it</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027 (publication directed; review on the published pages)</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2027-01-01</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/14-privacy-for-workforce-identity.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/14-privacy-for-workforce-identity.md</fmw:source>
+</metadata>
+<defs><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient></defs>
+<rect id="background" width="1536" height="652" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Runs the System That Gets the Data?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The answer points to the privacy rule. The privacy office decides each case.</text>
+</g>
+<g id="your-own-staff" data-name="your-own-staff">
+<rect x="35" y="136" width="459.333" height="358.75" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="457.333" height="357.25" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="457.333" height="355.75" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M36 194V144a10 10 0 0 1 10-10H483.333a10 10 0 0 1 10 10V194Z" fill="url(#hG)"/>
+<text x="264.667" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Your own staff</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(222.667 214) scale(1.75000)"><circle cx="10.5" cy="16" r="5.6" fill="#2fae78"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2fae78"/><circle cx="37.5" cy="16" r="5.6" fill="#08734b"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#08734b"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="264.667" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540" text-anchor="middle">Inside the agency</text>
+<circle cx="62" cy="363.52" r="4.5" fill="#0a7a4b"/>
+<text x="78" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Who need it for their duties</text>
+<circle cx="62" cy="401.77" r="4.5" fill="#0a7a4b"/>
+<text x="78" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Need-to-know</text>
+<circle cx="62" cy="440.02" r="4.5" fill="#0a7a4b"/>
+<text x="78" y="447.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">No accounting of disclosures</text>
+</g>
+<g id="a-provider-working-for-you" data-name="a-provider-working-for-you">
+<rect x="538.333" y="136" width="459.333" height="358.75" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="539.333" y="135.5" width="457.333" height="357.25" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="539.333" y="134" width="457.333" height="355.75" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M539.333 194V144a10 10 0 0 1 10-10H986.667a10 10 0 0 1 10 10V194Z" fill="url(#hB)"/>
+<text x="768" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">A provider working for you</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(726 214) scale(1.75000)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="768" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">By or on behalf of the agency</text>
+<circle cx="565.333" cy="363.52" r="4.5" fill="#1158dc"/>
+<text x="581.333" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Privacy Act applies to that system</text>
+<circle cx="565.333" cy="401.77" r="4.5" fill="#1158dc"/>
+<text x="581.333" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Notice and routine use</text>
+<circle cx="565.333" cy="440.02" r="4.5" fill="#1158dc"/>
+<text x="581.333" y="447.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Clauses in the contract</text>
+</g>
+<g id="another-agency" data-name="another-agency">
+<rect x="1041.67" y="136" width="459.333" height="358.75" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1042.67" y="135.5" width="457.333" height="357.25" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1042.67" y="134" width="457.333" height="355.75" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M1042.67 194V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V194Z" fill="url(#hO)"/>
+<text x="1271.33" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Another agency</text>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(1229.33 214) scale(1.75000)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="1271.33" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00" text-anchor="middle">Or a shared-service provider</text>
+<circle cx="1068.67" cy="363.52" r="4.5" fill="#d96a10"/>
+<text x="1084.67" y="370.78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">A routine use</text>
+<circle cx="1068.67" cy="401.77" r="4.5" fill="#d96a10"/>
+<text x="1084.67" y="409.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Usually an exchange agreement</text>
+<circle cx="1068.67" cy="440.02" r="4.5" fill="#d96a10"/>
+<text x="1084.67" y="447.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.2" font-weight="400" fill="#1f2a44">Keep an accounting</text>
+</g>
+<g id="the-privacy-office-decides-each-case" data-name="the-privacy-office-decides-each-case">
+<rect x="35" y="515.75" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="515.25" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="513.75" width="1464" height="110" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(56 532.75) scale(1.50000)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-purple)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-purple)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<text x="146" y="558.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">The privacy office decides each case</text>
+<text x="146" y="595.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.6" font-weight="400" fill="#1f2a44">This picture helps you ask the question. It does not answer it.</text>
+</g>
+</svg>

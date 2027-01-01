@@ -22,7 +22,7 @@ lifecycle_review: 2027-04-01
 The privacy basis for the feed. What to minimize. How each leg is protected. How the service authenticates and what it may never hold. What the logs may contain. The ISSO's review checklist.
 :::
 
-![Protecting the data flow: Core HCM sends only what identity decisions read, over TLS under a confirmed Privacy Act disclosure basis; the middleware authenticates without secrets and writes with least privilege; operational logs carry the person key and a payload hash, and full payloads go only to an access-controlled audit store.](../../images/diagrams/b03-hr-identity/svg/appb-data-flow-protection.svg){fig-alt="Left to right: an amber Core HCM box (system of records under the Privacy Act) connects with a line labelled TLS and disclosure basis to a blue middleware-in-boundary box (managed identity or certificate; no client secrets), which connects with a line labelled TLS and least privilege to a blue Entra ID and AD box (only the attributes a decision reads). Dashed lines from the middleware go to an operational logs box (person key and payload hash only) and a violet audit store box (full payloads, access-controlled, retained by schedule)."}
+![Protecting the data flow: Core HCM sends only what identity decisions read, over TLS under a confirmed Privacy Act disclosure basis; the middleware authenticates without secrets and writes with least privilege; operational logs carry the person key and a payload hash, and full payloads go only to an access-controlled audit store.](../../images/diagrams/b03-hr-identity/art/appb-data-flow-protection.png){fig-alt="Core HCM, a system of records under the Privacy Act, connects over TLS, under a confirmed disclosure basis, to middleware inside the agency's boundary, which uses a managed identity or a certificate and no client secrets. It connects over TLS with least privilege to Entra ID and AD, which receive only the attributes a decision reads. Operational logs receive the person key and a payload hash only. An access-controlled audit store receives the full payloads, retained by schedule."}
 
 ## The privacy basis
 
@@ -60,6 +60,8 @@ The privacy basis for the feed. What to minimize. How each leg is protected. How
 ## A pause switch
 
 Mis-provisioning at scale — a bad mapping, a reorganization file loaded twice — can disable or re-scope thousands of accounts in one cycle. Keep a documented pause: stop the provisioning job, quarantine the batch, and resume only after review. Pausing a job through Microsoft Graph takes a permission the upload client doesn't hold, so the pause belongs to an operator role, not to the middleware.[^aB-pause] Detect it, too: a delta far larger than normal for a cycle is held for confirmation before it applies. On the Entra side, accidental deletions prevention quarantines the provisioning job when a cycle's disables and deletions exceed a set threshold;[^aB-accidental][^aB-api-faqs] the middleware's own large-delta check covers mass re-scoping, which that threshold doesn't count.
+
+![A change far larger than normal waits for a person to confirm it.](../../images/diagrams/b03-hr-identity/art/appb-large-change-hold.png){#fig-appb-large-change-hold fig-alt="Two cycles reach the same check. A normal cycle, with a typical number of changes, goes through. A cycle far larger than normal, for example a reorganization file loaded twice, is held for a person to confirm. The pause switch belongs to an operator role, not to the middleware."}
 
 ## ISSO review checklist
 
