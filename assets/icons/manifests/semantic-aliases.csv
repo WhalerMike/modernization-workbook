@@ -1,0 +1,124 @@
+concept,icon_id,meaning,group
+entra_id,microsoft:entra:id,Microsoft Entra ID,Microsoft security and identity products
+entra_id_governance,microsoft:entra:id-governance,Microsoft Entra ID Governance,Microsoft security and identity products
+entra_verified_id,microsoft:entra:verified-id,Microsoft Entra Verified ID,Microsoft security and identity products
+entra_workload_id,microsoft:entra:workload-id,Microsoft Entra Workload ID,Microsoft security and identity products
+entra_internet_access,microsoft:entra:internet-access,Microsoft Entra Internet Access,Microsoft security and identity products
+entra_private_access,microsoft:entra:private-access,Microsoft Entra Private Access,Microsoft security and identity products
+global_secure_access,microsoft:azure:entra-gsa,Global Secure Access,Microsoft security and identity products
+entra_connect,microsoft:azure:entra-connect,Microsoft Entra Connect,Microsoft security and identity products
+entra_domain_services,microsoft:azure:entra-domain-services,"Microsoft Entra Domain Services, the managed domain service; not Active Directory",Microsoft security and identity products
+active_directory,fmw:directory:active-directory,"On-premises Active Directory Domain Services (AD DS). Drawn for the workbook, not a Microsoft icon: the packages have none",Microsoft security and identity products
+conditional_access,microsoft:azure:conditional-access,Conditional Access,Microsoft security and identity products
+privileged_identity_management,microsoft:azure:pim,Privileged Identity Management (PIM),Microsoft security and identity products
+multifactor_authentication,microsoft:azure:multifactor-authentication,Multifactor authentication (MFA),Microsoft security and identity products
+managed_identity,microsoft:azure:managed-identity,Managed identity for an Azure resource,Microsoft security and identity products
+app_registration,microsoft:azure:app-registrations,An app registration,Microsoft security and identity products
+enterprise_application,microsoft:azure:enterprise-apps,An enterprise application (service principal),Microsoft security and identity products
+entra_groups,microsoft:azure:groups,Groups in Microsoft Entra ID,Microsoft security and identity products
+entra_users,microsoft:azure:users,Users in Microsoft Entra ID,Microsoft security and identity products
+administrative_unit,microsoft:azure:administrative-units,An administrative unit,Microsoft security and identity products
+defender_for_cloud,microsoft:azure:defender-for-cloud,Microsoft Defender for Cloud,Microsoft security and identity products
+sentinel,microsoft:azure:sentinel,Microsoft Sentinel,Microsoft security and identity products
+key_vault,microsoft:azure:key-vault,Azure Key Vault,Microsoft security and identity products
+intune,microsoft:azure:intune,Microsoft Intune,Microsoft security and identity products
+device_compliance,microsoft:azure:device-compliance,An Intune device compliance policy,Microsoft security and identity products
+azure_arc,microsoft:azure:arc,Azure Arc,Azure platform products
+azure_policy,microsoft:azure:policy,Azure Policy,Azure platform products
+azure_monitor,microsoft:azure:monitor,Azure Monitor,Azure platform products
+log_analytics,microsoft:azure:log-analytics,A Log Analytics workspace,Azure platform products
+azure_update_manager,microsoft:azure:update-manager,Azure Update Manager,Azure platform products
+azure_automation,microsoft:azure:automation,Azure Automation,Azure platform products
+management_group,microsoft:azure:management-groups,An Azure management group,Azure platform products
+subscription,microsoft:azure:subscriptions,An Azure subscription,Azure platform products
+resource_group,microsoft:azure:resource-groups,An Azure resource group,Azure platform products
+virtual_machine,microsoft:azure:virtual-machine,An Azure virtual machine,Azure platform products
+virtual_network,microsoft:azure:virtual-network,An Azure virtual network,Azure platform products
+azure_firewall,microsoft:azure:firewall,Azure Firewall,Azure platform products
+azure_dns,microsoft:azure:dns-zones,An Azure DNS zone,Azure platform products
+private_link,microsoft:azure:private-link,Azure Private Link,Azure platform products
+expressroute,microsoft:azure:expressroute-circuits,An ExpressRoute circuit,Azure platform products
+virtual_wan,microsoft:azure:virtual-wans,Azure Virtual WAN,Azure platform products
+storage_account,microsoft:azure:storage-accounts,An Azure storage account,Azure platform products
+azure_sql_database,microsoft:azure:sql-database,Azure SQL Database,Azure platform products
+sql_managed_instance,microsoft:azure:sql-managed-instance,Azure SQL Managed Instance,Azure platform products
+logic_app,microsoft:azure:logic-apps,An Azure Logic App,Azure platform products
+function_app,microsoft:azure:function-apps,An Azure Functions app,Azure platform products
+azure_openai,microsoft:azure:azure-openai,Azure OpenAI,Azure platform products
+power_platform,microsoft:power-platform:power-platform,Microsoft Power Platform,Power Platform and Copilot
+power_apps,microsoft:power-platform:power-apps,Power Apps,Power Platform and Copilot
+power_automate,microsoft:power-platform:power-automate,Power Automate,Power Platform and Copilot
+dataverse,microsoft:power-platform:dataverse,Microsoft Dataverse,Power Platform and Copilot
+copilot_studio,microsoft:power-platform:copilot-studio,Microsoft Copilot Studio,Power Platform and Copilot
+agent_365,microsoft:power-platform:agent-365,Microsoft Agent 365,Power Platform and Copilot
+fabric,microsoft:fabric:fabric:48:color,Microsoft Fabric,Data and analytics products
+onelake,microsoft:fabric:one-lake:48:color,OneLake,Data and analytics products
+power_bi,microsoft:fabric:power-bi:48:color,Power BI,Data and analytics products
+purview,microsoft:fabric:purview:48:color,Microsoft Purview,Data and analytics products
+microsoft_copilot,microsoft:fabric:copilot:48:color,Microsoft Copilot,Data and analytics products
+person,microsoft:azure:users,One person or user account,People and identity
+workforce,microsoft:azure:groups,A group of people,People and identity
+help_desk,microsoft:azure:help-and-support,Help desk or support staff,People and identity
+administrator,microsoft:azure:entra-identity-roles-and-administrators,An administrator or privileged role,People and identity
+risky_user,microsoft:azure:entra-identity-risky-users,A user at risk,People and identity
+protection,microsoft:azure:security,Protection or a security control in general,Security
+security_baseline,microsoft:azure:security-baselines,A security or policy baseline,Security
+certificate,microsoft:azure:app-service-certificates,A digital certificate,Security
+key,microsoft:azure:keys,A cryptographic or access key,Security
+authoritative_database,microsoft:azure:production-ready-database,The approved system of record for a fact,Data and records
+document,microsoft:azure:file,A document,Data and records
+document_set,microsoft:azure:files,A set of documents,Data and records
+evidence_record,microsoft:azure:compliance,A signed-off evidence or compliance document,Data and records
+folder,microsoft:azure:folder-blank,A folder or file share,Data and records
+evidence_repository,microsoft:azure:storage-container,"A store of files, such as an evidence repository",Data and records
+table,microsoft:azure:table,A table of data,Data and records
+template,microsoft:azure:templates,A configuration template,Data and records
+image_file,microsoft:azure:image,A picture,Data and records
+audit_log,microsoft:azure:activity-log,A log of activity,Audit and monitoring
+monitoring,microsoft:azure:process-explorer,Activity or performance monitoring,Audit and monitoring
+metrics,microsoft:azure:metrics,Metrics or a trend over time,Audit and monitoring
+dashboard,microsoft:azure:dashboard,A dashboard,Audit and monitoring
+health,microsoft:azure:service-health,Health of a service,Audit and monitoring
+alert,microsoft:azure:alerts,An alert,Audit and monitoring
+search,microsoft:azure:search,Search or discovery,Audit and monitoring
+information,microsoft:azure:information,Information or a note,Audit and monitoring
+endpoint_device,microsoft:azure:devices,Managed workstations and mobile devices,Devices and location
+mobile_device,microsoft:azure:mobile,A mobile device,Devices and location
+server,microsoft:azure:server-farm,Servers,Devices and location
+software_update,microsoft:azure:software-updates,A software update,Devices and location
+location,microsoft:azure:location,A place or office location,Devices and location
+web_application,microsoft:azure:browser,A web application,Applications and automation
+source_code,microsoft:azure:code,Source code,Applications and automation
+script,microsoft:azure:dev-console,A script or command line,Applications and automation
+powershell,microsoft:azure:powershell,PowerShell,Applications and automation
+repository_branch,microsoft:azure:branch,A source-control branch,Applications and automation
+build,microsoft:azure:builds,A software build,Applications and automation
+components,microsoft:azure:cubes,Software components or packages,Applications and automation
+defect,microsoft:azure:bug,A defect,Applications and automation
+configuration,microsoft:azure:gear,Configuration,Applications and automation
+settings_controls,microsoft:azure:controls,Adjustable settings or parameters,Applications and automation
+transformation,microsoft:azure:input-output,"Data taken in, converted and sent out",Applications and automation
+interconnection,microsoft:azure:resource-linked,A link between two systems,Applications and automation
+workflow,microsoft:azure:workflow,A workflow or process,Applications and automation
+checklist,microsoft:azure:backlog,"A checklist, inventory or backlog",Governance and planning
+schedule,microsoft:azure:scheduler,A recurring schedule,Governance and planning
+duration,microsoft:azure:recent,Time or duration,Governance and planning
+version,microsoft:azure:versions,Versions of an item,Governance and planning
+budget,microsoft:azure:cost-budgets,A budget,Governance and planning
+cost,microsoft:azure:cost-management,Cost,Governance and planning
+cost_analysis,microsoft:azure:cost-analysis,Cost analysis,Governance and planning
+training,microsoft:azure:education,Training,Governance and planning
+reference_book,microsoft:azure:learn,A manual or learning material,Governance and planning
+guidance,microsoft:azure:guide,Guidance or direction,Governance and planning
+quick_start,microsoft:azure:quickstart-center,Getting started or launch,Governance and planning
+tools,microsoft:azure:toolbox,A toolkit,Governance and planning
+maintenance,microsoft:azure:troubleshoot,"Maintenance, repair or troubleshooting",Governance and planning
+tag,microsoft:azure:tag,A tag or label,Governance and planning
+microsoft_365,,The Microsoft 365 suite. Draw a plain labeled box,Products with no icon to use
+microsoft_365_copilot,,Microsoft 365 Copilot. Draw a plain labeled box,Products with no icon to use
+teams,,Microsoft Teams. Draw a plain labeled box,Products with no icon to use
+sharepoint,,SharePoint. Draw a plain labeled box,Products with no icon to use
+onedrive,,OneDrive. Draw a plain labeled box,Products with no icon to use
+exchange_online,,Exchange Online and Outlook. Draw a plain labeled box,Products with no icon to use
+defender_xdr,,Microsoft Defender XDR and Defender for Endpoint. Draw a plain labeled box,Products with no icon to use
+windows_server,,"Windows Server. Draw a plain labeled box, or use server for servers in general",Products with no icon to use

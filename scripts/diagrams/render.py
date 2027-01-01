@@ -39,11 +39,14 @@ import yaml
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[2]
-# Microsoft's product icons (Azure architecture icons), vendored with their terms in
-# scripts/diagrams/icons/. A card names one with `icon: <name>`; see icons/README.md.
-ICONS = Path(__file__).resolve().parent / "icons"
+# Icons come from the shared library, assets/icons/ (its README.md has the rules). A card names one with
+# `icon: <name>`: a name in manifests/diagram-names.csv, an alias, or a full icon ID.
+sys.path.insert(0, str(ROOT / "assets" / "icons"))
+import icon as icon_library  # noqa: E402
+
 ICON_PX = 26
 _icon_tmp: Path | None = None
+_library: icon_library.Library | None = None
 SERIES_ROOT = ROOT / "docs" / "images" / "diagrams"
 # Set per folder by use_dir().
 HERE = SRC = SVG = PNG = None
@@ -139,12 +142,17 @@ def icon_file(name: str) -> str:
     SVG, so the icon is rasterized at four times its size and tagged at 288 dpi: Graphviz
     then reads it as exactly ICON_PX points and draws it unscaled, sharp at 2x.
     """
-    hits = sorted(ICONS.glob(f"*/{name}.svg"))
-    if len(hits) != 1:
-        sys.exit(f"icon {name!r}: expected one scripts/diagrams/icons/*/{name}.svg, found {len(hits)}")
-    out = (_icon_tmp or Path(tempfile.gettempdir())) / f"icon-{name}.png"
+    global _library
+    if _library is None:
+        _library = icon_library.Library()
+    names = {r["name"]: r["icon_id"] for r in icon_library.read_csv(icon_library.DIAGRAM_NAMES)}
+    body, _ = _library.load(names.get(name) or _library.resolve(name))
+    folder = _icon_tmp or Path(tempfile.gettempdir())
+    out = folder / f"icon-{icon_library.slug(name)}.png"
     if not out.exists():
-        subprocess.run(["rsvg-convert", "-w", str(ICON_PX * 4), "-h", str(ICON_PX * 4), "-o", str(out), str(hits[0])], check=True)
+        source = out.with_suffix(".svg")
+        source.write_bytes(body)
+        subprocess.run(["rsvg-convert", "-w", str(ICON_PX * 4), "-h", str(ICON_PX * 4), "-o", str(out), str(source)], check=True)
         with Image.open(out) as im:
             im.load()
             im.save(out, dpi=(288, 288))
