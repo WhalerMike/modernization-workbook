@@ -29,10 +29,10 @@ class Masters(unittest.TestCase):
         return " | ".join(build_art.problems(self.master, width))
 
     def test_repository_masters(self):
-        width = build_art.measurer()
+        widths = {font: build_art.measurer(font) for font in build_art.FONTS}
         for m in build_art.masters([]):
             with self.subTest(master=m.name):
-                self.assertEqual(build_art.problems(m, width), [])
+                self.assertEqual(build_art.problems(m, widths[build_art.font_of(m)]), [])
 
     def test_good(self):
         self.assertEqual(self.found(GOOD), "")

@@ -15,8 +15,8 @@ different kind: render.py builds those.)
     python scripts/diagrams/build_art.py --check                 # exit 1 on a master that breaks a rule
 
 A PNG records the SHA-256 of the master it came from, so --check can tell when a master has changed since.
-The rules are in docs/images/diagrams/README.md. Building needs rsvg-convert, Pillow and the Open Sans font;
---check needs only Python, and also measures the text when Pillow and Open Sans are there.
+The rules are in docs/images/diagrams/README.md. Building needs rsvg-convert, Pillow and the master's font (Open Sans or Inter Tight);
+--check needs only Python, and also measures the text when Pillow and the font are there.
 """
 from __future__ import annotations
 
@@ -37,7 +37,7 @@ FMW = "{https://whalermike.github.io/modernization-workbook/ns/figure}"
 XLINK = "{http://www.w3.org/1999/xlink}href"
 KEY = "FMW master SHA-256"
 STATUS = ("draft", "approved")
-FONT = "Open Sans"
+FONTS = ("Open Sans", "Inter Tight")      # a master names one of these first in its font-family
 MIN_SIZE = 10.0       # on a 1,536-wide figure; the packet and icon labels are the smallest text
 BANNED = ("image", "foreignObject", "script", "style", "filter", "use", "symbol", "marker", "animate")
 
@@ -119,8 +119,9 @@ def build(master: Path, out: Path, width: int, layer: str | None, point: ET.Elem
     from PIL import Image
     from PIL.PngImagePlugin import PngInfo
 
-    if FONT not in subprocess.run(["fc-match", FONT], capture_output=True, text=True).stdout:
-        sys.exit(f"install the {FONT} font first: another font changes every line length")
+    font = font_of(master)
+    if font not in subprocess.run(["fc-match", font], capture_output=True, text=True).stdout:
+        sys.exit(f"install the {font} font first: another font changes every line length")
     with tempfile.TemporaryDirectory() as tmp:
         raw = Path(tmp) / "raw.png"
         cmd = ["rsvg-convert", "--keep-aspect-ratio", "-w", str(width), "-b", "white", "-o", str(raw)]
@@ -140,23 +141,38 @@ def build(master: Path, out: Path, width: int, layer: str | None, point: ET.Elem
         Image.open(raw).convert("RGB").save(out, optimize=True, pnginfo=info)
 
 
-def measurer():
-    """A function giving a text's width, or None when this computer can't measure Open Sans."""
+def font_of(master: Path) -> str:
+    """The font a master's text is set in: one of FONTS."""
+    found = re.search(r'font-family="([^",]+)', master.read_text(encoding="utf-8"))
+    return found.group(1) if found and found.group(1) in FONTS else FONTS[0]
+
+
+def measurer(font: str = "Open Sans"):
+    """A function giving a text's width, or None when this computer can't measure the font."""
     try:
         from PIL import ImageFont
-        path = subprocess.run(["fc-match", "-f", "%{file}", f"{FONT}:style=Regular"], capture_output=True, text=True).stdout
-        if "OpenSans" not in path or "Italic" in path:
-            return None
         fonts = {}
+
+        def load(weight: int):
+            style = {400: "Regular", 500: "Medium", 600: "SemiBold", 700: "Bold"}.get(weight, "Regular")
+            found = subprocess.run(["fc-match", "-f", "%{family}|%{file}", f"{font}:style={style}"],
+                                   capture_output=True, text=True).stdout
+            family, _, path = found.partition("|")
+            if font not in family.split(",") or "Italic" in path:
+                return None
+            f = ImageFont.truetype(path, 100)
+            if "[" in path:                                   # one file for every weight
+                order = [a["name"] for a in f.get_variation_axes()]
+                f.set_variation_by_axes([weight if n in (b"Weight", "Weight") else 100 for n in order])
+            return f
 
         def width(text: str, size: float, weight: int) -> float:
             if weight not in fonts:
-                f = ImageFont.truetype(path, 100)
-                order = [a["name"] for a in f.get_variation_axes()]
-                f.set_variation_by_axes([weight if n in (b"Weight", "Weight") else 100 for n in order])
-                fonts[weight] = f
+                fonts[weight] = load(weight) or fonts[400]
             return fonts[weight].getlength(text) * size / 100
-        return width
+
+        fonts[400] = load(400)
+        return width if fonts[400] else None
     except (ImportError, OSError, KeyError):
         return None
 
@@ -315,9 +331,9 @@ def rects(root: ET.Element) -> list[tuple]:
 
 
 def check(paths: list[Path]) -> int:
-    width, total = measurer(), 0
+    widths, total = {font: measurer(font) for font in FONTS}, 0
     for m in paths:
-        found = problems(m, width)
+        found = problems(m, widths[font_of(m)])
         total += len(found)
         for p in found:
             print(f"{m.relative_to(ROOT) if m.is_relative_to(ROOT) else m}: {p}")
@@ -326,7 +342,9 @@ def check(paths: list[Path]) -> int:
         with_icons = [str(m) for m in paths if "data-icon-id" in m.read_text(encoding="utf-8")]
         if with_icons:
             total += subprocess.run([sys.executable, str(icons), "check", *with_icons]).returncode != 0
-    print(f"{len(paths)} master(s) checked{'' if width else ' (text not measured: no Open Sans here)'}: {total} problem(s)")
+    missing = [font for font in FONTS if not widths[font]]
+    print(f"{len(paths)} master(s) checked"
+          f"{f' (text not measured in {chr(44).join(missing)}: not installed here)' if missing else ''}: {total} problem(s)")
     return 1 if total else 0
 
 

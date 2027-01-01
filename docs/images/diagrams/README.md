@@ -28,7 +28,8 @@ python scripts/diagrams/build_art.py --layers docs/images/diagrams/b09-network/m
 python scripts/diagrams/build_art.py --drafts --layer protect-it-first --out /tmp/preview docs/images/diagrams/b09-network/masters/sdwan-four-parts.svg
 ```
 
-**What makes it editable.** Lettering is live text in Open Sans (Segoe UI where it isn't installed). Each panel is a
+**What makes it editable.** Lettering is live text in Inter Tight (Inter or Segoe UI where it isn't
+installed); masters drawn before 2027 may still use Open Sans. Each panel is a
 named layer, and each connector, path and icon is its own group. There are only plain shapes: no pictures, filters,
 styles or linked files, so it opens the same in Inkscape, Illustrator, Figma and a browser.
 
@@ -50,9 +51,13 @@ styles or linked files, so it opens the same in Inkscape, Illustrator, Figma and
 - **Changing an approved master's content makes it a draft again** until the editor approves it.
 - **Icons are vendors' own artwork, unaltered**, tagged with `data-icon-id` and `data-icon-sha256`. A product with no
   icon that may be used gets a plain label. A drawing made for the workbook is tagged `data-fmw-original`.
-- **Ideas and on-premises servers use Microsoft's symbols** from [`assets/figure-icons/`](../../../assets/figure-icons/README.md),
-  tagged with `data-fmw-icon` and `data-fmw-icon-sha256`: a handshake for trusts, a server with a triangle for Active
-  Directory. A product icon stands only for its own product, never for an idea. `--check` compares each one with its file.
+- **Ideas and on-premises servers use the workbook's color icons,** in the color of the panel they sit in: purple in a
+  purple panel, slate in a gray one. Active Directory is a blue triangle with three linked circles, and a server is a
+  dark tower. They are drawn in the master and tagged `data-fmw-original="fmw:color:..."`.
+- **Where no color icon fits, use a Fluent icon** from [`assets/figure-icons/`](../../../assets/figure-icons/README.md),
+  tagged with `data-fmw-icon` and `data-fmw-icon-sha256` and filled with the panel's color. `--check` compares its shapes
+  with the file.
+- **A product keeps its own logo, unaltered,** and the logo stands only for that product, never for an idea.
 
 ### Overviews and point images
 
