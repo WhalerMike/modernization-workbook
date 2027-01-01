@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="928" viewBox="0 0 1536 928" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">A path that knows who is on it</title>
+<desc id="figure-desc">A proposal for later, not a decision yet. Every device already knows who is signed in, which application is used, and if the device is healthy. The flat network today throws that away: all traffic looks alike, people sign in once and ride for hours, and there are problems nobody can explain. The proposed overlay leases a path, called an OverlayTunnel, that carries user, application, device posture, location, token, lease and certificate chain, ends when its short token ends, and chooses a route for each application. What you gain is proof: each path shows who allowed it, a stolen session ends soon, and traffic leaves nearby. The program watches and records; it does not route packets or end tunnels.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch05-overlay-tunnel</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch05-overlay-tunnel.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="928" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">A Path That Knows Who Is on It</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A proposal for later, not a decision yet.</text>
+</g>
+<g id="who-is-signed-in-which-app-and-if-the-device-is-healthy-36-134" data-name="who-is-signed-in-which-app-and-if-the-device-is-healthy-36-134">
+<rect x="35" y="136" width="1466" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="120" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 156) scale(1.67)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="154" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Every device already knows</text>
+<text x="154" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Who is signed in, which app, and if the device is healthy</text>
+</g>
+<g id="flat-network-today" data-name="flat-network-today">
+<rect x="35" y="312" width="462" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="311.5" width="460" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="310" width="460" height="430" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 376V320a10 10 0 0 1 10-10H486a10 10 0 0 1 10 10V376Z" fill="url(#hR)"/>
+<text x="266" y="353.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Flat network today</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(204.47 384.47) scale(2.56360)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="266" y="529" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#b01616" text-anchor="middle">It throws that away</text>
+<circle cx="63.75" cy="559.85" r="3.91" fill="#c81e1e"/>
+<text x="79.85" y="567.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">All traffic looks alike</text>
+<circle cx="63.75" cy="600.33" r="3.91" fill="#c81e1e"/>
+<text x="79.85" y="607.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Sign in once, ride for hours</text>
+<circle cx="63.75" cy="640.81" r="3.91" fill="#c81e1e"/>
+<text x="79.85" y="648.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Problems nobody can explain</text>
+</g>
+<g id="proposed-overlay" data-name="proposed-overlay">
+<rect x="537" y="312" width="462" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="311.5" width="460" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="310" width="460" height="430" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M538 376V320a10 10 0 0 1 10-10H988a10 10 0 0 1 10 10V376Z" fill="url(#hB)"/>
+<text x="768" y="353.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Proposed overlay</text>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(706.47 384.47) scale(3.84540)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="768" y="529" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">A leased path</text>
+<circle cx="565.75" cy="559.85" r="3.91" fill="#1158dc"/>
+<text x="581.85" y="567.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Carries user, app and device</text>
+<circle cx="565.75" cy="600.33" r="3.91" fill="#1158dc"/>
+<text x="581.85" y="607.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Ends when its short token ends</text>
+<circle cx="565.75" cy="640.81" r="3.91" fill="#1158dc"/>
+<text x="581.85" y="648.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Chooses a route for each app</text>
+</g>
+<g id="what-you-gain" data-name="what-you-gain">
+<rect x="1039" y="312" width="462" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1040" y="311.5" width="460" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1040" y="310" width="460" height="430" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1040 376V320a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V376Z" fill="url(#hG)"/>
+<text x="1270" y="353.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">What you gain</text>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1218 394) scale(2.17)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1270" y="529" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#076540" text-anchor="middle">Proof</text>
+<circle cx="1067.75" cy="559.85" r="3.91" fill="#0a7a4b"/>
+<text x="1083.85" y="567.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Each path shows who allowed it</text>
+<circle cx="1067.75" cy="600.33" r="3.91" fill="#0a7a4b"/>
+<text x="1083.85" y="607.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A stolen session ends soon</text>
+<circle cx="1067.75" cy="640.81" r="3.91" fill="#0a7a4b"/>
+<text x="1083.85" y="648.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Traffic leaves nearby</text>
+</g>
+<g id="the-program-watches-and-records-36-772" data-name="the-program-watches-and-records-36-772">
+<rect x="35" y="774" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="773.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="772" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.86 786.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="152" y="842.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">The program watches and records</text>
+<text x="152" y="879.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It does not route packets or end tunnels. The agency&#x27;s own products do that.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M266 258L266 289.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M253 286.5L266 306L279 286.5Z" fill="#c81e1e"/>
+<path d="M768 258L768 289.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M755 286.5L768 306L781 286.5Z" fill="#1158dc"/>
+<path d="M1002 525L1019.1 525" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1016.5 512L1036 525L1016.5 538Z" fill="#0a7a4b"/>
+</g>
+</svg>

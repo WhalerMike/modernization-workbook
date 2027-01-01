@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="672" viewBox="0 0 1536 672" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three questions before you copy data</title>
+<desc id="figure-desc">Three questions before you copy data. One, who holds the truth? One writer; everything else is a copy. Two, how old may a copy be? Pick the oldest that is still correct. Three, which road does it need? Instant agreement stays in the region, and the rest is sent later. Instant agreement across an ocean costs a round trip every time, so ask for it only where you need it.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch04-three-questions</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/04-logical-centralization-and-token-security.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/04-logical-centralization-and-token-security.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="672" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Questions Before You Copy Data</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">They decide where it lives and how it travels.</text>
+</g>
+<g id="1" data-name="1">
+<rect x="35" y="136" width="452.67" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="450.67" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="450.67" height="350" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H476.67a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="261.33" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(205.33 218) scale(2.33)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="261.33" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#0b3fb8" text-anchor="middle">Who holds the truth?</text>
+<text x="261.33" y="400.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">One writer. Everything else is a copy.</text>
+</g>
+<g id="2" data-name="2">
+<rect x="541.67" y="136" width="452.67" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="542.67" y="135.5" width="450.67" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="542.67" y="134" width="450.67" height="350" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M542.67 200V144a10 10 0 0 1 10-10H983.33a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="768" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(701.74 207.74) scale(2.76080)" fill="url(#ci-purple)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="768" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#5a1fcf" text-anchor="middle">How old may a copy be?</text>
+<text x="768" y="400.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Pick the oldest that is still correct</text>
+</g>
+<g id="3" data-name="3">
+<rect x="1048.33" y="136" width="452.67" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1049.33" y="135.5" width="450.67" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1049.33" y="134" width="450.67" height="350" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1049.33 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1274.67" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1218.67 218) scale(2.33)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#08734b" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#08734b" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#08734b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1274.67" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">Which road does it need?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1274.67" y="400.72" font-weight="400" fill="#1f2a44">Instant: stay in the region. The rest:</tspan><tspan x="1274.67" y="433.36" font-weight="400" fill="#1f2a44">send it later.</tspan></text>
+</g>
+<g id="instant-agreement-across-an-ocean-costs-a-round-trip-every-time-36-516" data-name="instant-agreement-across-an-ocean-costs-a-round-trip-every-time-36-516">
+<rect x="35" y="518" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="517.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="516" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 530.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="586.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Instant agreement across an ocean costs a round trip every time</text>
+<text x="152" y="623.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">So ask for it only where you need it</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M490.67 309L520.47 309" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M517.6666666666667 295.0L538.6666666666667 309.0L517.6666666666667 323.0Z" fill="#5b6f8c"/>
+<path d="M997.33 309L1027.13 309" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1024.3333333333335 295.0L1045.3333333333335 309.0L1024.3333333333335 323.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

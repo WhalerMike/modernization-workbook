@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="846" viewBox="0 0 1536 846" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where Windows RADIUS hands over</title>
+<desc id="figure-desc">Where Windows RADIUS hands over. NPS today checks against Active Directory computer and user objects, cannot see device health and does not support cloud-only devices. Managed PCs, wired and Wi-Fi, move to a NAC platform that checks the certificate with EAP-TLS and asks Intune for compliance. Remote access moves to a VPN or ZTNA connected to Microsoft Entra ID with SAML, so Conditional Access applies. Devices that cannot sign in go to a limited segment, known by address and behavior. Move each job when its AD objects retire, not on a date.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch07-radius-target</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/07-network-access-control.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/07-network-access-control.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch07-radius-target.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="846" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where Windows RADIUS Hands Over</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">NPS depends on Active Directory. Each job goes somewhere new.</text>
+</g>
+<g id="nps-today" data-name="nps-today">
+<rect x="35" y="136" width="402" height="523" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="400" height="521.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="400" height="520" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H426a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="236" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">NPS today</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="219.65" cy="350.26" rx="51.74" ry="4" fill="#0b1a33" opacity=".16"/>
+<path d="M171.6 223.88L214.1 214.6V352.4L171.6 341.69Z" fill="url(#tw-side)"/><path d="M171.6 223.88L212.26 209.6L264 214.6V217.1H214.1Z" fill="#5a667a"/>
+<path d="M214.1 214.6H264V348.12L214.1 352.4Z" fill="url(#tw-front)"/><path d="M214.1 214.6V352.4" stroke="#7b889d" stroke-width="1.11"/>
+<rect x="219.09" y="223.88" width="39.92" height="9.71" rx="0.74" fill="#0a0e15" stroke="#3d4859" stroke-width="0.46"/>
+<rect x="220.69" y="231.02" width="36.72" height="1.57" rx="0.57" fill="url(#tw-led)"/>
+<rect x="219.09" y="235.59" width="39.92" height="9.71" rx="0.74" fill="#0a0e15" stroke="#3d4859" stroke-width="0.46"/>
+<rect x="220.69" y="242.73" width="36.72" height="1.57" rx="0.57" fill="url(#tw-led)"/>
+<rect x="219.09" y="247.3" width="39.92" height="9.71" rx="0.74" fill="#0a0e15" stroke="#3d4859" stroke-width="0.46"/>
+<rect x="220.69" y="254.44" width="36.72" height="1.57" rx="0.57" fill="url(#tw-led)"/>
+<rect x="219.09" y="259.01" width="39.92" height="9.71" rx="0.74" fill="#0a0e15" stroke="#3d4859" stroke-width="0.46"/>
+<rect x="220.69" y="266.15" width="36.72" height="1.57" rx="0.57" fill="url(#tw-led)"/>
+<rect x="219.09" y="270.72" width="39.92" height="9.71" rx="0.74" fill="#0a0e15" stroke="#3d4859" stroke-width="0.46"/>
+<rect x="220.69" y="277.86" width="36.72" height="1.57" rx="0.57" fill="url(#tw-led)"/>
+<rect x="219.09" y="285.28" width="39.92" height="47.12" rx="0.74" fill="#0a0e15" stroke="#323c4b" stroke-width="0.46"/>
+<rect x="221.09" y="287.85" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="291.78" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="295.71" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="299.64" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="303.56" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="307.49" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="311.42" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="315.34" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="319.27" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="323.2" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<rect x="221.09" y="327.12" width="35.93" height="1.29" rx="0.29" fill="#2b3442"/>
+<circle cx="239.05" cy="340.98" r="2.4" fill="#0a0e15" stroke="#45b0ff" stroke-width="1.02"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(213.6 265.6) scale(2.1)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="236" y="389.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#a04a00" text-anchor="middle">Windows RADIUS</text>
+<circle cx="63.88" cy="420.82" r="4" fill="#d96a10"/>
+<text x="80.33" y="428.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Checks against AD</text>
+<circle cx="63.88" cy="462.19" r="4" fill="#d96a10"/>
+<text x="80.33" y="469.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Cannot see device health</text>
+<circle cx="63.88" cy="503.55" r="4" fill="#d96a10"/>
+<text x="80.33" y="511.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">No cloud-only devices</text>
+</g>
+<g id="a-nac-platform-560-134" data-name="a-nac-platform-560-134">
+<rect x="559" y="136" width="942" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="135.5" width="940" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="134" width="940" height="160" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(580 156) scale(1.83)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Managed PCs, wired and Wi-Fi</text>
+<text x="686" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">A NAC platform</text>
+<text x="686" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Checks the certificate, and asks Intune</text>
+</g>
+<g id="vpn-or-ztna-with-entra-id-560-314" data-name="vpn-or-ztna-with-entra-id-560-314">
+<rect x="559" y="316" width="942" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="315.5" width="940" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="314" width="940" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(580 336) scale(1.83)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="686" y="348" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Remote access</text>
+<text x="686" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">VPN or ZTNA with Entra ID</text>
+<text x="686" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">So Conditional Access applies</text>
+</g>
+<g id="a-limited-segment-560-494" data-name="a-limited-segment-560-494">
+<rect x="559" y="496" width="942" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="495.5" width="940" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="494" width="940" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(571.94 507.94) scale(4.33840)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="686" y="528" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Devices that cannot sign in</text>
+<text x="686" y="558" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">A limited segment</text>
+<text x="686" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Known by address and behavior</text>
+</g>
+<g id="move-each-job-when-its-ad-objects-retire-36-690" data-name="move-each-job-when-its-ad-objects-retire-36-690">
+<rect x="35" y="692" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="691.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="690" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 704.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="760.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Move each job when its AD objects retire</text>
+<text x="152" y="797.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Not on a date</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M440 394H500M500 214.0V574.0" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M500 214L539.1 214" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 201.0L556 214.0L536.5 227.0Z" fill="#0a7a4b"/>
+<path d="M500 394L539.1 394" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 381.0L556 394.0L536.5 407.0Z" fill="#1158dc"/>
+<path d="M500 574L539.1 574" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 561.0L556 574.0L536.5 587.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="776" viewBox="0 0 1536 776" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What is missing at the branch</title>
+<desc id="figure-desc">Both offices use the same cloud security service, but only one governs the road to it. Common today: a plain router with no choice of path, no priority for calls, no failover and nobody measuring it, on one circuit. Governed: a branch edge that picks a path for each application, puts calls first, switches in under a second and measures every application, over a main circuit and a second circuit or 5G.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch02-branch-edge</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/02-transport-is-physics-control-is-compliance.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/02-transport-is-physics-control-is-compliance.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch02-branch-edge.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="776" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Is Missing at the Branch</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Both offices have the same cloud security. Only one governs the road to it.</text>
+</g>
+<g id="common-today-36" data-name="common-today-36">
+<rect x="36" y="134" width="716" height="606" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="60" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Common today</text>
+</g>
+<g id="plain-router-64-196" data-name="plain-router-64-196">
+<rect x="63" y="198" width="662" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="64" y="197.5" width="660" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="64" y="196" width="660" height="250" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(75.57 209.57) scale(2.26780)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="194" y="230" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">In the office</text>
+<text x="194" y="260" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Plain router</text>
+<circle cx="201.75" cy="288.41" r="3.91" fill="#c81e1e"/>
+<text x="217.85" y="296" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No choice of path</text>
+<circle cx="201.75" cy="324.75" r="3.91" fill="#c81e1e"/>
+<text x="217.85" y="332.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No priority for calls</text>
+<circle cx="201.75" cy="361.09" r="3.91" fill="#c81e1e"/>
+<text x="217.85" y="368.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No failover</text>
+<circle cx="201.75" cy="397.43" r="3.91" fill="#c81e1e"/>
+<text x="217.85" y="405.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Nobody measures it</text>
+</g>
+<g id="one-circuit-236-496" data-name="one-circuit-236-496">
+<rect x="235" y="498" width="318" height="93" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="236" y="497.5" width="316" height="91.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="236" y="496" width="316" height="90" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(256 518) scale(1.04)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="324" y="550.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">One circuit</text>
+</g>
+<g id="flr" data-name="flr">
+<path d="M394 450L394 475.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M381 472.5L394 492L407 472.5Z" fill="#c81e1e"/>
+<path d="M394 590L394 605.7" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M383 603.5L394 620L405 603.5Z" fill="#c81e1e"/>
+</g>
+<g id="the-same-cloud-security-service-64-624" data-name="the-same-cloud-security-service-64-624">
+<rect x="63" y="626" width="662" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="64" y="625.5" width="660" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="64" y="624" width="660" height="96" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(84 646) scale(1.25)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text x="162" y="685" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">The same cloud security service</text>
+</g>
+<g id="governed-784" data-name="governed-784">
+<rect x="784" y="134" width="716" height="606" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="808" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Governed</text>
+</g>
+<g id="branch-edge-812-196" data-name="branch-edge-812-196">
+<rect x="811" y="198" width="662" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="812" y="197.5" width="660" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="812" y="196" width="660" height="250" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(832 218) scale(1.92)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="942" y="230" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">In the office</text>
+<text x="942" y="260" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Branch edge</text>
+<circle cx="949.75" cy="288.41" r="3.91" fill="#0a7a4b"/>
+<text x="965.85" y="296" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Picks a path for each app</text>
+<circle cx="949.75" cy="324.75" r="3.91" fill="#0a7a4b"/>
+<text x="965.85" y="332.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Calls go first</text>
+<circle cx="949.75" cy="361.09" r="3.91" fill="#0a7a4b"/>
+<text x="965.85" y="368.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Switches in under a second</text>
+<circle cx="949.75" cy="397.43" r="3.91" fill="#0a7a4b"/>
+<text x="965.85" y="405.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Measures every app</text>
+</g>
+<g id="main-circuit-812-496" data-name="main-circuit-812-496">
+<rect x="811" y="498" width="318" height="93" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="812" y="497.5" width="316" height="91.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="812" y="496" width="316" height="90" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-2" data-fmw-original="fmw:color:globe" transform="translate(832 518) scale(1.04)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="900" y="550.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">Main circuit</text>
+</g>
+<g id="second-circuit-or-5g-1156-496" data-name="second-circuit-or-5g-1156-496">
+<rect x="1155" y="498" width="318" height="93" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1156" y="497.5" width="316" height="91.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1156" y="496" width="316" height="90" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-3" data-fmw-original="fmw:color:globe" transform="translate(1176 518) scale(1.04)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1244" y="537.94" font-weight="700" fill="#33475f">Second circuit or</tspan><tspan x="1244" y="563.9" font-weight="700" fill="#33475f">5G</tspan></text>
+</g>
+<g id="flg" data-name="flg">
+<path d="M970 450L970 475.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M957 472.5L970 492L983 472.5Z" fill="#0a7a4b"/>
+<path d="M1314 450L1314 475.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1301 472.5L1314 492L1327 472.5Z" fill="#0a7a4b"/>
+<path d="M970 590L970 605.7" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M959 603.5L970 620L981 603.5Z" fill="#0a7a4b"/>
+<path d="M1314 590L1314 605.7" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1303 603.5L1314 620L1325 603.5Z" fill="#0a7a4b"/>
+</g>
+<g id="the-same-cloud-security-service-812-624" data-name="the-same-cloud-security-service-812-624">
+<rect x="811" y="626" width="662" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="812" y="625.5" width="660" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="812" y="624" width="660" height="96" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(832 646) scale(1.25)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text x="910" y="685" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">The same cloud security service</text>
+</g>
+</svg>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="666" viewBox="0 0 1536 666" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The same rules on every path</title>
+<desc id="figure-desc">A branch has three paths: to the cloud, for approved cloud services; to the web, the riskiest one; and to the campus, for agency systems. Policy enforcement gives all three the same protection: the same filters, the same inspection and the same logs to CISA. Otherwise an attacker takes the easy road.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch03-parity</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/03-what-tic-3-requires.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/03-what-tic-3-requires.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="666" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Same Rules on Every Path</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Otherwise an attacker takes the easy road.</text>
+</g>
+<g id="a-branch-36-300" data-name="a-branch-36-300">
+<rect x="35" y="302" width="332" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="301.5" width="330" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="300" width="330" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 322) scale(1.88)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="164" y="377.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f">A branch</text>
+</g>
+<g id="to-the-cloud-500-134" data-name="to-the-cloud-500-134">
+<rect x="499" y="136" width="422" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="135.5" width="420" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="134" width="420" height="152" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(520 156) scale(1.67)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="618" y="205.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">To the cloud</text>
+<text x="618" y="241.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Approved cloud services</text>
+</g>
+<g id="to-the-web-500-306" data-name="to-the-web-500-306">
+<rect x="499" y="308" width="422" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="307.5" width="420" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="306" width="420" height="152" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(520 328) scale(1.67)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="618" y="377.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">To the web</text>
+<text x="618" y="413.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The riskiest one</text>
+</g>
+<g id="to-the-campus-500-478" data-name="to-the-campus-500-478">
+<rect x="499" y="480" width="422" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="479.5" width="420" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="478" width="420" height="152" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(512.67 492.67) scale(3.94400)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="618" y="549.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">To the campus</text>
+<text x="618" y="585.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Agency systems</text>
+</g>
+<g id="policy-enforcement" data-name="policy-enforcement">
+<rect x="1059" y="136" width="442" height="499" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1060" y="135.5" width="440" height="497.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1060" y="134" width="440" height="496" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1060 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1280" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Policy enforcement</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1215 218) scale(2.71)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1280" y="381" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="600" fill="#076540" text-anchor="middle">The same protection</text>
+<circle cx="1088.25" cy="413.75" r="4.25" fill="#0a7a4b"/>
+<text x="1105.75" y="422" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Same filters</text>
+<circle cx="1088.25" cy="457.75" r="4.25" fill="#0a7a4b"/>
+<text x="1105.75" y="466" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Same inspection</text>
+<circle cx="1088.25" cy="501.75" r="4.25" fill="#0a7a4b"/>
+<text x="1105.75" y="510" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Same logs to CISA</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370 380H432V210M432 380V554" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M432 210L479.1 210" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 197L496 210L476.5 223Z" fill="#5b6f8c"/>
+<path d="M924 210L1039.1 210" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1036.5 197L1056 210L1036.5 223Z" fill="#0a7a4b"/>
+<path d="M432 382L479.1 382" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 369L496 382L476.5 395Z" fill="#5b6f8c"/>
+<path d="M924 382L1039.1 382" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1036.5 369L1056 382L1036.5 395Z" fill="#0a7a4b"/>
+<path d="M432 554L479.1 554" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 541L496 554L476.5 567Z" fill="#5b6f8c"/>
+<path d="M924 554L1039.1 554" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1036.5 541L1056 554L1036.5 567Z" fill="#0a7a4b"/>
+</g>
+</svg>

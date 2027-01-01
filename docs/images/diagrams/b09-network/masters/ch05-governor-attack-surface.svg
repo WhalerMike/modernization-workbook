@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="802" viewBox="0 0 1536 802" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three parts steer every branch</title>
+<desc id="figure-desc">Three parts steer every branch: the manager sets up every edge, the validator checks each edge before it joins, and the controller sends out routes and policy. One internet-facing edge in every office replaces a few well-guarded exits. They need protection of their own: strong sign-in, a fixed baseline and component inventory, fast patching on BOD 26-04 windows, hardware replaced before support ends under BOD 26-02, and logs kept off the box. It has already happened: in ED 26-03 in 2026, attackers used a sign-in bypass in a widely used SD-WAN manager and controller.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch05-governor-attack-surface</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch05-governor-attack-surface.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="802" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Parts Steer Every Branch</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">That makes them a prize, so they need their own protection.</text>
+</g>
+<g id="control-of-every-office-30" data-name="control-of-every-office-30">
+<rect x="30" y="134" width="1476" height="220" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Control of every office</text>
+</g>
+<g id="manager-54-198" data-name="manager-54-198">
+<rect x="53" y="200" width="462" height="139" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="199.5" width="460" height="137.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="198" width="460" height="136" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(74 220) scale(1.62)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-slate)" fill-rule="evenodd"/></g>
+<text x="170" y="269.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Manager</text>
+<text x="170" y="304.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Sets up every edge</text>
+</g>
+<g id="validator-538-198" data-name="validator-538-198">
+<rect x="537" y="200" width="462" height="139" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="199.5" width="460" height="137.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="198" width="460" height="136" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(558 220) scale(1.62)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-slate)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="654" y="269.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Validator</text>
+<text x="654" y="304.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Checks every new edge</text>
+</g>
+<g id="controller-1022-198" data-name="controller-1022-198">
+<rect x="1021" y="200" width="462" height="139" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1022" y="199.5" width="460" height="137.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1022" y="198" width="460" height="136" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1042 220) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1138" y="269.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Controller</text>
+<text x="1138" y="304.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Sends out routes and policy</text>
+</g>
+<g id="edges-facing-the-internet-36-402" data-name="edges-facing-the-internet-36-402">
+<rect x="35" y="404" width="562" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="403.5" width="560" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="402" width="560" height="210" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 424) scale(1.92)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#cf5200" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#cf5200" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#cf5200" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="166" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">One in every office</text>
+<text x="166" y="466" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">Edges facing the internet</text>
+<text x="166" y="502" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">They replace a few well-guarded exits</text>
+</g>
+<g id="protection-of-their-own-680-402" data-name="protection-of-their-own-680-402">
+<rect x="679" y="404" width="822" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="680" y="403.5" width="820" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="680" y="402" width="820" height="210" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(691.57 415.57) scale(2.26780)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="810" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">What they need</text>
+<text x="810" y="466" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Protection of their own</text>
+<circle cx="817.62" cy="494.07" r="3.83" fill="#0a7a4b"/>
+<text x="833.38" y="501.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Strong sign-in, a fixed baseline, fast patching</text>
+<circle cx="817.62" cy="529.62" r="3.83" fill="#0a7a4b"/>
+<text x="833.38" y="537.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Hardware replaced before support ends</text>
+<circle cx="817.62" cy="565.17" r="3.83" fill="#0a7a4b"/>
+<text x="833.38" y="572.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Logs kept off the box</text>
+</g>
+<g id="it-has-already-happened-36-646" data-name="it-has-already-happened-36-646">
+<rect x="35" y="648" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="647.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="646" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 660.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="716.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">It has already happened</text>
+<text x="152" y="753.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">ED 26-03 in 2026: attackers used a sign-in bypass in a widely used manager and controller</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M316 358L316 381.1" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M303 378.5L316 398L329 378.5Z" fill="#d96a10"/>
+<path d="M600 507L657.8 507" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M655.0 493L676 507L655.0 521Z" fill="#0a7a4b"/>
+</g>
+</svg>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="766" viewBox="0 0 1536 766" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One source of truth, close to its users</title>
+<desc id="figure-desc">Three forces pull data together: faster, smarter networks, so data no longer has to sit beside every app; security that travels, where a token proves who is asking from anywhere; and one source of truth, with fewer copies that can disagree. They lead to the right kind of central: one source of truth, where every other copy comes from it and can be thrown away and made again. Putting it in one place works only within a region, when everything that must agree is near. The limit is the speed of light: about 5 microseconds for every kilometer of fiber, which no product moves.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch01-three-forces</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/01-why-physics-decides-the-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/01-why-physics-decides-the-architecture.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch01-three-forces.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="766" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Source of Truth, Close to Its Users</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three forces pull data together. One limit keeps it from going too far.</text>
+</g>
+<g id="faster-smarter-networks-36-134" data-name="faster-smarter-networks-36-134">
+<rect x="35" y="136" width="466" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="190" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 156) scale(1.75)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="158" y="192.02" font-weight="700" fill="#0b3fb8">Faster, smarter</tspan><tspan x="158" y="222.7" font-weight="700" fill="#0b3fb8">networks</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="158" y="257.7" font-weight="400" fill="#1f2a44">Data no longer has to sit beside</tspan><tspan x="158" y="286.3" font-weight="400" fill="#1f2a44">every app</tspan></text>
+</g>
+<g id="f0" data-name="f0">
+<path d="M268 328L268 349.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M255 346.5L268 366L281 346.5Z" fill="#1158dc"/>
+</g>
+<g id="security-that-travels-536-134" data-name="security-that-travels-536-134">
+<rect x="535" y="136" width="466" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="190" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(548.31 148.31) scale(3.10590)" fill="url(#ci-purple)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="658" y="207.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Security that travels</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="658" y="242.36" font-weight="400" fill="#1f2a44">A token proves who is asking,</tspan><tspan x="658" y="270.96" font-weight="400" fill="#1f2a44">from anywhere</tspan></text>
+</g>
+<g id="f1" data-name="f1">
+<path d="M768 328L768 349.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M755 346.5L768 366L781 346.5Z" fill="#6a35e0"/>
+</g>
+<g id="one-source-of-truth-1036-134" data-name="one-source-of-truth-1036-134">
+<rect x="1035" y="136" width="466" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="190" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(1056 156) scale(1.75)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-orange)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-orange)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1158" y="207.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">One source of truth</text>
+<text x="1158" y="242.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Fewer copies that can disagree</text>
+</g>
+<g id="f2" data-name="f2">
+<path d="M1268 328L1268 349.1" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1255 346.5L1268 366L1281 346.5Z" fill="#d96a10"/>
+</g>
+<g id="one-source-of-truth-36-370" data-name="one-source-of-truth-36-370">
+<rect x="35" y="372" width="1466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="371.5" width="1464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="370" width="1464" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(47.57 383.57) scale(2.26780)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="166" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">The right kind of central</text>
+<text x="166" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#076540">One source of truth</text>
+<text x="166" y="470.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Every other copy comes from it, and can be thrown away and made again</text>
+</g>
+<g id="one-place-36-560" data-name="one-place-36-560">
+<rect x="35" y="562" width="714" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="561.5" width="712" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="560" width="712" height="170" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 582) scale(1.83)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="162" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Only within a region</text>
+<text x="162" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">One place</text>
+<text x="162" y="660" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Fine when everything that must agree is near</text>
+</g>
+<g id="the-speed-of-light-788-560" data-name="the-speed-of-light-788-560">
+<rect x="787" y="562" width="714" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="561.5" width="712" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="560" width="712" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(799.94 573.94) scale(2.16920)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="914" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">The limit</text>
+<text x="914" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">The speed of light</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="914" y="660" font-weight="400" fill="#1f2a44">About 5 microseconds for every kilometer of fiber.</tspan><tspan x="914" y="689.9" font-weight="400" fill="#1f2a44">No product moves it.</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M392 524L392 539.1" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M379 536.5L392 556L405 536.5Z" fill="#d96a10"/>
+<path d="M784 645L768.9 645" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M771.5 632L752 645L771.5 658Z" fill="#c81e1e"/>
+</g>
+</svg>

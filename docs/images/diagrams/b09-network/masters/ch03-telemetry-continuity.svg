@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="928" viewBox="0 0 1536 928" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Do not lose CISA&#x27;s view when you move</title>
+<desc id="figure-desc">Do not lose CISA&#x27;s view when you move. Before, all branch traffic goes the long way through a TIC access point or MTIPS, where sensors watch it and CISA sees EINSTEIN 1 data. The gate: keep the old service until CISA confirms the same view, agreed by the agency, CISA and the provider together. After, the branch leaves through its own SASE or SD-WAN enforcement point with the same rules on every path; telemetry goes to CLAW, CISA&#x27;s log warehouse, and outbound DNS goes to CISA Protective DNS over encrypted DNS (DoH).</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch03-telemetry-continuity</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/03-what-tic-3-requires.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/03-what-tic-3-requires.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch03-telemetry-continuity.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="928" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Do Not Lose CISA&#x27;s View When You Move</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The old path reported to CISA by itself. The new one has to be set up.</text>
+</g>
+<g id="before-everything-through-the-access-point-30" data-name="before-everything-through-the-access-point-30">
+<rect x="30" y="134" width="1476" height="210" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Before: everything through the access point</text>
+</g>
+<g id="branch-54-196" data-name="branch-54-196">
+<rect x="53" y="198" width="422" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="197.5" width="420" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="196" width="420" height="130" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(74 218) scale(1.46)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="162" y="262" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Branch</text>
+<text x="162" y="296.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">All traffic goes the long way</text>
+</g>
+<g id="tic-access-point-558-196" data-name="tic-access-point-558-196">
+<rect x="557" y="198" width="422" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="558" y="197.5" width="420" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="558" y="196" width="420" height="130" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(571.59 211.59) scale(1.72550)" fill="url(#ci-slate)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="666" y="262" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">TIC access point</text>
+<text x="666" y="296.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Sensors watch the traffic</text>
+</g>
+<g id="cisa-1062-196" data-name="cisa-1062-196">
+<rect x="1061" y="198" width="422" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1062" y="197.5" width="420" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1062" y="196" width="420" height="130" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1082 218) scale(1.46)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-slate)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1170" y="262" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">CISA</text>
+<text x="1170" y="296.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Sees EINSTEIN 1 data</text>
+</g>
+<g id="keep-the-old-service-until-cisa-confirms-the-same-view-300-378" data-name="keep-the-old-service-until-cisa-confirms-the-same-view-300-378">
+<rect x="299" y="380" width="938" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="300" y="379.5" width="936" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="300" y="378" width="936" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(312.67 392.67) scale(2.95800)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="418" y="412" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">The gate</text>
+<text x="418" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Keep the old service until CISA confirms the same view</text>
+<text x="418" y="477.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The agency, CISA and the provider agree it together</text>
+</g>
+<g id="after-local-exit-30" data-name="after-local-exit-30">
+<rect x="30" y="542" width="1476" height="350" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="582" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">After: local exit</text>
+</g>
+<g id="branch-54-650" data-name="branch-54-650">
+<rect x="53" y="652" width="422" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="651.5" width="420" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="650" width="420" height="150" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-building-2" data-fmw-original="fmw:color:building" transform="translate(74 672) scale(1.46)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-blue)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="162" y="716.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Branch</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="162" y="750.36" font-weight="400" fill="#1f2a44">Its own enforcement point,</tspan><tspan x="162" y="777.66" font-weight="400" fill="#1f2a44">the same rules</tspan></text>
+</g>
+<g id="claw-cisas-log-warehouse-700-604" data-name="claw-cisas-log-warehouse-700-604">
+<rect x="699" y="606" width="784" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="605.5" width="782" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="604" width="782" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(720 626) scale(1.54)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-green)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-green)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="812" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Telemetry</text>
+<text x="812" y="668" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">CLAW, CISA&#x27;s log warehouse</text>
+<text x="812" y="702.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Sent by the SASE or SD-WAN enforcement point</text>
+</g>
+<g id="cisa-protective-dns-700-746" data-name="cisa-protective-dns-700-746">
+<rect x="699" y="748" width="784" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="747.5" width="782" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="746" width="782" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(720 768) scale(1.54)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#08734b" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#08734b" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#08734b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="812" y="780" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Outbound DNS</text>
+<text x="812" y="810" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">CISA Protective DNS</text>
+<text x="812" y="844.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Over encrypted DNS (DoH)</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M478 261L537.1 261" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M534.5 248L554 261L534.5 274Z" fill="#5b6f8c"/>
+<path d="M982 261L1041.1 261" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1038.5 248L1058 261L1038.5 274Z" fill="#5b6f8c"/>
+<path d="M768 348L768 358.4" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M756 356.0L768 374L780 356.0Z" fill="#d96a10"/>
+<path d="M768 512L768 522.4" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M756 520.0L768 538L780 520.0Z" fill="#1158dc"/>
+<path d="M478 725H590V667M590 725V809" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M590 667L679.1 667" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M676.5 654L696 667L676.5 680Z" fill="#0a7a4b"/>
+<path d="M590 809L679.1 809" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M676.5 796L696 809L676.5 822Z" fill="#0a7a4b"/>
+</g>
+</svg>

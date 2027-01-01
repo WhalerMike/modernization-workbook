@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="776" viewBox="0 0 1536 776" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">This book&#x27;s certificates</title>
+<desc id="figure-desc">This book&#x27;s certificates and the engine that renews each. CyberArk Certificate Manager renews and installs the RADIUS server certificate presented in EAP-TLS, certificates for replacement NAC servers (ISE, ClearPass and others) and RadSec, SD-WAN edge and network-device certificates, and those on firewalls, VPN concentrators and load balancers. Intune renews EAP-TLS machine certificates on devices. The NPS administrator renews the NPS extension client certificate for Entra MFA, which is outside Book 07&#x27;s classes. The TLS-inspection signing CA is platform-managed or not X.509, so there is no lifecycle for the CLM platform to manage.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/certs-clm</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/07-network-access-control.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/07-network-access-control.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/certs-clm.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="776" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">This Book&#x27;s Certificates</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The engine that renews each one.</text>
+</g>
+<g id="renewed-by-the-platform" data-name="renewed-by-the-platform">
+<rect x="35" y="136" width="882" height="201" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="880" height="199.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="880" height="198" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(55.04 188.04) scale(3.74680)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="164" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Renewed by the platform</text>
+<circle cx="171.5" cy="208.74" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="216" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">RADIUS server certificate</text>
+<circle cx="171.5" cy="241.3" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="248.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Replacement NAC servers and RadSec</text>
+<circle cx="171.5" cy="273.86" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="281.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">SD-WAN edge and network-device certificates</text>
+<circle cx="171.5" cy="306.42" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="313.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Firewalls, VPN concentrators and load balancers</text>
+</g>
+<g id="renewed-by" data-name="renewed-by">
+<rect x="1019" y="136" width="482" height="201" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="135.5" width="480" height="199.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="134" width="480" height="198" rx="11" fill="#fff" stroke="#e08a35" stroke-width="2.2"/>
+<text x="1044" y="222" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#d96a10">Renews and installs</text>
+<text x="1044" y="258" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">CyberArk Certificate Manager</text>
+<path d="M922 233L997.1 233" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 220.0L1014 233.0L994.5 246.0Z" fill="#d96a10"/>
+<rect x="1019" y="354" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="353.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="352" width="480" height="118" rx="11" fill="#fff" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="1044" y="400" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#1158dc">Renews device certificates</text>
+<text x="1044" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Intune</text>
+<path d="M922 411L997.1 411" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 398.0L1014 411.0L994.5 424.0Z" fill="#1158dc"/>
+<rect x="1019" y="492" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="491.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="490" width="480" height="118" rx="11" fill="#fff" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1044" y="538" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#c81e1e">Renews it</text>
+<text x="1044" y="574" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">The NPS administrator</text>
+<path d="M922 549L997.1 549" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 536.0L1014 549.0L994.5 562.0Z" fill="#c81e1e"/>
+<rect x="1019" y="630" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="629.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="628" width="480" height="118" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="1044" y="676" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#5b6f8c">Outside the CLM platform</text>
+<text x="1044" y="712" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Platform-managed, or not X.509</text>
+<path d="M922 687L997.1 687" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 674.0L1014 687.0L994.5 700.0Z" fill="#5b6f8c"/>
+</g>
+<g id="renewed-by-intune" data-name="renewed-by-intune">
+<rect x="35" y="354" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="353.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="352" width="880" height="118" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(62 373) scale(1.58)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="164" y="406" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Renewed by Intune</text>
+<circle cx="171.5" cy="434.74" r="3.74" fill="#1158dc"/>
+<text x="186.9" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">EAP-TLS machine certificates on devices</text>
+</g>
+<g id="outside-book-07s-classes" data-name="outside-book-07s-classes">
+<rect x="35" y="492" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="491.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="490" width="880" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(62 511) scale(1.58)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-red)" fill-rule="evenodd"/></g>
+<text x="164" y="544" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Outside Book 07&#x27;s classes</text>
+<circle cx="171.5" cy="572.74" r="3.74" fill="#c81e1e"/>
+<text x="186.9" y="580" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">NPS extension client certificate for Entra MFA</text>
+</g>
+<g id="no-certificate-lifecycle-to-manage" data-name="no-certificate-lifecycle-to-manage">
+<rect x="35" y="630" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="629.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="628" width="880" height="118" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(62 649) scale(1.58)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-slate)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="164" y="682" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">No certificate lifecycle to manage</text>
+<circle cx="171.5" cy="710.74" r="3.74" fill="#5b6f8c"/>
+<text x="186.9" y="718" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">TLS-inspection signing CA</text>
+</g>
+</svg>
