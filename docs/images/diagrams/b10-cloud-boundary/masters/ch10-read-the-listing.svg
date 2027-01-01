@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="702" viewBox="0 0 1536 702" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Read the listing, not the press release</title>
+<desc id="figure-desc">Read the listing and not the press release, because one name can hide two different certifications. An announcement may say our AI is FedRAMP High and mean the version inside the suite, while the Marketplace has two listings: in the chapter&#x27;s example, the suite is Class D (High) and the separately listed AI product is Class B (Low). The class can be right for your data, but the package names each service, so turn on only what it covers. Look again on the day you decide, because listings change.</desc>
+<metadata id="figure-record">
+  <fmw:id>b10-cloud-boundary/ch10-read-the-listing</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b10-cloud-boundary/10-alternative-collaboration-paths.md</fmw:used-in>
+  <fmw:source>docs/books/b10-cloud-boundary/10-alternative-collaboration-paths.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="702" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Read the Listing, Not the Press Release</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One name can hide two different certifications.</text>
+</g>
+<g id="our-ai-is-fedramp-high-36-134" data-name="our-ai-is-fedramp-high-36-134">
+<rect x="35" y="136" width="642" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="640" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="640" height="170" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-chat-48-filled-1" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(49.40 149.40) scale(1.77480)" fill="url(#ci-orange)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="146" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">The announcement</text>
+<text x="146" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">&quot;Our AI is FedRAMP High&quot;</text>
+<text x="146" y="233" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">It may mean the version inside the suite</text>
+</g>
+<g id="two-listings-800-134" data-name="two-listings-800-134">
+<rect x="799" y="136" width="702" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="135.5" width="700" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="134" width="700" height="170" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(820 156) scale(1.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="910" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">The Marketplace</text>
+<text x="910" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Two listings</text>
+<text x="910" y="233" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The suite is High. The separate AI product is Low.</text>
+</g>
+<g id="it-can-be-right-36-334" data-name="it-can-be-right-36-334">
+<rect x="35" y="336" width="642" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="335.5" width="640" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="334" width="640" height="170" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 356) scale(1.5)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">The class</text>
+<text x="146" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">It can be right</text>
+<text x="146" y="433" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">For your data</text>
+</g>
+<g id="it-names-each-service-800-334" data-name="it-names-each-service-800-334">
+<rect x="799" y="336" width="702" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="335.5" width="700" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="334" width="700" height="170" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(820 356) scale(1.5)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="910" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">The package</text>
+<text x="910" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">It names each service</text>
+<text x="910" y="433" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Turn on only what it covers</text>
+</g>
+<g id="look-again-on-the-day-you-decide-36-546" data-name="look-again-on-the-day-you-decide-36-546">
+<rect x="35" y="548" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="547.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="546" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 560.86) scale(1.92270)" fill="url(#ci-blue)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="616.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Look again on the day you decide</text>
+<text x="152" y="653.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Listings change</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M680 219L777.8 219" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M775.0 205.0L796 219.0L775.0 233.0Z" fill="#5b6f8c"/>
+<path d="M680 419L777.8 419" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M775.0 405.0L796 419.0L775.0 433.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

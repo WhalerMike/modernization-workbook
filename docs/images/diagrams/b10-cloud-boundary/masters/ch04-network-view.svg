@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="686" viewBox="0 0 1536 686" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The biggest thing you lose: the network view</title>
+<desc id="figure-desc">The biggest thing you lose in GCC is the network view in the admin center, which commercial tenants get with no extra license. It gives a score for each office from 0 to 100 every day; where each office leaves and which Microsoft door it uses; a warning about inspection when something opens the traffic; and who is slowing you down: the ISP, the SASE or your own network. Plan money for your own measurements. Microsoft&#x27;s connectivity test tool still works in GCC, one place at a time.</desc>
+<metadata id="figure-record">
+  <fmw:id>b10-cloud-boundary/ch04-network-view</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b10-cloud-boundary/04-gcc-and-the-feature-gap.md</fmw:used-in>
+  <fmw:source>docs/books/b10-cloud-boundary/04-gcc-and-the-feature-gap.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="686" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Biggest Thing You Lose: The Network View</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Commercial tenants get it with no extra license.</text>
+</g>
+<g id="a-score-for-each-office-36-134" data-name="a-score-for-each-office-36-134">
+<rect x="35" y="136" width="722" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="720" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="720" height="166" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(56 156) scale(1.83)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-orange)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-orange)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-orange)"/></g>
+<text x="162" y="210.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">A score for each office</text>
+<text x="162" y="246.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">From 0 to 100, every day</text>
+</g>
+<g id="where-each-office-leaves-780-134" data-name="where-each-office-leaves-780-134">
+<rect x="779" y="136" width="722" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="720" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="720" height="166" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(800 156) scale(1.83)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="906" y="210.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Where each office leaves</text>
+<text x="906" y="246.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">And which Microsoft door it uses</text>
+</g>
+<g id="a-warning-about-inspection-36-324" data-name="a-warning-about-inspection-36-324">
+<rect x="35" y="326" width="722" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="325.5" width="720" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="324" width="720" height="166" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(47.94 337.94) scale(2.16920)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="162" y="400.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">A warning about inspection</text>
+<text x="162" y="436.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">When something opens the traffic</text>
+</g>
+<g id="who-is-slowing-you-down-780-324" data-name="who-is-slowing-you-down-780-324">
+<rect x="779" y="326" width="722" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="325.5" width="720" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="324" width="720" height="166" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(800 346) scale(1.83)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="906" y="400.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Who is slowing you down</text>
+<text x="906" y="436.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">The ISP, the SASE, or your own network</text>
+</g>
+<g id="plan-money-for-your-own-measurements-36-530" data-name="plan-money-for-your-own-measurements-36-530">
+<rect x="35" y="532" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="531.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="530" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-ruler-48-filled-1" data-fmw-icon="fluent/ruler_48_filled.svg" data-fmw-icon-sha256="69e0b43c2f7b49edff8446df8a2ff2be00831ecd1866e239bf007a9547f26896" transform="translate(48.86 544.86) scale(1.92270)" fill="url(#ci-green)"><path d="M14.02 7.82A4.25 4.25 0 0 1 18.25 4h11.5C32.1 4 34 5.9 34 8.25v31.5C34 42.1 32.1 44 29.75 44h-11.5A4.25 4.25 0 0 1 14 39.75V8.25q0-.23.02-.43m2.48 2.43v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25V19h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="152" y="600.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Plan money for your own measurements</text>
+<text x="152" y="637.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Microsoft&#x27;s connectivity test tool still works in GCC, one place at a time</text>
+</g>
+</svg>

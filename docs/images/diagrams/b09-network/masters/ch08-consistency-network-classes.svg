@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="974" viewBox="0 0 1536 974" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What must agree now, and what can wait</title>
+<desc id="figure-desc">What must agree now takes the quick road and stays inside one region: writes to the source of truth, which must be right at once, and copies in nearby zones, so one failure loses nothing. Nothing waits for an answer from another region. What can catch up later takes the wide road across regions: the disaster copy, for when a region is lost; reading far away, where a little behind is fine; many people writing, where changes are merged; and reports, where later is fine.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch08-consistency-network-classes</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/08-reference-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/08-reference-architecture.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch08-consistency-network-classes.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="974" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Must Agree Now, and What Can Wait</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It decides which road the data takes.</text>
+</g>
+<g id="agree-now-the-quick-road-30" data-name="agree-now-the-quick-road-30">
+<rect x="30" y="134" width="1476" height="256" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Agree now: the quick road</text>
+</g>
+<g id="writes-to-the-source-of-truth" data-name="writes-to-the-source-of-truth">
+<rect x="53" y="198" width="1430" height="87" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="197.5" width="1428" height="85.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="196" width="1428" height="84" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(73 213) scale(1.04)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="146" y="247" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Writes to the source of truth</text>
+<text x="640" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Must be right at once</text>
+<text x="1456" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#1158dc" text-anchor="end">Inside one region</text>
+</g>
+<g id="copies-in-nearby-zones" data-name="copies-in-nearby-zones">
+<rect x="53" y="292" width="1430" height="87" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="291.5" width="1428" height="85.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="290" width="1428" height="84" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(68.42 302.42) scale(2.46500)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="146" y="341" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Copies in nearby zones</text>
+<text x="640" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">So one failure loses nothing</text>
+<text x="1456" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#1158dc" text-anchor="end">Inside one region</text>
+</g>
+<g id="wall" data-name="wall">
+<rect x="35" y="414" width="1466" height="63" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="413.5" width="1464" height="61.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="412" width="1464" height="60" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="768" y="451" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616" text-anchor="middle">Nothing waits for an answer from another region</text>
+</g>
+<g id="catch-up-later-the-wide-road-30" data-name="catch-up-later-the-wide-road-30">
+<rect x="30" y="494" width="1476" height="444" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="534" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Catch up later: the wide road</text>
+</g>
+<g id="disaster-copy" data-name="disaster-copy">
+<rect x="53" y="558" width="1430" height="87" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="557.5" width="1428" height="85.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="556" width="1428" height="84" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(68.42 568.42) scale(1.23250)" fill="url(#ci-slate)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="146" y="607" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Disaster copy</text>
+<text x="640" y="606" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">For when a region is lost</text>
+<text x="1456" y="606" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5b6f8c" text-anchor="end">Across regions</text>
+</g>
+<g id="reading-far-away" data-name="reading-far-away">
+<rect x="53" y="652" width="1430" height="87" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="651.5" width="1428" height="85.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="650" width="1428" height="84" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(73 667) scale(1.04)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="701" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Reading far away</text>
+<text x="640" y="700" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">A little behind is fine</text>
+<text x="1456" y="700" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5b6f8c" text-anchor="end">Across regions</text>
+</g>
+<g id="many-people-writing" data-name="many-people-writing">
+<rect x="53" y="746" width="1430" height="87" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="745.5" width="1428" height="85.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="744" width="1428" height="84" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(73 761) scale(1.04)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="146" y="795" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Many people writing</text>
+<text x="640" y="794" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Changes are merged</text>
+<text x="1456" y="794" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5b6f8c" text-anchor="end">Across regions</text>
+</g>
+<g id="reports" data-name="reports">
+<rect x="53" y="840" width="1430" height="87" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="839.5" width="1428" height="85.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="838" width="1428" height="84" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(73 855) scale(1.04)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-slate)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-slate)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-slate)"/></g>
+<text x="146" y="889" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Reports</text>
+<text x="640" y="888" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Later is fine</text>
+<text x="1456" y="888" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5b6f8c" text-anchor="end">Across regions</text>
+</g>
+</svg>

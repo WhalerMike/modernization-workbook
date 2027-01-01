@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="986" viewBox="0 0 1536 986" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">You must buy new hardware, buy the right kind</title>
+<desc id="figure-desc">BOD 26-02 requires end-of-support edge devices to be gone by about August 5, 2027, so the money will be spent either way, funded program or not. Buying the same box again closes the door: the same design with no policy and no measurements, and the agency is stuck with it for its whole life. Buying a box that fits the future keeps the door open: it steers by application and measures each path, gives a steady exit address, sends its logs to the agency, is ready for post-quantum key exchange under M-26-15, keeps management off the internet under BOD 23-02, and has a stated FIPS 140-3 expectation. It costs only the time to write it down, so tell whoever is writing the order, in writing.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch10-refresh-fork</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/10-the-long-interim.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/10-the-long-interim.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch10-refresh-fork.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="986" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">You Must Buy New Hardware. Buy the Right Kind.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Old edge devices have to be gone by about August 5, 2027.</text>
+</g>
+<g id="the-money-will-be-spent-either-way-336-134" data-name="the-money-will-be-spent-either-way-336-134">
+<rect x="335" y="136" width="866" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="864" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="864" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(348.31 148.31) scale(2.07060)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="458" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">BOD 26-02</text>
+<text x="458" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">The money will be spent either way</text>
+<text x="458" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Funded program or not</text>
+</g>
+<g id="the-same-box-again" data-name="the-same-box-again">
+<rect x="35" y="332" width="622" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="331.5" width="620" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="330" width="620" height="470" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 396V340a10 10 0 0 1 10-10H646a10 10 0 0 1 10 10V396Z" fill="url(#hR)"/>
+<text x="346" y="373.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">The same box again</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(269.09 402.09) scale(3.20450)" fill="url(#ci-red)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="346" y="576" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#b01616" text-anchor="middle">The door closes</text>
+<circle cx="64" cy="607.8" r="4.08" fill="#c81e1e"/>
+<text x="80.8" y="615.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Same design, no policy, no measurements</text>
+<circle cx="64" cy="650.04" r="4.08" fill="#c81e1e"/>
+<text x="80.8" y="657.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Stuck with it for its whole life</text>
+</g>
+<g id="a-box-that-fits-the-future" data-name="a-box-that-fits-the-future">
+<rect x="715" y="332" width="786" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="716" y="331.5" width="784" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="716" y="330" width="784" height="470" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M716 396V340a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V396Z" fill="url(#hG)"/>
+<text x="1108" y="373.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">A box that fits the future</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1048.84 404.84) scale(2.46500)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1108" y="545.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540" text-anchor="middle">The door stays open</text>
+<circle cx="743.88" cy="576.83" r="4" fill="#0a7a4b"/>
+<text x="760.33" y="584.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Steers by app, and measures each path</text>
+<circle cx="743.88" cy="618.19" r="4" fill="#0a7a4b"/>
+<text x="760.33" y="625.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A steady exit address</text>
+<circle cx="743.88" cy="659.55" r="4" fill="#0a7a4b"/>
+<text x="760.33" y="667.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Sends its logs to you</text>
+<circle cx="743.88" cy="700.91" r="4" fill="#0a7a4b"/>
+<text x="760.33" y="708.66" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Ready for post-quantum keys (M-26-15)</text>
+<circle cx="743.88" cy="742.27" r="4" fill="#0a7a4b"/>
+<text x="760.33" y="750.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Management off the internet; FIPS 140-3 stated</text>
+</g>
+<g id="it-costs-only-the-time-to-write-it-down-36-830" data-name="it-costs-only-the-time-to-write-it-down-36-830">
+<rect x="35" y="832" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="831.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="830" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(56 852) scale(1.62)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="900.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">It costs only the time to write it down</text>
+<text x="152" y="937.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Tell whoever is writing the order, in writing</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 268V296M346 296H1108" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M346 296V312" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M335 309.5L346 326L357 309.5Z" fill="#d96a10"/>
+<path d="M1108 296V312" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1097 309.5L1108 326L1119 309.5Z" fill="#d96a10"/>
+</g>
+</svg>

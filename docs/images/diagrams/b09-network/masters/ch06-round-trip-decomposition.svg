@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="846" viewBox="0 0 1536 846" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Fewer trips beat a faster road</title>
+<desc id="figure-desc">One screen asks the database 30 questions, one at a time. Today the office to the exit takes 20 to 30 ms one way and the exit to the cloud 40 to 60 ms, so each question takes 120 to 180 ms there and back. A better branch exit cuts the first part to 5 to 15 ms, and each question takes 90 to 150 ms; the branch can only change the first part. Thirty questions one by one take 3.6 to 5.4 seconds today and 2.7 to 4.5 seconds with a better exit, 17 to 25 percent less. Three questions sent together take 0.36 to 0.54 seconds today and 0.27 to 0.45 seconds with a better exit, about ten times less. These are planning numbers; put in your own measurements.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch06-round-trip-decomposition</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch06-round-trip-decomposition.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="846" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Fewer Trips Beat a Faster Road</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One screen that asks the database 30 questions, one at a time.</text>
+</g>
+<g id="table" data-name="table">
+<rect x="35" y="136" width="1466" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="250" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="380" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#5b6f8c">Office to exit, one way</text>
+<text x="640" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#5b6f8c">Exit to cloud, one way</text>
+<text x="900" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#5b6f8c">Each question, both ways</text>
+<path d="M60 194H1476" stroke="#8fa3bd" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="66" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Today</text>
+<text x="380" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">20 to 30 ms</text>
+<text x="640" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">40 to 60 ms</text>
+<text x="900" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">120 to 180 ms</text>
+<path d="M60 280H1476" stroke="#8fa3bd" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="66" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Better branch exit</text>
+<text x="380" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">5 to 15 ms</text>
+<text x="640" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">40 to 60 ms</text>
+<text x="900" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">90 to 150 ms</text>
+</g>
+<g id="notecell" data-name="notecell">
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1180" y="228" font-weight="600" fill="#c81e1e">The branch can only</tspan><tspan x="1180" y="256.6" font-weight="600" fill="#c81e1e">change the first part</tspan></text>
+</g>
+<g id="30-questions-one-by-one" data-name="30-questions-one-by-one">
+<rect x="35" y="418" width="718" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="417.5" width="716" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="416" width="716" height="250" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="66" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">30 questions, one by one</text>
+<text x="66" y="536" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="800" fill="#a04a00">3.6 to 5.4 s</text>
+<text x="426" y="532" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">today</text>
+<text x="66" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#a04a00">2.7 to 4.5 s</text>
+<text x="66" y="642" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">with a better exit: 17 to 25% less</text>
+</g>
+<g id="3-questions-sent-together" data-name="3-questions-sent-together">
+<rect x="783" y="418" width="718" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="417.5" width="716" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="416" width="716" height="250" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="814" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">3 questions, sent together</text>
+<text x="814" y="536" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="800" fill="#076540">0.36 to 0.54 s</text>
+<text x="1174" y="532" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">today</text>
+<text x="814" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#076540">0.27 to 0.45 s</text>
+<text x="814" y="642" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">with a better exit: about ten times less than one by one</text>
+</g>
+<g id="these-are-planning-numbers-36-690" data-name="these-are-planning-numbers-36-690">
+<rect x="35" y="692" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="691.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="690" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-ruler-48-filled-1" data-fmw-icon="fluent/ruler_48_filled.svg" data-fmw-icon-sha256="69e0b43c2f7b49edff8446df8a2ff2be00831ecd1866e239bf007a9547f26896" transform="translate(48.86 704.86) scale(1.92270)" fill="url(#ci-slate)"><path d="M14.02 7.82A4.25 4.25 0 0 1 18.25 4h11.5C32.1 4 34 5.9 34 8.25v31.5C34 42.1 32.1 44 29.75 44h-11.5A4.25 4.25 0 0 1 14 39.75V8.25q0-.23.02-.43m2.48 2.43v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25V19h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="152" y="760.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">These are planning numbers</text>
+<text x="152" y="797.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Put in your own measurements</text>
+</g>
+</svg>

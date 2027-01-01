@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="566" viewBox="0 0 1536 566" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How many servers do 70,000 devices need?</title>
+<desc id="figure-desc">How many servers do 70,000 devices need? Count the devices, not the offices. 70,000 devices, an assumption to check, divided by the 4,000 clients that Microsoft says each distribution point can handle, is at least 18, rounded up. With room to spare it is 24, two at each of 12 hubs. The request was for 1,500, one for every office; the other 1,476 make up for slow circuits, so fix the circuits instead.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch11-why-24</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/11-field-office-wan-transformation.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/11-field-office-wan-transformation.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="566" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Many Servers Do 70,000 Devices Need?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Count the devices, not the offices.</text>
+</g>
+<g id="devices" data-name="devices">
+<rect x="35" y="136" width="332" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="330" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="330" height="200" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="60" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#5b6f8c">Devices</text>
+<text x="60" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="56.7" font-weight="800" fill="#33475f">70,000</text>
+<text x="60" y="300" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">An assumption to check</text>
+</g>
+<g id="each-server-handles" data-name="each-server-handles">
+<rect x="429" y="136" width="332" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="430" y="135.5" width="330" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="430" y="134" width="330" height="200" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="454" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#1158dc">Each server handles</text>
+<text x="454" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="56.7" font-weight="800" fill="#0b3fb8">4,000</text>
+<text x="454" y="300" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Microsoft&#x27;s limit</text>
+</g>
+<g id="the-least" data-name="the-least">
+<rect x="823" y="136" width="302" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="824" y="135.5" width="300" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="824" y="134" width="300" height="200" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="848" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#d96a10">The least</text>
+<text x="848" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="56.7" font-weight="800" fill="#a04a00">18</text>
+<text x="848" y="300" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Rounded up</text>
+</g>
+<g id="with-room-to-spare" data-name="with-room-to-spare">
+<rect x="1187" y="136" width="314" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1188" y="135.5" width="312" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1188" y="134" width="312" height="200" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="1212" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#0a7a4b">With room to spare</text>
+<text x="1212" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="56.7" font-weight="800" fill="#076540">24</text>
+<text x="1212" y="300" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Two at each of 12 hubs</text>
+</g>
+<g id="ops" data-name="ops">
+<text x="398" y="256" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="700" fill="#1f2a44" text-anchor="middle">÷</text>
+<text x="792" y="256" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="700" fill="#1f2a44" text-anchor="middle">=</text>
+<path d="M1130 234L1165.1 234" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1162.5 221L1182 234L1162.5 247Z" fill="#0a7a4b"/>
+</g>
+<g id="one-for-every-office-36-370" data-name="one-for-every-office-36-370">
+<rect x="35" y="372" width="1466" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="371.5" width="1464" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="370" width="1464" height="160" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 392) scale(1.92)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-red)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="166" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">The request was for 1,500</text>
+<text x="166" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#b01616">One for every office</text>
+<text x="166" y="471" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">The other 1,476 make up for slow circuits. Fix the circuits instead.</text>
+</g>
+</svg>

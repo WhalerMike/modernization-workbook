@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="814" viewBox="0 0 1536 814" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What the rules really ask for</title>
+<desc id="figure-desc">Three different things. Goals, from TIC 3.0: four use cases, none called SASE; a catalog of capabilities, which are goals to reach and not products to buy; and CISA can still see on every path you use. Orders with force: outbound DNS through Protective DNS only, under 6 U.S.C. 663 note; BOD 23-02, management pages off the internet or behind a separate enforcement point; BOD 26-02, end-of-support edge devices gone by August 5, 2027; M-26-15, post-quantum key exchange on anything that ends TLS or IPsec; and M-26-14, logs of source and destination addresses, ports and sessions. Your own promises in the security plan: guard the boundary with SC-7, SC-7(4) and SC-7(8); protect data in transit with SC-8, SC-8(1) and AC-4, using TLS or IPsec; and watch, with a second path, under SI-4, CA-7 and CP-8.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch03-obligation-layers</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/03-what-tic-3-requires.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/03-what-tic-3-requires.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch03-obligation-layers.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="814" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What the Rules Really Ask For</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Goals, orders, and your own promises are three different things.</text>
+</g>
+<g id="goals-tic-3-0-30" data-name="goals-tic-3-0-30">
+<rect x="30" y="134" width="1476" height="204" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Goals (TIC 3.0)</text>
+</g>
+<g id="four-use-cases-54-0-194" data-name="four-use-cases-54-0-194">
+<rect x="53" y="196" width="468.67" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="195.5" width="466.67" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="194" width="466.67" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(74 216) scale(1.38)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="258" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Four use cases</text>
+<text x="158" y="292" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">None is called SASE</text>
+</g>
+<g id="a-catalog-of-capabilities-534-6666666666667-194" data-name="a-catalog-of-capabilities-534-6666666666667-194">
+<rect x="533.67" y="196" width="468.67" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="534.67" y="195.5" width="466.67" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="534.67" y="194" width="466.67" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(554.67 216) scale(1.38)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="638.67" y="258" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">A catalog of capabilities</text>
+<text x="638.67" y="292" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Goals, not products</text>
+</g>
+<g id="cisa-can-still-see-1015-3333333333334-194" data-name="cisa-can-still-see-1015-3333333333334-194">
+<rect x="1014.33" y="196" width="468.67" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1015.33" y="195.5" width="466.67" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1015.33" y="194" width="466.67" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(1029.29 209.95) scale(1.62690)" fill="url(#ci-blue)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="1119.33" y="258" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">CISA can still see</text>
+<text x="1119.33" y="292" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">On every path you use</text>
+</g>
+<g id="orders-with-force-30" data-name="orders-with-force-30">
+<rect x="30" y="354" width="1476" height="204" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Orders with force</text>
+</g>
+<g id="outbound-dns" data-name="outbound-dns">
+<rect x="53" y="416" width="276.4" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="415.5" width="274.4" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="414" width="274.4" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(71 425) scale(0.88)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#cf5200" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#cf5200" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#cf5200" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="124" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#a04a00">Outbound DNS</text>
+<text x="72" y="492" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Protective DNS only</text>
+</g>
+<g id="management-pages" data-name="management-pages">
+<rect x="341.4" y="416" width="276.4" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="342.4" y="415.5" width="274.4" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="342.4" y="414" width="274.4" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(355.55 421.15) scale(1.03530)" fill="url(#ci-orange)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="412.4" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#a04a00">Management pages</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"><tspan x="360.4" y="492" font-weight="400" fill="#1f2a44">BOD 23-02: off the</tspan><tspan x="360.4" y="516.38" font-weight="400" fill="#1f2a44">internet</tspan></text>
+</g>
+<g id="old-edge-devices" data-name="old-edge-devices">
+<rect x="629.8" y="416" width="276.4" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="630.8" y="415.5" width="274.4" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="630.8" y="414" width="274.4" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(643.95 421.15) scale(1.03530)" fill="url(#ci-orange)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="700.8" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#a04a00">Old edge devices</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"><tspan x="648.8" y="492" font-weight="400" fill="#1f2a44">BOD 26-02: gone by Aug 5,</tspan><tspan x="648.8" y="516.38" font-weight="400" fill="#1f2a44">2027</tspan></text>
+</g>
+<g id="new-encryption" data-name="new-encryption">
+<rect x="918.2" y="416" width="276.4" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="919.2" y="415.5" width="274.4" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="919.2" y="414" width="274.4" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(932.35 421.15) scale(1.55295)" fill="url(#ci-orange)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="989.2" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#a04a00">New encryption</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"><tspan x="937.2" y="492" font-weight="400" fill="#1f2a44">M-26-15: post-quantum</tspan><tspan x="937.2" y="516.38" font-weight="400" fill="#1f2a44">keys</tspan></text>
+</g>
+<g id="logs" data-name="logs">
+<rect x="1206.6" y="416" width="276.4" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1207.6" y="415.5" width="274.4" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1207.6" y="414" width="274.4" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-list-2" data-fmw-original="fmw:color:list" transform="translate(1224.6 425) scale(0.88)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-orange)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1277.6" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#a04a00">Logs</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"><tspan x="1225.6" y="492" font-weight="400" fill="#1f2a44">M-26-14: addresses and</tspan><tspan x="1225.6" y="516.38" font-weight="400" fill="#1f2a44">ports</tspan></text>
+</g>
+<g id="your-own-promises-the-security-plan-30" data-name="your-own-promises-the-security-plan-30">
+<rect x="30" y="574" width="1476" height="204" rx="13" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="54" y="614" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Your own promises (the security plan)</text>
+</g>
+<g id="guard-the-boundary-54-0-634" data-name="guard-the-boundary-54-0-634">
+<rect x="53" y="636" width="468.67" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="635.5" width="466.67" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="634" width="466.67" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(74 656) scale(1.38)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="698" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Guard the boundary</text>
+<text x="158" y="732" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">SC-7, with (4) and (8)</text>
+</g>
+<g id="protect-data-in-transit-534-6666666666667-634" data-name="protect-data-in-transit-534-6666666666667-634">
+<rect x="533.67" y="636" width="468.67" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="534.67" y="635.5" width="466.67" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="534.67" y="634" width="466.67" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-2" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(548.62 649.95) scale(1.62690)" fill="url(#ci-purple)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="638.67" y="698" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Protect data in transit</text>
+<text x="638.67" y="732" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">SC-8 and AC-4: TLS or IPsec</text>
+</g>
+<g id="watch-and-have-a-second-path-1015-3333333333334-634" data-name="watch-and-have-a-second-path-1015-3333333333334-634">
+<rect x="1014.33" y="636" width="468.67" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1015.33" y="635.5" width="466.67" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1015.33" y="634" width="466.67" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-2" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(1029.29 649.95) scale(1.62690)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1119.33" y="683.25" font-weight="700" fill="#5a1fcf">Watch, and have a second</tspan><tspan x="1119.33" y="712.75" font-weight="700" fill="#5a1fcf">path</tspan></text>
+<text x="1119.33" y="746.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">SI-4, CA-7, CP-8</text>
+</g>
+</svg>

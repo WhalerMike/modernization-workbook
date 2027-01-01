@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="826" viewBox="0 0 1536 826" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Everything works except signing in</title>
+<desc id="figure-desc">What a branch still needs from a domain controller. A Windows PC leaves to the internet nearby. Through the internet exit, Entra sign-in, Microsoft 365 and other cloud applications keep working with no domain controller. Through a private path, these need one: signing in to the domain, tickets for on-premises services, Group Policy, password changes, hybrid join, and NTLM checks that servers make. If nobody builds the private path, cloud applications keep working while sign-in, policy and password changes fail.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch06-dc-dependencies</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch06-dc-dependencies.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="826" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Everything Works Except Signing In</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">What a branch still needs from a domain controller.</text>
+</g>
+<g id="windows-pc-36-300" data-name="windows-pc-36-300">
+<rect x="35" y="302" width="332" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="301.5" width="330" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="300" width="330" height="180" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 322) scale(1.58)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="150" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">A branch</text>
+<text x="150" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Windows PC</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="58" y="427.5" font-weight="400" fill="#1f2a44">Leaves to the internet</tspan><tspan x="58" y="455.45" font-weight="400" fill="#1f2a44">nearby</tspan></text>
+</g>
+<g id="keeps-working-500-134" data-name="keeps-working-500-134">
+<rect x="499" y="136" width="1002" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="135.5" width="1000" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="134" width="1000" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(520 156) scale(1.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="630" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Through the internet exit</text>
+<text x="630" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Keeps working</text>
+<text x="630" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Entra sign-in, Microsoft 365 and other cloud apps need no domain controller</text>
+</g>
+<g id="private" data-name="private">
+<rect x="499" y="338" width="1002" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="337.5" width="1000" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="336" width="1000" height="300" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="556.32" cy="454.47" rx="36.96" ry="2.86" fill="#0b1a33" opacity=".16"/>
+<path d="M522 364.2L552.36 357.57V456L522 448.35Z" fill="url(#tw-side)"/><path d="M522 364.2L551.04 354L588 357.57V359.36H552.36Z" fill="#5a667a"/>
+<path d="M552.36 357.57H588V452.94L552.36 456Z" fill="url(#tw-front)"/><path d="M552.36 357.57V456" stroke="#7b889d" stroke-width="0.79"/>
+<rect x="555.92" y="364.2" width="28.51" height="6.94" rx="0.53" fill="#0a0e15" stroke="#3d4859" stroke-width="0.33"/>
+<rect x="557.06" y="369.3" width="26.23" height="1.12" rx="0.41" fill="url(#tw-led)"/>
+<rect x="555.92" y="372.56" width="28.51" height="6.94" rx="0.53" fill="#0a0e15" stroke="#3d4859" stroke-width="0.33"/>
+<rect x="557.06" y="377.66" width="26.23" height="1.12" rx="0.41" fill="url(#tw-led)"/>
+<rect x="555.92" y="380.93" width="28.51" height="6.94" rx="0.53" fill="#0a0e15" stroke="#3d4859" stroke-width="0.33"/>
+<rect x="557.06" y="386.03" width="26.23" height="1.12" rx="0.41" fill="url(#tw-led)"/>
+<rect x="555.92" y="389.29" width="28.51" height="6.94" rx="0.53" fill="#0a0e15" stroke="#3d4859" stroke-width="0.33"/>
+<rect x="557.06" y="394.39" width="26.23" height="1.12" rx="0.41" fill="url(#tw-led)"/>
+<rect x="555.92" y="397.66" width="28.51" height="6.94" rx="0.53" fill="#0a0e15" stroke="#3d4859" stroke-width="0.33"/>
+<rect x="557.06" y="402.76" width="26.23" height="1.12" rx="0.41" fill="url(#tw-led)"/>
+<rect x="555.92" y="408.06" width="28.51" height="33.66" rx="0.53" fill="#0a0e15" stroke="#323c4b" stroke-width="0.33"/>
+<rect x="557.35" y="409.9" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="412.7" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="415.51" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="418.31" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="421.12" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="423.92" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="426.73" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="429.53" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="432.34" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="435.14" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<rect x="557.35" y="437.95" width="25.66" height="0.92" rx="0.2" fill="#2b3442"/>
+<circle cx="570.18" cy="447.84" r="1.72" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.73"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(552 394) scale(1.5)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="640" y="386" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Through a private path</text>
+<text x="640" y="418" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Needs a domain controller</text>
+<circle cx="647.75" cy="454.41" r="3.91" fill="#d96a10"/>
+<text x="663.85" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Signing in to the domain</text>
+<circle cx="647.75" cy="490.75" r="3.91" fill="#d96a10"/>
+<text x="663.85" y="498.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Tickets for on-premises services</text>
+<circle cx="647.75" cy="527.09" r="3.91" fill="#d96a10"/>
+<text x="663.85" y="534.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Group Policy</text>
+<circle cx="1065.75" cy="454.41" r="3.91" fill="#d96a10"/>
+<text x="1081.85" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Password changes</text>
+<circle cx="1065.75" cy="490.75" r="3.91" fill="#d96a10"/>
+<text x="1081.85" y="498.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Hybrid join</text>
+<circle cx="1065.75" cy="527.09" r="3.91" fill="#d96a10"/>
+<text x="1081.85" y="534.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">NTLM checks by servers</text>
+</g>
+<g id="if-nobody-builds-the-private-path-36-670" data-name="if-nobody-builds-the-private-path-36-670">
+<rect x="35" y="672" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="671.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="670" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 684.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="740.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">If nobody builds the private path</text>
+<text x="152" y="777.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Cloud apps keep working, while sign-in, policy and password changes fail</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370 390H436V219M436 390V486" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M436 219L479.1 219" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 206L496 219L476.5 232Z" fill="#1158dc"/>
+<path d="M436 486L479.1 486" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 473L496 486L476.5 499Z" fill="#d96a10"/>
+</g>
+</svg>

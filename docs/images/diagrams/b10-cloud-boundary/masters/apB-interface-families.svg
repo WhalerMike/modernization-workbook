@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="810" viewBox="0 0 1536 810" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Every way in and out of the Git server</title>
+<desc id="figure-desc">Every way in and out of the Git server; only two doors are open to users. Family A, people and scripts, push, pull and browse over HTTPS port 443 through IIS, or over SSH port 2222 straight to Gitea. On the server, Windows Server 2025, IIS with URL Rewrite and ARR encrypts and writes the log and passes requests to Gitea, which listens only on this machine at 127.0.0.1:3000 and is the source of truth for code, web pages, the REST API, LFS, hooks and webhooks. Family E, local administration, uses signed PowerShell and the Gitea CLI, with WinRM on port 5986 from the admin subnet. Family B, Active Directory over LDAPS port 636 reads accounts only, and Microsoft Entra ID over OIDC handles sign-in and groups. Family F, GitHub, is read only, and copies come in. Families C and D, Azure Arc, Monitor and Blob in commercial Azure, hold logs and backups as a documented exception.</desc>
+<metadata id="figure-record">
+  <fmw:id>b10-cloud-boundary/apB-interface-families</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md</fmw:used-in>
+  <fmw:source>docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b10-cloud-boundary/svg/apB-interface-families.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="810" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Every Way In and Out of the Git Server</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Only two doors are open to users.</text>
+</g>
+<g id="people-and-scripts-36-360" data-name="people-and-scripts-36-360">
+<rect x="35" y="362" width="322" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="361.5" width="320" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="360" width="320" height="190" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 382) scale(1.58)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="150" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">A</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="150" y="424" font-weight="700" fill="#33475f">People and</tspan><tspan x="150" y="454.68" font-weight="700" fill="#33475f">scripts</tspan></text>
+<text x="58" y="489.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Push, pull and browse</text>
+</g>
+<g id="the-server-windows-server-2025-470" data-name="the-server-windows-server-2025-470">
+<rect x="470" y="134" width="560" height="640" rx="13" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="494" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">The server (Windows Server 2025)</text>
+</g>
+<g id="iis-494-200" data-name="iis-494-200">
+<rect x="493" y="202" width="514" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="494" y="201.5" width="512" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="494" y="200" width="512" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(514 222) scale(1.62)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-slate)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="610" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Web: port 443</text>
+<text x="610" y="264" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">IIS</text>
+<text x="610" y="299" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Encrypts, and writes the log</text>
+</g>
+<g id="gitea-494-390" data-name="gitea-494-390">
+<rect x="493" y="392" width="514" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="494" y="391.5" width="512" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="494" y="390" width="512" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(514 412) scale(1.75)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-green)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-green)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="616" y="424" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Web: this machine only</text>
+<text x="616" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Gitea</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="616" y="489" font-weight="400" fill="#1f2a44">The source of truth: code, pages,</tspan><tspan x="616" y="517.6" font-weight="400" fill="#1f2a44">hooks</tspan></text>
+</g>
+<g id="local-admin-494-610" data-name="local-admin-494-610">
+<rect x="493" y="612" width="514" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="494" y="611.5" width="512" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="494" y="610" width="512" height="140" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(506.86 624.86) scale(2.88405)" fill="url(#ci-purple)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="610" y="644" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">E</text>
+<text x="610" y="674" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Local admin</text>
+<text x="610" y="709" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Signed scripts; WinRM on port 5986</text>
+</g>
+<g id="active-directory-1130-134" data-name="active-directory-1130-134">
+<rect x="1129" y="136" width="372" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1130" y="135.5" width="370" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1130" y="134" width="370" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(1150 156) scale(1.38)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="1234" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">B: port 636</text>
+<text x="1234" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Active Directory</text>
+<text x="1152" y="250.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Reads accounts only</text>
+</g>
+<g id="microsoft-entra-id-1130-296" data-name="microsoft-entra-id-1130-296">
+<rect x="1129" y="298" width="372" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1130" y="297.5" width="370" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1130" y="296" width="370" height="150" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(1150 318) scale(3.66667)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="1234" y="330" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">B: sign-in</text>
+<text x="1234" y="360" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Microsoft Entra ID</text>
+<text x="1152" y="412.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Sign-in and groups</text>
+</g>
+<g id="github-1130-458" data-name="github-1130-458">
+<rect x="1129" y="460" width="372" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1130" y="459.5" width="370" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1130" y="458" width="370" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(1150 480) scale(1.38)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-slate)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-slate)"/></g>
+<text x="1234" y="492" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">F: read only</text>
+<text x="1234" y="522" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">GitHub</text>
+<text x="1152" y="574.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Copies come in</text>
+</g>
+<g id="azure-1130-620" data-name="azure-1130-620">
+<rect x="1129" y="622" width="372" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1130" y="621.5" width="370" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1130" y="620" width="370" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1150 642) scale(1.38)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-orange)"/></g>
+<text x="1234" y="654" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">C and D: an exception</text>
+<text x="1234" y="684" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Azure</text>
+<text x="1152" y="736.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Logs and backups</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M360 455H414V270" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M414 270L473.1 270" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M470.5 257L490 270L470.5 283Z" fill="#5b6f8c"/>
+<path d="M360 475L474.4 475" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M472.0 463L490 475L472.0 487Z" fill="#5b6f8c"/>
+<text x="374" y="506" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#5b6f8c">SSH 2222</text>
+<path d="M750 344L750 369.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M737 366.5L750 386L763 366.5Z" fill="#0a7a4b"/>
+<path d="M1010 475H1080M1080 209V533" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1080 209L1110.4 209" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1108.0 197L1126 209L1108.0 221Z" fill="#5b6f8c"/>
+<path d="M1080 371L1110.4 371" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1108.0 359L1126 371L1108.0 383Z" fill="#1158dc"/>
+<path d="M1080 533L1110.4 533" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1108.0 521L1126 533L1108.0 545Z" fill="#5b6f8c"/>
+<path d="M1010 690L1109.1 690" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1106.5 677L1126 690L1106.5 703Z" fill="#d96a10"/>
+</g>
+</svg>

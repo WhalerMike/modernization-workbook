@@ -24,7 +24,7 @@ Why the old reasons for fragmenting data into many small authoritative stores ha
 
 [Chapter 01](01-why-physics-decides-the-architecture.md) set out the three forces pulling architecture back toward centralization and the one wall none of them moves: propagation delay over distance. This chapter takes the other two forces in turn, the single-source-of-truth discipline and token-based security. The first says there should be fewer authoritative copies of anything. The second says those fewer copies can safely serve many trust domains. Neither one says the copies should sit on one server in one place. That last step is where physics, failure domains and law push back, and the consistency classes at the end of the chapter are how a design respects them.
 
-![Many small authoritative stores drift; one logical source of truth keeps every other copy derived and subordinate.](../../images/diagrams/b09-network/svg/ch04-ssot-vs-fragmented.svg){#fig-ch04-ssot-vs-fragmented fig-alt="Left, a red panel titled many small stores: a Service A store and a Service B store each holding customer records, joined by a dashed red drift arrow, and a note asking which value is correct, listing reconciliation jobs, N schemas and N sources of error, and a drift surface that multiplies with every copy. Right, a green panel titled one logical source of truth: a source-of-truth card with one authoritative writer, real foreign keys and transactions, and one schema, with arrows to a read replica (derived, rebuildable), a cache (derived, disposable) and an amber compliance stamp (deliberate exception)."}
+![Many small authoritative stores drift; one logical source of truth keeps every other copy derived and subordinate.](../../images/diagrams/b09-network/art/ch04-ssot-vs-fragmented.png){#fig-ch04-ssot-vs-fragmented fig-alt="Every copy that can be changed can also disagree. Many small stores: Service A and Service B each keep their own customers, and the two drift apart. Which one is right? It takes jobs to compare them, there are two designs and two sets of mistakes, and drift grows with every copy. One source of truth has one writer and one design, and everything in it agrees. From it come a read copy that can be made again any time, a cache that can be thrown away any time, and a separate store as a planned exception for a customer whose rules demand it."}
 
 ## The objection that no longer holds
 
@@ -60,6 +60,8 @@ The word "centralize" covers two different decisions. Most mistakes in this deba
 
 The goal is the first. The second is an implementation choice, made only as far as it stays safe and cheap and abandoned when physics, failure domains or law push back. One logical source of truth can be physically replicated across three regions for durability and still be a single source of truth, because exactly one copy accepts authoritative writes and the others are explicitly subordinate. [Chapter 01](01-why-physics-decides-the-architecture.md) explains why the physical step stops at the propagation floor; the last section of this chapter shows how consistency classes let a design stop there without losing distant readers.
 
+![Logical centralization and physical centralization.](../../images/diagrams/b09-network/art/ch04-two-meanings.png){#fig-ch04-two-meanings fig-alt="Two meanings of centralize. One source of truth is almost always right: one place has the real answer, copies come from it, and it can live in three regions. One server in one place is sometimes right: far users wait, one failure reaches everyone, and some data must stay elsewhere. Aim for the first, and use the second only as far as it stays safe and cheap."}
+
 ## Small databases survive, repurposed
 
 "The era of small SQL servers is over" is accurate only in a narrower form: the era of small SQL servers *as sources of truth* is ending. Small databases keep two roles.
@@ -72,6 +74,8 @@ Patterns that push SQL to the edge, close to the application, point the same way
 ## Where drift is born
 
 Drift rarely starts in the database engine. It starts when a team finds the central store too slow or too hard to reach and creates an unofficial local copy "just for performance." That copy slowly turns into a shadow source of truth nobody approved.
+
+![How an unofficial copy becomes a shadow source of truth.](../../images/diagrams/b09-network/art/ch04-shadow-copy.png){#fig-ch04-shadow-copy fig-alt="How a shortcut becomes a second truth. One, the main store is too slow or hard to reach. Two, someone makes a quick copy, just for speed. Three, people use it and start to change it. Four, there are two answers, and nobody approved the second one. Make the main store the easy choice: easy to sign in to and fast enough that nobody needs a copy."}
 
 So the way to stay close to a single source of truth is to remove the incentive to fork it. The central store has to be easy enough and fast enough to reach that nobody is tempted to copy it. Two forces do that work. Token-based security removes the access friction, as the next section explains. Application-aware transport removes the latency friction within the limits [Chapter 05](05-sd-wan-sase-and-governed-transport.md) describes. Centralization of truth is sustained by making the central path the easiest one, not by policy alone.
 
@@ -91,7 +95,7 @@ Token-based security does. NIST's zero trust architecture starts from the premis
 
 The consequence for data architecture is direct: you no longer shard for security. Two customers, two business units or two sensitivity levels can share a logical store when the store enforces scoping on a verified identity in every request.
 
-![The perimeter model needs a store per trust domain; the token model lets one store serve many.](../../images/diagrams/b09-network/svg/ch04-perimeter-vs-token.svg){#fig-ch04-perimeter-vs-token fig-alt="Two panels stacked vertically. Top, a dashed red panel titled perimeter model, trust lives in network location: a Domain A store and a Domain B store, each behind its own boundary, above a red card for long-lived credentials, the highest-value secret, which exposes the store if stolen once. Bottom, a blue panel titled token model, trust lives in a verifiable claim: Tenant A and Tenant B each present an Entra token with a tid claim to one shared store, which verifies each request and scopes it to the tenant's namespace, and which signs in to its database with a short-lived token minted on demand, so no long-lived database password exists."}
+![The perimeter model needs a store per trust domain; the token model lets one store serve many.](../../images/diagrams/b09-network/art/ch04-perimeter-vs-token.png){#fig-ch04-perimeter-vs-token fig-alt="What guards the data, before and after. Trust the network: Domain A and Domain B each sit behind their own wall with their own database, and the weak point is one long-lived password; steal it once and the store is open. Check every request: Customer A and Customer B each show a token each time to one shared store, and each one sees only its own data. The store has no stored password: a new token is used each time and runs out by itself."}
 
 ### Inbound: identity travels with the request
 
@@ -147,6 +151,8 @@ A short decision procedure turns these into a layout:
 1. **Does this data have one source of truth?** It should. Identify the single authoritative writer; everything else is a derived copy.
 2. **What is the weakest consistency each reader and writer actually tolerates?** Not the strongest anyone can imagine needing, but the weakest that is still correct. Use strong consistency only where it's required.
 3. **Which network class matches each flow?** Strong, synchronous flows stay inside a region on low-latency paths. Everything that crosses regions is asynchronous or merge-based and can use bulk transport.
+
+![Three questions that turn consistency needs into a layout.](../../images/diagrams/b09-network/art/ch04-three-questions.png){#fig-ch04-three-questions fig-alt="Three questions before you copy data. One, who holds the truth? One writer; everything else is a copy. Two, how old may a copy be? Pick the oldest that is still correct. Three, which road does it need? Instant agreement stays in the region, and the rest is sent later. Instant agreement across an ocean costs a round trip every time, so ask for it only where you need it."}
 
 The third question is where the data layer meets the network layer. [Chapter 08](08-reference-architecture.md) maps each consistency class to a network class and applies the result to the program's SaaS data plane and to branch architectures.
 

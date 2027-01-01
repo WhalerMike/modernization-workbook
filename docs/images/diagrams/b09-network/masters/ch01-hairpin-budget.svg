@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="772" viewBox="0 0 1536 772" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What a cross-country detour costs a call</title>
+<desc id="figure-desc">What a cross-country detour costs a voice call, one way from mouth to ear. The target is 150 ms, under which calls feel natural. The phones use 50 to 80 ms coding and smoothing the sound. That leaves 70 to 100 ms for the network. A detour from Seattle to Virginia and back is 7,390 km, at least 37 ms, and longer routes and inspection bring it to about 60 ms. A local exit from Seattle to a nearby region is a few tens of kilometers and takes 5 to 15 ms with inspection included, a planning assumption to replace with your own measurement.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch01-hairpin-budget</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/01-why-physics-decides-the-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/01-why-physics-decides-the-architecture.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch01-hairpin-budget.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="772" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What a Cross-Country Detour Costs a Call</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One way, from mouth to ear.</text>
+</g>
+<g id="the-target" data-name="the-target">
+<rect x="35" y="136" width="432" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="430" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="430" height="186" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="60" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#1158dc">The target</text>
+<text x="60" y="232" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="800" fill="#0b3fb8">150 ms</text>
+<text x="60" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Calls feel natural under this</text>
+</g>
+<g id="the-phones-use" data-name="the-phones-use">
+<rect x="525" y="136" width="432" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="526" y="135.5" width="430" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="526" y="134" width="430" height="186" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="550" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#5b6f8c">The phones use</text>
+<text x="550" y="232" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="800" fill="#33475f">50 to 80 ms</text>
+<text x="550" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Coding and smoothing the sound</text>
+</g>
+<g id="left-for-the-network" data-name="left-for-the-network">
+<rect x="1015" y="136" width="486" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1016" y="135.5" width="484" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1016" y="134" width="484" height="186" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="1040" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#d96a10">Left for the network</text>
+<text x="1040" y="232" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="800" fill="#a04a00">70 to 100 ms</text>
+<text x="1040" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">For the whole trip</text>
+</g>
+<g id="ops" data-name="ops">
+<text x="496" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="54.6" font-weight="700" fill="#1f2a44" text-anchor="middle">−</text>
+<text x="986" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="54.6" font-weight="700" fill="#1f2a44" text-anchor="middle">=</text>
+</g>
+<g id="detour-seattle-to-virginia-and-back" data-name="detour-seattle-to-virginia-and-back">
+<rect x="35" y="362" width="1466" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="361.5" width="1464" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="360" width="1464" height="176" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 404) scale(1.83)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="174" y="416" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Detour: Seattle to Virginia and back</text>
+<text x="174" y="458" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">7,390 km out and back: at least 37 ms</text>
+<text x="174" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Longer routes and inspection add the rest</text>
+<text x="1470" y="468" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="56.7" font-weight="800" fill="#b01616" text-anchor="end">About 60 ms</text>
+</g>
+<g id="local-exit-seattle-to-a-nearby-region" data-name="local-exit-seattle-to-a-nearby-region">
+<rect x="35" y="562" width="1466" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="561.5" width="1464" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="560" width="1464" height="176" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 604) scale(1.83)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-green)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="174" y="616" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Local exit: Seattle to a nearby region</text>
+<text x="174" y="658" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A few tens of kilometers</text>
+<text x="174" y="694" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Inspection included; replace with your own measurement</text>
+<text x="1470" y="668" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="56.7" font-weight="800" fill="#076540" text-anchor="end">5 to 15 ms</text>
+</g>
+</svg>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">The office edge probes three ways to Microsoft 365: a direct circuit, a second circuit and a regional hub. It compares delay and loss, steers traffic to the best path and repeats. Only Optimize traffic goes direct, under a signed exception; Allow and Default traffic goes through agency inspection. Steering in GCC is unconfirmed, and Microsoft readings are not available there.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/sdwan-cloud-onramp</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/cisco-sdwan-implementation.md</fmw:used-in>
