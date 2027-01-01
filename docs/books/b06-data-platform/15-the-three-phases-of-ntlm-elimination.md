@@ -28,7 +28,7 @@ After that date, any SQL Server connection that needs NTLM fails inside the Wind
 
 ## Phase A — discovery
 
-![The evidence Phase A combines into the NTLM baseline.](../../images/sql-server/diagrams/svg/book-06-ch02-phase-a-evidence.svg){fig-alt="The authentication audit, the Security log on SQL Server hosts (events 4624 and 4625 with the NTLM package), the NTLM operational log and linked-server definitions combine into a per-instance NTLM baseline in compliance monitoring."}
+![The evidence Phase A combines into the NTLM baseline.](../../images/diagrams/b06-data-platform/art/book-06-ch02-phase-a-evidence.png){fig-alt="The authentication audit, the Security log on SQL Server hosts (events 4624 and 4625 with the NTLM package), the NTLM operational log and linked-server definitions combine into a per-instance NTLM baseline in compliance monitoring."}
 
 Discovery is the program's first phase, and for SQL Server its primary instrument is the authentication audit ([Chapter 07](07-the-authentication-audit.md)). The Phase A output for SQL Server includes the full instance inventory with Arc-eligibility classifications, the login-type inventory, the SPN registration status for every instance, and the service-account identity for each engine process.
 
@@ -58,7 +58,7 @@ After Phase B, the only remaining NTLM-generating SQL Server connections should 
 
 ## Phase C — elimination
 
-![What the Phase C block does to each kind of connection.](../../images/sql-server/diagrams/svg/book-06-ch02-phase-c-impact.svg){fig-alt="Under the Phase C block, Windows logins that fall back to NTLM fail at the LSA, Windows logins on Kerberos still work but stay invisible to Conditional Access, excepted instances still on NTLM fail, and Entra logins are unaffected."}
+![What the Phase C block does to each kind of connection.](../../images/diagrams/b06-data-platform/art/book-06-ch02-phase-c-impact.png){fig-alt="Under the Phase C block, Windows logins that fall back to NTLM fail at the LSA, Windows logins on Kerberos still work but stay invisible to Conditional Access, excepted instances still on NTLM fail, and Entra logins are unaffected."}
 
 The elimination phase disables NTLM across the estate. Group Policy pushed domain-wide sets the *Restrict NTLM* policies to deny on every host, and any connection that can't negotiate an alternative protocol fails at the LSA. Windows 11, version 24H2 and later also offer NTLM blocking policies in the NTLM policy CSP, including one that blocks all outbound NTLM except listed targets.[^c15-ntlm-csp] For SQL Server, Phase C is only safe after the login migration in [Chapters 11–12](11-three-principal-types.md) is complete for every production instance.
 

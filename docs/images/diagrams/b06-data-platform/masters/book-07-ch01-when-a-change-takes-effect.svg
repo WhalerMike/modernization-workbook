@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="780" viewBox="0 0 1536 780" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How long a change takes to arrive</title>
+<desc id="figure-desc">Routine changes pass through rule processing, token lifetime and open sessions, so they can take hours; urgent removal disables the Entra account, revokes sign-in sessions and ends SQL sessions directly.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-07-ch01-when-a-change-takes-effect</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/16-groups-roles-and-membership.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/16-groups-roles-and-membership.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-07-ch01-when-a-change-takes-effect.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="780" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Long a Change Takes to Arrive</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Routine changes can take hours. Urgent removal can&#x27;t wait.</text>
+</g>
+<g id="routine-joiner-mover-or-leaver-30" data-name="routine-joiner-mover-or-leaver-30">
+<rect x="30" y="130" width="1476" height="330" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Routine joiner, mover or leaver</text>
+</g>
+<g id="hr-attribute-changes-54-190" data-name="hr-attribute-changes-54-190">
+<rect x="53" y="192" width="338" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="336" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="336" height="250" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(74 212) scale(1.38)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="158" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Start</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="158" y="254" font-weight="700" fill="#33475f">HR attribute</tspan><tspan x="158" y="282.32" font-weight="700" fill="#33475f">changes</tspan></text>
+</g>
+<g id="rule-processing-418-190" data-name="rule-processing-418-190">
+<rect x="417" y="192" width="338" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="418" y="191.5" width="336" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="418" y="190" width="336" height="250" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(431.95 205.95) scale(2.44035)" fill="url(#ci-blue)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="522" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Link 1</text>
+<text x="522" y="254" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">Rule processing</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="440" y="307.5" font-weight="400" fill="#1f2a44">Usually a few hours; can</tspan><tspan x="440" y="335.45" font-weight="400" fill="#1f2a44">exceed 24 hours in large</tspan><tspan x="440" y="363.4" font-weight="400" fill="#1f2a44">tenants or after bulk changes</tspan></text>
+</g>
+<g id="token-lifetime-782-190" data-name="token-lifetime-782-190">
+<rect x="781" y="192" width="338" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="782" y="191.5" width="336" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="782" y="190" width="336" height="250" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(795.95 205.95) scale(1.62690)" fill="url(#ci-blue)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="886" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Link 2</text>
+<text x="886" y="254" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">Token lifetime</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="804" y="307.5" font-weight="400" fill="#1f2a44">An issued token stays valid</tspan><tspan x="804" y="335.45" font-weight="400" fill="#1f2a44">until it expires: 60 to 90</tspan><tspan x="804" y="363.4" font-weight="400" fill="#1f2a44">minutes by default</tspan></text>
+</g>
+<g id="session-and-pool-1146-190" data-name="session-and-pool-1146-190">
+<rect x="1145" y="192" width="338" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1146" y="191.5" width="336" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1146" y="190" width="336" height="250" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(1166 212) scale(1.38)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1250" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Link 3</text>
+<text x="1250" y="254" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">Session and pool</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1168" y="307.5" font-weight="400" fill="#1f2a44">An open session keeps its</tspan><tspan x="1168" y="335.45" font-weight="400" fill="#1f2a44">security context; pools can</tspan><tspan x="1168" y="363.4" font-weight="400" fill="#1f2a44">hold it for hours</tspan></text>
+</g>
+<g id="urgent-removal-dont-wait-for-the-rule-30" data-name="urgent-removal-dont-wait-for-the-rule-30">
+<rect x="30" y="500" width="1476" height="250" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="538" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Urgent removal: don&#x27;t wait for the rule</text>
+</g>
+<g id="disable-the-entra-account-54-560" data-name="disable-the-entra-account-54-560">
+<rect x="53" y="562" width="442" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="561.5" width="440" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="560" width="440" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(67.40 575.40) scale(1.77480)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="164" y="612.25" font-weight="700" fill="#b01616">Disable the Entra</tspan><tspan x="164" y="641.75" font-weight="700" fill="#b01616">account</tspan></text>
+<text x="164" y="676.25" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Before anything else</text>
+</g>
+<g id="revoke-sign-in-sessions-548-560" data-name="revoke-sign-in-sessions-548-560">
+<rect x="547" y="562" width="442" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="548" y="561.5" width="440" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="548" y="560" width="440" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(561.40 575.40) scale(1.77480)" fill="url(#ci-red)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="658" y="627" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Revoke sign-in sessions</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="658" y="661.5" font-weight="400" fill="#1f2a44">Issued tokens can still last until</tspan><tspan x="658" y="689.45" font-weight="400" fill="#1f2a44">they expire</tspan></text>
+</g>
+<g id="end-sql-sessions-1042-560" data-name="end-sql-sessions-1042-560">
+<rect x="1041" y="562" width="442" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1042" y="561.5" width="440" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1042" y="560" width="440" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1055.40 575.40) scale(1.77480)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1152" y="627" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">End SQL sessions</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1152" y="661.5" font-weight="400" fill="#1f2a44">KILL, or disable the login if the</tspan><tspan x="1152" y="689.45" font-weight="400" fill="#1f2a44">threat is wider</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M392 315L403 315" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M401.0 305L416 315L401.0 325Z" fill="#5b6f8c"/>
+<path d="M756 315L767 315" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M765.0 305L780 315L765.0 325Z" fill="#5b6f8c"/>
+<path d="M1120 315L1131 315" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1129.0 305L1144 315L1129.0 325Z" fill="#5b6f8c"/>
+<path d="M498 645L527.1 645" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M524.5 632L544 645L524.5 658Z" fill="#c81e1e"/>
+<path d="M992 645L1021.1 645" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1018.5 632L1038 645L1018.5 658Z" fill="#c81e1e"/>
+</g>
+</svg>

@@ -24,13 +24,13 @@ The `FROM EXTERNAL PROVIDER` syntax that creates type-E and type-X logins valida
 
 Everything in Chapters 01 through 10 is prerequisite; everything in Chapters 14 through 22 is consequence. This chapter and the next are the migration itself, performed only on the instances [Chapter 06](06-retain-consolidate-retire.md) classified **retain** or **consolidation target**, using the three-phase parallel-run pattern that the SQL Server engine-authentication decision makes normative. In the program's dependency chain they are steps 5 and 7: introduce Entra principals, then remove legacy principals. The hands-on procedure is in [Runbook R05](r05-login-migration-and-parallel-run.md).
 
-![Every legacy login type maps to an Entra principal.](../../images/sql-server/diagrams/svg/book-05-principal-mapping.svg){fig-alt="Type U Windows users map to type E Entra users, type G Windows groups to type X Entra groups, type S SQL logins to Entra applications (a managed identity or service principal), and sa is disabled and renamed rather than migrated."}
+![Every legacy login type maps to an Entra principal.](../../images/diagrams/b06-data-platform/art/book-05-principal-mapping.png){fig-alt="Type U Windows users map to type E Entra users, type G Windows groups to type X Entra groups, type S SQL logins to Entra applications (a managed identity or service principal), and sa is disabled and renamed rather than migrated."}
 
 This is the technical heart of the book: the engine starts accepting Entra ID OAuth 2.0 access tokens, with no usable Windows-backed login left to accept Kerberos tickets or NTLM exchanges. Windows Authentication itself can't be switched off; what ends is the logins that use it. Entra ID issues the tokens only after its sign-in conditions (identity, group membership, device compliance, MFA) are met. The SQL Server engine-authentication decision records the canonical sequence this chapter follows.
 
 ## The FROM EXTERNAL PROVIDER syntax
 
-![A connection with an Entra login: the client gets a token for the SQL audience and the engine validates it.](../../images/sql-server/diagrams/svg/book-05-ch01-token-authentication-flow.svg){fig-alt="Sequence diagram between client, Microsoft Entra ID and SQL Server: the client signs in, Conditional Access is evaluated, a token for https://database.windows.net/ is issued, and SQL Server validates it and maps it to a type E or X login."}
+![A connection with an Entra login: the client gets a token for the SQL audience and the engine validates it.](../../images/diagrams/b06-data-platform/art/book-05-ch01-token-authentication-flow.png){fig-alt="Sequence diagram between client, Microsoft Entra ID and SQL Server: the client signs in, Conditional Access is evaluated, a token for https://database.windows.net/ is issued, and SQL Server validates it and maps it to a type E or X login."}
 
 SQL Server 2022's `CREATE LOGIN [principal] FROM EXTERNAL PROVIDER` maps an Entra principal to a login with no Active Directory involvement. For a user the name is the user principal name (UPN); for a group or an application it's the object's display name, and it must match an existing principal in the tenant the instance is enabled with.[^c11-create-login][^c11-appreg-2022] The login is stored in `master` as a passwordless external principal whose SID is the binary form of the Entra object ID (or, for an application, its client ID).[^c11-principals] At connection time the client presents an access token whose audience is `https://database.windows.net/`; the engine validates it, maps the identity to the login, and, if the login is enabled, applies its permissions and database roles.[^c11-entra-sql]
 
@@ -58,7 +58,7 @@ Preferably the application uses a managed identity and holds no credential. On a
 
 ## The parallel-run migration pattern
 
-![The required three-phase parallel run for production.](../../images/sql-server/diagrams/svg/book-05-ch01-parallel-run.svg){fig-alt="Phase 1 creates an E or X login for every migrating login, phase 2 validates a real Entra sign-in for each, phase 3 disables but doesn't drop the old login, and after 30 days with no residual use the old login is dropped."}
+![The required three-phase parallel run for production.](../../images/diagrams/b06-data-platform/art/book-05-ch01-parallel-run.png){fig-alt="Phase 1 creates an E or X login for every migrating login, phase 2 validates a real Entra sign-in for each, phase 3 disables but doesn't drop the old login, and after 30 days with no residual use the old login is dropped."}
 
 No Windows login is dropped until its Entra equivalent is validated. The engine-authentication decision makes this three-phase parallel run required for production:
 

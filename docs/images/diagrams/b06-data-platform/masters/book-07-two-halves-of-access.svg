@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="774" viewBox="0 0 1536 774" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Only the directory half changes</title>
+<desc id="figure-desc">Outside the engine, the HR system of record feeds user attributes in Entra ID and Entra security groups; inside the engine, a type X group login maps to a user-defined database role and its permissions, unchanged from before.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-07-two-halves-of-access</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/16-groups-roles-and-membership.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/16-groups-roles-and-membership.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-07-two-halves-of-access.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="774" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Only the Directory Half Changes</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Roles and permissions inside SQL Server work as before.</text>
+</g>
+<g id="outside-the-engine-changes-30" data-name="outside-the-engine-changes-30">
+<rect x="30" y="130" width="1476" height="262" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Outside the engine (changes)</text>
+</g>
+<g id="hr-system-of-record-54-190" data-name="hr-system-of-record-54-190">
+<rect x="53" y="192" width="442" height="185" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="440" height="183.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="440" height="182" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(74 212) scale(1.58)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="168" y="258.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#33475f">HR system of record</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="168" y="293.32" font-weight="400" fill="#1f2a44">Joins, moves and leaves</tspan><tspan x="168" y="321.27" font-weight="400" fill="#1f2a44">happen here first</tspan></text>
+</g>
+<g id="user-attributes-in-entra-id-548-190" data-name="user-attributes-in-entra-id-548-190">
+<rect x="547" y="192" width="442" height="185" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="548" y="191.5" width="440" height="183.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="548" y="190" width="440" height="182" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(568 212) scale(4.22222)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73"><tspan x="662" y="244.36" font-weight="700" fill="#0b3fb8">User attributes in Entra</tspan><tspan x="662" y="273.27" font-weight="700" fill="#0b3fb8">ID</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="662" y="307.77" font-weight="400" fill="#1f2a44">Written only by automated</tspan><tspan x="662" y="335.72" font-weight="400" fill="#1f2a44">provisioning</tspan></text>
+</g>
+<g id="entra-security-group-1042-190" data-name="entra-security-group-1042-190">
+<rect x="1041" y="192" width="442" height="185" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1042" y="191.5" width="440" height="183.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1042" y="190" width="440" height="182" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-people2-1" data-fmw-original="fmw:color:people2" transform="translate(1062 212) scale(1.58)"><circle cx="35.5" cy="17" r="6" fill="#2c86f5"/><path d="M25.5 38.8V36.37C25.5 28.59 30.3 26 35.5 26S45.5 28.59 45.5 36.37V38.8Q45.5 41 43.3 41H27.7Q25.5 41 25.5 38.8Z" fill="#2c86f5"/><circle cx="18" cy="13.5" r="8.4" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M3.5 40.8V37.44C3.5 28.11 10.46 25 18 25S32.5 28.11 32.5 37.44V40.8Q32.5 43 30.3 43H5.7Q3.5 43 3.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1156" y="258.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#0b3fb8">Entra security group</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1156" y="293.32" font-weight="400" fill="#1f2a44">Dynamic rule, assigned</tspan><tspan x="1156" y="321.27" font-weight="400" fill="#1f2a44">members, or PIM-eligible</tspan><tspan x="1156" y="349.22" font-weight="400" fill="#1f2a44">members</tspan></text>
+</g>
+<g id="inside-the-engine-unchanged-30" data-name="inside-the-engine-unchanged-30">
+<rect x="30" y="480" width="1476" height="262" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="518" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Inside the engine (unchanged)</text>
+</g>
+<g id="group-login-type-x-54-540" data-name="group-login-type-x-54-540">
+<rect x="53" y="542" width="442" height="185" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="541.5" width="440" height="183.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="540" width="440" height="182" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(67.04 555.04) scale(2.81010)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="168" y="608.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#33475f">Group login (type X)</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="168" y="643.32" font-weight="400" fill="#1f2a44">Replaces the old</tspan><tspan x="168" y="671.27" font-weight="400" fill="#1f2a44">DOMAIN\group login</tspan></text>
+</g>
+<g id="user-defined-database-role-548-540" data-name="user-defined-database-role-548-540">
+<rect x="547" y="542" width="442" height="185" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="548" y="541.5" width="440" height="183.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="548" y="540" width="440" height="182" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(568 562) scale(1.58)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-slate)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73"><tspan x="662" y="594.37" font-weight="700" fill="#33475f">User-defined database</tspan><tspan x="662" y="623.27" font-weight="700" fill="#33475f">role</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="662" y="657.77" font-weight="400" fill="#1f2a44">One group, one role, one</tspan><tspan x="662" y="685.73" font-weight="400" fill="#1f2a44">database</tspan></text>
+</g>
+<g id="permissions-1042-540" data-name="permissions-1042-540">
+<rect x="1041" y="542" width="442" height="185" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1042" y="541.5" width="440" height="183.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1042" y="540" width="440" height="182" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1055.04 555.04) scale(1.87340)" fill="url(#ci-slate)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="1156" y="608.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#33475f">Permissions</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1156" y="643.32" font-weight="400" fill="#1f2a44">GRANT, DENY, ownership</tspan><tspan x="1156" y="671.27" font-weight="400" fill="#1f2a44">chains and module signing</tspan><tspan x="1156" y="699.22" font-weight="400" fill="#1f2a44">work as before</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M498 281L527.1 281" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M524.5 268L544 281L524.5 294Z" fill="#5b6f8c"/>
+<path d="M992 281L1021.1 281" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1018.5 268L1038 281L1018.5 294Z" fill="#5b6f8c"/>
+<path d="M498 631L527.1 631" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M524.5 618L544 631L524.5 644Z" fill="#5b6f8c"/>
+<path d="M992 631L1021.1 631" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1018.5 618L1038 631L1018.5 644Z" fill="#5b6f8c"/>
+<path d="M1262 396L1262 436L274 436L274 457.8" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M260 455.0L274 476L288 455.0Z" fill="#1158dc"/>
+<text x="768" y="424" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b3fb8" text-anchor="middle">granted through</text>
+</g>
+</svg>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="664" viewBox="0 0 1536 664" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The parallel run</title>
+<desc id="figure-desc">Phase 1 creates an E or X login for every migrating login, phase 2 validates a real Entra sign-in for each, phase 3 disables but doesn&#x27;t drop the old login, and after 30 days with no residual use the old login is dropped.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-05-ch01-parallel-run</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/11-three-principal-types.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/11-three-principal-types.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-05-ch01-parallel-run.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="664" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Parallel Run</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">No old login is dropped until its replacement is proven.</text>
+</g>
+<g id="phase-1" data-name="phase-1">
+<rect x="35" y="136" width="326" height="503" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="324" height="501.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="324" height="500" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H350a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="198" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Phase 1</text>
+<g id="icon-fluent-person-add-48-filled-1" data-fmw-icon="fluent/person_add_48_filled.svg" data-fmw-icon-sha256="2427998c857fa7c390fc29ee550139b84f4eee5772ff5842e1683558a5c36909" transform="translate(132.92 207.92) scale(2.71150)" fill="url(#ci-blue)"><path d="M22 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M10.25 28A4.25 4.25 0 0 0 6 32.25V33c0 3.76 1.94 6.57 4.92 8.38C13.85 43.16 17.79 44 22 44q1.76 0 3.43-.2A12.95 12.95 0 0 1 24.04 28zM46 35a11 11 0 1 1-22 0 11 11 0 0 1 22 0m-10-7a1 1 0 1 0-2 0v6h-6a1 1 0 1 0 0 2h6v6a1 1 0 1 0 2 0v-6h6a1 1 0 1 0 0-2h-6z"/></g>
+<text x="198" y="358.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#0b3fb8" text-anchor="middle">Create</text>
+<circle cx="63.62" cy="388.88" r="3.83" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="79.38" y="396.3" font-weight="400" fill="#1f2a44">An E or X login for every</tspan><tspan x="79.38" y="425.55" font-weight="400" fill="#1f2a44">migrating login</tspan></text>
+<circle cx="63.62" cy="457.72" r="3.83" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="79.38" y="465.15" font-weight="400" fill="#1f2a44">Verify the AD-to-Entra</tspan><tspan x="79.38" y="494.4" font-weight="400" fill="#1f2a44">mapping first</tspan></text>
+<circle cx="63.62" cy="526.58" r="3.83" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="79.38" y="534" font-weight="400" fill="#1f2a44">A principal you can&#x27;t</tspan><tspan x="79.38" y="563.25" font-weight="400" fill="#1f2a44">confirm is a blocking</tspan><tspan x="79.38" y="592.5" font-weight="400" fill="#1f2a44">finding</tspan></text>
+</g>
+<g id="phase-2" data-name="phase-2">
+<rect x="415" y="136" width="326" height="503" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="416" y="135.5" width="324" height="501.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="416" y="134" width="324" height="500" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M416 200V144a10 10 0 0 1 10-10H730a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="578" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Phase 2</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(512.92 207.92) scale(2.71150)" fill="url(#ci-blue)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="578" y="358.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#0b3fb8" text-anchor="middle">Validate</text>
+<circle cx="443.62" cy="388.88" r="3.83" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="459.38" y="396.3" font-weight="400" fill="#1f2a44">A real Entra sign-in</tspan><tspan x="459.38" y="425.55" font-weight="400" fill="#1f2a44">succeeds for each new</tspan><tspan x="459.38" y="454.8" font-weight="400" fill="#1f2a44">login</tspan></text>
+<circle cx="443.62" cy="486.97" r="3.83" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="459.38" y="494.4" font-weight="400" fill="#1f2a44">Old logins untouched</tspan><tspan x="459.38" y="523.65" font-weight="400" fill="#1f2a44">until it does</tspan></text>
+</g>
+<g id="phase-3" data-name="phase-3">
+<rect x="795" y="136" width="326" height="503" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="796" y="135.5" width="324" height="501.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="796" y="134" width="324" height="500" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M796 200V144a10 10 0 0 1 10-10H1110a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="958" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Phase 3</text>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(892.92 207.92) scale(2.71150)" fill="url(#ci-orange)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="958" y="358.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#a04a00" text-anchor="middle">Disable, don&#x27;t drop</text>
+<circle cx="823.62" cy="388.88" r="3.83" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="839.38" y="396.3" font-weight="400" fill="#1f2a44">Disable the Windows or</tspan><tspan x="839.38" y="425.55" font-weight="400" fill="#1f2a44">SQL login</tspan></text>
+<circle cx="823.62" cy="457.72" r="3.83" fill="#d96a10"/>
+<text x="839.38" y="465.15" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Observe for 30 days</text>
+<circle cx="823.62" cy="497.32" r="3.83" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="839.38" y="504.75" font-weight="400" fill="#1f2a44">Re-enable at once if</tspan><tspan x="839.38" y="534" font-weight="400" fill="#1f2a44">something breaks</tspan></text>
+</g>
+<g id="then" data-name="then">
+<rect x="1175" y="136" width="326" height="503" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1176" y="135.5" width="324" height="501.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1176" y="134" width="324" height="500" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1176 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1338" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Then</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1272.92 207.92) scale(2.71150)" fill="url(#ci-green)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="1338" y="358.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#076540" text-anchor="middle">Drop</text>
+<circle cx="1203.62" cy="388.88" r="3.83" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="1219.38" y="396.3" font-weight="400" fill="#1f2a44">No residual use seen in</tspan><tspan x="1219.38" y="425.55" font-weight="400" fill="#1f2a44">the window</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M364 354L395.1 354" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M392.5 341L412 354L392.5 367Z" fill="#5b6f8c"/>
+<path d="M744 354L775.1 354" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M772.5 341L792 354L772.5 367Z" fill="#5b6f8c"/>
+<path d="M1124 354L1155.1 354" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1152.5 341L1172 354L1152.5 367Z" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" text-anchor="middle"><tspan x="1148" y="306" font-weight="700" fill="#076540">30</tspan><tspan x="1148" y="329" font-weight="700" fill="#076540">days</tspan></text>
+</g>
+</svg>

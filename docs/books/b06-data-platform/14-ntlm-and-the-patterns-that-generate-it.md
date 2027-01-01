@@ -27,7 +27,7 @@ Why NTLMv1 is blocked early in the program while NTLMv2 runs to the program's 20
 SQL Server is one of the most common sources of NTLM traffic in a large Windows estate, and the reasons are more varied than most database teams expect. Chapters 14 and 15 apply the Kerberos/NTLM-elimination program's three phases (discover, restrict, eliminate) to the SQL Server workload, against the program's own backstop of 2027-04-01. In the program's dependency chain this is step 8, enforcing protocol retirement. The working procedure is [Runbook R06](r06-ntlm-detection-and-remediation.md).
 :::
 
-![The three phases of the program's NTLM elimination, applied to SQL Server.](../../images/sql-server/diagrams/svg/book-06-ntlm-elimination-phases.svg){fig-alt="Phase A discovers and measures every NTLM source, phase B blocks LM and NTLMv1 where safe and fixes SPNs and linked servers, and phase C blocks NTLM estate-wide by the program backstop of 2027-04-01."}
+![The three phases of the program's NTLM elimination, applied to SQL Server.](../../images/diagrams/b06-data-platform/art/book-06-ntlm-elimination-phases.png){fig-alt="Phase A discovers and measures every NTLM source, phase B blocks LM and NTLMv1 where safe and fixes SPNs and linked servers, and phase C blocks NTLM estate-wide by the program backstop of 2027-04-01."}
 
 No single switch or Group Policy change removes NTLM from SQL Server connections. Eliminating it means finding every connection pattern that generates it, and there are more than most database teams expect. Beyond the missing-SPN case from [Chapter 01](01-what-windows-authentication-actually-is.md) there are cross-site connections, linked-server passthrough, and hosts already moved to a non-domain-joined state, each with its own root cause and fix.
 
@@ -44,7 +44,7 @@ None of these is a deadline for SQL Server. The 2027-04-01 date belongs to the p
 
 ## NTLMv1: blocked first, in Phase B
 
-![The two NTLM variants and their different timelines.](../../images/sql-server/diagrams/svg/book-06-ch01-ntlmv1-vs-ntlmv2.svg){fig-alt="NTLMv1 and LM have a program target date, set to fall right after Phase A discovery; NTLMv2 has a backstop of 2027-04-01."}
+![The two NTLM variants and their different timelines.](../../images/diagrams/b06-data-platform/art/book-06-ch01-ntlmv1-vs-ntlmv2.png){fig-alt="NTLMv1 and LM have a target date that the agency sets, set to fall right after Phase A discovery; NTLMv2 has a backstop of 2027-04-01."}
 
 NTLMv1 and LM are the variants Microsoft says are vulnerable to widely published attacks for obtaining user passwords; its long-standing recommendation is to enforce NTLMv2 and reduce or eliminate NTLMv1 and LM.[^c14-ntlm2][^c14-advisory] A captured NTLMv1 exchange can be attacked offline, and the hash it proves can be replayed (pass-the-hash).
 
@@ -62,7 +62,7 @@ Cloud Kerberos trust, which the Kerberos/NTLM-elimination program deploys for Wi
 
 ## Pattern One: missing or incorrect SPN
 
-![The checks Negotiate makes before it settles for NTLM, and the connection pattern behind each failure.](../../images/sql-server/diagrams/svg/book-06-ch01-when-sspi-falls-back.svg){fig-alt="Decision flow for an Integrated Security connection: a client that isn't domain-joined, can't reach a KDC, or finds no registered SPN falls back to NTLM; a duplicate or wrong-account SPN fails instead; a linked server passing the caller on without delegation leads to NTLM or a failed hop; each failure is labelled with its pattern and fix."}
+![The checks Negotiate makes before it settles for NTLM, and the connection pattern behind each failure.](../../images/diagrams/b06-data-platform/art/book-06-ch01-when-sspi-falls-back.png){fig-alt="Decision flow for an Integrated Security connection: a client that isn't domain-joined, can't reach a KDC, or finds no registered SPN falls back to NTLM or fails; a duplicate or wrong-account SPN fails instead; a linked server passing the caller on without delegation leads to NTLM or a failed hop; each failure is labelled with its pattern and fix."}
 
 ::: {.callout-tip title="Established in Chapter 01"}
 When no valid SPN is registered for the engine's service account, SSPI can't negotiate Kerberos and falls back to NTLM.
