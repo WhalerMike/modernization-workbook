@@ -4,7 +4,8 @@
 <desc id="figure-desc">How We Score: 0 to 3: What a good answer looks like. 0: Missing: Not there. 1: Named: The right topic, but no proof. 2: Traced: It says where the proof comes from. 3: Ready: It shows the proof, with a date. To pass: every part at 2, and at least three at 3: That is for the checker&#x27;s final test. &quot;We did not test this yet&quot; is a good answer: Hiding it is not.</desc>
 <metadata id="figure-record">
   <fmw:id>b16-people/ch05-how-we-score</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b16-people/05-assessment-and-certification.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Vendor Training and Labs: Learn the product from the people who made it. Practice where nothing can break. Part 1, Pick a course: Four questions. Do we need it?; Is it up to date?; Can we save the record?; Is our data safe? Part 2, Pick a place: Three kinds of labs. Saved data (Easiest); A trial tenant; A vendor&#x27;s trial. Part 3, Finish it: Every time. Save the proof; Record your name; Delete what you made. Start with the free ones: CISA Learning; Microsoft Learn; NICE and FedRAMP pages. Try it once in the government cloud before the real day. Some features work differently there.</desc>
 <metadata id="figure-record">
   <fmw:id>b16-people/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b16-people/06-vendor-training-and-labs.md</fmw:used-in>

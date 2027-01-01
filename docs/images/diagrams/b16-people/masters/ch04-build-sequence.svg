@@ -4,7 +4,8 @@
 <desc id="figure-desc">What to Learn First: Each step needs the one before it. Basics: Lesson 0. Names and addresses: Lesson 1: DNS. People: Lesson 2: sign-in. Lesson 3: Certificates: Then network, then data (6 and 7). Lesson 4: Admin access: Then the cloud (8). At the same time: Devices, and security: Lessons 5 and 9. Last: Running it every day: Lesson 10. Certificates come before the network: Or you will lock the doors before anyone has a key. Network access control uses device certificates, so certificates must be issued first. Lesson numbers are the modules of the implementation track.</desc>
 <metadata id="figure-record">
   <fmw:id>b16-people/ch04-build-sequence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b16-people/04-the-implementation-track.md</fmw:used-in>

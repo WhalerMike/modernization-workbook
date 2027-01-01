@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Every User Has to Learn: Six short lessons. Three big changes. What changes: You sign in a new way. Lessons: 1. Sign in without a password. 2. Fix it yourself. What changes: Your files and laptop move. Lessons: 3. Keep your device healthy. 4. Find your files. What changes: Attackers will try to trick you. Lessons: 5. Report it. 6. Know what we never ask. Each lesson ends with something you do: Not something you read.</desc>
 <metadata id="figure-record">
   <fmw:id>b16-people/ch07-what-users-learn</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b16-people/07-end-user-training.md</fmw:used-in>

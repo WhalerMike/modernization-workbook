@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Must Be Trained Before Each Gate? No training, no gate. G0: Plan (The leaders and the core team). G1: Build (The admins, the help desk, and HR). G2: Pilot (The first group of users). G3: Everyone (Each group, before its turn). G4: Old systems off (The people who ran them). G5: Active Directory is gone (Nobody is taught the old way). Keep the proof for each gate: Who was trained, and when. The one exception at G5 is the named procedures of a documented Kerberos island, taught only to the staff who run it.</desc>
 <metadata id="figure-record">
   <fmw:id>b16-people/ch01-training-at-each-gate</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b16-people/01-people-close-the-gap.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Ten Lessons for People Who Check the Work: Start at the top. Finish with a real report. Lesson 0: The basics: who has to prove what. Lessons 1 to 8, one for each kind of proof. Lesson 1: Sign-in. Lesson 2: Addresses. Lesson 3: Network. Lesson 4: Logs. Lesson 5: Devices. Lesson 6: Changes. Lesson 7: Backup plans. Lesson 8: Training. Lesson 9: The package, and what is not fixed yet. The final test: explain one real system: From the rule, to the record, and back.</desc>
 <metadata id="figure-record">
   <fmw:id>b16-people/ch03-compliance-track-modules</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b16-people/03-the-compliance-track.md</fmw:used-in>

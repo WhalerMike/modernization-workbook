@@ -4,7 +4,8 @@
 <desc id="figure-desc">Which Lab Uses Which Certificate Engine? Three labs, three engines. Make, renew and retire one: Intune. For laptops and phones. Plug in to the network: CyberArk Certificate Manager. For the server that checks you. Sign in with a PIV card: The PIV card system. For the card itself. The network lab is 802.1X with EAP-TLS, and the server is the RADIUS server.</desc>
 <metadata id="figure-record">
   <fmw:id>b16-people/certs-clm</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b16-people/04-the-implementation-track.md</fmw:used-in>

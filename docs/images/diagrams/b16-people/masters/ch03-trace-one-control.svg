@@ -4,7 +4,8 @@
 <desc id="figure-desc">Follow One Rule to Its Proof: This is the one skill the whole track teaches. Step 1, The rule: &quot;Use only the access you need&quot; Step 2, What does it: Admin roles turn on only when asked. Step 3, What it leaves: A record: who, when, and why. Step 4, Test it: Does the record show it worked? It passed: Put it in the package. It failed: Give it an owner and a date. Then do it again next time: Proof gets old. The example is least privilege, AC-6, supported by approval-gated role activation.</desc>
 <metadata id="figure-record">
   <fmw:id>b16-people/ch03-trace-one-control</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b16-people/03-the-compliance-track.md</fmw:used-in>
