@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="926" viewBox="0 0 1536 926" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Why this design is what is left</title>
+<desc id="figure-desc">Why this design is what is left: five other roads and why each closed. The old contracts, such as Networx, ended by May 31, 2026, so this is now an EIS task-order question. The detour through a TIC access point is still allowed but slower and more costly; M-19-26 replaced physical routing with capabilities. Building your own access point takes money, space, refresh and staff around the clock. VPN to the data center is the same detour with another name. A private line to one cloud covers that cloud and nothing else, and Microsoft no longer recommends it for Microsoft 365. What is left is local exit with control: leave near the office, a cloud checkpoint nearby, and an edge that decides what goes where. Products are scarce but the functions are not: you can have five of the six at least partly today.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch10-alternatives-closed</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/10-the-long-interim.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/10-the-long-interim.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch10-alternatives-closed.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="cl-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee7f7e"/><stop offset="1" stop-color="#e03b3a"/></linearGradient></defs>
+<rect id="background" width="1536" height="926" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Why This Design Is What Is Left</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Five other roads, and why each one closed.</text>
+</g>
+<g id="the-old-contracts-36-134" data-name="the-old-contracts-36-134">
+<rect x="35" y="136" width="762" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="760" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="760" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(56 156) scale(1.38)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-red)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-red)"/></g>
+<text x="140" y="198.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#b01616">The old contracts</text>
+<text x="140" y="233.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Ended by May 31, 2026</text>
+</g>
+<g id="fthe-old-contracts" data-name="fthe-old-contracts">
+<path d="M800 189H880" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="the-detour-36-258" data-name="the-detour-36-258">
+<rect x="35" y="260" width="762" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="259.5" width="760" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="258" width="760" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 280) scale(1.38)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="140" y="322.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#b01616">The detour</text>
+<text x="140" y="357.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Still allowed, but slower and more costly</text>
+</g>
+<g id="fthe-detour" data-name="fthe-detour">
+<path d="M800 313H880" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="build-your-own-access-point-36-382" data-name="build-your-own-access-point-36-382">
+<rect x="35" y="384" width="762" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="383.5" width="760" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="382" width="760" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 404) scale(1.38)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-red)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="140" y="446.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#b01616">Build your own access point</text>
+<text x="140" y="481.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Money, space and staff around the clock</text>
+</g>
+<g id="fbuild-your-own-access-point" data-name="fbuild-your-own-access-point">
+<path d="M800 437H880" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="vpn-to-the-data-center-36-506" data-name="vpn-to-the-data-center-36-506">
+<rect x="35" y="508" width="762" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="507.5" width="760" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="506" width="760" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(49.95 521.95) scale(1.62690)" fill="url(#ci-red)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="140" y="570.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#b01616">VPN to the data center</text>
+<text x="140" y="605.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The same detour, with another name</text>
+</g>
+<g id="fvpn-to-the-data-center" data-name="fvpn-to-the-data-center">
+<path d="M800 561H880" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="a-private-line-to-one-cloud-36-630" data-name="a-private-line-to-one-cloud-36-630">
+<rect x="35" y="632" width="762" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="631.5" width="760" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="630" width="760" height="110" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(56 652) scale(1.38)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-red)"/></g>
+<text x="140" y="694.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#b01616">A private line to one cloud</text>
+<text x="140" y="729.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Covers that cloud, and nothing else</text>
+</g>
+<g id="fa-private-line-to-one-cloud" data-name="fa-private-line-to-one-cloud">
+<path d="M800 685H880" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="join" data-name="join">
+<path d="M880 189V685" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M880 437L935.2 437" stroke="#0a7a4b" stroke-width="9" fill="none" stroke-linejoin="round"/>
+<path d="M932.0 421L956 437L932.0 453Z" fill="#0a7a4b"/>
+</g>
+<g id="what-is-left" data-name="what-is-left">
+<rect x="959" y="136" width="542" height="609" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="960" y="135.5" width="540" height="607.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="960" y="134" width="540" height="606" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M960 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1230" y="177.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff" text-anchor="middle">What is left</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1147.18 205.18) scale(3.45100)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1230" y="390" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">Local exit, with control</text>
+<circle cx="988" cy="421.8" r="4.08" fill="#0a7a4b"/>
+<text x="1004.8" y="429.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Leave near the office</text>
+<circle cx="988" cy="464.04" r="4.08" fill="#0a7a4b"/>
+<text x="1004.8" y="471.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">A cloud checkpoint nearby</text>
+<circle cx="988" cy="506.28" r="4.08" fill="#0a7a4b"/>
+<text x="1004.8" y="514.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">An edge that decides what goes where</text>
+</g>
+<g id="products-are-scarce-the-functions-are-not-36-770" data-name="products-are-scarce-the-functions-are-not-36-770">
+<rect x="35" y="772" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="771.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="770" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 792) scale(1.62)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text x="152" y="840.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Products are scarce. The functions are not.</text>
+<text x="152" y="877.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">You can have five of the six at least partly today</text>
+</g>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="666" viewBox="0 0 1536 666" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Match the data to the road</title>
+<desc id="figure-desc">Match the data to the road, because a mismatch costs you either way. Urgent data on the wide road: every save waits for the slowest moment of that road. Slow copies on the quick road: the best road is wasted, and urgent data has to share it. Each one on its own road gives the best physics allows, without paying for more.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch08-match-the-road</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/08-reference-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/08-reference-architecture.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="666" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Match the Data to the Road</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A mismatch costs you either way.</text>
+</g>
+<g id="on-the-wide-road-36-134" data-name="on-the-wide-road-36-134">
+<rect x="35" y="136" width="602" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="600" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="600" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(49.40 149.40) scale(1.77480)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="146" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Urgent data</text>
+<text x="146" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">On the wide road</text>
+</g>
+<g id="every-save-waits-760-134" data-name="every-save-waits-760-134">
+<rect x="759" y="136" width="742" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="760" y="135.5" width="740" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="760" y="134" width="740" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(773.40 149.40) scale(1.77480)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="870" y="202.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Every save waits</text>
+<text x="870" y="237.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">For the slowest moment of that road</text>
+</g>
+<g id="on-the-quick-road-36-310" data-name="on-the-quick-road-36-310">
+<rect x="35" y="312" width="602" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="311.5" width="600" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="310" width="600" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(49.40 325.40) scale(1.77480)" fill="url(#ci-orange)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="146" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Slow copies</text>
+<text x="146" y="374" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">On the quick road</text>
+</g>
+<g id="the-best-road-is-wasted-760-310" data-name="the-best-road-is-wasted-760-310">
+<rect x="759" y="312" width="742" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="760" y="311.5" width="740" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="760" y="310" width="740" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(780 332) scale(1.5)"><circle cx="10.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#ea6f0c"/><circle cx="37.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#ea6f0c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="870" y="378.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">The best road is wasted</text>
+<text x="870" y="413.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">And urgent data has to share it</text>
+</g>
+<g id="on-its-own-road-36-486" data-name="on-its-own-road-36-486">
+<rect x="35" y="488" width="602" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="487.5" width="600" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="486" width="600" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(49.40 501.40) scale(1.77480)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="146" y="520" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Each one</text>
+<text x="146" y="550" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">On its own road</text>
+</g>
+<g id="the-best-physics-allows-760-486" data-name="the-best-physics-allows-760-486">
+<rect x="759" y="488" width="742" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="760" y="487.5" width="740" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="760" y="486" width="740" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(780 508) scale(1.5)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="870" y="554.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">The best physics allows</text>
+<text x="870" y="589.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Without paying for more</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M640 209L737.8 209" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M735.0 195.0L756 209.0L735.0 223.0Z" fill="#c81e1e"/>
+<path d="M640 385L737.8 385" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M735.0 371.0L756 385.0L735.0 399.0Z" fill="#d96a10"/>
+<path d="M640 561L737.8 561" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M735.0 547.0L756 561.0L735.0 575.0Z" fill="#0a7a4b"/>
+</g>
+</svg>

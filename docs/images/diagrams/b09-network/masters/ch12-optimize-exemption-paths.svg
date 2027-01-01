@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="918" viewBox="0 0 1536 918" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Microsoft 365 from a branch: two ways out</title>
+<desc id="figure-desc">Microsoft 365 traffic from a branch has two ways out. Optimize traffic, endpoint sets 1, 31 and 11 for Exchange Online, SharePoint and OneDrive, and Teams calls and video, goes direct without being opened, under an SC-7(4) exception whose steering log is the evidence, and arrives at Microsoft&#x27;s nearest door, still encrypted all the way with TLS and SRTP. Everything else, including sign-in to Entra ID, other Microsoft 365 traffic and the web, goes back over the overlay to the campus checkpoint to be opened, filtered and logged. Before the direct way opens: PCs block other tenants with tenant restrictions v2 signaled from the Windows device, DNS is answered near the branch, and CISA gets the branch logs.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch12-optimize-exemption-paths</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch12-optimize-exemption-paths.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="918" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Microsoft 365 From a Branch: Two Ways Out</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A short list goes direct. Everything else is inspected.</text>
+</g>
+<g id="sd-wan-edge-36-334" data-name="sd-wan-edge-36-334">
+<rect x="35" y="336" width="312" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="335.5" width="310" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="334" width="310" height="170" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 356) scale(1.67)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-slate)" fill-rule="evenodd"/></g>
+<text x="154" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">A branch</text>
+<text x="154" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">SD-WAN edge</text>
+</g>
+<g id="optimize-traffic-470-134" data-name="optimize-traffic-470-134">
+<rect x="469" y="136" width="622" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="470" y="135.5" width="620" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="470" y="134" width="620" height="250" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(481.57 147.57) scale(2.26780)" fill="url(#ci-green)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="600" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Goes direct, without opening it</text>
+<text x="600" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Optimize traffic</text>
+<circle cx="607.88" cy="226.75" r="4" fill="#0a7a4b"/>
+<text x="624.33" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Exchange Online</text>
+<circle cx="607.88" cy="263.88" r="4" fill="#0a7a4b"/>
+<text x="624.33" y="271.63" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">SharePoint and OneDrive</text>
+<circle cx="607.88" cy="301" r="4" fill="#0a7a4b"/>
+<text x="624.33" y="308.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Teams calls and video</text>
+</g>
+<g id="microsofts-nearest-door-1190-134" data-name="microsofts-nearest-door-1190-134">
+<rect x="1189" y="136" width="312" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1190" y="135.5" width="310" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1190" y="134" width="310" height="250" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1210 156) scale(1.75)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="1312" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Arrives at</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1312" y="198" font-weight="700" fill="#076540">Microsoft&#x27;s</tspan><tspan x="1312" y="227.5" font-weight="700" fill="#076540">nearest door</tspan></text>
+<text x="1212" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Still encrypted all the way</text>
+</g>
+<g id="everything-else-470-450" data-name="everything-else-470-450">
+<rect x="469" y="452" width="622" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="470" y="451.5" width="620" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="470" y="450" width="620" height="250" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(490 472) scale(1.92)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#0d55d8" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#0d55d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="600" y="484" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Goes back to be inspected</text>
+<text x="600" y="514" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Everything else</text>
+<circle cx="607.88" cy="542.75" r="4" fill="#1158dc"/>
+<text x="624.33" y="550.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Sign-in to Entra ID</text>
+<circle cx="607.88" cy="579.88" r="4" fill="#1158dc"/>
+<text x="624.33" y="587.63" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Other Microsoft 365 traffic</text>
+<circle cx="607.88" cy="617" r="4" fill="#1158dc"/>
+<text x="624.33" y="624.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The web</text>
+</g>
+<g id="the-campus-checkpoint-1190-450" data-name="the-campus-checkpoint-1190-450">
+<rect x="1189" y="452" width="312" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1190" y="451.5" width="310" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1190" y="450" width="310" height="250" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1210 472) scale(1.75)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1312" y="484" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Goes through</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1312" y="514" font-weight="700" fill="#0b3fb8">The campus</tspan><tspan x="1312" y="543.5" font-weight="700" fill="#0b3fb8">checkpoint</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1212" y="586" font-weight="400" fill="#1f2a44">Opened, filtered and</tspan><tspan x="1212" y="614.6" font-weight="400" fill="#1f2a44">logged</tspan></text>
+</g>
+<g id="pre" data-name="pre">
+<rect x="35" y="734" width="1466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="733.5" width="1464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="732" width="1464" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(52.67 759.67) scale(1.97200)" fill="url(#ci-orange)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="166" y="778" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Before the direct way opens</text>
+<text x="166" y="834" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#1f2a44">1. PCs block other tenants</text>
+<text x="610" y="834" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#1f2a44">2. DNS is answered near the branch</text>
+<text x="1054" y="834" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#1f2a44">3. CISA gets the branch logs</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M350 419H408V259M408 419V575" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M408 259L447.8 259" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M445.0 245L466 259L445.0 273Z" fill="#0a7a4b"/>
+<path d="M408 575L447.8 575" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M445.0 561L466 575L445.0 589Z" fill="#1158dc"/>
+<path d="M1094 259L1167.8 259" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1165.0 245L1186 259L1165.0 273Z" fill="#0a7a4b"/>
+<path d="M1094 575L1167.8 575" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1165.0 561L1186 575L1165.0 589Z" fill="#1158dc"/>
+</g>
+</svg>
